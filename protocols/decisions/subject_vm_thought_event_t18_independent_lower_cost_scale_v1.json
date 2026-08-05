@@ -1,0 +1,57 @@
+{
+  "schema": "se-subject-vm-thought-event-t18-independent-lower-cost-scale-decision-v1",
+  "project_version": "0.181.0",
+  "task_type": "PARAM-EXP",
+  "status": "qualified-independent-source-lower-turnover-safe-physical-recall-cost-scale-boundary",
+  "study_definition": "studies/d1z_subject_vm_thought_event_t18_independent_lower_cost_scale_v1/study.json",
+  "formal_assessment_fixture": "tests/fixtures/thought_event_t18_independent_lower_cost_scale.json",
+  "assessment_sha256": "6f10a54600df334dfaa894993054f52b0337733b55e4c170f365005867b90b9b",
+  "study_sha256": "17afb989f01c90863514fcf83b23baf2d564f139b913ee207cee3175ce4b5d17",
+  "seed_count": 3,
+  "independent_sources": [
+    13801,
+    13802,
+    13803
+  ],
+  "positive_scales": [
+    9.765625e-07,
+    1.953125e-06,
+    3.90625e-06,
+    7.8125e-06,
+    1.5625e-05
+  ],
+  "qualification": {
+    "accounting_baseline_ready_3_of_3": true,
+    "all_equal_cost_control_contracts_passed": true,
+    "highest_tested_turnover_safe_scale": 7.8125e-06,
+    "first_higher_failed_scale": 1.5625e-05,
+    "boundary_found_within_preregistered_panel": true,
+    "independent_source_panel": true,
+    "t17_failed_upper_scale_retained": true,
+    "cross_panel_replication_supported": true,
+    "scale_zero_is_accounting_only_baseline": true,
+    "health_thresholds_changed_after_observation": false,
+    "scale_added_after_observation": false,
+    "seed_replacement_after_observation": false
+  },
+  "ready_seed_count_by_scale": {
+    "9.765625e-07": 3,
+    "1.953125e-06": 3,
+    "3.90625e-06": 3,
+    "7.8125e-06": 3,
+    "1.5625e-05": 2
+  },
+  "controls": {
+    "all_equal_cost_control_contracts_passed": true,
+    "zero_content_control": true,
+    "no_recall_counterfactual_cost_match_study_only": true
+  },
+  "interpretation": {
+    "cross_panel_replication_supported": true,
+    "natural_selection_claim_authorized": false,
+    "ecological_fitness_claim_authorized": false,
+    "cognitive_value_claim_authorized": false,
+    "lineage_frequency_selection_authorized": false,
+    "next_boundary": "T19 shared-source cost-mediated lineage-frequency audit at 0.0000078125 with phenotype-balanced standing variation and equal-cost controls"
+  }
+}

@@ -159,7 +159,7 @@ def test_thought_event_language_contract_is_chinese_and_non_runtime() -> None:
         "不增加独立 `RETHINK`",
     ):
         assert marker in text
-    assert "状态：**T13 共享 source 物理成本耦合已冻结；T14 仅获多代健康周转资格，语言与通信仍未实现**" in text
+    assert "状态：**T28 L2=0.08～0.40 剂量面板未形成跨 source action/world bridge；T29 仅获 exact draw-margin 可行性审计，语言与通信仍未实现**" in text
     assert len(text.splitlines()) < 600
 
 

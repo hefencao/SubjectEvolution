@@ -1,0 +1,49 @@
+{
+  "schema": "se-subject-vm-thought-event-t15-cost-scale-decision-v1",
+  "project_version": "0.178.0",
+  "task_type": "PARAM-EXP",
+  "status": "t15-turnover-safe-scale-qualification-inconclusive",
+  "study_definition": "studies/d1z_subject_vm_thought_event_t15_cost_scale_v1/study.json",
+  "formal_assessment_fixture": "tests/fixtures/thought_event_t15_cost_scale.json",
+  "assessment_sha256": "95545614edab8e02d08b218805e8f4e6b9be6ccf1077ebcb47fb238110454833",
+  "study_sha256": "3eda58039dce9c6ed9e65ae6180014cc7abadb9fe2f0258b2d77ab74ea3f0c85",
+  "seed_count": 3,
+  "scale_panel": [
+    0.0,
+    3.125e-05,
+    6.25e-05,
+    0.000125,
+    0.00025,
+    0.0005
+  ],
+  "qualification": {
+    "accounting_baseline_ready_3_of_3": true,
+    "all_equal_cost_control_contracts_passed": true,
+    "highest_tested_turnover_safe_scale": 0.0,
+    "first_higher_failed_scale": 3.125e-05,
+    "boundary_found_within_preregistered_panel": false,
+    "scale_zero_is_accounting_only_baseline": true,
+    "health_thresholds_changed_after_observation": false,
+    "scale_added_after_observation": false,
+    "seed_replacement_after_observation": false
+  },
+  "ready_seed_count_by_scale": {
+    "3.125e-05": 2,
+    "6.25e-05": 0,
+    "0.000125": 0,
+    "0.00025": 0,
+    "0.0005": 0
+  },
+  "controls": {
+    "all_equal_cost_control_contracts_passed": true,
+    "zero_content_control": true,
+    "no_recall_counterfactual_cost_match_study_only": true
+  },
+  "interpretation": {
+    "positive_turnover_safe_scale_qualified": false,
+    "natural_selection_claim_authorized": false,
+    "ecological_fitness_claim_authorized": false,
+    "cognitive_value_claim_authorized": false,
+    "next_boundary": "T16 new lower pre-registered physical recall-cost scale panel"
+  }
+}

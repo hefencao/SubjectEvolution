@@ -13,7 +13,7 @@
 | SG-05 | 持续性 | BLOCKED | 临时 graph-parameter 效应能否在独立论证的决策规则下持续？ | 需要可复现下游证据和单独 keep/revert 合同。 |
 | SG-06 | Topology evolution | BLOCKED | topology、readout 和 addressing 能否演化而不退化为不可诊断搜索？ | 需要成本、development、inheritance、neutralization 和健康 source 资格。 |
 | SG-09 | REST output 上游来源 | OPEN | 哪些 history、association 和 modulation 条件使不同 source 产生不同 edge-forward-gate temporary write？ | Stage 3C-42 已解析 temporary write 之后的执行路径，但未解析 proposal 形成原因；当前不继续机械追加 Stage 3C。 |
-| SG-10 | 思维链与记忆连续性 | NARROWED | 可演化 recall 结构的物理成本、下游表达与真实生态后果如何分离？ | T13 已把 T12 count units 精确耦合到普通实体能量结算，并用 zero-content/no-recall 等成本控制完成短期消融；八 tick 没有立即崩落，但没有 birth/death。下一步仅授权 T14 shared-source 多代周转资格。 |
+| SG-10 | 思维链与记忆连续性 | NARROWED | 可演化 recall 结构的物理成本、下游表达与真实生态后果如何分离？ | T28 在共同可行边界内完成 L2=0.08～0.40 五点面板：全部健康与控制精确，但 donor-direction 最多仅 2/6 source 跨越 sampled action/world trajectory，0.40 的 equal-dose orthogonal 同样为 2/6。下一步只授权 T29 exact categorical draw margin 与 bounded crossing feasibility 审计；不得追加剂量或延长 horizon。 |
 | LANG-01 | 对象指称资格 | OPEN | 如何区分共享行为触发码、跨情境对象指称、组合语言和可复用认知把手？ | 必须使用非对称可观测性、跨情境解纠缠和未见组合；固定路径或极强反馈不能单独证明词义。 |
 | LANG-02 | 跨 seed/区域对齐 | OPEN | 同一类型对象在不同 seed、区域或谱系中是否由不同 signal、subgraph 和 region 指称？ | 不按词形、node ID 或 region 硬对齐；需要功能干预、指称分区、关系结构和未见组合上的 observer-side 映射。 |
 | LANG-03 | 成本约束编码同态 | OPEN | 相似环境统计与带宽成本下，不同世界的基础认知/语言是否形成保持组合关系与相对成本序的同态结构？ | “类似哈夫曼编码”只作为假设；不预设离散、prefix-free、无损、静态或信息论最优编码。 |
@@ -51,7 +51,11 @@ T1～T7 已建立统一 arena、latest-prior recall、延迟恢复、图中介�
 
 因此 T8 证明有界重复 graph processing 可运行。T9 已进一步把 recall port、gate 与 routing 暴露为有界出生 mutation，并建立继承、clone、checkpoint、中和与成本合同。T10 已确认结构变异可在受控健康 source、真实 birth/death lifecycle 和多代 lineage 中持续。当前问题收窄为：在共享 source/checkpoint 下，如何区分中性漂移、结构成本、结构退化与任何可能的下游选择效应。
 
-T13 物理成本耦合与共享 source 消融通过前仍不授权自然选择、适应度、multi-head、temperature、固定 retrieval role、reference-count retention、永久记忆、多历史 parent selector、语言或世界频道。
+T23 已在旧 panel `13801～13803` 与新 panel `13901～13903` 上重新运行同一安全尺度、五臂 shared-checkpoint controls 和 480 tick 周转，并逐 tick 记录 entity-ticks、lineage-ticks、eligible reproduction opportunities、REPRODUCE intents、resource-qualified intents 与 founder/descendant death risk。T21 的两个 survival-driven raw class 在精确暴露归一化后均转为 birth-hazard component；T22 的三个 birth-driven raw class 全部保持 birth-hazard component。六个 source 中 raw/hazard 类别只一致 4 个，类别与方向同时一致只有 2 个，另有 2 个同类方向反转。resource qualification、capacity 与 committed-birth conversion 在 physical/equal-total 间精确一致，差异定位到 eligible entity 上的 reproduction-intent propensity。因此 survival-driven 原始计数分类冻结为暴露量混杂；仍不授权自然选择、适应度、multi-head、temperature、固定 retrieval role、reference-count retention、永久记忆、多历史 parent selector、语言或世界频道。T24 只允许分解 eligible-state composition 与 intent propensity mediation，不允许改变 source、scale、horizon、controls 或 action semantics。
+
+T24 已进一步区分 beginning-of-tick eligibility 与 pre-step resource metabolism 后的 authoritative policy-time mask，并重建完整 masked `P(REPRODUCE)`、sampled action 和 final intent。12 个 source×phenotype 组中，共同注册状态/谱系组成差异主导 6 组，非共同支持主导 3 组，分类采样残差主导 3 组；没有一组由同注册 lineage-state 内 propensity 变化主导。Subject VM 与 knowledge action-logit 注入均为零，因此该结果描述的是物理成本经身体/环境状态和谱系组成产生的间接差异，不是 recalled content 直接控制繁殖。T25 只能做 exact registered-state intervention 或 matched-state replay；粗分箱结果不得提升为因果中介、自然选择或认知意图。
+
+T25 已注册决定策略概率的全部精确 policy-time 输入，并仅在 actual exact lineage-state overlap 上尝试共同随机数 replay。六个 source 的 12 个 phenotype 组均无 exact policy-state 或 lineage-state overlap，matched exposure 下界为 `0`。因此 T24 的 coarse common support 被明确限制为描述性分层；不得通过量化、近邻或插补制造 exact overlap。T26 只允许对 exclusive-support state 做预注册 intervention，继续不授权自然选择、适应度、认知意图、multi-head、retention 或语言。
 
 ## 5. LANG-01～04：语言、指称与跨世界结构
 
@@ -84,4 +88,6 @@ GPU 可用性、测试发现、source fingerprint、console-entry metadata、打
 T11 进一步表明：共享 source 下可用 observer-side downstream expression 排序产生稳定 lineage response，但这只是实验性条件替换；当前 count-only maintenance cost 对有效单路径表型缺少分辨率。不能将下游表达幅度解释为价值，也不能用单个 inactive path 的 0/12 差异支持跨 source 成本选择。
 
 
-T12 建立了表型敏感但价值中立的结构计数成本；T13 又将这些计数通过普通实体能量结算精确扣除，并用结构/操作消融、zero-content 和 no-recall cost-matched control 分离物理扣除与 recalled content。短期没有立即崩落，但尚无 birth/death 或多代 source-health 证据，不能据此重新解释 T11 为自然选择。
+T12 建立表型敏感的 value-free 计数成本，T13 将其精确扣入实体能量；T14 的真实多代周转显示冻结换算率过强，3/3 source 失格。等成本 zero-content/no-recall controls 排除了内容归因。该失败阻塞 T11 的自然选择重解释，下一步只能校准物理尺度。
+
+T26 证明固定 policy function 对 inherited strategy replacement 敏感，T27 的 L2=0.08 transient row 干预则未跨越任何 categorical draw。T28 随后在全 panel 共同可行边界内预注册 L2=0.08～0.40：crossing 随剂量只增至 donor 2/6，且 0.40 的 orthogonal control 也为 2/6，没有稳定 donor-direction bridge。当前需要 T29 直接审计冻结随机 draw 与 action probability boundary 的距离，判断现有 gene bounds 内是否具备跨 source crossing 可行性；不得继续机械增加剂量、整 genotype 替换、reward/value 或自然选择表述。

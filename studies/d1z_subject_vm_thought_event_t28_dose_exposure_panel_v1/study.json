@@ -1,0 +1,33 @@
+{
+  "schema": "se-study-definition-v1",
+  "study_id": "d1z_subject_vm_thought_event_t28_dose_exposure_panel_v1",
+  "title": "Subject VM ThoughtEvent T28 bounded REPRODUCE-row dose/exposure qualification panel",
+  "status": "formal-preregistered-dose-exposure-panel",
+  "scientific_stage": "thought-event-t28-dose-exposure-panel",
+  "authorization": {
+    "source_panels": {
+      "t21-reference": [13801, 13802, 13803],
+      "t22-independent": [13901, 13902, 13903]
+    },
+    "target_registry": "protocols/targets/subject_vm_thought_event_t28_dose_exposure_targets_v1.json",
+    "dose_panel_l2": [0.08, 0.16, 0.24, 0.32, 0.40],
+    "global_feasible_l2_lower_bound": 0.43695935280443726,
+    "branch_ticks": 120,
+    "intervention_ticks": 120,
+    "followup_ticks": 0,
+    "observation_ticks": [10, 20, 30, 40, 50, 60, 70, 80, 90, 100, 110, 120],
+    "required_same_state_action_change_seed_count": 4,
+    "required_world_trajectory_divergence_seed_count": 4,
+    "required_control_exact_seed_count": 6,
+    "required_reachable_seed_count": 6,
+    "equal_l2_orthogonal_control": true,
+    "dose_added_after_outcomes": false,
+    "target_selection_uses_t28_outcomes": false,
+    "genotype_writeback": false,
+    "offspring_inheritance": false,
+    "long_horizon_demographic_claim": false,
+    "natural_selection_claim": false,
+    "ecological_fitness_claim": false,
+    "cognitive_intent_claim": false
+  }
+}

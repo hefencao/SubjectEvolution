@@ -1,0 +1,23 @@
+{
+  "schema": "se-study-definition-v1",
+  "study_id": "d1z_subject_vm_thought_event_t19_lineage_frequency_v1",
+  "title": "Subject VM ThoughtEvent T19 shared-source physical-cost-mediated lineage-frequency audit",
+  "status": "formal-shared-source-lineage-frequency-audit",
+  "scientific_stage": "thought-event-t19-lineage-frequency",
+  "authorization": {
+    "seed_panel": [13801, 13802, 13803],
+    "branch_ticks": 480,
+    "checkpoints": [120, 240, 360, 480],
+    "initial_population": 128,
+    "replicated_safe_scale": 0.0000078125,
+    "phenotypes": ["disabled", "low", "medium", "high-cross-region"],
+    "founder_count_per_phenotype": 32,
+    "shared_checkpoint_per_source": true,
+    "accounting_physical_zero_content_no_recall_equal_total_controls": true,
+    "mutation_after_branch": false,
+    "health_gate_changed_after_observation": false,
+    "natural_selection_claim": false,
+    "ecological_fitness_claim": false,
+    "cognitive_value_claim": false
+  }
+}

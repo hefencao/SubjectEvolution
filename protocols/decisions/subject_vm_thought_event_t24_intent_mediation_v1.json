@@ -1,0 +1,256 @@
+{
+  "schema": "se-subject-vm-thought-event-t24-intent-mediation-decision-v1",
+  "project_version": "0.187.0",
+  "task_type": "BRANCH-EXP",
+  "status": "qualified-eligible-state-and-reproduction-propensity-mediation-audit",
+  "study_definition": "studies/d1z_subject_vm_thought_event_t24_intent_mediation_v1/study.json",
+  "formal_assessment_fixture": "tests/fixtures/thought_event_t24_intent_mediation.json",
+  "assessment_sha256": "0cce881b777c7821acab85241ba313d01758894e28319fd69a469b4c3f5f2539",
+  "study_sha256": "276efb82103b70abfdf2134e29f271d7cb550f4705cd987e2fbbd909fd8c0df1",
+  "seed_count": 6,
+  "source_panels": {
+    "t21-reference": [
+      13801,
+      13802,
+      13803
+    ],
+    "t22-independent": [
+      13901,
+      13902,
+      13903
+    ]
+  },
+  "replicated_safe_scale": 7.8125e-06,
+  "branch_ticks": 480,
+  "controls": {
+    "all_arms_ready_in_all_sources": true,
+    "content_and_no_recall_controls_exact": true,
+    "policy_observer_content_controls_exact": true,
+    "equal_total_cost_control_exact": true,
+    "replicated_safe_scale": 7.8125e-06,
+    "branch_mutation_enabled": false
+  },
+  "observer_contract": {
+    "full_masked_reproduction_probability_recorded": true,
+    "sampled_body_action_recorded": true,
+    "final_intent_recorded": true,
+    "observer_exact_in_all_arms": true,
+    "dedicated_reproduction_cooldown_state_available": false,
+    "subject_vm_logit_nonzero_count": 0,
+    "knowledge_logit_nonzero_count": 0
+  },
+  "registered_mediation_contract": {
+    "lineage_cells_recorded": true,
+    "coarse_state_cells_recorded": true,
+    "lineage_state_cells_recorded": true,
+    "minimum_lineage_state_common_support_required": 0.25,
+    "minimum_physical_common_support_observed": 0.4078869923484403,
+    "minimum_equalized_common_support_observed": 0.4676775738228252,
+    "maximum_decomposition_reconstruction_residual": 2.42861286636753e-17,
+    "common_support_ready": true,
+    "coarse_strata_are_not_exact_causal_state_matching": true
+  },
+  "cross_panel_result": {
+    "seed_group_count": 12,
+    "dominant_component_counts": {
+      "categorical_sampling_residual": 3,
+      "common_state_lineage_composition": 6,
+      "exclusive_state_support": 3
+    },
+    "probability_direction_matches_sampled_intent_count": 11,
+    "probability_component_at_least_sampling_residual_count": 7
+  },
+  "interpretation": {
+    "within_registered_lineage_state_propensity_dominant_group_count": 0,
+    "dominant_difference_is_usually_composition_or_support": true,
+    "sampled_action_noise_is_non_negligible": true,
+    "subject_vm_or_knowledge_direct_action_logit_path_active": false,
+    "coarse_registered_cells_are_exact_causal_matches": false,
+    "natural_selection_claim_authorized": false,
+    "ecological_fitness_claim_authorized": false,
+    "cognitive_intent_claim_authorized": false,
+    "next_boundary": "T25 audit the dominant T24 component with exact registered state intervention or matched-state replay under unchanged panels and controls"
+  },
+  "per_seed": [
+    {
+      "seed": 13801,
+      "source_panel": "t21-reference",
+      "shared_checkpoint_sha256": "30da08ff75436063f2e5570ab9b53bb58c08f4259138929d122be2550e96079c",
+      "all_arms_turnover_ready": true,
+      "subject_vm_logit_nonzero_count": 0,
+      "knowledge_logit_nonzero_count": 0,
+      "groups": {
+        "low": {
+          "dominant_registered_component": "common_state_lineage_composition",
+          "sampled_intent_rate_difference": -0.006830681537138894,
+          "mean_reproduction_probability_difference": -0.0070351733002723404,
+          "categorical_sampling_residual_difference": 0.00020449176313344641,
+          "probability_direction_matches_sampled_intent": true,
+          "lineage_state_physical_common_support": 0.5083440308087291,
+          "lineage_state_equalized_common_support": 0.5756880733944955,
+          "within_registered_lineage_state_propensity_component": 5.9424894205978265e-05
+        },
+        "high": {
+          "dominant_registered_component": "exclusive_state_support",
+          "sampled_intent_rate_difference": -0.0014561415731902672,
+          "mean_reproduction_probability_difference": -0.010602785306026818,
+          "categorical_sampling_residual_difference": 0.009146643732836551,
+          "probability_direction_matches_sampled_intent": true,
+          "lineage_state_physical_common_support": 0.5870967741935483,
+          "lineage_state_equalized_common_support": 0.5896328293736501,
+          "within_registered_lineage_state_propensity_component": 1.14646844265961e-05
+        }
+      }
+    },
+    {
+      "seed": 13802,
+      "source_panel": "t21-reference",
+      "shared_checkpoint_sha256": "78afaa3c62552ab1ff8f865e04fa86011b41229c134d5afda3813bdbb0cddd5c",
+      "all_arms_turnover_ready": true,
+      "subject_vm_logit_nonzero_count": 0,
+      "knowledge_logit_nonzero_count": 0,
+      "groups": {
+        "low": {
+          "dominant_registered_component": "categorical_sampling_residual",
+          "sampled_intent_rate_difference": -0.01409459733059229,
+          "mean_reproduction_probability_difference": -0.0036754238009232137,
+          "categorical_sampling_residual_difference": -0.010419173529669076,
+          "probability_direction_matches_sampled_intent": true,
+          "lineage_state_physical_common_support": 0.47736298649722003,
+          "lineage_state_equalized_common_support": 0.5549019607843138,
+          "within_registered_lineage_state_propensity_component": -0.00023079850284674427
+        },
+        "high": {
+          "dominant_registered_component": "common_state_lineage_composition",
+          "sampled_intent_rate_difference": -0.022803484150706196,
+          "mean_reproduction_probability_difference": -0.015933518571500688,
+          "categorical_sampling_residual_difference": -0.006869965579205509,
+          "probability_direction_matches_sampled_intent": true,
+          "lineage_state_physical_common_support": 0.637956204379562,
+          "lineage_state_equalized_common_support": 0.7768014059753954,
+          "within_registered_lineage_state_propensity_component": -9.858755025110063e-05
+        }
+      }
+    },
+    {
+      "seed": 13803,
+      "source_panel": "t21-reference",
+      "shared_checkpoint_sha256": "5b78a125d1190d9fef85117b7e9ab9d7390800896254e7cba71459fb07c26273",
+      "all_arms_turnover_ready": true,
+      "subject_vm_logit_nonzero_count": 0,
+      "knowledge_logit_nonzero_count": 0,
+      "groups": {
+        "low": {
+          "dominant_registered_component": "common_state_lineage_composition",
+          "sampled_intent_rate_difference": 0.006215252058270115,
+          "mean_reproduction_probability_difference": 0.0030530171980895915,
+          "categorical_sampling_residual_difference": 0.003162234860180524,
+          "probability_direction_matches_sampled_intent": true,
+          "lineage_state_physical_common_support": 0.6625850340136055,
+          "lineage_state_equalized_common_support": 0.6182728410513142,
+          "within_registered_lineage_state_propensity_component": -0.00041287020966416534
+        },
+        "high": {
+          "dominant_registered_component": "common_state_lineage_composition",
+          "sampled_intent_rate_difference": 0.012438118426680717,
+          "mean_reproduction_probability_difference": 0.01167898112128564,
+          "categorical_sampling_residual_difference": 0.0007591373053950773,
+          "probability_direction_matches_sampled_intent": true,
+          "lineage_state_physical_common_support": 0.691914022517912,
+          "lineage_state_equalized_common_support": 0.5447437011294527,
+          "within_registered_lineage_state_propensity_component": -0.0002589055166602259
+        }
+      }
+    },
+    {
+      "seed": 13901,
+      "source_panel": "t22-independent",
+      "shared_checkpoint_sha256": "e342a51919f14f80b820ab048d479c0a2a7ae0e4e3b306e4346137950259ea12",
+      "all_arms_turnover_ready": true,
+      "subject_vm_logit_nonzero_count": 0,
+      "knowledge_logit_nonzero_count": 0,
+      "groups": {
+        "low": {
+          "dominant_registered_component": "categorical_sampling_residual",
+          "sampled_intent_rate_difference": -0.0037966420047185895,
+          "mean_reproduction_probability_difference": 0.016666532807343204,
+          "categorical_sampling_residual_difference": -0.020463174812061793,
+          "probability_direction_matches_sampled_intent": false,
+          "lineage_state_physical_common_support": 0.6023489932885906,
+          "lineage_state_equalized_common_support": 0.5853242320819113,
+          "within_registered_lineage_state_propensity_component": -0.0006870779279693505
+        },
+        "high": {
+          "dominant_registered_component": "common_state_lineage_composition",
+          "sampled_intent_rate_difference": 0.02291655484389836,
+          "mean_reproduction_probability_difference": 0.020159761517028973,
+          "categorical_sampling_residual_difference": 0.002756793326869386,
+          "probability_direction_matches_sampled_intent": true,
+          "lineage_state_physical_common_support": 0.6097023153252481,
+          "lineage_state_equalized_common_support": 0.4676775738228252,
+          "within_registered_lineage_state_propensity_component": -3.6777738237405814e-05
+        }
+      }
+    },
+    {
+      "seed": 13902,
+      "source_panel": "t22-independent",
+      "shared_checkpoint_sha256": "2fad4f9a9fe0f1428013f3d992726187741da2c955b8d827b42b68330233d20f",
+      "all_arms_turnover_ready": true,
+      "subject_vm_logit_nonzero_count": 0,
+      "knowledge_logit_nonzero_count": 0,
+      "groups": {
+        "low": {
+          "dominant_registered_component": "exclusive_state_support",
+          "sampled_intent_rate_difference": -0.002600483008452642,
+          "mean_reproduction_probability_difference": -0.00697780731247645,
+          "categorical_sampling_residual_difference": 0.004377324304023808,
+          "probability_direction_matches_sampled_intent": true,
+          "lineage_state_physical_common_support": 0.6441176470588236,
+          "lineage_state_equalized_common_support": 0.592375366568915,
+          "within_registered_lineage_state_propensity_component": -4.5854618286483994e-05
+        },
+        "high": {
+          "dominant_registered_component": "categorical_sampling_residual",
+          "sampled_intent_rate_difference": -0.012463419649777763,
+          "mean_reproduction_probability_difference": -0.0047075609136585095,
+          "categorical_sampling_residual_difference": -0.007755858736119253,
+          "probability_direction_matches_sampled_intent": true,
+          "lineage_state_physical_common_support": 0.5883069427527405,
+          "lineage_state_equalized_common_support": 0.638961038961039,
+          "within_registered_lineage_state_propensity_component": -0.0003344126457521326
+        }
+      }
+    },
+    {
+      "seed": 13903,
+      "source_panel": "t22-independent",
+      "shared_checkpoint_sha256": "480b5beefd1d44cd86d71b9915735bb5b99976219a4b9513747077d2168f38b2",
+      "all_arms_turnover_ready": true,
+      "subject_vm_logit_nonzero_count": 0,
+      "knowledge_logit_nonzero_count": 0,
+      "groups": {
+        "low": {
+          "dominant_registered_component": "common_state_lineage_composition",
+          "sampled_intent_rate_difference": -0.013264782054204269,
+          "mean_reproduction_probability_difference": -0.005475547001005145,
+          "categorical_sampling_residual_difference": -0.007789235053199124,
+          "probability_direction_matches_sampled_intent": true,
+          "lineage_state_physical_common_support": 0.4078869923484403,
+          "lineage_state_equalized_common_support": 0.5182534001431639,
+          "within_registered_lineage_state_propensity_component": 6.864544590013125e-05
+        },
+        "high": {
+          "dominant_registered_component": "exclusive_state_support",
+          "sampled_intent_rate_difference": -0.020436374020040504,
+          "mean_reproduction_probability_difference": -0.013844721002492053,
+          "categorical_sampling_residual_difference": -0.006591653017548452,
+          "probability_direction_matches_sampled_intent": true,
+          "lineage_state_physical_common_support": 0.5485436893203883,
+          "lineage_state_equalized_common_support": 0.6042780748663101,
+          "within_registered_lineage_state_propensity_component": 0.00011388553744959374
+        }
+      }
+    }
+  ]
+}

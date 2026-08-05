@@ -1,0 +1,23 @@
+{
+  "schema": "se-study-definition-v1",
+  "study_id": "d1z_subject_vm_thought_event_t17_independent_source_replication_v1",
+  "title": "Subject VM ThoughtEvent T17 independent-source recall-cost boundary replication",
+  "status": "formal-independent-source-replication",
+  "scientific_stage": "thought-event-t17-independent-source-cost-boundary-replication",
+  "authorization": {
+    "new_independent_seed_panel": [13801, 13802, 13803],
+    "prior_t16_seed_panel_excluded": [13701, 13702, 13703],
+    "branch_ticks": 480,
+    "checkpoints": [120, 240, 360, 480],
+    "initial_population": 128,
+    "replication_scales": [0.000015625, 0.00003125],
+    "same_t14_health_thresholds": true,
+    "shared_checkpoint_per_source": true,
+    "identity_zero_content_no_recall_equal_cost_controls": true,
+    "mutation_after_branch": false,
+    "scale_added_after_observation": false,
+    "seed_replacement_after_observation": false,
+    "natural_selection_claim": false,
+    "cognitive_value_claim": false
+  }
+}

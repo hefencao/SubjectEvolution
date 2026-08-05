@@ -1,0 +1,30 @@
+{
+  "schema": "se-study-definition-v1",
+  "study_id": "d1z_subject_vm_thought_event_t22_independent_demographic_replication_v1",
+  "title": "Subject VM ThoughtEvent T22 independent demographic mechanism replication",
+  "status": "formal-independent-source-demographic-replication",
+  "scientific_stage": "thought-event-t22-independent-demographic-replication",
+  "authorization": {
+    "seed_panel": [13901, 13902, 13903],
+    "independent_of_t21_sources": true,
+    "t21_reference_sources": [13801, 13802, 13803],
+    "branch_ticks": 480,
+    "observation_ticks": [40, 80, 120, 160, 200, 240, 280, 320, 360, 400, 440, 480],
+    "health_checkpoints": [120, 240, 360, 480],
+    "replicated_safe_scale": 0.0000078125,
+    "shared_checkpoint_per_source": true,
+    "five_arm_controls_unchanged": true,
+    "birth_source": "committed BirthAllocationPlan",
+    "death_source": "committed DeathEventPlan",
+    "mechanism_class_replication_not_seedwise_numeric_matching": true,
+    "birth_driven_class_required": true,
+    "survival_driven_class_required": true,
+    "source_specific_heterogeneity_required": true,
+    "low_cost_lineage_expansion_required": true,
+    "high_cost_lineage_extinction_required": true,
+    "mutation_after_branch": false,
+    "natural_selection_claim": false,
+    "ecological_fitness_claim": false,
+    "cognitive_value_claim": false
+  }
+}

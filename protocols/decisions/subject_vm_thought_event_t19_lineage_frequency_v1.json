@@ -1,0 +1,48 @@
+{
+  "schema": "se-subject-vm-thought-event-t19-lineage-frequency-decision-v1",
+  "project_version": "0.182.0",
+  "task_type": "BRANCH-EXP",
+  "status": "t19-lineage-frequency-response-not-qualified",
+  "study_definition": "studies/d1z_subject_vm_thought_event_t19_lineage_frequency_v1/study.json",
+  "formal_assessment_fixture": "tests/fixtures/thought_event_t19_lineage_frequency.json",
+  "assessment_sha256": "543f1f7a908894b253002d6fba7639ec1c3d10ec41614c5f55eb6d12624d3aab",
+  "study_sha256": "48d48a548841dcfcd3db8acce89a0048b25eedb3a2f2a9d3ebc46d19dc7b50aa",
+  "seed_count": 3,
+  "shared_sources": [13801, 13802, 13803],
+  "replicated_safe_scale": 0.0000078125,
+  "branch_ticks": 480,
+  "phenotypes": ["disabled", "low", "medium", "high-cross-region"],
+  "founder_count_per_phenotype": 32,
+  "controls": {
+    "accounting_only": true,
+    "physical_heterogeneous": true,
+    "zero_content_equal_cost": true,
+    "no_recall_cost_matched_study_only": true,
+    "physical_equalized_total_cost_study_only": true,
+    "all_arms_turnover_ready": true,
+    "content_and_no_recall_world_state_exact": true,
+    "equal_total_debit_exact": true,
+    "branch_mutation_enabled": false
+  },
+  "response": {
+    "final_direction_complete_seed_count": 3,
+    "required_direction_seed_count": 2,
+    "repeated_checkpoint_support_in_every_seed": false,
+    "final_mean_structure_cost_physical_minus_accounting_median": -0.4172616214501037,
+    "final_mean_structure_cost_physical_minus_equalized_median": -1.5466915135918615,
+    "final_low_cost_frequency_physical_minus_accounting_median": 0.03616919009853403,
+    "final_low_cost_frequency_physical_minus_equalized_median": 0.024994823557251356,
+    "cost_response_slope_vs_accounting_median": -0.00058769242457761,
+    "cost_response_slope_vs_equalized_median": -0.00217843875153783,
+    "experimental_physical_cost_mediated_response_qualified": false
+  },
+  "interpretation": {
+    "final_tick_direction_consistent": true,
+    "temporal_repetition_qualified": false,
+    "natural_selection_claim_authorized": false,
+    "ecological_fitness_claim_authorized": false,
+    "cognitive_advantage_claim_authorized": false,
+    "lineage_frequency_selection_claim_authorized": false,
+    "next_boundary": "T20 pre-registered temporal-onset and frequency-trajectory audit at the same safe scale, source panel and health gate"
+  }
+}

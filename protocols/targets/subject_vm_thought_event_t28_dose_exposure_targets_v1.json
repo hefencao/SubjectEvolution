@@ -1,0 +1,116 @@
+{
+  "schema": "se-subject-vm-thought-event-t28-dose-exposure-targets-v1",
+  "source_project_version": "0.190.0",
+  "source_t27_study_sha256": "4d77f6d07574a009d6c8c79268baf98975fcbdb14f727f524805a3ab0afe1a1e",
+  "source_t27_assessment_sha256": "73f0ba5b827534abbf15b4ec66703552dd28c5adddb64faa4fa5626e271ca740",
+  "source_t27_target_registry_sha256": "2af8a05bc7b20f8cced88f11fdbfff2ab5311a51e664a32abe15721cdcfac62f",
+  "strategy_component": "reproduce-action-row",
+  "dose_panel_l2": [
+    0.08,
+    0.16,
+    0.24,
+    0.32,
+    0.4
+  ],
+  "global_feasible_l2_lower_bound": 0.43695935280443726,
+  "source_feasible_l2_bounds": {
+    "13801": 0.5497786296072718,
+    "13802": 0.43695935280443726,
+    "13803": 0.5728888558040243,
+    "13901": 0.7186807910044822,
+    "13902": 0.7108261664613572,
+    "13903": 1.1615211414646194
+  },
+  "intervention_branch_ticks": [
+    1,
+    120
+  ],
+  "followup_branch_ticks": [],
+  "target_selection_uses_t28_outcomes": false,
+  "dose_selection_uses_t28_outcomes": false,
+  "equal_dose_control": "deterministic orthogonal direction in the same REPRODUCE row with identical realized L2 dose",
+  "transient_policy_time_only": true,
+  "genotype_writeback": false,
+  "offspring_inheritance": false,
+  "targets": [
+    {
+      "seed": 13801,
+      "source_panel": "t21-reference",
+      "selected_group": "high",
+      "phenotypes": [
+        "high-cross-region",
+        "medium"
+      ],
+      "anchor_lineage_id": 97,
+      "strategy_donor_lineage_id": 68,
+      "t26_reproduce_row_mean_absolute_response": 0.07514983436511782,
+      "selection_rule": "select low/high group with larger frozen T26 REPRODUCE-row mean absolute response; tie by group name"
+    },
+    {
+      "seed": 13802,
+      "source_panel": "t21-reference",
+      "selected_group": "high",
+      "phenotypes": [
+        "high-cross-region",
+        "medium"
+      ],
+      "anchor_lineage_id": 112,
+      "strategy_donor_lineage_id": 118,
+      "t26_reproduce_row_mean_absolute_response": 0.028528088008566467,
+      "selection_rule": "select low/high group with larger frozen T26 REPRODUCE-row mean absolute response; tie by group name"
+    },
+    {
+      "seed": 13803,
+      "source_panel": "t21-reference",
+      "selected_group": "low",
+      "phenotypes": [
+        "disabled",
+        "low"
+      ],
+      "anchor_lineage_id": 29,
+      "strategy_donor_lineage_id": 44,
+      "t26_reproduce_row_mean_absolute_response": 0.048659175369967854,
+      "selection_rule": "select low/high group with larger frozen T26 REPRODUCE-row mean absolute response; tie by group name"
+    },
+    {
+      "seed": 13901,
+      "source_panel": "t22-independent",
+      "selected_group": "high",
+      "phenotypes": [
+        "high-cross-region",
+        "medium"
+      ],
+      "anchor_lineage_id": 122,
+      "strategy_donor_lineage_id": 79,
+      "t26_reproduce_row_mean_absolute_response": 0.015029609650188073,
+      "selection_rule": "select low/high group with larger frozen T26 REPRODUCE-row mean absolute response; tie by group name"
+    },
+    {
+      "seed": 13902,
+      "source_panel": "t22-independent",
+      "selected_group": "high",
+      "phenotypes": [
+        "high-cross-region",
+        "medium"
+      ],
+      "anchor_lineage_id": 104,
+      "strategy_donor_lineage_id": 116,
+      "t26_reproduce_row_mean_absolute_response": 0.019120250672840802,
+      "selection_rule": "select low/high group with larger frozen T26 REPRODUCE-row mean absolute response; tie by group name"
+    },
+    {
+      "seed": 13903,
+      "source_panel": "t22-independent",
+      "selected_group": "high",
+      "phenotypes": [
+        "high-cross-region",
+        "medium"
+      ],
+      "anchor_lineage_id": 126,
+      "strategy_donor_lineage_id": 78,
+      "t26_reproduce_row_mean_absolute_response": 0.06441796767576677,
+      "selection_rule": "select low/high group with larger frozen T26 REPRODUCE-row mean absolute response; tie by group name"
+    }
+  ],
+  "registry_sha256": "cbc286716d6394616e2d09d0969838c536d622cf03af0595122911f9b4c0001a"
+}

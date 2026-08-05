@@ -1,0 +1,23 @@
+{
+  "schema": "se-study-definition-v1",
+  "study_id": "d1z_subject_vm_thought_event_t14_turnover_v1",
+  "title": "Subject VM ThoughtEvent T14 shared-source turnover qualification under physical recall cost",
+  "status": "frozen-qualification-failed-three-source-audit",
+  "scientific_stage": "thought-event-t14-turnover-qualification",
+  "authorization": {
+    "new_independent_seed_panel": [13701, 13702, 13703],
+    "real_simulation_birth_death_turnover": true,
+    "branch_ticks": 480,
+    "shared_source_checkpoint_per_seed": true,
+    "d1n_derived_turnover_substrate_requalified": true,
+    "physical_cost_conversion_frozen_from_t13": 0.0005,
+    "zero_content_equal_cost_control": true,
+    "no_recall_counterfactual_cost_match_study_only": true,
+    "mutation_after_branch": false,
+    "health_thresholds_changed_after_observation": false,
+    "seed_replacement_after_observation": false,
+    "natural_selection_claim": false,
+    "ecological_fitness_claim": false,
+    "cognitive_value_claim": false
+  }
+}

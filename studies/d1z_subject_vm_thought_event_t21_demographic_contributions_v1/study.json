@@ -1,0 +1,24 @@
+{
+  "schema": "se-study-definition-v1",
+  "study_id": "d1z_subject_vm_thought_event_t21_demographic_contributions_v1",
+  "title": "Subject VM ThoughtEvent T21 phenotype-specific demographic contribution audit",
+  "status": "formal-lifecycle-flow-decomposition",
+  "scientific_stage": "thought-event-t21-demographic-contributions",
+  "authorization": {
+    "seed_panel": [13801, 13802, 13803],
+    "branch_ticks": 480,
+    "observation_ticks": [40, 80, 120, 160, 200, 240, 280, 320, 360, 400, 440, 480],
+    "health_checkpoints": [120, 240, 360, 480],
+    "replicated_safe_scale": 0.0000078125,
+    "shared_checkpoint_per_source": true,
+    "five_arm_controls_unchanged": true,
+    "birth_source": "committed BirthAllocationPlan",
+    "death_source": "committed DeathEventPlan",
+    "founder_descendant_deaths_separated": true,
+    "lineage_extinction_expansion_recorded": true,
+    "mutation_after_branch": false,
+    "natural_selection_claim": false,
+    "ecological_fitness_claim": false,
+    "cognitive_value_claim": false
+  }
+}

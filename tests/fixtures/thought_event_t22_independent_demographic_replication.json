@@ -1,0 +1,1764 @@
+{
+  "schema": "se-subject-vm-thought-event-t22-independent-demographic-replication-assessment-v1",
+  "project_version": "0.185.0",
+  "study_report": "study_report.json",
+  "study_sha256": "7fdc1cc47ba9a0c6cf960dc2032f00f7d68e65e15559687387e55404ad32a53d",
+  "seed_count": 3,
+  "seeds": [
+    13901,
+    13902,
+    13903
+  ],
+  "passed": false,
+  "status": "t22-independent-demographic-mechanism-replication-not-qualified",
+  "turnover_and_control_contract": {
+    "all_arms_ready_in_all_sources": true,
+    "content_and_no_recall_controls_exact": true,
+    "equal_total_cost_control_exact": true,
+    "replicated_safe_scale": 7.8125e-06,
+    "branch_mutation_enabled": false
+  },
+  "demographic_accounting_contract": {
+    "population_reconstruction_exact_in_all_arms": true,
+    "all_sources_have_direction_transitions": true,
+    "all_direction_transitions_have_measured_flow_differences": true,
+    "founder_and_descendant_deaths_separated": true,
+    "lineage_extinction_and_expansion_recorded": true
+  },
+  "independent_replication_contract": {
+    "independent_of_t21_sources": true,
+    "birth_driven_class_replicated": true,
+    "survival_driven_class_replicated": false,
+    "source_specific_heterogeneity_replicated": true,
+    "t21_accounting_class_recurrence": true,
+    "t21_equalized_class_recurrence": false,
+    "low_cost_lineage_expansion_replicated": true,
+    "high_cost_lineage_extinction_replicated": true,
+    "seedwise_numeric_matching_required": false
+  },
+  "cross_source_summary": {
+    "transition_count_range": {
+      "min": 3.0,
+      "median": 4.0,
+      "max": 7.0
+    },
+    "final_dominant_flow_vs_accounting": [
+      "high_birth_suppression",
+      "low_birth_advantage",
+      "high_birth_suppression"
+    ],
+    "final_dominant_flow_vs_equalized": [
+      "high_birth_suppression",
+      "high_birth_suppression",
+      "high_birth_suppression"
+    ],
+    "observed_mechanism_classes": [
+      "high_birth_suppression",
+      "low_birth_advantage"
+    ],
+    "low_cost_expanded_lineage_delta_vs_equalized": [
+      -2,
+      1,
+      2
+    ],
+    "high_cost_extinct_lineage_delta_vs_equalized": [
+      1,
+      -1,
+      0
+    ],
+    "one_universal_demographic_mechanism_observed": false
+  },
+  "per_seed": [
+    {
+      "seed": 13901,
+      "shared_checkpoint_sha256": "c46a45360d62b08693541bb8e08245e817f93fac368faceae4c31dc7d21de3d4",
+      "all_arms_turnover_ready": true,
+      "health_ready_by_arm": {
+        "accounting-only": true,
+        "physical-heterogeneous": true,
+        "zero-content-equal-cost-control": true,
+        "no-recall-cost-matched-control": true,
+        "physical-equalized-total-cost-control": true
+      },
+      "content_and_no_recall_controls_exact": true,
+      "equal_total_cost_control_exact": true,
+      "population_flow_reconstruction_exact": true,
+      "phenotype_structure_cost_units": {
+        "disabled": 0,
+        "low": 14,
+        "medium": 21,
+        "high-cross-region": 37
+      },
+      "trajectory": [
+        {
+          "branch_tick": 40,
+          "complete_direction": false,
+          "direction_vs_accounting": false,
+          "direction_vs_equalized": false,
+          "flow_vs_accounting": {
+            "low_birth_advantage": -1,
+            "low_survival_advantage": 0,
+            "high_birth_suppression": 0,
+            "high_mortality_excess": 0,
+            "low_net_growth_advantage": -1,
+            "high_net_growth_deficit": 0
+          },
+          "flow_vs_equalized": {
+            "low_birth_advantage": 0,
+            "low_survival_advantage": 0,
+            "high_birth_suppression": 0,
+            "high_mortality_excess": 0,
+            "low_net_growth_advantage": 0,
+            "high_net_growth_deficit": 0
+          },
+          "dominant_flow_vs_accounting": "low_birth_advantage",
+          "dominant_flow_vs_equalized": "low_survival_advantage",
+          "physical_low_births": 10,
+          "physical_low_deaths": 0,
+          "physical_high_births": 10,
+          "physical_high_deaths": 0,
+          "physical_low_living_lineages": 64,
+          "physical_high_living_lineages": 64,
+          "physical_low_expanded_lineages": 10,
+          "physical_high_expanded_lineages": 10,
+          "physical_low_extinct_lineages": 0,
+          "physical_high_extinct_lineages": 0
+        },
+        {
+          "branch_tick": 80,
+          "complete_direction": false,
+          "direction_vs_accounting": false,
+          "direction_vs_equalized": false,
+          "flow_vs_accounting": {
+            "low_birth_advantage": 1,
+            "low_survival_advantage": 0,
+            "high_birth_suppression": 0,
+            "high_mortality_excess": -1,
+            "low_net_growth_advantage": 1,
+            "high_net_growth_deficit": -1
+          },
+          "flow_vs_equalized": {
+            "low_birth_advantage": 0,
+            "low_survival_advantage": 0,
+            "high_birth_suppression": 0,
+            "high_mortality_excess": 0,
+            "low_net_growth_advantage": 0,
+            "high_net_growth_deficit": 0
+          },
+          "dominant_flow_vs_accounting": "low_birth_advantage",
+          "dominant_flow_vs_equalized": "low_survival_advantage",
+          "physical_low_births": 23,
+          "physical_low_deaths": 1,
+          "physical_high_births": 29,
+          "physical_high_deaths": 0,
+          "physical_low_living_lineages": 64,
+          "physical_high_living_lineages": 64,
+          "physical_low_expanded_lineages": 31,
+          "physical_high_expanded_lineages": 39,
+          "physical_low_extinct_lineages": 0,
+          "physical_high_extinct_lineages": 0
+        },
+        {
+          "branch_tick": 120,
+          "complete_direction": true,
+          "direction_vs_accounting": true,
+          "direction_vs_equalized": true,
+          "flow_vs_accounting": {
+            "low_birth_advantage": 0,
+            "low_survival_advantage": 3,
+            "high_birth_suppression": 5,
+            "high_mortality_excess": 4,
+            "low_net_growth_advantage": 3,
+            "high_net_growth_deficit": 9
+          },
+          "flow_vs_equalized": {
+            "low_birth_advantage": 0,
+            "low_survival_advantage": 2,
+            "high_birth_suppression": -1,
+            "high_mortality_excess": 1,
+            "low_net_growth_advantage": 2,
+            "high_net_growth_deficit": 0
+          },
+          "dominant_flow_vs_accounting": "high_birth_suppression",
+          "dominant_flow_vs_equalized": "low_survival_advantage",
+          "physical_low_births": 9,
+          "physical_low_deaths": 2,
+          "physical_high_births": 9,
+          "physical_high_deaths": 7,
+          "physical_low_living_lineages": 64,
+          "physical_high_living_lineages": 64,
+          "physical_low_expanded_lineages": 33,
+          "physical_high_expanded_lineages": 37,
+          "physical_low_extinct_lineages": 0,
+          "physical_high_extinct_lineages": 0
+        },
+        {
+          "branch_tick": 160,
+          "complete_direction": false,
+          "direction_vs_accounting": true,
+          "direction_vs_equalized": false,
+          "flow_vs_accounting": {
+            "low_birth_advantage": -4,
+            "low_survival_advantage": 1,
+            "high_birth_suppression": 1,
+            "high_mortality_excess": 0,
+            "low_net_growth_advantage": -3,
+            "high_net_growth_deficit": 1
+          },
+          "flow_vs_equalized": {
+            "low_birth_advantage": 0,
+            "low_survival_advantage": -3,
+            "high_birth_suppression": 2,
+            "high_mortality_excess": -3,
+            "low_net_growth_advantage": -3,
+            "high_net_growth_deficit": -1
+          },
+          "dominant_flow_vs_accounting": "low_birth_advantage",
+          "dominant_flow_vs_equalized": "low_survival_advantage",
+          "physical_low_births": 4,
+          "physical_low_deaths": 13,
+          "physical_high_births": 7,
+          "physical_high_deaths": 7,
+          "physical_low_living_lineages": 58,
+          "physical_high_living_lineages": 60,
+          "physical_low_expanded_lineages": 27,
+          "physical_high_expanded_lineages": 37,
+          "physical_low_extinct_lineages": 6,
+          "physical_high_extinct_lineages": 4
+        },
+        {
+          "branch_tick": 200,
+          "complete_direction": true,
+          "direction_vs_accounting": true,
+          "direction_vs_equalized": true,
+          "flow_vs_accounting": {
+            "low_birth_advantage": 6,
+            "low_survival_advantage": -2,
+            "high_birth_suppression": -1,
+            "high_mortality_excess": -3,
+            "low_net_growth_advantage": 4,
+            "high_net_growth_deficit": -4
+          },
+          "flow_vs_equalized": {
+            "low_birth_advantage": 3,
+            "low_survival_advantage": 0,
+            "high_birth_suppression": -1,
+            "high_mortality_excess": 0,
+            "low_net_growth_advantage": 3,
+            "high_net_growth_deficit": -1
+          },
+          "dominant_flow_vs_accounting": "low_birth_advantage",
+          "dominant_flow_vs_equalized": "low_birth_advantage",
+          "physical_low_births": 9,
+          "physical_low_deaths": 9,
+          "physical_high_births": 5,
+          "physical_high_deaths": 9,
+          "physical_low_living_lineages": 52,
+          "physical_high_living_lineages": 55,
+          "physical_low_expanded_lineages": 25,
+          "physical_high_expanded_lineages": 36,
+          "physical_low_extinct_lineages": 12,
+          "physical_high_extinct_lineages": 9
+        },
+        {
+          "branch_tick": 240,
+          "complete_direction": true,
+          "direction_vs_accounting": true,
+          "direction_vs_equalized": true,
+          "flow_vs_accounting": {
+            "low_birth_advantage": 2,
+            "low_survival_advantage": -1,
+            "high_birth_suppression": 1,
+            "high_mortality_excess": 3,
+            "low_net_growth_advantage": 1,
+            "high_net_growth_deficit": 4
+          },
+          "flow_vs_equalized": {
+            "low_birth_advantage": 4,
+            "low_survival_advantage": -3,
+            "high_birth_suppression": 0,
+            "high_mortality_excess": -1,
+            "low_net_growth_advantage": 1,
+            "high_net_growth_deficit": -1
+          },
+          "dominant_flow_vs_accounting": "high_mortality_excess",
+          "dominant_flow_vs_equalized": "low_birth_advantage",
+          "physical_low_births": 6,
+          "physical_low_deaths": 13,
+          "physical_high_births": 4,
+          "physical_high_deaths": 11,
+          "physical_low_living_lineages": 45,
+          "physical_high_living_lineages": 50,
+          "physical_low_expanded_lineages": 22,
+          "physical_high_expanded_lineages": 31,
+          "physical_low_extinct_lineages": 19,
+          "physical_high_extinct_lineages": 14
+        },
+        {
+          "branch_tick": 280,
+          "complete_direction": false,
+          "direction_vs_accounting": true,
+          "direction_vs_equalized": false,
+          "flow_vs_accounting": {
+            "low_birth_advantage": -5,
+            "low_survival_advantage": -4,
+            "high_birth_suppression": -1,
+            "high_mortality_excess": -3,
+            "low_net_growth_advantage": -9,
+            "high_net_growth_deficit": -4
+          },
+          "flow_vs_equalized": {
+            "low_birth_advantage": -2,
+            "low_survival_advantage": 0,
+            "high_birth_suppression": -2,
+            "high_mortality_excess": 1,
+            "low_net_growth_advantage": -2,
+            "high_net_growth_deficit": -1
+          },
+          "dominant_flow_vs_accounting": "low_birth_advantage",
+          "dominant_flow_vs_equalized": "low_birth_advantage",
+          "physical_low_births": 0,
+          "physical_low_deaths": 8,
+          "physical_high_births": 5,
+          "physical_high_deaths": 10,
+          "physical_low_living_lineages": 41,
+          "physical_high_living_lineages": 48,
+          "physical_low_expanded_lineages": 21,
+          "physical_high_expanded_lineages": 26,
+          "physical_low_extinct_lineages": 23,
+          "physical_high_extinct_lineages": 16
+        },
+        {
+          "branch_tick": 320,
+          "complete_direction": true,
+          "direction_vs_accounting": true,
+          "direction_vs_equalized": true,
+          "flow_vs_accounting": {
+            "low_birth_advantage": 1,
+            "low_survival_advantage": -2,
+            "high_birth_suppression": 3,
+            "high_mortality_excess": 6,
+            "low_net_growth_advantage": -1,
+            "high_net_growth_deficit": 9
+          },
+          "flow_vs_equalized": {
+            "low_birth_advantage": -1,
+            "low_survival_advantage": 1,
+            "high_birth_suppression": 2,
+            "high_mortality_excess": 7,
+            "low_net_growth_advantage": 0,
+            "high_net_growth_deficit": 9
+          },
+          "dominant_flow_vs_accounting": "high_mortality_excess",
+          "dominant_flow_vs_equalized": "high_mortality_excess",
+          "physical_low_births": 2,
+          "physical_low_deaths": 11,
+          "physical_high_births": 3,
+          "physical_high_deaths": 11,
+          "physical_low_living_lineages": 36,
+          "physical_high_living_lineages": 41,
+          "physical_low_expanded_lineages": 18,
+          "physical_high_expanded_lineages": 23,
+          "physical_low_extinct_lineages": 28,
+          "physical_high_extinct_lineages": 23
+        },
+        {
+          "branch_tick": 360,
+          "complete_direction": false,
+          "direction_vs_accounting": true,
+          "direction_vs_equalized": false,
+          "flow_vs_accounting": {
+            "low_birth_advantage": -3,
+            "low_survival_advantage": 4,
+            "high_birth_suppression": -2,
+            "high_mortality_excess": 4,
+            "low_net_growth_advantage": 1,
+            "high_net_growth_deficit": 2
+          },
+          "flow_vs_equalized": {
+            "low_birth_advantage": -5,
+            "low_survival_advantage": 1,
+            "high_birth_suppression": -3,
+            "high_mortality_excess": -6,
+            "low_net_growth_advantage": -4,
+            "high_net_growth_deficit": -9
+          },
+          "dominant_flow_vs_accounting": "low_survival_advantage",
+          "dominant_flow_vs_equalized": "high_mortality_excess",
+          "physical_low_births": 1,
+          "physical_low_deaths": 4,
+          "physical_high_births": 6,
+          "physical_high_deaths": 8,
+          "physical_low_living_lineages": 33,
+          "physical_high_living_lineages": 37,
+          "physical_low_expanded_lineages": 17,
+          "physical_high_expanded_lineages": 20,
+          "physical_low_extinct_lineages": 31,
+          "physical_high_extinct_lineages": 27
+        },
+        {
+          "branch_tick": 400,
+          "complete_direction": true,
+          "direction_vs_accounting": true,
+          "direction_vs_equalized": true,
+          "flow_vs_accounting": {
+            "low_birth_advantage": -1,
+            "low_survival_advantage": 0,
+            "high_birth_suppression": 2,
+            "high_mortality_excess": -3,
+            "low_net_growth_advantage": -1,
+            "high_net_growth_deficit": -1
+          },
+          "flow_vs_equalized": {
+            "low_birth_advantage": 1,
+            "low_survival_advantage": 3,
+            "high_birth_suppression": 6,
+            "high_mortality_excess": 3,
+            "low_net_growth_advantage": 4,
+            "high_net_growth_deficit": 9
+          },
+          "dominant_flow_vs_accounting": "high_mortality_excess",
+          "dominant_flow_vs_equalized": "high_birth_suppression",
+          "physical_low_births": 3,
+          "physical_low_deaths": 3,
+          "physical_high_births": 4,
+          "physical_high_deaths": 8,
+          "physical_low_living_lineages": 31,
+          "physical_high_living_lineages": 32,
+          "physical_low_expanded_lineages": 17,
+          "physical_high_expanded_lineages": 19,
+          "physical_low_extinct_lineages": 33,
+          "physical_high_extinct_lineages": 32
+        },
+        {
+          "branch_tick": 440,
+          "complete_direction": true,
+          "direction_vs_accounting": true,
+          "direction_vs_equalized": true,
+          "flow_vs_accounting": {
+            "low_birth_advantage": -1,
+            "low_survival_advantage": -1,
+            "high_birth_suppression": 5,
+            "high_mortality_excess": -1,
+            "low_net_growth_advantage": -2,
+            "high_net_growth_deficit": 4
+          },
+          "flow_vs_equalized": {
+            "low_birth_advantage": 0,
+            "low_survival_advantage": -1,
+            "high_birth_suppression": -1,
+            "high_mortality_excess": 1,
+            "low_net_growth_advantage": -1,
+            "high_net_growth_deficit": 0
+          },
+          "dominant_flow_vs_accounting": "high_birth_suppression",
+          "dominant_flow_vs_equalized": "low_survival_advantage",
+          "physical_low_births": 3,
+          "physical_low_deaths": 3,
+          "physical_high_births": 7,
+          "physical_high_deaths": 5,
+          "physical_low_living_lineages": 30,
+          "physical_high_living_lineages": 29,
+          "physical_low_expanded_lineages": 16,
+          "physical_high_expanded_lineages": 17,
+          "physical_low_extinct_lineages": 34,
+          "physical_high_extinct_lineages": 35
+        },
+        {
+          "branch_tick": 480,
+          "complete_direction": true,
+          "direction_vs_accounting": true,
+          "direction_vs_equalized": true,
+          "flow_vs_accounting": {
+            "low_birth_advantage": -3,
+            "low_survival_advantage": -1,
+            "high_birth_suppression": 7,
+            "high_mortality_excess": 1,
+            "low_net_growth_advantage": -4,
+            "high_net_growth_deficit": 8
+          },
+          "flow_vs_equalized": {
+            "low_birth_advantage": -1,
+            "low_survival_advantage": -1,
+            "high_birth_suppression": 4,
+            "high_mortality_excess": -3,
+            "low_net_growth_advantage": -2,
+            "high_net_growth_deficit": 1
+          },
+          "dominant_flow_vs_accounting": "high_birth_suppression",
+          "dominant_flow_vs_equalized": "high_birth_suppression",
+          "physical_low_births": 3,
+          "physical_low_deaths": 3,
+          "physical_high_births": 2,
+          "physical_high_deaths": 2,
+          "physical_low_living_lineages": 29,
+          "physical_high_living_lineages": 27,
+          "physical_low_expanded_lineages": 14,
+          "physical_high_expanded_lineages": 17,
+          "physical_low_extinct_lineages": 35,
+          "physical_high_extinct_lineages": 37
+        }
+      ],
+      "complete_direction_transition_count": 7,
+      "transition_intervals": [
+        {
+          "branch_tick": 120,
+          "from_complete_direction": false,
+          "to_complete_direction": true,
+          "flow_vs_accounting": {
+            "low_birth_advantage": 0,
+            "low_survival_advantage": 3,
+            "high_birth_suppression": 5,
+            "high_mortality_excess": 4,
+            "low_net_growth_advantage": 3,
+            "high_net_growth_deficit": 9
+          },
+          "flow_vs_equalized": {
+            "low_birth_advantage": 0,
+            "low_survival_advantage": 2,
+            "high_birth_suppression": -1,
+            "high_mortality_excess": 1,
+            "low_net_growth_advantage": 2,
+            "high_net_growth_deficit": 0
+          },
+          "dominant_flow_vs_equalized": "low_survival_advantage"
+        },
+        {
+          "branch_tick": 160,
+          "from_complete_direction": true,
+          "to_complete_direction": false,
+          "flow_vs_accounting": {
+            "low_birth_advantage": -4,
+            "low_survival_advantage": 1,
+            "high_birth_suppression": 1,
+            "high_mortality_excess": 0,
+            "low_net_growth_advantage": -3,
+            "high_net_growth_deficit": 1
+          },
+          "flow_vs_equalized": {
+            "low_birth_advantage": 0,
+            "low_survival_advantage": -3,
+            "high_birth_suppression": 2,
+            "high_mortality_excess": -3,
+            "low_net_growth_advantage": -3,
+            "high_net_growth_deficit": -1
+          },
+          "dominant_flow_vs_equalized": "low_survival_advantage"
+        },
+        {
+          "branch_tick": 200,
+          "from_complete_direction": false,
+          "to_complete_direction": true,
+          "flow_vs_accounting": {
+            "low_birth_advantage": 6,
+            "low_survival_advantage": -2,
+            "high_birth_suppression": -1,
+            "high_mortality_excess": -3,
+            "low_net_growth_advantage": 4,
+            "high_net_growth_deficit": -4
+          },
+          "flow_vs_equalized": {
+            "low_birth_advantage": 3,
+            "low_survival_advantage": 0,
+            "high_birth_suppression": -1,
+            "high_mortality_excess": 0,
+            "low_net_growth_advantage": 3,
+            "high_net_growth_deficit": -1
+          },
+          "dominant_flow_vs_equalized": "low_birth_advantage"
+        },
+        {
+          "branch_tick": 280,
+          "from_complete_direction": true,
+          "to_complete_direction": false,
+          "flow_vs_accounting": {
+            "low_birth_advantage": -5,
+            "low_survival_advantage": -4,
+            "high_birth_suppression": -1,
+            "high_mortality_excess": -3,
+            "low_net_growth_advantage": -9,
+            "high_net_growth_deficit": -4
+          },
+          "flow_vs_equalized": {
+            "low_birth_advantage": -2,
+            "low_survival_advantage": 0,
+            "high_birth_suppression": -2,
+            "high_mortality_excess": 1,
+            "low_net_growth_advantage": -2,
+            "high_net_growth_deficit": -1
+          },
+          "dominant_flow_vs_equalized": "low_birth_advantage"
+        },
+        {
+          "branch_tick": 320,
+          "from_complete_direction": false,
+          "to_complete_direction": true,
+          "flow_vs_accounting": {
+            "low_birth_advantage": 1,
+            "low_survival_advantage": -2,
+            "high_birth_suppression": 3,
+            "high_mortality_excess": 6,
+            "low_net_growth_advantage": -1,
+            "high_net_growth_deficit": 9
+          },
+          "flow_vs_equalized": {
+            "low_birth_advantage": -1,
+            "low_survival_advantage": 1,
+            "high_birth_suppression": 2,
+            "high_mortality_excess": 7,
+            "low_net_growth_advantage": 0,
+            "high_net_growth_deficit": 9
+          },
+          "dominant_flow_vs_equalized": "high_mortality_excess"
+        },
+        {
+          "branch_tick": 360,
+          "from_complete_direction": true,
+          "to_complete_direction": false,
+          "flow_vs_accounting": {
+            "low_birth_advantage": -3,
+            "low_survival_advantage": 4,
+            "high_birth_suppression": -2,
+            "high_mortality_excess": 4,
+            "low_net_growth_advantage": 1,
+            "high_net_growth_deficit": 2
+          },
+          "flow_vs_equalized": {
+            "low_birth_advantage": -5,
+            "low_survival_advantage": 1,
+            "high_birth_suppression": -3,
+            "high_mortality_excess": -6,
+            "low_net_growth_advantage": -4,
+            "high_net_growth_deficit": -9
+          },
+          "dominant_flow_vs_equalized": "high_mortality_excess"
+        },
+        {
+          "branch_tick": 400,
+          "from_complete_direction": false,
+          "to_complete_direction": true,
+          "flow_vs_accounting": {
+            "low_birth_advantage": -1,
+            "low_survival_advantage": 0,
+            "high_birth_suppression": 2,
+            "high_mortality_excess": -3,
+            "low_net_growth_advantage": -1,
+            "high_net_growth_deficit": -1
+          },
+          "flow_vs_equalized": {
+            "low_birth_advantage": 1,
+            "low_survival_advantage": 3,
+            "high_birth_suppression": 6,
+            "high_mortality_excess": 3,
+            "low_net_growth_advantage": 4,
+            "high_net_growth_deficit": 9
+          },
+          "dominant_flow_vs_equalized": "high_birth_suppression"
+        }
+      ],
+      "all_transitions_have_observed_demographic_flow_difference": true,
+      "final_cumulative_flow_vs_accounting": {
+        "low_birth_advantage": -8,
+        "low_survival_advantage": -3,
+        "high_birth_suppression": 20,
+        "high_mortality_excess": 7
+      },
+      "final_cumulative_flow_vs_equalized": {
+        "low_birth_advantage": -1,
+        "low_survival_advantage": -1,
+        "high_birth_suppression": 6,
+        "high_mortality_excess": 0
+      },
+      "final_dominant_flow_vs_accounting": "high_birth_suppression",
+      "final_dominant_flow_vs_equalized": "high_birth_suppression",
+      "final_lineage_state": {
+        "physical_low_living_lineages": 29,
+        "equalized_low_living_lineages": 25,
+        "physical_high_extinct_lineages": 37,
+        "equalized_high_extinct_lineages": 36,
+        "physical_low_expanded_lineages": 14,
+        "equalized_low_expanded_lineages": 16
+      }
+    },
+    {
+      "seed": 13902,
+      "shared_checkpoint_sha256": "78ab86ac918ff1af476994d2b8991f03d6b419ab2c0e14faf03331e13aac2e42",
+      "all_arms_turnover_ready": true,
+      "health_ready_by_arm": {
+        "accounting-only": true,
+        "physical-heterogeneous": true,
+        "zero-content-equal-cost-control": true,
+        "no-recall-cost-matched-control": true,
+        "physical-equalized-total-cost-control": true
+      },
+      "content_and_no_recall_controls_exact": true,
+      "equal_total_cost_control_exact": true,
+      "population_flow_reconstruction_exact": true,
+      "phenotype_structure_cost_units": {
+        "disabled": 0,
+        "low": 14,
+        "medium": 21,
+        "high-cross-region": 37
+      },
+      "trajectory": [
+        {
+          "branch_tick": 40,
+          "complete_direction": false,
+          "direction_vs_accounting": false,
+          "direction_vs_equalized": false,
+          "flow_vs_accounting": {
+            "low_birth_advantage": 0,
+            "low_survival_advantage": 0,
+            "high_birth_suppression": 0,
+            "high_mortality_excess": 0,
+            "low_net_growth_advantage": 0,
+            "high_net_growth_deficit": 0
+          },
+          "flow_vs_equalized": {
+            "low_birth_advantage": 0,
+            "low_survival_advantage": 0,
+            "high_birth_suppression": 0,
+            "high_mortality_excess": 0,
+            "low_net_growth_advantage": 0,
+            "high_net_growth_deficit": 0
+          },
+          "dominant_flow_vs_accounting": "low_survival_advantage",
+          "dominant_flow_vs_equalized": "low_survival_advantage",
+          "physical_low_births": 14,
+          "physical_low_deaths": 0,
+          "physical_high_births": 11,
+          "physical_high_deaths": 0,
+          "physical_low_living_lineages": 64,
+          "physical_high_living_lineages": 64,
+          "physical_low_expanded_lineages": 14,
+          "physical_high_expanded_lineages": 11,
+          "physical_low_extinct_lineages": 0,
+          "physical_high_extinct_lineages": 0
+        },
+        {
+          "branch_tick": 80,
+          "complete_direction": true,
+          "direction_vs_accounting": true,
+          "direction_vs_equalized": true,
+          "flow_vs_accounting": {
+            "low_birth_advantage": 1,
+            "low_survival_advantage": 0,
+            "high_birth_suppression": 1,
+            "high_mortality_excess": 0,
+            "low_net_growth_advantage": 1,
+            "high_net_growth_deficit": 1
+          },
+          "flow_vs_equalized": {
+            "low_birth_advantage": 0,
+            "low_survival_advantage": 1,
+            "high_birth_suppression": 0,
+            "high_mortality_excess": 0,
+            "low_net_growth_advantage": 1,
+            "high_net_growth_deficit": 0
+          },
+          "dominant_flow_vs_accounting": "low_birth_advantage",
+          "dominant_flow_vs_equalized": "low_survival_advantage",
+          "physical_low_births": 22,
+          "physical_low_deaths": 0,
+          "physical_high_births": 18,
+          "physical_high_deaths": 0,
+          "physical_low_living_lineages": 64,
+          "physical_high_living_lineages": 64,
+          "physical_low_expanded_lineages": 36,
+          "physical_high_expanded_lineages": 29,
+          "physical_low_extinct_lineages": 0,
+          "physical_high_extinct_lineages": 0
+        },
+        {
+          "branch_tick": 120,
+          "complete_direction": false,
+          "direction_vs_accounting": true,
+          "direction_vs_equalized": false,
+          "flow_vs_accounting": {
+            "low_birth_advantage": -1,
+            "low_survival_advantage": -2,
+            "high_birth_suppression": 1,
+            "high_mortality_excess": 1,
+            "low_net_growth_advantage": -3,
+            "high_net_growth_deficit": 2
+          },
+          "flow_vs_equalized": {
+            "low_birth_advantage": 0,
+            "low_survival_advantage": -1,
+            "high_birth_suppression": -1,
+            "high_mortality_excess": 0,
+            "low_net_growth_advantage": -1,
+            "high_net_growth_deficit": -1
+          },
+          "dominant_flow_vs_accounting": "low_survival_advantage",
+          "dominant_flow_vs_equalized": "low_survival_advantage",
+          "physical_low_births": 6,
+          "physical_low_deaths": 9,
+          "physical_high_births": 8,
+          "physical_high_deaths": 5,
+          "physical_low_living_lineages": 60,
+          "physical_high_living_lineages": 63,
+          "physical_low_expanded_lineages": 34,
+          "physical_high_expanded_lineages": 32,
+          "physical_low_extinct_lineages": 4,
+          "physical_high_extinct_lineages": 1
+        },
+        {
+          "branch_tick": 160,
+          "complete_direction": false,
+          "direction_vs_accounting": true,
+          "direction_vs_equalized": false,
+          "flow_vs_accounting": {
+            "low_birth_advantage": 1,
+            "low_survival_advantage": -1,
+            "high_birth_suppression": 1,
+            "high_mortality_excess": 5,
+            "low_net_growth_advantage": 0,
+            "high_net_growth_deficit": 6
+          },
+          "flow_vs_equalized": {
+            "low_birth_advantage": 0,
+            "low_survival_advantage": -1,
+            "high_birth_suppression": 1,
+            "high_mortality_excess": 1,
+            "low_net_growth_advantage": -1,
+            "high_net_growth_deficit": 2
+          },
+          "dominant_flow_vs_accounting": "high_mortality_excess",
+          "dominant_flow_vs_equalized": "low_survival_advantage",
+          "physical_low_births": 2,
+          "physical_low_deaths": 8,
+          "physical_high_births": 5,
+          "physical_high_deaths": 12,
+          "physical_low_living_lineages": 56,
+          "physical_high_living_lineages": 59,
+          "physical_low_expanded_lineages": 31,
+          "physical_high_expanded_lineages": 28,
+          "physical_low_extinct_lineages": 8,
+          "physical_high_extinct_lineages": 5
+        },
+        {
+          "branch_tick": 200,
+          "complete_direction": false,
+          "direction_vs_accounting": true,
+          "direction_vs_equalized": false,
+          "flow_vs_accounting": {
+            "low_birth_advantage": -4,
+            "low_survival_advantage": -1,
+            "high_birth_suppression": 2,
+            "high_mortality_excess": -2,
+            "low_net_growth_advantage": -5,
+            "high_net_growth_deficit": 0
+          },
+          "flow_vs_equalized": {
+            "low_birth_advantage": -2,
+            "low_survival_advantage": -1,
+            "high_birth_suppression": 4,
+            "high_mortality_excess": -5,
+            "low_net_growth_advantage": -3,
+            "high_net_growth_deficit": -1
+          },
+          "dominant_flow_vs_accounting": "low_birth_advantage",
+          "dominant_flow_vs_equalized": "high_mortality_excess",
+          "physical_low_births": 5,
+          "physical_low_deaths": 8,
+          "physical_high_births": 3,
+          "physical_high_deaths": 8,
+          "physical_low_living_lineages": 56,
+          "physical_high_living_lineages": 54,
+          "physical_low_expanded_lineages": 23,
+          "physical_high_expanded_lineages": 27,
+          "physical_low_extinct_lineages": 8,
+          "physical_high_extinct_lineages": 10
+        },
+        {
+          "branch_tick": 240,
+          "complete_direction": false,
+          "direction_vs_accounting": false,
+          "direction_vs_equalized": false,
+          "flow_vs_accounting": {
+            "low_birth_advantage": 0,
+            "low_survival_advantage": -3,
+            "high_birth_suppression": 1,
+            "high_mortality_excess": -2,
+            "low_net_growth_advantage": -3,
+            "high_net_growth_deficit": -1
+          },
+          "flow_vs_equalized": {
+            "low_birth_advantage": 2,
+            "low_survival_advantage": -5,
+            "high_birth_suppression": -1,
+            "high_mortality_excess": 2,
+            "low_net_growth_advantage": -3,
+            "high_net_growth_deficit": 1
+          },
+          "dominant_flow_vs_accounting": "low_survival_advantage",
+          "dominant_flow_vs_equalized": "low_survival_advantage",
+          "physical_low_births": 4,
+          "physical_low_deaths": 10,
+          "physical_high_births": 5,
+          "physical_high_deaths": 9,
+          "physical_low_living_lineages": 48,
+          "physical_high_living_lineages": 47,
+          "physical_low_expanded_lineages": 23,
+          "physical_high_expanded_lineages": 27,
+          "physical_low_extinct_lineages": 16,
+          "physical_high_extinct_lineages": 17
+        },
+        {
+          "branch_tick": 280,
+          "complete_direction": false,
+          "direction_vs_accounting": false,
+          "direction_vs_equalized": false,
+          "flow_vs_accounting": {
+            "low_birth_advantage": -1,
+            "low_survival_advantage": 1,
+            "high_birth_suppression": -5,
+            "high_mortality_excess": -6,
+            "low_net_growth_advantage": 0,
+            "high_net_growth_deficit": -11
+          },
+          "flow_vs_equalized": {
+            "low_birth_advantage": 1,
+            "low_survival_advantage": 3,
+            "high_birth_suppression": -4,
+            "high_mortality_excess": 0,
+            "low_net_growth_advantage": 4,
+            "high_net_growth_deficit": -4
+          },
+          "dominant_flow_vs_accounting": "high_mortality_excess",
+          "dominant_flow_vs_equalized": "high_birth_suppression",
+          "physical_low_births": 2,
+          "physical_low_deaths": 10,
+          "physical_high_births": 9,
+          "physical_high_deaths": 7,
+          "physical_low_living_lineages": 41,
+          "physical_high_living_lineages": 43,
+          "physical_low_expanded_lineages": 20,
+          "physical_high_expanded_lineages": 28,
+          "physical_low_extinct_lineages": 23,
+          "physical_high_extinct_lineages": 21
+        },
+        {
+          "branch_tick": 320,
+          "complete_direction": false,
+          "direction_vs_accounting": false,
+          "direction_vs_equalized": false,
+          "flow_vs_accounting": {
+            "low_birth_advantage": 0,
+            "low_survival_advantage": 0,
+            "high_birth_suppression": 4,
+            "high_mortality_excess": -2,
+            "low_net_growth_advantage": 0,
+            "high_net_growth_deficit": 2
+          },
+          "flow_vs_equalized": {
+            "low_birth_advantage": 0,
+            "low_survival_advantage": 1,
+            "high_birth_suppression": 4,
+            "high_mortality_excess": 0,
+            "low_net_growth_advantage": 1,
+            "high_net_growth_deficit": 4
+          },
+          "dominant_flow_vs_accounting": "high_birth_suppression",
+          "dominant_flow_vs_equalized": "high_birth_suppression",
+          "physical_low_births": 3,
+          "physical_low_deaths": 5,
+          "physical_high_births": 1,
+          "physical_high_deaths": 9,
+          "physical_low_living_lineages": 39,
+          "physical_high_living_lineages": 40,
+          "physical_low_expanded_lineages": 19,
+          "physical_high_expanded_lineages": 25,
+          "physical_low_extinct_lineages": 25,
+          "physical_high_extinct_lineages": 24
+        },
+        {
+          "branch_tick": 360,
+          "complete_direction": false,
+          "direction_vs_accounting": false,
+          "direction_vs_equalized": false,
+          "flow_vs_accounting": {
+            "low_birth_advantage": -7,
+            "low_survival_advantage": 0,
+            "high_birth_suppression": 1,
+            "high_mortality_excess": -1,
+            "low_net_growth_advantage": -7,
+            "high_net_growth_deficit": 0
+          },
+          "flow_vs_equalized": {
+            "low_birth_advantage": -5,
+            "low_survival_advantage": 0,
+            "high_birth_suppression": 1,
+            "high_mortality_excess": 0,
+            "low_net_growth_advantage": -5,
+            "high_net_growth_deficit": 1
+          },
+          "dominant_flow_vs_accounting": "low_birth_advantage",
+          "dominant_flow_vs_equalized": "low_birth_advantage",
+          "physical_low_births": 0,
+          "physical_low_deaths": 6,
+          "physical_high_births": 4,
+          "physical_high_deaths": 6,
+          "physical_low_living_lineages": 35,
+          "physical_high_living_lineages": 36,
+          "physical_low_expanded_lineages": 18,
+          "physical_high_expanded_lineages": 24,
+          "physical_low_extinct_lineages": 29,
+          "physical_high_extinct_lineages": 28
+        },
+        {
+          "branch_tick": 400,
+          "complete_direction": false,
+          "direction_vs_accounting": false,
+          "direction_vs_equalized": true,
+          "flow_vs_accounting": {
+            "low_birth_advantage": 2,
+            "low_survival_advantage": 1,
+            "high_birth_suppression": 0,
+            "high_mortality_excess": 4,
+            "low_net_growth_advantage": 3,
+            "high_net_growth_deficit": 4
+          },
+          "flow_vs_equalized": {
+            "low_birth_advantage": 4,
+            "low_survival_advantage": 3,
+            "high_birth_suppression": 0,
+            "high_mortality_excess": 1,
+            "low_net_growth_advantage": 7,
+            "high_net_growth_deficit": 1
+          },
+          "dominant_flow_vs_accounting": "high_mortality_excess",
+          "dominant_flow_vs_equalized": "low_birth_advantage",
+          "physical_low_births": 6,
+          "physical_low_deaths": 4,
+          "physical_high_births": 3,
+          "physical_high_deaths": 8,
+          "physical_low_living_lineages": 34,
+          "physical_high_living_lineages": 33,
+          "physical_low_expanded_lineages": 17,
+          "physical_high_expanded_lineages": 21,
+          "physical_low_extinct_lineages": 30,
+          "physical_high_extinct_lineages": 31
+        },
+        {
+          "branch_tick": 440,
+          "complete_direction": false,
+          "direction_vs_accounting": false,
+          "direction_vs_equalized": true,
+          "flow_vs_accounting": {
+            "low_birth_advantage": 2,
+            "low_survival_advantage": 2,
+            "high_birth_suppression": 2,
+            "high_mortality_excess": 1,
+            "low_net_growth_advantage": 4,
+            "high_net_growth_deficit": 3
+          },
+          "flow_vs_equalized": {
+            "low_birth_advantage": 2,
+            "low_survival_advantage": 3,
+            "high_birth_suppression": 1,
+            "high_mortality_excess": 0,
+            "low_net_growth_advantage": 5,
+            "high_net_growth_deficit": 1
+          },
+          "dominant_flow_vs_accounting": "low_survival_advantage",
+          "dominant_flow_vs_equalized": "low_survival_advantage",
+          "physical_low_births": 8,
+          "physical_low_deaths": 3,
+          "physical_high_births": 4,
+          "physical_high_deaths": 8,
+          "physical_low_living_lineages": 31,
+          "physical_high_living_lineages": 31,
+          "physical_low_expanded_lineages": 19,
+          "physical_high_expanded_lineages": 16,
+          "physical_low_extinct_lineages": 33,
+          "physical_high_extinct_lineages": 33
+        },
+        {
+          "branch_tick": 480,
+          "complete_direction": true,
+          "direction_vs_accounting": true,
+          "direction_vs_equalized": true,
+          "flow_vs_accounting": {
+            "low_birth_advantage": -8,
+            "low_survival_advantage": 2,
+            "high_birth_suppression": 4,
+            "high_mortality_excess": 3,
+            "low_net_growth_advantage": -6,
+            "high_net_growth_deficit": 7
+          },
+          "flow_vs_equalized": {
+            "low_birth_advantage": -4,
+            "low_survival_advantage": -1,
+            "high_birth_suppression": 0,
+            "high_mortality_excess": 2,
+            "low_net_growth_advantage": -5,
+            "high_net_growth_deficit": 2
+          },
+          "dominant_flow_vs_accounting": "low_birth_advantage",
+          "dominant_flow_vs_equalized": "low_birth_advantage",
+          "physical_low_births": 5,
+          "physical_low_deaths": 2,
+          "physical_high_births": 3,
+          "physical_high_deaths": 6,
+          "physical_low_living_lineages": 29,
+          "physical_high_living_lineages": 28,
+          "physical_low_expanded_lineages": 19,
+          "physical_high_expanded_lineages": 13,
+          "physical_low_extinct_lineages": 35,
+          "physical_high_extinct_lineages": 36
+        }
+      ],
+      "complete_direction_transition_count": 3,
+      "transition_intervals": [
+        {
+          "branch_tick": 80,
+          "from_complete_direction": false,
+          "to_complete_direction": true,
+          "flow_vs_accounting": {
+            "low_birth_advantage": 1,
+            "low_survival_advantage": 0,
+            "high_birth_suppression": 1,
+            "high_mortality_excess": 0,
+            "low_net_growth_advantage": 1,
+            "high_net_growth_deficit": 1
+          },
+          "flow_vs_equalized": {
+            "low_birth_advantage": 0,
+            "low_survival_advantage": 1,
+            "high_birth_suppression": 0,
+            "high_mortality_excess": 0,
+            "low_net_growth_advantage": 1,
+            "high_net_growth_deficit": 0
+          },
+          "dominant_flow_vs_equalized": "low_survival_advantage"
+        },
+        {
+          "branch_tick": 120,
+          "from_complete_direction": true,
+          "to_complete_direction": false,
+          "flow_vs_accounting": {
+            "low_birth_advantage": -1,
+            "low_survival_advantage": -2,
+            "high_birth_suppression": 1,
+            "high_mortality_excess": 1,
+            "low_net_growth_advantage": -3,
+            "high_net_growth_deficit": 2
+          },
+          "flow_vs_equalized": {
+            "low_birth_advantage": 0,
+            "low_survival_advantage": -1,
+            "high_birth_suppression": -1,
+            "high_mortality_excess": 0,
+            "low_net_growth_advantage": -1,
+            "high_net_growth_deficit": -1
+          },
+          "dominant_flow_vs_equalized": "low_survival_advantage"
+        },
+        {
+          "branch_tick": 480,
+          "from_complete_direction": false,
+          "to_complete_direction": true,
+          "flow_vs_accounting": {
+            "low_birth_advantage": -8,
+            "low_survival_advantage": 2,
+            "high_birth_suppression": 4,
+            "high_mortality_excess": 3,
+            "low_net_growth_advantage": -6,
+            "high_net_growth_deficit": 7
+          },
+          "flow_vs_equalized": {
+            "low_birth_advantage": -4,
+            "low_survival_advantage": -1,
+            "high_birth_suppression": 0,
+            "high_mortality_excess": 2,
+            "low_net_growth_advantage": -5,
+            "high_net_growth_deficit": 2
+          },
+          "dominant_flow_vs_equalized": "low_birth_advantage"
+        }
+      ],
+      "all_transitions_have_observed_demographic_flow_difference": true,
+      "final_cumulative_flow_vs_accounting": {
+        "low_birth_advantage": -15,
+        "low_survival_advantage": -1,
+        "high_birth_suppression": 12,
+        "high_mortality_excess": 1
+      },
+      "final_cumulative_flow_vs_equalized": {
+        "low_birth_advantage": -2,
+        "low_survival_advantage": 2,
+        "high_birth_suppression": 5,
+        "high_mortality_excess": 1
+      },
+      "final_dominant_flow_vs_accounting": "low_birth_advantage",
+      "final_dominant_flow_vs_equalized": "high_birth_suppression",
+      "final_lineage_state": {
+        "physical_low_living_lineages": 29,
+        "equalized_low_living_lineages": 29,
+        "physical_high_extinct_lineages": 36,
+        "equalized_high_extinct_lineages": 37,
+        "physical_low_expanded_lineages": 19,
+        "equalized_low_expanded_lineages": 18
+      }
+    },
+    {
+      "seed": 13903,
+      "shared_checkpoint_sha256": "e47f2582b247e59b4216231d370bec129882120ec84c8e34d8f1249e491053eb",
+      "all_arms_turnover_ready": true,
+      "health_ready_by_arm": {
+        "accounting-only": true,
+        "physical-heterogeneous": true,
+        "zero-content-equal-cost-control": true,
+        "no-recall-cost-matched-control": true,
+        "physical-equalized-total-cost-control": true
+      },
+      "content_and_no_recall_controls_exact": true,
+      "equal_total_cost_control_exact": true,
+      "population_flow_reconstruction_exact": true,
+      "phenotype_structure_cost_units": {
+        "disabled": 0,
+        "low": 14,
+        "medium": 21,
+        "high-cross-region": 37
+      },
+      "trajectory": [
+        {
+          "branch_tick": 40,
+          "complete_direction": false,
+          "direction_vs_accounting": false,
+          "direction_vs_equalized": false,
+          "flow_vs_accounting": {
+            "low_birth_advantage": 0,
+            "low_survival_advantage": 0,
+            "high_birth_suppression": 0,
+            "high_mortality_excess": 0,
+            "low_net_growth_advantage": 0,
+            "high_net_growth_deficit": 0
+          },
+          "flow_vs_equalized": {
+            "low_birth_advantage": 0,
+            "low_survival_advantage": 0,
+            "high_birth_suppression": 0,
+            "high_mortality_excess": 0,
+            "low_net_growth_advantage": 0,
+            "high_net_growth_deficit": 0
+          },
+          "dominant_flow_vs_accounting": "low_survival_advantage",
+          "dominant_flow_vs_equalized": "low_survival_advantage",
+          "physical_low_births": 10,
+          "physical_low_deaths": 0,
+          "physical_high_births": 9,
+          "physical_high_deaths": 0,
+          "physical_low_living_lineages": 64,
+          "physical_high_living_lineages": 64,
+          "physical_low_expanded_lineages": 10,
+          "physical_high_expanded_lineages": 9,
+          "physical_low_extinct_lineages": 0,
+          "physical_high_extinct_lineages": 0
+        },
+        {
+          "branch_tick": 80,
+          "complete_direction": true,
+          "direction_vs_accounting": true,
+          "direction_vs_equalized": true,
+          "flow_vs_accounting": {
+            "low_birth_advantage": -1,
+            "low_survival_advantage": -1,
+            "high_birth_suppression": 3,
+            "high_mortality_excess": 0,
+            "low_net_growth_advantage": -2,
+            "high_net_growth_deficit": 3
+          },
+          "flow_vs_equalized": {
+            "low_birth_advantage": 1,
+            "low_survival_advantage": 0,
+            "high_birth_suppression": 0,
+            "high_mortality_excess": 0,
+            "low_net_growth_advantage": 1,
+            "high_net_growth_deficit": 0
+          },
+          "dominant_flow_vs_accounting": "high_birth_suppression",
+          "dominant_flow_vs_equalized": "low_birth_advantage",
+          "physical_low_births": 23,
+          "physical_low_deaths": 2,
+          "physical_high_births": 24,
+          "physical_high_deaths": 0,
+          "physical_low_living_lineages": 64,
+          "physical_high_living_lineages": 64,
+          "physical_low_expanded_lineages": 31,
+          "physical_high_expanded_lineages": 33,
+          "physical_low_extinct_lineages": 0,
+          "physical_high_extinct_lineages": 0
+        },
+        {
+          "branch_tick": 120,
+          "complete_direction": true,
+          "direction_vs_accounting": true,
+          "direction_vs_equalized": true,
+          "flow_vs_accounting": {
+            "low_birth_advantage": 1,
+            "low_survival_advantage": 2,
+            "high_birth_suppression": 3,
+            "high_mortality_excess": 2,
+            "low_net_growth_advantage": 3,
+            "high_net_growth_deficit": 5
+          },
+          "flow_vs_equalized": {
+            "low_birth_advantage": 0,
+            "low_survival_advantage": 1,
+            "high_birth_suppression": 1,
+            "high_mortality_excess": 1,
+            "low_net_growth_advantage": 1,
+            "high_net_growth_deficit": 2
+          },
+          "dominant_flow_vs_accounting": "high_birth_suppression",
+          "dominant_flow_vs_equalized": "low_survival_advantage",
+          "physical_low_births": 7,
+          "physical_low_deaths": 7,
+          "physical_high_births": 5,
+          "physical_high_deaths": 6,
+          "physical_low_living_lineages": 62,
+          "physical_high_living_lineages": 62,
+          "physical_low_expanded_lineages": 32,
+          "physical_high_expanded_lineages": 32,
+          "physical_low_extinct_lineages": 2,
+          "physical_high_extinct_lineages": 2
+        },
+        {
+          "branch_tick": 160,
+          "complete_direction": true,
+          "direction_vs_accounting": true,
+          "direction_vs_equalized": true,
+          "flow_vs_accounting": {
+            "low_birth_advantage": -1,
+            "low_survival_advantage": 1,
+            "high_birth_suppression": 0,
+            "high_mortality_excess": -1,
+            "low_net_growth_advantage": 0,
+            "high_net_growth_deficit": -1
+          },
+          "flow_vs_equalized": {
+            "low_birth_advantage": -2,
+            "low_survival_advantage": -1,
+            "high_birth_suppression": 1,
+            "high_mortality_excess": 2,
+            "low_net_growth_advantage": -3,
+            "high_net_growth_deficit": 3
+          },
+          "dominant_flow_vs_accounting": "low_survival_advantage",
+          "dominant_flow_vs_equalized": "low_birth_advantage",
+          "physical_low_births": 5,
+          "physical_low_deaths": 8,
+          "physical_high_births": 9,
+          "physical_high_deaths": 12,
+          "physical_low_living_lineages": 58,
+          "physical_high_living_lineages": 57,
+          "physical_low_expanded_lineages": 29,
+          "physical_high_expanded_lineages": 29,
+          "physical_low_extinct_lineages": 6,
+          "physical_high_extinct_lineages": 7
+        },
+        {
+          "branch_tick": 200,
+          "complete_direction": false,
+          "direction_vs_accounting": false,
+          "direction_vs_equalized": true,
+          "flow_vs_accounting": {
+            "low_birth_advantage": -2,
+            "low_survival_advantage": 0,
+            "high_birth_suppression": 1,
+            "high_mortality_excess": -3,
+            "low_net_growth_advantage": -2,
+            "high_net_growth_deficit": -2
+          },
+          "flow_vs_equalized": {
+            "low_birth_advantage": 1,
+            "low_survival_advantage": 2,
+            "high_birth_suppression": -3,
+            "high_mortality_excess": 1,
+            "low_net_growth_advantage": 3,
+            "high_net_growth_deficit": -2
+          },
+          "dominant_flow_vs_accounting": "high_mortality_excess",
+          "dominant_flow_vs_equalized": "high_birth_suppression",
+          "physical_low_births": 4,
+          "physical_low_deaths": 9,
+          "physical_high_births": 5,
+          "physical_high_deaths": 7,
+          "physical_low_living_lineages": 53,
+          "physical_high_living_lineages": 52,
+          "physical_low_expanded_lineages": 27,
+          "physical_high_expanded_lineages": 28,
+          "physical_low_extinct_lineages": 11,
+          "physical_high_extinct_lineages": 12
+        },
+        {
+          "branch_tick": 240,
+          "complete_direction": false,
+          "direction_vs_accounting": false,
+          "direction_vs_equalized": true,
+          "flow_vs_accounting": {
+            "low_birth_advantage": -3,
+            "low_survival_advantage": -3,
+            "high_birth_suppression": 1,
+            "high_mortality_excess": 6,
+            "low_net_growth_advantage": -6,
+            "high_net_growth_deficit": 7
+          },
+          "flow_vs_equalized": {
+            "low_birth_advantage": -2,
+            "low_survival_advantage": 3,
+            "high_birth_suppression": 0,
+            "high_mortality_excess": 6,
+            "low_net_growth_advantage": 1,
+            "high_net_growth_deficit": 6
+          },
+          "dominant_flow_vs_accounting": "high_mortality_excess",
+          "dominant_flow_vs_equalized": "high_mortality_excess",
+          "physical_low_births": 2,
+          "physical_low_deaths": 13,
+          "physical_high_births": 3,
+          "physical_high_deaths": 13,
+          "physical_low_living_lineages": 46,
+          "physical_high_living_lineages": 46,
+          "physical_low_expanded_lineages": 22,
+          "physical_high_expanded_lineages": 23,
+          "physical_low_extinct_lineages": 18,
+          "physical_high_extinct_lineages": 18
+        },
+        {
+          "branch_tick": 280,
+          "complete_direction": false,
+          "direction_vs_accounting": false,
+          "direction_vs_equalized": true,
+          "flow_vs_accounting": {
+            "low_birth_advantage": -3,
+            "low_survival_advantage": -1,
+            "high_birth_suppression": -1,
+            "high_mortality_excess": -3,
+            "low_net_growth_advantage": -4,
+            "high_net_growth_deficit": -4
+          },
+          "flow_vs_equalized": {
+            "low_birth_advantage": 3,
+            "low_survival_advantage": 1,
+            "high_birth_suppression": 2,
+            "high_mortality_excess": 2,
+            "low_net_growth_advantage": 4,
+            "high_net_growth_deficit": 4
+          },
+          "dominant_flow_vs_accounting": "low_birth_advantage",
+          "dominant_flow_vs_equalized": "low_birth_advantage",
+          "physical_low_births": 4,
+          "physical_low_deaths": 7,
+          "physical_high_births": 3,
+          "physical_high_deaths": 7,
+          "physical_low_living_lineages": 41,
+          "physical_high_living_lineages": 41,
+          "physical_low_expanded_lineages": 21,
+          "physical_high_expanded_lineages": 21,
+          "physical_low_extinct_lineages": 23,
+          "physical_high_extinct_lineages": 23
+        },
+        {
+          "branch_tick": 320,
+          "complete_direction": false,
+          "direction_vs_accounting": false,
+          "direction_vs_equalized": true,
+          "flow_vs_accounting": {
+            "low_birth_advantage": 0,
+            "low_survival_advantage": -1,
+            "high_birth_suppression": 3,
+            "high_mortality_excess": 1,
+            "low_net_growth_advantage": -1,
+            "high_net_growth_deficit": 4
+          },
+          "flow_vs_equalized": {
+            "low_birth_advantage": -6,
+            "low_survival_advantage": -2,
+            "high_birth_suppression": 2,
+            "high_mortality_excess": -6,
+            "low_net_growth_advantage": -8,
+            "high_net_growth_deficit": -4
+          },
+          "dominant_flow_vs_accounting": "high_birth_suppression",
+          "dominant_flow_vs_equalized": "low_birth_advantage",
+          "physical_low_births": 2,
+          "physical_low_deaths": 7,
+          "physical_high_births": 2,
+          "physical_high_deaths": 5,
+          "physical_low_living_lineages": 38,
+          "physical_high_living_lineages": 36,
+          "physical_low_expanded_lineages": 17,
+          "physical_high_expanded_lineages": 22,
+          "physical_low_extinct_lineages": 26,
+          "physical_high_extinct_lineages": 28
+        },
+        {
+          "branch_tick": 360,
+          "complete_direction": false,
+          "direction_vs_accounting": false,
+          "direction_vs_equalized": true,
+          "flow_vs_accounting": {
+            "low_birth_advantage": 5,
+            "low_survival_advantage": 1,
+            "high_birth_suppression": -1,
+            "high_mortality_excess": -1,
+            "low_net_growth_advantage": 6,
+            "high_net_growth_deficit": -2
+          },
+          "flow_vs_equalized": {
+            "low_birth_advantage": 5,
+            "low_survival_advantage": 0,
+            "high_birth_suppression": 2,
+            "high_mortality_excess": -1,
+            "low_net_growth_advantage": 5,
+            "high_net_growth_deficit": 1
+          },
+          "dominant_flow_vs_accounting": "low_birth_advantage",
+          "dominant_flow_vs_equalized": "low_birth_advantage",
+          "physical_low_births": 10,
+          "physical_low_deaths": 5,
+          "physical_high_births": 5,
+          "physical_high_deaths": 4,
+          "physical_low_living_lineages": 38,
+          "physical_high_living_lineages": 34,
+          "physical_low_expanded_lineages": 13,
+          "physical_high_expanded_lineages": 21,
+          "physical_low_extinct_lineages": 26,
+          "physical_high_extinct_lineages": 30
+        },
+        {
+          "branch_tick": 400,
+          "complete_direction": true,
+          "direction_vs_accounting": true,
+          "direction_vs_equalized": true,
+          "flow_vs_accounting": {
+            "low_birth_advantage": -6,
+            "low_survival_advantage": -2,
+            "high_birth_suppression": 8,
+            "high_mortality_excess": 0,
+            "low_net_growth_advantage": -8,
+            "high_net_growth_deficit": 8
+          },
+          "flow_vs_equalized": {
+            "low_birth_advantage": 1,
+            "low_survival_advantage": -1,
+            "high_birth_suppression": 5,
+            "high_mortality_excess": -1,
+            "low_net_growth_advantage": 0,
+            "high_net_growth_deficit": 4
+          },
+          "dominant_flow_vs_accounting": "high_birth_suppression",
+          "dominant_flow_vs_equalized": "high_birth_suppression",
+          "physical_low_births": 7,
+          "physical_low_deaths": 4,
+          "physical_high_births": 2,
+          "physical_high_deaths": 3,
+          "physical_low_living_lineages": 35,
+          "physical_high_living_lineages": 33,
+          "physical_low_expanded_lineages": 14,
+          "physical_high_expanded_lineages": 21,
+          "physical_low_extinct_lineages": 29,
+          "physical_high_extinct_lineages": 31
+        },
+        {
+          "branch_tick": 440,
+          "complete_direction": true,
+          "direction_vs_accounting": true,
+          "direction_vs_equalized": true,
+          "flow_vs_accounting": {
+            "low_birth_advantage": 3,
+            "low_survival_advantage": 3,
+            "high_birth_suppression": 2,
+            "high_mortality_excess": 1,
+            "low_net_growth_advantage": 6,
+            "high_net_growth_deficit": 3
+          },
+          "flow_vs_equalized": {
+            "low_birth_advantage": 1,
+            "low_survival_advantage": 1,
+            "high_birth_suppression": 1,
+            "high_mortality_excess": 5,
+            "low_net_growth_advantage": 2,
+            "high_net_growth_deficit": 6
+          },
+          "dominant_flow_vs_accounting": "low_survival_advantage",
+          "dominant_flow_vs_equalized": "high_mortality_excess",
+          "physical_low_births": 10,
+          "physical_low_deaths": 2,
+          "physical_high_births": 3,
+          "physical_high_deaths": 7,
+          "physical_low_living_lineages": 33,
+          "physical_high_living_lineages": 32,
+          "physical_low_expanded_lineages": 16,
+          "physical_high_expanded_lineages": 18,
+          "physical_low_extinct_lineages": 31,
+          "physical_high_extinct_lineages": 32
+        },
+        {
+          "branch_tick": 480,
+          "complete_direction": false,
+          "direction_vs_accounting": false,
+          "direction_vs_equalized": true,
+          "flow_vs_accounting": {
+            "low_birth_advantage": -1,
+            "low_survival_advantage": 2,
+            "high_birth_suppression": -3,
+            "high_mortality_excess": -4,
+            "low_net_growth_advantage": 1,
+            "high_net_growth_deficit": -7
+          },
+          "flow_vs_equalized": {
+            "low_birth_advantage": -4,
+            "low_survival_advantage": 1,
+            "high_birth_suppression": -3,
+            "high_mortality_excess": -2,
+            "low_net_growth_advantage": -3,
+            "high_net_growth_deficit": -5
+          },
+          "dominant_flow_vs_accounting": "high_mortality_excess",
+          "dominant_flow_vs_equalized": "low_birth_advantage",
+          "physical_low_births": 9,
+          "physical_low_deaths": 2,
+          "physical_high_births": 9,
+          "physical_high_deaths": 1,
+          "physical_low_living_lineages": 32,
+          "physical_high_living_lineages": 32,
+          "physical_low_expanded_lineages": 15,
+          "physical_high_expanded_lineages": 18,
+          "physical_low_extinct_lineages": 32,
+          "physical_high_extinct_lineages": 32
+        }
+      ],
+      "complete_direction_transition_count": 4,
+      "transition_intervals": [
+        {
+          "branch_tick": 80,
+          "from_complete_direction": false,
+          "to_complete_direction": true,
+          "flow_vs_accounting": {
+            "low_birth_advantage": -1,
+            "low_survival_advantage": -1,
+            "high_birth_suppression": 3,
+            "high_mortality_excess": 0,
+            "low_net_growth_advantage": -2,
+            "high_net_growth_deficit": 3
+          },
+          "flow_vs_equalized": {
+            "low_birth_advantage": 1,
+            "low_survival_advantage": 0,
+            "high_birth_suppression": 0,
+            "high_mortality_excess": 0,
+            "low_net_growth_advantage": 1,
+            "high_net_growth_deficit": 0
+          },
+          "dominant_flow_vs_equalized": "low_birth_advantage"
+        },
+        {
+          "branch_tick": 200,
+          "from_complete_direction": true,
+          "to_complete_direction": false,
+          "flow_vs_accounting": {
+            "low_birth_advantage": -2,
+            "low_survival_advantage": 0,
+            "high_birth_suppression": 1,
+            "high_mortality_excess": -3,
+            "low_net_growth_advantage": -2,
+            "high_net_growth_deficit": -2
+          },
+          "flow_vs_equalized": {
+            "low_birth_advantage": 1,
+            "low_survival_advantage": 2,
+            "high_birth_suppression": -3,
+            "high_mortality_excess": 1,
+            "low_net_growth_advantage": 3,
+            "high_net_growth_deficit": -2
+          },
+          "dominant_flow_vs_equalized": "high_birth_suppression"
+        },
+        {
+          "branch_tick": 400,
+          "from_complete_direction": false,
+          "to_complete_direction": true,
+          "flow_vs_accounting": {
+            "low_birth_advantage": -6,
+            "low_survival_advantage": -2,
+            "high_birth_suppression": 8,
+            "high_mortality_excess": 0,
+            "low_net_growth_advantage": -8,
+            "high_net_growth_deficit": 8
+          },
+          "flow_vs_equalized": {
+            "low_birth_advantage": 1,
+            "low_survival_advantage": -1,
+            "high_birth_suppression": 5,
+            "high_mortality_excess": -1,
+            "low_net_growth_advantage": 0,
+            "high_net_growth_deficit": 4
+          },
+          "dominant_flow_vs_equalized": "high_birth_suppression"
+        },
+        {
+          "branch_tick": 480,
+          "from_complete_direction": true,
+          "to_complete_direction": false,
+          "flow_vs_accounting": {
+            "low_birth_advantage": -1,
+            "low_survival_advantage": 2,
+            "high_birth_suppression": -3,
+            "high_mortality_excess": -4,
+            "low_net_growth_advantage": 1,
+            "high_net_growth_deficit": -7
+          },
+          "flow_vs_equalized": {
+            "low_birth_advantage": -4,
+            "low_survival_advantage": 1,
+            "high_birth_suppression": -3,
+            "high_mortality_excess": -2,
+            "low_net_growth_advantage": -3,
+            "high_net_growth_deficit": -5
+          },
+          "dominant_flow_vs_equalized": "low_birth_advantage"
+        }
+      ],
+      "all_transitions_have_observed_demographic_flow_difference": true,
+      "final_cumulative_flow_vs_accounting": {
+        "low_birth_advantage": -8,
+        "low_survival_advantage": 1,
+        "high_birth_suppression": 16,
+        "high_mortality_excess": -2
+      },
+      "final_cumulative_flow_vs_equalized": {
+        "low_birth_advantage": -2,
+        "low_survival_advantage": 5,
+        "high_birth_suppression": 8,
+        "high_mortality_excess": 7
+      },
+      "final_dominant_flow_vs_accounting": "high_birth_suppression",
+      "final_dominant_flow_vs_equalized": "high_birth_suppression",
+      "final_lineage_state": {
+        "physical_low_living_lineages": 32,
+        "equalized_low_living_lineages": 28,
+        "physical_high_extinct_lineages": 32,
+        "equalized_high_extinct_lineages": 32,
+        "physical_low_expanded_lineages": 15,
+        "equalized_low_expanded_lineages": 13
+      }
+    }
+  ],
+  "authorized_claims": [
+    "independent-source demographic flows and controls were measured exactly",
+    "only the mechanism classes marked true in the replication contract were reproduced"
+  ],
+  "forbidden_claims": [
+    "natural selection discovered a useful recall structure",
+    "one demographic class is a universal ecological-fitness mechanism",
+    "independent mechanism-class recurrence establishes cognition, value, reasoning or language",
+    "new sources may be replaced after inspecting their demographic outcomes"
+  ],
+  "next_stage": "T23 refine the failed demographic mechanism-class boundary without changing safe scale, controls or existing independent sources",
+  "assessment_sha256": "140cc893e99f977666a1eeaad9c27b90d9de6a229a09e37950e7310233debf69"
+}

@@ -1,0 +1,71 @@
+{
+  "schema": "se-subject-vm-thought-event-t27-bounded-strategy-world-bridge-decision-v1",
+  "project_version": "0.190.0",
+  "task_type": "BRANCH-EXP",
+  "status": "t27-bounded-strategy-probability-response-did-not-bridge-world-trajectory",
+  "study_definition": "studies/d1z_subject_vm_thought_event_t27_bounded_strategy_world_bridge_v1/study.json",
+  "target_registry": "protocols/targets/subject_vm_thought_event_t27_bounded_strategy_bridge_targets_v1.json",
+  "formal_assessment_fixture": "tests/fixtures/thought_event_t27_bounded_strategy_world_bridge.json",
+  "study_sha256": "4d77f6d07574a009d6c8c79268baf98975fcbdb14f727f524805a3ab0afe1a1e",
+  "assessment_sha256": "73f0ba5b827534abbf15b4ec66703552dd28c5adddb64faa4fa5626e271ca740",
+  "target_registry_file_sha256": "7cf1abf2f10827c07cd6b6562f0c4d58ca02c07ef969f8953d736d21c2edf80b",
+  "target_registry_identity_sha256": "2af8a05bc7b20f8cced88f11fdbfff2ab5311a51e664a32abe15721cdcfac62f",
+  "seed_count": 6,
+  "source_panels": {
+    "t21-reference": [
+      13801,
+      13802,
+      13803
+    ],
+    "t22-independent": [
+      13901,
+      13902,
+      13903
+    ]
+  },
+  "strategy_component": "reproduce-action-row",
+  "dose_l2": 0.08,
+  "intervention_ticks": 120,
+  "followup_ticks": 120,
+  "controls": {
+    "all_arms_ready_seed_count": 6,
+    "control_exact_seed_count": 6,
+    "target_reachable_seed_count": 6,
+    "no_intervention_sham_exact_in_all_sources": true,
+    "equal_l2_orthogonal_control_used": true,
+    "genotype_writeback": false,
+    "offspring_inheritance": false,
+    "physical_recall_cost_scale": 7.8125e-06
+  },
+  "result": {
+    "same_state_action_change_seed_count": 0,
+    "world_trajectory_divergence_seed_count": 0,
+    "donor_direction_probability_dominance_seed_count": 3,
+    "donor_direction_action_change_dominance_seed_count": 0,
+    "bridge_qualified": false,
+    "direction_specificity_qualified": false,
+    "targeted_probability_shift_range": {
+      "minimum": 0.0006926232132613778,
+      "median": 0.0016150065019062028,
+      "maximum": 0.006347471591010498
+    },
+    "equal_dose_probability_shift_range": {
+      "minimum": 6.314296903568607e-05,
+      "median": 0.001921247329014198,
+      "maximum": 0.004292672030878242
+    },
+    "intervention_window_ticks": 120,
+    "followup_window_ticks": 120
+  },
+  "interpretation": {
+    "bounded_probability_response_observed": true,
+    "same_state_sampled_action_change_observed": false,
+    "world_trajectory_bridge_qualified": false,
+    "failure_is_horizon_shortage": false,
+    "failure_is_target_reachability": false,
+    "failure_is_insufficient_categorical_crossing_at_frozen_dose": true,
+    "natural_selection_claim_authorized": false,
+    "cognitive_intent_claim_authorized": false,
+    "next_boundary": "T28 pre-register a bounded REPRODUCE-row dose/exposure qualification panel without changing source, targets, equal-dose control or 120-tick intervention window"
+  }
+}

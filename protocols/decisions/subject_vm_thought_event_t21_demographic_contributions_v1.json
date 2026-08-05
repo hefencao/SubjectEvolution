@@ -1,0 +1,149 @@
+{
+  "schema": "se-subject-vm-thought-event-t21-demographic-contributions-decision-v1",
+  "project_version": "0.184.0",
+  "task_type": "BRANCH-EXP",
+  "status": "qualified-phenotype-specific-demographic-flow-decomposition-with-source-dependent-reversal-mechanisms",
+  "study_definition": "studies/d1z_subject_vm_thought_event_t21_demographic_contributions_v1/study.json",
+  "formal_assessment_fixture": "tests/fixtures/thought_event_t21_demographic_contributions.json",
+  "assessment_sha256": "cefecd73836c50044cf7fcc052dad214e79f52d8843cdaef382f56f4c012e675",
+  "study_sha256": "c275d84bf4559cb64510738b92d03c5da3903547c201e444b78001ccb1022ed5",
+  "seed_count": 3,
+  "shared_sources": [
+    13801,
+    13802,
+    13803
+  ],
+  "replicated_safe_scale": 7.8125e-06,
+  "branch_ticks": 480,
+  "observation_ticks": [
+    40,
+    80,
+    120,
+    160,
+    200,
+    240,
+    280,
+    320,
+    360,
+    400,
+    440,
+    480
+  ],
+  "controls": {
+    "all_arms_turnover_ready": true,
+    "content_and_no_recall_world_state_exact": true,
+    "equal_total_debit_exact": true,
+    "branch_mutation_enabled": false
+  },
+  "demographic_accounting": {
+    "birth_source": "committed BirthAllocationPlan",
+    "death_source": "committed DeathEventPlan",
+    "population_reconstruction_exact_in_all_arms": true,
+    "founder_and_descendant_deaths_separated": true,
+    "lineage_extinction_and_expansion_recorded": true,
+    "observation_ticks": [
+      40,
+      80,
+      120,
+      160,
+      200,
+      240,
+      280,
+      320,
+      360,
+      400,
+      440,
+      480
+    ],
+    "all_sources_have_direction_transitions": true,
+    "all_direction_transitions_have_measured_flow_differences": true
+  },
+  "cross_source_summary": {
+    "transition_count_range": {
+      "min": 5.0,
+      "median": 5.0,
+      "max": 5.0
+    },
+    "final_dominant_flow_vs_accounting": [
+      "high_birth_suppression",
+      "high_mortality_excess",
+      "high_birth_suppression"
+    ],
+    "final_dominant_flow_vs_equalized": [
+      "low_birth_advantage",
+      "low_survival_advantage",
+      "low_survival_advantage"
+    ],
+    "one_universal_demographic_mechanism_observed": false
+  },
+  "per_seed": [
+    {
+      "seed": 13801,
+      "transition_count": 5,
+      "final_dominant_flow_vs_accounting": "high_birth_suppression",
+      "final_dominant_flow_vs_equalized": "low_birth_advantage",
+      "final_cumulative_flow_vs_equalized": {
+        "low_birth_advantage": 10,
+        "low_survival_advantage": 3,
+        "high_birth_suppression": 1,
+        "high_mortality_excess": -2
+      },
+      "final_lineage_state": {
+        "physical_low_living_lineages": 34,
+        "equalized_low_living_lineages": 32,
+        "physical_high_extinct_lineages": 38,
+        "equalized_high_extinct_lineages": 39,
+        "physical_low_expanded_lineages": 27,
+        "equalized_low_expanded_lineages": 20
+      }
+    },
+    {
+      "seed": 13802,
+      "transition_count": 5,
+      "final_dominant_flow_vs_accounting": "high_mortality_excess",
+      "final_dominant_flow_vs_equalized": "low_survival_advantage",
+      "final_cumulative_flow_vs_equalized": {
+        "low_birth_advantage": 1,
+        "low_survival_advantage": -8,
+        "high_birth_suppression": 4,
+        "high_mortality_excess": 6
+      },
+      "final_lineage_state": {
+        "physical_low_living_lineages": 31,
+        "equalized_low_living_lineages": 31,
+        "physical_high_extinct_lineages": 50,
+        "equalized_high_extinct_lineages": 45,
+        "physical_low_expanded_lineages": 19,
+        "equalized_low_expanded_lineages": 20
+      }
+    },
+    {
+      "seed": 13803,
+      "transition_count": 5,
+      "final_dominant_flow_vs_accounting": "high_birth_suppression",
+      "final_dominant_flow_vs_equalized": "low_survival_advantage",
+      "final_cumulative_flow_vs_equalized": {
+        "low_birth_advantage": -2,
+        "low_survival_advantage": 4,
+        "high_birth_suppression": 1,
+        "high_mortality_excess": 1
+      },
+      "final_lineage_state": {
+        "physical_low_living_lineages": 31,
+        "equalized_low_living_lineages": 30,
+        "physical_high_extinct_lineages": 38,
+        "equalized_high_extinct_lineages": 38,
+        "physical_low_expanded_lineages": 17,
+        "equalized_low_expanded_lineages": 18
+      }
+    }
+  ],
+  "interpretation": {
+    "demographic_decomposition_qualified": true,
+    "one_universal_demographic_mechanism_observed": false,
+    "natural_selection_claim_authorized": false,
+    "ecological_fitness_claim_authorized": false,
+    "cognitive_advantage_claim_authorized": false,
+    "next_boundary": "T22 replicate source-specific birth/survival and lineage expansion/extinction mechanisms on independent sources before stable selection wording"
+  }
+}

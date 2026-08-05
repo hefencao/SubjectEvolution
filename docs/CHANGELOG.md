@@ -1,5 +1,114 @@
 # Changelog
 
+## v0.191.0
+
+- 新增 T28 预注册 L2 `0.08/0.16/0.24/0.32/0.40` REPRODUCE-row 剂量/暴露面板、全 panel 可行边界与共享 baseline/sham。
+- 五点面板全部保持健康和控制精确，但 donor-direction 最多仅 `2/6` source action/world crossing，且最高剂量的 equal-dose orthogonal 同为 `2/6`；没有合格 bridge 剂量。
+- 下一边界冻结为 T29 exact categorical draw margin 与 bounded crossing feasibility 审计，不得追加剂量或延长 horizon。
+
+## v0.190.0
+
+- 新增 T27 transient REPRODUCE-row world-trajectory bridge、冻结 target registry、sham 与 equal-L2 orthogonal controls。
+- L2=0.08 在 6/6 source 中产生非零完整概率响应，但 0/6 跨越 sampled action、0/6 改变 world trajectory。
+- 正式冻结为有限剂量不足；下一边界为 T28 保持 source/target/control/window 的离散剂量与暴露资格面板。
+
+## v0.189.0
+
+- 新增 T26 exclusive-support exact-state target registry、确定性 payload capture replay、固定 policy-function intervention、assessment、workflow、fixture 与决策协议。
+- 96/96 pairs 全部可达；same-lineage trajectory-state 与 cross-lineage strategy response 在 12/12 组中均非零，且 strategy replacement 全部主导。
+- `REPRODUCE` strategy row 与 `energy` feature 分别为平均绝对响应最大的 component；strategy response 符号跨 source 混合。
+- T26 不改变 action/world/genotype；下一边界收窄为 T27 单 strategy component、有限剂量、物理可行 world-trajectory bridge。
+
+## v0.188.0
+
+- 新增 T25 精确注册 policy-state observer、确定性 sidecar、六 source 五臂 matched replay study、assessment、workflow、fixture 与决策协议。
+- 精确状态包含完整 policy-time features、继承 strategy、action mask、knowledge/Subject VM residual logits 和 temperature；entity ID、tick 与 categorical draw 不进入状态签名。
+- 12/12 source×phenotype 组的 exact policy-state 与 exact lineage-state overlap 均为零；正式冻结为 overlap precondition failure。
+- T24 粗分箱 common support 不得提升为精确因果支持；下一边界为 T26 exclusive-support policy-time state intervention。
+
+## v0.187.0
+
+- 新增 T24 跨 T21/T22 source panel 的 eligible-state、完整 masked `P(REPRODUCE)` 与 sampled-intent mediation study、analysis、workflow、fixture 和决策协议。
+- 明确区分 beginning-of-tick eligibility 与 pre-step metabolism 后的 authoritative policy-time mask；当前 runtime 没有独立 reproduction cooldown 状态。
+- lineage-state common support 通过 `0.25` 门槛，分解最大重建残差为 `2.42861286636753e-17`。
+- 12 个 source×phenotype 组中，dominant component 为共同状态/谱系组成 `6`、非共同支持 `3`、分类采样残差 `3`、同注册 lineage-state propensity `0`。
+- 下一边界收窄为 T25 exact registered-state intervention 或 matched-state replay；不授权自然选择、适应度、认知意图或 recall-specific policy 优势。
+
+## v0.186.0
+
+- 新增 T23 跨 T21/T22 source panel 的 exposure-normalized demographic hazard study、analysis、workflow、fixture 与决策协议。
+- 每 tick 精确记录 entity/lineage exposure、reproduction eligibility、intent、resource qualification、committed birth 与 founder/descendant death risk。
+- T21 的两个 survival-driven raw class 均未保持 survival-hazard 主导；T22 的三个 birth-driven class 均保持 birth-hazard component。
+- physical/equal-total 的 resource qualification 与 birth conversion 完全一致，birth-hazard 差异定位到 intent-per-eligible opportunity。
+- 下一边界收窄为 T24 eligible-state 与 reproduction-intent propensity mediation；不授权自然选择、适应度或认知价值。
+
+## v0.185.0
+
+- 新增 T22 独立 source 人口机制类别复现 study、analysis、workflow、fixture 与决策协议。
+- 新 source `13901～13903` 复现 birth-driven 类别，但未复现 survival-driven 类别；正式资格失败按原判据冻结。
+- T21 demographic seed assessment helper 支持显式 record schema，以复用同一 committed lifecycle 分解而不复制分析逻辑。
+- 下一边界收窄为 T23 exposure-normalized birth/death hazard 分解。
+
+## 0.184.0
+
+- 新增 ThoughtEvent T21 phenotype-specific birth/death/survival 与 lineage flow 分解审计。
+- 每 tick 从 committed BirthAllocationPlan 与 DeathEventPlan 精确记录 birth/death identity，并处理 slot 复用和同 tick newborn death。
+- 五臂全部健康，content/no-recall 与 equal-total controls 精确；所有 phenotype 的累计/区间人口恒等式通过。
+- 三个 source 的方向切换均对应实际人口流差异，但期末主导机制分为 low-birth advantage、low-survival advantage、high-birth suppression 与 high-mortality excess，没有单一跨 source 机制。
+- 下一边界为 T22 独立 source 人口流机制复现；不授权自然选择、适应度或认知优势。
+
+## 0.183.0
+
+- 新增 ThoughtEvent T20 每 40 tick 的密集只读谱系频率轨迹审计，健康门仍只使用冻结的 120/240/360/480 检查点。
+- 保持 T19 的三个 source、安全尺度、五臂 shared-checkpoint controls、480 tick 和 mutation-off 合同不变。
+- 期末 3/3 source 均表现为完整低成本方向，但只有 source 13802 满足期末连续四点、覆盖 120 tick 的稳定窗口。
+- source 13801 与 13803 均出现支持→不支持反转；T20 冻结为时序稳定资格不足，不授权自然选择、适应度或认知优势。
+- 下一边界为 T21 phenotype-specific birth/death/survival 与 lineage expansion/extinction 分解。
+
+## 0.182.0
+
+- 新增 ThoughtEvent T19 三 source、五臂共享 checkpoint 的物理成本介导谱系频率审计。
+- 增加 study-only equal-total-cost control：逐 tick 保留 heterogeneous arm 的精确总扣除，并用稳定 entity identity hash 近似均匀分配，移除 phenotype-specific 成本梯度。
+- 五臂全部通过健康门；identity/zero-content/no-recall 世界状态精确一致，equal-total 总扣除精确匹配。
+- 期末 3/3 source 均出现平均结构成本下降、低成本 phenotype 频率上升和负成本斜率，但 source 13801 未在至少两个预注册检查点重复联合方向。
+- T19 冻结为时间重复资格不足，不授权自然选择、适应度或认知优势；下一边界为 T20 同尺度 temporal-onset/frequency-trajectory 审计。
+
+## 0.181.0
+
+- 在独立 source 13801～13803 上预注册 `0.0000009765625～0.000015625` 更低二分尺度面板。
+- `0.0000078125` 及以下均为 3/3 source 合格；`0.000015625` 仍仅为 2/3。
+- 冻结跨旧/新 source 面板支持的安全点 `0.0000078125` 与首个更高失败点 `0.000015625`。
+- identity、zero-content 与 no-recall 等成本 controls 全部精确成立；下一边界为 T19 共享 source lineage-frequency 审计，不授权自然选择或认知价值。
+
+## 0.180.0
+
+- 使用新独立 source 13801～13803 复测 T16 的 `0.000015625` 安全点与 `0.00003125` 失败点。
+- Accounting baseline 为 3/3 合格；两个正尺度均为 2/3 合格，安全点跨 source 复现失败。
+- 所有 identity/zero-content/no-recall 等成本控制精确成立；未替换 seed、降低门槛或追加尺度。
+- 下一边界收窄为 T18 更低独立 source 尺度面板；lineage-frequency 与自然选择继续阻塞。
+
+## v0.179.0 — ThoughtEvent T16 更低物理成本尺度边界资格
+
+- 复用 T14/T15 三个 shared source、480 tick、健康门槛与等成本控制。
+- 预注册 `0.000001953125～0.00003125` 连续二分面板，未根据中间结果追加尺度。
+- `0.000015625` 及以下均为 3/3 source 合格；`0.00003125` 仍为 2/3 source。
+- 冻结正安全点与首个更高失败点；下一边界为 T17 新独立 source 复现，不授权自然选择或 recall 结构优势。
+
+## v0.178.0 — ThoughtEvent T15 物理成本尺度面板未找到正安全尺度
+
+- 严格复用 T14 三个 shared source、480 tick、健康门槛与 identity/zero-content/no-recall 等成本控制。
+- 预注册尺度为 `0`、`0.00003125`、`0.0000625`、`0.000125`、`0.00025`、`0.0005`，未根据中间结果追加点。
+- Accounting-only 通过 3/3 source；最低正尺度 `0.00003125` 仅通过 2/3 source，`0.0000625` 及以上均为 0/3。
+- T15 冻结为未找到正安全尺度，不授权自然选择或 recall 结构优势；下一边界为 T16 更低预注册尺度面板。
+
+## v0.177.0 — ThoughtEvent T14 真实周转资格失败
+
+- 在三个 shared source 上执行四臂、480 tick 真实 birth/death 周转。
+- 冻结 T13 `0.0005 energy/count unit` 在 D1-N-derived 底物上的资格失败。
+- Accounting-only 通过 3/3 source；physical identity、zero-content 与 no-recall cost-matched 从 tick 120 起失格。
+- 等成本控制世界状态精确一致，失格归因于物理扣除而非 recalled content。
+- 下一边界收窄为 T15 预注册 turnover-safe physical cost scale panel。
+
 ## 0.176.0
 
 - 新增 ThoughtEvent T13 九 seed 共享 source 物理成本耦合与分项消融。

@@ -1,6 +1,6 @@
 # ThoughtEvent、思维链与语言认知研究合同
 
-状态：**T13 共享 source 物理成本耦合已冻结；T14 仅获多代健康周转资格，语言与通信仍未实现**
+状态：**T28 L2=0.08～0.40 剂量面板未形成跨 source action/world bridge；T29 仅获 exact draw-margin 可行性审计，语言与通信仍未实现**
 适用边界：统一 Subject Graph 后续 `[EVOLVE-SUBJECT]` 能力、通信/语言实验与观察者侧跨世界分析。
 
 本文档将思维链、较长期记忆、主体间信号与语言研究放在同一设计边界内。它不声明当前 runtime 已经具有前向 ThoughtEvent recall、语言、对象词、组合语法或跨世界认知同态，也不授权通过固定 reward、confidence、词典或人工语义标签塑形主体。
@@ -492,3 +492,64 @@ T12 将粗粒度 active/inactive 计数扩展为 active path、单 coordinate in
 T13 将 T12 count units 经普通实体能量结算路径扣除。结构与操作分项精确相加，identity/zero-content 在结构相同时等成本，study-only no-recall control 使用相同物理扣除但没有 recalled content。Objective-Fact、value、observer score 和语言语义均不参与成本。
 
 八 tick 内没有立即人口崩落，但没有 birth/death，故不能宣称健康周转、自然选择、适应度或认知价值。T14 必须在共享 checkpoint 下检验真实多代周转，语言、multi-head 和 retention 继续阻塞。
+
+
+## T15：真实周转物理成本尺度面板
+
+T15 在相同三个 shared source、480 tick 和 T14 健康门槛下比较 `0～0.0005` 预注册尺度。最低正尺度 `0.00003125` 仅 2/3 source 合格，因此不能升级为周转安全尺度。该失败不否定物理成本机制，只说明当前面板仍过高；下一步只能建立新的、更低预注册面板。
+
+
+## T16：更低物理成本尺度资格
+
+T16 在 13701～13703 的冻结 shared source 上预注册连续二分尺度。`0.000001953125`、`0.00000390625`、`0.0000078125`、`0.000015625` 均通过 3/3 source 健康门槛，`0.00003125` 仍仅通过 2/3。等成本 zero-content/no-recall controls 全部精确成立。
+
+该结果只资格化当前 source 上的成本尺度边界，不等于自然选择、生态适应度、认知价值或通用安全性。下一步必须在新独立 source 上复现。
+
+
+### T17：独立 source 成本边界复现
+
+新 source 13801～13803 中，`0.000015625` 与 `0.00003125` 均只通过 2/3 source。Accounting baseline 为 3/3，等成本 controls 精确成立，因此复现失败属于物理尺度跨 source 稳健性不足，不是 recalled content 差异。该结果继续阻塞自然选择、lineage-frequency、认知价值与语言机制。
+
+
+### T18：独立 source 更低成本尺度资格
+
+T18 在 13801～13803 上测试 `0.0000009765625～0.000015625`。`0.0000078125` 及以下均为 3/3 source 合格，`0.000015625` 仍为 2/3；identity、zero-content 和 no-recall 等成本 controls 精确成立。该结果只恢复物理成本尺度的跨面板资格，不证明自然选择、适应度、认知价值或语言。T19 只能审计共享 source 下的 lineage-frequency 响应。
+
+
+### T19：共享 source 成本介导谱系频率审计
+
+T19 在 `0.0000078125` 安全尺度下使用四类 phenotype 平衡 founder 和五臂 shared-checkpoint control。期末 3/3 source 均出现低成本方向；zero-content/no-recall 和 equal-total controls 证明该方向不依赖 recalled content，也不能只由总体扣除解释。
+
+但预注册资格还要求每个 source 至少两个检查点重复相对 equal-total control 的 mean-cost 下降与 low-cost frequency 上升。source 13801 仅在期末满足，因此 T19 不获稳定谱系频率资格。T20 只能在相同尺度、source、horizon 和健康门下增加预注册时间分辨率，审计 onset、sign reversal 和连续稳定窗口；不得把期末单点称为自然选择或认知优势。
+
+
+### T20：成本介导谱系频率时序稳定性审计
+
+T20 保持 T19 的 source、尺度、五臂控制和 480 tick，只增加每 40 tick 一次的只读观察。期末 3/3 source 均表现为平均结构成本下降、低成本 phenotype 频率上升和负成本斜率，但只有 source 13802 满足期末连续四点、覆盖 120 tick 的稳定窗口。
+
+source 13801 在中期反复失去 low-frequency 方向，期末连续三点；source 13803 在早期连续四点后发生反转，期末只恢复一个点。因此 T20 不获跨 source 时序稳定资格。下一项只能分解出生、死亡、存续和 lineage expansion/extinction，不能把期末方向或单个 source 的窗口称为自然选择、认知优势或语言前兆。
+
+
+## T21 冻结：phenotype-specific 人口流分解
+
+T21 没有修改通用 Subject VM runtime。它保持 T20 的 source、安全尺度、五臂 shared-checkpoint controls、480 tick、mutation-off 和密集观察点，直接从 committed BirthAllocationPlan 与 DeathEventPlan 记录每个 phenotype 的出生、死亡、founder/descendant survival 与 lineage expansion/extinction。
+
+所有 arm/phenotype/observation 的 `initial + births - deaths = alive` 恒等式精确成立；三个 source 的每次完整方向切换均伴随实测人口流差异。但 source 13801 的期末 equal-total 差异主要来自 low-cost birth advantage，13802/13803 主要来自 low-cost survival advantage；相对 accounting 的高成本 birth suppression/mortality 也不统一。
+
+因此 T21 只资格化可观测的人口流分解，不资格化单一普适选择机制。T22 只能在新的独立 source 上复现这些模式；不得引入 reward、value、multi-head、retention 或语言。
+
+
+## T22 冻结：独立 source 人口机制类别部分复现
+
+T22 没有修改通用 Subject VM runtime。它在新 source `13901～13903` 上复用 T21 的安全尺度、五臂 shared-checkpoint controls、480 tick、mutation-off 和 committed lifecycle 人口流记录。
+
+正式结果只复现 birth-driven 类别：相对 equal-total 的期末主导项在三个新 source 中均为 high-cost birth suppression；T21 的 low-survival / high-mortality survival-driven 类别没有在新 panel 成为主导项。部分 source 仍复现 low-cost lineage expansion 或 high-cost lineage extinction，但不足以资格化完整机制异质性。
+
+因此 T22 冻结为部分复现失败。T23 只能记录精确 entity-ticks、lineage-ticks、reproduction opportunities，并比较 raw count 与 exposure-normalized birth/death hazard；不得改变 safe scale、source、horizon、控制或类别定义，也不得引入 reward、value、multi-head、retention 或语言。
+
+
+## T25：精确注册状态与 overlap 前置条件
+
+T25 不增加 ThoughtEvent、recall path、action-logit route 或语言机制。Study-only observer 注册决定 action probability 的完整 policy-time 状态，并验证 physical、zero-content、no-recall 的注册状态 digest 一致。Physical 与 equal-total 只允许在实际共有的精确 lineage-state 上共同随机数重放。
+
+正式六 source 结果中，12 个 source×phenotype 组的 exact policy-state 与 exact lineage-state overlap 均为零。该结果说明物理成本改变后的轨迹立即进入不同的精确状态支持；它不说明哪一个 exclusive state 具有认知意义，也不允许用粗分箱、nearest-neighbor 或浮点量化替代精确支持。T26 只允许对实际 exclusive-support state 做预注册 policy-time intervention。语言、对象指称、跨 seed 编码同态、world channel 和 signal 反向干预继续阻塞。

@@ -256,3 +256,11 @@ Subject VM 的详细协议和机制语义由 `docs/PARTITIONED_SUBJECT_GRAPH_VM.
 ## T12 表型敏感成本边界
 
 `SubjectVMRecallStructureCostConfig` 是 `structure_evolution` 下默认关闭的可选合同；`recall_cost.py` 只读取 Subject VM 结构数组并返回 per-row cost breakdown。runtime 负责将实际 search/read/ingress 与静态维护分项累计到 recall accounting。该层不修改 energy、Objective-Fact、action 或 retention。
+
+## T14 真实周转资格失败边界
+
+T14 将 T13 的 physical recall cost 放入 480-tick 真实 birth/death 周转，并从每个 shared full-world checkpoint 分出 accounting-only、physical identity、zero-content 等成本和 study-only no-recall counterfactual cost-match 四臂。
+
+为满足 action-routing 所有权，T14 使用 `D1-N-derived` 底物：保留 D1-N 的世界、资源、繁殖/死亡、information、social、control、resource-metabolism functional modules 与 physiology，但不导入与 Subject VM 竞争的 latent/working-memory/sparse-selection routers 或依赖它们的 differentiation。该底物重新独立资格化，不继承 D1-N ready 状态。
+
+T13 的 `0.0005 energy/count unit` 在 3/3 source 中破坏 alive 与 birth 门槛；zero-content 与 no-recall 等成本控制和 identity 世界状态精确一致，说明失格是物理能量尺度问题，不是 recalled content。下一步只能进行预注册 cost-scale panel；不得直接进入选择、适应度或 lineage-frequency 解释。

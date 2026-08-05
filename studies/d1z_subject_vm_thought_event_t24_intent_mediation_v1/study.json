@@ -1,0 +1,35 @@
+{
+  "schema": "se-study-definition-v1",
+  "study_id": "d1z_subject_vm_thought_event_t24_intent_mediation_v1",
+  "title": "Subject VM ThoughtEvent T24 eligible-state and reproduction propensity mediation audit",
+  "status": "formal-cross-panel-eligible-state-propensity-audit",
+  "scientific_stage": "thought-event-t24-intent-mediation",
+  "authorization": {
+    "source_panels": {
+      "t21-reference": [13801, 13802, 13803],
+      "t22-independent": [13901, 13902, 13903]
+    },
+    "branch_ticks": 480,
+    "observation_ticks": [40, 80, 120, 160, 200, 240, 280, 320, 360, 400, 440, 480],
+    "health_checkpoints": [120, 240, 360, 480],
+    "replicated_safe_scale": 0.0000078125,
+    "shared_checkpoint_per_source": true,
+    "five_arm_controls_unchanged": true,
+    "full_masked_reproduction_probability_recorded": true,
+    "sampled_body_action_recorded": true,
+    "final_intent_recorded": true,
+    "beginning_and_policy_time_eligibility_distinguished": true,
+    "energy_fertility_age_resource_and_lineage_state_recorded": true,
+    "dedicated_reproduction_cooldown_state_available": false,
+    "lineage_cells_recorded": true,
+    "coarse_state_cells_recorded": true,
+    "lineage_state_cells_recorded": true,
+    "minimum_lineage_state_common_support": 0.25,
+    "sampled_action_residual_separated": true,
+    "mutation_after_branch": false,
+    "natural_selection_claim": false,
+    "ecological_fitness_claim": false,
+    "cognitive_intent_claim": false,
+    "coarse_strata_causal_mediation_claim": false
+  }
+}

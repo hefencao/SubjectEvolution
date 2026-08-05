@@ -401,3 +401,92 @@ port identity 本身不被定价，因为当前每条 ingress 都只读取一个
 T13 增加默认关闭的 `recall-structure-physical-energy-coupling-v1`。activation 产生结构维护、search、read 与 ingress 的 per-row cost batch，simulation 在普通 tick 末实体能量结算中按声明比例扣除。全分项扣除可由结构分项和操作分项精确相加重建；zero-content 等结构控制和 study-only no-recall 等成本控制用于分离物理扣除与 recalled content。
 
 该机制不使用 Objective-Fact、value、fitness 或 observer score。正式八 tick panel 只排除立即崩落；没有 birth/death，故健康周转与自然选择仍未资格化。下一边界为 T14 shared-source 多代周转审计。
+
+## T14 冻结：物理成本下的真实周转资格失败
+
+T14 在真实 Simulation birth/death 中审计 T13 物理耦合。Accounting-only 在三个 source 中通过既有周转门槛，但 `0.0005 energy/count unit` 的 physical identity、zero-content 与 no-recall cost-matched 三臂均从 tick 120 起失格。三个等成本臂的世界与实体状态精确一致；identity 保留真实 recall parent lineage，而 no-recall control 不建立 parent link。因此 failure 归因于物理成本规模，而不是 ThoughtEvent 内容。
+
+当前 runtime 机制本身仍有效，失败的是该固定换算率在该周转底物上的资格。T15 必须保持 source、门槛和控制不变，仅对事前声明的换算率做资格面板；不得把较低安全尺度称为最优、适应或认知价值。
+
+
+## T15 尺度面板结果
+
+T15 保持 T14 source、horizon、门槛与 controls 不变。`0` accounting baseline 为 3/3 ready，`0.00003125` 为 2/3 ready，所有更高尺度为 0/3 ready。因此尚无正的 turnover-safe scale；T16 必须在新的、更低预注册区间中继续，不能直接进入 lineage-frequency selection。
+
+
+## T16 更低成本尺度边界
+
+冻结 source 13701～13703 上，`0.000015625 energy/count unit` 是最高连续通过 T14 健康门槛的预注册正尺度，`0.00003125` 是首个更高失败尺度。该边界尚需 T17 新独立 source 复现，不能直接用于 lineage-frequency 或 cost-mediated selection。
+
+
+## T17：独立 source 成本边界复现
+
+T17 在新 source 13801～13803 上复测 T16 的 `0.000015625` 与 `0.00003125`。前者只通过 2/3 source，未取得跨 source 安全资格；后者同样只通过 2/3，继续作为非普适安全点。等成本 controls 精确成立，失败不能归因于 recalled content。
+
+下一步只能在相同独立 source 上建立更低的预注册尺度面板。安全尺度恢复跨 source 资格前，不得开展 lineage-frequency 或 cost-mediated selection。
+
+
+## T18：独立 source 更低成本尺度资格
+
+T18 在 13801～13803 上形成 `0.0000009765625～0.0000078125` 的 3/3 连续安全前缀，`0.000015625` 仍为 2/3。结合 T16 旧 source 面板，当前最高已测试跨面板安全尺度冻结为 `0.0000078125`。等成本 controls 精确成立。T19 可在该尺度下审计共享 source lineage-frequency，但不得预设自然选择、认知价值或 read-head 角色。
+
+
+## T19 冻结：期末成本方向一致、时间重复资格不足
+
+T19 没有改变通用 Subject VM runtime；它在冻结安全尺度下增加 shared-source experimental controls。physical heterogeneous、zero-content 和 no-recall 三臂保留 phenotype-specific debit；study-only equal-total arm保留每 tick 总扣除，但近似均匀分配到存活实体。
+
+期末 3/3 source 的 living phenotype 分布都向较低结构成本移动，但一个 source 没有在多个预注册检查点重复该联合方向。因此不能将单个期末频率差称为稳定选择响应。T20 只允许时序观测改进，不增加 reward、value、multi-head、retention 或语言机制。
+
+## T20 冻结：密集轨迹仍未形成跨 source 期末稳定窗口
+
+T20 没有修改通用 Subject VM runtime。它保持 T19 的 source、安全物理成本尺度、五臂 shared-checkpoint controls、480 tick 与 mutation-off 合同，只增加每 40 tick 一次的 study-only 只读人口观测。健康门仍只使用原 120/240/360/480 检查点。
+
+三个 source 的期末均出现低成本结构方向，但只有一个 source 形成期末连续 120 tick 的完整支持窗口。另两个 source 呈现中期或后期反转，其中一个 source 的最长连续支持发生在早期而非期末。因此当前证据只能说明表型成本方向可出现并反复消失，不能把 lineage depth、期末频率或单个稳定 source 解释为统一选择响应。
+
+T21 只允许增加 phenotype-specific birth、death、survival、lineage extinction 与 expansion 的可审计分解；不得改变 safe scale、source、horizon、控制或健康门，也不得引入 reward、value、multi-head、retention 或语言。
+
+
+## T21：study-only 人口流可观测性
+
+T21 不增加 Subject VM 节点、edge、recall path 或运行时状态。实验 runner 在每 tick world commit 后读取 canonical BirthAllocationPlan 与 DeathEventPlan，并用 stable entity/lineage identity 将出生和死亡归入 frozen founder phenotype。该观测不参与 action、energy、birth、death 或 mutation。
+
+记录同时覆盖 founder/descendant death、living/extinct/expanded lineage，并用累计和 observation-window 两层人口恒等式验证。T21 结果表明 T20 反转可以由真实人口流解释，但不同 source 由不同 birth/survival 组合主导。下一阶段只能做独立 source 复现，不能据此改变 Subject VM 架构或增加多头读取、retention、语言。
+
+
+## T22：独立 source 人口机制类别复现边界
+
+T22 复用 T21 的 study-only lifecycle observer，不增加 Subject VM 节点、edge、recall path、runtime state 或成本语义。新 source `13901～13903` 的 committed birth/death plans 继续能够精确重建全部 phenotype 人口流与方向切换。
+
+独立 panel 只复现 birth-driven 类别；survival-driven 类别未复现。该结果表明 raw birth/death count 的主导分类仍可能受到不同 phenotype/entity 存活暴露量影响。T23 仅允许增加 exposure-normalized hazard 观测，不允许改变 Subject VM 行为、safe scale、五臂控制、health gates、multi-head、retention 或语言边界。
+
+
+## T23：暴露归一化人口 hazard 边界
+
+T23 不增加 Subject VM 节点、edge、recall path、runtime state 或成本语义。study-only observer 在每 tick 读取真实 entity/lineage exposure、eligible reproduction state、sampled REPRODUCE intent、resource-qualified intent、committed birth 与 founder/descendant death risk；全部观察都发生在既有 action、cost settlement 和 lifecycle commit 边界之外。
+
+跨 T21 reference panel `13801～13803` 与 T22 independent panel `13901～13903` 的正式结果表明：两个 survival-driven raw-count seed 在 entity-at-risk exposure 归一化后均不再由 survival hazard 主导；三个 birth-driven independent seed 均保留 birth-hazard component。六个 source 中 raw/hazard 类别只一致 4 个，类别与方向同时一致 2 个，并出现 2 个同类方向反转。
+
+physical 与 equal-total control 的 resource qualification、capacity rejection、birth per intent 和 birth per qualified intent 精确一致；birth-hazard 差异定位到 `REPRODUCE intent / eligible entity-tick`。因此当前路径只授权 T24 分解 eligible-state composition 与 policy intent propensity，不授权修改 Subject VM 图、引入 reward/value、多头读取、retention 或语言。
+
+
+## T24：eligible-state 与 reproduction-probability 中介边界
+
+T24 不增加 Subject VM 节点、edge、recall path、runtime state 或 action-logit route。study-only observer 在 authoritative policy mask 上重建完整 masked `P(REPRODUCE)`，并分别记录 sampled body action 与 final intent。Beginning-of-tick eligibility 仅作为旧 opportunity denominator 保留；正式概率审计使用 pre-step resource metabolism 后的 policy-time mask。当前 runtime 没有独立 reproduction cooldown 状态。
+
+跨六个 source 的 lineage-state common support 均超过预注册 `0.25` 门槛，分解恒等式精确成立。12 个 source×phenotype 组中，共同状态/谱系组成主导 6 组，非共同支持主导 3 组，分类采样残差主导 3 组，同注册 lineage-state propensity 主导 0 组。Subject VM 与 knowledge 对 action logits 的非零注入计数均为 0。
+
+因此当前证据只说明物理成本通过身体/环境状态与谱系组成间接改变 reproduction probability exposure；它不证明 recalled content 形成 policy preference。T25 只能增加 exact registered-state intervention 或 matched-state replay，不允许增加 reward/value、多头读取、retention、语言或 Subject VM→action logits 新路径。
+
+
+## T25：精确注册状态 matched replay 边界
+
+T25 仅增加 study-only 只读 observer 和确定性 sidecar，不修改 Subject VM runtime schema、graph activation、recall、cost settlement 或 action routing。精确注册状态覆盖 policy-time features、继承 strategy、authoritative action mask、knowledge/Subject VM residual logits 与 temperature；lineage identity 单独注册。
+
+六 source 正式结果显示 physical 与 equal-total 的 exact policy-state 和 exact lineage-state 支持均完全分离。T24 的 coarse registered-cell common support 因而只能作为描述性分层，不能作为精确因果匹配。当前只授权 T26 对 exclusive-support policy-time state 进行预注册 intervention；不授权增加 Subject VM→action logits、reward/value、多头读取、retention、语言或语义状态。
+
+
+## T26：exclusive-support 固定策略函数干预边界
+
+T26 不增加 Subject VM runtime 路径，仅复用 T25 formal allowed exact states，对冻结的 policy payload 做 study-only 概率重算。same-lineage pair 固定 inherited strategy，只替换 trajectory-state components；cross-lineage donor 固定 physical target state，只替换同 phenotype 的 inherited strategy。
+
+96/96 T26 pairs 全部可达并精确重建，`REPRODUCE` strategy row 是最敏感 action component。T27 的 L2=0.08 transient row 干预未跨越 categorical draw；T28 进一步完成 L2=0.08～0.40 五点资格面板，donor-direction 最多仅 2/6 source crossing，且 0.40 的 equal-dose orthogonal 也为 2/6，没有合格 world bridge。当前只授权 T29 精确 draw-margin 与 gene-bound crossing feasibility 审计；不授权追加剂量、延长 horizon、整 strategy/genotype 替换、Subject VM→action logits、reward/value、multi-head、retention 或语言。

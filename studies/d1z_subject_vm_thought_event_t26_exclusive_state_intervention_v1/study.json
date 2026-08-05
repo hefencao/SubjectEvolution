@@ -1,0 +1,35 @@
+{
+  "schema": "se-study-definition-v1",
+  "study_id": "d1z_subject_vm_thought_event_t26_exclusive_state_intervention_v1",
+  "title": "Subject VM ThoughtEvent T26 exclusive exact state policy-function intervention",
+  "status": "formal-cross-panel-exclusive-state-policy-function-intervention",
+  "scientific_stage": "thought-event-t26-exclusive-state-intervention",
+  "authorization": {
+    "source_panels": {
+      "t21-reference": [13801, 13802, 13803],
+      "t22-independent": [13901, 13902, 13903]
+    },
+    "branch_ticks": 480,
+    "health_checkpoints": [120, 240, 360, 480],
+    "replicated_safe_scale": 0.0000078125,
+    "shared_checkpoint_per_source": true,
+    "full_horizon_five_arm_controls_reused_from_t25": true,
+    "target_registry": "protocols/targets/subject_vm_thought_event_t26_exclusive_state_targets_v2.json",
+    "target_registry_source_project_version": "0.188.0",
+    "deterministic_replay_stops_after_all_targets_are_captured": true,
+    "target_pair_count_per_seed_group": 8,
+    "same_lineage_state_component_intervention": true,
+    "cross_lineage_strategy_component_intervention": true,
+    "individual_feature_swap_reported": true,
+    "individual_action_strategy_row_swap_reported": true,
+    "read_only_policy_function_recomputation": true,
+    "world_state_or_action_changed": false,
+    "target_selection_uses_intervention_outcomes": false,
+    "exact_matching_relaxed": false,
+    "nearest_neighbor_or_imputation": false,
+    "mutation_after_branch": false,
+    "natural_selection_claim": false,
+    "ecological_fitness_claim": false,
+    "cognitive_intent_claim": false
+  }
+}

@@ -1,0 +1,34 @@
+{
+  "schema": "se-study-definition-v1",
+  "study_id": "d1z_subject_vm_thought_event_t16_lower_cost_scale_v1",
+  "title": "Subject VM ThoughtEvent T16 lower physical recall-cost scale qualification",
+  "status": "frozen-qualified-positive-safe-scale-boundary",
+  "scientific_stage": "thought-event-t16-lower-cost-scale-qualification",
+  "authorization": {
+    "reused_frozen_seed_panel": [
+      13701,
+      13702,
+      13703
+    ],
+    "branch_ticks": 480,
+    "scales": [
+      0.0,
+      1.953125e-06,
+      3.90625e-06,
+      7.8125e-06,
+      1.5625e-05,
+      3.125e-05
+    ],
+    "known_t15_failed_upper_bound_retested": 3.125e-05,
+    "same_t14_health_thresholds": true,
+    "shared_source_checkpoint_per_seed": true,
+    "zero_content_equal_cost_control": true,
+    "no_recall_counterfactual_cost_match_study_only": true,
+    "mutation_after_branch": false,
+    "scale_added_after_observation": false,
+    "seed_replacement_after_observation": false,
+    "natural_selection_claim": false,
+    "ecological_fitness_claim": false,
+    "cognitive_value_claim": false
+  }
+}

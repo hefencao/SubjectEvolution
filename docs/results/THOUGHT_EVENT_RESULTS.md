@@ -349,3 +349,265 @@ zero-content 与 identity 的物理扣除一致；no-recall cost-matched control
 assessment SHA-256：`e983c2af233cd5ca951e93e600afedfd8d68303dc20fdb36dcffcf67c19f21f5`。
 
 T13 只授权短期、价值中立的物理成本结算与消融，不授权健康周转、自然选择、生态适应度、认知价值、multi-head、retention 或语言。下一边界为 T14 shared-source 多代周转资格。
+
+## T14：物理 recall 成本下的真实周转资格失败（v0.177）
+
+T14 使用 13701～13703 三个 shared source，每个 source 从同一 full-world checkpoint 分出 accounting-only、physical identity、zero-content 等成本与 study-only no-recall counterfactual cost-match 四臂，真实运行 480 tick birth/death。
+
+底物保留 D1-N 的世界、资源、繁殖/死亡、information、social、control、resource-metabolism functional modules 与 physiology，但因 Subject VM 所有权合同不导入 latent policy、working memory、sparse-selection router 和 differentiation。因此该 `D1-N-derived` 底物独立重新资格化。
+
+Accounting-only 在 3/3 source 中通过 120/240/360/480 周转门槛。T13 冻结换算率 `0.0005 energy/count unit` 下，physical identity、zero-content 和 no-recall cost-matched 三臂在 3/3 source 中均从 tick 120 起低于 alive 与 birth 门槛。tick 480 时 physical identity alive 为 38～74，births/initial 为 0.3125～0.5；accounting-only alive 为 156～192，births/initial 为 1.2734～1.5469。
+
+三个 physical-cost 臂的物理成本与世界/实体状态精确一致；identity 产生真实 recall parent links，no-recall control 不产生 parent links。因此失格归因于物理扣除尺度，而不是 recalled content。T14 冻结为 qualification failure，不授权自然选择、生态适应度、认知价值或 lineage-frequency 解释。下一边界为 T15 预注册 turnover-safe physical cost scale panel。
+
+
+## T15：真实周转物理成本尺度资格未通过（v0.178）
+
+T15 严格复用 T14 的三个 shared source、480 tick、健康门槛和等成本控制，预注册尺度 `0`、`0.00003125`、`0.0000625`、`0.000125`、`0.00025`、`0.0005`。
+
+- accounting-only：3/3 source 合格；
+- `0.00003125`：2/3 source 合格，seed 13703 在 tick 361/481 低于 alive count/fraction 门槛；
+- `0.0000625` 及以上：0/3 source 合格；
+- 所有尺度的 identity、zero-content 和 no-recall cost-matched controls 成本与世界状态精确一致。
+
+因此本面板最高安全点仍为 `0`，首个正失败点为 `0.00003125`。没有找到正的周转安全尺度，也没有事后追加更小比例。T15 不授权自然选择、生态适应度、认知价值或 lineage-frequency 解释。
+
+冻结 assessment SHA-256：`95545614edab8e02d08b218805e8f4e6b9be6ccf1077ebcb47fb238110454833`。
+
+
+## T16：更低物理 recall 成本尺度资格（v0.179）
+
+T16 严格复用 T14/T15 的三个 shared source、480 tick、健康门槛与等成本控制，在 T15 失败上界以下预注册 `0.000001953125`、`0.00000390625`、`0.0000078125`、`0.000015625`，并复测 `0.00003125`。
+
+- 前四个正尺度均为 3/3 source 合格；
+- 最高已测试安全尺度：`0.000015625`；
+- 首个更高失败尺度：`0.00003125`；
+- 安全尺度期末 alive：104～137；births/initial：1.03125～1.2109375；
+- 所有 identity、zero-content 与 no-recall cost-matched controls 精确成立。
+
+冻结 assessment SHA-256：`374720b1e4f5a7dbae977877ce62311e14fc66489de25741004de8240f922abd`。T16 不授权自然选择、生态适应度、认知价值或通用安全性；下一边界为新独立 source 复现。
+
+
+## T17：独立 source 成本边界复现
+
+T17 使用新 seed 13801～13803，保持 T14/T16 的 128 初始实体、480 tick、健康门槛、shared checkpoint 与三类等成本物理控制，只复测 `0.000015625` 和 `0.00003125`。
+
+正式结果：
+
+- accounting-only：3/3 source 合格；
+- `0.000015625`：2/3 source 合格，identity final alive 为 94～167；
+- `0.00003125`：2/3 source 合格，identity final alive 为 94～136；
+- seed 13802 在两个尺度下期末 alive 均为 94，低于冻结的 96 门槛；
+- zero-content 与 no-recall 等成本 controls 在全部 source/尺度中精确成立。
+
+冻结状态为 `t17-independent-source-safe-scale-replication-failed-higher-failure-replicated`。T16 安全点未跨 source 复现；高尺度不具 3/3 安全性的结果继续成立。T17 不授权 lineage-frequency、自然选择、适应度或认知价值解释。
+
+
+## T18：独立 source 更低物理成本尺度资格（v0.181）
+
+T18 复用 13801～13803、480 tick、T14 健康门槛和三类等成本控制，预注册 `0.0000009765625`、`0.000001953125`、`0.00000390625`、`0.0000078125` 与 `0.000015625`。
+
+- 前四个正尺度均为 3/3 source 合格；
+- 最高已测试安全尺度：`0.0000078125`；
+- 首个更高失败尺度：`0.000015625`；
+- 安全尺度期末 alive：101～191；births/initial：1.046875～1.5546875；
+- 失败上界为 2/3 source，13802 期末 alive 为 94；
+- 所有 identity、zero-content 与 no-recall cost-matched controls 精确成立。
+
+结合 T16 旧 source 面板，`0.0000078125` 获得跨面板支持。该结论只资格化物理成本尺度，不授权自然选择、生态适应度、认知价值、multi-head、retention 或语言。
+
+- study SHA-256：`17afb989f01c90863514fcf83b23baf2d564f139b913ee207cee3175ce4b5d17`
+- assessment SHA-256：`6f10a54600df334dfaa894993054f52b0337733b55e4c170f365005867b90b9b`
+
+
+## T19：共享 source 物理成本介导谱系频率审计（v0.182）
+
+T19 在 T18 跨面板复现的安全尺度 `0.0000078125` 下，使用 source 13801～13803、128 个 phenotype 平衡 founder、480 tick 真实 birth/death 和五臂 shared-checkpoint 设计。disabled、low、medium、high-cross-region 各有 32 条 founder lineage，分支后关闭 mutation。
+
+五臂为 accounting-only、physical heterogeneous、zero-content equal-cost、no-recall cost-matched，以及 study-only physical equal-total-cost control。equal-total arm 逐 tick 复用 heterogeneous arm 的精确总 cost units，再用稳定 entity ID hash 近似均匀分配；个体间整数余数差不超过 1 unit。
+
+冻结结果：
+
+- 五臂在 3/3 source 中全部通过 T14 健康门；
+- identity、zero-content、no-recall 的物理成本、action 和最终世界/实体状态精确一致；
+- equal-total arm 的累计 units/energy 与 heterogeneous arm 精确一致；
+- 期末 3/3 source 均出现 living mean structure cost 下降、disabled+low frequency 上升和负 cost-response slope；
+- physical minus accounting 的期末 mean-cost 差中位数为 `-0.4172616214501037`，low-cost frequency 差中位数为 `0.03616919009853403`；
+- physical minus equalized 的期末 mean-cost 差中位数为 `-1.5466915135918615`，low-cost frequency 差中位数为 `0.024994823557251356`；
+- 但 source 13801 只有 tick 481 同时满足相对 equalized 的 mean-cost 下降与 low-cost frequency 上升，未达到每 source 至少两个预注册检查点的时间重复门。
+
+因此 T19 状态为 `t19-lineage-frequency-response-not-qualified`。它支持“期末方向在三个 source 中一致”这一受限观察，但不资格化稳定谱系频率响应，更不授权自然选择、生态适应度、认知价值、multi-head、retention 或语言。
+
+- study SHA-256：`48d48a548841dcfcd3db8acce89a0048b25eedb3a2f2a9d3ebc46d19dc7b50aa`；
+- assessment SHA-256：`543f1f7a908894b253002d6fba7639ec1c3d10ec41614c5f55eb6d12624d3aab`。
+
+## T20：成本介导谱系频率时序稳定性审计（v0.183）
+
+### 设计
+
+- source：13801～13803；
+- 安全尺度：`0.0000078125`；
+- 五臂：accounting-only、physical heterogeneous、zero-content、no-recall cost-matched、physical equal-total-cost；
+- 480 tick 真实周转，mutation 关闭；
+- 只读观察点：branch tick 40～480，每 40 tick 一次；
+- 健康门仍只使用 branch tick 120/240/360/480；
+- 稳定资格：期末连续四个观察点同时相对 accounting 与 equal-total 满足 mean cost 下降、low-cost frequency 上升和负 cost-response slope。
+
+### 冻结结果
+
+| 指标 | 结果 |
+|---|---:|
+| 五臂周转健康 source | 3/3 |
+| content/no-recall controls | 精确 |
+| equal-total 每 tick 总扣除 | 精确 |
+| 期末完整方向 source | 3/3 |
+| 期末连续 120 tick 稳定窗口 source | 1/3 |
+| 首次完整方向 branch tick | 120～160 |
+| 13801 terminal support points | 3 |
+| 13802 terminal support points | 5 |
+| 13803 terminal support points | 1 |
+| 13801/13802/13803 支持→不支持反转次数 | 2 / 2 / 2 |
+
+`13803` 在早期 branch tick 120～240 形成连续四点支持，随后反转；`13801` 在期末形成连续三点；只有 `13802` 形成期末连续五点。该结果说明 T19 期末方向不是三个 source 中都只出现于孤立单点，但仍不存在跨 source 统一的期末稳定窗口。
+
+正式状态：`t20-temporal-stability-not-qualified`。
+
+T20 不授权自然选择、生态适应度、认知价值、multi-head、retention 或语言。下一项只允许在相同 source、尺度、horizon、控制和观察点下分解 phenotype-specific birth/death/survival 与 lineage expansion/extinction。
+
+冻结 assessment SHA-256：`d02bbabd461a8d5fe95eb0326718053ec166ee094f6fefceaf0dc86952298e6f`。
+
+
+## T21：phenotype-specific 人口流分解审计（v0.184）
+
+### 设计
+
+- source：13801～13803；
+- safe scale：`0.0000078125`；
+- 五臂、480 tick、健康门、mutation-off 与每 40 tick 观察点保持 T20 不变；
+- 每 tick 直接读取 committed `BirthAllocationPlan` 和 `DeathEventPlan`；
+- 按 founder lineage 标注 phenotype，区分 founder/descendant death，并记录 lineage extinction/expansion；
+- 对每个 arm、phenotype、observation 校验累计和区间人口恒等式。
+
+### 冻结结果
+
+| 指标 | 结果 |
+|---|---:|
+| 五臂周转健康 source | 3/3 |
+| content/no-recall controls | 精确 |
+| equal-total 每 tick 总扣除 | 精确 |
+| population reconstruction | 全 arm/phenotype/observation 精确 |
+| 每 source 完整方向切换次数 | 5 |
+| 切换具有实测人口流差异 | 3/3 source 全部 |
+| 单一跨 source 主导机制 | 否 |
+
+期末相对 equal-total 的主导人口流为：13801 `low_birth_advantage`，13802/13803 `low_survival_advantage`。相对 accounting，13801/13803 主要为 `high_birth_suppression`，13802 为 `high_mortality_excess`。lineage expansion/extinction 也没有形成统一方向。
+
+正式状态：`qualified-phenotype-specific-demographic-flow-decomposition-with-source-dependent-reversal-mechanisms`。
+
+该结果资格化 birth/death/survival 与 lineage flow 的精确分解，不授权自然选择、生态适应度、认知价值、multi-head、retention 或语言。下一项仅允许 T22 新独立 source 复现。
+
+- study SHA-256：`c275d84bf4559cb64510738b92d03c5da3903547c201e444b78001ccb1022ed5`；
+- assessment SHA-256：`cefecd73836c50044cf7fcc052dad214e79f52d8843cdaef382f56f4c012e675`。
+
+
+## T22：独立 source 人口机制类别复现（v0.185）
+
+T22 在新 source `13901～13903` 上复用 T21 的安全尺度 `0.0000078125`、五臂 shared-checkpoint controls、480 tick horizon、密集观察与 committed lifecycle-plan 人口流分解。
+
+冻结结果：
+
+- 五臂周转健康、内容/no-recall 与 equal-total controls、人口恒等式全部通过；
+- 三个 source 的完整方向切换次数为 `7 / 3 / 4`，且全部有实测人口流差异；
+- birth-driven 类别复现；
+- survival-driven 类别未复现；
+- 相对 equal-total 的期末主导项在 3/3 source 中均为 `high_birth_suppression`；
+- 相对 accounting 的主导项为 `high_birth_suppression / low_birth_advantage / high_birth_suppression`；
+- low-cost lineage expansion 与 high-cost lineage extinction 仅部分复现。
+
+正式状态为 `t22-independent-demographic-mechanism-replication-not-qualified`。study checksum 为 `7fdc1cc47ba9a0c6cf960dc2032f00f7d68e65e15559687387e55404ad32a53d`，assessment checksum 为 `140cc893e99f977666a1eeaad9c27b90d9de6a229a09e37950e7310233debf69`。
+
+该结果不授权自然选择、生态适应度或认知价值。下一项仅允许 T23 exposure-normalized birth/death hazard 分解。
+
+
+## T23：暴露归一化人口 hazard 分解（v0.186）
+
+T23 在 T21 reference panel `13801～13803` 与 T22 independent panel `13901～13903` 上重新运行安全尺度 `0.0000078125`、五臂 shared-checkpoint controls、480 tick 周转与 mutation-off 合同。每 tick 精确记录 entity-ticks、lineage-ticks、eligible reproduction entity-ticks、REPRODUCE intents、resource-qualified intents、committed births、founder/descendant at-risk ticks 与 deaths。
+
+正式结果：
+
+- 六个 source 的全部五臂通过健康门，content/no-recall 与 equal-total controls 精确；
+- T21 的 survival-driven raw class 为 2 个，归一化后仍由 survival hazard 主导为 `0/2`；
+- T22 的 birth-driven raw class 为 3 个，归一化后仍有 birth-hazard component 为 `3/3`；
+- raw/hazard class 相对 equal-total 一致 `4/6`，class 与方向同时一致 `2/6`；
+- 同类方向反转 `2/6`；
+- resource qualification、capacity 与 committed-birth conversion 在 physical/equal-total 间精确一致；
+- 差异精确定位到 `reproduction intent / eligible entity-tick`，而不是 intent 后的资源资格或 birth commit。
+
+因此 T21 的 survival-driven 原始计数分类被冻结为 exposure-confounded，不再作为稳定 survival mechanism。正式状态为 `qualified-exposure-normalized-hazard-decomposition-survival-class-exposure-confounded`。study checksum 为 `7daf00385eadecad3fa3b8cfb35730c1216e2e9df85e71d1c38e4914e882dfcb`，assessment checksum 为 `2d2f70e7175f50d7b7be300f0171b12c5ef36a6e16cdbd0dbad883246f0335e6`。
+
+该结果只授权 T24 eligible-state 与 reproduction-intent propensity mediation 审计，不授权自然选择、生态适应度、认知价值、multi-head、retention 或语言。
+
+
+## T24：eligible-state 与 reproduction-intent propensity 中介（v0.187）
+
+T24 在 T21 reference panel `13801～13803` 与 T22 independent panel `13901～13903` 上重新运行安全尺度 `0.0000078125`、五臂 shared-checkpoint controls、480 tick 周转与 mutation-off 合同。每 tick 在 authoritative policy mask 上重建完整 `P(REPRODUCE)`，并分离 sampled body action、final intent、beginning/policy-time eligibility、lineage exposure 与注册 coarse state cells。
+
+正式结果：
+
+- 6/6 source 的全部五臂健康，content/no-recall、equal-total 与 observer controls 精确；
+- Subject VM 与 knowledge action-logit 非零计数均为 0；
+- minimum lineage-state common support 为 physical `0.4078869923484403`、equalized `0.4676775738228252`，通过冻结门槛 `0.25`；
+- 最大分解重建残差 `2.42861286636753e-17`；
+- 12 个 source×phenotype 组中，共同状态/谱系组成主导 6 组，非共同支持主导 3 组，分类采样残差主导 3 组，同注册 lineage-state propensity 主导 0 组；
+- 完整概率与 sampled intent 方向一致 11/12。
+
+正式状态为 `qualified-eligible-state-and-reproduction-propensity-mediation-audit`。study checksum 为 `276efb82103b70abfdf2134e29f271d7cb550f4705cd987e2fbbd909fd8c0df1`，assessment checksum 为 `0cce881b777c7821acab85241ba313d01758894e28319fd69a469b4c3f5f2539`。
+
+该结果资格化完整概率观测、共同支持与分解恒等式，不资格化因果中介、自然选择、适应度或认知意图。下一项只允许 T25 exact registered-state intervention 或 matched-state replay。
+
+
+## T25：精确注册状态 matched replay（v0.188）
+
+T25 在 T21/T22 六 source panel 上重跑相同安全尺度、五臂 shared-checkpoint controls 与 480 tick 周转。Study-only observer 注册完整精确 policy state，并以确定性 gzip sidecar 保存 physical/equal-total exact cells。共同随机数 replay 只允许实际共有的 exact lineage-state。
+
+正式结果：五臂周转与全部 controls 通过；observer logit/probability 重建、cell 内概率和 CDF 均满足精确门槛；12/12 source×phenotype 组的 exact policy-state common cell 与 exact lineage-state matched exposure 均为零，matched support 下界为 `0.0`，dominant component 全部为 `exclusive_exact_support`。最大分解重建残差为 `2.7755575615628914e-17`。
+
+正式状态为 `t25-exact-registered-state-overlap-failed`。该结果否定的是 matched replay 的共同支持前置条件，不是否定 T24 observer 或物理成本路径。T24 粗分箱 common support 不得提升为精确因果支持。下一项只允许 T26 exclusive-support policy-time state intervention。
+
+
+## T26：exclusive-support 固定策略函数干预（v0.189）
+
+T26 复用 T25 冻结的六 source full-horizon controls，并从 T25 allowed exact-state sidecars 预注册 12 个 source×phenotype groups、每组 8 对 same-lineage state targets 与一个 cross-lineage strategy donor。正式 replay 只运行到 target payload 全部捕获，intervention 仅重算固定 policy function，不修改 action/world。
+
+正式结果：96/96 pairs 全部可达；最大 capture tick 为 physical/equal-total `266/266`；payload probability 最大误差 `2.7459424234432817e-08`；12/12 组的 same-lineage trajectory-state response 与 cross-lineage strategy response 均非零，dominant family 全部为 `cross_lineage_strategy`。action-row 平均绝对响应前三位为 `reproduce`、`harvest`、`move_resource`；state feature 前两位为 `energy`、`mean_partner_need`。strategy response 符号跨 source 混合。
+
+正式状态为 `qualified-exclusive-state-policy-function-intervention-strategy-dominant`。study checksum 为 `adec1c73d785ff18be36f6ed837c633adf4f9da1dd6afb7f4c51d2c20fc8d365`，assessment checksum 为 `251f5ac8eb1b28d0ab457d3d6982ac89644e0f5e656530fd8560ac423b1389fd`。该结果仅资格化固定策略函数敏感性；T27 只允许单 strategy component 的有限剂量 world-trajectory bridge。
+
+## T27：有界 REPRODUCE-row 世界轨迹桥接（v0.190）
+
+T27 在 T26 冻结的六个 source 上，从每个 source 的 low/high 组中选择 REPRODUCE-row 平均绝对响应较大的目标组，并固定 anchor lineage 与同 phenotype donor lineage。四臂共享 source checkpoint：no-intervention、sham-zero-dose、donor-direction 和 equal-L2 orthogonal control。
+
+干预只在前 120 branch tick 临时作用于目标 lineage 及其后代的 REPRODUCE strategy row，L2 剂量为 `0.08`；row 在 policy call 后恢复，不写回 genotype、不遗传。后 120 tick 只用于观察 washout/follow-up。
+
+冻结结果：
+
+- 四臂健康、no-intervention/sham 精确性、equal-L2、row restore 和非目标 policy exactness 在 6/6 source 中通过；
+- target lineage 在 6/6 source 中可达，reproduction-eligible exposure 为 1～53；
+- donor-direction 平均绝对 `P(REPRODUCE)` 位移范围为 `0.0006926232132613778～0.006347471591010498`；
+- donor-direction 概率响应大于 equal-dose orthogonal control：3/6 source；
+- 同状态 categorical action change：0/6 source；
+- world trajectory divergence：0/6 source。
+
+正式状态为 `t27-bounded-strategy-probability-response-did-not-bridge-world-trajectory`。该失败说明冻结剂量不足以跨越实际 categorical draw；延长 follow-up 或只看期末人口不能替代 action-crossing 资格。
+
+- study SHA-256：`4d77f6d07574a009d6c8c79268baf98975fcbdb14f727f524805a3ab0afe1a1e`；
+- assessment SHA-256：`73f0ba5b827534abbf15b4ec66703552dd28c5adddb64faa4fa5626e271ca740`。
+
+
+## T28：有界 REPRODUCE-row 剂量/暴露资格面板（v0.191）
+
+T28 保持 T27 六个 source、目标 lineage、donor direction、equal-L2 orthogonal control 与 120-tick intervention window，预注册 L2 `0.08/0.16/0.24/0.32/0.40`。共同可行 L2 下界为 `0.43695935280443726`，全部剂量均无截断。
+
+五个剂量的 donor-direction action/world crossing source 数依次为 `0/6、1/6、1/6、1/6、2/6`；equal-dose orthogonal 为 `0/6、0/6、0/6、0/6、2/6`。全部剂量的健康、baseline/sham、equal-L2、row restore、non-target policy 与 target reachability 合同通过，但没有剂量达到冻结的 `4/6` bridge 门。
+
+正式状态为 `t28-no-bounded-dose-qualified-categorical-world-bridge`。study checksum 为 `5192b7be5632712ba4d418d23decd02f6289e3d69834543853f29bafb3ae6f4f`，assessment checksum 为 `cfefd3ac4cc4f43105c27cad00ff80b27651dfb3a9d3273fbe6dd3bf4d53d0bd`。T29 只允许审计 exact categorical draw margin 与 bounded crossing feasibility，不得向冻结面板追加剂量。

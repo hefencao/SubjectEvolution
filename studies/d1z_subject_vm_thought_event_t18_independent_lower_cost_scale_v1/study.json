@@ -1,0 +1,23 @@
+{
+  "schema": "se-study-definition-v1",
+  "study_id": "d1z_subject_vm_thought_event_t18_independent_lower_cost_scale_v1",
+  "title": "Subject VM ThoughtEvent T18 independent-source lower physical recall-cost scale qualification",
+  "status": "formal-independent-source-lower-scale-panel",
+  "scientific_stage": "thought-event-t18-independent-source-lower-cost-scale",
+  "authorization": {
+    "independent_seed_panel": [13801, 13802, 13803],
+    "branch_ticks": 480,
+    "checkpoints": [120, 240, 360, 480],
+    "initial_population": 128,
+    "positive_scales": [0.0000009765625, 0.000001953125, 0.00000390625, 0.0000078125, 0.000015625],
+    "t17_failed_upper_scale_retained": 0.000015625,
+    "same_t14_health_thresholds": true,
+    "shared_checkpoint_per_source": true,
+    "identity_zero_content_no_recall_equal_cost_controls": true,
+    "mutation_after_branch": false,
+    "scale_added_after_observation": false,
+    "seed_replacement_after_observation": false,
+    "natural_selection_claim": false,
+    "cognitive_value_claim": false
+  }
+}

@@ -1,0 +1,51 @@
+{
+  "schema": "se-subject-vm-thought-event-t14-turnover-decision-v1",
+  "project_version": "0.177.0",
+  "task_type": "BRANCH-EXP",
+  "status": "t14-turnover-qualification-failed",
+  "study_definition": "studies/d1z_subject_vm_thought_event_t14_turnover_v1/study.json",
+  "formal_assessment_fixture": "tests/fixtures/thought_event_t14_turnover.json",
+  "assessment_sha256": "1699b06caa60a52dc0263a3f4e01aa5ed0c0be4810c025f4e44139230b1429f1",
+  "study_sha256": "112da314ab595479d789d0a7618d3b5c9b3942c8e475f82f6084f883e180e0fb",
+  "seed_count": 3,
+  "source_contract": {
+    "real_simulation_birth_death": true,
+    "branch_ticks": 480,
+    "shared_full_world_checkpoint_per_seed": true,
+    "d1n_derived_substrate_requalified": true,
+    "legacy_action_routers_imported": false,
+    "mutation_after_branch": false,
+    "health_thresholds_changed_after_observation": false,
+    "seed_replacement_after_observation": false
+  },
+  "qualification": {
+    "required_ready_seed_count": 3,
+    "accounting_only_ready_seed_count": 3,
+    "physical_identity_ready_seed_count": 0,
+    "zero_content_ready_seed_count": 0,
+    "no_recall_cost_matched_ready_seed_count": 0,
+    "turnover_qualified": false
+  },
+  "physical_arm_ranges": {
+    "final_alive": [38, 74],
+    "cumulative_births_per_initial": [0.3125, 0.5],
+    "mean_generation": [0.868421052631579, 1.0789473684210527],
+    "founder_alive_fraction": [0.2702702702702703, 0.34210526315789475],
+    "physical_energy_total": [195.96749999999992, 200.7245]
+  },
+  "controls": {
+    "physical_identity_zero_content_no_recall_cost_exact": true,
+    "physical_identity_zero_content_no_recall_world_state_exact": true,
+    "identity_real_parent_links_present": true,
+    "no_recall_parent_links_absent": true,
+    "failure_attributed_to_physical_debit_not_content": true
+  },
+  "interpretation": {
+    "physical_coupling_runtime_mechanism_rejected": false,
+    "frozen_energy_conversion_turnover_qualified": false,
+    "natural_selection_claim_authorized": false,
+    "ecological_fitness_claim_authorized": false,
+    "cognitive_value_claim_authorized": false,
+    "next_boundary": "T15 pre-registered turnover-safe physical recall-cost scale qualification"
+  }
+}

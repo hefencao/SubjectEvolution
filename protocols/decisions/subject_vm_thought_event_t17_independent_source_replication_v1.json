@@ -1,0 +1,61 @@
+{
+  "schema": "se-subject-vm-thought-event-t17-independent-source-replication-decision-v1",
+  "project_version": "0.180.0",
+  "task_type": "BRANCH-EXP",
+  "status": "t17-independent-source-safe-scale-replication-failed-higher-failure-replicated",
+  "study_definition": "studies/d1z_subject_vm_thought_event_t17_independent_source_replication_v1/study.json",
+  "formal_assessment_fixture": "tests/fixtures/thought_event_t17_independent_source_replication.json",
+  "assessment_sha256": "b85bb6b3f72c2cadaef0bf7cc1130adaacf9829e548b7305b2799cbf940f063a",
+  "study_sha256": "b5ddbab844cef8b63e9e6b95afefa098beb247fc28d030406b29991896e7193c",
+  "seed_count": 3,
+  "new_independent_sources": [
+    13801,
+    13802,
+    13803
+  ],
+  "prior_t16_sources": [
+    13701,
+    13702,
+    13703
+  ],
+  "replication_scales": [
+    1.5625e-05,
+    3.125e-05
+  ],
+  "qualification": {
+    "accounting_baseline_ready_3_of_3": true,
+    "all_equal_cost_control_contracts_passed": true,
+    "highest_tested_turnover_safe_scale": 0.0,
+    "first_higher_failed_scale": 1.5625e-05,
+    "boundary_found_within_preregistered_panel": false,
+    "independent_source_panel": true,
+    "t16_safe_scale": 1.5625e-05,
+    "t16_safe_scale_ready_seed_count": 2,
+    "t16_safe_scale_replicated_3_of_3": false,
+    "t16_first_higher_failed_scale": 3.125e-05,
+    "t16_higher_scale_ready_seed_count": 2,
+    "t16_higher_failure_replicated": true,
+    "scale_zero_is_accounting_only_baseline": true,
+    "health_thresholds_changed_after_observation": false,
+    "scale_added_after_observation": false,
+    "seed_replacement_after_observation": false
+  },
+  "ready_seed_count_by_scale": {
+    "1.5625e-05": 2,
+    "3.125e-05": 2
+  },
+  "controls": {
+    "all_equal_cost_control_contracts_passed": true,
+    "zero_content_control": true,
+    "no_recall_counterfactual_cost_match_study_only": true
+  },
+  "interpretation": {
+    "t16_safe_scale_replicated": false,
+    "t16_higher_failure_replicated": true,
+    "natural_selection_claim_authorized": false,
+    "ecological_fitness_claim_authorized": false,
+    "cognitive_value_claim_authorized": false,
+    "lineage_frequency_selection_authorized": false,
+    "next_boundary": "T18 lower independent-source physical-cost scale panel below 0.000015625"
+  }
+}

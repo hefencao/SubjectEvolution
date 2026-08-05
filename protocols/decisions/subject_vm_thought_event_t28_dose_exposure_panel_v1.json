@@ -1,0 +1,127 @@
+{
+  "schema": "se-subject-vm-thought-event-t28-dose-exposure-panel-decision-v1",
+  "project_version": "0.191.0",
+  "task_type": "PARAM-EXP",
+  "status": "t28-no-bounded-dose-qualified-categorical-world-bridge",
+  "study_definition": "studies/d1z_subject_vm_thought_event_t28_dose_exposure_panel_v1/study.json",
+  "target_registry": "protocols/targets/subject_vm_thought_event_t28_dose_exposure_targets_v1.json",
+  "formal_assessment_fixture": "tests/fixtures/thought_event_t28_dose_exposure_panel.json",
+  "study_sha256": "5192b7be5632712ba4d418d23decd02f6289e3d69834543853f29bafb3ae6f4f",
+  "assessment_sha256": "cfefd3ac4cc4f43105c27cad00ff80b27651dfb3a9d3273fbe6dd3bf4d53d0bd",
+  "target_registry_file_sha256": "aa7a7a42938a6dc5d09d15c42560bccffb0525fcfd25380c4dbd47d2af3685dc",
+  "seed_count": 6,
+  "source_panels": {
+    "t21-reference": [
+      13801,
+      13802,
+      13803
+    ],
+    "t22-independent": [
+      13901,
+      13902,
+      13903
+    ]
+  },
+  "strategy_component": "reproduce-action-row",
+  "dose_panel_l2": [
+    0.08,
+    0.16,
+    0.24,
+    0.32,
+    0.4
+  ],
+  "global_feasible_l2_lower_bound": 0.43695935280443726,
+  "intervention_ticks": 120,
+  "followup_ticks": 0,
+  "baseline_contract": {
+    "health_ready_seed_count": 6,
+    "control_exact_seed_count": 6,
+    "no_intervention_sham_exact_in_all_sources": true
+  },
+  "dose_summaries": [
+    {
+      "requested_dose_l2": 0.08,
+      "health_ready_seed_count": 6,
+      "control_exact_seed_count": 6,
+      "target_reachable_seed_count": 6,
+      "targeted_action_crossing_seed_count": 0,
+      "equal_dose_action_crossing_seed_count": 0,
+      "targeted_world_divergence_seed_count": 0,
+      "equal_dose_world_divergence_seed_count": 0,
+      "donor_direction_probability_dominance_seed_count": 3,
+      "donor_direction_action_dominance_seed_count": 0,
+      "bridge_qualified": false,
+      "direction_specificity_qualified": false
+    },
+    {
+      "requested_dose_l2": 0.16,
+      "health_ready_seed_count": 6,
+      "control_exact_seed_count": 6,
+      "target_reachable_seed_count": 6,
+      "targeted_action_crossing_seed_count": 1,
+      "equal_dose_action_crossing_seed_count": 0,
+      "targeted_world_divergence_seed_count": 1,
+      "equal_dose_world_divergence_seed_count": 0,
+      "donor_direction_probability_dominance_seed_count": 3,
+      "donor_direction_action_dominance_seed_count": 1,
+      "bridge_qualified": false,
+      "direction_specificity_qualified": false
+    },
+    {
+      "requested_dose_l2": 0.24,
+      "health_ready_seed_count": 6,
+      "control_exact_seed_count": 6,
+      "target_reachable_seed_count": 6,
+      "targeted_action_crossing_seed_count": 1,
+      "equal_dose_action_crossing_seed_count": 0,
+      "targeted_world_divergence_seed_count": 1,
+      "equal_dose_world_divergence_seed_count": 0,
+      "donor_direction_probability_dominance_seed_count": 3,
+      "donor_direction_action_dominance_seed_count": 1,
+      "bridge_qualified": false,
+      "direction_specificity_qualified": false
+    },
+    {
+      "requested_dose_l2": 0.32,
+      "health_ready_seed_count": 6,
+      "control_exact_seed_count": 6,
+      "target_reachable_seed_count": 6,
+      "targeted_action_crossing_seed_count": 1,
+      "equal_dose_action_crossing_seed_count": 0,
+      "targeted_world_divergence_seed_count": 1,
+      "equal_dose_world_divergence_seed_count": 0,
+      "donor_direction_probability_dominance_seed_count": 3,
+      "donor_direction_action_dominance_seed_count": 1,
+      "bridge_qualified": false,
+      "direction_specificity_qualified": false
+    },
+    {
+      "requested_dose_l2": 0.4,
+      "health_ready_seed_count": 6,
+      "control_exact_seed_count": 6,
+      "target_reachable_seed_count": 6,
+      "targeted_action_crossing_seed_count": 2,
+      "equal_dose_action_crossing_seed_count": 2,
+      "targeted_world_divergence_seed_count": 2,
+      "equal_dose_world_divergence_seed_count": 2,
+      "donor_direction_probability_dominance_seed_count": 4,
+      "donor_direction_action_dominance_seed_count": 2,
+      "bridge_qualified": false,
+      "direction_specificity_qualified": false
+    }
+  ],
+  "interpretation": {
+    "bounded_dose_panel_completed": true,
+    "qualified_bridge_dose_observed": false,
+    "maximum_tested_dose_l2": 0.4,
+    "maximum_donor_action_crossing_seed_count": 2,
+    "maximum_equal_dose_action_crossing_seed_count": 2,
+    "failure_is_health_or_control": false,
+    "failure_is_target_reachability": false,
+    "failure_is_insufficient_cross_source_categorical_crossing": true,
+    "donor_direction_specificity_observed": false,
+    "natural_selection_claim_authorized": false,
+    "cognitive_intent_claim_authorized": false,
+    "next_boundary": "T29 audit exact categorical draw margins and bounded crossing feasibility before any new pulse or intervention design; do not append doses to the frozen T28 panel"
+  }
+}

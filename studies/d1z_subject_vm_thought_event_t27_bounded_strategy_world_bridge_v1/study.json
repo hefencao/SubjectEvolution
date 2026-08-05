@@ -1,0 +1,37 @@
+{
+  "schema": "se-study-definition-v1",
+  "study_id": "d1z_subject_vm_thought_event_t27_bounded_strategy_world_bridge_v1",
+  "title": "Subject VM ThoughtEvent T27 bounded REPRODUCE-row world-trajectory bridge",
+  "status": "formal-bounded-strategy-component-world-trajectory-bridge",
+  "scientific_stage": "thought-event-t27-bounded-strategy-world-bridge",
+  "authorization": {
+    "source_panels": {
+      "t21-reference": [13801, 13802, 13803],
+      "t22-independent": [13901, 13902, 13903]
+    },
+    "target_registry": "protocols/targets/subject_vm_thought_event_t27_bounded_strategy_bridge_targets_v1.json",
+    "branch_ticks": 240,
+    "intervention_ticks": 120,
+    "followup_ticks": 120,
+    "observation_ticks": [30, 60, 90, 120, 150, 180, 210, 240],
+    "health_checkpoints": [120, 240],
+    "replicated_safe_scale": 0.0000078125,
+    "strategy_component": "reproduce-action-row",
+    "dose_l2_upper_bound": 0.08,
+    "no_intervention_control": true,
+    "sham_zero_dose_control": true,
+    "equal_l2_orthogonal_control": true,
+    "shared_checkpoint_per_source": true,
+    "transient_policy_time_only": true,
+    "genotype_writeback": false,
+    "offspring_inheritance": false,
+    "target_selection_uses_t27_outcomes": false,
+    "required_same_state_action_change_seed_count": 4,
+    "required_world_trajectory_divergence_seed_count": 4,
+    "required_donor_direction_probability_dominance_seed_count": 4,
+    "long_horizon_demographic_claim": false,
+    "natural_selection_claim": false,
+    "ecological_fitness_claim": false,
+    "cognitive_intent_claim": false
+  }
+}

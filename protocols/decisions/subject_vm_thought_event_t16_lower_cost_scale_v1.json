@@ -1,0 +1,50 @@
+{
+  "schema": "se-subject-vm-thought-event-t16-lower-cost-scale-decision-v1",
+  "project_version": "0.179.0",
+  "task_type": "PARAM-EXP",
+  "status": "qualified-lower-turnover-safe-physical-recall-cost-scale-boundary",
+  "study_definition": "studies/d1z_subject_vm_thought_event_t16_lower_cost_scale_v1/study.json",
+  "formal_assessment_fixture": "tests/fixtures/thought_event_t16_lower_cost_scale.json",
+  "assessment_sha256": "374720b1e4f5a7dbae977877ce62311e14fc66489de25741004de8240f922abd",
+  "study_sha256": "d870355004b0e4888ecef89496102772d782407219af28e763a6272190f1112c",
+  "seed_count": 3,
+  "scale_panel": [
+    0.0,
+    1.953125e-06,
+    3.90625e-06,
+    7.8125e-06,
+    1.5625e-05,
+    3.125e-05
+  ],
+  "qualification": {
+    "accounting_baseline_ready_3_of_3": true,
+    "all_equal_cost_control_contracts_passed": true,
+    "highest_tested_turnover_safe_scale": 1.5625e-05,
+    "first_higher_failed_scale": 3.125e-05,
+    "boundary_found_within_preregistered_panel": true,
+    "scale_zero_is_accounting_only_baseline": true,
+    "health_thresholds_changed_after_observation": false,
+    "scale_added_after_observation": false,
+    "seed_replacement_after_observation": false
+  },
+  "ready_seed_count_by_scale": {
+    "1.953125e-06": 3,
+    "3.90625e-06": 3,
+    "7.8125e-06": 3,
+    "1.5625e-05": 3,
+    "3.125e-05": 2
+  },
+  "controls": {
+    "all_equal_cost_control_contracts_passed": true,
+    "zero_content_control": true,
+    "no_recall_counterfactual_cost_match_study_only": true
+  },
+  "interpretation": {
+    "positive_turnover_safe_scale_qualified": true,
+    "qualified_scale_source_scope": "frozen sources 13701-13703 only",
+    "natural_selection_claim_authorized": false,
+    "ecological_fitness_claim_authorized": false,
+    "cognitive_value_claim_authorized": false,
+    "next_boundary": "T17 independent-source replication of the qualified lower scale boundary"
+  }
+}

@@ -1,0 +1,32 @@
+{
+  "schema": "se-study-definition-v1",
+  "study_id": "d1z_subject_vm_thought_event_t23_exposure_normalized_hazards_v1",
+  "title": "Subject VM ThoughtEvent T23 exposure-normalized demographic hazard audit",
+  "status": "formal-cross-panel-exposure-normalized-hazard-audit",
+  "scientific_stage": "thought-event-t23-exposure-normalized-hazards",
+  "authorization": {
+    "source_panels": {
+      "t21-reference": [13801, 13802, 13803],
+      "t22-independent": [13901, 13902, 13903]
+    },
+    "branch_ticks": 480,
+    "observation_ticks": [40, 80, 120, 160, 200, 240, 280, 320, 360, 400, 440, 480],
+    "health_checkpoints": [120, 240, 360, 480],
+    "replicated_safe_scale": 0.0000078125,
+    "shared_checkpoint_per_source": true,
+    "five_arm_controls_unchanged": true,
+    "entity_ticks_recorded": true,
+    "founder_and_descendant_risk_ticks_recorded": true,
+    "lineage_ticks_recorded": true,
+    "eligible_reproduction_entity_ticks_recorded": true,
+    "reproduction_intents_recorded": true,
+    "resource_qualified_intents_recorded": true,
+    "committed_births_and_deaths_recorded": true,
+    "raw_classes_must_reproduce_t21_t22_registry": true,
+    "hazard_normalization_may_change_classification": true,
+    "mutation_after_branch": false,
+    "natural_selection_claim": false,
+    "ecological_fitness_claim": false,
+    "cognitive_value_claim": false
+  }
+}

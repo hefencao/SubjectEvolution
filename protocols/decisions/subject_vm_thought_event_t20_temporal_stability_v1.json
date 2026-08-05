@@ -1,0 +1,92 @@
+{
+  "schema": "se-subject-vm-thought-event-t20-temporal-stability-decision-v1",
+  "project_version": "0.183.0",
+  "task_type": "BRANCH-EXP",
+  "status": "t20-temporal-stability-not-qualified",
+  "study_definition": "studies/d1z_subject_vm_thought_event_t20_temporal_stability_v1/study.json",
+  "formal_assessment_fixture": "tests/fixtures/thought_event_t20_temporal_stability.json",
+  "assessment_sha256": "d02bbabd461a8d5fe95eb0326718053ec166ee094f6fefceaf0dc86952298e6f",
+  "study_sha256": "480fdaaae91c960cc40beea392e918ddf30e7ad4dfc08e07e2e060aa1130966e",
+  "seed_count": 3,
+  "shared_sources": [
+    13801,
+    13802,
+    13803
+  ],
+  "replicated_safe_scale": 7.8125e-06,
+  "branch_ticks": 480,
+  "observation_ticks": [
+    40,
+    80,
+    120,
+    160,
+    200,
+    240,
+    280,
+    320,
+    360,
+    400,
+    440,
+    480
+  ],
+  "health_checkpoints": [
+    120,
+    240,
+    360,
+    480
+  ],
+  "controls": {
+    "all_arms_turnover_ready": true,
+    "content_and_no_recall_world_state_exact": true,
+    "equal_total_debit_exact": true,
+    "dense_observations_read_only": true,
+    "branch_mutation_enabled": false
+  },
+  "temporal_response": {
+    "final_complete_direction_seed_count": 3,
+    "terminal_stability_seed_count": 1,
+    "required_terminal_stability_seed_count": 3,
+    "minimum_terminal_support_points": 4,
+    "minimum_terminal_support_span_ticks": 120,
+    "first_complete_direction_tick_range": {
+      "min": 120.0,
+      "median": 120.0,
+      "max": 160.0
+    },
+    "temporal_stability_qualified": false,
+    "per_seed": [
+      {
+        "seed": 13801,
+        "first_complete_direction_branch_tick": 160,
+        "terminal_consecutive_support_points": 3,
+        "longest_consecutive_support_points": 3,
+        "complete_direction_reversal_count": 2,
+        "complete_direction_points": 6
+      },
+      {
+        "seed": 13802,
+        "first_complete_direction_branch_tick": 120,
+        "terminal_consecutive_support_points": 5,
+        "longest_consecutive_support_points": 5,
+        "complete_direction_reversal_count": 2,
+        "complete_direction_points": 7
+      },
+      {
+        "seed": 13803,
+        "first_complete_direction_branch_tick": 120,
+        "terminal_consecutive_support_points": 1,
+        "longest_consecutive_support_points": 4,
+        "complete_direction_reversal_count": 2,
+        "complete_direction_points": 6
+      }
+    ]
+  },
+  "interpretation": {
+    "final_tick_direction_consistent": true,
+    "cross_source_terminal_stability_qualified": false,
+    "natural_selection_claim_authorized": false,
+    "ecological_fitness_claim_authorized": false,
+    "cognitive_advantage_claim_authorized": false,
+    "next_boundary": "T21 decompose phenotype-specific birth, death and survival contributions to the observed reversals at the same sources, scale, horizon and controls"
+  }
+}

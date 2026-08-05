@@ -1,0 +1,40 @@
+schema = "se-study-workflow-v1"
+study_id = "d1z_subject_vm_thought_event_t22_independent_demographic_replication_v1"
+title = "Subject VM ThoughtEvent T22 independent demographic mechanism replication"
+
+[parameters.turnover_config]
+type = "path"
+default = "studies/d1n_staged_turnover_qualification_v1/frozen/qualification/source_config.json"
+
+[parameters.subject_vm_config]
+type = "path"
+default = "configs/mvp_short_subject_vm_thought_event_t13_physical_cost.json"
+
+[parameters.seeds]
+type = "csv-int"
+default = "13901,13902,13903"
+
+[parameters.analysis_root]
+type = "path"
+default = "analyses/d1z_subject_vm_thought_event_t22_independent_demographic_replication_v1/final"
+
+[parameters.output]
+type = "result-path"
+default = "d1z_subject_vm_thought_event_t22_independent_demographic_replication_v1_results.zip"
+
+[steps.run-t22-study]
+command = ["se-subject-vm-thought-event-t22-study", "--turnover-config", "{turnover_config}", "--subject-vm-config", "{subject_vm_config}", "--seeds", "{seeds}", "--output", "{analysis_root}/study", "--overwrite"]
+
+[steps.assess-t22]
+command = ["se-subject-vm-thought-event-t22", "--study-report", "{analysis_root}/study/study_report.json", "--output", "{analysis_root}/thought_event_t22_independent_demographic_replication.json", "--summary-output", "{analysis_root}/thought_event_t22_summary.md"]
+
+[steps.pack-results]
+requires_json = [
+  { path = "{analysis_root}/thought_event_t22_independent_demographic_replication.json", field = "passed", equals = false },
+  { path = "{analysis_root}/thought_event_t22_independent_demographic_replication.json", field = "turnover_and_control_contract.all_arms_ready_in_all_sources", equals = true },
+  { path = "{analysis_root}/thought_event_t22_independent_demographic_replication.json", field = "demographic_accounting_contract.population_reconstruction_exact_in_all_arms", equals = true },
+  { path = "{analysis_root}/thought_event_t22_independent_demographic_replication.json", field = "independent_replication_contract.birth_driven_class_replicated", equals = true },
+  { path = "{analysis_root}/thought_event_t22_independent_demographic_replication.json", field = "independent_replication_contract.survival_driven_class_replicated", equals = false },
+  { path = "{analysis_root}/thought_event_t22_independent_demographic_replication.json", field = "independent_replication_contract.source_specific_heterogeneity_replicated", equals = true }
+]
+command = ["python", "scripts/package_thought_event_t22_results.py", "--project", ".", "--analysis-root", "{analysis_root}", "--output", "{output}"]

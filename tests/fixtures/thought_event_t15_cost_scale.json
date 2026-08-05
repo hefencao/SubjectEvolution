@@ -1,0 +1,3323 @@
+{
+  "schema": "se-subject-vm-thought-event-t15-cost-scale-assessment-v1",
+  "project_version": "0.178.0",
+  "study_report": "study_report.json",
+  "study_sha256": "3eda58039dce9c6ed9e65ae6180014cc7abadb9fe2f0258b2d77ab74ea3f0c85",
+  "seed_count": 3,
+  "seeds": [
+    13701,
+    13702,
+    13703
+  ],
+  "passed": false,
+  "status": "t15-turnover-safe-scale-qualification-inconclusive",
+  "qualification": {
+    "accounting_baseline_ready_3_of_3": true,
+    "all_equal_cost_control_contracts_passed": true,
+    "highest_tested_turnover_safe_scale": 0.0,
+    "first_higher_failed_scale": 3.125e-05,
+    "boundary_found_within_preregistered_panel": false,
+    "scale_zero_is_accounting_only_baseline": true,
+    "health_thresholds_changed_after_observation": false,
+    "scale_added_after_observation": false,
+    "seed_replacement_after_observation": false
+  },
+  "scale_summaries": [
+    {
+      "energy_per_cost_unit": 3.125e-05,
+      "ready_seed_count": 2,
+      "all_three_sources_ready": false,
+      "all_lower_scales_and_this_ready": false,
+      "control_contract_passed": true,
+      "final_alive": {
+        "min": 93.0,
+        "median": 113.0,
+        "max": 126.0
+      },
+      "cumulative_births_per_initial": {
+        "min": 0.8828125,
+        "median": 1.0703125,
+        "max": 1.1171875
+      },
+      "physical_energy_total": {
+        "min": 97.27481250000005,
+        "median": 104.74762500000001,
+        "max": 112.47078124999983
+      }
+    },
+    {
+      "energy_per_cost_unit": 6.25e-05,
+      "ready_seed_count": 0,
+      "all_three_sources_ready": false,
+      "all_lower_scales_and_this_ready": false,
+      "control_contract_passed": true,
+      "final_alive": {
+        "min": 55.0,
+        "median": 70.0,
+        "max": 90.0
+      },
+      "cumulative_births_per_initial": {
+        "min": 0.6640625,
+        "median": 0.7734375,
+        "max": 0.8984375
+      },
+      "physical_energy_total": {
+        "min": 150.95637499999984,
+        "median": 154.7841875000004,
+        "max": 162.37087500000024
+      }
+    },
+    {
+      "energy_per_cost_unit": 0.000125,
+      "ready_seed_count": 0,
+      "all_three_sources_ready": false,
+      "all_lower_scales_and_this_ready": false,
+      "control_contract_passed": true,
+      "final_alive": {
+        "min": 37.0,
+        "median": 38.0,
+        "max": 83.0
+      },
+      "cumulative_births_per_initial": {
+        "min": 0.5,
+        "median": 0.5390625,
+        "max": 0.734375
+      },
+      "physical_energy_total": {
+        "min": 176.7511250000007,
+        "median": 189.4201249999995,
+        "max": 189.57074999999895
+      }
+    },
+    {
+      "energy_per_cost_unit": 0.00025,
+      "ready_seed_count": 0,
+      "all_three_sources_ready": false,
+      "all_lower_scales_and_this_ready": false,
+      "control_contract_passed": true,
+      "final_alive": {
+        "min": 35.0,
+        "median": 36.0,
+        "max": 77.0
+      },
+      "cumulative_births_per_initial": {
+        "min": 0.3828125,
+        "median": 0.3984375,
+        "max": 0.6015625
+      },
+      "physical_energy_total": {
+        "min": 186.36924999999928,
+        "median": 187.71999999999966,
+        "max": 192.6812500000005
+      }
+    },
+    {
+      "energy_per_cost_unit": 0.0005,
+      "ready_seed_count": 0,
+      "all_three_sources_ready": false,
+      "all_lower_scales_and_this_ready": false,
+      "control_contract_passed": true,
+      "final_alive": {
+        "min": 38.0,
+        "median": 38.0,
+        "max": 74.0
+      },
+      "cumulative_births_per_initial": {
+        "min": 0.3125,
+        "median": 0.359375,
+        "max": 0.5
+      },
+      "physical_energy_total": {
+        "min": 195.96749999999992,
+        "median": 198.41649999999998,
+        "max": 200.7245
+      }
+    }
+  ],
+  "per_seed": [
+    {
+      "seed": 13701,
+      "shared_checkpoint_sha256": "b86ab6dda9c8d1e2d6b97bd664b3f31bca7217c4179de5f42a16faa3632ef841",
+      "accounting_ready": true,
+      "accounting_health_checks": [
+        {
+          "tick": 121,
+          "alive_count_met": true,
+          "alive_fraction_met": true,
+          "birth_turnover_met": true,
+          "living_descendants_met": true,
+          "mean_generation_met": true,
+          "founder_fraction_met": true,
+          "ready": true
+        },
+        {
+          "tick": 241,
+          "alive_count_met": true,
+          "alive_fraction_met": true,
+          "birth_turnover_met": true,
+          "living_descendants_met": true,
+          "mean_generation_met": true,
+          "founder_fraction_met": true,
+          "ready": true
+        },
+        {
+          "tick": 361,
+          "alive_count_met": true,
+          "alive_fraction_met": true,
+          "birth_turnover_met": true,
+          "living_descendants_met": true,
+          "mean_generation_met": true,
+          "founder_fraction_met": true,
+          "ready": true
+        },
+        {
+          "tick": 481,
+          "alive_count_met": true,
+          "alive_fraction_met": true,
+          "birth_turnover_met": true,
+          "living_descendants_met": true,
+          "mean_generation_met": true,
+          "founder_fraction_met": true,
+          "ready": true
+        }
+      ],
+      "scales": {
+        "0.00003125": {
+          "energy_per_cost_unit": 3.125e-05,
+          "health_ready_by_arm": {
+            "physical-identity": true,
+            "zero-content-equal-cost-control": true,
+            "no-recall-cost-matched-control": true
+          },
+          "health_checks_by_arm": {
+            "physical-identity": [
+              {
+                "tick": 121,
+                "alive_count_met": true,
+                "alive_fraction_met": true,
+                "birth_turnover_met": true,
+                "living_descendants_met": true,
+                "mean_generation_met": true,
+                "founder_fraction_met": true,
+                "ready": true
+              },
+              {
+                "tick": 241,
+                "alive_count_met": true,
+                "alive_fraction_met": true,
+                "birth_turnover_met": true,
+                "living_descendants_met": true,
+                "mean_generation_met": true,
+                "founder_fraction_met": true,
+                "ready": true
+              },
+              {
+                "tick": 361,
+                "alive_count_met": true,
+                "alive_fraction_met": true,
+                "birth_turnover_met": true,
+                "living_descendants_met": true,
+                "mean_generation_met": true,
+                "founder_fraction_met": true,
+                "ready": true
+              },
+              {
+                "tick": 481,
+                "alive_count_met": true,
+                "alive_fraction_met": true,
+                "birth_turnover_met": true,
+                "living_descendants_met": true,
+                "mean_generation_met": true,
+                "founder_fraction_met": true,
+                "ready": true
+              }
+            ],
+            "zero-content-equal-cost-control": [
+              {
+                "tick": 121,
+                "alive_count_met": true,
+                "alive_fraction_met": true,
+                "birth_turnover_met": true,
+                "living_descendants_met": true,
+                "mean_generation_met": true,
+                "founder_fraction_met": true,
+                "ready": true
+              },
+              {
+                "tick": 241,
+                "alive_count_met": true,
+                "alive_fraction_met": true,
+                "birth_turnover_met": true,
+                "living_descendants_met": true,
+                "mean_generation_met": true,
+                "founder_fraction_met": true,
+                "ready": true
+              },
+              {
+                "tick": 361,
+                "alive_count_met": true,
+                "alive_fraction_met": true,
+                "birth_turnover_met": true,
+                "living_descendants_met": true,
+                "mean_generation_met": true,
+                "founder_fraction_met": true,
+                "ready": true
+              },
+              {
+                "tick": 481,
+                "alive_count_met": true,
+                "alive_fraction_met": true,
+                "birth_turnover_met": true,
+                "living_descendants_met": true,
+                "mean_generation_met": true,
+                "founder_fraction_met": true,
+                "ready": true
+              }
+            ],
+            "no-recall-cost-matched-control": [
+              {
+                "tick": 121,
+                "alive_count_met": true,
+                "alive_fraction_met": true,
+                "birth_turnover_met": true,
+                "living_descendants_met": true,
+                "mean_generation_met": true,
+                "founder_fraction_met": true,
+                "ready": true
+              },
+              {
+                "tick": 241,
+                "alive_count_met": true,
+                "alive_fraction_met": true,
+                "birth_turnover_met": true,
+                "living_descendants_met": true,
+                "mean_generation_met": true,
+                "founder_fraction_met": true,
+                "ready": true
+              },
+              {
+                "tick": 361,
+                "alive_count_met": true,
+                "alive_fraction_met": true,
+                "birth_turnover_met": true,
+                "living_descendants_met": true,
+                "mean_generation_met": true,
+                "founder_fraction_met": true,
+                "ready": true
+              },
+              {
+                "tick": 481,
+                "alive_count_met": true,
+                "alive_fraction_met": true,
+                "birth_turnover_met": true,
+                "living_descendants_met": true,
+                "mean_generation_met": true,
+                "founder_fraction_met": true,
+                "ready": true
+              }
+            ]
+          },
+          "all_physical_arms_ready": true,
+          "equal_cost_controls_exact": true,
+          "equal_cost_world_state_exact": true,
+          "control_contract_passed": true,
+          "physical_energy_total": 97.27481250000005,
+          "final_metrics_by_arm": {
+            "physical-identity": {
+              "tick": 481,
+              "alive": 126,
+              "alive_fraction_to_initial": 0.984375,
+              "births_total": 143,
+              "deaths_total": 145,
+              "cumulative_births_per_initial": 1.1171875,
+              "living_descendants_per_initial": 0.65625,
+              "mean_generation": 0.9206349206349206,
+              "max_generation": 3,
+              "founder_alive_fraction": 0.3333333333333333,
+              "descendant_alive_fraction": 0.6666666666666666,
+              "energy_mean": 0.9411730766296387,
+              "energy_min": 0.005892067216336727,
+              "structure_cost_counts": {
+                "0": 67,
+                "14": 28,
+                "21": 23,
+                "37": 8
+              }
+            },
+            "zero-content-equal-cost-control": {
+              "tick": 481,
+              "alive": 126,
+              "alive_fraction_to_initial": 0.984375,
+              "births_total": 143,
+              "deaths_total": 145,
+              "cumulative_births_per_initial": 1.1171875,
+              "living_descendants_per_initial": 0.65625,
+              "mean_generation": 0.9206349206349206,
+              "max_generation": 3,
+              "founder_alive_fraction": 0.3333333333333333,
+              "descendant_alive_fraction": 0.6666666666666666,
+              "energy_mean": 0.9411730766296387,
+              "energy_min": 0.005892067216336727,
+              "structure_cost_counts": {
+                "0": 67,
+                "14": 28,
+                "21": 23,
+                "37": 8
+              }
+            },
+            "no-recall-cost-matched-control": {
+              "tick": 481,
+              "alive": 126,
+              "alive_fraction_to_initial": 0.984375,
+              "births_total": 143,
+              "deaths_total": 145,
+              "cumulative_births_per_initial": 1.1171875,
+              "living_descendants_per_initial": 0.65625,
+              "mean_generation": 0.9206349206349206,
+              "max_generation": 3,
+              "founder_alive_fraction": 0.3333333333333333,
+              "descendant_alive_fraction": 0.6666666666666666,
+              "energy_mean": 0.9411730766296387,
+              "energy_min": 0.005892067216336727,
+              "structure_cost_counts": {
+                "0": 67,
+                "14": 28,
+                "21": 23,
+                "37": 8
+              }
+            }
+          }
+        },
+        "0.0000625": {
+          "energy_per_cost_unit": 6.25e-05,
+          "health_ready_by_arm": {
+            "physical-identity": false,
+            "zero-content-equal-cost-control": false,
+            "no-recall-cost-matched-control": false
+          },
+          "health_checks_by_arm": {
+            "physical-identity": [
+              {
+                "tick": 121,
+                "alive_count_met": true,
+                "alive_fraction_met": true,
+                "birth_turnover_met": true,
+                "living_descendants_met": true,
+                "mean_generation_met": true,
+                "founder_fraction_met": true,
+                "ready": true
+              },
+              {
+                "tick": 241,
+                "alive_count_met": true,
+                "alive_fraction_met": true,
+                "birth_turnover_met": true,
+                "living_descendants_met": true,
+                "mean_generation_met": true,
+                "founder_fraction_met": true,
+                "ready": true
+              },
+              {
+                "tick": 361,
+                "alive_count_met": false,
+                "alive_fraction_met": false,
+                "birth_turnover_met": true,
+                "living_descendants_met": true,
+                "mean_generation_met": true,
+                "founder_fraction_met": true,
+                "ready": false
+              },
+              {
+                "tick": 481,
+                "alive_count_met": false,
+                "alive_fraction_met": false,
+                "birth_turnover_met": true,
+                "living_descendants_met": true,
+                "mean_generation_met": true,
+                "founder_fraction_met": true,
+                "ready": false
+              }
+            ],
+            "zero-content-equal-cost-control": [
+              {
+                "tick": 121,
+                "alive_count_met": true,
+                "alive_fraction_met": true,
+                "birth_turnover_met": true,
+                "living_descendants_met": true,
+                "mean_generation_met": true,
+                "founder_fraction_met": true,
+                "ready": true
+              },
+              {
+                "tick": 241,
+                "alive_count_met": true,
+                "alive_fraction_met": true,
+                "birth_turnover_met": true,
+                "living_descendants_met": true,
+                "mean_generation_met": true,
+                "founder_fraction_met": true,
+                "ready": true
+              },
+              {
+                "tick": 361,
+                "alive_count_met": false,
+                "alive_fraction_met": false,
+                "birth_turnover_met": true,
+                "living_descendants_met": true,
+                "mean_generation_met": true,
+                "founder_fraction_met": true,
+                "ready": false
+              },
+              {
+                "tick": 481,
+                "alive_count_met": false,
+                "alive_fraction_met": false,
+                "birth_turnover_met": true,
+                "living_descendants_met": true,
+                "mean_generation_met": true,
+                "founder_fraction_met": true,
+                "ready": false
+              }
+            ],
+            "no-recall-cost-matched-control": [
+              {
+                "tick": 121,
+                "alive_count_met": true,
+                "alive_fraction_met": true,
+                "birth_turnover_met": true,
+                "living_descendants_met": true,
+                "mean_generation_met": true,
+                "founder_fraction_met": true,
+                "ready": true
+              },
+              {
+                "tick": 241,
+                "alive_count_met": true,
+                "alive_fraction_met": true,
+                "birth_turnover_met": true,
+                "living_descendants_met": true,
+                "mean_generation_met": true,
+                "founder_fraction_met": true,
+                "ready": true
+              },
+              {
+                "tick": 361,
+                "alive_count_met": false,
+                "alive_fraction_met": false,
+                "birth_turnover_met": true,
+                "living_descendants_met": true,
+                "mean_generation_met": true,
+                "founder_fraction_met": true,
+                "ready": false
+              },
+              {
+                "tick": 481,
+                "alive_count_met": false,
+                "alive_fraction_met": false,
+                "birth_turnover_met": true,
+                "living_descendants_met": true,
+                "mean_generation_met": true,
+                "founder_fraction_met": true,
+                "ready": false
+              }
+            ]
+          },
+          "all_physical_arms_ready": false,
+          "equal_cost_controls_exact": true,
+          "equal_cost_world_state_exact": true,
+          "control_contract_passed": true,
+          "physical_energy_total": 150.95637499999984,
+          "final_metrics_by_arm": {
+            "physical-identity": {
+              "tick": 481,
+              "alive": 90,
+              "alive_fraction_to_initial": 0.703125,
+              "births_total": 115,
+              "deaths_total": 153,
+              "cumulative_births_per_initial": 0.8984375,
+              "living_descendants_per_initial": 0.4765625,
+              "mean_generation": 1.0,
+              "max_generation": 4,
+              "founder_alive_fraction": 0.32222222222222224,
+              "descendant_alive_fraction": 0.6777777777777778,
+              "energy_mean": 0.9859142899513245,
+              "energy_min": 0.08811892569065094,
+              "structure_cost_counts": {
+                "0": 69,
+                "14": 10,
+                "21": 7,
+                "37": 4
+              }
+            },
+            "zero-content-equal-cost-control": {
+              "tick": 481,
+              "alive": 90,
+              "alive_fraction_to_initial": 0.703125,
+              "births_total": 115,
+              "deaths_total": 153,
+              "cumulative_births_per_initial": 0.8984375,
+              "living_descendants_per_initial": 0.4765625,
+              "mean_generation": 1.0,
+              "max_generation": 4,
+              "founder_alive_fraction": 0.32222222222222224,
+              "descendant_alive_fraction": 0.6777777777777778,
+              "energy_mean": 0.9859142899513245,
+              "energy_min": 0.08811892569065094,
+              "structure_cost_counts": {
+                "0": 69,
+                "14": 10,
+                "21": 7,
+                "37": 4
+              }
+            },
+            "no-recall-cost-matched-control": {
+              "tick": 481,
+              "alive": 90,
+              "alive_fraction_to_initial": 0.703125,
+              "births_total": 115,
+              "deaths_total": 153,
+              "cumulative_births_per_initial": 0.8984375,
+              "living_descendants_per_initial": 0.4765625,
+              "mean_generation": 1.0,
+              "max_generation": 4,
+              "founder_alive_fraction": 0.32222222222222224,
+              "descendant_alive_fraction": 0.6777777777777778,
+              "energy_mean": 0.9859142899513245,
+              "energy_min": 0.08811892569065094,
+              "structure_cost_counts": {
+                "0": 69,
+                "14": 10,
+                "21": 7,
+                "37": 4
+              }
+            }
+          }
+        },
+        "0.000125": {
+          "energy_per_cost_unit": 0.000125,
+          "health_ready_by_arm": {
+            "physical-identity": false,
+            "zero-content-equal-cost-control": false,
+            "no-recall-cost-matched-control": false
+          },
+          "health_checks_by_arm": {
+            "physical-identity": [
+              {
+                "tick": 121,
+                "alive_count_met": true,
+                "alive_fraction_met": true,
+                "birth_turnover_met": true,
+                "living_descendants_met": true,
+                "mean_generation_met": true,
+                "founder_fraction_met": true,
+                "ready": true
+              },
+              {
+                "tick": 241,
+                "alive_count_met": false,
+                "alive_fraction_met": false,
+                "birth_turnover_met": false,
+                "living_descendants_met": true,
+                "mean_generation_met": true,
+                "founder_fraction_met": true,
+                "ready": false
+              },
+              {
+                "tick": 361,
+                "alive_count_met": false,
+                "alive_fraction_met": false,
+                "birth_turnover_met": false,
+                "living_descendants_met": true,
+                "mean_generation_met": true,
+                "founder_fraction_met": true,
+                "ready": false
+              },
+              {
+                "tick": 481,
+                "alive_count_met": false,
+                "alive_fraction_met": false,
+                "birth_turnover_met": false,
+                "living_descendants_met": true,
+                "mean_generation_met": true,
+                "founder_fraction_met": true,
+                "ready": false
+              }
+            ],
+            "zero-content-equal-cost-control": [
+              {
+                "tick": 121,
+                "alive_count_met": true,
+                "alive_fraction_met": true,
+                "birth_turnover_met": true,
+                "living_descendants_met": true,
+                "mean_generation_met": true,
+                "founder_fraction_met": true,
+                "ready": true
+              },
+              {
+                "tick": 241,
+                "alive_count_met": false,
+                "alive_fraction_met": false,
+                "birth_turnover_met": false,
+                "living_descendants_met": true,
+                "mean_generation_met": true,
+                "founder_fraction_met": true,
+                "ready": false
+              },
+              {
+                "tick": 361,
+                "alive_count_met": false,
+                "alive_fraction_met": false,
+                "birth_turnover_met": false,
+                "living_descendants_met": true,
+                "mean_generation_met": true,
+                "founder_fraction_met": true,
+                "ready": false
+              },
+              {
+                "tick": 481,
+                "alive_count_met": false,
+                "alive_fraction_met": false,
+                "birth_turnover_met": false,
+                "living_descendants_met": true,
+                "mean_generation_met": true,
+                "founder_fraction_met": true,
+                "ready": false
+              }
+            ],
+            "no-recall-cost-matched-control": [
+              {
+                "tick": 121,
+                "alive_count_met": true,
+                "alive_fraction_met": true,
+                "birth_turnover_met": true,
+                "living_descendants_met": true,
+                "mean_generation_met": true,
+                "founder_fraction_met": true,
+                "ready": true
+              },
+              {
+                "tick": 241,
+                "alive_count_met": false,
+                "alive_fraction_met": false,
+                "birth_turnover_met": false,
+                "living_descendants_met": true,
+                "mean_generation_met": true,
+                "founder_fraction_met": true,
+                "ready": false
+              },
+              {
+                "tick": 361,
+                "alive_count_met": false,
+                "alive_fraction_met": false,
+                "birth_turnover_met": false,
+                "living_descendants_met": true,
+                "mean_generation_met": true,
+                "founder_fraction_met": true,
+                "ready": false
+              },
+              {
+                "tick": 481,
+                "alive_count_met": false,
+                "alive_fraction_met": false,
+                "birth_turnover_met": false,
+                "living_descendants_met": true,
+                "mean_generation_met": true,
+                "founder_fraction_met": true,
+                "ready": false
+              }
+            ]
+          },
+          "all_physical_arms_ready": false,
+          "equal_cost_controls_exact": true,
+          "equal_cost_world_state_exact": true,
+          "control_contract_passed": true,
+          "physical_energy_total": 189.4201249999995,
+          "final_metrics_by_arm": {
+            "physical-identity": {
+              "tick": 481,
+              "alive": 83,
+              "alive_fraction_to_initial": 0.6484375,
+              "births_total": 94,
+              "deaths_total": 139,
+              "cumulative_births_per_initial": 0.734375,
+              "living_descendants_per_initial": 0.4921875,
+              "mean_generation": 1.108433734939759,
+              "max_generation": 3,
+              "founder_alive_fraction": 0.24096385542168675,
+              "descendant_alive_fraction": 0.7590361445783133,
+              "energy_mean": 0.9505174160003662,
+              "energy_min": 0.09938404709100723,
+              "structure_cost_counts": {
+                "0": 79,
+                "14": 3,
+                "21": 1
+              }
+            },
+            "zero-content-equal-cost-control": {
+              "tick": 481,
+              "alive": 83,
+              "alive_fraction_to_initial": 0.6484375,
+              "births_total": 94,
+              "deaths_total": 139,
+              "cumulative_births_per_initial": 0.734375,
+              "living_descendants_per_initial": 0.4921875,
+              "mean_generation": 1.108433734939759,
+              "max_generation": 3,
+              "founder_alive_fraction": 0.24096385542168675,
+              "descendant_alive_fraction": 0.7590361445783133,
+              "energy_mean": 0.9505174160003662,
+              "energy_min": 0.09938404709100723,
+              "structure_cost_counts": {
+                "0": 79,
+                "14": 3,
+                "21": 1
+              }
+            },
+            "no-recall-cost-matched-control": {
+              "tick": 481,
+              "alive": 83,
+              "alive_fraction_to_initial": 0.6484375,
+              "births_total": 94,
+              "deaths_total": 139,
+              "cumulative_births_per_initial": 0.734375,
+              "living_descendants_per_initial": 0.4921875,
+              "mean_generation": 1.108433734939759,
+              "max_generation": 3,
+              "founder_alive_fraction": 0.24096385542168675,
+              "descendant_alive_fraction": 0.7590361445783133,
+              "energy_mean": 0.9505174160003662,
+              "energy_min": 0.09938404709100723,
+              "structure_cost_counts": {
+                "0": 79,
+                "14": 3,
+                "21": 1
+              }
+            }
+          }
+        },
+        "0.00025": {
+          "energy_per_cost_unit": 0.00025,
+          "health_ready_by_arm": {
+            "physical-identity": false,
+            "zero-content-equal-cost-control": false,
+            "no-recall-cost-matched-control": false
+          },
+          "health_checks_by_arm": {
+            "physical-identity": [
+              {
+                "tick": 121,
+                "alive_count_met": false,
+                "alive_fraction_met": false,
+                "birth_turnover_met": true,
+                "living_descendants_met": true,
+                "mean_generation_met": true,
+                "founder_fraction_met": true,
+                "ready": false
+              },
+              {
+                "tick": 241,
+                "alive_count_met": false,
+                "alive_fraction_met": false,
+                "birth_turnover_met": false,
+                "living_descendants_met": false,
+                "mean_generation_met": true,
+                "founder_fraction_met": true,
+                "ready": false
+              },
+              {
+                "tick": 361,
+                "alive_count_met": false,
+                "alive_fraction_met": false,
+                "birth_turnover_met": false,
+                "living_descendants_met": false,
+                "mean_generation_met": true,
+                "founder_fraction_met": true,
+                "ready": false
+              },
+              {
+                "tick": 481,
+                "alive_count_met": false,
+                "alive_fraction_met": false,
+                "birth_turnover_met": false,
+                "living_descendants_met": true,
+                "mean_generation_met": true,
+                "founder_fraction_met": true,
+                "ready": false
+              }
+            ],
+            "zero-content-equal-cost-control": [
+              {
+                "tick": 121,
+                "alive_count_met": false,
+                "alive_fraction_met": false,
+                "birth_turnover_met": true,
+                "living_descendants_met": true,
+                "mean_generation_met": true,
+                "founder_fraction_met": true,
+                "ready": false
+              },
+              {
+                "tick": 241,
+                "alive_count_met": false,
+                "alive_fraction_met": false,
+                "birth_turnover_met": false,
+                "living_descendants_met": false,
+                "mean_generation_met": true,
+                "founder_fraction_met": true,
+                "ready": false
+              },
+              {
+                "tick": 361,
+                "alive_count_met": false,
+                "alive_fraction_met": false,
+                "birth_turnover_met": false,
+                "living_descendants_met": false,
+                "mean_generation_met": true,
+                "founder_fraction_met": true,
+                "ready": false
+              },
+              {
+                "tick": 481,
+                "alive_count_met": false,
+                "alive_fraction_met": false,
+                "birth_turnover_met": false,
+                "living_descendants_met": true,
+                "mean_generation_met": true,
+                "founder_fraction_met": true,
+                "ready": false
+              }
+            ],
+            "no-recall-cost-matched-control": [
+              {
+                "tick": 121,
+                "alive_count_met": false,
+                "alive_fraction_met": false,
+                "birth_turnover_met": true,
+                "living_descendants_met": true,
+                "mean_generation_met": true,
+                "founder_fraction_met": true,
+                "ready": false
+              },
+              {
+                "tick": 241,
+                "alive_count_met": false,
+                "alive_fraction_met": false,
+                "birth_turnover_met": false,
+                "living_descendants_met": false,
+                "mean_generation_met": true,
+                "founder_fraction_met": true,
+                "ready": false
+              },
+              {
+                "tick": 361,
+                "alive_count_met": false,
+                "alive_fraction_met": false,
+                "birth_turnover_met": false,
+                "living_descendants_met": false,
+                "mean_generation_met": true,
+                "founder_fraction_met": true,
+                "ready": false
+              },
+              {
+                "tick": 481,
+                "alive_count_met": false,
+                "alive_fraction_met": false,
+                "birth_turnover_met": false,
+                "living_descendants_met": true,
+                "mean_generation_met": true,
+                "founder_fraction_met": true,
+                "ready": false
+              }
+            ]
+          },
+          "all_physical_arms_ready": false,
+          "equal_cost_controls_exact": true,
+          "equal_cost_world_state_exact": true,
+          "control_contract_passed": true,
+          "physical_energy_total": 186.36924999999928,
+          "final_metrics_by_arm": {
+            "physical-identity": {
+              "tick": 481,
+              "alive": 77,
+              "alive_fraction_to_initial": 0.6015625,
+              "births_total": 77,
+              "deaths_total": 128,
+              "cumulative_births_per_initial": 0.6015625,
+              "living_descendants_per_initial": 0.4375,
+              "mean_generation": 1.1168831168831168,
+              "max_generation": 3,
+              "founder_alive_fraction": 0.2727272727272727,
+              "descendant_alive_fraction": 0.7272727272727273,
+              "energy_mean": 1.1151100397109985,
+              "energy_min": 0.1361190676689148,
+              "structure_cost_counts": {
+                "0": 77
+              }
+            },
+            "zero-content-equal-cost-control": {
+              "tick": 481,
+              "alive": 77,
+              "alive_fraction_to_initial": 0.6015625,
+              "births_total": 77,
+              "deaths_total": 128,
+              "cumulative_births_per_initial": 0.6015625,
+              "living_descendants_per_initial": 0.4375,
+              "mean_generation": 1.1168831168831168,
+              "max_generation": 3,
+              "founder_alive_fraction": 0.2727272727272727,
+              "descendant_alive_fraction": 0.7272727272727273,
+              "energy_mean": 1.1151100397109985,
+              "energy_min": 0.1361190676689148,
+              "structure_cost_counts": {
+                "0": 77
+              }
+            },
+            "no-recall-cost-matched-control": {
+              "tick": 481,
+              "alive": 77,
+              "alive_fraction_to_initial": 0.6015625,
+              "births_total": 77,
+              "deaths_total": 128,
+              "cumulative_births_per_initial": 0.6015625,
+              "living_descendants_per_initial": 0.4375,
+              "mean_generation": 1.1168831168831168,
+              "max_generation": 3,
+              "founder_alive_fraction": 0.2727272727272727,
+              "descendant_alive_fraction": 0.7272727272727273,
+              "energy_mean": 1.1151100397109985,
+              "energy_min": 0.1361190676689148,
+              "structure_cost_counts": {
+                "0": 77
+              }
+            }
+          }
+        },
+        "0.0005": {
+          "energy_per_cost_unit": 0.0005,
+          "health_ready_by_arm": {
+            "physical-identity": false,
+            "zero-content-equal-cost-control": false,
+            "no-recall-cost-matched-control": false
+          },
+          "health_checks_by_arm": {
+            "physical-identity": [
+              {
+                "tick": 121,
+                "alive_count_met": false,
+                "alive_fraction_met": false,
+                "birth_turnover_met": false,
+                "living_descendants_met": true,
+                "mean_generation_met": true,
+                "founder_fraction_met": true,
+                "ready": false
+              },
+              {
+                "tick": 241,
+                "alive_count_met": false,
+                "alive_fraction_met": false,
+                "birth_turnover_met": false,
+                "living_descendants_met": false,
+                "mean_generation_met": true,
+                "founder_fraction_met": true,
+                "ready": false
+              },
+              {
+                "tick": 361,
+                "alive_count_met": false,
+                "alive_fraction_met": false,
+                "birth_turnover_met": false,
+                "living_descendants_met": false,
+                "mean_generation_met": true,
+                "founder_fraction_met": true,
+                "ready": false
+              },
+              {
+                "tick": 481,
+                "alive_count_met": false,
+                "alive_fraction_met": false,
+                "birth_turnover_met": false,
+                "living_descendants_met": true,
+                "mean_generation_met": true,
+                "founder_fraction_met": true,
+                "ready": false
+              }
+            ],
+            "zero-content-equal-cost-control": [
+              {
+                "tick": 121,
+                "alive_count_met": false,
+                "alive_fraction_met": false,
+                "birth_turnover_met": false,
+                "living_descendants_met": true,
+                "mean_generation_met": true,
+                "founder_fraction_met": true,
+                "ready": false
+              },
+              {
+                "tick": 241,
+                "alive_count_met": false,
+                "alive_fraction_met": false,
+                "birth_turnover_met": false,
+                "living_descendants_met": false,
+                "mean_generation_met": true,
+                "founder_fraction_met": true,
+                "ready": false
+              },
+              {
+                "tick": 361,
+                "alive_count_met": false,
+                "alive_fraction_met": false,
+                "birth_turnover_met": false,
+                "living_descendants_met": false,
+                "mean_generation_met": true,
+                "founder_fraction_met": true,
+                "ready": false
+              },
+              {
+                "tick": 481,
+                "alive_count_met": false,
+                "alive_fraction_met": false,
+                "birth_turnover_met": false,
+                "living_descendants_met": true,
+                "mean_generation_met": true,
+                "founder_fraction_met": true,
+                "ready": false
+              }
+            ],
+            "no-recall-cost-matched-control": [
+              {
+                "tick": 121,
+                "alive_count_met": false,
+                "alive_fraction_met": false,
+                "birth_turnover_met": false,
+                "living_descendants_met": true,
+                "mean_generation_met": true,
+                "founder_fraction_met": true,
+                "ready": false
+              },
+              {
+                "tick": 241,
+                "alive_count_met": false,
+                "alive_fraction_met": false,
+                "birth_turnover_met": false,
+                "living_descendants_met": false,
+                "mean_generation_met": true,
+                "founder_fraction_met": true,
+                "ready": false
+              },
+              {
+                "tick": 361,
+                "alive_count_met": false,
+                "alive_fraction_met": false,
+                "birth_turnover_met": false,
+                "living_descendants_met": false,
+                "mean_generation_met": true,
+                "founder_fraction_met": true,
+                "ready": false
+              },
+              {
+                "tick": 481,
+                "alive_count_met": false,
+                "alive_fraction_met": false,
+                "birth_turnover_met": false,
+                "living_descendants_met": true,
+                "mean_generation_met": true,
+                "founder_fraction_met": true,
+                "ready": false
+              }
+            ]
+          },
+          "all_physical_arms_ready": false,
+          "equal_cost_controls_exact": true,
+          "equal_cost_world_state_exact": true,
+          "control_contract_passed": true,
+          "physical_energy_total": 198.41649999999998,
+          "final_metrics_by_arm": {
+            "physical-identity": {
+              "tick": 481,
+              "alive": 74,
+              "alive_fraction_to_initial": 0.578125,
+              "births_total": 64,
+              "deaths_total": 118,
+              "cumulative_births_per_initial": 0.5,
+              "living_descendants_per_initial": 0.421875,
+              "mean_generation": 1.0675675675675675,
+              "max_generation": 4,
+              "founder_alive_fraction": 0.2702702702702703,
+              "descendant_alive_fraction": 0.7297297297297297,
+              "energy_mean": 0.9767276644706726,
+              "energy_min": 0.14441590011119843,
+              "structure_cost_counts": {
+                "0": 74
+              }
+            },
+            "zero-content-equal-cost-control": {
+              "tick": 481,
+              "alive": 74,
+              "alive_fraction_to_initial": 0.578125,
+              "births_total": 64,
+              "deaths_total": 118,
+              "cumulative_births_per_initial": 0.5,
+              "living_descendants_per_initial": 0.421875,
+              "mean_generation": 1.0675675675675675,
+              "max_generation": 4,
+              "founder_alive_fraction": 0.2702702702702703,
+              "descendant_alive_fraction": 0.7297297297297297,
+              "energy_mean": 0.9767276644706726,
+              "energy_min": 0.14441590011119843,
+              "structure_cost_counts": {
+                "0": 74
+              }
+            },
+            "no-recall-cost-matched-control": {
+              "tick": 481,
+              "alive": 74,
+              "alive_fraction_to_initial": 0.578125,
+              "births_total": 64,
+              "deaths_total": 118,
+              "cumulative_births_per_initial": 0.5,
+              "living_descendants_per_initial": 0.421875,
+              "mean_generation": 1.0675675675675675,
+              "max_generation": 4,
+              "founder_alive_fraction": 0.2702702702702703,
+              "descendant_alive_fraction": 0.7297297297297297,
+              "energy_mean": 0.9767276644706726,
+              "energy_min": 0.14441590011119843,
+              "structure_cost_counts": {
+                "0": 74
+              }
+            }
+          }
+        }
+      }
+    },
+    {
+      "seed": 13702,
+      "shared_checkpoint_sha256": "8d7b527a63174eb50e38dc88cf9863ccbeb4bc48251f6d5f0a8b2f107feee645",
+      "accounting_ready": true,
+      "accounting_health_checks": [
+        {
+          "tick": 121,
+          "alive_count_met": true,
+          "alive_fraction_met": true,
+          "birth_turnover_met": true,
+          "living_descendants_met": true,
+          "mean_generation_met": true,
+          "founder_fraction_met": true,
+          "ready": true
+        },
+        {
+          "tick": 241,
+          "alive_count_met": true,
+          "alive_fraction_met": true,
+          "birth_turnover_met": true,
+          "living_descendants_met": true,
+          "mean_generation_met": true,
+          "founder_fraction_met": true,
+          "ready": true
+        },
+        {
+          "tick": 361,
+          "alive_count_met": true,
+          "alive_fraction_met": true,
+          "birth_turnover_met": true,
+          "living_descendants_met": true,
+          "mean_generation_met": true,
+          "founder_fraction_met": true,
+          "ready": true
+        },
+        {
+          "tick": 481,
+          "alive_count_met": true,
+          "alive_fraction_met": true,
+          "birth_turnover_met": true,
+          "living_descendants_met": true,
+          "mean_generation_met": true,
+          "founder_fraction_met": true,
+          "ready": true
+        }
+      ],
+      "scales": {
+        "0.00003125": {
+          "energy_per_cost_unit": 3.125e-05,
+          "health_ready_by_arm": {
+            "physical-identity": true,
+            "zero-content-equal-cost-control": true,
+            "no-recall-cost-matched-control": true
+          },
+          "health_checks_by_arm": {
+            "physical-identity": [
+              {
+                "tick": 121,
+                "alive_count_met": true,
+                "alive_fraction_met": true,
+                "birth_turnover_met": true,
+                "living_descendants_met": true,
+                "mean_generation_met": true,
+                "founder_fraction_met": true,
+                "ready": true
+              },
+              {
+                "tick": 241,
+                "alive_count_met": true,
+                "alive_fraction_met": true,
+                "birth_turnover_met": true,
+                "living_descendants_met": true,
+                "mean_generation_met": true,
+                "founder_fraction_met": true,
+                "ready": true
+              },
+              {
+                "tick": 361,
+                "alive_count_met": true,
+                "alive_fraction_met": true,
+                "birth_turnover_met": true,
+                "living_descendants_met": true,
+                "mean_generation_met": true,
+                "founder_fraction_met": true,
+                "ready": true
+              },
+              {
+                "tick": 481,
+                "alive_count_met": true,
+                "alive_fraction_met": true,
+                "birth_turnover_met": true,
+                "living_descendants_met": true,
+                "mean_generation_met": true,
+                "founder_fraction_met": true,
+                "ready": true
+              }
+            ],
+            "zero-content-equal-cost-control": [
+              {
+                "tick": 121,
+                "alive_count_met": true,
+                "alive_fraction_met": true,
+                "birth_turnover_met": true,
+                "living_descendants_met": true,
+                "mean_generation_met": true,
+                "founder_fraction_met": true,
+                "ready": true
+              },
+              {
+                "tick": 241,
+                "alive_count_met": true,
+                "alive_fraction_met": true,
+                "birth_turnover_met": true,
+                "living_descendants_met": true,
+                "mean_generation_met": true,
+                "founder_fraction_met": true,
+                "ready": true
+              },
+              {
+                "tick": 361,
+                "alive_count_met": true,
+                "alive_fraction_met": true,
+                "birth_turnover_met": true,
+                "living_descendants_met": true,
+                "mean_generation_met": true,
+                "founder_fraction_met": true,
+                "ready": true
+              },
+              {
+                "tick": 481,
+                "alive_count_met": true,
+                "alive_fraction_met": true,
+                "birth_turnover_met": true,
+                "living_descendants_met": true,
+                "mean_generation_met": true,
+                "founder_fraction_met": true,
+                "ready": true
+              }
+            ],
+            "no-recall-cost-matched-control": [
+              {
+                "tick": 121,
+                "alive_count_met": true,
+                "alive_fraction_met": true,
+                "birth_turnover_met": true,
+                "living_descendants_met": true,
+                "mean_generation_met": true,
+                "founder_fraction_met": true,
+                "ready": true
+              },
+              {
+                "tick": 241,
+                "alive_count_met": true,
+                "alive_fraction_met": true,
+                "birth_turnover_met": true,
+                "living_descendants_met": true,
+                "mean_generation_met": true,
+                "founder_fraction_met": true,
+                "ready": true
+              },
+              {
+                "tick": 361,
+                "alive_count_met": true,
+                "alive_fraction_met": true,
+                "birth_turnover_met": true,
+                "living_descendants_met": true,
+                "mean_generation_met": true,
+                "founder_fraction_met": true,
+                "ready": true
+              },
+              {
+                "tick": 481,
+                "alive_count_met": true,
+                "alive_fraction_met": true,
+                "birth_turnover_met": true,
+                "living_descendants_met": true,
+                "mean_generation_met": true,
+                "founder_fraction_met": true,
+                "ready": true
+              }
+            ]
+          },
+          "all_physical_arms_ready": true,
+          "equal_cost_controls_exact": true,
+          "equal_cost_world_state_exact": true,
+          "control_contract_passed": true,
+          "physical_energy_total": 112.47078124999983,
+          "final_metrics_by_arm": {
+            "physical-identity": {
+              "tick": 481,
+              "alive": 113,
+              "alive_fraction_to_initial": 0.8828125,
+              "births_total": 137,
+              "deaths_total": 152,
+              "cumulative_births_per_initial": 1.0703125,
+              "living_descendants_per_initial": 0.6015625,
+              "mean_generation": 0.9380530973451328,
+              "max_generation": 3,
+              "founder_alive_fraction": 0.3185840707964602,
+              "descendant_alive_fraction": 0.6814159292035398,
+              "energy_mean": 0.9551147222518921,
+              "energy_min": 0.10200514644384384,
+              "structure_cost_counts": {
+                "0": 34,
+                "14": 48,
+                "21": 16,
+                "37": 15
+              }
+            },
+            "zero-content-equal-cost-control": {
+              "tick": 481,
+              "alive": 113,
+              "alive_fraction_to_initial": 0.8828125,
+              "births_total": 137,
+              "deaths_total": 152,
+              "cumulative_births_per_initial": 1.0703125,
+              "living_descendants_per_initial": 0.6015625,
+              "mean_generation": 0.9380530973451328,
+              "max_generation": 3,
+              "founder_alive_fraction": 0.3185840707964602,
+              "descendant_alive_fraction": 0.6814159292035398,
+              "energy_mean": 0.9551147222518921,
+              "energy_min": 0.10200514644384384,
+              "structure_cost_counts": {
+                "0": 34,
+                "14": 48,
+                "21": 16,
+                "37": 15
+              }
+            },
+            "no-recall-cost-matched-control": {
+              "tick": 481,
+              "alive": 113,
+              "alive_fraction_to_initial": 0.8828125,
+              "births_total": 137,
+              "deaths_total": 152,
+              "cumulative_births_per_initial": 1.0703125,
+              "living_descendants_per_initial": 0.6015625,
+              "mean_generation": 0.9380530973451328,
+              "max_generation": 3,
+              "founder_alive_fraction": 0.3185840707964602,
+              "descendant_alive_fraction": 0.6814159292035398,
+              "energy_mean": 0.9551147222518921,
+              "energy_min": 0.10200514644384384,
+              "structure_cost_counts": {
+                "0": 34,
+                "14": 48,
+                "21": 16,
+                "37": 15
+              }
+            }
+          }
+        },
+        "0.0000625": {
+          "energy_per_cost_unit": 6.25e-05,
+          "health_ready_by_arm": {
+            "physical-identity": false,
+            "zero-content-equal-cost-control": false,
+            "no-recall-cost-matched-control": false
+          },
+          "health_checks_by_arm": {
+            "physical-identity": [
+              {
+                "tick": 121,
+                "alive_count_met": true,
+                "alive_fraction_met": true,
+                "birth_turnover_met": true,
+                "living_descendants_met": true,
+                "mean_generation_met": true,
+                "founder_fraction_met": true,
+                "ready": true
+              },
+              {
+                "tick": 241,
+                "alive_count_met": false,
+                "alive_fraction_met": false,
+                "birth_turnover_met": true,
+                "living_descendants_met": true,
+                "mean_generation_met": true,
+                "founder_fraction_met": true,
+                "ready": false
+              },
+              {
+                "tick": 361,
+                "alive_count_met": false,
+                "alive_fraction_met": false,
+                "birth_turnover_met": false,
+                "living_descendants_met": false,
+                "mean_generation_met": true,
+                "founder_fraction_met": true,
+                "ready": false
+              },
+              {
+                "tick": 481,
+                "alive_count_met": false,
+                "alive_fraction_met": false,
+                "birth_turnover_met": false,
+                "living_descendants_met": false,
+                "mean_generation_met": true,
+                "founder_fraction_met": true,
+                "ready": false
+              }
+            ],
+            "zero-content-equal-cost-control": [
+              {
+                "tick": 121,
+                "alive_count_met": true,
+                "alive_fraction_met": true,
+                "birth_turnover_met": true,
+                "living_descendants_met": true,
+                "mean_generation_met": true,
+                "founder_fraction_met": true,
+                "ready": true
+              },
+              {
+                "tick": 241,
+                "alive_count_met": false,
+                "alive_fraction_met": false,
+                "birth_turnover_met": true,
+                "living_descendants_met": true,
+                "mean_generation_met": true,
+                "founder_fraction_met": true,
+                "ready": false
+              },
+              {
+                "tick": 361,
+                "alive_count_met": false,
+                "alive_fraction_met": false,
+                "birth_turnover_met": false,
+                "living_descendants_met": false,
+                "mean_generation_met": true,
+                "founder_fraction_met": true,
+                "ready": false
+              },
+              {
+                "tick": 481,
+                "alive_count_met": false,
+                "alive_fraction_met": false,
+                "birth_turnover_met": false,
+                "living_descendants_met": false,
+                "mean_generation_met": true,
+                "founder_fraction_met": true,
+                "ready": false
+              }
+            ],
+            "no-recall-cost-matched-control": [
+              {
+                "tick": 121,
+                "alive_count_met": true,
+                "alive_fraction_met": true,
+                "birth_turnover_met": true,
+                "living_descendants_met": true,
+                "mean_generation_met": true,
+                "founder_fraction_met": true,
+                "ready": true
+              },
+              {
+                "tick": 241,
+                "alive_count_met": false,
+                "alive_fraction_met": false,
+                "birth_turnover_met": true,
+                "living_descendants_met": true,
+                "mean_generation_met": true,
+                "founder_fraction_met": true,
+                "ready": false
+              },
+              {
+                "tick": 361,
+                "alive_count_met": false,
+                "alive_fraction_met": false,
+                "birth_turnover_met": false,
+                "living_descendants_met": false,
+                "mean_generation_met": true,
+                "founder_fraction_met": true,
+                "ready": false
+              },
+              {
+                "tick": 481,
+                "alive_count_met": false,
+                "alive_fraction_met": false,
+                "birth_turnover_met": false,
+                "living_descendants_met": false,
+                "mean_generation_met": true,
+                "founder_fraction_met": true,
+                "ready": false
+              }
+            ]
+          },
+          "all_physical_arms_ready": false,
+          "equal_cost_controls_exact": true,
+          "equal_cost_world_state_exact": true,
+          "control_contract_passed": true,
+          "physical_energy_total": 162.37087500000024,
+          "final_metrics_by_arm": {
+            "physical-identity": {
+              "tick": 481,
+              "alive": 70,
+              "alive_fraction_to_initial": 0.546875,
+              "births_total": 99,
+              "deaths_total": 157,
+              "cumulative_births_per_initial": 0.7734375,
+              "living_descendants_per_initial": 0.3359375,
+              "mean_generation": 0.8,
+              "max_generation": 3,
+              "founder_alive_fraction": 0.38571428571428573,
+              "descendant_alive_fraction": 0.6142857142857143,
+              "energy_mean": 0.9174714088439941,
+              "energy_min": 0.03550031781196594,
+              "structure_cost_counts": {
+                "0": 32,
+                "14": 26,
+                "21": 8,
+                "37": 4
+              }
+            },
+            "zero-content-equal-cost-control": {
+              "tick": 481,
+              "alive": 70,
+              "alive_fraction_to_initial": 0.546875,
+              "births_total": 99,
+              "deaths_total": 157,
+              "cumulative_births_per_initial": 0.7734375,
+              "living_descendants_per_initial": 0.3359375,
+              "mean_generation": 0.8,
+              "max_generation": 3,
+              "founder_alive_fraction": 0.38571428571428573,
+              "descendant_alive_fraction": 0.6142857142857143,
+              "energy_mean": 0.9174714088439941,
+              "energy_min": 0.03550031781196594,
+              "structure_cost_counts": {
+                "0": 32,
+                "14": 26,
+                "21": 8,
+                "37": 4
+              }
+            },
+            "no-recall-cost-matched-control": {
+              "tick": 481,
+              "alive": 70,
+              "alive_fraction_to_initial": 0.546875,
+              "births_total": 99,
+              "deaths_total": 157,
+              "cumulative_births_per_initial": 0.7734375,
+              "living_descendants_per_initial": 0.3359375,
+              "mean_generation": 0.8,
+              "max_generation": 3,
+              "founder_alive_fraction": 0.38571428571428573,
+              "descendant_alive_fraction": 0.6142857142857143,
+              "energy_mean": 0.9174714088439941,
+              "energy_min": 0.03550031781196594,
+              "structure_cost_counts": {
+                "0": 32,
+                "14": 26,
+                "21": 8,
+                "37": 4
+              }
+            }
+          }
+        },
+        "0.000125": {
+          "energy_per_cost_unit": 0.000125,
+          "health_ready_by_arm": {
+            "physical-identity": false,
+            "zero-content-equal-cost-control": false,
+            "no-recall-cost-matched-control": false
+          },
+          "health_checks_by_arm": {
+            "physical-identity": [
+              {
+                "tick": 121,
+                "alive_count_met": true,
+                "alive_fraction_met": true,
+                "birth_turnover_met": true,
+                "living_descendants_met": true,
+                "mean_generation_met": true,
+                "founder_fraction_met": true,
+                "ready": true
+              },
+              {
+                "tick": 241,
+                "alive_count_met": false,
+                "alive_fraction_met": false,
+                "birth_turnover_met": false,
+                "living_descendants_met": false,
+                "mean_generation_met": true,
+                "founder_fraction_met": true,
+                "ready": false
+              },
+              {
+                "tick": 361,
+                "alive_count_met": false,
+                "alive_fraction_met": false,
+                "birth_turnover_met": false,
+                "living_descendants_met": false,
+                "mean_generation_met": true,
+                "founder_fraction_met": true,
+                "ready": false
+              },
+              {
+                "tick": 481,
+                "alive_count_met": false,
+                "alive_fraction_met": false,
+                "birth_turnover_met": false,
+                "living_descendants_met": false,
+                "mean_generation_met": true,
+                "founder_fraction_met": true,
+                "ready": false
+              }
+            ],
+            "zero-content-equal-cost-control": [
+              {
+                "tick": 121,
+                "alive_count_met": true,
+                "alive_fraction_met": true,
+                "birth_turnover_met": true,
+                "living_descendants_met": true,
+                "mean_generation_met": true,
+                "founder_fraction_met": true,
+                "ready": true
+              },
+              {
+                "tick": 241,
+                "alive_count_met": false,
+                "alive_fraction_met": false,
+                "birth_turnover_met": false,
+                "living_descendants_met": false,
+                "mean_generation_met": true,
+                "founder_fraction_met": true,
+                "ready": false
+              },
+              {
+                "tick": 361,
+                "alive_count_met": false,
+                "alive_fraction_met": false,
+                "birth_turnover_met": false,
+                "living_descendants_met": false,
+                "mean_generation_met": true,
+                "founder_fraction_met": true,
+                "ready": false
+              },
+              {
+                "tick": 481,
+                "alive_count_met": false,
+                "alive_fraction_met": false,
+                "birth_turnover_met": false,
+                "living_descendants_met": false,
+                "mean_generation_met": true,
+                "founder_fraction_met": true,
+                "ready": false
+              }
+            ],
+            "no-recall-cost-matched-control": [
+              {
+                "tick": 121,
+                "alive_count_met": true,
+                "alive_fraction_met": true,
+                "birth_turnover_met": true,
+                "living_descendants_met": true,
+                "mean_generation_met": true,
+                "founder_fraction_met": true,
+                "ready": true
+              },
+              {
+                "tick": 241,
+                "alive_count_met": false,
+                "alive_fraction_met": false,
+                "birth_turnover_met": false,
+                "living_descendants_met": false,
+                "mean_generation_met": true,
+                "founder_fraction_met": true,
+                "ready": false
+              },
+              {
+                "tick": 361,
+                "alive_count_met": false,
+                "alive_fraction_met": false,
+                "birth_turnover_met": false,
+                "living_descendants_met": false,
+                "mean_generation_met": true,
+                "founder_fraction_met": true,
+                "ready": false
+              },
+              {
+                "tick": 481,
+                "alive_count_met": false,
+                "alive_fraction_met": false,
+                "birth_turnover_met": false,
+                "living_descendants_met": false,
+                "mean_generation_met": true,
+                "founder_fraction_met": true,
+                "ready": false
+              }
+            ]
+          },
+          "all_physical_arms_ready": false,
+          "equal_cost_controls_exact": true,
+          "equal_cost_world_state_exact": true,
+          "control_contract_passed": true,
+          "physical_energy_total": 189.57074999999895,
+          "final_metrics_by_arm": {
+            "physical-identity": {
+              "tick": 481,
+              "alive": 38,
+              "alive_fraction_to_initial": 0.296875,
+              "births_total": 64,
+              "deaths_total": 154,
+              "cumulative_births_per_initial": 0.5,
+              "living_descendants_per_initial": 0.171875,
+              "mean_generation": 0.6842105263157895,
+              "max_generation": 2,
+              "founder_alive_fraction": 0.42105263157894735,
+              "descendant_alive_fraction": 0.5789473684210527,
+              "energy_mean": 0.9395824074745178,
+              "energy_min": 0.1466563194990158,
+              "structure_cost_counts": {
+                "0": 30,
+                "14": 7,
+                "21": 1
+              }
+            },
+            "zero-content-equal-cost-control": {
+              "tick": 481,
+              "alive": 38,
+              "alive_fraction_to_initial": 0.296875,
+              "births_total": 64,
+              "deaths_total": 154,
+              "cumulative_births_per_initial": 0.5,
+              "living_descendants_per_initial": 0.171875,
+              "mean_generation": 0.6842105263157895,
+              "max_generation": 2,
+              "founder_alive_fraction": 0.42105263157894735,
+              "descendant_alive_fraction": 0.5789473684210527,
+              "energy_mean": 0.9395824074745178,
+              "energy_min": 0.1466563194990158,
+              "structure_cost_counts": {
+                "0": 30,
+                "14": 7,
+                "21": 1
+              }
+            },
+            "no-recall-cost-matched-control": {
+              "tick": 481,
+              "alive": 38,
+              "alive_fraction_to_initial": 0.296875,
+              "births_total": 64,
+              "deaths_total": 154,
+              "cumulative_births_per_initial": 0.5,
+              "living_descendants_per_initial": 0.171875,
+              "mean_generation": 0.6842105263157895,
+              "max_generation": 2,
+              "founder_alive_fraction": 0.42105263157894735,
+              "descendant_alive_fraction": 0.5789473684210527,
+              "energy_mean": 0.9395824074745178,
+              "energy_min": 0.1466563194990158,
+              "structure_cost_counts": {
+                "0": 30,
+                "14": 7,
+                "21": 1
+              }
+            }
+          }
+        },
+        "0.00025": {
+          "energy_per_cost_unit": 0.00025,
+          "health_ready_by_arm": {
+            "physical-identity": false,
+            "zero-content-equal-cost-control": false,
+            "no-recall-cost-matched-control": false
+          },
+          "health_checks_by_arm": {
+            "physical-identity": [
+              {
+                "tick": 121,
+                "alive_count_met": false,
+                "alive_fraction_met": false,
+                "birth_turnover_met": true,
+                "living_descendants_met": true,
+                "mean_generation_met": true,
+                "founder_fraction_met": true,
+                "ready": false
+              },
+              {
+                "tick": 241,
+                "alive_count_met": false,
+                "alive_fraction_met": false,
+                "birth_turnover_met": false,
+                "living_descendants_met": false,
+                "mean_generation_met": true,
+                "founder_fraction_met": true,
+                "ready": false
+              },
+              {
+                "tick": 361,
+                "alive_count_met": false,
+                "alive_fraction_met": false,
+                "birth_turnover_met": false,
+                "living_descendants_met": false,
+                "mean_generation_met": true,
+                "founder_fraction_met": true,
+                "ready": false
+              },
+              {
+                "tick": 481,
+                "alive_count_met": false,
+                "alive_fraction_met": false,
+                "birth_turnover_met": false,
+                "living_descendants_met": false,
+                "mean_generation_met": true,
+                "founder_fraction_met": true,
+                "ready": false
+              }
+            ],
+            "zero-content-equal-cost-control": [
+              {
+                "tick": 121,
+                "alive_count_met": false,
+                "alive_fraction_met": false,
+                "birth_turnover_met": true,
+                "living_descendants_met": true,
+                "mean_generation_met": true,
+                "founder_fraction_met": true,
+                "ready": false
+              },
+              {
+                "tick": 241,
+                "alive_count_met": false,
+                "alive_fraction_met": false,
+                "birth_turnover_met": false,
+                "living_descendants_met": false,
+                "mean_generation_met": true,
+                "founder_fraction_met": true,
+                "ready": false
+              },
+              {
+                "tick": 361,
+                "alive_count_met": false,
+                "alive_fraction_met": false,
+                "birth_turnover_met": false,
+                "living_descendants_met": false,
+                "mean_generation_met": true,
+                "founder_fraction_met": true,
+                "ready": false
+              },
+              {
+                "tick": 481,
+                "alive_count_met": false,
+                "alive_fraction_met": false,
+                "birth_turnover_met": false,
+                "living_descendants_met": false,
+                "mean_generation_met": true,
+                "founder_fraction_met": true,
+                "ready": false
+              }
+            ],
+            "no-recall-cost-matched-control": [
+              {
+                "tick": 121,
+                "alive_count_met": false,
+                "alive_fraction_met": false,
+                "birth_turnover_met": true,
+                "living_descendants_met": true,
+                "mean_generation_met": true,
+                "founder_fraction_met": true,
+                "ready": false
+              },
+              {
+                "tick": 241,
+                "alive_count_met": false,
+                "alive_fraction_met": false,
+                "birth_turnover_met": false,
+                "living_descendants_met": false,
+                "mean_generation_met": true,
+                "founder_fraction_met": true,
+                "ready": false
+              },
+              {
+                "tick": 361,
+                "alive_count_met": false,
+                "alive_fraction_met": false,
+                "birth_turnover_met": false,
+                "living_descendants_met": false,
+                "mean_generation_met": true,
+                "founder_fraction_met": true,
+                "ready": false
+              },
+              {
+                "tick": 481,
+                "alive_count_met": false,
+                "alive_fraction_met": false,
+                "birth_turnover_met": false,
+                "living_descendants_met": false,
+                "mean_generation_met": true,
+                "founder_fraction_met": true,
+                "ready": false
+              }
+            ]
+          },
+          "all_physical_arms_ready": false,
+          "equal_cost_controls_exact": true,
+          "equal_cost_world_state_exact": true,
+          "control_contract_passed": true,
+          "physical_energy_total": 192.6812500000005,
+          "final_metrics_by_arm": {
+            "physical-identity": {
+              "tick": 481,
+              "alive": 36,
+              "alive_fraction_to_initial": 0.28125,
+              "births_total": 49,
+              "deaths_total": 141,
+              "cumulative_births_per_initial": 0.3828125,
+              "living_descendants_per_initial": 0.203125,
+              "mean_generation": 1.0833333333333333,
+              "max_generation": 3,
+              "founder_alive_fraction": 0.2777777777777778,
+              "descendant_alive_fraction": 0.7222222222222222,
+              "energy_mean": 1.0218489170074463,
+              "energy_min": 0.24568603932857513,
+              "structure_cost_counts": {
+                "0": 36
+              }
+            },
+            "zero-content-equal-cost-control": {
+              "tick": 481,
+              "alive": 36,
+              "alive_fraction_to_initial": 0.28125,
+              "births_total": 49,
+              "deaths_total": 141,
+              "cumulative_births_per_initial": 0.3828125,
+              "living_descendants_per_initial": 0.203125,
+              "mean_generation": 1.0833333333333333,
+              "max_generation": 3,
+              "founder_alive_fraction": 0.2777777777777778,
+              "descendant_alive_fraction": 0.7222222222222222,
+              "energy_mean": 1.0218489170074463,
+              "energy_min": 0.24568603932857513,
+              "structure_cost_counts": {
+                "0": 36
+              }
+            },
+            "no-recall-cost-matched-control": {
+              "tick": 481,
+              "alive": 36,
+              "alive_fraction_to_initial": 0.28125,
+              "births_total": 49,
+              "deaths_total": 141,
+              "cumulative_births_per_initial": 0.3828125,
+              "living_descendants_per_initial": 0.203125,
+              "mean_generation": 1.0833333333333333,
+              "max_generation": 3,
+              "founder_alive_fraction": 0.2777777777777778,
+              "descendant_alive_fraction": 0.7222222222222222,
+              "energy_mean": 1.0218489170074463,
+              "energy_min": 0.24568603932857513,
+              "structure_cost_counts": {
+                "0": 36
+              }
+            }
+          }
+        },
+        "0.0005": {
+          "energy_per_cost_unit": 0.0005,
+          "health_ready_by_arm": {
+            "physical-identity": false,
+            "zero-content-equal-cost-control": false,
+            "no-recall-cost-matched-control": false
+          },
+          "health_checks_by_arm": {
+            "physical-identity": [
+              {
+                "tick": 121,
+                "alive_count_met": false,
+                "alive_fraction_met": false,
+                "birth_turnover_met": false,
+                "living_descendants_met": true,
+                "mean_generation_met": true,
+                "founder_fraction_met": true,
+                "ready": false
+              },
+              {
+                "tick": 241,
+                "alive_count_met": false,
+                "alive_fraction_met": false,
+                "birth_turnover_met": false,
+                "living_descendants_met": false,
+                "mean_generation_met": true,
+                "founder_fraction_met": true,
+                "ready": false
+              },
+              {
+                "tick": 361,
+                "alive_count_met": false,
+                "alive_fraction_met": false,
+                "birth_turnover_met": false,
+                "living_descendants_met": false,
+                "mean_generation_met": true,
+                "founder_fraction_met": true,
+                "ready": false
+              },
+              {
+                "tick": 481,
+                "alive_count_met": false,
+                "alive_fraction_met": false,
+                "birth_turnover_met": false,
+                "living_descendants_met": false,
+                "mean_generation_met": true,
+                "founder_fraction_met": true,
+                "ready": false
+              }
+            ],
+            "zero-content-equal-cost-control": [
+              {
+                "tick": 121,
+                "alive_count_met": false,
+                "alive_fraction_met": false,
+                "birth_turnover_met": false,
+                "living_descendants_met": true,
+                "mean_generation_met": true,
+                "founder_fraction_met": true,
+                "ready": false
+              },
+              {
+                "tick": 241,
+                "alive_count_met": false,
+                "alive_fraction_met": false,
+                "birth_turnover_met": false,
+                "living_descendants_met": false,
+                "mean_generation_met": true,
+                "founder_fraction_met": true,
+                "ready": false
+              },
+              {
+                "tick": 361,
+                "alive_count_met": false,
+                "alive_fraction_met": false,
+                "birth_turnover_met": false,
+                "living_descendants_met": false,
+                "mean_generation_met": true,
+                "founder_fraction_met": true,
+                "ready": false
+              },
+              {
+                "tick": 481,
+                "alive_count_met": false,
+                "alive_fraction_met": false,
+                "birth_turnover_met": false,
+                "living_descendants_met": false,
+                "mean_generation_met": true,
+                "founder_fraction_met": true,
+                "ready": false
+              }
+            ],
+            "no-recall-cost-matched-control": [
+              {
+                "tick": 121,
+                "alive_count_met": false,
+                "alive_fraction_met": false,
+                "birth_turnover_met": false,
+                "living_descendants_met": true,
+                "mean_generation_met": true,
+                "founder_fraction_met": true,
+                "ready": false
+              },
+              {
+                "tick": 241,
+                "alive_count_met": false,
+                "alive_fraction_met": false,
+                "birth_turnover_met": false,
+                "living_descendants_met": false,
+                "mean_generation_met": true,
+                "founder_fraction_met": true,
+                "ready": false
+              },
+              {
+                "tick": 361,
+                "alive_count_met": false,
+                "alive_fraction_met": false,
+                "birth_turnover_met": false,
+                "living_descendants_met": false,
+                "mean_generation_met": true,
+                "founder_fraction_met": true,
+                "ready": false
+              },
+              {
+                "tick": 481,
+                "alive_count_met": false,
+                "alive_fraction_met": false,
+                "birth_turnover_met": false,
+                "living_descendants_met": false,
+                "mean_generation_met": true,
+                "founder_fraction_met": true,
+                "ready": false
+              }
+            ]
+          },
+          "all_physical_arms_ready": false,
+          "equal_cost_controls_exact": true,
+          "equal_cost_world_state_exact": true,
+          "control_contract_passed": true,
+          "physical_energy_total": 200.7245,
+          "final_metrics_by_arm": {
+            "physical-identity": {
+              "tick": 481,
+              "alive": 38,
+              "alive_fraction_to_initial": 0.296875,
+              "births_total": 40,
+              "deaths_total": 130,
+              "cumulative_births_per_initial": 0.3125,
+              "living_descendants_per_initial": 0.1953125,
+              "mean_generation": 0.868421052631579,
+              "max_generation": 2,
+              "founder_alive_fraction": 0.34210526315789475,
+              "descendant_alive_fraction": 0.6578947368421053,
+              "energy_mean": 0.9586580395698547,
+              "energy_min": 0.22098436951637268,
+              "structure_cost_counts": {
+                "0": 38
+              }
+            },
+            "zero-content-equal-cost-control": {
+              "tick": 481,
+              "alive": 38,
+              "alive_fraction_to_initial": 0.296875,
+              "births_total": 40,
+              "deaths_total": 130,
+              "cumulative_births_per_initial": 0.3125,
+              "living_descendants_per_initial": 0.1953125,
+              "mean_generation": 0.868421052631579,
+              "max_generation": 2,
+              "founder_alive_fraction": 0.34210526315789475,
+              "descendant_alive_fraction": 0.6578947368421053,
+              "energy_mean": 0.9586580395698547,
+              "energy_min": 0.22098436951637268,
+              "structure_cost_counts": {
+                "0": 38
+              }
+            },
+            "no-recall-cost-matched-control": {
+              "tick": 481,
+              "alive": 38,
+              "alive_fraction_to_initial": 0.296875,
+              "births_total": 40,
+              "deaths_total": 130,
+              "cumulative_births_per_initial": 0.3125,
+              "living_descendants_per_initial": 0.1953125,
+              "mean_generation": 0.868421052631579,
+              "max_generation": 2,
+              "founder_alive_fraction": 0.34210526315789475,
+              "descendant_alive_fraction": 0.6578947368421053,
+              "energy_mean": 0.9586580395698547,
+              "energy_min": 0.22098436951637268,
+              "structure_cost_counts": {
+                "0": 38
+              }
+            }
+          }
+        }
+      }
+    },
+    {
+      "seed": 13703,
+      "shared_checkpoint_sha256": "8c0b3bea9c5dbd3289ec3e057e01c2a04c7042690ae949ab02ada55c3934d526",
+      "accounting_ready": true,
+      "accounting_health_checks": [
+        {
+          "tick": 121,
+          "alive_count_met": true,
+          "alive_fraction_met": true,
+          "birth_turnover_met": true,
+          "living_descendants_met": true,
+          "mean_generation_met": true,
+          "founder_fraction_met": true,
+          "ready": true
+        },
+        {
+          "tick": 241,
+          "alive_count_met": true,
+          "alive_fraction_met": true,
+          "birth_turnover_met": true,
+          "living_descendants_met": true,
+          "mean_generation_met": true,
+          "founder_fraction_met": true,
+          "ready": true
+        },
+        {
+          "tick": 361,
+          "alive_count_met": true,
+          "alive_fraction_met": true,
+          "birth_turnover_met": true,
+          "living_descendants_met": true,
+          "mean_generation_met": true,
+          "founder_fraction_met": true,
+          "ready": true
+        },
+        {
+          "tick": 481,
+          "alive_count_met": true,
+          "alive_fraction_met": true,
+          "birth_turnover_met": true,
+          "living_descendants_met": true,
+          "mean_generation_met": true,
+          "founder_fraction_met": true,
+          "ready": true
+        }
+      ],
+      "scales": {
+        "0.00003125": {
+          "energy_per_cost_unit": 3.125e-05,
+          "health_ready_by_arm": {
+            "physical-identity": false,
+            "zero-content-equal-cost-control": false,
+            "no-recall-cost-matched-control": false
+          },
+          "health_checks_by_arm": {
+            "physical-identity": [
+              {
+                "tick": 121,
+                "alive_count_met": true,
+                "alive_fraction_met": true,
+                "birth_turnover_met": true,
+                "living_descendants_met": true,
+                "mean_generation_met": true,
+                "founder_fraction_met": true,
+                "ready": true
+              },
+              {
+                "tick": 241,
+                "alive_count_met": true,
+                "alive_fraction_met": true,
+                "birth_turnover_met": true,
+                "living_descendants_met": true,
+                "mean_generation_met": true,
+                "founder_fraction_met": true,
+                "ready": true
+              },
+              {
+                "tick": 361,
+                "alive_count_met": false,
+                "alive_fraction_met": false,
+                "birth_turnover_met": true,
+                "living_descendants_met": true,
+                "mean_generation_met": true,
+                "founder_fraction_met": true,
+                "ready": false
+              },
+              {
+                "tick": 481,
+                "alive_count_met": false,
+                "alive_fraction_met": false,
+                "birth_turnover_met": true,
+                "living_descendants_met": true,
+                "mean_generation_met": true,
+                "founder_fraction_met": true,
+                "ready": false
+              }
+            ],
+            "zero-content-equal-cost-control": [
+              {
+                "tick": 121,
+                "alive_count_met": true,
+                "alive_fraction_met": true,
+                "birth_turnover_met": true,
+                "living_descendants_met": true,
+                "mean_generation_met": true,
+                "founder_fraction_met": true,
+                "ready": true
+              },
+              {
+                "tick": 241,
+                "alive_count_met": true,
+                "alive_fraction_met": true,
+                "birth_turnover_met": true,
+                "living_descendants_met": true,
+                "mean_generation_met": true,
+                "founder_fraction_met": true,
+                "ready": true
+              },
+              {
+                "tick": 361,
+                "alive_count_met": false,
+                "alive_fraction_met": false,
+                "birth_turnover_met": true,
+                "living_descendants_met": true,
+                "mean_generation_met": true,
+                "founder_fraction_met": true,
+                "ready": false
+              },
+              {
+                "tick": 481,
+                "alive_count_met": false,
+                "alive_fraction_met": false,
+                "birth_turnover_met": true,
+                "living_descendants_met": true,
+                "mean_generation_met": true,
+                "founder_fraction_met": true,
+                "ready": false
+              }
+            ],
+            "no-recall-cost-matched-control": [
+              {
+                "tick": 121,
+                "alive_count_met": true,
+                "alive_fraction_met": true,
+                "birth_turnover_met": true,
+                "living_descendants_met": true,
+                "mean_generation_met": true,
+                "founder_fraction_met": true,
+                "ready": true
+              },
+              {
+                "tick": 241,
+                "alive_count_met": true,
+                "alive_fraction_met": true,
+                "birth_turnover_met": true,
+                "living_descendants_met": true,
+                "mean_generation_met": true,
+                "founder_fraction_met": true,
+                "ready": true
+              },
+              {
+                "tick": 361,
+                "alive_count_met": false,
+                "alive_fraction_met": false,
+                "birth_turnover_met": true,
+                "living_descendants_met": true,
+                "mean_generation_met": true,
+                "founder_fraction_met": true,
+                "ready": false
+              },
+              {
+                "tick": 481,
+                "alive_count_met": false,
+                "alive_fraction_met": false,
+                "birth_turnover_met": true,
+                "living_descendants_met": true,
+                "mean_generation_met": true,
+                "founder_fraction_met": true,
+                "ready": false
+              }
+            ]
+          },
+          "all_physical_arms_ready": false,
+          "equal_cost_controls_exact": true,
+          "equal_cost_world_state_exact": true,
+          "control_contract_passed": true,
+          "physical_energy_total": 104.74762500000001,
+          "final_metrics_by_arm": {
+            "physical-identity": {
+              "tick": 481,
+              "alive": 93,
+              "alive_fraction_to_initial": 0.7265625,
+              "births_total": 113,
+              "deaths_total": 148,
+              "cumulative_births_per_initial": 0.8828125,
+              "living_descendants_per_initial": 0.4609375,
+              "mean_generation": 0.7956989247311828,
+              "max_generation": 2,
+              "founder_alive_fraction": 0.3655913978494624,
+              "descendant_alive_fraction": 0.6344086021505376,
+              "energy_mean": 0.8711705207824707,
+              "energy_min": 0.2245149165391922,
+              "structure_cost_counts": {
+                "0": 31,
+                "14": 28,
+                "21": 16,
+                "37": 18
+              }
+            },
+            "zero-content-equal-cost-control": {
+              "tick": 481,
+              "alive": 93,
+              "alive_fraction_to_initial": 0.7265625,
+              "births_total": 113,
+              "deaths_total": 148,
+              "cumulative_births_per_initial": 0.8828125,
+              "living_descendants_per_initial": 0.4609375,
+              "mean_generation": 0.7956989247311828,
+              "max_generation": 2,
+              "founder_alive_fraction": 0.3655913978494624,
+              "descendant_alive_fraction": 0.6344086021505376,
+              "energy_mean": 0.8711705207824707,
+              "energy_min": 0.2245149165391922,
+              "structure_cost_counts": {
+                "0": 31,
+                "14": 28,
+                "21": 16,
+                "37": 18
+              }
+            },
+            "no-recall-cost-matched-control": {
+              "tick": 481,
+              "alive": 93,
+              "alive_fraction_to_initial": 0.7265625,
+              "births_total": 113,
+              "deaths_total": 148,
+              "cumulative_births_per_initial": 0.8828125,
+              "living_descendants_per_initial": 0.4609375,
+              "mean_generation": 0.7956989247311828,
+              "max_generation": 2,
+              "founder_alive_fraction": 0.3655913978494624,
+              "descendant_alive_fraction": 0.6344086021505376,
+              "energy_mean": 0.8711705207824707,
+              "energy_min": 0.2245149165391922,
+              "structure_cost_counts": {
+                "0": 31,
+                "14": 28,
+                "21": 16,
+                "37": 18
+              }
+            }
+          }
+        },
+        "0.0000625": {
+          "energy_per_cost_unit": 6.25e-05,
+          "health_ready_by_arm": {
+            "physical-identity": false,
+            "zero-content-equal-cost-control": false,
+            "no-recall-cost-matched-control": false
+          },
+          "health_checks_by_arm": {
+            "physical-identity": [
+              {
+                "tick": 121,
+                "alive_count_met": true,
+                "alive_fraction_met": true,
+                "birth_turnover_met": true,
+                "living_descendants_met": true,
+                "mean_generation_met": true,
+                "founder_fraction_met": true,
+                "ready": true
+              },
+              {
+                "tick": 241,
+                "alive_count_met": false,
+                "alive_fraction_met": false,
+                "birth_turnover_met": true,
+                "living_descendants_met": true,
+                "mean_generation_met": true,
+                "founder_fraction_met": true,
+                "ready": false
+              },
+              {
+                "tick": 361,
+                "alive_count_met": false,
+                "alive_fraction_met": false,
+                "birth_turnover_met": false,
+                "living_descendants_met": false,
+                "mean_generation_met": true,
+                "founder_fraction_met": true,
+                "ready": false
+              },
+              {
+                "tick": 481,
+                "alive_count_met": false,
+                "alive_fraction_met": false,
+                "birth_turnover_met": false,
+                "living_descendants_met": false,
+                "mean_generation_met": true,
+                "founder_fraction_met": true,
+                "ready": false
+              }
+            ],
+            "zero-content-equal-cost-control": [
+              {
+                "tick": 121,
+                "alive_count_met": true,
+                "alive_fraction_met": true,
+                "birth_turnover_met": true,
+                "living_descendants_met": true,
+                "mean_generation_met": true,
+                "founder_fraction_met": true,
+                "ready": true
+              },
+              {
+                "tick": 241,
+                "alive_count_met": false,
+                "alive_fraction_met": false,
+                "birth_turnover_met": true,
+                "living_descendants_met": true,
+                "mean_generation_met": true,
+                "founder_fraction_met": true,
+                "ready": false
+              },
+              {
+                "tick": 361,
+                "alive_count_met": false,
+                "alive_fraction_met": false,
+                "birth_turnover_met": false,
+                "living_descendants_met": false,
+                "mean_generation_met": true,
+                "founder_fraction_met": true,
+                "ready": false
+              },
+              {
+                "tick": 481,
+                "alive_count_met": false,
+                "alive_fraction_met": false,
+                "birth_turnover_met": false,
+                "living_descendants_met": false,
+                "mean_generation_met": true,
+                "founder_fraction_met": true,
+                "ready": false
+              }
+            ],
+            "no-recall-cost-matched-control": [
+              {
+                "tick": 121,
+                "alive_count_met": true,
+                "alive_fraction_met": true,
+                "birth_turnover_met": true,
+                "living_descendants_met": true,
+                "mean_generation_met": true,
+                "founder_fraction_met": true,
+                "ready": true
+              },
+              {
+                "tick": 241,
+                "alive_count_met": false,
+                "alive_fraction_met": false,
+                "birth_turnover_met": true,
+                "living_descendants_met": true,
+                "mean_generation_met": true,
+                "founder_fraction_met": true,
+                "ready": false
+              },
+              {
+                "tick": 361,
+                "alive_count_met": false,
+                "alive_fraction_met": false,
+                "birth_turnover_met": false,
+                "living_descendants_met": false,
+                "mean_generation_met": true,
+                "founder_fraction_met": true,
+                "ready": false
+              },
+              {
+                "tick": 481,
+                "alive_count_met": false,
+                "alive_fraction_met": false,
+                "birth_turnover_met": false,
+                "living_descendants_met": false,
+                "mean_generation_met": true,
+                "founder_fraction_met": true,
+                "ready": false
+              }
+            ]
+          },
+          "all_physical_arms_ready": false,
+          "equal_cost_controls_exact": true,
+          "equal_cost_world_state_exact": true,
+          "control_contract_passed": true,
+          "physical_energy_total": 154.7841875000004,
+          "final_metrics_by_arm": {
+            "physical-identity": {
+              "tick": 481,
+              "alive": 55,
+              "alive_fraction_to_initial": 0.4296875,
+              "births_total": 85,
+              "deaths_total": 158,
+              "cumulative_births_per_initial": 0.6640625,
+              "living_descendants_per_initial": 0.2578125,
+              "mean_generation": 0.7090909090909091,
+              "max_generation": 2,
+              "founder_alive_fraction": 0.4,
+              "descendant_alive_fraction": 0.6,
+              "energy_mean": 0.846059262752533,
+              "energy_min": 0.07264421135187149,
+              "structure_cost_counts": {
+                "0": 32,
+                "14": 13,
+                "21": 5,
+                "37": 5
+              }
+            },
+            "zero-content-equal-cost-control": {
+              "tick": 481,
+              "alive": 55,
+              "alive_fraction_to_initial": 0.4296875,
+              "births_total": 85,
+              "deaths_total": 158,
+              "cumulative_births_per_initial": 0.6640625,
+              "living_descendants_per_initial": 0.2578125,
+              "mean_generation": 0.7090909090909091,
+              "max_generation": 2,
+              "founder_alive_fraction": 0.4,
+              "descendant_alive_fraction": 0.6,
+              "energy_mean": 0.846059262752533,
+              "energy_min": 0.07264421135187149,
+              "structure_cost_counts": {
+                "0": 32,
+                "14": 13,
+                "21": 5,
+                "37": 5
+              }
+            },
+            "no-recall-cost-matched-control": {
+              "tick": 481,
+              "alive": 55,
+              "alive_fraction_to_initial": 0.4296875,
+              "births_total": 85,
+              "deaths_total": 158,
+              "cumulative_births_per_initial": 0.6640625,
+              "living_descendants_per_initial": 0.2578125,
+              "mean_generation": 0.7090909090909091,
+              "max_generation": 2,
+              "founder_alive_fraction": 0.4,
+              "descendant_alive_fraction": 0.6,
+              "energy_mean": 0.846059262752533,
+              "energy_min": 0.07264421135187149,
+              "structure_cost_counts": {
+                "0": 32,
+                "14": 13,
+                "21": 5,
+                "37": 5
+              }
+            }
+          }
+        },
+        "0.000125": {
+          "energy_per_cost_unit": 0.000125,
+          "health_ready_by_arm": {
+            "physical-identity": false,
+            "zero-content-equal-cost-control": false,
+            "no-recall-cost-matched-control": false
+          },
+          "health_checks_by_arm": {
+            "physical-identity": [
+              {
+                "tick": 121,
+                "alive_count_met": true,
+                "alive_fraction_met": true,
+                "birth_turnover_met": true,
+                "living_descendants_met": true,
+                "mean_generation_met": true,
+                "founder_fraction_met": true,
+                "ready": true
+              },
+              {
+                "tick": 241,
+                "alive_count_met": false,
+                "alive_fraction_met": false,
+                "birth_turnover_met": false,
+                "living_descendants_met": false,
+                "mean_generation_met": true,
+                "founder_fraction_met": true,
+                "ready": false
+              },
+              {
+                "tick": 361,
+                "alive_count_met": false,
+                "alive_fraction_met": false,
+                "birth_turnover_met": false,
+                "living_descendants_met": false,
+                "mean_generation_met": true,
+                "founder_fraction_met": true,
+                "ready": false
+              },
+              {
+                "tick": 481,
+                "alive_count_met": false,
+                "alive_fraction_met": false,
+                "birth_turnover_met": false,
+                "living_descendants_met": false,
+                "mean_generation_met": true,
+                "founder_fraction_met": true,
+                "ready": false
+              }
+            ],
+            "zero-content-equal-cost-control": [
+              {
+                "tick": 121,
+                "alive_count_met": true,
+                "alive_fraction_met": true,
+                "birth_turnover_met": true,
+                "living_descendants_met": true,
+                "mean_generation_met": true,
+                "founder_fraction_met": true,
+                "ready": true
+              },
+              {
+                "tick": 241,
+                "alive_count_met": false,
+                "alive_fraction_met": false,
+                "birth_turnover_met": false,
+                "living_descendants_met": false,
+                "mean_generation_met": true,
+                "founder_fraction_met": true,
+                "ready": false
+              },
+              {
+                "tick": 361,
+                "alive_count_met": false,
+                "alive_fraction_met": false,
+                "birth_turnover_met": false,
+                "living_descendants_met": false,
+                "mean_generation_met": true,
+                "founder_fraction_met": true,
+                "ready": false
+              },
+              {
+                "tick": 481,
+                "alive_count_met": false,
+                "alive_fraction_met": false,
+                "birth_turnover_met": false,
+                "living_descendants_met": false,
+                "mean_generation_met": true,
+                "founder_fraction_met": true,
+                "ready": false
+              }
+            ],
+            "no-recall-cost-matched-control": [
+              {
+                "tick": 121,
+                "alive_count_met": true,
+                "alive_fraction_met": true,
+                "birth_turnover_met": true,
+                "living_descendants_met": true,
+                "mean_generation_met": true,
+                "founder_fraction_met": true,
+                "ready": true
+              },
+              {
+                "tick": 241,
+                "alive_count_met": false,
+                "alive_fraction_met": false,
+                "birth_turnover_met": false,
+                "living_descendants_met": false,
+                "mean_generation_met": true,
+                "founder_fraction_met": true,
+                "ready": false
+              },
+              {
+                "tick": 361,
+                "alive_count_met": false,
+                "alive_fraction_met": false,
+                "birth_turnover_met": false,
+                "living_descendants_met": false,
+                "mean_generation_met": true,
+                "founder_fraction_met": true,
+                "ready": false
+              },
+              {
+                "tick": 481,
+                "alive_count_met": false,
+                "alive_fraction_met": false,
+                "birth_turnover_met": false,
+                "living_descendants_met": false,
+                "mean_generation_met": true,
+                "founder_fraction_met": true,
+                "ready": false
+              }
+            ]
+          },
+          "all_physical_arms_ready": false,
+          "equal_cost_controls_exact": true,
+          "equal_cost_world_state_exact": true,
+          "control_contract_passed": true,
+          "physical_energy_total": 176.7511250000007,
+          "final_metrics_by_arm": {
+            "physical-identity": {
+              "tick": 481,
+              "alive": 37,
+              "alive_fraction_to_initial": 0.2890625,
+              "births_total": 69,
+              "deaths_total": 160,
+              "cumulative_births_per_initial": 0.5390625,
+              "living_descendants_per_initial": 0.2109375,
+              "mean_generation": 1.0,
+              "max_generation": 3,
+              "founder_alive_fraction": 0.2702702702702703,
+              "descendant_alive_fraction": 0.7297297297297297,
+              "energy_mean": 1.036558985710144,
+              "energy_min": 0.22873455286026,
+              "structure_cost_counts": {
+                "0": 35,
+                "14": 2
+              }
+            },
+            "zero-content-equal-cost-control": {
+              "tick": 481,
+              "alive": 37,
+              "alive_fraction_to_initial": 0.2890625,
+              "births_total": 69,
+              "deaths_total": 160,
+              "cumulative_births_per_initial": 0.5390625,
+              "living_descendants_per_initial": 0.2109375,
+              "mean_generation": 1.0,
+              "max_generation": 3,
+              "founder_alive_fraction": 0.2702702702702703,
+              "descendant_alive_fraction": 0.7297297297297297,
+              "energy_mean": 1.036558985710144,
+              "energy_min": 0.22873455286026,
+              "structure_cost_counts": {
+                "0": 35,
+                "14": 2
+              }
+            },
+            "no-recall-cost-matched-control": {
+              "tick": 481,
+              "alive": 37,
+              "alive_fraction_to_initial": 0.2890625,
+              "births_total": 69,
+              "deaths_total": 160,
+              "cumulative_births_per_initial": 0.5390625,
+              "living_descendants_per_initial": 0.2109375,
+              "mean_generation": 1.0,
+              "max_generation": 3,
+              "founder_alive_fraction": 0.2702702702702703,
+              "descendant_alive_fraction": 0.7297297297297297,
+              "energy_mean": 1.036558985710144,
+              "energy_min": 0.22873455286026,
+              "structure_cost_counts": {
+                "0": 35,
+                "14": 2
+              }
+            }
+          }
+        },
+        "0.00025": {
+          "energy_per_cost_unit": 0.00025,
+          "health_ready_by_arm": {
+            "physical-identity": false,
+            "zero-content-equal-cost-control": false,
+            "no-recall-cost-matched-control": false
+          },
+          "health_checks_by_arm": {
+            "physical-identity": [
+              {
+                "tick": 121,
+                "alive_count_met": false,
+                "alive_fraction_met": false,
+                "birth_turnover_met": true,
+                "living_descendants_met": true,
+                "mean_generation_met": true,
+                "founder_fraction_met": true,
+                "ready": false
+              },
+              {
+                "tick": 241,
+                "alive_count_met": false,
+                "alive_fraction_met": false,
+                "birth_turnover_met": false,
+                "living_descendants_met": false,
+                "mean_generation_met": true,
+                "founder_fraction_met": true,
+                "ready": false
+              },
+              {
+                "tick": 361,
+                "alive_count_met": false,
+                "alive_fraction_met": false,
+                "birth_turnover_met": false,
+                "living_descendants_met": false,
+                "mean_generation_met": true,
+                "founder_fraction_met": true,
+                "ready": false
+              },
+              {
+                "tick": 481,
+                "alive_count_met": false,
+                "alive_fraction_met": false,
+                "birth_turnover_met": false,
+                "living_descendants_met": false,
+                "mean_generation_met": true,
+                "founder_fraction_met": true,
+                "ready": false
+              }
+            ],
+            "zero-content-equal-cost-control": [
+              {
+                "tick": 121,
+                "alive_count_met": false,
+                "alive_fraction_met": false,
+                "birth_turnover_met": true,
+                "living_descendants_met": true,
+                "mean_generation_met": true,
+                "founder_fraction_met": true,
+                "ready": false
+              },
+              {
+                "tick": 241,
+                "alive_count_met": false,
+                "alive_fraction_met": false,
+                "birth_turnover_met": false,
+                "living_descendants_met": false,
+                "mean_generation_met": true,
+                "founder_fraction_met": true,
+                "ready": false
+              },
+              {
+                "tick": 361,
+                "alive_count_met": false,
+                "alive_fraction_met": false,
+                "birth_turnover_met": false,
+                "living_descendants_met": false,
+                "mean_generation_met": true,
+                "founder_fraction_met": true,
+                "ready": false
+              },
+              {
+                "tick": 481,
+                "alive_count_met": false,
+                "alive_fraction_met": false,
+                "birth_turnover_met": false,
+                "living_descendants_met": false,
+                "mean_generation_met": true,
+                "founder_fraction_met": true,
+                "ready": false
+              }
+            ],
+            "no-recall-cost-matched-control": [
+              {
+                "tick": 121,
+                "alive_count_met": false,
+                "alive_fraction_met": false,
+                "birth_turnover_met": true,
+                "living_descendants_met": true,
+                "mean_generation_met": true,
+                "founder_fraction_met": true,
+                "ready": false
+              },
+              {
+                "tick": 241,
+                "alive_count_met": false,
+                "alive_fraction_met": false,
+                "birth_turnover_met": false,
+                "living_descendants_met": false,
+                "mean_generation_met": true,
+                "founder_fraction_met": true,
+                "ready": false
+              },
+              {
+                "tick": 361,
+                "alive_count_met": false,
+                "alive_fraction_met": false,
+                "birth_turnover_met": false,
+                "living_descendants_met": false,
+                "mean_generation_met": true,
+                "founder_fraction_met": true,
+                "ready": false
+              },
+              {
+                "tick": 481,
+                "alive_count_met": false,
+                "alive_fraction_met": false,
+                "birth_turnover_met": false,
+                "living_descendants_met": false,
+                "mean_generation_met": true,
+                "founder_fraction_met": true,
+                "ready": false
+              }
+            ]
+          },
+          "all_physical_arms_ready": false,
+          "equal_cost_controls_exact": true,
+          "equal_cost_world_state_exact": true,
+          "control_contract_passed": true,
+          "physical_energy_total": 187.71999999999966,
+          "final_metrics_by_arm": {
+            "physical-identity": {
+              "tick": 481,
+              "alive": 35,
+              "alive_fraction_to_initial": 0.2734375,
+              "births_total": 51,
+              "deaths_total": 144,
+              "cumulative_births_per_initial": 0.3984375,
+              "living_descendants_per_initial": 0.1953125,
+              "mean_generation": 1.0,
+              "max_generation": 3,
+              "founder_alive_fraction": 0.2857142857142857,
+              "descendant_alive_fraction": 0.7142857142857143,
+              "energy_mean": 0.9876552224159241,
+              "energy_min": 0.08208341151475906,
+              "structure_cost_counts": {
+                "0": 35
+              }
+            },
+            "zero-content-equal-cost-control": {
+              "tick": 481,
+              "alive": 35,
+              "alive_fraction_to_initial": 0.2734375,
+              "births_total": 51,
+              "deaths_total": 144,
+              "cumulative_births_per_initial": 0.3984375,
+              "living_descendants_per_initial": 0.1953125,
+              "mean_generation": 1.0,
+              "max_generation": 3,
+              "founder_alive_fraction": 0.2857142857142857,
+              "descendant_alive_fraction": 0.7142857142857143,
+              "energy_mean": 0.9876552224159241,
+              "energy_min": 0.08208341151475906,
+              "structure_cost_counts": {
+                "0": 35
+              }
+            },
+            "no-recall-cost-matched-control": {
+              "tick": 481,
+              "alive": 35,
+              "alive_fraction_to_initial": 0.2734375,
+              "births_total": 51,
+              "deaths_total": 144,
+              "cumulative_births_per_initial": 0.3984375,
+              "living_descendants_per_initial": 0.1953125,
+              "mean_generation": 1.0,
+              "max_generation": 3,
+              "founder_alive_fraction": 0.2857142857142857,
+              "descendant_alive_fraction": 0.7142857142857143,
+              "energy_mean": 0.9876552224159241,
+              "energy_min": 0.08208341151475906,
+              "structure_cost_counts": {
+                "0": 35
+              }
+            }
+          }
+        },
+        "0.0005": {
+          "energy_per_cost_unit": 0.0005,
+          "health_ready_by_arm": {
+            "physical-identity": false,
+            "zero-content-equal-cost-control": false,
+            "no-recall-cost-matched-control": false
+          },
+          "health_checks_by_arm": {
+            "physical-identity": [
+              {
+                "tick": 121,
+                "alive_count_met": false,
+                "alive_fraction_met": false,
+                "birth_turnover_met": false,
+                "living_descendants_met": true,
+                "mean_generation_met": true,
+                "founder_fraction_met": true,
+                "ready": false
+              },
+              {
+                "tick": 241,
+                "alive_count_met": false,
+                "alive_fraction_met": false,
+                "birth_turnover_met": false,
+                "living_descendants_met": false,
+                "mean_generation_met": true,
+                "founder_fraction_met": true,
+                "ready": false
+              },
+              {
+                "tick": 361,
+                "alive_count_met": false,
+                "alive_fraction_met": false,
+                "birth_turnover_met": false,
+                "living_descendants_met": false,
+                "mean_generation_met": true,
+                "founder_fraction_met": true,
+                "ready": false
+              },
+              {
+                "tick": 481,
+                "alive_count_met": false,
+                "alive_fraction_met": false,
+                "birth_turnover_met": false,
+                "living_descendants_met": false,
+                "mean_generation_met": true,
+                "founder_fraction_met": true,
+                "ready": false
+              }
+            ],
+            "zero-content-equal-cost-control": [
+              {
+                "tick": 121,
+                "alive_count_met": false,
+                "alive_fraction_met": false,
+                "birth_turnover_met": false,
+                "living_descendants_met": true,
+                "mean_generation_met": true,
+                "founder_fraction_met": true,
+                "ready": false
+              },
+              {
+                "tick": 241,
+                "alive_count_met": false,
+                "alive_fraction_met": false,
+                "birth_turnover_met": false,
+                "living_descendants_met": false,
+                "mean_generation_met": true,
+                "founder_fraction_met": true,
+                "ready": false
+              },
+              {
+                "tick": 361,
+                "alive_count_met": false,
+                "alive_fraction_met": false,
+                "birth_turnover_met": false,
+                "living_descendants_met": false,
+                "mean_generation_met": true,
+                "founder_fraction_met": true,
+                "ready": false
+              },
+              {
+                "tick": 481,
+                "alive_count_met": false,
+                "alive_fraction_met": false,
+                "birth_turnover_met": false,
+                "living_descendants_met": false,
+                "mean_generation_met": true,
+                "founder_fraction_met": true,
+                "ready": false
+              }
+            ],
+            "no-recall-cost-matched-control": [
+              {
+                "tick": 121,
+                "alive_count_met": false,
+                "alive_fraction_met": false,
+                "birth_turnover_met": false,
+                "living_descendants_met": true,
+                "mean_generation_met": true,
+                "founder_fraction_met": true,
+                "ready": false
+              },
+              {
+                "tick": 241,
+                "alive_count_met": false,
+                "alive_fraction_met": false,
+                "birth_turnover_met": false,
+                "living_descendants_met": false,
+                "mean_generation_met": true,
+                "founder_fraction_met": true,
+                "ready": false
+              },
+              {
+                "tick": 361,
+                "alive_count_met": false,
+                "alive_fraction_met": false,
+                "birth_turnover_met": false,
+                "living_descendants_met": false,
+                "mean_generation_met": true,
+                "founder_fraction_met": true,
+                "ready": false
+              },
+              {
+                "tick": 481,
+                "alive_count_met": false,
+                "alive_fraction_met": false,
+                "birth_turnover_met": false,
+                "living_descendants_met": false,
+                "mean_generation_met": true,
+                "founder_fraction_met": true,
+                "ready": false
+              }
+            ]
+          },
+          "all_physical_arms_ready": false,
+          "equal_cost_controls_exact": true,
+          "equal_cost_world_state_exact": true,
+          "control_contract_passed": true,
+          "physical_energy_total": 195.96749999999992,
+          "final_metrics_by_arm": {
+            "physical-identity": {
+              "tick": 481,
+              "alive": 38,
+              "alive_fraction_to_initial": 0.296875,
+              "births_total": 46,
+              "deaths_total": 136,
+              "cumulative_births_per_initial": 0.359375,
+              "living_descendants_per_initial": 0.2109375,
+              "mean_generation": 1.0789473684210527,
+              "max_generation": 3,
+              "founder_alive_fraction": 0.2894736842105263,
+              "descendant_alive_fraction": 0.7105263157894737,
+              "energy_mean": 0.8876436948776245,
+              "energy_min": 0.016320310533046722,
+              "structure_cost_counts": {
+                "0": 38
+              }
+            },
+            "zero-content-equal-cost-control": {
+              "tick": 481,
+              "alive": 38,
+              "alive_fraction_to_initial": 0.296875,
+              "births_total": 46,
+              "deaths_total": 136,
+              "cumulative_births_per_initial": 0.359375,
+              "living_descendants_per_initial": 0.2109375,
+              "mean_generation": 1.0789473684210527,
+              "max_generation": 3,
+              "founder_alive_fraction": 0.2894736842105263,
+              "descendant_alive_fraction": 0.7105263157894737,
+              "energy_mean": 0.8876436948776245,
+              "energy_min": 0.016320310533046722,
+              "structure_cost_counts": {
+                "0": 38
+              }
+            },
+            "no-recall-cost-matched-control": {
+              "tick": 481,
+              "alive": 38,
+              "alive_fraction_to_initial": 0.296875,
+              "births_total": 46,
+              "deaths_total": 136,
+              "cumulative_births_per_initial": 0.359375,
+              "living_descendants_per_initial": 0.2109375,
+              "mean_generation": 1.0789473684210527,
+              "max_generation": 3,
+              "founder_alive_fraction": 0.2894736842105263,
+              "descendant_alive_fraction": 0.7105263157894737,
+              "energy_mean": 0.8876436948776245,
+              "energy_min": 0.016320310533046722,
+              "structure_cost_counts": {
+                "0": 38
+              }
+            }
+          }
+        }
+      }
+    }
+  ],
+  "authorized_claims": [
+    "the highest pre-registered scale whose physical and equal-cost controls satisfy the frozen T14 health gate in all three shared sources",
+    "the first tested higher scale that fails the same frozen gate",
+    "the physical debit remains separable from recalled content through zero-content and no-recall equal-cost controls"
+  ],
+  "forbidden_claims": [
+    "the qualified scale is biologically optimal or universally safe",
+    "natural selection preferred a recall structure",
+    "turnover health is cognitive value or ecological adaptation",
+    "unmeasured intermediate scales are qualified"
+  ],
+  "next_stage": "extend or redesign a new pre-registered scale panel without changing the frozen T14 health gate",
+  "assessment_sha256": "95545614edab8e02d08b218805e8f4e6b9be6ccf1077ebcb47fb238110454833"
+}

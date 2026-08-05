@@ -1,0 +1,1246 @@
+{
+  "schema": "se-subject-vm-thought-event-t27-bounded-strategy-world-bridge-assessment-v1",
+  "project_version": "0.190.0",
+  "study_report": "study_report.json",
+  "study_sha256": "4d77f6d07574a009d6c8c79268baf98975fcbdb14f727f524805a3ab0afe1a1e",
+  "target_registry": "subject_vm_thought_event_t27_bounded_strategy_bridge_targets_v1.json",
+  "target_registry_sha256": "7cf1abf2f10827c07cd6b6562f0c4d58ca02c07ef969f8953d736d21c2edf80b",
+  "seed_count": 6,
+  "seeds": [
+    13801,
+    13802,
+    13803,
+    13901,
+    13902,
+    13903
+  ],
+  "source_panels": {
+    "t21-reference": [
+      13801,
+      13802,
+      13803
+    ],
+    "t22-independent": [
+      13901,
+      13902,
+      13903
+    ]
+  },
+  "passed": false,
+  "status": "t27-bounded-strategy-probability-response-did-not-bridge-world-trajectory",
+  "turnover_and_control_contract": {
+    "all_arms_ready_seed_count": 6,
+    "control_exact_seed_count": 6,
+    "target_reachable_seed_count": 6,
+    "no_intervention_sham_exact_in_all_sources": true,
+    "equal_l2_orthogonal_control_used": true,
+    "genotype_writeback": false,
+    "offspring_inheritance": false,
+    "physical_recall_cost_scale": 7.8125e-06
+  },
+  "world_trajectory_bridge": {
+    "same_state_action_change_seed_count": 0,
+    "world_trajectory_divergence_seed_count": 0,
+    "donor_direction_probability_dominance_seed_count": 3,
+    "donor_direction_action_change_dominance_seed_count": 0,
+    "bridge_qualified": false,
+    "direction_specificity_qualified": false,
+    "targeted_probability_shift_range": {
+      "minimum": 0.0006926232132613778,
+      "median": 0.0016150065019062028,
+      "maximum": 0.006347471591010498
+    },
+    "equal_dose_probability_shift_range": {
+      "minimum": 6.314296903568607e-05,
+      "median": 0.001921247329014198,
+      "maximum": 0.004292672030878242
+    },
+    "intervention_window_ticks": 120,
+    "followup_window_ticks": 120
+  },
+  "per_seed": [
+    {
+      "seed": 13801,
+      "source_panel": "t21-reference",
+      "selected_group": "high",
+      "anchor_lineage_id": 97,
+      "strategy_donor_lineage_id": 68,
+      "all_arms_turnover_ready": true,
+      "health_ready_by_arm": {
+        "no-intervention": true,
+        "sham-zero-dose": true,
+        "bounded-donor-direction": true,
+        "equal-dose-orthogonal-control": true
+      },
+      "health_checks_by_arm": {
+        "no-intervention": [
+          {
+            "tick": 121,
+            "alive_count_met": true,
+            "alive_fraction_met": true,
+            "birth_turnover_met": true,
+            "living_descendants_met": true,
+            "mean_generation_met": true,
+            "founder_fraction_met": true,
+            "ready": true
+          },
+          {
+            "tick": 241,
+            "alive_count_met": true,
+            "alive_fraction_met": true,
+            "birth_turnover_met": true,
+            "living_descendants_met": true,
+            "mean_generation_met": true,
+            "founder_fraction_met": true,
+            "ready": true
+          }
+        ],
+        "sham-zero-dose": [
+          {
+            "tick": 121,
+            "alive_count_met": true,
+            "alive_fraction_met": true,
+            "birth_turnover_met": true,
+            "living_descendants_met": true,
+            "mean_generation_met": true,
+            "founder_fraction_met": true,
+            "ready": true
+          },
+          {
+            "tick": 241,
+            "alive_count_met": true,
+            "alive_fraction_met": true,
+            "birth_turnover_met": true,
+            "living_descendants_met": true,
+            "mean_generation_met": true,
+            "founder_fraction_met": true,
+            "ready": true
+          }
+        ],
+        "bounded-donor-direction": [
+          {
+            "tick": 121,
+            "alive_count_met": true,
+            "alive_fraction_met": true,
+            "birth_turnover_met": true,
+            "living_descendants_met": true,
+            "mean_generation_met": true,
+            "founder_fraction_met": true,
+            "ready": true
+          },
+          {
+            "tick": 241,
+            "alive_count_met": true,
+            "alive_fraction_met": true,
+            "birth_turnover_met": true,
+            "living_descendants_met": true,
+            "mean_generation_met": true,
+            "founder_fraction_met": true,
+            "ready": true
+          }
+        ],
+        "equal-dose-orthogonal-control": [
+          {
+            "tick": 121,
+            "alive_count_met": true,
+            "alive_fraction_met": true,
+            "birth_turnover_met": true,
+            "living_descendants_met": true,
+            "mean_generation_met": true,
+            "founder_fraction_met": true,
+            "ready": true
+          },
+          {
+            "tick": 241,
+            "alive_count_met": true,
+            "alive_fraction_met": true,
+            "birth_turnover_met": true,
+            "living_descendants_met": true,
+            "mean_generation_met": true,
+            "founder_fraction_met": true,
+            "ready": true
+          }
+        ]
+      },
+      "no_intervention_and_sham_exact": true,
+      "equal_l2_dose_exact": true,
+      "intervention_runtime_exact": true,
+      "target_lineage_reachable": true,
+      "targeted_same_state_action_changed": false,
+      "equal_dose_same_state_action_changed": false,
+      "targeted_world_trajectory_diverged": false,
+      "equal_dose_world_trajectory_diverged": false,
+      "targeted_first_divergence_branch_tick": null,
+      "equal_dose_first_divergence_branch_tick": null,
+      "donor_direction_probability_response_exceeds_equal_dose": true,
+      "donor_direction_action_change_exceeds_equal_dose": false,
+      "realized_dose_l2": 0.07999999916197427,
+      "targeted_intervention_audit": {
+        "family": "bounded-donor-direction",
+        "configured_delta_l2": 0.07999999916197427,
+        "policy_calls_in_window": 120,
+        "target_lineage_entity_exposures": 196,
+        "target_reproduction_eligible_exposures": 53,
+        "probability_shift_sum": 0.14261192152810417,
+        "probability_shift_absolute_sum": 0.14261192152810417,
+        "probability_shift_minimum": 0.0012804610654505236,
+        "probability_shift_maximum": 0.003503372898021509,
+        "same_state_action_change_count": 0,
+        "same_state_to_reproduce_count": 0,
+        "same_state_from_reproduce_count": 0,
+        "baseline_reproduce_action_count": 1,
+        "intervened_reproduce_action_count": 1,
+        "maximum_non_target_logit_error": 0.0,
+        "maximum_non_target_action_difference": 0,
+        "maximum_row_restore_error": 0.0,
+        "only_reproduce_row_touched": true,
+        "mean_probability_shift": 0.0026907909722283805,
+        "mean_absolute_probability_shift": 0.0026907909722283805,
+        "row_restored_exactly": true,
+        "non_target_policy_exact": true
+      },
+      "equal_dose_intervention_audit": {
+        "family": "equal-dose-orthogonal-control",
+        "configured_delta_l2": 0.07999999776906364,
+        "policy_calls_in_window": 120,
+        "target_lineage_entity_exposures": 196,
+        "target_reproduction_eligible_exposures": 53,
+        "probability_shift_sum": -0.03237902987619666,
+        "probability_shift_absolute_sum": 0.04720459448331956,
+        "probability_shift_minimum": -0.00236895232094754,
+        "probability_shift_maximum": 0.0006287962948356846,
+        "same_state_action_change_count": 0,
+        "same_state_to_reproduce_count": 0,
+        "same_state_from_reproduce_count": 0,
+        "baseline_reproduce_action_count": 1,
+        "intervened_reproduce_action_count": 1,
+        "maximum_non_target_logit_error": 0.0,
+        "maximum_non_target_action_difference": 0,
+        "maximum_row_restore_error": 0.0,
+        "only_reproduce_row_touched": true,
+        "mean_probability_shift": -0.0006109250920037105,
+        "mean_absolute_probability_shift": 0.0008906527261003691,
+        "row_restored_exactly": true,
+        "non_target_policy_exact": true
+      },
+      "final_world_effect_vs_no_intervention": {
+        "targeted_alive_delta": 0,
+        "equal_dose_alive_delta": 0,
+        "targeted_birth_delta": 0,
+        "equal_dose_birth_delta": 0,
+        "targeted_death_delta": 0,
+        "equal_dose_death_delta": 0,
+        "targeted_action_count_delta": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "equal_dose_action_count_delta": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "targeted_target_lineage_alive_delta": 0,
+        "equal_dose_target_lineage_alive_delta": 0
+      }
+    },
+    {
+      "seed": 13802,
+      "source_panel": "t21-reference",
+      "selected_group": "high",
+      "anchor_lineage_id": 112,
+      "strategy_donor_lineage_id": 118,
+      "all_arms_turnover_ready": true,
+      "health_ready_by_arm": {
+        "no-intervention": true,
+        "sham-zero-dose": true,
+        "bounded-donor-direction": true,
+        "equal-dose-orthogonal-control": true
+      },
+      "health_checks_by_arm": {
+        "no-intervention": [
+          {
+            "tick": 121,
+            "alive_count_met": true,
+            "alive_fraction_met": true,
+            "birth_turnover_met": true,
+            "living_descendants_met": true,
+            "mean_generation_met": true,
+            "founder_fraction_met": true,
+            "ready": true
+          },
+          {
+            "tick": 241,
+            "alive_count_met": true,
+            "alive_fraction_met": true,
+            "birth_turnover_met": true,
+            "living_descendants_met": true,
+            "mean_generation_met": true,
+            "founder_fraction_met": true,
+            "ready": true
+          }
+        ],
+        "sham-zero-dose": [
+          {
+            "tick": 121,
+            "alive_count_met": true,
+            "alive_fraction_met": true,
+            "birth_turnover_met": true,
+            "living_descendants_met": true,
+            "mean_generation_met": true,
+            "founder_fraction_met": true,
+            "ready": true
+          },
+          {
+            "tick": 241,
+            "alive_count_met": true,
+            "alive_fraction_met": true,
+            "birth_turnover_met": true,
+            "living_descendants_met": true,
+            "mean_generation_met": true,
+            "founder_fraction_met": true,
+            "ready": true
+          }
+        ],
+        "bounded-donor-direction": [
+          {
+            "tick": 121,
+            "alive_count_met": true,
+            "alive_fraction_met": true,
+            "birth_turnover_met": true,
+            "living_descendants_met": true,
+            "mean_generation_met": true,
+            "founder_fraction_met": true,
+            "ready": true
+          },
+          {
+            "tick": 241,
+            "alive_count_met": true,
+            "alive_fraction_met": true,
+            "birth_turnover_met": true,
+            "living_descendants_met": true,
+            "mean_generation_met": true,
+            "founder_fraction_met": true,
+            "ready": true
+          }
+        ],
+        "equal-dose-orthogonal-control": [
+          {
+            "tick": 121,
+            "alive_count_met": true,
+            "alive_fraction_met": true,
+            "birth_turnover_met": true,
+            "living_descendants_met": true,
+            "mean_generation_met": true,
+            "founder_fraction_met": true,
+            "ready": true
+          },
+          {
+            "tick": 241,
+            "alive_count_met": true,
+            "alive_fraction_met": true,
+            "birth_turnover_met": true,
+            "living_descendants_met": true,
+            "mean_generation_met": true,
+            "founder_fraction_met": true,
+            "ready": true
+          }
+        ]
+      },
+      "no_intervention_and_sham_exact": true,
+      "equal_l2_dose_exact": true,
+      "intervention_runtime_exact": true,
+      "target_lineage_reachable": true,
+      "targeted_same_state_action_changed": false,
+      "equal_dose_same_state_action_changed": false,
+      "targeted_world_trajectory_diverged": false,
+      "equal_dose_world_trajectory_diverged": false,
+      "targeted_first_divergence_branch_tick": null,
+      "equal_dose_first_divergence_branch_tick": null,
+      "donor_direction_probability_response_exceeds_equal_dose": false,
+      "donor_direction_action_change_exceeds_equal_dose": false,
+      "realized_dose_l2": 0.07999999960202119,
+      "targeted_intervention_audit": {
+        "family": "bounded-donor-direction",
+        "configured_delta_l2": 0.07999999960202119,
+        "policy_calls_in_window": 120,
+        "target_lineage_entity_exposures": 202,
+        "target_reproduction_eligible_exposures": 1,
+        "probability_shift_sum": -0.0015931470739697362,
+        "probability_shift_absolute_sum": 0.0015931470739697362,
+        "probability_shift_minimum": -0.0015931470739697362,
+        "probability_shift_maximum": -0.0015931470739697362,
+        "same_state_action_change_count": 0,
+        "same_state_to_reproduce_count": 0,
+        "same_state_from_reproduce_count": 0,
+        "baseline_reproduce_action_count": 1,
+        "intervened_reproduce_action_count": 1,
+        "maximum_non_target_logit_error": 0.0,
+        "maximum_non_target_action_difference": 0,
+        "maximum_row_restore_error": 0.0,
+        "only_reproduce_row_touched": true,
+        "mean_probability_shift": -0.0015931470739697362,
+        "mean_absolute_probability_shift": 0.0015931470739697362,
+        "row_restored_exactly": true,
+        "non_target_policy_exact": true
+      },
+      "equal_dose_intervention_audit": {
+        "family": "equal-dose-orthogonal-control",
+        "configured_delta_l2": 0.07999999647660024,
+        "policy_calls_in_window": 120,
+        "target_lineage_entity_exposures": 202,
+        "target_reproduction_eligible_exposures": 1,
+        "probability_shift_sum": -0.004292672030878242,
+        "probability_shift_absolute_sum": 0.004292672030878242,
+        "probability_shift_minimum": -0.004292672030878242,
+        "probability_shift_maximum": -0.004292672030878242,
+        "same_state_action_change_count": 0,
+        "same_state_to_reproduce_count": 0,
+        "same_state_from_reproduce_count": 0,
+        "baseline_reproduce_action_count": 1,
+        "intervened_reproduce_action_count": 1,
+        "maximum_non_target_logit_error": 0.0,
+        "maximum_non_target_action_difference": 0,
+        "maximum_row_restore_error": 0.0,
+        "only_reproduce_row_touched": true,
+        "mean_probability_shift": -0.004292672030878242,
+        "mean_absolute_probability_shift": 0.004292672030878242,
+        "row_restored_exactly": true,
+        "non_target_policy_exact": true
+      },
+      "final_world_effect_vs_no_intervention": {
+        "targeted_alive_delta": 0,
+        "equal_dose_alive_delta": 0,
+        "targeted_birth_delta": 0,
+        "equal_dose_birth_delta": 0,
+        "targeted_death_delta": 0,
+        "equal_dose_death_delta": 0,
+        "targeted_action_count_delta": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "equal_dose_action_count_delta": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "targeted_target_lineage_alive_delta": 0,
+        "equal_dose_target_lineage_alive_delta": 0
+      }
+    },
+    {
+      "seed": 13803,
+      "source_panel": "t21-reference",
+      "selected_group": "low",
+      "anchor_lineage_id": 29,
+      "strategy_donor_lineage_id": 44,
+      "all_arms_turnover_ready": true,
+      "health_ready_by_arm": {
+        "no-intervention": true,
+        "sham-zero-dose": true,
+        "bounded-donor-direction": true,
+        "equal-dose-orthogonal-control": true
+      },
+      "health_checks_by_arm": {
+        "no-intervention": [
+          {
+            "tick": 121,
+            "alive_count_met": true,
+            "alive_fraction_met": true,
+            "birth_turnover_met": true,
+            "living_descendants_met": true,
+            "mean_generation_met": true,
+            "founder_fraction_met": true,
+            "ready": true
+          },
+          {
+            "tick": 241,
+            "alive_count_met": true,
+            "alive_fraction_met": true,
+            "birth_turnover_met": true,
+            "living_descendants_met": true,
+            "mean_generation_met": true,
+            "founder_fraction_met": true,
+            "ready": true
+          }
+        ],
+        "sham-zero-dose": [
+          {
+            "tick": 121,
+            "alive_count_met": true,
+            "alive_fraction_met": true,
+            "birth_turnover_met": true,
+            "living_descendants_met": true,
+            "mean_generation_met": true,
+            "founder_fraction_met": true,
+            "ready": true
+          },
+          {
+            "tick": 241,
+            "alive_count_met": true,
+            "alive_fraction_met": true,
+            "birth_turnover_met": true,
+            "living_descendants_met": true,
+            "mean_generation_met": true,
+            "founder_fraction_met": true,
+            "ready": true
+          }
+        ],
+        "bounded-donor-direction": [
+          {
+            "tick": 121,
+            "alive_count_met": true,
+            "alive_fraction_met": true,
+            "birth_turnover_met": true,
+            "living_descendants_met": true,
+            "mean_generation_met": true,
+            "founder_fraction_met": true,
+            "ready": true
+          },
+          {
+            "tick": 241,
+            "alive_count_met": true,
+            "alive_fraction_met": true,
+            "birth_turnover_met": true,
+            "living_descendants_met": true,
+            "mean_generation_met": true,
+            "founder_fraction_met": true,
+            "ready": true
+          }
+        ],
+        "equal-dose-orthogonal-control": [
+          {
+            "tick": 121,
+            "alive_count_met": true,
+            "alive_fraction_met": true,
+            "birth_turnover_met": true,
+            "living_descendants_met": true,
+            "mean_generation_met": true,
+            "founder_fraction_met": true,
+            "ready": true
+          },
+          {
+            "tick": 241,
+            "alive_count_met": true,
+            "alive_fraction_met": true,
+            "birth_turnover_met": true,
+            "living_descendants_met": true,
+            "mean_generation_met": true,
+            "founder_fraction_met": true,
+            "ready": true
+          }
+        ]
+      },
+      "no_intervention_and_sham_exact": true,
+      "equal_l2_dose_exact": true,
+      "intervention_runtime_exact": true,
+      "target_lineage_reachable": true,
+      "targeted_same_state_action_changed": false,
+      "equal_dose_same_state_action_changed": false,
+      "targeted_world_trajectory_diverged": false,
+      "equal_dose_world_trajectory_diverged": false,
+      "targeted_first_divergence_branch_tick": null,
+      "equal_dose_first_divergence_branch_tick": null,
+      "donor_direction_probability_response_exceeds_equal_dose": false,
+      "donor_direction_action_change_exceeds_equal_dose": false,
+      "realized_dose_l2": 0.0800000000478419,
+      "targeted_intervention_audit": {
+        "family": "bounded-donor-direction",
+        "configured_delta_l2": 0.0800000000478419,
+        "policy_calls_in_window": 120,
+        "target_lineage_entity_exposures": 171,
+        "target_reproduction_eligible_exposures": 31,
+        "probability_shift_sum": 0.050742843825122744,
+        "probability_shift_absolute_sum": 0.050742843825122744,
+        "probability_shift_minimum": 0.0006090746339609404,
+        "probability_shift_maximum": 0.002080941022263534,
+        "same_state_action_change_count": 0,
+        "same_state_to_reproduce_count": 0,
+        "same_state_from_reproduce_count": 0,
+        "baseline_reproduce_action_count": 1,
+        "intervened_reproduce_action_count": 1,
+        "maximum_non_target_logit_error": 0.0,
+        "maximum_non_target_action_difference": 0,
+        "maximum_row_restore_error": 0.0,
+        "only_reproduce_row_touched": true,
+        "mean_probability_shift": 0.0016368659298426692,
+        "mean_absolute_probability_shift": 0.0016368659298426692,
+        "row_restored_exactly": true,
+        "non_target_policy_exact": true
+      },
+      "equal_dose_intervention_audit": {
+        "family": "equal-dose-orthogonal-control",
+        "configured_delta_l2": 0.08000000294475863,
+        "policy_calls_in_window": 120,
+        "target_lineage_entity_exposures": 171,
+        "target_reproduction_eligible_exposures": 31,
+        "probability_shift_sum": -0.058019146074698866,
+        "probability_shift_absolute_sum": 0.058019146074698866,
+        "probability_shift_minimum": -0.0025719157299922205,
+        "probability_shift_maximum": -0.0013366973449811664,
+        "same_state_action_change_count": 0,
+        "same_state_to_reproduce_count": 0,
+        "same_state_from_reproduce_count": 0,
+        "baseline_reproduce_action_count": 1,
+        "intervened_reproduce_action_count": 1,
+        "maximum_non_target_logit_error": 0.0,
+        "maximum_non_target_action_difference": 0,
+        "maximum_row_restore_error": 0.0,
+        "only_reproduce_row_touched": true,
+        "mean_probability_shift": -0.0018715853572483505,
+        "mean_absolute_probability_shift": 0.0018715853572483505,
+        "row_restored_exactly": true,
+        "non_target_policy_exact": true
+      },
+      "final_world_effect_vs_no_intervention": {
+        "targeted_alive_delta": 0,
+        "equal_dose_alive_delta": 0,
+        "targeted_birth_delta": 0,
+        "equal_dose_birth_delta": 0,
+        "targeted_death_delta": 0,
+        "equal_dose_death_delta": 0,
+        "targeted_action_count_delta": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "equal_dose_action_count_delta": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "targeted_target_lineage_alive_delta": 0,
+        "equal_dose_target_lineage_alive_delta": 0
+      }
+    },
+    {
+      "seed": 13901,
+      "source_panel": "t22-independent",
+      "selected_group": "high",
+      "anchor_lineage_id": 122,
+      "strategy_donor_lineage_id": 79,
+      "all_arms_turnover_ready": true,
+      "health_ready_by_arm": {
+        "no-intervention": true,
+        "sham-zero-dose": true,
+        "bounded-donor-direction": true,
+        "equal-dose-orthogonal-control": true
+      },
+      "health_checks_by_arm": {
+        "no-intervention": [
+          {
+            "tick": 121,
+            "alive_count_met": true,
+            "alive_fraction_met": true,
+            "birth_turnover_met": true,
+            "living_descendants_met": true,
+            "mean_generation_met": true,
+            "founder_fraction_met": true,
+            "ready": true
+          },
+          {
+            "tick": 241,
+            "alive_count_met": true,
+            "alive_fraction_met": true,
+            "birth_turnover_met": true,
+            "living_descendants_met": true,
+            "mean_generation_met": true,
+            "founder_fraction_met": true,
+            "ready": true
+          }
+        ],
+        "sham-zero-dose": [
+          {
+            "tick": 121,
+            "alive_count_met": true,
+            "alive_fraction_met": true,
+            "birth_turnover_met": true,
+            "living_descendants_met": true,
+            "mean_generation_met": true,
+            "founder_fraction_met": true,
+            "ready": true
+          },
+          {
+            "tick": 241,
+            "alive_count_met": true,
+            "alive_fraction_met": true,
+            "birth_turnover_met": true,
+            "living_descendants_met": true,
+            "mean_generation_met": true,
+            "founder_fraction_met": true,
+            "ready": true
+          }
+        ],
+        "bounded-donor-direction": [
+          {
+            "tick": 121,
+            "alive_count_met": true,
+            "alive_fraction_met": true,
+            "birth_turnover_met": true,
+            "living_descendants_met": true,
+            "mean_generation_met": true,
+            "founder_fraction_met": true,
+            "ready": true
+          },
+          {
+            "tick": 241,
+            "alive_count_met": true,
+            "alive_fraction_met": true,
+            "birth_turnover_met": true,
+            "living_descendants_met": true,
+            "mean_generation_met": true,
+            "founder_fraction_met": true,
+            "ready": true
+          }
+        ],
+        "equal-dose-orthogonal-control": [
+          {
+            "tick": 121,
+            "alive_count_met": true,
+            "alive_fraction_met": true,
+            "birth_turnover_met": true,
+            "living_descendants_met": true,
+            "mean_generation_met": true,
+            "founder_fraction_met": true,
+            "ready": true
+          },
+          {
+            "tick": 241,
+            "alive_count_met": true,
+            "alive_fraction_met": true,
+            "birth_turnover_met": true,
+            "living_descendants_met": true,
+            "mean_generation_met": true,
+            "founder_fraction_met": true,
+            "ready": true
+          }
+        ]
+      },
+      "no_intervention_and_sham_exact": true,
+      "equal_l2_dose_exact": true,
+      "intervention_runtime_exact": true,
+      "target_lineage_reachable": true,
+      "targeted_same_state_action_changed": false,
+      "equal_dose_same_state_action_changed": false,
+      "targeted_world_trajectory_diverged": false,
+      "equal_dose_world_trajectory_diverged": false,
+      "targeted_first_divergence_branch_tick": null,
+      "equal_dose_first_divergence_branch_tick": null,
+      "donor_direction_probability_response_exceeds_equal_dose": false,
+      "donor_direction_action_change_exceeds_equal_dose": false,
+      "realized_dose_l2": 0.08000000024713055,
+      "targeted_intervention_audit": {
+        "family": "bounded-donor-direction",
+        "configured_delta_l2": 0.08000000024713055,
+        "policy_calls_in_window": 120,
+        "target_lineage_entity_exposures": 161,
+        "target_reproduction_eligible_exposures": 20,
+        "probability_shift_sum": 0.016385704858356036,
+        "probability_shift_absolute_sum": 0.016385704858356036,
+        "probability_shift_minimum": 0.0006428794439846466,
+        "probability_shift_maximum": 0.0010186340556835247,
+        "same_state_action_change_count": 0,
+        "same_state_to_reproduce_count": 0,
+        "same_state_from_reproduce_count": 0,
+        "baseline_reproduce_action_count": 1,
+        "intervened_reproduce_action_count": 1,
+        "maximum_non_target_logit_error": 0.0,
+        "maximum_non_target_action_difference": 0,
+        "maximum_row_restore_error": 0.0,
+        "only_reproduce_row_touched": true,
+        "mean_probability_shift": 0.0008192852429178019,
+        "mean_absolute_probability_shift": 0.0008192852429178019,
+        "row_restored_exactly": true,
+        "non_target_policy_exact": true
+      },
+      "equal_dose_intervention_audit": {
+        "family": "equal-dose-orthogonal-control",
+        "configured_delta_l2": 0.08000000226377722,
+        "policy_calls_in_window": 120,
+        "target_lineage_entity_exposures": 161,
+        "target_reproduction_eligible_exposures": 20,
+        "probability_shift_sum": 0.03941818601560092,
+        "probability_shift_absolute_sum": 0.03941818601560092,
+        "probability_shift_minimum": 0.0012114254996861314,
+        "probability_shift_maximum": 0.0023990261117501632,
+        "same_state_action_change_count": 0,
+        "same_state_to_reproduce_count": 0,
+        "same_state_from_reproduce_count": 0,
+        "baseline_reproduce_action_count": 1,
+        "intervened_reproduce_action_count": 1,
+        "maximum_non_target_logit_error": 0.0,
+        "maximum_non_target_action_difference": 0,
+        "maximum_row_restore_error": 0.0,
+        "only_reproduce_row_touched": true,
+        "mean_probability_shift": 0.0019709093007800457,
+        "mean_absolute_probability_shift": 0.0019709093007800457,
+        "row_restored_exactly": true,
+        "non_target_policy_exact": true
+      },
+      "final_world_effect_vs_no_intervention": {
+        "targeted_alive_delta": 0,
+        "equal_dose_alive_delta": 0,
+        "targeted_birth_delta": 0,
+        "equal_dose_birth_delta": 0,
+        "targeted_death_delta": 0,
+        "equal_dose_death_delta": 0,
+        "targeted_action_count_delta": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "equal_dose_action_count_delta": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "targeted_target_lineage_alive_delta": 0,
+        "equal_dose_target_lineage_alive_delta": 0
+      }
+    },
+    {
+      "seed": 13902,
+      "source_panel": "t22-independent",
+      "selected_group": "high",
+      "anchor_lineage_id": 104,
+      "strategy_donor_lineage_id": 116,
+      "all_arms_turnover_ready": true,
+      "health_ready_by_arm": {
+        "no-intervention": true,
+        "sham-zero-dose": true,
+        "bounded-donor-direction": true,
+        "equal-dose-orthogonal-control": true
+      },
+      "health_checks_by_arm": {
+        "no-intervention": [
+          {
+            "tick": 121,
+            "alive_count_met": true,
+            "alive_fraction_met": true,
+            "birth_turnover_met": true,
+            "living_descendants_met": true,
+            "mean_generation_met": true,
+            "founder_fraction_met": true,
+            "ready": true
+          },
+          {
+            "tick": 241,
+            "alive_count_met": true,
+            "alive_fraction_met": true,
+            "birth_turnover_met": true,
+            "living_descendants_met": true,
+            "mean_generation_met": true,
+            "founder_fraction_met": true,
+            "ready": true
+          }
+        ],
+        "sham-zero-dose": [
+          {
+            "tick": 121,
+            "alive_count_met": true,
+            "alive_fraction_met": true,
+            "birth_turnover_met": true,
+            "living_descendants_met": true,
+            "mean_generation_met": true,
+            "founder_fraction_met": true,
+            "ready": true
+          },
+          {
+            "tick": 241,
+            "alive_count_met": true,
+            "alive_fraction_met": true,
+            "birth_turnover_met": true,
+            "living_descendants_met": true,
+            "mean_generation_met": true,
+            "founder_fraction_met": true,
+            "ready": true
+          }
+        ],
+        "bounded-donor-direction": [
+          {
+            "tick": 121,
+            "alive_count_met": true,
+            "alive_fraction_met": true,
+            "birth_turnover_met": true,
+            "living_descendants_met": true,
+            "mean_generation_met": true,
+            "founder_fraction_met": true,
+            "ready": true
+          },
+          {
+            "tick": 241,
+            "alive_count_met": true,
+            "alive_fraction_met": true,
+            "birth_turnover_met": true,
+            "living_descendants_met": true,
+            "mean_generation_met": true,
+            "founder_fraction_met": true,
+            "ready": true
+          }
+        ],
+        "equal-dose-orthogonal-control": [
+          {
+            "tick": 121,
+            "alive_count_met": true,
+            "alive_fraction_met": true,
+            "birth_turnover_met": true,
+            "living_descendants_met": true,
+            "mean_generation_met": true,
+            "founder_fraction_met": true,
+            "ready": true
+          },
+          {
+            "tick": 241,
+            "alive_count_met": true,
+            "alive_fraction_met": true,
+            "birth_turnover_met": true,
+            "living_descendants_met": true,
+            "mean_generation_met": true,
+            "founder_fraction_met": true,
+            "ready": true
+          }
+        ]
+      },
+      "no_intervention_and_sham_exact": true,
+      "equal_l2_dose_exact": true,
+      "intervention_runtime_exact": true,
+      "target_lineage_reachable": true,
+      "targeted_same_state_action_changed": false,
+      "equal_dose_same_state_action_changed": false,
+      "targeted_world_trajectory_diverged": false,
+      "equal_dose_world_trajectory_diverged": false,
+      "targeted_first_divergence_branch_tick": null,
+      "equal_dose_first_divergence_branch_tick": null,
+      "donor_direction_probability_response_exceeds_equal_dose": true,
+      "donor_direction_action_change_exceeds_equal_dose": false,
+      "realized_dose_l2": 0.07999999934284052,
+      "targeted_intervention_audit": {
+        "family": "bounded-donor-direction",
+        "configured_delta_l2": 0.07999999934284052,
+        "policy_calls_in_window": 120,
+        "target_lineage_entity_exposures": 141,
+        "target_reproduction_eligible_exposures": 44,
+        "probability_shift_sum": 0.029796199482544666,
+        "probability_shift_absolute_sum": 0.030475421383500623,
+        "probability_shift_minimum": -0.00011207264984776366,
+        "probability_shift_maximum": 0.0023321470398667277,
+        "same_state_action_change_count": 0,
+        "same_state_to_reproduce_count": 0,
+        "same_state_from_reproduce_count": 0,
+        "baseline_reproduce_action_count": 1,
+        "intervened_reproduce_action_count": 1,
+        "maximum_non_target_logit_error": 0.0,
+        "maximum_non_target_action_difference": 0,
+        "maximum_row_restore_error": 0.0,
+        "only_reproduce_row_touched": true,
+        "mean_probability_shift": 0.0006771863518760152,
+        "mean_absolute_probability_shift": 0.0006926232132613778,
+        "row_restored_exactly": true,
+        "non_target_policy_exact": true
+      },
+      "equal_dose_intervention_audit": {
+        "family": "equal-dose-orthogonal-control",
+        "configured_delta_l2": 0.08000000079679435,
+        "policy_calls_in_window": 120,
+        "target_lineage_entity_exposures": 141,
+        "target_reproduction_eligible_exposures": 44,
+        "probability_shift_sum": 0.001112005993024169,
+        "probability_shift_absolute_sum": 0.002778290637570187,
+        "probability_shift_minimum": -6.793275017698275e-05,
+        "probability_shift_maximum": 0.0002247947985920748,
+        "same_state_action_change_count": 0,
+        "same_state_to_reproduce_count": 0,
+        "same_state_from_reproduce_count": 0,
+        "baseline_reproduce_action_count": 1,
+        "intervened_reproduce_action_count": 1,
+        "maximum_non_target_logit_error": 0.0,
+        "maximum_non_target_action_difference": 0,
+        "maximum_row_restore_error": 0.0,
+        "only_reproduce_row_touched": true,
+        "mean_probability_shift": 2.5272863477822025e-05,
+        "mean_absolute_probability_shift": 6.314296903568607e-05,
+        "row_restored_exactly": true,
+        "non_target_policy_exact": true
+      },
+      "final_world_effect_vs_no_intervention": {
+        "targeted_alive_delta": 0,
+        "equal_dose_alive_delta": 0,
+        "targeted_birth_delta": 0,
+        "equal_dose_birth_delta": 0,
+        "targeted_death_delta": 0,
+        "equal_dose_death_delta": 0,
+        "targeted_action_count_delta": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "equal_dose_action_count_delta": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "targeted_target_lineage_alive_delta": 0,
+        "equal_dose_target_lineage_alive_delta": 0
+      }
+    },
+    {
+      "seed": 13903,
+      "source_panel": "t22-independent",
+      "selected_group": "high",
+      "anchor_lineage_id": 126,
+      "strategy_donor_lineage_id": 78,
+      "all_arms_turnover_ready": true,
+      "health_ready_by_arm": {
+        "no-intervention": true,
+        "sham-zero-dose": true,
+        "bounded-donor-direction": true,
+        "equal-dose-orthogonal-control": true
+      },
+      "health_checks_by_arm": {
+        "no-intervention": [
+          {
+            "tick": 121,
+            "alive_count_met": true,
+            "alive_fraction_met": true,
+            "birth_turnover_met": true,
+            "living_descendants_met": true,
+            "mean_generation_met": true,
+            "founder_fraction_met": true,
+            "ready": true
+          },
+          {
+            "tick": 241,
+            "alive_count_met": true,
+            "alive_fraction_met": true,
+            "birth_turnover_met": true,
+            "living_descendants_met": true,
+            "mean_generation_met": true,
+            "founder_fraction_met": true,
+            "ready": true
+          }
+        ],
+        "sham-zero-dose": [
+          {
+            "tick": 121,
+            "alive_count_met": true,
+            "alive_fraction_met": true,
+            "birth_turnover_met": true,
+            "living_descendants_met": true,
+            "mean_generation_met": true,
+            "founder_fraction_met": true,
+            "ready": true
+          },
+          {
+            "tick": 241,
+            "alive_count_met": true,
+            "alive_fraction_met": true,
+            "birth_turnover_met": true,
+            "living_descendants_met": true,
+            "mean_generation_met": true,
+            "founder_fraction_met": true,
+            "ready": true
+          }
+        ],
+        "bounded-donor-direction": [
+          {
+            "tick": 121,
+            "alive_count_met": true,
+            "alive_fraction_met": true,
+            "birth_turnover_met": true,
+            "living_descendants_met": true,
+            "mean_generation_met": true,
+            "founder_fraction_met": true,
+            "ready": true
+          },
+          {
+            "tick": 241,
+            "alive_count_met": true,
+            "alive_fraction_met": true,
+            "birth_turnover_met": true,
+            "living_descendants_met": true,
+            "mean_generation_met": true,
+            "founder_fraction_met": true,
+            "ready": true
+          }
+        ],
+        "equal-dose-orthogonal-control": [
+          {
+            "tick": 121,
+            "alive_count_met": true,
+            "alive_fraction_met": true,
+            "birth_turnover_met": true,
+            "living_descendants_met": true,
+            "mean_generation_met": true,
+            "founder_fraction_met": true,
+            "ready": true
+          },
+          {
+            "tick": 241,
+            "alive_count_met": true,
+            "alive_fraction_met": true,
+            "birth_turnover_met": true,
+            "living_descendants_met": true,
+            "mean_generation_met": true,
+            "founder_fraction_met": true,
+            "ready": true
+          }
+        ]
+      },
+      "no_intervention_and_sham_exact": true,
+      "equal_l2_dose_exact": true,
+      "intervention_runtime_exact": true,
+      "target_lineage_reachable": true,
+      "targeted_same_state_action_changed": false,
+      "equal_dose_same_state_action_changed": false,
+      "targeted_world_trajectory_diverged": false,
+      "equal_dose_world_trajectory_diverged": false,
+      "targeted_first_divergence_branch_tick": null,
+      "equal_dose_first_divergence_branch_tick": null,
+      "donor_direction_probability_response_exceeds_equal_dose": true,
+      "donor_direction_action_change_exceeds_equal_dose": false,
+      "realized_dose_l2": 0.07999999908878838,
+      "targeted_intervention_audit": {
+        "family": "bounded-donor-direction",
+        "configured_delta_l2": 0.07999999908878838,
+        "policy_calls_in_window": 120,
+        "target_lineage_entity_exposures": 171,
+        "target_reproduction_eligible_exposures": 4,
+        "probability_shift_sum": -0.02538988636404199,
+        "probability_shift_absolute_sum": 0.02538988636404199,
+        "probability_shift_minimum": -0.007661349889321045,
+        "probability_shift_maximum": -0.002689797483591133,
+        "same_state_action_change_count": 0,
+        "same_state_to_reproduce_count": 0,
+        "same_state_from_reproduce_count": 0,
+        "baseline_reproduce_action_count": 1,
+        "intervened_reproduce_action_count": 1,
+        "maximum_non_target_logit_error": 0.0,
+        "maximum_non_target_action_difference": 0,
+        "maximum_row_restore_error": 0.0,
+        "only_reproduce_row_touched": true,
+        "mean_probability_shift": -0.006347471591010498,
+        "mean_absolute_probability_shift": 0.006347471591010498,
+        "row_restored_exactly": true,
+        "non_target_policy_exact": true
+      },
+      "equal_dose_intervention_audit": {
+        "family": "equal-dose-orthogonal-control",
+        "configured_delta_l2": 0.08000000202964114,
+        "policy_calls_in_window": 120,
+        "target_lineage_entity_exposures": 171,
+        "target_reproduction_eligible_exposures": 4,
+        "probability_shift_sum": 0.010174632036576398,
+        "probability_shift_absolute_sum": 0.010174632036576398,
+        "probability_shift_minimum": 0.001021114797756878,
+        "probability_shift_maximum": 0.0033782278750261185,
+        "same_state_action_change_count": 0,
+        "same_state_to_reproduce_count": 0,
+        "same_state_from_reproduce_count": 0,
+        "baseline_reproduce_action_count": 1,
+        "intervened_reproduce_action_count": 1,
+        "maximum_non_target_logit_error": 0.0,
+        "maximum_non_target_action_difference": 0,
+        "maximum_row_restore_error": 0.0,
+        "only_reproduce_row_touched": true,
+        "mean_probability_shift": 0.0025436580091440994,
+        "mean_absolute_probability_shift": 0.0025436580091440994,
+        "row_restored_exactly": true,
+        "non_target_policy_exact": true
+      },
+      "final_world_effect_vs_no_intervention": {
+        "targeted_alive_delta": 0,
+        "equal_dose_alive_delta": 0,
+        "targeted_birth_delta": 0,
+        "equal_dose_birth_delta": 0,
+        "targeted_death_delta": 0,
+        "equal_dose_death_delta": 0,
+        "targeted_action_count_delta": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "equal_dose_action_count_delta": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "targeted_target_lineage_alive_delta": 0,
+        "equal_dose_target_lineage_alive_delta": 0
+      }
+    }
+  ],
+  "authorized_claims": [
+    "bounded REPRODUCE-row probability responses and their exact shared-source controls were measured",
+    "only source-level bridge indicators marked true in the assessment are supported"
+  ],
+  "forbidden_claims": [
+    "the bounded transient intervention is an inherited mutation or evolved trait",
+    "world-trajectory divergence establishes natural selection or ecological fitness",
+    "REPRODUCE-row response is subjective reproductive intent or cognitive value",
+    "240 ticks establish stable long-horizon demographic advantage",
+    "the donor strategy is universally better across sources"
+  ],
+  "next_stage": "T28 pre-register a dose or exposure qualification panel without changing the T27 source panel, targets or equal-dose control after observing the failed bridge boundary",
+  "assessment_sha256": "73f0ba5b827534abbf15b4ec66703552dd28c5adddb64faa4fa5626e271ca740"
+}

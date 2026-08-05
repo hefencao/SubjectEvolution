@@ -1,0 +1,33 @@
+{
+  "schema": "se-study-definition-v1",
+  "study_id": "d1z_subject_vm_thought_event_t15_cost_scale_v1",
+  "title": "Subject VM ThoughtEvent T15 turnover-safe physical recall-cost scale qualification",
+  "status": "frozen-no-positive-scale-qualified-within-preregistered-panel",
+  "scientific_stage": "thought-event-t15-cost-scale-qualification",
+  "authorization": {
+    "reused_frozen_seed_panel": [
+      13701,
+      13702,
+      13703
+    ],
+    "branch_ticks": 480,
+    "scales": [
+      0.0,
+      3.125e-05,
+      6.25e-05,
+      0.000125,
+      0.00025,
+      0.0005
+    ],
+    "same_t14_health_thresholds": true,
+    "shared_source_checkpoint_per_seed": true,
+    "zero_content_equal_cost_control": true,
+    "no_recall_counterfactual_cost_match_study_only": true,
+    "mutation_after_branch": false,
+    "scale_added_after_observation": false,
+    "seed_replacement_after_observation": false,
+    "natural_selection_claim": false,
+    "ecological_fitness_claim": false,
+    "cognitive_value_claim": false
+  }
+}

@@ -1,0 +1,178 @@
+{
+  "schema": "se-subject-vm-thought-event-t26-exclusive-state-intervention-decision-v1",
+  "project_version": "0.189.0",
+  "task_type": "BRANCH-EXP",
+  "status": "qualified-exclusive-state-policy-function-intervention-strategy-dominant",
+  "study_definition": "studies/d1z_subject_vm_thought_event_t26_exclusive_state_intervention_v1/study.json",
+  "target_registry": "protocols/targets/subject_vm_thought_event_t26_exclusive_state_targets_v2.json",
+  "formal_assessment_fixture": "tests/fixtures/thought_event_t26_exclusive_state_intervention.json",
+  "assessment_sha256": "251f5ac8eb1b28d0ab457d3d6982ac89644e0f5e656530fd8560ac423b1389fd",
+  "study_sha256": "adec1c73d785ff18be36f6ed837c633adf4f9da1dd6afb7f4c51d2c20fc8d365",
+  "target_registry_sha256": "4391437bd80cdfa9da44793081d8143105e4836bb402c01f854a306b3b4a1318",
+  "source_t25_study_sha256": "a13b2302d3354c91c1e3f122c293e29ca897b0f476409676894ec4c46a6fc6a1",
+  "source_t25_assessment_sha256": "b22ea65b48353c0ba81c9144b2a46dd3ef29ddd2e7e98f7291be741bd477cdfc",
+  "seed_count": 6,
+  "source_panels": {
+    "t21-reference": [
+      13801,
+      13802,
+      13803
+    ],
+    "t22-independent": [
+      13901,
+      13902,
+      13903
+    ]
+  },
+  "replicated_safe_scale": 7.8125e-06,
+  "controls": {
+    "full_horizon_five_arm_controls_reused_from_t25": true,
+    "all_arms_ready_in_all_sources": true,
+    "replicated_safe_scale": 7.8125e-06,
+    "branch_mutation_enabled": false
+  },
+  "intervention": {
+    "read_only_policy_function_intervention": true,
+    "world_state_or_action_changed": false,
+    "target_selection_uses_intervention_outcomes": false,
+    "target_states_must_belong_to_t25_formal_allowed_sets": true,
+    "exact_matching_relaxed": false,
+    "nearest_neighbor_or_imputation_used": false,
+    "all_pre_registered_targets_reached": true,
+    "same_lineage_strategy_exact_in_all_pairs": true,
+    "maximum_full_same_lineage_replay_residual": 0.0,
+    "maximum_payload_probability_error": 2.7459424234432817e-08,
+    "maximum_payload_state_hash_error": 0
+  },
+  "cross_panel_result": {
+    "seed_group_count": 12,
+    "pair_count": 96,
+    "dominant_intervention_family_counts": {
+      "cross_lineage_strategy": 12
+    },
+    "same_lineage_state_response_nonzero_group_count": 12,
+    "cross_lineage_strategy_response_nonzero_group_count": 12,
+    "maximum_physical_capture_ticks": 266,
+    "maximum_equalized_capture_ticks": 266
+  },
+  "component_ranking": {
+    "same_lineage_state_mean_absolute_range": [
+      4.093982322068458e-06,
+      0.0002340631619301911
+    ],
+    "cross_lineage_strategy_mean_absolute_range": [
+      0.004972060487754476,
+      0.0847878685519608
+    ],
+    "feature_mean_absolute_rank": [
+      [
+        "energy",
+        7.125956666922816e-05
+      ],
+      [
+        "mean_partner_need",
+        1.696689624663791e-05
+      ],
+      [
+        "memory_uncertainty",
+        1.1411247803453483e-06
+      ],
+      [
+        "local_resource",
+        5.832327061383215e-07
+      ],
+      [
+        "scarcity",
+        1.7662583659922072e-07
+      ],
+      [
+        "resource_signal",
+        5.273556726402331e-08
+      ],
+      [
+        "memory_social",
+        1.9639069863553137e-08
+      ],
+      [
+        "memory_danger",
+        3.8233384079515665e-09
+      ],
+      [
+        "danger_signal",
+        2.2288843421388225e-09
+      ],
+      [
+        "memory_resource",
+        1.8414302193168798e-09
+      ],
+      [
+        "social_signal",
+        2.3948014997559236e-10
+      ],
+      [
+        "bias",
+        0.0
+      ],
+      [
+        "fertility",
+        0.0
+      ],
+      [
+        "integrity",
+        0.0
+      ],
+      [
+        "partner_exists",
+        0.0
+      ],
+      [
+        "uncertainty",
+        0.0
+      ]
+    ],
+    "strategy_action_row_mean_absolute_rank": [
+      [
+        "reproduce",
+        0.0299857255676617
+      ],
+      [
+        "harvest",
+        0.012420502520590442
+      ],
+      [
+        "move_resource",
+        0.009965972911034475
+      ],
+      [
+        "move_social",
+        0.00607705974058638
+      ],
+      [
+        "flee",
+        0.0051519730102437145
+      ],
+      [
+        "rest",
+        0.002971950720401791
+      ],
+      [
+        "signal",
+        0.0029602966572947996
+      ],
+      [
+        "share",
+        0.0007058994995597373
+      ]
+    ],
+    "strategy_response_sign_consistent_across_groups": false
+  },
+  "interpretation": {
+    "fixed_policy_function_intervention_qualified": true,
+    "world_trajectory_effect_demonstrated": false,
+    "cross_lineage_strategy_dominant_group_count": 12,
+    "same_lineage_state_response_nonzero_group_count": 12,
+    "natural_selection_claim_authorized": false,
+    "cognitive_intent_claim_authorized": false,
+    "next_boundary": "T27 pre-register a physically feasible bounded world-trajectory bridge for a selected strategy component without replacing the whole genotype"
+  }
+}

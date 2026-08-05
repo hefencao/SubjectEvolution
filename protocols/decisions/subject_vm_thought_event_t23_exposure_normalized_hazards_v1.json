@@ -1,0 +1,146 @@
+{
+  "schema": "se-subject-vm-thought-event-t23-exposure-normalized-hazards-decision-v1",
+  "project_version": "0.186.0",
+  "task_type": "BRANCH-EXP",
+  "status": "qualified-exposure-normalized-hazard-decomposition-survival-class-exposure-confounded",
+  "study_definition": "studies/d1z_subject_vm_thought_event_t23_exposure_normalized_hazards_v1/study.json",
+  "formal_assessment_fixture": "tests/fixtures/thought_event_t23_exposure_normalized_hazards.json",
+  "assessment_sha256": "2d2f70e7175f50d7b7be300f0171b12c5ef36a6e16cdbd0dbad883246f0335e6",
+  "study_sha256": "7daf00385eadecad3fa3b8cfb35730c1216e2e9df85e71d1c38e4914e882dfcb",
+  "seed_count": 6,
+  "source_panels": {
+    "t21-reference": [
+      13801,
+      13802,
+      13803
+    ],
+    "t22-independent": [
+      13901,
+      13902,
+      13903
+    ]
+  },
+  "replicated_safe_scale": 7.8125e-06,
+  "branch_ticks": 480,
+  "observation_ticks": [
+    40,
+    80,
+    120,
+    160,
+    200,
+    240,
+    280,
+    320,
+    360,
+    400,
+    440,
+    480
+  ],
+  "controls": {
+    "all_arms_ready_in_all_sources": true,
+    "content_and_no_recall_controls_exact": true,
+    "equal_total_cost_control_exact": true,
+    "replicated_safe_scale": 7.8125e-06,
+    "branch_mutation_enabled": false
+  },
+  "hazard_accounting": {
+    "entity_tick_definition": "alive at beginning of simulation tick",
+    "death_risk_tick_definition": "beginning-of-tick alive plus same-tick committed newborns",
+    "reproduction_opportunity_definition": "energy-and-fertility-qualified beginning-of-tick entity",
+    "reproduction_intent_definition": "chosen REPRODUCE action before lifecycle commit",
+    "resource_qualified_intent_definition": "REPRODUCE intent not rejected for insufficient resource",
+    "exposure_accounting_exact_in_all_arms": true,
+    "observation_schedules_exact": true,
+    "prior_raw_demographic_classes_reproduced": true,
+    "hazard_observer_is_read_only": true
+  },
+  "cross_panel_hazard_result": {
+    "old_survival_raw_seed_count": 2,
+    "old_survival_class_remaining_hazard_dominant_count": 0,
+    "new_birth_raw_seed_count": 3,
+    "new_birth_class_remaining_hazard_dominant_count": 3,
+    "raw_hazard_agreement_vs_equalized_count": 4,
+    "raw_hazard_agreement_vs_accounting_count": 2,
+    "raw_hazard_class_and_direction_agreement_vs_equalized_count": 2,
+    "same_class_direction_reversal_vs_equalized_count": 2,
+    "survival_class_interpretation": "neither T21 survival-driven raw class remains survival-hazard dominant after exposure normalization",
+    "exposure_normalization_changes_at_least_one_equalized_class": true
+  },
+  "reproduction_opportunity_chain_result": {
+    "resource_qualification_and_birth_conversion_equal_across_physical_equalized": true,
+    "birth_hazard_difference_localized_to_intent_per_eligible_opportunity": true,
+    "capacity_or_commit_conversion_explains_birth_hazard_difference": false
+  },
+  "per_seed": [
+    {
+      "seed": 13801,
+      "source_panel": "t21-reference",
+      "raw_dominant_vs_accounting": "high_birth_suppression",
+      "hazard_dominant_vs_accounting": "low_birth_advantage",
+      "raw_dominant_vs_equalized": "low_birth_advantage",
+      "hazard_dominant_vs_equalized": "low_birth_advantage",
+      "raw_effect_vs_equalized": 10,
+      "hazard_effect_vs_equalized": -0.008824562654861479
+    },
+    {
+      "seed": 13802,
+      "source_panel": "t21-reference",
+      "raw_dominant_vs_accounting": "high_mortality_excess",
+      "hazard_dominant_vs_accounting": "high_birth_suppression",
+      "raw_dominant_vs_equalized": "low_survival_advantage",
+      "hazard_dominant_vs_equalized": "high_birth_suppression",
+      "raw_effect_vs_equalized": -8,
+      "hazard_effect_vs_equalized": 0.028590746643484974
+    },
+    {
+      "seed": 13803,
+      "source_panel": "t21-reference",
+      "raw_dominant_vs_accounting": "high_birth_suppression",
+      "hazard_dominant_vs_accounting": "low_birth_advantage",
+      "raw_dominant_vs_equalized": "low_survival_advantage",
+      "hazard_dominant_vs_equalized": "high_birth_suppression",
+      "raw_effect_vs_equalized": 4,
+      "hazard_effect_vs_equalized": -0.016107746371348125
+    },
+    {
+      "seed": 13901,
+      "source_panel": "t22-independent",
+      "raw_dominant_vs_accounting": "high_birth_suppression",
+      "hazard_dominant_vs_accounting": "high_birth_suppression",
+      "raw_dominant_vs_equalized": "high_birth_suppression",
+      "hazard_dominant_vs_equalized": "high_birth_suppression",
+      "raw_effect_vs_equalized": 6,
+      "hazard_effect_vs_equalized": -0.028340884448574966
+    },
+    {
+      "seed": 13902,
+      "source_panel": "t22-independent",
+      "raw_dominant_vs_accounting": "low_birth_advantage",
+      "hazard_dominant_vs_accounting": "high_birth_suppression",
+      "raw_dominant_vs_equalized": "high_birth_suppression",
+      "hazard_dominant_vs_equalized": "high_birth_suppression",
+      "raw_effect_vs_equalized": 5,
+      "hazard_effect_vs_equalized": 0.014786123680241334
+    },
+    {
+      "seed": 13903,
+      "source_panel": "t22-independent",
+      "raw_dominant_vs_accounting": "high_birth_suppression",
+      "hazard_dominant_vs_accounting": "high_birth_suppression",
+      "raw_dominant_vs_equalized": "high_birth_suppression",
+      "hazard_dominant_vs_equalized": "high_birth_suppression",
+      "raw_effect_vs_equalized": 8,
+      "hazard_effect_vs_equalized": 0.02675273960162257
+    }
+  ],
+  "interpretation": {
+    "survival_raw_class_remains_hazard_dominant": false,
+    "birth_hazard_component_replicated_in_t22_panel": true,
+    "birth_hazard_difference_stage": "reproduction intent per eligible entity-tick",
+    "capacity_or_commit_conversion_difference": false,
+    "natural_selection_claim_authorized": false,
+    "ecological_fitness_claim_authorized": false,
+    "cognitive_advantage_claim_authorized": false,
+    "next_boundary": "T24 eligible-state and reproduction-intent propensity mediation under unchanged panels, scale, controls and horizon"
+  }
+}

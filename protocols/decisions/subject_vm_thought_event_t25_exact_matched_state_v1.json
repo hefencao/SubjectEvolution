@@ -1,0 +1,71 @@
+{
+  "schema": "se-subject-vm-thought-event-t25-exact-matched-state-decision-v1",
+  "project_version": "0.188.0",
+  "task_type": "BRANCH-EXP",
+  "status": "t25-exact-registered-state-overlap-failed",
+  "study_definition": "studies/d1z_subject_vm_thought_event_t25_exact_matched_state_v1/study.json",
+  "formal_assessment_fixture": "tests/fixtures/thought_event_t25_exact_matched_state.json",
+  "assessment_sha256": "b22ea65b48353c0ba81c9144b2a46dd3ef29ddd2e7e98f7291be741bd477cdfc",
+  "study_sha256": "a13b2302d3354c91c1e3f122c293e29ca897b0f476409676894ec4c46a6fc6a1",
+  "seed_count": 6,
+  "source_panels": {
+    "t21-reference": [
+      13801,
+      13802,
+      13803
+    ],
+    "t22-independent": [
+      13901,
+      13902,
+      13903
+    ]
+  },
+  "branch_ticks": 480,
+  "replicated_safe_scale": 7.8125e-06,
+  "controls": {
+    "all_arms_ready_in_all_sources": true,
+    "content_and_no_recall_controls_exact": true,
+    "exact_observer_content_controls_exact": true,
+    "equal_total_cost_control_exact": true,
+    "replicated_safe_scale": 7.8125e-06,
+    "branch_mutation_enabled": false
+  },
+  "exact_registered_state": {
+    "state_definition": "exact policy features + inherited strategy + authoritative mask + residual logits + temperature",
+    "entity_tick_and_random_draw_excluded_from_state": true,
+    "lineage_identity_registered_separately": true,
+    "observer_exact_in_all_arms": true,
+    "exclusive_support_extrapolation_authorized": false,
+    "maximum_decomposition_reconstruction_residual": 2.7755575615628914e-17,
+    "maximum_common_probability_difference": 0.0,
+    "maximum_common_reproduction_cdf_difference": 0.0
+  },
+  "matched_replay": {
+    "common_random_draw_replay_changes_world_state": false,
+    "minimum_matched_exposure_count_per_seed_group": 0,
+    "maximum_common_random_reproduce_mismatch_count": 0,
+    "minimum_physical_matched_support_fraction": 0.0,
+    "minimum_equalized_matched_support_fraction": 0.0,
+    "broad_support_reference_fraction": 0.25,
+    "broad_exact_support_observed": false,
+    "support_limited": true
+  },
+  "cross_panel_result": {
+    "seed_group_count": 12,
+    "dominant_component_counts": {
+      "exclusive_exact_support": 12
+    },
+    "within_exact_propensity_nonzero_group_count": 0,
+    "exclusive_support_present_group_count": 12
+  },
+  "interpretation": {
+    "t24_coarse_common_support_is_exact_overlap": false,
+    "exact_policy_state_overlap_observed": false,
+    "exact_lineage_state_overlap_observed": false,
+    "matched_replay_qualified": false,
+    "exclusive_support_extrapolation_authorized": false,
+    "natural_selection_claim_authorized": false,
+    "cognitive_intent_claim_authorized": false,
+    "next_boundary": "T26 perform a pre-registered policy-time state intervention on exclusive-support states without relaxing exact matching"
+  }
+}

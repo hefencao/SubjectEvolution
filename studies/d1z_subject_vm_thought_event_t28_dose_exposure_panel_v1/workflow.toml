@@ -1,0 +1,36 @@
+schema = "se-study-workflow-v1"
+study_id = "d1z_subject_vm_thought_event_t28_dose_exposure_panel_v1"
+title = "Subject VM ThoughtEvent T28 bounded REPRODUCE-row dose/exposure qualification panel"
+
+[parameters.turnover_config]
+type = "path"
+default = "studies/d1n_staged_turnover_qualification_v1/frozen/qualification/source_config.json"
+
+[parameters.subject_vm_config]
+type = "path"
+default = "configs/mvp_short_subject_vm_thought_event_t13_physical_cost.json"
+
+[parameters.target_registry]
+type = "path"
+default = "protocols/targets/subject_vm_thought_event_t28_dose_exposure_targets_v1.json"
+
+[parameters.seeds]
+type = "csv-int"
+default = "13801,13802,13803,13901,13902,13903"
+
+[parameters.analysis_root]
+type = "path"
+default = "analyses/d1z_subject_vm_thought_event_t28_dose_exposure_panel_v1/final"
+
+[parameters.output]
+type = "result-path"
+default = "d1z_subject_vm_thought_event_t28_dose_exposure_panel_v1_results.zip"
+
+[steps.run-t28-study]
+command = ["se-subject-vm-thought-event-t28-study", "--turnover-config", "{turnover_config}", "--subject-vm-config", "{subject_vm_config}", "--target-registry", "{target_registry}", "--seeds", "{seeds}", "--output", "{analysis_root}/study", "--max-workers", "6", "--overwrite"]
+
+[steps.assess-t28]
+command = ["se-subject-vm-thought-event-t28", "--study-report", "{analysis_root}/study/study_report.json", "--target-registry", "{target_registry}", "--output", "{analysis_root}/thought_event_t28_dose_exposure_panel.json", "--summary-output", "{analysis_root}/thought_event_t28_summary.md"]
+
+[steps.pack-results]
+command = ["python", "scripts/package_thought_event_t28_results.py", "--project", ".", "--analysis-root", "{analysis_root}", "--output", "{output}"]

@@ -1,0 +1,2567 @@
+{
+  "schema": "se-subject-vm-thought-event-t24-intent-mediation-assessment-v1",
+  "project_version": "0.187.0",
+  "study_report": "study_report.json",
+  "study_sha256": "276efb82103b70abfdf2134e29f271d7cb550f4705cd987e2fbbd909fd8c0df1",
+  "seed_count": 6,
+  "seeds": [
+    13801,
+    13802,
+    13803,
+    13901,
+    13902,
+    13903
+  ],
+  "source_panels": {
+    "t21-reference": [
+      13801,
+      13802,
+      13803
+    ],
+    "t22-independent": [
+      13901,
+      13902,
+      13903
+    ]
+  },
+  "passed": true,
+  "status": "qualified-eligible-state-and-reproduction-propensity-mediation-audit",
+  "turnover_and_control_contract": {
+    "all_arms_ready_in_all_sources": true,
+    "content_and_no_recall_controls_exact": true,
+    "policy_observer_content_controls_exact": true,
+    "equal_total_cost_control_exact": true,
+    "replicated_safe_scale": 7.8125e-06,
+    "branch_mutation_enabled": false
+  },
+  "policy_probability_observer_contract": {
+    "full_masked_reproduction_probability_recorded": true,
+    "sampled_body_action_recorded": true,
+    "final_intent_recorded": true,
+    "observer_exact_in_all_arms": true,
+    "dedicated_reproduction_cooldown_state_available": false,
+    "subject_vm_logit_nonzero_count": 0,
+    "knowledge_logit_nonzero_count": 0
+  },
+  "registered_mediation_contract": {
+    "lineage_cells_recorded": true,
+    "coarse_state_cells_recorded": true,
+    "lineage_state_cells_recorded": true,
+    "minimum_lineage_state_common_support_required": 0.25,
+    "minimum_physical_common_support_observed": 0.4078869923484403,
+    "minimum_equalized_common_support_observed": 0.4676775738228252,
+    "maximum_decomposition_reconstruction_residual": 2.42861286636753e-17,
+    "common_support_ready": true,
+    "coarse_strata_are_not_exact_causal_state_matching": true
+  },
+  "cross_panel_mediation_result": {
+    "seed_group_count": 12,
+    "dominant_component_counts": {
+      "categorical_sampling_residual": 3,
+      "common_state_lineage_composition": 6,
+      "exclusive_state_support": 3
+    },
+    "probability_direction_matches_sampled_intent_count": 11,
+    "probability_component_at_least_sampling_residual_count": 7
+  },
+  "per_seed": [
+    {
+      "seed": 13801,
+      "source_panel": "t21-reference",
+      "shared_checkpoint_sha256": "30da08ff75436063f2e5570ab9b53bb58c08f4259138929d122be2550e96079c",
+      "all_arms_turnover_ready": true,
+      "health_ready_by_arm": {
+        "accounting-only": true,
+        "physical-heterogeneous": true,
+        "zero-content-equal-cost-control": true,
+        "no-recall-cost-matched-control": true,
+        "physical-equalized-total-cost-control": true
+      },
+      "content_and_no_recall_controls_exact": true,
+      "equal_total_cost_control_exact": true,
+      "eligible_policy_observer_exact": true,
+      "policy_observer_content_controls_exact": true,
+      "dedicated_reproduction_cooldown_state_available": false,
+      "subject_vm_logit_nonzero_count": 0,
+      "knowledge_logit_nonzero_count": 0,
+      "groups": {
+        "low": {
+          "physical": {
+            "eligible_count": 1558,
+            "policy_selected_reproduce_count": 118,
+            "final_intent_reproduce_count": 118,
+            "policy_selected_reproduce_rate": 0.07573812580231065,
+            "final_intent_reproduce_rate": 0.07573812580231065,
+            "mean_reproduction_probability": 0.07216059373191445,
+            "state": {
+              "beginning_energy": {
+                "mean": 2.122875139251141,
+                "sd": 0.33828344508350155
+              },
+              "policy_energy": {
+                "mean": 2.142168340178754,
+                "sd": 0.33759490585331303
+              },
+              "energy_requirement": {
+                "mean": 1.7999999523162842,
+                "sd": 0.0
+              },
+              "policy_energy_margin_ratio": {
+                "mean": 0.19009355384824286,
+                "sd": 0.18755273044250528
+              },
+              "beginning_fertility": {
+                "mean": 1.1982533171179972,
+                "sd": 0.7302944184233426
+              },
+              "policy_fertility_feature": {
+                "mean": 1.1319851286527587,
+                "sd": 0.6063138591093971
+              },
+              "age": {
+                "mean": 195.5757381258023,
+                "sd": 133.83807625839367
+              },
+              "generation": {
+                "mean": 0.4396662387676508,
+                "sd": 0.7138051078497547
+              },
+              "local_resource": {
+                "mean": 0.16620957777107348,
+                "sd": 0.10983791647683785
+              },
+              "scarcity": {
+                "mean": 0.8337904225953583,
+                "sd": 0.10983791675115101
+              },
+              "resource_store_total": {
+                "mean": 2.8431523903078024,
+                "sd": 0.9144719133284968
+              },
+              "reproduction_probability": {
+                "mean": 0.07216059373191445,
+                "sd": 0.05579295930999352
+              },
+              "reproduction_logit_margin": {
+                "mean": -2.758047187326341,
+                "sd": 0.6613838112258261
+              }
+            }
+          },
+          "equalized": {
+            "eligible_count": 1308,
+            "policy_selected_reproduce_count": 108,
+            "final_intent_reproduce_count": 108,
+            "policy_selected_reproduce_rate": 0.08256880733944955,
+            "final_intent_reproduce_rate": 0.08256880733944955,
+            "mean_reproduction_probability": 0.0791957670321868,
+            "state": {
+              "beginning_energy": {
+                "mean": 2.0970154483019394,
+                "sd": 0.31266795611547804
+              },
+              "policy_energy": {
+                "mean": 2.115870605618764,
+                "sd": 0.31259035486767855
+              },
+              "energy_requirement": {
+                "mean": 1.7999999523162842,
+                "sd": 0.0
+              },
+              "policy_energy_margin_ratio": {
+                "mean": 0.17548370092788598,
+                "sd": 0.17366131286026848
+              },
+              "beginning_fertility": {
+                "mean": 1.1607973977057577,
+                "sd": 0.7743521664928424
+              },
+              "policy_fertility_feature": {
+                "mean": 1.0593683224296715,
+                "sd": 0.5658791111118368
+              },
+              "age": {
+                "mean": 167.6934250764526,
+                "sd": 118.46853433083044
+              },
+              "generation": {
+                "mean": 0.5053516819571865,
+                "sd": 0.6335199336163149
+              },
+              "local_resource": {
+                "mean": 0.1699090438285438,
+                "sd": 0.10246348750832109
+              },
+              "scarcity": {
+                "mean": 0.8300909567681292,
+                "sd": 0.10246348692650495
+              },
+              "resource_store_total": {
+                "mean": 2.9597296688476233,
+                "sd": 0.9805442586460786
+              },
+              "reproduction_probability": {
+                "mean": 0.0791957670321868,
+                "sd": 0.05847530602692376
+              },
+              "reproduction_logit_margin": {
+                "mean": -2.643601757502699,
+                "sd": 0.6475054066212287
+              }
+            }
+          },
+          "state_mean_differences": {
+            "beginning_energy": 0.025859690949201486,
+            "policy_energy": 0.02629773455998974,
+            "energy_requirement": 0.0,
+            "policy_energy_margin_ratio": 0.01460985292035688,
+            "beginning_fertility": 0.03745591941223947,
+            "policy_fertility_feature": 0.0726168062230872,
+            "age": 27.882313049349705,
+            "generation": -0.06568544318953567,
+            "local_resource": -0.0036994660574703186,
+            "scarcity": 0.0036994658272291314,
+            "resource_store_total": -0.11657727853982092,
+            "reproduction_probability": -0.0070351733002723404,
+            "reproduction_logit_margin": -0.11444542982364192
+          },
+          "intent_probability_split": {
+            "intent_rate_difference": -0.006830681537138894,
+            "mean_probability_difference": -0.0070351733002723404,
+            "categorical_sampling_residual_difference": 0.00020449176313344641,
+            "reconstruction_residual": 0.0
+          },
+          "lineage_decomposition": {
+            "physical_eligible_count": 1558,
+            "equalized_eligible_count": 1308,
+            "physical_mean_probability": 0.07216059373191447,
+            "equalized_mean_probability": 0.0791957670321868,
+            "total_probability_difference": -0.007035173300272327,
+            "common_composition_component": -0.004664428990176414,
+            "within_common_cell_propensity_component": -0.002488070186902877,
+            "exclusive_support_component": 0.00011732587680695726,
+            "reconstruction_residual": 7.169286865560398e-18,
+            "common_cell_count": 51,
+            "physical_common_exposure_fraction": 0.9980744544287549,
+            "equalized_common_exposure_fraction": 1.0,
+            "physical_only_cell_count": 1,
+            "equalized_only_cell_count": 0
+          },
+          "coarse_state_decomposition": {
+            "physical_eligible_count": 1558,
+            "equalized_eligible_count": 1308,
+            "physical_mean_probability": 0.07216059373191447,
+            "equalized_mean_probability": 0.0791957670321868,
+            "total_probability_difference": -0.007035173300272327,
+            "common_composition_component": -0.006999885019504048,
+            "within_common_cell_propensity_component": -3.6942191746529495e-05,
+            "exclusive_support_component": 1.6539109782449934e-06,
+            "reconstruction_residual": 5.5768649247223134e-18,
+            "common_cell_count": 219,
+            "physical_common_exposure_fraction": 0.5776636713735558,
+            "equalized_common_exposure_fraction": 0.650611620795107,
+            "physical_only_cell_count": 184,
+            "equalized_only_cell_count": 170
+          },
+          "lineage_state_decomposition": {
+            "physical_eligible_count": 1558,
+            "equalized_eligible_count": 1308,
+            "physical_mean_probability": 0.07216059373191447,
+            "equalized_mean_probability": 0.0791957670321868,
+            "total_probability_difference": -0.007035173300272327,
+            "common_composition_component": -0.006070358312781451,
+            "within_common_cell_propensity_component": 5.9424894205978265e-05,
+            "exclusive_support_component": -0.0010242398816968576,
+            "reconstruction_residual": 3.2526065174565133e-18,
+            "common_cell_count": 240,
+            "physical_common_exposure_fraction": 0.5083440308087291,
+            "equalized_common_exposure_fraction": 0.5756880733944955,
+            "physical_only_cell_count": 235,
+            "equalized_only_cell_count": 222
+          },
+          "dominant_registered_component": "common_state_lineage_composition"
+        },
+        "high": {
+          "physical": {
+            "eligible_count": 930,
+            "policy_selected_reproduce_count": 81,
+            "final_intent_reproduce_count": 81,
+            "policy_selected_reproduce_rate": 0.08709677419354839,
+            "final_intent_reproduce_rate": 0.08709677419354839,
+            "mean_reproduction_probability": 0.08151823967300076,
+            "state": {
+              "beginning_energy": {
+                "mean": 2.1363125866459263,
+                "sd": 0.33517112563153595
+              },
+              "policy_energy": {
+                "mean": 2.1544334668946523,
+                "sd": 0.3343203434250004
+              },
+              "energy_requirement": {
+                "mean": 1.7999999523162842,
+                "sd": 0.0
+              },
+              "policy_energy_margin_ratio": {
+                "mean": 0.19690751331536102,
+                "sd": 0.18573352904525253
+              },
+              "beginning_fertility": {
+                "mean": 1.0088478649816206,
+                "sd": 0.5566024069758885
+              },
+              "policy_fertility_feature": {
+                "mean": 0.9901438474014241,
+                "sd": 0.48970518802860835
+              },
+              "age": {
+                "mean": 143.91827956989246,
+                "sd": 93.26332122121839
+              },
+              "generation": {
+                "mean": 0.2849462365591398,
+                "sd": 0.5787354097762183
+              },
+              "local_resource": {
+                "mean": 0.2260069800400606,
+                "sd": 0.1320252345588322
+              },
+              "scarcity": {
+                "mean": 0.7739930199038598,
+                "sd": 0.13202523468069838
+              },
+              "resource_store_total": {
+                "mean": 2.5363038283615045,
+                "sd": 1.0545023059051268
+              },
+              "reproduction_probability": {
+                "mean": 0.08151823967300076,
+                "sd": 0.0584210646851785
+              },
+              "reproduction_logit_margin": {
+                "mean": -2.6313148030986326,
+                "sd": 0.7062988501954098
+              }
+            }
+          },
+          "equalized": {
+            "eligible_count": 926,
+            "policy_selected_reproduce_count": 82,
+            "final_intent_reproduce_count": 82,
+            "policy_selected_reproduce_rate": 0.08855291576673865,
+            "final_intent_reproduce_rate": 0.08855291576673865,
+            "mean_reproduction_probability": 0.09212102497902758,
+            "state": {
+              "beginning_energy": {
+                "mean": 2.1614424479445424,
+                "sd": 0.36387617486839585
+              },
+              "policy_energy": {
+                "mean": 2.180051180668835,
+                "sd": 0.36280604470117955
+              },
+              "energy_requirement": {
+                "mean": 1.7999999523162842,
+                "sd": 0.0
+              },
+              "policy_energy_margin_ratio": {
+                "mean": 0.21113957690026136,
+                "sd": 0.2015589190623607
+              },
+              "beginning_fertility": {
+                "mean": 0.9610151266819973,
+                "sd": 0.5089648761051475
+              },
+              "policy_fertility_feature": {
+                "mean": 0.9535792428782898,
+                "sd": 0.4636897250990133
+              },
+              "age": {
+                "mean": 136.20194384449243,
+                "sd": 89.77634338774664
+              },
+              "generation": {
+                "mean": 0.3466522678185745,
+                "sd": 0.6074809208091434
+              },
+              "local_resource": {
+                "mean": 0.24589072652945604,
+                "sd": 0.13158982691957938
+              },
+              "scarcity": {
+                "mean": 0.754109273590228,
+                "sd": 0.131589826866773
+              },
+              "resource_store_total": {
+                "mean": 2.461088715769606,
+                "sd": 1.05721531923847
+              },
+              "reproduction_probability": {
+                "mean": 0.09212102497902758,
+                "sd": 0.06632069753239488
+              },
+              "reproduction_logit_margin": {
+                "mean": -2.4977181456477453,
+                "sd": 0.7213336474681965
+              }
+            }
+          },
+          "state_mean_differences": {
+            "beginning_energy": -0.025129861298616163,
+            "policy_energy": -0.02561771377418287,
+            "energy_requirement": 0.0,
+            "policy_energy_margin_ratio": -0.01423206358490034,
+            "beginning_fertility": 0.04783273829962331,
+            "policy_fertility_feature": 0.03656460452313437,
+            "age": 7.716335725400029,
+            "generation": -0.06170603125943469,
+            "local_resource": -0.01988374648939545,
+            "scarcity": 0.019883746313631878,
+            "resource_store_total": 0.0752151125918985,
+            "reproduction_probability": -0.010602785306026818,
+            "reproduction_logit_margin": -0.13359665745088734
+          },
+          "intent_probability_split": {
+            "intent_rate_difference": -0.0014561415731902672,
+            "mean_probability_difference": -0.010602785306026818,
+            "categorical_sampling_residual_difference": 0.009146643732836551,
+            "reconstruction_residual": 0.0
+          },
+          "lineage_decomposition": {
+            "physical_eligible_count": 930,
+            "equalized_eligible_count": 926,
+            "physical_mean_probability": 0.0815182396730008,
+            "equalized_mean_probability": 0.09212102497902756,
+            "total_probability_difference": -0.010602785306026763,
+            "common_composition_component": -0.008057930207477006,
+            "within_common_cell_propensity_component": -0.001464529991453034,
+            "exclusive_support_component": -0.001080325107096719,
+            "reconstruction_residual": -4.336808689942018e-18,
+            "common_cell_count": 48,
+            "physical_common_exposure_fraction": 0.9989247311827957,
+            "equalized_common_exposure_fraction": 0.9935205183585313,
+            "physical_only_cell_count": 1,
+            "equalized_only_cell_count": 2
+          },
+          "coarse_state_decomposition": {
+            "physical_eligible_count": 930,
+            "equalized_eligible_count": 926,
+            "physical_mean_probability": 0.0815182396730008,
+            "equalized_mean_probability": 0.09212102497902756,
+            "total_probability_difference": -0.010602785306026763,
+            "common_composition_component": -0.002018719140259552,
+            "within_common_cell_propensity_component": 0.0003444066173754228,
+            "exclusive_support_component": -0.008928472783142637,
+            "reconstruction_residual": 3.469446951953614e-18,
+            "common_cell_count": 152,
+            "physical_common_exposure_fraction": 0.5978494623655914,
+            "equalized_common_exposure_fraction": 0.6155507559395248,
+            "physical_only_cell_count": 95,
+            "equalized_only_cell_count": 113
+          },
+          "lineage_state_decomposition": {
+            "physical_eligible_count": 930,
+            "equalized_eligible_count": 926,
+            "physical_mean_probability": 0.0815182396730008,
+            "equalized_mean_probability": 0.09212102497902756,
+            "total_probability_difference": -0.010602785306026763,
+            "common_composition_component": -0.00010072560932774102,
+            "within_common_cell_propensity_component": 1.14646844265961e-05,
+            "exclusive_support_component": -0.010513524381125617,
+            "reconstruction_residual": -1.734723475976807e-18,
+            "common_cell_count": 172,
+            "physical_common_exposure_fraction": 0.5870967741935483,
+            "equalized_common_exposure_fraction": 0.5896328293736501,
+            "physical_only_cell_count": 105,
+            "equalized_only_cell_count": 126
+          },
+          "dominant_registered_component": "exclusive_state_support"
+        }
+      }
+    },
+    {
+      "seed": 13802,
+      "source_panel": "t21-reference",
+      "shared_checkpoint_sha256": "78afaa3c62552ab1ff8f865e04fa86011b41229c134d5afda3813bdbb0cddd5c",
+      "all_arms_turnover_ready": true,
+      "health_ready_by_arm": {
+        "accounting-only": true,
+        "physical-heterogeneous": true,
+        "zero-content-equal-cost-control": true,
+        "no-recall-cost-matched-control": true,
+        "physical-equalized-total-cost-control": true
+      },
+      "content_and_no_recall_controls_exact": true,
+      "equal_total_cost_control_exact": true,
+      "eligible_policy_observer_exact": true,
+      "policy_observer_content_controls_exact": true,
+      "dedicated_reproduction_cooldown_state_available": false,
+      "subject_vm_logit_nonzero_count": 0,
+      "knowledge_logit_nonzero_count": 0,
+      "groups": {
+        "low": {
+          "physical": {
+            "eligible_count": 1259,
+            "policy_selected_reproduce_count": 81,
+            "final_intent_reproduce_count": 81,
+            "policy_selected_reproduce_rate": 0.06433677521842732,
+            "final_intent_reproduce_rate": 0.06433677521842732,
+            "mean_reproduction_probability": 0.06965676907138772,
+            "state": {
+              "beginning_energy": {
+                "mean": 2.172667303570118,
+                "sd": 0.34455624999996576
+              },
+              "policy_energy": {
+                "mean": 2.191471441976602,
+                "sd": 0.34433748889977583
+              },
+              "energy_requirement": {
+                "mean": 1.7999999523162842,
+                "sd": 0.0
+              },
+              "policy_energy_margin_ratio": {
+                "mean": 0.21748416668376158,
+                "sd": 0.1912986100119973
+              },
+              "beginning_fertility": {
+                "mean": 1.1778488830974692,
+                "sd": 0.6843541382281508
+              },
+              "policy_fertility_feature": {
+                "mean": 1.1137769358133494,
+                "sd": 0.536589399035842
+              },
+              "age": {
+                "mean": 198.41858617950754,
+                "sd": 119.86483784966752
+              },
+              "generation": {
+                "mean": 0.2756155679110405,
+                "sd": 0.4727367786646173
+              },
+              "local_resource": {
+                "mean": 0.22357255441149235,
+                "sd": 0.11554038556249037
+              },
+              "scarcity": {
+                "mean": 0.7764274454760685,
+                "sd": 0.11554038395913398
+              },
+              "resource_store_total": {
+                "mean": 2.527560374373866,
+                "sd": 1.0010467820570952
+              },
+              "reproduction_probability": {
+                "mean": 0.06965676907138772,
+                "sd": 0.059184802492881314
+              },
+              "reproduction_logit_margin": {
+                "mean": -2.853138880023134,
+                "sd": 0.7755160018701849
+              }
+            }
+          },
+          "equalized": {
+            "eligible_count": 1020,
+            "policy_selected_reproduce_count": 80,
+            "final_intent_reproduce_count": 80,
+            "policy_selected_reproduce_rate": 0.0784313725490196,
+            "final_intent_reproduce_rate": 0.0784313725490196,
+            "mean_reproduction_probability": 0.07333219287231094,
+            "state": {
+              "beginning_energy": {
+                "mean": 2.1497948848733714,
+                "sd": 0.3487140715250226
+              },
+              "policy_energy": {
+                "mean": 2.169607606296446,
+                "sd": 0.3484747181766581
+              },
+              "energy_requirement": {
+                "mean": 1.7999999523162842,
+                "sd": 0.0
+              },
+              "policy_energy_margin_ratio": {
+                "mean": 0.20533759098412277,
+                "sd": 0.19359707078226887
+              },
+              "beginning_fertility": {
+                "mean": 1.1882203585084747,
+                "sd": 0.7632000229166249
+              },
+              "policy_fertility_feature": {
+                "mean": 1.0966932030285106,
+                "sd": 0.5927512798053989
+              },
+              "age": {
+                "mean": 182.3156862745098,
+                "sd": 127.22260230892354
+              },
+              "generation": {
+                "mean": 0.28137254901960784,
+                "sd": 0.4709669636132359
+              },
+              "local_resource": {
+                "mean": 0.19397264079866455,
+                "sd": 0.10547023954489843
+              },
+              "scarcity": {
+                "mean": 0.8060273595300376,
+                "sd": 0.10547023820814118
+              },
+              "resource_store_total": {
+                "mean": 2.7428578521142137,
+                "sd": 0.8934484841409865
+              },
+              "reproduction_probability": {
+                "mean": 0.07333219287231094,
+                "sd": 0.05665463553230894
+              },
+              "reproduction_logit_margin": {
+                "mean": -2.7919300828411546,
+                "sd": 0.7916373058983862
+              }
+            }
+          },
+          "state_mean_differences": {
+            "beginning_energy": 0.02287241869674661,
+            "policy_energy": 0.02186383568015593,
+            "energy_requirement": 0.0,
+            "policy_energy_margin_ratio": 0.012146575699638812,
+            "beginning_fertility": -0.010371475411005582,
+            "policy_fertility_feature": 0.017083732784838768,
+            "age": 16.10289990499774,
+            "generation": -0.005756981108567316,
+            "local_resource": 0.029599913612827794,
+            "scarcity": -0.029599914053969112,
+            "resource_store_total": -0.2152974777403478,
+            "reproduction_probability": -0.0036754238009232137,
+            "reproduction_logit_margin": -0.061208797181979246
+          },
+          "intent_probability_split": {
+            "intent_rate_difference": -0.01409459733059229,
+            "mean_probability_difference": -0.0036754238009232137,
+            "categorical_sampling_residual_difference": -0.010419173529669076,
+            "reconstruction_residual": 0.0
+          },
+          "lineage_decomposition": {
+            "physical_eligible_count": 1259,
+            "equalized_eligible_count": 1020,
+            "physical_mean_probability": 0.06965676907138772,
+            "equalized_mean_probability": 0.07333219287231098,
+            "total_probability_difference": -0.0036754238009232554,
+            "common_composition_component": -0.0010151194074081687,
+            "within_common_cell_propensity_component": -0.0026603043935150713,
+            "exclusive_support_component": 0.0,
+            "reconstruction_residual": -1.5178830414797062e-17,
+            "common_cell_count": 41,
+            "physical_common_exposure_fraction": 1.0,
+            "equalized_common_exposure_fraction": 1.0,
+            "physical_only_cell_count": 0,
+            "equalized_only_cell_count": 0
+          },
+          "coarse_state_decomposition": {
+            "physical_eligible_count": 1259,
+            "equalized_eligible_count": 1020,
+            "physical_mean_probability": 0.06965676907138772,
+            "equalized_mean_probability": 0.07333219287231098,
+            "total_probability_difference": -0.0036754238009232554,
+            "common_composition_component": -0.008047773082891566,
+            "within_common_cell_propensity_component": 0.00191363748329679,
+            "exclusive_support_component": 0.002458711798671534,
+            "reconstruction_residual": -1.3010426069826053e-17,
+            "common_cell_count": 174,
+            "physical_common_exposure_fraction": 0.5496425734710088,
+            "equalized_common_exposure_fraction": 0.6274509803921569,
+            "physical_only_cell_count": 129,
+            "equalized_only_cell_count": 98
+          },
+          "lineage_state_decomposition": {
+            "physical_eligible_count": 1259,
+            "equalized_eligible_count": 1020,
+            "physical_mean_probability": 0.06965676907138772,
+            "equalized_mean_probability": 0.07333219287231098,
+            "total_probability_difference": -0.0036754238009232554,
+            "common_composition_component": -0.006928427429698927,
+            "within_common_cell_propensity_component": -0.00023079850284674427,
+            "exclusive_support_component": 0.0034838021316224224,
+            "reconstruction_residual": -6.938893903907228e-18,
+            "common_cell_count": 195,
+            "physical_common_exposure_fraction": 0.47736298649722003,
+            "equalized_common_exposure_fraction": 0.5549019607843138,
+            "physical_only_cell_count": 167,
+            "equalized_only_cell_count": 135
+          },
+          "dominant_registered_component": "categorical_sampling_residual"
+        },
+        "high": {
+          "physical": {
+            "eligible_count": 685,
+            "policy_selected_reproduce_count": 53,
+            "final_intent_reproduce_count": 53,
+            "policy_selected_reproduce_rate": 0.07737226277372262,
+            "final_intent_reproduce_rate": 0.07737226277372262,
+            "mean_reproduction_probability": 0.08089789190158081,
+            "state": {
+              "beginning_energy": {
+                "mean": 2.161085866141493,
+                "sd": 0.28450505300011625
+              },
+              "policy_energy": {
+                "mean": 2.177891371241451,
+                "sd": 0.2852532861708915
+              },
+              "energy_requirement": {
+                "mean": 1.7999999523162842,
+                "sd": 0.0
+              },
+              "policy_energy_margin_ratio": {
+                "mean": 0.20993968274215077,
+                "sd": 0.15847405207084425
+              },
+              "beginning_fertility": {
+                "mean": 1.118061579230928,
+                "sd": 0.9147109342345771
+              },
+              "policy_fertility_feature": {
+                "mean": 0.9489185161834216,
+                "sd": 0.5826308059729205
+              },
+              "age": {
+                "mean": 172.91678832116787,
+                "sd": 147.8856840859464
+              },
+              "generation": {
+                "mean": 0.14306569343065692,
+                "sd": 0.350139830344767
+              },
+              "local_resource": {
+                "mean": 0.2485000581664108,
+                "sd": 0.1114574119365979
+              },
+              "scarcity": {
+                "mean": 0.7514999419233225,
+                "sd": 0.11145741163442574
+              },
+              "resource_store_total": {
+                "mean": 2.2874109066842654,
+                "sd": 0.9823278267921984
+              },
+              "reproduction_probability": {
+                "mean": 0.08089789190158081,
+                "sd": 0.06415173829944577
+              },
+              "reproduction_logit_margin": {
+                "mean": -2.6847807854171366,
+                "sd": 0.771829201466894
+              }
+            }
+          },
+          "equalized": {
+            "eligible_count": 569,
+            "policy_selected_reproduce_count": 57,
+            "final_intent_reproduce_count": 57,
+            "policy_selected_reproduce_rate": 0.10017574692442882,
+            "final_intent_reproduce_rate": 0.10017574692442882,
+            "mean_reproduction_probability": 0.0968314104730815,
+            "state": {
+              "beginning_energy": {
+                "mean": 2.2262170918168,
+                "sd": 0.327505581967097
+              },
+              "policy_energy": {
+                "mean": 2.242401961649658,
+                "sd": 0.3284150998150367
+              },
+              "energy_requirement": {
+                "mean": 1.7999999523162842,
+                "sd": 0.0
+              },
+              "policy_energy_margin_ratio": {
+                "mean": 0.24577890058501434,
+                "sd": 0.18245283806392248
+              },
+              "beginning_fertility": {
+                "mean": 0.8017132007279589,
+                "sd": 0.570712687033143
+              },
+              "policy_fertility_feature": {
+                "mean": 0.7616202989445839,
+                "sd": 0.4206616423860478
+              },
+              "age": {
+                "mean": 119.08260105448154,
+                "sd": 99.34662754104605
+              },
+              "generation": {
+                "mean": 0.22847100175746923,
+                "sd": 0.4198475951025655
+              },
+              "local_resource": {
+                "mean": 0.2526610250108481,
+                "sd": 0.11266316356720787
+              },
+              "scarcity": {
+                "mean": 0.7473389750415286,
+                "sd": 0.11266316340253085
+              },
+              "resource_store_total": {
+                "mean": 2.3079724060596574,
+                "sd": 0.9983304868973645
+              },
+              "reproduction_probability": {
+                "mean": 0.0968314104730815,
+                "sd": 0.07169493688489025
+              },
+              "reproduction_logit_margin": {
+                "mean": -2.4590052830384863,
+                "sd": 0.7542520546054907
+              }
+            }
+          },
+          "state_mean_differences": {
+            "beginning_energy": -0.06513122567530694,
+            "policy_energy": -0.06451059040820706,
+            "energy_requirement": 0.0,
+            "policy_energy_margin_ratio": -0.03583921784286356,
+            "beginning_fertility": 0.31634837850296915,
+            "policy_fertility_feature": 0.18729821723883766,
+            "age": 53.83418726668633,
+            "generation": -0.08540530832681231,
+            "local_resource": -0.004160966844437286,
+            "scarcity": 0.004160966881793904,
+            "resource_store_total": -0.02056149937539198,
+            "reproduction_probability": -0.015933518571500688,
+            "reproduction_logit_margin": -0.2257755023786503
+          },
+          "intent_probability_split": {
+            "intent_rate_difference": -0.022803484150706196,
+            "mean_probability_difference": -0.015933518571500688,
+            "categorical_sampling_residual_difference": -0.006869965579205509,
+            "reconstruction_residual": 0.0
+          },
+          "lineage_decomposition": {
+            "physical_eligible_count": 685,
+            "equalized_eligible_count": 569,
+            "physical_mean_probability": 0.0808978919015808,
+            "equalized_mean_probability": 0.09683141047308148,
+            "total_probability_difference": -0.015933518571500688,
+            "common_composition_component": -0.019025879995251613,
+            "within_common_cell_propensity_component": -0.0005956329171564917,
+            "exclusive_support_component": 0.003687994340907417,
+            "reconstruction_residual": 0.0,
+            "common_cell_count": 41,
+            "physical_common_exposure_fraction": 0.9182481751824818,
+            "equalized_common_exposure_fraction": 1.0,
+            "physical_only_cell_count": 2,
+            "equalized_only_cell_count": 0
+          },
+          "coarse_state_decomposition": {
+            "physical_eligible_count": 685,
+            "equalized_eligible_count": 569,
+            "physical_mean_probability": 0.08089789190158078,
+            "equalized_mean_probability": 0.09683141047308148,
+            "total_probability_difference": -0.0159335185715007,
+            "common_composition_component": -0.01380037421352795,
+            "within_common_cell_propensity_component": -0.00175742715909318,
+            "exclusive_support_component": -0.00037571719887956323,
+            "reconstruction_residual": -8.890457814381136e-18,
+            "common_cell_count": 120,
+            "physical_common_exposure_fraction": 0.6525547445255474,
+            "equalized_common_exposure_fraction": 0.8084358523725835,
+            "physical_only_cell_count": 58,
+            "equalized_only_cell_count": 45
+          },
+          "lineage_state_decomposition": {
+            "physical_eligible_count": 685,
+            "equalized_eligible_count": 569,
+            "physical_mean_probability": 0.08089789190158078,
+            "equalized_mean_probability": 0.09683141047308148,
+            "total_probability_difference": -0.0159335185715007,
+            "common_composition_component": -0.013666273012132135,
+            "within_common_cell_propensity_component": -9.858755025110063e-05,
+            "exclusive_support_component": -0.0021686580091174606,
+            "reconstruction_residual": -5.204170427930421e-18,
+            "common_cell_count": 147,
+            "physical_common_exposure_fraction": 0.637956204379562,
+            "equalized_common_exposure_fraction": 0.7768014059753954,
+            "physical_only_cell_count": 67,
+            "equalized_only_cell_count": 52
+          },
+          "dominant_registered_component": "common_state_lineage_composition"
+        }
+      }
+    },
+    {
+      "seed": 13803,
+      "source_panel": "t21-reference",
+      "shared_checkpoint_sha256": "5b78a125d1190d9fef85117b7e9ab9d7390800896254e7cba71459fb07c26273",
+      "all_arms_turnover_ready": true,
+      "health_ready_by_arm": {
+        "accounting-only": true,
+        "physical-heterogeneous": true,
+        "zero-content-equal-cost-control": true,
+        "no-recall-cost-matched-control": true,
+        "physical-equalized-total-cost-control": true
+      },
+      "content_and_no_recall_controls_exact": true,
+      "equal_total_cost_control_exact": true,
+      "eligible_policy_observer_exact": true,
+      "policy_observer_content_controls_exact": true,
+      "dedicated_reproduction_cooldown_state_available": false,
+      "subject_vm_logit_nonzero_count": 0,
+      "knowledge_logit_nonzero_count": 0,
+      "groups": {
+        "low": {
+          "physical": {
+            "eligible_count": 735,
+            "policy_selected_reproduce_count": 80,
+            "final_intent_reproduce_count": 80,
+            "policy_selected_reproduce_rate": 0.10884353741496598,
+            "final_intent_reproduce_rate": 0.10884353741496598,
+            "mean_reproduction_probability": 0.10395558134758054,
+            "state": {
+              "beginning_energy": {
+                "mean": 2.1070049490247453,
+                "sd": 0.2817369017681096
+              },
+              "policy_energy": {
+                "mean": 2.1247426818828195,
+                "sd": 0.27968871810597995
+              },
+              "energy_requirement": {
+                "mean": 1.7999999523162842,
+                "sd": 0.0
+              },
+              "policy_energy_margin_ratio": {
+                "mean": 0.18041263231626647,
+                "sd": 0.15538262528621694
+              },
+              "beginning_fertility": {
+                "mean": 0.9371872374395124,
+                "sd": 0.6350950838781095
+              },
+              "policy_fertility_feature": {
+                "mean": 0.9035479572354531,
+                "sd": 0.5248265905810183
+              },
+              "age": {
+                "mean": 142.59319727891156,
+                "sd": 102.81292280924674
+              },
+              "generation": {
+                "mean": 0.17142857142857143,
+                "sd": 0.4146960201348046
+              },
+              "local_resource": {
+                "mean": 0.20206688047469068,
+                "sd": 0.10553370234409042
+              },
+              "scarcity": {
+                "mean": 0.7979331190083303,
+                "sd": 0.10553370223422852
+              },
+              "resource_store_total": {
+                "mean": 2.7003785466569,
+                "sd": 0.8999655352708257
+              },
+              "reproduction_probability": {
+                "mean": 0.10395558134758054,
+                "sd": 0.05446763264892213
+              },
+              "reproduction_logit_margin": {
+                "mean": -2.29837769928447,
+                "sd": 0.6205909891439805
+              }
+            }
+          },
+          "equalized": {
+            "eligible_count": 799,
+            "policy_selected_reproduce_count": 82,
+            "final_intent_reproduce_count": 82,
+            "policy_selected_reproduce_rate": 0.10262828535669587,
+            "final_intent_reproduce_rate": 0.10262828535669587,
+            "mean_reproduction_probability": 0.10090256414949095,
+            "state": {
+              "beginning_energy": {
+                "mean": 2.09076149427846,
+                "sd": 0.279167909448817
+              },
+              "policy_energy": {
+                "mean": 2.1083552928382674,
+                "sd": 0.27668156902050367
+              },
+              "energy_requirement": {
+                "mean": 1.7999999523162842,
+                "sd": 0.0
+              },
+              "policy_energy_margin_ratio": {
+                "mean": 0.1713085270503389,
+                "sd": 0.15371198686114185
+              },
+              "beginning_fertility": {
+                "mean": 1.0962272200253191,
+                "sd": 0.8517872611839338
+              },
+              "policy_fertility_feature": {
+                "mean": 0.963983201488237,
+                "sd": 0.5711078005874818
+              },
+              "age": {
+                "mean": 169.6145181476846,
+                "sd": 128.3904756291416
+              },
+              "generation": {
+                "mean": 0.18648310387984982,
+                "sd": 0.462909687331838
+              },
+              "local_resource": {
+                "mean": 0.20683208166695058,
+                "sd": 0.10630656173426048
+              },
+              "scarcity": {
+                "mean": 0.7931679171674392,
+                "sd": 0.10630656182478473
+              },
+              "resource_store_total": {
+                "mean": 2.628474437402005,
+                "sd": 0.8747819128405591
+              },
+              "reproduction_probability": {
+                "mean": 0.10090256414949095,
+                "sd": 0.053742966706622056
+              },
+              "reproduction_logit_margin": {
+                "mean": -2.338796905028359,
+                "sd": 0.6353557038822618
+              }
+            }
+          },
+          "state_mean_differences": {
+            "beginning_energy": 0.016243454746285302,
+            "policy_energy": 0.01638738904455206,
+            "energy_requirement": 0.0,
+            "policy_energy_margin_ratio": 0.009104105265927587,
+            "beginning_fertility": -0.15903998258580676,
+            "policy_fertility_feature": -0.060435244252783904,
+            "age": -27.021320868773046,
+            "generation": -0.015054532451278385,
+            "local_resource": -0.004765201192259899,
+            "scarcity": 0.004765201840891131,
+            "resource_store_total": 0.07190410925489488,
+            "reproduction_probability": 0.0030530171980895915,
+            "reproduction_logit_margin": 0.040419205743888575
+          },
+          "intent_probability_split": {
+            "intent_rate_difference": 0.006215252058270115,
+            "mean_probability_difference": 0.0030530171980895915,
+            "categorical_sampling_residual_difference": 0.003162234860180524,
+            "reconstruction_residual": 0.0
+          },
+          "lineage_decomposition": {
+            "physical_eligible_count": 735,
+            "equalized_eligible_count": 799,
+            "physical_mean_probability": 0.10395558134758061,
+            "equalized_mean_probability": 0.100902564149491,
+            "total_probability_difference": 0.0030530171980896054,
+            "common_composition_component": 0.0017846146825304667,
+            "within_common_cell_propensity_component": 0.0012843345554857993,
+            "exclusive_support_component": -1.593203992666188e-05,
+            "reconstruction_residual": 1.1926223897340549e-18,
+            "common_cell_count": 48,
+            "physical_common_exposure_fraction": 0.9945578231292517,
+            "equalized_common_exposure_fraction": 0.9962453066332916,
+            "physical_only_cell_count": 1,
+            "equalized_only_cell_count": 1
+          },
+          "coarse_state_decomposition": {
+            "physical_eligible_count": 735,
+            "equalized_eligible_count": 799,
+            "physical_mean_probability": 0.10395558134758061,
+            "equalized_mean_probability": 0.100902564149491,
+            "total_probability_difference": 0.0030530171980896054,
+            "common_composition_component": 0.003719532991595768,
+            "within_common_cell_propensity_component": 0.0006938068682251207,
+            "exclusive_support_component": -0.001360322661731285,
+            "reconstruction_residual": 1.734723475976807e-18,
+            "common_cell_count": 130,
+            "physical_common_exposure_fraction": 0.6802721088435374,
+            "equalized_common_exposure_fraction": 0.6320400500625782,
+            "physical_only_cell_count": 91,
+            "equalized_only_cell_count": 112
+          },
+          "lineage_state_decomposition": {
+            "physical_eligible_count": 735,
+            "equalized_eligible_count": 799,
+            "physical_mean_probability": 0.10395558134758061,
+            "equalized_mean_probability": 0.100902564149491,
+            "total_probability_difference": 0.0030530171980896054,
+            "common_composition_component": 0.0031822585755540513,
+            "within_common_cell_propensity_component": -0.00041287020966416534,
+            "exclusive_support_component": 0.0002836288321997199,
+            "reconstruction_residual": -5.421010862427522e-19,
+            "common_cell_count": 167,
+            "physical_common_exposure_fraction": 0.6625850340136055,
+            "equalized_common_exposure_fraction": 0.6182728410513142,
+            "physical_only_cell_count": 101,
+            "equalized_only_cell_count": 118
+          },
+          "dominant_registered_component": "common_state_lineage_composition"
+        },
+        "high": {
+          "physical": {
+            "eligible_count": 977,
+            "policy_selected_reproduce_count": 86,
+            "final_intent_reproduce_count": 86,
+            "policy_selected_reproduce_rate": 0.08802456499488229,
+            "final_intent_reproduce_rate": 0.08802456499488229,
+            "mean_reproduction_probability": 0.0809927154693193,
+            "state": {
+              "beginning_energy": {
+                "mean": 2.1855069397659848,
+                "sd": 0.39751616203717577
+              },
+              "policy_energy": {
+                "mean": 2.204937310765441,
+                "sd": 0.3971757706056237
+              },
+              "energy_requirement": {
+                "mean": 1.7999999523162842,
+                "sd": 0.0
+              },
+              "policy_energy_margin_ratio": {
+                "mean": 0.2249652050979635,
+                "sd": 0.2206532117373231
+              },
+              "beginning_fertility": {
+                "mean": 1.1894257178448118,
+                "sd": 0.6978682362356192
+              },
+              "policy_fertility_feature": {
+                "mean": 1.1328280930509342,
+                "sd": 0.5782175847250836
+              },
+              "age": {
+                "mean": 173.95496417604912,
+                "sd": 125.71067177198242
+              },
+              "generation": {
+                "mean": 0.2292732855680655,
+                "sd": 0.47737209675926073
+              },
+              "local_resource": {
+                "mean": 0.18133637874159378,
+                "sd": 0.1217342910657394
+              },
+              "scarcity": {
+                "mean": 0.818663620289907,
+                "sd": 0.12173429113866684
+              },
+              "resource_store_total": {
+                "mean": 2.9563582755526854,
+                "sd": 1.0355028289300654
+              },
+              "reproduction_probability": {
+                "mean": 0.0809927154693193,
+                "sd": 0.07054039674091253
+              },
+              "reproduction_logit_margin": {
+                "mean": -2.709378375492541,
+                "sd": 0.8063166094687008
+              }
+            }
+          },
+          "equalized": {
+            "eligible_count": 1151,
+            "policy_selected_reproduce_count": 87,
+            "final_intent_reproduce_count": 87,
+            "policy_selected_reproduce_rate": 0.07558644656820157,
+            "final_intent_reproduce_rate": 0.07558644656820157,
+            "mean_reproduction_probability": 0.06931373434803366,
+            "state": {
+              "beginning_energy": {
+                "mean": 2.154270005163993,
+                "sd": 0.33158274645676533
+              },
+              "policy_energy": {
+                "mean": 2.173053235670052,
+                "sd": 0.33114098912396245
+              },
+              "energy_requirement": {
+                "mean": 1.7999999523162842,
+                "sd": 0.0
+              },
+              "policy_energy_margin_ratio": {
+                "mean": 0.20725182957572488,
+                "sd": 0.18396722105344362
+              },
+              "beginning_fertility": {
+                "mean": 1.1804835847882371,
+                "sd": 0.6613296760423591
+              },
+              "policy_fertility_feature": {
+                "mean": 1.1408175744770093,
+                "sd": 0.5782209729039138
+              },
+              "age": {
+                "mean": 188.86967854039966,
+                "sd": 132.52222885119366
+              },
+              "generation": {
+                "mean": 0.33883579496090355,
+                "sd": 0.6096915230080235
+              },
+              "local_resource": {
+                "mean": 0.17627679860036494,
+                "sd": 0.12045273878933739
+              },
+              "scarcity": {
+                "mean": 0.8237232013332854,
+                "sd": 0.12045273949439587
+              },
+              "resource_store_total": {
+                "mean": 2.911573195668627,
+                "sd": 1.0027937260682618
+              },
+              "reproduction_probability": {
+                "mean": 0.06931373434803366,
+                "sd": 0.06588144689230177
+              },
+              "reproduction_logit_margin": {
+                "mean": -2.9111469806186987,
+                "sd": 0.8211287661866242
+              }
+            }
+          },
+          "state_mean_differences": {
+            "beginning_energy": 0.031236934601991617,
+            "policy_energy": 0.031884075095389264,
+            "energy_requirement": 0.0,
+            "policy_energy_margin_ratio": 0.017713375522238617,
+            "beginning_fertility": 0.008942133056574653,
+            "policy_fertility_feature": -0.007989481426075029,
+            "age": -14.914714364350544,
+            "generation": -0.10956250939283804,
+            "local_resource": 0.005059580141228842,
+            "scarcity": -0.005059581043378336,
+            "resource_store_total": 0.044785079884058554,
+            "reproduction_probability": 0.01167898112128564,
+            "reproduction_logit_margin": 0.20176860512615757
+          },
+          "intent_probability_split": {
+            "intent_rate_difference": 0.012438118426680717,
+            "mean_probability_difference": 0.01167898112128564,
+            "categorical_sampling_residual_difference": 0.0007591373053950773,
+            "reconstruction_residual": 0.0
+          },
+          "lineage_decomposition": {
+            "physical_eligible_count": 977,
+            "equalized_eligible_count": 1151,
+            "physical_mean_probability": 0.08099271546931928,
+            "equalized_mean_probability": 0.0693137343480337,
+            "total_probability_difference": 0.011678981121285584,
+            "common_composition_component": 0.011440616655760147,
+            "within_common_cell_propensity_component": 0.00023836446552544124,
+            "exclusive_support_component": 0.0,
+            "reconstruction_residual": -4.0115480381963664e-18,
+            "common_cell_count": 51,
+            "physical_common_exposure_fraction": 1.0,
+            "equalized_common_exposure_fraction": 1.0,
+            "physical_only_cell_count": 0,
+            "equalized_only_cell_count": 0
+          },
+          "coarse_state_decomposition": {
+            "physical_eligible_count": 977,
+            "equalized_eligible_count": 1151,
+            "physical_mean_probability": 0.08099271546931928,
+            "equalized_mean_probability": 0.06931373434803369,
+            "total_probability_difference": 0.011678981121285598,
+            "common_composition_component": 0.01082434020707449,
+            "within_common_cell_propensity_component": 0.001194210740617809,
+            "exclusive_support_component": -0.0003395698264067014,
+            "reconstruction_residual": 4.336808689942018e-19,
+            "common_cell_count": 170,
+            "physical_common_exposure_fraction": 0.7410440122824974,
+            "equalized_common_exposure_fraction": 0.5916594265855778,
+            "physical_only_cell_count": 88,
+            "equalized_only_cell_count": 130
+          },
+          "lineage_state_decomposition": {
+            "physical_eligible_count": 977,
+            "equalized_eligible_count": 1151,
+            "physical_mean_probability": 0.08099271546931928,
+            "equalized_mean_probability": 0.06931373434803369,
+            "total_probability_difference": 0.011678981121285598,
+            "common_composition_component": 0.010517379181366977,
+            "within_common_cell_propensity_component": -0.0002589055166602259,
+            "exclusive_support_component": 0.0014205074565788456,
+            "reconstruction_residual": 6.505213034913027e-19,
+            "common_cell_count": 194,
+            "physical_common_exposure_fraction": 0.691914022517912,
+            "equalized_common_exposure_fraction": 0.5447437011294527,
+            "physical_only_cell_count": 112,
+            "equalized_only_cell_count": 150
+          },
+          "dominant_registered_component": "common_state_lineage_composition"
+        }
+      }
+    },
+    {
+      "seed": 13901,
+      "source_panel": "t22-independent",
+      "shared_checkpoint_sha256": "e342a51919f14f80b820ab048d479c0a2a7ae0e4e3b306e4346137950259ea12",
+      "all_arms_turnover_ready": true,
+      "health_ready_by_arm": {
+        "accounting-only": true,
+        "physical-heterogeneous": true,
+        "zero-content-equal-cost-control": true,
+        "no-recall-cost-matched-control": true,
+        "physical-equalized-total-cost-control": true
+      },
+      "content_and_no_recall_controls_exact": true,
+      "equal_total_cost_control_exact": true,
+      "eligible_policy_observer_exact": true,
+      "policy_observer_content_controls_exact": true,
+      "dedicated_reproduction_cooldown_state_available": false,
+      "subject_vm_logit_nonzero_count": 0,
+      "knowledge_logit_nonzero_count": 0,
+      "groups": {
+        "low": {
+          "physical": {
+            "eligible_count": 596,
+            "policy_selected_reproduce_count": 73,
+            "final_intent_reproduce_count": 73,
+            "policy_selected_reproduce_rate": 0.12248322147651007,
+            "final_intent_reproduce_rate": 0.12248322147651007,
+            "mean_reproduction_probability": 0.13694864531691672,
+            "state": {
+              "beginning_energy": {
+                "mean": 2.1141535741770827,
+                "sd": 0.31105760349984063
+              },
+              "policy_energy": {
+                "mean": 2.1335813420630942,
+                "sd": 0.3110719930592607
+              },
+              "energy_requirement": {
+                "mean": 1.7999999523162842,
+                "sd": 0.0
+              },
+              "policy_energy_margin_ratio": {
+                "mean": 0.18532299921316636,
+                "sd": 0.1728177784999143
+              },
+              "beginning_fertility": {
+                "mean": 0.9296639557152786,
+                "sd": 0.7166675821955274
+              },
+              "policy_fertility_feature": {
+                "mean": 0.852369184962055,
+                "sd": 0.491039048032009
+              },
+              "age": {
+                "mean": 138.96308724832215,
+                "sd": 122.9505083214753
+              },
+              "generation": {
+                "mean": 0.18959731543624161,
+                "sd": 0.45534761291061704
+              },
+              "local_resource": {
+                "mean": 0.1954724352194259,
+                "sd": 0.0962442276975871
+              },
+              "scarcity": {
+                "mean": 0.8045275628366726,
+                "sd": 0.09624422745260257
+              },
+              "resource_store_total": {
+                "mean": 2.7196507399863465,
+                "sd": 0.771144730604154
+              },
+              "reproduction_probability": {
+                "mean": 0.13694864531691672,
+                "sd": 0.078875853608824
+              },
+              "reproduction_logit_margin": {
+                "mean": -1.99430834282046,
+                "sd": 0.6539020901635152
+              }
+            }
+          },
+          "equalized": {
+            "eligible_count": 586,
+            "policy_selected_reproduce_count": 74,
+            "final_intent_reproduce_count": 74,
+            "policy_selected_reproduce_rate": 0.12627986348122866,
+            "final_intent_reproduce_rate": 0.12627986348122866,
+            "mean_reproduction_probability": 0.12028211250957352,
+            "state": {
+              "beginning_energy": {
+                "mean": 2.1281733492535535,
+                "sd": 0.30352207646910256
+              },
+              "policy_energy": {
+                "mean": 2.1474587095984012,
+                "sd": 0.30392636531476697
+              },
+              "energy_requirement": {
+                "mean": 1.7999999523162842,
+                "sd": 0.0
+              },
+              "policy_energy_margin_ratio": {
+                "mean": 0.1930326480481284,
+                "sd": 0.16884798520336794
+              },
+              "beginning_fertility": {
+                "mean": 0.8147663866192001,
+                "sd": 0.530635884742533
+              },
+              "policy_fertility_feature": {
+                "mean": 0.7918593555994001,
+                "sd": 0.4327182743908347
+              },
+              "age": {
+                "mean": 117.73378839590444,
+                "sd": 93.35020187124569
+              },
+              "generation": {
+                "mean": 0.1689419795221843,
+                "sd": 0.40951720518620677
+              },
+              "local_resource": {
+                "mean": 0.21275429185416309,
+                "sd": 0.10056682281677544
+              },
+              "scarcity": {
+                "mean": 0.7872457078089079,
+                "sd": 0.10056682312302188
+              },
+              "resource_store_total": {
+                "mean": 2.572027200438422,
+                "sd": 0.8188199929823639
+              },
+              "reproduction_probability": {
+                "mean": 0.12028211250957352,
+                "sd": 0.06973705010805588
+              },
+              "reproduction_logit_margin": {
+                "mean": -2.135599992594857,
+                "sd": 0.6160204589160998
+              }
+            }
+          },
+          "state_mean_differences": {
+            "beginning_energy": -0.014019775076470786,
+            "policy_energy": -0.013877367535306995,
+            "energy_requirement": 0.0,
+            "policy_energy_margin_ratio": -0.00770964883496203,
+            "beginning_fertility": 0.11489756909607851,
+            "policy_fertility_feature": 0.06050982936265492,
+            "age": 21.229298852417713,
+            "generation": 0.020655335914057327,
+            "local_resource": -0.01728185663473719,
+            "scarcity": 0.017281855027764692,
+            "resource_store_total": 0.1476235395479244,
+            "reproduction_probability": 0.016666532807343204,
+            "reproduction_logit_margin": 0.141291649774397
+          },
+          "intent_probability_split": {
+            "intent_rate_difference": -0.0037966420047185895,
+            "mean_probability_difference": 0.016666532807343204,
+            "categorical_sampling_residual_difference": -0.020463174812061793,
+            "reconstruction_residual": 0.0
+          },
+          "lineage_decomposition": {
+            "physical_eligible_count": 596,
+            "equalized_eligible_count": 586,
+            "physical_mean_probability": 0.1369486453169167,
+            "equalized_mean_probability": 0.12028211250957352,
+            "total_probability_difference": 0.016666532807343176,
+            "common_composition_component": 0.01509995367799531,
+            "within_common_cell_propensity_component": 0.0015665791293478725,
+            "exclusive_support_component": 0.0,
+            "reconstruction_residual": -6.5052130349130266e-18,
+            "common_cell_count": 40,
+            "physical_common_exposure_fraction": 1.0,
+            "equalized_common_exposure_fraction": 1.0,
+            "physical_only_cell_count": 0,
+            "equalized_only_cell_count": 0
+          },
+          "coarse_state_decomposition": {
+            "physical_eligible_count": 596,
+            "equalized_eligible_count": 586,
+            "physical_mean_probability": 0.1369486453169167,
+            "equalized_mean_probability": 0.12028211250957349,
+            "total_probability_difference": 0.016666532807343204,
+            "common_composition_component": 0.005068891658091096,
+            "within_common_cell_propensity_component": 0.00222742783151059,
+            "exclusive_support_component": 0.009370213317741495,
+            "reconstruction_residual": 2.2551405187698492e-17,
+            "common_cell_count": 106,
+            "physical_common_exposure_fraction": 0.6778523489932886,
+            "equalized_common_exposure_fraction": 0.6518771331058021,
+            "physical_only_cell_count": 74,
+            "equalized_only_cell_count": 89
+          },
+          "lineage_state_decomposition": {
+            "physical_eligible_count": 596,
+            "equalized_eligible_count": 586,
+            "physical_mean_probability": 0.1369486453169167,
+            "equalized_mean_probability": 0.12028211250957349,
+            "total_probability_difference": 0.016666532807343204,
+            "common_composition_component": 0.0029830775365548663,
+            "within_common_cell_propensity_component": -0.0006870779279693505,
+            "exclusive_support_component": 0.014370533198757668,
+            "reconstruction_residual": 1.9081958235744878e-17,
+            "common_cell_count": 119,
+            "physical_common_exposure_fraction": 0.6023489932885906,
+            "equalized_common_exposure_fraction": 0.5853242320819113,
+            "physical_only_cell_count": 103,
+            "equalized_only_cell_count": 108
+          },
+          "dominant_registered_component": "categorical_sampling_residual"
+        },
+        "high": {
+          "physical": {
+            "eligible_count": 907,
+            "policy_selected_reproduce_count": 91,
+            "final_intent_reproduce_count": 91,
+            "policy_selected_reproduce_rate": 0.10033076074972437,
+            "final_intent_reproduce_rate": 0.10033076074972437,
+            "mean_reproduction_probability": 0.09645479226341398,
+            "state": {
+              "beginning_energy": {
+                "mean": 2.143108077848365,
+                "sd": 0.29372368023144985
+              },
+              "policy_energy": {
+                "mean": 2.163504579955714,
+                "sd": 0.2941904746351798
+              },
+              "energy_requirement": {
+                "mean": 1.7999999523162842,
+                "sd": 0.0
+              },
+              "policy_energy_margin_ratio": {
+                "mean": 0.2019470207050078,
+                "sd": 0.16343915690475427
+              },
+              "beginning_fertility": {
+                "mean": 1.0924127544497182,
+                "sd": 0.6684651590911456
+              },
+              "policy_fertility_feature": {
+                "mean": 1.0558940858273154,
+                "sd": 0.5812847482088868
+              },
+              "age": {
+                "mean": 160.84454244762955,
+                "sd": 109.2062222870194
+              },
+              "generation": {
+                "mean": 0.28335170893054024,
+                "sd": 0.450625696090095
+              },
+              "local_resource": {
+                "mean": 0.1978962868246709,
+                "sd": 0.1231933237410145
+              },
+              "scarcity": {
+                "mean": 0.8021037132369381,
+                "sd": 0.123193323789452
+              },
+              "resource_store_total": {
+                "mean": 2.729441774436201,
+                "sd": 1.0578755225481793
+              },
+              "reproduction_probability": {
+                "mean": 0.09645479226341398,
+                "sd": 0.08945601524187761
+              },
+              "reproduction_logit_margin": {
+                "mean": -2.6369077166904487,
+                "sd": 1.0258888021492527
+              }
+            }
+          },
+          "equalized": {
+            "eligible_count": 1253,
+            "policy_selected_reproduce_count": 97,
+            "final_intent_reproduce_count": 97,
+            "policy_selected_reproduce_rate": 0.07741420590582601,
+            "final_intent_reproduce_rate": 0.07741420590582601,
+            "mean_reproduction_probability": 0.07629503074638501,
+            "state": {
+              "beginning_energy": {
+                "mean": 2.2185380988756562,
+                "sd": 0.3656580728444069
+              },
+              "policy_energy": {
+                "mean": 2.239380989636979,
+                "sd": 0.36588988986906673
+              },
+              "energy_requirement": {
+                "mean": 1.7999999523162842,
+                "sd": 0.0
+              },
+              "policy_energy_margin_ratio": {
+                "mean": 0.24410058275573213,
+                "sd": 0.2032721664232391
+              },
+              "beginning_fertility": {
+                "mean": 1.5096114585138947,
+                "sd": 0.9423625006586085
+              },
+              "policy_fertility_feature": {
+                "mean": 1.2779631510983442,
+                "sd": 0.6341215321555819
+              },
+              "age": {
+                "mean": 226.30646448523544,
+                "sd": 145.79023818346383
+              },
+              "generation": {
+                "mean": 0.24261771747805266,
+                "sd": 0.44510659778215317
+              },
+              "local_resource": {
+                "mean": 0.17374885380000518,
+                "sd": 0.12271413311105862
+              },
+              "scarcity": {
+                "mean": 0.8262511467039347,
+                "sd": 0.12271413318670271
+              },
+              "resource_store_total": {
+                "mean": 3.011640130182753,
+                "sd": 1.0287404111831
+              },
+              "reproduction_probability": {
+                "mean": 0.07629503074638501,
+                "sd": 0.08620705665967027
+              },
+              "reproduction_logit_margin": {
+                "mean": -3.032319777269855,
+                "sd": 1.1257536210055905
+              }
+            }
+          },
+          "state_mean_differences": {
+            "beginning_energy": -0.07543002102729135,
+            "policy_energy": -0.07587640968126497,
+            "energy_requirement": 0.0,
+            "policy_energy_margin_ratio": -0.04215356205072432,
+            "beginning_fertility": -0.4171987040641765,
+            "policy_fertility_feature": -0.22206906527102888,
+            "age": -65.46192203760589,
+            "generation": 0.04073399145248757,
+            "local_resource": 0.02414743302466571,
+            "scarcity": -0.02414743346699666,
+            "resource_store_total": -0.28219835574655194,
+            "reproduction_probability": 0.020159761517028973,
+            "reproduction_logit_margin": 0.39541206057940625
+          },
+          "intent_probability_split": {
+            "intent_rate_difference": 0.02291655484389836,
+            "mean_probability_difference": 0.020159761517028973,
+            "categorical_sampling_residual_difference": 0.002756793326869386,
+            "reconstruction_residual": 0.0
+          },
+          "lineage_decomposition": {
+            "physical_eligible_count": 907,
+            "equalized_eligible_count": 1253,
+            "physical_mean_probability": 0.09645479226341404,
+            "equalized_mean_probability": 0.07629503074638493,
+            "total_probability_difference": 0.020159761517029112,
+            "common_composition_component": 0.020362900701039147,
+            "within_common_cell_propensity_component": 8.981880805878837e-05,
+            "exclusive_support_component": -0.00029295799206882736,
+            "reconstruction_residual": 4.607859233063394e-18,
+            "common_cell_count": 50,
+            "physical_common_exposure_fraction": 1.0,
+            "equalized_common_exposure_fraction": 0.994413407821229,
+            "physical_only_cell_count": 0,
+            "equalized_only_cell_count": 2
+          },
+          "coarse_state_decomposition": {
+            "physical_eligible_count": 907,
+            "equalized_eligible_count": 1253,
+            "physical_mean_probability": 0.09645479226341404,
+            "equalized_mean_probability": 0.07629503074638493,
+            "total_probability_difference": 0.020159761517029112,
+            "common_composition_component": 0.016643204178823617,
+            "within_common_cell_propensity_component": 0.0027151830962621835,
+            "exclusive_support_component": 0.0008013742419433097,
+            "reconstruction_residual": 1.734723475976807e-18,
+            "common_cell_count": 161,
+            "physical_common_exposure_fraction": 0.6758544652701213,
+            "equalized_common_exposure_fraction": 0.5163607342378292,
+            "physical_only_cell_count": 102,
+            "equalized_only_cell_count": 152
+          },
+          "lineage_state_decomposition": {
+            "physical_eligible_count": 907,
+            "equalized_eligible_count": 1253,
+            "physical_mean_probability": 0.09645479226341404,
+            "equalized_mean_probability": 0.07629503074638493,
+            "total_probability_difference": 0.020159761517029112,
+            "common_composition_component": 0.015305946761482432,
+            "within_common_cell_propensity_component": -3.6777738237405814e-05,
+            "exclusive_support_component": 0.004890592493784089,
+            "reconstruction_residual": -2.6020852139652106e-18,
+            "common_cell_count": 182,
+            "physical_common_exposure_fraction": 0.6097023153252481,
+            "equalized_common_exposure_fraction": 0.4676775738228252,
+            "physical_only_cell_count": 131,
+            "equalized_only_cell_count": 187
+          },
+          "dominant_registered_component": "common_state_lineage_composition"
+        }
+      }
+    },
+    {
+      "seed": 13902,
+      "source_panel": "t22-independent",
+      "shared_checkpoint_sha256": "2fad4f9a9fe0f1428013f3d992726187741da2c955b8d827b42b68330233d20f",
+      "all_arms_turnover_ready": true,
+      "health_ready_by_arm": {
+        "accounting-only": true,
+        "physical-heterogeneous": true,
+        "zero-content-equal-cost-control": true,
+        "no-recall-cost-matched-control": true,
+        "physical-equalized-total-cost-control": true
+      },
+      "content_and_no_recall_controls_exact": true,
+      "equal_total_cost_control_exact": true,
+      "eligible_policy_observer_exact": true,
+      "policy_observer_content_controls_exact": true,
+      "dedicated_reproduction_cooldown_state_available": false,
+      "subject_vm_logit_nonzero_count": 0,
+      "knowledge_logit_nonzero_count": 0,
+      "groups": {
+        "low": {
+          "physical": {
+            "eligible_count": 680,
+            "policy_selected_reproduce_count": 77,
+            "final_intent_reproduce_count": 77,
+            "policy_selected_reproduce_rate": 0.11323529411764706,
+            "final_intent_reproduce_rate": 0.11323529411764706,
+            "mean_reproduction_probability": 0.09548086780753791,
+            "state": {
+              "beginning_energy": {
+                "mean": 2.14559591745629,
+                "sd": 0.3636938077590505
+              },
+              "policy_energy": {
+                "mean": 2.1645244945059803,
+                "sd": 0.3622571602408035
+              },
+              "energy_requirement": {
+                "mean": 1.7999999523162842,
+                "sd": 0.0
+              },
+              "policy_energy_margin_ratio": {
+                "mean": 0.20251363991461047,
+                "sd": 0.2012539832429624
+              },
+              "beginning_fertility": {
+                "mean": 1.1141845405978315,
+                "sd": 0.749039574067899
+              },
+              "policy_fertility_feature": {
+                "mean": 1.0351683663971283,
+                "sd": 0.5886026139330545
+              },
+              "age": {
+                "mean": 162.11176470588236,
+                "sd": 133.66138904117082
+              },
+              "generation": {
+                "mean": 0.4235294117647059,
+                "sd": 0.6597944526314111
+              },
+              "local_resource": {
+                "mean": 0.18324531128986135,
+                "sd": 0.12506157199904078
+              },
+              "scarcity": {
+                "mean": 0.8167546886731597,
+                "sd": 0.12506157300937717
+              },
+              "resource_store_total": {
+                "mean": 2.9785112418470603,
+                "sd": 1.0297794747987292
+              },
+              "reproduction_probability": {
+                "mean": 0.09548086780753791,
+                "sd": 0.053846303073167665
+              },
+              "reproduction_logit_margin": {
+                "mean": -2.368522570482683,
+                "sd": 0.5388248854938322
+              }
+            }
+          },
+          "equalized": {
+            "eligible_count": 682,
+            "policy_selected_reproduce_count": 79,
+            "final_intent_reproduce_count": 79,
+            "policy_selected_reproduce_rate": 0.1158357771260997,
+            "final_intent_reproduce_rate": 0.1158357771260997,
+            "mean_reproduction_probability": 0.10245867512001436,
+            "state": {
+              "beginning_energy": {
+                "mean": 2.123024001149488,
+                "sd": 0.3693445987095537
+              },
+              "policy_energy": {
+                "mean": 2.141805562761522,
+                "sd": 0.36781790206208365
+              },
+              "energy_requirement": {
+                "mean": 1.7999999523162842,
+                "sd": 0.0
+              },
+              "policy_energy_margin_ratio": {
+                "mean": 0.18989201083333027,
+                "sd": 0.20434328433662258
+              },
+              "beginning_fertility": {
+                "mean": 1.1816321662094587,
+                "sd": 0.846893368962057
+              },
+              "policy_fertility_feature": {
+                "mean": 1.0549078672862122,
+                "sd": 0.6057784949494212
+              },
+              "age": {
+                "mean": 166.35923753665688,
+                "sd": 138.85083974944266
+              },
+              "generation": {
+                "mean": 0.36070381231671556,
+                "sd": 0.6624256303857196
+              },
+              "local_resource": {
+                "mean": 0.21552061647329687,
+                "sd": 0.11364677960605822
+              },
+              "scarcity": {
+                "mean": 0.7844793828876138,
+                "sd": 0.11364678067644889
+              },
+              "resource_store_total": {
+                "mean": 2.7036151516980484,
+                "sd": 0.9221918810228957
+              },
+              "reproduction_probability": {
+                "mean": 0.10245867512001436,
+                "sd": 0.06151152925140235
+              },
+              "reproduction_logit_margin": {
+                "mean": -2.3079496759319715,
+                "sd": 0.5848203975676128
+              }
+            }
+          },
+          "state_mean_differences": {
+            "beginning_energy": 0.02257191630680211,
+            "policy_energy": 0.02271893174445827,
+            "energy_requirement": 0.0,
+            "policy_energy_margin_ratio": 0.0126216290812802,
+            "beginning_fertility": -0.0674476256116272,
+            "policy_fertility_feature": -0.01973950088908394,
+            "age": -4.247472830774512,
+            "generation": 0.06282559944799032,
+            "local_resource": -0.03227530518343552,
+            "scarcity": 0.03227530578554594,
+            "resource_store_total": 0.27489609014901184,
+            "reproduction_probability": -0.00697780731247645,
+            "reproduction_logit_margin": -0.060572894550711354
+          },
+          "intent_probability_split": {
+            "intent_rate_difference": -0.002600483008452642,
+            "mean_probability_difference": -0.00697780731247645,
+            "categorical_sampling_residual_difference": 0.004377324304023808,
+            "reconstruction_residual": 0.0
+          },
+          "lineage_decomposition": {
+            "physical_eligible_count": 680,
+            "equalized_eligible_count": 682,
+            "physical_mean_probability": 0.09548086780753791,
+            "equalized_mean_probability": 0.10245867512001437,
+            "total_probability_difference": -0.006977807312476464,
+            "common_composition_component": -0.002289366311894186,
+            "within_common_cell_propensity_component": -0.004103715257326191,
+            "exclusive_support_component": -0.0005847257432561005,
+            "reconstruction_residual": 1.3227266504323154e-17,
+            "common_cell_count": 45,
+            "physical_common_exposure_fraction": 1.0,
+            "equalized_common_exposure_fraction": 0.9926686217008798,
+            "physical_only_cell_count": 0,
+            "equalized_only_cell_count": 1
+          },
+          "coarse_state_decomposition": {
+            "physical_eligible_count": 680,
+            "equalized_eligible_count": 682,
+            "physical_mean_probability": 0.09548086780753791,
+            "equalized_mean_probability": 0.10245867512001437,
+            "total_probability_difference": -0.006977807312476464,
+            "common_composition_component": 0.005074116858978361,
+            "within_common_cell_propensity_component": -0.0034104330125491436,
+            "exclusive_support_component": -0.008641491158905678,
+            "reconstruction_residual": -3.469446951953614e-18,
+            "common_cell_count": 127,
+            "physical_common_exposure_fraction": 0.6823529411764706,
+            "equalized_common_exposure_fraction": 0.6334310850439883,
+            "physical_only_cell_count": 76,
+            "equalized_only_cell_count": 88
+          },
+          "lineage_state_decomposition": {
+            "physical_eligible_count": 680,
+            "equalized_eligible_count": 682,
+            "physical_mean_probability": 0.09548086780753791,
+            "equalized_mean_probability": 0.10245867512001437,
+            "total_probability_difference": -0.006977807312476464,
+            "common_composition_component": 0.004315779926392637,
+            "within_common_cell_propensity_component": -4.5854618286483994e-05,
+            "exclusive_support_component": -0.01124773262058261,
+            "reconstruction_residual": -6.938893903907228e-18,
+            "common_cell_count": 147,
+            "physical_common_exposure_fraction": 0.6441176470588236,
+            "equalized_common_exposure_fraction": 0.592375366568915,
+            "physical_only_cell_count": 95,
+            "equalized_only_cell_count": 101
+          },
+          "dominant_registered_component": "exclusive_state_support"
+        },
+        "high": {
+          "physical": {
+            "eligible_count": 821,
+            "policy_selected_reproduce_count": 74,
+            "final_intent_reproduce_count": 74,
+            "policy_selected_reproduce_rate": 0.09013398294762484,
+            "final_intent_reproduce_rate": 0.09013398294762484,
+            "mean_reproduction_probability": 0.10216693085574025,
+            "state": {
+              "beginning_energy": {
+                "mean": 2.044975834554935,
+                "sd": 0.27590678324644413
+              },
+              "policy_energy": {
+                "mean": 2.061816711300909,
+                "sd": 0.27226112395622076
+              },
+              "energy_requirement": {
+                "mean": 1.7999999523162842,
+                "sd": 0.0
+              },
+              "policy_energy_margin_ratio": {
+                "mean": 0.1454537588446669,
+                "sd": 0.15125618398259308
+              },
+              "beginning_fertility": {
+                "mean": 1.102730703774962,
+                "sd": 0.799831387783246
+              },
+              "policy_fertility_feature": {
+                "mean": 0.9901287695812685,
+                "sd": 0.5515447911829788
+              },
+              "age": {
+                "mean": 162.95736906211937,
+                "sd": 127.01552893022209
+              },
+              "generation": {
+                "mean": 0.21559074299634592,
+                "sd": 0.42291321675178895
+              },
+              "local_resource": {
+                "mean": 0.20684220427227515,
+                "sd": 0.10603487120944591
+              },
+              "scarcity": {
+                "mean": 0.7931577950244119,
+                "sd": 0.10603487095219825
+              },
+              "resource_store_total": {
+                "mean": 2.588495426799287,
+                "sd": 0.9898321396429337
+              },
+              "reproduction_probability": {
+                "mean": 0.10216693085574025,
+                "sd": 0.04973883017881885
+              },
+              "reproduction_logit_margin": {
+                "mean": -2.309868648632465,
+                "sd": 0.6162208137267229
+              }
+            }
+          },
+          "equalized": {
+            "eligible_count": 770,
+            "policy_selected_reproduce_count": 79,
+            "final_intent_reproduce_count": 79,
+            "policy_selected_reproduce_rate": 0.1025974025974026,
+            "final_intent_reproduce_rate": 0.1025974025974026,
+            "mean_reproduction_probability": 0.10687449176939876,
+            "state": {
+              "beginning_energy": {
+                "mean": 2.0713490812809434,
+                "sd": 0.2845410100050349
+              },
+              "policy_energy": {
+                "mean": 2.0879584601173153,
+                "sd": 0.2809003193076676
+              },
+              "energy_requirement": {
+                "mean": 1.7999999523162842,
+                "sd": 0.0
+              },
+              "policy_energy_margin_ratio": {
+                "mean": 0.15997695301629264,
+                "sd": 0.15605573708276502
+              },
+              "beginning_fertility": {
+                "mean": 1.0386165354933057,
+                "sd": 0.7213448218947354
+              },
+              "policy_fertility_feature": {
+                "mean": 0.9711661921693133,
+                "sd": 0.5516367286100053
+              },
+              "age": {
+                "mean": 153.33636363636364,
+                "sd": 117.60161608692874
+              },
+              "generation": {
+                "mean": 0.21948051948051947,
+                "sd": 0.43530522536594823
+              },
+              "local_resource": {
+                "mean": 0.21841492280122135,
+                "sd": 0.10539435955735572
+              },
+              "scarcity": {
+                "mean": 0.781585076877049,
+                "sd": 0.10539435946349263
+              },
+              "resource_store_total": {
+                "mean": 2.4590938487670737,
+                "sd": 0.9445368093196232
+              },
+              "reproduction_probability": {
+                "mean": 0.10687449176939876,
+                "sd": 0.043652461597689075
+              },
+              "reproduction_logit_margin": {
+                "mean": -2.2145948295122855,
+                "sd": 0.5018220441148687
+              }
+            }
+          },
+          "state_mean_differences": {
+            "beginning_energy": -0.026373246726008492,
+            "policy_energy": -0.026141748816406185,
+            "energy_requirement": 0.0,
+            "policy_energy_margin_ratio": -0.01452319417162573,
+            "beginning_fertility": 0.06411416828165639,
+            "policy_fertility_feature": 0.018962577411955173,
+            "age": 9.621005425755726,
+            "generation": -0.003889776484173546,
+            "local_resource": -0.011572718528946202,
+            "scarcity": 0.011572718147362826,
+            "resource_store_total": 0.1294015780322133,
+            "reproduction_probability": -0.0047075609136585095,
+            "reproduction_logit_margin": -0.0952738191201794
+          },
+          "intent_probability_split": {
+            "intent_rate_difference": -0.012463419649777763,
+            "mean_probability_difference": -0.0047075609136585095,
+            "categorical_sampling_residual_difference": -0.007755858736119253,
+            "reconstruction_residual": 0.0
+          },
+          "lineage_decomposition": {
+            "physical_eligible_count": 821,
+            "equalized_eligible_count": 770,
+            "physical_mean_probability": 0.10216693085574022,
+            "equalized_mean_probability": 0.10687449176939874,
+            "total_probability_difference": -0.004707560913658523,
+            "common_composition_component": -0.004714211931225632,
+            "within_common_cell_propensity_component": 6.651017567099293e-06,
+            "exclusive_support_component": 0.0,
+            "reconstruction_residual": 8.944667923005412e-18,
+            "common_cell_count": 45,
+            "physical_common_exposure_fraction": 1.0,
+            "equalized_common_exposure_fraction": 1.0,
+            "physical_only_cell_count": 0,
+            "equalized_only_cell_count": 0
+          },
+          "coarse_state_decomposition": {
+            "physical_eligible_count": 821,
+            "equalized_eligible_count": 770,
+            "physical_mean_probability": 0.10216693085574022,
+            "equalized_mean_probability": 0.10687449176939874,
+            "total_probability_difference": -0.004707560913658523,
+            "common_composition_component": -0.0016585415508110352,
+            "within_common_cell_propensity_component": -0.0019111930285496401,
+            "exclusive_support_component": -0.0011378263342978548,
+            "reconstruction_residual": 6.7220534694101275e-18,
+            "common_cell_count": 138,
+            "physical_common_exposure_fraction": 0.6528623629719854,
+            "equalized_common_exposure_fraction": 0.6636363636363637,
+            "physical_only_cell_count": 103,
+            "equalized_only_cell_count": 106
+          },
+          "lineage_state_decomposition": {
+            "physical_eligible_count": 821,
+            "equalized_eligible_count": 770,
+            "physical_mean_probability": 0.10216693085574022,
+            "equalized_mean_probability": 0.10687449176939876,
+            "total_probability_difference": -0.004707560913658537,
+            "common_composition_component": -0.006010712337612311,
+            "within_common_cell_propensity_component": -0.0003344126457521326,
+            "exclusive_support_component": 0.0016375640697059157,
+            "reconstruction_residual": -9.324138683375338e-18,
+            "common_cell_count": 164,
+            "physical_common_exposure_fraction": 0.5883069427527405,
+            "equalized_common_exposure_fraction": 0.638961038961039,
+            "physical_only_cell_count": 126,
+            "equalized_only_cell_count": 117
+          },
+          "dominant_registered_component": "categorical_sampling_residual"
+        }
+      }
+    },
+    {
+      "seed": 13903,
+      "source_panel": "t22-independent",
+      "shared_checkpoint_sha256": "480b5beefd1d44cd86d71b9915735bb5b99976219a4b9513747077d2168f38b2",
+      "all_arms_turnover_ready": true,
+      "health_ready_by_arm": {
+        "accounting-only": true,
+        "physical-heterogeneous": true,
+        "zero-content-equal-cost-control": true,
+        "no-recall-cost-matched-control": true,
+        "physical-equalized-total-cost-control": true
+      },
+      "content_and_no_recall_controls_exact": true,
+      "equal_total_cost_control_exact": true,
+      "eligible_policy_observer_exact": true,
+      "policy_observer_content_controls_exact": true,
+      "dedicated_reproduction_cooldown_state_available": false,
+      "subject_vm_logit_nonzero_count": 0,
+      "knowledge_logit_nonzero_count": 0,
+      "groups": {
+        "low": {
+          "physical": {
+            "eligible_count": 1699,
+            "policy_selected_reproduce_count": 93,
+            "final_intent_reproduce_count": 93,
+            "policy_selected_reproduce_rate": 0.05473808122424956,
+            "final_intent_reproduce_rate": 0.05473808122424956,
+            "mean_reproduction_probability": 0.05695061292195076,
+            "state": {
+              "beginning_energy": {
+                "mean": 2.0582796853033494,
+                "sd": 0.2618237654388824
+              },
+              "policy_energy": {
+                "mean": 2.077264657453483,
+                "sd": 0.2625265666512805
+              },
+              "energy_requirement": {
+                "mean": 1.7999999523162842,
+                "sd": 0.0
+              },
+              "policy_energy_margin_ratio": {
+                "mean": 0.15403595137900317,
+                "sd": 0.14584809644769492
+              },
+              "beginning_fertility": {
+                "mean": 1.4960668526760896,
+                "sd": 0.8678116133213694
+              },
+              "policy_fertility_feature": {
+                "mean": 1.3059151155096844,
+                "sd": 0.6022006256597803
+              },
+              "age": {
+                "mean": 205.59976456739258,
+                "sd": 122.27257020408074
+              },
+              "generation": {
+                "mean": 0.3160682754561507,
+                "sd": 0.5026541304473935
+              },
+              "local_resource": {
+                "mean": 0.18550476148667547,
+                "sd": 0.11631735061613159
+              },
+              "scarcity": {
+                "mean": 0.8144952382951571,
+                "sd": 0.11631735089551389
+              },
+              "resource_store_total": {
+                "mean": 2.856066567902226,
+                "sd": 0.96286553075148
+              },
+              "reproduction_probability": {
+                "mean": 0.05695061292195076,
+                "sd": 0.06002382951250427
+              },
+              "reproduction_logit_margin": {
+                "mean": -3.125523336868025,
+                "sd": 0.7937667046106452
+              }
+            }
+          },
+          "equalized": {
+            "eligible_count": 1397,
+            "policy_selected_reproduce_count": 95,
+            "final_intent_reproduce_count": 95,
+            "policy_selected_reproduce_rate": 0.06800286327845383,
+            "final_intent_reproduce_rate": 0.06800286327845383,
+            "mean_reproduction_probability": 0.06242615992295591,
+            "state": {
+              "beginning_energy": {
+                "mean": 2.020315523820002,
+                "sd": 0.29083293424679874
+              },
+              "policy_energy": {
+                "mean": 2.039791890763349,
+                "sd": 0.29144451579669395
+              },
+              "energy_requirement": {
+                "mean": 1.7999999523162842,
+                "sd": 0.0
+              },
+              "policy_energy_margin_ratio": {
+                "mean": 0.13321774712261947,
+                "sd": 0.16191362416653995
+              },
+              "beginning_fertility": {
+                "mean": 1.3737046805636406,
+                "sd": 0.8271519897852894
+              },
+              "policy_fertility_feature": {
+                "mean": 1.2299471925477428,
+                "sd": 0.6019788038964796
+              },
+              "age": {
+                "mean": 194.4889047959914,
+                "sd": 133.46552314476804
+              },
+              "generation": {
+                "mean": 0.49463135289906945,
+                "sd": 0.8208144667311192
+              },
+              "local_resource": {
+                "mean": 0.19800335699899033,
+                "sd": 0.12134335082780663
+              },
+              "scarcity": {
+                "mean": 0.801996643149008,
+                "sd": 0.12134335062214104
+              },
+              "resource_store_total": {
+                "mean": 2.785764428402188,
+                "sd": 1.0120890006583863
+              },
+              "reproduction_probability": {
+                "mean": 0.06242615992295591,
+                "sd": 0.06389130381216208
+              },
+              "reproduction_logit_margin": {
+                "mean": -3.016621265548118,
+                "sd": 0.7882447822462194
+              }
+            }
+          },
+          "state_mean_differences": {
+            "beginning_energy": 0.03796416148334725,
+            "policy_energy": 0.03747276669013422,
+            "energy_requirement": 0.0,
+            "policy_energy_margin_ratio": 0.0208182042563837,
+            "beginning_fertility": 0.12236217211244904,
+            "policy_fertility_feature": 0.07596792296194166,
+            "age": 11.11085977140118,
+            "generation": -0.17856307744291877,
+            "local_resource": -0.012498595512314858,
+            "scarcity": 0.01249859514614915,
+            "resource_store_total": 0.07030213950003805,
+            "reproduction_probability": -0.005475547001005145,
+            "reproduction_logit_margin": -0.10890207131990692
+          },
+          "intent_probability_split": {
+            "intent_rate_difference": -0.013264782054204269,
+            "mean_probability_difference": -0.005475547001005145,
+            "categorical_sampling_residual_difference": -0.007789235053199124,
+            "reconstruction_residual": 0.0
+          },
+          "lineage_decomposition": {
+            "physical_eligible_count": 1699,
+            "equalized_eligible_count": 1397,
+            "physical_mean_probability": 0.0569506129219507,
+            "equalized_mean_probability": 0.062426159922955915,
+            "total_probability_difference": -0.005475547001005214,
+            "common_composition_component": -0.005568852367752189,
+            "within_common_cell_propensity_component": 9.330536674697482e-05,
+            "exclusive_support_component": 0.0,
+            "reconstruction_residual": 1.0842021724855044e-19,
+            "common_cell_count": 47,
+            "physical_common_exposure_fraction": 1.0,
+            "equalized_common_exposure_fraction": 1.0,
+            "physical_only_cell_count": 0,
+            "equalized_only_cell_count": 0
+          },
+          "coarse_state_decomposition": {
+            "physical_eligible_count": 1699,
+            "equalized_eligible_count": 1397,
+            "physical_mean_probability": 0.0569506129219507,
+            "equalized_mean_probability": 0.062426159922955915,
+            "total_probability_difference": -0.005475547001005214,
+            "common_composition_component": -0.008396241714845196,
+            "within_common_cell_propensity_component": 0.0004573581378377585,
+            "exclusive_support_component": 0.002463336576002225,
+            "reconstruction_residual": -1.734723475976807e-18,
+            "common_cell_count": 211,
+            "physical_common_exposure_fraction": 0.4861683343143025,
+            "equalized_common_exposure_fraction": 0.6163206871868289,
+            "physical_only_cell_count": 192,
+            "equalized_only_cell_count": 166
+          },
+          "lineage_state_decomposition": {
+            "physical_eligible_count": 1699,
+            "equalized_eligible_count": 1397,
+            "physical_mean_probability": 0.0569506129219507,
+            "equalized_mean_probability": 0.062426159922955915,
+            "total_probability_difference": -0.005475547001005214,
+            "common_composition_component": -0.007893381761274229,
+            "within_common_cell_propensity_component": 6.864544590013125e-05,
+            "exclusive_support_component": 0.002349189314368883,
+            "reconstruction_residual": 8.673617379884035e-19,
+            "common_cell_count": 217,
+            "physical_common_exposure_fraction": 0.4078869923484403,
+            "equalized_common_exposure_fraction": 0.5182534001431639,
+            "physical_only_cell_count": 249,
+            "equalized_only_cell_count": 218
+          },
+          "dominant_registered_component": "common_state_lineage_composition"
+        },
+        "high": {
+          "physical": {
+            "eligible_count": 824,
+            "policy_selected_reproduce_count": 79,
+            "final_intent_reproduce_count": 79,
+            "policy_selected_reproduce_rate": 0.09587378640776699,
+            "final_intent_reproduce_rate": 0.09587378640776699,
+            "mean_reproduction_probability": 0.09539492330431457,
+            "state": {
+              "beginning_energy": {
+                "mean": 2.080916148944966,
+                "sd": 0.3320597899365058
+              },
+              "policy_energy": {
+                "mean": 2.0995951845373924,
+                "sd": 0.33229023728549756
+              },
+              "energy_requirement": {
+                "mean": 1.7999999523162842,
+                "sd": 0.0
+              },
+              "policy_energy_margin_ratio": {
+                "mean": 0.16644180008759538,
+                "sd": 0.18460569227121285
+              },
+              "beginning_fertility": {
+                "mean": 1.2428360385006492,
+                "sd": 0.9306323674473063
+              },
+              "policy_fertility_feature": {
+                "mean": 1.0621268313052585,
+                "sd": 0.6188937327940576
+              },
+              "age": {
+                "mean": 213.26334951456312,
+                "sd": 154.64469083778704
+              },
+              "generation": {
+                "mean": 0.11407766990291263,
+                "sd": 0.31790557581211865
+              },
+              "local_resource": {
+                "mean": 0.1978340243346519,
+                "sd": 0.10379662727529404
+              },
+              "scarcity": {
+                "mean": 0.8021659754867693,
+                "sd": 0.10379662711596918
+              },
+              "resource_store_total": {
+                "mean": 2.69945852936458,
+                "sd": 0.9633608579687001
+              },
+              "reproduction_probability": {
+                "mean": 0.09539492330431457,
+                "sd": 0.06379437695891704
+              },
+              "reproduction_logit_margin": {
+                "mean": -2.444991105081291,
+                "sd": 0.7013586893730734
+              }
+            }
+          },
+          "equalized": {
+            "eligible_count": 748,
+            "policy_selected_reproduce_count": 87,
+            "final_intent_reproduce_count": 87,
+            "policy_selected_reproduce_rate": 0.1163101604278075,
+            "final_intent_reproduce_rate": 0.1163101604278075,
+            "mean_reproduction_probability": 0.10923964430680662,
+            "state": {
+              "beginning_energy": {
+                "mean": 2.102903486573122,
+                "sd": 0.3483950019811108
+              },
+              "policy_energy": {
+                "mean": 2.1220999418254842,
+                "sd": 0.348508270045838
+              },
+              "energy_requirement": {
+                "mean": 1.7999999523162842,
+                "sd": 0.0
+              },
+              "policy_energy_margin_ratio": {
+                "mean": 0.17894444335663112,
+                "sd": 0.19361571071008354
+              },
+              "beginning_fertility": {
+                "mean": 1.0436361046796814,
+                "sd": 0.7260052930256288
+              },
+              "policy_fertility_feature": {
+                "mean": 0.9715027762925561,
+                "sd": 0.5617649446021518
+              },
+              "age": {
+                "mean": 173.975935828877,
+                "sd": 130.17881350314573
+              },
+              "generation": {
+                "mean": 0.25133689839572193,
+                "sd": 0.4805698810408764
+              },
+              "local_resource": {
+                "mean": 0.19984450144444238,
+                "sd": 0.10849577767095517
+              },
+              "scarcity": {
+                "mean": 0.800155499083473,
+                "sd": 0.10849577812583996
+              },
+              "resource_store_total": {
+                "mean": 2.7523159196767315,
+                "sd": 0.9981569945703249
+              },
+              "reproduction_probability": {
+                "mean": 0.10923964430680662,
+                "sd": 0.05897923264118934
+              },
+              "reproduction_logit_margin": {
+                "mean": -2.238964721651737,
+                "sd": 0.6126033744623253
+              }
+            }
+          },
+          "state_mean_differences": {
+            "beginning_energy": -0.0219873376281563,
+            "policy_energy": -0.02250475728809187,
+            "energy_requirement": 0.0,
+            "policy_energy_margin_ratio": -0.012502643269035746,
+            "beginning_fertility": 0.1991999338209678,
+            "policy_fertility_feature": 0.09062405501270243,
+            "age": 39.28741368568612,
+            "generation": -0.1372592284928093,
+            "local_resource": -0.0020104771097904928,
+            "scarcity": 0.002010476403296213,
+            "resource_store_total": -0.05285739031215142,
+            "reproduction_probability": -0.013844721002492053,
+            "reproduction_logit_margin": -0.20602638342955393
+          },
+          "intent_probability_split": {
+            "intent_rate_difference": -0.020436374020040504,
+            "mean_probability_difference": -0.013844721002492053,
+            "categorical_sampling_residual_difference": -0.006591653017548452,
+            "reconstruction_residual": 0.0
+          },
+          "lineage_decomposition": {
+            "physical_eligible_count": 824,
+            "equalized_eligible_count": 748,
+            "physical_mean_probability": 0.09539492330431452,
+            "equalized_mean_probability": 0.1092396443068066,
+            "total_probability_difference": -0.01384472100249208,
+            "common_composition_component": -0.009760219551233457,
+            "within_common_cell_propensity_component": -0.004084501451258621,
+            "exclusive_support_component": 0.0,
+            "reconstruction_residual": -2.6020852139652106e-18,
+            "common_cell_count": 45,
+            "physical_common_exposure_fraction": 1.0,
+            "equalized_common_exposure_fraction": 1.0,
+            "physical_only_cell_count": 0,
+            "equalized_only_cell_count": 0
+          },
+          "coarse_state_decomposition": {
+            "physical_eligible_count": 824,
+            "equalized_eligible_count": 748,
+            "physical_mean_probability": 0.09539492330431452,
+            "equalized_mean_probability": 0.1092396443068066,
+            "total_probability_difference": -0.01384472100249208,
+            "common_composition_component": 0.00013828759987878061,
+            "within_common_cell_propensity_component": -0.0006666277709114594,
+            "exclusive_support_component": -0.01331638083145938,
+            "reconstruction_residual": -2.2551405187698492e-17,
+            "common_cell_count": 146,
+            "physical_common_exposure_fraction": 0.6298543689320388,
+            "equalized_common_exposure_fraction": 0.6657754010695187,
+            "physical_only_cell_count": 89,
+            "equalized_only_cell_count": 103
+          },
+          "lineage_state_decomposition": {
+            "physical_eligible_count": 824,
+            "equalized_eligible_count": 748,
+            "physical_mean_probability": 0.09539492330431452,
+            "equalized_mean_probability": 0.1092396443068066,
+            "total_probability_difference": -0.01384472100249208,
+            "common_composition_component": -0.004648355082142055,
+            "within_common_cell_propensity_component": 0.00011388553744959374,
+            "exclusive_support_component": -0.009310251457799595,
+            "reconstruction_residual": -2.42861286636753e-17,
+            "common_cell_count": 165,
+            "physical_common_exposure_fraction": 0.5485436893203883,
+            "equalized_common_exposure_fraction": 0.6042780748663101,
+            "physical_only_cell_count": 111,
+            "equalized_only_cell_count": 130
+          },
+          "dominant_registered_component": "exclusive_state_support"
+        }
+      }
+    }
+  ],
+  "authorized_claims": [
+    "full masked reproduction probability is reconstructed without changing runtime decisions",
+    "sampled action residual is separated from mean policy probability difference",
+    "lineage exposure, registered coarse eligible-state composition, within-cell propensity and exclusive support are reported separately",
+    "the current runtime has no dedicated reproduction cooldown state"
+  ],
+  "forbidden_claims": [
+    "REPRODUCE intent is a cognitive desire, preference or semantic intention",
+    "coarse-stratum decomposition establishes causal mediation or natural selection",
+    "physical recall phenotypes have universal ecological fitness or cognitive value",
+    "unregistered state bins, source panels, safe scale, controls or horizon may be changed after inspecting T24 results"
+  ],
+  "next_stage": "T25 audit the dominant T24 component with exact registered state intervention or matched-state replay under unchanged panels and controls",
+  "assessment_sha256": "0cce881b777c7821acab85241ba313d01758894e28319fd69a469b4c3f5f2539"
+}

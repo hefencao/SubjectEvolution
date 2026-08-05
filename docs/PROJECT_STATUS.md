@@ -1,16 +1,16 @@
 # SubjectEvolution 当前项目状态
 
-版本：**0.176.0**
+版本：**0.191.0**
 
 ## 当前迭代身份
 
-- 进度类型：**`[BRANCH-EXP]` 分支实验**
-- Git 标题：**`[BRANCH-EXP] subject-vm: audit shared-source physical cost coupling and ablation`**
-- Git 分支：**`branch-exp/thought-event-t13-physical-cost-coupling`**
+- 进度类型：**`[PARAM-EXP]` 参数实验**
+- Git 标题：**`[PARAM-EXP] subject-vm: qualify bounded REPRODUCE-row dose and exposure panel`**
+- Git 分支：**`param-exp/thought-event-t28-dose-exposure-panel`**
 - 工作流档位：**`SCIENTIFIC-FREEZE` + `RELEASE-HANDOFF`**
 - 当前冻结科学前沿：**Stage 3C-42**
-- 当前完成边界：**T13 共享 source、价值中立的物理成本耦合与消融**
-- 下一项项目边界：**T14 shared-source turnover qualification**
+- 当前完成边界：**T28 L2=0.08～0.40 面板全部健康且控制精确，但最高仅 2/6 source 跨越 sampled action/world trajectory**
+- 下一项项目边界：**T29 exact categorical draw margin and bounded crossing feasibility audit**
 
 ## 类型化任务进度树
 
@@ -21,58 +21,132 @@ SubjectEvolution
 │       ├── [FROZEN] Stage 3C-40～42
 │       └── [OPEN] SG-09 history/association/modulation→temporary-write proposal
 ├── [BRANCH-EXP] 分支实验
-│   ├── [DONE] T2～T8：ThoughtEvent 表示、recall、组合与动力学资格链
-│   ├── [DONE] T10～T11：遗传 source health 与条件响应分离
-│   ├── [DONE] T13：shared-source 物理成本耦合与分项消融
-│   ├── [NEXT] T14：physical cost on/off 的多代健康周转资格
-│   ├── [BLOCKED] 自然选择、生态适应度与成本选择结论
+│   ├── [DONE] T2～T18：表示、结构、成本、周转与安全尺度审计
+│   ├── [FAILED-QUALIFICATION] T19/T20：期末方向存在，但时间稳定性不足
+│   ├── [DONE] T21～T23：人口流、独立复现与 exposure-normalized hazard 分解
+│   ├── [DONE] T24：eligible-state 与完整 reproduction-probability 中介分解
+│   ├── [FAILED-PRECONDITION] T25：exact registered-state overlap 为零
+│   ├── [DONE] T26：exclusive-support policy-function intervention；12/12 组 strategy-dominant
+│   ├── [FAILED-QUALIFICATION] T27：L2=0.08 概率响应未跨越 sampled action，world bridge 0/6
+│   ├── [FAILED-QUALIFICATION] T28：L2=0.08～0.40 最多 2/6 action/world crossing，无合格剂量
 │   └── [BLOCKED] multi-head、temperature、retrieval-role 与 retention
 ├── [PARAM-EXP] 代码参数探索
-│   └── 当前无活动项
+│   ├── [DONE] T15～T18：物理成本尺度校准与跨面板资格
+│   ├── [FROZEN] 跨面板安全尺度 `0.0000078125`；失败上界 `0.000015625`
+│   ├── [DONE] T28：冻结五点有界剂量/暴露面板，无合格 bridge 剂量
+│   └── [NEXT] T29：exact categorical draw margin 与 bounded crossing feasibility 审计
 ├── [EVOLVE-ENV] 环境/底物演化代码
 │   ├── [PARKED] 持续多压力环境
 │   └── [OPEN] 非对称可观测与因子化语言资格环境
 ├── [EVOLVE-SUBJECT] 主体能力演化代码
-│   ├── [DONE] T1～T9：统一 ThoughtEvent 与可演化 recall 结构
-│   ├── [DONE] T12：表型敏感、value-free 计数成本底物
-│   ├── [DONE] T13：计数成本进入普通实体能量结算
+│   ├── [DONE] T1～T13：统一事件、可演化 recall、表型成本与物理结算
 │   ├── [BLOCKED] 多历史 parent、多头读取与连续 retention
 │   └── [BLOCKED] communication interface 与 SignalEvent mapping
 ├── [ENGINEERING] 运行时、工具、测试与打包
-│   └── [DONE] 声明式 study、冻结 fixture、补丁重放与项目归档合同
+│   ├── [DONE] 完整 masked action probability 的 study-only 只读重建
+│   ├── [DONE] beginning/policy-time eligibility 分离
+│   └── [DONE] lineage/state/common-support 精确分解恒等式
 └── [DOC-GOV] 文档治理
-    └── [DONE] 中文活动规范、类型化状态树和冻结结果台账
+    └── [DONE] T28 全面板失败边界与 T29 draw-margin 审计授权冻结
 ```
 
-## T13 冻结边界
+## T24 冻结边界
 
-T13 使用 9 个新 seed（13601～13609），每个 seed 从同一 source checkpoint 分出六臂：只记录、全分项物理扣除、结构分项、操作分项、zero-content 等结构控制与 study-only no-recall 等成本控制。
+T24 在旧 panel `13801～13803` 与新 panel `13901～13903` 上重新运行安全尺度 `0.0000078125`、五臂 shared-checkpoint controls、480 tick horizon、健康门与 mutation-off 合同。study-only observer 每 tick 重建 authoritative policy mask 下的完整 `P(REPRODUCE)`，并分别记录 sampled body action 与最终 reproduction intent。
 
-冻结能量换算为 `0.0005 energy / count unit`。每 tick：
+运行时没有独立 reproduction cooldown 状态；本轮没有为了填充审计字段新增该机制。Beginning-of-tick energy/fertility eligibility 与 policy-time mask 被明确分开：二者的差异来自同 tick policy 前的 resource-metabolism 结算，完整概率和中介分解只使用 authoritative policy-time mask。
+
+正式结果：
+
+- 五臂在 6/6 source 中均通过周转健康门；
+- content/no-recall、equal-total 与 observer controls 精确成立；
+- Subject VM 与 knowledge 对 action logits 的非零注入计数均为 `0`；
+- minimum lineage-state common support：physical `0.4078869923484403`，equalized `0.4676775738228252`，均高于冻结门槛 `0.25`；
+- 最大分解重建残差 `2.42861286636753e-17`；
+- 12 个 source×phenotype 组中，dominant component 为共同状态/谱系组成 `6`、非共同支持 `3`、分类采样残差 `3`、同注册 lineage-state propensity `0`；
+- 完整概率方向与 sampled intent 方向一致 `11/12`；唯一不一致组为 source `13901` 的 low-cost phenotype，且由分类采样残差主导。
+
+正式状态为：
 
 ```text
-all-components = 1.220 energy
-structure-only = 0.372 energy
-operation-only = 0.848 energy
-structure-only + operation-only = all-components
+qualified-eligible-state-and-reproduction-propensity-mediation-audit
 ```
 
-八 tick 累计全分项扣除为 `9.76`，最大重建残差 `2.220446049250313e-16`。zero-content 与 identity 的物理成本一致；no-recall cost-matched control 使用相同外部扣除但没有 recalled content。相同宽度 port identity 仍不被人为定价，Objective-Fact/value 未进入结算。
+该结果资格化的是完整概率观测、共同支持和分解恒等式，不是因果中介或自然选择。当前证据表明差异主要位于物理成本改变后形成的 eligible-state/lineage 组成与非共同支持区，部分组还受离散 action sampling 影响；没有任何组由同注册 lineage-state 内 propensity 变化主导。
 
-所有 arm 在八 tick 内保持 40/40 alive，正式 panel 最低最终实体能量为 `1.9189436435699463`。但没有 birth/death，故该结果只排除立即崩落，不资格化健康周转、自然选择、生态适应度或认知价值。
+## T25 冻结边界
+
+T25 在 T24 的六个 source、五臂 shared-checkpoint controls、安全成本尺度 `0.0000078125` 与 480 tick 周转上注册决定策略概率的完整精确状态。状态包括 policy-time 16 维 features、继承的 8×16 strategy、authoritative action mask、knowledge/Subject VM residual logits 与 temperature；entity ID、tick 和 categorical draw 不进入签名，lineage identity 单独匹配。
+
+正式结果：
+
+- 五臂健康、content/no-recall、equal-total 与 observer exactness 在 6/6 source 中通过；
+- 12/12 source×phenotype 组的 exact policy-state common cell 数为 `0`；
+- 12/12 组的 exact lineage-state matched exposure 为 `0`；
+- physical/equal-total 最小 matched support 均为 `0.0`；
+- dominant component 全部为 `exclusive_exact_support`；
+- 最大分解重建残差 `2.7755575615628914e-17`。
+
+正式状态：`t25-exact-registered-state-overlap-failed`。这不是 observer 或控制失败，而是 matched replay 的共同支持前置条件不成立。T24 粗分箱 common support 不得提升为 exact causal overlap。
+
+## T26 冻结边界
+
+T26 复用 T25 冻结的六 source、五臂 480-tick 健康与等成本证据，仅重放 physical/equal-total 直到捕获预注册 exclusive exact state payload。目标必须属于 T25 正式 allowed state set；选择规则不读取 intervention 结果。
+
+每个 source×low/high phenotype 组固定 8 对 same-lineage trajectory-state targets，并固定一个同 phenotype、不同 lineage 的 inherited-strategy donor。所有 intervention 仅重算固定 policy function 的 `P(REPRODUCE)`，不修改 action、随机流、world state 或 genotype。
+
+正式结果：
+
+- 96/96 target pairs 全部可达并可重建；
+- payload probability 最大误差 `2.7459424234432817e-08`，state hash 误差 `0`；
+- 12/12 组的 same-lineage trajectory-state response 非零；
+- 12/12 组的 cross-lineage inherited-strategy response 非零；
+- 12/12 组均由 cross-lineage strategy intervention 主导；
+- strategy response 的符号跨 source 混合，不存在统一“更优 strategy”方向；
+- action-row 平均绝对响应以 `REPRODUCE` 最大，其后为 `HARVEST`、`MOVE_RESOURCE`；
+- state feature 响应以 `energy` 最大，其后为 `mean_partner_need`。
+
+正式状态：`qualified-exclusive-state-policy-function-intervention-strategy-dominant`。该结果只资格化固定策略函数敏感性，不证明 world trajectory、自然选择、适应度或认知意图。
+
+## T27 冻结边界
+
+T27 使用六个冻结 source、共享 checkpoint、安全成本尺度与四臂设计，对每个 source 中 T26 REPRODUCE-row 响应较大的目标 lineage 施加 transient policy-time 单行干预。donor-direction 与 equal-dose orthogonal control 的实现剂量均为 L2 `0.08`，前 120 tick 干预，后 120 tick follow-up；genotype 不写回、不遗传。
+
+正式结果：
+
+- 四臂健康、no-intervention/sham、equal-L2、row restore 与非目标 policy exactness 在 6/6 source 中通过；
+- target lineage 在 6/6 source 中可达，eligible exposure 为 1～53；
+- donor-direction 平均绝对概率位移为 `0.0006926232132613778～0.006347471591010498`；
+- donor-direction 概率响应大于 equal-dose control：3/6 source；
+- 同状态 categorical action change：0/6 source；
+- world trajectory divergence：0/6 source。
+
+正式状态：`t27-bounded-strategy-probability-response-did-not-bridge-world-trajectory`。失败来自冻结剂量未跨越 sampled action，而不是 health、reachability、sham、equal-dose 或 follow-up horizon。
+
+## T28 冻结边界
+
+T28 保持 T27 六个 source、目标 lineage、donor direction、equal-L2 orthogonal control 与 120-tick intervention window，预注册 L2 `0.08/0.16/0.24/0.32/0.40`。六个 source 的 donor/orthogonal 共同可行边界下界为 `0.43695935280443726`，因此全部剂量均按原值实现，没有静默截断。
+
+正式结果：
+
+- baseline/sham、row restore、non-target policy、equal-L2、target reachability 与 120-tick 健康门在全部 source/剂量通过；
+- donor-direction action/world crossing：`0/6、1/6、1/6、1/6、2/6`；
+- equal-dose orthogonal crossing：`0/6、0/6、0/6、0/6、2/6`；
+- `0.40` 时 donor probability dominance 为 `4/6`，但 action-crossing dominance 仅 `2/6`；
+- 没有剂量达到冻结的 `4/6` same-state action crossing 与 `4/6` world divergence 门。
+
+正式状态：`t28-no-bounded-dose-qualified-categorical-world-bridge`。该结果说明现有 donor direction 和连续 120-tick 单行干预在共同基因边界内不能形成跨 source 稳定 world bridge；不得向 T28 追加 `0.42` 等剂量，也不得用延长 horizon 替代 draw crossing。
 
 ## 下一实现边界
 
-T14 必须在共享 source/checkpoint 下运行真实多代周转，并比较：
+T29 必须作为 `[BRANCH-EXP]` exact categorical draw margin 与 bounded crossing feasibility 审计：
 
-- 表型成本只记录、不扣能量；
-- 表型成本真实扣能量；
-- no-recall 等总成本控制；
-- 结构相同但 content 不同的控制；
-- source health、alive、birth、death、lineage 和结构频率；
-- 成本造成的物理差异与 recalled content 下游作用的分离。
-
-只有先证明成本耦合不破坏健康周转基底，且跨 source 多代结果可重复，才可讨论成本介导的选择；仍不得把 observer score、Objective-Fact 或语言语义当作 fitness。
+- 保持六个 source、T28 target、donor/orthogonal direction 与 frozen random draws；
+- 记录每次 reproduction-eligible exposure 的 categorical draw、REPRODUCE 概率区间及最近 action boundary；
+- 计算沿 donor 与 orthogonal direction 跨越实际 draw 所需的最小 L2，并与 source-specific gene-bound feasibility 比较；
+- 区分“在现有边界内不可跨越”“可跨越但 exposure 稀少”“方向不特异”；
+- 不运行新的 world intervention，不追加剂量，不使用 nearest-neighbor 或结果反馈设计 pulse；
+- 不授权自然选择、适应度、主体意图或认知价值。
 
 ## 文档与证据索引
 
@@ -84,4 +158,4 @@ T14 必须在共享 source/checkpoint 下运行真实多代周转，并比较：
 | ThoughtEvent、思维链与语言设计 | `docs/THOUGHT_EVENT_LANGUAGE_COGNITION.md` |
 | 当前科学问题 | `docs/SCIENTIFIC_ISSUES.md` |
 | 冻结结果 | `docs/results/THOUGHT_EVENT_RESULTS.md` |
-| 当前迭代记录 | `docs/迭代/v0.176_ThoughtEvent_T13物理成本耦合.md` |
+| 当前迭代记录 | `docs/迭代/v0.191_ThoughtEvent_T28有界剂量与暴露资格面板.md` |

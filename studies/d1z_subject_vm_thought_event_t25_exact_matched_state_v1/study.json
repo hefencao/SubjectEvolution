@@ -1,0 +1,34 @@
+{
+  "schema": "se-study-definition-v1",
+  "study_id": "d1z_subject_vm_thought_event_t25_exact_matched_state_v1",
+  "title": "Subject VM ThoughtEvent T25 exact registered-state matched replay audit",
+  "status": "formal-cross-panel-exact-registered-state-matched-replay",
+  "scientific_stage": "thought-event-t25-exact-matched-state",
+  "authorization": {
+    "source_panels": {
+      "t21-reference": [13801, 13802, 13803],
+      "t22-independent": [13901, 13902, 13903]
+    },
+    "branch_ticks": 480,
+    "health_checkpoints": [120, 240, 360, 480],
+    "replicated_safe_scale": 0.0000078125,
+    "shared_checkpoint_per_source": true,
+    "five_arm_controls_unchanged": true,
+    "exact_policy_features_registered": true,
+    "exact_inherited_strategy_registered": true,
+    "authoritative_action_mask_registered": true,
+    "knowledge_and_subject_vm_residual_logits_registered": true,
+    "policy_temperature_registered": true,
+    "entity_id_tick_and_random_draw_excluded_from_state": true,
+    "lineage_identity_registered_separately": true,
+    "common_random_replay_only_on_exact_common_lineage_state": true,
+    "minimum_matched_exposure_per_seed_group": 1,
+    "broad_support_reference_fraction": 0.25,
+    "exclusive_support_extrapolation": false,
+    "float_quantization_or_nearest_neighbor_matching": false,
+    "mutation_after_branch": false,
+    "natural_selection_claim": false,
+    "ecological_fitness_claim": false,
+    "cognitive_intent_claim": false
+  }
+}

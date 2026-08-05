@@ -1,0 +1,41 @@
+schema = "se-study-workflow-v1"
+study_id = "d1z_subject_vm_thought_event_t18_independent_lower_cost_scale_v1"
+title = "Subject VM ThoughtEvent T18 independent-source lower physical recall-cost scale qualification"
+
+[parameters.turnover_config]
+type = "path"
+default = "studies/d1n_staged_turnover_qualification_v1/frozen/qualification/source_config.json"
+
+[parameters.subject_vm_config]
+type = "path"
+default = "configs/mvp_short_subject_vm_thought_event_t13_physical_cost.json"
+
+[parameters.seeds]
+type = "csv-int"
+default = "13801,13802,13803"
+
+[parameters.analysis_root]
+type = "path"
+default = "analyses/d1z_subject_vm_thought_event_t18_independent_lower_cost_scale_v1/final"
+
+[parameters.output]
+type = "result-path"
+default = "d1z_subject_vm_thought_event_t18_independent_lower_cost_scale_v1_results.zip"
+
+[steps.run-t18-study]
+command = ["se-subject-vm-thought-event-t18-study", "--turnover-config", "{turnover_config}", "--subject-vm-config", "{subject_vm_config}", "--seeds", "{seeds}", "--output", "{analysis_root}/study", "--overwrite"]
+
+[steps.assess-t18]
+command = ["se-subject-vm-thought-event-t18", "--study-report", "{analysis_root}/study/study_report.json", "--output", "{analysis_root}/thought_event_t18_independent_lower_cost_scale.json", "--summary-output", "{analysis_root}/thought_event_t18_summary.md"]
+
+[steps.pack-results]
+requires_json = [
+  { path = "{analysis_root}/thought_event_t18_independent_lower_cost_scale.json", field = "passed", equals = true },
+  { path = "{analysis_root}/thought_event_t18_independent_lower_cost_scale.json", field = "qualification.accounting_baseline_ready_3_of_3", equals = true },
+  { path = "{analysis_root}/thought_event_t18_independent_lower_cost_scale.json", field = "qualification.all_equal_cost_control_contracts_passed", equals = true },
+  { path = "{analysis_root}/thought_event_t18_independent_lower_cost_scale.json", field = "qualification.independent_source_panel", equals = true },
+  { path = "{analysis_root}/thought_event_t18_independent_lower_cost_scale.json", field = "qualification.highest_tested_turnover_safe_scale", equals = 0.0000078125 },
+  { path = "{analysis_root}/thought_event_t18_independent_lower_cost_scale.json", field = "qualification.first_higher_failed_scale", equals = 0.000015625 },
+  { path = "{analysis_root}/thought_event_t18_independent_lower_cost_scale.json", field = "qualification.cross_panel_replication_supported", equals = true }
+]
+command = ["python", "scripts/package_thought_event_t18_results.py", "--project", ".", "--analysis-root", "{analysis_root}", "--output", "{output}"]
