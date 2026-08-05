@@ -1,7 +1,7 @@
 {
   "schema": "se-subject-vm-thought-event-t1-decision-v1",
   "decision_id": "subject-vm-thought-event-t1-v1",
-  "project_version": "0.192.0",
+  "project_version": "0.193.0",
   "status": "implemented-disabled-by-default-no-forward-recall",
   "task_type": "EVOLVE-SUBJECT",
   "git_title": "[EVOLVE-SUBJECT] subject-vm: establish unified ThoughtEvent chain substrate",
@@ -63,8 +63,8 @@
     "event_identity_and_token_join_required": true,
     "checkpoint_restore_identity_required": true,
     "clone_identity_required": true,
-    "integrity_assessment_sha256": "6968496ff5bace8b881124198829eb214da53402a0c7a4be8e765f224005b2db",
-    "revalidated_project_version": "0.192.0"
+    "integrity_assessment_sha256": "7c2f39c154737e0b2f63aafe2e8e61b5e016a891a00d6ea8b2ea6b4ca4a7d9e8",
+    "revalidated_project_version": "0.193.0"
   },
   "forbidden_in_t1": [
     "forward ThoughtEvent recall",

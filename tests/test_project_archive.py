@@ -1,6 +1,7 @@
 from __future__ import annotations
 
 from pathlib import Path
+import json
 import zipfile
 
 from scripts.package_project_archive import build_archive
@@ -42,3 +43,13 @@ def test_project_archive_prunes_iteration_history_only_in_copy(tmp_path: Path) -
         assert not any("/__pycache__/" in name for name in archive.namelist())
         assert not any(name.endswith(".pyc") for name in archive.namelist())
         assert not any(name.endswith("/.se-workspace.toml") for name in archive.namelist())
+        handoff_name = next(
+            name for name in archive.namelist()
+            if name.endswith("/PROJECT_ARCHIVE_HANDOFF.json")
+        )
+        handoff = json.loads(archive.read(handoff_name))
+        assert handoff["artifact_role"] == "mainline-source-snapshot"
+        assert handoff["contains_git_directory"] is False
+        assert handoff["git_history_included"] is False
+        assert handoff["supports_branch_continuation"] is False
+        assert handoff["supports_build_test_and_patch_application"] is True

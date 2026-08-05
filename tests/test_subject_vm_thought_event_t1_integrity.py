@@ -31,7 +31,7 @@ def test_epoch_contract_marks_t1_through_t28_with_t29_next() -> None:
     epoch = json.loads(
         Path("protocols/epochs/subject_graph_vm_v1.json").read_text(encoding="utf-8")
     )
-    assert epoch["project_version"] == "0.192.0"
+    assert epoch["project_version"] == "0.193.0"
     assert epoch["current_stage"] == "thought-event-t28-dose-panel-failed-cross-source-categorical-bridge"
     assert epoch["thought_event_t1_contract"]["forward_recall"] is False
     design = epoch["thought_event_language_design_contract"]

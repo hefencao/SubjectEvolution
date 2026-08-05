@@ -1,8 +1,8 @@
-# SubjectEvolution v0.192.0
+# SubjectEvolution v0.193.0
 
 SubjectEvolution 是一个实验性模拟项目，用于在不预设奖励和人类社会语义的前提下，研究类似主体的内部组织如何出现、变化并产生因果影响。
 
-v0.192.0 将探索分支保留、main 晋升和验证深度拆成独立流程：`[PARAM-EXP]/[BRANCH-EXP]` 默认 `HOLD`，只有重要证据、可复用工具、正式默认参数或真实修复才从 main 建 promotion 分支挑拣；验证分为 `DOCS/PARAMETER/SCOPED/INTEGRATION/FULL/RELEASE`，参数与局部实验不再自动运行全量测试或生成 release。T29 科学边界保持不变，待治理切换完成后再继续。
+v0.193.0 补齐探索历史的跨机器传输：release project archive 继续保持无 `.git` 的 main 源码快照职责；portable exploration snapshot 则内嵌 self-contained Git bundle、累计 binary patch、commit graph 与线性 format-patch series，可恢复原 branch 与原 commit SHA。探索记录仍只作为项目外索引。T29 科学边界保持不变。
 
 ## 文档索引
 

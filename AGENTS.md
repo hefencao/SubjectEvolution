@@ -51,9 +51,19 @@
 
 - `HOLD`：只给继续分支、提交、探索记录和可选 snapshot 命令；不得给 main merge、tag 或版本发布命令。
 - `ARCHIVE`：给证据/patch 归档命令；是否删除本地分支由操作员决定。
-- `PROMOTE`：从 main 建立 `promote/<scope>`，使用 `git cherry-pick -n <selected-commit...>` 或干净重做，再形成一个按最终职责组织的提交；只有 promotion 分支通过对应验证后才给 merge/tag 命令。
+- `PROMOTE`：从 main 建立 `promote/<scope>`，使用 `git cherry-pick -n <selected-commit...>` 或干净重做，再形成一个或少量按最终职责组织的提交；只有 promotion 分支通过对应验证后才给 merge/tag 命令。
 
 探索分支上的多个试验性提交不是 main 历史。不得以 fast-forward 或普通 merge 把整个参数探索、失败尝试或临时诊断链导入 main。
+
+Git 工件职责必须区分：
+
+- release project archive 是 main 源码快照，故意不含 `.git`，不能用于恢复原 commit SHA、继续探索分支或直接 cherry-pick；
+- portable exploration snapshot 必须内嵌自包含 Git bundle，另带 cumulative binary patch、commit graph，并在线性历史时带 format-patch series；
+- exploration record 只是项目外索引，单独的 commit SHA 在缺少 bundle/原仓库时不可移植；
+- 跨机器继续多提交分支时必须恢复 bundle；只需要最终树时才使用 cumulative patch；
+- 含 merge commit 的探索可以由 bundle 原样恢复，但默认不得把 merge commit列为 promotion commit，应清理历史或在 promotion 分支重做。
+
+portable handoff 必须来自干净、具名的 Git 分支，并验证 baseline 是 HEAD 祖先；未提交工作树不得仅靠 manifest 中的 HEAD 冒充已封缄状态。
 
 分支前缀：
 

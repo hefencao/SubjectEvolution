@@ -78,11 +78,13 @@ se-validate --profile release
 
 用于继续下一轮或交给本地运行：
 
-1. 写 `se-workspace exploration-record`；
-2. 保存结果包、patch 或 branch commit；
-3. 可用 `scripts/package_exploration_snapshot.py` 生成 snapshot；
-4. 不改 main 版本、不写 CHANGELOG、不要求 patch replay；
-5. 最终回复不给 main merge/tag 命令。
+1. 在干净、具名的探索分支上提交需要保留的工作；
+2. 写 `se-workspace exploration-record`，该记录只是索引，不是提交载荷；
+3. 跨机器继续、准备删除分支或需要保留多提交历史时，必须用 `scripts/package_exploration_snapshot.py` 生成含 self-contained Git bundle 的 snapshot；
+4. 用 `scripts/restore_exploration_snapshot.py --snapshot <zip> --clone-to <dir>` 可恢复原 branch 和原 commit SHA；
+5. cumulative patch 只用于最终树恢复，线性 format-patch 只用于重建提交语义；二者都不等于原对象历史；
+6. 不改 main 版本、不写 CHANGELOG、不要求 release patch replay；
+7. 最终回复不给 main merge/tag 命令。
 
 ### `RELEASE-HANDOFF`
 
@@ -109,11 +111,13 @@ se-workspace exploration-record \
 git switch main
 git switch -c promote/<scope>
 git cherry-pick -n <selected-commit...>
-# 清理探索胶水并补正式合同
+# 清理探索胶水并补正式合同；按职责形成一个或少量提交
 git commit -m "[TYPE] scope: promote accepted change"
 ```
 
 不得整体 merge 参数探索分支。晋升验证由最终改动影响范围决定，而不是沿用探索分支曾经执行过的最大测试。
+
+多提交探索的 promotion 必须基于可访问的 Git 对象：优先从 exploration snapshot 的 bundle fetch 到权威 main checkout，再按记录顺序挑拣选定非 merge commits。含 merge 的分支默认先清理或重做；只有 release project archive 时不能使用旧 SHA 直接 cherry-pick。
 
 ## 6. 用户本地长跑
 

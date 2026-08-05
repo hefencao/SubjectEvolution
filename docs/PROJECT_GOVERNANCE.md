@@ -217,4 +217,42 @@ git cherry-pick -n <selected-commit-1> <selected-commit-2>
 git commit -m "[TYPE] scope: promote accepted mechanism or evidence"
 ```
 
-允许在 promotion 分支重新实现，而不是机械 cherry-pick。最终 main 提交应按被接受的职责组织，不按探索轮次组织。
+允许在 promotion 分支重新实现，而不是机械 cherry-pick。最终 main 提交序列应按被接受的职责组织，不按探索轮次组织；允许 1～N 个相互独立、可审查的 coherent commits，不强制压成单提交。
+
+### 13.4 源码快照与 Git 历史传输
+
+release project archive 与 exploration snapshot 不是同一种工件：
+
+| 工件 | 主要职责 | 原 Git 对象 | 原 commit SHA | 分支继续 |
+|---|---|---:|---:|---:|
+| release project archive | main 源码、构建、测试、补丁应用基线 | 不含 | 不保留 | 不支持 |
+| cumulative binary patch | 从等价 baseline 恢复最终树 | 不含 | 不保留 | 不支持提交边界 |
+| format-patch series | 在线性历史上重建逐提交 diff 与消息 | 不含对象库 | 重建后变化 | 有限支持 |
+| self-contained Git bundle | 恢复原 branch、commit graph 与对象 | 包含 | 保留 | 完整支持 |
+
+因此 release archive 中没有 `.git` 是正常且必要的：不得把本地 remote、reflog、对象垃圾、凭据配置和操作员历史打进发布包。但该 archive 必须写入 `PROJECT_ARCHIVE_HANDOFF.json`，明确声明它不是 branch-history transport。
+
+portable exploration snapshot 必须包含：
+
+- `EXPLORATION_HANDOFF.json`；
+- `EXPLORATION_HISTORY/history.bundle`；
+- `EXPLORATION_HISTORY/cumulative.patch`；
+- `EXPLORATION_HISTORY/commit_graph.json`；
+- 线性历史的 `EXPLORATION_HISTORY/format-patch/`；
+- 每项载荷的 SHA-256 与 restore instruction。
+
+snapshot 必须从干净、具名分支生成，并验证 baseline commit 是 HEAD 祖先。原样继续时从 bundle clone；在权威 main checkout 晋升时 fetch bundle 后挑拣选定非 merge commits。即使 main checkout 是由 release archive 初始化的 synthetic baseline，也可以 fetch bundle 后 cherry-pick，因为 bundle 提供原 commit 与 parent objects；但 synthetic main 自身的历史 SHA 仍不等于原 main。若没有 bundle，release archive 只能配合 cumulative patch 恢复最终树，或在线性历史上用 format-patch 重建提交，不能声称恢复了原 SHA。
+
+示例：
+
+```bash
+unzip <snapshot.zip> '*/EXPLORATION_HISTORY/history.bundle' -d <temporary-dir>
+git fetch <temporary-dir>/*/EXPLORATION_HISTORY/history.bundle \
+  refs/heads/<exploration-branch>:refs/remotes/exploration/<name>
+git switch main
+git switch -c promote/<scope>
+git cherry-pick -n <selected-commit-1> <selected-commit-2>
+# 按职责清理并形成一个或少量正式提交
+```
+
+exploration record 只负责索引 branch/head、commit graph、证据和处置；它本身不是历史载荷。删除原分支前，`HOLD/ARCHIVE` 必须至少保存一个含 bundle 的 portable snapshot。

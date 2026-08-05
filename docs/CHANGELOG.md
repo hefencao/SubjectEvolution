@@ -1,5 +1,13 @@
 # Changelog
 
+## v0.193.0
+
+- 明确 release project archive 是无 `.git` 的 main 源码快照，不承担原分支或 commit SHA 恢复；新增 `PROJECT_ARCHIVE_HANDOFF.json`。
+- exploration snapshot 升级为 v2，内嵌 self-contained Git bundle、累计 binary patch、commit graph、恢复说明和线性 format-patch series。
+- 新增 snapshot restore 工具，可原样恢复多提交探索分支和原 commit SHA。
+- exploration record 增加 first-parent、merge history、history shape 与 promotion mode；脏工作树、detached HEAD、非祖先 baseline 和直接推荐 merge commit 均被拒绝。
+- T28/T29 科学状态不变。
+
 ## v0.192.0
 
 - 将探索分支集成处置与验证深度拆成两条独立轴：`HOLD/PROMOTE/ARCHIVE` 和 `DOCS/PARAMETER/SCOPED/INTEGRATION/FULL/RELEASE`。

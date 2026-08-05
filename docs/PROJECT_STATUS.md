@@ -1,17 +1,17 @@
 # SubjectEvolution 当前项目状态
 
-版本：**0.192.0**
+版本：**0.193.0**
 
 ## 当前迭代身份
 
-- 进度类型：**`[ENGINEERING]` 工作流与验证治理**
-- Git 标题：**`[ENGINEERING] workflow: separate exploration retention from main promotion`**
-- Git 分支：**`engineering/exploration-promotion-validation`**
-- 集成处置：**`PROMOTE`**（新增可复用 workspace/validation/snapshot 工具）
-- 验证等级：**`INTEGRATION`；版本交付时使用 `RELEASE`**
+- 进度类型：**`[ENGINEERING]` 可移植探索历史与交接修复**
+- Git 标题：**`[ENGINEERING] workflow: make exploration history portable`**
+- Git 分支：**`engineering/portable-exploration-history`**
+- 集成处置：**`PROMOTE`**（修复 v0.192 exploration handoff 的真实历史载荷缺口）
+- 验证等级：**`INTEGRATION`；正式版本交付时使用 `RELEASE`**
 - 当前冻结科学前沿：**Stage 3C-42；T28 结果不变**
-- 当前完成边界：**探索默认 HOLD、项目外记录、延迟挑拣晋升与六级验证合同**
-- 下一项科学边界：**T29 exact categorical draw margin and bounded crossing feasibility audit（治理完成后恢复）**
+- 当前完成边界：**release source snapshot 与 portable Git-history snapshot 职责分离**
+- 下一项科学边界：**T29 exact categorical draw margin and bounded crossing feasibility audit**
 
 ## 类型化任务进度树
 
@@ -48,7 +48,8 @@ SubjectEvolution
 │   ├── [DONE] beginning/policy-time eligibility 分离
 │   ├── [DONE] lineage/state/common-support 精确分解恒等式
 │   ├── [DONE] `se-validate` 六级验证计划与机器可读报告
-│   └── [DONE] 项目外 exploration record 与非 release branch snapshot
+│   ├── [DONE] 项目外 exploration record 与非 release branch snapshot
+│   └── [DONE] self-contained Git bundle、patch series 与原 commit SHA 恢复
 └── [DOC-GOV] 文档治理
     ├── [DONE] T28 全面板失败边界与 T29 draw-margin 审计授权冻结
     └── [DONE] HOLD/PROMOTE/ARCHIVE、延迟挑拣与 main 晋升门

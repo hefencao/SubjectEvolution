@@ -214,7 +214,7 @@ def configured_path(project_root: str | Path, kind: str) -> Path:
     return Path(str(raw))
 
 
-EXPLORATION_RECORD_SCHEMA = "se-exploration-handoff-v1"
+EXPLORATION_RECORD_SCHEMA = "se-exploration-handoff-v2"
 EXPLORATION_DISPOSITIONS = ("hold", "promote", "archive")
 EXPLORATION_TASK_TYPES = (
     "MAIN-EXP",
@@ -306,18 +306,74 @@ def write_exploration_record(
             "PROMOTE requires candidate, important-evidence or reusable-tooling outcome"
         )
 
-    branch = _git_output(root, "branch", "--show-current") or "detached"
+    branch = _git_output(root, "branch", "--show-current")
+    if not branch:
+        raise ValueError("exploration record requires a named Git branch")
+    dirty_lines = [
+        line for line in _git_output(root, "status", "--porcelain", "--untracked-files=all").splitlines()
+        if not line.endswith(" .se-workspace.toml") and not line.endswith("/.se-workspace.toml")
+    ]
+    if dirty_lines:
+        raise ValueError(
+            "exploration record requires a clean worktree; commit or remove pending changes first"
+        )
     head = _git_output(root, "rev-parse", "HEAD")
     baseline = _git_output(root, "rev-parse", baseline_ref)
-    commits = tuple(
-        line for line in _git_output(root, "rev-list", "--reverse", f"{baseline_ref}..HEAD").splitlines() if line
+    ancestry = subprocess.run(
+        ("git", "merge-base", "--is-ancestor", baseline, head),
+        cwd=root,
+        capture_output=True,
+        check=False,
     )
+    if ancestry.returncode != 0:
+        raise ValueError(f"baseline {baseline_ref!r} is not an ancestor of HEAD")
+    commits = tuple(
+        line
+        for line in _git_output(
+            root, "rev-list", "--reverse", "--topo-order", f"{baseline}..{head}"
+        ).splitlines()
+        if line
+    )
+    first_parent_commits = tuple(
+        line
+        for line in _git_output(
+            root, "rev-list", "--reverse", "--first-parent", f"{baseline}..{head}"
+        ).splitlines()
+        if line
+    )
+    merge_commits = tuple(
+        commit
+        for commit in commits
+        if len(_git_output(root, "show", "-s", "--format=%P", commit).split()) > 1
+    )
+    history_shape = (
+        "linear"
+        if not merge_commits and commits == first_parent_commits
+        else "contains-merges-or-side-history"
+    )
+    commit_graph = [
+        {
+            "commit": commit,
+            "parents": _git_output(root, "show", "-s", "--format=%P", commit).split(),
+            "subject": _git_output(root, "show", "-s", "--format=%s", commit),
+        }
+        for commit in commits
+    ]
+    resolved_recommended: list[str] = []
     for commit in recommended_commits:
         resolved = _git_output(root, "rev-parse", commit)
         if resolved not in commits:
             raise ValueError(
                 f"recommended commit is not on {baseline_ref}..HEAD: {commit}"
             )
+        if resolved in merge_commits:
+            raise ValueError(
+                "merge commits cannot be recommended for direct promotion; clean or reimplement the accepted change"
+            )
+        resolved_recommended.append(resolved)
+    positions = [commits.index(commit) for commit in resolved_recommended]
+    if positions != sorted(positions):
+        raise ValueError("recommended commits must follow branch topological order")
     payload: dict[str, Any] = {
         "schema": EXPLORATION_RECORD_SCHEMA,
         "task_type": task_type,
@@ -327,9 +383,13 @@ def write_exploration_record(
         "baseline_ref": baseline_ref,
         "baseline_commit": baseline,
         "branch_commits": list(commits),
-        "recommended_promotion_commits": [
-            _git_output(root, "rev-parse", commit) for commit in recommended_commits
-        ],
+        "first_parent_commits": list(first_parent_commits),
+        "merge_commits": list(merge_commits),
+        "history_shape": history_shape,
+        "branch_commit_graph": commit_graph,
+        "recommended_promotion_commits": resolved_recommended,
+        "recommended_commit_order_verified": True,
+        "promotion_dependency_validation_required": True,
         "integration_disposition": disposition,
         "outcome": outcome,
         "reason": reason.strip(),
@@ -337,9 +397,17 @@ def write_exploration_record(
         "promotion_validation_profile": validation_profile,
         "mainline_version_bump_authorized": disposition == "promote",
         "merge_whole_exploration_branch": False,
+        "record_is_history_transport": False,
+        "commit_ids_portable_without_bundle": False,
+        "portable_handoff_requires_git_bundle": True,
+        "promotion_mode": (
+            "ordered-cherry-pick-or-reimplement"
+            if history_shape == "linear"
+            else "reimplement-or-clean-history"
+        ),
         "promotion_instruction": (
-            "create promote/<scope> from main, cherry-pick -n or reimplement selected commits, "
-            "then commit one coherent promoted change"
+            "create promote/<scope> from main; cherry-pick clean selected commits directly, "
+            "or cherry-pick -n/reimplement them into one or more coherent promoted commits"
         ),
     }
     safe_branch = re.sub(r"[^A-Za-z0-9._-]+", "-", branch).strip("-") or "detached"

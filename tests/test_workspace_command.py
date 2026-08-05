@@ -118,7 +118,15 @@ def test_exploration_record_is_external_and_carries_promotion_identity(tmp_path:
     assert project not in path.parents
     assert record["mainline_version_bump_authorized"] is False
     assert record["merge_whole_exploration_branch"] is False
+    assert record["record_is_history_transport"] is False
+    assert record["commit_ids_portable_without_bundle"] is False
+    assert record["portable_handoff_requires_git_bundle"] is True
+    assert record["history_shape"] == "linear"
+    assert record["merge_commits"] == []
     assert record["recommended_promotion_commits"] == [head]
+    assert record["recommended_commit_order_verified"] is True
+    assert record["promotion_dependency_validation_required"] is True
+    assert record["branch_commit_graph"][0]["subject"] == "try parameter"
     assert record["evidence"][0]["sha256"]
     assert list_exploration_records(project)[0]["head_commit"] == head
 
@@ -141,4 +149,99 @@ def test_exploration_promotion_requires_a_real_promotion_basis(tmp_path: Path) -
             disposition="promote",
             outcome="negative-no-status-change",
             reason="no authoritative change",
+        )
+
+
+def test_exploration_record_rejects_dirty_worktree(tmp_path: Path) -> None:
+    project = _project(tmp_path)
+    _git(project, "init", "-q")
+    _git(project, "config", "user.name", "Test")
+    _git(project, "config", "user.email", "test@example.com")
+    _git(project, "add", "-A")
+    _git(project, "commit", "-q", "-m", "baseline")
+    _git(project, "branch", "-M", "main")
+    _git(project, "switch", "-q", "-c", "param-exp/dirty")
+    configure_result_bundle_dir(project, tmp_path / "results")
+    (project / "dirty.txt").write_text("dirty\n")
+    with pytest.raises(ValueError, match="clean worktree"):
+        write_exploration_record(
+            project,
+            task_type="PARAM-EXP",
+            title="[PARAM-EXP] example: dirty",
+            disposition="hold",
+            outcome="inconclusive",
+            reason="not committed",
+        )
+
+
+def test_exploration_record_marks_merge_history_and_rejects_merge_recommendation(tmp_path: Path) -> None:
+    project = _project(tmp_path)
+    _git(project, "init", "-q")
+    _git(project, "config", "user.name", "Test")
+    _git(project, "config", "user.email", "test@example.com")
+    _git(project, "add", "-A")
+    _git(project, "commit", "-q", "-m", "baseline")
+    _git(project, "branch", "-M", "main")
+    _git(project, "switch", "-q", "-c", "param-exp/merge")
+    (project / "branch.txt").write_text("branch\n")
+    _git(project, "add", "-A")
+    _git(project, "commit", "-q", "-m", "branch")
+    _git(project, "switch", "-q", "-c", "side", "main")
+    (project / "side.txt").write_text("side\n")
+    _git(project, "add", "-A")
+    _git(project, "commit", "-q", "-m", "side")
+    _git(project, "switch", "-q", "param-exp/merge")
+    _git(project, "merge", "--no-ff", "-q", "side", "-m", "merge side")
+    merge_commit = _git(project, "rev-parse", "HEAD")
+    configure_result_bundle_dir(project, tmp_path / "results")
+    record = write_exploration_record(
+        project,
+        task_type="PARAM-EXP",
+        title="[PARAM-EXP] example: merged history",
+        disposition="hold",
+        outcome="inconclusive",
+        reason="preserve exact history",
+    )
+    assert record["history_shape"] == "contains-merges-or-side-history"
+    assert record["merge_commits"] == [merge_commit]
+    assert record["promotion_mode"] == "reimplement-or-clean-history"
+    with pytest.raises(ValueError, match="merge commits cannot be recommended"):
+        write_exploration_record(
+            project,
+            task_type="PARAM-EXP",
+            title="[PARAM-EXP] example: bad merge recommendation",
+            disposition="promote",
+            outcome="candidate",
+            reason="bad direct merge pick",
+            recommended_commits=(merge_commit,),
+        )
+
+
+def test_exploration_record_rejects_reversed_recommendation_order(tmp_path: Path) -> None:
+    project = _project(tmp_path)
+    _git(project, "init", "-q")
+    _git(project, "config", "user.name", "Test")
+    _git(project, "config", "user.email", "test@example.com")
+    _git(project, "add", "-A")
+    _git(project, "commit", "-q", "-m", "baseline")
+    _git(project, "branch", "-M", "main")
+    _git(project, "switch", "-q", "-c", "param-exp/order")
+    (project / "one.txt").write_text("one\n")
+    _git(project, "add", "-A")
+    _git(project, "commit", "-q", "-m", "one")
+    one = _git(project, "rev-parse", "HEAD")
+    (project / "two.txt").write_text("two\n")
+    _git(project, "add", "-A")
+    _git(project, "commit", "-q", "-m", "two")
+    two = _git(project, "rev-parse", "HEAD")
+    configure_result_bundle_dir(project, tmp_path / "results")
+    with pytest.raises(ValueError, match="topological order"):
+        write_exploration_record(
+            project,
+            task_type="PARAM-EXP",
+            title="[PARAM-EXP] example: reversed order",
+            disposition="promote",
+            outcome="candidate",
+            reason="bad order",
+            recommended_commits=(two, one),
         )

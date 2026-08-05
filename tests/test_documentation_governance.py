@@ -100,7 +100,11 @@ def test_exploration_is_held_outside_main_until_explicit_promotion() -> None:
         assert "HOLD" in text and "PROMOTE" in text and "ARCHIVE" in text
     assert "promote/<scope>" in agents
     assert "git cherry-pick -n" in governance
-    assert "最终 main 提交应按被接受的职责组织" in governance
+    assert "最终 main 提交序列应按被接受的职责组织" in governance
+    assert "允许 1～N 个" in governance
+    assert "PROJECT_ARCHIVE_HANDOFF.json" in governance
+    assert "EXPLORATION_HISTORY/history.bundle" in governance
+    assert "record 只负责索引" in governance
     assert "main 版本只在 `PROMOTE` 后更新" in profiles
     assert "snapshot 不是 release" in governance
 

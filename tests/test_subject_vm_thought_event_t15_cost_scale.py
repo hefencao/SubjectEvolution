@@ -38,7 +38,7 @@ def test_t15_formal_fixture_freezes_scale_boundary() -> None:
         return
     fixture = json.loads(fixture_path.read_text())
     assert fixture["project_version"] == "0.178.0"
-    assert __version__ == "0.192.0"
+    assert __version__ == "0.193.0"
     assert fixture["passed"] is False
     qualification = fixture["qualification"]
     assert qualification["accounting_baseline_ready_3_of_3"] is True

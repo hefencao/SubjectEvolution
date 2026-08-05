@@ -114,6 +114,23 @@ def build_archive(project: Path, output: Path) -> dict[str, object]:
             raise RuntimeError(
                 f"release tree must contain exactly one current iteration note for v{iteration_version}: {current}"
             )
+        handoff = {
+            "schema": "se-project-archive-handoff-v1",
+            "project_version": version,
+            "artifact_role": "mainline-source-snapshot",
+            "contains_git_directory": False,
+            "git_history_included": False,
+            "restores_original_commit_hashes": False,
+            "supports_build_test_and_patch_application": True,
+            "supports_branch_continuation": False,
+            "synthetic_git_init_allowed": True,
+            "synthetic_commit_ids_are_authoritative": False,
+            "branch_history_transport": "use an exploration snapshot containing EXPLORATION_HISTORY/history.bundle",
+        }
+        (archive_root / "PROJECT_ARCHIVE_HANDOFF.json").write_text(
+            json.dumps(handoff, ensure_ascii=False, indent=2) + "\n",
+            encoding="utf-8",
+        )
         files = sorted(path for path in archive_root.rglob("*") if path.is_file())
         output.parent.mkdir(parents=True, exist_ok=True)
         with zipfile.ZipFile(output, "w", zipfile.ZIP_DEFLATED, compresslevel=9) as archive:
@@ -131,6 +148,9 @@ def build_archive(project: Path, output: Path) -> dict[str, object]:
         "pruned_iteration_docs": removed,
         "pruned_legacy_version_docs": removed_legacy,
         "file_count": len(files),
+        "artifact_role": "mainline-source-snapshot",
+        "git_history_included": False,
+        "supports_branch_continuation": False,
     }
 
 
