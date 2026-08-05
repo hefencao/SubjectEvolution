@@ -1,0 +1,24 @@
+{
+  "schema": "se-study-definition-v1",
+  "study_id": "d1z_subject_vm_thought_event_t29_draw_margin_feasibility_v1",
+  "title": "Subject VM ThoughtEvent T29 exact categorical draw-margin feasibility audit",
+  "status": "formal-read-only-draw-margin-audit",
+  "scientific_stage": "thought-event-t29-draw-margin-feasibility",
+  "integration_disposition": "hold",
+  "validation_profile": "scoped",
+  "authorization": {
+    "source_seeds": [13801, 13802, 13803, 13901, 13902, 13903],
+    "branch_ticks": 120,
+    "plain_traced_pair_per_source": true,
+    "world_intervention": false,
+    "frozen_t28_dose_panel": [0.08, 0.16, 0.24, 0.32, 0.40],
+    "dose_added_after_outcomes": false,
+    "source_specific_gene_bounds": true,
+    "donor_and_orthogonal_directions_frozen": true,
+    "required_donor_feasible_seed_count": 4,
+    "required_donor_preferred_seed_count": 4,
+    "natural_selection_claim": false,
+    "fitness_claim": false,
+    "cognitive_intent_claim": false
+  }
+}

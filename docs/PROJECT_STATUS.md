@@ -4,14 +4,14 @@
 
 ## 当前迭代身份
 
-- 进度类型：**`[ENGINEERING]` 可移植探索历史与交接修复**
-- Git 标题：**`[ENGINEERING] workflow: make exploration history portable`**
-- Git 分支：**`engineering/portable-exploration-history`**
-- 集成处置：**`PROMOTE`**（修复 v0.192 exploration handoff 的真实历史载荷缺口）
-- 验证等级：**`INTEGRATION`；正式版本交付时使用 `RELEASE`**
-- 当前冻结科学前沿：**Stage 3C-42；T28 结果不变**
-- 当前完成边界：**release source snapshot 与 portable Git-history snapshot 职责分离**
-- 下一项科学边界：**T29 exact categorical draw margin and bounded crossing feasibility audit**
+- 当前 main 版本：**`0.193.0`**（T29 作为未升版本的 accepted evidence 进入 main）
+- 进度类型：**`[BRANCH-EXP]` exact categorical draw-margin 与 bounded crossing feasibility 审计**
+- 晋升标题：**`[PROMOTION] subject-vm: freeze T29 draw-margin feasibility evidence`**
+- 集成处置：**`PROMOTE`**（重要证据 + 可复用 categorical-boundary 审计工具）
+- 验证等级：**`SCOPED`**；不执行版本发布与 `RELEASE`
+- 当前冻结科学前沿：**Stage 3C-42；T29 已完成**
+- 当前完成边界：**现有 donor direction 在 5/6 source 的基因边界内可跨，但仅 3/6 优于 orthogonal，方向特异性未资格**
+- 下一项科学边界：**不自动开启 T30；需重新论证 target/direction 或回到其他开放主线问题**
 
 ## 类型化任务进度树
 
@@ -30,12 +30,13 @@ SubjectEvolution
 │   ├── [DONE] T26：exclusive-support policy-function intervention；12/12 组 strategy-dominant
 │   ├── [FAILED-QUALIFICATION] T27：L2=0.08 概率响应未跨越 sampled action，world bridge 0/6
 │   ├── [FAILED-QUALIFICATION] T28：L2=0.08～0.40 最多 2/6 action/world crossing，无合格剂量
+│   ├── [DONE-NOT-QUALIFIED] T29：donor gene-bound crossing 5/6，但 donor 优于 orthogonal 仅 3/6；当前方向关闭
 │   └── [BLOCKED] multi-head、temperature、retrieval-role 与 retention
 ├── [PARAM-EXP] 代码参数探索
 │   ├── [DONE] T15～T18：物理成本尺度校准与跨面板资格
 │   ├── [FROZEN] 跨面板安全尺度 `0.0000078125`；失败上界 `0.000015625`
 │   ├── [DONE] T28：冻结五点有界剂量/暴露面板，无合格 bridge 剂量
-│   └── [PARKED] T29：治理切换后以 HOLD + PARAMETER/SCOPED 继续，不自动进入 main
+│   └── [DONE] T29：精确 draw-margin 与 source-specific gene-bound feasibility；不授权追加剂量
 ├── [EVOLVE-ENV] 环境/底物演化代码
 │   ├── [PARKED] 持续多压力环境
 │   └── [OPEN] 非对称可观测与因子化语言资格环境
@@ -52,6 +53,7 @@ SubjectEvolution
 │   └── [DONE] self-contained Git bundle、patch series 与原 commit SHA 恢复
 └── [DOC-GOV] 文档治理
     ├── [DONE] T28 全面板失败边界与 T29 draw-margin 审计授权冻结
+    ├── [DONE] T29 方向特异性失败与当前 donor route 关闭
     └── [DONE] HOLD/PROMOTE/ARCHIVE、延迟挑拣与 main 晋升门
 ```
 
@@ -148,16 +150,28 @@ T28 保持 T27 六个 source、目标 lineage、donor direction、equal-L2 ortho
 
 正式状态：`t28-no-bounded-dose-qualified-categorical-world-bridge`。该结果说明现有 donor direction 和连续 120-tick 单行干预在共同基因边界内不能形成跨 source 稳定 world bridge；不得向 T28 追加 `0.42` 等剂量，也不得用延长 horizon 替代 draw crossing。
 
+## T29 冻结边界
+
+T29 从相同 shared source checkpoint 配对运行 plain physical baseline 与 observation-only traced baseline。六个 source 的 final state、action counts、physical debit 与 health 均逐项一致；闭式 one-logit softmax boundary solver 从 baseline exact uniform draw、masked logits 与 CDF 重建 T28 的五点 crossing，6/6 source 全部匹配。
+
+正式结果：
+
+- donor direction 在 source-specific gene bound 内存在 crossing：`5/6`；
+- orthogonal direction 存在 crossing：`2/6`；
+- donor 的最小 crossing L2 严格小于 orthogonal：`3/6`，低于冻结方向特异门 `4/6`；
+- donor 最小 crossing L2 范围为 `0.09980653238110743～1.0979294928585581`；
+- source `13802` 仅有 `1` 次 reproduction-eligible exposure，donor/orthogonal 均在基因边界内不可跨；
+- `13901/13903` 中 orthogonal 所需 L2 低于 donor，说明较高剂量 crossing 不能归因于 donor direction 特异性。
+
+正式状态：`t29-bounded-crossing-feasible-but-not-donor-direction-specific`。当前 donor-direction dose-escalation route 关闭；不得自动追加 T30 intervention、脉冲或 horizon。任何后续 target/direction 必须有新的预注册科学依据，不能从 T28/T29 结果反馈设计。
+
 ## 下一实现边界
 
-T29 必须作为 `[BRANCH-EXP]` exact categorical draw margin 与 bounded crossing feasibility 审计：
+当前没有自动授权的 T30。下一步必须先做项目级重新排序：
 
-- 保持六个 source、T28 target、donor/orthogonal direction 与 frozen random draws；
-- 记录每次 reproduction-eligible exposure 的 categorical draw、REPRODUCE 概率区间及最近 action boundary；
-- 计算沿 donor 与 orthogonal direction 跨越实际 draw 所需的最小 L2，并与 source-specific gene-bound feasibility 比较；
-- 区分“在现有边界内不可跨越”“可跨越但 exposure 稀少”“方向不特异”；
-- 不运行新的 world intervention，不追加剂量，不使用 nearest-neighbor 或结果反馈设计 pulse；
-- 不授权自然选择、适应度、主体意图或认知价值。
+- 若继续 SG-10，需提出独立于 T28/T29 结果反馈的新 target/direction 理由；
+- 或返回开放的 SG-09 history/association/modulation→temporary-write proposal；
+- 不允许继续机械加剂量、延长 horizon、整 strategy/genotype 替换或把 crossing 解释为自然选择、适应度、主体意图或认知价值。
 
 ## 文档与证据索引
 

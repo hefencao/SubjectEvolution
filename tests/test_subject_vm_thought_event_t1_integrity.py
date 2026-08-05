@@ -27,12 +27,12 @@ def test_thought_event_t1_integrity_and_protocol_checksum(tmp_path: Path) -> Non
     )
 
 
-def test_epoch_contract_marks_t1_through_t28_with_t29_next() -> None:
+def test_epoch_contract_marks_t1_through_t29_without_automatic_t30() -> None:
     epoch = json.loads(
         Path("protocols/epochs/subject_graph_vm_v1.json").read_text(encoding="utf-8")
     )
     assert epoch["project_version"] == "0.193.0"
-    assert epoch["current_stage"] == "thought-event-t28-dose-panel-failed-cross-source-categorical-bridge"
+    assert epoch["current_stage"] == "thought-event-t29-bounded-crossing-feasible-not-donor-direction-specific"
     assert epoch["thought_event_t1_contract"]["forward_recall"] is False
     design = epoch["thought_event_language_design_contract"]
     assert design["t1_unified_arena_implemented"] is True
@@ -139,7 +139,17 @@ def test_epoch_contract_marks_t1_through_t28_with_t29_next() -> None:
     assert design["t28_maximum_action_crossing_seed_count"] == 2
     assert design["t28_direction_specificity_qualified"] is False
     assert design["t29_draw_margin_audit_authorized"] is True
-    assert design["next_implementation_stage"].startswith("T29-")
+    assert design["t29_draw_margin_audit_completed"] is True
+    assert design["t29_plain_traced_world_exact_seed_count"] == 6
+    assert design["t29_t28_crossing_reproduced_seed_count"] == 6
+    assert design["t29_donor_gene_bound_feasible_seed_count"] == 5
+    assert design["t29_orthogonal_gene_bound_feasible_seed_count"] == 2
+    assert design["t29_donor_preferred_seed_count"] == 3
+    assert design["t29_required_donor_preferred_seed_count"] == 4
+    assert design["t29_donor_direction_specificity_qualified"] is False
+    assert design["t29_current_donor_direction_route_closed"] is True
+    assert design["t30_automatic_intervention_authorized"] is False
+    assert design["next_implementation_stage"] == "RETHINK-after-T29-no-automatic-T30"
 
 
 def test_thought_event_documentation_keeps_language_blocked_and_t14_failure_narrow() -> None:

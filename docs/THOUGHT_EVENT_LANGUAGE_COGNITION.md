@@ -1,6 +1,6 @@
 # ThoughtEvent、思维链与语言认知研究合同
 
-状态：**T28 L2=0.08～0.40 剂量面板未形成跨 source action/world bridge；T29 仅获 exact draw-margin 可行性审计，语言与通信仍未实现**
+状态：**T29 证明 donor crossing 在 5/6 source 的基因边界内可行，但方向特异性仅 3/6、未资格；当前 donor route 关闭，语言与通信仍未实现**
 适用边界：统一 Subject Graph 后续 `[EVOLVE-SUBJECT]` 能力、通信/语言实验与观察者侧跨世界分析。
 
 本文档将思维链、较长期记忆、主体间信号与语言研究放在同一设计边界内。它不声明当前 runtime 已经具有前向 ThoughtEvent recall、语言、对象词、组合语法或跨世界认知同态，也不授权通过固定 reward、confidence、词典或人工语义标签塑形主体。

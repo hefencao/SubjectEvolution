@@ -611,3 +611,22 @@ T28 保持 T27 六个 source、目标 lineage、donor direction、equal-L2 ortho
 五个剂量的 donor-direction action/world crossing source 数依次为 `0/6、1/6、1/6、1/6、2/6`；equal-dose orthogonal 为 `0/6、0/6、0/6、0/6、2/6`。全部剂量的健康、baseline/sham、equal-L2、row restore、non-target policy 与 target reachability 合同通过，但没有剂量达到冻结的 `4/6` bridge 门。
 
 正式状态为 `t28-no-bounded-dose-qualified-categorical-world-bridge`。study checksum 为 `5192b7be5632712ba4d418d23decd02f6289e3d69834543853f29bafb3ae6f4f`，assessment checksum 为 `cfefd3ac4cc4f43105c27cad00ff80b27651dfb3a9d3273fbe6dd3bf4d53d0bd`。T29 只允许审计 exact categorical draw margin 与 bounded crossing feasibility，不得向冻结面板追加剂量。
+
+## T29：exact categorical draw-margin 与 bounded crossing feasibility（post-v0.193 evidence promotion）
+
+T29 保持 T28 六个 source、target lineage、donor/orthogonal direction 与 120-tick window，不执行新的 world intervention。每个 source 配对运行 plain physical baseline 与 observation-only traced baseline；trace 读取 exact uniform draw、masked logits、CDF、sampled action 和 policy-time features。由于只沿冻结的 REPRODUCE row direction 变化，研究用 one-changing-logit softmax boundary 闭式求解首次 action crossing 的 L2 下确界，并与 source-specific gene bound 比较。
+
+正式结果：
+
+- plain/traced world state、action counts、physical debit 与 health 在 `6/6` source 中精确一致；
+- T29 从 baseline draw margin 只读预测出的 T28 `0.08/0.16/0.24/0.32/0.40` source-level crossing 在 `6/6` source 中全部匹配；
+- donor direction 在 gene bound 内存在 crossing：`5/6` source；
+- orthogonal direction 存在 crossing：`2/6` source；
+- donor 最小 crossing L2 优于 orthogonal：`3/6` source，低于预注册方向特异门 `4/6`；
+- donor 最小 crossing L2 范围：`0.09980653238110743～1.0979294928585581`；
+- `13802` 只有一次 reproduction-eligible exposure，donor/orthogonal 均超出 gene bound；
+- `13901/13903` 的 orthogonal minimum 分别为 `0.3578924282614839 / 0.39569551276997206`，均低于对应 donor minimum。
+
+正式状态为 `t29-bounded-crossing-feasible-but-not-donor-direction-specific`。study checksum 为 `2c9be041c1447ad1f6abb70f97b5186ee1cf1b5ad152d495fc9298698e876194`，assessment checksum 为 `e63fbb0c8bb225fe32bef9542baec905d6f83fb5e4c64ad50e43ba9c8472cb1c`。
+
+该结果说明当前 donor direction 在多数 source 中并非绝对不可达，但不能形成跨 source 方向特异性；因此关闭当前 donor-direction dose-escalation route。任何后续 target/direction/pulse 必须有新的预注册科学依据，不能通过向 T28 追加剂量、延长 horizon 或结果反馈选择 exposure 来继续。

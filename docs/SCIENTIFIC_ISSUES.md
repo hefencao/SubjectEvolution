@@ -13,7 +13,7 @@
 | SG-05 | 持续性 | BLOCKED | 临时 graph-parameter 效应能否在独立论证的决策规则下持续？ | 需要可复现下游证据和单独 keep/revert 合同。 |
 | SG-06 | Topology evolution | BLOCKED | topology、readout 和 addressing 能否演化而不退化为不可诊断搜索？ | 需要成本、development、inheritance、neutralization 和健康 source 资格。 |
 | SG-09 | REST output 上游来源 | OPEN | 哪些 history、association 和 modulation 条件使不同 source 产生不同 edge-forward-gate temporary write？ | Stage 3C-42 已解析 temporary write 之后的执行路径，但未解析 proposal 形成原因；当前不继续机械追加 Stage 3C。 |
-| SG-10 | 思维链与记忆连续性 | NARROWED | 可演化 recall 结构的物理成本、下游表达与真实生态后果如何分离？ | T28 在共同可行边界内完成 L2=0.08～0.40 五点面板：全部健康与控制精确，但 donor-direction 最多仅 2/6 source 跨越 sampled action/world trajectory，0.40 的 equal-dose orthogonal 同样为 2/6。下一步只授权 T29 exact categorical draw margin 与 bounded crossing feasibility 审计；不得追加剂量或延长 horizon。 |
+| SG-10 | 思维链与记忆连续性 | NARROWED | 可演化 recall 结构的物理成本、下游表达与真实生态后果如何分离？ | T29 用 exact draw/CDF 闭式审计重建 T28 五点 crossing：donor 在 5/6 source 的基因边界内可跨，但仅 3/6 source 的最小 L2 优于 orthogonal，方向特异性未资格。当前 donor-direction dose-escalation route 关闭；无自动 T30。 |
 | LANG-01 | 对象指称资格 | OPEN | 如何区分共享行为触发码、跨情境对象指称、组合语言和可复用认知把手？ | 必须使用非对称可观测性、跨情境解纠缠和未见组合；固定路径或极强反馈不能单独证明词义。 |
 | LANG-02 | 跨 seed/区域对齐 | OPEN | 同一类型对象在不同 seed、区域或谱系中是否由不同 signal、subgraph 和 region 指称？ | 不按词形、node ID 或 region 硬对齐；需要功能干预、指称分区、关系结构和未见组合上的 observer-side 映射。 |
 | LANG-03 | 成本约束编码同态 | OPEN | 相似环境统计与带宽成本下，不同世界的基础认知/语言是否形成保持组合关系与相对成本序的同态结构？ | “类似哈夫曼编码”只作为假设；不预设离散、prefix-free、无损、静态或信息论最优编码。 |
@@ -90,4 +90,8 @@ T11 进一步表明：共享 source 下可用 observer-side downstream expressio
 
 T12 建立表型敏感的 value-free 计数成本，T13 将其精确扣入实体能量；T14 的真实多代周转显示冻结换算率过强，3/3 source 失格。等成本 zero-content/no-recall controls 排除了内容归因。该失败阻塞 T11 的自然选择重解释，下一步只能校准物理尺度。
 
-T26 证明固定 policy function 对 inherited strategy replacement 敏感，T27 的 L2=0.08 transient row 干预则未跨越任何 categorical draw。T28 随后在全 panel 共同可行边界内预注册 L2=0.08～0.40：crossing 随剂量只增至 donor 2/6，且 0.40 的 orthogonal control 也为 2/6，没有稳定 donor-direction bridge。当前需要 T29 直接审计冻结随机 draw 与 action probability boundary 的距离，判断现有 gene bounds 内是否具备跨 source crossing 可行性；不得继续机械增加剂量、整 genotype 替换、reward/value 或自然选择表述。
+T26 证明固定 policy function 对 inherited strategy replacement 敏感，T27 的 L2=0.08 transient row 干预未跨越 categorical draw；T28 的 L2=0.08～0.40 面板最多只有 donor 2/6 crossing，且最高剂量的 orthogonal control 同为 2/6。
+
+T29 进一步配对 plain/traced baseline，直接读取 exact uniform draw、masked logits 与 CDF，并用 one-changing-logit softmax boundary 闭式求解 source-specific gene-bound 内的首次 action crossing。T28 五点 crossing 在 6/6 source 中被精确重建；donor direction 可跨 5/6，orthogonal 可跨 2/6，但 donor 的最小 crossing L2 只在 3/6 source 中优于 orthogonal，未达到冻结的 4/6 方向特异门。`13901/13903` 的 orthogonal boundary 更近，`13802` 只有一次 eligible exposure 且两方向都不可达。
+
+因此当前 donor-direction dose-escalation route 关闭。任何后续 target、direction 或 pulse 必须提出独立的预注册科学依据，不能从 T28/T29 结果反馈设计；也不得继续机械增加剂量、整 genotype 替换、reward/value 或自然选择表述。

@@ -1,0 +1,136 @@
+{
+  "schema": "se-subject-vm-thought-event-t29-draw-margin-feasibility-decision-v1",
+  "project_version": "0.193.0",
+  "task_type": "BRANCH-EXP",
+  "integration_disposition": "promote",
+  "promotion_basis": [
+    "important-evidence",
+    "reusable-tooling"
+  ],
+  "promotion_validation_profile": "scoped",
+  "status": "t29-bounded-crossing-feasible-but-not-donor-direction-specific",
+  "passed": false,
+  "study_definition": "studies/d1z_subject_vm_thought_event_t29_draw_margin_feasibility_v1/study.json",
+  "formal_assessment_fixture": "tests/fixtures/thought_event_t29_draw_margin_feasibility.json",
+  "study_sha256": "2c9be041c1447ad1f6abb70f97b5186ee1cf1b5ad152d495fc9298698e876194",
+  "assessment_sha256": "e63fbb0c8bb225fe32bef9542baec905d6f83fb5e4c64ad50e43ba9c8472cb1c",
+  "source_seeds": [
+    13801,
+    13802,
+    13803,
+    13901,
+    13902,
+    13903
+  ],
+  "integrity_contract": {
+    "health_ready_seed_count": 6,
+    "observer_world_exact_seed_count": 6,
+    "trace_and_anchor_exact_seed_count": 6,
+    "t28_crossing_reproduced_seed_count": 6,
+    "plain_traced_pair_per_source": true,
+    "world_intervention": false
+  },
+  "bounded_feasibility_contract": {
+    "donor_feasible_seed_count": 5,
+    "orthogonal_feasible_seed_count": 2,
+    "donor_preferred_seed_count": 3,
+    "required_donor_feasible_seed_count": 4,
+    "required_donor_preferred_seed_count": 4,
+    "bounded_bridge_feasible": true,
+    "donor_direction_specific": false,
+    "donor_minimum_crossing_l2_range": {
+      "minimum": 0.09980653238110743,
+      "median": 0.4457307301101002,
+      "maximum": 1.0979294928585581
+    },
+    "orthogonal_minimum_crossing_l2_range": {
+      "minimum": 0.3578924282614839,
+      "median": 0.37679397051572794,
+      "maximum": 0.39569551276997206
+    }
+  },
+  "per_seed_summary": [
+    {
+      "seed": 13801,
+      "target_reproduction_eligible_exposures": 53,
+      "donor_bound_l2": 1.7800040485770319,
+      "orthogonal_bound_l2": 0.5497786396170816,
+      "donor_minimum_crossing_l2": 0.3947886788566947,
+      "orthogonal_minimum_crossing_l2": null,
+      "donor_crossing_feasible_within_gene_bound": true,
+      "orthogonal_crossing_feasible_within_gene_bound": false,
+      "donor_minimum_better_than_orthogonal": true,
+      "classification": "donor-direction-bounded-crossing-feasible-and-preferred"
+    },
+    {
+      "seed": 13802,
+      "target_reproduction_eligible_exposures": 1,
+      "donor_bound_l2": 1.1619235617182997,
+      "orthogonal_bound_l2": 0.43695935154510945,
+      "donor_minimum_crossing_l2": null,
+      "orthogonal_minimum_crossing_l2": null,
+      "donor_crossing_feasible_within_gene_bound": false,
+      "orthogonal_crossing_feasible_within_gene_bound": false,
+      "donor_minimum_better_than_orthogonal": false,
+      "classification": "donor-direction-gene-bound-infeasible"
+    },
+    {
+      "seed": 13803,
+      "target_reproduction_eligible_exposures": 31,
+      "donor_bound_l2": 2.850489274740221,
+      "orthogonal_bound_l2": 0.5728888590432532,
+      "donor_minimum_crossing_l2": 0.09980653238110743,
+      "orthogonal_minimum_crossing_l2": null,
+      "donor_crossing_feasible_within_gene_bound": true,
+      "orthogonal_crossing_feasible_within_gene_bound": false,
+      "donor_minimum_better_than_orthogonal": true,
+      "classification": "donor-direction-bounded-crossing-feasible-and-preferred"
+    },
+    {
+      "seed": 13901,
+      "target_reproduction_eligible_exposures": 20,
+      "donor_bound_l2": 1.4298868530345876,
+      "orthogonal_bound_l2": 0.7186807876430377,
+      "donor_minimum_crossing_l2": 0.9528733620990888,
+      "orthogonal_minimum_crossing_l2": 0.3578924282614839,
+      "donor_crossing_feasible_within_gene_bound": true,
+      "orthogonal_crossing_feasible_within_gene_bound": true,
+      "donor_minimum_better_than_orthogonal": false,
+      "classification": "bounded-crossing-feasible-but-not-donor-direction-specific"
+    },
+    {
+      "seed": 13902,
+      "target_reproduction_eligible_exposures": 44,
+      "donor_bound_l2": 2.027525141947271,
+      "orthogonal_bound_l2": 0.7108261670319382,
+      "donor_minimum_crossing_l2": 1.0979294928585581,
+      "orthogonal_minimum_crossing_l2": null,
+      "donor_crossing_feasible_within_gene_bound": true,
+      "orthogonal_crossing_feasible_within_gene_bound": false,
+      "donor_minimum_better_than_orthogonal": true,
+      "classification": "donor-direction-bounded-crossing-feasible-and-preferred"
+    },
+    {
+      "seed": 13903,
+      "target_reproduction_eligible_exposures": 4,
+      "donor_bound_l2": 2.0420748108114313,
+      "orthogonal_bound_l2": 1.161521157193042,
+      "donor_minimum_crossing_l2": 0.4457307301101002,
+      "orthogonal_minimum_crossing_l2": 0.39569551276997206,
+      "donor_crossing_feasible_within_gene_bound": true,
+      "orthogonal_crossing_feasible_within_gene_bound": true,
+      "donor_minimum_better_than_orthogonal": false,
+      "classification": "bounded-crossing-feasible-but-not-donor-direction-specific"
+    }
+  ],
+  "interpretation": {
+    "gene_bound_donor_crossing_feasible_in_required_source_majority": true,
+    "donor_direction_specificity_qualified": false,
+    "current_donor_direction_dose_escalation_route_closed": true,
+    "automatic_t30_intervention_authorized": false,
+    "natural_selection_claim_authorized": false,
+    "fitness_claim_authorized": false,
+    "cognitive_intent_claim_authorized": false
+  },
+  "next_boundary": "Close the current donor-direction dose-escalation route; any T30 alternative target or pulse design requires a new preregistered scientific rationale rather than extending T28/T29"
+}

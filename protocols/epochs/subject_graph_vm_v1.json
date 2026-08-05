@@ -1,7 +1,7 @@
 {
   "schema": "se-subject-graph-vm-contract-v1",
   "contract_id": "partitioned-subject-graph-vm-v1",
-  "status": "stage-3c42-frozen-thought-event-t28-dose-panel-failed-cross-source-categorical-bridge",
+  "status": "stage-3c42-frozen-thought-event-t29-bounded-crossing-feasible-not-donor-specific",
   "project_version": "0.193.0",
   "principle": "The runtime may prescribe a general cognitive architecture and causal phase order, but must not prescribe concrete cognitive contents, subjective valence, social concepts or role conclusions.",
   "graph_model": {
@@ -82,7 +82,7 @@
     "d1x_d1y": "rejected-as-primary-subject-model-retained-as-fixed-cognition-baseline",
     "trust_group_graph": "legacy-observational-structure-not-subject-vm"
   },
-  "current_stage": "thought-event-t28-dose-panel-failed-cross-source-categorical-bridge",
+  "current_stage": "thought-event-t29-bounded-crossing-feasible-not-donor-direction-specific",
   "stage_2_contract": {
     "decision_file": "protocols/decisions/subject_graph_vm_activation_v1.json",
     "input_port_schema": "objective-entity-input-ports-v1",
@@ -1019,9 +1019,9 @@
     "next_project_boundary": "evolve-subject-unified-thought-event-chain-substrate"
   },
   "thought_event_language_design_contract": {
-    "status": "t28-bounded-dose-panel-no-qualified-cross-source-bridge-t29-draw-margin-audit-only",
+    "status": "t29-gene-bound-crossing-feasible-but-donor-direction-not-specific-no-automatic-t30",
     "authoritative_document": "docs/THOUGHT_EVENT_LANGUAGE_COGNITION.md",
-    "next_implementation_stage": "T29-exact-categorical-draw-margin-and-bounded-crossing-feasibility-audit",
+    "next_implementation_stage": "RETHINK-after-T29-no-automatic-T30",
     "single_thought_representation": true,
     "short_and_long_memory_differ_only_by_lifecycle_index_cost": true,
     "rethink_action_authorized": false,
@@ -1288,7 +1288,18 @@
     "t28_maximum_world_divergence_seed_count": 2,
     "t28_direction_specificity_qualified": false,
     "t28_natural_selection_claim_authorized": false,
-    "t29_draw_margin_audit_authorized": true
+    "t29_draw_margin_audit_authorized": true,
+    "t29_draw_margin_audit_completed": true,
+    "t29_plain_traced_world_exact_seed_count": 6,
+    "t29_t28_crossing_reproduced_seed_count": 6,
+    "t29_donor_gene_bound_feasible_seed_count": 5,
+    "t29_orthogonal_gene_bound_feasible_seed_count": 2,
+    "t29_donor_preferred_seed_count": 3,
+    "t29_required_donor_preferred_seed_count": 4,
+    "t29_donor_direction_specificity_qualified": false,
+    "t29_current_donor_direction_route_closed": true,
+    "t30_automatic_intervention_authorized": false,
+    "t29_natural_selection_claim_authorized": false
   },
   "thought_event_t1_contract": {
     "decision_protocol": "protocols/decisions/subject_vm_thought_event_t1_v1.json",
@@ -2214,5 +2225,23 @@
     "direction_specificity_qualified": false,
     "natural_selection_claim_authorized": false,
     "t29_draw_margin_audit_authorized": true
+  },
+  "thought_event_t29_contract": {
+    "decision_protocol": "protocols/decisions/subject_vm_thought_event_t29_draw_margin_feasibility_v1.json",
+    "formal_assessment_fixture": "tests/fixtures/thought_event_t29_draw_margin_feasibility.json",
+    "study_sha256": "2c9be041c1447ad1f6abb70f97b5186ee1cf1b5ad152d495fc9298698e876194",
+    "assessment_sha256": "e63fbb0c8bb225fe32bef9542baec905d6f83fb5e4c64ad50e43ba9c8472cb1c",
+    "seed_count": 6,
+    "plain_traced_world_exact_seed_count": 6,
+    "t28_crossing_reproduced_seed_count": 6,
+    "donor_gene_bound_feasible_seed_count": 5,
+    "orthogonal_gene_bound_feasible_seed_count": 2,
+    "donor_preferred_seed_count": 3,
+    "required_donor_preferred_seed_count": 4,
+    "bounded_bridge_feasible": true,
+    "donor_direction_specificity_qualified": false,
+    "current_donor_direction_dose_escalation_route_closed": true,
+    "automatic_t30_intervention_authorized": false,
+    "natural_selection_claim_authorized": false
   }
 }

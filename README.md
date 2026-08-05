@@ -2,7 +2,7 @@
 
 SubjectEvolution 是一个实验性模拟项目，用于在不预设奖励和人类社会语义的前提下，研究类似主体的内部组织如何出现、变化并产生因果影响。
 
-v0.193.0 补齐探索历史的跨机器传输：release project archive 继续保持无 `.git` 的 main 源码快照职责；portable exploration snapshot 则内嵌 self-contained Git bundle、累计 binary patch、commit graph 与线性 format-patch series，可恢复原 branch 与原 commit SHA。探索记录仍只作为项目外索引。T29 科学边界保持不变。
+v0.193.0 补齐探索历史的跨机器传输：release project archive 继续保持无 `.git` 的 main 源码快照职责；portable exploration snapshot 内嵌 self-contained Git bundle、累计 binary patch、commit graph 与线性 format-patch series。当前 main 在不升版本的 evidence promotion 中进一步接受 T29：exact draw-margin solver 重建 T28 全面板，donor gene-bound crossing 可行但方向特异性未资格，当前 donor route 关闭。
 
 ## 文档索引
 

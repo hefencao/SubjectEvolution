@@ -489,4 +489,6 @@ T25 仅增加 study-only 只读 observer 和确定性 sidecar，不修改 Subjec
 
 T26 不增加 Subject VM runtime 路径，仅复用 T25 formal allowed exact states，对冻结的 policy payload 做 study-only 概率重算。same-lineage pair 固定 inherited strategy，只替换 trajectory-state components；cross-lineage donor 固定 physical target state，只替换同 phenotype 的 inherited strategy。
 
-96/96 T26 pairs 全部可达并精确重建，`REPRODUCE` strategy row 是最敏感 action component。T27 的 L2=0.08 transient row 干预未跨越 categorical draw；T28 进一步完成 L2=0.08～0.40 五点资格面板，donor-direction 最多仅 2/6 source crossing，且 0.40 的 equal-dose orthogonal 也为 2/6，没有合格 world bridge。当前只授权 T29 精确 draw-margin 与 gene-bound crossing feasibility 审计；不授权追加剂量、延长 horizon、整 strategy/genotype 替换、Subject VM→action logits、reward/value、multi-head、retention 或语言。
+96/96 T26 pairs 全部可达并精确重建，`REPRODUCE` strategy row 是最敏感 action component。T27 的 L2=0.08 transient row 干预未跨越 categorical draw；T28 的 L2=0.08～0.40 面板最多只有 donor 2/6 crossing，最高剂量的 equal-dose orthogonal 同为 2/6。
+
+T29 不执行新的 world intervention，而是用 exact uniform draw、masked logits、CDF 和 source-specific gene bounds 解析首次 categorical crossing。plain/traced baseline 在 6/6 source 中 world-exact，且闭式 solver 精确重建 T28 全部 source×dose crossing。donor direction 在 5/6 source 内可跨，但只在 3/6 source 中比 orthogonal 更接近 boundary，未达到 4/6 方向特异门。当前 donor-direction route 关闭；不自动授权 T30，也不授权追加剂量、延长 horizon、整 strategy/genotype 替换、Subject VM→action logits、reward/value、multi-head、retention 或语言。

@@ -1,0 +1,666 @@
+{
+  "schema": "se-subject-vm-thought-event-t29-draw-margin-feasibility-assessment-v1",
+  "project_version": "0.193.0",
+  "study_report": "study_report.json",
+  "study_sha256": "2c9be041c1447ad1f6abb70f97b5186ee1cf1b5ad152d495fc9298698e876194",
+  "t28_assessment": "thought_event_t28_dose_exposure_panel.json",
+  "seed_count": 6,
+  "seeds": [
+    13801,
+    13802,
+    13803,
+    13901,
+    13902,
+    13903
+  ],
+  "source_panels": {
+    "t21-reference": [
+      13801,
+      13802,
+      13803
+    ],
+    "t22-independent": [
+      13901,
+      13902,
+      13903
+    ]
+  },
+  "passed": false,
+  "status": "t29-bounded-crossing-feasible-but-not-donor-direction-specific",
+  "integrity_contract": {
+    "health_ready_seed_count": 6,
+    "observer_world_exact_seed_count": 6,
+    "trace_and_anchor_exact_seed_count": 6,
+    "t28_crossing_reproduced_seed_count": 6,
+    "plain_traced_pair_per_source": true,
+    "world_intervention": false
+  },
+  "bounded_feasibility_contract": {
+    "donor_feasible_seed_count": 5,
+    "orthogonal_feasible_seed_count": 2,
+    "donor_preferred_seed_count": 3,
+    "required_donor_feasible_seed_count": 4,
+    "required_donor_preferred_seed_count": 4,
+    "bounded_bridge_feasible": true,
+    "donor_direction_specific": false,
+    "donor_minimum_crossing_l2_range": {
+      "minimum": 0.09980653238110743,
+      "median": 0.4457307301101002,
+      "maximum": 1.0979294928585581
+    },
+    "orthogonal_minimum_crossing_l2_range": {
+      "minimum": 0.3578924282614839,
+      "median": 0.37679397051572794,
+      "maximum": 0.39569551276997206
+    }
+  },
+  "per_seed": [
+    {
+      "seed": 13801,
+      "source_panel": "t21-reference",
+      "selected_group": "high",
+      "anchor_lineage_id": 97,
+      "strategy_donor_lineage_id": 68,
+      "plain_health_ready": true,
+      "traced_health_ready": true,
+      "health_checks": {
+        "plain": [
+          {
+            "tick": 121,
+            "alive_count_met": true,
+            "alive_fraction_met": true,
+            "birth_turnover_met": true,
+            "living_descendants_met": true,
+            "mean_generation_met": true,
+            "founder_fraction_met": true,
+            "ready": true
+          }
+        ],
+        "traced": [
+          {
+            "tick": 121,
+            "alive_count_met": true,
+            "alive_fraction_met": true,
+            "birth_turnover_met": true,
+            "living_descendants_met": true,
+            "mean_generation_met": true,
+            "founder_fraction_met": true,
+            "ready": true
+          }
+        ]
+      },
+      "observer_world_exact": true,
+      "trace_action_reconstruction_exact": true,
+      "anchor_row_exact": true,
+      "target_lineage_entity_exposures": 196,
+      "target_reproduction_eligible_exposures": 53,
+      "donor_bound_l2": 1.7800040485770319,
+      "orthogonal_bound_l2": 0.5497786396170816,
+      "shared_bound_l2": 0.5497786396170816,
+      "donor_feasible_exposure_count": 21,
+      "orthogonal_feasible_exposure_count": 0,
+      "donor_minimum_crossing_l2": 0.3947886788566947,
+      "orthogonal_minimum_crossing_l2": null,
+      "donor_crossing_feasible_within_gene_bound": true,
+      "orthogonal_crossing_feasible_within_gene_bound": false,
+      "donor_minimum_better_than_orthogonal": true,
+      "frozen_t28_crossing_reproduced": true,
+      "frozen_dose_crossing_prediction": {
+        "0.08": {
+          "donor_predicted": false,
+          "orthogonal_predicted": false,
+          "donor_t28_observed": false,
+          "orthogonal_t28_observed": false,
+          "exact_match": true
+        },
+        "0.16": {
+          "donor_predicted": false,
+          "orthogonal_predicted": false,
+          "donor_t28_observed": false,
+          "orthogonal_t28_observed": false,
+          "exact_match": true
+        },
+        "0.24": {
+          "donor_predicted": false,
+          "orthogonal_predicted": false,
+          "donor_t28_observed": false,
+          "orthogonal_t28_observed": false,
+          "exact_match": true
+        },
+        "0.32": {
+          "donor_predicted": false,
+          "orthogonal_predicted": false,
+          "donor_t28_observed": false,
+          "orthogonal_t28_observed": false,
+          "exact_match": true
+        },
+        "0.40": {
+          "donor_predicted": true,
+          "orthogonal_predicted": false,
+          "donor_t28_observed": true,
+          "orthogonal_t28_observed": false,
+          "exact_match": true
+        }
+      },
+      "donor_event_class_counts": {
+        "crossing-feasible-within-gene-bound": 21,
+        "required-dose-exceeds-gene-bound": 31,
+        "selected-reproduce-interval-expands": 1
+      },
+      "orthogonal_event_class_counts": {
+        "no-positive-categorical-boundary-solution": 32,
+        "required-dose-exceeds-gene-bound": 20,
+        "selected-reproduce-interval-expands": 1
+      },
+      "event_records_sha256": "b3c9586a314b339ad938e5a69bf4537bd28b6be9320277de67fd3e192008fb2b",
+      "classification": "donor-direction-bounded-crossing-feasible-and-preferred"
+    },
+    {
+      "seed": 13802,
+      "source_panel": "t21-reference",
+      "selected_group": "high",
+      "anchor_lineage_id": 112,
+      "strategy_donor_lineage_id": 118,
+      "plain_health_ready": true,
+      "traced_health_ready": true,
+      "health_checks": {
+        "plain": [
+          {
+            "tick": 121,
+            "alive_count_met": true,
+            "alive_fraction_met": true,
+            "birth_turnover_met": true,
+            "living_descendants_met": true,
+            "mean_generation_met": true,
+            "founder_fraction_met": true,
+            "ready": true
+          }
+        ],
+        "traced": [
+          {
+            "tick": 121,
+            "alive_count_met": true,
+            "alive_fraction_met": true,
+            "birth_turnover_met": true,
+            "living_descendants_met": true,
+            "mean_generation_met": true,
+            "founder_fraction_met": true,
+            "ready": true
+          }
+        ]
+      },
+      "observer_world_exact": true,
+      "trace_action_reconstruction_exact": true,
+      "anchor_row_exact": true,
+      "target_lineage_entity_exposures": 202,
+      "target_reproduction_eligible_exposures": 1,
+      "donor_bound_l2": 1.1619235617182997,
+      "orthogonal_bound_l2": 0.43695935154510945,
+      "shared_bound_l2": 0.43695935154510945,
+      "donor_feasible_exposure_count": 0,
+      "orthogonal_feasible_exposure_count": 0,
+      "donor_minimum_crossing_l2": null,
+      "orthogonal_minimum_crossing_l2": null,
+      "donor_crossing_feasible_within_gene_bound": false,
+      "orthogonal_crossing_feasible_within_gene_bound": false,
+      "donor_minimum_better_than_orthogonal": false,
+      "frozen_t28_crossing_reproduced": true,
+      "frozen_dose_crossing_prediction": {
+        "0.08": {
+          "donor_predicted": false,
+          "orthogonal_predicted": false,
+          "donor_t28_observed": false,
+          "orthogonal_t28_observed": false,
+          "exact_match": true
+        },
+        "0.16": {
+          "donor_predicted": false,
+          "orthogonal_predicted": false,
+          "donor_t28_observed": false,
+          "orthogonal_t28_observed": false,
+          "exact_match": true
+        },
+        "0.24": {
+          "donor_predicted": false,
+          "orthogonal_predicted": false,
+          "donor_t28_observed": false,
+          "orthogonal_t28_observed": false,
+          "exact_match": true
+        },
+        "0.32": {
+          "donor_predicted": false,
+          "orthogonal_predicted": false,
+          "donor_t28_observed": false,
+          "orthogonal_t28_observed": false,
+          "exact_match": true
+        },
+        "0.40": {
+          "donor_predicted": false,
+          "orthogonal_predicted": false,
+          "donor_t28_observed": false,
+          "orthogonal_t28_observed": false,
+          "exact_match": true
+        }
+      },
+      "donor_event_class_counts": {
+        "required-dose-exceeds-gene-bound": 1
+      },
+      "orthogonal_event_class_counts": {
+        "required-dose-exceeds-gene-bound": 1
+      },
+      "event_records_sha256": "060700eef95d2b0457acef0093cc5469554b60b391436a9e124951d7d9defd1a",
+      "classification": "donor-direction-gene-bound-infeasible"
+    },
+    {
+      "seed": 13803,
+      "source_panel": "t21-reference",
+      "selected_group": "low",
+      "anchor_lineage_id": 29,
+      "strategy_donor_lineage_id": 44,
+      "plain_health_ready": true,
+      "traced_health_ready": true,
+      "health_checks": {
+        "plain": [
+          {
+            "tick": 121,
+            "alive_count_met": true,
+            "alive_fraction_met": true,
+            "birth_turnover_met": true,
+            "living_descendants_met": true,
+            "mean_generation_met": true,
+            "founder_fraction_met": true,
+            "ready": true
+          }
+        ],
+        "traced": [
+          {
+            "tick": 121,
+            "alive_count_met": true,
+            "alive_fraction_met": true,
+            "birth_turnover_met": true,
+            "living_descendants_met": true,
+            "mean_generation_met": true,
+            "founder_fraction_met": true,
+            "ready": true
+          }
+        ]
+      },
+      "observer_world_exact": true,
+      "trace_action_reconstruction_exact": true,
+      "anchor_row_exact": true,
+      "target_lineage_entity_exposures": 171,
+      "target_reproduction_eligible_exposures": 31,
+      "donor_bound_l2": 2.850489274740221,
+      "orthogonal_bound_l2": 0.5728888590432532,
+      "shared_bound_l2": 0.5728888590432532,
+      "donor_feasible_exposure_count": 11,
+      "orthogonal_feasible_exposure_count": 0,
+      "donor_minimum_crossing_l2": 0.09980653238110743,
+      "orthogonal_minimum_crossing_l2": null,
+      "donor_crossing_feasible_within_gene_bound": true,
+      "orthogonal_crossing_feasible_within_gene_bound": false,
+      "donor_minimum_better_than_orthogonal": true,
+      "frozen_t28_crossing_reproduced": true,
+      "frozen_dose_crossing_prediction": {
+        "0.08": {
+          "donor_predicted": false,
+          "orthogonal_predicted": false,
+          "donor_t28_observed": false,
+          "orthogonal_t28_observed": false,
+          "exact_match": true
+        },
+        "0.16": {
+          "donor_predicted": true,
+          "orthogonal_predicted": false,
+          "donor_t28_observed": true,
+          "orthogonal_t28_observed": false,
+          "exact_match": true
+        },
+        "0.24": {
+          "donor_predicted": true,
+          "orthogonal_predicted": false,
+          "donor_t28_observed": true,
+          "orthogonal_t28_observed": false,
+          "exact_match": true
+        },
+        "0.32": {
+          "donor_predicted": true,
+          "orthogonal_predicted": false,
+          "donor_t28_observed": true,
+          "orthogonal_t28_observed": false,
+          "exact_match": true
+        },
+        "0.40": {
+          "donor_predicted": true,
+          "orthogonal_predicted": false,
+          "donor_t28_observed": true,
+          "orthogonal_t28_observed": false,
+          "exact_match": true
+        }
+      },
+      "donor_event_class_counts": {
+        "crossing-feasible-within-gene-bound": 11,
+        "required-dose-exceeds-gene-bound": 19,
+        "selected-reproduce-interval-expands": 1
+      },
+      "orthogonal_event_class_counts": {
+        "no-positive-categorical-boundary-solution": 26,
+        "required-dose-exceeds-gene-bound": 5
+      },
+      "event_records_sha256": "13b0f733035c8dc79293fc0a5c64ae844d5fbefc045ff00aa80e6d73493b3cf3",
+      "classification": "donor-direction-bounded-crossing-feasible-and-preferred"
+    },
+    {
+      "seed": 13901,
+      "source_panel": "t22-independent",
+      "selected_group": "high",
+      "anchor_lineage_id": 122,
+      "strategy_donor_lineage_id": 79,
+      "plain_health_ready": true,
+      "traced_health_ready": true,
+      "health_checks": {
+        "plain": [
+          {
+            "tick": 121,
+            "alive_count_met": true,
+            "alive_fraction_met": true,
+            "birth_turnover_met": true,
+            "living_descendants_met": true,
+            "mean_generation_met": true,
+            "founder_fraction_met": true,
+            "ready": true
+          }
+        ],
+        "traced": [
+          {
+            "tick": 121,
+            "alive_count_met": true,
+            "alive_fraction_met": true,
+            "birth_turnover_met": true,
+            "living_descendants_met": true,
+            "mean_generation_met": true,
+            "founder_fraction_met": true,
+            "ready": true
+          }
+        ]
+      },
+      "observer_world_exact": true,
+      "trace_action_reconstruction_exact": true,
+      "anchor_row_exact": true,
+      "target_lineage_entity_exposures": 161,
+      "target_reproduction_eligible_exposures": 20,
+      "donor_bound_l2": 1.4298868530345876,
+      "orthogonal_bound_l2": 0.7186807876430377,
+      "shared_bound_l2": 0.7186807876430377,
+      "donor_feasible_exposure_count": 1,
+      "orthogonal_feasible_exposure_count": 3,
+      "donor_minimum_crossing_l2": 0.9528733620990888,
+      "orthogonal_minimum_crossing_l2": 0.3578924282614839,
+      "donor_crossing_feasible_within_gene_bound": true,
+      "orthogonal_crossing_feasible_within_gene_bound": true,
+      "donor_minimum_better_than_orthogonal": false,
+      "frozen_t28_crossing_reproduced": true,
+      "frozen_dose_crossing_prediction": {
+        "0.08": {
+          "donor_predicted": false,
+          "orthogonal_predicted": false,
+          "donor_t28_observed": false,
+          "orthogonal_t28_observed": false,
+          "exact_match": true
+        },
+        "0.16": {
+          "donor_predicted": false,
+          "orthogonal_predicted": false,
+          "donor_t28_observed": false,
+          "orthogonal_t28_observed": false,
+          "exact_match": true
+        },
+        "0.24": {
+          "donor_predicted": false,
+          "orthogonal_predicted": false,
+          "donor_t28_observed": false,
+          "orthogonal_t28_observed": false,
+          "exact_match": true
+        },
+        "0.32": {
+          "donor_predicted": false,
+          "orthogonal_predicted": false,
+          "donor_t28_observed": false,
+          "orthogonal_t28_observed": false,
+          "exact_match": true
+        },
+        "0.40": {
+          "donor_predicted": false,
+          "orthogonal_predicted": true,
+          "donor_t28_observed": false,
+          "orthogonal_t28_observed": true,
+          "exact_match": true
+        }
+      },
+      "donor_event_class_counts": {
+        "crossing-feasible-within-gene-bound": 1,
+        "required-dose-exceeds-gene-bound": 18,
+        "selected-reproduce-interval-expands": 1
+      },
+      "orthogonal_event_class_counts": {
+        "crossing-feasible-within-gene-bound": 3,
+        "required-dose-exceeds-gene-bound": 16,
+        "selected-reproduce-interval-expands": 1
+      },
+      "event_records_sha256": "db9337fdf74f90be17c087ceaf30c827f2187914d52c41a7d6ba6edb409d827b",
+      "classification": "bounded-crossing-feasible-but-not-donor-direction-specific"
+    },
+    {
+      "seed": 13902,
+      "source_panel": "t22-independent",
+      "selected_group": "high",
+      "anchor_lineage_id": 104,
+      "strategy_donor_lineage_id": 116,
+      "plain_health_ready": true,
+      "traced_health_ready": true,
+      "health_checks": {
+        "plain": [
+          {
+            "tick": 121,
+            "alive_count_met": true,
+            "alive_fraction_met": true,
+            "birth_turnover_met": true,
+            "living_descendants_met": true,
+            "mean_generation_met": true,
+            "founder_fraction_met": true,
+            "ready": true
+          }
+        ],
+        "traced": [
+          {
+            "tick": 121,
+            "alive_count_met": true,
+            "alive_fraction_met": true,
+            "birth_turnover_met": true,
+            "living_descendants_met": true,
+            "mean_generation_met": true,
+            "founder_fraction_met": true,
+            "ready": true
+          }
+        ]
+      },
+      "observer_world_exact": true,
+      "trace_action_reconstruction_exact": true,
+      "anchor_row_exact": true,
+      "target_lineage_entity_exposures": 141,
+      "target_reproduction_eligible_exposures": 44,
+      "donor_bound_l2": 2.027525141947271,
+      "orthogonal_bound_l2": 0.7108261670319382,
+      "shared_bound_l2": 0.7108261670319382,
+      "donor_feasible_exposure_count": 2,
+      "orthogonal_feasible_exposure_count": 0,
+      "donor_minimum_crossing_l2": 1.0979294928585581,
+      "orthogonal_minimum_crossing_l2": null,
+      "donor_crossing_feasible_within_gene_bound": true,
+      "orthogonal_crossing_feasible_within_gene_bound": false,
+      "donor_minimum_better_than_orthogonal": true,
+      "frozen_t28_crossing_reproduced": true,
+      "frozen_dose_crossing_prediction": {
+        "0.08": {
+          "donor_predicted": false,
+          "orthogonal_predicted": false,
+          "donor_t28_observed": false,
+          "orthogonal_t28_observed": false,
+          "exact_match": true
+        },
+        "0.16": {
+          "donor_predicted": false,
+          "orthogonal_predicted": false,
+          "donor_t28_observed": false,
+          "orthogonal_t28_observed": false,
+          "exact_match": true
+        },
+        "0.24": {
+          "donor_predicted": false,
+          "orthogonal_predicted": false,
+          "donor_t28_observed": false,
+          "orthogonal_t28_observed": false,
+          "exact_match": true
+        },
+        "0.32": {
+          "donor_predicted": false,
+          "orthogonal_predicted": false,
+          "donor_t28_observed": false,
+          "orthogonal_t28_observed": false,
+          "exact_match": true
+        },
+        "0.40": {
+          "donor_predicted": false,
+          "orthogonal_predicted": false,
+          "donor_t28_observed": false,
+          "orthogonal_t28_observed": false,
+          "exact_match": true
+        }
+      },
+      "donor_event_class_counts": {
+        "crossing-feasible-within-gene-bound": 2,
+        "no-positive-categorical-boundary-solution": 4,
+        "required-dose-exceeds-gene-bound": 38
+      },
+      "orthogonal_event_class_counts": {
+        "no-positive-categorical-boundary-solution": 20,
+        "required-dose-exceeds-gene-bound": 24
+      },
+      "event_records_sha256": "fdf63445925869e3a40aa83352281edc8c5ec48005ec5ba2840d6d1ea6baf352",
+      "classification": "donor-direction-bounded-crossing-feasible-and-preferred"
+    },
+    {
+      "seed": 13903,
+      "source_panel": "t22-independent",
+      "selected_group": "high",
+      "anchor_lineage_id": 126,
+      "strategy_donor_lineage_id": 78,
+      "plain_health_ready": true,
+      "traced_health_ready": true,
+      "health_checks": {
+        "plain": [
+          {
+            "tick": 121,
+            "alive_count_met": true,
+            "alive_fraction_met": true,
+            "birth_turnover_met": true,
+            "living_descendants_met": true,
+            "mean_generation_met": true,
+            "founder_fraction_met": true,
+            "ready": true
+          }
+        ],
+        "traced": [
+          {
+            "tick": 121,
+            "alive_count_met": true,
+            "alive_fraction_met": true,
+            "birth_turnover_met": true,
+            "living_descendants_met": true,
+            "mean_generation_met": true,
+            "founder_fraction_met": true,
+            "ready": true
+          }
+        ]
+      },
+      "observer_world_exact": true,
+      "trace_action_reconstruction_exact": true,
+      "anchor_row_exact": true,
+      "target_lineage_entity_exposures": 171,
+      "target_reproduction_eligible_exposures": 4,
+      "donor_bound_l2": 2.0420748108114313,
+      "orthogonal_bound_l2": 1.161521157193042,
+      "shared_bound_l2": 1.161521157193042,
+      "donor_feasible_exposure_count": 2,
+      "orthogonal_feasible_exposure_count": 1,
+      "donor_minimum_crossing_l2": 0.4457307301101002,
+      "orthogonal_minimum_crossing_l2": 0.39569551276997206,
+      "donor_crossing_feasible_within_gene_bound": true,
+      "orthogonal_crossing_feasible_within_gene_bound": true,
+      "donor_minimum_better_than_orthogonal": false,
+      "frozen_t28_crossing_reproduced": true,
+      "frozen_dose_crossing_prediction": {
+        "0.08": {
+          "donor_predicted": false,
+          "orthogonal_predicted": false,
+          "donor_t28_observed": false,
+          "orthogonal_t28_observed": false,
+          "exact_match": true
+        },
+        "0.16": {
+          "donor_predicted": false,
+          "orthogonal_predicted": false,
+          "donor_t28_observed": false,
+          "orthogonal_t28_observed": false,
+          "exact_match": true
+        },
+        "0.24": {
+          "donor_predicted": false,
+          "orthogonal_predicted": false,
+          "donor_t28_observed": false,
+          "orthogonal_t28_observed": false,
+          "exact_match": true
+        },
+        "0.32": {
+          "donor_predicted": false,
+          "orthogonal_predicted": false,
+          "donor_t28_observed": false,
+          "orthogonal_t28_observed": false,
+          "exact_match": true
+        },
+        "0.40": {
+          "donor_predicted": false,
+          "orthogonal_predicted": true,
+          "donor_t28_observed": false,
+          "orthogonal_t28_observed": true,
+          "exact_match": true
+        }
+      },
+      "donor_event_class_counts": {
+        "crossing-feasible-within-gene-bound": 2,
+        "no-positive-categorical-boundary-solution": 2
+      },
+      "orthogonal_event_class_counts": {
+        "crossing-feasible-within-gene-bound": 1,
+        "required-dose-exceeds-gene-bound": 2,
+        "selected-reproduce-interval-expands": 1
+      },
+      "event_records_sha256": "d5d30c5c12a3108928b1322602a4ffcc23456b32f240580d3e0ab73824718923",
+      "classification": "bounded-crossing-feasible-but-not-donor-direction-specific"
+    }
+  ],
+  "authorized_claims": [
+    "exact categorical draw margins and source-specific gene-bound crossing feasibility were measured without world intervention",
+    "the frozen T28 source-level dose crossings were reproduced from baseline traces",
+    "only source-level feasibility and direction comparisons explicitly marked true are supported"
+  ],
+  "forbidden_claims": [
+    "a feasible categorical crossing establishes a world-trajectory or demographic effect",
+    "the donor direction is evolved, adaptive or cognitively preferred",
+    "an infeasible source may be repaired by appending a higher dose outside the frozen gene bound",
+    "eligible exposure count may be increased post hoc by extending the frozen T28 horizon",
+    "categorical draw margin establishes natural selection, fitness, intent or value"
+  ],
+  "next_stage": "Close the current donor-direction dose-escalation route; any T30 alternative target or pulse design requires a new preregistered scientific rationale rather than extending T28/T29",
+  "assessment_sha256": "e63fbb0c8bb225fe32bef9542baec905d6f83fb5e4c64ad50e43ba9c8472cb1c"
+}
