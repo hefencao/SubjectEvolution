@@ -1,0 +1,1021 @@
+{
+  "schema": "se-subject-vm-sg09-proposal-formation-targets-v1",
+  "project_version": "0.193.0",
+  "selection_origin": {
+    "stage3c42_fixture": "tests/fixtures/stage3c42_activation_source.json",
+    "stage3c42_assessment_sha256": "b9b4962b391bf92b26f02d91c5952eb9e8a38fe944782a1358749b09320e49e7",
+    "stage3c42_fixture_file_sha256": "cc3eb8615d056b67bdd606bece7a7ffeaeec2d9316512de7c5f49d29d14df28f"
+  },
+  "source_generation": {
+    "config": "configs/mvp_short_subject_vm_stage3c25_winner_basin_audit.json",
+    "config_file_sha256": "1b2210a7bda4dd83dc775c13930c3526af9ecffdb3f15b9274c050ac4790803e",
+    "source_ticks": 2,
+    "bootstrap_subjects": 16,
+    "bootstrap_target_family": "edge_forward_gate",
+    "bootstrap_edge_carrier_enabled": true,
+    "bootstrap_readout_input_port": 11,
+    "bootstrap_second_readout_input_port": 7,
+    "association_tie_break": "latest",
+    "association_candidate_limit": 1
+  },
+  "branch_contract": {
+    "horizon_ticks": 11,
+    "conditions": {
+      "horizon-control": 3,
+      "extended-exposure": 6
+    },
+    "modes": {
+      "aligned": "identity",
+      "alignment-ablated": "cyclic-donor"
+    },
+    "association_alignment_port": 30
+  },
+  "source_seeds": [
+    12305,
+    12307,
+    12308,
+    12401
+  ],
+  "target_mode_events": [
+    {
+      "panel": "reference",
+      "source_category": "reference-alignment-differential-crossing",
+      "seed": 12305,
+      "subject_id": 1000000022,
+      "target_tick": 12,
+      "target_event_id": 51539607564,
+      "mode": "aligned",
+      "frozen_action_crossing": false,
+      "frozen_pressure_ratio": 0.0,
+      "horizon_active_writes": [],
+      "extended_active_writes": []
+    },
+    {
+      "panel": "reference",
+      "source_category": "reference-alignment-differential-crossing",
+      "seed": 12305,
+      "subject_id": 1000000022,
+      "target_tick": 12,
+      "target_event_id": 51539607564,
+      "mode": "alignment-ablated",
+      "frozen_action_crossing": true,
+      "frozen_pressure_ratio": 1.5141172128922313,
+      "horizon_active_writes": [],
+      "extended_active_writes": [
+        {
+          "source_event_id": 30064771084,
+          "applied_tick": 7,
+          "rollback_due_tick": 13,
+          "family_name": "edge-forward-gate",
+          "target_kind": 2,
+          "target_index": 0,
+          "target_id": 1,
+          "pre_value": -1.5,
+          "post_value": -1.5363210439682007
+        }
+      ]
+    },
+    {
+      "panel": "reference",
+      "source_category": "reference-alignment-differential-crossing",
+      "seed": 12305,
+      "subject_id": 1000000000,
+      "target_tick": 10,
+      "target_event_id": 42949672961,
+      "mode": "aligned",
+      "frozen_action_crossing": true,
+      "frozen_pressure_ratio": 1.2620619543224605,
+      "horizon_active_writes": [],
+      "extended_active_writes": [
+        {
+          "source_event_id": 25769803777,
+          "applied_tick": 6,
+          "rollback_due_tick": 12,
+          "family_name": "edge-forward-gate",
+          "target_kind": 2,
+          "target_index": 0,
+          "target_id": 1,
+          "pre_value": -1.5,
+          "post_value": -1.479589819908142
+        }
+      ]
+    },
+    {
+      "panel": "reference",
+      "source_category": "reference-alignment-differential-crossing",
+      "seed": 12305,
+      "subject_id": 1000000000,
+      "target_tick": 10,
+      "target_event_id": 42949672961,
+      "mode": "alignment-ablated",
+      "frozen_action_crossing": false,
+      "frozen_pressure_ratio": 0.0,
+      "horizon_active_writes": [],
+      "extended_active_writes": []
+    },
+    {
+      "panel": "reference",
+      "source_category": "reference-alignment-differential-crossing",
+      "seed": 12305,
+      "subject_id": 1000000028,
+      "target_tick": 10,
+      "target_event_id": 42949672975,
+      "mode": "aligned",
+      "frozen_action_crossing": false,
+      "frozen_pressure_ratio": 0.0,
+      "horizon_active_writes": [],
+      "extended_active_writes": []
+    },
+    {
+      "panel": "reference",
+      "source_category": "reference-alignment-differential-crossing",
+      "seed": 12305,
+      "subject_id": 1000000028,
+      "target_tick": 10,
+      "target_event_id": 42949672975,
+      "mode": "alignment-ablated",
+      "frozen_action_crossing": true,
+      "frozen_pressure_ratio": 1.049529419037487,
+      "horizon_active_writes": [],
+      "extended_active_writes": [
+        {
+          "source_event_id": 30064771087,
+          "applied_tick": 7,
+          "rollback_due_tick": 13,
+          "family_name": "edge-forward-gate",
+          "target_kind": 2,
+          "target_index": 0,
+          "target_id": 1,
+          "pre_value": -1.5,
+          "post_value": -1.4383207559585571
+        }
+      ]
+    },
+    {
+      "panel": "reference",
+      "source_category": "reference-alignment-differential-crossing",
+      "seed": 12305,
+      "subject_id": 1000000012,
+      "target_tick": 8,
+      "target_event_id": 34359738375,
+      "mode": "aligned",
+      "frozen_action_crossing": false,
+      "frozen_pressure_ratio": 0.0,
+      "horizon_active_writes": [
+        {
+          "source_event_id": 30064771079,
+          "applied_tick": 7,
+          "rollback_due_tick": 10,
+          "family_name": "edge-forward-gate",
+          "target_kind": 2,
+          "target_index": 0,
+          "target_id": 1,
+          "pre_value": -1.5,
+          "post_value": -1.4674725532531738
+        }
+      ],
+      "extended_active_writes": [
+        {
+          "source_event_id": 30064771079,
+          "applied_tick": 7,
+          "rollback_due_tick": 13,
+          "family_name": "edge-forward-gate",
+          "target_kind": 2,
+          "target_index": 0,
+          "target_id": 1,
+          "pre_value": -1.5,
+          "post_value": -1.4674725532531738
+        }
+      ]
+    },
+    {
+      "panel": "reference",
+      "source_category": "reference-alignment-differential-crossing",
+      "seed": 12305,
+      "subject_id": 1000000012,
+      "target_tick": 8,
+      "target_event_id": 34359738375,
+      "mode": "alignment-ablated",
+      "frozen_action_crossing": false,
+      "frozen_pressure_ratio": 0.023127055479628573,
+      "horizon_active_writes": [],
+      "extended_active_writes": [
+        {
+          "source_event_id": 17179869191,
+          "applied_tick": 4,
+          "rollback_due_tick": 10,
+          "family_name": "edge-forward-gate",
+          "target_kind": 2,
+          "target_index": 0,
+          "target_id": 1,
+          "pre_value": -1.5,
+          "post_value": -1.4206408262252808
+        }
+      ]
+    },
+    {
+      "panel": "reference",
+      "source_category": "reference-alignment-differential-crossing",
+      "seed": 12305,
+      "subject_id": 1000000012,
+      "target_tick": 10,
+      "target_event_id": 42949672967,
+      "mode": "aligned",
+      "frozen_action_crossing": false,
+      "frozen_pressure_ratio": 0.01648277593930751,
+      "horizon_active_writes": [],
+      "extended_active_writes": [
+        {
+          "source_event_id": 30064771079,
+          "applied_tick": 7,
+          "rollback_due_tick": 13,
+          "family_name": "edge-forward-gate",
+          "target_kind": 2,
+          "target_index": 0,
+          "target_id": 1,
+          "pre_value": -1.5,
+          "post_value": -1.4674725532531738
+        }
+      ]
+    },
+    {
+      "panel": "reference",
+      "source_category": "reference-alignment-differential-crossing",
+      "seed": 12305,
+      "subject_id": 1000000012,
+      "target_tick": 10,
+      "target_event_id": 42949672967,
+      "mode": "alignment-ablated",
+      "frozen_action_crossing": false,
+      "frozen_pressure_ratio": 0.0,
+      "horizon_active_writes": [],
+      "extended_active_writes": []
+    },
+    {
+      "panel": "reference",
+      "source_category": "reference-alignment-common-crossing",
+      "seed": 12307,
+      "subject_id": 1000000008,
+      "target_tick": 12,
+      "target_event_id": 51539607557,
+      "mode": "aligned",
+      "frozen_action_crossing": true,
+      "frozen_pressure_ratio": 6.332572673398237,
+      "horizon_active_writes": [],
+      "extended_active_writes": [
+        {
+          "source_event_id": 30064771077,
+          "applied_tick": 7,
+          "rollback_due_tick": 13,
+          "family_name": "edge-forward-gate",
+          "target_kind": 2,
+          "target_index": 0,
+          "target_id": 1,
+          "pre_value": -1.5,
+          "post_value": -1.565096378326416
+        }
+      ]
+    },
+    {
+      "panel": "reference",
+      "source_category": "reference-alignment-common-crossing",
+      "seed": 12307,
+      "subject_id": 1000000008,
+      "target_tick": 12,
+      "target_event_id": 51539607557,
+      "mode": "alignment-ablated",
+      "frozen_action_crossing": true,
+      "frozen_pressure_ratio": 6.3326187050823215,
+      "horizon_active_writes": [],
+      "extended_active_writes": [
+        {
+          "source_event_id": 30064771077,
+          "applied_tick": 7,
+          "rollback_due_tick": 13,
+          "family_name": "edge-forward-gate",
+          "target_kind": 2,
+          "target_index": 0,
+          "target_id": 1,
+          "pre_value": -1.5,
+          "post_value": -1.5650967359542847
+        }
+      ]
+    },
+    {
+      "panel": "reference",
+      "source_category": "reference-alignment-common-crossing",
+      "seed": 12307,
+      "subject_id": 1000000016,
+      "target_tick": 8,
+      "target_event_id": 34359738377,
+      "mode": "aligned",
+      "frozen_action_crossing": false,
+      "frozen_pressure_ratio": 0.0,
+      "horizon_active_writes": [
+        {
+          "source_event_id": 30064771081,
+          "applied_tick": 7,
+          "rollback_due_tick": 10,
+          "family_name": "edge-forward-gate",
+          "target_kind": 2,
+          "target_index": 0,
+          "target_id": 1,
+          "pre_value": -1.5,
+          "post_value": -1.5451747179031372
+        }
+      ],
+      "extended_active_writes": [
+        {
+          "source_event_id": 30064771081,
+          "applied_tick": 7,
+          "rollback_due_tick": 13,
+          "family_name": "edge-forward-gate",
+          "target_kind": 2,
+          "target_index": 0,
+          "target_id": 1,
+          "pre_value": -1.5,
+          "post_value": -1.5451747179031372
+        }
+      ]
+    },
+    {
+      "panel": "reference",
+      "source_category": "reference-alignment-common-crossing",
+      "seed": 12307,
+      "subject_id": 1000000016,
+      "target_tick": 8,
+      "target_event_id": 34359738377,
+      "mode": "alignment-ablated",
+      "frozen_action_crossing": false,
+      "frozen_pressure_ratio": 0.8403385173993357,
+      "horizon_active_writes": [],
+      "extended_active_writes": [
+        {
+          "source_event_id": 17179869193,
+          "applied_tick": 4,
+          "rollback_due_tick": 10,
+          "family_name": "edge-forward-gate",
+          "target_kind": 2,
+          "target_index": 0,
+          "target_id": 1,
+          "pre_value": -1.5,
+          "post_value": -1.5444633960723877
+        }
+      ]
+    },
+    {
+      "panel": "reference",
+      "source_category": "reference-alignment-common-crossing",
+      "seed": 12307,
+      "subject_id": 1000000012,
+      "target_tick": 12,
+      "target_event_id": 51539607559,
+      "mode": "aligned",
+      "frozen_action_crossing": false,
+      "frozen_pressure_ratio": -0.057364513117582644,
+      "horizon_active_writes": [],
+      "extended_active_writes": [
+        {
+          "source_event_id": 34359738375,
+          "applied_tick": 8,
+          "rollback_due_tick": 14,
+          "family_name": "edge-forward-gate",
+          "target_kind": 2,
+          "target_index": 0,
+          "target_id": 1,
+          "pre_value": -1.5,
+          "post_value": -1.564189076423645
+        }
+      ]
+    },
+    {
+      "panel": "reference",
+      "source_category": "reference-alignment-common-crossing",
+      "seed": 12307,
+      "subject_id": 1000000012,
+      "target_tick": 12,
+      "target_event_id": 51539607559,
+      "mode": "alignment-ablated",
+      "frozen_action_crossing": false,
+      "frozen_pressure_ratio": 0.029029504145495384,
+      "horizon_active_writes": [],
+      "extended_active_writes": [
+        {
+          "source_event_id": 34359738375,
+          "applied_tick": 8,
+          "rollback_due_tick": 14,
+          "family_name": "edge-forward-gate",
+          "target_kind": 2,
+          "target_index": 0,
+          "target_id": 1,
+          "pre_value": -1.5,
+          "post_value": -1.470590353012085
+        }
+      ]
+    },
+    {
+      "panel": "reference",
+      "source_category": "reference-alignment-common-crossing",
+      "seed": 12307,
+      "subject_id": 1000000018,
+      "target_tick": 10,
+      "target_event_id": 42949672970,
+      "mode": "aligned",
+      "frozen_action_crossing": false,
+      "frozen_pressure_ratio": 0.00484674535762542,
+      "horizon_active_writes": [],
+      "extended_active_writes": [
+        {
+          "source_event_id": 25769803786,
+          "applied_tick": 6,
+          "rollback_due_tick": 12,
+          "family_name": "edge-forward-gate",
+          "target_kind": 2,
+          "target_index": 0,
+          "target_id": 1,
+          "pre_value": -1.5,
+          "post_value": -1.4619905948638916
+        }
+      ]
+    },
+    {
+      "panel": "reference",
+      "source_category": "reference-alignment-common-crossing",
+      "seed": 12307,
+      "subject_id": 1000000018,
+      "target_tick": 10,
+      "target_event_id": 42949672970,
+      "mode": "alignment-ablated",
+      "frozen_action_crossing": false,
+      "frozen_pressure_ratio": 0.0,
+      "horizon_active_writes": [],
+      "extended_active_writes": []
+    },
+    {
+      "panel": "reference",
+      "source_category": "reference-alignment-common-crossing",
+      "seed": 12307,
+      "subject_id": 1000000018,
+      "target_tick": 8,
+      "target_event_id": 34359738378,
+      "mode": "aligned",
+      "frozen_action_crossing": false,
+      "frozen_pressure_ratio": 0.0,
+      "horizon_active_writes": [
+        {
+          "source_event_id": 25769803786,
+          "applied_tick": 6,
+          "rollback_due_tick": 9,
+          "family_name": "edge-forward-gate",
+          "target_kind": 2,
+          "target_index": 0,
+          "target_id": 1,
+          "pre_value": -1.5,
+          "post_value": -1.4619905948638916
+        }
+      ],
+      "extended_active_writes": [
+        {
+          "source_event_id": 25769803786,
+          "applied_tick": 6,
+          "rollback_due_tick": 12,
+          "family_name": "edge-forward-gate",
+          "target_kind": 2,
+          "target_index": 0,
+          "target_id": 1,
+          "pre_value": -1.5,
+          "post_value": -1.4619905948638916
+        }
+      ]
+    },
+    {
+      "panel": "reference",
+      "source_category": "reference-alignment-common-crossing",
+      "seed": 12307,
+      "subject_id": 1000000018,
+      "target_tick": 8,
+      "target_event_id": 34359738378,
+      "mode": "alignment-ablated",
+      "frozen_action_crossing": false,
+      "frozen_pressure_ratio": 0.003561373667711389,
+      "horizon_active_writes": [],
+      "extended_active_writes": [
+        {
+          "source_event_id": 17179869194,
+          "applied_tick": 4,
+          "rollback_due_tick": 10,
+          "family_name": "edge-forward-gate",
+          "target_kind": 2,
+          "target_index": 0,
+          "target_id": 1,
+          "pre_value": -1.5,
+          "post_value": -1.4755529165267944
+        }
+      ]
+    },
+    {
+      "panel": "reference",
+      "source_category": "reference-alignment-differential-crossing",
+      "seed": 12308,
+      "subject_id": 1000000018,
+      "target_tick": 8,
+      "target_event_id": 34359738378,
+      "mode": "aligned",
+      "frozen_action_crossing": false,
+      "frozen_pressure_ratio": 0.0,
+      "horizon_active_writes": [
+        {
+          "source_event_id": 25769803786,
+          "applied_tick": 6,
+          "rollback_due_tick": 9,
+          "family_name": "edge-forward-gate",
+          "target_kind": 2,
+          "target_index": 0,
+          "target_id": 1,
+          "pre_value": -1.5,
+          "post_value": -1.5548187494277954
+        }
+      ],
+      "extended_active_writes": [
+        {
+          "source_event_id": 25769803786,
+          "applied_tick": 6,
+          "rollback_due_tick": 12,
+          "family_name": "edge-forward-gate",
+          "target_kind": 2,
+          "target_index": 0,
+          "target_id": 1,
+          "pre_value": -1.5,
+          "post_value": -1.5548187494277954
+        }
+      ]
+    },
+    {
+      "panel": "reference",
+      "source_category": "reference-alignment-differential-crossing",
+      "seed": 12308,
+      "subject_id": 1000000018,
+      "target_tick": 8,
+      "target_event_id": 34359738378,
+      "mode": "alignment-ablated",
+      "frozen_action_crossing": true,
+      "frozen_pressure_ratio": 1.0031062575016012,
+      "horizon_active_writes": [],
+      "extended_active_writes": [
+        {
+          "source_event_id": 17179869194,
+          "applied_tick": 4,
+          "rollback_due_tick": 10,
+          "family_name": "edge-forward-gate",
+          "target_kind": 2,
+          "target_index": 0,
+          "target_id": 1,
+          "pre_value": -1.5,
+          "post_value": -1.438093662261963
+        }
+      ]
+    },
+    {
+      "panel": "reference",
+      "source_category": "reference-alignment-differential-crossing",
+      "seed": 12308,
+      "subject_id": 1000000008,
+      "target_tick": 10,
+      "target_event_id": 42949672965,
+      "mode": "aligned",
+      "frozen_action_crossing": false,
+      "frozen_pressure_ratio": -0.01105265453350432,
+      "horizon_active_writes": [],
+      "extended_active_writes": [
+        {
+          "source_event_id": 30064771077,
+          "applied_tick": 7,
+          "rollback_due_tick": 13,
+          "family_name": "edge-forward-gate",
+          "target_kind": 2,
+          "target_index": 0,
+          "target_id": 1,
+          "pre_value": -1.5,
+          "post_value": -1.5490195751190186
+        }
+      ]
+    },
+    {
+      "panel": "reference",
+      "source_category": "reference-alignment-differential-crossing",
+      "seed": 12308,
+      "subject_id": 1000000008,
+      "target_tick": 10,
+      "target_event_id": 42949672965,
+      "mode": "alignment-ablated",
+      "frozen_action_crossing": false,
+      "frozen_pressure_ratio": 0.015198192662735973,
+      "horizon_active_writes": [],
+      "extended_active_writes": [
+        {
+          "source_event_id": 25769803781,
+          "applied_tick": 6,
+          "rollback_due_tick": 12,
+          "family_name": "edge-forward-gate",
+          "target_kind": 2,
+          "target_index": 0,
+          "target_id": 1,
+          "pre_value": -1.5,
+          "post_value": -1.4399737119674683
+        }
+      ]
+    },
+    {
+      "panel": "reference",
+      "source_category": "reference-alignment-differential-crossing",
+      "seed": 12308,
+      "subject_id": 1000000024,
+      "target_tick": 8,
+      "target_event_id": 34359738381,
+      "mode": "aligned",
+      "frozen_action_crossing": false,
+      "frozen_pressure_ratio": 0.010264409205880365,
+      "horizon_active_writes": [],
+      "extended_active_writes": [
+        {
+          "source_event_id": 17179869197,
+          "applied_tick": 4,
+          "rollback_due_tick": 10,
+          "family_name": "edge-forward-gate",
+          "target_kind": 2,
+          "target_index": 0,
+          "target_id": 1,
+          "pre_value": -1.5,
+          "post_value": -1.4298224449157715
+        }
+      ]
+    },
+    {
+      "panel": "reference",
+      "source_category": "reference-alignment-differential-crossing",
+      "seed": 12308,
+      "subject_id": 1000000024,
+      "target_tick": 8,
+      "target_event_id": 34359738381,
+      "mode": "alignment-ablated",
+      "frozen_action_crossing": false,
+      "frozen_pressure_ratio": 0.01338154546804324,
+      "horizon_active_writes": [],
+      "extended_active_writes": [
+        {
+          "source_event_id": 17179869197,
+          "applied_tick": 4,
+          "rollback_due_tick": 10,
+          "family_name": "edge-forward-gate",
+          "target_kind": 2,
+          "target_index": 0,
+          "target_id": 1,
+          "pre_value": -1.5,
+          "post_value": -1.4105290174484253
+        }
+      ]
+    },
+    {
+      "panel": "reference",
+      "source_category": "reference-alignment-differential-crossing",
+      "seed": 12308,
+      "subject_id": 1000000006,
+      "target_tick": 8,
+      "target_event_id": 34359738372,
+      "mode": "aligned",
+      "frozen_action_crossing": false,
+      "frozen_pressure_ratio": 0.0,
+      "horizon_active_writes": [],
+      "extended_active_writes": [
+        {
+          "source_event_id": 17179869188,
+          "applied_tick": 4,
+          "rollback_due_tick": 10,
+          "family_name": "edge-forward-gate",
+          "target_kind": 2,
+          "target_index": 0,
+          "target_id": 1,
+          "pre_value": -1.5,
+          "post_value": -1.5867953300476074
+        }
+      ]
+    },
+    {
+      "panel": "reference",
+      "source_category": "reference-alignment-differential-crossing",
+      "seed": 12308,
+      "subject_id": 1000000006,
+      "target_tick": 8,
+      "target_event_id": 34359738372,
+      "mode": "alignment-ablated",
+      "frozen_action_crossing": false,
+      "frozen_pressure_ratio": 0.0,
+      "horizon_active_writes": [],
+      "extended_active_writes": [
+        {
+          "source_event_id": 17179869188,
+          "applied_tick": 4,
+          "rollback_due_tick": 10,
+          "family_name": "edge-forward-gate",
+          "target_kind": 2,
+          "target_index": 0,
+          "target_id": 1,
+          "pre_value": -1.5,
+          "post_value": -1.4206403493881226
+        }
+      ]
+    },
+    {
+      "panel": "reference",
+      "source_category": "reference-alignment-differential-crossing",
+      "seed": 12308,
+      "subject_id": 1000000008,
+      "target_tick": 12,
+      "target_event_id": 51539607557,
+      "mode": "aligned",
+      "frozen_action_crossing": false,
+      "frozen_pressure_ratio": 0.0,
+      "horizon_active_writes": [],
+      "extended_active_writes": [
+        {
+          "source_event_id": 30064771077,
+          "applied_tick": 7,
+          "rollback_due_tick": 13,
+          "family_name": "edge-forward-gate",
+          "target_kind": 2,
+          "target_index": 0,
+          "target_id": 1,
+          "pre_value": -1.5,
+          "post_value": -1.5490195751190186
+        }
+      ]
+    },
+    {
+      "panel": "reference",
+      "source_category": "reference-alignment-differential-crossing",
+      "seed": 12308,
+      "subject_id": 1000000008,
+      "target_tick": 12,
+      "target_event_id": 51539607557,
+      "mode": "alignment-ablated",
+      "frozen_action_crossing": false,
+      "frozen_pressure_ratio": 0.0,
+      "horizon_active_writes": [],
+      "extended_active_writes": []
+    },
+    {
+      "panel": "replication",
+      "source_category": "replication-highest-opportunity-noncrossing",
+      "seed": 12401,
+      "subject_id": 1000000006,
+      "target_tick": 10,
+      "target_event_id": 42949672964,
+      "mode": "aligned",
+      "frozen_action_crossing": false,
+      "frozen_pressure_ratio": 0.10231747125190431,
+      "horizon_active_writes": [],
+      "extended_active_writes": [
+        {
+          "source_event_id": 25769803780,
+          "applied_tick": 6,
+          "rollback_due_tick": 12,
+          "family_name": "edge-forward-gate",
+          "target_kind": 2,
+          "target_index": 0,
+          "target_id": 1,
+          "pre_value": -1.5,
+          "post_value": -1.5062930583953857
+        }
+      ]
+    },
+    {
+      "panel": "replication",
+      "source_category": "replication-highest-opportunity-noncrossing",
+      "seed": 12401,
+      "subject_id": 1000000006,
+      "target_tick": 10,
+      "target_event_id": 42949672964,
+      "mode": "alignment-ablated",
+      "frozen_action_crossing": false,
+      "frozen_pressure_ratio": 0.688481985025035,
+      "horizon_active_writes": [],
+      "extended_active_writes": [
+        {
+          "source_event_id": 25769803780,
+          "applied_tick": 6,
+          "rollback_due_tick": 12,
+          "family_name": "edge-forward-gate",
+          "target_kind": 2,
+          "target_index": 0,
+          "target_id": 1,
+          "pre_value": -1.5,
+          "post_value": -1.5439051389694214
+        }
+      ]
+    },
+    {
+      "panel": "replication",
+      "source_category": "replication-highest-opportunity-noncrossing",
+      "seed": 12401,
+      "subject_id": 1000000008,
+      "target_tick": 12,
+      "target_event_id": 51539607557,
+      "mode": "aligned",
+      "frozen_action_crossing": false,
+      "frozen_pressure_ratio": 0.0,
+      "horizon_active_writes": [],
+      "extended_active_writes": []
+    },
+    {
+      "panel": "replication",
+      "source_category": "replication-highest-opportunity-noncrossing",
+      "seed": 12401,
+      "subject_id": 1000000008,
+      "target_tick": 12,
+      "target_event_id": 51539607557,
+      "mode": "alignment-ablated",
+      "frozen_action_crossing": false,
+      "frozen_pressure_ratio": 0.02363192541735569,
+      "horizon_active_writes": [],
+      "extended_active_writes": [
+        {
+          "source_event_id": 30064771077,
+          "applied_tick": 7,
+          "rollback_due_tick": 13,
+          "family_name": "edge-forward-gate",
+          "target_kind": 2,
+          "target_index": 0,
+          "target_id": 1,
+          "pre_value": -1.5,
+          "post_value": -1.4731966257095337
+        }
+      ]
+    },
+    {
+      "panel": "replication",
+      "source_category": "replication-highest-opportunity-noncrossing",
+      "seed": 12401,
+      "subject_id": 1000000028,
+      "target_tick": 8,
+      "target_event_id": 34359738383,
+      "mode": "aligned",
+      "frozen_action_crossing": false,
+      "frozen_pressure_ratio": 0.006447450451990044,
+      "horizon_active_writes": [],
+      "extended_active_writes": [
+        {
+          "source_event_id": 17179869199,
+          "applied_tick": 4,
+          "rollback_due_tick": 10,
+          "family_name": "edge-forward-gate",
+          "target_kind": 2,
+          "target_index": 0,
+          "target_id": 1,
+          "pre_value": -1.5,
+          "post_value": -1.4557231664657593
+        }
+      ]
+    },
+    {
+      "panel": "replication",
+      "source_category": "replication-highest-opportunity-noncrossing",
+      "seed": 12401,
+      "subject_id": 1000000028,
+      "target_tick": 8,
+      "target_event_id": 34359738383,
+      "mode": "alignment-ablated",
+      "frozen_action_crossing": false,
+      "frozen_pressure_ratio": 0.009551630627185328,
+      "horizon_active_writes": [],
+      "extended_active_writes": [
+        {
+          "source_event_id": 17179869199,
+          "applied_tick": 4,
+          "rollback_due_tick": 10,
+          "family_name": "edge-forward-gate",
+          "target_kind": 2,
+          "target_index": 0,
+          "target_id": 1,
+          "pre_value": -1.5,
+          "post_value": -1.4358776807785034
+        }
+      ]
+    },
+    {
+      "panel": "replication",
+      "source_category": "replication-highest-opportunity-noncrossing",
+      "seed": 12401,
+      "subject_id": 1000000008,
+      "target_tick": 10,
+      "target_event_id": 42949672965,
+      "mode": "aligned",
+      "frozen_action_crossing": false,
+      "frozen_pressure_ratio": -0.0011685661760145415,
+      "horizon_active_writes": [],
+      "extended_active_writes": [
+        {
+          "source_event_id": 25769803781,
+          "applied_tick": 6,
+          "rollback_due_tick": 12,
+          "family_name": "edge-forward-gate",
+          "target_kind": 2,
+          "target_index": 0,
+          "target_id": 1,
+          "pre_value": -1.5,
+          "post_value": -1.505221962928772
+        }
+      ]
+    },
+    {
+      "panel": "replication",
+      "source_category": "replication-highest-opportunity-noncrossing",
+      "seed": 12401,
+      "subject_id": 1000000008,
+      "target_tick": 10,
+      "target_event_id": 42949672965,
+      "mode": "alignment-ablated",
+      "frozen_action_crossing": false,
+      "frozen_pressure_ratio": 0.0062128182938993165,
+      "horizon_active_writes": [],
+      "extended_active_writes": [
+        {
+          "source_event_id": 30064771077,
+          "applied_tick": 7,
+          "rollback_due_tick": 13,
+          "family_name": "edge-forward-gate",
+          "target_kind": 2,
+          "target_index": 0,
+          "target_id": 1,
+          "pre_value": -1.5,
+          "post_value": -1.4731966257095337
+        }
+      ]
+    },
+    {
+      "panel": "replication",
+      "source_category": "replication-highest-opportunity-noncrossing",
+      "seed": 12401,
+      "subject_id": 1000000016,
+      "target_tick": 8,
+      "target_event_id": 34359738377,
+      "mode": "aligned",
+      "frozen_action_crossing": false,
+      "frozen_pressure_ratio": -0.005153984034038488,
+      "horizon_active_writes": [],
+      "extended_active_writes": [
+        {
+          "source_event_id": 17179869193,
+          "applied_tick": 4,
+          "rollback_due_tick": 10,
+          "family_name": "edge-forward-gate",
+          "target_kind": 2,
+          "target_index": 0,
+          "target_id": 1,
+          "pre_value": -1.5,
+          "post_value": -1.522593379020691
+        }
+      ]
+    },
+    {
+      "panel": "replication",
+      "source_category": "replication-highest-opportunity-noncrossing",
+      "seed": 12401,
+      "subject_id": 1000000016,
+      "target_tick": 8,
+      "target_event_id": 34359738377,
+      "mode": "alignment-ablated",
+      "frozen_action_crossing": false,
+      "frozen_pressure_ratio": 0.0,
+      "horizon_active_writes": [
+        {
+          "source_event_id": 25769803785,
+          "applied_tick": 6,
+          "rollback_due_tick": 9,
+          "family_name": "edge-forward-gate",
+          "target_kind": 2,
+          "target_index": 0,
+          "target_id": 1,
+          "pre_value": -1.5,
+          "post_value": -1.5625059604644775
+        }
+      ],
+      "extended_active_writes": [
+        {
+          "source_event_id": 25769803785,
+          "applied_tick": 6,
+          "rollback_due_tick": 12,
+          "family_name": "edge-forward-gate",
+          "target_kind": 2,
+          "target_index": 0,
+          "target_id": 1,
+          "pre_value": -1.5,
+          "post_value": -1.5625059604644775
+        }
+      ]
+    }
+  ],
+  "target_mode_event_count": 40,
+  "selection_changed_after_sg09_observation": false,
+  "value_semantics": null,
+  "registry_sha256": "936d758327d9eb228d442123af96748afeda38b2da0dc5581ee57692b1a1968f"
+}

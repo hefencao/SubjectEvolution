@@ -1,0 +1,24 @@
+{
+  "schema": "se-study-definition-v1",
+  "study_id": "d1z_subject_vm_sg09_proposal_formation_v1",
+  "title": "Subject VM SG-09 upstream temporary-write proposal formation audit",
+  "status": "formal-read-only-proposal-chain-audit",
+  "scientific_stage": "subject-vm-sg09-proposal-formation",
+  "integration_disposition": "hold",
+  "validation_profile": "scoped",
+  "authorization": {
+    "source_seeds": [12305, 12307, 12308, 12401],
+    "source_ticks": 2,
+    "branch_horizon_ticks": 11,
+    "conditions": {"horizon-control": 3, "extended-exposure": 6},
+    "alignment_modes": ["aligned", "alignment-ablated"],
+    "roles": ["read-only-control", "guarded-live"],
+    "frozen_target_mode_event_count": 40,
+    "runtime_hook": false,
+    "runtime_semantics_change": false,
+    "proposal_or_write_rule_change": false,
+    "random_stream_change": false,
+    "keep_or_revert_claim": false,
+    "value_or_fitness_claim": false
+  }
+}

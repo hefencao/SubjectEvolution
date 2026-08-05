@@ -1,0 +1,19 @@
+schema = "se-study-workflow-v1"
+study_id = "d1z_subject_vm_sg09_proposal_formation_v1"
+title = "SG-09 upstream temporary-write proposal formation audit"
+integration_disposition = "hold"
+validation_profile = "scoped"
+
+[parameters.target_registry]
+type = "path"
+default = "protocols/targets/subject_vm_sg09_proposal_formation_targets_v1.json"
+
+[parameters.analysis_root]
+type = "path"
+default = "analyses/d1z_subject_vm_sg09_proposal_formation_v1/final"
+
+[steps.run]
+command = ["python", "-m", "se.experiments.subject_vm_sg09_proposal_formation", "--target-registry", "{target_registry}", "--output", "{analysis_root}/study", "--max-workers", "4", "--overwrite"]
+
+[steps.assess]
+command = ["python", "-m", "se.analysis.subject_vm_sg09_proposal_formation", "--study-report", "{analysis_root}/study/study_report.json", "--target-registry", "{target_registry}", "--output", "{analysis_root}/sg09_proposal_formation.json", "--summary-output", "{analysis_root}/summary.md"]
