@@ -105,6 +105,10 @@ def test_exploration_is_held_outside_main_until_explicit_promotion() -> None:
     assert "PROJECT_ARCHIVE_HANDOFF.json" in governance
     assert "EXPLORATION_HISTORY/history.bundle" in governance
     assert "record 只负责索引" in governance
+    assert "promotion handoff" in governance
+    assert "promotion.patch" in governance
+    assert "promotion.bundle" in governance
+    assert "se-promotion-handoff verify" in governance
     assert "main 版本只在 `PROMOTE` 后更新" in profiles
     assert "snapshot 不是 release" in governance
 

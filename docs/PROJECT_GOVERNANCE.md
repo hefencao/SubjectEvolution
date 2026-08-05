@@ -229,8 +229,54 @@ release project archive 与 exploration snapshot 不是同一种工件：
 | cumulative binary patch | 从等价 baseline 恢复最终树 | 不含 | 不保留 | 不支持提交边界 |
 | format-patch series | 在线性历史上重建逐提交 diff 与消息 | 不含对象库 | 重建后变化 | 有限支持 |
 | self-contained Git bundle | 恢复原 branch、commit graph 与对象 | 包含 | 保留 | 完整支持 |
+| promotion handoff | 绑定 promotion tree 与原探索/正式提交历史 | 内嵌两个历史载荷 | 两侧均保留 | 完整支持 |
 
 因此 release archive 中没有 `.git` 是正常且必要的：不得把本地 remote、reflog、对象垃圾、凭据配置和操作员历史打进发布包。但该 archive 必须写入 `PROJECT_ARCHIVE_HANDOFF.json`，明确声明它不是 branch-history transport。
+
+### 13.5 Promotion patch 与完整历史绑定
+
+`git diff`/patch 天生只保存 tree delta，不能保存 branch ref、commit graph、原 commit SHA、作者和提交消息。凡 promotion 来源于探索分支，patch 不得单独作为完整交付；必须生成 promotion handoff：
+
+```text
+promotion-handoff.zip
+├── PROMOTION_HANDOFF.json
+├── artifacts/promotion.patch
+├── artifacts/promotion.bundle
+├── artifacts/exploration_snapshot.zip
+└── VERIFY.md
+```
+
+其中：
+
+- `promotion.patch` 只负责 baseline tree → accepted promotion tree；
+- `promotion.bundle` 保存正式 promotion commit 的原 SHA 与提交边界；
+- `exploration_snapshot.zip` 保存原探索 branch、完整 commit graph 与原 SHA；
+- `PROMOTION_HANDOFF.json` 绑定 selected exploration commits、promotion commits、两侧 tree、promotion mode、tree relation 和全部 checksum。
+
+标准命令：
+
+```bash
+se-promotion-handoff pack \
+  --project . \
+  --baseline-ref <main-baseline> \
+  --promotion-ref main \
+  --exploration-snapshot <snapshot.zip> \
+  --selected-commit <sha-1> \
+  --selected-commit <sha-2> \
+  --promotion-mode squash-selected \
+  --tree-relation exact \
+  --rationale "accepted evidence/tooling" \
+  --output <promotion-handoff.zip>
+
+se-promotion-handoff verify --handoff <promotion-handoff.zip>
+
+se-promotion-handoff restore \
+  --handoff <promotion-handoff.zip> \
+  --promotion-clone-to <promotion-repo> \
+  --exploration-clone-to <exploration-repo>
+```
+
+verifier 必须从内嵌 promotion bundle checkout baseline，实际应用 patch，并比较重建 tree；同时验证嵌套 exploration snapshot 的 commit graph、selected commit 顺序和 checksum。只有该完整 handoff 可称为 promotion history handoff。单独 patch 只能称为 tree migration artifact。
 
 portable exploration snapshot 必须包含：
 

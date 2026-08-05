@@ -35,6 +35,7 @@ _INTEGRATION_CONTRACT_TESTS = (
     "tests/test_study_command_scripts.py",
     "tests/test_workspace_command.py",
     "tests/test_project_archive.py",
+    "tests/test_promotion_handoff.py",
 )
 
 

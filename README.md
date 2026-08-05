@@ -17,6 +17,7 @@ v0.193.0 补齐探索历史的跨机器传输：release project archive 继续�
 - ThoughtEvent、思维链与语言研究合同：[`docs/THOUGHT_EVENT_LANGUAGE_COGNITION.md`](docs/THOUGHT_EVENT_LANGUAGE_COGNITION.md)
 - 仓库代理规则：[`AGENTS.md`](AGENTS.md)
 - 探索晋升与分级验证：[`docs/WORKFLOW_PROFILES.md`](docs/WORKFLOW_PROFILES.md)
+- Promotion patch 与完整探索历史绑定：`se-promotion-handoff pack/verify/restore`；patch 不是 commit-history transport。
 
 ## 当前科学前沿
 

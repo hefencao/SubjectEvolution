@@ -119,6 +119,8 @@ git commit -m "[TYPE] scope: promote accepted change"
 
 多提交探索的 promotion 必须基于可访问的 Git 对象：优先从 exploration snapshot 的 bundle fetch 到权威 main checkout，再按记录顺序挑拣选定非 merge commits。含 merge 的分支默认先清理或重做；只有 release project archive 时不能使用旧 SHA 直接 cherry-pick。
 
+Promotion 完成后，若交付 patch，必须同时运行 `se-promotion-handoff pack`，把该 patch 与 promotion bundle、原 exploration snapshot、selected commits 和 tree relation 绑定。不得把单独 patch 描述为完整探索分支记录；验证使用 `se-promotion-handoff verify`，跨机器恢复使用 `se-promotion-handoff restore`。
+
 ## 6. 用户本地长跑
 
 短程机制、可达性、拒绝门和输出 schema 应优先在当前环境完成。需要更大 population、更多 seed 或更长 horizon 时，可以冻结本地运行配置与导入合同，由用户本地执行后上传结果。是否本地运行与是否进入 main、是否全量测试相互独立。
