@@ -1,16 +1,17 @@
 # SubjectEvolution 当前项目状态
 
-版本：**0.191.0**
+版本：**0.192.0**
 
 ## 当前迭代身份
 
-- 进度类型：**`[PARAM-EXP]` 参数实验**
-- Git 标题：**`[PARAM-EXP] subject-vm: qualify bounded REPRODUCE-row dose and exposure panel`**
-- Git 分支：**`param-exp/thought-event-t28-dose-exposure-panel`**
-- 工作流档位：**`SCIENTIFIC-FREEZE` + `RELEASE-HANDOFF`**
-- 当前冻结科学前沿：**Stage 3C-42**
-- 当前完成边界：**T28 L2=0.08～0.40 面板全部健康且控制精确，但最高仅 2/6 source 跨越 sampled action/world trajectory**
-- 下一项项目边界：**T29 exact categorical draw margin and bounded crossing feasibility audit**
+- 进度类型：**`[ENGINEERING]` 工作流与验证治理**
+- Git 标题：**`[ENGINEERING] workflow: separate exploration retention from main promotion`**
+- Git 分支：**`engineering/exploration-promotion-validation`**
+- 集成处置：**`PROMOTE`**（新增可复用 workspace/validation/snapshot 工具）
+- 验证等级：**`INTEGRATION`；版本交付时使用 `RELEASE`**
+- 当前冻结科学前沿：**Stage 3C-42；T28 结果不变**
+- 当前完成边界：**探索默认 HOLD、项目外记录、延迟挑拣晋升与六级验证合同**
+- 下一项科学边界：**T29 exact categorical draw margin and bounded crossing feasibility audit（治理完成后恢复）**
 
 ## 类型化任务进度树
 
@@ -34,7 +35,7 @@ SubjectEvolution
 │   ├── [DONE] T15～T18：物理成本尺度校准与跨面板资格
 │   ├── [FROZEN] 跨面板安全尺度 `0.0000078125`；失败上界 `0.000015625`
 │   ├── [DONE] T28：冻结五点有界剂量/暴露面板，无合格 bridge 剂量
-│   └── [NEXT] T29：exact categorical draw margin 与 bounded crossing feasibility 审计
+│   └── [PARKED] T29：治理切换后以 HOLD + PARAMETER/SCOPED 继续，不自动进入 main
 ├── [EVOLVE-ENV] 环境/底物演化代码
 │   ├── [PARKED] 持续多压力环境
 │   └── [OPEN] 非对称可观测与因子化语言资格环境
@@ -45,10 +46,19 @@ SubjectEvolution
 ├── [ENGINEERING] 运行时、工具、测试与打包
 │   ├── [DONE] 完整 masked action probability 的 study-only 只读重建
 │   ├── [DONE] beginning/policy-time eligibility 分离
-│   └── [DONE] lineage/state/common-support 精确分解恒等式
+│   ├── [DONE] lineage/state/common-support 精确分解恒等式
+│   ├── [DONE] `se-validate` 六级验证计划与机器可读报告
+│   └── [DONE] 项目外 exploration record 与非 release branch snapshot
 └── [DOC-GOV] 文档治理
-    └── [DONE] T28 全面板失败边界与 T29 draw-margin 审计授权冻结
+    ├── [DONE] T28 全面板失败边界与 T29 draw-margin 审计授权冻结
+    └── [DONE] HOLD/PROMOTE/ARCHIVE、延迟挑拣与 main 晋升门
 ```
+
+## 探索与 main 晋升边界
+
+后续 `[PARAM-EXP]` 和 `[BRANCH-EXP]` 默认使用 `HOLD`：允许在分支上连续提交、冻结项目外证据并生成 exploration snapshot，但不改 main 版本、不写 CHANGELOG、不整体 merge，也不自动执行全量测试。没有重要证据、复用工具、正式默认参数或真实修复时，分支记录为 `HOLD/ARCHIVE`。
+
+需要晋升时，从 main 新建 `promote/<scope>`，只挑拣或重新实现被接受的提交，再按最终影响选择 `SCOPED/INTEGRATION/FULL/RELEASE`。main 提交按被接受的机制或证据组织，不按每轮参数探索组织。
 
 ## T24 冻结边界
 

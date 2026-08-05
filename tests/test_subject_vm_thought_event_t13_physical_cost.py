@@ -21,7 +21,7 @@ def test_t13_three_seed_physical_cost_smoke(tmp_path: Path) -> None:
         tmp_path / "study" / "study_report.json",
         output=tmp_path / "assessment.json",
     )
-    assert report["project_version"] == "0.191.0"
+    assert report["project_version"] == "0.192.0"
     assert result["passed"] is True
     assert result["mechanism_contract"]["ordinary_energy_settlement_used"] is True
     assert result["mechanism_contract"]["structure_plus_operation_additivity_exact"] is True

@@ -1,76 +1,120 @@
 # 工作流档位
 
-本文档规定验证、打包和交付的深度。`AGENTS.md` 规定仓库级不变量，并要求先选择档位；但它不会强制所有修改都执行最大档位。
+本文档把“是否进入 main”“验证多深”“是否冻结科学结果”“是否生成交付物”拆成独立选择。实验轮次、分支存在或结果包生成都不会自动触发完整测试和 release。
 
-## 1. 档位选择
+## 1. 先选择集成处置
 
-| 档位 | 适用情形 | 必要输出 |
+| 处置 | 默认适用 | 版本与 main |
 |---|---|---|
-| `SCOPED-FIX` | 不冻结科学结论的小型文档、测试或局部代码修复 | 变更范围检查和简明变更记录 |
-| `STANDARD-CODE` | 跨模块或公共 CLI 的产品、运行时或工具修改 | 定向测试、受影响集成测试、配置与导入检查 |
-| `SCIENTIFIC-FREEZE` | 执行预注册实验并冻结结果 | 完整研究链、证据完整性、可复现性、冻结结果台账 |
-| `RELEASE-HANDOFF` | 交付版本化项目包和补丁 | 发布验证、补丁重放、干净归档、哈希和 Git 交接命令 |
+| `HOLD` | 参数探索、竞争分支、尚未形成重要证据的正式/非正式实验 | 不升 main 版本，不写 CHANGELOG，不给 merge/tag |
+| `PROMOTE` | 可复用工具、重要证据、被选默认参数、真实修复 | 从 main 新建 `promote/<scope>`，挑拣或重做 |
+| `ARCHIVE` | 已终止方向、无状态变化的负结果、一次性诊断 | 只保留项目外 record/evidence/snapshot |
 
-档位可以组合。正式科学版本通常同时使用 `SCIENTIFIC-FREEZE` 与 `RELEASE-HANDOFF`；小型本地修复可以只使用 `SCOPED-FIX`。
+`[PARAM-EXP]` 和 `[BRANCH-EXP]` 默认是 `HOLD`。科学结果可以冻结在项目外证据包中而不进入 main。main 版本只在 `PROMOTE` 后更新。
 
-项目目前不会自动判断操作员是否准备在本地自行完成打包。在该规则明确前，应记录本轮选择的档位，不得凭猜测强制或取消交付。
+## 2. 验证等级
 
-## 2. 局部修复（`SCOPED-FIX`）
+| 等级 | 适用范围 | 必要验证 | 默认不要求 |
+|---|---|---|---|
+| `DOCS` | 只改活动文档、治理规则、说明 | 版本一致性、文档治理测试 | 模块测试、全量分片、parity |
+| `PARAMETER` | 参数、配置、study 定义、局部 analysis 或结果 fixture；共享运行时不变 | 明确列出的 study/analysis 测试、版本检查；纯数据变化可显式 `--allow-no-tests` | 全量分片、checkpoint 全链、release |
+| `SCOPED` | 局部代码、测试、CLI 子命令，影响边界清晰 | 直接测试 + 文档/版本合同 | 全量分片、parity、重放 |
+| `INTEGRATION` | 跨模块接口、共享工具、workspace、workflow、公共 CLI | 直接测试 + 受影响合同/归档/workspace 集成测试 | 默认不跑全部科学测试 |
+| `FULL` | 共享 runtime、checkpoint/config schema、广泛公共接口，或 promotion 审查要求 | 全部 deterministic test shards | distribution/replay 可另选 |
+| `RELEASE` | main 版本发布前的源码与 distribution 验证 | `FULL` + parity + portable docs + distribution audit | patch replay 与归档属于 `RELEASE-HANDOFF` |
 
-必须执行：
+标准命令：
 
-1. 声明类型化 Git 标题和分支；
-2. 检查变更直接影响的调用者、测试和文档合同；
-3. 执行覆盖该边界的定向测试或静态检查；
-4. 只有当前合同确实变化时才更新活动文档；
-5. 提供分支和提交命令。
+```bash
+se-validate --profile docs
+se-validate --profile parameter --test tests/test_specific_study.py
+se-validate --profile scoped --test tests/test_changed_module.py
+se-validate --profile integration --test tests/test_changed_interface.py
+se-validate --profile full
+se-validate --profile release
+```
 
-默认不要求：
+`parameter/scoped/integration` 必须显式列出直接测试；只有纯参数、纯配置或纯结果数据且没有可执行逻辑变化时，`parameter --allow-no-tests` 才合法。验证报告必须记录所选等级和实际命令，不得声称未执行的等级已经通过。
 
-- 全量测试分片；
-- Conda editable 验证；
-- parity；
-- 补丁重放；
-- 干净归档；
-- release tag。
+## 3. 何时必须升级验证
 
-若修改公共命令、package entry point、配置 schema、checkpoint 格式或共享运行时行为，应升级为 `STANDARD-CODE`。
+以下变化至少使用 `INTEGRATION`：
 
-## 3. 标准代码变更（`STANDARD-CODE`）
+- console entry、workspace 命令、study workflow renderer；
+- 项目归档、证据包、补丁或配置身份工具；
+- 多模块公共接口；
+- active governance schema。
 
-包含 `SCOPED-FIX` 的全部步骤，并增加：
+以下变化必须使用 `FULL`：
 
-1. console entry、依赖、包结构或 `pyproject.toml` 变化时执行 `make conda-sync`；
-2. 执行目标模块测试及所有直接受影响的集成/合同测试；
-3. 验证受影响的配置、导入和 entry-point 所有权；
-4. 若变更涉及仓库广泛依赖的共享基础设施，执行 `make test` 或相关完整分片；
-5. 记录仍然存在的真实错误。
+- `src/se/runtime` 的共享执行语义；
+- checkpoint、entity identity、random-stream 或 config schema；
+- 会使大量历史 fixture 失效的公共机制；
+- promotion 分支整合多个探索提交且无法用受影响合同覆盖。
 
-标准代码变更无需自动重跑科学研究；只有可执行科学合同变化或冻结证据失效时才需要重跑。
+以下变化不应自动使用 `FULL`：
 
-## 4. 科学结果冻结（`SCIENTIFIC-FREEZE`）
+- 只调参数或 seed panel；
+- 只新增一个 branch-local study/assessment；
+- 结果为前置门失败且未改变共享代码；
+- 只更新正式 fixture、决策协议和单轮说明；
+- exploration snapshot 或项目外 evidence 打包。
 
-必须执行：
+## 4. 代码与科学档位
 
-1. 预注册操纵、对照、成本、lineage 和拒绝门；
-2. 完整执行声明的 source panel，不得自适应修改 seed、阈值、horizon 或 exposure；
-3. 执行证据完整性和组件可复现性评估；
-4. 区分前置资格失败与下游假设失败；
-5. 在 `docs/results/` 中仅汇总一次完整运行链；
-6. 更新当前状态树和活动科学问题，但不得把完整结果叙事复制到 Architecture；
-7. 执行 study workflow 定义的完整科学验证命令。
+### `SCOPED-FIX`
 
-## 5. 版本交付（`RELEASE-HANDOFF`）
+使用 `DOCS` 或 `SCOPED`。适合小型文档、测试和局部修复。
 
-仅在版本化交付时要求：
+### `STANDARD-CODE`
 
-1. 先完成所选代码或科学档位；
-2. 执行 release-freshness 和隔离 distribution 检查；
-3. 生成包含新增文件与二进制文件的完整补丁；
-4. 在精确基线上重放补丁，并逐文件比较结果树；
-5. 创建排除工作区设置和生成产物的干净归档；
-6. 验证归档、清单和交付物哈希；
-7. 提供实际分支、补丁应用、提交、fast-forward 合并和 annotated tag 命令；
-8. 默认只交付项目包、基线到当前版本的补丁以及一个证据/结果包，除非用户明确要求其他集合。
+使用 `SCOPED` 或 `INTEGRATION`；只有触发共享运行时/身份边界时升级 `FULL`。
 
-例行通过项保留在文件中，不在聊天中展开。聊天只报告仍然存在的真实非 GPU 错误。
+### `SCIENTIFIC-FREEZE`
+
+要求完整执行预注册 source panel、证据完整性和正式 assessment，但**不自动要求 main 晋升、版本升级或全仓测试**。如果研究只改变 branch-local study/analysis，可使用 `PARAMETER` 或 `SCOPED`；若修改共享运行时，则按影响升级。
+
+### `EXPLORATION-HANDOFF`
+
+用于继续下一轮或交给本地运行：
+
+1. 写 `se-workspace exploration-record`；
+2. 保存结果包、patch 或 branch commit；
+3. 可用 `scripts/package_exploration_snapshot.py` 生成 snapshot；
+4. 不改 main 版本、不写 CHANGELOG、不要求 patch replay；
+5. 最终回复不给 main merge/tag 命令。
+
+### `RELEASE-HANDOFF`
+
+只用于 `PROMOTE` 后的 main 版本交付：执行 `RELEASE` 验证、补丁重放、干净归档、哈希和 merge/tag 交接。
+
+## 5. 探索记录和晋升
+
+默认记录命令：
+
+```bash
+se-workspace exploration-record \
+  --task-type PARAM-EXP \
+  --title "[PARAM-EXP] scope: summary" \
+  --disposition hold \
+  --outcome negative-no-status-change \
+  --reason "no authoritative status change; retain evidence for later comparison" \
+  --evidence "$(se-workspace path result)/<bundle>.zip" \
+  --validation-profile parameter
+```
+
+晋升时：
+
+```bash
+git switch main
+git switch -c promote/<scope>
+git cherry-pick -n <selected-commit...>
+# 清理探索胶水并补正式合同
+git commit -m "[TYPE] scope: promote accepted change"
+```
+
+不得整体 merge 参数探索分支。晋升验证由最终改动影响范围决定，而不是沿用探索分支曾经执行过的最大测试。
+
+## 6. 用户本地长跑
+
+短程机制、可达性、拒绝门和输出 schema 应优先在当前环境完成。需要更大 population、更多 seed 或更长 horizon 时，可以冻结本地运行配置与导入合同，由用户本地执行后上传结果。是否本地运行与是否进入 main、是否全量测试相互独立。

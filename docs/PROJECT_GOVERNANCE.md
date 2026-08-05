@@ -14,7 +14,7 @@
 
 意外结果不自动意味着要改机制。前置资格失败也不等于下游假设失败。
 
-## 2. 类型化工作与分支纪律
+## 2. 类型化工作、分支纪律与 main 晋升
 
 每项修改必须有且只有一个主要类型和 Git 标题：
 
@@ -24,7 +24,18 @@
 
 主线科学实验、替代分支实验、参数探索、环境演化代码、主体能力演化代码、工程修改、文档治理和发布组装是不同工作类别。改变环境或可演化主体能力的代码，不能隐藏在普通实验标签中。
 
-竞争实验和参数探索必须使用独立分支，除非记录了明确例外原因。探索工作不得无声改写已冻结的主线协议。
+竞争实验和参数探索必须使用独立分支。其默认集成处置为 `HOLD`，不是“完成后合并”。探索分支可以包含多个递进提交、失败尝试和临时诊断，但这些提交默认只属于探索历史。
+
+main 只接收经过明确晋升审查的内容。允许晋升的基础包括：
+
+- 可复用机制、审计工具或共享工程能力；
+- 改变权威科学状态、关闭或打开活动问题的重要证据；
+- 被正式选定的默认参数、配置或协议；
+- 真实 bug、兼容、数据完整性、架构或治理修复。
+
+没有状态变化的参数失败、重复零结果、未选中的候选、一次性运行胶水和仅用于定位的临时输出不得整体进入 main。即使它们有正式结果包，也可以只保留在项目外 evidence 和 exploration snapshot 中。
+
+晋升时必须从 main 新建 `promote/<scope>`，挑拣或干净重做必要提交。不得整体 merge 探索分支；不得以“保持分支历史”为理由把无关参数点和失败尝试带入 main。
 
 ## 3. 遗传或社会推断前的环境成熟度
 
@@ -159,11 +170,51 @@ workflow 必须记录前置门、source panel、branch plan、assessment、打�
 
 ## 12. 工作流深度与交接
 
-验证与交付深度由 `docs/WORKFLOW_PROFILES.md` 选择：
+验证等级与交付类型由 `docs/WORKFLOW_PROFILES.md` 选择：
 
-- `SCOPED-FIX`：局部修复；
-- `STANDARD-CODE`：共享代码或公共接口变化；
-- `SCIENTIFIC-FREEZE`：正式实验执行和结果冻结；
-- `RELEASE-HANDOFF`：归档、补丁、重放和可迁移性证据。
+- `DOCS/PARAMETER/SCOPED/INTEGRATION/FULL/RELEASE` 描述验证深度；
+- `SCOPED-FIX/STANDARD-CODE/SCIENTIFIC-FREEZE` 描述工作性质；
+- `EXPLORATION-HANDOFF` 用于 `HOLD/ARCHIVE` 分支继续、外部运行或证据保存；
+- `RELEASE-HANDOFF` 只用于 `PROMOTE` 后的 main 版本归档、补丁重放和可迁移性证据。
 
-例行通过项写入证据文件。聊天只报告仍然存在的真实非 GPU 错误、科学结论和用户要求的交接命令。
+正式科学冻结不自动要求 `FULL`，探索 snapshot 不自动要求版本升级。例行通过项写入证据文件；聊天只报告仍然存在的真实非 GPU 错误、科学结论和用户要求的交接命令。
+
+## 13. 探索保留、外部记录与延迟晋升
+
+### 13.1 三种集成处置
+
+| 处置 | 含义 | main 行为 |
+|---|---|---|
+| `HOLD` | 结果尚未达到晋升门，后续可能继续或与其他探索组合 | 不合并、不升版本、不写 CHANGELOG |
+| `PROMOTE` | 已满足至少一项晋升基础 | 从 main 建 promotion 分支，挑拣或重做 |
+| `ARCHIVE` | 当前方向终止，但需保存证据和可追溯代码 | 不合并；保留项目外 record、patch、snapshot |
+
+科学冻结与 main 晋升不是同一动作。一个负结果可以被完整冻结，但若它没有改变活动决策、没有新增复用工具，也可以保持 `HOLD/ARCHIVE`。反之，一个小型审计工具即使没有科学结论，也可能因复用价值而晋升。
+
+### 13.2 项目外探索记录
+
+`se-workspace exploration-record` 在外部 result 目录下保存：
+
+- baseline ref/commit；
+- branch/head 和 `baseline..HEAD` 全部提交；
+- evidence path 与 SHA-256；
+- `HOLD/PROMOTE/ARCHIVE`；
+- 科学或工程结果类型；
+- 推荐晋升提交；
+- 晋升时需要的验证等级。
+
+该记录不进入 main，也不要求当前分支先改版本。`scripts/package_exploration_snapshot.py` 可生成带 `EXPLORATION_HANDOFF.json` 的 branch snapshot，供后续聊天或本地运行继续使用；snapshot 不是 release，保留基线 main 版本。
+
+### 13.3 延迟挑拣
+
+当多个探索分支共同形成一个可晋升结论时，应回到 main 后建立一个 promotion 分支，按依赖顺序执行：
+
+```bash
+git switch main
+git switch -c promote/<scope>
+git cherry-pick -n <selected-commit-1> <selected-commit-2>
+# 删除临时胶水、统一接口、补正式文档与测试
+git commit -m "[TYPE] scope: promote accepted mechanism or evidence"
+```
+
+允许在 promotion 分支重新实现，而不是机械 cherry-pick。最终 main 提交应按被接受的职责组织，不按探索轮次组织。

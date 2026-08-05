@@ -1,8 +1,8 @@
-# SubjectEvolution v0.191.0
+# SubjectEvolution v0.192.0
 
 SubjectEvolution 是一个实验性模拟项目，用于在不预设奖励和人类社会语义的前提下，研究类似主体的内部组织如何出现、变化并产生因果影响。
 
-v0.191.0 完成 ThoughtEvent T28 有界 REPRODUCE-row 剂量/暴露资格面板。预注册 L2 0.08～0.40 五点均保持健康与控制精确，但 donor-direction 最多仅 2/6 source 跨越 sampled action，0.40 的 equal-dose orthogonal 也为 2/6；没有剂量达到 4/6 world bridge。下一项只允许 T29 精确 categorical draw margin 与 bounded crossing feasibility 审计，不得向冻结面板追加剂量。
+v0.192.0 将探索分支保留、main 晋升和验证深度拆成独立流程：`[PARAM-EXP]/[BRANCH-EXP]` 默认 `HOLD`，只有重要证据、可复用工具、正式默认参数或真实修复才从 main 建 promotion 分支挑拣；验证分为 `DOCS/PARAMETER/SCOPED/INTEGRATION/FULL/RELEASE`，参数与局部实验不再自动运行全量测试或生成 release。T29 科学边界保持不变，待治理切换完成后再继续。
 
 ## 文档索引
 
@@ -16,6 +16,7 @@ v0.191.0 完成 ThoughtEvent T28 有界 REPRODUCE-row 剂量/暴露资格面板�
 - Subject Graph VM 合同：[`docs/PARTITIONED_SUBJECT_GRAPH_VM.md`](docs/PARTITIONED_SUBJECT_GRAPH_VM.md)
 - ThoughtEvent、思维链与语言研究合同：[`docs/THOUGHT_EVENT_LANGUAGE_COGNITION.md`](docs/THOUGHT_EVENT_LANGUAGE_COGNITION.md)
 - 仓库代理规则：[`AGENTS.md`](AGENTS.md)
+- 探索晋升与分级验证：[`docs/WORKFLOW_PROFILES.md`](docs/WORKFLOW_PROFILES.md)
 
 ## 当前科学前沿
 

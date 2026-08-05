@@ -2,6 +2,7 @@ from __future__ import annotations
 
 import json
 from pathlib import Path
+import subprocess
 
 import pytest
 
@@ -11,7 +12,9 @@ from se.workspace import (
     configure_patch_dir,
     configure_result_bundle_dir,
     configured_path,
+    list_exploration_records,
     load_workspace_settings,
+    write_exploration_record,
 )
 
 
@@ -73,3 +76,69 @@ def test_study_cli_no_longer_owns_workspace_configuration(
         study_main(["config"])
     assert exc.value.code == 2
     assert "invalid choice" in capsys.readouterr().err
+
+
+def _git(project: Path, *args: str) -> str:
+    completed = subprocess.run(
+        ("git", *args), cwd=project, text=True, capture_output=True, check=True
+    )
+    return completed.stdout.strip()
+
+
+def test_exploration_record_is_external_and_carries_promotion_identity(tmp_path: Path) -> None:
+    project = _project(tmp_path)
+    _git(project, "init", "-q")
+    _git(project, "config", "user.name", "Test")
+    _git(project, "config", "user.email", "test@example.com")
+    _git(project, "add", "-A")
+    _git(project, "commit", "-q", "-m", "baseline")
+    _git(project, "branch", "-M", "main")
+    _git(project, "switch", "-q", "-c", "param-exp/example")
+    (project / "parameter.json").write_text("{}\n")
+    _git(project, "add", "-A")
+    _git(project, "commit", "-q", "-m", "try parameter")
+    head = _git(project, "rev-parse", "HEAD")
+    evidence = tmp_path / "result.zip"
+    evidence.write_bytes(b"result")
+    configure_result_bundle_dir(project, tmp_path / "results")
+
+    record = write_exploration_record(
+        project,
+        task_type="PARAM-EXP",
+        title="[PARAM-EXP] example: try parameter",
+        disposition="hold",
+        outcome="negative-no-status-change",
+        reason="no authoritative status change",
+        evidence=(str(evidence),),
+        recommended_commits=(head,),
+        validation_profile="parameter",
+    )
+    path = Path(record["record_path"])
+    assert path.is_file()
+    assert project not in path.parents
+    assert record["mainline_version_bump_authorized"] is False
+    assert record["merge_whole_exploration_branch"] is False
+    assert record["recommended_promotion_commits"] == [head]
+    assert record["evidence"][0]["sha256"]
+    assert list_exploration_records(project)[0]["head_commit"] == head
+
+
+def test_exploration_promotion_requires_a_real_promotion_basis(tmp_path: Path) -> None:
+    project = _project(tmp_path)
+    _git(project, "init", "-q")
+    _git(project, "config", "user.name", "Test")
+    _git(project, "config", "user.email", "test@example.com")
+    _git(project, "add", "-A")
+    _git(project, "commit", "-q", "-m", "baseline")
+    _git(project, "branch", "-M", "main")
+    _git(project, "switch", "-q", "-c", "param-exp/no-change")
+    configure_result_bundle_dir(project, tmp_path / "results")
+    with pytest.raises(ValueError, match="PROMOTE requires"):
+        write_exploration_record(
+            project,
+            task_type="PARAM-EXP",
+            title="[PARAM-EXP] example: no status change",
+            disposition="promote",
+            outcome="negative-no-status-change",
+            reason="no authoritative change",
+        )

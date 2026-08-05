@@ -1,5 +1,13 @@
 # Changelog
 
+## v0.192.0
+
+- 将探索分支集成处置与验证深度拆成两条独立轴：`HOLD/PROMOTE/ARCHIVE` 和 `DOCS/PARAMETER/SCOPED/INTEGRATION/FULL/RELEASE`。
+- `[PARAM-EXP]`、`[BRANCH-EXP]` 默认不进入 main；只有重要证据、可复用工具、被选默认参数或真实修复才从 main 建 promotion 分支挑拣或重做。
+- 新增 `se-workspace exploration-record/list`，在项目外保存 baseline、branch/head、证据 checksum、推荐晋升提交和验证等级。
+- 新增 `se-validate` 分级验证计划以及非 release 的 exploration snapshot 打包器；参数、study 定义和局部分析不再自动执行完整五分片或补丁重放。
+- T28/T29 科学边界不变；T29 在治理切换后以 `HOLD` 探索继续，除非形成晋升依据。
+
 ## v0.191.0
 
 - 新增 T28 预注册 L2 `0.08/0.16/0.24/0.32/0.40` REPRODUCE-row 剂量/暴露面板、全 panel 可行边界与共享 baseline/sham。

@@ -11,6 +11,8 @@ from __future__ import annotations
 import hashlib
 import json
 from pathlib import Path
+import re
+import subprocess
 import tomllib
 from typing import Any
 
@@ -210,3 +212,147 @@ def configured_path(project_root: str | Path, kind: str) -> Path:
     if raw is None:
         raise ValueError(f"workspace {kind} directory is not configured")
     return Path(str(raw))
+
+
+EXPLORATION_RECORD_SCHEMA = "se-exploration-handoff-v1"
+EXPLORATION_DISPOSITIONS = ("hold", "promote", "archive")
+EXPLORATION_TASK_TYPES = (
+    "MAIN-EXP",
+    "BRANCH-EXP",
+    "PARAM-EXP",
+    "EVOLVE-ENV",
+    "EVOLVE-SUBJECT",
+    "ENGINEERING",
+    "DOC-GOV",
+)
+EXPLORATION_VALIDATION_PROFILES = (
+    "docs",
+    "parameter",
+    "scoped",
+    "integration",
+    "full",
+    "release",
+)
+EXPLORATION_OUTCOMES = (
+    "no-new-evidence",
+    "negative-no-status-change",
+    "inconclusive",
+    "candidate",
+    "important-evidence",
+    "reusable-tooling",
+)
+
+
+def exploration_records_dir(project_root: str | Path) -> Path:
+    settings = load_workspace_settings(project_root)
+    raw = settings["result_bundle_dir"]
+    if raw is None:
+        raise ValueError("workspace result directory is not configured")
+    destination = Path(str(raw)) / "exploration-records"
+    destination.mkdir(parents=True, exist_ok=True)
+    return destination
+
+
+def _git_output(project_root: Path, *args: str) -> str:
+    completed = subprocess.run(
+        ("git", *args),
+        cwd=project_root,
+        text=True,
+        capture_output=True,
+        check=False,
+    )
+    if completed.returncode != 0:
+        raise ValueError(completed.stderr.strip() or f"git {' '.join(args)} failed")
+    return completed.stdout.strip()
+
+
+def _record_artifact(path: str | Path) -> dict[str, str]:
+    resolved = Path(path).expanduser().resolve()
+    if not resolved.is_file():
+        raise ValueError(f"exploration evidence file does not exist: {resolved}")
+    return {"path": str(resolved), "sha256": sha256_file(resolved)}
+
+
+def write_exploration_record(
+    project_root: str | Path,
+    *,
+    task_type: str,
+    title: str,
+    disposition: str,
+    outcome: str,
+    reason: str,
+    baseline_ref: str = "main",
+    evidence: tuple[str, ...] = (),
+    recommended_commits: tuple[str, ...] = (),
+    validation_profile: str | None = None,
+) -> dict[str, Any]:
+    root = Path(project_root).resolve()
+    if task_type not in EXPLORATION_TASK_TYPES:
+        raise ValueError(f"unsupported exploration task type: {task_type!r}")
+    if disposition not in EXPLORATION_DISPOSITIONS:
+        raise ValueError(f"unsupported exploration disposition: {disposition!r}")
+    if outcome not in EXPLORATION_OUTCOMES:
+        raise ValueError(f"unsupported exploration outcome: {outcome!r}")
+    if not title.strip() or not reason.strip():
+        raise ValueError("exploration title and reason must be non-empty")
+    if validation_profile is not None and validation_profile not in EXPLORATION_VALIDATION_PROFILES:
+        raise ValueError(f"unsupported validation profile: {validation_profile!r}")
+    if disposition == "promote" and outcome not in {
+        "candidate",
+        "important-evidence",
+        "reusable-tooling",
+    }:
+        raise ValueError(
+            "PROMOTE requires candidate, important-evidence or reusable-tooling outcome"
+        )
+
+    branch = _git_output(root, "branch", "--show-current") or "detached"
+    head = _git_output(root, "rev-parse", "HEAD")
+    baseline = _git_output(root, "rev-parse", baseline_ref)
+    commits = tuple(
+        line for line in _git_output(root, "rev-list", "--reverse", f"{baseline_ref}..HEAD").splitlines() if line
+    )
+    for commit in recommended_commits:
+        resolved = _git_output(root, "rev-parse", commit)
+        if resolved not in commits:
+            raise ValueError(
+                f"recommended commit is not on {baseline_ref}..HEAD: {commit}"
+            )
+    payload: dict[str, Any] = {
+        "schema": EXPLORATION_RECORD_SCHEMA,
+        "task_type": task_type,
+        "title": title.strip(),
+        "branch": branch,
+        "head_commit": head,
+        "baseline_ref": baseline_ref,
+        "baseline_commit": baseline,
+        "branch_commits": list(commits),
+        "recommended_promotion_commits": [
+            _git_output(root, "rev-parse", commit) for commit in recommended_commits
+        ],
+        "integration_disposition": disposition,
+        "outcome": outcome,
+        "reason": reason.strip(),
+        "evidence": [_record_artifact(path) for path in evidence],
+        "promotion_validation_profile": validation_profile,
+        "mainline_version_bump_authorized": disposition == "promote",
+        "merge_whole_exploration_branch": False,
+        "promotion_instruction": (
+            "create promote/<scope> from main, cherry-pick -n or reimplement selected commits, "
+            "then commit one coherent promoted change"
+        ),
+    }
+    safe_branch = re.sub(r"[^A-Za-z0-9._-]+", "-", branch).strip("-") or "detached"
+    destination = exploration_records_dir(root) / f"{safe_branch}__{head[:12]}.json"
+    destination.write_text(json.dumps(payload, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
+    return {**payload, "record_path": str(destination)}
+
+
+def list_exploration_records(project_root: str | Path) -> list[dict[str, Any]]:
+    directory = exploration_records_dir(project_root)
+    records: list[dict[str, Any]] = []
+    for path in sorted(directory.glob("*.json")):
+        value = json.loads(path.read_text(encoding="utf-8"))
+        if value.get("schema") == EXPLORATION_RECORD_SCHEMA:
+            records.append({**value, "record_path": str(path)})
+    return records

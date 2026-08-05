@@ -9,7 +9,9 @@ from se.workspace import (
     configure_result_bundle_dir,
     configured_path,
     find_project_root,
+    list_exploration_records,
     load_workspace_settings,
+    write_exploration_record,
 )
 
 
@@ -39,11 +41,78 @@ def main(argv: list[str] | None = None) -> None:
     path = subparsers.add_parser("path", help="print one configured directory only")
     path.add_argument("kind", choices=("result", "patch"))
 
+    record = subparsers.add_parser(
+        "exploration-record",
+        help="write an external HOLD/PROMOTE/ARCHIVE record for an exploration branch",
+    )
+    record.add_argument(
+        "--task-type",
+        choices=(
+            "MAIN-EXP", "BRANCH-EXP", "PARAM-EXP", "EVOLVE-ENV",
+            "EVOLVE-SUBJECT", "ENGINEERING", "DOC-GOV"
+        ),
+        required=True,
+    )
+    record.add_argument("--title", required=True)
+    record.add_argument("--disposition", choices=("hold", "promote", "archive"), default="hold")
+    record.add_argument(
+        "--outcome",
+        choices=(
+            "no-new-evidence",
+            "negative-no-status-change",
+            "inconclusive",
+            "candidate",
+            "important-evidence",
+            "reusable-tooling",
+        ),
+        required=True,
+    )
+    record.add_argument("--reason", required=True)
+    record.add_argument("--baseline-ref", default="main")
+    record.add_argument("--evidence", action="append", default=[])
+    record.add_argument("--recommended-commit", action="append", default=[])
+    record.add_argument(
+        "--validation-profile",
+        choices=("docs", "parameter", "scoped", "integration", "full", "release"),
+    )
+
+    listing = subparsers.add_parser(
+        "exploration-list", help="list external exploration handoff records"
+    )
+    listing.add_argument("--json", action="store_true")
+
     args = parser.parse_args(argv)
     try:
         root = find_project_root()
         if args.action == "path":
             print(configured_path(root, args.kind))
+            return
+        if args.action == "exploration-record":
+            data = write_exploration_record(
+                root,
+                task_type=args.task_type,
+                title=args.title,
+                disposition=args.disposition,
+                outcome=args.outcome,
+                reason=args.reason,
+                baseline_ref=args.baseline_ref,
+                evidence=tuple(args.evidence),
+                recommended_commits=tuple(args.recommended_commit),
+                validation_profile=args.validation_profile,
+            )
+            print(json.dumps(data, ensure_ascii=False, indent=2))
+            return
+        if args.action == "exploration-list":
+            records = list_exploration_records(root)
+            if args.json:
+                print(json.dumps(records, ensure_ascii=False, indent=2))
+            else:
+                for item in records:
+                    print(
+                        f"{item['integration_disposition']:7} "
+                        f"{item['branch']} {item['head_commit'][:12]} "
+                        f"{item['outcome']}"
+                    )
             return
         data = load_workspace_settings(root)
         if args.action == "config":

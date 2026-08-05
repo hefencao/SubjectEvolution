@@ -60,7 +60,11 @@ def test_agents_enforces_git_title_branch_and_document_placement() -> None:
     assert "项目使命与解释边界" in text
     assert "当前 Subject Graph VM 机制合同" in text
     assert "docs/WORKFLOW_PROFILES.md" in text
-    assert "不要求每次修改都执行完整发布流程" in text
+    assert "集成处置" in text and "验证等级" in text
+    assert "`HOLD`" in text and "`PROMOTE`" in text and "`ARCHIVE`" in text
+    assert "不得整体合并探索分支" in text
+    assert "se-workspace exploration-record" in text
+    assert "package_exploration_snapshot.py" in text
     assert "se-workspace path patch" in text
     assert "se-study config --set-patch-dir" not in text
     assert "\nPATCH_DIR=" not in text
@@ -79,9 +83,26 @@ def test_workflow_profiles_separate_small_fixes_from_release_handoffs() -> None:
     ):
         assert profile in text
     assert "默认不要求" in text
-    assert "全量测试分片" in text
+    for level in ("DOCS", "PARAMETER", "SCOPED", "INTEGRATION", "FULL", "RELEASE"):
+        assert level in text
+    assert "全部 deterministic test shards" in text
     assert "补丁重放" in text
-    assert "不会自动判断" in text
+    assert "EXPLORATION-HANDOFF" in text
+    assert "不得整体 merge 参数探索分支" in text
+    assert "se-validate" in text
+
+
+def test_exploration_is_held_outside_main_until_explicit_promotion() -> None:
+    agents = _text("AGENTS.md")
+    governance = _text("docs/PROJECT_GOVERNANCE.md")
+    profiles = _text("docs/WORKFLOW_PROFILES.md")
+    for text in (agents, governance, profiles):
+        assert "HOLD" in text and "PROMOTE" in text and "ARCHIVE" in text
+    assert "promote/<scope>" in agents
+    assert "git cherry-pick -n" in governance
+    assert "最终 main 提交应按被接受的职责组织" in governance
+    assert "main 版本只在 `PROMOTE` 后更新" in profiles
+    assert "snapshot 不是 release" in governance
 
 
 def test_frozen_stage_results_live_in_dedicated_ledger() -> None:
@@ -139,7 +160,7 @@ def test_active_normative_documents_are_chinese_authoritative() -> None:
         "docs/THOUGHT_EVENT_LANGUAGE_COGNITION.md": ("ThoughtEvent、思维链与语言认知研究合同", "成本约束编码同态假设"),
         "docs/PROJECT_STATUS.md": ("当前项目状态", "类型化任务进度树"),
         "docs/SCIENTIFIC_ISSUES.md": ("当前科学问题", "活动问题注册表"),
-        "docs/WORKFLOW_PROFILES.md": ("工作流档位", "档位选择"),
+        "docs/WORKFLOW_PROFILES.md": ("工作流档位", "验证等级"),
         "docs/results/SUBJECT_VM_STAGE3C_RESULTS.md": ("冻结结果台账", "当前冻结链"),
         "docs/results/THOUGHT_EVENT_RESULTS.md": ("ThoughtEvent 冻结结果台账", "T3：最小前向 ThoughtEvent recall"),
     }
