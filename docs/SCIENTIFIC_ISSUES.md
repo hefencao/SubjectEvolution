@@ -12,7 +12,6 @@
 | SG-04 | Bootstrap 通用性 | PARKED | 哪些结果依赖 normalized-dot/latest/top-1 bootstrap addressing？ | 当前 Stage 3C 执行链已冻结；后续比较必须与新的思维链能力分离。 |
 | SG-05 | 持续性 | BLOCKED | 临时 graph-parameter 效应能否在独立论证的决策规则下持续？ | 需要可复现下游证据和单独 keep/revert 合同。 |
 | SG-06 | Topology evolution | BLOCKED | topology、readout 和 addressing 能否演化而不退化为不可诊断搜索？ | 需要成本、development、inheritance、neutralization 和健康 source 资格。 |
-| SG-09 | REST output 上游来源 | OPEN | 哪些 history、association 和 modulation 条件使不同 source 产生不同 edge-forward-gate temporary write？ | Stage 3C-42 已解析 temporary write 之后的执行路径，但未解析 proposal 形成原因；当前不继续机械追加 Stage 3C。 |
 | SG-10 | 思维链与记忆连续性 | NARROWED | 可演化 recall 结构的物理成本、下游表达与真实生态后果如何分离？ | T29 用 exact draw/CDF 闭式审计重建 T28 五点 crossing：donor 在 5/6 source 的基因边界内可跨，但仅 3/6 source 的最小 L2 优于 orthogonal，方向特异性未资格。当前 donor-direction dose-escalation route 关闭；无自动 T30。 |
 | LANG-01 | 对象指称资格 | OPEN | 如何区分共享行为触发码、跨情境对象指称、组合语言和可复用认知把手？ | 必须使用非对称可观测性、跨情境解纠缠和未见组合；固定路径或极强反馈不能单独证明词义。 |
 | LANG-02 | 跨 seed/区域对齐 | OPEN | 同一类型对象在不同 seed、区域或谱系中是否由不同 signal、subgraph 和 region 指称？ | 不按词形、node ID 或 region 硬对齐；需要功能干预、指称分区、关系结构和未见组合上的 observer-side 映射。 |
@@ -22,22 +21,7 @@
 | ENV-02 | 人口结构 | OPEN | source checkpoint 是否足以支持演化解释，而不仅是短程机制诊断？ | 需要 population、descendant、generation depth、founder replacement 与 checkpoint stability gate。 |
 | SOC-01 | 身份 | BLOCKED | 实体死亡后，延迟 partner evidence 如何继续存在而不附着到回收行？ | 需要历史 subject identity 以及 retention、inheritance、eviction 语义。 |
 
-## 3. SG-09：REST output 上游来源
-
-Stage 3C-41 已把 policy-level 非零 logit source 收窄到 `REST`。Stage 3C-42 进一步证明，在预冻结的 40 个 mode-event 中，3-tick 与 6-tick exposure 的 REST output difference-in-differences 全部由当前仍生效的 recurrent `edge-forward-gate` temporary write 贡献；inherited node state、state×gate interaction、input、bias 和 output gate 没有形成 exposure DID。
-
-这说明当前 fixed bootstrap 的执行链是：
-
-```text
-active edge-forward-gate write
-→ delay-one self-edge
-→ node-0
-→ REST output
-```
-
-但 Stage 3C-42 没有解释：哪些 historical event、association winner、eligibility/modulation 条件和 proposal 路由产生了该 write。gate contribution 的绝对幅度也不能区分 crossing 与 noncrossing。该问题继续保持开放，但暂不作为下一轮主线。
-
-## 4. SG-10：思维链与记忆连续性
+## 3. SG-10：思维链与记忆连续性
 
 T1～T7 已建立统一 arena、latest-prior recall、延迟恢复、图中介变换、跨 coordinate 组合和两代重组合。T8 在不增加读取机制的前提下连续执行八代 fixed-graph processing：前四代持续加入新 observation，后四代关闭新输入，并比较 history gate 0.5、1.0、1.5。
 
@@ -57,7 +41,7 @@ T24 已进一步区分 beginning-of-tick eligibility 与 pre-step resource metab
 
 T25 已注册决定策略概率的全部精确 policy-time 输入，并仅在 actual exact lineage-state overlap 上尝试共同随机数 replay。六个 source 的 12 个 phenotype 组均无 exact policy-state 或 lineage-state overlap，matched exposure 下界为 `0`。因此 T24 的 coarse common support 被明确限制为描述性分层；不得通过量化、近邻或插补制造 exact overlap。T26 只允许对 exclusive-support state 做预注册 intervention，继续不授权自然选择、适应度、认知意图、multi-head、retention 或语言。
 
-## 5. LANG-01～04：语言、指称与跨世界结构
+## 4. LANG-01～04：语言、指称与跨世界结构
 
 语言研究必须从共享 signal convention、对象指称、组合结构和内部认知复用四层逐级资格化。一个沿“花盆—高价值路径”形成的 signal 可能只表示路线、安全、跟随发送者或固定动作，不能直接命名为“花盆”。对象、关系、状态、位置、发送者和结果必须独立变化，并在未见组合中验证。
 
@@ -72,15 +56,15 @@ T25 已注册决定策略概率的全部精确 policy-time 输入，并仅在 ac
 
 外部反向干预只能通过与原生主体相同的 SignalEvent channel 完成，并需要来源替换、token 替换、顺序打乱、对象/状态拆分和新位置等反事实。完整设计约束见 `docs/THOUGHT_EVENT_LANGUAGE_COGNITION.md`。
 
-## 6. Objective-Fact 不是价值
+## 5. Objective-Fact 不是价值
 
 post-commit Objective-Fact 没有内置正负含义。分析不得使用未声明权重求和，不得挑选看起来有利的坐标，也不得根据方向混合的组件授权 keep/revert。
 
-## 7. 不属于本文档的内容
+## 6. 不属于本文档的内容
 
 GPU 可用性、测试发现、source fingerprint、console-entry metadata、打包、patch replay、archive pruning、文件权限和 Git 命令格式属于工程或交付问题。
 
-## 8. 更新规则
+## 7. 更新规则
 
 暂定观察保留在分析产物或当前迭代记录中。验证后的结果只进入 `docs/results/` 一次；只有未解决问题被新增、实质收窄、阻塞或暂停时才更新本注册表。
 

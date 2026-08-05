@@ -1,7 +1,7 @@
 {
   "schema": "se-subject-graph-vm-contract-v1",
   "contract_id": "partitioned-subject-graph-vm-v1",
-  "status": "stage-3c42-frozen-thought-event-t29-bounded-crossing-feasible-not-donor-specific",
+  "status": "stage-3c42-frozen-sg09-fixed-bootstrap-proposal-chain-resolved",
   "project_version": "0.193.0",
   "principle": "The runtime may prescribe a general cognitive architecture and causal phase order, but must not prescribe concrete cognitive contents, subjective valence, social concepts or role conclusions.",
   "graph_model": {
@@ -82,7 +82,7 @@
     "d1x_d1y": "rejected-as-primary-subject-model-retained-as-fixed-cognition-baseline",
     "trust_group_graph": "legacy-observational-structure-not-subject-vm"
   },
-  "current_stage": "thought-event-t29-bounded-crossing-feasible-not-donor-direction-specific",
+  "current_stage": "sg09-fixed-bootstrap-proposal-chain-resolved",
   "stage_2_contract": {
     "decision_file": "protocols/decisions/subject_graph_vm_activation_v1.json",
     "input_port_schema": "objective-entity-input-ports-v1",
@@ -1019,9 +1019,9 @@
     "next_project_boundary": "evolve-subject-unified-thought-event-chain-substrate"
   },
   "thought_event_language_design_contract": {
-    "status": "t29-gene-bound-crossing-feasible-but-donor-direction-not-specific-no-automatic-t30",
+    "status": "sg09-fixed-bootstrap-proposal-chain-resolved-no-automatic-retention",
     "authoritative_document": "docs/THOUGHT_EVENT_LANGUAGE_COGNITION.md",
-    "next_implementation_stage": "RETHINK-after-T29-no-automatic-T30",
+    "next_implementation_stage": "RETHINK-after-SG09-bootstrap-generalization-or-value-free-retention-contract",
     "single_thought_representation": true,
     "short_and_long_memory_differ_only_by_lifecycle_index_cost": true,
     "rethink_action_authorized": false,
@@ -1299,7 +1299,20 @@
     "t29_donor_direction_specificity_qualified": false,
     "t29_current_donor_direction_route_closed": true,
     "t30_automatic_intervention_authorized": false,
-    "t29_natural_selection_claim_authorized": false
+    "t29_natural_selection_claim_authorized": false,
+    "sg09_proposal_formation_audit_completed": true,
+    "sg09_target_capture_count": 160,
+    "sg09_linked_source_event_count": 29,
+    "sg09_active_write_source_identity_exact": true,
+    "sg09_proposal_chain_reconstruction_exact": true,
+    "sg09_exposure_formation_exact": true,
+    "sg09_control_live_formation_exact": true,
+    "sg09_association_identity_changed_common_event_count": 6,
+    "sg09_common_alignment_mode_linked_event_count": 6,
+    "sg09_raw_delta_sign_flip_count": 2,
+    "sg09_fixed_bootstrap_chain_resolved": true,
+    "sg09_evolved_addressing_generalization_authorized": false,
+    "sg09_retention_authorized": false
   },
   "thought_event_t1_contract": {
     "decision_protocol": "protocols/decisions/subject_vm_thought_event_t1_v1.json",
@@ -2243,5 +2256,28 @@
     "current_donor_direction_dose_escalation_route_closed": true,
     "automatic_t30_intervention_authorized": false,
     "natural_selection_claim_authorized": false
+  },
+  "next_implementation_stage": "RETHINK-after-SG09-bootstrap-generalization-or-value-free-retention-contract",
+  "sg09_proposal_formation_contract": {
+    "decision_protocol": "protocols/decisions/subject_vm_sg09_proposal_formation_v1.json",
+    "target_registry": "protocols/targets/subject_vm_sg09_proposal_formation_targets_v1.json",
+    "formal_assessment_fixture": "tests/fixtures/sg09_proposal_formation.json",
+    "study_sha256": "4612e17fb3e43ca87b95ccddbf9a822052081efed8ab504a207cffb8a21e103b",
+    "assessment_sha256": "359fca18531682e0ab34c0f1e78968d5c6b3200023be3c1fa7291ea8ef7fd42f",
+    "source_count": 4,
+    "target_mode_event_count": 40,
+    "target_capture_count": 160,
+    "linked_source_event_count": 29,
+    "proposal_chain_reconstruction_exact": true,
+    "exposure_formation_exact": true,
+    "control_live_formation_exact": true,
+    "common_alignment_mode_linked_event_count": 6,
+    "association_identity_changed_count": 6,
+    "raw_delta_sign_flip_count": 2,
+    "fixed_bootstrap_chain_resolved": true,
+    "evolved_addressing_generalization_authorized": false,
+    "permanent_retention_authorized": false,
+    "automatic_stage3c43_authorized": false,
+    "value_or_fitness_claim_authorized": false
   }
 }

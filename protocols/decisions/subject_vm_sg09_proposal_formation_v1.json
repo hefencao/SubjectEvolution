@@ -1,0 +1,37 @@
+{
+  "schema": "se-subject-vm-sg09-proposal-formation-decision-v1",
+  "project_version": "0.193.0",
+  "task_type": "MAIN-EXP",
+  "integration_disposition": "promote",
+  "promotion_basis": ["important-evidence", "reusable-tooling"],
+  "promotion_validation_profile": "scoped",
+  "status": "qualified-sg09-fixed-bootstrap-proposal-chain-reconstruction-with-source-dependent-history-contrast",
+  "passed": true,
+  "study_definition": "studies/d1z_subject_vm_sg09_proposal_formation_v1/study.json",
+  "formal_assessment_fixture": "tests/fixtures/sg09_proposal_formation.json",
+  "target_registry": "protocols/targets/subject_vm_sg09_proposal_formation_targets_v1.json",
+  "study_sha256": "4612e17fb3e43ca87b95ccddbf9a822052081efed8ab504a207cffb8a21e103b",
+  "assessment_sha256": "359fca18531682e0ab34c0f1e78968d5c6b3200023be3c1fa7291ea8ef7fd42f",
+  "integrity_contract": {
+    "target_captures_exact": "160/160",
+    "linked_source_event_count": 29,
+    "active_write_source_identity_exact": true,
+    "proposal_formation_exact_across_3_and_6_tick_exposure": true,
+    "source_proposal_exact_between_control_and_live_before_commit": true,
+    "maximum_signal_reconstruction_error": 2.6939790842561706e-08,
+    "runtime_semantics_changed": false
+  },
+  "scientific_boundary": {
+    "fixed_bootstrap_upstream_chain_resolved": true,
+    "common_aligned_ablated_linked_event_count": 6,
+    "association_identity_changed_count": 6,
+    "fact_and_target_weights_unchanged_count": 6,
+    "eligibility_unchanged_count": 6,
+    "raw_delta_sign_flip_count": 2,
+    "alignment_effect_is_source_dependent": true,
+    "generalizes_to_evolved_addressing": false,
+    "retention_authorized": false,
+    "value_or_fitness_claim_authorized": false
+  },
+  "next_boundary": "Close SG-09 for the current fixed-bootstrap chain. Future work must independently address bootstrap/addressing generalization (SG-04) or a value-free retention decision contract (SG-03); no automatic keep/revert or further Stage-3C intervention is authorized."
+}

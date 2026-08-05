@@ -23,7 +23,9 @@ def test_scientific_issues_is_active_registry_not_append_only_history() -> None:
     text = _text("docs/SCIENTIFIC_ISSUES.md")
     assert not re.search(r"^##\s+(?:v0\.\d+|Stage 3C-\d+)", text, re.MULTILINE)
     assert "## 2. 活动问题注册表" in text
-    assert "SG-09" in text and "SG-10" in text and "ENV-01" in text
+    assert "SG-10" in text and "ENV-01" in text
+    assert "| SG-09 |" not in text
+    assert Path(ROOT / "docs/results/SG09_PROPOSAL_FORMATION.md").is_file()
     assert len(text.splitlines()) < 350
 
 

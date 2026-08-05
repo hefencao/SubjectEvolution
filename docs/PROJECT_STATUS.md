@@ -4,14 +4,14 @@
 
 ## 当前迭代身份
 
-- 当前 main 版本：**`0.193.0`**（T29 作为未升版本的 accepted evidence 进入 main）
-- 进度类型：**`[BRANCH-EXP]` exact categorical draw-margin 与 bounded crossing feasibility 审计**
-- 晋升标题：**`[PROMOTION] subject-vm: freeze T29 draw-margin feasibility evidence`**
-- 集成处置：**`PROMOTE`**（重要证据 + 可复用 categorical-boundary 审计工具）
+- 当前 main 版本：**`0.193.0`**（SG-09 作为未升版本的 accepted evidence 进入 main）
+- 进度类型：**`[MAIN-EXP]` REST temporary-write 上游 proposal formation 审计**
+- 晋升标题：**`[PROMOTION] subject-vm: freeze SG-09 proposal-formation evidence`**
+- 集成处置：**`PROMOTE`**（重要证据 + 可复用 proposal-chain 审计工具）
 - 验证等级：**`SCOPED`**；不执行版本发布与 `RELEASE`
-- 当前冻结科学前沿：**Stage 3C-42；T29 已完成**
-- 当前完成边界：**现有 donor direction 在 5/6 source 的基因边界内可跨，但仅 3/6 优于 orthogonal，方向特异性未资格**
-- 下一项科学边界：**不自动开启 T30；需重新论证 target/direction 或回到其他开放主线问题**
+- 当前冻结科学前沿：**Stage 3C-42；SG-09 fixed-bootstrap 上游链条已关闭**
+- 当前完成边界：**29 个 linked source events 的 association→fact contrast→modulation→binding→update→transaction 链精确重建；alignment 作用经历史事实差异呈 source-dependent delta**
+- 下一项科学边界：**不自动开启 retention 或 Stage 3C-43；只能独立处理 SG-04 bootstrap/addressing 通用性或 SG-03 value-free retention 决策合同**
 
 ## 类型化任务进度树
 
@@ -20,7 +20,7 @@ SubjectEvolution
 ├── [MAIN-EXP] 主线实验
 │   └── D1-Z 统一 Subject Graph VM
 │       ├── [FROZEN] Stage 3C-40～42
-│       └── [OPEN] SG-09 history/association/modulation→temporary-write proposal
+│       └── [DONE-NARROWED] SG-09 fixed-bootstrap proposal chain；evolved addressing 通用性归 SG-04
 ├── [BRANCH-EXP] 分支实验
 │   ├── [DONE] T2～T18：表示、结构、成本、周转与安全尺度审计
 │   ├── [FAILED-QUALIFICATION] T19/T20：期末方向存在，但时间稳定性不足
@@ -167,11 +167,11 @@ T29 从相同 shared source checkpoint 配对运行 plain physical baseline 与 
 
 ## 下一实现边界
 
-当前没有自动授权的 T30。下一步必须先做项目级重新排序：
+SG-09 已关闭当前 fixed-bootstrap 上游链条，但没有授权新的 intervention：
 
-- 若继续 SG-10，需提出独立于 T28/T29 结果反馈的新 target/direction 理由；
-- 或返回开放的 SG-09 history/association/modulation→temporary-write proposal；
-- 不允许继续机械加剂量、延长 horizon、整 strategy/genotype 替换或把 crossing 解释为自然选择、适应度、主体意图或认知价值。
+- 若继续 addressing/generalization，必须作为 SG-04 独立比较 normalized-dot/latest/top-1 bootstrap 与新 addressing，而不是从当前结果反馈调参；
+- 若继续 retention，必须先建立 SG-03 value-free、非标量、可审计的 keep/revert 决策合同；
+- 不允许把 descriptive fact-coordinate ranking 当成 reward/value，也不允许自动开启 Stage 3C-43、permanent write、multi-history 或语言能力。
 
 ## 文档与证据索引
 

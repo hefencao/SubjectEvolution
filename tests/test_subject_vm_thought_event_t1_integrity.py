@@ -27,12 +27,12 @@ def test_thought_event_t1_integrity_and_protocol_checksum(tmp_path: Path) -> Non
     )
 
 
-def test_epoch_contract_marks_t1_through_t29_without_automatic_t30() -> None:
+def test_epoch_contract_marks_t1_through_sg09_without_automatic_retention() -> None:
     epoch = json.loads(
         Path("protocols/epochs/subject_graph_vm_v1.json").read_text(encoding="utf-8")
     )
     assert epoch["project_version"] == "0.193.0"
-    assert epoch["current_stage"] == "thought-event-t29-bounded-crossing-feasible-not-donor-direction-specific"
+    assert epoch["current_stage"] == "sg09-fixed-bootstrap-proposal-chain-resolved"
     assert epoch["thought_event_t1_contract"]["forward_recall"] is False
     design = epoch["thought_event_language_design_contract"]
     assert design["t1_unified_arena_implemented"] is True
@@ -148,8 +148,16 @@ def test_epoch_contract_marks_t1_through_t29_without_automatic_t30() -> None:
     assert design["t29_required_donor_preferred_seed_count"] == 4
     assert design["t29_donor_direction_specificity_qualified"] is False
     assert design["t29_current_donor_direction_route_closed"] is True
+    assert design["sg09_proposal_formation_audit_completed"] is True
+    assert design["sg09_target_capture_count"] == 160
+    assert design["sg09_linked_source_event_count"] == 29
+    assert design["sg09_active_write_source_identity_exact"] is True
+    assert design["sg09_proposal_chain_reconstruction_exact"] is True
+    assert design["sg09_fixed_bootstrap_chain_resolved"] is True
+    assert design["sg09_evolved_addressing_generalization_authorized"] is False
+    assert design["sg09_retention_authorized"] is False
     assert design["t30_automatic_intervention_authorized"] is False
-    assert design["next_implementation_stage"] == "RETHINK-after-T29-no-automatic-T30"
+    assert design["next_implementation_stage"] == "RETHINK-after-SG09-bootstrap-generalization-or-value-free-retention-contract"
 
 
 def test_thought_event_documentation_keeps_language_blocked_and_t14_failure_narrow() -> None:
