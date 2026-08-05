@@ -1,8 +1,6 @@
 from __future__ import annotations
 from dataclasses import dataclass, field, replace
-import copy
-import hashlib, json
-import platform
+import copy, hashlib, json, platform
 from pathlib import Path
 from typing import Callable
 import sys
@@ -98,6 +96,7 @@ from se.evolution.lifecycle import (
 from ..metrics import MetricsWriter
 from .termination import write_run_termination
 from .interest_feedback import commit_knowledge_verification_interest
+from .subject_vm_recall_cost import add_subject_vm_recall_physical_cost
 from .resource_sensing import (
     add_resource_sensing_operating_cost,
     effective_danger_sensing_radius,
@@ -2001,6 +2000,7 @@ class Simulation(RuntimeObservationMixin, SimulationCheckpointMixin, SimulationE
                 module_cost.sum(dtype=np.float64)
             )
             cost = cost.astype(np.float64) + module_cost
+        cost = add_subject_vm_recall_physical_cost(self, current_active, cost, stats)
         cost = add_resource_sensing_operating_cost(self, current_active, active, cost, stats)
         cost = add_physiology_capacity_maintenance_cost(
             self, current_active, cost, stats

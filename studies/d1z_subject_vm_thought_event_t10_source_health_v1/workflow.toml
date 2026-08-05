@@ -1,0 +1,33 @@
+schema = "se-study-workflow-v1"
+study_id = "d1z_subject_vm_thought_event_t10_source_health_v1"
+title = "Subject VM ThoughtEvent T10 source-health and hereditary variation"
+
+[parameters.config]
+type = "path"
+default = "configs/mvp_short_subject_vm_thought_event_t10_source_health.json"
+
+[parameters.seeds]
+type = "csv-int"
+default = "13301,13302,13303,13304,13305,13306,13307,13308,13309"
+
+[parameters.analysis_root]
+type = "path"
+default = "analyses/d1z_subject_vm_thought_event_t10_source_health_v1/final"
+
+[parameters.output]
+type = "result-path"
+default = "d1z_subject_vm_thought_event_t10_source_health_v1_results.zip"
+
+[steps.run-t10-study]
+command = ["se-subject-vm-thought-event-t10-study", "--config", "{config}", "--seeds", "{seeds}", "--output", "{analysis_root}/study", "--overwrite"]
+
+[steps.assess-t10]
+command = ["se-subject-vm-thought-event-t10", "{analysis_root}/study/study_report.json", "--output", "{analysis_root}/thought_event_t10_source_health.json", "--summary-output", "{analysis_root}/thought_event_t10_summary.md"]
+
+[steps.pack-results]
+requires_json = [
+  { path = "{analysis_root}/thought_event_t10_source_health.json", field = "passed", equals = true },
+  { path = "{analysis_root}/thought_event_t10_source_health.json", field = "source_health_contract.selection_enabled", equals = false },
+  { path = "{analysis_root}/thought_event_t10_source_health.json", field = "qualification.natural_selection_claim_authorized", equals = false }
+]
+command = ["python", "scripts/package_thought_event_t10_results.py", "--project", ".", "--analysis-root", "{analysis_root}", "--output", "{output}"]

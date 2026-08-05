@@ -1,0 +1,58 @@
+{
+  "schema": "se-subject-vm-thought-event-t12-phenotype-cost-assessment-v1",
+  "project_version": "0.175.0",
+  "study_report": "study_report.json",
+  "study_sha256": "1c786b184a608946ee06e2b875573985132a013fbdd665d4cafa33cd624d2f66",
+  "seed_count": 9,
+  "seeds": [
+    13501,
+    13502,
+    13503,
+    13504,
+    13505,
+    13506,
+    13507,
+    13508,
+    13509
+  ],
+  "status": "qualified-phenotype-sensitive-value-free-recall-structure-cost-substrate",
+  "passed": true,
+  "mechanism_contract": {
+    "exact_pre_registered_static_costs": true,
+    "active_path_search_read_ingress_exact": true,
+    "disabled_or_zero_gate_avoids_search_and_read": true,
+    "equal_width_port_identity_has_equal_cost": true,
+    "content_mode_does_not_change_structure_cost": true,
+    "cost_substrate_disabled_preserves_activation_semantics": true,
+    "invalid_structure_neutralization_is_one_time_costed": true,
+    "clone_and_checkpoint_exact": true,
+    "cost_order_disabled_low_medium_high": true,
+    "energy_debited": false,
+    "objective_fact_value_or_fitness_used": false
+  },
+  "cost_schedule": {
+    "legacy-cost-disabled-control": 0,
+    "disabled-path": 0,
+    "configured-zero-gate": 0,
+    "low-phenotype": 14,
+    "medium-phenotype": 21,
+    "alternate-port-equal-width-control": 21,
+    "high-cross-region-phenotype": 37,
+    "zero-content-equal-structure-control": 21,
+    "invalid-neutralized": 0
+  },
+  "qualification": {
+    "phenotype_sensitive_cost_substrate_authorized": true,
+    "physical_energy_coupling_authorized": false,
+    "natural_selection_claim_authorized": false,
+    "cognitive_value_claim_authorized": false,
+    "next_stage": "T13 shared-source physical cost coupling and ablation audit before ecological selection claims"
+  },
+  "forbidden_claims": [
+    "higher counted cost is lower cognitive value",
+    "T12 proves natural selection or ecological fitness",
+    "port identity has designer-assigned value",
+    "multi-head, retention or language is authorized"
+  ],
+  "assessment_sha256": "3ce6add17637dec9a2039f1a6b15d65b1b1be1239f2770bccb58b83470c4dc16"
+}

@@ -12,7 +12,7 @@ def _load(relative: str) -> dict:
 
 def test_subject_graph_vm_contract_freezes_partitioned_unified_graph() -> None:
     contract = _load("protocols/epochs/subject_graph_vm_v1.json")
-    assert contract["status"] == "stage-3c42-frozen-thought-event-t3-mechanism-qualified"
+    assert contract["status"] == "stage-3c42-frozen-thought-event-t13-physical-cost-qualified"
     assert contract["graph_model"]["identity"] == "one-unified-node-edge-identity-space"
     assert contract["graph_model"]["initial_regions"] == [
         "fast-sensorimotor",
@@ -24,9 +24,9 @@ def test_subject_graph_vm_contract_freezes_partitioned_unified_graph() -> None:
     assert contract["routing"]["same_tick_self_confirmation_forbidden"] is True
     assert contract["routing"]["unassigned_credit_allowed"] is True
     assert contract["implementation_stages"][1]["name"] == "inert-schema-storage"
-    assert contract["current_stage"] == "ThoughtEvent-T3"
+    assert contract["current_stage"] == "thought-event-t13-physical-cost-frozen"
     design = contract["thought_event_language_design_contract"]
-    assert design["status"] == "t3-minimal-forward-recall-mechanism-qualified-t4-audit-only"
+    assert design["status"] == "t13-physical-cost-frozen-t14-turnover-qualification-only"
     assert design["t1_unified_arena_implemented"] is True
     assert design["t1_runtime_parent_count"] == 0
     assert design["t2_read_only_audit_completed"] is True
@@ -36,6 +36,22 @@ def test_subject_graph_vm_contract_freezes_partitioned_unified_graph() -> None:
     assert design["rethink_action_authorized"] is False
     assert design["confidence_halt_gate_authorized"] is False
     assert design["forward_recall_implemented"] is True
+    assert design["t8_chain_dynamics_completed"] is True
+    assert design["t9_evolvable_recall_structure_authorized"] is True
+    assert design["t9_evolvable_recall_structure_completed"] is True
+    assert design["t10_source_health_audit_authorized"] is True
+    assert design["t10_source_health_audit_completed"] is True
+    assert design["t10_natural_selection_claim_authorized"] is False
+    assert design["t11_selection_separation_audit_authorized"] is True
+    assert design["t11_selection_separation_audit_completed"] is True
+    assert design["t11_downstream_expression_response_seed_count"] == 9
+    assert design["t11_cost_variant_seed_count"] == 1
+    assert design["t11_cost_support_source_balanced"] is False
+    assert design["t11_natural_selection_claim_authorized"] is False
+    assert design["t12_phenotype_sensitive_cost_substrate_authorized"] is True
+    assert design["t13_physical_cost_coupling_completed"] is True
+    assert design["t13_turnover_qualified"] is False
+    assert design["t14_turnover_qualification_authorized"] is True
     assert design["communication_interface_implemented"] is False
     assert design["language_region_owns_semantics"] is False
     assert design["cross_seed_alignment_requires_functional_relational_evidence"] is True
@@ -61,6 +77,115 @@ def test_subject_graph_vm_contract_freezes_partitioned_unified_graph() -> None:
     assert t3["delayed_information_utility_demonstrated"] is False
     assert t3["thought_chain_claim_authorized"] is False
     assert t3["t4_audit_authorized"] is True
+    t4 = contract["thought_event_t4_contract"]
+    assert t4["status"] == "frozen-content-specific-delayed-recovery-with-mechanical-lineage-echo"
+    assert t4["single_latest_prior_path_unchanged"] is True
+    assert t4["identity_hidden_cue_sign_accuracy"] == 1.0
+    assert t4["rotate_control_hidden_cue_sign_accuracy"] == 0.5
+    assert t4["single_root_lineage_fraction"] == 1.0
+    assert t4["maximum_lineage_depth"] == 9
+    assert t4["opposite_cue_suppressed"] is False
+    assert t4["ecological_utility_claim_authorized"] is False
+    assert t4["thought_chain_claim_authorized"] is False
+    assert t4["multi_head_or_retention_authorized"] is False
+    t5 = contract["thought_event_t5_contract"]
+    assert t5["seed_count"] == 9
+    assert t5["single_latest_prior_selector_unchanged"] is True
+    assert t5["graph_path_reconstructed"] is True
+    assert t5["fixed_scalar_recurrence_exactly_rejected"] is True
+    assert t5["routing_shuffle_redirects_effect_to_coordinate_30"] is True
+    assert t5["same_coordinate_recursive_state"] is True
+    assert t5["cross_coordinate_composition_observed"] is False
+    assert t5["multiple_parent_composition_observed"] is False
+    assert t5["thought_chain_claim_authorized"] is False
+    assert t5["multi_head_or_retention_authorized"] is False
+    assert t5["t6_composition_audit_authorized"] is True
+    t6 = contract["thought_event_t6_contract"]
+    assert t6["seed_count"] == 9
+    assert t6["single_latest_prior_selector_unchanged"] is True
+    assert t6["cross_coordinate_composition_observed"] is True
+    assert t6["historical_and_current_source_composition_observed"] is True
+    assert t6["routing_shuffle_redirects_history_to_coordinate_28"] is True
+    assert t6["multiple_historical_parent_composition_observed"] is False
+    assert t6["thought_chain_claim_authorized"] is False
+    assert t6["multi_head_or_retention_authorized"] is False
+    assert t6["t7_multigeneration_recomposition_audit_authorized"] is True
+    t7 = contract["thought_event_t7_contract"]
+    assert t7["seed_count"] == 9
+    assert t7["single_latest_prior_selector_unchanged"] is True
+    assert t7["maximum_simultaneous_recall_paths"] == 1
+    assert t7["two_generation_event_identity_exact"] is True
+    assert t7["maximum_lineage_depth"] == 2
+    assert t7["multiple_historical_parent_composition_observed"] is False
+    assert t7["thought_chain_claim_authorized"] is False
+    assert t7["multi_head_or_retention_authorized"] is False
+    assert t7["t8_open_chain_dynamics_audit_authorized"] is True
+    t8 = contract["thought_event_t8_contract"]
+    assert t8["seed_count"] == 9
+    assert t8["generation_count_after_root"] == 8
+    assert t8["contractive_hidden_tail_final_to_start_ratio"] < 0.1
+    assert t8["amplifying_fixed_point_residual_final"] < t8["amplifying_fixed_point_residual_start"]
+    assert t8["single_root_lineage_fraction"] == 1.0
+    assert t8["multiple_historical_parent_composition_observed"] is False
+    assert t8["open_ended_chain_of_thought_claim_authorized"] is False
+    assert t8["t9_evolvable_recall_structure_authorized"] is True
+    t9 = contract["thought_event_t9_contract"]
+    assert t9["seed_count"] == 9
+    assert t9["disabled_structure_evolution_exact_inheritance"] is True
+    assert t9["enabled_zero_mutation_exact_inheritance"] is True
+    assert t9["bounded_mutation_changes_structure"] is True
+    assert t9["port_gate_routing_all_mutate"] is True
+    assert t9["mutated_structure_is_expressed_by_activation"] is True
+    assert t9["clone_and_checkpoint_exact"] is True
+    assert t9["invalid_structure_deterministically_neutralized"] is True
+    assert t9["structure_maintenance_costed"] is True
+    assert t9["simulation_random_stream_consumed"] is False
+    assert t9["maximum_simultaneous_recall_paths"] == 1
+    assert t9["selection_claim_authorized"] is False
+    assert t9["thought_chain_claim_authorized"] is False
+    assert t9["multi_head_or_retention_authorized"] is False
+    assert t9["t10_source_health_audit_authorized"] is True
+    t10 = contract["thought_event_t10_contract"]
+    assert t10["seed_count"] == 9
+    assert t10["stable_population_through_four_replacements"] is True
+    assert t10["disabled_and_zero_mutation_exact_inheritance"] is True
+    assert t10["inherited_variants_persist_without_remutation"] is True
+    assert t10["active_recall_path_fraction_preserved"] is True
+    assert t10["selection_enabled"] is False
+    assert t10["natural_selection_claim_authorized"] is False
+    assert t10["t11_selection_separation_audit_authorized"] is True
+    t11 = contract["thought_event_t11_contract"]
+    assert t11["seed_count"] == 9
+    assert t11["all_arms_restore_exact_same_checkpoint"] is True
+    assert t11["downstream_expression_response_seed_count"] == 9
+    assert t11["cost_variant_seed_count"] == 1
+    assert t11["constant_cost_seed_count"] == 8
+    assert t11["source_balanced_cost_support"] is False
+    assert t11["cost_mediated_selection_test_informative"] is False
+    assert t11["natural_selection_claim_authorized"] is False
+    assert t11["t12_phenotype_sensitive_cost_substrate_authorized"] is True
+    t12 = contract["thought_event_t12_contract"]
+    assert t12["seed_count"] == 9
+    assert t12["exact_pre_registered_static_costs"] is True
+    assert t12["active_path_search_read_ingress_exact"] is True
+    assert t12["disabled_or_zero_gate_avoids_search_and_read"] is True
+    assert t12["equal_width_port_identity_equal_cost"] is True
+    assert t12["content_mode_does_not_change_structure_cost"] is True
+    assert t12["energy_debited"] is False
+    assert t12["natural_selection_claim_authorized"] is False
+    assert t12["t13_physical_cost_coupling_audit_authorized"] is True
+    t13 = contract["thought_event_t13_contract"]
+    assert t13["seed_count"] == 9
+    assert t13["ordinary_entity_energy_settlement"] is True
+    assert t13["structure_plus_operation_additivity_exact"] is True
+    assert t13["zero_content_equal_structure_cost_exact"] is True
+    assert t13["no_recall_external_cost_match_study_only"] is True
+    assert t13["objective_fact_or_value_used"] is False
+    assert t13["births_observed"] == 0
+    assert t13["deaths_observed"] == 0
+    assert t13["turnover_qualified"] is False
+    assert t13["natural_selection_claim_authorized"] is False
+    assert t13["t14_turnover_qualification_authorized"] is True
     assert contract["stage_3c36_contract"]["candidate_support_identity_required"] is True
     assert contract["stage_3c36_contract"]["frozen_result"]["exact_tie_origin_resolved"] is False
     assert contract["stage_3c36_contract"]["gate_relaxation_authorized"] is False

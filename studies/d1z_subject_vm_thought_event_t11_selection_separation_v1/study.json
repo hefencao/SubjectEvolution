@@ -1,0 +1,23 @@
+{
+  "schema": "se-study-definition-v1",
+  "study_id": "d1z_subject_vm_thought_event_t11_selection_separation_v1",
+  "title": "Subject VM ThoughtEvent T11 shared-source selection separation",
+  "status": "formal-nine-seed-shared-source-audit",
+  "scientific_stage": "thought-event-t11-selection-separation",
+  "authorization": {
+    "new_independent_seed_panel": [13401,13402,13403,13404,13405,13406,13407,13408,13409],
+    "one_shared_source_snapshot_per_seed": true,
+    "standing_variation_before_branching": true,
+    "branch_mutation_disabled": true,
+    "matched_population_pairing_birth_death_budget": true,
+    "neutral_drift_control": true,
+    "maintenance_cost_conditioned_control": true,
+    "downstream_expression_conditioned_selection": true,
+    "permuted_expression_control": true,
+    "runtime_reward_or_value": false,
+    "natural_selection_or_fitness_claim": false,
+    "multi_head": false,
+    "retention_policy_change": false,
+    "language_or_signal_channel": false
+  }
+}

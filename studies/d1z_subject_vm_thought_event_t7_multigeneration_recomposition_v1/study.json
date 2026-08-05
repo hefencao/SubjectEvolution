@@ -1,0 +1,28 @@
+{
+  "schema": "se-study-definition-v1",
+  "study_id": "d1z_subject_vm_thought_event_t7_multigeneration_recomposition_v1",
+  "title": "Subject VM ThoughtEvent T7 multi-generation recomposition audit",
+  "status": "frozen-formal-nine-seed-audit",
+  "scientific_stage": "thought-event-t7-multigeneration-recomposition",
+  "authorization": {
+    "new_independent_seed_panel": [13001,13002,13003,13004,13005,13006,13007,13008,13009],
+    "single_latest_prior_event_selector_unchanged": true,
+    "real_parent_dag": true,
+    "two_generation_graph_recomposition": true,
+    "composed_child_as_next_parent": true,
+    "ancestral_source_break_controls": true,
+    "second_parent_content_control": true,
+    "second_history_routing_control": true,
+    "zero_content_equal_cost_control": true,
+    "fixed_experiment_graph": true,
+    "runtime_learning_mechanism_change": false,
+    "environment_or_reward_change": false,
+    "random_retrieval": false,
+    "query_network": false,
+    "multi_head": false,
+    "multiple_historical_parent_recall": false,
+    "retention_policy_change": false,
+    "language_or_signal_channel": false,
+    "permanent_retention": false
+  }
+}

@@ -140,6 +140,12 @@ class StepStats:
     capacity_maintenance_energy: float = 0.0
     capacity_development_energy: float = 0.0
     functional_module_maintenance_energy: float = 0.0
+    subject_vm_recall_physical_cost_units: int = 0
+    subject_vm_recall_structure_cost_units: int = 0
+    subject_vm_recall_search_cost_units: int = 0
+    subject_vm_recall_read_cost_units: int = 0
+    subject_vm_recall_ingress_cost_units: int = 0
+    subject_vm_recall_physical_energy: float = 0.0
     functional_module_development_energy: float = 0.0
     functional_module_movement_energy: float = 0.0
     functional_module_signal_energy: float = 0.0

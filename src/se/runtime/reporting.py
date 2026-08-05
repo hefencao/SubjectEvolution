@@ -1939,6 +1939,24 @@ class SimulationReportingMixin:
             "functional_module_maintenance_energy_step": (
                 stats.functional_module_maintenance_energy
             ),
+            "subject_vm_recall_physical_cost_units_step": (
+                stats.subject_vm_recall_physical_cost_units
+            ),
+            "subject_vm_recall_structure_cost_units_step": (
+                stats.subject_vm_recall_structure_cost_units
+            ),
+            "subject_vm_recall_search_cost_units_step": (
+                stats.subject_vm_recall_search_cost_units
+            ),
+            "subject_vm_recall_read_cost_units_step": (
+                stats.subject_vm_recall_read_cost_units
+            ),
+            "subject_vm_recall_ingress_cost_units_step": (
+                stats.subject_vm_recall_ingress_cost_units
+            ),
+            "subject_vm_recall_physical_energy_step": (
+                stats.subject_vm_recall_physical_energy
+            ),
             "functional_module_development_energy_step": (
                 stats.functional_module_development_energy
             ),

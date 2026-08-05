@@ -1,0 +1,34 @@
+schema = "se-study-workflow-v1"
+study_id = "d1z_subject_vm_thought_event_t11_selection_separation_v1"
+title = "Subject VM ThoughtEvent T11 shared-source selection separation"
+
+[parameters.config]
+type = "path"
+default = "configs/mvp_short_subject_vm_thought_event_t11_selection_separation.json"
+
+[parameters.seeds]
+type = "csv-int"
+default = "13401,13402,13403,13404,13405,13406,13407,13408,13409"
+
+[parameters.analysis_root]
+type = "path"
+default = "analyses/d1z_subject_vm_thought_event_t11_selection_separation_v1/final"
+
+[parameters.output]
+type = "result-path"
+default = "d1z_subject_vm_thought_event_t11_selection_separation_v1_results.zip"
+
+[steps.run-t11-study]
+command = ["se-subject-vm-thought-event-t11-study", "--config", "{config}", "--seeds", "{seeds}", "--output", "{analysis_root}/study", "--overwrite"]
+
+[steps.assess-t11]
+command = ["se-subject-vm-thought-event-t11", "{analysis_root}/study/study_report.json", "--output", "{analysis_root}/thought_event_t11_selection_separation.json", "--summary-output", "{analysis_root}/thought_event_t11_summary.md"]
+
+[steps.pack-results]
+requires_json = [
+  { path = "{analysis_root}/thought_event_t11_selection_separation.json", field = "passed", equals = true },
+  { path = "{analysis_root}/thought_event_t11_selection_separation.json", field = "selection_separation.experimental_downstream_selection_response_observed", equals = true },
+  { path = "{analysis_root}/thought_event_t11_selection_separation.json", field = "cost_axis.cost_mediated_selection_test_informative", equals = false },
+  { path = "{analysis_root}/thought_event_t11_selection_separation.json", field = "qualification.natural_selection_claim_authorized", equals = false }
+]
+command = ["python", "scripts/package_thought_event_t11_results.py", "--project", ".", "--analysis-root", "{analysis_root}", "--output", "{output}"]

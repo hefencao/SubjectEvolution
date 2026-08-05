@@ -1,0 +1,98 @@
+{
+  "schema": "se-subject-vm-thought-event-t11-selection-separation-decision-v1",
+  "project_version": "0.174.0",
+  "task_type": "BRANCH-EXP",
+  "status": "qualified-shared-source-downstream-expression-selection-separation-cost-support-sparse",
+  "study_definition": "studies/d1z_subject_vm_thought_event_t11_selection_separation_v1/study.json",
+  "formal_assessment_fixture": "tests/fixtures/thought_event_t11_selection_separation.json",
+  "assessment_sha256": "04ee722deee0be6a9f684883599f6699b6062d2c1f520146685be0a0a096aa6a",
+  "study_sha256": "eb84f578a54959af0f3d629366833366e2d3ebc3acc91e232dc32602158645be",
+  "seed_count": 9,
+  "shared_source_contract": {
+    "all_arms_restore_exact_same_checkpoint": true,
+    "standing_structure_and_expression_variation_present": true,
+    "population_pairing_birth_death_budget_matched": true,
+    "branch_mutation_disabled_and_inheritance_exact": true,
+    "clone_and_checkpoint_exact": true
+  },
+  "downstream_expression_axis": {
+    "downstream_expression_choice_nonnegative_within_every_pair_generation": true,
+    "strict_downstream_expression_differential_present_in_every_seed": true,
+    "final_expression_advantage_vs_neutral": {
+      "min": 0.119638342410326,
+      "median": 0.31071915477514267,
+      "max": 0.7525552082806826
+    },
+    "final_expression_advantage_vs_permuted_control": {
+      "min": 0.0637192390859127,
+      "median": 0.17343446798622608,
+      "max": 0.756487884093076
+    },
+    "final_dominant_origin_difference_vs_neutral": {
+      "min": 0.25,
+      "median": 0.375,
+      "max": 0.5
+    },
+    "experimental_downstream_selection_response_observed": true,
+    "natural_selection_or_fitness_test": false,
+    "runtime_reward_or_value_added": false
+  },
+  "cost_axis": {
+    "source_maintenance_ranges": [
+      [
+        12,
+        12
+      ],
+      [
+        12,
+        12
+      ],
+      [
+        12,
+        12
+      ],
+      [
+        12,
+        12
+      ],
+      [
+        12,
+        12
+      ],
+      [
+        12,
+        12
+      ],
+      [
+        12,
+        12
+      ],
+      [
+        12,
+        12
+      ],
+      [
+        0,
+        12
+      ]
+    ],
+    "within_source_cost_variation_present": true,
+    "cost_variant_seed_count": 1,
+    "cost_response_seed_count": 1,
+    "constant_cost_seed_count": 8,
+    "cost_conditioned_arm_matches_neutral_on_constant_cost_sources": true,
+    "source_balanced_cost_support": false,
+    "cost_mediated_selection_test_informative": false,
+    "root_cause": "Eight sources contain only valid one-path/one-edge structures and therefore all cost 12. One source contains a neutralized inactive path and exposes only the coarse 0-versus-12 difference. Current count-only cost does not distinguish valid active single-path variants."
+  },
+  "interpretation": {
+    "experimental_downstream_selection_response_authorized": true,
+    "natural_selection_claim_authorized": false,
+    "fitness_advantage_claim_authorized": false,
+    "recall_structure_cognitive_advantage_claim_authorized": false,
+    "cost_selection_claim_authorized": false,
+    "thought_chain_claim_authorized": false,
+    "multi_head_or_retention_authorized": false,
+    "next_boundary": "T12 phenotype-sensitive recall-structure cost substrate and neutral-disabled contracts before any physical or ecological selection interpretation"
+  }
+}

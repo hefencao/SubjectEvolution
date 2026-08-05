@@ -159,7 +159,7 @@ def test_thought_event_language_contract_is_chinese_and_non_runtime() -> None:
         "不增加独立 `RETHINK`",
     ):
         assert marker in text
-    assert "状态：**T3 最小前向 recall 机制 smoke 已冻结；T4 仅获延迟信息效用与 lineage echo 审计资格，语言与通信仍未实现**" in text
+    assert "状态：**T13 共享 source 物理成本耦合已冻结；T14 仅获多代健康周转资格，语言与通信仍未实现**" in text
     assert len(text.splitlines()) < 600
 
 

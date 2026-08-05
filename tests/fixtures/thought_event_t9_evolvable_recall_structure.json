@@ -1,0 +1,98 @@
+{
+  "schema": "se-subject-vm-thought-event-t9-evolvable-recall-structure-assessment-v1",
+  "project_version": "0.172.0",
+  "study_report": "study_report.json",
+  "study_sha256": "804b00bade56baaa081f7131ffc7b661d64702a8d81f646b15155bc1e719b9f8",
+  "seed_count": 9,
+  "seeds": [
+    13201,
+    13202,
+    13203,
+    13204,
+    13205,
+    13206,
+    13207,
+    13208,
+    13209
+  ],
+  "status": "qualified-bounded-heritable-neutralizable-recall-structure-substrate",
+  "passed": true,
+  "mechanism_contract": {
+    "disabled_structure_evolution_exact_inheritance": true,
+    "enabled_zero_mutation_exact_inheritance": true,
+    "bounded_mutation_changes_structure": true,
+    "port_gate_routing_all_mutate": true,
+    "gate_bounds_preserved": true,
+    "mutated_structure_is_expressed_by_activation": true,
+    "clone_and_checkpoint_exact": true,
+    "invalid_structure_deterministically_neutralized": true,
+    "structure_maintenance_costed": true,
+    "simulation_random_stream_consumed": false,
+    "cross_seed_structure_diversity": true,
+    "maximum_simultaneous_recall_paths": 1,
+    "multi_head_enabled": false,
+    "retention_policy_change": false
+  },
+  "mutation_counts": {
+    "mutated_births": [
+      16,
+      16,
+      16,
+      16,
+      16,
+      16,
+      16,
+      16,
+      16
+    ],
+    "port_mutations": [
+      16,
+      16,
+      16,
+      16,
+      16,
+      16,
+      16,
+      16,
+      16
+    ],
+    "gate_mutations": [
+      16,
+      16,
+      15,
+      15,
+      16,
+      16,
+      16,
+      15,
+      15
+    ],
+    "routing_mutations": [
+      16,
+      16,
+      15,
+      15,
+      16,
+      16,
+      16,
+      15,
+      15
+    ]
+  },
+  "qualification": {
+    "mechanism_and_neutrality_smoke_authorized": true,
+    "selection_discovered_useful_recall_claim_authorized": false,
+    "thought_chain_emergence_claim_authorized": false,
+    "multi_head_authorized": false,
+    "retention_promotion_authorized": false,
+    "language_authorized": false,
+    "next_stage": "T10 source-health and hereditary-variation audit before any selection claim"
+  },
+  "forbidden_claims": [
+    "evolution selected a useful chain of thought",
+    "mutation frequency is cognitive value",
+    "recall structure is semantic memory",
+    "multi-head or retention is now authorized"
+  ],
+  "assessment_sha256": "7995c2df7aa6f1266127fb70c1fe5660a3598bd11ed59f159b605b5e00cb84d3"
+}

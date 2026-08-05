@@ -1,4 +1,3 @@
 # Analyses
 
-Only derived assessments, audits and compact reports belong here. Simulation
-state, branch outputs and checkpoints belong under `runs/`.
+可复现分析的本地输出属于此目录。正式研究结果必须由对应 `studies/*/workflow.toml` 声明生成，并通过结果打包脚本交付；大型运行数据和临时分析不会进入项目归档。

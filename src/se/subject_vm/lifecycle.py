@@ -1,18 +1,186 @@
-"""Narrow lifecycle hooks for inert Subject Graph VM state."""
+"""Lifecycle hooks for inherited and bounded-mutated Subject Graph structure."""
 from __future__ import annotations
 
 from dataclasses import dataclass
 
 import numpy as np
 
+from .config import SUBJECT_VM_RECALL_STRUCTURE_EVOLUTION_SCHEMA
 from .storage import SubjectVMStorage
+from .thought_event import SubjectVMThoughtEventRecallAccounting
+
+SUBJECT_VM_NO_MUTATION_SCHEMA = "none-v1"
+SUBJECT_VM_RECALL_STRUCTURE_MUTATION_SCHEMA = "bounded-recall-structure-birth-mutation-v1"
+_MASK64 = (1 << 64) - 1
 
 
 @dataclass(frozen=True)
 class SubjectVMMutationPlan:
-    """Frozen Stage-1 mutation boundary; only the no-op schema is authorized."""
+    """Explicit mutation selection for one Subject VM birth batch."""
 
-    schema: str = "none-v1"
+    schema: str = SUBJECT_VM_NO_MUTATION_SCHEMA
+
+
+def _mix64(value: int) -> int:
+    value = (int(value) + 0x9E3779B97F4A7C15) & _MASK64
+    value = ((value ^ (value >> 30)) * 0xBF58476D1CE4E5B9) & _MASK64
+    value = ((value ^ (value >> 27)) * 0x94D049BB133111EB) & _MASK64
+    return (value ^ (value >> 31)) & _MASK64
+
+
+def _draw(seed: int, stream: int) -> float:
+    mixed = _mix64(int(seed) ^ _mix64(int(stream) + 1))
+    return float((mixed >> 11) * (1.0 / (1 << 53)))
+
+
+def _signed_unit(seed: int, stream: int) -> float:
+    # Deterministic, bounded approximately-normal perturbation without consuming
+    # the simulation random stream.  The 12-uniform sum is centered at zero.
+    return sum(_draw(seed, stream * 16 + offset) for offset in range(12)) - 6.0
+
+
+def _identity_seed(
+    *,
+    parent_entity_id: int,
+    child_entity_id: int,
+    child_subject_id: int,
+) -> int:
+    return _mix64(
+        int(parent_entity_id)
+        ^ _mix64(int(child_entity_id))
+        ^ _mix64(int(child_subject_id) << 1)
+    )
+
+
+
+
+def _account_neutralization_cost(
+    storage: SubjectVMStorage,
+    report: dict[str, int],
+    accounting: SubjectVMThoughtEventRecallAccounting,
+) -> None:
+    cfg = storage.cfg.thought_event.recall.structure_evolution.phenotype_cost
+    if not cfg.enabled:
+        return
+    accounting.counted_structure_neutralization_cost_units += (
+        int(report["neutralized_recall_paths"]) * int(cfg.neutralized_path_cost_units)
+        + int(report["neutralized_edges"]) * int(cfg.neutralized_edge_cost_units)
+    )
+
+
+def _mutate_recall_structure_row(
+    storage: SubjectVMStorage,
+    *,
+    parent_row: int,
+    child_row: int,
+    child_entity_id: int,
+    child_subject_id: int,
+    accounting: SubjectVMThoughtEventRecallAccounting,
+) -> None:
+    cfg = storage.cfg.thought_event.recall.structure_evolution
+    accounting.inherited_births += 1
+    report = storage.neutralize_invalid_recall_structure(
+        np.asarray([child_row], dtype=np.int32)
+    )
+    accounting.neutralized_recall_paths += int(report["neutralized_recall_paths"])
+    accounting.neutralized_edges += int(report["neutralized_edges"])
+    _account_neutralization_cost(storage, report, accounting)
+
+    seed = _identity_seed(
+        parent_entity_id=int(storage.owner_entity_id[parent_row]),
+        child_entity_id=int(child_entity_id),
+        child_subject_id=int(child_subject_id),
+    )
+    if _draw(seed, 0) >= float(cfg.mutation_probability):
+        return
+
+    changed_fields = 0
+    active = np.flatnonzero(
+        storage.node_expressed[child_row]
+        & (storage.node_recall_port[child_row] >= 0)
+    )
+    expressed_nodes = np.flatnonzero(storage.node_expressed[child_row])
+    host: int | None = int(active[0]) if active.size else None
+
+    if _draw(seed, 1) < float(cfg.port_mutation_probability) and expressed_nodes.size:
+        if host is None:
+            host = int(expressed_nodes[int(_draw(seed, 2) * expressed_nodes.size) % expressed_nodes.size])
+        choice_count = int(storage.cfg.trace.token_width) + 1
+        choice = int(_draw(seed, 3) * choice_count) % choice_count
+        new_port = -1 if choice == int(storage.cfg.trace.token_width) else choice
+        storage.node_recall_port[child_row, host] = np.int16(new_port)
+        if new_port < 0:
+            storage.node_recall_gate[child_row, host] = np.float32(0.0)
+        accounting.port_mutations += 1
+        changed_fields += 1
+
+    active = np.flatnonzero(
+        storage.node_expressed[child_row]
+        & (storage.node_recall_port[child_row] >= 0)
+    )
+    host = int(active[0]) if active.size else host
+    if (
+        host is not None
+        and int(storage.node_recall_port[child_row, host]) >= 0
+        and _draw(seed, 4) < float(cfg.gate_mutation_probability)
+    ):
+        current = float(storage.node_recall_gate[child_row, host])
+        proposal = current + float(cfg.gate_mutation_std) * _signed_unit(seed, 5)
+        proposal = float(np.clip(proposal, float(cfg.gate_min), float(cfg.gate_max)))
+        if abs(proposal) < 1e-7:
+            fallback = max(float(cfg.gate_mutation_std) * 0.5, 1e-4)
+            proposal = float(np.clip(fallback, float(cfg.gate_min), float(cfg.gate_max)))
+        storage.node_recall_gate[child_row, host] = np.float32(proposal)
+        accounting.gate_mutations += 1
+        changed_fields += 1
+
+    if (
+        host is not None
+        and int(storage.node_recall_port[child_row, host]) >= 0
+        and _draw(seed, 6) < float(cfg.routing_mutation_probability)
+    ):
+        expressed_edges = np.flatnonzero(storage.edge_expressed[child_row])
+        if expressed_edges.size:
+            outgoing = expressed_edges[
+                storage.edge_source[child_row, expressed_edges] == host
+            ]
+            candidates = outgoing if outgoing.size else expressed_edges
+            edge = int(candidates[int(_draw(seed, 7) * candidates.size) % candidates.size])
+            later = expressed_nodes[
+                storage.node_activation_phase[child_row, expressed_nodes]
+                > storage.node_activation_phase[child_row, host]
+            ]
+            if later.size:
+                target = int(later[int(_draw(seed, 8) * later.size) % later.size])
+                storage.edge_delay[child_row, edge] = np.uint16(0)
+            else:
+                alternatives = expressed_nodes[expressed_nodes != host]
+                if alternatives.size:
+                    target = int(
+                        alternatives[
+                            int(_draw(seed, 8) * alternatives.size) % alternatives.size
+                        ]
+                    )
+                    storage.edge_delay[child_row, edge] = np.uint16(1)
+                else:
+                    target = -1
+            if target >= 0:
+                storage.edge_source[child_row, edge] = np.int32(host)
+                storage.edge_target[child_row, edge] = np.int32(target)
+                accounting.routing_mutations += 1
+                changed_fields += 1
+
+    report = storage.neutralize_invalid_recall_structure(
+        np.asarray([child_row], dtype=np.int32)
+    )
+    accounting.neutralized_recall_paths += int(report["neutralized_recall_paths"])
+    accounting.neutralized_edges += int(report["neutralized_edges"])
+    _account_neutralization_cost(storage, report, accounting)
+    if changed_fields:
+        accounting.mutated_births += 1
+        accounting.counted_birth_mutation_cost_units += int(
+            cfg.birth_mutation_base_cost_units
+        ) + changed_fields * int(cfg.birth_mutation_per_field_cost_units)
 
 
 def inherit_birth_rows(
@@ -23,16 +191,51 @@ def inherit_birth_rows(
     child_entity_ids: np.ndarray,
     child_subject_ids: np.ndarray,
     mutation: SubjectVMMutationPlan | None = None,
+    accounting: SubjectVMThoughtEventRecallAccounting | None = None,
 ) -> None:
-    plan = mutation or SubjectVMMutationPlan()
-    if plan.schema != "none-v1":
-        raise ValueError("Subject VM mutation is not authorized in Stage 1")
-    storage.inherit_structure(
-        parent_rows,
-        child_rows,
-        child_entity_ids,
-        child_subject_ids,
+    evolution_cfg = storage.cfg.thought_event.recall.structure_evolution
+    plan = mutation or SubjectVMMutationPlan(
+        schema=(
+            SUBJECT_VM_RECALL_STRUCTURE_MUTATION_SCHEMA
+            if evolution_cfg.enabled
+            else SUBJECT_VM_NO_MUTATION_SCHEMA
+        )
     )
+    if plan.schema not in {
+        SUBJECT_VM_NO_MUTATION_SCHEMA,
+        SUBJECT_VM_RECALL_STRUCTURE_MUTATION_SCHEMA,
+    }:
+        raise ValueError("unsupported Subject VM mutation plan")
+    if plan.schema == SUBJECT_VM_RECALL_STRUCTURE_MUTATION_SCHEMA:
+        if not evolution_cfg.enabled or evolution_cfg.schema != SUBJECT_VM_RECALL_STRUCTURE_EVOLUTION_SCHEMA:
+            raise ValueError("Subject VM recall mutation requires enabled T9 config")
+        if accounting is None:
+            raise ValueError("Subject VM recall mutation requires accounting")
+
+    parents = np.asarray(parent_rows, dtype=np.int32)
+    children = np.asarray(child_rows, dtype=np.int32)
+    child_entities = np.asarray(child_entity_ids, dtype=np.uint64)
+    child_subjects = np.asarray(child_subject_ids, dtype=np.uint64)
+    storage.inherit_structure(parents, children, child_entities, child_subjects)
+    if plan.schema == SUBJECT_VM_NO_MUTATION_SCHEMA:
+        return
+    assert accounting is not None
+    for parent, child, entity_id, subject_id in zip(
+        parents.tolist(),
+        children.tolist(),
+        child_entities.tolist(),
+        child_subjects.tolist(),
+        strict=True,
+    ):
+        _mutate_recall_structure_row(
+            storage,
+            parent_row=int(parent),
+            child_row=int(child),
+            child_entity_id=int(entity_id),
+            child_subject_id=int(subject_id),
+            accounting=accounting,
+        )
+    storage.validate_internal()
 
 
 def release_dead_rows(
@@ -68,6 +271,8 @@ def compact_rows(
 
 
 __all__ = [
+    "SUBJECT_VM_NO_MUTATION_SCHEMA",
+    "SUBJECT_VM_RECALL_STRUCTURE_MUTATION_SCHEMA",
     "SubjectVMMutationPlan",
     "compact_rows",
     "inherit_birth_rows",

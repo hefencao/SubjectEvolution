@@ -13,7 +13,7 @@
 | SG-05 | 持续性 | BLOCKED | 临时 graph-parameter 效应能否在独立论证的决策规则下持续？ | 需要可复现下游证据和单独 keep/revert 合同。 |
 | SG-06 | Topology evolution | BLOCKED | topology、readout 和 addressing 能否演化而不退化为不可诊断搜索？ | 需要成本、development、inheritance、neutralization 和健康 source 资格。 |
 | SG-09 | REST output 上游来源 | OPEN | 哪些 history、association 和 modulation 条件使不同 source 产生不同 edge-forward-gate temporary write？ | Stage 3C-42 已解析 temporary write 之后的执行路径，但未解析 proposal 形成原因；当前不继续机械追加 Stage 3C。 |
-| SG-10 | 思维链与记忆连续性 | NARROWED | 最小前向 recall 是否能携带当前 observation 已缺失的延迟信息，同时避免机械回声、lineage 垄断和 observation 压制？ | T3 已证明单一路径、真实 parent DAG 和等成本 control 可运行，但 parent-child cosine 仍接近 1；只授权 T4 延迟信息效用与 echo 审计。 |
+| SG-10 | 思维链与记忆连续性 | NARROWED | 可演化 recall 结构的物理成本、下游表达与真实生态后果如何分离？ | T13 已把 T12 count units 精确耦合到普通实体能量结算，并用 zero-content/no-recall 等成本控制完成短期消融；八 tick 没有立即崩落，但没有 birth/death。下一步仅授权 T14 shared-source 多代周转资格。 |
 | LANG-01 | 对象指称资格 | OPEN | 如何区分共享行为触发码、跨情境对象指称、组合语言和可复用认知把手？ | 必须使用非对称可观测性、跨情境解纠缠和未见组合；固定路径或极强反馈不能单独证明词义。 |
 | LANG-02 | 跨 seed/区域对齐 | OPEN | 同一类型对象在不同 seed、区域或谱系中是否由不同 signal、subgraph 和 region 指称？ | 不按词形、node ID 或 region 硬对齐；需要功能干预、指称分区、关系结构和未见组合上的 observer-side 映射。 |
 | LANG-03 | 成本约束编码同态 | OPEN | 相似环境统计与带宽成本下，不同世界的基础认知/语言是否形成保持组合关系与相对成本序的同态结构？ | “类似哈夫曼编码”只作为假设；不预设离散、prefix-free、无损、静态或信息论最优编码。 |
@@ -39,20 +39,19 @@ active edge-forward-gate write
 
 ## 4. SG-10：思维链与记忆连续性
 
-T1 已建立统一 ThoughtEvent arena，T2 冻结了 rank-two fixed-bootstrap token 仍低秩且高度局部相似的边界。T3 进一步建立了一条最小前向 recall：每个主体确定性读取最近一个严格早于当前 tick 的 retained ThoughtEvent，并通过 readout-only node 9 的 graph ingress 进入下一轮 activation。
+T1～T7 已建立统一 arena、latest-prior recall、延迟恢复、图中介变换、跨 coordinate 组合和两代重组合。T8 在不增加读取机制的前提下连续执行八代 fixed-graph processing：前四代持续加入新 observation，后四代关闭新输入，并比较 history gate 0.5、1.0、1.5。
 
 正式九 seed panel 证明：
 
-- 每 enabled arm/seed 形成 144 条真实 parent DAG edge，所有 parent age 均为 1 tick；
-- identity、coordinate-rotation 和 zero-content 三臂的搜索、读取、ingress 与 parent-link 计数成本完全一致；
-- zero-content 与 no-recall 的 token 完全一致；
-- identity/rotation 只改变 token coordinate 30，并可由 parent token 和 `0.25` gate 在最大 `5.96e-8` 残差内重建；
-- event identity、action、sampled probability 和 action potentials 在所有 arm 中一致。
+- 所有 generation 的图执行可精确重建，最大残差 `2.2623733553217562e-07`；
+- 前四代的新 observation 均保持局部必要性，下界 `0.6741636735215311`；
+- contractive gate 快速衰减，unit gate 缓慢衰减，amplifying gate 趋近非零有界吸引子；
+- lineage depth 达 8，但每主体仍由单一 root、单一 latest parent 和单一 coordinate 支配；
+- 内容、routing、zero-content 与 no-recall controls 按声明工作，action 语义不变。
 
-但 identity parent-child cosine 的跨 seed 中位数仍为 0.999081～0.999789。该机制当前只证明历史内容能进入统一图，并未证明内容携带当前 observation 缺失的信息，也未证明 parent-child 关系产生了实质加工。SG-10 因此收窄为：在保持同一单一路径和成本预算时，recall 是否产生可复现的延迟信息效用，以及 latest-parent 链是否形成 echo chamber、lineage monopoly 或对新 observation 的压制。
+因此 T8 证明有界重复 graph processing 可运行。T9 已进一步把 recall port、gate 与 routing 暴露为有界出生 mutation，并建立继承、clone、checkpoint、中和与成本合同。T10 已确认结构变异可在受控健康 source、真实 birth/death lifecycle 和多代 lineage 中持续。当前问题收窄为：在共享 source/checkpoint 下，如何区分中性漂移、结构成本、结构退化与任何可能的下游选择效应。
 
-T4 之前不授权 multi-head、temperature、固定 retrieval role、reference-count retention、永久记忆、思维链或语言资格。
-
+T13 物理成本耦合与共享 source 消融通过前仍不授权自然选择、适应度、multi-head、temperature、固定 retrieval role、reference-count retention、永久记忆、多历史 parent selector、语言或世界频道。
 
 ## 5. LANG-01～04：语言、指称与跨世界结构
 
@@ -80,3 +79,9 @@ GPU 可用性、测试发现、source fingerprint、console-entry metadata、打
 ## 8. 更新规则
 
 暂定观察保留在分析产物或当前迭代记录中。验证后的结果只进入 `docs/results/` 一次；只有未解决问题被新增、实质收窄、阻塞或暂停时才更新本注册表。
+
+
+T11 进一步表明：共享 source 下可用 observer-side downstream expression 排序产生稳定 lineage response，但这只是实验性条件替换；当前 count-only maintenance cost 对有效单路径表型缺少分辨率。不能将下游表达幅度解释为价值，也不能用单个 inactive path 的 0/12 差异支持跨 source 成本选择。
+
+
+T12 建立了表型敏感但价值中立的结构计数成本；T13 又将这些计数通过普通实体能量结算精确扣除，并用结构/操作消融、zero-content 和 no-recall cost-matched control 分离物理扣除与 recalled content。短期没有立即崩落，但尚无 birth/death 或多代 source-health 证据，不能据此重新解释 T11 为自然选择。

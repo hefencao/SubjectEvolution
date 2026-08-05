@@ -1,0 +1,67 @@
+{
+  "schema": "se-subject-vm-thought-event-t10-source-health-assessment-v1",
+  "project_version": "0.173.0",
+  "study_report": "study_report.json",
+  "study_sha256": "74c4cb3586ea3fbafed6d170f4d61cf139d8e27476d99d9398b5cadb8db9ba66",
+  "seed_count": 9,
+  "seeds": [
+    13301,
+    13302,
+    13303,
+    13304,
+    13305,
+    13306,
+    13307,
+    13308,
+    13309
+  ],
+  "status": "qualified-controlled-source-health-with-multigeneration-hereditary-variation",
+  "passed": true,
+  "source_health_contract": {
+    "stable_population_through_four_replacements": true,
+    "disabled_and_zero_mutation_exact_inheritance": true,
+    "bounded_variation_present": true,
+    "inherited_variants_persist_without_remutation": true,
+    "active_recall_path_fraction_preserved": true,
+    "gate_bounds_preserved": true,
+    "clone_and_checkpoint_exact": true,
+    "neutralization_rate_bounded": true,
+    "mutation_and_maintenance_costed": true,
+    "cross_seed_structure_diversity": true,
+    "selection_enabled": false,
+    "maximum_simultaneous_recall_paths": 1,
+    "multi_head_enabled": false,
+    "retention_policy_change": false
+  },
+  "observed_ranges": {
+    "final_unique_structure_count": [
+      13,
+      16
+    ],
+    "retained_variant_exact_fraction": [
+      0.36363636363636365,
+      0.6538461538461539
+    ],
+    "final_active_recall_fraction": [
+      0.9375,
+      1.0
+    ]
+  },
+  "qualification": {
+    "controlled_source_health_authorized": true,
+    "natural_selection_claim_authorized": false,
+    "fitness_advantage_claim_authorized": false,
+    "thought_chain_emergence_claim_authorized": false,
+    "multi_head_authorized": false,
+    "retention_promotion_authorized": false,
+    "language_authorized": false,
+    "next_stage": "T11 shared-source neutral drift versus downstream selection audit before any adaptive claim"
+  },
+  "forbidden_claims": [
+    "natural selection preferred a recall structure",
+    "mutation persistence is cognitive value",
+    "controlled population replacement is ecological fitness",
+    "source health proves a chain of thought"
+  ],
+  "assessment_sha256": "f62f1999af90b9051841221d559b75b0bffd3ca9cd205c42a4a244fdb85bc7db"
+}

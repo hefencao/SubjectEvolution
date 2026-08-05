@@ -223,6 +223,18 @@ study 由 `workflow.toml` 声明。每个参数都有类型、默认值和说明
 
 release packaging、patch replay、archive governance 与 isolated wheel/sdist 检查只验证可迁移性，不改变科学结论。
 
+
+### ThoughtEvent 有界链动力学边界
+
+T8 已证明同一 fixed graph/latest-prior 路径可连续执行八代，并随 history gate 呈现快速衰减、缓慢衰减或非零有界吸引子。该结果仍是 experiment-only 单 coordinate、单 parent recurrence。下一步只能把 recall ingress port、gate 与 routing 暴露为有界、可遗传、可中和结构参数；不得据此直接增加 multi-head、retention 或语言。
+
+
+## T13 物理成本结算边界
+
+`SubjectVMRecallPhysicalCostConfig` 是表型成本下默认关闭的可选结算合同。Subject VM activation 只生成 per-row cost batch；simulation 在普通 end-of-tick existence-cost settlement 中将声明的 structure/search/read/ingress count units 换算为实体能量扣除。该路径不读取 Objective-Fact、value、observer expression score 或语言语义。
+
+Study-only no-recall cost-matched control 只用于共享 checkpoint 消融，不是 runtime 的通用认知接口。T13 只证明短期精确物理结算和不立即崩落；birth/death 周转、选择和生态适应度仍需 T14 独立资格。
+
 ## 10. 文档边界
 
 | 文档 | 应包含 | 不得包含 |
@@ -239,3 +251,8 @@ release packaging、patch replay、archive governance 与 isolated wheel/sdist �
 | `CHANGELOG.md` | 已交付版本变化 | 科学待办列表 |
 
 Subject VM 的详细协议和机制语义由 `docs/PARTITIONED_SUBJECT_GRAPH_VM.md` 与 `protocols/decisions/` 管理。
+
+
+## T12 表型敏感成本边界
+
+`SubjectVMRecallStructureCostConfig` 是 `structure_evolution` 下默认关闭的可选合同；`recall_cost.py` 只读取 Subject VM 结构数组并返回 per-row cost breakdown。runtime 负责将实际 search/read/ingress 与静态维护分项累计到 recall accounting。该层不修改 energy、Objective-Fact、action 或 retention。

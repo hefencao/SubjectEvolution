@@ -1,3 +1,75 @@
+# Changelog
+
+## 0.176.0
+
+- 新增 ThoughtEvent T13 九 seed 共享 source 物理成本耦合与分项消融。
+- 将 T12 count units 通过普通实体能量结算路径可选扣除，并报告结构、搜索、读取和 ingress 分项。
+- 增加 zero-content 与 study-only no-recall 等成本控制；未观察到八 tick 立即崩落，但未资格化 birth/death 周转。
+- 下一边界为 T14 shared-source 多代健康周转资格。
+
+## 0.175.0
+
+- 新增 ThoughtEvent T12 九 seed 表型敏感 recall-structure 成本底物。
+- active path、单 coordinate ingress、gate magnitude、routed edge、edge gate、bandwidth、cross-region 和 neutralization 均可分项重建。
+- disabled/zero-gate/neutralized path 不再支付 search/read/ingress；相同宽度 port identity 与不同 content mode 保持等结构成本。
+- 成本仍为 value-free count-only instrumentation，不扣除 energy；下一边界为 T13 物理成本耦合与消融审计。
+
+## 0.174.0
+
+- 新增 ThoughtEvent T11 九 seed 共享 source 选择分离审计；四臂共享 snapshot、配对和 birth/death 预算，分支后关闭 mutation。
+- downstream-expression 条件响应在 9/9 seed 中相对 neutral drift 与 score-permutation control 分离，但 observer score 不具有价值或适应度语义。
+- 冻结当前 count-only 成本底物缺陷：8/9 source 的有效单路径结构成本恒为 12，仅一个 inactive path 暴露粗粒度 0/12 差异；不授权成本选择结论。
+- 下一边界为 T12 表型敏感 recall-structure 成本底物和 neutral-disabled 合同。
+
+## 0.173.0
+
+- 新增 ThoughtEvent T10 九 seed 受控 source-health 与 hereditary-variation 审计，16 条 lineage 连续完成四次全量 birth/death 代际替换。
+- 冻结多代 exact inheritance、结构多样性、变异保留、active recall path、clone/checkpoint、中和和成本合同。
+- 明确人口规模由审计 harness 固定，T10 不构成自然选择、适应度、思维链或语义记忆证据；下一边界为 T11 中性漂移与下游选择分离。
+
+## 0.172.0
+
+- 新增 ThoughtEvent T9 九 seed 可演化 recall 结构底物 smoke，将 recall port、gate 与相关 edge routing 纳入有界出生 mutation。
+- 结构 mutation 由稳定 identity 确定性派生，不消耗仿真随机流；mutation 后结构可继承、clone、checkpoint 并由普通 activation 表达。
+- 新增非法 recall ingress/edge 的确定性中和，以及 birth mutation 与每 tick structure maintenance 计数成本。
+- T9 仅资格化机制与中立性；不宣称自然选择发现了有用思维链，不授权 multi-head、retention 或语言。
+
+## 0.171.0
+
+- 新增 ThoughtEvent T8 九 seed 有界八代链动力学审计，在不增加读取机制的前提下比较 history gate `0.5`、`1.0` 与 `1.5`。
+- 每一代 latest parent 与新 observation 通过同一固定图路径形成下一代 ThoughtEvent；后四代关闭新 observation，用于区分衰减、慢变残留与非零吸引子。
+- 八代图执行最大重建残差为 `2.2623733553217562e-07`，新 observation 必要性下界为 `0.6741636735215311`。
+- contractive gate 的隐藏尾段降至起点约 `6.23%`；amplifying gate 在 activation clip 内趋近非零吸引子，证明 lineage 变长本身不等于加工加深。
+- T8 仍为 single-root、single-coordinate、single-parent 固定图递归；下一项转为 T9 可演化 recall port/gate/routing 结构边界，不授权 multi-head、retention 或语言。
+
+## 0.170.0
+
+- 新增 ThoughtEvent T7 九 seed 多代重组合审计；验证 `A + B → C` 后真实 recalled C 可在下一 tick 与 D 形成 grandchild E。
+- T7 冻结两代 event identity、祖先来源必要性、内容/routing/zero-content controls 与等成本边界；每代仍为单历史 parent，不授权完整思维链、multi-head、retention 或语言。
+## 0.169.0
+
+- 新增 ThoughtEvent T6 九 seed 跨 coordinate 历史—当前组合审计及 no-composition、history-only、current-only equal-cost、rotated-history 与 routing-shuffle 对照。
+- 固定图路径将 `parent[31]` 与独立 `signal-1` 经两条普通 node/edge path 汇入 `tanh node 11`，形成 `child[29]`，不拥有 action output。
+- 图路径最大精确重建残差为 `2.1920419812637704e-08`；移除历史或当前来源的最小 child 变化分别为 `0.9550930857658386` 和 `0.9601118564605713`。
+- 同号分层出现 `0.029615819454193115` 的非加性交互；routing shuffle 将历史贡献改道到 coordinate 28，child coordinate 29 回到 current-only。
+- T6 只授权固定图中的跨 coordinate 历史—当前组合；lineage 仍为单 root、单 latest parent，不授权完整思维链、multi-head、retention、多历史 parent 或语言。
+
+## 0.168.0
+
+- 新增 ThoughtEvent T5 九 seed 图中介 parent-child transformation 审计及直接回灌、no-recall、内容置换、routing shuffle 与 zero-content 对照。
+- 固定图路径为 `parent[31] → tanh node 8 → zero-delay edge 1 → tanh node 10 + current cue → child[31]`，不拥有 action output。
+- 图路径最大精确重建残差为 `2.1920419812637704e-08`；隐藏输入阶段最佳固定标量 parent 系数仍留下 `0.00039002192223752674` 最大残差。
+- routing shuffle 将 recalled effect 改道到 coordinate 30，child coordinate 31 回到 no-recall；zero-content 与 graph no-recall 完全一致。
+- T5 只授权固定图中的非线性 parent-child 变换；lineage 仍是单 root、单 parent、同 coordinate 递归，不授权思维链、multi-head、retention 或语言。
+
+## 0.167.0
+
+- 新增 ThoughtEvent T4 九 seed 双 cue probe，验证当前 observation 缺失时的内容特异延迟表示恢复。
+- identity arm 隐藏 cue 符号恢复率为 1.0；rotate control 为 0.5；no-recall 与 zero-content 不保留 cue。
+- 冻结 latest-parent 单 root lineage 垄断：每主体最大 depth 9、dominant-root descendant fraction 1.0。
+- coordinate 30 echo 严格按 gate `0.25` 递归；相反 cue 处旧 echo 比例为 `0.00390625`，未压制新 cue。
+- 结果只授权 T5 图内 parent-child transformation 审计，不授权生态效用、思维链、multi-head 或 retention。
+
 # 版本变更记录
 
 ## 0.166.0

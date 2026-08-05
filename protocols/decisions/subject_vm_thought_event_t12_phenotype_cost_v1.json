@@ -1,0 +1,43 @@
+{
+  "schema": "se-subject-vm-thought-event-t12-phenotype-cost-decision-v1",
+  "project_version": "0.175.0",
+  "task_type": "EVOLVE-SUBJECT",
+  "status": "qualified-phenotype-sensitive-value-free-recall-structure-cost-substrate",
+  "study_definition": "studies/d1z_subject_vm_thought_event_t12_phenotype_cost_v1/study.json",
+  "formal_assessment_fixture": "tests/fixtures/thought_event_t12_phenotype_cost.json",
+  "assessment_sha256": "3ce6add17637dec9a2039f1a6b15d65b1b1be1239f2770bccb58b83470c4dc16",
+  "study_sha256": "1c786b184a608946ee06e2b875573985132a013fbdd665d4cafa33cd624d2f66",
+  "seed_count": 9,
+  "cost_contract": {
+    "active_path_and_one_coordinate_ingress_costed": true,
+    "gate_magnitude_quantized": true,
+    "routed_edge_gate_and_bandwidth_costed": true,
+    "cross_region_routing_costed": true,
+    "disabled_and_zero_gate_avoid_search_and_read": true,
+    "equal_width_port_identity_equal_cost": true,
+    "content_mode_does_not_change_structure_cost": true,
+    "invalid_structure_neutralization_one_time_costed": true,
+    "clone_and_checkpoint_exact": true
+  },
+  "pre_registered_static_costs": {
+    "disabled-path": 0,
+    "configured-zero-gate": 0,
+    "low-phenotype": 14,
+    "medium-phenotype": 21,
+    "alternate-port-equal-width-control": 21,
+    "high-cross-region-phenotype": 37,
+    "zero-content-equal-structure-control": 21,
+    "invalid-neutralized-maintenance": 0,
+    "invalid-neutralized-one-time": 24
+  },
+  "interpretation": {
+    "count_only_instrumentation": true,
+    "energy_debited": false,
+    "objective_fact_value_or_fitness_used": false,
+    "physical_energy_coupling_authorized": false,
+    "natural_selection_claim_authorized": false,
+    "cognitive_value_claim_authorized": false,
+    "multi_head_or_retention_authorized": false,
+    "next_boundary": "T13 shared-source physical cost coupling and ablation audit before ecological selection claims"
+  }
+}

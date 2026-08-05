@@ -1,0 +1,2907 @@
+{
+  "schema": "se-subject-vm-thought-event-t8-chain-dynamics-assessment-v1",
+  "project_version": "0.171.0",
+  "study_report": "study_report.json",
+  "study_sha256": "b834a5c3083aecec55c1c00ca61e964520bf0dad4f16827a0f278990f089a95f",
+  "seed_count": 9,
+  "seeds": [
+    13101,
+    13102,
+    13103,
+    13104,
+    13105,
+    13106,
+    13107,
+    13108,
+    13109
+  ],
+  "status": "qualified-bounded-eight-generation-recurrence-with-gate-dependent-dynamics-still-mechanical-single-parent",
+  "passed": true,
+  "mechanism_contract": {
+    "maximum_graph_reconstruction_residual": 2.2623733553217562e-07,
+    "fresh_current_necessity_across_seeds": {
+      "min": 0.6741636735215311,
+      "median": 0.6741636735215311,
+      "max": 0.6741636735215311
+    },
+    "parent_content_control_difference_across_seeds": {
+      "min": 2.8490543365478516,
+      "median": 2.8490543365478516,
+      "max": 2.8490543365478516
+    },
+    "equal_cost_enabled_controls": true,
+    "action_event_semantics_unchanged": true,
+    "single_latest_prior_selector_unchanged": true,
+    "maximum_simultaneous_recall_paths": 1,
+    "multi_head_enabled": false,
+    "retention_policy_change": false
+  },
+  "dynamics": {
+    "generation_count_after_root": 8,
+    "fresh_input_generations": 4,
+    "hidden_tail_generations": 4,
+    "contractive_gate_decays_toward_zero": true,
+    "unit_gate_slowly_decays_without_new_input": true,
+    "amplifying_gate_approaches_bounded_nonzero_attractor": true,
+    "activation_clip_reached": false,
+    "fixed_point_or_echo_behaviour_is_gate_dependent": true,
+    "per_seed": [
+      {
+        "seed": 13101,
+        "dynamics": {
+          "graph-contractive-identity": {
+            "median_abs_by_lag": [
+              0.9897276759147644,
+              0.9860453009605408,
+              0.5049290955066681,
+              0.7406265437602997,
+              0.6243384480476379,
+              0.31135955452919006,
+              0.1555791199207306,
+              0.07777699455618858,
+              0.03888692706823349
+            ],
+            "hidden_tail_strictly_decreasing": true,
+            "hidden_tail_strictly_increasing": false,
+            "hidden_tail_final_to_start_ratio": 0.062285010942120224,
+            "fixed_point_residual_start": 0.31295883528162455,
+            "fixed_point_residual_final": 0.019443654952711744,
+            "maximum_abs_value": 1.4702807664871216
+          },
+          "graph-unit-identity": {
+            "median_abs_by_lag": [
+              0.9897276759147644,
+              0.9751065042801201,
+              0.9419997036457062,
+              0.940238393843174,
+              0.8999969363212585,
+              0.8923556506633759,
+              0.8849101066589355,
+              0.8776519596576691,
+              0.8705733120441437
+            ],
+            "hidden_tail_strictly_decreasing": true,
+            "hidden_tail_strictly_increasing": false,
+            "hidden_tail_final_to_start_ratio": 0.9673069728466143,
+            "fixed_point_residual_start": 0.0075082119210332365,
+            "fixed_point_residual_final": 0.006800545283424331,
+            "maximum_abs_value": 1.9400979280471802
+          },
+          "graph-amplifying-identity": {
+            "median_abs_by_lag": [
+              0.9897276759147644,
+              1.438885122537613,
+              2.0541239976882935,
+              2.78803950548172,
+              3.6158406734466553,
+              4.4545063972473145,
+              5.0972981452941895,
+              5.496396780014038,
+              5.705093145370483
+            ],
+            "hidden_tail_strictly_decreasing": false,
+            "hidden_tail_strictly_increasing": true,
+            "hidden_tail_final_to_start_ratio": 1.5778054567687387,
+            "fixed_point_residual_start": 0.8776201957551093,
+            "fixed_point_residual_final": 0.09814707969533654,
+            "maximum_abs_value": 5.78769588470459
+          },
+          "graph-unit-history-only": {
+            "median_abs_by_lag": [
+              0.9897276759147644,
+              0.9797658324241638,
+              0.970099151134491,
+              0.9607133269309998,
+              0.9515950083732605,
+              0.9427317380905151,
+              0.9341118335723877,
+              0.9257243275642395,
+              0.9175589680671692
+            ],
+            "hidden_tail_strictly_decreasing": true,
+            "hidden_tail_strictly_increasing": false,
+            "hidden_tail_final_to_start_ratio": 0.9642326409800368,
+            "fixed_point_residual_start": 0.008863275491053924,
+            "fixed_point_residual_final": 0.007952853080086975,
+            "maximum_abs_value": 0.9897276759147644
+          }
+        }
+      },
+      {
+        "seed": 13102,
+        "dynamics": {
+          "graph-contractive-identity": {
+            "median_abs_by_lag": [
+              0.9897276759147644,
+              0.9860453009605408,
+              0.5049290955066681,
+              0.7406265437602997,
+              0.6243384480476379,
+              0.31135955452919006,
+              0.1555791199207306,
+              0.07777699455618858,
+              0.03888692706823349
+            ],
+            "hidden_tail_strictly_decreasing": true,
+            "hidden_tail_strictly_increasing": false,
+            "hidden_tail_final_to_start_ratio": 0.062285010942120224,
+            "fixed_point_residual_start": 0.31295883528162455,
+            "fixed_point_residual_final": 0.019443654952711744,
+            "maximum_abs_value": 1.4702807664871216
+          },
+          "graph-unit-identity": {
+            "median_abs_by_lag": [
+              0.9897276759147644,
+              0.9751065042801201,
+              0.9419997036457062,
+              0.940238393843174,
+              0.8999969363212585,
+              0.8923556506633759,
+              0.8849101066589355,
+              0.8776519596576691,
+              0.8705733120441437
+            ],
+            "hidden_tail_strictly_decreasing": true,
+            "hidden_tail_strictly_increasing": false,
+            "hidden_tail_final_to_start_ratio": 0.9673069728466143,
+            "fixed_point_residual_start": 0.0075082119210332365,
+            "fixed_point_residual_final": 0.006800545283424331,
+            "maximum_abs_value": 1.9400979280471802
+          },
+          "graph-amplifying-identity": {
+            "median_abs_by_lag": [
+              0.9897276759147644,
+              1.438885122537613,
+              2.0541239976882935,
+              2.78803950548172,
+              3.6158406734466553,
+              4.4545063972473145,
+              5.0972981452941895,
+              5.496396780014038,
+              5.705093145370483
+            ],
+            "hidden_tail_strictly_decreasing": false,
+            "hidden_tail_strictly_increasing": true,
+            "hidden_tail_final_to_start_ratio": 1.5778054567687387,
+            "fixed_point_residual_start": 0.8776201957551093,
+            "fixed_point_residual_final": 0.09814707969533654,
+            "maximum_abs_value": 5.78769588470459
+          },
+          "graph-unit-history-only": {
+            "median_abs_by_lag": [
+              0.9897276759147644,
+              0.9797658324241638,
+              0.970099151134491,
+              0.9607133269309998,
+              0.9515950083732605,
+              0.9427317380905151,
+              0.9341118335723877,
+              0.9257243275642395,
+              0.9175589680671692
+            ],
+            "hidden_tail_strictly_decreasing": true,
+            "hidden_tail_strictly_increasing": false,
+            "hidden_tail_final_to_start_ratio": 0.9642326409800368,
+            "fixed_point_residual_start": 0.008863275491053924,
+            "fixed_point_residual_final": 0.007952853080086975,
+            "maximum_abs_value": 0.9897276759147644
+          }
+        }
+      },
+      {
+        "seed": 13103,
+        "dynamics": {
+          "graph-contractive-identity": {
+            "median_abs_by_lag": [
+              0.9897276759147644,
+              0.9860453009605408,
+              0.5049290955066681,
+              0.7406265437602997,
+              0.6243384480476379,
+              0.31135955452919006,
+              0.1555791199207306,
+              0.07777699455618858,
+              0.03888692706823349
+            ],
+            "hidden_tail_strictly_decreasing": true,
+            "hidden_tail_strictly_increasing": false,
+            "hidden_tail_final_to_start_ratio": 0.062285010942120224,
+            "fixed_point_residual_start": 0.31295883528162455,
+            "fixed_point_residual_final": 0.019443654952711744,
+            "maximum_abs_value": 1.4702807664871216
+          },
+          "graph-unit-identity": {
+            "median_abs_by_lag": [
+              0.9897276759147644,
+              0.9751065042801201,
+              0.9419997036457062,
+              0.940238393843174,
+              0.8999969363212585,
+              0.8923556506633759,
+              0.8849101066589355,
+              0.8776519596576691,
+              0.8705733120441437
+            ],
+            "hidden_tail_strictly_decreasing": true,
+            "hidden_tail_strictly_increasing": false,
+            "hidden_tail_final_to_start_ratio": 0.9673069728466143,
+            "fixed_point_residual_start": 0.0075082119210332365,
+            "fixed_point_residual_final": 0.006800545283424331,
+            "maximum_abs_value": 1.9400979280471802
+          },
+          "graph-amplifying-identity": {
+            "median_abs_by_lag": [
+              0.9897276759147644,
+              1.438885122537613,
+              2.0541239976882935,
+              2.78803950548172,
+              3.6158406734466553,
+              4.4545063972473145,
+              5.0972981452941895,
+              5.496396780014038,
+              5.705093145370483
+            ],
+            "hidden_tail_strictly_decreasing": false,
+            "hidden_tail_strictly_increasing": true,
+            "hidden_tail_final_to_start_ratio": 1.5778054567687387,
+            "fixed_point_residual_start": 0.8776201957551093,
+            "fixed_point_residual_final": 0.09814707969533654,
+            "maximum_abs_value": 5.78769588470459
+          },
+          "graph-unit-history-only": {
+            "median_abs_by_lag": [
+              0.9897276759147644,
+              0.9797658324241638,
+              0.970099151134491,
+              0.9607133269309998,
+              0.9515950083732605,
+              0.9427317380905151,
+              0.9341118335723877,
+              0.9257243275642395,
+              0.9175589680671692
+            ],
+            "hidden_tail_strictly_decreasing": true,
+            "hidden_tail_strictly_increasing": false,
+            "hidden_tail_final_to_start_ratio": 0.9642326409800368,
+            "fixed_point_residual_start": 0.008863275491053924,
+            "fixed_point_residual_final": 0.007952853080086975,
+            "maximum_abs_value": 0.9897276759147644
+          }
+        }
+      },
+      {
+        "seed": 13104,
+        "dynamics": {
+          "graph-contractive-identity": {
+            "median_abs_by_lag": [
+              0.9897276759147644,
+              0.9860453009605408,
+              0.5049290955066681,
+              0.7406265437602997,
+              0.6243384480476379,
+              0.31135955452919006,
+              0.1555791199207306,
+              0.07777699455618858,
+              0.03888692706823349
+            ],
+            "hidden_tail_strictly_decreasing": true,
+            "hidden_tail_strictly_increasing": false,
+            "hidden_tail_final_to_start_ratio": 0.062285010942120224,
+            "fixed_point_residual_start": 0.31295883528162455,
+            "fixed_point_residual_final": 0.019443654952711744,
+            "maximum_abs_value": 1.4702807664871216
+          },
+          "graph-unit-identity": {
+            "median_abs_by_lag": [
+              0.9897276759147644,
+              0.9751065042801201,
+              0.9419997036457062,
+              0.940238393843174,
+              0.8999969363212585,
+              0.8923556506633759,
+              0.8849101066589355,
+              0.8776519596576691,
+              0.8705733120441437
+            ],
+            "hidden_tail_strictly_decreasing": true,
+            "hidden_tail_strictly_increasing": false,
+            "hidden_tail_final_to_start_ratio": 0.9673069728466143,
+            "fixed_point_residual_start": 0.0075082119210332365,
+            "fixed_point_residual_final": 0.006800545283424331,
+            "maximum_abs_value": 1.9400979280471802
+          },
+          "graph-amplifying-identity": {
+            "median_abs_by_lag": [
+              0.9897276759147644,
+              1.438885122537613,
+              2.0541239976882935,
+              2.78803950548172,
+              3.6158406734466553,
+              4.4545063972473145,
+              5.0972981452941895,
+              5.496396780014038,
+              5.705093145370483
+            ],
+            "hidden_tail_strictly_decreasing": false,
+            "hidden_tail_strictly_increasing": true,
+            "hidden_tail_final_to_start_ratio": 1.5778054567687387,
+            "fixed_point_residual_start": 0.8776201957551093,
+            "fixed_point_residual_final": 0.09814707969533654,
+            "maximum_abs_value": 5.78769588470459
+          },
+          "graph-unit-history-only": {
+            "median_abs_by_lag": [
+              0.9897276759147644,
+              0.9797658324241638,
+              0.970099151134491,
+              0.9607133269309998,
+              0.9515950083732605,
+              0.9427317380905151,
+              0.9341118335723877,
+              0.9257243275642395,
+              0.9175589680671692
+            ],
+            "hidden_tail_strictly_decreasing": true,
+            "hidden_tail_strictly_increasing": false,
+            "hidden_tail_final_to_start_ratio": 0.9642326409800368,
+            "fixed_point_residual_start": 0.008863275491053924,
+            "fixed_point_residual_final": 0.007952853080086975,
+            "maximum_abs_value": 0.9897276759147644
+          }
+        }
+      },
+      {
+        "seed": 13105,
+        "dynamics": {
+          "graph-contractive-identity": {
+            "median_abs_by_lag": [
+              0.9897276759147644,
+              0.9860453009605408,
+              0.5049290955066681,
+              0.7406265437602997,
+              0.6243384480476379,
+              0.31135955452919006,
+              0.1555791199207306,
+              0.07777699455618858,
+              0.03888692706823349
+            ],
+            "hidden_tail_strictly_decreasing": true,
+            "hidden_tail_strictly_increasing": false,
+            "hidden_tail_final_to_start_ratio": 0.062285010942120224,
+            "fixed_point_residual_start": 0.31295883528162455,
+            "fixed_point_residual_final": 0.019443654952711744,
+            "maximum_abs_value": 1.4702807664871216
+          },
+          "graph-unit-identity": {
+            "median_abs_by_lag": [
+              0.9897276759147644,
+              0.9751065042801201,
+              0.9419997036457062,
+              0.940238393843174,
+              0.8999969363212585,
+              0.8923556506633759,
+              0.8849101066589355,
+              0.8776519596576691,
+              0.8705733120441437
+            ],
+            "hidden_tail_strictly_decreasing": true,
+            "hidden_tail_strictly_increasing": false,
+            "hidden_tail_final_to_start_ratio": 0.9673069728466143,
+            "fixed_point_residual_start": 0.0075082119210332365,
+            "fixed_point_residual_final": 0.006800545283424331,
+            "maximum_abs_value": 1.9400979280471802
+          },
+          "graph-amplifying-identity": {
+            "median_abs_by_lag": [
+              0.9897276759147644,
+              1.438885122537613,
+              2.0541239976882935,
+              2.78803950548172,
+              3.6158406734466553,
+              4.4545063972473145,
+              5.0972981452941895,
+              5.496396780014038,
+              5.705093145370483
+            ],
+            "hidden_tail_strictly_decreasing": false,
+            "hidden_tail_strictly_increasing": true,
+            "hidden_tail_final_to_start_ratio": 1.5778054567687387,
+            "fixed_point_residual_start": 0.8776201957551093,
+            "fixed_point_residual_final": 0.09814707969533654,
+            "maximum_abs_value": 5.78769588470459
+          },
+          "graph-unit-history-only": {
+            "median_abs_by_lag": [
+              0.9897276759147644,
+              0.9797658324241638,
+              0.970099151134491,
+              0.9607133269309998,
+              0.9515950083732605,
+              0.9427317380905151,
+              0.9341118335723877,
+              0.9257243275642395,
+              0.9175589680671692
+            ],
+            "hidden_tail_strictly_decreasing": true,
+            "hidden_tail_strictly_increasing": false,
+            "hidden_tail_final_to_start_ratio": 0.9642326409800368,
+            "fixed_point_residual_start": 0.008863275491053924,
+            "fixed_point_residual_final": 0.007952853080086975,
+            "maximum_abs_value": 0.9897276759147644
+          }
+        }
+      },
+      {
+        "seed": 13106,
+        "dynamics": {
+          "graph-contractive-identity": {
+            "median_abs_by_lag": [
+              0.9897276759147644,
+              0.9860453009605408,
+              0.5049290955066681,
+              0.7406265437602997,
+              0.6243384480476379,
+              0.31135955452919006,
+              0.1555791199207306,
+              0.07777699455618858,
+              0.03888692706823349
+            ],
+            "hidden_tail_strictly_decreasing": true,
+            "hidden_tail_strictly_increasing": false,
+            "hidden_tail_final_to_start_ratio": 0.062285010942120224,
+            "fixed_point_residual_start": 0.31295883528162455,
+            "fixed_point_residual_final": 0.019443654952711744,
+            "maximum_abs_value": 1.4702807664871216
+          },
+          "graph-unit-identity": {
+            "median_abs_by_lag": [
+              0.9897276759147644,
+              0.9751065042801201,
+              0.9419997036457062,
+              0.940238393843174,
+              0.8999969363212585,
+              0.8923556506633759,
+              0.8849101066589355,
+              0.8776519596576691,
+              0.8705733120441437
+            ],
+            "hidden_tail_strictly_decreasing": true,
+            "hidden_tail_strictly_increasing": false,
+            "hidden_tail_final_to_start_ratio": 0.9673069728466143,
+            "fixed_point_residual_start": 0.0075082119210332365,
+            "fixed_point_residual_final": 0.006800545283424331,
+            "maximum_abs_value": 1.9400979280471802
+          },
+          "graph-amplifying-identity": {
+            "median_abs_by_lag": [
+              0.9897276759147644,
+              1.438885122537613,
+              2.0541239976882935,
+              2.78803950548172,
+              3.6158406734466553,
+              4.4545063972473145,
+              5.0972981452941895,
+              5.496396780014038,
+              5.705093145370483
+            ],
+            "hidden_tail_strictly_decreasing": false,
+            "hidden_tail_strictly_increasing": true,
+            "hidden_tail_final_to_start_ratio": 1.5778054567687387,
+            "fixed_point_residual_start": 0.8776201957551093,
+            "fixed_point_residual_final": 0.09814707969533654,
+            "maximum_abs_value": 5.78769588470459
+          },
+          "graph-unit-history-only": {
+            "median_abs_by_lag": [
+              0.9897276759147644,
+              0.9797658324241638,
+              0.970099151134491,
+              0.9607133269309998,
+              0.9515950083732605,
+              0.9427317380905151,
+              0.9341118335723877,
+              0.9257243275642395,
+              0.9175589680671692
+            ],
+            "hidden_tail_strictly_decreasing": true,
+            "hidden_tail_strictly_increasing": false,
+            "hidden_tail_final_to_start_ratio": 0.9642326409800368,
+            "fixed_point_residual_start": 0.008863275491053924,
+            "fixed_point_residual_final": 0.007952853080086975,
+            "maximum_abs_value": 0.9897276759147644
+          }
+        }
+      },
+      {
+        "seed": 13107,
+        "dynamics": {
+          "graph-contractive-identity": {
+            "median_abs_by_lag": [
+              0.9897276759147644,
+              0.9860453009605408,
+              0.5049290955066681,
+              0.7406265437602997,
+              0.6243384480476379,
+              0.31135955452919006,
+              0.1555791199207306,
+              0.07777699455618858,
+              0.03888692706823349
+            ],
+            "hidden_tail_strictly_decreasing": true,
+            "hidden_tail_strictly_increasing": false,
+            "hidden_tail_final_to_start_ratio": 0.062285010942120224,
+            "fixed_point_residual_start": 0.31295883528162455,
+            "fixed_point_residual_final": 0.019443654952711744,
+            "maximum_abs_value": 1.4702807664871216
+          },
+          "graph-unit-identity": {
+            "median_abs_by_lag": [
+              0.9897276759147644,
+              0.9751065042801201,
+              0.9419997036457062,
+              0.940238393843174,
+              0.8999969363212585,
+              0.8923556506633759,
+              0.8849101066589355,
+              0.8776519596576691,
+              0.8705733120441437
+            ],
+            "hidden_tail_strictly_decreasing": true,
+            "hidden_tail_strictly_increasing": false,
+            "hidden_tail_final_to_start_ratio": 0.9673069728466143,
+            "fixed_point_residual_start": 0.0075082119210332365,
+            "fixed_point_residual_final": 0.006800545283424331,
+            "maximum_abs_value": 1.9400979280471802
+          },
+          "graph-amplifying-identity": {
+            "median_abs_by_lag": [
+              0.9897276759147644,
+              1.438885122537613,
+              2.0541239976882935,
+              2.78803950548172,
+              3.6158406734466553,
+              4.4545063972473145,
+              5.0972981452941895,
+              5.496396780014038,
+              5.705093145370483
+            ],
+            "hidden_tail_strictly_decreasing": false,
+            "hidden_tail_strictly_increasing": true,
+            "hidden_tail_final_to_start_ratio": 1.5778054567687387,
+            "fixed_point_residual_start": 0.8776201957551093,
+            "fixed_point_residual_final": 0.09814707969533654,
+            "maximum_abs_value": 5.78769588470459
+          },
+          "graph-unit-history-only": {
+            "median_abs_by_lag": [
+              0.9897276759147644,
+              0.9797658324241638,
+              0.970099151134491,
+              0.9607133269309998,
+              0.9515950083732605,
+              0.9427317380905151,
+              0.9341118335723877,
+              0.9257243275642395,
+              0.9175589680671692
+            ],
+            "hidden_tail_strictly_decreasing": true,
+            "hidden_tail_strictly_increasing": false,
+            "hidden_tail_final_to_start_ratio": 0.9642326409800368,
+            "fixed_point_residual_start": 0.008863275491053924,
+            "fixed_point_residual_final": 0.007952853080086975,
+            "maximum_abs_value": 0.9897276759147644
+          }
+        }
+      },
+      {
+        "seed": 13108,
+        "dynamics": {
+          "graph-contractive-identity": {
+            "median_abs_by_lag": [
+              0.9897276759147644,
+              0.9860453009605408,
+              0.5049290955066681,
+              0.7406265437602997,
+              0.6243384480476379,
+              0.31135955452919006,
+              0.1555791199207306,
+              0.07777699455618858,
+              0.03888692706823349
+            ],
+            "hidden_tail_strictly_decreasing": true,
+            "hidden_tail_strictly_increasing": false,
+            "hidden_tail_final_to_start_ratio": 0.062285010942120224,
+            "fixed_point_residual_start": 0.31295883528162455,
+            "fixed_point_residual_final": 0.019443654952711744,
+            "maximum_abs_value": 1.4702807664871216
+          },
+          "graph-unit-identity": {
+            "median_abs_by_lag": [
+              0.9897276759147644,
+              0.9751065042801201,
+              0.9419997036457062,
+              0.940238393843174,
+              0.8999969363212585,
+              0.8923556506633759,
+              0.8849101066589355,
+              0.8776519596576691,
+              0.8705733120441437
+            ],
+            "hidden_tail_strictly_decreasing": true,
+            "hidden_tail_strictly_increasing": false,
+            "hidden_tail_final_to_start_ratio": 0.9673069728466143,
+            "fixed_point_residual_start": 0.0075082119210332365,
+            "fixed_point_residual_final": 0.006800545283424331,
+            "maximum_abs_value": 1.9400979280471802
+          },
+          "graph-amplifying-identity": {
+            "median_abs_by_lag": [
+              0.9897276759147644,
+              1.438885122537613,
+              2.0541239976882935,
+              2.78803950548172,
+              3.6158406734466553,
+              4.4545063972473145,
+              5.0972981452941895,
+              5.496396780014038,
+              5.705093145370483
+            ],
+            "hidden_tail_strictly_decreasing": false,
+            "hidden_tail_strictly_increasing": true,
+            "hidden_tail_final_to_start_ratio": 1.5778054567687387,
+            "fixed_point_residual_start": 0.8776201957551093,
+            "fixed_point_residual_final": 0.09814707969533654,
+            "maximum_abs_value": 5.78769588470459
+          },
+          "graph-unit-history-only": {
+            "median_abs_by_lag": [
+              0.9897276759147644,
+              0.9797658324241638,
+              0.970099151134491,
+              0.9607133269309998,
+              0.9515950083732605,
+              0.9427317380905151,
+              0.9341118335723877,
+              0.9257243275642395,
+              0.9175589680671692
+            ],
+            "hidden_tail_strictly_decreasing": true,
+            "hidden_tail_strictly_increasing": false,
+            "hidden_tail_final_to_start_ratio": 0.9642326409800368,
+            "fixed_point_residual_start": 0.008863275491053924,
+            "fixed_point_residual_final": 0.007952853080086975,
+            "maximum_abs_value": 0.9897276759147644
+          }
+        }
+      },
+      {
+        "seed": 13109,
+        "dynamics": {
+          "graph-contractive-identity": {
+            "median_abs_by_lag": [
+              0.9897276759147644,
+              0.9860453009605408,
+              0.5049290955066681,
+              0.7406265437602997,
+              0.6243384480476379,
+              0.31135955452919006,
+              0.1555791199207306,
+              0.07777699455618858,
+              0.03888692706823349
+            ],
+            "hidden_tail_strictly_decreasing": true,
+            "hidden_tail_strictly_increasing": false,
+            "hidden_tail_final_to_start_ratio": 0.062285010942120224,
+            "fixed_point_residual_start": 0.31295883528162455,
+            "fixed_point_residual_final": 0.019443654952711744,
+            "maximum_abs_value": 1.4702807664871216
+          },
+          "graph-unit-identity": {
+            "median_abs_by_lag": [
+              0.9897276759147644,
+              0.9751065042801201,
+              0.9419997036457062,
+              0.940238393843174,
+              0.8999969363212585,
+              0.8923556506633759,
+              0.8849101066589355,
+              0.8776519596576691,
+              0.8705733120441437
+            ],
+            "hidden_tail_strictly_decreasing": true,
+            "hidden_tail_strictly_increasing": false,
+            "hidden_tail_final_to_start_ratio": 0.9673069728466143,
+            "fixed_point_residual_start": 0.0075082119210332365,
+            "fixed_point_residual_final": 0.006800545283424331,
+            "maximum_abs_value": 1.9400979280471802
+          },
+          "graph-amplifying-identity": {
+            "median_abs_by_lag": [
+              0.9897276759147644,
+              1.438885122537613,
+              2.0541239976882935,
+              2.78803950548172,
+              3.6158406734466553,
+              4.4545063972473145,
+              5.0972981452941895,
+              5.496396780014038,
+              5.705093145370483
+            ],
+            "hidden_tail_strictly_decreasing": false,
+            "hidden_tail_strictly_increasing": true,
+            "hidden_tail_final_to_start_ratio": 1.5778054567687387,
+            "fixed_point_residual_start": 0.8776201957551093,
+            "fixed_point_residual_final": 0.09814707969533654,
+            "maximum_abs_value": 5.78769588470459
+          },
+          "graph-unit-history-only": {
+            "median_abs_by_lag": [
+              0.9897276759147644,
+              0.9797658324241638,
+              0.970099151134491,
+              0.9607133269309998,
+              0.9515950083732605,
+              0.9427317380905151,
+              0.9341118335723877,
+              0.9257243275642395,
+              0.9175589680671692
+            ],
+            "hidden_tail_strictly_decreasing": true,
+            "hidden_tail_strictly_increasing": false,
+            "hidden_tail_final_to_start_ratio": 0.9642326409800368,
+            "fixed_point_residual_start": 0.008863275491053924,
+            "fixed_point_residual_final": 0.007952853080086975,
+            "maximum_abs_value": 0.9897276759147644
+          }
+        }
+      }
+    ]
+  },
+  "lineage": {
+    "maximum_depth": 8,
+    "single_root_fraction": 1.0,
+    "multiple_parent_event_ids_per_child": false,
+    "lineage_branching_observed": false,
+    "interpretation": "Eight one-tick generations are mechanically linked through one latest-prior parent. Increasing depth does not by itself imply increasing thought depth; the fixed graph shows gate-dependent decay or attractor dynamics and remains a single-coordinate recurrence."
+  },
+  "qualification": {
+    "formal_nine_seed_panel": true,
+    "bounded_repeated_graph_processing_claim_authorized": true,
+    "open_ended_chain_of_thought_claim_authorized": false,
+    "distributed_representation_claim_authorized": false,
+    "multi_head_or_retention_implementation_authorized": false,
+    "next_evolvable_recall_structure_stage_authorized": true
+  },
+  "per_seed": [
+    {
+      "seed": 13101,
+      "semantic_identity": {
+        "graph-current-only-no-recall": {
+          "event_id": true,
+          "entity_id": true,
+          "subject_id": true,
+          "tick": true,
+          "lag": true,
+          "base_a": true,
+          "base_b": true,
+          "base_phase": true,
+          "base_distractor": true,
+          "fresh_input_event": true,
+          "hidden_tail_event": true,
+          "action_id": true,
+          "sampled_probability": true,
+          "action_potentials": true
+        },
+        "graph-contractive-identity": {
+          "event_id": true,
+          "entity_id": true,
+          "subject_id": true,
+          "tick": true,
+          "lag": true,
+          "base_a": true,
+          "base_b": true,
+          "base_phase": true,
+          "base_distractor": true,
+          "fresh_input_event": true,
+          "hidden_tail_event": true,
+          "action_id": true,
+          "sampled_probability": true,
+          "action_potentials": true
+        },
+        "graph-unit-identity": {
+          "event_id": true,
+          "entity_id": true,
+          "subject_id": true,
+          "tick": true,
+          "lag": true,
+          "base_a": true,
+          "base_b": true,
+          "base_phase": true,
+          "base_distractor": true,
+          "fresh_input_event": true,
+          "hidden_tail_event": true,
+          "action_id": true,
+          "sampled_probability": true,
+          "action_potentials": true
+        },
+        "graph-amplifying-identity": {
+          "event_id": true,
+          "entity_id": true,
+          "subject_id": true,
+          "tick": true,
+          "lag": true,
+          "base_a": true,
+          "base_b": true,
+          "base_phase": true,
+          "base_distractor": true,
+          "fresh_input_event": true,
+          "hidden_tail_event": true,
+          "action_id": true,
+          "sampled_probability": true,
+          "action_potentials": true
+        },
+        "graph-unit-history-only": {
+          "event_id": true,
+          "entity_id": true,
+          "subject_id": true,
+          "tick": true,
+          "lag": true,
+          "base_a": true,
+          "base_b": true,
+          "base_phase": true,
+          "base_distractor": true,
+          "fresh_input_event": true,
+          "hidden_tail_event": true,
+          "action_id": true,
+          "sampled_probability": true,
+          "action_potentials": true
+        },
+        "graph-unit-parent-content-control": {
+          "event_id": true,
+          "entity_id": true,
+          "subject_id": true,
+          "tick": true,
+          "lag": true,
+          "base_a": true,
+          "base_b": true,
+          "base_phase": true,
+          "base_distractor": true,
+          "fresh_input_event": true,
+          "hidden_tail_event": true,
+          "action_id": true,
+          "sampled_probability": true,
+          "action_potentials": true
+        },
+        "graph-unit-routing-shuffle-control": {
+          "event_id": true,
+          "entity_id": true,
+          "subject_id": true,
+          "tick": true,
+          "lag": true,
+          "base_a": true,
+          "base_b": true,
+          "base_phase": true,
+          "base_distractor": true,
+          "fresh_input_event": true,
+          "hidden_tail_event": true,
+          "action_id": true,
+          "sampled_probability": true,
+          "action_potentials": true
+        },
+        "graph-zero-content-equal-cost-control": {
+          "event_id": true,
+          "entity_id": true,
+          "subject_id": true,
+          "tick": true,
+          "lag": true,
+          "base_a": true,
+          "base_b": true,
+          "base_phase": true,
+          "base_distractor": true,
+          "fresh_input_event": true,
+          "hidden_tail_event": true,
+          "action_id": true,
+          "sampled_probability": true,
+          "action_potentials": true
+        }
+      },
+      "enabled_equal_recall_costs": true,
+      "maximum_graph_reconstruction_residual": 2.2623733553217562e-07,
+      "minimum_fresh_current_necessity": 0.6741636735215311,
+      "maximum_zero_content_vs_no_recall_residual": 0.0,
+      "maximum_routing_shuffle_vs_no_recall_residual": 0.0,
+      "maximum_parent_content_control_difference": 2.8490543365478516,
+      "dynamics": {
+        "graph-contractive-identity": {
+          "median_abs_by_lag": [
+            0.9897276759147644,
+            0.9860453009605408,
+            0.5049290955066681,
+            0.7406265437602997,
+            0.6243384480476379,
+            0.31135955452919006,
+            0.1555791199207306,
+            0.07777699455618858,
+            0.03888692706823349
+          ],
+          "hidden_tail_strictly_decreasing": true,
+          "hidden_tail_strictly_increasing": false,
+          "hidden_tail_final_to_start_ratio": 0.062285010942120224,
+          "fixed_point_residual_start": 0.31295883528162455,
+          "fixed_point_residual_final": 0.019443654952711744,
+          "maximum_abs_value": 1.4702807664871216
+        },
+        "graph-unit-identity": {
+          "median_abs_by_lag": [
+            0.9897276759147644,
+            0.9751065042801201,
+            0.9419997036457062,
+            0.940238393843174,
+            0.8999969363212585,
+            0.8923556506633759,
+            0.8849101066589355,
+            0.8776519596576691,
+            0.8705733120441437
+          ],
+          "hidden_tail_strictly_decreasing": true,
+          "hidden_tail_strictly_increasing": false,
+          "hidden_tail_final_to_start_ratio": 0.9673069728466143,
+          "fixed_point_residual_start": 0.0075082119210332365,
+          "fixed_point_residual_final": 0.006800545283424331,
+          "maximum_abs_value": 1.9400979280471802
+        },
+        "graph-amplifying-identity": {
+          "median_abs_by_lag": [
+            0.9897276759147644,
+            1.438885122537613,
+            2.0541239976882935,
+            2.78803950548172,
+            3.6158406734466553,
+            4.4545063972473145,
+            5.0972981452941895,
+            5.496396780014038,
+            5.705093145370483
+          ],
+          "hidden_tail_strictly_decreasing": false,
+          "hidden_tail_strictly_increasing": true,
+          "hidden_tail_final_to_start_ratio": 1.5778054567687387,
+          "fixed_point_residual_start": 0.8776201957551093,
+          "fixed_point_residual_final": 0.09814707969533654,
+          "maximum_abs_value": 5.78769588470459
+        },
+        "graph-unit-history-only": {
+          "median_abs_by_lag": [
+            0.9897276759147644,
+            0.9797658324241638,
+            0.970099151134491,
+            0.9607133269309998,
+            0.9515950083732605,
+            0.9427317380905151,
+            0.9341118335723877,
+            0.9257243275642395,
+            0.9175589680671692
+          ],
+          "hidden_tail_strictly_decreasing": true,
+          "hidden_tail_strictly_increasing": false,
+          "hidden_tail_final_to_start_ratio": 0.9642326409800368,
+          "fixed_point_residual_start": 0.008863275491053924,
+          "fixed_point_residual_final": 0.007952853080086975,
+          "maximum_abs_value": 0.9897276759147644
+        }
+      },
+      "parent_age_ticks": [
+        1
+      ],
+      "maximum_lineage_depth": 8,
+      "minimum_dominant_root_fraction": 1.0,
+      "multiple_historical_parents_per_child": false,
+      "final_enabled_recall_cost_tuple": [
+        4608,
+        4096,
+        128,
+        4608,
+        4224,
+        128,
+        128,
+        128
+      ]
+    },
+    {
+      "seed": 13102,
+      "semantic_identity": {
+        "graph-current-only-no-recall": {
+          "event_id": true,
+          "entity_id": true,
+          "subject_id": true,
+          "tick": true,
+          "lag": true,
+          "base_a": true,
+          "base_b": true,
+          "base_phase": true,
+          "base_distractor": true,
+          "fresh_input_event": true,
+          "hidden_tail_event": true,
+          "action_id": true,
+          "sampled_probability": true,
+          "action_potentials": true
+        },
+        "graph-contractive-identity": {
+          "event_id": true,
+          "entity_id": true,
+          "subject_id": true,
+          "tick": true,
+          "lag": true,
+          "base_a": true,
+          "base_b": true,
+          "base_phase": true,
+          "base_distractor": true,
+          "fresh_input_event": true,
+          "hidden_tail_event": true,
+          "action_id": true,
+          "sampled_probability": true,
+          "action_potentials": true
+        },
+        "graph-unit-identity": {
+          "event_id": true,
+          "entity_id": true,
+          "subject_id": true,
+          "tick": true,
+          "lag": true,
+          "base_a": true,
+          "base_b": true,
+          "base_phase": true,
+          "base_distractor": true,
+          "fresh_input_event": true,
+          "hidden_tail_event": true,
+          "action_id": true,
+          "sampled_probability": true,
+          "action_potentials": true
+        },
+        "graph-amplifying-identity": {
+          "event_id": true,
+          "entity_id": true,
+          "subject_id": true,
+          "tick": true,
+          "lag": true,
+          "base_a": true,
+          "base_b": true,
+          "base_phase": true,
+          "base_distractor": true,
+          "fresh_input_event": true,
+          "hidden_tail_event": true,
+          "action_id": true,
+          "sampled_probability": true,
+          "action_potentials": true
+        },
+        "graph-unit-history-only": {
+          "event_id": true,
+          "entity_id": true,
+          "subject_id": true,
+          "tick": true,
+          "lag": true,
+          "base_a": true,
+          "base_b": true,
+          "base_phase": true,
+          "base_distractor": true,
+          "fresh_input_event": true,
+          "hidden_tail_event": true,
+          "action_id": true,
+          "sampled_probability": true,
+          "action_potentials": true
+        },
+        "graph-unit-parent-content-control": {
+          "event_id": true,
+          "entity_id": true,
+          "subject_id": true,
+          "tick": true,
+          "lag": true,
+          "base_a": true,
+          "base_b": true,
+          "base_phase": true,
+          "base_distractor": true,
+          "fresh_input_event": true,
+          "hidden_tail_event": true,
+          "action_id": true,
+          "sampled_probability": true,
+          "action_potentials": true
+        },
+        "graph-unit-routing-shuffle-control": {
+          "event_id": true,
+          "entity_id": true,
+          "subject_id": true,
+          "tick": true,
+          "lag": true,
+          "base_a": true,
+          "base_b": true,
+          "base_phase": true,
+          "base_distractor": true,
+          "fresh_input_event": true,
+          "hidden_tail_event": true,
+          "action_id": true,
+          "sampled_probability": true,
+          "action_potentials": true
+        },
+        "graph-zero-content-equal-cost-control": {
+          "event_id": true,
+          "entity_id": true,
+          "subject_id": true,
+          "tick": true,
+          "lag": true,
+          "base_a": true,
+          "base_b": true,
+          "base_phase": true,
+          "base_distractor": true,
+          "fresh_input_event": true,
+          "hidden_tail_event": true,
+          "action_id": true,
+          "sampled_probability": true,
+          "action_potentials": true
+        }
+      },
+      "enabled_equal_recall_costs": true,
+      "maximum_graph_reconstruction_residual": 2.2623733553217562e-07,
+      "minimum_fresh_current_necessity": 0.6741636735215311,
+      "maximum_zero_content_vs_no_recall_residual": 0.0,
+      "maximum_routing_shuffle_vs_no_recall_residual": 0.0,
+      "maximum_parent_content_control_difference": 2.8490543365478516,
+      "dynamics": {
+        "graph-contractive-identity": {
+          "median_abs_by_lag": [
+            0.9897276759147644,
+            0.9860453009605408,
+            0.5049290955066681,
+            0.7406265437602997,
+            0.6243384480476379,
+            0.31135955452919006,
+            0.1555791199207306,
+            0.07777699455618858,
+            0.03888692706823349
+          ],
+          "hidden_tail_strictly_decreasing": true,
+          "hidden_tail_strictly_increasing": false,
+          "hidden_tail_final_to_start_ratio": 0.062285010942120224,
+          "fixed_point_residual_start": 0.31295883528162455,
+          "fixed_point_residual_final": 0.019443654952711744,
+          "maximum_abs_value": 1.4702807664871216
+        },
+        "graph-unit-identity": {
+          "median_abs_by_lag": [
+            0.9897276759147644,
+            0.9751065042801201,
+            0.9419997036457062,
+            0.940238393843174,
+            0.8999969363212585,
+            0.8923556506633759,
+            0.8849101066589355,
+            0.8776519596576691,
+            0.8705733120441437
+          ],
+          "hidden_tail_strictly_decreasing": true,
+          "hidden_tail_strictly_increasing": false,
+          "hidden_tail_final_to_start_ratio": 0.9673069728466143,
+          "fixed_point_residual_start": 0.0075082119210332365,
+          "fixed_point_residual_final": 0.006800545283424331,
+          "maximum_abs_value": 1.9400979280471802
+        },
+        "graph-amplifying-identity": {
+          "median_abs_by_lag": [
+            0.9897276759147644,
+            1.438885122537613,
+            2.0541239976882935,
+            2.78803950548172,
+            3.6158406734466553,
+            4.4545063972473145,
+            5.0972981452941895,
+            5.496396780014038,
+            5.705093145370483
+          ],
+          "hidden_tail_strictly_decreasing": false,
+          "hidden_tail_strictly_increasing": true,
+          "hidden_tail_final_to_start_ratio": 1.5778054567687387,
+          "fixed_point_residual_start": 0.8776201957551093,
+          "fixed_point_residual_final": 0.09814707969533654,
+          "maximum_abs_value": 5.78769588470459
+        },
+        "graph-unit-history-only": {
+          "median_abs_by_lag": [
+            0.9897276759147644,
+            0.9797658324241638,
+            0.970099151134491,
+            0.9607133269309998,
+            0.9515950083732605,
+            0.9427317380905151,
+            0.9341118335723877,
+            0.9257243275642395,
+            0.9175589680671692
+          ],
+          "hidden_tail_strictly_decreasing": true,
+          "hidden_tail_strictly_increasing": false,
+          "hidden_tail_final_to_start_ratio": 0.9642326409800368,
+          "fixed_point_residual_start": 0.008863275491053924,
+          "fixed_point_residual_final": 0.007952853080086975,
+          "maximum_abs_value": 0.9897276759147644
+        }
+      },
+      "parent_age_ticks": [
+        1
+      ],
+      "maximum_lineage_depth": 8,
+      "minimum_dominant_root_fraction": 1.0,
+      "multiple_historical_parents_per_child": false,
+      "final_enabled_recall_cost_tuple": [
+        4608,
+        4096,
+        128,
+        4608,
+        4224,
+        128,
+        128,
+        128
+      ]
+    },
+    {
+      "seed": 13103,
+      "semantic_identity": {
+        "graph-current-only-no-recall": {
+          "event_id": true,
+          "entity_id": true,
+          "subject_id": true,
+          "tick": true,
+          "lag": true,
+          "base_a": true,
+          "base_b": true,
+          "base_phase": true,
+          "base_distractor": true,
+          "fresh_input_event": true,
+          "hidden_tail_event": true,
+          "action_id": true,
+          "sampled_probability": true,
+          "action_potentials": true
+        },
+        "graph-contractive-identity": {
+          "event_id": true,
+          "entity_id": true,
+          "subject_id": true,
+          "tick": true,
+          "lag": true,
+          "base_a": true,
+          "base_b": true,
+          "base_phase": true,
+          "base_distractor": true,
+          "fresh_input_event": true,
+          "hidden_tail_event": true,
+          "action_id": true,
+          "sampled_probability": true,
+          "action_potentials": true
+        },
+        "graph-unit-identity": {
+          "event_id": true,
+          "entity_id": true,
+          "subject_id": true,
+          "tick": true,
+          "lag": true,
+          "base_a": true,
+          "base_b": true,
+          "base_phase": true,
+          "base_distractor": true,
+          "fresh_input_event": true,
+          "hidden_tail_event": true,
+          "action_id": true,
+          "sampled_probability": true,
+          "action_potentials": true
+        },
+        "graph-amplifying-identity": {
+          "event_id": true,
+          "entity_id": true,
+          "subject_id": true,
+          "tick": true,
+          "lag": true,
+          "base_a": true,
+          "base_b": true,
+          "base_phase": true,
+          "base_distractor": true,
+          "fresh_input_event": true,
+          "hidden_tail_event": true,
+          "action_id": true,
+          "sampled_probability": true,
+          "action_potentials": true
+        },
+        "graph-unit-history-only": {
+          "event_id": true,
+          "entity_id": true,
+          "subject_id": true,
+          "tick": true,
+          "lag": true,
+          "base_a": true,
+          "base_b": true,
+          "base_phase": true,
+          "base_distractor": true,
+          "fresh_input_event": true,
+          "hidden_tail_event": true,
+          "action_id": true,
+          "sampled_probability": true,
+          "action_potentials": true
+        },
+        "graph-unit-parent-content-control": {
+          "event_id": true,
+          "entity_id": true,
+          "subject_id": true,
+          "tick": true,
+          "lag": true,
+          "base_a": true,
+          "base_b": true,
+          "base_phase": true,
+          "base_distractor": true,
+          "fresh_input_event": true,
+          "hidden_tail_event": true,
+          "action_id": true,
+          "sampled_probability": true,
+          "action_potentials": true
+        },
+        "graph-unit-routing-shuffle-control": {
+          "event_id": true,
+          "entity_id": true,
+          "subject_id": true,
+          "tick": true,
+          "lag": true,
+          "base_a": true,
+          "base_b": true,
+          "base_phase": true,
+          "base_distractor": true,
+          "fresh_input_event": true,
+          "hidden_tail_event": true,
+          "action_id": true,
+          "sampled_probability": true,
+          "action_potentials": true
+        },
+        "graph-zero-content-equal-cost-control": {
+          "event_id": true,
+          "entity_id": true,
+          "subject_id": true,
+          "tick": true,
+          "lag": true,
+          "base_a": true,
+          "base_b": true,
+          "base_phase": true,
+          "base_distractor": true,
+          "fresh_input_event": true,
+          "hidden_tail_event": true,
+          "action_id": true,
+          "sampled_probability": true,
+          "action_potentials": true
+        }
+      },
+      "enabled_equal_recall_costs": true,
+      "maximum_graph_reconstruction_residual": 2.2623733553217562e-07,
+      "minimum_fresh_current_necessity": 0.6741636735215311,
+      "maximum_zero_content_vs_no_recall_residual": 0.0,
+      "maximum_routing_shuffle_vs_no_recall_residual": 0.0,
+      "maximum_parent_content_control_difference": 2.8490543365478516,
+      "dynamics": {
+        "graph-contractive-identity": {
+          "median_abs_by_lag": [
+            0.9897276759147644,
+            0.9860453009605408,
+            0.5049290955066681,
+            0.7406265437602997,
+            0.6243384480476379,
+            0.31135955452919006,
+            0.1555791199207306,
+            0.07777699455618858,
+            0.03888692706823349
+          ],
+          "hidden_tail_strictly_decreasing": true,
+          "hidden_tail_strictly_increasing": false,
+          "hidden_tail_final_to_start_ratio": 0.062285010942120224,
+          "fixed_point_residual_start": 0.31295883528162455,
+          "fixed_point_residual_final": 0.019443654952711744,
+          "maximum_abs_value": 1.4702807664871216
+        },
+        "graph-unit-identity": {
+          "median_abs_by_lag": [
+            0.9897276759147644,
+            0.9751065042801201,
+            0.9419997036457062,
+            0.940238393843174,
+            0.8999969363212585,
+            0.8923556506633759,
+            0.8849101066589355,
+            0.8776519596576691,
+            0.8705733120441437
+          ],
+          "hidden_tail_strictly_decreasing": true,
+          "hidden_tail_strictly_increasing": false,
+          "hidden_tail_final_to_start_ratio": 0.9673069728466143,
+          "fixed_point_residual_start": 0.0075082119210332365,
+          "fixed_point_residual_final": 0.006800545283424331,
+          "maximum_abs_value": 1.9400979280471802
+        },
+        "graph-amplifying-identity": {
+          "median_abs_by_lag": [
+            0.9897276759147644,
+            1.438885122537613,
+            2.0541239976882935,
+            2.78803950548172,
+            3.6158406734466553,
+            4.4545063972473145,
+            5.0972981452941895,
+            5.496396780014038,
+            5.705093145370483
+          ],
+          "hidden_tail_strictly_decreasing": false,
+          "hidden_tail_strictly_increasing": true,
+          "hidden_tail_final_to_start_ratio": 1.5778054567687387,
+          "fixed_point_residual_start": 0.8776201957551093,
+          "fixed_point_residual_final": 0.09814707969533654,
+          "maximum_abs_value": 5.78769588470459
+        },
+        "graph-unit-history-only": {
+          "median_abs_by_lag": [
+            0.9897276759147644,
+            0.9797658324241638,
+            0.970099151134491,
+            0.9607133269309998,
+            0.9515950083732605,
+            0.9427317380905151,
+            0.9341118335723877,
+            0.9257243275642395,
+            0.9175589680671692
+          ],
+          "hidden_tail_strictly_decreasing": true,
+          "hidden_tail_strictly_increasing": false,
+          "hidden_tail_final_to_start_ratio": 0.9642326409800368,
+          "fixed_point_residual_start": 0.008863275491053924,
+          "fixed_point_residual_final": 0.007952853080086975,
+          "maximum_abs_value": 0.9897276759147644
+        }
+      },
+      "parent_age_ticks": [
+        1
+      ],
+      "maximum_lineage_depth": 8,
+      "minimum_dominant_root_fraction": 1.0,
+      "multiple_historical_parents_per_child": false,
+      "final_enabled_recall_cost_tuple": [
+        4608,
+        4096,
+        128,
+        4608,
+        4224,
+        128,
+        128,
+        128
+      ]
+    },
+    {
+      "seed": 13104,
+      "semantic_identity": {
+        "graph-current-only-no-recall": {
+          "event_id": true,
+          "entity_id": true,
+          "subject_id": true,
+          "tick": true,
+          "lag": true,
+          "base_a": true,
+          "base_b": true,
+          "base_phase": true,
+          "base_distractor": true,
+          "fresh_input_event": true,
+          "hidden_tail_event": true,
+          "action_id": true,
+          "sampled_probability": true,
+          "action_potentials": true
+        },
+        "graph-contractive-identity": {
+          "event_id": true,
+          "entity_id": true,
+          "subject_id": true,
+          "tick": true,
+          "lag": true,
+          "base_a": true,
+          "base_b": true,
+          "base_phase": true,
+          "base_distractor": true,
+          "fresh_input_event": true,
+          "hidden_tail_event": true,
+          "action_id": true,
+          "sampled_probability": true,
+          "action_potentials": true
+        },
+        "graph-unit-identity": {
+          "event_id": true,
+          "entity_id": true,
+          "subject_id": true,
+          "tick": true,
+          "lag": true,
+          "base_a": true,
+          "base_b": true,
+          "base_phase": true,
+          "base_distractor": true,
+          "fresh_input_event": true,
+          "hidden_tail_event": true,
+          "action_id": true,
+          "sampled_probability": true,
+          "action_potentials": true
+        },
+        "graph-amplifying-identity": {
+          "event_id": true,
+          "entity_id": true,
+          "subject_id": true,
+          "tick": true,
+          "lag": true,
+          "base_a": true,
+          "base_b": true,
+          "base_phase": true,
+          "base_distractor": true,
+          "fresh_input_event": true,
+          "hidden_tail_event": true,
+          "action_id": true,
+          "sampled_probability": true,
+          "action_potentials": true
+        },
+        "graph-unit-history-only": {
+          "event_id": true,
+          "entity_id": true,
+          "subject_id": true,
+          "tick": true,
+          "lag": true,
+          "base_a": true,
+          "base_b": true,
+          "base_phase": true,
+          "base_distractor": true,
+          "fresh_input_event": true,
+          "hidden_tail_event": true,
+          "action_id": true,
+          "sampled_probability": true,
+          "action_potentials": true
+        },
+        "graph-unit-parent-content-control": {
+          "event_id": true,
+          "entity_id": true,
+          "subject_id": true,
+          "tick": true,
+          "lag": true,
+          "base_a": true,
+          "base_b": true,
+          "base_phase": true,
+          "base_distractor": true,
+          "fresh_input_event": true,
+          "hidden_tail_event": true,
+          "action_id": true,
+          "sampled_probability": true,
+          "action_potentials": true
+        },
+        "graph-unit-routing-shuffle-control": {
+          "event_id": true,
+          "entity_id": true,
+          "subject_id": true,
+          "tick": true,
+          "lag": true,
+          "base_a": true,
+          "base_b": true,
+          "base_phase": true,
+          "base_distractor": true,
+          "fresh_input_event": true,
+          "hidden_tail_event": true,
+          "action_id": true,
+          "sampled_probability": true,
+          "action_potentials": true
+        },
+        "graph-zero-content-equal-cost-control": {
+          "event_id": true,
+          "entity_id": true,
+          "subject_id": true,
+          "tick": true,
+          "lag": true,
+          "base_a": true,
+          "base_b": true,
+          "base_phase": true,
+          "base_distractor": true,
+          "fresh_input_event": true,
+          "hidden_tail_event": true,
+          "action_id": true,
+          "sampled_probability": true,
+          "action_potentials": true
+        }
+      },
+      "enabled_equal_recall_costs": true,
+      "maximum_graph_reconstruction_residual": 2.2623733553217562e-07,
+      "minimum_fresh_current_necessity": 0.6741636735215311,
+      "maximum_zero_content_vs_no_recall_residual": 0.0,
+      "maximum_routing_shuffle_vs_no_recall_residual": 0.0,
+      "maximum_parent_content_control_difference": 2.8490543365478516,
+      "dynamics": {
+        "graph-contractive-identity": {
+          "median_abs_by_lag": [
+            0.9897276759147644,
+            0.9860453009605408,
+            0.5049290955066681,
+            0.7406265437602997,
+            0.6243384480476379,
+            0.31135955452919006,
+            0.1555791199207306,
+            0.07777699455618858,
+            0.03888692706823349
+          ],
+          "hidden_tail_strictly_decreasing": true,
+          "hidden_tail_strictly_increasing": false,
+          "hidden_tail_final_to_start_ratio": 0.062285010942120224,
+          "fixed_point_residual_start": 0.31295883528162455,
+          "fixed_point_residual_final": 0.019443654952711744,
+          "maximum_abs_value": 1.4702807664871216
+        },
+        "graph-unit-identity": {
+          "median_abs_by_lag": [
+            0.9897276759147644,
+            0.9751065042801201,
+            0.9419997036457062,
+            0.940238393843174,
+            0.8999969363212585,
+            0.8923556506633759,
+            0.8849101066589355,
+            0.8776519596576691,
+            0.8705733120441437
+          ],
+          "hidden_tail_strictly_decreasing": true,
+          "hidden_tail_strictly_increasing": false,
+          "hidden_tail_final_to_start_ratio": 0.9673069728466143,
+          "fixed_point_residual_start": 0.0075082119210332365,
+          "fixed_point_residual_final": 0.006800545283424331,
+          "maximum_abs_value": 1.9400979280471802
+        },
+        "graph-amplifying-identity": {
+          "median_abs_by_lag": [
+            0.9897276759147644,
+            1.438885122537613,
+            2.0541239976882935,
+            2.78803950548172,
+            3.6158406734466553,
+            4.4545063972473145,
+            5.0972981452941895,
+            5.496396780014038,
+            5.705093145370483
+          ],
+          "hidden_tail_strictly_decreasing": false,
+          "hidden_tail_strictly_increasing": true,
+          "hidden_tail_final_to_start_ratio": 1.5778054567687387,
+          "fixed_point_residual_start": 0.8776201957551093,
+          "fixed_point_residual_final": 0.09814707969533654,
+          "maximum_abs_value": 5.78769588470459
+        },
+        "graph-unit-history-only": {
+          "median_abs_by_lag": [
+            0.9897276759147644,
+            0.9797658324241638,
+            0.970099151134491,
+            0.9607133269309998,
+            0.9515950083732605,
+            0.9427317380905151,
+            0.9341118335723877,
+            0.9257243275642395,
+            0.9175589680671692
+          ],
+          "hidden_tail_strictly_decreasing": true,
+          "hidden_tail_strictly_increasing": false,
+          "hidden_tail_final_to_start_ratio": 0.9642326409800368,
+          "fixed_point_residual_start": 0.008863275491053924,
+          "fixed_point_residual_final": 0.007952853080086975,
+          "maximum_abs_value": 0.9897276759147644
+        }
+      },
+      "parent_age_ticks": [
+        1
+      ],
+      "maximum_lineage_depth": 8,
+      "minimum_dominant_root_fraction": 1.0,
+      "multiple_historical_parents_per_child": false,
+      "final_enabled_recall_cost_tuple": [
+        4608,
+        4096,
+        128,
+        4608,
+        4224,
+        128,
+        128,
+        128
+      ]
+    },
+    {
+      "seed": 13105,
+      "semantic_identity": {
+        "graph-current-only-no-recall": {
+          "event_id": true,
+          "entity_id": true,
+          "subject_id": true,
+          "tick": true,
+          "lag": true,
+          "base_a": true,
+          "base_b": true,
+          "base_phase": true,
+          "base_distractor": true,
+          "fresh_input_event": true,
+          "hidden_tail_event": true,
+          "action_id": true,
+          "sampled_probability": true,
+          "action_potentials": true
+        },
+        "graph-contractive-identity": {
+          "event_id": true,
+          "entity_id": true,
+          "subject_id": true,
+          "tick": true,
+          "lag": true,
+          "base_a": true,
+          "base_b": true,
+          "base_phase": true,
+          "base_distractor": true,
+          "fresh_input_event": true,
+          "hidden_tail_event": true,
+          "action_id": true,
+          "sampled_probability": true,
+          "action_potentials": true
+        },
+        "graph-unit-identity": {
+          "event_id": true,
+          "entity_id": true,
+          "subject_id": true,
+          "tick": true,
+          "lag": true,
+          "base_a": true,
+          "base_b": true,
+          "base_phase": true,
+          "base_distractor": true,
+          "fresh_input_event": true,
+          "hidden_tail_event": true,
+          "action_id": true,
+          "sampled_probability": true,
+          "action_potentials": true
+        },
+        "graph-amplifying-identity": {
+          "event_id": true,
+          "entity_id": true,
+          "subject_id": true,
+          "tick": true,
+          "lag": true,
+          "base_a": true,
+          "base_b": true,
+          "base_phase": true,
+          "base_distractor": true,
+          "fresh_input_event": true,
+          "hidden_tail_event": true,
+          "action_id": true,
+          "sampled_probability": true,
+          "action_potentials": true
+        },
+        "graph-unit-history-only": {
+          "event_id": true,
+          "entity_id": true,
+          "subject_id": true,
+          "tick": true,
+          "lag": true,
+          "base_a": true,
+          "base_b": true,
+          "base_phase": true,
+          "base_distractor": true,
+          "fresh_input_event": true,
+          "hidden_tail_event": true,
+          "action_id": true,
+          "sampled_probability": true,
+          "action_potentials": true
+        },
+        "graph-unit-parent-content-control": {
+          "event_id": true,
+          "entity_id": true,
+          "subject_id": true,
+          "tick": true,
+          "lag": true,
+          "base_a": true,
+          "base_b": true,
+          "base_phase": true,
+          "base_distractor": true,
+          "fresh_input_event": true,
+          "hidden_tail_event": true,
+          "action_id": true,
+          "sampled_probability": true,
+          "action_potentials": true
+        },
+        "graph-unit-routing-shuffle-control": {
+          "event_id": true,
+          "entity_id": true,
+          "subject_id": true,
+          "tick": true,
+          "lag": true,
+          "base_a": true,
+          "base_b": true,
+          "base_phase": true,
+          "base_distractor": true,
+          "fresh_input_event": true,
+          "hidden_tail_event": true,
+          "action_id": true,
+          "sampled_probability": true,
+          "action_potentials": true
+        },
+        "graph-zero-content-equal-cost-control": {
+          "event_id": true,
+          "entity_id": true,
+          "subject_id": true,
+          "tick": true,
+          "lag": true,
+          "base_a": true,
+          "base_b": true,
+          "base_phase": true,
+          "base_distractor": true,
+          "fresh_input_event": true,
+          "hidden_tail_event": true,
+          "action_id": true,
+          "sampled_probability": true,
+          "action_potentials": true
+        }
+      },
+      "enabled_equal_recall_costs": true,
+      "maximum_graph_reconstruction_residual": 2.2623733553217562e-07,
+      "minimum_fresh_current_necessity": 0.6741636735215311,
+      "maximum_zero_content_vs_no_recall_residual": 0.0,
+      "maximum_routing_shuffle_vs_no_recall_residual": 0.0,
+      "maximum_parent_content_control_difference": 2.8490543365478516,
+      "dynamics": {
+        "graph-contractive-identity": {
+          "median_abs_by_lag": [
+            0.9897276759147644,
+            0.9860453009605408,
+            0.5049290955066681,
+            0.7406265437602997,
+            0.6243384480476379,
+            0.31135955452919006,
+            0.1555791199207306,
+            0.07777699455618858,
+            0.03888692706823349
+          ],
+          "hidden_tail_strictly_decreasing": true,
+          "hidden_tail_strictly_increasing": false,
+          "hidden_tail_final_to_start_ratio": 0.062285010942120224,
+          "fixed_point_residual_start": 0.31295883528162455,
+          "fixed_point_residual_final": 0.019443654952711744,
+          "maximum_abs_value": 1.4702807664871216
+        },
+        "graph-unit-identity": {
+          "median_abs_by_lag": [
+            0.9897276759147644,
+            0.9751065042801201,
+            0.9419997036457062,
+            0.940238393843174,
+            0.8999969363212585,
+            0.8923556506633759,
+            0.8849101066589355,
+            0.8776519596576691,
+            0.8705733120441437
+          ],
+          "hidden_tail_strictly_decreasing": true,
+          "hidden_tail_strictly_increasing": false,
+          "hidden_tail_final_to_start_ratio": 0.9673069728466143,
+          "fixed_point_residual_start": 0.0075082119210332365,
+          "fixed_point_residual_final": 0.006800545283424331,
+          "maximum_abs_value": 1.9400979280471802
+        },
+        "graph-amplifying-identity": {
+          "median_abs_by_lag": [
+            0.9897276759147644,
+            1.438885122537613,
+            2.0541239976882935,
+            2.78803950548172,
+            3.6158406734466553,
+            4.4545063972473145,
+            5.0972981452941895,
+            5.496396780014038,
+            5.705093145370483
+          ],
+          "hidden_tail_strictly_decreasing": false,
+          "hidden_tail_strictly_increasing": true,
+          "hidden_tail_final_to_start_ratio": 1.5778054567687387,
+          "fixed_point_residual_start": 0.8776201957551093,
+          "fixed_point_residual_final": 0.09814707969533654,
+          "maximum_abs_value": 5.78769588470459
+        },
+        "graph-unit-history-only": {
+          "median_abs_by_lag": [
+            0.9897276759147644,
+            0.9797658324241638,
+            0.970099151134491,
+            0.9607133269309998,
+            0.9515950083732605,
+            0.9427317380905151,
+            0.9341118335723877,
+            0.9257243275642395,
+            0.9175589680671692
+          ],
+          "hidden_tail_strictly_decreasing": true,
+          "hidden_tail_strictly_increasing": false,
+          "hidden_tail_final_to_start_ratio": 0.9642326409800368,
+          "fixed_point_residual_start": 0.008863275491053924,
+          "fixed_point_residual_final": 0.007952853080086975,
+          "maximum_abs_value": 0.9897276759147644
+        }
+      },
+      "parent_age_ticks": [
+        1
+      ],
+      "maximum_lineage_depth": 8,
+      "minimum_dominant_root_fraction": 1.0,
+      "multiple_historical_parents_per_child": false,
+      "final_enabled_recall_cost_tuple": [
+        4608,
+        4096,
+        128,
+        4608,
+        4224,
+        128,
+        128,
+        128
+      ]
+    },
+    {
+      "seed": 13106,
+      "semantic_identity": {
+        "graph-current-only-no-recall": {
+          "event_id": true,
+          "entity_id": true,
+          "subject_id": true,
+          "tick": true,
+          "lag": true,
+          "base_a": true,
+          "base_b": true,
+          "base_phase": true,
+          "base_distractor": true,
+          "fresh_input_event": true,
+          "hidden_tail_event": true,
+          "action_id": true,
+          "sampled_probability": true,
+          "action_potentials": true
+        },
+        "graph-contractive-identity": {
+          "event_id": true,
+          "entity_id": true,
+          "subject_id": true,
+          "tick": true,
+          "lag": true,
+          "base_a": true,
+          "base_b": true,
+          "base_phase": true,
+          "base_distractor": true,
+          "fresh_input_event": true,
+          "hidden_tail_event": true,
+          "action_id": true,
+          "sampled_probability": true,
+          "action_potentials": true
+        },
+        "graph-unit-identity": {
+          "event_id": true,
+          "entity_id": true,
+          "subject_id": true,
+          "tick": true,
+          "lag": true,
+          "base_a": true,
+          "base_b": true,
+          "base_phase": true,
+          "base_distractor": true,
+          "fresh_input_event": true,
+          "hidden_tail_event": true,
+          "action_id": true,
+          "sampled_probability": true,
+          "action_potentials": true
+        },
+        "graph-amplifying-identity": {
+          "event_id": true,
+          "entity_id": true,
+          "subject_id": true,
+          "tick": true,
+          "lag": true,
+          "base_a": true,
+          "base_b": true,
+          "base_phase": true,
+          "base_distractor": true,
+          "fresh_input_event": true,
+          "hidden_tail_event": true,
+          "action_id": true,
+          "sampled_probability": true,
+          "action_potentials": true
+        },
+        "graph-unit-history-only": {
+          "event_id": true,
+          "entity_id": true,
+          "subject_id": true,
+          "tick": true,
+          "lag": true,
+          "base_a": true,
+          "base_b": true,
+          "base_phase": true,
+          "base_distractor": true,
+          "fresh_input_event": true,
+          "hidden_tail_event": true,
+          "action_id": true,
+          "sampled_probability": true,
+          "action_potentials": true
+        },
+        "graph-unit-parent-content-control": {
+          "event_id": true,
+          "entity_id": true,
+          "subject_id": true,
+          "tick": true,
+          "lag": true,
+          "base_a": true,
+          "base_b": true,
+          "base_phase": true,
+          "base_distractor": true,
+          "fresh_input_event": true,
+          "hidden_tail_event": true,
+          "action_id": true,
+          "sampled_probability": true,
+          "action_potentials": true
+        },
+        "graph-unit-routing-shuffle-control": {
+          "event_id": true,
+          "entity_id": true,
+          "subject_id": true,
+          "tick": true,
+          "lag": true,
+          "base_a": true,
+          "base_b": true,
+          "base_phase": true,
+          "base_distractor": true,
+          "fresh_input_event": true,
+          "hidden_tail_event": true,
+          "action_id": true,
+          "sampled_probability": true,
+          "action_potentials": true
+        },
+        "graph-zero-content-equal-cost-control": {
+          "event_id": true,
+          "entity_id": true,
+          "subject_id": true,
+          "tick": true,
+          "lag": true,
+          "base_a": true,
+          "base_b": true,
+          "base_phase": true,
+          "base_distractor": true,
+          "fresh_input_event": true,
+          "hidden_tail_event": true,
+          "action_id": true,
+          "sampled_probability": true,
+          "action_potentials": true
+        }
+      },
+      "enabled_equal_recall_costs": true,
+      "maximum_graph_reconstruction_residual": 2.2623733553217562e-07,
+      "minimum_fresh_current_necessity": 0.6741636735215311,
+      "maximum_zero_content_vs_no_recall_residual": 0.0,
+      "maximum_routing_shuffle_vs_no_recall_residual": 0.0,
+      "maximum_parent_content_control_difference": 2.8490543365478516,
+      "dynamics": {
+        "graph-contractive-identity": {
+          "median_abs_by_lag": [
+            0.9897276759147644,
+            0.9860453009605408,
+            0.5049290955066681,
+            0.7406265437602997,
+            0.6243384480476379,
+            0.31135955452919006,
+            0.1555791199207306,
+            0.07777699455618858,
+            0.03888692706823349
+          ],
+          "hidden_tail_strictly_decreasing": true,
+          "hidden_tail_strictly_increasing": false,
+          "hidden_tail_final_to_start_ratio": 0.062285010942120224,
+          "fixed_point_residual_start": 0.31295883528162455,
+          "fixed_point_residual_final": 0.019443654952711744,
+          "maximum_abs_value": 1.4702807664871216
+        },
+        "graph-unit-identity": {
+          "median_abs_by_lag": [
+            0.9897276759147644,
+            0.9751065042801201,
+            0.9419997036457062,
+            0.940238393843174,
+            0.8999969363212585,
+            0.8923556506633759,
+            0.8849101066589355,
+            0.8776519596576691,
+            0.8705733120441437
+          ],
+          "hidden_tail_strictly_decreasing": true,
+          "hidden_tail_strictly_increasing": false,
+          "hidden_tail_final_to_start_ratio": 0.9673069728466143,
+          "fixed_point_residual_start": 0.0075082119210332365,
+          "fixed_point_residual_final": 0.006800545283424331,
+          "maximum_abs_value": 1.9400979280471802
+        },
+        "graph-amplifying-identity": {
+          "median_abs_by_lag": [
+            0.9897276759147644,
+            1.438885122537613,
+            2.0541239976882935,
+            2.78803950548172,
+            3.6158406734466553,
+            4.4545063972473145,
+            5.0972981452941895,
+            5.496396780014038,
+            5.705093145370483
+          ],
+          "hidden_tail_strictly_decreasing": false,
+          "hidden_tail_strictly_increasing": true,
+          "hidden_tail_final_to_start_ratio": 1.5778054567687387,
+          "fixed_point_residual_start": 0.8776201957551093,
+          "fixed_point_residual_final": 0.09814707969533654,
+          "maximum_abs_value": 5.78769588470459
+        },
+        "graph-unit-history-only": {
+          "median_abs_by_lag": [
+            0.9897276759147644,
+            0.9797658324241638,
+            0.970099151134491,
+            0.9607133269309998,
+            0.9515950083732605,
+            0.9427317380905151,
+            0.9341118335723877,
+            0.9257243275642395,
+            0.9175589680671692
+          ],
+          "hidden_tail_strictly_decreasing": true,
+          "hidden_tail_strictly_increasing": false,
+          "hidden_tail_final_to_start_ratio": 0.9642326409800368,
+          "fixed_point_residual_start": 0.008863275491053924,
+          "fixed_point_residual_final": 0.007952853080086975,
+          "maximum_abs_value": 0.9897276759147644
+        }
+      },
+      "parent_age_ticks": [
+        1
+      ],
+      "maximum_lineage_depth": 8,
+      "minimum_dominant_root_fraction": 1.0,
+      "multiple_historical_parents_per_child": false,
+      "final_enabled_recall_cost_tuple": [
+        4608,
+        4096,
+        128,
+        4608,
+        4224,
+        128,
+        128,
+        128
+      ]
+    },
+    {
+      "seed": 13107,
+      "semantic_identity": {
+        "graph-current-only-no-recall": {
+          "event_id": true,
+          "entity_id": true,
+          "subject_id": true,
+          "tick": true,
+          "lag": true,
+          "base_a": true,
+          "base_b": true,
+          "base_phase": true,
+          "base_distractor": true,
+          "fresh_input_event": true,
+          "hidden_tail_event": true,
+          "action_id": true,
+          "sampled_probability": true,
+          "action_potentials": true
+        },
+        "graph-contractive-identity": {
+          "event_id": true,
+          "entity_id": true,
+          "subject_id": true,
+          "tick": true,
+          "lag": true,
+          "base_a": true,
+          "base_b": true,
+          "base_phase": true,
+          "base_distractor": true,
+          "fresh_input_event": true,
+          "hidden_tail_event": true,
+          "action_id": true,
+          "sampled_probability": true,
+          "action_potentials": true
+        },
+        "graph-unit-identity": {
+          "event_id": true,
+          "entity_id": true,
+          "subject_id": true,
+          "tick": true,
+          "lag": true,
+          "base_a": true,
+          "base_b": true,
+          "base_phase": true,
+          "base_distractor": true,
+          "fresh_input_event": true,
+          "hidden_tail_event": true,
+          "action_id": true,
+          "sampled_probability": true,
+          "action_potentials": true
+        },
+        "graph-amplifying-identity": {
+          "event_id": true,
+          "entity_id": true,
+          "subject_id": true,
+          "tick": true,
+          "lag": true,
+          "base_a": true,
+          "base_b": true,
+          "base_phase": true,
+          "base_distractor": true,
+          "fresh_input_event": true,
+          "hidden_tail_event": true,
+          "action_id": true,
+          "sampled_probability": true,
+          "action_potentials": true
+        },
+        "graph-unit-history-only": {
+          "event_id": true,
+          "entity_id": true,
+          "subject_id": true,
+          "tick": true,
+          "lag": true,
+          "base_a": true,
+          "base_b": true,
+          "base_phase": true,
+          "base_distractor": true,
+          "fresh_input_event": true,
+          "hidden_tail_event": true,
+          "action_id": true,
+          "sampled_probability": true,
+          "action_potentials": true
+        },
+        "graph-unit-parent-content-control": {
+          "event_id": true,
+          "entity_id": true,
+          "subject_id": true,
+          "tick": true,
+          "lag": true,
+          "base_a": true,
+          "base_b": true,
+          "base_phase": true,
+          "base_distractor": true,
+          "fresh_input_event": true,
+          "hidden_tail_event": true,
+          "action_id": true,
+          "sampled_probability": true,
+          "action_potentials": true
+        },
+        "graph-unit-routing-shuffle-control": {
+          "event_id": true,
+          "entity_id": true,
+          "subject_id": true,
+          "tick": true,
+          "lag": true,
+          "base_a": true,
+          "base_b": true,
+          "base_phase": true,
+          "base_distractor": true,
+          "fresh_input_event": true,
+          "hidden_tail_event": true,
+          "action_id": true,
+          "sampled_probability": true,
+          "action_potentials": true
+        },
+        "graph-zero-content-equal-cost-control": {
+          "event_id": true,
+          "entity_id": true,
+          "subject_id": true,
+          "tick": true,
+          "lag": true,
+          "base_a": true,
+          "base_b": true,
+          "base_phase": true,
+          "base_distractor": true,
+          "fresh_input_event": true,
+          "hidden_tail_event": true,
+          "action_id": true,
+          "sampled_probability": true,
+          "action_potentials": true
+        }
+      },
+      "enabled_equal_recall_costs": true,
+      "maximum_graph_reconstruction_residual": 2.2623733553217562e-07,
+      "minimum_fresh_current_necessity": 0.6741636735215311,
+      "maximum_zero_content_vs_no_recall_residual": 0.0,
+      "maximum_routing_shuffle_vs_no_recall_residual": 0.0,
+      "maximum_parent_content_control_difference": 2.8490543365478516,
+      "dynamics": {
+        "graph-contractive-identity": {
+          "median_abs_by_lag": [
+            0.9897276759147644,
+            0.9860453009605408,
+            0.5049290955066681,
+            0.7406265437602997,
+            0.6243384480476379,
+            0.31135955452919006,
+            0.1555791199207306,
+            0.07777699455618858,
+            0.03888692706823349
+          ],
+          "hidden_tail_strictly_decreasing": true,
+          "hidden_tail_strictly_increasing": false,
+          "hidden_tail_final_to_start_ratio": 0.062285010942120224,
+          "fixed_point_residual_start": 0.31295883528162455,
+          "fixed_point_residual_final": 0.019443654952711744,
+          "maximum_abs_value": 1.4702807664871216
+        },
+        "graph-unit-identity": {
+          "median_abs_by_lag": [
+            0.9897276759147644,
+            0.9751065042801201,
+            0.9419997036457062,
+            0.940238393843174,
+            0.8999969363212585,
+            0.8923556506633759,
+            0.8849101066589355,
+            0.8776519596576691,
+            0.8705733120441437
+          ],
+          "hidden_tail_strictly_decreasing": true,
+          "hidden_tail_strictly_increasing": false,
+          "hidden_tail_final_to_start_ratio": 0.9673069728466143,
+          "fixed_point_residual_start": 0.0075082119210332365,
+          "fixed_point_residual_final": 0.006800545283424331,
+          "maximum_abs_value": 1.9400979280471802
+        },
+        "graph-amplifying-identity": {
+          "median_abs_by_lag": [
+            0.9897276759147644,
+            1.438885122537613,
+            2.0541239976882935,
+            2.78803950548172,
+            3.6158406734466553,
+            4.4545063972473145,
+            5.0972981452941895,
+            5.496396780014038,
+            5.705093145370483
+          ],
+          "hidden_tail_strictly_decreasing": false,
+          "hidden_tail_strictly_increasing": true,
+          "hidden_tail_final_to_start_ratio": 1.5778054567687387,
+          "fixed_point_residual_start": 0.8776201957551093,
+          "fixed_point_residual_final": 0.09814707969533654,
+          "maximum_abs_value": 5.78769588470459
+        },
+        "graph-unit-history-only": {
+          "median_abs_by_lag": [
+            0.9897276759147644,
+            0.9797658324241638,
+            0.970099151134491,
+            0.9607133269309998,
+            0.9515950083732605,
+            0.9427317380905151,
+            0.9341118335723877,
+            0.9257243275642395,
+            0.9175589680671692
+          ],
+          "hidden_tail_strictly_decreasing": true,
+          "hidden_tail_strictly_increasing": false,
+          "hidden_tail_final_to_start_ratio": 0.9642326409800368,
+          "fixed_point_residual_start": 0.008863275491053924,
+          "fixed_point_residual_final": 0.007952853080086975,
+          "maximum_abs_value": 0.9897276759147644
+        }
+      },
+      "parent_age_ticks": [
+        1
+      ],
+      "maximum_lineage_depth": 8,
+      "minimum_dominant_root_fraction": 1.0,
+      "multiple_historical_parents_per_child": false,
+      "final_enabled_recall_cost_tuple": [
+        4608,
+        4096,
+        128,
+        4608,
+        4224,
+        128,
+        128,
+        128
+      ]
+    },
+    {
+      "seed": 13108,
+      "semantic_identity": {
+        "graph-current-only-no-recall": {
+          "event_id": true,
+          "entity_id": true,
+          "subject_id": true,
+          "tick": true,
+          "lag": true,
+          "base_a": true,
+          "base_b": true,
+          "base_phase": true,
+          "base_distractor": true,
+          "fresh_input_event": true,
+          "hidden_tail_event": true,
+          "action_id": true,
+          "sampled_probability": true,
+          "action_potentials": true
+        },
+        "graph-contractive-identity": {
+          "event_id": true,
+          "entity_id": true,
+          "subject_id": true,
+          "tick": true,
+          "lag": true,
+          "base_a": true,
+          "base_b": true,
+          "base_phase": true,
+          "base_distractor": true,
+          "fresh_input_event": true,
+          "hidden_tail_event": true,
+          "action_id": true,
+          "sampled_probability": true,
+          "action_potentials": true
+        },
+        "graph-unit-identity": {
+          "event_id": true,
+          "entity_id": true,
+          "subject_id": true,
+          "tick": true,
+          "lag": true,
+          "base_a": true,
+          "base_b": true,
+          "base_phase": true,
+          "base_distractor": true,
+          "fresh_input_event": true,
+          "hidden_tail_event": true,
+          "action_id": true,
+          "sampled_probability": true,
+          "action_potentials": true
+        },
+        "graph-amplifying-identity": {
+          "event_id": true,
+          "entity_id": true,
+          "subject_id": true,
+          "tick": true,
+          "lag": true,
+          "base_a": true,
+          "base_b": true,
+          "base_phase": true,
+          "base_distractor": true,
+          "fresh_input_event": true,
+          "hidden_tail_event": true,
+          "action_id": true,
+          "sampled_probability": true,
+          "action_potentials": true
+        },
+        "graph-unit-history-only": {
+          "event_id": true,
+          "entity_id": true,
+          "subject_id": true,
+          "tick": true,
+          "lag": true,
+          "base_a": true,
+          "base_b": true,
+          "base_phase": true,
+          "base_distractor": true,
+          "fresh_input_event": true,
+          "hidden_tail_event": true,
+          "action_id": true,
+          "sampled_probability": true,
+          "action_potentials": true
+        },
+        "graph-unit-parent-content-control": {
+          "event_id": true,
+          "entity_id": true,
+          "subject_id": true,
+          "tick": true,
+          "lag": true,
+          "base_a": true,
+          "base_b": true,
+          "base_phase": true,
+          "base_distractor": true,
+          "fresh_input_event": true,
+          "hidden_tail_event": true,
+          "action_id": true,
+          "sampled_probability": true,
+          "action_potentials": true
+        },
+        "graph-unit-routing-shuffle-control": {
+          "event_id": true,
+          "entity_id": true,
+          "subject_id": true,
+          "tick": true,
+          "lag": true,
+          "base_a": true,
+          "base_b": true,
+          "base_phase": true,
+          "base_distractor": true,
+          "fresh_input_event": true,
+          "hidden_tail_event": true,
+          "action_id": true,
+          "sampled_probability": true,
+          "action_potentials": true
+        },
+        "graph-zero-content-equal-cost-control": {
+          "event_id": true,
+          "entity_id": true,
+          "subject_id": true,
+          "tick": true,
+          "lag": true,
+          "base_a": true,
+          "base_b": true,
+          "base_phase": true,
+          "base_distractor": true,
+          "fresh_input_event": true,
+          "hidden_tail_event": true,
+          "action_id": true,
+          "sampled_probability": true,
+          "action_potentials": true
+        }
+      },
+      "enabled_equal_recall_costs": true,
+      "maximum_graph_reconstruction_residual": 2.2623733553217562e-07,
+      "minimum_fresh_current_necessity": 0.6741636735215311,
+      "maximum_zero_content_vs_no_recall_residual": 0.0,
+      "maximum_routing_shuffle_vs_no_recall_residual": 0.0,
+      "maximum_parent_content_control_difference": 2.8490543365478516,
+      "dynamics": {
+        "graph-contractive-identity": {
+          "median_abs_by_lag": [
+            0.9897276759147644,
+            0.9860453009605408,
+            0.5049290955066681,
+            0.7406265437602997,
+            0.6243384480476379,
+            0.31135955452919006,
+            0.1555791199207306,
+            0.07777699455618858,
+            0.03888692706823349
+          ],
+          "hidden_tail_strictly_decreasing": true,
+          "hidden_tail_strictly_increasing": false,
+          "hidden_tail_final_to_start_ratio": 0.062285010942120224,
+          "fixed_point_residual_start": 0.31295883528162455,
+          "fixed_point_residual_final": 0.019443654952711744,
+          "maximum_abs_value": 1.4702807664871216
+        },
+        "graph-unit-identity": {
+          "median_abs_by_lag": [
+            0.9897276759147644,
+            0.9751065042801201,
+            0.9419997036457062,
+            0.940238393843174,
+            0.8999969363212585,
+            0.8923556506633759,
+            0.8849101066589355,
+            0.8776519596576691,
+            0.8705733120441437
+          ],
+          "hidden_tail_strictly_decreasing": true,
+          "hidden_tail_strictly_increasing": false,
+          "hidden_tail_final_to_start_ratio": 0.9673069728466143,
+          "fixed_point_residual_start": 0.0075082119210332365,
+          "fixed_point_residual_final": 0.006800545283424331,
+          "maximum_abs_value": 1.9400979280471802
+        },
+        "graph-amplifying-identity": {
+          "median_abs_by_lag": [
+            0.9897276759147644,
+            1.438885122537613,
+            2.0541239976882935,
+            2.78803950548172,
+            3.6158406734466553,
+            4.4545063972473145,
+            5.0972981452941895,
+            5.496396780014038,
+            5.705093145370483
+          ],
+          "hidden_tail_strictly_decreasing": false,
+          "hidden_tail_strictly_increasing": true,
+          "hidden_tail_final_to_start_ratio": 1.5778054567687387,
+          "fixed_point_residual_start": 0.8776201957551093,
+          "fixed_point_residual_final": 0.09814707969533654,
+          "maximum_abs_value": 5.78769588470459
+        },
+        "graph-unit-history-only": {
+          "median_abs_by_lag": [
+            0.9897276759147644,
+            0.9797658324241638,
+            0.970099151134491,
+            0.9607133269309998,
+            0.9515950083732605,
+            0.9427317380905151,
+            0.9341118335723877,
+            0.9257243275642395,
+            0.9175589680671692
+          ],
+          "hidden_tail_strictly_decreasing": true,
+          "hidden_tail_strictly_increasing": false,
+          "hidden_tail_final_to_start_ratio": 0.9642326409800368,
+          "fixed_point_residual_start": 0.008863275491053924,
+          "fixed_point_residual_final": 0.007952853080086975,
+          "maximum_abs_value": 0.9897276759147644
+        }
+      },
+      "parent_age_ticks": [
+        1
+      ],
+      "maximum_lineage_depth": 8,
+      "minimum_dominant_root_fraction": 1.0,
+      "multiple_historical_parents_per_child": false,
+      "final_enabled_recall_cost_tuple": [
+        4608,
+        4096,
+        128,
+        4608,
+        4224,
+        128,
+        128,
+        128
+      ]
+    },
+    {
+      "seed": 13109,
+      "semantic_identity": {
+        "graph-current-only-no-recall": {
+          "event_id": true,
+          "entity_id": true,
+          "subject_id": true,
+          "tick": true,
+          "lag": true,
+          "base_a": true,
+          "base_b": true,
+          "base_phase": true,
+          "base_distractor": true,
+          "fresh_input_event": true,
+          "hidden_tail_event": true,
+          "action_id": true,
+          "sampled_probability": true,
+          "action_potentials": true
+        },
+        "graph-contractive-identity": {
+          "event_id": true,
+          "entity_id": true,
+          "subject_id": true,
+          "tick": true,
+          "lag": true,
+          "base_a": true,
+          "base_b": true,
+          "base_phase": true,
+          "base_distractor": true,
+          "fresh_input_event": true,
+          "hidden_tail_event": true,
+          "action_id": true,
+          "sampled_probability": true,
+          "action_potentials": true
+        },
+        "graph-unit-identity": {
+          "event_id": true,
+          "entity_id": true,
+          "subject_id": true,
+          "tick": true,
+          "lag": true,
+          "base_a": true,
+          "base_b": true,
+          "base_phase": true,
+          "base_distractor": true,
+          "fresh_input_event": true,
+          "hidden_tail_event": true,
+          "action_id": true,
+          "sampled_probability": true,
+          "action_potentials": true
+        },
+        "graph-amplifying-identity": {
+          "event_id": true,
+          "entity_id": true,
+          "subject_id": true,
+          "tick": true,
+          "lag": true,
+          "base_a": true,
+          "base_b": true,
+          "base_phase": true,
+          "base_distractor": true,
+          "fresh_input_event": true,
+          "hidden_tail_event": true,
+          "action_id": true,
+          "sampled_probability": true,
+          "action_potentials": true
+        },
+        "graph-unit-history-only": {
+          "event_id": true,
+          "entity_id": true,
+          "subject_id": true,
+          "tick": true,
+          "lag": true,
+          "base_a": true,
+          "base_b": true,
+          "base_phase": true,
+          "base_distractor": true,
+          "fresh_input_event": true,
+          "hidden_tail_event": true,
+          "action_id": true,
+          "sampled_probability": true,
+          "action_potentials": true
+        },
+        "graph-unit-parent-content-control": {
+          "event_id": true,
+          "entity_id": true,
+          "subject_id": true,
+          "tick": true,
+          "lag": true,
+          "base_a": true,
+          "base_b": true,
+          "base_phase": true,
+          "base_distractor": true,
+          "fresh_input_event": true,
+          "hidden_tail_event": true,
+          "action_id": true,
+          "sampled_probability": true,
+          "action_potentials": true
+        },
+        "graph-unit-routing-shuffle-control": {
+          "event_id": true,
+          "entity_id": true,
+          "subject_id": true,
+          "tick": true,
+          "lag": true,
+          "base_a": true,
+          "base_b": true,
+          "base_phase": true,
+          "base_distractor": true,
+          "fresh_input_event": true,
+          "hidden_tail_event": true,
+          "action_id": true,
+          "sampled_probability": true,
+          "action_potentials": true
+        },
+        "graph-zero-content-equal-cost-control": {
+          "event_id": true,
+          "entity_id": true,
+          "subject_id": true,
+          "tick": true,
+          "lag": true,
+          "base_a": true,
+          "base_b": true,
+          "base_phase": true,
+          "base_distractor": true,
+          "fresh_input_event": true,
+          "hidden_tail_event": true,
+          "action_id": true,
+          "sampled_probability": true,
+          "action_potentials": true
+        }
+      },
+      "enabled_equal_recall_costs": true,
+      "maximum_graph_reconstruction_residual": 2.2623733553217562e-07,
+      "minimum_fresh_current_necessity": 0.6741636735215311,
+      "maximum_zero_content_vs_no_recall_residual": 0.0,
+      "maximum_routing_shuffle_vs_no_recall_residual": 0.0,
+      "maximum_parent_content_control_difference": 2.8490543365478516,
+      "dynamics": {
+        "graph-contractive-identity": {
+          "median_abs_by_lag": [
+            0.9897276759147644,
+            0.9860453009605408,
+            0.5049290955066681,
+            0.7406265437602997,
+            0.6243384480476379,
+            0.31135955452919006,
+            0.1555791199207306,
+            0.07777699455618858,
+            0.03888692706823349
+          ],
+          "hidden_tail_strictly_decreasing": true,
+          "hidden_tail_strictly_increasing": false,
+          "hidden_tail_final_to_start_ratio": 0.062285010942120224,
+          "fixed_point_residual_start": 0.31295883528162455,
+          "fixed_point_residual_final": 0.019443654952711744,
+          "maximum_abs_value": 1.4702807664871216
+        },
+        "graph-unit-identity": {
+          "median_abs_by_lag": [
+            0.9897276759147644,
+            0.9751065042801201,
+            0.9419997036457062,
+            0.940238393843174,
+            0.8999969363212585,
+            0.8923556506633759,
+            0.8849101066589355,
+            0.8776519596576691,
+            0.8705733120441437
+          ],
+          "hidden_tail_strictly_decreasing": true,
+          "hidden_tail_strictly_increasing": false,
+          "hidden_tail_final_to_start_ratio": 0.9673069728466143,
+          "fixed_point_residual_start": 0.0075082119210332365,
+          "fixed_point_residual_final": 0.006800545283424331,
+          "maximum_abs_value": 1.9400979280471802
+        },
+        "graph-amplifying-identity": {
+          "median_abs_by_lag": [
+            0.9897276759147644,
+            1.438885122537613,
+            2.0541239976882935,
+            2.78803950548172,
+            3.6158406734466553,
+            4.4545063972473145,
+            5.0972981452941895,
+            5.496396780014038,
+            5.705093145370483
+          ],
+          "hidden_tail_strictly_decreasing": false,
+          "hidden_tail_strictly_increasing": true,
+          "hidden_tail_final_to_start_ratio": 1.5778054567687387,
+          "fixed_point_residual_start": 0.8776201957551093,
+          "fixed_point_residual_final": 0.09814707969533654,
+          "maximum_abs_value": 5.78769588470459
+        },
+        "graph-unit-history-only": {
+          "median_abs_by_lag": [
+            0.9897276759147644,
+            0.9797658324241638,
+            0.970099151134491,
+            0.9607133269309998,
+            0.9515950083732605,
+            0.9427317380905151,
+            0.9341118335723877,
+            0.9257243275642395,
+            0.9175589680671692
+          ],
+          "hidden_tail_strictly_decreasing": true,
+          "hidden_tail_strictly_increasing": false,
+          "hidden_tail_final_to_start_ratio": 0.9642326409800368,
+          "fixed_point_residual_start": 0.008863275491053924,
+          "fixed_point_residual_final": 0.007952853080086975,
+          "maximum_abs_value": 0.9897276759147644
+        }
+      },
+      "parent_age_ticks": [
+        1
+      ],
+      "maximum_lineage_depth": 8,
+      "minimum_dominant_root_fraction": 1.0,
+      "multiple_historical_parents_per_child": false,
+      "final_enabled_recall_cost_tuple": [
+        4608,
+        4096,
+        128,
+        4608,
+        4224,
+        128,
+        128,
+        128
+      ]
+    }
+  ],
+  "authorized_claims": [
+    "the same graph-mediated latest-parent path can execute eight bounded generations",
+    "fresh observations remain locally necessary during the four driven generations",
+    "history-gate magnitude separates rapid decay, slow decay and bounded non-zero-attractor regimes"
+  ],
+  "forbidden_claims": [
+    "formed or open-ended chain of thought",
+    "multiple historical-parent composition or branching reasoning",
+    "semantic abstraction, value or language",
+    "retention promotion or multi-head qualification"
+  ],
+  "next_stage": "T9 evolvable recall-structure substrate: expose bounded recall ingress port/gate/routing variation to subject evolution with explicit cost and neutral disabled-state contracts, before multi-head, retention promotion or language mechanisms",
+  "assessment_sha256": "eb506b3cfd5c60eaf667101eb434776c35c62b57d2858b0827e5e862ca5086f2"
+}

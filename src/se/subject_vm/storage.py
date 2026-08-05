@@ -410,8 +410,92 @@ class SubjectVMStorage:
             if restored.shape != expected_array.shape:
                 raise ValueError(f"subject_vm checkpoint shape mismatch for {name}")
             setattr(result, name, restored.copy())
+        if cfg.thought_event_recall_enabled and cfg.thought_event.recall.structure_evolution.enabled:
+            result.neutralize_invalid_recall_structure()
         result.validate_internal()
         return result
+
+    def neutralize_invalid_recall_structure(
+        self, rows: np.ndarray | None = None
+    ) -> dict[str, int]:
+        """Deterministically neutralize invalid T9 recall references.
+
+        Neutralization is deliberately local and value-free: invalid ingress
+        paths are disabled, excess paths retain the lowest node index, and
+        invalid expressed edges are disabled.  No replacement semantic role is
+        invented.
+        """
+        if rows is None:
+            normalized = np.flatnonzero(self.occupied).astype(np.int32)
+        else:
+            normalized = self._rows(rows)
+        report = {
+            "neutralized_recall_paths": 0,
+            "neutralized_edges": 0,
+            "excess_recall_paths": 0,
+        }
+        if normalized.size == 0:
+            return report
+        recall_cfg = self.cfg.thought_event.recall
+        evolution_cfg = recall_cfg.structure_evolution
+        gate_min = float(evolution_cfg.gate_min) if evolution_cfg.enabled else -64.0
+        gate_max = float(evolution_cfg.gate_max) if evolution_cfg.enabled else 64.0
+        for row in normalized.tolist():
+            for node in range(self.node_capacity):
+                port = int(self.node_recall_port[row, node])
+                gate = float(self.node_recall_gate[row, node])
+                valid = (
+                    bool(self.node_expressed[row, node])
+                    and 0 <= port < int(self.cfg.trace.token_width)
+                    and np.isfinite(gate)
+                    and gate_min <= gate <= gate_max
+                )
+                if port >= 0 and not valid:
+                    self.node_recall_port[row, node] = np.int16(-1)
+                    self.node_recall_gate[row, node] = np.float32(0.0)
+                    report["neutralized_recall_paths"] += 1
+                elif port < 0 and gate != 0.0:
+                    self.node_recall_port[row, node] = np.int16(-1)
+                    self.node_recall_gate[row, node] = np.float32(0.0)
+                    report["neutralized_recall_paths"] += 1
+            active = np.flatnonzero(
+                self.node_expressed[row] & (self.node_recall_port[row] >= 0)
+            )
+            limit = int(recall_cfg.max_ingress_paths)
+            if active.size > limit:
+                keep = set(active[:limit].tolist())
+                for node in active.tolist():
+                    if node in keep:
+                        continue
+                    self.node_recall_port[row, node] = np.int16(-1)
+                    self.node_recall_gate[row, node] = np.float32(0.0)
+                    report["neutralized_recall_paths"] += 1
+                    report["excess_recall_paths"] += 1
+
+            for edge in np.flatnonzero(self.edge_expressed[row]).tolist():
+                source = int(self.edge_source[row, edge])
+                target = int(self.edge_target[row, edge])
+                valid = (
+                    0 <= source < self.node_capacity
+                    and 0 <= target < self.node_capacity
+                    and bool(self.node_expressed[row, source])
+                    and bool(self.node_expressed[row, target])
+                )
+                if valid and int(self.edge_delay[row, edge]) == 0:
+                    valid = int(self.node_activation_phase[row, source]) < int(
+                        self.node_activation_phase[row, target]
+                    )
+                if not valid:
+                    self.edge_expressed[row, edge] = False
+                    self.edge_source[row, edge] = np.int32(-1)
+                    self.edge_target[row, edge] = np.int32(-1)
+                    self.edge_forward_gate[row, edge] = np.float32(0.0)
+                    self.edge_delay[row, edge] = np.uint16(0)
+                    self.edge_bandwidth[row, edge] = np.float32(0.0)
+                    self.edge_phase_mask[row, edge] = np.uint8(0)
+                    self.edge_eligibility_gate[row, edge] = np.float32(0.0)
+                    report["neutralized_edges"] += 1
+        return report
 
     def _validate_stage2_nodes(self) -> None:
         expressed = self.node_expressed

@@ -1,0 +1,69 @@
+{
+  "schema": "se-subject-vm-thought-event-t6-decision-v1",
+  "decision_id": "subject-vm-thought-event-t6-cross-coordinate-history-current-composition",
+  "project_version": "0.169.0",
+  "task_type": "BRANCH-EXP",
+  "status": "frozen-cross-coordinate-history-current-graph-composition-still-single-parent",
+  "study": "studies/d1z_subject_vm_thought_event_t6_cross_coordinate_composition_v1/study.json",
+  "design": {
+    "seeds": [12901, 12902, 12903, 12904, 12905, 12906, 12907, 12908, 12909],
+    "source_ticks": 2,
+    "audit_ticks": 10,
+    "subjects_per_seed": 16,
+    "selector": "latest-retained-strictly-prior-event",
+    "probe": {
+      "history_input_port": 8,
+      "current_input_port": 9,
+      "history_lags": [0, 4],
+      "composition_lags": [1, 5],
+      "balanced_history_current_distractor_combinations": true
+    },
+    "graph_path": {
+      "parent_history_token_port": 31,
+      "distractor_or_current_token_port": 30,
+      "child_token_port": 29,
+      "routing_sink_token_port": 28,
+      "recall_node": 8,
+      "history_node": 9,
+      "current_node": 10,
+      "integrator_node": 11,
+      "routing_sink_node": 12,
+      "history_edge_index": 1,
+      "current_edge_index": 2
+    },
+    "arms": [
+      "graph-no-composition",
+      "graph-history-only",
+      "graph-current-only-zero-history-equal-cost-control",
+      "graph-joint-identity",
+      "graph-joint-rotate-history-control",
+      "graph-history-routing-shuffle-control"
+    ]
+  },
+  "formal_assessment": {
+    "assessment_sha256": "484fd60697f6cc6ab0feeb7a62a3f4ed11ae1a1a419d6a802a3061cbfacbc829",
+    "study_sha256": "9332011c74707868b058d8717acb3157b6ed2cccd396294b3538f5c1e1444ce8",
+    "seed_count": 9,
+    "maximum_exact_graph_residual": 2.1920419812637704e-08,
+    "minimum_history_source_necessity": 0.9550930857658386,
+    "minimum_current_source_necessity": 0.9601118564605713,
+    "same_sign_nonadditive_interaction": 0.029615819454193115,
+    "single_root_lineage": true,
+    "maximum_lineage_depth": 9,
+    "cross_coordinate_composition_observed": true,
+    "multiple_historical_parent_composition_observed": false
+  },
+  "claims_authorized": [
+    "one historical ThoughtEvent coordinate and one independent current observation can be composed through ordinary graph routing into a different child coordinate",
+    "the registered child requires both sources and is separated from content, routing and equal-cost controls",
+    "the same-sign probe stratum contains a measurable nonlinear joint interaction"
+  ],
+  "claims_not_authorized": [
+    "formed chain of thought",
+    "multiple historical-parent composition",
+    "distributed cognition or semantic abstraction",
+    "evolved graph topology",
+    "multi-head, retention or language qualification"
+  ],
+  "next_boundary": "T7 multi-generation recomposition audit before multi-head, retention or language mechanisms"
+}

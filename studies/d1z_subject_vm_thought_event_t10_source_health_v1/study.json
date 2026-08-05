@@ -1,0 +1,17 @@
+{
+  "schema": "se-study-definition-v1",
+  "study_id": "d1z_subject_vm_thought_event_t10_source_health_v1",
+  "title": "Subject VM ThoughtEvent T10 source-health and hereditary variation",
+  "status": "formal-nine-seed-controlled-source-health-audit",
+  "scientific_stage": "thought-event-t10-source-health",
+  "authorization": {
+    "new_independent_seed_panel": [13301,13302,13303,13304,13305,13306,13307,13308,13309],
+    "controlled_population_size": 16,
+    "full_replacement_generations": 4,
+    "birth_and_death_lifecycle_hooks": true,
+    "selection_or_fitness_claim": false,
+    "multi_head": false,
+    "retention_policy_change": false,
+    "language_or_signal_channel": false
+  }
+}

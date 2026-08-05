@@ -1,0 +1,34 @@
+schema = "se-study-workflow-v1"
+study_id = "d1z_subject_vm_thought_event_t12_phenotype_cost_v1"
+title = "Subject VM ThoughtEvent T12 phenotype-sensitive recall-structure cost substrate"
+
+[parameters.config]
+type = "path"
+default = "configs/mvp_short_subject_vm_thought_event_t12_phenotype_cost.json"
+
+[parameters.seeds]
+type = "csv-int"
+default = "13501,13502,13503,13504,13505,13506,13507,13508,13509"
+
+[parameters.analysis_root]
+type = "path"
+default = "analyses/d1z_subject_vm_thought_event_t12_phenotype_cost_v1/final"
+
+[parameters.output]
+type = "result-path"
+default = "d1z_subject_vm_thought_event_t12_phenotype_cost_v1_results.zip"
+
+[steps.run-t12-study]
+command = ["se-subject-vm-thought-event-t12-study", "--config", "{config}", "--seeds", "{seeds}", "--output", "{analysis_root}/study", "--overwrite"]
+
+[steps.assess-t12]
+command = ["se-subject-vm-thought-event-t12", "{analysis_root}/study/study_report.json", "--output", "{analysis_root}/thought_event_t12_phenotype_cost.json", "--summary-output", "{analysis_root}/thought_event_t12_summary.md"]
+
+[steps.pack-results]
+requires_json = [
+  { path = "{analysis_root}/thought_event_t12_phenotype_cost.json", field = "passed", equals = true },
+  { path = "{analysis_root}/thought_event_t12_phenotype_cost.json", field = "mechanism_contract.cost_order_disabled_low_medium_high", equals = true },
+  { path = "{analysis_root}/thought_event_t12_phenotype_cost.json", field = "mechanism_contract.energy_debited", equals = false },
+  { path = "{analysis_root}/thought_event_t12_phenotype_cost.json", field = "qualification.natural_selection_claim_authorized", equals = false }
+]
+command = ["python", "scripts/package_thought_event_t12_results.py", "--project", ".", "--analysis-root", "{analysis_root}", "--output", "{output}"]

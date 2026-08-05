@@ -1,0 +1,42 @@
+{
+  "schema": "se-subject-vm-thought-event-t13-physical-cost-decision-v1",
+  "project_version": "0.176.0",
+  "task_type": "BRANCH-EXP",
+  "status": "qualified-shared-source-value-free-physical-cost-coupling-short-horizon-no-turnover-claim",
+  "study_definition": "studies/d1z_subject_vm_thought_event_t13_physical_cost_v1/study.json",
+  "formal_assessment_fixture": "tests/fixtures/thought_event_t13_physical_cost.json",
+  "assessment_sha256": "e983c2af233cd5ca951e93e600afedfd8d68303dc20fdb36dcffcf67c19f21f5",
+  "study_sha256": "fcd7264b83a6a595e35b59e845244cb7031725518684dabbdfc9748a727d0c37",
+  "seed_count": 9,
+  "physical_cost_contract": {
+    "ordinary_entity_energy_settlement": true,
+    "energy_per_count_unit": 0.0005,
+    "all_components_energy_per_tick": 1.2200000000000002,
+    "structure_only_energy_per_tick": 0.372,
+    "operation_only_energy_per_tick": 0.848,
+    "component_additivity_exact": true,
+    "maximum_reconstruction_residual": 2.220446049250313e-16,
+    "zero_content_equal_structure_cost_exact": true,
+    "no_recall_external_cost_match_exact": true,
+    "equal_width_port_identity_not_priced": true,
+    "objective_fact_or_value_used": false
+  },
+  "health_boundary": {
+    "audit_ticks": 8,
+    "population_per_arm": 40,
+    "minimum_final_entity_energy_across_panel": 1.9189436435699463,
+    "births_observed": 0,
+    "deaths_observed": 0,
+    "immediate_population_collapse_observed": false,
+    "healthy_turnover_qualified": false
+  },
+  "interpretation": {
+    "physical_cost_coupling_authorized": true,
+    "turnover_qualification_authorized": false,
+    "natural_selection_claim_authorized": false,
+    "ecological_fitness_claim_authorized": false,
+    "cognitive_value_claim_authorized": false,
+    "multi_head_or_retention_authorized": false,
+    "next_boundary": "T14 shared-source turnover qualification with physical cost on/off, cost-matched controls and multi-generation lineage accounting"
+  }
+}

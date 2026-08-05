@@ -1,0 +1,34 @@
+schema = "se-study-workflow-v1"
+study_id = "d1z_subject_vm_thought_event_t7_multigeneration_recomposition_v1"
+title = "Subject VM ThoughtEvent T7 multi-generation recomposition audit"
+
+[parameters.config]
+type = "path"
+default = "configs/mvp_short_subject_vm_thought_event_t7_multigeneration_recomposition.json"
+
+[parameters.seeds]
+type = "csv-int"
+default = "13001,13002,13003,13004,13005,13006,13007,13008,13009"
+
+[parameters.analysis_root]
+type = "path"
+default = "analyses/d1z_subject_vm_thought_event_t7_multigeneration_recomposition_v1/final"
+
+[parameters.output]
+type = "result-path"
+default = "d1z_subject_vm_thought_event_t7_multigeneration_recomposition_v1_results.zip"
+
+[steps.run-t7-study]
+command = ["se-subject-vm-thought-event-t7-study", "--config", "{config}", "--seeds", "{seeds}", "--source-ticks", "2", "--audit-ticks", "10", "--bootstrap-subjects", "16", "--backend", "cpu", "--output", "{analysis_root}/study", "--overwrite"]
+
+[steps.assess-t7]
+command = ["se-subject-vm-thought-event-t7", "--study-report", "{analysis_root}/study/study_report.json", "--output", "{analysis_root}/thought_event_t7_multigeneration_recomposition.json", "--summary-output", "{analysis_root}/thought_event_t7_summary.md"]
+
+[steps.pack-results]
+requires_json = [
+  { path = "{analysis_root}/thought_event_t7_multigeneration_recomposition.json", field = "passed", equals = true },
+  { path = "{analysis_root}/thought_event_t7_multigeneration_recomposition.json", field = "recomposition.two_generation_recomposition_observed", equals = true },
+  { path = "{analysis_root}/thought_event_t7_multigeneration_recomposition.json", field = "qualification.formed_chain_of_thought_claim_authorized", equals = false },
+  { path = "{analysis_root}/thought_event_t7_multigeneration_recomposition.json", field = "qualification.next_open_ended_chain_dynamics_audit_authorized", equals = true }
+]
+command = ["python", "scripts/package_thought_event_t7_results.py", "--project", ".", "--analysis-root", "{analysis_root}", "--output", "{output}"]

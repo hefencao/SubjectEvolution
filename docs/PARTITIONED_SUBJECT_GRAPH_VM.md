@@ -2,7 +2,7 @@
 
 状态：**当前机制合同**
 合同代次：**v1**
-仓库审查版本：**v0.166**
+仓库审查版本：**v0.169**
 
 本文档定义当前有效的 Subject Graph VM 架构和安全边界。它不是版本日志，也不是实验结果台账。Stage 3C 的历史结论由 `docs/results/SUBJECT_VM_STAGE3C_RESULTS.md` 汇总；可执行细节由 `protocols/decisions/` 管理。
 
@@ -126,7 +126,7 @@ world history、graph token history、local eligibility、subject-owned memory �
 - 启用时属于 configuration、checkpoint、clone 与 branch identity；
 - 成本只记录搜索、读取、ingress 和 parent-link 计数，不自动影响 energy 或 retention。
 
-当前 T3 fixed-bootstrap ingress 位于 readout-only node，不构成长期规范拓扑，也不证明思维链、语义记忆或延迟信息效用。
+当前 T3 runtime 只提供通用单路径 ingress。T4 已证明其可恢复 observation gap 中的历史 cue；T5 证明 recalled content 可经过普通 node、edge 与 nonlinear operator 后形成 child；T6 又证明 parent coordinate 31 与独立 current signal-1 可经两条普通图路径组合为 child coordinate 29。T7 进一步证明该 composed child 可以在下一 tick 成为真实 parent，并与新 observation 组合为 grandchild coordinate 27。T8 又将同一 latest-parent graph recurrence 连续运行八代，显示 gate 0.5/1.0/1.5 分别形成快速衰减、缓慢衰减和有界非零吸引子趋近。T5～T7 使用的 node、edge 与 readout 仍是 experiment-only fixed bootstrap，不构成长期规范拓扑，也不证明完整思维链、语义记忆或分布式认知。
 
 ## 5. 所有权与依赖方向
 
@@ -224,7 +224,9 @@ T2 已只读审计当前 fixed-bootstrap token：重复坐标负对照在九 see
 
 T3 已实现最小前向 recall。每个主体只读取最近一个严格早于当前 tick 的 retained ThoughtEvent；selector 确定性运行，不使用 query network、随机检索、temperature 或固定认知角色。recalled coordinate 通过最多一条 `node_recall_port`/`node_recall_gate` 进入普通 graph node，commit 时将实际 selected event 记录为 parent DAG edge。正式 control 证明 content、selector、parent linkage 和计数成本可分离，且 readout-only ingress 不改变 action/event 语义。
 
-该机制仍受 T2 低秩边界限制，identity parent-child token 高度相似；它不证明已形成思维链、分布式认知、语义记忆或语言。未来能力不得把极短暂思维链和较长期记忆拆成两套 token；二者必须共享统一 ThoughtEvent vector、identity、lineage、comparator 与 graph ingress，只能通过生命周期、索引、容量和访问成本连续分化。
+T4 已证明该历史内容可跨 observation gap 恢复，但同时形成单 root、单 parent 的机械 scalar echo。T5 在固定实验图中把 parent coordinate 31 依次送入 tanh recall node、phase-ordered edge 和 tanh integrator，再产生 child coordinate 31；图路径可精确重建，且不能由一个固定 scalar parent 系数精确替代。T6 进一步把 parent coordinate 31 与独立 current signal-1 经两条普通 graph path 组合为 child coordinate 29；移除任一来源都会改变全部预注册组合事件，routing/content/equal-cost controls 均按声明工作。
+
+当前机制仍受 T2 低秩边界和每代单 latest-parent lineage 限制；T8 已证明八代 fixed-graph processing 与 gate-dependent dynamics，但仍未证明 branching、多历史 parent、开放式链动力学或可演化 recall 结构，也不证明完整思维链、分布式认知、语义记忆或语言。未来能力不得把极短暂思维链和较长期记忆拆成两套 token；二者必须共享统一 ThoughtEvent vector、identity、lineage、comparator 与 graph ingress，只能通过生命周期、索引、容量和访问成本连续分化。
 
 未来 communication region 只能是统一图与物理 SignalEvent channel 之间的接口区域，不拥有对象指称、词义、价值或语法。不同 seed/区域可以通过不同 signal、node、topology 或 region 分布实现相同功能；跨世界对齐必须保留符号置换和 graph permutation 的等价可能。完整尚未实现的设计边界见 `docs/THOUGHT_EVENT_LANGUAGE_COGNITION.md`。
 
@@ -369,3 +371,33 @@ assessment 必须区分：
 | 尚未实现的 ThoughtEvent 与语言研究合同 | `THOUGHT_EVENT_LANGUAGE_COGNITION.md` |
 
 具体研究中，若自然语言与可执行 decision protocol 冲突，以冻结协议控制执行；二者都不得超出 Charter 规定的解释边界。
+
+
+## T9 冻结：可演化 recall 结构底物
+
+node recall port/gate 与相关 routing 已暴露为有界、可遗传、可表达、可中和的结构参数。出生 mutation 使用稳定 identity 派生，不消耗仿真随机流；非法 ingress/edge 会确定性中和，结构 mutation 与维护具有计数成本。
+
+该机制只资格化结构底物，不证明演化选择了有用 recall。下一边界为 T10 source-health 与遗传变异审计；仍不开展 multi-head、retention、语言或涌现结论。
+
+
+## T10 冻结：受控 source-health 与遗传变异
+
+T10 通过正式 birth/death lifecycle 让 16 条 lineage 完成四次全量替换，验证 T9 结构变异的多代继承、表达、中和和成本。人口规模由审计 harness 固定，因此该结果不是自然选择或适应度证据。下一边界为共享 source/checkpoint 下的中性漂移与下游选择分离。
+
+
+## T11 冻结：共享 source 选择分离
+
+T11 不修改 Subject VM 前向机制，而在共享 snapshot 上比较 neutral、count-only cost、downstream-expression 与 permutation control。downstream-expression 条件响应可重复分离，但 observer score 不属于 runtime value。当前维护成本只分辨 inactive 与 active 单路径，不能区分有效 port/gate/routing 表型。下一步 T12 属于主体能力代码：改进结构成本底物并保持默认关闭中立性。
+
+
+## T12 冻结：表型敏感 recall 结构成本
+
+T12 在 T9 可遗传结构上增加可选的 `phenotype-sensitive-recall-structure-cost-v1` 合同。启用后，实际 active ingress 才扫描 ThoughtEvent arena；disabled、zero-gate 和 neutralized path 不产生 search/read/ingress。结构成本分为 active path、单 coordinate ingress、gate quanta、routed edge、edge-gate quanta、bandwidth quanta、cross-region edge 和一次性 neutralization。
+
+port identity 本身不被定价，因为当前每条 ingress 都只读取一个 coordinate；identity 与 zero-content control 在结构相同下成本相等。所有成本仍为计数 instrumentation，不扣除 energy，也不进入 Objective-Fact、value 或 action policy。下一边界为 T13 物理成本耦合与消融。
+
+## T13 冻结：共享 source 物理成本耦合
+
+T13 增加默认关闭的 `recall-structure-physical-energy-coupling-v1`。activation 产生结构维护、search、read 与 ingress 的 per-row cost batch，simulation 在普通 tick 末实体能量结算中按声明比例扣除。全分项扣除可由结构分项和操作分项精确相加重建；zero-content 等结构控制和 study-only no-recall 等成本控制用于分离物理扣除与 recalled content。
+
+该机制不使用 Objective-Fact、value、fitness 或 observer score。正式八 tick panel 只排除立即崩落；没有 birth/death，故健康周转与自然选择仍未资格化。下一边界为 T14 shared-source 多代周转审计。

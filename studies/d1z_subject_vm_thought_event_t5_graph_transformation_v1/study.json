@@ -1,0 +1,36 @@
+{
+  "schema": "se-study-definition-v1",
+  "study_id": "d1z_subject_vm_thought_event_t5_graph_transformation_v1",
+  "title": "Subject VM ThoughtEvent T5 graph-mediated parent-child transformation audit",
+  "status": "frozen-formal-nine-seed-audit",
+  "scientific_stage": "thought-event-t5-graph-mediated-parent-child-transformation",
+  "authorization": {
+    "new_independent_seed_panel": [
+      12801,
+      12802,
+      12803,
+      12804,
+      12805,
+      12806,
+      12807,
+      12808,
+      12809
+    ],
+    "single_latest_prior_event_selector_unchanged": true,
+    "real_parent_dag": true,
+    "direct_recall_baseline": true,
+    "graph_no_recall_control": true,
+    "rotated_content_control": true,
+    "routing_shuffle_control": true,
+    "zero_content_equal_cost_control": true,
+    "fixed_experiment_graph": true,
+    "runtime_learning_mechanism_change": false,
+    "environment_or_reward_change": false,
+    "random_retrieval": false,
+    "query_network": false,
+    "multi_head": false,
+    "retention_policy_change": false,
+    "language_or_signal_channel": false,
+    "permanent_retention": false
+  }
+}

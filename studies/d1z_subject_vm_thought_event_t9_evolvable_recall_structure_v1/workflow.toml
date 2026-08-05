@@ -1,0 +1,33 @@
+schema = "se-study-workflow-v1"
+study_id = "d1z_subject_vm_thought_event_t9_evolvable_recall_structure_v1"
+title = "Subject VM ThoughtEvent T9 evolvable recall structure substrate"
+
+[parameters.config]
+type = "path"
+default = "configs/mvp_short_subject_vm_thought_event_t9_evolvable_recall_structure.json"
+
+[parameters.seeds]
+type = "csv-int"
+default = "13201,13202,13203,13204,13205,13206,13207,13208,13209"
+
+[parameters.analysis_root]
+type = "path"
+default = "analyses/d1z_subject_vm_thought_event_t9_evolvable_recall_structure_v1/final"
+
+[parameters.output]
+type = "result-path"
+default = "d1z_subject_vm_thought_event_t9_evolvable_recall_structure_v1_results.zip"
+
+[steps.run-t9-study]
+command = ["se-subject-vm-thought-event-t9-study", "--config", "{config}", "--seeds", "{seeds}", "--output", "{analysis_root}/study", "--overwrite"]
+
+[steps.assess-t9]
+command = ["se-subject-vm-thought-event-t9", "{analysis_root}/study/study_report.json", "--output", "{analysis_root}/thought_event_t9_evolvable_recall_structure.json", "--summary-output", "{analysis_root}/thought_event_t9_summary.md"]
+
+[steps.pack-results]
+requires_json = [
+  { path = "{analysis_root}/thought_event_t9_evolvable_recall_structure.json", field = "passed", equals = true },
+  { path = "{analysis_root}/thought_event_t9_evolvable_recall_structure.json", field = "mechanism_contract.invalid_structure_deterministically_neutralized", equals = true },
+  { path = "{analysis_root}/thought_event_t9_evolvable_recall_structure.json", field = "qualification.selection_discovered_useful_recall_claim_authorized", equals = false }
+]
+command = ["python", "scripts/package_thought_event_t9_results.py", "--project", ".", "--analysis-root", "{analysis_root}", "--output", "{output}"]

@@ -1,0 +1,34 @@
+schema = "se-study-workflow-v1"
+study_id = "d1z_subject_vm_thought_event_t6_cross_coordinate_composition_v1"
+title = "Subject VM ThoughtEvent T6 cross-coordinate historical/current composition audit"
+
+[parameters.config]
+type = "path"
+default = "configs/mvp_short_subject_vm_thought_event_t6_cross_coordinate_composition.json"
+
+[parameters.seeds]
+type = "csv-int"
+default = "12901,12902,12903,12904,12905,12906,12907,12908,12909"
+
+[parameters.analysis_root]
+type = "path"
+default = "analyses/d1z_subject_vm_thought_event_t6_cross_coordinate_composition_v1/final"
+
+[parameters.output]
+type = "result-path"
+default = "d1z_subject_vm_thought_event_t6_cross_coordinate_composition_v1_results.zip"
+
+[steps.run-t6-study]
+command = ["se-subject-vm-thought-event-t6-study", "--config", "{config}", "--seeds", "{seeds}", "--source-ticks", "2", "--audit-ticks", "10", "--bootstrap-subjects", "16", "--backend", "cpu", "--output", "{analysis_root}/study", "--overwrite"]
+
+[steps.assess-t6]
+command = ["se-subject-vm-thought-event-t6", "--study-report", "{analysis_root}/study/study_report.json", "--output", "{analysis_root}/thought_event_t6_cross_coordinate_composition.json", "--summary-output", "{analysis_root}/thought_event_t6_summary.md"]
+
+[steps.pack-results]
+requires_json = [
+  { path = "{analysis_root}/thought_event_t6_cross_coordinate_composition.json", field = "passed", equals = true },
+  { path = "{analysis_root}/thought_event_t6_cross_coordinate_composition.json", field = "composition.cross_coordinate_composition_observed", equals = true },
+  { path = "{analysis_root}/thought_event_t6_cross_coordinate_composition.json", field = "qualification.formed_chain_of_thought_claim_authorized", equals = false },
+  { path = "{analysis_root}/thought_event_t6_cross_coordinate_composition.json", field = "qualification.next_multigeneration_recomposition_audit_authorized", equals = true }
+]
+command = ["python", "scripts/package_thought_event_t6_results.py", "--project", ".", "--analysis-root", "{analysis_root}", "--output", "{output}"]

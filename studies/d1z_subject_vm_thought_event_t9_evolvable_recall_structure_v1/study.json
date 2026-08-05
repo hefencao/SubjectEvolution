@@ -1,0 +1,21 @@
+{
+  "schema": "se-study-definition-v1",
+  "study_id": "d1z_subject_vm_thought_event_t9_evolvable_recall_structure_v1",
+  "title": "Subject VM ThoughtEvent T9 evolvable recall structure substrate",
+  "status": "frozen-formal-nine-seed-mechanism-neutrality-smoke",
+  "scientific_stage": "thought-event-t9-evolvable-recall-structure",
+  "authorization": {
+    "new_independent_seed_panel": [13201,13202,13203,13204,13205,13206,13207,13208,13209],
+    "birth_only_bounded_mutation": true,
+    "stable_identity_deterministic_mutation": true,
+    "simulation_rng_consumed": false,
+    "port_gate_routing_structural_fields": true,
+    "inheritance_clone_checkpoint": true,
+    "invalid_structure_neutralization": true,
+    "structure_cost_accounting": true,
+    "selection_claim": false,
+    "multi_head": false,
+    "retention_policy_change": false,
+    "language_or_signal_channel": false
+  }
+}

@@ -48,6 +48,12 @@ SUBJECT_VM_THOUGHT_EVENT_DISABLED_SCHEMA = "disabled"
 SUBJECT_VM_THOUGHT_EVENT_SCHEMA = "unified-thought-event-arena-t1-v1"
 SUBJECT_VM_THOUGHT_EVENT_RECALL_DISABLED_SCHEMA = "disabled"
 SUBJECT_VM_THOUGHT_EVENT_RECALL_SCHEMA = "single-latest-prior-thought-event-recall-v1"
+SUBJECT_VM_RECALL_STRUCTURE_EVOLUTION_DISABLED_SCHEMA = "disabled"
+SUBJECT_VM_RECALL_STRUCTURE_EVOLUTION_SCHEMA = "bounded-heritable-recall-structure-v1"
+SUBJECT_VM_RECALL_STRUCTURE_COST_DISABLED_SCHEMA = "disabled"
+SUBJECT_VM_RECALL_STRUCTURE_COST_SCHEMA = "phenotype-sensitive-recall-structure-cost-v1"
+SUBJECT_VM_RECALL_PHYSICAL_COST_DISABLED_SCHEMA = "disabled"
+SUBJECT_VM_RECALL_PHYSICAL_COST_SCHEMA = "recall-structure-physical-energy-coupling-v1"
 SUBJECT_VM_THOUGHT_EVENT_RECALL_CONTENT_MODES = (
     "identity",
     "rotate-one-coordinate-control",
@@ -266,6 +272,75 @@ class SubjectVMEvaluationConfig:
 
 
 @dataclass(frozen=True)
+class SubjectVMRecallPhysicalCostConfig:
+    """T13 conversion of declared recall cost units into physical energy.
+
+    The conversion is value-free and component-selectable for ablation.  It
+    never reads Objective-Fact, action success, observer scores or semantic
+    labels.
+    """
+
+    schema: str = SUBJECT_VM_RECALL_PHYSICAL_COST_DISABLED_SCHEMA
+    enabled: bool = False
+    energy_per_cost_unit: float = 0.0
+    include_structure_maintenance: bool = False
+    include_search: bool = False
+    include_read: bool = False
+    include_ingress: bool = False
+
+
+@dataclass(frozen=True)
+class SubjectVMRecallStructureCostConfig:
+    """T12 value-free, phenotype-sensitive recall structure cost contract.
+
+    Costs are integer instrumentation only. They are not debited from energy,
+    do not carry Objective-Fact/value semantics, and do not define fitness.
+    """
+
+    schema: str = SUBJECT_VM_RECALL_STRUCTURE_COST_DISABLED_SCHEMA
+    enabled: bool = False
+    active_path_base_cost_units: int = 0
+    ingress_coordinate_cost_units: int = 0
+    gate_quantum: float = 0.0
+    gate_quantum_cost_units: int = 0
+    routed_edge_base_cost_units: int = 0
+    edge_gate_quantum: float = 0.0
+    edge_gate_quantum_cost_units: int = 0
+    bandwidth_quantum: float = 0.0
+    bandwidth_quantum_cost_units: int = 0
+    cross_region_edge_cost_units: int = 0
+    neutralized_path_cost_units: int = 0
+    neutralized_edge_cost_units: int = 0
+    physical_coupling: SubjectVMRecallPhysicalCostConfig = SubjectVMRecallPhysicalCostConfig()
+
+
+@dataclass(frozen=True)
+class SubjectVMRecallStructureEvolutionConfig:
+    """T9 bounded hereditary mutation of role-neutral recall structure.
+
+    Mutation is applied only at Subject VM birth inheritance.  It consumes no
+    simulation random stream: deterministic stable identities provide the
+    mutation draws so enabling this substrate cannot shift unrelated RNG.
+    Cost units are count-only instrumentation, not reward or fitness.
+    """
+
+    schema: str = SUBJECT_VM_RECALL_STRUCTURE_EVOLUTION_DISABLED_SCHEMA
+    enabled: bool = False
+    mutation_probability: float = 0.0
+    port_mutation_probability: float = 0.0
+    gate_mutation_probability: float = 0.0
+    routing_mutation_probability: float = 0.0
+    gate_mutation_std: float = 0.0
+    gate_min: float = 0.0
+    gate_max: float = 0.0
+    birth_mutation_base_cost_units: int = 0
+    birth_mutation_per_field_cost_units: int = 0
+    maintenance_per_active_path_tick_cost_units: int = 0
+    maintenance_per_routed_edge_tick_cost_units: int = 0
+    phenotype_cost: SubjectVMRecallStructureCostConfig = SubjectVMRecallStructureCostConfig()
+
+
+@dataclass(frozen=True)
 class SubjectVMThoughtEventRecallConfig:
     """T3 single-path read of one already-committed prior ThoughtEvent.
 
@@ -284,6 +359,7 @@ class SubjectVMThoughtEventRecallConfig:
     read_base_cost_units: int = 0
     read_per_coordinate_cost_units: int = 0
     ingress_per_path_cost_units: int = 0
+    structure_evolution: SubjectVMRecallStructureEvolutionConfig = SubjectVMRecallStructureEvolutionConfig()
 
 
 @dataclass(frozen=True)
@@ -714,6 +790,104 @@ def _load_evaluation_config(raw: Any) -> SubjectVMEvaluationConfig:
     )
 
 
+def _load_recall_physical_cost_config(raw: Any) -> SubjectVMRecallPhysicalCostConfig:
+    if raw is None:
+        return SubjectVMRecallPhysicalCostConfig()
+    if not isinstance(raw, Mapping):
+        raise ValueError("subject_vm recall physical_coupling must be an object")
+    allowed = {
+        "schema", "enabled", "energy_per_cost_unit",
+        "include_structure_maintenance", "include_search", "include_read",
+        "include_ingress",
+    }
+    unknown = sorted(set(raw) - allowed)
+    if unknown:
+        raise ValueError(f"unknown subject_vm recall physical_coupling fields: {unknown}")
+    return SubjectVMRecallPhysicalCostConfig(
+        schema=str(raw.get("schema", SUBJECT_VM_RECALL_PHYSICAL_COST_DISABLED_SCHEMA)),
+        enabled=bool(raw.get("enabled", False)),
+        energy_per_cost_unit=float(raw.get("energy_per_cost_unit", 0.0)),
+        include_structure_maintenance=bool(raw.get("include_structure_maintenance", False)),
+        include_search=bool(raw.get("include_search", False)),
+        include_read=bool(raw.get("include_read", False)),
+        include_ingress=bool(raw.get("include_ingress", False)),
+    )
+
+
+def _load_recall_structure_cost_config(raw: Any) -> SubjectVMRecallStructureCostConfig:
+    if raw is None:
+        return SubjectVMRecallStructureCostConfig()
+    if not isinstance(raw, Mapping):
+        raise ValueError("subject_vm.thought_event.recall.structure_evolution.phenotype_cost must be an object")
+    allowed = {
+        "schema", "enabled", "active_path_base_cost_units",
+        "ingress_coordinate_cost_units", "gate_quantum",
+        "gate_quantum_cost_units", "routed_edge_base_cost_units",
+        "edge_gate_quantum", "edge_gate_quantum_cost_units",
+        "bandwidth_quantum", "bandwidth_quantum_cost_units",
+        "cross_region_edge_cost_units", "neutralized_path_cost_units",
+        "neutralized_edge_cost_units", "physical_coupling",
+    }
+    unknown = sorted(set(raw) - allowed)
+    if unknown:
+        raise ValueError(f"unknown subject_vm recall phenotype_cost fields: {unknown}")
+    return SubjectVMRecallStructureCostConfig(
+        schema=str(raw.get("schema", SUBJECT_VM_RECALL_STRUCTURE_COST_DISABLED_SCHEMA)),
+        enabled=bool(raw.get("enabled", False)),
+        active_path_base_cost_units=int(raw.get("active_path_base_cost_units", 0)),
+        ingress_coordinate_cost_units=int(raw.get("ingress_coordinate_cost_units", 0)),
+        gate_quantum=float(raw.get("gate_quantum", 0.0)),
+        gate_quantum_cost_units=int(raw.get("gate_quantum_cost_units", 0)),
+        routed_edge_base_cost_units=int(raw.get("routed_edge_base_cost_units", 0)),
+        edge_gate_quantum=float(raw.get("edge_gate_quantum", 0.0)),
+        edge_gate_quantum_cost_units=int(raw.get("edge_gate_quantum_cost_units", 0)),
+        bandwidth_quantum=float(raw.get("bandwidth_quantum", 0.0)),
+        bandwidth_quantum_cost_units=int(raw.get("bandwidth_quantum_cost_units", 0)),
+        cross_region_edge_cost_units=int(raw.get("cross_region_edge_cost_units", 0)),
+        neutralized_path_cost_units=int(raw.get("neutralized_path_cost_units", 0)),
+        neutralized_edge_cost_units=int(raw.get("neutralized_edge_cost_units", 0)),
+        physical_coupling=_load_recall_physical_cost_config(raw.get("physical_coupling")),
+    )
+
+
+def _load_recall_structure_evolution_config(raw: Any) -> SubjectVMRecallStructureEvolutionConfig:
+    if raw is None:
+        return SubjectVMRecallStructureEvolutionConfig()
+    if not isinstance(raw, Mapping):
+        raise ValueError("subject_vm.thought_event.recall.structure_evolution must be an object")
+    allowed = {
+        "schema", "enabled", "mutation_probability",
+        "port_mutation_probability", "gate_mutation_probability",
+        "routing_mutation_probability", "gate_mutation_std",
+        "gate_min", "gate_max", "birth_mutation_base_cost_units",
+        "birth_mutation_per_field_cost_units",
+        "maintenance_per_active_path_tick_cost_units",
+        "maintenance_per_routed_edge_tick_cost_units", "phenotype_cost",
+    }
+    unknown = sorted(set(raw) - allowed)
+    if unknown:
+        raise ValueError(
+            "unknown subject_vm.thought_event.recall.structure_evolution fields: "
+            f"{unknown}"
+        )
+    return SubjectVMRecallStructureEvolutionConfig(
+        schema=str(raw.get("schema", SUBJECT_VM_RECALL_STRUCTURE_EVOLUTION_DISABLED_SCHEMA)),
+        enabled=bool(raw.get("enabled", False)),
+        mutation_probability=float(raw.get("mutation_probability", 0.0)),
+        port_mutation_probability=float(raw.get("port_mutation_probability", 0.0)),
+        gate_mutation_probability=float(raw.get("gate_mutation_probability", 0.0)),
+        routing_mutation_probability=float(raw.get("routing_mutation_probability", 0.0)),
+        gate_mutation_std=float(raw.get("gate_mutation_std", 0.0)),
+        gate_min=float(raw.get("gate_min", 0.0)),
+        gate_max=float(raw.get("gate_max", 0.0)),
+        birth_mutation_base_cost_units=int(raw.get("birth_mutation_base_cost_units", 0)),
+        birth_mutation_per_field_cost_units=int(raw.get("birth_mutation_per_field_cost_units", 0)),
+        maintenance_per_active_path_tick_cost_units=int(raw.get("maintenance_per_active_path_tick_cost_units", 0)),
+        maintenance_per_routed_edge_tick_cost_units=int(raw.get("maintenance_per_routed_edge_tick_cost_units", 0)),
+        phenotype_cost=_load_recall_structure_cost_config(raw.get("phenotype_cost")),
+    )
+
+
 def _load_thought_event_recall_config(raw: Any) -> SubjectVMThoughtEventRecallConfig:
     if raw is None:
         return SubjectVMThoughtEventRecallConfig()
@@ -729,6 +903,7 @@ def _load_thought_event_recall_config(raw: Any) -> SubjectVMThoughtEventRecallCo
         "read_base_cost_units",
         "read_per_coordinate_cost_units",
         "ingress_per_path_cost_units",
+        "structure_evolution",
     }
     unknown = sorted(set(raw) - allowed)
     if unknown:
@@ -743,6 +918,7 @@ def _load_thought_event_recall_config(raw: Any) -> SubjectVMThoughtEventRecallCo
         read_base_cost_units=int(raw.get("read_base_cost_units", 0)),
         read_per_coordinate_cost_units=int(raw.get("read_per_coordinate_cost_units", 0)),
         ingress_per_path_cost_units=int(raw.get("ingress_per_path_cost_units", 0)),
+        structure_evolution=_load_recall_structure_evolution_config(raw.get("structure_evolution")),
     )
 
 
@@ -931,6 +1107,91 @@ def _validate_disabled_thought_event(cfg: SubjectVMThoughtEventConfig) -> None:
         )
 
 
+def _validate_disabled_recall_physical_cost(cfg: SubjectVMRecallPhysicalCostConfig) -> None:
+    if cfg != SubjectVMRecallPhysicalCostConfig():
+        raise ValueError("inactive recall physical coupling requires exact disabled defaults")
+
+
+def _validate_recall_physical_cost(cfg: SubjectVMRecallPhysicalCostConfig) -> None:
+    if cfg.schema != SUBJECT_VM_RECALL_PHYSICAL_COST_SCHEMA or not cfg.enabled:
+        raise ValueError("enabled recall physical coupling requires the approved T13 schema")
+    if not 0.0 < float(cfg.energy_per_cost_unit) <= 1.0:
+        raise ValueError("recall physical energy_per_cost_unit must be in (0, 1]")
+    if not any((cfg.include_structure_maintenance, cfg.include_search, cfg.include_read, cfg.include_ingress)):
+        raise ValueError("recall physical coupling must include at least one cost component")
+
+
+def _validate_disabled_recall_structure_cost(cfg: SubjectVMRecallStructureCostConfig) -> None:
+    if cfg != SubjectVMRecallStructureCostConfig():
+        raise ValueError("inactive recall phenotype cost requires exact disabled defaults")
+
+
+def _validate_recall_structure_cost(cfg: SubjectVMRecallStructureCostConfig) -> None:
+    if cfg.schema != SUBJECT_VM_RECALL_STRUCTURE_COST_SCHEMA or not cfg.enabled:
+        raise ValueError("enabled recall phenotype cost requires the approved T12 schema")
+    if not 0.0 < cfg.gate_quantum <= 64.0:
+        raise ValueError("recall phenotype gate_quantum must be in (0, 64]")
+    if not 0.0 < cfg.edge_gate_quantum <= 64.0:
+        raise ValueError("recall phenotype edge_gate_quantum must be in (0, 64]")
+    if not 0.0 < cfg.bandwidth_quantum <= 64.0:
+        raise ValueError("recall phenotype bandwidth_quantum must be in (0, 64]")
+    costs = (
+        cfg.active_path_base_cost_units, cfg.ingress_coordinate_cost_units,
+        cfg.gate_quantum_cost_units, cfg.routed_edge_base_cost_units,
+        cfg.edge_gate_quantum_cost_units, cfg.bandwidth_quantum_cost_units,
+        cfg.cross_region_edge_cost_units, cfg.neutralized_path_cost_units,
+        cfg.neutralized_edge_cost_units,
+    )
+    if any(int(value) < 0 or int(value) > 1_000_000 for value in costs):
+        raise ValueError("recall phenotype costs must be in [0, 1000000]")
+    if cfg.physical_coupling.enabled:
+        _validate_recall_physical_cost(cfg.physical_coupling)
+    else:
+        _validate_disabled_recall_physical_cost(cfg.physical_coupling)
+
+
+def _validate_disabled_recall_structure_evolution(
+    cfg: SubjectVMRecallStructureEvolutionConfig,
+) -> None:
+    if cfg != SubjectVMRecallStructureEvolutionConfig():
+        raise ValueError(
+            "inactive subject_vm recall structure evolution requires exact disabled defaults"
+        )
+
+
+def _validate_recall_structure_evolution(
+    cfg: SubjectVMRecallStructureEvolutionConfig,
+) -> None:
+    if cfg.schema != SUBJECT_VM_RECALL_STRUCTURE_EVOLUTION_SCHEMA or not cfg.enabled:
+        raise ValueError(
+            "enabled subject_vm recall structure evolution requires the approved T9 schema"
+        )
+    for name, value in (
+        ("mutation_probability", cfg.mutation_probability),
+        ("port_mutation_probability", cfg.port_mutation_probability),
+        ("gate_mutation_probability", cfg.gate_mutation_probability),
+        ("routing_mutation_probability", cfg.routing_mutation_probability),
+    ):
+        if not 0.0 <= float(value) <= 1.0:
+            raise ValueError(f"subject_vm recall structure {name} must be in [0, 1]")
+    if not 0.0 < float(cfg.gate_mutation_std) <= 64.0:
+        raise ValueError("subject_vm recall structure gate_mutation_std must be in (0, 64]")
+    if not (-64.0 <= float(cfg.gate_min) < float(cfg.gate_max) <= 64.0):
+        raise ValueError("subject_vm recall structure gate bounds must satisfy -64 <= min < max <= 64")
+    costs = (
+        cfg.birth_mutation_base_cost_units,
+        cfg.birth_mutation_per_field_cost_units,
+        cfg.maintenance_per_active_path_tick_cost_units,
+        cfg.maintenance_per_routed_edge_tick_cost_units,
+    )
+    if any(int(value) < 0 or int(value) > 1_000_000 for value in costs):
+        raise ValueError("subject_vm recall structure count-only costs must be in [0, 1000000]")
+    if cfg.phenotype_cost.enabled:
+        _validate_recall_structure_cost(cfg.phenotype_cost)
+    else:
+        _validate_disabled_recall_structure_cost(cfg.phenotype_cost)
+
+
 def _validate_disabled_thought_event_recall(
     cfg: SubjectVMThoughtEventRecallConfig,
 ) -> None:
@@ -970,6 +1231,10 @@ def _validate_thought_event_recall(
         raise ValueError(
             "subject_vm thought_event recall count-only costs must be in [0, 1000000]"
         )
+    if cfg.structure_evolution.enabled:
+        _validate_recall_structure_evolution(cfg.structure_evolution)
+    else:
+        _validate_disabled_recall_structure_evolution(cfg.structure_evolution)
 
 
 def _validate_thought_event(
@@ -1605,6 +1870,69 @@ def _disabled_evaluation_payload(value: Any) -> bool:
     )
 
 
+def _disabled_recall_physical_cost_payload(value: Any) -> bool:
+    if value is None:
+        return True
+    if not isinstance(value, Mapping):
+        return False
+    return (
+        value.get("schema") == SUBJECT_VM_RECALL_PHYSICAL_COST_DISABLED_SCHEMA
+        and value.get("enabled") is False
+        and float(value.get("energy_per_cost_unit", 0.0)) == 0.0
+        and value.get("include_structure_maintenance", False) is False
+        and value.get("include_search", False) is False
+        and value.get("include_read", False) is False
+        and value.get("include_ingress", False) is False
+    )
+
+
+def _disabled_recall_structure_cost_payload(value: Any) -> bool:
+    if value is None:
+        return True
+    if not isinstance(value, Mapping):
+        return False
+    return (
+        value.get("schema") == SUBJECT_VM_RECALL_STRUCTURE_COST_DISABLED_SCHEMA
+        and value.get("enabled") is False
+        and int(value.get("active_path_base_cost_units", 0)) == 0
+        and int(value.get("ingress_coordinate_cost_units", 0)) == 0
+        and float(value.get("gate_quantum", 0.0)) == 0.0
+        and int(value.get("gate_quantum_cost_units", 0)) == 0
+        and int(value.get("routed_edge_base_cost_units", 0)) == 0
+        and float(value.get("edge_gate_quantum", 0.0)) == 0.0
+        and int(value.get("edge_gate_quantum_cost_units", 0)) == 0
+        and float(value.get("bandwidth_quantum", 0.0)) == 0.0
+        and int(value.get("bandwidth_quantum_cost_units", 0)) == 0
+        and int(value.get("cross_region_edge_cost_units", 0)) == 0
+        and int(value.get("neutralized_path_cost_units", 0)) == 0
+        and int(value.get("neutralized_edge_cost_units", 0)) == 0
+        and _disabled_recall_physical_cost_payload(value.get("physical_coupling"))
+    )
+
+
+def _disabled_recall_structure_evolution_payload(value: Any) -> bool:
+    if value is None:
+        return True
+    if not isinstance(value, Mapping):
+        return False
+    return (
+        value.get("schema") == SUBJECT_VM_RECALL_STRUCTURE_EVOLUTION_DISABLED_SCHEMA
+        and value.get("enabled") is False
+        and float(value.get("mutation_probability", 0.0)) == 0.0
+        and float(value.get("port_mutation_probability", 0.0)) == 0.0
+        and float(value.get("gate_mutation_probability", 0.0)) == 0.0
+        and float(value.get("routing_mutation_probability", 0.0)) == 0.0
+        and float(value.get("gate_mutation_std", 0.0)) == 0.0
+        and float(value.get("gate_min", 0.0)) == 0.0
+        and float(value.get("gate_max", 0.0)) == 0.0
+        and int(value.get("birth_mutation_base_cost_units", 0)) == 0
+        and int(value.get("birth_mutation_per_field_cost_units", 0)) == 0
+        and int(value.get("maintenance_per_active_path_tick_cost_units", 0)) == 0
+        and int(value.get("maintenance_per_routed_edge_tick_cost_units", 0)) == 0
+        and _disabled_recall_structure_cost_payload(value.get("phenotype_cost"))
+    )
+
+
 def _disabled_thought_event_recall_payload(value: Any) -> bool:
     if value is None:
         return True
@@ -1620,6 +1948,7 @@ def _disabled_thought_event_recall_payload(value: Any) -> bool:
         and int(value.get("read_base_cost_units", 0)) == 0
         and int(value.get("read_per_coordinate_cost_units", 0)) == 0
         and int(value.get("ingress_per_path_cost_units", 0)) == 0
+        and _disabled_recall_structure_evolution_payload(value.get("structure_evolution"))
     )
 
 
@@ -1683,10 +2012,14 @@ def strip_disabled_subject_vm_section(payload: dict[str, Any]) -> dict[str, Any]
         section.pop("evaluation", None)
     if isinstance(section, dict):
         thought_event_section = section.get("thought_event")
-        if isinstance(thought_event_section, dict) and _disabled_thought_event_recall_payload(
-            thought_event_section.get("recall")
-        ):
-            thought_event_section.pop("recall", None)
+        if isinstance(thought_event_section, dict):
+            recall_section = thought_event_section.get("recall")
+            if isinstance(recall_section, dict) and _disabled_recall_structure_evolution_payload(
+                recall_section.get("structure_evolution")
+            ):
+                recall_section.pop("structure_evolution", None)
+            if _disabled_thought_event_recall_payload(recall_section):
+                thought_event_section.pop("recall", None)
     if isinstance(section, dict) and _disabled_thought_event_payload(
         section.get("thought_event")
     ):
@@ -1748,6 +2081,12 @@ __all__ = [
     "SUBJECT_VM_THOUGHT_EVENT_SCHEMA",
     "SUBJECT_VM_THOUGHT_EVENT_RECALL_DISABLED_SCHEMA",
     "SUBJECT_VM_THOUGHT_EVENT_RECALL_SCHEMA",
+    "SUBJECT_VM_RECALL_STRUCTURE_EVOLUTION_DISABLED_SCHEMA",
+    "SUBJECT_VM_RECALL_STRUCTURE_EVOLUTION_SCHEMA",
+    "SUBJECT_VM_RECALL_STRUCTURE_COST_DISABLED_SCHEMA",
+    "SUBJECT_VM_RECALL_STRUCTURE_COST_SCHEMA",
+    "SUBJECT_VM_RECALL_PHYSICAL_COST_DISABLED_SCHEMA",
+    "SUBJECT_VM_RECALL_PHYSICAL_COST_SCHEMA",
     "SUBJECT_VM_THOUGHT_EVENT_RECALL_CONTENT_MODES",
     "SubjectVMActivationConfig",
     "SubjectVMAssociationConfig",
@@ -1763,6 +2102,9 @@ __all__ = [
     "SubjectVMTraceConfig",
     "SubjectVMThoughtEventConfig",
     "SubjectVMThoughtEventRecallConfig",
+    "SubjectVMRecallStructureEvolutionConfig",
+    "SubjectVMRecallStructureCostConfig",
+    "SubjectVMRecallPhysicalCostConfig",
     "load_subject_vm_config",
     "strip_disabled_subject_vm_section",
     "validate_subject_vm_config",

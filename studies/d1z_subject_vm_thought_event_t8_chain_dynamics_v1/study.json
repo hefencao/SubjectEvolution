@@ -1,0 +1,27 @@
+{
+  "schema": "se-study-definition-v1",
+  "study_id": "d1z_subject_vm_thought_event_t8_chain_dynamics_v1",
+  "title": "Subject VM ThoughtEvent T8 bounded chain dynamics audit",
+  "status": "frozen-formal-nine-seed-audit",
+  "scientific_stage": "thought-event-t8-chain-dynamics",
+  "authorization": {
+    "new_independent_seed_panel": [13101,13102,13103,13104,13105,13106,13107,13108,13109],
+    "single_latest_prior_event_selector_unchanged": true,
+    "real_parent_dag": true,
+    "eight_generation_fixed_graph_recurrence": true,
+    "fresh_then_hidden_input_probe": true,
+    "contractive_unit_amplifying_gate_panel": true,
+    "parent_content_control": true,
+    "history_routing_control": true,
+    "zero_content_equal_cost_control": true,
+    "runtime_learning_mechanism_change": false,
+    "environment_or_reward_change": false,
+    "random_retrieval": false,
+    "query_network": false,
+    "multi_head": false,
+    "multiple_historical_parent_recall": false,
+    "retention_policy_change": false,
+    "language_or_signal_channel": false,
+    "permanent_retention": false
+  }
+}

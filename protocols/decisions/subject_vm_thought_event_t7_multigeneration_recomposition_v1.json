@@ -1,0 +1,47 @@
+{
+  "schema": "se-subject-vm-thought-event-t7-decision-v1",
+  "decision_id": "subject-vm-thought-event-t7-multigeneration-recomposition",
+  "project_version": "0.170.0",
+  "task_type": "BRANCH-EXP",
+  "status": "frozen-two-generation-history-current-recomposition-still-single-parent-per-generation",
+  "study": "studies/d1z_subject_vm_thought_event_t7_multigeneration_recomposition_v1/study.json",
+  "design": {
+    "seeds": [13001,13002,13003,13004,13005,13006,13007,13008,13009],
+    "source_ticks": 2,
+    "audit_ticks": 10,
+    "subjects_per_seed": 16,
+    "selector": "latest-retained-strictly-prior-event",
+    "first_generation": "A + B -> C at coordinate 29",
+    "second_generation": "real recalled C + D -> E at coordinate 27",
+    "maximum_simultaneous_recall_paths": 1,
+    "multiple_historical_parents_per_child": false,
+    "fixed_experiment_graph": true
+  },
+  "formal_assessment": {
+    "assessment_sha256": "08034417f4335a4aacaf17ce8864e5532956c1e16925979fa3d866a0aafdac28",
+    "study_sha256": "d0968198ae495d3e788cfc147a443e5a765dfb0d647714b4de1cfb4591244738",
+    "seed_count": 9,
+    "maximum_first_generation_graph_residual": 7.2324346511720705e-09,
+    "maximum_second_generation_graph_residual": 2.2886927353304998e-08,
+    "minimum_composed_parent_necessity": 0.0050179362297058105,
+    "minimum_new_current_necessity": 0.909209132194519,
+    "minimum_ancestral_a_necessity": 0.8411649465560913,
+    "minimum_ancestral_b_necessity": 0.845818042755127,
+    "minimum_parent_content_control_difference": 0.8364421129226685,
+    "two_generation_event_identity_exact": true,
+    "maximum_lineage_depth": 2,
+    "multiple_historical_parent_composition_observed": false
+  },
+  "claims_authorized": [
+    "a graph-composed ThoughtEvent child can become the exact next-generation parent and combine with a new observation",
+    "the grandchild remains sensitive to both first-generation ancestral sources and the new second-generation observation",
+    "both generations are mechanically reconstructable through ordinary graph routing"
+  ],
+  "claims_not_authorized": [
+    "formed chain of thought",
+    "multiple historical-parent composition or branching reasoning",
+    "distributed cognition or semantic abstraction",
+    "multi-head, retention or language qualification"
+  ],
+  "next_boundary": "T8 bounded open-ended chain-dynamics audit before multi-head, retention or language mechanisms"
+}

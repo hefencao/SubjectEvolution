@@ -1,0 +1,49 @@
+{
+  "schema": "se-subject-vm-thought-event-t4-decision-v1",
+  "decision_id": "subject-vm-thought-event-t4-delayed-information-and-lineage-echo",
+  "project_version": "0.167.0",
+  "task_type": "BRANCH-EXP",
+  "status": "frozen-content-specific-delayed-recovery-with-mechanical-lineage-echo",
+  "study": "studies/d1z_subject_vm_thought_event_t4_delayed_utility_v1/study.json",
+  "design": {
+    "seeds": [12701,12702,12703,12704,12705,12706,12707,12708,12709],
+    "source_ticks": 2,
+    "audit_ticks": 10,
+    "subjects_per_seed": 16,
+    "controlled_probe_input_port": 8,
+    "initial_cue_lag": 0,
+    "counter_cue_lag": 4,
+    "selector": "latest-retained-strictly-prior-event",
+    "recall_ingress_node": 9,
+    "recall_token_port": 30,
+    "recall_gate": 0.25,
+    "arms": ["no-recall","identity-recall","rotate-one-coordinate-control","zero-content-equal-cost-control"]
+  },
+  "formal_assessment": {
+    "assessment_sha256": "6fe44dcda523098efefe3c4476c23cf002654c9af32d2988b193b916b1f12e58",
+    "study_sha256": "a49bf330892a03721362eb22d5b8433fb99b3d6f343976401700dddd13f6bbd8",
+    "seed_count": 9,
+    "identity_hidden_cue_sign_accuracy": 1.0,
+    "rotate_hidden_cue_sign_accuracy": 0.5,
+    "maximum_recurrence_residual": 0.0,
+    "single_root_lineage_fraction": 1.0,
+    "maximum_lineage_depth": 9,
+    "counter_cue_echo_fraction": 0.00390625,
+    "opposite_cue_suppressed": false
+  },
+  "claims_authorized": [
+    "content-specific delayed representational recovery",
+    "single-root latest-parent lineage concentration",
+    "deterministic scalar echo following the declared recall gate",
+    "opposite cue replaces the old sign in this fixed-gate probe"
+  ],
+  "claims_not_authorized": [
+    "formed chain of thought",
+    "ecological or behavioral utility",
+    "distributed cognitive processing",
+    "semantic memory or language",
+    "reference-count usefulness",
+    "multi-head, retention or permanent-memory qualification"
+  ],
+  "next_boundary": "T5 graph-mediated parent-child transformation audit using the same arena and single recall path"
+}

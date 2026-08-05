@@ -1,8 +1,8 @@
-# SubjectEvolution v0.166.0
+# SubjectEvolution v0.176.0
 
 SubjectEvolution 是一个实验性模拟项目，用于在不预设奖励和人类社会语义的前提下，研究类似主体的内部组织如何出现、变化并产生因果影响。
 
-v0.166.0 完成 ThoughtEvent T3 最小前向 recall 机制 smoke：九 seed 四臂 panel 证明最近严格历史事件可通过单一 graph ingress 进入下一 tick activation，形成真实 parent DAG，且内容效应可与 selector、parent linkage 和计数成本分离。identity parent-child token 仍高度相似，因此只授权 T4 延迟信息效用与 lineage echo 审计，不构成思维链、分布式认知或语言资格。
+v0.176.0 完成 ThoughtEvent T13 共享 source 物理成本耦合与消融：T12 count units 通过普通实体能量结算路径精确扣除，结构与操作分项可加重建，zero-content 与 study-only no-recall 等成本控制分离了物理扣除和 recalled content。八 tick 内未发生立即崩落，但没有 birth/death，因此下一项仅允许 T14 多代健康周转资格。
 
 ## 文档索引
 
@@ -19,4 +19,4 @@ v0.166.0 完成 ThoughtEvent T3 最小前向 recall 机制 smoke：九 seed 四�
 
 ## 当前科学前沿
 
-Stage 3C-42 继续保持冻结。T1 arena、T2 退化诊断与 T3 最小前向 recall 已完成；当前 selector、graph ingress、parent DAG 和等成本 control 可运行，但尚未证明延迟信息效用，且 parent-child token 高度相似。下一项只允许 T4 延迟信息效用与 lineage echo 审计；不得提前实现 multi-head、retention 或语言。
+Stage 3C-42 继续保持冻结。ThoughtEvent T1～T13 已建立统一事件、前向 recall、图组合、动力学、可演化结构、健康遗传变异、条件响应分离、表型敏感成本与价值中立的实体能量耦合。T13 只排除短期立即崩落，尚未资格化真实周转；下一项只允许 T14 shared-source 多代周转审计。

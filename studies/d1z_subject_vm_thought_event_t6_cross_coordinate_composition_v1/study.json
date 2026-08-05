@@ -1,0 +1,38 @@
+{
+  "schema": "se-study-definition-v1",
+  "study_id": "d1z_subject_vm_thought_event_t6_cross_coordinate_composition_v1",
+  "title": "Subject VM ThoughtEvent T6 cross-coordinate historical/current composition audit",
+  "status": "frozen-formal-nine-seed-audit",
+  "scientific_stage": "thought-event-t6-cross-coordinate-history-current-composition",
+  "authorization": {
+    "new_independent_seed_panel": [
+      12901,
+      12902,
+      12903,
+      12904,
+      12905,
+      12906,
+      12907,
+      12908,
+      12909
+    ],
+    "single_latest_prior_event_selector_unchanged": true,
+    "real_parent_dag": true,
+    "cross_coordinate_history_current_graph_path": true,
+    "no_composition_control": true,
+    "history_only_control": true,
+    "current_only_zero_history_equal_cost_control": true,
+    "rotated_history_content_control": true,
+    "history_routing_shuffle_control": true,
+    "fixed_experiment_graph": true,
+    "runtime_learning_mechanism_change": false,
+    "environment_or_reward_change": false,
+    "random_retrieval": false,
+    "query_network": false,
+    "multi_head": false,
+    "multiple_historical_parent_recall": false,
+    "retention_policy_change": false,
+    "language_or_signal_channel": false,
+    "permanent_retention": false
+  }
+}

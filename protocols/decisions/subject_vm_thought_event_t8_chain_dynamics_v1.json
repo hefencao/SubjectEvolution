@@ -1,0 +1,61 @@
+{
+  "schema": "se-subject-vm-thought-event-t8-decision-v1",
+  "decision_id": "subject-vm-thought-event-t8-chain-dynamics",
+  "project_version": "0.171.0",
+  "task_type": "BRANCH-EXP",
+  "status": "frozen-bounded-eight-generation-gate-dependent-dynamics-still-mechanical-single-parent",
+  "study": "studies/d1z_subject_vm_thought_event_t8_chain_dynamics_v1/study.json",
+  "design": {
+    "seeds": [
+      13101,
+      13102,
+      13103,
+      13104,
+      13105,
+      13106,
+      13107,
+      13108,
+      13109
+    ],
+    "source_ticks": 2,
+    "audit_ticks": 9,
+    "subjects_per_seed": 16,
+    "selector": "latest-retained-strictly-prior-event",
+    "root_generation": "lag 0 writes A to coordinate 27",
+    "fresh_generations": "lags 1-4 combine parent with alternating current observation",
+    "hidden_tail_generations": "lags 5-8 current input zero",
+    "history_gates": [
+      0.5,
+      1.0,
+      1.5
+    ],
+    "maximum_simultaneous_recall_paths": 1,
+    "multiple_historical_parents_per_child": false,
+    "fixed_experiment_graph": true
+  },
+  "formal_assessment": {
+    "assessment_sha256": "eb506b3cfd5c60eaf667101eb434776c35c62b57d2858b0827e5e862ca5086f2",
+    "study_sha256": "b834a5c3083aecec55c1c00ca61e964520bf0dad4f16827a0f278990f089a95f",
+    "seed_count": 9,
+    "maximum_graph_reconstruction_residual": 2.2623733553217562e-07,
+    "minimum_fresh_current_necessity": 0.6741636735215311,
+    "contractive_hidden_tail_final_to_start_ratio": 0.062285010942120224,
+    "amplifying_fixed_point_residual_start": 0.8776201957551093,
+    "amplifying_fixed_point_residual_final": 0.09814707969533654,
+    "maximum_lineage_depth": 8,
+    "single_root_fraction": 1.0,
+    "multiple_historical_parent_composition_observed": false
+  },
+  "claims_authorized": [
+    "eight bounded latest-parent generations execute through the declared graph",
+    "fresh observations remain necessary during driven generations",
+    "history gate magnitude separates rapid decay, slow decay and bounded non-zero attractor approach"
+  ],
+  "claims_not_authorized": [
+    "formed or open-ended chain of thought",
+    "multiple historical-parent composition or branching reasoning",
+    "distributed cognition or semantic abstraction",
+    "multi-head, retention or language qualification"
+  ],
+  "next_boundary": "T9 evolvable recall-structure substrate before multi-head, retention or language mechanisms"
+}

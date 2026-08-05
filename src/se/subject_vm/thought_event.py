@@ -62,9 +62,34 @@ class SubjectVMThoughtEventRecallAccounting:
     selected_events: int = 0
     read_coordinates: int = 0
     ingress_paths: int = 0
+    inherited_births: int = 0
+    mutated_births: int = 0
+    port_mutations: int = 0
+    gate_mutations: int = 0
+    routing_mutations: int = 0
+    neutralized_recall_paths: int = 0
+    neutralized_edges: int = 0
+    structure_maintenance_path_ticks: int = 0
+    structure_maintenance_routed_edge_ticks: int = 0
+    structure_configured_path_ticks: int = 0
+    structure_disabled_row_ticks: int = 0
+    structure_ingress_coordinate_ticks: int = 0
+    structure_gate_quanta_ticks: int = 0
+    structure_edge_gate_quanta_ticks: int = 0
+    structure_bandwidth_quanta_ticks: int = 0
+    structure_cross_region_edge_ticks: int = 0
     counted_search_cost_units: int = 0
     counted_read_cost_units: int = 0
     counted_ingress_cost_units: int = 0
+    counted_birth_mutation_cost_units: int = 0
+    counted_structure_maintenance_cost_units: int = 0
+    counted_structure_active_path_cost_units: int = 0
+    counted_structure_ingress_coordinate_cost_units: int = 0
+    counted_structure_gate_cost_units: int = 0
+    counted_structure_routing_cost_units: int = 0
+    counted_structure_bandwidth_cost_units: int = 0
+    counted_structure_cross_region_cost_units: int = 0
+    counted_structure_neutralization_cost_units: int = 0
     last_recall_tick: int = -1
 
 
@@ -414,6 +439,7 @@ class SubjectVMThoughtEventArena:
         *,
         tick: int,
         accounting: SubjectVMThoughtEventRecallAccounting,
+        eligible: np.ndarray | None = None,
     ) -> SubjectVMThoughtEventRecallSelectionBatch:
         """Select one latest retained event from a strictly earlier tick.
 
@@ -428,11 +454,20 @@ class SubjectVMThoughtEventArena:
         now = int(tick)
         count = int(normalized.size)
         selected = np.zeros(count, dtype=bool)
+        eligible_mask = (
+            np.ones(count, dtype=bool)
+            if eligible is None
+            else np.asarray(eligible, dtype=bool)
+        )
+        if eligible_mask.shape != (count,):
+            raise ValueError("subject_vm ThoughtEvent recall eligible mask must align with rows")
         event_ids = np.zeros(count, dtype=np.uint64)
         event_ticks = np.full(count, -1, dtype=np.int64)
         raw_tokens = np.zeros((count, self.token_width), dtype=np.float32)
         latest_allowed_tick = now - int(recall_cfg.min_age_ticks)
         for index, row in enumerate(normalized.tolist()):
+            if not eligible_mask[index]:
+                continue
             candidates = np.flatnonzero(
                 self.event_valid[row]
                 & (self.event_tick[row] <= np.int64(latest_allowed_tick))
@@ -462,11 +497,12 @@ class SubjectVMThoughtEventArena:
 
         accounting.recall_calls += 1
         accounting.requested_rows += count
-        accounting.candidate_slots_scanned += count * self.capacity
+        eligible_count = int(np.count_nonzero(eligible_mask))
+        accounting.candidate_slots_scanned += eligible_count * self.capacity
         accounting.selected_events += int(np.count_nonzero(selected))
         accounting.read_coordinates += int(np.count_nonzero(selected)) * self.token_width
         accounting.counted_search_cost_units += (
-            count
+            eligible_count
             * self.capacity
             * int(recall_cfg.search_per_slot_cost_units)
         )

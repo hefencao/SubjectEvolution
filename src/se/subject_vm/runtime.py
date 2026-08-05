@@ -14,6 +14,11 @@ from .eligibility import SubjectVMLocalEligibilityUsage
 from .evaluation import SubjectVMEvaluationLedger
 from .lifecycle import inherit_birth_rows, release_dead_rows
 from .live_write import SubjectVMLiveWriteLedger
+from .recall_cost import (
+    SubjectVMRecallPhysicalCostBatch,
+    build_recall_physical_cost_batch,
+    recall_structure_cost_rows,
+)
 from .storage import SubjectVMRegionUsage, SubjectVMStorage
 from .trace import (
     SubjectVMObjectiveEventBatch,
@@ -41,7 +46,8 @@ RUNTIME_SCHEMA_V9 = "se-subject-vm-runtime-v9"
 RUNTIME_SCHEMA_V10 = "se-subject-vm-runtime-v10"
 RUNTIME_SCHEMA_V11 = "se-subject-vm-runtime-v11"
 RUNTIME_SCHEMA_V12 = "se-subject-vm-runtime-v12"
-RUNTIME_SCHEMA = "se-subject-vm-runtime-v13"
+RUNTIME_SCHEMA_V13 = "se-subject-vm-runtime-v13"
+RUNTIME_SCHEMA = "se-subject-vm-runtime-v14"
 
 
 @dataclass(frozen=True)
@@ -271,6 +277,7 @@ class SubjectVMRuntime:
         self._pending_thought_event_recall: tuple[
             SubjectVMThoughtEventRecallSelectionBatch, np.ndarray
         ] | None = None
+        self.last_recall_physical_cost_batch: SubjectVMRecallPhysicalCostBatch | None = None
         if cfg.enabled != (storage is not None):
             raise ValueError("subject_vm runtime enabled/storage state disagrees")
         if cfg.trace_enabled != (trace_storage is not None):
@@ -475,6 +482,42 @@ class SubjectVMRuntime:
             accounting=self.thought_event_accounting,
         )
 
+    def clear_recall_physical_cost_batch(self) -> None:
+        self.last_recall_physical_cost_batch = None
+
+    def recall_physical_cost_for_rows(
+        self, rows: np.ndarray, *, tick: int
+    ) -> SubjectVMRecallPhysicalCostBatch:
+        normalized = np.asarray(rows, dtype=np.int32)
+        zeros_i = np.zeros(normalized.size, dtype=np.int64)
+        zeros_f = np.zeros(normalized.size, dtype=np.float64)
+        batch = self.last_recall_physical_cost_batch
+        if batch is None or int(batch.tick) != int(tick):
+            return SubjectVMRecallPhysicalCostBatch(
+                tick=int(tick), rows=normalized.copy(),
+                structure_cost_units=zeros_i.copy(), search_cost_units=zeros_i.copy(),
+                read_cost_units=zeros_i.copy(), ingress_cost_units=zeros_i.copy(),
+                total_cost_units=zeros_i.copy(), energy_cost=zeros_f,
+            )
+        index_by_row = {int(row): index for index, row in enumerate(batch.rows.tolist())}
+        structure = zeros_i.copy(); search = zeros_i.copy(); read = zeros_i.copy(); ingress = zeros_i.copy(); total = zeros_i.copy(); energy = zeros_f.copy()
+        for target_index, row in enumerate(normalized.tolist()):
+            source_index = index_by_row.get(int(row))
+            if source_index is None:
+                continue
+            structure[target_index] = batch.structure_cost_units[source_index]
+            search[target_index] = batch.search_cost_units[source_index]
+            read[target_index] = batch.read_cost_units[source_index]
+            ingress[target_index] = batch.ingress_cost_units[source_index]
+            total[target_index] = batch.total_cost_units[source_index]
+            energy[target_index] = batch.energy_cost[source_index]
+        return SubjectVMRecallPhysicalCostBatch(
+            tick=int(tick), rows=normalized.copy(),
+            structure_cost_units=structure, search_cost_units=search,
+            read_cost_units=read, ingress_cost_units=ingress,
+            total_cost_units=total, energy_cost=energy,
+        )
+
     def activate(
         self,
         *,
@@ -486,6 +529,7 @@ class SubjectVMRuntime:
     ) -> SubjectVMActivationResult:
         if not self.activation_enabled or self.storage is None:
             raise RuntimeError("subject_vm activation is not enabled")
+        self.last_recall_physical_cost_batch = None
         if (
             self._pending_thought_tokens is not None
             or self._pending_target_candidates is not None
@@ -512,16 +556,17 @@ class SubjectVMRuntime:
             )
         recall_selection = None
         recall_parent_weights = None
+        recall_structure_units = np.zeros(np.asarray(rows).size, dtype=np.int64)
+        recall_search_units = np.zeros(np.asarray(rows).size, dtype=np.int64)
+        recall_read_units = np.zeros(np.asarray(rows).size, dtype=np.int64)
+        recall_ingress_units = np.zeros(np.asarray(rows).size, dtype=np.int64)
         if self.thought_event_recall_enabled:
             if self.thought_event_arena is None:
                 raise RuntimeError("subject_vm recall requires ThoughtEvent arena")
-            recall_selection = self.thought_event_arena.select_latest_prior(
-                np.asarray(rows, dtype=np.int32),
-                tick=int(tick),
-                accounting=self.thought_event_recall_accounting,
-            )
-            recall_parent_weights = np.zeros(recall_selection.rows.size, dtype=np.float32)
-            for index, row in enumerate(recall_selection.rows.tolist()):
+            normalized_recall_rows = np.asarray(rows, dtype=np.int32)
+            recall_parent_weights = np.zeros(normalized_recall_rows.size, dtype=np.float32)
+            configured_path_mask = np.zeros(normalized_recall_rows.size, dtype=bool)
+            for index, row in enumerate(normalized_recall_rows.tolist()):
                 paths = np.flatnonzero(
                     self.storage.node_expressed[row]
                     & (self.storage.node_recall_port[row] >= 0)
@@ -529,16 +574,110 @@ class SubjectVMRuntime:
                 if paths.size > 1:
                     raise ValueError("T3 supports at most one recall ingress path")
                 if paths.size == 1:
+                    configured_path_mask[index] = True
                     recall_parent_weights[index] = self.storage.node_recall_gate[
                         row, int(paths[0])
                     ]
+            phenotype_cost_cfg = (
+                self.cfg.thought_event.recall.structure_evolution.phenotype_cost
+            )
+            eligible = (
+                configured_path_mask & (recall_parent_weights != 0.0)
+                if phenotype_cost_cfg.enabled
+                else None
+            )
+            recall_selection = self.thought_event_arena.select_latest_prior(
+                normalized_recall_rows,
+                tick=int(tick),
+                accounting=self.thought_event_recall_accounting,
+                eligible=eligible,
+            )
+            eligible_rows = (
+                np.ones(normalized_recall_rows.size, dtype=bool)
+                if eligible is None else np.asarray(eligible, dtype=bool)
+            )
+            recall_search_units = eligible_rows.astype(np.int64) * int(self.thought_event_arena.capacity) * int(self.cfg.thought_event.recall.search_per_slot_cost_units)
+            recall_read_units = recall_selection.selected.astype(np.int64) * (
+                int(self.cfg.thought_event.recall.read_base_cost_units)
+                + int(self.thought_event_arena.token_width) * int(self.cfg.thought_event.recall.read_per_coordinate_cost_units)
+            )
             active_ingress = recall_selection.selected & (recall_parent_weights != 0.0)
+            recall_ingress_units = active_ingress.astype(np.int64) * int(self.cfg.thought_event.recall.ingress_per_path_cost_units)
             ingress_count = int(np.count_nonzero(active_ingress))
             self.thought_event_recall_accounting.ingress_paths += ingress_count
             self.thought_event_recall_accounting.counted_ingress_cost_units += (
                 ingress_count
                 * int(self.cfg.thought_event.recall.ingress_per_path_cost_units)
             )
+            evolution_cfg = self.cfg.thought_event.recall.structure_evolution
+            if evolution_cfg.enabled:
+                requested_rows = np.asarray(rows, dtype=np.int32)
+                phenotype_cfg = evolution_cfg.phenotype_cost
+                if phenotype_cfg.enabled:
+                    breakdown = recall_structure_cost_rows(
+                        self.storage, requested_rows, phenotype_cfg
+                    )
+                    a = self.thought_event_recall_accounting
+                    a.structure_configured_path_ticks += int(np.sum(breakdown.configured_paths))
+                    a.structure_maintenance_path_ticks += int(np.sum(breakdown.active_paths))
+                    a.structure_disabled_row_ticks += int(np.sum(breakdown.disabled_rows))
+                    a.structure_ingress_coordinate_ticks += int(np.sum(breakdown.ingress_coordinates))
+                    a.structure_gate_quanta_ticks += int(np.sum(breakdown.gate_quanta))
+                    a.structure_maintenance_routed_edge_ticks += int(np.sum(breakdown.routed_edges))
+                    a.structure_edge_gate_quanta_ticks += int(np.sum(breakdown.edge_gate_quanta))
+                    a.structure_bandwidth_quanta_ticks += int(np.sum(breakdown.bandwidth_quanta))
+                    a.structure_cross_region_edge_ticks += int(np.sum(breakdown.cross_region_edges))
+                    active_cost = int(np.sum(breakdown.active_paths)) * int(phenotype_cfg.active_path_base_cost_units)
+                    coordinate_cost = int(np.sum(breakdown.ingress_coordinates)) * int(phenotype_cfg.ingress_coordinate_cost_units)
+                    gate_cost = int(np.sum(breakdown.gate_quanta)) * int(phenotype_cfg.gate_quantum_cost_units)
+                    routing_cost = (
+                        int(np.sum(breakdown.routed_edges)) * int(phenotype_cfg.routed_edge_base_cost_units)
+                        + int(np.sum(breakdown.edge_gate_quanta)) * int(phenotype_cfg.edge_gate_quantum_cost_units)
+                    )
+                    bandwidth_cost = int(np.sum(breakdown.bandwidth_quanta)) * int(phenotype_cfg.bandwidth_quantum_cost_units)
+                    cross_region_cost = int(np.sum(breakdown.cross_region_edges)) * int(phenotype_cfg.cross_region_edge_cost_units)
+                    a.counted_structure_active_path_cost_units += active_cost
+                    a.counted_structure_ingress_coordinate_cost_units += coordinate_cost
+                    a.counted_structure_gate_cost_units += gate_cost
+                    a.counted_structure_routing_cost_units += routing_cost
+                    a.counted_structure_bandwidth_cost_units += bandwidth_cost
+                    a.counted_structure_cross_region_cost_units += cross_region_cost
+                    a.counted_structure_maintenance_cost_units += int(np.sum(breakdown.total_cost_units))
+                    recall_structure_units = np.asarray(breakdown.total_cost_units, dtype=np.int64).copy()
+                else:
+                    path_ticks = 0
+                    routed_edge_ticks = 0
+                    for row in requested_rows.tolist():
+                        active_nodes = np.flatnonzero(
+                            self.storage.node_expressed[row]
+                            & (self.storage.node_recall_port[row] >= 0)
+                        )
+                        path_ticks += int(active_nodes.size)
+                        if active_nodes.size:
+                            routed_edge_ticks += int(
+                                np.count_nonzero(
+                                    self.storage.edge_expressed[row]
+                                    & np.isin(self.storage.edge_source[row], active_nodes)
+                                )
+                            )
+                    self.thought_event_recall_accounting.structure_maintenance_path_ticks += path_ticks
+                    self.thought_event_recall_accounting.structure_maintenance_routed_edge_ticks += routed_edge_ticks
+                    self.thought_event_recall_accounting.counted_structure_maintenance_cost_units += (
+                        path_ticks * int(evolution_cfg.maintenance_per_active_path_tick_cost_units)
+                        + routed_edge_ticks * int(evolution_cfg.maintenance_per_routed_edge_tick_cost_units)
+                    )
+
+            physical_cfg = phenotype_cost_cfg.physical_coupling
+            if physical_cfg.enabled:
+                self.last_recall_physical_cost_batch = build_recall_physical_cost_batch(
+                    tick=int(tick),
+                    rows=normalized_recall_rows,
+                    physical_cfg=physical_cfg,
+                    structure_cost_units=recall_structure_units,
+                    search_cost_units=recall_search_units,
+                    read_cost_units=recall_read_units,
+                    ingress_cost_units=recall_ingress_units,
+                )
 
         result = execute_activation(
             self.storage,
@@ -653,6 +792,20 @@ class SubjectVMRuntime:
         self._pending_target_candidates = None
         self._pending_thought_event_recall = None
 
+    def neutralize_recall_structure(self, rows: np.ndarray | None = None) -> dict[str, int]:
+        if self.storage is None:
+            return {"neutralized_recall_paths": 0, "neutralized_edges": 0, "excess_recall_paths": 0}
+        report = self.storage.neutralize_invalid_recall_structure(rows)
+        self.thought_event_recall_accounting.neutralized_recall_paths += int(report["neutralized_recall_paths"])
+        self.thought_event_recall_accounting.neutralized_edges += int(report["neutralized_edges"])
+        cfg = self.cfg.thought_event.recall.structure_evolution.phenotype_cost
+        if cfg.enabled:
+            self.thought_event_recall_accounting.counted_structure_neutralization_cost_units += (
+                int(report["neutralized_recall_paths"]) * int(cfg.neutralized_path_cost_units)
+                + int(report["neutralized_edges"]) * int(cfg.neutralized_edge_cost_units)
+            )
+        return report
+
     def inherit_births(
         self,
         parent_rows: np.ndarray,
@@ -673,6 +826,7 @@ class SubjectVMRuntime:
                 child_rows=child_rows,
                 child_entity_ids=entity_ids[child_rows],
                 child_subject_ids=subject_ids[child_rows],
+                accounting=self.thought_event_recall_accounting,
             )
         if self.trace_storage is not None:
             self.trace_storage.initialize_rows(np.asarray(child_rows, dtype=np.int32))
@@ -805,6 +959,7 @@ class SubjectVMRuntime:
         schema = payload.get("schema")
         if schema not in {
             RUNTIME_SCHEMA,
+            RUNTIME_SCHEMA_V13,
             RUNTIME_SCHEMA_V12,
             RUNTIME_SCHEMA_V11,
             RUNTIME_SCHEMA_V10,
@@ -954,7 +1109,7 @@ class SubjectVMRuntime:
                 )
             thought_event_arena.validate_owners(alive, entity_ids, subject_ids)
         thought_event_recall_accounting = SubjectVMThoughtEventRecallAccounting()
-        if cfg.thought_event_recall_enabled and schema == RUNTIME_SCHEMA:
+        if cfg.thought_event_recall_enabled and schema in {RUNTIME_SCHEMA, RUNTIME_SCHEMA_V13}:
             recall_raw = payload.get("thought_event_recall_accounting", {})
             thought_event_recall_accounting = SubjectVMThoughtEventRecallAccounting(
                 **{
@@ -1130,6 +1285,7 @@ __all__ = [
     "RUNTIME_SCHEMA_V10",
     "RUNTIME_SCHEMA_V11",
     "RUNTIME_SCHEMA_V12",
+    "RUNTIME_SCHEMA_V13",
     "STAGE1_DEVICE_CONTRACT",
     "STAGE2_DEVICE_CONTRACT",
     "STAGE3_DEVICE_CONTRACT",

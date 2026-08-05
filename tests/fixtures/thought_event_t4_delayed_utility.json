@@ -1,0 +1,1008 @@
+{
+  "schema": "se-subject-vm-thought-event-t4-delayed-utility-assessment-v1",
+  "project_version": "0.167.0",
+  "study_report": "study_report.json",
+  "study_sha256": "a49bf330892a03721362eb22d5b8433fb99b3d6f343976401700dddd13f6bbd8",
+  "seed_count": 9,
+  "seeds": [
+    12701,
+    12702,
+    12703,
+    12704,
+    12705,
+    12706,
+    12707,
+    12708,
+    12709
+  ],
+  "status": "qualified-content-specific-delayed-recovery-with-mechanical-lineage-echo",
+  "passed": true,
+  "design": {
+    "arms": [
+      "no-recall",
+      "identity-recall",
+      "rotate-one-coordinate-control",
+      "zero-content-equal-cost-control"
+    ],
+    "subjects_per_seed": 16,
+    "audit_ticks": 10,
+    "controlled_probe_input_port": 8,
+    "initial_cue_lag": 0,
+    "counter_cue_lag": 4,
+    "hidden_observation_lags": [
+      1,
+      2,
+      3,
+      5,
+      6,
+      7,
+      8,
+      9
+    ],
+    "recall_gate": 0.25
+  },
+  "mechanism_contract": {
+    "single_latest_prior_path_unchanged": true,
+    "equal_cost_controls": true,
+    "action_event_semantics_unchanged": true,
+    "identity_recurrence_max_abs_residual": 0.0,
+    "identity_hidden_cue_sign_accuracy_across_seeds": {
+      "min": 1.0,
+      "median": 1.0,
+      "max": 1.0
+    },
+    "counter_cue_sign_accuracy_across_seeds": {
+      "min": 1.0,
+      "median": 1.0,
+      "max": 1.0
+    },
+    "rotate_hidden_cue_sign_accuracy_across_seeds": {
+      "min": 0.5,
+      "median": 0.5,
+      "max": 0.5
+    },
+    "single_root_lineage_fraction": 1.0,
+    "maximum_lineage_depth": 9,
+    "multi_head_enabled": false,
+    "retention_policy_change": false
+  },
+  "delayed_information": {
+    "representational_recovery_qualified": true,
+    "ecological_or_behavioral_utility_qualified": false,
+    "current_probe_observation_absent_on_hidden_lags": true,
+    "identity_content_specific_against_zero_and_no_recall": true,
+    "interpretation": "The identity arm preserves the sign of the latest controlled cue while the current probe input is zero. This is exact representational delayed recovery, not evidence of ecological benefit or semantic memory."
+  },
+  "lineage_echo": {
+    "mechanical_latest_parent_chain_observed": true,
+    "one_root_per_subject": true,
+    "dominant_root_descendant_fraction": 1.0,
+    "scalar_coordinate_30_recurrence": true,
+    "cross_coordinate_processing_observed": false,
+    "counter_cue_echo_fraction_across_seeds": {
+      "min": 0.00390625,
+      "median": 0.00390625,
+      "max": 0.00390625
+    },
+    "new_opposite_cue_suppressed": false,
+    "interpretation": "The fixed latest-parent selector creates maximal subject-local lineage concentration and a deterministic scalar echo. At gate 0.25 the residual echo does not prevent the opposite cue from replacing the sign, but no new graph-mediated transformation is observed."
+  },
+  "qualification": {
+    "formal_nine_seed_panel": true,
+    "content_specific_delayed_recovery_claim_authorized": true,
+    "thought_chain_claim_authorized": false,
+    "ecological_utility_claim_authorized": false,
+    "distributed_processing_claim_authorized": false,
+    "multi_head_or_retention_implementation_authorized": false,
+    "next_graph_transformation_audit_authorized": true
+  },
+  "per_seed": [
+    {
+      "seed": 12701,
+      "semantic_identity": {
+        "no-recall": {
+          "event_id": true,
+          "entity_id": true,
+          "subject_id": true,
+          "tick": true,
+          "lag": true,
+          "base_cue": true,
+          "current_cue": true,
+          "latest_cue": true,
+          "action_id": true,
+          "sampled_probability": true,
+          "action_potentials": true
+        },
+        "identity-recall": {
+          "event_id": true,
+          "entity_id": true,
+          "subject_id": true,
+          "tick": true,
+          "lag": true,
+          "base_cue": true,
+          "current_cue": true,
+          "latest_cue": true,
+          "action_id": true,
+          "sampled_probability": true,
+          "action_potentials": true
+        },
+        "rotate-one-coordinate-control": {
+          "event_id": true,
+          "entity_id": true,
+          "subject_id": true,
+          "tick": true,
+          "lag": true,
+          "base_cue": true,
+          "current_cue": true,
+          "latest_cue": true,
+          "action_id": true,
+          "sampled_probability": true,
+          "action_potentials": true
+        },
+        "zero-content-equal-cost-control": {
+          "event_id": true,
+          "entity_id": true,
+          "subject_id": true,
+          "tick": true,
+          "lag": true,
+          "base_cue": true,
+          "current_cue": true,
+          "latest_cue": true,
+          "action_id": true,
+          "sampled_probability": true,
+          "action_potentials": true
+        }
+      },
+      "zero_content_token_identity": true,
+      "enabled_equal_costs": true,
+      "identity_recurrence_max_abs_residual": 0.0,
+      "identity_hidden_cue_sign_accuracy": 1.0,
+      "rotate_hidden_cue_sign_accuracy": 0.5,
+      "no_recall_hidden_nonzero_count": 0,
+      "zero_content_hidden_nonzero_count": 0,
+      "counter_cue_sign_accuracy": 1.0,
+      "counter_cue_echo_fraction": {
+        "min": 0.00390625,
+        "median": 0.00390625,
+        "max": 0.00390625
+      },
+      "parent_links": 144,
+      "parent_age_ticks": [
+        1
+      ],
+      "maximum_lineage_depth": 9,
+      "single_root_per_subject": true,
+      "dominant_root_descendant_fraction": 1.0,
+      "coordinate_differences": {
+        "identity-recall": [
+          30
+        ],
+        "rotate-one-coordinate-control": [
+          30
+        ]
+      },
+      "final_enabled_recall_cost_tuple": [
+        5120,
+        144,
+        4608,
+        144,
+        5120,
+        4752,
+        144
+      ],
+      "mechanical_echo": {
+        "latest_parent_chain": true,
+        "scalar_recurrence_gate": 0.25,
+        "no_cross_coordinate_processing": true
+      }
+    },
+    {
+      "seed": 12702,
+      "semantic_identity": {
+        "no-recall": {
+          "event_id": true,
+          "entity_id": true,
+          "subject_id": true,
+          "tick": true,
+          "lag": true,
+          "base_cue": true,
+          "current_cue": true,
+          "latest_cue": true,
+          "action_id": true,
+          "sampled_probability": true,
+          "action_potentials": true
+        },
+        "identity-recall": {
+          "event_id": true,
+          "entity_id": true,
+          "subject_id": true,
+          "tick": true,
+          "lag": true,
+          "base_cue": true,
+          "current_cue": true,
+          "latest_cue": true,
+          "action_id": true,
+          "sampled_probability": true,
+          "action_potentials": true
+        },
+        "rotate-one-coordinate-control": {
+          "event_id": true,
+          "entity_id": true,
+          "subject_id": true,
+          "tick": true,
+          "lag": true,
+          "base_cue": true,
+          "current_cue": true,
+          "latest_cue": true,
+          "action_id": true,
+          "sampled_probability": true,
+          "action_potentials": true
+        },
+        "zero-content-equal-cost-control": {
+          "event_id": true,
+          "entity_id": true,
+          "subject_id": true,
+          "tick": true,
+          "lag": true,
+          "base_cue": true,
+          "current_cue": true,
+          "latest_cue": true,
+          "action_id": true,
+          "sampled_probability": true,
+          "action_potentials": true
+        }
+      },
+      "zero_content_token_identity": true,
+      "enabled_equal_costs": true,
+      "identity_recurrence_max_abs_residual": 0.0,
+      "identity_hidden_cue_sign_accuracy": 1.0,
+      "rotate_hidden_cue_sign_accuracy": 0.5,
+      "no_recall_hidden_nonzero_count": 0,
+      "zero_content_hidden_nonzero_count": 0,
+      "counter_cue_sign_accuracy": 1.0,
+      "counter_cue_echo_fraction": {
+        "min": 0.00390625,
+        "median": 0.00390625,
+        "max": 0.00390625
+      },
+      "parent_links": 144,
+      "parent_age_ticks": [
+        1
+      ],
+      "maximum_lineage_depth": 9,
+      "single_root_per_subject": true,
+      "dominant_root_descendant_fraction": 1.0,
+      "coordinate_differences": {
+        "identity-recall": [
+          30
+        ],
+        "rotate-one-coordinate-control": [
+          30
+        ]
+      },
+      "final_enabled_recall_cost_tuple": [
+        5120,
+        144,
+        4608,
+        144,
+        5120,
+        4752,
+        144
+      ],
+      "mechanical_echo": {
+        "latest_parent_chain": true,
+        "scalar_recurrence_gate": 0.25,
+        "no_cross_coordinate_processing": true
+      }
+    },
+    {
+      "seed": 12703,
+      "semantic_identity": {
+        "no-recall": {
+          "event_id": true,
+          "entity_id": true,
+          "subject_id": true,
+          "tick": true,
+          "lag": true,
+          "base_cue": true,
+          "current_cue": true,
+          "latest_cue": true,
+          "action_id": true,
+          "sampled_probability": true,
+          "action_potentials": true
+        },
+        "identity-recall": {
+          "event_id": true,
+          "entity_id": true,
+          "subject_id": true,
+          "tick": true,
+          "lag": true,
+          "base_cue": true,
+          "current_cue": true,
+          "latest_cue": true,
+          "action_id": true,
+          "sampled_probability": true,
+          "action_potentials": true
+        },
+        "rotate-one-coordinate-control": {
+          "event_id": true,
+          "entity_id": true,
+          "subject_id": true,
+          "tick": true,
+          "lag": true,
+          "base_cue": true,
+          "current_cue": true,
+          "latest_cue": true,
+          "action_id": true,
+          "sampled_probability": true,
+          "action_potentials": true
+        },
+        "zero-content-equal-cost-control": {
+          "event_id": true,
+          "entity_id": true,
+          "subject_id": true,
+          "tick": true,
+          "lag": true,
+          "base_cue": true,
+          "current_cue": true,
+          "latest_cue": true,
+          "action_id": true,
+          "sampled_probability": true,
+          "action_potentials": true
+        }
+      },
+      "zero_content_token_identity": true,
+      "enabled_equal_costs": true,
+      "identity_recurrence_max_abs_residual": 0.0,
+      "identity_hidden_cue_sign_accuracy": 1.0,
+      "rotate_hidden_cue_sign_accuracy": 0.5,
+      "no_recall_hidden_nonzero_count": 0,
+      "zero_content_hidden_nonzero_count": 0,
+      "counter_cue_sign_accuracy": 1.0,
+      "counter_cue_echo_fraction": {
+        "min": 0.00390625,
+        "median": 0.00390625,
+        "max": 0.00390625
+      },
+      "parent_links": 144,
+      "parent_age_ticks": [
+        1
+      ],
+      "maximum_lineage_depth": 9,
+      "single_root_per_subject": true,
+      "dominant_root_descendant_fraction": 1.0,
+      "coordinate_differences": {
+        "identity-recall": [
+          30
+        ],
+        "rotate-one-coordinate-control": [
+          30
+        ]
+      },
+      "final_enabled_recall_cost_tuple": [
+        5120,
+        144,
+        4608,
+        144,
+        5120,
+        4752,
+        144
+      ],
+      "mechanical_echo": {
+        "latest_parent_chain": true,
+        "scalar_recurrence_gate": 0.25,
+        "no_cross_coordinate_processing": true
+      }
+    },
+    {
+      "seed": 12704,
+      "semantic_identity": {
+        "no-recall": {
+          "event_id": true,
+          "entity_id": true,
+          "subject_id": true,
+          "tick": true,
+          "lag": true,
+          "base_cue": true,
+          "current_cue": true,
+          "latest_cue": true,
+          "action_id": true,
+          "sampled_probability": true,
+          "action_potentials": true
+        },
+        "identity-recall": {
+          "event_id": true,
+          "entity_id": true,
+          "subject_id": true,
+          "tick": true,
+          "lag": true,
+          "base_cue": true,
+          "current_cue": true,
+          "latest_cue": true,
+          "action_id": true,
+          "sampled_probability": true,
+          "action_potentials": true
+        },
+        "rotate-one-coordinate-control": {
+          "event_id": true,
+          "entity_id": true,
+          "subject_id": true,
+          "tick": true,
+          "lag": true,
+          "base_cue": true,
+          "current_cue": true,
+          "latest_cue": true,
+          "action_id": true,
+          "sampled_probability": true,
+          "action_potentials": true
+        },
+        "zero-content-equal-cost-control": {
+          "event_id": true,
+          "entity_id": true,
+          "subject_id": true,
+          "tick": true,
+          "lag": true,
+          "base_cue": true,
+          "current_cue": true,
+          "latest_cue": true,
+          "action_id": true,
+          "sampled_probability": true,
+          "action_potentials": true
+        }
+      },
+      "zero_content_token_identity": true,
+      "enabled_equal_costs": true,
+      "identity_recurrence_max_abs_residual": 0.0,
+      "identity_hidden_cue_sign_accuracy": 1.0,
+      "rotate_hidden_cue_sign_accuracy": 0.5,
+      "no_recall_hidden_nonzero_count": 0,
+      "zero_content_hidden_nonzero_count": 0,
+      "counter_cue_sign_accuracy": 1.0,
+      "counter_cue_echo_fraction": {
+        "min": 0.00390625,
+        "median": 0.00390625,
+        "max": 0.00390625
+      },
+      "parent_links": 144,
+      "parent_age_ticks": [
+        1
+      ],
+      "maximum_lineage_depth": 9,
+      "single_root_per_subject": true,
+      "dominant_root_descendant_fraction": 1.0,
+      "coordinate_differences": {
+        "identity-recall": [
+          30
+        ],
+        "rotate-one-coordinate-control": [
+          30
+        ]
+      },
+      "final_enabled_recall_cost_tuple": [
+        5120,
+        144,
+        4608,
+        144,
+        5120,
+        4752,
+        144
+      ],
+      "mechanical_echo": {
+        "latest_parent_chain": true,
+        "scalar_recurrence_gate": 0.25,
+        "no_cross_coordinate_processing": true
+      }
+    },
+    {
+      "seed": 12705,
+      "semantic_identity": {
+        "no-recall": {
+          "event_id": true,
+          "entity_id": true,
+          "subject_id": true,
+          "tick": true,
+          "lag": true,
+          "base_cue": true,
+          "current_cue": true,
+          "latest_cue": true,
+          "action_id": true,
+          "sampled_probability": true,
+          "action_potentials": true
+        },
+        "identity-recall": {
+          "event_id": true,
+          "entity_id": true,
+          "subject_id": true,
+          "tick": true,
+          "lag": true,
+          "base_cue": true,
+          "current_cue": true,
+          "latest_cue": true,
+          "action_id": true,
+          "sampled_probability": true,
+          "action_potentials": true
+        },
+        "rotate-one-coordinate-control": {
+          "event_id": true,
+          "entity_id": true,
+          "subject_id": true,
+          "tick": true,
+          "lag": true,
+          "base_cue": true,
+          "current_cue": true,
+          "latest_cue": true,
+          "action_id": true,
+          "sampled_probability": true,
+          "action_potentials": true
+        },
+        "zero-content-equal-cost-control": {
+          "event_id": true,
+          "entity_id": true,
+          "subject_id": true,
+          "tick": true,
+          "lag": true,
+          "base_cue": true,
+          "current_cue": true,
+          "latest_cue": true,
+          "action_id": true,
+          "sampled_probability": true,
+          "action_potentials": true
+        }
+      },
+      "zero_content_token_identity": true,
+      "enabled_equal_costs": true,
+      "identity_recurrence_max_abs_residual": 0.0,
+      "identity_hidden_cue_sign_accuracy": 1.0,
+      "rotate_hidden_cue_sign_accuracy": 0.5,
+      "no_recall_hidden_nonzero_count": 0,
+      "zero_content_hidden_nonzero_count": 0,
+      "counter_cue_sign_accuracy": 1.0,
+      "counter_cue_echo_fraction": {
+        "min": 0.00390625,
+        "median": 0.00390625,
+        "max": 0.00390625
+      },
+      "parent_links": 144,
+      "parent_age_ticks": [
+        1
+      ],
+      "maximum_lineage_depth": 9,
+      "single_root_per_subject": true,
+      "dominant_root_descendant_fraction": 1.0,
+      "coordinate_differences": {
+        "identity-recall": [
+          30
+        ],
+        "rotate-one-coordinate-control": [
+          30
+        ]
+      },
+      "final_enabled_recall_cost_tuple": [
+        5120,
+        144,
+        4608,
+        144,
+        5120,
+        4752,
+        144
+      ],
+      "mechanical_echo": {
+        "latest_parent_chain": true,
+        "scalar_recurrence_gate": 0.25,
+        "no_cross_coordinate_processing": true
+      }
+    },
+    {
+      "seed": 12706,
+      "semantic_identity": {
+        "no-recall": {
+          "event_id": true,
+          "entity_id": true,
+          "subject_id": true,
+          "tick": true,
+          "lag": true,
+          "base_cue": true,
+          "current_cue": true,
+          "latest_cue": true,
+          "action_id": true,
+          "sampled_probability": true,
+          "action_potentials": true
+        },
+        "identity-recall": {
+          "event_id": true,
+          "entity_id": true,
+          "subject_id": true,
+          "tick": true,
+          "lag": true,
+          "base_cue": true,
+          "current_cue": true,
+          "latest_cue": true,
+          "action_id": true,
+          "sampled_probability": true,
+          "action_potentials": true
+        },
+        "rotate-one-coordinate-control": {
+          "event_id": true,
+          "entity_id": true,
+          "subject_id": true,
+          "tick": true,
+          "lag": true,
+          "base_cue": true,
+          "current_cue": true,
+          "latest_cue": true,
+          "action_id": true,
+          "sampled_probability": true,
+          "action_potentials": true
+        },
+        "zero-content-equal-cost-control": {
+          "event_id": true,
+          "entity_id": true,
+          "subject_id": true,
+          "tick": true,
+          "lag": true,
+          "base_cue": true,
+          "current_cue": true,
+          "latest_cue": true,
+          "action_id": true,
+          "sampled_probability": true,
+          "action_potentials": true
+        }
+      },
+      "zero_content_token_identity": true,
+      "enabled_equal_costs": true,
+      "identity_recurrence_max_abs_residual": 0.0,
+      "identity_hidden_cue_sign_accuracy": 1.0,
+      "rotate_hidden_cue_sign_accuracy": 0.5,
+      "no_recall_hidden_nonzero_count": 0,
+      "zero_content_hidden_nonzero_count": 0,
+      "counter_cue_sign_accuracy": 1.0,
+      "counter_cue_echo_fraction": {
+        "min": 0.00390625,
+        "median": 0.00390625,
+        "max": 0.00390625
+      },
+      "parent_links": 144,
+      "parent_age_ticks": [
+        1
+      ],
+      "maximum_lineage_depth": 9,
+      "single_root_per_subject": true,
+      "dominant_root_descendant_fraction": 1.0,
+      "coordinate_differences": {
+        "identity-recall": [
+          30
+        ],
+        "rotate-one-coordinate-control": [
+          30
+        ]
+      },
+      "final_enabled_recall_cost_tuple": [
+        5120,
+        144,
+        4608,
+        144,
+        5120,
+        4752,
+        144
+      ],
+      "mechanical_echo": {
+        "latest_parent_chain": true,
+        "scalar_recurrence_gate": 0.25,
+        "no_cross_coordinate_processing": true
+      }
+    },
+    {
+      "seed": 12707,
+      "semantic_identity": {
+        "no-recall": {
+          "event_id": true,
+          "entity_id": true,
+          "subject_id": true,
+          "tick": true,
+          "lag": true,
+          "base_cue": true,
+          "current_cue": true,
+          "latest_cue": true,
+          "action_id": true,
+          "sampled_probability": true,
+          "action_potentials": true
+        },
+        "identity-recall": {
+          "event_id": true,
+          "entity_id": true,
+          "subject_id": true,
+          "tick": true,
+          "lag": true,
+          "base_cue": true,
+          "current_cue": true,
+          "latest_cue": true,
+          "action_id": true,
+          "sampled_probability": true,
+          "action_potentials": true
+        },
+        "rotate-one-coordinate-control": {
+          "event_id": true,
+          "entity_id": true,
+          "subject_id": true,
+          "tick": true,
+          "lag": true,
+          "base_cue": true,
+          "current_cue": true,
+          "latest_cue": true,
+          "action_id": true,
+          "sampled_probability": true,
+          "action_potentials": true
+        },
+        "zero-content-equal-cost-control": {
+          "event_id": true,
+          "entity_id": true,
+          "subject_id": true,
+          "tick": true,
+          "lag": true,
+          "base_cue": true,
+          "current_cue": true,
+          "latest_cue": true,
+          "action_id": true,
+          "sampled_probability": true,
+          "action_potentials": true
+        }
+      },
+      "zero_content_token_identity": true,
+      "enabled_equal_costs": true,
+      "identity_recurrence_max_abs_residual": 0.0,
+      "identity_hidden_cue_sign_accuracy": 1.0,
+      "rotate_hidden_cue_sign_accuracy": 0.5,
+      "no_recall_hidden_nonzero_count": 0,
+      "zero_content_hidden_nonzero_count": 0,
+      "counter_cue_sign_accuracy": 1.0,
+      "counter_cue_echo_fraction": {
+        "min": 0.00390625,
+        "median": 0.00390625,
+        "max": 0.00390625
+      },
+      "parent_links": 144,
+      "parent_age_ticks": [
+        1
+      ],
+      "maximum_lineage_depth": 9,
+      "single_root_per_subject": true,
+      "dominant_root_descendant_fraction": 1.0,
+      "coordinate_differences": {
+        "identity-recall": [
+          30
+        ],
+        "rotate-one-coordinate-control": [
+          30
+        ]
+      },
+      "final_enabled_recall_cost_tuple": [
+        5120,
+        144,
+        4608,
+        144,
+        5120,
+        4752,
+        144
+      ],
+      "mechanical_echo": {
+        "latest_parent_chain": true,
+        "scalar_recurrence_gate": 0.25,
+        "no_cross_coordinate_processing": true
+      }
+    },
+    {
+      "seed": 12708,
+      "semantic_identity": {
+        "no-recall": {
+          "event_id": true,
+          "entity_id": true,
+          "subject_id": true,
+          "tick": true,
+          "lag": true,
+          "base_cue": true,
+          "current_cue": true,
+          "latest_cue": true,
+          "action_id": true,
+          "sampled_probability": true,
+          "action_potentials": true
+        },
+        "identity-recall": {
+          "event_id": true,
+          "entity_id": true,
+          "subject_id": true,
+          "tick": true,
+          "lag": true,
+          "base_cue": true,
+          "current_cue": true,
+          "latest_cue": true,
+          "action_id": true,
+          "sampled_probability": true,
+          "action_potentials": true
+        },
+        "rotate-one-coordinate-control": {
+          "event_id": true,
+          "entity_id": true,
+          "subject_id": true,
+          "tick": true,
+          "lag": true,
+          "base_cue": true,
+          "current_cue": true,
+          "latest_cue": true,
+          "action_id": true,
+          "sampled_probability": true,
+          "action_potentials": true
+        },
+        "zero-content-equal-cost-control": {
+          "event_id": true,
+          "entity_id": true,
+          "subject_id": true,
+          "tick": true,
+          "lag": true,
+          "base_cue": true,
+          "current_cue": true,
+          "latest_cue": true,
+          "action_id": true,
+          "sampled_probability": true,
+          "action_potentials": true
+        }
+      },
+      "zero_content_token_identity": true,
+      "enabled_equal_costs": true,
+      "identity_recurrence_max_abs_residual": 0.0,
+      "identity_hidden_cue_sign_accuracy": 1.0,
+      "rotate_hidden_cue_sign_accuracy": 0.5,
+      "no_recall_hidden_nonzero_count": 0,
+      "zero_content_hidden_nonzero_count": 0,
+      "counter_cue_sign_accuracy": 1.0,
+      "counter_cue_echo_fraction": {
+        "min": 0.00390625,
+        "median": 0.00390625,
+        "max": 0.00390625
+      },
+      "parent_links": 144,
+      "parent_age_ticks": [
+        1
+      ],
+      "maximum_lineage_depth": 9,
+      "single_root_per_subject": true,
+      "dominant_root_descendant_fraction": 1.0,
+      "coordinate_differences": {
+        "identity-recall": [
+          30
+        ],
+        "rotate-one-coordinate-control": [
+          30
+        ]
+      },
+      "final_enabled_recall_cost_tuple": [
+        5120,
+        144,
+        4608,
+        144,
+        5120,
+        4752,
+        144
+      ],
+      "mechanical_echo": {
+        "latest_parent_chain": true,
+        "scalar_recurrence_gate": 0.25,
+        "no_cross_coordinate_processing": true
+      }
+    },
+    {
+      "seed": 12709,
+      "semantic_identity": {
+        "no-recall": {
+          "event_id": true,
+          "entity_id": true,
+          "subject_id": true,
+          "tick": true,
+          "lag": true,
+          "base_cue": true,
+          "current_cue": true,
+          "latest_cue": true,
+          "action_id": true,
+          "sampled_probability": true,
+          "action_potentials": true
+        },
+        "identity-recall": {
+          "event_id": true,
+          "entity_id": true,
+          "subject_id": true,
+          "tick": true,
+          "lag": true,
+          "base_cue": true,
+          "current_cue": true,
+          "latest_cue": true,
+          "action_id": true,
+          "sampled_probability": true,
+          "action_potentials": true
+        },
+        "rotate-one-coordinate-control": {
+          "event_id": true,
+          "entity_id": true,
+          "subject_id": true,
+          "tick": true,
+          "lag": true,
+          "base_cue": true,
+          "current_cue": true,
+          "latest_cue": true,
+          "action_id": true,
+          "sampled_probability": true,
+          "action_potentials": true
+        },
+        "zero-content-equal-cost-control": {
+          "event_id": true,
+          "entity_id": true,
+          "subject_id": true,
+          "tick": true,
+          "lag": true,
+          "base_cue": true,
+          "current_cue": true,
+          "latest_cue": true,
+          "action_id": true,
+          "sampled_probability": true,
+          "action_potentials": true
+        }
+      },
+      "zero_content_token_identity": true,
+      "enabled_equal_costs": true,
+      "identity_recurrence_max_abs_residual": 0.0,
+      "identity_hidden_cue_sign_accuracy": 1.0,
+      "rotate_hidden_cue_sign_accuracy": 0.5,
+      "no_recall_hidden_nonzero_count": 0,
+      "zero_content_hidden_nonzero_count": 0,
+      "counter_cue_sign_accuracy": 1.0,
+      "counter_cue_echo_fraction": {
+        "min": 0.00390625,
+        "median": 0.00390625,
+        "max": 0.00390625
+      },
+      "parent_links": 144,
+      "parent_age_ticks": [
+        1
+      ],
+      "maximum_lineage_depth": 9,
+      "single_root_per_subject": true,
+      "dominant_root_descendant_fraction": 1.0,
+      "coordinate_differences": {
+        "identity-recall": [
+          30
+        ],
+        "rotate-one-coordinate-control": [
+          30
+        ]
+      },
+      "final_enabled_recall_cost_tuple": [
+        5120,
+        144,
+        4608,
+        144,
+        5120,
+        4752,
+        144
+      ],
+      "mechanical_echo": {
+        "latest_parent_chain": true,
+        "scalar_recurrence_gate": 0.25,
+        "no_cross_coordinate_processing": true
+      }
+    }
+  ],
+  "authorized_claims": [
+    "a prior ThoughtEvent can preserve a controlled cue after the current probe input becomes zero",
+    "the content effect is separated from selector, parent-link and counted-cost effects",
+    "the fixed latest-parent path forms a single-root subject-local lineage chain",
+    "the scalar echo follows the declared recall gate and does not suppress an opposite cue in this probe"
+  ],
+  "forbidden_claims": [
+    "formed chain of thought",
+    "ecological or behavioral utility",
+    "distributed cognitive processing",
+    "semantic memory or language",
+    "reference-count usefulness",
+    "multi-head, retention or permanent-memory qualification"
+  ],
+  "next_stage": "T5 graph-mediated parent-child transformation audit using the same arena and single recall path before any multi-head or retention mechanism",
+  "assessment_sha256": "6fe44dcda523098efefe3c4476c23cf002654c9af32d2988b193b916b1f12e58"
+}

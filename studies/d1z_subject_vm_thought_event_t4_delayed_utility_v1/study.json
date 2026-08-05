@@ -1,0 +1,27 @@
+{
+  "schema": "se-study-definition-v1",
+  "study_id": "d1z_subject_vm_thought_event_t4_delayed_utility_v1",
+  "title": "Subject VM ThoughtEvent T4 delayed-information recovery and lineage-echo audit",
+  "status": "frozen-formal-nine-seed-audit",
+  "scientific_stage": "thought-event-t4-delayed-information-and-lineage-echo",
+  "authorization": {
+    "new_independent_seed_panel": [12701,12702,12703,12704,12705,12706,12707,12708,12709],
+    "controlled_balanced_signal_probe": true,
+    "opposite_counter_cue": true,
+    "single_latest_prior_event_selector_unchanged": true,
+    "single_role_neutral_ingress_unchanged": true,
+    "real_parent_dag": true,
+    "no_recall_control": true,
+    "rotated_content_control": true,
+    "zero_content_equal_cost_control": true,
+    "fixed_bootstrap_graph": true,
+    "runtime_learning_mechanism_change": false,
+    "environment_or_reward_change": false,
+    "random_retrieval": false,
+    "query_network": false,
+    "multi_head": false,
+    "retention_policy_change": false,
+    "language_or_signal_channel": false,
+    "permanent_retention": false
+  }
+}

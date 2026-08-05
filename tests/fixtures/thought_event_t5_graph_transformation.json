@@ -1,0 +1,1212 @@
+{
+  "schema": "se-subject-vm-thought-event-t5-graph-transformation-assessment-v1",
+  "project_version": "0.168.0",
+  "study_report": "study_report.json",
+  "study_sha256": "aefeabe0e3ca0d6647c1cf82dc5f15fc3419be14d3ad956db000c3cdb67c039d",
+  "seed_count": 9,
+  "seeds": [
+    12801,
+    12802,
+    12803,
+    12804,
+    12805,
+    12806,
+    12807,
+    12808,
+    12809
+  ],
+  "status": "qualified-fixed-graph-mediated-nonlinear-transformation-still-single-coordinate",
+  "passed": true,
+  "mechanism_contract": {
+    "direct_baseline_reconstructed": true,
+    "graph_path_reconstructed": true,
+    "maximum_exact_graph_residual": 2.1920419812637704e-08,
+    "best_scalar_hidden_max_abs_residual_across_seeds": {
+      "min": 0.00039002192223752674,
+      "median": 0.00039002192223752674,
+      "max": 0.00039002192223752674
+    },
+    "fixed_scalar_recurrence_rejected_at_1e_5": true,
+    "graph_identity_hidden_cue_sign_accuracy_across_seeds": {
+      "min": 1.0,
+      "median": 1.0,
+      "max": 1.0
+    },
+    "routing_control_redirects_effect_to_coordinate_30": true,
+    "zero_content_matches_graph_no_recall": true,
+    "action_event_semantics_unchanged": true,
+    "single_latest_prior_selector_unchanged": true,
+    "multi_head_enabled": false,
+    "retention_policy_change": false
+  },
+  "transformation": {
+    "path": [
+      "parent ThoughtEvent coordinate 31",
+      "node 8 tanh recall transform",
+      "phase-ordered zero-delay edge 1",
+      "node 10 tanh current-cue integrator",
+      "child ThoughtEvent coordinate 31"
+    ],
+    "graph_mediated_parent_child_transformation_observed": true,
+    "operator_and_routing_dependence_observed": true,
+    "same_coordinate_recursive_state": true,
+    "cross_coordinate_composition_observed": false,
+    "multiple_parent_composition_observed": false,
+    "evolved_topology": false,
+    "interpretation": "The child token is exactly reconstructed from two ordinary graph operators and one routed edge, and cannot be exactly represented by one fixed scalar parent coefficient on hidden-input ticks. The representation nevertheless remains a fixed-bootstrap, one-parent, one-coordinate recurrence."
+  },
+  "lineage": {
+    "single_root_latest_parent_chain_remains": true,
+    "maximum_depth": 9,
+    "lineage_diversification_observed": false
+  },
+  "qualification": {
+    "formal_nine_seed_panel": true,
+    "graph_transformation_claim_authorized": true,
+    "formed_chain_of_thought_claim_authorized": false,
+    "distributed_representation_claim_authorized": false,
+    "multi_head_or_retention_implementation_authorized": false,
+    "next_cross_coordinate_or_multi_source_audit_authorized": true
+  },
+  "per_seed": [
+    {
+      "seed": 12801,
+      "semantic_identity": {
+        "direct-identity-baseline": {
+          "event_id": true,
+          "entity_id": true,
+          "subject_id": true,
+          "tick": true,
+          "lag": true,
+          "base_cue": true,
+          "current_cue": true,
+          "action_id": true,
+          "sampled_probability": true,
+          "action_potentials": true
+        },
+        "graph-no-recall": {
+          "event_id": true,
+          "entity_id": true,
+          "subject_id": true,
+          "tick": true,
+          "lag": true,
+          "base_cue": true,
+          "current_cue": true,
+          "action_id": true,
+          "sampled_probability": true,
+          "action_potentials": true
+        },
+        "graph-identity": {
+          "event_id": true,
+          "entity_id": true,
+          "subject_id": true,
+          "tick": true,
+          "lag": true,
+          "base_cue": true,
+          "current_cue": true,
+          "action_id": true,
+          "sampled_probability": true,
+          "action_potentials": true
+        },
+        "graph-rotate-content-control": {
+          "event_id": true,
+          "entity_id": true,
+          "subject_id": true,
+          "tick": true,
+          "lag": true,
+          "base_cue": true,
+          "current_cue": true,
+          "action_id": true,
+          "sampled_probability": true,
+          "action_potentials": true
+        },
+        "graph-routing-shuffle-control": {
+          "event_id": true,
+          "entity_id": true,
+          "subject_id": true,
+          "tick": true,
+          "lag": true,
+          "base_cue": true,
+          "current_cue": true,
+          "action_id": true,
+          "sampled_probability": true,
+          "action_potentials": true
+        },
+        "graph-zero-content-equal-cost-control": {
+          "event_id": true,
+          "entity_id": true,
+          "subject_id": true,
+          "tick": true,
+          "lag": true,
+          "base_cue": true,
+          "current_cue": true,
+          "action_id": true,
+          "sampled_probability": true,
+          "action_potentials": true
+        }
+      },
+      "zero_content_token_identity": true,
+      "enabled_equal_recall_costs": true,
+      "direct_recurrence_max_abs_residual": 0.0,
+      "graph_node8_max_abs_residual": 2.0860219218654663e-08,
+      "graph_node10_max_abs_residual": 2.1920419812637704e-08,
+      "graph_token_max_abs_residual": 2.1920419812637704e-08,
+      "rotate_graph_max_abs_residual": 2.1920419812637704e-08,
+      "routing_shuffle_coordinate31_max_abs_residual": 2.1920419812637704e-08,
+      "routing_shuffle_coordinate30_max_abs_residual": 2.1920419812637704e-08,
+      "best_scalar_hidden_coefficient": 0.9900562161529773,
+      "best_scalar_hidden_max_abs_residual": 0.00039002192223752674,
+      "best_scalar_hidden_rmse": 0.0003239150955916884,
+      "graph_identity_hidden_cue_sign_accuracy": 1.0,
+      "rotate_hidden_cue_sign_accuracy": 0.25,
+      "parent_links": 144,
+      "parent_age_ticks": [
+        1
+      ],
+      "maximum_lineage_depth": 9,
+      "single_root_per_subject": true,
+      "coordinate_differences": {
+        "graph-identity": [
+          31
+        ],
+        "graph-rotate-content-control": [
+          31
+        ],
+        "graph-routing-shuffle-control": [
+          30
+        ]
+      },
+      "centered_rank": {
+        "direct-identity-baseline": 2,
+        "graph-no-recall": 1,
+        "graph-identity": 2,
+        "graph-rotate-content-control": 2,
+        "graph-routing-shuffle-control": 2,
+        "graph-zero-content-equal-cost-control": 1
+      },
+      "final_enabled_recall_cost_tuple": [
+        5120,
+        144,
+        4608,
+        144,
+        5120,
+        4752,
+        144
+      ]
+    },
+    {
+      "seed": 12802,
+      "semantic_identity": {
+        "direct-identity-baseline": {
+          "event_id": true,
+          "entity_id": true,
+          "subject_id": true,
+          "tick": true,
+          "lag": true,
+          "base_cue": true,
+          "current_cue": true,
+          "action_id": true,
+          "sampled_probability": true,
+          "action_potentials": true
+        },
+        "graph-no-recall": {
+          "event_id": true,
+          "entity_id": true,
+          "subject_id": true,
+          "tick": true,
+          "lag": true,
+          "base_cue": true,
+          "current_cue": true,
+          "action_id": true,
+          "sampled_probability": true,
+          "action_potentials": true
+        },
+        "graph-identity": {
+          "event_id": true,
+          "entity_id": true,
+          "subject_id": true,
+          "tick": true,
+          "lag": true,
+          "base_cue": true,
+          "current_cue": true,
+          "action_id": true,
+          "sampled_probability": true,
+          "action_potentials": true
+        },
+        "graph-rotate-content-control": {
+          "event_id": true,
+          "entity_id": true,
+          "subject_id": true,
+          "tick": true,
+          "lag": true,
+          "base_cue": true,
+          "current_cue": true,
+          "action_id": true,
+          "sampled_probability": true,
+          "action_potentials": true
+        },
+        "graph-routing-shuffle-control": {
+          "event_id": true,
+          "entity_id": true,
+          "subject_id": true,
+          "tick": true,
+          "lag": true,
+          "base_cue": true,
+          "current_cue": true,
+          "action_id": true,
+          "sampled_probability": true,
+          "action_potentials": true
+        },
+        "graph-zero-content-equal-cost-control": {
+          "event_id": true,
+          "entity_id": true,
+          "subject_id": true,
+          "tick": true,
+          "lag": true,
+          "base_cue": true,
+          "current_cue": true,
+          "action_id": true,
+          "sampled_probability": true,
+          "action_potentials": true
+        }
+      },
+      "zero_content_token_identity": true,
+      "enabled_equal_recall_costs": true,
+      "direct_recurrence_max_abs_residual": 0.0,
+      "graph_node8_max_abs_residual": 2.0860219218654663e-08,
+      "graph_node10_max_abs_residual": 2.1920419812637704e-08,
+      "graph_token_max_abs_residual": 2.1920419812637704e-08,
+      "rotate_graph_max_abs_residual": 2.1920419812637704e-08,
+      "routing_shuffle_coordinate31_max_abs_residual": 2.1920419812637704e-08,
+      "routing_shuffle_coordinate30_max_abs_residual": 2.1920419812637704e-08,
+      "best_scalar_hidden_coefficient": 0.9900562161529773,
+      "best_scalar_hidden_max_abs_residual": 0.00039002192223752674,
+      "best_scalar_hidden_rmse": 0.0003239150955916884,
+      "graph_identity_hidden_cue_sign_accuracy": 1.0,
+      "rotate_hidden_cue_sign_accuracy": 0.25,
+      "parent_links": 144,
+      "parent_age_ticks": [
+        1
+      ],
+      "maximum_lineage_depth": 9,
+      "single_root_per_subject": true,
+      "coordinate_differences": {
+        "graph-identity": [
+          31
+        ],
+        "graph-rotate-content-control": [
+          31
+        ],
+        "graph-routing-shuffle-control": [
+          30
+        ]
+      },
+      "centered_rank": {
+        "direct-identity-baseline": 2,
+        "graph-no-recall": 1,
+        "graph-identity": 2,
+        "graph-rotate-content-control": 2,
+        "graph-routing-shuffle-control": 2,
+        "graph-zero-content-equal-cost-control": 1
+      },
+      "final_enabled_recall_cost_tuple": [
+        5120,
+        144,
+        4608,
+        144,
+        5120,
+        4752,
+        144
+      ]
+    },
+    {
+      "seed": 12803,
+      "semantic_identity": {
+        "direct-identity-baseline": {
+          "event_id": true,
+          "entity_id": true,
+          "subject_id": true,
+          "tick": true,
+          "lag": true,
+          "base_cue": true,
+          "current_cue": true,
+          "action_id": true,
+          "sampled_probability": true,
+          "action_potentials": true
+        },
+        "graph-no-recall": {
+          "event_id": true,
+          "entity_id": true,
+          "subject_id": true,
+          "tick": true,
+          "lag": true,
+          "base_cue": true,
+          "current_cue": true,
+          "action_id": true,
+          "sampled_probability": true,
+          "action_potentials": true
+        },
+        "graph-identity": {
+          "event_id": true,
+          "entity_id": true,
+          "subject_id": true,
+          "tick": true,
+          "lag": true,
+          "base_cue": true,
+          "current_cue": true,
+          "action_id": true,
+          "sampled_probability": true,
+          "action_potentials": true
+        },
+        "graph-rotate-content-control": {
+          "event_id": true,
+          "entity_id": true,
+          "subject_id": true,
+          "tick": true,
+          "lag": true,
+          "base_cue": true,
+          "current_cue": true,
+          "action_id": true,
+          "sampled_probability": true,
+          "action_potentials": true
+        },
+        "graph-routing-shuffle-control": {
+          "event_id": true,
+          "entity_id": true,
+          "subject_id": true,
+          "tick": true,
+          "lag": true,
+          "base_cue": true,
+          "current_cue": true,
+          "action_id": true,
+          "sampled_probability": true,
+          "action_potentials": true
+        },
+        "graph-zero-content-equal-cost-control": {
+          "event_id": true,
+          "entity_id": true,
+          "subject_id": true,
+          "tick": true,
+          "lag": true,
+          "base_cue": true,
+          "current_cue": true,
+          "action_id": true,
+          "sampled_probability": true,
+          "action_potentials": true
+        }
+      },
+      "zero_content_token_identity": true,
+      "enabled_equal_recall_costs": true,
+      "direct_recurrence_max_abs_residual": 0.0,
+      "graph_node8_max_abs_residual": 2.0860219218654663e-08,
+      "graph_node10_max_abs_residual": 2.1920419812637704e-08,
+      "graph_token_max_abs_residual": 2.1920419812637704e-08,
+      "rotate_graph_max_abs_residual": 2.1920419812637704e-08,
+      "routing_shuffle_coordinate31_max_abs_residual": 2.1920419812637704e-08,
+      "routing_shuffle_coordinate30_max_abs_residual": 2.1920419812637704e-08,
+      "best_scalar_hidden_coefficient": 0.9900562161529773,
+      "best_scalar_hidden_max_abs_residual": 0.00039002192223752674,
+      "best_scalar_hidden_rmse": 0.0003239150955916884,
+      "graph_identity_hidden_cue_sign_accuracy": 1.0,
+      "rotate_hidden_cue_sign_accuracy": 0.25,
+      "parent_links": 144,
+      "parent_age_ticks": [
+        1
+      ],
+      "maximum_lineage_depth": 9,
+      "single_root_per_subject": true,
+      "coordinate_differences": {
+        "graph-identity": [
+          31
+        ],
+        "graph-rotate-content-control": [
+          31
+        ],
+        "graph-routing-shuffle-control": [
+          30
+        ]
+      },
+      "centered_rank": {
+        "direct-identity-baseline": 2,
+        "graph-no-recall": 1,
+        "graph-identity": 2,
+        "graph-rotate-content-control": 2,
+        "graph-routing-shuffle-control": 2,
+        "graph-zero-content-equal-cost-control": 1
+      },
+      "final_enabled_recall_cost_tuple": [
+        5120,
+        144,
+        4608,
+        144,
+        5120,
+        4752,
+        144
+      ]
+    },
+    {
+      "seed": 12804,
+      "semantic_identity": {
+        "direct-identity-baseline": {
+          "event_id": true,
+          "entity_id": true,
+          "subject_id": true,
+          "tick": true,
+          "lag": true,
+          "base_cue": true,
+          "current_cue": true,
+          "action_id": true,
+          "sampled_probability": true,
+          "action_potentials": true
+        },
+        "graph-no-recall": {
+          "event_id": true,
+          "entity_id": true,
+          "subject_id": true,
+          "tick": true,
+          "lag": true,
+          "base_cue": true,
+          "current_cue": true,
+          "action_id": true,
+          "sampled_probability": true,
+          "action_potentials": true
+        },
+        "graph-identity": {
+          "event_id": true,
+          "entity_id": true,
+          "subject_id": true,
+          "tick": true,
+          "lag": true,
+          "base_cue": true,
+          "current_cue": true,
+          "action_id": true,
+          "sampled_probability": true,
+          "action_potentials": true
+        },
+        "graph-rotate-content-control": {
+          "event_id": true,
+          "entity_id": true,
+          "subject_id": true,
+          "tick": true,
+          "lag": true,
+          "base_cue": true,
+          "current_cue": true,
+          "action_id": true,
+          "sampled_probability": true,
+          "action_potentials": true
+        },
+        "graph-routing-shuffle-control": {
+          "event_id": true,
+          "entity_id": true,
+          "subject_id": true,
+          "tick": true,
+          "lag": true,
+          "base_cue": true,
+          "current_cue": true,
+          "action_id": true,
+          "sampled_probability": true,
+          "action_potentials": true
+        },
+        "graph-zero-content-equal-cost-control": {
+          "event_id": true,
+          "entity_id": true,
+          "subject_id": true,
+          "tick": true,
+          "lag": true,
+          "base_cue": true,
+          "current_cue": true,
+          "action_id": true,
+          "sampled_probability": true,
+          "action_potentials": true
+        }
+      },
+      "zero_content_token_identity": true,
+      "enabled_equal_recall_costs": true,
+      "direct_recurrence_max_abs_residual": 0.0,
+      "graph_node8_max_abs_residual": 2.0860219218654663e-08,
+      "graph_node10_max_abs_residual": 2.1920419812637704e-08,
+      "graph_token_max_abs_residual": 2.1920419812637704e-08,
+      "rotate_graph_max_abs_residual": 2.1920419812637704e-08,
+      "routing_shuffle_coordinate31_max_abs_residual": 2.1920419812637704e-08,
+      "routing_shuffle_coordinate30_max_abs_residual": 2.1920419812637704e-08,
+      "best_scalar_hidden_coefficient": 0.9900562161529773,
+      "best_scalar_hidden_max_abs_residual": 0.00039002192223752674,
+      "best_scalar_hidden_rmse": 0.0003239150955916884,
+      "graph_identity_hidden_cue_sign_accuracy": 1.0,
+      "rotate_hidden_cue_sign_accuracy": 0.25,
+      "parent_links": 144,
+      "parent_age_ticks": [
+        1
+      ],
+      "maximum_lineage_depth": 9,
+      "single_root_per_subject": true,
+      "coordinate_differences": {
+        "graph-identity": [
+          31
+        ],
+        "graph-rotate-content-control": [
+          31
+        ],
+        "graph-routing-shuffle-control": [
+          30
+        ]
+      },
+      "centered_rank": {
+        "direct-identity-baseline": 2,
+        "graph-no-recall": 1,
+        "graph-identity": 2,
+        "graph-rotate-content-control": 2,
+        "graph-routing-shuffle-control": 2,
+        "graph-zero-content-equal-cost-control": 1
+      },
+      "final_enabled_recall_cost_tuple": [
+        5120,
+        144,
+        4608,
+        144,
+        5120,
+        4752,
+        144
+      ]
+    },
+    {
+      "seed": 12805,
+      "semantic_identity": {
+        "direct-identity-baseline": {
+          "event_id": true,
+          "entity_id": true,
+          "subject_id": true,
+          "tick": true,
+          "lag": true,
+          "base_cue": true,
+          "current_cue": true,
+          "action_id": true,
+          "sampled_probability": true,
+          "action_potentials": true
+        },
+        "graph-no-recall": {
+          "event_id": true,
+          "entity_id": true,
+          "subject_id": true,
+          "tick": true,
+          "lag": true,
+          "base_cue": true,
+          "current_cue": true,
+          "action_id": true,
+          "sampled_probability": true,
+          "action_potentials": true
+        },
+        "graph-identity": {
+          "event_id": true,
+          "entity_id": true,
+          "subject_id": true,
+          "tick": true,
+          "lag": true,
+          "base_cue": true,
+          "current_cue": true,
+          "action_id": true,
+          "sampled_probability": true,
+          "action_potentials": true
+        },
+        "graph-rotate-content-control": {
+          "event_id": true,
+          "entity_id": true,
+          "subject_id": true,
+          "tick": true,
+          "lag": true,
+          "base_cue": true,
+          "current_cue": true,
+          "action_id": true,
+          "sampled_probability": true,
+          "action_potentials": true
+        },
+        "graph-routing-shuffle-control": {
+          "event_id": true,
+          "entity_id": true,
+          "subject_id": true,
+          "tick": true,
+          "lag": true,
+          "base_cue": true,
+          "current_cue": true,
+          "action_id": true,
+          "sampled_probability": true,
+          "action_potentials": true
+        },
+        "graph-zero-content-equal-cost-control": {
+          "event_id": true,
+          "entity_id": true,
+          "subject_id": true,
+          "tick": true,
+          "lag": true,
+          "base_cue": true,
+          "current_cue": true,
+          "action_id": true,
+          "sampled_probability": true,
+          "action_potentials": true
+        }
+      },
+      "zero_content_token_identity": true,
+      "enabled_equal_recall_costs": true,
+      "direct_recurrence_max_abs_residual": 0.0,
+      "graph_node8_max_abs_residual": 2.0860219218654663e-08,
+      "graph_node10_max_abs_residual": 2.1920419812637704e-08,
+      "graph_token_max_abs_residual": 2.1920419812637704e-08,
+      "rotate_graph_max_abs_residual": 2.1920419812637704e-08,
+      "routing_shuffle_coordinate31_max_abs_residual": 2.1920419812637704e-08,
+      "routing_shuffle_coordinate30_max_abs_residual": 2.1920419812637704e-08,
+      "best_scalar_hidden_coefficient": 0.9900562161529773,
+      "best_scalar_hidden_max_abs_residual": 0.00039002192223752674,
+      "best_scalar_hidden_rmse": 0.0003239150955916884,
+      "graph_identity_hidden_cue_sign_accuracy": 1.0,
+      "rotate_hidden_cue_sign_accuracy": 0.25,
+      "parent_links": 144,
+      "parent_age_ticks": [
+        1
+      ],
+      "maximum_lineage_depth": 9,
+      "single_root_per_subject": true,
+      "coordinate_differences": {
+        "graph-identity": [
+          31
+        ],
+        "graph-rotate-content-control": [
+          31
+        ],
+        "graph-routing-shuffle-control": [
+          30
+        ]
+      },
+      "centered_rank": {
+        "direct-identity-baseline": 2,
+        "graph-no-recall": 1,
+        "graph-identity": 2,
+        "graph-rotate-content-control": 2,
+        "graph-routing-shuffle-control": 2,
+        "graph-zero-content-equal-cost-control": 1
+      },
+      "final_enabled_recall_cost_tuple": [
+        5120,
+        144,
+        4608,
+        144,
+        5120,
+        4752,
+        144
+      ]
+    },
+    {
+      "seed": 12806,
+      "semantic_identity": {
+        "direct-identity-baseline": {
+          "event_id": true,
+          "entity_id": true,
+          "subject_id": true,
+          "tick": true,
+          "lag": true,
+          "base_cue": true,
+          "current_cue": true,
+          "action_id": true,
+          "sampled_probability": true,
+          "action_potentials": true
+        },
+        "graph-no-recall": {
+          "event_id": true,
+          "entity_id": true,
+          "subject_id": true,
+          "tick": true,
+          "lag": true,
+          "base_cue": true,
+          "current_cue": true,
+          "action_id": true,
+          "sampled_probability": true,
+          "action_potentials": true
+        },
+        "graph-identity": {
+          "event_id": true,
+          "entity_id": true,
+          "subject_id": true,
+          "tick": true,
+          "lag": true,
+          "base_cue": true,
+          "current_cue": true,
+          "action_id": true,
+          "sampled_probability": true,
+          "action_potentials": true
+        },
+        "graph-rotate-content-control": {
+          "event_id": true,
+          "entity_id": true,
+          "subject_id": true,
+          "tick": true,
+          "lag": true,
+          "base_cue": true,
+          "current_cue": true,
+          "action_id": true,
+          "sampled_probability": true,
+          "action_potentials": true
+        },
+        "graph-routing-shuffle-control": {
+          "event_id": true,
+          "entity_id": true,
+          "subject_id": true,
+          "tick": true,
+          "lag": true,
+          "base_cue": true,
+          "current_cue": true,
+          "action_id": true,
+          "sampled_probability": true,
+          "action_potentials": true
+        },
+        "graph-zero-content-equal-cost-control": {
+          "event_id": true,
+          "entity_id": true,
+          "subject_id": true,
+          "tick": true,
+          "lag": true,
+          "base_cue": true,
+          "current_cue": true,
+          "action_id": true,
+          "sampled_probability": true,
+          "action_potentials": true
+        }
+      },
+      "zero_content_token_identity": true,
+      "enabled_equal_recall_costs": true,
+      "direct_recurrence_max_abs_residual": 0.0,
+      "graph_node8_max_abs_residual": 2.0860219218654663e-08,
+      "graph_node10_max_abs_residual": 2.1920419812637704e-08,
+      "graph_token_max_abs_residual": 2.1920419812637704e-08,
+      "rotate_graph_max_abs_residual": 2.1920419812637704e-08,
+      "routing_shuffle_coordinate31_max_abs_residual": 2.1920419812637704e-08,
+      "routing_shuffle_coordinate30_max_abs_residual": 2.1920419812637704e-08,
+      "best_scalar_hidden_coefficient": 0.9900562161529773,
+      "best_scalar_hidden_max_abs_residual": 0.00039002192223752674,
+      "best_scalar_hidden_rmse": 0.0003239150955916884,
+      "graph_identity_hidden_cue_sign_accuracy": 1.0,
+      "rotate_hidden_cue_sign_accuracy": 0.25,
+      "parent_links": 144,
+      "parent_age_ticks": [
+        1
+      ],
+      "maximum_lineage_depth": 9,
+      "single_root_per_subject": true,
+      "coordinate_differences": {
+        "graph-identity": [
+          31
+        ],
+        "graph-rotate-content-control": [
+          31
+        ],
+        "graph-routing-shuffle-control": [
+          30
+        ]
+      },
+      "centered_rank": {
+        "direct-identity-baseline": 2,
+        "graph-no-recall": 1,
+        "graph-identity": 2,
+        "graph-rotate-content-control": 2,
+        "graph-routing-shuffle-control": 2,
+        "graph-zero-content-equal-cost-control": 1
+      },
+      "final_enabled_recall_cost_tuple": [
+        5120,
+        144,
+        4608,
+        144,
+        5120,
+        4752,
+        144
+      ]
+    },
+    {
+      "seed": 12807,
+      "semantic_identity": {
+        "direct-identity-baseline": {
+          "event_id": true,
+          "entity_id": true,
+          "subject_id": true,
+          "tick": true,
+          "lag": true,
+          "base_cue": true,
+          "current_cue": true,
+          "action_id": true,
+          "sampled_probability": true,
+          "action_potentials": true
+        },
+        "graph-no-recall": {
+          "event_id": true,
+          "entity_id": true,
+          "subject_id": true,
+          "tick": true,
+          "lag": true,
+          "base_cue": true,
+          "current_cue": true,
+          "action_id": true,
+          "sampled_probability": true,
+          "action_potentials": true
+        },
+        "graph-identity": {
+          "event_id": true,
+          "entity_id": true,
+          "subject_id": true,
+          "tick": true,
+          "lag": true,
+          "base_cue": true,
+          "current_cue": true,
+          "action_id": true,
+          "sampled_probability": true,
+          "action_potentials": true
+        },
+        "graph-rotate-content-control": {
+          "event_id": true,
+          "entity_id": true,
+          "subject_id": true,
+          "tick": true,
+          "lag": true,
+          "base_cue": true,
+          "current_cue": true,
+          "action_id": true,
+          "sampled_probability": true,
+          "action_potentials": true
+        },
+        "graph-routing-shuffle-control": {
+          "event_id": true,
+          "entity_id": true,
+          "subject_id": true,
+          "tick": true,
+          "lag": true,
+          "base_cue": true,
+          "current_cue": true,
+          "action_id": true,
+          "sampled_probability": true,
+          "action_potentials": true
+        },
+        "graph-zero-content-equal-cost-control": {
+          "event_id": true,
+          "entity_id": true,
+          "subject_id": true,
+          "tick": true,
+          "lag": true,
+          "base_cue": true,
+          "current_cue": true,
+          "action_id": true,
+          "sampled_probability": true,
+          "action_potentials": true
+        }
+      },
+      "zero_content_token_identity": true,
+      "enabled_equal_recall_costs": true,
+      "direct_recurrence_max_abs_residual": 0.0,
+      "graph_node8_max_abs_residual": 2.0860219218654663e-08,
+      "graph_node10_max_abs_residual": 2.1920419812637704e-08,
+      "graph_token_max_abs_residual": 2.1920419812637704e-08,
+      "rotate_graph_max_abs_residual": 2.1920419812637704e-08,
+      "routing_shuffle_coordinate31_max_abs_residual": 2.1920419812637704e-08,
+      "routing_shuffle_coordinate30_max_abs_residual": 2.1920419812637704e-08,
+      "best_scalar_hidden_coefficient": 0.9900562161529773,
+      "best_scalar_hidden_max_abs_residual": 0.00039002192223752674,
+      "best_scalar_hidden_rmse": 0.0003239150955916884,
+      "graph_identity_hidden_cue_sign_accuracy": 1.0,
+      "rotate_hidden_cue_sign_accuracy": 0.25,
+      "parent_links": 144,
+      "parent_age_ticks": [
+        1
+      ],
+      "maximum_lineage_depth": 9,
+      "single_root_per_subject": true,
+      "coordinate_differences": {
+        "graph-identity": [
+          31
+        ],
+        "graph-rotate-content-control": [
+          31
+        ],
+        "graph-routing-shuffle-control": [
+          30
+        ]
+      },
+      "centered_rank": {
+        "direct-identity-baseline": 2,
+        "graph-no-recall": 1,
+        "graph-identity": 2,
+        "graph-rotate-content-control": 2,
+        "graph-routing-shuffle-control": 2,
+        "graph-zero-content-equal-cost-control": 1
+      },
+      "final_enabled_recall_cost_tuple": [
+        5120,
+        144,
+        4608,
+        144,
+        5120,
+        4752,
+        144
+      ]
+    },
+    {
+      "seed": 12808,
+      "semantic_identity": {
+        "direct-identity-baseline": {
+          "event_id": true,
+          "entity_id": true,
+          "subject_id": true,
+          "tick": true,
+          "lag": true,
+          "base_cue": true,
+          "current_cue": true,
+          "action_id": true,
+          "sampled_probability": true,
+          "action_potentials": true
+        },
+        "graph-no-recall": {
+          "event_id": true,
+          "entity_id": true,
+          "subject_id": true,
+          "tick": true,
+          "lag": true,
+          "base_cue": true,
+          "current_cue": true,
+          "action_id": true,
+          "sampled_probability": true,
+          "action_potentials": true
+        },
+        "graph-identity": {
+          "event_id": true,
+          "entity_id": true,
+          "subject_id": true,
+          "tick": true,
+          "lag": true,
+          "base_cue": true,
+          "current_cue": true,
+          "action_id": true,
+          "sampled_probability": true,
+          "action_potentials": true
+        },
+        "graph-rotate-content-control": {
+          "event_id": true,
+          "entity_id": true,
+          "subject_id": true,
+          "tick": true,
+          "lag": true,
+          "base_cue": true,
+          "current_cue": true,
+          "action_id": true,
+          "sampled_probability": true,
+          "action_potentials": true
+        },
+        "graph-routing-shuffle-control": {
+          "event_id": true,
+          "entity_id": true,
+          "subject_id": true,
+          "tick": true,
+          "lag": true,
+          "base_cue": true,
+          "current_cue": true,
+          "action_id": true,
+          "sampled_probability": true,
+          "action_potentials": true
+        },
+        "graph-zero-content-equal-cost-control": {
+          "event_id": true,
+          "entity_id": true,
+          "subject_id": true,
+          "tick": true,
+          "lag": true,
+          "base_cue": true,
+          "current_cue": true,
+          "action_id": true,
+          "sampled_probability": true,
+          "action_potentials": true
+        }
+      },
+      "zero_content_token_identity": true,
+      "enabled_equal_recall_costs": true,
+      "direct_recurrence_max_abs_residual": 0.0,
+      "graph_node8_max_abs_residual": 2.0860219218654663e-08,
+      "graph_node10_max_abs_residual": 2.1920419812637704e-08,
+      "graph_token_max_abs_residual": 2.1920419812637704e-08,
+      "rotate_graph_max_abs_residual": 2.1920419812637704e-08,
+      "routing_shuffle_coordinate31_max_abs_residual": 2.1920419812637704e-08,
+      "routing_shuffle_coordinate30_max_abs_residual": 2.1920419812637704e-08,
+      "best_scalar_hidden_coefficient": 0.9900562161529773,
+      "best_scalar_hidden_max_abs_residual": 0.00039002192223752674,
+      "best_scalar_hidden_rmse": 0.0003239150955916884,
+      "graph_identity_hidden_cue_sign_accuracy": 1.0,
+      "rotate_hidden_cue_sign_accuracy": 0.25,
+      "parent_links": 144,
+      "parent_age_ticks": [
+        1
+      ],
+      "maximum_lineage_depth": 9,
+      "single_root_per_subject": true,
+      "coordinate_differences": {
+        "graph-identity": [
+          31
+        ],
+        "graph-rotate-content-control": [
+          31
+        ],
+        "graph-routing-shuffle-control": [
+          30
+        ]
+      },
+      "centered_rank": {
+        "direct-identity-baseline": 2,
+        "graph-no-recall": 1,
+        "graph-identity": 2,
+        "graph-rotate-content-control": 2,
+        "graph-routing-shuffle-control": 2,
+        "graph-zero-content-equal-cost-control": 1
+      },
+      "final_enabled_recall_cost_tuple": [
+        5120,
+        144,
+        4608,
+        144,
+        5120,
+        4752,
+        144
+      ]
+    },
+    {
+      "seed": 12809,
+      "semantic_identity": {
+        "direct-identity-baseline": {
+          "event_id": true,
+          "entity_id": true,
+          "subject_id": true,
+          "tick": true,
+          "lag": true,
+          "base_cue": true,
+          "current_cue": true,
+          "action_id": true,
+          "sampled_probability": true,
+          "action_potentials": true
+        },
+        "graph-no-recall": {
+          "event_id": true,
+          "entity_id": true,
+          "subject_id": true,
+          "tick": true,
+          "lag": true,
+          "base_cue": true,
+          "current_cue": true,
+          "action_id": true,
+          "sampled_probability": true,
+          "action_potentials": true
+        },
+        "graph-identity": {
+          "event_id": true,
+          "entity_id": true,
+          "subject_id": true,
+          "tick": true,
+          "lag": true,
+          "base_cue": true,
+          "current_cue": true,
+          "action_id": true,
+          "sampled_probability": true,
+          "action_potentials": true
+        },
+        "graph-rotate-content-control": {
+          "event_id": true,
+          "entity_id": true,
+          "subject_id": true,
+          "tick": true,
+          "lag": true,
+          "base_cue": true,
+          "current_cue": true,
+          "action_id": true,
+          "sampled_probability": true,
+          "action_potentials": true
+        },
+        "graph-routing-shuffle-control": {
+          "event_id": true,
+          "entity_id": true,
+          "subject_id": true,
+          "tick": true,
+          "lag": true,
+          "base_cue": true,
+          "current_cue": true,
+          "action_id": true,
+          "sampled_probability": true,
+          "action_potentials": true
+        },
+        "graph-zero-content-equal-cost-control": {
+          "event_id": true,
+          "entity_id": true,
+          "subject_id": true,
+          "tick": true,
+          "lag": true,
+          "base_cue": true,
+          "current_cue": true,
+          "action_id": true,
+          "sampled_probability": true,
+          "action_potentials": true
+        }
+      },
+      "zero_content_token_identity": true,
+      "enabled_equal_recall_costs": true,
+      "direct_recurrence_max_abs_residual": 0.0,
+      "graph_node8_max_abs_residual": 2.0860219218654663e-08,
+      "graph_node10_max_abs_residual": 2.1920419812637704e-08,
+      "graph_token_max_abs_residual": 2.1920419812637704e-08,
+      "rotate_graph_max_abs_residual": 2.1920419812637704e-08,
+      "routing_shuffle_coordinate31_max_abs_residual": 2.1920419812637704e-08,
+      "routing_shuffle_coordinate30_max_abs_residual": 2.1920419812637704e-08,
+      "best_scalar_hidden_coefficient": 0.9900562161529773,
+      "best_scalar_hidden_max_abs_residual": 0.00039002192223752674,
+      "best_scalar_hidden_rmse": 0.0003239150955916884,
+      "graph_identity_hidden_cue_sign_accuracy": 1.0,
+      "rotate_hidden_cue_sign_accuracy": 0.25,
+      "parent_links": 144,
+      "parent_age_ticks": [
+        1
+      ],
+      "maximum_lineage_depth": 9,
+      "single_root_per_subject": true,
+      "coordinate_differences": {
+        "graph-identity": [
+          31
+        ],
+        "graph-rotate-content-control": [
+          31
+        ],
+        "graph-routing-shuffle-control": [
+          30
+        ]
+      },
+      "centered_rank": {
+        "direct-identity-baseline": 2,
+        "graph-no-recall": 1,
+        "graph-identity": 2,
+        "graph-rotate-content-control": 2,
+        "graph-routing-shuffle-control": 2,
+        "graph-zero-content-equal-cost-control": 1
+      },
+      "final_enabled_recall_cost_tuple": [
+        5120,
+        144,
+        4608,
+        144,
+        5120,
+        4752,
+        144
+      ]
+    }
+  ],
+  "authorized_claims": [
+    "a prior ThoughtEvent can be transformed through ordinary graph operators and routing before child emission",
+    "the graph-path content effect is separated from zero-content, rotated-content and routing controls",
+    "the fixed graph transformation is nonlinear relative to one constant scalar parent coefficient"
+  ],
+  "forbidden_claims": [
+    "formed chain of thought",
+    "distributed cognition or semantic abstraction",
+    "evolved graph topology",
+    "multiple-parent composition",
+    "multi-head, retention or language qualification"
+  ],
+  "next_stage": "T6 cross-coordinate or multi-source graph composition audit before any multi-head, retention promotion or language mechanism",
+  "assessment_sha256": "827ae99ce2aa5c054f560c810e6a9dbaf93cfb056f58a2fe34b911caa773ca88"
+}

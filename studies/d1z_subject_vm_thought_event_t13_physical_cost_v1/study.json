@@ -1,0 +1,21 @@
+{
+  "schema": "se-study-definition-v1",
+  "study_id": "d1z_subject_vm_thought_event_t13_physical_cost_v1",
+  "title": "Subject VM ThoughtEvent T13 shared-source physical cost coupling and ablation",
+  "status": "frozen-formal-nine-seed-short-horizon-audit",
+  "scientific_stage": "thought-event-t13-physical-cost-coupling",
+  "authorization": {
+    "new_independent_seed_panel": [13601,13602,13603,13604,13605,13606,13607,13608,13609],
+    "shared_source_checkpoint": true,
+    "ordinary_entity_energy_settlement": true,
+    "structure_and_operation_component_ablation": true,
+    "zero_content_equal_structure_control": true,
+    "no_recall_external_cost_match_study_only": true,
+    "objective_fact_value_or_fitness": false,
+    "healthy_turnover_claim": false,
+    "natural_selection_test": false,
+    "multi_head": false,
+    "retention_policy_change": false,
+    "language_or_signal_channel": false
+  }
+}

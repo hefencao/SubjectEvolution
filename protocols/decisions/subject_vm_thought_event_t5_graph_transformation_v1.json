@@ -1,0 +1,75 @@
+{
+  "schema": "se-subject-vm-thought-event-t5-decision-v1",
+  "decision_id": "subject-vm-thought-event-t5-graph-mediated-parent-child-transformation",
+  "project_version": "0.168.0",
+  "task_type": "BRANCH-EXP",
+  "status": "frozen-fixed-graph-mediated-nonlinear-transformation-still-single-coordinate",
+  "study": "studies/d1z_subject_vm_thought_event_t5_graph_transformation_v1/study.json",
+  "design": {
+    "seeds": [
+      12801,
+      12802,
+      12803,
+      12804,
+      12805,
+      12806,
+      12807,
+      12808,
+      12809
+    ],
+    "source_ticks": 2,
+    "audit_ticks": 10,
+    "subjects_per_seed": 16,
+    "selector": "latest-retained-strictly-prior-event",
+    "direct_baseline": {
+      "node": 9,
+      "token_port": 30,
+      "gate": 0.25,
+      "operator": "linear"
+    },
+    "graph_path": {
+      "parent_token_port": 31,
+      "recall_node": 8,
+      "recall_operator": "tanh",
+      "edge_index": 1,
+      "edge_delay": 0,
+      "edge_gate": 1.0,
+      "integrator_node": 10,
+      "integrator_operator": "tanh",
+      "child_token_port": 31
+    },
+    "arms": [
+      "direct-identity-baseline",
+      "graph-no-recall",
+      "graph-identity",
+      "graph-rotate-content-control",
+      "graph-routing-shuffle-control",
+      "graph-zero-content-equal-cost-control"
+    ]
+  },
+  "formal_assessment": {
+    "assessment_sha256": "827ae99ce2aa5c054f560c810e6a9dbaf93cfb056f58a2fe34b911caa773ca88",
+    "study_sha256": "aefeabe0e3ca0d6647c1cf82dc5f15fc3419be14d3ad956db000c3cdb67c039d",
+    "seed_count": 9,
+    "maximum_exact_graph_residual": 2.1920419812637704e-08,
+    "best_scalar_hidden_max_abs_residual": 0.00039002192223752674,
+    "graph_identity_hidden_cue_sign_accuracy": 1.0,
+    "single_root_lineage": true,
+    "maximum_lineage_depth": 9,
+    "cross_coordinate_composition_observed": false,
+    "multiple_parent_composition_observed": false
+  },
+  "claims_authorized": [
+    "a prior ThoughtEvent can be transformed through ordinary graph operators and routing before child emission",
+    "the graph-path content effect is separated from zero-content, rotated-content and routing controls",
+    "the fixed graph transformation is nonlinear relative to one constant scalar parent coefficient"
+  ],
+  "claims_not_authorized": [
+    "formed chain of thought",
+    "distributed cognition or semantic abstraction",
+    "evolved graph topology",
+    "multiple-parent composition",
+    "multi-head, retention or language qualification"
+  ],
+  "next_boundary": "T6 cross-coordinate or multi-source graph composition audit before multi-head, retention or language mechanisms"
+}

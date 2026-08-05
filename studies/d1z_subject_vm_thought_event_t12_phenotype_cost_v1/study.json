@@ -1,0 +1,24 @@
+{
+  "schema": "se-study-definition-v1",
+  "study_id": "d1z_subject_vm_thought_event_t12_phenotype_cost_v1",
+  "title": "Subject VM ThoughtEvent T12 phenotype-sensitive recall-structure cost substrate",
+  "status": "frozen-formal-nine-seed-mechanism-audit",
+  "scientific_stage": "thought-event-t12-phenotype-sensitive-cost",
+  "authorization": {
+    "new_independent_seed_panel": [13501,13502,13503,13504,13505,13506,13507,13508,13509],
+    "count_only_instrumentation": true,
+    "energy_debit": false,
+    "objective_fact_value_or_fitness": false,
+    "port_identity_priced": false,
+    "one_coordinate_per_ingress_path": true,
+    "gate_magnitude_costed": true,
+    "routing_gate_and_bandwidth_costed": true,
+    "cross_region_routing_costed": true,
+    "neutralization_one_time_costed": true,
+    "disabled_path_search_and_read_avoided": true,
+    "natural_selection_test": false,
+    "multi_head": false,
+    "retention_policy_change": false,
+    "language_or_signal_channel": false
+  }
+}
