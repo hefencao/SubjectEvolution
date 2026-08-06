@@ -1,0 +1,70 @@
+{
+  "schema": "se-subject-vm-sg04-multi-history-aggregation-registry-v1",
+  "project_version": "0.193.0",
+  "source_study_sha256": "023a5b5fc100eb62309903d2ac05415679d2634bb19c001634a644eb69423bd7",
+  "source_assessment_sha256": "24b46ec95b5c410db75b61fcdd3d5c1eb57578e7941a77a8aef50580c28a05d9",
+  "source_registry_sha256": "936d758327d9eb228d442123af96748afeda38b2da0dc5581ee57692b1a1968f",
+  "source_count": 4,
+  "target_event_count": 20,
+  "profiles": [
+    {
+      "name": "top1-primary",
+      "history_count": 1,
+      "aggregation": "primary-only",
+      "control": false
+    },
+    {
+      "name": "duplicate-primary-control",
+      "history_count": 2,
+      "aggregation": "equal-fact-mean",
+      "control": true
+    },
+    {
+      "name": "zero-contrast-secondary-control",
+      "history_count": 2,
+      "aggregation": "equal-fact-mean",
+      "control": true
+    },
+    {
+      "name": "equal-fact-mean",
+      "history_count": 2,
+      "aggregation": "facts-then-normalize",
+      "control": false
+    },
+    {
+      "name": "equal-proposal-mean",
+      "history_count": 2,
+      "aggregation": "normalize-per-history-then-average-one-proposal",
+      "control": false
+    }
+  ],
+  "one_proposal_contract": {
+    "maximum_proposal_outputs_per_event": 1,
+    "event_budget_count_per_event": 1,
+    "similarity_is_address_evidence_only": true,
+    "proposal_strength_uses_similarity": false
+  },
+  "count_only_operation_model": {
+    "reference_metadata_read_unit_per_distinct_history": 1,
+    "objective_fact_coordinate_read_unit_per_coordinate": 1,
+    "modulation_evaluation_unit_per_history_or_aggregate": 1,
+    "physical_energy_conversion_defined": false
+  },
+  "qualification": {
+    "required_duplicate_primary_exact_target_count": 20,
+    "required_zero_contrast_secondary_exact_target_count": 20,
+    "required_top1_runtime_reconstructed_target_count": 20,
+    "required_equal_fact_runtime_reconstructed_target_count": 20,
+    "required_one_proposal_output_per_event": true,
+    "required_one_event_budget_per_event": true
+  },
+  "forbidden": {
+    "similarity_weighted_proposal_strength": true,
+    "choose_profile_from_outcomes": true,
+    "runtime_selector_change": true,
+    "runtime_graph_write": true,
+    "physical_cost_claim_from_count_only_units": true,
+    "retention_or_value_claim": true
+  },
+  "registry_sha256": "8b200be1debca512e6a86ec7f02bca818a2dfb66a775f7d29382e164198f8b4a"
+}

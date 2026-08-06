@@ -1,0 +1,28 @@
+schema = "se-study-workflow-v1"
+study_id = "d1z_subject_vm_sg04_multi_history_aggregation_v1"
+title = "SG-04 one-proposal multi-history aggregation contract"
+integration_disposition = "hold"
+validation_profile = "scoped"
+
+[parameters.sg04_study_report]
+type = "path"
+default = "analyses/d1z_subject_vm_sg04_addressing_sensitivity_v1/final/study/study_report.json"
+
+[parameters.sg04_assessment]
+type = "path"
+default = "analyses/d1z_subject_vm_sg04_addressing_sensitivity_v1/final/sg04_addressing_sensitivity.json"
+
+[parameters.aggregation_registry]
+type = "path"
+default = "protocols/targets/subject_vm_sg04_multi_history_aggregation_v1.json"
+
+[parameters.source_registry]
+type = "path"
+default = "protocols/targets/subject_vm_sg09_proposal_formation_targets_v1.json"
+
+[parameters.output]
+type = "path"
+default = "analyses/d1z_subject_vm_sg04_multi_history_aggregation_v1/final"
+
+[steps.assess]
+command = ["python", "-m", "se.analysis.subject_vm_sg04_multi_history_aggregation", "--sg04-study-report", "{sg04_study_report}", "--sg04-assessment", "{sg04_assessment}", "--aggregation-registry", "{aggregation_registry}", "--source-registry", "{source_registry}", "--output", "{output}/sg04_multi_history_aggregation.json", "--summary-output", "{output}/summary.md"]

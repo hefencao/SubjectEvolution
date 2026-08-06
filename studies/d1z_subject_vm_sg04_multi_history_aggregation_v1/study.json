@@ -1,0 +1,19 @@
+{
+  "schema": "se-study-definition-v1",
+  "study_id": "d1z_subject_vm_sg04_multi_history_aggregation_v1",
+  "title": "Subject VM SG-04 one-proposal multi-history aggregation contract",
+  "status": "formal-read-only-offline-aggregation-contract",
+  "scientific_stage": "subject-vm-sg04-multi-history-aggregation",
+  "integration_disposition": "hold",
+  "validation_profile": "scoped",
+  "authorization": {
+    "runtime_selector_change": false,
+    "runtime_graph_write": false,
+    "physical_cost_debit": false,
+    "profile_selection_from_outcomes": false,
+    "retention_write": false,
+    "source_count": 4,
+    "target_event_count": 20,
+    "profile_count": 5
+  }
+}
