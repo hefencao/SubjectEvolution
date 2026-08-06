@@ -60,6 +60,7 @@ SUBJECT_VM_THOUGHT_EVENT_RECALL_CONTENT_MODES = (
     "identity",
     "rotate-one-coordinate-control",
     "zero-content-control",
+    "deterministic-cross-subject-shuffle-control",
 )
 SUBJECT_VM_MODULATION_FACT_WIDTH = 21
 SUBJECT_VM_MODULATION_TARGET_NAMES = (

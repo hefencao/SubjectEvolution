@@ -1,0 +1,206 @@
+{
+  "schema": "se-subject-vm-thought-chain-long-horizon-effectiveness-design-v1",
+  "project_version": "0.193.0",
+  "status": "blocked-on-ecological-source-health",
+  "title": "Long-horizon thought-chain effectiveness factorial",
+  "causal_question": "Does ordered, self-consistent ThoughtEvent continuity improve delayed-contingency resolution and ecological outcomes beyond its physical cost?",
+  "prerequisite_gates": {
+    "P1_chain_content_to_policy_action": {
+      "status": "qualified",
+      "decision": "protocols/decisions/subject_vm_thought_chain_action_prerequisite_v1.json"
+    },
+    "P2_multi_step_delayed_chain_to_action": {
+      "status": "qualified",
+      "decision": "protocols/decisions/subject_vm_thought_chain_delayed_action_prerequisite_v1.json",
+      "hidden_tick_panel": [
+        4,
+        6,
+        8
+      ]
+    },
+    "P3_temporal_contingency_environment": {
+      "status": "qualified-controlled-not-ecologically-integrated",
+      "decision": "protocols/decisions/subject_vm_thought_chain_temporal_contingency_prerequisite_v1.json",
+      "primary_conditions": [
+        "reactive-current-visible",
+        "delayed-single-cue"
+      ]
+    },
+    "P4_long_horizon_source_health": {
+      "status": "not-implemented",
+      "requires": [
+        "healthy-turnover-source",
+        "task-event-scheduling",
+        "paired-support",
+        "cost-parity-through-480-tick-pilot"
+      ]
+    },
+    "C1_communication_interface_signal_event_mapping": {
+      "status": "not-implemented",
+      "required_only_for_communication_panel": true
+    }
+  },
+  "chain_arms": [
+    {
+      "name": "intact-chain",
+      "thought_emission": true,
+      "recall": true,
+      "content": "identity",
+      "physical_cost": true
+    },
+    {
+      "name": "cut-chain",
+      "thought_emission": true,
+      "recall": false,
+      "content": "none",
+      "physical_cost": "emission-retention-only"
+    },
+    {
+      "name": "shuffled-chain-equal-cost",
+      "thought_emission": true,
+      "recall": true,
+      "content": "deterministic-cross-subject-shuffle-control",
+      "physical_cost": "equal-to-intact"
+    },
+    {
+      "name": "zero-content-equal-cost",
+      "thought_emission": true,
+      "recall": true,
+      "content": "zero-content-control",
+      "physical_cost": "equal-to-intact"
+    },
+    {
+      "name": "no-thought-no-cost",
+      "thought_emission": false,
+      "recall": false,
+      "content": "none",
+      "physical_cost": false
+    }
+  ],
+  "environment_panels": {
+    "primary": [
+      {
+        "name": "reactive-current-visible",
+        "memory_demand": false,
+        "contract": "decision-time observation directly exposes the active contingency"
+      },
+      {
+        "name": "delayed-single-cue",
+        "memory_demand": true,
+        "contract": "balanced cue disappears for 4-8 ticks before an observationally ambiguous decision"
+      }
+    ],
+    "secondary_complexity": {
+      "name": "delayed-two-cue-composition",
+      "authorization": "only-after-primary-panel",
+      "contract": "two temporally separated balanced cues jointly determine the later contingency; marginal cue distributions and world totals remain matched"
+    }
+  },
+  "temporal_environment_contract": {
+    "no_scalar_reward": true,
+    "balanced_latent_contingencies": true,
+    "left_right_or_zone_identity_permuted_by_episode": true,
+    "resource_supply_matched_across_conditions": true,
+    "hazard_load_matched_across_conditions": true,
+    "movement_distance_and_terrain_matched": true,
+    "decision_time_current_observation_ambiguous_only_in_delayed_condition": true,
+    "ordinary_entity_memory_ablation_required": true,
+    "retained_node_state_ablation_required": true,
+    "single_resource_feedback_forbidden": true
+  },
+  "staged_horizon": {
+    "qualification_pilot_ticks": 480,
+    "formal_candidate_ticks": 1920,
+    "formal_checkpoint_ticks": [
+      480,
+      960,
+      1440,
+      1920
+    ],
+    "source_seed_count": 6,
+    "paired_branching_from_shared_checkpoint": true,
+    "formal_run_authorized": false
+  },
+  "primary_contrasts": [
+    "intact vs shuffled within delayed environment: ordered self-history content effect at equal cost",
+    "intact vs zero-content within delayed environment: nonzero content effect at equal cost",
+    "cut vs no-thought: emission/retention burden without recall",
+    "zero-content vs no-thought: full thought-compute burden without informative content",
+    "delayed-minus-reactive interaction for intact-minus-shuffled: task-demand specificity"
+  ],
+  "outcome_families": {
+    "mechanism": [
+      "registered cue-to-decision dependence",
+      "parent-DAG continuity",
+      "recall age",
+      "policy-logit mediation",
+      "categorical action crossings"
+    ],
+    "ecology": [
+      "alive",
+      "births",
+      "deaths",
+      "founder replacement",
+      "generation depth",
+      "integrity damage",
+      "energy",
+      "resource acquisition by channel"
+    ],
+    "cost": [
+      "emission",
+      "retention",
+      "search",
+      "read",
+      "ingress",
+      "physical energy debit"
+    ],
+    "no_scalar_composite_score": true
+  },
+  "communication_extension": {
+    "stage": "after-C1-and-primary-ecological-pilot",
+    "design": "separate asymmetric-observability panel, not folded into the primary main effect",
+    "factors": {
+      "communication": [
+        "off",
+        "on"
+      ],
+      "chain": [
+        "intact",
+        "shuffled",
+        "no-thought"
+      ]
+    },
+    "scout_fraction_candidate": 0.25,
+    "controls": [
+      "equal-cost silent emission",
+      "sender-token shuffle",
+      "receiver-ingress zero",
+      "source replacement"
+    ],
+    "questions": [
+      "Does communication substitute for internal continuity?",
+      "Does communication amplify intact chains?",
+      "Does shuffled communication destroy receiver contingency mapping?"
+    ]
+  },
+  "invalidity_conditions": [
+    "reactive condition shows the same intact-chain advantage as delayed condition",
+    "delayed decision observation leaks the latent contingency",
+    "shuffle/zero costs differ from intact",
+    "no-thought arm incurs any ThoughtEvent cost",
+    "ordinary entity memory or retained node state alone resolves the delayed condition",
+    "resource or hazard totals differ across environment conditions",
+    "arm-specific attrition before the registered decision window invalidates paired support"
+  ],
+  "forbidden_claims": [
+    "reward",
+    "value",
+    "fitness",
+    "natural selection",
+    "language",
+    "semantic reasoning",
+    "general intelligence",
+    "communication benefit before C1"
+  ],
+  "registry_sha256": "820d91b3aea2f357df848115913ca4ddaea8c4173be764c13ba95c79f63ddf42"
+}

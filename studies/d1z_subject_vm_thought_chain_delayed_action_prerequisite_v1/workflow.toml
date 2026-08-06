@@ -1,0 +1,19 @@
+schema = "se-study-workflow-v1"
+study_id = "d1z_subject_vm_thought_chain_delayed_action_prerequisite_v1"
+title = "Multi-step delayed thought-chain action prerequisite"
+integration_disposition = "hold"
+validation_profile = "integration"
+
+[parameters.config]
+type = "path"
+default = "configs/mvp_short_subject_vm_thought_event_t8_chain_dynamics.json"
+
+[parameters.analysis_root]
+type = "path"
+default = "analyses/d1z_subject_vm_thought_chain_delayed_action_prerequisite_v1/final"
+
+[steps.run]
+command = ["python", "-m", "se.experiments.subject_vm_thought_chain_delayed_action_prerequisite", "--config", "{config}", "--output", "{analysis_root}/study", "--overwrite"]
+
+[steps.assess]
+command = ["python", "-m", "se.analysis.subject_vm_thought_chain_delayed_action_prerequisite", "--study-report", "{analysis_root}/study/study_report.json", "--output", "{analysis_root}/assessment.json", "--summary-output", "{analysis_root}/summary.md"]

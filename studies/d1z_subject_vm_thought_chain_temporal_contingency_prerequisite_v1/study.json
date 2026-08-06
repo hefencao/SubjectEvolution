@@ -1,0 +1,19 @@
+{
+  "schema": "se-study-definition-v1",
+  "study_id": "d1z_subject_vm_thought_chain_temporal_contingency_prerequisite_v1",
+  "title": "Subject VM controlled temporal-contingency environment prerequisite",
+  "status": "formal-controlled-environment-prerequisite",
+  "scientific_stage": "subject-vm-thought-chain-temporal-contingency-prerequisite",
+  "integration_disposition": "hold",
+  "validation_profile": "integration",
+  "authorization": {
+    "seeds": [14101, 14102, 14103, 14104, 14105, 14106],
+    "subjects_per_arm": 16,
+    "hidden_ticks": [4, 6, 8],
+    "conditions": ["reactive-current-visible", "delayed-single-cue"],
+    "resource_or_hazard_feedback": false,
+    "scalar_reward": false,
+    "long_horizon_ecological_integration": false,
+    "communication": false
+  }
+}

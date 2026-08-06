@@ -491,6 +491,21 @@ class SubjectVMThoughtEventArena:
             recalled = np.roll(raw_tokens, shift=1, axis=1)
         elif mode == "zero-content-control":
             recalled = np.zeros_like(raw_tokens)
+        elif mode == "deterministic-cross-subject-shuffle-control":
+            recalled = raw_tokens.copy()
+            indices = np.flatnonzero(selected)
+            if indices.size > 1:
+                keys = event_ids[indices].astype(np.uint64, copy=True)
+                with np.errstate(over="ignore"):
+                    keys ^= np.uint64(now) * np.uint64(0x9E3779B97F4A7C15)
+                    keys ^= keys >> np.uint64(30)
+                    keys *= np.uint64(0xBF58476D1CE4E5B9)
+                    keys ^= keys >> np.uint64(27)
+                order = indices[np.argsort(keys, kind="stable")]
+                sources = np.roll(order, 1)
+                recalled[order] = raw_tokens[sources]
+            elif indices.size == 1:
+                recalled[indices] = 0.0
         else:  # configuration validation should make this unreachable
             raise ValueError("unsupported subject_vm ThoughtEvent recall content mode")
         recalled[~selected] = 0.0

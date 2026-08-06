@@ -1,0 +1,23 @@
+{
+  "schema": "se-study-definition-v1",
+  "study_id": "d1z_subject_vm_thought_chain_action_prerequisite_v1",
+  "title": "Subject VM thought-chain content-to-policy prerequisite",
+  "status": "formal-controlled-prerequisite",
+  "scientific_stage": "subject-vm-thought-chain-action-prerequisite",
+  "integration_disposition": "hold",
+  "validation_profile": "integration",
+  "authorization": {
+    "seeds": [14101, 14102, 14103, 14104, 14105, 14106],
+    "subjects_per_arm": 16,
+    "arms": [
+      "intact-chain",
+      "cut-chain",
+      "shuffled-chain-equal-cost",
+      "zero-content-equal-cost",
+      "no-thought-no-cost"
+    ],
+    "long_horizon_effectiveness": false,
+    "communication": false,
+    "reward_or_value": false
+  }
+}
