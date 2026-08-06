@@ -1,0 +1,19 @@
+{
+  "schema": "se-study-definition-v1",
+  "study_id": "d1z_subject_vm_sg03_scheduled_reencounter_v1",
+  "title": "SG-03 controlled scheduled bounded re-encounter qualification",
+  "status": "formal-controlled-input-panel-completed",
+  "scientific_stage": "subject-vm-sg03-scheduled-reencounter-qualification",
+  "integration_disposition": "promote",
+  "promotion_basis": ["important-evidence", "reusable-tooling"],
+  "validation_profile": "scoped",
+  "authorization": {
+    "study_only_action_and_direction_schedule": true,
+    "runtime_semantics_change_outside_study": false,
+    "permanent_retention": false,
+    "automatic_keep_or_revert": false,
+    "natural_ecology_claim": false,
+    "result_adaptive_horizon": false,
+    "posthoc_source_reselection": false
+  }
+}

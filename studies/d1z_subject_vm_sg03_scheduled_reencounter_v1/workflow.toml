@@ -1,0 +1,24 @@
+schema = "se-study-workflow-v1"
+study_id = "d1z_subject_vm_sg03_scheduled_reencounter_v1"
+title = "SG-03 scheduled bounded re-encounter qualification"
+integration_disposition = "promote"
+validation_profile = "scoped"
+
+[parameters.registry]
+type = "path"
+default = "studies/d1z_subject_vm_sg03_scheduled_reencounter_v1/schedule_registry.json"
+
+[parameters.output]
+type = "path"
+default = "analyses/d1z_subject_vm_sg03_scheduled_reencounter_v1/final"
+
+[parameters.max_workers]
+type = "int"
+default = 3
+
+[steps.run]
+command = ["python", "-m", "se.experiments.subject_vm_sg03_scheduled_reencounter", "--registry", "{registry}", "--output", "{output}/study", "--max-workers", "{max_workers}", "--overwrite"]
+
+[steps.assess]
+command = ["python", "-m", "se.analysis.subject_vm_sg03_scheduled_reencounter", "--study-report", "{output}/study/study_report.json", "--registry", "{registry}", "--output", "{output}/assessment.json", "--dossier-output", "{output}/dossier.json", "--summary-output", "{output}/summary.md"]
+depends_on = ["run"]

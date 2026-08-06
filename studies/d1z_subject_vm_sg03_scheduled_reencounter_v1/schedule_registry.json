@@ -1,0 +1,81 @@
+{
+  "schema": "se-subject-vm-sg03-scheduled-reencounter-registry-v1",
+  "project_version": "0.193.0",
+  "source_generation": {
+    "config": "configs/mvp_short_subject_vm_stage3c25_winner_basin_audit.json",
+    "config_file_sha256": "1b2210a7bda4dd83dc775c13930c3526af9ecffdb3f15b9274c050ac4790803e",
+    "source_ticks": 2,
+    "bootstrap_subjects": 16
+  },
+  "schedule_contract": {
+    "horizon_ticks": 32,
+    "temporary_write_ticks": 6,
+    "direction_schedule": "reversible-axis-alternation-v1",
+    "direction_rule": "at source choose +x first when x < width-1, otherwise -x; alternate sign every branch tick",
+    "matched_action": "MOVE_RESOURCE",
+    "disjoint_action": "MOVE_SOCIAL",
+    "physical_commit_equivalence": "both actions use the same movable-action velocity commit path under the forced direction schedule",
+    "all_branch_ticks_scheduled": true,
+    "uses_prior_event_identity": false,
+    "uses_prior_context": false,
+    "uses_prior_delta_or_outcome": false,
+    "horizon_derivation": "4 * temporary_write_ticks + 8 fixed budget; no result-adaptive extension"
+  },
+  "selection_contract": {
+    "source_event_rule": "per source and role, first matched-schedule event at or after source_tick+2 that is transaction-prepared for edge-forward-gate target (kind=2,index=0,id=1), current and single historical actions are MOVE_RESOURCE, both success=true, delay=1",
+    "source_selection_uses_delta_sign_or_magnitude": false,
+    "source_selection_uses_live_control_difference": false,
+    "source_selection_uses_future_reencounter_count": false,
+    "reencounter_identity_fields": [
+      "subject_id",
+      "current_action_id",
+      "current_success",
+      "historical_action_id",
+      "historical_success",
+      "historical_delay_ticks",
+      "target_family",
+      "target_kind",
+      "target_index",
+      "target_id"
+    ],
+    "matched_reencounter_requires_transaction_prepared": true,
+    "proposal_direction_consistency_required": true,
+    "post_rollback_definition": "event_tick >= source rollback_due_tick and source_event_id absent from activation temporary_write_lineage",
+    "minimum_matched_reencounters_per_source": 2,
+    "minimum_post_rollback_reencounters_per_source": 1,
+    "minimum_disjoint_context_controls_per_source": 1,
+    "minimum_keep_eligible_source_count": 3
+  },
+  "source_records": [
+    {
+      "seed": 12307,
+      "subject_id": 1000000008,
+      "subject_selection": "reuse-frozen-stable-subject-anchor-only",
+      "prior_event_identity_used": false,
+      "prior_context_used": false,
+      "prior_delta_or_outcome_used": false
+    },
+    {
+      "seed": 12308,
+      "subject_id": 1000000006,
+      "subject_selection": "reuse-frozen-stable-subject-anchor-only",
+      "prior_event_identity_used": false,
+      "prior_context_used": false,
+      "prior_delta_or_outcome_used": false
+    },
+    {
+      "seed": 12401,
+      "subject_id": 1000000028,
+      "subject_selection": "reuse-frozen-stable-subject-anchor-only",
+      "prior_event_identity_used": false,
+      "prior_context_used": false,
+      "prior_delta_or_outcome_used": false
+    }
+  ],
+  "source_count": 3,
+  "selection_changed_after_formal_run": false,
+  "automatic_keep_or_revert_authorized": false,
+  "permanent_retention_authorized": false,
+  "natural_ecology_claim_authorized": false,
+  "registry_sha256": "fe8fa7507c982f6786907a1a0e289c3f4e30f2cb60335f785ff67f4adfab8cb7"
+}
