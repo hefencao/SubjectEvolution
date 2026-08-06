@@ -1,7 +1,7 @@
 {
   "schema": "se-subject-graph-vm-contract-v1",
   "contract_id": "partitioned-subject-graph-vm-v1",
-  "status": "sg04-one-proposal-qualified-normalization-placement-sensitive-cost-debit-missing",
+  "status": "sg04-extra-fact-read-physical-debit-qualified-normalization-placement-unresolved-turnover-not-qualified",
   "project_version": "0.193.0",
   "principle": "The runtime may prescribe a general cognitive architecture and causal phase order, but must not prescribe concrete cognitive contents, subjective valence, social concepts or role conclusions.",
   "graph_model": {
@@ -82,7 +82,7 @@
     "d1x_d1y": "rejected-as-primary-subject-model-retained-as-fixed-cognition-baseline",
     "trust_group_graph": "legacy-observational-structure-not-subject-vm"
   },
-  "current_stage": "sg04-one-proposal-qualified-normalization-placement-sensitive-cost-debit-missing",
+  "current_stage": "sg04-extra-fact-read-physical-debit-qualified-normalization-placement-unresolved-turnover-not-qualified",
   "stage_2_contract": {
     "decision_file": "protocols/decisions/subject_graph_vm_activation_v1.json",
     "input_port_schema": "objective-entity-input-ports-v1",
@@ -1019,9 +1019,9 @@
     "next_project_boundary": "evolve-subject-unified-thought-event-chain-substrate"
   },
   "thought_event_language_design_contract": {
-    "status": "sg04-one-proposal-qualified-normalization-placement-sensitive-cost-debit-missing",
+    "status": "sg04-extra-fact-read-physical-debit-qualified-normalization-placement-unresolved-turnover-not-qualified",
     "authoritative_document": "docs/THOUGHT_EVENT_LANGUAGE_COGNITION.md",
-    "next_implementation_stage": "RETHINK-SG04-aggregation-placement-and-physical-cost-or-SG03-cross-source-support",
+    "next_implementation_stage": "RETHINK-SG04-normalization-placement-and-turnover-cost-health-or-SG03-cross-source-support",
     "single_thought_representation": true,
     "short_and_long_memory_differ_only_by_lifecycle_index_cost": true,
     "rethink_action_authorized": false,
@@ -1370,8 +1370,15 @@
     "sg04_equal_proposal_vs_equal_fact_transaction_changed_target_count": 3,
     "sg04_additional_reference_read_count": 1,
     "sg04_additional_fact_coordinate_read_count": 21,
-    "sg04_runtime_physical_cost_debit_present": false,
-    "sg04_runtime_multi_history_authorized": false
+    "sg04_runtime_physical_cost_debit_present": true,
+    "sg04_runtime_multi_history_authorized": false,
+    "sg04_multi_history_physical_cost_completed": true,
+    "sg04_extra_fact_read_cost_units_per_reference": 22,
+    "sg04_extra_fact_read_energy_per_cost_unit": 7.8125e-06,
+    "sg04_physical_cost_qualified_source_count": 4,
+    "sg04_short_horizon_physical_cost_health_qualified": true,
+    "sg04_turnover_physical_cost_health_qualified": false,
+    "sg04_normalization_placement_qualified": false
   },
   "thought_event_t1_contract": {
     "decision_protocol": "protocols/decisions/subject_vm_thought_event_t1_v1.json",
@@ -2468,7 +2475,29 @@
     "normalization_placement_qualified": false,
     "additional_distinct_reference_reads_top2_over_top1": 1,
     "additional_fact_coordinate_reads_top2_over_top1": 21,
-    "runtime_physical_cost_debit_present": false,
+    "runtime_physical_cost_debit_present": true,
+    "runtime_multi_history_authorized": false,
+    "runtime_physical_cost_debit_qualified_short_horizon": true,
+    "runtime_physical_cost_turnover_qualified": false
+  },
+  "subject_vm_sg04_multi_history_physical_cost_contract": {
+    "decision_protocol": "protocols/decisions/subject_vm_sg04_multi_history_physical_cost_v1.json",
+    "formal_assessment_fixture": "tests/fixtures/sg04_multi_history_physical_cost.json",
+    "study_sha256": "e0a233376e013bb94d116bceffc67bc4c93327b8274fc6db46d24687808833ba",
+    "assessment_sha256": "5853ee00995fa804aea0a842e6181a9e9484bdf9af89b4b8707ce089069a547f",
+    "source_count": 4,
+    "qualified_source_count": 4,
+    "cost_units_per_extra_reference": 22,
+    "energy_per_cost_unit": 7.8125e-06,
+    "source_physical_state_exact_count": 4,
+    "top1_sham_exact_count": 4,
+    "top2_proposal_exact_count": 4,
+    "top2_action_sequence_exact_count": 4,
+    "cost_reconstruction_exact_count": 4,
+    "short_horizon_health_passed_count": 4,
+    "turnover_health_qualified": false,
+    "normalization_placement_qualified": false,
+    "runtime_default_candidate_limit_changed": false,
     "runtime_multi_history_authorized": false
   }
 }

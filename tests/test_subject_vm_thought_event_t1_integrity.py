@@ -33,7 +33,7 @@ def test_epoch_contract_marks_t1_through_sg03_natural_reencounter_boundary() -> 
     )
     assert epoch["project_version"] == "0.193.0"
     assert epoch["current_stage"] == (
-        "sg04-one-proposal-qualified-normalization-placement-sensitive-cost-debit-missing"
+        "sg04-extra-fact-read-physical-debit-qualified-normalization-placement-unresolved-turnover-not-qualified"
     )
     assert epoch["thought_event_t1_contract"]["forward_recall"] is False
     design = epoch["thought_event_language_design_contract"]
@@ -183,7 +183,7 @@ def test_epoch_contract_marks_t1_through_sg03_natural_reencounter_boundary() -> 
     assert design["sg03_permanent_retention_authorized"] is False
     assert design["t30_automatic_intervention_authorized"] is False
     assert design["next_implementation_stage"] == (
-        "RETHINK-SG04-aggregation-placement-and-physical-cost-or-SG03-cross-source-support"
+        "RETHINK-SG04-normalization-placement-and-turnover-cost-health-or-SG03-cross-source-support"
     )
 
 

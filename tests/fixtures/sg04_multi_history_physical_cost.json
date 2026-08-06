@@ -1,0 +1,142 @@
+{
+  "schema": "se-subject-vm-sg04-multi-history-physical-cost-assessment-v1",
+  "project_version": "0.193.0",
+  "passed": true,
+  "status": "qualified-multi-history-extra-fact-read-physical-debit-safe-scale",
+  "study_report": "study_report.json",
+  "study_report_file_sha256": "db5c8747f767e6edadda153e5bede1f6555b40fe6817d9760c633d1826d1ed46",
+  "study_sha256": "e0a233376e013bb94d116bceffc67bc4c93327b8274fc6db46d24687808833ba",
+  "registry": "subject_vm_sg04_multi_history_physical_cost_v1.json",
+  "registry_file_sha256": "070b05b1c2a7cedb05b4f0bb4a1c9201b0edfe4eb8ce2886cf6788ee9a6c39d3",
+  "registry_sha256": "523c0460050df756174d267f2eedb1970ffc84ab192d17731317f703f70ee816",
+  "source_count": 4,
+  "qualified_source_count": 4,
+  "source_results": [
+    {
+      "seed": 12305,
+      "source_physical_state_exact": true,
+      "top1_sham_exact": true,
+      "top2_proposal_numeric_maximum_residual": 3.653988620982984e-07,
+      "top2_proposal_non_numeric_mismatch_count": 0,
+      "top2_proposal_exact_within_tolerance": true,
+      "top2_action_event_sequence_exact": true,
+      "expected_cost": {
+        "extra_references": 144,
+        "extra_coordinates": 3024,
+        "cost_units": 3168,
+        "physical_energy": 0.02475
+      },
+      "cost_count_reconstruction_exact": true,
+      "count_only_ablation_exact": true,
+      "maximum_entity_energy_debit_residual": 1.922607421874639e-06,
+      "short_horizon_health_passed": true,
+      "qualified": true
+    },
+    {
+      "seed": 12307,
+      "source_physical_state_exact": true,
+      "top1_sham_exact": true,
+      "top2_proposal_numeric_maximum_residual": 0.0,
+      "top2_proposal_non_numeric_mismatch_count": 0,
+      "top2_proposal_exact_within_tolerance": true,
+      "top2_action_event_sequence_exact": true,
+      "expected_cost": {
+        "extra_references": 144,
+        "extra_coordinates": 3024,
+        "cost_units": 3168,
+        "physical_energy": 0.02475
+      },
+      "cost_count_reconstruction_exact": true,
+      "count_only_ablation_exact": true,
+      "maximum_entity_energy_debit_residual": 2.2315979003942332e-07,
+      "short_horizon_health_passed": true,
+      "qualified": true
+    },
+    {
+      "seed": 12308,
+      "source_physical_state_exact": true,
+      "top1_sham_exact": true,
+      "top2_proposal_numeric_maximum_residual": 0.0,
+      "top2_proposal_non_numeric_mismatch_count": 0,
+      "top2_proposal_exact_within_tolerance": true,
+      "top2_action_event_sequence_exact": true,
+      "expected_cost": {
+        "extra_references": 144,
+        "extra_coordinates": 3024,
+        "cost_units": 3168,
+        "physical_energy": 0.02475
+      },
+      "cost_count_reconstruction_exact": true,
+      "count_only_ablation_exact": true,
+      "maximum_entity_energy_debit_residual": 2.2315979003942332e-07,
+      "short_horizon_health_passed": true,
+      "qualified": true
+    },
+    {
+      "seed": 12401,
+      "source_physical_state_exact": true,
+      "top1_sham_exact": true,
+      "top2_proposal_numeric_maximum_residual": 0.0,
+      "top2_proposal_non_numeric_mismatch_count": 0,
+      "top2_proposal_exact_within_tolerance": true,
+      "top2_action_event_sequence_exact": true,
+      "expected_cost": {
+        "extra_references": 144,
+        "extra_coordinates": 3024,
+        "cost_units": 3168,
+        "physical_energy": 0.02475
+      },
+      "cost_count_reconstruction_exact": true,
+      "count_only_ablation_exact": true,
+      "maximum_entity_energy_debit_residual": 2.2315979003942332e-07,
+      "short_horizon_health_passed": true,
+      "qualified": true
+    }
+  ],
+  "cost_contract": {
+    "extra_reference_base_cost_units": 1,
+    "extra_reference_per_coordinate_cost_units": 1,
+    "objective_fact_width": 21,
+    "cost_units_per_extra_reference": 22,
+    "energy_per_cost_unit": 7.8125e-06,
+    "content_or_outcome_weighted": false,
+    "similarity_weighted": false,
+    "primary_reference_repriced": false,
+    "ordinary_entity_energy_settlement_used": true,
+    "settlement_phase": "post-objective-event-pre-death-planning"
+  },
+  "qualification_contract": {
+    "source_physical_state_exact_count": 4,
+    "top1_sham_exact_count": 4,
+    "top2_proposal_exact_count": 4,
+    "top2_action_sequence_exact_count": 4,
+    "cost_reconstruction_exact_count": 4,
+    "short_horizon_health_passed_count": 4,
+    "maximum_proposal_numeric_residual": 3.653988620982984e-07,
+    "maximum_entity_energy_debit_residual": 1.922607421874639e-06,
+    "proposal_tolerance": 1e-06,
+    "energy_debit_tolerance": 4e-06
+  },
+  "scientific_interpretation": {
+    "extra_fact_read_physical_debit_qualified_at_safe_scale": true,
+    "short_horizon_action_bridge_caused_by_cost": false,
+    "turnover_health_qualified": false,
+    "aggregation_normalization_placement_qualified": false,
+    "runtime_top2_authorized": false,
+    "multi_head_authorized": false,
+    "retention_or_persistence_authorized": false
+  },
+  "authorized_claims": [
+    "References after the primary history can be priced by operation count without reading similarity, fact content, proposal direction, target identity or outcomes.",
+    "At the frozen safe energy scale, the registered 11-tick four-source panel preserves the top-2 proposal/action sequence while settling the reconstructed debit into ordinary entity energy.",
+    "Candidate-limit one incurs no extra-history debit and remains exactly neutral relative to the disabled configuration."
+  ],
+  "forbidden_claims": [
+    "The short-horizon panel qualifies turnover health or long-run evolutionary viability.",
+    "The result selects equal-fact or equal-proposal normalization.",
+    "The result authorizes runtime top-2, multi-head recall, persistence or permanent retention.",
+    "The physical cost assigns value to any historical fact or proposal."
+  ],
+  "next_stage": "Normalization placement remains independently unresolved. Before any runtime multi-history authorization, run a separately preregistered source-health/turnover qualification using this fixed debit contract and a placement chosen without using the existing target outcomes.",
+  "assessment_sha256": "5853ee00995fa804aea0a842e6181a9e9484bdf9af89b4b8707ce089069a547f"
+}

@@ -1,0 +1,40 @@
+{
+  "schema": "se-subject-vm-sg04-multi-history-physical-cost-decision-v1",
+  "project_version": "0.193.0",
+  "task_title": "[MAIN-EXP] subject-vm: qualify multi-history physical read cost",
+  "integration_disposition": "promote",
+  "promotion_basis": [
+    "important-evidence",
+    "reusable-tooling",
+    "default-off-runtime-cost-contract"
+  ],
+  "validation_profile": "integration",
+  "study_definition": "studies/d1z_subject_vm_sg04_multi_history_physical_cost_v1/study.json",
+  "registry": "protocols/targets/subject_vm_sg04_multi_history_physical_cost_v1.json",
+  "formal_assessment_fixture": "tests/fixtures/sg04_multi_history_physical_cost.json",
+  "study_sha256": "e0a233376e013bb94d116bceffc67bc4c93327b8274fc6db46d24687808833ba",
+  "assessment_sha256": "5853ee00995fa804aea0a842e6181a9e9484bdf9af89b4b8707ce089069a547f",
+  "status": "qualified-multi-history-extra-fact-read-physical-debit-safe-scale",
+  "physical_debit_qualified_at_safe_scale": true,
+  "qualified_source_count": 4,
+  "cost_contract": {
+    "extra_reference_base_cost_units": 1,
+    "extra_reference_per_coordinate_cost_units": 1,
+    "objective_fact_width": 21,
+    "cost_units_per_extra_reference": 22,
+    "energy_per_cost_unit": 7.8125e-06,
+    "content_or_outcome_weighted": false,
+    "similarity_weighted": false,
+    "primary_reference_repriced": false,
+    "ordinary_entity_energy_settlement_used": true,
+    "settlement_phase": "post-objective-event-pre-death-planning"
+  },
+  "short_horizon_health_qualified": true,
+  "turnover_health_qualified": false,
+  "normalization_placement_qualified": false,
+  "runtime_default_candidate_limit_changed": false,
+  "runtime_multi_history_authorized": false,
+  "retention_authorized": false,
+  "next_boundary": "Normalization placement remains independently unresolved. Before any runtime multi-history authorization, run a separately preregistered source-health/turnover qualification using this fixed debit contract and a placement chosen without using the existing target outcomes.",
+  "decision_sha256": "b142112beb94b7efc4ad0805d7c5f99b031ece8bd97bc1570e7733397209a366"
+}

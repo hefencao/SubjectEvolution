@@ -5,13 +5,13 @@
 ## 当前迭代身份
 
 - 当前 main 版本：**`0.193.0`**
-- 进度类型：**`[MAIN-EXP]` SG-04 one-proposal multi-history aggregation contract**
-- Git 标题：**`[PROMOTION] subject-vm: freeze SG-04 aggregation-placement boundary`**
-- 集成处置：**`PROMOTE`**（one-proposal aggregation/cost audit 工具 + normalization placement 与物理成本缺口的重要边界；不晋升 selector）
+- 进度类型：**`[MAIN-EXP]` SG-04 multi-history Objective-Fact physical read cost**
+- Git 标题：**`[PROMOTION] subject-vm: freeze SG-04 physical-cost and turnover boundary`**
+- 集成处置：**`PROMOTE`**（默认关闭的物理成本结算工具 + 短程安全尺度资格证据；不晋升 selector 或 normalization）
 - 验证等级：**`SCOPED`**；不执行版本发布与 `RELEASE`
-- 当前冻结科学前沿：**one-proposal/one-budget 合同已资格；duplicate-primary、zero-contrast 和 runtime equal-fact 均 20/20 精确，但 equal-fact/equal-proposal 仅 2/4 source 结构稳健，且额外读取尚无物理 debit**
-- 当前完成边界：**候选数量、第二历史内容、normalization placement 与 count-only operation burden 已分离**
-- 下一项科学边界：**不得直接实现 top-2/multi-head；新工作必须在不使用本 panel 结果选型的前提下独立选择 aggregation placement，定义额外读取的物理 debit 并通过 source-health，或返回 SG-03 跨 source support**
+- 当前冻结科学前沿：**额外历史事实读取已按 22 units/reference 在普通 entity energy 中结算，四 source 的 top-1 sham、top-2 proposal/action 与成本重建通过；normalization placement 与 turnover health 仍未资格**
+- 当前完成边界：**count-only operation burden 已转换为默认关闭的实际物理 debit，并与 proposal 语义隔离**
+- 下一项科学边界：**不得直接实现 top-2/multi-head；新工作必须独立选择 aggregation placement，并使用已冻结 debit 完成长程 source-health/turnover，或返回 SG-03 跨 source support**
 
 ## 类型化任务进度树
 
