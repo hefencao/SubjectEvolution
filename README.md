@@ -17,7 +17,7 @@ v0.193.0 当前 main 在不升版本的 evidence promotion 中接受 SG-09：Sta
 - ThoughtEvent、思维链与语言研究合同：[`docs/THOUGHT_EVENT_LANGUAGE_COGNITION.md`](docs/THOUGHT_EVENT_LANGUAGE_COGNITION.md)
 - 仓库代理规则：[`AGENTS.md`](AGENTS.md)
 - 探索晋升与分级验证：[`docs/WORKFLOW_PROFILES.md`](docs/WORKFLOW_PROFILES.md)
-- Promotion patch 与完整探索历史绑定：`se-promotion-handoff pack/verify/restore`；patch 不是 commit-history transport。
+- Promotion handoff v2：`pack/verify/restore/upgrade`；默认 `restore --project .` 在当前仓库原地导入 exact promotion/exploration refs，不创建额外仓库。bundle 是权威历史载荷，patches 只作审计/重放 fallback。
 
 ## 当前科学前沿
 

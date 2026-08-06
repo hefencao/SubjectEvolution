@@ -1,30 +1,27 @@
-# POST-v0.193：Promotion 补丁与探索历史绑定
+# POST-v0.193：Promotion Handoff v2 原地恢复
 
-## 问题
+## 复现的问题
 
-单个 promotion patch 只能表达 baseline tree 到 accepted tree 的差异，不能保存原探索分支的 commit graph、原 SHA、branch ref、作者和提交消息。即使另行交付 exploration snapshot，若两者没有 manifest 和 checksum 绑定，patch 仍可能被误当成完整历史。
+v1 的 `restore` 实际语义是分别 clone promotion 与 exploration 两个仓库。该行为可以用于隔离审查，但不会在操作员正在工作的仓库中恢复原分支 refs；因此即使两个 clone 含有文件和对象，也不满足“还原当前仓库 exploration/promotion 记录”的需求。
 
 ## 决策
 
-新增 `se-promotion-handoff pack/verify/restore`。完整 promotion 交接必须包含：
+v2 将默认恢复改为原地 exact-ref import：
 
-- promotion patch；
-- promotion Git bundle；
-- 原 exploration snapshot；
-- selected exploration commits；
-- promotion commits；
-- promotion mode 与 tree relation；
-- 全部载荷 checksum。
+```bash
+se-promotion-handoff restore --handoff <handoff.zip> --project .
+```
 
-## 机器验证
+它从两个 bundle 导入对象，并以单次 `git update-ref --stdin` transaction 创建/验证 promotion、exploration 和稳定审计 refs。操作不 checkout、不移动 HEAD、不修改 index/worktree。同名 ref 冲突时在导入前失败，不静默覆盖。
 
-verifier 从 promotion bundle 中 checkout baseline，实际应用 patch，并要求 `git write-tree` 等于 manifest 中的 promotion tree；同时验证嵌套 exploration snapshot 的身份和 selected commit 顺序。restore 命令可同时恢复正式 promotion 历史和原探索历史。
+旧 clone 行为更名为 `clone-histories`。
 
-## 边界
+## 工件结构
 
-- patch 仍是必要的 tree migration artifact，但不是 history transport；
-- exploration snapshot 保存探索历史，但不保存正式 promotion commit；
-- promotion bundle 保存正式 commit，但不替代原探索 snapshot；
-- 只有 promotion handoff 将三者绑定后，才是完整晋升交接。
+v2 直接携带 promotion/exploration bundles、嵌套 exploration snapshot、promotion tree patch、两侧线性 format-patch series、自包含 Python/SH/PowerShell restore 脚本和机器可读 import plan。旧 v1 handoff 可通过 `upgrade` 转换。
 
-本轮只修改工作流与交接工具，不改变 Subject VM 科学状态，也不升级项目版本。
+## patches + Git 命令方案评估
+
+该方案适合审查和在等价 baseline 上重建新历史，但不能单独满足精确恢复：commit SHA、merge topology、签名和部分 Git 对象语义会丢失；baseline/CRLF/mode/submodule/LFS 差异也可能使重放失败。故最终采用混合方案：bundle 负责精确历史，patches 负责审计和非同一历史 fallback，checksum 绑定脚本负责安全执行。
+
+本轮只修改 Git 交接工具与治理，不改变 SG-03 科学状态，不升级项目版本。

@@ -86,11 +86,14 @@ def test_promotion_handoff_binds_patch_to_both_exact_histories(tmp_path: Path) -
     assert manifest["exploration"]["selected_commits"] == [first, exploration_head]
     assert manifest["promotion"]["commits"] == [promotion_head]
     assert manifest["tree_relation"] == "exact"
-    assert set(manifest["artifacts"]) == {
+    assert {
         "promotion_patch",
         "promotion_bundle",
+        "exploration_bundle",
         "exploration_snapshot",
-    }
+        "promotion_format_patch_series",
+        "exploration_format_patch_series",
+    } <= set(manifest["artifacts"])
 
     verified = verify_promotion_handoff(handoff)
     assert verified["patch_reconstructs_promotion_tree"] is True
@@ -221,3 +224,249 @@ def test_promotion_handoff_rejects_detached_symbolic_head(tmp_path: Path) -> Non
             tree_relation="exact",
             rationale="Detached HEAD must not become a manifest branch name.",
         )
+
+
+def test_promotion_handoff_imports_exact_refs_into_existing_repo_without_checkout(
+    tmp_path: Path,
+) -> None:
+    from se.promotion_handoff import import_promotion_handoff_refs
+
+    project = _project(tmp_path)
+    baseline = _git(project, "rev-parse", "main")
+    _git(project, "switch", "-q", "-c", "branch-exp/example")
+    (project / "first.txt").write_text("first\n")
+    _git(project, "add", "-A")
+    _git(project, "commit", "-q", "-m", "first exploration")
+    first = _git(project, "rev-parse", "HEAD")
+    (project / "second.txt").write_text("second\n")
+    _git(project, "add", "-A")
+    _git(project, "commit", "-q", "-m", "second exploration")
+    exploration_head = _git(project, "rev-parse", "HEAD")
+    snapshot = tmp_path / "exploration.zip"
+    build_snapshot(project, snapshot, baseline_ref="main")
+
+    _git(project, "switch", "-q", "main")
+    _git(project, "switch", "-q", "-c", "promote/example")
+    _git(project, "merge", "--squash", "branch-exp/example")
+    _git(project, "commit", "-q", "-m", "promotion")
+    promotion_head = _git(project, "rev-parse", "HEAD")
+    handoff = tmp_path / "handoff.zip"
+    package_promotion_handoff(
+        project,
+        handoff,
+        baseline_ref=baseline,
+        promotion_ref="promote/example",
+        exploration_snapshot=snapshot,
+        selected_commits=[first, exploration_head],
+        promotion_mode="squash-selected",
+        tree_relation="exact",
+        rationale="exact in-place restore",
+    )
+
+    # A receiver has only the baseline/current main history and no restored refs.
+    receiver = tmp_path / "receiver"
+    _git(tmp_path, "clone", "-q", str(project), str(receiver))
+    _git(receiver, "switch", "-q", "--detach", baseline)
+    _git(receiver, "branch", "-f", "main", baseline)
+    for branch in ("promote/example", "branch-exp/example"):
+        subprocess.run(
+            ("git", "branch", "-D", branch),
+            cwd=receiver,
+            check=False,
+            capture_output=True,
+            text=True,
+        )
+    _git(receiver, "switch", "-q", "main")
+    head_before = _git(receiver, "rev-parse", "HEAD")
+    status_before = _git(receiver, "status", "--porcelain", "--untracked-files=all")
+
+    dry = import_promotion_handoff_refs(handoff, receiver, dry_run=True)
+    assert dry["passed"] is True
+    assert dry["new_repositories_created"] is False
+    assert not (tmp_path / "promotion-restore").exists()
+
+    restored = import_promotion_handoff_refs(handoff, receiver)
+    assert restored["passed"] is True
+    assert restored["head_moved"] is False
+    assert restored["worktree_changed"] is False
+    assert restored["new_repositories_created"] is False
+    assert _git(receiver, "rev-parse", "HEAD") == head_before
+    assert _git(receiver, "branch", "--show-current") == "main"
+    assert _git(receiver, "status", "--porcelain", "--untracked-files=all") == status_before
+    assert _git(receiver, "rev-parse", "promote/example") == promotion_head
+    assert _git(receiver, "rev-parse", "branch-exp/example") == exploration_head
+    assert _git(receiver, "log", "--format=%H", "--reverse", f"{baseline}..branch-exp/example").splitlines() == [first, exploration_head]
+    metadata = Path(restored["metadata_dir"])
+    assert (metadata / "PROMOTION_HANDOFF.json").is_file()
+    assert (metadata / "IMPORT_REPORT.json").is_file()
+
+
+def test_promotion_handoff_import_rejects_conflicting_ref_atomically(
+    tmp_path: Path,
+) -> None:
+    from se.promotion_handoff import import_promotion_handoff_refs
+
+    project = _project(tmp_path)
+    baseline = _git(project, "rev-parse", "main")
+    _git(project, "switch", "-q", "-c", "branch-exp/example")
+    (project / "change.txt").write_text("exploration\n")
+    _git(project, "add", "-A")
+    _git(project, "commit", "-q", "-m", "exploration")
+    selected = _git(project, "rev-parse", "HEAD")
+    snapshot = tmp_path / "exploration.zip"
+    build_snapshot(project, snapshot, baseline_ref="main")
+    _git(project, "switch", "-q", "main")
+    _git(project, "switch", "-q", "-c", "promote/example")
+    _git(project, "merge", "--squash", "branch-exp/example")
+    _git(project, "commit", "-q", "-m", "promotion")
+    handoff = tmp_path / "handoff.zip"
+    package_promotion_handoff(
+        project,
+        handoff,
+        baseline_ref=baseline,
+        promotion_ref="promote/example",
+        exploration_snapshot=snapshot,
+        selected_commits=[selected],
+        promotion_mode="squash-selected",
+        tree_relation="exact",
+        rationale="conflict test",
+    )
+
+    receiver = _project(tmp_path / "receiver-root")
+    conflicting = _git(receiver, "rev-parse", "HEAD")
+    _git(receiver, "branch", "promote/example", conflicting)
+    with pytest.raises(RuntimeError, match="ref conflicts"):
+        import_promotion_handoff_refs(handoff, receiver)
+    assert _git(receiver, "rev-parse", "promote/example") == conflicting
+    result = subprocess.run(
+        ("git", "show-ref", "--verify", "--quiet", "refs/heads/branch-exp/example"),
+        cwd=receiver,
+        check=False,
+    )
+    assert result.returncode != 0
+
+
+def test_promotion_handoff_v2_contains_direct_bundles_patches_and_scripts(
+    tmp_path: Path,
+) -> None:
+    project = _project(tmp_path)
+    baseline = _git(project, "rev-parse", "main")
+    _git(project, "switch", "-q", "-c", "branch-exp/example")
+    (project / "one.txt").write_text("one\n")
+    _git(project, "add", "-A")
+    _git(project, "commit", "-q", "-m", "one")
+    selected = _git(project, "rev-parse", "HEAD")
+    snapshot = tmp_path / "exploration.zip"
+    build_snapshot(project, snapshot, baseline_ref="main")
+    _git(project, "switch", "-q", "main")
+    _git(project, "switch", "-q", "-c", "promote/example")
+    _git(project, "merge", "--squash", "branch-exp/example")
+    _git(project, "commit", "-q", "-m", "promotion")
+    handoff = tmp_path / "handoff.zip"
+    package_promotion_handoff(
+        project,
+        handoff,
+        baseline_ref=baseline,
+        promotion_ref="promote/example",
+        exploration_snapshot=snapshot,
+        selected_commits=[selected],
+        promotion_mode="squash-selected",
+        tree_relation="exact",
+        rationale="v2 artifacts",
+    )
+    manifest = _manifest(handoff)
+    assert manifest["schema"] == "se-promotion-handoff-v2"
+    assert manifest["restore_contract"]["default_mode"] == "import-exact-refs-into-existing-repository"
+    assert manifest["restore_contract"]["creates_new_repositories"] is False
+    assert "exploration_bundle" in manifest["artifacts"]
+    assert manifest["artifacts"]["promotion_format_patch_series"]["available"] is True
+    assert manifest["artifacts"]["exploration_format_patch_series"]["available"] is True
+    with zipfile.ZipFile(handoff) as archive:
+        names = archive.namelist()
+        assert any(name.endswith("/artifacts/exploration.bundle") for name in names)
+        assert any(name.endswith("/commands/restore_refs.py") for name in names)
+        assert any(name.endswith("/commands/restore_refs.sh") for name in names)
+        assert any(name.endswith("/commands/restore_refs.ps1") for name in names)
+        assert any(name.endswith("/commands/IMPORT_PLAN.json") for name in names)
+        assert any("/patches/promotion/" in name for name in names)
+        assert any("/patches/exploration/" in name for name in names)
+        assert any(name.endswith("/PATCH_REPLAY_LIMITATIONS.md") for name in names)
+
+
+def test_upgrade_v1_handoff_to_v2_and_run_extracted_restore_script(
+    tmp_path: Path,
+) -> None:
+    from se.promotion_handoff import upgrade_promotion_handoff
+
+    project = _project(tmp_path)
+    baseline = _git(project, "rev-parse", "main")
+    _git(project, "switch", "-q", "-c", "branch-exp/example")
+    (project / "one.txt").write_text("one\n")
+    _git(project, "add", "-A")
+    _git(project, "commit", "-q", "-m", "one")
+    selected = _git(project, "rev-parse", "HEAD")
+    snapshot = tmp_path / "exploration.zip"
+    build_snapshot(project, snapshot, baseline_ref="main")
+    _git(project, "switch", "-q", "main")
+    _git(project, "switch", "-q", "-c", "promote/example")
+    _git(project, "merge", "--squash", "branch-exp/example")
+    _git(project, "commit", "-q", "-m", "promotion")
+    promotion = _git(project, "rev-parse", "HEAD")
+    v2 = tmp_path / "v2.zip"
+    package_promotion_handoff(
+        project,
+        v2,
+        baseline_ref=baseline,
+        promotion_ref="promote/example",
+        exploration_snapshot=snapshot,
+        selected_commits=[selected],
+        promotion_mode="squash-selected",
+        tree_relation="exact",
+        rationale="create v2",
+    )
+    # Downgrade the manifest/artifact layout to the legacy shape for upgrade testing.
+    legacy = tmp_path / "legacy.zip"
+    with zipfile.ZipFile(v2) as src, zipfile.ZipFile(legacy, "w", zipfile.ZIP_DEFLATED) as dst:
+        manifest_member = next(name for name in src.namelist() if name.endswith("/PROMOTION_HANDOFF.json"))
+        root = manifest_member.rsplit("/", 1)[0]
+        manifest = json.loads(src.read(manifest_member))
+        manifest["schema"] = "se-promotion-handoff-v1"
+        manifest.pop("handoff_id", None)
+        manifest.pop("restore_contract", None)
+        manifest.pop("generated_commands", None)
+        manifest["artifacts"].pop("exploration_bundle", None)
+        manifest["artifacts"].pop("promotion_format_patch_series", None)
+        manifest["artifacts"].pop("exploration_format_patch_series", None)
+        for name in src.namelist():
+            if name == manifest_member:
+                dst.writestr(name, json.dumps(manifest, indent=2))
+            elif "/commands/" in name or "/patches/" in name or name.endswith("/PATCH_REPLAY_LIMITATIONS.md"):
+                continue
+            elif name.endswith("/artifacts/exploration.bundle"):
+                continue
+            else:
+                dst.writestr(name, src.read(name))
+
+    upgraded = tmp_path / "upgraded.zip"
+    report = upgrade_promotion_handoff(legacy, upgraded)
+    assert report["passed"] is True
+    assert _manifest(upgraded)["schema"] == "se-promotion-handoff-v2"
+
+    extracted = tmp_path / "extracted"
+    with zipfile.ZipFile(upgraded) as archive:
+        archive.extractall(extracted)
+    root = next(path for path in extracted.iterdir() if path.is_dir())
+    receiver = _project(tmp_path / "receiver-root")
+    subprocess.run(
+        (
+            "python",
+            str(root / "commands" / "restore_refs.py"),
+            "--project",
+            str(receiver),
+        ),
+        check=True,
+        capture_output=True,
+        text=True,
+    )
+    assert _git(receiver, "rev-parse", "promote/example") == promotion
+    assert _git(receiver, "rev-parse", "branch-exp/example") == selected

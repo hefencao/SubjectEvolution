@@ -67,7 +67,8 @@ def test_agents_enforces_git_title_branch_and_document_placement() -> None:
     assert "不得整体合并探索分支" in text
     assert "se-workspace exploration-record" in text
     assert "package_exploration_snapshot.py" in text
-    assert "最终回复必须同时给出可直接执行的 `verify` 与双仓库 `restore` 命令" in text
+    assert "最终回复必须给出可直接执行的 `verify` 与当前仓库原地 `restore --project .` 命令" in text
+    assert "clone-histories" in text
     assert "se-workspace path patch" in text
     assert "se-study config --set-patch-dir" not in text
     assert "\nPATCH_DIR=" not in text
@@ -112,8 +113,11 @@ def test_exploration_is_held_outside_main_until_explicit_promotion() -> None:
     assert "promotion.patch" in governance
     assert "promotion.bundle" in governance
     assert "se-promotion-handoff verify" in governance
-    assert "se-promotion-handoff verify --handoff <file>" in governance
-    assert "双仓库" in governance or "同时恢复 promotion 与 exploration" in governance
+    assert "se-promotion-handoff restore" in governance
+    assert "--project ." in governance
+    assert "clone-histories" in governance
+    assert "git update-ref --stdin" in governance
+    assert "PATCH_REPLAY_LIMITATIONS.md" in governance
     assert "main 版本只在 `PROMOTE` 后更新" in profiles
     assert "snapshot 不是 release" in governance
 

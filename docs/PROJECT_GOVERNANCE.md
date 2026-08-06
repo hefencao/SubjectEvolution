@@ -233,58 +233,76 @@ release project archive 与 exploration snapshot 不是同一种工件：
 
 因此 release archive 中没有 `.git` 是正常且必要的：不得把本地 remote、reflog、对象垃圾、凭据配置和操作员历史打进发布包。但该 archive 必须写入 `PROJECT_ARCHIVE_HANDOFF.json`，明确声明它不是 branch-history transport。
 
-### 13.5 Promotion patch 与完整历史绑定
+### 13.5 Promotion patch、精确 refs 与完整历史绑定
 
-`git diff`/patch 天生只保存 tree delta，不能保存 branch ref、commit graph、原 commit SHA、作者和提交消息。凡 promotion 来源于探索分支，patch 不得单独作为完整交付；必须生成 promotion handoff：
+`git diff`/patch 天生只保存 tree delta，不能保存 branch ref、commit graph、原 commit SHA、作者、签名和 merge topology。凡 promotion 来源于探索分支，patch 不得单独作为完整交付；必须生成 promotion handoff v2。
 
-每轮交付 promotion handoff 时，聊天中的交付说明必须给出：
-
-1. `se-promotion-handoff verify --handoff <file>`；
-2. 同时恢复 promotion 与 exploration 两侧历史的 `restore` 命令；
-3. 直接恢复原 exploration snapshot 的命令。
-
-若上一轮遗漏，下一轮必须补齐。命令是交付合同的一部分，不能只依赖 README 或文件内 manifest。
-
-```text
-promotion-handoff.zip
-├── PROMOTION_HANDOFF.json
-├── artifacts/promotion.patch
-├── artifacts/promotion.bundle
-├── artifacts/exploration_snapshot.zip
-└── VERIFY.md
-```
-
-其中：
-
-- `promotion.patch` 只负责 baseline tree → accepted promotion tree；
-- `promotion.bundle` 保存正式 promotion commit 的原 SHA 与提交边界；
-- `exploration_snapshot.zip` 保存原探索 branch、完整 commit graph 与原 SHA；
-- `PROMOTION_HANDOFF.json` 绑定 selected exploration commits、promotion commits、两侧 tree、promotion mode、tree relation 和全部 checksum。
-
-标准命令：
+默认恢复语义是**向当前仓库原地导入 refs**，而不是克隆两个新仓库：
 
 ```bash
-se-promotion-handoff pack \
-  --project . \
-  --baseline-ref <main-baseline> \
-  --promotion-ref main \
-  --exploration-snapshot <snapshot.zip> \
-  --selected-commit <sha-1> \
-  --selected-commit <sha-2> \
-  --promotion-mode squash-selected \
-  --tree-relation exact \
-  --rationale "accepted evidence/tooling" \
-  --output <promotion-handoff.zip>
-
 se-promotion-handoff verify --handoff <promotion-handoff.zip>
-
 se-promotion-handoff restore \
+  --handoff <promotion-handoff.zip> \
+  --project .
+```
+
+恢复后必须同时存在：
+
+- `refs/heads/<promotion-branch>` → 原 promotion commit；
+- `refs/heads/<exploration-branch>` → 原 exploration HEAD；
+- `refs/se/handoffs/<handoff-id>/{baseline,promotion,exploration}` → 稳定审计 refs。
+
+该操作只运行 `git bundle unbundle` 与原子 `git update-ref --stdin`：不得 checkout、移动 `HEAD`、改变当前分支、index 或工作树。同名 ref 已指向同一 SHA 时幂等；指向不同 SHA 时整体失败，禁止静默覆盖。
+
+只有明确需要两个隔离审查目录时，才允许：
+
+```bash
+se-promotion-handoff clone-histories \
   --handoff <promotion-handoff.zip> \
   --promotion-clone-to <promotion-repo> \
   --exploration-clone-to <exploration-repo>
 ```
 
-verifier 必须从内嵌 promotion bundle checkout baseline，实际应用 patch，并比较重建 tree；同时验证嵌套 exploration snapshot 的 commit graph、selected commit 顺序和 checksum。只有该完整 handoff 可称为 promotion history handoff。单独 patch 只能称为 tree migration artifact。
+`clone-histories` 不是默认 restore，也不能用两个新目录代替当前仓库的分支记录。
+
+```text
+promotion-handoff-v2.zip
+├── PROMOTION_HANDOFF.json
+├── artifacts/
+│   ├── promotion.patch
+│   ├── promotion.bundle
+│   ├── exploration.bundle
+│   └── exploration_snapshot.zip
+├── patches/
+│   ├── promotion/*.patch       # 仅线性历史
+│   └── exploration/*.patch     # 仅线性历史
+├── commands/
+│   ├── restore_refs.py
+│   ├── restore_refs.sh
+│   ├── restore_refs.ps1
+│   ├── IMPORT_PLAN.json
+│   └── GIT_COMMANDS.md
+├── PATCH_REPLAY_LIMITATIONS.md
+└── VERIFY.md
+```
+
+其中 bundle 是精确历史的权威载荷；format-patch 和 binary patch 只是审计/回退载荷。patch 重放存在以下限制：
+
+- 重建 commit SHA 会变化；
+- merge topology、GPG 签名、reflog 与不可达对象不会保留；
+- baseline 漂移、CRLF、文件 mode、submodule/LFS 和 binary conflict 可能导致失败或不同 tree；
+- patch 应用会修改工作树，而 bundle ref import 不会；
+- shell/PowerShell 命令存在平台和引用差异，必须由 checksum 绑定的脚本执行，不能手工省略冲突检查。
+
+旧 v1 handoff 可升级：
+
+```bash
+se-promotion-handoff upgrade \
+  --handoff <old-v1-handoff.zip> \
+  --output <new-v2-handoff.zip>
+```
+
+每轮最终说明必须至少给出 `verify` 与原地 `restore --project .` 命令；若用户明确要求隔离审查，再附 `clone-histories`。只有完整 handoff 可称为 promotion history handoff；单独 patch 只能称为 tree migration artifact。
 
 portable exploration snapshot 必须包含：
 

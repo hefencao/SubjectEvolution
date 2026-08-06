@@ -1,12 +1,36 @@
 schema = "se-study-workflow-v1"
 study_id = "d1z_subject_vm_sg03_bounded_temporary_retention_v1"
+title = "SG-03 bounded temporary-retention evidence qualification"
 integration_disposition = "hold"
 validation_profile = "scoped"
 
-[[steps]]
-name = "run-study"
-command = "PYTHONPATH=src python -m se.experiments.subject_vm_sg03_bounded_temporary_retention --context-registry studies/d1z_subject_vm_sg03_bounded_temporary_retention_v1/context_registry.json --output <RESULT_DIR>/study --max-workers 3 --overwrite"
+[parameters.context_registry]
+type = "path"
+default = "{study_dir}/context_registry.json"
+description = "Frozen SG-03 categorical re-encounter registry."
 
-[[steps]]
-name = "assess"
-command = "PYTHONPATH=src python -m se.analysis.subject_vm_sg03_bounded_temporary_retention --study-report <RESULT_DIR>/study/study_report.json --context-registry studies/d1z_subject_vm_sg03_bounded_temporary_retention_v1/context_registry.json --output <RESULT_DIR>/assessment/sg03_bounded_temporary_retention.json --dossier-output <RESULT_DIR>/assessment/evidence_dossier.json --summary-output <RESULT_DIR>/assessment/summary.md"
+[parameters.backend]
+type = "choice"
+default = "cpu"
+choices = ["cpu", "auto"]
+description = "Execution backend."
+
+[parameters.max_workers]
+type = "int"
+default = 3
+minimum = 1
+maximum = 8
+description = "Maximum parallel source workers."
+
+[parameters.analysis_root]
+type = "path"
+default = "analyses/d1z_subject_vm_sg03_bounded_temporary_retention_v1/final"
+description = "Project-external or ignored formal result root."
+
+[steps.run-study]
+description = "Run the frozen three-source, 24-tick bounded temporary-retention panel."
+command = ["python", "-m", "se.experiments.subject_vm_sg03_bounded_temporary_retention", "--context-registry", "{context_registry}", "--output", "{analysis_root}/study", "--backend", "{backend}", "--max-workers", "{max_workers}", "--overwrite"]
+
+[steps.assess]
+description = "Assess the three-state retention contract without scalarizing Objective-Fact coordinates."
+command = ["python", "-m", "se.analysis.subject_vm_sg03_bounded_temporary_retention", "--study-report", "{analysis_root}/study/study_report.json", "--context-registry", "{context_registry}", "--output", "{analysis_root}/assessment/sg03_bounded_temporary_retention.json", "--dossier-output", "{analysis_root}/assessment/evidence_dossier.json", "--summary-output", "{analysis_root}/assessment/summary.md"]

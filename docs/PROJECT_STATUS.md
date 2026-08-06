@@ -4,14 +4,14 @@
 
 ## 当前迭代身份
 
-- 当前 main 版本：**`0.193.0`**（SG-03 有界临时重遇证据作为未升版本的 accepted evidence 进入 main）
-- 进度类型：**`[MAIN-EXP]` bounded temporary retention evidence qualification**
-- 晋升标题：**`[PROMOTION] subject-vm: freeze SG-03 natural re-encounter absence`**
-- 集成处置：**`PROMOTE`**（重要负证据 + 可复用重遇审计 + observer 只读性修复）
-- 验证等级：**`SCOPED`**；不执行版本发布与 `RELEASE`
-- 当前冻结科学前沿：**SG-03 三态合同仍为 `UNRESOLVED`；24-tick 连续自然轨迹中 3/3 source 均无注册 matched-context 重遇**
-- 当前完成边界：**3/3 source 的 observer、source context、control/live proposal、rollback 与 disjoint-history control 完整；matched 与 post-rollback re-encounter 均为 0/3**
-- 下一项科学边界：**不得在本协议中延长 horizon 或放宽 context；未来 SG-03 必须独立预注册 encounter-generating 环境/输入日程，否则转回 SG-04 addressing 通用性**
+- 当前 main 版本：**`0.193.0`**
+- 进度类型：**`[ENGINEERING]` promotion handoff 原地 exact-ref restore**
+- Git 标题：**`[ENGINEERING] workflow: restore handoff refs in place`**
+- 集成处置：**`PROMOTE`**（真实交付缺陷修复 + 可复用 Git 恢复工具）
+- 验证等级：**`INTEGRATION`**；不执行版本发布与 `RELEASE`
+- 当前冻结科学前沿：**SG-03 bounded temporary re-encounter 仍为 `UNRESOLVED`；科学状态不变**
+- 当前完成边界：**handoff 默认恢复将 promotion/exploration refs 导入现有仓库；旧双 clone 行为降为显式隔离审查模式**
+- 下一项科学边界：**仍需独立预注册 encounter-generating 环境/输入日程，或转回 SG-04 addressing 通用性**
 
 ## 类型化任务进度树
 
@@ -52,7 +52,8 @@ SubjectEvolution
 │   ├── [DONE] lineage/state/common-support 精确分解恒等式
 │   ├── [DONE] `se-validate` 六级验证计划与机器可读报告
 │   ├── [DONE] 项目外 exploration record 与非 release branch snapshot
-│   └── [DONE] self-contained Git bundle、patch series 与原 commit SHA 恢复
+│   ├── [DONE] self-contained Git bundle、patch series 与原 commit SHA 恢复
+│   └── [DONE] promotion handoff v2 原地 exact-ref restore、冲突原子拒绝与 v1 upgrade
 └── [DOC-GOV] 文档治理
     ├── [DONE] T28 全面板失败边界与 T29 draw-margin 审计授权冻结
     ├── [DONE] T29 方向特异性失败与当前 donor route 关闭
