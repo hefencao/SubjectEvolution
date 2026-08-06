@@ -1,7 +1,7 @@
 {
   "schema": "se-subject-graph-vm-contract-v1",
   "contract_id": "partitioned-subject-graph-vm-v1",
-  "status": "stage-3c42-frozen-sg09-fixed-bootstrap-proposal-chain-resolved",
+  "status": "sg03-value-free-retention-contract-qualified-current-evidence-unresolved",
   "project_version": "0.193.0",
   "principle": "The runtime may prescribe a general cognitive architecture and causal phase order, but must not prescribe concrete cognitive contents, subjective valence, social concepts or role conclusions.",
   "graph_model": {
@@ -82,7 +82,7 @@
     "d1x_d1y": "rejected-as-primary-subject-model-retained-as-fixed-cognition-baseline",
     "trust_group_graph": "legacy-observational-structure-not-subject-vm"
   },
-  "current_stage": "sg09-fixed-bootstrap-proposal-chain-resolved",
+  "current_stage": "sg03-value-free-retention-contract-qualified",
   "stage_2_contract": {
     "decision_file": "protocols/decisions/subject_graph_vm_activation_v1.json",
     "input_port_schema": "objective-entity-input-ports-v1",
@@ -1021,7 +1021,7 @@
   "thought_event_language_design_contract": {
     "status": "sg09-fixed-bootstrap-proposal-chain-resolved-no-automatic-retention",
     "authoritative_document": "docs/THOUGHT_EVENT_LANGUAGE_COGNITION.md",
-    "next_implementation_stage": "RETHINK-after-SG09-bootstrap-generalization-or-value-free-retention-contract",
+    "next_implementation_stage": "MAIN-EXP-SG03-bounded-retention-evidence-qualification-reencounter-protocol",
     "single_thought_representation": true,
     "short_and_long_memory_differ_only_by_lifecycle_index_cost": true,
     "rethink_action_authorized": false,
@@ -1312,7 +1312,19 @@
     "sg09_raw_delta_sign_flip_count": 2,
     "sg09_fixed_bootstrap_chain_resolved": true,
     "sg09_evolved_addressing_generalization_authorized": false,
-    "sg09_retention_authorized": false
+    "sg09_retention_authorized": false,
+    "sg03_value_free_retention_contract_completed": true,
+    "sg03_panel_outcome": "UNRESOLVED",
+    "sg03_source_count": 4,
+    "sg03_keep_eligible_source_count": 0,
+    "sg03_unresolved_source_count": 4,
+    "sg03_revert_required_source_count": 0,
+    "sg03_matched_context_reencounter_registered": false,
+    "sg03_post_rollback_reencounter_registered": false,
+    "sg03_disjoint_context_control_registered": false,
+    "sg03_bounded_retention_evidence_qualification_authorized": true,
+    "sg03_automatic_keep_or_revert_authorized": false,
+    "sg03_permanent_retention_authorized": false
   },
   "thought_event_t1_contract": {
     "decision_protocol": "protocols/decisions/subject_vm_thought_event_t1_v1.json",
@@ -2257,7 +2269,7 @@
     "automatic_t30_intervention_authorized": false,
     "natural_selection_claim_authorized": false
   },
-  "next_implementation_stage": "RETHINK-after-SG09-bootstrap-generalization-or-value-free-retention-contract",
+  "next_implementation_stage": "MAIN-EXP-SG03-bounded-retention-evidence-qualification-reencounter-protocol",
   "sg09_proposal_formation_contract": {
     "decision_protocol": "protocols/decisions/subject_vm_sg09_proposal_formation_v1.json",
     "target_registry": "protocols/targets/subject_vm_sg09_proposal_formation_targets_v1.json",
@@ -2278,6 +2290,26 @@
     "evolved_addressing_generalization_authorized": false,
     "permanent_retention_authorized": false,
     "automatic_stage3c43_authorized": false,
+    "value_or_fitness_claim_authorized": false
+  },
+  "sg03_value_free_retention_contract": {
+    "decision_protocol": "protocols/decisions/subject_vm_sg03_value_free_retention_contract_v1.json",
+    "formal_assessment_fixture": "tests/fixtures/sg03_value_free_retention_contract.json",
+    "dossier_sha256": "3b03187e58f75b3772d7e0b2de0a6f26389672f938060d2f9cc3288d13cf7dd3",
+    "assessment_sha256": "1d99ffbf0e667d0fa9cc9d6b26f669ca50978cea2ca4a9cc58459ec2a4f61f7d",
+    "source_count": 4,
+    "panel_outcome": "UNRESOLVED",
+    "qualified_source_count": 0,
+    "unresolved_source_count": 4,
+    "failed_source_count": 0,
+    "objective_fact_scalarization_used": false,
+    "coordinate_value_labels_used": false,
+    "matched_context_reencounter_registered": false,
+    "post_rollback_reencounter_registered": false,
+    "disjoint_context_control_registered": false,
+    "automatic_keep_or_revert_authorized": false,
+    "permanent_retention_authorized": false,
+    "bounded_retention_evidence_qualification_authorized": true,
     "value_or_fitness_claim_authorized": false
   }
 }

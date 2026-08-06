@@ -8,7 +8,7 @@
 
 | ID | 类型 | 状态 | 问题 | 当前证据边界 |
 |---|---|---|---|---|
-| SG-03 | 证据语义 | OPEN | 不引入固定价值函数时，逐组件 Objective-Fact 能否支持 retention 决策？ | 在建立非标量决策合同前不授权 retention study。 |
+| SG-03 | 证据语义 | NARROWED | 非标量 retention 证据合同已建立；matched-context、rollback 后再遇与 disjoint-context controls 能否使 temporary write 达到 `KEEP_ELIGIBLE`？ | 当前 SG-09/Stage 3C-42 panel 为 `UNRESOLVED`；只授权另立有限、临时、可回滚的证据资格实验，不授权默认 keep 或永久 retention。 |
 | SG-04 | Bootstrap 通用性 | PARKED | 哪些结果依赖 normalized-dot/latest/top-1 bootstrap addressing？ | 当前 Stage 3C 执行链已冻结；后续比较必须与新的思维链能力分离。 |
 | SG-05 | 持续性 | BLOCKED | 临时 graph-parameter 效应能否在独立论证的决策规则下持续？ | 需要可复现下游证据和单独 keep/revert 合同。 |
 | SG-06 | Topology evolution | BLOCKED | topology、readout 和 addressing 能否演化而不退化为不可诊断搜索？ | 需要成本、development、inheritance、neutralization 和健康 source 资格。 |
@@ -21,7 +21,15 @@
 | ENV-02 | 人口结构 | OPEN | source checkpoint 是否足以支持演化解释，而不仅是短程机制诊断？ | 需要 population、descendant、generation depth、founder replacement 与 checkpoint stability gate。 |
 | SOC-01 | 身份 | BLOCKED | 实体死亡后，延迟 partner evidence 如何继续存在而不附着到回收行？ | 需要历史 subject identity 以及 retention、inheritance、eviction 语义。 |
 
-## 3. SG-10：思维链与记忆连续性
+## 3. SG-03：value-free retention 证据合同
+
+SG-03 使用三态合同：`KEEP_ELIGIBLE / REVERT_REQUIRED / UNRESOLVED`。合同只评价 provenance、boundedness、rollback、component-attributed expression、registered recurrence 与 context isolation；不对 Objective-Fact 坐标赋正负价值，也不进行标量加权。
+
+对 SG-09 与 Stage 3C-42 冻结证据的离线审计中，4/4 source 的 proposal 与 bounded-write integrity 通过，但没有预注册 matched-context re-encounter、rollback 后再遇或 disjoint-context retention control。因此当前结果为 `UNRESOLVED`：既不授权 keep，也不要求 revert。
+
+`KEEP_ELIGIBLE` 即使未来通过，也只允许另立 bounded temporary persistence qualification；永久 retention、继承、learned value 与自然选择仍受阻塞。
+
+## 4. SG-10：思维链与记忆连续性
 
 T1～T7 已建立统一 arena、latest-prior recall、延迟恢复、图中介变换、跨 coordinate 组合和两代重组合。T8 在不增加读取机制的前提下连续执行八代 fixed-graph processing：前四代持续加入新 observation，后四代关闭新输入，并比较 history gate 0.5、1.0、1.5。
 
@@ -41,7 +49,7 @@ T24 已进一步区分 beginning-of-tick eligibility 与 pre-step resource metab
 
 T25 已注册决定策略概率的全部精确 policy-time 输入，并仅在 actual exact lineage-state overlap 上尝试共同随机数 replay。六个 source 的 12 个 phenotype 组均无 exact policy-state 或 lineage-state overlap，matched exposure 下界为 `0`。因此 T24 的 coarse common support 被明确限制为描述性分层；不得通过量化、近邻或插补制造 exact overlap。T26 只允许对 exclusive-support state 做预注册 intervention，继续不授权自然选择、适应度、认知意图、multi-head、retention 或语言。
 
-## 4. LANG-01～04：语言、指称与跨世界结构
+## 5. LANG-01～04：语言、指称与跨世界结构
 
 语言研究必须从共享 signal convention、对象指称、组合结构和内部认知复用四层逐级资格化。一个沿“花盆—高价值路径”形成的 signal 可能只表示路线、安全、跟随发送者或固定动作，不能直接命名为“花盆”。对象、关系、状态、位置、发送者和结果必须独立变化，并在未见组合中验证。
 
@@ -56,15 +64,15 @@ T25 已注册决定策略概率的全部精确 policy-time 输入，并仅在 ac
 
 外部反向干预只能通过与原生主体相同的 SignalEvent channel 完成，并需要来源替换、token 替换、顺序打乱、对象/状态拆分和新位置等反事实。完整设计约束见 `docs/THOUGHT_EVENT_LANGUAGE_COGNITION.md`。
 
-## 5. Objective-Fact 不是价值
+## 6. Objective-Fact 不是价值
 
 post-commit Objective-Fact 没有内置正负含义。分析不得使用未声明权重求和，不得挑选看起来有利的坐标，也不得根据方向混合的组件授权 keep/revert。
 
-## 6. 不属于本文档的内容
+## 7. 不属于本文档的内容
 
 GPU 可用性、测试发现、source fingerprint、console-entry metadata、打包、patch replay、archive pruning、文件权限和 Git 命令格式属于工程或交付问题。
 
-## 7. 更新规则
+## 8. 更新规则
 
 暂定观察保留在分析产物或当前迭代记录中。验证后的结果只进入 `docs/results/` 一次；只有未解决问题被新增、实质收窄、阻塞或暂停时才更新本注册表。
 

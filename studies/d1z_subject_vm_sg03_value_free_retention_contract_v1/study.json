@@ -1,0 +1,23 @@
+{
+  "schema": "se-study-definition-v1",
+  "study_id": "d1z_subject_vm_sg03_value_free_retention_contract_v1",
+  "title": "Subject VM SG-03 value-free retention evidence contract",
+  "status": "formal-offline-contract-qualification",
+  "scientific_stage": "subject-vm-sg03-value-free-retention-contract",
+  "integration_disposition": "hold",
+  "validation_profile": "scoped",
+  "authorization": {
+    "runtime_hook": false,
+    "runtime_semantics_change": false,
+    "graph_state_write": false,
+    "permanent_retention": false,
+    "automatic_keep_or_revert": false,
+    "objective_fact_scalarization": false,
+    "coordinate_value_labels": false,
+    "minimum_independent_source_count": 3,
+    "minimum_matched_context_reencounters_per_qualified_source": 2,
+    "minimum_post_rollback_reencounters_per_qualified_source": 1,
+    "minimum_disjoint_context_controls_per_qualified_source": 1,
+    "minimum_qualified_source_count": 3
+  }
+}

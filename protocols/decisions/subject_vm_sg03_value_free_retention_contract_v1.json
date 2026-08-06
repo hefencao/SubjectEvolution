@@ -1,0 +1,40 @@
+{
+  "schema": "se-subject-vm-sg03-value-free-retention-decision-v1",
+  "project_version": "0.193.0",
+  "task_title": "[MAIN-EXP] subject-vm: qualify value-free retention evidence contract",
+  "question": "Can retention evidence be evaluated without scalarizing Objective-Fact coordinates or assigning engine-defined positive value?",
+  "decision_space": [
+    "KEEP_ELIGIBLE",
+    "REVERT_REQUIRED",
+    "UNRESOLVED"
+  ],
+  "contract": {
+    "minimum_independent_source_count": 3,
+    "minimum_matched_context_reencounters_per_qualified_source": 2,
+    "minimum_post_rollback_reencounters_per_qualified_source": 1,
+    "minimum_disjoint_context_controls_per_qualified_source": 1,
+    "minimum_qualified_source_count": 3,
+    "objective_fact_scalarization_allowed": false,
+    "coordinate_value_labels_allowed": false,
+    "result_adaptive_thresholds_allowed": false,
+    "missing_evidence_defaults_to_keep": false,
+    "keep_eligible_semantics": "authorizes only a separate bounded persistence qualification study"
+  },
+  "keep_eligible_boundary": "Authorizes only a separate bounded persistence qualification study; it does not apply, inherit, or permanently retain a write.",
+  "revert_required_boundary": "Reserved for explicit provenance, boundedness, rollback, target-isolation, numerical-integrity, scalarization, or coordinate-value failure.",
+  "unresolved_boundary": "Missing recurrence or context evidence remains unresolved and never defaults to keep.",
+  "current_evidence_inputs": {
+    "sg09_study_sha256": "4612e17fb3e43ca87b95ccddbf9a822052081efed8ab504a207cffb8a21e103b",
+    "sg09_assessment_sha256": "359fca18531682e0ab34c0f1e78968d5c6b3200023be3c1fa7291ea8ef7fd42f",
+    "stage3c42_study_sha256": "46e470b8f3db4b0e78ce10ad95b84d449ba845e6d598f914b9374d591ed43056",
+    "stage3c42_assessment_sha256": "b9b4962b391bf92b26f02d91c5952eb9e8a38fe944782a1358749b09320e49e7",
+    "sg09_target_registry_sha256": "936d758327d9eb228d442123af96748afeda38b2da0dc5581ee57692b1a1968f"
+  },
+  "current_panel_outcome": "UNRESOLVED",
+  "current_status": "sg03-contract-qualified-current-evidence-insufficient-for-retention",
+  "automatic_keep_or_revert_authorized": false,
+  "permanent_retention_authorized": false,
+  "value_or_fitness_claim_authorized": false,
+  "next_boundary": "A separately preregistered temporary retention-evidence qualification may add matched-context recurrence, post-rollback re-encounter and disjoint-context controls without permanent write semantics.",
+  "decision_sha256": "920a0759ab377c7720d84ecff36fee18d8a49b35e4d5c0881614a12662b84527"
+}

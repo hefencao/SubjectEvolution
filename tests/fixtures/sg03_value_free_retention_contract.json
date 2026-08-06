@@ -1,0 +1,114 @@
+{
+  "schema": "se-subject-vm-sg03-value-free-retention-assessment-v1",
+  "project_version": "0.193.0",
+  "passed": true,
+  "status": "sg03-contract-qualified-current-evidence-insufficient-for-retention",
+  "panel_outcome": "UNRESOLVED",
+  "contract": {
+    "minimum_independent_source_count": 3,
+    "minimum_matched_context_reencounters_per_qualified_source": 2,
+    "minimum_post_rollback_reencounters_per_qualified_source": 1,
+    "minimum_disjoint_context_controls_per_qualified_source": 1,
+    "minimum_qualified_source_count": 3,
+    "objective_fact_scalarization_allowed": false,
+    "coordinate_value_labels_allowed": false,
+    "result_adaptive_thresholds_allowed": false,
+    "missing_evidence_defaults_to_keep": false,
+    "keep_eligible_semantics": "authorizes only a separate bounded persistence qualification study"
+  },
+  "evidence_origin": {
+    "sg09_study_sha256": "4612e17fb3e43ca87b95ccddbf9a822052081efed8ab504a207cffb8a21e103b",
+    "sg09_assessment_sha256": "359fca18531682e0ab34c0f1e78968d5c6b3200023be3c1fa7291ea8ef7fd42f",
+    "stage3c42_study_sha256": "46e470b8f3db4b0e78ce10ad95b84d449ba845e6d598f914b9374d591ed43056",
+    "stage3c42_assessment_sha256": "b9b4962b391bf92b26f02d91c5952eb9e8a38fe944782a1358749b09320e49e7",
+    "sg09_target_registry_sha256": "936d758327d9eb228d442123af96748afeda38b2da0dc5581ee57692b1a1968f"
+  },
+  "dossier_sha256": "3b03187e58f75b3772d7e0b2de0a6f26389672f938060d2f9cc3288d13cf7dd3",
+  "source_count": 4,
+  "source_count_pass": true,
+  "qualified_source_count": 0,
+  "unresolved_source_count": 4,
+  "failed_source_count": 0,
+  "qualified_sources": [],
+  "unresolved_sources": [
+    12305,
+    12307,
+    12308,
+    12401
+  ],
+  "failed_sources": [],
+  "source_assessments": [
+    {
+      "seed": 12305,
+      "outcome": "UNRESOLVED",
+      "integrity_pass": true,
+      "support_pass": false,
+      "proposal_event_count": 5,
+      "attributed_nonzero_effect_count": 5,
+      "matched_context_reencounter_count": 0,
+      "post_rollback_reencounter_count": 0,
+      "disjoint_context_control_count": 0
+    },
+    {
+      "seed": 12307,
+      "outcome": "UNRESOLVED",
+      "integrity_pass": true,
+      "support_pass": false,
+      "proposal_event_count": 8,
+      "attributed_nonzero_effect_count": 7,
+      "matched_context_reencounter_count": 0,
+      "post_rollback_reencounter_count": 0,
+      "disjoint_context_control_count": 0
+    },
+    {
+      "seed": 12308,
+      "outcome": "UNRESOLVED",
+      "integrity_pass": true,
+      "support_pass": false,
+      "proposal_event_count": 8,
+      "attributed_nonzero_effect_count": 8,
+      "matched_context_reencounter_count": 0,
+      "post_rollback_reencounter_count": 0,
+      "disjoint_context_control_count": 0
+    },
+    {
+      "seed": 12401,
+      "outcome": "UNRESOLVED",
+      "integrity_pass": true,
+      "support_pass": false,
+      "proposal_event_count": 8,
+      "attributed_nonzero_effect_count": 8,
+      "matched_context_reencounter_count": 0,
+      "post_rollback_reencounter_count": 0,
+      "disjoint_context_control_count": 0
+    }
+  ],
+  "missing_evidence": {
+    "registered_matched_context_reencounters": true,
+    "post_rollback_reencounters": true,
+    "disjoint_context_controls": true
+  },
+  "scientific_interpretation": {
+    "contract_is_non_scalar_and_component_preserving": true,
+    "keep_eligible_is_not_automatic_or_permanent_retention": true,
+    "current_sg09_stage3c42_evidence_authorizes_keep": false,
+    "current_evidence_requires_revert": false,
+    "current_evidence_is_unresolved_due_to_missing_reencounter_design": true
+  },
+  "authorized_claims": [
+    "A value-free retention evidence contract can use provenance, boundedness, reversibility, component-attributed expression, registered recurrence and context isolation without scalarizing Objective-Fact coordinates.",
+    "Current SG-09 and Stage-3C-42 evidence passes proposal and bounded-write integrity but lacks preregistered matched-context, post-rollback and disjoint-context re-encounters.",
+    "The current evidence is UNRESOLVED rather than KEEP_ELIGIBLE or REVERT_REQUIRED."
+  ],
+  "forbidden_claims": [
+    "Any Objective-Fact coordinate or direction has engine-defined positive value.",
+    "UNRESOLVED defaults to keep, permanent retention or learned weight.",
+    "A nonzero temporary-write effect alone authorizes persistence.",
+    "KEEP_ELIGIBLE would prove fitness, natural selection, cognition or semantic truth."
+  ],
+  "next_stage": "A separate preregistered bounded retention-evidence qualification may collect matched-context recurrence, post-rollback re-encounter and disjoint-context controls. It must remain temporary and may not implement permanent keep/revert.",
+  "automatic_keep_or_revert_authorized": false,
+  "permanent_retention_authorized": false,
+  "value_or_fitness_claim_authorized": false,
+  "assessment_sha256": "1d99ffbf0e667d0fa9cc9d6b26f669ca50978cea2ca4a9cc58459ec2a4f61f7d"
+}

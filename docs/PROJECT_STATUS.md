@@ -4,14 +4,14 @@
 
 ## 当前迭代身份
 
-- 当前 main 版本：**`0.193.0`**（SG-09 作为未升版本的 accepted evidence 进入 main）
-- 进度类型：**`[MAIN-EXP]` REST temporary-write 上游 proposal formation 审计**
-- 晋升标题：**`[PROMOTION] subject-vm: freeze SG-09 proposal-formation evidence`**
+- 当前 main 版本：**`0.193.0`**（SG-03 合同作为未升版本的 accepted evidence 进入 main）
+- 进度类型：**`[MAIN-EXP]` value-free retention evidence contract 资格化**
+- 晋升标题：**`[PROMOTION] subject-vm: freeze SG-03 value-free retention contract`**
 - 集成处置：**`PROMOTE`**（重要证据 + 可复用 proposal-chain 审计工具）
 - 验证等级：**`SCOPED`**；不执行版本发布与 `RELEASE`
-- 当前冻结科学前沿：**Stage 3C-42；SG-09 fixed-bootstrap 上游链条已关闭**
-- 当前完成边界：**29 个 linked source events 的 association→fact contrast→modulation→binding→update→transaction 链精确重建；alignment 作用经历史事实差异呈 source-dependent delta**
-- 下一项科学边界：**不自动开启 retention 或 Stage 3C-43；只能独立处理 SG-04 bootstrap/addressing 通用性或 SG-03 value-free retention 决策合同**
+- 当前冻结科学前沿：**SG-03 非标量 retention 证据合同已建立；当前证据为 `UNRESOLVED`**
+- 当前完成边界：**4/4 source 的 proposal/bounded-write/rollback/component attribution 完整，但缺少 matched-context、rollback 后再遇和 disjoint-context controls**
+- 下一项科学边界：**可另立 SG-03 bounded temporary retention-evidence qualification；不得自动 keep、永久 retention、继承或 Stage 3C-43**
 
 ## 类型化任务进度树
 
@@ -20,7 +20,8 @@ SubjectEvolution
 ├── [MAIN-EXP] 主线实验
 │   └── D1-Z 统一 Subject Graph VM
 │       ├── [FROZEN] Stage 3C-40～42
-│       └── [DONE-NARROWED] SG-09 fixed-bootstrap proposal chain；evolved addressing 通用性归 SG-04
+│       ├── [DONE-NARROWED] SG-09 fixed-bootstrap proposal chain；evolved addressing 通用性归 SG-04
+│       └── [DONE-NARROWED] SG-03 value-free retention contract；当前证据 `UNRESOLVED`
 ├── [BRANCH-EXP] 分支实验
 │   ├── [DONE] T2～T18：表示、结构、成本、周转与安全尺度审计
 │   ├── [FAILED-QUALIFICATION] T19/T20：期末方向存在，但时间稳定性不足
@@ -165,12 +166,18 @@ T29 从相同 shared source checkpoint 配对运行 plain physical baseline 与 
 
 正式状态：`t29-bounded-crossing-feasible-but-not-donor-direction-specific`。当前 donor-direction dose-escalation route 关闭；不得自动追加 T30 intervention、脉冲或 horizon。任何后续 target/direction 必须有新的预注册科学依据，不能从 T28/T29 结果反馈设计。
 
+## SG-03 冻结边界
+
+SG-03 已建立非标量三态 evidence contract。4/4 source 的 provenance、bounded write、rollback trace 和 edge-component attribution 通过；4/4 source 均缺少专门注册的 matched-context re-encounter、post-rollback re-encounter 与 disjoint-context control，因此 panel 为 `UNRESOLVED`。
+
+`UNRESOLVED` 不得默认 keep；`KEEP_ELIGIBLE` 只授权后续有限、临时、可回滚的 persistence qualification，不等于永久 retention。
+
 ## 下一实现边界
 
-SG-09 已关闭当前 fixed-bootstrap 上游链条，但没有授权新的 intervention：
+SG-09 与 SG-03 合同边界均已冻结，但没有授权永久 retention：
 
 - 若继续 addressing/generalization，必须作为 SG-04 独立比较 normalized-dot/latest/top-1 bootstrap 与新 addressing，而不是从当前结果反馈调参；
-- 若继续 retention，必须先建立 SG-03 value-free、非标量、可审计的 keep/revert 决策合同；
+- 若继续 retention，只能另立 matched-context、rollback 后再遇和 disjoint-context controls 的 temporary evidence qualification；
 - 不允许把 descriptive fact-coordinate ranking 当成 reward/value，也不允许自动开启 Stage 3C-43、permanent write、multi-history 或语言能力。
 
 ## 文档与证据索引

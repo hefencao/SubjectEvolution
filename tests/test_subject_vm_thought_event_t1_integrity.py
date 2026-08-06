@@ -32,7 +32,7 @@ def test_epoch_contract_marks_t1_through_sg09_without_automatic_retention() -> N
         Path("protocols/epochs/subject_graph_vm_v1.json").read_text(encoding="utf-8")
     )
     assert epoch["project_version"] == "0.193.0"
-    assert epoch["current_stage"] == "sg09-fixed-bootstrap-proposal-chain-resolved"
+    assert epoch["current_stage"] == "sg03-value-free-retention-contract-qualified"
     assert epoch["thought_event_t1_contract"]["forward_recall"] is False
     design = epoch["thought_event_language_design_contract"]
     assert design["t1_unified_arena_implemented"] is True
@@ -156,8 +156,20 @@ def test_epoch_contract_marks_t1_through_sg09_without_automatic_retention() -> N
     assert design["sg09_fixed_bootstrap_chain_resolved"] is True
     assert design["sg09_evolved_addressing_generalization_authorized"] is False
     assert design["sg09_retention_authorized"] is False
+    assert design["sg03_value_free_retention_contract_completed"] is True
+    assert design["sg03_panel_outcome"] == "UNRESOLVED"
+    assert design["sg03_source_count"] == 4
+    assert design["sg03_keep_eligible_source_count"] == 0
+    assert design["sg03_unresolved_source_count"] == 4
+    assert design["sg03_revert_required_source_count"] == 0
+    assert design["sg03_matched_context_reencounter_registered"] is False
+    assert design["sg03_post_rollback_reencounter_registered"] is False
+    assert design["sg03_disjoint_context_control_registered"] is False
+    assert design["sg03_bounded_retention_evidence_qualification_authorized"] is True
+    assert design["sg03_automatic_keep_or_revert_authorized"] is False
+    assert design["sg03_permanent_retention_authorized"] is False
     assert design["t30_automatic_intervention_authorized"] is False
-    assert design["next_implementation_stage"] == "RETHINK-after-SG09-bootstrap-generalization-or-value-free-retention-contract"
+    assert design["next_implementation_stage"] == "MAIN-EXP-SG03-bounded-retention-evidence-qualification-reencounter-protocol"
 
 
 def test_thought_event_documentation_keeps_language_blocked_and_t14_failure_narrow() -> None:
