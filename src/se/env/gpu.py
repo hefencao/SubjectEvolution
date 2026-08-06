@@ -26,9 +26,10 @@ from .diversity import (
     PERSISTENT_ORTHOGONAL_ENVIRONMENT_SCHEMA,
     MULTISCALE_PERSISTENT_ENVIRONMENT_SCHEMA,
     STRUCTURED_PROVINCE_ENVIRONMENT_SCHEMA,
+    COMPOSABLE_SPATIOTEMPORAL_ENVIRONMENT_SCHEMA,
     diffuse_resource_fields,
     normalized_grid as diversity_normalized_grid,
-    orthogonal_base_pattern,
+    resource_initial_target_fraction,
     orthogonal_seasonal_multiplier,
     orthogonal_renewal_target_fraction,
     persistent_orthogonal_renewal_enabled,
@@ -70,9 +71,10 @@ class DeviceEnvironment:
             PERSISTENT_ORTHOGONAL_ENVIRONMENT_SCHEMA,
             MULTISCALE_PERSISTENT_ENVIRONMENT_SCHEMA,
             STRUCTURED_PROVINCE_ENVIRONMENT_SCHEMA,
+            COMPOSABLE_SPATIOTEMPORAL_ENVIRONMENT_SCHEMA,
         }:
             xnorm, ynorm = self._normalized_grid(xx, yy)
-            base_pattern = orthogonal_base_pattern(
+            base_pattern = resource_initial_target_fraction(
                 cfg.environment, xnorm, ynorm, xp=xp
             )
         else:
@@ -395,6 +397,7 @@ class DeviceEnvironment:
             PERSISTENT_ORTHOGONAL_ENVIRONMENT_SCHEMA,
             MULTISCALE_PERSISTENT_ENVIRONMENT_SCHEMA,
             STRUCTURED_PROVINCE_ENVIRONMENT_SCHEMA,
+            COMPOSABLE_SPATIOTEMPORAL_ENVIRONMENT_SCHEMA,
         }:
             resources = diffuse_resource_fields(
                 resources, self.cfg.environment.resource_diffusion_rates, xp=xp

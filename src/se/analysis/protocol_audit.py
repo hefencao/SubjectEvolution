@@ -11,7 +11,10 @@ from typing import Any
 from ..cfg import load_config
 from se.experiments.natural_event_matrix import load_manifest
 from se.env.partition import SpatialRegionPartition
-from se.env.diversity import persistent_orthogonal_renewal_enabled
+from se.env.diversity import (
+    COMPOSABLE_SPATIOTEMPORAL_ENVIRONMENT_SCHEMA,
+    persistent_orthogonal_renewal_enabled,
+)
 from se.policy import ParametricPolicy
 from se.differentiation.functional import (
     compositional_modules_enabled,
@@ -758,10 +761,29 @@ def build_protocol_audit(
                     persistent_orthogonal_renewal_enabled(cfg)
                 ),
                 "resource_renewal_schema": (
-                    "moving-target-source-sink-v2"
+                    "composable-moving-target-source-sink-v5"
+                    if cfg.environment.schema
+                    == COMPOSABLE_SPATIOTEMPORAL_ENVIRONMENT_SCHEMA
+                    else "moving-target-source-sink-v2"
                     if persistent_orthogonal_renewal_enabled(cfg)
                     else "capacity-logistic-initial-pattern-v1"
                 ),
+                "resource_field_compositor": (
+                    "zero-mean-bounded-spatiotemporal-components-v1"
+                    if cfg.environment.schema
+                    == COMPOSABLE_SPATIOTEMPORAL_ENVIRONMENT_SCHEMA
+                    else "fixed-wave-basis"
+                ),
+                "resource_field_component_counts": (
+                    [
+                        len(channel)
+                        for channel in cfg.environment.resource_field_components
+                    ]
+                    if cfg.environment.schema
+                    == COMPOSABLE_SPATIOTEMPORAL_ENVIRONMENT_SCHEMA
+                    else []
+                ),
+                "resource_field_global_material_feedback": False,
                 "resource_renewal_target_entity_feedback": False,
                 "resource_renewal_target_lineage_feedback": False,
                 "resource_renewal_open_system_fluxes": (
@@ -1055,7 +1077,10 @@ def build_protocol_audit(
                 "environmental extraction by inherited free store room before commit, so rejected raw "
                 "resource remains external. Resource-v6 adds identity-preserving external residue recycling. "
                 "The v2 orthogonal renewal schema keeps channel-specific moving source/sink opportunities active "
-                "instead of using orthogonal geometry only at initialization. It still lacks explicit coupling "
+                "instead of using orthogonal geometry only at initialization. The opt-in v5 compositor can combine "
+                "multiple zero-mean traveling-wave and moving-province components per channel with independent "
+                "periods and drift, without entity or lineage feedback or hidden global-material addition. It still "
+                "lacks explicit coupling "
                 "between collection location and processing throughput, trophic transfer, a completed food chain, "
                 "dynamic topology and stable niche proof."
             ),

@@ -165,6 +165,30 @@ def strip_inactive_extensions(payload: dict[str, Any]) -> dict[str, Any]:
             environment.pop(key, None)
 
     if (
+        environment.get("schema")
+        != "composable-spatiotemporal-four-resource-renewal-v5"
+        and _nested_tuple(
+            environment.get("resource_field_components", ((), (), (), ()))
+        )
+        == ((), (), (), ())
+        and _nested_tuple(
+            environment.get(
+                "resource_field_baselines", (0.50, 0.50, 0.50, 0.50)
+            )
+        )
+        == (0.50, 0.50, 0.50, 0.50)
+        and float(environment.get("resource_field_floor", 0.02)) == 0.02
+        and float(environment.get("resource_field_ceiling", 0.98)) == 0.98
+    ):
+        for key in (
+            "resource_field_components",
+            "resource_field_baselines",
+            "resource_field_floor",
+            "resource_field_ceiling",
+        ):
+            environment.pop(key, None)
+
+    if (
         environment.get("signal_propagation_schema", "uniform-isotropic-v1")
         == "uniform-isotropic-v1"
         and float(environment.get("signal_terrain_resistance_fraction", 0.0)) == 0.0

@@ -1,10 +1,12 @@
 """Versioned environmental diversity primitives and audits.
 
-The orthogonal resource schema keeps the world kernel fixed while assigning the
+The orthogonal resource schemas keep the world kernel fixed while assigning the
 four existing resource channels independent spatial modes, temporal periods,
-and diffusion scales.  It introduces no entity-aware process and does not
-protect diversity.  All helpers accept a NumPy/CuPy-like ``xp`` module so the
-CPU and device field stages share one mathematical definition.
+and diffusion scales.  The composable v5 schema extends this with multiple
+zero-mean traveling-wave and moving-province components per channel.  None of
+these primitives reads entity, lineage, group, population or outcome state,
+and none protects diversity.  All helpers accept a NumPy/CuPy-like ``xp``
+module so CPU and device field stages share one mathematical definition.
 """
 
 from __future__ import annotations
@@ -17,13 +19,23 @@ from typing import Any
 
 import numpy as np
 
-from ..cfg import EnvironmentConfig, SimulationConfig, load_config
+from ..cfg import (
+    EnvironmentConfig,
+    ResourceFieldComponentConfig,
+    SimulationConfig,
+    load_config,
+)
 
 
 ORTHOGONAL_ENVIRONMENT_SCHEMA = "orthogonal-four-resource-niche-v1"
 PERSISTENT_ORTHOGONAL_ENVIRONMENT_SCHEMA = "orthogonal-four-resource-renewal-v2"
 MULTISCALE_PERSISTENT_ENVIRONMENT_SCHEMA = "persistent-multiscale-four-resource-renewal-v3"
 STRUCTURED_PROVINCE_ENVIRONMENT_SCHEMA = "structured-province-resource-network-v4"
+COMPOSABLE_SPATIOTEMPORAL_ENVIRONMENT_SCHEMA = (
+    "composable-spatiotemporal-four-resource-renewal-v5"
+)
+TRAVELING_WAVE_COMPONENT_SCHEMA = "traveling-wave-v1"
+MOVING_PROVINCE_COMPONENT_SCHEMA = "moving-province-v1"
 SPATIAL_PROCESSING_SUPPORT_SCHEMA = "phase-shifted-channel-processing-support-v1"
 RESOURCE_DIVERSITY_AUDIT_SCHEMA = "resource-environment-diversity-audit-v1"
 RESOURCE_CHANNELS = 4
@@ -36,6 +48,7 @@ def orthogonal_environment_enabled(config: EnvironmentConfig | SimulationConfig)
         PERSISTENT_ORTHOGONAL_ENVIRONMENT_SCHEMA,
         MULTISCALE_PERSISTENT_ENVIRONMENT_SCHEMA,
         STRUCTURED_PROVINCE_ENVIRONMENT_SCHEMA,
+        COMPOSABLE_SPATIOTEMPORAL_ENVIRONMENT_SCHEMA,
     }
 
 
@@ -44,6 +57,113 @@ def normalized_grid(xx: Any, yy: Any, *, grid_x: int, grid_y: int, xp: Any) -> t
         xx.astype(xp.float64) / max(int(grid_x) - 1, 1),
         yy.astype(xp.float64) / max(int(grid_y) - 1, 1),
     )
+
+
+def _normalize_component_field(values: Any, xp: Any) -> Any:
+    """Return a zero-mean field with maximum absolute magnitude one.
+
+    Component normalization makes configured amplitudes comparable across wave
+    vectors, grid sizes and moving-province radii.  A degenerate constant field
+    maps to zero rather than changing the channel's global renewal target.
+    """
+
+    centered = values - xp.mean(values, dtype=xp.float64)
+    scale = xp.max(xp.abs(centered))
+    return xp.where(scale > 1.0e-12, centered / scale, xp.zeros_like(centered))
+
+
+def resource_field_component(
+    component: ResourceFieldComponentConfig,
+    xnorm: Any,
+    ynorm: Any,
+    *,
+    tick: int,
+    xp: Any,
+) -> Any:
+    """Evaluate one entity-independent resource-field component."""
+
+    temporal_cycles = (
+        float(component.temporal_direction)
+        * float(tick)
+        / max(int(component.temporal_period), 1)
+    )
+    if component.schema == TRAVELING_WAVE_COMPONENT_SCHEMA:
+        wave_x, wave_y = component.wave_vector
+        phase = (
+            2.0
+            * xp.pi
+            * (
+                float(wave_x) * xnorm
+                + float(wave_y) * ynorm
+                + temporal_cycles
+            )
+            + float(component.temporal_phase)
+        )
+        raw = xp.sin(phase)
+    elif component.schema == MOVING_PROVINCE_COMPONENT_SCHEMA:
+        center_x = xp.mod(
+            float(component.center[0])
+            + float(component.drift_per_period[0]) * temporal_cycles,
+            1.0,
+        )
+        center_y = xp.mod(
+            float(component.center[1])
+            + float(component.drift_per_period[1]) * temporal_cycles,
+            1.0,
+        )
+        dx = _periodic_distance(xnorm, center_x, xp)
+        dy = _periodic_distance(ynorm, center_y, xp)
+        radius = float(component.radius)
+        raw = xp.exp(-(dx * dx + dy * dy) / (2.0 * radius * radius))
+    else:  # validate_config should reject this before runtime.
+        raise ValueError(f"unsupported resource field component: {component.schema}")
+    return _normalize_component_field(raw, xp)
+
+
+def composable_resource_target_fraction(
+    environment: EnvironmentConfig,
+    xnorm: Any,
+    ynorm: Any,
+    *,
+    tick: int,
+    xp: Any,
+) -> Any:
+    """Compose four independently evolving resource target fractions.
+
+    Every component is zero-mean before its amplitude is applied.  Validation
+    ensures the sum of amplitudes fits between the configured floor/ceiling and
+    baseline, so the compositor redistributes each resource channel in space
+    and time without an implicit global-material increase.
+    """
+
+    channels = []
+    for channel, components in enumerate(environment.resource_field_components):
+        field = xp.zeros_like(xnorm, dtype=xp.float64)
+        for component in components:
+            field = field + float(component.amplitude) * resource_field_component(
+                component, xnorm, ynorm, tick=tick, xp=xp
+            )
+        channels.append(field + float(environment.resource_field_baselines[channel]))
+    result = xp.stack(channels, axis=0)
+    return xp.clip(
+        result,
+        float(environment.resource_field_floor),
+        float(environment.resource_field_ceiling),
+    )
+
+
+def resource_initial_target_fraction(
+    environment: EnvironmentConfig,
+    xnorm: Any,
+    ynorm: Any,
+    *,
+    xp: Any,
+) -> Any:
+    if environment.schema == COMPOSABLE_SPATIOTEMPORAL_ENVIRONMENT_SCHEMA:
+        return composable_resource_target_fraction(
+            environment, xnorm, ynorm, tick=0, xp=xp
+        )
+    return orthogonal_base_pattern(environment, xnorm, ynorm, xp=xp)
 
 
 def _wave_phase(vectors: tuple[tuple[float, float], ...], xnorm: Any, ynorm: Any, xp: Any) -> Any:
@@ -99,6 +219,7 @@ def persistent_orthogonal_renewal_enabled(
         PERSISTENT_ORTHOGONAL_ENVIRONMENT_SCHEMA,
         MULTISCALE_PERSISTENT_ENVIRONMENT_SCHEMA,
         STRUCTURED_PROVINCE_ENVIRONMENT_SCHEMA,
+        COMPOSABLE_SPATIOTEMPORAL_ENVIRONMENT_SCHEMA,
     }
 
 
@@ -174,6 +295,11 @@ def orthogonal_renewal_target_fraction(
     equals :func:`orthogonal_base_pattern`, so the new contract changes renewal
     rather than the initial world.
     """
+
+    if environment.schema == COMPOSABLE_SPATIOTEMPORAL_ENVIRONMENT_SCHEMA:
+        return composable_resource_target_fraction(
+            environment, xnorm, ynorm, tick=tick, xp=xp
+        )
 
     primary = _wave_phase(environment.resource_primary_wave_vectors, xnorm, ynorm, xp)
     secondary = _wave_phase(
@@ -603,6 +729,9 @@ if __name__ == "__main__":  # pragma: no cover
 
 __all__ = [
     "ORTHOGONAL_ENVIRONMENT_SCHEMA",
+    "COMPOSABLE_SPATIOTEMPORAL_ENVIRONMENT_SCHEMA",
+    "TRAVELING_WAVE_COMPONENT_SCHEMA",
+    "MOVING_PROVINCE_COMPONENT_SCHEMA",
     "PERSISTENT_ORTHOGONAL_ENVIRONMENT_SCHEMA",
     "SPATIAL_PROCESSING_SUPPORT_SCHEMA",
     "RESOURCE_DIVERSITY_AUDIT_SCHEMA",
@@ -610,6 +739,9 @@ __all__ = [
     "diffuse_resource_fields",
     "MULTISCALE_PERSISTENT_ENVIRONMENT_SCHEMA",
     "configured_resource_scale_metrics",
+    "composable_resource_target_fraction",
+    "resource_field_component",
+    "resource_initial_target_fraction",
     "orthogonal_base_pattern",
     "orthogonal_environment_enabled",
     "orthogonal_processing_support_multiplier",

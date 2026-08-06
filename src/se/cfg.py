@@ -107,6 +107,29 @@ class WorldConfig:
 
 
 @dataclass(frozen=True)
+class ResourceFieldComponentConfig:
+    """One entity-independent spatiotemporal resource-field component.
+
+    ``traveling-wave-v1`` uses ``wave_vector`` and a signed temporal phase.
+    ``moving-province-v1`` uses a periodic Gaussian province whose center
+    drifts by ``drift_per_period`` every configured period.  All components
+    are normalized to zero spatial mean and unit absolute amplitude before
+    their configured amplitude is applied, so they redistribute a channel's
+    renewal target rather than silently adding global material.
+    """
+
+    schema: str
+    amplitude: float
+    temporal_period: int
+    temporal_phase: float = 0.0
+    temporal_direction: int = 1
+    wave_vector: tuple[float, float] = (0.0, 0.0)
+    center: tuple[float, float] = (0.5, 0.5)
+    radius: float = 0.2
+    drift_per_period: tuple[float, float] = (0.0, 0.0)
+
+
+@dataclass(frozen=True)
 class EnvironmentConfig:
     resource_regeneration: tuple[float, float, float, float]
     resource_capacity: tuple[float, float, float, float]
@@ -171,6 +194,20 @@ class EnvironmentConfig:
     resource_diffusion_rates: tuple[float, float, float, float] = (
         0.002, 0.006, 0.012, 0.020
     )
+    # V5 composable resource geography.  Each channel may combine any number
+    # of entity-independent traveling waves and moving provinces.  The empty
+    # default is inert and is removed from frozen scientific config identity.
+    resource_field_components: tuple[
+        tuple[ResourceFieldComponentConfig, ...],
+        tuple[ResourceFieldComponentConfig, ...],
+        tuple[ResourceFieldComponentConfig, ...],
+        tuple[ResourceFieldComponentConfig, ...],
+    ] = ((), (), (), ())
+    resource_field_baselines: tuple[float, float, float, float] = (
+        0.50, 0.50, 0.50, 0.50
+    )
+    resource_field_floor: float = 0.02
+    resource_field_ceiling: float = 0.98
     # D1-R structured provinces concentrate each channel into distinct
     # periodic source regions while preserving the channel's global mean
     # renewal scale.  They are environment geometry, not entity or role labels.
@@ -769,6 +806,50 @@ def _probability(name: str, value: float) -> float:
     return value
 
 
+def _load_resource_field_components(
+    environment_raw: dict[str, Any],
+) -> tuple[
+    tuple[ResourceFieldComponentConfig, ...],
+    tuple[ResourceFieldComponentConfig, ...],
+    tuple[ResourceFieldComponentConfig, ...],
+    tuple[ResourceFieldComponentConfig, ...],
+]:
+    raw_channels = environment_raw.get(
+        "resource_field_components", ((), (), (), ())
+    )
+    channels: list[tuple[ResourceFieldComponentConfig, ...]] = []
+    for raw_components in raw_channels:
+        channel: list[ResourceFieldComponentConfig] = []
+        for raw_component in raw_components:
+            component = dict(raw_component)
+            channel.append(
+                ResourceFieldComponentConfig(
+                    schema=str(component.get("schema", "traveling-wave-v1")),
+                    amplitude=float(component.get("amplitude", 0.0)),
+                    temporal_period=int(component.get("temporal_period", 1)),
+                    temporal_phase=float(component.get("temporal_phase", 0.0)),
+                    temporal_direction=int(component.get("temporal_direction", 1)),
+                    wave_vector=tuple(
+                        float(value)
+                        for value in component.get("wave_vector", (0.0, 0.0))
+                    ),
+                    center=tuple(
+                        float(value)
+                        for value in component.get("center", (0.5, 0.5))
+                    ),
+                    radius=float(component.get("radius", 0.2)),
+                    drift_per_period=tuple(
+                        float(value)
+                        for value in component.get(
+                            "drift_per_period", (0.0, 0.0)
+                        )
+                    ),
+                )
+            )
+        channels.append(tuple(channel))
+    return tuple(channels)  # type: ignore[return-value]
+
+
 def load_config(path: str | Path) -> SimulationConfig:
     raw = json.loads(Path(path).read_text(encoding="utf-8"))
     information_raw = _require(raw, "information")
@@ -902,6 +983,21 @@ def load_config(path: str | Path) -> SimulationConfig:
                 for value in _require(raw, "environment").get(
                     "resource_diffusion_rates", (0.002, 0.006, 0.012, 0.020)
                 )
+            ),
+            resource_field_components=_load_resource_field_components(
+                _require(raw, "environment")
+            ),
+            resource_field_baselines=tuple(
+                float(value)
+                for value in _require(raw, "environment").get(
+                    "resource_field_baselines", (0.50, 0.50, 0.50, 0.50)
+                )
+            ),
+            resource_field_floor=float(
+                _require(raw, "environment").get("resource_field_floor", 0.02)
+            ),
+            resource_field_ceiling=float(
+                _require(raw, "environment").get("resource_field_ceiling", 0.98)
             ),
             resource_province_centers=tuple(
                 tuple(float(component) for component in center)
@@ -1655,13 +1751,15 @@ def validate_config(cfg: SimulationConfig) -> None:
         "orthogonal-four-resource-renewal-v2",
         "persistent-multiscale-four-resource-renewal-v3",
         "structured-province-resource-network-v4",
+        "composable-spatiotemporal-four-resource-renewal-v5",
     }:
         raise ValueError(
             "environment.schema must be 'legacy-four-channel-v1', "
             "'spatially-asynchronous-multiniche-v1', or "
             "'orthogonal-four-resource-niche-v1', or "
             "'orthogonal-four-resource-renewal-v2', or "
-            "'persistent-multiscale-four-resource-renewal-v3'"
+            "'persistent-multiscale-four-resource-renewal-v3', or "
+            "'composable-spatiotemporal-four-resource-renewal-v5'"
         )
     for name, values in (
         ("resource_temporal_phase_offsets", cfg.environment.resource_temporal_phase_offsets),
@@ -1673,6 +1771,140 @@ def validate_config(cfg: SimulationConfig) -> None:
             raise ValueError(f"environment.{name} must contain four finite values")
     if any(value < 0.0 for value in cfg.environment.harvest_channel_multipliers):
         raise ValueError("environment.harvest_channel_multipliers cannot be negative")
+    if (
+        len(cfg.environment.resource_field_baselines) != 4
+        or any(
+            not math.isfinite(float(value))
+            for value in cfg.environment.resource_field_baselines
+        )
+    ):
+        raise ValueError(
+            "environment.resource_field_baselines must contain four finite values"
+        )
+    if (
+        not math.isfinite(float(cfg.environment.resource_field_floor))
+        or not math.isfinite(float(cfg.environment.resource_field_ceiling))
+        or not 0.0 <= float(cfg.environment.resource_field_floor)
+        < float(cfg.environment.resource_field_ceiling)
+        <= 1.0
+    ):
+        raise ValueError(
+            "environment resource field floor/ceiling must satisfy 0 <= floor < ceiling <= 1"
+        )
+    components = cfg.environment.resource_field_components
+    if len(components) != 4:
+        raise ValueError(
+            "environment.resource_field_components must contain four channel lists"
+        )
+    composable = (
+        cfg.environment.schema
+        == "composable-spatiotemporal-four-resource-renewal-v5"
+    )
+    if composable:
+        for channel, channel_components in enumerate(components):
+            if not channel_components:
+                raise ValueError(
+                    "composable resource fields require at least one component per channel"
+                )
+            baseline = float(cfg.environment.resource_field_baselines[channel])
+            if not (
+                float(cfg.environment.resource_field_floor) < baseline
+                < float(cfg.environment.resource_field_ceiling)
+            ):
+                raise ValueError(
+                    "composable resource baselines must lie strictly within floor/ceiling"
+                )
+            amplitude_total = 0.0
+            for component in channel_components:
+                if component.schema not in {
+                    "traveling-wave-v1",
+                    "moving-province-v1",
+                }:
+                    raise ValueError(
+                        "resource field component schema must be traveling-wave-v1 "
+                        "or moving-province-v1"
+                    )
+                if (
+                    not math.isfinite(float(component.amplitude))
+                    or float(component.amplitude) <= 0.0
+                ):
+                    raise ValueError(
+                        "resource field component amplitudes must be positive and finite"
+                    )
+                amplitude_total += float(component.amplitude)
+                if (
+                    not isinstance(component.temporal_period, int)
+                    or isinstance(component.temporal_period, bool)
+                    or component.temporal_period <= 0
+                ):
+                    raise ValueError(
+                        "resource field component temporal periods must be positive integers"
+                    )
+                if component.temporal_direction not in {-1, 0, 1}:
+                    raise ValueError(
+                        "resource field component temporal_direction must be -1, 0, or 1"
+                    )
+                if not math.isfinite(float(component.temporal_phase)):
+                    raise ValueError(
+                        "resource field component temporal phases must be finite"
+                    )
+                for name, vector in (
+                    ("wave_vector", component.wave_vector),
+                    ("center", component.center),
+                    ("drift_per_period", component.drift_per_period),
+                ):
+                    if len(vector) != 2 or any(
+                        not math.isfinite(float(value)) for value in vector
+                    ):
+                        raise ValueError(
+                            f"resource field component {name} must contain two finite values"
+                        )
+                if component.schema == "traveling-wave-v1" and (
+                    abs(float(component.wave_vector[0]))
+                    + abs(float(component.wave_vector[1]))
+                    <= 1.0e-12
+                ):
+                    raise ValueError(
+                        "traveling resource waves require a non-zero wave vector"
+                    )
+                if component.schema == "moving-province-v1" and not (
+                    0.0 < float(component.radius) <= 0.5
+                ):
+                    raise ValueError(
+                        "moving resource province radius must be in (0, 0.5]"
+                    )
+            available = min(
+                baseline - float(cfg.environment.resource_field_floor),
+                float(cfg.environment.resource_field_ceiling) - baseline,
+            )
+            if amplitude_total > available + 1.0e-12:
+                raise ValueError(
+                    "resource field component amplitudes exceed the channel's "
+                    "floor/ceiling-preserving budget"
+                )
+        if any(
+            value < 0.0 or value > 0.25
+            for value in cfg.environment.resource_diffusion_rates
+        ):
+            raise ValueError(
+                "composable resource diffusion rates must be in [0, 0.25]"
+            )
+    else:
+        defaults = EnvironmentConfig.__dataclass_fields__
+        if (
+            any(components)
+            or cfg.environment.resource_field_baselines
+            != defaults["resource_field_baselines"].default
+            or cfg.environment.resource_field_floor
+            != defaults["resource_field_floor"].default
+            or cfg.environment.resource_field_ceiling
+            != defaults["resource_field_ceiling"].default
+        ):
+            raise ValueError(
+                "composable resource field settings require the composable "
+                "spatiotemporal schema"
+            )
+
     for name, values in (
         ("resource_cycle_periods", cfg.environment.resource_cycle_periods),
         ("resource_cycle_amplitudes", cfg.environment.resource_cycle_amplitudes),
@@ -2145,6 +2377,7 @@ def validate_config(cfg: SimulationConfig) -> None:
             "orthogonal-four-resource-renewal-v2",
             "persistent-multiscale-four-resource-renewal-v3",
             "structured-province-resource-network-v4",
+            "composable-spatiotemporal-four-resource-renewal-v5",
         }
     ):
         raise ValueError("resource affinity requires a heterogeneous environment schema")

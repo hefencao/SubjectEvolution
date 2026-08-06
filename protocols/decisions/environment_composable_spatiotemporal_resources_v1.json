@@ -1,0 +1,45 @@
+{
+  "schema": "se-environment-composable-spatiotemporal-resources-decision-v1",
+  "project_version": "0.193.0",
+  "task_title": "[EVOLVE-ENV] environment: add composable spatiotemporal resource fields",
+  "integration_disposition": "promote",
+  "validation_profile": "integration",
+  "runtime_schema": "composable-spatiotemporal-four-resource-renewal-v5",
+  "component_schemas": [
+    "traveling-wave-v1",
+    "moving-province-v1"
+  ],
+  "mechanism_contract": {
+    "resource_channel_count": 4,
+    "variable_components_per_channel": true,
+    "component_spatial_mean": 0.0,
+    "component_max_absolute_amplitude_before_weight": 1.0,
+    "floor_ceiling_amplitude_budget_required": true,
+    "global_material_feedback": false,
+    "entity_feedback": false,
+    "lineage_feedback": false,
+    "group_feedback": false,
+    "population_feedback": false,
+    "outcome_feedback": false
+  },
+  "verified_boundaries": [
+    "configuration validation",
+    "CPU/device shared mathematical definition",
+    "open-system renewal ledger closure",
+    "checkpoint continuation",
+    "run-manifest provenance",
+    "legacy configuration identity preservation"
+  ],
+  "not_qualified": [
+    "environmental plurality",
+    "ecological effectiveness",
+    "lineage balance",
+    "stable niches",
+    "formal diversity thresholds",
+    "fitness or natural selection"
+  ],
+  "next_stage": "Build Subject communication interface / SignalEvent mapping, then continue non-resource environmental axes before any formal plurality audit.",
+  "runtime_default_enabled": false,
+  "formal_environment_plurality_audit_authorized": false,
+  "decision_sha256": "010721375e5e07f94763820caf998baeb0d593f1a36a1ed4a04155ad9baf0e63"
+}

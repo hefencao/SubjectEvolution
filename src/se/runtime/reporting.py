@@ -49,6 +49,7 @@ from se.env.diversity import (
     PERSISTENT_ORTHOGONAL_ENVIRONMENT_SCHEMA,
     MULTISCALE_PERSISTENT_ENVIRONMENT_SCHEMA,
     STRUCTURED_PROVINCE_ENVIRONMENT_SCHEMA,
+    COMPOSABLE_SPATIOTEMPORAL_ENVIRONMENT_SCHEMA,
     configured_resource_scale_metrics,
     orthogonal_environment_enabled,
     persistent_orthogonal_renewal_enabled,
@@ -281,6 +282,7 @@ class SimulationReportingMixin:
                     PERSISTENT_ORTHOGONAL_ENVIRONMENT_SCHEMA,
                     MULTISCALE_PERSISTENT_ENVIRONMENT_SCHEMA,
                     STRUCTURED_PROVINCE_ENVIRONMENT_SCHEMA,
+    COMPOSABLE_SPATIOTEMPORAL_ENVIRONMENT_SCHEMA,
                 }
             ),
             "environment_process": dict(
@@ -614,44 +616,92 @@ class SimulationReportingMixin:
                 if key.startswith("functional_modules_"):
                     manifest.pop(key)
         if orthogonal_environment_enabled(self.cfg):
-            manifest["environment_resource_dynamics"] = {
-                "schema": self.cfg.environment.schema,
-                "cycle_periods": list(self.cfg.environment.resource_cycle_periods),
-                "cycle_amplitudes": list(
-                    self.cfg.environment.resource_cycle_amplitudes
-                ),
-                "primary_wave_vectors": [
-                    list(vector)
-                    for vector in self.cfg.environment.resource_primary_wave_vectors
-                ],
-                "secondary_wave_vectors": [
-                    list(vector)
-                    for vector in self.cfg.environment.resource_secondary_wave_vectors
-                ],
-                "primary_wave_amplitudes": list(
-                    self.cfg.environment.resource_primary_wave_amplitudes
-                ),
-                "secondary_wave_amplitudes": list(
-                    self.cfg.environment.resource_secondary_wave_amplitudes
-                ),
-                "diffusion_rates": list(
-                    self.cfg.environment.resource_diffusion_rates
-                ),
-                "configured_spatial_scales": configured_resource_scale_metrics(
-                    self.cfg.environment,
-                    grid_x=self.cfg.world.grid_x,
-                    grid_y=self.cfg.world.grid_y,
-                ),
-                "entity_state_feedback": False,
-                "lineage_feedback": False,
-                "group_feedback": False,
-            }
+            if (
+                self.cfg.environment.schema
+                == COMPOSABLE_SPATIOTEMPORAL_ENVIRONMENT_SCHEMA
+            ):
+                dynamics = {
+                    "schema": self.cfg.environment.schema,
+                    "compositor": "zero-mean-bounded-spatiotemporal-components-v1",
+                    "baselines": list(
+                        self.cfg.environment.resource_field_baselines
+                    ),
+                    "floor": float(self.cfg.environment.resource_field_floor),
+                    "ceiling": float(
+                        self.cfg.environment.resource_field_ceiling
+                    ),
+                    "components": [
+                        [asdict(component) for component in channel]
+                        for channel in self.cfg.environment.resource_field_components
+                    ],
+                    "component_count_by_channel": [
+                        len(channel)
+                        for channel in self.cfg.environment.resource_field_components
+                    ],
+                    "diffusion_rates": list(
+                        self.cfg.environment.resource_diffusion_rates
+                    ),
+                    "component_spatial_mean_contract": "zero",
+                    "component_absolute_amplitude_contract": "unit-before-weight",
+                    "global_material_feedback": False,
+                    "entity_state_feedback": False,
+                    "lineage_feedback": False,
+                    "group_feedback": False,
+                }
+            else:
+                dynamics = {
+                    "schema": self.cfg.environment.schema,
+                    "cycle_periods": list(
+                        self.cfg.environment.resource_cycle_periods
+                    ),
+                    "cycle_amplitudes": list(
+                        self.cfg.environment.resource_cycle_amplitudes
+                    ),
+                    "primary_wave_vectors": [
+                        list(vector)
+                        for vector in self.cfg.environment.resource_primary_wave_vectors
+                    ],
+                    "secondary_wave_vectors": [
+                        list(vector)
+                        for vector in self.cfg.environment.resource_secondary_wave_vectors
+                    ],
+                    "primary_wave_amplitudes": list(
+                        self.cfg.environment.resource_primary_wave_amplitudes
+                    ),
+                    "secondary_wave_amplitudes": list(
+                        self.cfg.environment.resource_secondary_wave_amplitudes
+                    ),
+                    "diffusion_rates": list(
+                        self.cfg.environment.resource_diffusion_rates
+                    ),
+                    "configured_spatial_scales": configured_resource_scale_metrics(
+                        self.cfg.environment,
+                        grid_x=self.cfg.world.grid_x,
+                        grid_y=self.cfg.world.grid_y,
+                    ),
+                    "entity_state_feedback": False,
+                    "lineage_feedback": False,
+                    "group_feedback": False,
+                }
+            manifest["environment_resource_dynamics"] = dynamics
             if persistent_orthogonal_renewal_enabled(self.cfg):
-                manifest["environment_resource_dynamics"]["renewal_contract"] = (
-                    "moving-target-source-sink-v3-multiscale"
-                    if self.cfg.environment.schema == MULTISCALE_PERSISTENT_ENVIRONMENT_SCHEMA
-                    else "moving-target-source-sink-v2"
-                )
+                if (
+                    self.cfg.environment.schema
+                    == COMPOSABLE_SPATIOTEMPORAL_ENVIRONMENT_SCHEMA
+                ):
+                    renewal_contract = (
+                        "composable-moving-target-source-sink-v5"
+                    )
+                elif (
+                    self.cfg.environment.schema
+                    == MULTISCALE_PERSISTENT_ENVIRONMENT_SCHEMA
+                ):
+                    renewal_contract = "moving-target-source-sink-v3-multiscale"
+                else:
+                    renewal_contract = "moving-target-source-sink-v2"
+                manifest["environment_resource_dynamics"][
+                    "renewal_contract"
+                ] = renewal_contract
             manifest["environment_resource_diversity_initial"] = (
                 resource_field_diversity_metrics(
                     self.environment.resources,
