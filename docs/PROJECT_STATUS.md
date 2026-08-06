@@ -1,17 +1,15 @@
 # SubjectEvolution 当前项目状态
 
 版本：**0.193.0**
-
 ## 当前迭代身份
 
 - 当前 main 版本：**`0.193.0`**
-- 进度类型：**`[MAIN-EXP]` SG-04 multi-history fact-read turnover health**
-- Git 标题：**`[PROMOTION] subject-vm: freeze SG-04 fact-read turnover-health boundary`**
-- 集成处置：**`PROMOTE`**（480-tick turnover 资格工具 + 当前 equal-fact 语义下的成本健康证据；不晋升 selector 或 normalization）
-- 验证等级：**`INTEGRATION`**；不执行版本发布与 `RELEASE`
-- 当前冻结科学前沿：**额外历史事实读取已按 22 units/reference 物理结算，并在 T18 三个独立 source 的 480-tick 真实 birth/death 周转中通过；normalization placement 仍未资格**
-- 当前完成边界：**短程成本重建与长程 turnover/source-health 均已资格，且 equal-cost no-modulation control 分离了 debit 与 proposal 内容**
-- 下一项科学边界：**不得直接实现 top-2/multi-head；新工作只剩独立 normalization-placement 资格，或返回 SG-03 跨 source support**
+- 进度类型：**`[EVOLVE-ENV]` composable spatiotemporal resource fields**
+- Git 标题：**`[EVOLVE-ENV] environment: add composable spatiotemporal resource fields`**
+- 集成处置：**`PROMOTE`**（可复用环境机制；不晋升任何生态参数或多元性结论）
+- 验证等级：**`INTEGRATION`**；不执行正式生态实验、`FULL` 或 `RELEASE`
+- 当前完成与解释边界：**每通道可组合零均值 traveling-wave 与 moving-province；CPU/设备、ledger、checkpoint 和旧配置 identity 合同成立。示例配置只证明机制可运行，不证明环境已充分多元、生态有效或谱系均衡**
+- 下一项构建边界：**优先转入 `[EVOLVE-SUBJECT]` communication interface / SignalEvent mapping；环境侧后续扩展 terrain、signal、hazard 等非资源轴。在机制阶段门之前暂停正式多元性资格审计**
 
 ## 类型化任务进度树
 
@@ -46,8 +44,10 @@ SubjectEvolution
 │   ├── [DONE] T28：冻结五点有界剂量/暴露面板，无合格 bridge 剂量
 │   └── [DONE] T29：精确 draw-margin 与 source-specific gene-bound feasibility；不授权追加剂量
 ├── [EVOLVE-ENV] 环境/底物演化代码
-│   ├── [PARKED] 持续多压力环境
-│   └── [OPEN] 非对称可观测与因子化语言资格环境
+│   ├── [DONE] v5 可组合时空资源场：traveling-wave / moving-province，零均值且无实体反馈
+│   ├── [NEXT] 将时空组合机制扩展到 terrain、signal openness、hazard 等非资源物理轴
+│   ├── [NEXT] 非对称可观测与因子化语言资格环境
+│   └── [PARKED] 环境多元性正式资格审计；等待环境机制达到阶段门
 ├── [EVOLVE-SUBJECT] 主体能力演化代码
 │   ├── [DONE] T1～T13：统一事件、可演化 recall、表型成本与物理结算
 │   ├── [BLOCKED] 多历史 parent、多头读取与连续 retention

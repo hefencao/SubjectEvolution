@@ -224,3 +224,12 @@ def test_durable_governance_uses_non_overlapping_document_authority() -> None:
     assert "## 11. 文档权威" in text
     assert "durable cross-version conclusions belong" not in text
     assert "| 已冻结且验证的科学结果 | `docs/results/` |" in text
+
+
+def test_build_before_audit_and_no_single_resource_feedback_rules() -> None:
+    text = _text("AGENTS.md")
+    assert "先构建、后资格" in text
+    assert "环境多元性不等于资源种类数量" in text
+    assert "单一资源库存" in text
+    assert "不得把目标谱系比例写入环境" in text
+    assert "不能成为无限追加审计轮次的理由" in text

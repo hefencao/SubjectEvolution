@@ -107,11 +107,12 @@ checkpoint 兼容层只有通过明确的版本化默认值，才能补建旧版
 - 多资源通道分别拥有 request、availability、storage、conversion 与 conservation 路径；
 - 可遗传 capacity 和 affinity 支付明确结构成本或使用成本；
 - 空间资源地理、terrain resistance、signal openness 与局部竞争；
+- opt-in `composable-spatiotemporal-four-resource-renewal-v5`：每个资源通道可组合多个零空间均值的 traveling-wave 与 moving-province 分量，各自拥有独立空间参数、周期、相位和漂移；分量只重分布 renewal target，不读取 entity、lineage、group、population 或 outcome，也不静默增加全局物质量；
 - 延迟 raw-resource metabolism 和 residual-material settlement；
 - 有界 physiology、repair、fatigue 与 messenger state；
 - source-health gate：灾难性人口坍塌后，阻止普通机制解释继续进行。
 
-环境多样性和主体能力属于演化代码，而不是普通实验参数。对它们的修改必须在任务树和 Git 标题中使用独立类型。
+环境多样性和主体能力属于演化代码，而不是普通实验参数。对它们的修改必须在任务树和 Git 标题中使用独立类型。资源通道数量、固定波形数量或单次审计指标都不能替代环境构建；正式多元性解释必须等待资源、terrain、signal、hazard 与时空过程达到明确阶段门。
 
 ## 6. Legacy 社会与知识基线
 
