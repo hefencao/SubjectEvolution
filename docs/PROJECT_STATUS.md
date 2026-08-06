@@ -4,14 +4,14 @@
 
 ## 当前迭代身份
 
-- 当前 main 版本：**`0.193.0`**（SG-03 合同作为未升版本的 accepted evidence 进入 main）
-- 进度类型：**`[MAIN-EXP]` value-free retention evidence contract 资格化**
-- 晋升标题：**`[PROMOTION] subject-vm: freeze SG-03 value-free retention contract`**
-- 集成处置：**`PROMOTE`**（重要证据 + 可复用 proposal-chain 审计工具）
+- 当前 main 版本：**`0.193.0`**（SG-03 有界临时重遇证据作为未升版本的 accepted evidence 进入 main）
+- 进度类型：**`[MAIN-EXP]` bounded temporary retention evidence qualification**
+- 晋升标题：**`[PROMOTION] subject-vm: freeze SG-03 natural re-encounter absence`**
+- 集成处置：**`PROMOTE`**（重要负证据 + 可复用重遇审计 + observer 只读性修复）
 - 验证等级：**`SCOPED`**；不执行版本发布与 `RELEASE`
-- 当前冻结科学前沿：**SG-03 非标量 retention 证据合同已建立；当前证据为 `UNRESOLVED`**
-- 当前完成边界：**4/4 source 的 proposal/bounded-write/rollback/component attribution 完整，但缺少 matched-context、rollback 后再遇和 disjoint-context controls**
-- 下一项科学边界：**可另立 SG-03 bounded temporary retention-evidence qualification；不得自动 keep、永久 retention、继承或 Stage 3C-43**
+- 当前冻结科学前沿：**SG-03 三态合同仍为 `UNRESOLVED`；24-tick 连续自然轨迹中 3/3 source 均无注册 matched-context 重遇**
+- 当前完成边界：**3/3 source 的 observer、source context、control/live proposal、rollback 与 disjoint-history control 完整；matched 与 post-rollback re-encounter 均为 0/3**
+- 下一项科学边界：**不得在本协议中延长 horizon 或放宽 context；未来 SG-03 必须独立预注册 encounter-generating 环境/输入日程，否则转回 SG-04 addressing 通用性**
 
 ## 类型化任务进度树
 
@@ -21,7 +21,8 @@ SubjectEvolution
 │   └── D1-Z 统一 Subject Graph VM
 │       ├── [FROZEN] Stage 3C-40～42
 │       ├── [DONE-NARROWED] SG-09 fixed-bootstrap proposal chain；evolved addressing 通用性归 SG-04
-│       └── [DONE-NARROWED] SG-03 value-free retention contract；当前证据 `UNRESOLVED`
+│       ├── [DONE-NARROWED] SG-03 value-free retention contract
+│       └── [DONE-NOT-QUALIFIED] SG-03 bounded temporary re-encounter；3/3 source 无自然重遇
 ├── [BRANCH-EXP] 分支实验
 │   ├── [DONE] T2～T18：表示、结构、成本、周转与安全尺度审计
 │   ├── [FAILED-QUALIFICATION] T19/T20：期末方向存在，但时间稳定性不足
@@ -168,16 +169,18 @@ T29 从相同 shared source checkpoint 配对运行 plain physical baseline 与 
 
 ## SG-03 冻结边界
 
-SG-03 已建立非标量三态 evidence contract。4/4 source 的 provenance、bounded write、rollback trace 和 edge-component attribution 通过；4/4 source 均缺少专门注册的 matched-context re-encounter、post-rollback re-encounter 与 disjoint-context control，因此 panel 为 `UNRESOLVED`。
+SG-03 已建立非标量三态 evidence contract。首轮离线审计为 `UNRESOLVED`；随后以 3 个独立 source、24-tick 连续分支、6-tick temporary write、aligned/cyclic-donor 与 guarded-live/read-only-control 预注册自然重遇资格面板。
 
-`UNRESOLVED` 不得默认 keep；`KEEP_ELIGIBLE` 只授权后续有限、临时、可回滚的 persistence qualification，不等于永久 retention。
+正式结果中，3/3 source 的 plain/observed final state、source context、control/live source proposal、rollback 和 disjoint-history control 均精确；但 matched-context re-encounter 与 post-rollback re-encounter 在 3/3 source 中均为零。因此 panel 仍为 `UNRESOLVED`，不是 `REVERT_REQUIRED`，也不达到 `KEEP_ELIGIBLE`。
+
+该结果关闭当前 24-tick 自然重遇路径。不得在同一协议中延长 horizon、放宽 categorical context 或根据结果选择事件。`UNRESOLVED` 不得默认 keep；永久 retention、继承和 learned value 仍未授权。
 
 ## 下一实现边界
 
-SG-09 与 SG-03 合同边界均已冻结，但没有授权永久 retention：
+SG-09 与 SG-03 当前路径均已冻结，但没有授权永久 retention：
 
-- 若继续 addressing/generalization，必须作为 SG-04 独立比较 normalized-dot/latest/top-1 bootstrap 与新 addressing，而不是从当前结果反馈调参；
-- 若继续 retention，只能另立 matched-context、rollback 后再遇和 disjoint-context controls 的 temporary evidence qualification；
+- 若继续 SG-03，必须独立预注册 encounter-generating 环境或输入日程，并证明它不是结果反馈复制；不得把 horizon extension 当成修复；
+- 若没有独立重遇底物，应返回 SG-04 addressing/generalization，比较 fixed bootstrap 与新 addressing 家族；
 - 不允许把 descriptive fact-coordinate ranking 当成 reward/value，也不允许自动开启 Stage 3C-43、permanent write、multi-history 或语言能力。
 
 ## 文档与证据索引

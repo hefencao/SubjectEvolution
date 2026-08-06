@@ -3,7 +3,7 @@
   "project_version": "0.193.0",
   "task_title": "[MAIN-EXP] subject-vm: qualify bounded temporary retention evidence with registered re-encounters",
   "question": "Can preregistered categorical context recurrence, post-rollback recurrence and disjoint-history controls satisfy the SG-03 value-free KEEP_ELIGIBLE evidence gate without permanent retention?",
-  "integration_disposition": "hold",
+  "integration_disposition": "promote",
   "validation_profile": "scoped",
   "source_count": 3,
   "branch_horizon_ticks": 24,
@@ -36,7 +36,52 @@
     "result-adaptive horizon",
     "result-adaptive context identity"
   ],
-  "formal_outcome": "PENDING",
-  "next_boundary": "Freeze the preregistered outcome. KEEP_ELIGIBLE would authorize only a separate bounded persistence study; UNRESOLVED or REVERT_REQUIRED must not be repaired inside this protocol.",
-  "decision_sha256": "7f8fa2c89ca83480582960ab393ebabce126bd7118de6d960ad00e68a13b3172"
+  "formal_outcome": "UNRESOLVED",
+  "next_boundary": "Do not extend the 24-tick horizon or relax context identity inside this protocol. Any future SG-03 recurrence study requires an independently preregistered encounter-generating environment/input schedule; otherwise return to SG-04 addressing generalization. Permanent retention remains unauthorized.",
+  "promotion_basis": [
+    "important-evidence",
+    "reusable-tooling",
+    "real-bug-fix"
+  ],
+  "promotion_validation_profile": "scoped",
+  "status": "sg03-bounded-temporary-retention-evidence-unresolved",
+  "passed": true,
+  "study_definition": "studies/d1z_subject_vm_sg03_bounded_temporary_retention_v1/study.json",
+  "formal_assessment_fixture": "tests/fixtures/sg03_bounded_temporary_retention.json",
+  "context_registry": "studies/d1z_subject_vm_sg03_bounded_temporary_retention_v1/context_registry.json",
+  "study_sha256": "e725d78699ab07aca3ef463a9eae46c8c51562fc440282dea7310686ac72e35f",
+  "assessment_sha256": "84b9587de7eade98886cbf3851c8f356970d498269929e89d69baa2caa80a114",
+  "integrity_contract": {
+    "source_count": 3,
+    "branch_count": 12,
+    "plain_replay_count": 12,
+    "observer_final_state_exact": true,
+    "source_context_exact": true,
+    "source_proposal_control_live_exact": true,
+    "rollback_integrity_exact": true,
+    "maximum_reconstruction_error": 2.9665930267874785e-08,
+    "runtime_hook_added": false,
+    "runtime_semantics_changed": false
+  },
+  "scientific_boundary": {
+    "registered_source_count": 3,
+    "matched_context_reencounter_source_count": 0,
+    "post_rollback_reencounter_source_count": 0,
+    "disjoint_context_control_source_count": 3,
+    "keep_eligible_source_count": 0,
+    "unresolved_source_count": 3,
+    "revert_required_source_count": 0,
+    "natural_24_tick_reencounter_observed": false,
+    "natural_24_tick_reencounter_route_closed": true,
+    "result_adaptive_horizon_authorized": false,
+    "automatic_keep_or_revert_authorized": false,
+    "permanent_retention_authorized": false
+  },
+  "observer_bug_fix": {
+    "issue": "event-filtered ledger read mutated entry_valid through a NumPy view",
+    "fixed": true,
+    "runtime_semantics_changed": false,
+    "plain_observed_final_state_exact": true
+  },
+  "decision_sha256": "e043bca40f5770b5a57c7e9b4e71a75942ff3b44e1b5be9ca79d75b833c72074"
 }

@@ -1,7 +1,7 @@
 {
   "schema": "se-subject-graph-vm-contract-v1",
   "contract_id": "partitioned-subject-graph-vm-v1",
-  "status": "sg03-value-free-retention-contract-qualified-current-evidence-unresolved",
+  "status": "sg03-bounded-temporary-retention-evidence-unresolved",
   "project_version": "0.193.0",
   "principle": "The runtime may prescribe a general cognitive architecture and causal phase order, but must not prescribe concrete cognitive contents, subjective valence, social concepts or role conclusions.",
   "graph_model": {
@@ -82,7 +82,7 @@
     "d1x_d1y": "rejected-as-primary-subject-model-retained-as-fixed-cognition-baseline",
     "trust_group_graph": "legacy-observational-structure-not-subject-vm"
   },
-  "current_stage": "sg03-value-free-retention-contract-qualified",
+  "current_stage": "sg03-bounded-temporary-retention-evidence-unresolved",
   "stage_2_contract": {
     "decision_file": "protocols/decisions/subject_graph_vm_activation_v1.json",
     "input_port_schema": "objective-entity-input-ports-v1",
@@ -1021,7 +1021,7 @@
   "thought_event_language_design_contract": {
     "status": "sg09-fixed-bootstrap-proposal-chain-resolved-no-automatic-retention",
     "authoritative_document": "docs/THOUGHT_EVENT_LANGUAGE_COGNITION.md",
-    "next_implementation_stage": "MAIN-EXP-SG03-bounded-retention-evidence-qualification-reencounter-protocol",
+    "next_implementation_stage": "RETHINK-after-SG03-no-natural-reencounter-or-SG04-addressing-generalization",
     "single_thought_representation": true,
     "short_and_long_memory_differ_only_by_lifecycle_index_cost": true,
     "rethink_action_authorized": false,
@@ -1324,7 +1324,18 @@
     "sg03_disjoint_context_control_registered": false,
     "sg03_bounded_retention_evidence_qualification_authorized": true,
     "sg03_automatic_keep_or_revert_authorized": false,
-    "sg03_permanent_retention_authorized": false
+    "sg03_permanent_retention_authorized": false,
+    "sg03_bounded_temporary_retention_qualification_completed": true,
+    "sg03_bounded_temporary_source_count": 3,
+    "sg03_bounded_temporary_observer_final_state_exact": true,
+    "sg03_bounded_temporary_matched_reencounter_source_count": 0,
+    "sg03_bounded_temporary_post_rollback_reencounter_source_count": 0,
+    "sg03_bounded_temporary_disjoint_control_source_count": 3,
+    "sg03_bounded_temporary_keep_eligible_source_count": 0,
+    "sg03_bounded_temporary_panel_outcome": "UNRESOLVED",
+    "sg03_natural_24_tick_reencounter_route_closed": true,
+    "sg03_result_adaptive_horizon_authorized": false,
+    "sg03_future_encounter_schedule_requires_independent_preregistration": true
   },
   "thought_event_t1_contract": {
     "decision_protocol": "protocols/decisions/subject_vm_thought_event_t1_v1.json",

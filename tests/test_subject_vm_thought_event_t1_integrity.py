@@ -27,12 +27,12 @@ def test_thought_event_t1_integrity_and_protocol_checksum(tmp_path: Path) -> Non
     )
 
 
-def test_epoch_contract_marks_t1_through_sg09_without_automatic_retention() -> None:
+def test_epoch_contract_marks_t1_through_sg03_natural_reencounter_boundary() -> None:
     epoch = json.loads(
         Path("protocols/epochs/subject_graph_vm_v1.json").read_text(encoding="utf-8")
     )
     assert epoch["project_version"] == "0.193.0"
-    assert epoch["current_stage"] == "sg03-value-free-retention-contract-qualified"
+    assert epoch["current_stage"] == "sg03-bounded-temporary-retention-evidence-unresolved"
     assert epoch["thought_event_t1_contract"]["forward_recall"] is False
     design = epoch["thought_event_language_design_contract"]
     assert design["t1_unified_arena_implemented"] is True
@@ -166,10 +166,21 @@ def test_epoch_contract_marks_t1_through_sg09_without_automatic_retention() -> N
     assert design["sg03_post_rollback_reencounter_registered"] is False
     assert design["sg03_disjoint_context_control_registered"] is False
     assert design["sg03_bounded_retention_evidence_qualification_authorized"] is True
+    assert design["sg03_bounded_temporary_retention_qualification_completed"] is True
+    assert design["sg03_bounded_temporary_source_count"] == 3
+    assert design["sg03_bounded_temporary_observer_final_state_exact"] is True
+    assert design["sg03_bounded_temporary_matched_reencounter_source_count"] == 0
+    assert design["sg03_bounded_temporary_post_rollback_reencounter_source_count"] == 0
+    assert design["sg03_bounded_temporary_disjoint_control_source_count"] == 3
+    assert design["sg03_bounded_temporary_keep_eligible_source_count"] == 0
+    assert design["sg03_bounded_temporary_panel_outcome"] == "UNRESOLVED"
+    assert design["sg03_natural_24_tick_reencounter_route_closed"] is True
+    assert design["sg03_result_adaptive_horizon_authorized"] is False
+    assert design["sg03_future_encounter_schedule_requires_independent_preregistration"] is True
     assert design["sg03_automatic_keep_or_revert_authorized"] is False
     assert design["sg03_permanent_retention_authorized"] is False
     assert design["t30_automatic_intervention_authorized"] is False
-    assert design["next_implementation_stage"] == "MAIN-EXP-SG03-bounded-retention-evidence-qualification-reencounter-protocol"
+    assert design["next_implementation_stage"] == "RETHINK-after-SG03-no-natural-reencounter-or-SG04-addressing-generalization"
 
 
 def test_thought_event_documentation_keeps_language_blocked_and_t14_failure_narrow() -> None:

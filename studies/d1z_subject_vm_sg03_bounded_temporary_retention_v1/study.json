@@ -2,7 +2,7 @@
   "schema": "se-study-definition-v1",
   "study_id": "d1z_subject_vm_sg03_bounded_temporary_retention_v1",
   "title": "Subject VM SG-03 bounded temporary-retention evidence qualification",
-  "status": "formal-preregistered",
+  "status": "formal-completed-unresolved",
   "scientific_stage": "subject-vm-sg03-bounded-temporary-retention-evidence",
   "integration_disposition": "hold",
   "validation_profile": "scoped",
@@ -20,5 +20,17 @@
     "minimum_post_rollback_reencounters_per_source": 1,
     "minimum_disjoint_context_controls_per_source": 1,
     "minimum_qualified_source_count": 3
+  },
+  "formal_outcome": "UNRESOLVED",
+  "formal_status": "sg03-bounded-temporary-retention-evidence-unresolved",
+  "formal_study_sha256": "e725d78699ab07aca3ef463a9eae46c8c51562fc440282dea7310686ac72e35f",
+  "formal_assessment_sha256": "84b9587de7eade98886cbf3851c8f356970d498269929e89d69baa2caa80a114",
+  "formal_fixture": "tests/fixtures/sg03_bounded_temporary_retention.json",
+  "scientific_boundary": {
+    "natural_registered_reencounter_observed": false,
+    "disjoint_context_control_qualified": true,
+    "result_adaptive_horizon_authorized": false,
+    "automatic_keep_or_revert_authorized": false,
+    "permanent_retention_authorized": false
   }
 }

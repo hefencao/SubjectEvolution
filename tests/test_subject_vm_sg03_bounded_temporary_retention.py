@@ -105,3 +105,29 @@ def test_study_workflow_is_hold_and_scoped() -> None:
         "studies/d1z_subject_vm_sg03_bounded_temporary_retention_v1/workflow.toml"
     ).read_text()
     assert "subject_vm_sg03_bounded_temporary_retention" in workflow
+
+
+def test_formal_fixture_freezes_natural_reencounter_absence() -> None:
+    fixture = json.loads(
+        Path("tests/fixtures/sg03_bounded_temporary_retention.json").read_text()
+    )
+    assert fixture["passed"] is True
+    assert fixture["panel_outcome"] == "UNRESOLVED"
+    assert fixture["integrity"]["source_count"] == 3
+    assert fixture["integrity"]["branch_count"] == 12
+    assert fixture["integrity"]["plain_replay_count"] == 12
+    assert fixture["integrity"]["observer_final_state_exact"] is True
+    assert fixture["integrity"]["source_proposal_control_live_exact"] is True
+    assert fixture["integrity"]["rollback_integrity_exact"] is True
+    assert all(
+        len(item["registered_matched_event_ids"]) == 0
+        and len(item["post_rollback_matched_event_ids"]) == 0
+        and item["disjoint_source_exact"] is True
+        for item in fixture["source_records"]
+    )
+    contract = fixture["retention_contract"]
+    assert contract["qualified_source_count"] == 0
+    assert contract["unresolved_source_count"] == 3
+    assert contract["failed_source_count"] == 0
+    assert fixture["automatic_keep_or_revert_authorized"] is False
+    assert fixture["permanent_retention_authorized"] is False

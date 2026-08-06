@@ -630,3 +630,11 @@ T29 保持 T28 六个 source、target lineage、donor/orthogonal direction 与 1
 正式状态为 `t29-bounded-crossing-feasible-but-not-donor-direction-specific`。study checksum 为 `2c9be041c1447ad1f6abb70f97b5186ee1cf1b5ad152d495fc9298698e876194`，assessment checksum 为 `e63fbb0c8bb225fe32bef9542baec905d6f83fb5e4c64ad50e43ba9c8472cb1c`。
 
 该结果说明当前 donor direction 在多数 source 中并非绝对不可达，但不能形成跨 source 方向特异性；因此关闭当前 donor-direction dose-escalation route。任何后续 target/direction/pulse 必须有新的预注册科学依据，不能通过向 T28 追加剂量、延长 horizon 或结果反馈选择 exposure 来继续。
+
+## SG-03：bounded temporary retention 自然重遇资格（post-v0.193 evidence promotion）
+
+SG-03 在 3 个独立 source 上预注册 24-tick 连续轨迹、6-tick temporary write、aligned/cyclic-donor 与 guarded-live/read-only-control。注册 context 只包含 subject、当前与历史 action/success/delay 以及 edge target identity；matched recurrence 必须由 live/control 的同一后续 event identity 交集支持。
+
+正式结果：12 个 observed branch 与 12 个 plain replay 的 final state 全部精确；3/3 source 的 source context、control/live source proposal、rollback integrity 与 disjoint-history control 通过；matched-context re-encounter 和 post-rollback re-encounter 均为 `0/3`。正式状态为 `sg03-bounded-temporary-retention-evidence-unresolved`。
+
+该结果不是 runtime 或 rollback 失败，而是连续自然轨迹没有产生注册重遇。当前 24-tick route 关闭；不得在同一协议中延长 horizon、放宽 context 或根据结果复制事件。永久 retention、自动 keep/revert、learned value 与适应度结论仍未授权。

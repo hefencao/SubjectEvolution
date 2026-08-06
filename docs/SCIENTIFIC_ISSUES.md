@@ -8,7 +8,7 @@
 
 | ID | 类型 | 状态 | 问题 | 当前证据边界 |
 |---|---|---|---|---|
-| SG-03 | 证据语义 | NARROWED | 非标量 retention 证据合同已建立；matched-context、rollback 后再遇与 disjoint-context controls 能否使 temporary write 达到 `KEEP_ELIGIBLE`？ | 当前 SG-09/Stage 3C-42 panel 为 `UNRESOLVED`；只授权另立有限、临时、可回滚的证据资格实验，不授权默认 keep 或永久 retention。 |
+| SG-03 | 证据语义 | BLOCKED | 非标量 retention 合同已建立，但什么独立底物能产生可注册的 matched-context 与 rollback 后重遇？ | 3-source、24-tick 连续自然轨迹面板的 disjoint controls 完整，但 matched/post-rollback re-encounter 均为 0/3；当前自然重遇路径关闭，禁止结果自适应延长 horizon。 |
 | SG-04 | Bootstrap 通用性 | PARKED | 哪些结果依赖 normalized-dot/latest/top-1 bootstrap addressing？ | 当前 Stage 3C 执行链已冻结；后续比较必须与新的思维链能力分离。 |
 | SG-05 | 持续性 | BLOCKED | 临时 graph-parameter 效应能否在独立论证的决策规则下持续？ | 需要可复现下游证据和单独 keep/revert 合同。 |
 | SG-06 | Topology evolution | BLOCKED | topology、readout 和 addressing 能否演化而不退化为不可诊断搜索？ | 需要成本、development、inheritance、neutralization 和健康 source 资格。 |
@@ -25,9 +25,9 @@
 
 SG-03 使用三态合同：`KEEP_ELIGIBLE / REVERT_REQUIRED / UNRESOLVED`。合同只评价 provenance、boundedness、rollback、component-attributed expression、registered recurrence 与 context isolation；不对 Objective-Fact 坐标赋正负价值，也不进行标量加权。
 
-对 SG-09 与 Stage 3C-42 冻结证据的离线审计中，4/4 source 的 proposal 与 bounded-write integrity 通过，但没有预注册 matched-context re-encounter、rollback 后再遇或 disjoint-context retention control。因此当前结果为 `UNRESOLVED`：既不授权 keep，也不要求 revert。
+对 SG-09 与 Stage 3C-42 冻结证据的离线审计中，4/4 source 的 proposal 与 bounded-write integrity 通过，但缺少注册重遇。后续 3-source、24-tick 有界临时面板补齐 disjoint-history controls，并以 plain/observed exact replay 验证 observer 中立；然而 3/3 source 的 matched-context 与 post-rollback re-encounter 均为零。
 
-`KEEP_ELIGIBLE` 即使未来通过，也只允许另立 bounded temporary persistence qualification；永久 retention、继承、learned value 与自然选择仍受阻塞。
+因此当前结果仍为 `UNRESOLVED`：既不授权 keep，也不要求 revert。当前自然重遇路径已关闭；未来必须独立论证 encounter-generating 环境/输入日程，不能在本协议中延长 horizon 或放宽 context。`KEEP_ELIGIBLE` 即使未来通过，也只允许另立 bounded temporary persistence qualification；永久 retention、继承、learned value 与自然选择仍受阻塞。
 
 ## 4. SG-10：思维链与记忆连续性
 
