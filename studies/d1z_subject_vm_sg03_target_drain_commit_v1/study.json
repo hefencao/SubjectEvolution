@@ -1,0 +1,16 @@
+{
+  "schema": "se-study-definition-v1",
+  "study_id": "d1z_subject_vm_sg03_target_drain_commit_v1",
+  "title": "SG-03 target-drain ledger-backed source qualification",
+  "status": "preregistered-before-mechanism-probe",
+  "scientific_stage": "subject-vm-sg03-target-drain-commit-availability",
+  "integration_disposition": "hold",
+  "validation_profile": "scoped",
+  "authorization": {
+    "runtime_semantics_change": false,
+    "study_only_action_schedule": true,
+    "permanent_retention": false,
+    "automatic_keep_or_revert": false,
+    "result_adaptive_horizon_or_source_selection": false
+  }
+}

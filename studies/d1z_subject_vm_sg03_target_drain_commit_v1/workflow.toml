@@ -1,0 +1,20 @@
+schema = "se-study-workflow-v1"
+study_id = "d1z_subject_vm_sg03_target_drain_commit_v1"
+title = "SG-03 target-drain ledger-backed source qualification"
+integration_disposition = "hold"
+validation_profile = "scoped"
+
+[parameters.output]
+type = "path"
+default = "analyses/d1z_subject_vm_sg03_target_drain_commit_v1/study"
+
+[parameters.registry]
+type = "path"
+default = "studies/d1z_subject_vm_sg03_target_drain_commit_v1/schedule_registry.json"
+
+[parameters.max_workers]
+type = "int"
+default = 3
+
+[steps.run]
+command = ["python", "-m", "se.experiments.subject_vm_sg03_target_drain_commit", "--registry", "{registry}", "--output", "{output}", "--max-workers", "{max_workers}", "--overwrite"]

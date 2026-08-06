@@ -1,0 +1,503 @@
+"""SG-03 target-drain and ledger-backed source qualification.
+
+The preceding scheduled panel demonstrated controlled recurrence but selected
+one transaction-prepared source that never obtained its own ledger entry because
+a prior write still occupied the same target.  This independently preregistered
+study adds a fixed seven-tick SIGNAL drain followed by sixteen fixed
+SIGNAL->MOVE encounter pairs.  It selects only an event that was target-free
+before the step and ledger-backed after the step.
+
+The schedule never writes Subject VM state and never uses prior event identity,
+delta sign/magnitude, downstream effect, or future recurrence count.
+"""
+from __future__ import annotations
+
+import argparse
+from concurrent.futures import ProcessPoolExecutor
+from dataclasses import asdict, dataclass
+import json
+from pathlib import Path
+import shutil
+from types import MethodType
+from typing import Any
+
+import numpy as np
+
+from .. import __version__
+from ..analysis.subject_vm_paired_evaluation import _branch_manifest, _finalize_pending_transients_at_export, build_plan
+from ..checkpointing import read_checkpoint_bundle
+from ..policy import Action
+from ..runtime.sim import Simulation
+from ..subject_vm.trace import ASSOCIATION_ALIGNMENT_IDENTITY
+from .subject_vm_sg03_bounded_temporary_retention import _augment_historical_roles, _snapshot_ledger
+from .subject_vm_sg03_scheduled_reencounter import (
+    _activation_trace,
+    _prepare_role_sim,
+    _record_by_seed,
+    _run_plain,
+    _softmax_probability,
+)
+from .subject_vm_sg09_proposal_formation import _capture_event, _prepare_source_task
+from .subject_vm_short_paired_study import _canonical_sha256, _sha256_file, _write_json
+
+SG03_TARGET_DRAIN_STUDY_SCHEMA = "se-subject-vm-sg03-target-drain-commit-study-v1"
+SG03_TARGET_DRAIN_BRANCH_SCHEMA = "se-subject-vm-sg03-target-drain-commit-branch-v1"
+SG03_TARGET_DRAIN_PAIR_SCHEMA = "se-subject-vm-sg03-target-drain-commit-pair-v1"
+SG03_TARGET_DRAIN_REGISTRY_SCHEMA = "se-subject-vm-sg03-target-drain-commit-registry-v1"
+_PENDING_STATUS_NAMES = {"guarded-live-pending", "read-only-control-pending"}
+
+
+@dataclass(frozen=True)
+class SG03TargetDrainParameters:
+    source_ticks: int = 2
+    drain_ticks: int = 7
+    recurrence_ticks: int = 32
+    horizon_ticks: int = 39
+    temporary_write_ticks: int = 6
+    bootstrap_subjects: int = 16
+    alignment_port: int = 30
+    backend: str = "cpu"
+    max_workers: int = 3
+
+    def validate(self) -> None:
+        if self.source_ticks != 2:
+            raise ValueError("SG-03 target-drain source ticks changed")
+        if self.temporary_write_ticks != 6 or self.drain_ticks != 7:
+            raise ValueError("SG-03 target-drain duration contract changed")
+        if self.recurrence_ticks != 32 or self.horizon_ticks != 39:
+            raise ValueError("SG-03 target-drain horizon contract changed")
+        if self.drain_ticks != self.temporary_write_ticks + 1:
+            raise ValueError("SG-03 target-drain phase must be rollback duration plus one")
+        if self.bootstrap_subjects != 16 or self.alignment_port != 30:
+            raise ValueError("SG-03 target-drain bootstrap/alignment changed")
+        if self.backend not in {"cpu", "auto"}:
+            raise ValueError("SG-03 target-drain supports cpu or auto")
+        if not 1 <= int(self.max_workers) <= 6:
+            raise ValueError("SG-03 target-drain max_workers must be in [1, 6]")
+
+
+def _load_json(path: str | Path) -> dict[str, Any]:
+    value = json.loads(Path(path).read_text(encoding="utf-8"))
+    if not isinstance(value, dict):
+        raise ValueError(f"expected JSON object: {path}")
+    return value
+
+
+def _validate_registry(registry: dict[str, Any]) -> None:
+    if registry.get("schema") != SG03_TARGET_DRAIN_REGISTRY_SCHEMA:
+        raise ValueError("unsupported SG-03 target-drain registry")
+    recorded = str(registry.get("registry_sha256", ""))
+    unsigned = dict(registry)
+    unsigned.pop("registry_sha256", None)
+    if not recorded or recorded != _canonical_sha256(unsigned):
+        raise ValueError("SG-03 target-drain registry checksum mismatch")
+    if int(registry.get("source_count", -1)) != 3:
+        raise ValueError("SG-03 target-drain requires three sources")
+    if bool(registry.get("selection_changed_after_formal_run", True)):
+        raise ValueError("SG-03 target-drain selection changed after formal run")
+    schedule = registry["schedule_contract"]
+    if (int(schedule["drain_ticks"]), int(schedule["recurrence_ticks"]), int(schedule["horizon_ticks"])) != (7, 32, 39):
+        raise ValueError("SG-03 target-drain schedule changed")
+    if schedule["drain_action"] != "SIGNAL":
+        raise ValueError("SG-03 target-drain drain action changed")
+    if bool(schedule["uses_prior_event_identity_for_selection"]):
+        raise ValueError("SG-03 target-drain may not use prior event identity for selection")
+    selection = registry["selection_contract"]
+    if not bool(selection["requires_pre_step_target_available"]):
+        raise ValueError("SG-03 target-drain requires target availability")
+    if not bool(selection["requires_post_step_ledger_backed_source"]):
+        raise ValueError("SG-03 target-drain requires ledger-backed source")
+
+
+def _target_pending(entries: list[dict[str, Any]], *, subject_id: int) -> list[dict[str, Any]]:
+    result: list[dict[str, Any]] = []
+    for entry in entries:
+        if int(entry["subject_id"]) != int(subject_id):
+            continue
+        if str(entry["status_name"]) not in _PENDING_STATUS_NAMES:
+            continue
+        for family in entry.get("families", []):
+            if (
+                str(family["family_name"]) == "edge-forward-gate"
+                and int(family["target_kind"]) == 2
+                and int(family["target_index"]) == 0
+                and int(family["target_id"]) == 1
+            ):
+                result.append(entry)
+                break
+    return result
+
+
+def _event_ledger(entries: list[dict[str, Any]], *, subject_id: int, event_id: int) -> list[dict[str, Any]]:
+    return [
+        entry for entry in entries
+        if int(entry["subject_id"]) == int(subject_id)
+        and int(entry["event_id"]) == int(event_id)
+        and str(entry["status_name"]) in _PENDING_STATUS_NAMES
+    ]
+
+
+def _install_schedule(
+    sim: Simulation,
+    *,
+    subject_id: int,
+    source_tick: int,
+    move_action: Action,
+    drain_ticks: int,
+) -> dict[str, Any]:
+    original = sim.policy.decide
+    rows = np.flatnonzero(sim.entities.primary_subject_id == np.uint64(subject_id)).astype(np.int32)
+    if rows.size != 1:
+        raise ValueError("SG-03 target-drain subject missing or ambiguous")
+    world_row = int(rows[0])
+    start_x = int(sim.entities.x[world_row])
+    start_y = int(sim.entities.y[world_row])
+    first_x = 1.0 if start_x < int(sim.cfg.world.width) - 1 else -1.0
+    second_x = -first_x
+    audit: dict[str, Any] = {
+        "subject_id": int(subject_id),
+        "drain_ticks": int(drain_ticks),
+        "move_action": int(move_action),
+        "move_action_name": move_action.name,
+        "source_x": start_x,
+        "source_y": start_y,
+        "first_move_direction_x": first_x,
+        "second_move_direction_x": second_x,
+        "override_count": 0,
+        "signal_count": 0,
+        "move_count": 0,
+        "forced_action_mask_failures": 0,
+        "position_records": [],
+    }
+
+    def decide_with_schedule(self: Any, **kwargs: Any) -> Any:
+        decision = original(**kwargs)
+        tick = int(kwargs["tick"])
+        branch_step = tick - int(source_tick) + 1
+        active = np.asarray(kwargs["active"], dtype=np.int32)
+        positions = np.flatnonzero(sim.entities.primary_subject_id[active] == np.uint64(subject_id))
+        if positions.size != 1:
+            raise ValueError("SG-03 target-drain subject died or became ambiguous")
+        position = int(positions[0])
+        if branch_step <= int(drain_ticks):
+            phase = "drain-signal"
+            forced = Action.SIGNAL
+            direction_x = 0.0
+            move_ordinal = 0
+        else:
+            recurrence_step = branch_step - int(drain_ticks)
+            if recurrence_step % 2 == 1:
+                phase = "recurrence-signal"
+                forced = Action.SIGNAL
+                direction_x = 0.0
+                move_ordinal = 0
+            else:
+                phase = "recurrence-move"
+                forced = move_action
+                move_ordinal = recurrence_step // 2
+                direction_x = first_x if move_ordinal % 2 == 1 else second_x
+        action_id = int(forced)
+        mask = np.asarray(decision.action_mask, dtype=bool)
+        if not bool(mask[position, action_id]):
+            audit["forced_action_mask_failures"] += 1
+            raise ValueError("SG-03 target-drain scheduled action is masked")
+        probability = _softmax_probability(
+            decision,
+            row=position,
+            action=action_id,
+            temperature=float(sim.cfg.policy.temperature),
+        )
+        baseline_action = int(np.asarray(decision.action, dtype=np.int32)[position])
+        decision.action[position] = action_id
+        decision.probability[position] = np.float32(probability)
+        decision.direction_x[position] = np.float32(direction_x)
+        decision.direction_y[position] = np.float32(0.0)
+        audit["override_count"] += 1
+        if forced == Action.SIGNAL:
+            audit["signal_count"] += 1
+        else:
+            audit["move_count"] += 1
+        audit["position_records"].append({
+            "tick": tick,
+            "branch_step": branch_step,
+            "phase": phase,
+            "move_ordinal": int(move_ordinal),
+            "world_row": int(active[position]),
+            "x_before": int(sim.entities.x[int(active[position])]),
+            "y_before": int(sim.entities.y[int(active[position])]),
+            "baseline_action": baseline_action,
+            "forced_action": action_id,
+            "forced_probability_under_policy": probability,
+            "direction_x": float(direction_x),
+            "direction_y": 0.0,
+        })
+        return decision
+
+    sim.policy.decide = MethodType(decide_with_schedule, sim.policy)
+    return audit
+
+
+def _run_observed(
+    sim: Simulation,
+    *,
+    output_dir: Path,
+    plan: dict[str, Any],
+    schedule_audit: dict[str, Any],
+    target_subject_id: int,
+) -> dict[str, Any]:
+    seen: set[int] = set()
+    event_records: list[dict[str, Any]] = []
+    ledger_timeline: list[dict[str, Any]] = []
+    seen_ledger_states: set[tuple[int, int, int, int]] = set()
+    sim.enable_subject_vm_activation_contribution_trace(
+        metadata={"study": "SG-03-target-drain-commit", "observer_role": "activation-component-audit"},
+        subject_ids=(int(target_subject_id),),
+    )
+    while int(sim.tick) < int(plan["final_tick"]):
+        pre_tick = int(sim.tick)
+        pre_entries = _snapshot_ledger(sim, tick=pre_tick)
+        pre_pending = _target_pending(pre_entries, subject_id=target_subject_id)
+        sim.step()
+        current_tick = int(sim.tick)
+        post_entries = _snapshot_ledger(sim, tick=current_tick)
+        trace = sim.subject_vm.trace_storage
+        if trace is None:
+            raise ValueError("SG-03 target-drain branch lacks trace storage")
+        for row, slot in np.argwhere(trace.event_valid).tolist():
+            event_id = int(trace.event_id[row, slot])
+            if event_id in seen:
+                continue
+            seen.add(event_id)
+            event = _capture_event(sim, row=int(row), slot=int(slot))
+            if int(event["event_tick"]) == pre_tick and int(event["subject_id"]) == int(target_subject_id):
+                event["pre_step_target_pending_count"] = len(pre_pending)
+                event["pre_step_target_available"] = len(pre_pending) == 0
+                event["post_step_event_ledger_records"] = _event_ledger(
+                    post_entries, subject_id=target_subject_id, event_id=event_id
+                )
+                event["post_step_ledger_backed"] = bool(event["post_step_event_ledger_records"])
+            else:
+                event["pre_step_target_pending_count"] = None
+                event["pre_step_target_available"] = None
+                event["post_step_event_ledger_records"] = []
+                event["post_step_ledger_backed"] = False
+            event_records.append(event)
+        for entry in post_entries:
+            key = (int(entry["subject_id"]), int(entry["event_id"]), int(entry["status"]), int(entry["observed_tick"]))
+            if key not in seen_ledger_states:
+                seen_ledger_states.add(key)
+                ledger_timeline.append(entry)
+    _augment_historical_roles(event_records)
+    event_records.sort(key=lambda item: (item["event_tick"], item["event_id"]))
+    finalization = _finalize_pending_transients_at_export(sim, final_tick=int(plan["final_tick"]))
+    checkpoint = sim.save_full_checkpoint(output_dir / "final.sechk")
+    metadata, _ = read_checkpoint_bundle(checkpoint)
+    # A zero-tick run executes the authoritative output-finalization path without
+    # advancing state; manual pre/post-step observation alone does not close the
+    # activation contribution trace writers.
+    sim.run(until_tick=sim.tick)
+    activation_manifest, activation_events = _activation_trace(output_dir)
+    return {
+        "final_checkpoint": str(Path(checkpoint).resolve()),
+        "final_checkpoint_file_sha256": _sha256_file(checkpoint),
+        "final_checkpoint_state_sha256": str(metadata["state_sha256"]),
+        "event_records": event_records,
+        "ledger_timeline": sorted(ledger_timeline, key=lambda item: (item["observed_tick"], item["subject_id"], item["event_id"], item["status"])),
+        "activation_contribution_manifest": activation_manifest,
+        "activation_contribution_events": activation_events,
+        "transient_finalization": finalization,
+        "schedule_audit": schedule_audit,
+        "observer_is_read_only": True,
+    }
+
+
+def _run_variant(
+    *,
+    source_record: dict[str, Any],
+    output_root: str,
+    registry_record: dict[str, Any],
+    schedule_name: str,
+    move_action_id: int,
+    role: str,
+    parameters: SG03TargetDrainParameters,
+) -> dict[str, Any]:
+    source = Path(source_record["source_checkpoint"])
+    seed = int(source_record["seed"])
+    root = Path(output_root) / f"seed_{seed}" / schedule_name / role
+    plan = build_plan(
+        source,
+        horizon_ticks=parameters.horizon_ticks,
+        finalize_pending_transients_at_export=True,
+        rollback_after_ticks_override=parameters.temporary_write_ticks,
+        association_coordinate_alignment_mode_override=ASSOCIATION_ALIGNMENT_IDENTITY,
+        association_coordinate_alignment_port_override=parameters.alignment_port,
+        association_coordinate_alignment_origin_tick_override=int(source_record["source_tick"]),
+    )
+    _write_json(root / "paired_plan.json", plan)
+    move_action = Action(int(move_action_id))
+    subject_id = int(registry_record["subject_id"])
+    observed = _prepare_role_sim(
+        source, root / "observed", plan=plan, role=role,
+        source_tick=int(source_record["source_tick"]), parameters=parameters,
+    )
+    plain = _prepare_role_sim(
+        source, root / "plain", plan=plan, role=role,
+        source_tick=int(source_record["source_tick"]), parameters=parameters,
+    )
+    observed_audit = _install_schedule(
+        observed, subject_id=subject_id, source_tick=int(source_record["source_tick"]),
+        move_action=move_action, drain_ticks=parameters.drain_ticks,
+    )
+    plain_audit = _install_schedule(
+        plain, subject_id=subject_id, source_tick=int(source_record["source_tick"]),
+        move_action=move_action, drain_ticks=parameters.drain_ticks,
+    )
+    plain_record = _run_plain(plain, output_dir=root / "plain", plan=plan, schedule_audit=plain_audit)
+    observed_record = _run_observed(
+        observed, output_dir=root / "observed", plan=plan,
+        schedule_audit=observed_audit, target_subject_id=subject_id,
+    )
+    observer_exact = plain_record["final_checkpoint_state_sha256"] == observed_record["final_checkpoint_state_sha256"]
+    if not observer_exact:
+        raise ValueError("SG-03 target-drain observer changed final state")
+    if plain_audit["position_records"] != observed_audit["position_records"]:
+        raise ValueError("SG-03 target-drain plain/observed schedule drifted")
+    record: dict[str, Any] = {
+        "schema": SG03_TARGET_DRAIN_BRANCH_SCHEMA,
+        "project_version": __version__,
+        "seed": seed,
+        "schedule": schedule_name,
+        "move_action": int(move_action),
+        "move_action_name": move_action.name,
+        "role": role,
+        "plan_sha256": plan["plan_sha256"],
+        "branch_id": _branch_manifest(plan, role)["branch_id"],
+        "source_checkpoint_state_sha256": source_record["source_checkpoint_state_sha256"],
+        "subject_id": subject_id,
+        "plain": plain_record,
+        "observed": observed_record,
+        "observer_final_state_exact": observer_exact,
+        "input_schedule_plain_observed_exact": True,
+        "runtime_hook_added": True,
+        "runtime_hook_scope": "study-only-SIGNAL-and-reversible-MOVE-policy-override",
+        "subject_vm_state_written_by_schedule": False,
+    }
+    record["record_sha256"] = _canonical_sha256(record)
+    _write_json(root / "branch_record.json", record)
+    return record
+
+
+def run_sg03_target_drain_commit_study(
+    *,
+    registry_path: str | Path,
+    output_dir: str | Path,
+    parameters: SG03TargetDrainParameters = SG03TargetDrainParameters(),
+    overwrite: bool = False,
+) -> dict[str, Any]:
+    parameters.validate()
+    registry_file = Path(registry_path).expanduser().resolve()
+    registry = _load_json(registry_file)
+    _validate_registry(registry)
+    config_path = Path(registry["source_generation"]["config"]).resolve()
+    if _sha256_file(config_path) != registry["source_generation"]["config_file_sha256"]:
+        raise ValueError("SG-03 target-drain source config checksum mismatch")
+    root = Path(output_dir).expanduser().resolve()
+    if root.exists():
+        if not overwrite:
+            raise FileExistsError(root)
+        shutil.rmtree(root)
+    root.mkdir(parents=True)
+    seeds = tuple(int(item["seed"]) for item in registry["source_records"])
+    with ProcessPoolExecutor(max_workers=min(parameters.max_workers, len(seeds))) as pool:
+        futures = {
+            seed: pool.submit(
+                _prepare_source_task,
+                config_path=str(config_path), seed=seed,
+                output_root=str(root), parameters=parameters,
+            ) for seed in seeds
+        }
+        source_records = {seed: futures[seed].result() for seed in seeds}
+    schedules = {
+        "matched-move-resource": int(Action.MOVE_RESOURCE),
+        "disjoint-move-social": int(Action.MOVE_SOCIAL),
+    }
+    roles = ("read-only-control", "guarded-live")
+    tasks = [(seed, schedule, action, role) for seed in seeds for schedule, action in schedules.items() for role in roles]
+    branch_records: list[dict[str, Any]] = []
+    with ProcessPoolExecutor(max_workers=parameters.max_workers) as pool:
+        futures = [
+            pool.submit(
+                _run_variant,
+                source_record=source_records[seed], output_root=str(root),
+                registry_record=_record_by_seed(registry, seed),
+                schedule_name=schedule, move_action_id=action,
+                role=role, parameters=parameters,
+            ) for seed, schedule, action, role in tasks
+        ]
+        for future in futures:
+            branch_records.append(future.result())
+    pairs: list[dict[str, Any]] = []
+    for seed in seeds:
+        branches = {(item["schedule"], item["role"]): item for item in branch_records if int(item["seed"]) == seed}
+        pair: dict[str, Any] = {
+            "schema": SG03_TARGET_DRAIN_PAIR_SCHEMA,
+            "seed": seed,
+            "source_record": source_records[seed],
+            "registered_subject": _record_by_seed(registry, seed),
+            "branches": {schedule: {role: branches[(schedule, role)] for role in roles} for schedule in schedules},
+        }
+        pair["pair_sha256"] = _canonical_sha256(pair)
+        pairs.append(pair)
+        _write_json(root / f"seed_{seed}" / "pair_record.json", pair)
+    payload: dict[str, Any] = {
+        "schema": SG03_TARGET_DRAIN_STUDY_SCHEMA,
+        "project_version": __version__,
+        "parameters": asdict(parameters),
+        "registry": str(registry_file),
+        "registry_file_sha256": _sha256_file(registry_file),
+        "registry_sha256": registry["registry_sha256"],
+        "source_config": str(config_path),
+        "source_config_file_sha256": _sha256_file(config_path),
+        "source_records": [source_records[seed] for seed in seeds],
+        "pair_records": pairs,
+        "source_count": len(seeds),
+        "branch_count": len(branch_records),
+        "plain_replay_count": len(branch_records),
+        "schedule_contract": registry["schedule_contract"],
+        "selection_contract": registry["selection_contract"],
+        "observer_is_post_step_read_only": True,
+        "runtime_hook_added": True,
+        "runtime_hook_scope": "study-only-SIGNAL-and-reversible-MOVE-policy-override",
+        "runtime_semantics_changed_outside_study": False,
+        "subject_vm_state_written_by_schedule": False,
+        "prior_event_identity_used_by_selection": False,
+        "prior_delta_or_outcome_used_by_selection": False,
+        "automatic_persistence_authorized": False,
+        "permanent_retention_authorized": False,
+        "natural_ecology_claim_authorized": False,
+        "value_or_fitness_claim_authorized": False,
+    }
+    payload["study_sha256"] = _canonical_sha256(payload)
+    _write_json(root / "study_report.json", payload)
+    return payload
+
+
+def main() -> None:
+    parser = argparse.ArgumentParser(description="运行 SG-03 target-drain ledger-backed source 资格面板。")
+    parser.add_argument("--registry", required=True)
+    parser.add_argument("--output", required=True)
+    parser.add_argument("--backend", choices=("cpu", "auto"), default="cpu")
+    parser.add_argument("--max-workers", type=int, default=3)
+    parser.add_argument("--overwrite", action="store_true")
+    args = parser.parse_args()
+    report = run_sg03_target_drain_commit_study(
+        registry_path=args.registry,
+        output_dir=args.output,
+        parameters=SG03TargetDrainParameters(backend=args.backend, max_workers=int(args.max_workers)),
+        overwrite=args.overwrite,
+    )
+    print(json.dumps({"study_sha256": report["study_sha256"]}, ensure_ascii=False))
+
+
+if __name__ == "__main__":
+    main()

@@ -1,0 +1,67 @@
+{
+  "schema": "se-subject-vm-sg03-target-drain-commit-registry-v1",
+  "project_version": "0.193.0",
+  "source_generation": {
+    "config": "configs/mvp_short_subject_vm_stage3c25_winner_basin_audit.json",
+    "config_file_sha256": "1b2210a7bda4dd83dc775c13930c3526af9ecffdb3f15b9274c050ac4790803e",
+    "source_ticks": 2,
+    "bootstrap_subjects": 16
+  },
+  "schedule_contract": {
+    "drain_ticks": 7,
+    "temporary_write_ticks": 6,
+    "drain_derivation": "temporary_write_ticks + 1; fixed before any target-drain run",
+    "recurrence_ticks": 32,
+    "horizon_ticks": 39,
+    "drain_action": "SIGNAL",
+    "recurrence_pattern": "SIGNAL then reversible MOVE, repeated for 16 fixed pairs",
+    "matched_move_action": "MOVE_RESOURCE",
+    "disjoint_move_action": "MOVE_SOCIAL",
+    "move_direction_rule": "at source choose +x first when x < width-1, otherwise -x; alternate sign on each MOVE occurrence",
+    "physical_commit_equivalence": "MOVE_RESOURCE and MOVE_SOCIAL use the same movable-action velocity commit path; SIGNAL steps are identical",
+    "uses_prior_event_identity_for_selection": false,
+    "uses_prior_context_delta_or_outcome": false,
+    "result_adaptive_extension": false
+  },
+  "selection_contract": {
+    "source_event_rule": "first event after drain where current action is scheduled MOVE, single historical action is SIGNAL, both success=true, delay=1, edge-forward-gate target=(kind=2,index=0,id=1), transaction prepared, pre-step pending count for that target is zero, and post-step ledger contains the same event id as committed/control-reserved",
+    "requires_pre_step_target_available": true,
+    "requires_post_step_ledger_backed_source": true,
+    "source_selection_uses_delta_sign_or_magnitude": false,
+    "source_selection_uses_live_control_difference": false,
+    "source_selection_uses_future_reencounter_count": false,
+    "source_must_match_between_live_and_control": true,
+    "forbidden_prior_source_event_ids": [
+      17179869189,
+      34359738372,
+      55834574863
+    ],
+    "minimum_matched_reencounters_per_source": 2,
+    "minimum_post_rollback_reencounters_per_source": 1,
+    "minimum_disjoint_context_controls_per_source": 1,
+    "minimum_keep_eligible_source_count": 3
+  },
+  "source_records": [
+    {
+      "seed": 12307,
+      "subject_id": 1000000008,
+      "subject_selection": "reuse-frozen-stable-subject-anchor-only"
+    },
+    {
+      "seed": 12308,
+      "subject_id": 1000000006,
+      "subject_selection": "reuse-frozen-stable-subject-anchor-only"
+    },
+    {
+      "seed": 12401,
+      "subject_id": 1000000028,
+      "subject_selection": "reuse-frozen-stable-subject-anchor-only"
+    }
+  ],
+  "source_count": 3,
+  "selection_changed_after_formal_run": false,
+  "automatic_persistence_authorized": false,
+  "permanent_retention_authorized": false,
+  "natural_ecology_claim_authorized": false,
+  "registry_sha256": "b79df25a01c46b59fe5fa471e8598e9ba8ae740951ac5944ceb0658781f0aad8"
+}
