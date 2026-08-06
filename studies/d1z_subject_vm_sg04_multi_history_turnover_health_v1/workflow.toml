@@ -1,0 +1,27 @@
+schema = "se-study-workflow-v1"
+study_id = "d1z_subject_vm_sg04_multi_history_turnover_health_v1"
+title = "SG-04 multi-history fact-read physical-cost turnover health"
+integration_disposition = "hold"
+validation_profile = "integration"
+
+[parameters.turnover_config]
+type = "path"
+default = "studies/d1n_staged_turnover_qualification_v1/frozen/qualification/source_config.json"
+
+[parameters.subject_vm_config]
+type = "path"
+default = "configs/mvp_short_subject_vm_thought_event_t13_physical_cost.json"
+
+[parameters.analysis_root]
+type = "path"
+default = "analyses/d1z_subject_vm_sg04_multi_history_turnover_health_v1/final"
+
+[parameters.max_workers]
+type = "int"
+default = 6
+
+[steps.run]
+command = ["python", "-m", "se.experiments.subject_vm_sg04_multi_history_turnover_health", "--turnover-config", "{turnover_config}", "--subject-vm-config", "{subject_vm_config}", "--output", "{analysis_root}/study", "--max-workers", "{max_workers}", "--overwrite"]
+
+[steps.assess]
+command = ["python", "-m", "se.analysis.subject_vm_sg04_multi_history_turnover_health", "--study-report", "{analysis_root}/study/study_report.json", "--output", "{analysis_root}/sg04_multi_history_turnover_health.json", "--summary-output", "{analysis_root}/summary.md"]

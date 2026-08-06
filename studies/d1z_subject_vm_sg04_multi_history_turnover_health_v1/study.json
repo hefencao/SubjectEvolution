@@ -1,0 +1,18 @@
+{
+  "schema": "se-study-definition-v1",
+  "study_id": "d1z_subject_vm_sg04_multi_history_turnover_health_v1",
+  "title": "SG-04 multi-history fact-read physical-cost turnover health",
+  "status": "formal-independent-source-turnover-qualification",
+  "scientific_stage": "subject-vm-sg04-multi-history-turnover-health",
+  "integration_disposition": "hold",
+  "validation_profile": "integration",
+  "authorization": {
+    "source_panel": [13801, 13802, 13803],
+    "branch_ticks": 480,
+    "checkpoints": [120, 240, 360, 480],
+    "equal_fact_runtime_semantics_fixed": true,
+    "normalization_placement_selection": false,
+    "runtime_default_top2": false,
+    "retention_or_fitness_claim": false
+  }
+}

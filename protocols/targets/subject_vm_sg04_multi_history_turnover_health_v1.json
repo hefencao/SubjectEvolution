@@ -1,0 +1,63 @@
+{
+  "schema": "se-subject-vm-sg04-multi-history-turnover-health-registry-v1",
+  "project_version": "0.193.0",
+  "task_title": "[MAIN-EXP] subject-vm: qualify multi-history fact-read turnover health",
+  "turnover_config": "studies/d1n_staged_turnover_qualification_v1/frozen/qualification/source_config.json",
+  "turnover_config_file_sha256": "8d22e5c5dab1298ace2af582c3710fc89098fc65a0dc914325de9634a6df4cff",
+  "subject_vm_config": "configs/mvp_short_subject_vm_thought_event_t13_physical_cost.json",
+  "subject_vm_config_file_sha256": "81aa69513769b365a1b4b0c65ec8274e6a7d8346a5d74dc99749d79a01a3e320",
+  "source_panel": [
+    13801,
+    13802,
+    13803
+  ],
+  "source_ticks": 1,
+  "branch_ticks": 480,
+  "checkpoints": [
+    120,
+    240,
+    360,
+    480
+  ],
+  "initial_population": 128,
+  "background_recall_physical_scale": 7.8125e-06,
+  "fact_read_cost_contract": {
+    "cost_units_per_extra_reference": 22,
+    "energy_per_cost_unit": 7.8125e-06,
+    "content_or_outcome_weighted": false
+  },
+  "arms": [
+    "top1-enabled-sham",
+    "top2-count-only",
+    "top2-physical",
+    "top2-no-modulation-equal-cost-control"
+  ],
+  "association_bootstrap": {
+    "readout_only": true,
+    "action_output_ports": [],
+    "nodes": [
+      12,
+      13,
+      14,
+      15,
+      16
+    ],
+    "trace_ports": [
+      0,
+      1,
+      2,
+      27,
+      29
+    ],
+    "evolved_topology": false
+  },
+  "health_contract": "T14 CHECKPOINT_CONTRACT at ticks 121/241/361/481",
+  "forbidden": {
+    "select_normalization_placement": true,
+    "change_runtime_default_candidate_limit": true,
+    "reduce_cost_after_observation": true,
+    "replace_seed_after_observation": true,
+    "retention_or_fitness_claim": true
+  },
+  "registry_sha256": "d4a10a8d7a6a40146ee93772dbd3f17d2ba125399845f1b45608ed5a540c59ad"
+}
