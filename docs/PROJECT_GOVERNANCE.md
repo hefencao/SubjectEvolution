@@ -237,6 +237,14 @@ release project archive 与 exploration snapshot 不是同一种工件：
 
 `git diff`/patch 天生只保存 tree delta，不能保存 branch ref、commit graph、原 commit SHA、作者和提交消息。凡 promotion 来源于探索分支，patch 不得单独作为完整交付；必须生成 promotion handoff：
 
+每轮交付 promotion handoff 时，聊天中的交付说明必须给出：
+
+1. `se-promotion-handoff verify --handoff <file>`；
+2. 同时恢复 promotion 与 exploration 两侧历史的 `restore` 命令；
+3. 直接恢复原 exploration snapshot 的命令。
+
+若上一轮遗漏，下一轮必须补齐。命令是交付合同的一部分，不能只依赖 README 或文件内 manifest。
+
 ```text
 promotion-handoff.zip
 ├── PROMOTION_HANDOFF.json

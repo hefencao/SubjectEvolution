@@ -151,3 +151,73 @@ def test_promotion_handoff_rejects_unselected_or_out_of_order_history(
             tree_relation="exact",
             rationale="invalid commit",
         )
+
+
+
+def test_promotion_handoff_normalizes_symbolic_head_to_named_branch(
+    tmp_path: Path,
+) -> None:
+    project = _project(tmp_path)
+    _git(project, "switch", "-q", "-c", "branch-exp/example")
+    (project / "change.txt").write_text("exploration\n")
+    _git(project, "add", "-A")
+    _git(project, "commit", "-q", "-m", "exploration")
+    selected = _git(project, "rev-parse", "HEAD")
+    snapshot = tmp_path / "exploration.zip"
+    build_snapshot(project, snapshot, baseline_ref="main")
+
+    _git(project, "switch", "-q", "main")
+    _git(project, "switch", "-q", "-c", "promote/example")
+    _git(project, "merge", "--squash", "branch-exp/example")
+    _git(project, "commit", "-q", "-m", "promotion")
+    promotion_head = _git(project, "rev-parse", "HEAD")
+
+    handoff = tmp_path / "head-promotion.zip"
+    package_promotion_handoff(
+        project,
+        handoff,
+        baseline_ref="main~0",
+        promotion_ref="HEAD",
+        exploration_snapshot=snapshot,
+        selected_commits=[selected],
+        promotion_mode="squash-selected",
+        tree_relation="exact",
+        rationale="Symbolic HEAD must be stored as its named local branch.",
+    )
+    manifest = _manifest(handoff)
+    assert manifest["promotion"]["ref"] == "promote/example"
+
+    promotion_restore = tmp_path / "promotion-restore"
+    exploration_restore = tmp_path / "exploration-restore"
+    restored = restore_promotion_handoff(
+        handoff, promotion_restore, exploration_restore
+    )
+    assert restored["passed"] is True
+    assert _git(promotion_restore, "branch", "--show-current") == "promote/example"
+    assert _git(promotion_restore, "rev-parse", "HEAD") == promotion_head
+
+
+def test_promotion_handoff_rejects_detached_symbolic_head(tmp_path: Path) -> None:
+    project = _project(tmp_path)
+    baseline = _git(project, "rev-parse", "main")
+    _git(project, "switch", "-q", "-c", "branch-exp/example")
+    (project / "change.txt").write_text("exploration\n")
+    _git(project, "add", "-A")
+    _git(project, "commit", "-q", "-m", "exploration")
+    selected = _git(project, "rev-parse", "HEAD")
+    snapshot = tmp_path / "exploration.zip"
+    build_snapshot(project, snapshot, baseline_ref="main")
+    _git(project, "switch", "--detach", "-q", selected)
+
+    with pytest.raises(ValueError, match="detached HEAD"):
+        package_promotion_handoff(
+            project,
+            tmp_path / "detached.zip",
+            baseline_ref=baseline,
+            promotion_ref="HEAD",
+            exploration_snapshot=snapshot,
+            selected_commits=[selected],
+            promotion_mode="preserve-selected",
+            tree_relation="exact",
+            rationale="Detached HEAD must not become a manifest branch name.",
+        )

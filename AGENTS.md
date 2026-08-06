@@ -63,6 +63,7 @@ Git 工件职责必须区分：
 - 跨机器继续多提交分支时必须恢复 bundle；只需要最终树时才使用 cumulative patch；
 - 含 merge commit 的探索可以由 bundle 原样恢复，但默认不得把 merge commit列为 promotion commit，应清理历史或在 promotion 分支重做。
 - 由探索分支产生的 promotion patch 只能表示最终树差异，禁止单独称为完整交接；必须同时生成 promotion handoff，绑定 promotion bundle、原 exploration snapshot、selected commits、promotion commits 和 tree relation。
+- 每轮只要交付 complete promotion handoff，最终回复必须同时给出可直接执行的 `verify` 与双仓库 `restore` 命令；还应给出嵌套 exploration snapshot 的原分支恢复命令。若上一轮遗漏，下一轮必须先补齐，不得只给文件链接。
 
 portable handoff 必须来自干净、具名的 Git 分支，并验证 baseline 是 HEAD 祖先；未提交工作树不得仅靠 manifest 中的 HEAD 冒充已封缄状态。
 

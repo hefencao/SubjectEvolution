@@ -172,6 +172,54 @@ def _assert_clean(project: Path) -> None:
         raise RuntimeError("promotion handoff requires a clean worktree")
 
 
+def _normalize_promotion_branch(project: Path, promotion_ref: str) -> str:
+    """Return a restorable local branch name for a promotion ref.
+
+    A symbolic ``HEAD`` is convenient at pack time but is not a legal branch
+    name to recreate during restore.  Resolve it eagerly and reject detached
+    HEADs so the manifest never stores an ambiguous pseudo-ref.
+    """
+
+    candidate = promotion_ref.strip()
+    if not candidate:
+        raise ValueError("promotion ref must not be empty")
+    if candidate == "HEAD":
+        symbolic = _run(
+            project,
+            "git",
+            "symbolic-ref",
+            "--quiet",
+            "--short",
+            "HEAD",
+            check=False,
+        )
+        if symbolic.returncode != 0 or not str(symbolic.stdout).strip():
+            raise ValueError(
+                "promotion_ref=HEAD requires an attached named local branch; "
+                "detached HEAD cannot be packaged as a restorable promotion"
+            )
+        candidate = str(symbolic.stdout).strip()
+    if candidate.startswith("refs/heads/"):
+        candidate = candidate[len("refs/heads/") :]
+    if not candidate or candidate == "HEAD":
+        raise ValueError("promotion ref must resolve to a named local branch")
+    exists = _run(
+        project,
+        "git",
+        "show-ref",
+        "--verify",
+        "--quiet",
+        f"refs/heads/{candidate}",
+        check=False,
+    )
+    if exists.returncode != 0:
+        raise ValueError(
+            "promotion ref must name a local branch (or attached HEAD): "
+            f"{promotion_ref}"
+        )
+    return candidate
+
+
 def package_promotion_handoff(
     project: Path,
     output: Path,
@@ -198,8 +246,9 @@ def package_promotion_handoff(
     if not rationale.strip():
         raise ValueError("promotion handoff requires a non-empty rationale")
 
+    promotion_branch = _normalize_promotion_branch(project, promotion_ref)
     baseline_commit = _git(project, "rev-parse", f"{baseline_ref}^{{commit}}")
-    promotion_commit = _git(project, "rev-parse", f"{promotion_ref}^{{commit}}")
+    promotion_commit = _git(project, "rev-parse", f"{promotion_branch}^{{commit}}")
     ancestor = _run(
         project,
         "git",
@@ -243,7 +292,7 @@ def package_promotion_handoff(
 
     with tempfile.TemporaryDirectory(prefix="se-promotion-handoff-") as temp_name:
         temp = Path(temp_name)
-        root = temp / f"se_promotion_{_safe_name(promotion_ref)}_{promotion_commit[:12]}"
+        root = temp / f"se_promotion_{_safe_name(promotion_branch)}_{promotion_commit[:12]}"
         artifacts = root / "artifacts"
         artifacts.mkdir(parents=True)
 
@@ -259,7 +308,7 @@ def package_promotion_handoff(
             )
         )
         bundle = artifacts / "promotion.bundle"
-        _run(project, "git", "bundle", "create", str(bundle), promotion_ref)
+        _run(project, "git", "bundle", "create", str(bundle), promotion_branch)
         _run(project, "git", "bundle", "verify", str(bundle))
         nested_snapshot = artifacts / "exploration_snapshot.zip"
         shutil.copy2(exploration_snapshot, nested_snapshot)
@@ -286,7 +335,7 @@ def package_promotion_handoff(
                 "tree": baseline_tree,
             },
             "promotion": {
-                "ref": promotion_ref,
+                "ref": promotion_branch,
                 "commit": promotion_commit,
                 "tree": promotion_tree,
                 "commits": promotion_commits,
