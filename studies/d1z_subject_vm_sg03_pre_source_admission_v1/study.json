@@ -1,0 +1,18 @@
+{
+  "schema": "se-study-definition-v1",
+  "study_id": "d1z_subject_vm_sg03_pre_source_admission_v1",
+  "title": "Subject VM SG-03 treatment-free pre-source admission",
+  "status": "formal-controlled-admission-qualification",
+  "scientific_stage": "subject-vm-sg03-pre-source-admission",
+  "integration_disposition": "promote",
+  "validation_profile": "scoped",
+  "authorization": {
+    "runtime_hook": false,
+    "runtime_semantics_change": false,
+    "permanent_retention": false,
+    "automatic_persistence": false,
+    "single_read_only_admission_history": true,
+    "exact_pre_source_split": true,
+    "post_source_ticks": 32
+  }
+}

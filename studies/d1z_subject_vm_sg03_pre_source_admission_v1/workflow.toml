@@ -1,0 +1,28 @@
+schema = "se-study-workflow-v1"
+study_id = "d1z_subject_vm_sg03_pre_source_admission_v1"
+title = "SG-03 treatment-free pre-source admission"
+integration_disposition = "promote"
+validation_profile = "scoped"
+
+[parameters.registry]
+type = "path"
+default = "studies/d1z_subject_vm_sg03_pre_source_admission_v1/schedule_registry.json"
+
+[parameters.study_root]
+type = "path"
+default = "analyses/d1z_subject_vm_sg03_pre_source_admission_v1/study"
+
+[parameters.analysis_root]
+type = "path"
+default = "analyses/d1z_subject_vm_sg03_pre_source_admission_v1/final"
+
+[parameters.max_workers]
+type = "int"
+default = 3
+
+[steps.run]
+command = ["python", "-m", "se.experiments.subject_vm_sg03_pre_source_admission", "--registry", "{registry}", "--output", "{study_root}", "--max-workers", "{max_workers}", "--overwrite"]
+
+[steps.assess]
+depends_on = ["run"]
+command = ["python", "-m", "se.analysis.subject_vm_sg03_pre_source_admission", "--study-report", "{study_root}/study_report.json", "--registry", "{registry}", "--dossier-output", "{analysis_root}/evidence_dossier.json", "--output", "{analysis_root}/assessment.json", "--summary-output", "{analysis_root}/summary.md"]

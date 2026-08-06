@@ -1,0 +1,68 @@
+{
+  "schema": "se-subject-vm-sg03-pre-source-admission-registry-v1",
+  "project_version": "0.193.0",
+  "task_title": "[MAIN-EXP] subject-vm: qualify treatment-free pre-source admission",
+  "source_generation": {
+    "config": "configs/mvp_short_subject_vm_stage3c25_winner_basin_audit.json",
+    "config_file_sha256": "1b2210a7bda4dd83dc775c13930c3526af9ecffdb3f15b9274c050ac4790803e",
+    "source_ticks": 2,
+    "bootstrap_subjects": 16
+  },
+  "admission_contract": {
+    "role": "read-only-control",
+    "maximum_admission_ticks": 39,
+    "drain_ticks": 7,
+    "temporary_write_ticks": 6,
+    "schedule": "7 SIGNAL ticks, then SIGNAL/MOVE_RESOURCE repeated",
+    "candidate_rule": "first post-drain target-free, post-step control-reserved event with current=MOVE_RESOURCE, one historical SIGNAL, both success=true, delay=1, edge-forward-gate target=(2,0,1), transaction prepared",
+    "candidate_selection_uses_delta_sign_or_magnitude": false,
+    "candidate_selection_uses_downstream_effect": false,
+    "candidate_selection_uses_future_reencounter_count": false,
+    "guarded_live_write_before_source": false,
+    "common_read_only_history_allowed": true
+  },
+  "split_contract": {
+    "checkpoint": "authoritative full checkpoint immediately before the discovered source step",
+    "source_replay_requires_same_event_id": true,
+    "source_replay_requires_same_context_and_association": true,
+    "source_replay_requires_same_modulation_binding_and_bounded_delta": true,
+    "source_replay_requires_live_commit_and_control_reservation": true,
+    "pre_source_state_shared_exactly": true
+  },
+  "post_source_contract": {
+    "ticks": 32,
+    "matched_pattern": "SIGNAL then reversible MOVE_RESOURCE, repeated for 16 pairs",
+    "disjoint_pattern": "SIGNAL then reversible MOVE_SOCIAL, repeated for 16 pairs",
+    "source_step_action": "MOVE_RESOURCE in every branch",
+    "physical_schedule_equivalent": true,
+    "minimum_matched_reencounters_per_source": 2,
+    "minimum_post_rollback_reencounters_per_source": 1,
+    "minimum_disjoint_context_controls_per_source": 1,
+    "minimum_keep_eligible_source_count": 3
+  },
+  "forbidden_prior_source_event_ids": [
+    17179869189,
+    34359738372,
+    55834574863
+  ],
+  "source_records": [
+    {
+      "seed": 12307,
+      "subject_id": 1000000008
+    },
+    {
+      "seed": 12308,
+      "subject_id": 1000000006
+    },
+    {
+      "seed": 12401,
+      "subject_id": 1000000028
+    }
+  ],
+  "source_count": 3,
+  "selection_changed_after_formal_run": false,
+  "automatic_persistence_authorized": false,
+  "permanent_retention_authorized": false,
+  "natural_ecology_claim_authorized": false,
+  "registry_sha256": "b72751872b1fdd2dfe29f5c07a01cb9714ac1ec5254968d30c5ac67d1ae857d0"
+}
