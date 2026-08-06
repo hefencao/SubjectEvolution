@@ -1,7 +1,7 @@
 {
   "schema": "se-subject-graph-vm-contract-v1",
   "contract_id": "partitioned-subject-graph-vm-v1",
-  "status": "sg04-tie-break-stable-top2-allocation-structurally-sensitive",
+  "status": "sg04-one-proposal-qualified-normalization-placement-sensitive-cost-debit-missing",
   "project_version": "0.193.0",
   "principle": "The runtime may prescribe a general cognitive architecture and causal phase order, but must not prescribe concrete cognitive contents, subjective valence, social concepts or role conclusions.",
   "graph_model": {
@@ -82,7 +82,7 @@
     "d1x_d1y": "rejected-as-primary-subject-model-retained-as-fixed-cognition-baseline",
     "trust_group_graph": "legacy-observational-structure-not-subject-vm"
   },
-  "current_stage": "sg04-tie-break-stable-top2-allocation-structurally-sensitive",
+  "current_stage": "sg04-one-proposal-qualified-normalization-placement-sensitive-cost-debit-missing",
   "stage_2_contract": {
     "decision_file": "protocols/decisions/subject_graph_vm_activation_v1.json",
     "input_port_schema": "objective-entity-input-ports-v1",
@@ -1019,9 +1019,9 @@
     "next_project_boundary": "evolve-subject-unified-thought-event-chain-substrate"
   },
   "thought_event_language_design_contract": {
-    "status": "sg04-tie-break-stable-top2-allocation-structurally-sensitive",
+    "status": "sg04-one-proposal-qualified-normalization-placement-sensitive-cost-debit-missing",
     "authoritative_document": "docs/THOUGHT_EVENT_LANGUAGE_COGNITION.md",
-    "next_implementation_stage": "RETHINK-SG04-one-proposal-multi-history-aggregation-or-SG03-cross-source-support",
+    "next_implementation_stage": "RETHINK-SG04-aggregation-placement-and-physical-cost-or-SG03-cross-source-support",
     "single_thought_representation": true,
     "short_and_long_memory_differ_only_by_lifecycle_index_cost": true,
     "rethink_action_authorized": false,
@@ -1360,7 +1360,18 @@
     "sg04_top2_transaction_changed_target_count": 3,
     "sg04_top2_delta_sign_changed_target_count": 3,
     "sg04_addressing_generalization_qualified": false,
-    "sg04_runtime_addressing_change_authorized": false
+    "sg04_runtime_addressing_change_authorized": false,
+    "sg04_multi_history_aggregation_contract_completed": true,
+    "sg04_one_proposal_contract_qualified": true,
+    "sg04_normalization_placement_robust_source_count": 2,
+    "sg04_normalization_placement_required_source_count": 4,
+    "sg04_equal_proposal_vs_equal_fact_vector_changed_target_count": 16,
+    "sg04_equal_proposal_vs_equal_fact_delta_sign_changed_target_count": 2,
+    "sg04_equal_proposal_vs_equal_fact_transaction_changed_target_count": 3,
+    "sg04_additional_reference_read_count": 1,
+    "sg04_additional_fact_coordinate_read_count": 21,
+    "sg04_runtime_physical_cost_debit_present": false,
+    "sg04_runtime_multi_history_authorized": false
   },
   "thought_event_t1_contract": {
     "decision_protocol": "protocols/decisions/subject_vm_thought_event_t1_v1.json",
@@ -2444,5 +2455,20 @@
     "addressing_generalization_qualified": false,
     "runtime_addressing_change_authorized": false,
     "multi_history_or_multi_head_authorized": false
+  },
+  "subject_vm_sg04_multi_history_aggregation_contract": {
+    "decision_protocol": "protocols/decisions/subject_vm_sg04_multi_history_aggregation_v1.json",
+    "formal_assessment_fixture": "tests/fixtures/sg04_multi_history_aggregation.json",
+    "source_study_sha256": "023a5b5fc100eb62309903d2ac05415679d2634bb19c001634a644eb69423bd7",
+    "assessment_sha256": "149aac45128f87be185fd6159bb171cd387c2bf6950438c38dcd197a90318a1d",
+    "source_count": 4,
+    "target_event_count": 20,
+    "one_proposal_contract_qualified": true,
+    "normalization_placement_robust_source_count": 2,
+    "normalization_placement_qualified": false,
+    "additional_distinct_reference_reads_top2_over_top1": 1,
+    "additional_fact_coordinate_reads_top2_over_top1": 21,
+    "runtime_physical_cost_debit_present": false,
+    "runtime_multi_history_authorized": false
   }
 }

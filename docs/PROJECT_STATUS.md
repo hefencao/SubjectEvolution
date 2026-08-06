@@ -5,13 +5,13 @@
 ## 当前迭代身份
 
 - 当前 main 版本：**`0.193.0`**
-- 进度类型：**`[MAIN-EXP]` SG-04 fixed-bootstrap addressing sensitivity**
-- Git 标题：**`[PROMOTION] subject-vm: freeze SG-04 top-2 allocation boundary`**
-- 集成处置：**`PROMOTE`**（read-only addressing audit 工具 + multi-history 不可直接继承 top-1 证据的重要边界；不晋升 selector）
+- 进度类型：**`[MAIN-EXP]` SG-04 one-proposal multi-history aggregation contract**
+- Git 标题：**`[PROMOTION] subject-vm: freeze SG-04 aggregation-placement boundary`**
+- 集成处置：**`PROMOTE`**（one-proposal aggregation/cost audit 工具 + normalization placement 与物理成本缺口的重要边界；不晋升 selector）
 - 验证等级：**`SCOPED`**；不执行版本发布与 `RELEASE`
-- 当前冻结科学前沿：**latest/oldest tie-break 与 primary history identity 在 4/4 source 稳健；top-2 equal allocation 在 0/4 source 结构稳健，当前 addressing generalization 未资格**
-- 当前完成边界：**bootstrap addressing 的 tie-break、primary winner 与 multi-history allocation 依赖已分离**
-- 下一项科学边界：**不得直接实现 top-2/multi-head；新工作必须独立定义 one-proposal multi-history aggregation、成本与 source-health 合同，或返回 SG-03 跨 source support**
+- 当前冻结科学前沿：**one-proposal/one-budget 合同已资格；duplicate-primary、zero-contrast 和 runtime equal-fact 均 20/20 精确，但 equal-fact/equal-proposal 仅 2/4 source 结构稳健，且额外读取尚无物理 debit**
+- 当前完成边界：**候选数量、第二历史内容、normalization placement 与 count-only operation burden 已分离**
+- 下一项科学边界：**不得直接实现 top-2/multi-head；新工作必须在不使用本 panel 结果选型的前提下独立选择 aggregation placement，定义额外读取的物理 debit 并通过 source-health，或返回 SG-03 跨 source support**
 
 ## 类型化任务进度树
 
@@ -26,7 +26,8 @@ SubjectEvolution
 │       ├── [DONE-REJECTED] SG-03 controlled schedule；2/3 source KEEP_ELIGIBLE，1/3 source commit-integrity failure
 │       ├── [DONE-REJECTED] SG-03 target-drain；3/3 ledger-backed，但 2/3 pre-source history contamination
 │       ├── [DONE-UNRESOLVED] SG-03 pre-source admission；3/3 source exact，1/3 support qualified
-│       └── [DONE-NOT-QUALIFIED] SG-04 addressing sensitivity；tie-break/primary stable，top-2 structural robustness 0/4
+│       ├── [DONE-NOT-QUALIFIED] SG-04 addressing sensitivity；tie-break/primary stable，top-2 structural robustness 0/4
+│       └── [DONE-NARROWED] SG-04 one-proposal aggregation；合同通过，normalization placement 仅 2/4 稳健且物理成本未定义
 ├── [BRANCH-EXP] 分支实验
 │   ├── [DONE] T2～T18：表示、结构、成本、周转与安全尺度审计
 │   ├── [FAILED-QUALIFICATION] T19/T20：期末方向存在，但时间稳定性不足
@@ -69,6 +70,14 @@ SubjectEvolution
 后续 `[PARAM-EXP]` 和 `[BRANCH-EXP]` 默认使用 `HOLD`：允许在分支上连续提交、冻结项目外证据并生成 exploration snapshot，但不改 main 版本、不写 CHANGELOG、不整体 merge，也不自动执行全量测试。没有重要证据、复用工具、正式默认参数或真实修复时，分支记录为 `HOLD/ARCHIVE`。
 
 需要晋升时，从 main 新建 `promote/<scope>`，只挑拣或重新实现被接受的提交，再按最终影响选择 `SCOPED/INTEGRATION/FULL/RELEASE`。main 提交按被接受的机制或证据组织，不按每轮参数探索组织。
+
+## SG-04 one-proposal multi-history aggregation 冻结边界
+
+本轮复用 SG-04 四 source、20 target 的 read-only trace，注册 top-1、duplicate-primary、zero-contrast-secondary、equal-fact mean 与 equal-proposal mean。两个控制和当前 runtime equal-fact 语义均 20/20 精确重建。
+
+所有 profile 每 event 只输出一个 proposal，并共享一个 event L1 budget。Top-2 相比 top-1 至少新增一个 distinct history read 与 21 个 Objective-Fact coordinate reads；该计数尚未转换为实体能量 debit。
+
+Equal-fact 与 equal-proposal 在 16/20 target 的 vector 上不同，并在 2/20 target 改变 bounded-delta sign、3/20 target 改变 transaction availability；只有 2/4 source 结构稳健。因此 one-proposal 合同已资格，但 normalization placement、physical cost 和 source-health 均未资格。禁止从该 panel 选择一个“更好”的聚合方案，也不授权 runtime top-2、多头、retention 或永久写入。
 
 ## T24 冻结边界
 

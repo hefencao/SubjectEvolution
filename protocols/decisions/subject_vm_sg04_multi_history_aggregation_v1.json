@@ -1,0 +1,32 @@
+{
+  "schema": "se-subject-vm-sg04-multi-history-aggregation-decision-v1",
+  "project_version": "0.193.0",
+  "task_title": "[MAIN-EXP] subject-vm: qualify one-proposal multi-history aggregation contract",
+  "integration_disposition": "promote",
+  "promotion_basis": [
+    "important-evidence",
+    "reusable-tooling"
+  ],
+  "validation_profile": "scoped",
+  "study_definition": "studies/d1z_subject_vm_sg04_multi_history_aggregation_v1/study.json",
+  "registry": "protocols/targets/subject_vm_sg04_multi_history_aggregation_v1.json",
+  "formal_assessment_fixture": "tests/fixtures/sg04_multi_history_aggregation.json",
+  "source_study_sha256": "023a5b5fc100eb62309903d2ac05415679d2634bb19c001634a644eb69423bd7",
+  "assessment_sha256": "149aac45128f87be185fd6159bb171cd387c2bf6950438c38dcd197a90318a1d",
+  "status": "sg04-one-proposal-contract-qualified-normalization-placement-sensitive-runtime-cost-debit-missing",
+  "one_proposal_contract_qualified": true,
+  "normalization_placement_qualified": false,
+  "runtime_physical_cost_debit_present": false,
+  "interpretation": {
+    "candidate_count_alone_changes_top1_proposal": false,
+    "zero_contrast_secondary_changes_top1_proposal": false,
+    "normalization_placement_is_material": true,
+    "equal_fact_or_equal_proposal_selected": false,
+    "additional_reference_and_fact_reads_are_counted": true
+  },
+  "runtime_multi_history_authorized": false,
+  "runtime_cost_debit_authorized": false,
+  "retention_authorized": false,
+  "next_boundary": "Do not implement runtime multi-history aggregation from this panel. A new independent contract must choose an aggregation placement without outcome selection, assign a physical debit for the additional reference/fact reads, and pass source-health plus top-1/duplicate/zero-content controls.",
+  "decision_sha256": "4eb5fb190030a2b373f996b1fad703bb00b4506e89e9f5582599d0b183918a1b"
+}

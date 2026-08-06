@@ -1,0 +1,201 @@
+{
+  "schema": "se-subject-vm-sg04-multi-history-aggregation-assessment-v1",
+  "project_version": "0.193.0",
+  "passed": true,
+  "status": "sg04-one-proposal-contract-qualified-normalization-placement-sensitive-runtime-cost-debit-missing",
+  "source_study": "study_report.json",
+  "source_study_file_sha256": "42ca3354ef5169b9f66baf2c4f3c9af3a7ebd08928ed4ade82ac0eb94cab5ea6",
+  "source_study_sha256": "023a5b5fc100eb62309903d2ac05415679d2634bb19c001634a644eb69423bd7",
+  "source_assessment": "sg04_addressing_sensitivity.json",
+  "source_assessment_file_sha256": "babe880fa0202fd035f5208bcd8171008a38de36ee2c83f5dd8e1e57fe699f6d",
+  "source_assessment_sha256": "24b46ec95b5c410db75b61fcdd3d5c1eb57578e7941a77a8aef50580c28a05d9",
+  "aggregation_registry": "subject_vm_sg04_multi_history_aggregation_v1.json",
+  "aggregation_registry_file_sha256": "ee9268a79a7c1316097bec9f18903f0aef25900eab17119573cb1694fbb75f0b",
+  "aggregation_registry_sha256": "8b200be1debca512e6a86ec7f02bca818a2dfb66a775f7d29382e164198f8b4a",
+  "source_registry": "subject_vm_sg09_proposal_formation_targets_v1.json",
+  "source_registry_file_sha256": "aa5af5631314a25dc4e2f49fa85d89d6336e0fc0d38303686fca7a0929469897",
+  "source_registry_sha256": "936d758327d9eb228d442123af96748afeda38b2da0dc5581ee57692b1a1968f",
+  "source_count": 4,
+  "target_event_count": 20,
+  "integrity_contract": {
+    "duplicate_primary_exact_target_count": 20,
+    "zero_contrast_secondary_exact_target_count": 20,
+    "top1_runtime_reconstructed_target_count": 20,
+    "equal_fact_runtime_reconstructed_target_count": 20,
+    "maximum_reconstruction_errors": {
+      "duplicate_primary_control_vector": 0.0,
+      "zero_contrast_secondary_control_vector": 0.0,
+      "equal_fact_runtime_vector": 0.0
+    },
+    "nonzero_profile_without_observed_candidate_count": 0,
+    "one_proposal_output_per_event": true,
+    "one_event_budget_per_event": true,
+    "similarity_used_as_proposal_strength": false,
+    "profile_selected_from_outcomes": false,
+    "runtime_state_changed": false
+  },
+  "operation_count_contract": {
+    "profiles": {
+      "top1-primary": {
+        "selected_reference_count": 1,
+        "distinct_reference_count": 1,
+        "objective_fact_vector_reads": 1,
+        "objective_fact_coordinate_reads": 21,
+        "fact_aggregation_additions": 0,
+        "fact_aggregation_divisions": 0,
+        "modulation_evaluations": 1,
+        "proposal_vector_aggregation_additions": 0,
+        "proposal_vector_aggregation_divisions": 0,
+        "proposal_output_count": 1,
+        "event_budget_count": 1
+      },
+      "duplicate-primary-control": {
+        "selected_reference_count": 2,
+        "distinct_reference_count": 1,
+        "objective_fact_vector_reads": 1,
+        "objective_fact_coordinate_reads": 21,
+        "fact_aggregation_additions": 21,
+        "fact_aggregation_divisions": 21,
+        "modulation_evaluations": 1,
+        "proposal_vector_aggregation_additions": 0,
+        "proposal_vector_aggregation_divisions": 0,
+        "proposal_output_count": 1,
+        "event_budget_count": 1
+      },
+      "zero-contrast-secondary-control": {
+        "selected_reference_count": 2,
+        "distinct_reference_count": 1,
+        "objective_fact_vector_reads": 1,
+        "objective_fact_coordinate_reads": 21,
+        "fact_aggregation_additions": 21,
+        "fact_aggregation_divisions": 21,
+        "modulation_evaluations": 1,
+        "proposal_vector_aggregation_additions": 0,
+        "proposal_vector_aggregation_divisions": 0,
+        "proposal_output_count": 1,
+        "event_budget_count": 1
+      },
+      "equal-fact-mean": {
+        "selected_reference_count": 2,
+        "distinct_reference_count": 2,
+        "objective_fact_vector_reads": 2,
+        "objective_fact_coordinate_reads": 42,
+        "fact_aggregation_additions": 21,
+        "fact_aggregation_divisions": 21,
+        "modulation_evaluations": 1,
+        "proposal_vector_aggregation_additions": 0,
+        "proposal_vector_aggregation_divisions": 0,
+        "proposal_output_count": 1,
+        "event_budget_count": 1
+      },
+      "equal-proposal-mean": {
+        "selected_reference_count": 2,
+        "distinct_reference_count": 2,
+        "objective_fact_vector_reads": 2,
+        "objective_fact_coordinate_reads": 42,
+        "fact_aggregation_additions": 0,
+        "fact_aggregation_divisions": 0,
+        "modulation_evaluations": 2,
+        "proposal_vector_aggregation_additions": 6,
+        "proposal_vector_aggregation_divisions": 6,
+        "proposal_output_count": 1,
+        "event_budget_count": 1
+      }
+    },
+    "additional_distinct_reference_reads_top2_over_top1": 1,
+    "additional_fact_coordinate_reads_top2_over_top1": 21,
+    "count_only_not_energy_debit": true,
+    "runtime_physical_cost_debit_present": false
+  },
+  "aggregation_contract": {
+    "one_proposal_contract_qualified": true,
+    "normalization_placement_robust_source_count": 2,
+    "required_normalization_placement_robust_source_count": 4,
+    "normalization_placement_qualified": false,
+    "equal_proposal_vs_equal_fact_vector_changed_target_count": 16,
+    "equal_proposal_vs_equal_fact_bounded_delta_sign_changed_target_count": 2,
+    "equal_proposal_vs_equal_fact_transaction_changed_target_count": 3,
+    "equal_proposal_vs_equal_fact_target_changed_target_count": 0,
+    "equal_proposal_vs_top1_bounded_delta_sign_changed_target_count": 4
+  },
+  "per_source": [
+    {
+      "seed": 12305,
+      "target_event_count": 5,
+      "duplicate_primary_exact": true,
+      "zero_contrast_secondary_exact": true,
+      "top1_runtime_reconstructed": true,
+      "equal_fact_runtime_reconstructed": true,
+      "normalization_placement_structurally_robust": false,
+      "equal_proposal_vs_equal_fact_vector_changed_target_count": 5,
+      "equal_proposal_vs_equal_fact_sign_changed_target_count": 1,
+      "equal_proposal_vs_equal_fact_transaction_changed_target_count": 2,
+      "details_sha256": "d627b9cce6676b0582377a4f419f01e8cc079e0d360b22d7c95c7542a464f27b"
+    },
+    {
+      "seed": 12307,
+      "target_event_count": 5,
+      "duplicate_primary_exact": true,
+      "zero_contrast_secondary_exact": true,
+      "top1_runtime_reconstructed": true,
+      "equal_fact_runtime_reconstructed": true,
+      "normalization_placement_structurally_robust": true,
+      "equal_proposal_vs_equal_fact_vector_changed_target_count": 5,
+      "equal_proposal_vs_equal_fact_sign_changed_target_count": 0,
+      "equal_proposal_vs_equal_fact_transaction_changed_target_count": 0,
+      "details_sha256": "ce8fd100afcde1b92e01c8b1753767cf218658b7d8282e43903196648c9c0629"
+    },
+    {
+      "seed": 12308,
+      "target_event_count": 5,
+      "duplicate_primary_exact": true,
+      "zero_contrast_secondary_exact": true,
+      "top1_runtime_reconstructed": true,
+      "equal_fact_runtime_reconstructed": true,
+      "normalization_placement_structurally_robust": false,
+      "equal_proposal_vs_equal_fact_vector_changed_target_count": 3,
+      "equal_proposal_vs_equal_fact_sign_changed_target_count": 1,
+      "equal_proposal_vs_equal_fact_transaction_changed_target_count": 1,
+      "details_sha256": "b7a8068b9a29a109c690c00f18990324395cb6d9fea686b6c76ce9935031b9a7"
+    },
+    {
+      "seed": 12401,
+      "target_event_count": 5,
+      "duplicate_primary_exact": true,
+      "zero_contrast_secondary_exact": true,
+      "top1_runtime_reconstructed": true,
+      "equal_fact_runtime_reconstructed": true,
+      "normalization_placement_structurally_robust": true,
+      "equal_proposal_vs_equal_fact_vector_changed_target_count": 3,
+      "equal_proposal_vs_equal_fact_sign_changed_target_count": 0,
+      "equal_proposal_vs_equal_fact_transaction_changed_target_count": 0,
+      "details_sha256": "a55cc134846d625d3f9beec84ea76381959a9ef00b010dca6744a420c061127b"
+    }
+  ],
+  "target_detail_digest_sha256": "d8bafa38aedd8856e43c2e83268980a847574a791f892c0a43b4d9471bea9f70",
+  "scientific_interpretation": {
+    "candidate_count_alone_changes_top1_proposal": false,
+    "zero_contrast_secondary_changes_top1_proposal": false,
+    "normalization_placement_changes_multi_history_proposal": true,
+    "equal_fact_or_equal_proposal_selected_as_runtime_policy": false,
+    "one_proposal_budget_can_be_stated_without_value_weights": true,
+    "physical_cost_and_source_health_qualified": false
+  },
+  "authorized_claims": [
+    "Duplicate-primary and zero-contrast-secondary controls preserve the authoritative top-1 proposal on the frozen panel.",
+    "The existing runtime top-2 equal-fact aggregation is exactly reconstructed from the frozen trace.",
+    "A multi-history event can retain one proposal vector and one event budget while explicitly counting the additional reference and fact-coordinate reads.",
+    "Equal-fact and equal-proposal normalization placements are not structurally interchangeable on the frozen panel."
+  ],
+  "forbidden_claims": [
+    "Equal-fact or equal-proposal aggregation is better, more valuable, fitter, or authorized for runtime use.",
+    "Similarity may scale proposal strength.",
+    "Count-only operation units are an entity-energy debit or a source-health qualification.",
+    "The result authorizes top-2, multi-head, retention, or permanent graph writes."
+  ],
+  "next_stage": "Do not implement runtime multi-history aggregation from this panel. A new independent contract must choose an aggregation placement without outcome selection, assign a physical debit for the additional reference/fact reads, and pass source-health plus top-1/duplicate/zero-content controls.",
+  "runtime_multi_history_authorized": false,
+  "runtime_cost_debit_authorized": false,
+  "retention_authorized": false,
+  "assessment_sha256": "149aac45128f87be185fd6159bb171cd387c2bf6950438c38dcd197a90318a1d"
+}
