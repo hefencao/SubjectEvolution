@@ -5,13 +5,13 @@
 ## 当前迭代身份
 
 - 当前 main 版本：**`0.193.0`**
-- 进度类型：**`[MAIN-EXP]` SG-03 controlled scheduled re-encounter qualification**
-- Git 标题：**`[PROMOTION] subject-vm: freeze SG-03 scheduled re-encounter boundary`**
-- 集成处置：**`PROMOTE`**（独立受控输入底物 + 重要负证据；不晋升 retention 机制）
+- 进度类型：**`[MAIN-EXP]` SG-03 target-drain ledger-backed source qualification**
+- Git 标题：**`[PROMOTION] subject-vm: freeze SG-03 source-history isolation boundary`**
+- 集成处置：**`PROMOTE`**（target admission/ledger observer + 重要负证据；不晋升 retention 机制）
 - 验证等级：**`SCOPED`**；不执行版本发布与 `RELEASE`
-- 当前冻结科学前沿：**受控 schedule 在 2/3 source 达到 `KEEP_ELIGIBLE`，但第三 source 因重叠 temporary write 未实际 commit，panel 为 `REVERT_REQUIRED`**
-- 当前完成边界：**可逆移动输入可生成 exact matched/post-rollback re-encounter；现有 source rule 仅要求 transaction-prepared，不足以保证 ledger-backed source write**
-- 下一项科学边界：**不得事后改选 seed 12401 的早期 event；新 panel 必须独立预注册 source ledger-commit availability / target-drain contract，或转回 SG-04 addressing**
+- 当前冻结科学前沿：**target-free + ledger-backed source 在 3/3 source 可达，但 12307/12308 的 late source 已受 earlier treatment history 污染，panel 为 `REVERT_REQUIRED`**
+- 当前完成边界：**target availability、ledger-backed commit 与 pre-source branch-history isolation 已明确分离**
+- 下一项科学边界：**不得事后改选 tick/source；新设计必须建立 treatment-free pre-source admission phase，或转回 SG-04 addressing/generalization**
 
 ## 类型化任务进度树
 
@@ -23,7 +23,8 @@ SubjectEvolution
 │       ├── [DONE-NARROWED] SG-09 fixed-bootstrap proposal chain；evolved addressing 通用性归 SG-04
 │       ├── [DONE-NARROWED] SG-03 value-free retention contract
 │       ├── [DONE-NOT-QUALIFIED] SG-03 natural bounded re-encounter；3/3 source 无自然重遇
-│       └── [DONE-REJECTED] SG-03 controlled schedule；2/3 source KEEP_ELIGIBLE，1/3 source commit-integrity failure
+│       ├── [DONE-REJECTED] SG-03 controlled schedule；2/3 source KEEP_ELIGIBLE，1/3 source commit-integrity failure
+│       └── [DONE-REJECTED] SG-03 target-drain；3/3 ledger-backed，但 2/3 pre-source history contamination
 ├── [BRANCH-EXP] 分支实验
 │   ├── [DONE] T2～T18：表示、结构、成本、周转与安全尺度审计
 │   ├── [FAILED-QUALIFICATION] T19/T20：期末方向存在，但时间稳定性不足
@@ -199,3 +200,9 @@ SG-09 与 SG-03 当前路径均未授权永久 retention：
 | 当前科学问题 | `docs/SCIENTIFIC_ISSUES.md` |
 | 冻结结果 | `docs/results/THOUGHT_EVENT_RESULTS.md` |
 | 当前迭代记录 | `docs/迭代/v0.191_ThoughtEvent_T28有界剂量与暴露资格面板.md` |
+
+## SG-03 target-drain 冻结边界
+
+固定 7-tick SIGNAL drain + 32-tick SIGNAL→MOVE 日程在 3/3 source 找到 target-free、ledger-backed source，且未复用上一轮 source event ID。12307/12308 的 source 位于 tick 34；此前 temporary-write treatment 已使 guarded-live/control source delta 分叉。12401 的 tick-10 source 保持 exact，并有 3 次 matched、2 次 post-rollback 与 1 次 source-attributed 非零表达。
+
+正式状态为 `sg03-target-drain-commit-available-but-source-history-isolation-failed`，panel 为 `REVERT_REQUIRED`。该结果关闭“target 空闲即可保证 source 同源”的假设；不授权 persistence、永久 retention 或事后改选 source。

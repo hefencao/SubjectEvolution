@@ -8,7 +8,7 @@
 
 | ID | 类型 | 状态 | 问题 | 当前证据边界 |
 |---|---|---|---|---|
-| SG-03 | 证据语义 | BLOCKED | 如何在不读取结果的情况下保证预注册 source 获得 ledger-backed temporary commit，并避免同 target overlapping write 污染 source？ | 可逆输入 schedule 已在 2/3 source 产生合格 matched/post-rollback recurrence；seed 12401 的冻结 source 被先前同 target write 阻塞，panel 按合同拒绝。禁止事后重选 event。 |
+| SG-03 | 证据语义 | BLOCKED | 如何建立 treatment-free 的 pre-source admission，使 source 同时具备 target availability、ledger-backed commit 与 control/live proposal exactness？ | 固定 target-drain 已使 3/3 source 获得 ledger-backed commit，但 12307/12308 的 late source 受 earlier treatment history 污染。禁止事后改选 tick/source。 |
 | SG-04 | Bootstrap 通用性 | PARKED | 哪些结果依赖 normalized-dot/latest/top-1 bootstrap addressing？ | 当前 Stage 3C 执行链已冻结；后续比较必须与新的思维链能力分离。 |
 | SG-05 | 持续性 | BLOCKED | 临时 graph-parameter 效应能否在独立论证的决策规则下持续？ | 需要可复现下游证据和单独 keep/revert 合同。 |
 | SG-06 | Topology evolution | BLOCKED | topology、readout 和 addressing 能否演化而不退化为不可诊断搜索？ | 需要成本、development、inheritance、neutralization 和健康 source 资格。 |
@@ -29,7 +29,9 @@ SG-03 使用三态合同：`KEEP_ELIGIBLE / REVERT_REQUIRED / UNRESOLVED`。合�
 
 独立的可逆移动 input schedule 已成功生成 recurrence：seed `12307/12308` 分别得到 9/14 次 matched 与 8/10 次 post-rollback re-encounter，且 disjoint action control 保持同一物理位置/方向序列。然而 seed `12401` 的预注册 source 只达到 transaction-prepared；同 target 上较早 temporary write 仍 active，因此没有新 ledger-backed source write，live/control proposal 也已分叉。该 source 为 `REVERT_REQUIRED`，整个 panel 被拒绝。
 
-因此问题已从“如何产生重遇”收窄为“如何在结果无关的 source-selection 合同中保证实际 commit availability 和 target isolation”。不得事后改选 tick 10 event。未来新 panel 必须独立注册 target-drain/commit gate；`KEEP_ELIGIBLE` 即使通过，也只允许另立 bounded persistence qualification。永久 retention、继承、learned value 与自然选择仍受阻塞。
+因此问题先从“如何产生重遇”收窄为 commit availability。后续固定 target-drain panel 已在 3/3 source 中选到实际 ledger-backed source，并避免复用上一轮 event ID；但 12307/12308 在 source 前已经历 earlier temporary-write treatment，导致相同 event/context 的 guarded-live/control bounded delta 不再精确。只有 12401 的 source 保持同源并形成后续 matched/post-rollback evidence。
+
+当前问题进一步收窄为 treatment-free pre-source admission：target 空闲与实际 commit 都不足以保证 source provenance。不得事后改选 tick/source，也不得根据本轮 late-source 结果调 admission window。`KEEP_ELIGIBLE` 即使未来通过，也只允许另立 bounded persistence qualification。永久 retention、继承、learned value 与自然选择仍受阻塞。
 
 ## 4. SG-10：思维链与记忆连续性
 

@@ -1,0 +1,31 @@
+{
+  "schema": "se-subject-vm-sg03-target-drain-commit-decision-v1",
+  "project_version": "0.193.0",
+  "task_title": "[MAIN-EXP] subject-vm: qualify target-drain ledger-backed source availability",
+  "integration_disposition": "promote",
+  "promotion_basis": [
+    "important-evidence",
+    "reusable-tooling"
+  ],
+  "validation_profile": "scoped",
+  "study_definition": "studies/d1z_subject_vm_sg03_target_drain_commit_v1/study.json",
+  "schedule_registry": "studies/d1z_subject_vm_sg03_target_drain_commit_v1/schedule_registry.json",
+  "formal_assessment_fixture": "tests/fixtures/sg03_target_drain_commit.json",
+  "study_sha256": "391fb8541aa59cda6560d755014ee4faa4bd9127694ae3bea937ae974fa2cdd4",
+  "assessment_sha256": "b59f18a15df88587ef1dc7e4c91b82d0b411effce3f568645ced1dfba5377b53",
+  "panel_outcome": "REVERT_REQUIRED",
+  "ledger_backed_source_count": 3,
+  "target_available_source_count": 3,
+  "control_live_source_proposal_exact_count": 1,
+  "pre_source_branch_history_contaminated_count": 2,
+  "interpretation": {
+    "target_drain_and_commit_availability_qualified": true,
+    "target_availability_guarantees_source_branch_equivalence": false,
+    "current_panel_retention_qualified": false,
+    "posthoc_timing_or_source_reselection_authorized": false,
+    "automatic_persistence_authorized": false,
+    "permanent_retention_authorized": false
+  },
+  "next_boundary": "No automatic persistence study is authorized. A new independent design must establish a treatment-free pre-source admission phase or an equivalent branch-history isolation contract before the source commit, without reusing this panel's source event ids or tuning the admission window from these outcomes. Otherwise return to SG-04 addressing/generalization.",
+  "decision_sha256": "44164de9e4e984995b3e375474cc6a9c507bda5ac9f1e1af00a80f4e5c1cf71b"
+}

@@ -1,7 +1,7 @@
 {
   "schema": "se-subject-graph-vm-contract-v1",
   "contract_id": "partitioned-subject-graph-vm-v1",
-  "status": "sg03-scheduled-reencounter-panel-rejected-source-overlap-integrity-failure",
+  "status": "sg03-target-drain-commit-available-but-source-history-isolation-failed",
   "project_version": "0.193.0",
   "principle": "The runtime may prescribe a general cognitive architecture and causal phase order, but must not prescribe concrete cognitive contents, subjective valence, social concepts or role conclusions.",
   "graph_model": {
@@ -82,7 +82,7 @@
     "d1x_d1y": "rejected-as-primary-subject-model-retained-as-fixed-cognition-baseline",
     "trust_group_graph": "legacy-observational-structure-not-subject-vm"
   },
-  "current_stage": "sg03-scheduled-reencounter-panel-rejected-source-overlap-integrity-failure",
+  "current_stage": "sg03-target-drain-commit-available-but-source-history-isolation-failed",
   "stage_2_contract": {
     "decision_file": "protocols/decisions/subject_graph_vm_activation_v1.json",
     "input_port_schema": "objective-entity-input-ports-v1",
@@ -2363,6 +2363,31 @@
     "panel_outcome": "REVERT_REQUIRED",
     "posthoc_source_reselection_authorized": false,
     "automatic_keep_or_revert_authorized": false,
+    "permanent_retention_authorized": false,
+    "natural_ecology_claim_authorized": false
+  },
+  "sg03_target_drain_commit_contract": {
+    "decision_protocol": "protocols/decisions/subject_vm_sg03_target_drain_commit_v1.json",
+    "schedule_registry": "studies/d1z_subject_vm_sg03_target_drain_commit_v1/schedule_registry.json",
+    "formal_assessment_fixture": "tests/fixtures/sg03_target_drain_commit.json",
+    "study_sha256": "391fb8541aa59cda6560d755014ee4faa4bd9127694ae3bea937ae974fa2cdd4",
+    "assessment_sha256": "b59f18a15df88587ef1dc7e4c91b82d0b411effce3f568645ced1dfba5377b53",
+    "source_count": 3,
+    "branch_count": 12,
+    "target_available_source_count": 3,
+    "ledger_backed_source_count": 3,
+    "control_live_source_proposal_exact_count": 1,
+    "pre_source_branch_history_contaminated_count": 2,
+    "qualified_sources": [
+      12401
+    ],
+    "failed_sources": [
+      12307,
+      12308
+    ],
+    "panel_outcome": "REVERT_REQUIRED",
+    "posthoc_source_reselection_authorized": false,
+    "automatic_persistence_authorized": false,
     "permanent_retention_authorized": false,
     "natural_ecology_claim_authorized": false
   }
