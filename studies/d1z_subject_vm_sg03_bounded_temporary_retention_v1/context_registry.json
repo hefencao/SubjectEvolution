@@ -1,0 +1,207 @@
+{
+  "schema": "se-subject-vm-sg03-bounded-temporary-retention-context-registry-v1",
+  "project_version": "0.193.0",
+  "source_evidence": {
+    "sg09_study_sha256": "4612e17fb3e43ca87b95ccddbf9a822052081efed8ab504a207cffb8a21e103b",
+    "sg09_assessment_sha256": "359fca18531682e0ab34c0f1e78968d5c6b3200023be3c1fa7291ea8ef7fd42f",
+    "sg09_target_registry_sha256": "936d758327d9eb228d442123af96748afeda38b2da0dc5581ee57692b1a1968f",
+    "sg03_prior_dossier_sha256": "3b03187e58f75b3772d7e0b2de0a6f26389672f938060d2f9cc3288d13cf7dd3"
+  },
+  "source_generation": {
+    "config": "configs/mvp_short_subject_vm_stage3c25_winner_basin_audit.json",
+    "config_file_sha256": "1b2210a7bda4dd83dc775c13930c3526af9ecffdb3f15b9274c050ac4790803e",
+    "source_ticks": 2,
+    "bootstrap_subjects": 16
+  },
+  "branch_contract": {
+    "branch_horizon_ticks": 24,
+    "temporary_write_ticks": 6,
+    "modes": {
+      "matched": "identity",
+      "disjoint": "cyclic-donor"
+    },
+    "roles": [
+      "guarded-live",
+      "read-only-control"
+    ],
+    "observer_plain_replay_required": true
+  },
+  "context_identity": {
+    "fields": [
+      "subject_id",
+      "current_action_id",
+      "current_success",
+      "historical_action_id",
+      "historical_success",
+      "historical_delay_ticks",
+      "target_family",
+      "target_kind",
+      "target_index",
+      "target_id"
+    ],
+    "float_quantization": false,
+    "objective_fact_scalarization": false,
+    "coordinate_value_labels": false
+  },
+  "selection_rule": "per source, earliest (event_tick,event_id) SG-09 linked source event common to aligned and cyclic-donor where both transactions are prepared, current categorical identity and target identity match, and associated event identity differs; delta sign and magnitude are ignored",
+  "source_records": [
+    {
+      "seed": 12307,
+      "source_event_id": 30064771077,
+      "source_event_tick": 7,
+      "selection_rank": 0,
+      "aligned": {
+        "associated_event_id": 12884901893,
+        "associated_event_tick": 3,
+        "context": {
+          "subject_id": 1000000008,
+          "current_action_id": 5,
+          "current_success": true,
+          "historical_action_id": 0,
+          "historical_success": true,
+          "historical_delay_ticks": 4,
+          "target_family": "edge-forward-gate",
+          "target_kind": 2,
+          "target_index": 0,
+          "target_id": 1
+        },
+        "bounded_delta": -0.0650964081287384,
+        "applied_tick": 7,
+        "rollback_due_tick": 13
+      },
+      "cyclic_donor": {
+        "associated_event_id": 25769803781,
+        "associated_event_tick": 6,
+        "context": {
+          "subject_id": 1000000008,
+          "current_action_id": 5,
+          "current_success": true,
+          "historical_action_id": 0,
+          "historical_success": true,
+          "historical_delay_ticks": 1,
+          "target_family": "edge-forward-gate",
+          "target_kind": 2,
+          "target_index": 0,
+          "target_id": 1
+        },
+        "bounded_delta": -0.06509669125080109,
+        "applied_tick": 7,
+        "rollback_due_tick": 13
+      },
+      "selection_uses_delta_sign_or_magnitude": false,
+      "prior_component_attribution": {
+        "proposal_event_count": 8,
+        "attributed_nonzero_effect_count": 7,
+        "maximum_reconstruction_error": 0.0,
+        "foreign_target_count": 0
+      }
+    },
+    {
+      "seed": 12308,
+      "source_event_id": 17179869188,
+      "source_event_tick": 4,
+      "selection_rank": 0,
+      "aligned": {
+        "associated_event_id": 8589934596,
+        "associated_event_tick": 2,
+        "context": {
+          "subject_id": 1000000006,
+          "current_action_id": 0,
+          "current_success": true,
+          "historical_action_id": 5,
+          "historical_success": true,
+          "historical_delay_ticks": 2,
+          "target_family": "edge-forward-gate",
+          "target_kind": 2,
+          "target_index": 0,
+          "target_id": 1
+        },
+        "bounded_delta": -0.08679529279470444,
+        "applied_tick": 4,
+        "rollback_due_tick": 10
+      },
+      "cyclic_donor": {
+        "associated_event_id": 12884901892,
+        "associated_event_tick": 3,
+        "context": {
+          "subject_id": 1000000006,
+          "current_action_id": 0,
+          "current_success": true,
+          "historical_action_id": 3,
+          "historical_success": true,
+          "historical_delay_ticks": 1,
+          "target_family": "edge-forward-gate",
+          "target_kind": 2,
+          "target_index": 0,
+          "target_id": 1
+        },
+        "bounded_delta": 0.07935965061187744,
+        "applied_tick": 4,
+        "rollback_due_tick": 10
+      },
+      "selection_uses_delta_sign_or_magnitude": false,
+      "prior_component_attribution": {
+        "proposal_event_count": 8,
+        "attributed_nonzero_effect_count": 8,
+        "maximum_reconstruction_error": 0.0,
+        "foreign_target_count": 0
+      }
+    },
+    {
+      "seed": 12401,
+      "source_event_id": 17179869199,
+      "source_event_tick": 4,
+      "selection_rank": 0,
+      "aligned": {
+        "associated_event_id": 8589934607,
+        "associated_event_tick": 2,
+        "context": {
+          "subject_id": 1000000028,
+          "current_action_id": 0,
+          "current_success": true,
+          "historical_action_id": 2,
+          "historical_success": true,
+          "historical_delay_ticks": 2,
+          "target_family": "edge-forward-gate",
+          "target_kind": 2,
+          "target_index": 0,
+          "target_id": 1
+        },
+        "bounded_delta": 0.04427687078714371,
+        "applied_tick": 4,
+        "rollback_due_tick": 10
+      },
+      "cyclic_donor": {
+        "associated_event_id": 12884901903,
+        "associated_event_tick": 3,
+        "context": {
+          "subject_id": 1000000028,
+          "current_action_id": 0,
+          "current_success": true,
+          "historical_action_id": 3,
+          "historical_success": true,
+          "historical_delay_ticks": 1,
+          "target_family": "edge-forward-gate",
+          "target_kind": 2,
+          "target_index": 0,
+          "target_id": 1
+        },
+        "bounded_delta": 0.06412230432033539,
+        "applied_tick": 4,
+        "rollback_due_tick": 10
+      },
+      "selection_uses_delta_sign_or_magnitude": false,
+      "prior_component_attribution": {
+        "proposal_event_count": 8,
+        "attributed_nonzero_effect_count": 8,
+        "maximum_reconstruction_error": 0.0,
+        "foreign_target_count": 0
+      }
+    }
+  ],
+  "source_count": 3,
+  "selection_changed_after_formal_run": false,
+  "automatic_keep_or_revert_authorized": false,
+  "permanent_retention_authorized": false,
+  "registry_sha256": "dcd52348a4bae1ee2deccbabb488ab6ee259a51047ce94500f9dd81367efefb1"
+}

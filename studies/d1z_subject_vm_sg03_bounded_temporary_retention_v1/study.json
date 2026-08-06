@@ -1,0 +1,24 @@
+{
+  "schema": "se-study-definition-v1",
+  "study_id": "d1z_subject_vm_sg03_bounded_temporary_retention_v1",
+  "title": "Subject VM SG-03 bounded temporary-retention evidence qualification",
+  "status": "formal-preregistered",
+  "scientific_stage": "subject-vm-sg03-bounded-temporary-retention-evidence",
+  "integration_disposition": "hold",
+  "validation_profile": "scoped",
+  "authorization": {
+    "runtime_hook": false,
+    "runtime_semantics_change": false,
+    "permanent_retention": false,
+    "automatic_keep_or_revert": false,
+    "objective_fact_scalarization": false,
+    "coordinate_value_labels": false,
+    "independent_source_count": 3,
+    "branch_horizon_ticks": 24,
+    "temporary_write_ticks": 6,
+    "minimum_matched_context_reencounters_per_source": 2,
+    "minimum_post_rollback_reencounters_per_source": 1,
+    "minimum_disjoint_context_controls_per_source": 1,
+    "minimum_qualified_source_count": 3
+  }
+}

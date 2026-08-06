@@ -1,0 +1,42 @@
+{
+  "schema": "se-subject-vm-sg03-bounded-temporary-retention-decision-v1",
+  "project_version": "0.193.0",
+  "task_title": "[MAIN-EXP] subject-vm: qualify bounded temporary retention evidence with registered re-encounters",
+  "question": "Can preregistered categorical context recurrence, post-rollback recurrence and disjoint-history controls satisfy the SG-03 value-free KEEP_ELIGIBLE evidence gate without permanent retention?",
+  "integration_disposition": "hold",
+  "validation_profile": "scoped",
+  "source_count": 3,
+  "branch_horizon_ticks": 24,
+  "temporary_write_ticks": 6,
+  "context_identity_fields": [
+    "subject_id",
+    "current_action_id",
+    "current_success",
+    "historical_action_id",
+    "historical_success",
+    "historical_delay_ticks",
+    "target_family",
+    "target_kind",
+    "target_index",
+    "target_id"
+  ],
+  "qualification_gate": {
+    "minimum_matched_context_reencounters_per_qualified_source": 2,
+    "minimum_post_rollback_reencounters_per_qualified_source": 1,
+    "minimum_disjoint_context_controls_per_qualified_source": 1,
+    "minimum_qualified_source_count": 3,
+    "live_control_event_identity_intersection_required": true,
+    "proposal_direction_consistency_required": true
+  },
+  "forbidden_changes": [
+    "permanent retention",
+    "automatic keep/revert",
+    "Objective-Fact scalarization",
+    "coordinate value labels",
+    "result-adaptive horizon",
+    "result-adaptive context identity"
+  ],
+  "formal_outcome": "PENDING",
+  "next_boundary": "Freeze the preregistered outcome. KEEP_ELIGIBLE would authorize only a separate bounded persistence study; UNRESOLVED or REVERT_REQUIRED must not be repaired inside this protocol.",
+  "decision_sha256": "7f8fa2c89ca83480582960ab393ebabce126bd7118de6d960ad00e68a13b3172"
+}

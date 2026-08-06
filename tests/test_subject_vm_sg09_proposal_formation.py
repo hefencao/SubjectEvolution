@@ -2,6 +2,9 @@ from __future__ import annotations
 
 import json
 from pathlib import Path
+from types import SimpleNamespace
+
+import numpy as np
 
 from se.analysis.subject_vm_sg09_proposal_formation import (
     SG09_PROPOSAL_FORMATION_ASSESSMENT_SCHEMA,
@@ -10,6 +13,7 @@ from se.analysis.subject_vm_sg09_proposal_formation import (
 from se.experiments.subject_vm_sg09_proposal_formation import (
     SG09_PROPOSAL_FORMATION_STUDY_SCHEMA,
     SG09Parameters,
+    _ledger_entries,
 )
 
 
@@ -56,3 +60,25 @@ def test_sg09_study_uses_python_modules_without_version_bump() -> None:
     assert "python\", \"-m\", \"se.experiments.subject_vm_sg09_proposal_formation" in workflow
     assert "python\", \"-m\", \"se.analysis.subject_vm_sg09_proposal_formation" in workflow
     assert SG09_PROPOSAL_FORMATION_STUDY_SCHEMA.endswith("study-v1")
+
+
+def test_sg09_ledger_event_filter_is_read_only() -> None:
+    ledger = SimpleNamespace(
+        entry_valid=np.array([[True, True, False]], dtype=bool),
+        event_id=np.array([[11, 12, 0]], dtype=np.uint64),
+        family_applied=np.zeros((1, 3, 8), dtype=bool),
+        target_kind=np.zeros((1, 3, 8), dtype=np.int8),
+        target_index=np.zeros((1, 3, 8), dtype=np.int16),
+        target_id=np.zeros((1, 3, 8), dtype=np.int64),
+        pre_value=np.zeros((1, 3, 8), dtype=np.float32),
+        post_value=np.zeros((1, 3, 8), dtype=np.float32),
+        status=np.zeros((1, 3), dtype=np.int8),
+        applied_tick=np.zeros((1, 3), dtype=np.int64),
+        rollback_due_tick=np.zeros((1, 3), dtype=np.int64),
+        commit_cost_units=np.zeros((1, 3), dtype=np.int64),
+        rollback_cost_units=np.zeros((1, 3), dtype=np.int64),
+    )
+    before = ledger.entry_valid.copy()
+    records = _ledger_entries(ledger, row=0, event_id=11)
+    assert [item["event_id"] for item in records] == [11]
+    assert np.array_equal(ledger.entry_valid, before)

@@ -195,7 +195,7 @@ def _find_event_slot(trace: Any, row: int, event_id: int, event_tick: int) -> in
 
 
 def _ledger_entries(ledger: Any, *, row: int, event_id: int | None = None) -> list[dict[str, Any]]:
-    valid = np.asarray(ledger.entry_valid[row], dtype=bool)
+    valid = np.asarray(ledger.entry_valid[row], dtype=bool).copy()
     if event_id is not None:
         valid &= ledger.event_id[row] == np.uint64(event_id)
     records: list[dict[str, Any]] = []

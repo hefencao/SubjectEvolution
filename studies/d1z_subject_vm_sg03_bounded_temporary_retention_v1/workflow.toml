@@ -1,0 +1,12 @@
+schema = "se-study-workflow-v1"
+study_id = "d1z_subject_vm_sg03_bounded_temporary_retention_v1"
+integration_disposition = "hold"
+validation_profile = "scoped"
+
+[[steps]]
+name = "run-study"
+command = "PYTHONPATH=src python -m se.experiments.subject_vm_sg03_bounded_temporary_retention --context-registry studies/d1z_subject_vm_sg03_bounded_temporary_retention_v1/context_registry.json --output <RESULT_DIR>/study --max-workers 3 --overwrite"
+
+[[steps]]
+name = "assess"
+command = "PYTHONPATH=src python -m se.analysis.subject_vm_sg03_bounded_temporary_retention --study-report <RESULT_DIR>/study/study_report.json --context-registry studies/d1z_subject_vm_sg03_bounded_temporary_retention_v1/context_registry.json --output <RESULT_DIR>/assessment/sg03_bounded_temporary_retention.json --dossier-output <RESULT_DIR>/assessment/evidence_dossier.json --summary-output <RESULT_DIR>/assessment/summary.md"
