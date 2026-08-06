@@ -1,0 +1,18 @@
+{
+  "schema": "se-study-definition-v1",
+  "study_id": "d1z_subject_vm_sg04_addressing_sensitivity_v1",
+  "title": "Subject VM SG-04 fixed-bootstrap addressing sensitivity",
+  "status": "formal-read-only-addressing-sensitivity",
+  "scientific_stage": "subject-vm-sg04-addressing-sensitivity",
+  "integration_disposition": "hold",
+  "validation_profile": "scoped",
+  "authorization": {
+    "runtime_selector_change": false,
+    "graph_state_write": false,
+    "retention_write": false,
+    "profile_selection_from_outcomes": false,
+    "source_count": 4,
+    "profile_count": 4,
+    "target_event_count": 20
+  }
+}

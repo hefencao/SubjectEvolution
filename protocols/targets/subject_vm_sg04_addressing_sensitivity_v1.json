@@ -1,0 +1,67 @@
+{
+  "schema": "se-subject-vm-sg04-addressing-sensitivity-registry-v1",
+  "project_version": "0.193.0",
+  "task_title": "[MAIN-EXP] subject-vm: audit fixed-bootstrap addressing sensitivity",
+  "source_registry": "protocols/targets/subject_vm_sg09_proposal_formation_targets_v1.json",
+  "target_contract": {
+    "mode": "aligned",
+    "condition": "horizon-control",
+    "target_event_count": 20,
+    "selection_changed_after_sg04_observation": false
+  },
+  "addressing_profiles": [
+    {
+      "name": "latest-top1",
+      "tie_break": "latest",
+      "candidate_limit": 1,
+      "authoritative_baseline": true
+    },
+    {
+      "name": "oldest-top1",
+      "tie_break": "oldest",
+      "candidate_limit": 1,
+      "authoritative_baseline": false
+    },
+    {
+      "name": "latest-top2",
+      "tie_break": "latest",
+      "candidate_limit": 2,
+      "authoritative_baseline": false
+    },
+    {
+      "name": "oldest-top2",
+      "tie_break": "oldest",
+      "candidate_limit": 2,
+      "authoritative_baseline": false
+    }
+  ],
+  "branch_contract": {
+    "role": "read-only-control",
+    "horizon_ticks": 11,
+    "rollback_after_ticks": 3,
+    "alignment_mode": "identity",
+    "alignment_port": 30,
+    "runtime_graph_write": false,
+    "retention_write": false
+  },
+  "qualification_contract": {
+    "required_physical_neutral_source_count": 4,
+    "required_structurally_robust_source_count": 4,
+    "required_history_identity_robust_source_count": 4,
+    "structural_fields": [
+      "target_identity",
+      "transaction_availability",
+      "bounded_delta_sign"
+    ],
+    "history_identity_field": "primary_associated_event_id"
+  },
+  "forbidden": {
+    "choose_best_profile_from_outcomes": true,
+    "runtime_selector_change": true,
+    "value_or_fitness_interpretation": true,
+    "retention_or_persistence_authorization": true
+  },
+  "source_registry_file_sha256": "aa5af5631314a25dc4e2f49fa85d89d6336e0fc0d38303686fca7a0929469897",
+  "source_registry_canonical_sha256": "936d758327d9eb228d442123af96748afeda38b2da0dc5581ee57692b1a1968f",
+  "registry_sha256": "91a77b934d73b5585b702cd71c9103f26417eb021c6a2013afcbed2074e85567"
+}
