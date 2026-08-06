@@ -492,3 +492,7 @@ T26 不增加 Subject VM runtime 路径，仅复用 T25 formal allowed exact sta
 96/96 T26 pairs 全部可达并精确重建，`REPRODUCE` strategy row 是最敏感 action component。T27 的 L2=0.08 transient row 干预未跨越 categorical draw；T28 的 L2=0.08～0.40 面板最多只有 donor 2/6 crossing，最高剂量的 equal-dose orthogonal 同为 2/6。
 
 T29 不执行新的 world intervention，而是用 exact uniform draw、masked logits、CDF 和 source-specific gene bounds 解析首次 categorical crossing。plain/traced baseline 在 6/6 source 中 world-exact，且闭式 solver 精确重建 T28 全部 source×dose crossing。donor direction 在 5/6 source 内可跨，但只在 3/6 source 中比 orthogonal 更接近 boundary，未达到 4/6 方向特异门。当前 donor-direction route 关闭；不自动授权 T30，也不授权追加剂量、延长 horizon、整 strategy/genotype 替换、Subject VM→action logits、reward/value、multi-head、retention 或语言。
+
+## SG-03 controlled re-encounter 的 source-commit 边界
+
+受控输入可以在不修改 Subject VM 状态语义的情况下生成 exact categorical re-encounter，但 retention source 不能仅由 `transaction_prepared` 定义。若同一 target 已存在 pending temporary write，新 proposal 仍可通过 binding/update/transaction preparation，却不一定获得新的 live-write ledger entry。后续 retention 资格协议必须把 ledger-backed commit availability 与 target isolation 作为预注册完整性门；不得根据正式结果后验改选 source event。

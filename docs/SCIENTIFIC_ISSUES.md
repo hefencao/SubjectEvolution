@@ -8,7 +8,7 @@
 
 | ID | 类型 | 状态 | 问题 | 当前证据边界 |
 |---|---|---|---|---|
-| SG-03 | 证据语义 | BLOCKED | 非标量 retention 合同已建立，但什么独立底物能产生可注册的 matched-context 与 rollback 后重遇？ | 3-source、24-tick 连续自然轨迹面板的 disjoint controls 完整，但 matched/post-rollback re-encounter 均为 0/3；当前自然重遇路径关闭，禁止结果自适应延长 horizon。 |
+| SG-03 | 证据语义 | BLOCKED | 如何在不读取结果的情况下保证预注册 source 获得 ledger-backed temporary commit，并避免同 target overlapping write 污染 source？ | 可逆输入 schedule 已在 2/3 source 产生合格 matched/post-rollback recurrence；seed 12401 的冻结 source 被先前同 target write 阻塞，panel 按合同拒绝。禁止事后重选 event。 |
 | SG-04 | Bootstrap 通用性 | PARKED | 哪些结果依赖 normalized-dot/latest/top-1 bootstrap addressing？ | 当前 Stage 3C 执行链已冻结；后续比较必须与新的思维链能力分离。 |
 | SG-05 | 持续性 | BLOCKED | 临时 graph-parameter 效应能否在独立论证的决策规则下持续？ | 需要可复现下游证据和单独 keep/revert 合同。 |
 | SG-06 | Topology evolution | BLOCKED | topology、readout 和 addressing 能否演化而不退化为不可诊断搜索？ | 需要成本、development、inheritance、neutralization 和健康 source 资格。 |
@@ -25,9 +25,11 @@
 
 SG-03 使用三态合同：`KEEP_ELIGIBLE / REVERT_REQUIRED / UNRESOLVED`。合同只评价 provenance、boundedness、rollback、component-attributed expression、registered recurrence 与 context isolation；不对 Objective-Fact 坐标赋正负价值，也不进行标量加权。
 
-对 SG-09 与 Stage 3C-42 冻结证据的离线审计中，4/4 source 的 proposal 与 bounded-write integrity 通过，但缺少注册重遇。后续 3-source、24-tick 有界临时面板补齐 disjoint-history controls，并以 plain/observed exact replay 验证 observer 中立；然而 3/3 source 的 matched-context 与 post-rollback re-encounter 均为零。
+对 SG-09 与 Stage 3C-42 冻结证据的离线审计中，4/4 source 的 proposal 与 bounded-write integrity 通过，但缺少注册重遇。后续自然轨迹面板仍为 0/3 recurrence，因此关闭结果自适应延长 horizon 的路径。
 
-因此当前结果仍为 `UNRESOLVED`：既不授权 keep，也不要求 revert。当前自然重遇路径已关闭；未来必须独立论证 encounter-generating 环境/输入日程，不能在本协议中延长 horizon 或放宽 context。`KEEP_ELIGIBLE` 即使未来通过，也只允许另立 bounded temporary persistence qualification；永久 retention、继承、learned value 与自然选择仍受阻塞。
+独立的可逆移动 input schedule 已成功生成 recurrence：seed `12307/12308` 分别得到 9/14 次 matched 与 8/10 次 post-rollback re-encounter，且 disjoint action control 保持同一物理位置/方向序列。然而 seed `12401` 的预注册 source 只达到 transaction-prepared；同 target 上较早 temporary write 仍 active，因此没有新 ledger-backed source write，live/control proposal 也已分叉。该 source 为 `REVERT_REQUIRED`，整个 panel 被拒绝。
+
+因此问题已从“如何产生重遇”收窄为“如何在结果无关的 source-selection 合同中保证实际 commit availability 和 target isolation”。不得事后改选 tick 10 event。未来新 panel 必须独立注册 target-drain/commit gate；`KEEP_ELIGIBLE` 即使通过，也只允许另立 bounded persistence qualification。永久 retention、继承、learned value 与自然选择仍受阻塞。
 
 ## 4. SG-10：思维链与记忆连续性
 

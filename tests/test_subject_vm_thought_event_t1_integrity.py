@@ -32,7 +32,7 @@ def test_epoch_contract_marks_t1_through_sg03_natural_reencounter_boundary() -> 
         Path("protocols/epochs/subject_graph_vm_v1.json").read_text(encoding="utf-8")
     )
     assert epoch["project_version"] == "0.193.0"
-    assert epoch["current_stage"] == "sg03-bounded-temporary-retention-evidence-unresolved"
+    assert epoch["current_stage"] == "sg03-scheduled-reencounter-panel-rejected-source-overlap-integrity-failure"
     assert epoch["thought_event_t1_contract"]["forward_recall"] is False
     design = epoch["thought_event_language_design_contract"]
     assert design["t1_unified_arena_implemented"] is True

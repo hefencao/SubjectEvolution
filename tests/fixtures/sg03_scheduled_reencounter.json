@@ -1,0 +1,371 @@
+{
+  "schema": "se-subject-vm-sg03-scheduled-reencounter-assessment-v1",
+  "project_version": "0.193.0",
+  "passed": true,
+  "status": "sg03-scheduled-reencounter-panel-rejected-source-overlap-integrity-failure",
+  "panel_outcome": "REVERT_REQUIRED",
+  "study_report": "study_report.json",
+  "study_report_file_sha256": "f94ed0cb1696b113846ee721b5f6ebb01dfdf23931952809c9903001d2449ca3",
+  "study_sha256": "24961a17f52d53d0c1cee178ce9e5f4030692a36b34cac712df0f51724117dfd",
+  "registry": "schedule_registry.json",
+  "registry_file_sha256": "eba67cc8c79f9cf9cdaeb3d524d16ddd05429095b3920efee64ef8f1ceac6f83",
+  "registry_sha256": "fe8fa7507c982f6786907a1a0e289c3f4e30f2cb60335f785ff67f4adfab8cb7",
+  "dossier_sha256": "26222139160dc219b5538bb5f8709bb630cb7fe76f75fd075395a1a797db1928",
+  "contract_assessment_sha256": "fcb55c4f369ead0c10d928140c5beb9efd913381b0d1fab8fbd18c3533412a68",
+  "integrity": {
+    "source_count": 3,
+    "branch_count": 12,
+    "plain_replay_count": 12,
+    "observer_final_state_exact": true,
+    "input_schedule_plain_observed_exact": true,
+    "physical_schedule_equivalent_between_matched_and_disjoint": true,
+    "source_write_commit_count": 2,
+    "overlap_blocked_source_count": 1,
+    "maximum_reconstruction_error": 2.9665930267874785e-08,
+    "runtime_hook_added": true,
+    "runtime_hook_scope": "study-only-policy-action-and-direction-override",
+    "runtime_semantics_changed_outside_study": false
+  },
+  "source_records": [
+    {
+      "seed": 12307,
+      "subject_id": 1000000008,
+      "source_event_id": 17179869189,
+      "source_event_tick": 4,
+      "source_context": {
+        "subject_id": 1000000008,
+        "current_action_id": 1,
+        "current_success": true,
+        "historical_action_id": 1,
+        "historical_success": true,
+        "historical_delay_ticks": 1,
+        "target_family": "edge-forward-gate",
+        "target_kind": 2,
+        "target_index": 0,
+        "target_id": 1
+      },
+      "source_delta_live": -0.027447184547781944,
+      "source_delta_control": -0.027447184547781944,
+      "source_delta_sign": -1,
+      "source_identity_exact": true,
+      "source_proposal_control_live_exact": true,
+      "source_write_committed": true,
+      "source_write_blocked_by_overlapping_temporary_target": false,
+      "rollback_due_tick": 10,
+      "rollback_integrity": true,
+      "registered_matched_event_ids": [
+        25769803781,
+        47244640261,
+        81604378629,
+        90194313221,
+        107374182405,
+        111669149701,
+        124554051589,
+        128849018885,
+        133143986181
+      ],
+      "post_rollback_matched_event_ids": [
+        47244640261,
+        81604378629,
+        90194313221,
+        107374182405,
+        111669149701,
+        124554051589,
+        128849018885,
+        133143986181
+      ],
+      "source_active_matched_event_ids": [
+        25769803781
+      ],
+      "source_attributed_nonzero_event_ids": [
+        25769803781
+      ],
+      "maximum_action_potential_live_control_difference": 0.12177610397338867,
+      "disjoint_source_event_id": 17179869189,
+      "disjoint_context": {
+        "subject_id": 1000000008,
+        "current_action_id": 2,
+        "current_success": true,
+        "historical_action_id": 2,
+        "historical_success": true,
+        "historical_delay_ticks": 1,
+        "target_family": "edge-forward-gate",
+        "target_kind": 2,
+        "target_index": 0,
+        "target_id": 1
+      },
+      "disjoint_source_exact": true,
+      "matched_disjoint_physical_schedule_equivalent": true,
+      "observer_final_state_exact": true,
+      "input_schedule_plain_observed_exact": true,
+      "maximum_reconstruction_error": 2.916420394072361e-08
+    },
+    {
+      "seed": 12308,
+      "subject_id": 1000000006,
+      "source_event_id": 34359738372,
+      "source_event_tick": 8,
+      "source_context": {
+        "subject_id": 1000000006,
+        "current_action_id": 1,
+        "current_success": true,
+        "historical_action_id": 1,
+        "historical_success": true,
+        "historical_delay_ticks": 1,
+        "target_family": "edge-forward-gate",
+        "target_kind": 2,
+        "target_index": 0,
+        "target_id": 1
+      },
+      "source_delta_live": -0.03850262239575386,
+      "source_delta_control": -0.03850262239575386,
+      "source_delta_sign": -1,
+      "source_identity_exact": true,
+      "source_proposal_control_live_exact": true,
+      "source_write_committed": true,
+      "source_write_blocked_by_overlapping_temporary_target": false,
+      "rollback_due_tick": 14,
+      "rollback_integrity": true,
+      "registered_matched_event_ids": [
+        38654705668,
+        42949672964,
+        51539607556,
+        55834574852,
+        64424509444,
+        68719476740,
+        81604378628,
+        94489280516,
+        98784247812,
+        111669149700,
+        115964116996,
+        124554051588,
+        133143986180,
+        141733920772
+      ],
+      "post_rollback_matched_event_ids": [
+        64424509444,
+        68719476740,
+        81604378628,
+        94489280516,
+        98784247812,
+        111669149700,
+        115964116996,
+        124554051588,
+        133143986180,
+        141733920772
+      ],
+      "source_active_matched_event_ids": [
+        38654705668,
+        42949672964,
+        51539607556,
+        55834574852
+      ],
+      "source_attributed_nonzero_event_ids": [
+        42949672964,
+        51539607556
+      ],
+      "maximum_action_potential_live_control_difference": 0.07219219207763672,
+      "disjoint_source_event_id": 34359738372,
+      "disjoint_context": {
+        "subject_id": 1000000006,
+        "current_action_id": 2,
+        "current_success": true,
+        "historical_action_id": 2,
+        "historical_success": true,
+        "historical_delay_ticks": 1,
+        "target_family": "edge-forward-gate",
+        "target_kind": 2,
+        "target_index": 0,
+        "target_id": 1
+      },
+      "disjoint_source_exact": true,
+      "matched_disjoint_physical_schedule_equivalent": true,
+      "observer_final_state_exact": true,
+      "input_schedule_plain_observed_exact": true,
+      "maximum_reconstruction_error": 2.9665930267874785e-08
+    },
+    {
+      "seed": 12401,
+      "subject_id": 1000000028,
+      "source_event_id": 55834574863,
+      "source_event_tick": 13,
+      "source_context": {
+        "subject_id": 1000000028,
+        "current_action_id": 1,
+        "current_success": true,
+        "historical_action_id": 1,
+        "historical_success": true,
+        "historical_delay_ticks": 1,
+        "target_family": "edge-forward-gate",
+        "target_kind": 2,
+        "target_index": 0,
+        "target_id": 1
+      },
+      "source_delta_live": -0.029424628242850304,
+      "source_delta_control": -0.02834053710103035,
+      "source_delta_sign": -1,
+      "source_identity_exact": true,
+      "source_proposal_control_live_exact": false,
+      "source_write_committed": false,
+      "source_write_blocked_by_overlapping_temporary_target": true,
+      "rollback_due_tick": null,
+      "rollback_integrity": false,
+      "registered_matched_event_ids": [
+        81604378639,
+        107374182415
+      ],
+      "post_rollback_matched_event_ids": [],
+      "source_active_matched_event_ids": [],
+      "source_attributed_nonzero_event_ids": [],
+      "maximum_action_potential_live_control_difference": 0.0,
+      "disjoint_source_event_id": 55834574863,
+      "disjoint_context": {
+        "subject_id": 1000000028,
+        "current_action_id": 2,
+        "current_success": true,
+        "historical_action_id": 2,
+        "historical_success": true,
+        "historical_delay_ticks": 1,
+        "target_family": "edge-forward-gate",
+        "target_kind": 2,
+        "target_index": 0,
+        "target_id": 1
+      },
+      "disjoint_source_exact": true,
+      "matched_disjoint_physical_schedule_equivalent": true,
+      "observer_final_state_exact": true,
+      "input_schedule_plain_observed_exact": true,
+      "maximum_reconstruction_error": 2.8436400789644267e-08
+    }
+  ],
+  "retention_contract": {
+    "schema": "se-subject-vm-sg03-value-free-retention-assessment-v1",
+    "project_version": "0.193.0",
+    "passed": true,
+    "status": "sg03-contract-rejects-evidence-on-explicit-integrity-or-value-failure",
+    "panel_outcome": "REVERT_REQUIRED",
+    "contract": {
+      "minimum_independent_source_count": 3,
+      "minimum_matched_context_reencounters_per_qualified_source": 2,
+      "minimum_post_rollback_reencounters_per_qualified_source": 1,
+      "minimum_disjoint_context_controls_per_qualified_source": 1,
+      "minimum_qualified_source_count": 3,
+      "objective_fact_scalarization_allowed": false,
+      "coordinate_value_labels_allowed": false,
+      "result_adaptive_thresholds_allowed": false,
+      "missing_evidence_defaults_to_keep": false,
+      "keep_eligible_semantics": "authorizes only a separate bounded persistence qualification study"
+    },
+    "evidence_origin": {
+      "study": "study_report.json",
+      "study_sha256": "24961a17f52d53d0c1cee178ce9e5f4030692a36b34cac712df0f51724117dfd",
+      "registry": "schedule_registry.json",
+      "registry_sha256": "fe8fa7507c982f6786907a1a0e289c3f4e30f2cb60335f785ff67f4adfab8cb7",
+      "evidence_type": "preregistered-study-only-controlled-reversible-movement-schedule"
+    },
+    "dossier_sha256": "26222139160dc219b5538bb5f8709bb630cb7fe76f75fd075395a1a797db1928",
+    "source_count": 3,
+    "source_count_pass": true,
+    "qualified_source_count": 2,
+    "unresolved_source_count": 0,
+    "failed_source_count": 1,
+    "qualified_sources": [
+      12307,
+      12308
+    ],
+    "unresolved_sources": [],
+    "failed_sources": [
+      12401
+    ],
+    "source_assessments": [
+      {
+        "seed": 12307,
+        "outcome": "KEEP_ELIGIBLE",
+        "integrity_pass": true,
+        "support_pass": true,
+        "proposal_event_count": 1,
+        "attributed_nonzero_effect_count": 1,
+        "matched_context_reencounter_count": 9,
+        "post_rollback_reencounter_count": 8,
+        "disjoint_context_control_count": 1
+      },
+      {
+        "seed": 12308,
+        "outcome": "KEEP_ELIGIBLE",
+        "integrity_pass": true,
+        "support_pass": true,
+        "proposal_event_count": 1,
+        "attributed_nonzero_effect_count": 2,
+        "matched_context_reencounter_count": 14,
+        "post_rollback_reencounter_count": 10,
+        "disjoint_context_control_count": 1
+      },
+      {
+        "seed": 12401,
+        "outcome": "REVERT_REQUIRED",
+        "integrity_pass": false,
+        "support_pass": false,
+        "proposal_event_count": 1,
+        "attributed_nonzero_effect_count": 0,
+        "matched_context_reencounter_count": 2,
+        "post_rollback_reencounter_count": 0,
+        "disjoint_context_control_count": 1
+      }
+    ],
+    "missing_evidence": {
+      "registered_matched_context_reencounters": false,
+      "post_rollback_reencounters": false,
+      "disjoint_context_controls": false
+    },
+    "scientific_interpretation": {
+      "contract_is_non_scalar_and_component_preserving": true,
+      "keep_eligible_is_not_automatic_or_permanent_retention": true,
+      "current_sg09_stage3c42_evidence_authorizes_keep": false,
+      "current_evidence_requires_revert": true,
+      "current_evidence_is_unresolved_due_to_missing_reencounter_design": false
+    },
+    "authorized_claims": [
+      "A value-free retention evidence contract can use provenance, boundedness, reversibility, component-attributed expression, registered recurrence and context isolation without scalarizing Objective-Fact coordinates.",
+      "Current SG-09 and Stage-3C-42 evidence passes proposal and bounded-write integrity but lacks preregistered matched-context, post-rollback and disjoint-context re-encounters.",
+      "The current evidence is UNRESOLVED rather than KEEP_ELIGIBLE or REVERT_REQUIRED."
+    ],
+    "forbidden_claims": [
+      "Any Objective-Fact coordinate or direction has engine-defined positive value.",
+      "UNRESOLVED defaults to keep, permanent retention or learned weight.",
+      "A nonzero temporary-write effect alone authorizes persistence.",
+      "KEEP_ELIGIBLE would prove fitness, natural selection, cognition or semantic truth."
+    ],
+    "next_stage": "A separate preregistered bounded retention-evidence qualification may collect matched-context recurrence, post-rollback re-encounter and disjoint-context controls. It must remain temporary and may not implement permanent keep/revert.",
+    "automatic_keep_or_revert_authorized": false,
+    "permanent_retention_authorized": false,
+    "value_or_fitness_claim_authorized": false,
+    "assessment_sha256": "fcb55c4f369ead0c10d928140c5beb9efd913381b0d1fab8fbd18c3533412a68"
+  },
+  "scientific_interpretation": {
+    "controlled_schedule_generated_registered_reencounters": true,
+    "natural_ecology_reencounter_qualified": false,
+    "two_sources_meet_keep_eligible_support_and_integrity": true,
+    "panel_rejected_due_to_one_preregistered_source_without_actual_write": true,
+    "revert_required_means_reject_current_evidence_not_revert_project_code": true,
+    "post_hoc_reselection_of_seed_12401_tick10_forbidden": true,
+    "permanent_retention_authorized": false
+  },
+  "authorized_claims": [
+    "A preregistered reversible movement schedule can generate exact categorical matched and post-rollback re-encounters under controlled input.",
+    "Seeds 12307 and 12308 satisfy the current non-scalar source support and integrity gates for controlled-input KEEP_ELIGIBLE evidence.",
+    "The seed-12401 preregistered source was transaction-prepared while an earlier temporary write still occupied the same target, so it did not create a new ledger-backed source write.",
+    "The three-source panel is rejected under the frozen integrity contract rather than retargeted after outcomes are observed."
+  ],
+  "forbidden_claims": [
+    "The controlled schedule demonstrates natural ecological recurrence, fitness, value or semantic benefit.",
+    "The panel authorizes automatic keep, permanent retention or inherited graph writes.",
+    "Seed 12401 may be post-hoc reselected to its earlier committed event.",
+    "REVERT_REQUIRED here means project code or previously rolled-back temporary writes must be reverted again."
+  ],
+  "next_stage": "No automatic persistence study is authorized. A new independently preregistered panel may require the selected source to obtain a ledger-backed commit and may isolate or drain overlapping target writes before source selection; it must not reuse this panel's selected event ids or tune timing from these outcomes.",
+  "automatic_keep_or_revert_authorized": false,
+  "permanent_retention_authorized": false,
+  "natural_ecology_claim_authorized": false,
+  "value_or_fitness_claim_authorized": false,
+  "assessment_sha256": "363703643c8dbd42a244949ee78ea7c16dbe7a66ead098c7ffa62d3c9577d41b"
+}

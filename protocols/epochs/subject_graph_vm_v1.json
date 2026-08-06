@@ -1,7 +1,7 @@
 {
   "schema": "se-subject-graph-vm-contract-v1",
   "contract_id": "partitioned-subject-graph-vm-v1",
-  "status": "sg03-bounded-temporary-retention-evidence-unresolved",
+  "status": "sg03-scheduled-reencounter-panel-rejected-source-overlap-integrity-failure",
   "project_version": "0.193.0",
   "principle": "The runtime may prescribe a general cognitive architecture and causal phase order, but must not prescribe concrete cognitive contents, subjective valence, social concepts or role conclusions.",
   "graph_model": {
@@ -82,7 +82,7 @@
     "d1x_d1y": "rejected-as-primary-subject-model-retained-as-fixed-cognition-baseline",
     "trust_group_graph": "legacy-observational-structure-not-subject-vm"
   },
-  "current_stage": "sg03-bounded-temporary-retention-evidence-unresolved",
+  "current_stage": "sg03-scheduled-reencounter-panel-rejected-source-overlap-integrity-failure",
   "stage_2_contract": {
     "decision_file": "protocols/decisions/subject_graph_vm_activation_v1.json",
     "input_port_schema": "objective-entity-input-ports-v1",
@@ -1019,7 +1019,7 @@
     "next_project_boundary": "evolve-subject-unified-thought-event-chain-substrate"
   },
   "thought_event_language_design_contract": {
-    "status": "sg09-fixed-bootstrap-proposal-chain-resolved-no-automatic-retention",
+    "status": "sg03-scheduled-reencounter-panel-rejected-no-automatic-retention",
     "authoritative_document": "docs/THOUGHT_EVENT_LANGUAGE_COGNITION.md",
     "next_implementation_stage": "RETHINK-after-SG03-no-natural-reencounter-or-SG04-addressing-generalization",
     "single_thought_representation": true,
@@ -1335,7 +1335,17 @@
     "sg03_bounded_temporary_panel_outcome": "UNRESOLVED",
     "sg03_natural_24_tick_reencounter_route_closed": true,
     "sg03_result_adaptive_horizon_authorized": false,
-    "sg03_future_encounter_schedule_requires_independent_preregistration": true
+    "sg03_future_encounter_schedule_requires_independent_preregistration": true,
+    "sg03_scheduled_reencounter_completed": true,
+    "sg03_scheduled_panel_outcome": "REVERT_REQUIRED",
+    "sg03_scheduled_keep_eligible_source_count": 2,
+    "sg03_scheduled_revert_required_source_count": 1,
+    "sg03_scheduled_matched_source_count": 3,
+    "sg03_scheduled_post_rollback_source_count": 2,
+    "sg03_scheduled_source_write_commit_count": 2,
+    "sg03_scheduled_overlap_blocked_source_count": 1,
+    "sg03_posthoc_source_reselection_authorized": false,
+    "sg03_automatic_persistence_study_authorized": false
   },
   "thought_event_t1_contract": {
     "decision_protocol": "protocols/decisions/subject_vm_thought_event_t1_v1.json",
@@ -2280,7 +2290,7 @@
     "automatic_t30_intervention_authorized": false,
     "natural_selection_claim_authorized": false
   },
-  "next_implementation_stage": "MAIN-EXP-SG03-bounded-retention-evidence-qualification-reencounter-protocol",
+  "next_implementation_stage": "RETHINK-SG03-source-ledger-commit-availability-or-SG04-addressing",
   "sg09_proposal_formation_contract": {
     "decision_protocol": "protocols/decisions/subject_vm_sg09_proposal_formation_v1.json",
     "target_registry": "protocols/targets/subject_vm_sg09_proposal_formation_targets_v1.json",
@@ -2322,5 +2332,38 @@
     "permanent_retention_authorized": false,
     "bounded_retention_evidence_qualification_authorized": true,
     "value_or_fitness_claim_authorized": false
+  },
+  "sg03_scheduled_reencounter_contract": {
+    "decision_protocol": "protocols/decisions/subject_vm_sg03_scheduled_reencounter_v1.json",
+    "schedule_registry": "studies/d1z_subject_vm_sg03_scheduled_reencounter_v1/schedule_registry.json",
+    "formal_assessment_fixture": "tests/fixtures/sg03_scheduled_reencounter.json",
+    "study_sha256": "24961a17f52d53d0c1cee178ce9e5f4030692a36b34cac712df0f51724117dfd",
+    "assessment_sha256": "363703643c8dbd42a244949ee78ea7c16dbe7a66ead098c7ffa62d3c9577d41b",
+    "source_count": 3,
+    "branch_count": 12,
+    "qualified_sources": [
+      12307,
+      12308
+    ],
+    "failed_sources": [
+      12401
+    ],
+    "matched_reencounter_counts": {
+      "12307": 9,
+      "12308": 14,
+      "12401": 2
+    },
+    "post_rollback_reencounter_counts": {
+      "12307": 8,
+      "12308": 10,
+      "12401": 0
+    },
+    "source_write_commit_count": 2,
+    "overlap_blocked_source_count": 1,
+    "panel_outcome": "REVERT_REQUIRED",
+    "posthoc_source_reselection_authorized": false,
+    "automatic_keep_or_revert_authorized": false,
+    "permanent_retention_authorized": false,
+    "natural_ecology_claim_authorized": false
   }
 }

@@ -638,3 +638,13 @@ SG-03 在 3 个独立 source 上预注册 24-tick 连续轨迹、6-tick temporar
 正式结果：12 个 observed branch 与 12 个 plain replay 的 final state 全部精确；3/3 source 的 source context、control/live source proposal、rollback integrity 与 disjoint-history control 通过；matched-context re-encounter 和 post-rollback re-encounter 均为 `0/3`。正式状态为 `sg03-bounded-temporary-retention-evidence-unresolved`。
 
 该结果不是 runtime 或 rollback 失败，而是连续自然轨迹没有产生注册重遇。当前 24-tick route 关闭；不得在同一协议中延长 horizon、放宽 context 或根据结果复制事件。永久 retention、自动 keep/revert、learned value 与适应度结论仍未授权。
+
+## SG-03：controlled scheduled bounded re-encounter（post-v0.193 evidence promotion）
+
+在自然 24-tick 路径无重遇后，本轮独立预注册 32-tick 可逆移动输入。`MOVE_RESOURCE` 为 matched schedule，`MOVE_SOCIAL` 为相同位置/方向序列下的 disjoint action control；schedule 不读取 prior event、context、delta 或 outcome。
+
+12 个 observed branch 与 12 个 plain replay 的 final state 和输入日程全部精确。seed `12307/12308` 分别得到 `9/14` 次 exact matched-context、`8/10` 次 post-rollback re-encounter，并满足当前 controlled-input source support/integrity，单 source 结果为 `KEEP_ELIGIBLE`。
+
+seed `12401` 的冻结 source event `55834574863` 在 tick 13 transaction-prepared，但 tick 10 的同 target temporary write 尚未 rollback；该 event 没有新 ledger entry，且 live/control source delta 分叉。禁止事后改选 tick 10 event。因此第三 source 为 `REVERT_REQUIRED`，整个 panel 正式状态为 `sg03-scheduled-reencounter-panel-rejected-source-overlap-integrity-failure`，panel outcome 为 `REVERT_REQUIRED`。
+
+该结论只拒绝当前 retention 证据候选，不授权或要求永久 graph revert；下一阶段必须独立注册 ledger-backed source commit availability / target isolation，或返回 SG-04 addressing。

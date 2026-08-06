@@ -12,7 +12,7 @@ def _load(relative: str) -> dict:
 
 def test_subject_graph_vm_contract_freezes_partitioned_unified_graph() -> None:
     contract = _load("protocols/epochs/subject_graph_vm_v1.json")
-    assert contract["status"] == "sg03-bounded-temporary-retention-evidence-unresolved"
+    assert contract["status"] == "sg03-scheduled-reencounter-panel-rejected-source-overlap-integrity-failure"
     assert contract["graph_model"]["identity"] == "one-unified-node-edge-identity-space"
     assert contract["graph_model"]["initial_regions"] == [
         "fast-sensorimotor",
@@ -24,9 +24,9 @@ def test_subject_graph_vm_contract_freezes_partitioned_unified_graph() -> None:
     assert contract["routing"]["same_tick_self_confirmation_forbidden"] is True
     assert contract["routing"]["unassigned_credit_allowed"] is True
     assert contract["implementation_stages"][1]["name"] == "inert-schema-storage"
-    assert contract["current_stage"] == "sg03-bounded-temporary-retention-evidence-unresolved"
+    assert contract["current_stage"] == "sg03-scheduled-reencounter-panel-rejected-source-overlap-integrity-failure"
     design = contract["thought_event_language_design_contract"]
-    assert design["status"] == "sg09-fixed-bootstrap-proposal-chain-resolved-no-automatic-retention"
+    assert design["status"] == "sg03-scheduled-reencounter-panel-rejected-no-automatic-retention"
     assert design["t1_unified_arena_implemented"] is True
     assert design["t1_runtime_parent_count"] == 0
     assert design["t2_read_only_audit_completed"] is True

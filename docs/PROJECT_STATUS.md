@@ -5,13 +5,13 @@
 ## 当前迭代身份
 
 - 当前 main 版本：**`0.193.0`**
-- 进度类型：**`[ENGINEERING]` promotion handoff 原地 exact-ref restore**
-- Git 标题：**`[ENGINEERING] workflow: restore handoff refs in place`**
-- 集成处置：**`PROMOTE`**（真实交付缺陷修复 + 可复用 Git 恢复工具）
-- 验证等级：**`INTEGRATION`**；不执行版本发布与 `RELEASE`
-- 当前冻结科学前沿：**SG-03 bounded temporary re-encounter 仍为 `UNRESOLVED`；科学状态不变**
-- 当前完成边界：**handoff 默认恢复将 promotion/exploration refs 导入现有仓库；旧双 clone 行为降为显式隔离审查模式**
-- 下一项科学边界：**仍需独立预注册 encounter-generating 环境/输入日程，或转回 SG-04 addressing 通用性**
+- 进度类型：**`[MAIN-EXP]` SG-03 controlled scheduled re-encounter qualification**
+- Git 标题：**`[PROMOTION] subject-vm: freeze SG-03 scheduled re-encounter boundary`**
+- 集成处置：**`PROMOTE`**（独立受控输入底物 + 重要负证据；不晋升 retention 机制）
+- 验证等级：**`SCOPED`**；不执行版本发布与 `RELEASE`
+- 当前冻结科学前沿：**受控 schedule 在 2/3 source 达到 `KEEP_ELIGIBLE`，但第三 source 因重叠 temporary write 未实际 commit，panel 为 `REVERT_REQUIRED`**
+- 当前完成边界：**可逆移动输入可生成 exact matched/post-rollback re-encounter；现有 source rule 仅要求 transaction-prepared，不足以保证 ledger-backed source write**
+- 下一项科学边界：**不得事后改选 seed 12401 的早期 event；新 panel 必须独立预注册 source ledger-commit availability / target-drain contract，或转回 SG-04 addressing**
 
 ## 类型化任务进度树
 
@@ -22,7 +22,8 @@ SubjectEvolution
 │       ├── [FROZEN] Stage 3C-40～42
 │       ├── [DONE-NARROWED] SG-09 fixed-bootstrap proposal chain；evolved addressing 通用性归 SG-04
 │       ├── [DONE-NARROWED] SG-03 value-free retention contract
-│       └── [DONE-NOT-QUALIFIED] SG-03 bounded temporary re-encounter；3/3 source 无自然重遇
+│       ├── [DONE-NOT-QUALIFIED] SG-03 natural bounded re-encounter；3/3 source 无自然重遇
+│       └── [DONE-REJECTED] SG-03 controlled schedule；2/3 source KEEP_ELIGIBLE，1/3 source commit-integrity failure
 ├── [BRANCH-EXP] 分支实验
 │   ├── [DONE] T2～T18：表示、结构、成本、周转与安全尺度审计
 │   ├── [FAILED-QUALIFICATION] T19/T20：期末方向存在，但时间稳定性不足
@@ -170,19 +171,22 @@ T29 从相同 shared source checkpoint 配对运行 plain physical baseline 与 
 
 ## SG-03 冻结边界
 
-SG-03 已建立非标量三态 evidence contract。首轮离线审计为 `UNRESOLVED`；随后以 3 个独立 source、24-tick 连续分支、6-tick temporary write、aligned/cyclic-donor 与 guarded-live/read-only-control 预注册自然重遇资格面板。
+SG-03 已建立非标量三态 evidence contract。首轮离线审计为 `UNRESOLVED`；3-source、24-tick 连续自然轨迹面板仍无 matched/post-rollback re-encounter，因此自然等待路径关闭。
 
-正式结果中，3/3 source 的 plain/observed final state、source context、control/live source proposal、rollback 和 disjoint-history control 均精确；但 matched-context re-encounter 与 post-rollback re-encounter 在 3/3 source 中均为零。因此 panel 仍为 `UNRESOLVED`，不是 `REVERT_REQUIRED`，也不达到 `KEEP_ELIGIBLE`。
+随后独立预注册 32-tick 可逆单格移动 schedule：`MOVE_RESOURCE` 形成 matched context，`MOVE_SOCIAL` 以相同物理方向/位置序列形成 action-identity disjoint control。该 schedule 不复制上一轮 event、context、delta 或 outcome；source 仍按 warm-up 后第一个 delay=1、transaction-prepared edge-forward-gate proposal 选择。
 
-该结果关闭当前 24-tick 自然重遇路径。不得在同一协议中延长 horizon、放宽 categorical context 或根据结果选择事件。`UNRESOLVED` 不得默认 keep；永久 retention、继承和 learned value 仍未授权。
+正式结果：plain/observed final state 与输入日程在 12/12 branch 精确。seed `12307/12308` 分别得到 `9/14` 次 matched 与 `8/10` 次 post-rollback re-encounter，并满足当前 source integrity/support，结果为 `KEEP_ELIGIBLE`。seed `12401` 的冻结 source event `55834574863` 在先前同 target temporary write 尚 active 时形成 proposal，未获得新 ledger entry，且 live/control source delta 分叉；该 source 为 `REVERT_REQUIRED`。整个三 source panel 按冻结合同为 `REVERT_REQUIRED`。
+
+这里的 `REVERT_REQUIRED` 表示拒绝当前 retention 证据候选，不表示回滚项目代码或再次回滚已自动撤销的 temporary write。不得事后把 seed `12401` 改选为 tick 10 的已提交 event。永久 retention、继承、learned value 和自动 persistence study 仍未授权。
 
 ## 下一实现边界
 
-SG-09 与 SG-03 当前路径均已冻结，但没有授权永久 retention：
+SG-09 与 SG-03 当前路径均未授权永久 retention：
 
-- 若继续 SG-03，必须独立预注册 encounter-generating 环境或输入日程，并证明它不是结果反馈复制；不得把 horizon extension 当成修复；
-- 若没有独立重遇底物，应返回 SG-04 addressing/generalization，比较 fixed bootstrap 与新 addressing 家族；
-- 不允许把 descriptive fact-coordinate ranking 当成 reward/value，也不允许自动开启 Stage 3C-43、permanent write、multi-history 或语言能力。
+- controlled schedule 已证明可生成重遇，但当前 source-selection 合同未隔离同 target 的既有 temporary write；不得在本面板中重选 event、延长 horizon 或过滤失败 source；
+- 若继续 SG-03，新 panel 必须独立预注册“所选 source 获得 ledger-backed commit”的 availability/target-drain 合同，且不能复用本轮 event IDs 或按本轮时点调参；
+- 若不能提出独立 source-commit 底物，应返回 SG-04 addressing/generalization；
+- 不允许把 descriptive effect 当成 reward/value，也不允许自动开启 permanent write、inheritance、multi-history 或语言能力。
 
 ## 文档与证据索引
 

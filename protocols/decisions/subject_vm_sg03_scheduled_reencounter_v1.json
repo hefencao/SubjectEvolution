@@ -1,0 +1,35 @@
+{
+  "schema": "se-subject-vm-sg03-scheduled-reencounter-decision-v1",
+  "project_version": "0.193.0",
+  "task_title": "[MAIN-EXP] subject-vm: qualify scheduled bounded re-encounters",
+  "integration_disposition": "promote",
+  "promotion_basis": [
+    "important-evidence",
+    "reusable-tooling"
+  ],
+  "validation_profile": "scoped",
+  "study_definition": "studies/d1z_subject_vm_sg03_scheduled_reencounter_v1/study.json",
+  "schedule_registry": "studies/d1z_subject_vm_sg03_scheduled_reencounter_v1/schedule_registry.json",
+  "formal_assessment_fixture": "tests/fixtures/sg03_scheduled_reencounter.json",
+  "study_sha256": "24961a17f52d53d0c1cee178ce9e5f4030692a36b34cac712df0f51724117dfd",
+  "assessment_sha256": "363703643c8dbd42a244949ee78ea7c16dbe7a66ead098c7ffa62d3c9577d41b",
+  "panel_outcome": "REVERT_REQUIRED",
+  "qualified_sources": [
+    12307,
+    12308
+  ],
+  "failed_sources": [
+    12401
+  ],
+  "interpretation": {
+    "controlled_schedule_generated_registered_reencounters": true,
+    "panel_keep_eligible": false,
+    "panel_rejected_due_to_preregistered_source_without_ledger_commit": true,
+    "posthoc_source_reselection_authorized": false,
+    "automatic_persistence_study_authorized": false,
+    "permanent_retention_authorized": false,
+    "natural_ecology_claim_authorized": false
+  },
+  "next_boundary": "No automatic persistence study is authorized. A new independently preregistered panel may require the selected source to obtain a ledger-backed commit and may isolate or drain overlapping target writes before source selection; it must not reuse this panel's selected event ids or tune timing from these outcomes.",
+  "decision_sha256": "794d3aeaacedf694e719d020fd965427ff71eab1de4ed1b7f3af2a4abe4d0d79"
+}
