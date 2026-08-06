@@ -146,6 +146,11 @@ class StepStats:
     subject_vm_recall_read_cost_units: int = 0
     subject_vm_recall_ingress_cost_units: int = 0
     subject_vm_recall_physical_energy: float = 0.0
+    subject_vm_association_extra_fact_references: int = 0
+    subject_vm_association_extra_fact_coordinates: int = 0
+    subject_vm_association_physical_cost_units: int = 0
+    subject_vm_association_physical_energy: float = 0.0
+    subject_vm_association_physical_settlement_ablated: int = 0
     functional_module_development_energy: float = 0.0
     functional_module_movement_energy: float = 0.0
     functional_module_signal_energy: float = 0.0

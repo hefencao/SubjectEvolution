@@ -32,6 +32,8 @@ SUBJECT_VM_ELIGIBILITY_DISABLED_SCHEMA = "disabled"
 SUBJECT_VM_ELIGIBILITY_SCHEMA = "local-decaying-activity-eligibility-v1"
 SUBJECT_VM_ASSOCIATION_DISABLED_SCHEMA = "disabled"
 SUBJECT_VM_ASSOCIATION_SCHEMA = "bounded-delayed-token-similarity-candidate-v1"
+SUBJECT_VM_ASSOCIATION_FACT_COST_DISABLED_SCHEMA = "disabled"
+SUBJECT_VM_ASSOCIATION_FACT_COST_SCHEMA = "association-objective-fact-read-physical-cost-v1"
 SUBJECT_VM_MODULATION_DISABLED_SCHEMA = "disabled"
 SUBJECT_VM_MODULATION_SCHEMA = "bounded-objective-contrast-modulation-proposal-v1"
 SUBJECT_VM_TARGET_BINDING_DISABLED_SCHEMA = "disabled"
@@ -152,6 +154,23 @@ class SubjectVMEligibilityConfig:
 
 
 @dataclass(frozen=True)
+class SubjectVMAssociationFactReadPhysicalCostConfig:
+    """Value-free physical debit for references beyond the primary history.
+
+    The primary historical Objective-Fact read preserves the qualified top-1
+    baseline.  Only distinct selected references after the primary are priced.
+    Similarity, fact content, proposal sign, target identity and outcomes never
+    enter the cost.
+    """
+
+    schema: str = SUBJECT_VM_ASSOCIATION_FACT_COST_DISABLED_SCHEMA
+    enabled: bool = False
+    extra_reference_base_cost_units: int = 0
+    extra_reference_per_coordinate_cost_units: int = 0
+    energy_per_cost_unit: float = 0.0
+
+
+@dataclass(frozen=True)
 class SubjectVMAssociationConfig:
     """Stage-3B-2 bounded delayed content-address candidate contract.
 
@@ -166,6 +185,9 @@ class SubjectVMAssociationConfig:
     similarity_threshold: float = 0.0
     min_delay_ticks: int = 0
     max_delay_ticks: int = 0
+    fact_read_physical_cost: SubjectVMAssociationFactReadPhysicalCostConfig = (
+        SubjectVMAssociationFactReadPhysicalCostConfig()
+    )
 
 
 @dataclass(frozen=True)
@@ -601,6 +623,38 @@ def _load_eligibility_config(raw: Any) -> SubjectVMEligibilityConfig:
     )
 
 
+def _load_association_fact_read_physical_cost_config(
+    raw: Any,
+) -> SubjectVMAssociationFactReadPhysicalCostConfig:
+    if raw is None:
+        return SubjectVMAssociationFactReadPhysicalCostConfig()
+    if not isinstance(raw, Mapping):
+        raise ValueError("subject_vm.association.fact_read_physical_cost must be an object")
+    allowed = {
+        "schema",
+        "enabled",
+        "extra_reference_base_cost_units",
+        "extra_reference_per_coordinate_cost_units",
+        "energy_per_cost_unit",
+    }
+    unknown = sorted(set(raw) - allowed)
+    if unknown:
+        raise ValueError(
+            "unknown subject_vm association fact-read cost fields: " + str(unknown)
+        )
+    return SubjectVMAssociationFactReadPhysicalCostConfig(
+        schema=str(raw.get("schema", SUBJECT_VM_ASSOCIATION_FACT_COST_DISABLED_SCHEMA)),
+        enabled=bool(raw.get("enabled", False)),
+        extra_reference_base_cost_units=int(
+            raw.get("extra_reference_base_cost_units", 0)
+        ),
+        extra_reference_per_coordinate_cost_units=int(
+            raw.get("extra_reference_per_coordinate_cost_units", 0)
+        ),
+        energy_per_cost_unit=float(raw.get("energy_per_cost_unit", 0.0)),
+    )
+
+
 def _load_association_config(raw: Any) -> SubjectVMAssociationConfig:
     if raw is None:
         return SubjectVMAssociationConfig()
@@ -613,6 +667,7 @@ def _load_association_config(raw: Any) -> SubjectVMAssociationConfig:
         "similarity_threshold",
         "min_delay_ticks",
         "max_delay_ticks",
+        "fact_read_physical_cost",
     }
     unknown = sorted(set(raw) - allowed)
     if unknown:
@@ -624,6 +679,9 @@ def _load_association_config(raw: Any) -> SubjectVMAssociationConfig:
         similarity_threshold=float(raw.get("similarity_threshold", 0.0)),
         min_delay_ticks=int(raw.get("min_delay_ticks", 0)),
         max_delay_ticks=int(raw.get("max_delay_ticks", 0)),
+        fact_read_physical_cost=_load_association_fact_read_physical_cost_config(
+            raw.get("fact_read_physical_cost")
+        ),
     )
 
 
@@ -1051,6 +1109,35 @@ def _validate_disabled_eligibility(cfg: SubjectVMEligibilityConfig) -> None:
         )
 
 
+def _validate_disabled_association_fact_read_physical_cost(
+    cfg: SubjectVMAssociationFactReadPhysicalCostConfig,
+) -> None:
+    if cfg != SubjectVMAssociationFactReadPhysicalCostConfig():
+        raise ValueError(
+            "inactive association fact-read physical cost requires exact disabled defaults"
+        )
+
+
+def _validate_association_fact_read_physical_cost(
+    cfg: SubjectVMAssociationFactReadPhysicalCostConfig,
+) -> None:
+    if cfg.schema != SUBJECT_VM_ASSOCIATION_FACT_COST_SCHEMA or not cfg.enabled:
+        raise ValueError(
+            "enabled association fact-read physical cost requires the approved schema"
+        )
+    if cfg.extra_reference_base_cost_units < 0:
+        raise ValueError("association extra-reference base cost must be non-negative")
+    if cfg.extra_reference_per_coordinate_cost_units < 0:
+        raise ValueError("association per-coordinate cost must be non-negative")
+    if not (
+        cfg.extra_reference_base_cost_units
+        or cfg.extra_reference_per_coordinate_cost_units
+    ):
+        raise ValueError("association fact-read cost must price at least one operation")
+    if not 0.0 < float(cfg.energy_per_cost_unit) <= 1.0:
+        raise ValueError("association fact-read energy_per_cost_unit must be in (0, 1]")
+
+
 def _validate_disabled_association(cfg: SubjectVMAssociationConfig) -> None:
     if cfg != SubjectVMAssociationConfig():
         raise ValueError(
@@ -1366,6 +1453,12 @@ def _validate_association(
     if cfg.max_delay_ticks > eligibility.max_age_ticks:
         raise ValueError(
             "subject_vm association horizon cannot exceed local eligibility horizon"
+        )
+    if cfg.fact_read_physical_cost.enabled:
+        _validate_association_fact_read_physical_cost(cfg.fact_read_physical_cost)
+    else:
+        _validate_disabled_association_fact_read_physical_cost(
+            cfg.fact_read_physical_cost
         )
 
 
@@ -1762,6 +1855,20 @@ def _disabled_eligibility_payload(value: Any) -> bool:
     )
 
 
+def _disabled_association_fact_read_physical_cost_payload(value: Any) -> bool:
+    if value is None:
+        return True
+    if not isinstance(value, Mapping):
+        return False
+    return (
+        value.get("schema") == SUBJECT_VM_ASSOCIATION_FACT_COST_DISABLED_SCHEMA
+        and value.get("enabled") is False
+        and int(value.get("extra_reference_base_cost_units", 0)) == 0
+        and int(value.get("extra_reference_per_coordinate_cost_units", 0)) == 0
+        and float(value.get("energy_per_cost_unit", 0.0)) == 0.0
+    )
+
+
 def _disabled_association_payload(value: Any) -> bool:
     if value is None:
         return True
@@ -1774,6 +1881,9 @@ def _disabled_association_payload(value: Any) -> bool:
         and float(value.get("similarity_threshold", 0.0)) == 0.0
         and int(value.get("min_delay_ticks", 0)) == 0
         and int(value.get("max_delay_ticks", 0)) == 0
+        and _disabled_association_fact_read_physical_cost_payload(
+            value.get("fact_read_physical_cost")
+        )
     )
 
 
@@ -1982,6 +2092,14 @@ def strip_disabled_subject_vm_section(payload: dict[str, Any]) -> dict[str, Any]
         section.get("eligibility")
     ):
         section.pop("eligibility", None)
+    if isinstance(section, dict):
+        association_section = section.get("association")
+        if isinstance(association_section, dict) and (
+            _disabled_association_fact_read_physical_cost_payload(
+                association_section.get("fact_read_physical_cost")
+            )
+        ):
+            association_section.pop("fact_read_physical_cost", None)
     if isinstance(section, dict) and _disabled_association_payload(
         section.get("association")
     ):
@@ -2040,6 +2158,8 @@ __all__ = [
     "FORBIDDEN_COGNITIVE_FIELDS",
     "SUBJECT_VM_ACTIVATION_DISABLED_SCHEMA",
     "SUBJECT_VM_ASSOCIATION_DISABLED_SCHEMA",
+    "SUBJECT_VM_ASSOCIATION_FACT_COST_DISABLED_SCHEMA",
+    "SUBJECT_VM_ASSOCIATION_FACT_COST_SCHEMA",
     "SUBJECT_VM_ASSOCIATION_SCHEMA",
     "SUBJECT_VM_ACTIVATION_SCHEMA",
     "SUBJECT_VM_DISABLED_SCHEMA",
@@ -2090,6 +2210,7 @@ __all__ = [
     "SUBJECT_VM_THOUGHT_EVENT_RECALL_CONTENT_MODES",
     "SubjectVMActivationConfig",
     "SubjectVMAssociationConfig",
+    "SubjectVMAssociationFactReadPhysicalCostConfig",
     "SubjectVMConfig",
     "SubjectVMModulationConfig",
     "SubjectVMEligibilityConfig",

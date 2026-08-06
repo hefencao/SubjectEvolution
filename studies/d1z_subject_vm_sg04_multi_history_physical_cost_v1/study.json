@@ -1,0 +1,17 @@
+{
+  "schema": "se-study-definition-v1",
+  "study_id": "d1z_subject_vm_sg04_multi_history_physical_cost_v1",
+  "title": "SG-04 multi-history Objective-Fact physical read cost",
+  "status": "formal-short-horizon-physical-cost-qualification",
+  "scientific_stage": "subject-vm-sg04-multi-history-physical-cost",
+  "integration_disposition": "hold",
+  "validation_profile": "integration",
+  "authorization": {
+    "runtime_default_candidate_limit_change": false,
+    "aggregation_placement_selection": false,
+    "similarity_or_content_weighted_cost": false,
+    "runtime_graph_write": false,
+    "retention_write": false,
+    "long_run_or_turnover_claim": false
+  }
+}

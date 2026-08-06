@@ -1957,6 +1957,21 @@ class SimulationReportingMixin:
             "subject_vm_recall_physical_energy_step": (
                 stats.subject_vm_recall_physical_energy
             ),
+            "subject_vm_association_extra_fact_references_step": (
+                stats.subject_vm_association_extra_fact_references
+            ),
+            "subject_vm_association_extra_fact_coordinates_step": (
+                stats.subject_vm_association_extra_fact_coordinates
+            ),
+            "subject_vm_association_physical_cost_units_step": (
+                stats.subject_vm_association_physical_cost_units
+            ),
+            "subject_vm_association_physical_energy_step": (
+                stats.subject_vm_association_physical_energy
+            ),
+            "subject_vm_association_physical_settlement_ablated_step": (
+                stats.subject_vm_association_physical_settlement_ablated
+            ),
             "functional_module_development_energy_step": (
                 stats.functional_module_development_energy
             ),

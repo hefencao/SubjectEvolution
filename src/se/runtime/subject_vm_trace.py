@@ -7,7 +7,10 @@ from typing import TYPE_CHECKING
 import numpy as np
 
 from ..intents import ActionIntentBatch, ActionResolutionBatch
-from ..subject_vm import SubjectVMObjectiveEventBatch
+from ..subject_vm import (
+    SubjectVMAssociationPhysicalCostBatch,
+    SubjectVMObjectiveEventBatch,
+)
 
 if TYPE_CHECKING:
     from .sim import Simulation
@@ -99,10 +102,10 @@ def commit_subject_vm_objective_events(
     simulation: "Simulation",
     snapshot: SubjectVMObjectiveSnapshot | None,
     resolutions: ActionResolutionBatch,
-) -> None:
+) -> SubjectVMAssociationPhysicalCostBatch | None:
     """Record token events and/or score-free evaluation-window facts."""
     if snapshot is None:
-        return
+        return None
     if int(snapshot.tick) != int(simulation.tick):
         raise ValueError("subject_vm objective snapshot tick mismatch")
     after = _state(simulation, snapshot.rows)
@@ -114,7 +117,7 @@ def commit_subject_vm_objective_events(
         delta[:, 4] = _periodic_delta(
             after[:, 4], snapshot.state[:, 4], simulation.cfg.world.height
         )
-    simulation.subject_vm.commit_objective_events(
+    return simulation.subject_vm.commit_objective_events(
         SubjectVMObjectiveEventBatch(
             tick=int(simulation.tick),
             rows=snapshot.rows,

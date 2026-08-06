@@ -13,6 +13,10 @@ from typing import Any
 import numpy as np
 
 from .association import ASSOCIATION_REASON_CODES, select_delayed_association_candidate
+from .association_cost import (
+    SubjectVMAssociationPhysicalCostBatch,
+    build_association_physical_cost_batch,
+)
 from .binding import (
     BINDING_REASON_CODES,
     SubjectVMTargetCandidateBatch,
@@ -124,6 +128,9 @@ class SubjectVMTraceAccounting:
     association_selected_references: int = 0
     association_evaluated_candidates: int = 0
     association_above_threshold_candidates: int = 0
+    association_extra_fact_references: int = 0
+    association_extra_fact_coordinates: int = 0
+    association_counted_cost_units: int = 0
     association_alignment_batches: int = 0
     association_alignment_assignments: int = 0
     association_alignment_self_donor_assignments: int = 0
@@ -909,7 +916,7 @@ class SubjectVMTraceStorage:
         graph_storage: SubjectVMStorage | None = None,
         live_write_ledger: SubjectVMLiveWriteLedger | None = None,
         evaluation_ledger: SubjectVMEvaluationLedger | None = None,
-    ) -> None:
+    ) -> SubjectVMAssociationPhysicalCostBatch:
         count = self._validate_event_batch(batch)
         rows = self._rows(batch.rows)
         token_rows = self._rows(tokens.rows)
@@ -971,6 +978,7 @@ class SubjectVMTraceStorage:
 
         accounting.expired_events += self.expire(batch.tick)
         emitted = np.asarray(tokens.emitted, dtype=bool)
+        selected_reference_count = np.zeros(count, dtype=np.int64)
         association_tokens = self._association_address_tokens(
             batch=batch, tokens=tokens, emitted=emitted, accounting=accounting
         )
@@ -1009,6 +1017,7 @@ class SubjectVMTraceStorage:
                 if association.assigned:
                     accounting.association_assignments += 1
                     accounting.association_selected_references += int(association.selected_count)
+                    selected_reference_count[index] = int(association.selected_count)
                 elif association.reason in {"zero-query", "zero-candidate"}:
                     accounting.association_unassigned_zero_query += 1
                 elif association.reason == "no-candidate":
@@ -1420,6 +1429,23 @@ class SubjectVMTraceStorage:
             accounting.recorded_events += 1
             accounting.emitted_tokens += 1
             accounting.last_event_tick = int(batch.tick)
+
+        physical_cost = build_association_physical_cost_batch(
+            tick=int(batch.tick),
+            rows=rows,
+            selected_reference_count=selected_reference_count,
+            cfg=self.cfg.association.fact_read_physical_cost,
+        )
+        accounting.association_extra_fact_references += int(
+            np.sum(physical_cost.extra_reference_count, dtype=np.int64)
+        )
+        accounting.association_extra_fact_coordinates += int(
+            np.sum(physical_cost.extra_coordinate_reads, dtype=np.int64)
+        )
+        accounting.association_counted_cost_units += int(
+            np.sum(physical_cost.total_cost_units, dtype=np.int64)
+        )
+        return physical_cost
 
     def latest_slot(self, row: int) -> int | None:
         if not 0 <= int(row) < self.entity_capacity:

@@ -7,6 +7,7 @@ from typing import Any
 import numpy as np
 
 from .binding import SubjectVMTargetCandidateBatch
+from .association_cost import SubjectVMAssociationPhysicalCostBatch
 from .activation import SubjectVMActivationResult, execute_activation
 from .activation_contribution import snapshot_temporary_write_lineage
 from .config import SubjectVMConfig
@@ -278,6 +279,9 @@ class SubjectVMRuntime:
             SubjectVMThoughtEventRecallSelectionBatch, np.ndarray
         ] | None = None
         self.last_recall_physical_cost_batch: SubjectVMRecallPhysicalCostBatch | None = None
+        self.last_association_physical_cost_batch: (
+            SubjectVMAssociationPhysicalCostBatch | None
+        ) = None
         if cfg.enabled != (storage is not None):
             raise ValueError("subject_vm runtime enabled/storage state disagrees")
         if cfg.trace_enabled != (trace_storage is not None):
@@ -719,17 +723,20 @@ class SubjectVMRuntime:
         )
         return result
 
-    def commit_objective_events(self, batch: SubjectVMObjectiveEventBatch) -> None:
+    def commit_objective_events(
+        self, batch: SubjectVMObjectiveEventBatch
+    ) -> SubjectVMAssociationPhysicalCostBatch | None:
         if not self.trace_enabled or self.trace_storage is None or self.storage is None:
             raise RuntimeError("subject_vm token/event trace is not enabled")
+        self.last_association_physical_cost_batch = None
         if self.evaluation_ledger is not None:
             self.evaluation_ledger.observe(batch)
         if self._pending_thought_tokens is None:
             self._pending_thought_event_recall = None
             if self.evaluation_ledger is None:
                 raise RuntimeError("subject_vm objective event has no pending thought token")
-            return
-        self.trace_storage.append(
+            return None
+        self.last_association_physical_cost_batch = self.trace_storage.append(
             batch,
             self._pending_thought_tokens,
             owner_entity_ids=self.storage.owner_entity_id,
@@ -786,6 +793,7 @@ class SubjectVMRuntime:
         self._pending_thought_tokens = None
         self._pending_target_candidates = None
         self._pending_thought_event_recall = None
+        return self.last_association_physical_cost_batch
 
     def discard_pending_thought_tokens(self) -> None:
         self._pending_thought_tokens = None

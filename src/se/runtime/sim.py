@@ -97,6 +97,7 @@ from ..metrics import MetricsWriter
 from .termination import write_run_termination
 from .interest_feedback import commit_knowledge_verification_interest
 from .subject_vm_recall_cost import add_subject_vm_recall_physical_cost
+from .subject_vm_association_cost import settle_subject_vm_association_physical_cost
 from .resource_sensing import (
     add_resource_sensing_operating_cost,
     effective_danger_sensing_radius,
@@ -2035,7 +2036,12 @@ class Simulation(RuntimeObservationMixin, SimulationCheckpointMixin, SimulationE
             self.policy.update_memory(
                 active, ent.memory, policy_local_resources, info
             )
-        commit_subject_vm_objective_events(self, subject_vm_objective_snapshot, resolutions)
+        association_physical_cost = commit_subject_vm_objective_events(
+            self, subject_vm_objective_snapshot, resolutions
+        )
+        settle_subject_vm_association_physical_cost(
+            self, association_physical_cost, stats
+        )
         death_events = plan_death_events(
             active=current_active,
             entity_ids=ent.entity_id,

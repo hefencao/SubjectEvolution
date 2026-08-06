@@ -13,6 +13,10 @@ from .association import (
     SubjectVMDelayedAssociationCandidate,
     select_delayed_association_candidate,
 )
+from .association_cost import (
+    SubjectVMAssociationPhysicalCostBatch,
+    build_association_physical_cost_batch,
+)
 """Partitioned unified Subject Graph VM public boundary."""
 from .activation_contribution import (
     SUBJECT_VM_ACTIVATION_CONTRIBUTION_SCHEMA,
@@ -31,6 +35,8 @@ from .activation import (
 from .config import (
     SUBJECT_VM_ACTIVATION_DISABLED_SCHEMA,
     SUBJECT_VM_ASSOCIATION_DISABLED_SCHEMA,
+    SUBJECT_VM_ASSOCIATION_FACT_COST_DISABLED_SCHEMA,
+    SUBJECT_VM_ASSOCIATION_FACT_COST_SCHEMA,
     SUBJECT_VM_ASSOCIATION_SCHEMA,
     SUBJECT_VM_ACTIVATION_SCHEMA,
     SUBJECT_VM_DISABLED_SCHEMA,
@@ -81,6 +87,7 @@ from .config import (
     SUBJECT_VM_OBJECTIVE_EVENT_SCHEMA,
     SubjectVMActivationConfig,
     SubjectVMAssociationConfig,
+    SubjectVMAssociationFactReadPhysicalCostConfig,
     SubjectVMConfig,
     SubjectVMModulationConfig,
     SubjectVMEligibilityConfig,
@@ -242,6 +249,7 @@ __all__ = [
     "BINDING_REASON_NAMES",
     "SubjectVMDelayedAssociationCandidate",
     "select_delayed_association_candidate",
+    "build_association_physical_cost_batch",
     "OBJECTIVE_EVENT_DELTA_NAMES",
     "STAGE3_DEVICE_CONTRACT",
     "STAGE3B_DEVICE_CONTRACT",
@@ -336,6 +344,8 @@ __all__ = [
     "STAGE2_DEVICE_CONTRACT",
     "SUBJECT_VM_ACTIVATION_DISABLED_SCHEMA",
     "SUBJECT_VM_ASSOCIATION_DISABLED_SCHEMA",
+    "SUBJECT_VM_ASSOCIATION_FACT_COST_DISABLED_SCHEMA",
+    "SUBJECT_VM_ASSOCIATION_FACT_COST_SCHEMA",
     "SUBJECT_VM_ASSOCIATION_SCHEMA",
     "SUBJECT_VM_ACTIVATION_SCHEMA",
     "SUBJECT_VM_DISABLED_SCHEMA",
@@ -351,6 +361,8 @@ __all__ = [
     "SubjectVMActivationAccounting",
     "SubjectVMActivationConfig",
     "SubjectVMAssociationConfig",
+    "SubjectVMAssociationFactReadPhysicalCostConfig",
+    "SubjectVMAssociationPhysicalCostBatch",
     "SubjectVMActivationResult",
     "SubjectVMActivationUsage",
     "SubjectVMConfig",
