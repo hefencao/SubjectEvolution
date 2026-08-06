@@ -1,0 +1,585 @@
+{
+  "schema": "se-subject-vm-sg04-addressing-sensitivity-assessment-v1",
+  "project_version": "0.193.0",
+  "passed": false,
+  "audit_integrity_passed": true,
+  "status": "sg04-primary-history-and-tie-break-stable-but-top2-allocation-structurally-sensitive",
+  "study_report": "study_report.json",
+  "study_report_file_sha256": "42ca3354ef5169b9f66baf2c4f3c9af3a7ebd08928ed4ade82ac0eb94cab5ea6",
+  "study_sha256": "023a5b5fc100eb62309903d2ac05415679d2634bb19c001634a644eb69423bd7",
+  "registry": "subject_vm_sg04_addressing_sensitivity_v1.json",
+  "registry_file_sha256": "33087b429c781c3a3125dbb50f57c7c2fcd83775ae6154f8699c33b4b11f492e",
+  "registry_sha256": "91a77b934d73b5585b702cd71c9103f26417eb021c6a2013afcbed2074e85567",
+  "source_registry": "subject_vm_sg09_proposal_formation_targets_v1.json",
+  "source_registry_file_sha256": "aa5af5631314a25dc4e2f49fa85d89d6336e0fc0d38303686fca7a0929469897",
+  "source_registry_sha256": "936d758327d9eb228d442123af96748afeda38b2da0dc5581ee57692b1a1968f",
+  "integrity_contract": {
+    "source_count": 4,
+    "profile_count": 4,
+    "branch_count": 16,
+    "target_event_count": 20,
+    "branch_identity_exact": true,
+    "target_event_coverage_exact": true,
+    "physical_neutral_source_count": 4,
+    "required_physical_neutral_source_count": 4,
+    "physical_neutral": true,
+    "read_only_control_only": true,
+    "runtime_graph_write": false,
+    "retention_write": false
+  },
+  "addressing_contract": {
+    "tie_break_robust_source_count": 4,
+    "required_tie_break_robust_source_count": 4,
+    "primary_history_identity_robust_source_count": 4,
+    "required_primary_history_identity_robust_source_count": 4,
+    "top1_top2_structurally_robust_source_count": 0,
+    "required_structurally_robust_source_count": 4,
+    "tie_break_changed_target_count": 0,
+    "primary_history_changed_target_count": 0,
+    "top2_selected_set_changed_target_count": 20,
+    "top2_modulation_signal_changed_target_count": 15,
+    "top2_bounded_delta_changed_target_count": 14,
+    "top2_transaction_availability_changed_target_count": 3,
+    "top2_target_identity_changed_target_count": 2,
+    "top2_bounded_delta_sign_changed_target_count": 3,
+    "top2_sign_transitions": [
+      {
+        "from": -1,
+        "to": -1,
+        "count": 6
+      },
+      {
+        "from": -1,
+        "to": 1,
+        "count": 1
+      },
+      {
+        "from": 0,
+        "to": -1,
+        "count": 1
+      },
+      {
+        "from": 0,
+        "to": 0,
+        "count": 5
+      },
+      {
+        "from": 0,
+        "to": 1,
+        "count": 1
+      },
+      {
+        "from": 1,
+        "to": 1,
+        "count": 6
+      }
+    ],
+    "maximum_absolute_top1_top2_delta_difference": 0.19851398468017578,
+    "tie_break_robust": true,
+    "primary_history_identity_robust": true,
+    "top1_top2_structurally_robust": false,
+    "addressing_generalization_qualified": false
+  },
+  "per_source": [
+    {
+      "seed": 12305,
+      "physical_neutral": true,
+      "tie_break_robust": true,
+      "primary_history_identity_robust": true,
+      "top1_top2_structurally_robust": false,
+      "target_details": [
+        {
+          "target_event_id": 34359738375,
+          "tie_break_exact": true,
+          "primary_history_identity_exact": true,
+          "latest_top1_selected_event_ids": [
+            30064771079
+          ],
+          "latest_top2_selected_event_ids": [
+            30064771079,
+            25769803783
+          ],
+          "selected_set_changed_under_top2": true,
+          "modulation_signal_changed_under_top2": true,
+          "bounded_delta_changed_under_top2": true,
+          "transaction_availability_changed_under_top2": false,
+          "target_identity_changed_under_top2": false,
+          "bounded_delta_sign_changed_under_top2": false,
+          "latest_top1_bounded_delta": 0.03848222643136978,
+          "latest_top2_bounded_delta": 0.02721214108169079,
+          "latest_top1_transaction_prepared": true,
+          "latest_top2_transaction_prepared": true
+        },
+        {
+          "target_event_id": 42949672961,
+          "tie_break_exact": true,
+          "primary_history_identity_exact": true,
+          "latest_top1_selected_event_ids": [
+            34359738369
+          ],
+          "latest_top2_selected_event_ids": [
+            34359738369,
+            30064771073
+          ],
+          "selected_set_changed_under_top2": true,
+          "modulation_signal_changed_under_top2": true,
+          "bounded_delta_changed_under_top2": true,
+          "transaction_availability_changed_under_top2": true,
+          "target_identity_changed_under_top2": false,
+          "bounded_delta_sign_changed_under_top2": false,
+          "latest_top1_bounded_delta": -0.10000000149011612,
+          "latest_top2_bounded_delta": -0.07292395830154419,
+          "latest_top1_transaction_prepared": true,
+          "latest_top2_transaction_prepared": false
+        },
+        {
+          "target_event_id": 42949672967,
+          "tie_break_exact": true,
+          "primary_history_identity_exact": true,
+          "latest_top1_selected_event_ids": [
+            21474836487
+          ],
+          "latest_top2_selected_event_ids": [
+            21474836487,
+            34359738375
+          ],
+          "selected_set_changed_under_top2": true,
+          "modulation_signal_changed_under_top2": true,
+          "bounded_delta_changed_under_top2": true,
+          "transaction_availability_changed_under_top2": false,
+          "target_identity_changed_under_top2": false,
+          "bounded_delta_sign_changed_under_top2": false,
+          "latest_top1_bounded_delta": -0.009066044352948666,
+          "latest_top2_bounded_delta": -0.0071610696613788605,
+          "latest_top1_transaction_prepared": true,
+          "latest_top2_transaction_prepared": true
+        },
+        {
+          "target_event_id": 42949672975,
+          "tie_break_exact": true,
+          "primary_history_identity_exact": true,
+          "latest_top1_selected_event_ids": [
+            38654705679
+          ],
+          "latest_top2_selected_event_ids": [
+            38654705679,
+            34359738383
+          ],
+          "selected_set_changed_under_top2": true,
+          "modulation_signal_changed_under_top2": true,
+          "bounded_delta_changed_under_top2": true,
+          "transaction_availability_changed_under_top2": false,
+          "target_identity_changed_under_top2": false,
+          "bounded_delta_sign_changed_under_top2": false,
+          "latest_top1_bounded_delta": -0.03950202837586403,
+          "latest_top2_bounded_delta": -0.03648338466882706,
+          "latest_top1_transaction_prepared": true,
+          "latest_top2_transaction_prepared": true
+        },
+        {
+          "target_event_id": 51539607564,
+          "tie_break_exact": true,
+          "primary_history_identity_exact": true,
+          "latest_top1_selected_event_ids": [
+            47244640268
+          ],
+          "latest_top2_selected_event_ids": [
+            47244640268,
+            42949672972
+          ],
+          "selected_set_changed_under_top2": true,
+          "modulation_signal_changed_under_top2": true,
+          "bounded_delta_changed_under_top2": true,
+          "transaction_availability_changed_under_top2": false,
+          "target_identity_changed_under_top2": false,
+          "bounded_delta_sign_changed_under_top2": false,
+          "latest_top1_bounded_delta": 0.04726620391011238,
+          "latest_top2_bounded_delta": 0.04555325210094452,
+          "latest_top1_transaction_prepared": true,
+          "latest_top2_transaction_prepared": true
+        }
+      ]
+    },
+    {
+      "seed": 12307,
+      "physical_neutral": true,
+      "tie_break_robust": true,
+      "primary_history_identity_robust": true,
+      "top1_top2_structurally_robust": false,
+      "target_details": [
+        {
+          "target_event_id": 34359738377,
+          "tie_break_exact": true,
+          "primary_history_identity_exact": true,
+          "latest_top1_selected_event_ids": [
+            25769803785
+          ],
+          "latest_top2_selected_event_ids": [
+            25769803785,
+            17179869193
+          ],
+          "selected_set_changed_under_top2": true,
+          "modulation_signal_changed_under_top2": true,
+          "bounded_delta_changed_under_top2": true,
+          "transaction_availability_changed_under_top2": false,
+          "target_identity_changed_under_top2": false,
+          "bounded_delta_sign_changed_under_top2": false,
+          "latest_top1_bounded_delta": -0.0414925254881382,
+          "latest_top2_bounded_delta": -0.022711366415023804,
+          "latest_top1_transaction_prepared": true,
+          "latest_top2_transaction_prepared": true
+        },
+        {
+          "target_event_id": 34359738378,
+          "tie_break_exact": true,
+          "primary_history_identity_exact": true,
+          "latest_top1_selected_event_ids": [
+            12884901898
+          ],
+          "latest_top2_selected_event_ids": [
+            12884901898,
+            8589934602
+          ],
+          "selected_set_changed_under_top2": true,
+          "modulation_signal_changed_under_top2": true,
+          "bounded_delta_changed_under_top2": true,
+          "transaction_availability_changed_under_top2": false,
+          "target_identity_changed_under_top2": false,
+          "bounded_delta_sign_changed_under_top2": false,
+          "latest_top1_bounded_delta": 0.048495616763830185,
+          "latest_top2_bounded_delta": 0.0535954013466835,
+          "latest_top1_transaction_prepared": true,
+          "latest_top2_transaction_prepared": true
+        },
+        {
+          "target_event_id": 42949672970,
+          "tie_break_exact": true,
+          "primary_history_identity_exact": true,
+          "latest_top1_selected_event_ids": [
+            17179869194
+          ],
+          "latest_top2_selected_event_ids": [
+            17179869194,
+            21474836490
+          ],
+          "selected_set_changed_under_top2": true,
+          "modulation_signal_changed_under_top2": true,
+          "bounded_delta_changed_under_top2": true,
+          "transaction_availability_changed_under_top2": true,
+          "target_identity_changed_under_top2": true,
+          "bounded_delta_sign_changed_under_top2": true,
+          "latest_top1_bounded_delta": 0.0,
+          "latest_top2_bounded_delta": 0.02379451133310795,
+          "latest_top1_transaction_prepared": false,
+          "latest_top2_transaction_prepared": true
+        },
+        {
+          "target_event_id": 51539607557,
+          "tie_break_exact": true,
+          "primary_history_identity_exact": true,
+          "latest_top1_selected_event_ids": [
+            38654705669
+          ],
+          "latest_top2_selected_event_ids": [
+            38654705669,
+            30064771077
+          ],
+          "selected_set_changed_under_top2": true,
+          "modulation_signal_changed_under_top2": true,
+          "bounded_delta_changed_under_top2": false,
+          "transaction_availability_changed_under_top2": false,
+          "target_identity_changed_under_top2": false,
+          "bounded_delta_sign_changed_under_top2": false,
+          "latest_top1_bounded_delta": -0.10000000149011612,
+          "latest_top2_bounded_delta": -0.10000000149011612,
+          "latest_top1_transaction_prepared": true,
+          "latest_top2_transaction_prepared": true
+        },
+        {
+          "target_event_id": 51539607559,
+          "tie_break_exact": true,
+          "primary_history_identity_exact": true,
+          "latest_top1_selected_event_ids": [
+            47244640263
+          ],
+          "latest_top2_selected_event_ids": [
+            47244640263,
+            42949672967
+          ],
+          "selected_set_changed_under_top2": true,
+          "modulation_signal_changed_under_top2": true,
+          "bounded_delta_changed_under_top2": true,
+          "transaction_availability_changed_under_top2": false,
+          "target_identity_changed_under_top2": false,
+          "bounded_delta_sign_changed_under_top2": false,
+          "latest_top1_bounded_delta": -0.013322067447006702,
+          "latest_top2_bounded_delta": -0.007983474060893059,
+          "latest_top1_transaction_prepared": true,
+          "latest_top2_transaction_prepared": true
+        }
+      ]
+    },
+    {
+      "seed": 12308,
+      "physical_neutral": true,
+      "tie_break_robust": true,
+      "primary_history_identity_robust": true,
+      "top1_top2_structurally_robust": false,
+      "target_details": [
+        {
+          "target_event_id": 34359738372,
+          "tie_break_exact": true,
+          "primary_history_identity_exact": true,
+          "latest_top1_selected_event_ids": [
+            17179869188
+          ],
+          "latest_top2_selected_event_ids": [
+            17179869188,
+            25769803780
+          ],
+          "selected_set_changed_under_top2": true,
+          "modulation_signal_changed_under_top2": false,
+          "bounded_delta_changed_under_top2": false,
+          "transaction_availability_changed_under_top2": false,
+          "target_identity_changed_under_top2": false,
+          "bounded_delta_sign_changed_under_top2": false,
+          "latest_top1_bounded_delta": 0.0,
+          "latest_top2_bounded_delta": 0.0,
+          "latest_top1_transaction_prepared": false,
+          "latest_top2_transaction_prepared": false
+        },
+        {
+          "target_event_id": 34359738378,
+          "tie_break_exact": true,
+          "primary_history_identity_exact": true,
+          "latest_top1_selected_event_ids": [
+            8589934602
+          ],
+          "latest_top2_selected_event_ids": [
+            8589934602,
+            12884901898
+          ],
+          "selected_set_changed_under_top2": true,
+          "modulation_signal_changed_under_top2": true,
+          "bounded_delta_changed_under_top2": true,
+          "transaction_availability_changed_under_top2": false,
+          "target_identity_changed_under_top2": false,
+          "bounded_delta_sign_changed_under_top2": false,
+          "latest_top1_bounded_delta": 0.05322017893195152,
+          "latest_top2_bounded_delta": 0.04599292203783989,
+          "latest_top1_transaction_prepared": true,
+          "latest_top2_transaction_prepared": true
+        },
+        {
+          "target_event_id": 34359738381,
+          "tie_break_exact": true,
+          "primary_history_identity_exact": true,
+          "latest_top1_selected_event_ids": [
+            30064771085
+          ],
+          "latest_top2_selected_event_ids": [
+            30064771085,
+            21474836493
+          ],
+          "selected_set_changed_under_top2": true,
+          "modulation_signal_changed_under_top2": true,
+          "bounded_delta_changed_under_top2": true,
+          "transaction_availability_changed_under_top2": false,
+          "target_identity_changed_under_top2": false,
+          "bounded_delta_sign_changed_under_top2": false,
+          "latest_top1_bounded_delta": 0.0372314490377903,
+          "latest_top2_bounded_delta": 0.02567494846880436,
+          "latest_top1_transaction_prepared": true,
+          "latest_top2_transaction_prepared": true
+        },
+        {
+          "target_event_id": 42949672965,
+          "tie_break_exact": true,
+          "primary_history_identity_exact": true,
+          "latest_top1_selected_event_ids": [
+            30064771077
+          ],
+          "latest_top2_selected_event_ids": [
+            30064771077,
+            38654705669
+          ],
+          "selected_set_changed_under_top2": true,
+          "modulation_signal_changed_under_top2": true,
+          "bounded_delta_changed_under_top2": true,
+          "transaction_availability_changed_under_top2": false,
+          "target_identity_changed_under_top2": false,
+          "bounded_delta_sign_changed_under_top2": true,
+          "latest_top1_bounded_delta": -0.10000000149011612,
+          "latest_top2_bounded_delta": 0.09851398319005966,
+          "latest_top1_transaction_prepared": true,
+          "latest_top2_transaction_prepared": true
+        },
+        {
+          "target_event_id": 51539607557,
+          "tie_break_exact": true,
+          "primary_history_identity_exact": true,
+          "latest_top1_selected_event_ids": [
+            25769803781
+          ],
+          "latest_top2_selected_event_ids": [
+            25769803781,
+            34359738373
+          ],
+          "selected_set_changed_under_top2": true,
+          "modulation_signal_changed_under_top2": false,
+          "bounded_delta_changed_under_top2": false,
+          "transaction_availability_changed_under_top2": false,
+          "target_identity_changed_under_top2": false,
+          "bounded_delta_sign_changed_under_top2": false,
+          "latest_top1_bounded_delta": 0.0,
+          "latest_top2_bounded_delta": 0.0,
+          "latest_top1_transaction_prepared": false,
+          "latest_top2_transaction_prepared": false
+        }
+      ]
+    },
+    {
+      "seed": 12401,
+      "physical_neutral": true,
+      "tie_break_robust": true,
+      "primary_history_identity_robust": true,
+      "top1_top2_structurally_robust": false,
+      "target_details": [
+        {
+          "target_event_id": 34359738377,
+          "tie_break_exact": true,
+          "primary_history_identity_exact": true,
+          "latest_top1_selected_event_ids": [
+            25769803785
+          ],
+          "latest_top2_selected_event_ids": [
+            25769803785,
+            17179869193
+          ],
+          "selected_set_changed_under_top2": true,
+          "modulation_signal_changed_under_top2": false,
+          "bounded_delta_changed_under_top2": false,
+          "transaction_availability_changed_under_top2": false,
+          "target_identity_changed_under_top2": false,
+          "bounded_delta_sign_changed_under_top2": false,
+          "latest_top1_bounded_delta": 0.0,
+          "latest_top2_bounded_delta": 0.0,
+          "latest_top1_transaction_prepared": false,
+          "latest_top2_transaction_prepared": false
+        },
+        {
+          "target_event_id": 34359738383,
+          "tie_break_exact": true,
+          "primary_history_identity_exact": true,
+          "latest_top1_selected_event_ids": [
+            8589934607
+          ],
+          "latest_top2_selected_event_ids": [
+            8589934607,
+            17179869199
+          ],
+          "selected_set_changed_under_top2": true,
+          "modulation_signal_changed_under_top2": true,
+          "bounded_delta_changed_under_top2": true,
+          "transaction_availability_changed_under_top2": false,
+          "target_identity_changed_under_top2": false,
+          "bounded_delta_sign_changed_under_top2": false,
+          "latest_top1_bounded_delta": 0.05541709437966347,
+          "latest_top2_bounded_delta": 0.039189256727695465,
+          "latest_top1_transaction_prepared": true,
+          "latest_top2_transaction_prepared": true
+        },
+        {
+          "target_event_id": 42949672964,
+          "tie_break_exact": true,
+          "primary_history_identity_exact": true,
+          "latest_top1_selected_event_ids": [
+            17179869188
+          ],
+          "latest_top2_selected_event_ids": [
+            17179869188,
+            30064771076
+          ],
+          "selected_set_changed_under_top2": true,
+          "modulation_signal_changed_under_top2": true,
+          "bounded_delta_changed_under_top2": true,
+          "transaction_availability_changed_under_top2": true,
+          "target_identity_changed_under_top2": true,
+          "bounded_delta_sign_changed_under_top2": true,
+          "latest_top1_bounded_delta": 0.0,
+          "latest_top2_bounded_delta": -0.04030477628111839,
+          "latest_top1_transaction_prepared": false,
+          "latest_top2_transaction_prepared": true
+        },
+        {
+          "target_event_id": 42949672965,
+          "tie_break_exact": true,
+          "primary_history_identity_exact": true,
+          "latest_top1_selected_event_ids": [
+            38654705669
+          ],
+          "latest_top2_selected_event_ids": [
+            38654705669,
+            25769803781
+          ],
+          "selected_set_changed_under_top2": true,
+          "modulation_signal_changed_under_top2": false,
+          "bounded_delta_changed_under_top2": false,
+          "transaction_availability_changed_under_top2": false,
+          "target_identity_changed_under_top2": false,
+          "bounded_delta_sign_changed_under_top2": false,
+          "latest_top1_bounded_delta": 0.0,
+          "latest_top2_bounded_delta": 0.0,
+          "latest_top1_transaction_prepared": false,
+          "latest_top2_transaction_prepared": false
+        },
+        {
+          "target_event_id": 51539607557,
+          "tie_break_exact": true,
+          "primary_history_identity_exact": true,
+          "latest_top1_selected_event_ids": [
+            34359738373
+          ],
+          "latest_top2_selected_event_ids": [
+            34359738373,
+            25769803781
+          ],
+          "selected_set_changed_under_top2": true,
+          "modulation_signal_changed_under_top2": false,
+          "bounded_delta_changed_under_top2": false,
+          "transaction_availability_changed_under_top2": false,
+          "target_identity_changed_under_top2": false,
+          "bounded_delta_sign_changed_under_top2": false,
+          "latest_top1_bounded_delta": 0.0,
+          "latest_top2_bounded_delta": 0.0,
+          "latest_top1_transaction_prepared": false,
+          "latest_top2_transaction_prepared": false
+        }
+      ]
+    }
+  ],
+  "scientific_interpretation": {
+    "latest_vs_oldest_tie_break_changes_registered_chain": false,
+    "primary_top1_history_identity_depends_on_candidate_limit": false,
+    "multi_history_equal_allocation_changes_proposal_structure": true,
+    "current_top1_results_generalize_to_top2": false,
+    "top2_or_multi_head_runtime_authorized": false,
+    "best_profile_selected_from_outcomes": false
+  },
+  "authorized_claims": [
+    "The four registered addressing profiles are physically neutral on the frozen four-source panel.",
+    "Latest versus oldest tie-breaking is exact on the twenty registered target events because the ranked candidate identities are unchanged.",
+    "The primary historical event remains the same under top-2 allocation on this panel.",
+    "Equal aggregation of a second historical candidate can change modulation, transaction availability, target binding or bounded-delta sign even when the primary historical event is unchanged."
+  ],
+  "forbidden_claims": [
+    "Top-2, oldest or any other profile is better, more valuable or more fit.",
+    "The current top-1 SG-09/SG-03 evidence generalizes to multi-history or multi-head recall.",
+    "The panel authorizes a runtime addressing change, retention, persistence or language semantics."
+  ],
+  "next_stage": "Do not promote top-2 or multi-history addressing. SG-04 is resolved only for tie-break invariance and primary-history identity on the frozen fixed-bootstrap panel; candidate allocation remains structurally sensitive. Any multi-history implementation requires a separate one-proposal aggregation contract and source-health qualification.",
+  "runtime_addressing_change_authorized": false,
+  "multi_history_or_multi_head_authorized": false,
+  "retention_authorized": false,
+  "assessment_sha256": "24b46ec95b5c410db75b61fcdd3d5c1eb57578e7941a77a8aef50580c28a05d9"
+}

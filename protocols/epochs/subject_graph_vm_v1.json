@@ -1,7 +1,7 @@
 {
   "schema": "se-subject-graph-vm-contract-v1",
   "contract_id": "partitioned-subject-graph-vm-v1",
-  "status": "sg03-pre-source-admission-exact-support-sparse-unresolved",
+  "status": "sg04-tie-break-stable-top2-allocation-structurally-sensitive",
   "project_version": "0.193.0",
   "principle": "The runtime may prescribe a general cognitive architecture and causal phase order, but must not prescribe concrete cognitive contents, subjective valence, social concepts or role conclusions.",
   "graph_model": {
@@ -82,7 +82,7 @@
     "d1x_d1y": "rejected-as-primary-subject-model-retained-as-fixed-cognition-baseline",
     "trust_group_graph": "legacy-observational-structure-not-subject-vm"
   },
-  "current_stage": "sg03-pre-source-admission-exact-support-sparse-unresolved",
+  "current_stage": "sg04-tie-break-stable-top2-allocation-structurally-sensitive",
   "stage_2_contract": {
     "decision_file": "protocols/decisions/subject_graph_vm_activation_v1.json",
     "input_port_schema": "objective-entity-input-ports-v1",
@@ -1019,9 +1019,9 @@
     "next_project_boundary": "evolve-subject-unified-thought-event-chain-substrate"
   },
   "thought_event_language_design_contract": {
-    "status": "sg03-pre-source-admission-exact-support-sparse-unresolved",
+    "status": "sg04-tie-break-stable-top2-allocation-structurally-sensitive",
     "authoritative_document": "docs/THOUGHT_EVENT_LANGUAGE_COGNITION.md",
-    "next_implementation_stage": "RETHINK-SG03-cross-source-recurrence-support-or-SG04-addressing",
+    "next_implementation_stage": "RETHINK-SG04-one-proposal-multi-history-aggregation-or-SG03-cross-source-support",
     "single_thought_representation": true,
     "short_and_long_memory_differ_only_by_lifecycle_index_cost": true,
     "rethink_action_authorized": false,
@@ -1351,7 +1351,16 @@
     "sg03_pre_source_replay_exact_source_count": 3,
     "sg03_pre_source_keep_eligible_source_count": 1,
     "sg03_pre_source_unresolved_source_count": 2,
-    "sg03_bounded_persistence_qualification_authorized": false
+    "sg03_bounded_persistence_qualification_authorized": false,
+    "sg04_addressing_sensitivity_completed": true,
+    "sg04_physical_neutral_source_count": 4,
+    "sg04_tie_break_robust_source_count": 4,
+    "sg04_primary_history_identity_robust_source_count": 4,
+    "sg04_top1_top2_structurally_robust_source_count": 0,
+    "sg04_top2_transaction_changed_target_count": 3,
+    "sg04_top2_delta_sign_changed_target_count": 3,
+    "sg04_addressing_generalization_qualified": false,
+    "sg04_runtime_addressing_change_authorized": false
   },
   "thought_event_t1_contract": {
     "decision_protocol": "protocols/decisions/subject_vm_thought_event_t1_v1.json",
@@ -2420,5 +2429,20 @@
     "automatic_persistence_authorized": false,
     "permanent_retention_authorized": false,
     "natural_ecology_claim_authorized": false
+  },
+  "subject_vm_sg04_contract": {
+    "decision_protocol": "protocols/decisions/subject_vm_sg04_addressing_sensitivity_v1.json",
+    "formal_assessment_fixture": "tests/fixtures/sg04_addressing_sensitivity.json",
+    "study_sha256": "023a5b5fc100eb62309903d2ac05415679d2634bb19c001634a644eb69423bd7",
+    "assessment_sha256": "24b46ec95b5c410db75b61fcdd3d5c1eb57578e7941a77a8aef50580c28a05d9",
+    "source_count": 4,
+    "target_event_count": 20,
+    "physical_neutral_source_count": 4,
+    "tie_break_robust_source_count": 4,
+    "primary_history_identity_robust_source_count": 4,
+    "top1_top2_structurally_robust_source_count": 0,
+    "addressing_generalization_qualified": false,
+    "runtime_addressing_change_authorized": false,
+    "multi_history_or_multi_head_authorized": false
   }
 }

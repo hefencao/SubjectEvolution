@@ -32,7 +32,7 @@ def test_epoch_contract_marks_t1_through_sg03_natural_reencounter_boundary() -> 
         Path("protocols/epochs/subject_graph_vm_v1.json").read_text(encoding="utf-8")
     )
     assert epoch["project_version"] == "0.193.0"
-    assert epoch["current_stage"] == "sg03-pre-source-admission-exact-support-sparse-unresolved"
+    assert epoch["current_stage"] == "sg04-tie-break-stable-top2-allocation-structurally-sensitive"
     assert epoch["thought_event_t1_contract"]["forward_recall"] is False
     design = epoch["thought_event_language_design_contract"]
     assert design["t1_unified_arena_implemented"] is True
@@ -180,7 +180,7 @@ def test_epoch_contract_marks_t1_through_sg03_natural_reencounter_boundary() -> 
     assert design["sg03_automatic_keep_or_revert_authorized"] is False
     assert design["sg03_permanent_retention_authorized"] is False
     assert design["t30_automatic_intervention_authorized"] is False
-    assert design["next_implementation_stage"] == "RETHINK-SG03-cross-source-recurrence-support-or-SG04-addressing"
+    assert design["next_implementation_stage"] == "RETHINK-SG04-one-proposal-multi-history-aggregation-or-SG03-cross-source-support"
 
 
 def test_thought_event_documentation_keeps_language_blocked_and_t14_failure_narrow() -> None:

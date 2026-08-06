@@ -1,0 +1,33 @@
+{
+  "schema": "se-subject-vm-sg04-addressing-sensitivity-decision-v1",
+  "project_version": "0.193.0",
+  "task_title": "[MAIN-EXP] subject-vm: audit fixed-bootstrap addressing sensitivity",
+  "integration_disposition": "promote",
+  "promotion_basis": [
+    "important-evidence",
+    "reusable-tooling"
+  ],
+  "validation_profile": "scoped",
+  "study_definition": "studies/d1z_subject_vm_sg04_addressing_sensitivity_v1/study.json",
+  "registry": "protocols/targets/subject_vm_sg04_addressing_sensitivity_v1.json",
+  "formal_assessment_fixture": "tests/fixtures/sg04_addressing_sensitivity.json",
+  "study_sha256": "023a5b5fc100eb62309903d2ac05415679d2634bb19c001634a644eb69423bd7",
+  "assessment_sha256": "24b46ec95b5c410db75b61fcdd3d5c1eb57578e7941a77a8aef50580c28a05d9",
+  "status": "sg04-primary-history-and-tie-break-stable-but-top2-allocation-structurally-sensitive",
+  "audit_integrity_passed": true,
+  "addressing_generalization_qualified": false,
+  "tie_break_robust_source_count": 4,
+  "primary_history_identity_robust_source_count": 4,
+  "top1_top2_structurally_robust_source_count": 0,
+  "interpretation": {
+    "latest_oldest_tie_break_route_closed_as_material_difference": true,
+    "current_primary_history_identity_stable_on_frozen_panel": true,
+    "current_top1_evidence_generalizes_to_top2": false,
+    "multi_history_aggregation_requires_independent_contract": true
+  },
+  "runtime_addressing_change_authorized": false,
+  "multi_history_or_multi_head_authorized": false,
+  "retention_authorized": false,
+  "next_boundary": "Do not promote top-2 or multi-history addressing. SG-04 is resolved only for tie-break invariance and primary-history identity on the frozen fixed-bootstrap panel; candidate allocation remains structurally sensitive. Any multi-history implementation requires a separate one-proposal aggregation contract and source-health qualification.",
+  "decision_sha256": "3dde5a72f6713e2ba9f114f42c98debd046a762eb11d48f4fcd5a24baecbb081"
+}

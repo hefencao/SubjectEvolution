@@ -5,13 +5,13 @@
 ## 当前迭代身份
 
 - 当前 main 版本：**`0.193.0`**
-- 进度类型：**`[MAIN-EXP]` SG-03 treatment-free pre-source admission**
-- Git 标题：**`[PROMOTION] subject-vm: freeze SG-03 cross-source support boundary`**
-- 集成处置：**`PROMOTE`**（admission/split/replay 工具 + 将 source-history failure 收窄为 support insufficiency；不晋升 retention 机制）
+- 进度类型：**`[MAIN-EXP]` SG-04 fixed-bootstrap addressing sensitivity**
+- Git 标题：**`[PROMOTION] subject-vm: freeze SG-04 top-2 allocation boundary`**
+- 集成处置：**`PROMOTE`**（read-only addressing audit 工具 + multi-history 不可直接继承 top-1 证据的重要边界；不晋升 selector）
 - 验证等级：**`SCOPED`**；不执行版本发布与 `RELEASE`
-- 当前冻结科学前沿：**单一 read-only admission 与 exact pre-source split 已消除 3/3 source 的 role contamination；固定 32-tick recurrence 仅 1/3 source 达到完整 support，panel 为 `UNRESOLVED`**
-- 当前完成边界：**source admission/proposal integrity 与 post-source recurrence/effect support 已明确分离**
-- 下一项科学边界：**不得从本轮结果延长窗口或复制 source tick；新设计必须独立处理跨 source recurrence/effect support，或转回 SG-04 addressing/generalization**
+- 当前冻结科学前沿：**latest/oldest tie-break 与 primary history identity 在 4/4 source 稳健；top-2 equal allocation 在 0/4 source 结构稳健，当前 addressing generalization 未资格**
+- 当前完成边界：**bootstrap addressing 的 tie-break、primary winner 与 multi-history allocation 依赖已分离**
+- 下一项科学边界：**不得直接实现 top-2/multi-head；新工作必须独立定义 one-proposal multi-history aggregation、成本与 source-health 合同，或返回 SG-03 跨 source support**
 
 ## 类型化任务进度树
 
@@ -25,7 +25,8 @@ SubjectEvolution
 │       ├── [DONE-NOT-QUALIFIED] SG-03 natural bounded re-encounter；3/3 source 无自然重遇
 │       ├── [DONE-REJECTED] SG-03 controlled schedule；2/3 source KEEP_ELIGIBLE，1/3 source commit-integrity failure
 │       ├── [DONE-REJECTED] SG-03 target-drain；3/3 ledger-backed，但 2/3 pre-source history contamination
-│       └── [DONE-UNRESOLVED] SG-03 pre-source admission；3/3 source exact，1/3 support qualified
+│       ├── [DONE-UNRESOLVED] SG-03 pre-source admission；3/3 source exact，1/3 support qualified
+│       └── [DONE-NOT-QUALIFIED] SG-04 addressing sensitivity；tie-break/primary stable，top-2 structural robustness 0/4
 ├── [BRANCH-EXP] 分支实验
 │   ├── [DONE] T2～T18：表示、结构、成本、周转与安全尺度审计
 │   ├── [FAILED-QUALIFICATION] T19/T20：期末方向存在，但时间稳定性不足
