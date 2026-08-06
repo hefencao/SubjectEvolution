@@ -1,0 +1,30 @@
+{
+  "schema": "se-subject-vm-sg04-multi-history-turnover-health-decision-v1",
+  "project_version": "0.193.0",
+  "status": "qualified-multi-history-fact-read-physical-debit-turnover-health-current-equal-fact-semantics",
+  "passed": true,
+  "study_sha256": "5bbd1817d202b7218f47deb364653a8856a26f2371e9a7fc202427ad24a04380",
+  "assessment_sha256": "befe2e7ea2159b0eb6c7c7cd3be5eac98bb467d9591434dfb499f0ef4c9359b4",
+  "formal_assessment_fixture": "tests/fixtures/sg04_multi_history_turnover_health.json",
+  "target_registry": "protocols/targets/subject_vm_sg04_multi_history_turnover_health_v1.json",
+  "qualification": {
+    "required_ready_seed_count": 3,
+    "ready_seed_count": 3,
+    "all_arms_ready_in_all_sources": true,
+    "cost_count_contract_exact": true,
+    "equal_cost_no_modulation_control_exact": true,
+    "physical_debit_changes_world_vs_count_only": true,
+    "real_birth_death_turnover": true,
+    "shared_source_checkpoint_per_seed": true,
+    "mutation_after_branch": false
+  },
+  "interpretation": {
+    "current_equal_fact_turnover_health_qualified": true,
+    "normalization_placement_qualified": false,
+    "runtime_top2_authorized": false,
+    "multi_head_authorized": false,
+    "retention_or_fitness_claim_authorized": false,
+    "next_boundary": "Independently qualify normalization placement without selecting from prior outcomes; physical-cost turnover is no longer the blocking condition."
+  },
+  "decision_sha256": "d3842cbfc1a70f9e876bf9bd1898d0e6709bcc3440078dfea2daeebdc4b92f50"
+}

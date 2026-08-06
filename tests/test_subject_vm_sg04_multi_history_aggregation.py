@@ -68,7 +68,7 @@ def test_decision_and_epoch_freeze_runtime_block() -> None:
     assert decision["runtime_multi_history_authorized"] is False
     epoch = _json("protocols/epochs/subject_graph_vm_v1.json")
     assert epoch["status"] == (
-        "sg04-extra-fact-read-physical-debit-qualified-normalization-placement-unresolved-turnover-not-qualified"
+        "sg04-multi-history-fact-read-turnover-health-qualified-normalization-placement-unresolved"
     )
     contract = epoch["subject_vm_sg04_multi_history_aggregation_contract"]
     assert contract["runtime_physical_cost_debit_present"] is True

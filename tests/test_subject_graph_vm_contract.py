@@ -13,7 +13,7 @@ def _load(relative: str) -> dict:
 def test_subject_graph_vm_contract_freezes_partitioned_unified_graph() -> None:
     contract = _load("protocols/epochs/subject_graph_vm_v1.json")
     assert contract["status"] == (
-        "sg04-extra-fact-read-physical-debit-qualified-normalization-placement-unresolved-turnover-not-qualified"
+        "sg04-multi-history-fact-read-turnover-health-qualified-normalization-placement-unresolved"
     )
     assert contract["graph_model"]["identity"] == "one-unified-node-edge-identity-space"
     assert contract["graph_model"]["initial_regions"] == [
@@ -27,7 +27,7 @@ def test_subject_graph_vm_contract_freezes_partitioned_unified_graph() -> None:
     assert contract["routing"]["unassigned_credit_allowed"] is True
     assert contract["implementation_stages"][1]["name"] == "inert-schema-storage"
     assert contract["current_stage"] == (
-        "sg04-extra-fact-read-physical-debit-qualified-normalization-placement-unresolved-turnover-not-qualified"
+        "sg04-multi-history-fact-read-turnover-health-qualified-normalization-placement-unresolved"
     )
     design = contract["thought_event_language_design_contract"]
     assert design["sg04_addressing_sensitivity_completed"] is True
@@ -36,7 +36,7 @@ def test_subject_graph_vm_contract_freezes_partitioned_unified_graph() -> None:
     assert design["sg04_top1_top2_structurally_robust_source_count"] == 0
     assert design["sg04_runtime_addressing_change_authorized"] is False
     assert design["status"] == (
-        "sg04-extra-fact-read-physical-debit-qualified-normalization-placement-unresolved-turnover-not-qualified"
+        "sg04-multi-history-fact-read-turnover-health-qualified-normalization-placement-unresolved"
     )
     assert design["t1_unified_arena_implemented"] is True
     assert design["t1_runtime_parent_count"] == 0

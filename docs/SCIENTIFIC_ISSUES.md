@@ -9,7 +9,7 @@
 | ID | 类型 | 状态 | 问题 | 当前证据边界 |
 |---|---|---|---|---|
 | SG-03 | 证据语义 | BLOCKED | 在 treatment-free source 已 3/3 精确后，如何独立获得跨 source 的 matched/post-rollback recurrence 与 source-attributed expression support？ | 单一 read-only admission + exact pre-source split 已消除 role contamination；固定 32-tick window 仅 12401 完整支持，12307/12308 为 `UNRESOLVED`。禁止按本轮 source tick 或 support 结果延长窗口。 |
-| SG-04 | Bootstrap 通用性 | NARROWED | 在 one-proposal/one-budget 与固定物理 debit 下，multi-history 应在 facts 前还是 proposal 后聚合，并能否通过 turnover health？ | 额外 history read 已按 22 units/reference、safe scale 物理结算并在 4/4 source 短程资格；equal-fact/equal-proposal 仍仅 2/4 稳健，turnover 未资格，禁止从现有 target outcome 选型。 |
+| SG-04 | Bootstrap 通用性 | NARROWED | 在 one-proposal/one-budget 与已资格物理 debit 下，multi-history 应在 facts 前还是 proposal 后聚合？ | 22 units/reference 已在 4/4 source 短程及 T18 三 source、480-tick turnover 中资格；equal-fact/equal-proposal 仍仅 2/4 稳健，禁止从既有 target outcome 或 demographic结果选型。 |
 | SG-05 | 持续性 | BLOCKED | 临时 graph-parameter 效应能否在独立论证的决策规则下持续？ | 需要可复现下游证据和单独 keep/revert 合同。 |
 | SG-06 | Topology evolution | BLOCKED | topology、readout 和 addressing 能否演化而不退化为不可诊断搜索？ | 需要成本、development、inheritance、neutralization 和健康 source 资格。 |
 | SG-10 | 思维链与记忆连续性 | NARROWED | 可演化 recall 结构的物理成本、下游表达与真实生态后果如何分离？ | T29 用 exact draw/CDF 闭式审计重建 T28 五点 crossing：donor 在 5/6 source 的基因边界内可跨，但仅 3/6 source 的最小 L2 优于 orthogonal，方向特异性未资格。当前 donor-direction dose-escalation route 关闭；无自动 T30。 |

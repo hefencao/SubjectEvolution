@@ -5,13 +5,13 @@
 ## 当前迭代身份
 
 - 当前 main 版本：**`0.193.0`**
-- 进度类型：**`[MAIN-EXP]` SG-04 multi-history Objective-Fact physical read cost**
-- Git 标题：**`[PROMOTION] subject-vm: freeze SG-04 physical-cost and turnover boundary`**
-- 集成处置：**`PROMOTE`**（默认关闭的物理成本结算工具 + 短程安全尺度资格证据；不晋升 selector 或 normalization）
-- 验证等级：**`SCOPED`**；不执行版本发布与 `RELEASE`
-- 当前冻结科学前沿：**额外历史事实读取已按 22 units/reference 在普通 entity energy 中结算，四 source 的 top-1 sham、top-2 proposal/action 与成本重建通过；normalization placement 与 turnover health 仍未资格**
-- 当前完成边界：**count-only operation burden 已转换为默认关闭的实际物理 debit，并与 proposal 语义隔离**
-- 下一项科学边界：**不得直接实现 top-2/multi-head；新工作必须独立选择 aggregation placement，并使用已冻结 debit 完成长程 source-health/turnover，或返回 SG-03 跨 source support**
+- 进度类型：**`[MAIN-EXP]` SG-04 multi-history fact-read turnover health**
+- Git 标题：**`[PROMOTION] subject-vm: freeze SG-04 fact-read turnover-health boundary`**
+- 集成处置：**`PROMOTE`**（480-tick turnover 资格工具 + 当前 equal-fact 语义下的成本健康证据；不晋升 selector 或 normalization）
+- 验证等级：**`INTEGRATION`**；不执行版本发布与 `RELEASE`
+- 当前冻结科学前沿：**额外历史事实读取已按 22 units/reference 物理结算，并在 T18 三个独立 source 的 480-tick 真实 birth/death 周转中通过；normalization placement 仍未资格**
+- 当前完成边界：**短程成本重建与长程 turnover/source-health 均已资格，且 equal-cost no-modulation control 分离了 debit 与 proposal 内容**
+- 下一项科学边界：**不得直接实现 top-2/multi-head；新工作只剩独立 normalization-placement 资格，或返回 SG-03 跨 source support**
 
 ## 类型化任务进度树
 
@@ -27,7 +27,8 @@ SubjectEvolution
 │       ├── [DONE-REJECTED] SG-03 target-drain；3/3 ledger-backed，但 2/3 pre-source history contamination
 │       ├── [DONE-UNRESOLVED] SG-03 pre-source admission；3/3 source exact，1/3 support qualified
 │       ├── [DONE-NOT-QUALIFIED] SG-04 addressing sensitivity；tie-break/primary stable，top-2 structural robustness 0/4
-│       └── [DONE-NARROWED] SG-04 one-proposal aggregation；合同通过，normalization placement 仅 2/4 稳健且物理成本未定义
+│       ├── [DONE-NARROWED] SG-04 one-proposal aggregation；合同通过，normalization placement 仅 2/4 稳健
+│       └── [DONE] SG-04 fact-read physical cost；短程与 480-tick turnover 3/3 source 资格
 ├── [BRANCH-EXP] 分支实验
 │   ├── [DONE] T2～T18：表示、结构、成本、周转与安全尺度审计
 │   ├── [FAILED-QUALIFICATION] T19/T20：期末方向存在，但时间稳定性不足
@@ -80,7 +81,6 @@ SubjectEvolution
 Equal-fact 与 equal-proposal 在 16/20 target 的 vector 上不同，并在 2/20 target 改变 bounded-delta sign、3/20 target 改变 transaction availability；只有 2/4 source 结构稳健。因此 one-proposal 合同已资格，但 normalization placement、physical cost 和 source-health 均未资格。禁止从该 panel 选择一个“更好”的聚合方案，也不授权 runtime top-2、多头、retention 或永久写入。
 
 ## T24 冻结边界
-
 T24 在旧 panel `13801～13803` 与新 panel `13901～13903` 上重新运行安全尺度 `0.0000078125`、五臂 shared-checkpoint controls、480 tick horizon、健康门与 mutation-off 合同。study-only observer 每 tick 重建 authoritative policy mask 下的完整 `P(REPRODUCE)`，并分别记录 sampled body action 与最终 reproduction intent。
 
 运行时没有独立 reproduction cooldown 状态；本轮没有为了填充审计字段新增该机制。Beginning-of-tick energy/fertility eligibility 与 policy-time mask 被明确分开：二者的差异来自同 tick policy 前的 resource-metabolism 结算，完整概率和中介分解只使用 authoritative policy-time mask。

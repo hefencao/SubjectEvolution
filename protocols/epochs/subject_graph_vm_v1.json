@@ -1,7 +1,7 @@
 {
   "schema": "se-subject-graph-vm-contract-v1",
   "contract_id": "partitioned-subject-graph-vm-v1",
-  "status": "sg04-extra-fact-read-physical-debit-qualified-normalization-placement-unresolved-turnover-not-qualified",
+  "status": "sg04-multi-history-fact-read-turnover-health-qualified-normalization-placement-unresolved",
   "project_version": "0.193.0",
   "principle": "The runtime may prescribe a general cognitive architecture and causal phase order, but must not prescribe concrete cognitive contents, subjective valence, social concepts or role conclusions.",
   "graph_model": {
@@ -82,7 +82,7 @@
     "d1x_d1y": "rejected-as-primary-subject-model-retained-as-fixed-cognition-baseline",
     "trust_group_graph": "legacy-observational-structure-not-subject-vm"
   },
-  "current_stage": "sg04-extra-fact-read-physical-debit-qualified-normalization-placement-unresolved-turnover-not-qualified",
+  "current_stage": "sg04-multi-history-fact-read-turnover-health-qualified-normalization-placement-unresolved",
   "stage_2_contract": {
     "decision_file": "protocols/decisions/subject_graph_vm_activation_v1.json",
     "input_port_schema": "objective-entity-input-ports-v1",
@@ -1019,9 +1019,9 @@
     "next_project_boundary": "evolve-subject-unified-thought-event-chain-substrate"
   },
   "thought_event_language_design_contract": {
-    "status": "sg04-extra-fact-read-physical-debit-qualified-normalization-placement-unresolved-turnover-not-qualified",
+    "status": "sg04-multi-history-fact-read-turnover-health-qualified-normalization-placement-unresolved",
     "authoritative_document": "docs/THOUGHT_EVENT_LANGUAGE_COGNITION.md",
-    "next_implementation_stage": "RETHINK-SG04-normalization-placement-and-turnover-cost-health-or-SG03-cross-source-support",
+    "next_implementation_stage": "RETHINK-SG04-normalization-placement-or-SG03-cross-source-support",
     "single_thought_representation": true,
     "short_and_long_memory_differ_only_by_lifecycle_index_cost": true,
     "rethink_action_authorized": false,
@@ -1377,8 +1377,11 @@
     "sg04_extra_fact_read_energy_per_cost_unit": 7.8125e-06,
     "sg04_physical_cost_qualified_source_count": 4,
     "sg04_short_horizon_physical_cost_health_qualified": true,
-    "sg04_turnover_physical_cost_health_qualified": false,
-    "sg04_normalization_placement_qualified": false
+    "sg04_turnover_physical_cost_health_qualified": true,
+    "sg04_normalization_placement_qualified": false,
+    "current_stage": "sg04-multi-history-fact-read-turnover-health-qualified-normalization-placement-unresolved",
+    "sg04_turnover_ready_source_count": 3,
+    "sg04_runtime_top2_authorized": false
   },
   "thought_event_t1_contract": {
     "decision_protocol": "protocols/decisions/subject_vm_thought_event_t1_v1.json",
@@ -2323,7 +2326,7 @@
     "automatic_t30_intervention_authorized": false,
     "natural_selection_claim_authorized": false
   },
-  "next_implementation_stage": "RETHINK-SG03-cross-source-recurrence-support-or-SG04-addressing",
+  "next_implementation_stage": "RETHINK-SG04-normalization-placement-or-SG03-cross-source-support",
   "sg09_proposal_formation_contract": {
     "decision_protocol": "protocols/decisions/subject_vm_sg09_proposal_formation_v1.json",
     "target_registry": "protocols/targets/subject_vm_sg09_proposal_formation_targets_v1.json",
@@ -2499,5 +2502,22 @@
     "normalization_placement_qualified": false,
     "runtime_default_candidate_limit_changed": false,
     "runtime_multi_history_authorized": false
+  },
+  "subject_vm_sg04_multi_history_turnover_health_contract": {
+    "decision_protocol": "protocols/decisions/subject_vm_sg04_multi_history_turnover_health_v1.json",
+    "formal_assessment_fixture": "tests/fixtures/sg04_multi_history_turnover_health.json",
+    "study_sha256": "5bbd1817d202b7218f47deb364653a8856a26f2371e9a7fc202427ad24a04380",
+    "assessment_sha256": "befe2e7ea2159b0eb6c7c7cd3be5eac98bb467d9591434dfb499f0ef4c9359b4",
+    "source_count": 3,
+    "turnover_ready_source_count": 3,
+    "branch_ticks": 480,
+    "background_recall_safe_scale": 7.8125e-06,
+    "fact_read_energy_per_cost_unit": 7.8125e-06,
+    "cost_units_per_extra_reference": 22,
+    "equal_cost_no_modulation_control_exact": true,
+    "current_equal_fact_turnover_health_qualified": true,
+    "normalization_placement_qualified": false,
+    "runtime_default_top2_authorized": false,
+    "multi_head_or_retention_authorized": false
   }
 }
