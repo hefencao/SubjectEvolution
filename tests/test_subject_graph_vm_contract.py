@@ -13,7 +13,7 @@ def _load(relative: str) -> dict:
 def test_subject_graph_vm_contract_freezes_partitioned_unified_graph() -> None:
     contract = _load("protocols/epochs/subject_graph_vm_v1.json")
     assert contract["status"] == (
-        "sg04-multi-history-fact-read-turnover-health-qualified-normalization-placement-unresolved"
+        "thought-chain-p1-p3-qualified-long-horizon-blocked-on-ecological-source-health"
     )
     assert contract["graph_model"]["identity"] == "one-unified-node-edge-identity-space"
     assert contract["graph_model"]["initial_regions"] == [
@@ -27,7 +27,7 @@ def test_subject_graph_vm_contract_freezes_partitioned_unified_graph() -> None:
     assert contract["routing"]["unassigned_credit_allowed"] is True
     assert contract["implementation_stages"][1]["name"] == "inert-schema-storage"
     assert contract["current_stage"] == (
-        "sg04-multi-history-fact-read-turnover-health-qualified-normalization-placement-unresolved"
+        "thought-chain-p1-p3-qualified-long-horizon-blocked-on-ecological-source-health"
     )
     design = contract["thought_event_language_design_contract"]
     assert design["sg04_addressing_sensitivity_completed"] is True
@@ -36,7 +36,13 @@ def test_subject_graph_vm_contract_freezes_partitioned_unified_graph() -> None:
     assert design["sg04_top1_top2_structurally_robust_source_count"] == 0
     assert design["sg04_runtime_addressing_change_authorized"] is False
     assert design["status"] == (
-        "sg04-multi-history-fact-read-turnover-health-qualified-normalization-placement-unresolved"
+        "thought-chain-p1-p3-qualified-long-horizon-blocked-on-ecological-source-health"
+    )
+    assert design["thought_chain_action_prerequisite_completed"] is True
+    assert design["thought_chain_action_prerequisite_qualified"] is True
+    assert design["long_horizon_thought_chain_effectiveness_authorized"] is False
+    assert design["next_implementation_stage"] == (
+        "EVOLVE-SUBJECT-P4-temporal-task-ecological-integration-and-source-health"
     )
     assert design["t1_unified_arena_implemented"] is True
     assert design["t1_runtime_parent_count"] == 0
@@ -186,6 +192,32 @@ def test_subject_graph_vm_contract_freezes_partitioned_unified_graph() -> None:
     assert t28["direction_specificity_qualified"] is False
     assert t28["natural_selection_claim_authorized"] is False
     assert t28["t29_draw_margin_audit_authorized"] is True
+    chain = contract["subject_vm_thought_chain_action_prerequisite_contract"]
+    assert chain["seed_count"] == 6
+    assert chain["subject_decisions_per_arm"] == 96
+    assert chain["action_mediation_qualified"] is True
+    assert chain["equal_cost_shuffle_and_zero_controls"] is True
+    assert chain["no_thought_no_cost_control"] is True
+    assert chain["multi_step_delayed_action_qualified"] is False
+    assert chain["temporal_contingency_environment_qualified"] is False
+    assert chain["communication_interface_qualified"] is False
+    assert chain["long_horizon_effectiveness_authorized"] is False
+    p2 = contract["subject_vm_thought_chain_delayed_action_prerequisite_contract"]
+    assert p2["hidden_tick_panel"] == [4, 6, 8]
+    assert p2["subject_decisions_per_arm"] == 288
+    assert p2["multi_step_delayed_action_qualified"] is True
+    assert p2["ordinary_memory_and_retained_node_state_ablated"] is True
+    assert p2["long_horizon_effectiveness_authorized"] is False
+    p3 = contract["subject_vm_thought_chain_temporal_contingency_prerequisite_contract"]
+    assert p3["conditions"] == ["reactive-current-visible", "delayed-single-cue"]
+    assert p3["controlled_environment_qualified"] is True
+    assert p3["reactive_all_arms_correct_fraction"] == 1.0
+    assert p3["delayed_intact_correct_fraction"] == 1.0
+    assert p3["four_resource_supply_matched"] is True
+    assert p3["single_resource_feedback_used"] is False
+    assert p3["two_cue_policy_panel_qualified"] is False
+    assert p3["long_horizon_ecological_integration_qualified"] is False
+    assert p3["long_horizon_effectiveness_authorized"] is False
     assert design["communication_interface_implemented"] is False
     assert design["language_region_owns_semantics"] is False
     assert design["cross_seed_alignment_requires_functional_relational_evidence"] is True

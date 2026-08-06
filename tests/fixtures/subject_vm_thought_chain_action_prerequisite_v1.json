@@ -1,0 +1,37 @@
+{
+  "schema": "se-subject-vm-thought-chain-action-prerequisite-assessment-v1",
+  "project_version": "0.193.0",
+  "passed": true,
+  "status": "qualified-thought-chain-content-to-policy-action-prerequisite",
+  "study_sha256": "21bb2daf959de6d1d719b3ccb00e4601ba539d8b1a5fe8a80afefb993a9932ec",
+  "seed_count": 6,
+  "subject_decisions_per_arm": 96,
+  "action_mediation": {
+    "intact_cue_consistent_actions": 96,
+    "intact_positive_cue_resource_preference": 1.0,
+    "intact_negative_cue_resource_preference": 2.285962530379493e-09,
+    "shuffled_cue_consistent_actions": 0,
+    "shuffled_positive_cue_resource_preference": 2.285962530379493e-09,
+    "shuffled_negative_cue_resource_preference": 1.0,
+    "intact_content_reaches_real_policy_logits": true,
+    "cross_subject_shuffle_breaks_own_cue_mapping": true
+  },
+  "control_integrity": {
+    "intact_shuffle_zero_recall_cost_exact": true,
+    "cut_zero_no_thought_policy_distribution_exact": true,
+    "cut_retains_thought_emission_but_removes_recall": true,
+    "no_thought_has_zero_thought_and_recall_cost": true,
+    "deterministic_shuffle_consumes_runtime_rng": false
+  },
+  "qualified_prerequisite": "ThoughtEvent content can causally reach ordinary Subject Graph action outputs and the real categorical policy under equal-cost content controls.",
+  "not_yet_qualified": [
+    "multi-step delayed chain-to-action mediation",
+    "temporal-contingency environment demand",
+    "long-horizon ecological effectiveness",
+    "communication interface or SignalEvent mapping",
+    "language, value, reward, fitness or retention"
+  ],
+  "long_horizon_experiment_authorized": false,
+  "next_stage": "Build and qualify a multi-step temporal-contingency environment plus delayed chain-to-action bridge before running the long-horizon factorial.",
+  "assessment_sha256": "36a69eae95cab352f082840ea7c28a0f5d06bb4c36f97435bc8901d1f2e0c40c"
+}

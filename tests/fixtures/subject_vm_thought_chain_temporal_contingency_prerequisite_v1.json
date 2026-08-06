@@ -1,0 +1,74 @@
+{
+  "schema": "se-subject-vm-thought-chain-temporal-contingency-prerequisite-assessment-v1",
+  "project_version": "0.193.0",
+  "passed": true,
+  "status": "qualified-controlled-temporal-contingency-environment-prerequisite",
+  "study_sha256": "2b67e2b607ecff0479565d66f12be5bd19671054e92abc4c0ac112a6ec2da890",
+  "seed_count": 6,
+  "hidden_tick_panel": [
+    4,
+    6,
+    8
+  ],
+  "decisions_per_condition_arm": 288,
+  "environment_contract": {
+    "reactive_delayed_world_totals_exact": true,
+    "delayed_decision_observation_ambiguous": true,
+    "reactive_decision_observation_reveals_cue": true,
+    "movement_distance_and_terrain_matched": true,
+    "four_resource_supply_matched": true,
+    "hazard_load_matched": true,
+    "single_resource_feedback_used": false,
+    "entity_or_lineage_feedback_used": false,
+    "scalar_reward_added": false
+  },
+  "primary_factorial": {
+    "correct_choice_fraction": {
+      "reactive-current-visible": {
+        "intact-chain": 1.0,
+        "cut-chain": 1.0,
+        "shuffled-chain-equal-cost": 1.0,
+        "zero-content-equal-cost": 1.0,
+        "no-thought-no-cost": 1.0
+      },
+      "delayed-single-cue": {
+        "intact-chain": 1.0,
+        "cut-chain": 0.1875,
+        "shuffled-chain-equal-cost": 0.3055555555555556,
+        "zero-content-equal-cost": 0.1875,
+        "no-thought-no-cost": 0.1875
+      }
+    },
+    "reactive_all_arms_resolve_current_cue": true,
+    "delayed_intact_resolves_hidden_cue": true,
+    "delayed_intact_minus_shuffled_at_least_0_25": true,
+    "delayed_minus_reactive_intact_minus_shuffled_interaction": 0.6944444444444444,
+    "environment_consequence_matches_registered_choice": true
+  },
+  "control_integrity": {
+    "intact_shuffle_zero_cost_exact": true,
+    "no_thought_zero_cost_exact": true,
+    "ordinary_memory_and_retained_node_state_ablated": true
+  },
+  "secondary_complexity_contract": {
+    "two_cue_xor_generator_available": true,
+    "each_single_cue_marginal_uninformative": true,
+    "policy_panel_executed": false
+  },
+  "authorized_claims": [
+    "the controlled reactive and delayed conditions are matched in geometry, four-resource supply and hazard load",
+    "decision-time observation is cue-ambiguous only in the delayed condition",
+    "ordered ThoughtEvent continuity has a task-demand-specific action and hazard-avoidance effect in the short controlled panel"
+  ],
+  "forbidden_claims": [
+    "480/1920-tick ecological effectiveness",
+    "reward, value, fitness, natural selection, language or general reasoning",
+    "communication benefit",
+    "the two-cue complexity panel has been behaviorally qualified"
+  ],
+  "controlled_temporal_contingency_environment_qualified": true,
+  "long_horizon_ecological_integration_qualified": false,
+  "long_horizon_effectiveness_authorized": false,
+  "next_stage": "Integrate the qualified temporal-contingency mechanism into a healthy paired ecological source and pass P4 before the long-horizon run.",
+  "assessment_sha256": "a1f1f48dcbfb2db56d6474a895c295459486a9b97531ae64611645e8ed71bc16"
+}

@@ -2,14 +2,12 @@
 
 版本：**0.193.0**
 ## 当前迭代身份
-
 - 当前 main 版本：**`0.193.0`**
-- 进度类型：**`[EVOLVE-ENV]` composable spatiotemporal resource fields**
-- Git 标题：**`[EVOLVE-ENV] environment: add composable spatiotemporal resource fields`**
-- 集成处置：**`PROMOTE`**（可复用环境机制；不晋升任何生态参数或多元性结论）
-- 验证等级：**`INTEGRATION`**；不执行正式生态实验、`FULL` 或 `RELEASE`
-- 当前完成与解释边界：**每通道可组合零均值 traveling-wave 与 moving-province；CPU/设备、ledger、checkpoint 和旧配置 identity 合同成立。示例配置只证明机制可运行，不证明环境已充分多元、生态有效或谱系均衡**
-- 下一项构建边界：**优先转入 `[EVOLVE-SUBJECT]` communication interface / SignalEvent mapping；环境侧后续扩展 terrain、signal、hazard 等非资源轴。在机制阶段门之前暂停正式多元性资格审计**
+- 进度类型：**`[EVOLVE-SUBJECT]` thought-chain effectiveness prerequisites P1～P3**
+- Git 标题：**`[EVOLVE-SUBJECT] subject-vm: add delayed-chain and temporal-contingency prerequisites`**
+- 集成处置：**`PROMOTE`**（可复用 shuffled/equal-cost controls、delayed-chain bridge 与 temporal task mechanism；不晋升长程有效性结论）
+- 验证等级：**`INTEGRATION`**；不执行 480/1920-tick 主实验、`FULL` 或 `RELEASE`
+- 当前边界：**P1 action mediation、P2 4/6/8-tick delayed chain 与 P3 reactive/delayed受控环境已资格；P4生态任务集成与source-health尚缺失。C1 SignalEvent mapping只阻塞communication扩展**
 
 ## 类型化任务进度树
 
@@ -51,7 +49,11 @@ SubjectEvolution
 ├── [EVOLVE-SUBJECT] 主体能力演化代码
 │   ├── [DONE] T1～T13：统一事件、可演化 recall、表型成本与物理结算
 │   ├── [BLOCKED] 多历史 parent、多头读取与连续 retention
-│   └── [BLOCKED] communication interface 与 SignalEvent mapping
+│   ├── [DONE-PREREQUISITE] P1 单步 ThoughtEvent content → Subject Graph → real policy action mediation
+│   ├── [DONE-PREREQUISITE] P2 4/6/8-tick delayed chain-to-action；ordinary memory/node-state bypass已消融
+│   ├── [DONE-PREREQUISITE] P3 matched reactive/delayed temporal-contingency environment
+│   ├── [NEXT] P4 480-tick生态任务集成、paired support与source-health
+│   └── [BLOCKED-DIMENSION] communication interface / SignalEvent mapping；只阻塞communication panel
 ├── [ENGINEERING] 运行时、工具、测试与打包
 │   ├── [DONE] 完整 masked action probability 的 study-only 只读重建
 │   ├── [DONE] beginning/policy-time eligibility 分离
@@ -73,7 +75,6 @@ SubjectEvolution
 需要晋升时，从 main 新建 `promote/<scope>`，只挑拣或重新实现被接受的提交，再按最终影响选择 `SCOPED/INTEGRATION/FULL/RELEASE`。main 提交按被接受的机制或证据组织，不按每轮参数探索组织。
 
 ## SG-04 one-proposal multi-history aggregation 冻结边界
-
 本轮复用 SG-04 四 source、20 target 的 read-only trace，注册 top-1、duplicate-primary、zero-contrast-secondary、equal-fact mean 与 equal-proposal mean。两个控制和当前 runtime equal-fact 语义均 20/20 精确重建。
 
 所有 profile 每 event 只输出一个 proposal，并共享一个 event L1 budget。Top-2 相比 top-1 至少新增一个 distinct history read 与 21 个 Objective-Fact coordinate reads；该计数尚未转换为实体能量 debit。
@@ -153,7 +154,6 @@ T27 使用六个冻结 source、共享 checkpoint、安全成本尺度与四臂�
 正式状态：`t27-bounded-strategy-probability-response-did-not-bridge-world-trajectory`。失败来自冻结剂量未跨越 sampled action，而不是 health、reachability、sham、equal-dose 或 follow-up horizon。
 
 ## T28 冻结边界
-
 T28 保持 T27 六个 source、目标 lineage、donor direction、equal-L2 orthogonal control 与 120-tick intervention window，预注册 L2 `0.08/0.16/0.24/0.32/0.40`。六个 source 的 donor/orthogonal 共同可行边界下界为 `0.43695935280443726`，因此全部剂量均按原值实现，没有静默截断。
 
 正式结果：

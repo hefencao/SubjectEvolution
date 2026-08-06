@@ -1,0 +1,24 @@
+{
+  "schema": "se-subject-vm-thought-chain-temporal-contingency-prerequisite-v1-decision-v1",
+  "project_version": "0.193.0",
+  "status": "qualified-controlled-temporal-contingency-environment-prerequisite",
+  "integration_disposition": "promote",
+  "promotion_basis": [
+    "reusable-tooling",
+    "important-prerequisite-evidence"
+  ],
+  "validation_profile": "integration",
+  "study_sha256": "2b67e2b607ecff0479565d66f12be5bd19671054e92abc4c0ac112a6ec2da890",
+  "assessment_sha256": "a1f1f48dcbfb2db56d6474a895c295459486a9b97531ae64611645e8ed71bc16",
+  "formal_assessment_fixture": "tests/fixtures/subject_vm_thought_chain_temporal_contingency_prerequisite_v1.json",
+  "long_horizon_design_registry": "protocols/targets/subject_vm_thought_chain_long_horizon_effectiveness_v1.json",
+  "passed": true,
+  "long_horizon_effectiveness_authorized": false,
+  "communication_authorized": false,
+  "reward_value_fitness_claim_authorized": false,
+  "next_boundary": "Integrate into a healthy 480-tick paired ecological source.",
+  "controlled_temporal_contingency_environment_qualified": true,
+  "long_horizon_ecological_integration_qualified": false,
+  "two_cue_policy_panel_qualified": false,
+  "decision_sha256": "55d42ec24f25af68f782039cfb66c398d487f3b999398aa0620654ce9bf0feb7"
+}

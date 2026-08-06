@@ -1,0 +1,23 @@
+{
+  "schema": "se-subject-vm-thought-chain-delayed-action-prerequisite-v1-decision-v1",
+  "project_version": "0.193.0",
+  "status": "qualified-multi-step-delayed-thought-chain-to-policy-action-prerequisite",
+  "integration_disposition": "promote",
+  "promotion_basis": [
+    "reusable-tooling",
+    "important-prerequisite-evidence"
+  ],
+  "validation_profile": "integration",
+  "study_sha256": "dd73cd66f26e954ebdbce4c0c52532f771725e31c3618deb4885d15bd5a7caf4",
+  "assessment_sha256": "929fb799e2371b7e01a092d38265fc4dca8aca7d43d8d61228d740240fcc596a",
+  "formal_assessment_fixture": "tests/fixtures/subject_vm_thought_chain_delayed_action_prerequisite_v1.json",
+  "long_horizon_design_registry": "protocols/targets/subject_vm_thought_chain_long_horizon_effectiveness_v1.json",
+  "passed": true,
+  "long_horizon_effectiveness_authorized": false,
+  "communication_authorized": false,
+  "reward_value_fitness_claim_authorized": false,
+  "next_boundary": "Build P3 temporal-contingency environment.",
+  "multi_step_delayed_action_qualified": true,
+  "temporal_contingency_environment_qualified": false,
+  "decision_sha256": "efad007b6cb37fa6272a3a73999a78cf01eac3369871cd44a79339ea02274df2"
+}

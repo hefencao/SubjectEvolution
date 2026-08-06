@@ -164,6 +164,7 @@ se-workspace exploration-record \
 - 环境多元性不等于资源种类数量。环境构建必须同时考虑同一资源在空间、时间、尺度、迁移、局部可达性以及与 terrain、signal、hazard 等物理层的分布差异。四个通道或一次期末快照本身不构成多元证据。
 - 禁止根据 alive、谱系比例、单一资源库存或单一采集通道的结果，闭环调高/调低某一种资源来“保护多元性”。环境机制必须保持 entity/lineage/group feedback-free；需要改变供给时，应另立 `[EVOLVE-ENV]` 机制合同并同时检查跨资源与时空影响，不得把目标谱系比例写入环境。
 - 审计工具的职责是验证已建机制的身份、守恒、成本、消融和阶段门，不能成为无限追加审计轮次的理由。若审计未改变活动问题且机制仍缺失，应停止审计并返回能力或环境构建。
+- 长程思维链有效性实验必须依次通过 `P1 content→policy`、`P2 multi-step delayed chain→action`、`P3 temporal-contingency environment` 与 `P4 ecological integration/source-health`。任一门缺失时不得以增加 tick、seed 或环境难度替代前置实现。Communication interface / SignalEvent mapping 是之后的正交因子，不得用通信结果替代内部链主效应。
 
 ## 8. 中文权威与术语规则
 

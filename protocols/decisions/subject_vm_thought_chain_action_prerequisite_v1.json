@@ -1,0 +1,26 @@
+{
+  "schema": "se-subject-vm-thought-chain-action-prerequisite-decision-v1",
+  "project_version": "0.193.0",
+  "task_title": "[EVOLVE-SUBJECT] subject-vm: qualify thought-chain content-to-policy prerequisite",
+  "integration_disposition": "promote",
+  "promotion_basis": [
+    "reusable-control-infrastructure",
+    "required-prerequisite-evidence"
+  ],
+  "validation_profile": "integration",
+  "study_definition": "studies/d1z_subject_vm_thought_chain_action_prerequisite_v1/study.json",
+  "formal_assessment_fixture": "tests/fixtures/subject_vm_thought_chain_action_prerequisite_v1.json",
+  "study_sha256": "21bb2daf959de6d1d719b3ccb00e4601ba539d8b1a5fe8a80afefb993a9932ec",
+  "assessment_sha256": "36a69eae95cab352f082840ea7c28a0f5d06bb4c36f97435bc8901d1f2e0c40c",
+  "status": "qualified-thought-chain-content-to-policy-action-prerequisite",
+  "action_mediation_qualified": true,
+  "deterministic_cross_subject_shuffle_control_qualified": true,
+  "equal_cost_content_controls_qualified": true,
+  "no_thought_no_cost_control_qualified": true,
+  "multi_step_delayed_action_qualified": false,
+  "temporal_contingency_environment_qualified": false,
+  "communication_interface_qualified": false,
+  "long_horizon_effectiveness_authorized": false,
+  "next_boundary": "Build and qualify a multi-step temporal-contingency environment plus delayed chain-to-action bridge before running the long-horizon factorial.",
+  "decision_sha256": "f199dfda0ff01e8151409e88c296570542258dd47b7cf4153f6202258bfebfea"
+}

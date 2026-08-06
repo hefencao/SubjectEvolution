@@ -1,7 +1,7 @@
 {
   "schema": "se-subject-graph-vm-contract-v1",
   "contract_id": "partitioned-subject-graph-vm-v1",
-  "status": "sg04-multi-history-fact-read-turnover-health-qualified-normalization-placement-unresolved",
+  "status": "thought-chain-p1-p3-qualified-long-horizon-blocked-on-ecological-source-health",
   "project_version": "0.193.0",
   "principle": "The runtime may prescribe a general cognitive architecture and causal phase order, but must not prescribe concrete cognitive contents, subjective valence, social concepts or role conclusions.",
   "graph_model": {
@@ -82,7 +82,7 @@
     "d1x_d1y": "rejected-as-primary-subject-model-retained-as-fixed-cognition-baseline",
     "trust_group_graph": "legacy-observational-structure-not-subject-vm"
   },
-  "current_stage": "sg04-multi-history-fact-read-turnover-health-qualified-normalization-placement-unresolved",
+  "current_stage": "thought-chain-p1-p3-qualified-long-horizon-blocked-on-ecological-source-health",
   "stage_2_contract": {
     "decision_file": "protocols/decisions/subject_graph_vm_activation_v1.json",
     "input_port_schema": "objective-entity-input-ports-v1",
@@ -1019,9 +1019,9 @@
     "next_project_boundary": "evolve-subject-unified-thought-event-chain-substrate"
   },
   "thought_event_language_design_contract": {
-    "status": "sg04-multi-history-fact-read-turnover-health-qualified-normalization-placement-unresolved",
+    "status": "thought-chain-p1-p3-qualified-long-horizon-blocked-on-ecological-source-health",
     "authoritative_document": "docs/THOUGHT_EVENT_LANGUAGE_COGNITION.md",
-    "next_implementation_stage": "RETHINK-SG04-normalization-placement-or-SG03-cross-source-support",
+    "next_implementation_stage": "EVOLVE-SUBJECT-P4-temporal-task-ecological-integration-and-source-health",
     "single_thought_representation": true,
     "short_and_long_memory_differ_only_by_lifecycle_index_cost": true,
     "rethink_action_authorized": false,
@@ -1381,7 +1381,20 @@
     "sg04_normalization_placement_qualified": false,
     "current_stage": "sg04-multi-history-fact-read-turnover-health-qualified-normalization-placement-unresolved",
     "sg04_turnover_ready_source_count": 3,
-    "sg04_runtime_top2_authorized": false
+    "sg04_runtime_top2_authorized": false,
+    "thought_chain_action_prerequisite_completed": true,
+    "thought_chain_action_prerequisite_qualified": true,
+    "deterministic_cross_subject_shuffle_control_available": true,
+    "no_thought_no_cost_control_available": true,
+    "multi_step_delayed_chain_to_action_qualified": false,
+    "temporal_contingency_environment_qualified": false,
+    "communication_interface_signal_event_mapping_qualified": false,
+    "long_horizon_thought_chain_effectiveness_authorized": false,
+    "thought_chain_delayed_action_prerequisite_completed": true,
+    "thought_chain_delayed_action_prerequisite_qualified": true,
+    "temporal_contingency_environment_prerequisite_completed": true,
+    "controlled_temporal_contingency_environment_qualified": true,
+    "long_horizon_ecological_integration_qualified": false
   },
   "thought_event_t1_contract": {
     "decision_protocol": "protocols/decisions/subject_vm_thought_event_t1_v1.json",
@@ -2519,5 +2532,59 @@
     "normalization_placement_qualified": false,
     "runtime_default_top2_authorized": false,
     "multi_head_or_retention_authorized": false
+  },
+  "subject_vm_thought_chain_action_prerequisite_contract": {
+    "decision_protocol": "protocols/decisions/subject_vm_thought_chain_action_prerequisite_v1.json",
+    "formal_assessment_fixture": "tests/fixtures/subject_vm_thought_chain_action_prerequisite_v1.json",
+    "long_horizon_design_registry": "protocols/targets/subject_vm_thought_chain_long_horizon_effectiveness_v1.json",
+    "seed_count": 6,
+    "subject_decisions_per_arm": 96,
+    "action_mediation_qualified": true,
+    "equal_cost_shuffle_and_zero_controls": true,
+    "no_thought_no_cost_control": true,
+    "multi_step_delayed_action_qualified": false,
+    "temporal_contingency_environment_qualified": false,
+    "communication_interface_qualified": false,
+    "long_horizon_effectiveness_authorized": false
+  },
+  "subject_vm_thought_chain_delayed_action_prerequisite_contract": {
+    "decision_protocol": "protocols/decisions/subject_vm_thought_chain_delayed_action_prerequisite_v1.json",
+    "formal_assessment_fixture": "tests/fixtures/subject_vm_thought_chain_delayed_action_prerequisite_v1.json",
+    "seed_count": 6,
+    "hidden_tick_panel": [
+      4,
+      6,
+      8
+    ],
+    "subject_decisions_per_arm": 288,
+    "multi_step_delayed_action_qualified": true,
+    "ordinary_memory_and_retained_node_state_ablated": true,
+    "temporal_contingency_environment_qualified": false,
+    "long_horizon_effectiveness_authorized": false
+  },
+  "subject_vm_thought_chain_temporal_contingency_prerequisite_contract": {
+    "decision_protocol": "protocols/decisions/subject_vm_thought_chain_temporal_contingency_prerequisite_v1.json",
+    "formal_assessment_fixture": "tests/fixtures/subject_vm_thought_chain_temporal_contingency_prerequisite_v1.json",
+    "seed_count": 6,
+    "hidden_tick_panel": [
+      4,
+      6,
+      8
+    ],
+    "conditions": [
+      "reactive-current-visible",
+      "delayed-single-cue"
+    ],
+    "controlled_environment_qualified": true,
+    "reactive_all_arms_correct_fraction": 1.0,
+    "delayed_intact_correct_fraction": 1.0,
+    "delayed_intact_minus_shuffled_interaction": 0.6944444444444444,
+    "four_resource_supply_matched": true,
+    "hazard_load_matched": true,
+    "single_resource_feedback_used": false,
+    "two_cue_generator_available": true,
+    "two_cue_policy_panel_qualified": false,
+    "long_horizon_ecological_integration_qualified": false,
+    "long_horizon_effectiveness_authorized": false
   }
 }

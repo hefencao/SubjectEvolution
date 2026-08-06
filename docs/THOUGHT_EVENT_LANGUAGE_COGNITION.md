@@ -553,3 +553,19 @@ T22 没有修改通用 Subject VM runtime。它在新 source `13901～13903` 上
 T25 不增加 ThoughtEvent、recall path、action-logit route 或语言机制。Study-only observer 注册决定 action probability 的完整 policy-time 状态，并验证 physical、zero-content、no-recall 的注册状态 digest 一致。Physical 与 equal-total 只允许在实际共有的精确 lineage-state 上共同随机数重放。
 
 正式六 source 结果中，12 个 source×phenotype 组的 exact policy-state 与 exact lineage-state overlap 均为零。该结果说明物理成本改变后的轨迹立即进入不同的精确状态支持；它不说明哪一个 exclusive state 具有认知意义，也不允许用粗分箱、nearest-neighbor 或浮点量化替代精确支持。T26 只允许对实际 exclusive-support state 做预注册 policy-time intervention。语言、对象指称、跨 seed 编码同态、world channel 和 signal 反向干预继续阻塞。
+
+## 8. 长 tick 思维链有效性实验的前置门
+
+单步 action prerequisite 已证明 retained ThoughtEvent 内容可以通过普通图 action-output port 改变真实 policy，并已具备切断、跨主体确定性打乱、零内容等成本和无思维无成本控制。该结果不能自动推广到多步 chain 或生态有效性。
+
+正式长 tick 实验必须先完成：4～8 tick 无当前 cue 的 delayed chain-to-action；reactive/delayed 成对的 temporal-contingency environment；ordinary entity memory 与 retained node state 旁路消融；shared-checkpoint、等成本与无思维零成本验证。
+
+Communication 作为独立后续面板：先建立 ThoughtEvent 与 SignalEvent 分离 identity、发送/传播/接收成本和 receiver graph ingress，再在非对称可观测环境中比较通信是否替代或增强内部链。完整机器合同见 `protocols/targets/subject_vm_thought_chain_long_horizon_effectiveness_v1.json`。
+
+### 9. P2/P3：多步行动桥与 temporal-contingency environment
+
+P2 已在 4、6、8 个 zero-current-input hidden ticks 中验证 latest-parent ThoughtEvent 连续传播到真实 policy。普通 policy memory 为零，每次激活前清空 node state，图只使用非 retained operators；因此结果不能由普通 memory 或节点残留状态解释。
+
+P3 使用左右对称双走廊，四资源总量、hazard 总量、terrain 与移动距离在 reactive/delayed 和两种 latent cue 间匹配。Reactive decision 重新显示 cue，并因果静默 history→decision edge但保留 recall 成本；delayed decision observation 不含答案且 history edge 有效。双 cue XOR generator 已实现，但尚未完成 policy 资格。
+
+这仍不是长程思维链有效性：在 P4 将任务嵌入健康 birth/death source、完成 480-tick paired-support/source-health 前，不得执行 1920-tick正式面板或宣称生态效用。Communication interface / SignalEvent mapping 应作为之后的正交维度，而不是替代内部链主效应。
