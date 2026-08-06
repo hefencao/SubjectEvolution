@@ -1,0 +1,281 @@
+{
+  "schema": "se-subject-vm-sg03-pre-source-admission-assessment-v1",
+  "project_version": "0.193.0",
+  "passed": false,
+  "status": "sg03-pre-source-admission-exact-but-support-unresolved",
+  "panel_outcome": "UNRESOLVED",
+  "study_report": "study_report.json",
+  "study_report_file_sha256": "3dcf588b51df4e0bc6de243025cb1ca61fc098bf20ddc1365902e1eb5b965780",
+  "study_sha256": "2daf511eef3de11bf526b6bacfc774854e0714707d4b9108496dfc833321e2d5",
+  "registry": "schedule_registry.json",
+  "registry_file_sha256": "f8fc94f9d1b14608d472ad8b716e9bef4b97ed34b4c7750e7f6b06c8c9a3642b",
+  "registry_sha256": "b72751872b1fdd2dfe29f5c07a01cb9714ac1ec5254968d30c5ac67d1ae857d0",
+  "dossier_sha256": "6bad6c3c6974db7029e2603f7d71b0974d0b4593bfe8af4e08b831bbce939a50",
+  "source_count": 3,
+  "qualified_sources": [
+    12401
+  ],
+  "unresolved_sources": [
+    12307,
+    12308
+  ],
+  "failed_sources": [],
+  "source_details": [
+    {
+      "seed": 12307,
+      "subject_id": 1000000008,
+      "admission_pre_source_tick": 34,
+      "source_event_id": 146028888069,
+      "source_event_tick": 34,
+      "source_context": {
+        "subject_id": 1000000008,
+        "current_action_id": 1,
+        "current_success": true,
+        "historical_action_id": 5,
+        "historical_success": true,
+        "historical_delay_ticks": 1,
+        "target_family": "edge-forward-gate",
+        "target_kind": 2,
+        "target_index": 0,
+        "target_id": 1
+      },
+      "source_delta": -0.08158399909734726,
+      "pre_source_shared_exact": true,
+      "source_replay_exact_across_four_branches": true,
+      "source_identity_exact": true,
+      "source_control_live_delta_exact": true,
+      "live_commit": true,
+      "control_reservation": true,
+      "rollback_due_tick": 40,
+      "rollback_integrity": true,
+      "matched_event_ids": [
+        197568495621
+      ],
+      "post_rollback_event_ids": [
+        197568495621
+      ],
+      "source_active_event_ids": [],
+      "source_attributed_nonzero_event_ids": [],
+      "maximum_action_potential_live_control_difference": 0.0,
+      "disjoint_live_event_count": 25,
+      "disjoint_control_event_count": 24,
+      "physical_schedule_equivalent": true,
+      "observer_final_state_exact": true,
+      "input_schedule_plain_observed_exact": true,
+      "maximum_reconstruction_error": 2.8206060043167724e-08
+    },
+    {
+      "seed": 12308,
+      "subject_id": 1000000006,
+      "admission_pre_source_tick": 34,
+      "source_event_id": 146028888068,
+      "source_event_tick": 34,
+      "source_context": {
+        "subject_id": 1000000006,
+        "current_action_id": 1,
+        "current_success": true,
+        "historical_action_id": 5,
+        "historical_success": true,
+        "historical_delay_ticks": 1,
+        "target_family": "edge-forward-gate",
+        "target_kind": 2,
+        "target_index": 0,
+        "target_id": 1
+      },
+      "source_delta": -0.08176527917385101,
+      "pre_source_shared_exact": true,
+      "source_replay_exact_across_four_branches": true,
+      "source_identity_exact": true,
+      "source_control_live_delta_exact": true,
+      "live_commit": true,
+      "control_reservation": true,
+      "rollback_due_tick": 40,
+      "rollback_integrity": true,
+      "matched_event_ids": [
+        266287972356
+      ],
+      "post_rollback_event_ids": [
+        266287972356
+      ],
+      "source_active_event_ids": [],
+      "source_attributed_nonzero_event_ids": [],
+      "maximum_action_potential_live_control_difference": 0.05658221244812012,
+      "disjoint_live_event_count": 11,
+      "disjoint_control_event_count": 11,
+      "physical_schedule_equivalent": true,
+      "observer_final_state_exact": true,
+      "input_schedule_plain_observed_exact": true,
+      "maximum_reconstruction_error": 2.9288739211708048e-08
+    },
+    {
+      "seed": 12401,
+      "subject_id": 1000000028,
+      "admission_pre_source_tick": 10,
+      "source_event_id": 42949672975,
+      "source_event_tick": 10,
+      "source_context": {
+        "subject_id": 1000000028,
+        "current_action_id": 1,
+        "current_success": true,
+        "historical_action_id": 5,
+        "historical_success": true,
+        "historical_delay_ticks": 1,
+        "target_family": "edge-forward-gate",
+        "target_kind": 2,
+        "target_index": 0,
+        "target_id": 1
+      },
+      "source_delta": -0.05946347117424011,
+      "pre_source_shared_exact": true,
+      "source_replay_exact_across_four_branches": true,
+      "source_identity_exact": true,
+      "source_control_live_delta_exact": true,
+      "live_commit": true,
+      "control_reservation": true,
+      "rollback_due_tick": 16,
+      "rollback_integrity": true,
+      "matched_event_ids": [
+        60129542159,
+        94489280527,
+        111669149711,
+        180388626447
+      ],
+      "post_rollback_event_ids": [
+        94489280527,
+        111669149711,
+        180388626447
+      ],
+      "source_active_event_ids": [
+        60129542159
+      ],
+      "source_attributed_nonzero_event_ids": [
+        60129542159
+      ],
+      "maximum_action_potential_live_control_difference": 0.15306472778320312,
+      "disjoint_live_event_count": 12,
+      "disjoint_control_event_count": 12,
+      "physical_schedule_equivalent": true,
+      "observer_final_state_exact": true,
+      "input_schedule_plain_observed_exact": true,
+      "maximum_reconstruction_error": 2.871178361729676e-08
+    }
+  ],
+  "retention_contract_evaluation": {
+    "schema": "se-subject-vm-sg03-value-free-retention-assessment-v1",
+    "project_version": "0.193.0",
+    "passed": true,
+    "status": "sg03-contract-qualified-current-evidence-insufficient-for-retention",
+    "panel_outcome": "UNRESOLVED",
+    "contract": {
+      "minimum_independent_source_count": 3,
+      "minimum_matched_context_reencounters_per_qualified_source": 2,
+      "minimum_post_rollback_reencounters_per_qualified_source": 1,
+      "minimum_disjoint_context_controls_per_qualified_source": 1,
+      "minimum_qualified_source_count": 3,
+      "requires_proposal_provenance_exact": true,
+      "requires_bounded_write_integrity_exact": true,
+      "requires_rollback_integrity": true,
+      "requires_attributed_nonzero_effect": true,
+      "objective_fact_scalarization_used": false,
+      "coordinate_value_labels_used": false,
+      "automatic_keep_or_revert_authorized": false,
+      "permanent_retention_authorized": false
+    },
+    "evidence_origin": {
+      "study": "study_report.json",
+      "study_sha256": "2daf511eef3de11bf526b6bacfc774854e0714707d4b9108496dfc833321e2d5",
+      "registry": "schedule_registry.json",
+      "registry_sha256": "b72751872b1fdd2dfe29f5c07a01cb9714ac1ec5254968d30c5ac67d1ae857d0",
+      "evidence_type": "preregistered-read-only-admission-then-exact-pre-source-split"
+    },
+    "dossier_sha256": "6bad6c3c6974db7029e2603f7d71b0974d0b4593bfe8af4e08b831bbce939a50",
+    "source_count": 3,
+    "source_count_pass": true,
+    "qualified_source_count": 1,
+    "unresolved_source_count": 2,
+    "failed_source_count": 0,
+    "qualified_sources": [
+      12401
+    ],
+    "unresolved_sources": [
+      12307,
+      12308
+    ],
+    "failed_sources": [],
+    "source_assessments": [
+      {
+        "seed": 12307,
+        "outcome": "UNRESOLVED",
+        "integrity_pass": true,
+        "support_pass": false,
+        "proposal_event_count": 1,
+        "attributed_nonzero_effect_count": 0,
+        "matched_context_reencounter_count": 1,
+        "post_rollback_reencounter_count": 1,
+        "disjoint_context_control_count": 24
+      },
+      {
+        "seed": 12308,
+        "outcome": "UNRESOLVED",
+        "integrity_pass": true,
+        "support_pass": false,
+        "proposal_event_count": 1,
+        "attributed_nonzero_effect_count": 0,
+        "matched_context_reencounter_count": 1,
+        "post_rollback_reencounter_count": 1,
+        "disjoint_context_control_count": 11
+      },
+      {
+        "seed": 12401,
+        "outcome": "KEEP_ELIGIBLE",
+        "integrity_pass": true,
+        "support_pass": true,
+        "proposal_event_count": 1,
+        "attributed_nonzero_effect_count": 1,
+        "matched_context_reencounter_count": 4,
+        "post_rollback_reencounter_count": 3,
+        "disjoint_context_control_count": 12
+      }
+    ],
+    "missing_evidence": {
+      "registered_matched_context_reencounters": false,
+      "post_rollback_reencounters": false,
+      "disjoint_context_controls": false
+    },
+    "scientific_interpretation": {
+      "contract_is_non_scalar_and_component_preserving": true,
+      "keep_eligible_is_not_automatic_or_permanent_retention": true,
+      "current_sg09_stage3c42_evidence_authorizes_keep": false,
+      "current_evidence_requires_revert": false,
+      "current_evidence_is_unresolved_due_to_missing_reencounter_design": true
+    },
+    "authorized_claims": [
+      "A value-free retention evidence contract can use provenance, boundedness, reversibility, component-attributed expression, registered recurrence and context isolation without scalarizing Objective-Fact coordinates.",
+      "Current SG-09 and Stage-3C-42 evidence passes proposal and bounded-write integrity but lacks preregistered matched-context, post-rollback and disjoint-context re-encounters.",
+      "The current evidence is UNRESOLVED rather than KEEP_ELIGIBLE or REVERT_REQUIRED."
+    ],
+    "forbidden_claims": [
+      "Any Objective-Fact coordinate or direction has engine-defined positive value.",
+      "UNRESOLVED defaults to keep, permanent retention or learned weight.",
+      "A nonzero temporary-write effect alone authorizes persistence.",
+      "KEEP_ELIGIBLE would prove fitness, natural selection, cognition or semantic truth."
+    ],
+    "next_stage": "A separate preregistered bounded retention-evidence qualification may collect matched-context recurrence, post-rollback re-encounter and disjoint-context controls. It must remain temporary and may not implement permanent keep/revert.",
+    "automatic_keep_or_revert_authorized": false,
+    "permanent_retention_authorized": false,
+    "value_or_fitness_claim_authorized": false,
+    "assessment_sha256": "290e684603ac561172ddca530bf14fb6a75cc5a105090da51ac9358eeae52fc9"
+  },
+  "scientific_interpretation": {
+    "single_read_only_admission_history_eliminated_pre_source_role_contamination": true,
+    "source_replay_exact_across_all_branches": true,
+    "current_panel_authorizes_bounded_persistence_qualification": false,
+    "current_panel_authorizes_permanent_retention": false,
+    "natural_ecology_claim_authorized": false
+  },
+  "automatic_persistence_authorized": false,
+  "permanent_retention_authorized": false,
+  "value_or_fitness_claim_authorized": false,
+  "next_stage": "No persistence study is authorized; resolve the failed integrity/support gate or return to SG-04 addressing/generalization without tuning admission from these outcomes.",
+  "assessment_sha256": "057e23e12b0110725df93dc5a0480ff9109f2f289bd863bd01974ceb316a2098"
+}

@@ -8,7 +8,7 @@
 
 | ID | 类型 | 状态 | 问题 | 当前证据边界 |
 |---|---|---|---|---|
-| SG-03 | 证据语义 | BLOCKED | 如何建立 treatment-free 的 pre-source admission，使 source 同时具备 target availability、ledger-backed commit 与 control/live proposal exactness？ | 固定 target-drain 已使 3/3 source 获得 ledger-backed commit，但 12307/12308 的 late source 受 earlier treatment history 污染。禁止事后改选 tick/source。 |
+| SG-03 | 证据语义 | BLOCKED | 在 treatment-free source 已 3/3 精确后，如何独立获得跨 source 的 matched/post-rollback recurrence 与 source-attributed expression support？ | 单一 read-only admission + exact pre-source split 已消除 role contamination；固定 32-tick window 仅 12401 完整支持，12307/12308 为 `UNRESOLVED`。禁止按本轮 source tick 或 support 结果延长窗口。 |
 | SG-04 | Bootstrap 通用性 | PARKED | 哪些结果依赖 normalized-dot/latest/top-1 bootstrap addressing？ | 当前 Stage 3C 执行链已冻结；后续比较必须与新的思维链能力分离。 |
 | SG-05 | 持续性 | BLOCKED | 临时 graph-parameter 效应能否在独立论证的决策规则下持续？ | 需要可复现下游证据和单独 keep/revert 合同。 |
 | SG-06 | Topology evolution | BLOCKED | topology、readout 和 addressing 能否演化而不退化为不可诊断搜索？ | 需要成本、development、inheritance、neutralization 和健康 source 资格。 |

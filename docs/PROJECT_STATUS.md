@@ -5,13 +5,13 @@
 ## 当前迭代身份
 
 - 当前 main 版本：**`0.193.0`**
-- 进度类型：**`[MAIN-EXP]` SG-03 target-drain ledger-backed source qualification**
-- Git 标题：**`[PROMOTION] subject-vm: freeze SG-03 source-history isolation boundary`**
-- 集成处置：**`PROMOTE`**（target admission/ledger observer + 重要负证据；不晋升 retention 机制）
+- 进度类型：**`[MAIN-EXP]` SG-03 treatment-free pre-source admission**
+- Git 标题：**`[PROMOTION] subject-vm: freeze SG-03 cross-source support boundary`**
+- 集成处置：**`PROMOTE`**（admission/split/replay 工具 + 将 source-history failure 收窄为 support insufficiency；不晋升 retention 机制）
 - 验证等级：**`SCOPED`**；不执行版本发布与 `RELEASE`
-- 当前冻结科学前沿：**target-free + ledger-backed source 在 3/3 source 可达，但 12307/12308 的 late source 已受 earlier treatment history 污染，panel 为 `REVERT_REQUIRED`**
-- 当前完成边界：**target availability、ledger-backed commit 与 pre-source branch-history isolation 已明确分离**
-- 下一项科学边界：**不得事后改选 tick/source；新设计必须建立 treatment-free pre-source admission phase，或转回 SG-04 addressing/generalization**
+- 当前冻结科学前沿：**单一 read-only admission 与 exact pre-source split 已消除 3/3 source 的 role contamination；固定 32-tick recurrence 仅 1/3 source 达到完整 support，panel 为 `UNRESOLVED`**
+- 当前完成边界：**source admission/proposal integrity 与 post-source recurrence/effect support 已明确分离**
+- 下一项科学边界：**不得从本轮结果延长窗口或复制 source tick；新设计必须独立处理跨 source recurrence/effect support，或转回 SG-04 addressing/generalization**
 
 ## 类型化任务进度树
 
@@ -24,7 +24,8 @@ SubjectEvolution
 │       ├── [DONE-NARROWED] SG-03 value-free retention contract
 │       ├── [DONE-NOT-QUALIFIED] SG-03 natural bounded re-encounter；3/3 source 无自然重遇
 │       ├── [DONE-REJECTED] SG-03 controlled schedule；2/3 source KEEP_ELIGIBLE，1/3 source commit-integrity failure
-│       └── [DONE-REJECTED] SG-03 target-drain；3/3 ledger-backed，但 2/3 pre-source history contamination
+│       ├── [DONE-REJECTED] SG-03 target-drain；3/3 ledger-backed，但 2/3 pre-source history contamination
+│       └── [DONE-UNRESOLVED] SG-03 pre-source admission；3/3 source exact，1/3 support qualified
 ├── [BRANCH-EXP] 分支实验
 │   ├── [DONE] T2～T18：表示、结构、成本、周转与安全尺度审计
 │   ├── [FAILED-QUALIFICATION] T19/T20：期末方向存在，但时间稳定性不足

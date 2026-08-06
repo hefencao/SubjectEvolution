@@ -1,7 +1,7 @@
 {
   "schema": "se-subject-graph-vm-contract-v1",
   "contract_id": "partitioned-subject-graph-vm-v1",
-  "status": "sg03-target-drain-commit-available-but-source-history-isolation-failed",
+  "status": "sg03-pre-source-admission-exact-support-sparse-unresolved",
   "project_version": "0.193.0",
   "principle": "The runtime may prescribe a general cognitive architecture and causal phase order, but must not prescribe concrete cognitive contents, subjective valence, social concepts or role conclusions.",
   "graph_model": {
@@ -82,7 +82,7 @@
     "d1x_d1y": "rejected-as-primary-subject-model-retained-as-fixed-cognition-baseline",
     "trust_group_graph": "legacy-observational-structure-not-subject-vm"
   },
-  "current_stage": "sg03-target-drain-commit-available-but-source-history-isolation-failed",
+  "current_stage": "sg03-pre-source-admission-exact-support-sparse-unresolved",
   "stage_2_contract": {
     "decision_file": "protocols/decisions/subject_graph_vm_activation_v1.json",
     "input_port_schema": "objective-entity-input-ports-v1",
@@ -1019,9 +1019,9 @@
     "next_project_boundary": "evolve-subject-unified-thought-event-chain-substrate"
   },
   "thought_event_language_design_contract": {
-    "status": "sg03-scheduled-reencounter-panel-rejected-no-automatic-retention",
+    "status": "sg03-pre-source-admission-exact-support-sparse-unresolved",
     "authoritative_document": "docs/THOUGHT_EVENT_LANGUAGE_COGNITION.md",
-    "next_implementation_stage": "RETHINK-after-SG03-no-natural-reencounter-or-SG04-addressing-generalization",
+    "next_implementation_stage": "RETHINK-SG03-cross-source-recurrence-support-or-SG04-addressing",
     "single_thought_representation": true,
     "short_and_long_memory_differ_only_by_lifecycle_index_cost": true,
     "rethink_action_authorized": false,
@@ -1345,7 +1345,13 @@
     "sg03_scheduled_source_write_commit_count": 2,
     "sg03_scheduled_overlap_blocked_source_count": 1,
     "sg03_posthoc_source_reselection_authorized": false,
-    "sg03_automatic_persistence_study_authorized": false
+    "sg03_automatic_persistence_study_authorized": false,
+    "sg03_pre_source_admission_completed": true,
+    "sg03_pre_source_role_contamination_eliminated": true,
+    "sg03_pre_source_replay_exact_source_count": 3,
+    "sg03_pre_source_keep_eligible_source_count": 1,
+    "sg03_pre_source_unresolved_source_count": 2,
+    "sg03_bounded_persistence_qualification_authorized": false
   },
   "thought_event_t1_contract": {
     "decision_protocol": "protocols/decisions/subject_vm_thought_event_t1_v1.json",
@@ -2290,7 +2296,7 @@
     "automatic_t30_intervention_authorized": false,
     "natural_selection_claim_authorized": false
   },
-  "next_implementation_stage": "RETHINK-SG03-source-ledger-commit-availability-or-SG04-addressing",
+  "next_implementation_stage": "RETHINK-SG03-cross-source-recurrence-support-or-SG04-addressing",
   "sg09_proposal_formation_contract": {
     "decision_protocol": "protocols/decisions/subject_vm_sg09_proposal_formation_v1.json",
     "target_registry": "protocols/targets/subject_vm_sg09_proposal_formation_targets_v1.json",
@@ -2387,6 +2393,30 @@
     ],
     "panel_outcome": "REVERT_REQUIRED",
     "posthoc_source_reselection_authorized": false,
+    "automatic_persistence_authorized": false,
+    "permanent_retention_authorized": false,
+    "natural_ecology_claim_authorized": false
+  },
+  "sg03_pre_source_admission_contract": {
+    "decision_protocol": "protocols/decisions/subject_vm_sg03_pre_source_admission_v1.json",
+    "schedule_registry": "studies/d1z_subject_vm_sg03_pre_source_admission_v1/schedule_registry.json",
+    "formal_assessment_fixture": "tests/fixtures/sg03_pre_source_admission.json",
+    "study_sha256": "2daf511eef3de11bf526b6bacfc774854e0714707d4b9108496dfc833321e2d5",
+    "assessment_sha256": "057e23e12b0110725df93dc5a0480ff9109f2f289bd863bd01974ceb316a2098",
+    "source_count": 3,
+    "admission_probe_count": 3,
+    "split_branch_count": 12,
+    "source_replay_exact_count": 3,
+    "pre_source_shared_exact_count": 3,
+    "qualified_sources": [
+      12401
+    ],
+    "unresolved_sources": [
+      12307,
+      12308
+    ],
+    "failed_sources": [],
+    "panel_outcome": "UNRESOLVED",
     "automatic_persistence_authorized": false,
     "permanent_retention_authorized": false,
     "natural_ecology_claim_authorized": false

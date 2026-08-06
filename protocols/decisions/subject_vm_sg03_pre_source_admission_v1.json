@@ -1,0 +1,37 @@
+{
+  "schema": "se-subject-vm-sg03-pre-source-admission-decision-v1",
+  "project_version": "0.193.0",
+  "task_title": "[MAIN-EXP] subject-vm: qualify treatment-free pre-source admission",
+  "integration_disposition": "promote",
+  "promotion_basis": [
+    "important-evidence",
+    "reusable-tooling"
+  ],
+  "validation_profile": "scoped",
+  "study_definition": "studies/d1z_subject_vm_sg03_pre_source_admission_v1/study.json",
+  "schedule_registry": "studies/d1z_subject_vm_sg03_pre_source_admission_v1/schedule_registry.json",
+  "formal_assessment_fixture": "tests/fixtures/sg03_pre_source_admission.json",
+  "study_sha256": "2daf511eef3de11bf526b6bacfc774854e0714707d4b9108496dfc833321e2d5",
+  "assessment_sha256": "057e23e12b0110725df93dc5a0480ff9109f2f289bd863bd01974ceb316a2098",
+  "panel_outcome": "UNRESOLVED",
+  "qualified_sources": [
+    12401
+  ],
+  "unresolved_sources": [
+    12307,
+    12308
+  ],
+  "failed_sources": [],
+  "interpretation": {
+    "pre_source_role_contamination_eliminated": true,
+    "source_replay_exact": true,
+    "cross_source_support_qualified": false,
+    "bounded_persistence_qualification_authorized": false,
+    "permanent_retention_authorized": false
+  },
+  "next_boundary": "Do not extend the 32-tick window from these outcomes. A new independent design must address cross-source recurrence/effect support without tuning to source ticks 34/10, or return to SG-04 addressing/generalization.",
+  "automatic_persistence_authorized": false,
+  "permanent_retention_authorized": false,
+  "natural_ecology_claim_authorized": false,
+  "decision_sha256": "0e6c3d26f95d9e90ecca5fa1e920a050912f36a9d56df7c838c7c39dff6b93d0"
+}
