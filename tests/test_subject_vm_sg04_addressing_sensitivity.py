@@ -60,7 +60,7 @@ def test_sg04_decision_and_epoch_do_not_authorize_top2_runtime() -> None:
     assert decision["multi_history_or_multi_head_authorized"] is False
     epoch = _json("protocols/epochs/subject_graph_vm_v1.json")
     assert epoch["status"] == (
-        "communication-receiver-c1-c2-qualified-emission-mapping-next"
+        "communication-sender-c3-qualified-causal-factorial-next"
     )
     contract = epoch["subject_vm_sg04_contract"]
     assert contract["top1_top2_structurally_robust_source_count"] == 0

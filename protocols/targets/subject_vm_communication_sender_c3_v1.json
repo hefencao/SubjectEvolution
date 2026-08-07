@@ -1,0 +1,64 @@
+{
+  "schema": "se-subject-vm-communication-sender-c3-target-v1",
+  "project_version": "0.193.0",
+  "status": "qualified-c3-role-neutral-subject-graph-signal-projection-and-physical-cost",
+  "seed_panel": [
+    15021,
+    15022,
+    15023,
+    15024,
+    15025,
+    15026
+  ],
+  "base_config": "configs/mvp_short_subject_vm_thought_event_t8_chain_dynamics.json",
+  "conditions": [
+    "thought-content-projection",
+    "zero-content-equal-cost",
+    "projection-disabled-legacy"
+  ],
+  "contract": {
+    "pairs_per_seed": 12,
+    "thought_recall_coordinate": 27,
+    "controlled_thought_value": 2.0,
+    "carrier_width": 3,
+    "carrier_coordinates_semantically_unowned": true,
+    "max_active_paths_per_sender": 1,
+    "output_clip": 2.0,
+    "active_path_cost_units": 2,
+    "energy_per_cost_unit": 7.8125e-06,
+    "cost_depends_on_content": false,
+    "public_environment_signal_field_changed": false,
+    "subject_vm_input_port_schema_changed": false,
+    "structured_ingress_enabled": false
+  },
+  "qualification_gates": {
+    "all_six_seeds_required": true,
+    "thought_event_recall_to_node_state_exact": true,
+    "node_state_to_carrier_exact": true,
+    "physical_pending_payload_exact": true,
+    "c1_neutral_receiver_carrier_exact": true,
+    "zero_content_equal_projection_cost": true,
+    "projection_disabled_extra_cost_zero": true,
+    "public_signal_plan_unchanged": true,
+    "projection_physical_energy_reconstructed": true,
+    "projection_structure_inherited": true,
+    "bounded_gate_mutation": true
+  },
+  "forbidden": {
+    "semantic_carrier_labels": true,
+    "communication_ecological_benefit_claim": true,
+    "language_claim": true,
+    "structured_ingress_or_st0": true,
+    "outcome_driven_cost_tuning": true
+  },
+  "communication_factorial_authorized_before_result": false,
+  "study": "studies/d1z_subject_vm_communication_sender_c3_v1/study.json",
+  "formal_assessment_fixture": "tests/fixtures/subject_vm_communication_sender_c3_v1.json",
+  "evidence_identity": {
+    "study_sha256": "5cdb8859838f0eeb43a6ac9a5d731edde9d00cda96559e6652bb88bc5c45f503",
+    "assessment_sha256": "0bd0f8cc506d88088dbc9d5a338b86895bb8951c889e56f97c5502e69876b3fe"
+  },
+  "communication_factorial_authorized_after_c3": true,
+  "next_stage": "C4 preregister causal communication factorial; do not claim ecological benefit before C4 evidence.",
+  "registry_sha256": "77d11d548bcb737bbe709d79bdb316f66246c5fc25bcb68bf0723844e0f7f69a"
+}

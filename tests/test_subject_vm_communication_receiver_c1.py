@@ -54,7 +54,7 @@ def test_receiver_target_and_decision_are_canonical() -> None:
 def test_epoch_freezes_receiver_seam_without_promoting_communication_factorial() -> None:
     epoch = _load("protocols/epochs/subject_graph_vm_v1.json")
     assert epoch["status"] == (
-        "communication-receiver-c1-c2-qualified-emission-mapping-next"
+        "communication-sender-c3-qualified-causal-factorial-next"
     )
     contract = epoch["subject_vm_communication_receiver_c1_contract"]
     assert contract["neutral_receiver_event_seam_qualified"] is True
@@ -73,4 +73,5 @@ def test_receiver_docs_keep_structural_transfer_as_future_adapter_only() -> None
     )
     assert "physical direct message → ReceivedSignalEventBatch → legacy 3-channel adapter" in arch
     assert "未来 ST-0/structured sensory ingress" in thought
-    assert "当前尚未实现 sender 侧 ThoughtEvent/node-state→carrier projection" in thought
+    assert "COMM-C3 已在统一 Subject Graph 节点上增加" in thought
+    assert "未来 ST-0/structured sensory ingress" in thought

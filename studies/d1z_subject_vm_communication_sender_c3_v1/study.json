@@ -1,0 +1,16 @@
+{
+  "schema": "se-study-definition-v1",
+  "study_id": "d1z_subject_vm_communication_sender_c3_v1",
+  "title": "Subject VM C3 role-neutral signal sender projection qualification",
+  "status": "formal-controlled-mechanism-prerequisite",
+  "scientific_stage": "communication-sender-c3-projection-and-cost",
+  "integration_disposition": "hold",
+  "validation_profile": "integration",
+  "authorization": {
+    "seed_count": 6,
+    "pairs_per_seed": 12,
+    "communication_factorial": false,
+    "structured_ingress": false,
+    "language_claim": false
+  }
+}

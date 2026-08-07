@@ -1,0 +1,156 @@
+{
+  "schema": "se-subject-vm-communication-sender-c3-assessment-v1",
+  "project_version": "0.193.0",
+  "passed": true,
+  "status": "qualified-c3-role-neutral-subject-graph-signal-projection-and-physical-cost",
+  "study_sha256": "5cdb8859838f0eeb43a6ac9a5d731edde9d00cda96559e6652bb88bc5c45f503",
+  "seed_count": 6,
+  "passed_seed_count": 6,
+  "pairs_per_seed": 12,
+  "physical_cost_contract": {
+    "active_path_cost_units": 2,
+    "energy_per_cost_unit": 7.8125e-06,
+    "cost_content_independent": true,
+    "energy_reconstruction_exact": true
+  },
+  "transport_contract": {
+    "thought_event_recall_to_node_state_exact": true,
+    "node_state_to_carrier_exact": true,
+    "physical_pending_payload_exact": true,
+    "c1_neutral_receiver_carrier_exact": true,
+    "public_signal_field_unchanged": true
+  },
+  "evolution_contract": {
+    "structure_inherited": true,
+    "bounded_gate_mutation": true,
+    "carrier_port_semantics_preassigned": false
+  },
+  "per_seed": [
+    {
+      "seed": 15021,
+      "passed": true,
+      "gates": {
+        "root_recall_exact": true,
+        "node_content_exact": true,
+        "projection_exact": true,
+        "pending_transport_payload_exact": true,
+        "receiver_neutral_carrier_exact": true,
+        "zero_content_equal_cost": true,
+        "zero_content_projection_exact": true,
+        "disabled_projection_zero_extra_cost": true,
+        "public_signal_plan_unchanged": true,
+        "physical_energy_reconstructed": true,
+        "projection_structure_inherited": true,
+        "projection_gate_mutation_bounded": true
+      }
+    },
+    {
+      "seed": 15022,
+      "passed": true,
+      "gates": {
+        "root_recall_exact": true,
+        "node_content_exact": true,
+        "projection_exact": true,
+        "pending_transport_payload_exact": true,
+        "receiver_neutral_carrier_exact": true,
+        "zero_content_equal_cost": true,
+        "zero_content_projection_exact": true,
+        "disabled_projection_zero_extra_cost": true,
+        "public_signal_plan_unchanged": true,
+        "physical_energy_reconstructed": true,
+        "projection_structure_inherited": true,
+        "projection_gate_mutation_bounded": true
+      }
+    },
+    {
+      "seed": 15023,
+      "passed": true,
+      "gates": {
+        "root_recall_exact": true,
+        "node_content_exact": true,
+        "projection_exact": true,
+        "pending_transport_payload_exact": true,
+        "receiver_neutral_carrier_exact": true,
+        "zero_content_equal_cost": true,
+        "zero_content_projection_exact": true,
+        "disabled_projection_zero_extra_cost": true,
+        "public_signal_plan_unchanged": true,
+        "physical_energy_reconstructed": true,
+        "projection_structure_inherited": true,
+        "projection_gate_mutation_bounded": true
+      }
+    },
+    {
+      "seed": 15024,
+      "passed": true,
+      "gates": {
+        "root_recall_exact": true,
+        "node_content_exact": true,
+        "projection_exact": true,
+        "pending_transport_payload_exact": true,
+        "receiver_neutral_carrier_exact": true,
+        "zero_content_equal_cost": true,
+        "zero_content_projection_exact": true,
+        "disabled_projection_zero_extra_cost": true,
+        "public_signal_plan_unchanged": true,
+        "physical_energy_reconstructed": true,
+        "projection_structure_inherited": true,
+        "projection_gate_mutation_bounded": true
+      }
+    },
+    {
+      "seed": 15025,
+      "passed": true,
+      "gates": {
+        "root_recall_exact": true,
+        "node_content_exact": true,
+        "projection_exact": true,
+        "pending_transport_payload_exact": true,
+        "receiver_neutral_carrier_exact": true,
+        "zero_content_equal_cost": true,
+        "zero_content_projection_exact": true,
+        "disabled_projection_zero_extra_cost": true,
+        "public_signal_plan_unchanged": true,
+        "physical_energy_reconstructed": true,
+        "projection_structure_inherited": true,
+        "projection_gate_mutation_bounded": true
+      }
+    },
+    {
+      "seed": 15026,
+      "passed": true,
+      "gates": {
+        "root_recall_exact": true,
+        "node_content_exact": true,
+        "projection_exact": true,
+        "pending_transport_payload_exact": true,
+        "receiver_neutral_carrier_exact": true,
+        "zero_content_equal_cost": true,
+        "zero_content_projection_exact": true,
+        "disabled_projection_zero_extra_cost": true,
+        "public_signal_plan_unchanged": true,
+        "physical_energy_reconstructed": true,
+        "projection_structure_inherited": true,
+        "projection_gate_mutation_bounded": true
+      }
+    }
+  ],
+  "authorized_claims": [
+    "Subject Graph node state reached through the ordinary ThoughtEvent recall path can drive a bounded role-neutral direct SignalEvent carrier projection",
+    "projection structure is heritable and its gate admits bounded deterministic mutation",
+    "projection physical cost is reconstructable and independent of carrier content under the controlled panel",
+    "the existing public three-channel environmental signal plan remains unchanged"
+  ],
+  "forbidden_claims": [
+    "communication improves ecological performance",
+    "carrier coordinates have designer semantics or constitute language",
+    "structured sensory ingress or ST-0 is implemented",
+    "sender projection is optimized, selected, or naturally useful",
+    "communication factorial is qualified"
+  ],
+  "communication_factorial_authorized": true,
+  "structured_ingress_authorized": false,
+  "language_claim_authorized": false,
+  "next_stage": "C4 preregister a communication factorial separating internal thought continuity, sender projection, transport and receiver availability.",
+  "assessment_sha256": "0bd0f8cc506d88088dbc9d5a338b86895bb8951c889e56f97c5502e69876b3fe"
+}

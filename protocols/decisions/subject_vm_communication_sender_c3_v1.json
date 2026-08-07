@@ -1,0 +1,36 @@
+{
+  "schema": "se-subject-vm-communication-sender-c3-decision-v1",
+  "project_version": "0.193.0",
+  "status": "qualified-c3-role-neutral-subject-graph-signal-projection-and-physical-cost",
+  "integration_disposition": "promote",
+  "promotion_basis": [
+    "reusable-tooling",
+    "important-prerequisite-evidence"
+  ],
+  "validation_profile": "integration",
+  "target_registry": "protocols/targets/subject_vm_communication_sender_c3_v1.json",
+  "formal_assessment_fixture": "tests/fixtures/subject_vm_communication_sender_c3_v1.json",
+  "study_sha256": "5cdb8859838f0eeb43a6ac9a5d731edde9d00cda96559e6652bb88bc5c45f503",
+  "assessment_sha256": "0bd0f8cc506d88088dbc9d5a338b86895bb8951c889e56f97c5502e69876b3fe",
+  "passed": true,
+  "qualified": {
+    "role_neutral_sender_projection": true,
+    "thought_event_recall_to_physical_carrier": true,
+    "content_independent_projection_cost": true,
+    "projection_structure_inheritance": true,
+    "bounded_projection_gate_mutation": true,
+    "c1_receiver_transport_bridge": true,
+    "public_environment_signal_field_unchanged": true
+  },
+  "not_qualified": {
+    "communication_ecological_benefit": true,
+    "language": true,
+    "structured_ingress_or_st0": true,
+    "semantic_carrier_coordinates": true,
+    "evolved_sender_receiver_protocol": true,
+    "natural_selection_for_communication": true
+  },
+  "communication_factorial_authorized": true,
+  "next_boundary": "C4 causal communication factorial separating sender content, transport and receiver availability.",
+  "decision_sha256": "6d69571f107c507aee275bd2d8946ee40d172bd0972b96925ecd1b08fd2a940d"
+}

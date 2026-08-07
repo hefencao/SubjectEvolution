@@ -1,7 +1,7 @@
 {
   "schema": "se-subject-graph-vm-contract-v1",
   "contract_id": "partitioned-subject-graph-vm-v1",
-  "status": "communication-receiver-c1-c2-qualified-emission-mapping-next",
+  "status": "communication-sender-c3-qualified-causal-factorial-next",
   "project_version": "0.193.0",
   "principle": "The runtime may prescribe a general cognitive architecture and causal phase order, but must not prescribe concrete cognitive contents, subjective valence, social concepts or role conclusions.",
   "graph_model": {
@@ -82,7 +82,7 @@
     "d1x_d1y": "rejected-as-primary-subject-model-retained-as-fixed-cognition-baseline",
     "trust_group_graph": "legacy-observational-structure-not-subject-vm"
   },
-  "current_stage": "communication-receiver-c1-c2-qualified-emission-mapping-next",
+  "current_stage": "communication-sender-c3-qualified-causal-factorial-next",
   "stage_2_contract": {
     "decision_file": "protocols/decisions/subject_graph_vm_activation_v1.json",
     "input_port_schema": "objective-entity-input-ports-v1",
@@ -1019,9 +1019,9 @@
     "next_project_boundary": "evolve-subject-unified-thought-event-chain-substrate"
   },
   "thought_event_language_design_contract": {
-    "status": "communication-receiver-c1-c2-qualified-emission-mapping-next",
+    "status": "communication-sender-c3-qualified-causal-factorial-next",
     "authoritative_document": "docs/THOUGHT_EVENT_LANGUAGE_COGNITION.md",
-    "next_implementation_stage": "EVOLVE-SUBJECT-C3-bounded-signal-emission-projection-and-cost",
+    "next_implementation_stage": "MAIN-EXP-C4-causal-communication-factorial",
     "single_thought_representation": true,
     "short_and_long_memory_differ_only_by_lifecycle_index_cost": true,
     "rethink_action_authorized": false,
@@ -1418,8 +1418,12 @@
     "communication_neutral_receiver_event_seam_qualified": true,
     "communication_legacy_three_channel_adapter_qualified": true,
     "communication_subject_graph_emission_mapping_qualified": false,
-    "communication_factorial_authorized": false,
-    "structured_sensory_ingress_authorized": false
+    "communication_factorial_authorized": true,
+    "structured_sensory_ingress_authorized": false,
+    "communication_receiver_c1_c2_qualified": true,
+    "communication_sender_c3_completed": true,
+    "communication_sender_c3_qualified": true,
+    "language_claim_authorized": false
   },
   "thought_event_t1_contract": {
     "decision_protocol": "protocols/decisions/subject_vm_thought_event_t1_v1.json",
@@ -2695,5 +2699,29 @@
     "assessment_sha256": "bf472e5f12b54d6a034abff9cb18661a4b202e08815ed4258df0fff94eb8185b",
     "target_registry_sha256": "90865686558b1b982fc01af4a43a3f3ba9520587c2ab18d63f52589f92ff94a7",
     "decision_sha256": "4a4dd961b84ac4332aa08c54bdc229925c31ab6608e40f60bc6a7e43102a1a64"
+  },
+  "subject_vm_communication_sender_c3_contract": {
+    "decision_protocol": "protocols/decisions/subject_vm_communication_sender_c3_v1.json",
+    "formal_assessment_fixture": "tests/fixtures/subject_vm_communication_sender_c3_v1.json",
+    "seed_count": 6,
+    "pairs_per_seed": 12,
+    "carrier_width": 3,
+    "carrier_coordinates_semantically_unowned": true,
+    "active_path_cost_units": 2,
+    "energy_per_cost_unit": 7.8125e-06,
+    "cost_content_independent": true,
+    "thought_event_recall_to_node_state_exact": true,
+    "node_state_to_carrier_exact": true,
+    "c1_neutral_receiver_exact": true,
+    "public_environment_signal_field_changed": false,
+    "subject_vm_input_port_schema_changed": false,
+    "projection_structure_inherited": true,
+    "bounded_gate_mutation": true,
+    "communication_factorial_authorized": true,
+    "communication_ecological_benefit_qualified": false,
+    "structured_ingress_authorized": false,
+    "language_claim_authorized": false,
+    "study_sha256": "5cdb8859838f0eeb43a6ac9a5d731edde9d00cda96559e6652bb88bc5c45f503",
+    "assessment_sha256": "0bd0f8cc506d88088dbc9d5a338b86895bb8951c889e56f97c5502e69876b3fe"
   }
 }
