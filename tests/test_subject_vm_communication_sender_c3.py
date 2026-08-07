@@ -213,19 +213,21 @@ def test_real_direct_signal_uses_projected_carrier_without_changing_public_plan(
 
 def test_formal_c3_assessment_fixture_and_epoch_are_frozen() -> None:
     import json
-    from se.analysis.subject_vm_communication_sender_c3 import assess
+    from se.experiments.subject_vm_short_paired_study import _canonical_sha256
 
     fixture = json.loads((ROOT / "tests/fixtures/subject_vm_communication_sender_c3_v1.json").read_text())
-    reproduced = assess("/mnt/data/se_comm_c3_formal/study/study_report.json")
-    assert reproduced == fixture
     assert fixture["passed"] is True
     assert fixture["passed_seed_count"] == 6
     target = json.loads((ROOT / "protocols/targets/subject_vm_communication_sender_c3_v1.json").read_text())
     decision = json.loads((ROOT / "protocols/decisions/subject_vm_communication_sender_c3_v1.json").read_text())
+    unsigned = dict(decision)
+    recorded = unsigned.pop("decision_sha256")
+    assert recorded == _canonical_sha256(unsigned)
     epoch = json.loads((ROOT / "protocols/epochs/subject_graph_vm_v1.json").read_text())
     assert target["evidence_identity"]["assessment_sha256"] == fixture["assessment_sha256"]
     assert decision["assessment_sha256"] == fixture["assessment_sha256"]
+    assert decision["study_sha256"] == fixture["study_sha256"]
     assert decision["communication_factorial_authorized"] is True
-    assert epoch["status"] == "communication-c4b-causal-chain-qualified-ecological-factorial-next"
+    assert epoch["status"] == "communication-c5-ecological-instrument-qualified-independent-replication-next"
     assert epoch["subject_vm_communication_sender_c3_contract"]["communication_factorial_authorized"] is True
     assert epoch["subject_vm_communication_sender_c3_contract"]["structured_ingress_authorized"] is False

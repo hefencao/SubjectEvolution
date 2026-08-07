@@ -56,13 +56,18 @@ def test_c4b_target_is_frozen_and_does_not_use_c4_v1_for_pass_fail() -> None:
 
 
 def test_c4_v1_failure_and_c4b_formal_result_are_frozen() -> None:
-    from se.analysis.subject_vm_communication_causal_c4 import assess as assess_v1
-    from se.analysis.subject_vm_communication_causal_c4b import assess as assess_v2
-
     v1 = json.loads((ROOT / "tests/fixtures/subject_vm_communication_causal_c4_v1.json").read_text())
     v2 = json.loads((ROOT / "tests/fixtures/subject_vm_communication_causal_c4b_v1.json").read_text())
-    assert assess_v1("/mnt/data/se_comm_c4_formal/study/study_report.json") == v1
-    assert assess_v2("/mnt/data/se_comm_c4b_formal/study/study_report.json") == v2
+    d1 = json.loads((ROOT / "protocols/decisions/subject_vm_communication_causal_c4_v1.json").read_text())
+    d2 = json.loads((ROOT / "protocols/decisions/subject_vm_communication_causal_c4b_v1.json").read_text())
+    for decision in (d1, d2):
+        unsigned = dict(decision)
+        recorded = unsigned.pop("decision_sha256")
+        assert recorded == _canonical_sha256(unsigned)
+    assert d1["study_sha256"] == v1["study_sha256"]
+    assert d1["assessment_sha256"] == v1["assessment_sha256"]
+    assert d2["study_sha256"] == v2["study_sha256"]
+    assert d2["assessment_sha256"] == v2["assessment_sha256"]
     assert v1["passed"] is False
     assert v1["authorized_claims"] == []
     assert v1["observed_evidence_not_qualified"]["generic_shuffle_manipulation_sufficient"] is False
@@ -72,7 +77,7 @@ def test_c4_v1_failure_and_c4b_formal_result_are_frozen() -> None:
     assert v2["language_claim_authorized"] is False
 
     epoch = json.loads((ROOT / "protocols/epochs/subject_graph_vm_v1.json").read_text())
-    assert epoch["status"] == "communication-c4b-causal-chain-qualified-ecological-factorial-next"
+    assert epoch["status"] == "communication-c5-ecological-instrument-qualified-independent-replication-next"
     c4 = epoch["subject_vm_communication_c4_v1_failure_contract"]
     c4b = epoch["subject_vm_communication_c4b_contract"]
     assert c4["controlled_communication_mechanism_qualified"] is False

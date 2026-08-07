@@ -2,11 +2,11 @@
 版本：**0.193.0**
 ## 当前迭代身份
 - 当前 main 版本：**`0.193.0`**
-- 进度类型：**`[MAIN-EXP]` COMM-C4/C4b causal communication chain**
-- Git 标题：**`[MAIN-EXP] communication: qualify complete causal sender-to-receiver action chain`**
-- 集成处置：**`PROMOTE`**（C4 v1失败作为 manipulation evidence保留；C4b资格化完整受控通信因果链，不晋升生态收益、语言或ST-0）
+- 进度类型：**`[MAIN-EXP]` COMM-C5 ecological bridge qualified / C5R replication preregistered**
+- Git 标题：**`[MAIN-EXP] communication: freeze C5 ecological bridge and preregister independent replication`**
+- 集成处置：**`PROMOTE`**（C5固定C4b instrument生态桥资格；C5R仅预注册新seed复制，不晋升evolved communication、语言、fitness或ST-0）
 - 验证等级：**`INTEGRATION`**；不运行新的大规模长tick面板
-- 当前边界：**COMM-C1/C2 receiver seam、C3 sender projection与C4b完整 ThoughtEvent→SignalEvent→receiver real-action 因果链已资格；下一阶段是C5生态communication off/on factorial设计，较大/较长面板默认本地执行**
+- 当前边界：**COMM-C5在真实256-founder周转中资格：72/72 branch有效、support最低12、6/6 source注册receiver consequence通过；下一阶段C5R新seed `15201～15206` 独立复制，固定instrument仍不是演化通信**
 
 ## 类型化任务进度树
 ```text
@@ -58,7 +58,7 @@ SubjectEvolution
 │   ├── [DONE-PREREQUISITE] COMM-C3 role-neutral Subject Graph sender projection + content-independent physical cost
 │   ├── [DONE-NOT-QUALIFIED] COMM-C4 v1 generic shuffle control；asymmetric shuffle=0.8333，manipulation不足
 │   ├── [DONE-PREREQUISITE] COMM-C4b完整因果通信链；balanced opposite/zero/transport/receiver/no-direct controls通过
-│   ├── [NEXT] C5生态communication off/on factorial；较大/较长面板默认本地执行
+│   ├── [DONE] COMM-C5固定instrument生态桥；72/72 branch有效、support最低12；[NEXT] C5R新seed独立复制，本地执行
 │   └── [PARKED] delayed-two-cue composition 行为资格；与communication保持正交
 ├── [ENGINEERING] 运行时、工具、测试与打包
 │   ├── [DONE] 完整 masked action probability 的 study-only 只读重建

@@ -1,7 +1,7 @@
 {
   "schema": "se-subject-graph-vm-contract-v1",
   "contract_id": "partitioned-subject-graph-vm-v1",
-  "status": "communication-c4b-causal-chain-qualified-ecological-factorial-next",
+  "status": "communication-c5-ecological-instrument-qualified-independent-replication-next",
   "project_version": "0.193.0",
   "principle": "The runtime may prescribe a general cognitive architecture and causal phase order, but must not prescribe concrete cognitive contents, subjective valence, social concepts or role conclusions.",
   "graph_model": {
@@ -82,7 +82,7 @@
     "d1x_d1y": "rejected-as-primary-subject-model-retained-as-fixed-cognition-baseline",
     "trust_group_graph": "legacy-observational-structure-not-subject-vm"
   },
-  "current_stage": "communication-c4b-causal-chain-qualified-ecological-factorial-next",
+  "current_stage": "communication-c5-ecological-instrument-qualified-independent-replication-next",
   "stage_2_contract": {
     "decision_file": "protocols/decisions/subject_graph_vm_activation_v1.json",
     "input_port_schema": "objective-entity-input-ports-v1",
@@ -1019,9 +1019,9 @@
     "next_project_boundary": "evolve-subject-unified-thought-event-chain-substrate"
   },
   "thought_event_language_design_contract": {
-    "status": "communication-c4b-causal-chain-qualified-ecological-factorial-next",
+    "status": "communication-c5-ecological-instrument-qualified-independent-replication-next",
     "authoritative_document": "docs/THOUGHT_EVENT_LANGUAGE_COGNITION.md",
-    "next_implementation_stage": "MAIN-EXP-C5-ecological-communication-factorial-design-and-local-execution",
+    "next_implementation_stage": "MAIN-EXP-C5R-independent-fixed-instrument-ecological-replication-local-run",
     "single_thought_representation": true,
     "short_and_long_memory_differ_only_by_lifecycle_index_cost": true,
     "rethink_action_authorized": false,
@@ -2761,5 +2761,35 @@
     "communication_ecological_benefit_qualified": false,
     "language_claim_authorized": false,
     "structured_sensory_ingress_authorized": false
+  },
+  "subject_vm_communication_c5_contract": {
+    "target_registry": "protocols/targets/subject_vm_communication_ecological_c5_v1.json",
+    "decision_protocol": "protocols/decisions/subject_vm_communication_ecological_c5_v1.json",
+    "formal_assessment_fixture": "tests/fixtures/subject_vm_communication_ecological_c5_v1.json",
+    "study_sha256": "15c465dede4bbb1608fb6a177057601de70d8c7f9fec489c906427f9513a6b69",
+    "assessment_sha256": "d785facf27a633cb455b6b35eca4504e9ddb8ede85337e17ddb3fe4f6b050937",
+    "target_registry_sha256": "960d4471b4addc0f95b8afc88aa2c13892732067b64823341a48547d5e6a57f6",
+    "decision_sha256": "24a9fa5abaeeadacf228b7d662b07516b9f46f9ed603eec47c9e902b5e431cde",
+    "source_count": 6,
+    "branch_count": 72,
+    "observed_minimum_common_pair_support": 12,
+    "reactive_ready_branch_count": 36,
+    "asymmetric_ready_branch_count": 36,
+    "fixed_instrument_ecological_bridge_qualified": true,
+    "evolved_communication_claim_authorized": false,
+    "fitness_or_natural_selection_claim_authorized": false,
+    "language_claim_authorized": false,
+    "structured_sensory_ingress_authorized": false,
+    "independent_replication_target": "protocols/targets/subject_vm_communication_ecological_c5_replication_v1.json",
+    "independent_replication_target_registry_sha256": "75ff4767e493e6b2b2d7eac723ec91bfb0892ae6b8353786b98f07c1b2d5225f",
+    "independent_replication_seed_panel": [
+      15201,
+      15202,
+      15203,
+      15204,
+      15205,
+      15206
+    ],
+    "independent_replication_result_available": false
   }
 }
