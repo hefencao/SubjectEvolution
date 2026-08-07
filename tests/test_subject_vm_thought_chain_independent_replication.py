@@ -70,7 +70,7 @@ def test_independent_replication_decision_matches_formal_fixture() -> None:
 def test_epoch_advances_to_signal_mapping_without_broadening_claim() -> None:
     epoch = _load("protocols/epochs/subject_graph_vm_v1.json")
     expected = (
-        "communication-c5-ecological-instrument-qualified-independent-replication-next"
+        "communication-c6b-role-neutral-runtime-qualified-c5r-and-target-selection-pending"
     )
     assert epoch["status"] == expected
     assert epoch["current_stage"] == expected
@@ -81,7 +81,7 @@ def test_epoch_advances_to_signal_mapping_without_broadening_claim() -> None:
     assert design["independent_replication_qualified"] is True
     assert design["communication_interface_signal_event_mapping_qualified"] is True
     assert design["next_implementation_stage"] == (
-        "MAIN-EXP-C5R-independent-fixed-instrument-ecological-replication-local-run"
+        "EVOLVE-SUBJECT-C7-subject-owned-receiver-target-selection-plus-MAIN-EXP-C5R-user-local"
     )
     contract = epoch["subject_vm_thought_chain_independent_replication_contract"]
     assert contract["formal_result_available"] is True

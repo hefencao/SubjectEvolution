@@ -2,11 +2,11 @@
 版本：**0.193.0**
 ## 当前迭代身份
 - 当前 main 版本：**`0.193.0`**
-- 进度类型：**`[MAIN-EXP]` COMM-C5 ecological bridge qualified / C5R replication preregistered**
-- Git 标题：**`[MAIN-EXP] communication: freeze C5 ecological bridge and preregister independent replication`**
-- 集成处置：**`PROMOTE`**（C5固定C4b instrument生态桥资格；C5R仅预注册新seed复制，不晋升evolved communication、语言、fitness或ST-0）
+- 进度类型：**`[EVOLVE-SUBJECT]` COMM-C6b role-neutral direct runtime qualified / C5R + subject-owned target selection pending**
+- Git 标题：**`[EVOLVE-SUBJECT] communication: isolate role-neutral direct runtime and target ownership`**
+- 集成处置：**`PROMOTE`**（C6b仅资格化默认关闭的role-neutral direct-only runtime；C5R仍本地待跑，target selection仍非subject-owned）
 - 验证等级：**`INTEGRATION`**；不运行新的大规模长tick面板
-- 当前边界：**COMM-C5在真实256-founder周转中资格：72/72 branch有效、support最低12、6/6 source注册receiver consequence通过；下一阶段C5R新seed `15201～15206` 独立复制，固定instrument仍不是演化通信**
+- 当前边界：**C6a低幅carrier因物理接收不完整而0/6未资格；C6b用C3已资格carrier=2.0与新seed `15311～15316` 达6/6，已隔离公共语义广播与legacy policy direct语义；receiver target仍固定为`partners[:,0]`，C5R `15201～15206`仍待本地复制**
 
 ## 类型化任务进度树
 ```text
@@ -54,11 +54,11 @@ SubjectEvolution
 │   ├── [DONE-NOT-QUALIFIED] 128-founder 1920面板；机制门通过但共同support最低6<8
 │   ├── [DONE-SCALE] paired 256-founder / 16×16规模修复；support最低12，仅资格化底物
 │   ├── [DONE-REPLICATED] 新seed `14301～14306` 256-founder独立复现；support最低12，四block与因果有效性全部通过
-│   ├── [DONE-PREREQUISITE] COMM-C1/C2 neutral receiver-event seam + legacy 3-channel adapter
-│   ├── [DONE-PREREQUISITE] COMM-C3 role-neutral Subject Graph sender projection + content-independent physical cost
-│   ├── [DONE-NOT-QUALIFIED] COMM-C4 v1 generic shuffle control；asymmetric shuffle=0.8333，manipulation不足
-│   ├── [DONE-PREREQUISITE] COMM-C4b完整因果通信链；balanced opposite/zero/transport/receiver/no-direct controls通过
-│   ├── [DONE] COMM-C5固定instrument生态桥；72/72 branch有效、support最低12；[NEXT] C5R新seed独立复制，本地执行
+│   ├── [DONE-PREREQUISITE] COMM-C1～C3：neutral receiver seam、legacy adapter、role-neutral Subject Graph sender projection与content-independent cost
+│   ├── [DONE] COMM-C4/C4b：generic shuffle未资格；balanced-opposite版完整因果通信链资格
+│   ├── [DONE] COMM-C5固定instrument生态桥；72/72 branch有效、support最低12；C5R新seed独立复制仍由本地执行
+│   ├── [DONE-NOT-QUALIFIED] COMM-C6a role-neutral direct-only前置；语义隔离/成本通过，但低幅carrier物理接收不完整，0/6
+│   ├── [DONE-PREREQUISITE] COMM-C6b新seed `15311～15316` 6/6；public语义广播与legacy policy direct语义已隔离；target selection仍固定first partner
 │   └── [PARKED] delayed-two-cue composition 行为资格；与communication保持正交
 ├── [ENGINEERING] 运行时、工具、测试与打包
 │   ├── [DONE] 完整 masked action probability 的 study-only 只读重建

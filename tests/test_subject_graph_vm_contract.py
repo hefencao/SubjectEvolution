@@ -13,7 +13,7 @@ def _load(relative: str) -> dict:
 def test_subject_graph_vm_contract_freezes_partitioned_unified_graph() -> None:
     contract = _load("protocols/epochs/subject_graph_vm_v1.json")
     assert contract["status"] == (
-        "communication-c5-ecological-instrument-qualified-independent-replication-next"
+        "communication-c6b-role-neutral-runtime-qualified-c5r-and-target-selection-pending"
     )
     assert contract["graph_model"]["identity"] == "one-unified-node-edge-identity-space"
     assert contract["graph_model"]["initial_regions"] == [
@@ -27,7 +27,7 @@ def test_subject_graph_vm_contract_freezes_partitioned_unified_graph() -> None:
     assert contract["routing"]["unassigned_credit_allowed"] is True
     assert contract["implementation_stages"][1]["name"] == "inert-schema-storage"
     assert contract["current_stage"] == (
-        "communication-c5-ecological-instrument-qualified-independent-replication-next"
+        "communication-c6b-role-neutral-runtime-qualified-c5r-and-target-selection-pending"
     )
     design = contract["thought_event_language_design_contract"]
     assert design["sg04_addressing_sensitivity_completed"] is True
@@ -36,13 +36,13 @@ def test_subject_graph_vm_contract_freezes_partitioned_unified_graph() -> None:
     assert design["sg04_top1_top2_structurally_robust_source_count"] == 0
     assert design["sg04_runtime_addressing_change_authorized"] is False
     assert design["status"] == (
-        "communication-c5-ecological-instrument-qualified-independent-replication-next"
+        "communication-c6b-role-neutral-runtime-qualified-c5r-and-target-selection-pending"
     )
     assert design["thought_chain_action_prerequisite_completed"] is True
     assert design["thought_chain_action_prerequisite_qualified"] is True
     assert design["long_horizon_thought_chain_effectiveness_authorized"] is True
     assert design["next_implementation_stage"] == (
-        "MAIN-EXP-C5R-independent-fixed-instrument-ecological-replication-local-run"
+        "EVOLVE-SUBJECT-C7-subject-owned-receiver-target-selection-plus-MAIN-EXP-C5R-user-local"
     )
     assert design["thought_chain_p4c_ecological_causal_validity_qualified"] is True
     assert design["long_horizon_ecological_integration_qualified"] is True

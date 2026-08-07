@@ -33,7 +33,7 @@ def test_epoch_contract_marks_t1_through_sg03_natural_reencounter_boundary() -> 
     )
     assert epoch["project_version"] == "0.193.0"
     assert epoch["current_stage"] == (
-        "communication-c5-ecological-instrument-qualified-independent-replication-next"
+        "communication-c6b-role-neutral-runtime-qualified-c5r-and-target-selection-pending"
     )
     assert epoch["thought_event_t1_contract"]["forward_recall"] is False
     design = epoch["thought_event_language_design_contract"]
@@ -183,7 +183,7 @@ def test_epoch_contract_marks_t1_through_sg03_natural_reencounter_boundary() -> 
     assert design["sg03_permanent_retention_authorized"] is False
     assert design["t30_automatic_intervention_authorized"] is False
     assert design["next_implementation_stage"] == (
-        "MAIN-EXP-C5R-independent-fixed-instrument-ecological-replication-local-run"
+        "EVOLVE-SUBJECT-C7-subject-owned-receiver-target-selection-plus-MAIN-EXP-C5R-user-local"
     )
 
 

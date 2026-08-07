@@ -1,7 +1,7 @@
 {
   "schema": "se-subject-graph-vm-contract-v1",
   "contract_id": "partitioned-subject-graph-vm-v1",
-  "status": "communication-c5-ecological-instrument-qualified-independent-replication-next",
+  "status": "communication-c6b-role-neutral-runtime-qualified-c5r-and-target-selection-pending",
   "project_version": "0.193.0",
   "principle": "The runtime may prescribe a general cognitive architecture and causal phase order, but must not prescribe concrete cognitive contents, subjective valence, social concepts or role conclusions.",
   "graph_model": {
@@ -82,7 +82,7 @@
     "d1x_d1y": "rejected-as-primary-subject-model-retained-as-fixed-cognition-baseline",
     "trust_group_graph": "legacy-observational-structure-not-subject-vm"
   },
-  "current_stage": "communication-c5-ecological-instrument-qualified-independent-replication-next",
+  "current_stage": "communication-c6b-role-neutral-runtime-qualified-c5r-and-target-selection-pending",
   "stage_2_contract": {
     "decision_file": "protocols/decisions/subject_graph_vm_activation_v1.json",
     "input_port_schema": "objective-entity-input-ports-v1",
@@ -1019,9 +1019,9 @@
     "next_project_boundary": "evolve-subject-unified-thought-event-chain-substrate"
   },
   "thought_event_language_design_contract": {
-    "status": "communication-c5-ecological-instrument-qualified-independent-replication-next",
+    "status": "communication-c6b-role-neutral-runtime-qualified-c5r-and-target-selection-pending",
     "authoritative_document": "docs/THOUGHT_EVENT_LANGUAGE_COGNITION.md",
-    "next_implementation_stage": "MAIN-EXP-C5R-independent-fixed-instrument-ecological-replication-local-run",
+    "next_implementation_stage": "EVOLVE-SUBJECT-C7-subject-owned-receiver-target-selection-plus-MAIN-EXP-C5R-user-local",
     "single_thought_representation": true,
     "short_and_long_memory_differ_only_by_lifecycle_index_cost": true,
     "rethink_action_authorized": false,
@@ -1425,7 +1425,10 @@
     "communication_sender_c3_qualified": true,
     "language_claim_authorized": false,
     "communication_causal_chain_qualified": true,
-    "communication_ecological_benefit_qualified": false
+    "communication_ecological_benefit_qualified": false,
+    "communication_role_neutral_direct_runtime_qualified": true,
+    "communication_receiver_target_selection_subject_owned": false,
+    "communication_evolved_behavior_claim_authorized": false
   },
   "thought_event_t1_contract": {
     "decision_protocol": "protocols/decisions/subject_vm_thought_event_t1_v1.json",
@@ -2791,5 +2794,37 @@
       15206
     ],
     "independent_replication_result_available": false
+  },
+  "subject_vm_communication_c6_contract": {
+    "c6a_target_registry": "protocols/targets/subject_vm_communication_role_neutral_c6_v1.json",
+    "c6a_decision_protocol": "protocols/decisions/subject_vm_communication_role_neutral_c6_v1.json",
+    "c6a_assessment_fixture": "tests/fixtures/subject_vm_communication_role_neutral_c6_v1.json",
+    "c6a_target_registry_sha256": "07dea7e40c066a3cc8a36efdc0f032852ae942e09ee274e0bad9635b55465acd",
+    "c6a_decision_sha256": "fe62ad4fae5e1fbd3a83220a832da19409b237d33eee75ed9ce6be5290307a5b",
+    "c6a_assessment_sha256": "703327c0df6fd931c053be4ff35ec253be2b52d7f61d3c634dc6acab7604ddb3",
+    "c6a_passed_seed_count": 0,
+    "c6a_failure_is_physical_detection_incomplete": true,
+    "c6a_receiver_physics_changed_after_result": false,
+    "c6b_target_registry": "protocols/targets/subject_vm_communication_role_neutral_c6b_v1.json",
+    "c6b_decision_protocol": "protocols/decisions/subject_vm_communication_role_neutral_c6b_v1.json",
+    "c6b_assessment_fixture": "tests/fixtures/subject_vm_communication_role_neutral_c6b_v1.json",
+    "c6b_target_registry_sha256": "17b2a26a84ff351371ffff6fe628576cd815f56ee8dc710304b92b8607bc3596",
+    "c6b_decision_sha256": "d1e004978ac6b6919045e8eb24abfacbb08d5a06bf4db072b732c689577a03b0",
+    "c6b_study_sha256": "223c59223a4196ad80de4911dc31ba9dd296a5c8391d0a260e12256955f3ca28",
+    "c6b_assessment_sha256": "e4351d16b2e1447bb0519f5d286bd94a46913c6023294d9a87b4e0753ebbdc4d",
+    "c6b_seed_count": 6,
+    "c6b_passed_seed_count": 6,
+    "c6b_role_neutral_direct_runtime_qualified": true,
+    "public_designer_semantic_signal_side_effect_removed_in_opt_in_mode": true,
+    "direct_carrier_hidden_from_legacy_semantic_policy_summary": true,
+    "direct_carrier_available_on_existing_subject_vm_signal_ports": true,
+    "subject_vm_input_port_schema_changed": false,
+    "structured_sensory_ingress_authorized": false,
+    "receiver_target_selection_schema": "fixed-first-sampled-partner-v1",
+    "receiver_target_selection_subject_owned": false,
+    "c5r_result_available": false,
+    "evolved_communication_experiment_authorized": false,
+    "language_claim_authorized": false,
+    "gpu_subject_vm_action_path_qualified": false
   }
 }
