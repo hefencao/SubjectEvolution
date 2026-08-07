@@ -112,6 +112,7 @@ def assess(study_report: str | Path, target_path: str | Path) -> dict[str, Any]:
     if study_sha != _canonical_sha256(unsigned):
         raise ValueError("C5 study checksum mismatch")
     target = load_target(target_path)
+    seeds = tuple(int(v) for v in target["seed_panel"])
     if str(study["target_registry_sha256"]) != str(target["registry_sha256"]):
         raise ValueError("C5 study/target identity mismatch")
 
@@ -122,7 +123,7 @@ def assess(study_report: str | Path, target_path: str | Path) -> dict[str, Any]:
         if seed in sources:
             raise ValueError("duplicate C5 source seed")
         sources[seed] = source
-    if set(sources) != set(SEEDS):
+    if set(sources) != set(seeds):
         raise ValueError("C5 source panel mismatch")
     source_contract_exact = True
     source_contract_records: list[dict[str, Any]] = []
@@ -159,7 +160,7 @@ def assess(study_report: str | Path, target_path: str | Path) -> dict[str, Any]:
         if str(branch["source_record_sha256"]) != str(source["source_record_sha256"]):
             raise ValueError("C5 branch/source identity mismatch")
         branches[key] = branch
-    expected = {(seed, condition, arm) for seed in SEEDS for condition in CONDITIONS for arm in ARMS}
+    expected = {(seed, condition, arm) for seed in seeds for condition in CONDITIONS for arm in ARMS}
     if set(branches) != expected:
         raise ValueError("C5 branch panel mismatch")
 
@@ -170,7 +171,7 @@ def assess(study_report: str | Path, target_path: str | Path) -> dict[str, Any]:
     asymmetric_checks = []
     reactive_ready = 0
     asymmetric_ready = 0
-    for seed in SEEDS:
+    for seed in seeds:
         for arm in ARMS:
             ready, details = _reactive_health(branches[(seed, "receiver-current-visible", arm)])
             reactive_ready += int(ready)
@@ -270,7 +271,7 @@ def assess(study_report: str | Path, target_path: str | Path) -> dict[str, Any]:
         "transport-cut-equal-sender-cost",
         "receiver-cut-equal-sender-transport",
     )
-    for seed in SEEDS:
+    for seed in seeds:
         episodes = {
             (condition, arm): _episode_map(branches[(seed, condition, arm)])
             for condition in CONDITIONS
@@ -326,7 +327,7 @@ def assess(study_report: str | Path, target_path: str | Path) -> dict[str, Any]:
     # are descriptive and never scalarized into this gate.
     consequence_per_seed = []
     consequence_passed = True
-    for seed in SEEDS:
+    for seed in seeds:
         damage = {
             arm: float(branches[(seed, "sender-only-asymmetric", arm)]["final_metrics"]["task_receiver_integrity_damage_total"])
             for arm in ARMS
@@ -350,7 +351,7 @@ def assess(study_report: str | Path, target_path: str | Path) -> dict[str, Any]:
     for condition in CONDITIONS:
         ecological_outcomes[condition] = {}
         for arm in ARMS:
-            finals = [branches[(seed, condition, arm)]["final_metrics"] for seed in SEEDS]
+            finals = [branches[(seed, condition, arm)]["final_metrics"] for seed in seeds]
             item = {name: _q([float(value[name]) for value in finals]) for name in scalar_metrics}
             item["harvested_resources"] = [
                 _q([float(value["harvested_resources"][index]) for value in finals]) for index in range(4)
@@ -407,7 +408,7 @@ def assess(study_report: str | Path, target_path: str | Path) -> dict[str, Any]:
         "status": status,
         "study_sha256": study_sha,
         "target_registry_sha256": target["registry_sha256"],
-        "source_count": len(SEEDS),
+        "source_count": len(seeds),
         "branch_count": len(branches),
         "source_contract": {
             "passed": source_contract_exact,

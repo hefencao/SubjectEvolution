@@ -87,3 +87,16 @@ PYTHONPATH=src python -m se.analysis.subject_vm_communication_ecological_c5 \
 ```
 
 不要在看到结果后修改 seed、pair-support floor、wrong-choice consequence、C4b carrier/receiver threshold、sender cost、资源供给或 lineage保护规则。C5 即使通过，也只资格化固定 C4b 科学仪器进入真实生态的桥，不等于语言或自然演化通信。
+
+## 轻量正式结果打包
+
+完成 `status / assemble / assessment` 后：
+
+```bash
+PYTHONPATH=src python -m se.experiments.subject_vm_communication_ecological_c5 pack-final \
+  --target "$TARGET" \
+  --result-root "$RESULT_ROOT" \
+  --output "$RESULT_ROOT/../d1z_subject_vm_communication_ecological_c5_v1_final.zip"
+```
+
+该 zip 固定包含 `status.json`、`study_report.json`、`summary.md`、`assessment.json` 与 `RESULT_BUNDLE_MANIFEST.json`；通常上传这一份即可重放正式 assessment。

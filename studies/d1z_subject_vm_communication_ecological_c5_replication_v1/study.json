@@ -1,0 +1,17 @@
+{
+  "schema": "se-study-definition-v1",
+  "study_id": "d1z_subject_vm_communication_ecological_c5_replication_v1",
+  "title": "COMM-C5R independent fixed-instrument ecological communication replication",
+  "status": "preregistered-local-execution-not-run",
+  "scientific_stage": "communication-c5r-independent-ecological-replication",
+  "integration_disposition": "hold",
+  "validation_profile": "integration",
+  "authorization": {
+    "source_count": 6,
+    "branch_count": 72,
+    "horizon_ticks": 480,
+    "large_panel_run_location": "user-local",
+    "evolved_communication_claim": false,
+    "language_claim": false
+  }
+}

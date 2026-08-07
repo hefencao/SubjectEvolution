@@ -19,6 +19,8 @@ from dataclasses import asdict, dataclass, replace
 import json
 from pathlib import Path
 import shutil
+import hashlib
+import zipfile
 from typing import Any, Iterable
 
 import numpy as np
@@ -41,12 +43,15 @@ from .subject_vm_thought_chain_long_horizon_effectiveness import (
 from .subject_vm_thought_event_t14_turnover import _metrics, _state_sha
 
 TARGET_SCHEMA = "se-subject-vm-communication-ecological-c5-target-v1"
+REPLICATION_TARGET_SCHEMA = "se-subject-vm-communication-ecological-c5-replication-target-v1"
+SUPPORTED_TARGET_SCHEMAS = (TARGET_SCHEMA, REPLICATION_TARGET_SCHEMA)
 STUDY_SCHEMA = "se-subject-vm-communication-ecological-c5-study-v1"
 SOURCE_SCHEMA = "se-subject-vm-communication-ecological-c5-source-v1"
 BRANCH_SCHEMA = "se-subject-vm-communication-ecological-c5-branch-v1"
 PROGRESS_SCHEMA = "se-subject-vm-communication-ecological-c5-progress-v1"
 STATUS_SCHEMA = "se-subject-vm-communication-ecological-c5-status-v1"
 SEEDS = (15101, 15102, 15103, 15104, 15105, 15106)
+REPLICATION_SEEDS = (15201, 15202, 15203, 15204, 15205, 15206)
 TASK_TICKS = (64, 128, 192, 256, 320, 384, 448)
 CHECKPOINTS = (120, 240, 360, 480)
 
@@ -78,8 +83,8 @@ class Parameters:
     max_workers: int = 8
 
     def validate(self) -> None:
-        if self.seeds != SEEDS:
-            raise ValueError("C5 seed panel changed")
+        if self.seeds not in (SEEDS, REPLICATION_SEEDS):
+            raise ValueError("unsupported C5 seed panel")
         if self.initial_population != 256 or self.branch_ticks != 480:
             raise ValueError("C5 source/horizon changed")
         if self.checkpoints != CHECKPOINTS or self.task_ticks != TASK_TICKS:
@@ -104,16 +109,18 @@ def _project_root_for_target(path: Path) -> Path:
 def load_target(path: str | Path) -> dict[str, Any]:
     target_path = Path(path).expanduser().resolve()
     payload = json.loads(target_path.read_text(encoding="utf-8"))
-    if payload.get("schema") != TARGET_SCHEMA:
+    schema = str(payload.get("schema", ""))
+    if schema not in SUPPORTED_TARGET_SCHEMAS:
         raise ValueError("unsupported C5 target schema")
     recorded = str(payload.get("registry_sha256", ""))
     unsigned = dict(payload)
     unsigned.pop("registry_sha256", None)
     if not recorded or recorded != _canonical_sha256(unsigned):
         raise ValueError("C5 target checksum mismatch")
-    params = Parameters(max_workers=int(payload["execution"]["max_workers_default"]))
+    expected_seeds = REPLICATION_SEEDS if schema == REPLICATION_TARGET_SCHEMA else SEEDS
+    params = Parameters(seeds=expected_seeds, max_workers=int(payload["execution"]["max_workers_default"]))
     params.validate()
-    if [int(v) for v in payload["seed_panel"]] != list(SEEDS):
+    if [int(v) for v in payload["seed_panel"]] != list(expected_seeds):
         raise ValueError("C5 target seed panel changed")
     if payload["formal_panel"]["arms"] != list(ARMS) or payload["formal_panel"]["conditions"] != list(CONDITIONS):
         raise ValueError("C5 target arm/condition panel changed")
@@ -162,6 +169,32 @@ def load_target(path: str | Path) -> dict[str, Any]:
         raise ValueError("C5 frozen source/formal panel contract changed")
     if bool(payload["execution"]["remote_formal_run_authorized"]):
         raise ValueError("C5 formal panel must remain user-local")
+    if schema == REPLICATION_TARGET_SCHEMA:
+        replication = payload.get("replication_contract", {})
+        original_target = root / str(replication.get("original_c5_target", ""))
+        original_decision = root / str(replication.get("original_c5_decision", ""))
+        if _sha256_file(original_target) != str(replication.get("original_c5_target_file_sha256", "")):
+            raise ValueError("C5R original target file changed")
+        original_payload = json.loads(original_target.read_text(encoding="utf-8"))
+        original_unsigned = dict(original_payload)
+        original_recorded = str(original_unsigned.pop("registry_sha256"))
+        if original_recorded != _canonical_sha256(original_unsigned):
+            raise ValueError("C5R original target checksum mismatch")
+        if original_recorded != str(replication.get("original_c5_target_registry_sha256", "")):
+            raise ValueError("C5R original target identity changed")
+        decision_payload = json.loads(original_decision.read_text(encoding="utf-8"))
+        decision_unsigned = dict(decision_payload)
+        decision_recorded = str(decision_unsigned.pop("decision_sha256"))
+        if decision_recorded != _canonical_sha256(decision_unsigned):
+            raise ValueError("C5R original decision checksum mismatch")
+        if decision_recorded != str(replication.get("original_c5_decision_sha256", "")):
+            raise ValueError("C5R original decision identity changed")
+        if not bool(decision_payload.get("independent_replication_authorized")):
+            raise ValueError("C5 decision did not authorize independent replication")
+        if set(int(v) for v in payload["seed_panel"]) & set(int(v) for v in original_payload["seed_panel"]):
+            raise ValueError("C5R seed panel overlaps original C5")
+        if bool(replication.get("original_observations_used_for_replication_pass_fail", True)):
+            raise ValueError("C5R cannot reuse original C5 observations for pass/fail")
     return payload
 
 
@@ -464,6 +497,13 @@ def _run_branch(
     return payload
 
 
+def _parameters_for_target(target: dict[str, Any], *, max_workers: int | None = None) -> Parameters:
+    return Parameters(
+        seeds=tuple(int(v) for v in target["seed_panel"]),
+        max_workers=int(target["execution"]["max_workers_default"] if max_workers is None else max_workers),
+    )
+
+
 def run(
     target_path: str | Path,
     output: str | Path,
@@ -473,7 +513,7 @@ def run(
 ) -> dict[str, Any]:
     target_path = Path(target_path).expanduser().resolve()
     target = load_target(target_path)
-    p = Parameters(max_workers=int(target["execution"]["max_workers_default"] if max_workers is None else max_workers))
+    p = _parameters_for_target(target, max_workers=max_workers)
     p.validate()
     root = Path(output).expanduser().resolve()
     if root.exists():
@@ -650,7 +690,7 @@ def prepare_source(
     project_root = _project_root_for_target(target_path)
     source_registry = project_root / str(target["source_contract"]["qualified_256_source_registry"])
     merged = _thought_chain_merged_config(source_registry, json.loads(source_registry.read_text()), root)
-    p = Parameters(max_workers=int(target["execution"]["max_workers_default"]))
+    p = _parameters_for_target(target)
     return _prepare_source(
         merged_config=str(merged), output_root=str(root), seed=int(seed), p=p,
         target_registry_sha256=str(target["registry_sha256"]),
@@ -789,7 +829,7 @@ def run_shard(
 
     project_root = _project_root_for_target(target_path)
     task_base = load_config(project_root / str(target["instrument_contract"]["task_config"]))
-    p = Parameters(max_workers=int(target["execution"]["max_workers_default"]))
+    p = _parameters_for_target(target)
     task_by_tick = {int(tick): index for index, tick in enumerate(target["formal_panel"]["task_ticks"])}
     checkpoints = set(int(v) for v in target["formal_panel"]["checkpoint_ticks"])
     horizon = int(target["formal_panel"]["horizon_ticks"])
@@ -918,7 +958,7 @@ def assemble_study(
         "schema": STUDY_SCHEMA,
         "project_version": __version__,
         "target_registry_sha256": target["registry_sha256"],
-        "parameters": asdict(Parameters(max_workers=int(target["execution"]["max_workers_default"]))),
+        "parameters": asdict(_parameters_for_target(target)),
         "conditions": list(CONDITIONS),
         "arms": list(ARMS),
         "source_records": sources,
@@ -940,11 +980,88 @@ def assemble_study(
     return report
 
 
+def pack_final(
+    target_path: str | Path,
+    result_root: str | Path,
+    output: str | Path,
+) -> dict[str, Any]:
+    """Validate and package the four lightweight local C5/C5R final files."""
+    target = load_target(target_path)
+    root = Path(result_root).expanduser().resolve()
+    required = {
+        "status.json": root / "status.json",
+        "study_report.json": root / "study_report.json",
+        "summary.md": root / "summary.md",
+        "assessment.json": root / "assessment.json",
+    }
+    missing = [name for name, path in required.items() if not path.is_file()]
+    if missing:
+        raise FileNotFoundError(f"C5 final package missing files: {missing}")
+    status = _load_json(required["status.json"])
+    if status.get("schema") != STATUS_SCHEMA:
+        raise ValueError("unsupported C5 status schema")
+    if str(status.get("target_registry_sha256")) != str(target["registry_sha256"]):
+        raise ValueError("C5 status/target identity mismatch")
+    if not bool(status.get("ready_to_assemble")) or status.get("missing") or status.get("invalid"):
+        raise ValueError("C5 status is not complete/canonical")
+    expected_count = len(expected_shards(target))
+    if int(status.get("expected", -1)) != expected_count or int(status.get("complete", -1)) != expected_count:
+        raise ValueError("C5 status branch count mismatch")
+    study = _load_json(required["study_report.json"])
+    if study.get("schema") != STUDY_SCHEMA:
+        raise ValueError("unsupported C5 study schema")
+    _validate_canonical(study, "study_sha256", "study report")
+    if str(study.get("target_registry_sha256")) != str(target["registry_sha256"]):
+        raise ValueError("C5 study/target identity mismatch")
+    if len(study.get("source_records", [])) != len(target["seed_panel"]):
+        raise ValueError("C5 packaged source count mismatch")
+    if len(study.get("branch_records", [])) != expected_count:
+        raise ValueError("C5 packaged branch count mismatch")
+    assessment = _load_json(required["assessment.json"])
+    unsigned = dict(assessment)
+    assessment_sha = str(unsigned.pop("assessment_sha256", ""))
+    if not assessment_sha or assessment_sha != _canonical_sha256(unsigned):
+        raise ValueError("C5 assessment checksum mismatch")
+    if str(assessment.get("target_registry_sha256")) != str(target["registry_sha256"]):
+        raise ValueError("C5 assessment/target identity mismatch")
+    if str(assessment.get("study_sha256")) != str(study["study_sha256"]):
+        raise ValueError("C5 assessment/study identity mismatch")
+    files = []
+    for name, path in required.items():
+        data = path.read_bytes()
+        files.append({"path": name, "size": len(data), "sha256": hashlib.sha256(data).hexdigest()})
+    manifest = {
+        "schema": "se-subject-vm-communication-ecological-c5-final-bundle-v1",
+        "project_version": __version__,
+        "target_registry_sha256": target["registry_sha256"],
+        "study_sha256": study["study_sha256"],
+        "assessment_sha256": assessment_sha,
+        "assessment_passed": bool(assessment.get("passed")),
+        "files": files,
+    }
+    manifest["manifest_sha256"] = _canonical_sha256(manifest)
+    destination = Path(output).expanduser().resolve()
+    destination.parent.mkdir(parents=True, exist_ok=True)
+    with zipfile.ZipFile(destination, "w", compression=zipfile.ZIP_DEFLATED, compresslevel=9) as archive:
+        for name, path in required.items():
+            archive.write(path, arcname=name)
+        archive.writestr("RESULT_BUNDLE_MANIFEST.json", json.dumps(manifest, ensure_ascii=False, indent=2) + "\n")
+    return {
+        "output": str(destination),
+        "output_sha256": _sha256_file(destination),
+        "manifest_sha256": manifest["manifest_sha256"],
+        "assessment_passed": manifest["assessment_passed"],
+    }
+
+
 def run_smoke(target_path: str | Path, output: str | Path, *, overwrite: bool = False) -> dict[str, Any]:
     """Run one 96-tick non-formal branch with two C4b task episodes."""
     target_path = Path(target_path).expanduser().resolve()
     target = load_target(target_path)
-    p = Parameters(branch_ticks=96, checkpoints=(48, 96), task_ticks=(32, 64), max_workers=1)
+    p = Parameters(
+        seeds=tuple(int(v) for v in target["seed_panel"]),
+        branch_ticks=96, checkpoints=(48, 96), task_ticks=(32, 64), max_workers=1,
+    )
     root = Path(output).expanduser().resolve()
     if root.exists():
         if not overwrite:
@@ -955,7 +1072,7 @@ def run_smoke(target_path: str | Path, output: str | Path, *, overwrite: bool = 
     source_registry = project_root / str(target["source_contract"]["qualified_256_source_registry"])
     merged = _thought_chain_merged_config(source_registry, json.loads(source_registry.read_text()), root)
     source = _prepare_source(
-        merged_config=str(merged), output_root=str(root), seed=SEEDS[0], p=p,
+        merged_config=str(merged), output_root=str(root), seed=int(target["seed_panel"][0]), p=p,
         target_registry_sha256=str(target["registry_sha256"]),
     )
     record = _run_branch(
@@ -970,7 +1087,7 @@ def run_smoke(target_path: str | Path, output: str | Path, *, overwrite: bool = 
     payload = {
         "schema": "se-subject-vm-communication-ecological-c5-smoke-v1",
         "formal_evidence": False,
-        "seed": SEEDS[0],
+        "seed": int(target["seed_panel"][0]),
         "condition": record["condition"],
         "arm": record["arm"],
         "source_initial_alive": source["initial_alive"],
@@ -1020,6 +1137,11 @@ def main() -> None:
     all_parser.add_argument("--max-workers", type=int, default=8)
     all_parser.add_argument("--resume", action="store_true")
 
+    pack = sub.add_parser("pack-final")
+    pack.add_argument("--target", required=True)
+    pack.add_argument("--result-root", required=True)
+    pack.add_argument("--output", required=True)
+
     smoke = sub.add_parser("smoke")
     smoke.add_argument("--target", required=True)
     smoke.add_argument("--output", required=True)
@@ -1062,6 +1184,8 @@ def main() -> None:
         )
     elif args.command == "run-all":
         result = run_all(args.target, args.output_root, max_workers=args.max_workers, resume=args.resume)
+    elif args.command == "pack-final":
+        result = pack_final(args.target, args.result_root, args.output)
     elif args.command == "smoke":
         result = run_smoke(args.target, args.output, overwrite=args.overwrite)
     elif args.command == "status":

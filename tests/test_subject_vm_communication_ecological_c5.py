@@ -314,3 +314,96 @@ def test_c5_status_and_assemble_require_all_72_canonical_shards(tmp_path: Path) 
     status = shard_status(TARGET, root)
     assert status["ready_to_assemble"] is False
     assert len(status["invalid"]) == 1
+
+REPLICATION_TARGET = ROOT / "protocols" / "targets" / "subject_vm_communication_ecological_c5_replication_v1.json"
+
+
+def test_c5r_target_uses_disjoint_seed_panel_and_same_frozen_instrument() -> None:
+    original = load_target(TARGET)
+    replication = load_target(REPLICATION_TARGET)
+    assert replication["seed_panel"] == [15201, 15202, 15203, 15204, 15205, 15206]
+    assert set(replication["seed_panel"]).isdisjoint(original["seed_panel"])
+    assert replication["source_contract"] == original["source_contract"]
+    assert replication["instrument_contract"] == original["instrument_contract"]
+    assert replication["formal_panel"] == original["formal_panel"]
+    assert replication["validity_contract"] == original["validity_contract"]
+    assert replication["mechanism_contract"] == original["mechanism_contract"]
+    assert replication["ecological_consequence_contract"] == original["ecological_consequence_contract"]
+    assert replication["replication_contract"]["original_observations_used_for_replication_pass_fail"] is False
+    assert replication["execution"]["remote_formal_run_authorized"] is False
+
+
+def test_c5r_smoke_uses_first_replication_seed_and_is_nonformal(tmp_path: Path) -> None:
+    result = run_smoke(REPLICATION_TARGET, tmp_path / "c5r-smoke", overwrite=True)
+    assert result["formal_evidence"] is False
+    assert result["seed"] == 15201
+    assert result["source_initial_alive"] == 256
+    assert result["registered_pair_slots"] == 12
+    assert result["completed_pair_counts"] == [12, 12]
+    assert result["correct_counts"] == [12, 12]
+
+
+def test_c5r_assessment_uses_only_replication_seed_panel(tmp_path: Path) -> None:
+    replication = load_target(REPLICATION_TARGET)
+    seeds = tuple(int(v) for v in replication["seed_panel"])
+    sources = [_source(seed, replication["registry_sha256"]) for seed in seeds]
+    source_by_seed = {int(item["seed"]): item for item in sources}
+    branches = [
+        _branch(seed, condition, arm, source_by_seed[seed]["source_record_sha256"], replication["registry_sha256"])
+        for seed in seeds
+        for condition in CONDITIONS
+        for arm in ARMS
+    ]
+    study = {
+        "schema": STUDY_SCHEMA,
+        "project_version": "0.193.0",
+        "target_registry_sha256": replication["registry_sha256"],
+        "parameters": {},
+        "conditions": list(CONDITIONS),
+        "arms": list(ARMS),
+        "source_records": sources,
+        "branch_records": branches,
+        "c4b_fixed_protocol_used_only_as_study_instrument": True,
+        "sender_receiver_roles_are_study_only_reservoir_slots": True,
+        "task_resource_bundle_injected": False,
+        "single_resource_feedback_used": False,
+        "entity_or_lineage_feedback_used": False,
+        "communication_evolved_or_learned_in_study": False,
+        "language_claim_authorized": False,
+        "fitness_or_natural_selection_claim_authorized": False,
+    }
+    study["study_sha256"] = _canonical_sha256(study)
+    path = tmp_path / "c5r-study.json"
+    path.write_text(json.dumps(study), encoding="utf-8")
+    result = assess(path, REPLICATION_TARGET)
+    assert result["passed"] is True
+    assert result["source_count"] == 6
+    assert result["branch_count"] == 72
+    assert result["target_registry_sha256"] == replication["registry_sha256"]
+
+
+def test_c5_formal_fixture_decision_and_epoch_are_frozen() -> None:
+    fixture = json.loads((ROOT / "tests" / "fixtures" / "subject_vm_communication_ecological_c5_v1.json").read_text())
+    decision_path = ROOT / "protocols" / "decisions" / "subject_vm_communication_ecological_c5_v1.json"
+    decision = json.loads(decision_path.read_text())
+    unsigned = dict(decision)
+    recorded = unsigned.pop("decision_sha256")
+    assert recorded == _canonical_sha256(unsigned)
+    assert decision["passed"] is True
+    assert decision["study_sha256"] == fixture["study_sha256"]
+    assert decision["assessment_sha256"] == fixture["assessment_sha256"]
+    assert decision["observed_minimum_common_pair_support"] == 12
+    assert decision["fixed_instrument_ecological_bridge_qualified"] is True
+    assert decision["evolved_communication_claim_authorized"] is False
+    assert decision["independent_replication_authorized"] is True
+
+    epoch = json.loads((ROOT / "protocols" / "epochs" / "subject_graph_vm_v1.json").read_text())
+    contract = epoch["subject_vm_communication_c5_contract"]
+    replication = load_target(REPLICATION_TARGET)
+    assert epoch["status"] == "communication-c5-ecological-instrument-qualified-independent-replication-next"
+    assert contract["study_sha256"] == fixture["study_sha256"]
+    assert contract["assessment_sha256"] == fixture["assessment_sha256"]
+    assert contract["decision_sha256"] == recorded
+    assert contract["independent_replication_target_registry_sha256"] == replication["registry_sha256"]
+    assert contract["independent_replication_result_available"] is False
+    assert contract["evolved_communication_claim_authorized"] is False
