@@ -237,13 +237,18 @@ release project archive 与 exploration snapshot 不是同一种工件：
 
 `git diff`/patch 天生只保存 tree delta，不能保存 branch ref、commit graph、原 commit SHA、作者、签名和 merge topology。凡 promotion 来源于探索分支，patch 不得单独作为完整交付；必须生成 promotion handoff v2。
 
-默认恢复语义是**向当前仓库原地导入 refs**，而不是克隆两个新仓库：
+默认恢复语义是**向当前仓库原地导入 refs**，而不是克隆两个新仓库。跨版本场景先解压 Handoff 并使用内嵌恢复脚本：
+
+```bash
+python <extracted-handoff>/*/commands/restore_refs.py --project . --dry-run
+python <extracted-handoff>/*/commands/restore_refs.py --project .
+```
+
+当当前仓库已经包含同版或更新兼容的 Handoff 实现时，也可使用仓库 CLI：
 
 ```bash
 se-promotion-handoff verify --handoff <promotion-handoff.zip>
-se-promotion-handoff restore \
-  --handoff <promotion-handoff.zip> \
-  --project .
+se-promotion-handoff restore --handoff <promotion-handoff.zip> --project .
 ```
 
 恢复后必须同时存在：
@@ -255,6 +260,8 @@ se-promotion-handoff restore \
 该操作只运行 `git bundle unbundle` 与 `git update-ref`：新 ref 使用 `--create-reflog -m "SubjectEvolution handoff restore <handoff-id>"` 写入 synthetic restore reflog，同时不得 checkout、移动 `HEAD`、改变当前分支、index 或工作树。同名 ref 已指向同一 SHA 且已有有效 reflog 时保持幂等；旧版 restore 留下的空/缺失 reflog 会在确认 ref SHA 精确且不是当前 checkout 分支后 delete→recreate 同一 SHA 来补写审计 entry，若中途中断再次 restore 即可恢复。指向不同 SHA 时仍整体失败，禁止静默覆盖。
 
 Handoff 不伪造来源机器的原始 operator/`HEAD` reflog、checkout 时间线或本地操作顺序；这些不是 commit graph 的权威组成。精确 commit/parent 历史由 bundle 与 branch refs 恢复，恢复动作本身则由 branch/audit refs 上的 synthetic reflog 记录。检查时应使用 `git reflog show <branch>` 或 `git reflog --all`；普通 `git reflog` 默认只显示当前 `HEAD`，而 `HEAD` 在原地 restore 中按合同保持不变。
+
+**跨版本恢复时必须优先使用 Handoff 内嵌的 `commands/restore_refs.py`。** 旧 baseline 中的 `se.cmd.promotion_handoff` 可能早于当前 Handoff 的 reflog、冲突或恢复合同，不能要求旧代码理解未来 Handoff 语义。仓库 CLI 只有在目标仓库已经包含该 Handoff 实现或更新兼容实现时才视为等价入口；内嵌脚本是随 Handoff checksum 绑定的跨版本权威恢复程序。
 
 只有明确需要两个隔离审查目录时，才允许：
 

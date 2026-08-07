@@ -514,6 +514,8 @@ def _write_command_files(root: Path, manifest: dict[str, object]) -> None:
                 "schema": "se-promotion-handoff-import-plan-v1",
                 "handoff_id": manifest["handoff_id"],
                 "default_operation": "import-exact-refs-into-existing-repository",
+                "cross_version_restore_entrypoint": "commands/restore_refs.py",
+                "repository_cli_requires_compatible_restore_implementation": True,
                 "worktree_changed": False,
                 "head_changed": False,
                 "refs": refs,
@@ -534,8 +536,11 @@ def _write_command_files(root: Path, manifest: dict[str, object]) -> None:
     (commands / "GIT_COMMANDS.md").write_text(
         f"""# Exact ref import commands
 
-Run from the extracted handoff directory.  The generated Python script performs
-conflict checks and an atomic ref transaction:
+Run from the extracted handoff directory.  This self-contained script is the
+canonical cross-version restore entrypoint: it carries the restore semantics of
+the Handoff that produced it, even when the target repository still has an
+older `se.cmd.promotion_handoff`.  The script performs conflict checks and an
+atomic ref transaction:
 
 ```bash
 python commands/restore_refs.py --project /path/to/existing/SubjectEvolution
@@ -583,9 +588,13 @@ Risks and limitations:
    rewritten without the generated conflict checks;
 6. applying patches changes the worktree, unlike exact bundle ref import.
 
-Use `commands/restore_refs.py` or `se-promotion-handoff restore` for exact
-branch restoration.  Use patches only when intentionally rebuilding a new,
-non-identical history on a verified equivalent baseline.
+For a Handoff being restored into an older project baseline, use the embedded
+`commands/restore_refs.py`; it is the canonical cross-version entrypoint and
+carries the producing Handoff's restore/reflog semantics.  The repository CLI
+`se-promotion-handoff restore` is equivalent only after the target repository
+already contains this Handoff implementation or a newer compatible one.  Use
+patches only when intentionally rebuilding a new, non-identical history on a
+verified equivalent baseline.
 """,
         encoding="utf-8",
     )
@@ -615,6 +624,8 @@ def _finalize_v2_root(root: Path, manifest: dict[str, object]) -> None:
     manifest["handoff_id"] = _handoff_identity(manifest)
     manifest["restore_contract"] = {
         "default_mode": "import-exact-refs-into-existing-repository",
+        "cross_version_restore_entrypoint": "commands/restore_refs.py",
+        "repository_cli_requires_compatible_restore_implementation": True,
         "creates_new_repositories": False,
         "moves_head": False,
         "changes_worktree": False,
@@ -647,17 +658,21 @@ def _finalize_v2_root(root: Path, manifest: dict[str, object]) -> None:
     (root / "VERIFY.md").write_text(
         """# Promotion handoff
 
-Default: restore exact refs into the current repository without checkout:
+Restore exact refs into the current repository without checkout.  When the
+target repository is an older baseline, the canonical cross-version entrypoint
+is the self-contained script embedded in this Handoff:
+
+```bash
+python commands/restore_refs.py --project /path/to/existing/repository --dry-run
+python commands/restore_refs.py --project /path/to/existing/repository
+```
+
+If the target repository already contains this Handoff implementation or a
+newer compatible one, the repository CLI may also be used:
 
 ```bash
 se-promotion-handoff verify --handoff <handoff.zip>
 se-promotion-handoff restore --handoff <handoff.zip> --project .
-```
-
-Or extract this archive and run the self-contained script:
-
-```bash
-python commands/restore_refs.py --project /path/to/existing/repository
 ```
 
 Each restored branch/audit ref receives a synthetic reflog entry carrying the

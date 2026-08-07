@@ -450,6 +450,8 @@ def test_promotion_handoff_v2_contains_direct_bundles_patches_and_scripts(
     assert manifest["schema"] == "se-promotion-handoff-v2"
     assert manifest["restore_contract"]["default_mode"] == "import-exact-refs-into-existing-repository"
     assert manifest["restore_contract"]["creates_new_repositories"] is False
+    assert manifest["restore_contract"]["cross_version_restore_entrypoint"] == "commands/restore_refs.py"
+    assert manifest["restore_contract"]["repository_cli_requires_compatible_restore_implementation"] is True
     assert "exploration_bundle" in manifest["artifacts"]
     assert manifest["artifacts"]["promotion_format_patch_series"]["available"] is True
     assert manifest["artifacts"]["exploration_format_patch_series"]["available"] is True
@@ -459,7 +461,16 @@ def test_promotion_handoff_v2_contains_direct_bundles_patches_and_scripts(
         assert any(name.endswith("/commands/restore_refs.py") for name in names)
         assert any(name.endswith("/commands/restore_refs.sh") for name in names)
         assert any(name.endswith("/commands/restore_refs.ps1") for name in names)
-        assert any(name.endswith("/commands/IMPORT_PLAN.json") for name in names)
+        import_plan_member = next(name for name in names if name.endswith("/commands/IMPORT_PLAN.json"))
+        plan = json.loads(archive.read(import_plan_member))
+        assert plan["cross_version_restore_entrypoint"] == "commands/restore_refs.py"
+        assert plan["repository_cli_requires_compatible_restore_implementation"] is True
+        commands_member = next(name for name in names if name.endswith("/commands/GIT_COMMANDS.md"))
+        command_text = archive.read(commands_member).decode("utf-8")
+        assert "canonical cross-version restore entrypoint" in command_text
+        verify_member = next(name for name in names if name.endswith("/VERIFY.md"))
+        verify_text = archive.read(verify_member).decode("utf-8")
+        assert "canonical cross-version entrypoint" in verify_text
         assert any("/patches/promotion/" in name for name in names)
         assert any("/patches/exploration/" in name for name in names)
         assert any(name.endswith("/PATCH_REPLAY_LIMITATIONS.md") for name in names)
