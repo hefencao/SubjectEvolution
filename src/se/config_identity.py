@@ -45,6 +45,65 @@ def _nested_tuple(value: Any) -> Any:
     return value
 
 
+def strip_inactive_signal_target_selection(payload: dict[str, Any]) -> dict[str, Any]:
+    """Remove the exact inert legacy receiver-target selector extension."""
+    information = payload.get("information", {})
+    if (
+        isinstance(information, dict)
+        and information.get(
+            "signal_target_selection_schema", "fixed-first-sampled-partner-v1"
+        )
+        == "fixed-first-sampled-partner-v1"
+    ):
+        information.pop("signal_target_selection_schema", None)
+    return payload
+
+
+def strip_checkpoint_inactive_extensions(payload: dict[str, Any]) -> dict[str, Any]:
+    """Strip only post-Stage-1 inert defaults from checkpoint config identity.
+
+    Checkpoint config SHA historically retained many defaults that the broader
+    scientific canonical identity later learned to omit.  This narrower helper
+    removes only fields introduced after the frozen Stage-1 checkpoint identity,
+    preserving that exact historical hash without retroactively stripping older
+    defaults that were already part of it.
+    """
+    environment = payload.get("environment", {})
+    if (
+        isinstance(environment, dict)
+        and environment.get("schema")
+        != "composable-spatiotemporal-four-resource-renewal-v5"
+        and _nested_tuple(environment.get("resource_field_components", ((), (), (), ())))
+        == ((), (), (), ())
+        and _nested_tuple(environment.get("resource_field_baselines", (0.50, 0.50, 0.50, 0.50)))
+        == (0.50, 0.50, 0.50, 0.50)
+        and float(environment.get("resource_field_floor", 0.02)) == 0.02
+        and float(environment.get("resource_field_ceiling", 0.98)) == 0.98
+    ):
+        for key in (
+            "resource_field_components",
+            "resource_field_baselines",
+            "resource_field_floor",
+            "resource_field_ceiling",
+        ):
+            environment.pop(key, None)
+
+    information = payload.get("information", {})
+    if isinstance(information, dict):
+        if (
+            information.get("signal_action_emission_schema", "legacy-public-plus-direct-v1")
+            == "legacy-public-plus-direct-v1"
+        ):
+            information.pop("signal_action_emission_schema", None)
+        if (
+            information.get("direct_message_ingress_schema", "legacy-fold-into-semantic-summary-v1")
+            == "legacy-fold-into-semantic-summary-v1"
+        ):
+            information.pop("direct_message_ingress_schema", None)
+        strip_inactive_signal_target_selection(payload)
+    return payload
+
+
 def strip_inactive_extensions(payload: dict[str, Any]) -> dict[str, Any]:
     """Return a copy with exact inert compatibility extensions removed."""
     result = deepcopy(payload)
@@ -215,6 +274,7 @@ def strip_inactive_extensions(payload: dict[str, Any]) -> dict[str, Any]:
         ):
             environment.pop(key, None)
 
+    strip_inactive_signal_target_selection(result)
     information = result.get("information", {})
     if (
         information.get(
@@ -233,6 +293,10 @@ def strip_inactive_extensions(payload: dict[str, Any]) -> dict[str, Any]:
             "direct_message_ingress_schema", "legacy-fold-into-semantic-summary-v1"
         )
         == "legacy-fold-into-semantic-summary-v1"
+        and information.get(
+            "signal_target_selection_schema", "fixed-first-sampled-partner-v1"
+        )
+        == "fixed-first-sampled-partner-v1"
         and float(
             information.get("direct_message_distance_decay_per_cell", 0.0)
         )
@@ -251,6 +315,7 @@ def strip_inactive_extensions(payload: dict[str, Any]) -> dict[str, Any]:
             "direct_message_propagation_schema",
             "signal_action_emission_schema",
             "direct_message_ingress_schema",
+            "signal_target_selection_schema",
             "direct_message_distance_decay_per_cell",
             "direct_message_terrain_resistance_fraction",
             "direct_message_medium_resistance_fraction",
@@ -319,4 +384,4 @@ def strip_inactive_extensions(payload: dict[str, Any]) -> dict[str, Any]:
     return result
 
 
-__all__ = ["strip_inactive_extensions"]
+__all__ = ["strip_inactive_extensions", "strip_inactive_signal_target_selection"]

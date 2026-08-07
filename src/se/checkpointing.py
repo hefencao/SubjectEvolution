@@ -24,6 +24,7 @@ import numpy as np
 
 from . import __version__
 from .subject_vm.config import SubjectVMConfig, strip_disabled_subject_vm_section
+from .config_identity import strip_checkpoint_inactive_extensions
 
 
 CHECKPOINT_SCHEMA = "se-full-checkpoint-v1"
@@ -81,6 +82,7 @@ def _config_sha256(config: Any) -> str:
         if added_subject_vm:
             object.__delattr__(config, "subject_vm")
     config_payload = strip_disabled_subject_vm_section(config_payload)
+    config_payload = strip_checkpoint_inactive_extensions(config_payload)
     payload = json.dumps(config_payload, ensure_ascii=False, sort_keys=True).encode("utf-8")
     return hashlib.sha256(payload).hexdigest()
 

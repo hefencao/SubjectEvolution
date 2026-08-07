@@ -155,6 +155,10 @@ class StepStats:
     subject_vm_signal_projection_active_paths: int = 0
     subject_vm_signal_projection_cost_units: int = 0
     subject_vm_signal_projection_energy: float = 0.0
+    subject_vm_signal_target_projection_rows: int = 0
+    subject_vm_signal_target_projection_active_paths: int = 0
+    subject_vm_signal_target_projection_cost_units: int = 0
+    subject_vm_signal_target_projection_energy: float = 0.0
     functional_module_development_energy: float = 0.0
     functional_module_movement_energy: float = 0.0
     functional_module_signal_energy: float = 0.0

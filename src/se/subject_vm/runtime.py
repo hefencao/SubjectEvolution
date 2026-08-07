@@ -26,6 +26,11 @@ from .signal_projection import (
     SubjectVMSignalProjectionBatch,
     project_signal_carriers,
 )
+from .target_projection import (
+    SubjectVMSignalTargetProjectionAccounting,
+    SubjectVMSignalTargetProjectionBatch,
+    project_signal_target_slots,
+)
 from .trace import (
     SubjectVMObjectiveEventBatch,
     SubjectVMThoughtTokenBatch,
@@ -53,7 +58,8 @@ RUNTIME_SCHEMA_V10 = "se-subject-vm-runtime-v10"
 RUNTIME_SCHEMA_V11 = "se-subject-vm-runtime-v11"
 RUNTIME_SCHEMA_V12 = "se-subject-vm-runtime-v12"
 RUNTIME_SCHEMA_V13 = "se-subject-vm-runtime-v13"
-RUNTIME_SCHEMA = "se-subject-vm-runtime-v14"
+RUNTIME_SCHEMA_V14 = "se-subject-vm-runtime-v14"
+RUNTIME_SCHEMA = "se-subject-vm-runtime-v15"
 
 
 @dataclass(frozen=True)
@@ -256,6 +262,7 @@ class SubjectVMRuntime:
         thought_event_recall_accounting: SubjectVMThoughtEventRecallAccounting | None = None,
         eligibility_accounting: SubjectVMEligibilityAccounting | None = None,
         signal_projection_accounting: SubjectVMSignalProjectionAccounting | None = None,
+        signal_target_projection_accounting: SubjectVMSignalTargetProjectionAccounting | None = None,
     ) -> None:
         self.cfg = cfg
         self.entity_capacity = int(entity_capacity)
@@ -282,6 +289,10 @@ class SubjectVMRuntime:
         self.signal_projection_accounting = (
             signal_projection_accounting or SubjectVMSignalProjectionAccounting()
         )
+        self.signal_target_projection_accounting = (
+            signal_target_projection_accounting or SubjectVMSignalTargetProjectionAccounting()
+        )
+        self.last_signal_target_projection_batch: SubjectVMSignalTargetProjectionBatch | None = None
         self._pending_thought_tokens: SubjectVMThoughtTokenBatch | None = None
         self._pending_target_candidates: SubjectVMTargetCandidateBatch | None = None
         self._pending_thought_event_recall: tuple[
@@ -404,6 +415,18 @@ class SubjectVMRuntime:
             raise RuntimeError("subject_vm signal projection is not enabled")
         batch = project_signal_carriers(self.storage, rows)
         self.signal_projection_accounting.record(batch)
+        return batch
+
+    @property
+    def signal_target_projection_enabled(self) -> bool:
+        return self.cfg.signal_target_projection_enabled
+
+    def project_signal_target_slots(self, rows: np.ndarray, candidate_targets: np.ndarray) -> SubjectVMSignalTargetProjectionBatch:
+        if not self.signal_target_projection_enabled or self.storage is None:
+            raise RuntimeError("subject_vm signal target projection is not enabled")
+        batch = project_signal_target_slots(self.storage, rows, candidate_targets)
+        self.signal_target_projection_accounting.record(batch)
+        self.last_signal_target_projection_batch = batch
         return batch
 
     @property
@@ -856,6 +879,7 @@ class SubjectVMRuntime:
                 child_subject_ids=subject_ids[child_rows],
                 accounting=self.thought_event_recall_accounting,
                 signal_projection_accounting=self.signal_projection_accounting,
+                signal_target_projection_accounting=self.signal_target_projection_accounting,
             )
         if self.trace_storage is not None:
             self.trace_storage.initialize_rows(np.asarray(child_rows, dtype=np.int32))
@@ -933,6 +957,7 @@ class SubjectVMRuntime:
             "device_contract": self.device_contract.schema,
             "activation_accounting": asdict(self.activation_accounting),
             "signal_projection_accounting": asdict(self.signal_projection_accounting),
+            "signal_target_projection_accounting": asdict(self.signal_target_projection_accounting),
             "storage": self.storage.snapshot_state(),
         }
         if self.trace_enabled:
@@ -989,6 +1014,7 @@ class SubjectVMRuntime:
         schema = payload.get("schema")
         if schema not in {
             RUNTIME_SCHEMA,
+            RUNTIME_SCHEMA_V14,
             RUNTIME_SCHEMA_V13,
             RUNTIME_SCHEMA_V12,
             RUNTIME_SCHEMA_V11,
@@ -1108,6 +1134,17 @@ class SubjectVMRuntime:
                 for key, default in asdict(SubjectVMSignalProjectionAccounting()).items()
             }
         )
+        signal_target_projection_raw = payload.get("signal_target_projection_accounting", {})
+        signal_target_projection_accounting = SubjectVMSignalTargetProjectionAccounting(
+            **{
+                key: (
+                    float(signal_target_projection_raw.get(key, default))
+                    if isinstance(default, float)
+                    else int(signal_target_projection_raw.get(key, default))
+                )
+                for key, default in asdict(SubjectVMSignalTargetProjectionAccounting()).items()
+            }
+        )
         trace_storage = None
         trace_accounting = SubjectVMTraceAccounting()
         eligibility_accounting = SubjectVMEligibilityAccounting()
@@ -1150,7 +1187,7 @@ class SubjectVMRuntime:
                 )
             thought_event_arena.validate_owners(alive, entity_ids, subject_ids)
         thought_event_recall_accounting = SubjectVMThoughtEventRecallAccounting()
-        if cfg.thought_event_recall_enabled and schema in {RUNTIME_SCHEMA, RUNTIME_SCHEMA_V13}:
+        if cfg.thought_event_recall_enabled and schema in {RUNTIME_SCHEMA, RUNTIME_SCHEMA_V14, RUNTIME_SCHEMA_V13}:
             recall_raw = payload.get("thought_event_recall_accounting", {})
             thought_event_recall_accounting = SubjectVMThoughtEventRecallAccounting(
                 **{
@@ -1224,6 +1261,7 @@ class SubjectVMRuntime:
             thought_event_recall_accounting=thought_event_recall_accounting,
             eligibility_accounting=eligibility_accounting,
             signal_projection_accounting=signal_projection_accounting,
+            signal_target_projection_accounting=signal_target_projection_accounting,
         )
 
     def region_usage(self) -> tuple[SubjectVMRegionUsage, ...]:
@@ -1237,6 +1275,7 @@ class SubjectVMRuntime:
             "thought_event_enabled": self.thought_event_enabled,
             "thought_event_recall_enabled": self.thought_event_recall_enabled,
             "signal_projection_enabled": self.signal_projection_enabled,
+            "signal_target_projection_enabled": self.signal_target_projection_enabled,
             "eligibility_enabled": self.eligibility_enabled,
             "association_enabled": self.association_enabled,
             "modulation_enabled": self.modulation_enabled,
@@ -1256,6 +1295,7 @@ class SubjectVMRuntime:
             ),
             "eligibility_accounting": asdict(self.eligibility_accounting),
             "signal_projection_accounting": asdict(self.signal_projection_accounting),
+            "signal_target_projection_accounting": asdict(self.signal_target_projection_accounting),
             "trace_storage": (
                 None if self.trace_storage is None else self.trace_storage.diagnostics()
             ),
@@ -1315,6 +1355,9 @@ class SubjectVMRuntime:
             signal_projection_accounting=SubjectVMSignalProjectionAccounting(
                 **asdict(self.signal_projection_accounting)
             ),
+            signal_target_projection_accounting=SubjectVMSignalTargetProjectionAccounting(
+                **asdict(self.signal_target_projection_accounting)
+            ),
         )
 
 
@@ -1333,6 +1376,7 @@ __all__ = [
     "RUNTIME_SCHEMA_V11",
     "RUNTIME_SCHEMA_V12",
     "RUNTIME_SCHEMA_V13",
+    "RUNTIME_SCHEMA_V14",
     "STAGE1_DEVICE_CONTRACT",
     "STAGE2_DEVICE_CONTRACT",
     "STAGE3_DEVICE_CONTRACT",

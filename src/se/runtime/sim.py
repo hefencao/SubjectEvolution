@@ -149,7 +149,11 @@ from .observation import RuntimeObservationMixin
 from .share_settlement import commit_shares, finalize_share_capacity
 from .embodied import apply_material_repair, movement_cost_with_power
 from .harvest_commit import commit_harvest_resolution
-from .signalling import emit_actor_signals
+from .signalling import (
+    emit_actor_signals,
+    record_signal_step_stats,
+    resolved_signal_transfer_targets,
+)
 from .harvest_contest import commit_harvest_contest, decay_recent_contest_pressure, resolve_harvest_contest
 from .load_burden import load_movement_energy, load_speed_multiplier, raw_resource_load_fraction
 from .resource_metabolism import (
@@ -641,13 +645,6 @@ class Simulation(RuntimeObservationMixin, SimulationCheckpointMixin, SimulationE
             target_groups,
             amounts,
             tick=self.tick,
-        )
-    def _emit_signals(
-        self, actors: np.ndarray, cells: np.ndarray, local_resources: np.ndarray,
-        target_indices: np.ndarray, strength_multiplier: np.ndarray | None = None,
-    ):
-        return emit_actor_signals(
-            self, actors, cells, local_resources, target_indices, strength_multiplier
         )
     def _flush_signal_emissions(self, plan: SignalEmissionPlan | None = None) -> None:
         """Commit channel batches whose modeled delivery cadence is due now."""
@@ -1529,27 +1526,18 @@ class Simulation(RuntimeObservationMixin, SimulationCheckpointMixin, SimulationE
                 stats.direct_messages,
                 signal_energy,
                 signal_projection,
-            ) = self._emit_signals(
+            ) = emit_actor_signals(
+                self,
                 signal_actors,
                 cells[signal_observation_rows],
                 local_resources[signal_observation_rows],
                 intents.target_index[signal_rows],
                 signal_strength_multiplier[signal_actors],
+                candidate_targets=partners[signal_observation_rows],
             )
-            signal_energy_delta = float(
-                signal_energy
-                - signal_actors.size * float(cfg.entities.signal_cost)
+            record_signal_step_stats(
+                self, stats, signal_actors, signal_energy, signal_projection
             )
-            stats.functional_module_signal_energy = 0.0 if abs(signal_energy_delta) < 1.0e-12 else signal_energy_delta
-            self.total_functional_module_signal_energy_delta += (
-                stats.functional_module_signal_energy
-            )
-            if signal_projection is not None:
-                stats.subject_vm_signal_projection_rows = int(signal_projection.rows.size)
-                stats.subject_vm_signal_projection_active_paths = signal_projection.total_active_paths
-                stats.subject_vm_signal_projection_cost_units = signal_projection.total_counted_cost_units
-                stats.subject_vm_signal_projection_energy = signal_projection.total_physical_energy
-            stats.signals = int(signal_actors.size)
         self._flush_signal_emissions(signal_plan)
         observe_reconnaissance_step(
             self, active=active, load_fraction=load_fraction_full, actions=intents.action,
@@ -1559,17 +1547,16 @@ class Simulation(RuntimeObservationMixin, SimulationCheckpointMixin, SimulationE
             self.cfg.knowledge.enabled
             and not self.knowledge_transfer_ablation_enabled
         ):
+            signal_transfer_targets = resolved_signal_transfer_targets(
+                self, intents.target_index[signal_rows]
+            )
             transfer_plan = self.knowledge.plan_transfers(
                 sender_entity_indices=(
                     intents.carrier_index[signal_rows]
                     if signal_rows.size
                     else np.empty(0, dtype=np.int32)
                 ),
-                receiver_entity_indices=(
-                    intents.target_index[signal_rows]
-                    if signal_rows.size
-                    else np.empty(0, dtype=np.int32)
-                ),
+                receiver_entity_indices=signal_transfer_targets,
                 entity_ids=ent.entity_id,
                 primary_subject_ids=ent.primary_subject_id,
                 alive=ent.alive,

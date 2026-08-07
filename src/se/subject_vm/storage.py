@@ -25,7 +25,8 @@ STORAGE_SCHEMA_V2 = "se-subject-vm-storage-v2"
 STORAGE_SCHEMA_V3 = "se-subject-vm-storage-v3"
 STORAGE_SCHEMA_V4 = "se-subject-vm-storage-v4"
 STORAGE_SCHEMA_V5 = "se-subject-vm-storage-v5"
-STORAGE_SCHEMA = "se-subject-vm-storage-v6"
+STORAGE_SCHEMA_V6 = "se-subject-vm-storage-v6"
+STORAGE_SCHEMA = "se-subject-vm-storage-v7"
 ACTIVATION_PHASE_MASK = np.uint8(1)
 LOCAL_ELIGIBILITY_FLAG = np.uint8(1)
 SUPPORTED_PLASTICITY_FLAGS = np.uint8(LOCAL_ELIGIBILITY_FLAG)
@@ -85,6 +86,8 @@ class SubjectVMStorage:
         self.node_trace_gate = np.zeros((e, n), dtype=np.float32)
         self.node_signal_port = np.full((e, n), -1, dtype=np.int16)
         self.node_signal_gate = np.zeros((e, n), dtype=np.float32)
+        self.node_target_port = np.full((e, n), -1, dtype=np.int16)
+        self.node_target_gate = np.zeros((e, n), dtype=np.float32)
         self.node_recall_port = np.full((e, n), -1, dtype=np.int16)
         self.node_recall_gate = np.zeros((e, n), dtype=np.float32)
         self.node_eligibility_gate = np.zeros((e, n), dtype=np.float32)
@@ -189,6 +192,8 @@ class SubjectVMStorage:
         self.node_trace_gate[rows] = 0.0
         self.node_signal_port[rows] = -1
         self.node_signal_gate[rows] = 0.0
+        self.node_target_port[rows] = -1
+        self.node_target_gate[rows] = 0.0
         self.node_recall_port[rows] = -1
         self.node_recall_gate[rows] = 0.0
         self.node_eligibility_gate[rows] = 0.0
@@ -268,6 +273,8 @@ class SubjectVMStorage:
             "node_trace_gate",
             "node_signal_port",
             "node_signal_gate",
+            "node_target_port",
+            "node_target_gate",
             "node_recall_port",
             "node_recall_gate",
             "node_eligibility_gate",
@@ -355,12 +362,21 @@ class SubjectVMStorage:
         ) + names[insertion:]
 
     @classmethod
-    def snapshot_array_names(cls) -> tuple[str, ...]:
+    def stage6_snapshot_array_names(cls) -> tuple[str, ...]:
         names = cls.stage5_snapshot_array_names()
         insertion = names.index("node_recall_port")
         return names[:insertion] + (
             "node_signal_port",
             "node_signal_gate",
+        ) + names[insertion:]
+
+    @classmethod
+    def snapshot_array_names(cls) -> tuple[str, ...]:
+        names = cls.stage6_snapshot_array_names()
+        insertion = names.index("node_recall_port")
+        return names[:insertion] + (
+            "node_target_port",
+            "node_target_gate",
         ) + names[insertion:]
 
     def snapshot_state(self) -> dict[str, Any]:
@@ -385,7 +401,7 @@ class SubjectVMStorage:
     ) -> "SubjectVMStorage":
         schema = payload.get("schema")
         if schema not in {
-            STORAGE_SCHEMA, STORAGE_SCHEMA_V5, STORAGE_SCHEMA_V4, STORAGE_SCHEMA_V3, STORAGE_SCHEMA_V2, STORAGE_SCHEMA_V1
+            STORAGE_SCHEMA, STORAGE_SCHEMA_V6, STORAGE_SCHEMA_V5, STORAGE_SCHEMA_V4, STORAGE_SCHEMA_V3, STORAGE_SCHEMA_V2, STORAGE_SCHEMA_V1
         }:
             raise ValueError("unsupported subject_vm storage snapshot schema")
         if schema == STORAGE_SCHEMA_V1 and cfg.activation_enabled:
@@ -418,6 +434,8 @@ class SubjectVMStorage:
             names = result.stage4_snapshot_array_names()
         elif schema == STORAGE_SCHEMA_V5:
             names = result.stage5_snapshot_array_names()
+        elif schema == STORAGE_SCHEMA_V6:
+            names = result.stage6_snapshot_array_names()
         else:
             names = result.snapshot_array_names()
         for name in names:
@@ -532,6 +550,8 @@ class SubjectVMStorage:
             "node_output_gate",
             "node_trace_gate",
             "node_recall_gate",
+            "node_signal_gate",
+            "node_target_gate",
             "node_eligibility_gate",
         ):
             if np.any(~np.isfinite(getattr(self, name)[expressed])):
@@ -545,6 +565,12 @@ class SubjectVMStorage:
             raise ValueError("subject_vm input port is outside the approved schema")
         if np.any(output_port < -1) or np.any(output_port >= 8):
             raise ValueError("subject_vm output port is outside the approved schema")
+        target_port = self.node_target_port[expressed]
+        if self.cfg.signal_target_projection.enabled:
+            if np.any(target_port < -1) or np.any(target_port >= self.cfg.signal_target_projection.target_width):
+                raise ValueError("subject_vm target projection port is outside the configured slot width")
+        elif np.any(target_port != -1) or np.any(self.node_target_gate[expressed] != 0.0):
+            raise ValueError("disabled subject_vm target projection requires inactive node target ports")
         trace_port = self.node_trace_port[expressed]
         if self.cfg.schema in {
             SUBJECT_VM_STAGE3_SCHEMA,

@@ -62,6 +62,12 @@ SUBJECT_VM_SIGNAL_PROJECTION_EVOLUTION_DISABLED_SCHEMA = "disabled"
 SUBJECT_VM_SIGNAL_PROJECTION_EVOLUTION_SCHEMA = "bounded-heritable-signal-projection-v1"
 SUBJECT_VM_SIGNAL_PROJECTION_PHYSICAL_COST_DISABLED_SCHEMA = "disabled"
 SUBJECT_VM_SIGNAL_PROJECTION_PHYSICAL_COST_SCHEMA = "signal-carrier-projection-physical-energy-v1"
+SUBJECT_VM_SIGNAL_TARGET_PROJECTION_DISABLED_SCHEMA = "disabled"
+SUBJECT_VM_SIGNAL_TARGET_PROJECTION_SCHEMA = "bounded-role-neutral-partner-slot-v1"
+SUBJECT_VM_SIGNAL_TARGET_PROJECTION_EVOLUTION_DISABLED_SCHEMA = "disabled"
+SUBJECT_VM_SIGNAL_TARGET_PROJECTION_EVOLUTION_SCHEMA = "bounded-heritable-signal-target-projection-v1"
+SUBJECT_VM_SIGNAL_TARGET_PROJECTION_PHYSICAL_COST_DISABLED_SCHEMA = "disabled"
+SUBJECT_VM_SIGNAL_TARGET_PROJECTION_PHYSICAL_COST_SCHEMA = "signal-target-projection-physical-energy-v1"
 SUBJECT_VM_THOUGHT_EVENT_RECALL_CONTENT_MODES = (
     "identity",
     "rotate-one-coordinate-control",
@@ -450,6 +456,43 @@ class SubjectVMSignalProjectionConfig:
 
 
 @dataclass(frozen=True)
+class SubjectVMSignalTargetProjectionEvolutionConfig:
+    """Heritable role-neutral candidate-slot projection mutation contract."""
+
+    schema: str = SUBJECT_VM_SIGNAL_TARGET_PROJECTION_EVOLUTION_DISABLED_SCHEMA
+    enabled: bool = False
+    mutation_probability: float = 0.0
+    port_mutation_probability: float = 0.0
+    gate_mutation_probability: float = 0.0
+    gate_mutation_std: float = 0.0
+    gate_min: float = 0.0
+    gate_max: float = 0.0
+
+
+@dataclass(frozen=True)
+class SubjectVMSignalTargetProjectionPhysicalCostConfig:
+    """Content-independent physical debit for active target projection paths."""
+
+    schema: str = SUBJECT_VM_SIGNAL_TARGET_PROJECTION_PHYSICAL_COST_DISABLED_SCHEMA
+    enabled: bool = False
+    active_path_cost_units: int = 0
+    energy_per_cost_unit: float = 0.0
+
+
+@dataclass(frozen=True)
+class SubjectVMSignalTargetProjectionConfig:
+    """Bounded graph-node readout into role-neutral sampled-partner slots."""
+
+    schema: str = SUBJECT_VM_SIGNAL_TARGET_PROJECTION_DISABLED_SCHEMA
+    enabled: bool = False
+    target_width: int = 0
+    score_clip: float = 0.0
+    max_active_paths: int = 0
+    evolution: SubjectVMSignalTargetProjectionEvolutionConfig = SubjectVMSignalTargetProjectionEvolutionConfig()
+    physical_cost: SubjectVMSignalTargetProjectionPhysicalCostConfig = SubjectVMSignalTargetProjectionPhysicalCostConfig()
+
+
+@dataclass(frozen=True)
 class SubjectVMConfig:
     """Disabled-by-default partitioned graph capacity contract."""
 
@@ -470,6 +513,7 @@ class SubjectVMConfig:
     evaluation: SubjectVMEvaluationConfig = SubjectVMEvaluationConfig()
     thought_event: SubjectVMThoughtEventConfig = SubjectVMThoughtEventConfig()
     signal_projection: SubjectVMSignalProjectionConfig = SubjectVMSignalProjectionConfig()
+    signal_target_projection: SubjectVMSignalTargetProjectionConfig = SubjectVMSignalTargetProjectionConfig()
 
     @property
     def total_node_capacity(self) -> int:
@@ -585,6 +629,10 @@ class SubjectVMConfig:
     @property
     def signal_projection_enabled(self) -> bool:
         return bool(self.signal_projection.enabled)
+
+    @property
+    def signal_target_projection_enabled(self) -> bool:
+        return bool(self.signal_target_projection.enabled)
 
 
 def _scan_forbidden_keys(value: Any, path: str = "subject_vm") -> None:
@@ -1125,6 +1173,64 @@ def _load_signal_projection_config(raw: Any) -> SubjectVMSignalProjectionConfig:
     )
 
 
+def _load_signal_target_projection_evolution_config(raw: Any) -> SubjectVMSignalTargetProjectionEvolutionConfig:
+    if raw is None:
+        return SubjectVMSignalTargetProjectionEvolutionConfig()
+    if not isinstance(raw, Mapping):
+        raise ValueError("subject_vm.signal_target_projection.evolution must be an object")
+    allowed = {"schema", "enabled", "mutation_probability", "port_mutation_probability", "gate_mutation_probability", "gate_mutation_std", "gate_min", "gate_max"}
+    unknown = sorted(set(raw) - allowed)
+    if unknown:
+        raise ValueError(f"unknown subject_vm.signal_target_projection.evolution fields: {unknown}")
+    return SubjectVMSignalTargetProjectionEvolutionConfig(
+        schema=str(raw.get("schema", SUBJECT_VM_SIGNAL_TARGET_PROJECTION_EVOLUTION_DISABLED_SCHEMA)),
+        enabled=bool(raw.get("enabled", False)),
+        mutation_probability=float(raw.get("mutation_probability", 0.0)),
+        port_mutation_probability=float(raw.get("port_mutation_probability", 0.0)),
+        gate_mutation_probability=float(raw.get("gate_mutation_probability", 0.0)),
+        gate_mutation_std=float(raw.get("gate_mutation_std", 0.0)),
+        gate_min=float(raw.get("gate_min", 0.0)),
+        gate_max=float(raw.get("gate_max", 0.0)),
+    )
+
+
+def _load_signal_target_projection_physical_cost_config(raw: Any) -> SubjectVMSignalTargetProjectionPhysicalCostConfig:
+    if raw is None:
+        return SubjectVMSignalTargetProjectionPhysicalCostConfig()
+    if not isinstance(raw, Mapping):
+        raise ValueError("subject_vm.signal_target_projection.physical_cost must be an object")
+    allowed = {"schema", "enabled", "active_path_cost_units", "energy_per_cost_unit"}
+    unknown = sorted(set(raw) - allowed)
+    if unknown:
+        raise ValueError(f"unknown subject_vm.signal_target_projection.physical_cost fields: {unknown}")
+    return SubjectVMSignalTargetProjectionPhysicalCostConfig(
+        schema=str(raw.get("schema", SUBJECT_VM_SIGNAL_TARGET_PROJECTION_PHYSICAL_COST_DISABLED_SCHEMA)),
+        enabled=bool(raw.get("enabled", False)),
+        active_path_cost_units=int(raw.get("active_path_cost_units", 0)),
+        energy_per_cost_unit=float(raw.get("energy_per_cost_unit", 0.0)),
+    )
+
+
+def _load_signal_target_projection_config(raw: Any) -> SubjectVMSignalTargetProjectionConfig:
+    if raw is None:
+        return SubjectVMSignalTargetProjectionConfig()
+    if not isinstance(raw, Mapping):
+        raise ValueError("subject_vm.signal_target_projection must be an object")
+    allowed = {"schema", "enabled", "target_width", "score_clip", "max_active_paths", "evolution", "physical_cost"}
+    unknown = sorted(set(raw) - allowed)
+    if unknown:
+        raise ValueError(f"unknown subject_vm.signal_target_projection fields: {unknown}")
+    return SubjectVMSignalTargetProjectionConfig(
+        schema=str(raw.get("schema", SUBJECT_VM_SIGNAL_TARGET_PROJECTION_DISABLED_SCHEMA)),
+        enabled=bool(raw.get("enabled", False)),
+        target_width=int(raw.get("target_width", 0)),
+        score_clip=float(raw.get("score_clip", 0.0)),
+        max_active_paths=int(raw.get("max_active_paths", 0)),
+        evolution=_load_signal_target_projection_evolution_config(raw.get("evolution")),
+        physical_cost=_load_signal_target_projection_physical_cost_config(raw.get("physical_cost")),
+    )
+
+
 def load_subject_vm_config(raw: Mapping[str, Any] | None) -> SubjectVMConfig:
     """Parse an optional Subject VM section without inventing legacy fields."""
     if raw is None:
@@ -1148,6 +1254,7 @@ def load_subject_vm_config(raw: Mapping[str, Any] | None) -> SubjectVMConfig:
         "evaluation",
         "thought_event",
         "signal_projection",
+        "signal_target_projection",
     }
     unknown = sorted(set(raw) - allowed)
     if unknown:
@@ -1196,6 +1303,7 @@ def load_subject_vm_config(raw: Mapping[str, Any] | None) -> SubjectVMConfig:
         evaluation=_load_evaluation_config(raw.get("evaluation")),
         thought_event=_load_thought_event_config(raw.get("thought_event")),
         signal_projection=_load_signal_projection_config(raw.get("signal_projection")),
+        signal_target_projection=_load_signal_target_projection_config(raw.get("signal_target_projection")),
     )
     validate_subject_vm_config(cfg)
     return cfg
@@ -1787,6 +1895,46 @@ def _validate_disabled_signal_projection(cfg: SubjectVMSignalProjectionConfig) -
         raise ValueError("disabled subject_vm signal projection requires exact defaults")
 
 
+def _validate_signal_target_projection(cfg: SubjectVMSignalTargetProjectionConfig) -> None:
+    if cfg.schema != SUBJECT_VM_SIGNAL_TARGET_PROJECTION_SCHEMA or not cfg.enabled:
+        raise ValueError("enabled subject_vm signal target projection requires the approved schema")
+    if not 1 <= cfg.target_width <= 16:
+        raise ValueError("subject_vm signal target projection target_width must be in [1, 16]")
+    if not 0.0 < cfg.score_clip <= 64.0:
+        raise ValueError("subject_vm signal target projection score_clip must be in (0, 64]")
+    if not 1 <= cfg.max_active_paths <= 64:
+        raise ValueError("subject_vm signal target projection max_active_paths must be in [1, 64]")
+    evolution = cfg.evolution
+    if evolution.enabled:
+        if evolution.schema != SUBJECT_VM_SIGNAL_TARGET_PROJECTION_EVOLUTION_SCHEMA:
+            raise ValueError("enabled signal target projection evolution requires approved schema")
+        for name in ("mutation_probability", "port_mutation_probability", "gate_mutation_probability"):
+            value = float(getattr(evolution, name))
+            if not 0.0 <= value <= 1.0:
+                raise ValueError(f"subject_vm signal target projection {name} must be in [0, 1]")
+        if not 0.0 < evolution.gate_mutation_std <= 64.0:
+            raise ValueError("signal target projection gate_mutation_std must be in (0, 64]")
+        if not -64.0 <= evolution.gate_min < evolution.gate_max <= 64.0:
+            raise ValueError("signal target projection gate bounds must be ordered in [-64, 64]")
+    elif evolution != SubjectVMSignalTargetProjectionEvolutionConfig():
+        raise ValueError("disabled signal target projection evolution requires exact defaults")
+    physical = cfg.physical_cost
+    if physical.enabled:
+        if physical.schema != SUBJECT_VM_SIGNAL_TARGET_PROJECTION_PHYSICAL_COST_SCHEMA:
+            raise ValueError("enabled signal target projection physical cost requires approved schema")
+        if not 1 <= physical.active_path_cost_units <= 1_000_000:
+            raise ValueError("signal target projection active_path_cost_units must be in [1, 1000000]")
+        if not 0.0 < physical.energy_per_cost_unit <= 1.0:
+            raise ValueError("signal target projection energy_per_cost_unit must be in (0, 1]")
+    elif physical != SubjectVMSignalTargetProjectionPhysicalCostConfig():
+        raise ValueError("disabled signal target projection physical cost requires exact defaults")
+
+
+def _validate_disabled_signal_target_projection(cfg: SubjectVMSignalTargetProjectionConfig) -> None:
+    if cfg != SubjectVMSignalTargetProjectionConfig():
+        raise ValueError("disabled subject_vm signal target projection requires exact defaults")
+
+
 def validate_subject_vm_config(cfg: SubjectVMConfig) -> None:
     """Validate the frozen Stage-1 through Stage-3C-5 contracts."""
     if cfg.enabled:
@@ -1796,6 +1944,12 @@ def validate_subject_vm_config(cfg: SubjectVMConfig) -> None:
                 raise ValueError("signal projection requires active Subject VM graph execution")
         else:
             _validate_disabled_signal_projection(cfg.signal_projection)
+        if cfg.signal_target_projection.enabled:
+            _validate_signal_target_projection(cfg.signal_target_projection)
+            if not cfg.activation_enabled:
+                raise ValueError("signal target projection requires active Subject VM graph execution")
+        else:
+            _validate_disabled_signal_target_projection(cfg.signal_target_projection)
         if cfg.schema not in {
             SUBJECT_VM_STAGE1_SCHEMA,
             SUBJECT_VM_STAGE2_SCHEMA,
@@ -2273,6 +2427,44 @@ def _disabled_signal_projection_payload(value: Any) -> bool:
     )
 
 
+def _disabled_signal_target_projection_payload(value: Any) -> bool:
+    if value is None:
+        return True
+    if not isinstance(value, Mapping):
+        return False
+    evolution = value.get("evolution")
+    physical = value.get("physical_cost")
+    evolution_disabled = evolution is None or (
+        isinstance(evolution, Mapping)
+        and evolution.get("schema")
+        == SUBJECT_VM_SIGNAL_TARGET_PROJECTION_EVOLUTION_DISABLED_SCHEMA
+        and evolution.get("enabled") is False
+        and float(evolution.get("mutation_probability", 0.0)) == 0.0
+        and float(evolution.get("port_mutation_probability", 0.0)) == 0.0
+        and float(evolution.get("gate_mutation_probability", 0.0)) == 0.0
+        and float(evolution.get("gate_mutation_std", 0.0)) == 0.0
+        and float(evolution.get("gate_min", 0.0)) == 0.0
+        and float(evolution.get("gate_max", 0.0)) == 0.0
+    )
+    physical_disabled = physical is None or (
+        isinstance(physical, Mapping)
+        and physical.get("schema")
+        == SUBJECT_VM_SIGNAL_TARGET_PROJECTION_PHYSICAL_COST_DISABLED_SCHEMA
+        and physical.get("enabled") is False
+        and int(physical.get("active_path_cost_units", 0)) == 0
+        and float(physical.get("energy_per_cost_unit", 0.0)) == 0.0
+    )
+    return (
+        value.get("schema") == SUBJECT_VM_SIGNAL_TARGET_PROJECTION_DISABLED_SCHEMA
+        and value.get("enabled") is False
+        and int(value.get("target_width", 0)) == 0
+        and float(value.get("score_clip", 0.0)) == 0.0
+        and int(value.get("max_active_paths", 0)) == 0
+        and evolution_disabled
+        and physical_disabled
+    )
+
+
 def strip_disabled_subject_vm_section(payload: dict[str, Any]) -> dict[str, Any]:
     """Remove exact inert extensions without changing frozen identities."""
     section = payload.get("subject_vm")
@@ -2338,6 +2530,10 @@ def strip_disabled_subject_vm_section(payload: dict[str, Any]) -> dict[str, Any]
         section.get("signal_projection")
     ):
         section.pop("signal_projection", None)
+    if isinstance(section, dict) and _disabled_signal_target_projection_payload(
+        section.get("signal_target_projection")
+    ):
+        section.pop("signal_target_projection", None)
     if (
         section.get("enabled") is False
         and section.get("schema") == SUBJECT_VM_DISABLED_SCHEMA
@@ -2409,6 +2605,12 @@ __all__ = [
     "SUBJECT_VM_SIGNAL_PROJECTION_EVOLUTION_SCHEMA",
     "SUBJECT_VM_SIGNAL_PROJECTION_PHYSICAL_COST_DISABLED_SCHEMA",
     "SUBJECT_VM_SIGNAL_PROJECTION_PHYSICAL_COST_SCHEMA",
+    "SUBJECT_VM_SIGNAL_TARGET_PROJECTION_DISABLED_SCHEMA",
+    "SUBJECT_VM_SIGNAL_TARGET_PROJECTION_SCHEMA",
+    "SUBJECT_VM_SIGNAL_TARGET_PROJECTION_EVOLUTION_DISABLED_SCHEMA",
+    "SUBJECT_VM_SIGNAL_TARGET_PROJECTION_EVOLUTION_SCHEMA",
+    "SUBJECT_VM_SIGNAL_TARGET_PROJECTION_PHYSICAL_COST_DISABLED_SCHEMA",
+    "SUBJECT_VM_SIGNAL_TARGET_PROJECTION_PHYSICAL_COST_SCHEMA",
     "SUBJECT_VM_THOUGHT_EVENT_RECALL_CONTENT_MODES",
     "SubjectVMActivationConfig",
     "SubjectVMAssociationConfig",
@@ -2431,6 +2633,9 @@ __all__ = [
     "SubjectVMSignalProjectionConfig",
     "SubjectVMSignalProjectionEvolutionConfig",
     "SubjectVMSignalProjectionPhysicalCostConfig",
+    "SubjectVMSignalTargetProjectionConfig",
+    "SubjectVMSignalTargetProjectionEvolutionConfig",
+    "SubjectVMSignalTargetProjectionPhysicalCostConfig",
     "load_subject_vm_config",
     "strip_disabled_subject_vm_section",
     "validate_subject_vm_config",

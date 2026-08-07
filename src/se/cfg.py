@@ -383,6 +383,8 @@ SIGNAL_ACTION_EMISSION_LEGACY_SCHEMA = "legacy-public-plus-direct-v1"
 SIGNAL_ACTION_EMISSION_ROLE_NEUTRAL_DIRECT_ONLY_SCHEMA = "role-neutral-direct-only-v1"
 DIRECT_MESSAGE_INGRESS_LEGACY_SCHEMA = "legacy-fold-into-semantic-summary-v1"
 DIRECT_MESSAGE_INGRESS_SUBJECT_VM_ROLE_NEUTRAL_SCHEMA = "subject-vm-role-neutral-carrier-v1"
+SIGNAL_TARGET_SELECTION_FIXED_FIRST_SCHEMA = "fixed-first-sampled-partner-v1"
+SIGNAL_TARGET_SELECTION_SUBJECT_VM_SCHEMA = "subject-vm-target-projection-v1"
 
 
 @dataclass(frozen=True)
@@ -405,6 +407,7 @@ class InformationConfig:
     # semantic summary field-only and publishes direct carriers only to the
     # existing Subject-VM signal-0/1/2 ports.
     direct_message_ingress_schema: str = DIRECT_MESSAGE_INGRESS_LEGACY_SCHEMA
+    signal_target_selection_schema: str = SIGNAL_TARGET_SELECTION_FIXED_FIRST_SCHEMA
     # Which physical resource state a SIGNAL action reports.  Archived runs use
     # the pre-action observation; the opt-in v2 path samples the authoritative
     # post-harvest field so implicit depletion competition reaches the resource
@@ -2440,6 +2443,17 @@ def validate_config(cfg: SimulationConfig) -> None:
         DIRECT_MESSAGE_INGRESS_SUBJECT_VM_ROLE_NEUTRAL_SCHEMA,
     }:
         raise ValueError("information.direct_message_ingress_schema is unsupported")
+    if cfg.information.signal_target_selection_schema not in {
+        SIGNAL_TARGET_SELECTION_FIXED_FIRST_SCHEMA, SIGNAL_TARGET_SELECTION_SUBJECT_VM_SCHEMA,
+    }:
+        raise ValueError("information.signal_target_selection_schema is unsupported")
+    if cfg.information.signal_target_selection_schema == SIGNAL_TARGET_SELECTION_SUBJECT_VM_SCHEMA:
+        if cfg.information.signal_action_emission_schema != SIGNAL_ACTION_EMISSION_ROLE_NEUTRAL_DIRECT_ONLY_SCHEMA:
+            raise ValueError("Subject-VM signal target selection requires role-neutral direct-only signalling")
+        if not cfg.subject_vm.signal_target_projection_enabled:
+            raise ValueError("Subject-VM signal target selection requires target projection")
+        if int(cfg.subject_vm.signal_target_projection.target_width) != int(cfg.policy.partner_samples):
+            raise ValueError("Subject-VM signal target projection width must equal policy.partner_samples")
     if (
         cfg.information.signal_action_emission_schema
         == SIGNAL_ACTION_EMISSION_ROLE_NEUTRAL_DIRECT_ONLY_SCHEMA

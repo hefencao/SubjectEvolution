@@ -5,7 +5,10 @@ from typing import Any
 
 import numpy as np
 
-from se.cfg import SIGNAL_ACTION_EMISSION_ROLE_NEUTRAL_DIRECT_ONLY_SCHEMA
+from se.cfg import (
+    SIGNAL_ACTION_EMISSION_ROLE_NEUTRAL_DIRECT_ONLY_SCHEMA,
+    SIGNAL_TARGET_SELECTION_SUBJECT_VM_SCHEMA,
+)
 from se.env.danger_evidence import (
     DANGER_EVIDENCE_SCALE,
     danger_evidence_enabled,
@@ -21,6 +24,54 @@ from se.runtime.signal_transport import (
 )
 
 
+def record_signal_projection_stats(
+    stats: Any,
+    signal_projection: SubjectVMSignalProjectionBatch | None,
+    target_projection: Any | None,
+) -> None:
+    if signal_projection is not None:
+        stats.subject_vm_signal_projection_rows = int(signal_projection.rows.size)
+        stats.subject_vm_signal_projection_active_paths = signal_projection.total_active_paths
+        stats.subject_vm_signal_projection_cost_units = signal_projection.total_counted_cost_units
+        stats.subject_vm_signal_projection_energy = signal_projection.total_physical_energy
+    if target_projection is not None:
+        stats.subject_vm_signal_target_projection_rows = int(target_projection.rows.size)
+        stats.subject_vm_signal_target_projection_active_paths = target_projection.total_active_paths
+        stats.subject_vm_signal_target_projection_cost_units = target_projection.total_counted_cost_units
+        stats.subject_vm_signal_target_projection_energy = target_projection.total_physical_energy
+
+
+def record_signal_step_stats(
+    simulation: Any,
+    stats: Any,
+    actors: np.ndarray,
+    signal_energy: float,
+    signal_projection: SubjectVMSignalProjectionBatch | None,
+) -> None:
+    delta = float(
+        signal_energy - actors.size * float(simulation.cfg.entities.signal_cost)
+    )
+    stats.functional_module_signal_energy = 0.0 if abs(delta) < 1.0e-12 else delta
+    simulation.total_functional_module_signal_energy_delta += (
+        stats.functional_module_signal_energy
+    )
+    record_signal_projection_stats(
+        stats, signal_projection, simulation.subject_vm.last_signal_target_projection_batch
+    )
+    stats.signals = int(actors.size)
+
+
+def resolved_signal_transfer_targets(
+    simulation: Any, fallback_targets: np.ndarray
+) -> np.ndarray:
+    batch = simulation.subject_vm.last_signal_target_projection_batch
+    return (
+        np.asarray(batch.selected_targets, dtype=np.int32)
+        if batch is not None
+        else np.asarray(fallback_targets, dtype=np.int32)
+    )
+
+
 def emit_actor_signals(
     simulation: Any,
     actors: np.ndarray,
@@ -28,6 +79,7 @@ def emit_actor_signals(
     local_resources: np.ndarray,
     target_indices: np.ndarray,
     strength_multiplier: np.ndarray | None = None,
+    candidate_targets: np.ndarray | None = None,
 ) -> tuple[SignalEmissionPlan, int, float, SubjectVMSignalProjectionBatch | None]:
     if actors.size == 0:
         return SignalEmissionPlan(()), 0, 0.0, None
@@ -101,6 +153,27 @@ def emit_actor_signals(
         multiplier.astype(np.float64)
     )
     ent.energy[actors] -= signal_energy.astype(np.float32)
+    if (
+        simulation.cfg.information.signal_target_selection_schema
+        == SIGNAL_TARGET_SELECTION_SUBJECT_VM_SCHEMA
+    ):
+        if candidate_targets is None:
+            raise RuntimeError(
+                "Subject-VM signal target selection requires sampled partner candidates"
+            )
+        candidates = np.asarray(candidate_targets, dtype=np.int32)
+        expected_shape = (actors.size, int(simulation.cfg.policy.partner_samples))
+        if candidates.shape != expected_shape:
+            raise ValueError(
+                f"signal target candidates must have shape {expected_shape}; got {candidates.shape}"
+            )
+        target_batch = simulation.subject_vm.project_signal_target_slots(actors, candidates)
+        target_indices = target_batch.selected_targets
+        target_energy = np.asarray(target_batch.physical_energy, dtype=np.float64)
+        ent.energy[actors] -= target_energy.astype(np.float32)
+        signal_energy += target_energy
+    else:
+        simulation.subject_vm.last_signal_target_projection_batch = None
     valid_target = (target_indices >= 0) & ent.alive[target_indices]
     safe_targets = np.where(valid_target, target_indices, 0)
     transport = direct_message_transport(simulation, actors, target_indices)
@@ -148,4 +221,4 @@ def emit_actor_signals(
     )
 
 
-__all__ = ["emit_actor_signals"]
+__all__ = ["emit_actor_signals", "record_signal_projection_stats", "record_signal_step_stats", "resolved_signal_transfer_targets"]
