@@ -65,6 +65,7 @@ Git 工件职责必须区分：
 - **分支删除硬规则**：自动化或代理只允许删除“相对其基线恰好一个提交，且该同一 commit 已经是 `main` 祖先”的分支。多提交分支、未合并分支、HOLD/ARCHIVE 分支、以及仅被不同 SHA 的 promotion 重新实现过的 exploration 分支一律不得删除。Exact Patch Replay 默认不自动删除任何分支。
 - promotion manifest 必须明确列出每个 promotion commit，以及按 exact tree 对应的 exploration commit。被正式接受的 design/preregister 提交也必须出现在 promotion 序列中，不能留给操作员逐分支猜测是否需要 merge。
 - 含 merge commit 的历史不能由 Exact Patch Replay v1 伪装成线性历史；必须保留 Git bundle/snapshot 做归档，并在 promotion 上清理/重做为可审查的线性接受序列，或升级未来明确支持 merge topology 的 replay 协议。
+- **日常增量交付硬规则**：凡本轮使 `main` 前进或需要操作员同步源码，必须在完整灾难恢复包之外提供独立 Exact Patch Replay patchset（逐提交 patches + `REPLAY_MANIFEST.json` + 自包含 `replay.py`/`replay.sh`），并在最终回复给出基于既有本地仓库的 `--dry-run`、正式 apply/replay、结果 verify 具体命令。不得把“删除整个项目再解压完整包”作为正常升级流程；完整包只用于新环境、仓库损坏或操作员主动选择的灾难恢复。
 
 portable handoff 必须来自干净、具名的 Git 分支，并验证 baseline 是 HEAD 祖先；未提交工作树不得仅靠 manifest 中的 HEAD 冒充已封缄状态。
 

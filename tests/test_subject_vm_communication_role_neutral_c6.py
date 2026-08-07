@@ -76,13 +76,16 @@ def test_c6b_assessment_is_frozen_and_target_selection_remains_blocked() -> None
 
 def test_epoch_freezes_c6b_boundary_without_advancing_st0_or_evolved_communication() -> None:
     epoch = json.loads((ROOT / "protocols/epochs/subject_graph_vm_v1.json").read_text())
-    status = "communication-c6b-role-neutral-runtime-qualified-c5r-and-target-selection-pending"
+    status = "communication-c5r-replicated-c7-target-selection-qualified-c8-preregistration-next"
     assert epoch["status"] == status
     assert epoch["current_stage"] == status
     contract = epoch["subject_vm_communication_c6_contract"]
     assert contract["c6b_role_neutral_direct_runtime_qualified"] is True
     assert contract["receiver_target_selection_subject_owned"] is False
-    assert contract["c5r_result_available"] is False
+    assert contract["c5r_result_available"] is True
+    assert contract["c5r_independent_replication_qualified"] is True
+    assert contract["c7_target_selection_result_available"] is True
+    assert contract["c7_target_selection_subject_owned"] is True
     assert contract["evolved_communication_experiment_authorized"] is False
     assert contract["structured_sensory_ingress_authorized"] is False
     assert contract["gpu_subject_vm_action_path_qualified"] is False

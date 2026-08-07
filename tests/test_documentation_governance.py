@@ -245,3 +245,15 @@ def test_exact_patch_replay_reflog_and_branch_preservation_boundary_is_documente
     assert "正常的 `am:` reflog" in text
     assert "不得删除已经生成的 replay 分支" in text
     assert "legacy-ref-only" in text
+
+
+def test_daily_main_updates_require_standalone_checked_patch_replay_delivery() -> None:
+    agents = (ROOT / "AGENTS.md").read_text(encoding="utf-8")
+    governance = (ROOT / "docs" / "PROJECT_GOVERNANCE.md").read_text(encoding="utf-8")
+    workflow = (ROOT / "docs" / "WORKFLOW_PROFILES.md").read_text(encoding="utf-8")
+    assert "日常增量交付硬规则" in agents
+    assert "不得把“删除整个项目再解压完整包”作为正常升级流程" in agents
+    assert "独立增量工件" in governance
+    assert "dry-run/apply/verify" in governance
+    assert "完整项目 ZIP" in governance and "灾难恢复" in governance
+    assert "必须额外导出独立 Exact Patch Replay 增量包" in workflow

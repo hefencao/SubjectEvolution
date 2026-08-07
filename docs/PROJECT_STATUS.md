@@ -2,11 +2,11 @@
 版本：**0.193.0**
 ## 当前迭代身份
 - 当前 main 版本：**`0.193.0`**
-- 进度类型：**`[EVOLVE-SUBJECT]` COMM-C6b role-neutral direct runtime qualified / C5R + subject-owned target selection pending**
-- Git 标题：**`[EVOLVE-SUBJECT] communication: isolate role-neutral direct runtime and target ownership`**
-- 集成处置：**`PROMOTE`**（C6b仅资格化默认关闭的role-neutral direct-only runtime；C5R仍本地待跑，target selection仍非subject-owned）
+- 进度类型：**`[EVOLVE-SUBJECT]` COMM-C5R independently replicated / C7 subject-owned target selection qualified / C8 preregistration next**
+- Git 标题：**`[EVOLVE-SUBJECT] communication: qualify independent ecological replication and subject-owned target selection`**
+- 集成处置：**`PROMOTE`**（C5R独立固定instrument生态复制与C7短程target ownership均资格；仍不授权evolved communication结论）
 - 验证等级：**`INTEGRATION`**；不运行新的大规模长tick面板
-- 当前边界：**C6a低幅carrier因物理接收不完整而0/6未资格；C6b用C3已资格carrier=2.0与新seed `15311～15316` 达6/6，已隔离公共语义广播与legacy policy direct语义；receiver target仍固定为`partners[:,0]`，C5R `15201～15206`仍待本地复制**
+- 当前边界：**C5R新seed `15201～15206` 72/72通过、support最低11，独立复现固定instrument生态桥；C7新seed `15401～15406` 6/6资格化heritable Subject Graph partner-slot target projection，candidate discovery仍沿用既有4-slot采样；下一步只授权C8预注册，不宣称evolved communication**
 
 ## 类型化任务进度树
 ```text
@@ -56,9 +56,9 @@ SubjectEvolution
 │   ├── [DONE-REPLICATED] 新seed `14301～14306` 256-founder独立复现；support最低12，四block与因果有效性全部通过
 │   ├── [DONE-PREREQUISITE] COMM-C1～C3：neutral receiver seam、legacy adapter、role-neutral Subject Graph sender projection与content-independent cost
 │   ├── [DONE] COMM-C4/C4b：generic shuffle未资格；balanced-opposite版完整因果通信链资格
-│   ├── [DONE] COMM-C5固定instrument生态桥；72/72 branch有效、support最低12；C5R新seed独立复制仍由本地执行
+│   ├── [DONE-REPLICATED] COMM-C5/C5R固定instrument生态桥；原panel support最低12，独立`15201～15206` support最低11，72/72均有效
 │   ├── [DONE-NOT-QUALIFIED] COMM-C6a role-neutral direct-only前置；语义隔离/成本通过，但低幅carrier物理接收不完整，0/6
-│   ├── [DONE-PREREQUISITE] COMM-C6b新seed `15311～15316` 6/6；public语义广播与legacy policy direct语义已隔离；target selection仍固定first partner
+│   ├── [DONE-PREREQUISITE] COMM-C6b角色中立direct runtime；C7 `15401～15406` 6/6进一步资格化独立heritable target-slot projection与物理成本
 │   └── [PARKED] delayed-two-cue composition 行为资格；与communication保持正交
 ├── [ENGINEERING] 运行时、工具、测试与打包
 │   ├── [DONE] 完整 masked action probability 的 study-only 只读重建

@@ -260,6 +260,8 @@ promotion manifest 必须列出 promotion commits 与对应 exploration tree map
 
 Exact Patch Replay v1 只接受线性历史。含 merge commit 的探索历史仍应由 Git bundle/snapshot 保存原对象和 topology；正式 promotion 应清理或重做成线性接受序列后再 replay。不得把 flatten 后的 patch series描述成原 merge topology。
 
+正常日常升级必须把 Exact Patch Replay 作为**独立增量工件**交付，而不只把它藏在新的完整项目 ZIP 内。每个增量工件必须包含逐提交 promotion/exploration patches、manifest 与自包含 replay script；最终回复必须给出针对操作员现有仓库的 dry-run/apply/verify 命令。完整项目 ZIP 继续保留，但仅作为新环境或灾难恢复基线，不能要求操作员每轮删除现有项目后重新解压。
+
 完整项目交付默认把本轮 replay payload 放进项目内部，例如：
 
 ```text
