@@ -902,12 +902,15 @@ class HybridGpuRuntime:
         # Delayed messages are an event queue owned by the CPU commit path.
         # Decode and capacity-resolve them into a sparse immutable plan; the
         # device observation stage materializes slots only for actual receivers.
-        direct = information._receive_direct_plan(
+        direct_events = information._receive_direct_events(
             active_host,
             entity.entity_id,
             sensor_quality_host,
             run_seed,
             tick,
+        )
+        direct = information._legacy_direct_message_plan(
+            direct_events, run_seed, tick
         )
         if self._measure_transfers:
             self._host_to_device_bytes += direct.semantic_transfer_nbytes
@@ -1381,6 +1384,7 @@ class HybridGpuRuntime:
                 uncertainty=self._download(device_info.uncertainty).astype(
                     np.float32, copy=False
                 ),
+                received_signal_events=direct_events,
             )
             if need_host_information
             else None

@@ -11,6 +11,141 @@ from .random_api import RandomContext, Stream, bernoulli, normal, uniform01
 from .reductions import stable_segmented_sum, validate_cell_ids
 
 
+SIGNAL_CARRIER_WIDTH = 3
+SIGNAL_RECEIVER_EVENT_SCHEMA = "neutral-direct-signal-event-batch-v1"
+
+
+def _signal_event_ids(
+    run_seed: int,
+    tick: int,
+    source_ids: np.ndarray,
+    receiver_ids: np.ndarray,
+) -> np.ndarray:
+    """Return deterministic role-neutral keys for one emitted direct signal.
+
+    The full identity remains the tuple ``(run_seed, emit_tick, source_id,
+    receiver_id)``.  The uint64 key is a compact join key; it does not consume
+    the simulation random stream and never carries semantic meaning.
+    """
+
+    source = np.asarray(source_ids, dtype=np.uint64)
+    receiver = np.asarray(receiver_ids, dtype=np.uint64)
+    if source.shape != receiver.shape:
+        raise ValueError("signal event source and receiver ids must align")
+    mask = np.uint64(0xFFFFFFFFFFFFFFFF)
+    with np.errstate(over="ignore"):
+        value = source ^ (receiver * np.uint64(0x9E3779B97F4A7C15))
+        value ^= np.uint64((int(run_seed) * 0xD1342543DE82EF95) & int(mask))
+        value ^= np.uint64((int(tick) * 0xA24BAED4963EE407) & int(mask))
+        value += np.uint64(0x9E3779B97F4A7C15)
+        value = (value ^ (value >> np.uint64(30))) * np.uint64(0xBF58476D1CE4E5B9)
+        value = (value ^ (value >> np.uint64(27))) * np.uint64(0x94D049BB133111EB)
+        value ^= value >> np.uint64(31)
+    return np.where(value == 0, np.uint64(1), value).astype(np.uint64, copy=False)
+
+
+@dataclass(frozen=True)
+class ReceivedSignalEventBatch:
+    """Sparse physical receiver events before legacy semantic adaptation.
+
+    ``carrier_values`` are the three historical carrier coordinates after
+    physical transport, source noise, receiver detection and receiver noise.
+    They are deliberately not named resource/danger/social here.  The legacy
+    adapter may still interpret/rotate those coordinates exactly as before,
+    while a future structured sensory ingress can consume this batch directly.
+    """
+
+    schema: str
+    row_count: int
+    capacity: int
+    event_ids: np.ndarray
+    receiver_rows: np.ndarray
+    receiver_ids: np.ndarray
+    slots: np.ndarray
+    source_ids: np.ndarray
+    emit_ticks: np.ndarray
+    scheduled_receive_ticks: np.ndarray
+    receive_tick: int
+    carrier_values: np.ndarray
+    ages: np.ndarray
+    transport_confidences: np.ndarray
+    reception_confidences: np.ndarray
+    receiver_quality: np.ndarray
+
+    def __post_init__(self) -> None:
+        if self.schema != SIGNAL_RECEIVER_EVENT_SCHEMA:
+            raise ValueError("unsupported signal receiver event schema")
+        count = int(np.asarray(self.event_ids).size)
+        vectors = (
+            self.receiver_rows,
+            self.receiver_ids,
+            self.slots,
+            self.source_ids,
+            self.emit_ticks,
+            self.scheduled_receive_ticks,
+            self.ages,
+            self.transport_confidences,
+            self.reception_confidences,
+            self.receiver_quality,
+        )
+        if self.row_count < 0 or self.capacity < 0 or self.receive_tick < 0:
+            raise ValueError("signal receiver event dimensions/tick must be non-negative")
+        if any(np.asarray(value).shape != (count,) for value in vectors):
+            raise ValueError("signal receiver event vectors must have equal length")
+        carriers = np.asarray(self.carrier_values)
+        if carriers.shape != (count, SIGNAL_CARRIER_WIDTH):
+            raise ValueError("signal receiver events require three carrier coordinates")
+        rows = np.asarray(self.receiver_rows)
+        slots = np.asarray(self.slots)
+        events = np.asarray(self.event_ids)
+        receivers = np.asarray(self.receiver_ids)
+        sources = np.asarray(self.source_ids)
+        if count and (
+            np.any(events == 0)
+            or np.any(receivers == 0)
+            or np.any(sources == 0)
+            or np.any(rows < 0)
+            or np.any(rows >= self.row_count)
+            or np.any(slots < 0)
+            or np.any(slots >= self.capacity)
+            or np.any(rows[1:] < rows[:-1])
+            or np.any((rows[1:] == rows[:-1]) & (slots[1:] <= slots[:-1]))
+            or np.any(np.asarray(self.scheduled_receive_ticks) < np.asarray(self.emit_ticks))
+            or np.any(np.asarray(self.scheduled_receive_ticks) > self.receive_tick)
+            or np.any(~np.isfinite(carriers))
+            or np.any(carriers < 0.0)
+            or np.any(~np.isfinite(self.transport_confidences))
+            or np.any(~np.isfinite(self.reception_confidences))
+            or np.any(~np.isfinite(self.receiver_quality))
+        ):
+            raise ValueError("signal receiver events contain invalid canonical values")
+
+    @classmethod
+    def empty(cls, row_count: int, capacity: int, receive_tick: int) -> "ReceivedSignalEventBatch":
+        return cls(
+            schema=SIGNAL_RECEIVER_EVENT_SCHEMA,
+            row_count=int(row_count),
+            capacity=int(capacity),
+            event_ids=np.empty(0, dtype=np.uint64),
+            receiver_rows=np.empty(0, dtype=np.int32),
+            receiver_ids=np.empty(0, dtype=np.uint64),
+            slots=np.empty(0, dtype=np.int32),
+            source_ids=np.empty(0, dtype=np.uint64),
+            emit_ticks=np.empty(0, dtype=np.int64),
+            scheduled_receive_ticks=np.empty(0, dtype=np.int64),
+            receive_tick=int(receive_tick),
+            carrier_values=np.empty((0, SIGNAL_CARRIER_WIDTH), dtype=np.float32),
+            ages=np.empty(0, dtype=np.uint32),
+            transport_confidences=np.empty(0, dtype=np.float32),
+            reception_confidences=np.empty(0, dtype=np.float32),
+            receiver_quality=np.empty(0, dtype=np.float32),
+        )
+
+    @property
+    def size(self) -> int:
+        return int(self.event_ids.size)
+
+
 @dataclass
 class InformationObservation:
     signals: np.ndarray
@@ -26,6 +161,7 @@ class InformationObservation:
     partner_group_match: np.ndarray
     partner_mask: np.ndarray
     uncertainty: np.ndarray
+    received_signal_events: ReceivedSignalEventBatch | None = None
 
 
 @dataclass(frozen=True)
@@ -156,6 +292,7 @@ class PendingMessageBatch:
     time, so queued data is never repeatedly split on later observations.
     """
 
+    event_ids: np.ndarray
     source_ids: np.ndarray
     receiver_ids: np.ndarray
     payloads: np.ndarray
@@ -309,7 +446,7 @@ class DirectMessageObservationPlan:
 class InformationSystem:
     """Three-channel field: resource, danger and social guidance."""
 
-    CHANNELS = 3
+    CHANNELS = SIGNAL_CARRIER_WIDTH
 
     def __init__(self, cfg: SimulationConfig) -> None:
         self.cfg = cfg
@@ -387,6 +524,7 @@ class InformationSystem:
             return 0
         source_ids = np.asarray(source_ids[valid], dtype=np.uint64)
         receiver_ids = np.asarray(receiver_ids[valid], dtype=np.uint64)
+        event_ids = _signal_event_ids(run_seed, tick, source_ids, receiver_ids)
         values = np.asarray(payloads[valid], dtype=np.float64).copy()
         confidence = np.clip(np.asarray(confidences[valid], dtype=np.float64), 0.0, 1.0)
         channel_ctx = RandomContext(run_seed, tick, phase=31, stream=Stream.SIGNAL_CHANNEL)
@@ -412,6 +550,7 @@ class InformationSystem:
             selected = delays == delay
             self.pending_messages.append(
                 PendingMessageBatch(
+                    event_ids=event_ids[selected],
                     source_ids=source_ids[selected],
                     receiver_ids=receiver_ids[selected],
                     payloads=values[selected],
@@ -422,17 +561,24 @@ class InformationSystem:
             )
         return int(source_ids.size)
 
-    def _receive_direct_plan(
+    def _receive_direct_events(
         self,
         active: np.ndarray,
         stable_ids: np.ndarray,
         sensor_quality: np.ndarray,
         run_seed: int,
         tick: int,
-    ) -> DirectMessageObservationPlan:
-        """Consume due messages into a sparse canonical observation plan."""
+    ) -> ReceivedSignalEventBatch:
+        """Consume due direct messages into a neutral physical event batch.
+
+        This stage owns delivery timing, receiver resolution, detection,
+        capacity arbitration and receiver noise.  It intentionally does not
+        assign semantic channel meaning or apply the historical classification
+        permutation; that remains a legacy adapter concern.
+        """
+
         capacity = self.cfg.information.direct_message_capacity
-        empty = DirectMessageObservationPlan.empty(active.size, capacity)
+        empty = ReceivedSignalEventBatch.empty(active.size, capacity, tick)
         if capacity == 0 or not self.pending_messages:
             return empty
 
@@ -447,25 +593,28 @@ class InformationSystem:
         if not due:
             return empty
 
-        # Stable ordering keeps attention truncation independent of incidental
-        # queue insertion order.
+        event_ids = np.concatenate([batch.event_ids for batch in due])
         source_ids = np.concatenate([batch.source_ids for batch in due])
         receiver_ids = np.concatenate([batch.receiver_ids for batch in due])
         emit_ticks = np.concatenate(
             [np.full(batch.source_ids.size, batch.emit_tick, dtype=np.int64) for batch in due]
         )
+        scheduled_receive_ticks = np.concatenate(
+            [np.full(batch.source_ids.size, batch.receive_tick, dtype=np.int64) for batch in due]
+        )
         payloads = np.concatenate([batch.payloads for batch in due])
         confidences = np.concatenate([batch.confidences for batch in due])
+        # Preserve the historical attention ordering exactly.  Signal event
+        # identity is metadata and must not become a new arbitration owner.
         order = np.lexsort((emit_ticks, source_ids, receiver_ids))
+        event_ids = event_ids[order]
         source_ids = source_ids[order]
         receiver_ids = receiver_ids[order]
         emit_ticks = emit_ticks[order]
+        scheduled_receive_ticks = scheduled_receive_ticks[order]
         payloads = payloads[order]
         confidences = confidences[order]
 
-        # Entity slots are not ordered by stable ID after births and deaths.
-        # Resolve every receiver to its dense active row with one stable sort
-        # and binary lookup rather than a Python dictionary lookup per event.
         active_ids = stable_ids[active].astype(np.uint64, copy=False)
         id_order = np.argsort(active_ids, kind="stable")
         sorted_ids = active_ids[id_order]
@@ -477,9 +626,11 @@ class InformationSystem:
             return empty
 
         rows = id_order[safe_location[valid]].astype(np.int32, copy=False)
+        event_ids = event_ids[valid]
         source_ids = source_ids[valid]
         receiver_ids = receiver_ids[valid]
         emit_ticks = emit_ticks[valid]
+        scheduled_receive_ticks = scheduled_receive_ticks[valid]
         payloads = payloads[valid]
         confidences = confidences[valid]
         quality = np.clip(sensor_quality[active[rows]], 0.05, 2.0).astype(np.float64)
@@ -491,17 +642,15 @@ class InformationSystem:
             decode_ctx,
             receiver_ids,
             np.clip(
-                (1.0 - self.cfg.information.channel_loss) * quality * (0.2 + 0.8 * strength),
+                (1.0 - self.cfg.information.channel_loss)
+                * quality
+                * (0.2 + 0.8 * strength),
                 0.0,
                 1.0,
             ),
             draw_index=source_ids & np.uint64(0x7FFFFFFF),
         )
 
-        # The reference semantics keep the first ``capacity`` successfully
-        # detected messages per receiver in the stable order above.  Prefix
-        # sums reproduce that exact attention allocation without per-message
-        # Python state.
         group_start = np.empty(receiver_ids.size, dtype=bool)
         group_start[0] = True
         group_start[1:] = receiver_ids[1:] != receiver_ids[:-1]
@@ -515,56 +664,106 @@ class InformationSystem:
 
         rows = rows[accepted]
         slots = slots[accepted].astype(np.int32, copy=False)
+        event_ids = event_ids[accepted]
         source_ids = source_ids[accepted]
         receiver_ids = receiver_ids[accepted]
         emit_ticks = emit_ticks[accepted]
+        scheduled_receive_ticks = scheduled_receive_ticks[accepted]
         payloads = payloads[accepted]
         confidences = confidences[accepted]
         quality = quality[accepted]
 
-        decoded = payloads.copy()
+        carriers = payloads.copy()
         draw_base = (source_ids + np.uint64(1)) & np.uint64(0x7FFFFFFF)
         for channel in range(self.CHANNELS):
-            decoded[:, channel] += normal(
+            carriers[:, channel] += normal(
                 decode_ctx,
                 receiver_ids,
                 0.0,
                 self.cfg.information.receiver_noise / quality,
                 draw_index=(draw_base + np.uint64(channel * 17)) & np.uint64(0x7FFFFFFF),
             )
-        decoded = np.maximum(decoded, 0.0)
-        mistaken = bernoulli(
-            decode_ctx,
-            receiver_ids,
-            np.clip(self.cfg.information.classification_error / quality, 0.0, 1.0),
-            draw_index=(source_ids + np.uint64(71)) & np.uint64(0x7FFFFFFF),
-        )
-        if np.any(mistaken):
-            shift = 1 + (source_ids[mistaken] % np.uint64(self.CHANNELS - 1)).astype(np.int32)
-            columns = (np.arange(self.CHANNELS)[None, :] - shift[:, None]) % self.CHANNELS
-            decoded[mistaken] = np.take_along_axis(decoded[mistaken], columns, axis=1)
-        decoded = decoded.astype(np.float32)
-        message_age = np.maximum(tick - emit_ticks, 0).astype(np.uint32)
-        message_confidence = np.clip(
-            confidences * quality / (1.0 + self.cfg.information.receiver_noise), 0.0, 1.0
+        carriers = np.maximum(carriers, 0.0).astype(np.float32)
+        ages = np.maximum(tick - emit_ticks, 0).astype(np.uint32)
+        reception_confidence = np.clip(
+            confidences * quality / (1.0 + self.cfg.information.receiver_noise),
+            0.0,
+            1.0,
         ).astype(np.float32)
-        message_corruption = mistaken.astype(np.uint8)
 
-        # Active rows are slot ordered while the queue is stable-ID ordered.
-        # Canonicalize by row once on the CPU; stable sorting preserves the
-        # original source/emit ordering and therefore the legacy slot sums.
         canonical = np.argsort(rows, kind="stable")
-        return DirectMessageObservationPlan(
+        return ReceivedSignalEventBatch(
+            schema=SIGNAL_RECEIVER_EVENT_SCHEMA,
             row_count=active.size,
             capacity=capacity,
+            event_ids=event_ids[canonical].astype(np.uint64, copy=False),
             receiver_rows=rows[canonical].astype(np.int32, copy=False),
+            receiver_ids=receiver_ids[canonical].astype(np.uint64, copy=False),
             slots=slots[canonical].astype(np.int32, copy=False),
-            payloads=decoded[canonical],
-            ages=message_age[canonical],
-            confidences=message_confidence[canonical],
             source_ids=source_ids[canonical].astype(np.uint64, copy=False),
-            corruption=message_corruption[canonical],
+            emit_ticks=emit_ticks[canonical].astype(np.int64, copy=False),
+            scheduled_receive_ticks=scheduled_receive_ticks[canonical].astype(np.int64, copy=False),
+            receive_tick=int(tick),
+            carrier_values=carriers[canonical],
+            ages=ages[canonical],
+            transport_confidences=confidences[canonical].astype(np.float32, copy=False),
+            reception_confidences=reception_confidence[canonical],
+            receiver_quality=quality[canonical].astype(np.float32, copy=False),
         )
+
+    def _legacy_direct_message_plan(
+        self,
+        events: ReceivedSignalEventBatch,
+        run_seed: int,
+        tick: int,
+    ) -> DirectMessageObservationPlan:
+        """Adapt neutral receiver events to the historical three-channel plan."""
+
+        empty = DirectMessageObservationPlan.empty(events.row_count, events.capacity)
+        if not events.size:
+            return empty
+        decoded = events.carrier_values.copy()
+        decode_ctx = RandomContext(run_seed, tick, phase=43, stream=Stream.SIGNAL_DECODING)
+        mistaken = bernoulli(
+            decode_ctx,
+            events.receiver_ids,
+            np.clip(
+                self.cfg.information.classification_error
+                / events.receiver_quality.astype(np.float64),
+                0.0,
+                1.0,
+            ),
+            draw_index=(events.source_ids + np.uint64(71)) & np.uint64(0x7FFFFFFF),
+        )
+        if np.any(mistaken):
+            shift = 1 + (events.source_ids[mistaken] % np.uint64(self.CHANNELS - 1)).astype(np.int32)
+            columns = (np.arange(self.CHANNELS)[None, :] - shift[:, None]) % self.CHANNELS
+            decoded[mistaken] = np.take_along_axis(decoded[mistaken], columns, axis=1)
+        return DirectMessageObservationPlan(
+            row_count=events.row_count,
+            capacity=events.capacity,
+            receiver_rows=events.receiver_rows,
+            slots=events.slots,
+            payloads=decoded.astype(np.float32, copy=False),
+            ages=events.ages,
+            confidences=events.reception_confidences,
+            source_ids=events.source_ids,
+            corruption=mistaken.astype(np.uint8),
+        )
+
+    def _receive_direct_plan(
+        self,
+        active: np.ndarray,
+        stable_ids: np.ndarray,
+        sensor_quality: np.ndarray,
+        run_seed: int,
+        tick: int,
+    ) -> DirectMessageObservationPlan:
+        """Backward-compatible legacy plan built from neutral receiver events."""
+        events = self._receive_direct_events(
+            active, stable_ids, sensor_quality, run_seed, tick
+        )
+        return self._legacy_direct_message_plan(events, run_seed, tick)
 
     def _receive_direct(
         self,
@@ -595,6 +794,9 @@ class InformationSystem:
         raw = self.field.reshape(self.CHANNELS, -1)[:, cell_ids].T.astype(np.float64)
         raw_age = self.age.reshape(self.CHANNELS, -1)[:, cell_ids].T.astype(np.float32)
         quality = np.clip(sensor_quality[active], 0.05, 2.0)
+        received_signal_events = self._receive_direct_events(
+            active, stable_ids, sensor_quality, run_seed, tick
+        )
         (
             messages,
             message_mask,
@@ -602,7 +804,9 @@ class InformationSystem:
             message_confidence,
             message_source_id,
             message_corruption,
-        ) = self._receive_direct(active, stable_ids, sensor_quality, run_seed, tick)
+        ) = self._legacy_direct_message_plan(
+            received_signal_events, run_seed, tick
+        ).materialize()
 
         detect_ctx = RandomContext(run_seed, tick, phase=40, stream=Stream.SIGNAL_DETECTION)
         strength = raw / (1.0 + raw)
@@ -699,4 +903,5 @@ class InformationSystem:
             partner_group_match=group_match.astype(np.float32),
             partner_mask=partner_mask,
             uncertainty=uncertainty,
+            received_signal_events=received_signal_events,
         )

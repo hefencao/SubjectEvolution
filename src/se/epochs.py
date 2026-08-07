@@ -308,6 +308,7 @@ def _filter_pending_messages(
         if np.any(keep):
             result.append(
                 PendingMessageBatch(
+                    event_ids=batch.event_ids[keep].copy(),
                     source_ids=batch.source_ids[keep].copy(),
                     receiver_ids=batch.receiver_ids[keep].copy(),
                     payloads=batch.payloads[keep].copy(),

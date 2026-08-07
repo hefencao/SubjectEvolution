@@ -1,0 +1,43 @@
+{
+  "schema": "se-subject-vm-communication-receiver-c1-target-v1",
+  "project_version": "0.193.0",
+  "status": "qualified-neutral-signal-receiver-event-seam-and-legacy-adapter",
+  "study": "studies/d1z_subject_vm_communication_receiver_c1_v1/study.json",
+  "formal_assessment_fixture": "tests/fixtures/subject_vm_communication_receiver_c1_v1.json",
+  "seed_panel": [
+    15011,
+    15012,
+    15013,
+    15014,
+    15015,
+    15016
+  ],
+  "layers": {
+    "C0_physical_transport": "reused-existing-not-requalified",
+    "C1_neutral_receiver_event_seam": "qualified",
+    "C2_legacy_three_channel_adapter": "qualified",
+    "C3_evolvable_sender_projection": "not-implemented",
+    "C4_communication_factorial": "blocked"
+  },
+  "receiver_event_contract": {
+    "event_identity": "deterministic-run-seed-emit-tick-source-receiver-key-v1",
+    "stable_sender_receiver_identity": true,
+    "emit_and_scheduled_receive_tick": true,
+    "transport_and_reception_confidence": true,
+    "carrier_coordinates_semantically_unowned": true
+  },
+  "compatibility": {
+    "subject_vm_input_port_schema_changed": false,
+    "legacy_signal_summary_changed": false,
+    "event_metadata_action_owner": false,
+    "structured_ingress_enabled": false
+  },
+  "communication_factorial_authorized": false,
+  "language_claim_authorized": false,
+  "next_stage": "C3 bounded ThoughtEvent/node-state to carrier emission projection with explicit physical cost.",
+  "evidence_identity": {
+    "study_sha256": "4fd27f845e0868646f82e1dad5278411e58a5051ab49d6f1919588f3b7c910af",
+    "assessment_sha256": "bf472e5f12b54d6a034abff9cb18661a4b202e08815ed4258df0fff94eb8185b"
+  },
+  "registry_sha256": "90865686558b1b982fc01af4a43a3f3ba9520587c2ab18d63f52589f92ff94a7"
+}

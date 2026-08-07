@@ -1,0 +1,18 @@
+{
+  "schema": "se-study-definition-v1",
+  "study_id": "d1z_subject_vm_communication_receiver_c1_v1",
+  "title": "COMM-C1/C2 neutral SignalEvent receiver seam and legacy adapter",
+  "status": "formal-controlled-communication-prerequisite",
+  "scientific_stage": "subject-vm-communication-receiver-c1-c2",
+  "integration_disposition": "hold",
+  "validation_profile": "integration",
+  "authorization": {
+    "seeds": [15011, 15012, 15013, 15014, 15015, 15016],
+    "message_count_per_seed": 8,
+    "physical_transport_reimplementation": false,
+    "subject_graph_emission_mapping": false,
+    "structured_sensory_ingress": false,
+    "communication_factorial": false,
+    "language_claim": false
+  }
+}
