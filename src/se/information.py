@@ -5,7 +5,10 @@ from collections.abc import Iterable
 from typing import Any
 import numpy as np
 
-from .cfg import SimulationConfig
+from .cfg import (
+    DIRECT_MESSAGE_INGRESS_SUBJECT_VM_ROLE_NEUTRAL_SCHEMA,
+    SimulationConfig,
+)
 from .env.signal import propagate_signal_field
 from .random_api import RandomContext, Stream, bernoulli, normal, uniform01
 from .reductions import stable_segmented_sum, validate_cell_ids
@@ -161,6 +164,9 @@ class InformationObservation:
     partner_group_match: np.ndarray
     partner_mask: np.ndarray
     uncertainty: np.ndarray
+    # Optional role-neutral three-carrier ingress consumed only by Subject VM.
+    # None preserves archived behavior by reusing ``signals`` exactly.
+    subject_vm_signals: np.ndarray | None = None
     received_signal_events: ReceivedSignalEventBatch | None = None
 
 
@@ -751,6 +757,26 @@ class InformationSystem:
             corruption=mistaken.astype(np.uint8),
         )
 
+    def _role_neutral_direct_message_plan(
+        self,
+        events: ReceivedSignalEventBatch,
+    ) -> DirectMessageObservationPlan:
+        """Materialize neutral carrier slots without legacy semantic rotation."""
+
+        if not events.size:
+            return DirectMessageObservationPlan.empty(events.row_count, events.capacity)
+        return DirectMessageObservationPlan(
+            row_count=events.row_count,
+            capacity=events.capacity,
+            receiver_rows=events.receiver_rows,
+            slots=events.slots,
+            payloads=events.carrier_values.astype(np.float32, copy=False),
+            ages=events.ages,
+            confidences=events.reception_confidences,
+            source_ids=events.source_ids,
+            corruption=np.zeros(events.size, dtype=np.uint8),
+        )
+
     def _receive_direct_plan(
         self,
         active: np.ndarray,
@@ -839,14 +865,31 @@ class InformationSystem:
                 mask[row] = np.roll(old_mask[row_pos], int(shift[row]))
 
         noisy = np.where(mask, noisy, 0.0)
-        # Direct messages are a distinct observation channel, but their decoded
-        # content is also folded into the semantic summary consumed by the
-        # existing policy backend.  The mask remains available for policies
-        # that need to distinguish field and point-to-point evidence.
-        if messages.shape[1]:
-            message_sum = (messages * message_mask[:, :, None]).sum(axis=1)
-            message_count = np.maximum(message_mask.sum(axis=1, keepdims=True), 1)
-            noisy += message_sum / message_count
+        # Keep the decoded direct carrier summary explicit.  Archived/default
+        # configurations fold it into the semantic resource/danger/social
+        # summary exactly as before.  The role-neutral Subject-VM ingress keeps
+        # the inherited policy summary field-only and routes direct carriers to
+        # the existing signal-0/1/2 graph ports instead.
+        role_neutral_ingress = (
+            self.cfg.information.direct_message_ingress_schema
+            == DIRECT_MESSAGE_INGRESS_SUBJECT_VM_ROLE_NEUTRAL_SCHEMA
+        )
+        direct_summary = np.zeros_like(noisy, dtype=np.float64)
+        if role_neutral_ingress:
+            neutral_plan = self._role_neutral_direct_message_plan(received_signal_events)
+            neutral_messages, neutral_mask, *_ = neutral_plan.materialize()
+            if neutral_messages.shape[1]:
+                message_sum = (neutral_messages * neutral_mask[:, :, None]).sum(axis=1)
+                message_count = np.maximum(neutral_mask.sum(axis=1, keepdims=True), 1)
+                direct_summary = message_sum / message_count
+            subject_vm_signals = direct_summary.astype(np.float32)
+        else:
+            if messages.shape[1]:
+                message_sum = (messages * message_mask[:, :, None]).sum(axis=1)
+                message_count = np.maximum(message_mask.sum(axis=1, keepdims=True), 1)
+                direct_summary = message_sum / message_count
+            noisy += direct_summary
+            subject_vm_signals = None
         noisy = noisy.astype(np.float32)
 
         partner_mask = partners >= 0
@@ -903,5 +946,6 @@ class InformationSystem:
             partner_group_match=group_match.astype(np.float32),
             partner_mask=partner_mask,
             uncertainty=uncertainty,
+            subject_vm_signals=subject_vm_signals,
             received_signal_events=received_signal_events,
         )

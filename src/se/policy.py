@@ -38,6 +38,26 @@ class Action(IntEnum):
     FLEE = 7
 
 
+TARGET_SELECTION_FIXED_FIRST_PARTNER_SCHEMA = "fixed-first-sampled-partner-v1"
+
+
+def select_partner_targets(partners: Any, active_count: int) -> Any:
+    """Return the historical first-sampled partner target without semantics.
+
+    This named seam is intentionally *not* an evolvable selector yet.  COMM-C6
+    audits it as the remaining runtime-owned communication-role dependency.
+    """
+
+    xp = backend_from_array(partners).xp
+    if partners.ndim != 2 or partners.shape[0] != active_count:
+        raise ValueError("partner target candidates must align with active rows")
+    return (
+        partners[:, 0].astype(xp.int32, copy=False)
+        if partners.shape[1] > 0
+        else xp.full(active_count, -1, dtype=xp.int32)
+    )
+
+
 @dataclass
 class PolicyDecision:
     action: np.ndarray
@@ -413,11 +433,7 @@ class ParametricPolicy:
         dx = (dx / magnitude).astype(xp.float32)
         dy = (dy / magnitude).astype(xp.float32)
 
-        selected_partner = (
-            partners[:, 0].astype(xp.int32, copy=False)
-            if partners.shape[1] > 0
-            else xp.full(active.size, -1, dtype=xp.int32)
-        )
+        selected_partner = select_partner_targets(partners, int(active.size))
         return PolicyDecision(
             action=action,
             probability=probability,

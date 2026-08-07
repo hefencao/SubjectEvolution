@@ -53,7 +53,11 @@ def subject_vm_action_potentials(
         fertility=simulation.entities.fertility[active],
         local_resources=local_resources,
         resource_capacity=simulation.cfg.environment.resource_capacity,
-        signals=information.signals,
+        signals=(
+            information.signals
+            if information.subject_vm_signals is None
+            else information.subject_vm_signals
+        ),
         uncertainty=information.uncertainty,
         retained_policy_state=simulation.entities.memory[active],
     )

@@ -18,7 +18,10 @@ import numpy as np
 
 from .backend import Backend, resolve_backend
 from .gpu_memory import GpuMemoryPoolController
-from .cfg import SimulationConfig
+from .cfg import (
+    DIRECT_MESSAGE_INGRESS_SUBJECT_VM_ROLE_NEUTRAL_SCHEMA,
+    SimulationConfig,
+)
 from .device_state import EntityDeviceCommitPlan
 from se.env.danger_evidence import DANGER_EVIDENCE_SCALE, danger_evidence_enabled, danger_evidence_quantized
 from .execution import ActionResolutionSnapshot, HarvestResolution
@@ -909,8 +912,13 @@ class HybridGpuRuntime:
             run_seed,
             tick,
         )
-        direct = information._legacy_direct_message_plan(
-            direct_events, run_seed, tick
+        direct = (
+            information._role_neutral_direct_message_plan(direct_events)
+            if (
+                self.cfg.information.direct_message_ingress_schema
+                == DIRECT_MESSAGE_INGRESS_SUBJECT_VM_ROLE_NEUTRAL_SCHEMA
+            )
+            else information._legacy_direct_message_plan(direct_events, run_seed, tick)
         )
         if self._measure_transfers:
             self._host_to_device_bytes += direct.semantic_transfer_nbytes
@@ -1383,6 +1391,13 @@ class HybridGpuRuntime:
                 ),
                 uncertainty=self._download(device_info.uncertainty).astype(
                     np.float32, copy=False
+                ),
+                subject_vm_signals=(
+                    None
+                    if device_info.subject_vm_signals is None
+                    else self._download(device_info.subject_vm_signals).astype(
+                        np.float32, copy=False
+                    )
                 ),
                 received_signal_events=direct_events,
             )

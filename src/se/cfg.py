@@ -379,6 +379,12 @@ class EntityConfig:
     danger_message_direction_weight: float = 0.0
 
 
+SIGNAL_ACTION_EMISSION_LEGACY_SCHEMA = "legacy-public-plus-direct-v1"
+SIGNAL_ACTION_EMISSION_ROLE_NEUTRAL_DIRECT_ONLY_SCHEMA = "role-neutral-direct-only-v1"
+DIRECT_MESSAGE_INGRESS_LEGACY_SCHEMA = "legacy-fold-into-semantic-summary-v1"
+DIRECT_MESSAGE_INGRESS_SUBJECT_VM_ROLE_NEUTRAL_SCHEMA = "subject-vm-role-neutral-carrier-v1"
+
+
 @dataclass(frozen=True)
 class InformationConfig:
     channel_loss: float
@@ -388,6 +394,17 @@ class InformationConfig:
     max_signal_delay: int
     direct_message_capacity: int = 16
     source_noise: float = 0.0
+    # Action-emission ownership.  Archived/default runs retain the historical
+    # public resource/danger/social field plus direct-message side effect.  The
+    # opt-in role-neutral mode suppresses those designer-semantic public field
+    # emissions and requires Subject-Graph direct carriers.
+    signal_action_emission_schema: str = SIGNAL_ACTION_EMISSION_LEGACY_SCHEMA
+    # Direct-message receiver ingress.  The historical path folds decoded
+    # direct carriers back into the semantic resource/danger/social summary
+    # consumed by the inherited policy.  The role-neutral path keeps that
+    # semantic summary field-only and publishes direct carriers only to the
+    # existing Subject-VM signal-0/1/2 ports.
+    direct_message_ingress_schema: str = DIRECT_MESSAGE_INGRESS_LEGACY_SCHEMA
     # Which physical resource state a SIGNAL action reports.  Archived runs use
     # the pre-action observation; the opt-in v2 path samples the authoritative
     # post-harvest field so implicit depletion competition reaches the resource
@@ -2413,6 +2430,29 @@ def validate_config(cfg: SimulationConfig) -> None:
         raise ValueError("max_signal_delay cannot be negative")
     if cfg.information.direct_message_capacity < 0:
         raise ValueError("direct_message_capacity cannot be negative")
+    if cfg.information.signal_action_emission_schema not in {
+        SIGNAL_ACTION_EMISSION_LEGACY_SCHEMA,
+        SIGNAL_ACTION_EMISSION_ROLE_NEUTRAL_DIRECT_ONLY_SCHEMA,
+    }:
+        raise ValueError("information.signal_action_emission_schema is unsupported")
+    if cfg.information.direct_message_ingress_schema not in {
+        DIRECT_MESSAGE_INGRESS_LEGACY_SCHEMA,
+        DIRECT_MESSAGE_INGRESS_SUBJECT_VM_ROLE_NEUTRAL_SCHEMA,
+    }:
+        raise ValueError("information.direct_message_ingress_schema is unsupported")
+    if (
+        cfg.information.signal_action_emission_schema
+        == SIGNAL_ACTION_EMISSION_ROLE_NEUTRAL_DIRECT_ONLY_SCHEMA
+    ):
+        if cfg.information.direct_message_capacity <= 0:
+            raise ValueError("role-neutral direct-only signalling requires direct-message capacity")
+        if (
+            cfg.information.direct_message_ingress_schema
+            != DIRECT_MESSAGE_INGRESS_SUBJECT_VM_ROLE_NEUTRAL_SCHEMA
+        ):
+            raise ValueError("role-neutral direct-only signalling requires role-neutral Subject-VM ingress")
+        if not cfg.subject_vm.signal_projection_enabled:
+            raise ValueError("role-neutral direct-only signalling requires Subject-VM signal projection")
     if cfg.information.resource_signal_observation_schema not in {
         "pre-action-local-v1",
         "post-harvest-current-v2",

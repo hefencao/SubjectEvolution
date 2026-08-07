@@ -13,7 +13,10 @@ from typing import Any
 import numpy as np
 
 from ..backend import Backend, resolve_backend
-from ..cfg import SimulationConfig
+from ..cfg import (
+    DIRECT_MESSAGE_INGRESS_SUBJECT_VM_ROLE_NEUTRAL_SCHEMA,
+    SimulationConfig,
+)
 from .danger_evidence import DANGER_EVIDENCE_SCALE
 from .resource_sensing import effective_resource_sensing_radius_levels
 from .process import build_environment_process, environment_process_metadata
@@ -894,6 +897,7 @@ class DeviceInformationField:
         mask = xp.where(misclassified[:, None], rotated_mask, mask)
         noisy = xp.where(mask, noisy, 0.0)
 
+        direct_summary = xp.zeros_like(noisy, dtype=xp.float64)
         if int(direct_rows.size):
             # The plan is already stable-sorted by receiver row and retains
             # legacy slot order within a receiver.  Materialize fixed slots
@@ -919,7 +923,18 @@ class DeviceInformationField:
             compact[compact_rows, direct_slots] = direct_payloads
             message_sum = compact.sum(axis=1)
             message_count = xp.maximum((ends - starts)[:, None], 1)
-            noisy[direct_rows[starts]] += message_sum / message_count
+            direct_summary[direct_rows[starts]] = message_sum / message_count
+        role_neutral_ingress = (
+            self.cfg.information.direct_message_ingress_schema
+            == DIRECT_MESSAGE_INGRESS_SUBJECT_VM_ROLE_NEUTRAL_SCHEMA
+        )
+        subject_vm_signals = (
+            direct_summary.astype(xp.float32)
+            if role_neutral_ingress
+            else None
+        )
+        if not role_neutral_ingress:
+            noisy += direct_summary
         noisy = noisy.astype(xp.float32)
 
         partner_mask = partner_indices >= 0
@@ -976,6 +991,7 @@ class DeviceInformationField:
             partner_group_match=group_match.astype(xp.float32),
             partner_mask=partner_mask,
             uncertainty=uncertainty,
+            subject_vm_signals=subject_vm_signals,
         )
 
     def to_numpy(self, value: Any) -> Any:

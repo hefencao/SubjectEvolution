@@ -225,6 +225,14 @@ def strip_inactive_extensions(payload: dict[str, Any]) -> dict[str, Any]:
             "direct_message_propagation_schema", "unbounded-direct-v1"
         )
         == "unbounded-direct-v1"
+        and information.get(
+            "signal_action_emission_schema", "legacy-public-plus-direct-v1"
+        )
+        == "legacy-public-plus-direct-v1"
+        and information.get(
+            "direct_message_ingress_schema", "legacy-fold-into-semantic-summary-v1"
+        )
+        == "legacy-fold-into-semantic-summary-v1"
         and float(
             information.get("direct_message_distance_decay_per_cell", 0.0)
         )
@@ -241,6 +249,8 @@ def strip_inactive_extensions(payload: dict[str, Any]) -> dict[str, Any]:
         for key in (
             "resource_signal_observation_schema",
             "direct_message_propagation_schema",
+            "signal_action_emission_schema",
+            "direct_message_ingress_schema",
             "direct_message_distance_decay_per_cell",
             "direct_message_terrain_resistance_fraction",
             "direct_message_medium_resistance_fraction",
