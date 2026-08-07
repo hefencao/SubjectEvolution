@@ -2,6 +2,7 @@ from __future__ import annotations
 
 import json
 from pathlib import Path
+import shutil
 from typing import Any
 
 from se.analysis.subject_vm_thought_chain_long_horizon_effectiveness import assess
@@ -18,6 +19,7 @@ from se.experiments.subject_vm_thought_chain_long_horizon_effectiveness import (
     expected_shards,
     load_registry,
     prepare_source,
+    verify_registry_inputs,
     write_plan,
 )
 
@@ -435,3 +437,133 @@ def test_scale_decision_is_canonical_and_authorizes_only_replication() -> None:
     assert decision["independent_replication_authorized"] is True
     assert decision["long_horizon_effectiveness_claim_authorized"] is False
     assert decision["baseline_128_reclassified"] is False
+
+
+def _copy_replication_input_project(tmp_path: Path) -> Path:
+    project = tmp_path / "project"
+    (project / "src" / "se").mkdir(parents=True)
+    (project / "pyproject.toml").write_text("[project]\nname='input-fixture'\n", encoding="utf-8")
+    relative_paths = [
+        "protocols/targets/subject_vm_thought_chain_independent_replication_256_v1.json",
+        "studies/d1n_staged_turnover_qualification_v1/frozen/qualification/source_config.json",
+        "studies/d1z_subject_vm_thought_chain_support_scale_256_v1/frozen/source_config.json",
+        "configs/mvp_short_subject_vm_thought_event_t13_physical_cost.json",
+        "configs/mvp_short_subject_vm_thought_event_t8_chain_dynamics.json",
+    ]
+    for relative in relative_paths:
+        source = ROOT / relative
+        target = project / relative
+        target.parent.mkdir(parents=True, exist_ok=True)
+        shutil.copy2(source, target)
+    return project
+
+
+def test_replication_registry_input_verification_is_project_root_relative(
+    tmp_path: Path, monkeypatch
+) -> None:
+    monkeypatch.chdir(tmp_path)
+    report = verify_registry_inputs(REPLICATION_REGISTRY)
+    assert report["passed"] is True
+    assert report["inputs"]["turnover"]["accepted_by"] == (
+        "materialized-canonical-json"
+    )
+    assert report["inputs"]["turnover"]["local_semantic_match"] is True
+    assert report["inputs"]["task"]["raw_exact"] is True
+    assert report["inputs"]["subject_vm"]["raw_exact"] is True
+
+
+def test_stale_derived_turnover_copy_is_reported_but_not_executed(
+    tmp_path: Path,
+) -> None:
+    project = _copy_replication_input_project(tmp_path)
+    registry = (
+        project
+        / "protocols"
+        / "targets"
+        / "subject_vm_thought_chain_independent_replication_256_v1.json"
+    )
+    local = (
+        project
+        / "studies"
+        / "d1z_subject_vm_thought_chain_support_scale_256_v1"
+        / "frozen"
+        / "source_config.json"
+    )
+    payload = json.loads(local.read_text(encoding="utf-8"))
+    payload["world"]["initial_entities"] = 128
+    local.write_text(json.dumps(payload, indent=4) + "\n", encoding="utf-8")
+
+    report = verify_registry_inputs(registry)
+    turnover = report["inputs"]["turnover"]
+    assert report["passed"] is True
+    assert turnover["local_semantic_match"] is False
+    assert turnover["local_copy_used"] is False
+    assert turnover["local_differences"] == [
+        {
+            "path": "$.world.initial_entities",
+            "expected": 256,
+            "actual": 128,
+            "kind": "value",
+        }
+    ]
+
+    record = prepare_source(registry, tmp_path / "analysis", 14301)
+    merged = json.loads(
+        (tmp_path / "analysis" / "merged_source_config.json").read_text(
+            encoding="utf-8"
+        )
+    )
+    verification = json.loads(
+        (tmp_path / "analysis" / "registry_input_verification.json").read_text(
+            encoding="utf-8"
+        )
+    )
+    assert merged["world"]["initial_entities"] == 256
+    assert record["initial_alive"] == 256
+    assert record["registry_input_verification_sha256"] == (
+        verification["verification_sha256"]
+    )
+
+
+def test_primary_task_semantic_change_is_rejected(tmp_path: Path) -> None:
+    project = _copy_replication_input_project(tmp_path)
+    registry = (
+        project
+        / "protocols"
+        / "targets"
+        / "subject_vm_thought_chain_independent_replication_256_v1.json"
+    )
+    task = project / "configs" / "mvp_short_subject_vm_thought_event_t8_chain_dynamics.json"
+    payload = json.loads(task.read_text(encoding="utf-8"))
+    payload["world"]["initial_entities"] = 31
+    task.write_text(json.dumps(payload, indent=2) + "\n", encoding="utf-8")
+    import pytest
+
+    with pytest.raises(ValueError, match="task config identity mismatch"):
+        verify_registry_inputs(registry)
+
+
+def test_replication_epoch_and_local_commands_bind_new_input_verification() -> None:
+    registry = load_registry(REPLICATION_REGISTRY)
+    epoch = json.loads(
+        (ROOT / "protocols/epochs/subject_graph_vm_v1.json").read_text(
+            encoding="utf-8"
+        )
+    )
+    contract = epoch["subject_vm_thought_chain_independent_replication_contract"]
+    assert contract["registry_sha256"] == registry["registry_sha256"]
+    assert contract["input_verification_required"] is True
+    assert contract["turnover_source_materialized_from_frozen_base"] is True
+    assert contract["local_frozen_copy_is_advisory"] is True
+
+    commands = (
+        ROOT
+        / "studies"
+        / "d1z_subject_vm_thought_chain_independent_replication_256_v1"
+        / "LOCAL_RUN_COMMANDS.md"
+    ).read_text(encoding="utf-8")
+    verify_position = commands.index("verify-inputs")
+    smoke_position = commands.index("## 可选短烟雾")
+    prepare_position = commands.index("## 生成六个共享 source")
+    assert verify_position < smoke_position < prepare_position
+    assert "registry_input_verification.json" in commands

@@ -35,7 +35,21 @@
     "ecological_world_max_entities": 2048,
     "task_template_world_initial_entities": 32,
     "task_template_world_fields_overwritten_by_ecological_source": true,
-    "task_subject_count": 16
+    "task_subject_count": 16,
+    "turnover_config_canonical_sha256": "1e1c36d5952ef005fb7072ad557e8501b88b1b9fbaa9320a0f7d47eaee8ddd52",
+    "subject_vm_config_canonical_sha256": "db152fa4e5ce0ca43c8a969d657cd7fc7dc3db005de2f2bf37585ac749658a9e",
+    "task_config_canonical_sha256": "b630fa28d2952fad99a52d2ee6b68195be525f8896893be576df8426324e387b",
+    "turnover_config_materialization": {
+      "schema": "se-json-base-overrides-v1",
+      "base_config": "studies/d1n_staged_turnover_qualification_v1/frozen/qualification/source_config.json",
+      "base_config_file_sha256": "8d22e5c5dab1298ace2af582c3710fc89098fc65a0dc914325de9634a6df4cff",
+      "base_config_canonical_sha256": "68f31f1e31af1b1275b4c3ef90edfbbd3f8cc40cc5d1ff3adfc07e9da683dc40",
+      "overrides": {
+        "world.initial_entities": 256
+      },
+      "materialized_canonical_sha256": "1e1c36d5952ef005fb7072ad557e8501b88b1b9fbaa9320a0f7d47eaee8ddd52",
+      "local_frozen_copy_is_advisory": true
+    }
   },
   "formal_panel": {
     "horizon_ticks": 1920,
@@ -223,5 +237,12 @@
     "demographic_or_resource_direction_required": false
   },
   "scale_repair_panel_used_for_replication_pass_fail": false,
-  "registry_sha256": "6f2b019ba60937158827139aac80d055b0bf347e1c3a529964b6d0e724a23489"
+  "input_verification_contract": {
+    "project_relative_paths_resolved_from_registry_project_root": true,
+    "primary_configs_accept_raw_or_canonical_json_identity": true,
+    "derived_turnover_config_materialized_from_frozen_base": true,
+    "local_derived_copy_may_be_stale_but_is_never_used_for_execution": true,
+    "verify_inputs_required_before_smoke_or_long_run": true
+  },
+  "registry_sha256": "a887cf52bc5463a824a8e9d3a01664a3700829beb0d6b08e6a00384c9cffeb1c"
 }

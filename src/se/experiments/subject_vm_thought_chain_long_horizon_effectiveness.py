@@ -14,6 +14,7 @@ resource is injected and no entity/lineage feedback changes the task schedule.
 from __future__ import annotations
 
 import argparse
+import copy
 from concurrent.futures import ProcessPoolExecutor, as_completed
 from dataclasses import asdict, dataclass, replace
 import hashlib
@@ -162,6 +163,280 @@ def load_registry(path: str | Path) -> dict[str, Any]:
     return payload
 
 
+def _project_root_for_registry(path: str | Path) -> Path:
+    registry_path = Path(path).expanduser().resolve()
+    for candidate in (registry_path.parent, *registry_path.parents):
+        if (candidate / "pyproject.toml").is_file() and (candidate / "src" / "se").is_dir():
+            return candidate
+    raise ValueError(
+        f"cannot locate SubjectEvolution project root from registry: {registry_path}"
+    )
+
+
+def _registry_project_path(registry_path: str | Path, configured: str | Path) -> Path:
+    value = Path(configured).expanduser()
+    if value.is_absolute():
+        return value.resolve()
+    return (_project_root_for_registry(registry_path) / value).resolve()
+
+
+def _apply_json_overrides(
+    payload: dict[str, Any], overrides: dict[str, Any]
+) -> dict[str, Any]:
+    result = copy.deepcopy(payload)
+    for dotted, value in sorted(overrides.items()):
+        parts = [part for part in str(dotted).split(".") if part]
+        if not parts:
+            raise ValueError("empty JSON override path")
+        current: Any = result
+        for part in parts[:-1]:
+            if not isinstance(current, dict) or part not in current:
+                raise ValueError(f"JSON override path does not exist: {dotted}")
+            current = current[part]
+        leaf = parts[-1]
+        if not isinstance(current, dict) or leaf not in current:
+            raise ValueError(f"JSON override path does not exist: {dotted}")
+        current[leaf] = copy.deepcopy(value)
+    return result
+
+
+def _json_differences(
+    expected: Any,
+    actual: Any,
+    *,
+    path: str = "$",
+    limit: int = 24,
+) -> list[dict[str, Any]]:
+    differences: list[dict[str, Any]] = []
+
+    def visit(left: Any, right: Any, current: str) -> None:
+        if len(differences) >= limit:
+            return
+        if type(left) is not type(right):
+            differences.append(
+                {
+                    "path": current,
+                    "expected": left,
+                    "actual": right,
+                    "kind": "type-or-value",
+                }
+            )
+            return
+        if isinstance(left, dict):
+            keys = sorted(set(left) | set(right))
+            for key in keys:
+                if len(differences) >= limit:
+                    return
+                child = f"{current}.{key}"
+                if key not in left:
+                    differences.append(
+                        {"path": child, "expected": "<absent>", "actual": right[key], "kind": "unexpected"}
+                    )
+                elif key not in right:
+                    differences.append(
+                        {"path": child, "expected": left[key], "actual": "<absent>", "kind": "missing"}
+                    )
+                else:
+                    visit(left[key], right[key], child)
+            return
+        if isinstance(left, list):
+            if len(left) != len(right):
+                differences.append(
+                    {
+                        "path": current,
+                        "expected_length": len(left),
+                        "actual_length": len(right),
+                        "kind": "length",
+                    }
+                )
+            for index, (lvalue, rvalue) in enumerate(zip(left, right)):
+                if len(differences) >= limit:
+                    return
+                visit(lvalue, rvalue, f"{current}[{index}]")
+            return
+        if left != right:
+            differences.append(
+                {"path": current, "expected": left, "actual": right, "kind": "value"}
+            )
+
+    visit(expected, actual, path)
+    return differences
+
+
+def _verify_primary_json_input(
+    registry_path: str | Path,
+    contract: dict[str, Any],
+    *,
+    label: str,
+    path_key: str,
+    raw_sha_key: str,
+    canonical_sha_key: str,
+) -> tuple[dict[str, Any], dict[str, Any]]:
+    path = _registry_project_path(registry_path, str(contract[path_key]))
+    if not path.is_file():
+        raise ValueError(f"{label} config is missing: {path}")
+    payload = _load_json(path)
+    actual_raw = _sha256_file(path)
+    actual_canonical = _canonical_sha256(payload)
+    expected_raw = str(contract[raw_sha_key])
+    expected_canonical = str(contract.get(canonical_sha_key, ""))
+    raw_exact = actual_raw == expected_raw
+    canonical_exact = bool(expected_canonical) and actual_canonical == expected_canonical
+    if expected_canonical:
+        accepted = canonical_exact
+    else:
+        accepted = raw_exact
+    if not accepted:
+        raise ValueError(
+            f"{label} config identity mismatch: path={path}; "
+            f"expected_raw={expected_raw}; actual_raw={actual_raw}; "
+            f"expected_canonical={expected_canonical or '<not-recorded>'}; "
+            f"actual_canonical={actual_canonical}"
+        )
+    return payload, {
+        "label": label,
+        "path": str(path),
+        "expected_raw_sha256": expected_raw,
+        "actual_raw_sha256": actual_raw,
+        "expected_canonical_sha256": expected_canonical or None,
+        "actual_canonical_sha256": actual_canonical,
+        "raw_exact": raw_exact,
+        "canonical_exact": canonical_exact,
+        "accepted_by": "raw" if raw_exact else "canonical-json",
+    }
+
+
+def _materialize_turnover_input(
+    registry_path: str | Path,
+    contract: dict[str, Any],
+) -> tuple[dict[str, Any], dict[str, Any]]:
+    recipe = contract.get("turnover_config_materialization")
+    configured_path = _registry_project_path(
+        registry_path, str(contract["turnover_config"])
+    )
+    if not isinstance(recipe, dict):
+        return _verify_primary_json_input(
+            registry_path,
+            contract,
+            label="turnover",
+            path_key="turnover_config",
+            raw_sha_key="turnover_config_file_sha256",
+            canonical_sha_key="turnover_config_canonical_sha256",
+        )
+    if str(recipe.get("schema")) != "se-json-base-overrides-v1":
+        raise ValueError("unsupported turnover config materialization schema")
+    base_path = _registry_project_path(registry_path, str(recipe["base_config"]))
+    if not base_path.is_file():
+        raise ValueError(f"turnover materialization base is missing: {base_path}")
+    base_payload = _load_json(base_path)
+    base_raw = _sha256_file(base_path)
+    base_canonical = _canonical_sha256(base_payload)
+    expected_base_raw = str(recipe["base_config_file_sha256"])
+    expected_base_canonical = str(recipe["base_config_canonical_sha256"])
+    if base_canonical != expected_base_canonical:
+        raise ValueError(
+            "turnover materialization base identity mismatch: "
+            f"path={base_path}; expected_raw={expected_base_raw}; actual_raw={base_raw}; "
+            f"expected_canonical={expected_base_canonical}; actual_canonical={base_canonical}"
+        )
+    expected_payload = _apply_json_overrides(
+        base_payload, dict(recipe.get("overrides", {}))
+    )
+    expected_canonical = str(recipe["materialized_canonical_sha256"])
+    actual_expected_canonical = _canonical_sha256(expected_payload)
+    if actual_expected_canonical != expected_canonical:
+        raise ValueError(
+            "turnover materialization recipe checksum mismatch: "
+            f"expected={expected_canonical}; actual={actual_expected_canonical}"
+        )
+    expected_raw = str(contract["turnover_config_file_sha256"])
+    local_exists = configured_path.is_file()
+    local_payload = _load_json(configured_path) if local_exists else None
+    local_raw = _sha256_file(configured_path) if local_exists else None
+    local_canonical = _canonical_sha256(local_payload) if local_payload is not None else None
+    local_semantic_match = local_canonical == expected_canonical
+    differences = (
+        []
+        if local_payload is None or local_semantic_match
+        else _json_differences(expected_payload, local_payload)
+    )
+    return expected_payload, {
+        "label": "turnover",
+        "path": str(configured_path),
+        "derived": True,
+        "materialization_schema": str(recipe["schema"]),
+        "base_path": str(base_path),
+        "base_expected_raw_sha256": expected_base_raw,
+        "base_actual_raw_sha256": base_raw,
+        "base_expected_canonical_sha256": expected_base_canonical,
+        "base_actual_canonical_sha256": base_canonical,
+        "overrides": dict(recipe.get("overrides", {})),
+        "expected_raw_sha256": expected_raw,
+        "expected_canonical_sha256": expected_canonical,
+        "local_exists": local_exists,
+        "local_raw_sha256": local_raw,
+        "local_canonical_sha256": local_canonical,
+        "local_raw_exact": local_raw == expected_raw if local_raw is not None else False,
+        "local_semantic_match": local_semantic_match,
+        "local_copy_used": False,
+        "accepted_by": "materialized-canonical-json",
+        "local_differences": differences,
+        "local_difference_count_capped": len(differences),
+    }
+
+
+def _resolve_registry_inputs(
+    registry_path: str | Path,
+) -> tuple[dict[str, dict[str, Any]], dict[str, Any]]:
+    registry_path = Path(registry_path).expanduser().resolve()
+    registry = load_registry(registry_path)
+    contract = registry["shared_source_contract"]
+    turnover_payload, turnover_report = _materialize_turnover_input(
+        registry_path, contract
+    )
+    subject_payload, subject_report = _verify_primary_json_input(
+        registry_path,
+        contract,
+        label="subject-vm",
+        path_key="subject_vm_config",
+        raw_sha_key="subject_vm_config_file_sha256",
+        canonical_sha_key="subject_vm_config_canonical_sha256",
+    )
+    task_payload, task_report = _verify_primary_json_input(
+        registry_path,
+        contract,
+        label="task",
+        path_key="task_config",
+        raw_sha_key="task_config_file_sha256",
+        canonical_sha_key="task_config_canonical_sha256",
+    )
+    report = {
+        "schema": "se-subject-vm-thought-chain-registry-input-verification-v1",
+        "passed": True,
+        "project_version": __version__,
+        "registry_path": str(registry_path),
+        "registry_sha256": str(registry["registry_sha256"]),
+        "project_root": str(_project_root_for_registry(registry_path)),
+        "inputs": {
+            "turnover": turnover_report,
+            "subject_vm": subject_report,
+            "task": task_report,
+        },
+    }
+    report["verification_sha256"] = _canonical_sha256(report)
+    return {
+        "turnover": turnover_payload,
+        "subject_vm": subject_payload,
+        "task": task_payload,
+    }, report
+
+
+def verify_registry_inputs(registry_path: str | Path) -> dict[str, Any]:
+    """Verify and explain every registry-bound config before long execution."""
+    _, report = _resolve_registry_inputs(registry_path)
+    return report
+
+
 def expected_shards(registry: dict[str, Any]) -> tuple[ShardKey, ...]:
     panel = registry["formal_panel"]
     return tuple(
@@ -298,16 +573,15 @@ def _validate_branch_record(
             raise ValueError("branch episode outcomes do not match completed slots")
 
 
-def _merged_config(registry: dict[str, Any], root: Path) -> Path:
-    contract = registry["shared_source_contract"]
-    turnover_path = Path(contract["turnover_config"]).resolve()
-    task_path = Path(contract["task_config"]).resolve()
-    if _sha256_file(turnover_path) != str(contract["turnover_config_file_sha256"]):
-        raise ValueError("turnover config checksum mismatch")
-    if _sha256_file(task_path) != str(contract["task_config_file_sha256"]):
-        raise ValueError("task config checksum mismatch")
-    turnover = json.loads(turnover_path.read_text(encoding="utf-8"))
-    payload = json.loads(task_path.read_text(encoding="utf-8"))
+def _merged_config(
+    registry_path: str | Path,
+    registry: dict[str, Any],
+    root: Path,
+) -> Path:
+    inputs, verification = _resolve_registry_inputs(registry_path)
+    turnover = copy.deepcopy(inputs["turnover"])
+    payload = copy.deepcopy(inputs["task"])
+    _write_json(root / "registry_input_verification.json", verification)
     for section in (
         "run",
         "world",
@@ -365,7 +639,7 @@ def prepare_source(
     if target.exists():
         shutil.rmtree(target)
     target.mkdir(parents=True)
-    merged = _merged_config(registry, root)
+    merged = _merged_config(registry_path, registry, root)
     base = load_config(merged)
     cfg = replace(base, run=replace(base.run, seed=seed))
     sim = Simulation(cfg, target / "runtime", backend="cpu")
@@ -381,10 +655,12 @@ def prepare_source(
     sim.step()
     checkpoint = sim.save_full_checkpoint(target / "shared_source.sechk")
     relative_checkpoint = checkpoint.relative_to(root).as_posix()
+    input_verification = _load_json(root / "registry_input_verification.json")
     payload: dict[str, Any] = {
         "schema": SOURCE_SCHEMA,
         "project_version": __version__,
         "registry_sha256": registry["registry_sha256"],
+        "registry_input_verification_sha256": input_verification["verification_sha256"],
         "seed": seed,
         "source_tick": int(sim.tick),
         "initial_alive": int(np.count_nonzero(sim.entities.alive)),
@@ -414,7 +690,7 @@ def prepare_sources(
     registry = load_registry(registry_path)
     root = Path(output_root).resolve()
     root.mkdir(parents=True, exist_ok=True)
-    _merged_config(registry, root)
+    _merged_config(registry_path, registry, root)
     selected = tuple(int(v) for v in (registry["source_panel"] if seeds is None else seeds))
     if max_workers <= 1:
         return [prepare_source(registry_path, output_root, seed, overwrite=overwrite) for seed in selected]
@@ -851,7 +1127,11 @@ def run_smoke(
         backend="cpu",
         until_tick=int(source["source_tick"]) + 96,
     )
-    task_base = load_config(Path(registry["shared_source_contract"]["task_config"]).resolve())
+    task_base = load_config(
+        _registry_project_path(
+            registry_path, registry["shared_source_contract"]["task_config"]
+        )
+    )
     episodes: list[dict[str, Any]] = []
     schedule = {32: (0, 4), 64: (1, 6)}
     while int(sim.tick) - int(source["source_tick"]) < 96:
@@ -1129,6 +1409,9 @@ def main() -> None:
     all_parser.add_argument("--max-workers", type=int, default=4)
     all_parser.add_argument("--resume", action="store_true")
 
+    verify_parser = sub.add_parser("verify-inputs")
+    verify_parser.add_argument("--registry", required=True)
+
     smoke_parser = sub.add_parser("smoke")
     smoke_parser.add_argument("--registry", required=True)
     smoke_parser.add_argument("--output-root", required=True)
@@ -1185,6 +1468,8 @@ def main() -> None:
             max_workers=args.max_workers,
             resume=args.resume,
         )
+    elif args.command == "verify-inputs":
+        result = verify_registry_inputs(args.registry)
     elif args.command == "smoke":
         result = run_smoke(
             args.registry,

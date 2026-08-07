@@ -6,6 +6,23 @@ RESULT_ROOT="$(se-workspace path result)/d1z_subject_vm_thought_chain_independen
 mkdir -p "$RESULT_ROOT"
 ```
 
+## 必须先验证输入身份
+
+该命令会解析 registry 所在项目根目录，校验基础 turnover、Subject VM 与 task 配置，并将 256-founder turnover 配置从冻结的 128-founder source + `world.initial_entities=256` 规范化材料化。本地派生副本若只是格式变化或旧文件残留，会被报告但不会用于执行；基础配置的真实语义变化仍会拒绝。
+
+```bash
+PYTHONPATH=src python -m \
+  se.experiments.subject_vm_thought_chain_long_horizon_effectiveness verify-inputs \
+  --registry "$REGISTRY" \
+  | tee "$RESULT_ROOT/input_verification.json"
+```
+
+确认顶层 `passed=true` 后再继续。Smoke/prepare-sources 还会把同一报告写入：
+
+```text
+$RESULT_ROOT/registry_input_verification.json
+```
+
 ## 可选短烟雾
 
 ```bash
