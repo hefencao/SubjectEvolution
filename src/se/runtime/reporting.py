@@ -2034,6 +2034,10 @@ class SimulationReportingMixin:
             "functional_module_movement_energy_delta_step": (
                 stats.functional_module_movement_energy
             ),
+            "subject_vm_signal_projection_rows_step": stats.subject_vm_signal_projection_rows,
+            "subject_vm_signal_projection_active_paths_step": stats.subject_vm_signal_projection_active_paths,
+            "subject_vm_signal_projection_cost_units_step": stats.subject_vm_signal_projection_cost_units,
+            "subject_vm_signal_projection_energy_step": stats.subject_vm_signal_projection_energy,
             "functional_module_signal_energy_delta_step": (
                 stats.functional_module_signal_energy
             ),

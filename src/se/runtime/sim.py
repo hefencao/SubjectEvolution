@@ -645,7 +645,7 @@ class Simulation(RuntimeObservationMixin, SimulationCheckpointMixin, SimulationE
     def _emit_signals(
         self, actors: np.ndarray, cells: np.ndarray, local_resources: np.ndarray,
         target_indices: np.ndarray, strength_multiplier: np.ndarray | None = None,
-    ) -> tuple[SignalEmissionPlan, int, float]:
+    ):
         return emit_actor_signals(
             self, actors, cells, local_resources, target_indices, strength_multiplier
         )
@@ -1528,6 +1528,7 @@ class Simulation(RuntimeObservationMixin, SimulationCheckpointMixin, SimulationE
                 signal_plan,
                 stats.direct_messages,
                 signal_energy,
+                signal_projection,
             ) = self._emit_signals(
                 signal_actors,
                 cells[signal_observation_rows],
@@ -1543,6 +1544,11 @@ class Simulation(RuntimeObservationMixin, SimulationCheckpointMixin, SimulationE
             self.total_functional_module_signal_energy_delta += (
                 stats.functional_module_signal_energy
             )
+            if signal_projection is not None:
+                stats.subject_vm_signal_projection_rows = int(signal_projection.rows.size)
+                stats.subject_vm_signal_projection_active_paths = signal_projection.total_active_paths
+                stats.subject_vm_signal_projection_cost_units = signal_projection.total_counted_cost_units
+                stats.subject_vm_signal_projection_energy = signal_projection.total_physical_energy
             stats.signals = int(signal_actors.size)
         self._flush_signal_emissions(signal_plan)
         observe_reconnaissance_step(

@@ -7,6 +7,7 @@ import numpy as np
 
 from .config import SUBJECT_VM_RECALL_STRUCTURE_EVOLUTION_SCHEMA
 from .storage import SubjectVMStorage
+from .signal_projection import SubjectVMSignalProjectionAccounting
 from .thought_event import SubjectVMThoughtEventRecallAccounting
 
 SUBJECT_VM_NO_MUTATION_SCHEMA = "none-v1"
@@ -183,6 +184,79 @@ def _mutate_recall_structure_row(
         ) + changed_fields * int(cfg.birth_mutation_per_field_cost_units)
 
 
+def _mutate_signal_projection_row(
+    storage: SubjectVMStorage,
+    *,
+    parent_row: int,
+    child_row: int,
+    child_entity_id: int,
+    child_subject_id: int,
+    accounting: SubjectVMSignalProjectionAccounting,
+) -> None:
+    cfg = storage.cfg.signal_projection.evolution
+    accounting.inherited_births += 1
+    if not cfg.enabled:
+        return
+    seed = _identity_seed(
+        parent_entity_id=int(storage.owner_entity_id[parent_row]),
+        child_entity_id=int(child_entity_id),
+        child_subject_id=int(child_subject_id),
+    )
+    if _draw(seed, 40) >= float(cfg.mutation_probability):
+        return
+    expressed = np.flatnonzero(storage.node_expressed[child_row])
+    if expressed.size == 0:
+        return
+    active = np.flatnonzero(
+        storage.node_expressed[child_row] & (storage.node_signal_port[child_row] >= 0)
+    )
+    host = int(active[0]) if active.size else int(
+        expressed[int(_draw(seed, 41) * expressed.size) % expressed.size]
+    )
+    changed = False
+    if _draw(seed, 42) < float(cfg.port_mutation_probability):
+        choices = int(storage.cfg.signal_projection.carrier_width) + 1
+        choice = int(_draw(seed, 43) * choices) % choices
+        new_port = -1 if choice == int(storage.cfg.signal_projection.carrier_width) else choice
+        storage.node_signal_port[child_row, host] = np.int16(new_port)
+        if new_port < 0:
+            storage.node_signal_gate[child_row, host] = np.float32(0.0)
+        elif float(storage.node_signal_gate[child_row, host]) == 0.0:
+            fallback = max(float(cfg.gate_mutation_std) * 0.5, 1.0e-4)
+            storage.node_signal_gate[child_row, host] = np.float32(
+                np.clip(fallback, float(cfg.gate_min), float(cfg.gate_max))
+            )
+        accounting.port_mutations += 1
+        changed = True
+    if (
+        int(storage.node_signal_port[child_row, host]) >= 0
+        and _draw(seed, 44) < float(cfg.gate_mutation_probability)
+    ):
+        proposal = float(storage.node_signal_gate[child_row, host]) + float(
+            cfg.gate_mutation_std
+        ) * _signed_unit(seed, 45)
+        proposal = float(np.clip(proposal, float(cfg.gate_min), float(cfg.gate_max)))
+        if abs(proposal) < 1.0e-7:
+            fallback = max(float(cfg.gate_mutation_std) * 0.5, 1.0e-4)
+            proposal = float(np.clip(fallback, float(cfg.gate_min), float(cfg.gate_max)))
+        storage.node_signal_gate[child_row, host] = np.float32(proposal)
+        accounting.gate_mutations += 1
+        changed = True
+    # Deterministically keep only the lowest-index paths if mutation would exceed
+    # the configured bounded phenotype.  This is structural neutralization, not
+    # semantic selection.
+    active = np.flatnonzero(
+        storage.node_expressed[child_row] & (storage.node_signal_port[child_row] >= 0)
+    )
+    excess = active[int(storage.cfg.signal_projection.max_active_paths):]
+    if excess.size:
+        storage.node_signal_port[child_row, excess] = np.int16(-1)
+        storage.node_signal_gate[child_row, excess] = np.float32(0.0)
+        changed = True
+    if changed:
+        accounting.mutated_births += 1
+
+
 def inherit_birth_rows(
     storage: SubjectVMStorage,
     *,
@@ -192,6 +266,7 @@ def inherit_birth_rows(
     child_subject_ids: np.ndarray,
     mutation: SubjectVMMutationPlan | None = None,
     accounting: SubjectVMThoughtEventRecallAccounting | None = None,
+    signal_projection_accounting: SubjectVMSignalProjectionAccounting | None = None,
 ) -> None:
     evolution_cfg = storage.cfg.thought_event.recall.structure_evolution
     plan = mutation or SubjectVMMutationPlan(
@@ -217,7 +292,26 @@ def inherit_birth_rows(
     child_entities = np.asarray(child_entity_ids, dtype=np.uint64)
     child_subjects = np.asarray(child_subject_ids, dtype=np.uint64)
     storage.inherit_structure(parents, children, child_entities, child_subjects)
+    if storage.cfg.signal_projection.enabled:
+        if signal_projection_accounting is None:
+            raise ValueError("Subject VM signal projection inheritance requires accounting")
+        for parent, child, entity_id, subject_id in zip(
+            parents.tolist(),
+            children.tolist(),
+            child_entities.tolist(),
+            child_subjects.tolist(),
+            strict=True,
+        ):
+            _mutate_signal_projection_row(
+                storage,
+                parent_row=int(parent),
+                child_row=int(child),
+                child_entity_id=int(entity_id),
+                child_subject_id=int(subject_id),
+                accounting=signal_projection_accounting,
+            )
     if plan.schema == SUBJECT_VM_NO_MUTATION_SCHEMA:
+        storage.validate_internal()
         return
     assert accounting is not None
     for parent, child, entity_id, subject_id in zip(

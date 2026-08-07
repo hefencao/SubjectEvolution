@@ -13,6 +13,7 @@ from se.env.danger_evidence import (
 from se.env.niches import public_resource_signal
 from se.information import SignalEmissionBatch, SignalEmissionPlan
 from se.runtime.harvest_contest import DEPLETION_PRESSURE_SCHEMA
+from se.subject_vm.signal_projection import SubjectVMSignalProjectionBatch
 from se.runtime.signal_transport import (
     current_signal_resources,
     direct_message_transport,
@@ -26,9 +27,9 @@ def emit_actor_signals(
     local_resources: np.ndarray,
     target_indices: np.ndarray,
     strength_multiplier: np.ndarray | None = None,
-) -> tuple[SignalEmissionPlan, int, float]:
+) -> tuple[SignalEmissionPlan, int, float, SubjectVMSignalProjectionBatch | None]:
     if actors.size == 0:
-        return SignalEmissionPlan(()), 0, 0.0
+        return SignalEmissionPlan(()), 0, 0.0, None
     ent = simulation.entities
     multiplier = (
         np.ones(actors.size, dtype=np.float32)
@@ -88,13 +89,26 @@ def emit_actor_signals(
     valid_target = (target_indices >= 0) & ent.alive[target_indices]
     safe_targets = np.where(valid_target, target_indices, 0)
     transport = direct_message_transport(simulation, actors, target_indices)
-    payloads = (
-        np.stack(
-            [resource_signal, public_danger, group_member.astype(np.float32)],
-            axis=1,
-        )
-        * transport[:, None]
+    legacy_carriers = np.stack(
+        [resource_signal, public_danger, group_member.astype(np.float32)],
+        axis=1,
     ).astype(np.float32)
+    projection_batch: SubjectVMSignalProjectionBatch | None = None
+    direct_carriers = legacy_carriers.copy()
+    if (
+        simulation.direct_messages_enabled
+        and simulation.subject_vm.signal_projection_enabled
+        and np.any(valid_target)
+    ):
+        projected_indices = np.flatnonzero(valid_target)
+        projection_batch = simulation.subject_vm.project_signal_carriers(
+            actors[projected_indices]
+        )
+        direct_carriers[projected_indices] = projection_batch.carriers
+        projection_energy = np.asarray(projection_batch.physical_energy, dtype=np.float64)
+        ent.energy[actors[projected_indices]] -= projection_energy.astype(np.float32)
+        signal_energy[projected_indices] += projection_energy
+    payloads = (direct_carriers * transport[:, None]).astype(np.float32)
     direct_messages = 0
     if simulation.direct_messages_enabled:
         direct_messages = simulation.information.emit_direct(
@@ -105,7 +119,12 @@ def emit_actor_signals(
             simulation.cfg.run.seed,
             simulation.tick,
         )
-    return plan, direct_messages, float(signal_energy.sum(dtype=np.float64))
+    return (
+        plan,
+        direct_messages,
+        float(signal_energy.sum(dtype=np.float64)),
+        projection_batch,
+    )
 
 
 __all__ = ["emit_actor_signals"]

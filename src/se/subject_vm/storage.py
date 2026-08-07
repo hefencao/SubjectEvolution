@@ -24,7 +24,8 @@ STORAGE_SCHEMA_V1 = "se-subject-vm-inert-storage-v1"
 STORAGE_SCHEMA_V2 = "se-subject-vm-storage-v2"
 STORAGE_SCHEMA_V3 = "se-subject-vm-storage-v3"
 STORAGE_SCHEMA_V4 = "se-subject-vm-storage-v4"
-STORAGE_SCHEMA = "se-subject-vm-storage-v5"
+STORAGE_SCHEMA_V5 = "se-subject-vm-storage-v5"
+STORAGE_SCHEMA = "se-subject-vm-storage-v6"
 ACTIVATION_PHASE_MASK = np.uint8(1)
 LOCAL_ELIGIBILITY_FLAG = np.uint8(1)
 SUPPORTED_PLASTICITY_FLAGS = np.uint8(LOCAL_ELIGIBILITY_FLAG)
@@ -82,6 +83,8 @@ class SubjectVMStorage:
         self.node_output_gate = np.zeros((e, n), dtype=np.float32)
         self.node_trace_port = np.full((e, n), -1, dtype=np.int16)
         self.node_trace_gate = np.zeros((e, n), dtype=np.float32)
+        self.node_signal_port = np.full((e, n), -1, dtype=np.int16)
+        self.node_signal_gate = np.zeros((e, n), dtype=np.float32)
         self.node_recall_port = np.full((e, n), -1, dtype=np.int16)
         self.node_recall_gate = np.zeros((e, n), dtype=np.float32)
         self.node_eligibility_gate = np.zeros((e, n), dtype=np.float32)
@@ -184,6 +187,8 @@ class SubjectVMStorage:
         self.node_output_gate[rows] = 0.0
         self.node_trace_port[rows] = -1
         self.node_trace_gate[rows] = 0.0
+        self.node_signal_port[rows] = -1
+        self.node_signal_gate[rows] = 0.0
         self.node_recall_port[rows] = -1
         self.node_recall_gate[rows] = 0.0
         self.node_eligibility_gate[rows] = 0.0
@@ -261,6 +266,8 @@ class SubjectVMStorage:
             "node_output_gate",
             "node_trace_port",
             "node_trace_gate",
+            "node_signal_port",
+            "node_signal_gate",
             "node_recall_port",
             "node_recall_gate",
             "node_eligibility_gate",
@@ -339,12 +346,21 @@ class SubjectVMStorage:
         )
 
     @classmethod
-    def snapshot_array_names(cls) -> tuple[str, ...]:
+    def stage5_snapshot_array_names(cls) -> tuple[str, ...]:
         names = cls.stage4_snapshot_array_names()
         insertion = names.index("node_eligibility_gate")
         return names[:insertion] + (
             "node_recall_port",
             "node_recall_gate",
+        ) + names[insertion:]
+
+    @classmethod
+    def snapshot_array_names(cls) -> tuple[str, ...]:
+        names = cls.stage5_snapshot_array_names()
+        insertion = names.index("node_recall_port")
+        return names[:insertion] + (
+            "node_signal_port",
+            "node_signal_gate",
         ) + names[insertion:]
 
     def snapshot_state(self) -> dict[str, Any]:
@@ -369,7 +385,7 @@ class SubjectVMStorage:
     ) -> "SubjectVMStorage":
         schema = payload.get("schema")
         if schema not in {
-            STORAGE_SCHEMA, STORAGE_SCHEMA_V4, STORAGE_SCHEMA_V3, STORAGE_SCHEMA_V2, STORAGE_SCHEMA_V1
+            STORAGE_SCHEMA, STORAGE_SCHEMA_V5, STORAGE_SCHEMA_V4, STORAGE_SCHEMA_V3, STORAGE_SCHEMA_V2, STORAGE_SCHEMA_V1
         }:
             raise ValueError("unsupported subject_vm storage snapshot schema")
         if schema == STORAGE_SCHEMA_V1 and cfg.activation_enabled:
@@ -400,6 +416,8 @@ class SubjectVMStorage:
             names = result.stage3_snapshot_array_names()
         elif schema == STORAGE_SCHEMA_V4:
             names = result.stage4_snapshot_array_names()
+        elif schema == STORAGE_SCHEMA_V5:
+            names = result.stage5_snapshot_array_names()
         else:
             names = result.snapshot_array_names()
         for name in names:
@@ -559,6 +577,28 @@ class SubjectVMStorage:
         elif np.any(self.node_recall_port != -1) or np.any(self.node_recall_gate != 0.0):
             raise ValueError("subject_vm cannot contain recall ingress while recall is disabled")
 
+    def _validate_signal_projection(self) -> None:
+        cfg = self.cfg.signal_projection
+        if not cfg.enabled:
+            if np.any(self.node_signal_port != -1) or np.any(self.node_signal_gate != 0.0):
+                raise ValueError("subject_vm cannot contain signal projection paths while disabled")
+            return
+        ports = self.node_signal_port
+        gates = self.node_signal_gate
+        if np.any(~np.isfinite(gates)):
+            raise ValueError("subject_vm signal projection gates must be finite")
+        active = ports >= 0
+        if np.any(active & ~self.node_expressed):
+            raise ValueError("subject_vm signal projection requires expressed nodes")
+        if np.any(ports[active] >= int(cfg.carrier_width)):
+            raise ValueError("subject_vm signal projection port exceeds carrier width")
+        if np.any((~active) & (gates != 0.0)):
+            raise ValueError("disabled signal projection path must have zero gate")
+        for row in np.flatnonzero(self.occupied).tolist():
+            count = int(np.count_nonzero(active[row]))
+            if count > int(cfg.max_active_paths):
+                raise ValueError("subject_vm signal projection active path count exceeds config")
+
     def _validate_stage2_edges(self) -> None:
         expressed = self.edge_expressed
         if not np.any(expressed):
@@ -684,6 +724,7 @@ class SubjectVMStorage:
             np.any(self.node_trace_port != -1) or np.any(self.node_trace_gate != 0.0)
         ):
             raise ValueError("Stage-1/2 subject_vm cannot contain token readouts")
+        self._validate_signal_projection()
         if self.cfg.activation_enabled:
             self._validate_stage2_nodes()
             self._validate_stage2_edges()
@@ -764,6 +805,7 @@ __all__ = [
     "STORAGE_SCHEMA_V2",
     "STORAGE_SCHEMA_V3",
     "STORAGE_SCHEMA_V4",
+    "STORAGE_SCHEMA_V5",
     "SUPPORTED_OPERATOR_IDS",
     "SubjectVMRegionUsage",
     "SubjectVMStorage",
