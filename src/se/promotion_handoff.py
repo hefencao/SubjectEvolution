@@ -348,6 +348,41 @@ def ref_value(project: Path, ref: str):
     return result.stdout.strip() if result.returncode == 0 else None
 
 
+def reflog_exists(project: Path, ref: str) -> bool:
+    return run(project, "git", "reflog", "exists", ref, check=False).returncode == 0
+
+
+def reflog_message(project: Path, ref: str):
+    if not reflog_exists(project, ref):
+        return None
+    result = run(project, "git", "reflog", "show", "-1", "--format=%gs", ref, check=False)
+    return result.stdout.strip() if result.returncode == 0 else None
+
+
+def symbolic_head(project: Path):
+    result = run(project, "git", "symbolic-ref", "--quiet", "HEAD", check=False)
+    return result.stdout.strip() if result.returncode == 0 else None
+
+
+def needs_reflog_repair(project: Path, ref: str) -> bool:
+    value = reflog_message(project, ref)
+    return value is None or not value.strip()
+
+
+def repair_reflog(project: Path, ref: str, target: str, message: str) -> None:
+    if ref_value(project, ref) != target:
+        raise RuntimeError("cannot repair reflog for non-exact ref: " + ref)
+    if symbolic_head(project) == ref:
+        raise RuntimeError(
+            "cannot repair missing handoff reflog for checked-out ref: " + ref
+            + "; switch to another branch and rerun restore"
+        )
+    run(project, "git", "update-ref", "-d", ref, target)
+    run(project, "git", "update-ref", "--create-reflog", "-m", message, ref, target)
+    if ref_value(project, ref) != target or not reflog_exists(project, ref):
+        raise RuntimeError("failed to repair handoff reflog for ref: " + ref)
+
+
 def main() -> None:
     parser = argparse.ArgumentParser()
     parser.add_argument("--project", default=".")
@@ -363,31 +398,87 @@ def main() -> None:
         f"refs/se/handoffs/{{HANDOFF_ID}}/promotion": PROMOTION_COMMIT,
         f"refs/se/handoffs/{{HANDOFF_ID}}/exploration": EXPLORATION_COMMIT,
     }}
+    message = f"SubjectEvolution handoff restore {{HANDOFF_ID}}"
     conflicts = []
+    actions = {{}}
     for ref, target in refs.items():
         current = ref_value(project, ref)
-        if current not in (None, target):
+        if current is None:
+            actions[ref] = "create-with-reflog"
+        elif current == target:
+            actions[ref] = (
+                "repair-legacy-reflog"
+                if needs_reflog_repair(project, ref)
+                else "already-present-with-reflog"
+            )
+        else:
             conflicts.append({{"ref": ref, "current": current, "target": target}})
     if conflicts:
         raise RuntimeError("ref conflicts: " + json.dumps(conflicts, indent=2))
-    report = {{"handoff_id": HANDOFF_ID, "project": str(project), "refs": refs, "dry_run": args.dry_run}}
+    unsafe = [
+        ref for ref, action in actions.items()
+        if action == "repair-legacy-reflog" and symbolic_head(project) == ref
+    ]
+    if unsafe:
+        raise RuntimeError("reflog repair would touch checked-out ref: " + json.dumps(unsafe))
+    report = {{
+        "handoff_id": HANDOFF_ID,
+        "project": str(project),
+        "refs": refs,
+        "actions": actions,
+        "dry_run": args.dry_run,
+        "reflog_policy": {{
+            "original_operator_reflog_reconstructed": False,
+            "synthetic_restore_reflog_required": True,
+            "message": message,
+        }},
+    }}
     if args.dry_run:
         print(json.dumps(report, indent=2))
         return
     head_before = run(project, "git", "rev-parse", "HEAD").stdout.strip()
+    branch_before = symbolic_head(project)
     status_before = run(project, "git", "status", "--porcelain", "--untracked-files=all").stdout
     run(project, "git", "bundle", "unbundle", str(root / PROMOTION_BUNDLE))
     run(project, "git", "bundle", "unbundle", str(root / EXPLORATION_BUNDLE))
     commands = ["start"]
     for ref, target in refs.items():
-        current = ref_value(project, ref)
-        commands.append(f"create {{ref}} {{target}}" if current is None else f"verify {{ref}} {{target}}")
+        commands.append(
+            f"create {{ref}} {{target}}"
+            if actions[ref] == "create-with-reflog"
+            else f"verify {{ref}} {{target}}"
+        )
     commands.extend(["prepare", "commit"])
-    run(project, "git", "update-ref", "--stdin", input_text="\\n".join(commands) + "\\n")
+    run(
+        project,
+        "git",
+        "update-ref",
+        "--create-reflog",
+        "-m",
+        message,
+        "--stdin",
+        input_text="\\n".join(commands) + "\\n",
+    )
+    for ref, target in refs.items():
+        if actions[ref] == "repair-legacy-reflog":
+            repair_reflog(project, ref, target, message)
+    reflogs = {{}}
+    for ref, target in refs.items():
+        if ref_value(project, ref) != target or not reflog_exists(project, ref):
+            raise RuntimeError("restore failed to preserve ref/reflog: " + ref)
+        latest = reflog_message(project, ref)
+        reflogs[ref] = {{
+            "exists": True,
+            "latest_message": latest,
+            "synthetic_restore_entry": latest == message,
+        }}
     if run(project, "git", "rev-parse", "HEAD").stdout.strip() != head_before:
         raise RuntimeError("restore unexpectedly moved HEAD")
+    if symbolic_head(project) != branch_before:
+        raise RuntimeError("restore unexpectedly switched branches")
     if run(project, "git", "status", "--porcelain", "--untracked-files=all").stdout != status_before:
         raise RuntimeError("restore unexpectedly changed the worktree")
+    report["reflogs"] = reflogs
     report["passed"] = True
     print(json.dumps(report, indent=2))
 
@@ -431,7 +522,7 @@ def _write_command_files(root: Path, manifest: dict[str, object]) -> None:
                     "git bundle verify artifacts/exploration.bundle",
                     "git bundle unbundle artifacts/promotion.bundle",
                     "git bundle unbundle artifacts/exploration.bundle",
-                    "git update-ref --stdin  # atomic create/verify transaction",
+                    "git update-ref --create-reflog -m <handoff-restore> --stdin  # atomic create/verify transaction",
                 ],
             },
             ensure_ascii=False,
@@ -462,7 +553,9 @@ Expected exact branches:
 - `refs/heads/{manifest['exploration']['branch']}` → `{manifest['exploration']['head_commit']}`
 
 The script imports objects with `git bundle unbundle`; it does not checkout a
-branch, move `HEAD`, alter the index, or modify the worktree.
+branch, move `HEAD`, alter the index, or modify the worktree.  Each restored
+ref receives a synthetic reflog entry carrying the Handoff ID.  This does not
+reconstruct the original operator/HEAD reflog from another machine.
 """,
         encoding="utf-8",
     )
@@ -480,8 +573,9 @@ Risks and limitations:
 1. `git am` or `git apply` recreates commits with different commit hashes;
 2. format-patch does not preserve merge topology and is omitted for histories
    containing merges;
-3. GPG signatures, reflogs, remote refs and unreachable objects are not
-   reproduced;
+3. GPG signatures, the original operator/HEAD reflog, remote refs and
+   unreachable objects are not reproduced; exact ref restore creates only a
+   synthetic Handoff audit reflog entry on each restored ref;
 4. baseline drift, line-ending conversion, file-mode changes, submodules, LFS
    pointers and binary conflict resolution can make patch replay fail or yield
    a different tree;
@@ -525,6 +619,9 @@ def _finalize_v2_root(root: Path, manifest: dict[str, object]) -> None:
         "moves_head": False,
         "changes_worktree": False,
         "conflicting_ref_policy": "fail-without-overwrite",
+        "synthetic_restore_reflog_entries": True,
+        "original_operator_reflog_reconstructed": False,
+        "legacy_missing_or_empty_reflog_repair": "delete-and-recreate-exact-noncheckedout-ref",
         "legacy_clone_mode_available": True,
     }
     _write_command_files(root, manifest)
@@ -562,6 +659,10 @@ Or extract this archive and run the self-contained script:
 ```bash
 python commands/restore_refs.py --project /path/to/existing/repository
 ```
+
+Each restored branch/audit ref receives a synthetic reflog entry carrying the
+Handoff ID.  The current `HEAD` reflog and the original operator reflog from the
+source machine are intentionally not reconstructed.
 
 Only use `clone-histories` when two isolated review repositories are explicitly
 wanted.  Patch files are non-authoritative replay fallbacks; see
@@ -991,6 +1092,8 @@ def verify_promotion_handoff(handoff: Path) -> dict[str, object]:
         "promotion_history_restorable": True,
         "exploration_history_restorable": True,
         "exact_ref_import_supported": True,
+        "synthetic_restore_reflog_supported": True,
+        "original_operator_reflog_reconstructed": False,
         "passed": True,
     }
 
@@ -1010,15 +1113,107 @@ def _ref_value(project: Path, ref: str) -> str | None:
     return str(result.stdout).strip()
 
 
-def _import_ref_transaction(project: Path, refs: dict[str, str]) -> dict[str, str]:
+def _reflog_exists(project: Path, ref: str) -> bool:
+    return (
+        _run(project, "git", "reflog", "exists", ref, check=False).returncode == 0
+    )
+
+
+def _reflog_latest_message(project: Path, ref: str) -> str | None:
+    if not _reflog_exists(project, ref):
+        return None
+    result = _run(
+        project,
+        "git",
+        "reflog",
+        "show",
+        "-1",
+        "--format=%gs",
+        ref,
+        check=False,
+    )
+    if result.returncode != 0:
+        return None
+    return str(result.stdout).strip()
+
+
+def _current_symbolic_ref(project: Path) -> str | None:
+    result = _run(
+        project,
+        "git",
+        "symbolic-ref",
+        "--quiet",
+        "HEAD",
+        check=False,
+    )
+    if result.returncode != 0:
+        return None
+    value = str(result.stdout).strip()
+    return value or None
+
+
+def _handoff_reflog_message(handoff_id: str) -> str:
+    return f"SubjectEvolution handoff restore {handoff_id}"
+
+
+def _needs_reflog_repair(project: Path, ref: str) -> bool:
+    message = _reflog_latest_message(project, ref)
+    return message is None or not message.strip()
+
+
+def _repair_exact_ref_reflog(
+    project: Path,
+    *,
+    ref: str,
+    target: str,
+    message: str,
+) -> None:
+    if _ref_value(project, ref) != target:
+        raise RuntimeError(f"cannot repair reflog for non-exact ref: {ref}")
+    if _current_symbolic_ref(project) == ref:
+        raise RuntimeError(
+            f"cannot repair missing handoff reflog for checked-out ref: {ref}; "
+            "switch to another branch and rerun restore"
+        )
+    # Legacy v2 restore could create an exact ref with an empty/missing reflog.
+    # Deleting and immediately recreating that exact audit ref is recoverable:
+    # if interrupted between the two commands, rerunning restore observes an
+    # absent ref and recreates it from the verified handoff bundle.  HEAD, the
+    # index and the worktree are never touched.
+    _run(project, "git", "update-ref", "-d", ref, target)
+    _run(
+        project,
+        "git",
+        "update-ref",
+        "--create-reflog",
+        "-m",
+        message,
+        ref,
+        target,
+    )
+    if _ref_value(project, ref) != target or not _reflog_exists(project, ref):
+        raise RuntimeError(f"failed to repair handoff reflog for ref: {ref}")
+
+
+def _import_ref_transaction(
+    project: Path,
+    refs: dict[str, str],
+    *,
+    handoff_id: str,
+) -> tuple[dict[str, str], dict[str, dict[str, object]]]:
     actions: dict[str, str] = {}
     conflicts: list[dict[str, str]] = []
+    reflog_message = _handoff_reflog_message(handoff_id)
     for ref, target in refs.items():
         current = _ref_value(project, ref)
         if current is None:
-            actions[ref] = "create"
+            actions[ref] = "create-with-reflog"
         elif current == target:
-            actions[ref] = "already-present"
+            actions[ref] = (
+                "repair-legacy-reflog"
+                if _needs_reflog_repair(project, ref)
+                else "already-present-with-reflog"
+            )
         else:
             conflicts.append({"ref": ref, "current": current, "target": target})
     if conflicts:
@@ -1026,9 +1221,21 @@ def _import_ref_transaction(project: Path, refs: dict[str, str]) -> dict[str, st
             "handoff ref conflicts; no refs were changed: "
             + json.dumps(conflicts, ensure_ascii=False, indent=2)
         )
+    current_ref = _current_symbolic_ref(project)
+    unsafe_repairs = [
+        ref
+        for ref, action in actions.items()
+        if action == "repair-legacy-reflog" and ref == current_ref
+    ]
+    if unsafe_repairs:
+        raise RuntimeError(
+            "handoff reflog repair would touch the checked-out ref; no refs were changed: "
+            + json.dumps(unsafe_repairs, ensure_ascii=False)
+        )
+
     commands = ["start"]
     for ref, target in refs.items():
-        if actions[ref] == "create":
+        if actions[ref] == "create-with-reflog":
             commands.append(f"create {ref} {target}")
         else:
             commands.append(f"verify {ref} {target}")
@@ -1037,10 +1244,34 @@ def _import_ref_transaction(project: Path, refs: dict[str, str]) -> dict[str, st
         project,
         "git",
         "update-ref",
+        "--create-reflog",
+        "-m",
+        reflog_message,
         "--stdin",
         input_text="\n".join(commands) + "\n",
     )
-    return actions
+
+    for ref, target in refs.items():
+        if actions[ref] == "repair-legacy-reflog":
+            _repair_exact_ref_reflog(
+                project, ref=ref, target=target, message=reflog_message
+            )
+
+    reflogs: dict[str, dict[str, object]] = {}
+    for ref, target in refs.items():
+        current = _ref_value(project, ref)
+        exists = _reflog_exists(project, ref)
+        latest = _reflog_latest_message(project, ref)
+        if current != target:
+            raise RuntimeError(f"handoff restore lost exact ref after reflog write: {ref}")
+        if not exists:
+            raise RuntimeError(f"handoff restore did not create reflog: {ref}")
+        reflogs[ref] = {
+            "exists": True,
+            "latest_message": latest,
+            "synthetic_restore_entry": latest == reflog_message,
+        }
+    return actions, reflogs
 
 
 def import_promotion_handoff_refs(
@@ -1085,9 +1316,13 @@ def import_promotion_handoff_refs(
     for ref, target in refs.items():
         current = _ref_value(project, ref)
         if current is None:
-            actions[ref] = "create"
+            actions[ref] = "create-with-reflog"
         elif current == target:
-            actions[ref] = "already-present"
+            actions[ref] = (
+                "repair-legacy-reflog"
+                if _needs_reflog_repair(project, ref)
+                else "already-present-with-reflog"
+            )
         else:
             conflicts.append({"ref": ref, "current": current, "target": target})
     if conflicts:
@@ -1107,6 +1342,11 @@ def import_promotion_handoff_refs(
         "head_moved": False,
         "worktree_changed": False,
         "new_repositories_created": False,
+        "reflog_policy": {
+            "original_operator_reflog_reconstructed": False,
+            "synthetic_restore_reflog_required": True,
+            "message": _handoff_reflog_message(handoff_id),
+        },
         "verification": verification,
     }
     if dry_run:
@@ -1154,7 +1394,9 @@ def import_promotion_handoff_refs(
                 != 0
             ):
                 raise RuntimeError(f"imported bundles are missing declared commit: {commit}")
-        actions = _import_ref_transaction(project, refs)
+        actions, reflogs = _import_ref_transaction(
+            project, refs, handoff_id=handoff_id
+        )
 
     if _git(project, "rev-parse", "HEAD") != head_before:
         raise RuntimeError("handoff restore unexpectedly moved HEAD")
@@ -1183,6 +1425,7 @@ def import_promotion_handoff_refs(
         f"{_sha256(handoff)}  {handoff.name}\n", encoding="utf-8"
     )
     report["actions"] = actions
+    report["reflogs"] = reflogs
     report["metadata_dir"] = str(metadata_dir)
     report["passed"] = True
     (metadata_dir / "IMPORT_REPORT.json").write_text(

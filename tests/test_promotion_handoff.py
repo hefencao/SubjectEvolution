@@ -20,6 +20,10 @@ def _git(project: Path, *args: str) -> str:
     return completed.stdout.strip()
 
 
+def _reflog_message(project: Path, ref: str) -> str:
+    return _git(project, "reflog", "show", "-1", "--format=%gs", ref)
+
+
 def _project(tmp_path: Path) -> Path:
     project = tmp_path / "project"
     (project / "src/se").mkdir(parents=True)
@@ -296,9 +300,77 @@ def test_promotion_handoff_imports_exact_refs_into_existing_repo_without_checkou
     assert _git(receiver, "rev-parse", "promote/example") == promotion_head
     assert _git(receiver, "rev-parse", "branch-exp/example") == exploration_head
     assert _git(receiver, "log", "--format=%H", "--reverse", f"{baseline}..branch-exp/example").splitlines() == [first, exploration_head]
+    expected_message = f"SubjectEvolution handoff restore {restored['handoff_id']}"
+    for ref in restored["refs"]:
+        assert _git(receiver, "reflog", "exists", ref) == ""
+        assert _reflog_message(receiver, ref) == expected_message
+        assert restored["reflogs"][ref]["synthetic_restore_entry"] is True
     metadata = Path(restored["metadata_dir"])
     assert (metadata / "PROMOTION_HANDOFF.json").is_file()
     assert (metadata / "IMPORT_REPORT.json").is_file()
+
+
+def test_promotion_handoff_repairs_legacy_empty_or_missing_reflogs(
+    tmp_path: Path,
+) -> None:
+    from se.promotion_handoff import import_promotion_handoff_refs
+
+    project = _project(tmp_path)
+    baseline = _git(project, "rev-parse", "main")
+    _git(project, "switch", "-q", "-c", "branch-exp/example")
+    (project / "change.txt").write_text("exploration\n")
+    _git(project, "add", "-A")
+    _git(project, "commit", "-q", "-m", "exploration")
+    selected = _git(project, "rev-parse", "HEAD")
+    snapshot = tmp_path / "exploration.zip"
+    build_snapshot(project, snapshot, baseline_ref="main")
+    _git(project, "switch", "-q", "main")
+    _git(project, "switch", "-q", "-c", "promote/example")
+    _git(project, "merge", "--squash", "branch-exp/example")
+    _git(project, "commit", "-q", "-m", "promotion")
+    promotion = _git(project, "rev-parse", "HEAD")
+    handoff = tmp_path / "handoff.zip"
+    package_promotion_handoff(
+        project,
+        handoff,
+        baseline_ref=baseline,
+        promotion_ref="promote/example",
+        exploration_snapshot=snapshot,
+        selected_commits=[selected],
+        promotion_mode="squash-selected",
+        tree_relation="exact",
+        rationale="legacy reflog repair",
+    )
+
+    receiver = _project(tmp_path / "receiver-root")
+    first = import_promotion_handoff_refs(handoff, receiver)
+    head_before = _git(receiver, "rev-parse", "HEAD")
+    status_before = _git(receiver, "status", "--porcelain", "--untracked-files=all")
+    git_dir = Path(_git(receiver, "rev-parse", "--absolute-git-dir"))
+    branch_refs = [
+        "refs/heads/promote/example",
+        "refs/heads/branch-exp/example",
+    ]
+    for ref in branch_refs:
+        log = git_dir / "logs" / ref
+        line = log.read_text(encoding="utf-8").rstrip("\n")
+        log.write_text(line.split("\t", 1)[0] + "\t\n", encoding="utf-8")
+    audit_root = git_dir / "logs" / "refs" / "se"
+    if audit_root.exists():
+        import shutil
+        shutil.rmtree(audit_root)
+
+    repaired = import_promotion_handoff_refs(handoff, receiver)
+    assert repaired["passed"] is True
+    assert _git(receiver, "rev-parse", "HEAD") == head_before
+    assert _git(receiver, "status", "--porcelain", "--untracked-files=all") == status_before
+    assert _git(receiver, "rev-parse", "promote/example") == promotion
+    assert _git(receiver, "rev-parse", "branch-exp/example") == selected
+    expected_message = f"SubjectEvolution handoff restore {first['handoff_id']}"
+    assert set(repaired["actions"].values()) == {"repair-legacy-reflog"}
+    for ref in repaired["refs"]:
+        assert _reflog_message(receiver, ref) == expected_message
+        assert repaired["reflogs"][ref]["synthetic_restore_entry"] is True
 
 
 def test_promotion_handoff_import_rejects_conflicting_ref_atomically(
@@ -470,3 +542,11 @@ def test_upgrade_v1_handoff_to_v2_and_run_extracted_restore_script(
     )
     assert _git(receiver, "rev-parse", "promote/example") == promotion
     assert _git(receiver, "rev-parse", "branch-exp/example") == selected
+    handoff_id = _manifest(upgraded)["handoff_id"]
+    expected_message = f"SubjectEvolution handoff restore {handoff_id}"
+    assert _reflog_message(receiver, "refs/heads/promote/example") == expected_message
+    assert _reflog_message(receiver, "refs/heads/branch-exp/example") == expected_message
+    for role in ("baseline", "promotion", "exploration"):
+        assert _reflog_message(
+            receiver, f"refs/se/handoffs/{handoff_id}/{role}"
+        ) == expected_message
