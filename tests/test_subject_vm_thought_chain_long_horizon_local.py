@@ -312,7 +312,12 @@ def test_governance_requires_canonical_local_long_run_handoff() -> None:
     assert "大规模长 tick 正式面板可以交由操作员本地运行" in agents
     assert "canonical status/assemble" in agents
     status = (ROOT / "docs/PROJECT_STATUS.md").read_text(encoding="utf-8")
-    assert "历史128-founder结果因support最低6<8保持不通过" in status
+    # The status page must preserve the failed 128-founder boundary while also
+    # reflecting the later 256-founder scale qualification and independent
+    # replication; do not freeze one obsolete sentence as the project advances.
+    assert "128-founder" in status and "support" in status
+    assert "256-founder" in status
+    assert "independent" in status.lower() or "独立复现" in status
     assert "独立复现" in status
 
 

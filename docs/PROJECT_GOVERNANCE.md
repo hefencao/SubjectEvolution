@@ -252,7 +252,9 @@ se-promotion-handoff restore \
 - `refs/heads/<exploration-branch>` → 原 exploration HEAD；
 - `refs/se/handoffs/<handoff-id>/{baseline,promotion,exploration}` → 稳定审计 refs。
 
-该操作只运行 `git bundle unbundle` 与原子 `git update-ref --stdin`：不得 checkout、移动 `HEAD`、改变当前分支、index 或工作树。同名 ref 已指向同一 SHA 时幂等；指向不同 SHA 时整体失败，禁止静默覆盖。
+该操作只运行 `git bundle unbundle` 与 `git update-ref`：新 ref 使用 `--create-reflog -m "SubjectEvolution handoff restore <handoff-id>"` 写入 synthetic restore reflog，同时不得 checkout、移动 `HEAD`、改变当前分支、index 或工作树。同名 ref 已指向同一 SHA 且已有有效 reflog 时保持幂等；旧版 restore 留下的空/缺失 reflog 会在确认 ref SHA 精确且不是当前 checkout 分支后 delete→recreate 同一 SHA 来补写审计 entry，若中途中断再次 restore 即可恢复。指向不同 SHA 时仍整体失败，禁止静默覆盖。
+
+Handoff 不伪造来源机器的原始 operator/`HEAD` reflog、checkout 时间线或本地操作顺序；这些不是 commit graph 的权威组成。精确 commit/parent 历史由 bundle 与 branch refs 恢复，恢复动作本身则由 branch/audit refs 上的 synthetic reflog 记录。检查时应使用 `git reflog show <branch>` 或 `git reflog --all`；普通 `git reflog` 默认只显示当前 `HEAD`，而 `HEAD` 在原地 restore 中按合同保持不变。
 
 只有明确需要两个隔离审查目录时，才允许：
 
@@ -289,7 +291,7 @@ promotion-handoff-v2.zip
 其中 bundle 是精确历史的权威载荷；format-patch 和 binary patch 只是审计/回退载荷。patch 重放存在以下限制：
 
 - 重建 commit SHA 会变化；
-- merge topology、GPG 签名、reflog 与不可达对象不会保留；
+- merge topology 由 bundle 保留；GPG 签名按原 commit object 保留，但来源机器的 operator/`HEAD` reflog 与不可达对象不会作为本地操作历史重建；restore 只新增带 Handoff ID 的 synthetic ref reflog；
 - baseline 漂移、CRLF、文件 mode、submodule/LFS 和 binary conflict 可能导致失败或不同 tree；
 - patch 应用会修改工作树，而 bundle ref import 不会；
 - shell/PowerShell 命令存在平台和引用差异，必须由 checksum 绑定的脚本执行，不能手工省略冲突检查。

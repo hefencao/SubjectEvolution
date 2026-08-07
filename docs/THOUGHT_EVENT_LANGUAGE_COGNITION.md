@@ -569,3 +569,8 @@ P2 已在 4、6、8 个 zero-current-input hidden ticks 中验证 latest-parent 
 P3 使用左右对称双走廊，四资源总量、hazard 总量、terrain 与移动距离在 reactive/delayed 和两种 latent cue 间匹配。Reactive decision 重新显示 cue，并因果静默 history→decision edge但保留 recall 成本；delayed decision observation 不含答案且 history edge 有效。双 cue XOR generator 已实现，但尚未完成 policy 资格。
 
 这仍不是长程思维链有效性：在 P4 将任务嵌入健康 birth/death source、完成 480-tick paired-support/source-health 前，不得执行 1920-tick正式面板或宣称生态效用。Communication interface / SignalEvent mapping 应作为之后的正交维度，而不是替代内部链主效应。
+### 10. 独立 256-founder 长程复现与下一通信边界
+
+`14301～14306` 新 seed 的 256-founder、16×16 reservoir、1920-tick 独立 panel 已在不合并 paired scale-repair 数据的条件下通过冻结 assessment。四个 480-tick block 均保持 task-demand-specific `intact > shuffled`，support 下界为 12，reactive/delayed validity、equal-cost/no-cost 与 registered integrity consequence 均通过。
+
+该结论只资格化无 communication、单 cue delayed-contingency 下的 ordered own-ThoughtEvent continuity，不等于人口/适应度优势，也不授权语言或世界频道。下一阶段应先建设 `ThoughtEvent/node-state → SignalEvent → physical medium → receiver ingress` 的身份、延迟、噪声和成本合同，再建立 communication off/on 的独立 factorial。双 cue composition 保持另一个正交环境难度，不与 communication 首轮资格混合。

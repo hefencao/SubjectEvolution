@@ -116,7 +116,8 @@ def test_exploration_is_held_outside_main_until_explicit_promotion() -> None:
     assert "se-promotion-handoff restore" in governance
     assert "--project ." in governance
     assert "clone-histories" in governance
-    assert "git update-ref --stdin" in governance
+    assert "git update-ref" in governance
+    assert "--create-reflog" in governance
     assert "PATCH_REPLAY_LIMITATIONS.md" in governance
     assert "main 版本只在 `PROMOTE` 后更新" in profiles
     assert "snapshot 不是 release" in governance
@@ -233,3 +234,11 @@ def test_build_before_audit_and_no_single_resource_feedback_rules() -> None:
     assert "单一资源库存" in text
     assert "不得把目标谱系比例写入环境" in text
     assert "不能成为无限追加审计轮次的理由" in text
+
+
+def test_handoff_restore_reflog_boundary_is_documented() -> None:
+    text = _text("docs/PROJECT_GOVERNANCE.md")
+    assert "synthetic restore reflog" in text
+    assert "SubjectEvolution handoff restore <handoff-id>" in text
+    assert "git reflog --all" in text
+    assert "HEAD` reflog" in text

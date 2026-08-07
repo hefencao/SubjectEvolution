@@ -2,13 +2,12 @@
 版本：**0.193.0**
 ## 当前迭代身份
 - 当前 main 版本：**`0.193.0`**
-- 进度类型：**`[MAIN-EXP]` 256-founder support scale qualification and independent replication handoff**
-- Git 标题：**`[ENGINEERING] subject-vm: harden replication registry input verification`**
-- 集成处置：**`PROMOTE`**（256-founder支持规模正式证据、独立新seed本地执行与assessment工具；不把paired scale repair提升为独立复现）
-- 验证等级：**`INTEGRATION`**；只运行96-tick smoke与合成面板测试，不在此环境运行新的60×1920面板
-- 当前边界：**历史128-founder结果因support最低6<8保持不通过；paired 256-founder规模修复只授权`14301～14306`独立复现。独立复现输入现由冻结128-source加`initial_entities=256`规范化材料化，旧派生副本不再阻塞或改变执行。C1仍只阻塞communication扩展**
+- 进度类型：**`[MAIN-EXP]` independent 256-founder thought-chain replication + Handoff reflog engineering**
+- Git 标题：**`[MAIN-EXP] cognition: freeze independent long-horizon thought-chain replication`**
+- 集成处置：**`PROMOTE`**（独立新seed复现正式证据与Handoff synthetic restore reflog；不扩大到communication、双cue、fitness或runtime默认）
+- 验证等级：**`INTEGRATION`**；不运行新的大规模长tick面板
+- 当前边界：**`14301～14306` 独立256-founder复现已通过：support最低12、四个mechanism blocks全部通过、reactive/delayed validity 30/30、六source integrity consequence通过。仅授权无communication、单cue delayed contingency、五注册controls下的ordered own-ThoughtEvent chain长程效应；下一主体构建边界为communication interface / SignalEvent mapping**
 ## 类型化任务进度树
-
 ```text
 SubjectEvolution
 ├── [MAIN-EXP] 主线实验
@@ -53,8 +52,9 @@ SubjectEvolution
 │   ├── [DONE-PREREQUISITE] P4c 480-tick生态因果有效性；独立6-source panel资格
 │   ├── [DONE-NOT-QUALIFIED] 128-founder 1920面板；机制门通过但共同support最低6<8
 │   ├── [DONE-SCALE] paired 256-founder / 16×16规模修复；support最低12，仅资格化底物
-│   ├── [LOCAL-RUN-PENDING] 新seed `14301～14306` 256-founder独立复现；60 canonical shards
-│   └── [BLOCKED-DIMENSION] communication interface / SignalEvent mapping；只阻塞communication panel
+│   ├── [DONE-REPLICATED] 新seed `14301～14306` 256-founder独立复现；support最低12，四block与因果有效性全部通过
+│   ├── [NEXT] communication interface / SignalEvent mapping；完成后再建独立communication factorial
+│   └── [PARKED] delayed-two-cue composition 行为资格；与communication保持正交
 ├── [ENGINEERING] 运行时、工具、测试与打包
 │   ├── [DONE] 完整 masked action probability 的 study-only 只读重建
 │   ├── [DONE] beginning/policy-time eligibility 分离
@@ -63,7 +63,7 @@ SubjectEvolution
 │   ├── [DONE] 项目外 exploration record 与非 release branch snapshot
 │   ├── [DONE] self-contained Git bundle、patch series 与原 commit SHA 恢复
 │   ├── [DONE] independent-replication `verify-inputs`、project-root 路径与派生 source 规范化材料化
-│   └── [DONE] promotion handoff v2 原地 exact-ref restore、冲突原子拒绝与 v1 upgrade
+│   └── [DONE] promotion handoff v2 exact-ref restore + synthetic ref reflog；旧空/缺失reflog可修复，HEAD/worktree保持不变
 └── [DOC-GOV] 文档治理
     ├── [DONE] T28 全面板失败边界与 T29 draw-margin 审计授权冻结
     ├── [DONE] T29 方向特异性失败与当前 donor route 关闭
