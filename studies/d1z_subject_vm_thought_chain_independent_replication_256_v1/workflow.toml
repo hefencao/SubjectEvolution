@@ -1,0 +1,29 @@
+schema = "se-study-workflow-v1"
+study_id = "d1z_subject_vm_thought_chain_independent_replication_256_v1"
+title = "Independent 256-founder long-horizon thought-chain replication"
+integration_disposition = "hold"
+validation_profile = "integration"
+
+[parameters.registry]
+type = "path"
+default = "protocols/targets/subject_vm_thought_chain_independent_replication_256_v1.json"
+
+[parameters.analysis_root]
+type = "path"
+default = "analyses/d1z_subject_vm_thought_chain_independent_replication_256_v1/final"
+
+[parameters.max_workers]
+type = "int"
+default = 8
+
+[steps.prepare]
+command = ["python", "-m", "se.experiments.subject_vm_thought_chain_long_horizon_effectiveness", "prepare-sources", "--registry", "{registry}", "--output-root", "{analysis_root}", "--max-workers", "6"]
+
+[steps.run]
+command = ["python", "-m", "se.experiments.subject_vm_thought_chain_long_horizon_effectiveness", "run-all", "--registry", "{registry}", "--output-root", "{analysis_root}", "--max-workers", "{max_workers}", "--resume"]
+
+[steps.assemble]
+command = ["python", "-m", "se.experiments.subject_vm_thought_chain_long_horizon_effectiveness", "assemble", "--registry", "{registry}", "--output-root", "{analysis_root}", "--output", "{analysis_root}/study_report.json"]
+
+[steps.assess]
+command = ["python", "-m", "se.analysis.subject_vm_thought_chain_independent_replication", "--study-report", "{analysis_root}/study_report.json", "--registry", "{registry}", "--scale-assessment", "tests/fixtures/subject_vm_thought_chain_support_scale_256_v1.json", "--output", "{analysis_root}/assessment/assessment.json", "--summary-output", "{analysis_root}/assessment/summary.md"]

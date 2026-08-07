@@ -39,7 +39,14 @@ from .subject_vm_thought_event_t14_turnover import _metrics, _state_sha
 
 REGISTRY_SCHEMA = "se-subject-vm-thought-chain-long-horizon-effectiveness-registry-v2"
 SUPPORT_SCALE_REGISTRY_SCHEMA = "se-subject-vm-thought-chain-support-scale-256-registry-v1"
-SUPPORTED_REGISTRY_SCHEMAS = (REGISTRY_SCHEMA, SUPPORT_SCALE_REGISTRY_SCHEMA)
+INDEPENDENT_REPLICATION_REGISTRY_SCHEMA = (
+    "se-subject-vm-thought-chain-independent-replication-256-registry-v1"
+)
+SUPPORTED_REGISTRY_SCHEMAS = (
+    REGISTRY_SCHEMA,
+    SUPPORT_SCALE_REGISTRY_SCHEMA,
+    INDEPENDENT_REPLICATION_REGISTRY_SCHEMA,
+)
 SOURCE_SCHEMA = "se-subject-vm-thought-chain-long-horizon-source-v1"
 BRANCH_SCHEMA = "se-subject-vm-thought-chain-long-horizon-branch-v1"
 STUDY_SCHEMA = "se-subject-vm-thought-chain-long-horizon-effectiveness-study-v1"
@@ -88,7 +95,11 @@ def _validate_registry(payload: dict[str, Any]) -> None:
     if not recorded or recorded != _canonical_sha256(unsigned):
         raise ValueError("long-horizon registry checksum mismatch")
     panel = payload["formal_panel"]
-    expected_seeds = (14201, 14202, 14203, 14204, 14205, 14206)
+    expected_seeds = (
+        (14301, 14302, 14303, 14304, 14305, 14306)
+        if schema == INDEPENDENT_REPLICATION_REGISTRY_SCHEMA
+        else (14201, 14202, 14203, 14204, 14205, 14206)
+    )
     if tuple(int(v) for v in payload["source_panel"]) != expected_seeds:
         raise ValueError("formal source panel changed")
     if int(panel["horizon_ticks"]) != 1920:
@@ -127,13 +138,22 @@ def _validate_registry(payload: dict[str, Any]) -> None:
             raise ValueError("historical 128-founder registry changed")
         if not bool(auth["formal_candidate_authorized"]):
             raise ValueError("P4c did not authorize the formal panel")
-    else:
+    elif schema == SUPPORT_SCALE_REGISTRY_SCHEMA:
         if initial_population != 256 or reservoir_width != 16:
             raise ValueError("support-scale candidate must use 256 founders and 16-lineage reservoirs")
         if not bool(auth["support_scale_candidate_authorized"]):
             raise ValueError("the failed 128-founder result did not authorize the scale repair")
         if bool(payload.get("long_horizon_effectiveness_claim_authorized_before_replication", True)):
             raise ValueError("support-scale registry cannot pre-authorize an effectiveness claim")
+    else:
+        if initial_population != 256 or reservoir_width != 16:
+            raise ValueError("independent replication must use 256 founders and 16-lineage reservoirs")
+        if not bool(auth["independent_replication_candidate_authorized"]):
+            raise ValueError("the support-scale assessment did not authorize replication")
+        if bool(payload.get("long_horizon_effectiveness_claim_authorized_before_replication", True)):
+            raise ValueError("replication registry cannot pre-authorize an effectiveness claim")
+        if bool(payload.get("scale_repair_panel_used_for_replication_pass_fail", True)):
+            raise ValueError("scale-repair observations cannot enter replication pass/fail")
 
 
 def load_registry(path: str | Path) -> dict[str, Any]:

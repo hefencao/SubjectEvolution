@@ -1,0 +1,20 @@
+{
+  "schema": "se-study-definition-v1",
+  "study_id": "d1z_subject_vm_thought_chain_independent_replication_256_v1",
+  "title": "Independent 256-founder long-horizon thought-chain replication",
+  "status": "local-run-pending",
+  "scientific_stage": "subject-vm-thought-chain-independent-replication",
+  "integration_disposition": "hold",
+  "validation_profile": "integration",
+  "authorization": {
+    "source_panel": [14301, 14302, 14303, 14304, 14305, 14306],
+    "initial_population": 256,
+    "reservoir_partition": "16x16",
+    "branch_count": 60,
+    "horizon_ticks": 1920,
+    "scale_repair_observations_used_for_pass_fail": false,
+    "communication": false,
+    "secondary_two_cue_environment": false,
+    "resource_feedback": false
+  }
+}

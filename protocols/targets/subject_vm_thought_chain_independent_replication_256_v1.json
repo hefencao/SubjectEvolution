@@ -1,0 +1,227 @@
+{
+  "schema": "se-subject-vm-thought-chain-independent-replication-256-registry-v1",
+  "project_version": "0.193.0",
+  "task_title": "[MAIN-EXP] subject-vm: independently replicate 256-founder long-horizon thought-chain effectiveness",
+  "authorization_source": {
+    "support_scale_study_sha256": "d8154d3ccddcacbd90eee614b290f4e4c761959875da696e005f96369cde5638",
+    "support_scale_assessment_sha256": "d8a9c3e9993ed846e9295d7c6c8c43cbc3ce3aa2548ed60758e9c746315840c5",
+    "support_scale_status": "qualified-256-founder-reservoir-support-scale",
+    "support_scale_minimum_common_support": 12,
+    "frozen_support_floor": 8,
+    "all_original_non_support_gates_passed": true,
+    "independent_replication_candidate_authorized": true,
+    "historical_128_result_reclassified": false
+  },
+  "source_panel": [
+    14301,
+    14302,
+    14303,
+    14304,
+    14305,
+    14306
+  ],
+  "shared_source_contract": {
+    "turnover_config": "studies/d1z_subject_vm_thought_chain_support_scale_256_v1/frozen/source_config.json",
+    "turnover_config_file_sha256": "3b685a7c129456c15b92bc22258a4e189ffd32452df05aa14c40f11dc9445a85",
+    "subject_vm_config": "configs/mvp_short_subject_vm_thought_event_t13_physical_cost.json",
+    "subject_vm_config_file_sha256": "81aa69513769b365a1b4b0c65ec8274e6a7d8346a5d74dc99749d79a01a3e320",
+    "task_config": "configs/mvp_short_subject_vm_thought_event_t8_chain_dynamics.json",
+    "task_config_file_sha256": "1ff687d96bffedef865e6ab7d7f6ccad82929c20f8d224d8018befac7a21e95b",
+    "support_mode": "prebranch-lineage-reservoir-v1",
+    "reservoir_count": 16,
+    "lineages_per_reservoir": 16,
+    "initial_population": 256,
+    "ecological_world_initial_entities": 256,
+    "ecological_world_max_entities": 2048,
+    "task_template_world_initial_entities": 32,
+    "task_template_world_fields_overwritten_by_ecological_source": true,
+    "task_subject_count": 16
+  },
+  "formal_panel": {
+    "horizon_ticks": 1920,
+    "checkpoint_ticks": [
+      480,
+      960,
+      1440,
+      1920
+    ],
+    "task_ticks": [
+      64,
+      128,
+      192,
+      256,
+      320,
+      384,
+      448,
+      544,
+      608,
+      672,
+      736,
+      800,
+      864,
+      928,
+      1024,
+      1088,
+      1152,
+      1216,
+      1280,
+      1344,
+      1408,
+      1504,
+      1568,
+      1632,
+      1696,
+      1760,
+      1824,
+      1888
+    ],
+    "hidden_ticks": [
+      4,
+      6,
+      8,
+      4,
+      6,
+      8,
+      6,
+      4,
+      6,
+      8,
+      4,
+      6,
+      8,
+      6,
+      4,
+      6,
+      8,
+      4,
+      6,
+      8,
+      6,
+      4,
+      6,
+      8,
+      4,
+      6,
+      8,
+      6
+    ],
+    "task_blocks": 4,
+    "tasks_per_block": 7,
+    "task_schedule_mode": "four exact repetitions of the qualified P4c block",
+    "conditions": [
+      "reactive-current-visible",
+      "delayed-single-cue"
+    ],
+    "arms": [
+      "intact-chain",
+      "cut-chain",
+      "shuffled-chain-equal-cost",
+      "zero-content-equal-cost",
+      "no-thought-no-cost"
+    ],
+    "branch_count": 60,
+    "minimum_common_support": 8,
+    "wrong_terminal_integrity_consequence": 0.75,
+    "study_only_thought_compute_energy_scale": 7.8125e-06
+  },
+  "validity_contract": {
+    "reactive_each_formal_checkpoint": {
+      "alive_count_floor": 96,
+      "alive_fraction_floor": 0.75,
+      "births_per_initial_floor": 0.85,
+      "living_descendants_per_initial_floor": 0.4,
+      "mean_generation_floor": 0.65,
+      "founder_fraction_ceiling": 0.5
+    },
+    "delayed_each_checkpoint_alive_fraction_noncollapse_floor": 0.25,
+    "delayed_final_births_per_initial_floor": 0.5,
+    "delayed_final_living_descendants_per_initial_floor": 0.25,
+    "delayed_final_mean_generation_floor": 0.3,
+    "delayed_final_founder_fraction_ceiling": 0.75,
+    "every_episode_common_support_floor": 8
+  },
+  "mechanism_qualification_per_480_block": {
+    "reactive_all_arms_correct_fraction_floor": 0.95,
+    "delayed_intact_correct_fraction_floor": 0.95,
+    "delayed_intact_minus_shuffled_floor": 0.25,
+    "delayed_minus_reactive_intact_minus_shuffled_interaction_floor": 0.25,
+    "all_four_blocks_required": true
+  },
+  "registered_ecological_consequence": {
+    "delayed_intact_task_integrity_damage_lower_than_shuffled_each_source": true,
+    "delayed_intact_task_integrity_damage_lower_than_zero_each_source": true,
+    "demographic_direction_required": false,
+    "resource_acquisition_direction_required": false
+  },
+  "outcome_families": {
+    "mechanism": [
+      "correct choice by arm/condition/block",
+      "task-demand interaction",
+      "paired support"
+    ],
+    "ecology": [
+      "alive",
+      "births",
+      "deaths",
+      "living descendants",
+      "generation",
+      "founder fraction",
+      "integrity",
+      "energy",
+      "four-channel harvested resources",
+      "four-channel requested resources"
+    ],
+    "cost": [
+      "thought cost units",
+      "task energy debit",
+      "background recall cost"
+    ],
+    "no_scalar_composite_score": true
+  },
+  "forbidden": {
+    "change_seed_or_task_schedule_after_observation": true,
+    "change_hazard_cost_or_support_gate": true,
+    "inject_or_tune_single_resource": true,
+    "entity_or_lineage_feedback": true,
+    "use_demographic_direction_as_validity_gate": true,
+    "enable_communication": true,
+    "enable_secondary_two_cue_environment": true,
+    "claim_fitness_natural_selection_language_or_general_intelligence": true,
+    "lower_support_gate_after_observation": true,
+    "treat_scale_repair_as_independent_replication": true,
+    "claim_formal_long_horizon_effectiveness_from_scale_repair_alone": true,
+    "replace_replication_seed_after_observation": true,
+    "pool_scale_repair_and_replication_for_pass_fail": true,
+    "claim_communication_or_two_cue_effect": true
+  },
+  "long_horizon_effectiveness_claim_authorized_before_replication": false,
+  "replication_contract": {
+    "independent_seed_panel": true,
+    "scale_repair_seed_panel": [
+      14201,
+      14202,
+      14203,
+      14204,
+      14205,
+      14206
+    ],
+    "replication_seed_panel": [
+      14301,
+      14302,
+      14303,
+      14304,
+      14305,
+      14306
+    ],
+    "initial_population": 256,
+    "reservoir_partition": "16x16",
+    "same_world_geometry_max_entities_resources_hazard_task_schedule_costs_and_support_floor": true,
+    "scale_repair_panel_used_for_replication_pass_fail": false,
+    "all_four_mechanism_blocks_required": true,
+    "reactive_and_delayed_causal_validity_required": true,
+    "registered_integrity_consequence_required": true,
+    "demographic_or_resource_direction_required": false
+  },
+  "scale_repair_panel_used_for_replication_pass_fail": false,
+  "registry_sha256": "6f2b019ba60937158827139aac80d055b0bf347e1c3a529964b6d0e724a23489"
+}
