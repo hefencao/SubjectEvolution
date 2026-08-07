@@ -1,0 +1,37 @@
+{
+  "schema": "se-subject-vm-communication-target-c7-decision-v1",
+  "project_version": "0.193.0",
+  "target_registry": "protocols/targets/subject_vm_communication_target_c7_v1.json",
+  "target_registry_sha256": "47b4eb0830d03bee6c2ad7753492ff8ca2d63495332be567e0aa05df3c583c8b",
+  "study_sha256": "0fe8f05efaf5214d4defe4f29936cb5a3ae55f02c88aee5f9ce7905baa7ff750",
+  "assessment_sha256": "4964f4d9a2a3e3eb5ea07b68a03b5d1f3c83c487ffddcb908eda68f5c78c7f26",
+  "passed": true,
+  "status": "qualified-c7-subject-owned-role-neutral-receiver-target-selection",
+  "seed_panel": [
+    15401,
+    15402,
+    15403,
+    15404,
+    15405,
+    15406
+  ],
+  "c5r_decision_sha256": "fcef846490e158121351722742d6ef16703172e19a9fd2f1c1182d055000b090",
+  "c6b_decision_sha256": "d1e004978ac6b6919045e8eb24abfacbb08d5a06bf4db072b732c689577a03b0",
+  "receiver_target_selection_subject_owned": true,
+  "candidate_discovery_subject_owned": false,
+  "role_neutral_carrier_projection_unchanged": true,
+  "target_projection_heritable_and_mutable": true,
+  "target_projection_physical_cost_qualified": true,
+  "evolved_communication_claim_authorized": false,
+  "evolved_communication_ecological_experiment_preregistration_authorized": true,
+  "language_claim_authorized": false,
+  "fitness_or_natural_selection_claim_authorized": false,
+  "next_stage": "COMM-C8-preregister-role-free-evolved-signaling-ecological-selection-study",
+  "boundary": [
+    "C7 owns only target choice among the already-sampled partner slots; it does not change partner candidate discovery.",
+    "Target scores come from heritable Subject Graph node state/target ports/gates and are independent of the three-coordinate carrier payload.",
+    "C5R observations are a prerequisite identity only and do not enter C7 pass/fail.",
+    "C7 authorizes preregistration of an evolved-signaling ecology study but does not itself establish evolved communication."
+  ],
+  "decision_sha256": "ea65b12e7768ed91eb9f05993fd876f7cd8865469ef6505ef1062d46ea4bd309"
+}

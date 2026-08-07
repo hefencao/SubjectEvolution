@@ -1,0 +1,9 @@
+{
+  "schema":"se-study-definition-v1",
+  "study_id":"d1z_subject_vm_communication_target_c7_v1",
+  "title":"COMM-C7 subject-owned role-neutral receiver target selection",
+  "status":"preregistered-short-mechanism-qualification",
+  "scientific_stage":"communication-c7-target-ownership",
+  "integration_disposition":"promote-if-qualified",
+  "validation_profile":"integration"
+}

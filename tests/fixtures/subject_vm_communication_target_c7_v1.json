@@ -1,0 +1,152 @@
+{
+  "schema": "se-subject-vm-communication-target-c7-assessment-v1",
+  "project_version": "0.193.0",
+  "passed": true,
+  "status": "qualified-c7-subject-owned-role-neutral-receiver-target-selection",
+  "target_registry_sha256": "47b4eb0830d03bee6c2ad7753492ff8ca2d63495332be567e0aa05df3c583c8b",
+  "study_sha256": "0fe8f05efaf5214d4defe4f29936cb5a3ae55f02c88aee5f9ce7905baa7ff750",
+  "seed_count": 6,
+  "passed_seed_count": 6,
+  "per_seed": [
+    {
+      "seed": 15401,
+      "passed": true,
+      "gates": {
+        "slot_selection_exact": true,
+        "runtime_target_exact": true,
+        "receiver_transport_uses_subject_selected_target": true,
+        "not_fixed_first_when_projection_requests_other_slot": true,
+        "candidate_identity_replacement_preserves_slot_choice": true,
+        "public_semantic_plan_absent": true,
+        "all_direct_messages_emitted": true,
+        "target_projection_one_active_path": true,
+        "target_projection_cost_exact": true,
+        "physical_energy_reconstructed": true
+      },
+      "inheritance_mutation_qualified": true,
+      "port_changed_count": 6
+    },
+    {
+      "seed": 15402,
+      "passed": true,
+      "gates": {
+        "slot_selection_exact": true,
+        "runtime_target_exact": true,
+        "receiver_transport_uses_subject_selected_target": true,
+        "not_fixed_first_when_projection_requests_other_slot": true,
+        "candidate_identity_replacement_preserves_slot_choice": true,
+        "public_semantic_plan_absent": true,
+        "all_direct_messages_emitted": true,
+        "target_projection_one_active_path": true,
+        "target_projection_cost_exact": true,
+        "physical_energy_reconstructed": true
+      },
+      "inheritance_mutation_qualified": true,
+      "port_changed_count": 10
+    },
+    {
+      "seed": 15403,
+      "passed": true,
+      "gates": {
+        "slot_selection_exact": true,
+        "runtime_target_exact": true,
+        "receiver_transport_uses_subject_selected_target": true,
+        "not_fixed_first_when_projection_requests_other_slot": true,
+        "candidate_identity_replacement_preserves_slot_choice": true,
+        "public_semantic_plan_absent": true,
+        "all_direct_messages_emitted": true,
+        "target_projection_one_active_path": true,
+        "target_projection_cost_exact": true,
+        "physical_energy_reconstructed": true
+      },
+      "inheritance_mutation_qualified": true,
+      "port_changed_count": 12
+    },
+    {
+      "seed": 15404,
+      "passed": true,
+      "gates": {
+        "slot_selection_exact": true,
+        "runtime_target_exact": true,
+        "receiver_transport_uses_subject_selected_target": true,
+        "not_fixed_first_when_projection_requests_other_slot": true,
+        "candidate_identity_replacement_preserves_slot_choice": true,
+        "public_semantic_plan_absent": true,
+        "all_direct_messages_emitted": true,
+        "target_projection_one_active_path": true,
+        "target_projection_cost_exact": true,
+        "physical_energy_reconstructed": true
+      },
+      "inheritance_mutation_qualified": true,
+      "port_changed_count": 10
+    },
+    {
+      "seed": 15405,
+      "passed": true,
+      "gates": {
+        "slot_selection_exact": true,
+        "runtime_target_exact": true,
+        "receiver_transport_uses_subject_selected_target": true,
+        "not_fixed_first_when_projection_requests_other_slot": true,
+        "candidate_identity_replacement_preserves_slot_choice": true,
+        "public_semantic_plan_absent": true,
+        "all_direct_messages_emitted": true,
+        "target_projection_one_active_path": true,
+        "target_projection_cost_exact": true,
+        "physical_energy_reconstructed": true
+      },
+      "inheritance_mutation_qualified": true,
+      "port_changed_count": 9
+    },
+    {
+      "seed": 15406,
+      "passed": true,
+      "gates": {
+        "slot_selection_exact": true,
+        "runtime_target_exact": true,
+        "receiver_transport_uses_subject_selected_target": true,
+        "not_fixed_first_when_projection_requests_other_slot": true,
+        "candidate_identity_replacement_preserves_slot_choice": true,
+        "public_semantic_plan_absent": true,
+        "all_direct_messages_emitted": true,
+        "target_projection_one_active_path": true,
+        "target_projection_cost_exact": true,
+        "physical_energy_reconstructed": true
+      },
+      "inheritance_mutation_qualified": true,
+      "port_changed_count": 9
+    }
+  ],
+  "ownership_contract": {
+    "candidate_discovery_owner": "existing sampled partner mechanism; unchanged",
+    "candidate_slot_score_owner": "heritable Subject Graph target projection",
+    "receiver_target_selection_subject_owned": true,
+    "carrier_projection_independent_from_target_projection": true,
+    "semantic_target_roles_added": false,
+    "physical_target_projection_cost_qualified": true
+  },
+  "c5r_boundary": {
+    "independent_fixed_instrument_ecological_replication_qualified": true,
+    "c5r_observations_used_for_c7_pass_fail": false
+  },
+  "backend_boundary": {
+    "cpu_subject_vm_action_path_qualified": true,
+    "gpu_subject_vm_action_path_qualified": false
+  },
+  "authorized_claims": [
+    "Subject Graph state can independently select among already-sampled role-neutral partner slots and control the physical direct-message receiver",
+    "the target projection structure is heritable and boundedly mutable and pays an explicit content-independent physical cost",
+    "candidate identity replacement does not change the graph-selected slot, so the projection is not an entity-ID lookup"
+  ],
+  "forbidden_claims": [
+    "partner candidate discovery itself is subject-owned",
+    "communication behavior has been ecologically selected or evolved",
+    "language has evolved",
+    "communication improves general fitness or is naturally selected",
+    "ST-0 or structured sensory ingress is implemented",
+    "the GPU Subject-VM action path is qualified by C7"
+  ],
+  "evolved_communication_ecological_experiment_authorized": true,
+  "next_stage": "Preregister an evolved-signaling ecological experiment that removes study-assigned sender/receiver roles and measures whether SIGNAL emission, role-neutral carrier content and subject-owned receiver targeting persist under ordinary birth/death selection; do not introduce a communication reward or semantic labels.",
+  "assessment_sha256": "4964f4d9a2a3e3eb5ea07b68a03b5d1f3c83c487ffddcb908eda68f5c78c7f26"
+}

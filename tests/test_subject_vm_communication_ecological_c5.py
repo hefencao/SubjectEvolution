@@ -400,10 +400,27 @@ def test_c5_formal_fixture_decision_and_epoch_are_frozen() -> None:
     epoch = json.loads((ROOT / "protocols" / "epochs" / "subject_graph_vm_v1.json").read_text())
     contract = epoch["subject_vm_communication_c5_contract"]
     replication = load_target(REPLICATION_TARGET)
-    assert epoch["status"] == "communication-c6b-role-neutral-runtime-qualified-c5r-and-target-selection-pending"
+    assert epoch["status"] == "communication-c5r-replicated-c7-target-selection-qualified-c8-preregistration-next"
     assert contract["study_sha256"] == fixture["study_sha256"]
     assert contract["assessment_sha256"] == fixture["assessment_sha256"]
     assert contract["decision_sha256"] == recorded
     assert contract["independent_replication_target_registry_sha256"] == replication["registry_sha256"]
-    assert contract["independent_replication_result_available"] is False
+    assert contract["independent_replication_result_available"] is True
     assert contract["evolved_communication_claim_authorized"] is False
+
+
+def test_c5r_local_commands_freeze_replication_target_not_original_c5() -> None:
+    text = (ROOT / "studies" / "d1z_subject_vm_communication_ecological_c5_replication_v1" / "LOCAL_RUN_COMMANDS.md").read_text()
+    assignment = 'TARGET="protocols/targets/subject_vm_communication_ecological_c5_replication_v1.json"'
+    assert assignment in text
+    assert 'TARGET="protocols/targets/subject_vm_communication_ecological_c5_v1.json"' not in text
+
+
+def test_c5r_independent_replication_result_is_frozen_without_evolved_communication_claim() -> None:
+    fixture = json.loads((ROOT / "tests" / "fixtures" / "subject_vm_communication_ecological_c5_replication_v1.json").read_text())
+    decision = json.loads((ROOT / "protocols" / "decisions" / "subject_vm_communication_ecological_c5_replication_v1.json").read_text())
+    assert fixture["assessment_sha256"] == "b7927fdcba26f9cd850604139b0d958fc94419a65ef3bec7853ee68c88d37d71"
+    assert decision["status"] == "qualified-c5r-independent-fixed-instrument-ecological-replication"
+    assert decision["fixed_instrument_ecological_bridge_independently_replicated"] is True
+    assert decision["evolved_communication_claim_authorized"] is False
+    assert decision["execution_provenance"]["user_correction_was_required"] is True

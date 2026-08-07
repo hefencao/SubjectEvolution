@@ -1,0 +1,6664 @@
+{
+  "schema": "se-subject-vm-communication-ecological-c5-assessment-v1",
+  "project_version": "0.193.0",
+  "passed": true,
+  "status": "qualified-c5-instrumented-ecological-communication-bridge",
+  "study_sha256": "6906244c7e95bed46168d0400c6d2e618c0f2e4d42c45435f98116d09eebcdcf",
+  "target_registry_sha256": "75ff4767e493e6b2b2d7eac723ec91bfb0892ae6b8353786b98f07c1b2d5225f",
+  "source_count": 6,
+  "branch_count": 72,
+  "source_contract": {
+    "passed": true,
+    "per_seed": [
+      {
+        "seed": 15201,
+        "exact": true
+      },
+      {
+        "seed": 15202,
+        "exact": true
+      },
+      {
+        "seed": 15203,
+        "exact": true
+      },
+      {
+        "seed": 15204,
+        "exact": true
+      },
+      {
+        "seed": 15205,
+        "exact": true
+      },
+      {
+        "seed": 15206,
+        "exact": true
+      }
+    ]
+  },
+  "task_accounting_contract": {
+    "passed": true,
+    "branch_records": [
+      {
+        "seed": 15201,
+        "condition": "receiver-current-visible",
+        "arm": "intact-communication",
+        "episode_shape_exact": true,
+        "checkpoint_shape_exact": true,
+        "pair_consequence_exact": true,
+        "aggregate_totals_exact": true,
+        "ready": true
+      },
+      {
+        "seed": 15201,
+        "condition": "receiver-current-visible",
+        "arm": "balanced-opposite-content-equal-cost",
+        "episode_shape_exact": true,
+        "checkpoint_shape_exact": true,
+        "pair_consequence_exact": true,
+        "aggregate_totals_exact": true,
+        "ready": true
+      },
+      {
+        "seed": 15201,
+        "condition": "receiver-current-visible",
+        "arm": "zero-content-equal-cost",
+        "episode_shape_exact": true,
+        "checkpoint_shape_exact": true,
+        "pair_consequence_exact": true,
+        "aggregate_totals_exact": true,
+        "ready": true
+      },
+      {
+        "seed": 15201,
+        "condition": "receiver-current-visible",
+        "arm": "transport-cut-equal-sender-cost",
+        "episode_shape_exact": true,
+        "checkpoint_shape_exact": true,
+        "pair_consequence_exact": true,
+        "aggregate_totals_exact": true,
+        "ready": true
+      },
+      {
+        "seed": 15201,
+        "condition": "receiver-current-visible",
+        "arm": "receiver-cut-equal-sender-transport",
+        "episode_shape_exact": true,
+        "checkpoint_shape_exact": true,
+        "pair_consequence_exact": true,
+        "aggregate_totals_exact": true,
+        "ready": true
+      },
+      {
+        "seed": 15201,
+        "condition": "receiver-current-visible",
+        "arm": "no-direct-communication-no-projection-cost",
+        "episode_shape_exact": true,
+        "checkpoint_shape_exact": true,
+        "pair_consequence_exact": true,
+        "aggregate_totals_exact": true,
+        "ready": true
+      },
+      {
+        "seed": 15201,
+        "condition": "sender-only-asymmetric",
+        "arm": "intact-communication",
+        "episode_shape_exact": true,
+        "checkpoint_shape_exact": true,
+        "pair_consequence_exact": true,
+        "aggregate_totals_exact": true,
+        "ready": true
+      },
+      {
+        "seed": 15201,
+        "condition": "sender-only-asymmetric",
+        "arm": "balanced-opposite-content-equal-cost",
+        "episode_shape_exact": true,
+        "checkpoint_shape_exact": true,
+        "pair_consequence_exact": true,
+        "aggregate_totals_exact": true,
+        "ready": true
+      },
+      {
+        "seed": 15201,
+        "condition": "sender-only-asymmetric",
+        "arm": "zero-content-equal-cost",
+        "episode_shape_exact": true,
+        "checkpoint_shape_exact": true,
+        "pair_consequence_exact": true,
+        "aggregate_totals_exact": true,
+        "ready": true
+      },
+      {
+        "seed": 15201,
+        "condition": "sender-only-asymmetric",
+        "arm": "transport-cut-equal-sender-cost",
+        "episode_shape_exact": true,
+        "checkpoint_shape_exact": true,
+        "pair_consequence_exact": true,
+        "aggregate_totals_exact": true,
+        "ready": true
+      },
+      {
+        "seed": 15201,
+        "condition": "sender-only-asymmetric",
+        "arm": "receiver-cut-equal-sender-transport",
+        "episode_shape_exact": true,
+        "checkpoint_shape_exact": true,
+        "pair_consequence_exact": true,
+        "aggregate_totals_exact": true,
+        "ready": true
+      },
+      {
+        "seed": 15201,
+        "condition": "sender-only-asymmetric",
+        "arm": "no-direct-communication-no-projection-cost",
+        "episode_shape_exact": true,
+        "checkpoint_shape_exact": true,
+        "pair_consequence_exact": true,
+        "aggregate_totals_exact": true,
+        "ready": true
+      },
+      {
+        "seed": 15202,
+        "condition": "receiver-current-visible",
+        "arm": "intact-communication",
+        "episode_shape_exact": true,
+        "checkpoint_shape_exact": true,
+        "pair_consequence_exact": true,
+        "aggregate_totals_exact": true,
+        "ready": true
+      },
+      {
+        "seed": 15202,
+        "condition": "receiver-current-visible",
+        "arm": "balanced-opposite-content-equal-cost",
+        "episode_shape_exact": true,
+        "checkpoint_shape_exact": true,
+        "pair_consequence_exact": true,
+        "aggregate_totals_exact": true,
+        "ready": true
+      },
+      {
+        "seed": 15202,
+        "condition": "receiver-current-visible",
+        "arm": "zero-content-equal-cost",
+        "episode_shape_exact": true,
+        "checkpoint_shape_exact": true,
+        "pair_consequence_exact": true,
+        "aggregate_totals_exact": true,
+        "ready": true
+      },
+      {
+        "seed": 15202,
+        "condition": "receiver-current-visible",
+        "arm": "transport-cut-equal-sender-cost",
+        "episode_shape_exact": true,
+        "checkpoint_shape_exact": true,
+        "pair_consequence_exact": true,
+        "aggregate_totals_exact": true,
+        "ready": true
+      },
+      {
+        "seed": 15202,
+        "condition": "receiver-current-visible",
+        "arm": "receiver-cut-equal-sender-transport",
+        "episode_shape_exact": true,
+        "checkpoint_shape_exact": true,
+        "pair_consequence_exact": true,
+        "aggregate_totals_exact": true,
+        "ready": true
+      },
+      {
+        "seed": 15202,
+        "condition": "receiver-current-visible",
+        "arm": "no-direct-communication-no-projection-cost",
+        "episode_shape_exact": true,
+        "checkpoint_shape_exact": true,
+        "pair_consequence_exact": true,
+        "aggregate_totals_exact": true,
+        "ready": true
+      },
+      {
+        "seed": 15202,
+        "condition": "sender-only-asymmetric",
+        "arm": "intact-communication",
+        "episode_shape_exact": true,
+        "checkpoint_shape_exact": true,
+        "pair_consequence_exact": true,
+        "aggregate_totals_exact": true,
+        "ready": true
+      },
+      {
+        "seed": 15202,
+        "condition": "sender-only-asymmetric",
+        "arm": "balanced-opposite-content-equal-cost",
+        "episode_shape_exact": true,
+        "checkpoint_shape_exact": true,
+        "pair_consequence_exact": true,
+        "aggregate_totals_exact": true,
+        "ready": true
+      },
+      {
+        "seed": 15202,
+        "condition": "sender-only-asymmetric",
+        "arm": "zero-content-equal-cost",
+        "episode_shape_exact": true,
+        "checkpoint_shape_exact": true,
+        "pair_consequence_exact": true,
+        "aggregate_totals_exact": true,
+        "ready": true
+      },
+      {
+        "seed": 15202,
+        "condition": "sender-only-asymmetric",
+        "arm": "transport-cut-equal-sender-cost",
+        "episode_shape_exact": true,
+        "checkpoint_shape_exact": true,
+        "pair_consequence_exact": true,
+        "aggregate_totals_exact": true,
+        "ready": true
+      },
+      {
+        "seed": 15202,
+        "condition": "sender-only-asymmetric",
+        "arm": "receiver-cut-equal-sender-transport",
+        "episode_shape_exact": true,
+        "checkpoint_shape_exact": true,
+        "pair_consequence_exact": true,
+        "aggregate_totals_exact": true,
+        "ready": true
+      },
+      {
+        "seed": 15202,
+        "condition": "sender-only-asymmetric",
+        "arm": "no-direct-communication-no-projection-cost",
+        "episode_shape_exact": true,
+        "checkpoint_shape_exact": true,
+        "pair_consequence_exact": true,
+        "aggregate_totals_exact": true,
+        "ready": true
+      },
+      {
+        "seed": 15203,
+        "condition": "receiver-current-visible",
+        "arm": "intact-communication",
+        "episode_shape_exact": true,
+        "checkpoint_shape_exact": true,
+        "pair_consequence_exact": true,
+        "aggregate_totals_exact": true,
+        "ready": true
+      },
+      {
+        "seed": 15203,
+        "condition": "receiver-current-visible",
+        "arm": "balanced-opposite-content-equal-cost",
+        "episode_shape_exact": true,
+        "checkpoint_shape_exact": true,
+        "pair_consequence_exact": true,
+        "aggregate_totals_exact": true,
+        "ready": true
+      },
+      {
+        "seed": 15203,
+        "condition": "receiver-current-visible",
+        "arm": "zero-content-equal-cost",
+        "episode_shape_exact": true,
+        "checkpoint_shape_exact": true,
+        "pair_consequence_exact": true,
+        "aggregate_totals_exact": true,
+        "ready": true
+      },
+      {
+        "seed": 15203,
+        "condition": "receiver-current-visible",
+        "arm": "transport-cut-equal-sender-cost",
+        "episode_shape_exact": true,
+        "checkpoint_shape_exact": true,
+        "pair_consequence_exact": true,
+        "aggregate_totals_exact": true,
+        "ready": true
+      },
+      {
+        "seed": 15203,
+        "condition": "receiver-current-visible",
+        "arm": "receiver-cut-equal-sender-transport",
+        "episode_shape_exact": true,
+        "checkpoint_shape_exact": true,
+        "pair_consequence_exact": true,
+        "aggregate_totals_exact": true,
+        "ready": true
+      },
+      {
+        "seed": 15203,
+        "condition": "receiver-current-visible",
+        "arm": "no-direct-communication-no-projection-cost",
+        "episode_shape_exact": true,
+        "checkpoint_shape_exact": true,
+        "pair_consequence_exact": true,
+        "aggregate_totals_exact": true,
+        "ready": true
+      },
+      {
+        "seed": 15203,
+        "condition": "sender-only-asymmetric",
+        "arm": "intact-communication",
+        "episode_shape_exact": true,
+        "checkpoint_shape_exact": true,
+        "pair_consequence_exact": true,
+        "aggregate_totals_exact": true,
+        "ready": true
+      },
+      {
+        "seed": 15203,
+        "condition": "sender-only-asymmetric",
+        "arm": "balanced-opposite-content-equal-cost",
+        "episode_shape_exact": true,
+        "checkpoint_shape_exact": true,
+        "pair_consequence_exact": true,
+        "aggregate_totals_exact": true,
+        "ready": true
+      },
+      {
+        "seed": 15203,
+        "condition": "sender-only-asymmetric",
+        "arm": "zero-content-equal-cost",
+        "episode_shape_exact": true,
+        "checkpoint_shape_exact": true,
+        "pair_consequence_exact": true,
+        "aggregate_totals_exact": true,
+        "ready": true
+      },
+      {
+        "seed": 15203,
+        "condition": "sender-only-asymmetric",
+        "arm": "transport-cut-equal-sender-cost",
+        "episode_shape_exact": true,
+        "checkpoint_shape_exact": true,
+        "pair_consequence_exact": true,
+        "aggregate_totals_exact": true,
+        "ready": true
+      },
+      {
+        "seed": 15203,
+        "condition": "sender-only-asymmetric",
+        "arm": "receiver-cut-equal-sender-transport",
+        "episode_shape_exact": true,
+        "checkpoint_shape_exact": true,
+        "pair_consequence_exact": true,
+        "aggregate_totals_exact": true,
+        "ready": true
+      },
+      {
+        "seed": 15203,
+        "condition": "sender-only-asymmetric",
+        "arm": "no-direct-communication-no-projection-cost",
+        "episode_shape_exact": true,
+        "checkpoint_shape_exact": true,
+        "pair_consequence_exact": true,
+        "aggregate_totals_exact": true,
+        "ready": true
+      },
+      {
+        "seed": 15204,
+        "condition": "receiver-current-visible",
+        "arm": "intact-communication",
+        "episode_shape_exact": true,
+        "checkpoint_shape_exact": true,
+        "pair_consequence_exact": true,
+        "aggregate_totals_exact": true,
+        "ready": true
+      },
+      {
+        "seed": 15204,
+        "condition": "receiver-current-visible",
+        "arm": "balanced-opposite-content-equal-cost",
+        "episode_shape_exact": true,
+        "checkpoint_shape_exact": true,
+        "pair_consequence_exact": true,
+        "aggregate_totals_exact": true,
+        "ready": true
+      },
+      {
+        "seed": 15204,
+        "condition": "receiver-current-visible",
+        "arm": "zero-content-equal-cost",
+        "episode_shape_exact": true,
+        "checkpoint_shape_exact": true,
+        "pair_consequence_exact": true,
+        "aggregate_totals_exact": true,
+        "ready": true
+      },
+      {
+        "seed": 15204,
+        "condition": "receiver-current-visible",
+        "arm": "transport-cut-equal-sender-cost",
+        "episode_shape_exact": true,
+        "checkpoint_shape_exact": true,
+        "pair_consequence_exact": true,
+        "aggregate_totals_exact": true,
+        "ready": true
+      },
+      {
+        "seed": 15204,
+        "condition": "receiver-current-visible",
+        "arm": "receiver-cut-equal-sender-transport",
+        "episode_shape_exact": true,
+        "checkpoint_shape_exact": true,
+        "pair_consequence_exact": true,
+        "aggregate_totals_exact": true,
+        "ready": true
+      },
+      {
+        "seed": 15204,
+        "condition": "receiver-current-visible",
+        "arm": "no-direct-communication-no-projection-cost",
+        "episode_shape_exact": true,
+        "checkpoint_shape_exact": true,
+        "pair_consequence_exact": true,
+        "aggregate_totals_exact": true,
+        "ready": true
+      },
+      {
+        "seed": 15204,
+        "condition": "sender-only-asymmetric",
+        "arm": "intact-communication",
+        "episode_shape_exact": true,
+        "checkpoint_shape_exact": true,
+        "pair_consequence_exact": true,
+        "aggregate_totals_exact": true,
+        "ready": true
+      },
+      {
+        "seed": 15204,
+        "condition": "sender-only-asymmetric",
+        "arm": "balanced-opposite-content-equal-cost",
+        "episode_shape_exact": true,
+        "checkpoint_shape_exact": true,
+        "pair_consequence_exact": true,
+        "aggregate_totals_exact": true,
+        "ready": true
+      },
+      {
+        "seed": 15204,
+        "condition": "sender-only-asymmetric",
+        "arm": "zero-content-equal-cost",
+        "episode_shape_exact": true,
+        "checkpoint_shape_exact": true,
+        "pair_consequence_exact": true,
+        "aggregate_totals_exact": true,
+        "ready": true
+      },
+      {
+        "seed": 15204,
+        "condition": "sender-only-asymmetric",
+        "arm": "transport-cut-equal-sender-cost",
+        "episode_shape_exact": true,
+        "checkpoint_shape_exact": true,
+        "pair_consequence_exact": true,
+        "aggregate_totals_exact": true,
+        "ready": true
+      },
+      {
+        "seed": 15204,
+        "condition": "sender-only-asymmetric",
+        "arm": "receiver-cut-equal-sender-transport",
+        "episode_shape_exact": true,
+        "checkpoint_shape_exact": true,
+        "pair_consequence_exact": true,
+        "aggregate_totals_exact": true,
+        "ready": true
+      },
+      {
+        "seed": 15204,
+        "condition": "sender-only-asymmetric",
+        "arm": "no-direct-communication-no-projection-cost",
+        "episode_shape_exact": true,
+        "checkpoint_shape_exact": true,
+        "pair_consequence_exact": true,
+        "aggregate_totals_exact": true,
+        "ready": true
+      },
+      {
+        "seed": 15205,
+        "condition": "receiver-current-visible",
+        "arm": "intact-communication",
+        "episode_shape_exact": true,
+        "checkpoint_shape_exact": true,
+        "pair_consequence_exact": true,
+        "aggregate_totals_exact": true,
+        "ready": true
+      },
+      {
+        "seed": 15205,
+        "condition": "receiver-current-visible",
+        "arm": "balanced-opposite-content-equal-cost",
+        "episode_shape_exact": true,
+        "checkpoint_shape_exact": true,
+        "pair_consequence_exact": true,
+        "aggregate_totals_exact": true,
+        "ready": true
+      },
+      {
+        "seed": 15205,
+        "condition": "receiver-current-visible",
+        "arm": "zero-content-equal-cost",
+        "episode_shape_exact": true,
+        "checkpoint_shape_exact": true,
+        "pair_consequence_exact": true,
+        "aggregate_totals_exact": true,
+        "ready": true
+      },
+      {
+        "seed": 15205,
+        "condition": "receiver-current-visible",
+        "arm": "transport-cut-equal-sender-cost",
+        "episode_shape_exact": true,
+        "checkpoint_shape_exact": true,
+        "pair_consequence_exact": true,
+        "aggregate_totals_exact": true,
+        "ready": true
+      },
+      {
+        "seed": 15205,
+        "condition": "receiver-current-visible",
+        "arm": "receiver-cut-equal-sender-transport",
+        "episode_shape_exact": true,
+        "checkpoint_shape_exact": true,
+        "pair_consequence_exact": true,
+        "aggregate_totals_exact": true,
+        "ready": true
+      },
+      {
+        "seed": 15205,
+        "condition": "receiver-current-visible",
+        "arm": "no-direct-communication-no-projection-cost",
+        "episode_shape_exact": true,
+        "checkpoint_shape_exact": true,
+        "pair_consequence_exact": true,
+        "aggregate_totals_exact": true,
+        "ready": true
+      },
+      {
+        "seed": 15205,
+        "condition": "sender-only-asymmetric",
+        "arm": "intact-communication",
+        "episode_shape_exact": true,
+        "checkpoint_shape_exact": true,
+        "pair_consequence_exact": true,
+        "aggregate_totals_exact": true,
+        "ready": true
+      },
+      {
+        "seed": 15205,
+        "condition": "sender-only-asymmetric",
+        "arm": "balanced-opposite-content-equal-cost",
+        "episode_shape_exact": true,
+        "checkpoint_shape_exact": true,
+        "pair_consequence_exact": true,
+        "aggregate_totals_exact": true,
+        "ready": true
+      },
+      {
+        "seed": 15205,
+        "condition": "sender-only-asymmetric",
+        "arm": "zero-content-equal-cost",
+        "episode_shape_exact": true,
+        "checkpoint_shape_exact": true,
+        "pair_consequence_exact": true,
+        "aggregate_totals_exact": true,
+        "ready": true
+      },
+      {
+        "seed": 15205,
+        "condition": "sender-only-asymmetric",
+        "arm": "transport-cut-equal-sender-cost",
+        "episode_shape_exact": true,
+        "checkpoint_shape_exact": true,
+        "pair_consequence_exact": true,
+        "aggregate_totals_exact": true,
+        "ready": true
+      },
+      {
+        "seed": 15205,
+        "condition": "sender-only-asymmetric",
+        "arm": "receiver-cut-equal-sender-transport",
+        "episode_shape_exact": true,
+        "checkpoint_shape_exact": true,
+        "pair_consequence_exact": true,
+        "aggregate_totals_exact": true,
+        "ready": true
+      },
+      {
+        "seed": 15205,
+        "condition": "sender-only-asymmetric",
+        "arm": "no-direct-communication-no-projection-cost",
+        "episode_shape_exact": true,
+        "checkpoint_shape_exact": true,
+        "pair_consequence_exact": true,
+        "aggregate_totals_exact": true,
+        "ready": true
+      },
+      {
+        "seed": 15206,
+        "condition": "receiver-current-visible",
+        "arm": "intact-communication",
+        "episode_shape_exact": true,
+        "checkpoint_shape_exact": true,
+        "pair_consequence_exact": true,
+        "aggregate_totals_exact": true,
+        "ready": true
+      },
+      {
+        "seed": 15206,
+        "condition": "receiver-current-visible",
+        "arm": "balanced-opposite-content-equal-cost",
+        "episode_shape_exact": true,
+        "checkpoint_shape_exact": true,
+        "pair_consequence_exact": true,
+        "aggregate_totals_exact": true,
+        "ready": true
+      },
+      {
+        "seed": 15206,
+        "condition": "receiver-current-visible",
+        "arm": "zero-content-equal-cost",
+        "episode_shape_exact": true,
+        "checkpoint_shape_exact": true,
+        "pair_consequence_exact": true,
+        "aggregate_totals_exact": true,
+        "ready": true
+      },
+      {
+        "seed": 15206,
+        "condition": "receiver-current-visible",
+        "arm": "transport-cut-equal-sender-cost",
+        "episode_shape_exact": true,
+        "checkpoint_shape_exact": true,
+        "pair_consequence_exact": true,
+        "aggregate_totals_exact": true,
+        "ready": true
+      },
+      {
+        "seed": 15206,
+        "condition": "receiver-current-visible",
+        "arm": "receiver-cut-equal-sender-transport",
+        "episode_shape_exact": true,
+        "checkpoint_shape_exact": true,
+        "pair_consequence_exact": true,
+        "aggregate_totals_exact": true,
+        "ready": true
+      },
+      {
+        "seed": 15206,
+        "condition": "receiver-current-visible",
+        "arm": "no-direct-communication-no-projection-cost",
+        "episode_shape_exact": true,
+        "checkpoint_shape_exact": true,
+        "pair_consequence_exact": true,
+        "aggregate_totals_exact": true,
+        "ready": true
+      },
+      {
+        "seed": 15206,
+        "condition": "sender-only-asymmetric",
+        "arm": "intact-communication",
+        "episode_shape_exact": true,
+        "checkpoint_shape_exact": true,
+        "pair_consequence_exact": true,
+        "aggregate_totals_exact": true,
+        "ready": true
+      },
+      {
+        "seed": 15206,
+        "condition": "sender-only-asymmetric",
+        "arm": "balanced-opposite-content-equal-cost",
+        "episode_shape_exact": true,
+        "checkpoint_shape_exact": true,
+        "pair_consequence_exact": true,
+        "aggregate_totals_exact": true,
+        "ready": true
+      },
+      {
+        "seed": 15206,
+        "condition": "sender-only-asymmetric",
+        "arm": "zero-content-equal-cost",
+        "episode_shape_exact": true,
+        "checkpoint_shape_exact": true,
+        "pair_consequence_exact": true,
+        "aggregate_totals_exact": true,
+        "ready": true
+      },
+      {
+        "seed": 15206,
+        "condition": "sender-only-asymmetric",
+        "arm": "transport-cut-equal-sender-cost",
+        "episode_shape_exact": true,
+        "checkpoint_shape_exact": true,
+        "pair_consequence_exact": true,
+        "aggregate_totals_exact": true,
+        "ready": true
+      },
+      {
+        "seed": 15206,
+        "condition": "sender-only-asymmetric",
+        "arm": "receiver-cut-equal-sender-transport",
+        "episode_shape_exact": true,
+        "checkpoint_shape_exact": true,
+        "pair_consequence_exact": true,
+        "aggregate_totals_exact": true,
+        "ready": true
+      },
+      {
+        "seed": 15206,
+        "condition": "sender-only-asymmetric",
+        "arm": "no-direct-communication-no-projection-cost",
+        "episode_shape_exact": true,
+        "checkpoint_shape_exact": true,
+        "pair_consequence_exact": true,
+        "aggregate_totals_exact": true,
+        "ready": true
+      }
+    ]
+  },
+  "validity_contract": {
+    "reactive_required_branch_count": 36,
+    "reactive_ready_branch_count": 36,
+    "reactive_T14_health_passed": true,
+    "asymmetric_required_branch_count": 36,
+    "asymmetric_ready_branch_count": 36,
+    "asymmetric_continuation_passed": true,
+    "reactive_checks": [
+      {
+        "seed": 15201,
+        "arm": "intact-communication",
+        "ready": true,
+        "checks": [
+          {
+            "tick": 121,
+            "alive_count_met": true,
+            "alive_fraction_met": true,
+            "birth_turnover_met": true,
+            "living_descendants_met": true,
+            "mean_generation_met": true,
+            "founder_fraction_met": true,
+            "ready": true
+          },
+          {
+            "tick": 241,
+            "alive_count_met": true,
+            "alive_fraction_met": true,
+            "birth_turnover_met": true,
+            "living_descendants_met": true,
+            "mean_generation_met": true,
+            "founder_fraction_met": true,
+            "ready": true
+          },
+          {
+            "tick": 361,
+            "alive_count_met": true,
+            "alive_fraction_met": true,
+            "birth_turnover_met": true,
+            "living_descendants_met": true,
+            "mean_generation_met": true,
+            "founder_fraction_met": true,
+            "ready": true
+          },
+          {
+            "tick": 481,
+            "alive_count_met": true,
+            "alive_fraction_met": true,
+            "birth_turnover_met": true,
+            "living_descendants_met": true,
+            "mean_generation_met": true,
+            "founder_fraction_met": true,
+            "ready": true
+          }
+        ]
+      },
+      {
+        "seed": 15201,
+        "arm": "balanced-opposite-content-equal-cost",
+        "ready": true,
+        "checks": [
+          {
+            "tick": 121,
+            "alive_count_met": true,
+            "alive_fraction_met": true,
+            "birth_turnover_met": true,
+            "living_descendants_met": true,
+            "mean_generation_met": true,
+            "founder_fraction_met": true,
+            "ready": true
+          },
+          {
+            "tick": 241,
+            "alive_count_met": true,
+            "alive_fraction_met": true,
+            "birth_turnover_met": true,
+            "living_descendants_met": true,
+            "mean_generation_met": true,
+            "founder_fraction_met": true,
+            "ready": true
+          },
+          {
+            "tick": 361,
+            "alive_count_met": true,
+            "alive_fraction_met": true,
+            "birth_turnover_met": true,
+            "living_descendants_met": true,
+            "mean_generation_met": true,
+            "founder_fraction_met": true,
+            "ready": true
+          },
+          {
+            "tick": 481,
+            "alive_count_met": true,
+            "alive_fraction_met": true,
+            "birth_turnover_met": true,
+            "living_descendants_met": true,
+            "mean_generation_met": true,
+            "founder_fraction_met": true,
+            "ready": true
+          }
+        ]
+      },
+      {
+        "seed": 15201,
+        "arm": "zero-content-equal-cost",
+        "ready": true,
+        "checks": [
+          {
+            "tick": 121,
+            "alive_count_met": true,
+            "alive_fraction_met": true,
+            "birth_turnover_met": true,
+            "living_descendants_met": true,
+            "mean_generation_met": true,
+            "founder_fraction_met": true,
+            "ready": true
+          },
+          {
+            "tick": 241,
+            "alive_count_met": true,
+            "alive_fraction_met": true,
+            "birth_turnover_met": true,
+            "living_descendants_met": true,
+            "mean_generation_met": true,
+            "founder_fraction_met": true,
+            "ready": true
+          },
+          {
+            "tick": 361,
+            "alive_count_met": true,
+            "alive_fraction_met": true,
+            "birth_turnover_met": true,
+            "living_descendants_met": true,
+            "mean_generation_met": true,
+            "founder_fraction_met": true,
+            "ready": true
+          },
+          {
+            "tick": 481,
+            "alive_count_met": true,
+            "alive_fraction_met": true,
+            "birth_turnover_met": true,
+            "living_descendants_met": true,
+            "mean_generation_met": true,
+            "founder_fraction_met": true,
+            "ready": true
+          }
+        ]
+      },
+      {
+        "seed": 15201,
+        "arm": "transport-cut-equal-sender-cost",
+        "ready": true,
+        "checks": [
+          {
+            "tick": 121,
+            "alive_count_met": true,
+            "alive_fraction_met": true,
+            "birth_turnover_met": true,
+            "living_descendants_met": true,
+            "mean_generation_met": true,
+            "founder_fraction_met": true,
+            "ready": true
+          },
+          {
+            "tick": 241,
+            "alive_count_met": true,
+            "alive_fraction_met": true,
+            "birth_turnover_met": true,
+            "living_descendants_met": true,
+            "mean_generation_met": true,
+            "founder_fraction_met": true,
+            "ready": true
+          },
+          {
+            "tick": 361,
+            "alive_count_met": true,
+            "alive_fraction_met": true,
+            "birth_turnover_met": true,
+            "living_descendants_met": true,
+            "mean_generation_met": true,
+            "founder_fraction_met": true,
+            "ready": true
+          },
+          {
+            "tick": 481,
+            "alive_count_met": true,
+            "alive_fraction_met": true,
+            "birth_turnover_met": true,
+            "living_descendants_met": true,
+            "mean_generation_met": true,
+            "founder_fraction_met": true,
+            "ready": true
+          }
+        ]
+      },
+      {
+        "seed": 15201,
+        "arm": "receiver-cut-equal-sender-transport",
+        "ready": true,
+        "checks": [
+          {
+            "tick": 121,
+            "alive_count_met": true,
+            "alive_fraction_met": true,
+            "birth_turnover_met": true,
+            "living_descendants_met": true,
+            "mean_generation_met": true,
+            "founder_fraction_met": true,
+            "ready": true
+          },
+          {
+            "tick": 241,
+            "alive_count_met": true,
+            "alive_fraction_met": true,
+            "birth_turnover_met": true,
+            "living_descendants_met": true,
+            "mean_generation_met": true,
+            "founder_fraction_met": true,
+            "ready": true
+          },
+          {
+            "tick": 361,
+            "alive_count_met": true,
+            "alive_fraction_met": true,
+            "birth_turnover_met": true,
+            "living_descendants_met": true,
+            "mean_generation_met": true,
+            "founder_fraction_met": true,
+            "ready": true
+          },
+          {
+            "tick": 481,
+            "alive_count_met": true,
+            "alive_fraction_met": true,
+            "birth_turnover_met": true,
+            "living_descendants_met": true,
+            "mean_generation_met": true,
+            "founder_fraction_met": true,
+            "ready": true
+          }
+        ]
+      },
+      {
+        "seed": 15201,
+        "arm": "no-direct-communication-no-projection-cost",
+        "ready": true,
+        "checks": [
+          {
+            "tick": 121,
+            "alive_count_met": true,
+            "alive_fraction_met": true,
+            "birth_turnover_met": true,
+            "living_descendants_met": true,
+            "mean_generation_met": true,
+            "founder_fraction_met": true,
+            "ready": true
+          },
+          {
+            "tick": 241,
+            "alive_count_met": true,
+            "alive_fraction_met": true,
+            "birth_turnover_met": true,
+            "living_descendants_met": true,
+            "mean_generation_met": true,
+            "founder_fraction_met": true,
+            "ready": true
+          },
+          {
+            "tick": 361,
+            "alive_count_met": true,
+            "alive_fraction_met": true,
+            "birth_turnover_met": true,
+            "living_descendants_met": true,
+            "mean_generation_met": true,
+            "founder_fraction_met": true,
+            "ready": true
+          },
+          {
+            "tick": 481,
+            "alive_count_met": true,
+            "alive_fraction_met": true,
+            "birth_turnover_met": true,
+            "living_descendants_met": true,
+            "mean_generation_met": true,
+            "founder_fraction_met": true,
+            "ready": true
+          }
+        ]
+      },
+      {
+        "seed": 15202,
+        "arm": "intact-communication",
+        "ready": true,
+        "checks": [
+          {
+            "tick": 121,
+            "alive_count_met": true,
+            "alive_fraction_met": true,
+            "birth_turnover_met": true,
+            "living_descendants_met": true,
+            "mean_generation_met": true,
+            "founder_fraction_met": true,
+            "ready": true
+          },
+          {
+            "tick": 241,
+            "alive_count_met": true,
+            "alive_fraction_met": true,
+            "birth_turnover_met": true,
+            "living_descendants_met": true,
+            "mean_generation_met": true,
+            "founder_fraction_met": true,
+            "ready": true
+          },
+          {
+            "tick": 361,
+            "alive_count_met": true,
+            "alive_fraction_met": true,
+            "birth_turnover_met": true,
+            "living_descendants_met": true,
+            "mean_generation_met": true,
+            "founder_fraction_met": true,
+            "ready": true
+          },
+          {
+            "tick": 481,
+            "alive_count_met": true,
+            "alive_fraction_met": true,
+            "birth_turnover_met": true,
+            "living_descendants_met": true,
+            "mean_generation_met": true,
+            "founder_fraction_met": true,
+            "ready": true
+          }
+        ]
+      },
+      {
+        "seed": 15202,
+        "arm": "balanced-opposite-content-equal-cost",
+        "ready": true,
+        "checks": [
+          {
+            "tick": 121,
+            "alive_count_met": true,
+            "alive_fraction_met": true,
+            "birth_turnover_met": true,
+            "living_descendants_met": true,
+            "mean_generation_met": true,
+            "founder_fraction_met": true,
+            "ready": true
+          },
+          {
+            "tick": 241,
+            "alive_count_met": true,
+            "alive_fraction_met": true,
+            "birth_turnover_met": true,
+            "living_descendants_met": true,
+            "mean_generation_met": true,
+            "founder_fraction_met": true,
+            "ready": true
+          },
+          {
+            "tick": 361,
+            "alive_count_met": true,
+            "alive_fraction_met": true,
+            "birth_turnover_met": true,
+            "living_descendants_met": true,
+            "mean_generation_met": true,
+            "founder_fraction_met": true,
+            "ready": true
+          },
+          {
+            "tick": 481,
+            "alive_count_met": true,
+            "alive_fraction_met": true,
+            "birth_turnover_met": true,
+            "living_descendants_met": true,
+            "mean_generation_met": true,
+            "founder_fraction_met": true,
+            "ready": true
+          }
+        ]
+      },
+      {
+        "seed": 15202,
+        "arm": "zero-content-equal-cost",
+        "ready": true,
+        "checks": [
+          {
+            "tick": 121,
+            "alive_count_met": true,
+            "alive_fraction_met": true,
+            "birth_turnover_met": true,
+            "living_descendants_met": true,
+            "mean_generation_met": true,
+            "founder_fraction_met": true,
+            "ready": true
+          },
+          {
+            "tick": 241,
+            "alive_count_met": true,
+            "alive_fraction_met": true,
+            "birth_turnover_met": true,
+            "living_descendants_met": true,
+            "mean_generation_met": true,
+            "founder_fraction_met": true,
+            "ready": true
+          },
+          {
+            "tick": 361,
+            "alive_count_met": true,
+            "alive_fraction_met": true,
+            "birth_turnover_met": true,
+            "living_descendants_met": true,
+            "mean_generation_met": true,
+            "founder_fraction_met": true,
+            "ready": true
+          },
+          {
+            "tick": 481,
+            "alive_count_met": true,
+            "alive_fraction_met": true,
+            "birth_turnover_met": true,
+            "living_descendants_met": true,
+            "mean_generation_met": true,
+            "founder_fraction_met": true,
+            "ready": true
+          }
+        ]
+      },
+      {
+        "seed": 15202,
+        "arm": "transport-cut-equal-sender-cost",
+        "ready": true,
+        "checks": [
+          {
+            "tick": 121,
+            "alive_count_met": true,
+            "alive_fraction_met": true,
+            "birth_turnover_met": true,
+            "living_descendants_met": true,
+            "mean_generation_met": true,
+            "founder_fraction_met": true,
+            "ready": true
+          },
+          {
+            "tick": 241,
+            "alive_count_met": true,
+            "alive_fraction_met": true,
+            "birth_turnover_met": true,
+            "living_descendants_met": true,
+            "mean_generation_met": true,
+            "founder_fraction_met": true,
+            "ready": true
+          },
+          {
+            "tick": 361,
+            "alive_count_met": true,
+            "alive_fraction_met": true,
+            "birth_turnover_met": true,
+            "living_descendants_met": true,
+            "mean_generation_met": true,
+            "founder_fraction_met": true,
+            "ready": true
+          },
+          {
+            "tick": 481,
+            "alive_count_met": true,
+            "alive_fraction_met": true,
+            "birth_turnover_met": true,
+            "living_descendants_met": true,
+            "mean_generation_met": true,
+            "founder_fraction_met": true,
+            "ready": true
+          }
+        ]
+      },
+      {
+        "seed": 15202,
+        "arm": "receiver-cut-equal-sender-transport",
+        "ready": true,
+        "checks": [
+          {
+            "tick": 121,
+            "alive_count_met": true,
+            "alive_fraction_met": true,
+            "birth_turnover_met": true,
+            "living_descendants_met": true,
+            "mean_generation_met": true,
+            "founder_fraction_met": true,
+            "ready": true
+          },
+          {
+            "tick": 241,
+            "alive_count_met": true,
+            "alive_fraction_met": true,
+            "birth_turnover_met": true,
+            "living_descendants_met": true,
+            "mean_generation_met": true,
+            "founder_fraction_met": true,
+            "ready": true
+          },
+          {
+            "tick": 361,
+            "alive_count_met": true,
+            "alive_fraction_met": true,
+            "birth_turnover_met": true,
+            "living_descendants_met": true,
+            "mean_generation_met": true,
+            "founder_fraction_met": true,
+            "ready": true
+          },
+          {
+            "tick": 481,
+            "alive_count_met": true,
+            "alive_fraction_met": true,
+            "birth_turnover_met": true,
+            "living_descendants_met": true,
+            "mean_generation_met": true,
+            "founder_fraction_met": true,
+            "ready": true
+          }
+        ]
+      },
+      {
+        "seed": 15202,
+        "arm": "no-direct-communication-no-projection-cost",
+        "ready": true,
+        "checks": [
+          {
+            "tick": 121,
+            "alive_count_met": true,
+            "alive_fraction_met": true,
+            "birth_turnover_met": true,
+            "living_descendants_met": true,
+            "mean_generation_met": true,
+            "founder_fraction_met": true,
+            "ready": true
+          },
+          {
+            "tick": 241,
+            "alive_count_met": true,
+            "alive_fraction_met": true,
+            "birth_turnover_met": true,
+            "living_descendants_met": true,
+            "mean_generation_met": true,
+            "founder_fraction_met": true,
+            "ready": true
+          },
+          {
+            "tick": 361,
+            "alive_count_met": true,
+            "alive_fraction_met": true,
+            "birth_turnover_met": true,
+            "living_descendants_met": true,
+            "mean_generation_met": true,
+            "founder_fraction_met": true,
+            "ready": true
+          },
+          {
+            "tick": 481,
+            "alive_count_met": true,
+            "alive_fraction_met": true,
+            "birth_turnover_met": true,
+            "living_descendants_met": true,
+            "mean_generation_met": true,
+            "founder_fraction_met": true,
+            "ready": true
+          }
+        ]
+      },
+      {
+        "seed": 15203,
+        "arm": "intact-communication",
+        "ready": true,
+        "checks": [
+          {
+            "tick": 121,
+            "alive_count_met": true,
+            "alive_fraction_met": true,
+            "birth_turnover_met": true,
+            "living_descendants_met": true,
+            "mean_generation_met": true,
+            "founder_fraction_met": true,
+            "ready": true
+          },
+          {
+            "tick": 241,
+            "alive_count_met": true,
+            "alive_fraction_met": true,
+            "birth_turnover_met": true,
+            "living_descendants_met": true,
+            "mean_generation_met": true,
+            "founder_fraction_met": true,
+            "ready": true
+          },
+          {
+            "tick": 361,
+            "alive_count_met": true,
+            "alive_fraction_met": true,
+            "birth_turnover_met": true,
+            "living_descendants_met": true,
+            "mean_generation_met": true,
+            "founder_fraction_met": true,
+            "ready": true
+          },
+          {
+            "tick": 481,
+            "alive_count_met": true,
+            "alive_fraction_met": true,
+            "birth_turnover_met": true,
+            "living_descendants_met": true,
+            "mean_generation_met": true,
+            "founder_fraction_met": true,
+            "ready": true
+          }
+        ]
+      },
+      {
+        "seed": 15203,
+        "arm": "balanced-opposite-content-equal-cost",
+        "ready": true,
+        "checks": [
+          {
+            "tick": 121,
+            "alive_count_met": true,
+            "alive_fraction_met": true,
+            "birth_turnover_met": true,
+            "living_descendants_met": true,
+            "mean_generation_met": true,
+            "founder_fraction_met": true,
+            "ready": true
+          },
+          {
+            "tick": 241,
+            "alive_count_met": true,
+            "alive_fraction_met": true,
+            "birth_turnover_met": true,
+            "living_descendants_met": true,
+            "mean_generation_met": true,
+            "founder_fraction_met": true,
+            "ready": true
+          },
+          {
+            "tick": 361,
+            "alive_count_met": true,
+            "alive_fraction_met": true,
+            "birth_turnover_met": true,
+            "living_descendants_met": true,
+            "mean_generation_met": true,
+            "founder_fraction_met": true,
+            "ready": true
+          },
+          {
+            "tick": 481,
+            "alive_count_met": true,
+            "alive_fraction_met": true,
+            "birth_turnover_met": true,
+            "living_descendants_met": true,
+            "mean_generation_met": true,
+            "founder_fraction_met": true,
+            "ready": true
+          }
+        ]
+      },
+      {
+        "seed": 15203,
+        "arm": "zero-content-equal-cost",
+        "ready": true,
+        "checks": [
+          {
+            "tick": 121,
+            "alive_count_met": true,
+            "alive_fraction_met": true,
+            "birth_turnover_met": true,
+            "living_descendants_met": true,
+            "mean_generation_met": true,
+            "founder_fraction_met": true,
+            "ready": true
+          },
+          {
+            "tick": 241,
+            "alive_count_met": true,
+            "alive_fraction_met": true,
+            "birth_turnover_met": true,
+            "living_descendants_met": true,
+            "mean_generation_met": true,
+            "founder_fraction_met": true,
+            "ready": true
+          },
+          {
+            "tick": 361,
+            "alive_count_met": true,
+            "alive_fraction_met": true,
+            "birth_turnover_met": true,
+            "living_descendants_met": true,
+            "mean_generation_met": true,
+            "founder_fraction_met": true,
+            "ready": true
+          },
+          {
+            "tick": 481,
+            "alive_count_met": true,
+            "alive_fraction_met": true,
+            "birth_turnover_met": true,
+            "living_descendants_met": true,
+            "mean_generation_met": true,
+            "founder_fraction_met": true,
+            "ready": true
+          }
+        ]
+      },
+      {
+        "seed": 15203,
+        "arm": "transport-cut-equal-sender-cost",
+        "ready": true,
+        "checks": [
+          {
+            "tick": 121,
+            "alive_count_met": true,
+            "alive_fraction_met": true,
+            "birth_turnover_met": true,
+            "living_descendants_met": true,
+            "mean_generation_met": true,
+            "founder_fraction_met": true,
+            "ready": true
+          },
+          {
+            "tick": 241,
+            "alive_count_met": true,
+            "alive_fraction_met": true,
+            "birth_turnover_met": true,
+            "living_descendants_met": true,
+            "mean_generation_met": true,
+            "founder_fraction_met": true,
+            "ready": true
+          },
+          {
+            "tick": 361,
+            "alive_count_met": true,
+            "alive_fraction_met": true,
+            "birth_turnover_met": true,
+            "living_descendants_met": true,
+            "mean_generation_met": true,
+            "founder_fraction_met": true,
+            "ready": true
+          },
+          {
+            "tick": 481,
+            "alive_count_met": true,
+            "alive_fraction_met": true,
+            "birth_turnover_met": true,
+            "living_descendants_met": true,
+            "mean_generation_met": true,
+            "founder_fraction_met": true,
+            "ready": true
+          }
+        ]
+      },
+      {
+        "seed": 15203,
+        "arm": "receiver-cut-equal-sender-transport",
+        "ready": true,
+        "checks": [
+          {
+            "tick": 121,
+            "alive_count_met": true,
+            "alive_fraction_met": true,
+            "birth_turnover_met": true,
+            "living_descendants_met": true,
+            "mean_generation_met": true,
+            "founder_fraction_met": true,
+            "ready": true
+          },
+          {
+            "tick": 241,
+            "alive_count_met": true,
+            "alive_fraction_met": true,
+            "birth_turnover_met": true,
+            "living_descendants_met": true,
+            "mean_generation_met": true,
+            "founder_fraction_met": true,
+            "ready": true
+          },
+          {
+            "tick": 361,
+            "alive_count_met": true,
+            "alive_fraction_met": true,
+            "birth_turnover_met": true,
+            "living_descendants_met": true,
+            "mean_generation_met": true,
+            "founder_fraction_met": true,
+            "ready": true
+          },
+          {
+            "tick": 481,
+            "alive_count_met": true,
+            "alive_fraction_met": true,
+            "birth_turnover_met": true,
+            "living_descendants_met": true,
+            "mean_generation_met": true,
+            "founder_fraction_met": true,
+            "ready": true
+          }
+        ]
+      },
+      {
+        "seed": 15203,
+        "arm": "no-direct-communication-no-projection-cost",
+        "ready": true,
+        "checks": [
+          {
+            "tick": 121,
+            "alive_count_met": true,
+            "alive_fraction_met": true,
+            "birth_turnover_met": true,
+            "living_descendants_met": true,
+            "mean_generation_met": true,
+            "founder_fraction_met": true,
+            "ready": true
+          },
+          {
+            "tick": 241,
+            "alive_count_met": true,
+            "alive_fraction_met": true,
+            "birth_turnover_met": true,
+            "living_descendants_met": true,
+            "mean_generation_met": true,
+            "founder_fraction_met": true,
+            "ready": true
+          },
+          {
+            "tick": 361,
+            "alive_count_met": true,
+            "alive_fraction_met": true,
+            "birth_turnover_met": true,
+            "living_descendants_met": true,
+            "mean_generation_met": true,
+            "founder_fraction_met": true,
+            "ready": true
+          },
+          {
+            "tick": 481,
+            "alive_count_met": true,
+            "alive_fraction_met": true,
+            "birth_turnover_met": true,
+            "living_descendants_met": true,
+            "mean_generation_met": true,
+            "founder_fraction_met": true,
+            "ready": true
+          }
+        ]
+      },
+      {
+        "seed": 15204,
+        "arm": "intact-communication",
+        "ready": true,
+        "checks": [
+          {
+            "tick": 121,
+            "alive_count_met": true,
+            "alive_fraction_met": true,
+            "birth_turnover_met": true,
+            "living_descendants_met": true,
+            "mean_generation_met": true,
+            "founder_fraction_met": true,
+            "ready": true
+          },
+          {
+            "tick": 241,
+            "alive_count_met": true,
+            "alive_fraction_met": true,
+            "birth_turnover_met": true,
+            "living_descendants_met": true,
+            "mean_generation_met": true,
+            "founder_fraction_met": true,
+            "ready": true
+          },
+          {
+            "tick": 361,
+            "alive_count_met": true,
+            "alive_fraction_met": true,
+            "birth_turnover_met": true,
+            "living_descendants_met": true,
+            "mean_generation_met": true,
+            "founder_fraction_met": true,
+            "ready": true
+          },
+          {
+            "tick": 481,
+            "alive_count_met": true,
+            "alive_fraction_met": true,
+            "birth_turnover_met": true,
+            "living_descendants_met": true,
+            "mean_generation_met": true,
+            "founder_fraction_met": true,
+            "ready": true
+          }
+        ]
+      },
+      {
+        "seed": 15204,
+        "arm": "balanced-opposite-content-equal-cost",
+        "ready": true,
+        "checks": [
+          {
+            "tick": 121,
+            "alive_count_met": true,
+            "alive_fraction_met": true,
+            "birth_turnover_met": true,
+            "living_descendants_met": true,
+            "mean_generation_met": true,
+            "founder_fraction_met": true,
+            "ready": true
+          },
+          {
+            "tick": 241,
+            "alive_count_met": true,
+            "alive_fraction_met": true,
+            "birth_turnover_met": true,
+            "living_descendants_met": true,
+            "mean_generation_met": true,
+            "founder_fraction_met": true,
+            "ready": true
+          },
+          {
+            "tick": 361,
+            "alive_count_met": true,
+            "alive_fraction_met": true,
+            "birth_turnover_met": true,
+            "living_descendants_met": true,
+            "mean_generation_met": true,
+            "founder_fraction_met": true,
+            "ready": true
+          },
+          {
+            "tick": 481,
+            "alive_count_met": true,
+            "alive_fraction_met": true,
+            "birth_turnover_met": true,
+            "living_descendants_met": true,
+            "mean_generation_met": true,
+            "founder_fraction_met": true,
+            "ready": true
+          }
+        ]
+      },
+      {
+        "seed": 15204,
+        "arm": "zero-content-equal-cost",
+        "ready": true,
+        "checks": [
+          {
+            "tick": 121,
+            "alive_count_met": true,
+            "alive_fraction_met": true,
+            "birth_turnover_met": true,
+            "living_descendants_met": true,
+            "mean_generation_met": true,
+            "founder_fraction_met": true,
+            "ready": true
+          },
+          {
+            "tick": 241,
+            "alive_count_met": true,
+            "alive_fraction_met": true,
+            "birth_turnover_met": true,
+            "living_descendants_met": true,
+            "mean_generation_met": true,
+            "founder_fraction_met": true,
+            "ready": true
+          },
+          {
+            "tick": 361,
+            "alive_count_met": true,
+            "alive_fraction_met": true,
+            "birth_turnover_met": true,
+            "living_descendants_met": true,
+            "mean_generation_met": true,
+            "founder_fraction_met": true,
+            "ready": true
+          },
+          {
+            "tick": 481,
+            "alive_count_met": true,
+            "alive_fraction_met": true,
+            "birth_turnover_met": true,
+            "living_descendants_met": true,
+            "mean_generation_met": true,
+            "founder_fraction_met": true,
+            "ready": true
+          }
+        ]
+      },
+      {
+        "seed": 15204,
+        "arm": "transport-cut-equal-sender-cost",
+        "ready": true,
+        "checks": [
+          {
+            "tick": 121,
+            "alive_count_met": true,
+            "alive_fraction_met": true,
+            "birth_turnover_met": true,
+            "living_descendants_met": true,
+            "mean_generation_met": true,
+            "founder_fraction_met": true,
+            "ready": true
+          },
+          {
+            "tick": 241,
+            "alive_count_met": true,
+            "alive_fraction_met": true,
+            "birth_turnover_met": true,
+            "living_descendants_met": true,
+            "mean_generation_met": true,
+            "founder_fraction_met": true,
+            "ready": true
+          },
+          {
+            "tick": 361,
+            "alive_count_met": true,
+            "alive_fraction_met": true,
+            "birth_turnover_met": true,
+            "living_descendants_met": true,
+            "mean_generation_met": true,
+            "founder_fraction_met": true,
+            "ready": true
+          },
+          {
+            "tick": 481,
+            "alive_count_met": true,
+            "alive_fraction_met": true,
+            "birth_turnover_met": true,
+            "living_descendants_met": true,
+            "mean_generation_met": true,
+            "founder_fraction_met": true,
+            "ready": true
+          }
+        ]
+      },
+      {
+        "seed": 15204,
+        "arm": "receiver-cut-equal-sender-transport",
+        "ready": true,
+        "checks": [
+          {
+            "tick": 121,
+            "alive_count_met": true,
+            "alive_fraction_met": true,
+            "birth_turnover_met": true,
+            "living_descendants_met": true,
+            "mean_generation_met": true,
+            "founder_fraction_met": true,
+            "ready": true
+          },
+          {
+            "tick": 241,
+            "alive_count_met": true,
+            "alive_fraction_met": true,
+            "birth_turnover_met": true,
+            "living_descendants_met": true,
+            "mean_generation_met": true,
+            "founder_fraction_met": true,
+            "ready": true
+          },
+          {
+            "tick": 361,
+            "alive_count_met": true,
+            "alive_fraction_met": true,
+            "birth_turnover_met": true,
+            "living_descendants_met": true,
+            "mean_generation_met": true,
+            "founder_fraction_met": true,
+            "ready": true
+          },
+          {
+            "tick": 481,
+            "alive_count_met": true,
+            "alive_fraction_met": true,
+            "birth_turnover_met": true,
+            "living_descendants_met": true,
+            "mean_generation_met": true,
+            "founder_fraction_met": true,
+            "ready": true
+          }
+        ]
+      },
+      {
+        "seed": 15204,
+        "arm": "no-direct-communication-no-projection-cost",
+        "ready": true,
+        "checks": [
+          {
+            "tick": 121,
+            "alive_count_met": true,
+            "alive_fraction_met": true,
+            "birth_turnover_met": true,
+            "living_descendants_met": true,
+            "mean_generation_met": true,
+            "founder_fraction_met": true,
+            "ready": true
+          },
+          {
+            "tick": 241,
+            "alive_count_met": true,
+            "alive_fraction_met": true,
+            "birth_turnover_met": true,
+            "living_descendants_met": true,
+            "mean_generation_met": true,
+            "founder_fraction_met": true,
+            "ready": true
+          },
+          {
+            "tick": 361,
+            "alive_count_met": true,
+            "alive_fraction_met": true,
+            "birth_turnover_met": true,
+            "living_descendants_met": true,
+            "mean_generation_met": true,
+            "founder_fraction_met": true,
+            "ready": true
+          },
+          {
+            "tick": 481,
+            "alive_count_met": true,
+            "alive_fraction_met": true,
+            "birth_turnover_met": true,
+            "living_descendants_met": true,
+            "mean_generation_met": true,
+            "founder_fraction_met": true,
+            "ready": true
+          }
+        ]
+      },
+      {
+        "seed": 15205,
+        "arm": "intact-communication",
+        "ready": true,
+        "checks": [
+          {
+            "tick": 121,
+            "alive_count_met": true,
+            "alive_fraction_met": true,
+            "birth_turnover_met": true,
+            "living_descendants_met": true,
+            "mean_generation_met": true,
+            "founder_fraction_met": true,
+            "ready": true
+          },
+          {
+            "tick": 241,
+            "alive_count_met": true,
+            "alive_fraction_met": true,
+            "birth_turnover_met": true,
+            "living_descendants_met": true,
+            "mean_generation_met": true,
+            "founder_fraction_met": true,
+            "ready": true
+          },
+          {
+            "tick": 361,
+            "alive_count_met": true,
+            "alive_fraction_met": true,
+            "birth_turnover_met": true,
+            "living_descendants_met": true,
+            "mean_generation_met": true,
+            "founder_fraction_met": true,
+            "ready": true
+          },
+          {
+            "tick": 481,
+            "alive_count_met": true,
+            "alive_fraction_met": true,
+            "birth_turnover_met": true,
+            "living_descendants_met": true,
+            "mean_generation_met": true,
+            "founder_fraction_met": true,
+            "ready": true
+          }
+        ]
+      },
+      {
+        "seed": 15205,
+        "arm": "balanced-opposite-content-equal-cost",
+        "ready": true,
+        "checks": [
+          {
+            "tick": 121,
+            "alive_count_met": true,
+            "alive_fraction_met": true,
+            "birth_turnover_met": true,
+            "living_descendants_met": true,
+            "mean_generation_met": true,
+            "founder_fraction_met": true,
+            "ready": true
+          },
+          {
+            "tick": 241,
+            "alive_count_met": true,
+            "alive_fraction_met": true,
+            "birth_turnover_met": true,
+            "living_descendants_met": true,
+            "mean_generation_met": true,
+            "founder_fraction_met": true,
+            "ready": true
+          },
+          {
+            "tick": 361,
+            "alive_count_met": true,
+            "alive_fraction_met": true,
+            "birth_turnover_met": true,
+            "living_descendants_met": true,
+            "mean_generation_met": true,
+            "founder_fraction_met": true,
+            "ready": true
+          },
+          {
+            "tick": 481,
+            "alive_count_met": true,
+            "alive_fraction_met": true,
+            "birth_turnover_met": true,
+            "living_descendants_met": true,
+            "mean_generation_met": true,
+            "founder_fraction_met": true,
+            "ready": true
+          }
+        ]
+      },
+      {
+        "seed": 15205,
+        "arm": "zero-content-equal-cost",
+        "ready": true,
+        "checks": [
+          {
+            "tick": 121,
+            "alive_count_met": true,
+            "alive_fraction_met": true,
+            "birth_turnover_met": true,
+            "living_descendants_met": true,
+            "mean_generation_met": true,
+            "founder_fraction_met": true,
+            "ready": true
+          },
+          {
+            "tick": 241,
+            "alive_count_met": true,
+            "alive_fraction_met": true,
+            "birth_turnover_met": true,
+            "living_descendants_met": true,
+            "mean_generation_met": true,
+            "founder_fraction_met": true,
+            "ready": true
+          },
+          {
+            "tick": 361,
+            "alive_count_met": true,
+            "alive_fraction_met": true,
+            "birth_turnover_met": true,
+            "living_descendants_met": true,
+            "mean_generation_met": true,
+            "founder_fraction_met": true,
+            "ready": true
+          },
+          {
+            "tick": 481,
+            "alive_count_met": true,
+            "alive_fraction_met": true,
+            "birth_turnover_met": true,
+            "living_descendants_met": true,
+            "mean_generation_met": true,
+            "founder_fraction_met": true,
+            "ready": true
+          }
+        ]
+      },
+      {
+        "seed": 15205,
+        "arm": "transport-cut-equal-sender-cost",
+        "ready": true,
+        "checks": [
+          {
+            "tick": 121,
+            "alive_count_met": true,
+            "alive_fraction_met": true,
+            "birth_turnover_met": true,
+            "living_descendants_met": true,
+            "mean_generation_met": true,
+            "founder_fraction_met": true,
+            "ready": true
+          },
+          {
+            "tick": 241,
+            "alive_count_met": true,
+            "alive_fraction_met": true,
+            "birth_turnover_met": true,
+            "living_descendants_met": true,
+            "mean_generation_met": true,
+            "founder_fraction_met": true,
+            "ready": true
+          },
+          {
+            "tick": 361,
+            "alive_count_met": true,
+            "alive_fraction_met": true,
+            "birth_turnover_met": true,
+            "living_descendants_met": true,
+            "mean_generation_met": true,
+            "founder_fraction_met": true,
+            "ready": true
+          },
+          {
+            "tick": 481,
+            "alive_count_met": true,
+            "alive_fraction_met": true,
+            "birth_turnover_met": true,
+            "living_descendants_met": true,
+            "mean_generation_met": true,
+            "founder_fraction_met": true,
+            "ready": true
+          }
+        ]
+      },
+      {
+        "seed": 15205,
+        "arm": "receiver-cut-equal-sender-transport",
+        "ready": true,
+        "checks": [
+          {
+            "tick": 121,
+            "alive_count_met": true,
+            "alive_fraction_met": true,
+            "birth_turnover_met": true,
+            "living_descendants_met": true,
+            "mean_generation_met": true,
+            "founder_fraction_met": true,
+            "ready": true
+          },
+          {
+            "tick": 241,
+            "alive_count_met": true,
+            "alive_fraction_met": true,
+            "birth_turnover_met": true,
+            "living_descendants_met": true,
+            "mean_generation_met": true,
+            "founder_fraction_met": true,
+            "ready": true
+          },
+          {
+            "tick": 361,
+            "alive_count_met": true,
+            "alive_fraction_met": true,
+            "birth_turnover_met": true,
+            "living_descendants_met": true,
+            "mean_generation_met": true,
+            "founder_fraction_met": true,
+            "ready": true
+          },
+          {
+            "tick": 481,
+            "alive_count_met": true,
+            "alive_fraction_met": true,
+            "birth_turnover_met": true,
+            "living_descendants_met": true,
+            "mean_generation_met": true,
+            "founder_fraction_met": true,
+            "ready": true
+          }
+        ]
+      },
+      {
+        "seed": 15205,
+        "arm": "no-direct-communication-no-projection-cost",
+        "ready": true,
+        "checks": [
+          {
+            "tick": 121,
+            "alive_count_met": true,
+            "alive_fraction_met": true,
+            "birth_turnover_met": true,
+            "living_descendants_met": true,
+            "mean_generation_met": true,
+            "founder_fraction_met": true,
+            "ready": true
+          },
+          {
+            "tick": 241,
+            "alive_count_met": true,
+            "alive_fraction_met": true,
+            "birth_turnover_met": true,
+            "living_descendants_met": true,
+            "mean_generation_met": true,
+            "founder_fraction_met": true,
+            "ready": true
+          },
+          {
+            "tick": 361,
+            "alive_count_met": true,
+            "alive_fraction_met": true,
+            "birth_turnover_met": true,
+            "living_descendants_met": true,
+            "mean_generation_met": true,
+            "founder_fraction_met": true,
+            "ready": true
+          },
+          {
+            "tick": 481,
+            "alive_count_met": true,
+            "alive_fraction_met": true,
+            "birth_turnover_met": true,
+            "living_descendants_met": true,
+            "mean_generation_met": true,
+            "founder_fraction_met": true,
+            "ready": true
+          }
+        ]
+      },
+      {
+        "seed": 15206,
+        "arm": "intact-communication",
+        "ready": true,
+        "checks": [
+          {
+            "tick": 121,
+            "alive_count_met": true,
+            "alive_fraction_met": true,
+            "birth_turnover_met": true,
+            "living_descendants_met": true,
+            "mean_generation_met": true,
+            "founder_fraction_met": true,
+            "ready": true
+          },
+          {
+            "tick": 241,
+            "alive_count_met": true,
+            "alive_fraction_met": true,
+            "birth_turnover_met": true,
+            "living_descendants_met": true,
+            "mean_generation_met": true,
+            "founder_fraction_met": true,
+            "ready": true
+          },
+          {
+            "tick": 361,
+            "alive_count_met": true,
+            "alive_fraction_met": true,
+            "birth_turnover_met": true,
+            "living_descendants_met": true,
+            "mean_generation_met": true,
+            "founder_fraction_met": true,
+            "ready": true
+          },
+          {
+            "tick": 481,
+            "alive_count_met": true,
+            "alive_fraction_met": true,
+            "birth_turnover_met": true,
+            "living_descendants_met": true,
+            "mean_generation_met": true,
+            "founder_fraction_met": true,
+            "ready": true
+          }
+        ]
+      },
+      {
+        "seed": 15206,
+        "arm": "balanced-opposite-content-equal-cost",
+        "ready": true,
+        "checks": [
+          {
+            "tick": 121,
+            "alive_count_met": true,
+            "alive_fraction_met": true,
+            "birth_turnover_met": true,
+            "living_descendants_met": true,
+            "mean_generation_met": true,
+            "founder_fraction_met": true,
+            "ready": true
+          },
+          {
+            "tick": 241,
+            "alive_count_met": true,
+            "alive_fraction_met": true,
+            "birth_turnover_met": true,
+            "living_descendants_met": true,
+            "mean_generation_met": true,
+            "founder_fraction_met": true,
+            "ready": true
+          },
+          {
+            "tick": 361,
+            "alive_count_met": true,
+            "alive_fraction_met": true,
+            "birth_turnover_met": true,
+            "living_descendants_met": true,
+            "mean_generation_met": true,
+            "founder_fraction_met": true,
+            "ready": true
+          },
+          {
+            "tick": 481,
+            "alive_count_met": true,
+            "alive_fraction_met": true,
+            "birth_turnover_met": true,
+            "living_descendants_met": true,
+            "mean_generation_met": true,
+            "founder_fraction_met": true,
+            "ready": true
+          }
+        ]
+      },
+      {
+        "seed": 15206,
+        "arm": "zero-content-equal-cost",
+        "ready": true,
+        "checks": [
+          {
+            "tick": 121,
+            "alive_count_met": true,
+            "alive_fraction_met": true,
+            "birth_turnover_met": true,
+            "living_descendants_met": true,
+            "mean_generation_met": true,
+            "founder_fraction_met": true,
+            "ready": true
+          },
+          {
+            "tick": 241,
+            "alive_count_met": true,
+            "alive_fraction_met": true,
+            "birth_turnover_met": true,
+            "living_descendants_met": true,
+            "mean_generation_met": true,
+            "founder_fraction_met": true,
+            "ready": true
+          },
+          {
+            "tick": 361,
+            "alive_count_met": true,
+            "alive_fraction_met": true,
+            "birth_turnover_met": true,
+            "living_descendants_met": true,
+            "mean_generation_met": true,
+            "founder_fraction_met": true,
+            "ready": true
+          },
+          {
+            "tick": 481,
+            "alive_count_met": true,
+            "alive_fraction_met": true,
+            "birth_turnover_met": true,
+            "living_descendants_met": true,
+            "mean_generation_met": true,
+            "founder_fraction_met": true,
+            "ready": true
+          }
+        ]
+      },
+      {
+        "seed": 15206,
+        "arm": "transport-cut-equal-sender-cost",
+        "ready": true,
+        "checks": [
+          {
+            "tick": 121,
+            "alive_count_met": true,
+            "alive_fraction_met": true,
+            "birth_turnover_met": true,
+            "living_descendants_met": true,
+            "mean_generation_met": true,
+            "founder_fraction_met": true,
+            "ready": true
+          },
+          {
+            "tick": 241,
+            "alive_count_met": true,
+            "alive_fraction_met": true,
+            "birth_turnover_met": true,
+            "living_descendants_met": true,
+            "mean_generation_met": true,
+            "founder_fraction_met": true,
+            "ready": true
+          },
+          {
+            "tick": 361,
+            "alive_count_met": true,
+            "alive_fraction_met": true,
+            "birth_turnover_met": true,
+            "living_descendants_met": true,
+            "mean_generation_met": true,
+            "founder_fraction_met": true,
+            "ready": true
+          },
+          {
+            "tick": 481,
+            "alive_count_met": true,
+            "alive_fraction_met": true,
+            "birth_turnover_met": true,
+            "living_descendants_met": true,
+            "mean_generation_met": true,
+            "founder_fraction_met": true,
+            "ready": true
+          }
+        ]
+      },
+      {
+        "seed": 15206,
+        "arm": "receiver-cut-equal-sender-transport",
+        "ready": true,
+        "checks": [
+          {
+            "tick": 121,
+            "alive_count_met": true,
+            "alive_fraction_met": true,
+            "birth_turnover_met": true,
+            "living_descendants_met": true,
+            "mean_generation_met": true,
+            "founder_fraction_met": true,
+            "ready": true
+          },
+          {
+            "tick": 241,
+            "alive_count_met": true,
+            "alive_fraction_met": true,
+            "birth_turnover_met": true,
+            "living_descendants_met": true,
+            "mean_generation_met": true,
+            "founder_fraction_met": true,
+            "ready": true
+          },
+          {
+            "tick": 361,
+            "alive_count_met": true,
+            "alive_fraction_met": true,
+            "birth_turnover_met": true,
+            "living_descendants_met": true,
+            "mean_generation_met": true,
+            "founder_fraction_met": true,
+            "ready": true
+          },
+          {
+            "tick": 481,
+            "alive_count_met": true,
+            "alive_fraction_met": true,
+            "birth_turnover_met": true,
+            "living_descendants_met": true,
+            "mean_generation_met": true,
+            "founder_fraction_met": true,
+            "ready": true
+          }
+        ]
+      },
+      {
+        "seed": 15206,
+        "arm": "no-direct-communication-no-projection-cost",
+        "ready": true,
+        "checks": [
+          {
+            "tick": 121,
+            "alive_count_met": true,
+            "alive_fraction_met": true,
+            "birth_turnover_met": true,
+            "living_descendants_met": true,
+            "mean_generation_met": true,
+            "founder_fraction_met": true,
+            "ready": true
+          },
+          {
+            "tick": 241,
+            "alive_count_met": true,
+            "alive_fraction_met": true,
+            "birth_turnover_met": true,
+            "living_descendants_met": true,
+            "mean_generation_met": true,
+            "founder_fraction_met": true,
+            "ready": true
+          },
+          {
+            "tick": 361,
+            "alive_count_met": true,
+            "alive_fraction_met": true,
+            "birth_turnover_met": true,
+            "living_descendants_met": true,
+            "mean_generation_met": true,
+            "founder_fraction_met": true,
+            "ready": true
+          },
+          {
+            "tick": 481,
+            "alive_count_met": true,
+            "alive_fraction_met": true,
+            "birth_turnover_met": true,
+            "living_descendants_met": true,
+            "mean_generation_met": true,
+            "founder_fraction_met": true,
+            "ready": true
+          }
+        ]
+      }
+    ],
+    "asymmetric_checks": [
+      {
+        "seed": 15201,
+        "arm": "intact-communication",
+        "ready": true,
+        "checks": [
+          {
+            "tick": 121,
+            "alive_fraction_noncollapse": true,
+            "ready": true
+          },
+          {
+            "tick": 241,
+            "alive_fraction_noncollapse": true,
+            "ready": true
+          },
+          {
+            "tick": 361,
+            "alive_fraction_noncollapse": true,
+            "ready": true
+          },
+          {
+            "tick": 481,
+            "alive_fraction_noncollapse": true,
+            "ready": true
+          },
+          {
+            "tick": 481,
+            "final_continuation": {
+              "birth_turnover": true,
+              "living_descendants": true,
+              "mean_generation": true,
+              "founder_fraction": true
+            },
+            "ready": true
+          }
+        ]
+      },
+      {
+        "seed": 15201,
+        "arm": "balanced-opposite-content-equal-cost",
+        "ready": true,
+        "checks": [
+          {
+            "tick": 121,
+            "alive_fraction_noncollapse": true,
+            "ready": true
+          },
+          {
+            "tick": 241,
+            "alive_fraction_noncollapse": true,
+            "ready": true
+          },
+          {
+            "tick": 361,
+            "alive_fraction_noncollapse": true,
+            "ready": true
+          },
+          {
+            "tick": 481,
+            "alive_fraction_noncollapse": true,
+            "ready": true
+          },
+          {
+            "tick": 481,
+            "final_continuation": {
+              "birth_turnover": true,
+              "living_descendants": true,
+              "mean_generation": true,
+              "founder_fraction": true
+            },
+            "ready": true
+          }
+        ]
+      },
+      {
+        "seed": 15201,
+        "arm": "zero-content-equal-cost",
+        "ready": true,
+        "checks": [
+          {
+            "tick": 121,
+            "alive_fraction_noncollapse": true,
+            "ready": true
+          },
+          {
+            "tick": 241,
+            "alive_fraction_noncollapse": true,
+            "ready": true
+          },
+          {
+            "tick": 361,
+            "alive_fraction_noncollapse": true,
+            "ready": true
+          },
+          {
+            "tick": 481,
+            "alive_fraction_noncollapse": true,
+            "ready": true
+          },
+          {
+            "tick": 481,
+            "final_continuation": {
+              "birth_turnover": true,
+              "living_descendants": true,
+              "mean_generation": true,
+              "founder_fraction": true
+            },
+            "ready": true
+          }
+        ]
+      },
+      {
+        "seed": 15201,
+        "arm": "transport-cut-equal-sender-cost",
+        "ready": true,
+        "checks": [
+          {
+            "tick": 121,
+            "alive_fraction_noncollapse": true,
+            "ready": true
+          },
+          {
+            "tick": 241,
+            "alive_fraction_noncollapse": true,
+            "ready": true
+          },
+          {
+            "tick": 361,
+            "alive_fraction_noncollapse": true,
+            "ready": true
+          },
+          {
+            "tick": 481,
+            "alive_fraction_noncollapse": true,
+            "ready": true
+          },
+          {
+            "tick": 481,
+            "final_continuation": {
+              "birth_turnover": true,
+              "living_descendants": true,
+              "mean_generation": true,
+              "founder_fraction": true
+            },
+            "ready": true
+          }
+        ]
+      },
+      {
+        "seed": 15201,
+        "arm": "receiver-cut-equal-sender-transport",
+        "ready": true,
+        "checks": [
+          {
+            "tick": 121,
+            "alive_fraction_noncollapse": true,
+            "ready": true
+          },
+          {
+            "tick": 241,
+            "alive_fraction_noncollapse": true,
+            "ready": true
+          },
+          {
+            "tick": 361,
+            "alive_fraction_noncollapse": true,
+            "ready": true
+          },
+          {
+            "tick": 481,
+            "alive_fraction_noncollapse": true,
+            "ready": true
+          },
+          {
+            "tick": 481,
+            "final_continuation": {
+              "birth_turnover": true,
+              "living_descendants": true,
+              "mean_generation": true,
+              "founder_fraction": true
+            },
+            "ready": true
+          }
+        ]
+      },
+      {
+        "seed": 15201,
+        "arm": "no-direct-communication-no-projection-cost",
+        "ready": true,
+        "checks": [
+          {
+            "tick": 121,
+            "alive_fraction_noncollapse": true,
+            "ready": true
+          },
+          {
+            "tick": 241,
+            "alive_fraction_noncollapse": true,
+            "ready": true
+          },
+          {
+            "tick": 361,
+            "alive_fraction_noncollapse": true,
+            "ready": true
+          },
+          {
+            "tick": 481,
+            "alive_fraction_noncollapse": true,
+            "ready": true
+          },
+          {
+            "tick": 481,
+            "final_continuation": {
+              "birth_turnover": true,
+              "living_descendants": true,
+              "mean_generation": true,
+              "founder_fraction": true
+            },
+            "ready": true
+          }
+        ]
+      },
+      {
+        "seed": 15202,
+        "arm": "intact-communication",
+        "ready": true,
+        "checks": [
+          {
+            "tick": 121,
+            "alive_fraction_noncollapse": true,
+            "ready": true
+          },
+          {
+            "tick": 241,
+            "alive_fraction_noncollapse": true,
+            "ready": true
+          },
+          {
+            "tick": 361,
+            "alive_fraction_noncollapse": true,
+            "ready": true
+          },
+          {
+            "tick": 481,
+            "alive_fraction_noncollapse": true,
+            "ready": true
+          },
+          {
+            "tick": 481,
+            "final_continuation": {
+              "birth_turnover": true,
+              "living_descendants": true,
+              "mean_generation": true,
+              "founder_fraction": true
+            },
+            "ready": true
+          }
+        ]
+      },
+      {
+        "seed": 15202,
+        "arm": "balanced-opposite-content-equal-cost",
+        "ready": true,
+        "checks": [
+          {
+            "tick": 121,
+            "alive_fraction_noncollapse": true,
+            "ready": true
+          },
+          {
+            "tick": 241,
+            "alive_fraction_noncollapse": true,
+            "ready": true
+          },
+          {
+            "tick": 361,
+            "alive_fraction_noncollapse": true,
+            "ready": true
+          },
+          {
+            "tick": 481,
+            "alive_fraction_noncollapse": true,
+            "ready": true
+          },
+          {
+            "tick": 481,
+            "final_continuation": {
+              "birth_turnover": true,
+              "living_descendants": true,
+              "mean_generation": true,
+              "founder_fraction": true
+            },
+            "ready": true
+          }
+        ]
+      },
+      {
+        "seed": 15202,
+        "arm": "zero-content-equal-cost",
+        "ready": true,
+        "checks": [
+          {
+            "tick": 121,
+            "alive_fraction_noncollapse": true,
+            "ready": true
+          },
+          {
+            "tick": 241,
+            "alive_fraction_noncollapse": true,
+            "ready": true
+          },
+          {
+            "tick": 361,
+            "alive_fraction_noncollapse": true,
+            "ready": true
+          },
+          {
+            "tick": 481,
+            "alive_fraction_noncollapse": true,
+            "ready": true
+          },
+          {
+            "tick": 481,
+            "final_continuation": {
+              "birth_turnover": true,
+              "living_descendants": true,
+              "mean_generation": true,
+              "founder_fraction": true
+            },
+            "ready": true
+          }
+        ]
+      },
+      {
+        "seed": 15202,
+        "arm": "transport-cut-equal-sender-cost",
+        "ready": true,
+        "checks": [
+          {
+            "tick": 121,
+            "alive_fraction_noncollapse": true,
+            "ready": true
+          },
+          {
+            "tick": 241,
+            "alive_fraction_noncollapse": true,
+            "ready": true
+          },
+          {
+            "tick": 361,
+            "alive_fraction_noncollapse": true,
+            "ready": true
+          },
+          {
+            "tick": 481,
+            "alive_fraction_noncollapse": true,
+            "ready": true
+          },
+          {
+            "tick": 481,
+            "final_continuation": {
+              "birth_turnover": true,
+              "living_descendants": true,
+              "mean_generation": true,
+              "founder_fraction": true
+            },
+            "ready": true
+          }
+        ]
+      },
+      {
+        "seed": 15202,
+        "arm": "receiver-cut-equal-sender-transport",
+        "ready": true,
+        "checks": [
+          {
+            "tick": 121,
+            "alive_fraction_noncollapse": true,
+            "ready": true
+          },
+          {
+            "tick": 241,
+            "alive_fraction_noncollapse": true,
+            "ready": true
+          },
+          {
+            "tick": 361,
+            "alive_fraction_noncollapse": true,
+            "ready": true
+          },
+          {
+            "tick": 481,
+            "alive_fraction_noncollapse": true,
+            "ready": true
+          },
+          {
+            "tick": 481,
+            "final_continuation": {
+              "birth_turnover": true,
+              "living_descendants": true,
+              "mean_generation": true,
+              "founder_fraction": true
+            },
+            "ready": true
+          }
+        ]
+      },
+      {
+        "seed": 15202,
+        "arm": "no-direct-communication-no-projection-cost",
+        "ready": true,
+        "checks": [
+          {
+            "tick": 121,
+            "alive_fraction_noncollapse": true,
+            "ready": true
+          },
+          {
+            "tick": 241,
+            "alive_fraction_noncollapse": true,
+            "ready": true
+          },
+          {
+            "tick": 361,
+            "alive_fraction_noncollapse": true,
+            "ready": true
+          },
+          {
+            "tick": 481,
+            "alive_fraction_noncollapse": true,
+            "ready": true
+          },
+          {
+            "tick": 481,
+            "final_continuation": {
+              "birth_turnover": true,
+              "living_descendants": true,
+              "mean_generation": true,
+              "founder_fraction": true
+            },
+            "ready": true
+          }
+        ]
+      },
+      {
+        "seed": 15203,
+        "arm": "intact-communication",
+        "ready": true,
+        "checks": [
+          {
+            "tick": 121,
+            "alive_fraction_noncollapse": true,
+            "ready": true
+          },
+          {
+            "tick": 241,
+            "alive_fraction_noncollapse": true,
+            "ready": true
+          },
+          {
+            "tick": 361,
+            "alive_fraction_noncollapse": true,
+            "ready": true
+          },
+          {
+            "tick": 481,
+            "alive_fraction_noncollapse": true,
+            "ready": true
+          },
+          {
+            "tick": 481,
+            "final_continuation": {
+              "birth_turnover": true,
+              "living_descendants": true,
+              "mean_generation": true,
+              "founder_fraction": true
+            },
+            "ready": true
+          }
+        ]
+      },
+      {
+        "seed": 15203,
+        "arm": "balanced-opposite-content-equal-cost",
+        "ready": true,
+        "checks": [
+          {
+            "tick": 121,
+            "alive_fraction_noncollapse": true,
+            "ready": true
+          },
+          {
+            "tick": 241,
+            "alive_fraction_noncollapse": true,
+            "ready": true
+          },
+          {
+            "tick": 361,
+            "alive_fraction_noncollapse": true,
+            "ready": true
+          },
+          {
+            "tick": 481,
+            "alive_fraction_noncollapse": true,
+            "ready": true
+          },
+          {
+            "tick": 481,
+            "final_continuation": {
+              "birth_turnover": true,
+              "living_descendants": true,
+              "mean_generation": true,
+              "founder_fraction": true
+            },
+            "ready": true
+          }
+        ]
+      },
+      {
+        "seed": 15203,
+        "arm": "zero-content-equal-cost",
+        "ready": true,
+        "checks": [
+          {
+            "tick": 121,
+            "alive_fraction_noncollapse": true,
+            "ready": true
+          },
+          {
+            "tick": 241,
+            "alive_fraction_noncollapse": true,
+            "ready": true
+          },
+          {
+            "tick": 361,
+            "alive_fraction_noncollapse": true,
+            "ready": true
+          },
+          {
+            "tick": 481,
+            "alive_fraction_noncollapse": true,
+            "ready": true
+          },
+          {
+            "tick": 481,
+            "final_continuation": {
+              "birth_turnover": true,
+              "living_descendants": true,
+              "mean_generation": true,
+              "founder_fraction": true
+            },
+            "ready": true
+          }
+        ]
+      },
+      {
+        "seed": 15203,
+        "arm": "transport-cut-equal-sender-cost",
+        "ready": true,
+        "checks": [
+          {
+            "tick": 121,
+            "alive_fraction_noncollapse": true,
+            "ready": true
+          },
+          {
+            "tick": 241,
+            "alive_fraction_noncollapse": true,
+            "ready": true
+          },
+          {
+            "tick": 361,
+            "alive_fraction_noncollapse": true,
+            "ready": true
+          },
+          {
+            "tick": 481,
+            "alive_fraction_noncollapse": true,
+            "ready": true
+          },
+          {
+            "tick": 481,
+            "final_continuation": {
+              "birth_turnover": true,
+              "living_descendants": true,
+              "mean_generation": true,
+              "founder_fraction": true
+            },
+            "ready": true
+          }
+        ]
+      },
+      {
+        "seed": 15203,
+        "arm": "receiver-cut-equal-sender-transport",
+        "ready": true,
+        "checks": [
+          {
+            "tick": 121,
+            "alive_fraction_noncollapse": true,
+            "ready": true
+          },
+          {
+            "tick": 241,
+            "alive_fraction_noncollapse": true,
+            "ready": true
+          },
+          {
+            "tick": 361,
+            "alive_fraction_noncollapse": true,
+            "ready": true
+          },
+          {
+            "tick": 481,
+            "alive_fraction_noncollapse": true,
+            "ready": true
+          },
+          {
+            "tick": 481,
+            "final_continuation": {
+              "birth_turnover": true,
+              "living_descendants": true,
+              "mean_generation": true,
+              "founder_fraction": true
+            },
+            "ready": true
+          }
+        ]
+      },
+      {
+        "seed": 15203,
+        "arm": "no-direct-communication-no-projection-cost",
+        "ready": true,
+        "checks": [
+          {
+            "tick": 121,
+            "alive_fraction_noncollapse": true,
+            "ready": true
+          },
+          {
+            "tick": 241,
+            "alive_fraction_noncollapse": true,
+            "ready": true
+          },
+          {
+            "tick": 361,
+            "alive_fraction_noncollapse": true,
+            "ready": true
+          },
+          {
+            "tick": 481,
+            "alive_fraction_noncollapse": true,
+            "ready": true
+          },
+          {
+            "tick": 481,
+            "final_continuation": {
+              "birth_turnover": true,
+              "living_descendants": true,
+              "mean_generation": true,
+              "founder_fraction": true
+            },
+            "ready": true
+          }
+        ]
+      },
+      {
+        "seed": 15204,
+        "arm": "intact-communication",
+        "ready": true,
+        "checks": [
+          {
+            "tick": 121,
+            "alive_fraction_noncollapse": true,
+            "ready": true
+          },
+          {
+            "tick": 241,
+            "alive_fraction_noncollapse": true,
+            "ready": true
+          },
+          {
+            "tick": 361,
+            "alive_fraction_noncollapse": true,
+            "ready": true
+          },
+          {
+            "tick": 481,
+            "alive_fraction_noncollapse": true,
+            "ready": true
+          },
+          {
+            "tick": 481,
+            "final_continuation": {
+              "birth_turnover": true,
+              "living_descendants": true,
+              "mean_generation": true,
+              "founder_fraction": true
+            },
+            "ready": true
+          }
+        ]
+      },
+      {
+        "seed": 15204,
+        "arm": "balanced-opposite-content-equal-cost",
+        "ready": true,
+        "checks": [
+          {
+            "tick": 121,
+            "alive_fraction_noncollapse": true,
+            "ready": true
+          },
+          {
+            "tick": 241,
+            "alive_fraction_noncollapse": true,
+            "ready": true
+          },
+          {
+            "tick": 361,
+            "alive_fraction_noncollapse": true,
+            "ready": true
+          },
+          {
+            "tick": 481,
+            "alive_fraction_noncollapse": true,
+            "ready": true
+          },
+          {
+            "tick": 481,
+            "final_continuation": {
+              "birth_turnover": true,
+              "living_descendants": true,
+              "mean_generation": true,
+              "founder_fraction": true
+            },
+            "ready": true
+          }
+        ]
+      },
+      {
+        "seed": 15204,
+        "arm": "zero-content-equal-cost",
+        "ready": true,
+        "checks": [
+          {
+            "tick": 121,
+            "alive_fraction_noncollapse": true,
+            "ready": true
+          },
+          {
+            "tick": 241,
+            "alive_fraction_noncollapse": true,
+            "ready": true
+          },
+          {
+            "tick": 361,
+            "alive_fraction_noncollapse": true,
+            "ready": true
+          },
+          {
+            "tick": 481,
+            "alive_fraction_noncollapse": true,
+            "ready": true
+          },
+          {
+            "tick": 481,
+            "final_continuation": {
+              "birth_turnover": true,
+              "living_descendants": true,
+              "mean_generation": true,
+              "founder_fraction": true
+            },
+            "ready": true
+          }
+        ]
+      },
+      {
+        "seed": 15204,
+        "arm": "transport-cut-equal-sender-cost",
+        "ready": true,
+        "checks": [
+          {
+            "tick": 121,
+            "alive_fraction_noncollapse": true,
+            "ready": true
+          },
+          {
+            "tick": 241,
+            "alive_fraction_noncollapse": true,
+            "ready": true
+          },
+          {
+            "tick": 361,
+            "alive_fraction_noncollapse": true,
+            "ready": true
+          },
+          {
+            "tick": 481,
+            "alive_fraction_noncollapse": true,
+            "ready": true
+          },
+          {
+            "tick": 481,
+            "final_continuation": {
+              "birth_turnover": true,
+              "living_descendants": true,
+              "mean_generation": true,
+              "founder_fraction": true
+            },
+            "ready": true
+          }
+        ]
+      },
+      {
+        "seed": 15204,
+        "arm": "receiver-cut-equal-sender-transport",
+        "ready": true,
+        "checks": [
+          {
+            "tick": 121,
+            "alive_fraction_noncollapse": true,
+            "ready": true
+          },
+          {
+            "tick": 241,
+            "alive_fraction_noncollapse": true,
+            "ready": true
+          },
+          {
+            "tick": 361,
+            "alive_fraction_noncollapse": true,
+            "ready": true
+          },
+          {
+            "tick": 481,
+            "alive_fraction_noncollapse": true,
+            "ready": true
+          },
+          {
+            "tick": 481,
+            "final_continuation": {
+              "birth_turnover": true,
+              "living_descendants": true,
+              "mean_generation": true,
+              "founder_fraction": true
+            },
+            "ready": true
+          }
+        ]
+      },
+      {
+        "seed": 15204,
+        "arm": "no-direct-communication-no-projection-cost",
+        "ready": true,
+        "checks": [
+          {
+            "tick": 121,
+            "alive_fraction_noncollapse": true,
+            "ready": true
+          },
+          {
+            "tick": 241,
+            "alive_fraction_noncollapse": true,
+            "ready": true
+          },
+          {
+            "tick": 361,
+            "alive_fraction_noncollapse": true,
+            "ready": true
+          },
+          {
+            "tick": 481,
+            "alive_fraction_noncollapse": true,
+            "ready": true
+          },
+          {
+            "tick": 481,
+            "final_continuation": {
+              "birth_turnover": true,
+              "living_descendants": true,
+              "mean_generation": true,
+              "founder_fraction": true
+            },
+            "ready": true
+          }
+        ]
+      },
+      {
+        "seed": 15205,
+        "arm": "intact-communication",
+        "ready": true,
+        "checks": [
+          {
+            "tick": 121,
+            "alive_fraction_noncollapse": true,
+            "ready": true
+          },
+          {
+            "tick": 241,
+            "alive_fraction_noncollapse": true,
+            "ready": true
+          },
+          {
+            "tick": 361,
+            "alive_fraction_noncollapse": true,
+            "ready": true
+          },
+          {
+            "tick": 481,
+            "alive_fraction_noncollapse": true,
+            "ready": true
+          },
+          {
+            "tick": 481,
+            "final_continuation": {
+              "birth_turnover": true,
+              "living_descendants": true,
+              "mean_generation": true,
+              "founder_fraction": true
+            },
+            "ready": true
+          }
+        ]
+      },
+      {
+        "seed": 15205,
+        "arm": "balanced-opposite-content-equal-cost",
+        "ready": true,
+        "checks": [
+          {
+            "tick": 121,
+            "alive_fraction_noncollapse": true,
+            "ready": true
+          },
+          {
+            "tick": 241,
+            "alive_fraction_noncollapse": true,
+            "ready": true
+          },
+          {
+            "tick": 361,
+            "alive_fraction_noncollapse": true,
+            "ready": true
+          },
+          {
+            "tick": 481,
+            "alive_fraction_noncollapse": true,
+            "ready": true
+          },
+          {
+            "tick": 481,
+            "final_continuation": {
+              "birth_turnover": true,
+              "living_descendants": true,
+              "mean_generation": true,
+              "founder_fraction": true
+            },
+            "ready": true
+          }
+        ]
+      },
+      {
+        "seed": 15205,
+        "arm": "zero-content-equal-cost",
+        "ready": true,
+        "checks": [
+          {
+            "tick": 121,
+            "alive_fraction_noncollapse": true,
+            "ready": true
+          },
+          {
+            "tick": 241,
+            "alive_fraction_noncollapse": true,
+            "ready": true
+          },
+          {
+            "tick": 361,
+            "alive_fraction_noncollapse": true,
+            "ready": true
+          },
+          {
+            "tick": 481,
+            "alive_fraction_noncollapse": true,
+            "ready": true
+          },
+          {
+            "tick": 481,
+            "final_continuation": {
+              "birth_turnover": true,
+              "living_descendants": true,
+              "mean_generation": true,
+              "founder_fraction": true
+            },
+            "ready": true
+          }
+        ]
+      },
+      {
+        "seed": 15205,
+        "arm": "transport-cut-equal-sender-cost",
+        "ready": true,
+        "checks": [
+          {
+            "tick": 121,
+            "alive_fraction_noncollapse": true,
+            "ready": true
+          },
+          {
+            "tick": 241,
+            "alive_fraction_noncollapse": true,
+            "ready": true
+          },
+          {
+            "tick": 361,
+            "alive_fraction_noncollapse": true,
+            "ready": true
+          },
+          {
+            "tick": 481,
+            "alive_fraction_noncollapse": true,
+            "ready": true
+          },
+          {
+            "tick": 481,
+            "final_continuation": {
+              "birth_turnover": true,
+              "living_descendants": true,
+              "mean_generation": true,
+              "founder_fraction": true
+            },
+            "ready": true
+          }
+        ]
+      },
+      {
+        "seed": 15205,
+        "arm": "receiver-cut-equal-sender-transport",
+        "ready": true,
+        "checks": [
+          {
+            "tick": 121,
+            "alive_fraction_noncollapse": true,
+            "ready": true
+          },
+          {
+            "tick": 241,
+            "alive_fraction_noncollapse": true,
+            "ready": true
+          },
+          {
+            "tick": 361,
+            "alive_fraction_noncollapse": true,
+            "ready": true
+          },
+          {
+            "tick": 481,
+            "alive_fraction_noncollapse": true,
+            "ready": true
+          },
+          {
+            "tick": 481,
+            "final_continuation": {
+              "birth_turnover": true,
+              "living_descendants": true,
+              "mean_generation": true,
+              "founder_fraction": true
+            },
+            "ready": true
+          }
+        ]
+      },
+      {
+        "seed": 15205,
+        "arm": "no-direct-communication-no-projection-cost",
+        "ready": true,
+        "checks": [
+          {
+            "tick": 121,
+            "alive_fraction_noncollapse": true,
+            "ready": true
+          },
+          {
+            "tick": 241,
+            "alive_fraction_noncollapse": true,
+            "ready": true
+          },
+          {
+            "tick": 361,
+            "alive_fraction_noncollapse": true,
+            "ready": true
+          },
+          {
+            "tick": 481,
+            "alive_fraction_noncollapse": true,
+            "ready": true
+          },
+          {
+            "tick": 481,
+            "final_continuation": {
+              "birth_turnover": true,
+              "living_descendants": true,
+              "mean_generation": true,
+              "founder_fraction": true
+            },
+            "ready": true
+          }
+        ]
+      },
+      {
+        "seed": 15206,
+        "arm": "intact-communication",
+        "ready": true,
+        "checks": [
+          {
+            "tick": 121,
+            "alive_fraction_noncollapse": true,
+            "ready": true
+          },
+          {
+            "tick": 241,
+            "alive_fraction_noncollapse": true,
+            "ready": true
+          },
+          {
+            "tick": 361,
+            "alive_fraction_noncollapse": true,
+            "ready": true
+          },
+          {
+            "tick": 481,
+            "alive_fraction_noncollapse": true,
+            "ready": true
+          },
+          {
+            "tick": 481,
+            "final_continuation": {
+              "birth_turnover": true,
+              "living_descendants": true,
+              "mean_generation": true,
+              "founder_fraction": true
+            },
+            "ready": true
+          }
+        ]
+      },
+      {
+        "seed": 15206,
+        "arm": "balanced-opposite-content-equal-cost",
+        "ready": true,
+        "checks": [
+          {
+            "tick": 121,
+            "alive_fraction_noncollapse": true,
+            "ready": true
+          },
+          {
+            "tick": 241,
+            "alive_fraction_noncollapse": true,
+            "ready": true
+          },
+          {
+            "tick": 361,
+            "alive_fraction_noncollapse": true,
+            "ready": true
+          },
+          {
+            "tick": 481,
+            "alive_fraction_noncollapse": true,
+            "ready": true
+          },
+          {
+            "tick": 481,
+            "final_continuation": {
+              "birth_turnover": true,
+              "living_descendants": true,
+              "mean_generation": true,
+              "founder_fraction": true
+            },
+            "ready": true
+          }
+        ]
+      },
+      {
+        "seed": 15206,
+        "arm": "zero-content-equal-cost",
+        "ready": true,
+        "checks": [
+          {
+            "tick": 121,
+            "alive_fraction_noncollapse": true,
+            "ready": true
+          },
+          {
+            "tick": 241,
+            "alive_fraction_noncollapse": true,
+            "ready": true
+          },
+          {
+            "tick": 361,
+            "alive_fraction_noncollapse": true,
+            "ready": true
+          },
+          {
+            "tick": 481,
+            "alive_fraction_noncollapse": true,
+            "ready": true
+          },
+          {
+            "tick": 481,
+            "final_continuation": {
+              "birth_turnover": true,
+              "living_descendants": true,
+              "mean_generation": true,
+              "founder_fraction": true
+            },
+            "ready": true
+          }
+        ]
+      },
+      {
+        "seed": 15206,
+        "arm": "transport-cut-equal-sender-cost",
+        "ready": true,
+        "checks": [
+          {
+            "tick": 121,
+            "alive_fraction_noncollapse": true,
+            "ready": true
+          },
+          {
+            "tick": 241,
+            "alive_fraction_noncollapse": true,
+            "ready": true
+          },
+          {
+            "tick": 361,
+            "alive_fraction_noncollapse": true,
+            "ready": true
+          },
+          {
+            "tick": 481,
+            "alive_fraction_noncollapse": true,
+            "ready": true
+          },
+          {
+            "tick": 481,
+            "final_continuation": {
+              "birth_turnover": true,
+              "living_descendants": true,
+              "mean_generation": true,
+              "founder_fraction": true
+            },
+            "ready": true
+          }
+        ]
+      },
+      {
+        "seed": 15206,
+        "arm": "receiver-cut-equal-sender-transport",
+        "ready": true,
+        "checks": [
+          {
+            "tick": 121,
+            "alive_fraction_noncollapse": true,
+            "ready": true
+          },
+          {
+            "tick": 241,
+            "alive_fraction_noncollapse": true,
+            "ready": true
+          },
+          {
+            "tick": 361,
+            "alive_fraction_noncollapse": true,
+            "ready": true
+          },
+          {
+            "tick": 481,
+            "alive_fraction_noncollapse": true,
+            "ready": true
+          },
+          {
+            "tick": 481,
+            "final_continuation": {
+              "birth_turnover": true,
+              "living_descendants": true,
+              "mean_generation": true,
+              "founder_fraction": true
+            },
+            "ready": true
+          }
+        ]
+      },
+      {
+        "seed": 15206,
+        "arm": "no-direct-communication-no-projection-cost",
+        "ready": true,
+        "checks": [
+          {
+            "tick": 121,
+            "alive_fraction_noncollapse": true,
+            "ready": true
+          },
+          {
+            "tick": 241,
+            "alive_fraction_noncollapse": true,
+            "ready": true
+          },
+          {
+            "tick": 361,
+            "alive_fraction_noncollapse": true,
+            "ready": true
+          },
+          {
+            "tick": 481,
+            "alive_fraction_noncollapse": true,
+            "ready": true
+          },
+          {
+            "tick": 481,
+            "final_continuation": {
+              "birth_turnover": true,
+              "living_descendants": true,
+              "mean_generation": true,
+              "founder_fraction": true
+            },
+            "ready": true
+          }
+        ]
+      }
+    ]
+  },
+  "paired_support_contract": {
+    "required_minimum_common_pair_support": 8,
+    "observed_minimum_common_pair_support": 11,
+    "every_episode_meets_common_support": true,
+    "support_records": [
+      {
+        "seed": 15201,
+        "task_index": 0,
+        "common_pair_slots": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11
+        ],
+        "common_pair_support": 12
+      },
+      {
+        "seed": 15201,
+        "task_index": 1,
+        "common_pair_slots": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11
+        ],
+        "common_pair_support": 12
+      },
+      {
+        "seed": 15201,
+        "task_index": 2,
+        "common_pair_slots": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11
+        ],
+        "common_pair_support": 12
+      },
+      {
+        "seed": 15201,
+        "task_index": 3,
+        "common_pair_slots": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11
+        ],
+        "common_pair_support": 12
+      },
+      {
+        "seed": 15201,
+        "task_index": 4,
+        "common_pair_slots": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11
+        ],
+        "common_pair_support": 12
+      },
+      {
+        "seed": 15201,
+        "task_index": 5,
+        "common_pair_slots": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11
+        ],
+        "common_pair_support": 12
+      },
+      {
+        "seed": 15201,
+        "task_index": 6,
+        "common_pair_slots": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11
+        ],
+        "common_pair_support": 12
+      },
+      {
+        "seed": 15202,
+        "task_index": 0,
+        "common_pair_slots": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11
+        ],
+        "common_pair_support": 12
+      },
+      {
+        "seed": 15202,
+        "task_index": 1,
+        "common_pair_slots": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11
+        ],
+        "common_pair_support": 12
+      },
+      {
+        "seed": 15202,
+        "task_index": 2,
+        "common_pair_slots": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11
+        ],
+        "common_pair_support": 12
+      },
+      {
+        "seed": 15202,
+        "task_index": 3,
+        "common_pair_slots": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11
+        ],
+        "common_pair_support": 12
+      },
+      {
+        "seed": 15202,
+        "task_index": 4,
+        "common_pair_slots": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11
+        ],
+        "common_pair_support": 12
+      },
+      {
+        "seed": 15202,
+        "task_index": 5,
+        "common_pair_slots": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11
+        ],
+        "common_pair_support": 12
+      },
+      {
+        "seed": 15202,
+        "task_index": 6,
+        "common_pair_slots": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11
+        ],
+        "common_pair_support": 12
+      },
+      {
+        "seed": 15203,
+        "task_index": 0,
+        "common_pair_slots": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11
+        ],
+        "common_pair_support": 12
+      },
+      {
+        "seed": 15203,
+        "task_index": 1,
+        "common_pair_slots": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11
+        ],
+        "common_pair_support": 12
+      },
+      {
+        "seed": 15203,
+        "task_index": 2,
+        "common_pair_slots": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11
+        ],
+        "common_pair_support": 12
+      },
+      {
+        "seed": 15203,
+        "task_index": 3,
+        "common_pair_slots": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11
+        ],
+        "common_pair_support": 12
+      },
+      {
+        "seed": 15203,
+        "task_index": 4,
+        "common_pair_slots": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11
+        ],
+        "common_pair_support": 12
+      },
+      {
+        "seed": 15203,
+        "task_index": 5,
+        "common_pair_slots": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11
+        ],
+        "common_pair_support": 12
+      },
+      {
+        "seed": 15203,
+        "task_index": 6,
+        "common_pair_slots": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11
+        ],
+        "common_pair_support": 12
+      },
+      {
+        "seed": 15204,
+        "task_index": 0,
+        "common_pair_slots": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11
+        ],
+        "common_pair_support": 12
+      },
+      {
+        "seed": 15204,
+        "task_index": 1,
+        "common_pair_slots": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11
+        ],
+        "common_pair_support": 12
+      },
+      {
+        "seed": 15204,
+        "task_index": 2,
+        "common_pair_slots": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11
+        ],
+        "common_pair_support": 12
+      },
+      {
+        "seed": 15204,
+        "task_index": 3,
+        "common_pair_slots": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11
+        ],
+        "common_pair_support": 12
+      },
+      {
+        "seed": 15204,
+        "task_index": 4,
+        "common_pair_slots": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11
+        ],
+        "common_pair_support": 12
+      },
+      {
+        "seed": 15204,
+        "task_index": 5,
+        "common_pair_slots": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11
+        ],
+        "common_pair_support": 12
+      },
+      {
+        "seed": 15204,
+        "task_index": 6,
+        "common_pair_slots": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11
+        ],
+        "common_pair_support": 12
+      },
+      {
+        "seed": 15205,
+        "task_index": 0,
+        "common_pair_slots": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11
+        ],
+        "common_pair_support": 12
+      },
+      {
+        "seed": 15205,
+        "task_index": 1,
+        "common_pair_slots": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11
+        ],
+        "common_pair_support": 12
+      },
+      {
+        "seed": 15205,
+        "task_index": 2,
+        "common_pair_slots": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11
+        ],
+        "common_pair_support": 12
+      },
+      {
+        "seed": 15205,
+        "task_index": 3,
+        "common_pair_slots": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11
+        ],
+        "common_pair_support": 12
+      },
+      {
+        "seed": 15205,
+        "task_index": 4,
+        "common_pair_slots": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11
+        ],
+        "common_pair_support": 12
+      },
+      {
+        "seed": 15205,
+        "task_index": 5,
+        "common_pair_slots": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11
+        ],
+        "common_pair_support": 12
+      },
+      {
+        "seed": 15205,
+        "task_index": 6,
+        "common_pair_slots": [
+          0,
+          1,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11
+        ],
+        "common_pair_support": 11
+      },
+      {
+        "seed": 15206,
+        "task_index": 0,
+        "common_pair_slots": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11
+        ],
+        "common_pair_support": 12
+      },
+      {
+        "seed": 15206,
+        "task_index": 1,
+        "common_pair_slots": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11
+        ],
+        "common_pair_support": 12
+      },
+      {
+        "seed": 15206,
+        "task_index": 2,
+        "common_pair_slots": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11
+        ],
+        "common_pair_support": 12
+      },
+      {
+        "seed": 15206,
+        "task_index": 3,
+        "common_pair_slots": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11
+        ],
+        "common_pair_support": 12
+      },
+      {
+        "seed": 15206,
+        "task_index": 4,
+        "common_pair_slots": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11
+        ],
+        "common_pair_support": 12
+      },
+      {
+        "seed": 15206,
+        "task_index": 5,
+        "common_pair_slots": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11
+        ],
+        "common_pair_support": 12
+      },
+      {
+        "seed": 15206,
+        "task_index": 6,
+        "common_pair_slots": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11
+        ],
+        "common_pair_support": 12
+      }
+    ]
+  },
+  "mechanism_contract": {
+    "correct_fraction_on_common_support": {
+      "receiver-current-visible": {
+        "intact-communication": 1.0,
+        "balanced-opposite-content-equal-cost": 1.0,
+        "zero-content-equal-cost": 1.0,
+        "transport-cut-equal-sender-cost": 1.0,
+        "receiver-cut-equal-sender-transport": 1.0,
+        "no-direct-communication-no-projection-cost": 1.0
+      },
+      "sender-only-asymmetric": {
+        "intact-communication": 1.0,
+        "balanced-opposite-content-equal-cost": 0.0,
+        "zero-content-equal-cost": 0.5009940357852882,
+        "transport-cut-equal-sender-cost": 0.5009940357852882,
+        "receiver-cut-equal-sender-transport": 0.5009940357852882,
+        "no-direct-communication-no-projection-cost": 0.5009940357852882
+      }
+    },
+    "reactive_all_arms_at_least_floor": true,
+    "asymmetric_intact_at_least_floor": true,
+    "asymmetric_balanced_opposite_at_most_ceiling": true,
+    "equal_sender_energy_debit_exact": true,
+    "energy_records": [
+      {
+        "seed": 15201,
+        "task_index": 0,
+        "condition": "receiver-current-visible",
+        "common_support": 12,
+        "equal_sender_energy_debit_exact": true
+      },
+      {
+        "seed": 15201,
+        "task_index": 0,
+        "condition": "sender-only-asymmetric",
+        "common_support": 12,
+        "equal_sender_energy_debit_exact": true
+      },
+      {
+        "seed": 15201,
+        "task_index": 1,
+        "condition": "receiver-current-visible",
+        "common_support": 12,
+        "equal_sender_energy_debit_exact": true
+      },
+      {
+        "seed": 15201,
+        "task_index": 1,
+        "condition": "sender-only-asymmetric",
+        "common_support": 12,
+        "equal_sender_energy_debit_exact": true
+      },
+      {
+        "seed": 15201,
+        "task_index": 2,
+        "condition": "receiver-current-visible",
+        "common_support": 12,
+        "equal_sender_energy_debit_exact": true
+      },
+      {
+        "seed": 15201,
+        "task_index": 2,
+        "condition": "sender-only-asymmetric",
+        "common_support": 12,
+        "equal_sender_energy_debit_exact": true
+      },
+      {
+        "seed": 15201,
+        "task_index": 3,
+        "condition": "receiver-current-visible",
+        "common_support": 12,
+        "equal_sender_energy_debit_exact": true
+      },
+      {
+        "seed": 15201,
+        "task_index": 3,
+        "condition": "sender-only-asymmetric",
+        "common_support": 12,
+        "equal_sender_energy_debit_exact": true
+      },
+      {
+        "seed": 15201,
+        "task_index": 4,
+        "condition": "receiver-current-visible",
+        "common_support": 12,
+        "equal_sender_energy_debit_exact": true
+      },
+      {
+        "seed": 15201,
+        "task_index": 4,
+        "condition": "sender-only-asymmetric",
+        "common_support": 12,
+        "equal_sender_energy_debit_exact": true
+      },
+      {
+        "seed": 15201,
+        "task_index": 5,
+        "condition": "receiver-current-visible",
+        "common_support": 12,
+        "equal_sender_energy_debit_exact": true
+      },
+      {
+        "seed": 15201,
+        "task_index": 5,
+        "condition": "sender-only-asymmetric",
+        "common_support": 12,
+        "equal_sender_energy_debit_exact": true
+      },
+      {
+        "seed": 15201,
+        "task_index": 6,
+        "condition": "receiver-current-visible",
+        "common_support": 12,
+        "equal_sender_energy_debit_exact": true
+      },
+      {
+        "seed": 15201,
+        "task_index": 6,
+        "condition": "sender-only-asymmetric",
+        "common_support": 12,
+        "equal_sender_energy_debit_exact": true
+      },
+      {
+        "seed": 15202,
+        "task_index": 0,
+        "condition": "receiver-current-visible",
+        "common_support": 12,
+        "equal_sender_energy_debit_exact": true
+      },
+      {
+        "seed": 15202,
+        "task_index": 0,
+        "condition": "sender-only-asymmetric",
+        "common_support": 12,
+        "equal_sender_energy_debit_exact": true
+      },
+      {
+        "seed": 15202,
+        "task_index": 1,
+        "condition": "receiver-current-visible",
+        "common_support": 12,
+        "equal_sender_energy_debit_exact": true
+      },
+      {
+        "seed": 15202,
+        "task_index": 1,
+        "condition": "sender-only-asymmetric",
+        "common_support": 12,
+        "equal_sender_energy_debit_exact": true
+      },
+      {
+        "seed": 15202,
+        "task_index": 2,
+        "condition": "receiver-current-visible",
+        "common_support": 12,
+        "equal_sender_energy_debit_exact": true
+      },
+      {
+        "seed": 15202,
+        "task_index": 2,
+        "condition": "sender-only-asymmetric",
+        "common_support": 12,
+        "equal_sender_energy_debit_exact": true
+      },
+      {
+        "seed": 15202,
+        "task_index": 3,
+        "condition": "receiver-current-visible",
+        "common_support": 12,
+        "equal_sender_energy_debit_exact": true
+      },
+      {
+        "seed": 15202,
+        "task_index": 3,
+        "condition": "sender-only-asymmetric",
+        "common_support": 12,
+        "equal_sender_energy_debit_exact": true
+      },
+      {
+        "seed": 15202,
+        "task_index": 4,
+        "condition": "receiver-current-visible",
+        "common_support": 12,
+        "equal_sender_energy_debit_exact": true
+      },
+      {
+        "seed": 15202,
+        "task_index": 4,
+        "condition": "sender-only-asymmetric",
+        "common_support": 12,
+        "equal_sender_energy_debit_exact": true
+      },
+      {
+        "seed": 15202,
+        "task_index": 5,
+        "condition": "receiver-current-visible",
+        "common_support": 12,
+        "equal_sender_energy_debit_exact": true
+      },
+      {
+        "seed": 15202,
+        "task_index": 5,
+        "condition": "sender-only-asymmetric",
+        "common_support": 12,
+        "equal_sender_energy_debit_exact": true
+      },
+      {
+        "seed": 15202,
+        "task_index": 6,
+        "condition": "receiver-current-visible",
+        "common_support": 12,
+        "equal_sender_energy_debit_exact": true
+      },
+      {
+        "seed": 15202,
+        "task_index": 6,
+        "condition": "sender-only-asymmetric",
+        "common_support": 12,
+        "equal_sender_energy_debit_exact": true
+      },
+      {
+        "seed": 15203,
+        "task_index": 0,
+        "condition": "receiver-current-visible",
+        "common_support": 12,
+        "equal_sender_energy_debit_exact": true
+      },
+      {
+        "seed": 15203,
+        "task_index": 0,
+        "condition": "sender-only-asymmetric",
+        "common_support": 12,
+        "equal_sender_energy_debit_exact": true
+      },
+      {
+        "seed": 15203,
+        "task_index": 1,
+        "condition": "receiver-current-visible",
+        "common_support": 12,
+        "equal_sender_energy_debit_exact": true
+      },
+      {
+        "seed": 15203,
+        "task_index": 1,
+        "condition": "sender-only-asymmetric",
+        "common_support": 12,
+        "equal_sender_energy_debit_exact": true
+      },
+      {
+        "seed": 15203,
+        "task_index": 2,
+        "condition": "receiver-current-visible",
+        "common_support": 12,
+        "equal_sender_energy_debit_exact": true
+      },
+      {
+        "seed": 15203,
+        "task_index": 2,
+        "condition": "sender-only-asymmetric",
+        "common_support": 12,
+        "equal_sender_energy_debit_exact": true
+      },
+      {
+        "seed": 15203,
+        "task_index": 3,
+        "condition": "receiver-current-visible",
+        "common_support": 12,
+        "equal_sender_energy_debit_exact": true
+      },
+      {
+        "seed": 15203,
+        "task_index": 3,
+        "condition": "sender-only-asymmetric",
+        "common_support": 12,
+        "equal_sender_energy_debit_exact": true
+      },
+      {
+        "seed": 15203,
+        "task_index": 4,
+        "condition": "receiver-current-visible",
+        "common_support": 12,
+        "equal_sender_energy_debit_exact": true
+      },
+      {
+        "seed": 15203,
+        "task_index": 4,
+        "condition": "sender-only-asymmetric",
+        "common_support": 12,
+        "equal_sender_energy_debit_exact": true
+      },
+      {
+        "seed": 15203,
+        "task_index": 5,
+        "condition": "receiver-current-visible",
+        "common_support": 12,
+        "equal_sender_energy_debit_exact": true
+      },
+      {
+        "seed": 15203,
+        "task_index": 5,
+        "condition": "sender-only-asymmetric",
+        "common_support": 12,
+        "equal_sender_energy_debit_exact": true
+      },
+      {
+        "seed": 15203,
+        "task_index": 6,
+        "condition": "receiver-current-visible",
+        "common_support": 12,
+        "equal_sender_energy_debit_exact": true
+      },
+      {
+        "seed": 15203,
+        "task_index": 6,
+        "condition": "sender-only-asymmetric",
+        "common_support": 12,
+        "equal_sender_energy_debit_exact": true
+      },
+      {
+        "seed": 15204,
+        "task_index": 0,
+        "condition": "receiver-current-visible",
+        "common_support": 12,
+        "equal_sender_energy_debit_exact": true
+      },
+      {
+        "seed": 15204,
+        "task_index": 0,
+        "condition": "sender-only-asymmetric",
+        "common_support": 12,
+        "equal_sender_energy_debit_exact": true
+      },
+      {
+        "seed": 15204,
+        "task_index": 1,
+        "condition": "receiver-current-visible",
+        "common_support": 12,
+        "equal_sender_energy_debit_exact": true
+      },
+      {
+        "seed": 15204,
+        "task_index": 1,
+        "condition": "sender-only-asymmetric",
+        "common_support": 12,
+        "equal_sender_energy_debit_exact": true
+      },
+      {
+        "seed": 15204,
+        "task_index": 2,
+        "condition": "receiver-current-visible",
+        "common_support": 12,
+        "equal_sender_energy_debit_exact": true
+      },
+      {
+        "seed": 15204,
+        "task_index": 2,
+        "condition": "sender-only-asymmetric",
+        "common_support": 12,
+        "equal_sender_energy_debit_exact": true
+      },
+      {
+        "seed": 15204,
+        "task_index": 3,
+        "condition": "receiver-current-visible",
+        "common_support": 12,
+        "equal_sender_energy_debit_exact": true
+      },
+      {
+        "seed": 15204,
+        "task_index": 3,
+        "condition": "sender-only-asymmetric",
+        "common_support": 12,
+        "equal_sender_energy_debit_exact": true
+      },
+      {
+        "seed": 15204,
+        "task_index": 4,
+        "condition": "receiver-current-visible",
+        "common_support": 12,
+        "equal_sender_energy_debit_exact": true
+      },
+      {
+        "seed": 15204,
+        "task_index": 4,
+        "condition": "sender-only-asymmetric",
+        "common_support": 12,
+        "equal_sender_energy_debit_exact": true
+      },
+      {
+        "seed": 15204,
+        "task_index": 5,
+        "condition": "receiver-current-visible",
+        "common_support": 12,
+        "equal_sender_energy_debit_exact": true
+      },
+      {
+        "seed": 15204,
+        "task_index": 5,
+        "condition": "sender-only-asymmetric",
+        "common_support": 12,
+        "equal_sender_energy_debit_exact": true
+      },
+      {
+        "seed": 15204,
+        "task_index": 6,
+        "condition": "receiver-current-visible",
+        "common_support": 12,
+        "equal_sender_energy_debit_exact": true
+      },
+      {
+        "seed": 15204,
+        "task_index": 6,
+        "condition": "sender-only-asymmetric",
+        "common_support": 12,
+        "equal_sender_energy_debit_exact": true
+      },
+      {
+        "seed": 15205,
+        "task_index": 0,
+        "condition": "receiver-current-visible",
+        "common_support": 12,
+        "equal_sender_energy_debit_exact": true
+      },
+      {
+        "seed": 15205,
+        "task_index": 0,
+        "condition": "sender-only-asymmetric",
+        "common_support": 12,
+        "equal_sender_energy_debit_exact": true
+      },
+      {
+        "seed": 15205,
+        "task_index": 1,
+        "condition": "receiver-current-visible",
+        "common_support": 12,
+        "equal_sender_energy_debit_exact": true
+      },
+      {
+        "seed": 15205,
+        "task_index": 1,
+        "condition": "sender-only-asymmetric",
+        "common_support": 12,
+        "equal_sender_energy_debit_exact": true
+      },
+      {
+        "seed": 15205,
+        "task_index": 2,
+        "condition": "receiver-current-visible",
+        "common_support": 12,
+        "equal_sender_energy_debit_exact": true
+      },
+      {
+        "seed": 15205,
+        "task_index": 2,
+        "condition": "sender-only-asymmetric",
+        "common_support": 12,
+        "equal_sender_energy_debit_exact": true
+      },
+      {
+        "seed": 15205,
+        "task_index": 3,
+        "condition": "receiver-current-visible",
+        "common_support": 12,
+        "equal_sender_energy_debit_exact": true
+      },
+      {
+        "seed": 15205,
+        "task_index": 3,
+        "condition": "sender-only-asymmetric",
+        "common_support": 12,
+        "equal_sender_energy_debit_exact": true
+      },
+      {
+        "seed": 15205,
+        "task_index": 4,
+        "condition": "receiver-current-visible",
+        "common_support": 12,
+        "equal_sender_energy_debit_exact": true
+      },
+      {
+        "seed": 15205,
+        "task_index": 4,
+        "condition": "sender-only-asymmetric",
+        "common_support": 12,
+        "equal_sender_energy_debit_exact": true
+      },
+      {
+        "seed": 15205,
+        "task_index": 5,
+        "condition": "receiver-current-visible",
+        "common_support": 12,
+        "equal_sender_energy_debit_exact": true
+      },
+      {
+        "seed": 15205,
+        "task_index": 5,
+        "condition": "sender-only-asymmetric",
+        "common_support": 12,
+        "equal_sender_energy_debit_exact": true
+      },
+      {
+        "seed": 15205,
+        "task_index": 6,
+        "condition": "receiver-current-visible",
+        "common_support": 11,
+        "equal_sender_energy_debit_exact": true
+      },
+      {
+        "seed": 15205,
+        "task_index": 6,
+        "condition": "sender-only-asymmetric",
+        "common_support": 11,
+        "equal_sender_energy_debit_exact": true
+      },
+      {
+        "seed": 15206,
+        "task_index": 0,
+        "condition": "receiver-current-visible",
+        "common_support": 12,
+        "equal_sender_energy_debit_exact": true
+      },
+      {
+        "seed": 15206,
+        "task_index": 0,
+        "condition": "sender-only-asymmetric",
+        "common_support": 12,
+        "equal_sender_energy_debit_exact": true
+      },
+      {
+        "seed": 15206,
+        "task_index": 1,
+        "condition": "receiver-current-visible",
+        "common_support": 12,
+        "equal_sender_energy_debit_exact": true
+      },
+      {
+        "seed": 15206,
+        "task_index": 1,
+        "condition": "sender-only-asymmetric",
+        "common_support": 12,
+        "equal_sender_energy_debit_exact": true
+      },
+      {
+        "seed": 15206,
+        "task_index": 2,
+        "condition": "receiver-current-visible",
+        "common_support": 12,
+        "equal_sender_energy_debit_exact": true
+      },
+      {
+        "seed": 15206,
+        "task_index": 2,
+        "condition": "sender-only-asymmetric",
+        "common_support": 12,
+        "equal_sender_energy_debit_exact": true
+      },
+      {
+        "seed": 15206,
+        "task_index": 3,
+        "condition": "receiver-current-visible",
+        "common_support": 12,
+        "equal_sender_energy_debit_exact": true
+      },
+      {
+        "seed": 15206,
+        "task_index": 3,
+        "condition": "sender-only-asymmetric",
+        "common_support": 12,
+        "equal_sender_energy_debit_exact": true
+      },
+      {
+        "seed": 15206,
+        "task_index": 4,
+        "condition": "receiver-current-visible",
+        "common_support": 12,
+        "equal_sender_energy_debit_exact": true
+      },
+      {
+        "seed": 15206,
+        "task_index": 4,
+        "condition": "sender-only-asymmetric",
+        "common_support": 12,
+        "equal_sender_energy_debit_exact": true
+      },
+      {
+        "seed": 15206,
+        "task_index": 5,
+        "condition": "receiver-current-visible",
+        "common_support": 12,
+        "equal_sender_energy_debit_exact": true
+      },
+      {
+        "seed": 15206,
+        "task_index": 5,
+        "condition": "sender-only-asymmetric",
+        "common_support": 12,
+        "equal_sender_energy_debit_exact": true
+      },
+      {
+        "seed": 15206,
+        "task_index": 6,
+        "condition": "receiver-current-visible",
+        "common_support": 12,
+        "equal_sender_energy_debit_exact": true
+      },
+      {
+        "seed": 15206,
+        "task_index": 6,
+        "condition": "sender-only-asymmetric",
+        "common_support": 12,
+        "equal_sender_energy_debit_exact": true
+      }
+    ],
+    "reactive_vs_asymmetric_intact_minus_no_direct_difference_in_difference": 0.4990059642147118,
+    "passed": true
+  },
+  "registered_ecological_consequence": {
+    "all_sources_intact_receiver_task_damage_lower_than_zero_transport_no_direct": true,
+    "per_seed": [
+      {
+        "seed": 15201,
+        "damage_by_arm": {
+          "intact-communication": 0.0,
+          "balanced-opposite-content-equal-cost": 63.0,
+          "zero-content-equal-cost": 31.5,
+          "transport-cut-equal-sender-cost": 31.5,
+          "receiver-cut-equal-sender-transport": 31.5,
+          "no-direct-communication-no-projection-cost": 31.5
+        },
+        "registered_direction_passed": true
+      },
+      {
+        "seed": 15202,
+        "damage_by_arm": {
+          "intact-communication": 0.0,
+          "balanced-opposite-content-equal-cost": 63.0,
+          "zero-content-equal-cost": 31.5,
+          "transport-cut-equal-sender-cost": 31.5,
+          "receiver-cut-equal-sender-transport": 31.5,
+          "no-direct-communication-no-projection-cost": 31.5
+        },
+        "registered_direction_passed": true
+      },
+      {
+        "seed": 15203,
+        "damage_by_arm": {
+          "intact-communication": 0.0,
+          "balanced-opposite-content-equal-cost": 63.0,
+          "zero-content-equal-cost": 31.5,
+          "transport-cut-equal-sender-cost": 31.5,
+          "receiver-cut-equal-sender-transport": 31.5,
+          "no-direct-communication-no-projection-cost": 31.5
+        },
+        "registered_direction_passed": true
+      },
+      {
+        "seed": 15204,
+        "damage_by_arm": {
+          "intact-communication": 0.0,
+          "balanced-opposite-content-equal-cost": 63.0,
+          "zero-content-equal-cost": 31.5,
+          "transport-cut-equal-sender-cost": 31.5,
+          "receiver-cut-equal-sender-transport": 31.5,
+          "no-direct-communication-no-projection-cost": 31.5
+        },
+        "registered_direction_passed": true
+      },
+      {
+        "seed": 15205,
+        "damage_by_arm": {
+          "intact-communication": 0.0,
+          "balanced-opposite-content-equal-cost": 62.25,
+          "zero-content-equal-cost": 30.75,
+          "transport-cut-equal-sender-cost": 30.75,
+          "receiver-cut-equal-sender-transport": 30.75,
+          "no-direct-communication-no-projection-cost": 30.75
+        },
+        "registered_direction_passed": true
+      },
+      {
+        "seed": 15206,
+        "damage_by_arm": {
+          "intact-communication": 0.0,
+          "balanced-opposite-content-equal-cost": 63.0,
+          "zero-content-equal-cost": 31.5,
+          "transport-cut-equal-sender-cost": 31.5,
+          "receiver-cut-equal-sender-transport": 31.5,
+          "no-direct-communication-no-projection-cost": 31.5
+        },
+        "registered_direction_passed": true
+      }
+    ]
+  },
+  "ecological_outcomes": {
+    "receiver-current-visible": {
+      "intact-communication": {
+        "alive": {
+          "min": 248.0,
+          "median": 329.5,
+          "max": 413.0
+        },
+        "births_total": {
+          "min": 297.0,
+          "median": 353.5,
+          "max": 405.0
+        },
+        "deaths_total": {
+          "min": 248.0,
+          "median": 279.0,
+          "max": 305.0
+        },
+        "cumulative_births_per_initial": {
+          "min": 1.16015625,
+          "median": 1.380859375,
+          "max": 1.58203125
+        },
+        "living_descendants_per_initial": {
+          "min": 0.6328125,
+          "median": 0.9140625,
+          "max": 1.15625
+        },
+        "mean_generation": {
+          "min": 0.8636363636363636,
+          "median": 1.0045593545059317,
+          "max": 1.1113801452784504
+        },
+        "founder_alive_fraction": {
+          "min": 0.28329297820823246,
+          "median": 0.29066982390245233,
+          "max": 0.3467741935483871
+        },
+        "energy_mean": {
+          "min": 0.8926700187561613,
+          "median": 0.9493740981519999,
+          "max": 0.9878928950169185
+        },
+        "energy_sum": {
+          "min": 221.382164651528,
+          "median": 312.81900173518807,
+          "max": 407.9997656419873
+        },
+        "integrity_mean": {
+          "min": 0.957768217450188,
+          "median": 0.9634078086729692,
+          "max": 0.9638908997904964
+        },
+        "integrity_sum": {
+          "min": 237.52651792764664,
+          "median": 317.5473448038101,
+          "max": 397.82442712783813
+        },
+        "task_sender_energy_debit_total": {
+          "min": 1.6813201904296875,
+          "median": 1.6813201904296875,
+          "max": 1.6813201904296875
+        },
+        "task_receiver_integrity_damage_total": {
+          "min": 0.0,
+          "median": 0.0,
+          "max": 0.0
+        },
+        "harvested_resources": [
+          {
+            "min": 4317.5953805446625,
+            "median": 4898.311852305196,
+            "max": 5431.426706676371
+          },
+          {
+            "min": 4436.790087811649,
+            "median": 4936.651949137915,
+            "max": 5475.919871904422
+          },
+          {
+            "min": 4423.162601675838,
+            "median": 4899.79688307317,
+            "max": 5492.178308150731
+          },
+          {
+            "min": 4418.805003300309,
+            "median": 4974.241534133442,
+            "max": 5774.132876951247
+          }
+        ],
+        "requested_harvest_resources": [
+          {
+            "min": 4523.923913529143,
+            "median": 5209.051043915562,
+            "max": 5721.2282094005495
+          },
+          {
+            "min": 4764.109925620258,
+            "median": 5314.061644605361,
+            "max": 6046.456763248891
+          },
+          {
+            "min": 4549.279180344194,
+            "median": 5150.839789919555,
+            "max": 5838.16512981616
+          },
+          {
+            "min": 4452.631146386266,
+            "median": 5041.321629128419,
+            "max": 5861.47935577482
+          }
+        ]
+      },
+      "balanced-opposite-content-equal-cost": {
+        "alive": {
+          "min": 248.0,
+          "median": 329.5,
+          "max": 413.0
+        },
+        "births_total": {
+          "min": 297.0,
+          "median": 353.5,
+          "max": 405.0
+        },
+        "deaths_total": {
+          "min": 248.0,
+          "median": 279.0,
+          "max": 305.0
+        },
+        "cumulative_births_per_initial": {
+          "min": 1.16015625,
+          "median": 1.380859375,
+          "max": 1.58203125
+        },
+        "living_descendants_per_initial": {
+          "min": 0.6328125,
+          "median": 0.9140625,
+          "max": 1.15625
+        },
+        "mean_generation": {
+          "min": 0.8636363636363636,
+          "median": 1.0045593545059317,
+          "max": 1.1113801452784504
+        },
+        "founder_alive_fraction": {
+          "min": 0.28329297820823246,
+          "median": 0.29066982390245233,
+          "max": 0.3467741935483871
+        },
+        "energy_mean": {
+          "min": 0.8926700187561613,
+          "median": 0.9493740981519999,
+          "max": 0.9878928950169185
+        },
+        "energy_sum": {
+          "min": 221.382164651528,
+          "median": 312.81900173518807,
+          "max": 407.9997656419873
+        },
+        "integrity_mean": {
+          "min": 0.957768217450188,
+          "median": 0.9634078086729692,
+          "max": 0.9638908997904964
+        },
+        "integrity_sum": {
+          "min": 237.52651792764664,
+          "median": 317.5473448038101,
+          "max": 397.82442712783813
+        },
+        "task_sender_energy_debit_total": {
+          "min": 1.6813201904296875,
+          "median": 1.6813201904296875,
+          "max": 1.6813201904296875
+        },
+        "task_receiver_integrity_damage_total": {
+          "min": 0.0,
+          "median": 0.0,
+          "max": 0.0
+        },
+        "harvested_resources": [
+          {
+            "min": 4317.5953805446625,
+            "median": 4898.311852305196,
+            "max": 5431.426706676371
+          },
+          {
+            "min": 4436.790087811649,
+            "median": 4936.651949137915,
+            "max": 5475.919871904422
+          },
+          {
+            "min": 4423.162601675838,
+            "median": 4899.79688307317,
+            "max": 5492.178308150731
+          },
+          {
+            "min": 4418.805003300309,
+            "median": 4974.241534133442,
+            "max": 5774.132876951247
+          }
+        ],
+        "requested_harvest_resources": [
+          {
+            "min": 4523.923913529143,
+            "median": 5209.051043915562,
+            "max": 5721.2282094005495
+          },
+          {
+            "min": 4764.109925620258,
+            "median": 5314.061644605361,
+            "max": 6046.456763248891
+          },
+          {
+            "min": 4549.279180344194,
+            "median": 5150.839789919555,
+            "max": 5838.16512981616
+          },
+          {
+            "min": 4452.631146386266,
+            "median": 5041.321629128419,
+            "max": 5861.47935577482
+          }
+        ]
+      },
+      "zero-content-equal-cost": {
+        "alive": {
+          "min": 248.0,
+          "median": 329.5,
+          "max": 413.0
+        },
+        "births_total": {
+          "min": 297.0,
+          "median": 353.5,
+          "max": 405.0
+        },
+        "deaths_total": {
+          "min": 248.0,
+          "median": 279.0,
+          "max": 305.0
+        },
+        "cumulative_births_per_initial": {
+          "min": 1.16015625,
+          "median": 1.380859375,
+          "max": 1.58203125
+        },
+        "living_descendants_per_initial": {
+          "min": 0.6328125,
+          "median": 0.9140625,
+          "max": 1.15625
+        },
+        "mean_generation": {
+          "min": 0.8636363636363636,
+          "median": 1.0045593545059317,
+          "max": 1.1113801452784504
+        },
+        "founder_alive_fraction": {
+          "min": 0.28329297820823246,
+          "median": 0.29066982390245233,
+          "max": 0.3467741935483871
+        },
+        "energy_mean": {
+          "min": 0.8926700187561613,
+          "median": 0.9493740981519999,
+          "max": 0.9878928950169185
+        },
+        "energy_sum": {
+          "min": 221.382164651528,
+          "median": 312.81900173518807,
+          "max": 407.9997656419873
+        },
+        "integrity_mean": {
+          "min": 0.957768217450188,
+          "median": 0.9634078086729692,
+          "max": 0.9638908997904964
+        },
+        "integrity_sum": {
+          "min": 237.52651792764664,
+          "median": 317.5473448038101,
+          "max": 397.82442712783813
+        },
+        "task_sender_energy_debit_total": {
+          "min": 1.6813201904296875,
+          "median": 1.6813201904296875,
+          "max": 1.6813201904296875
+        },
+        "task_receiver_integrity_damage_total": {
+          "min": 0.0,
+          "median": 0.0,
+          "max": 0.0
+        },
+        "harvested_resources": [
+          {
+            "min": 4317.5953805446625,
+            "median": 4898.311852305196,
+            "max": 5431.426706676371
+          },
+          {
+            "min": 4436.790087811649,
+            "median": 4936.651949137915,
+            "max": 5475.919871904422
+          },
+          {
+            "min": 4423.162601675838,
+            "median": 4899.79688307317,
+            "max": 5492.178308150731
+          },
+          {
+            "min": 4418.805003300309,
+            "median": 4974.241534133442,
+            "max": 5774.132876951247
+          }
+        ],
+        "requested_harvest_resources": [
+          {
+            "min": 4523.923913529143,
+            "median": 5209.051043915562,
+            "max": 5721.2282094005495
+          },
+          {
+            "min": 4764.109925620258,
+            "median": 5314.061644605361,
+            "max": 6046.456763248891
+          },
+          {
+            "min": 4549.279180344194,
+            "median": 5150.839789919555,
+            "max": 5838.16512981616
+          },
+          {
+            "min": 4452.631146386266,
+            "median": 5041.321629128419,
+            "max": 5861.47935577482
+          }
+        ]
+      },
+      "transport-cut-equal-sender-cost": {
+        "alive": {
+          "min": 248.0,
+          "median": 329.5,
+          "max": 413.0
+        },
+        "births_total": {
+          "min": 297.0,
+          "median": 353.5,
+          "max": 405.0
+        },
+        "deaths_total": {
+          "min": 248.0,
+          "median": 279.0,
+          "max": 305.0
+        },
+        "cumulative_births_per_initial": {
+          "min": 1.16015625,
+          "median": 1.380859375,
+          "max": 1.58203125
+        },
+        "living_descendants_per_initial": {
+          "min": 0.6328125,
+          "median": 0.9140625,
+          "max": 1.15625
+        },
+        "mean_generation": {
+          "min": 0.8636363636363636,
+          "median": 1.0045593545059317,
+          "max": 1.1113801452784504
+        },
+        "founder_alive_fraction": {
+          "min": 0.28329297820823246,
+          "median": 0.29066982390245233,
+          "max": 0.3467741935483871
+        },
+        "energy_mean": {
+          "min": 0.8926700187561613,
+          "median": 0.9493740981519999,
+          "max": 0.9878928950169185
+        },
+        "energy_sum": {
+          "min": 221.382164651528,
+          "median": 312.81900173518807,
+          "max": 407.9997656419873
+        },
+        "integrity_mean": {
+          "min": 0.957768217450188,
+          "median": 0.9634078086729692,
+          "max": 0.9638908997904964
+        },
+        "integrity_sum": {
+          "min": 237.52651792764664,
+          "median": 317.5473448038101,
+          "max": 397.82442712783813
+        },
+        "task_sender_energy_debit_total": {
+          "min": 1.6813201904296875,
+          "median": 1.6813201904296875,
+          "max": 1.6813201904296875
+        },
+        "task_receiver_integrity_damage_total": {
+          "min": 0.0,
+          "median": 0.0,
+          "max": 0.0
+        },
+        "harvested_resources": [
+          {
+            "min": 4317.5953805446625,
+            "median": 4898.311852305196,
+            "max": 5431.426706676371
+          },
+          {
+            "min": 4436.790087811649,
+            "median": 4936.651949137915,
+            "max": 5475.919871904422
+          },
+          {
+            "min": 4423.162601675838,
+            "median": 4899.79688307317,
+            "max": 5492.178308150731
+          },
+          {
+            "min": 4418.805003300309,
+            "median": 4974.241534133442,
+            "max": 5774.132876951247
+          }
+        ],
+        "requested_harvest_resources": [
+          {
+            "min": 4523.923913529143,
+            "median": 5209.051043915562,
+            "max": 5721.2282094005495
+          },
+          {
+            "min": 4764.109925620258,
+            "median": 5314.061644605361,
+            "max": 6046.456763248891
+          },
+          {
+            "min": 4549.279180344194,
+            "median": 5150.839789919555,
+            "max": 5838.16512981616
+          },
+          {
+            "min": 4452.631146386266,
+            "median": 5041.321629128419,
+            "max": 5861.47935577482
+          }
+        ]
+      },
+      "receiver-cut-equal-sender-transport": {
+        "alive": {
+          "min": 248.0,
+          "median": 329.5,
+          "max": 413.0
+        },
+        "births_total": {
+          "min": 297.0,
+          "median": 353.5,
+          "max": 405.0
+        },
+        "deaths_total": {
+          "min": 248.0,
+          "median": 279.0,
+          "max": 305.0
+        },
+        "cumulative_births_per_initial": {
+          "min": 1.16015625,
+          "median": 1.380859375,
+          "max": 1.58203125
+        },
+        "living_descendants_per_initial": {
+          "min": 0.6328125,
+          "median": 0.9140625,
+          "max": 1.15625
+        },
+        "mean_generation": {
+          "min": 0.8636363636363636,
+          "median": 1.0045593545059317,
+          "max": 1.1113801452784504
+        },
+        "founder_alive_fraction": {
+          "min": 0.28329297820823246,
+          "median": 0.29066982390245233,
+          "max": 0.3467741935483871
+        },
+        "energy_mean": {
+          "min": 0.8926700187561613,
+          "median": 0.9493740981519999,
+          "max": 0.9878928950169185
+        },
+        "energy_sum": {
+          "min": 221.382164651528,
+          "median": 312.81900173518807,
+          "max": 407.9997656419873
+        },
+        "integrity_mean": {
+          "min": 0.957768217450188,
+          "median": 0.9634078086729692,
+          "max": 0.9638908997904964
+        },
+        "integrity_sum": {
+          "min": 237.52651792764664,
+          "median": 317.5473448038101,
+          "max": 397.82442712783813
+        },
+        "task_sender_energy_debit_total": {
+          "min": 1.6813201904296875,
+          "median": 1.6813201904296875,
+          "max": 1.6813201904296875
+        },
+        "task_receiver_integrity_damage_total": {
+          "min": 0.0,
+          "median": 0.0,
+          "max": 0.0
+        },
+        "harvested_resources": [
+          {
+            "min": 4317.5953805446625,
+            "median": 4898.311852305196,
+            "max": 5431.426706676371
+          },
+          {
+            "min": 4436.790087811649,
+            "median": 4936.651949137915,
+            "max": 5475.919871904422
+          },
+          {
+            "min": 4423.162601675838,
+            "median": 4899.79688307317,
+            "max": 5492.178308150731
+          },
+          {
+            "min": 4418.805003300309,
+            "median": 4974.241534133442,
+            "max": 5774.132876951247
+          }
+        ],
+        "requested_harvest_resources": [
+          {
+            "min": 4523.923913529143,
+            "median": 5209.051043915562,
+            "max": 5721.2282094005495
+          },
+          {
+            "min": 4764.109925620258,
+            "median": 5314.061644605361,
+            "max": 6046.456763248891
+          },
+          {
+            "min": 4549.279180344194,
+            "median": 5150.839789919555,
+            "max": 5838.16512981616
+          },
+          {
+            "min": 4452.631146386266,
+            "median": 5041.321629128419,
+            "max": 5861.47935577482
+          }
+        ]
+      },
+      "no-direct-communication-no-projection-cost": {
+        "alive": {
+          "min": 248.0,
+          "median": 329.5,
+          "max": 413.0
+        },
+        "births_total": {
+          "min": 297.0,
+          "median": 353.5,
+          "max": 405.0
+        },
+        "deaths_total": {
+          "min": 248.0,
+          "median": 279.0,
+          "max": 305.0
+        },
+        "cumulative_births_per_initial": {
+          "min": 1.16015625,
+          "median": 1.380859375,
+          "max": 1.58203125
+        },
+        "living_descendants_per_initial": {
+          "min": 0.6328125,
+          "median": 0.9140625,
+          "max": 1.15625
+        },
+        "mean_generation": {
+          "min": 0.8636363636363636,
+          "median": 1.0045593545059317,
+          "max": 1.1113801452784504
+        },
+        "founder_alive_fraction": {
+          "min": 0.28329297820823246,
+          "median": 0.29066982390245233,
+          "max": 0.3467741935483871
+        },
+        "energy_mean": {
+          "min": 0.8926739526627164,
+          "median": 0.9493767017093788,
+          "max": 0.9878951050070527
+        },
+        "energy_sum": {
+          "min": 221.38314026035368,
+          "median": 312.81985926721245,
+          "max": 408.00067836791277
+        },
+        "integrity_mean": {
+          "min": 0.957768217450188,
+          "median": 0.9634078086729692,
+          "max": 0.9638908997904964
+        },
+        "integrity_sum": {
+          "min": 237.52651792764664,
+          "median": 317.5473448038101,
+          "max": 397.82442712783813
+        },
+        "task_sender_energy_debit_total": {
+          "min": 1.6799983978271484,
+          "median": 1.6799983978271484,
+          "max": 1.6799983978271484
+        },
+        "task_receiver_integrity_damage_total": {
+          "min": 0.0,
+          "median": 0.0,
+          "max": 0.0
+        },
+        "harvested_resources": [
+          {
+            "min": 4317.5953805446625,
+            "median": 4898.311852305196,
+            "max": 5431.426706676371
+          },
+          {
+            "min": 4436.790087811649,
+            "median": 4936.729505837429,
+            "max": 5475.919871904422
+          },
+          {
+            "min": 4423.162601675838,
+            "median": 4899.740181383211,
+            "max": 5492.178308150731
+          },
+          {
+            "min": 4418.805003300309,
+            "median": 4974.241534133442,
+            "max": 5774.132876951247
+          }
+        ],
+        "requested_harvest_resources": [
+          {
+            "min": 4523.923913529143,
+            "median": 5209.051043915562,
+            "max": 5721.2282094005495
+          },
+          {
+            "min": 4764.109925620258,
+            "median": 5314.139201304875,
+            "max": 6046.456763248891
+          },
+          {
+            "min": 4549.279180344194,
+            "median": 5150.839789919555,
+            "max": 5838.16512981616
+          },
+          {
+            "min": 4452.631146386266,
+            "median": 5041.321629128419,
+            "max": 5861.47935577482
+          }
+        ]
+      }
+    },
+    "sender-only-asymmetric": {
+      "intact-communication": {
+        "alive": {
+          "min": 248.0,
+          "median": 329.5,
+          "max": 413.0
+        },
+        "births_total": {
+          "min": 297.0,
+          "median": 353.5,
+          "max": 405.0
+        },
+        "deaths_total": {
+          "min": 248.0,
+          "median": 279.0,
+          "max": 305.0
+        },
+        "cumulative_births_per_initial": {
+          "min": 1.16015625,
+          "median": 1.380859375,
+          "max": 1.58203125
+        },
+        "living_descendants_per_initial": {
+          "min": 0.6328125,
+          "median": 0.9140625,
+          "max": 1.15625
+        },
+        "mean_generation": {
+          "min": 0.8636363636363636,
+          "median": 1.0045593545059317,
+          "max": 1.1113801452784504
+        },
+        "founder_alive_fraction": {
+          "min": 0.28329297820823246,
+          "median": 0.29066982390245233,
+          "max": 0.3467741935483871
+        },
+        "energy_mean": {
+          "min": 0.8926700187561613,
+          "median": 0.9493740981519999,
+          "max": 0.9878928950169185
+        },
+        "energy_sum": {
+          "min": 221.382164651528,
+          "median": 312.81900173518807,
+          "max": 407.9997656419873
+        },
+        "integrity_mean": {
+          "min": 0.957768217450188,
+          "median": 0.9634078086729692,
+          "max": 0.9638908997904964
+        },
+        "integrity_sum": {
+          "min": 237.52651792764664,
+          "median": 317.5473448038101,
+          "max": 397.82442712783813
+        },
+        "task_sender_energy_debit_total": {
+          "min": 1.6813201904296875,
+          "median": 1.6813201904296875,
+          "max": 1.6813201904296875
+        },
+        "task_receiver_integrity_damage_total": {
+          "min": 0.0,
+          "median": 0.0,
+          "max": 0.0
+        },
+        "harvested_resources": [
+          {
+            "min": 4317.5953805446625,
+            "median": 4898.311852305196,
+            "max": 5431.426706676371
+          },
+          {
+            "min": 4436.790087811649,
+            "median": 4936.651949137915,
+            "max": 5475.919871904422
+          },
+          {
+            "min": 4423.162601675838,
+            "median": 4899.79688307317,
+            "max": 5492.178308150731
+          },
+          {
+            "min": 4418.805003300309,
+            "median": 4974.241534133442,
+            "max": 5774.132876951247
+          }
+        ],
+        "requested_harvest_resources": [
+          {
+            "min": 4523.923913529143,
+            "median": 5209.051043915562,
+            "max": 5721.2282094005495
+          },
+          {
+            "min": 4764.109925620258,
+            "median": 5314.061644605361,
+            "max": 6046.456763248891
+          },
+          {
+            "min": 4549.279180344194,
+            "median": 5150.839789919555,
+            "max": 5838.16512981616
+          },
+          {
+            "min": 4452.631146386266,
+            "median": 5041.321629128419,
+            "max": 5861.47935577482
+          }
+        ]
+      },
+      "balanced-opposite-content-equal-cost": {
+        "alive": {
+          "min": 232.0,
+          "median": 294.5,
+          "max": 382.0
+        },
+        "births_total": {
+          "min": 298.0,
+          "median": 341.0,
+          "max": 401.0
+        },
+        "deaths_total": {
+          "min": 275.0,
+          "median": 303.0,
+          "max": 322.0
+        },
+        "cumulative_births_per_initial": {
+          "min": 1.1640625,
+          "median": 1.33203125,
+          "max": 1.56640625
+        },
+        "living_descendants_per_initial": {
+          "min": 0.625,
+          "median": 0.861328125,
+          "max": 1.12890625
+        },
+        "mean_generation": {
+          "min": 0.9006849315068494,
+          "median": 1.0499556973241182,
+          "max": 1.1361256544502618
+        },
+        "founder_alive_fraction": {
+          "min": 0.23859649122807017,
+          "median": 0.2507644753546393,
+          "max": 0.3103448275862069
+        },
+        "energy_mean": {
+          "min": 0.8819701370686807,
+          "median": 0.9569035247885491,
+          "max": 0.9750097459864788
+        },
+        "energy_sum": {
+          "min": 204.6170717999339,
+          "median": 279.346783882007,
+          "max": 372.4537229668349
+        },
+        "integrity_mean": {
+          "min": 0.9293681748917905,
+          "median": 0.9412865207079417,
+          "max": 0.9479515976550287
+        },
+        "integrity_sum": {
+          "min": 215.61341657489538,
+          "median": 276.8313164636493,
+          "max": 359.9936193972826
+        },
+        "task_sender_energy_debit_total": {
+          "min": 1.6613044738769531,
+          "median": 1.6813201904296875,
+          "max": 1.6813201904296875
+        },
+        "task_receiver_integrity_damage_total": {
+          "min": 62.25,
+          "median": 63.0,
+          "max": 63.0
+        },
+        "harvested_resources": [
+          {
+            "min": 4201.361777244136,
+            "median": 4675.503980611451,
+            "max": 5287.89120878838
+          },
+          {
+            "min": 4329.480464333668,
+            "median": 4708.128398252185,
+            "max": 5361.1241737557575
+          },
+          {
+            "min": 4304.5918929204345,
+            "median": 4698.157516084146,
+            "max": 5372.885568799451
+          },
+          {
+            "min": 4301.410851532593,
+            "median": 4707.494775595143,
+            "max": 5625.439480515197
+          }
+        ],
+        "requested_harvest_resources": [
+          {
+            "min": 4411.1314586140215,
+            "median": 4942.775357273407,
+            "max": 5528.157993622124
+          },
+          {
+            "min": 4609.975765505806,
+            "median": 5059.837664598599,
+            "max": 5956.950230749324
+          },
+          {
+            "min": 4456.629894929007,
+            "median": 4941.307904681191,
+            "max": 5684.996858118102
+          },
+          {
+            "min": 4322.123201036826,
+            "median": 4757.581632444635,
+            "max": 5689.9850346613675
+          }
+        ]
+      },
+      "zero-content-equal-cost": {
+        "alive": {
+          "min": 228.0,
+          "median": 308.5,
+          "max": 404.0
+        },
+        "births_total": {
+          "min": 289.0,
+          "median": 342.0,
+          "max": 409.0
+        },
+        "deaths_total": {
+          "min": 261.0,
+          "median": 287.0,
+          "max": 317.0
+        },
+        "cumulative_births_per_initial": {
+          "min": 1.12890625,
+          "median": 1.3359375,
+          "max": 1.59765625
+        },
+        "living_descendants_per_initial": {
+          "min": 0.578125,
+          "median": 0.873046875,
+          "max": 1.1640625
+        },
+        "mean_generation": {
+          "min": 0.8552631578947368,
+          "median": 0.9982457736795276,
+          "max": 1.1485148514851484
+        },
+        "founder_alive_fraction": {
+          "min": 0.2623762376237624,
+          "median": 0.2829561999514681,
+          "max": 0.3508771929824561
+        },
+        "energy_mean": {
+          "min": 0.938154416373716,
+          "median": 0.9533263317412666,
+          "max": 1.0003512260275846
+        },
+        "energy_sum": {
+          "min": 214.3027623295784,
+          "median": 292.0624199323356,
+          "max": 404.1418953151442
+        },
+        "integrity_mean": {
+          "min": 0.9411577484646781,
+          "median": 0.9502903263526485,
+          "max": 0.9534013022917627
+        },
+        "integrity_sum": {
+          "min": 215.0465314090252,
+          "median": 292.51325811073184,
+          "max": 385.17412612587214
+        },
+        "task_sender_energy_debit_total": {
+          "min": 1.6613044738769531,
+          "median": 1.6813201904296875,
+          "max": 1.6813201904296875
+        },
+        "task_receiver_integrity_damage_total": {
+          "min": 30.75,
+          "median": 31.5,
+          "max": 31.5
+        },
+        "harvested_resources": [
+          {
+            "min": 4223.49704161752,
+            "median": 4781.770619928371,
+            "max": 5439.337933158502
+          },
+          {
+            "min": 4354.776142444462,
+            "median": 4870.605532442685,
+            "max": 5454.83866413217
+          },
+          {
+            "min": 4367.4170577879995,
+            "median": 4798.059433666058,
+            "max": 5497.572693090886
+          },
+          {
+            "min": 4319.43797271885,
+            "median": 4851.390256072395,
+            "max": 5742.446144940332
+          }
+        ],
+        "requested_harvest_resources": [
+          {
+            "min": 4453.555756604299,
+            "median": 5103.849870966747,
+            "max": 5665.744045276195
+          },
+          {
+            "min": 4690.096795512363,
+            "median": 5238.411003367044,
+            "max": 6082.353699063882
+          },
+          {
+            "min": 4492.485364366323,
+            "median": 5044.034998643212,
+            "max": 5853.654006049037
+          },
+          {
+            "min": 4357.870415428653,
+            "median": 4908.441233440302,
+            "max": 5834.433917464688
+          }
+        ]
+      },
+      "transport-cut-equal-sender-cost": {
+        "alive": {
+          "min": 228.0,
+          "median": 308.5,
+          "max": 404.0
+        },
+        "births_total": {
+          "min": 289.0,
+          "median": 342.0,
+          "max": 409.0
+        },
+        "deaths_total": {
+          "min": 261.0,
+          "median": 287.0,
+          "max": 317.0
+        },
+        "cumulative_births_per_initial": {
+          "min": 1.12890625,
+          "median": 1.3359375,
+          "max": 1.59765625
+        },
+        "living_descendants_per_initial": {
+          "min": 0.578125,
+          "median": 0.873046875,
+          "max": 1.1640625
+        },
+        "mean_generation": {
+          "min": 0.8552631578947368,
+          "median": 0.9982457736795276,
+          "max": 1.1485148514851484
+        },
+        "founder_alive_fraction": {
+          "min": 0.2623762376237624,
+          "median": 0.2829561999514681,
+          "max": 0.3508771929824561
+        },
+        "energy_mean": {
+          "min": 0.938154416373716,
+          "median": 0.9533263317412666,
+          "max": 1.0003512260275846
+        },
+        "energy_sum": {
+          "min": 214.3027623295784,
+          "median": 292.0624199323356,
+          "max": 404.1418953151442
+        },
+        "integrity_mean": {
+          "min": 0.9411577484646781,
+          "median": 0.9502903263526485,
+          "max": 0.9534013022917627
+        },
+        "integrity_sum": {
+          "min": 215.0465314090252,
+          "median": 292.51325811073184,
+          "max": 385.17412612587214
+        },
+        "task_sender_energy_debit_total": {
+          "min": 1.6613044738769531,
+          "median": 1.6813201904296875,
+          "max": 1.6813201904296875
+        },
+        "task_receiver_integrity_damage_total": {
+          "min": 30.75,
+          "median": 31.5,
+          "max": 31.5
+        },
+        "harvested_resources": [
+          {
+            "min": 4223.49704161752,
+            "median": 4781.770619928371,
+            "max": 5439.337933158502
+          },
+          {
+            "min": 4354.776142444462,
+            "median": 4870.605532442685,
+            "max": 5454.83866413217
+          },
+          {
+            "min": 4367.4170577879995,
+            "median": 4798.059433666058,
+            "max": 5497.572693090886
+          },
+          {
+            "min": 4319.43797271885,
+            "median": 4851.390256072395,
+            "max": 5742.446144940332
+          }
+        ],
+        "requested_harvest_resources": [
+          {
+            "min": 4453.555756604299,
+            "median": 5103.849870966747,
+            "max": 5665.744045276195
+          },
+          {
+            "min": 4690.096795512363,
+            "median": 5238.411003367044,
+            "max": 6082.353699063882
+          },
+          {
+            "min": 4492.485364366323,
+            "median": 5044.034998643212,
+            "max": 5853.654006049037
+          },
+          {
+            "min": 4357.870415428653,
+            "median": 4908.441233440302,
+            "max": 5834.433917464688
+          }
+        ]
+      },
+      "receiver-cut-equal-sender-transport": {
+        "alive": {
+          "min": 228.0,
+          "median": 308.5,
+          "max": 404.0
+        },
+        "births_total": {
+          "min": 289.0,
+          "median": 342.0,
+          "max": 409.0
+        },
+        "deaths_total": {
+          "min": 261.0,
+          "median": 287.0,
+          "max": 317.0
+        },
+        "cumulative_births_per_initial": {
+          "min": 1.12890625,
+          "median": 1.3359375,
+          "max": 1.59765625
+        },
+        "living_descendants_per_initial": {
+          "min": 0.578125,
+          "median": 0.873046875,
+          "max": 1.1640625
+        },
+        "mean_generation": {
+          "min": 0.8552631578947368,
+          "median": 0.9982457736795276,
+          "max": 1.1485148514851484
+        },
+        "founder_alive_fraction": {
+          "min": 0.2623762376237624,
+          "median": 0.2829561999514681,
+          "max": 0.3508771929824561
+        },
+        "energy_mean": {
+          "min": 0.938154416373716,
+          "median": 0.9533263317412666,
+          "max": 1.0003512260275846
+        },
+        "energy_sum": {
+          "min": 214.3027623295784,
+          "median": 292.0624199323356,
+          "max": 404.1418953151442
+        },
+        "integrity_mean": {
+          "min": 0.9411577484646781,
+          "median": 0.9502903263526485,
+          "max": 0.9534013022917627
+        },
+        "integrity_sum": {
+          "min": 215.0465314090252,
+          "median": 292.51325811073184,
+          "max": 385.17412612587214
+        },
+        "task_sender_energy_debit_total": {
+          "min": 1.6613044738769531,
+          "median": 1.6813201904296875,
+          "max": 1.6813201904296875
+        },
+        "task_receiver_integrity_damage_total": {
+          "min": 30.75,
+          "median": 31.5,
+          "max": 31.5
+        },
+        "harvested_resources": [
+          {
+            "min": 4223.49704161752,
+            "median": 4781.770619928371,
+            "max": 5439.337933158502
+          },
+          {
+            "min": 4354.776142444462,
+            "median": 4870.605532442685,
+            "max": 5454.83866413217
+          },
+          {
+            "min": 4367.4170577879995,
+            "median": 4798.059433666058,
+            "max": 5497.572693090886
+          },
+          {
+            "min": 4319.43797271885,
+            "median": 4851.390256072395,
+            "max": 5742.446144940332
+          }
+        ],
+        "requested_harvest_resources": [
+          {
+            "min": 4453.555756604299,
+            "median": 5103.849870966747,
+            "max": 5665.744045276195
+          },
+          {
+            "min": 4690.096795512363,
+            "median": 5238.411003367044,
+            "max": 6082.353699063882
+          },
+          {
+            "min": 4492.485364366323,
+            "median": 5044.034998643212,
+            "max": 5853.654006049037
+          },
+          {
+            "min": 4357.870415428653,
+            "median": 4908.441233440302,
+            "max": 5834.433917464688
+          }
+        ]
+      },
+      "no-direct-communication-no-projection-cost": {
+        "alive": {
+          "min": 228.0,
+          "median": 308.5,
+          "max": 404.0
+        },
+        "births_total": {
+          "min": 289.0,
+          "median": 342.0,
+          "max": 409.0
+        },
+        "deaths_total": {
+          "min": 261.0,
+          "median": 287.0,
+          "max": 317.0
+        },
+        "cumulative_births_per_initial": {
+          "min": 1.12890625,
+          "median": 1.3359375,
+          "max": 1.59765625
+        },
+        "living_descendants_per_initial": {
+          "min": 0.578125,
+          "median": 0.873046875,
+          "max": 1.1640625
+        },
+        "mean_generation": {
+          "min": 0.8552631578947368,
+          "median": 0.9982457736795276,
+          "max": 1.1485148514851484
+        },
+        "founder_alive_fraction": {
+          "min": 0.2623762376237624,
+          "median": 0.2829561999514681,
+          "max": 0.3508771929824561
+        },
+        "energy_mean": {
+          "min": 0.9381569373445251,
+          "median": 0.9533288677094487,
+          "max": 1.0003537966991949
+        },
+        "energy_sum": {
+          "min": 214.30367481708527,
+          "median": 292.06316692754626,
+          "max": 404.1429338664748
+        },
+        "integrity_mean": {
+          "min": 0.9411577484646781,
+          "median": 0.9502903263526485,
+          "max": 0.9534013022917627
+        },
+        "integrity_sum": {
+          "min": 215.0465314090252,
+          "median": 292.51325811073184,
+          "max": 385.17412612587214
+        },
+        "task_sender_energy_debit_total": {
+          "min": 1.6599984169006348,
+          "median": 1.6799983978271484,
+          "max": 1.6799983978271484
+        },
+        "task_receiver_integrity_damage_total": {
+          "min": 30.75,
+          "median": 31.5,
+          "max": 31.5
+        },
+        "harvested_resources": [
+          {
+            "min": 4223.49704161752,
+            "median": 4781.770619928371,
+            "max": 5439.337933158502
+          },
+          {
+            "min": 4354.776142444462,
+            "median": 4870.605532442685,
+            "max": 5454.83866413217
+          },
+          {
+            "min": 4367.4170577879995,
+            "median": 4798.059433666058,
+            "max": 5497.572693090886
+          },
+          {
+            "min": 4319.43797271885,
+            "median": 4851.390256072395,
+            "max": 5742.446144940332
+          }
+        ],
+        "requested_harvest_resources": [
+          {
+            "min": 4453.555756604299,
+            "median": 5103.849870966747,
+            "max": 5665.744045276195
+          },
+          {
+            "min": 4690.096795512363,
+            "median": 5238.411003367044,
+            "max": 6082.353699063882
+          },
+          {
+            "min": 4492.485364366323,
+            "median": 5044.034998643212,
+            "max": 5853.654006049037
+          },
+          {
+            "min": 4357.870415428653,
+            "median": 4908.441233440302,
+            "max": 5834.433917464688
+          }
+        ]
+      }
+    }
+  },
+  "study_contract": {
+    "passed": true,
+    "fixed_C4b_protocol_only_scientific_instrument": true,
+    "sender_receiver_roles_study_only": true,
+    "task_resource_bundle_injected": false,
+    "single_resource_feedback_used": false,
+    "entity_or_lineage_feedback_used": false,
+    "communication_evolved_or_learned_in_study": false,
+    "scalar_composite_score_used": false
+  },
+  "authorized_claims": [
+    "the qualified C4b causal communication instrument can be embedded into a real 256-founder birth/death turnover world while preserving preregistered paired support, sender physical debit and receiver task-consequence accounting",
+    "under the fixed scientific-instrument protocol, asymmetric receivers retain the C4b communication-dependent action effect while reactive receivers remain correct without depending on communication content",
+    "registered receiver task integrity damage is lower for intact communication than zero-content, transport-cut and no-direct controls on every qualified source"
+  ],
+  "forbidden_claims": [
+    "the fixed C4b carrier protocol is an evolved or learned language",
+    "sender/receiver roles evolved or are inherited",
+    "communication improved general fitness or was naturally selected",
+    "demographic or resource differences are a scalar communication value",
+    "structured sensory ingress or ST-0 is implemented",
+    "object reference, syntax or compositional language is qualified"
+  ],
+  "ecological_communication_bridge_qualified": true,
+  "evolved_communication_claim_authorized": false,
+  "fitness_or_natural_selection_claim_authorized": false,
+  "language_claim_authorized": false,
+  "next_stage": "If independently replicated or otherwise preregistered, separate fixed-instrument ecological consequence from evolution of sender/receiver signaling behavior; do not treat C5 as evolved communication.",
+  "assessment_sha256": "b7927fdcba26f9cd850604139b0d958fc94419a65ef3bec7853ee68c88d37d71"
+}

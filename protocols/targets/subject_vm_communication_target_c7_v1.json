@@ -1,0 +1,87 @@
+{
+  "schema": "se-subject-vm-communication-target-c7-target-v1",
+  "project_version": "0.193.0",
+  "status": "preregistered-short-mechanism-qualification",
+  "seed_panel": [
+    15401,
+    15402,
+    15403,
+    15404,
+    15405,
+    15406
+  ],
+  "base_config": "configs/mvp_short_subject_vm_thought_event_t8_chain_dynamics.json",
+  "base_config_file_sha256": "1ff687d96bffedef865e6ab7d7f6ccad82929c20f8d224d8018befac7a21e95b",
+  "dependencies": {
+    "c5r_decision": {
+      "path": "protocols/decisions/subject_vm_communication_ecological_c5_replication_v1.json",
+      "file_sha256": "cd4f9dd4148db44c90277e2ed3378672ccfe540d6091b90cb0c0b39ac4ac95af",
+      "identity_key": "decision_sha256",
+      "identity": "fcef846490e158121351722742d6ef16703172e19a9fd2f1c1182d055000b090",
+      "replication_qualified": true
+    },
+    "c6b_decision": {
+      "path": "protocols/decisions/subject_vm_communication_role_neutral_c6b_v1.json",
+      "file_sha256": "0398fa389f1d0b80682683fe909c2a5a168d5ce523f4d29b2c8135fbfd37f266",
+      "identity_key": "decision_sha256",
+      "identity": "d1e004978ac6b6919045e8eb24abfacbb08d5a06bf4db072b732c689577a03b0"
+    }
+  },
+  "candidate_contract": {
+    "partner_samples": 4,
+    "candidate_discovery_changed": false,
+    "candidate_roles_or_classes_exposed": false,
+    "only_sampled_slot_indices_are_projected": true
+  },
+  "target_projection_contract": {
+    "schema": "bounded-role-neutral-partner-slot-v1",
+    "target_width": 4,
+    "score_clip": 4.0,
+    "max_active_paths": 1,
+    "evolution_schema": "bounded-heritable-signal-target-projection-v1",
+    "mutation_probability": 1.0,
+    "port_mutation_probability": 1.0,
+    "gate_mutation_probability": 1.0,
+    "gate_mutation_std": 0.25,
+    "gate_bounds": [
+      -2.0,
+      2.0
+    ],
+    "physical_cost_schema": "signal-target-projection-physical-energy-v1",
+    "active_path_cost_units": 1,
+    "energy_per_cost_unit": 7.8125e-06,
+    "cost_depends_on_receiver_identity": false,
+    "cost_depends_on_outcome": false
+  },
+  "runtime_contract": {
+    "signal_action_emission_schema": "role-neutral-direct-only-v1",
+    "direct_message_ingress_schema": "subject-vm-role-neutral-carrier-v1",
+    "signal_target_selection_schema": "subject-vm-target-projection-v1",
+    "carrier_projection_changed": false,
+    "carrier_value": 2.0,
+    "subject_vm_input_port_schema_changed": false
+  },
+  "qualification_gates": {
+    "all_six_seeds_required": true,
+    "selected_slot_exact": true,
+    "physical_receiver_uses_selected_target": true,
+    "fixed_first_path_overridden_when_requested": true,
+    "candidate_identity_replacement_preserves_slot_choice": true,
+    "target_projection_inherited_and_boundedly_mutable": true,
+    "physical_energy_reconstructed": true,
+    "public_semantic_side_channel_absent": true
+  },
+  "forbidden": {
+    "change_partner_candidate_discovery": true,
+    "semantic_receiver_roles": true,
+    "communication_reward_or_value": true,
+    "resource_or_lineage_feedback": true,
+    "claim_evolved_communication_before_ecological_selection_study": true,
+    "claim_language": true,
+    "implement_st0_or_structured_ingress": true,
+    "claim_gpu_subject_vm_action_path": true
+  },
+  "large_or_long_run_required": false,
+  "evolved_communication_ecological_experiment_authorized_before_result": false,
+  "registry_sha256": "47b4eb0830d03bee6c2ad7753492ff8ca2d63495332be567e0aa05df3c583c8b"
+}
