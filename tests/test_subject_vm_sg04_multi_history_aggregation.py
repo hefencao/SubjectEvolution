@@ -68,7 +68,7 @@ def test_decision_and_epoch_freeze_runtime_block() -> None:
     assert decision["runtime_multi_history_authorized"] is False
     epoch = _json("protocols/epochs/subject_graph_vm_v1.json")
     assert epoch["status"] == (
-        "thought-chain-p4c-qualified-1920-local-sharded-formal-run-pending"
+        "thought-chain-support-scale-qualified-independent-replication-local-run-pending"
     )
     contract = epoch["subject_vm_sg04_multi_history_aggregation_contract"]
     assert contract["runtime_physical_cost_debit_present"] is True

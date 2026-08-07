@@ -1,7 +1,7 @@
 {
   "schema": "se-subject-graph-vm-contract-v1",
   "contract_id": "partitioned-subject-graph-vm-v1",
-  "status": "thought-chain-p4c-qualified-1920-local-sharded-formal-run-pending",
+  "status": "thought-chain-support-scale-qualified-independent-replication-local-run-pending",
   "project_version": "0.193.0",
   "principle": "The runtime may prescribe a general cognitive architecture and causal phase order, but must not prescribe concrete cognitive contents, subjective valence, social concepts or role conclusions.",
   "graph_model": {
@@ -82,7 +82,7 @@
     "d1x_d1y": "rejected-as-primary-subject-model-retained-as-fixed-cognition-baseline",
     "trust_group_graph": "legacy-observational-structure-not-subject-vm"
   },
-  "current_stage": "thought-chain-p4c-qualified-1920-local-sharded-formal-run-pending",
+  "current_stage": "thought-chain-support-scale-qualified-independent-replication-local-run-pending",
   "stage_2_contract": {
     "decision_file": "protocols/decisions/subject_graph_vm_activation_v1.json",
     "input_port_schema": "objective-entity-input-ports-v1",
@@ -1019,9 +1019,9 @@
     "next_project_boundary": "evolve-subject-unified-thought-event-chain-substrate"
   },
   "thought_event_language_design_contract": {
-    "status": "thought-chain-p4c-qualified-1920-local-sharded-formal-run-pending",
+    "status": "thought-chain-support-scale-qualified-independent-replication-local-run-pending",
     "authoritative_document": "docs/THOUGHT_EVENT_LANGUAGE_COGNITION.md",
-    "next_implementation_stage": "LOCAL-RUN-1920-THOUGHT-CHAIN-FORMAL-FACTORIAL",
+    "next_implementation_stage": "MAIN-EXP-independent-256-founder-replication-local-run",
     "single_thought_representation": true,
     "short_and_long_memory_differ_only_by_lifecycle_index_cost": true,
     "rethink_action_authorized": false,
@@ -1389,7 +1389,7 @@
     "multi_step_delayed_chain_to_action_qualified": true,
     "temporal_contingency_environment_qualified": true,
     "communication_interface_signal_event_mapping_qualified": false,
-    "long_horizon_thought_chain_effectiveness_authorized": true,
+    "long_horizon_thought_chain_effectiveness_authorized": false,
     "thought_chain_delayed_action_prerequisite_completed": true,
     "thought_chain_delayed_action_prerequisite_qualified": true,
     "temporal_contingency_environment_prerequisite_completed": true,
@@ -1402,8 +1402,12 @@
     "long_horizon_1920_formal_registry_sha256": "862861d5edddbdd03e381427763c220a3c5e3a32fabb976004815ae55a8febf8",
     "long_horizon_1920_local_sharded_runner_available": true,
     "long_horizon_1920_formal_shard_count": 60,
-    "long_horizon_1920_formal_result_available": false,
-    "long_horizon_1920_effectiveness_qualified": false
+    "long_horizon_1920_formal_result_available": true,
+    "long_horizon_1920_effectiveness_qualified": false,
+    "long_horizon_formal_128_result_available": true,
+    "long_horizon_formal_128_effectiveness_qualified": false,
+    "support_scale_256_qualified": true,
+    "independent_replication_result_available": false
   },
   "thought_event_t1_contract": {
     "decision_protocol": "protocols/decisions/subject_vm_thought_event_t1_v1.json",
@@ -2607,6 +2611,45 @@
     "formal_run_authorized": true,
     "formal_shard_count": 60,
     "resume_checkpoint_interval_ticks": 480,
+    "formal_result_available": true,
+    "effectiveness_qualified": false,
+    "communication_panel_authorized": false,
+    "formal_128_study_sha256": "4dc3efe38420db85b8a61010feb12df9f2de840408d015d074e7f28b3904e5e2",
+    "formal_128_assessment_sha256": "e7bffb1cc87647278a4ed93d4cf88985ce10171cda88e0ba8244c409f1a46ae2",
+    "formal_128_status": "long-horizon-ordered-thought-chain-effectiveness-not-qualified",
+    "formal_128_minimum_common_support": 6
+  },
+  "subject_vm_thought_chain_support_scale_contract": {
+    "decision_protocol": "protocols/decisions/subject_vm_thought_chain_support_scale_256_v1.json",
+    "formal_assessment_fixture": "tests/fixtures/subject_vm_thought_chain_support_scale_256_v1.json",
+    "study_sha256": "d8154d3ccddcacbd90eee614b290f4e4c761959875da696e005f96369cde5638",
+    "assessment_sha256": "d8a9c3e9993ed846e9295d7c6c8c43cbc3ce3aa2548ed60758e9c746315840c5",
+    "status": "qualified-256-founder-reservoir-support-scale",
+    "initial_population": 256,
+    "reservoir_partition": "16x16",
+    "minimum_common_support_observed": 12,
+    "frozen_support_floor": 8,
+    "all_original_non_support_gates_passed": true,
+    "historical_128_result_reclassified": false,
+    "independent_replication_authorized": true,
+    "long_horizon_effectiveness_qualified": false
+  },
+  "subject_vm_thought_chain_independent_replication_contract": {
+    "registry": "protocols/targets/subject_vm_thought_chain_independent_replication_256_v1.json",
+    "registry_sha256": "6f2b019ba60937158827139aac80d055b0bf347e1c3a529964b6d0e724a23489",
+    "source_panel": [
+      14301,
+      14302,
+      14303,
+      14304,
+      14305,
+      14306
+    ],
+    "initial_population": 256,
+    "reservoir_partition": "16x16",
+    "formal_shard_count": 60,
+    "resume_checkpoint_interval_ticks": 480,
+    "scale_repair_observations_used_for_pass_fail": false,
     "formal_result_available": false,
     "effectiveness_qualified": false,
     "communication_panel_authorized": false

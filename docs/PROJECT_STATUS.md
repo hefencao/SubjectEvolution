@@ -2,11 +2,11 @@
 版本：**0.193.0**
 ## 当前迭代身份
 - 当前 main 版本：**`0.193.0`**
-- 进度类型：**`[ENGINEERING]` 1920-tick thought-chain local sharded execution**
-- Git 标题：**`[ENGINEERING] subject-vm: add resumable local long-horizon runner`**
-- 集成处置：**`PROMOTE`**（可恢复的60分片本地执行、组装、评估与轻量结果回收工具；不晋升1920-tick科学结论）
-- 验证等级：**`INTEGRATION`**；本轮只做96-tick烟雾与断点工程验证，不在此环境整面板运行、也不执行`FULL/RELEASE`
-- 当前边界：**P1～P3与独立P4c生态因果有效性已资格；1920-tick正式面板已授权并具备本地60分片/480-tick续跑链，但正式结果尚不存在。C1仍只阻塞communication扩展**
+- 进度类型：**`[MAIN-EXP]` 256-founder support scale qualification and independent replication handoff**
+- Git 标题：**`[ENGINEERING] subject-vm: add independent 256-founder replication workflow`**
+- 集成处置：**`PROMOTE`**（256-founder支持规模正式证据、独立新seed本地执行与assessment工具；不把paired scale repair提升为独立复现）
+- 验证等级：**`INTEGRATION`**；只运行96-tick smoke与合成面板测试，不在此环境运行新的60×1920面板
+- 当前边界：**历史128-founder结果因support最低6<8保持不通过；paired 256-founder规模修复support最低12并通过全部原门，只授权`14301～14306`独立复现。C1仍只阻塞communication扩展**
 
 ## 类型化任务进度树
 
@@ -52,7 +52,9 @@ SubjectEvolution
 │   ├── [DONE-PREREQUISITE] P2 4/6/8-tick delayed chain-to-action；ordinary memory/node-state bypass已消融
 │   ├── [DONE-PREREQUISITE] P3 matched reactive/delayed temporal-contingency environment
 │   ├── [DONE-PREREQUISITE] P4c 480-tick生态因果有效性；独立6-source panel资格
-│   ├── [LOCAL-RUN-PENDING] 1920-tick正式主面板；60 canonical shards、每480 tick可续跑
+│   ├── [DONE-NOT-QUALIFIED] 128-founder 1920面板；机制门通过但共同support最低6<8
+│   ├── [DONE-SCALE] paired 256-founder / 16×16规模修复；support最低12，仅资格化底物
+│   ├── [LOCAL-RUN-PENDING] 新seed `14301～14306` 256-founder独立复现；60 canonical shards
 │   └── [BLOCKED-DIMENSION] communication interface / SignalEvent mapping；只阻塞communication panel
 ├── [ENGINEERING] 运行时、工具、测试与打包
 │   ├── [DONE] 完整 masked action probability 的 study-only 只读重建
@@ -67,13 +69,11 @@ SubjectEvolution
     ├── [DONE] T29 方向特异性失败与当前 donor route 关闭
     └── [DONE] HOLD/PROMOTE/ARCHIVE、延迟挑拣与 main 晋升门
 ```
-
 ## 探索与 main 晋升边界
 
 后续 `[PARAM-EXP]` 和 `[BRANCH-EXP]` 默认使用 `HOLD`：允许在分支上连续提交、冻结项目外证据并生成 exploration snapshot，但不改 main 版本、不写 CHANGELOG、不整体 merge，也不自动执行全量测试。没有重要证据、复用工具、正式默认参数或真实修复时，分支记录为 `HOLD/ARCHIVE`。
 
 需要晋升时，从 main 新建 `promote/<scope>`，只挑拣或重新实现被接受的提交，再按最终影响选择 `SCOPED/INTEGRATION/FULL/RELEASE`。main 提交按被接受的机制或证据组织，不按每轮参数探索组织。
-
 ## SG-04 one-proposal multi-history aggregation 冻结边界
 本轮复用 SG-04 四 source、20 target 的 read-only trace，注册 top-1、duplicate-primary、zero-contrast-secondary、equal-fact mean 与 equal-proposal mean。两个控制和当前 runtime equal-fact 语义均 20/20 精确重建。
 

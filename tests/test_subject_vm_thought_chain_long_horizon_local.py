@@ -8,6 +8,9 @@ from se.analysis.subject_vm_thought_chain_long_horizon_effectiveness import asse
 from se.analysis.subject_vm_thought_chain_support_scale_adequacy import (
     assess as assess_support_scale,
 )
+from se.analysis.subject_vm_thought_chain_independent_replication import (
+    assess as assess_independent_replication,
+)
 from se.experiments.subject_vm_short_paired_study import _canonical_sha256
 from se.experiments.subject_vm_thought_chain_long_horizon_effectiveness import (
     BRANCH_SCHEMA,
@@ -21,6 +24,8 @@ from se.experiments.subject_vm_thought_chain_long_horizon_effectiveness import (
 ROOT = Path(__file__).resolve().parents[1]
 REGISTRY = ROOT / "protocols/targets/subject_vm_thought_chain_long_horizon_effectiveness_v2.json"
 SCALE_REGISTRY = ROOT / "protocols/targets/subject_vm_thought_chain_support_scale_256_v1.json"
+REPLICATION_REGISTRY = ROOT / "protocols/targets/subject_vm_thought_chain_independent_replication_256_v1.json"
+SCALE_FIXTURE = ROOT / "tests/fixtures/subject_vm_thought_chain_support_scale_256_v1.json"
 P4C_FIXTURE = ROOT / "tests/fixtures/subject_vm_thought_chain_ecological_causal_validity_pilot_v1.json"
 FORMAL_128_FIXTURE = ROOT / "tests/fixtures/subject_vm_thought_chain_long_horizon_effectiveness_v2.json"
 
@@ -293,7 +298,8 @@ def test_local_execution_decision_and_epoch_do_not_claim_a_formal_result() -> No
         (ROOT / "protocols/epochs/subject_graph_vm_v1.json").read_text(encoding="utf-8")
     )
     contract = epoch["subject_vm_thought_chain_long_horizon_execution_contract"]
-    assert contract["formal_result_available"] is False
+    assert contract["formal_result_available"] is True
+    assert contract["formal_128_status"] == "long-horizon-ordered-thought-chain-effectiveness-not-qualified"
     assert contract["effectiveness_qualified"] is False
     assert contract["communication_panel_authorized"] is False
 
@@ -304,8 +310,8 @@ def test_governance_requires_canonical_local_long_run_handoff() -> None:
     assert "大规模长 tick 正式面板可以交由操作员本地运行" in agents
     assert "canonical status/assemble" in agents
     status = (ROOT / "docs/PROJECT_STATUS.md").read_text(encoding="utf-8")
-    assert "1920-tick正式面板已授权" in status
-    assert "正式结果尚不存在" in status
+    assert "历史128-founder结果因support最低6<8保持不通过" in status
+    assert "独立复现" in status
 
 
 def test_returned_128_founder_result_is_canonical_and_fails_only_support() -> None:
@@ -371,3 +377,61 @@ def test_synthetic_256_founder_panel_qualifies_support_scale_not_effectiveness(t
     assert result["independent_replication_authorized"] is True
     assert result["long_horizon_effectiveness_claim_authorized"] is False
     assert result["baseline_128"]["formal_result_reclassified"] is False
+
+
+def test_independent_replication_registry_uses_disjoint_new_seed_panel() -> None:
+    scale = load_registry(SCALE_REGISTRY)
+    replication = load_registry(REPLICATION_REGISTRY)
+    assert replication["source_panel"] == [14301, 14302, 14303, 14304, 14305, 14306]
+    assert set(replication["source_panel"]).isdisjoint(scale["source_panel"])
+    assert replication["shared_source_contract"]["initial_population"] == 256
+    assert replication["shared_source_contract"]["reservoir_count"] == 16
+    assert replication["shared_source_contract"]["lineages_per_reservoir"] == 16
+    assert replication["formal_panel"] == scale["formal_panel"]
+    assert replication["scale_repair_panel_used_for_replication_pass_fail"] is False
+    assert replication["long_horizon_effectiveness_claim_authorized_before_replication"] is False
+
+
+def test_prepare_replication_source_uses_256_founders_and_new_seed(tmp_path: Path) -> None:
+    record = prepare_source(REPLICATION_REGISTRY, tmp_path / "analysis", 14301)
+    assert record["seed"] == 14301
+    assert record["initial_alive"] == 256
+    assert len(record["reservoirs"]) == 16
+    assert all(len(item["lineage_ids"]) == 16 for item in record["reservoirs"])
+    flattened = [value for item in record["reservoirs"] for value in item["lineage_ids"]]
+    assert len(flattened) == 256
+    assert len(set(flattened)) == 256
+
+
+def test_synthetic_new_seed_panel_qualifies_independent_replication(tmp_path: Path) -> None:
+    registry = load_registry(REPLICATION_REGISTRY)
+    study = _study(registry)
+    path = tmp_path / "study.json"
+    path.write_text(json.dumps(study), encoding="utf-8")
+    result = assess_independent_replication(
+        path, REPLICATION_REGISTRY, SCALE_FIXTURE
+    )
+    assert result["passed"] is True
+    assert result["status"] == (
+        "qualified-independent-256-founder-long-horizon-thought-chain-replication"
+    )
+    assert result["replication_identity"]["seed_panels_disjoint"] is True
+    assert result["replication_identity"]["source_population_exact"] is True
+    assert result["replication_identity"]["reservoir_partition_exact"] is True
+    assert result["long_horizon_thought_chain_effectiveness_claim_authorized"] is True
+    assert result["demographic_benefit_claim_authorized"] is False
+    assert result["communication_panel_authorized"] is False
+
+
+def test_scale_decision_is_canonical_and_authorizes_only_replication() -> None:
+    decision = json.loads(
+        (ROOT / "protocols/decisions/subject_vm_thought_chain_support_scale_256_v1.json").read_text(encoding="utf-8")
+    )
+    recorded = decision["decision_sha256"]
+    unsigned = dict(decision)
+    unsigned.pop("decision_sha256")
+    assert recorded == _canonical_sha256(unsigned)
+    assert decision["status"] == "qualified-256-founder-reservoir-support-scale"
+    assert decision["independent_replication_authorized"] is True
+    assert decision["long_horizon_effectiveness_claim_authorized"] is False
+    assert decision["baseline_128_reclassified"] is False

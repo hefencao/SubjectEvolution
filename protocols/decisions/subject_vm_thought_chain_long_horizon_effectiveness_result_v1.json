@@ -1,0 +1,47 @@
+{
+  "schema": "se-subject-vm-thought-chain-long-horizon-effectiveness-result-decision-v1",
+  "project_version": "0.193.0",
+  "task_title": "[MAIN-EXP] subject-vm: assess 1920-tick ordered thought-chain effectiveness",
+  "formal_registry": "protocols/targets/subject_vm_thought_chain_long_horizon_effectiveness_v2.json",
+  "formal_registry_sha256": "862861d5edddbdd03e381427763c220a3c5e3a32fabb976004815ae55a8febf8",
+  "study_sha256": "4dc3efe38420db85b8a61010feb12df9f2de840408d015d074e7f28b3904e5e2",
+  "assessment_sha256": "e7bffb1cc87647278a4ed93d4cf88985ce10171cda88e0ba8244c409f1a46ae2",
+  "formal_assessment_fixture": "tests/fixtures/subject_vm_thought_chain_long_horizon_effectiveness_v2.json",
+  "status": "long-horizon-ordered-thought-chain-effectiveness-not-qualified",
+  "passed": false,
+  "failure_boundary": {
+    "only_failed_gate": "every-episode common founder-reservoir support",
+    "required_floor": 8,
+    "observed_minimum": 6,
+    "first_failed_source": 14203,
+    "first_failed_task_index": 16,
+    "first_failed_relative_tick": 1152
+  },
+  "qualified_subcontracts": {
+    "all_four_mechanism_blocks": true,
+    "reactive_validity": "30/30",
+    "delayed_continuation": "30/30",
+    "thought_cost_contract": true,
+    "environment_contract": true,
+    "registered_integrity_consequence": true
+  },
+  "population_provenance": {
+    "ecological_source_initial_entities": 128,
+    "ecological_source_max_entities": 2048,
+    "observed_final_alive_range": [
+      2043,
+      2048
+    ],
+    "task_template_world_initial_entities": 32,
+    "task_template_world_field_used_for_ecological_source": false,
+    "task_subject_count": 16
+  },
+  "scientific_interpretation": {
+    "ordered_chain_mechanism_repeated_across_all_four_blocks": true,
+    "formal_long_horizon_effectiveness_qualified": false,
+    "support_scale_adequacy_unresolved": true,
+    "posthoc_support_floor_reduction_forbidden": true
+  },
+  "next_boundary": "Run a preregistered 256-founder, 16x16 reservoir scale-repair panel with the original six seeds, task schedule, support floor, hazards, costs and ecological environment unchanged. A pass qualifies only the support substrate and requires independent replication before a long-horizon effectiveness claim.",
+  "decision_sha256": "91901b4e1d20489f55ccf653fcb64351622aa3a1ca7864a0cbd136eedc91cd94"
+}
