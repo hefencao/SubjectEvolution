@@ -1,0 +1,1196 @@
+{
+  "schema": "se-subject-vm-thought-chain-ecological-causal-validity-pilot-assessment-v1",
+  "project_version": "0.193.0",
+  "passed": true,
+  "status": "qualified-p4c-thought-chain-ecological-causal-validity",
+  "study_sha256": "982399fb4179c0b2e01d14890a9b57a34e9d0da529e9a408a26afdf5bc56a4d0",
+  "source_count": 6,
+  "branch_count": 60,
+  "causal_validity_contract": {
+    "reactive_required_count": 30,
+    "reactive_full_T14_ready_count": 30,
+    "reactive_full_T14_health_passed": true,
+    "delayed_required_count": 30,
+    "delayed_continuation_ready_count": 30,
+    "delayed_continuation_passed": true,
+    "alive_is_outcome_not_equalized_across_delayed_arms": true,
+    "old_P4_panels_used_for_pass_fail": false
+  },
+  "paired_support_contract": {
+    "support_mode": "prebranch-lineage-reservoir-v1",
+    "reservoir_count": 16,
+    "lineages_per_reservoir": 8,
+    "minimum_required_common_completed_support": 8,
+    "observed_minimum_common_completed_support": 15,
+    "every_episode_meets_common_support": true,
+    "reservoir_partition_exact": true,
+    "v1_gate_lowered": false
+  },
+  "environment_contract": {
+    "reactive_delayed_world_totals_exact": true,
+    "delayed_decision_observation_ambiguous": true,
+    "reactive_decision_observation_visible": true,
+    "task_resource_bundle_injected_into_turnover_world": false,
+    "wrong_terminal_integrity_consequence_applied": true,
+    "single_resource_feedback_used": false,
+    "entity_or_lineage_feedback_used": false
+  },
+  "cost_contract": {
+    "intact_shuffle_zero_cost_exact": true,
+    "no_thought_zero_cost_exact": true,
+    "cut_emission_retention_cost_bounded": true,
+    "energy_formula_exact": true,
+    "energy_per_cost_unit": 7.8125e-06,
+    "study_only_pilot_settlement": true,
+    "production_default_authorized": false
+  },
+  "mechanism_contract": {
+    "correct_choice_fraction": {
+      "reactive-current-visible": {
+        "intact-chain": 0.9984984984984985,
+        "cut-chain": 0.9984984984984985,
+        "shuffled-chain-equal-cost": 0.9984984984984985,
+        "zero-content-equal-cost": 0.9984984984984985,
+        "no-thought-no-cost": 0.9984984984984985
+      },
+      "delayed-single-cue": {
+        "intact-chain": 0.9984984984984985,
+        "cut-chain": 0.16216216216216217,
+        "shuffled-chain-equal-cost": 0.23873873873873874,
+        "zero-content-equal-cost": 0.16216216216216217,
+        "no-thought-no-cost": 0.16216216216216217
+      }
+    },
+    "reactive_all_arms_at_least_0_95": true,
+    "delayed_intact_at_least_0_95": true,
+    "delayed_intact_minus_shuffled_at_least_0_25": true,
+    "delayed_minus_reactive_intact_minus_shuffled_interaction": 0.7597597597597597,
+    "registered_consequence_exact": true
+  },
+  "delayed_continuation_checks": [
+    {
+      "seed": 14201,
+      "arm": "intact-chain",
+      "ready": true,
+      "checks": [
+        {
+          "tick": 121,
+          "alive_fraction_noncollapse": true,
+          "ready": true
+        },
+        {
+          "tick": 241,
+          "alive_fraction_noncollapse": true,
+          "ready": true
+        },
+        {
+          "tick": 361,
+          "alive_fraction_noncollapse": true,
+          "ready": true
+        },
+        {
+          "tick": 481,
+          "alive_fraction_noncollapse": true,
+          "ready": true
+        },
+        {
+          "tick": 481,
+          "final_continuation": {
+            "birth_turnover": true,
+            "living_descendants": true,
+            "mean_generation": true,
+            "founder_fraction": true
+          },
+          "ready": true
+        }
+      ]
+    },
+    {
+      "seed": 14201,
+      "arm": "cut-chain",
+      "ready": true,
+      "checks": [
+        {
+          "tick": 121,
+          "alive_fraction_noncollapse": true,
+          "ready": true
+        },
+        {
+          "tick": 241,
+          "alive_fraction_noncollapse": true,
+          "ready": true
+        },
+        {
+          "tick": 361,
+          "alive_fraction_noncollapse": true,
+          "ready": true
+        },
+        {
+          "tick": 481,
+          "alive_fraction_noncollapse": true,
+          "ready": true
+        },
+        {
+          "tick": 481,
+          "final_continuation": {
+            "birth_turnover": true,
+            "living_descendants": true,
+            "mean_generation": true,
+            "founder_fraction": true
+          },
+          "ready": true
+        }
+      ]
+    },
+    {
+      "seed": 14201,
+      "arm": "shuffled-chain-equal-cost",
+      "ready": true,
+      "checks": [
+        {
+          "tick": 121,
+          "alive_fraction_noncollapse": true,
+          "ready": true
+        },
+        {
+          "tick": 241,
+          "alive_fraction_noncollapse": true,
+          "ready": true
+        },
+        {
+          "tick": 361,
+          "alive_fraction_noncollapse": true,
+          "ready": true
+        },
+        {
+          "tick": 481,
+          "alive_fraction_noncollapse": true,
+          "ready": true
+        },
+        {
+          "tick": 481,
+          "final_continuation": {
+            "birth_turnover": true,
+            "living_descendants": true,
+            "mean_generation": true,
+            "founder_fraction": true
+          },
+          "ready": true
+        }
+      ]
+    },
+    {
+      "seed": 14201,
+      "arm": "zero-content-equal-cost",
+      "ready": true,
+      "checks": [
+        {
+          "tick": 121,
+          "alive_fraction_noncollapse": true,
+          "ready": true
+        },
+        {
+          "tick": 241,
+          "alive_fraction_noncollapse": true,
+          "ready": true
+        },
+        {
+          "tick": 361,
+          "alive_fraction_noncollapse": true,
+          "ready": true
+        },
+        {
+          "tick": 481,
+          "alive_fraction_noncollapse": true,
+          "ready": true
+        },
+        {
+          "tick": 481,
+          "final_continuation": {
+            "birth_turnover": true,
+            "living_descendants": true,
+            "mean_generation": true,
+            "founder_fraction": true
+          },
+          "ready": true
+        }
+      ]
+    },
+    {
+      "seed": 14201,
+      "arm": "no-thought-no-cost",
+      "ready": true,
+      "checks": [
+        {
+          "tick": 121,
+          "alive_fraction_noncollapse": true,
+          "ready": true
+        },
+        {
+          "tick": 241,
+          "alive_fraction_noncollapse": true,
+          "ready": true
+        },
+        {
+          "tick": 361,
+          "alive_fraction_noncollapse": true,
+          "ready": true
+        },
+        {
+          "tick": 481,
+          "alive_fraction_noncollapse": true,
+          "ready": true
+        },
+        {
+          "tick": 481,
+          "final_continuation": {
+            "birth_turnover": true,
+            "living_descendants": true,
+            "mean_generation": true,
+            "founder_fraction": true
+          },
+          "ready": true
+        }
+      ]
+    },
+    {
+      "seed": 14202,
+      "arm": "intact-chain",
+      "ready": true,
+      "checks": [
+        {
+          "tick": 121,
+          "alive_fraction_noncollapse": true,
+          "ready": true
+        },
+        {
+          "tick": 241,
+          "alive_fraction_noncollapse": true,
+          "ready": true
+        },
+        {
+          "tick": 361,
+          "alive_fraction_noncollapse": true,
+          "ready": true
+        },
+        {
+          "tick": 481,
+          "alive_fraction_noncollapse": true,
+          "ready": true
+        },
+        {
+          "tick": 481,
+          "final_continuation": {
+            "birth_turnover": true,
+            "living_descendants": true,
+            "mean_generation": true,
+            "founder_fraction": true
+          },
+          "ready": true
+        }
+      ]
+    },
+    {
+      "seed": 14202,
+      "arm": "cut-chain",
+      "ready": true,
+      "checks": [
+        {
+          "tick": 121,
+          "alive_fraction_noncollapse": true,
+          "ready": true
+        },
+        {
+          "tick": 241,
+          "alive_fraction_noncollapse": true,
+          "ready": true
+        },
+        {
+          "tick": 361,
+          "alive_fraction_noncollapse": true,
+          "ready": true
+        },
+        {
+          "tick": 481,
+          "alive_fraction_noncollapse": true,
+          "ready": true
+        },
+        {
+          "tick": 481,
+          "final_continuation": {
+            "birth_turnover": true,
+            "living_descendants": true,
+            "mean_generation": true,
+            "founder_fraction": true
+          },
+          "ready": true
+        }
+      ]
+    },
+    {
+      "seed": 14202,
+      "arm": "shuffled-chain-equal-cost",
+      "ready": true,
+      "checks": [
+        {
+          "tick": 121,
+          "alive_fraction_noncollapse": true,
+          "ready": true
+        },
+        {
+          "tick": 241,
+          "alive_fraction_noncollapse": true,
+          "ready": true
+        },
+        {
+          "tick": 361,
+          "alive_fraction_noncollapse": true,
+          "ready": true
+        },
+        {
+          "tick": 481,
+          "alive_fraction_noncollapse": true,
+          "ready": true
+        },
+        {
+          "tick": 481,
+          "final_continuation": {
+            "birth_turnover": true,
+            "living_descendants": true,
+            "mean_generation": true,
+            "founder_fraction": true
+          },
+          "ready": true
+        }
+      ]
+    },
+    {
+      "seed": 14202,
+      "arm": "zero-content-equal-cost",
+      "ready": true,
+      "checks": [
+        {
+          "tick": 121,
+          "alive_fraction_noncollapse": true,
+          "ready": true
+        },
+        {
+          "tick": 241,
+          "alive_fraction_noncollapse": true,
+          "ready": true
+        },
+        {
+          "tick": 361,
+          "alive_fraction_noncollapse": true,
+          "ready": true
+        },
+        {
+          "tick": 481,
+          "alive_fraction_noncollapse": true,
+          "ready": true
+        },
+        {
+          "tick": 481,
+          "final_continuation": {
+            "birth_turnover": true,
+            "living_descendants": true,
+            "mean_generation": true,
+            "founder_fraction": true
+          },
+          "ready": true
+        }
+      ]
+    },
+    {
+      "seed": 14202,
+      "arm": "no-thought-no-cost",
+      "ready": true,
+      "checks": [
+        {
+          "tick": 121,
+          "alive_fraction_noncollapse": true,
+          "ready": true
+        },
+        {
+          "tick": 241,
+          "alive_fraction_noncollapse": true,
+          "ready": true
+        },
+        {
+          "tick": 361,
+          "alive_fraction_noncollapse": true,
+          "ready": true
+        },
+        {
+          "tick": 481,
+          "alive_fraction_noncollapse": true,
+          "ready": true
+        },
+        {
+          "tick": 481,
+          "final_continuation": {
+            "birth_turnover": true,
+            "living_descendants": true,
+            "mean_generation": true,
+            "founder_fraction": true
+          },
+          "ready": true
+        }
+      ]
+    },
+    {
+      "seed": 14203,
+      "arm": "intact-chain",
+      "ready": true,
+      "checks": [
+        {
+          "tick": 121,
+          "alive_fraction_noncollapse": true,
+          "ready": true
+        },
+        {
+          "tick": 241,
+          "alive_fraction_noncollapse": true,
+          "ready": true
+        },
+        {
+          "tick": 361,
+          "alive_fraction_noncollapse": true,
+          "ready": true
+        },
+        {
+          "tick": 481,
+          "alive_fraction_noncollapse": true,
+          "ready": true
+        },
+        {
+          "tick": 481,
+          "final_continuation": {
+            "birth_turnover": true,
+            "living_descendants": true,
+            "mean_generation": true,
+            "founder_fraction": true
+          },
+          "ready": true
+        }
+      ]
+    },
+    {
+      "seed": 14203,
+      "arm": "cut-chain",
+      "ready": true,
+      "checks": [
+        {
+          "tick": 121,
+          "alive_fraction_noncollapse": true,
+          "ready": true
+        },
+        {
+          "tick": 241,
+          "alive_fraction_noncollapse": true,
+          "ready": true
+        },
+        {
+          "tick": 361,
+          "alive_fraction_noncollapse": true,
+          "ready": true
+        },
+        {
+          "tick": 481,
+          "alive_fraction_noncollapse": true,
+          "ready": true
+        },
+        {
+          "tick": 481,
+          "final_continuation": {
+            "birth_turnover": true,
+            "living_descendants": true,
+            "mean_generation": true,
+            "founder_fraction": true
+          },
+          "ready": true
+        }
+      ]
+    },
+    {
+      "seed": 14203,
+      "arm": "shuffled-chain-equal-cost",
+      "ready": true,
+      "checks": [
+        {
+          "tick": 121,
+          "alive_fraction_noncollapse": true,
+          "ready": true
+        },
+        {
+          "tick": 241,
+          "alive_fraction_noncollapse": true,
+          "ready": true
+        },
+        {
+          "tick": 361,
+          "alive_fraction_noncollapse": true,
+          "ready": true
+        },
+        {
+          "tick": 481,
+          "alive_fraction_noncollapse": true,
+          "ready": true
+        },
+        {
+          "tick": 481,
+          "final_continuation": {
+            "birth_turnover": true,
+            "living_descendants": true,
+            "mean_generation": true,
+            "founder_fraction": true
+          },
+          "ready": true
+        }
+      ]
+    },
+    {
+      "seed": 14203,
+      "arm": "zero-content-equal-cost",
+      "ready": true,
+      "checks": [
+        {
+          "tick": 121,
+          "alive_fraction_noncollapse": true,
+          "ready": true
+        },
+        {
+          "tick": 241,
+          "alive_fraction_noncollapse": true,
+          "ready": true
+        },
+        {
+          "tick": 361,
+          "alive_fraction_noncollapse": true,
+          "ready": true
+        },
+        {
+          "tick": 481,
+          "alive_fraction_noncollapse": true,
+          "ready": true
+        },
+        {
+          "tick": 481,
+          "final_continuation": {
+            "birth_turnover": true,
+            "living_descendants": true,
+            "mean_generation": true,
+            "founder_fraction": true
+          },
+          "ready": true
+        }
+      ]
+    },
+    {
+      "seed": 14203,
+      "arm": "no-thought-no-cost",
+      "ready": true,
+      "checks": [
+        {
+          "tick": 121,
+          "alive_fraction_noncollapse": true,
+          "ready": true
+        },
+        {
+          "tick": 241,
+          "alive_fraction_noncollapse": true,
+          "ready": true
+        },
+        {
+          "tick": 361,
+          "alive_fraction_noncollapse": true,
+          "ready": true
+        },
+        {
+          "tick": 481,
+          "alive_fraction_noncollapse": true,
+          "ready": true
+        },
+        {
+          "tick": 481,
+          "final_continuation": {
+            "birth_turnover": true,
+            "living_descendants": true,
+            "mean_generation": true,
+            "founder_fraction": true
+          },
+          "ready": true
+        }
+      ]
+    },
+    {
+      "seed": 14204,
+      "arm": "intact-chain",
+      "ready": true,
+      "checks": [
+        {
+          "tick": 121,
+          "alive_fraction_noncollapse": true,
+          "ready": true
+        },
+        {
+          "tick": 241,
+          "alive_fraction_noncollapse": true,
+          "ready": true
+        },
+        {
+          "tick": 361,
+          "alive_fraction_noncollapse": true,
+          "ready": true
+        },
+        {
+          "tick": 481,
+          "alive_fraction_noncollapse": true,
+          "ready": true
+        },
+        {
+          "tick": 481,
+          "final_continuation": {
+            "birth_turnover": true,
+            "living_descendants": true,
+            "mean_generation": true,
+            "founder_fraction": true
+          },
+          "ready": true
+        }
+      ]
+    },
+    {
+      "seed": 14204,
+      "arm": "cut-chain",
+      "ready": true,
+      "checks": [
+        {
+          "tick": 121,
+          "alive_fraction_noncollapse": true,
+          "ready": true
+        },
+        {
+          "tick": 241,
+          "alive_fraction_noncollapse": true,
+          "ready": true
+        },
+        {
+          "tick": 361,
+          "alive_fraction_noncollapse": true,
+          "ready": true
+        },
+        {
+          "tick": 481,
+          "alive_fraction_noncollapse": true,
+          "ready": true
+        },
+        {
+          "tick": 481,
+          "final_continuation": {
+            "birth_turnover": true,
+            "living_descendants": true,
+            "mean_generation": true,
+            "founder_fraction": true
+          },
+          "ready": true
+        }
+      ]
+    },
+    {
+      "seed": 14204,
+      "arm": "shuffled-chain-equal-cost",
+      "ready": true,
+      "checks": [
+        {
+          "tick": 121,
+          "alive_fraction_noncollapse": true,
+          "ready": true
+        },
+        {
+          "tick": 241,
+          "alive_fraction_noncollapse": true,
+          "ready": true
+        },
+        {
+          "tick": 361,
+          "alive_fraction_noncollapse": true,
+          "ready": true
+        },
+        {
+          "tick": 481,
+          "alive_fraction_noncollapse": true,
+          "ready": true
+        },
+        {
+          "tick": 481,
+          "final_continuation": {
+            "birth_turnover": true,
+            "living_descendants": true,
+            "mean_generation": true,
+            "founder_fraction": true
+          },
+          "ready": true
+        }
+      ]
+    },
+    {
+      "seed": 14204,
+      "arm": "zero-content-equal-cost",
+      "ready": true,
+      "checks": [
+        {
+          "tick": 121,
+          "alive_fraction_noncollapse": true,
+          "ready": true
+        },
+        {
+          "tick": 241,
+          "alive_fraction_noncollapse": true,
+          "ready": true
+        },
+        {
+          "tick": 361,
+          "alive_fraction_noncollapse": true,
+          "ready": true
+        },
+        {
+          "tick": 481,
+          "alive_fraction_noncollapse": true,
+          "ready": true
+        },
+        {
+          "tick": 481,
+          "final_continuation": {
+            "birth_turnover": true,
+            "living_descendants": true,
+            "mean_generation": true,
+            "founder_fraction": true
+          },
+          "ready": true
+        }
+      ]
+    },
+    {
+      "seed": 14204,
+      "arm": "no-thought-no-cost",
+      "ready": true,
+      "checks": [
+        {
+          "tick": 121,
+          "alive_fraction_noncollapse": true,
+          "ready": true
+        },
+        {
+          "tick": 241,
+          "alive_fraction_noncollapse": true,
+          "ready": true
+        },
+        {
+          "tick": 361,
+          "alive_fraction_noncollapse": true,
+          "ready": true
+        },
+        {
+          "tick": 481,
+          "alive_fraction_noncollapse": true,
+          "ready": true
+        },
+        {
+          "tick": 481,
+          "final_continuation": {
+            "birth_turnover": true,
+            "living_descendants": true,
+            "mean_generation": true,
+            "founder_fraction": true
+          },
+          "ready": true
+        }
+      ]
+    },
+    {
+      "seed": 14205,
+      "arm": "intact-chain",
+      "ready": true,
+      "checks": [
+        {
+          "tick": 121,
+          "alive_fraction_noncollapse": true,
+          "ready": true
+        },
+        {
+          "tick": 241,
+          "alive_fraction_noncollapse": true,
+          "ready": true
+        },
+        {
+          "tick": 361,
+          "alive_fraction_noncollapse": true,
+          "ready": true
+        },
+        {
+          "tick": 481,
+          "alive_fraction_noncollapse": true,
+          "ready": true
+        },
+        {
+          "tick": 481,
+          "final_continuation": {
+            "birth_turnover": true,
+            "living_descendants": true,
+            "mean_generation": true,
+            "founder_fraction": true
+          },
+          "ready": true
+        }
+      ]
+    },
+    {
+      "seed": 14205,
+      "arm": "cut-chain",
+      "ready": true,
+      "checks": [
+        {
+          "tick": 121,
+          "alive_fraction_noncollapse": true,
+          "ready": true
+        },
+        {
+          "tick": 241,
+          "alive_fraction_noncollapse": true,
+          "ready": true
+        },
+        {
+          "tick": 361,
+          "alive_fraction_noncollapse": true,
+          "ready": true
+        },
+        {
+          "tick": 481,
+          "alive_fraction_noncollapse": true,
+          "ready": true
+        },
+        {
+          "tick": 481,
+          "final_continuation": {
+            "birth_turnover": true,
+            "living_descendants": true,
+            "mean_generation": true,
+            "founder_fraction": true
+          },
+          "ready": true
+        }
+      ]
+    },
+    {
+      "seed": 14205,
+      "arm": "shuffled-chain-equal-cost",
+      "ready": true,
+      "checks": [
+        {
+          "tick": 121,
+          "alive_fraction_noncollapse": true,
+          "ready": true
+        },
+        {
+          "tick": 241,
+          "alive_fraction_noncollapse": true,
+          "ready": true
+        },
+        {
+          "tick": 361,
+          "alive_fraction_noncollapse": true,
+          "ready": true
+        },
+        {
+          "tick": 481,
+          "alive_fraction_noncollapse": true,
+          "ready": true
+        },
+        {
+          "tick": 481,
+          "final_continuation": {
+            "birth_turnover": true,
+            "living_descendants": true,
+            "mean_generation": true,
+            "founder_fraction": true
+          },
+          "ready": true
+        }
+      ]
+    },
+    {
+      "seed": 14205,
+      "arm": "zero-content-equal-cost",
+      "ready": true,
+      "checks": [
+        {
+          "tick": 121,
+          "alive_fraction_noncollapse": true,
+          "ready": true
+        },
+        {
+          "tick": 241,
+          "alive_fraction_noncollapse": true,
+          "ready": true
+        },
+        {
+          "tick": 361,
+          "alive_fraction_noncollapse": true,
+          "ready": true
+        },
+        {
+          "tick": 481,
+          "alive_fraction_noncollapse": true,
+          "ready": true
+        },
+        {
+          "tick": 481,
+          "final_continuation": {
+            "birth_turnover": true,
+            "living_descendants": true,
+            "mean_generation": true,
+            "founder_fraction": true
+          },
+          "ready": true
+        }
+      ]
+    },
+    {
+      "seed": 14205,
+      "arm": "no-thought-no-cost",
+      "ready": true,
+      "checks": [
+        {
+          "tick": 121,
+          "alive_fraction_noncollapse": true,
+          "ready": true
+        },
+        {
+          "tick": 241,
+          "alive_fraction_noncollapse": true,
+          "ready": true
+        },
+        {
+          "tick": 361,
+          "alive_fraction_noncollapse": true,
+          "ready": true
+        },
+        {
+          "tick": 481,
+          "alive_fraction_noncollapse": true,
+          "ready": true
+        },
+        {
+          "tick": 481,
+          "final_continuation": {
+            "birth_turnover": true,
+            "living_descendants": true,
+            "mean_generation": true,
+            "founder_fraction": true
+          },
+          "ready": true
+        }
+      ]
+    },
+    {
+      "seed": 14206,
+      "arm": "intact-chain",
+      "ready": true,
+      "checks": [
+        {
+          "tick": 121,
+          "alive_fraction_noncollapse": true,
+          "ready": true
+        },
+        {
+          "tick": 241,
+          "alive_fraction_noncollapse": true,
+          "ready": true
+        },
+        {
+          "tick": 361,
+          "alive_fraction_noncollapse": true,
+          "ready": true
+        },
+        {
+          "tick": 481,
+          "alive_fraction_noncollapse": true,
+          "ready": true
+        },
+        {
+          "tick": 481,
+          "final_continuation": {
+            "birth_turnover": true,
+            "living_descendants": true,
+            "mean_generation": true,
+            "founder_fraction": true
+          },
+          "ready": true
+        }
+      ]
+    },
+    {
+      "seed": 14206,
+      "arm": "cut-chain",
+      "ready": true,
+      "checks": [
+        {
+          "tick": 121,
+          "alive_fraction_noncollapse": true,
+          "ready": true
+        },
+        {
+          "tick": 241,
+          "alive_fraction_noncollapse": true,
+          "ready": true
+        },
+        {
+          "tick": 361,
+          "alive_fraction_noncollapse": true,
+          "ready": true
+        },
+        {
+          "tick": 481,
+          "alive_fraction_noncollapse": true,
+          "ready": true
+        },
+        {
+          "tick": 481,
+          "final_continuation": {
+            "birth_turnover": true,
+            "living_descendants": true,
+            "mean_generation": true,
+            "founder_fraction": true
+          },
+          "ready": true
+        }
+      ]
+    },
+    {
+      "seed": 14206,
+      "arm": "shuffled-chain-equal-cost",
+      "ready": true,
+      "checks": [
+        {
+          "tick": 121,
+          "alive_fraction_noncollapse": true,
+          "ready": true
+        },
+        {
+          "tick": 241,
+          "alive_fraction_noncollapse": true,
+          "ready": true
+        },
+        {
+          "tick": 361,
+          "alive_fraction_noncollapse": true,
+          "ready": true
+        },
+        {
+          "tick": 481,
+          "alive_fraction_noncollapse": true,
+          "ready": true
+        },
+        {
+          "tick": 481,
+          "final_continuation": {
+            "birth_turnover": true,
+            "living_descendants": true,
+            "mean_generation": true,
+            "founder_fraction": true
+          },
+          "ready": true
+        }
+      ]
+    },
+    {
+      "seed": 14206,
+      "arm": "zero-content-equal-cost",
+      "ready": true,
+      "checks": [
+        {
+          "tick": 121,
+          "alive_fraction_noncollapse": true,
+          "ready": true
+        },
+        {
+          "tick": 241,
+          "alive_fraction_noncollapse": true,
+          "ready": true
+        },
+        {
+          "tick": 361,
+          "alive_fraction_noncollapse": true,
+          "ready": true
+        },
+        {
+          "tick": 481,
+          "alive_fraction_noncollapse": true,
+          "ready": true
+        },
+        {
+          "tick": 481,
+          "final_continuation": {
+            "birth_turnover": true,
+            "living_descendants": true,
+            "mean_generation": true,
+            "founder_fraction": true
+          },
+          "ready": true
+        }
+      ]
+    },
+    {
+      "seed": 14206,
+      "arm": "no-thought-no-cost",
+      "ready": true,
+      "checks": [
+        {
+          "tick": 121,
+          "alive_fraction_noncollapse": true,
+          "ready": true
+        },
+        {
+          "tick": 241,
+          "alive_fraction_noncollapse": true,
+          "ready": true
+        },
+        {
+          "tick": 361,
+          "alive_fraction_noncollapse": true,
+          "ready": true
+        },
+        {
+          "tick": 481,
+          "alive_fraction_noncollapse": true,
+          "ready": true
+        },
+        {
+          "tick": 481,
+          "final_continuation": {
+            "birth_turnover": true,
+            "living_descendants": true,
+            "mean_generation": true,
+            "founder_fraction": true
+          },
+          "ready": true
+        }
+      ]
+    }
+  ],
+  "authorized_claims": [
+    "the P4 ecological trial remains causally valid on an independent six-source panel when reactive substrate health is separated from delayed ecological outcomes",
+    "paired reservoir support, task scheduling, costs and task-demand mechanism remain qualified under real turnover",
+    "the preregistered 1920-tick primary factorial may proceed without changing resources, hazard, task schedule, cost scale or contrasts"
+  ],
+  "forbidden_claims": [
+    "the 1920-tick effectiveness result is known",
+    "lower alive in delayed controls is automatically invalid or automatically beneficial",
+    "fitness, natural selection, reward, communication or language"
+  ],
+  "formal_1920_tick_candidate_authorized": true,
+  "communication_panel_authorized": false,
+  "next_stage": "Run the 1920-tick primary factorial on the frozen P4c panel and report ecological outcomes without scalarization.",
+  "assessment_sha256": "c08fb08194ac12ef57deddc40cc9d7aab3f0c6f1839ff3a32b6600bce89b58a6"
+}

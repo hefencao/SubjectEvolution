@@ -13,7 +13,7 @@ def _load(relative: str) -> dict:
 def test_subject_graph_vm_contract_freezes_partitioned_unified_graph() -> None:
     contract = _load("protocols/epochs/subject_graph_vm_v1.json")
     assert contract["status"] == (
-        "thought-chain-p1-p3-qualified-long-horizon-blocked-on-ecological-source-health"
+        "thought-chain-p4c-qualified-1920-local-sharded-formal-run-pending"
     )
     assert contract["graph_model"]["identity"] == "one-unified-node-edge-identity-space"
     assert contract["graph_model"]["initial_regions"] == [
@@ -27,7 +27,7 @@ def test_subject_graph_vm_contract_freezes_partitioned_unified_graph() -> None:
     assert contract["routing"]["unassigned_credit_allowed"] is True
     assert contract["implementation_stages"][1]["name"] == "inert-schema-storage"
     assert contract["current_stage"] == (
-        "thought-chain-p1-p3-qualified-long-horizon-blocked-on-ecological-source-health"
+        "thought-chain-p4c-qualified-1920-local-sharded-formal-run-pending"
     )
     design = contract["thought_event_language_design_contract"]
     assert design["sg04_addressing_sensitivity_completed"] is True
@@ -36,14 +36,26 @@ def test_subject_graph_vm_contract_freezes_partitioned_unified_graph() -> None:
     assert design["sg04_top1_top2_structurally_robust_source_count"] == 0
     assert design["sg04_runtime_addressing_change_authorized"] is False
     assert design["status"] == (
-        "thought-chain-p1-p3-qualified-long-horizon-blocked-on-ecological-source-health"
+        "thought-chain-p4c-qualified-1920-local-sharded-formal-run-pending"
     )
     assert design["thought_chain_action_prerequisite_completed"] is True
     assert design["thought_chain_action_prerequisite_qualified"] is True
-    assert design["long_horizon_thought_chain_effectiveness_authorized"] is False
+    assert design["long_horizon_thought_chain_effectiveness_authorized"] is True
     assert design["next_implementation_stage"] == (
-        "EVOLVE-SUBJECT-P4-temporal-task-ecological-integration-and-source-health"
+        "LOCAL-RUN-1920-THOUGHT-CHAIN-FORMAL-FACTORIAL"
     )
+    assert design["thought_chain_p4c_ecological_causal_validity_qualified"] is True
+    assert design["long_horizon_ecological_integration_qualified"] is True
+    assert design["long_horizon_1920_local_sharded_runner_available"] is True
+    assert design["long_horizon_1920_formal_shard_count"] == 60
+    assert design["long_horizon_1920_formal_result_available"] is False
+    assert design["long_horizon_1920_effectiveness_qualified"] is False
+    execution = contract["subject_vm_thought_chain_long_horizon_execution_contract"]
+    assert execution["p4c_qualified"] is True
+    assert execution["formal_run_authorized"] is True
+    assert execution["formal_result_available"] is False
+    assert execution["effectiveness_qualified"] is False
+    assert execution["communication_panel_authorized"] is False
     assert design["t1_unified_arena_implemented"] is True
     assert design["t1_runtime_parent_count"] == 0
     assert design["t2_read_only_audit_completed"] is True

@@ -165,6 +165,7 @@ se-workspace exploration-record \
 - 禁止根据 alive、谱系比例、单一资源库存或单一采集通道的结果，闭环调高/调低某一种资源来“保护多元性”。环境机制必须保持 entity/lineage/group feedback-free；需要改变供给时，应另立 `[EVOLVE-ENV]` 机制合同并同时检查跨资源与时空影响，不得把目标谱系比例写入环境。
 - 审计工具的职责是验证已建机制的身份、守恒、成本、消融和阶段门，不能成为无限追加审计轮次的理由。若审计未改变活动问题且机制仍缺失，应停止审计并返回能力或环境构建。
 - 长程思维链有效性实验必须依次通过 `P1 content→policy`、`P2 multi-step delayed chain→action`、`P3 temporal-contingency environment` 与 `P4 ecological integration/source-health`。任一门缺失时不得以增加 tick、seed 或环境难度替代前置实现。Communication interface / SignalEvent mapping 是之后的正交因子，不得用通信结果替代内部链主效应。
+- 大规模长 tick 正式面板可以交由操作员本地运行，但交付前必须具备冻结 registry、独立 shard 身份、正式 checkpoint 续跑、canonical status/assemble、离线 assessment 与轻量结果回收包。当前环境中的部分分支、空日志或未封缄目录不得称为正式结果，也不得因本地运行便利而放宽科学门。
 
 ## 8. 中文权威与术语规则
 

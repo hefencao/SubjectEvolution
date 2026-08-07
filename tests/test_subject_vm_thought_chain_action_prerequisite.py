@@ -79,7 +79,7 @@ def test_long_horizon_design_requires_all_five_chain_arms() -> None:
 def test_epoch_does_not_promote_prerequisite_to_effectiveness() -> None:
     epoch = _load("protocols/epochs/subject_graph_vm_v1.json")
     assert epoch["status"] == (
-        "thought-chain-p1-p3-qualified-long-horizon-blocked-on-ecological-source-health"
+        "thought-chain-p4c-qualified-1920-local-sharded-formal-run-pending"
     )
     contract = epoch["subject_vm_thought_chain_action_prerequisite_contract"]
     assert contract["action_mediation_qualified"] is True

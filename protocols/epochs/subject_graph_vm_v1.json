@@ -1,7 +1,7 @@
 {
   "schema": "se-subject-graph-vm-contract-v1",
   "contract_id": "partitioned-subject-graph-vm-v1",
-  "status": "thought-chain-p1-p3-qualified-long-horizon-blocked-on-ecological-source-health",
+  "status": "thought-chain-p4c-qualified-1920-local-sharded-formal-run-pending",
   "project_version": "0.193.0",
   "principle": "The runtime may prescribe a general cognitive architecture and causal phase order, but must not prescribe concrete cognitive contents, subjective valence, social concepts or role conclusions.",
   "graph_model": {
@@ -82,7 +82,7 @@
     "d1x_d1y": "rejected-as-primary-subject-model-retained-as-fixed-cognition-baseline",
     "trust_group_graph": "legacy-observational-structure-not-subject-vm"
   },
-  "current_stage": "thought-chain-p1-p3-qualified-long-horizon-blocked-on-ecological-source-health",
+  "current_stage": "thought-chain-p4c-qualified-1920-local-sharded-formal-run-pending",
   "stage_2_contract": {
     "decision_file": "protocols/decisions/subject_graph_vm_activation_v1.json",
     "input_port_schema": "objective-entity-input-ports-v1",
@@ -1019,9 +1019,9 @@
     "next_project_boundary": "evolve-subject-unified-thought-event-chain-substrate"
   },
   "thought_event_language_design_contract": {
-    "status": "thought-chain-p1-p3-qualified-long-horizon-blocked-on-ecological-source-health",
+    "status": "thought-chain-p4c-qualified-1920-local-sharded-formal-run-pending",
     "authoritative_document": "docs/THOUGHT_EVENT_LANGUAGE_COGNITION.md",
-    "next_implementation_stage": "EVOLVE-SUBJECT-P4-temporal-task-ecological-integration-and-source-health",
+    "next_implementation_stage": "LOCAL-RUN-1920-THOUGHT-CHAIN-FORMAL-FACTORIAL",
     "single_thought_representation": true,
     "short_and_long_memory_differ_only_by_lifecycle_index_cost": true,
     "rethink_action_authorized": false,
@@ -1379,22 +1379,31 @@
     "sg04_short_horizon_physical_cost_health_qualified": true,
     "sg04_turnover_physical_cost_health_qualified": true,
     "sg04_normalization_placement_qualified": false,
-    "current_stage": "sg04-multi-history-fact-read-turnover-health-qualified-normalization-placement-unresolved",
+    "current_stage": "thought-chain-p4c-qualified-1920-local-sharded-formal-run-pending",
     "sg04_turnover_ready_source_count": 3,
     "sg04_runtime_top2_authorized": false,
     "thought_chain_action_prerequisite_completed": true,
     "thought_chain_action_prerequisite_qualified": true,
     "deterministic_cross_subject_shuffle_control_available": true,
     "no_thought_no_cost_control_available": true,
-    "multi_step_delayed_chain_to_action_qualified": false,
-    "temporal_contingency_environment_qualified": false,
+    "multi_step_delayed_chain_to_action_qualified": true,
+    "temporal_contingency_environment_qualified": true,
     "communication_interface_signal_event_mapping_qualified": false,
-    "long_horizon_thought_chain_effectiveness_authorized": false,
+    "long_horizon_thought_chain_effectiveness_authorized": true,
     "thought_chain_delayed_action_prerequisite_completed": true,
     "thought_chain_delayed_action_prerequisite_qualified": true,
     "temporal_contingency_environment_prerequisite_completed": true,
     "controlled_temporal_contingency_environment_qualified": true,
-    "long_horizon_ecological_integration_qualified": false
+    "long_horizon_ecological_integration_qualified": true,
+    "thought_chain_p4c_ecological_causal_validity_completed": true,
+    "thought_chain_p4c_ecological_causal_validity_qualified": true,
+    "thought_chain_p4c_study_sha256": "982399fb4179c0b2e01d14890a9b57a34e9d0da529e9a408a26afdf5bc56a4d0",
+    "thought_chain_p4c_assessment_sha256": "c08fb08194ac12ef57deddc40cc9d7aab3f0c6f1839ff3a32b6600bce89b58a6",
+    "long_horizon_1920_formal_registry_sha256": "862861d5edddbdd03e381427763c220a3c5e3a32fabb976004815ae55a8febf8",
+    "long_horizon_1920_local_sharded_runner_available": true,
+    "long_horizon_1920_formal_shard_count": 60,
+    "long_horizon_1920_formal_result_available": false,
+    "long_horizon_1920_effectiveness_qualified": false
   },
   "thought_event_t1_contract": {
     "decision_protocol": "protocols/decisions/subject_vm_thought_event_t1_v1.json",
@@ -2586,5 +2595,20 @@
     "two_cue_policy_panel_qualified": false,
     "long_horizon_ecological_integration_qualified": false,
     "long_horizon_effectiveness_authorized": false
+  },
+  "subject_vm_thought_chain_long_horizon_execution_contract": {
+    "decision_protocol": "protocols/decisions/subject_vm_thought_chain_long_horizon_local_execution_v1.json",
+    "p4c_assessment_fixture": "tests/fixtures/subject_vm_thought_chain_ecological_causal_validity_pilot_v1.json",
+    "formal_registry": "protocols/targets/subject_vm_thought_chain_long_horizon_effectiveness_v2.json",
+    "p4c_study_sha256": "982399fb4179c0b2e01d14890a9b57a34e9d0da529e9a408a26afdf5bc56a4d0",
+    "p4c_assessment_sha256": "c08fb08194ac12ef57deddc40cc9d7aab3f0c6f1839ff3a32b6600bce89b58a6",
+    "formal_registry_sha256": "862861d5edddbdd03e381427763c220a3c5e3a32fabb976004815ae55a8febf8",
+    "p4c_qualified": true,
+    "formal_run_authorized": true,
+    "formal_shard_count": 60,
+    "resume_checkpoint_interval_ticks": 480,
+    "formal_result_available": false,
+    "effectiveness_qualified": false,
+    "communication_panel_authorized": false
   }
 }

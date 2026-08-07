@@ -1,0 +1,61 @@
+{
+  "schema": "se-subject-vm-thought-chain-long-horizon-local-execution-decision-v1",
+  "project_version": "0.193.0",
+  "task_title": "[ENGINEERING] subject-vm: add local sharded long-horizon execution",
+  "integration_disposition": "promote",
+  "promotion_basis": [
+    "reusable-tooling",
+    "formal-execution-reproducibility"
+  ],
+  "validation_profile": "integration",
+  "p4c_authorization": {
+    "assessment_fixture": "tests/fixtures/subject_vm_thought_chain_ecological_causal_validity_pilot_v1.json",
+    "study_sha256": "982399fb4179c0b2e01d14890a9b57a34e9d0da529e9a408a26afdf5bc56a4d0",
+    "assessment_sha256": "c08fb08194ac12ef57deddc40cc9d7aab3f0c6f1839ff3a32b6600bce89b58a6",
+    "status": "qualified-p4c-thought-chain-ecological-causal-validity",
+    "formal_1920_tick_candidate_authorized": true
+  },
+  "formal_registry": {
+    "path": "protocols/targets/subject_vm_thought_chain_long_horizon_effectiveness_v2.json",
+    "registry_sha256": "862861d5edddbdd03e381427763c220a3c5e3a32fabb976004815ae55a8febf8",
+    "source_count": 6,
+    "branch_count": 60,
+    "horizon_ticks": 1920,
+    "checkpoint_ticks": [
+      480,
+      960,
+      1440,
+      1920
+    ]
+  },
+  "execution_contract": {
+    "runner": "src/se/experiments/subject_vm_thought_chain_long_horizon_effectiveness.py",
+    "assessment": "src/se/analysis/subject_vm_thought_chain_long_horizon_effectiveness.py",
+    "workflow": "studies/d1z_subject_vm_thought_chain_long_horizon_effectiveness_v2/workflow.toml",
+    "local_commands": "studies/d1z_subject_vm_thought_chain_long_horizon_effectiveness_v2/LOCAL_RUN_COMMANDS.md",
+    "shard_identity": "seed × condition × arm",
+    "formal_shard_count": 60,
+    "resume_checkpoint_interval_ticks": 480,
+    "canonical_shard_validation_required": true,
+    "all_shards_required_before_assembly": true,
+    "lightweight_result_bundle_excludes_checkpoints": true
+  },
+  "scientific_state": {
+    "p4c_ecological_integration_qualified": true,
+    "formal_1920_run_authorized": true,
+    "formal_1920_result_available": false,
+    "long_horizon_effectiveness_qualified": false,
+    "communication_panel_authorized": false,
+    "secondary_two_cue_panel_authorized": false,
+    "runtime_default_change_authorized": false
+  },
+  "forbidden": {
+    "treat_runner_availability_as_scientific_result": true,
+    "assemble_partial_or_invalid_shards": true,
+    "change_seed_task_schedule_hazard_support_or_cost_after_observation": true,
+    "inject_or_tune_single_resource": true,
+    "enable_communication_in_primary_panel": true
+  },
+  "next_stage": "Run the frozen 1920-tick panel locally, return the lightweight result bundle, then assess without changing the preregistered gates.",
+  "decision_sha256": "6d442d6c4d3888fa51c22cb61b99e160fed241b9040a1dedec6c3f087d913d87"
+}

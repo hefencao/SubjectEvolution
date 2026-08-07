@@ -1,13 +1,12 @@
 # SubjectEvolution 当前项目状态
-
 版本：**0.193.0**
 ## 当前迭代身份
 - 当前 main 版本：**`0.193.0`**
-- 进度类型：**`[EVOLVE-SUBJECT]` thought-chain effectiveness prerequisites P1～P3**
-- Git 标题：**`[EVOLVE-SUBJECT] subject-vm: add delayed-chain and temporal-contingency prerequisites`**
-- 集成处置：**`PROMOTE`**（可复用 shuffled/equal-cost controls、delayed-chain bridge 与 temporal task mechanism；不晋升长程有效性结论）
-- 验证等级：**`INTEGRATION`**；不执行 480/1920-tick 主实验、`FULL` 或 `RELEASE`
-- 当前边界：**P1 action mediation、P2 4/6/8-tick delayed chain 与 P3 reactive/delayed受控环境已资格；P4生态任务集成与source-health尚缺失。C1 SignalEvent mapping只阻塞communication扩展**
+- 进度类型：**`[ENGINEERING]` 1920-tick thought-chain local sharded execution**
+- Git 标题：**`[ENGINEERING] subject-vm: add resumable local long-horizon runner`**
+- 集成处置：**`PROMOTE`**（可恢复的60分片本地执行、组装、评估与轻量结果回收工具；不晋升1920-tick科学结论）
+- 验证等级：**`INTEGRATION`**；本轮只做96-tick烟雾与断点工程验证，不在此环境整面板运行、也不执行`FULL/RELEASE`
+- 当前边界：**P1～P3与独立P4c生态因果有效性已资格；1920-tick正式面板已授权并具备本地60分片/480-tick续跑链，但正式结果尚不存在。C1仍只阻塞communication扩展**
 
 ## 类型化任务进度树
 
@@ -52,7 +51,8 @@ SubjectEvolution
 │   ├── [DONE-PREREQUISITE] P1 单步 ThoughtEvent content → Subject Graph → real policy action mediation
 │   ├── [DONE-PREREQUISITE] P2 4/6/8-tick delayed chain-to-action；ordinary memory/node-state bypass已消融
 │   ├── [DONE-PREREQUISITE] P3 matched reactive/delayed temporal-contingency environment
-│   ├── [NEXT] P4 480-tick生态任务集成、paired support与source-health
+│   ├── [DONE-PREREQUISITE] P4c 480-tick生态因果有效性；独立6-source panel资格
+│   ├── [LOCAL-RUN-PENDING] 1920-tick正式主面板；60 canonical shards、每480 tick可续跑
 │   └── [BLOCKED-DIMENSION] communication interface / SignalEvent mapping；只阻塞communication panel
 ├── [ENGINEERING] 运行时、工具、测试与打包
 │   ├── [DONE] 完整 masked action probability 的 study-only 只读重建
