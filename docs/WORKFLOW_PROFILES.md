@@ -119,7 +119,7 @@ git commit -m "[TYPE] scope: promote accepted change"
 
 多提交探索的 promotion 必须基于可访问的 Git 对象：优先从 exploration snapshot 的 bundle fetch 到权威 main checkout，再按记录顺序挑拣选定非 merge commits。含 merge 的分支默认先清理或重做；只有 release project archive 时不能使用旧 SHA 直接 cherry-pick。
 
-Promotion 完成后，若交付 patch，必须同时运行 `se-promotion-handoff pack`，把该 patch 与 promotion/exploration bundles、原 exploration snapshot、selected commits、format-patch fallback 和 tree relation 绑定。不得把单独 patch 描述为完整探索分支记录；验证使用 `se-promotion-handoff verify`，默认恢复使用 `se-promotion-handoff restore --project .` 原地导入 exact refs。`clone-histories` 只用于明确的隔离审查。
+Promotion 完成后，线性 exploration/promotion 历史默认使用 `se-exact-patch-replay pack` 生成 checksum 绑定的 patch series + replay script。恢复必须通过正常 `git switch -c`、`git am -k --3way`、逐 commit SHA/tree 校验和最终 `git merge --ff-only`，并验证 branch/main reflog；不得以 `update-ref` 导入 refs 代替正常 replay。旧 `se-promotion-handoff`/bundle 只用于历史兼容或 merge topology 归档。完整项目 handoff 包应内嵌本轮 replay payload，避免让操作员在多个散装 handoff 工件之间选择。分支清理遵守 `AGENTS.md` 的硬规则：只有单提交且该同一 commit 已进入 main 才允许删除，其他分支保留。
 
 ## 6. 用户本地长跑
 

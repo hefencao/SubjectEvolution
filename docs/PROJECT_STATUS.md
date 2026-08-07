@@ -68,7 +68,7 @@ SubjectEvolution
 │   ├── [DONE] 项目外 exploration record 与非 release branch snapshot
 │   ├── [DONE] self-contained Git bundle、patch series 与原 commit SHA 恢复
 │   ├── [DONE] independent-replication `verify-inputs`、project-root 路径与派生 source 规范化材料化
-│   └── [DONE] promotion handoff v2 exact-ref restore + synthetic ref reflog；旧空/缺失reflog可修复，HEAD/worktree保持不变
+│   └── [DONE] Exact Patch Replay v1；format-patch + guarded `git am` 精确重建 commit SHA/tree 与正常 branch/main reflog；旧 ref-only Handoff 降级兼容
 └── [DOC-GOV] 文档治理
     ├── [DONE] T28 全面板失败边界与 T29 draw-margin 审计授权冻结
     ├── [DONE] T29 方向特异性失败与当前 donor route 关闭

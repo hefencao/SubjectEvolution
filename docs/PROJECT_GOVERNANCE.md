@@ -221,97 +221,59 @@ git commit -m "[TYPE] scope: promote accepted mechanism or evidence"
 
 ### 13.4 源码快照与 Git 历史传输
 
-release project archive 与 exploration snapshot 不是同一种工件：
+需要区分三类工件：
 
-| 工件 | 主要职责 | 原 Git 对象 | 原 commit SHA | 分支继续 |
-|---|---|---:|---:|---:|
-| release project archive | main 源码、构建、测试、补丁应用基线 | 不含 | 不保留 | 不支持 |
-| cumulative binary patch | 从等价 baseline 恢复最终树 | 不含 | 不保留 | 不支持提交边界 |
-| format-patch series | 在线性历史上重建逐提交 diff 与消息 | 不含对象库 | 重建后变化 | 有限支持 |
-| self-contained Git bundle | 恢复原 branch、commit graph 与对象 | 包含 | 保留 | 完整支持 |
-| promotion handoff | 绑定 promotion tree 与原探索/正式提交历史 | 内嵌两个历史载荷 | 两侧均保留 | 完整支持 |
+| 工件 | 主要职责 | `.git` / 原对象 | 正常 branch reflog | 默认用途 |
+|---|---|---:|---:|---|
+| complete project handoff archive | 当前正式 main、保留分支、工具与内嵌 replay payload | 可以包含 | 当前仓库已有的 reflog可保留 | 下一轮直接继续 |
+| Exact Patch Replay v1 | 从精确 baseline 重演线性 exploration/promotion | 不依赖对象库 | **通过正常 Git 操作重新生成** | 线性历史默认恢复 |
+| Git bundle / exploration snapshot | merge topology、旧对象历史与长期归档 | 包含 | 不等于来源机器操作 reflog | 归档/非线性历史 |
 
-因此 release archive 中没有 `.git` 是正常且必要的：不得把本地 remote、reflog、对象垃圾、凭据配置和操作员历史打进发布包。但该 archive 必须写入 `PROJECT_ARCHIVE_HANDOFF.json`，明确声明它不是 branch-history transport。
+release source archive 是否排除 `.git` 由发布合同决定；它与 complete project handoff archive 不是同一工件。跨聊天继续工程项目时可以交付含 `.git` 的完整项目包，避免恢复步骤本身成为新的不确定性。 传统 release source archive 仍必须携带 `PROJECT_ARCHIVE_HANDOFF.json`，明确它不是 branch-history transport。
 
-### 13.5 Promotion patch、精确 refs 与完整历史绑定
+### 13.5 Exact Patch Replay v1：patches + 受检脚本
 
-`git diff`/patch 天生只保存 tree delta，不能保存 branch ref、commit graph、原 commit SHA、作者、签名和 merge topology。凡 promotion 来源于探索分支，patch 不得单独作为完整交付；必须生成 promotion handoff v2。
+旧 `promotion handoff v2` 的 `bundle unbundle + update-ref + synthetic reflog` 只能证明 ref/object 被导入，不能证明目标仓库经历了正常 branch/commit/merge 操作。它因此降级为历史兼容，不再作为线性历史默认恢复语义。
 
-默认恢复语义是**向当前仓库原地导入 refs**，而不是克隆两个新仓库。跨版本场景先解压 Handoff 并使用内嵌恢复脚本：
+线性历史必须使用 `Exact Patch Replay v1`：
 
-```bash
-python <extracted-handoff>/*/commands/restore_refs.py --project . --dry-run
-python <extracted-handoff>/*/commands/restore_refs.py --project .
-```
+1. 从精确 baseline 为 exploration 和 promotion 分别生成逐提交 `git format-patch -k --binary --full-index`；
+2. manifest 记录每个原 commit SHA、tree、parent、author/committer identity/date、patch SHA；
+3. 接收仓库必须 clean，`main` 必须位于 manifest baseline 或已完成的 exact promotion head；
+4. 脚本用 `git switch -c <branch> <baseline>` 创建正常本地分支；
+5. 每个 patch 使用 `git am -k --3way`，并恢复原 committer metadata；每一步生成的 commit SHA/tree 必须与 manifest 精确一致；
+6. exploration 与 promotion 全部精确验证后，才允许 `git switch main && git merge --ff-only <promotion>`；
+7. 验收必须同时检查 `git log <branch>`、`git reflog <branch>` 和 `git reflog main`。branch commit 必须出现正常的 `am:` reflog，不能只检查 ref 指向；main 必须出现正常 fast-forward merge reflog。
 
-当当前仓库已经包含同版或更新兼容的 Handoff 实现时，也可使用仓库 CLI：
+如果 replay 中途失败，脚本只 `git am --abort` 并回到 main，**不得删除已经生成的 replay 分支**。后续重试只有在现有分支恰好是目标 commit 序列的精确前缀、tree 全部一致且已有 commit 都存在正常 `am:` reflog 时才可续跑。旧工具若留下“HEAD 正确但没有 commit replay reflog”的同名 branch，脚本必须改名保留为 `*.legacy-ref-only-<sha>`，然后用原名称重新 replay；不同 SHA 的同名 branch 整体失败，禁止覆盖。
 
-```bash
-se-promotion-handoff verify --handoff <promotion-handoff.zip>
-se-promotion-handoff restore --handoff <promotion-handoff.zip> --project .
-```
-
-恢复后必须同时存在：
-
-- `refs/heads/<promotion-branch>` → 原 promotion commit；
-- `refs/heads/<exploration-branch>` → 原 exploration HEAD；
-- `refs/se/handoffs/<handoff-id>/{baseline,promotion,exploration}` → 稳定审计 refs。
-
-该操作只运行 `git bundle unbundle` 与 `git update-ref`：新 ref 使用 `--create-reflog -m "SubjectEvolution handoff restore <handoff-id>"` 写入 synthetic restore reflog，同时不得 checkout、移动 `HEAD`、改变当前分支、index 或工作树。同名 ref 已指向同一 SHA 且已有有效 reflog 时保持幂等；旧版 restore 留下的空/缺失 reflog 会在确认 ref SHA 精确且不是当前 checkout 分支后 delete→recreate 同一 SHA 来补写审计 entry，若中途中断再次 restore 即可恢复。指向不同 SHA 时仍整体失败，禁止静默覆盖。
-
-Handoff 不伪造来源机器的原始 operator/`HEAD` reflog、checkout 时间线或本地操作顺序；这些不是 commit graph 的权威组成。精确 commit/parent 历史由 bundle 与 branch refs 恢复，恢复动作本身则由 branch/audit refs 上的 synthetic reflog 记录。检查时应使用 `git reflog show <branch>` 或 `git reflog --all`；普通 `git reflog` 默认只显示当前 `HEAD`，而 `HEAD` 在原地 restore 中按合同保持不变。
-
-**跨版本恢复时必须优先使用 Handoff 内嵌的 `commands/restore_refs.py`。** 旧 baseline 中的 `se.cmd.promotion_handoff` 可能早于当前 Handoff 的 reflog、冲突或恢复合同，不能要求旧代码理解未来 Handoff 语义。仓库 CLI 只有在目标仓库已经包含该 Handoff 实现或更新兼容实现时才视为等价入口；内嵌脚本是随 Handoff checksum 绑定的跨版本权威恢复程序。
-
-只有明确需要两个隔离审查目录时，才允许：
-
-```bash
-se-promotion-handoff clone-histories \
-  --handoff <promotion-handoff.zip> \
-  --promotion-clone-to <promotion-repo> \
-  --exploration-clone-to <exploration-repo>
-```
-
-`clone-histories` 不是默认 restore，也不能用两个新目录代替当前仓库的分支记录。
+分支删除遵守以下不可放宽的条件：
 
 ```text
-promotion-handoff-v2.zip
-├── PROMOTION_HANDOFF.json
-├── artifacts/
-│   ├── promotion.patch
-│   ├── promotion.bundle
-│   ├── exploration.bundle
-│   └── exploration_snapshot.zip
-├── patches/
-│   ├── promotion/*.patch       # 仅线性历史
-│   └── exploration/*.patch     # 仅线性历史
-├── commands/
-│   ├── restore_refs.py
-│   ├── restore_refs.sh
-│   ├── restore_refs.ps1
-│   ├── IMPORT_PLAN.json
-│   └── GIT_COMMANDS.md
-├── PATCH_REPLAY_LIMITATIONS.md
-└── VERIFY.md
+unique commits relative to baseline == 1
+AND branch HEAD is an ancestor of main
 ```
 
-其中 bundle 是精确历史的权威载荷；format-patch 和 binary patch 只是审计/回退载荷。patch 重放存在以下限制：
+只有同时成立时自动化才**允许**删除；并非要求删除。任何多提交 branch、未进入 main 的 branch、HOLD/ARCHIVE branch，或只被不同 commit SHA 重新实现到 promotion 的 exploration branch都必须保留。Exact Patch Replay 自身默认不执行 branch delete。
 
-- 重建 commit SHA 会变化；
-- merge topology 由 bundle 保留；GPG 签名按原 commit object 保留，但来源机器的 operator/`HEAD` reflog 与不可达对象不会作为本地操作历史重建；restore 只新增带 Handoff ID 的 synthetic ref reflog；
-- baseline 漂移、CRLF、文件 mode、submodule/LFS 和 binary conflict 可能导致失败或不同 tree；
-- patch 应用会修改工作树，而 bundle ref import 不会；
-- shell/PowerShell 命令存在平台和引用差异，必须由 checksum 绑定的脚本执行，不能手工省略冲突检查。
+promotion manifest 必须列出 promotion commits 与对应 exploration tree mapping。比如某轮 C5 的 design/preregister 在 exploration 中先 HOLD，后来被正式接受时，manifest 必须明确指出 promotion 中对应的 design commit 已进入 main；操作员不应再逐分支判断“这个 design 到底要不要 merge”。
 
-旧 v1 handoff 可升级：
+Exact Patch Replay v1 只接受线性历史。含 merge commit 的探索历史仍应由 Git bundle/snapshot 保存原对象和 topology；正式 promotion 应清理或重做成线性接受序列后再 replay。不得把 flatten 后的 patch series描述成原 merge topology。
 
-```bash
-se-promotion-handoff upgrade \
-  --handoff <old-v1-handoff.zip> \
-  --output <new-v2-handoff.zip>
+完整项目交付默认把本轮 replay payload 放进项目内部，例如：
+
+```text
+handoffs/<scope>_exact_patch_replay_v1/
+├── REPLAY_MANIFEST.json
+├── replay.py
+├── replay.sh
+├── README.md
+└── patches/
+    ├── exploration/*.patch
+    └── promotion/*.patch
 ```
 
-每轮最终说明必须至少给出 `verify` 与原地 `restore --project .` 命令；若用户明确要求隔离审查，再附 `clone-histories`。只有完整 handoff 可称为 promotion history handoff；单独 patch 只能称为 tree migration artifact。
+这样下一轮只需一个完整项目包；旧 handoff zip、bundle、snapshot 可以继续作为历史归档，但不再要求操作员在多个恢复工件之间选择。
 
 portable exploration snapshot 必须包含：
 

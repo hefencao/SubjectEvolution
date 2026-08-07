@@ -57,16 +57,14 @@
 
 Git 工件职责必须区分：
 
-- release project archive 是 main 源码快照，故意不含 `.git`，不能用于恢复原 commit SHA、继续探索分支或直接 cherry-pick；
-- portable exploration snapshot 必须内嵌自包含 Git bundle，另带 cumulative binary patch、commit graph，并在线性历史时带 format-patch series；
-- exploration record 只是项目外索引，单独的 commit SHA 在缺少 bundle/原仓库时不可移植；
-- 跨机器继续多提交分支时必须恢复 bundle；只需要最终树时才使用 cumulative patch；
-- 含 merge commit 的探索可以由 bundle 原样恢复，但默认不得把 merge commit列为 promotion commit，应清理历史或在 promotion 分支重做。
-- 由探索分支产生的 promotion patch 只能表示最终树差异，禁止单独称为完整交接；必须同时生成 promotion handoff，绑定 promotion bundle、原 exploration snapshot、selected commits、promotion commits 和 tree relation。
-- 每轮只要交付 complete promotion handoff，最终回复必须给出可直接执行的 `verify` 与当前仓库原地 `restore --project .` 命令。该 restore 必须导入 exact promotion/exploration refs，不得创建额外仓库、切换分支或修改工作树。只有明确需要隔离审查时才使用 `clone-histories`。若上一轮遗漏或命令实测不符，下一轮必须先修复并补齐。
-
-- promotion handoff v2 必须直接携带 promotion/exploration bundles、可用时的两侧 format-patch series、原子 ref import plan 和自包含 restore script；patch series 只作审计/非同一历史重放，不得替代 bundle。
-- 原地 restore 遇到同名分支且 SHA 不同时必须整体失败，禁止静默覆盖；同 SHA 应幂等。恢复后 `HEAD`、当前分支、index 和 worktree 必须不变。
+- 完整项目 handoff archive 可以包含 `.git`，用于直接继续当前正式 main 和仍需保留的本地分支；release source archive 仍可按发布需要排除 `.git`，二者不得混称。
+- **线性 exploration/promotion 历史的默认跨机器恢复协议是 `Exact Patch Replay v1`**：每个 commit 使用 `git format-patch -k --binary --full-index`，manifest 绑定 baseline、原 commit/tree、author/committer 时间与 patch SHA；恢复脚本使用正常的 `git switch -c`、`git am -k --3way` 和 `git merge --ff-only`，每步必须重建出原 commit SHA，否则在 main 移动前失败。
+- `git bundle`、portable exploration snapshot 与旧 `promotion handoff v2` 只保留为 merge topology/历史归档和旧工件兼容，不再作为线性历史的默认 restore。禁止用 `git update-ref` 或 synthetic reflog 冒充正常 branch replay。
+- Exact Patch Replay 必须验证 `git log <branch>`、`git reflog <branch>` 与 `git reflog main`；branch commit 的 reflog 必须来自正常 `git am`，不能只验证 ref 指向。
+- replay 中途失败时不得删除已经生成的 branch。若 branch 是目标历史的精确前缀且每个已有 commit 都有正常 `am:` reflog，则下次从下一 patch 继续；若旧工具留下“正确 HEAD 但无 commit replay reflog”的 ref-only branch，必须先**改名保留**为 `*.legacy-ref-only-<sha>`，再用原分支名正常 replay，禁止删除后重建来掩盖历史。
+- **分支删除硬规则**：自动化或代理只允许删除“相对其基线恰好一个提交，且该同一 commit 已经是 `main` 祖先”的分支。多提交分支、未合并分支、HOLD/ARCHIVE 分支、以及仅被不同 SHA 的 promotion 重新实现过的 exploration 分支一律不得删除。Exact Patch Replay 默认不自动删除任何分支。
+- promotion manifest 必须明确列出每个 promotion commit，以及按 exact tree 对应的 exploration commit。被正式接受的 design/preregister 提交也必须出现在 promotion 序列中，不能留给操作员逐分支猜测是否需要 merge。
+- 含 merge commit 的历史不能由 Exact Patch Replay v1 伪装成线性历史；必须保留 Git bundle/snapshot 做归档，并在 promotion 上清理/重做为可审查的线性接受序列，或升级未来明确支持 merge topology 的 replay 协议。
 
 portable handoff 必须来自干净、具名的 Git 分支，并验证 baseline 是 HEAD 祖先；未提交工作树不得仅靠 manifest 中的 HEAD 冒充已封缄状态。
 

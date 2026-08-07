@@ -67,8 +67,9 @@ def test_agents_enforces_git_title_branch_and_document_placement() -> None:
     assert "不得整体合并探索分支" in text
     assert "se-workspace exploration-record" in text
     assert "package_exploration_snapshot.py" in text
-    assert "最终回复必须给出可直接执行的 `verify` 与当前仓库原地 `restore --project .` 命令" in text
-    assert "clone-histories" in text
+    assert "Exact Patch Replay v1" in text
+    assert "git am -k --3way" in text
+    assert "failed" not in text.lower() or "replay" in text.lower()
     assert "se-workspace path patch" in text
     assert "se-study config --set-patch-dir" not in text
     assert "\nPATCH_DIR=" not in text
@@ -109,16 +110,14 @@ def test_exploration_is_held_outside_main_until_explicit_promotion() -> None:
     assert "PROJECT_ARCHIVE_HANDOFF.json" in governance
     assert "EXPLORATION_HISTORY/history.bundle" in governance
     assert "record 只负责索引" in governance
-    assert "promotion handoff" in governance
-    assert "promotion.patch" in governance
-    assert "promotion.bundle" in governance
-    assert "se-promotion-handoff verify" in governance
-    assert "se-promotion-handoff restore" in governance
-    assert "--project ." in governance
-    assert "clone-histories" in governance
-    assert "git update-ref" in governance
-    assert "--create-reflog" in governance
-    assert "PATCH_REPLAY_LIMITATIONS.md" in governance
+    assert "Exact Patch Replay v1" in governance
+    assert "git format-patch -k --binary --full-index" in governance
+    assert "git am -k --3way" in governance
+    assert "git merge --ff-only" in governance
+    assert "update-ref" in governance and "不再作为线性历史默认恢复语义" in governance
+    assert "legacy-ref-only" in governance
+    assert "unique commits relative to baseline == 1" in governance
+    assert "任何多提交 branch" in governance
     assert "main 版本只在 `PROMOTE` 后更新" in profiles
     assert "snapshot 不是 release" in governance
 
@@ -236,9 +235,13 @@ def test_build_before_audit_and_no_single_resource_feedback_rules() -> None:
     assert "不能成为无限追加审计轮次的理由" in text
 
 
-def test_handoff_restore_reflog_boundary_is_documented() -> None:
+def test_exact_patch_replay_reflog_and_branch_preservation_boundary_is_documented() -> None:
     text = _text("docs/PROJECT_GOVERNANCE.md")
-    assert "synthetic restore reflog" in text
-    assert "SubjectEvolution handoff restore <handoff-id>" in text
-    assert "git reflog --all" in text
-    assert "HEAD` reflog" in text
+    assert "旧 `promotion handoff v2`" in text
+    assert "synthetic reflog" in text
+    assert "降级为历史兼容" in text
+    assert "git reflog <branch>" in text
+    assert "git reflog main" in text
+    assert "正常的 `am:` reflog" in text
+    assert "不得删除已经生成的 replay 分支" in text
+    assert "legacy-ref-only" in text
