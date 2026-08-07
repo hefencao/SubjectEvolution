@@ -2636,7 +2636,7 @@
   },
   "subject_vm_thought_chain_independent_replication_contract": {
     "registry": "protocols/targets/subject_vm_thought_chain_independent_replication_256_v1.json",
-    "registry_sha256": "6f2b019ba60937158827139aac80d055b0bf347e1c3a529964b6d0e724a23489",
+    "registry_sha256": "a887cf52bc5463a824a8e9d3a01664a3700829beb0d6b08e6a00384c9cffeb1c",
     "source_panel": [
       14301,
       14302,
@@ -2652,6 +2652,9 @@
     "scale_repair_observations_used_for_pass_fail": false,
     "formal_result_available": false,
     "effectiveness_qualified": false,
-    "communication_panel_authorized": false
+    "communication_panel_authorized": false,
+    "input_verification_required": true,
+    "turnover_source_materialized_from_frozen_base": true,
+    "local_frozen_copy_is_advisory": true
   }
 }

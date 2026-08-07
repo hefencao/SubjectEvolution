@@ -3,11 +3,10 @@
 ## 当前迭代身份
 - 当前 main 版本：**`0.193.0`**
 - 进度类型：**`[MAIN-EXP]` 256-founder support scale qualification and independent replication handoff**
-- Git 标题：**`[ENGINEERING] subject-vm: add independent 256-founder replication workflow`**
+- Git 标题：**`[ENGINEERING] subject-vm: harden replication registry input verification`**
 - 集成处置：**`PROMOTE`**（256-founder支持规模正式证据、独立新seed本地执行与assessment工具；不把paired scale repair提升为独立复现）
 - 验证等级：**`INTEGRATION`**；只运行96-tick smoke与合成面板测试，不在此环境运行新的60×1920面板
-- 当前边界：**历史128-founder结果因support最低6<8保持不通过；paired 256-founder规模修复support最低12并通过全部原门，只授权`14301～14306`独立复现。C1仍只阻塞communication扩展**
-
+- 当前边界：**历史128-founder结果因support最低6<8保持不通过；paired 256-founder规模修复只授权`14301～14306`独立复现。独立复现输入现由冻结128-source加`initial_entities=256`规范化材料化，旧派生副本不再阻塞或改变执行。C1仍只阻塞communication扩展**
 ## 类型化任务进度树
 
 ```text
@@ -63,6 +62,7 @@ SubjectEvolution
 │   ├── [DONE] `se-validate` 六级验证计划与机器可读报告
 │   ├── [DONE] 项目外 exploration record 与非 release branch snapshot
 │   ├── [DONE] self-contained Git bundle、patch series 与原 commit SHA 恢复
+│   ├── [DONE] independent-replication `verify-inputs`、project-root 路径与派生 source 规范化材料化
 │   └── [DONE] promotion handoff v2 原地 exact-ref restore、冲突原子拒绝与 v1 upgrade
 └── [DOC-GOV] 文档治理
     ├── [DONE] T28 全面板失败边界与 T29 draw-margin 审计授权冻结
