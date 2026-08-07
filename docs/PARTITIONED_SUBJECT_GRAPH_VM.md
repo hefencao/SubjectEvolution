@@ -228,7 +228,7 @@ T4 已证明该历史内容可跨 observation gap 恢复，但同时形成单 ro
 
 当前机制仍受 T2 低秩边界和每代单 latest-parent lineage 限制；T8 已证明八代 fixed-graph processing 与 gate-dependent dynamics，但仍未证明 branching、多历史 parent、开放式链动力学或可演化 recall 结构，也不证明完整思维链、分布式认知、语义记忆或语言。未来能力不得把极短暂思维链和较长期记忆拆成两套 token；二者必须共享统一 ThoughtEvent vector、identity、lineage、comparator 与 graph ingress，只能通过生命周期、索引、容量和访问成本连续分化。
 
-未来 communication region 只能是统一图与物理 SignalEvent channel 之间的接口区域，不拥有对象指称、词义、价值或语法。不同 seed/区域可以通过不同 signal、node、topology 或 region 分布实现相同功能；跨世界对齐必须保留符号置换和 graph permutation 的等价可能。完整尚未实现的设计边界见 `docs/THOUGHT_EVENT_LANGUAGE_COGNITION.md`。
+communication interface 仍属于统一图与物理 SignalEvent channel 的边界，不拥有对象指称、词义、价值或语法。COMM-C1/C2 已把 direct receiver 分成中立 `ReceivedSignalEventBatch` 与现有 3-channel legacy adapter；SignalEvent metadata不改变16-port输入、不参与attention排序或action ownership。sender侧可演化投影、显式成本与structured ingress仍未实现；跨世界对齐继续保留符号置换和graph permutation等价。
 
 ## 8. 仅用于实验的干预
 
@@ -352,7 +352,7 @@ assessment 必须区分：
 - learned attention/addressing weight；
 - online topology evolution；
 - 语义化 partner、trust 或 role network；
-- 前向 ThoughtEvent recall、思维链与 communication-language mapping；
+- communication sender projection、structured ingress 与 language mapping；
 - Epoch 1 资格或主体性结论。
 
 当前科学前沿和下一任务刻意不写在这里；见 `docs/PROJECT_STATUS.md` 与 `docs/SCIENTIFIC_ISSUES.md`。

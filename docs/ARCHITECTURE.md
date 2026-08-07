@@ -185,7 +185,7 @@ T3 增加一条最小前向 recall 原语：每个主体确定性选择最近一
 
 该 recall 默认关闭；启用后进入 configuration、checkpoint、clone 和 branch identity。计数成本覆盖候选槽扫描、token coordinate 读取、ingress path 和 parent link，但当前不扣除 energy，也不决定 retention。T3 fixed-bootstrap ingress 只进入 readout-only node，不直接回灌 action logits、Objective-Fact 或 value；它证明机制可运行，但不证明延迟信息效用或思维链。
 
-极短暂思维链与较长期记忆仍必须共享一种 ThoughtEvent 表示与 identity；通信区域只能承担 SignalEvent 的发送、传播与接收接口，不拥有对象词义、方位、价值或语法角色。跨 seed、区域或谱系比较不得按词形、node ID 或 region 硬对齐；观察者侧只能通过标准化反事实、功能干预、指称关系和成本结构建立候选映射，且该映射不得反馈进 runtime cognition。完整研究合同见 `docs/THOUGHT_EVENT_LANGUAGE_COGNITION.md`。
+极短暂思维链与较长期记忆仍必须共享一种 ThoughtEvent 表示与 identity。通信接收端已经固定 `physical direct message → ReceivedSignalEventBatch → legacy 3-channel adapter` 边界：中立 batch 保留独立 SignalEvent key、sender/receiver stable ID、emit/scheduled-receive/observation tick、carrier coordinates 与 transport/reception confidence；event metadata 不进入现有 16-port Subject VM，也不拥有对象词义、方位、价值或语法角色。未来 structured sensory ingress只能作为该 seam 的另一 adapter，不得迫使物理 transport 或 sender identity 重写。完整研究合同见 `docs/THOUGHT_EVENT_LANGUAGE_COGNITION.md`。
 
 ## 8. 证据管线
 

@@ -1,0 +1,42 @@
+{
+  "schema": "se-subject-vm-communication-receiver-c1-assessment-v1",
+  "project_version": "0.193.0",
+  "passed": true,
+  "status": "qualified-neutral-signal-receiver-event-seam-and-legacy-adapter",
+  "study_sha256": "4fd27f845e0868646f82e1dad5278411e58a5051ab49d6f1919588f3b7c910af",
+  "seed_count": 6,
+  "identity_contract": {
+    "passed": true,
+    "signal_event_keys_unique_within_seed": true,
+    "source_replacement_changes_event_identity": true,
+    "thought_event_identity_shared": false
+  },
+  "transport_provenance_contract": {
+    "passed": true,
+    "sender_receiver_stable_ids_retained": true,
+    "emit_scheduled_receive_observation_ticks_retained": true,
+    "transport_and_reception_confidence_retained": true
+  },
+  "legacy_adapter_contract": {
+    "passed": true,
+    "neutral_carriers_not_mutated_by_legacy_classification": true,
+    "legacy_subject_vm_input_ports_unchanged": true,
+    "event_metadata_not_an_action_owner": true
+  },
+  "authorized_claims": [
+    "direct physical messages can materialize a role-neutral receiver-event batch before legacy three-channel semantic adaptation",
+    "SignalEvent receiver identity/provenance is separate from ThoughtEvent identity and can survive source replacement, delay and receiver transduction",
+    "the existing three-channel policy/Subject-VM ingress remains a legacy adapter and is not changed by this receiver seam"
+  ],
+  "forbidden_claims": [
+    "ThoughtEvent or node state can already project an evolvable carrier payload",
+    "sender physical cost is qualified by this receiver study",
+    "structured sensory ingress, factorization, category formation, homomorphic mapping or language",
+    "communication improves ecological outcomes or thought-chain effectiveness"
+  ],
+  "subject_graph_emission_mapping_qualified": false,
+  "sender_energy_cost_qualified": false,
+  "communication_factorial_authorized": false,
+  "next_stage": "Build C3 bounded ThoughtEvent/node-state to carrier emission projection with explicit physical cost, while keeping ReceivedSignalEventBatch as the receiver seam and the legacy three-channel adapter as a compatibility path.",
+  "assessment_sha256": "bf472e5f12b54d6a034abff9cb18661a4b202e08815ed4258df0fff94eb8185b"
+}

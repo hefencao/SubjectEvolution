@@ -266,6 +266,10 @@ T8 因此资格化有界 repeated processing，同时否定“lineage 越深就�
 - 固定词义；
 - 预设语法角色。
 
+COMM-C1/C2 已实现 receiver 侧最小 seam：direct physical message 先形成 `ReceivedSignalEventBatch`，保留独立 event key、sender/receiver stable ID、emit/scheduled-receive/observation tick、carrier coordinates 与 transport/reception confidence；随后才由 legacy adapter执行历史三通道 classification，并继续送入现有 `signal-0..2`。该 seam 不增加新的 Subject VM port，也不把 event metadata 作为 action owner。未来 ST-0/structured sensory ingress 若启用，应复用同一 neutral batch作为另一 adapter，而不是重写物理 transport。
+
+当前尚未实现 sender 侧 ThoughtEvent/node-state→carrier projection，因此本阶段不能称为主体间认知通信资格，也不授权 communication factorial。
+
 区域只是塑形和接口偏置，不是独立语言认知网络。语言单位可以成为分布式认知状态的公共可传输把手，但不等于完整认知状态。
 
 ### 5.2 ThoughtEvent 与 SignalEvent 必须分离身份

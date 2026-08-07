@@ -2,11 +2,11 @@
 版本：**0.193.0**
 ## 当前迭代身份
 - 当前 main 版本：**`0.193.0`**
-- 进度类型：**`[MAIN-EXP]` independent 256-founder thought-chain replication + Handoff reflog engineering**
-- Git 标题：**`[MAIN-EXP] cognition: freeze independent long-horizon thought-chain replication`**
-- 集成处置：**`PROMOTE`**（独立新seed复现正式证据与Handoff synthetic restore reflog；不扩大到communication、双cue、fitness或runtime默认）
+- 进度类型：**`[EVOLVE-SUBJECT]` COMM-C1/C2 neutral receiver event seam + legacy adapter**
+- Git 标题：**`[EVOLVE-SUBJECT] communication: separate raw receiver events from legacy signal ingress`**
+- 集成处置：**`PROMOTE`**（可复用receiver seam与legacy parity；不晋升sender投影、communication factorial、ST-0或语言）
 - 验证等级：**`INTEGRATION`**；不运行新的大规模长tick面板
-- 当前边界：**`14301～14306` 独立256-founder复现已通过：support最低12、四个mechanism blocks全部通过、reactive/delayed validity 30/30、六source integrity consequence通过。仅授权无communication、单cue delayed contingency、五注册controls下的ordered own-ThoughtEvent chain长程效应；下一主体构建边界为communication interface / SignalEvent mapping**
+- 当前边界：**COMM-C1/C2已资格：direct physical message先形成中立 `ReceivedSignalEventBatch`，再由legacy adapter恢复现有3-channel ingress；SignalEvent metadata不成为action owner。下一主体边界是C3 bounded ThoughtEvent/node-state→carrier emission projection与显式物理成本**
 ## 类型化任务进度树
 ```text
 SubjectEvolution
@@ -53,7 +53,7 @@ SubjectEvolution
 │   ├── [DONE-NOT-QUALIFIED] 128-founder 1920面板；机制门通过但共同support最低6<8
 │   ├── [DONE-SCALE] paired 256-founder / 16×16规模修复；support最低12，仅资格化底物
 │   ├── [DONE-REPLICATED] 新seed `14301～14306` 256-founder独立复现；support最低12，四block与因果有效性全部通过
-│   ├── [NEXT] communication interface / SignalEvent mapping；完成后再建独立communication factorial
+│   ├── [DONE-PREREQUISITE] COMM-C1/C2 neutral receiver-event seam + legacy 3-channel adapter；[NEXT] C3 bounded sender projection + physical cost
 │   └── [PARKED] delayed-two-cue composition 行为资格；与communication保持正交
 ├── [ENGINEERING] 运行时、工具、测试与打包
 │   ├── [DONE] 完整 masked action probability 的 study-only 只读重建

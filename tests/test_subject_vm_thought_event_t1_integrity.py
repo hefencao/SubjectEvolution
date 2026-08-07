@@ -33,7 +33,7 @@ def test_epoch_contract_marks_t1_through_sg03_natural_reencounter_boundary() -> 
     )
     assert epoch["project_version"] == "0.193.0"
     assert epoch["current_stage"] == (
-        "thought-chain-independent-256-founder-long-horizon-replicated-signal-mapping-next"
+        "communication-receiver-c1-c2-qualified-emission-mapping-next"
     )
     assert epoch["thought_event_t1_contract"]["forward_recall"] is False
     design = epoch["thought_event_language_design_contract"]
@@ -183,7 +183,7 @@ def test_epoch_contract_marks_t1_through_sg03_natural_reencounter_boundary() -> 
     assert design["sg03_permanent_retention_authorized"] is False
     assert design["t30_automatic_intervention_authorized"] is False
     assert design["next_implementation_stage"] == (
-        "EVOLVE-SUBJECT-communication-interface-signal-event-mapping"
+        "EVOLVE-SUBJECT-C3-bounded-signal-emission-projection-and-cost"
     )
 
 

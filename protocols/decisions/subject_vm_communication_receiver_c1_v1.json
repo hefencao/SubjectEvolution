@@ -1,0 +1,24 @@
+{
+  "schema": "se-subject-vm-communication-receiver-c1-decision-v1",
+  "project_version": "0.193.0",
+  "task_title": "[EVOLVE-SUBJECT] communication: separate raw receiver events from legacy signal ingress",
+  "integration_disposition": "promote",
+  "promotion_basis": [
+    "reusable-communication-interface",
+    "future-structured-ingress-seam",
+    "legacy-parity-evidence"
+  ],
+  "validation_profile": "integration",
+  "study_sha256": "4fd27f845e0868646f82e1dad5278411e58a5051ab49d6f1919588f3b7c910af",
+  "assessment_sha256": "bf472e5f12b54d6a034abff9cb18661a4b202e08815ed4258df0fff94eb8185b",
+  "status": "qualified-neutral-signal-receiver-event-seam-and-legacy-adapter",
+  "neutral_receiver_event_seam_qualified": true,
+  "legacy_adapter_qualified": true,
+  "subject_graph_emission_mapping_qualified": false,
+  "sender_energy_cost_qualified": false,
+  "communication_factorial_authorized": false,
+  "structured_sensory_ingress_authorized": false,
+  "next_boundary": "Build C3 bounded ThoughtEvent/node-state to carrier emission projection with explicit physical cost, while keeping ReceivedSignalEventBatch as the receiver seam and the legacy three-channel adapter as a compatibility path.",
+  "target_registry_sha256": "90865686558b1b982fc01af4a43a3f3ba9520587c2ab18d63f52589f92ff94a7",
+  "decision_sha256": "4a4dd961b84ac4332aa08c54bdc229925c31ab6608e40f60bc6a7e43102a1a64"
+}
