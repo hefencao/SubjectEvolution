@@ -1,0 +1,53 @@
+{
+  "schema": "se-subject-vm-communication-causal-c4-target-v1",
+  "project_version": "0.193.0",
+  "status": "preregistered-controlled-causal-factorial",
+  "seed_panel": [
+    15031,
+    15032,
+    15033,
+    15034,
+    15035,
+    15036
+  ],
+  "conditions": [
+    "receiver-current-visible",
+    "sender-only-asymmetric"
+  ],
+  "arms": [
+    "intact-communication",
+    "shuffled-sender-content-equal-cost",
+    "zero-content-equal-cost",
+    "transport-cut-equal-sender-cost",
+    "receiver-cut-equal-sender-transport",
+    "no-direct-communication-no-projection-cost"
+  ],
+  "fixed_instrument": {
+    "pairs_per_seed": 12,
+    "low_carrier": 1.82,
+    "high_carrier": 2.0,
+    "receiver_threshold": 1.91,
+    "carrier_coordinate": 0,
+    "carrier_semantics_preassigned": false,
+    "receiver_graph_is_evolved_protocol": false
+  },
+  "qualification_gates": {
+    "reactive_all_arms_correct_fraction_minimum": 0.99,
+    "asymmetric_intact_correct_fraction_minimum": 0.99,
+    "asymmetric_intact_minus_shuffled_minimum": 0.25,
+    "asymmetric_minus_reactive_intact_minus_shuffled_minimum": 0.25,
+    "all_asymmetric_controls_correct_fraction_maximum": 0.75,
+    "sender_projection_cost_equal_across_equal_cost_controls": true,
+    "transport_cut_preserves_sender_projection_cost": true,
+    "receiver_cut_preserves_physical_delivery": true
+  },
+  "forbidden": {
+    "language_claim": true,
+    "ecological_or_fitness_benefit_claim": true,
+    "semantic_carrier_labels": true,
+    "structured_ingress_or_st0": true,
+    "outcome_driven_threshold_tuning": true
+  },
+  "ecological_communication_factorial_authorized_before_result": false,
+  "registry_sha256": "38722c431fd73e9c262a87f38b4585f44166190bea0781291ac8c82426e46a46"
+}

@@ -1,0 +1,101 @@
+{
+  "schema": "se-subject-vm-communication-causal-c4-assessment-v1",
+  "project_version": "0.193.0",
+  "passed": false,
+  "status": "c4-causal-communication-factorial-not-qualified",
+  "study_sha256": "c7bc2f14cd0412b3223cf9e751859fa5cf72595abbd4e68c390d305ea5f4452e",
+  "seed_count": 6,
+  "pairs_per_seed": 12,
+  "correct_choice_fraction": {
+    "receiver-current-visible": {
+      "intact-communication": 1.0,
+      "shuffled-sender-content-equal-cost": 1.0,
+      "zero-content-equal-cost": 1.0,
+      "transport-cut-equal-sender-cost": 1.0,
+      "receiver-cut-equal-sender-transport": 1.0,
+      "no-direct-communication-no-projection-cost": 1.0
+    },
+    "sender-only-asymmetric": {
+      "intact-communication": 1.0,
+      "shuffled-sender-content-equal-cost": 0.8333333333333334,
+      "zero-content-equal-cost": 0.5,
+      "transport-cut-equal-sender-cost": 0.5,
+      "receiver-cut-equal-sender-transport": 0.5,
+      "no-direct-communication-no-projection-cost": 0.5
+    }
+  },
+  "factorial": {
+    "reactive_all_arms_at_least_0_99": true,
+    "asymmetric_intact_at_least_0_99": true,
+    "asymmetric_intact_minus_shuffled": 0.16666666666666663,
+    "delayed_minus_reactive_intact_minus_shuffled_interaction": 0.16666666666666663,
+    "all_asymmetric_controls_at_most_0_75": false
+  },
+  "causal_controls": {
+    "sender_projection_cost_equal_across_communication_controls": true,
+    "intact_physical_transport_exact": true,
+    "transport_receiver_and_no_direct_cuts_exact": true
+  },
+  "per_seed": [
+    {
+      "seed": 15031,
+      "cost_exact": true,
+      "intact_transport_exact": true,
+      "cuts_exact": true
+    },
+    {
+      "seed": 15032,
+      "cost_exact": true,
+      "intact_transport_exact": true,
+      "cuts_exact": true
+    },
+    {
+      "seed": 15033,
+      "cost_exact": true,
+      "intact_transport_exact": true,
+      "cuts_exact": true
+    },
+    {
+      "seed": 15034,
+      "cost_exact": true,
+      "intact_transport_exact": true,
+      "cuts_exact": true
+    },
+    {
+      "seed": 15035,
+      "cost_exact": true,
+      "intact_transport_exact": true,
+      "cuts_exact": true
+    },
+    {
+      "seed": 15036,
+      "cost_exact": true,
+      "intact_transport_exact": true,
+      "cuts_exact": true
+    }
+  ],
+  "authorized_claims": [],
+  "observed_evidence_not_qualified": {
+    "asymmetric_intact_correct_fraction": 1.0,
+    "asymmetric_generic_shuffle_correct_fraction": 0.8333333333333334,
+    "asymmetric_zero_transport_receiver_no_direct_correct_fraction": {
+      "zero-content-equal-cost": 0.5,
+      "transport-cut-equal-sender-cost": 0.5,
+      "receiver-cut-equal-sender-transport": 0.5,
+      "no-direct-communication-no-projection-cost": 0.5
+    },
+    "generic_shuffle_manipulation_sufficient": false
+  },
+  "forbidden_claims": [
+    "the fixed carrier amplitude protocol is an evolved language",
+    "communication has ecological or fitness benefit",
+    "natural selection favors communication",
+    "structured sensory ingress or ST-0 is implemented",
+    "object reference, syntax or compositional language is qualified"
+  ],
+  "controlled_communication_mechanism_qualified": false,
+  "ecological_communication_factorial_authorized": false,
+  "language_claim_authorized": false,
+  "next_stage": "Do not run ecological communication experiments; repair C4 without semantic carrier labels or outcome-driven tuning.",
+  "assessment_sha256": "aa30104380929807e11499af9774631013153819614b18f9c1c4de0093fcc3b4"
+}

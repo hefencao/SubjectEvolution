@@ -1,0 +1,16 @@
+{
+  "schema": "se-subject-vm-communication-causal-c4-decision-v1",
+  "project_version": "0.193.0",
+  "status": "not-qualified-generic-shuffle-manipulation-insufficient",
+  "integration_disposition": "promote-negative-evidence",
+  "validation_profile": "integration",
+  "study_sha256": "c7bc2f14cd0412b3223cf9e751859fa5cf72595abbd4e68c390d305ea5f4452e",
+  "assessment_sha256": "aa30104380929807e11499af9774631013153819614b18f9c1c4de0093fcc3b4",
+  "formal_assessment_fixture": "tests/fixtures/subject_vm_communication_causal_c4_v1.json",
+  "controlled_communication_mechanism_qualified": false,
+  "ecological_communication_factorial_authorized": false,
+  "language_claim_authorized": false,
+  "failure_boundary": "generic deterministic cross-subject shuffled sender content remained 0.8333333333 correct in the asymmetric binary-cue task, so the frozen intact-minus-shuffle and control-cap gates failed while zero/transport/receiver/no-direct cuts were 0.5 and intact was 1.0",
+  "repair_rule": "do not lower gates or tune carrier/threshold; use an independent balanced content intervention that preserves the complete content multiset and equal-cost sender path while breaking every own-cue mapping",
+  "decision_sha256": "0114b7408369b6b901796c2d744968fb6c69f9e7722b314f09063da06c1951da"
+}
