@@ -2,11 +2,12 @@
 版本：**0.193.0**
 ## 当前迭代身份
 - 当前 main 版本：**`0.193.0`**
-- 进度类型：**`[EVOLVE-SUBJECT]` COMM-C3 role-neutral sender projection + physical cost**
-- Git 标题：**`[EVOLVE-SUBJECT] communication: add bounded Subject Graph carrier projection`**
-- 集成处置：**`PROMOTE`**（可复用sender projection、inheritance与显式成本；不晋升communication生态收益、ST-0或语言）
+- 进度类型：**`[MAIN-EXP]` COMM-C4/C4b causal communication chain**
+- Git 标题：**`[MAIN-EXP] communication: qualify complete causal sender-to-receiver action chain`**
+- 集成处置：**`PROMOTE`**（C4 v1失败作为 manipulation evidence保留；C4b资格化完整受控通信因果链，不晋升生态收益、语言或ST-0）
 - 验证等级：**`INTEGRATION`**；不运行新的大规模长tick面板
-- 当前边界：**COMM-C1/C2 receiver seam与COMM-C3 sender projection均已资格；ThoughtEvent可经普通recall→node state→无语义carrier→physical direct SignalEvent→neutral receiver batch。下一边界是C4因果communication factorial**
+- 当前边界：**COMM-C1/C2 receiver seam、C3 sender projection与C4b完整 ThoughtEvent→SignalEvent→receiver real-action 因果链已资格；下一阶段是C5生态communication off/on factorial设计，较大/较长面板默认本地执行**
+
 ## 类型化任务进度树
 ```text
 SubjectEvolution
@@ -55,7 +56,9 @@ SubjectEvolution
 │   ├── [DONE-REPLICATED] 新seed `14301～14306` 256-founder独立复现；support最低12，四block与因果有效性全部通过
 │   ├── [DONE-PREREQUISITE] COMM-C1/C2 neutral receiver-event seam + legacy 3-channel adapter
 │   ├── [DONE-PREREQUISITE] COMM-C3 role-neutral Subject Graph sender projection + content-independent physical cost
-│   ├── [NEXT] C4 causal communication factorial；sender content / transport / receiver availability分离
+│   ├── [DONE-NOT-QUALIFIED] COMM-C4 v1 generic shuffle control；asymmetric shuffle=0.8333，manipulation不足
+│   ├── [DONE-PREREQUISITE] COMM-C4b完整因果通信链；balanced opposite/zero/transport/receiver/no-direct controls通过
+│   ├── [NEXT] C5生态communication off/on factorial；较大/较长面板默认本地执行
 │   └── [PARKED] delayed-two-cue composition 行为资格；与communication保持正交
 ├── [ENGINEERING] 运行时、工具、测试与打包
 │   ├── [DONE] 完整 masked action probability 的 study-only 只读重建
@@ -73,13 +76,10 @@ SubjectEvolution
 ```
 ## 探索与 main 晋升边界
 后续 `[PARAM-EXP]` 和 `[BRANCH-EXP]` 默认使用 `HOLD`：允许在分支上连续提交、冻结项目外证据并生成 exploration snapshot，但不改 main 版本、不写 CHANGELOG、不整体 merge，也不自动执行全量测试。没有重要证据、复用工具、正式默认参数或真实修复时，分支记录为 `HOLD/ARCHIVE`。
-
 需要晋升时，从 main 新建 `promote/<scope>`，只挑拣或重新实现被接受的提交，再按最终影响选择 `SCOPED/INTEGRATION/FULL/RELEASE`。main 提交按被接受的机制或证据组织，不按每轮参数探索组织。
 ## SG-04 one-proposal multi-history aggregation 冻结边界
 本轮复用 SG-04 四 source、20 target 的 read-only trace，注册 top-1、duplicate-primary、zero-contrast-secondary、equal-fact mean 与 equal-proposal mean。两个控制和当前 runtime equal-fact 语义均 20/20 精确重建。
-
 所有 profile 每 event 只输出一个 proposal，并共享一个 event L1 budget。Top-2 相比 top-1 至少新增一个 distinct history read 与 21 个 Objective-Fact coordinate reads；该计数尚未转换为实体能量 debit。
-
 Equal-fact 与 equal-proposal 在 16/20 target 的 vector 上不同，并在 2/20 target 改变 bounded-delta sign、3/20 target 改变 transaction availability；只有 2/4 source 结构稳健。因此 one-proposal 合同已资格，但 normalization placement、physical cost 和 source-health 均未资格。禁止从该 panel 选择一个“更好”的聚合方案，也不授权 runtime top-2、多头、retention 或永久写入。
 ## T24 冻结边界
 T24 在旧 panel `13801～13803` 与新 panel `13901～13903` 上重新运行安全尺度 `0.0000078125`、五臂 shared-checkpoint controls、480 tick horizon、健康门与 mutation-off 合同。study-only observer 每 tick 重建 authoritative policy mask 下的完整 `P(REPRODUCE)`，并分别记录 sampled body action 与最终 reproduction intent。

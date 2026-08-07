@@ -1,7 +1,7 @@
 {
   "schema": "se-subject-graph-vm-contract-v1",
   "contract_id": "partitioned-subject-graph-vm-v1",
-  "status": "communication-sender-c3-qualified-causal-factorial-next",
+  "status": "communication-c4b-causal-chain-qualified-ecological-factorial-next",
   "project_version": "0.193.0",
   "principle": "The runtime may prescribe a general cognitive architecture and causal phase order, but must not prescribe concrete cognitive contents, subjective valence, social concepts or role conclusions.",
   "graph_model": {
@@ -82,7 +82,7 @@
     "d1x_d1y": "rejected-as-primary-subject-model-retained-as-fixed-cognition-baseline",
     "trust_group_graph": "legacy-observational-structure-not-subject-vm"
   },
-  "current_stage": "communication-sender-c3-qualified-causal-factorial-next",
+  "current_stage": "communication-c4b-causal-chain-qualified-ecological-factorial-next",
   "stage_2_contract": {
     "decision_file": "protocols/decisions/subject_graph_vm_activation_v1.json",
     "input_port_schema": "objective-entity-input-ports-v1",
@@ -1019,16 +1019,16 @@
     "next_project_boundary": "evolve-subject-unified-thought-event-chain-substrate"
   },
   "thought_event_language_design_contract": {
-    "status": "communication-sender-c3-qualified-causal-factorial-next",
+    "status": "communication-c4b-causal-chain-qualified-ecological-factorial-next",
     "authoritative_document": "docs/THOUGHT_EVENT_LANGUAGE_COGNITION.md",
-    "next_implementation_stage": "MAIN-EXP-C4-causal-communication-factorial",
+    "next_implementation_stage": "MAIN-EXP-C5-ecological-communication-factorial-design-and-local-execution",
     "single_thought_representation": true,
     "short_and_long_memory_differ_only_by_lifecycle_index_cost": true,
     "rethink_action_authorized": false,
     "no_action_authorized": false,
     "confidence_halt_gate_authorized": false,
     "forward_recall_implemented": true,
-    "communication_interface_implemented": false,
+    "communication_interface_implemented": true,
     "language_region_owns_semantics": false,
     "objective_fact_unconditional_thought_feedback": false,
     "observer_mapping_feedback_to_runtime": false,
@@ -1388,7 +1388,7 @@
     "no_thought_no_cost_control_available": true,
     "multi_step_delayed_chain_to_action_qualified": true,
     "temporal_contingency_environment_qualified": true,
-    "communication_interface_signal_event_mapping_qualified": false,
+    "communication_interface_signal_event_mapping_qualified": true,
     "long_horizon_thought_chain_effectiveness_authorized": true,
     "thought_chain_delayed_action_prerequisite_completed": true,
     "thought_chain_delayed_action_prerequisite_qualified": true,
@@ -1417,13 +1417,15 @@
     "communication_receiver_c1_c2_completed": true,
     "communication_neutral_receiver_event_seam_qualified": true,
     "communication_legacy_three_channel_adapter_qualified": true,
-    "communication_subject_graph_emission_mapping_qualified": false,
+    "communication_subject_graph_emission_mapping_qualified": true,
     "communication_factorial_authorized": true,
     "structured_sensory_ingress_authorized": false,
     "communication_receiver_c1_c2_qualified": true,
     "communication_sender_c3_completed": true,
     "communication_sender_c3_qualified": true,
-    "language_claim_authorized": false
+    "language_claim_authorized": false,
+    "communication_causal_chain_qualified": true,
+    "communication_ecological_benefit_qualified": false
   },
   "thought_event_t1_contract": {
     "decision_protocol": "protocols/decisions/subject_vm_thought_event_t1_v1.json",
@@ -2723,5 +2725,41 @@
     "language_claim_authorized": false,
     "study_sha256": "5cdb8859838f0eeb43a6ac9a5d731edde9d00cda96559e6652bb88bc5c45f503",
     "assessment_sha256": "0bd0f8cc506d88088dbc9d5a338b86895bb8951c889e56f97c5502e69876b3fe"
+  },
+  "subject_vm_communication_c4_v1_failure_contract": {
+    "decision_protocol": "protocols/decisions/subject_vm_communication_causal_c4_v1.json",
+    "formal_assessment_fixture": "tests/fixtures/subject_vm_communication_causal_c4_v1.json",
+    "seed_count": 6,
+    "pairs_per_seed": 12,
+    "study_sha256": "c7bc2f14cd0412b3223cf9e751859fa5cf72595abbd4e68c390d305ea5f4452e",
+    "assessment_sha256": "aa30104380929807e11499af9774631013153819614b18f9c1c4de0093fcc3b4",
+    "decision_sha256": "0114b7408369b6b901796c2d744968fb6c69f9e7722b314f09063da06c1951da",
+    "generic_shuffle_correct_fraction": 0.8333333333333334,
+    "generic_shuffle_manipulation_sufficient": false,
+    "controlled_communication_mechanism_qualified": false,
+    "threshold_or_carrier_tuned_after_result": false
+  },
+  "subject_vm_communication_c4b_contract": {
+    "target_registry": "protocols/targets/subject_vm_communication_causal_c4b_v1.json",
+    "decision_protocol": "protocols/decisions/subject_vm_communication_causal_c4b_v1.json",
+    "formal_assessment_fixture": "tests/fixtures/subject_vm_communication_causal_c4b_v1.json",
+    "seed_count": 6,
+    "pairs_per_seed": 12,
+    "study_sha256": "c578d3a507ba33cd8ea6967ef2816eb20d122dc561c57a4b12730e6a4c2dbf5c",
+    "assessment_sha256": "8fe94a8fb6d5477896e08ffe934d2feb779212712befebb22e6cbce7095ef9a8",
+    "target_registry_sha256": "fcd7570baeb7f13084a329904294990dd8017f48232f11bfec67e75aaa78f524",
+    "decision_sha256": "8478c84c22b042cd54a36a9ce776ce8a4c80d95e60df5b3c6ac85d1d522bf899",
+    "reactive_all_arms_correct_fraction": 1.0,
+    "asymmetric_intact_correct_fraction": 1.0,
+    "asymmetric_balanced_opposite_correct_fraction": 0.0,
+    "balanced_opposite_content_multiset_exact": true,
+    "balanced_opposite_breaks_every_own_cue_mapping": true,
+    "equal_sender_projection_cost_exact": true,
+    "physical_transport_and_receiver_cuts_exact": true,
+    "controlled_communication_mechanism_qualified": true,
+    "ecological_communication_factorial_authorized": true,
+    "communication_ecological_benefit_qualified": false,
+    "language_claim_authorized": false,
+    "structured_sensory_ingress_authorized": false
   }
 }

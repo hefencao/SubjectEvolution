@@ -13,7 +13,7 @@ def _load(relative: str) -> dict:
 def test_subject_graph_vm_contract_freezes_partitioned_unified_graph() -> None:
     contract = _load("protocols/epochs/subject_graph_vm_v1.json")
     assert contract["status"] == (
-        "communication-sender-c3-qualified-causal-factorial-next"
+        "communication-c4b-causal-chain-qualified-ecological-factorial-next"
     )
     assert contract["graph_model"]["identity"] == "one-unified-node-edge-identity-space"
     assert contract["graph_model"]["initial_regions"] == [
@@ -27,7 +27,7 @@ def test_subject_graph_vm_contract_freezes_partitioned_unified_graph() -> None:
     assert contract["routing"]["unassigned_credit_allowed"] is True
     assert contract["implementation_stages"][1]["name"] == "inert-schema-storage"
     assert contract["current_stage"] == (
-        "communication-sender-c3-qualified-causal-factorial-next"
+        "communication-c4b-causal-chain-qualified-ecological-factorial-next"
     )
     design = contract["thought_event_language_design_contract"]
     assert design["sg04_addressing_sensitivity_completed"] is True
@@ -36,13 +36,13 @@ def test_subject_graph_vm_contract_freezes_partitioned_unified_graph() -> None:
     assert design["sg04_top1_top2_structurally_robust_source_count"] == 0
     assert design["sg04_runtime_addressing_change_authorized"] is False
     assert design["status"] == (
-        "communication-sender-c3-qualified-causal-factorial-next"
+        "communication-c4b-causal-chain-qualified-ecological-factorial-next"
     )
     assert design["thought_chain_action_prerequisite_completed"] is True
     assert design["thought_chain_action_prerequisite_qualified"] is True
     assert design["long_horizon_thought_chain_effectiveness_authorized"] is True
     assert design["next_implementation_stage"] == (
-        "MAIN-EXP-C4-causal-communication-factorial"
+        "MAIN-EXP-C5-ecological-communication-factorial-design-and-local-execution"
     )
     assert design["thought_chain_p4c_ecological_causal_validity_qualified"] is True
     assert design["long_horizon_ecological_integration_qualified"] is True
@@ -50,6 +50,10 @@ def test_subject_graph_vm_contract_freezes_partitioned_unified_graph() -> None:
     assert design["long_horizon_1920_formal_shard_count"] == 60
     assert design["long_horizon_1920_formal_result_available"] is True
     assert design["long_horizon_1920_effectiveness_qualified"] is True
+    assert design["communication_interface_implemented"] is True
+    assert design["communication_causal_chain_qualified"] is True
+    assert design["communication_ecological_benefit_qualified"] is False
+    assert design["language_claim_authorized"] is False
     execution = contract["subject_vm_thought_chain_long_horizon_execution_contract"]
     assert execution["p4c_qualified"] is True
     assert execution["formal_run_authorized"] is True
@@ -230,7 +234,7 @@ def test_subject_graph_vm_contract_freezes_partitioned_unified_graph() -> None:
     assert p3["two_cue_policy_panel_qualified"] is False
     assert p3["long_horizon_ecological_integration_qualified"] is False
     assert p3["long_horizon_effectiveness_authorized"] is False
-    assert design["communication_interface_implemented"] is False
+    assert design["communication_interface_implemented"] is True
     assert design["language_region_owns_semantics"] is False
     assert design["cross_seed_alignment_requires_functional_relational_evidence"] is True
     assert design["huffman_like_encoding_is_hypothesis_not_contract"] is True

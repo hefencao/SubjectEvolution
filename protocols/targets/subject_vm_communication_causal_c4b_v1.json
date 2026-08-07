@@ -1,0 +1,85 @@
+{
+  "schema": "se-subject-vm-communication-causal-c4b-target-v1",
+  "project_version": "0.193.0",
+  "status": "preregistered-independent-control-repair-factorial",
+  "predecessor_c4_v1": {
+    "study_sha256": "c7bc2f14cd0412b3223cf9e751859fa5cf72595abbd4e68c390d305ea5f4452e",
+    "assessment_sha256": "aa30104380929807e11499af9774631013153819614b18f9c1c4de0093fcc3b4",
+    "status": "c4-causal-communication-factorial-not-qualified",
+    "failure_boundary": "generic deterministic cross-subject shuffle preserved too much binary own-cue information (0.8333333333 correct; frozen gap/cap gates failed)",
+    "observations_used_for_c4b_pass_fail": false
+  },
+  "seed_panel": [
+    15041,
+    15042,
+    15043,
+    15044,
+    15045,
+    15046
+  ],
+  "conditions": [
+    "receiver-current-visible",
+    "sender-only-asymmetric"
+  ],
+  "arms": [
+    "intact-communication",
+    "balanced-opposite-content-equal-cost",
+    "zero-content-equal-cost",
+    "transport-cut-equal-sender-cost",
+    "receiver-cut-equal-sender-transport",
+    "no-direct-communication-no-projection-cost"
+  ],
+  "fixed_instrument": {
+    "pairs_per_seed": 12,
+    "low_carrier": 1.82,
+    "high_carrier": 2.0,
+    "receiver_threshold": 1.91,
+    "carrier_coordinate": 0,
+    "carrier_semantics_preassigned": false,
+    "receiver_graph_is_evolved_protocol": false,
+    "active_projection_path_cost_units": 2,
+    "projection_energy_per_cost_unit": 7.8125e-06
+  },
+  "balanced_opposite_control_contract": {
+    "study_only": true,
+    "runtime_recall_mode_added": false,
+    "content_multiset_preserved_exactly": true,
+    "sender_own_cue_mapping_broken_for_every_pair": true,
+    "donor_mapping_bijective": true,
+    "recall_search_read_projection_transport_cost_preserved": true,
+    "defined_from_controlled_cue_assignment_before_outcomes": true
+  },
+  "qualification_gates": {
+    "reactive_all_arms_correct_fraction_minimum": 0.99,
+    "asymmetric_intact_correct_fraction_minimum": 0.99,
+    "asymmetric_intact_minus_balanced_opposite_minimum": 0.25,
+    "asymmetric_minus_reactive_intact_minus_balanced_opposite_minimum": 0.25,
+    "all_asymmetric_controls_correct_fraction_maximum": 0.75,
+    "balanced_opposite_manipulation_exact": true,
+    "sender_projection_cost_equal_across_equal_cost_controls": true,
+    "transport_cut_preserves_sender_projection_cost": true,
+    "receiver_cut_preserves_physical_delivery": true
+  },
+  "unchanged_from_c4_v1": [
+    "carrier amplitudes",
+    "receiver threshold",
+    "receiver graph",
+    "projection cost",
+    "transport physics",
+    "receiver ingress",
+    "conditions",
+    "pair count",
+    "qualification thresholds"
+  ],
+  "forbidden": {
+    "language_claim": true,
+    "ecological_or_fitness_benefit_claim": true,
+    "semantic_carrier_labels": true,
+    "structured_ingress_or_st0": true,
+    "outcome_driven_threshold_or_carrier_tuning": true,
+    "reuse_c4_v1_observations_for_pass_fail": true,
+    "runtime_opposite_cue_mode": true
+  },
+  "ecological_communication_factorial_authorized_before_result": false,
+  "registry_sha256": "fcd7570baeb7f13084a329904294990dd8017f48232f11bfec67e75aaa78f524"
+}

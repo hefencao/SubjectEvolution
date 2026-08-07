@@ -1,0 +1,102 @@
+{
+  "schema": "se-subject-vm-communication-causal-c4b-assessment-v1",
+  "project_version": "0.193.0",
+  "passed": true,
+  "status": "qualified-c4b-causal-thought-to-signal-to-receiver-action-communication",
+  "study_sha256": "c578d3a507ba33cd8ea6967ef2816eb20d122dc561c57a4b12730e6a4c2dbf5c",
+  "seed_count": 6,
+  "pairs_per_seed": 12,
+  "correct_choice_fraction": {
+    "receiver-current-visible": {
+      "intact-communication": 1.0,
+      "balanced-opposite-content-equal-cost": 1.0,
+      "zero-content-equal-cost": 1.0,
+      "transport-cut-equal-sender-cost": 1.0,
+      "receiver-cut-equal-sender-transport": 1.0,
+      "no-direct-communication-no-projection-cost": 1.0
+    },
+    "sender-only-asymmetric": {
+      "intact-communication": 1.0,
+      "balanced-opposite-content-equal-cost": 0.0,
+      "zero-content-equal-cost": 0.5,
+      "transport-cut-equal-sender-cost": 0.5,
+      "receiver-cut-equal-sender-transport": 0.5,
+      "no-direct-communication-no-projection-cost": 0.5
+    }
+  },
+  "factorial": {
+    "reactive_all_arms_at_least_0_99": true,
+    "asymmetric_intact_at_least_0_99": true,
+    "asymmetric_intact_minus_balanced_opposite": 1.0,
+    "asymmetric_minus_reactive_intact_minus_balanced_opposite_interaction": 1.0,
+    "all_asymmetric_controls_at_most_0_75": true
+  },
+  "causal_controls": {
+    "balanced_opposite_content_multiset_and_inversion_exact": true,
+    "sender_projection_cost_equal_across_equal_cost_controls": true,
+    "intact_physical_transport_exact": true,
+    "transport_receiver_and_no_direct_cuts_exact": true
+  },
+  "per_seed": [
+    {
+      "seed": 15041,
+      "cost_exact": true,
+      "intact_transport_exact": true,
+      "cuts_exact": true,
+      "balanced_opposite_manipulation_exact": true
+    },
+    {
+      "seed": 15042,
+      "cost_exact": true,
+      "intact_transport_exact": true,
+      "cuts_exact": true,
+      "balanced_opposite_manipulation_exact": true
+    },
+    {
+      "seed": 15043,
+      "cost_exact": true,
+      "intact_transport_exact": true,
+      "cuts_exact": true,
+      "balanced_opposite_manipulation_exact": true
+    },
+    {
+      "seed": 15044,
+      "cost_exact": true,
+      "intact_transport_exact": true,
+      "cuts_exact": true,
+      "balanced_opposite_manipulation_exact": true
+    },
+    {
+      "seed": 15045,
+      "cost_exact": true,
+      "intact_transport_exact": true,
+      "cuts_exact": true,
+      "balanced_opposite_manipulation_exact": true
+    },
+    {
+      "seed": 15046,
+      "cost_exact": true,
+      "intact_transport_exact": true,
+      "cuts_exact": true,
+      "balanced_opposite_manipulation_exact": true
+    }
+  ],
+  "authorized_claims": [
+    "under a fixed scientific-instrument protocol, sender-only ThoughtEvent content causally changes receiver real policy action through C3 projection, physical direct SignalEvent transport, C1 receiver ingress and the existing receiver Subject Graph/policy path",
+    "the causal effect is content-specific because a balanced opposite-content intervention preserves the complete binary content multiset and sender-side cost while breaking every sender's own-cue mapping",
+    "the effect is task-demand specific because receiver-current-visible decisions remain correct while communication is causally silenced at decision"
+  ],
+  "forbidden_claims": [
+    "the fixed carrier amplitude protocol is an evolved language",
+    "communication has ecological or fitness benefit",
+    "natural selection favors communication",
+    "structured sensory ingress or ST-0 is implemented",
+    "object reference, syntax or compositional language is qualified",
+    "the study-only opposite-content intervention is a natural communication process"
+  ],
+  "controlled_communication_mechanism_qualified": true,
+  "ecological_communication_factorial_authorized": true,
+  "language_claim_authorized": false,
+  "next_stage": "C5 preregister an ecological communication off/on factorial using asymmetric observability; keep the fixed C4b protocol only as a causal instrument and run larger/longer panels locally if required.",
+  "assessment_sha256": "8fe94a8fb6d5477896e08ffe934d2feb779212712befebb22e6cbce7095ef9a8"
+}

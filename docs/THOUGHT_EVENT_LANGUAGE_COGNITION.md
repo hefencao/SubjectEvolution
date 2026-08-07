@@ -268,7 +268,9 @@ T8 因此资格化有界 repeated processing，同时否定“lineage 越深就�
 
 COMM-C1/C2 已实现 receiver 侧最小 seam：direct physical message 先形成 `ReceivedSignalEventBatch`，保留独立 event key、sender/receiver stable ID、emit/scheduled-receive/observation tick、carrier coordinates 与 transport/reception confidence；随后才由 legacy adapter执行历史三通道 classification，并继续送入现有 `signal-0..2`。该 seam 不增加新的 Subject VM port，也不把 event metadata 作为 action owner。未来 ST-0/structured sensory ingress 若启用，应复用同一 neutral batch作为另一 adapter，而不是重写物理 transport。
 
-COMM-C3 已在统一 Subject Graph 节点上增加 `node_signal_port/node_signal_gate` role-neutral sender readout。ThoughtEvent 仍先经普通 recall ingress 形成 node state，再投影为三个无语义 direct carrier；projection structure可继承并接受有界 mutation，成本只按 active path 数结算。公共环境 signal field仍保持历史三通道语义，C3 不增加语言区或专用认知网络。C3 只授权下一步因果 communication factorial，尚未证明通信收益、语言或自然选择。
+COMM-C3 已在统一 Subject Graph 节点上增加 `node_signal_port/node_signal_gate` role-neutral sender readout。ThoughtEvent 仍先经普通 recall ingress 形成 node state，再投影为三个无语义 direct carrier；projection structure可继承并接受有界 mutation，成本只按 active path 数结算。公共环境 signal field仍保持历史三通道语义，C3 不增加语言区或专用认知网络。
+
+COMM-C4 v1 的 generic cross-subject shuffle 在二值 cue 面板中仍保留过多 own-cue information，因此正式拒绝；没有降低门或调整 carrier/receiver threshold。C4b 使用独立 seed 与 study-only balanced opposite-content intervention，在保持全局 content multiset 和 sender projection/transport 成本的同时逐 pair 破坏 own-cue mapping，并资格化完整 `ThoughtEvent → physical SignalEvent → receiver Subject Graph → real action` 因果链。该固定协议仍只是科学仪器，不是演化语言。下一步 C5 只能检验非对称可观测生态中的 communication off/on effect；语言资格仍需5.3的跨情境、未见组合与认知复用合同。
 
 区域只是塑形和接口偏置，不是独立语言认知网络。语言单位可以成为分布式认知状态的公共可传输把手，但不等于完整认知状态。
 

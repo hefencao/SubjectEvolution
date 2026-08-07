@@ -1,0 +1,17 @@
+{
+  "schema": "se-study-definition-v1",
+  "study_id": "d1z_subject_vm_communication_causal_c4b_v1",
+  "title": "C4b causal communication factorial with balanced opposite-content control",
+  "status": "formal-controlled-independent-control-repair",
+  "scientific_stage": "communication-c4b-causal-factorial",
+  "integration_disposition": "hold",
+  "validation_profile": "integration",
+  "authorization": {
+    "seed_count": 6,
+    "pairs_per_seed": 12,
+    "ecological_outcome": false,
+    "language": false,
+    "structured_ingress": false,
+    "old_c4_observations_used_for_pass_fail": false
+  }
+}

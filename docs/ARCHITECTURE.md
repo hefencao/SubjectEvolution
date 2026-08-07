@@ -185,7 +185,7 @@ T3 增加一条最小前向 recall 原语：每个主体确定性选择最近一
 
 该 recall 默认关闭；启用后进入 configuration、checkpoint、clone 和 branch identity。计数成本覆盖候选槽扫描、token coordinate 读取、ingress path 和 parent link，但当前不扣除 energy，也不决定 retention。T3 fixed-bootstrap ingress 只进入 readout-only node，不直接回灌 action logits、Objective-Fact 或 value；它证明机制可运行，但不证明延迟信息效用或思维链。
 
-极短暂思维链与较长期记忆仍必须共享一种 ThoughtEvent 表示与 identity。通信接收端固定 `physical direct message → ReceivedSignalEventBatch → legacy 3-channel adapter` seam；COMM-C3 在同一 Subject Graph 节点上增加默认关闭的 `node_signal_port/node_signal_gate` role-neutral readout，使普通 recall 后的 node state 可投影到三个无预设语义的 direct carrier。projection 结构随出生继承，并可进行有界身份驱动 mutation；物理成本只依赖 active projection path 数，不读取 carrier 内容、receiver 或 outcome。C3 只替换 direct-message carrier，公共环境三通道 signal field 与现有 16-port Subject VM input schema 不变。未来 structured sensory ingress 仍只能作为 neutral receiver batch 的另一 adapter。完整研究合同见 `docs/THOUGHT_EVENT_LANGUAGE_COGNITION.md`。
+极短暂思维链与较长期记忆仍必须共享一种 ThoughtEvent 表示与 identity。通信接收端固定 `physical direct message → ReceivedSignalEventBatch → legacy 3-channel adapter` seam；COMM-C3 在同一 Subject Graph 节点上增加默认关闭的 `node_signal_port/node_signal_gate` role-neutral readout，使普通 recall 后的 node state 可投影到三个无预设语义的 direct carrier。projection 结构随出生继承，并可进行有界身份驱动 mutation；物理成本只依赖 active projection path 数，不读取 carrier 内容、receiver 或 outcome。C4b 已进一步在独立受控面板中资格化 `ThoughtEvent → sender projection → physical direct SignalEvent → neutral receiver ingress → existing receiver Subject Graph → real categorical policy action` 完整因果链；study-only balanced opposite-content intervention只用于打破 own-cue content，不进入runtime。公共环境三通道 signal field 与现有16-port Subject VM input schema不变。未来 structured sensory ingress 仍只能作为 neutral receiver batch 的另一 adapter。完整研究合同见 `docs/THOUGHT_EVENT_LANGUAGE_COGNITION.md`。
 
 ## 8. 证据管线
 

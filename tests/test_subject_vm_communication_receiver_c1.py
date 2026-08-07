@@ -54,7 +54,7 @@ def test_receiver_target_and_decision_are_canonical() -> None:
 def test_epoch_freezes_receiver_seam_without_promoting_communication_factorial() -> None:
     epoch = _load("protocols/epochs/subject_graph_vm_v1.json")
     assert epoch["status"] == (
-        "communication-sender-c3-qualified-causal-factorial-next"
+        "communication-c4b-causal-chain-qualified-ecological-factorial-next"
     )
     contract = epoch["subject_vm_communication_receiver_c1_contract"]
     assert contract["neutral_receiver_event_seam_qualified"] is True

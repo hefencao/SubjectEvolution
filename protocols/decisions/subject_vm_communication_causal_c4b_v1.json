@@ -1,0 +1,19 @@
+{
+  "schema": "se-subject-vm-communication-causal-c4b-decision-v1",
+  "project_version": "0.193.0",
+  "status": "qualified-c4b-causal-thought-to-signal-to-receiver-action-communication",
+  "integration_disposition": "promote",
+  "validation_profile": "integration",
+  "study_sha256": "c578d3a507ba33cd8ea6967ef2816eb20d122dc561c57a4b12730e6a4c2dbf5c",
+  "assessment_sha256": "8fe94a8fb6d5477896e08ffe934d2feb779212712befebb22e6cbce7095ef9a8",
+  "formal_assessment_fixture": "tests/fixtures/subject_vm_communication_causal_c4b_v1.json",
+  "predecessor_c4_v1_assessment_sha256": "aa30104380929807e11499af9774631013153819614b18f9c1c4de0093fcc3b4",
+  "controlled_communication_mechanism_qualified": true,
+  "ecological_communication_factorial_authorized": true,
+  "language_claim_authorized": false,
+  "balanced_opposite_control_study_only": true,
+  "runtime_opposite_cue_mode_added": false,
+  "carrier_or_threshold_tuned_after_c4_v1": false,
+  "next_boundary": "C5 ecological communication off/on factorial under asymmetric observability; larger/longer panel should be prepared for local execution rather than run remotely",
+  "decision_sha256": "8478c84c22b042cd54a36a9ce776ce8a4c80d95e60df5b3c6ac85d1d522bf899"
+}

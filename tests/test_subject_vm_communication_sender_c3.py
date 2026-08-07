@@ -226,6 +226,6 @@ def test_formal_c3_assessment_fixture_and_epoch_are_frozen() -> None:
     assert target["evidence_identity"]["assessment_sha256"] == fixture["assessment_sha256"]
     assert decision["assessment_sha256"] == fixture["assessment_sha256"]
     assert decision["communication_factorial_authorized"] is True
-    assert epoch["status"] == "communication-sender-c3-qualified-causal-factorial-next"
+    assert epoch["status"] == "communication-c4b-causal-chain-qualified-ecological-factorial-next"
     assert epoch["subject_vm_communication_sender_c3_contract"]["communication_factorial_authorized"] is True
     assert epoch["subject_vm_communication_sender_c3_contract"]["structured_ingress_authorized"] is False
