@@ -1,0 +1,29 @@
+{
+  "schema": "se-subject-vm-communication-ecological-c5-decision-v1",
+  "project_version": "0.193.0",
+  "target_registry": "protocols/targets/subject_vm_communication_ecological_c5_v1.json",
+  "target_registry_sha256": "960d4471b4addc0f95b8afc88aa2c13892732067b64823341a48547d5e6a57f6",
+  "study_sha256": "15c465dede4bbb1608fb6a177057601de70d8c7f9fec489c906427f9513a6b69",
+  "assessment_sha256": "d785facf27a633cb455b6b35eca4504e9ddb8ede85337e17ddb3fe4f6b050937",
+  "status": "qualified-c5-instrumented-ecological-communication-bridge",
+  "passed": true,
+  "source_count": 6,
+  "branch_count": 72,
+  "observed_minimum_common_pair_support": 12,
+  "reactive_ready_branch_count": 36,
+  "asymmetric_ready_branch_count": 36,
+  "fixed_instrument_ecological_bridge_qualified": true,
+  "evolved_communication_claim_authorized": false,
+  "fitness_or_natural_selection_claim_authorized": false,
+  "language_claim_authorized": false,
+  "structured_sensory_ingress_authorized": false,
+  "independent_replication_authorized": true,
+  "next_stage": "COMM-C5R-independent-fixed-instrument-ecological-replication",
+  "evidence_boundary": [
+    "The C4b fixed communication instrument remains causally effective after embedding sender debit and receiver task consequence into a real 256-founder birth/death world.",
+    "All 72 branches satisfy the preregistered validity contract and common pair support is 12 >= 8.",
+    "Sender/receiver reservoir roles and the C4b carrier protocol are study instruments, not evolved roles or language.",
+    "Broader demographic/resource outcomes are descriptive and are not scalarized into a communication value."
+  ],
+  "decision_sha256": "24a9fa5abaeeadacf228b7d662b07516b9f46f9ed603eec47c9e902b5e431cde"
+}
