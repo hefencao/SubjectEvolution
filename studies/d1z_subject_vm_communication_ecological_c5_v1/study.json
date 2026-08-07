@@ -1,0 +1,18 @@
+{
+  "schema": "se-study-definition-v1",
+  "study_id": "d1z_subject_vm_communication_ecological_c5_v1",
+  "title": "C5 instrumented ecological communication bridge",
+  "status": "preregistered-local-execution-not-run",
+  "scientific_stage": "communication-c5-ecological-bridge",
+  "integration_disposition": "hold",
+  "validation_profile": "integration",
+  "authorization": {
+    "source_count": 6,
+    "branch_count": 72,
+    "branch_ticks": 480,
+    "remote_formal_run": false,
+    "language": false,
+    "fitness_or_natural_selection": false,
+    "structured_ingress": false
+  }
+}
