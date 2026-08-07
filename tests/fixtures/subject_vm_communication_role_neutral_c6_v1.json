@@ -1,0 +1,218 @@
+{
+  "schema": "se-subject-vm-communication-role-neutral-c6-assessment-v1",
+  "project_version": "0.193.0",
+  "passed": false,
+  "status": "c6-role-neutral-direct-runtime-not-qualified",
+  "target_registry_sha256": "07dea7e40c066a3cc8a36efdc0f032852ae942e09ee274e0bad9635b55465acd",
+  "study_sha256": "9dd974d0319964aae988624339101e8a85a5134892075c95922fbc47a71f9aba",
+  "seed_count": 6,
+  "passed_seed_count": 0,
+  "runtime_ownership_contract": {
+    "signal_action_ordinary_policy_path_retained": true,
+    "public_designer_semantic_signal_side_effect_removed_in_opt_in_mode": true,
+    "subject_graph_direct_carrier_context_invariant": true,
+    "direct_carrier_hidden_from_legacy_semantic_policy_summary": true,
+    "direct_carrier_available_on_existing_subject_vm_signal_ports": false,
+    "subject_vm_port_schema_changed": false,
+    "target_selection_schema": "fixed-first-sampled-partner-v1",
+    "target_selection_subject_owned": false
+  },
+  "backend_boundary": {
+    "cpu_subject_vm_action_path_qualified": false,
+    "numpy_device_ingress_parity_tested": true,
+    "gpu_subject_vm_action_path_qualified": false,
+    "reason": "The existing GPU policy prepare path does not own Subject-VM action-potential integration; C6 does not expand that unrelated backend boundary."
+  },
+  "c5r_boundary": {
+    "c5r_result_required_to_qualify_this_runtime_prerequisite": false,
+    "c5r_formal_observations_consumed": false,
+    "c5r_result_required_before_evolved_communication_claim": true
+  },
+  "per_seed": [
+    {
+      "seed": 15301,
+      "passed": false,
+      "contexts": {
+        "baseline-semantic-context": {
+          "public_semantic_plan_absent": true,
+          "all_direct_messages_emitted": true,
+          "projection_exact": true,
+          "pending_carrier_exact": true,
+          "subject_vm_ingress_exact": false,
+          "legacy_policy_direct_isolation": true,
+          "legacy_classification_not_reused_by_subject_vm": false,
+          "physical_energy_reconstructed": true
+        },
+        "perturbed-semantic-context": {
+          "public_semantic_plan_absent": true,
+          "all_direct_messages_emitted": true,
+          "projection_exact": true,
+          "pending_carrier_exact": true,
+          "subject_vm_ingress_exact": false,
+          "legacy_policy_direct_isolation": true,
+          "legacy_classification_not_reused_by_subject_vm": false,
+          "physical_energy_reconstructed": true
+        }
+      },
+      "semantic_context_invariant": true,
+      "target_selection_blocker_exact": true
+    },
+    {
+      "seed": 15302,
+      "passed": false,
+      "contexts": {
+        "baseline-semantic-context": {
+          "public_semantic_plan_absent": true,
+          "all_direct_messages_emitted": true,
+          "projection_exact": true,
+          "pending_carrier_exact": true,
+          "subject_vm_ingress_exact": false,
+          "legacy_policy_direct_isolation": true,
+          "legacy_classification_not_reused_by_subject_vm": false,
+          "physical_energy_reconstructed": true
+        },
+        "perturbed-semantic-context": {
+          "public_semantic_plan_absent": true,
+          "all_direct_messages_emitted": true,
+          "projection_exact": true,
+          "pending_carrier_exact": true,
+          "subject_vm_ingress_exact": false,
+          "legacy_policy_direct_isolation": true,
+          "legacy_classification_not_reused_by_subject_vm": false,
+          "physical_energy_reconstructed": true
+        }
+      },
+      "semantic_context_invariant": true,
+      "target_selection_blocker_exact": true
+    },
+    {
+      "seed": 15303,
+      "passed": false,
+      "contexts": {
+        "baseline-semantic-context": {
+          "public_semantic_plan_absent": true,
+          "all_direct_messages_emitted": true,
+          "projection_exact": true,
+          "pending_carrier_exact": true,
+          "subject_vm_ingress_exact": false,
+          "legacy_policy_direct_isolation": true,
+          "legacy_classification_not_reused_by_subject_vm": false,
+          "physical_energy_reconstructed": true
+        },
+        "perturbed-semantic-context": {
+          "public_semantic_plan_absent": true,
+          "all_direct_messages_emitted": true,
+          "projection_exact": true,
+          "pending_carrier_exact": true,
+          "subject_vm_ingress_exact": false,
+          "legacy_policy_direct_isolation": true,
+          "legacy_classification_not_reused_by_subject_vm": false,
+          "physical_energy_reconstructed": true
+        }
+      },
+      "semantic_context_invariant": true,
+      "target_selection_blocker_exact": true
+    },
+    {
+      "seed": 15304,
+      "passed": false,
+      "contexts": {
+        "baseline-semantic-context": {
+          "public_semantic_plan_absent": true,
+          "all_direct_messages_emitted": true,
+          "projection_exact": true,
+          "pending_carrier_exact": true,
+          "subject_vm_ingress_exact": false,
+          "legacy_policy_direct_isolation": true,
+          "legacy_classification_not_reused_by_subject_vm": false,
+          "physical_energy_reconstructed": true
+        },
+        "perturbed-semantic-context": {
+          "public_semantic_plan_absent": true,
+          "all_direct_messages_emitted": true,
+          "projection_exact": true,
+          "pending_carrier_exact": true,
+          "subject_vm_ingress_exact": false,
+          "legacy_policy_direct_isolation": true,
+          "legacy_classification_not_reused_by_subject_vm": false,
+          "physical_energy_reconstructed": true
+        }
+      },
+      "semantic_context_invariant": true,
+      "target_selection_blocker_exact": true
+    },
+    {
+      "seed": 15305,
+      "passed": false,
+      "contexts": {
+        "baseline-semantic-context": {
+          "public_semantic_plan_absent": true,
+          "all_direct_messages_emitted": true,
+          "projection_exact": true,
+          "pending_carrier_exact": true,
+          "subject_vm_ingress_exact": false,
+          "legacy_policy_direct_isolation": true,
+          "legacy_classification_not_reused_by_subject_vm": false,
+          "physical_energy_reconstructed": true
+        },
+        "perturbed-semantic-context": {
+          "public_semantic_plan_absent": true,
+          "all_direct_messages_emitted": true,
+          "projection_exact": true,
+          "pending_carrier_exact": true,
+          "subject_vm_ingress_exact": false,
+          "legacy_policy_direct_isolation": true,
+          "legacy_classification_not_reused_by_subject_vm": false,
+          "physical_energy_reconstructed": true
+        }
+      },
+      "semantic_context_invariant": true,
+      "target_selection_blocker_exact": true
+    },
+    {
+      "seed": 15306,
+      "passed": false,
+      "contexts": {
+        "baseline-semantic-context": {
+          "public_semantic_plan_absent": true,
+          "all_direct_messages_emitted": true,
+          "projection_exact": true,
+          "pending_carrier_exact": true,
+          "subject_vm_ingress_exact": false,
+          "legacy_policy_direct_isolation": true,
+          "legacy_classification_not_reused_by_subject_vm": false,
+          "physical_energy_reconstructed": true
+        },
+        "perturbed-semantic-context": {
+          "public_semantic_plan_absent": true,
+          "all_direct_messages_emitted": true,
+          "projection_exact": true,
+          "pending_carrier_exact": true,
+          "subject_vm_ingress_exact": false,
+          "legacy_policy_direct_isolation": true,
+          "legacy_classification_not_reused_by_subject_vm": false,
+          "physical_energy_reconstructed": true
+        }
+      },
+      "semantic_context_invariant": true,
+      "target_selection_blocker_exact": true
+    }
+  ],
+  "authorized_claims": [
+    "an opt-in role-neutral direct-only SIGNAL path can suppress the designer-authored public resource/danger/social broadcast while retaining ordinary SIGNAL base cost and Subject-Graph projection cost",
+    "direct role-neutral carriers can bypass the legacy semantic policy summary and legacy classification rotation while reusing the existing Subject-VM signal-0/1/2 ports",
+    "the remaining receiver-target selection dependency is explicitly isolated behind the fixed-first-sampled-partner-v1 runtime seam"
+  ],
+  "forbidden_claims": [
+    "receiver target selection is subject-owned, learned or evolved",
+    "communication behavior or language has evolved",
+    "C5R has replicated the ecological bridge",
+    "communication improves fitness or is naturally selected",
+    "structured sensory ingress or ST-0 is implemented",
+    "the GPU Subject-VM action path is qualified by C6"
+  ],
+  "evolved_communication_experiment_authorized": false,
+  "c5r_still_required": true,
+  "next_stage": "Repair the C6 runtime ownership/isolation gate without adding semantic carrier labels, ST-0, resource tuning or a communication reward.",
+  "assessment_sha256": "703327c0df6fd931c053be4ff35ec253be2b52d7f61d3c634dc6acab7604ddb3"
+}

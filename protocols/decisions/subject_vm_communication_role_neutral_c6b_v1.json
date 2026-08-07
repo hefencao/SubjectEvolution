@@ -1,0 +1,40 @@
+{
+  "schema": "se-subject-vm-communication-role-neutral-c6b-decision-v1",
+  "project_version": "0.193.0",
+  "status": "qualified-c6b-role-neutral-direct-runtime-target-selection-blocked",
+  "passed": true,
+  "integration_disposition": "promote",
+  "validation_profile": "integration",
+  "target_registry": "protocols/targets/subject_vm_communication_role_neutral_c6b_v1.json",
+  "target_registry_sha256": "17b2a26a84ff351371ffff6fe628576cd815f56ee8dc710304b92b8607bc3596",
+  "study_sha256": "223c59223a4196ad80de4911dc31ba9dd296a5c8391d0a260e12256955f3ca28",
+  "assessment_sha256": "e4351d16b2e1447bb0519f5d286bd94a46913c6023294d9a87b4e0753ebbdc4d",
+  "passed_seed_count": 6,
+  "seed_count": 6,
+  "qualified": {
+    "role_neutral_direct_only_signal_action_path": true,
+    "public_designer_semantic_signal_side_effect_removed_in_opt_in_mode": true,
+    "direct_carrier_hidden_from_legacy_semantic_policy_summary": true,
+    "direct_carrier_available_on_existing_subject_vm_signal_ports": true,
+    "legacy_classification_not_reused_by_subject_vm_carrier": true,
+    "physical_signal_and_projection_energy_reconstructed": true,
+    "old_semantic_context_invariance": true
+  },
+  "remaining_blockers": {
+    "receiver_target_selection_subject_owned": false,
+    "receiver_target_selection_schema": "fixed-first-sampled-partner-v1",
+    "c5r_independent_ecological_replication_complete": false,
+    "gpu_subject_vm_action_path_qualified": false
+  },
+  "not_qualified": {
+    "evolved_communication": true,
+    "language": true,
+    "fitness_or_natural_selection": true,
+    "structured_sensory_ingress_or_st0": true,
+    "subject_owned_receiver_target_selection": true
+  },
+  "c5r_still_required": true,
+  "evolved_communication_experiment_authorized": false,
+  "next_boundary": "Separately qualify a subject-owned receiver-target selector while C5R remains frozen for user-local execution; only after both gates pass may an evolved-communication ecological experiment be preregistered.",
+  "decision_sha256": "d1e004978ac6b6919045e8eb24abfacbb08d5a06bf4db072b732c689577a03b0"
+}

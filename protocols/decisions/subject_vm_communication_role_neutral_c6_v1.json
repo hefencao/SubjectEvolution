@@ -1,0 +1,30 @@
+{
+  "schema": "se-subject-vm-communication-role-neutral-c6-decision-v1",
+  "project_version": "0.193.0",
+  "status": "c6-role-neutral-direct-runtime-not-qualified",
+  "passed": false,
+  "integration_disposition": "hold-failed-prerequisite",
+  "target_registry": "protocols/targets/subject_vm_communication_role_neutral_c6_v1.json",
+  "target_registry_sha256": "07dea7e40c066a3cc8a36efdc0f032852ae942e09ee274e0bad9635b55465acd",
+  "study_sha256": "9dd974d0319964aae988624339101e8a85a5134892075c95922fbc47a71f9aba",
+  "assessment_sha256": "703327c0df6fd931c053be4ff35ec253be2b52d7f61d3c634dc6acab7604ddb3",
+  "passed_seed_count": 0,
+  "seed_count": 6,
+  "failure_boundary": {
+    "role_neutral_emission_and_policy_isolation_gates_passed": true,
+    "physical_receiver_detection_complete": false,
+    "cause": "C6a used bounded low-amplitude one-hot carriers whose existing physical detection probability is below one; receiver physics remains unchanged.",
+    "support_or_threshold_relaxed": false
+  },
+  "repair_authorized": {
+    "stage": "COMM-C6b",
+    "use_prequalified_c3_carrier_value": 2.0,
+    "use_disjoint_seed_panel": true,
+    "change_receiver_physics": false,
+    "change_qualification_gates": false
+  },
+  "evolved_communication_claim_authorized": false,
+  "c5r_still_required": true,
+  "next_stage": "COMM-C6b disjoint-seed role-neutral direct runtime prerequisite using the already-qualified C3 carrier magnitude 2.0.",
+  "decision_sha256": "fe62ad4fae5e1fbd3a83220a832da19409b237d33eee75ed9ce6be5290307a5b"
+}

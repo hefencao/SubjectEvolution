@@ -1,0 +1,88 @@
+{
+  "schema": "se-subject-vm-communication-role-neutral-c6-target-v1",
+  "project_version": "0.193.0",
+  "status": "preregistered-short-runtime-prerequisite",
+  "seed_panel": [
+    15301,
+    15302,
+    15303,
+    15304,
+    15305,
+    15306
+  ],
+  "base_config": "configs/mvp_short_subject_vm_thought_event_t8_chain_dynamics.json",
+  "base_config_file_sha256": "1ff687d96bffedef865e6ab7d7f6ccad82929c20f8d224d8018befac7a21e95b",
+  "dependencies": {
+    "c3_decision": {
+      "path": "protocols/decisions/subject_vm_communication_sender_c3_v1.json",
+      "file_sha256": "1e51279d87e6badad7bf87c3e6d8fb4ca7b3295d5fecc64d0b8945e2713f3bd3",
+      "identity_key": "decision_sha256",
+      "identity": "6d69571f107c507aee275bd2d8946ee40d172bd0972b96925ecd1b08fd2a940d"
+    },
+    "c5_decision": {
+      "path": "protocols/decisions/subject_vm_communication_ecological_c5_v1.json",
+      "file_sha256": "42d0003fba60c921179865ab5ea9a60e0a7e8ff17afdda0271ad73c057117097",
+      "identity_key": "decision_sha256",
+      "identity": "24a9fa5abaeeadacf228b7d662b07516b9f46f9ed603eec47c9e902b5e431cde"
+    },
+    "c5r_target": {
+      "path": "protocols/targets/subject_vm_communication_ecological_c5_replication_v1.json",
+      "file_sha256": "2f1dc875963fa01b8ac1b2a58b641e049a00ac4837490a0c8effcbd0ebe43214",
+      "identity_key": "registry_sha256",
+      "identity": "75ff4767e493e6b2b2d7eac723ec91bfb0892ae6b8353786b98f07c1b2d5225f"
+    },
+    "c5r_result_required_for_c6_prerequisite": false,
+    "c5r_result_required_before_evolved_communication_claim": true
+  },
+  "runtime_contract": {
+    "signal_action_emission_schema": "role-neutral-direct-only-v1",
+    "direct_message_ingress_schema": "subject-vm-role-neutral-carrier-v1",
+    "pairs_per_seed": 12,
+    "contexts": [
+      "baseline-semantic-context",
+      "perturbed-semantic-context"
+    ],
+    "classification_error": 1.0,
+    "public_resource_danger_social_side_effect": false,
+    "legacy_policy_direct_carrier_visibility": false,
+    "subject_vm_direct_carrier_visibility": true,
+    "subject_vm_input_port_schema_changed": false,
+    "structured_sensory_ingress_enabled": false
+  },
+  "ownership_contract": {
+    "signal_action_owner": "ordinary inherited policy plus existing Subject-VM action-potential path",
+    "carrier_projection_owner": "heritable Subject Graph signal projection",
+    "receiver_ingress_owner": "existing Subject-VM signal-0/1/2 ports",
+    "receiver_target_selection_schema": "fixed-first-sampled-partner-v1",
+    "receiver_target_selection_subject_owned": false
+  },
+  "qualification_gates": {
+    "all_six_seeds_required": true,
+    "public_semantic_plan_absent": true,
+    "subject_graph_carrier_exact": true,
+    "carrier_invariant_to_old_semantic_context": true,
+    "legacy_policy_direct_isolation": true,
+    "legacy_classification_bypassed_for_subject_vm_carrier": true,
+    "physical_energy_reconstructed": true,
+    "target_selection_blocker_must_remain_explicit": true
+  },
+  "backend_boundary": {
+    "cpu_subject_vm_action_path_in_scope": true,
+    "numpy_device_ingress_parity_in_scope": true,
+    "gpu_subject_vm_action_path_in_scope": false
+  },
+  "forbidden": {
+    "consume_c5r_formal_observations": true,
+    "change_c5_or_c5r_target": true,
+    "claim_evolved_communication": true,
+    "claim_language": true,
+    "claim_fitness_or_natural_selection": true,
+    "implement_st0_or_structured_ingress": true,
+    "add_semantic_carrier_labels": true,
+    "change_target_selection_behavior": true,
+    "resource_or_lineage_feedback": true
+  },
+  "large_or_long_run_required": false,
+  "evolved_communication_experiment_authorized_before_result": false,
+  "registry_sha256": "07dea7e40c066a3cc8a36efdc0f032852ae942e09ee274e0bad9635b55465acd"
+}

@@ -1,0 +1,17 @@
+{
+  "schema": "se-study-definition-v1",
+  "study_id": "d1z_subject_vm_communication_role_neutral_c6b_v1",
+  "title": "COMM-C6b role-neutral direct-only runtime prerequisite",
+  "status": "qualified-short-mechanism-prerequisite",
+  "scientific_stage": "communication-c6b-role-neutral-runtime",
+  "integration_disposition": "promote",
+  "validation_profile": "integration",
+  "authorization": {
+    "seed_count": 6,
+    "pairs_per_seed": 12,
+    "large_or_long_run_required": false,
+    "evolved_communication_experiment": false,
+    "language_claim": false,
+    "structured_sensory_ingress": false
+  }
+}
