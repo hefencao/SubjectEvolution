@@ -38,6 +38,8 @@ from .subject_vm_thought_chain_temporal_contingency_prerequisite import (
 from .subject_vm_thought_event_t14_turnover import _metrics, _state_sha
 
 REGISTRY_SCHEMA = "se-subject-vm-thought-chain-long-horizon-effectiveness-registry-v2"
+SUPPORT_SCALE_REGISTRY_SCHEMA = "se-subject-vm-thought-chain-support-scale-256-registry-v1"
+SUPPORTED_REGISTRY_SCHEMAS = (REGISTRY_SCHEMA, SUPPORT_SCALE_REGISTRY_SCHEMA)
 SOURCE_SCHEMA = "se-subject-vm-thought-chain-long-horizon-source-v1"
 BRANCH_SCHEMA = "se-subject-vm-thought-chain-long-horizon-branch-v1"
 STUDY_SCHEMA = "se-subject-vm-thought-chain-long-horizon-effectiveness-study-v1"
@@ -78,7 +80,8 @@ def _load_json(path: str | Path) -> dict[str, Any]:
 
 
 def _validate_registry(payload: dict[str, Any]) -> None:
-    if payload.get("schema") != REGISTRY_SCHEMA:
+    schema = str(payload.get("schema", ""))
+    if schema not in SUPPORTED_REGISTRY_SCHEMAS:
         raise ValueError("unsupported long-horizon registry schema")
     unsigned = dict(payload)
     recorded = str(unsigned.pop("registry_sha256", ""))
@@ -110,9 +113,27 @@ def _validate_registry(payload: dict[str, Any]) -> None:
         raise ValueError("formal integrity consequence changed")
     if float(panel["study_only_thought_compute_energy_scale"]) != 0.0000078125:
         raise ValueError("formal thought-energy scale changed")
+
+    source = payload["shared_source_contract"]
+    initial_population = int(source.get("initial_population", 128))
+    reservoir_count = int(source["reservoir_count"])
+    reservoir_width = int(source["lineages_per_reservoir"])
+    if reservoir_count != 16 or reservoir_count * reservoir_width != initial_population:
+        raise ValueError("source population/reservoir partition mismatch")
+
     auth = payload["authorization_source"]
-    if not bool(auth["formal_candidate_authorized"]):
-        raise ValueError("P4c did not authorize the formal panel")
+    if schema == REGISTRY_SCHEMA:
+        if initial_population != 128 or reservoir_width != 8:
+            raise ValueError("historical 128-founder registry changed")
+        if not bool(auth["formal_candidate_authorized"]):
+            raise ValueError("P4c did not authorize the formal panel")
+    else:
+        if initial_population != 256 or reservoir_width != 16:
+            raise ValueError("support-scale candidate must use 256 founders and 16-lineage reservoirs")
+        if not bool(auth["support_scale_candidate_authorized"]):
+            raise ValueError("the failed 128-founder result did not authorize the scale repair")
+        if bool(payload.get("long_horizon_effectiveness_claim_authorized_before_replication", True)):
+            raise ValueError("support-scale registry cannot pre-authorize an effectiveness claim")
 
 
 def load_registry(path: str | Path) -> dict[str, Any]:
@@ -175,6 +196,8 @@ def _validate_source_record(payload: dict[str, Any], registry: dict[str, Any]) -
         raise ValueError("source reservoir slot identity mismatch")
     if any(len(item["lineage_ids"]) != int(contract["lineages_per_reservoir"]) for item in reservoirs):
         raise ValueError("source reservoir width mismatch")
+    if int(payload["initial_alive"]) != int(contract.get("initial_population", 128)):
+        raise ValueError("source initial population record mismatch")
     flattened = [int(v) for item in reservoirs for v in item["lineage_ids"]]
     if len(flattened) != len(set(flattened)):
         raise ValueError("source reservoirs overlap")

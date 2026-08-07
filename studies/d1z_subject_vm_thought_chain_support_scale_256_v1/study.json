@@ -1,0 +1,22 @@
+{
+  "schema": "se-study-definition-v1",
+  "study_id": "d1z_subject_vm_thought_chain_support_scale_256_v1",
+  "title": "256-founder reservoir support-scale adequacy",
+  "status": "authorized-paired-scale-repair-local-run",
+  "scientific_stage": "subject-vm-thought-chain-long-horizon-support-scale",
+  "integration_disposition": "hold-until-local-results-return",
+  "validation_profile": "integration",
+  "authorization": {
+    "historical_128_assessment_sha256": "e7bffb1cc87647278a4ed93d4cf88985ce10171cda88e0ba8244c409f1a46ae2",
+    "candidate_initial_population": 256,
+    "candidate_reservoir_partition": "16x16",
+    "source_count": 6,
+    "branch_count": 60,
+    "horizon_ticks": 1920,
+    "support_floor": 8,
+    "independent_replication": false,
+    "long_horizon_effectiveness_claim": false,
+    "communication_enabled": false,
+    "resource_feedback": false
+  }
+}

@@ -5,6 +5,9 @@ from pathlib import Path
 from typing import Any
 
 from se.analysis.subject_vm_thought_chain_long_horizon_effectiveness import assess
+from se.analysis.subject_vm_thought_chain_support_scale_adequacy import (
+    assess as assess_support_scale,
+)
 from se.experiments.subject_vm_short_paired_study import _canonical_sha256
 from se.experiments.subject_vm_thought_chain_long_horizon_effectiveness import (
     BRANCH_SCHEMA,
@@ -17,7 +20,9 @@ from se.experiments.subject_vm_thought_chain_long_horizon_effectiveness import (
 
 ROOT = Path(__file__).resolve().parents[1]
 REGISTRY = ROOT / "protocols/targets/subject_vm_thought_chain_long_horizon_effectiveness_v2.json"
+SCALE_REGISTRY = ROOT / "protocols/targets/subject_vm_thought_chain_support_scale_256_v1.json"
 P4C_FIXTURE = ROOT / "tests/fixtures/subject_vm_thought_chain_ecological_causal_validity_pilot_v1.json"
+FORMAL_128_FIXTURE = ROOT / "tests/fixtures/subject_vm_thought_chain_long_horizon_effectiveness_v2.json"
 
 
 def _healthy_metrics(relative_tick: int, *, damage: float = 0.0) -> dict[str, Any]:
@@ -161,7 +166,25 @@ def _study(registry: dict[str, Any]) -> dict[str, Any]:
         "registry_file_sha256": "synthetic",
         "registry_sha256": registry["registry_sha256"],
         "authorization_source": registry["authorization_source"],
-        "source_records": [{"seed": seed} for seed in registry["source_panel"]],
+        "source_records": [
+            {
+                "seed": seed,
+                "initial_alive": int(registry["shared_source_contract"].get("initial_population", 128)),
+                "reservoirs": [
+                    {
+                        "slot": slot,
+                        "lineage_ids": list(
+                            range(
+                                slot * int(registry["shared_source_contract"]["lineages_per_reservoir"]) + 1,
+                                (slot + 1) * int(registry["shared_source_contract"]["lineages_per_reservoir"]) + 1,
+                            )
+                        ),
+                    }
+                    for slot in range(int(registry["shared_source_contract"]["reservoir_count"]))
+                ],
+            }
+            for seed in registry["source_panel"]
+        ],
         "branches": branches,
         "source_count": 6,
         "branch_count": 60,
@@ -283,3 +306,68 @@ def test_governance_requires_canonical_local_long_run_handoff() -> None:
     status = (ROOT / "docs/PROJECT_STATUS.md").read_text(encoding="utf-8")
     assert "1920-tick正式面板已授权" in status
     assert "正式结果尚不存在" in status
+
+
+def test_returned_128_founder_result_is_canonical_and_fails_only_support() -> None:
+    value = json.loads(FORMAL_128_FIXTURE.read_text(encoding="utf-8"))
+    recorded = value["assessment_sha256"]
+    unsigned = dict(value)
+    unsigned.pop("assessment_sha256")
+    assert recorded == _canonical_sha256(unsigned)
+    assert value["passed"] is False
+    assert value["status"] == "long-horizon-ordered-thought-chain-effectiveness-not-qualified"
+    assert value["paired_support_contract"]["required_floor"] == 8
+    assert value["paired_support_contract"]["minimum_common_support_observed"] == 6
+    assert value["paired_support_contract"]["every_episode_common_support_passed"] is False
+    assert value["mechanism_contract"]["all_four_blocks_passed"] is True
+    assert value["cost_contract"]["passed"] is True
+    assert value["environment_contract"]["passed"] is True
+    assert value["causal_validity_contract"]["reactive_ready_count"] == 30
+    assert value["causal_validity_contract"]["delayed_ready_count"] == 30
+    assert value["registered_ecological_consequence"]["passed"] is True
+
+
+def test_scale_registry_changes_only_founder_support_substrate() -> None:
+    baseline = load_registry(REGISTRY)
+    candidate = load_registry(SCALE_REGISTRY)
+    assert candidate["shared_source_contract"]["initial_population"] == 256
+    assert candidate["shared_source_contract"]["reservoir_count"] == 16
+    assert candidate["shared_source_contract"]["lineages_per_reservoir"] == 16
+    assert candidate["source_panel"] == baseline["source_panel"]
+    assert candidate["formal_panel"] == baseline["formal_panel"]
+    assert candidate["shared_source_contract"]["ecological_world_initial_entities"] == 256
+    assert candidate["shared_source_contract"]["task_template_world_initial_entities"] == 32
+    assert candidate["shared_source_contract"]["task_template_world_fields_overwritten_by_ecological_source"] is True
+    assert candidate["shared_source_contract"]["task_subject_count"] == 16
+    assert candidate["long_horizon_effectiveness_claim_authorized_before_replication"] is False
+    assert candidate["scale_repair_contract"]["single_resource_tuning_used"] is False
+
+
+def test_prepare_scale_source_uses_256_ecological_founders_not_task_template_32(tmp_path: Path) -> None:
+    record = prepare_source(SCALE_REGISTRY, tmp_path / "analysis", 14201)
+    assert record["initial_alive"] == 256
+    assert len(record["reservoirs"]) == 16
+    assert all(len(item["lineage_ids"]) == 16 for item in record["reservoirs"])
+    flattened = [value for item in record["reservoirs"] for value in item["lineage_ids"]]
+    assert len(flattened) == 256
+    assert len(set(flattened)) == 256
+    merged = json.loads((tmp_path / "analysis" / "merged_source_config.json").read_text(encoding="utf-8"))
+    task = json.loads((ROOT / "configs/mvp_short_subject_vm_thought_event_t8_chain_dynamics.json").read_text(encoding="utf-8"))
+    assert merged["world"]["initial_entities"] == 256
+    assert task["world"]["initial_entities"] == 32
+
+
+def test_synthetic_256_founder_panel_qualifies_support_scale_not_effectiveness(tmp_path: Path) -> None:
+    registry = load_registry(SCALE_REGISTRY)
+    study = _study(registry)
+    path = tmp_path / "study.json"
+    path.write_text(json.dumps(study), encoding="utf-8")
+    result = assess_support_scale(path, SCALE_REGISTRY, FORMAL_128_FIXTURE)
+    assert result["passed"] is True
+    assert result["status"] == "qualified-256-founder-reservoir-support-scale"
+    assert result["baseline_128"]["minimum_common_support_observed"] == 6
+    assert result["candidate_256"]["minimum_common_support_observed"] == 16
+    assert result["candidate_256"]["required_support_floor"] == 8
+    assert result["independent_replication_authorized"] is True
+    assert result["long_horizon_effectiveness_claim_authorized"] is False
+    assert result["baseline_128"]["formal_result_reclassified"] is False
