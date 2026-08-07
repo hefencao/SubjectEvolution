@@ -1,0 +1,18 @@
+{
+  "schema": "se-study-definition-v1",
+  "study_id": "d1z_subject_vm_thought_chain_long_horizon_effectiveness_v2",
+  "title": "1920-tick ordered thought-chain ecological effectiveness",
+  "status": "authorized-local-sharded-formal-run",
+  "scientific_stage": "subject-vm-thought-chain-long-horizon-effectiveness",
+  "integration_disposition": "hold-until-local-results-return",
+  "validation_profile": "integration",
+  "authorization": {
+    "p4c_assessment_sha256": "c08fb08194ac12ef57deddc40cc9d7aab3f0c6f1839ff3a32b6600bce89b58a6",
+    "source_count": 6,
+    "branch_count": 60,
+    "horizon_ticks": 1920,
+    "communication_enabled": false,
+    "secondary_two_cue_environment_enabled": false,
+    "runtime_default_change": false
+  }
+}

@@ -1,0 +1,111 @@
+{
+  "schema": "se-subject-vm-thought-chain-ecological-causal-validity-pilot-registry-v1",
+  "project_version": "0.193.0",
+  "task_title": "[MAIN-EXP] subject-vm: qualify thought-chain ecological causal validity",
+  "predecessor_diagnostics": {
+    "p4_exact_lineage_assessment_sha256": "a3d130de51e01339823952858c14220d5867d2319c607c25ce13da7f4d293226",
+    "p4_status": "p4-thought-chain-ecological-pilot-not-qualified",
+    "p4_failure_boundary": "exact founder-lineage common support fell below the frozen gate",
+    "p4b_reservoir_assessment_sha256": "ae20bd220d689f911f031d32ac1339be52ff89aaa726b11ac7a5332fc70fb90c",
+    "p4b_status": "p4b-thought-chain-ecological-reservoir-pilot-not-qualified",
+    "p4b_failure_boundary": "one delayed shuffled branch fell below the all-arm T14 alive gate although turnover, paired support, costs and mechanism remained present",
+    "used_for_new_panel_pass_fail": false
+  },
+  "independent_source_panel": [
+    14201,
+    14202,
+    14203,
+    14204,
+    14205,
+    14206
+  ],
+  "source_contract": {
+    "turnover_config": "studies/d1n_staged_turnover_qualification_v1/frozen/qualification/source_config.json",
+    "turnover_config_file_sha256": "8d22e5c5dab1298ace2af582c3710fc89098fc65a0dc914325de9634a6df4cff",
+    "subject_vm_config": "configs/mvp_short_subject_vm_thought_event_t13_physical_cost.json",
+    "subject_vm_config_file_sha256": "81aa69513769b365a1b4b0c65ec8274e6a7d8346a5d74dc99749d79a01a3e320",
+    "task_config": "configs/mvp_short_subject_vm_thought_event_t8_chain_dynamics.json",
+    "task_config_file_sha256": "1ff687d96bffedef865e6ab7d7f6ccad82929c20f8d224d8018befac7a21e95b",
+    "shared_source_checkpoint_per_seed": true,
+    "initial_population": 128,
+    "support_mode": "prebranch-lineage-reservoir-v1",
+    "reservoir_count": 16,
+    "lineages_per_reservoir": 8
+  },
+  "branch_contract": {
+    "horizon_ticks": 480,
+    "checkpoints": [
+      120,
+      240,
+      360,
+      480
+    ],
+    "task_ticks": [
+      64,
+      128,
+      192,
+      256,
+      320,
+      384,
+      448
+    ],
+    "hidden_ticks": [
+      4,
+      6,
+      8,
+      4,
+      6,
+      8,
+      6
+    ],
+    "conditions": [
+      "reactive-current-visible",
+      "delayed-single-cue"
+    ],
+    "arms": [
+      "intact-chain",
+      "cut-chain",
+      "shuffled-chain-equal-cost",
+      "zero-content-equal-cost",
+      "no-thought-no-cost"
+    ],
+    "minimum_common_support": 8,
+    "wrong_terminal_integrity_consequence": 0.75,
+    "task_resource_bundle_injected_into_turnover_world": false,
+    "study_only_thought_compute_energy_scale": 7.8125e-06,
+    "communication_enabled": false
+  },
+  "causal_validity_contract": {
+    "reactive_arms_use_full_T14_health_gate": true,
+    "delayed_alive_is_ecological_outcome_not_equalized": true,
+    "delayed_checkpoint_alive_fraction_noncollapse_floor": 0.25,
+    "delayed_final_births_per_initial_floor": 0.5,
+    "delayed_final_living_descendants_per_initial_floor": 0.25,
+    "delayed_final_mean_generation_floor": 0.3,
+    "delayed_final_founder_fraction_ceiling": 0.75,
+    "paired_support_floor": 8,
+    "reactive_all_arms_correct_fraction_floor": 0.95,
+    "delayed_intact_correct_fraction_floor": 0.95,
+    "delayed_intact_minus_shuffled_floor": 0.25,
+    "delayed_minus_reactive_interaction_floor": 0.25
+  },
+  "formal_1920_unlock": {
+    "requires_all_reactive_branches_full_T14_ready": true,
+    "requires_all_delayed_branches_continuation_ready": true,
+    "requires_all_cost_environment_support_and_mechanism_gates": true,
+    "authorized_before_formal_result": false
+  },
+  "forbidden": {
+    "replace_seed_after_observation": true,
+    "change_continuation_floor_after_observation": true,
+    "lower_support_gate": true,
+    "change_hazard_or_task_schedule": true,
+    "change_thought_cost_scale": true,
+    "inject_or_tune_single_resource": true,
+    "entity_or_lineage_feedback": true,
+    "use_predecessor_panels_for_pass_fail": true,
+    "enable_communication": true,
+    "claim_1920_effectiveness_before_run": true
+  },
+  "registry_sha256": "e2bc3b096f0ba192f00050982e9bc4e3baee5fb3d1a5d0b7b837f5415f9c2cd3"
+}
