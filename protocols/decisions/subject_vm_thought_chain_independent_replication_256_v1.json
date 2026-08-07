@@ -1,0 +1,50 @@
+{
+  "schema": "se-subject-vm-thought-chain-independent-replication-256-decision-v1",
+  "project_version": "0.193.0",
+  "task_title": "[MAIN-EXP] subject-vm: freeze independently replicated long-horizon thought-chain effect",
+  "status": "qualified-independent-256-founder-long-horizon-thought-chain-replication",
+  "passed": true,
+  "study_sha256": "947818197447d9b13209c366fdfc576a76081ef6987dfa4a000e43acdd99d100",
+  "formal_1920_assessment_sha256": "9e29dc380bb6fc68b37d16a5608a06fa31f8bbe01c1ac16a31e12c2f9db85236",
+  "replication_assessment_sha256": "f746618ab0d4be2e4f4b03fbb56d4ffe99b4873d2db6a549af1d879df82c8465",
+  "registry_sha256": "a887cf52bc5463a824a8e9d3a01664a3700829beb0d6b08e6a00384c9cffeb1c",
+  "support_scale_assessment_sha256": "d8a9c3e9993ed846e9295d7c6c8c43cbc3ce3aa2548ed60758e9c746315840c5",
+  "formal_assessment_fixture": "tests/fixtures/subject_vm_thought_chain_independent_replication_256_v1.json",
+  "source_panel": [
+    14301,
+    14302,
+    14303,
+    14304,
+    14305,
+    14306
+  ],
+  "scale_repair_source_panel": [
+    14201,
+    14202,
+    14203,
+    14204,
+    14205,
+    14206
+  ],
+  "seed_panels_disjoint": true,
+  "initial_population": 256,
+  "reservoir_partition": "16x16",
+  "minimum_common_support_observed": 12,
+  "frozen_support_floor": 8,
+  "all_four_mechanism_blocks_passed": true,
+  "reactive_ready_count": 30,
+  "delayed_ready_count": 30,
+  "registered_integrity_consequence_passed": true,
+  "bounded_claim": {
+    "ordered_own_thought_event_chain_effect_independently_replicated": true,
+    "communication": false,
+    "single_cue_delayed_contingency_only": true,
+    "five_registered_thought_controls_only": true,
+    "demographic_benefit_claim_authorized": false,
+    "fitness_or_natural_selection_claim_authorized": false,
+    "language_or_general_reasoning_claim_authorized": false,
+    "runtime_default_change_authorized": false
+  },
+  "next_boundary": "Build and qualify ThoughtEvent/SignalEvent mapping before a separate communication factorial; two-cue composition remains a separate environment qualification.",
+  "decision_sha256": "f80b28517d9e057e88482c633469172143490e925ac930b50fb2baecd4fb29f8"
+}

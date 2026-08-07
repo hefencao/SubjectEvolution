@@ -1,7 +1,7 @@
 {
   "schema": "se-subject-graph-vm-contract-v1",
   "contract_id": "partitioned-subject-graph-vm-v1",
-  "status": "thought-chain-support-scale-qualified-independent-replication-local-run-pending",
+  "status": "thought-chain-independent-256-founder-long-horizon-replicated-signal-mapping-next",
   "project_version": "0.193.0",
   "principle": "The runtime may prescribe a general cognitive architecture and causal phase order, but must not prescribe concrete cognitive contents, subjective valence, social concepts or role conclusions.",
   "graph_model": {
@@ -82,7 +82,7 @@
     "d1x_d1y": "rejected-as-primary-subject-model-retained-as-fixed-cognition-baseline",
     "trust_group_graph": "legacy-observational-structure-not-subject-vm"
   },
-  "current_stage": "thought-chain-support-scale-qualified-independent-replication-local-run-pending",
+  "current_stage": "thought-chain-independent-256-founder-long-horizon-replicated-signal-mapping-next",
   "stage_2_contract": {
     "decision_file": "protocols/decisions/subject_graph_vm_activation_v1.json",
     "input_port_schema": "objective-entity-input-ports-v1",
@@ -1019,9 +1019,9 @@
     "next_project_boundary": "evolve-subject-unified-thought-event-chain-substrate"
   },
   "thought_event_language_design_contract": {
-    "status": "thought-chain-support-scale-qualified-independent-replication-local-run-pending",
+    "status": "thought-chain-independent-256-founder-long-horizon-replicated-signal-mapping-next",
     "authoritative_document": "docs/THOUGHT_EVENT_LANGUAGE_COGNITION.md",
-    "next_implementation_stage": "MAIN-EXP-independent-256-founder-replication-local-run",
+    "next_implementation_stage": "EVOLVE-SUBJECT-communication-interface-signal-event-mapping",
     "single_thought_representation": true,
     "short_and_long_memory_differ_only_by_lifecycle_index_cost": true,
     "rethink_action_authorized": false,
@@ -1389,7 +1389,7 @@
     "multi_step_delayed_chain_to_action_qualified": true,
     "temporal_contingency_environment_qualified": true,
     "communication_interface_signal_event_mapping_qualified": false,
-    "long_horizon_thought_chain_effectiveness_authorized": false,
+    "long_horizon_thought_chain_effectiveness_authorized": true,
     "thought_chain_delayed_action_prerequisite_completed": true,
     "thought_chain_delayed_action_prerequisite_qualified": true,
     "temporal_contingency_environment_prerequisite_completed": true,
@@ -1403,11 +1403,17 @@
     "long_horizon_1920_local_sharded_runner_available": true,
     "long_horizon_1920_formal_shard_count": 60,
     "long_horizon_1920_formal_result_available": true,
-    "long_horizon_1920_effectiveness_qualified": false,
+    "long_horizon_1920_effectiveness_qualified": true,
     "long_horizon_formal_128_result_available": true,
     "long_horizon_formal_128_effectiveness_qualified": false,
     "support_scale_256_qualified": true,
-    "independent_replication_result_available": false
+    "independent_replication_result_available": true,
+    "independent_replication_qualified": true,
+    "independent_replication_assessment_sha256": "f746618ab0d4be2e4f4b03fbb56d4ffe99b4873d2db6a549af1d879df82c8465",
+    "independent_replication_study_sha256": "947818197447d9b13209c366fdfc576a76081ef6987dfa4a000e43acdd99d100",
+    "independent_replication_minimum_common_support": 12,
+    "independent_replication_seed_count": 6,
+    "independent_replication_no_communication_single_cue_scope": true
   },
   "thought_event_t1_contract": {
     "decision_protocol": "protocols/decisions/subject_vm_thought_event_t1_v1.json",
@@ -2650,11 +2656,20 @@
     "formal_shard_count": 60,
     "resume_checkpoint_interval_ticks": 480,
     "scale_repair_observations_used_for_pass_fail": false,
-    "formal_result_available": false,
-    "effectiveness_qualified": false,
+    "formal_result_available": true,
+    "effectiveness_qualified": true,
     "communication_panel_authorized": false,
     "input_verification_required": true,
     "turnover_source_materialized_from_frozen_base": true,
-    "local_frozen_copy_is_advisory": true
+    "local_frozen_copy_is_advisory": true,
+    "decision_protocol": "protocols/decisions/subject_vm_thought_chain_independent_replication_256_v1.json",
+    "formal_assessment_fixture": "tests/fixtures/subject_vm_thought_chain_independent_replication_256_v1.json",
+    "study_sha256": "947818197447d9b13209c366fdfc576a76081ef6987dfa4a000e43acdd99d100",
+    "formal_1920_assessment_sha256": "9e29dc380bb6fc68b37d16a5608a06fa31f8bbe01c1ac16a31e12c2f9db85236",
+    "replication_assessment_sha256": "f746618ab0d4be2e4f4b03fbb56d4ffe99b4873d2db6a549af1d879df82c8465",
+    "minimum_common_support_observed": 12,
+    "bounded_no_communication_single_cue_claim": true,
+    "demographic_benefit_claim_authorized": false,
+    "fitness_or_natural_selection_claim_authorized": false
   }
 }
