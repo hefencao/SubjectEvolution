@@ -1,0 +1,25 @@
+{
+  "schema": "se-exact-patch-replay-validation-v1",
+  "baseline": "69384ef287e8096f3a4acad152a0a52eb0806723",
+  "exploration_head": "f155fec25166061d85e57e98e301e99bcb2ce79c",
+  "promotion_head": "6ac041c87b53b90ef5a9915ccebc0206b5123e4d",
+  "historical_hold_branch": {
+    "branch": "main-exp/communication-c5-ecological-bridge",
+    "commit": "e40a9966c894600f79538f7e1c6efdb0803c7643"
+  },
+  "verified": {
+    "exact_exploration_commit_sequence": true,
+    "exact_promotion_commit_sequence": true,
+    "exploration_git_am_reflog": true,
+    "promotion_git_am_reflog": true,
+    "main_fast_forward_reflog": true,
+    "historical_hold_branch_preserved": true,
+    "automatic_branch_deletion_used": false
+  },
+  "c5_design_promotion_mapping": {
+    "exploration_commit": "e40a9966c894600f79538f7e1c6efdb0803c7643",
+    "promotion_commit": "4f9f84161d0c522a2cadf1376b459ff3c4d95f0f",
+    "accepted_into_main": true,
+    "exact_tree_match": true
+  }
+}

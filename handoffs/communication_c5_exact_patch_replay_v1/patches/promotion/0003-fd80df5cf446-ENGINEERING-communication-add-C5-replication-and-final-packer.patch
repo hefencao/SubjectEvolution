@@ -1,0 +1,783 @@
+From fd80df5cf44622d1afa13b1f4afd74b0f7bf0149 Mon Sep 17 00:00:00 2001
+From: hefencao <hefencao@gmail.com>
+Date: Fri, 7 Aug 2026 09:48:38 +0000
+Subject: [ENGINEERING] communication: add C5 replication and final packer
+
+---
+ ...nication_ecological_c5_replication_v1.json | 134 ++++++++++++++++
+ .../subject_vm_communication_ecological_c5.py |  15 +-
+ .../subject_vm_communication_ecological_c5.py | 148 ++++++++++++++++--
+ .../LOCAL_RUN_COMMANDS.md                     |  75 +++++++++
+ .../README.md                                 |   5 +
+ .../study.json                                |  17 ++
+ .../workflow.toml                             |  29 ++++
+ .../LOCAL_RUN_COMMANDS.md                     |  13 ++
+ ..._subject_vm_communication_ecological_c5.py |  93 +++++++++++
+ 9 files changed, 510 insertions(+), 19 deletions(-)
+ create mode 100644 protocols/targets/subject_vm_communication_ecological_c5_replication_v1.json
+ create mode 100644 studies/d1z_subject_vm_communication_ecological_c5_replication_v1/LOCAL_RUN_COMMANDS.md
+ create mode 100644 studies/d1z_subject_vm_communication_ecological_c5_replication_v1/README.md
+ create mode 100644 studies/d1z_subject_vm_communication_ecological_c5_replication_v1/study.json
+ create mode 100644 studies/d1z_subject_vm_communication_ecological_c5_replication_v1/workflow.toml
+
+diff --git a/protocols/targets/subject_vm_communication_ecological_c5_replication_v1.json b/protocols/targets/subject_vm_communication_ecological_c5_replication_v1.json
+new file mode 100644
+index 0000000000000000000000000000000000000000..ae923ce991e0d7469c0792ef126d17bc2c73950c
+--- /dev/null
++++ b/protocols/targets/subject_vm_communication_ecological_c5_replication_v1.json
+@@ -0,0 +1,134 @@
++{
++  "schema": "se-subject-vm-communication-ecological-c5-replication-target-v1",
++  "project_version": "0.193.0",
++  "status": "preregistered-independent-replication-local-execution-not-run",
++  "seed_panel": [
++    15201,
++    15202,
++    15203,
++    15204,
++    15205,
++    15206
++  ],
++  "source_contract": {
++    "qualified_256_source_registry": "protocols/targets/subject_vm_thought_chain_independent_replication_256_v1.json",
++    "qualified_256_source_registry_file_sha256": "394ad9ed34cd553af29c53527fa08bfec4a5c38ea25066378f6874f36f93baa0",
++    "qualified_256_source_registry_sha256": "a887cf52bc5463a824a8e9d3a01664a3700829beb0d6b08e6a00384c9cffeb1c",
++    "initial_population": 256,
++    "max_entities": 2048,
++    "sender_reservoir_count": 12,
++    "receiver_reservoir_count": 12,
++    "lineages_per_reservoir": 10,
++    "registered_founder_lineages": 240,
++    "background_founder_lineages": 16,
++    "minimum_common_pair_support": 8,
++    "reservoir_assignment_result_independent": true
++  },
++  "instrument_contract": {
++    "c4b_target": "protocols/targets/subject_vm_communication_causal_c4b_v1.json",
++    "c4b_target_registry_sha256": "fcd7570baeb7f13084a329904294990dd8017f48232f11bfec67e75aaa78f524",
++    "c4b_decision": "protocols/decisions/subject_vm_communication_causal_c4b_v1.json",
++    "c4b_decision_sha256": "8478c84c22b042cd54a36a9ce776ce8a4c80d95e60df5b3c6ac85d1d522bf899",
++    "task_config": "configs/mvp_short_subject_vm_thought_event_t8_chain_dynamics.json",
++    "task_config_file_sha256": "1ff687d96bffedef865e6ab7d7f6ccad82929c20f8d224d8018befac7a21e95b",
++    "fixed_protocol_is_evolved_language": false,
++    "sender_receiver_roles_are_inherited": false,
++    "direct_channel_public_signal_field_injected_into_ecological_world": false,
++    "sender_energy_debit_from_c4b_instrument_applied_to_ecological_sender": true,
++    "wrong_choice_integrity_consequence_applied_to_ecological_receiver": true
++  },
++  "formal_panel": {
++    "horizon_ticks": 480,
++    "checkpoint_ticks": [
++      120,
++      240,
++      360,
++      480
++    ],
++    "task_ticks": [
++      64,
++      128,
++      192,
++      256,
++      320,
++      384,
++      448
++    ],
++    "conditions": [
++      "receiver-current-visible",
++      "sender-only-asymmetric"
++    ],
++    "arms": [
++      "intact-communication",
++      "balanced-opposite-content-equal-cost",
++      "zero-content-equal-cost",
++      "transport-cut-equal-sender-cost",
++      "receiver-cut-equal-sender-transport",
++      "no-direct-communication-no-projection-cost"
++    ],
++    "wrong_choice_integrity_consequence": 0.75,
++    "task_resource_bundle_injected": false
++  },
++  "validity_contract": {
++    "reactive_branches_use_T14_checkpoint_health_thresholds": true,
++    "asymmetric_checkpoint_alive_fraction_noncollapse_floor": 0.25,
++    "asymmetric_final_births_per_initial_floor": 0.5,
++    "asymmetric_final_living_descendants_per_initial_floor": 0.25,
++    "asymmetric_final_mean_generation_floor": 0.3,
++    "asymmetric_final_founder_fraction_ceiling": 0.75,
++    "minimum_common_pair_support": 8
++  },
++  "mechanism_contract": {
++    "reactive_all_arms_common_support_correct_fraction_floor": 0.95,
++    "asymmetric_intact_common_support_correct_fraction_floor": 0.95,
++    "asymmetric_balanced_opposite_common_support_correct_fraction_ceiling": 0.05,
++    "equal_sender_energy_debit_required_for_intact_opposite_zero_transport_receiver": true
++  },
++  "ecological_consequence_contract": {
++    "asymmetric_intact_receiver_task_damage_lower_than_zero_each_source": true,
++    "asymmetric_intact_receiver_task_damage_lower_than_transport_cut_each_source": true,
++    "asymmetric_intact_receiver_task_damage_lower_than_no_direct_each_source": true,
++    "reactive_vs_asymmetric_difference_in_difference_reported": true,
++    "demographic_direction_required": false,
++    "resource_direction_required": false,
++    "scalar_composite_score": false
++  },
++  "execution": {
++    "large_or_long_panel_run_location": "user-local",
++    "max_workers_default": 8,
++    "remote_formal_run_authorized": false,
++    "short_smoke_authorized": true
++  },
++  "forbidden": {
++    "language_claim": true,
++    "fitness_or_natural_selection_claim": true,
++    "evolved_communication_claim": true,
++    "semantic_carrier_labels": true,
++    "single_resource_feedback": true,
++    "entity_or_lineage_protection_feedback": true,
++    "structured_ingress_or_st0": true,
++    "tune_support_hazard_carrier_threshold_or_cost_after_result": true
++  },
++  "formal_result_available": false,
++  "replication_contract": {
++    "original_c5_target": "protocols/targets/subject_vm_communication_ecological_c5_v1.json",
++    "original_c5_target_file_sha256": "f7dcd4a3b2ce60953bf34d3b5381cbb6b353c7f4f9e7a781d58d786498445112",
++    "original_c5_target_registry_sha256": "960d4471b4addc0f95b8afc88aa2c13892732067b64823341a48547d5e6a57f6",
++    "original_c5_decision": "protocols/decisions/subject_vm_communication_ecological_c5_v1.json",
++    "original_c5_decision_sha256": "24a9fa5abaeeadacf228b7d662b07516b9f46f9ed603eec47c9e902b5e431cde",
++    "original_c5_study_sha256": "15c465dede4bbb1608fb6a177057601de70d8c7f9fec489c906427f9513a6b69",
++    "original_c5_assessment_sha256": "d785facf27a633cb455b6b35eca4504e9ddb8ede85337e17ddb3fe4f6b050937",
++    "original_seed_panel": [
++      15101,
++      15102,
++      15103,
++      15104,
++      15105,
++      15106
++    ],
++    "seed_panel_disjoint": true,
++    "original_observations_used_for_replication_pass_fail": false,
++    "same_source_instrument_formal_validity_mechanism_and_ecological_consequence_contracts": true
++  },
++  "registry_sha256": "75ff4767e493e6b2b2d7eac723ec91bfb0892ae6b8353786b98f07c1b2d5225f"
++}
+diff --git a/src/se/analysis/subject_vm_communication_ecological_c5.py b/src/se/analysis/subject_vm_communication_ecological_c5.py
+index d0995e04ddd6c85b090b0d6312d10523f3312165..97e39dd64012f29fc038cdaec42e12ba5779b60f 100644
+--- a/src/se/analysis/subject_vm_communication_ecological_c5.py
++++ b/src/se/analysis/subject_vm_communication_ecological_c5.py
+@@ -112,6 +112,7 @@ def assess(study_report: str | Path, target_path: str | Path) -> dict[str, Any]:
+     if study_sha != _canonical_sha256(unsigned):
+         raise ValueError("C5 study checksum mismatch")
+     target = load_target(target_path)
++    seeds = tuple(int(v) for v in target["seed_panel"])
+     if str(study["target_registry_sha256"]) != str(target["registry_sha256"]):
+         raise ValueError("C5 study/target identity mismatch")
+ 
+@@ -122,7 +123,7 @@ def assess(study_report: str | Path, target_path: str | Path) -> dict[str, Any]:
+         if seed in sources:
+             raise ValueError("duplicate C5 source seed")
+         sources[seed] = source
+-    if set(sources) != set(SEEDS):
++    if set(sources) != set(seeds):
+         raise ValueError("C5 source panel mismatch")
+     source_contract_exact = True
+     source_contract_records: list[dict[str, Any]] = []
+@@ -159,7 +160,7 @@ def assess(study_report: str | Path, target_path: str | Path) -> dict[str, Any]:
+         if str(branch["source_record_sha256"]) != str(source["source_record_sha256"]):
+             raise ValueError("C5 branch/source identity mismatch")
+         branches[key] = branch
+-    expected = {(seed, condition, arm) for seed in SEEDS for condition in CONDITIONS for arm in ARMS}
++    expected = {(seed, condition, arm) for seed in seeds for condition in CONDITIONS for arm in ARMS}
+     if set(branches) != expected:
+         raise ValueError("C5 branch panel mismatch")
+ 
+@@ -170,7 +171,7 @@ def assess(study_report: str | Path, target_path: str | Path) -> dict[str, Any]:
+     asymmetric_checks = []
+     reactive_ready = 0
+     asymmetric_ready = 0
+-    for seed in SEEDS:
++    for seed in seeds:
+         for arm in ARMS:
+             ready, details = _reactive_health(branches[(seed, "receiver-current-visible", arm)])
+             reactive_ready += int(ready)
+@@ -270,7 +271,7 @@ def assess(study_report: str | Path, target_path: str | Path) -> dict[str, Any]:
+         "transport-cut-equal-sender-cost",
+         "receiver-cut-equal-sender-transport",
+     )
+-    for seed in SEEDS:
++    for seed in seeds:
+         episodes = {
+             (condition, arm): _episode_map(branches[(seed, condition, arm)])
+             for condition in CONDITIONS
+@@ -326,7 +327,7 @@ def assess(study_report: str | Path, target_path: str | Path) -> dict[str, Any]:
+     # are descriptive and never scalarized into this gate.
+     consequence_per_seed = []
+     consequence_passed = True
+-    for seed in SEEDS:
++    for seed in seeds:
+         damage = {
+             arm: float(branches[(seed, "sender-only-asymmetric", arm)]["final_metrics"]["task_receiver_integrity_damage_total"])
+             for arm in ARMS
+@@ -350,7 +351,7 @@ def assess(study_report: str | Path, target_path: str | Path) -> dict[str, Any]:
+     for condition in CONDITIONS:
+         ecological_outcomes[condition] = {}
+         for arm in ARMS:
+-            finals = [branches[(seed, condition, arm)]["final_metrics"] for seed in SEEDS]
++            finals = [branches[(seed, condition, arm)]["final_metrics"] for seed in seeds]
+             item = {name: _q([float(value[name]) for value in finals]) for name in scalar_metrics}
+             item["harvested_resources"] = [
+                 _q([float(value["harvested_resources"][index]) for value in finals]) for index in range(4)
+@@ -407,7 +408,7 @@ def assess(study_report: str | Path, target_path: str | Path) -> dict[str, Any]:
+         "status": status,
+         "study_sha256": study_sha,
+         "target_registry_sha256": target["registry_sha256"],
+-        "source_count": len(SEEDS),
++        "source_count": len(seeds),
+         "branch_count": len(branches),
+         "source_contract": {
+             "passed": source_contract_exact,
+diff --git a/src/se/experiments/subject_vm_communication_ecological_c5.py b/src/se/experiments/subject_vm_communication_ecological_c5.py
+index 0d276dba1d86e8080e39e0adb75e1c4b6eba0c97..568e4360a3795074e5b6863674ab01b52093ff55 100644
+--- a/src/se/experiments/subject_vm_communication_ecological_c5.py
++++ b/src/se/experiments/subject_vm_communication_ecological_c5.py
+@@ -19,6 +19,8 @@ from dataclasses import asdict, dataclass, replace
+ import json
+ from pathlib import Path
+ import shutil
++import hashlib
++import zipfile
+ from typing import Any, Iterable
+ 
+ import numpy as np
+@@ -41,12 +43,15 @@ from .subject_vm_thought_chain_long_horizon_effectiveness import (
+ from .subject_vm_thought_event_t14_turnover import _metrics, _state_sha
+ 
+ TARGET_SCHEMA = "se-subject-vm-communication-ecological-c5-target-v1"
++REPLICATION_TARGET_SCHEMA = "se-subject-vm-communication-ecological-c5-replication-target-v1"
++SUPPORTED_TARGET_SCHEMAS = (TARGET_SCHEMA, REPLICATION_TARGET_SCHEMA)
+ STUDY_SCHEMA = "se-subject-vm-communication-ecological-c5-study-v1"
+ SOURCE_SCHEMA = "se-subject-vm-communication-ecological-c5-source-v1"
+ BRANCH_SCHEMA = "se-subject-vm-communication-ecological-c5-branch-v1"
+ PROGRESS_SCHEMA = "se-subject-vm-communication-ecological-c5-progress-v1"
+ STATUS_SCHEMA = "se-subject-vm-communication-ecological-c5-status-v1"
+ SEEDS = (15101, 15102, 15103, 15104, 15105, 15106)
++REPLICATION_SEEDS = (15201, 15202, 15203, 15204, 15205, 15206)
+ TASK_TICKS = (64, 128, 192, 256, 320, 384, 448)
+ CHECKPOINTS = (120, 240, 360, 480)
+ 
+@@ -78,8 +83,8 @@ class Parameters:
+     max_workers: int = 8
+ 
+     def validate(self) -> None:
+-        if self.seeds != SEEDS:
+-            raise ValueError("C5 seed panel changed")
++        if self.seeds not in (SEEDS, REPLICATION_SEEDS):
++            raise ValueError("unsupported C5 seed panel")
+         if self.initial_population != 256 or self.branch_ticks != 480:
+             raise ValueError("C5 source/horizon changed")
+         if self.checkpoints != CHECKPOINTS or self.task_ticks != TASK_TICKS:
+@@ -104,16 +109,18 @@ def _project_root_for_target(path: Path) -> Path:
+ def load_target(path: str | Path) -> dict[str, Any]:
+     target_path = Path(path).expanduser().resolve()
+     payload = json.loads(target_path.read_text(encoding="utf-8"))
+-    if payload.get("schema") != TARGET_SCHEMA:
++    schema = str(payload.get("schema", ""))
++    if schema not in SUPPORTED_TARGET_SCHEMAS:
+         raise ValueError("unsupported C5 target schema")
+     recorded = str(payload.get("registry_sha256", ""))
+     unsigned = dict(payload)
+     unsigned.pop("registry_sha256", None)
+     if not recorded or recorded != _canonical_sha256(unsigned):
+         raise ValueError("C5 target checksum mismatch")
+-    params = Parameters(max_workers=int(payload["execution"]["max_workers_default"]))
++    expected_seeds = REPLICATION_SEEDS if schema == REPLICATION_TARGET_SCHEMA else SEEDS
++    params = Parameters(seeds=expected_seeds, max_workers=int(payload["execution"]["max_workers_default"]))
+     params.validate()
+-    if [int(v) for v in payload["seed_panel"]] != list(SEEDS):
++    if [int(v) for v in payload["seed_panel"]] != list(expected_seeds):
+         raise ValueError("C5 target seed panel changed")
+     if payload["formal_panel"]["arms"] != list(ARMS) or payload["formal_panel"]["conditions"] != list(CONDITIONS):
+         raise ValueError("C5 target arm/condition panel changed")
+@@ -162,6 +169,32 @@ def load_target(path: str | Path) -> dict[str, Any]:
+         raise ValueError("C5 frozen source/formal panel contract changed")
+     if bool(payload["execution"]["remote_formal_run_authorized"]):
+         raise ValueError("C5 formal panel must remain user-local")
++    if schema == REPLICATION_TARGET_SCHEMA:
++        replication = payload.get("replication_contract", {})
++        original_target = root / str(replication.get("original_c5_target", ""))
++        original_decision = root / str(replication.get("original_c5_decision", ""))
++        if _sha256_file(original_target) != str(replication.get("original_c5_target_file_sha256", "")):
++            raise ValueError("C5R original target file changed")
++        original_payload = json.loads(original_target.read_text(encoding="utf-8"))
++        original_unsigned = dict(original_payload)
++        original_recorded = str(original_unsigned.pop("registry_sha256"))
++        if original_recorded != _canonical_sha256(original_unsigned):
++            raise ValueError("C5R original target checksum mismatch")
++        if original_recorded != str(replication.get("original_c5_target_registry_sha256", "")):
++            raise ValueError("C5R original target identity changed")
++        decision_payload = json.loads(original_decision.read_text(encoding="utf-8"))
++        decision_unsigned = dict(decision_payload)
++        decision_recorded = str(decision_unsigned.pop("decision_sha256"))
++        if decision_recorded != _canonical_sha256(decision_unsigned):
++            raise ValueError("C5R original decision checksum mismatch")
++        if decision_recorded != str(replication.get("original_c5_decision_sha256", "")):
++            raise ValueError("C5R original decision identity changed")
++        if not bool(decision_payload.get("independent_replication_authorized")):
++            raise ValueError("C5 decision did not authorize independent replication")
++        if set(int(v) for v in payload["seed_panel"]) & set(int(v) for v in original_payload["seed_panel"]):
++            raise ValueError("C5R seed panel overlaps original C5")
++        if bool(replication.get("original_observations_used_for_replication_pass_fail", True)):
++            raise ValueError("C5R cannot reuse original C5 observations for pass/fail")
+     return payload
+ 
+ 
+@@ -464,6 +497,13 @@ def _run_branch(
+     return payload
+ 
+ 
++def _parameters_for_target(target: dict[str, Any], *, max_workers: int | None = None) -> Parameters:
++    return Parameters(
++        seeds=tuple(int(v) for v in target["seed_panel"]),
++        max_workers=int(target["execution"]["max_workers_default"] if max_workers is None else max_workers),
++    )
++
++
+ def run(
+     target_path: str | Path,
+     output: str | Path,
+@@ -473,7 +513,7 @@ def run(
+ ) -> dict[str, Any]:
+     target_path = Path(target_path).expanduser().resolve()
+     target = load_target(target_path)
+-    p = Parameters(max_workers=int(target["execution"]["max_workers_default"] if max_workers is None else max_workers))
++    p = _parameters_for_target(target, max_workers=max_workers)
+     p.validate()
+     root = Path(output).expanduser().resolve()
+     if root.exists():
+@@ -650,7 +690,7 @@ def prepare_source(
+     project_root = _project_root_for_target(target_path)
+     source_registry = project_root / str(target["source_contract"]["qualified_256_source_registry"])
+     merged = _thought_chain_merged_config(source_registry, json.loads(source_registry.read_text()), root)
+-    p = Parameters(max_workers=int(target["execution"]["max_workers_default"]))
++    p = _parameters_for_target(target)
+     return _prepare_source(
+         merged_config=str(merged), output_root=str(root), seed=int(seed), p=p,
+         target_registry_sha256=str(target["registry_sha256"]),
+@@ -789,7 +829,7 @@ def run_shard(
+ 
+     project_root = _project_root_for_target(target_path)
+     task_base = load_config(project_root / str(target["instrument_contract"]["task_config"]))
+-    p = Parameters(max_workers=int(target["execution"]["max_workers_default"]))
++    p = _parameters_for_target(target)
+     task_by_tick = {int(tick): index for index, tick in enumerate(target["formal_panel"]["task_ticks"])}
+     checkpoints = set(int(v) for v in target["formal_panel"]["checkpoint_ticks"])
+     horizon = int(target["formal_panel"]["horizon_ticks"])
+@@ -918,7 +958,7 @@ def assemble_study(
+         "schema": STUDY_SCHEMA,
+         "project_version": __version__,
+         "target_registry_sha256": target["registry_sha256"],
+-        "parameters": asdict(Parameters(max_workers=int(target["execution"]["max_workers_default"]))),
++        "parameters": asdict(_parameters_for_target(target)),
+         "conditions": list(CONDITIONS),
+         "arms": list(ARMS),
+         "source_records": sources,
+@@ -940,11 +980,88 @@ def assemble_study(
+     return report
+ 
+ 
++def pack_final(
++    target_path: str | Path,
++    result_root: str | Path,
++    output: str | Path,
++) -> dict[str, Any]:
++    """Validate and package the four lightweight local C5/C5R final files."""
++    target = load_target(target_path)
++    root = Path(result_root).expanduser().resolve()
++    required = {
++        "status.json": root / "status.json",
++        "study_report.json": root / "study_report.json",
++        "summary.md": root / "summary.md",
++        "assessment.json": root / "assessment.json",
++    }
++    missing = [name for name, path in required.items() if not path.is_file()]
++    if missing:
++        raise FileNotFoundError(f"C5 final package missing files: {missing}")
++    status = _load_json(required["status.json"])
++    if status.get("schema") != STATUS_SCHEMA:
++        raise ValueError("unsupported C5 status schema")
++    if str(status.get("target_registry_sha256")) != str(target["registry_sha256"]):
++        raise ValueError("C5 status/target identity mismatch")
++    if not bool(status.get("ready_to_assemble")) or status.get("missing") or status.get("invalid"):
++        raise ValueError("C5 status is not complete/canonical")
++    expected_count = len(expected_shards(target))
++    if int(status.get("expected", -1)) != expected_count or int(status.get("complete", -1)) != expected_count:
++        raise ValueError("C5 status branch count mismatch")
++    study = _load_json(required["study_report.json"])
++    if study.get("schema") != STUDY_SCHEMA:
++        raise ValueError("unsupported C5 study schema")
++    _validate_canonical(study, "study_sha256", "study report")
++    if str(study.get("target_registry_sha256")) != str(target["registry_sha256"]):
++        raise ValueError("C5 study/target identity mismatch")
++    if len(study.get("source_records", [])) != len(target["seed_panel"]):
++        raise ValueError("C5 packaged source count mismatch")
++    if len(study.get("branch_records", [])) != expected_count:
++        raise ValueError("C5 packaged branch count mismatch")
++    assessment = _load_json(required["assessment.json"])
++    unsigned = dict(assessment)
++    assessment_sha = str(unsigned.pop("assessment_sha256", ""))
++    if not assessment_sha or assessment_sha != _canonical_sha256(unsigned):
++        raise ValueError("C5 assessment checksum mismatch")
++    if str(assessment.get("target_registry_sha256")) != str(target["registry_sha256"]):
++        raise ValueError("C5 assessment/target identity mismatch")
++    if str(assessment.get("study_sha256")) != str(study["study_sha256"]):
++        raise ValueError("C5 assessment/study identity mismatch")
++    files = []
++    for name, path in required.items():
++        data = path.read_bytes()
++        files.append({"path": name, "size": len(data), "sha256": hashlib.sha256(data).hexdigest()})
++    manifest = {
++        "schema": "se-subject-vm-communication-ecological-c5-final-bundle-v1",
++        "project_version": __version__,
++        "target_registry_sha256": target["registry_sha256"],
++        "study_sha256": study["study_sha256"],
++        "assessment_sha256": assessment_sha,
++        "assessment_passed": bool(assessment.get("passed")),
++        "files": files,
++    }
++    manifest["manifest_sha256"] = _canonical_sha256(manifest)
++    destination = Path(output).expanduser().resolve()
++    destination.parent.mkdir(parents=True, exist_ok=True)
++    with zipfile.ZipFile(destination, "w", compression=zipfile.ZIP_DEFLATED, compresslevel=9) as archive:
++        for name, path in required.items():
++            archive.write(path, arcname=name)
++        archive.writestr("RESULT_BUNDLE_MANIFEST.json", json.dumps(manifest, ensure_ascii=False, indent=2) + "\n")
++    return {
++        "output": str(destination),
++        "output_sha256": _sha256_file(destination),
++        "manifest_sha256": manifest["manifest_sha256"],
++        "assessment_passed": manifest["assessment_passed"],
++    }
++
++
+ def run_smoke(target_path: str | Path, output: str | Path, *, overwrite: bool = False) -> dict[str, Any]:
+     """Run one 96-tick non-formal branch with two C4b task episodes."""
+     target_path = Path(target_path).expanduser().resolve()
+     target = load_target(target_path)
+-    p = Parameters(branch_ticks=96, checkpoints=(48, 96), task_ticks=(32, 64), max_workers=1)
++    p = Parameters(
++        seeds=tuple(int(v) for v in target["seed_panel"]),
++        branch_ticks=96, checkpoints=(48, 96), task_ticks=(32, 64), max_workers=1,
++    )
+     root = Path(output).expanduser().resolve()
+     if root.exists():
+         if not overwrite:
+@@ -955,7 +1072,7 @@ def run_smoke(target_path: str | Path, output: str | Path, *, overwrite: bool =
+     source_registry = project_root / str(target["source_contract"]["qualified_256_source_registry"])
+     merged = _thought_chain_merged_config(source_registry, json.loads(source_registry.read_text()), root)
+     source = _prepare_source(
+-        merged_config=str(merged), output_root=str(root), seed=SEEDS[0], p=p,
++        merged_config=str(merged), output_root=str(root), seed=int(target["seed_panel"][0]), p=p,
+         target_registry_sha256=str(target["registry_sha256"]),
+     )
+     record = _run_branch(
+@@ -970,7 +1087,7 @@ def run_smoke(target_path: str | Path, output: str | Path, *, overwrite: bool =
+     payload = {
+         "schema": "se-subject-vm-communication-ecological-c5-smoke-v1",
+         "formal_evidence": False,
+-        "seed": SEEDS[0],
++        "seed": int(target["seed_panel"][0]),
+         "condition": record["condition"],
+         "arm": record["arm"],
+         "source_initial_alive": source["initial_alive"],
+@@ -1020,6 +1137,11 @@ def main() -> None:
+     all_parser.add_argument("--max-workers", type=int, default=8)
+     all_parser.add_argument("--resume", action="store_true")
+ 
++    pack = sub.add_parser("pack-final")
++    pack.add_argument("--target", required=True)
++    pack.add_argument("--result-root", required=True)
++    pack.add_argument("--output", required=True)
++
+     smoke = sub.add_parser("smoke")
+     smoke.add_argument("--target", required=True)
+     smoke.add_argument("--output", required=True)
+@@ -1062,6 +1184,8 @@ def main() -> None:
+         )
+     elif args.command == "run-all":
+         result = run_all(args.target, args.output_root, max_workers=args.max_workers, resume=args.resume)
++    elif args.command == "pack-final":
++        result = pack_final(args.target, args.result_root, args.output)
+     elif args.command == "smoke":
+         result = run_smoke(args.target, args.output, overwrite=args.overwrite)
+     elif args.command == "status":
+diff --git a/studies/d1z_subject_vm_communication_ecological_c5_replication_v1/LOCAL_RUN_COMMANDS.md b/studies/d1z_subject_vm_communication_ecological_c5_replication_v1/LOCAL_RUN_COMMANDS.md
+new file mode 100644
+index 0000000000000000000000000000000000000000..9adfda9451f9c7da5f890a99ca2b5bb48e3041bc
+--- /dev/null
++++ b/studies/d1z_subject_vm_communication_ecological_c5_replication_v1/LOCAL_RUN_COMMANDS.md
+@@ -0,0 +1,75 @@
++# COMM-C5R 本地独立复制命令
++
++```bash
++TARGET="protocols/targets/subject_vm_communication_ecological_c5_replication_v1.json"
++RESULT_ROOT="$(se-workspace path result)/d1z_subject_vm_communication_ecological_c5_replication_v1/final"
++mkdir -p "$RESULT_ROOT"
++```
++
++先验证 target：
++
++```bash
++PYTHONPATH=src python -m se.experiments.subject_vm_communication_ecological_c5 verify-target \
++  --target "$TARGET"
++```
++
++可选短烟雾：
++
++```bash
++PYTHONPATH=src python -m se.experiments.subject_vm_communication_ecological_c5 smoke \
++  --target "$TARGET" \
++  --output "$RESULT_ROOT/smoke" \
++  --overwrite
++```
++
++正式面板较大，按本地资源执行：
++
++```bash
++PYTHONPATH=src python -m se.experiments.subject_vm_communication_ecological_c5 prepare-sources \
++  --target "$TARGET" \
++  --output-root "$RESULT_ROOT" \
++  --max-workers 6
++
++PYTHONPATH=src python -m se.experiments.subject_vm_communication_ecological_c5 run-all \
++  --target "$TARGET" \
++  --output-root "$RESULT_ROOT" \
++  --max-workers 8 \
++  --resume
++```
++
++检查完整性；必须 `complete=72`、`invalid=[]`、`missing=[]`：
++
++```bash
++PYTHONPATH=src python -m se.experiments.subject_vm_communication_ecological_c5 status \
++  --target "$TARGET" \
++  --output-root "$RESULT_ROOT" \
++  | tee "$RESULT_ROOT/status.json"
++```
++
++组装与 assessment：
++
++```bash
++PYTHONPATH=src python -m se.experiments.subject_vm_communication_ecological_c5 assemble \
++  --target "$TARGET" \
++  --output-root "$RESULT_ROOT" \
++  --output "$RESULT_ROOT/study_report.json"
++
++PYTHONPATH=src python -m se.analysis.subject_vm_communication_ecological_c5 \
++  --study-report "$RESULT_ROOT/study_report.json" \
++  --target "$TARGET" \
++  --output "$RESULT_ROOT/assessment.json" \
++  --summary-output "$RESULT_ROOT/summary.md"
++```
++
++完成后只需上传 `status.json`、`study_report.json`、`summary.md`、`assessment.json` 即可正式重放；若需要完整原始审计再额外打包 source/branch shard 与 checkpoints。
++
++最终打包：
++
++```bash
++PYTHONPATH=src python -m se.experiments.subject_vm_communication_ecological_c5 pack-final \
++  --target "$TARGET" \
++  --result-root "$RESULT_ROOT" \
++  --output "$RESULT_ROOT/../d1z_subject_vm_communication_ecological_c5_replication_v1_final.zip"
++```
++
++该 zip 固定包含四份 final 文件与 `RESULT_BUNDLE_MANIFEST.json`；通常只需上传此 zip。
+diff --git a/studies/d1z_subject_vm_communication_ecological_c5_replication_v1/README.md b/studies/d1z_subject_vm_communication_ecological_c5_replication_v1/README.md
+new file mode 100644
+index 0000000000000000000000000000000000000000..6cba64af4a0802a6c1950f303bb1319a9b7e992f
+--- /dev/null
++++ b/studies/d1z_subject_vm_communication_ecological_c5_replication_v1/README.md
+@@ -0,0 +1,5 @@
++# COMM-C5R 独立固定通信仪器生态复制
++
++C5R 使用与 C5 完全不重叠的新 seed `15201～15206`，保持 256-founder、12 sender/receiver reservoir pairs、每 reservoir 10 founder lineages、480 tick、7 个 task tick、两 condition 与六 arm 不变。原 C5 的观测不得进入 C5R pass/fail。
++
++该复制只检验固定 C4b instrument 的生态桥接是否能在新 source panel 中复现。即使通过，也不等于 sender/receiver 角色、carrier convention 或语言由主体自身演化；后者必须另立实验。
+diff --git a/studies/d1z_subject_vm_communication_ecological_c5_replication_v1/study.json b/studies/d1z_subject_vm_communication_ecological_c5_replication_v1/study.json
+new file mode 100644
+index 0000000000000000000000000000000000000000..68e331457da548f9e2b9a02a13d486d71a5c2995
+--- /dev/null
++++ b/studies/d1z_subject_vm_communication_ecological_c5_replication_v1/study.json
+@@ -0,0 +1,17 @@
++{
++  "schema": "se-study-definition-v1",
++  "study_id": "d1z_subject_vm_communication_ecological_c5_replication_v1",
++  "title": "COMM-C5R independent fixed-instrument ecological communication replication",
++  "status": "preregistered-local-execution-not-run",
++  "scientific_stage": "communication-c5r-independent-ecological-replication",
++  "integration_disposition": "hold",
++  "validation_profile": "integration",
++  "authorization": {
++    "source_count": 6,
++    "branch_count": 72,
++    "horizon_ticks": 480,
++    "large_panel_run_location": "user-local",
++    "evolved_communication_claim": false,
++    "language_claim": false
++  }
++}
+diff --git a/studies/d1z_subject_vm_communication_ecological_c5_replication_v1/workflow.toml b/studies/d1z_subject_vm_communication_ecological_c5_replication_v1/workflow.toml
+new file mode 100644
+index 0000000000000000000000000000000000000000..6385f386ce1acbc4c995e161ad9e49e3289c959f
+--- /dev/null
++++ b/studies/d1z_subject_vm_communication_ecological_c5_replication_v1/workflow.toml
+@@ -0,0 +1,29 @@
++schema = "se-study-workflow-v1"
++study_id = "d1z_subject_vm_communication_ecological_c5_replication_v1"
++title = "COMM-C5R independent ecological replication"
++integration_disposition = "hold"
++validation_profile = "integration"
++
++[parameters.target]
++type = "path"
++default = "protocols/targets/subject_vm_communication_ecological_c5_replication_v1.json"
++
++[parameters.analysis_root]
++type = "path"
++default = "analyses/d1z_subject_vm_communication_ecological_c5_replication_v1/final"
++
++[parameters.max_workers]
++type = "int"
++default = 8
++
++[steps.prepare]
++command = ["python", "-m", "se.experiments.subject_vm_communication_ecological_c5", "prepare-sources", "--target", "{target}", "--output-root", "{analysis_root}", "--max-workers", "6"]
++
++[steps.run]
++command = ["python", "-m", "se.experiments.subject_vm_communication_ecological_c5", "run-all", "--target", "{target}", "--output-root", "{analysis_root}", "--max-workers", "{max_workers}", "--resume"]
++
++[steps.assemble]
++command = ["python", "-m", "se.experiments.subject_vm_communication_ecological_c5", "assemble", "--target", "{target}", "--output-root", "{analysis_root}", "--output", "{analysis_root}/study_report.json"]
++
++[steps.assess]
++command = ["python", "-m", "se.analysis.subject_vm_communication_ecological_c5", "--study-report", "{analysis_root}/study_report.json", "--target", "{target}", "--output", "{analysis_root}/assessment.json", "--summary-output", "{analysis_root}/summary.md"]
+diff --git a/studies/d1z_subject_vm_communication_ecological_c5_v1/LOCAL_RUN_COMMANDS.md b/studies/d1z_subject_vm_communication_ecological_c5_v1/LOCAL_RUN_COMMANDS.md
+index 8b9e56d8585ce4c8fe571f21a26ca3586c544e07..6f2d5303642636caede8cb8f26fd8a72e299c400 100644
+--- a/studies/d1z_subject_vm_communication_ecological_c5_v1/LOCAL_RUN_COMMANDS.md
++++ b/studies/d1z_subject_vm_communication_ecological_c5_v1/LOCAL_RUN_COMMANDS.md
+@@ -87,3 +87,16 @@ PYTHONPATH=src python -m se.analysis.subject_vm_communication_ecological_c5 \
+ ```
+ 
+ 不要在看到结果后修改 seed、pair-support floor、wrong-choice consequence、C4b carrier/receiver threshold、sender cost、资源供给或 lineage保护规则。C5 即使通过，也只资格化固定 C4b 科学仪器进入真实生态的桥，不等于语言或自然演化通信。
++
++## 轻量正式结果打包
++
++完成 `status / assemble / assessment` 后：
++
++```bash
++PYTHONPATH=src python -m se.experiments.subject_vm_communication_ecological_c5 pack-final \
++  --target "$TARGET" \
++  --result-root "$RESULT_ROOT" \
++  --output "$RESULT_ROOT/../d1z_subject_vm_communication_ecological_c5_v1_final.zip"
++```
++
++该 zip 固定包含 `status.json`、`study_report.json`、`summary.md`、`assessment.json` 与 `RESULT_BUNDLE_MANIFEST.json`；通常上传这一份即可重放正式 assessment。
+diff --git a/tests/test_subject_vm_communication_ecological_c5.py b/tests/test_subject_vm_communication_ecological_c5.py
+index cd1c563e71613df983707efe640d1a5926070a74..b78f378d5e716bbb2674c7f3d668df77c47882ef 100644
+--- a/tests/test_subject_vm_communication_ecological_c5.py
++++ b/tests/test_subject_vm_communication_ecological_c5.py
+@@ -314,3 +314,96 @@ def test_c5_status_and_assemble_require_all_72_canonical_shards(tmp_path: Path)
+     status = shard_status(TARGET, root)
+     assert status["ready_to_assemble"] is False
+     assert len(status["invalid"]) == 1
++
++REPLICATION_TARGET = ROOT / "protocols" / "targets" / "subject_vm_communication_ecological_c5_replication_v1.json"
++
++
++def test_c5r_target_uses_disjoint_seed_panel_and_same_frozen_instrument() -> None:
++    original = load_target(TARGET)
++    replication = load_target(REPLICATION_TARGET)
++    assert replication["seed_panel"] == [15201, 15202, 15203, 15204, 15205, 15206]
++    assert set(replication["seed_panel"]).isdisjoint(original["seed_panel"])
++    assert replication["source_contract"] == original["source_contract"]
++    assert replication["instrument_contract"] == original["instrument_contract"]
++    assert replication["formal_panel"] == original["formal_panel"]
++    assert replication["validity_contract"] == original["validity_contract"]
++    assert replication["mechanism_contract"] == original["mechanism_contract"]
++    assert replication["ecological_consequence_contract"] == original["ecological_consequence_contract"]
++    assert replication["replication_contract"]["original_observations_used_for_replication_pass_fail"] is False
++    assert replication["execution"]["remote_formal_run_authorized"] is False
++
++
++def test_c5r_smoke_uses_first_replication_seed_and_is_nonformal(tmp_path: Path) -> None:
++    result = run_smoke(REPLICATION_TARGET, tmp_path / "c5r-smoke", overwrite=True)
++    assert result["formal_evidence"] is False
++    assert result["seed"] == 15201
++    assert result["source_initial_alive"] == 256
++    assert result["registered_pair_slots"] == 12
++    assert result["completed_pair_counts"] == [12, 12]
++    assert result["correct_counts"] == [12, 12]
++
++
++def test_c5r_assessment_uses_only_replication_seed_panel(tmp_path: Path) -> None:
++    replication = load_target(REPLICATION_TARGET)
++    seeds = tuple(int(v) for v in replication["seed_panel"])
++    sources = [_source(seed, replication["registry_sha256"]) for seed in seeds]
++    source_by_seed = {int(item["seed"]): item for item in sources}
++    branches = [
++        _branch(seed, condition, arm, source_by_seed[seed]["source_record_sha256"], replication["registry_sha256"])
++        for seed in seeds
++        for condition in CONDITIONS
++        for arm in ARMS
++    ]
++    study = {
++        "schema": STUDY_SCHEMA,
++        "project_version": "0.193.0",
++        "target_registry_sha256": replication["registry_sha256"],
++        "parameters": {},
++        "conditions": list(CONDITIONS),
++        "arms": list(ARMS),
++        "source_records": sources,
++        "branch_records": branches,
++        "c4b_fixed_protocol_used_only_as_study_instrument": True,
++        "sender_receiver_roles_are_study_only_reservoir_slots": True,
++        "task_resource_bundle_injected": False,
++        "single_resource_feedback_used": False,
++        "entity_or_lineage_feedback_used": False,
++        "communication_evolved_or_learned_in_study": False,
++        "language_claim_authorized": False,
++        "fitness_or_natural_selection_claim_authorized": False,
++    }
++    study["study_sha256"] = _canonical_sha256(study)
++    path = tmp_path / "c5r-study.json"
++    path.write_text(json.dumps(study), encoding="utf-8")
++    result = assess(path, REPLICATION_TARGET)
++    assert result["passed"] is True
++    assert result["source_count"] == 6
++    assert result["branch_count"] == 72
++    assert result["target_registry_sha256"] == replication["registry_sha256"]
++
++
++def test_c5_formal_fixture_decision_and_epoch_are_frozen() -> None:
++    fixture = json.loads((ROOT / "tests" / "fixtures" / "subject_vm_communication_ecological_c5_v1.json").read_text())
++    decision_path = ROOT / "protocols" / "decisions" / "subject_vm_communication_ecological_c5_v1.json"
++    decision = json.loads(decision_path.read_text())
++    unsigned = dict(decision)
++    recorded = unsigned.pop("decision_sha256")
++    assert recorded == _canonical_sha256(unsigned)
++    assert decision["passed"] is True
++    assert decision["study_sha256"] == fixture["study_sha256"]
++    assert decision["assessment_sha256"] == fixture["assessment_sha256"]
++    assert decision["observed_minimum_common_pair_support"] == 12
++    assert decision["fixed_instrument_ecological_bridge_qualified"] is True
++    assert decision["evolved_communication_claim_authorized"] is False
++    assert decision["independent_replication_authorized"] is True
++
++    epoch = json.loads((ROOT / "protocols" / "epochs" / "subject_graph_vm_v1.json").read_text())
++    contract = epoch["subject_vm_communication_c5_contract"]
++    replication = load_target(REPLICATION_TARGET)
++    assert epoch["status"] == "communication-c5-ecological-instrument-qualified-independent-replication-next"
++    assert contract["study_sha256"] == fixture["study_sha256"]
++    assert contract["assessment_sha256"] == fixture["assessment_sha256"]
++    assert contract["decision_sha256"] == recorded
++    assert contract["independent_replication_target_registry_sha256"] == replication["registry_sha256"]
++    assert contract["independent_replication_result_available"] is False
++    assert contract["evolved_communication_claim_authorized"] is False

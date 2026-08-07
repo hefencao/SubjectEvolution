@@ -1,0 +1,292 @@
+From 6ac041c87b53b90ef5a9915ccebc0206b5123e4d Mon Sep 17 00:00:00 2001
+From: hefencao <hefencao@gmail.com>
+Date: Fri, 7 Aug 2026 09:48:38 +0000
+Subject: [DOC-GOV] communication: freeze C5 replication boundary and portable
+ tests
+
+---
+ docs/PROJECT_STATUS.md                        | 10 ++---
+ docs/SCIENTIFIC_ISSUES.md                     |  2 +-
+ protocols/epochs/subject_graph_vm_v1.json     | 38 +++++++++++++++++--
+ tests/test_subject_graph_vm_contract.py       |  8 ++--
+ ...test_subject_vm_communication_causal_c4.py | 17 ++++++---
+ ...st_subject_vm_communication_receiver_c1.py |  2 +-
+ ...test_subject_vm_communication_sender_c3.py | 10 +++--
+ ...m_thought_chain_independent_replication.py |  4 +-
+ ...t_subject_vm_thought_event_t1_integrity.py |  4 +-
+ 9 files changed, 66 insertions(+), 29 deletions(-)
+
+diff --git a/docs/PROJECT_STATUS.md b/docs/PROJECT_STATUS.md
+index 3ecc7cbf780cc3c018ecf7be2876b2ffd9842916..58f27fef3f16431ac1dbb97166a4d1712b70333d 100644
+--- a/docs/PROJECT_STATUS.md
++++ b/docs/PROJECT_STATUS.md
+@@ -2,11 +2,11 @@
+ 版本：**0.193.0**
+ ## 当前迭代身份
+ - 当前 main 版本：**`0.193.0`**
+-- 进度类型：**`[MAIN-EXP]` COMM-C4/C4b causal communication chain**
+-- Git 标题：**`[MAIN-EXP] communication: qualify complete causal sender-to-receiver action chain`**
+-- 集成处置：**`PROMOTE`**（C4 v1失败作为 manipulation evidence保留；C4b资格化完整受控通信因果链，不晋升生态收益、语言或ST-0）
++- 进度类型：**`[MAIN-EXP]` COMM-C5 ecological bridge qualified / C5R replication preregistered**
++- Git 标题：**`[MAIN-EXP] communication: freeze C5 ecological bridge and preregister independent replication`**
++- 集成处置：**`PROMOTE`**（C5固定C4b instrument生态桥资格；C5R仅预注册新seed复制，不晋升evolved communication、语言、fitness或ST-0）
+ - 验证等级：**`INTEGRATION`**；不运行新的大规模长tick面板
+-- 当前边界：**COMM-C1/C2 receiver seam、C3 sender projection与C4b完整 ThoughtEvent→SignalEvent→receiver real-action 因果链已资格；下一阶段是C5生态communication off/on factorial设计，较大/较长面板默认本地执行**
++- 当前边界：**COMM-C5在真实256-founder周转中资格：72/72 branch有效、support最低12、6/6 source注册receiver consequence通过；下一阶段C5R新seed `15201～15206` 独立复制，固定instrument仍不是演化通信**
+ 
+ ## 类型化任务进度树
+ ```text
+@@ -58,7 +58,7 @@ SubjectEvolution
+ │   ├── [DONE-PREREQUISITE] COMM-C3 role-neutral Subject Graph sender projection + content-independent physical cost
+ │   ├── [DONE-NOT-QUALIFIED] COMM-C4 v1 generic shuffle control；asymmetric shuffle=0.8333，manipulation不足
+ │   ├── [DONE-PREREQUISITE] COMM-C4b完整因果通信链；balanced opposite/zero/transport/receiver/no-direct controls通过
+-│   ├── [NEXT] C5生态communication off/on factorial；较大/较长面板默认本地执行
++│   ├── [DONE] COMM-C5固定instrument生态桥；72/72 branch有效、support最低12；[NEXT] C5R新seed独立复制，本地执行
+ │   └── [PARKED] delayed-two-cue composition 行为资格；与communication保持正交
+ ├── [ENGINEERING] 运行时、工具、测试与打包
+ │   ├── [DONE] 完整 masked action probability 的 study-only 只读重建
+diff --git a/docs/SCIENTIFIC_ISSUES.md b/docs/SCIENTIFIC_ISSUES.md
+index e00312acd3b02e117e4d45075177f8c2da2080b0..48f9314c929ace8730c52401b9885fb7be299492 100644
+--- a/docs/SCIENTIFIC_ISSUES.md
++++ b/docs/SCIENTIFIC_ISSUES.md
+@@ -13,7 +13,7 @@
+ | SG-05 | 持续性 | BLOCKED | 临时 graph-parameter 效应能否在独立论证的决策规则下持续？ | 需要可复现下游证据和单独 keep/revert 合同。 |
+ | SG-06 | Topology evolution | BLOCKED | topology、readout 和 addressing 能否演化而不退化为不可诊断搜索？ | 需要成本、development、inheritance、neutralization 和健康 source 资格。 |
+ | SG-10 | 思维链长程有效性 | QUALIFIED-BOUNDED | ordered self-consistent ThoughtEvent continuity 是否在 delayed task 中产生超出物理成本且可独立复现的1920-tick效应？ | 已在独立新seed `14301～14306`、256-founder、16×16 reservoir面板中复现：support最低12≥8，四个480-tick block全部通过，reactive/delayed validity 30/30，六source task-integrity consequence通过。结论仅限无communication、单cue delayed contingency与五注册controls；不授权人口/资源普遍优势、fitness、自然选择、语言或runtime默认。下一阶段构建communication interface / SignalEvent mapping。 |
+-| COMM-01 | 通信接口 | MECHANISM-QUALIFIED | 如何在不预设词义、固定语义通道或第二套认知网络的条件下，检验通信是否在非对称信息生态中产生可复现效果？ | C1/C2 neutral receiver seam、C3 role-neutral sender projection与C4b完整 ThoughtEvent→physical SignalEvent→receiver Subject Graph→real policy action 因果链已资格；C4 v1 generic shuffle manipulation不足并冻结为失败证据。下一步C5只检验生态 off/on effect；仍不授权语言、ST-0、fitness或自然选择。 |
++| COMM-01 | 通信接口 | ECOLOGICAL-INSTRUMENT-QUALIFIED | 如何在不预设词义、固定语义通道或第二套认知网络的条件下，检验通信是否在非对称信息生态中产生可复现效果，并进一步区分固定instrument与主体自身signaling行为演化？ | C5固定C4b instrument已在6-source、72-branch、256-founder周转中资格：support最低12≥8，reactive/asymmetric validity均36/36，6/6 source注册receiver task damage方向通过；但角色与carrier均为study-only。下一步C5R以不重叠seed `15201～15206`复制；复制前后都不授权语言、ST-0、fitness或evolved communication。 |
+ | LANG-01 | 对象指称资格 | OPEN | 如何区分共享行为触发码、跨情境对象指称、组合语言和可复用认知把手？ | 必须使用非对称可观测性、跨情境解纠缠和未见组合；固定路径或极强反馈不能单独证明词义。 |
+ | LANG-02 | 跨 seed/区域对齐 | OPEN | 同一类型对象在不同 seed、区域或谱系中是否由不同 signal、subgraph 和 region 指称？ | 不按词形、node ID 或 region 硬对齐；需要功能干预、指称分区、关系结构和未见组合上的 observer-side 映射。 |
+ | LANG-03 | 成本约束编码同态 | OPEN | 相似环境统计与带宽成本下，不同世界的基础认知/语言是否形成保持组合关系与相对成本序的同态结构？ | “类似哈夫曼编码”只作为假设；不预设离散、prefix-free、无损、静态或信息论最优编码。 |
+diff --git a/protocols/epochs/subject_graph_vm_v1.json b/protocols/epochs/subject_graph_vm_v1.json
+index 7fa9be2c44572285da73863f2889c8d2d778868c..4b57e11b85f3a3ecfa6ddb89cb22d917743dd9ae 100644
+--- a/protocols/epochs/subject_graph_vm_v1.json
++++ b/protocols/epochs/subject_graph_vm_v1.json
+@@ -1,7 +1,7 @@
+ {
+   "schema": "se-subject-graph-vm-contract-v1",
+   "contract_id": "partitioned-subject-graph-vm-v1",
+-  "status": "communication-c4b-causal-chain-qualified-ecological-factorial-next",
++  "status": "communication-c5-ecological-instrument-qualified-independent-replication-next",
+   "project_version": "0.193.0",
+   "principle": "The runtime may prescribe a general cognitive architecture and causal phase order, but must not prescribe concrete cognitive contents, subjective valence, social concepts or role conclusions.",
+   "graph_model": {
+@@ -82,7 +82,7 @@
+     "d1x_d1y": "rejected-as-primary-subject-model-retained-as-fixed-cognition-baseline",
+     "trust_group_graph": "legacy-observational-structure-not-subject-vm"
+   },
+-  "current_stage": "communication-c4b-causal-chain-qualified-ecological-factorial-next",
++  "current_stage": "communication-c5-ecological-instrument-qualified-independent-replication-next",
+   "stage_2_contract": {
+     "decision_file": "protocols/decisions/subject_graph_vm_activation_v1.json",
+     "input_port_schema": "objective-entity-input-ports-v1",
+@@ -1019,9 +1019,9 @@
+     "next_project_boundary": "evolve-subject-unified-thought-event-chain-substrate"
+   },
+   "thought_event_language_design_contract": {
+-    "status": "communication-c4b-causal-chain-qualified-ecological-factorial-next",
++    "status": "communication-c5-ecological-instrument-qualified-independent-replication-next",
+     "authoritative_document": "docs/THOUGHT_EVENT_LANGUAGE_COGNITION.md",
+-    "next_implementation_stage": "MAIN-EXP-C5-ecological-communication-factorial-design-and-local-execution",
++    "next_implementation_stage": "MAIN-EXP-C5R-independent-fixed-instrument-ecological-replication-local-run",
+     "single_thought_representation": true,
+     "short_and_long_memory_differ_only_by_lifecycle_index_cost": true,
+     "rethink_action_authorized": false,
+@@ -2761,5 +2761,35 @@
+     "communication_ecological_benefit_qualified": false,
+     "language_claim_authorized": false,
+     "structured_sensory_ingress_authorized": false
++  },
++  "subject_vm_communication_c5_contract": {
++    "target_registry": "protocols/targets/subject_vm_communication_ecological_c5_v1.json",
++    "decision_protocol": "protocols/decisions/subject_vm_communication_ecological_c5_v1.json",
++    "formal_assessment_fixture": "tests/fixtures/subject_vm_communication_ecological_c5_v1.json",
++    "study_sha256": "15c465dede4bbb1608fb6a177057601de70d8c7f9fec489c906427f9513a6b69",
++    "assessment_sha256": "d785facf27a633cb455b6b35eca4504e9ddb8ede85337e17ddb3fe4f6b050937",
++    "target_registry_sha256": "960d4471b4addc0f95b8afc88aa2c13892732067b64823341a48547d5e6a57f6",
++    "decision_sha256": "24a9fa5abaeeadacf228b7d662b07516b9f46f9ed603eec47c9e902b5e431cde",
++    "source_count": 6,
++    "branch_count": 72,
++    "observed_minimum_common_pair_support": 12,
++    "reactive_ready_branch_count": 36,
++    "asymmetric_ready_branch_count": 36,
++    "fixed_instrument_ecological_bridge_qualified": true,
++    "evolved_communication_claim_authorized": false,
++    "fitness_or_natural_selection_claim_authorized": false,
++    "language_claim_authorized": false,
++    "structured_sensory_ingress_authorized": false,
++    "independent_replication_target": "protocols/targets/subject_vm_communication_ecological_c5_replication_v1.json",
++    "independent_replication_target_registry_sha256": "75ff4767e493e6b2b2d7eac723ec91bfb0892ae6b8353786b98f07c1b2d5225f",
++    "independent_replication_seed_panel": [
++      15201,
++      15202,
++      15203,
++      15204,
++      15205,
++      15206
++    ],
++    "independent_replication_result_available": false
+   }
+ }
+diff --git a/tests/test_subject_graph_vm_contract.py b/tests/test_subject_graph_vm_contract.py
+index 41c9c479f476884fde1a066d2c31d7ce8a082941..9705e66b7e2dadfa1f95e5e58cdd193c9ae4b6c9 100644
+--- a/tests/test_subject_graph_vm_contract.py
++++ b/tests/test_subject_graph_vm_contract.py
+@@ -13,7 +13,7 @@ def _load(relative: str) -> dict:
+ def test_subject_graph_vm_contract_freezes_partitioned_unified_graph() -> None:
+     contract = _load("protocols/epochs/subject_graph_vm_v1.json")
+     assert contract["status"] == (
+-        "communication-c4b-causal-chain-qualified-ecological-factorial-next"
++        "communication-c5-ecological-instrument-qualified-independent-replication-next"
+     )
+     assert contract["graph_model"]["identity"] == "one-unified-node-edge-identity-space"
+     assert contract["graph_model"]["initial_regions"] == [
+@@ -27,7 +27,7 @@ def test_subject_graph_vm_contract_freezes_partitioned_unified_graph() -> None:
+     assert contract["routing"]["unassigned_credit_allowed"] is True
+     assert contract["implementation_stages"][1]["name"] == "inert-schema-storage"
+     assert contract["current_stage"] == (
+-        "communication-c4b-causal-chain-qualified-ecological-factorial-next"
++        "communication-c5-ecological-instrument-qualified-independent-replication-next"
+     )
+     design = contract["thought_event_language_design_contract"]
+     assert design["sg04_addressing_sensitivity_completed"] is True
+@@ -36,13 +36,13 @@ def test_subject_graph_vm_contract_freezes_partitioned_unified_graph() -> None:
+     assert design["sg04_top1_top2_structurally_robust_source_count"] == 0
+     assert design["sg04_runtime_addressing_change_authorized"] is False
+     assert design["status"] == (
+-        "communication-c4b-causal-chain-qualified-ecological-factorial-next"
++        "communication-c5-ecological-instrument-qualified-independent-replication-next"
+     )
+     assert design["thought_chain_action_prerequisite_completed"] is True
+     assert design["thought_chain_action_prerequisite_qualified"] is True
+     assert design["long_horizon_thought_chain_effectiveness_authorized"] is True
+     assert design["next_implementation_stage"] == (
+-        "MAIN-EXP-C5-ecological-communication-factorial-design-and-local-execution"
++        "MAIN-EXP-C5R-independent-fixed-instrument-ecological-replication-local-run"
+     )
+     assert design["thought_chain_p4c_ecological_causal_validity_qualified"] is True
+     assert design["long_horizon_ecological_integration_qualified"] is True
+diff --git a/tests/test_subject_vm_communication_causal_c4.py b/tests/test_subject_vm_communication_causal_c4.py
+index 0ec9bca588ece534ad1e5558ba2174046234c9a4..9793278e0771e24c77c7dd1ea698a4452386665a 100644
+--- a/tests/test_subject_vm_communication_causal_c4.py
++++ b/tests/test_subject_vm_communication_causal_c4.py
+@@ -56,13 +56,18 @@ def test_c4b_target_is_frozen_and_does_not_use_c4_v1_for_pass_fail() -> None:
+ 
+ 
+ def test_c4_v1_failure_and_c4b_formal_result_are_frozen() -> None:
+-    from se.analysis.subject_vm_communication_causal_c4 import assess as assess_v1
+-    from se.analysis.subject_vm_communication_causal_c4b import assess as assess_v2
+-
+     v1 = json.loads((ROOT / "tests/fixtures/subject_vm_communication_causal_c4_v1.json").read_text())
+     v2 = json.loads((ROOT / "tests/fixtures/subject_vm_communication_causal_c4b_v1.json").read_text())
+-    assert assess_v1("/mnt/data/se_comm_c4_formal/study/study_report.json") == v1
+-    assert assess_v2("/mnt/data/se_comm_c4b_formal/study/study_report.json") == v2
++    d1 = json.loads((ROOT / "protocols/decisions/subject_vm_communication_causal_c4_v1.json").read_text())
++    d2 = json.loads((ROOT / "protocols/decisions/subject_vm_communication_causal_c4b_v1.json").read_text())
++    for decision in (d1, d2):
++        unsigned = dict(decision)
++        recorded = unsigned.pop("decision_sha256")
++        assert recorded == _canonical_sha256(unsigned)
++    assert d1["study_sha256"] == v1["study_sha256"]
++    assert d1["assessment_sha256"] == v1["assessment_sha256"]
++    assert d2["study_sha256"] == v2["study_sha256"]
++    assert d2["assessment_sha256"] == v2["assessment_sha256"]
+     assert v1["passed"] is False
+     assert v1["authorized_claims"] == []
+     assert v1["observed_evidence_not_qualified"]["generic_shuffle_manipulation_sufficient"] is False
+@@ -72,7 +77,7 @@ def test_c4_v1_failure_and_c4b_formal_result_are_frozen() -> None:
+     assert v2["language_claim_authorized"] is False
+ 
+     epoch = json.loads((ROOT / "protocols/epochs/subject_graph_vm_v1.json").read_text())
+-    assert epoch["status"] == "communication-c4b-causal-chain-qualified-ecological-factorial-next"
++    assert epoch["status"] == "communication-c5-ecological-instrument-qualified-independent-replication-next"
+     c4 = epoch["subject_vm_communication_c4_v1_failure_contract"]
+     c4b = epoch["subject_vm_communication_c4b_contract"]
+     assert c4["controlled_communication_mechanism_qualified"] is False
+diff --git a/tests/test_subject_vm_communication_receiver_c1.py b/tests/test_subject_vm_communication_receiver_c1.py
+index 81980aaf6e18bc56077a34a3b56f6c2ff1504a19..9fdbe67658ef57c75b35436c64c7dd633e21ace0 100644
+--- a/tests/test_subject_vm_communication_receiver_c1.py
++++ b/tests/test_subject_vm_communication_receiver_c1.py
+@@ -54,7 +54,7 @@ def test_receiver_target_and_decision_are_canonical() -> None:
+ def test_epoch_freezes_receiver_seam_without_promoting_communication_factorial() -> None:
+     epoch = _load("protocols/epochs/subject_graph_vm_v1.json")
+     assert epoch["status"] == (
+-        "communication-c4b-causal-chain-qualified-ecological-factorial-next"
++        "communication-c5-ecological-instrument-qualified-independent-replication-next"
+     )
+     contract = epoch["subject_vm_communication_receiver_c1_contract"]
+     assert contract["neutral_receiver_event_seam_qualified"] is True
+diff --git a/tests/test_subject_vm_communication_sender_c3.py b/tests/test_subject_vm_communication_sender_c3.py
+index bfcb126bef87ef5eb24f0b3a0cfcd798253573d9..c64bb5712571fe091154394ca3a43bce23204663 100644
+--- a/tests/test_subject_vm_communication_sender_c3.py
++++ b/tests/test_subject_vm_communication_sender_c3.py
+@@ -213,19 +213,21 @@ def test_real_direct_signal_uses_projected_carrier_without_changing_public_plan(
+ 
+ def test_formal_c3_assessment_fixture_and_epoch_are_frozen() -> None:
+     import json
+-    from se.analysis.subject_vm_communication_sender_c3 import assess
++    from se.experiments.subject_vm_short_paired_study import _canonical_sha256
+ 
+     fixture = json.loads((ROOT / "tests/fixtures/subject_vm_communication_sender_c3_v1.json").read_text())
+-    reproduced = assess("/mnt/data/se_comm_c3_formal/study/study_report.json")
+-    assert reproduced == fixture
+     assert fixture["passed"] is True
+     assert fixture["passed_seed_count"] == 6
+     target = json.loads((ROOT / "protocols/targets/subject_vm_communication_sender_c3_v1.json").read_text())
+     decision = json.loads((ROOT / "protocols/decisions/subject_vm_communication_sender_c3_v1.json").read_text())
++    unsigned = dict(decision)
++    recorded = unsigned.pop("decision_sha256")
++    assert recorded == _canonical_sha256(unsigned)
+     epoch = json.loads((ROOT / "protocols/epochs/subject_graph_vm_v1.json").read_text())
+     assert target["evidence_identity"]["assessment_sha256"] == fixture["assessment_sha256"]
+     assert decision["assessment_sha256"] == fixture["assessment_sha256"]
++    assert decision["study_sha256"] == fixture["study_sha256"]
+     assert decision["communication_factorial_authorized"] is True
+-    assert epoch["status"] == "communication-c4b-causal-chain-qualified-ecological-factorial-next"
++    assert epoch["status"] == "communication-c5-ecological-instrument-qualified-independent-replication-next"
+     assert epoch["subject_vm_communication_sender_c3_contract"]["communication_factorial_authorized"] is True
+     assert epoch["subject_vm_communication_sender_c3_contract"]["structured_ingress_authorized"] is False
+diff --git a/tests/test_subject_vm_thought_chain_independent_replication.py b/tests/test_subject_vm_thought_chain_independent_replication.py
+index b77079e21c03269f0135940cdead1739bc634695..26b76156e18fc235a5058cb52efd021f5458f144 100644
+--- a/tests/test_subject_vm_thought_chain_independent_replication.py
++++ b/tests/test_subject_vm_thought_chain_independent_replication.py
+@@ -70,7 +70,7 @@ def test_independent_replication_decision_matches_formal_fixture() -> None:
+ def test_epoch_advances_to_signal_mapping_without_broadening_claim() -> None:
+     epoch = _load("protocols/epochs/subject_graph_vm_v1.json")
+     expected = (
+-        "communication-c4b-causal-chain-qualified-ecological-factorial-next"
++        "communication-c5-ecological-instrument-qualified-independent-replication-next"
+     )
+     assert epoch["status"] == expected
+     assert epoch["current_stage"] == expected
+@@ -81,7 +81,7 @@ def test_epoch_advances_to_signal_mapping_without_broadening_claim() -> None:
+     assert design["independent_replication_qualified"] is True
+     assert design["communication_interface_signal_event_mapping_qualified"] is True
+     assert design["next_implementation_stage"] == (
+-        "MAIN-EXP-C5-ecological-communication-factorial-design-and-local-execution"
++        "MAIN-EXP-C5R-independent-fixed-instrument-ecological-replication-local-run"
+     )
+     contract = epoch["subject_vm_thought_chain_independent_replication_contract"]
+     assert contract["formal_result_available"] is True
+diff --git a/tests/test_subject_vm_thought_event_t1_integrity.py b/tests/test_subject_vm_thought_event_t1_integrity.py
+index 4a1ceccd75b5669a1ef65df2199b2a553b985d18..b90d3e6b9bd66ccd82cc41dea9ab1a1211adf2e7 100644
+--- a/tests/test_subject_vm_thought_event_t1_integrity.py
++++ b/tests/test_subject_vm_thought_event_t1_integrity.py
+@@ -33,7 +33,7 @@ def test_epoch_contract_marks_t1_through_sg03_natural_reencounter_boundary() ->
+     )
+     assert epoch["project_version"] == "0.193.0"
+     assert epoch["current_stage"] == (
+-        "communication-c4b-causal-chain-qualified-ecological-factorial-next"
++        "communication-c5-ecological-instrument-qualified-independent-replication-next"
+     )
+     assert epoch["thought_event_t1_contract"]["forward_recall"] is False
+     design = epoch["thought_event_language_design_contract"]
+@@ -183,7 +183,7 @@ def test_epoch_contract_marks_t1_through_sg03_natural_reencounter_boundary() ->
+     assert design["sg03_permanent_retention_authorized"] is False
+     assert design["t30_automatic_intervention_authorized"] is False
+     assert design["next_implementation_stage"] == (
+-        "MAIN-EXP-C5-ecological-communication-factorial-design-and-local-execution"
++        "MAIN-EXP-C5R-independent-fixed-instrument-ecological-replication-local-run"
+     )
+ 
+ 

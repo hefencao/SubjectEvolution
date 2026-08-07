@@ -1,0 +1,2361 @@
+From 4f9f84161d0c522a2cadf1376b459ff3c4d95f0f Mon Sep 17 00:00:00 2001
+From: hefencao <hefencao@gmail.com>
+Date: Fri, 7 Aug 2026 08:49:25 +0000
+Subject: [MAIN-EXP] communication: preregister C5 ecological bridge local
+ panel
+
+---
+ ...36\351\252\214\350\256\276\350\256\241.md" |  114 ++
+ ...ect_vm_communication_ecological_c5_v1.json |  114 ++
+ .../subject_vm_communication_ecological_c5.py |  515 ++++++++
+ .../subject_vm_communication_ecological_c5.py | 1079 +++++++++++++++++
+ .../LOCAL_RUN_COMMANDS.md                     |   89 ++
+ .../README.md                                 |    9 +
+ .../study.json                                |   18 +
+ .../workflow.toml                             |   26 +
+ ..._subject_vm_communication_ecological_c5.py |  316 +++++
+ 9 files changed, 2280 insertions(+)
+ create mode 100644 "docs/\350\277\255\344\273\243/COMM_C5_\347\224\237\346\200\201\351\200\232\344\277\241\346\241\245\346\234\254\345\234\260\345\256\236\351\252\214\350\256\276\350\256\241.md"
+ create mode 100644 protocols/targets/subject_vm_communication_ecological_c5_v1.json
+ create mode 100644 src/se/analysis/subject_vm_communication_ecological_c5.py
+ create mode 100644 src/se/experiments/subject_vm_communication_ecological_c5.py
+ create mode 100644 studies/d1z_subject_vm_communication_ecological_c5_v1/LOCAL_RUN_COMMANDS.md
+ create mode 100644 studies/d1z_subject_vm_communication_ecological_c5_v1/README.md
+ create mode 100644 studies/d1z_subject_vm_communication_ecological_c5_v1/study.json
+ create mode 100644 studies/d1z_subject_vm_communication_ecological_c5_v1/workflow.toml
+ create mode 100644 tests/test_subject_vm_communication_ecological_c5.py
+
+diff --git "a/docs/\350\277\255\344\273\243/COMM_C5_\347\224\237\346\200\201\351\200\232\344\277\241\346\241\245\346\234\254\345\234\260\345\256\236\351\252\214\350\256\276\350\256\241.md" "b/docs/\350\277\255\344\273\243/COMM_C5_\347\224\237\346\200\201\351\200\232\344\277\241\346\241\245\346\234\254\345\234\260\345\256\236\351\252\214\350\256\276\350\256\241.md"
+new file mode 100644
+index 0000000000000000000000000000000000000000..b63b103dc9e1147f4472d06be925a7959d8c11c9
+--- /dev/null
++++ "b/docs/\350\277\255\344\273\243/COMM_C5_\347\224\237\346\200\201\351\200\232\344\277\241\346\241\245\346\234\254\345\234\260\345\256\236\351\252\214\350\256\276\350\256\241.md"
+@@ -0,0 +1,114 @@
++# COMM-C5：固定通信仪器进入真实生态的本地桥接实验
++
++## 1. 目的
++
++COMM-C4b 已资格化一条受控因果链：sender 的 ThoughtEvent 经 C3 role-neutral carrier projection、物理 direct SignalEvent、C1 neutral receiver ingress 和既有 receiver Subject Graph，能够改变 receiver 的真实 categorical policy action。
++
++C5 不再重复这个短程机制问题，而只检查：当这条**已经冻结的科学仪器链**的发送物理能量和错误决策 integrity consequence 真正结算到一个健康的 256-founder birth/death world 后，paired support、机制效应和周转有效性是否仍能维持。
++
++C5 不是语言实验，也不是“通信已自然演化”的实验。sender/receiver role、cue、carrier protocol 和 task schedule 都是 study-only instrumentation。
++
++## 2. source 与 pair support
++
++每个 seed 从已资格的 256-founder source contract 建立共同 checkpoint。branch 前按照 seed + founder lineage stable hash 做结果无关划分：
++
++- 12 个 sender reservoirs；
++- 12 个 receiver reservoirs；
++- 每个 reservoir 10 个 founder lineages；
++- 共注册 240 lineages；
++- 剩余 16 lineages 为 background；
++- sender reservoir `i` 与 receiver reservoir `i` 构成 pair slot `i`。
++
++每次 task 从 reservoir 中选择当前仍存活后代里 stable entity ID 最小的代表。一个 pair 只有 sender 与 receiver 两侧都有代表才算 completed。
++
++正式机制比较只使用**同 seed、同 task、全部 12 branches 同时 completed 的 pair-slot 交集**。冻结最低共同 pair support 为 `8/12`，不得在看到结果后下调。
++
++## 3. 因子面板
++
++Conditions：
++
++1. `receiver-current-visible`：receiver 当前直接可见 cue；communication 内容不决定 action，但 sender 侧相同仪器仍执行并结算成本。
++2. `sender-only-asymmetric`：receiver 当前没有答案，只能通过固定 C4b communication instrument 获得 cue 信息。
++
++Arms：
++
++- `intact-communication`
++- `balanced-opposite-content-equal-cost`
++- `zero-content-equal-cost`
++- `transport-cut-equal-sender-cost`
++- `receiver-cut-equal-sender-transport`
++- `no-direct-communication-no-projection-cost`
++
++六个 source `15101～15106`，每 branch `480 tick`，task ticks 为 `64/128/192/256/320/384/448`，checkpoint 为 `120/240/360/480`。
++
++## 4. 真实生态结算
++
++每个 task episode 由 C4b 固定仪器产生 12 个 receiver actions 与 sender physical energy debit。只对当前 completed pair 进行结算：
++
++- ecological sender 支付该 pair 的真实 sender energy debit；
++- receiver 正确时 integrity damage = `0`；
++- receiver 错误时 integrity damage = `0.75`。
++
++不会把 C4b task resource bundle 或公共 signal field 注入生态 world，不做单一资源补偿，不根据 arm/entity/lineage 做保护或反馈。
++
++## 5. 有效性门
++
++Reactive branches 使用既有 T14 checkpoint health contract，证明固定仪器和成本本身没有破坏健康周转底物。
++
++Asymmetric branches 中 alive、birth/death 和 integrity 可能就是 communication treatment 的结果，因此不强制与 reactive 达到相同 alive 门；只要求：
++
++- 每 checkpoint alive fraction ≥ `0.25`；
++- final cumulative births / initial ≥ `0.5`；
++- final living descendants / initial ≥ `0.25`；
++- final mean generation ≥ `0.3`；
++- final founder fraction ≤ `0.75`；
++- 每个 task 的全部 12 branches common pair support ≥ `8`。
++
++## 6. 机制门
++
++只在 common pair support 上统计：
++
++- reactive 所有 arms correct fraction ≥ `0.95`；
++- asymmetric intact ≥ `0.95`；
++- asymmetric balanced-opposite ≤ `0.05`；
++- intact/opposite/zero/transport-cut/receiver-cut 五个 sender-side equal-cost arms 的 sender energy debit 必须逐 pair 精确相同。
++
++## 7. 注册生态 consequence
++
++每个 source 中，asymmetric intact 的**注册 task receiver integrity damage**必须分别低于：
++
++- zero-content；
++- transport-cut；
++- no-direct。
++
++人口、出生、死亡、代际、energy、integrity 和四资源 harvested/requested 均独立报告，不合成 scalar fitness/value score，也不要求统一方向。
++
++## 8. 本地执行与恢复
++
++完整面板为 `72 × 480 tick`，默认由本地执行。runner 每 120 tick 保存 progress checkpoint：
++
++```text
++verify-target
++→ optional smoke
++→ prepare-sources
++→ run-all --resume
++→ status
++→ assemble
++→ assess
++```
++
++`status` 只有在 source/branch identity、canonical checksum、正式 checkpoint/task panel全部一致时才计为 complete；`assemble` 在 72/72 canonical 前拒绝产生正式 study。
++
++## 9. 禁止外推
++
++C5 即使通过，也只说明**固定 C4b communication instrument 可以在真实生态周转中保持预注册因果 effect 与 consequence accounting**。它不能证明：
++
++- sender/receiver role 自主演化；
++- 主体自主决定发送时机或目标；
++- carrier protocol 是语言；
++- communication 提升一般 fitness；
++- 自然选择偏好通信；
++- 对象指称、句法或组合语言；
++- ST-0 structured sensory ingress。
++
++真正的 communication behavior evolution 必须在 C5 之后单独设计 changed factor 与 controls。
+diff --git a/protocols/targets/subject_vm_communication_ecological_c5_v1.json b/protocols/targets/subject_vm_communication_ecological_c5_v1.json
+new file mode 100644
+index 0000000000000000000000000000000000000000..2249932d76075375f8a260a6faf3536e0f8530cc
+--- /dev/null
++++ b/protocols/targets/subject_vm_communication_ecological_c5_v1.json
+@@ -0,0 +1,114 @@
++{
++  "schema": "se-subject-vm-communication-ecological-c5-target-v1",
++  "project_version": "0.193.0",
++  "status": "preregistered-local-execution-not-run",
++  "seed_panel": [
++    15101,
++    15102,
++    15103,
++    15104,
++    15105,
++    15106
++  ],
++  "source_contract": {
++    "qualified_256_source_registry": "protocols/targets/subject_vm_thought_chain_independent_replication_256_v1.json",
++    "qualified_256_source_registry_file_sha256": "394ad9ed34cd553af29c53527fa08bfec4a5c38ea25066378f6874f36f93baa0",
++    "qualified_256_source_registry_sha256": "a887cf52bc5463a824a8e9d3a01664a3700829beb0d6b08e6a00384c9cffeb1c",
++    "initial_population": 256,
++    "max_entities": 2048,
++    "sender_reservoir_count": 12,
++    "receiver_reservoir_count": 12,
++    "lineages_per_reservoir": 10,
++    "registered_founder_lineages": 240,
++    "background_founder_lineages": 16,
++    "minimum_common_pair_support": 8,
++    "reservoir_assignment_result_independent": true
++  },
++  "instrument_contract": {
++    "c4b_target": "protocols/targets/subject_vm_communication_causal_c4b_v1.json",
++    "c4b_target_registry_sha256": "fcd7570baeb7f13084a329904294990dd8017f48232f11bfec67e75aaa78f524",
++    "c4b_decision": "protocols/decisions/subject_vm_communication_causal_c4b_v1.json",
++    "c4b_decision_sha256": "8478c84c22b042cd54a36a9ce776ce8a4c80d95e60df5b3c6ac85d1d522bf899",
++    "task_config": "configs/mvp_short_subject_vm_thought_event_t8_chain_dynamics.json",
++    "task_config_file_sha256": "1ff687d96bffedef865e6ab7d7f6ccad82929c20f8d224d8018befac7a21e95b",
++    "fixed_protocol_is_evolved_language": false,
++    "sender_receiver_roles_are_inherited": false,
++    "direct_channel_public_signal_field_injected_into_ecological_world": false,
++    "sender_energy_debit_from_c4b_instrument_applied_to_ecological_sender": true,
++    "wrong_choice_integrity_consequence_applied_to_ecological_receiver": true
++  },
++  "formal_panel": {
++    "horizon_ticks": 480,
++    "checkpoint_ticks": [
++      120,
++      240,
++      360,
++      480
++    ],
++    "task_ticks": [
++      64,
++      128,
++      192,
++      256,
++      320,
++      384,
++      448
++    ],
++    "conditions": [
++      "receiver-current-visible",
++      "sender-only-asymmetric"
++    ],
++    "arms": [
++      "intact-communication",
++      "balanced-opposite-content-equal-cost",
++      "zero-content-equal-cost",
++      "transport-cut-equal-sender-cost",
++      "receiver-cut-equal-sender-transport",
++      "no-direct-communication-no-projection-cost"
++    ],
++    "wrong_choice_integrity_consequence": 0.75,
++    "task_resource_bundle_injected": false
++  },
++  "validity_contract": {
++    "reactive_branches_use_T14_checkpoint_health_thresholds": true,
++    "asymmetric_checkpoint_alive_fraction_noncollapse_floor": 0.25,
++    "asymmetric_final_births_per_initial_floor": 0.5,
++    "asymmetric_final_living_descendants_per_initial_floor": 0.25,
++    "asymmetric_final_mean_generation_floor": 0.3,
++    "asymmetric_final_founder_fraction_ceiling": 0.75,
++    "minimum_common_pair_support": 8
++  },
++  "mechanism_contract": {
++    "reactive_all_arms_common_support_correct_fraction_floor": 0.95,
++    "asymmetric_intact_common_support_correct_fraction_floor": 0.95,
++    "asymmetric_balanced_opposite_common_support_correct_fraction_ceiling": 0.05,
++    "equal_sender_energy_debit_required_for_intact_opposite_zero_transport_receiver": true
++  },
++  "ecological_consequence_contract": {
++    "asymmetric_intact_receiver_task_damage_lower_than_zero_each_source": true,
++    "asymmetric_intact_receiver_task_damage_lower_than_transport_cut_each_source": true,
++    "asymmetric_intact_receiver_task_damage_lower_than_no_direct_each_source": true,
++    "reactive_vs_asymmetric_difference_in_difference_reported": true,
++    "demographic_direction_required": false,
++    "resource_direction_required": false,
++    "scalar_composite_score": false
++  },
++  "execution": {
++    "large_or_long_panel_run_location": "user-local",
++    "max_workers_default": 8,
++    "remote_formal_run_authorized": false,
++    "short_smoke_authorized": true
++  },
++  "forbidden": {
++    "language_claim": true,
++    "fitness_or_natural_selection_claim": true,
++    "evolved_communication_claim": true,
++    "semantic_carrier_labels": true,
++    "single_resource_feedback": true,
++    "entity_or_lineage_protection_feedback": true,
++    "structured_ingress_or_st0": true,
++    "tune_support_hazard_carrier_threshold_or_cost_after_result": true
++  },
++  "formal_result_available": false,
++  "registry_sha256": "960d4471b4addc0f95b8afc88aa2c13892732067b64823341a48547d5e6a57f6"
++}
+diff --git a/src/se/analysis/subject_vm_communication_ecological_c5.py b/src/se/analysis/subject_vm_communication_ecological_c5.py
+new file mode 100644
+index 0000000000000000000000000000000000000000..d0995e04ddd6c85b090b0d6312d10523f3312165
+--- /dev/null
++++ b/src/se/analysis/subject_vm_communication_ecological_c5.py
+@@ -0,0 +1,515 @@
++"""Assess C5 instrumented ecological communication bridge.
++
++C5 is a local-run prerequisite/ecological bridge.  The fixed C4b protocol is
++scientific instrumentation, not an evolved language.  Assessment is target
++bound and compares mechanism outcomes only on pair slots simultaneously
++available in all twelve branches of a seed/task episode.
++"""
++from __future__ import annotations
++
++import argparse
++from collections import defaultdict
++import json
++from pathlib import Path
++from typing import Any
++
++import numpy as np
++
++from .. import __version__
++from ..experiments.subject_vm_communication_causal_c4 import CONDITIONS
++from ..experiments.subject_vm_communication_causal_c4b import ARMS
++from ..experiments.subject_vm_communication_ecological_c5 import (
++    BRANCH_SCHEMA,
++    SEEDS,
++    SOURCE_SCHEMA,
++    STUDY_SCHEMA,
++    load_target,
++)
++from ..experiments.subject_vm_short_paired_study import _canonical_sha256, _write_json
++from .subject_vm_thought_event_t14_turnover import CHECKPOINT_CONTRACT
++
++ASSESSMENT_SCHEMA = "se-subject-vm-communication-ecological-c5-assessment-v1"
++
++
++def _verify_record(record: dict[str, Any], *, schema: str, sha_key: str) -> None:
++    if record.get("schema") != schema:
++        raise ValueError(f"unsupported C5 record schema: {record.get('schema')}")
++    unsigned = dict(record)
++    expected = str(unsigned.pop(sha_key))
++    if expected != _canonical_sha256(unsigned):
++        raise ValueError(f"C5 {schema} checksum mismatch")
++
++
++def _episode_map(branch: dict[str, Any]) -> dict[int, dict[str, Any]]:
++    return {int(item["task_index"]): item for item in branch["episodes"]}
++
++
++def _outcome_map(episode: dict[str, Any]) -> dict[int, dict[str, Any]]:
++    return {int(item["pair_slot"]): item for item in episode["outcomes"]}
++
++
++def _reactive_health(branch: dict[str, Any]) -> tuple[bool, list[dict[str, Any]]]:
++    passed = True
++    details: list[dict[str, Any]] = []
++    for metric in branch["checkpoint_records"]:
++        tick = int(metric["tick"])
++        if tick not in CHECKPOINT_CONTRACT:
++            raise ValueError(f"C5 reactive checkpoint tick {tick} is not in the frozen T14 contract")
++        alive, fraction, births, descendants, generation, founder = CHECKPOINT_CONTRACT[tick]
++        item = {
++            "tick": tick,
++            "alive_count_met": int(metric["alive"]) >= alive,
++            "alive_fraction_met": float(metric["alive_fraction_to_initial"]) >= fraction,
++            "birth_turnover_met": float(metric["cumulative_births_per_initial"]) >= births,
++            "living_descendants_met": float(metric["living_descendants_per_initial"]) >= descendants,
++            "mean_generation_met": float(metric["mean_generation"]) >= generation,
++            "founder_fraction_met": float(metric["founder_alive_fraction"]) <= founder,
++        }
++        item["ready"] = all(value for key, value in item.items() if key not in {"tick", "ready"})
++        passed &= bool(item["ready"])
++        details.append(item)
++    return bool(passed), details
++
++
++def _asymmetric_continuation(branch: dict[str, Any], target: dict[str, Any]) -> tuple[bool, list[dict[str, Any]]]:
++    contract = target["validity_contract"]
++    floor = float(contract["asymmetric_checkpoint_alive_fraction_noncollapse_floor"])
++    passed = True
++    details: list[dict[str, Any]] = []
++    for metric in branch["checkpoint_records"]:
++        item = {
++            "tick": int(metric["tick"]),
++            "alive_fraction_noncollapse": float(metric["alive_fraction_to_initial"]) >= floor,
++        }
++        item["ready"] = bool(item["alive_fraction_noncollapse"])
++        passed &= item["ready"]
++        details.append(item)
++    final = branch["final_metrics"]
++    checks = {
++        "birth_turnover": float(final["cumulative_births_per_initial"]) >= float(contract["asymmetric_final_births_per_initial_floor"]),
++        "living_descendants": float(final["living_descendants_per_initial"]) >= float(contract["asymmetric_final_living_descendants_per_initial_floor"]),
++        "mean_generation": float(final["mean_generation"]) >= float(contract["asymmetric_final_mean_generation_floor"]),
++        "founder_fraction": float(final["founder_alive_fraction"]) <= float(contract["asymmetric_final_founder_fraction_ceiling"]),
++    }
++    final_ready = all(checks.values())
++    passed &= final_ready
++    details.append({"tick": int(final["tick"]), "final_continuation": checks, "ready": final_ready})
++    return bool(passed), details
++
++
++def _q(values: list[float]) -> dict[str, float]:
++    x = np.asarray(values, dtype=np.float64)
++    return {"min": float(np.min(x)), "median": float(np.median(x)), "max": float(np.max(x))}
++
++
++def assess(study_report: str | Path, target_path: str | Path) -> dict[str, Any]:
++    study_path = Path(study_report).expanduser().resolve()
++    study = json.loads(study_path.read_text(encoding="utf-8"))
++    if study.get("schema") != STUDY_SCHEMA:
++        raise ValueError("unsupported C5 study schema")
++    unsigned = dict(study)
++    study_sha = str(unsigned.pop("study_sha256"))
++    if study_sha != _canonical_sha256(unsigned):
++        raise ValueError("C5 study checksum mismatch")
++    target = load_target(target_path)
++    if str(study["target_registry_sha256"]) != str(target["registry_sha256"]):
++        raise ValueError("C5 study/target identity mismatch")
++
++    sources: dict[int, dict[str, Any]] = {}
++    for source in study["source_records"]:
++        _verify_record(source, schema=SOURCE_SCHEMA, sha_key="source_record_sha256")
++        seed = int(source["seed"])
++        if seed in sources:
++            raise ValueError("duplicate C5 source seed")
++        sources[seed] = source
++    if set(sources) != set(SEEDS):
++        raise ValueError("C5 source panel mismatch")
++    source_contract_exact = True
++    source_contract_records: list[dict[str, Any]] = []
++    for seed, source in sorted(sources.items()):
++        reservoirs = source["reservoirs"]
++        sender = [item for item in reservoirs if item["role"] == "sender"]
++        receiver = [item for item in reservoirs if item["role"] == "receiver"]
++        registered = [int(value) for item in reservoirs for value in item["lineage_ids"]]
++        background = [int(value) for value in source["background_lineages"]]
++        exact = bool(
++            int(source["initial_alive"]) == int(target["source_contract"]["initial_population"])
++            and len(sender) == int(target["source_contract"]["sender_reservoir_count"])
++            and len(receiver) == int(target["source_contract"]["receiver_reservoir_count"])
++            and all(len(item["lineage_ids"]) == int(target["source_contract"]["lineages_per_reservoir"]) for item in reservoirs)
++            and sorted(int(item["pair_slot"]) for item in sender) == list(range(12))
++            and sorted(int(item["pair_slot"]) for item in receiver) == list(range(12))
++            and len(registered) == int(target["source_contract"]["registered_founder_lineages"])
++            and len(set(registered)) == len(registered)
++            and len(background) == int(target["source_contract"]["background_founder_lineages"])
++            and set(registered).isdisjoint(background)
++            and bool(source["reservoir_assignment_result_independent"])
++            and not bool(source["resource_or_lineage_feedback_used"])
++        )
++        source_contract_exact &= exact
++        source_contract_records.append({"seed": seed, "exact": exact})
++
++    branches: dict[tuple[int, str, str], dict[str, Any]] = {}
++    for branch in study["branch_records"]:
++        _verify_record(branch, schema=BRANCH_SCHEMA, sha_key="branch_record_sha256")
++        key = (int(branch["seed"]), str(branch["condition"]), str(branch["arm"]))
++        if key in branches:
++            raise ValueError("duplicate C5 branch")
++        source = sources[key[0]]
++        if str(branch["source_record_sha256"]) != str(source["source_record_sha256"]):
++            raise ValueError("C5 branch/source identity mismatch")
++        branches[key] = branch
++    expected = {(seed, condition, arm) for seed in SEEDS for condition in CONDITIONS for arm in ARMS}
++    if set(branches) != expected:
++        raise ValueError("C5 branch panel mismatch")
++
++    # Validity: reactive must preserve full T14 substrate health.  Asymmetric
++    # demographic divergence remains an outcome, so only non-collapse and real
++    # turnover continuation are validity requirements.
++    reactive_checks = []
++    asymmetric_checks = []
++    reactive_ready = 0
++    asymmetric_ready = 0
++    for seed in SEEDS:
++        for arm in ARMS:
++            ready, details = _reactive_health(branches[(seed, "receiver-current-visible", arm)])
++            reactive_ready += int(ready)
++            reactive_checks.append({"seed": seed, "arm": arm, "ready": ready, "checks": details})
++            ready, details = _asymmetric_continuation(branches[(seed, "sender-only-asymmetric", arm)], target)
++            asymmetric_ready += int(ready)
++            asymmetric_checks.append({"seed": seed, "arm": arm, "ready": ready, "checks": details})
++    validity_passed = reactive_ready == 36 and asymmetric_ready == 36
++
++    # Branch/task accounting must reconstruct from the recorded pair outcomes.
++    # This prevents aggregate final metrics from being accepted if pair-level
++    # task consequences were lost or rewritten during a local run.
++    accounting_exact = True
++    accounting_records: list[dict[str, Any]] = []
++    registered_damage = float(target["formal_panel"]["wrong_choice_integrity_consequence"])
++    expected_task_ticks = [int(v) for v in target["formal_panel"]["task_ticks"]]
++    expected_checkpoints = [int(v) for v in target["formal_panel"]["checkpoint_ticks"]]
++    for key, branch in branches.items():
++        seed, condition, arm = key
++        episodes = sorted(branch["episodes"], key=lambda item: int(item["task_index"]))
++        episode_shape_exact = bool(
++            len(episodes) == len(expected_task_ticks)
++            and [int(item["task_index"]) for item in episodes] == list(range(len(expected_task_ticks)))
++            and [int(item["relative_tick"]) for item in episodes] == expected_task_ticks
++            and [int(item["task_seed"]) for item in episodes]
++            == [seed * 100 + index + 1 for index in range(len(expected_task_ticks))]
++            and all(str(item["condition"]) == condition and str(item["arm"]) == arm for item in episodes)
++            and all(bool(item["fixed_c4b_protocol_is_study_instrument"]) for item in episodes)
++        )
++        checkpoint_shape_exact = bool(
++            [int(item["relative_tick"]) for item in branch["checkpoint_records"]] == expected_checkpoints
++            and int(branch["relative_horizon_ticks"]) == int(target["formal_panel"]["horizon_ticks"])
++        )
++        completed_total = 0
++        correct_total = 0
++        energy_total = 0.0
++        damage_total = 0.0
++        pair_exact = True
++        for episode in episodes:
++            outcomes = episode["outcomes"]
++            outcome_slots = [int(item["pair_slot"]) for item in outcomes]
++            episode_exact = bool(
++                len(set(outcome_slots)) == len(outcome_slots)
++                and sorted(outcome_slots) == sorted(int(v) for v in episode["completed_pair_slots"])
++                and int(episode["completed_count"]) == len(outcomes)
++                and int(episode["correct_count"]) == sum(int(item["correct"]) for item in outcomes)
++                and all(slot in set(int(v) for v in episode["available_pair_slots"]) for slot in outcome_slots)
++            )
++            for item in outcomes:
++                correct_item = bool(item["correct"])
++                damage = float(item["receiver_integrity_damage"])
++                debit = float(item["sender_energy_debit"])
++                expected_damage = 0.0 if correct_item else registered_damage
++                episode_exact &= bool(
++                    abs(damage - expected_damage) <= 1.0e-12
++                    and debit >= 0.0
++                    and abs((float(item["sender_energy_before"]) - float(item["sender_energy_after"])) - debit) <= 3.0e-6
++                    and abs((float(item["receiver_integrity_before"]) - float(item["receiver_integrity_after"])) - damage) <= 3.0e-6
++                )
++            pair_exact &= episode_exact
++            completed_total += len(outcomes)
++            correct_total += sum(int(item["correct"]) for item in outcomes)
++            energy_total += sum(float(item["sender_energy_debit"]) for item in outcomes)
++            damage_total += sum(float(item["receiver_integrity_damage"]) for item in outcomes)
++        final = branch["final_metrics"]
++        totals_exact = bool(
++            int(final["task_completed_total"]) == completed_total
++            and int(final["task_correct_total"]) == correct_total
++            and abs(float(final["task_sender_energy_debit_total"]) - energy_total) <= 1.0e-9
++            and abs(float(final["task_receiver_integrity_damage_total"]) - damage_total) <= 1.0e-9
++        )
++        branch_exact = bool(episode_shape_exact and checkpoint_shape_exact and pair_exact and totals_exact)
++        accounting_exact &= branch_exact
++        accounting_records.append({
++            "seed": seed, "condition": condition, "arm": arm,
++            "episode_shape_exact": episode_shape_exact,
++            "checkpoint_shape_exact": checkpoint_shape_exact,
++            "pair_consequence_exact": pair_exact,
++            "aggregate_totals_exact": totals_exact,
++            "ready": branch_exact,
++        })
++
++    # Common pair support and mechanism accuracy.  Each seed/task uses the same
++    # pair-slot intersection across all 12 branches, preventing arm-specific
++    # attrition from changing the comparison sample.
++    task_count = len(target["formal_panel"]["task_ticks"])
++    minimum_support = 10**9
++    support_records: list[dict[str, Any]] = []
++    correct = defaultdict(int)
++    denominators = defaultdict(int)
++    energy_exact = True
++    energy_records: list[dict[str, Any]] = []
++    equal_cost_arms = (
++        "intact-communication",
++        "balanced-opposite-content-equal-cost",
++        "zero-content-equal-cost",
++        "transport-cut-equal-sender-cost",
++        "receiver-cut-equal-sender-transport",
++    )
++    for seed in SEEDS:
++        episodes = {
++            (condition, arm): _episode_map(branches[(seed, condition, arm)])
++            for condition in CONDITIONS
++            for arm in ARMS
++        }
++        for task_index in range(task_count):
++            completed_sets = [
++                set(int(v) for v in episodes[(condition, arm)][task_index]["completed_pair_slots"])
++                for condition in CONDITIONS
++                for arm in ARMS
++            ]
++            common = set.intersection(*completed_sets)
++            minimum_support = min(minimum_support, len(common))
++            support_records.append({"seed": seed, "task_index": task_index, "common_pair_slots": sorted(common), "common_pair_support": len(common)})
++            for condition in CONDITIONS:
++                for arm in ARMS:
++                    outcomes = _outcome_map(episodes[(condition, arm)][task_index])
++                    correct[(condition, arm)] += sum(int(outcomes[slot]["correct"]) for slot in common)
++                    denominators[(condition, arm)] += len(common)
++
++                # Equal sender energy debit is checked pair-by-pair on the same
++                # common support slots, not only by aggregate totals.
++                maps = {arm: _outcome_map(episodes[(condition, arm)][task_index]) for arm in equal_cost_arms}
++                task_energy_exact = True
++                for slot in common:
++                    values = [float(maps[arm][slot]["sender_energy_debit"]) for arm in equal_cost_arms]
++                    if not np.allclose(values, values[0], rtol=0.0, atol=1.0e-12):
++                        task_energy_exact = False
++                        break
++                energy_exact &= task_energy_exact
++                energy_records.append({"seed": seed, "task_index": task_index, "condition": condition, "common_support": len(common), "equal_sender_energy_debit_exact": task_energy_exact})
++
++    support_floor = int(target["validity_contract"]["minimum_common_pair_support"])
++    support_passed = minimum_support >= support_floor
++    fractions = {
++        condition: {
++            arm: (correct[(condition, arm)] / denominators[(condition, arm)] if denominators[(condition, arm)] else 0.0)
++            for arm in ARMS
++        }
++        for condition in CONDITIONS
++    }
++    mechanism_target = target["mechanism_contract"]
++    reactive_mechanism = all(
++        fractions["receiver-current-visible"][arm] >= float(mechanism_target["reactive_all_arms_common_support_correct_fraction_floor"])
++        for arm in ARMS
++    )
++    asymmetric_intact = fractions["sender-only-asymmetric"]["intact-communication"] >= float(mechanism_target["asymmetric_intact_common_support_correct_fraction_floor"])
++    asymmetric_opposite = fractions["sender-only-asymmetric"]["balanced-opposite-content-equal-cost"] <= float(mechanism_target["asymmetric_balanced_opposite_common_support_correct_fraction_ceiling"])
++    mechanism_passed = bool(reactive_mechanism and asymmetric_intact and asymmetric_opposite and energy_exact)
++
++    # Registered ecological consequence: compare only the task damage explicitly
++    # caused by the instrument.  Broader demographics/resource outcomes below
++    # are descriptive and never scalarized into this gate.
++    consequence_per_seed = []
++    consequence_passed = True
++    for seed in SEEDS:
++        damage = {
++            arm: float(branches[(seed, "sender-only-asymmetric", arm)]["final_metrics"]["task_receiver_integrity_damage_total"])
++            for arm in ARMS
++        }
++        seed_passed = bool(
++            damage["intact-communication"] < damage["zero-content-equal-cost"]
++            and damage["intact-communication"] < damage["transport-cut-equal-sender-cost"]
++            and damage["intact-communication"] < damage["no-direct-communication-no-projection-cost"]
++        )
++        consequence_passed &= seed_passed
++        consequence_per_seed.append({"seed": seed, "damage_by_arm": damage, "registered_direction_passed": seed_passed})
++
++    # Outcome reporting.  No required direction is imposed on these families.
++    scalar_metrics = (
++        "alive", "births_total", "deaths_total", "cumulative_births_per_initial",
++        "living_descendants_per_initial", "mean_generation", "founder_alive_fraction",
++        "energy_mean", "energy_sum", "integrity_mean", "integrity_sum",
++        "task_sender_energy_debit_total", "task_receiver_integrity_damage_total",
++    )
++    ecological_outcomes: dict[str, Any] = {}
++    for condition in CONDITIONS:
++        ecological_outcomes[condition] = {}
++        for arm in ARMS:
++            finals = [branches[(seed, condition, arm)]["final_metrics"] for seed in SEEDS]
++            item = {name: _q([float(value[name]) for value in finals]) for name in scalar_metrics}
++            item["harvested_resources"] = [
++                _q([float(value["harvested_resources"][index]) for value in finals]) for index in range(4)
++            ]
++            item["requested_harvest_resources"] = [
++                _q([float(value["requested_harvest_resources"][index]) for value in finals]) for index in range(4)
++            ]
++            ecological_outcomes[condition][arm] = item
++
++    # Report a task-demand difference-in-difference using the intact vs no-direct
++    # contrast; it is descriptive, not an extra preregistered pass/fail gate.
++    did = (
++        fractions["sender-only-asymmetric"]["intact-communication"]
++        - fractions["sender-only-asymmetric"]["no-direct-communication-no-projection-cost"]
++        - (
++            fractions["receiver-current-visible"]["intact-communication"]
++            - fractions["receiver-current-visible"]["no-direct-communication-no-projection-cost"]
++        )
++    )
++
++    study_contract = bool(
++        study["c4b_fixed_protocol_used_only_as_study_instrument"]
++        and study["sender_receiver_roles_are_study_only_reservoir_slots"]
++        and not study["task_resource_bundle_injected"]
++        and not study["single_resource_feedback_used"]
++        and not study["entity_or_lineage_feedback_used"]
++        and not study["communication_evolved_or_learned_in_study"]
++        and not study["language_claim_authorized"]
++        and not study["fitness_or_natural_selection_claim_authorized"]
++        and all(not branch["task_resource_bundle_injected"] for branch in branches.values())
++        and all(not branch["single_resource_feedback_used"] for branch in branches.values())
++        and all(not branch["entity_or_lineage_feedback_used"] for branch in branches.values())
++        and all(not branch["fixed_sender_receiver_role_inherited"] for branch in branches.values())
++        and all(not branch["language_claim_authorized"] for branch in branches.values())
++    )
++
++    passed = bool(
++        source_contract_exact
++        and accounting_exact
++        and validity_passed
++        and support_passed
++        and mechanism_passed
++        and consequence_passed
++        and study_contract
++    )
++    status = (
++        "qualified-c5-instrumented-ecological-communication-bridge"
++        if passed else "c5-instrumented-ecological-communication-bridge-not-qualified"
++    )
++    result: dict[str, Any] = {
++        "schema": ASSESSMENT_SCHEMA,
++        "project_version": __version__,
++        "passed": passed,
++        "status": status,
++        "study_sha256": study_sha,
++        "target_registry_sha256": target["registry_sha256"],
++        "source_count": len(SEEDS),
++        "branch_count": len(branches),
++        "source_contract": {
++            "passed": source_contract_exact,
++            "per_seed": source_contract_records,
++        },
++        "task_accounting_contract": {
++            "passed": accounting_exact,
++            "branch_records": accounting_records,
++        },
++        "validity_contract": {
++            "reactive_required_branch_count": 36,
++            "reactive_ready_branch_count": reactive_ready,
++            "reactive_T14_health_passed": reactive_ready == 36,
++            "asymmetric_required_branch_count": 36,
++            "asymmetric_ready_branch_count": asymmetric_ready,
++            "asymmetric_continuation_passed": asymmetric_ready == 36,
++            "reactive_checks": reactive_checks,
++            "asymmetric_checks": asymmetric_checks,
++        },
++        "paired_support_contract": {
++            "required_minimum_common_pair_support": support_floor,
++            "observed_minimum_common_pair_support": minimum_support,
++            "every_episode_meets_common_support": support_passed,
++            "support_records": support_records,
++        },
++        "mechanism_contract": {
++            "correct_fraction_on_common_support": fractions,
++            "reactive_all_arms_at_least_floor": reactive_mechanism,
++            "asymmetric_intact_at_least_floor": asymmetric_intact,
++            "asymmetric_balanced_opposite_at_most_ceiling": asymmetric_opposite,
++            "equal_sender_energy_debit_exact": energy_exact,
++            "energy_records": energy_records,
++            "reactive_vs_asymmetric_intact_minus_no_direct_difference_in_difference": did,
++            "passed": mechanism_passed,
++        },
++        "registered_ecological_consequence": {
++            "all_sources_intact_receiver_task_damage_lower_than_zero_transport_no_direct": consequence_passed,
++            "per_seed": consequence_per_seed,
++        },
++        "ecological_outcomes": ecological_outcomes,
++        "study_contract": {
++            "passed": study_contract,
++            "fixed_C4b_protocol_only_scientific_instrument": True,
++            "sender_receiver_roles_study_only": True,
++            "task_resource_bundle_injected": False,
++            "single_resource_feedback_used": False,
++            "entity_or_lineage_feedback_used": False,
++            "communication_evolved_or_learned_in_study": False,
++            "scalar_composite_score_used": False,
++        },
++        "authorized_claims": ([
++            "the qualified C4b causal communication instrument can be embedded into a real 256-founder birth/death turnover world while preserving preregistered paired support, sender physical debit and receiver task-consequence accounting",
++            "under the fixed scientific-instrument protocol, asymmetric receivers retain the C4b communication-dependent action effect while reactive receivers remain correct without depending on communication content",
++            "registered receiver task integrity damage is lower for intact communication than zero-content, transport-cut and no-direct controls on every qualified source",
++        ] if passed else []),
++        "forbidden_claims": [
++            "the fixed C4b carrier protocol is an evolved or learned language",
++            "sender/receiver roles evolved or are inherited",
++            "communication improved general fitness or was naturally selected",
++            "demographic or resource differences are a scalar communication value",
++            "structured sensory ingress or ST-0 is implemented",
++            "object reference, syntax or compositional language is qualified",
++        ],
++        "ecological_communication_bridge_qualified": passed,
++        "evolved_communication_claim_authorized": False,
++        "fitness_or_natural_selection_claim_authorized": False,
++        "language_claim_authorized": False,
++        "next_stage": (
++            "If independently replicated or otherwise preregistered, separate fixed-instrument ecological consequence from evolution of sender/receiver signaling behavior; do not treat C5 as evolved communication."
++            if passed else
++            "Freeze the failed C5 boundary; do not tune support, hazard, carrier, receiver threshold, sender cost or resources after observing the panel."
++        ),
++    }
++    result["assessment_sha256"] = _canonical_sha256(result)
++    return result
++
++
++def main() -> None:
++    p = argparse.ArgumentParser()
++    p.add_argument("--study-report", required=True)
++    p.add_argument("--target", required=True)
++    p.add_argument("--output", required=True)
++    p.add_argument("--summary-output")
++    a = p.parse_args()
++    result = assess(a.study_report, a.target)
++    _write_json(Path(a.output), result)
++    if a.summary_output:
++        Path(a.summary_output).write_text(
++            "# COMM-C5 ecological communication bridge\n\n"
++            f"- status: `{result['status']}`\n"
++            f"- passed: `{str(result['passed']).lower()}`\n"
++            f"- common pair support minimum: `{result['paired_support_contract']['observed_minimum_common_pair_support']}`\n"
++            f"- reactive valid branches: `{result['validity_contract']['reactive_ready_branch_count']}/36`\n"
++            f"- asymmetric valid branches: `{result['validity_contract']['asymmetric_ready_branch_count']}/36`\n",
++            encoding="utf-8",
++        )
++    print(json.dumps({
++        "passed": result["passed"],
++        "status": result["status"],
++        "assessment_sha256": result["assessment_sha256"],
++    }, ensure_ascii=False))
++
++
++if __name__ == "__main__":
++    main()
+diff --git a/src/se/experiments/subject_vm_communication_ecological_c5.py b/src/se/experiments/subject_vm_communication_ecological_c5.py
+new file mode 100644
+index 0000000000000000000000000000000000000000..0d276dba1d86e8080e39e0adb75e1c4b6eba0c97
+--- /dev/null
++++ b/src/se/experiments/subject_vm_communication_ecological_c5.py
+@@ -0,0 +1,1079 @@
++"""C5 instrumented ecological communication bridge pilot.
++
++This study does not evolve a language or sender/receiver role.  It embeds the
++already-qualified C4b causal communication instrument into a real 256-founder
++birth/death turnover world.  Pre-branch founder-lineage reservoirs provide
++stable study-only sender/receiver pair slots.  At each registered task tick a
++C4b instrument supplies the pairwise communication action and sender physical
++energy debit; the ecological sender pays that debit and the ecological receiver
++pays the registered wrong-choice integrity consequence.
++
++The fixed C4b protocol remains external scientific instrumentation.  Population,
++turnover, energy, integrity and resource outcomes are reported separately.
++"""
++from __future__ import annotations
++
++import argparse
++from concurrent.futures import ProcessPoolExecutor, as_completed
++from dataclasses import asdict, dataclass, replace
++import json
++from pathlib import Path
++import shutil
++from typing import Any, Iterable
++
++import numpy as np
++
++from .. import __version__
++from ..cfg import load_config
++from ..policy import Action
++from ..runtime.sim import Simulation
++from .subject_vm_communication_causal_c4 import CONDITIONS
++from .subject_vm_communication_causal_c4b import (
++    ARMS,
++    Parameters as C4bParameters,
++    _run_arm as run_c4b_arm,
++)
++from .subject_vm_short_paired_study import _canonical_sha256, _sha256_file, _write_json
++from .subject_vm_thought_chain_long_horizon_effectiveness import (
++    _merged_config as _thought_chain_merged_config,
++    load_registry as _load_thought_chain_source_registry,
++)
++from .subject_vm_thought_event_t14_turnover import _metrics, _state_sha
++
++TARGET_SCHEMA = "se-subject-vm-communication-ecological-c5-target-v1"
++STUDY_SCHEMA = "se-subject-vm-communication-ecological-c5-study-v1"
++SOURCE_SCHEMA = "se-subject-vm-communication-ecological-c5-source-v1"
++BRANCH_SCHEMA = "se-subject-vm-communication-ecological-c5-branch-v1"
++PROGRESS_SCHEMA = "se-subject-vm-communication-ecological-c5-progress-v1"
++STATUS_SCHEMA = "se-subject-vm-communication-ecological-c5-status-v1"
++SEEDS = (15101, 15102, 15103, 15104, 15105, 15106)
++TASK_TICKS = (64, 128, 192, 256, 320, 384, 448)
++CHECKPOINTS = (120, 240, 360, 480)
++
++
++@dataclass(frozen=True, order=True)
++class ShardKey:
++    seed: int
++    condition: str
++    arm: str
++
++    @property
++    def slug(self) -> str:
++        return f"seed_{self.seed}/{self.condition}/{self.arm}"
++
++
++@dataclass(frozen=True)
++class Parameters:
++    seeds: tuple[int, ...] = SEEDS
++    initial_population: int = 256
++    branch_ticks: int = 480
++    checkpoints: tuple[int, ...] = CHECKPOINTS
++    task_ticks: tuple[int, ...] = TASK_TICKS
++    pairs: int = 12
++    sender_reservoir_count: int = 12
++    receiver_reservoir_count: int = 12
++    lineages_per_reservoir: int = 10
++    minimum_common_pair_support: int = 8
++    wrong_choice_integrity_consequence: float = 0.75
++    max_workers: int = 8
++
++    def validate(self) -> None:
++        if self.seeds != SEEDS:
++            raise ValueError("C5 seed panel changed")
++        if self.initial_population != 256 or self.branch_ticks != 480:
++            raise ValueError("C5 source/horizon changed")
++        if self.checkpoints != CHECKPOINTS or self.task_ticks != TASK_TICKS:
++            raise ValueError("C5 checkpoint/task schedule changed")
++        if (self.pairs, self.sender_reservoir_count, self.receiver_reservoir_count) != (12, 12, 12):
++            raise ValueError("C5 pair/reservoir contract changed")
++        if self.lineages_per_reservoir != 10 or self.minimum_common_pair_support != 8:
++            raise ValueError("C5 reservoir/support contract changed")
++        if self.wrong_choice_integrity_consequence != 0.75:
++            raise ValueError("C5 integrity consequence changed")
++        if not 1 <= int(self.max_workers) <= 12:
++            raise ValueError("C5 max_workers must be in [1, 12]")
++
++
++def _project_root_for_target(path: Path) -> Path:
++    resolved = path.resolve()
++    if resolved.parent.name != "targets" or resolved.parent.parent.name != "protocols":
++        raise ValueError("C5 target must live under protocols/targets")
++    return resolved.parent.parent.parent
++
++
++def load_target(path: str | Path) -> dict[str, Any]:
++    target_path = Path(path).expanduser().resolve()
++    payload = json.loads(target_path.read_text(encoding="utf-8"))
++    if payload.get("schema") != TARGET_SCHEMA:
++        raise ValueError("unsupported C5 target schema")
++    recorded = str(payload.get("registry_sha256", ""))
++    unsigned = dict(payload)
++    unsigned.pop("registry_sha256", None)
++    if not recorded or recorded != _canonical_sha256(unsigned):
++        raise ValueError("C5 target checksum mismatch")
++    params = Parameters(max_workers=int(payload["execution"]["max_workers_default"]))
++    params.validate()
++    if [int(v) for v in payload["seed_panel"]] != list(SEEDS):
++        raise ValueError("C5 target seed panel changed")
++    if payload["formal_panel"]["arms"] != list(ARMS) or payload["formal_panel"]["conditions"] != list(CONDITIONS):
++        raise ValueError("C5 target arm/condition panel changed")
++    root = _project_root_for_target(target_path)
++    source_registry = root / str(payload["source_contract"]["qualified_256_source_registry"])
++    c4b_target = root / str(payload["instrument_contract"]["c4b_target"])
++    c4b_decision = root / str(payload["instrument_contract"]["c4b_decision"])
++    if _sha256_file(source_registry) != str(payload["source_contract"]["qualified_256_source_registry_file_sha256"]):
++        raise ValueError("C5 source registry file changed")
++    source_payload = _load_thought_chain_source_registry(source_registry)
++    if str(source_payload["registry_sha256"]) != str(payload["source_contract"]["qualified_256_source_registry_sha256"]):
++        raise ValueError("C5 source registry identity changed")
++    c4b_payload = json.loads(c4b_target.read_text())
++    c4b_unsigned = dict(c4b_payload)
++    c4b_recorded = str(c4b_unsigned.pop("registry_sha256"))
++    if c4b_recorded != _canonical_sha256(c4b_unsigned):
++        raise ValueError("C5 referenced C4b target checksum mismatch")
++    if c4b_recorded != str(payload["instrument_contract"]["c4b_target_registry_sha256"]):
++        raise ValueError("C5 C4b target identity changed")
++    decision_payload = json.loads(c4b_decision.read_text())
++    decision_unsigned = dict(decision_payload)
++    decision_recorded = str(decision_unsigned.pop("decision_sha256"))
++    if decision_recorded != _canonical_sha256(decision_unsigned):
++        raise ValueError("C5 referenced C4b decision checksum mismatch")
++    if decision_recorded != str(payload["instrument_contract"]["c4b_decision_sha256"]):
++        raise ValueError("C5 C4b decision identity changed")
++    if not bool(decision_payload["ecological_communication_factorial_authorized"]):
++        raise ValueError("C4b did not authorize C5 ecological factorial")
++    task_config = root / str(payload["instrument_contract"]["task_config"])
++    if _sha256_file(task_config) != str(payload["instrument_contract"]["task_config_file_sha256"]):
++        raise ValueError("C5 task config changed")
++
++    source = payload["source_contract"]
++    panel = payload["formal_panel"]
++    if (
++        int(source["initial_population"]) != params.initial_population
++        or int(source["sender_reservoir_count"]) != params.sender_reservoir_count
++        or int(source["receiver_reservoir_count"]) != params.receiver_reservoir_count
++        or int(source["lineages_per_reservoir"]) != params.lineages_per_reservoir
++        or int(source["minimum_common_pair_support"]) != params.minimum_common_pair_support
++        or int(panel["horizon_ticks"]) != params.branch_ticks
++        or tuple(int(v) for v in panel["checkpoint_ticks"]) != params.checkpoints
++        or tuple(int(v) for v in panel["task_ticks"]) != params.task_ticks
++        or float(panel["wrong_choice_integrity_consequence"]) != params.wrong_choice_integrity_consequence
++    ):
++        raise ValueError("C5 frozen source/formal panel contract changed")
++    if bool(payload["execution"]["remote_formal_run_authorized"]):
++        raise ValueError("C5 formal panel must remain user-local")
++    return payload
++
++
++def _stable_hash(seed: int, value: int) -> int:
++    with np.errstate(over="ignore"):
++        x = np.uint64(value) ^ (np.uint64(seed) * np.uint64(0x9E3779B97F4A7C15))
++        x ^= x >> np.uint64(30)
++        x *= np.uint64(0xBF58476D1CE4E5B9)
++        x ^= x >> np.uint64(27)
++        x *= np.uint64(0x94D049BB133111EB)
++        x ^= x >> np.uint64(31)
++    return int(x)
++
++
++def _build_pair_reservoirs(lineages: np.ndarray, seed: int, p: Parameters) -> tuple[list[dict[str, Any]], list[int]]:
++    values = sorted(set(int(v) for v in np.asarray(lineages, dtype=np.uint64).tolist()))
++    if len(values) != p.initial_population:
++        raise ValueError("C5 source founder lineage count mismatch")
++    ordered = sorted(values, key=lambda value: (_stable_hash(seed, value), value))
++    registered_count = (p.sender_reservoir_count + p.receiver_reservoir_count) * p.lineages_per_reservoir
++    registered = ordered[:registered_count]
++    background = ordered[registered_count:]
++    reservoirs: list[dict[str, Any]] = []
++    for slot in range(p.sender_reservoir_count + p.receiver_reservoir_count):
++        start = slot * p.lineages_per_reservoir
++        role = "sender" if slot < p.sender_reservoir_count else "receiver"
++        pair_slot = slot if role == "sender" else slot - p.sender_reservoir_count
++        reservoirs.append({
++            "slot": slot,
++            "role": role,
++            "pair_slot": pair_slot,
++            "lineage_ids": registered[start : start + p.lineages_per_reservoir],
++        })
++    return reservoirs, background
++
++
++def _representative(sim: Simulation, lineages: list[int]) -> dict[str, int] | None:
++    active = np.flatnonzero(sim.entities.alive).astype(np.int32)
++    if active.size == 0:
++        return None
++    candidates = active[np.isin(sim.entities.lineage_id[active], np.asarray(lineages, dtype=np.uint64))]
++    if candidates.size == 0:
++        return None
++    ids = sim.entities.entity_id[candidates]
++    row = int(candidates[int(np.argmin(ids))])
++    return {
++        "row": row,
++        "entity_id": int(sim.entities.entity_id[row]),
++        "lineage_id": int(sim.entities.lineage_id[row]),
++        "generation": int(sim.entities.generation[row]),
++    }
++
++
++def _pair_representatives(sim: Simulation, source: dict[str, Any], p: Parameters) -> list[dict[str, Any]]:
++    by_pair: dict[int, dict[str, Any]] = {i: {"pair_slot": i} for i in range(p.pairs)}
++    for reservoir in source["reservoirs"]:
++        rep = _representative(sim, list(reservoir["lineage_ids"]))
++        if rep is not None:
++            by_pair[int(reservoir["pair_slot"])][str(reservoir["role"])] = rep
++    return [item for item in by_pair.values() if "sender" in item and "receiver" in item]
++
++
++def _task_seed(seed: int, task_index: int) -> int:
++    return int(seed) * 100 + int(task_index) + 1
++
++
++def _prepare_source(
++    *,
++    merged_config: str,
++    output_root: str,
++    seed: int,
++    p: Parameters,
++    target_registry_sha256: str,
++) -> dict[str, Any]:
++    root = Path(output_root)
++    source_dir = root / "sources" / f"seed_{seed}"
++    source_dir.mkdir(parents=True, exist_ok=True)
++    base = load_config(merged_config)
++    cfg = replace(base, run=replace(base.run, seed=int(seed)))
++    sim = Simulation(cfg, source_dir / "runtime", backend="cpu")
++    active = np.flatnonzero(sim.entities.alive).astype(np.int32)
++    if active.size != p.initial_population:
++        raise ValueError("C5 ecological source is not 256-founder")
++    reservoirs, background = _build_pair_reservoirs(sim.entities.lineage_id[active], seed, p)
++    sim.step()
++    checkpoint = sim.save_full_checkpoint(source_dir / "shared_source.sechk")
++    verification_path = root / "registry_input_verification.json"
++    verification_sha = None
++    if verification_path.is_file():
++        verification = json.loads(verification_path.read_text(encoding="utf-8"))
++        verification_sha = verification.get("verification_sha256")
++    payload: dict[str, Any] = {
++        "schema": SOURCE_SCHEMA,
++        "project_version": __version__,
++        "target_registry_sha256": str(target_registry_sha256),
++        "source_registry_input_verification_sha256": verification_sha,
++        "seed": int(seed),
++        "source_tick": int(sim.tick),
++        "initial_alive": int(np.count_nonzero(sim.entities.alive)),
++        "initial_births": int(sim.total_births),
++        "initial_deaths": int(sim.total_deaths),
++        "initial_harvested_resources": sim.total_harvested_resources.astype(float).tolist(),
++        "initial_requested_resources": sim.total_requested_harvest_resources.astype(float).tolist(),
++        "checkpoint": checkpoint.relative_to(root).as_posix(),
++        "checkpoint_file_sha256": _sha256_file(checkpoint),
++        "reservoirs": reservoirs,
++        "background_lineages": background,
++        "reservoir_assignment_result_independent": True,
++        "resource_or_lineage_feedback_used": False,
++    }
++    payload["source_record_sha256"] = _canonical_sha256(payload)
++    _write_json(source_dir / "source_record.json", payload)
++    return payload
++
++
++def _apply_communication_task(
++    sim: Simulation,
++    *,
++    source: dict[str, Any],
++    seed: int,
++    task_index: int,
++    relative_tick: int,
++    condition: str,
++    arm: str,
++    task_base: Any,
++    branch_dir: Path,
++    p: Parameters,
++) -> dict[str, Any]:
++    pairs = _pair_representatives(sim, source, p)
++    instrument = run_c4b_arm(
++        task_base,
++        _task_seed(seed, task_index),
++        condition,
++        arm,
++        C4bParameters(),
++        branch_dir / "instrument" / f"episode_{task_index}",
++    )
++    own = np.asarray(instrument["own_cues"], dtype=np.float64)
++    actions = np.asarray(instrument["receiver_actions"], dtype=np.int32)
++    threshold = float(C4bParameters().receiver_threshold)
++    expected_resource = own > threshold
++    correct = np.where(
++        expected_resource,
++        actions == int(Action.MOVE_RESOURCE),
++        actions == int(Action.MOVE_SOCIAL),
++    )
++    sender_debit = np.asarray(instrument["sender_energy_debit"], dtype=np.float64)
++    outcomes: list[dict[str, Any]] = []
++    for pair in pairs:
++        slot = int(pair["pair_slot"])
++        sender = pair["sender"]
++        receiver = pair["receiver"]
++        sender_row = int(sender["row"])
++        receiver_row = int(receiver["row"])
++        energy_before = float(sim.entities.energy[sender_row])
++        integrity_before = float(sim.entities.integrity[receiver_row])
++        debit = float(sender_debit[slot])
++        damage = 0.0 if bool(correct[slot]) else float(p.wrong_choice_integrity_consequence)
++        sim.entities.energy[sender_row] = np.float32(energy_before - debit)
++        if damage:
++            sim.entities.integrity[receiver_row] = np.float32(integrity_before - damage)
++        outcomes.append({
++            "pair_slot": slot,
++            "sender_entity_id": int(sender["entity_id"]),
++            "sender_lineage_id": int(sender["lineage_id"]),
++            "sender_generation": int(sender["generation"]),
++            "receiver_entity_id": int(receiver["entity_id"]),
++            "receiver_lineage_id": int(receiver["lineage_id"]),
++            "receiver_generation": int(receiver["generation"]),
++            "correct": bool(correct[slot]),
++            "sender_energy_debit": debit,
++            "receiver_integrity_damage": damage,
++            "sender_energy_before": energy_before,
++            "sender_energy_after": float(sim.entities.energy[sender_row]),
++            "receiver_integrity_before": integrity_before,
++            "receiver_integrity_after": float(sim.entities.integrity[receiver_row]),
++        })
++    return {
++        "task_index": int(task_index),
++        "relative_tick": int(relative_tick),
++        "task_seed": _task_seed(seed, task_index),
++        "condition": condition,
++        "arm": arm,
++        "available_pair_slots": [int(item["pair_slot"]) for item in pairs],
++        "completed_pair_slots": [int(item["pair_slot"]) for item in outcomes],
++        "completed_count": len(outcomes),
++        "correct_count": sum(int(item["correct"]) for item in outcomes),
++        "outcomes": outcomes,
++        "instrument_projection_cost_units": int(instrument["projection_cost_units"]),
++        "instrument_projection_energy": float(instrument["projection_energy"]),
++        "instrument_direct_message_count": int(instrument["direct_message_count"]),
++        "instrument_receiver_event_count": int(instrument["receiver_event_count"]),
++        "instrument_sha256": _canonical_sha256({
++            "own_cues": instrument["own_cues"],
++            "root_content_values": instrument["root_content_values"],
++            "receiver_actions": instrument["receiver_actions"],
++            "sender_energy_debit": instrument["sender_energy_debit"],
++            "projection_cost_units": instrument["projection_cost_units"],
++            "receiver_event_count": instrument["receiver_event_count"],
++        }),
++        "fixed_c4b_protocol_is_study_instrument": True,
++    }
++
++
++def _outcome_metrics(sim: Simulation, source: dict[str, Any], episodes: list[dict[str, Any]], p: Parameters) -> dict[str, Any]:
++    metrics = _metrics(
++        sim,
++        start_births=int(source["initial_births"]),
++        start_deaths=int(source["initial_deaths"]),
++        initial_alive=int(source["initial_alive"]),
++    )
++    active = np.flatnonzero(sim.entities.alive).astype(np.int32)
++    integrity = sim.entities.integrity[active].astype(np.float64)
++    energy = sim.entities.energy[active].astype(np.float64)
++    initial_harvest = np.asarray(source["initial_harvested_resources"], dtype=np.float64)
++    initial_requested = np.asarray(source["initial_requested_resources"], dtype=np.float64)
++    outcomes = [item for episode in episodes for item in episode["outcomes"]]
++    metrics.update({
++        "integrity_sum": float(np.sum(integrity)) if integrity.size else 0.0,
++        "integrity_mean": float(np.mean(integrity)) if integrity.size else 0.0,
++        "energy_sum": float(np.sum(energy)) if energy.size else 0.0,
++        "energy_mean": float(np.mean(energy)) if energy.size else 0.0,
++        "harvested_resources": (sim.total_harvested_resources.astype(np.float64) - initial_harvest).astype(float).tolist(),
++        "requested_harvest_resources": (sim.total_requested_harvest_resources.astype(np.float64) - initial_requested).astype(float).tolist(),
++        "task_completed_total": len(outcomes),
++        "task_correct_total": sum(int(item["correct"]) for item in outcomes),
++        "task_receiver_integrity_damage_total": float(sum(item["receiver_integrity_damage"] for item in outcomes)),
++        "task_sender_energy_debit_total": float(sum(item["sender_energy_debit"] for item in outcomes)),
++    })
++    return metrics
++
++
++def _run_branch(
++    *,
++    source: dict[str, Any],
++    output_root: str,
++    merged_config: str,
++    task_config: str,
++    condition: str,
++    arm: str,
++    p: Parameters,
++) -> dict[str, Any]:
++    seed = int(source["seed"])
++    root = Path(output_root)
++    branch_dir = root / "branches" / f"seed_{seed}" / condition / arm
++    sim = Simulation.from_checkpoint(
++        root / str(source["checkpoint"]),
++        branch_dir / "runtime",
++        backend="cpu",
++        until_tick=int(source["source_tick"]) + p.branch_ticks,
++    )
++    task_base = load_config(task_config)
++    task_by_tick = {tick: index for index, tick in enumerate(p.task_ticks)}
++    checkpoint_set = set(p.checkpoints)
++    episodes: list[dict[str, Any]] = []
++    checkpoint_records: list[dict[str, Any]] = []
++    relative_tick = 0
++    while relative_tick < p.branch_ticks:
++        sim.step()
++        relative_tick = int(sim.tick) - int(source["source_tick"])
++        if relative_tick in task_by_tick:
++            episodes.append(_apply_communication_task(
++                sim,
++                source=source,
++                seed=seed,
++                task_index=task_by_tick[relative_tick],
++                relative_tick=relative_tick,
++                condition=condition,
++                arm=arm,
++                task_base=task_base,
++                branch_dir=branch_dir,
++                p=p,
++            ))
++        if relative_tick in checkpoint_set:
++            item = _outcome_metrics(sim, source, episodes, p)
++            item["relative_tick"] = relative_tick
++            checkpoint_records.append(item)
++    payload: dict[str, Any] = {
++        "schema": BRANCH_SCHEMA,
++        "project_version": __version__,
++        "target_registry_sha256": str(source["target_registry_sha256"]),
++        "seed": seed,
++        "condition": condition,
++        "arm": arm,
++        "source_record_sha256": source["source_record_sha256"],
++        "relative_horizon_ticks": p.branch_ticks,
++        "checkpoint_records": checkpoint_records,
++        "episodes": episodes,
++        "final_metrics": _outcome_metrics(sim, source, episodes, p),
++        "state_sha256": _state_sha(sim),
++        "action_counts": sim.action_counts.astype(int).tolist(),
++        "task_resource_bundle_injected": False,
++        "single_resource_feedback_used": False,
++        "entity_or_lineage_feedback_used": False,
++        "fixed_sender_receiver_role_inherited": False,
++        "language_claim_authorized": False,
++    }
++    payload["branch_record_sha256"] = _canonical_sha256(payload)
++    _write_json(branch_dir / "branch_record.json", payload)
++    return payload
++
++
++def run(
++    target_path: str | Path,
++    output: str | Path,
++    *,
++    max_workers: int | None = None,
++    overwrite: bool = False,
++) -> dict[str, Any]:
++    target_path = Path(target_path).expanduser().resolve()
++    target = load_target(target_path)
++    p = Parameters(max_workers=int(target["execution"]["max_workers_default"] if max_workers is None else max_workers))
++    p.validate()
++    root = Path(output).expanduser().resolve()
++    if root.exists():
++        if not overwrite:
++            raise FileExistsError(root)
++        shutil.rmtree(root)
++    root.mkdir(parents=True)
++    project_root = _project_root_for_target(target_path)
++    source_registry = project_root / str(target["source_contract"]["qualified_256_source_registry"])
++    merged = _thought_chain_merged_config(source_registry, json.loads(source_registry.read_text()), root)
++    task_config = project_root / str(target["instrument_contract"]["task_config"])
++
++    with ProcessPoolExecutor(max_workers=min(p.max_workers, len(p.seeds))) as pool:
++        futures = {
++            pool.submit(
++                _prepare_source, merged_config=str(merged), output_root=str(root),
++                seed=seed, p=p, target_registry_sha256=str(target["registry_sha256"])
++            ): seed
++            for seed in p.seeds
++        }
++        sources = {seed: futures[seed].result() for seed in p.seeds}
++
++    jobs = []
++    with ProcessPoolExecutor(max_workers=p.max_workers) as pool:
++        for seed in p.seeds:
++            for condition in CONDITIONS:
++                for arm in ARMS:
++                    jobs.append(pool.submit(
++                        _run_branch,
++                        source=sources[seed],
++                        output_root=str(root),
++                        merged_config=str(merged),
++                        task_config=str(task_config),
++                        condition=condition,
++                        arm=arm,
++                        p=p,
++                    ))
++        branches = [future.result() for future in jobs]
++
++    report: dict[str, Any] = {
++        "schema": STUDY_SCHEMA,
++        "project_version": __version__,
++        "target_registry_sha256": target["registry_sha256"],
++        "parameters": asdict(p),
++        "conditions": list(CONDITIONS),
++        "arms": list(ARMS),
++        "source_records": [sources[seed] for seed in p.seeds],
++        "branch_records": sorted(branches, key=lambda item: (int(item["seed"]), str(item["condition"]), str(item["arm"]))),
++        "c4b_fixed_protocol_used_only_as_study_instrument": True,
++        "sender_receiver_roles_are_study_only_reservoir_slots": True,
++        "task_resource_bundle_injected": False,
++        "single_resource_feedback_used": False,
++        "entity_or_lineage_feedback_used": False,
++        "communication_evolved_or_learned_in_study": False,
++        "language_claim_authorized": False,
++        "fitness_or_natural_selection_claim_authorized": False,
++    }
++    report["study_sha256"] = _canonical_sha256(report)
++    _write_json(root / "study_report.json", report)
++    return report
++
++
++def expected_shards(target: dict[str, Any]) -> tuple[ShardKey, ...]:
++    return tuple(
++        ShardKey(int(seed), str(condition), str(arm))
++        for seed in target["seed_panel"]
++        for condition in target["formal_panel"]["conditions"]
++        for arm in target["formal_panel"]["arms"]
++    )
++
++
++def _source_record_path(root: Path, seed: int) -> Path:
++    return root / "sources" / f"seed_{seed}" / "source_record.json"
++
++
++def _branch_dir(root: Path, key: ShardKey) -> Path:
++    return root / "branches" / key.slug
++
++
++def _branch_record_path(root: Path, key: ShardKey) -> Path:
++    return _branch_dir(root, key) / "branch_record.json"
++
++
++def _progress_path(root: Path, key: ShardKey) -> Path:
++    return _branch_dir(root, key) / "progress_record.json"
++
++
++def _load_json(path: Path) -> dict[str, Any]:
++    return json.loads(path.read_text(encoding="utf-8"))
++
++
++def _validate_canonical(payload: dict[str, Any], sha_key: str, label: str) -> None:
++    unsigned = dict(payload)
++    expected = str(unsigned.pop(sha_key))
++    if expected != _canonical_sha256(unsigned):
++        raise ValueError(f"C5 {label} checksum mismatch")
++
++
++def _load_source_record(
++    root: Path,
++    seed: int,
++    target: dict[str, Any],
++    *,
++    require_checkpoint: bool = True,
++) -> dict[str, Any]:
++    path = _source_record_path(root, seed)
++    if not path.is_file():
++        raise FileNotFoundError(path)
++    payload = _load_json(path)
++    if payload.get("schema") != SOURCE_SCHEMA:
++        raise ValueError("unsupported C5 source record schema")
++    _validate_canonical(payload, "source_record_sha256", "source record")
++    if int(payload["seed"]) != int(seed):
++        raise ValueError("C5 source seed mismatch")
++    if str(payload.get("target_registry_sha256")) != str(target["registry_sha256"]):
++        raise ValueError("C5 source/target identity mismatch")
++    if int(payload["initial_alive"]) != int(target["source_contract"]["initial_population"]):
++        raise ValueError("C5 source initial population mismatch")
++    if require_checkpoint:
++        checkpoint = root / str(payload["checkpoint"])
++        if not checkpoint.is_file() or _sha256_file(checkpoint) != str(payload["checkpoint_file_sha256"]):
++            raise ValueError("C5 source checkpoint missing or changed")
++    return payload
++
++
++def _validate_branch_record(
++    payload: dict[str, Any],
++    target: dict[str, Any],
++    source: dict[str, Any],
++    key: ShardKey,
++) -> None:
++    if payload.get("schema") != BRANCH_SCHEMA:
++        raise ValueError("unsupported C5 branch record schema")
++    _validate_canonical(payload, "branch_record_sha256", "branch record")
++    if str(payload.get("target_registry_sha256")) != str(target["registry_sha256"]):
++        raise ValueError("C5 branch/target identity mismatch")
++    if str(payload["source_record_sha256"]) != str(source["source_record_sha256"]):
++        raise ValueError("C5 branch/source identity mismatch")
++    if (int(payload["seed"]), str(payload["condition"]), str(payload["arm"])) != (
++        key.seed, key.condition, key.arm
++    ):
++        raise ValueError("C5 branch key mismatch")
++    if int(payload["relative_horizon_ticks"]) != int(target["formal_panel"]["horizon_ticks"]):
++        raise ValueError("C5 branch horizon mismatch")
++    if [int(v["relative_tick"]) for v in payload["checkpoint_records"]] != [
++        int(v) for v in target["formal_panel"]["checkpoint_ticks"]
++    ]:
++        raise ValueError("C5 branch checkpoint panel mismatch")
++    if [int(v["relative_tick"]) for v in payload["episodes"]] != [
++        int(v) for v in target["formal_panel"]["task_ticks"]
++    ]:
++        raise ValueError("C5 branch task panel mismatch")
++
++
++def prepare_source(
++    target_path: str | Path,
++    output_root: str | Path,
++    seed: int,
++    *,
++    overwrite: bool = False,
++) -> dict[str, Any]:
++    target_path = Path(target_path).expanduser().resolve()
++    target = load_target(target_path)
++    if int(seed) not in set(int(v) for v in target["seed_panel"]):
++        raise ValueError("unexpected C5 source seed")
++    root = Path(output_root).expanduser().resolve()
++    root.mkdir(parents=True, exist_ok=True)
++    path = _source_record_path(root, int(seed))
++    if path.exists() and not overwrite:
++        return _load_source_record(root, int(seed), target, require_checkpoint=True)
++    source_dir = path.parent
++    if overwrite and source_dir.exists():
++        shutil.rmtree(source_dir)
++    project_root = _project_root_for_target(target_path)
++    source_registry = project_root / str(target["source_contract"]["qualified_256_source_registry"])
++    merged = _thought_chain_merged_config(source_registry, json.loads(source_registry.read_text()), root)
++    p = Parameters(max_workers=int(target["execution"]["max_workers_default"]))
++    return _prepare_source(
++        merged_config=str(merged), output_root=str(root), seed=int(seed), p=p,
++        target_registry_sha256=str(target["registry_sha256"]),
++    )
++
++
++def prepare_sources(
++    target_path: str | Path,
++    output_root: str | Path,
++    *,
++    max_workers: int = 1,
++    overwrite: bool = False,
++) -> list[dict[str, Any]]:
++    target_path = Path(target_path).expanduser().resolve()
++    target = load_target(target_path)
++    seeds = tuple(int(v) for v in target["seed_panel"])
++    root = Path(output_root).expanduser().resolve()
++    root.mkdir(parents=True, exist_ok=True)
++    project_root = _project_root_for_target(target_path)
++    source_registry = project_root / str(target["source_contract"]["qualified_256_source_registry"])
++    _thought_chain_merged_config(source_registry, json.loads(source_registry.read_text()), root)
++    if max_workers <= 1:
++        return [prepare_source(target_path, output_root, seed, overwrite=overwrite) for seed in seeds]
++    records: list[dict[str, Any]] = []
++    with ProcessPoolExecutor(max_workers=min(max_workers, len(seeds))) as pool:
++        futures = {
++            pool.submit(prepare_source, target_path, output_root, seed, overwrite=overwrite): seed
++            for seed in seeds
++        }
++        for future in as_completed(futures):
++            records.append(future.result())
++    return sorted(records, key=lambda item: int(item["seed"]))
++
++
++def _write_progress(
++    path: Path,
++    *,
++    target: dict[str, Any],
++    source: dict[str, Any],
++    key: ShardKey,
++    relative_tick: int,
++    checkpoint: Path,
++    checkpoint_records: list[dict[str, Any]],
++    episodes: list[dict[str, Any]],
++) -> None:
++    payload = {
++        "schema": PROGRESS_SCHEMA,
++        "project_version": __version__,
++        "target_registry_sha256": target["registry_sha256"],
++        "source_record_sha256": source["source_record_sha256"],
++        "seed": key.seed,
++        "condition": key.condition,
++        "arm": key.arm,
++        "relative_tick": int(relative_tick),
++        "checkpoint": checkpoint.name,
++        "checkpoint_file_sha256": _sha256_file(checkpoint),
++        "checkpoint_records": checkpoint_records,
++        "episodes": episodes,
++    }
++    payload["progress_sha256"] = _canonical_sha256(payload)
++    _write_json(path, payload)
++
++
++def _load_progress(
++    root: Path,
++    key: ShardKey,
++    target: dict[str, Any],
++    source: dict[str, Any],
++) -> tuple[Path, list[dict[str, Any]], list[dict[str, Any]], int] | None:
++    path = _progress_path(root, key)
++    if not path.exists():
++        return None
++    payload = _load_json(path)
++    if payload.get("schema") != PROGRESS_SCHEMA:
++        raise ValueError("unsupported C5 progress schema")
++    _validate_canonical(payload, "progress_sha256", "progress record")
++    if str(payload["target_registry_sha256"]) != str(target["registry_sha256"]):
++        raise ValueError("C5 progress/target identity mismatch")
++    if str(payload["source_record_sha256"]) != str(source["source_record_sha256"]):
++        raise ValueError("C5 progress/source identity mismatch")
++    if (int(payload["seed"]), str(payload["condition"]), str(payload["arm"])) != (
++        key.seed, key.condition, key.arm
++    ):
++        raise ValueError("C5 progress key mismatch")
++    checkpoint = _branch_dir(root, key) / str(payload["checkpoint"])
++    if not checkpoint.is_file() or _sha256_file(checkpoint) != str(payload["checkpoint_file_sha256"]):
++        raise ValueError("C5 progress checkpoint missing or changed")
++    return checkpoint, list(payload["checkpoint_records"]), list(payload["episodes"]), int(payload["relative_tick"])
++
++
++def run_shard(
++    target_path: str | Path,
++    output_root: str | Path,
++    *,
++    seed: int,
++    condition: str,
++    arm: str,
++    resume: bool = True,
++    overwrite: bool = False,
++) -> dict[str, Any]:
++    target_path = Path(target_path).expanduser().resolve()
++    target = load_target(target_path)
++    root = Path(output_root).expanduser().resolve()
++    root.mkdir(parents=True, exist_ok=True)
++    key = ShardKey(int(seed), str(condition), str(arm))
++    if key not in set(expected_shards(target)):
++        raise ValueError(f"unexpected C5 shard: {key.slug}")
++    source = _load_source_record(root, key.seed, target, require_checkpoint=True)
++    branch_dir = _branch_dir(root, key)
++    record_path = _branch_record_path(root, key)
++    if record_path.exists() and not overwrite:
++        payload = _load_json(record_path)
++        _validate_branch_record(payload, target, source, key)
++        return payload
++    if overwrite and branch_dir.exists():
++        shutil.rmtree(branch_dir)
++    branch_dir.mkdir(parents=True, exist_ok=True)
++
++    progress = None if not resume else _load_progress(root, key, target, source)
++    if progress is None:
++        sim = Simulation.from_checkpoint(
++            root / str(source["checkpoint"]), branch_dir / "runtime", backend="cpu",
++            until_tick=int(source["source_tick"]) + int(target["formal_panel"]["horizon_ticks"]),
++        )
++        checkpoint_records: list[dict[str, Any]] = []
++        episodes: list[dict[str, Any]] = []
++        relative_tick = 0
++    else:
++        checkpoint, checkpoint_records, episodes, relative_tick = progress
++        sim = Simulation.from_checkpoint(
++            checkpoint, branch_dir / "runtime", backend="cpu",
++            until_tick=int(source["source_tick"]) + int(target["formal_panel"]["horizon_ticks"]),
++        )
++        if int(sim.tick) - int(source["source_tick"]) != relative_tick:
++            raise ValueError("C5 progress checkpoint tick mismatch")
++
++    project_root = _project_root_for_target(target_path)
++    task_base = load_config(project_root / str(target["instrument_contract"]["task_config"]))
++    p = Parameters(max_workers=int(target["execution"]["max_workers_default"]))
++    task_by_tick = {int(tick): index for index, tick in enumerate(target["formal_panel"]["task_ticks"])}
++    checkpoints = set(int(v) for v in target["formal_panel"]["checkpoint_ticks"])
++    horizon = int(target["formal_panel"]["horizon_ticks"])
++    while relative_tick < horizon:
++        sim.step()
++        relative_tick = int(sim.tick) - int(source["source_tick"])
++        if relative_tick in task_by_tick:
++            index = task_by_tick[relative_tick]
++            if any(int(item["task_index"]) == index for item in episodes):
++                raise ValueError("C5 task episode would be applied twice")
++            episodes.append(_apply_communication_task(
++                sim, source=source, seed=key.seed, task_index=index,
++                relative_tick=relative_tick, condition=key.condition, arm=key.arm,
++                task_base=task_base, branch_dir=branch_dir, p=p,
++            ))
++        if relative_tick in checkpoints:
++            item = _outcome_metrics(sim, source, episodes, p)
++            item["relative_tick"] = relative_tick
++            checkpoint_records.append(item)
++            checkpoint = sim.save_full_checkpoint(branch_dir / f"checkpoint_{relative_tick:04d}.sechk")
++            _write_progress(
++                _progress_path(root, key), target=target, source=source, key=key,
++                relative_tick=relative_tick, checkpoint=checkpoint,
++                checkpoint_records=checkpoint_records, episodes=episodes,
++            )
++    payload = {
++        "schema": BRANCH_SCHEMA,
++        "project_version": __version__,
++        "target_registry_sha256": target["registry_sha256"],
++        "seed": key.seed,
++        "condition": key.condition,
++        "arm": key.arm,
++        "source_record_sha256": source["source_record_sha256"],
++        "relative_horizon_ticks": horizon,
++        "checkpoint_records": checkpoint_records,
++        "episodes": episodes,
++        "final_metrics": _outcome_metrics(sim, source, episodes, p),
++        "state_sha256": _state_sha(sim),
++        "action_counts": sim.action_counts.astype(int).tolist(),
++        "task_resource_bundle_injected": False,
++        "single_resource_feedback_used": False,
++        "entity_or_lineage_feedback_used": False,
++        "fixed_sender_receiver_role_inherited": False,
++        "language_claim_authorized": False,
++    }
++    payload["branch_record_sha256"] = _canonical_sha256(payload)
++    _write_json(record_path, payload)
++    return payload
++
++
++def shard_status(target_path: str | Path, output_root: str | Path) -> dict[str, Any]:
++    target = load_target(target_path)
++    root = Path(output_root).expanduser().resolve()
++    complete: list[str] = []
++    missing: list[str] = []
++    invalid: list[dict[str, str]] = []
++    for key in expected_shards(target):
++        path = _branch_record_path(root, key)
++        if not path.exists():
++            missing.append(key.slug)
++            continue
++        try:
++            source = _load_source_record(root, key.seed, target, require_checkpoint=True)
++            payload = _load_json(path)
++            _validate_branch_record(payload, target, source, key)
++            complete.append(key.slug)
++        except Exception as exc:
++            invalid.append({"shard": key.slug, "error": str(exc)})
++    return {
++        "schema": STATUS_SCHEMA,
++        "target_registry_sha256": target["registry_sha256"],
++        "expected": len(expected_shards(target)),
++        "complete": len(complete),
++        "missing": missing,
++        "invalid": invalid,
++        "ready_to_assemble": not missing and not invalid,
++    }
++
++
++def run_all(
++    target_path: str | Path,
++    output_root: str | Path,
++    *,
++    max_workers: int,
++    resume: bool = True,
++) -> list[dict[str, Any]]:
++    target = load_target(target_path)
++    prepare_sources(target_path, output_root, max_workers=min(max_workers, 6))
++    keys = expected_shards(target)
++    if max_workers <= 1:
++        return [run_shard(target_path, output_root, seed=k.seed, condition=k.condition, arm=k.arm, resume=resume) for k in keys]
++    results: list[dict[str, Any]] = []
++    with ProcessPoolExecutor(max_workers=max_workers) as pool:
++        futures = {
++            pool.submit(
++                run_shard, target_path, output_root,
++                seed=k.seed, condition=k.condition, arm=k.arm, resume=resume,
++            ): k
++            for k in keys
++        }
++        for future in as_completed(futures):
++            results.append(future.result())
++    return sorted(results, key=lambda item: (int(item["seed"]), str(item["condition"]), str(item["arm"])))
++
++
++def assemble_study(
++    target_path: str | Path,
++    output_root: str | Path,
++    *,
++    output: str | Path | None = None,
++) -> dict[str, Any]:
++    target_path = Path(target_path).expanduser().resolve()
++    target = load_target(target_path)
++    root = Path(output_root).expanduser().resolve()
++    status = shard_status(target_path, root)
++    if not status["ready_to_assemble"]:
++        raise ValueError(f"cannot assemble C5: missing={len(status['missing'])}, invalid={len(status['invalid'])}")
++    sources = [_load_source_record(root, int(seed), target, require_checkpoint=True) for seed in target["seed_panel"]]
++    branches = []
++    for key in expected_shards(target):
++        source = next(item for item in sources if int(item["seed"]) == key.seed)
++        payload = _load_json(_branch_record_path(root, key))
++        _validate_branch_record(payload, target, source, key)
++        branches.append(payload)
++    report = {
++        "schema": STUDY_SCHEMA,
++        "project_version": __version__,
++        "target_registry_sha256": target["registry_sha256"],
++        "parameters": asdict(Parameters(max_workers=int(target["execution"]["max_workers_default"]))),
++        "conditions": list(CONDITIONS),
++        "arms": list(ARMS),
++        "source_records": sources,
++        "branch_records": branches,
++        "sharded_execution": True,
++        "all_shards_canonical": True,
++        "c4b_fixed_protocol_used_only_as_study_instrument": True,
++        "sender_receiver_roles_are_study_only_reservoir_slots": True,
++        "task_resource_bundle_injected": False,
++        "single_resource_feedback_used": False,
++        "entity_or_lineage_feedback_used": False,
++        "communication_evolved_or_learned_in_study": False,
++        "language_claim_authorized": False,
++        "fitness_or_natural_selection_claim_authorized": False,
++    }
++    report["study_sha256"] = _canonical_sha256(report)
++    destination = Path(output).expanduser().resolve() if output else root / "study_report.json"
++    _write_json(destination, report)
++    return report
++
++
++def run_smoke(target_path: str | Path, output: str | Path, *, overwrite: bool = False) -> dict[str, Any]:
++    """Run one 96-tick non-formal branch with two C4b task episodes."""
++    target_path = Path(target_path).expanduser().resolve()
++    target = load_target(target_path)
++    p = Parameters(branch_ticks=96, checkpoints=(48, 96), task_ticks=(32, 64), max_workers=1)
++    root = Path(output).expanduser().resolve()
++    if root.exists():
++        if not overwrite:
++            raise FileExistsError(root)
++        shutil.rmtree(root)
++    root.mkdir(parents=True)
++    project_root = _project_root_for_target(target_path)
++    source_registry = project_root / str(target["source_contract"]["qualified_256_source_registry"])
++    merged = _thought_chain_merged_config(source_registry, json.loads(source_registry.read_text()), root)
++    source = _prepare_source(
++        merged_config=str(merged), output_root=str(root), seed=SEEDS[0], p=p,
++        target_registry_sha256=str(target["registry_sha256"]),
++    )
++    record = _run_branch(
++        source=source,
++        output_root=str(root),
++        merged_config=str(merged),
++        task_config=str(project_root / str(target["instrument_contract"]["task_config"])),
++        condition="sender-only-asymmetric",
++        arm="intact-communication",
++        p=p,
++    )
++    payload = {
++        "schema": "se-subject-vm-communication-ecological-c5-smoke-v1",
++        "formal_evidence": False,
++        "seed": SEEDS[0],
++        "condition": record["condition"],
++        "arm": record["arm"],
++        "source_initial_alive": source["initial_alive"],
++        "registered_pair_slots": p.pairs,
++        "completed_pair_counts": [item["completed_count"] for item in record["episodes"]],
++        "correct_counts": [item["correct_count"] for item in record["episodes"]],
++        "final_alive": record["final_metrics"]["alive"],
++        "task_sender_energy_debit_total": record["final_metrics"]["task_sender_energy_debit_total"],
++        "task_receiver_integrity_damage_total": record["final_metrics"]["task_receiver_integrity_damage_total"],
++    }
++    payload["smoke_sha256"] = _canonical_sha256(payload)
++    _write_json(root / "smoke_report.json", payload)
++    return payload
++
++
++def main() -> None:
++    parser = argparse.ArgumentParser(description="C5 sharded ecological communication local study")
++    sub = parser.add_subparsers(dest="command", required=True)
++
++    verify = sub.add_parser("verify-target")
++    verify.add_argument("--target", required=True)
++
++    prepare = sub.add_parser("prepare-source")
++    prepare.add_argument("--target", required=True)
++    prepare.add_argument("--output-root", required=True)
++    prepare.add_argument("--seed", type=int, required=True)
++    prepare.add_argument("--overwrite", action="store_true")
++
++    prepare_all = sub.add_parser("prepare-sources")
++    prepare_all.add_argument("--target", required=True)
++    prepare_all.add_argument("--output-root", required=True)
++    prepare_all.add_argument("--max-workers", type=int, default=1)
++    prepare_all.add_argument("--overwrite", action="store_true")
++
++    shard = sub.add_parser("run-shard")
++    shard.add_argument("--target", required=True)
++    shard.add_argument("--output-root", required=True)
++    shard.add_argument("--seed", type=int, required=True)
++    shard.add_argument("--condition", choices=CONDITIONS, required=True)
++    shard.add_argument("--arm", choices=ARMS, required=True)
++    shard.add_argument("--resume", action="store_true")
++    shard.add_argument("--overwrite", action="store_true")
++
++    all_parser = sub.add_parser("run-all")
++    all_parser.add_argument("--target", required=True)
++    all_parser.add_argument("--output-root", required=True)
++    all_parser.add_argument("--max-workers", type=int, default=8)
++    all_parser.add_argument("--resume", action="store_true")
++
++    smoke = sub.add_parser("smoke")
++    smoke.add_argument("--target", required=True)
++    smoke.add_argument("--output", required=True)
++    smoke.add_argument("--overwrite", action="store_true")
++
++    status_parser = sub.add_parser("status")
++    status_parser.add_argument("--target", required=True)
++    status_parser.add_argument("--output-root", required=True)
++
++    assemble = sub.add_parser("assemble")
++    assemble.add_argument("--target", required=True)
++    assemble.add_argument("--output-root", required=True)
++    assemble.add_argument("--output")
++
++    run_legacy = sub.add_parser("run")
++    run_legacy.add_argument("--target", required=True)
++    run_legacy.add_argument("--output", required=True)
++    run_legacy.add_argument("--max-workers", type=int)
++    run_legacy.add_argument("--overwrite", action="store_true")
++
++    args = parser.parse_args()
++    if args.command == "verify-target":
++        target = load_target(args.target)
++        result = {
++            "schema": "se-subject-vm-communication-ecological-c5-target-verification-v1",
++            "passed": True,
++            "target_registry_sha256": target["registry_sha256"],
++            "seed_panel": target["seed_panel"],
++            "branch_count": len(expected_shards(target)),
++            "large_or_long_panel_run_location": target["execution"]["large_or_long_panel_run_location"],
++        }
++    elif args.command == "prepare-source":
++        result = prepare_source(args.target, args.output_root, args.seed, overwrite=args.overwrite)
++    elif args.command == "prepare-sources":
++        result = prepare_sources(args.target, args.output_root, max_workers=args.max_workers, overwrite=args.overwrite)
++    elif args.command == "run-shard":
++        result = run_shard(
++            args.target, args.output_root, seed=args.seed, condition=args.condition,
++            arm=args.arm, resume=args.resume, overwrite=args.overwrite,
++        )
++    elif args.command == "run-all":
++        result = run_all(args.target, args.output_root, max_workers=args.max_workers, resume=args.resume)
++    elif args.command == "smoke":
++        result = run_smoke(args.target, args.output, overwrite=args.overwrite)
++    elif args.command == "status":
++        result = shard_status(args.target, args.output_root)
++    elif args.command == "assemble":
++        result = assemble_study(args.target, args.output_root, output=args.output)
++    elif args.command == "run":
++        result = run(args.target, args.output, max_workers=args.max_workers, overwrite=args.overwrite)
++    else:  # pragma: no cover
++        raise AssertionError(args.command)
++    print(json.dumps(result if not isinstance(result, list) else {"records": result}, ensure_ascii=False, sort_keys=True))
++
++
++if __name__ == "__main__":
++    main()
+diff --git a/studies/d1z_subject_vm_communication_ecological_c5_v1/LOCAL_RUN_COMMANDS.md b/studies/d1z_subject_vm_communication_ecological_c5_v1/LOCAL_RUN_COMMANDS.md
+new file mode 100644
+index 0000000000000000000000000000000000000000..8b9e56d8585ce4c8fe571f21a26ca3586c544e07
+--- /dev/null
++++ b/studies/d1z_subject_vm_communication_ecological_c5_v1/LOCAL_RUN_COMMANDS.md
+@@ -0,0 +1,89 @@
++# C5 本地分片运行
++
++完整面板为 `6 source × 2 conditions × 6 arms = 72` 个 480-tick ecological branches。较大/较长运行按项目约定默认本地执行。runner 每 120 tick 保存可恢复 checkpoint；`run-all --resume` 会复用已完成 canonical shard，并从最近进度 checkpoint 续跑未完成 shard。
++
++```bash
++TARGET="protocols/targets/subject_vm_communication_ecological_c5_v1.json"
++RESULT_ROOT="$(se-workspace path result)/d1z_subject_vm_communication_ecological_c5_v1/final"
++```
++
++## 1. 验证冻结 target
++
++```bash
++PYTHONPATH=src python -m se.experiments.subject_vm_communication_ecological_c5 \
++  verify-target --target "$TARGET"
++```
++
++## 2. 可选短 smoke
++
++```bash
++PYTHONPATH=src python -m se.experiments.subject_vm_communication_ecological_c5 \
++  smoke --target "$TARGET" --output "$RESULT_ROOT/smoke" --overwrite
++```
++
++Smoke 只有 96 tick、1 seed、1 branch、2 task episodes，`formal_evidence=false`。
++
++## 3. 准备六个共享 source
++
++```bash
++PYTHONPATH=src python -m se.experiments.subject_vm_communication_ecological_c5 \
++  prepare-sources \
++  --target "$TARGET" \
++  --output-root "$RESULT_ROOT/formal" \
++  --max-workers 6
++```
++
++## 4. 运行/续跑全部 72 shards
++
++```bash
++PYTHONPATH=src python -m se.experiments.subject_vm_communication_ecological_c5 \
++  run-all \
++  --target "$TARGET" \
++  --output-root "$RESULT_ROOT/formal" \
++  --max-workers 8 \
++  --resume
++```
++
++可按本机资源调整 `--max-workers`，但不要修改 scientific target 参数。若单一 shard损坏，先用 `status` 确认，再单独重跑该 shard；不要删除其他已完成 shard。
++
++## 5. 查看完整性
++
++```bash
++PYTHONPATH=src python -m se.experiments.subject_vm_communication_ecological_c5 \
++  status \
++  --target "$TARGET" \
++  --output-root "$RESULT_ROOT/formal" \
++  | tee "$RESULT_ROOT/status.json"
++```
++
++正式组装前必须：
++
++```text
++expected = 72
++complete = 72
++missing = []
++invalid = []
++ready_to_assemble = true
++```
++
++## 6. 组装 canonical study
++
++```bash
++PYTHONPATH=src python -m se.experiments.subject_vm_communication_ecological_c5 \
++  assemble \
++  --target "$TARGET" \
++  --output-root "$RESULT_ROOT/formal" \
++  --output "$RESULT_ROOT/study_report.json"
++```
++
++## 7. Assessment
++
++```bash
++PYTHONPATH=src python -m se.analysis.subject_vm_communication_ecological_c5 \
++  --study-report "$RESULT_ROOT/study_report.json" \
++  --target "$TARGET" \
++  --output "$RESULT_ROOT/assessment.json" \
++  --summary-output "$RESULT_ROOT/summary.md"
++```
++
++不要在看到结果后修改 seed、pair-support floor、wrong-choice consequence、C4b carrier/receiver threshold、sender cost、资源供给或 lineage保护规则。C5 即使通过，也只资格化固定 C4b 科学仪器进入真实生态的桥，不等于语言或自然演化通信。
+diff --git a/studies/d1z_subject_vm_communication_ecological_c5_v1/README.md b/studies/d1z_subject_vm_communication_ecological_c5_v1/README.md
+new file mode 100644
+index 0000000000000000000000000000000000000000..0412235966725c09c432a0f60a2a4c8734ed2d5a
+--- /dev/null
++++ b/studies/d1z_subject_vm_communication_ecological_c5_v1/README.md
+@@ -0,0 +1,9 @@
++# COMM-C5 instrumented ecological communication bridge
++
++C5 将已经资格化的 C4b 固定通信协议作为**科学仪器**嵌入真实 256-founder birth/death world。sender/receiver 只是 branch 前冻结的 founder-lineage reservoir pair slot，不进入遗传，也不表示主体自然形成了角色或语言。
++
++每个 task episode 只把 C4b instrument 的 sender physical energy debit 结算到真实生态 sender，并把错误 receiver action 的 `0.75` integrity consequence 结算到真实生态 receiver。不会把 task resource bundle 注入世界，不按 arm、实体或谱系调资源。
++
++正式 6-source × 12-branch × 480-tick 面板默认由本地执行。远端只运行短 smoke、身份与组装/assessment 工具验证。
++
++本地正式 runner 采用 canonical shard + 120-tick progress checkpoint。`status` 只在 source/branch identity、checksum、checkpoint/task panel全部匹配时将 shard计为 complete；`assemble` 在 72/72 之前拒绝产生正式 study。完整面板不在远端运行。
+diff --git a/studies/d1z_subject_vm_communication_ecological_c5_v1/study.json b/studies/d1z_subject_vm_communication_ecological_c5_v1/study.json
+new file mode 100644
+index 0000000000000000000000000000000000000000..af9806dc52ccf30a38d8bd039ad6527e992cf1c4
+--- /dev/null
++++ b/studies/d1z_subject_vm_communication_ecological_c5_v1/study.json
+@@ -0,0 +1,18 @@
++{
++  "schema": "se-study-definition-v1",
++  "study_id": "d1z_subject_vm_communication_ecological_c5_v1",
++  "title": "C5 instrumented ecological communication bridge",
++  "status": "preregistered-local-execution-not-run",
++  "scientific_stage": "communication-c5-ecological-bridge",
++  "integration_disposition": "hold",
++  "validation_profile": "integration",
++  "authorization": {
++    "source_count": 6,
++    "branch_count": 72,
++    "branch_ticks": 480,
++    "remote_formal_run": false,
++    "language": false,
++    "fitness_or_natural_selection": false,
++    "structured_ingress": false
++  }
++}
+diff --git a/studies/d1z_subject_vm_communication_ecological_c5_v1/workflow.toml b/studies/d1z_subject_vm_communication_ecological_c5_v1/workflow.toml
+new file mode 100644
+index 0000000000000000000000000000000000000000..c76e515a8c0786a96a010442e420ed7a7b1b9458
+--- /dev/null
++++ b/studies/d1z_subject_vm_communication_ecological_c5_v1/workflow.toml
+@@ -0,0 +1,26 @@
++schema = "se-study-workflow-v1"
++study_id = "d1z_subject_vm_communication_ecological_c5_v1"
++title = "C5 instrumented ecological communication bridge"
++integration_disposition = "hold"
++validation_profile = "integration"
++
++[parameters.target]
++type = "path"
++default = "protocols/targets/subject_vm_communication_ecological_c5_v1.json"
++
++[parameters.analysis_root]
++type = "path"
++default = "analyses/d1z_subject_vm_communication_ecological_c5_v1/final"
++
++[parameters.max_workers]
++type = "int"
++default = 8
++
++[steps.smoke]
++command = ["python", "-m", "se.experiments.subject_vm_communication_ecological_c5", "smoke", "--target", "{target}", "--output", "{analysis_root}/smoke", "--overwrite"]
++
++[steps.run]
++command = ["python", "-m", "se.experiments.subject_vm_communication_ecological_c5", "run", "--target", "{target}", "--output", "{analysis_root}/study", "--max-workers", "{max_workers}", "--overwrite"]
++
++[steps.assess]
++command = ["python", "-m", "se.analysis.subject_vm_communication_ecological_c5", "--study-report", "{analysis_root}/study/study_report.json", "--target", "{target}", "--output", "{analysis_root}/assessment.json", "--summary-output", "{analysis_root}/summary.md"]
+diff --git a/tests/test_subject_vm_communication_ecological_c5.py b/tests/test_subject_vm_communication_ecological_c5.py
+new file mode 100644
+index 0000000000000000000000000000000000000000..cd1c563e71613df983707efe640d1a5926070a74
+--- /dev/null
++++ b/tests/test_subject_vm_communication_ecological_c5.py
+@@ -0,0 +1,316 @@
++from __future__ import annotations
++
++import json
++from pathlib import Path
++import warnings
++
++from se.analysis.subject_vm_communication_ecological_c5 import assess
++from se.experiments.subject_vm_communication_causal_c4 import CONDITIONS
++from se.experiments.subject_vm_communication_causal_c4b import ARMS
++from se.experiments.subject_vm_communication_ecological_c5 import (
++    BRANCH_SCHEMA,
++    SEEDS,
++    SOURCE_SCHEMA,
++    STUDY_SCHEMA,
++    Parameters,
++    _build_pair_reservoirs,
++    _canonical_sha256,
++    _sha256_file,
++    _stable_hash,
++    assemble_study,
++    expected_shards,
++    load_target,
++    run_smoke,
++    shard_status,
++)
++
++ROOT = Path(__file__).resolve().parents[1]
++TARGET = ROOT / "protocols" / "targets" / "subject_vm_communication_ecological_c5_v1.json"
++
++
++def test_c5_target_is_frozen_local_only_and_does_not_claim_language() -> None:
++    payload = load_target(TARGET)
++    assert payload["registry_sha256"] == "960d4471b4addc0f95b8afc88aa2c13892732067b64823341a48547d5e6a57f6"
++    assert payload["seed_panel"] == list(SEEDS)
++    assert payload["source_contract"]["initial_population"] == 256
++    assert payload["source_contract"]["minimum_common_pair_support"] == 8
++    assert payload["execution"]["large_or_long_panel_run_location"] == "user-local"
++    assert payload["execution"]["remote_formal_run_authorized"] is False
++    assert payload["formal_result_available"] is False
++    assert payload["forbidden"]["language_claim"] is True
++    assert payload["forbidden"]["structured_ingress_or_st0"] is True
++
++
++def test_c5_pair_reservoir_partition_is_result_independent_and_warning_free() -> None:
++    p = Parameters()
++    with warnings.catch_warnings():
++        warnings.simplefilter("error", RuntimeWarning)
++        assert _stable_hash(15101, 17) == _stable_hash(15101, 17)
++        reservoirs, background = _build_pair_reservoirs(
++            __import__("numpy").arange(1, 257, dtype=__import__("numpy").uint64), 15101, p
++        )
++    assert len(reservoirs) == 24
++    assert all(len(item["lineage_ids"]) == 10 for item in reservoirs)
++    registered = [lineage for item in reservoirs for lineage in item["lineage_ids"]]
++    assert len(registered) == 240
++    assert len(set(registered)) == 240
++    assert len(background) == 16
++    assert set(registered).isdisjoint(background)
++    assert sorted(item["pair_slot"] for item in reservoirs if item["role"] == "sender") == list(range(12))
++    assert sorted(item["pair_slot"] for item in reservoirs if item["role"] == "receiver") == list(range(12))
++
++
++def test_c5_smoke_uses_256_founder_source_and_is_nonformal(tmp_path: Path) -> None:
++    result = run_smoke(TARGET, tmp_path / "smoke", overwrite=True)
++    assert result["formal_evidence"] is False
++    assert result["source_initial_alive"] == 256
++    assert result["registered_pair_slots"] == 12
++    assert result["completed_pair_counts"] == [12, 12]
++    assert result["correct_counts"] == [12, 12]
++    assert result["task_sender_energy_debit_total"] > 0.0
++    assert result["task_receiver_integrity_damage_total"] == 0.0
++
++
++def _metrics(*, damage: float, energy: float) -> dict:
++    return {
++        "tick": 481,
++        "alive": 256,
++        "alive_fraction_to_initial": 1.0,
++        "births_total": 256,
++        "deaths_total": 256,
++        "cumulative_births_per_initial": 1.0,
++        "living_descendants_per_initial": 0.8,
++        "mean_generation": 1.2,
++        "max_generation": 3,
++        "founder_alive_fraction": 0.2,
++        "descendant_alive_fraction": 0.8,
++        "energy_mean": 0.8,
++        "energy_min": 0.2,
++        "structure_cost_counts": {"0": 256},
++        "integrity_sum": 240.0,
++        "integrity_mean": 0.9375,
++        "energy_sum": 204.8,
++        "harvested_resources": [1.0, 2.0, 3.0, 4.0],
++        "requested_harvest_resources": [2.0, 3.0, 4.0, 5.0],
++        "task_completed_total": 84,
++        "task_correct_total": int(84 - damage / 0.75),
++        "task_receiver_integrity_damage_total": damage,
++        "task_sender_energy_debit_total": energy,
++    }
++
++
++def _checkpoint(relative_tick: int) -> dict:
++    absolute = relative_tick + 1
++    # Values satisfy every frozen T14 checkpoint threshold.
++    return {
++        **_metrics(damage=0.0, energy=0.0),
++        "tick": absolute,
++        "relative_tick": relative_tick,
++        "task_completed_total": 0,
++        "task_correct_total": 0,
++    }
++
++
++def _source(seed: int, target_sha: str | None = None) -> dict:
++    reservoirs = []
++    lineage = 1
++    for slot in range(24):
++        role = "sender" if slot < 12 else "receiver"
++        pair_slot = slot if role == "sender" else slot - 12
++        ids = list(range(lineage, lineage + 10))
++        lineage += 10
++        reservoirs.append({"slot": slot, "role": role, "pair_slot": pair_slot, "lineage_ids": ids})
++    source = {
++        "schema": SOURCE_SCHEMA,
++        "project_version": "0.193.0",
++        "target_registry_sha256": target_sha,
++        "source_registry_input_verification_sha256": "synthetic",
++        "seed": seed,
++        "source_tick": 1,
++        "initial_alive": 256,
++        "initial_births": 0,
++        "initial_deaths": 0,
++        "initial_harvested_resources": [0.0] * 4,
++        "initial_requested_resources": [0.0] * 4,
++        "checkpoint": f"sources/seed_{seed}/shared_source.sechk",
++        "checkpoint_file_sha256": "synthetic",
++        "reservoirs": reservoirs,
++        "background_lineages": list(range(241, 257)),
++        "reservoir_assignment_result_independent": True,
++        "resource_or_lineage_feedback_used": False,
++    }
++    source["source_record_sha256"] = _canonical_sha256(source)
++    return source
++
++
++def _branch(seed: int, condition: str, arm: str, source_sha: str, target_sha: str | None = None) -> dict:
++    if condition == "receiver-current-visible" or arm == "intact-communication":
++        correct_slots = set(range(12))
++    elif arm == "balanced-opposite-content-equal-cost":
++        correct_slots = set()
++    else:
++        correct_slots = set(range(6))
++    debit = 0.02 if arm != "no-direct-communication-no-projection-cost" else 0.01
++    episodes = []
++    damage_total = 0.0
++    energy_total = 0.0
++    correct_total = 0
++    for task_index, relative_tick in enumerate((64, 128, 192, 256, 320, 384, 448)):
++        outcomes = []
++        for slot in range(12):
++            correct = slot in correct_slots
++            damage = 0.0 if correct else 0.75
++            outcomes.append({
++                "pair_slot": slot,
++                "sender_entity_id": 1000 + slot,
++                "sender_lineage_id": 1 + slot,
++                "sender_generation": 1,
++                "receiver_entity_id": 2000 + slot,
++                "receiver_lineage_id": 121 + slot,
++                "receiver_generation": 1,
++                "correct": correct,
++                "sender_energy_debit": debit,
++                "receiver_integrity_damage": damage,
++                "sender_energy_before": 1.0,
++                "sender_energy_after": 1.0 - debit,
++                "receiver_integrity_before": 1.0,
++                "receiver_integrity_after": 1.0 - damage,
++            })
++            damage_total += damage
++            energy_total += debit
++            correct_total += int(correct)
++        episodes.append({
++            "task_index": task_index,
++            "relative_tick": relative_tick,
++            "task_seed": seed * 100 + task_index + 1,
++            "condition": condition,
++            "arm": arm,
++            "available_pair_slots": list(range(12)),
++            "completed_pair_slots": list(range(12)),
++            "completed_count": 12,
++            "correct_count": len(correct_slots),
++            "outcomes": outcomes,
++            "instrument_projection_cost_units": 24 if arm != "no-direct-communication-no-projection-cost" else 0,
++            "instrument_projection_energy": 0.0001875 if arm != "no-direct-communication-no-projection-cost" else 0.0,
++            "instrument_direct_message_count": 0 if arm == "no-direct-communication-no-projection-cost" else 12,
++            "instrument_receiver_event_count": 0 if arm in {"transport-cut-equal-sender-cost", "no-direct-communication-no-projection-cost"} else 12,
++            "instrument_sha256": "synthetic",
++            "fixed_c4b_protocol_is_study_instrument": True,
++        })
++    final = _metrics(damage=damage_total, energy=energy_total)
++    final["task_correct_total"] = correct_total
++    branch = {
++        "schema": BRANCH_SCHEMA,
++        "project_version": "0.193.0",
++        "target_registry_sha256": target_sha,
++        "seed": seed,
++        "condition": condition,
++        "arm": arm,
++        "source_record_sha256": source_sha,
++        "relative_horizon_ticks": 480,
++        "checkpoint_records": [_checkpoint(v) for v in (120, 240, 360, 480)],
++        "episodes": episodes,
++        "final_metrics": final,
++        "state_sha256": "synthetic",
++        "action_counts": [0] * 8,
++        "task_resource_bundle_injected": False,
++        "single_resource_feedback_used": False,
++        "entity_or_lineage_feedback_used": False,
++        "fixed_sender_receiver_role_inherited": False,
++        "language_claim_authorized": False,
++    }
++    branch["branch_record_sha256"] = _canonical_sha256(branch)
++    return branch
++
++
++def test_c5_assessment_accepts_only_target_bound_common_support_panel(tmp_path: Path) -> None:
++    target = load_target(TARGET)
++    sources = [_source(seed, target["registry_sha256"]) for seed in SEEDS]
++    source_by_seed = {int(item["seed"]): item for item in sources}
++    branches = [
++        _branch(seed, condition, arm, source_by_seed[seed]["source_record_sha256"], target["registry_sha256"])
++        for seed in SEEDS
++        for condition in CONDITIONS
++        for arm in ARMS
++    ]
++    study = {
++        "schema": STUDY_SCHEMA,
++        "project_version": "0.193.0",
++        "target_registry_sha256": target["registry_sha256"],
++        "parameters": {},
++        "conditions": list(CONDITIONS),
++        "arms": list(ARMS),
++        "source_records": sources,
++        "branch_records": branches,
++        "c4b_fixed_protocol_used_only_as_study_instrument": True,
++        "sender_receiver_roles_are_study_only_reservoir_slots": True,
++        "task_resource_bundle_injected": False,
++        "single_resource_feedback_used": False,
++        "entity_or_lineage_feedback_used": False,
++        "communication_evolved_or_learned_in_study": False,
++        "language_claim_authorized": False,
++        "fitness_or_natural_selection_claim_authorized": False,
++    }
++    study["study_sha256"] = _canonical_sha256(study)
++    path = tmp_path / "study_report.json"
++    path.write_text(json.dumps(study), encoding="utf-8")
++    result = assess(path, TARGET)
++    assert result["passed"] is True
++    assert result["source_contract"]["passed"] is True
++    assert result["task_accounting_contract"]["passed"] is True
++    assert result["paired_support_contract"]["observed_minimum_common_pair_support"] == 12
++    assert result["mechanism_contract"]["correct_fraction_on_common_support"]["sender-only-asymmetric"]["intact-communication"] == 1.0
++    assert result["mechanism_contract"]["correct_fraction_on_common_support"]["sender-only-asymmetric"]["balanced-opposite-content-equal-cost"] == 0.0
++    assert result["registered_ecological_consequence"]["all_sources_intact_receiver_task_damage_lower_than_zero_transport_no_direct"] is True
++    assert result["language_claim_authorized"] is False
++    assert result["fitness_or_natural_selection_claim_authorized"] is False
++
++
++
++def test_c5_status_and_assemble_require_all_72_canonical_shards(tmp_path: Path) -> None:
++    target = load_target(TARGET)
++    root = tmp_path / "formal"
++    root.mkdir()
++    for seed in SEEDS:
++        source_dir = root / "sources" / f"seed_{seed}"
++        source_dir.mkdir(parents=True)
++        checkpoint = source_dir / "shared_source.sechk"
++        checkpoint.write_bytes(f"checkpoint-{seed}".encode())
++        source = _source(seed, target["registry_sha256"])
++        source["checkpoint"] = checkpoint.relative_to(root).as_posix()
++        source["checkpoint_file_sha256"] = _sha256_file(checkpoint)
++        source.pop("source_record_sha256", None)
++        source["source_record_sha256"] = _canonical_sha256(source)
++        (source_dir / "source_record.json").write_text(json.dumps(source), encoding="utf-8")
++        for condition in CONDITIONS:
++            for arm in ARMS:
++                branch = _branch(
++                    seed, condition, arm, source["source_record_sha256"], target["registry_sha256"]
++                )
++                path = root / "branches" / f"seed_{seed}" / condition / arm
++                path.mkdir(parents=True)
++                (path / "branch_record.json").write_text(json.dumps(branch), encoding="utf-8")
++
++    status = shard_status(TARGET, root)
++    assert status["expected"] == 72
++    assert status["complete"] == 72
++    assert status["missing"] == []
++    assert status["invalid"] == []
++    assert status["ready_to_assemble"] is True
++    study = assemble_study(TARGET, root)
++    assert len(study["source_records"]) == 6
++    assert len(study["branch_records"]) == 72
++    assert study["sharded_execution"] is True
++    assert study["all_shards_canonical"] is True
++    result = assess(root / "study_report.json", TARGET)
++    assert result["passed"] is True
++
++    # One tampered shard must prevent formal assembly rather than being ignored.
++    key = expected_shards(target)[0]
++    path = root / "branches" / key.slug / "branch_record.json"
++    payload = json.loads(path.read_text())
++    payload["final_metrics"]["alive"] += 1
++    path.write_text(json.dumps(payload), encoding="utf-8")
++    status = shard_status(TARGET, root)
++    assert status["ready_to_assemble"] is False
++    assert len(status["invalid"]) == 1

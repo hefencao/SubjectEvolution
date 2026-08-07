@@ -1,0 +1,6736 @@
+From 77c9009bc1d9b7f220ec072471d6c1f0c40e6b51 Mon Sep 17 00:00:00 2001
+From: hefencao <hefencao@gmail.com>
+Date: Fri, 7 Aug 2026 09:48:38 +0000
+Subject: [MAIN-EXP] communication: freeze C5 ecological bridge result
+
+---
+ .../COMMUNICATION_C5_ECOLOGICAL_BRIDGE.md     |    9 +
+ ...ect_vm_communication_ecological_c5_v1.json |   29 +
+ ...ect_vm_communication_ecological_c5_v1.json | 6665 +++++++++++++++++
+ 3 files changed, 6703 insertions(+)
+ create mode 100644 docs/results/COMMUNICATION_C5_ECOLOGICAL_BRIDGE.md
+ create mode 100644 protocols/decisions/subject_vm_communication_ecological_c5_v1.json
+ create mode 100644 tests/fixtures/subject_vm_communication_ecological_c5_v1.json
+
+diff --git a/docs/results/COMMUNICATION_C5_ECOLOGICAL_BRIDGE.md b/docs/results/COMMUNICATION_C5_ECOLOGICAL_BRIDGE.md
+new file mode 100644
+index 0000000000000000000000000000000000000000..4faefadbfddbb251cfb2ebec26235c79aa0dc24c
+--- /dev/null
++++ b/docs/results/COMMUNICATION_C5_ECOLOGICAL_BRIDGE.md
+@@ -0,0 +1,9 @@
++# COMM-C5 固定通信仪器生态桥接结果
++
++C5 将已经资格化的 C4b 固定通信协议作为科学仪器嵌入真实 256-founder birth/death world。正式 6-source × 2 condition × 6 arm × 480-tick 面板由本地执行，assembled study 内含 6 个 source record 与 72 个 branch record。
++
++正式结果：72/72 branch 有效；reactive 36/36 通过既有健康门，sender-only asymmetric 36/36 通过 continuation 门；共同 pair support 最低为 12，高于预注册门 8。asymmetric intact 保持通信依赖动作效应，balanced-opposite control 被压到预注册上界以下；intact 的注册 receiver task integrity damage 在 6/6 source 中均低于 zero-content、transport-cut 与 no-direct controls。
++
++该结果只资格化**固定 C4b instrument 在真实生态周转中的受控因果桥接**。sender/receiver reservoir 是实验前冻结的 study-only 角色；carrier protocol 不是演化或学习出的语言。人口、出生、死亡、资源、能量等 broader ecological outcomes 继续分立报告，不合成 communication value、fitness 或自然选择结论。
++
++下一阶段先用不重叠新 seed 独立复制 C5 固定-instrument生态桥，再单独设计“主体自身 sender/receiver signaling behavior 是否能在同一物理接口上演化”的实验，禁止把两者合并解释。
+diff --git a/protocols/decisions/subject_vm_communication_ecological_c5_v1.json b/protocols/decisions/subject_vm_communication_ecological_c5_v1.json
+new file mode 100644
+index 0000000000000000000000000000000000000000..cbf523fe9201f96608acc87a2557acb542c34f1a
+--- /dev/null
++++ b/protocols/decisions/subject_vm_communication_ecological_c5_v1.json
+@@ -0,0 +1,29 @@
++{
++  "schema": "se-subject-vm-communication-ecological-c5-decision-v1",
++  "project_version": "0.193.0",
++  "target_registry": "protocols/targets/subject_vm_communication_ecological_c5_v1.json",
++  "target_registry_sha256": "960d4471b4addc0f95b8afc88aa2c13892732067b64823341a48547d5e6a57f6",
++  "study_sha256": "15c465dede4bbb1608fb6a177057601de70d8c7f9fec489c906427f9513a6b69",
++  "assessment_sha256": "d785facf27a633cb455b6b35eca4504e9ddb8ede85337e17ddb3fe4f6b050937",
++  "status": "qualified-c5-instrumented-ecological-communication-bridge",
++  "passed": true,
++  "source_count": 6,
++  "branch_count": 72,
++  "observed_minimum_common_pair_support": 12,
++  "reactive_ready_branch_count": 36,
++  "asymmetric_ready_branch_count": 36,
++  "fixed_instrument_ecological_bridge_qualified": true,
++  "evolved_communication_claim_authorized": false,
++  "fitness_or_natural_selection_claim_authorized": false,
++  "language_claim_authorized": false,
++  "structured_sensory_ingress_authorized": false,
++  "independent_replication_authorized": true,
++  "next_stage": "COMM-C5R-independent-fixed-instrument-ecological-replication",
++  "evidence_boundary": [
++    "The C4b fixed communication instrument remains causally effective after embedding sender debit and receiver task consequence into a real 256-founder birth/death world.",
++    "All 72 branches satisfy the preregistered validity contract and common pair support is 12 >= 8.",
++    "Sender/receiver reservoir roles and the C4b carrier protocol are study instruments, not evolved roles or language.",
++    "Broader demographic/resource outcomes are descriptive and are not scalarized into a communication value."
++  ],
++  "decision_sha256": "24a9fa5abaeeadacf228b7d662b07516b9f46f9ed603eec47c9e902b5e431cde"
++}
+diff --git a/tests/fixtures/subject_vm_communication_ecological_c5_v1.json b/tests/fixtures/subject_vm_communication_ecological_c5_v1.json
+new file mode 100644
+index 0000000000000000000000000000000000000000..11ce8758047303e14b381cfb34f34be9cde68699
+--- /dev/null
++++ b/tests/fixtures/subject_vm_communication_ecological_c5_v1.json
+@@ -0,0 +1,6665 @@
++{
++  "schema": "se-subject-vm-communication-ecological-c5-assessment-v1",
++  "project_version": "0.193.0",
++  "passed": true,
++  "status": "qualified-c5-instrumented-ecological-communication-bridge",
++  "study_sha256": "15c465dede4bbb1608fb6a177057601de70d8c7f9fec489c906427f9513a6b69",
++  "target_registry_sha256": "960d4471b4addc0f95b8afc88aa2c13892732067b64823341a48547d5e6a57f6",
++  "source_count": 6,
++  "branch_count": 72,
++  "source_contract": {
++    "passed": true,
++    "per_seed": [
++      {
++        "seed": 15101,
++        "exact": true
++      },
++      {
++        "seed": 15102,
++        "exact": true
++      },
++      {
++        "seed": 15103,
++        "exact": true
++      },
++      {
++        "seed": 15104,
++        "exact": true
++      },
++      {
++        "seed": 15105,
++        "exact": true
++      },
++      {
++        "seed": 15106,
++        "exact": true
++      }
++    ]
++  },
++  "task_accounting_contract": {
++    "passed": true,
++    "branch_records": [
++      {
++        "seed": 15101,
++        "condition": "receiver-current-visible",
++        "arm": "intact-communication",
++        "episode_shape_exact": true,
++        "checkpoint_shape_exact": true,
++        "pair_consequence_exact": true,
++        "aggregate_totals_exact": true,
++        "ready": true
++      },
++      {
++        "seed": 15101,
++        "condition": "receiver-current-visible",
++        "arm": "balanced-opposite-content-equal-cost",
++        "episode_shape_exact": true,
++        "checkpoint_shape_exact": true,
++        "pair_consequence_exact": true,
++        "aggregate_totals_exact": true,
++        "ready": true
++      },
++      {
++        "seed": 15101,
++        "condition": "receiver-current-visible",
++        "arm": "zero-content-equal-cost",
++        "episode_shape_exact": true,
++        "checkpoint_shape_exact": true,
++        "pair_consequence_exact": true,
++        "aggregate_totals_exact": true,
++        "ready": true
++      },
++      {
++        "seed": 15101,
++        "condition": "receiver-current-visible",
++        "arm": "transport-cut-equal-sender-cost",
++        "episode_shape_exact": true,
++        "checkpoint_shape_exact": true,
++        "pair_consequence_exact": true,
++        "aggregate_totals_exact": true,
++        "ready": true
++      },
++      {
++        "seed": 15101,
++        "condition": "receiver-current-visible",
++        "arm": "receiver-cut-equal-sender-transport",
++        "episode_shape_exact": true,
++        "checkpoint_shape_exact": true,
++        "pair_consequence_exact": true,
++        "aggregate_totals_exact": true,
++        "ready": true
++      },
++      {
++        "seed": 15101,
++        "condition": "receiver-current-visible",
++        "arm": "no-direct-communication-no-projection-cost",
++        "episode_shape_exact": true,
++        "checkpoint_shape_exact": true,
++        "pair_consequence_exact": true,
++        "aggregate_totals_exact": true,
++        "ready": true
++      },
++      {
++        "seed": 15101,
++        "condition": "sender-only-asymmetric",
++        "arm": "intact-communication",
++        "episode_shape_exact": true,
++        "checkpoint_shape_exact": true,
++        "pair_consequence_exact": true,
++        "aggregate_totals_exact": true,
++        "ready": true
++      },
++      {
++        "seed": 15101,
++        "condition": "sender-only-asymmetric",
++        "arm": "balanced-opposite-content-equal-cost",
++        "episode_shape_exact": true,
++        "checkpoint_shape_exact": true,
++        "pair_consequence_exact": true,
++        "aggregate_totals_exact": true,
++        "ready": true
++      },
++      {
++        "seed": 15101,
++        "condition": "sender-only-asymmetric",
++        "arm": "zero-content-equal-cost",
++        "episode_shape_exact": true,
++        "checkpoint_shape_exact": true,
++        "pair_consequence_exact": true,
++        "aggregate_totals_exact": true,
++        "ready": true
++      },
++      {
++        "seed": 15101,
++        "condition": "sender-only-asymmetric",
++        "arm": "transport-cut-equal-sender-cost",
++        "episode_shape_exact": true,
++        "checkpoint_shape_exact": true,
++        "pair_consequence_exact": true,
++        "aggregate_totals_exact": true,
++        "ready": true
++      },
++      {
++        "seed": 15101,
++        "condition": "sender-only-asymmetric",
++        "arm": "receiver-cut-equal-sender-transport",
++        "episode_shape_exact": true,
++        "checkpoint_shape_exact": true,
++        "pair_consequence_exact": true,
++        "aggregate_totals_exact": true,
++        "ready": true
++      },
++      {
++        "seed": 15101,
++        "condition": "sender-only-asymmetric",
++        "arm": "no-direct-communication-no-projection-cost",
++        "episode_shape_exact": true,
++        "checkpoint_shape_exact": true,
++        "pair_consequence_exact": true,
++        "aggregate_totals_exact": true,
++        "ready": true
++      },
++      {
++        "seed": 15102,
++        "condition": "receiver-current-visible",
++        "arm": "intact-communication",
++        "episode_shape_exact": true,
++        "checkpoint_shape_exact": true,
++        "pair_consequence_exact": true,
++        "aggregate_totals_exact": true,
++        "ready": true
++      },
++      {
++        "seed": 15102,
++        "condition": "receiver-current-visible",
++        "arm": "balanced-opposite-content-equal-cost",
++        "episode_shape_exact": true,
++        "checkpoint_shape_exact": true,
++        "pair_consequence_exact": true,
++        "aggregate_totals_exact": true,
++        "ready": true
++      },
++      {
++        "seed": 15102,
++        "condition": "receiver-current-visible",
++        "arm": "zero-content-equal-cost",
++        "episode_shape_exact": true,
++        "checkpoint_shape_exact": true,
++        "pair_consequence_exact": true,
++        "aggregate_totals_exact": true,
++        "ready": true
++      },
++      {
++        "seed": 15102,
++        "condition": "receiver-current-visible",
++        "arm": "transport-cut-equal-sender-cost",
++        "episode_shape_exact": true,
++        "checkpoint_shape_exact": true,
++        "pair_consequence_exact": true,
++        "aggregate_totals_exact": true,
++        "ready": true
++      },
++      {
++        "seed": 15102,
++        "condition": "receiver-current-visible",
++        "arm": "receiver-cut-equal-sender-transport",
++        "episode_shape_exact": true,
++        "checkpoint_shape_exact": true,
++        "pair_consequence_exact": true,
++        "aggregate_totals_exact": true,
++        "ready": true
++      },
++      {
++        "seed": 15102,
++        "condition": "receiver-current-visible",
++        "arm": "no-direct-communication-no-projection-cost",
++        "episode_shape_exact": true,
++        "checkpoint_shape_exact": true,
++        "pair_consequence_exact": true,
++        "aggregate_totals_exact": true,
++        "ready": true
++      },
++      {
++        "seed": 15102,
++        "condition": "sender-only-asymmetric",
++        "arm": "intact-communication",
++        "episode_shape_exact": true,
++        "checkpoint_shape_exact": true,
++        "pair_consequence_exact": true,
++        "aggregate_totals_exact": true,
++        "ready": true
++      },
++      {
++        "seed": 15102,
++        "condition": "sender-only-asymmetric",
++        "arm": "balanced-opposite-content-equal-cost",
++        "episode_shape_exact": true,
++        "checkpoint_shape_exact": true,
++        "pair_consequence_exact": true,
++        "aggregate_totals_exact": true,
++        "ready": true
++      },
++      {
++        "seed": 15102,
++        "condition": "sender-only-asymmetric",
++        "arm": "zero-content-equal-cost",
++        "episode_shape_exact": true,
++        "checkpoint_shape_exact": true,
++        "pair_consequence_exact": true,
++        "aggregate_totals_exact": true,
++        "ready": true
++      },
++      {
++        "seed": 15102,
++        "condition": "sender-only-asymmetric",
++        "arm": "transport-cut-equal-sender-cost",
++        "episode_shape_exact": true,
++        "checkpoint_shape_exact": true,
++        "pair_consequence_exact": true,
++        "aggregate_totals_exact": true,
++        "ready": true
++      },
++      {
++        "seed": 15102,
++        "condition": "sender-only-asymmetric",
++        "arm": "receiver-cut-equal-sender-transport",
++        "episode_shape_exact": true,
++        "checkpoint_shape_exact": true,
++        "pair_consequence_exact": true,
++        "aggregate_totals_exact": true,
++        "ready": true
++      },
++      {
++        "seed": 15102,
++        "condition": "sender-only-asymmetric",
++        "arm": "no-direct-communication-no-projection-cost",
++        "episode_shape_exact": true,
++        "checkpoint_shape_exact": true,
++        "pair_consequence_exact": true,
++        "aggregate_totals_exact": true,
++        "ready": true
++      },
++      {
++        "seed": 15103,
++        "condition": "receiver-current-visible",
++        "arm": "intact-communication",
++        "episode_shape_exact": true,
++        "checkpoint_shape_exact": true,
++        "pair_consequence_exact": true,
++        "aggregate_totals_exact": true,
++        "ready": true
++      },
++      {
++        "seed": 15103,
++        "condition": "receiver-current-visible",
++        "arm": "balanced-opposite-content-equal-cost",
++        "episode_shape_exact": true,
++        "checkpoint_shape_exact": true,
++        "pair_consequence_exact": true,
++        "aggregate_totals_exact": true,
++        "ready": true
++      },
++      {
++        "seed": 15103,
++        "condition": "receiver-current-visible",
++        "arm": "zero-content-equal-cost",
++        "episode_shape_exact": true,
++        "checkpoint_shape_exact": true,
++        "pair_consequence_exact": true,
++        "aggregate_totals_exact": true,
++        "ready": true
++      },
++      {
++        "seed": 15103,
++        "condition": "receiver-current-visible",
++        "arm": "transport-cut-equal-sender-cost",
++        "episode_shape_exact": true,
++        "checkpoint_shape_exact": true,
++        "pair_consequence_exact": true,
++        "aggregate_totals_exact": true,
++        "ready": true
++      },
++      {
++        "seed": 15103,
++        "condition": "receiver-current-visible",
++        "arm": "receiver-cut-equal-sender-transport",
++        "episode_shape_exact": true,
++        "checkpoint_shape_exact": true,
++        "pair_consequence_exact": true,
++        "aggregate_totals_exact": true,
++        "ready": true
++      },
++      {
++        "seed": 15103,
++        "condition": "receiver-current-visible",
++        "arm": "no-direct-communication-no-projection-cost",
++        "episode_shape_exact": true,
++        "checkpoint_shape_exact": true,
++        "pair_consequence_exact": true,
++        "aggregate_totals_exact": true,
++        "ready": true
++      },
++      {
++        "seed": 15103,
++        "condition": "sender-only-asymmetric",
++        "arm": "intact-communication",
++        "episode_shape_exact": true,
++        "checkpoint_shape_exact": true,
++        "pair_consequence_exact": true,
++        "aggregate_totals_exact": true,
++        "ready": true
++      },
++      {
++        "seed": 15103,
++        "condition": "sender-only-asymmetric",
++        "arm": "balanced-opposite-content-equal-cost",
++        "episode_shape_exact": true,
++        "checkpoint_shape_exact": true,
++        "pair_consequence_exact": true,
++        "aggregate_totals_exact": true,
++        "ready": true
++      },
++      {
++        "seed": 15103,
++        "condition": "sender-only-asymmetric",
++        "arm": "zero-content-equal-cost",
++        "episode_shape_exact": true,
++        "checkpoint_shape_exact": true,
++        "pair_consequence_exact": true,
++        "aggregate_totals_exact": true,
++        "ready": true
++      },
++      {
++        "seed": 15103,
++        "condition": "sender-only-asymmetric",
++        "arm": "transport-cut-equal-sender-cost",
++        "episode_shape_exact": true,
++        "checkpoint_shape_exact": true,
++        "pair_consequence_exact": true,
++        "aggregate_totals_exact": true,
++        "ready": true
++      },
++      {
++        "seed": 15103,
++        "condition": "sender-only-asymmetric",
++        "arm": "receiver-cut-equal-sender-transport",
++        "episode_shape_exact": true,
++        "checkpoint_shape_exact": true,
++        "pair_consequence_exact": true,
++        "aggregate_totals_exact": true,
++        "ready": true
++      },
++      {
++        "seed": 15103,
++        "condition": "sender-only-asymmetric",
++        "arm": "no-direct-communication-no-projection-cost",
++        "episode_shape_exact": true,
++        "checkpoint_shape_exact": true,
++        "pair_consequence_exact": true,
++        "aggregate_totals_exact": true,
++        "ready": true
++      },
++      {
++        "seed": 15104,
++        "condition": "receiver-current-visible",
++        "arm": "intact-communication",
++        "episode_shape_exact": true,
++        "checkpoint_shape_exact": true,
++        "pair_consequence_exact": true,
++        "aggregate_totals_exact": true,
++        "ready": true
++      },
++      {
++        "seed": 15104,
++        "condition": "receiver-current-visible",
++        "arm": "balanced-opposite-content-equal-cost",
++        "episode_shape_exact": true,
++        "checkpoint_shape_exact": true,
++        "pair_consequence_exact": true,
++        "aggregate_totals_exact": true,
++        "ready": true
++      },
++      {
++        "seed": 15104,
++        "condition": "receiver-current-visible",
++        "arm": "zero-content-equal-cost",
++        "episode_shape_exact": true,
++        "checkpoint_shape_exact": true,
++        "pair_consequence_exact": true,
++        "aggregate_totals_exact": true,
++        "ready": true
++      },
++      {
++        "seed": 15104,
++        "condition": "receiver-current-visible",
++        "arm": "transport-cut-equal-sender-cost",
++        "episode_shape_exact": true,
++        "checkpoint_shape_exact": true,
++        "pair_consequence_exact": true,
++        "aggregate_totals_exact": true,
++        "ready": true
++      },
++      {
++        "seed": 15104,
++        "condition": "receiver-current-visible",
++        "arm": "receiver-cut-equal-sender-transport",
++        "episode_shape_exact": true,
++        "checkpoint_shape_exact": true,
++        "pair_consequence_exact": true,
++        "aggregate_totals_exact": true,
++        "ready": true
++      },
++      {
++        "seed": 15104,
++        "condition": "receiver-current-visible",
++        "arm": "no-direct-communication-no-projection-cost",
++        "episode_shape_exact": true,
++        "checkpoint_shape_exact": true,
++        "pair_consequence_exact": true,
++        "aggregate_totals_exact": true,
++        "ready": true
++      },
++      {
++        "seed": 15104,
++        "condition": "sender-only-asymmetric",
++        "arm": "intact-communication",
++        "episode_shape_exact": true,
++        "checkpoint_shape_exact": true,
++        "pair_consequence_exact": true,
++        "aggregate_totals_exact": true,
++        "ready": true
++      },
++      {
++        "seed": 15104,
++        "condition": "sender-only-asymmetric",
++        "arm": "balanced-opposite-content-equal-cost",
++        "episode_shape_exact": true,
++        "checkpoint_shape_exact": true,
++        "pair_consequence_exact": true,
++        "aggregate_totals_exact": true,
++        "ready": true
++      },
++      {
++        "seed": 15104,
++        "condition": "sender-only-asymmetric",
++        "arm": "zero-content-equal-cost",
++        "episode_shape_exact": true,
++        "checkpoint_shape_exact": true,
++        "pair_consequence_exact": true,
++        "aggregate_totals_exact": true,
++        "ready": true
++      },
++      {
++        "seed": 15104,
++        "condition": "sender-only-asymmetric",
++        "arm": "transport-cut-equal-sender-cost",
++        "episode_shape_exact": true,
++        "checkpoint_shape_exact": true,
++        "pair_consequence_exact": true,
++        "aggregate_totals_exact": true,
++        "ready": true
++      },
++      {
++        "seed": 15104,
++        "condition": "sender-only-asymmetric",
++        "arm": "receiver-cut-equal-sender-transport",
++        "episode_shape_exact": true,
++        "checkpoint_shape_exact": true,
++        "pair_consequence_exact": true,
++        "aggregate_totals_exact": true,
++        "ready": true
++      },
++      {
++        "seed": 15104,
++        "condition": "sender-only-asymmetric",
++        "arm": "no-direct-communication-no-projection-cost",
++        "episode_shape_exact": true,
++        "checkpoint_shape_exact": true,
++        "pair_consequence_exact": true,
++        "aggregate_totals_exact": true,
++        "ready": true
++      },
++      {
++        "seed": 15105,
++        "condition": "receiver-current-visible",
++        "arm": "intact-communication",
++        "episode_shape_exact": true,
++        "checkpoint_shape_exact": true,
++        "pair_consequence_exact": true,
++        "aggregate_totals_exact": true,
++        "ready": true
++      },
++      {
++        "seed": 15105,
++        "condition": "receiver-current-visible",
++        "arm": "balanced-opposite-content-equal-cost",
++        "episode_shape_exact": true,
++        "checkpoint_shape_exact": true,
++        "pair_consequence_exact": true,
++        "aggregate_totals_exact": true,
++        "ready": true
++      },
++      {
++        "seed": 15105,
++        "condition": "receiver-current-visible",
++        "arm": "zero-content-equal-cost",
++        "episode_shape_exact": true,
++        "checkpoint_shape_exact": true,
++        "pair_consequence_exact": true,
++        "aggregate_totals_exact": true,
++        "ready": true
++      },
++      {
++        "seed": 15105,
++        "condition": "receiver-current-visible",
++        "arm": "transport-cut-equal-sender-cost",
++        "episode_shape_exact": true,
++        "checkpoint_shape_exact": true,
++        "pair_consequence_exact": true,
++        "aggregate_totals_exact": true,
++        "ready": true
++      },
++      {
++        "seed": 15105,
++        "condition": "receiver-current-visible",
++        "arm": "receiver-cut-equal-sender-transport",
++        "episode_shape_exact": true,
++        "checkpoint_shape_exact": true,
++        "pair_consequence_exact": true,
++        "aggregate_totals_exact": true,
++        "ready": true
++      },
++      {
++        "seed": 15105,
++        "condition": "receiver-current-visible",
++        "arm": "no-direct-communication-no-projection-cost",
++        "episode_shape_exact": true,
++        "checkpoint_shape_exact": true,
++        "pair_consequence_exact": true,
++        "aggregate_totals_exact": true,
++        "ready": true
++      },
++      {
++        "seed": 15105,
++        "condition": "sender-only-asymmetric",
++        "arm": "intact-communication",
++        "episode_shape_exact": true,
++        "checkpoint_shape_exact": true,
++        "pair_consequence_exact": true,
++        "aggregate_totals_exact": true,
++        "ready": true
++      },
++      {
++        "seed": 15105,
++        "condition": "sender-only-asymmetric",
++        "arm": "balanced-opposite-content-equal-cost",
++        "episode_shape_exact": true,
++        "checkpoint_shape_exact": true,
++        "pair_consequence_exact": true,
++        "aggregate_totals_exact": true,
++        "ready": true
++      },
++      {
++        "seed": 15105,
++        "condition": "sender-only-asymmetric",
++        "arm": "zero-content-equal-cost",
++        "episode_shape_exact": true,
++        "checkpoint_shape_exact": true,
++        "pair_consequence_exact": true,
++        "aggregate_totals_exact": true,
++        "ready": true
++      },
++      {
++        "seed": 15105,
++        "condition": "sender-only-asymmetric",
++        "arm": "transport-cut-equal-sender-cost",
++        "episode_shape_exact": true,
++        "checkpoint_shape_exact": true,
++        "pair_consequence_exact": true,
++        "aggregate_totals_exact": true,
++        "ready": true
++      },
++      {
++        "seed": 15105,
++        "condition": "sender-only-asymmetric",
++        "arm": "receiver-cut-equal-sender-transport",
++        "episode_shape_exact": true,
++        "checkpoint_shape_exact": true,
++        "pair_consequence_exact": true,
++        "aggregate_totals_exact": true,
++        "ready": true
++      },
++      {
++        "seed": 15105,
++        "condition": "sender-only-asymmetric",
++        "arm": "no-direct-communication-no-projection-cost",
++        "episode_shape_exact": true,
++        "checkpoint_shape_exact": true,
++        "pair_consequence_exact": true,
++        "aggregate_totals_exact": true,
++        "ready": true
++      },
++      {
++        "seed": 15106,
++        "condition": "receiver-current-visible",
++        "arm": "intact-communication",
++        "episode_shape_exact": true,
++        "checkpoint_shape_exact": true,
++        "pair_consequence_exact": true,
++        "aggregate_totals_exact": true,
++        "ready": true
++      },
++      {
++        "seed": 15106,
++        "condition": "receiver-current-visible",
++        "arm": "balanced-opposite-content-equal-cost",
++        "episode_shape_exact": true,
++        "checkpoint_shape_exact": true,
++        "pair_consequence_exact": true,
++        "aggregate_totals_exact": true,
++        "ready": true
++      },
++      {
++        "seed": 15106,
++        "condition": "receiver-current-visible",
++        "arm": "zero-content-equal-cost",
++        "episode_shape_exact": true,
++        "checkpoint_shape_exact": true,
++        "pair_consequence_exact": true,
++        "aggregate_totals_exact": true,
++        "ready": true
++      },
++      {
++        "seed": 15106,
++        "condition": "receiver-current-visible",
++        "arm": "transport-cut-equal-sender-cost",
++        "episode_shape_exact": true,
++        "checkpoint_shape_exact": true,
++        "pair_consequence_exact": true,
++        "aggregate_totals_exact": true,
++        "ready": true
++      },
++      {
++        "seed": 15106,
++        "condition": "receiver-current-visible",
++        "arm": "receiver-cut-equal-sender-transport",
++        "episode_shape_exact": true,
++        "checkpoint_shape_exact": true,
++        "pair_consequence_exact": true,
++        "aggregate_totals_exact": true,
++        "ready": true
++      },
++      {
++        "seed": 15106,
++        "condition": "receiver-current-visible",
++        "arm": "no-direct-communication-no-projection-cost",
++        "episode_shape_exact": true,
++        "checkpoint_shape_exact": true,
++        "pair_consequence_exact": true,
++        "aggregate_totals_exact": true,
++        "ready": true
++      },
++      {
++        "seed": 15106,
++        "condition": "sender-only-asymmetric",
++        "arm": "intact-communication",
++        "episode_shape_exact": true,
++        "checkpoint_shape_exact": true,
++        "pair_consequence_exact": true,
++        "aggregate_totals_exact": true,
++        "ready": true
++      },
++      {
++        "seed": 15106,
++        "condition": "sender-only-asymmetric",
++        "arm": "balanced-opposite-content-equal-cost",
++        "episode_shape_exact": true,
++        "checkpoint_shape_exact": true,
++        "pair_consequence_exact": true,
++        "aggregate_totals_exact": true,
++        "ready": true
++      },
++      {
++        "seed": 15106,
++        "condition": "sender-only-asymmetric",
++        "arm": "zero-content-equal-cost",
++        "episode_shape_exact": true,
++        "checkpoint_shape_exact": true,
++        "pair_consequence_exact": true,
++        "aggregate_totals_exact": true,
++        "ready": true
++      },
++      {
++        "seed": 15106,
++        "condition": "sender-only-asymmetric",
++        "arm": "transport-cut-equal-sender-cost",
++        "episode_shape_exact": true,
++        "checkpoint_shape_exact": true,
++        "pair_consequence_exact": true,
++        "aggregate_totals_exact": true,
++        "ready": true
++      },
++      {
++        "seed": 15106,
++        "condition": "sender-only-asymmetric",
++        "arm": "receiver-cut-equal-sender-transport",
++        "episode_shape_exact": true,
++        "checkpoint_shape_exact": true,
++        "pair_consequence_exact": true,
++        "aggregate_totals_exact": true,
++        "ready": true
++      },
++      {
++        "seed": 15106,
++        "condition": "sender-only-asymmetric",
++        "arm": "no-direct-communication-no-projection-cost",
++        "episode_shape_exact": true,
++        "checkpoint_shape_exact": true,
++        "pair_consequence_exact": true,
++        "aggregate_totals_exact": true,
++        "ready": true
++      }
++    ]
++  },
++  "validity_contract": {
++    "reactive_required_branch_count": 36,
++    "reactive_ready_branch_count": 36,
++    "reactive_T14_health_passed": true,
++    "asymmetric_required_branch_count": 36,
++    "asymmetric_ready_branch_count": 36,
++    "asymmetric_continuation_passed": true,
++    "reactive_checks": [
++      {
++        "seed": 15101,
++        "arm": "intact-communication",
++        "ready": true,
++        "checks": [
++          {
++            "tick": 121,
++            "alive_count_met": true,
++            "alive_fraction_met": true,
++            "birth_turnover_met": true,
++            "living_descendants_met": true,
++            "mean_generation_met": true,
++            "founder_fraction_met": true,
++            "ready": true
++          },
++          {
++            "tick": 241,
++            "alive_count_met": true,
++            "alive_fraction_met": true,
++            "birth_turnover_met": true,
++            "living_descendants_met": true,
++            "mean_generation_met": true,
++            "founder_fraction_met": true,
++            "ready": true
++          },
++          {
++            "tick": 361,
++            "alive_count_met": true,
++            "alive_fraction_met": true,
++            "birth_turnover_met": true,
++            "living_descendants_met": true,
++            "mean_generation_met": true,
++            "founder_fraction_met": true,
++            "ready": true
++          },
++          {
++            "tick": 481,
++            "alive_count_met": true,
++            "alive_fraction_met": true,
++            "birth_turnover_met": true,
++            "living_descendants_met": true,
++            "mean_generation_met": true,
++            "founder_fraction_met": true,
++            "ready": true
++          }
++        ]
++      },
++      {
++        "seed": 15101,
++        "arm": "balanced-opposite-content-equal-cost",
++        "ready": true,
++        "checks": [
++          {
++            "tick": 121,
++            "alive_count_met": true,
++            "alive_fraction_met": true,
++            "birth_turnover_met": true,
++            "living_descendants_met": true,
++            "mean_generation_met": true,
++            "founder_fraction_met": true,
++            "ready": true
++          },
++          {
++            "tick": 241,
++            "alive_count_met": true,
++            "alive_fraction_met": true,
++            "birth_turnover_met": true,
++            "living_descendants_met": true,
++            "mean_generation_met": true,
++            "founder_fraction_met": true,
++            "ready": true
++          },
++          {
++            "tick": 361,
++            "alive_count_met": true,
++            "alive_fraction_met": true,
++            "birth_turnover_met": true,
++            "living_descendants_met": true,
++            "mean_generation_met": true,
++            "founder_fraction_met": true,
++            "ready": true
++          },
++          {
++            "tick": 481,
++            "alive_count_met": true,
++            "alive_fraction_met": true,
++            "birth_turnover_met": true,
++            "living_descendants_met": true,
++            "mean_generation_met": true,
++            "founder_fraction_met": true,
++            "ready": true
++          }
++        ]
++      },
++      {
++        "seed": 15101,
++        "arm": "zero-content-equal-cost",
++        "ready": true,
++        "checks": [
++          {
++            "tick": 121,
++            "alive_count_met": true,
++            "alive_fraction_met": true,
++            "birth_turnover_met": true,
++            "living_descendants_met": true,
++            "mean_generation_met": true,
++            "founder_fraction_met": true,
++            "ready": true
++          },
++          {
++            "tick": 241,
++            "alive_count_met": true,
++            "alive_fraction_met": true,
++            "birth_turnover_met": true,
++            "living_descendants_met": true,
++            "mean_generation_met": true,
++            "founder_fraction_met": true,
++            "ready": true
++          },
++          {
++            "tick": 361,
++            "alive_count_met": true,
++            "alive_fraction_met": true,
++            "birth_turnover_met": true,
++            "living_descendants_met": true,
++            "mean_generation_met": true,
++            "founder_fraction_met": true,
++            "ready": true
++          },
++          {
++            "tick": 481,
++            "alive_count_met": true,
++            "alive_fraction_met": true,
++            "birth_turnover_met": true,
++            "living_descendants_met": true,
++            "mean_generation_met": true,
++            "founder_fraction_met": true,
++            "ready": true
++          }
++        ]
++      },
++      {
++        "seed": 15101,
++        "arm": "transport-cut-equal-sender-cost",
++        "ready": true,
++        "checks": [
++          {
++            "tick": 121,
++            "alive_count_met": true,
++            "alive_fraction_met": true,
++            "birth_turnover_met": true,
++            "living_descendants_met": true,
++            "mean_generation_met": true,
++            "founder_fraction_met": true,
++            "ready": true
++          },
++          {
++            "tick": 241,
++            "alive_count_met": true,
++            "alive_fraction_met": true,
++            "birth_turnover_met": true,
++            "living_descendants_met": true,
++            "mean_generation_met": true,
++            "founder_fraction_met": true,
++            "ready": true
++          },
++          {
++            "tick": 361,
++            "alive_count_met": true,
++            "alive_fraction_met": true,
++            "birth_turnover_met": true,
++            "living_descendants_met": true,
++            "mean_generation_met": true,
++            "founder_fraction_met": true,
++            "ready": true
++          },
++          {
++            "tick": 481,
++            "alive_count_met": true,
++            "alive_fraction_met": true,
++            "birth_turnover_met": true,
++            "living_descendants_met": true,
++            "mean_generation_met": true,
++            "founder_fraction_met": true,
++            "ready": true
++          }
++        ]
++      },
++      {
++        "seed": 15101,
++        "arm": "receiver-cut-equal-sender-transport",
++        "ready": true,
++        "checks": [
++          {
++            "tick": 121,
++            "alive_count_met": true,
++            "alive_fraction_met": true,
++            "birth_turnover_met": true,
++            "living_descendants_met": true,
++            "mean_generation_met": true,
++            "founder_fraction_met": true,
++            "ready": true
++          },
++          {
++            "tick": 241,
++            "alive_count_met": true,
++            "alive_fraction_met": true,
++            "birth_turnover_met": true,
++            "living_descendants_met": true,
++            "mean_generation_met": true,
++            "founder_fraction_met": true,
++            "ready": true
++          },
++          {
++            "tick": 361,
++            "alive_count_met": true,
++            "alive_fraction_met": true,
++            "birth_turnover_met": true,
++            "living_descendants_met": true,
++            "mean_generation_met": true,
++            "founder_fraction_met": true,
++            "ready": true
++          },
++          {
++            "tick": 481,
++            "alive_count_met": true,
++            "alive_fraction_met": true,
++            "birth_turnover_met": true,
++            "living_descendants_met": true,
++            "mean_generation_met": true,
++            "founder_fraction_met": true,
++            "ready": true
++          }
++        ]
++      },
++      {
++        "seed": 15101,
++        "arm": "no-direct-communication-no-projection-cost",
++        "ready": true,
++        "checks": [
++          {
++            "tick": 121,
++            "alive_count_met": true,
++            "alive_fraction_met": true,
++            "birth_turnover_met": true,
++            "living_descendants_met": true,
++            "mean_generation_met": true,
++            "founder_fraction_met": true,
++            "ready": true
++          },
++          {
++            "tick": 241,
++            "alive_count_met": true,
++            "alive_fraction_met": true,
++            "birth_turnover_met": true,
++            "living_descendants_met": true,
++            "mean_generation_met": true,
++            "founder_fraction_met": true,
++            "ready": true
++          },
++          {
++            "tick": 361,
++            "alive_count_met": true,
++            "alive_fraction_met": true,
++            "birth_turnover_met": true,
++            "living_descendants_met": true,
++            "mean_generation_met": true,
++            "founder_fraction_met": true,
++            "ready": true
++          },
++          {
++            "tick": 481,
++            "alive_count_met": true,
++            "alive_fraction_met": true,
++            "birth_turnover_met": true,
++            "living_descendants_met": true,
++            "mean_generation_met": true,
++            "founder_fraction_met": true,
++            "ready": true
++          }
++        ]
++      },
++      {
++        "seed": 15102,
++        "arm": "intact-communication",
++        "ready": true,
++        "checks": [
++          {
++            "tick": 121,
++            "alive_count_met": true,
++            "alive_fraction_met": true,
++            "birth_turnover_met": true,
++            "living_descendants_met": true,
++            "mean_generation_met": true,
++            "founder_fraction_met": true,
++            "ready": true
++          },
++          {
++            "tick": 241,
++            "alive_count_met": true,
++            "alive_fraction_met": true,
++            "birth_turnover_met": true,
++            "living_descendants_met": true,
++            "mean_generation_met": true,
++            "founder_fraction_met": true,
++            "ready": true
++          },
++          {
++            "tick": 361,
++            "alive_count_met": true,
++            "alive_fraction_met": true,
++            "birth_turnover_met": true,
++            "living_descendants_met": true,
++            "mean_generation_met": true,
++            "founder_fraction_met": true,
++            "ready": true
++          },
++          {
++            "tick": 481,
++            "alive_count_met": true,
++            "alive_fraction_met": true,
++            "birth_turnover_met": true,
++            "living_descendants_met": true,
++            "mean_generation_met": true,
++            "founder_fraction_met": true,
++            "ready": true
++          }
++        ]
++      },
++      {
++        "seed": 15102,
++        "arm": "balanced-opposite-content-equal-cost",
++        "ready": true,
++        "checks": [
++          {
++            "tick": 121,
++            "alive_count_met": true,
++            "alive_fraction_met": true,
++            "birth_turnover_met": true,
++            "living_descendants_met": true,
++            "mean_generation_met": true,
++            "founder_fraction_met": true,
++            "ready": true
++          },
++          {
++            "tick": 241,
++            "alive_count_met": true,
++            "alive_fraction_met": true,
++            "birth_turnover_met": true,
++            "living_descendants_met": true,
++            "mean_generation_met": true,
++            "founder_fraction_met": true,
++            "ready": true
++          },
++          {
++            "tick": 361,
++            "alive_count_met": true,
++            "alive_fraction_met": true,
++            "birth_turnover_met": true,
++            "living_descendants_met": true,
++            "mean_generation_met": true,
++            "founder_fraction_met": true,
++            "ready": true
++          },
++          {
++            "tick": 481,
++            "alive_count_met": true,
++            "alive_fraction_met": true,
++            "birth_turnover_met": true,
++            "living_descendants_met": true,
++            "mean_generation_met": true,
++            "founder_fraction_met": true,
++            "ready": true
++          }
++        ]
++      },
++      {
++        "seed": 15102,
++        "arm": "zero-content-equal-cost",
++        "ready": true,
++        "checks": [
++          {
++            "tick": 121,
++            "alive_count_met": true,
++            "alive_fraction_met": true,
++            "birth_turnover_met": true,
++            "living_descendants_met": true,
++            "mean_generation_met": true,
++            "founder_fraction_met": true,
++            "ready": true
++          },
++          {
++            "tick": 241,
++            "alive_count_met": true,
++            "alive_fraction_met": true,
++            "birth_turnover_met": true,
++            "living_descendants_met": true,
++            "mean_generation_met": true,
++            "founder_fraction_met": true,
++            "ready": true
++          },
++          {
++            "tick": 361,
++            "alive_count_met": true,
++            "alive_fraction_met": true,
++            "birth_turnover_met": true,
++            "living_descendants_met": true,
++            "mean_generation_met": true,
++            "founder_fraction_met": true,
++            "ready": true
++          },
++          {
++            "tick": 481,
++            "alive_count_met": true,
++            "alive_fraction_met": true,
++            "birth_turnover_met": true,
++            "living_descendants_met": true,
++            "mean_generation_met": true,
++            "founder_fraction_met": true,
++            "ready": true
++          }
++        ]
++      },
++      {
++        "seed": 15102,
++        "arm": "transport-cut-equal-sender-cost",
++        "ready": true,
++        "checks": [
++          {
++            "tick": 121,
++            "alive_count_met": true,
++            "alive_fraction_met": true,
++            "birth_turnover_met": true,
++            "living_descendants_met": true,
++            "mean_generation_met": true,
++            "founder_fraction_met": true,
++            "ready": true
++          },
++          {
++            "tick": 241,
++            "alive_count_met": true,
++            "alive_fraction_met": true,
++            "birth_turnover_met": true,
++            "living_descendants_met": true,
++            "mean_generation_met": true,
++            "founder_fraction_met": true,
++            "ready": true
++          },
++          {
++            "tick": 361,
++            "alive_count_met": true,
++            "alive_fraction_met": true,
++            "birth_turnover_met": true,
++            "living_descendants_met": true,
++            "mean_generation_met": true,
++            "founder_fraction_met": true,
++            "ready": true
++          },
++          {
++            "tick": 481,
++            "alive_count_met": true,
++            "alive_fraction_met": true,
++            "birth_turnover_met": true,
++            "living_descendants_met": true,
++            "mean_generation_met": true,
++            "founder_fraction_met": true,
++            "ready": true
++          }
++        ]
++      },
++      {
++        "seed": 15102,
++        "arm": "receiver-cut-equal-sender-transport",
++        "ready": true,
++        "checks": [
++          {
++            "tick": 121,
++            "alive_count_met": true,
++            "alive_fraction_met": true,
++            "birth_turnover_met": true,
++            "living_descendants_met": true,
++            "mean_generation_met": true,
++            "founder_fraction_met": true,
++            "ready": true
++          },
++          {
++            "tick": 241,
++            "alive_count_met": true,
++            "alive_fraction_met": true,
++            "birth_turnover_met": true,
++            "living_descendants_met": true,
++            "mean_generation_met": true,
++            "founder_fraction_met": true,
++            "ready": true
++          },
++          {
++            "tick": 361,
++            "alive_count_met": true,
++            "alive_fraction_met": true,
++            "birth_turnover_met": true,
++            "living_descendants_met": true,
++            "mean_generation_met": true,
++            "founder_fraction_met": true,
++            "ready": true
++          },
++          {
++            "tick": 481,
++            "alive_count_met": true,
++            "alive_fraction_met": true,
++            "birth_turnover_met": true,
++            "living_descendants_met": true,
++            "mean_generation_met": true,
++            "founder_fraction_met": true,
++            "ready": true
++          }
++        ]
++      },
++      {
++        "seed": 15102,
++        "arm": "no-direct-communication-no-projection-cost",
++        "ready": true,
++        "checks": [
++          {
++            "tick": 121,
++            "alive_count_met": true,
++            "alive_fraction_met": true,
++            "birth_turnover_met": true,
++            "living_descendants_met": true,
++            "mean_generation_met": true,
++            "founder_fraction_met": true,
++            "ready": true
++          },
++          {
++            "tick": 241,
++            "alive_count_met": true,
++            "alive_fraction_met": true,
++            "birth_turnover_met": true,
++            "living_descendants_met": true,
++            "mean_generation_met": true,
++            "founder_fraction_met": true,
++            "ready": true
++          },
++          {
++            "tick": 361,
++            "alive_count_met": true,
++            "alive_fraction_met": true,
++            "birth_turnover_met": true,
++            "living_descendants_met": true,
++            "mean_generation_met": true,
++            "founder_fraction_met": true,
++            "ready": true
++          },
++          {
++            "tick": 481,
++            "alive_count_met": true,
++            "alive_fraction_met": true,
++            "birth_turnover_met": true,
++            "living_descendants_met": true,
++            "mean_generation_met": true,
++            "founder_fraction_met": true,
++            "ready": true
++          }
++        ]
++      },
++      {
++        "seed": 15103,
++        "arm": "intact-communication",
++        "ready": true,
++        "checks": [
++          {
++            "tick": 121,
++            "alive_count_met": true,
++            "alive_fraction_met": true,
++            "birth_turnover_met": true,
++            "living_descendants_met": true,
++            "mean_generation_met": true,
++            "founder_fraction_met": true,
++            "ready": true
++          },
++          {
++            "tick": 241,
++            "alive_count_met": true,
++            "alive_fraction_met": true,
++            "birth_turnover_met": true,
++            "living_descendants_met": true,
++            "mean_generation_met": true,
++            "founder_fraction_met": true,
++            "ready": true
++          },
++          {
++            "tick": 361,
++            "alive_count_met": true,
++            "alive_fraction_met": true,
++            "birth_turnover_met": true,
++            "living_descendants_met": true,
++            "mean_generation_met": true,
++            "founder_fraction_met": true,
++            "ready": true
++          },
++          {
++            "tick": 481,
++            "alive_count_met": true,
++            "alive_fraction_met": true,
++            "birth_turnover_met": true,
++            "living_descendants_met": true,
++            "mean_generation_met": true,
++            "founder_fraction_met": true,
++            "ready": true
++          }
++        ]
++      },
++      {
++        "seed": 15103,
++        "arm": "balanced-opposite-content-equal-cost",
++        "ready": true,
++        "checks": [
++          {
++            "tick": 121,
++            "alive_count_met": true,
++            "alive_fraction_met": true,
++            "birth_turnover_met": true,
++            "living_descendants_met": true,
++            "mean_generation_met": true,
++            "founder_fraction_met": true,
++            "ready": true
++          },
++          {
++            "tick": 241,
++            "alive_count_met": true,
++            "alive_fraction_met": true,
++            "birth_turnover_met": true,
++            "living_descendants_met": true,
++            "mean_generation_met": true,
++            "founder_fraction_met": true,
++            "ready": true
++          },
++          {
++            "tick": 361,
++            "alive_count_met": true,
++            "alive_fraction_met": true,
++            "birth_turnover_met": true,
++            "living_descendants_met": true,
++            "mean_generation_met": true,
++            "founder_fraction_met": true,
++            "ready": true
++          },
++          {
++            "tick": 481,
++            "alive_count_met": true,
++            "alive_fraction_met": true,
++            "birth_turnover_met": true,
++            "living_descendants_met": true,
++            "mean_generation_met": true,
++            "founder_fraction_met": true,
++            "ready": true
++          }
++        ]
++      },
++      {
++        "seed": 15103,
++        "arm": "zero-content-equal-cost",
++        "ready": true,
++        "checks": [
++          {
++            "tick": 121,
++            "alive_count_met": true,
++            "alive_fraction_met": true,
++            "birth_turnover_met": true,
++            "living_descendants_met": true,
++            "mean_generation_met": true,
++            "founder_fraction_met": true,
++            "ready": true
++          },
++          {
++            "tick": 241,
++            "alive_count_met": true,
++            "alive_fraction_met": true,
++            "birth_turnover_met": true,
++            "living_descendants_met": true,
++            "mean_generation_met": true,
++            "founder_fraction_met": true,
++            "ready": true
++          },
++          {
++            "tick": 361,
++            "alive_count_met": true,
++            "alive_fraction_met": true,
++            "birth_turnover_met": true,
++            "living_descendants_met": true,
++            "mean_generation_met": true,
++            "founder_fraction_met": true,
++            "ready": true
++          },
++          {
++            "tick": 481,
++            "alive_count_met": true,
++            "alive_fraction_met": true,
++            "birth_turnover_met": true,
++            "living_descendants_met": true,
++            "mean_generation_met": true,
++            "founder_fraction_met": true,
++            "ready": true
++          }
++        ]
++      },
++      {
++        "seed": 15103,
++        "arm": "transport-cut-equal-sender-cost",
++        "ready": true,
++        "checks": [
++          {
++            "tick": 121,
++            "alive_count_met": true,
++            "alive_fraction_met": true,
++            "birth_turnover_met": true,
++            "living_descendants_met": true,
++            "mean_generation_met": true,
++            "founder_fraction_met": true,
++            "ready": true
++          },
++          {
++            "tick": 241,
++            "alive_count_met": true,
++            "alive_fraction_met": true,
++            "birth_turnover_met": true,
++            "living_descendants_met": true,
++            "mean_generation_met": true,
++            "founder_fraction_met": true,
++            "ready": true
++          },
++          {
++            "tick": 361,
++            "alive_count_met": true,
++            "alive_fraction_met": true,
++            "birth_turnover_met": true,
++            "living_descendants_met": true,
++            "mean_generation_met": true,
++            "founder_fraction_met": true,
++            "ready": true
++          },
++          {
++            "tick": 481,
++            "alive_count_met": true,
++            "alive_fraction_met": true,
++            "birth_turnover_met": true,
++            "living_descendants_met": true,
++            "mean_generation_met": true,
++            "founder_fraction_met": true,
++            "ready": true
++          }
++        ]
++      },
++      {
++        "seed": 15103,
++        "arm": "receiver-cut-equal-sender-transport",
++        "ready": true,
++        "checks": [
++          {
++            "tick": 121,
++            "alive_count_met": true,
++            "alive_fraction_met": true,
++            "birth_turnover_met": true,
++            "living_descendants_met": true,
++            "mean_generation_met": true,
++            "founder_fraction_met": true,
++            "ready": true
++          },
++          {
++            "tick": 241,
++            "alive_count_met": true,
++            "alive_fraction_met": true,
++            "birth_turnover_met": true,
++            "living_descendants_met": true,
++            "mean_generation_met": true,
++            "founder_fraction_met": true,
++            "ready": true
++          },
++          {
++            "tick": 361,
++            "alive_count_met": true,
++            "alive_fraction_met": true,
++            "birth_turnover_met": true,
++            "living_descendants_met": true,
++            "mean_generation_met": true,
++            "founder_fraction_met": true,
++            "ready": true
++          },
++          {
++            "tick": 481,
++            "alive_count_met": true,
++            "alive_fraction_met": true,
++            "birth_turnover_met": true,
++            "living_descendants_met": true,
++            "mean_generation_met": true,
++            "founder_fraction_met": true,
++            "ready": true
++          }
++        ]
++      },
++      {
++        "seed": 15103,
++        "arm": "no-direct-communication-no-projection-cost",
++        "ready": true,
++        "checks": [
++          {
++            "tick": 121,
++            "alive_count_met": true,
++            "alive_fraction_met": true,
++            "birth_turnover_met": true,
++            "living_descendants_met": true,
++            "mean_generation_met": true,
++            "founder_fraction_met": true,
++            "ready": true
++          },
++          {
++            "tick": 241,
++            "alive_count_met": true,
++            "alive_fraction_met": true,
++            "birth_turnover_met": true,
++            "living_descendants_met": true,
++            "mean_generation_met": true,
++            "founder_fraction_met": true,
++            "ready": true
++          },
++          {
++            "tick": 361,
++            "alive_count_met": true,
++            "alive_fraction_met": true,
++            "birth_turnover_met": true,
++            "living_descendants_met": true,
++            "mean_generation_met": true,
++            "founder_fraction_met": true,
++            "ready": true
++          },
++          {
++            "tick": 481,
++            "alive_count_met": true,
++            "alive_fraction_met": true,
++            "birth_turnover_met": true,
++            "living_descendants_met": true,
++            "mean_generation_met": true,
++            "founder_fraction_met": true,
++            "ready": true
++          }
++        ]
++      },
++      {
++        "seed": 15104,
++        "arm": "intact-communication",
++        "ready": true,
++        "checks": [
++          {
++            "tick": 121,
++            "alive_count_met": true,
++            "alive_fraction_met": true,
++            "birth_turnover_met": true,
++            "living_descendants_met": true,
++            "mean_generation_met": true,
++            "founder_fraction_met": true,
++            "ready": true
++          },
++          {
++            "tick": 241,
++            "alive_count_met": true,
++            "alive_fraction_met": true,
++            "birth_turnover_met": true,
++            "living_descendants_met": true,
++            "mean_generation_met": true,
++            "founder_fraction_met": true,
++            "ready": true
++          },
++          {
++            "tick": 361,
++            "alive_count_met": true,
++            "alive_fraction_met": true,
++            "birth_turnover_met": true,
++            "living_descendants_met": true,
++            "mean_generation_met": true,
++            "founder_fraction_met": true,
++            "ready": true
++          },
++          {
++            "tick": 481,
++            "alive_count_met": true,
++            "alive_fraction_met": true,
++            "birth_turnover_met": true,
++            "living_descendants_met": true,
++            "mean_generation_met": true,
++            "founder_fraction_met": true,
++            "ready": true
++          }
++        ]
++      },
++      {
++        "seed": 15104,
++        "arm": "balanced-opposite-content-equal-cost",
++        "ready": true,
++        "checks": [
++          {
++            "tick": 121,
++            "alive_count_met": true,
++            "alive_fraction_met": true,
++            "birth_turnover_met": true,
++            "living_descendants_met": true,
++            "mean_generation_met": true,
++            "founder_fraction_met": true,
++            "ready": true
++          },
++          {
++            "tick": 241,
++            "alive_count_met": true,
++            "alive_fraction_met": true,
++            "birth_turnover_met": true,
++            "living_descendants_met": true,
++            "mean_generation_met": true,
++            "founder_fraction_met": true,
++            "ready": true
++          },
++          {
++            "tick": 361,
++            "alive_count_met": true,
++            "alive_fraction_met": true,
++            "birth_turnover_met": true,
++            "living_descendants_met": true,
++            "mean_generation_met": true,
++            "founder_fraction_met": true,
++            "ready": true
++          },
++          {
++            "tick": 481,
++            "alive_count_met": true,
++            "alive_fraction_met": true,
++            "birth_turnover_met": true,
++            "living_descendants_met": true,
++            "mean_generation_met": true,
++            "founder_fraction_met": true,
++            "ready": true
++          }
++        ]
++      },
++      {
++        "seed": 15104,
++        "arm": "zero-content-equal-cost",
++        "ready": true,
++        "checks": [
++          {
++            "tick": 121,
++            "alive_count_met": true,
++            "alive_fraction_met": true,
++            "birth_turnover_met": true,
++            "living_descendants_met": true,
++            "mean_generation_met": true,
++            "founder_fraction_met": true,
++            "ready": true
++          },
++          {
++            "tick": 241,
++            "alive_count_met": true,
++            "alive_fraction_met": true,
++            "birth_turnover_met": true,
++            "living_descendants_met": true,
++            "mean_generation_met": true,
++            "founder_fraction_met": true,
++            "ready": true
++          },
++          {
++            "tick": 361,
++            "alive_count_met": true,
++            "alive_fraction_met": true,
++            "birth_turnover_met": true,
++            "living_descendants_met": true,
++            "mean_generation_met": true,
++            "founder_fraction_met": true,
++            "ready": true
++          },
++          {
++            "tick": 481,
++            "alive_count_met": true,
++            "alive_fraction_met": true,
++            "birth_turnover_met": true,
++            "living_descendants_met": true,
++            "mean_generation_met": true,
++            "founder_fraction_met": true,
++            "ready": true
++          }
++        ]
++      },
++      {
++        "seed": 15104,
++        "arm": "transport-cut-equal-sender-cost",
++        "ready": true,
++        "checks": [
++          {
++            "tick": 121,
++            "alive_count_met": true,
++            "alive_fraction_met": true,
++            "birth_turnover_met": true,
++            "living_descendants_met": true,
++            "mean_generation_met": true,
++            "founder_fraction_met": true,
++            "ready": true
++          },
++          {
++            "tick": 241,
++            "alive_count_met": true,
++            "alive_fraction_met": true,
++            "birth_turnover_met": true,
++            "living_descendants_met": true,
++            "mean_generation_met": true,
++            "founder_fraction_met": true,
++            "ready": true
++          },
++          {
++            "tick": 361,
++            "alive_count_met": true,
++            "alive_fraction_met": true,
++            "birth_turnover_met": true,
++            "living_descendants_met": true,
++            "mean_generation_met": true,
++            "founder_fraction_met": true,
++            "ready": true
++          },
++          {
++            "tick": 481,
++            "alive_count_met": true,
++            "alive_fraction_met": true,
++            "birth_turnover_met": true,
++            "living_descendants_met": true,
++            "mean_generation_met": true,
++            "founder_fraction_met": true,
++            "ready": true
++          }
++        ]
++      },
++      {
++        "seed": 15104,
++        "arm": "receiver-cut-equal-sender-transport",
++        "ready": true,
++        "checks": [
++          {
++            "tick": 121,
++            "alive_count_met": true,
++            "alive_fraction_met": true,
++            "birth_turnover_met": true,
++            "living_descendants_met": true,
++            "mean_generation_met": true,
++            "founder_fraction_met": true,
++            "ready": true
++          },
++          {
++            "tick": 241,
++            "alive_count_met": true,
++            "alive_fraction_met": true,
++            "birth_turnover_met": true,
++            "living_descendants_met": true,
++            "mean_generation_met": true,
++            "founder_fraction_met": true,
++            "ready": true
++          },
++          {
++            "tick": 361,
++            "alive_count_met": true,
++            "alive_fraction_met": true,
++            "birth_turnover_met": true,
++            "living_descendants_met": true,
++            "mean_generation_met": true,
++            "founder_fraction_met": true,
++            "ready": true
++          },
++          {
++            "tick": 481,
++            "alive_count_met": true,
++            "alive_fraction_met": true,
++            "birth_turnover_met": true,
++            "living_descendants_met": true,
++            "mean_generation_met": true,
++            "founder_fraction_met": true,
++            "ready": true
++          }
++        ]
++      },
++      {
++        "seed": 15104,
++        "arm": "no-direct-communication-no-projection-cost",
++        "ready": true,
++        "checks": [
++          {
++            "tick": 121,
++            "alive_count_met": true,
++            "alive_fraction_met": true,
++            "birth_turnover_met": true,
++            "living_descendants_met": true,
++            "mean_generation_met": true,
++            "founder_fraction_met": true,
++            "ready": true
++          },
++          {
++            "tick": 241,
++            "alive_count_met": true,
++            "alive_fraction_met": true,
++            "birth_turnover_met": true,
++            "living_descendants_met": true,
++            "mean_generation_met": true,
++            "founder_fraction_met": true,
++            "ready": true
++          },
++          {
++            "tick": 361,
++            "alive_count_met": true,
++            "alive_fraction_met": true,
++            "birth_turnover_met": true,
++            "living_descendants_met": true,
++            "mean_generation_met": true,
++            "founder_fraction_met": true,
++            "ready": true
++          },
++          {
++            "tick": 481,
++            "alive_count_met": true,
++            "alive_fraction_met": true,
++            "birth_turnover_met": true,
++            "living_descendants_met": true,
++            "mean_generation_met": true,
++            "founder_fraction_met": true,
++            "ready": true
++          }
++        ]
++      },
++      {
++        "seed": 15105,
++        "arm": "intact-communication",
++        "ready": true,
++        "checks": [
++          {
++            "tick": 121,
++            "alive_count_met": true,
++            "alive_fraction_met": true,
++            "birth_turnover_met": true,
++            "living_descendants_met": true,
++            "mean_generation_met": true,
++            "founder_fraction_met": true,
++            "ready": true
++          },
++          {
++            "tick": 241,
++            "alive_count_met": true,
++            "alive_fraction_met": true,
++            "birth_turnover_met": true,
++            "living_descendants_met": true,
++            "mean_generation_met": true,
++            "founder_fraction_met": true,
++            "ready": true
++          },
++          {
++            "tick": 361,
++            "alive_count_met": true,
++            "alive_fraction_met": true,
++            "birth_turnover_met": true,
++            "living_descendants_met": true,
++            "mean_generation_met": true,
++            "founder_fraction_met": true,
++            "ready": true
++          },
++          {
++            "tick": 481,
++            "alive_count_met": true,
++            "alive_fraction_met": true,
++            "birth_turnover_met": true,
++            "living_descendants_met": true,
++            "mean_generation_met": true,
++            "founder_fraction_met": true,
++            "ready": true
++          }
++        ]
++      },
++      {
++        "seed": 15105,
++        "arm": "balanced-opposite-content-equal-cost",
++        "ready": true,
++        "checks": [
++          {
++            "tick": 121,
++            "alive_count_met": true,
++            "alive_fraction_met": true,
++            "birth_turnover_met": true,
++            "living_descendants_met": true,
++            "mean_generation_met": true,
++            "founder_fraction_met": true,
++            "ready": true
++          },
++          {
++            "tick": 241,
++            "alive_count_met": true,
++            "alive_fraction_met": true,
++            "birth_turnover_met": true,
++            "living_descendants_met": true,
++            "mean_generation_met": true,
++            "founder_fraction_met": true,
++            "ready": true
++          },
++          {
++            "tick": 361,
++            "alive_count_met": true,
++            "alive_fraction_met": true,
++            "birth_turnover_met": true,
++            "living_descendants_met": true,
++            "mean_generation_met": true,
++            "founder_fraction_met": true,
++            "ready": true
++          },
++          {
++            "tick": 481,
++            "alive_count_met": true,
++            "alive_fraction_met": true,
++            "birth_turnover_met": true,
++            "living_descendants_met": true,
++            "mean_generation_met": true,
++            "founder_fraction_met": true,
++            "ready": true
++          }
++        ]
++      },
++      {
++        "seed": 15105,
++        "arm": "zero-content-equal-cost",
++        "ready": true,
++        "checks": [
++          {
++            "tick": 121,
++            "alive_count_met": true,
++            "alive_fraction_met": true,
++            "birth_turnover_met": true,
++            "living_descendants_met": true,
++            "mean_generation_met": true,
++            "founder_fraction_met": true,
++            "ready": true
++          },
++          {
++            "tick": 241,
++            "alive_count_met": true,
++            "alive_fraction_met": true,
++            "birth_turnover_met": true,
++            "living_descendants_met": true,
++            "mean_generation_met": true,
++            "founder_fraction_met": true,
++            "ready": true
++          },
++          {
++            "tick": 361,
++            "alive_count_met": true,
++            "alive_fraction_met": true,
++            "birth_turnover_met": true,
++            "living_descendants_met": true,
++            "mean_generation_met": true,
++            "founder_fraction_met": true,
++            "ready": true
++          },
++          {
++            "tick": 481,
++            "alive_count_met": true,
++            "alive_fraction_met": true,
++            "birth_turnover_met": true,
++            "living_descendants_met": true,
++            "mean_generation_met": true,
++            "founder_fraction_met": true,
++            "ready": true
++          }
++        ]
++      },
++      {
++        "seed": 15105,
++        "arm": "transport-cut-equal-sender-cost",
++        "ready": true,
++        "checks": [
++          {
++            "tick": 121,
++            "alive_count_met": true,
++            "alive_fraction_met": true,
++            "birth_turnover_met": true,
++            "living_descendants_met": true,
++            "mean_generation_met": true,
++            "founder_fraction_met": true,
++            "ready": true
++          },
++          {
++            "tick": 241,
++            "alive_count_met": true,
++            "alive_fraction_met": true,
++            "birth_turnover_met": true,
++            "living_descendants_met": true,
++            "mean_generation_met": true,
++            "founder_fraction_met": true,
++            "ready": true
++          },
++          {
++            "tick": 361,
++            "alive_count_met": true,
++            "alive_fraction_met": true,
++            "birth_turnover_met": true,
++            "living_descendants_met": true,
++            "mean_generation_met": true,
++            "founder_fraction_met": true,
++            "ready": true
++          },
++          {
++            "tick": 481,
++            "alive_count_met": true,
++            "alive_fraction_met": true,
++            "birth_turnover_met": true,
++            "living_descendants_met": true,
++            "mean_generation_met": true,
++            "founder_fraction_met": true,
++            "ready": true
++          }
++        ]
++      },
++      {
++        "seed": 15105,
++        "arm": "receiver-cut-equal-sender-transport",
++        "ready": true,
++        "checks": [
++          {
++            "tick": 121,
++            "alive_count_met": true,
++            "alive_fraction_met": true,
++            "birth_turnover_met": true,
++            "living_descendants_met": true,
++            "mean_generation_met": true,
++            "founder_fraction_met": true,
++            "ready": true
++          },
++          {
++            "tick": 241,
++            "alive_count_met": true,
++            "alive_fraction_met": true,
++            "birth_turnover_met": true,
++            "living_descendants_met": true,
++            "mean_generation_met": true,
++            "founder_fraction_met": true,
++            "ready": true
++          },
++          {
++            "tick": 361,
++            "alive_count_met": true,
++            "alive_fraction_met": true,
++            "birth_turnover_met": true,
++            "living_descendants_met": true,
++            "mean_generation_met": true,
++            "founder_fraction_met": true,
++            "ready": true
++          },
++          {
++            "tick": 481,
++            "alive_count_met": true,
++            "alive_fraction_met": true,
++            "birth_turnover_met": true,
++            "living_descendants_met": true,
++            "mean_generation_met": true,
++            "founder_fraction_met": true,
++            "ready": true
++          }
++        ]
++      },
++      {
++        "seed": 15105,
++        "arm": "no-direct-communication-no-projection-cost",
++        "ready": true,
++        "checks": [
++          {
++            "tick": 121,
++            "alive_count_met": true,
++            "alive_fraction_met": true,
++            "birth_turnover_met": true,
++            "living_descendants_met": true,
++            "mean_generation_met": true,
++            "founder_fraction_met": true,
++            "ready": true
++          },
++          {
++            "tick": 241,
++            "alive_count_met": true,
++            "alive_fraction_met": true,
++            "birth_turnover_met": true,
++            "living_descendants_met": true,
++            "mean_generation_met": true,
++            "founder_fraction_met": true,
++            "ready": true
++          },
++          {
++            "tick": 361,
++            "alive_count_met": true,
++            "alive_fraction_met": true,
++            "birth_turnover_met": true,
++            "living_descendants_met": true,
++            "mean_generation_met": true,
++            "founder_fraction_met": true,
++            "ready": true
++          },
++          {
++            "tick": 481,
++            "alive_count_met": true,
++            "alive_fraction_met": true,
++            "birth_turnover_met": true,
++            "living_descendants_met": true,
++            "mean_generation_met": true,
++            "founder_fraction_met": true,
++            "ready": true
++          }
++        ]
++      },
++      {
++        "seed": 15106,
++        "arm": "intact-communication",
++        "ready": true,
++        "checks": [
++          {
++            "tick": 121,
++            "alive_count_met": true,
++            "alive_fraction_met": true,
++            "birth_turnover_met": true,
++            "living_descendants_met": true,
++            "mean_generation_met": true,
++            "founder_fraction_met": true,
++            "ready": true
++          },
++          {
++            "tick": 241,
++            "alive_count_met": true,
++            "alive_fraction_met": true,
++            "birth_turnover_met": true,
++            "living_descendants_met": true,
++            "mean_generation_met": true,
++            "founder_fraction_met": true,
++            "ready": true
++          },
++          {
++            "tick": 361,
++            "alive_count_met": true,
++            "alive_fraction_met": true,
++            "birth_turnover_met": true,
++            "living_descendants_met": true,
++            "mean_generation_met": true,
++            "founder_fraction_met": true,
++            "ready": true
++          },
++          {
++            "tick": 481,
++            "alive_count_met": true,
++            "alive_fraction_met": true,
++            "birth_turnover_met": true,
++            "living_descendants_met": true,
++            "mean_generation_met": true,
++            "founder_fraction_met": true,
++            "ready": true
++          }
++        ]
++      },
++      {
++        "seed": 15106,
++        "arm": "balanced-opposite-content-equal-cost",
++        "ready": true,
++        "checks": [
++          {
++            "tick": 121,
++            "alive_count_met": true,
++            "alive_fraction_met": true,
++            "birth_turnover_met": true,
++            "living_descendants_met": true,
++            "mean_generation_met": true,
++            "founder_fraction_met": true,
++            "ready": true
++          },
++          {
++            "tick": 241,
++            "alive_count_met": true,
++            "alive_fraction_met": true,
++            "birth_turnover_met": true,
++            "living_descendants_met": true,
++            "mean_generation_met": true,
++            "founder_fraction_met": true,
++            "ready": true
++          },
++          {
++            "tick": 361,
++            "alive_count_met": true,
++            "alive_fraction_met": true,
++            "birth_turnover_met": true,
++            "living_descendants_met": true,
++            "mean_generation_met": true,
++            "founder_fraction_met": true,
++            "ready": true
++          },
++          {
++            "tick": 481,
++            "alive_count_met": true,
++            "alive_fraction_met": true,
++            "birth_turnover_met": true,
++            "living_descendants_met": true,
++            "mean_generation_met": true,
++            "founder_fraction_met": true,
++            "ready": true
++          }
++        ]
++      },
++      {
++        "seed": 15106,
++        "arm": "zero-content-equal-cost",
++        "ready": true,
++        "checks": [
++          {
++            "tick": 121,
++            "alive_count_met": true,
++            "alive_fraction_met": true,
++            "birth_turnover_met": true,
++            "living_descendants_met": true,
++            "mean_generation_met": true,
++            "founder_fraction_met": true,
++            "ready": true
++          },
++          {
++            "tick": 241,
++            "alive_count_met": true,
++            "alive_fraction_met": true,
++            "birth_turnover_met": true,
++            "living_descendants_met": true,
++            "mean_generation_met": true,
++            "founder_fraction_met": true,
++            "ready": true
++          },
++          {
++            "tick": 361,
++            "alive_count_met": true,
++            "alive_fraction_met": true,
++            "birth_turnover_met": true,
++            "living_descendants_met": true,
++            "mean_generation_met": true,
++            "founder_fraction_met": true,
++            "ready": true
++          },
++          {
++            "tick": 481,
++            "alive_count_met": true,
++            "alive_fraction_met": true,
++            "birth_turnover_met": true,
++            "living_descendants_met": true,
++            "mean_generation_met": true,
++            "founder_fraction_met": true,
++            "ready": true
++          }
++        ]
++      },
++      {
++        "seed": 15106,
++        "arm": "transport-cut-equal-sender-cost",
++        "ready": true,
++        "checks": [
++          {
++            "tick": 121,
++            "alive_count_met": true,
++            "alive_fraction_met": true,
++            "birth_turnover_met": true,
++            "living_descendants_met": true,
++            "mean_generation_met": true,
++            "founder_fraction_met": true,
++            "ready": true
++          },
++          {
++            "tick": 241,
++            "alive_count_met": true,
++            "alive_fraction_met": true,
++            "birth_turnover_met": true,
++            "living_descendants_met": true,
++            "mean_generation_met": true,
++            "founder_fraction_met": true,
++            "ready": true
++          },
++          {
++            "tick": 361,
++            "alive_count_met": true,
++            "alive_fraction_met": true,
++            "birth_turnover_met": true,
++            "living_descendants_met": true,
++            "mean_generation_met": true,
++            "founder_fraction_met": true,
++            "ready": true
++          },
++          {
++            "tick": 481,
++            "alive_count_met": true,
++            "alive_fraction_met": true,
++            "birth_turnover_met": true,
++            "living_descendants_met": true,
++            "mean_generation_met": true,
++            "founder_fraction_met": true,
++            "ready": true
++          }
++        ]
++      },
++      {
++        "seed": 15106,
++        "arm": "receiver-cut-equal-sender-transport",
++        "ready": true,
++        "checks": [
++          {
++            "tick": 121,
++            "alive_count_met": true,
++            "alive_fraction_met": true,
++            "birth_turnover_met": true,
++            "living_descendants_met": true,
++            "mean_generation_met": true,
++            "founder_fraction_met": true,
++            "ready": true
++          },
++          {
++            "tick": 241,
++            "alive_count_met": true,
++            "alive_fraction_met": true,
++            "birth_turnover_met": true,
++            "living_descendants_met": true,
++            "mean_generation_met": true,
++            "founder_fraction_met": true,
++            "ready": true
++          },
++          {
++            "tick": 361,
++            "alive_count_met": true,
++            "alive_fraction_met": true,
++            "birth_turnover_met": true,
++            "living_descendants_met": true,
++            "mean_generation_met": true,
++            "founder_fraction_met": true,
++            "ready": true
++          },
++          {
++            "tick": 481,
++            "alive_count_met": true,
++            "alive_fraction_met": true,
++            "birth_turnover_met": true,
++            "living_descendants_met": true,
++            "mean_generation_met": true,
++            "founder_fraction_met": true,
++            "ready": true
++          }
++        ]
++      },
++      {
++        "seed": 15106,
++        "arm": "no-direct-communication-no-projection-cost",
++        "ready": true,
++        "checks": [
++          {
++            "tick": 121,
++            "alive_count_met": true,
++            "alive_fraction_met": true,
++            "birth_turnover_met": true,
++            "living_descendants_met": true,
++            "mean_generation_met": true,
++            "founder_fraction_met": true,
++            "ready": true
++          },
++          {
++            "tick": 241,
++            "alive_count_met": true,
++            "alive_fraction_met": true,
++            "birth_turnover_met": true,
++            "living_descendants_met": true,
++            "mean_generation_met": true,
++            "founder_fraction_met": true,
++            "ready": true
++          },
++          {
++            "tick": 361,
++            "alive_count_met": true,
++            "alive_fraction_met": true,
++            "birth_turnover_met": true,
++            "living_descendants_met": true,
++            "mean_generation_met": true,
++            "founder_fraction_met": true,
++            "ready": true
++          },
++          {
++            "tick": 481,
++            "alive_count_met": true,
++            "alive_fraction_met": true,
++            "birth_turnover_met": true,
++            "living_descendants_met": true,
++            "mean_generation_met": true,
++            "founder_fraction_met": true,
++            "ready": true
++          }
++        ]
++      }
++    ],
++    "asymmetric_checks": [
++      {
++        "seed": 15101,
++        "arm": "intact-communication",
++        "ready": true,
++        "checks": [
++          {
++            "tick": 121,
++            "alive_fraction_noncollapse": true,
++            "ready": true
++          },
++          {
++            "tick": 241,
++            "alive_fraction_noncollapse": true,
++            "ready": true
++          },
++          {
++            "tick": 361,
++            "alive_fraction_noncollapse": true,
++            "ready": true
++          },
++          {
++            "tick": 481,
++            "alive_fraction_noncollapse": true,
++            "ready": true
++          },
++          {
++            "tick": 481,
++            "final_continuation": {
++              "birth_turnover": true,
++              "living_descendants": true,
++              "mean_generation": true,
++              "founder_fraction": true
++            },
++            "ready": true
++          }
++        ]
++      },
++      {
++        "seed": 15101,
++        "arm": "balanced-opposite-content-equal-cost",
++        "ready": true,
++        "checks": [
++          {
++            "tick": 121,
++            "alive_fraction_noncollapse": true,
++            "ready": true
++          },
++          {
++            "tick": 241,
++            "alive_fraction_noncollapse": true,
++            "ready": true
++          },
++          {
++            "tick": 361,
++            "alive_fraction_noncollapse": true,
++            "ready": true
++          },
++          {
++            "tick": 481,
++            "alive_fraction_noncollapse": true,
++            "ready": true
++          },
++          {
++            "tick": 481,
++            "final_continuation": {
++              "birth_turnover": true,
++              "living_descendants": true,
++              "mean_generation": true,
++              "founder_fraction": true
++            },
++            "ready": true
++          }
++        ]
++      },
++      {
++        "seed": 15101,
++        "arm": "zero-content-equal-cost",
++        "ready": true,
++        "checks": [
++          {
++            "tick": 121,
++            "alive_fraction_noncollapse": true,
++            "ready": true
++          },
++          {
++            "tick": 241,
++            "alive_fraction_noncollapse": true,
++            "ready": true
++          },
++          {
++            "tick": 361,
++            "alive_fraction_noncollapse": true,
++            "ready": true
++          },
++          {
++            "tick": 481,
++            "alive_fraction_noncollapse": true,
++            "ready": true
++          },
++          {
++            "tick": 481,
++            "final_continuation": {
++              "birth_turnover": true,
++              "living_descendants": true,
++              "mean_generation": true,
++              "founder_fraction": true
++            },
++            "ready": true
++          }
++        ]
++      },
++      {
++        "seed": 15101,
++        "arm": "transport-cut-equal-sender-cost",
++        "ready": true,
++        "checks": [
++          {
++            "tick": 121,
++            "alive_fraction_noncollapse": true,
++            "ready": true
++          },
++          {
++            "tick": 241,
++            "alive_fraction_noncollapse": true,
++            "ready": true
++          },
++          {
++            "tick": 361,
++            "alive_fraction_noncollapse": true,
++            "ready": true
++          },
++          {
++            "tick": 481,
++            "alive_fraction_noncollapse": true,
++            "ready": true
++          },
++          {
++            "tick": 481,
++            "final_continuation": {
++              "birth_turnover": true,
++              "living_descendants": true,
++              "mean_generation": true,
++              "founder_fraction": true
++            },
++            "ready": true
++          }
++        ]
++      },
++      {
++        "seed": 15101,
++        "arm": "receiver-cut-equal-sender-transport",
++        "ready": true,
++        "checks": [
++          {
++            "tick": 121,
++            "alive_fraction_noncollapse": true,
++            "ready": true
++          },
++          {
++            "tick": 241,
++            "alive_fraction_noncollapse": true,
++            "ready": true
++          },
++          {
++            "tick": 361,
++            "alive_fraction_noncollapse": true,
++            "ready": true
++          },
++          {
++            "tick": 481,
++            "alive_fraction_noncollapse": true,
++            "ready": true
++          },
++          {
++            "tick": 481,
++            "final_continuation": {
++              "birth_turnover": true,
++              "living_descendants": true,
++              "mean_generation": true,
++              "founder_fraction": true
++            },
++            "ready": true
++          }
++        ]
++      },
++      {
++        "seed": 15101,
++        "arm": "no-direct-communication-no-projection-cost",
++        "ready": true,
++        "checks": [
++          {
++            "tick": 121,
++            "alive_fraction_noncollapse": true,
++            "ready": true
++          },
++          {
++            "tick": 241,
++            "alive_fraction_noncollapse": true,
++            "ready": true
++          },
++          {
++            "tick": 361,
++            "alive_fraction_noncollapse": true,
++            "ready": true
++          },
++          {
++            "tick": 481,
++            "alive_fraction_noncollapse": true,
++            "ready": true
++          },
++          {
++            "tick": 481,
++            "final_continuation": {
++              "birth_turnover": true,
++              "living_descendants": true,
++              "mean_generation": true,
++              "founder_fraction": true
++            },
++            "ready": true
++          }
++        ]
++      },
++      {
++        "seed": 15102,
++        "arm": "intact-communication",
++        "ready": true,
++        "checks": [
++          {
++            "tick": 121,
++            "alive_fraction_noncollapse": true,
++            "ready": true
++          },
++          {
++            "tick": 241,
++            "alive_fraction_noncollapse": true,
++            "ready": true
++          },
++          {
++            "tick": 361,
++            "alive_fraction_noncollapse": true,
++            "ready": true
++          },
++          {
++            "tick": 481,
++            "alive_fraction_noncollapse": true,
++            "ready": true
++          },
++          {
++            "tick": 481,
++            "final_continuation": {
++              "birth_turnover": true,
++              "living_descendants": true,
++              "mean_generation": true,
++              "founder_fraction": true
++            },
++            "ready": true
++          }
++        ]
++      },
++      {
++        "seed": 15102,
++        "arm": "balanced-opposite-content-equal-cost",
++        "ready": true,
++        "checks": [
++          {
++            "tick": 121,
++            "alive_fraction_noncollapse": true,
++            "ready": true
++          },
++          {
++            "tick": 241,
++            "alive_fraction_noncollapse": true,
++            "ready": true
++          },
++          {
++            "tick": 361,
++            "alive_fraction_noncollapse": true,
++            "ready": true
++          },
++          {
++            "tick": 481,
++            "alive_fraction_noncollapse": true,
++            "ready": true
++          },
++          {
++            "tick": 481,
++            "final_continuation": {
++              "birth_turnover": true,
++              "living_descendants": true,
++              "mean_generation": true,
++              "founder_fraction": true
++            },
++            "ready": true
++          }
++        ]
++      },
++      {
++        "seed": 15102,
++        "arm": "zero-content-equal-cost",
++        "ready": true,
++        "checks": [
++          {
++            "tick": 121,
++            "alive_fraction_noncollapse": true,
++            "ready": true
++          },
++          {
++            "tick": 241,
++            "alive_fraction_noncollapse": true,
++            "ready": true
++          },
++          {
++            "tick": 361,
++            "alive_fraction_noncollapse": true,
++            "ready": true
++          },
++          {
++            "tick": 481,
++            "alive_fraction_noncollapse": true,
++            "ready": true
++          },
++          {
++            "tick": 481,
++            "final_continuation": {
++              "birth_turnover": true,
++              "living_descendants": true,
++              "mean_generation": true,
++              "founder_fraction": true
++            },
++            "ready": true
++          }
++        ]
++      },
++      {
++        "seed": 15102,
++        "arm": "transport-cut-equal-sender-cost",
++        "ready": true,
++        "checks": [
++          {
++            "tick": 121,
++            "alive_fraction_noncollapse": true,
++            "ready": true
++          },
++          {
++            "tick": 241,
++            "alive_fraction_noncollapse": true,
++            "ready": true
++          },
++          {
++            "tick": 361,
++            "alive_fraction_noncollapse": true,
++            "ready": true
++          },
++          {
++            "tick": 481,
++            "alive_fraction_noncollapse": true,
++            "ready": true
++          },
++          {
++            "tick": 481,
++            "final_continuation": {
++              "birth_turnover": true,
++              "living_descendants": true,
++              "mean_generation": true,
++              "founder_fraction": true
++            },
++            "ready": true
++          }
++        ]
++      },
++      {
++        "seed": 15102,
++        "arm": "receiver-cut-equal-sender-transport",
++        "ready": true,
++        "checks": [
++          {
++            "tick": 121,
++            "alive_fraction_noncollapse": true,
++            "ready": true
++          },
++          {
++            "tick": 241,
++            "alive_fraction_noncollapse": true,
++            "ready": true
++          },
++          {
++            "tick": 361,
++            "alive_fraction_noncollapse": true,
++            "ready": true
++          },
++          {
++            "tick": 481,
++            "alive_fraction_noncollapse": true,
++            "ready": true
++          },
++          {
++            "tick": 481,
++            "final_continuation": {
++              "birth_turnover": true,
++              "living_descendants": true,
++              "mean_generation": true,
++              "founder_fraction": true
++            },
++            "ready": true
++          }
++        ]
++      },
++      {
++        "seed": 15102,
++        "arm": "no-direct-communication-no-projection-cost",
++        "ready": true,
++        "checks": [
++          {
++            "tick": 121,
++            "alive_fraction_noncollapse": true,
++            "ready": true
++          },
++          {
++            "tick": 241,
++            "alive_fraction_noncollapse": true,
++            "ready": true
++          },
++          {
++            "tick": 361,
++            "alive_fraction_noncollapse": true,
++            "ready": true
++          },
++          {
++            "tick": 481,
++            "alive_fraction_noncollapse": true,
++            "ready": true
++          },
++          {
++            "tick": 481,
++            "final_continuation": {
++              "birth_turnover": true,
++              "living_descendants": true,
++              "mean_generation": true,
++              "founder_fraction": true
++            },
++            "ready": true
++          }
++        ]
++      },
++      {
++        "seed": 15103,
++        "arm": "intact-communication",
++        "ready": true,
++        "checks": [
++          {
++            "tick": 121,
++            "alive_fraction_noncollapse": true,
++            "ready": true
++          },
++          {
++            "tick": 241,
++            "alive_fraction_noncollapse": true,
++            "ready": true
++          },
++          {
++            "tick": 361,
++            "alive_fraction_noncollapse": true,
++            "ready": true
++          },
++          {
++            "tick": 481,
++            "alive_fraction_noncollapse": true,
++            "ready": true
++          },
++          {
++            "tick": 481,
++            "final_continuation": {
++              "birth_turnover": true,
++              "living_descendants": true,
++              "mean_generation": true,
++              "founder_fraction": true
++            },
++            "ready": true
++          }
++        ]
++      },
++      {
++        "seed": 15103,
++        "arm": "balanced-opposite-content-equal-cost",
++        "ready": true,
++        "checks": [
++          {
++            "tick": 121,
++            "alive_fraction_noncollapse": true,
++            "ready": true
++          },
++          {
++            "tick": 241,
++            "alive_fraction_noncollapse": true,
++            "ready": true
++          },
++          {
++            "tick": 361,
++            "alive_fraction_noncollapse": true,
++            "ready": true
++          },
++          {
++            "tick": 481,
++            "alive_fraction_noncollapse": true,
++            "ready": true
++          },
++          {
++            "tick": 481,
++            "final_continuation": {
++              "birth_turnover": true,
++              "living_descendants": true,
++              "mean_generation": true,
++              "founder_fraction": true
++            },
++            "ready": true
++          }
++        ]
++      },
++      {
++        "seed": 15103,
++        "arm": "zero-content-equal-cost",
++        "ready": true,
++        "checks": [
++          {
++            "tick": 121,
++            "alive_fraction_noncollapse": true,
++            "ready": true
++          },
++          {
++            "tick": 241,
++            "alive_fraction_noncollapse": true,
++            "ready": true
++          },
++          {
++            "tick": 361,
++            "alive_fraction_noncollapse": true,
++            "ready": true
++          },
++          {
++            "tick": 481,
++            "alive_fraction_noncollapse": true,
++            "ready": true
++          },
++          {
++            "tick": 481,
++            "final_continuation": {
++              "birth_turnover": true,
++              "living_descendants": true,
++              "mean_generation": true,
++              "founder_fraction": true
++            },
++            "ready": true
++          }
++        ]
++      },
++      {
++        "seed": 15103,
++        "arm": "transport-cut-equal-sender-cost",
++        "ready": true,
++        "checks": [
++          {
++            "tick": 121,
++            "alive_fraction_noncollapse": true,
++            "ready": true
++          },
++          {
++            "tick": 241,
++            "alive_fraction_noncollapse": true,
++            "ready": true
++          },
++          {
++            "tick": 361,
++            "alive_fraction_noncollapse": true,
++            "ready": true
++          },
++          {
++            "tick": 481,
++            "alive_fraction_noncollapse": true,
++            "ready": true
++          },
++          {
++            "tick": 481,
++            "final_continuation": {
++              "birth_turnover": true,
++              "living_descendants": true,
++              "mean_generation": true,
++              "founder_fraction": true
++            },
++            "ready": true
++          }
++        ]
++      },
++      {
++        "seed": 15103,
++        "arm": "receiver-cut-equal-sender-transport",
++        "ready": true,
++        "checks": [
++          {
++            "tick": 121,
++            "alive_fraction_noncollapse": true,
++            "ready": true
++          },
++          {
++            "tick": 241,
++            "alive_fraction_noncollapse": true,
++            "ready": true
++          },
++          {
++            "tick": 361,
++            "alive_fraction_noncollapse": true,
++            "ready": true
++          },
++          {
++            "tick": 481,
++            "alive_fraction_noncollapse": true,
++            "ready": true
++          },
++          {
++            "tick": 481,
++            "final_continuation": {
++              "birth_turnover": true,
++              "living_descendants": true,
++              "mean_generation": true,
++              "founder_fraction": true
++            },
++            "ready": true
++          }
++        ]
++      },
++      {
++        "seed": 15103,
++        "arm": "no-direct-communication-no-projection-cost",
++        "ready": true,
++        "checks": [
++          {
++            "tick": 121,
++            "alive_fraction_noncollapse": true,
++            "ready": true
++          },
++          {
++            "tick": 241,
++            "alive_fraction_noncollapse": true,
++            "ready": true
++          },
++          {
++            "tick": 361,
++            "alive_fraction_noncollapse": true,
++            "ready": true
++          },
++          {
++            "tick": 481,
++            "alive_fraction_noncollapse": true,
++            "ready": true
++          },
++          {
++            "tick": 481,
++            "final_continuation": {
++              "birth_turnover": true,
++              "living_descendants": true,
++              "mean_generation": true,
++              "founder_fraction": true
++            },
++            "ready": true
++          }
++        ]
++      },
++      {
++        "seed": 15104,
++        "arm": "intact-communication",
++        "ready": true,
++        "checks": [
++          {
++            "tick": 121,
++            "alive_fraction_noncollapse": true,
++            "ready": true
++          },
++          {
++            "tick": 241,
++            "alive_fraction_noncollapse": true,
++            "ready": true
++          },
++          {
++            "tick": 361,
++            "alive_fraction_noncollapse": true,
++            "ready": true
++          },
++          {
++            "tick": 481,
++            "alive_fraction_noncollapse": true,
++            "ready": true
++          },
++          {
++            "tick": 481,
++            "final_continuation": {
++              "birth_turnover": true,
++              "living_descendants": true,
++              "mean_generation": true,
++              "founder_fraction": true
++            },
++            "ready": true
++          }
++        ]
++      },
++      {
++        "seed": 15104,
++        "arm": "balanced-opposite-content-equal-cost",
++        "ready": true,
++        "checks": [
++          {
++            "tick": 121,
++            "alive_fraction_noncollapse": true,
++            "ready": true
++          },
++          {
++            "tick": 241,
++            "alive_fraction_noncollapse": true,
++            "ready": true
++          },
++          {
++            "tick": 361,
++            "alive_fraction_noncollapse": true,
++            "ready": true
++          },
++          {
++            "tick": 481,
++            "alive_fraction_noncollapse": true,
++            "ready": true
++          },
++          {
++            "tick": 481,
++            "final_continuation": {
++              "birth_turnover": true,
++              "living_descendants": true,
++              "mean_generation": true,
++              "founder_fraction": true
++            },
++            "ready": true
++          }
++        ]
++      },
++      {
++        "seed": 15104,
++        "arm": "zero-content-equal-cost",
++        "ready": true,
++        "checks": [
++          {
++            "tick": 121,
++            "alive_fraction_noncollapse": true,
++            "ready": true
++          },
++          {
++            "tick": 241,
++            "alive_fraction_noncollapse": true,
++            "ready": true
++          },
++          {
++            "tick": 361,
++            "alive_fraction_noncollapse": true,
++            "ready": true
++          },
++          {
++            "tick": 481,
++            "alive_fraction_noncollapse": true,
++            "ready": true
++          },
++          {
++            "tick": 481,
++            "final_continuation": {
++              "birth_turnover": true,
++              "living_descendants": true,
++              "mean_generation": true,
++              "founder_fraction": true
++            },
++            "ready": true
++          }
++        ]
++      },
++      {
++        "seed": 15104,
++        "arm": "transport-cut-equal-sender-cost",
++        "ready": true,
++        "checks": [
++          {
++            "tick": 121,
++            "alive_fraction_noncollapse": true,
++            "ready": true
++          },
++          {
++            "tick": 241,
++            "alive_fraction_noncollapse": true,
++            "ready": true
++          },
++          {
++            "tick": 361,
++            "alive_fraction_noncollapse": true,
++            "ready": true
++          },
++          {
++            "tick": 481,
++            "alive_fraction_noncollapse": true,
++            "ready": true
++          },
++          {
++            "tick": 481,
++            "final_continuation": {
++              "birth_turnover": true,
++              "living_descendants": true,
++              "mean_generation": true,
++              "founder_fraction": true
++            },
++            "ready": true
++          }
++        ]
++      },
++      {
++        "seed": 15104,
++        "arm": "receiver-cut-equal-sender-transport",
++        "ready": true,
++        "checks": [
++          {
++            "tick": 121,
++            "alive_fraction_noncollapse": true,
++            "ready": true
++          },
++          {
++            "tick": 241,
++            "alive_fraction_noncollapse": true,
++            "ready": true
++          },
++          {
++            "tick": 361,
++            "alive_fraction_noncollapse": true,
++            "ready": true
++          },
++          {
++            "tick": 481,
++            "alive_fraction_noncollapse": true,
++            "ready": true
++          },
++          {
++            "tick": 481,
++            "final_continuation": {
++              "birth_turnover": true,
++              "living_descendants": true,
++              "mean_generation": true,
++              "founder_fraction": true
++            },
++            "ready": true
++          }
++        ]
++      },
++      {
++        "seed": 15104,
++        "arm": "no-direct-communication-no-projection-cost",
++        "ready": true,
++        "checks": [
++          {
++            "tick": 121,
++            "alive_fraction_noncollapse": true,
++            "ready": true
++          },
++          {
++            "tick": 241,
++            "alive_fraction_noncollapse": true,
++            "ready": true
++          },
++          {
++            "tick": 361,
++            "alive_fraction_noncollapse": true,
++            "ready": true
++          },
++          {
++            "tick": 481,
++            "alive_fraction_noncollapse": true,
++            "ready": true
++          },
++          {
++            "tick": 481,
++            "final_continuation": {
++              "birth_turnover": true,
++              "living_descendants": true,
++              "mean_generation": true,
++              "founder_fraction": true
++            },
++            "ready": true
++          }
++        ]
++      },
++      {
++        "seed": 15105,
++        "arm": "intact-communication",
++        "ready": true,
++        "checks": [
++          {
++            "tick": 121,
++            "alive_fraction_noncollapse": true,
++            "ready": true
++          },
++          {
++            "tick": 241,
++            "alive_fraction_noncollapse": true,
++            "ready": true
++          },
++          {
++            "tick": 361,
++            "alive_fraction_noncollapse": true,
++            "ready": true
++          },
++          {
++            "tick": 481,
++            "alive_fraction_noncollapse": true,
++            "ready": true
++          },
++          {
++            "tick": 481,
++            "final_continuation": {
++              "birth_turnover": true,
++              "living_descendants": true,
++              "mean_generation": true,
++              "founder_fraction": true
++            },
++            "ready": true
++          }
++        ]
++      },
++      {
++        "seed": 15105,
++        "arm": "balanced-opposite-content-equal-cost",
++        "ready": true,
++        "checks": [
++          {
++            "tick": 121,
++            "alive_fraction_noncollapse": true,
++            "ready": true
++          },
++          {
++            "tick": 241,
++            "alive_fraction_noncollapse": true,
++            "ready": true
++          },
++          {
++            "tick": 361,
++            "alive_fraction_noncollapse": true,
++            "ready": true
++          },
++          {
++            "tick": 481,
++            "alive_fraction_noncollapse": true,
++            "ready": true
++          },
++          {
++            "tick": 481,
++            "final_continuation": {
++              "birth_turnover": true,
++              "living_descendants": true,
++              "mean_generation": true,
++              "founder_fraction": true
++            },
++            "ready": true
++          }
++        ]
++      },
++      {
++        "seed": 15105,
++        "arm": "zero-content-equal-cost",
++        "ready": true,
++        "checks": [
++          {
++            "tick": 121,
++            "alive_fraction_noncollapse": true,
++            "ready": true
++          },
++          {
++            "tick": 241,
++            "alive_fraction_noncollapse": true,
++            "ready": true
++          },
++          {
++            "tick": 361,
++            "alive_fraction_noncollapse": true,
++            "ready": true
++          },
++          {
++            "tick": 481,
++            "alive_fraction_noncollapse": true,
++            "ready": true
++          },
++          {
++            "tick": 481,
++            "final_continuation": {
++              "birth_turnover": true,
++              "living_descendants": true,
++              "mean_generation": true,
++              "founder_fraction": true
++            },
++            "ready": true
++          }
++        ]
++      },
++      {
++        "seed": 15105,
++        "arm": "transport-cut-equal-sender-cost",
++        "ready": true,
++        "checks": [
++          {
++            "tick": 121,
++            "alive_fraction_noncollapse": true,
++            "ready": true
++          },
++          {
++            "tick": 241,
++            "alive_fraction_noncollapse": true,
++            "ready": true
++          },
++          {
++            "tick": 361,
++            "alive_fraction_noncollapse": true,
++            "ready": true
++          },
++          {
++            "tick": 481,
++            "alive_fraction_noncollapse": true,
++            "ready": true
++          },
++          {
++            "tick": 481,
++            "final_continuation": {
++              "birth_turnover": true,
++              "living_descendants": true,
++              "mean_generation": true,
++              "founder_fraction": true
++            },
++            "ready": true
++          }
++        ]
++      },
++      {
++        "seed": 15105,
++        "arm": "receiver-cut-equal-sender-transport",
++        "ready": true,
++        "checks": [
++          {
++            "tick": 121,
++            "alive_fraction_noncollapse": true,
++            "ready": true
++          },
++          {
++            "tick": 241,
++            "alive_fraction_noncollapse": true,
++            "ready": true
++          },
++          {
++            "tick": 361,
++            "alive_fraction_noncollapse": true,
++            "ready": true
++          },
++          {
++            "tick": 481,
++            "alive_fraction_noncollapse": true,
++            "ready": true
++          },
++          {
++            "tick": 481,
++            "final_continuation": {
++              "birth_turnover": true,
++              "living_descendants": true,
++              "mean_generation": true,
++              "founder_fraction": true
++            },
++            "ready": true
++          }
++        ]
++      },
++      {
++        "seed": 15105,
++        "arm": "no-direct-communication-no-projection-cost",
++        "ready": true,
++        "checks": [
++          {
++            "tick": 121,
++            "alive_fraction_noncollapse": true,
++            "ready": true
++          },
++          {
++            "tick": 241,
++            "alive_fraction_noncollapse": true,
++            "ready": true
++          },
++          {
++            "tick": 361,
++            "alive_fraction_noncollapse": true,
++            "ready": true
++          },
++          {
++            "tick": 481,
++            "alive_fraction_noncollapse": true,
++            "ready": true
++          },
++          {
++            "tick": 481,
++            "final_continuation": {
++              "birth_turnover": true,
++              "living_descendants": true,
++              "mean_generation": true,
++              "founder_fraction": true
++            },
++            "ready": true
++          }
++        ]
++      },
++      {
++        "seed": 15106,
++        "arm": "intact-communication",
++        "ready": true,
++        "checks": [
++          {
++            "tick": 121,
++            "alive_fraction_noncollapse": true,
++            "ready": true
++          },
++          {
++            "tick": 241,
++            "alive_fraction_noncollapse": true,
++            "ready": true
++          },
++          {
++            "tick": 361,
++            "alive_fraction_noncollapse": true,
++            "ready": true
++          },
++          {
++            "tick": 481,
++            "alive_fraction_noncollapse": true,
++            "ready": true
++          },
++          {
++            "tick": 481,
++            "final_continuation": {
++              "birth_turnover": true,
++              "living_descendants": true,
++              "mean_generation": true,
++              "founder_fraction": true
++            },
++            "ready": true
++          }
++        ]
++      },
++      {
++        "seed": 15106,
++        "arm": "balanced-opposite-content-equal-cost",
++        "ready": true,
++        "checks": [
++          {
++            "tick": 121,
++            "alive_fraction_noncollapse": true,
++            "ready": true
++          },
++          {
++            "tick": 241,
++            "alive_fraction_noncollapse": true,
++            "ready": true
++          },
++          {
++            "tick": 361,
++            "alive_fraction_noncollapse": true,
++            "ready": true
++          },
++          {
++            "tick": 481,
++            "alive_fraction_noncollapse": true,
++            "ready": true
++          },
++          {
++            "tick": 481,
++            "final_continuation": {
++              "birth_turnover": true,
++              "living_descendants": true,
++              "mean_generation": true,
++              "founder_fraction": true
++            },
++            "ready": true
++          }
++        ]
++      },
++      {
++        "seed": 15106,
++        "arm": "zero-content-equal-cost",
++        "ready": true,
++        "checks": [
++          {
++            "tick": 121,
++            "alive_fraction_noncollapse": true,
++            "ready": true
++          },
++          {
++            "tick": 241,
++            "alive_fraction_noncollapse": true,
++            "ready": true
++          },
++          {
++            "tick": 361,
++            "alive_fraction_noncollapse": true,
++            "ready": true
++          },
++          {
++            "tick": 481,
++            "alive_fraction_noncollapse": true,
++            "ready": true
++          },
++          {
++            "tick": 481,
++            "final_continuation": {
++              "birth_turnover": true,
++              "living_descendants": true,
++              "mean_generation": true,
++              "founder_fraction": true
++            },
++            "ready": true
++          }
++        ]
++      },
++      {
++        "seed": 15106,
++        "arm": "transport-cut-equal-sender-cost",
++        "ready": true,
++        "checks": [
++          {
++            "tick": 121,
++            "alive_fraction_noncollapse": true,
++            "ready": true
++          },
++          {
++            "tick": 241,
++            "alive_fraction_noncollapse": true,
++            "ready": true
++          },
++          {
++            "tick": 361,
++            "alive_fraction_noncollapse": true,
++            "ready": true
++          },
++          {
++            "tick": 481,
++            "alive_fraction_noncollapse": true,
++            "ready": true
++          },
++          {
++            "tick": 481,
++            "final_continuation": {
++              "birth_turnover": true,
++              "living_descendants": true,
++              "mean_generation": true,
++              "founder_fraction": true
++            },
++            "ready": true
++          }
++        ]
++      },
++      {
++        "seed": 15106,
++        "arm": "receiver-cut-equal-sender-transport",
++        "ready": true,
++        "checks": [
++          {
++            "tick": 121,
++            "alive_fraction_noncollapse": true,
++            "ready": true
++          },
++          {
++            "tick": 241,
++            "alive_fraction_noncollapse": true,
++            "ready": true
++          },
++          {
++            "tick": 361,
++            "alive_fraction_noncollapse": true,
++            "ready": true
++          },
++          {
++            "tick": 481,
++            "alive_fraction_noncollapse": true,
++            "ready": true
++          },
++          {
++            "tick": 481,
++            "final_continuation": {
++              "birth_turnover": true,
++              "living_descendants": true,
++              "mean_generation": true,
++              "founder_fraction": true
++            },
++            "ready": true
++          }
++        ]
++      },
++      {
++        "seed": 15106,
++        "arm": "no-direct-communication-no-projection-cost",
++        "ready": true,
++        "checks": [
++          {
++            "tick": 121,
++            "alive_fraction_noncollapse": true,
++            "ready": true
++          },
++          {
++            "tick": 241,
++            "alive_fraction_noncollapse": true,
++            "ready": true
++          },
++          {
++            "tick": 361,
++            "alive_fraction_noncollapse": true,
++            "ready": true
++          },
++          {
++            "tick": 481,
++            "alive_fraction_noncollapse": true,
++            "ready": true
++          },
++          {
++            "tick": 481,
++            "final_continuation": {
++              "birth_turnover": true,
++              "living_descendants": true,
++              "mean_generation": true,
++              "founder_fraction": true
++            },
++            "ready": true
++          }
++        ]
++      }
++    ]
++  },
++  "paired_support_contract": {
++    "required_minimum_common_pair_support": 8,
++    "observed_minimum_common_pair_support": 12,
++    "every_episode_meets_common_support": true,
++    "support_records": [
++      {
++        "seed": 15101,
++        "task_index": 0,
++        "common_pair_slots": [
++          0,
++          1,
++          2,
++          3,
++          4,
++          5,
++          6,
++          7,
++          8,
++          9,
++          10,
++          11
++        ],
++        "common_pair_support": 12
++      },
++      {
++        "seed": 15101,
++        "task_index": 1,
++        "common_pair_slots": [
++          0,
++          1,
++          2,
++          3,
++          4,
++          5,
++          6,
++          7,
++          8,
++          9,
++          10,
++          11
++        ],
++        "common_pair_support": 12
++      },
++      {
++        "seed": 15101,
++        "task_index": 2,
++        "common_pair_slots": [
++          0,
++          1,
++          2,
++          3,
++          4,
++          5,
++          6,
++          7,
++          8,
++          9,
++          10,
++          11
++        ],
++        "common_pair_support": 12
++      },
++      {
++        "seed": 15101,
++        "task_index": 3,
++        "common_pair_slots": [
++          0,
++          1,
++          2,
++          3,
++          4,
++          5,
++          6,
++          7,
++          8,
++          9,
++          10,
++          11
++        ],
++        "common_pair_support": 12
++      },
++      {
++        "seed": 15101,
++        "task_index": 4,
++        "common_pair_slots": [
++          0,
++          1,
++          2,
++          3,
++          4,
++          5,
++          6,
++          7,
++          8,
++          9,
++          10,
++          11
++        ],
++        "common_pair_support": 12
++      },
++      {
++        "seed": 15101,
++        "task_index": 5,
++        "common_pair_slots": [
++          0,
++          1,
++          2,
++          3,
++          4,
++          5,
++          6,
++          7,
++          8,
++          9,
++          10,
++          11
++        ],
++        "common_pair_support": 12
++      },
++      {
++        "seed": 15101,
++        "task_index": 6,
++        "common_pair_slots": [
++          0,
++          1,
++          2,
++          3,
++          4,
++          5,
++          6,
++          7,
++          8,
++          9,
++          10,
++          11
++        ],
++        "common_pair_support": 12
++      },
++      {
++        "seed": 15102,
++        "task_index": 0,
++        "common_pair_slots": [
++          0,
++          1,
++          2,
++          3,
++          4,
++          5,
++          6,
++          7,
++          8,
++          9,
++          10,
++          11
++        ],
++        "common_pair_support": 12
++      },
++      {
++        "seed": 15102,
++        "task_index": 1,
++        "common_pair_slots": [
++          0,
++          1,
++          2,
++          3,
++          4,
++          5,
++          6,
++          7,
++          8,
++          9,
++          10,
++          11
++        ],
++        "common_pair_support": 12
++      },
++      {
++        "seed": 15102,
++        "task_index": 2,
++        "common_pair_slots": [
++          0,
++          1,
++          2,
++          3,
++          4,
++          5,
++          6,
++          7,
++          8,
++          9,
++          10,
++          11
++        ],
++        "common_pair_support": 12
++      },
++      {
++        "seed": 15102,
++        "task_index": 3,
++        "common_pair_slots": [
++          0,
++          1,
++          2,
++          3,
++          4,
++          5,
++          6,
++          7,
++          8,
++          9,
++          10,
++          11
++        ],
++        "common_pair_support": 12
++      },
++      {
++        "seed": 15102,
++        "task_index": 4,
++        "common_pair_slots": [
++          0,
++          1,
++          2,
++          3,
++          4,
++          5,
++          6,
++          7,
++          8,
++          9,
++          10,
++          11
++        ],
++        "common_pair_support": 12
++      },
++      {
++        "seed": 15102,
++        "task_index": 5,
++        "common_pair_slots": [
++          0,
++          1,
++          2,
++          3,
++          4,
++          5,
++          6,
++          7,
++          8,
++          9,
++          10,
++          11
++        ],
++        "common_pair_support": 12
++      },
++      {
++        "seed": 15102,
++        "task_index": 6,
++        "common_pair_slots": [
++          0,
++          1,
++          2,
++          3,
++          4,
++          5,
++          6,
++          7,
++          8,
++          9,
++          10,
++          11
++        ],
++        "common_pair_support": 12
++      },
++      {
++        "seed": 15103,
++        "task_index": 0,
++        "common_pair_slots": [
++          0,
++          1,
++          2,
++          3,
++          4,
++          5,
++          6,
++          7,
++          8,
++          9,
++          10,
++          11
++        ],
++        "common_pair_support": 12
++      },
++      {
++        "seed": 15103,
++        "task_index": 1,
++        "common_pair_slots": [
++          0,
++          1,
++          2,
++          3,
++          4,
++          5,
++          6,
++          7,
++          8,
++          9,
++          10,
++          11
++        ],
++        "common_pair_support": 12
++      },
++      {
++        "seed": 15103,
++        "task_index": 2,
++        "common_pair_slots": [
++          0,
++          1,
++          2,
++          3,
++          4,
++          5,
++          6,
++          7,
++          8,
++          9,
++          10,
++          11
++        ],
++        "common_pair_support": 12
++      },
++      {
++        "seed": 15103,
++        "task_index": 3,
++        "common_pair_slots": [
++          0,
++          1,
++          2,
++          3,
++          4,
++          5,
++          6,
++          7,
++          8,
++          9,
++          10,
++          11
++        ],
++        "common_pair_support": 12
++      },
++      {
++        "seed": 15103,
++        "task_index": 4,
++        "common_pair_slots": [
++          0,
++          1,
++          2,
++          3,
++          4,
++          5,
++          6,
++          7,
++          8,
++          9,
++          10,
++          11
++        ],
++        "common_pair_support": 12
++      },
++      {
++        "seed": 15103,
++        "task_index": 5,
++        "common_pair_slots": [
++          0,
++          1,
++          2,
++          3,
++          4,
++          5,
++          6,
++          7,
++          8,
++          9,
++          10,
++          11
++        ],
++        "common_pair_support": 12
++      },
++      {
++        "seed": 15103,
++        "task_index": 6,
++        "common_pair_slots": [
++          0,
++          1,
++          2,
++          3,
++          4,
++          5,
++          6,
++          7,
++          8,
++          9,
++          10,
++          11
++        ],
++        "common_pair_support": 12
++      },
++      {
++        "seed": 15104,
++        "task_index": 0,
++        "common_pair_slots": [
++          0,
++          1,
++          2,
++          3,
++          4,
++          5,
++          6,
++          7,
++          8,
++          9,
++          10,
++          11
++        ],
++        "common_pair_support": 12
++      },
++      {
++        "seed": 15104,
++        "task_index": 1,
++        "common_pair_slots": [
++          0,
++          1,
++          2,
++          3,
++          4,
++          5,
++          6,
++          7,
++          8,
++          9,
++          10,
++          11
++        ],
++        "common_pair_support": 12
++      },
++      {
++        "seed": 15104,
++        "task_index": 2,
++        "common_pair_slots": [
++          0,
++          1,
++          2,
++          3,
++          4,
++          5,
++          6,
++          7,
++          8,
++          9,
++          10,
++          11
++        ],
++        "common_pair_support": 12
++      },
++      {
++        "seed": 15104,
++        "task_index": 3,
++        "common_pair_slots": [
++          0,
++          1,
++          2,
++          3,
++          4,
++          5,
++          6,
++          7,
++          8,
++          9,
++          10,
++          11
++        ],
++        "common_pair_support": 12
++      },
++      {
++        "seed": 15104,
++        "task_index": 4,
++        "common_pair_slots": [
++          0,
++          1,
++          2,
++          3,
++          4,
++          5,
++          6,
++          7,
++          8,
++          9,
++          10,
++          11
++        ],
++        "common_pair_support": 12
++      },
++      {
++        "seed": 15104,
++        "task_index": 5,
++        "common_pair_slots": [
++          0,
++          1,
++          2,
++          3,
++          4,
++          5,
++          6,
++          7,
++          8,
++          9,
++          10,
++          11
++        ],
++        "common_pair_support": 12
++      },
++      {
++        "seed": 15104,
++        "task_index": 6,
++        "common_pair_slots": [
++          0,
++          1,
++          2,
++          3,
++          4,
++          5,
++          6,
++          7,
++          8,
++          9,
++          10,
++          11
++        ],
++        "common_pair_support": 12
++      },
++      {
++        "seed": 15105,
++        "task_index": 0,
++        "common_pair_slots": [
++          0,
++          1,
++          2,
++          3,
++          4,
++          5,
++          6,
++          7,
++          8,
++          9,
++          10,
++          11
++        ],
++        "common_pair_support": 12
++      },
++      {
++        "seed": 15105,
++        "task_index": 1,
++        "common_pair_slots": [
++          0,
++          1,
++          2,
++          3,
++          4,
++          5,
++          6,
++          7,
++          8,
++          9,
++          10,
++          11
++        ],
++        "common_pair_support": 12
++      },
++      {
++        "seed": 15105,
++        "task_index": 2,
++        "common_pair_slots": [
++          0,
++          1,
++          2,
++          3,
++          4,
++          5,
++          6,
++          7,
++          8,
++          9,
++          10,
++          11
++        ],
++        "common_pair_support": 12
++      },
++      {
++        "seed": 15105,
++        "task_index": 3,
++        "common_pair_slots": [
++          0,
++          1,
++          2,
++          3,
++          4,
++          5,
++          6,
++          7,
++          8,
++          9,
++          10,
++          11
++        ],
++        "common_pair_support": 12
++      },
++      {
++        "seed": 15105,
++        "task_index": 4,
++        "common_pair_slots": [
++          0,
++          1,
++          2,
++          3,
++          4,
++          5,
++          6,
++          7,
++          8,
++          9,
++          10,
++          11
++        ],
++        "common_pair_support": 12
++      },
++      {
++        "seed": 15105,
++        "task_index": 5,
++        "common_pair_slots": [
++          0,
++          1,
++          2,
++          3,
++          4,
++          5,
++          6,
++          7,
++          8,
++          9,
++          10,
++          11
++        ],
++        "common_pair_support": 12
++      },
++      {
++        "seed": 15105,
++        "task_index": 6,
++        "common_pair_slots": [
++          0,
++          1,
++          2,
++          3,
++          4,
++          5,
++          6,
++          7,
++          8,
++          9,
++          10,
++          11
++        ],
++        "common_pair_support": 12
++      },
++      {
++        "seed": 15106,
++        "task_index": 0,
++        "common_pair_slots": [
++          0,
++          1,
++          2,
++          3,
++          4,
++          5,
++          6,
++          7,
++          8,
++          9,
++          10,
++          11
++        ],
++        "common_pair_support": 12
++      },
++      {
++        "seed": 15106,
++        "task_index": 1,
++        "common_pair_slots": [
++          0,
++          1,
++          2,
++          3,
++          4,
++          5,
++          6,
++          7,
++          8,
++          9,
++          10,
++          11
++        ],
++        "common_pair_support": 12
++      },
++      {
++        "seed": 15106,
++        "task_index": 2,
++        "common_pair_slots": [
++          0,
++          1,
++          2,
++          3,
++          4,
++          5,
++          6,
++          7,
++          8,
++          9,
++          10,
++          11
++        ],
++        "common_pair_support": 12
++      },
++      {
++        "seed": 15106,
++        "task_index": 3,
++        "common_pair_slots": [
++          0,
++          1,
++          2,
++          3,
++          4,
++          5,
++          6,
++          7,
++          8,
++          9,
++          10,
++          11
++        ],
++        "common_pair_support": 12
++      },
++      {
++        "seed": 15106,
++        "task_index": 4,
++        "common_pair_slots": [
++          0,
++          1,
++          2,
++          3,
++          4,
++          5,
++          6,
++          7,
++          8,
++          9,
++          10,
++          11
++        ],
++        "common_pair_support": 12
++      },
++      {
++        "seed": 15106,
++        "task_index": 5,
++        "common_pair_slots": [
++          0,
++          1,
++          2,
++          3,
++          4,
++          5,
++          6,
++          7,
++          8,
++          9,
++          10,
++          11
++        ],
++        "common_pair_support": 12
++      },
++      {
++        "seed": 15106,
++        "task_index": 6,
++        "common_pair_slots": [
++          0,
++          1,
++          2,
++          3,
++          4,
++          5,
++          6,
++          7,
++          8,
++          9,
++          10,
++          11
++        ],
++        "common_pair_support": 12
++      }
++    ]
++  },
++  "mechanism_contract": {
++    "correct_fraction_on_common_support": {
++      "receiver-current-visible": {
++        "intact-communication": 1.0,
++        "balanced-opposite-content-equal-cost": 1.0,
++        "zero-content-equal-cost": 1.0,
++        "transport-cut-equal-sender-cost": 1.0,
++        "receiver-cut-equal-sender-transport": 1.0,
++        "no-direct-communication-no-projection-cost": 1.0
++      },
++      "sender-only-asymmetric": {
++        "intact-communication": 1.0,
++        "balanced-opposite-content-equal-cost": 0.0,
++        "zero-content-equal-cost": 0.5,
++        "transport-cut-equal-sender-cost": 0.5,
++        "receiver-cut-equal-sender-transport": 0.5,
++        "no-direct-communication-no-projection-cost": 0.5
++      }
++    },
++    "reactive_all_arms_at_least_floor": true,
++    "asymmetric_intact_at_least_floor": true,
++    "asymmetric_balanced_opposite_at_most_ceiling": true,
++    "equal_sender_energy_debit_exact": true,
++    "energy_records": [
++      {
++        "seed": 15101,
++        "task_index": 0,
++        "condition": "receiver-current-visible",
++        "common_support": 12,
++        "equal_sender_energy_debit_exact": true
++      },
++      {
++        "seed": 15101,
++        "task_index": 0,
++        "condition": "sender-only-asymmetric",
++        "common_support": 12,
++        "equal_sender_energy_debit_exact": true
++      },
++      {
++        "seed": 15101,
++        "task_index": 1,
++        "condition": "receiver-current-visible",
++        "common_support": 12,
++        "equal_sender_energy_debit_exact": true
++      },
++      {
++        "seed": 15101,
++        "task_index": 1,
++        "condition": "sender-only-asymmetric",
++        "common_support": 12,
++        "equal_sender_energy_debit_exact": true
++      },
++      {
++        "seed": 15101,
++        "task_index": 2,
++        "condition": "receiver-current-visible",
++        "common_support": 12,
++        "equal_sender_energy_debit_exact": true
++      },
++      {
++        "seed": 15101,
++        "task_index": 2,
++        "condition": "sender-only-asymmetric",
++        "common_support": 12,
++        "equal_sender_energy_debit_exact": true
++      },
++      {
++        "seed": 15101,
++        "task_index": 3,
++        "condition": "receiver-current-visible",
++        "common_support": 12,
++        "equal_sender_energy_debit_exact": true
++      },
++      {
++        "seed": 15101,
++        "task_index": 3,
++        "condition": "sender-only-asymmetric",
++        "common_support": 12,
++        "equal_sender_energy_debit_exact": true
++      },
++      {
++        "seed": 15101,
++        "task_index": 4,
++        "condition": "receiver-current-visible",
++        "common_support": 12,
++        "equal_sender_energy_debit_exact": true
++      },
++      {
++        "seed": 15101,
++        "task_index": 4,
++        "condition": "sender-only-asymmetric",
++        "common_support": 12,
++        "equal_sender_energy_debit_exact": true
++      },
++      {
++        "seed": 15101,
++        "task_index": 5,
++        "condition": "receiver-current-visible",
++        "common_support": 12,
++        "equal_sender_energy_debit_exact": true
++      },
++      {
++        "seed": 15101,
++        "task_index": 5,
++        "condition": "sender-only-asymmetric",
++        "common_support": 12,
++        "equal_sender_energy_debit_exact": true
++      },
++      {
++        "seed": 15101,
++        "task_index": 6,
++        "condition": "receiver-current-visible",
++        "common_support": 12,
++        "equal_sender_energy_debit_exact": true
++      },
++      {
++        "seed": 15101,
++        "task_index": 6,
++        "condition": "sender-only-asymmetric",
++        "common_support": 12,
++        "equal_sender_energy_debit_exact": true
++      },
++      {
++        "seed": 15102,
++        "task_index": 0,
++        "condition": "receiver-current-visible",
++        "common_support": 12,
++        "equal_sender_energy_debit_exact": true
++      },
++      {
++        "seed": 15102,
++        "task_index": 0,
++        "condition": "sender-only-asymmetric",
++        "common_support": 12,
++        "equal_sender_energy_debit_exact": true
++      },
++      {
++        "seed": 15102,
++        "task_index": 1,
++        "condition": "receiver-current-visible",
++        "common_support": 12,
++        "equal_sender_energy_debit_exact": true
++      },
++      {
++        "seed": 15102,
++        "task_index": 1,
++        "condition": "sender-only-asymmetric",
++        "common_support": 12,
++        "equal_sender_energy_debit_exact": true
++      },
++      {
++        "seed": 15102,
++        "task_index": 2,
++        "condition": "receiver-current-visible",
++        "common_support": 12,
++        "equal_sender_energy_debit_exact": true
++      },
++      {
++        "seed": 15102,
++        "task_index": 2,
++        "condition": "sender-only-asymmetric",
++        "common_support": 12,
++        "equal_sender_energy_debit_exact": true
++      },
++      {
++        "seed": 15102,
++        "task_index": 3,
++        "condition": "receiver-current-visible",
++        "common_support": 12,
++        "equal_sender_energy_debit_exact": true
++      },
++      {
++        "seed": 15102,
++        "task_index": 3,
++        "condition": "sender-only-asymmetric",
++        "common_support": 12,
++        "equal_sender_energy_debit_exact": true
++      },
++      {
++        "seed": 15102,
++        "task_index": 4,
++        "condition": "receiver-current-visible",
++        "common_support": 12,
++        "equal_sender_energy_debit_exact": true
++      },
++      {
++        "seed": 15102,
++        "task_index": 4,
++        "condition": "sender-only-asymmetric",
++        "common_support": 12,
++        "equal_sender_energy_debit_exact": true
++      },
++      {
++        "seed": 15102,
++        "task_index": 5,
++        "condition": "receiver-current-visible",
++        "common_support": 12,
++        "equal_sender_energy_debit_exact": true
++      },
++      {
++        "seed": 15102,
++        "task_index": 5,
++        "condition": "sender-only-asymmetric",
++        "common_support": 12,
++        "equal_sender_energy_debit_exact": true
++      },
++      {
++        "seed": 15102,
++        "task_index": 6,
++        "condition": "receiver-current-visible",
++        "common_support": 12,
++        "equal_sender_energy_debit_exact": true
++      },
++      {
++        "seed": 15102,
++        "task_index": 6,
++        "condition": "sender-only-asymmetric",
++        "common_support": 12,
++        "equal_sender_energy_debit_exact": true
++      },
++      {
++        "seed": 15103,
++        "task_index": 0,
++        "condition": "receiver-current-visible",
++        "common_support": 12,
++        "equal_sender_energy_debit_exact": true
++      },
++      {
++        "seed": 15103,
++        "task_index": 0,
++        "condition": "sender-only-asymmetric",
++        "common_support": 12,
++        "equal_sender_energy_debit_exact": true
++      },
++      {
++        "seed": 15103,
++        "task_index": 1,
++        "condition": "receiver-current-visible",
++        "common_support": 12,
++        "equal_sender_energy_debit_exact": true
++      },
++      {
++        "seed": 15103,
++        "task_index": 1,
++        "condition": "sender-only-asymmetric",
++        "common_support": 12,
++        "equal_sender_energy_debit_exact": true
++      },
++      {
++        "seed": 15103,
++        "task_index": 2,
++        "condition": "receiver-current-visible",
++        "common_support": 12,
++        "equal_sender_energy_debit_exact": true
++      },
++      {
++        "seed": 15103,
++        "task_index": 2,
++        "condition": "sender-only-asymmetric",
++        "common_support": 12,
++        "equal_sender_energy_debit_exact": true
++      },
++      {
++        "seed": 15103,
++        "task_index": 3,
++        "condition": "receiver-current-visible",
++        "common_support": 12,
++        "equal_sender_energy_debit_exact": true
++      },
++      {
++        "seed": 15103,
++        "task_index": 3,
++        "condition": "sender-only-asymmetric",
++        "common_support": 12,
++        "equal_sender_energy_debit_exact": true
++      },
++      {
++        "seed": 15103,
++        "task_index": 4,
++        "condition": "receiver-current-visible",
++        "common_support": 12,
++        "equal_sender_energy_debit_exact": true
++      },
++      {
++        "seed": 15103,
++        "task_index": 4,
++        "condition": "sender-only-asymmetric",
++        "common_support": 12,
++        "equal_sender_energy_debit_exact": true
++      },
++      {
++        "seed": 15103,
++        "task_index": 5,
++        "condition": "receiver-current-visible",
++        "common_support": 12,
++        "equal_sender_energy_debit_exact": true
++      },
++      {
++        "seed": 15103,
++        "task_index": 5,
++        "condition": "sender-only-asymmetric",
++        "common_support": 12,
++        "equal_sender_energy_debit_exact": true
++      },
++      {
++        "seed": 15103,
++        "task_index": 6,
++        "condition": "receiver-current-visible",
++        "common_support": 12,
++        "equal_sender_energy_debit_exact": true
++      },
++      {
++        "seed": 15103,
++        "task_index": 6,
++        "condition": "sender-only-asymmetric",
++        "common_support": 12,
++        "equal_sender_energy_debit_exact": true
++      },
++      {
++        "seed": 15104,
++        "task_index": 0,
++        "condition": "receiver-current-visible",
++        "common_support": 12,
++        "equal_sender_energy_debit_exact": true
++      },
++      {
++        "seed": 15104,
++        "task_index": 0,
++        "condition": "sender-only-asymmetric",
++        "common_support": 12,
++        "equal_sender_energy_debit_exact": true
++      },
++      {
++        "seed": 15104,
++        "task_index": 1,
++        "condition": "receiver-current-visible",
++        "common_support": 12,
++        "equal_sender_energy_debit_exact": true
++      },
++      {
++        "seed": 15104,
++        "task_index": 1,
++        "condition": "sender-only-asymmetric",
++        "common_support": 12,
++        "equal_sender_energy_debit_exact": true
++      },
++      {
++        "seed": 15104,
++        "task_index": 2,
++        "condition": "receiver-current-visible",
++        "common_support": 12,
++        "equal_sender_energy_debit_exact": true
++      },
++      {
++        "seed": 15104,
++        "task_index": 2,
++        "condition": "sender-only-asymmetric",
++        "common_support": 12,
++        "equal_sender_energy_debit_exact": true
++      },
++      {
++        "seed": 15104,
++        "task_index": 3,
++        "condition": "receiver-current-visible",
++        "common_support": 12,
++        "equal_sender_energy_debit_exact": true
++      },
++      {
++        "seed": 15104,
++        "task_index": 3,
++        "condition": "sender-only-asymmetric",
++        "common_support": 12,
++        "equal_sender_energy_debit_exact": true
++      },
++      {
++        "seed": 15104,
++        "task_index": 4,
++        "condition": "receiver-current-visible",
++        "common_support": 12,
++        "equal_sender_energy_debit_exact": true
++      },
++      {
++        "seed": 15104,
++        "task_index": 4,
++        "condition": "sender-only-asymmetric",
++        "common_support": 12,
++        "equal_sender_energy_debit_exact": true
++      },
++      {
++        "seed": 15104,
++        "task_index": 5,
++        "condition": "receiver-current-visible",
++        "common_support": 12,
++        "equal_sender_energy_debit_exact": true
++      },
++      {
++        "seed": 15104,
++        "task_index": 5,
++        "condition": "sender-only-asymmetric",
++        "common_support": 12,
++        "equal_sender_energy_debit_exact": true
++      },
++      {
++        "seed": 15104,
++        "task_index": 6,
++        "condition": "receiver-current-visible",
++        "common_support": 12,
++        "equal_sender_energy_debit_exact": true
++      },
++      {
++        "seed": 15104,
++        "task_index": 6,
++        "condition": "sender-only-asymmetric",
++        "common_support": 12,
++        "equal_sender_energy_debit_exact": true
++      },
++      {
++        "seed": 15105,
++        "task_index": 0,
++        "condition": "receiver-current-visible",
++        "common_support": 12,
++        "equal_sender_energy_debit_exact": true
++      },
++      {
++        "seed": 15105,
++        "task_index": 0,
++        "condition": "sender-only-asymmetric",
++        "common_support": 12,
++        "equal_sender_energy_debit_exact": true
++      },
++      {
++        "seed": 15105,
++        "task_index": 1,
++        "condition": "receiver-current-visible",
++        "common_support": 12,
++        "equal_sender_energy_debit_exact": true
++      },
++      {
++        "seed": 15105,
++        "task_index": 1,
++        "condition": "sender-only-asymmetric",
++        "common_support": 12,
++        "equal_sender_energy_debit_exact": true
++      },
++      {
++        "seed": 15105,
++        "task_index": 2,
++        "condition": "receiver-current-visible",
++        "common_support": 12,
++        "equal_sender_energy_debit_exact": true
++      },
++      {
++        "seed": 15105,
++        "task_index": 2,
++        "condition": "sender-only-asymmetric",
++        "common_support": 12,
++        "equal_sender_energy_debit_exact": true
++      },
++      {
++        "seed": 15105,
++        "task_index": 3,
++        "condition": "receiver-current-visible",
++        "common_support": 12,
++        "equal_sender_energy_debit_exact": true
++      },
++      {
++        "seed": 15105,
++        "task_index": 3,
++        "condition": "sender-only-asymmetric",
++        "common_support": 12,
++        "equal_sender_energy_debit_exact": true
++      },
++      {
++        "seed": 15105,
++        "task_index": 4,
++        "condition": "receiver-current-visible",
++        "common_support": 12,
++        "equal_sender_energy_debit_exact": true
++      },
++      {
++        "seed": 15105,
++        "task_index": 4,
++        "condition": "sender-only-asymmetric",
++        "common_support": 12,
++        "equal_sender_energy_debit_exact": true
++      },
++      {
++        "seed": 15105,
++        "task_index": 5,
++        "condition": "receiver-current-visible",
++        "common_support": 12,
++        "equal_sender_energy_debit_exact": true
++      },
++      {
++        "seed": 15105,
++        "task_index": 5,
++        "condition": "sender-only-asymmetric",
++        "common_support": 12,
++        "equal_sender_energy_debit_exact": true
++      },
++      {
++        "seed": 15105,
++        "task_index": 6,
++        "condition": "receiver-current-visible",
++        "common_support": 12,
++        "equal_sender_energy_debit_exact": true
++      },
++      {
++        "seed": 15105,
++        "task_index": 6,
++        "condition": "sender-only-asymmetric",
++        "common_support": 12,
++        "equal_sender_energy_debit_exact": true
++      },
++      {
++        "seed": 15106,
++        "task_index": 0,
++        "condition": "receiver-current-visible",
++        "common_support": 12,
++        "equal_sender_energy_debit_exact": true
++      },
++      {
++        "seed": 15106,
++        "task_index": 0,
++        "condition": "sender-only-asymmetric",
++        "common_support": 12,
++        "equal_sender_energy_debit_exact": true
++      },
++      {
++        "seed": 15106,
++        "task_index": 1,
++        "condition": "receiver-current-visible",
++        "common_support": 12,
++        "equal_sender_energy_debit_exact": true
++      },
++      {
++        "seed": 15106,
++        "task_index": 1,
++        "condition": "sender-only-asymmetric",
++        "common_support": 12,
++        "equal_sender_energy_debit_exact": true
++      },
++      {
++        "seed": 15106,
++        "task_index": 2,
++        "condition": "receiver-current-visible",
++        "common_support": 12,
++        "equal_sender_energy_debit_exact": true
++      },
++      {
++        "seed": 15106,
++        "task_index": 2,
++        "condition": "sender-only-asymmetric",
++        "common_support": 12,
++        "equal_sender_energy_debit_exact": true
++      },
++      {
++        "seed": 15106,
++        "task_index": 3,
++        "condition": "receiver-current-visible",
++        "common_support": 12,
++        "equal_sender_energy_debit_exact": true
++      },
++      {
++        "seed": 15106,
++        "task_index": 3,
++        "condition": "sender-only-asymmetric",
++        "common_support": 12,
++        "equal_sender_energy_debit_exact": true
++      },
++      {
++        "seed": 15106,
++        "task_index": 4,
++        "condition": "receiver-current-visible",
++        "common_support": 12,
++        "equal_sender_energy_debit_exact": true
++      },
++      {
++        "seed": 15106,
++        "task_index": 4,
++        "condition": "sender-only-asymmetric",
++        "common_support": 12,
++        "equal_sender_energy_debit_exact": true
++      },
++      {
++        "seed": 15106,
++        "task_index": 5,
++        "condition": "receiver-current-visible",
++        "common_support": 12,
++        "equal_sender_energy_debit_exact": true
++      },
++      {
++        "seed": 15106,
++        "task_index": 5,
++        "condition": "sender-only-asymmetric",
++        "common_support": 12,
++        "equal_sender_energy_debit_exact": true
++      },
++      {
++        "seed": 15106,
++        "task_index": 6,
++        "condition": "receiver-current-visible",
++        "common_support": 12,
++        "equal_sender_energy_debit_exact": true
++      },
++      {
++        "seed": 15106,
++        "task_index": 6,
++        "condition": "sender-only-asymmetric",
++        "common_support": 12,
++        "equal_sender_energy_debit_exact": true
++      }
++    ],
++    "reactive_vs_asymmetric_intact_minus_no_direct_difference_in_difference": 0.5,
++    "passed": true
++  },
++  "registered_ecological_consequence": {
++    "all_sources_intact_receiver_task_damage_lower_than_zero_transport_no_direct": true,
++    "per_seed": [
++      {
++        "seed": 15101,
++        "damage_by_arm": {
++          "intact-communication": 0.0,
++          "balanced-opposite-content-equal-cost": 63.0,
++          "zero-content-equal-cost": 31.5,
++          "transport-cut-equal-sender-cost": 31.5,
++          "receiver-cut-equal-sender-transport": 31.5,
++          "no-direct-communication-no-projection-cost": 31.5
++        },
++        "registered_direction_passed": true
++      },
++      {
++        "seed": 15102,
++        "damage_by_arm": {
++          "intact-communication": 0.0,
++          "balanced-opposite-content-equal-cost": 63.0,
++          "zero-content-equal-cost": 31.5,
++          "transport-cut-equal-sender-cost": 31.5,
++          "receiver-cut-equal-sender-transport": 31.5,
++          "no-direct-communication-no-projection-cost": 31.5
++        },
++        "registered_direction_passed": true
++      },
++      {
++        "seed": 15103,
++        "damage_by_arm": {
++          "intact-communication": 0.0,
++          "balanced-opposite-content-equal-cost": 63.0,
++          "zero-content-equal-cost": 31.5,
++          "transport-cut-equal-sender-cost": 31.5,
++          "receiver-cut-equal-sender-transport": 31.5,
++          "no-direct-communication-no-projection-cost": 31.5
++        },
++        "registered_direction_passed": true
++      },
++      {
++        "seed": 15104,
++        "damage_by_arm": {
++          "intact-communication": 0.0,
++          "balanced-opposite-content-equal-cost": 63.0,
++          "zero-content-equal-cost": 31.5,
++          "transport-cut-equal-sender-cost": 31.5,
++          "receiver-cut-equal-sender-transport": 31.5,
++          "no-direct-communication-no-projection-cost": 31.5
++        },
++        "registered_direction_passed": true
++      },
++      {
++        "seed": 15105,
++        "damage_by_arm": {
++          "intact-communication": 0.0,
++          "balanced-opposite-content-equal-cost": 63.0,
++          "zero-content-equal-cost": 31.5,
++          "transport-cut-equal-sender-cost": 31.5,
++          "receiver-cut-equal-sender-transport": 31.5,
++          "no-direct-communication-no-projection-cost": 31.5
++        },
++        "registered_direction_passed": true
++      },
++      {
++        "seed": 15106,
++        "damage_by_arm": {
++          "intact-communication": 0.0,
++          "balanced-opposite-content-equal-cost": 63.0,
++          "zero-content-equal-cost": 31.5,
++          "transport-cut-equal-sender-cost": 31.5,
++          "receiver-cut-equal-sender-transport": 31.5,
++          "no-direct-communication-no-projection-cost": 31.5
++        },
++        "registered_direction_passed": true
++      }
++    ]
++  },
++  "ecological_outcomes": {
++    "receiver-current-visible": {
++      "intact-communication": {
++        "alive": {
++          "min": 299.0,
++          "median": 349.5,
++          "max": 386.0
++        },
++        "births_total": {
++          "min": 328.0,
++          "median": 361.0,
++          "max": 389.0
++        },
++        "deaths_total": {
++          "min": 249.0,
++          "median": 265.0,
++          "max": 292.0
++        },
++        "cumulative_births_per_initial": {
++          "min": 1.28125,
++          "median": 1.41015625,
++          "max": 1.51953125
++        },
++        "living_descendants_per_initial": {
++          "min": 0.7890625,
++          "median": 0.962890625,
++          "max": 1.0703125
++        },
++        "mean_generation": {
++          "min": 0.862876254180602,
++          "median": 0.9580433727140314,
++          "max": 1.0796703296703296
++        },
++        "founder_alive_fraction": {
++          "min": 0.2774725274725275,
++          "median": 0.30076634296174487,
++          "max": 0.34328358208955223
++        },
++        "energy_mean": {
++          "min": 0.895656309146621,
++          "median": 0.9377652748180769,
++          "max": 0.9574306428312903
++        },
++        "energy_sum": {
++          "min": 267.80123643483967,
++          "median": 327.44862037245184,
++          "max": 367.0622728143353
++        },
++        "integrity_mean": {
++          "min": 0.9494948511693015,
++          "median": 0.9584777476932176,
++          "max": 0.9628690701884193
++        },
++        "integrity_sum": {
++          "min": 284.57262283563614,
++          "median": 334.516905605793,
++          "max": 370.6150718331337
++        },
++        "task_sender_energy_debit_total": {
++          "min": 1.6813201904296875,
++          "median": 1.6813201904296875,
++          "max": 1.6813201904296875
++        },
++        "task_receiver_integrity_damage_total": {
++          "min": 0.0,
++          "median": 0.0,
++          "max": 0.0
++        },
++        "harvested_resources": [
++          {
++            "min": 4754.078191093169,
++            "median": 4926.857371067163,
++            "max": 5268.794755958021
++          },
++          {
++            "min": 4806.268749944866,
++            "median": 4937.281805210281,
++            "max": 5344.828731711954
++          },
++          {
++            "min": 4893.568811366335,
++            "median": 5017.167995648459,
++            "max": 5184.646667680703
++          },
++          {
++            "min": 4886.685172967613,
++            "median": 5091.199546579272,
++            "max": 5405.784659799188
++          }
++        ],
++        "requested_harvest_resources": [
++          {
++            "min": 5008.9082982987165,
++            "median": 5204.382192556746,
++            "max": 5988.58477047272
++          },
++          {
++            "min": 5090.310840899125,
++            "median": 5275.130962953903,
++            "max": 6055.890958542004
++          },
++          {
++            "min": 5072.328331623226,
++            "median": 5273.929340397939,
++            "max": 5484.019967798144
++          },
++          {
++            "min": 4920.706981100142,
++            "median": 5137.147678827867,
++            "max": 5609.450164876878
++          }
++        ]
++      },
++      "balanced-opposite-content-equal-cost": {
++        "alive": {
++          "min": 299.0,
++          "median": 349.5,
++          "max": 386.0
++        },
++        "births_total": {
++          "min": 328.0,
++          "median": 361.0,
++          "max": 389.0
++        },
++        "deaths_total": {
++          "min": 249.0,
++          "median": 265.0,
++          "max": 292.0
++        },
++        "cumulative_births_per_initial": {
++          "min": 1.28125,
++          "median": 1.41015625,
++          "max": 1.51953125
++        },
++        "living_descendants_per_initial": {
++          "min": 0.7890625,
++          "median": 0.962890625,
++          "max": 1.0703125
++        },
++        "mean_generation": {
++          "min": 0.862876254180602,
++          "median": 0.9580433727140314,
++          "max": 1.0796703296703296
++        },
++        "founder_alive_fraction": {
++          "min": 0.2774725274725275,
++          "median": 0.30076634296174487,
++          "max": 0.34328358208955223
++        },
++        "energy_mean": {
++          "min": 0.895656309146621,
++          "median": 0.9377652748180769,
++          "max": 0.9574306428312903
++        },
++        "energy_sum": {
++          "min": 267.80123643483967,
++          "median": 327.44862037245184,
++          "max": 367.0622728143353
++        },
++        "integrity_mean": {
++          "min": 0.9494948511693015,
++          "median": 0.9584777476932176,
++          "max": 0.9628690701884193
++        },
++        "integrity_sum": {
++          "min": 284.57262283563614,
++          "median": 334.516905605793,
++          "max": 370.6150718331337
++        },
++        "task_sender_energy_debit_total": {
++          "min": 1.6813201904296875,
++          "median": 1.6813201904296875,
++          "max": 1.6813201904296875
++        },
++        "task_receiver_integrity_damage_total": {
++          "min": 0.0,
++          "median": 0.0,
++          "max": 0.0
++        },
++        "harvested_resources": [
++          {
++            "min": 4754.078191093169,
++            "median": 4926.857371067163,
++            "max": 5268.794755958021
++          },
++          {
++            "min": 4806.268749944866,
++            "median": 4937.281805210281,
++            "max": 5344.828731711954
++          },
++          {
++            "min": 4893.568811366335,
++            "median": 5017.167995648459,
++            "max": 5184.646667680703
++          },
++          {
++            "min": 4886.685172967613,
++            "median": 5091.199546579272,
++            "max": 5405.784659799188
++          }
++        ],
++        "requested_harvest_resources": [
++          {
++            "min": 5008.9082982987165,
++            "median": 5204.382192556746,
++            "max": 5988.58477047272
++          },
++          {
++            "min": 5090.310840899125,
++            "median": 5275.130962953903,
++            "max": 6055.890958542004
++          },
++          {
++            "min": 5072.328331623226,
++            "median": 5273.929340397939,
++            "max": 5484.019967798144
++          },
++          {
++            "min": 4920.706981100142,
++            "median": 5137.147678827867,
++            "max": 5609.450164876878
++          }
++        ]
++      },
++      "zero-content-equal-cost": {
++        "alive": {
++          "min": 299.0,
++          "median": 349.5,
++          "max": 386.0
++        },
++        "births_total": {
++          "min": 328.0,
++          "median": 361.0,
++          "max": 389.0
++        },
++        "deaths_total": {
++          "min": 249.0,
++          "median": 265.0,
++          "max": 292.0
++        },
++        "cumulative_births_per_initial": {
++          "min": 1.28125,
++          "median": 1.41015625,
++          "max": 1.51953125
++        },
++        "living_descendants_per_initial": {
++          "min": 0.7890625,
++          "median": 0.962890625,
++          "max": 1.0703125
++        },
++        "mean_generation": {
++          "min": 0.862876254180602,
++          "median": 0.9580433727140314,
++          "max": 1.0796703296703296
++        },
++        "founder_alive_fraction": {
++          "min": 0.2774725274725275,
++          "median": 0.30076634296174487,
++          "max": 0.34328358208955223
++        },
++        "energy_mean": {
++          "min": 0.895656309146621,
++          "median": 0.9377652748180769,
++          "max": 0.9574306428312903
++        },
++        "energy_sum": {
++          "min": 267.80123643483967,
++          "median": 327.44862037245184,
++          "max": 367.0622728143353
++        },
++        "integrity_mean": {
++          "min": 0.9494948511693015,
++          "median": 0.9584777476932176,
++          "max": 0.9628690701884193
++        },
++        "integrity_sum": {
++          "min": 284.57262283563614,
++          "median": 334.516905605793,
++          "max": 370.6150718331337
++        },
++        "task_sender_energy_debit_total": {
++          "min": 1.6813201904296875,
++          "median": 1.6813201904296875,
++          "max": 1.6813201904296875
++        },
++        "task_receiver_integrity_damage_total": {
++          "min": 0.0,
++          "median": 0.0,
++          "max": 0.0
++        },
++        "harvested_resources": [
++          {
++            "min": 4754.078191093169,
++            "median": 4926.857371067163,
++            "max": 5268.794755958021
++          },
++          {
++            "min": 4806.268749944866,
++            "median": 4937.281805210281,
++            "max": 5344.828731711954
++          },
++          {
++            "min": 4893.568811366335,
++            "median": 5017.167995648459,
++            "max": 5184.646667680703
++          },
++          {
++            "min": 4886.685172967613,
++            "median": 5091.199546579272,
++            "max": 5405.784659799188
++          }
++        ],
++        "requested_harvest_resources": [
++          {
++            "min": 5008.9082982987165,
++            "median": 5204.382192556746,
++            "max": 5988.58477047272
++          },
++          {
++            "min": 5090.310840899125,
++            "median": 5275.130962953903,
++            "max": 6055.890958542004
++          },
++          {
++            "min": 5072.328331623226,
++            "median": 5273.929340397939,
++            "max": 5484.019967798144
++          },
++          {
++            "min": 4920.706981100142,
++            "median": 5137.147678827867,
++            "max": 5609.450164876878
++          }
++        ]
++      },
++      "transport-cut-equal-sender-cost": {
++        "alive": {
++          "min": 299.0,
++          "median": 349.5,
++          "max": 386.0
++        },
++        "births_total": {
++          "min": 328.0,
++          "median": 361.0,
++          "max": 389.0
++        },
++        "deaths_total": {
++          "min": 249.0,
++          "median": 265.0,
++          "max": 292.0
++        },
++        "cumulative_births_per_initial": {
++          "min": 1.28125,
++          "median": 1.41015625,
++          "max": 1.51953125
++        },
++        "living_descendants_per_initial": {
++          "min": 0.7890625,
++          "median": 0.962890625,
++          "max": 1.0703125
++        },
++        "mean_generation": {
++          "min": 0.862876254180602,
++          "median": 0.9580433727140314,
++          "max": 1.0796703296703296
++        },
++        "founder_alive_fraction": {
++          "min": 0.2774725274725275,
++          "median": 0.30076634296174487,
++          "max": 0.34328358208955223
++        },
++        "energy_mean": {
++          "min": 0.895656309146621,
++          "median": 0.9377652748180769,
++          "max": 0.9574306428312903
++        },
++        "energy_sum": {
++          "min": 267.80123643483967,
++          "median": 327.44862037245184,
++          "max": 367.0622728143353
++        },
++        "integrity_mean": {
++          "min": 0.9494948511693015,
++          "median": 0.9584777476932176,
++          "max": 0.9628690701884193
++        },
++        "integrity_sum": {
++          "min": 284.57262283563614,
++          "median": 334.516905605793,
++          "max": 370.6150718331337
++        },
++        "task_sender_energy_debit_total": {
++          "min": 1.6813201904296875,
++          "median": 1.6813201904296875,
++          "max": 1.6813201904296875
++        },
++        "task_receiver_integrity_damage_total": {
++          "min": 0.0,
++          "median": 0.0,
++          "max": 0.0
++        },
++        "harvested_resources": [
++          {
++            "min": 4754.078191093169,
++            "median": 4926.857371067163,
++            "max": 5268.794755958021
++          },
++          {
++            "min": 4806.268749944866,
++            "median": 4937.281805210281,
++            "max": 5344.828731711954
++          },
++          {
++            "min": 4893.568811366335,
++            "median": 5017.167995648459,
++            "max": 5184.646667680703
++          },
++          {
++            "min": 4886.685172967613,
++            "median": 5091.199546579272,
++            "max": 5405.784659799188
++          }
++        ],
++        "requested_harvest_resources": [
++          {
++            "min": 5008.9082982987165,
++            "median": 5204.382192556746,
++            "max": 5988.58477047272
++          },
++          {
++            "min": 5090.310840899125,
++            "median": 5275.130962953903,
++            "max": 6055.890958542004
++          },
++          {
++            "min": 5072.328331623226,
++            "median": 5273.929340397939,
++            "max": 5484.019967798144
++          },
++          {
++            "min": 4920.706981100142,
++            "median": 5137.147678827867,
++            "max": 5609.450164876878
++          }
++        ]
++      },
++      "receiver-cut-equal-sender-transport": {
++        "alive": {
++          "min": 299.0,
++          "median": 349.5,
++          "max": 386.0
++        },
++        "births_total": {
++          "min": 328.0,
++          "median": 361.0,
++          "max": 389.0
++        },
++        "deaths_total": {
++          "min": 249.0,
++          "median": 265.0,
++          "max": 292.0
++        },
++        "cumulative_births_per_initial": {
++          "min": 1.28125,
++          "median": 1.41015625,
++          "max": 1.51953125
++        },
++        "living_descendants_per_initial": {
++          "min": 0.7890625,
++          "median": 0.962890625,
++          "max": 1.0703125
++        },
++        "mean_generation": {
++          "min": 0.862876254180602,
++          "median": 0.9580433727140314,
++          "max": 1.0796703296703296
++        },
++        "founder_alive_fraction": {
++          "min": 0.2774725274725275,
++          "median": 0.30076634296174487,
++          "max": 0.34328358208955223
++        },
++        "energy_mean": {
++          "min": 0.895656309146621,
++          "median": 0.9377652748180769,
++          "max": 0.9574306428312903
++        },
++        "energy_sum": {
++          "min": 267.80123643483967,
++          "median": 327.44862037245184,
++          "max": 367.0622728143353
++        },
++        "integrity_mean": {
++          "min": 0.9494948511693015,
++          "median": 0.9584777476932176,
++          "max": 0.9628690701884193
++        },
++        "integrity_sum": {
++          "min": 284.57262283563614,
++          "median": 334.516905605793,
++          "max": 370.6150718331337
++        },
++        "task_sender_energy_debit_total": {
++          "min": 1.6813201904296875,
++          "median": 1.6813201904296875,
++          "max": 1.6813201904296875
++        },
++        "task_receiver_integrity_damage_total": {
++          "min": 0.0,
++          "median": 0.0,
++          "max": 0.0
++        },
++        "harvested_resources": [
++          {
++            "min": 4754.078191093169,
++            "median": 4926.857371067163,
++            "max": 5268.794755958021
++          },
++          {
++            "min": 4806.268749944866,
++            "median": 4937.281805210281,
++            "max": 5344.828731711954
++          },
++          {
++            "min": 4893.568811366335,
++            "median": 5017.167995648459,
++            "max": 5184.646667680703
++          },
++          {
++            "min": 4886.685172967613,
++            "median": 5091.199546579272,
++            "max": 5405.784659799188
++          }
++        ],
++        "requested_harvest_resources": [
++          {
++            "min": 5008.9082982987165,
++            "median": 5204.382192556746,
++            "max": 5988.58477047272
++          },
++          {
++            "min": 5090.310840899125,
++            "median": 5275.130962953903,
++            "max": 6055.890958542004
++          },
++          {
++            "min": 5072.328331623226,
++            "median": 5273.929340397939,
++            "max": 5484.019967798144
++          },
++          {
++            "min": 4920.706981100142,
++            "median": 5137.147678827867,
++            "max": 5609.450164876878
++          }
++        ]
++      },
++      "no-direct-communication-no-projection-cost": {
++        "alive": {
++          "min": 299.0,
++          "median": 349.5,
++          "max": 386.0
++        },
++        "births_total": {
++          "min": 328.0,
++          "median": 361.0,
++          "max": 389.0
++        },
++        "deaths_total": {
++          "min": 249.0,
++          "median": 265.0,
++          "max": 292.0
++        },
++        "cumulative_births_per_initial": {
++          "min": 1.28125,
++          "median": 1.41015625,
++          "max": 1.51953125
++        },
++        "living_descendants_per_initial": {
++          "min": 0.7890625,
++          "median": 0.962890625,
++          "max": 1.0703125
++        },
++        "mean_generation": {
++          "min": 0.862876254180602,
++          "median": 0.9580433727140314,
++          "max": 1.0796703296703296
++        },
++        "founder_alive_fraction": {
++          "min": 0.2774725274725275,
++          "median": 0.30076634296174487,
++          "max": 0.34328358208955223
++        },
++        "energy_mean": {
++          "min": 0.8956590956139275,
++          "median": 0.9377676219762423,
++          "max": 0.9574328981421737
++        },
++        "energy_sum": {
++          "min": 267.80206958856434,
++          "median": 327.4494386995211,
++          "max": 367.063138512196
++        },
++        "integrity_mean": {
++          "min": 0.9494948511693015,
++          "median": 0.9584777476932176,
++          "max": 0.9628690701884193
++        },
++        "integrity_sum": {
++          "min": 284.57262283563614,
++          "median": 334.516905605793,
++          "max": 370.6150718331337
++        },
++        "task_sender_energy_debit_total": {
++          "min": 1.6799983978271484,
++          "median": 1.6799983978271484,
++          "max": 1.6799983978271484
++        },
++        "task_receiver_integrity_damage_total": {
++          "min": 0.0,
++          "median": 0.0,
++          "max": 0.0
++        },
++        "harvested_resources": [
++          {
++            "min": 4754.078191093169,
++            "median": 4926.857371067163,
++            "max": 5268.794755958021
++          },
++          {
++            "min": 4806.268749944866,
++            "median": 4937.281805210281,
++            "max": 5344.828731711954
++          },
++          {
++            "min": 4893.568811366335,
++            "median": 5017.167995648459,
++            "max": 5184.646667680703
++          },
++          {
++            "min": 4886.685172967613,
++            "median": 5091.199546579272,
++            "max": 5405.784659799188
++          }
++        ],
++        "requested_harvest_resources": [
++          {
++            "min": 5008.9082982987165,
++            "median": 5204.382192556746,
++            "max": 5988.58477047272
++          },
++          {
++            "min": 5090.310840899125,
++            "median": 5275.130962953903,
++            "max": 6055.890958542004
++          },
++          {
++            "min": 5072.328331623226,
++            "median": 5273.929340397939,
++            "max": 5484.019967798144
++          },
++          {
++            "min": 4920.706981100142,
++            "median": 5137.147678827867,
++            "max": 5609.450164876878
++          }
++        ]
++      }
++    },
++    "sender-only-asymmetric": {
++      "intact-communication": {
++        "alive": {
++          "min": 299.0,
++          "median": 349.5,
++          "max": 386.0
++        },
++        "births_total": {
++          "min": 328.0,
++          "median": 361.0,
++          "max": 389.0
++        },
++        "deaths_total": {
++          "min": 249.0,
++          "median": 265.0,
++          "max": 292.0
++        },
++        "cumulative_births_per_initial": {
++          "min": 1.28125,
++          "median": 1.41015625,
++          "max": 1.51953125
++        },
++        "living_descendants_per_initial": {
++          "min": 0.7890625,
++          "median": 0.962890625,
++          "max": 1.0703125
++        },
++        "mean_generation": {
++          "min": 0.862876254180602,
++          "median": 0.9580433727140314,
++          "max": 1.0796703296703296
++        },
++        "founder_alive_fraction": {
++          "min": 0.2774725274725275,
++          "median": 0.30076634296174487,
++          "max": 0.34328358208955223
++        },
++        "energy_mean": {
++          "min": 0.895656309146621,
++          "median": 0.9377652748180769,
++          "max": 0.9574306428312903
++        },
++        "energy_sum": {
++          "min": 267.80123643483967,
++          "median": 327.44862037245184,
++          "max": 367.0622728143353
++        },
++        "integrity_mean": {
++          "min": 0.9494948511693015,
++          "median": 0.9584777476932176,
++          "max": 0.9628690701884193
++        },
++        "integrity_sum": {
++          "min": 284.57262283563614,
++          "median": 334.516905605793,
++          "max": 370.6150718331337
++        },
++        "task_sender_energy_debit_total": {
++          "min": 1.6813201904296875,
++          "median": 1.6813201904296875,
++          "max": 1.6813201904296875
++        },
++        "task_receiver_integrity_damage_total": {
++          "min": 0.0,
++          "median": 0.0,
++          "max": 0.0
++        },
++        "harvested_resources": [
++          {
++            "min": 4754.078191093169,
++            "median": 4926.857371067163,
++            "max": 5268.794755958021
++          },
++          {
++            "min": 4806.268749944866,
++            "median": 4937.281805210281,
++            "max": 5344.828731711954
++          },
++          {
++            "min": 4893.568811366335,
++            "median": 5017.167995648459,
++            "max": 5184.646667680703
++          },
++          {
++            "min": 4886.685172967613,
++            "median": 5091.199546579272,
++            "max": 5405.784659799188
++          }
++        ],
++        "requested_harvest_resources": [
++          {
++            "min": 5008.9082982987165,
++            "median": 5204.382192556746,
++            "max": 5988.58477047272
++          },
++          {
++            "min": 5090.310840899125,
++            "median": 5275.130962953903,
++            "max": 6055.890958542004
++          },
++          {
++            "min": 5072.328331623226,
++            "median": 5273.929340397939,
++            "max": 5484.019967798144
++          },
++          {
++            "min": 4920.706981100142,
++            "median": 5137.147678827867,
++            "max": 5609.450164876878
++          }
++        ]
++      },
++      "balanced-opposite-content-equal-cost": {
++        "alive": {
++          "min": 282.0,
++          "median": 318.0,
++          "max": 371.0
++        },
++        "births_total": {
++          "min": 329.0,
++          "median": 351.0,
++          "max": 391.0
++        },
++        "deaths_total": {
++          "min": 264.0,
++          "median": 292.5,
++          "max": 308.0
++        },
++        "cumulative_births_per_initial": {
++          "min": 1.28515625,
++          "median": 1.37109375,
++          "max": 1.52734375
++        },
++        "living_descendants_per_initial": {
++          "min": 0.8046875,
++          "median": 0.908203125,
++          "max": 1.10546875
++        },
++        "mean_generation": {
++          "min": 0.975177304964539,
++          "median": 1.0713804713804713,
++          "max": 1.1159420289855073
++        },
++        "founder_alive_fraction": {
++          "min": 0.2371967654986523,
++          "median": 0.2409247757073844,
++          "max": 0.30218068535825543
++        },
++        "energy_mean": {
++          "min": 0.8889182934485306,
++          "median": 0.9216236785916536,
++          "max": 0.9825026876573998
++        },
++        "energy_sum": {
++          "min": 252.50112868193537,
++          "median": 297.41555940452963,
++          "max": 342.03728085313924
++        },
++        "integrity_mean": {
++          "min": 0.9358175764341964,
++          "median": 0.9440831830255254,
++          "max": 0.9473725561745404
++        },
++        "integrity_sum": {
++          "min": 264.2279714643955,
++          "median": 299.3077963925898,
++          "max": 351.4752183407545
++        },
++        "task_sender_energy_debit_total": {
++          "min": 1.6813201904296875,
++          "median": 1.6813201904296875,
++          "max": 1.6813201904296875
++        },
++        "task_receiver_integrity_damage_total": {
++          "min": 63.0,
++          "median": 63.0,
++          "max": 63.0
++        },
++        "harvested_resources": [
++          {
++            "min": 4623.234851139598,
++            "median": 4761.919219404459,
++            "max": 5060.864923262969
++          },
++          {
++            "min": 4692.580898253247,
++            "median": 4853.996494594496,
++            "max": 5136.468965291046
++          },
++          {
++            "min": 4724.891832631081,
++            "median": 4824.859967639204,
++            "max": 5008.203115042299
++          },
++          {
++            "min": 4793.3795806095,
++            "median": 4888.59405471012,
++            "max": 5301.458469346166
++          }
++        ],
++        "requested_harvest_resources": [
++          {
++            "min": 4828.417011255398,
++            "median": 5084.280202004127,
++            "max": 5815.882770970464
++          },
++          {
++            "min": 4991.682717429474,
++            "median": 5211.212833499536,
++            "max": 5881.972189815715
++          },
++          {
++            "min": 4897.519102199003,
++            "median": 5082.030529492535,
++            "max": 5382.95037884824
++          },
++          {
++            "min": 4830.91501429677,
++            "median": 4937.260264012963,
++            "max": 5528.733047615737
++          }
++        ]
++      },
++      "zero-content-equal-cost": {
++        "alive": {
++          "min": 292.0,
++          "median": 339.0,
++          "max": 370.0
++        },
++        "births_total": {
++          "min": 330.0,
++          "median": 362.5,
++          "max": 388.0
++        },
++        "deaths_total": {
++          "min": 274.0,
++          "median": 279.0,
++          "max": 294.0
++        },
++        "cumulative_births_per_initial": {
++          "min": 1.2890625,
++          "median": 1.416015625,
++          "max": 1.515625
++        },
++        "living_descendants_per_initial": {
++          "min": 0.76171875,
++          "median": 0.9609375,
++          "max": 1.0625
++        },
++        "mean_generation": {
++          "min": 0.8938356164383562,
++          "median": 1.0139854139854139,
++          "max": 1.0941828254847645
++        },
++        "founder_alive_fraction": {
++          "min": 0.24653739612188366,
++          "median": 0.282046332046332,
++          "max": 0.3321917808219178
++        },
++        "energy_mean": {
++          "min": 0.8761245984590472,
++          "median": 0.9389255072930809,
++          "max": 0.9652287880692199
++        },
++        "energy_sum": {
++          "min": 255.82838275004178,
++          "median": 322.27453460358083,
++          "max": 348.91372586786747
++        },
++        "integrity_mean": {
++          "min": 0.9390148923362363,
++          "median": 0.947853615149729,
++          "max": 0.9579619108422383
++        },
++        "integrity_sum": {
++          "min": 274.192348562181,
++          "median": 321.3175059631467,
++          "max": 354.44590701162815
++        },
++        "task_sender_energy_debit_total": {
++          "min": 1.6813201904296875,
++          "median": 1.6813201904296875,
++          "max": 1.6813201904296875
++        },
++        "task_receiver_integrity_damage_total": {
++          "min": 31.5,
++          "median": 31.5,
++          "max": 31.5
++        },
++        "harvested_resources": [
++          {
++            "min": 4698.937780814245,
++            "median": 4905.859067621641,
++            "max": 5184.845196729992
++          },
++          {
++            "min": 4725.9147361582145,
++            "median": 4926.952995478641,
++            "max": 5249.859799448401
++          },
++          {
++            "min": 4816.42208567448,
++            "median": 4943.832730060443,
++            "max": 5067.930763022043
++          },
++          {
++            "min": 4848.913890244439,
++            "median": 5038.595900834538,
++            "max": 5311.493853433058
++          }
++        ],
++        "requested_harvest_resources": [
++          {
++            "min": 4944.378748001531,
++            "median": 5220.504079090431,
++            "max": 5882.911099774763
++          },
++          {
++            "min": 5041.622406061739,
++            "median": 5307.540259672329,
++            "max": 5960.892864931375
++          },
++          {
++            "min": 4994.132819470018,
++            "median": 5175.932927134447,
++            "max": 5382.30330417864
++          },
++          {
++            "min": 4882.585812019184,
++            "median": 5103.8209336409345,
++            "max": 5497.137396292761
++          }
++        ]
++      },
++      "transport-cut-equal-sender-cost": {
++        "alive": {
++          "min": 292.0,
++          "median": 339.0,
++          "max": 370.0
++        },
++        "births_total": {
++          "min": 330.0,
++          "median": 362.5,
++          "max": 388.0
++        },
++        "deaths_total": {
++          "min": 274.0,
++          "median": 279.0,
++          "max": 294.0
++        },
++        "cumulative_births_per_initial": {
++          "min": 1.2890625,
++          "median": 1.416015625,
++          "max": 1.515625
++        },
++        "living_descendants_per_initial": {
++          "min": 0.76171875,
++          "median": 0.9609375,
++          "max": 1.0625
++        },
++        "mean_generation": {
++          "min": 0.8938356164383562,
++          "median": 1.0139854139854139,
++          "max": 1.0941828254847645
++        },
++        "founder_alive_fraction": {
++          "min": 0.24653739612188366,
++          "median": 0.282046332046332,
++          "max": 0.3321917808219178
++        },
++        "energy_mean": {
++          "min": 0.8761245984590472,
++          "median": 0.9389255072930809,
++          "max": 0.9652287880692199
++        },
++        "energy_sum": {
++          "min": 255.82838275004178,
++          "median": 322.27453460358083,
++          "max": 348.91372586786747
++        },
++        "integrity_mean": {
++          "min": 0.9390148923362363,
++          "median": 0.947853615149729,
++          "max": 0.9579619108422383
++        },
++        "integrity_sum": {
++          "min": 274.192348562181,
++          "median": 321.3175059631467,
++          "max": 354.44590701162815
++        },
++        "task_sender_energy_debit_total": {
++          "min": 1.6813201904296875,
++          "median": 1.6813201904296875,
++          "max": 1.6813201904296875
++        },
++        "task_receiver_integrity_damage_total": {
++          "min": 31.5,
++          "median": 31.5,
++          "max": 31.5
++        },
++        "harvested_resources": [
++          {
++            "min": 4698.937780814245,
++            "median": 4905.859067621641,
++            "max": 5184.845196729992
++          },
++          {
++            "min": 4725.9147361582145,
++            "median": 4926.952995478641,
++            "max": 5249.859799448401
++          },
++          {
++            "min": 4816.42208567448,
++            "median": 4943.832730060443,
++            "max": 5067.930763022043
++          },
++          {
++            "min": 4848.913890244439,
++            "median": 5038.595900834538,
++            "max": 5311.493853433058
++          }
++        ],
++        "requested_harvest_resources": [
++          {
++            "min": 4944.378748001531,
++            "median": 5220.504079090431,
++            "max": 5882.911099774763
++          },
++          {
++            "min": 5041.622406061739,
++            "median": 5307.540259672329,
++            "max": 5960.892864931375
++          },
++          {
++            "min": 4994.132819470018,
++            "median": 5175.932927134447,
++            "max": 5382.30330417864
++          },
++          {
++            "min": 4882.585812019184,
++            "median": 5103.8209336409345,
++            "max": 5497.137396292761
++          }
++        ]
++      },
++      "receiver-cut-equal-sender-transport": {
++        "alive": {
++          "min": 292.0,
++          "median": 339.0,
++          "max": 370.0
++        },
++        "births_total": {
++          "min": 330.0,
++          "median": 362.5,
++          "max": 388.0
++        },
++        "deaths_total": {
++          "min": 274.0,
++          "median": 279.0,
++          "max": 294.0
++        },
++        "cumulative_births_per_initial": {
++          "min": 1.2890625,
++          "median": 1.416015625,
++          "max": 1.515625
++        },
++        "living_descendants_per_initial": {
++          "min": 0.76171875,
++          "median": 0.9609375,
++          "max": 1.0625
++        },
++        "mean_generation": {
++          "min": 0.8938356164383562,
++          "median": 1.0139854139854139,
++          "max": 1.0941828254847645
++        },
++        "founder_alive_fraction": {
++          "min": 0.24653739612188366,
++          "median": 0.282046332046332,
++          "max": 0.3321917808219178
++        },
++        "energy_mean": {
++          "min": 0.8761245984590472,
++          "median": 0.9389255072930809,
++          "max": 0.9652287880692199
++        },
++        "energy_sum": {
++          "min": 255.82838275004178,
++          "median": 322.27453460358083,
++          "max": 348.91372586786747
++        },
++        "integrity_mean": {
++          "min": 0.9390148923362363,
++          "median": 0.947853615149729,
++          "max": 0.9579619108422383
++        },
++        "integrity_sum": {
++          "min": 274.192348562181,
++          "median": 321.3175059631467,
++          "max": 354.44590701162815
++        },
++        "task_sender_energy_debit_total": {
++          "min": 1.6813201904296875,
++          "median": 1.6813201904296875,
++          "max": 1.6813201904296875
++        },
++        "task_receiver_integrity_damage_total": {
++          "min": 31.5,
++          "median": 31.5,
++          "max": 31.5
++        },
++        "harvested_resources": [
++          {
++            "min": 4698.937780814245,
++            "median": 4905.859067621641,
++            "max": 5184.845196729992
++          },
++          {
++            "min": 4725.9147361582145,
++            "median": 4926.952995478641,
++            "max": 5249.859799448401
++          },
++          {
++            "min": 4816.42208567448,
++            "median": 4943.832730060443,
++            "max": 5067.930763022043
++          },
++          {
++            "min": 4848.913890244439,
++            "median": 5038.595900834538,
++            "max": 5311.493853433058
++          }
++        ],
++        "requested_harvest_resources": [
++          {
++            "min": 4944.378748001531,
++            "median": 5220.504079090431,
++            "max": 5882.911099774763
++          },
++          {
++            "min": 5041.622406061739,
++            "median": 5307.540259672329,
++            "max": 5960.892864931375
++          },
++          {
++            "min": 4994.132819470018,
++            "median": 5175.932927134447,
++            "max": 5382.30330417864
++          },
++          {
++            "min": 4882.585812019184,
++            "median": 5103.8209336409345,
++            "max": 5497.137396292761
++          }
++        ]
++      },
++      "no-direct-communication-no-projection-cost": {
++        "alive": {
++          "min": 292.0,
++          "median": 339.0,
++          "max": 370.0
++        },
++        "births_total": {
++          "min": 330.0,
++          "median": 362.5,
++          "max": 388.0
++        },
++        "deaths_total": {
++          "min": 274.0,
++          "median": 279.0,
++          "max": 294.0
++        },
++        "cumulative_births_per_initial": {
++          "min": 1.2890625,
++          "median": 1.416015625,
++          "max": 1.515625
++        },
++        "living_descendants_per_initial": {
++          "min": 0.76171875,
++          "median": 0.9609375,
++          "max": 1.0625
++        },
++        "mean_generation": {
++          "min": 0.8938356164383562,
++          "median": 1.0139854139854139,
++          "max": 1.0941828254847645
++        },
++        "founder_alive_fraction": {
++          "min": 0.24653739612188366,
++          "median": 0.282046332046332,
++          "max": 0.3321917808219178
++        },
++        "energy_mean": {
++          "min": 0.8761275623612463,
++          "median": 0.9389277146302799,
++          "max": 0.9652309727567451
++        },
++        "energy_sum": {
++          "min": 255.82924820948392,
++          "median": 322.275250678882,
++          "max": 348.91460682451725
++        },
++        "integrity_mean": {
++          "min": 0.9390148923362363,
++          "median": 0.947853615149729,
++          "max": 0.9579619108422383
++        },
++        "integrity_sum": {
++          "min": 274.192348562181,
++          "median": 321.3175059631467,
++          "max": 354.44590701162815
++        },
++        "task_sender_energy_debit_total": {
++          "min": 1.6799983978271484,
++          "median": 1.6799983978271484,
++          "max": 1.6799983978271484
++        },
++        "task_receiver_integrity_damage_total": {
++          "min": 31.5,
++          "median": 31.5,
++          "max": 31.5
++        },
++        "harvested_resources": [
++          {
++            "min": 4698.937780814245,
++            "median": 4905.859067621641,
++            "max": 5184.845196729992
++          },
++          {
++            "min": 4725.9147361582145,
++            "median": 4926.952995478641,
++            "max": 5249.859799448401
++          },
++          {
++            "min": 4816.42208567448,
++            "median": 4943.832730060443,
++            "max": 5067.930763022043
++          },
++          {
++            "min": 4848.913890244439,
++            "median": 5038.595900834538,
++            "max": 5311.493853433058
++          }
++        ],
++        "requested_harvest_resources": [
++          {
++            "min": 4944.378748001531,
++            "median": 5220.504079090431,
++            "max": 5882.911099774763
++          },
++          {
++            "min": 5041.622406061739,
++            "median": 5307.540259672329,
++            "max": 5960.892864931375
++          },
++          {
++            "min": 4994.132819470018,
++            "median": 5175.932927134447,
++            "max": 5382.30330417864
++          },
++          {
++            "min": 4882.585812019184,
++            "median": 5103.8209336409345,
++            "max": 5497.137396292761
++          }
++        ]
++      }
++    }
++  },
++  "study_contract": {
++    "passed": true,
++    "fixed_C4b_protocol_only_scientific_instrument": true,
++    "sender_receiver_roles_study_only": true,
++    "task_resource_bundle_injected": false,
++    "single_resource_feedback_used": false,
++    "entity_or_lineage_feedback_used": false,
++    "communication_evolved_or_learned_in_study": false,
++    "scalar_composite_score_used": false
++  },
++  "authorized_claims": [
++    "the qualified C4b causal communication instrument can be embedded into a real 256-founder birth/death turnover world while preserving preregistered paired support, sender physical debit and receiver task-consequence accounting",
++    "under the fixed scientific-instrument protocol, asymmetric receivers retain the C4b communication-dependent action effect while reactive receivers remain correct without depending on communication content",
++    "registered receiver task integrity damage is lower for intact communication than zero-content, transport-cut and no-direct controls on every qualified source"
++  ],
++  "forbidden_claims": [
++    "the fixed C4b carrier protocol is an evolved or learned language",
++    "sender/receiver roles evolved or are inherited",
++    "communication improved general fitness or was naturally selected",
++    "demographic or resource differences are a scalar communication value",
++    "structured sensory ingress or ST-0 is implemented",
++    "object reference, syntax or compositional language is qualified"
++  ],
++  "ecological_communication_bridge_qualified": true,
++  "evolved_communication_claim_authorized": false,
++  "fitness_or_natural_selection_claim_authorized": false,
++  "language_claim_authorized": false,
++  "next_stage": "If independently replicated or otherwise preregistered, separate fixed-instrument ecological consequence from evolution of sender/receiver signaling behavior; do not treat C5 as evolved communication.",
++  "assessment_sha256": "d785facf27a633cb455b6b35eca4504e9ddb8ede85337e17ddb3fe4f6b050937"
++}
+\ No newline at end of file

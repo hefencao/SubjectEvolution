@@ -1,0 +1,206 @@
+{
+  "schema": "se-exact-patch-replay-v1",
+  "baseline": {
+    "ref": "69384ef287e8096f3a4acad152a0a52eb0806723",
+    "commit": "69384ef287e8096f3a4acad152a0a52eb0806723",
+    "tree": "466524ec43d35adb7d6f12628bbd9b1c132f515d"
+  },
+  "exploration": {
+    "branch": "main-exp/communication-c5-result-replication",
+    "head": "f155fec25166061d85e57e98e301e99bcb2ce79c",
+    "tree": "dc1fce5d3fd343b0c76cceab1c8344d8f7cc2aed",
+    "commits": [
+      {
+        "index": 1,
+        "commit": "e40a9966c894600f79538f7e1c6efdb0803c7643",
+        "tree": "4ca63b5acefc7b2f5f14d8702c0b2488205be154",
+        "parent": "69384ef287e8096f3a4acad152a0a52eb0806723",
+        "subject": "[MAIN-EXP] communication: preregister C5 ecological bridge local panel",
+        "patch": "patches/exploration/0001-e40a9966c894-MAIN-EXP-communication-preregister-C5-ecological-bridge-local-panel.patch",
+        "patch_sha256": "fa87f5864df76f67af6556acd900c2bbe36d5c820922eb741f1cf491fdce7f51",
+        "author_name": "hefencao",
+        "author_email": "hefencao@gmail.com",
+        "author_date": "@1786092565 +0000",
+        "committer_name": "hefencao",
+        "committer_email": "hefencao@gmail.com",
+        "committer_date": "@1786092565 +0000",
+        "message_sha256": "e9ff7323810d200a2804e74784eab4148f30e59d91288b2db18a19697676fd3e"
+      },
+      {
+        "index": 2,
+        "commit": "81f83999040b7cb26832c78c97aa6195c56034f7",
+        "tree": "ee2545d26b6e9fb3c6d527591d26306f97e8e37d",
+        "parent": "e40a9966c894600f79538f7e1c6efdb0803c7643",
+        "subject": "[MAIN-EXP] communication: freeze C5 ecological bridge result",
+        "patch": "patches/exploration/0002-81f83999040b-MAIN-EXP-communication-freeze-C5-ecological-bridge-result.patch",
+        "patch_sha256": "c75ca91a819b63bf1d43691d98c636da76bbf236ddc8a7011f0995b802684a5b",
+        "author_name": "hefencao",
+        "author_email": "hefencao@gmail.com",
+        "author_date": "@1786096118 +0000",
+        "committer_name": "hefencao",
+        "committer_email": "hefencao@gmail.com",
+        "committer_date": "@1786096118 +0000",
+        "message_sha256": "7ac31082597a9226e7eea18202b82e327c6076e3f004d2a4a61f91b23dcded5b"
+      },
+      {
+        "index": 3,
+        "commit": "95e9bc280d365b574f96297f3fd445c7e493458e",
+        "tree": "a779e56a2ea2f6a131c80f975c5d52bd228f87a4",
+        "parent": "81f83999040b7cb26832c78c97aa6195c56034f7",
+        "subject": "[ENGINEERING] communication: add C5 replication and final packer",
+        "patch": "patches/exploration/0003-95e9bc280d36-ENGINEERING-communication-add-C5-replication-and-final-packer.patch",
+        "patch_sha256": "7193a41b86bc777198d5e32a0a3c23e616941d5605e0b1fffb307047cc0546ee",
+        "author_name": "hefencao",
+        "author_email": "hefencao@gmail.com",
+        "author_date": "@1786096118 +0000",
+        "committer_name": "hefencao",
+        "committer_email": "hefencao@gmail.com",
+        "committer_date": "@1786096118 +0000",
+        "message_sha256": "8b2727eea49b319c93b859e05fafbfcf27a268c0e6a0fb5fdbc42744e8977de8"
+      },
+      {
+        "index": 4,
+        "commit": "f155fec25166061d85e57e98e301e99bcb2ce79c",
+        "tree": "dc1fce5d3fd343b0c76cceab1c8344d8f7cc2aed",
+        "parent": "95e9bc280d365b574f96297f3fd445c7e493458e",
+        "subject": "[DOC-GOV] communication: freeze C5 replication boundary and portable tests",
+        "patch": "patches/exploration/0004-f155fec25166-DOC-GOV-communication-freeze-C5-replication-boundary-and-portable-tests.patch",
+        "patch_sha256": "81e23ce1b6d986b9236fbb89feb4f15e87982332ad81e6efae2e08a007c81c27",
+        "author_name": "hefencao",
+        "author_email": "hefencao@gmail.com",
+        "author_date": "@1786096118 +0000",
+        "committer_name": "hefencao",
+        "committer_email": "hefencao@gmail.com",
+        "committer_date": "@1786096320 +0000",
+        "message_sha256": "3f3f2d44d678ca6af92e1cf0621ed73f49696865a1a47a92272c71363d3a1443"
+      }
+    ]
+  },
+  "promotion": {
+    "branch": "promote/communication-c5-result-replication",
+    "head": "6ac041c87b53b90ef5a9915ccebc0206b5123e4d",
+    "tree": "dc1fce5d3fd343b0c76cceab1c8344d8f7cc2aed",
+    "commits": [
+      {
+        "index": 1,
+        "commit": "4f9f84161d0c522a2cadf1376b459ff3c4d95f0f",
+        "tree": "4ca63b5acefc7b2f5f14d8702c0b2488205be154",
+        "parent": "69384ef287e8096f3a4acad152a0a52eb0806723",
+        "subject": "[MAIN-EXP] communication: preregister C5 ecological bridge local panel",
+        "patch": "patches/promotion/0001-4f9f84161d0c-MAIN-EXP-communication-preregister-C5-ecological-bridge-local-panel.patch",
+        "patch_sha256": "6cd2521c0ace47afc8db0a1f116408b973f0fe8ce8fed13ecbc5df76e5cb45d0",
+        "author_name": "hefencao",
+        "author_email": "hefencao@gmail.com",
+        "author_date": "@1786092565 +0000",
+        "committer_name": "hefencao",
+        "committer_email": "hefencao@gmail.com",
+        "committer_date": "@1786096452 +0000",
+        "message_sha256": "e9ff7323810d200a2804e74784eab4148f30e59d91288b2db18a19697676fd3e"
+      },
+      {
+        "index": 2,
+        "commit": "77c9009bc1d9b7f220ec072471d6c1f0c40e6b51",
+        "tree": "ee2545d26b6e9fb3c6d527591d26306f97e8e37d",
+        "parent": "4f9f84161d0c522a2cadf1376b459ff3c4d95f0f",
+        "subject": "[MAIN-EXP] communication: freeze C5 ecological bridge result",
+        "patch": "patches/promotion/0002-77c9009bc1d9-MAIN-EXP-communication-freeze-C5-ecological-bridge-result.patch",
+        "patch_sha256": "ddec18d38db8192729f1e17a27b072bd20aa800d82738342b9fc5985b32bc02e",
+        "author_name": "hefencao",
+        "author_email": "hefencao@gmail.com",
+        "author_date": "@1786096118 +0000",
+        "committer_name": "hefencao",
+        "committer_email": "hefencao@gmail.com",
+        "committer_date": "@1786096452 +0000",
+        "message_sha256": "7ac31082597a9226e7eea18202b82e327c6076e3f004d2a4a61f91b23dcded5b"
+      },
+      {
+        "index": 3,
+        "commit": "fd80df5cf44622d1afa13b1f4afd74b0f7bf0149",
+        "tree": "a779e56a2ea2f6a131c80f975c5d52bd228f87a4",
+        "parent": "77c9009bc1d9b7f220ec072471d6c1f0c40e6b51",
+        "subject": "[ENGINEERING] communication: add C5 replication and final packer",
+        "patch": "patches/promotion/0003-fd80df5cf446-ENGINEERING-communication-add-C5-replication-and-final-packer.patch",
+        "patch_sha256": "8d541db5d3a694ab9f537d1603aad7b5995116105b9f60c1539d11637d2d7f92",
+        "author_name": "hefencao",
+        "author_email": "hefencao@gmail.com",
+        "author_date": "@1786096118 +0000",
+        "committer_name": "hefencao",
+        "committer_email": "hefencao@gmail.com",
+        "committer_date": "@1786096452 +0000",
+        "message_sha256": "8b2727eea49b319c93b859e05fafbfcf27a268c0e6a0fb5fdbc42744e8977de8"
+      },
+      {
+        "index": 4,
+        "commit": "6ac041c87b53b90ef5a9915ccebc0206b5123e4d",
+        "tree": "dc1fce5d3fd343b0c76cceab1c8344d8f7cc2aed",
+        "parent": "fd80df5cf44622d1afa13b1f4afd74b0f7bf0149",
+        "subject": "[DOC-GOV] communication: freeze C5 replication boundary and portable tests",
+        "patch": "patches/promotion/0004-6ac041c87b53-DOC-GOV-communication-freeze-C5-replication-boundary-and-portable-tests.patch",
+        "patch_sha256": "585de3665a46c9ee133fea6482319be7041c42e90610ff8ccf76098f93fa7976",
+        "author_name": "hefencao",
+        "author_email": "hefencao@gmail.com",
+        "author_date": "@1786096118 +0000",
+        "committer_name": "hefencao",
+        "committer_email": "hefencao@gmail.com",
+        "committer_date": "@1786096452 +0000",
+        "message_sha256": "3f3f2d44d678ca6af92e1cf0621ed73f49696865a1a47a92272c71363d3a1443"
+      }
+    ],
+    "exploration_tree_mappings": [
+      {
+        "promotion_commit": "4f9f84161d0c522a2cadf1376b459ff3c4d95f0f",
+        "exploration_commit": "e40a9966c894600f79538f7e1c6efdb0803c7643",
+        "tree": "4ca63b5acefc7b2f5f14d8702c0b2488205be154",
+        "accepted_into_main": true
+      },
+      {
+        "promotion_commit": "77c9009bc1d9b7f220ec072471d6c1f0c40e6b51",
+        "exploration_commit": "81f83999040b7cb26832c78c97aa6195c56034f7",
+        "tree": "ee2545d26b6e9fb3c6d527591d26306f97e8e37d",
+        "accepted_into_main": true
+      },
+      {
+        "promotion_commit": "fd80df5cf44622d1afa13b1f4afd74b0f7bf0149",
+        "exploration_commit": "95e9bc280d365b574f96297f3fd445c7e493458e",
+        "tree": "a779e56a2ea2f6a131c80f975c5d52bd228f87a4",
+        "accepted_into_main": true
+      },
+      {
+        "promotion_commit": "6ac041c87b53b90ef5a9915ccebc0206b5123e4d",
+        "exploration_commit": "f155fec25166061d85e57e98e301e99bcb2ce79c",
+        "tree": "dc1fce5d3fd343b0c76cceab1c8344d8f7cc2aed",
+        "accepted_into_main": true
+      }
+    ]
+  },
+  "main_integration": {
+    "branch": "main",
+    "mode": "fast-forward",
+    "promotion_head": "6ac041c87b53b90ef5a9915ccebc0206b5123e4d",
+    "automatic": true
+  },
+  "historical_hold_branches": [
+    {
+      "branch": "main-exp/communication-c5-ecological-bridge",
+      "commit": "e40a9966c894600f79538f7e1c6efdb0803c7643",
+      "merge_separately": false
+    }
+  ],
+  "replay_contract": {
+    "linear_histories_only": true,
+    "exact_commit_sha_required_after_every_patch": true,
+    "normal_git_branch_creation_required": true,
+    "normal_git_am_reflog_required": true,
+    "normal_main_fast_forward_reflog_required_when_main_at_baseline": true,
+    "direct_update_ref_restore_forbidden": true,
+    "bundle_unbundle_as_primary_restore_forbidden": true,
+    "dirty_worktree_forbidden": true,
+    "wrong_or_intermediate_main_head_forbidden": true,
+    "branch_conflicts_forbidden": true,
+    "failed_replay_branch_deletion_forbidden": true,
+    "partial_exact_prefix_resume_required": true,
+    "ref_only_exact_branch_preserved_by_rename_before_replay": true,
+    "branch_deletion_policy": "only-single-commit-and-already-ancestor-of-main; replay performs no automatic deletion"
+  },
+  "manifest_sha256": "128e464aff7dd1172c46c937c1aee644e392fb08f2ec07f2859c01a5136edee0"
+}
