@@ -1,7 +1,7 @@
 {
   "schema": "se-subject-graph-vm-contract-v1",
   "contract_id": "partitioned-subject-graph-vm-v1",
-  "status": "communication-c8a-c8c-staged-qualified-c8d-user-local-formal-pending",
+  "status": "communication-c8d-role-free-lineage-frequency-qualified-independent-replication-preregistered",
   "project_version": "0.193.0",
   "principle": "The runtime may prescribe a general cognitive architecture and causal phase order, but must not prescribe concrete cognitive contents, subjective valence, social concepts or role conclusions.",
   "graph_model": {
@@ -82,7 +82,7 @@
     "d1x_d1y": "rejected-as-primary-subject-model-retained-as-fixed-cognition-baseline",
     "trust_group_graph": "legacy-observational-structure-not-subject-vm"
   },
-  "current_stage": "communication-c8a-c8c-staged-qualified-c8d-user-local-formal-pending",
+  "current_stage": "communication-c8d-role-free-lineage-frequency-qualified-independent-replication-preregistered",
   "stage_2_contract": {
     "decision_file": "protocols/decisions/subject_graph_vm_activation_v1.json",
     "input_port_schema": "objective-entity-input-ports-v1",
@@ -2377,7 +2377,7 @@
     "automatic_t30_intervention_authorized": false,
     "natural_selection_claim_authorized": false
   },
-  "next_implementation_stage": "RETHINK-SG04-normalization-placement-or-SG03-cross-source-support",
+  "next_implementation_stage": "MAIN-EXP-C8D-independent-new-source-replication-user-local-formal",
   "sg09_proposal_formation_contract": {
     "decision_protocol": "protocols/decisions/subject_vm_sg09_proposal_formation_v1.json",
     "target_registry": "protocols/targets/subject_vm_sg09_proposal_formation_targets_v1.json",
@@ -2865,7 +2865,7 @@
   },
   "subject_vm_communication_c8_contract": {
     "staged_decision_protocol": "protocols/decisions/subject_vm_communication_c8_staged_v1.json",
-    "staged_decision_sha256": "6485c77abf4a4924a0707884b15536c2ff4f51b73ffa546c4e18040dfb2240de",
+    "staged_decision_sha256": "58af9f4b32cacc885d7efbcdc6038726fe64ba88d52dfe3ea80d443717b02f6f",
     "c8a_target_registry_sha256": "10c9214a4f80a6346321a229849d926c4f3f7cbedc6676705f0527466dd04c6f",
     "c8a_decision_sha256": "56c3a4e8929d0753f55f82240f19680fcd463e10c58c429a1f1b3c9279654745",
     "c8a_clean_source_reachability_blocked": true,
@@ -2890,13 +2890,22 @@
     "c8d_horizon_ticks": 1920,
     "c8d_branch_count": 12,
     "c8d_formal_run_location": "user-local",
-    "c8d_formal_result_available": false,
+    "c8d_formal_result_available": true,
     "standing_variation_bootstrap_is_evolved_result": false,
     "sender_receiver_roles_assigned": false,
     "communication_reward_or_value_added": false,
     "natural_selection_claim_authorized": false,
     "fitness_claim_authorized": false,
     "de_novo_origin_claim_authorized": false,
-    "language_claim_authorized": false
+    "language_claim_authorized": false,
+    "c8d_decision": "protocols/decisions/subject_vm_communication_c8d_role_free_lineage_frequency_v1.json",
+    "c8d_decision_sha256": "8a44953a13c88a166579b894240797395ad9e7612c3125bdc379883826eb75e6",
+    "c8d_study_sha256": "840a9236431d5acd333ed97e4b82dd3282a7647977572f9273dc211cf5f77f70",
+    "c8d_assessment_sha256": "bd4a7f1e0e52113d1564578ecd33c16a93f015ec9043f05c7acc6027dfc0e669",
+    "c8d_role_free_transport_mediated_lineage_frequency_response_qualified": true,
+    "c8d_natural_selection_claim_authorized": false,
+    "c8d_independent_replication_target": "protocols/targets/subject_vm_communication_c8d_independent_replication_v1.json",
+    "c8d_independent_replication_target_registry_sha256": "58d309385cb54343b390d30a289474e3ab0f3d26fd5143c319fdee65be6fd60a",
+    "c8d_independent_replication_formal_result_available": false
   }
 }

@@ -1,9 +1,9 @@
 {
   "schema": "se-subject-vm-communication-c8-staged-decision-v1",
   "project_version": "0.193.0",
-  "status": "c8-staged-prerequisites-qualified-c8d-formal-local-run-pending",
+  "status": "c8d-role-free-transport-mediated-lineage-frequency-qualified-independent-replication-pending",
   "passed": true,
-  "integration_disposition": "promote-prerequisites-and-preregister-longrun",
+  "integration_disposition": "promote-c8d-formal-evidence-and-preregister-independent-replication",
   "stages": {
     "c8a": {
       "target": "protocols/targets/subject_vm_communication_c8a_reachability_v1.json",
@@ -53,8 +53,8 @@
     "c8d": {
       "target": "protocols/targets/subject_vm_communication_c8d_role_free_lineage_frequency_v1.json",
       "target_registry_sha256": "597ac50f4fca32915efc9409c34a4bce618827672d364a725528d1e73e950573",
-      "status": "preregistered-user-local-long-horizon-role-free-lineage-frequency-audit",
-      "formal_result_available": false,
+      "status": "qualified-c8d-role-free-transport-mediated-lineage-frequency-response",
+      "formal_result_available": true,
       "formal_seed_panel": [
         15551,
         15552,
@@ -67,7 +67,13 @@
       "branch_count": 12,
       "formal_run_location": "user-local",
       "smoke_seed": 15550,
-      "smoke_is_formal_evidence": false
+      "smoke_is_formal_evidence": false,
+      "decision": "protocols/decisions/subject_vm_communication_c8d_role_free_lineage_frequency_v1.json",
+      "decision_sha256": "8a44953a13c88a166579b894240797395ad9e7612c3125bdc379883826eb75e6",
+      "study_sha256": "840a9236431d5acd333ed97e4b82dd3282a7647977572f9273dc211cf5f77f70",
+      "assessment_sha256": "bd4a7f1e0e52113d1564578ecd33c16a93f015ec9043f05c7acc6027dfc0e669",
+      "final_nonzero_source_count": 6,
+      "repeated_nonzero_source_count": 6
     }
   },
   "continuous_runtime_handshake_fix_required_and_implemented": true,
@@ -76,6 +82,6 @@
   "fitness_claim_authorized": false,
   "de_novo_communication_origin_claim_authorized": false,
   "language_claim_authorized": false,
-  "next_stage": "MAIN-EXP-C8D-user-local-role-free-lineage-frequency-audit",
-  "decision_sha256": "6485c77abf4a4924a0707884b15536c2ff4f51b73ffa546c4e18040dfb2240de"
+  "next_stage": "MAIN-EXP-C8D-independent-new-source-replication",
+  "decision_sha256": "58af9f4b32cacc885d7efbcdc6038726fe64ba88d52dfe3ea80d443717b02f6f"
 }

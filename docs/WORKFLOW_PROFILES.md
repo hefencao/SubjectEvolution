@@ -125,3 +125,14 @@ Promotion 完成后，线性 exploration/promotion 历史默认使用 `se-exact-
 ## 6. 用户本地长跑
 
 短程机制、可达性、拒绝门和输出 schema 应优先在当前环境完成。需要更大 population、更多 seed 或更长 horizon 时，可以冻结本地运行配置与导入合同，由用户本地执行后上传结果。是否本地运行与是否进入 main、是否全量测试相互独立。
+
+任何新的正式 user-local long run 在交付前必须同时通过以下执行合同检查：
+
+1. frozen target 可由当前代码重新计算并验证 registry identity，source/dependency checksum 无漂移；
+2. 非正式 smoke 明确记录 `formal_evidence=false`，且 smoke/formal 共用同一 target/runner identity；
+3. synthetic assessment 同时覆盖 pass boundary 与至少一个 failure boundary，禁止看正式结果后改 gate；
+4. workflow renderer 与 `LOCAL_RUN_COMMANDS.md` 使用同一真实 TARGET、project-external result root、assemble/assess/pack-final 路径；
+5. shared source、branch/shard identity、canonical `status`、offline assessment 与轻量最终 bundle 均机器可校验；
+6. 中断续跑必须有明确 checkpoint 合同：完成 shard 不重跑，未完成 shard 只从经 checksum/target/source identity 验证的注册 checkpoint 恢复；首个 checkpoint 前允许从 immutable shared source 确定性重启，不得把整 branch 重跑称为 checkpoint resume。
+
+formal 完成后的权威回收顺序固定为 `status → assemble → offline assess → pack-final`。最终轻量包必须足以在不携带 raw runtime/checkpoint 的情况下重新做 canonical assessment；raw shard/checkpoint 只作为可选审计材料。

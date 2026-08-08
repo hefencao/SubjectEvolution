@@ -9,8 +9,8 @@ type = "path"
 default = "protocols/targets/subject_vm_communication_c8d_role_free_lineage_frequency_v1.json"
 
 [parameters.analysis_root]
-type = "path"
-default = "analyses/d1z_subject_vm_communication_c8d_role_free_lineage_frequency_v1/final"
+type = "result-path"
+default = "d1z_subject_vm_communication_c8d_role_free_lineage_frequency_v1/final"
 
 [parameters.max_workers]
 type = "int"

@@ -24,6 +24,7 @@ SOURCE_SCHEMA="se-subject-vm-communication-c8d-source-v1"
 BRANCH_SCHEMA="se-subject-vm-communication-c8d-branch-v1"
 STUDY_SCHEMA="se-subject-vm-communication-c8d-study-v1"
 STATUS_SCHEMA="se-subject-vm-communication-c8d-status-v1"
+PROGRESS_SCHEMA="se-subject-vm-communication-c8d-branch-progress-v1"
 ARMS=("intact-role-free","transport-cut-equal-sender-cost")
 
 
@@ -41,6 +42,16 @@ def load_target(path:str|Path)->dict[str,Any]:
     if bool(x['execution']['remote_formal_run_authorized']): raise ValueError('C8d formal run must remain user-local')
     if set(int(v) for v in x['seed_panel']) & {15521,15522,15523,15524,15525,15526,15541,15542,15543,15544,15545,15546}:
         raise ValueError('C8d seed panel overlaps prerequisite evidence')
+    replication=x.get('replication_contract')
+    if replication is not None:
+        original_path=root/str(replication['original_target'])
+        original=json.loads(original_path.read_text(encoding='utf-8'))
+        unsigned_original=dict(original);recorded_original=str(unsigned_original.pop('registry_sha256',''))
+        if recorded_original!=_canonical_sha256(unsigned_original):raise ValueError('C8d replication original target checksum mismatch')
+        if recorded_original!=str(replication['original_target_registry_sha256']):raise ValueError('C8d replication original target identity drift')
+        if set(int(v) for v in x['seed_panel']) & set(int(v) for v in original['seed_panel']):raise ValueError('C8d replication overlaps original C8d formal sources')
+        for key in ('source_contract','merge_contract','transport_cut_contract','pre_registered_structural_axes','turnover_validity','lineage_response_gate'):
+            if x[key]!=original[key]:raise ValueError(f'C8d replication changed frozen causal/assessment contract: {key}')
     return x
 
 
@@ -95,26 +106,103 @@ def _metrics(sim:Simulation, profile:dict[str,Any], received:int, cleared:int)->
     return {'tick':int(sim.tick),'alive':total,'alive_fraction_to_initial':float(total/initial),'births':int(sim.total_births),'deaths':int(sim.total_deaths),'births_per_initial':float(sim.total_births/initial),'living_descendants':int(np.count_nonzero(generations>0)),'living_descendants_per_initial':float(np.count_nonzero(generations>0)/initial),'mean_generation':float(np.mean(generations)) if total else 0.0,'founder_fraction':float(np.count_nonzero(generations==0)/denom),'signal_actions':int(sim.action_counts[Action.SIGNAL]),'received_direct_events':int(received),'transport_cut_pending_messages_cleared':int(cleared),'signal_projection_energy':float(sim.subject_vm.signal_projection_accounting.physical_energy),'target_projection_energy':float(sim.subject_vm.signal_target_projection_accounting.physical_energy),'lineage_counts':lineage_counts,'axis_alive_counts':axis_counts,'axis_alive_frequencies':{k:float(v/denom) for k,v in axis_counts.items()}}
 
 
+def _branch_progress_path(branch_dir:Path)->Path:
+    return branch_dir/'branch_progress.json'
+
+
+def _save_branch_progress(
+    branch_dir:Path, root:Path, sim:Simulation, *, target:dict[str,Any],
+    source:dict[str,Any], seed:int, arm:str, received:int, cleared:int,
+    records:list[dict[str,Any]],
+)->dict[str,Any]:
+    checkpoint_dir=branch_dir/'checkpoints';checkpoint_dir.mkdir(parents=True,exist_ok=True)
+    checkpoint=sim.save_full_checkpoint(checkpoint_dir/f'checkpoint_{int(sim.tick):08d}.sechk')
+    payload={
+        'schema':PROGRESS_SCHEMA,
+        'project_version':__version__,
+        'target_registry_sha256':target['registry_sha256'],
+        'source_record_sha256':source['source_record_sha256'],
+        'seed':int(seed),'arm':arm,'tick':int(sim.tick),
+        'checkpoint':checkpoint.relative_to(root).as_posix(),
+        'checkpoint_file_sha256':_sha256_file(checkpoint),
+        'received_direct_events':int(received),
+        'transport_cut_pending_messages_cleared':int(cleared),
+        'checkpoint_records':records,
+    }
+    payload['progress_sha256']=_canonical_sha256(payload)
+    _write_json(_branch_progress_path(branch_dir),payload)
+    return payload
+
+
+def _load_branch_progress(
+    branch_dir:Path, root:Path, *, target:dict[str,Any], source:dict[str,Any],
+    seed:int, arm:str,
+)->dict[str,Any]|None:
+    path=_branch_progress_path(branch_dir)
+    if not path.is_file():return None
+    payload=json.loads(path.read_text(encoding='utf-8'))
+    if payload.get('schema')!=PROGRESS_SCHEMA:raise ValueError('unsupported C8d branch progress schema')
+    unsigned=dict(payload);recorded=str(unsigned.pop('progress_sha256',''))
+    if recorded!=_canonical_sha256(unsigned):raise ValueError('C8d branch progress checksum mismatch')
+    if payload.get('target_registry_sha256')!=target['registry_sha256']:raise ValueError('C8d branch progress target drift')
+    if payload.get('source_record_sha256')!=source['source_record_sha256']:raise ValueError('C8d branch progress source drift')
+    if int(payload.get('seed',-1))!=int(seed) or payload.get('arm')!=arm:raise ValueError('C8d branch progress identity drift')
+    tick=int(payload['tick']);registered={int(v) for v in target['checkpoints']}
+    if tick not in registered or tick>=int(target['horizon_ticks']):raise ValueError('C8d branch progress is not a resumable registered checkpoint')
+    checkpoint=root/str(payload['checkpoint'])
+    if not checkpoint.is_file() or _sha256_file(checkpoint)!=payload['checkpoint_file_sha256']:raise ValueError('C8d branch progress checkpoint drift')
+    ticks=[int(x['tick']) for x in payload['checkpoint_records']]
+    expected=[int(v) for v in target['checkpoints'] if int(v)<=tick]
+    if ticks!=expected:raise ValueError('C8d branch progress checkpoint record coverage drift')
+    return payload
+
+
 def run_branch(target_path:str|Path,output_root:str|Path,seed:int,arm:str,*,overwrite:bool=False)->dict[str,Any]:
     tp=Path(target_path).resolve();target=load_target(tp);root=Path(output_root).resolve();seed=int(seed)
     if arm not in ARMS:raise ValueError('unsupported C8d arm')
     source=prepare_source(tp,root,seed,overwrite=False);d=_branch_dir(root,seed,arm);rp=d/'branch_record.json'
     if rp.exists() and not overwrite:return json.loads(rp.read_text())
-    if d.exists():shutil.rmtree(d)
-    d.mkdir(parents=True)
-    checkpoint=root/source['checkpoint'];
-    if _sha256_file(checkpoint)!=source['checkpoint_file_sha256']:raise ValueError('C8d shared source checkpoint drift')
-    sim=Simulation.from_checkpoint(checkpoint,d/'runtime',backend='cpu',until_tick=int(target['horizon_ticks']))
-    received=0;cleared=0;records=[];checkpoints={int(v) for v in target['checkpoints']}
+    if overwrite and d.exists():shutil.rmtree(d)
+    d.mkdir(parents=True,exist_ok=True)
+    source_checkpoint=root/source['checkpoint']
+    if _sha256_file(source_checkpoint)!=source['checkpoint_file_sha256']:raise ValueError('C8d shared source checkpoint drift')
+
+    progress=_load_branch_progress(d,root,target=target,source=source,seed=seed,arm=arm) if not overwrite else None
+    if progress is None:
+        # An interruption before the first registered checkpoint has no accepted
+        # resumable state; restart deterministically from the immutable paired source.
+        for child in list(d.iterdir()):
+            if child.name!='branch_record.json':
+                if child.is_dir():shutil.rmtree(child)
+                else:child.unlink()
+        sim=Simulation.from_checkpoint(source_checkpoint,d/'runtime',backend='cpu',until_tick=int(target['horizon_ticks']))
+        received=0;cleared=0;records=[]
+    else:
+        resume_checkpoint=root/str(progress['checkpoint'])
+        sim=Simulation.from_checkpoint(
+            resume_checkpoint,d/f"runtime_resume_{int(progress['tick']):08d}",
+            backend='cpu',until_tick=int(target['horizon_ticks'])
+        )
+        received=int(progress['received_direct_events'])
+        cleared=int(progress['transport_cut_pending_messages_cleared'])
+        records=list(progress['checkpoint_records'])
+
+    checkpoints={int(v) for v in target['checkpoints']}
     def observer(runtime:Simulation,stats:Any|None)->None:
-        nonlocal received,cleared
+        nonlocal received,cleared,records
         if stats is None:return
         info=runtime.last_information
         if info is not None and info.received_signal_events is not None:received+=int(info.received_signal_events.size)
         if arm=='transport-cut-equal-sender-cost':
             cleared+=sum(int(batch.source_ids.size) for batch in runtime.information.pending_messages)
             runtime.information.pending_messages.clear()
-        if int(runtime.tick) in checkpoints:records.append(_metrics(runtime,source['source_profile'],received,cleared))
+        if int(runtime.tick) in checkpoints and (not records or int(records[-1]['tick'])<int(runtime.tick)):
+            records.append(_metrics(runtime,source['source_profile'],received,cleared))
+            if int(runtime.tick)<int(target['horizon_ticks']):
+                _save_branch_progress(
+                    d,root,runtime,target=target,source=source,seed=seed,arm=arm,
+                    received=received,cleared=cleared,records=records,
+                )
     sim.run(until_tick=int(target['horizon_ticks']),tick_observer=observer)
     if [int(x['tick']) for x in records]!=[int(v) for v in target['checkpoints']]:raise ValueError('C8d checkpoint coverage incomplete')
     payload={'schema':BRANCH_SCHEMA,'project_version':__version__,'target_registry_sha256':target['registry_sha256'],'seed':seed,'arm':arm,'source_record_sha256':source['source_record_sha256'],'checkpoint_records':records,'final_metrics':records[-1],'study_only_transport_cut':arm=='transport-cut-equal-sender-cost','sender_receiver_roles_assigned':False,'communication_reward_or_value_added':False,'random_stream_modified':False}

@@ -2,12 +2,11 @@
 版本：**0.193.0**
 ## 当前迭代身份
 - 当前 main 版本：**`0.193.0`**
-- 进度类型：**`[MAIN-EXP]` COMM-C8a～C8c staged prerequisites frozen / C8d user-local long-horizon audit preregistered**
-- Git 标题：**`[MAIN-EXP] communication: stage role-free ecology and preregister C8d lineage-frequency audit`**
-- 集成处置：**`PROMOTE`**（C8a reachability blocker、C8b失败、C8b2 standing variation、C8c exposure均冻结；C8d正式长程结果待本地）
+- 进度类型：**`[MAIN-EXP]` COMM-C8d role-free transport-mediated lineage-frequency response qualified / independent new-source replication preregistered**
+- Git 标题：**`[MAIN-EXP] communication: qualify C8d role-free lineage-frequency response and preregister independent replication`**
+- 集成处置：**`PROMOTE`**（C8d user-local 12×1920 canonical result 已由当前代码精确重放；下一独立复制只冻结/验证/smoke，不在当前环境运行长面板）
 - 验证等级：**`INTEGRATION`**；不运行新的大规模长tick面板
-- 当前边界：**C8a证明clean source空图无法自行获得通信路径；C8b首版正式失败并保留，C8b2新seed 6/6资格role-free standing variation；C8c `15541～15546` 64-tick真实birth/death exposure 6/6通过；C8d `15551～15556`、12×1920只预注册未运行，不授权selection/fitness/language**
-
+- 当前边界：**C8d `15551～15556` 的 12×1920 formal panel 已资格化 `role-free transport-mediated lineage-frequency response`：6/6 final lineage-TV 非零且 6/6 重复非零；仍不授权 natural selection / fitness / de-novo communication / language / structural-axis selection。独立复制冻结为全新 `16001～16006` source panel。**
 ## 类型化任务进度树
 ```text
 SubjectEvolution
@@ -58,7 +57,8 @@ SubjectEvolution
 │   ├── [DONE] COMM-C4/C4b：generic shuffle未资格；balanced-opposite版完整因果通信链资格
 │   ├── [DONE-REPLICATED] COMM-C5/C5R固定instrument生态桥；原panel support最低12，独立`15201～15206` support最低11，72/72均有效
 │   ├── [DONE-NOT-QUALIFIED] COMM-C6a role-neutral direct-only前置；语义隔离/成本通过，但低幅carrier物理接收不完整，0/6
-│   ├── [DONE-PREREQUISITE] COMM-C6b角色中立direct runtime；C7 `15401～15406` 6/6资格化heritable target-slot projection；C8a阻塞空图可达、C8b失败保留、C8b2/C8c 6/6资格；C8d 12×1920本地长程审计待跑
+│   ├── [DONE-QUALIFIED] COMM-C8d `15551～15556` 12×1920 role-free transport-mediated lineage-frequency response；6/6 final/repeated nonzero，selection/fitness措辞仍阻塞
+│   ├── [NEXT-PREREGISTERED] COMM-C8d independent replication `16001～16006`；same delivery-only cut / same gates / structural axes descriptive
 │   └── [PARKED] delayed-two-cue composition 行为资格；与communication保持正交
 ├── [ENGINEERING] 运行时、工具、测试与打包
 │   ├── [DONE] 完整 masked action probability 的 study-only 只读重建
@@ -68,7 +68,8 @@ SubjectEvolution
 │   ├── [DONE] 项目外 exploration record 与非 release branch snapshot
 │   ├── [DONE] self-contained Git bundle、patch series 与原 commit SHA 恢复
 │   ├── [DONE] independent-replication `verify-inputs`、project-root 路径与派生 source 规范化材料化
-│   └── [DONE] Exact Patch Replay v1；format-patch + guarded `git am` 精确重建 commit SHA/tree 与正常 branch/main reflog；旧 ref-only Handoff 降级兼容
+│   ├── [DONE] Exact Patch Replay v1；format-patch + guarded `git am` 精确重建 commit SHA/tree 与正常 branch/main reflog；旧 ref-only Handoff 降级兼容
+│   └── [DONE] `se-workspace patch replay` 按 manifest identity 自动发现唯一兼容 patch chain；重复后缀只做内容去重，冲突/fork/损坏硬停止
 └── [DOC-GOV] 文档治理
     ├── [DONE] T28 全面板失败边界与 T29 draw-margin 审计授权冻结
     ├── [DONE] T29 方向特异性失败与当前 donor route 关闭
@@ -83,7 +84,6 @@ SubjectEvolution
 Equal-fact 与 equal-proposal 在 16/20 target 的 vector 上不同，并在 2/20 target 改变 bounded-delta sign、3/20 target 改变 transaction availability；只有 2/4 source 结构稳健。因此 one-proposal 合同已资格，但 normalization placement、physical cost 和 source-health 均未资格。禁止从该 panel 选择一个“更好”的聚合方案，也不授权 runtime top-2、多头、retention 或永久写入。
 ## T24 冻结边界
 T24 在旧 panel `13801～13803` 与新 panel `13901～13903` 上重新运行安全尺度 `0.0000078125`、五臂 shared-checkpoint controls、480 tick horizon、健康门与 mutation-off 合同。study-only observer 每 tick 重建 authoritative policy mask 下的完整 `P(REPRODUCE)`，并分别记录 sampled body action 与最终 reproduction intent。
-
 运行时没有独立 reproduction cooldown 状态；本轮没有为了填充审计字段新增该机制。Beginning-of-tick energy/fertility eligibility 与 policy-time mask 被明确分开：二者的差异来自同 tick policy 前的 resource-metabolism 结算，完整概率和中介分解只使用 authoritative policy-time mask。
 
 正式结果：

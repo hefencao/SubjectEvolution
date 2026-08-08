@@ -1,6 +1,6 @@
 # COMM-C8 去角色通信生态阶段化结果与长程预注册
 
-C8 不把“通信基底可达”“自然暴露”“人口响应”和“自然选择”合并成一次长跑。当前按 C8a→C8b/C8b2→C8c→C8d 分阶段冻结；C8d 正式 12×1920 面板尚未运行，因此本文件不是自然选择或 fitness 结论。
+C8 不把“通信基底可达”“自然暴露”“人口响应”和“自然选择”合并成一次长跑。当前按 C8a→C8b/C8b2→C8c→C8d 分阶段冻结；C8d 正式 12×1920 user-local 面板已经由当前基线代码精确重放 assessment 并资格化，但本文件仍不是自然选择或 fitness 结论。
 
 ## C8a：clean-source reachability
 
@@ -32,12 +32,14 @@ C8c 只资格化“role-free standing variation 在真实 birth/death world 中�
 
 ## C8d：user-local long-horizon lineage-frequency audit
 
-C8d 已预注册但尚未正式运行：seed `15551～15556`，每 source 从同一个 256-founder bootstrap checkpoint 分叉为 `intact-role-free` 与 `transport-cut-equal-sender-cost`，1920 tick，checkpoint `480/960/1440/1920`。
+C8d 的冻结 target 未改动。用户本地正式结果覆盖 seed `15551～15556`，每 source 从同一个 256-founder bootstrap checkpoint 分叉为 `intact-role-free` 与 `transport-cut-equal-sender-cost`，1920 tick，checkpoint `480/960/1440/1920`；canonical status 为 12/12 complete、missing/invalid 均为空。当前基线重新计算 target registry 仍为 `597ac50f4fca32915efc9409c34a4bce618827672d364a725528d1e73e950573`，并对上传 `study_report.json` 离线重算 assessment；重算结果与上传 `assessment.json` 字节完全一致，assessment identity 为 `bd4a7f1e0e52113d1564578ecd33c16a93f015ec9043f05c7acc6027dfc0e669`。
 
 transport cut 只切断 direct delivery：SIGNAL action sampling、target projection、carrier projection、base signal cost 与 projection physical cost 均先正常结算，再清空新 pending direct messages；不改变 random stream。
 
 主要响应预注册为全部 founder lineage 的 paired frequency total variation，而不是观察结果后挑选“表现好的通信表型”。三个结构轴只做描述，不参与 pass/fail。至少 4/6 source 必须在 final 出现非零 lineage-TV，且至少 4/6 source 在两个以上 checkpoint 重复非零；没有 effect-size floor。
 
-即使 C8d 通过，也只允许使用 **role-free transport-mediated lineage-frequency response** 表述。自然选择/fitness 至少还需要独立新 source 复制并另立措辞资格。
+正式 assessment 为 `qualified-c8d-role-free-transport-mediated-lineage-frequency-response`：6/6 source 的 final lineage-TV 非零，6/6 source 在至少两个 checkpoint 重复非零。允许的结论仍只到 **role-free transport-mediated lineage-frequency response**。这说明在冻结 turnover world 与 delivery-only transport cut 下，message transport 与 paired founder-lineage demographic response 存在因果联系；不授权 natural selection、fitness advantage、de-novo communication origin、language evolution，也不授权从三个描述性 structural axes 中事后挑选“被选择”的表型。
+
+下一阶段冻结为独立新 source 的 C8d replication；原 `15551～15556` 不参与复制 pass/fail。只有独立复制满足预注册合同后，才允许另行讨论是否升级 natural-selection 措辞。
 
 正式长程面板必须用户本地运行。`studies/d1z_subject_vm_communication_c8d_role_free_lineage_frequency_v1/LOCAL_RUN_COMMANDS.md` 已包含 target 校验、可选 smoke、source 准备、12 branch 运行、status、assemble、assessment 与 `pack-final`；通常只需上传最终 canonical ZIP。

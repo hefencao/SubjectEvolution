@@ -61,3 +61,9 @@ PYTHONPATH=src python -m se.experiments.subject_vm_communication_c8d_role_free_l
 ```
 
 Upload that final ZIP. Raw checkpoints/branch directories are optional extra audit data, not required for canonical reassessment when the assembled report is complete.
+
+## Interruption / resume contract
+
+The runner now writes a canonical `branch_progress.json` plus a full checkpoint at each registered non-final checkpoint (`480/960/1440`). Re-running the same `run-all` command reuses completed branch records and resumes an incomplete branch only after verifying target registry, shared-source identity, progress checksum and checkpoint file checksum. An interruption before the first registered checkpoint deterministically restarts that branch from its immutable shared-source checkpoint.
+
+The authoritative upload remains the single ZIP produced by `pack-final`; its required payload is `status.json`, `study_report.json`, `assessment.json`, `summary.md` and `RESULT_BUNDLE_MANIFEST.json`. Raw runtime/checkpoint directories are optional audit material.

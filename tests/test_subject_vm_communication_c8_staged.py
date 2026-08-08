@@ -12,7 +12,9 @@ from se.experiments.subject_vm_communication_c8d_role_free_lineage_frequency imp
     ARMS,
     STUDY_SCHEMA,
     load_target as load_c8d_target,
+    run_branch as run_c8d_branch,
 )
+import se.experiments.subject_vm_communication_c8d_role_free_lineage_frequency as c8d_runner
 from se.experiments.subject_vm_short_paired_study import _canonical_sha256
 
 ROOT = Path(__file__).resolve().parents[1]
@@ -114,8 +116,10 @@ def _metric(tick: int, lineage_counts: dict[str, int], *, received: int, cleared
     }
 
 
-def _synthetic_c8d_study(*, responsive_sources: int) -> dict:
-    target = load_c8d_target(ROOT / "protocols/targets/subject_vm_communication_c8d_role_free_lineage_frequency_v1.json")
+def _synthetic_c8d_study(*, responsive_sources: int, target_path: Path | None = None) -> dict:
+    if target_path is None:
+        target_path = ROOT / "protocols/targets/subject_vm_communication_c8d_role_free_lineage_frequency_v1.json"
+    target = load_c8d_target(target_path)
     sources = []
     branches = []
     for index, seed in enumerate(target["seed_panel"]):
@@ -193,3 +197,75 @@ def test_c8d_synthetic_assessment_requires_preregistered_source_count(tmp_path: 
     assert failed["passed"] is False
     assert failed["lineage_frequency_response"]["final_nonzero_source_count"] == 3
     assert failed["status"] == "c8d-role-free-lineage-frequency-response-not-qualified"
+
+
+def test_c8d_independent_replication_target_is_new_source_same_contract() -> None:
+    original_path = ROOT / "protocols/targets/subject_vm_communication_c8d_role_free_lineage_frequency_v1.json"
+    replication_path = ROOT / "protocols/targets/subject_vm_communication_c8d_independent_replication_v1.json"
+    original = load_c8d_target(original_path)
+    replication = load_c8d_target(replication_path)
+    assert replication["seed_panel"] == [16001, 16002, 16003, 16004, 16005, 16006]
+    assert set(replication["seed_panel"]).isdisjoint(original["seed_panel"])
+    assert replication["execution"]["smoke_seed"] == 16000
+    for key in (
+        "source_contract", "merge_contract", "transport_cut_contract",
+        "pre_registered_structural_axes", "turnover_validity", "lineage_response_gate",
+    ):
+        assert replication[key] == original[key]
+    assert replication["replication_contract"]["original_target_registry_sha256"] == original["registry_sha256"]
+    assert replication["replication_contract"]["original_sources_for_pass_fail_forbidden"] is True
+    assert replication["pre_registered_structural_axes"]["axes_descriptive_not_response_selected"] is True
+
+
+def test_c8d_independent_replication_synthetic_failure_boundary(tmp_path: Path) -> None:
+    target = ROOT / "protocols/targets/subject_vm_communication_c8d_independent_replication_v1.json"
+    passing = _synthetic_c8d_study(responsive_sources=4, target_path=target)
+    passing_path = tmp_path / "replication-passing.json"
+    passing_path.write_text(json.dumps(passing), encoding="utf-8")
+    assert assess_c8d(passing_path, target)["passed"] is True
+    failing = _synthetic_c8d_study(responsive_sources=3, target_path=target)
+    failing_path = tmp_path / "replication-failing.json"
+    failing_path.write_text(json.dumps(failing), encoding="utf-8")
+    assert assess_c8d(failing_path, target)["passed"] is False
+
+
+def test_c8d_branch_resumes_from_registered_checkpoint_after_interrupt(
+    tmp_path: Path, monkeypatch
+) -> None:
+    original = json.loads((ROOT / "protocols/targets/subject_vm_communication_c8d_role_free_lineage_frequency_v1.json").read_text())
+    original.pop("registry_sha256")
+    original["seed_panel"] = [17001]
+    original["initial_population"] = 32
+    original["max_entities"] = 256
+    original["horizon_ticks"] = 4
+    original["checkpoints"] = [2, 4]
+    original["execution"] = {**original["execution"], "smoke_seed": 17000}
+    original["registry_sha256"] = _canonical_sha256(original)
+    target = ROOT / "protocols/targets/subject_vm_communication_c8d_role_free_lineage_frequency_v1.json"
+    monkeypatch.setattr(c8d_runner, "load_target", lambda _path: original)
+
+    interrupted_root = tmp_path / "interrupted"
+    uninterrupted_root = tmp_path / "uninterrupted"
+    real_save = c8d_runner._save_branch_progress
+    raised = False
+
+    def save_then_interrupt(*args, **kwargs):
+        nonlocal raised
+        payload = real_save(*args, **kwargs)
+        if not raised:
+            raised = True
+            raise RuntimeError("synthetic interruption after checkpoint")
+        return payload
+
+    monkeypatch.setattr(c8d_runner, "_save_branch_progress", save_then_interrupt)
+    import pytest
+    with pytest.raises(RuntimeError, match="synthetic interruption"):
+        run_c8d_branch(target, interrupted_root, 17001, ARMS[0])
+    progress = json.loads((interrupted_root / "branches/seed_17001/intact-role-free/branch_progress.json").read_text())
+    assert progress["tick"] == 2
+
+    monkeypatch.setattr(c8d_runner, "_save_branch_progress", real_save)
+    resumed = run_c8d_branch(target, interrupted_root, 17001, ARMS[0])
+    uninterrupted = run_c8d_branch(target, uninterrupted_root, 17001, ARMS[0])
+    assert resumed["checkpoint_records"] == uninterrupted["checkpoint_records"]
+    assert resumed["final_metrics"] == uninterrupted["final_metrics"]

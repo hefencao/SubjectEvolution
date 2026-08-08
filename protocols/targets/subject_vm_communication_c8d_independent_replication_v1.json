@@ -1,0 +1,139 @@
+{
+  "schema": "se-subject-vm-communication-c8d-role-free-lineage-frequency-target-v1",
+  "project_version": "0.193.0",
+  "status": "preregistered-user-local-independent-c8d-role-free-lineage-frequency-replication",
+  "seed_panel": [
+    16001,
+    16002,
+    16003,
+    16004,
+    16005,
+    16006
+  ],
+  "initial_population": 256,
+  "max_entities": 2048,
+  "source_tick": 0,
+  "horizon_ticks": 1920,
+  "checkpoints": [
+    480,
+    960,
+    1440,
+    1920
+  ],
+  "arms": [
+    "intact-role-free",
+    "transport-cut-equal-sender-cost"
+  ],
+  "backend": "cpu",
+  "ecological_base_config": "studies/d1n_staged_turnover_qualification_v1/frozen/qualification/source_config.json",
+  "ecological_base_config_file_sha256": "8d22e5c5dab1298ace2af582c3710fc89098fc65a0dc914325de9634a6df4cff",
+  "subject_vm_base_config": "configs/mvp_short_subject_vm_thought_event_t8_chain_dynamics.json",
+  "subject_vm_base_config_file_sha256": "1ff687d96bffedef865e6ab7d7f6ccad82929c20f8d224d8018befac7a21e95b",
+  "dependencies": {
+    "c8c_decision": {
+      "path": "protocols/decisions/subject_vm_communication_c8c_short_ecological_exposure_v1.json",
+      "file_sha256": "b587fcfd3986867b3dd03686317498041a2e8e92284e726e50d52795ebfa41cb",
+      "identity_key": "decision_sha256",
+      "identity": "d393d68e0b8135426c5453d707754a6e687fb505b27a97e73744c1076895f2d3"
+    },
+    "c8b2_decision": {
+      "path": "protocols/decisions/subject_vm_communication_c8b2_standing_variation_v1.json",
+      "file_sha256": "a7848efd5d283ae06667d7dd4a366eccc6794c2c072c853b5768c8496ccb1b54",
+      "identity_key": "decision_sha256",
+      "identity": "1ebc60a8341c5e00355f22e3399b5f8174f8fa9eee033f463ee83d97ab56e94f"
+    },
+    "c8d_formal_decision": {
+      "path": "protocols/decisions/subject_vm_communication_c8d_role_free_lineage_frequency_v1.json",
+      "file_sha256": "ad43afdd633f26a29f1df4adb2cca1690f59865849956cd2bb89be03193b7080",
+      "identity_key": "decision_sha256",
+      "identity": "8a44953a13c88a166579b894240797395ad9e7612c3125bdc379883826eb75e6"
+    }
+  },
+  "source_contract": {
+    "bootstrap_schema": "role-free-standing-variation-one-node-v2",
+    "all_256_founders_bootstrapped": true,
+    "same_checkpoint_for_both_arms": true,
+    "founder_lineage_classification_pre_branch": true,
+    "sender_receiver_roles_assigned": false,
+    "environment_or_outcome_used_for_bootstrap": false
+  },
+  "merge_contract": {
+    "same_as_c8c_ecological_subject_vm_merge": true,
+    "initial_population_override": 256,
+    "legacy_optional_cognition_removed_for_subject_vm_sole_routing_owner": true,
+    "ecological_transport_noise_retained": true,
+    "channel_loss": 0.15,
+    "receiver_noise": 0.1,
+    "source_noise": 0.03,
+    "max_signal_delay": 3,
+    "resource_mortality_functional_module_physiology_parameters_changed": false
+  },
+  "transport_cut_contract": {
+    "study_only": true,
+    "pending_direct_messages_cleared_after_each_completed_tick": true,
+    "signal_action_sampling_preserved": true,
+    "target_projection_preserved": true,
+    "carrier_projection_preserved": true,
+    "base_signal_cost_preserved": true,
+    "projection_physical_cost_preserved": true,
+    "random_stream_modified": false
+  },
+  "pre_registered_structural_axes": {
+    "emission_path_present": "signal_port>=0 and target_port>=0",
+    "signal_action_output_present": "output_port==SIGNAL",
+    "signal_input_present": "input_port in {signal-0,signal-1,signal-2}",
+    "axes_descriptive_not_response_selected": true
+  },
+  "turnover_validity": {
+    "checkpoint_alive_fraction_noncollapse_floor": 0.25,
+    "final_births_per_initial_floor": 0.5,
+    "final_living_descendants_per_initial_floor": 0.25,
+    "final_mean_generation_floor": 0.3,
+    "final_founder_fraction_ceiling": 0.75
+  },
+  "lineage_response_gate": {
+    "all_six_sources_and_both_arms_valid_required": true,
+    "intact_direct_received_events_positive_required": true,
+    "transport_cut_received_events_exact_zero_required": true,
+    "minimum_sources_with_nonzero_final_lineage_total_variation": 4,
+    "minimum_sources_with_nonzero_lineage_total_variation_at_two_or_more_checkpoints": 4,
+    "effect_size_floor_added": false,
+    "structural_axis_direction_used_for_pass_fail": false
+  },
+  "forbidden": {
+    "communication_reward_or_value": true,
+    "sender_receiver_roles": true,
+    "response_conditioned_lineage_selection": true,
+    "claim_natural_selection_or_fitness": true,
+    "claim_de_novo_origin": true,
+    "claim_language": true,
+    "change_transport_noise_after_observation": true,
+    "use_c8c_or_c8b2_seeds": true,
+    "use_original_c8d_formal_seeds": true
+  },
+  "execution": {
+    "formal_run_location": "user-local",
+    "remote_formal_run_authorized": false,
+    "max_workers_default": 6,
+    "smoke_seed": 16000
+  },
+  "formal_result_available": false,
+  "replication_contract": {
+    "original_target": "protocols/targets/subject_vm_communication_c8d_role_free_lineage_frequency_v1.json",
+    "original_target_registry_sha256": "597ac50f4fca32915efc9409c34a4bce618827672d364a725528d1e73e950573",
+    "original_formal_seed_panel": [
+      15551,
+      15552,
+      15553,
+      15554,
+      15555,
+      15556
+    ],
+    "new_sources_required": true,
+    "original_sources_for_pass_fail_forbidden": true,
+    "transport_cut_causal_contract_must_match_original_exactly": true,
+    "structural_axes_remain_descriptive": true,
+    "natural_selection_wording_authorized_by_this_preregistration": false
+  },
+  "registry_sha256": "58d309385cb54343b390d30a289474e3ab0f3d26fd5143c319fdee65be6fd60a"
+}
