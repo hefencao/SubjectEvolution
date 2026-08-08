@@ -70,7 +70,7 @@ class SG03PreSourceAdmissionParameters:
     temporary_write_ticks: int = 6
     bootstrap_subjects: int = 16
     alignment_port: int = 30
-    backend: str = "cpu"
+    backend: str = "auto"
     max_workers: int = 3
 
     def validate(self) -> None:

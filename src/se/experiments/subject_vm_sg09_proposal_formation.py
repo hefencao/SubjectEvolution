@@ -99,7 +99,7 @@ class SG09Parameters:
     horizon_ticks: int = 11
     bootstrap_subjects: int = 16
     alignment_port: int = 30
-    backend: str = "cpu"
+    backend: str = "auto"
     max_workers: int = 4
 
     def validate(self) -> None:
@@ -715,7 +715,7 @@ def main() -> None:
     )
     parser.add_argument("--target-registry", required=True)
     parser.add_argument("--output", required=True)
-    parser.add_argument("--backend", choices=("cpu", "auto"), default="cpu")
+    parser.add_argument("--backend", choices=("cpu", "auto"), default="auto")
     parser.add_argument("--max-workers", type=int, default=4)
     parser.add_argument("--overwrite", action="store_true")
     args = parser.parse_args()

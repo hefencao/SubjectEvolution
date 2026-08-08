@@ -69,7 +69,7 @@ class SG03TemporaryParameters:
     temporary_write_ticks: int = 6
     bootstrap_subjects: int = 16
     alignment_port: int = 30
-    backend: str = "cpu"
+    backend: str = "auto"
     max_workers: int = 3
 
     def validate(self) -> None:
@@ -536,7 +536,7 @@ def main() -> None:
     )
     parser.add_argument("--context-registry", required=True)
     parser.add_argument("--output", required=True)
-    parser.add_argument("--backend", choices=("cpu", "auto"), default="cpu")
+    parser.add_argument("--backend", choices=("cpu", "auto"), default="auto")
     parser.add_argument("--max-workers", type=int, default=3)
     parser.add_argument("--overwrite", action="store_true")
     args = parser.parse_args()

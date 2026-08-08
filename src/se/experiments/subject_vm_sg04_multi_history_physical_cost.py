@@ -66,7 +66,7 @@ class SG04CostParameters:
     rollback_after_ticks: int = 3
     bootstrap_subjects: int = 16
     alignment_port: int = 30
-    backend: str = "cpu"
+    backend: str = "auto"
     max_workers: int = 4
 
     def validate(self) -> None:
