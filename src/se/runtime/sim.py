@@ -592,6 +592,7 @@ class Simulation(RuntimeObservationMixin, SimulationCheckpointMixin, SimulationE
                 or np.any(ent.working_memory_previous_observation_q[inactive] != 0)
             ):
                 raise AssertionError("inactive slots retain working-memory state")
+        self.environment.object_store.validate(world_width=self.cfg.world.width, world_height=self.cfg.world.height)
         self.subject_vm.validate_owners(ent.alive, ent.entity_id, ent.primary_subject_id)
         self.knowledge.validate(ent.alive, ent.primary_subject_id)
     @property

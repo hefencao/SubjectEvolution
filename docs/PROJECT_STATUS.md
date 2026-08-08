@@ -2,8 +2,8 @@
 版本：**0.193.0**
 ## 当前迭代身份
 - 当前 main 版本：**`0.193.0`**
-- 进度类型：**`[EVOLVE-ENV]` ENV-01 多轴对象 / 过程 / 观测边界设计冻结**
-- 当前建设边界：v5/v6 field grammar 已完成；下一步从 ENV-A Sparse Multi-axis Object Substrate 开始。正式世界不再要求资源轴正交，但仍保留单轴控制、投影审计和反事实干预。对象/过程/观测设计见 `docs/ENVIRONMENT_OBJECT_PROCESS_OBSERVATION.md`。
+- 进度类型：**`[EVOLVE-ENV]` ENV-A Sparse Multi-axis Object Substrate 已实现**
+- 当前建设边界：v5/v6 field grammar 与 ENV-A sparse multi-axis object substrate 已完成；下一步是 ENV-B Generic Process Operators。ENV-A 对象当前完全 inert，不进入 action/process/observation；正式世界不再要求资源轴正交，但仍保留单轴控制、投影审计和反事实干预。对象/过程/观测设计见 `docs/ENVIRONMENT_OBJECT_PROCESS_OBSERVATION.md`。
 - 当前边界：**C8d 原 panel 与独立复制均确认 transport-mediated founder-lineage demographic response；C8e 的 8/8 source 操纵/健康有效，但预注册 equal-weight communication-capacity 方向性门仅 final 4/8、repeated 4/8，为正式 `DONE-NOT-QUALIFIED`。因此不授权 `natural selection favored communication`、general fitness、de-novo communication 或 language，也不得按 C8e 结果挑轴/方向/阈值/seed/horizon。communication selection 链停止，返回独立主体/环境机制建设。**
 ## 类型化任务进度树
 ```text
@@ -40,7 +40,7 @@ SubjectEvolution
 │   ├── [DONE] v5 可组合时空资源场：traveling-wave / moving-province，零均值且无实体反馈
 │   ├── [DONE] v6 可组合非资源物理场：terrain / signal openness / hazard，共享零均值 component grammar 且无实体/结果反馈
 │   ├── [DESIGN-FROZEN] 正交性退回实验/审计坐标；正式世界允许 sparse multi-axis objects，世界状态与主体 observation/encoding 分离
-│   ├── [NEXT] ENV-A Multi-axis Object Substrate：identity / position / material / physical，默认 inert
+│   ├── [DONE] ENV-A Multi-axis Object Substrate：stable identity / position / 4D material / physical sparse store；默认 inert，checkpoint/clone/config identity 已锁定
 │   ├── [NEXT] ENV-B～D：generic process operators → sparse/lazy execution → observation boundary
 │   ├── [NEXT] ENV-E～F：minimal ecological closure → spatial niche composition
 │   └── [PARKED] 环境多元性正式资格审计；等待对象、过程、观测与闭包达到阶段门

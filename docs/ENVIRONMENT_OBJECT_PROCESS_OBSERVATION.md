@@ -1,6 +1,6 @@
 # 多元环境对象、过程与观测边界
 
-版本：设计冻结稿（ENV-01 后续建设）
+版本：ENV-A 已实现；ENV-B～F 设计冻结
 
 ## 1. 目的
 
@@ -271,11 +271,23 @@ checkpoint paired branch 已能承担部分 ghost/shadow 需求；当前不另�
 
 ## 9. 建设顺序
 
-### ENV-A — Multi-axis Object Substrate
+### ENV-A — Multi-axis Object Substrate — DONE
 
-建立最小 Sparse Environment Object：identity、position、material/physical state；默认配置 inert，不改变旧世界。
+已实现 `sparse-multi-axis-object-substrate-v1`。当前机器合同刻意保持最小：
 
-### ENV-B — Generic Process Operators
+- 每个对象使用正 `uint64` `object_id` 作为稳定身份；
+- `position` 为世界坐标，首轮不提供 extent / shape；
+- `material_state` 为 4 个非负 objective world coordinates，它们不是 Subject input channel，也不携带 reward / utility；
+- `physical_state` 首轮只包含 `mass / temperature / integrity / mobility`；
+- 配置载入后按 `object_id` canonicalize，JSON 列表顺序不具有世界语义；
+- runtime 使用独立 sparse store，不展开成 `world_area × object_type × property` 密集张量；
+- full checkpoint / clone 保留对象身份与逐值状态，旧 checkpoint 缺少该 store 时按 authoritative config 恢复；
+- `disabled + empty` 从冻结 config identity 中剥离，旧配置与旧 checkpoint identity 不漂移；
+- run manifest 记录 schema、object count、material dimension、configured state identity，以及当前不存在 action / observation / process consumer。
+
+ENV-A 对象在运行中完全 inert。当前没有 lifecycle、transfer、transform、emit、decay、spatial index 或 Subject observation 路径；因此 ENV-A 只资格化“对象底物已经存在且可重放”，不资格化环境多元性、生态闭包、对象认知或规划能力。
+
+### ENV-B — Generic Process Operators — NEXT
 
 实现最小 `transfer / transform / emit / decay` operator 合同，先证明守恒、所有权、checkpoint 与 CPU/reference 语义。
 

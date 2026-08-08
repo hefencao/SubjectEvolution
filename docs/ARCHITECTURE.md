@@ -108,7 +108,8 @@ checkpoint 兼容层只有通过明确的版本化默认值，才能补建旧版
 - 可遗传 capacity 和 affinity 支付明确结构成本或使用成本；
 - 空间资源地理、terrain resistance、signal openness 与局部竞争；
 - opt-in `composable-spatiotemporal-four-resource-renewal-v5`：每个资源通道可组合多个零空间均值的 traveling-wave 与 moving-province 分量，各自拥有独立空间参数、周期、相位和漂移；分量只重分布 renewal target，不读取 entity、lineage、group、population 或 outcome，也不静默增加全局物质量；
-- ENV-01 后续世界本体允许 sparse multi-axis Environment Object；正交轴只保留为实验/审计投影，不要求一个对象只能属于一个资源维度；
+- ENV-A 已实现 opt-in `sparse-multi-axis-object-substrate-v1`：Environment Object 使用稳定正 `uint64` identity、世界 position、4 维 objective material state 与具名 physical state；配置顺序按 `object_id` canonicalize，runtime 采用独立 sparse store，并进入 checkpoint / clone / run-manifest provenance；
+- ENV-A 默认 `disabled + empty` 且从冻结 config identity 中剥离；当前没有 action、process 或 observation consumer，因此启用对象不会改变旧 action/world dynamics；正交轴只保留为实验/审计投影，不要求一个对象只能属于一个资源维度；
 - 后续 observation boundary 固定为 `world state → perception/propagation physics → subject-specific transduction → observation encoding → Subject Graph ingress`，主体不得直接读取 EnvironmentObject 内部结构；物理传播域与主体输入 channel/region 不要求永久一一对应；
 - 延迟 raw-resource metabolism 和 residual-material settlement；
 - 有界 physiology、repair、fatigue 与 messenger state；

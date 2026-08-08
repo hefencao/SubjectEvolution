@@ -27,6 +27,7 @@ from .diversity import (
     resource_field_diversity_metrics,
 )
 from .niches import AFFINITY_SCALE, RESOURCE_CHANNELS
+from .objects import EnvironmentObjectStore
 from .physiology import physiology_fields
 from .signal_medium import signal_openness_field
 from ..reductions import stable_segmented_sum, validate_cell_ids
@@ -109,6 +110,7 @@ class Environment:
         initialize_resource_residue(self)
         self.oxygen, self.terrain, self.wear = physiology_fields(cfg, 0)
         self.signal_openness = signal_openness_field(cfg, 0)
+        self.object_store = EnvironmentObjectStore.from_config(cfg)
 
     def _normalized_grid(self, xx: np.ndarray, yy: np.ndarray) -> tuple[np.ndarray, np.ndarray]:
         return diversity_normalized_grid(

@@ -42,6 +42,7 @@ from se.env.diversity import (
     resource_field_diversity_metrics,
 )
 from se.env.process import build_environment_process, environment_process_metadata
+from se.env.objects import EnvironmentObjectStore
 from se.evolution.progress import (
     BENEFIT_FLOW_COUNT,
     BenefitFlowKind,
@@ -486,6 +487,8 @@ class SimulationCheckpointMixin:
             )
         if not hasattr(self.environment, "resource_processing_support_reversed"):
             self.environment.resource_processing_support_reversed = False
+        if not hasattr(self.environment, "object_store"):
+            self.environment.object_store = EnvironmentObjectStore.from_config(self.cfg)
         if not all(
             hasattr(self.environment, name)
             for name in ("oxygen", "terrain", "wear", "signal_openness")

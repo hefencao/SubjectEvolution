@@ -1,0 +1,60 @@
+{
+  "schema": "se-environment-sparse-multi-axis-object-substrate-decision-v1",
+  "project_version": "0.193.0",
+  "task_title": "[EVOLVE-ENV] environment: add sparse multi-axis object substrate",
+  "integration_disposition": "promote",
+  "validation_profile": "full",
+  "runtime_schema": "sparse-multi-axis-object-substrate-v1",
+  "runtime_default_enabled": false,
+  "substrate_contract": {
+    "stable_identity": "positive-uint64-object-id",
+    "position": "finite-world-coordinate-2d",
+    "material_channels": 4,
+    "material_semantics": "objective-world-state-not-subject-input-or-reward",
+    "physical_state": [
+      "mass",
+      "temperature",
+      "integrity",
+      "mobility"
+    ],
+    "source_json_order_semantic": false,
+    "storage_order": "canonical-object-id-order",
+    "sparse_storage": true,
+    "checkpoint_state": true,
+    "clone_state": true,
+    "legacy_checkpoint_missing_store_rebuilt_from_config": true,
+    "disabled_empty_stripped_from_frozen_config_identity": true
+  },
+  "current_consumers": {
+    "action": false,
+    "process": false,
+    "observation": false,
+    "subject_graph": false
+  },
+  "verified_boundaries": [
+    "configuration validation and canonical object ordering",
+    "legacy frozen configuration identity preservation",
+    "runtime inertness against matched disabled world",
+    "full checkpoint and clone state preservation",
+    "legacy checkpoint compatibility",
+    "run-manifest provenance"
+  ],
+  "not_implemented": [
+    "generic process operators",
+    "lifecycle or decay",
+    "spatial index or lazy scheduling",
+    "subject observation or transduction",
+    "ecological closure"
+  ],
+  "not_qualified": [
+    "environmental plurality",
+    "ecological effectiveness",
+    "object cognition",
+    "planning",
+    "communication or language",
+    "fitness or natural selection"
+  ],
+  "formal_environment_plurality_audit_authorized": false,
+  "next_stage": "ENV-B Generic Process Operators: add minimal transfer/transform/emit/decay contracts without exposing EnvironmentObject internals directly to Subject Graph.",
+  "decision_sha256": "dc4cb09dfd11ec472d0e1e7f1dfc3cd85710e10df00dea630b11591d4bad54ea"
+}

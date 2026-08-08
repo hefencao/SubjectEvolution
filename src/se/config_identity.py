@@ -92,6 +92,14 @@ def strip_checkpoint_inactive_extensions(payload: dict[str, Any]) -> dict[str, A
         for key in ("abiotic_field_schema", "terrain_field_baseline", "terrain_field_components", "signal_openness_field_baseline", "signal_openness_field_components", "hazard_field_baseline", "hazard_field_components"):
             environment.pop(key, None)
 
+    if (
+        isinstance(environment, dict)
+        and environment.get("environment_object_schema", "disabled") == "disabled"
+        and _nested_tuple(environment.get("environment_objects", ())) == ()
+    ):
+        environment.pop("environment_object_schema", None)
+        environment.pop("environment_objects", None)
+
     information = payload.get("information", {})
     if isinstance(information, dict):
         if (
@@ -254,6 +262,13 @@ def strip_inactive_extensions(payload: dict[str, Any]) -> dict[str, Any]:
     if environment.get("abiotic_field_schema", "disabled") == "disabled" and float(environment.get("terrain_field_baseline", 0.0)) == 0.0 and _nested_tuple(environment.get("terrain_field_components", ())) == () and float(environment.get("signal_openness_field_baseline", 1.0)) == 1.0 and _nested_tuple(environment.get("signal_openness_field_components", ())) == () and float(environment.get("hazard_field_baseline", 0.5)) == 0.5 and _nested_tuple(environment.get("hazard_field_components", ())) == ():
         for key in ("abiotic_field_schema", "terrain_field_baseline", "terrain_field_components", "signal_openness_field_baseline", "signal_openness_field_components", "hazard_field_baseline", "hazard_field_components"):
             environment.pop(key, None)
+
+    if (
+        environment.get("environment_object_schema", "disabled") == "disabled"
+        and _nested_tuple(environment.get("environment_objects", ())) == ()
+    ):
+        environment.pop("environment_object_schema", None)
+        environment.pop("environment_objects", None)
 
     if (
         environment.get("signal_propagation_schema", "uniform-isotropic-v1")

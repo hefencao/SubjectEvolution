@@ -130,6 +130,24 @@ class ResourceFieldComponentConfig:
 
 
 @dataclass(frozen=True)
+class EnvironmentObjectConfig:
+    """One inert sparse environment object seed for ENV-A.
+
+    Material coordinates are objective world-state quantities, not subject-visible
+    channels or rewards.  Physical fields are likewise descriptive only in ENV-A;
+    no process or interaction consumes them yet.
+    """
+
+    object_id: int
+    position: tuple[float, float]
+    material_state: tuple[float, float, float, float]
+    mass: float = 1.0
+    temperature: float = 0.0
+    integrity: float = 1.0
+    mobility: float = 0.0
+
+
+@dataclass(frozen=True)
 class EnvironmentConfig:
     resource_regeneration: tuple[float, float, float, float]
     resource_capacity: tuple[float, float, float, float]
@@ -217,6 +235,11 @@ class EnvironmentConfig:
     signal_openness_field_components: tuple[ResourceFieldComponentConfig, ...] = ()
     hazard_field_baseline: float = 0.5
     hazard_field_components: tuple[ResourceFieldComponentConfig, ...] = ()
+    # ENV-A sparse multi-axis object substrate.  Disabled + empty is exactly
+    # inert and stripped from frozen configuration identities.  Object order in
+    # source JSON is not semantic; load_config canonicalizes by object_id.
+    environment_object_schema: str = "disabled"
+    environment_objects: tuple[EnvironmentObjectConfig, ...] = ()
     # D1-R structured provinces concentrate each channel into distinct
     # periodic source regions while preserving the channel's global mean
     # renewal scale.  They are environment geometry, not entity or role labels.
@@ -865,6 +888,27 @@ def _load_resource_field_components(
     return tuple(_load_field_components({"channel": raw_components}, "channel") for raw_components in raw_channels)  # type: ignore[return-value]
 
 
+def _load_environment_objects(environment_raw: dict[str, Any]) -> tuple[EnvironmentObjectConfig, ...]:
+    objects: list[EnvironmentObjectConfig] = []
+    for raw_object in environment_raw.get("environment_objects", ()):
+        item = dict(raw_object)
+        raw_object_id = item["object_id"]
+        if not isinstance(raw_object_id, int) or isinstance(raw_object_id, bool):
+            raise ValueError("environment object_id must be an integer")
+        objects.append(
+            EnvironmentObjectConfig(
+                object_id=raw_object_id,
+                position=tuple(float(v) for v in item["position"]),
+                material_state=tuple(float(v) for v in item["material_state"]),
+                mass=float(item.get("mass", 1.0)),
+                temperature=float(item.get("temperature", 0.0)),
+                integrity=float(item.get("integrity", 1.0)),
+                mobility=float(item.get("mobility", 0.0)),
+            )
+        )
+    return tuple(sorted(objects, key=lambda item: item.object_id))
+
+
 def load_config(path: str | Path) -> SimulationConfig:
     raw = json.loads(Path(path).read_text(encoding="utf-8"))
     information_raw = _require(raw, "information")
@@ -1021,6 +1065,10 @@ def load_config(path: str | Path) -> SimulationConfig:
             signal_openness_field_components=_load_field_components(_require(raw, "environment"), "signal_openness_field_components"),
             hazard_field_baseline=float(_require(raw, "environment").get("hazard_field_baseline", 0.5)),
             hazard_field_components=_load_field_components(_require(raw, "environment"), "hazard_field_components"),
+            environment_object_schema=str(
+                _require(raw, "environment").get("environment_object_schema", "disabled")
+            ),
+            environment_objects=_load_environment_objects(_require(raw, "environment")),
             resource_province_centers=tuple(
                 tuple(float(component) for component in center)
                 for center in _require(raw, "environment").get(
@@ -2204,6 +2252,48 @@ def validate_config(cfg: SimulationConfig) -> None:
             raise ValueError("composable signal openness cannot be combined with legacy openness waveform")
         if cfg.environment.hazard_field_components and any(value != default for value, default in ((cfg.environment.hazard_spatial_phase_x,0.0),(cfg.environment.hazard_spatial_phase_y,0.0),(cfg.environment.hazard_temporal_multiplier,1.0),(cfg.environment.hazard_secondary_amplitude,0.0))):
             raise ValueError("composable hazard cannot be combined with legacy hazard extensions")
+
+    if cfg.environment.environment_object_schema not in {
+        "disabled",
+        "sparse-multi-axis-object-substrate-v1",
+    }:
+        raise ValueError(
+            "environment.environment_object_schema must be disabled or "
+            "sparse-multi-axis-object-substrate-v1"
+        )
+    object_specs = tuple(cfg.environment.environment_objects)
+    if cfg.environment.environment_object_schema == "disabled":
+        if object_specs:
+            raise ValueError("disabled environment object substrate requires an empty object list")
+    else:
+        if not object_specs:
+            raise ValueError("enabled environment object substrate requires at least one object")
+        object_ids = tuple(int(item.object_id) for item in object_specs)
+        if tuple(sorted(object_ids)) != object_ids:
+            raise ValueError("environment objects must be canonicalized by object_id")
+        if len(set(object_ids)) != len(object_ids):
+            raise ValueError("environment object IDs must be unique")
+        for item in object_specs:
+            if item.object_id <= 0 or item.object_id > (1 << 64) - 1:
+                raise ValueError("environment object IDs must fit positive uint64")
+            if len(item.position) != 2 or not all(math.isfinite(float(v)) for v in item.position):
+                raise ValueError("environment object positions must be finite 2-vectors")
+            x, y = (float(v) for v in item.position)
+            if not (0.0 <= x < cfg.world.width and 0.0 <= y < cfg.world.height):
+                raise ValueError("environment object positions must lie inside world bounds")
+            if len(item.material_state) != 4 or any(
+                not math.isfinite(float(v)) or float(v) < 0.0
+                for v in item.material_state
+            ):
+                raise ValueError("environment object material_state must contain four finite non-negative values")
+            if not math.isfinite(float(item.mass)) or float(item.mass) <= 0.0:
+                raise ValueError("environment object mass must be positive and finite")
+            if not math.isfinite(float(item.temperature)):
+                raise ValueError("environment object temperature must be finite")
+            if not math.isfinite(float(item.integrity)) or not 0.0 <= float(item.integrity) <= 1.0:
+                raise ValueError("environment object integrity must be in [0, 1]")
+            if not math.isfinite(float(item.mobility)) or not 0.0 <= float(item.mobility) <= 1.0:
+                raise ValueError("environment object mobility must be in [0, 1]")
 
     if cfg.environment.signal_propagation_schema not in {
         "uniform-isotropic-v1",

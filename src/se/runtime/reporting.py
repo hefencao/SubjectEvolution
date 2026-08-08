@@ -713,6 +713,21 @@ class SimulationReportingMixin:
             def _component_payload(component: object) -> dict[str, object]:
                 return {"schema":component.schema,"amplitude":component.amplitude,"temporal_period":component.temporal_period,"temporal_phase":component.temporal_phase,"temporal_direction":component.temporal_direction,"wave_vector":list(component.wave_vector),"center":list(component.center),"radius":component.radius,"drift_per_period":list(component.drift_per_period)}
             manifest["environment_abiotic_dynamics"] = {"schema":self.cfg.environment.abiotic_field_schema,"fields":{"terrain":{"baseline":self.cfg.environment.terrain_field_baseline,"components":[_component_payload(c) for c in self.cfg.environment.terrain_field_components]},"signal_openness":{"baseline":self.cfg.environment.signal_openness_field_baseline,"components":[_component_payload(c) for c in self.cfg.environment.signal_openness_field_components]},"hazard":{"baseline":self.cfg.environment.hazard_field_baseline,"components":[_component_payload(c) for c in self.cfg.environment.hazard_field_components]}},"component_spatial_mean_contract":"zero","component_absolute_amplitude_contract":"unit-before-weight","entity_state_feedback":False,"lineage_feedback":False,"group_feedback":False,"outcome_feedback":False,"formal_environment_plurality_audit_authorized":False}
+        if self.environment.object_store.enabled:
+            manifest["environment_object_substrate"] = {
+                "schema": self.environment.object_store.schema,
+                "object_count": self.environment.object_store.count,
+                "material_channels": int(self.environment.object_store.material_state.shape[1]),
+                "configured_state_sha256": self.environment.object_store.state_sha256(),
+                "stable_identity": "positive-uint64-object-id",
+                "storage_order": "canonical-object-id-order",
+                "source_json_order_semantic": False,
+                "action_consumer": False,
+                "observation_consumer": False,
+                "process_consumer": False,
+                "subject_value_semantics": False,
+                "formal_environment_plurality_audit_authorized": False,
+            }
         (self.output_dir / "run_manifest.json").write_text(
             json.dumps(manifest, ensure_ascii=False, indent=2), encoding="utf-8"
         )
