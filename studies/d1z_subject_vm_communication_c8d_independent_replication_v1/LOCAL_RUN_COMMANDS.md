@@ -1,5 +1,7 @@
 # COMM-C8d independent new-source replication — user-local formal run
 
+**Status: completed.**
+
 ```bash
 TARGET="protocols/targets/subject_vm_communication_c8d_independent_replication_v1.json"
 RESULT_ROOT="$(se-workspace path result)/d1z_subject_vm_communication_c8d_independent_replication_v1/final"

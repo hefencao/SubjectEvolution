@@ -1,0 +1,77 @@
+{
+  "schema": "se-subject-vm-communication-c8d-independent-replication-decision-v1",
+  "project_version": "0.193.0",
+  "status": "qualified-c8d-independent-new-source-role-free-transport-mediated-lineage-frequency-response",
+  "passed": true,
+  "integration_disposition": "promote-independent-replication-evidence-freeze-selection-direction-required",
+  "target": "protocols/targets/subject_vm_communication_c8d_independent_replication_v1.json",
+  "target_registry_sha256": "58d309385cb54343b390d30a289474e3ab0f3d26fd5143c319fdee65be6fd60a",
+  "formal_run": {
+    "location": "user-local",
+    "seed_panel": [
+      16001,
+      16002,
+      16003,
+      16004,
+      16005,
+      16006
+    ],
+    "horizon_ticks": 1920,
+    "branch_count": 12,
+    "status_expected_branches": 12,
+    "status_complete_branches": 12,
+    "status_missing": [],
+    "status_invalid": [],
+    "ready_to_assemble": true
+  },
+  "canonical_result_identity": {
+    "result_bundle_schema": "se-subject-vm-communication-c8d-final-bundle-v1",
+    "manifest_sha256": "ec3502966b0034c26cdac7c0a38e8a6f6163ee2a5a357a76da377aebcaca20c5",
+    "manifest_file_sha256": "91049ec72728c05398f43b9e4b243f4ccae11776434caeb43b70cbe66f576015",
+    "study_sha256": "fb2adb3898107679b035b5929be61a0204b2a6c01d40879bef3512db06fc3fff",
+    "assessment_sha256": "0fdc15e61c5858075e674837ca6c29bb98d61853a73d1bedf624462ef0b9ed6a",
+    "assessment_file_sha256": "6e5c438013e23968bc4092cdb4d73a242422b3d6d8770c9584a59b969c7e9bff",
+    "assessment_replayed_with_current_baseline_code": true,
+    "assessment_replay_semantic_exact": true,
+    "assessment_replay_byte_exact": true
+  },
+  "lineage_frequency_response": {
+    "final_nonzero_source_count": 6,
+    "required_final_nonzero_source_count": 4,
+    "repeated_nonzero_source_count": 6,
+    "required_repeated_nonzero_source_count": 4,
+    "final_total_variation_values": [
+      0.169921875,
+      0.13653746336101613,
+      0.1005859375,
+      0.09912109375,
+      0.16552734375,
+      0.13882652126099707
+    ],
+    "final_total_variation_median": 0.13768199231100658,
+    "effect_size_floor_added": false,
+    "structural_axes_used_for_pass_fail": false
+  },
+  "replication_boundary": {
+    "original_formal_sources_used_for_pass_fail": false,
+    "transport_cut_causal_contract_matches_original": true,
+    "turnover_and_lineage_response_gates_match_original": true,
+    "structural_axes_remain_descriptive": true,
+    "response_selected_axis_or_direction_used": false
+  },
+  "authorized_claims": [
+    "the C8d role-free transport-mediated founder-lineage frequency response independently replicates on new sources under the same frozen turnover and delivery-only transport-cut contract",
+    "message transport can reproducibly alter paired founder-lineage demographic frequencies across both the original and independent source panels"
+  ],
+  "forbidden_claims": [
+    "natural selection favored communication",
+    "general communication fitness advantage",
+    "communication evolved de novo from an empty Subject Graph",
+    "language evolved",
+    "any one structural phenotype axis was selected based on the observed C8d/C8d-replication response"
+  ],
+  "selection_direction_not_preregistered_in_c8d": true,
+  "natural_selection_wording_requires_new_directional_preregistration": true,
+  "next_stage": "MAIN-EXP-C8E-preregistered-role-free-communication-capacity-selection",
+  "decision_sha256": "4e5c2280d6ada35ef9179799a385476656c6e909b84b311718141a394bcaf6e6"
+}

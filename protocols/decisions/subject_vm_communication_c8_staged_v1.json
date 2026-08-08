@@ -1,9 +1,9 @@
 {
   "schema": "se-subject-vm-communication-c8-staged-decision-v1",
   "project_version": "0.193.0",
-  "status": "c8d-role-free-transport-mediated-lineage-frequency-qualified-independent-replication-pending",
+  "status": "c8d-role-free-lineage-frequency-independently-replicated-c8e-directional-selection-preregistration-required",
   "passed": true,
-  "integration_disposition": "promote-c8d-formal-evidence-and-preregister-independent-replication",
+  "integration_disposition": "promote-independent-replication-freeze-directional-selection-next",
   "stages": {
     "c8a": {
       "target": "protocols/targets/subject_vm_communication_c8a_reachability_v1.json",
@@ -74,6 +74,29 @@
       "assessment_sha256": "bd4a7f1e0e52113d1564578ecd33c16a93f015ec9043f05c7acc6027dfc0e669",
       "final_nonzero_source_count": 6,
       "repeated_nonzero_source_count": 6
+    },
+    "c8d_independent_replication": {
+      "target": "protocols/targets/subject_vm_communication_c8d_independent_replication_v1.json",
+      "target_registry_sha256": "58d309385cb54343b390d30a289474e3ab0f3d26fd5143c319fdee65be6fd60a",
+      "status": "qualified-c8d-independent-new-source-role-free-transport-mediated-lineage-frequency-response",
+      "formal_result_available": true,
+      "formal_seed_panel": [
+        16001,
+        16002,
+        16003,
+        16004,
+        16005,
+        16006
+      ],
+      "horizon_ticks": 1920,
+      "branch_count": 12,
+      "formal_run_location": "user-local",
+      "decision": "protocols/decisions/subject_vm_communication_c8d_independent_replication_v1.json",
+      "decision_sha256": "4e5c2280d6ada35ef9179799a385476656c6e909b84b311718141a394bcaf6e6",
+      "study_sha256": "fb2adb3898107679b035b5929be61a0204b2a6c01d40879bef3512db06fc3fff",
+      "assessment_sha256": "0fdc15e61c5858075e674837ca6c29bb98d61853a73d1bedf624462ef0b9ed6a",
+      "final_nonzero_source_count": 6,
+      "repeated_nonzero_source_count": 6
     }
   },
   "continuous_runtime_handshake_fix_required_and_implemented": true,
@@ -82,6 +105,6 @@
   "fitness_claim_authorized": false,
   "de_novo_communication_origin_claim_authorized": false,
   "language_claim_authorized": false,
-  "next_stage": "MAIN-EXP-C8D-independent-new-source-replication",
-  "decision_sha256": "58af9f4b32cacc885d7efbcdc6038726fe64ba88d52dfe3ea80d443717b02f6f"
+  "next_stage": "MAIN-EXP-C8E-preregistered-role-free-communication-capacity-selection",
+  "decision_sha256": "5e7fd587bbf73557572fcf3fc71afa9c1a04f70434bd72ac07588e8fbb5f0e01"
 }
