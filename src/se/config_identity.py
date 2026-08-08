@@ -107,6 +107,12 @@ def strip_checkpoint_inactive_extensions(payload: dict[str, Any]) -> dict[str, A
     ):
         environment.pop("environment_object_process_schema", None)
         environment.pop("environment_object_processes", None)
+    if (
+        isinstance(environment, dict)
+        and environment.get("environment_object_process_execution_schema", "eager-reference-v1")
+        == "eager-reference-v1"
+    ):
+        environment.pop("environment_object_process_execution_schema", None)
 
     information = payload.get("information", {})
     if isinstance(information, dict):
@@ -284,6 +290,11 @@ def strip_inactive_extensions(payload: dict[str, Any]) -> dict[str, Any]:
     ):
         environment.pop("environment_object_process_schema", None)
         environment.pop("environment_object_processes", None)
+    if (
+        environment.get("environment_object_process_execution_schema", "eager-reference-v1")
+        == "eager-reference-v1"
+    ):
+        environment.pop("environment_object_process_execution_schema", None)
 
     if (
         environment.get("signal_propagation_schema", "uniform-isotropic-v1")

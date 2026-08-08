@@ -1,6 +1,6 @@
 # 多元环境对象、过程与观测边界
 
-版本：ENV-A～B 已实现；ENV-C～F 设计冻结
+版本：ENV-A～C 已实现；ENV-D～F 设计冻结
 
 ## 1. 目的
 
@@ -300,11 +300,22 @@ ENV-A 对象在运行中完全 inert。当前没有 lifecycle、transfer、trans
 
 ENV-B 仍采用 eager per-tick reference execution，只用于冻结正确语义；不把它当作可扩展性能方案。checkpoint / clone 保存 process counters、last settled tick、material 与 emission state；旧 ENV-A/更早配置保持 `disabled + empty` identity。主体 action、现有 dense fields 与 Subject Graph 仍不读取该 process layer，因此 ENV-B 不资格化生态效用、对象认知或环境多元性。
 
-### ENV-C — Sparse / Lazy Execution — NEXT
+### ENV-C — Sparse / Dirty Execution — DONE
 
-加入 spatial index、analytic lazy update、scheduled wake-up；确认对象数量扩展时成本不退化成每 tick 全对象扫描。
+已实现 opt-in `sparse-dirty-scheduler-v1`，并保留 `eager-reference-v1` 作为冻结 ENV-B 语义的 reference executor。当前实现遵循：
 
-### ENV-D — Observation Boundary
+- material-changing process 按 `source object index × material channel` 建 dependency group；每 tick 只遍历当前 source stock > 0 的 active groups，不扫描 dormant process；
+- dormant source group 只有在 settlement 的 material delta 再次触达该坐标并使其变为正库存时才唤醒；这保持“本 tick 新流入、下 tick 才可作为 source 使用”的 ENV-B pre-step snapshot 语义；
+- 固定的 requested-material audit 不通过全 process 扫描获取，而是从冻结 process config 预计算 per-tick operator totals；
+- emit dependency 以 source material coordinate 建 dirty index，首次结算后只重算被 material delta 影响的 emission output group；
+- checkpoint/clone 保留 active/sleep/wake 与 scheduler counters；旧 ENV-B eager checkpoint 可升级为 eager runtime state，启用 sparse scheduler 的 checkpoint 若缺 scheduler history 则硬失败，不伪造历史；
+- paired eager/sparse 测试要求逐 tick material、emission、requested/settled counters 与 roundoff ledger 完全一致。
+
+当前明确 **不做跨 tick time skipping**。`transfer / transform / decay` 都是每 tick 固定请求并可能共享 source coordinate；若把 decay 等过程任意合并成 analytic jump，会改变同步 oversubscription/competition 语义。只有未来出现能够证明不改变 dependency graph 中间状态的 process class，才允许引入 analytic time skipping。
+
+ENV-C 也没有提前实现 object spatial query；当前 process edge 由显式 object identity 连接，不需要按空间搜索。真正的 sparse-object spatial index 应在 ENV-D local object observation 或后续主体/object interaction 首次需要邻域查询时由该 owner 建立，避免为不存在的 consumer 预付复杂度。
+
+### ENV-D — Observation Boundary — NEXT
 
 显式分离 world state、perception physics、subject-specific transduction 与 observation encoding；实现 field sample + local sparse-object observation。
 

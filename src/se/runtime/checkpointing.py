@@ -506,6 +506,10 @@ class SimulationCheckpointMixin:
             self.environment.object_process_system = EnvironmentObjectProcessSystem.from_config(
                 self.cfg.environment, self.environment.object_store
             )
+        else:
+            self.environment.object_process_system.ensure_runtime_state(
+                self.cfg.environment, self.environment.object_store
+            )
         if not all(
             hasattr(self.environment, name)
             for name in ("oxygen", "terrain", "wear", "signal_openness")

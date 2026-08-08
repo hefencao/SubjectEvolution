@@ -111,7 +111,7 @@ checkpoint 兼容层只有通过明确的版本化默认值，才能补建旧版
 - ENV-A 已实现 opt-in `sparse-multi-axis-object-substrate-v1`：Environment Object 使用稳定正 `uint64` identity、世界 position、4 维 objective material state 与具名 physical state；配置顺序按 `object_id` canonicalize，runtime 采用独立 sparse store，并进入 checkpoint / clone / run-manifest provenance；
 - ENV-A 默认 `disabled + empty` 且从冻结 config identity 中剥离；正交轴只保留为实验/审计投影，不要求一个对象只能属于一个资源维度；
 - ENV-B 已实现 opt-in `generic-object-process-operators-v1`：`transfer / transform / decay` 对 material 使用同一 pre-step snapshot 做同步结算，同一 source coordinate 超额请求同比缩放，v1 的 1:1 material amount 在全局守恒到 float32 roundoff；`emit` 只重算 object-local 4D non-material `emission_state`，当前没有传播/observation consumer；process layer 不读取 entity、lineage、group、policy、fitness 或 outcome；
-- ENV-B 仍是 eager per-tick reference semantics，不是性能终态；ENV-C 才负责 spatial index、analytic lazy settlement 与 scheduled wake-up，在不改变上述结算语义的前提下扩展对象规模；
+- ENV-C 已在不改变 ENV-B settlement contract 的前提下加入 opt-in `sparse-dirty-scheduler-v1`：material process 按 source object/material coordinate 建 dependency groups，仅遍历当前有库存的 active groups；归零后休眠，只有上游 material delta 再次触达该坐标才唤醒；emit 只在首次或依赖 material 变脏时重算。`eager-reference-v1` 保留为逐 tick 对照实现；当前 `time_skipping=false`，因为任意跨 tick 合并会改变共享 source 的同步竞争语义；
 - 后续 observation boundary 固定为 `world state → perception/propagation physics → subject-specific transduction → observation encoding → Subject Graph ingress`，主体不得直接读取 EnvironmentObject 内部结构；物理传播域与主体输入 channel/region 不要求永久一一对应；
 - 延迟 raw-resource metabolism 和 residual-material settlement；
 - 有界 physiology、repair、fatigue 与 messenger state；

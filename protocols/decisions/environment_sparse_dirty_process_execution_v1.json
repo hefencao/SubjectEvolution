@@ -1,0 +1,83 @@
+{
+  "schema": "se-environment-sparse-dirty-process-execution-decision-v1",
+  "project_version": "0.193.0",
+  "task_title": "[EVOLVE-ENV] environment: add sparse dirty object-process execution",
+  "integration_disposition": "promote",
+  "validation_profile": "full",
+  "semantic_process_schema": "generic-object-process-operators-v1",
+  "execution_schemas": {
+    "reference": "eager-reference-v1",
+    "optimized": "sparse-dirty-scheduler-v1",
+    "runtime_default": "eager-reference-v1"
+  },
+  "semantic_equivalence_contract": {
+    "material_state": "tick-exact",
+    "emission_state": "tick-exact",
+    "requested_material_counters": "tick-exact",
+    "settled_material_counters": "tick-exact",
+    "roundoff_ledger": "tick-exact",
+    "prestep_snapshot": "unchanged",
+    "oversubscription_scaling": "unchanged",
+    "process_json_order_semantic": false,
+    "execution_schema_is_world_semantics": false
+  },
+  "scheduler_contract": {
+    "dependency_key": "source-object-index-x-material-channel",
+    "active_group_condition": "source-material-stock-positive",
+    "sleep_condition": "post-settlement-source-stock-zero",
+    "wake_condition": "objective-material-delta-restores-positive-source-stock",
+    "newly_received_material_available_same_tick": false,
+    "requested_counter_scan": "precomputed-per-tick-operator-total",
+    "emission_recompute": "first-tick-or-dirty-material-dependency",
+    "time_skipping": false,
+    "analytic_cross_tick_settlement": false,
+    "reason_time_skipping_disabled": "shared-source synchronous competition makes generic cross-tick aggregation semantically unsafe"
+  },
+  "scaling_boundary": {
+    "material_process_iteration": "active-source-groups-only",
+    "dormant_process_iteration": false,
+    "all_object_tick_scan_added": false,
+    "object_spatial_index_implemented": false,
+    "spatial_index_deferred_owner": "ENV-D local sparse-object observation or later object interaction",
+    "subject_state_feedback": false,
+    "lineage_feedback": false,
+    "group_feedback": false,
+    "policy_feedback": false,
+    "fitness_feedback": false,
+    "outcome_feedback": false
+  },
+  "checkpoint_contract": {
+    "sparse_scheduler_state_preserved": true,
+    "active_sleep_wake_state_preserved": true,
+    "legacy_env_b_eager_checkpoint_upgrade": true,
+    "missing_sparse_scheduler_history": "hard-fail"
+  },
+  "verified_boundaries": [
+    "ENV-B frozen configuration identity preserved under eager compatibility default",
+    "20-tick eager/sparse paired material and emission state equality",
+    "20-tick eager/sparse semantic audit equality",
+    "dormant source wake occurs after upstream delta and preserves next-tick availability",
+    "63-process synthetic panel evaluates only the one active source process on the first tick",
+    "sparse full-checkpoint resume preserves scheduler state and counters",
+    "legacy eager checkpoint runtime state upgrades without inventing sparse history"
+  ],
+  "not_implemented": [
+    "generic cross-tick analytic settlement",
+    "scheduled future-time lifecycle events",
+    "object spatial neighborhood index",
+    "subject object interaction",
+    "object observation/transduction",
+    "ecological closure"
+  ],
+  "not_qualified": [
+    "environmental plurality",
+    "ecological effectiveness",
+    "object cognition",
+    "planning",
+    "communication or language",
+    "fitness or natural selection"
+  ],
+  "formal_environment_plurality_audit_authorized": false,
+  "next_stage": "ENV-D Observation Boundary: separate world state, perception physics, subject-specific transduction, and encoding; add local sparse-object observation without hard-wiring physical domains to fixed Subject Graph channels.",
+  "decision_sha256": "8313544254a77b0bfb3d485b44266519b124a6523c56ed2957b07c9996cbd8bf"
+}

@@ -2,8 +2,8 @@
 版本：**0.193.0**
 ## 当前迭代身份
 - 当前 main 版本：**`0.193.0`**
-- 进度类型：**`[EVOLVE-ENV]` ENV-B Generic Process Operators 已实现**
-- 当前建设边界：v5/v6 field grammar、ENV-A sparse multi-axis objects 与 ENV-B generic object process operators 已完成；下一步是 ENV-C sparse/lazy execution。ENV-B 已允许 world/object material 通过同步 `transfer / transform / decay` 改变，并生成尚无 consumer 的 object-local emission state；主体 action/observation/Subject Graph 仍与对象层隔离。对象/过程/观测设计见 `docs/ENVIRONMENT_OBJECT_PROCESS_OBSERVATION.md`。
+- 进度类型：**`[EVOLVE-ENV]` ENV-C Sparse / Dirty Execution 已实现**
+- 当前建设边界：ENV-A～C 已完成 sparse multi-axis objects、generic process semantics 与 sparse/dirty execution；下一步 ENV-D observation boundary。ENV-C 仅优化 process dependency/dirty scheduling，保持 ENV-B eager reference 逐 tick 等价且不做跨 tick time skipping；主体 action/observation/Subject Graph 仍与对象层隔离。
 - 当前边界：**C8d 原 panel 与独立复制均确认 transport-mediated founder-lineage demographic response；C8e 的 8/8 source 操纵/健康有效，但预注册 equal-weight communication-capacity 方向性门仅 final 4/8、repeated 4/8，为正式 `DONE-NOT-QUALIFIED`。因此不授权 `natural selection favored communication`、general fitness、de-novo communication 或 language，也不得按 C8e 结果挑轴/方向/阈值/seed/horizon。communication selection 链停止，返回独立主体/环境机制建设。**
 ## 类型化任务进度树
 ```text
@@ -42,7 +42,8 @@ SubjectEvolution
 │   ├── [DESIGN-FROZEN] 正交性退回实验/审计坐标；正式世界允许 sparse multi-axis objects，世界状态与主体 observation/encoding 分离
 │   ├── [DONE] ENV-A Multi-axis Object Substrate：stable identity / position / 4D material / physical sparse store；默认 inert，checkpoint/clone/config identity 已锁定
 │   ├── [DONE] ENV-B Generic Process Operators：同步 transfer / transform / conservative-decay 与 non-material emit；无 Subject/lineage/outcome feedback
-│   ├── [NEXT] ENV-C～D：sparse/lazy execution → observation boundary
+│   ├── [DONE] ENV-C Sparse / Dirty Execution：active source dependency groups、delta wake-up、dirty emit；与 eager reference 逐 tick 等价，time skipping 关闭
+│   ├── [NEXT] ENV-D Observation Boundary：world/perception/transduction/encoding 分层与 local sparse-object observation
 │   ├── [NEXT] ENV-E～F：minimal ecological closure → spatial niche composition
 │   └── [PARKED] 环境多元性正式资格审计；等待对象、过程、观测与闭包达到阶段门
 ├── [EVOLVE-SUBJECT] 主体能力演化代码

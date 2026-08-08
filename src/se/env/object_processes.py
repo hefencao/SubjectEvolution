@@ -1,11 +1,9 @@
-"""Generic low-semantic process operators over sparse environment objects (ENV-B).
+"""Generic low-semantic process operators over sparse environment objects.
 
-The process layer is deliberately world/object-only.  It never reads subject,
-lineage, group, policy, fitness, or experimental outcomes.  Material-changing
-operators settle synchronously from the same pre-step material snapshot.  If
-multiple processes oversubscribe one source object/channel, all requests from
-that source coordinate are scaled by the same factor, making config ordering
-non-semantic while preventing negative stock.
+ENV-B freezes the world semantics: material-changing operators settle
+synchronously from the same pre-step snapshot and oversubscribed source
+coordinates are scaled proportionally.  ENV-C adds an execution-only sparse
+scheduler while retaining an eager reference implementation for parity tests.
 """
 from __future__ import annotations
 
@@ -18,7 +16,12 @@ from typing import Any
 import numpy as np
 
 from ..cfg import EnvironmentConfig, EnvironmentObjectProcessConfig
-from .objects import EMISSION_CHANNELS, EnvironmentObjectStore, MATERIAL_CHANNELS
+from .object_process_scheduler import (
+    EAGER_PROCESS_EXECUTION_SCHEMA,
+    SPARSE_DIRTY_PROCESS_EXECUTION_SCHEMA,
+    SparseObjectProcessScheduler,
+)
+from .objects import EMISSION_CHANNELS, EnvironmentObjectStore
 
 
 GENERIC_OBJECT_PROCESS_SCHEMA = "generic-object-process-operators-v1"
@@ -29,6 +32,7 @@ _OPERATOR_INDEX = {name: index for index, name in enumerate(_PROCESS_OPERATORS)}
 @dataclass
 class EnvironmentObjectProcessSystem:
     schema: str
+    execution_schema: str
     specs: tuple[EnvironmentObjectProcessConfig, ...]
     process_id: np.ndarray
     source_index: np.ndarray
@@ -36,8 +40,10 @@ class EnvironmentObjectProcessSystem:
     ticks_settled: int
     requested_material_by_operator: np.ndarray
     settled_material_by_operator: np.ndarray
+    requested_per_tick_by_operator: np.ndarray
     material_roundoff_total: float
     last_tick: int
+    scheduler: SparseObjectProcessScheduler
 
     @classmethod
     def from_config(
@@ -50,16 +56,33 @@ class EnvironmentObjectProcessSystem:
             if cfg.environment_object_process_schema == GENERIC_OBJECT_PROCESS_SCHEMA
             else ()
         )
-        object_index = {int(object_id): index for index, object_id in enumerate(store.object_id.tolist())}
+        object_index = {
+            int(object_id): index for index, object_id in enumerate(store.object_id.tolist())
+        }
         source_index = np.asarray(
             [object_index[int(item.source_object_id)] for item in specs], dtype=np.int32
         )
         target_index = np.asarray(
-            [object_index[int(item.target_object_id)] if item.target_object_id else -1 for item in specs],
+            [
+                object_index[int(item.target_object_id)] if item.target_object_id else -1
+                for item in specs
+            ],
             dtype=np.int32,
+        )
+        requested_per_tick = np.zeros(len(_PROCESS_OPERATORS), dtype=np.float64)
+        by_operator: dict[str, list[float]] = {name: [] for name in _PROCESS_OPERATORS}
+        for spec in specs:
+            if spec.operator != "emit":
+                by_operator[spec.operator].append(float(spec.amount_per_tick))
+        for operator, terms in by_operator.items():
+            if terms:
+                requested_per_tick[_OPERATOR_INDEX[operator]] = math.fsum(sorted(terms))
+        scheduler = SparseObjectProcessScheduler.from_specs(
+            specs, source_index, store
         )
         return cls(
             schema=str(cfg.environment_object_process_schema),
+            execution_schema=str(cfg.environment_object_process_execution_schema),
             specs=specs,
             process_id=np.asarray([item.process_id for item in specs], dtype=np.uint64),
             source_index=source_index,
@@ -67,8 +90,10 @@ class EnvironmentObjectProcessSystem:
             ticks_settled=0,
             requested_material_by_operator=np.zeros(len(_PROCESS_OPERATORS), dtype=np.float64),
             settled_material_by_operator=np.zeros(len(_PROCESS_OPERATORS), dtype=np.float64),
+            requested_per_tick_by_operator=requested_per_tick,
             material_roundoff_total=0.0,
             last_tick=-1,
+            scheduler=scheduler,
         )
 
     @property
@@ -79,7 +104,13 @@ class EnvironmentObjectProcessSystem:
     def count(self) -> int:
         return len(self.specs)
 
+    @property
+    def material_process_count(self) -> int:
+        return sum(1 for item in self.specs if item.operator != "emit")
+
     def semantic_payload(self) -> dict[str, Any]:
+        # execution_schema is deliberately omitted: ENV-C changes execution cost,
+        # not the frozen ENV-B world/process semantics.
         return {
             "schema": self.schema,
             "processes": [
@@ -104,28 +135,97 @@ class EnvironmentObjectProcessSystem:
         ).encode("utf-8")
         return hashlib.sha256(encoded).hexdigest()
 
+    def ensure_runtime_state(
+        self,
+        cfg: EnvironmentConfig,
+        store: EnvironmentObjectStore,
+    ) -> None:
+        """Upgrade ENV-B eager checkpoints without inventing sparse history."""
+        if not hasattr(self, "execution_schema"):
+            self.execution_schema = EAGER_PROCESS_EXECUTION_SCHEMA
+        configured_execution = str(cfg.environment_object_process_execution_schema)
+        if self.execution_schema != configured_execution:
+            raise ValueError(
+                "checkpoint environment object process execution schema does not match configuration"
+            )
+        if not hasattr(self, "requested_per_tick_by_operator"):
+            requested_per_tick = np.zeros(len(_PROCESS_OPERATORS), dtype=np.float64)
+            terms: dict[str, list[float]] = {name: [] for name in _PROCESS_OPERATORS}
+            for spec in self.specs:
+                if spec.operator != "emit":
+                    terms[spec.operator].append(float(spec.amount_per_tick))
+            for operator, values in terms.items():
+                if values:
+                    requested_per_tick[_OPERATOR_INDEX[operator]] = math.fsum(
+                        sorted(values)
+                    )
+            self.requested_per_tick_by_operator = requested_per_tick
+        if not hasattr(self, "scheduler"):
+            if configured_execution == SPARSE_DIRTY_PROCESS_EXECUTION_SCHEMA:
+                raise ValueError(
+                    "checkpoint predates enabled sparse environment object process scheduler state"
+                )
+            self.scheduler = SparseObjectProcessScheduler.from_specs(
+                self.specs,
+                self.source_index,
+                store,
+                prior_ticks_settled=int(self.ticks_settled),
+                reconstruct_eager_counters=True,
+            )
+
     def step(self, store: EnvironmentObjectStore, *, tick: int) -> None:
         if not self.enabled:
             if self.count:
                 raise AssertionError("disabled environment object process system must be empty")
             return
         if tick <= self.last_tick:
-            raise AssertionError("environment object processes must settle at most once per increasing tick")
+            raise AssertionError(
+                "environment object processes must settle at most once per increasing tick"
+            )
         if self.count == 0:
             raise AssertionError("enabled environment object process system cannot be empty")
 
+        self.requested_material_by_operator += self.requested_per_tick_by_operator
+        if self.execution_schema == EAGER_PROCESS_EXECUTION_SCHEMA:
+            dirty_coordinates, settled_by_operator = self._step_eager_material(store)
+            self.scheduler.material_process_evaluations += self.material_process_count
+            self.scheduler.source_group_evaluations += self.scheduler.source_group_count
+            emission_group_ids = tuple(range(self.scheduler.emission_group_count))
+        elif self.execution_schema == SPARSE_DIRTY_PROCESS_EXECUTION_SCHEMA:
+            dirty_coordinates, settled_by_operator = self._step_sparse_material(store)
+            self.scheduler.update_active_groups(store, dirty_coordinates)
+            emission_group_ids = self.scheduler.dirty_emission_group_ids(dirty_coordinates)
+        else:  # validated config should make this unreachable
+            raise AssertionError(
+                f"unknown environment object process execution schema: {self.execution_schema}"
+            )
+
+        for operator, terms in settled_by_operator.items():
+            if terms:
+                self.settled_material_by_operator[_OPERATOR_INDEX[operator]] += math.fsum(
+                    sorted(terms)
+                )
+
+        self.scheduler.recompute_emission_groups(
+            store,
+            self.specs,
+            self.source_index,
+            emission_group_ids,
+        )
+        self.ticks_settled += 1
+        self.last_tick = int(tick)
+        self.validate(store)
+
+    def _step_eager_material(
+        self, store: EnvironmentObjectStore
+    ) -> tuple[set[tuple[int, int]], dict[str, list[float]]]:
         before = store.material_state.astype(np.float64, copy=True)
-        requested = np.zeros(self.count, dtype=np.float64)
         demand_terms: dict[tuple[int, int], list[float]] = {}
-        requested_by_operator: dict[str, list[float]] = {name: [] for name in _PROCESS_OPERATORS}
         for index, spec in enumerate(self.specs):
             if spec.operator == "emit":
                 continue
-            amount = float(spec.amount_per_tick)
-            requested[index] = amount
             key = (int(self.source_index[index]), int(spec.source_material_channel))
-            demand_terms.setdefault(key, []).append(amount)
-            requested_by_operator[spec.operator].append(amount)
+            demand_terms.setdefault(key, []).append(float(spec.amount_per_tick))
 
         scale: dict[tuple[int, int], float] = {}
         for key, terms in demand_terms.items():
@@ -134,60 +234,103 @@ class EnvironmentObjectProcessSystem:
             scale[key] = min(1.0, available / demand) if demand > 0.0 else 1.0
 
         delta_terms: dict[tuple[int, int], list[float]] = {}
-        settled_by_operator: dict[str, list[float]] = {name: [] for name in _PROCESS_OPERATORS}
+        settled_by_operator: dict[str, list[float]] = {
+            name: [] for name in _PROCESS_OPERATORS
+        }
         for index, spec in enumerate(self.specs):
             if spec.operator == "emit":
                 continue
             source_row = int(self.source_index[index])
             source_key = (source_row, int(spec.source_material_channel))
-            amount = requested[index] * scale[source_key]
+            amount = float(spec.amount_per_tick) * scale[source_key]
             delta_terms.setdefault(source_key, []).append(-amount)
-            target_row = int(self.target_index[index]) if spec.operator == "transfer" else source_row
+            target_row = (
+                int(self.target_index[index]) if spec.operator == "transfer" else source_row
+            )
             target_key = (target_row, int(spec.target_material_channel))
             delta_terms.setdefault(target_key, []).append(amount)
             settled_by_operator[spec.operator].append(amount)
 
-        after64 = before.copy()
-        for key, terms in delta_terms.items():
-            after64[key] += math.fsum(sorted(terms))
-        if np.any(after64 < -1e-12):
-            raise AssertionError("object process settlement produced negative material")
-        after64 = np.maximum(after64, 0.0)
-        store.material_state[...] = after64.astype(np.float32)
-        total_before = float(before.sum(dtype=np.float64))
-        total_after = float(store.material_state.sum(dtype=np.float64))
-        self.material_roundoff_total += total_after - total_before
+        dirty_coordinates = self._apply_material_deltas(store, delta_terms)
+        self.scheduler.update_active_groups(store, dirty_coordinates)
+        return dirty_coordinates, settled_by_operator
 
-        for operator, terms in requested_by_operator.items():
-            if terms:
-                index = _OPERATOR_INDEX[operator]
-                self.requested_material_by_operator[index] += math.fsum(sorted(terms))
-        for operator, terms in settled_by_operator.items():
-            if terms:
-                index = _OPERATOR_INDEX[operator]
-                self.settled_material_by_operator[index] += math.fsum(sorted(terms))
-
-        # Emission is an objective, non-material carrier-strength projection.
-        # It is recomputed from zero each process tick rather than accumulated,
-        # so it cannot create an unbounded hidden stock. No observation or
-        # propagation path consumes it in ENV-B.
-        emission_terms: dict[tuple[int, int], list[float]] = {}
-        for index, spec in enumerate(self.specs):
-            if spec.operator != "emit":
+    def _step_sparse_material(
+        self, store: EnvironmentObjectStore
+    ) -> tuple[set[tuple[int, int]], dict[str, list[float]]]:
+        delta_terms: dict[tuple[int, int], list[float]] = {}
+        settled_by_operator: dict[str, list[float]] = {
+            name: [] for name in _PROCESS_OPERATORS
+        }
+        active_group_ids = self.scheduler.active_group_ids()
+        for group_id in active_group_ids:
+            row = int(self.scheduler.source_group_row[group_id])
+            channel = int(self.scheduler.source_group_channel[group_id])
+            available = float(store.material_state[row, channel])
+            if available <= 0.0:
                 continue
-            row = int(self.source_index[index])
-            contribution = (
-                float(store.material_state[row, spec.source_material_channel])
-                * float(spec.emission_gain)
-            )
-            emission_terms.setdefault((row, int(spec.emission_channel)), []).append(contribution)
-        store.emission_state.fill(np.float32(0.0))
-        for key, terms in emission_terms.items():
-            store.emission_state[key] = np.float32(math.fsum(sorted(terms)))
+            demand = float(self.scheduler.source_group_demand[group_id])
+            scale = min(1.0, available / demand) if demand > 0.0 else 1.0
+            self.scheduler.source_group_evaluations += 1
+            process_indices = self.scheduler.source_group_processes[group_id]
+            self.scheduler.material_process_evaluations += len(process_indices)
+            source_key = (row, channel)
+            for index in process_indices:
+                spec = self.specs[index]
+                amount = float(spec.amount_per_tick) * scale
+                delta_terms.setdefault(source_key, []).append(-amount)
+                target_row = (
+                    int(self.target_index[index])
+                    if spec.operator == "transfer"
+                    else row
+                )
+                target_key = (target_row, int(spec.target_material_channel))
+                delta_terms.setdefault(target_key, []).append(amount)
+                settled_by_operator[spec.operator].append(amount)
 
-        self.ticks_settled += 1
-        self.last_tick = int(tick)
-        self.validate(store)
+        dirty_coordinates = self._apply_material_deltas(store, delta_terms)
+        return dirty_coordinates, settled_by_operator
+
+    def _apply_material_deltas(
+        self,
+        store: EnvironmentObjectStore,
+        delta_terms: dict[tuple[int, int], list[float]],
+    ) -> set[tuple[int, int]]:
+        dirty_coordinates: set[tuple[int, int]] = set()
+        roundoff_terms: list[float] = []
+        for key in sorted(delta_terms):
+            before = float(store.material_state[key])
+            after64 = before + math.fsum(sorted(delta_terms[key]))
+            if after64 < -1e-12:
+                raise AssertionError("object process settlement produced negative material")
+            after32 = np.float32(max(after64, 0.0))
+            store.material_state[key] = after32
+            roundoff_terms.append(float(after32) - before)
+            if float(after32) != before:
+                dirty_coordinates.add(key)
+        if roundoff_terms:
+            self.material_roundoff_total += math.fsum(sorted(roundoff_terms))
+        return dirty_coordinates
+
+    def notify_material_changed(
+        self,
+        store: EnvironmentObjectStore,
+        *,
+        object_index: int,
+        material_channel: int,
+    ) -> None:
+        """Future-safe hook for object-state owners outside ENV-B/ENV-C.
+
+        No current Subject/action/observation path calls this method.  It makes
+        the scheduler dependency boundary explicit before later stages add new
+        object-state writers.
+        """
+        key = (int(object_index), int(material_channel))
+        self.scheduler.update_active_groups(store, (key,))
+        group_ids = self.scheduler.dirty_emission_group_ids((key,))
+        self.scheduler.recompute_emission_groups(
+            store, self.specs, self.source_index, group_ids
+        )
 
     def validate(self, store: EnvironmentObjectStore) -> None:
         if self.process_id.shape != (self.count,):
@@ -200,28 +343,37 @@ class EnvironmentObjectProcessSystem:
             raise AssertionError("environment object process source index invariant failed")
         if self.count and np.any(self.target_index >= store.count):
             raise AssertionError("environment object process target index invariant failed")
-        if self.requested_material_by_operator.shape != (len(_PROCESS_OPERATORS),):
-            raise AssertionError("environment object process requested counter shape invariant failed")
-        if self.settled_material_by_operator.shape != (len(_PROCESS_OPERATORS),):
-            raise AssertionError("environment object process settled counter shape invariant failed")
-        if not np.all(np.isfinite(self.requested_material_by_operator)) or np.any(
-            self.requested_material_by_operator < 0.0
+        if self.execution_schema not in {
+            EAGER_PROCESS_EXECUTION_SCHEMA,
+            SPARSE_DIRTY_PROCESS_EXECUTION_SCHEMA,
+        }:
+            raise AssertionError("environment object process execution schema invariant failed")
+        for values, label in (
+            (self.requested_material_by_operator, "requested"),
+            (self.settled_material_by_operator, "settled"),
+            (self.requested_per_tick_by_operator, "requested-per-tick"),
         ):
-            raise AssertionError("environment object process requested counters must be finite and non-negative")
-        if not np.all(np.isfinite(self.settled_material_by_operator)) or np.any(
-            self.settled_material_by_operator < 0.0
-        ):
-            raise AssertionError("environment object process settled counters must be finite and non-negative")
+            if values.shape != (len(_PROCESS_OPERATORS),):
+                raise AssertionError(
+                    f"environment object process {label} counter shape invariant failed"
+                )
+            if not np.all(np.isfinite(values)) or np.any(values < 0.0):
+                raise AssertionError(
+                    f"environment object process {label} counters must be finite and non-negative"
+                )
         if not np.isfinite(self.material_roundoff_total):
             raise AssertionError("environment object process roundoff ledger must be finite")
         if store.emission_state.shape != (store.count, EMISSION_CHANNELS):
             raise AssertionError("environment object emission state shape invariant failed")
         if np.any(~np.isfinite(store.emission_state)) or np.any(store.emission_state < 0.0):
             raise AssertionError("environment object emission state must be finite and non-negative")
+        self.scheduler.validate(store, self.count)
 
     def audit_payload(self) -> dict[str, Any]:
+        reference_evaluations = int(self.ticks_settled) * int(self.material_process_count)
         return {
             "schema": self.schema,
+            "execution_schema": self.execution_schema,
             "process_count": self.count,
             "configured_sha256": self.configured_sha256(),
             "operators": list(_PROCESS_OPERATORS),
@@ -238,6 +390,32 @@ class EnvironmentObjectProcessSystem:
                 for index, name in enumerate(_PROCESS_OPERATORS)
             },
             "material_roundoff_total": float(self.material_roundoff_total),
+            "scheduler": {
+                "source_group_count": self.scheduler.source_group_count,
+                "active_source_group_count": len(self.scheduler.active_source_groups),
+                "material_process_evaluations": int(
+                    self.scheduler.material_process_evaluations
+                ),
+                "reference_material_process_evaluations": reference_evaluations,
+                "skipped_material_process_evaluations": max(
+                    0,
+                    reference_evaluations
+                    - int(self.scheduler.material_process_evaluations),
+                ),
+                "source_group_evaluations": int(self.scheduler.source_group_evaluations),
+                "source_group_sleep_transitions": int(
+                    self.scheduler.source_group_sleep_transitions
+                ),
+                "source_group_wake_transitions": int(
+                    self.scheduler.source_group_wake_transitions
+                ),
+                "emission_group_count": self.scheduler.emission_group_count,
+                "emission_group_recomputations": int(
+                    self.scheduler.emission_group_recomputations
+                ),
+                "time_skipping": False,
+                "wake_contract": "material-delta-reactivates-dormant-source-group-v1",
+            },
             "subject_state_feedback": False,
             "lineage_feedback": False,
             "group_feedback": False,
@@ -247,4 +425,9 @@ class EnvironmentObjectProcessSystem:
         }
 
 
-__all__ = ["EnvironmentObjectProcessSystem", "GENERIC_OBJECT_PROCESS_SCHEMA"]
+__all__ = [
+    "EAGER_PROCESS_EXECUTION_SCHEMA",
+    "EnvironmentObjectProcessSystem",
+    "GENERIC_OBJECT_PROCESS_SCHEMA",
+    "SPARSE_DIRTY_PROCESS_EXECUTION_SCHEMA",
+]

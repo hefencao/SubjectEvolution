@@ -260,6 +260,9 @@ class EnvironmentConfig:
     # identity and inert behavior of ENV-A and all older configurations.
     environment_object_process_schema: str = "disabled"
     environment_object_processes: tuple[EnvironmentObjectProcessConfig, ...] = ()
+    # ENV-C execution policy is an implementation/scaling choice over the frozen
+    # ENV-B process semantics.  Eager remains the compatibility default.
+    environment_object_process_execution_schema: str = "eager-reference-v1"
     # D1-R structured provinces concentrate each channel into distinct
     # periodic source regions while preserving the channel's global mean
     # renewal scale.  They are environment geometry, not entity or role labels.
@@ -1129,6 +1132,11 @@ def load_config(path: str | Path) -> SimulationConfig:
             ),
             environment_object_processes=_load_environment_object_processes(
                 _require(raw, "environment")
+            ),
+            environment_object_process_execution_schema=str(
+                _require(raw, "environment").get(
+                    "environment_object_process_execution_schema", "eager-reference-v1"
+                )
             ),
             resource_province_centers=tuple(
                 tuple(float(component) for component in center)
@@ -2365,9 +2373,19 @@ def validate_config(cfg: SimulationConfig) -> None:
             "generic-object-process-operators-v1"
         )
     process_specs = tuple(cfg.environment.environment_object_processes)
+    execution_schema = cfg.environment.environment_object_process_execution_schema
+    if execution_schema not in {"eager-reference-v1", "sparse-dirty-scheduler-v1"}:
+        raise ValueError(
+            "environment.environment_object_process_execution_schema must be "
+            "eager-reference-v1 or sparse-dirty-scheduler-v1"
+        )
     if cfg.environment.environment_object_process_schema == "disabled":
         if process_specs:
             raise ValueError("disabled environment object processes require an empty process list")
+        if execution_schema != "eager-reference-v1":
+            raise ValueError(
+                "disabled environment object processes require eager-reference-v1 execution"
+            )
     else:
         if cfg.environment.environment_object_schema != "sparse-multi-axis-object-substrate-v1":
             raise ValueError("environment object processes require the sparse multi-axis object substrate")
