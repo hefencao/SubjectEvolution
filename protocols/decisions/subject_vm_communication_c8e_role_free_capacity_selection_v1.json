@@ -1,0 +1,65 @@
+{
+  "schema": "se-subject-vm-communication-c8e-role-free-capacity-selection-decision-v1",
+  "project_version": "0.193.0",
+  "study_id": "d1z_subject_vm_communication_c8e_role_free_capacity_selection_v1",
+  "status": "not-qualified",
+  "passed": false,
+  "target_registry_sha256": "67df9ab701446be42648b5e14d20d1909ea58e6676444a45fb2f8a9a1523c437",
+  "study_sha256": "24e4e80e935e076d93819f5cc3fb89d9003d174ff9b901895d25afc1df214679",
+  "assessment_sha256": "09ff9eb695964d77afa9bf6e1cfd0f89f48dc463189dc10b5c571ed2b7f93b58",
+  "bundle_manifest_sha256": "2390ff86aa7075e963393791e4cb0e09a976c2a5dbc7f51577ed8291cd7be765",
+  "formal_branch_status": {
+    "expected": 16,
+    "complete": 16,
+    "missing": [],
+    "invalid": []
+  },
+  "transport_and_turnover_contract": {
+    "all_sources_and_arms_valid": true,
+    "shared_source_pairing_exact": true,
+    "transport_cut_delivery_only": true,
+    "same_causal_and_turnover_contract_as_independent_c8d_replication": true
+  },
+  "demographic_response": {
+    "final_nonzero_source_count": 8,
+    "repeated_nonzero_source_count": 8,
+    "qualified": true
+  },
+  "directional_capacity_selection": {
+    "score_schema": "role-free-founder-communication-capacity-score-v1",
+    "final_positive_source_count": 4,
+    "required_final_positive_source_count": 7,
+    "repeated_positive_source_count": 4,
+    "required_repeated_positive_source_count": 7,
+    "final_capacity_shifts": [
+      -0.009934746351367818,
+      0.0360693311644672,
+      0.02783203125,
+      0.005295716673790918,
+      -0.03094771928484108,
+      0.015625,
+      -0.004127108741256991,
+      -0.06788302050256478
+    ],
+    "median_final_capacity_shift": 0.0005843039662669636
+  },
+  "interpretation": {
+    "clean_negative_result": true,
+    "manipulation_failure": false,
+    "source_health_failure": false,
+    "response_conditioned_redesign_allowed": false
+  },
+  "authorized_claims": [
+    "message transport retains a reproducible founder-lineage demographic response across the frozen C8d and independent replication panels",
+    "the preregistered equal-weight communication-capacity score did not show the required consistent positive direction in C8e"
+  ],
+  "forbidden_claims": [
+    "natural selection favored communication in C8e",
+    "general communication fitness advantage",
+    "de-novo communication origin",
+    "language evolution",
+    "post-hoc axis, direction, threshold, seed or horizon selection"
+  ],
+  "next_stage": "return to independently justified subject/environment capability construction; do not continue the C8 selection chain by response-conditioned redesign",
+  "decision_sha256": "8bff2e1e19a44e665f7aef742b9245b7a1622b6d671d361062a89f7a321f286c"
+}
