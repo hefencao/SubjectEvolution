@@ -19,6 +19,7 @@ from ..cfg import SimulationConfig
 
 SPARSE_MULTI_AXIS_OBJECT_SCHEMA = "sparse-multi-axis-object-substrate-v1"
 MATERIAL_CHANNELS = 4
+EMISSION_CHANNELS = 4
 
 
 @dataclass
@@ -28,6 +29,7 @@ class EnvironmentObjectStore:
     x: np.ndarray
     y: np.ndarray
     material_state: np.ndarray
+    emission_state: np.ndarray
     mass: np.ndarray
     temperature: np.ndarray
     integrity: np.ndarray
@@ -61,6 +63,7 @@ class EnvironmentObjectStore:
             x=position[:, 0].copy(),
             y=position[:, 1].copy(),
             material_state=material,
+            emission_state=np.zeros((count, EMISSION_CHANNELS), dtype=np.float32),
             mass=mass,
             temperature=temperature,
             integrity=integrity,
@@ -84,6 +87,7 @@ class EnvironmentObjectStore:
             x=self.x.copy(),
             y=self.y.copy(),
             material_state=self.material_state.copy(),
+            emission_state=self.emission_state.copy(),
             mass=self.mass.copy(),
             temperature=self.temperature.copy(),
             integrity=self.integrity.copy(),
@@ -97,6 +101,7 @@ class EnvironmentObjectStore:
             "x": self.x.copy(),
             "y": self.y.copy(),
             "material_state": self.material_state.copy(),
+            "emission_state": self.emission_state.copy(),
             "mass": self.mass.copy(),
             "temperature": self.temperature.copy(),
             "integrity": self.integrity.copy(),
@@ -111,6 +116,10 @@ class EnvironmentObjectStore:
             x=np.asarray(payload["x"], dtype=np.float32).copy(),
             y=np.asarray(payload["y"], dtype=np.float32).copy(),
             material_state=np.asarray(payload["material_state"], dtype=np.float32).copy(),
+            emission_state=np.asarray(
+                payload.get("emission_state", np.zeros((len(payload["object_id"]), EMISSION_CHANNELS))),
+                dtype=np.float32,
+            ).copy(),
             mass=np.asarray(payload["mass"], dtype=np.float32).copy(),
             temperature=np.asarray(payload["temperature"], dtype=np.float32).copy(),
             integrity=np.asarray(payload["integrity"], dtype=np.float32).copy(),
@@ -118,7 +127,7 @@ class EnvironmentObjectStore:
         )
 
     def semantic_payload(self) -> dict[str, Any]:
-        return {
+        payload: dict[str, Any] = {
             "schema": self.schema,
             "object_id": [int(v) for v in self.object_id.tolist()],
             "position": [
@@ -135,6 +144,13 @@ class EnvironmentObjectStore:
                 for i in range(self.count)
             ],
         }
+        # Preserve ENV-A state identities while making active ENV-B carrier
+        # state part of runtime object identity as soon as it is nonzero.
+        if np.any(self.emission_state != 0.0):
+            payload["emission_state"] = [
+                [float(v) for v in row] for row in self.emission_state.tolist()
+            ]
+        return payload
 
     def state_sha256(self) -> str:
         encoded = json.dumps(
@@ -151,6 +167,8 @@ class EnvironmentObjectStore:
                 raise AssertionError(f"environment object {name} shape invariant failed")
         if self.material_state.shape != (n, MATERIAL_CHANNELS):
             raise AssertionError("environment object material shape invariant failed")
+        if self.emission_state.shape != (n, EMISSION_CHANNELS):
+            raise AssertionError("environment object emission shape invariant failed")
         if n == 0:
             if self.enabled:
                 raise AssertionError("enabled environment object store cannot be empty")
@@ -167,6 +185,8 @@ class EnvironmentObjectStore:
             raise AssertionError("environment object positions must lie inside world bounds")
         if np.any(~np.isfinite(self.material_state)) or np.any(self.material_state < 0.0):
             raise AssertionError("environment object material state must be finite and non-negative")
+        if np.any(~np.isfinite(self.emission_state)) or np.any(self.emission_state < 0.0):
+            raise AssertionError("environment object emission state must be finite and non-negative")
         if np.any(~np.isfinite(self.mass)) or np.any(self.mass <= 0.0):
             raise AssertionError("environment object mass must be positive and finite")
         if np.any(~np.isfinite(self.temperature)):
@@ -177,4 +197,4 @@ class EnvironmentObjectStore:
             raise AssertionError("environment object mobility must be in [0, 1]")
 
 
-__all__ = ["EnvironmentObjectStore", "MATERIAL_CHANNELS", "SPARSE_MULTI_AXIS_OBJECT_SCHEMA"]
+__all__ = ["EMISSION_CHANNELS", "EnvironmentObjectStore", "MATERIAL_CHANNELS", "SPARSE_MULTI_AXIS_OBJECT_SCHEMA"]

@@ -100,6 +100,14 @@ def strip_checkpoint_inactive_extensions(payload: dict[str, Any]) -> dict[str, A
         environment.pop("environment_object_schema", None)
         environment.pop("environment_objects", None)
 
+    if (
+        isinstance(environment, dict)
+        and environment.get("environment_object_process_schema", "disabled") == "disabled"
+        and _nested_tuple(environment.get("environment_object_processes", ())) == ()
+    ):
+        environment.pop("environment_object_process_schema", None)
+        environment.pop("environment_object_processes", None)
+
     information = payload.get("information", {})
     if isinstance(information, dict):
         if (
@@ -269,6 +277,13 @@ def strip_inactive_extensions(payload: dict[str, Any]) -> dict[str, Any]:
     ):
         environment.pop("environment_object_schema", None)
         environment.pop("environment_objects", None)
+
+    if (
+        environment.get("environment_object_process_schema", "disabled") == "disabled"
+        and _nested_tuple(environment.get("environment_object_processes", ())) == ()
+    ):
+        environment.pop("environment_object_process_schema", None)
+        environment.pop("environment_object_processes", None)
 
     if (
         environment.get("signal_propagation_schema", "uniform-isotropic-v1")

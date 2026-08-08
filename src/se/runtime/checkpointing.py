@@ -43,6 +43,7 @@ from se.env.diversity import (
 )
 from se.env.process import build_environment_process, environment_process_metadata
 from se.env.objects import EnvironmentObjectStore
+from se.env.object_processes import EnvironmentObjectProcessSystem
 from se.evolution.progress import (
     BENEFIT_FLOW_COUNT,
     BenefitFlowKind,
@@ -489,6 +490,22 @@ class SimulationCheckpointMixin:
             self.environment.resource_processing_support_reversed = False
         if not hasattr(self.environment, "object_store"):
             self.environment.object_store = EnvironmentObjectStore.from_config(self.cfg)
+        if not hasattr(self.environment.object_store, "emission_state"):
+            self.environment.object_store.emission_state = np.zeros(
+                (self.environment.object_store.count, 4), dtype=np.float32
+            )
+        if not hasattr(self.environment, "object_store_configured_sha256"):
+            self.environment.object_store_configured_sha256 = (
+                EnvironmentObjectStore.from_config(self.cfg).state_sha256()
+            )
+        if not hasattr(self.environment, "object_process_system"):
+            if self.cfg.environment.environment_object_process_schema != "disabled":
+                raise ValueError(
+                    "checkpoint predates enabled environment object process state"
+                )
+            self.environment.object_process_system = EnvironmentObjectProcessSystem.from_config(
+                self.cfg.environment, self.environment.object_store
+            )
         if not all(
             hasattr(self.environment, name)
             for name in ("oxygen", "terrain", "wear", "signal_openness")

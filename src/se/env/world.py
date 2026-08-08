@@ -28,6 +28,7 @@ from .diversity import (
 )
 from .niches import AFFINITY_SCALE, RESOURCE_CHANNELS
 from .objects import EnvironmentObjectStore
+from .object_processes import EnvironmentObjectProcessSystem
 from .physiology import physiology_fields
 from .signal_medium import signal_openness_field
 from ..reductions import stable_segmented_sum, validate_cell_ids
@@ -111,6 +112,19 @@ class Environment:
         self.oxygen, self.terrain, self.wear = physiology_fields(cfg, 0)
         self.signal_openness = signal_openness_field(cfg, 0)
         self.object_store = EnvironmentObjectStore.from_config(cfg)
+        self.object_store_configured_sha256 = self.object_store.state_sha256()
+        self.object_process_system = EnvironmentObjectProcessSystem.from_config(
+            cfg.environment, self.object_store
+        )
+
+    def update_object_processes(self, tick: int) -> None:
+        self.object_process_system.step(self.object_store, tick=tick)
+
+    def validate_object_state(self) -> None:
+        self.object_store.validate(
+            world_width=self.cfg.world.width, world_height=self.cfg.world.height
+        )
+        self.object_process_system.validate(self.object_store)
 
     def _normalized_grid(self, xx: np.ndarray, yy: np.ndarray) -> tuple[np.ndarray, np.ndarray]:
         return diversity_normalized_grid(

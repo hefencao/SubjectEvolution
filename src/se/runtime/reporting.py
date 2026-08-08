@@ -718,16 +718,22 @@ class SimulationReportingMixin:
                 "schema": self.environment.object_store.schema,
                 "object_count": self.environment.object_store.count,
                 "material_channels": int(self.environment.object_store.material_state.shape[1]),
-                "configured_state_sha256": self.environment.object_store.state_sha256(),
+                "configured_state_sha256": self.environment.object_store_configured_sha256,
+                "initial_runtime_state_sha256": self.environment.object_store.state_sha256(),
                 "stable_identity": "positive-uint64-object-id",
                 "storage_order": "canonical-object-id-order",
                 "source_json_order_semantic": False,
                 "action_consumer": False,
                 "observation_consumer": False,
-                "process_consumer": False,
+                "process_consumer": self.environment.object_process_system.enabled,
+                "emission_channels": int(self.environment.object_store.emission_state.shape[1]),
                 "subject_value_semantics": False,
                 "formal_environment_plurality_audit_authorized": False,
             }
+        if self.environment.object_process_system.enabled:
+            manifest["environment_object_processes"] = (
+                self.environment.object_process_system.audit_payload()
+            )
         (self.output_dir / "run_manifest.json").write_text(
             json.dumps(manifest, ensure_ascii=False, indent=2), encoding="utf-8"
         )

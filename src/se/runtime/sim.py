@@ -224,8 +224,6 @@ class Simulation(RuntimeObservationMixin, SimulationCheckpointMixin, SimulationE
         self.entity_device_version = 0
         self.environment = Environment(cfg)
         self.information = InformationSystem(cfg)
-        # MVP channels flush every tick, exactly preserving current field
-        # timing.  Longer periods are an explicit future model choice, not a
         # dense zero-column performance shortcut.
         self.signal_scheduler = SignalEmissionScheduler(
             self.information.CHANNELS,
@@ -592,7 +590,7 @@ class Simulation(RuntimeObservationMixin, SimulationCheckpointMixin, SimulationE
                 or np.any(ent.working_memory_previous_observation_q[inactive] != 0)
             ):
                 raise AssertionError("inactive slots retain working-memory state")
-        self.environment.object_store.validate(world_width=self.cfg.world.width, world_height=self.cfg.world.height)
+        self.environment.validate_object_state()
         self.subject_vm.validate_owners(ent.alive, ent.entity_id, ent.primary_subject_id)
         self.knowledge.validate(ent.alive, ent.primary_subject_id)
     @property
@@ -735,6 +733,7 @@ class Simulation(RuntimeObservationMixin, SimulationCheckpointMixin, SimulationE
         load_fraction_full = np.zeros(ent.alive.size, dtype=np.float32)
         decay_recent_contest_pressure(ent, cfg)
         settle_resource_metabolism_before_step(self, stats)
+        self.environment.update_object_processes(self.tick)
         policy_energy = ent.energy
         if self.gpu_runtime is None:
             phase_started = time.perf_counter()
@@ -2452,6 +2451,7 @@ class Simulation(RuntimeObservationMixin, SimulationCheckpointMixin, SimulationE
                 if self.group_function_diagnostics is not None
                 else None
             ),
+            "environment_object_processes": (self.environment.object_process_system.audit_payload() if self.environment.object_process_system.enabled else None),
             "model_rules": {
                 "reproduction_capacity_arbitration": (
                     self.cfg.entities.reproduction_capacity_arbitration

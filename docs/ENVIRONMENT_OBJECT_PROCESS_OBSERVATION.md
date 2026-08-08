@@ -1,6 +1,6 @@
 # 多元环境对象、过程与观测边界
 
-版本：ENV-A 已实现；ENV-B～F 设计冻结
+版本：ENV-A～B 已实现；ENV-C～F 设计冻结
 
 ## 1. 目的
 
@@ -287,11 +287,20 @@ checkpoint paired branch 已能承担部分 ghost/shadow 需求；当前不另�
 
 ENV-A 对象在运行中完全 inert。当前没有 lifecycle、transfer、transform、emit、decay、spatial index 或 Subject observation 路径；因此 ENV-A 只资格化“对象底物已经存在且可重放”，不资格化环境多元性、生态闭包、对象认知或规划能力。
 
-### ENV-B — Generic Process Operators — NEXT
+### ENV-B — Generic Process Operators — DONE
 
-实现最小 `transfer / transform / emit / decay` operator 合同，先证明守恒、所有权、checkpoint 与 CPU/reference 语义。
+已实现 opt-in `generic-object-process-operators-v1`，只作用于 ENV-A sparse object store，不读取 Subject、lineage、group、policy、fitness 或实验 outcome。v1 冻结以下 reference semantics：
 
-### ENV-C — Sparse / Lazy Execution
+- `transfer`：显式 process edge 将一个对象 material channel 的量转移到另一个对象 material channel；edge 本身是配置中的世界拓扑，不等价于主体搬运或空间邻接；
+- `transform`：同一对象内一个 material channel 以 1:1 amount unit 转到另一个 channel；
+- `decay`：首轮采用守恒 residue 语义，即 source channel 以 1:1 转入显式 residue target channel，不把物质量静默删除到不可审计 sink；
+- `emit`：从 post-settlement material state 投影出 object-local 4D `emission_state` carrier strength；它是非物质状态，每 tick 清零重算，当前没有传播、observation 或 Subject consumer。
+
+所有 material-changing process 同步读取同一 pre-step snapshot。若多个 process 对同一 `object_id × source_material_channel` 的总请求超过库存，则统一按同一比例缩放；因此 process JSON 顺序与 process_id 排列不决定抢占结果。global material-coordinate sum 在该 1:1 v1 中守恒到 float32 roundoff，并有累计 roundoff ledger。
+
+ENV-B 仍采用 eager per-tick reference execution，只用于冻结正确语义；不把它当作可扩展性能方案。checkpoint / clone 保存 process counters、last settled tick、material 与 emission state；旧 ENV-A/更早配置保持 `disabled + empty` identity。主体 action、现有 dense fields 与 Subject Graph 仍不读取该 process layer，因此 ENV-B 不资格化生态效用、对象认知或环境多元性。
+
+### ENV-C — Sparse / Lazy Execution — NEXT
 
 加入 spatial index、analytic lazy update、scheduled wake-up；确认对象数量扩展时成本不退化成每 tick 全对象扫描。
 

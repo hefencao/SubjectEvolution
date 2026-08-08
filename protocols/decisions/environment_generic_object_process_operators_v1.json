@@ -1,0 +1,72 @@
+{
+  "schema": "se-environment-generic-object-process-operators-decision-v1",
+  "project_version": "0.193.0",
+  "task_title": "[EVOLVE-ENV] environment: add generic object process operators",
+  "integration_disposition": "promote",
+  "validation_profile": "full",
+  "runtime_schema": "generic-object-process-operators-v1",
+  "runtime_default_enabled": false,
+  "operators": [
+    "transfer",
+    "transform",
+    "emit",
+    "decay"
+  ],
+  "process_contract": {
+    "world_object_only": true,
+    "source_snapshot": "same-pre-step-material-state",
+    "oversubscription_resolution": "proportional-scaling-per-object-material-coordinate",
+    "source_json_order_semantic": false,
+    "material_amount_semantics": "v1-scalar-amount-unit",
+    "transfer": "cross-object-explicit-process-edge",
+    "transform": "same-object-1-to-1-material-channel-conversion",
+    "decay": "same-object-1-to-1-explicit-residue-channel-conversion",
+    "emit": "post-settlement-nonmaterial-object-local-carrier-projection",
+    "emission_channels": 4,
+    "emission_accumulates_across_ticks": false,
+    "material_conservation": "global-sum-conserved-up-to-float32-roundoff",
+    "roundoff_ledger": true,
+    "entity_state_feedback": false,
+    "lineage_feedback": false,
+    "group_feedback": false,
+    "policy_feedback": false,
+    "fitness_feedback": false,
+    "outcome_feedback": false
+  },
+  "current_consumers": {
+    "world_object_process": true,
+    "subject_action": false,
+    "observation": false,
+    "subject_graph": false,
+    "dense_signal_propagation": false
+  },
+  "verified_boundaries": [
+    "legacy and ENV-A frozen configuration identity preservation",
+    "canonical process configuration and strict unused-field validation",
+    "synchronous oversubscription settlement independent of process ordering",
+    "non-negative material stocks and global material-coordinate conservation accounting",
+    "non-accumulating emission-state projection",
+    "full checkpoint, clone, and exact resume state",
+    "matched subject and existing dense-field inertness",
+    "run-manifest process provenance"
+  ],
+  "not_implemented": [
+    "spatial index or lazy process scheduling",
+    "field-conditioned process kinetics",
+    "general stoichiometric transforms",
+    "subject interaction with objects",
+    "emission propagation or perception",
+    "ecological closure"
+  ],
+  "not_qualified": [
+    "environmental plurality",
+    "ecological effectiveness",
+    "object cognition",
+    "planning",
+    "communication or language",
+    "fitness or natural selection"
+  ],
+  "formal_environment_plurality_audit_authorized": false,
+  "next_stage": "ENV-C Sparse / Lazy Execution: scale the frozen ENV-B process semantics with spatial indexing, analytic lazy settlement, and scheduled wake-up without adding Subject consumers.",
+  "decision_sha256": "f9e54974bfcb71fee97926955ae048d2eab6ec0543036f42755d969de19b5c33"
+}

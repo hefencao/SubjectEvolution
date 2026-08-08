@@ -131,11 +131,12 @@ class ResourceFieldComponentConfig:
 
 @dataclass(frozen=True)
 class EnvironmentObjectConfig:
-    """One inert sparse environment object seed for ENV-A.
+    """One sparse objective environment object.
 
     Material coordinates are objective world-state quantities, not subject-visible
-    channels or rewards.  Physical fields are likewise descriptive only in ENV-A;
-    no process or interaction consumes them yet.
+    channels or rewards.  Physical fields are descriptive world state.  ENV-B may
+    change material coordinates only through the separately declared generic
+    process-operator contract.
     """
 
     object_id: int
@@ -145,6 +146,21 @@ class EnvironmentObjectConfig:
     temperature: float = 0.0
     integrity: float = 1.0
     mobility: float = 0.0
+
+
+@dataclass(frozen=True)
+class EnvironmentObjectProcessConfig:
+    """One low-semantic world/object process declaration for ENV-B."""
+
+    process_id: int
+    operator: str
+    source_object_id: int
+    source_material_channel: int
+    target_object_id: int = 0
+    target_material_channel: int = 0
+    amount_per_tick: float = 0.0
+    emission_channel: int = 0
+    emission_gain: float = 0.0
 
 
 @dataclass(frozen=True)
@@ -240,6 +256,10 @@ class EnvironmentConfig:
     # source JSON is not semantic; load_config canonicalizes by object_id.
     environment_object_schema: str = "disabled"
     environment_objects: tuple[EnvironmentObjectConfig, ...] = ()
+    # ENV-B generic process operators. Disabled + empty preserves the exact
+    # identity and inert behavior of ENV-A and all older configurations.
+    environment_object_process_schema: str = "disabled"
+    environment_object_processes: tuple[EnvironmentObjectProcessConfig, ...] = ()
     # D1-R structured provinces concentrate each channel into distinct
     # periodic source regions while preserving the channel's global mean
     # renewal scale.  They are environment geometry, not entity or role labels.
@@ -909,6 +929,41 @@ def _load_environment_objects(environment_raw: dict[str, Any]) -> tuple[Environm
     return tuple(sorted(objects, key=lambda item: item.object_id))
 
 
+def _load_environment_object_processes(
+    environment_raw: dict[str, Any],
+) -> tuple[EnvironmentObjectProcessConfig, ...]:
+    processes: list[EnvironmentObjectProcessConfig] = []
+    for raw_process in environment_raw.get("environment_object_processes", ()):
+        item = dict(raw_process)
+        raw_process_id = item["process_id"]
+        if not isinstance(raw_process_id, int) or isinstance(raw_process_id, bool):
+            raise ValueError("environment object process_id must be an integer")
+        for key in (
+            "source_object_id",
+            "target_object_id",
+            "source_material_channel",
+            "target_material_channel",
+            "emission_channel",
+        ):
+            raw_value = item.get(key, 0)
+            if not isinstance(raw_value, int) or isinstance(raw_value, bool):
+                raise ValueError(f"environment object process {key} must be an integer")
+        processes.append(
+            EnvironmentObjectProcessConfig(
+                process_id=raw_process_id,
+                operator=str(item["operator"]),
+                source_object_id=int(item["source_object_id"]),
+                source_material_channel=int(item.get("source_material_channel", 0)),
+                target_object_id=int(item.get("target_object_id", 0)),
+                target_material_channel=int(item.get("target_material_channel", 0)),
+                amount_per_tick=float(item.get("amount_per_tick", 0.0)),
+                emission_channel=int(item.get("emission_channel", 0)),
+                emission_gain=float(item.get("emission_gain", 0.0)),
+            )
+        )
+    return tuple(sorted(processes, key=lambda item: item.process_id))
+
+
 def load_config(path: str | Path) -> SimulationConfig:
     raw = json.loads(Path(path).read_text(encoding="utf-8"))
     information_raw = _require(raw, "information")
@@ -1069,6 +1124,12 @@ def load_config(path: str | Path) -> SimulationConfig:
                 _require(raw, "environment").get("environment_object_schema", "disabled")
             ),
             environment_objects=_load_environment_objects(_require(raw, "environment")),
+            environment_object_process_schema=str(
+                _require(raw, "environment").get("environment_object_process_schema", "disabled")
+            ),
+            environment_object_processes=_load_environment_object_processes(
+                _require(raw, "environment")
+            ),
             resource_province_centers=tuple(
                 tuple(float(component) for component in center)
                 for center in _require(raw, "environment").get(
@@ -2294,6 +2355,68 @@ def validate_config(cfg: SimulationConfig) -> None:
                 raise ValueError("environment object integrity must be in [0, 1]")
             if not math.isfinite(float(item.mobility)) or not 0.0 <= float(item.mobility) <= 1.0:
                 raise ValueError("environment object mobility must be in [0, 1]")
+
+    if cfg.environment.environment_object_process_schema not in {
+        "disabled",
+        "generic-object-process-operators-v1",
+    }:
+        raise ValueError(
+            "environment.environment_object_process_schema must be disabled or "
+            "generic-object-process-operators-v1"
+        )
+    process_specs = tuple(cfg.environment.environment_object_processes)
+    if cfg.environment.environment_object_process_schema == "disabled":
+        if process_specs:
+            raise ValueError("disabled environment object processes require an empty process list")
+    else:
+        if cfg.environment.environment_object_schema != "sparse-multi-axis-object-substrate-v1":
+            raise ValueError("environment object processes require the sparse multi-axis object substrate")
+        if not process_specs:
+            raise ValueError("enabled environment object processes require at least one process")
+        process_ids = tuple(int(item.process_id) for item in process_specs)
+        if tuple(sorted(process_ids)) != process_ids:
+            raise ValueError("environment object processes must be canonicalized by process_id")
+        if len(set(process_ids)) != len(process_ids):
+            raise ValueError("environment object process IDs must be unique")
+        object_id_set = {int(item.object_id) for item in object_specs}
+        for item in process_specs:
+            if item.process_id <= 0 or item.process_id > (1 << 64) - 1:
+                raise ValueError("environment object process IDs must fit positive uint64")
+            if item.operator not in {"transfer", "transform", "emit", "decay"}:
+                raise ValueError("environment object process operator must be transfer, transform, emit, or decay")
+            if item.source_object_id not in object_id_set:
+                raise ValueError("environment object process source_object_id must reference an existing object")
+            if not 0 <= item.source_material_channel < 4:
+                raise ValueError("environment object process source material channel must be in [0, 3]")
+            if item.operator == "transfer":
+                if item.target_object_id not in object_id_set or item.target_object_id == item.source_object_id:
+                    raise ValueError("transfer target_object_id must reference a different existing object")
+                if not 0 <= item.target_material_channel < 4:
+                    raise ValueError("transfer target material channel must be in [0, 3]")
+            elif item.operator in {"transform", "decay"}:
+                if item.target_object_id != 0:
+                    raise ValueError(f"{item.operator} is object-local and requires target_object_id=0")
+                if not 0 <= item.target_material_channel < 4 or item.target_material_channel == item.source_material_channel:
+                    raise ValueError(f"{item.operator} target material channel must be a different channel in [0, 3]")
+            else:
+                if item.target_object_id != 0:
+                    raise ValueError("emit requires target_object_id=0")
+                if not 0 <= item.emission_channel < 4:
+                    raise ValueError("emit emission channel must be in [0, 3]")
+            if item.operator == "emit":
+                if item.target_material_channel != 0:
+                    raise ValueError("emit requires target_material_channel=0")
+                if item.amount_per_tick != 0.0:
+                    raise ValueError("emit does not consume material and requires amount_per_tick=0")
+                if not math.isfinite(float(item.emission_gain)) or float(item.emission_gain) < 0.0:
+                    raise ValueError("emit emission_gain must be finite and non-negative")
+            else:
+                if item.emission_channel != 0:
+                    raise ValueError("non-emit object processes require emission_channel=0")
+                if not math.isfinite(float(item.amount_per_tick)) or float(item.amount_per_tick) <= 0.0:
+                    raise ValueError("material-changing object processes require positive finite amount_per_tick")
+                if item.emission_gain != 0.0:
+                    raise ValueError("non-emit object processes require emission_gain=0")
 
     if cfg.environment.signal_propagation_schema not in {
         "uniform-isotropic-v1",
