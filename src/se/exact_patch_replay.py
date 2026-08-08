@@ -161,6 +161,16 @@ def sha(path: Path): return hashlib.sha256(path.read_bytes()).hexdigest()
 def clean_lines(project: Path):
     return [x for x in git(project, "status", "--porcelain", "--untracked-files=all").splitlines()
             if not x.endswith(" .se-workspace.toml") and not x.endswith("/.se-workspace.toml")]
+
+def canonicalize_tracked_worktree(project: Path):
+    # Exact commits/trees live in Git's canonical object database, but a receiver's
+    # core.autocrlf setting may rewrite freshly checked-out protocol text to CRLF.
+    # Re-materialize tracked files with conversion disabled after final integration;
+    # .gitattributes in the promoted tree additionally freezes LF on later checkouts.
+    run(project,"git","-c","core.autocrlf=false","checkout-index","-a","-f")
+    dirty=clean_lines(project)
+    if dirty: raise RuntimeError("canonical worktree materialization is not clean: "+json.dumps(dirty))
+
 def current_branch(project: Path):
     r=run(project,"git","symbolic-ref","--quiet","--short","HEAD",check=False)
     return r.stdout.strip() if r.returncode==0 else None
@@ -319,6 +329,7 @@ def main():
             raise RuntimeError("main integration did not reach exact promotion head")
         if git(project,"rev-parse",f"{final}^{{tree}}") != manifest["promotion"]["tree"]:
             raise RuntimeError("final promotion tree mismatch")
+        canonicalize_tracked_worktree(project)
         verify_series(project,exp["branch"],baseline,exp["commits"])
         verify_series(project,pro["branch"],baseline,pro["commits"])
         main_reflog=run(project,"git","reflog","show","-1","--format=%H%x09%gs",manifest["main_integration"]["branch"],check=False).stdout.strip()
@@ -422,6 +433,7 @@ def package_exact_patch_replay(
                 "partial_exact_prefix_resume_required": True,
                 "ref_only_exact_branch_preserved_by_rename_before_replay": True,
                 "branch_deletion_policy": "only-single-commit-and-already-ancestor-of-main; replay performs no automatic deletion",
+                "canonical_tracked_text_worktree_after_replay": True,
             },
         }
         manifest["manifest_sha256"] = _canonical_sha256(manifest)

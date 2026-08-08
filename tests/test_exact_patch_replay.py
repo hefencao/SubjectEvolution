@@ -115,6 +115,29 @@ def test_exact_patch_replay_recreates_exact_commits_normal_reflogs_and_main_ff(t
     assert "merge promote/demo: Fast-forward" in main_reflog
 
 
+def test_replay_canonicalizes_tracked_text_with_autocrlf_enabled(tmp_path: Path) -> None:
+    source, baseline, exploration, promotion = make_source(tmp_path)
+    package = tmp_path / "handoff.zip"
+    package_exact_patch_replay(
+        source, package,
+        baseline_ref=baseline,
+        exploration_ref=exploration[-1], exploration_branch="main-exp/demo",
+        promotion_ref=promotion[-1], promotion_branch="promote/demo",
+    )
+    root = extract(package, tmp_path / "package")
+    receiver = receiver_from_source(source, tmp_path, baseline)
+    run(receiver, "git", "config", "core.autocrlf", "true")
+
+    payload = json.loads(run(receiver, "python3", str(root / "replay.py"), "--project", str(receiver)).stdout)
+    assert payload["passed"] is True
+    for name in ("design.txt", "result.txt"):
+        data = (receiver / name).read_bytes()
+        assert b"\r\n" not in data
+        assert data.endswith(b"\n")
+    eol = git(receiver, "ls-files", "--eol", "result.txt")
+    assert "w/lf" in eol
+
+
 def test_replay_refuses_dirty_worktree_without_creating_branches(tmp_path: Path) -> None:
     source, baseline, exploration, promotion = make_source(tmp_path)
     package = tmp_path / "handoff.zip"
@@ -265,5 +288,6 @@ def test_embedded_replay_never_deletes_branches(tmp_path: Path) -> None:
     assert '"branch", "-D"' not in script
     manifest = json.loads((root / "REPLAY_MANIFEST.json").read_text())
     assert manifest["replay_contract"]["failed_replay_branch_deletion_forbidden"] is True
+    assert manifest["replay_contract"]["canonical_tracked_text_worktree_after_replay"] is True
     assert "only-single-commit-and-already-ancestor-of-main" in manifest["replay_contract"]["branch_deletion_policy"]
 
