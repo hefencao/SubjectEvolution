@@ -149,6 +149,35 @@ def test_corrupt_archive_patch_checksum_wrong_baseline_and_dirty_tree_stop(tmp_p
         discover_patch_replay_plan(repo)
 
 
+
+def _rewrite_zip_entry(path: Path, entry: str, replacement: bytes) -> None:
+    with zipfile.ZipFile(path, "r") as source:
+        items = [(info.filename, source.read(info.filename)) for info in source.infolist()]
+    with zipfile.ZipFile(path, "w") as target:
+        for name, data in items:
+            target.writestr(name, replacement if name == entry else data)
+
+
+def test_malformed_manifest_and_patch_checksum_hard_stop(tmp_path: Path) -> None:
+    repo, baseline = _init_repo(tmp_path)
+    patches = tmp_path / "patches"
+    _configure(repo, patches)
+    malformed = patches / "SubjectEvolution_bad_manifest_patch.zip"
+    _fake_archive(malformed, baseline, "1" * 40, tag="manifest")
+    _rewrite_zip_entry(malformed, "REPLAY_MANIFEST.json", b"{not-json")
+    with pytest.raises(ValueError, match="invalid or corrupted"):
+        discover_patch_replay_plan(repo)
+    malformed.unlink()
+
+    bad_patch = patches / "SubjectEvolution_bad_payload_patch.zip"
+    _fake_archive(bad_patch, baseline, "1" * 40, tag="payload")
+    with zipfile.ZipFile(bad_patch, "r") as archive:
+        manifest = json.loads(archive.read("REPLAY_MANIFEST.json"))
+        patch_name = manifest["exploration"]["commits"][0]["patch"]
+    _rewrite_zip_entry(bad_patch, patch_name, b"tampered patch\n")
+    with pytest.raises(ValueError, match="patch checksum mismatch"):
+        discover_patch_replay_plan(repo)
+
 def _commit(repo: Path, branch: str, base: str, filename: str, message: str, date: str) -> str:
     _run(repo, "git", "switch", "-q", "-C", branch, base)
     (repo / filename).write_text(message + "\n", encoding="utf-8")
