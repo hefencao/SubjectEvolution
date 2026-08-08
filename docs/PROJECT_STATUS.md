@@ -2,10 +2,8 @@
 版本：**0.193.0**
 ## 当前迭代身份
 - 当前 main 版本：**`0.193.0`**
-- 进度类型：**`[EVOLVE-ENV]` ENV-01 v6 composable abiotic fields**
-- Git 标题：**`[EVOLVE-ENV] environment: add composable spatiotemporal abiotic fields`**
-- 集成处置：**`PROMOTE`**（独立于 C8e 结果的既定 ENV-01 建设：统一 traveling-wave / moving-province grammar 已扩展到 terrain、signal openness、hazard；默认 inert，禁止 entity/lineage/group/outcome feedback；因扩展 config/checkpoint 可表达边界按 FULL 验证）
-- 验证等级：**`FULL`**；不运行新的大规模长tick面板
+- 进度类型：**`[EVOLVE-ENV]` ENV-01 多轴对象 / 过程 / 观测边界设计冻结**
+- 当前建设边界：v5/v6 field grammar 已完成；下一步从 ENV-A Sparse Multi-axis Object Substrate 开始。正式世界不再要求资源轴正交，但仍保留单轴控制、投影审计和反事实干预。对象/过程/观测设计见 `docs/ENVIRONMENT_OBJECT_PROCESS_OBSERVATION.md`。
 - 当前边界：**C8d 原 panel 与独立复制均确认 transport-mediated founder-lineage demographic response；C8e 的 8/8 source 操纵/健康有效，但预注册 equal-weight communication-capacity 方向性门仅 final 4/8、repeated 4/8，为正式 `DONE-NOT-QUALIFIED`。因此不授权 `natural selection favored communication`、general fitness、de-novo communication 或 language，也不得按 C8e 结果挑轴/方向/阈值/seed/horizon。communication selection 链停止，返回独立主体/环境机制建设。**
 ## 类型化任务进度树
 ```text
@@ -41,9 +39,11 @@ SubjectEvolution
 ├── [EVOLVE-ENV] 环境/底物演化代码
 │   ├── [DONE] v5 可组合时空资源场：traveling-wave / moving-province，零均值且无实体反馈
 │   ├── [DONE] v6 可组合非资源物理场：terrain / signal openness / hazard，共享零均值 component grammar 且无实体/结果反馈
-│   ├── [NEXT] 构建非对称可观测性与跨物理轴因子化环境，为后续对象指称/语言资格提供独立环境基础
-│   ├── [NEXT] 非对称可观测与因子化语言资格环境
-│   └── [PARKED] 环境多元性正式资格审计；等待环境机制达到阶段门
+│   ├── [DESIGN-FROZEN] 正交性退回实验/审计坐标；正式世界允许 sparse multi-axis objects，世界状态与主体 observation/encoding 分离
+│   ├── [NEXT] ENV-A Multi-axis Object Substrate：identity / position / material / physical，默认 inert
+│   ├── [NEXT] ENV-B～D：generic process operators → sparse/lazy execution → observation boundary
+│   ├── [NEXT] ENV-E～F：minimal ecological closure → spatial niche composition
+│   └── [PARKED] 环境多元性正式资格审计；等待对象、过程、观测与闭包达到阶段门
 ├── [EVOLVE-SUBJECT] 主体能力演化代码
 │   ├── [DONE] T1～T13：统一事件、可演化 recall、表型成本与物理结算
 │   ├── [BLOCKED] 多历史 parent、多头读取与连续 retention

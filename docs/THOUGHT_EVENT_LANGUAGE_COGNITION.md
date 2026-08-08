@@ -437,6 +437,12 @@ ThoughtEvent / node state
 
 可能结果包括完全不收敛、只功能收敛、成本序收敛但结构不同、局部同态或环境依赖方言；任何一种都不能被提前排除。
 
+### 9.5 感知轴与跨域窗口偏移：保留 tip
+
+世界中的相对独立传播域不等于主体侧固定、互斥的感知轴。不同实体、特殊感知结构或仪器可以把多个物理域映射到重叠甚至共享的 transduction / ingress 空间；不同实体也可能拥有不同窗口中心、宽度、重叠关系与 graph region 偏置。
+
+因此，未来若研究跨实体认知同态或网络结构来源，可考察 **cross-domain sensory-window displacement / overlap 与 Subject Graph topology 的关系**。当前只保留为 tip：不新增活动实验，不阻塞环境建设，也不要求现阶段实现可演化跨域窗口。架构只需避免把“一个物理域 = 一个固定 input channel = 一个固定 graph region”写死。环境侧完整边界见 `docs/ENVIRONMENT_OBJECT_PROCESS_OBSERVATION.md`。
+
 ## 10. 当前禁止项
 
 在单独实现与实验合同建立前，不得：

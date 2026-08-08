@@ -18,7 +18,7 @@
 | LANG-02 | 跨 seed/区域对齐 | OPEN | 同一类型对象在不同 seed、区域或谱系中是否由不同 signal、subgraph 和 region 指称？ | 不按词形、node ID 或 region 硬对齐；需要功能干预、指称分区、关系结构和未见组合上的 observer-side 映射。 |
 | LANG-03 | 成本约束编码同态 | OPEN | 相似环境统计与带宽成本下，不同世界的基础认知/语言是否形成保持组合关系与相对成本序的同态结构？ | “类似哈夫曼编码”只作为假设；不预设离散、prefix-free、无损、静态或信息论最优编码。 |
 | LANG-04 | 原生语言干预 | BLOCKED | 观察者能否分析原生信号后，通过同一物理频道发布消息并产生可迁移干预？ | 依赖通信接口、语言资格和反事实验证；不得直接向 Subject Graph 注入概念向量或建立绝对可信世界频道。 |
-| ENV-01 | 环境构建 | ACTIVE | 如何继续构建跨资源、空间、时间、尺度、terrain、signal 与 hazard 的环境过程，而不通过单资源或谱系反馈保护多元性？ | v5 已提供每资源通道可组合 traveling-wave/moving-province renewal；v6 将同一零均值 grammar 扩展到 terrain、signal openness、hazard，并冻结 entity/lineage/group/population/outcome feedback=false。当前仍只是机制资格，下一步构建非对称可观测性与跨轴因子化环境；不授权正式多元性资格审计。 |
+| ENV-01 | 环境构建 | ACTIVE | 如何从正交资源/物理轴扩展为可组合的多轴对象、过程、部分观测和局部生态闭包，而不通过主体/谱系/结果反馈保护多元性？ | v5/v6 已建立可组合时空资源与 abiotic field grammar。后续已冻结为 ENV-A～F：Sparse Multi-axis Object → Generic Process → Sparse/Lazy Execution → Observation Boundary → Minimal Closure → Spatial Niche Composition。正交性退回实验/审计坐标；当前不授权正式多元性资格审计。 |
 | ENV-02 | 人口结构 | OPEN | source checkpoint 是否足以支持演化解释，而不仅是短程机制诊断？ | 需要 population、descendant、generation depth、founder replacement 与 checkpoint stability gate。 |
 | SOC-01 | 身份 | BLOCKED | 实体死亡后，延迟 partner evidence 如何继续存在而不附着到回收行？ | 需要历史 subject identity 以及 retention、inheritance、eviction 语义。 |
 

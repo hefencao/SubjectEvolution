@@ -1,0 +1,314 @@
+# 多元环境对象、过程与观测边界
+
+版本：设计冻结稿（ENV-01 后续建设）
+
+## 1. 目的
+
+本文档定义 ENV-01 在 v5 可组合时空资源场与 v6 可组合非资源物理场之后的下一代环境建设边界。
+
+目标不是增加更多带有人类语义的“资源类型”，而是提供少量可组合的世界原语，使多轴对象、局部过程、空间—时间条件和部分观测自然形成高维 opportunity structure。
+
+本设计不把复杂环境同时当作主体 capability test，也不预注册新的 communication、language、planning 或 natural-selection 结论。环境机制先独立获得正确性、守恒、身份和计算边界，再由后续单独实验使用。
+
+## 2. 核心原则
+
+### 2.1 正交性从世界本体退回实验与审计坐标
+
+资源/环境轴不再要求在正式世界中彼此正交。同一个具体环境对象可以同时具有多个 material、physical 与 emission 属性。
+
+正交结构仍保留三种用途：
+
+- 最小机制验证；
+- causal ablation / intervention；
+- observer-side projective audit。
+
+因此“nutrition-only”“hazard-only”等单轴配置仍可作为控制工具，但不再定义世界对象必须如何存在。
+
+### 2.2 世界属性不携带主体价值
+
+环境只能描述客观状态和过程，不提供：
+
+- reward / utility；
+- food value / medicine value / valuable resource；
+- friend / enemy / danger meaning；
+- 由当前 population、lineage、fitness 或实验 outcome 反馈得到的资源保护量。
+
+调试 UI 可以给对象模板显示人类可读名称，但名称不是主体可见语义，也不改变物理合同。
+
+### 2.3 世界结构、感知物理和编码布局必须分离
+
+后续环境接口应保持：
+
+```text
+World state
+  → perception / propagation physics
+  → subject-specific transduction
+  → observation encoding
+  → Subject Graph ingress
+```
+
+世界中的对象、传播和因果关系不能等同于主体收到的数组布局；主体也不得直接读取 EnvironmentObject 内部结构。
+
+### 2.4 不要求 representation-free evolution
+
+项目不追求消除所有感知结构先验。真实 sensory topology、空间连续性、传播延迟和主体自身传感结构都可以塑造网络。
+
+需要避免的是：程序员任意选择的 channel order、object storage order、enum value 或 padding layout 被误认为自然形成的认知结构。
+
+未来需要时可通过 channel permutation、同物理域内的可逆编码变换和 object-slot exchangeability 做表示稳健性对照；这些不是当前 ENV 建设阶段的独立实验链。
+
+## 3. 世界本体的五层结构
+
+### 3.1 Dense Fields
+
+适合空间连续、密集或大范围传播的背景状态，例如：
+
+- temperature / moisture 类 abiotic state；
+- terrain resistance；
+- signal openness；
+- diffuse hazard；
+- diffuse chemical / acoustic-like carrier concentration。
+
+v5/v6 的 composable spatiotemporal component grammar 继续作为该层的时空生成基础。
+
+架构只要求该层可批处理/向量化，不把 Compute Shader、CUDA 或某个具体后端写成科学语义。
+
+### 3.2 Sparse Environment Objects
+
+具体物品/材料载体是具有稳定 identity 与空间位置的稀疏对象。对象允许多轴组合，但不采用无界任意高维向量作为唯一结构。
+
+首轮组件类别限定为：
+
+```text
+EnvironmentObject
+  identity
+  position / extent
+  material_state
+  physical_state
+  emission_state
+  process_state
+```
+
+其中：
+
+- `material_state`：可转移、转化或守恒的物质/组分；
+- `physical_state`：mass、temperature、integrity、mobility 等决定物理交互条件的状态；
+- `emission_state`：对象对世界传播载体的贡献，不携带语义标签；
+- `process_state`：生命周期、内部存量或下一次过程唤醒所需的最小状态。
+
+ECS 可以作为实现技术，但“ECS”本身不是科学合同；科学合同是上述状态语义与所有权边界。
+
+### 3.3 Generic Processes
+
+世界过程由少量通用 operator 组合，而不是为每一种“果实/矿石/药物”编写专用规则。
+
+首轮候选 operator：
+
+```text
+transfer
+transform
+emit
+decay
+```
+
+后续可独立扩展 growth、diffusion、regeneration、migration 等，但不要求首轮全部实现。
+
+operator 可以是线性、矩阵化或非线性的。不得把所有 interaction 强制压成一个固定矩阵，因为饱和、阈值、催化、温度依赖和容量限制可能需要非线性过程。
+
+### 3.4 Low-semantic Interaction Operators
+
+主体对环境应优先通过低语义物理操作接触对象，例如：
+
+```text
+contact
+transfer
+carry
+deposit
+break
+combine
+move
+emit
+```
+
+首轮不把 `eat / craft / farm / trade` 作为环境本体中的高级语义原语。若未来出现类似行为，应尽量由底层 interaction 与 process 组合出来。
+
+### 3.5 Partial Observation
+
+主体读取的是世界经传播与感知物理形成的 observation，而不是 world struct。
+
+观测至少区分：
+
+1. **field sampling**：连续扩散载体或环境背景；
+2. **local sparse-object observation**：通过空间索引取得有限附近对象的可观测投影。
+
+不能把全部视觉/对象信息预聚合成单个 field value，否则会丢失 object identity、relative direction、multiplicity、occlusion 与 object permanence 所需的结构。
+
+## 4. 多轴对象与生态机会
+
+多轴对象允许一个实体同时携带多个 material/physical/emission 属性。例如一个对象可以同时含可代谢组分、水、某种不利组分、质量和信号发射特征。
+
+这些属性本身不等于“资源价值”。主体能否利用它取决于：
+
+```text
+world state
+× available processes
+× subject mechanism
+× spatial / temporal condition
+```
+
+因此生态复杂度不应主要由“对象类型数量”产生，而应由对象属性、过程图和局部条件的组合产生。
+
+## 5. 局部依赖与生态闭包
+
+### 5.1 条件依赖来自物理过程，而不是训练关卡
+
+某些 transform/decay/growth 过程可以依赖局部 field 条件，例如 temperature、moisture 或其他 abiotic state。
+
+这可能自然形成加工带、迁移窗口、储存位置或运输需求，但环境代码不得以“催生规划/语言/仓储”为目标函数。
+
+### 5.2 闭包是过程闭合，不是人口保护
+
+目标是逐步形成类似：
+
+```text
+abiotic material
+  → producer-like process
+  → object/material stock
+  → subject interaction / decay
+  → residue
+  → conversion / regeneration
+  → abiotic material
+```
+
+这样的局部物质—过程闭包。
+
+闭包不保证主体存活、谱系均衡或资源永不枯竭。实体过度消耗、迁移失败和 lineage extinction 都允许发生；环境过程不得按 alive 或 lineage distribution 自动补贴。
+
+## 6. 计算架构
+
+### 6.1 Dense / Sparse 分轨
+
+- Dense Fields：批量/向量化更新；
+- Sparse Objects：紧凑对象存储 + spatial hash / cell list；
+- 不使用 `world_area × object_type_count × property_count` 的全密集对象张量作为默认表示。
+
+### 6.2 三类时间推进
+
+对象过程分成：
+
+1. **analytic lazy process**：可由 `state(t0), Δt` 直接结算；
+2. **scheduled discrete process**：保存 `next_event_tick`，由优先队列或等价结构唤醒；
+3. **active local process**：只在活跃 chunk / interaction neighborhood 高频更新。
+
+不要求所有对象与 Subject VM 每 tick 同频更新。
+
+### 6.3 感知成本
+
+扩散型 signal/chemical field 可在 field update 中批量维护，主体按位置采样；需要 identity 的对象感知通过局部稀疏查询完成。
+
+未来性能优化必须保持 observation identity、传播延迟和 CPU/reference 语义，不允许为了 O(1) 感知把对象身份偷偷压缩掉。
+
+## 7. 审计原则
+
+### 7.1 Projective audit
+
+世界本体可以耦合，但 observer 仍应能把交互结果投影到原始物理维度。
+
+例如一次 transfer 可记录 compact delta：
+
+```text
+subject internal material Δ
+object material Δ
+energy / physical debit Δ
+relevant process identity
+```
+
+正交性因此成为观察坐标，而不是世界构造限制。
+
+### 7.2 分层日志
+
+不建立默认永久全量 Event Sourcing。优先三层：
+
+```text
+runtime counters
+→ compact aggregated audit
+→ study/debug-only detailed delta trace
+```
+
+只有具体研究需要时才开启高吞吐细粒度 trace。
+
+### 7.3 未来干预接口
+
+未来可按具体实验需要支持：
+
+- world/component intervention；
+- process intervention；
+- perception-channel intervention。
+
+checkpoint paired branch 已能承担部分 ghost/shadow 需求；当前不另建完整 Ghost Simulation 平台。
+
+## 8. 表示布局与主体特异感知：研究 tip
+
+世界的物理传播域不要求与主体的 sensory / ingress 轴一一对应。
+
+例如声音样和光样传播在普通实体上可以由相对独立的传感结构接收，但特殊实体、人工仪器或不同演化谱系可能：
+
+- 使用同一 transduction mechanism 读取多个物理域；
+- 在 observation encoding 中让多个域部分重合；
+- 形成跨域 sensory window；
+- 让窗口中心、宽度、重叠程度或 ingress projection 随实体结构不同而偏移。
+
+因此“声音轴”“光线轴”更适合作为 observer 对世界传播机制的描述，而不应自动成为所有实体共享的固定认知轴。
+
+不同实体的 **cross-domain window displacement / overlap** 与其 Subject Graph topology、区域偏置和后续功能结构之间的关系值得研究，但当前只保留为 tip：
+
+- 不登记为新的活动实验；
+- 不阻塞 ENV-A～ENV-F 环境建设；
+- 不要求首轮 runtime 立即支持可演化跨域窗口；
+- 只有未来研究表征来源、跨实体认知同态或传感结构共演化时，再独立设计对照。
+
+当前架构要求只是：不要把“一个世界物理域 = 一个固定 subject input channel = 一个固定 graph region”写死成不可替换的本体关系。
+
+## 9. 建设顺序
+
+### ENV-A — Multi-axis Object Substrate
+
+建立最小 Sparse Environment Object：identity、position、material/physical state；默认配置 inert，不改变旧世界。
+
+### ENV-B — Generic Process Operators
+
+实现最小 `transfer / transform / emit / decay` operator 合同，先证明守恒、所有权、checkpoint 与 CPU/reference 语义。
+
+### ENV-C — Sparse / Lazy Execution
+
+加入 spatial index、analytic lazy update、scheduled wake-up；确认对象数量扩展时成本不退化成每 tick 全对象扫描。
+
+### ENV-D — Observation Boundary
+
+显式分离 world state、perception physics、subject-specific transduction 与 observation encoding；实现 field sample + local sparse-object observation。
+
+首轮可以使用固定 transduction profile，但接口不得假定物理域与 subject channel 永久一一对应。
+
+### ENV-E — Minimal Ecological Closure
+
+只用少量 material state 与 process 构造第一个可追踪局部闭包，检查守恒、数值稳定和长期无隐式 population feedback。
+
+### ENV-F — Spatial Niche Composition
+
+把对象/过程与现有 terrain、signal openness、hazard 及其他 abiotic fields 组合，形成跨区域、跨时间的 process opportunity 差异。
+
+只有完成这些建设后，才重新评估是否已经值得启动正式“环境多元性资格”审计。
+
+## 10. 当前非目标
+
+当前阶段不做：
+
+- 以《环世界》《文明》的物品/收益类别直接建模；
+- 大量 object archetype 枚举；
+- 为了得到规划、语言或 communication 正结果而反向设计环境；
+- 全量 Event Sourcing；
+- 完整 Ghost Simulation 平台；
+- 跨实体 sensory-window / network-topology 正式实验；
+- 正式环境多元性资格面板。
+
+游戏系统只可借鉴 source→stock→transform→transport→consume→sink→regenerate 的系统闭环，以及地形/空间条件对 opportunity structure 的影响，不借用 gold、food、production、happiness 等人类压缩价值语义。
