@@ -117,12 +117,24 @@ def test_exact_patch_replay_recreates_exact_commits_normal_reflogs_and_main_ff(t
 
 def test_replay_canonicalizes_tracked_text_with_autocrlf_enabled(tmp_path: Path) -> None:
     source, baseline, exploration, promotion = make_source(tmp_path)
+    run(source, "git", "switch", "main-exp/demo")
+    exp3 = write_commit(
+        source, ".gitattributes", "*.txt text eol=lf\n",
+        "[ENGINEERING] demo: freeze text EOL", "2026-08-07T10:05:00+00:00",
+    )
+    run(source, "git", "switch", "promote/demo")
+    pro3 = write_commit(
+        source, ".gitattributes", "*.txt text eol=lf\n",
+        "[ENGINEERING] demo: freeze text EOL", "2026-08-07T10:06:00+00:00",
+    )
+    assert git(source, "rev-parse", f"{exp3}^{{tree}}") == git(source, "rev-parse", f"{pro3}^{{tree}}")
+    run(source, "git", "switch", "main")
     package = tmp_path / "handoff.zip"
     package_exact_patch_replay(
         source, package,
         baseline_ref=baseline,
-        exploration_ref=exploration[-1], exploration_branch="main-exp/demo",
-        promotion_ref=promotion[-1], promotion_branch="promote/demo",
+        exploration_ref=exp3, exploration_branch="main-exp/demo",
+        promotion_ref=pro3, promotion_branch="promote/demo",
     )
     root = extract(package, tmp_path / "package")
     receiver = receiver_from_source(source, tmp_path, baseline)
