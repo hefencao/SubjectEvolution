@@ -76,9 +76,6 @@ def test_c6b_assessment_is_frozen_and_target_selection_remains_blocked() -> None
 
 def test_epoch_freezes_c6b_boundary_without_advancing_st0_or_evolved_communication() -> None:
     epoch = json.loads((ROOT / "protocols/epochs/subject_graph_vm_v1.json").read_text())
-    status = "communication-c8a-c8c-staged-qualified-c8d-user-local-formal-pending"
-    assert epoch["status"] == status
-    assert epoch["current_stage"] == status
     contract = epoch["subject_vm_communication_c6_contract"]
     assert contract["c6b_role_neutral_direct_runtime_qualified"] is True
     assert contract["receiver_target_selection_subject_owned"] is False

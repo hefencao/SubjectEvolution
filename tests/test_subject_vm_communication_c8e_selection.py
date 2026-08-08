@@ -146,3 +146,25 @@ def test_c8e_pack_final_uses_distinct_manifest_schema(tmp_path: Path) -> None:
     with zipfile.ZipFile(out) as z:
         manifest = json.loads(z.read("RESULT_BUNDLE_MANIFEST.json"))
     assert manifest["schema"] == "se-subject-vm-communication-c8e-final-bundle-v1"
+
+
+def test_c8e_epoch_freezes_formal_negative_without_broadening_claim() -> None:
+    epoch = json.loads((ROOT / "protocols" / "epochs" / "subject_graph_vm_v1.json").read_text(encoding="utf-8"))
+    decision = json.loads((ROOT / "protocols" / "decisions" / "subject_vm_communication_c8e_role_free_capacity_selection_v1.json").read_text(encoding="utf-8"))
+    assert epoch["status"] == "communication-c8e-directional-capacity-selection-not-qualified"
+    assert epoch["current_stage"] == epoch["status"]
+    contract = epoch["subject_vm_communication_c8_contract"]
+    assert contract["c8e_formal_result_available"] is True
+    assert contract["c8e_decision"] == "protocols/decisions/subject_vm_communication_c8e_role_free_capacity_selection_v1.json"
+    assert contract["c8e_decision_sha256"] == decision["decision_sha256"]
+    assert contract["c8e_study_sha256"] == decision["study_sha256"]
+    assert contract["c8e_assessment_sha256"] == decision["assessment_sha256"]
+    assert contract["c8e_final_positive_source_count"] == 4
+    assert contract["c8e_repeated_positive_source_count"] == 4
+    assert contract["c8e_directional_capacity_selection_qualified"] is False
+    assert contract["c8e_clean_negative_result"] is True
+    assert contract["c8e_response_conditioned_redesign_allowed"] is False
+    assert contract["c8e_selection_chain_continues"] is False
+    assert contract["c8e_bounded_natural_selection_claim_authorized"] is False
+    assert contract["natural_selection_claim_authorized"] is False
+    assert contract["fitness_claim_authorized"] is False

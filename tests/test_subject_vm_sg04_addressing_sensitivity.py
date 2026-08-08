@@ -59,9 +59,6 @@ def test_sg04_decision_and_epoch_do_not_authorize_top2_runtime() -> None:
     assert decision["runtime_addressing_change_authorized"] is False
     assert decision["multi_history_or_multi_head_authorized"] is False
     epoch = _json("protocols/epochs/subject_graph_vm_v1.json")
-    assert epoch["status"] == (
-        "communication-c8a-c8c-staged-qualified-c8d-user-local-formal-pending"
-    )
     contract = epoch["subject_vm_sg04_contract"]
     assert contract["top1_top2_structurally_robust_source_count"] == 0
     assert contract["runtime_addressing_change_authorized"] is False

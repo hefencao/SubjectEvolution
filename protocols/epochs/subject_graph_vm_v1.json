@@ -1,7 +1,7 @@
 {
   "schema": "se-subject-graph-vm-contract-v1",
   "contract_id": "partitioned-subject-graph-vm-v1",
-  "status": "communication-c8d-role-free-lineage-frequency-qualified-independent-replication-preregistered",
+  "status": "communication-c8e-directional-capacity-selection-not-qualified",
   "project_version": "0.193.0",
   "principle": "The runtime may prescribe a general cognitive architecture and causal phase order, but must not prescribe concrete cognitive contents, subjective valence, social concepts or role conclusions.",
   "graph_model": {
@@ -82,7 +82,7 @@
     "d1x_d1y": "rejected-as-primary-subject-model-retained-as-fixed-cognition-baseline",
     "trust_group_graph": "legacy-observational-structure-not-subject-vm"
   },
-  "current_stage": "communication-c8d-role-free-lineage-frequency-qualified-independent-replication-preregistered",
+  "current_stage": "communication-c8e-directional-capacity-selection-not-qualified",
   "stage_2_contract": {
     "decision_file": "protocols/decisions/subject_graph_vm_activation_v1.json",
     "input_port_schema": "objective-entity-input-ports-v1",
@@ -2928,9 +2928,20 @@
     "c8e_horizon_ticks": 1920,
     "c8e_branch_count": 16,
     "c8e_formal_run_location": "user-local",
-    "c8e_formal_result_available": false,
+    "c8e_formal_result_available": true,
     "c8e_capacity_score_all_registered_axes_equal_weight": true,
     "c8e_minimum_final_positive_sources": 7,
-    "c8e_bounded_natural_selection_claim_authorized": false
+    "c8e_bounded_natural_selection_claim_authorized": false,
+    "c8e_decision": "protocols/decisions/subject_vm_communication_c8e_role_free_capacity_selection_v1.json",
+    "c8e_decision_sha256": "8bff2e1e19a44e665f7aef742b9245b7a1622b6d671d361062a89f7a321f286c",
+    "c8e_study_sha256": "24e4e80e935e076d93819f5cc3fb89d9003d174ff9b901895d25afc1df214679",
+    "c8e_assessment_sha256": "09ff9eb695964d77afa9bf6e1cfd0f89f48dc463189dc10b5c571ed2b7f93b58",
+    "c8e_bundle_manifest_sha256": "2390ff86aa7075e963393791e4cb0e09a976c2a5dbc7f51577ed8291cd7be765",
+    "c8e_directional_capacity_selection_qualified": false,
+    "c8e_final_positive_source_count": 4,
+    "c8e_repeated_positive_source_count": 4,
+    "c8e_clean_negative_result": true,
+    "c8e_response_conditioned_redesign_allowed": false,
+    "c8e_selection_chain_continues": false
   }
 }

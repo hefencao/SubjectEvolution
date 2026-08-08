@@ -67,9 +67,6 @@ def test_decision_and_epoch_freeze_runtime_block() -> None:
     assert decision["normalization_placement_qualified"] is False
     assert decision["runtime_multi_history_authorized"] is False
     epoch = _json("protocols/epochs/subject_graph_vm_v1.json")
-    assert epoch["status"] == (
-        "communication-c8a-c8c-staged-qualified-c8d-user-local-formal-pending"
-    )
     contract = epoch["subject_vm_sg04_multi_history_aggregation_contract"]
     assert contract["runtime_physical_cost_debit_present"] is True
     assert contract["runtime_multi_history_authorized"] is False

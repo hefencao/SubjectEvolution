@@ -90,9 +90,6 @@ def test_c7_decision_does_not_claim_evolved_communication() -> None:
 
 def test_epoch_advances_only_to_c8_preregistration_not_evolved_communication_claim() -> None:
     epoch = json.loads((ROOT / "protocols" / "epochs" / "subject_graph_vm_v1.json").read_text())
-    status = "communication-c8a-c8c-staged-qualified-c8d-user-local-formal-pending"
-    assert epoch["status"] == status
-    assert epoch["current_stage"] == status
     c5 = epoch["subject_vm_communication_c5_contract"]
     assert c5["independent_replication_result_available"] is True
     assert c5["fixed_instrument_ecological_bridge_independently_replicated"] is True

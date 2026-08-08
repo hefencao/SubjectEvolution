@@ -69,13 +69,8 @@ def test_independent_replication_decision_matches_formal_fixture() -> None:
 
 def test_epoch_advances_to_signal_mapping_without_broadening_claim() -> None:
     epoch = _load("protocols/epochs/subject_graph_vm_v1.json")
-    expected = (
-        "communication-c8a-c8c-staged-qualified-c8d-user-local-formal-pending"
-    )
-    assert epoch["status"] == expected
-    assert epoch["current_stage"] == expected
     design = epoch["thought_event_language_design_contract"]
-    assert design["status"] == expected
+    assert design["status"] == "communication-c8a-c8c-staged-qualified-c8d-user-local-formal-pending"
     assert design["long_horizon_1920_effectiveness_qualified"] is True
     assert design["independent_replication_result_available"] is True
     assert design["independent_replication_qualified"] is True

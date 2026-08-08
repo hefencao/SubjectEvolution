@@ -12,9 +12,7 @@ def _load(relative: str) -> dict:
 
 def test_subject_graph_vm_contract_freezes_partitioned_unified_graph() -> None:
     contract = _load("protocols/epochs/subject_graph_vm_v1.json")
-    assert contract["status"] == (
-        "communication-c8a-c8c-staged-qualified-c8d-user-local-formal-pending"
-    )
+    assert contract["status"] == "communication-c8e-directional-capacity-selection-not-qualified"
     assert contract["graph_model"]["identity"] == "one-unified-node-edge-identity-space"
     assert contract["graph_model"]["initial_regions"] == [
         "fast-sensorimotor",
@@ -26,9 +24,7 @@ def test_subject_graph_vm_contract_freezes_partitioned_unified_graph() -> None:
     assert contract["routing"]["same_tick_self_confirmation_forbidden"] is True
     assert contract["routing"]["unassigned_credit_allowed"] is True
     assert contract["implementation_stages"][1]["name"] == "inert-schema-storage"
-    assert contract["current_stage"] == (
-        "communication-c8a-c8c-staged-qualified-c8d-user-local-formal-pending"
-    )
+    assert contract["current_stage"] == "communication-c8e-directional-capacity-selection-not-qualified"
     design = contract["thought_event_language_design_contract"]
     assert design["sg04_addressing_sensitivity_completed"] is True
     assert design["sg04_tie_break_robust_source_count"] == 4

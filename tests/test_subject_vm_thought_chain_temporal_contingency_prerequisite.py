@@ -87,11 +87,14 @@ def test_p3_decision_is_canonical_and_keeps_long_horizon_blocked() -> None:
     assert decision["two_cue_policy_panel_qualified"] is False
     assert decision["long_horizon_effectiveness_authorized"] is False
 
-def test_governance_requires_p1_through_p4_and_keeps_communication_orthogonal() -> None:
-    text = (ROOT / "AGENTS.md").read_text(encoding="utf-8")
+def test_thought_chain_governance_lives_in_thought_event_document_not_agents() -> None:
+    agents = (ROOT / "AGENTS.md").read_text(encoding="utf-8")
+    text = (ROOT / "docs" / "THOUGHT_EVENT_LANGUAGE_COGNITION.md").read_text(encoding="utf-8")
     assert "P1 content→policy" in text
     assert "P2 multi-step delayed chain→action" in text
     assert "P3 temporal-contingency environment" in text
     assert "P4 ecological integration/source-health" in text
-    assert "Communication interface / SignalEvent mapping 是之后的正交因子" in text
+    assert "Communication interface / SignalEvent mapping" in text
+    assert "P1 content→policy" not in agents
+    assert "P2 multi-step delayed chain→action" not in agents
 
