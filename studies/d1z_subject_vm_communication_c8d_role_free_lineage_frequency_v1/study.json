@@ -2,8 +2,8 @@
   "schema": "se-study-definition-v1",
   "study_id": "d1z_subject_vm_communication_c8d_role_free_lineage_frequency_v1",
   "title": "COMM-C8d role-free transport-mediated lineage-frequency audit",
-  "status": "preregistered-user-local-long-run",
+  "status": "completed",
   "scientific_stage": "communication-c8d-role-free-lineage-frequency",
-  "integration_disposition": "hold-until-local-result",
+  "integration_disposition": "qualified-completed",
   "validation_profile": "integration"
 }

@@ -1,5 +1,7 @@
 # COMM-C8d user-local formal run
 
+**Status: completed.** These commands are retained for reproducibility of the completed C8d formal study.
+
 ```bash
 TARGET="protocols/targets/subject_vm_communication_c8d_role_free_lineage_frequency_v1.json"
 RESULT_ROOT="$(se-workspace path result)/d1z_subject_vm_communication_c8d_role_free_lineage_frequency_v1/final"
