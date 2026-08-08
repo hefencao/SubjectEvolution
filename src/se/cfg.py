@@ -208,6 +208,15 @@ class EnvironmentConfig:
     )
     resource_field_floor: float = 0.02
     resource_field_ceiling: float = 0.98
+    # V6 composable non-resource abiotic geography.  These fields reuse the
+    # same entity-independent zero-mean component grammar as v5 resources.
+    abiotic_field_schema: str = "disabled"
+    terrain_field_baseline: float = 0.0
+    terrain_field_components: tuple[ResourceFieldComponentConfig, ...] = ()
+    signal_openness_field_baseline: float = 1.0
+    signal_openness_field_components: tuple[ResourceFieldComponentConfig, ...] = ()
+    hazard_field_baseline: float = 0.5
+    hazard_field_components: tuple[ResourceFieldComponentConfig, ...] = ()
     # D1-R structured provinces concentrate each channel into distinct
     # periodic source regions while preserving the channel's global mean
     # renewal scale.  They are environment geometry, not entity or role labels.
@@ -826,6 +835,24 @@ def _probability(name: str, value: float) -> float:
     return value
 
 
+def _load_field_components(environment_raw: dict[str, Any], key: str) -> tuple[ResourceFieldComponentConfig, ...]:
+    result: list[ResourceFieldComponentConfig] = []
+    for raw_component in environment_raw.get(key, ()):
+        component = dict(raw_component)
+        result.append(ResourceFieldComponentConfig(
+            schema=str(component.get("schema", "traveling-wave-v1")),
+            amplitude=float(component.get("amplitude", 0.0)),
+            temporal_period=int(component.get("temporal_period", 1)),
+            temporal_phase=float(component.get("temporal_phase", 0.0)),
+            temporal_direction=int(component.get("temporal_direction", 1)),
+            wave_vector=tuple(float(v) for v in component.get("wave_vector", (0.0, 0.0))),
+            center=tuple(float(v) for v in component.get("center", (0.5, 0.5))),
+            radius=float(component.get("radius", 0.2)),
+            drift_per_period=tuple(float(v) for v in component.get("drift_per_period", (0.0, 0.0))),
+        ))
+    return tuple(result)
+
+
 def _load_resource_field_components(
     environment_raw: dict[str, Any],
 ) -> tuple[
@@ -834,40 +861,8 @@ def _load_resource_field_components(
     tuple[ResourceFieldComponentConfig, ...],
     tuple[ResourceFieldComponentConfig, ...],
 ]:
-    raw_channels = environment_raw.get(
-        "resource_field_components", ((), (), (), ())
-    )
-    channels: list[tuple[ResourceFieldComponentConfig, ...]] = []
-    for raw_components in raw_channels:
-        channel: list[ResourceFieldComponentConfig] = []
-        for raw_component in raw_components:
-            component = dict(raw_component)
-            channel.append(
-                ResourceFieldComponentConfig(
-                    schema=str(component.get("schema", "traveling-wave-v1")),
-                    amplitude=float(component.get("amplitude", 0.0)),
-                    temporal_period=int(component.get("temporal_period", 1)),
-                    temporal_phase=float(component.get("temporal_phase", 0.0)),
-                    temporal_direction=int(component.get("temporal_direction", 1)),
-                    wave_vector=tuple(
-                        float(value)
-                        for value in component.get("wave_vector", (0.0, 0.0))
-                    ),
-                    center=tuple(
-                        float(value)
-                        for value in component.get("center", (0.5, 0.5))
-                    ),
-                    radius=float(component.get("radius", 0.2)),
-                    drift_per_period=tuple(
-                        float(value)
-                        for value in component.get(
-                            "drift_per_period", (0.0, 0.0)
-                        )
-                    ),
-                )
-            )
-        channels.append(tuple(channel))
-    return tuple(channels)  # type: ignore[return-value]
+    raw_channels = environment_raw.get("resource_field_components", ((), (), (), ()))
+    return tuple(_load_field_components({"channel": raw_components}, "channel") for raw_components in raw_channels)  # type: ignore[return-value]
 
 
 def load_config(path: str | Path) -> SimulationConfig:
@@ -1019,6 +1014,13 @@ def load_config(path: str | Path) -> SimulationConfig:
             resource_field_ceiling=float(
                 _require(raw, "environment").get("resource_field_ceiling", 0.98)
             ),
+            abiotic_field_schema=str(_require(raw, "environment").get("abiotic_field_schema", "disabled")),
+            terrain_field_baseline=float(_require(raw, "environment").get("terrain_field_baseline", 0.0)),
+            terrain_field_components=_load_field_components(_require(raw, "environment"), "terrain_field_components"),
+            signal_openness_field_baseline=float(_require(raw, "environment").get("signal_openness_field_baseline", 1.0)),
+            signal_openness_field_components=_load_field_components(_require(raw, "environment"), "signal_openness_field_components"),
+            hazard_field_baseline=float(_require(raw, "environment").get("hazard_field_baseline", 0.5)),
+            hazard_field_components=_load_field_components(_require(raw, "environment"), "hazard_field_components"),
             resource_province_centers=tuple(
                 tuple(float(component) for component in center)
                 for center in _require(raw, "environment").get(
@@ -2158,6 +2160,51 @@ def validate_config(cfg: SimulationConfig) -> None:
         raise ValueError(
             "environment.mortality_trace_observation_weight cannot be negative"
         )
+    if cfg.environment.abiotic_field_schema not in {"disabled", "composable-spatiotemporal-abiotic-fields-v1"}:
+        raise ValueError("environment.abiotic_field_schema must be disabled or composable-spatiotemporal-abiotic-fields-v1")
+    abiotic_specs = (
+        ("terrain", cfg.environment.terrain_field_baseline, cfg.environment.terrain_field_components, 0.0),
+        ("signal_openness", cfg.environment.signal_openness_field_baseline, cfg.environment.signal_openness_field_components, 1.0),
+        ("hazard", cfg.environment.hazard_field_baseline, cfg.environment.hazard_field_components, 0.5),
+    )
+    abiotic_enabled = cfg.environment.abiotic_field_schema == "composable-spatiotemporal-abiotic-fields-v1"
+    if not abiotic_enabled:
+        for name, baseline, field_components, default_baseline in abiotic_specs:
+            if float(baseline) != default_baseline or field_components:
+                raise ValueError(f"disabled abiotic compositor requires inert {name} defaults")
+    else:
+        if not any(items for _, _, items, _ in abiotic_specs):
+            raise ValueError("enabled abiotic compositor requires at least one component")
+        for name, baseline, items, _ in abiotic_specs:
+            if not math.isfinite(float(baseline)) or not 0.0 <= float(baseline) <= 1.0:
+                raise ValueError(f"environment.{name}_field_baseline must be in [0, 1]")
+            total = 0.0
+            for component in items:
+                if component.schema not in {"traveling-wave-v1", "moving-province-v1"}:
+                    raise ValueError(f"environment {name} component schema must be traveling-wave-v1 or moving-province-v1")
+                if not math.isfinite(float(component.amplitude)) or component.amplitude <= 0.0:
+                    raise ValueError(f"environment {name} component amplitudes must be positive and finite")
+                total += float(component.amplitude)
+                if not isinstance(component.temporal_period, int) or isinstance(component.temporal_period, bool) or component.temporal_period <= 0:
+                    raise ValueError(f"environment {name} component temporal periods must be positive integers")
+                if component.temporal_direction not in {-1, 0, 1}:
+                    raise ValueError(f"environment {name} component temporal_direction must be -1, 0, or 1")
+                if component.schema == "traveling-wave-v1" and (len(component.wave_vector) != 2 or not all(math.isfinite(float(v)) for v in component.wave_vector)):
+                    raise ValueError(f"environment {name} traveling wave requires a finite 2-vector")
+                if component.schema == "moving-province-v1":
+                    if len(component.center) != 2 or len(component.drift_per_period) != 2:
+                        raise ValueError(f"environment {name} moving province requires 2D center/drift")
+                    if not math.isfinite(float(component.radius)) or component.radius <= 0.0:
+                        raise ValueError(f"environment {name} moving province radius must be positive")
+            if total > min(float(baseline), 1.0-float(baseline)) + 1e-12:
+                raise ValueError(f"environment {name} component amplitudes exceed baseline boundary margin")
+        if cfg.environment.terrain_field_components and (cfg.environment.terrain_floor != 0.0 or cfg.environment.terrain_amplitude != 0.0):
+            raise ValueError("composable terrain cannot be combined with legacy terrain waveform")
+        if cfg.environment.signal_openness_field_components and any(value != default for value, default in ((cfg.environment.signal_openness_floor,1.0),(cfg.environment.signal_openness_amplitude,0.0),(cfg.environment.signal_openness_period,0),(cfg.environment.signal_openness_wave_x,1.0),(cfg.environment.signal_openness_wave_y,0.0),(cfg.environment.signal_openness_phase_offset,0.0))):
+            raise ValueError("composable signal openness cannot be combined with legacy openness waveform")
+        if cfg.environment.hazard_field_components and any(value != default for value, default in ((cfg.environment.hazard_spatial_phase_x,0.0),(cfg.environment.hazard_spatial_phase_y,0.0),(cfg.environment.hazard_temporal_multiplier,1.0),(cfg.environment.hazard_secondary_amplitude,0.0))):
+            raise ValueError("composable hazard cannot be combined with legacy hazard extensions")
+
     if cfg.environment.signal_propagation_schema not in {
         "uniform-isotropic-v1",
         "terrain-resisted-diffusion-v1",
@@ -2184,12 +2231,10 @@ def validate_config(cfg: SimulationConfig) -> None:
     if (
         cfg.environment.signal_propagation_schema
         == "terrain-resisted-diffusion-v1"
-        and cfg.environment.physiology_environment_schema
-        != "oxygen-terrain-wear-mosaic-v1"
+        and cfg.environment.physiology_environment_schema != "oxygen-terrain-wear-mosaic-v1"
+        and not (abiotic_enabled and bool(cfg.environment.terrain_field_components))
     ):
-        raise ValueError(
-            "terrain-resisted signal propagation requires the terrain environment"
-        )
+        raise ValueError("terrain-resisted signal propagation requires an active terrain field")
     if cfg.environment.signal_medium_schema not in {
         "disabled",
         "independent-openness-mosaic-v1",
@@ -2231,6 +2276,8 @@ def validate_config(cfg: SimulationConfig) -> None:
         raise ValueError(
             "independent signal propagation requires an independent signal medium"
         )
+    if cfg.environment.signal_openness_field_components and (not independent_signal or cfg.environment.signal_medium_schema != "independent-openness-mosaic-v1"):
+        raise ValueError("composable signal openness requires independent-openness propagation and medium")
     if not independent_signal and any(
         value != default
         for value, default in (
@@ -2521,12 +2568,10 @@ def validate_config(cfg: SimulationConfig) -> None:
     if (
         cfg.information.direct_message_propagation_schema
         == "terrain-distance-attenuated-v1"
-        and cfg.environment.physiology_environment_schema
-        != "oxygen-terrain-wear-mosaic-v1"
+        and cfg.environment.physiology_environment_schema != "oxygen-terrain-wear-mosaic-v1"
+        and not (abiotic_enabled and bool(cfg.environment.terrain_field_components))
     ):
-        raise ValueError(
-            "terrain-attenuated direct messages require the terrain environment"
-        )
+        raise ValueError("terrain-attenuated direct messages require an active terrain field")
     if (
         cfg.information.direct_message_propagation_schema
         == "openness-distance-attenuated-v2"

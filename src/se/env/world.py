@@ -15,6 +15,8 @@ from .diversity import (
     MULTISCALE_PERSISTENT_ENVIRONMENT_SCHEMA,
     STRUCTURED_PROVINCE_ENVIRONMENT_SCHEMA,
     COMPOSABLE_SPATIOTEMPORAL_ENVIRONMENT_SCHEMA,
+    COMPOSABLE_ABIOTIC_FIELD_SCHEMA,
+    composable_scalar_field,
     diffuse_resource_fields,
     normalized_grid as diversity_normalized_grid,
     resource_initial_target_fraction,
@@ -238,12 +240,11 @@ class Environment:
             * self.cfg.environment.hazard_temporal_multiplier
             / max(self.cfg.environment.season_period, 1)
         )
-        if self.cfg.environment.schema == "legacy-four-channel-v1":
-            h = (
-                0.5
-                + 0.25 * np.sin(xx * 0.045 + phase)
-                + 0.25 * np.cos(yy * 0.037 - 0.7 * phase)
-            )
+        if self.cfg.environment.abiotic_field_schema == COMPOSABLE_ABIOTIC_FIELD_SCHEMA and self.cfg.environment.hazard_field_components:
+            xnorm, ynorm = self._normalized_grid(xx, yy)
+            h = composable_scalar_field(self.cfg.environment.hazard_field_components, self.cfg.environment.hazard_field_baseline, xnorm, ynorm, tick=tick, xp=np)
+        elif self.cfg.environment.schema == "legacy-four-channel-v1":
+            h = 0.5 + 0.25 * np.sin(xx * 0.045 + phase) + 0.25 * np.cos(yy * 0.037 - 0.7 * phase)
         else:
             xnorm, ynorm = self._normalized_grid(xx, yy)
             spatial = 2.0 * np.pi * (

@@ -50,6 +50,7 @@ from se.env.diversity import (
     MULTISCALE_PERSISTENT_ENVIRONMENT_SCHEMA,
     STRUCTURED_PROVINCE_ENVIRONMENT_SCHEMA,
     COMPOSABLE_SPATIOTEMPORAL_ENVIRONMENT_SCHEMA,
+    COMPOSABLE_ABIOTIC_FIELD_SCHEMA,
     configured_resource_scale_metrics,
     orthogonal_environment_enabled,
     persistent_orthogonal_renewal_enabled,
@@ -708,6 +709,10 @@ class SimulationReportingMixin:
                     self.cfg.environment.resource_capacity,
                 )
             )
+        if self.cfg.environment.abiotic_field_schema == COMPOSABLE_ABIOTIC_FIELD_SCHEMA:
+            def _component_payload(component: object) -> dict[str, object]:
+                return {"schema":component.schema,"amplitude":component.amplitude,"temporal_period":component.temporal_period,"temporal_phase":component.temporal_phase,"temporal_direction":component.temporal_direction,"wave_vector":list(component.wave_vector),"center":list(component.center),"radius":component.radius,"drift_per_period":list(component.drift_per_period)}
+            manifest["environment_abiotic_dynamics"] = {"schema":self.cfg.environment.abiotic_field_schema,"fields":{"terrain":{"baseline":self.cfg.environment.terrain_field_baseline,"components":[_component_payload(c) for c in self.cfg.environment.terrain_field_components]},"signal_openness":{"baseline":self.cfg.environment.signal_openness_field_baseline,"components":[_component_payload(c) for c in self.cfg.environment.signal_openness_field_components]},"hazard":{"baseline":self.cfg.environment.hazard_field_baseline,"components":[_component_payload(c) for c in self.cfg.environment.hazard_field_components]}},"component_spatial_mean_contract":"zero","component_absolute_amplitude_contract":"unit-before-weight","entity_state_feedback":False,"lineage_feedback":False,"group_feedback":False,"outcome_feedback":False,"formal_environment_plurality_audit_authorized":False}
         (self.output_dir / "run_manifest.json").write_text(
             json.dumps(manifest, ensure_ascii=False, indent=2), encoding="utf-8"
         )

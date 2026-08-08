@@ -1,0 +1,49 @@
+{
+  "schema": "se-environment-composable-spatiotemporal-abiotic-fields-decision-v1",
+  "project_version": "0.193.0",
+  "task_title": "[EVOLVE-ENV] environment: add composable spatiotemporal abiotic fields",
+  "integration_disposition": "promote",
+  "validation_profile": "full",
+  "runtime_schema": "composable-spatiotemporal-abiotic-fields-v1",
+  "component_schemas": [
+    "traveling-wave-v1",
+    "moving-province-v1"
+  ],
+  "fields": [
+    "terrain",
+    "signal_openness",
+    "hazard"
+  ],
+  "mechanism_contract": {
+    "shared_component_grammar": true,
+    "component_spatial_mean": 0.0,
+    "component_max_absolute_amplitude_before_weight": 1.0,
+    "baseline_boundary_amplitude_budget_required": true,
+    "entity_state_feedback": false,
+    "lineage_feedback": false,
+    "group_feedback": false,
+    "population_feedback": false,
+    "outcome_feedback": false,
+    "response_conditioned_configuration": false
+  },
+  "verified_boundaries": [
+    "configuration validation",
+    "CPU/device shared mathematical definition",
+    "checkpoint continuation",
+    "run-manifest provenance",
+    "legacy configuration and checkpoint identity preservation",
+    "canonical LF exact patch replay compatibility"
+  ],
+  "not_qualified": [
+    "environmental plurality",
+    "ecological effectiveness",
+    "stable niches",
+    "formal diversity thresholds",
+    "communication natural selection",
+    "fitness"
+  ],
+  "next_stage": "Continue independently justified asymmetric observability and factorized environment construction before any formal environmental-plurality audit.",
+  "runtime_default_enabled": false,
+  "formal_environment_plurality_audit_authorized": false,
+  "decision_sha256": "2bc5a242fbe1ea3e1b217b64bbd46540aaa5c2b1945857eeee2cf7db6ab49336"
+}

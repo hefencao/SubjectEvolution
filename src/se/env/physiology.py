@@ -6,6 +6,7 @@ from dataclasses import dataclass
 import numpy as np
 
 from se.cfg import SimulationConfig
+from .diversity import COMPOSABLE_ABIOTIC_FIELD_SCHEMA, composable_scalar_field
 
 PHYSIOLOGY_ENVIRONMENT_SCHEMA = "oxygen-terrain-wear-mosaic-v1"
 
@@ -44,47 +45,22 @@ def physiology_fields(
     """Return normalized oxygen availability, terrain resistance, and wear."""
 
     gy, gx = cfg.world.grid_y, cfg.world.grid_x
-    if cfg.environment.physiology_environment_schema != PHYSIOLOGY_ENVIRONMENT_SCHEMA:
-        return (
-            xp.ones((gy, gx), dtype=xp.float32),
-            xp.zeros((gy, gx), dtype=xp.float32),
-            xp.zeros((gy, gx), dtype=xp.float32),
-        )
+    physiology_enabled = cfg.environment.physiology_environment_schema == PHYSIOLOGY_ENVIRONMENT_SCHEMA
+    abiotic_terrain_enabled = cfg.environment.abiotic_field_schema == COMPOSABLE_ABIOTIC_FIELD_SCHEMA and bool(cfg.environment.terrain_field_components)
+    if not physiology_enabled and not abiotic_terrain_enabled:
+        return (xp.ones((gy, gx), dtype=xp.float32), xp.zeros((gy, gx), dtype=xp.float32), xp.zeros((gy, gx), dtype=xp.float32))
     yy, xx = xp.mgrid[0:gy, 0:gx]
     xnorm = xx.astype(xp.float64) / max(gx - 1, 1)
     ynorm = yy.astype(xp.float64) / max(gy - 1, 1)
-    oxygen_phase = (
-        2.0 * xp.pi * tick / max(cfg.environment.oxygen_period, 1)
-        + cfg.environment.oxygen_phase_offset
-    )
-    wear_phase = (
-        2.0 * xp.pi * tick / max(cfg.environment.wear_period, 1)
-        + cfg.environment.wear_phase_offset
-    )
-    oxygen = cfg.environment.oxygen_floor + cfg.environment.oxygen_amplitude * _wave(
-        xnorm,
-        ynorm,
-        wave_x=cfg.environment.oxygen_wave_x,
-        wave_y=cfg.environment.oxygen_wave_y,
-        phase=oxygen_phase,
-        xp=xp,
-    )
-    terrain = cfg.environment.terrain_floor + cfg.environment.terrain_amplitude * _wave(
-        xnorm,
-        ynorm,
-        wave_x=cfg.environment.terrain_wave_x,
-        wave_y=cfg.environment.terrain_wave_y,
-        phase=cfg.environment.terrain_phase_offset,
-        xp=xp,
-    )
-    wear = cfg.environment.wear_floor + cfg.environment.wear_amplitude * _wave(
-        xnorm,
-        ynorm,
-        wave_x=cfg.environment.wear_wave_x,
-        wave_y=cfg.environment.wear_wave_y,
-        phase=wear_phase,
-        xp=xp,
-    )
+    if physiology_enabled:
+        oxygen_phase = 2.0 * xp.pi * tick / max(cfg.environment.oxygen_period, 1) + cfg.environment.oxygen_phase_offset
+        wear_phase = 2.0 * xp.pi * tick / max(cfg.environment.wear_period, 1) + cfg.environment.wear_phase_offset
+        oxygen = cfg.environment.oxygen_floor + cfg.environment.oxygen_amplitude * _wave(xnorm, ynorm, wave_x=cfg.environment.oxygen_wave_x, wave_y=cfg.environment.oxygen_wave_y, phase=oxygen_phase, xp=xp)
+        legacy_terrain = cfg.environment.terrain_floor + cfg.environment.terrain_amplitude * _wave(xnorm, ynorm, wave_x=cfg.environment.terrain_wave_x, wave_y=cfg.environment.terrain_wave_y, phase=cfg.environment.terrain_phase_offset, xp=xp)
+        wear = cfg.environment.wear_floor + cfg.environment.wear_amplitude * _wave(xnorm, ynorm, wave_x=cfg.environment.wear_wave_x, wave_y=cfg.environment.wear_wave_y, phase=wear_phase, xp=xp)
+    else:
+        oxygen = xp.ones((gy, gx), dtype=xp.float64); legacy_terrain = xp.zeros((gy, gx), dtype=xp.float64); wear = xp.zeros((gy, gx), dtype=xp.float64)
+    terrain = composable_scalar_field(cfg.environment.terrain_field_components, cfg.environment.terrain_field_baseline, xnorm, ynorm, tick=tick, xp=xp) if abiotic_terrain_enabled else legacy_terrain
     return tuple(
         xp.clip(field, 0.0, 1.0).astype(xp.float32)
         for field in (oxygen, terrain, wear)

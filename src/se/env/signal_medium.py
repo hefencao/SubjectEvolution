@@ -13,6 +13,7 @@ from typing import Any
 import numpy as np
 
 from se.cfg import SimulationConfig
+from .diversity import COMPOSABLE_ABIOTIC_FIELD_SCHEMA, composable_scalar_field
 
 INDEPENDENT_SIGNAL_MEDIUM_SCHEMA = "independent-openness-mosaic-v1"
 
@@ -53,6 +54,8 @@ def signal_openness_field(
     yy, xx = xp.mgrid[0:gy, 0:gx]
     xnorm = xx.astype(xp.float64) / max(gx - 1, 1)
     ynorm = yy.astype(xp.float64) / max(gy - 1, 1)
+    if cfg.environment.abiotic_field_schema == COMPOSABLE_ABIOTIC_FIELD_SCHEMA and cfg.environment.signal_openness_field_components:
+        return composable_scalar_field(cfg.environment.signal_openness_field_components, cfg.environment.signal_openness_field_baseline, xnorm, ynorm, tick=tick, xp=xp).astype(xp.float32)
     period = int(cfg.environment.signal_openness_period)
     phase = float(cfg.environment.signal_openness_phase_offset)
     if period > 0:

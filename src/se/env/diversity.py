@@ -34,6 +34,7 @@ STRUCTURED_PROVINCE_ENVIRONMENT_SCHEMA = "structured-province-resource-network-v
 COMPOSABLE_SPATIOTEMPORAL_ENVIRONMENT_SCHEMA = (
     "composable-spatiotemporal-four-resource-renewal-v5"
 )
+COMPOSABLE_ABIOTIC_FIELD_SCHEMA = "composable-spatiotemporal-abiotic-fields-v1"
 TRAVELING_WAVE_COMPONENT_SCHEMA = "traveling-wave-v1"
 MOVING_PROVINCE_COMPONENT_SCHEMA = "moving-province-v1"
 SPATIAL_PROCESSING_SUPPORT_SCHEMA = "phase-shifted-channel-processing-support-v1"
@@ -118,6 +119,14 @@ def resource_field_component(
     else:  # validate_config should reject this before runtime.
         raise ValueError(f"unsupported resource field component: {component.schema}")
     return _normalize_component_field(raw, xp)
+
+
+def composable_scalar_field(components: tuple[ResourceFieldComponentConfig, ...], baseline: float, xnorm: Any, ynorm: Any, *, tick: int, xp: Any) -> Any:
+    """Compose one bounded entity-independent abiotic scalar field."""
+    field = xp.zeros_like(xnorm, dtype=xp.float64)
+    for component in components:
+        field = field + float(component.amplitude) * resource_field_component(component, xnorm, ynorm, tick=tick, xp=xp)
+    return xp.clip(field + float(baseline), 0.0, 1.0)
 
 
 def composable_resource_target_fraction(

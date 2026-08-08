@@ -2,9 +2,9 @@
 版本：**0.193.0**
 ## 当前迭代身份
 - 当前 main 版本：**`0.193.0`**
-- 进度类型：**`[MAIN-EXP]` COMM-C8e directional communication-capacity selection completed / not qualified**
-- Git 标题：**`[MAIN-EXP] communication: freeze C8e directional selection negative result`**
-- 集成处置：**`PROMOTE`**（C8e `16021～16028` user-local 16×1920 canonical result 已由当前代码字节级精确重放；8/8 transport/demographic contract 有效，但 final/repeated positive capacity shift 均为 4/8，低于冻结 7/8；正式负结果改变权威科学状态）
+- 进度类型：**`[EVOLVE-ENV]` ENV-01 v6 composable abiotic fields**
+- Git 标题：**`[EVOLVE-ENV] environment: add composable spatiotemporal abiotic fields`**
+- 集成处置：**`PROMOTE`**（独立于 C8e 结果的既定 ENV-01 建设：统一 traveling-wave / moving-province grammar 已扩展到 terrain、signal openness、hazard；默认 inert，禁止 entity/lineage/group/outcome feedback；因扩展 config/checkpoint 可表达边界按 FULL 验证）
 - 验证等级：**`INTEGRATION`**；不运行新的大规模长tick面板
 - 当前边界：**C8d 原 panel 与独立复制均确认 transport-mediated founder-lineage demographic response；C8e 的 8/8 source 操纵/健康有效，但预注册 equal-weight communication-capacity 方向性门仅 final 4/8、repeated 4/8，为正式 `DONE-NOT-QUALIFIED`。因此不授权 `natural selection favored communication`、general fitness、de-novo communication 或 language，也不得按 C8e 结果挑轴/方向/阈值/seed/horizon。communication selection 链停止，返回独立主体/环境机制建设。**
 ## 类型化任务进度树
@@ -40,7 +40,8 @@ SubjectEvolution
 │   └── [DONE] T29：精确 draw-margin 与 source-specific gene-bound feasibility；不授权追加剂量
 ├── [EVOLVE-ENV] 环境/底物演化代码
 │   ├── [DONE] v5 可组合时空资源场：traveling-wave / moving-province，零均值且无实体反馈
-│   ├── [NEXT] 将时空组合机制扩展到 terrain、signal openness、hazard 等非资源物理轴
+│   ├── [DONE] v6 可组合非资源物理场：terrain / signal openness / hazard，共享零均值 component grammar 且无实体/结果反馈
+│   ├── [NEXT] 构建非对称可观测性与跨物理轴因子化环境，为后续对象指称/语言资格提供独立环境基础
 │   ├── [NEXT] 非对称可观测与因子化语言资格环境
 │   └── [PARKED] 环境多元性正式资格审计；等待环境机制达到阶段门
 ├── [EVOLVE-SUBJECT] 主体能力演化代码
@@ -85,7 +86,6 @@ Equal-fact 与 equal-proposal 在 16/20 target 的 vector 上不同，并在 2/2
 ## T24 冻结边界
 T24 在旧 panel `13801～13803` 与新 panel `13901～13903` 上重新运行安全尺度 `0.0000078125`、五臂 shared-checkpoint controls、480 tick horizon、健康门与 mutation-off 合同。study-only observer 每 tick 重建 authoritative policy mask 下的完整 `P(REPRODUCE)`，并分别记录 sampled body action 与最终 reproduction intent。
 运行时没有独立 reproduction cooldown 状态；本轮没有为了填充审计字段新增该机制。Beginning-of-tick energy/fertility eligibility 与 policy-time mask 被明确分开：二者的差异来自同 tick policy 前的 resource-metabolism 结算，完整概率和中介分解只使用 authoritative policy-time mask。
-
 正式结果：
 
 - 五臂在 6/6 source 中均通过周转健康门；

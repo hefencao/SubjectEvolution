@@ -35,3 +35,7 @@ The reusable smoke preset remains `mvp_d3n_exploration_smoke.json`. Candidate-sp
 ## Subject Graph VM Stage-1 smoke
 
 `mvp_short_subject_vm_stage1_smoke.json` enables only the inert Stage-1 fixed-capacity container on a short CPU-friendly run. It is for lifecycle/checkpoint neutrality verification, not emergence, cognition or subjecthood experiments.
+
+### `mvp_short_composable_abiotic_environment_v1.json`
+
+ENV-01 v6 短程机制配置：以统一零均值 component grammar 构造 terrain、signal openness 与 hazard；仅用于机制/CPU-device/checkpoint/provenance 验证，不构成 environmental plurality 资格。
