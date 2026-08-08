@@ -1,7 +1,8 @@
 schema = "se-study-workflow-v1"
 study_id = "d1z_subject_vm_communication_c8d_role_free_lineage_frequency_v1"
 title = "COMM-C8d role-free transport-mediated lineage-frequency audit"
-integration_disposition = "hold"
+status = "completed"
+integration_disposition = "promote"
 validation_profile = "integration"
 
 [parameters.target]
