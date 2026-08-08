@@ -2,11 +2,11 @@
 版本：**0.193.0**
 ## 当前迭代身份
 - 当前 main 版本：**`0.193.0`**
-- 进度类型：**`[EVOLVE-SUBJECT]` COMM-C5R independently replicated / C7 subject-owned target selection qualified / C8 preregistration next**
-- Git 标题：**`[EVOLVE-SUBJECT] communication: qualify independent ecological replication and subject-owned target selection`**
-- 集成处置：**`PROMOTE`**（C5R独立固定instrument生态复制与C7短程target ownership均资格；仍不授权evolved communication结论）
+- 进度类型：**`[MAIN-EXP]` COMM-C8a～C8c staged prerequisites frozen / C8d user-local long-horizon audit preregistered**
+- Git 标题：**`[MAIN-EXP] communication: stage role-free ecology and preregister C8d lineage-frequency audit`**
+- 集成处置：**`PROMOTE`**（C8a reachability blocker、C8b失败、C8b2 standing variation、C8c exposure均冻结；C8d正式长程结果待本地）
 - 验证等级：**`INTEGRATION`**；不运行新的大规模长tick面板
-- 当前边界：**C5R新seed `15201～15206` 72/72通过、support最低11，独立复现固定instrument生态桥；C7新seed `15401～15406` 6/6资格化heritable Subject Graph partner-slot target projection，candidate discovery仍沿用既有4-slot采样；下一步只授权C8预注册，不宣称evolved communication**
+- 当前边界：**C8a证明clean source空图无法自行获得通信路径；C8b首版正式失败并保留，C8b2新seed 6/6资格role-free standing variation；C8c `15541～15546` 64-tick真实birth/death exposure 6/6通过；C8d `15551～15556`、12×1920只预注册未运行，不授权selection/fitness/language**
 
 ## 类型化任务进度树
 ```text
@@ -58,7 +58,7 @@ SubjectEvolution
 │   ├── [DONE] COMM-C4/C4b：generic shuffle未资格；balanced-opposite版完整因果通信链资格
 │   ├── [DONE-REPLICATED] COMM-C5/C5R固定instrument生态桥；原panel support最低12，独立`15201～15206` support最低11，72/72均有效
 │   ├── [DONE-NOT-QUALIFIED] COMM-C6a role-neutral direct-only前置；语义隔离/成本通过，但低幅carrier物理接收不完整，0/6
-│   ├── [DONE-PREREQUISITE] COMM-C6b角色中立direct runtime；C7 `15401～15406` 6/6进一步资格化独立heritable target-slot projection与物理成本
+│   ├── [DONE-PREREQUISITE] COMM-C6b角色中立direct runtime；C7 `15401～15406` 6/6资格化heritable target-slot projection；C8a阻塞空图可达、C8b失败保留、C8b2/C8c 6/6资格；C8d 12×1920本地长程审计待跑
 │   └── [PARKED] delayed-two-cue composition 行为资格；与communication保持正交
 ├── [ENGINEERING] 运行时、工具、测试与打包
 │   ├── [DONE] 完整 masked action probability 的 study-only 只读重建

@@ -400,7 +400,7 @@ def test_c5_formal_fixture_decision_and_epoch_are_frozen() -> None:
     epoch = json.loads((ROOT / "protocols" / "epochs" / "subject_graph_vm_v1.json").read_text())
     contract = epoch["subject_vm_communication_c5_contract"]
     replication = load_target(REPLICATION_TARGET)
-    assert epoch["status"] == "communication-c5r-replicated-c7-target-selection-qualified-c8-preregistration-next"
+    assert epoch["status"] == "communication-c8a-c8c-staged-qualified-c8d-user-local-formal-pending"
     assert contract["study_sha256"] == fixture["study_sha256"]
     assert contract["assessment_sha256"] == fixture["assessment_sha256"]
     assert contract["decision_sha256"] == recorded

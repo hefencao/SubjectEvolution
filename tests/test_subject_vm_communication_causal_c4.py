@@ -77,7 +77,7 @@ def test_c4_v1_failure_and_c4b_formal_result_are_frozen() -> None:
     assert v2["language_claim_authorized"] is False
 
     epoch = json.loads((ROOT / "protocols/epochs/subject_graph_vm_v1.json").read_text())
-    assert epoch["status"] == "communication-c5r-replicated-c7-target-selection-qualified-c8-preregistration-next"
+    assert epoch["status"] == "communication-c8a-c8c-staged-qualified-c8d-user-local-formal-pending"
     c4 = epoch["subject_vm_communication_c4_v1_failure_contract"]
     c4b = epoch["subject_vm_communication_c4b_contract"]
     assert c4["controlled_communication_mechanism_qualified"] is False

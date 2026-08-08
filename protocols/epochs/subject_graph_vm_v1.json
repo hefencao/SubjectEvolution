@@ -1,7 +1,7 @@
 {
   "schema": "se-subject-graph-vm-contract-v1",
   "contract_id": "partitioned-subject-graph-vm-v1",
-  "status": "communication-c5r-replicated-c7-target-selection-qualified-c8-preregistration-next",
+  "status": "communication-c8a-c8c-staged-qualified-c8d-user-local-formal-pending",
   "project_version": "0.193.0",
   "principle": "The runtime may prescribe a general cognitive architecture and causal phase order, but must not prescribe concrete cognitive contents, subjective valence, social concepts or role conclusions.",
   "graph_model": {
@@ -82,7 +82,7 @@
     "d1x_d1y": "rejected-as-primary-subject-model-retained-as-fixed-cognition-baseline",
     "trust_group_graph": "legacy-observational-structure-not-subject-vm"
   },
-  "current_stage": "communication-c5r-replicated-c7-target-selection-qualified-c8-preregistration-next",
+  "current_stage": "communication-c8a-c8c-staged-qualified-c8d-user-local-formal-pending",
   "stage_2_contract": {
     "decision_file": "protocols/decisions/subject_graph_vm_activation_v1.json",
     "input_port_schema": "objective-entity-input-ports-v1",
@@ -1019,9 +1019,9 @@
     "next_project_boundary": "evolve-subject-unified-thought-event-chain-substrate"
   },
   "thought_event_language_design_contract": {
-    "status": "communication-c5r-replicated-c7-target-selection-qualified-c8-preregistration-next",
+    "status": "communication-c8a-c8c-staged-qualified-c8d-user-local-formal-pending",
     "authoritative_document": "docs/THOUGHT_EVENT_LANGUAGE_COGNITION.md",
-    "next_implementation_stage": "MAIN-EXP-C8-preregister-role-free-evolved-signaling-ecological-selection-study",
+    "next_implementation_stage": "MAIN-EXP-C8D-user-local-role-free-lineage-frequency-audit",
     "single_thought_representation": true,
     "short_and_long_memory_differ_only_by_lifecycle_index_cost": true,
     "rethink_action_authorized": false,
@@ -1428,7 +1428,11 @@
     "communication_ecological_benefit_qualified": false,
     "communication_role_neutral_direct_runtime_qualified": true,
     "communication_receiver_target_selection_subject_owned": false,
-    "communication_evolved_behavior_claim_authorized": false
+    "communication_evolved_behavior_claim_authorized": false,
+    "c8_staged_decision": "protocols/decisions/subject_vm_communication_c8_staged_v1.json",
+    "c8_staged_decision_sha256": "6485c77abf4a4924a0707884b15536c2ff4f51b73ffa546c4e18040dfb2240de",
+    "c8d_formal_result_available": false,
+    "c8d_natural_selection_claim_authorized": false
   },
   "thought_event_t1_contract": {
     "decision_protocol": "protocols/decisions/subject_vm_thought_event_t1_v1.json",
@@ -2858,5 +2862,41 @@
     "language_claim_authorized": false,
     "structured_sensory_ingress_authorized": false,
     "gpu_subject_vm_action_path_qualified": false
+  },
+  "subject_vm_communication_c8_contract": {
+    "staged_decision_protocol": "protocols/decisions/subject_vm_communication_c8_staged_v1.json",
+    "staged_decision_sha256": "6485c77abf4a4924a0707884b15536c2ff4f51b73ffa546c4e18040dfb2240de",
+    "c8a_target_registry_sha256": "10c9214a4f80a6346321a229849d926c4f3f7cbedc6676705f0527466dd04c6f",
+    "c8a_decision_sha256": "56c3a4e8929d0753f55f82240f19680fcd463e10c58c429a1f1b3c9279654745",
+    "c8a_clean_source_reachability_blocked": true,
+    "c8b_decision_sha256": "51ff0090ccacd58cf4fc6e665f308223911de89a8443bc3508252da03ddd3dbc",
+    "c8b_first_bootstrap_qualified": false,
+    "c8b2_target_registry_sha256": "c4e0a7eb861bd94549e70580ee92dc75b94e29a2c47b2564f9c5b0736cc9beaf",
+    "c8b2_decision_sha256": "1ebc60a8341c5e00355f22e3399b5f8174f8fa9eee033f463ee83d97ab56e94f",
+    "c8b2_role_free_standing_variation_qualified": true,
+    "c8c_target_registry_sha256": "e2114d390f82e66b5ad7db1c47e57fa0fc4608c96a2d7e856ed17486c3ffc164",
+    "c8c_decision_sha256": "d393d68e0b8135426c5453d707754a6e687fb505b27a97e73744c1076895f2d3",
+    "c8c_short_ecological_exposure_qualified": true,
+    "c8d_target_registry": "protocols/targets/subject_vm_communication_c8d_role_free_lineage_frequency_v1.json",
+    "c8d_target_registry_sha256": "597ac50f4fca32915efc9409c34a4bce618827672d364a725528d1e73e950573",
+    "c8d_formal_seed_panel": [
+      15551,
+      15552,
+      15553,
+      15554,
+      15555,
+      15556
+    ],
+    "c8d_horizon_ticks": 1920,
+    "c8d_branch_count": 12,
+    "c8d_formal_run_location": "user-local",
+    "c8d_formal_result_available": false,
+    "standing_variation_bootstrap_is_evolved_result": false,
+    "sender_receiver_roles_assigned": false,
+    "communication_reward_or_value_added": false,
+    "natural_selection_claim_authorized": false,
+    "fitness_claim_authorized": false,
+    "de_novo_origin_claim_authorized": false,
+    "language_claim_authorized": false
   }
 }

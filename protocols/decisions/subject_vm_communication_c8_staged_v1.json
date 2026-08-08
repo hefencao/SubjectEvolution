@@ -1,0 +1,81 @@
+{
+  "schema": "se-subject-vm-communication-c8-staged-decision-v1",
+  "project_version": "0.193.0",
+  "status": "c8-staged-prerequisites-qualified-c8d-formal-local-run-pending",
+  "passed": true,
+  "integration_disposition": "promote-prerequisites-and-preregister-longrun",
+  "stages": {
+    "c8a": {
+      "target": "protocols/targets/subject_vm_communication_c8a_reachability_v1.json",
+      "target_registry_sha256": "10c9214a4f80a6346321a229849d926c4f3f7cbedc6676705f0527466dd04c6f",
+      "decision": "protocols/decisions/subject_vm_communication_c8a_reachability_v1.json",
+      "decision_sha256": "56c3a4e8929d0753f55f82240f19680fcd463e10c58c429a1f1b3c9279654745",
+      "status": "qualified-c8a-clean-source-communication-reachability-blocked",
+      "passed": true,
+      "conclusion": "clean source cannot reach communication paths under the current empty-graph birth mutation contract"
+    },
+    "c8b": {
+      "target": "protocols/targets/subject_vm_communication_c8b_standing_variation_v1.json",
+      "target_registry_sha256": "c1bb38af79d971d5a4fa5be77d739da20657d0d722114f68e6139324c3027c54",
+      "decision": "protocols/decisions/subject_vm_communication_c8b_standing_variation_v1.json",
+      "decision_sha256": "51ff0090ccacd58cf4fc6e665f308223911de89a8443bc3508252da03ddd3dbc",
+      "status": "c8b-standing-variation-substrate-not-qualified",
+      "passed": false,
+      "failure_preserved": true,
+      "qualification_gate_relaxed_after_result": false
+    },
+    "c8b2": {
+      "target": "protocols/targets/subject_vm_communication_c8b2_standing_variation_v1.json",
+      "target_registry_sha256": "c4e0a7eb861bd94549e70580ee92dc75b94e29a2c47b2564f9c5b0736cc9beaf",
+      "decision": "protocols/decisions/subject_vm_communication_c8b2_standing_variation_v1.json",
+      "decision_sha256": "1ebc60a8341c5e00355f22e3399b5f8174f8fa9eee033f463ee83d97ab56e94f",
+      "status": "qualified-c8b-role-free-standing-variation-substrate",
+      "passed": true,
+      "bootstrap_study_only_not_evolved_result": true
+    },
+    "c8c": {
+      "target": "protocols/targets/subject_vm_communication_c8c_short_ecological_exposure_v1.json",
+      "target_registry_sha256": "e2114d390f82e66b5ad7db1c47e57fa0fc4608c96a2d7e856ed17486c3ffc164",
+      "decision": "protocols/decisions/subject_vm_communication_c8c_short_ecological_exposure_v1.json",
+      "decision_sha256": "d393d68e0b8135426c5453d707754a6e687fb505b27a97e73744c1076895f2d3",
+      "status": "qualified-c8c-role-free-short-ecological-exposure",
+      "passed": true,
+      "formal_seed_panel": [
+        15541,
+        15542,
+        15543,
+        15544,
+        15545,
+        15546
+      ],
+      "communication_benefit_or_selection_evaluated": false
+    },
+    "c8d": {
+      "target": "protocols/targets/subject_vm_communication_c8d_role_free_lineage_frequency_v1.json",
+      "target_registry_sha256": "597ac50f4fca32915efc9409c34a4bce618827672d364a725528d1e73e950573",
+      "status": "preregistered-user-local-long-horizon-role-free-lineage-frequency-audit",
+      "formal_result_available": false,
+      "formal_seed_panel": [
+        15551,
+        15552,
+        15553,
+        15554,
+        15555,
+        15556
+      ],
+      "horizon_ticks": 1920,
+      "branch_count": 12,
+      "formal_run_location": "user-local",
+      "smoke_seed": 15550,
+      "smoke_is_formal_evidence": false
+    }
+  },
+  "continuous_runtime_handshake_fix_required_and_implemented": true,
+  "role_free_selection_claim_authorized": false,
+  "natural_selection_claim_authorized": false,
+  "fitness_claim_authorized": false,
+  "de_novo_communication_origin_claim_authorized": false,
+  "language_claim_authorized": false,
+  "next_stage": "MAIN-EXP-C8D-user-local-role-free-lineage-frequency-audit",
+  "decision_sha256": "6485c77abf4a4924a0707884b15536c2ff4f51b73ffa546c4e18040dfb2240de"
+}
