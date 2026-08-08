@@ -761,7 +761,11 @@ class SubjectVMRuntime:
         )
         self._pending_thought_event_recall = (
             None
-            if recall_selection is None or recall_parent_weights is None
+            if (
+                self._pending_thought_tokens is None
+                or recall_selection is None
+                or recall_parent_weights is None
+            )
             else (recall_selection, recall_parent_weights)
         )
         return result
