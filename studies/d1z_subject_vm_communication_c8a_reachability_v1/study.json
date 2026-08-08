@@ -1,0 +1,9 @@
+{
+  "schema":"se-study-definition-v1",
+  "study_id":"d1z_subject_vm_communication_c8a_reachability_v1",
+  "title":"COMM-C8a clean-source communication reachability audit",
+  "status":"preregistered-short-audit",
+  "scientific_stage":"communication-c8a-reachability",
+  "integration_disposition":"hold-until-result",
+  "validation_profile":"integration"
+}

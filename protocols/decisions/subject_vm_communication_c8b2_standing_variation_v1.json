@@ -1,0 +1,35 @@
+{
+  "schema": "se-subject-vm-communication-c8b2-standing-variation-decision-v1",
+  "project_version": "0.193.0",
+  "passed": true,
+  "status": "qualified-c8b-role-free-standing-variation-substrate",
+  "integration_disposition": "promote",
+  "target_registry": "protocols/targets/subject_vm_communication_c8b2_standing_variation_v1.json",
+  "target_registry_sha256": "c4e0a7eb861bd94549e70580ee92dc75b94e29a2c47b2564f9c5b0736cc9beaf",
+  "study_sha256": "88c6005d4bd100f1d469bc9394eff243d58723738496dc7fdf9a521d1df13a2e",
+  "assessment_sha256": "3f27883c1f30eae30ef02a819260a316a591d3503c7d43e0bd4adc10eccb6a31",
+  "seed_panel": [
+    15521,
+    15522,
+    15523,
+    15524,
+    15525,
+    15526
+  ],
+  "qualified": {
+    "role_free_standing_variation_substrate": true,
+    "all_founders_same_bootstrap_rule": true,
+    "stable_id_rank_and_seed_only": true,
+    "all_input_output_carrier_target_coordinate_families_reachable": true,
+    "birth_inheritance_and_bounded_signal_target_mutation": true,
+    "physical_cost_contract_from_frozen_config": true
+  },
+  "historical_c8b_v1_failure_preserved": true,
+  "bootstrap_is_evolved_result": false,
+  "de_novo_origin_claim_authorized": false,
+  "ecological_selection_claim_authorized": false,
+  "language_claim_authorized": false,
+  "c8c_short_ecological_exposure_authorized": true,
+  "next_stage": "COMM-C8c short role-free birth/death ecological exposure qualification",
+  "decision_sha256": "1ebc60a8341c5e00355f22e3399b5f8174f8fa9eee033f463ee83d97ab56e94f"
+}

@@ -1,0 +1,45 @@
+{
+  "schema": "se-subject-vm-communication-c8a-reachability-target-v1",
+  "project_version": "0.193.0",
+  "status": "preregistered-clean-source-reachability-audit",
+  "seed_panel": [
+    15501,
+    15502,
+    15503,
+    15504,
+    15505,
+    15506
+  ],
+  "base_config": "configs/mvp_short_subject_vm_thought_event_t8_chain_dynamics.json",
+  "base_config_file_sha256": "1ff687d96bffedef865e6ab7d7f6ccad82929c20f8d224d8018befac7a21e95b",
+  "dependencies": {
+    "c7_decision": {
+      "path": "protocols/decisions/subject_vm_communication_target_c7_v1.json",
+      "file_sha256": "17cb8ea9c496746843d27d9a9ab27c1e3bc34dbf6bf8591500693def76508c48",
+      "identity_key": "decision_sha256",
+      "identity": "ea65b12e7768ed91eb9f05993fd876f7cd8865469ef6505ef1062d46ea4bd309"
+    }
+  },
+  "audit_contract": {
+    "bootstrap_added": false,
+    "sender_receiver_roles_assigned": false,
+    "one_inherited_birth_generation": true,
+    "clean_graph_expression_mutation_expected": false
+  },
+  "qualification_gates": {
+    "all_six_seeds_required": true,
+    "initial_expressed_nodes_zero": true,
+    "initial_signal_target_action_paths_zero": true,
+    "one_generation_signal_target_action_paths_remain_zero": true
+  },
+  "forbidden": {
+    "add_bootstrap_before_c8a_result": true,
+    "change_signal_or_target_mutation": true,
+    "communication_reward_or_value": true,
+    "resource_or_lineage_feedback": true,
+    "claim_evolved_communication": true,
+    "claim_language": true
+  },
+  "large_or_long_run_required": false,
+  "registry_sha256": "10c9214a4f80a6346321a229849d926c4f3f7cbedc6676705f0527466dd04c6f"
+}

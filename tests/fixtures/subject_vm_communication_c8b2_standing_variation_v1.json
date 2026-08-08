@@ -1,0 +1,138 @@
+{
+  "schema": "se-subject-vm-communication-c8b-standing-variation-assessment-v1",
+  "project_version": "0.193.0",
+  "passed": true,
+  "status": "qualified-c8b-role-free-standing-variation-substrate",
+  "target_registry_sha256": "c4e0a7eb861bd94549e70580ee92dc75b94e29a2c47b2564f9c5b0736cc9beaf",
+  "study_sha256": "88c6005d4bd100f1d469bc9394eff243d58723738496dc7fdf9a521d1df13a2e",
+  "seed_count": 6,
+  "per_seed": [
+    {
+      "seed": 15521,
+      "passed": true,
+      "gates": {
+        "all_founders_expressed": true,
+        "carrier_has_active_and_disabled_variation": true,
+        "target_has_active_and_disabled_variation": true,
+        "action_output_has_active_and_disabled_variation": true,
+        "signal_and_non_signal_inputs_present": true,
+        "all_action_ports_present": true,
+        "stable_id_permutation_invariant": true,
+        "projection_costs_match_active_paths": true,
+        "birth_inherits_expression": true,
+        "birth_mutations_bounded": true,
+        "all_births_accounted": true,
+        "no_roles_or_outcome": true
+      }
+    },
+    {
+      "seed": 15522,
+      "passed": true,
+      "gates": {
+        "all_founders_expressed": true,
+        "carrier_has_active_and_disabled_variation": true,
+        "target_has_active_and_disabled_variation": true,
+        "action_output_has_active_and_disabled_variation": true,
+        "signal_and_non_signal_inputs_present": true,
+        "all_action_ports_present": true,
+        "stable_id_permutation_invariant": true,
+        "projection_costs_match_active_paths": true,
+        "birth_inherits_expression": true,
+        "birth_mutations_bounded": true,
+        "all_births_accounted": true,
+        "no_roles_or_outcome": true
+      }
+    },
+    {
+      "seed": 15523,
+      "passed": true,
+      "gates": {
+        "all_founders_expressed": true,
+        "carrier_has_active_and_disabled_variation": true,
+        "target_has_active_and_disabled_variation": true,
+        "action_output_has_active_and_disabled_variation": true,
+        "signal_and_non_signal_inputs_present": true,
+        "all_action_ports_present": true,
+        "stable_id_permutation_invariant": true,
+        "projection_costs_match_active_paths": true,
+        "birth_inherits_expression": true,
+        "birth_mutations_bounded": true,
+        "all_births_accounted": true,
+        "no_roles_or_outcome": true
+      }
+    },
+    {
+      "seed": 15524,
+      "passed": true,
+      "gates": {
+        "all_founders_expressed": true,
+        "carrier_has_active_and_disabled_variation": true,
+        "target_has_active_and_disabled_variation": true,
+        "action_output_has_active_and_disabled_variation": true,
+        "signal_and_non_signal_inputs_present": true,
+        "all_action_ports_present": true,
+        "stable_id_permutation_invariant": true,
+        "projection_costs_match_active_paths": true,
+        "birth_inherits_expression": true,
+        "birth_mutations_bounded": true,
+        "all_births_accounted": true,
+        "no_roles_or_outcome": true
+      }
+    },
+    {
+      "seed": 15525,
+      "passed": true,
+      "gates": {
+        "all_founders_expressed": true,
+        "carrier_has_active_and_disabled_variation": true,
+        "target_has_active_and_disabled_variation": true,
+        "action_output_has_active_and_disabled_variation": true,
+        "signal_and_non_signal_inputs_present": true,
+        "all_action_ports_present": true,
+        "stable_id_permutation_invariant": true,
+        "projection_costs_match_active_paths": true,
+        "birth_inherits_expression": true,
+        "birth_mutations_bounded": true,
+        "all_births_accounted": true,
+        "no_roles_or_outcome": true
+      }
+    },
+    {
+      "seed": 15526,
+      "passed": true,
+      "gates": {
+        "all_founders_expressed": true,
+        "carrier_has_active_and_disabled_variation": true,
+        "target_has_active_and_disabled_variation": true,
+        "action_output_has_active_and_disabled_variation": true,
+        "signal_and_non_signal_inputs_present": true,
+        "all_action_ports_present": true,
+        "stable_id_permutation_invariant": true,
+        "projection_costs_match_active_paths": true,
+        "birth_inherits_expression": true,
+        "birth_mutations_bounded": true,
+        "all_births_accounted": true,
+        "no_roles_or_outcome": true
+      }
+    }
+  ],
+  "bootstrap_is_study_only": true,
+  "bootstrap_is_evolved_result": false,
+  "sender_receiver_roles_assigned": false,
+  "selection_from_standing_variation_claim_possible_after_ecological_test": true,
+  "de_novo_origin_of_communication_claim_authorized": false,
+  "authorized_claims": [
+    "a role-free, outcome-independent, bounded standing-variation substrate can make the existing Subject Graph input/output/carrier/target fields reachable for every founder"
+  ],
+  "forbidden_claims": [
+    "the standing-variation bootstrap is evolved communication",
+    "de novo origin of communication",
+    "ecological selection has occurred",
+    "communication fitness",
+    "language"
+  ],
+  "c8c_short_ecological_exposure_authorized": true,
+  "c8_long_ecological_selection_authorized": false,
+  "next_stage": "COMM-C8c short role-free ecological exposure qualification",
+  "assessment_sha256": "3f27883c1f30eae30ef02a819260a316a591d3503c7d43e0bd4adc10eccb6a31"
+}

@@ -1,0 +1,64 @@
+{
+  "schema": "se-subject-vm-communication-c8b-standing-variation-target-v1",
+  "project_version": "0.193.0",
+  "status": "preregistered-role-free-standing-variation-substrate",
+  "seed_panel": [
+    15511,
+    15512,
+    15513,
+    15514,
+    15515,
+    15516
+  ],
+  "base_config": "configs/mvp_short_subject_vm_thought_event_t8_chain_dynamics.json",
+  "base_config_file_sha256": "1ff687d96bffedef865e6ab7d7f6ccad82929c20f8d224d8018befac7a21e95b",
+  "dependencies": {
+    "c8a_decision": {
+      "path": "protocols/decisions/subject_vm_communication_c8a_reachability_v1.json",
+      "file_sha256": "aa8751ece18bbaed7ac35b83dcff766d39133542e6b2c4946726d955f4e14969",
+      "identity_key": "decision_sha256",
+      "identity": "56c3a4e8929d0753f55f82240f19680fcd463e10c58c429a1f1b3c9279654745"
+    },
+    "c7_decision": {
+      "path": "protocols/decisions/subject_vm_communication_target_c7_v1.json",
+      "file_sha256": "17cb8ea9c496746843d27d9a9ab27c1e3bc34dbf6bf8591500693def76508c48",
+      "identity_key": "decision_sha256",
+      "identity": "ea65b12e7768ed91eb9f05993fd876f7cd8865469ef6505ef1062d46ea4bd309"
+    }
+  },
+  "bootstrap_contract": {
+    "schema": "role-free-standing-variation-one-node-v1",
+    "founders": 64,
+    "node_index": 8,
+    "one_generic_expressed_node_per_founder": true,
+    "assignment_uses_stable_id_rank_and_seed_only": true,
+    "sender_receiver_roles_assigned": false,
+    "environment_state_used": false,
+    "outcome_used": false,
+    "lineage_feedback_used": false,
+    "input_ports_span_all_16_objective_ports": true,
+    "output_ports_span_8_actions_plus_disabled": true,
+    "signal_ports_span_3_carriers_plus_disabled": true,
+    "target_ports_span_4_candidate_slots_plus_disabled": true
+  },
+  "qualification_gates": {
+    "all_six_seeds_required": true,
+    "active_and_disabled_variation_required": true,
+    "stable_id_permutation_invariance_required": true,
+    "all_action_ports_present": true,
+    "birth_inheritance_required": true,
+    "signal_target_mutation_bounds_required": true,
+    "physical_projection_cost_reconstruction_required": true
+  },
+  "forbidden": {
+    "sender_receiver_roles": true,
+    "communication_reward_or_value": true,
+    "resource_or_lineage_feedback": true,
+    "claim_bootstrap_is_evolved": true,
+    "claim_de_novo_origin": true,
+    "claim_ecological_selection": true,
+    "claim_language": true
+  },
+  "large_or_long_run_required": false,
+  "registry_sha256": "c1bb38af79d971d5a4fa5be77d739da20657d0d722114f68e6139324c3027c54"
+}

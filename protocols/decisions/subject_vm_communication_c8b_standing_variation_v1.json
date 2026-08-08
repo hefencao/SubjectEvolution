@@ -1,0 +1,28 @@
+{
+  "schema": "se-subject-vm-communication-c8b-standing-variation-decision-v1",
+  "project_version": "0.193.0",
+  "passed": false,
+  "status": "c8b-standing-variation-substrate-not-qualified",
+  "target_registry": "protocols/targets/subject_vm_communication_c8b_standing_variation_v1.json",
+  "target_registry_sha256": "c1bb38af79d971d5a4fa5be77d739da20657d0d722114f68e6139324c3027c54",
+  "study_sha256": "17963cb44ffb04b235615524f1f96dc1643bf4bc22cf1a47c966670f49dd4429",
+  "assessment_sha256": "0861a5242d390b14e7845cb86b91471cc07eb07f44d54f1801b84eb215ea4029",
+  "failure_boundary": {
+    "role_assignment_or_outcome_contamination_detected": false,
+    "standing_variation_coverage_complete": false,
+    "cost_gate_specification_correct": false,
+    "cause": "The v1 deterministic rank formulas did not cycle target/output choices across all registered values in 64 founders, and the assessment incorrectly assumed one cost unit per carrier path although the frozen C3 carrier cost uses two."
+  },
+  "repair_authorized": {
+    "stage": "COMM-C8b2",
+    "disjoint_seed_panel": true,
+    "use_coprime_balanced_cycles": true,
+    "read_frozen_cost_units_from_config": true,
+    "change_physical_cost": false,
+    "use_ecological_outcome": false
+  },
+  "c8c_short_ecological_exposure_authorized": false,
+  "evolved_communication_claim_authorized": false,
+  "next_stage": "COMM-C8b2 corrected role-free standing-variation substrate qualification",
+  "decision_sha256": "51ff0090ccacd58cf4fc6e665f308223911de89a8443bc3508252da03ddd3dbc"
+}

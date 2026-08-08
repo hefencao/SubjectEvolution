@@ -1,0 +1,21 @@
+{
+  "schema": "se-subject-vm-communication-c8a-reachability-decision-v1",
+  "project_version": "0.193.0",
+  "target_registry": "protocols/targets/subject_vm_communication_c8a_reachability_v1.json",
+  "target_registry_sha256": "10c9214a4f80a6346321a229849d926c4f3f7cbedc6676705f0527466dd04c6f",
+  "study_sha256": "247aa2628e59b8fc951cd435523e76e465fe13f0d79eb4bb6e0c48abbebe293e",
+  "assessment_sha256": "d01c485ff01bf94af05d723dacc314e4ea8f8bc64be602173ed3251e77adb081",
+  "passed": true,
+  "status": "qualified-c8a-clean-source-communication-reachability-blocked",
+  "clean_source_can_reach_communication_structure": false,
+  "standing_variation_bootstrap_authorized": true,
+  "standing_variation_bootstrap_is_evolved_result": false,
+  "evolved_communication_ecological_selection_authorized": false,
+  "boundary": [
+    "Ordinary Subject VM initialization expresses no nodes.",
+    "Existing carrier/target birth mutations mutate only already-expressed nodes and cannot create a communication path from the empty graph.",
+    "C8a authorizes only a role-free standing-variation substrate study; it does not authorize a long ecological selection claim."
+  ],
+  "next_stage": "COMM-C8b role-free standing-variation substrate qualification",
+  "decision_sha256": "56c3a4e8929d0753f55f82240f19680fcd463e10c58c429a1f1b3c9279654745"
+}

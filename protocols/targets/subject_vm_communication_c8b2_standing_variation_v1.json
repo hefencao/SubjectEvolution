@@ -1,0 +1,73 @@
+{
+  "schema": "se-subject-vm-communication-c8b-standing-variation-target-v1",
+  "project_version": "0.193.0",
+  "status": "preregistered-corrected-role-free-standing-variation-substrate",
+  "seed_panel": [
+    15521,
+    15522,
+    15523,
+    15524,
+    15525,
+    15526
+  ],
+  "base_config": "configs/mvp_short_subject_vm_thought_event_t8_chain_dynamics.json",
+  "base_config_file_sha256": "1ff687d96bffedef865e6ab7d7f6ccad82929c20f8d224d8018befac7a21e95b",
+  "dependencies": {
+    "c8a_decision": {
+      "path": "protocols/decisions/subject_vm_communication_c8a_reachability_v1.json",
+      "file_sha256": "aa8751ece18bbaed7ac35b83dcff766d39133542e6b2c4946726d955f4e14969",
+      "identity_key": "decision_sha256",
+      "identity": "56c3a4e8929d0753f55f82240f19680fcd463e10c58c429a1f1b3c9279654745"
+    },
+    "c8b_v1_decision": {
+      "path": "protocols/decisions/subject_vm_communication_c8b_standing_variation_v1.json",
+      "file_sha256": "3f910b24c9363b53bd054da61f1a80a17fe2b88694a65a46a0e1c3e97321d9b4",
+      "identity_key": "decision_sha256",
+      "identity": "51ff0090ccacd58cf4fc6e665f308223911de89a8443bc3508252da03ddd3dbc"
+    },
+    "c7_decision": {
+      "path": "protocols/decisions/subject_vm_communication_target_c7_v1.json",
+      "file_sha256": "17cb8ea9c496746843d27d9a9ab27c1e3bc34dbf6bf8591500693def76508c48",
+      "identity_key": "decision_sha256",
+      "identity": "ea65b12e7768ed91eb9f05993fd876f7cd8865469ef6505ef1062d46ea4bd309"
+    }
+  },
+  "bootstrap_contract": {
+    "schema": "role-free-standing-variation-one-node-v2",
+    "founders": 64,
+    "node_index": 8,
+    "one_generic_expressed_node_per_founder": true,
+    "assignment_uses_stable_id_rank_and_seed_only": true,
+    "coprime_balanced_cycles": true,
+    "sender_receiver_roles_assigned": false,
+    "environment_state_used": false,
+    "outcome_used": false,
+    "lineage_feedback_used": false,
+    "input_ports_span_all_16_objective_ports": true,
+    "output_ports_span_8_actions_plus_disabled": true,
+    "signal_ports_span_3_carriers_plus_disabled": true,
+    "target_ports_span_4_candidate_slots_plus_disabled": true,
+    "physical_cost_contract_changed": false
+  },
+  "qualification_gates": {
+    "all_six_seeds_required": true,
+    "active_and_disabled_variation_required": true,
+    "stable_id_permutation_invariance_required": true,
+    "all_action_ports_present": true,
+    "birth_inheritance_required": true,
+    "signal_target_mutation_bounds_required": true,
+    "physical_projection_cost_reconstruction_from_frozen_config_required": true
+  },
+  "forbidden": {
+    "reuse_c8b_v1_seed": true,
+    "sender_receiver_roles": true,
+    "communication_reward_or_value": true,
+    "resource_or_lineage_feedback": true,
+    "claim_bootstrap_is_evolved": true,
+    "claim_de_novo_origin": true,
+    "claim_ecological_selection": true,
+    "claim_language": true
+  },
+  "large_or_long_run_required": false,
+  "registry_sha256": "c4e0a7eb861bd94549e70580ee92dc75b94e29a2c47b2564f9c5b0736cc9beaf"
+}

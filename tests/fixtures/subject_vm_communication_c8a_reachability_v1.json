@@ -1,0 +1,74 @@
+{
+  "schema": "se-subject-vm-communication-c8a-reachability-assessment-v1",
+  "project_version": "0.193.0",
+  "passed": true,
+  "status": "qualified-c8a-clean-source-communication-reachability-blocked",
+  "target_registry_sha256": "10c9214a4f80a6346321a229849d926c4f3f7cbedc6676705f0527466dd04c6f",
+  "study_sha256": "247aa2628e59b8fc951cd435523e76e465fe13f0d79eb4bb6e0c48abbebe293e",
+  "seed_count": 6,
+  "per_seed": [
+    {
+      "seed": 15501,
+      "initial_graph_empty": true,
+      "initial_signal_path_absent": true,
+      "initial_target_path_absent": true,
+      "initial_action_output_path_absent": true,
+      "birth_mutation_cannot_create_from_empty": true
+    },
+    {
+      "seed": 15502,
+      "initial_graph_empty": true,
+      "initial_signal_path_absent": true,
+      "initial_target_path_absent": true,
+      "initial_action_output_path_absent": true,
+      "birth_mutation_cannot_create_from_empty": true
+    },
+    {
+      "seed": 15503,
+      "initial_graph_empty": true,
+      "initial_signal_path_absent": true,
+      "initial_target_path_absent": true,
+      "initial_action_output_path_absent": true,
+      "birth_mutation_cannot_create_from_empty": true
+    },
+    {
+      "seed": 15504,
+      "initial_graph_empty": true,
+      "initial_signal_path_absent": true,
+      "initial_target_path_absent": true,
+      "initial_action_output_path_absent": true,
+      "birth_mutation_cannot_create_from_empty": true
+    },
+    {
+      "seed": 15505,
+      "initial_graph_empty": true,
+      "initial_signal_path_absent": true,
+      "initial_target_path_absent": true,
+      "initial_action_output_path_absent": true,
+      "birth_mutation_cannot_create_from_empty": true
+    },
+    {
+      "seed": 15506,
+      "initial_graph_empty": true,
+      "initial_signal_path_absent": true,
+      "initial_target_path_absent": true,
+      "initial_action_output_path_absent": true,
+      "birth_mutation_cannot_create_from_empty": true
+    }
+  ],
+  "clean_source_can_reach_communication_structure": false,
+  "cause": "Subject VM initialize_rows starts with node_expressed=false. Existing signal/target birth mutations require an already expressed node and therefore cannot create carrier/target/action paths from the clean empty graph.",
+  "authorized_claims": [
+    "the current clean Subject VM source is structurally unable to generate C6/C7 communication projection paths de novo through the already-qualified signal/target birth mutation rules"
+  ],
+  "forbidden_claims": [
+    "communication is evolutionarily impossible in general",
+    "a standing-variation bootstrap is itself evolved communication",
+    "role-free ecological selection is already qualified",
+    "language or fitness"
+  ],
+  "c8b_standing_variation_substrate_authorized": true,
+  "c8_long_ecological_selection_authorized": false,
+  "next_stage": "COMM-C8b role-free standing-variation substrate qualification",
+  "assessment_sha256": "d01c485ff01bf94af05d723dacc314e4ea8f8bc64be602173ed3251e77adb081"
+}

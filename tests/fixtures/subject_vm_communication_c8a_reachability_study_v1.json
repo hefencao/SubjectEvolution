@@ -1,0 +1,276 @@
+{
+  "schema": "se-subject-vm-communication-c8a-reachability-study-v1",
+  "project_version": "0.193.0",
+  "target_registry_sha256": "10c9214a4f80a6346321a229849d926c4f3f7cbedc6676705f0527466dd04c6f",
+  "parameters": {
+    "seeds": [
+      15501,
+      15502,
+      15503,
+      15504,
+      15505,
+      15506
+    ],
+    "parents": 16
+  },
+  "records": [
+    {
+      "seed": 15501,
+      "initial": {
+        "expressed_nodes": 0,
+        "signal_paths": 0,
+        "target_paths": 0,
+        "action_output_paths": 0
+      },
+      "initial_carrier_active_paths": 0,
+      "initial_carrier_nonzero_rows": 0,
+      "initial_target_active_paths": 0,
+      "initial_target_selected_slot_zero_fraction": 1.0,
+      "after_one_inherited_birth_generation": {
+        "expressed_nodes": 0,
+        "signal_paths": 0,
+        "target_paths": 0,
+        "action_output_paths": 0
+      },
+      "signal_projection_accounting": {
+        "projection_calls": 1,
+        "projected_rows": 16,
+        "active_path_units": 0,
+        "counted_cost_units": 0,
+        "physical_energy": 0.0,
+        "inherited_births": 16,
+        "mutated_births": 0,
+        "port_mutations": 0,
+        "gate_mutations": 0
+      },
+      "signal_target_projection_accounting": {
+        "projection_calls": 1,
+        "projected_rows": 16,
+        "active_path_units": 0,
+        "counted_cost_units": 0,
+        "physical_energy": 0.0,
+        "inherited_births": 16,
+        "mutated_births": 0,
+        "port_mutations": 0,
+        "gate_mutations": 0
+      },
+      "clean_graph_expression_mutation_exists": false
+    },
+    {
+      "seed": 15502,
+      "initial": {
+        "expressed_nodes": 0,
+        "signal_paths": 0,
+        "target_paths": 0,
+        "action_output_paths": 0
+      },
+      "initial_carrier_active_paths": 0,
+      "initial_carrier_nonzero_rows": 0,
+      "initial_target_active_paths": 0,
+      "initial_target_selected_slot_zero_fraction": 1.0,
+      "after_one_inherited_birth_generation": {
+        "expressed_nodes": 0,
+        "signal_paths": 0,
+        "target_paths": 0,
+        "action_output_paths": 0
+      },
+      "signal_projection_accounting": {
+        "projection_calls": 1,
+        "projected_rows": 16,
+        "active_path_units": 0,
+        "counted_cost_units": 0,
+        "physical_energy": 0.0,
+        "inherited_births": 16,
+        "mutated_births": 0,
+        "port_mutations": 0,
+        "gate_mutations": 0
+      },
+      "signal_target_projection_accounting": {
+        "projection_calls": 1,
+        "projected_rows": 16,
+        "active_path_units": 0,
+        "counted_cost_units": 0,
+        "physical_energy": 0.0,
+        "inherited_births": 16,
+        "mutated_births": 0,
+        "port_mutations": 0,
+        "gate_mutations": 0
+      },
+      "clean_graph_expression_mutation_exists": false
+    },
+    {
+      "seed": 15503,
+      "initial": {
+        "expressed_nodes": 0,
+        "signal_paths": 0,
+        "target_paths": 0,
+        "action_output_paths": 0
+      },
+      "initial_carrier_active_paths": 0,
+      "initial_carrier_nonzero_rows": 0,
+      "initial_target_active_paths": 0,
+      "initial_target_selected_slot_zero_fraction": 1.0,
+      "after_one_inherited_birth_generation": {
+        "expressed_nodes": 0,
+        "signal_paths": 0,
+        "target_paths": 0,
+        "action_output_paths": 0
+      },
+      "signal_projection_accounting": {
+        "projection_calls": 1,
+        "projected_rows": 16,
+        "active_path_units": 0,
+        "counted_cost_units": 0,
+        "physical_energy": 0.0,
+        "inherited_births": 16,
+        "mutated_births": 0,
+        "port_mutations": 0,
+        "gate_mutations": 0
+      },
+      "signal_target_projection_accounting": {
+        "projection_calls": 1,
+        "projected_rows": 16,
+        "active_path_units": 0,
+        "counted_cost_units": 0,
+        "physical_energy": 0.0,
+        "inherited_births": 16,
+        "mutated_births": 0,
+        "port_mutations": 0,
+        "gate_mutations": 0
+      },
+      "clean_graph_expression_mutation_exists": false
+    },
+    {
+      "seed": 15504,
+      "initial": {
+        "expressed_nodes": 0,
+        "signal_paths": 0,
+        "target_paths": 0,
+        "action_output_paths": 0
+      },
+      "initial_carrier_active_paths": 0,
+      "initial_carrier_nonzero_rows": 0,
+      "initial_target_active_paths": 0,
+      "initial_target_selected_slot_zero_fraction": 1.0,
+      "after_one_inherited_birth_generation": {
+        "expressed_nodes": 0,
+        "signal_paths": 0,
+        "target_paths": 0,
+        "action_output_paths": 0
+      },
+      "signal_projection_accounting": {
+        "projection_calls": 1,
+        "projected_rows": 16,
+        "active_path_units": 0,
+        "counted_cost_units": 0,
+        "physical_energy": 0.0,
+        "inherited_births": 16,
+        "mutated_births": 0,
+        "port_mutations": 0,
+        "gate_mutations": 0
+      },
+      "signal_target_projection_accounting": {
+        "projection_calls": 1,
+        "projected_rows": 16,
+        "active_path_units": 0,
+        "counted_cost_units": 0,
+        "physical_energy": 0.0,
+        "inherited_births": 16,
+        "mutated_births": 0,
+        "port_mutations": 0,
+        "gate_mutations": 0
+      },
+      "clean_graph_expression_mutation_exists": false
+    },
+    {
+      "seed": 15505,
+      "initial": {
+        "expressed_nodes": 0,
+        "signal_paths": 0,
+        "target_paths": 0,
+        "action_output_paths": 0
+      },
+      "initial_carrier_active_paths": 0,
+      "initial_carrier_nonzero_rows": 0,
+      "initial_target_active_paths": 0,
+      "initial_target_selected_slot_zero_fraction": 1.0,
+      "after_one_inherited_birth_generation": {
+        "expressed_nodes": 0,
+        "signal_paths": 0,
+        "target_paths": 0,
+        "action_output_paths": 0
+      },
+      "signal_projection_accounting": {
+        "projection_calls": 1,
+        "projected_rows": 16,
+        "active_path_units": 0,
+        "counted_cost_units": 0,
+        "physical_energy": 0.0,
+        "inherited_births": 16,
+        "mutated_births": 0,
+        "port_mutations": 0,
+        "gate_mutations": 0
+      },
+      "signal_target_projection_accounting": {
+        "projection_calls": 1,
+        "projected_rows": 16,
+        "active_path_units": 0,
+        "counted_cost_units": 0,
+        "physical_energy": 0.0,
+        "inherited_births": 16,
+        "mutated_births": 0,
+        "port_mutations": 0,
+        "gate_mutations": 0
+      },
+      "clean_graph_expression_mutation_exists": false
+    },
+    {
+      "seed": 15506,
+      "initial": {
+        "expressed_nodes": 0,
+        "signal_paths": 0,
+        "target_paths": 0,
+        "action_output_paths": 0
+      },
+      "initial_carrier_active_paths": 0,
+      "initial_carrier_nonzero_rows": 0,
+      "initial_target_active_paths": 0,
+      "initial_target_selected_slot_zero_fraction": 1.0,
+      "after_one_inherited_birth_generation": {
+        "expressed_nodes": 0,
+        "signal_paths": 0,
+        "target_paths": 0,
+        "action_output_paths": 0
+      },
+      "signal_projection_accounting": {
+        "projection_calls": 1,
+        "projected_rows": 16,
+        "active_path_units": 0,
+        "counted_cost_units": 0,
+        "physical_energy": 0.0,
+        "inherited_births": 16,
+        "mutated_births": 0,
+        "port_mutations": 0,
+        "gate_mutations": 0
+      },
+      "signal_target_projection_accounting": {
+        "projection_calls": 1,
+        "projected_rows": 16,
+        "active_path_units": 0,
+        "counted_cost_units": 0,
+        "physical_energy": 0.0,
+        "inherited_births": 16,
+        "mutated_births": 0,
+        "port_mutations": 0,
+        "gate_mutations": 0
+      },
+      "clean_graph_expression_mutation_exists": false
+    }
+  ],
+  "bootstrap_added": false,
+  "sender_receiver_roles_assigned": false,
+  "communication_reward_or_value_added": false,
+  "resource_or_lineage_feedback_added": false,
+  "c8_ecological_selection_run": false,
+  "study_sha256": "247aa2628e59b8fc951cd435523e76e465fe13f0d79eb4bb6e0c48abbebe293e"
+}
