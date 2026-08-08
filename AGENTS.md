@@ -57,15 +57,14 @@
 
 Git 工件职责必须区分：
 
-- 完整项目 handoff archive 可以包含 `.git`，用于直接继续当前正式 main 和仍需保留的本地分支；release source archive 仍可按发布需要排除 `.git`，二者不得混称。
+- 完整项目 handoff archive 可以包含 `.git`，用于直接继续当前正式 main 和仍需保留的本地分支。
 - **线性 exploration/promotion 历史的默认跨机器恢复协议是 `Exact Patch Replay v1`**：每个 commit 使用 `git format-patch -k --binary --full-index`，manifest 绑定 baseline、原 commit/tree、author/committer 时间与 patch SHA；恢复脚本使用正常的 `git switch -c`、`git am -k --3way` 和 `git merge --ff-only`，每步必须重建出原 commit SHA，否则在 main 移动前失败。
-- `git bundle`、portable exploration snapshot 与旧 `promotion handoff v2` 只保留为 merge topology/历史归档和旧工件兼容，不再作为线性历史的默认 restore。禁止用 `git update-ref` 或 synthetic reflog 冒充正常 branch replay。
 - Exact Patch Replay 必须验证 `git log <branch>`、`git reflog <branch>` 与 `git reflog main`；branch commit 的 reflog 必须来自正常 `git am`，不能只验证 ref 指向。
 - replay 中途失败时不得删除已经生成的 branch。若 branch 是目标历史的精确前缀且每个已有 commit 都有正常 `am:` reflog，则下次从下一 patch 继续；若旧工具留下“正确 HEAD 但无 commit replay reflog”的 ref-only branch，必须先**改名保留**为 `*.legacy-ref-only-<sha>`，再用原分支名正常 replay，禁止删除后重建来掩盖历史。
 - **分支删除硬规则**：自动化或代理只允许删除“相对其基线恰好一个提交，且该同一 commit 已经是 `main` 祖先”的分支。多提交分支、未合并分支、HOLD/ARCHIVE 分支、以及仅被不同 SHA 的 promotion 重新实现过的 exploration 分支一律不得删除。Exact Patch Replay 默认不自动删除任何分支。
 - promotion manifest 必须明确列出每个 promotion commit，以及按 exact tree 对应的 exploration commit。被正式接受的 design/preregister 提交也必须出现在 promotion 序列中，不能留给操作员逐分支猜测是否需要 merge。
 - 含 merge commit 的历史不能由 Exact Patch Replay v1 伪装成线性历史；必须保留 Git bundle/snapshot 做归档，并在 promotion 上清理/重做为可审查的线性接受序列，或升级未来明确支持 merge topology 的 replay 协议。
-- **日常增量交付硬规则**：凡本轮使 `main` 前进或需要操作员同步源码，必须在完整灾难恢复包之外提供独立 Exact Patch Replay patchset（逐提交 patches + `REPLAY_MANIFEST.json` + 自包含 `replay.py`/`replay.sh`），并在最终回复给出基于既有本地仓库的 `--dry-run`、正式 apply/replay、结果 verify 具体命令。不得把“删除整个项目再解压完整包”作为正常升级流程；完整包只用于新环境、仓库损坏或操作员主动选择的灾难恢复。
+- **日常增量交付硬规则**：凡本轮使 `main` 前进或需要操作员同步源码，必须在完整灾难恢复包之外提供独立 Exact Patch Replay patchset（逐提交 patches + `REPLAY_MANIFEST.json` + 自包含 `replay.py`/`replay.sh`），并在最终回复给出基于既有本地仓库的 `--dry-run`、正式 apply/replay、结果 verify 具体命令。完整包只用于新环境、仓库损坏或操作员主动选择的灾难恢复。
 
 portable handoff 必须来自干净、具名的 Git 分支，并验证 baseline 是 HEAD 祖先；未提交工作树不得仅靠 manifest 中的 HEAD 冒充已封缄状态。
 
@@ -82,7 +81,7 @@ portable handoff 必须来自干净、具名的 Git 分支，并验证 baseline 
 | `[DOC-GOV]` | `docs/` |
 | `[RELEASE]` | `release/` |
 
-交付补丁时不得只写裸文件名。补丁目录由 `se-workspace` 管理，不归 `se-study` 管理。包含该命令的版本应使用：
+交付补丁时不得只写裸文件名。补丁目录由 `se-workspace` 管理。包含该命令的版本应使用：
 
 ```bash
 git apply --index "$(se-workspace path patch)/<actual-patch-name>"
@@ -163,7 +162,6 @@ se-workspace exploration-record \
 - 环境多元性不等于资源种类数量。环境构建必须同时考虑同一资源在空间、时间、尺度、迁移、局部可达性以及与 terrain、signal、hazard 等物理层的分布差异。四个通道或一次期末快照本身不构成多元证据。
 - 禁止根据 alive、谱系比例、单一资源库存或单一采集通道的结果，闭环调高/调低某一种资源来“保护多元性”。环境机制必须保持 entity/lineage/group feedback-free；需要改变供给时，应另立 `[EVOLVE-ENV]` 机制合同并同时检查跨资源与时空影响，不得把目标谱系比例写入环境。
 - 审计工具的职责是验证已建机制的身份、守恒、成本、消融和阶段门，不能成为无限追加审计轮次的理由。若审计未改变活动问题且机制仍缺失，应停止审计并返回能力或环境构建。
-- 长程思维链有效性实验必须依次通过 `P1 content→policy`、`P2 multi-step delayed chain→action`、`P3 temporal-contingency environment` 与 `P4 ecological integration/source-health`。任一门缺失时不得以增加 tick、seed 或环境难度替代前置实现。Communication interface / SignalEvent mapping 是之后的正交因子，不得用通信结果替代内部链主效应。
 - 大规模长 tick 正式面板可以交由操作员本地运行，但交付前必须具备冻结 registry、独立 shard 身份、正式 checkpoint 续跑、canonical status/assemble、离线 assessment 与轻量结果回收包。当前环境中的部分分支、空日志或未封缄目录不得称为正式结果，也不得因本地运行便利而放宽科学门。
 
 ## 8. 中文权威与术语规则

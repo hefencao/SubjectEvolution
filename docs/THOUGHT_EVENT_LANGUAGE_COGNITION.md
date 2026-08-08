@@ -562,6 +562,12 @@ T25 不增加 ThoughtEvent、recall path、action-logit route 或语言机制。
 
 ## 8. 长 tick 思维链有效性实验的前置门
 
+### 8.1 思维链专属科学资格顺序
+
+长程思维链有效性实验必须依次通过 `P1 content→policy`、`P2 multi-step delayed chain→action`、`P3 temporal-contingency environment` 与 `P4 ecological integration/source-health`。任一门缺失时不得用增加 tick、seed 或环境难度替代前置实现。`Communication interface / SignalEvent mapping` 是与内部思维链主效应正交的后续因子，不得以通信结果替代 P1～P4 的内部链资格。
+
+这是 ThoughtEvent/思维链专属科学协议，而不是仓库所有任务都必须加载的通用代理规则。迁移到本文件只改变治理归属，不改变既有 P1～P4、1920-tick 长程有效性和独立 256-founder 复现的冻结身份、资格结论或解释边界。
+
 单步 action prerequisite 已证明 retained ThoughtEvent 内容可以通过普通图 action-output port 改变真实 policy，并已具备切断、跨主体确定性打乱、零内容等成本和无思维无成本控制。该结果不能自动推广到多步 chain 或生态有效性。
 
 正式长 tick 实验必须先完成：4～8 tick 无当前 cue 的 delayed chain-to-action；reactive/delayed 成对的 temporal-contingency environment；ordinary entity memory 与 retained node state 旁路消融；shared-checkpoint、等成本与无思维零成本验证。

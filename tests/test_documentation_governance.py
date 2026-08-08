@@ -252,7 +252,7 @@ def test_daily_main_updates_require_standalone_checked_patch_replay_delivery() -
     governance = (ROOT / "docs" / "PROJECT_GOVERNANCE.md").read_text(encoding="utf-8")
     workflow = (ROOT / "docs" / "WORKFLOW_PROFILES.md").read_text(encoding="utf-8")
     assert "日常增量交付硬规则" in agents
-    assert "不得把“删除整个项目再解压完整包”作为正常升级流程" in agents
+    assert "完整包只用于新环境、仓库损坏或操作员主动选择的灾难恢复" in agents
     assert "独立增量工件" in governance
     assert "dry-run/apply/verify" in governance
     assert "完整项目 ZIP" in governance and "灾难恢复" in governance
