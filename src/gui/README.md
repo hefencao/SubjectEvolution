@@ -13,14 +13,8 @@
 或 auto 后直接启动 Python 仿真，并连接到它创建的共享帧流。结果保存在
 `runs/gui_<配置名>_<时间戳>/`。不再需要先在另一个终端启动 CLI。
 
-若只想查看已经运行的共享帧流，请使用 `--stream`：
-
-```bash
-./build/eco_game_runtime --stream ../eco_live.bin
-```
-
-可用 `--project-root <路径>`、`--config-dir <路径>` 或 `--python <可执行文件>`
-覆盖默认的项目、配置和 Python 解释器位置。
+若只想查看已经运行的共享帧流，或需要覆盖项目、配置、Python 解释器路径，
+使用方式统一维护在 `src/gui/LOCAL_RUN_COMMANDS.md`，本 README 不重复可执行命令。
 
 ## 目录
 
@@ -70,11 +64,7 @@ eco_game_runtime/
 
 ## Python 接入
 
-安装 Python 依赖：
-
-```bash
-python -m pip install numpy
-```
+Python 接入所需依赖与安装命令统一维护在 `src/gui/LOCAL_RUN_COMMANDS.md`。
 
 把 `python/eco_shm_bridge.py` 复制到 `subject_evolution.py` 同级目录。
 
@@ -119,22 +109,7 @@ GPU 模式下只下载渲染所需的资源场和危险场，不调用完整 `sy
 - C++20 编译器
 - Git 或可访问 GitHub 的网络环境（未安装 raylib 时由 CMake 固定获取 raylib 5.5）
 
-```bash
-cmake -S . -B build -DCMAKE_BUILD_TYPE=Release
-cmake --build build --config Release
-```
-
-运行：
-
-```bash
-./build/eco_game_runtime ../eco_live.bin
-```
-
-Windows：
-
-```powershell
-.\build\Release\eco_game_runtime.exe ..\eco_live.bin
-```
+构建、运行以及 Windows 对应命令统一维护在 `src/gui/LOCAL_RUN_COMMANDS.md`。
 
 ## 操作
 
