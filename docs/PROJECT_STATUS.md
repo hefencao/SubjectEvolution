@@ -5,7 +5,7 @@
 - 进度类型：**`[EVOLVE-ENV]` ENV-01 v6 composable abiotic fields**
 - Git 标题：**`[EVOLVE-ENV] environment: add composable spatiotemporal abiotic fields`**
 - 集成处置：**`PROMOTE`**（独立于 C8e 结果的既定 ENV-01 建设：统一 traveling-wave / moving-province grammar 已扩展到 terrain、signal openness、hazard；默认 inert，禁止 entity/lineage/group/outcome feedback；因扩展 config/checkpoint 可表达边界按 FULL 验证）
-- 验证等级：**`INTEGRATION`**；不运行新的大规模长tick面板
+- 验证等级：**`FULL`**；不运行新的大规模长tick面板
 - 当前边界：**C8d 原 panel 与独立复制均确认 transport-mediated founder-lineage demographic response；C8e 的 8/8 source 操纵/健康有效，但预注册 equal-weight communication-capacity 方向性门仅 final 4/8、repeated 4/8，为正式 `DONE-NOT-QUALIFIED`。因此不授权 `natural selection favored communication`、general fitness、de-novo communication 或 language，也不得按 C8e 结果挑轴/方向/阈值/seed/horizon。communication selection 链停止，返回独立主体/环境机制建设。**
 ## 类型化任务进度树
 ```text
