@@ -1,0 +1,142 @@
+{
+  "schema": "se-subject-vm-communication-c8c-short-ecological-exposure-assessment-v1",
+  "project_version": "0.193.0",
+  "passed": true,
+  "status": "qualified-c8c-role-free-short-ecological-exposure",
+  "target_registry_sha256": "e2114d390f82e66b5ad7db1c47e57fa0fc4608c96a2d7e856ed17486c3ffc164",
+  "study_sha256": "8a75b720e3dec10c7811a9f358d0f7ffe7afd005ab25a6cf5ac9eb85d22595e0",
+  "seed_count": 6,
+  "passed_seed_count": 6,
+  "per_seed": [
+    {
+      "seed": 15541,
+      "passed": true,
+      "gates": {
+        "final_alive_minimum": true,
+        "natural_signal_actions_exposed": true,
+        "direct_events_received": true,
+        "signal_projection_used": true,
+        "target_projection_used": true,
+        "births_observed": true,
+        "signal_birth_inheritance_accounted": true,
+        "target_birth_inheritance_accounted": true,
+        "all_final_alive_retain_expressed_bootstrap_node": true,
+        "positive_signal_projection_physical_energy": true,
+        "positive_target_projection_physical_energy": true,
+        "ecological_transport_noise_frozen": true,
+        "role_and_reward_free": true
+      }
+    },
+    {
+      "seed": 15542,
+      "passed": true,
+      "gates": {
+        "final_alive_minimum": true,
+        "natural_signal_actions_exposed": true,
+        "direct_events_received": true,
+        "signal_projection_used": true,
+        "target_projection_used": true,
+        "births_observed": true,
+        "signal_birth_inheritance_accounted": true,
+        "target_birth_inheritance_accounted": true,
+        "all_final_alive_retain_expressed_bootstrap_node": true,
+        "positive_signal_projection_physical_energy": true,
+        "positive_target_projection_physical_energy": true,
+        "ecological_transport_noise_frozen": true,
+        "role_and_reward_free": true
+      }
+    },
+    {
+      "seed": 15543,
+      "passed": true,
+      "gates": {
+        "final_alive_minimum": true,
+        "natural_signal_actions_exposed": true,
+        "direct_events_received": true,
+        "signal_projection_used": true,
+        "target_projection_used": true,
+        "births_observed": true,
+        "signal_birth_inheritance_accounted": true,
+        "target_birth_inheritance_accounted": true,
+        "all_final_alive_retain_expressed_bootstrap_node": true,
+        "positive_signal_projection_physical_energy": true,
+        "positive_target_projection_physical_energy": true,
+        "ecological_transport_noise_frozen": true,
+        "role_and_reward_free": true
+      }
+    },
+    {
+      "seed": 15544,
+      "passed": true,
+      "gates": {
+        "final_alive_minimum": true,
+        "natural_signal_actions_exposed": true,
+        "direct_events_received": true,
+        "signal_projection_used": true,
+        "target_projection_used": true,
+        "births_observed": true,
+        "signal_birth_inheritance_accounted": true,
+        "target_birth_inheritance_accounted": true,
+        "all_final_alive_retain_expressed_bootstrap_node": true,
+        "positive_signal_projection_physical_energy": true,
+        "positive_target_projection_physical_energy": true,
+        "ecological_transport_noise_frozen": true,
+        "role_and_reward_free": true
+      }
+    },
+    {
+      "seed": 15545,
+      "passed": true,
+      "gates": {
+        "final_alive_minimum": true,
+        "natural_signal_actions_exposed": true,
+        "direct_events_received": true,
+        "signal_projection_used": true,
+        "target_projection_used": true,
+        "births_observed": true,
+        "signal_birth_inheritance_accounted": true,
+        "target_birth_inheritance_accounted": true,
+        "all_final_alive_retain_expressed_bootstrap_node": true,
+        "positive_signal_projection_physical_energy": true,
+        "positive_target_projection_physical_energy": true,
+        "ecological_transport_noise_frozen": true,
+        "role_and_reward_free": true
+      }
+    },
+    {
+      "seed": 15546,
+      "passed": true,
+      "gates": {
+        "final_alive_minimum": true,
+        "natural_signal_actions_exposed": true,
+        "direct_events_received": true,
+        "signal_projection_used": true,
+        "target_projection_used": true,
+        "births_observed": true,
+        "signal_birth_inheritance_accounted": true,
+        "target_birth_inheritance_accounted": true,
+        "all_final_alive_retain_expressed_bootstrap_node": true,
+        "positive_signal_projection_physical_energy": true,
+        "positive_target_projection_physical_energy": true,
+        "ecological_transport_noise_frozen": true,
+        "role_and_reward_free": true
+      }
+    }
+  ],
+  "authorized_claims": [
+    "C8b2 role-free standing variation is exercised by naturally sampled SIGNAL actions in a real birth/death turnover world",
+    "direct role-neutral messages are physically received under the frozen ecological transport noise and projection costs",
+    "the standing-variation Subject Graph substrate survives ordinary births through the existing inheritance path"
+  ],
+  "forbidden_claims": [
+    "communication is beneficial or selected",
+    "communication evolved de novo from an empty Subject Graph",
+    "language evolved",
+    "sender/receiver roles emerged",
+    "C8d long-horizon selection has been run"
+  ],
+  "c8d_long_role_free_selection_preregistration_authorized": true,
+  "c8d_formal_result_available": false,
+  "next_stage": "COMM-C8d preregister role-free long-horizon ecological selection panel for user-local execution",
+  "assessment_sha256": "96920fd1ee480ff7c09024145159e6719dd945b54b1816d9dd98e70727a215d6"
+}

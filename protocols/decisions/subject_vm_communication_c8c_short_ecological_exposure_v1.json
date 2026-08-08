@@ -1,0 +1,34 @@
+{
+  "schema": "se-subject-vm-communication-c8c-short-ecological-exposure-decision-v1",
+  "project_version": "0.193.0",
+  "passed": true,
+  "status": "qualified-c8c-role-free-short-ecological-exposure",
+  "integration_disposition": "promote",
+  "target_registry": "protocols/targets/subject_vm_communication_c8c_short_ecological_exposure_v1.json",
+  "target_registry_sha256": "e2114d390f82e66b5ad7db1c47e57fa0fc4608c96a2d7e856ed17486c3ffc164",
+  "study_sha256": "8a75b720e3dec10c7811a9f358d0f7ffe7afd005ab25a6cf5ac9eb85d22595e0",
+  "assessment_sha256": "96920fd1ee480ff7c09024145159e6719dd945b54b1816d9dd98e70727a215d6",
+  "seed_panel": [
+    15541,
+    15542,
+    15543,
+    15544,
+    15545,
+    15546
+  ],
+  "qualified": {
+    "role_free_short_birth_death_exposure": true,
+    "natural_signal_actions_observed_all_seeds": true,
+    "direct_events_received_under_ecological_transport_noise_all_seeds": true,
+    "signal_and_target_projection_costs_settled_all_seeds": true,
+    "ordinary_birth_inheritance_observed_all_seeds": true
+  },
+  "prototype_seed_15531_formal_evidence": false,
+  "communication_benefit_or_selection_claim_authorized": false,
+  "de_novo_origin_claim_authorized": false,
+  "language_claim_authorized": false,
+  "c8d_preregistration_authorized": true,
+  "c8d_formal_result_available": false,
+  "next_stage": "COMM-C8d preregister long-horizon role-free standing-variation selection audit for user-local execution",
+  "decision_sha256": "d393d68e0b8135426c5453d707754a6e687fb505b27a97e73744c1076895f2d3"
+}
