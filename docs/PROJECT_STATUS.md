@@ -2,11 +2,11 @@
 版本：**0.193.0**
 ## 当前迭代身份
 - 当前 main 版本：**`0.193.0`**
-- 进度类型：**`[MAIN-EXP]` COMM-C8d independent new-source replication qualified / C8e directional selection qualification next**
-- Git 标题：**`[MAIN-EXP] communication: qualify independent C8d replication and preregister directional selection audit`**
-- 集成处置：**`PROMOTE`**（独立 `16001～16006` user-local 12×1920 canonical result 已由当前代码精确重放；无方向 lineage-TV 仍不足以授权 natural-selection 措辞，下一步需全新 source 的方向性选择预注册）
+- 进度类型：**`[MAIN-EXP]` COMM-C8d independent replication qualified / C8e directional communication-capacity selection preregistered**
+- Git 标题：**`[MAIN-EXP] communication: qualify independent C8d replication and preregister C8e directional selection`**
+- 集成处置：**`PROMOTE`**（独立 `16001～16006` user-local 12×1920 canonical result 已由当前代码精确重放；无方向 lineage-TV 仍不足以授权 natural-selection 措辞，C8e 已用全新 `16021～16028`、全部三轴等权 capacity score 与 7/8 正向门预注册；正式 16×1920 留给 user-local）
 - 验证等级：**`INTEGRATION`**；不运行新的大规模长tick面板
-- 当前边界：**C8d 原 panel `15551～15556` 与独立复制 `16001～16006` 均在冻结 delivery-only transport-cut 下得到 6/6 final/repeated nonzero lineage-TV；transport-mediated demographic response 已独立复现。由于 TV 无方向且 structural axes 在两轮均为 descriptive-only，仍不授权 natural selection / general fitness / de-novo communication / language。下一步为全新 source 的 C8e 方向性 communication-capacity selection 资格。**
+- 当前边界：**C8d 原 panel `15551～15556` 与独立复制 `16001～16006` 均在冻结 delivery-only transport-cut 下得到 6/6 final/repeated nonzero lineage-TV；transport-mediated demographic response 已独立复现。由于 TV 无方向且 structural axes 在两轮均为 descriptive-only，仍不授权 natural selection / general fitness / de-novo communication / language。C8e 已冻结全新 `16021～16028`、全部三轴等权 capacity score、7/8 final/repeated 正向门；正式长面板待 user-local。**
 ## 类型化任务进度树
 ```text
 SubjectEvolution
@@ -58,7 +58,7 @@ SubjectEvolution
 │   ├── [DONE-REPLICATED] COMM-C5/C5R固定instrument生态桥；原panel support最低12，独立`15201～15206` support最低11，72/72均有效
 │   ├── [DONE-NOT-QUALIFIED] COMM-C6a role-neutral direct-only前置；语义隔离/成本通过，但低幅carrier物理接收不完整，0/6
 │   ├── [DONE-REPLICATED] COMM-C8d 原 `15551～15556` + independent `16001～16006`；两轮均 6/6 final/repeated nonzero，same delivery-only cut / same gates / structural axes descriptive
-│   ├── [NEXT] COMM-C8e directional communication-capacity selection；必须在全新 source 上预注册方向，不从既有 axis response 选轴
+│   ├── [NEXT-PREREGISTERED] COMM-C8e `16021～16028` directional capacity selection；三轴全纳入等权，7/8 final/repeated positive，formal user-local
 │   └── [PARKED] delayed-two-cue composition 行为资格；与communication保持正交
 ├── [ENGINEERING] 运行时、工具、测试与打包
 │   ├── [DONE] 完整 masked action probability 的 study-only 只读重建

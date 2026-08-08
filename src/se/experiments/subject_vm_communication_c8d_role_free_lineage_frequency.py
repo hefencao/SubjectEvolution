@@ -52,6 +52,26 @@ def load_target(path:str|Path)->dict[str,Any]:
         if set(int(v) for v in x['seed_panel']) & set(int(v) for v in original['seed_panel']):raise ValueError('C8d replication overlaps original C8d formal sources')
         for key in ('source_contract','merge_contract','transport_cut_contract','pre_registered_structural_axes','turnover_validity','lineage_response_gate'):
             if x[key]!=original[key]:raise ValueError(f'C8d replication changed frozen causal/assessment contract: {key}')
+    selection=x.get('selection_contract')
+    if selection is not None:
+        replication_path=root/str(selection['independent_replication_target'])
+        replicated=json.loads(replication_path.read_text(encoding='utf-8'))
+        unsigned_replication=dict(replicated);recorded_replication=str(unsigned_replication.pop('registry_sha256',''))
+        if recorded_replication!=_canonical_sha256(unsigned_replication):raise ValueError('C8e replication dependency target checksum mismatch')
+        if recorded_replication!=str(selection['independent_replication_target_registry_sha256']):raise ValueError('C8e replication dependency target identity drift')
+        original_path=root/str(replicated['replication_contract']['original_target'])
+        original=json.loads(original_path.read_text(encoding='utf-8'))
+        unsigned_original=dict(original);recorded_original=str(unsigned_original.pop('registry_sha256',''))
+        if recorded_original!=_canonical_sha256(unsigned_original):raise ValueError('C8e original C8d target checksum mismatch')
+        prior=set(int(v) for v in replicated['seed_panel'])|set(int(v) for v in original['seed_panel'])
+        if set(int(v) for v in x['seed_panel']) & prior:raise ValueError('C8e selection panel overlaps prior C8d formal sources')
+        for key in ('source_contract','merge_contract','transport_cut_contract','pre_registered_structural_axes','turnover_validity','lineage_response_gate'):
+            if x[key]!=replicated[key]:raise ValueError(f'C8e changed frozen causal/turnover contract: {key}')
+        score=selection['communication_capacity_score'];axes=list(score['axes'])
+        registered_axes=[k for k in x['pre_registered_structural_axes'] if k!='axes_descriptive_not_response_selected']
+        if axes!=registered_axes:raise ValueError('C8e capacity score must use every preregistered structural axis in registered order')
+        if list(score['weights'])!=[1,1,1]:raise ValueError('C8e capacity score weights must remain equal and outcome-independent')
+        if not bool(score['higher_is_more_communication_capable']):raise ValueError('C8e capacity score orientation changed')
     return x
 
 
@@ -252,7 +272,7 @@ def pack_final(target_path:str|Path,result_root:str|Path,output:str|Path)->dict[
     st=json.loads((root/'status.json').read_text());study=json.loads((root/'study_report.json').read_text());assessment=json.loads((root/'assessment.json').read_text())
     if not st.get('ready_to_assemble'):raise ValueError('C8d status not ready')
     if study.get('target_registry_sha256')!=t['registry_sha256'] or assessment.get('target_registry_sha256')!=t['registry_sha256']:raise ValueError('C8d final target identity mismatch')
-    manifest={'schema':'se-subject-vm-communication-c8d-final-bundle-v1','project_version':__version__,'target_registry_sha256':t['registry_sha256'],'study_sha256':study['study_sha256'],'assessment_sha256':assessment['assessment_sha256'],'assessment_passed':bool(assessment['passed']),'files':[]}
+    manifest={'schema':'se-subject-vm-communication-c8e-final-bundle-v1' if t.get('selection_contract') else 'se-subject-vm-communication-c8d-final-bundle-v1','project_version':__version__,'target_registry_sha256':t['registry_sha256'],'study_sha256':study['study_sha256'],'assessment_sha256':assessment['assessment_sha256'],'assessment_passed':bool(assessment['passed']),'files':[]}
     for n in required:
         data=(root/n).read_bytes();manifest['files'].append({'path':n,'size':len(data),'sha256':hashlib.sha256(data).hexdigest()})
     manifest['manifest_sha256']=_canonical_sha256(manifest);dest=Path(output).resolve();dest.parent.mkdir(parents=True,exist_ok=True)

@@ -1,9 +1,9 @@
 {
   "schema": "se-subject-vm-communication-c8-staged-decision-v1",
   "project_version": "0.193.0",
-  "status": "c8d-role-free-lineage-frequency-independently-replicated-c8e-directional-selection-preregistration-required",
+  "status": "c8d-independently-replicated-c8e-directional-selection-preregistered-user-local",
   "passed": true,
-  "integration_disposition": "promote-independent-replication-freeze-directional-selection-next",
+  "integration_disposition": "promote-independent-replication-and-preregister-c8e-directional-selection",
   "stages": {
     "c8a": {
       "target": "protocols/targets/subject_vm_communication_c8a_reachability_v1.json",
@@ -97,6 +97,32 @@
       "assessment_sha256": "0fdc15e61c5858075e674837ca6c29bb98d61853a73d1bedf624462ef0b9ed6a",
       "final_nonzero_source_count": 6,
       "repeated_nonzero_source_count": 6
+    },
+    "c8e": {
+      "target": "protocols/targets/subject_vm_communication_c8e_role_free_capacity_selection_v1.json",
+      "target_registry_sha256": "67df9ab701446be42648b5e14d20d1909ea58e6676444a45fb2f8a9a1523c437",
+      "status": "preregistered-user-local-c8e-role-free-communication-capacity-selection",
+      "formal_result_available": false,
+      "formal_seed_panel": [
+        16021,
+        16022,
+        16023,
+        16024,
+        16025,
+        16026,
+        16027,
+        16028
+      ],
+      "horizon_ticks": 1920,
+      "branch_count": 16,
+      "formal_run_location": "user-local",
+      "smoke_seed": 16020,
+      "capacity_score_uses_all_three_registered_axes_equal_weight": true,
+      "minimum_final_positive_sources": 7,
+      "minimum_repeated_positive_sources": 7,
+      "general_fitness_claim_authorized": false,
+      "de_novo_origin_claim_authorized": false,
+      "language_claim_authorized": false
     }
   },
   "continuous_runtime_handshake_fix_required_and_implemented": true,
@@ -105,6 +131,6 @@
   "fitness_claim_authorized": false,
   "de_novo_communication_origin_claim_authorized": false,
   "language_claim_authorized": false,
-  "next_stage": "MAIN-EXP-C8E-preregistered-role-free-communication-capacity-selection",
-  "decision_sha256": "5e7fd587bbf73557572fcf3fc71afa9c1a04f70434bd72ac07588e8fbb5f0e01"
+  "next_stage": "MAIN-EXP-C8E-user-local-formal",
+  "decision_sha256": "a57ff557cbc2e2869a2ae8b0f9871e8aaf0f78b8e60f0ac8605c9845f148f580"
 }

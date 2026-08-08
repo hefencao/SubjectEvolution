@@ -2377,7 +2377,7 @@
     "automatic_t30_intervention_authorized": false,
     "natural_selection_claim_authorized": false
   },
-  "next_implementation_stage": "MAIN-EXP-C8E-preregistered-role-free-communication-capacity-selection",
+  "next_implementation_stage": "MAIN-EXP-C8E-user-local-formal",
   "sg09_proposal_formation_contract": {
     "decision_protocol": "protocols/decisions/subject_vm_sg09_proposal_formation_v1.json",
     "target_registry": "protocols/targets/subject_vm_sg09_proposal_formation_targets_v1.json",
@@ -2865,7 +2865,7 @@
   },
   "subject_vm_communication_c8_contract": {
     "staged_decision_protocol": "protocols/decisions/subject_vm_communication_c8_staged_v1.json",
-    "staged_decision_sha256": "5e7fd587bbf73557572fcf3fc71afa9c1a04f70434bd72ac07588e8fbb5f0e01",
+    "staged_decision_sha256": "a57ff557cbc2e2869a2ae8b0f9871e8aaf0f78b8e60f0ac8605c9845f148f580",
     "c8a_target_registry_sha256": "10c9214a4f80a6346321a229849d926c4f3f7cbedc6676705f0527466dd04c6f",
     "c8a_decision_sha256": "56c3a4e8929d0753f55f82240f19680fcd463e10c58c429a1f1b3c9279654745",
     "c8a_clean_source_reachability_blocked": true,
@@ -2912,6 +2912,25 @@
     "c8d_independent_replication_study_sha256": "fb2adb3898107679b035b5929be61a0204b2a6c01d40879bef3512db06fc3fff",
     "c8d_independent_replication_assessment_sha256": "0fdc15e61c5858075e674837ca6c29bb98d61853a73d1bedf624462ef0b9ed6a",
     "c8d_independent_replication_qualified": true,
-    "c8e_directional_selection_required": true
+    "c8e_directional_selection_required": true,
+    "c8e_target": "protocols/targets/subject_vm_communication_c8e_role_free_capacity_selection_v1.json",
+    "c8e_target_registry_sha256": "67df9ab701446be42648b5e14d20d1909ea58e6676444a45fb2f8a9a1523c437",
+    "c8e_formal_seed_panel": [
+      16021,
+      16022,
+      16023,
+      16024,
+      16025,
+      16026,
+      16027,
+      16028
+    ],
+    "c8e_horizon_ticks": 1920,
+    "c8e_branch_count": 16,
+    "c8e_formal_run_location": "user-local",
+    "c8e_formal_result_available": false,
+    "c8e_capacity_score_all_registered_axes_equal_weight": true,
+    "c8e_minimum_final_positive_sources": 7,
+    "c8e_bounded_natural_selection_claim_authorized": false
   }
 }
