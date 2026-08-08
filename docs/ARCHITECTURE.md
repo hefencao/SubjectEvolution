@@ -218,7 +218,7 @@ assessment 必须保留：
 
 study 由 `workflow.toml` 声明。每个参数都有类型、默认值和说明。`se-study show` 渲染精确 argv，`se-study run` 不经过 shell 直接调用。结果打包必须是明确 workflow step。
 
-项目外操作员路径由 `se-workspace` 管理；它读取和写入被忽略的 `.se-workspace.toml`。`se-workspace config` 设置 result 和 patch 目录；`se-workspace path result|patch` 为脚本与 Git 交接输出一个已配置路径。`se-workspace exploration-record/list` 在 result 目录的 `exploration-records/` 中保存未合并分支的 baseline、branch/head、证据 checksum、推荐晋升提交和处置，不把探索台账写入 main。study runner 只消费 result-directory 设置，不拥有工作区配置。
+项目外操作员路径由 `se-workspace` 管理；它读取和写入被忽略的 `.se-workspace.toml`。`se-workspace config` 设置 result 和 patch 目录；`se-workspace path result|patch` 为脚本与 Git 交接输出一个已配置路径。`se-workspace exploration-record/list` 在 result 目录的 `exploration-records/` 中保存未合并分支的 baseline、branch/head、证据 checksum、推荐晋升提交和处置，不把探索台账写入 main。study runner 只消费 result-directory 设置，不拥有工作区配置。 `se-workspace patch replay` 从配置的 patch 目录直接读取 Exact Patch Replay ZIP 的 `REPLAY_MANIFEST.json` 与 patch checksums，按当前 main 构建唯一可应用的 baseline→promotion chain；它不按文件修改时间或 `(1)/(2)` 后缀决定权威性，fork、同名异内容、损坏包或 wrong-baseline 状态必须硬停止。
 
 验证和交付深度由 `docs/WORKFLOW_PROFILES.md` 选择。`se-validate` 显式执行 `DOCS/PARAMETER/SCOPED/INTEGRATION/FULL/RELEASE`；参数与局部研究不自动进入全量测试。`scripts/package_exploration_snapshot.py` 生成带 branch/head 身份的非 release snapshot；补丁重放、main 版本归档和 tag 只在 `PROMOTE` 后的 `RELEASE-HANDOFF` 执行。
 

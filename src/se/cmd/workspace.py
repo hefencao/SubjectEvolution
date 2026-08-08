@@ -4,6 +4,7 @@ from __future__ import annotations
 import argparse
 import json
 
+from se.patch_replay import replay_patch_chain
 from se.workspace import (
     configure_patch_dir,
     configure_result_bundle_dir,
@@ -40,6 +41,13 @@ def main(argv: list[str] | None = None) -> None:
 
     path = subparsers.add_parser("path", help="print one configured directory only")
     path.add_argument("kind", choices=("result", "patch"))
+
+    patch = subparsers.add_parser("patch", help="discover or replay Exact Patch Replay archives")
+    patch_subparsers = patch.add_subparsers(dest="patch_action", required=True)
+    replay = patch_subparsers.add_parser("replay", help="apply the unique compatible replay chain")
+    replay.add_argument("--project", default=".")
+    replay.add_argument("--dry-run", action="store_true")
+    replay.add_argument("--report")
 
     record = subparsers.add_parser(
         "exploration-record",
@@ -83,6 +91,13 @@ def main(argv: list[str] | None = None) -> None:
 
     args = parser.parse_args(argv)
     try:
+        if args.action == "patch":
+            root = find_project_root(args.project)
+            payload = replay_patch_chain(
+                root, dry_run=args.dry_run, report_path=args.report
+            )
+            print(json.dumps(payload, ensure_ascii=False, indent=2))
+            return
         root = find_project_root()
         if args.action == "path":
             print(configured_path(root, args.kind))

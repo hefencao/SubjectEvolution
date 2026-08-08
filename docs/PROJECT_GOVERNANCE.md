@@ -262,6 +262,8 @@ Exact Patch Replay v1 只接受线性历史。含 merge commit 的探索历史�
 
 正常日常升级必须把 Exact Patch Replay 作为**独立增量工件**交付，而不只把它藏在新的完整项目 ZIP 内。每个增量工件必须包含逐提交 promotion/exploration patches、manifest 与自包含 replay script；最终回复必须给出针对操作员现有仓库的 dry-run/apply/verify 命令。完整项目 ZIP 继续保留，但仅作为新环境或灾难恢复基线，不能要求操作员每轮删除现有项目后重新解压。
 
+日常应用入口统一为 `se-workspace patch replay --project . --dry-run` / `se-workspace patch replay --project . --report <path>`。工具必须从 `se-workspace path patch` 自动发现候选并验证 Exact Patch Replay schema、manifest canonical identity、每个 patch checksum、baseline/promotion identity 与当前 clean main。只允许唯一线性兼容 chain；当前 main 已包含 promotion 时标记 `already-applied`。同一 canonical basename 的 `foo.zip`/`foo(1).zip`/`foo(2).zip` 只有 archive SHA 与 manifest identity 完全相同时才可折叠为 duplicate 并采用无后缀 canonical 文件；内容不同属于 authority ambiguity，必须停止。不得按 mtime 或括号数字选择“最新”。
+
 完整项目交付默认把本轮 replay payload 放进项目内部，例如：
 
 ```text
