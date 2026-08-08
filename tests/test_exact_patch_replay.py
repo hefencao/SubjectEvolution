@@ -119,12 +119,12 @@ def test_replay_canonicalizes_tracked_text_with_autocrlf_enabled(tmp_path: Path)
     source, baseline, exploration, promotion = make_source(tmp_path)
     run(source, "git", "switch", "main-exp/demo")
     exp3 = write_commit(
-        source, ".gitattributes", "*.txt text eol=lf\n",
+        source, ".gitattributes", ".gitattributes text eol=lf\n*.txt text eol=lf\n",
         "[ENGINEERING] demo: freeze text EOL", "2026-08-07T10:05:00+00:00",
     )
     run(source, "git", "switch", "promote/demo")
     pro3 = write_commit(
-        source, ".gitattributes", "*.txt text eol=lf\n",
+        source, ".gitattributes", ".gitattributes text eol=lf\n*.txt text eol=lf\n",
         "[ENGINEERING] demo: freeze text EOL", "2026-08-07T10:06:00+00:00",
     )
     assert git(source, "rev-parse", f"{exp3}^{{tree}}") == git(source, "rev-parse", f"{pro3}^{{tree}}")
