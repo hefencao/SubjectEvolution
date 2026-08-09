@@ -55,6 +55,11 @@ def strip_inactive_signal_target_selection(payload: dict[str, Any]) -> dict[str,
     ):
         policy.pop("subject_object_intent_schema", None)
         policy.pop("subject_object_intent_max_request_amount", None)
+    if (
+        isinstance(policy, dict)
+        and policy.get("subject_object_movement_mediation_schema", "disabled") == "disabled"
+    ):
+        policy.pop("subject_object_movement_mediation_schema", None)
 
     information = payload.get("information", {})
     if (
@@ -533,6 +538,11 @@ def strip_inactive_extensions(payload: dict[str, Any]) -> dict[str, Any]:
     ):
         policy.pop("subject_object_intent_schema", None)
         policy.pop("subject_object_intent_max_request_amount", None)
+    if (
+        isinstance(policy, dict)
+        and policy.get("subject_object_movement_mediation_schema", "disabled") == "disabled"
+    ):
+        policy.pop("subject_object_movement_mediation_schema", None)
 
     strip_disabled_subject_vm_section(result)
     return result

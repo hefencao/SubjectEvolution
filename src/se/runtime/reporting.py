@@ -760,6 +760,10 @@ class SimulationReportingMixin:
             manifest["subject_object_intent_owner"] = (
                 self.subject_object_intent_system.audit_payload()
             )
+        if self.subject_object_movement_system.enabled:
+            manifest["subject_object_movement_mediation"] = (
+                self.subject_object_movement_system.audit_payload()
+            )
         (self.output_dir / "run_manifest.json").write_text(
             json.dumps(manifest, ensure_ascii=False, indent=2), encoding="utf-8"
         )
@@ -1114,7 +1118,10 @@ class SimulationReportingMixin:
                     {
                         "schema": self.cfg.policy.subject_object_intent_schema,
                         "gene_start": ParametricPolicy.subject_object_intent_gene_start(self.cfg),
-                        "gene_stop": ParametricPolicy.genome_size_for_config(self.cfg),
+                        "gene_stop": (
+                            ParametricPolicy.subject_object_intent_gene_start(self.cfg)
+                            + ParametricPolicy.SUBJECT_OBJECT_INTENT_GENES
+                        ),
                         "gene_count": ParametricPolicy.SUBJECT_OBJECT_INTENT_GENES,
                         "parameter_origin": "inherited genome",
                         "mutation_owner": "policy per-gene inherited mutation",
@@ -1125,6 +1132,27 @@ class SimulationReportingMixin:
                         "reward_or_utility_input": False,
                     }
                     if ParametricPolicy.subject_object_intent_enabled(self.cfg)
+                    else None
+                ),
+                "subject_object_movement_gene_semantics": (
+                    {
+                        "schema": self.cfg.policy.subject_object_movement_mediation_schema,
+                        "gene_start": ParametricPolicy.subject_object_movement_gene_start(self.cfg),
+                        "gene_stop": (
+                            ParametricPolicy.subject_object_movement_gene_start(self.cfg)
+                            + ParametricPolicy.SUBJECT_OBJECT_MOVEMENT_GENES
+                        ),
+                        "gene_count": ParametricPolicy.SUBJECT_OBJECT_MOVEMENT_GENES,
+                        "parameter_origin": "inherited genome",
+                        "mutation_owner": "policy per-gene inherited mutation",
+                        "environment_observation_input": True,
+                        "subject_graph_input": False,
+                        "raw_object_material_input": False,
+                        "stable_object_id_subject_visible": False,
+                        "reward_or_utility_input": False,
+                        "action_category_resampled": False,
+                    }
+                    if ParametricPolicy.subject_object_movement_enabled(self.cfg)
                     else None
                 ),
                 "knowledge_preference_gene_semantics": (

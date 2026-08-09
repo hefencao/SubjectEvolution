@@ -18,7 +18,7 @@
 | LANG-02 | 跨 seed/区域对齐 | OPEN | 同一类型对象在不同 seed、区域或谱系中是否由不同 signal、subgraph 和 region 指称？ | 不按词形、node ID 或 region 硬对齐；需要功能干预、指称分区、关系结构和未见组合上的 observer-side 映射。 |
 | LANG-03 | 成本约束编码同态 | OPEN | 相似环境统计与带宽成本下，不同世界的基础认知/语言是否形成保持组合关系与相对成本序的同态结构？ | “类似哈夫曼编码”只作为假设；不预设离散、prefix-free、无损、静态或信息论最优编码。 |
 | LANG-04 | 原生语言干预 | BLOCKED | 观察者能否分析原生信号后，通过同一物理频道发布消息并产生可迁移干预？ | 依赖通信接口、语言资格和反事实验证；不得直接向 Subject Graph 注入概念向量或建立绝对可信世界频道。 |
-| ENV-01 | 环境构建 | ACTIVE | 如何从正交资源/物理轴扩展为可组合的多轴对象、过程、部分观测、闭包和时空生态机会，并让主体以低语义物理交互进入循环，而不通过主体/谱系/结果反馈保护多元性？ | v5/v6、ENV-A～F、ENV-E2 与 SUBJ-OI1 已完成基础链：主体可由 inherited router 从 ENV-D carrier/自身状态自主产生低语义 ENV-E2 intent，但非 NONE 只允许 contact-reachable slot，Subject Graph mediation、object-use learning、主动接近对象与生态有效性均未资格。下一步是 observation→movement/action mediation；不同阶段参与程度继续仅记 future tip，当前仍不授权正式多元性资格审计。 |
+| ENV-01 | 环境构建 | ACTIVE | 如何从正交资源/物理轴扩展为可组合的多轴对象、过程、部分观测、闭包和时空生态机会，并让主体以低语义物理交互进入循环，而不通过主体/谱系/结果反馈保护多元性？ | v5/v6、ENV-A～F、ENV-E2、SUBJ-OI1 与 SUBJ-OM1 已完成基础链：ENV-D carrier 现可经 inherited signed mediator 改变已选 locomotor direction，但 action category activation、autonomous contact acquisition、Subject Graph mediation、object-use learning 与生态有效性均未资格。下一步是 observation-conditioned locomotion/action activation；不同阶段参与程度继续仅记 future tip，当前仍不授权正式多元性资格审计。 |
 | ENV-02 | 人口结构 | OPEN | source checkpoint 是否足以支持演化解释，而不仅是短程机制诊断？ | 需要 population、descendant、generation depth、founder replacement 与 checkpoint stability gate。 |
 | SOC-01 | 身份 | BLOCKED | 实体死亡后，延迟 partner evidence 如何继续存在而不附着到回收行？ | 需要历史 subject identity 以及 retention、inheritance、eviction 语义。 |
 

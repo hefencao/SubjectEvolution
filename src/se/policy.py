@@ -137,6 +137,12 @@ class ParametricPolicy:
         + SUBJECT_OBJECT_INTENT_CHANNEL_FEATURES * SUBJECT_OBJECT_INTENT_CHANNELS
         + SUBJECT_OBJECT_INTENT_AMOUNT_FEATURES
     )
+    # SUBJ-OM1: one inherited scorer chooses a visible object slot and a
+    # second inherited linear projection produces a signed bearing strength.
+    # Features: bias, encoded carrier[4], normalized distance, energy fraction,
+    # and subject raw-store occupancy.  No object ID or raw material is read.
+    SUBJECT_OBJECT_MOVEMENT_FEATURES = 8
+    SUBJECT_OBJECT_MOVEMENT_GENES = 2 * SUBJECT_OBJECT_MOVEMENT_FEATURES
     KNOWLEDGE_PREFERENCE_START = BASE_GENOME_SIZE
     KNOWLEDGE_PREFERENCE_STOP = KNOWLEDGE_PREFERENCE_START + KNOWLEDGE_OUTCOME_PREFERENCE_GENES
     KNOWLEDGE_USE_STRENGTH_INDEX = KNOWLEDGE_PREFERENCE_STOP
@@ -236,9 +242,25 @@ class ParametricPolicy:
         return cfg.policy.subject_object_intent_schema == "inherited-linear-local-object-intent-v1"
 
     @classmethod
+    def subject_object_movement_gene_start(cls, cfg: SimulationConfig) -> int:
+        return cls.subject_object_intent_gene_start(cfg) + (
+            cls.SUBJECT_OBJECT_INTENT_GENES if cls.subject_object_intent_enabled(cfg) else 0
+        )
+
+    @classmethod
+    def subject_object_movement_enabled(cls, cfg: SimulationConfig) -> bool:
+        return (
+            cfg.policy.subject_object_movement_mediation_schema
+            == "inherited-linear-object-bearing-direction-v1"
+        )
+
+    @classmethod
     def genome_size_for_config(cls, cfg: SimulationConfig) -> int:
-        base = cls.subject_object_intent_gene_start(cfg)
-        return base + (cls.SUBJECT_OBJECT_INTENT_GENES if cls.subject_object_intent_enabled(cfg) else 0)
+        base = cls.subject_object_movement_gene_start(cfg)
+        return base + (
+            cls.SUBJECT_OBJECT_MOVEMENT_GENES
+            if cls.subject_object_movement_enabled(cfg) else 0
+        )
 
     @classmethod
     def outcome_preferences_from_genotype(cls, genotype: Any) -> Any:

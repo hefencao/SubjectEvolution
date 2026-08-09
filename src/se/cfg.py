@@ -832,6 +832,9 @@ class PolicyConfig:
     schema: str = "inherited-linear-policy-v1"
     subject_object_intent_schema: str = "disabled"
     subject_object_intent_max_request_amount: float = 0.0
+    # SUBJ-OM1: inherited, value-free mediation of an already selected
+    # locomotor action's direction by ENV-D local object observations.
+    subject_object_movement_mediation_schema: str = "disabled"
 
 
 @dataclass(frozen=True)
@@ -2548,6 +2551,16 @@ def validate_config(cfg: SimulationConfig) -> None:
             raise ValueError("subject-object intent owner requires enabled ENV-D object observation")
         if not math.isfinite(max_request) or max_request <= 0.0:
             raise ValueError("subject-object intent max request amount must be positive and finite")
+
+    movement_mediation_schema = cfg.policy.subject_object_movement_mediation_schema
+    if movement_mediation_schema not in {"disabled", "inherited-linear-object-bearing-direction-v1"}:
+        raise ValueError(
+            "policy.subject_object_movement_mediation_schema must be disabled or "
+            "inherited-linear-object-bearing-direction-v1"
+        )
+    if movement_mediation_schema != "disabled":
+        if cfg.environment.environment_object_observation_schema != "partial-object-field-observation-v1":
+            raise ValueError("subject-object movement mediation requires enabled ENV-D object observation")
 
     if cfg.environment.environment_object_process_schema not in {
         "disabled",

@@ -1,0 +1,94 @@
+{
+  "schema": "se-subject-object-observation-movement-mediation-decision-v1",
+  "task": "[EVOLVE-SUBJECT] subject: add inherited object-bearing movement mediation",
+  "status": "implemented-unqualified-substrate",
+  "validation": {
+    "level": "FULL",
+    "integration_disposition": "PROMOTE"
+  },
+  "ownership_contract": {
+    "owner": "subject-inherited-object-bearing-direction-mediator-v1",
+    "mediation_schema": "inherited-linear-object-bearing-direction-v1",
+    "environment_observation_consumer": true,
+    "subject_graph_consumer": false,
+    "raw_object_material_consumer": false,
+    "stable_object_id_subject_visible": false,
+    "reward_or_utility_input": false,
+    "lineage_group_population_outcome_input": false,
+    "action_category_resampled": false,
+    "eligible_existing_action_categories": [
+      "move_resource",
+      "move_social",
+      "flee"
+    ],
+    "slot_selection": "inherited-categorical-over-visible-encoded-object-v1",
+    "bearing_strength": "inherited-signed-tanh-v1",
+    "positive_or_negative_semantics": "unsigned-by-world; inherited sign may bend an existing locomotor vector toward or away from the selected bearing",
+    "stable_object_id_role": "runtime provenance only; never a subject decision feature"
+  },
+  "genetic_contract": {
+    "append_only": true,
+    "gene_start": 759,
+    "gene_count": 16,
+    "enabled_genome_width": 775,
+    "disabled_subj_oi1_genome_width": 759,
+    "disabled_subj_oi1_checkpoint_config_sha256": "7dff404767f31e71b8c393ce40ae1e4f9f0697fc190438843a9b525fce55abd5",
+    "disabled_subj_oi1_canonical_config_sha256": "c604d692e60b8ae43189079dd2e1ffb2459d35c80eb27bc6cd6609c4a693bcae",
+    "transmission": "parental-inheritance-with-existing-policy-mutation",
+    "newborn_exact_copy_when_policy_mutation_probability_zero": true
+  },
+  "runtime_contract": {
+    "input_object_state": "ENV-D encoded object carrier + relative bearing/distance",
+    "input_subject_state": "energy fraction + resource-store occupancy",
+    "mediation_boundary": "after legacy policy action/direction proposal and before body-control movement proposal",
+    "action_activation_owner_changed": false,
+    "interaction_intent_owner_changed": false,
+    "environment_settlement_owner_changed": false,
+    "checkpoint_missing_enabled_state": "hard-fail",
+    "strict_provenance_invalidated_by_endogenous_mediation": false
+  },
+  "representative_config": "configs/mvp_short_subject_object_observation_movement_v1.json",
+  "representative_natural_smoke": {
+    "seed": 54002,
+    "ticks": 24,
+    "interpretation": "mechanism-use smoke only; no capability claim and no post-hoc seed/object retuning",
+    "subject_rows": 768,
+    "visible_movement_rows": 41,
+    "applied_rows": 41,
+    "positive_rows": 19,
+    "negative_rows": 22,
+    "absolute_strength_total": 3.994394487235695,
+    "endogenous_interaction_choice_counts": {
+      "none": 768,
+      "contact": 0,
+      "transfer": 0,
+      "deposit": 0
+    },
+    "strict_provenance_valid": true
+  },
+  "forced_genotype_mechanism_test": {
+    "purpose": "prove inherited observation-bearing mediation can alter the spatial trajectory of an already-selected locomotor action; not capability evidence",
+    "existing_action_before_and_after": "move_resource",
+    "action_category_resampled": false,
+    "before_object_distance": 5.0,
+    "after_object_distance": 4.773412704467773,
+    "mediation_applied": true,
+    "signed_strength": 1.0,
+    "strict_provenance_valid": true
+  },
+  "scientific_boundary": {
+    "encoded_object_observation_can_endogenously_modulate_existing_locomotor_direction": true,
+    "observation_conditioned_action_category_activation": false,
+    "autonomous_contact_acquisition_qualified": false,
+    "subject_graph_mediation": false,
+    "object_use_learning_qualified": false,
+    "object_permanence_qualified": false,
+    "planning_qualified": false,
+    "ecological_effectiveness_qualified": false,
+    "fitness_or_selection_qualified": false,
+    "formal_capability_claim_authorized": false,
+    "lifecycle_stage_interference": "future-tip-only-until-endogenous-interaction-produces-real-stage-dependent-evidence"
+  },
+  "next_stage": "[EVOLVE-SUBJECT] observation-conditioned locomotion/action activation: let inherited subject-side mechanisms influence whether a locomotor/action category becomes active when ENV-D evidence exists, without hard-wiring carrier value or moving world-domain channels into fixed Subject Graph ports; Subject Graph mediation remains a separate later contract.",
+  "decision_sha256": "283669aeb96efd809f8dfc2db5c678b37290fe11afca5b0662c2399ef2f83d66"
+}

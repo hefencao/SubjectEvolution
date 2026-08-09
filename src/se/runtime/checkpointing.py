@@ -48,6 +48,7 @@ from se.env.object_process_opportunity import EnvironmentObjectProcessOpportunit
 from se.env.object_observation import EnvironmentObjectObservationSystem
 from .subject_object_interaction import SubjectObjectInteractionSystem
 from ..subjects.object_interaction_intent import SubjectObjectIntentSystem
+from ..subjects.object_movement_mediation import SubjectObjectMovementMediationSystem
 from se.evolution.progress import (
     BENEFIT_FLOW_COUNT,
     BenefitFlowKind,
@@ -170,6 +171,7 @@ class SimulationCheckpointMixin:
             "signal_scheduler": copy.deepcopy(self.signal_scheduler),
             "subject_object_interaction_system": self.subject_object_interaction_system.snapshot_state(),
             "subject_object_intent_system": self.subject_object_intent_system.snapshot_state(),
+            "subject_object_movement_system": self.subject_object_movement_system.snapshot_state(),
             "spatial": {
                 "grid_x": int(self.spatial.grid_x),
                 "grid_y": int(self.spatial.grid_y),
@@ -575,6 +577,16 @@ class SimulationCheckpointMixin:
                 or abs(self.subject_object_intent_system.max_request_amount - configured_intent.max_request_amount) > 1e-12
             ):
                 raise ValueError("checkpoint subject/object intent owner contract drift")
+        movement_state = state.get("subject_object_movement_system")
+        if movement_state is None:
+            if ParametricPolicy.subject_object_movement_enabled(self.cfg):
+                raise ValueError("checkpoint predates enabled subject/object movement mediation state")
+            self.subject_object_movement_system = SubjectObjectMovementMediationSystem.from_config(self.cfg)
+        else:
+            self.subject_object_movement_system = SubjectObjectMovementMediationSystem.restore_state(movement_state)
+            configured_movement = SubjectObjectMovementMediationSystem.from_config(self.cfg)
+            if self.subject_object_movement_system.schema != configured_movement.schema:
+                raise ValueError("checkpoint subject/object movement mediation contract drift")
         if not all(
             hasattr(self.environment, name)
             for name in ("oxygen", "terrain", "wear", "signal_openness")
@@ -1123,6 +1135,7 @@ class SimulationCheckpointMixin:
         branch.environment = copy.deepcopy(self.environment)
         branch.subject_object_interaction_system = self.subject_object_interaction_system.clone()
         branch.subject_object_intent_system = self.subject_object_intent_system.clone()
+        branch.subject_object_movement_system = self.subject_object_movement_system.clone()
         branch.information = copy.deepcopy(self.information)
         branch.signal_scheduler = copy.deepcopy(self.signal_scheduler)
         branch.spatial = copy.deepcopy(self.spatial)

@@ -2,8 +2,8 @@
 版本：**0.193.0**
 ## 当前迭代身份
 - 当前 main 版本：**`0.193.0`**
-- 进度类型：**`[EVOLVE-SUBJECT]` SUBJ-OI1 inherited Subject/Object interaction intent owner 已实现**
-- 当前建设边界：ENV-A～F 与 ENV-E2 已完成对象/过程/观测/闭包/时空 opportunity/守恒交互 seam；SUBJ-OI1 现以 append-only inherited router 从 ENV-D carrier 与主体自身状态产生低语义 endogenous intent，contact affordance 由物理距离约束，Subject Graph consumer 仍关闭。下一步转向 observation→movement/action mediation；环境多元性正式资格审计继续 PARKED。
+- 进度类型：**`[EVOLVE-SUBJECT]` SUBJ-OM1 inherited object-bearing movement mediation 已实现**
+- 当前建设边界：ENV-A～F/ENV-E2 与 SUBJ-OI1 已完成低语义对象交互基础链；SUBJ-OM1 现以独立 append-only inherited mediator 让 ENV-D object carrier 偏转既有 locomotor direction，但不重采样 action category，Subject Graph consumer 仍关闭。下一步转向 observation-conditioned locomotion/action activation；环境多元性正式资格审计继续 PARKED。
 - 当前边界：**C8d 原 panel 与独立复制均确认 transport-mediated founder-lineage demographic response；C8e 的 8/8 source 操纵/健康有效，但预注册 equal-weight communication-capacity 方向性门仅 final 4/8、repeated 4/8，为正式 `DONE-NOT-QUALIFIED`。因此不授权 `natural selection favored communication`、general fitness、de-novo communication 或 language，也不得按 C8e 结果挑轴/方向/阈值/seed/horizon。communication selection 链停止，返回独立主体/环境机制建设。**
 ## 类型化任务进度树
 ```text
@@ -50,6 +50,7 @@ SubjectEvolution
 │   └── [PARKED] 环境多元性正式资格审计；等待 endogenous subject interaction 与更完整 opportunity network 达到阶段门
 ├── [EVOLVE-SUBJECT] 主体能力演化代码
 │   ├── [DONE-SUBSTRATE] SUBJ-OI1 inherited interaction intent owner：ENV-D carrier + 自身状态 → NONE/CONTACT/TRANSFER/DEPOSIT；contact affordance、gene span、checkpoint/provenance 已锁定，Subject Graph consumer 关闭
+│   ├── [DONE-SUBSTRATE] SUBJ-OM1 inherited object-bearing movement mediation：ENV-D carrier → 已选 locomotor direction 的 signed inherited 偏转；16-gene append-only，不重采样 action，Subject Graph consumer 关闭
 │   ├── [DONE] T1～T13：统一事件、可演化 recall、表型成本与物理结算
 │   ├── [BLOCKED] 多历史 parent、多头读取与连续 retention
 │   ├── [DONE-PREREQUISITE] P1 单步 ThoughtEvent content → Subject Graph → real policy action mediation
@@ -104,7 +105,6 @@ T24 在旧 panel `13801～13803` 与新 panel `13901～13903` 上重新运行安
 ```text
 qualified-eligible-state-and-reproduction-propensity-mediation-audit
 ```
-
 该结果资格化的是完整概率观测、共同支持和分解恒等式，不是因果中介或自然选择。当前证据表明差异主要位于物理成本改变后形成的 eligible-state/lineage 组成与非共同支持区，部分组还受离散 action sampling 影响；没有任何组由同注册 lineage-state 内 propensity 变化主导。
 
 ## T25 冻结边界

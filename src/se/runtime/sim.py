@@ -144,6 +144,7 @@ from .subject_vm_trace import capture_subject_vm_objective_snapshot, commit_subj
 from .observation import RuntimeObservationMixin
 from .subject_object_interaction_runtime import SubjectObjectInteractionMixin
 from .subject_object_intent_runtime import SubjectObjectIntentMixin
+from .subject_object_movement_runtime import SubjectObjectMovementMixin
 from .subject_object_interaction import SubjectObjectInteractionSystem
 from .share_settlement import commit_shares, finalize_share_capacity
 from .embodied import apply_material_repair, movement_cost_with_power
@@ -173,7 +174,7 @@ from .functional_execution import (
     initialize_functional_runtime_state,
     record_physiology_capacity_development_cost,
 )
-class Simulation(SubjectObjectIntentMixin, SubjectObjectInteractionMixin, RuntimeObservationMixin, SimulationRunOrchestrationMixin, SimulationCheckpointMixin, SimulationExperimentMixin, SimulationReportingMixin):
+class Simulation(SubjectObjectMovementMixin, SubjectObjectIntentMixin, SubjectObjectInteractionMixin, RuntimeObservationMixin, SimulationRunOrchestrationMixin, SimulationCheckpointMixin, SimulationExperimentMixin, SimulationReportingMixin):
     def __init__(
         self,
         cfg: SimulationConfig,
@@ -223,6 +224,7 @@ class Simulation(SubjectObjectIntentMixin, SubjectObjectInteractionMixin, Runtim
         self.environment = Environment(cfg)
         self.subject_object_interaction_system = SubjectObjectInteractionSystem.from_config(cfg)
         self._initialize_subject_object_intent_owner()
+        self._initialize_subject_object_movement_mediation()
         self.information = InformationSystem(cfg)
         # dense zero-column performance shortcut.
         self.signal_scheduler = SignalEmissionScheduler(
@@ -1056,6 +1058,9 @@ class Simulation(SubjectObjectIntentMixin, SubjectObjectInteractionMixin, Runtim
             stats.observation_seconds = prepared.observation_seconds
             stats.policy_seconds = prepared.policy_seconds
         self._attach_environment_observation(info=info, active=active, cell_ids=cells)
+        decision = self._mediate_subject_object_movement(
+            info=info, active=active, decision=decision
+        )
         self._settle_endogenous_subject_object_intents(info=info, active=active)
         if effective_resource_affinity_q is None:
             raise RuntimeError("effective resource affinity was not prepared")

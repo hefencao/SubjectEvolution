@@ -1,6 +1,6 @@
 # 多元环境对象、过程与观测边界
 
-版本：ENV-A～F、ENV-E2 interaction seam 与 SUBJ-OI1 endogenous intent owner 已实现
+版本：ENV-A～F、ENV-E2 interaction seam、SUBJ-OI1 endogenous intent owner 与 SUBJ-OM1 observation-bearing movement mediation 已实现
 
 ## 1. 目的
 
@@ -367,7 +367,17 @@ ENV-E2 不承诺主体已经“学会拿取/搬运/存放物品”。它只冻�
 
 endogenous owner settlement 由 ENV-E2 resolver 正常结算，不自动破坏 strict evolutionary provenance；显式 staging API 仍是 intervention。checkpoint/clone 保存 owner accounting，启用 owner 时缺失历史 hard-fail。当前只资格化**自主低语义 intent generation substrate**，不资格化 object-use learning、object permanence、planning、ecological effectiveness、fitness/selection，也不声称 Subject Graph 已介入。
 
-代表自然 smoke 不通过移动对象、挑 seed 或调基因来制造接触成功；如果该 seed 没有 contact-reachable opportunity，`NONE` 是合法结果。后续真正缺失的是 observation→movement/action mediation，使主体能够通过自身机制改变接触机会；这与 Subject Graph ingress/mediation 继续分开治理。
+代表自然 smoke 不通过移动对象、挑 seed 或调基因来制造接触成功；如果该 seed 没有 contact-reachable opportunity，`NONE` 是合法结果。SUBJ-OM1 已接续解决 observation 对**既有 locomotor direction** 的 inherited mediation；action category activation 与 Subject Graph mediation 仍继续分开治理。
+
+### SUBJ-OM1 — Inherited Object-bearing Movement Mediation — DONE-SUBSTRATE
+
+已实现 opt-in `inherited-linear-object-bearing-direction-v1`，以独立 append-only 16-gene block（`759..775`）消费 ENV-D encoded object carrier、relative bearing/distance 与主体 energy / `resource_store` occupancy。它只在 legacy policy 已经选择 `MOVE_RESOURCE / MOVE_SOCIAL / FLEE` 时工作：inherited slot scorer 选择 visible object slot，另一个 inherited signed projection 产生 `[-1,1]` bearing strength，把既有 movement vector 朝或背离该 bearing 偏转；**不新增 Action，也不重采样 action category**。
+
+正/负 sign 不携带世界价值语义；stable object ID、raw object material、reward/utility、lineage/group/population/outcome 与 Subject Graph 都不是 mediator 输入。object ID 只保留 observer/runtime provenance。owner disabled 时旧 SUBJ-OI1 的 759-gene width 与冻结 config identity 精确保持；checkpoint/clone 保存 mediator accounting，启用后缺 state hard-fail。
+
+代表自然 `54002×24` smoke 中 768 个 subject rows 有 41 个 visible+locomotor rows，41/41 实际发生 mediation，其中 19 正、22 负，但 SUBJ-OI1 intent 仍为 768/768 `NONE`。这个结果只证明新 substrate 在普通运行中真实被使用，不说明 contact acquisition 失败或成功，也不据此后验移动对象/换 seed。独立强制 inherited-genotype 机制测试保持 action 为 `MOVE_RESOURCE`，单 tick 将对象距离从 `5.0` 降至 `4.773412704467773`，只证明方向介入链可达。
+
+当前只资格化 **encoded object observation 可内生改变既有 locomotor direction 的 substrate**。不资格化 observation-conditioned action activation、autonomous contact acquisition、object-use learning、planning、ecological effectiveness、fitness/selection，也不声称 Subject Graph 已介入。下一主体建设点应是 observation-conditioned locomotion/action activation；物理传播域与 Subject Graph port 的映射仍不在本阶段定义。
 
 ### ENV-F — Spatial Niche Composition — DONE
 
