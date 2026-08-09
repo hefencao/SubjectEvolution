@@ -1,0 +1,126 @@
+{
+  "schema": "se-subject-vm-thought-event-sg11r8-disjoint-support-agreement-decision-v1",
+  "stage": "SG-11R8",
+  "status": "PARKED-AFTER-R8-DISJOINT-SUPPORT-NOT-SUFFICIENT",
+  "experiment": "se.experiments.subject_vm_thought_event_sg11r8_disjoint_support_agreement",
+  "formal_evidence": false,
+  "baseline_main": "4a29f48b6cd93635c36e3dc155075f861efd14f1",
+  "preregister_commit": "71f345a7ebafc2db97eadffc67fac95012e7fee7",
+  "preregister_sha256": "5be7abcf5046684d28ba1faa720d8e1a5f8d8b4fba9bce27a6196e97058a5b5e",
+  "smoke_file_sha256": "14c11c2229e86a684613ce002f5ca786f3db5e8517d68d34eb801a4445871b57",
+  "hypothesis": "Credit that is genuinely supported by runtime history should recur across disjoint historical support blocks, while a distractor that wins only by local chance should fail the same cross-block agreement rule.",
+  "mechanism": {
+    "training_episodes": 64,
+    "support_blocks": [
+      [
+        0,
+        16
+      ],
+      [
+        16,
+        32
+      ],
+      [
+        32,
+        48
+      ],
+      [
+        48,
+        64
+      ]
+    ],
+    "support_outcomes_each": [
+      16,
+      16,
+      16,
+      16
+    ],
+    "base_selection": "unchanged R5 full-history DAG scorer with min_score=0.10 and min_margin=0.05",
+    "agreement_rule": "the full-history selected candidate must have positive score in all four disjoint support blocks and be the strict within-block winner in at least two blocks",
+    "candidate_roles_used_to_fit_or_accept": false,
+    "new_fitted_numeric_threshold": false
+  },
+  "development_result": {
+    "seed": 17101,
+    "intact_top1_correct": 3,
+    "causal_cut_none": 4,
+    "qualification_evidence": false
+  },
+  "holdout_results": [
+    {
+      "seed": 3052343138,
+      "intact_top1_correct": 3,
+      "causal_cut_none": 3,
+      "seed_gate_pass": false
+    },
+    {
+      "seed": 3764949484,
+      "intact_top1_correct": 4,
+      "causal_cut_none": 5,
+      "seed_gate_pass": false
+    },
+    {
+      "seed": 1960011161,
+      "intact_top1_correct": 4,
+      "causal_cut_none": 5,
+      "seed_gate_pass": false
+    },
+    {
+      "seed": 2212833343,
+      "intact_top1_correct": 5,
+      "causal_cut_none": 5,
+      "seed_gate_pass": true
+    },
+    {
+      "seed": 3580350810,
+      "intact_top1_correct": 5,
+      "causal_cut_none": 4,
+      "seed_gate_pass": false
+    },
+    {
+      "seed": 289017381,
+      "intact_top1_correct": 5,
+      "causal_cut_none": 5,
+      "seed_gate_pass": true
+    },
+    {
+      "seed": 713422494,
+      "intact_top1_correct": 5,
+      "causal_cut_none": 5,
+      "seed_gate_pass": true
+    },
+    {
+      "seed": 1026660343,
+      "intact_top1_correct": 5,
+      "causal_cut_none": 5,
+      "seed_gate_pass": true
+    }
+  ],
+  "frozen_results": {
+    "holdout_seed_pass_count": "4/8",
+    "canonical_holdout_invariance": true,
+    "support_outcomes_exact": true,
+    "all_holdouts_pass": false,
+    "failure_modes": "three holdouts under-accepted one or more intact causal queries; two holdouts admitted one or more causal-cut distractor fallbacks; one holdout exhibited both classes of failure"
+  },
+  "interpretation": [
+    "Disjoint historical recurrence is informative but is not sufficient evidence calibration on the frozen R5 task family.",
+    "A distractor can acquire positive and repeated local support across independent blocks, so repeated support alone does not establish absence-aware causal credit.",
+    "The same rule can also reject intact evidence when one support block changes sign or the unchanged R5 base gate is ambiguous.",
+    "R6, R7, and R8 now cover residual thresholding, global correspondence nulls, and disjoint-support agreement; continuing to tune rejection heuristics on the same synthetic panel would be post-hoc calibration rather than capability construction."
+  ],
+  "authorized_claims": [
+    "The preregistered four-block rule passes four of eight SHA-derived holdouts and therefore is not qualified.",
+    "All four support blocks contain exactly sixteen nonzero training outcomes and the canonical recoding/permutation invariance controls remain intact.",
+    "Disjoint-support repetition by itself does not solve SG-11 no-fallback attribution on this task family."
+  ],
+  "forbidden_claims": [
+    "SG-11 no-fallback attribution is qualified",
+    "the R8 two-win or all-positive rule may be weakened or strengthened post hoc and reused as R8",
+    "an automatic runtime uncertainty or credit owner is qualified",
+    "SG-11C guarded live-write, multi-event aggregation, or ordinary-runtime behavioral learning is requalified"
+  ],
+  "next_gate": "Park further threshold/null/support calibration on the frozen R5 synthetic panel. Resume SG-11 only after an independently motivated capability substrate changes what evidence the subject can represent or compare (for example genuine multi-history/evidence-state ownership), or after a separately justified causal task makes absence identifiable without observer-side rejection tuning. Until then return project effort to capability/environment construction rather than another R5 calibration audit.",
+  "what_result_does_not_authorize": "Four passing holdouts do not override four failures, and repeated support in the cut condition demonstrates that agreement is not a sufficient causal criterion.",
+  "decision_sha256": "3fa1e7adc1c81f999bf1d8a6beea85311920a11a3a45a0b7ae8b38e9ca5c52d2"
+}
