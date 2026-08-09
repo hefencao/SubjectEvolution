@@ -1,0 +1,99 @@
+{
+  "schema": "se-subject-vm-thought-event-sg11r4-runtime-history-credit-decision-v1",
+  "stage": "SG-11R4",
+  "status": "runtime-history-label-free-linear-scorer-substrate-qualified-difficult-attribution-still-blocked",
+  "hypothesis": "A read-only scorer can reconstruct bounded historical association evidence from runtime-owned committed Subject VM trace history and rank a complete runtime-owned ThoughtEvent candidate set without candidate roles, names, position, event-ID magnitude, exact delay, scalar reward, or helper-fabricated candidate content.",
+  "implementation": {
+    "owner": "se.subject_vm.attribution_scoring.score_runtime_historical_attribution_candidates",
+    "candidate_source": "SG-11R3 runtime-owned retained ThoughtEvent candidate batch",
+    "candidate_provenance_revalidated_against_committed_trace": true,
+    "training_source": "runtime-owned committed SubjectVMTraceStorage",
+    "model": "bounded linear token-to-objective-fact cross-covariance",
+    "read_only": true,
+    "parent_dag_scored": false,
+    "automatic_runtime_activation_owner_built": false,
+    "live_write_authorized": false,
+    "shared_runtime_code_changed": false,
+    "config_schema_changed": false,
+    "checkpoint_schema_changed": false
+  },
+  "candidate_space_task_difficulty_shortcut_audit": {
+    "simultaneous_runtime_owned_candidates": 5,
+    "all_candidates_nonempty": true,
+    "real_parent_chain_present": true,
+    "minimum_pairwise_token_cosine": 0.8849001657857292,
+    "median_pairwise_token_cosine": 0.8894634973009454,
+    "causal_position_covers_all_five_slots": true,
+    "candidate_permutation_invariant": true,
+    "orthogonal_token_recoding_invariant": true,
+    "orthogonal_objective_fact_recoding_invariant": true,
+    "event_id_affine_recoding_invariant": true,
+    "causal_candidate_cut_returns_none": true,
+    "noncausal_cut_preserves_selection": true,
+    "training_role_consequence_correlations": [
+      1.0,
+      0.75,
+      0.5,
+      0.25,
+      0.0
+    ],
+    "candidate_membership_or_token_fabrication_rejected": true,
+    "linear_classifier_family_can_solve_task": true,
+    "parent_dag_needed_for_solution": false,
+    "task_difficulty_qualified": false
+  },
+  "alternative_explanations_remaining": [
+    "The frozen panel is intentionally linearly solvable; high token similarity and recoding invariance do not make it a difficult causal-credit task.",
+    "Logical role identity is encoded in token direction across episodes, so a simple linear associative classifier can recover it without using parent DAG or temporal composition.",
+    "The scorer is invoked by an experiment/library caller rather than an endogenous activation owner inside ordinary Subject VM runtime.",
+    "The scorer does not establish that SG-11C exact multi-event consensus is scientifically appropriate or naturally reachable.",
+    "Five candidates are true competing runtime records, but the four noncausal records are not yet causal-confound distractors requiring DAG/temporal disambiguation."
+  ],
+  "authorized_claims": [
+    "A label-free read-only scorer can consume five simultaneous runtime-owned historical ThoughtEvent candidates and committed runtime history without experiment-supplied candidate roles.",
+    "The frozen scorer result is invariant to candidate permutation, dense orthogonal token/fact recoding, and affine event-ID recoding.",
+    "The scorer refuses helper-fabricated candidate identity/content and returns none after the ground-truth causal candidate is removed in this frozen panel."
+  ],
+  "forbidden_claims": [
+    "difficult or nonlinear historical causal attribution is qualified",
+    "parent-DAG credit use is qualified",
+    "general causal attribution is qualified",
+    "ordinary runtime owns automatic credit activation",
+    "SG-11C guarded live-write is requalified",
+    "ordinary-runtime behavioral learning or autonomous learning is qualified"
+  ],
+  "frozen_smoke": {
+    "formal_evidence": false,
+    "training_episodes": 16,
+    "evaluation_episodes": 5,
+    "candidates_per_episode": 5,
+    "min_score": 0.37,
+    "min_margin": 0.015,
+    "min_training_outcomes": 16,
+    "smoke_file_sha256": "b0b4a739d12a360efb66eb4e0cff15a9ff222cd77c9df1a2a459c8b68acad2e1",
+    "checks": {
+      "evaluation_episode_count": 5,
+      "all_intact_select_ground_truth_causal": true,
+      "causal_position_covers_all_five_slots": true,
+      "all_candidates_nonempty": true,
+      "all_evaluation_candidate_sets_have_real_chain_links": true,
+      "candidate_permutation_invariant": true,
+      "token_orthogonal_recoding_invariant": true,
+      "fact_orthogonal_recoding_invariant": true,
+      "event_id_affine_recoding_invariant": true,
+      "causal_cut_returns_none": true,
+      "noncausal_cut_preserves_causal_selection": true,
+      "minimum_pairwise_token_cosine": 0.8849001657857292,
+      "median_pairwise_token_cosine": 0.8894634973009454,
+      "training_role_consequence_correlations": [
+        1.0,
+        0.75,
+        0.5,
+        0.25,
+        0.0
+      ]
+    }
+  },
+  "next_gate": "Do not reconnect SG-11C or build the >=5 behavior owner yet. Build a preregistered >=5-candidate runtime-owned task in which a simple token-only linear association baseline is insufficient and correct credit requires real DAG/temporal structure or another independently justified endogenous mechanism; retain permutation/representation-recoding/causal-cut controls. Then decide whether credit scoring should become an ordinary-runtime activation owner, and separately re-review SG-11C multi-event aggregation/consensus before live-write.",
+  "decision_sha256": "a51bdf05ef75b92a9b44bbe3e414730a1a07fbdfcff41b339e2d150bc2d87b10"
+}
