@@ -318,6 +318,10 @@ class SimulationRunOrchestrationMixin:
                 ),
             },
             "environment_object_observation": self.environment.object_observation_system.audit_payload(),
+            "environment_subject_object_interaction": (
+                self.subject_object_interaction_system.audit_payload()
+                if self.subject_object_interaction_system.enabled else None
+            ),
             "knowledge": self.knowledge.summary(),
         }
         (self.output_dir / "scientific_validity.json").write_text(json.dumps(self.scientific_validity(), ensure_ascii=False, indent=2), encoding="utf-8")

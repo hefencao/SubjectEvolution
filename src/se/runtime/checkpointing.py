@@ -46,6 +46,7 @@ from se.env.objects import EnvironmentObjectStore
 from se.env.object_processes import EnvironmentObjectProcessSystem
 from se.env.object_process_opportunity import EnvironmentObjectProcessOpportunitySystem
 from se.env.object_observation import EnvironmentObjectObservationSystem
+from .subject_object_interaction import SubjectObjectInteractionSystem
 from se.evolution.progress import (
     BENEFIT_FLOW_COUNT,
     BenefitFlowKind,
@@ -166,6 +167,7 @@ class SimulationCheckpointMixin:
             "environment": copy.deepcopy(self.environment),
             "information": copy.deepcopy(self.information),
             "signal_scheduler": copy.deepcopy(self.signal_scheduler),
+            "subject_object_interaction_system": self.subject_object_interaction_system.snapshot_state(),
             "spatial": {
                 "grid_x": int(self.spatial.grid_x),
                 "grid_y": int(self.spatial.grid_y),
@@ -537,6 +539,27 @@ class SimulationCheckpointMixin:
             world_width=self.cfg.world.width, world_height=self.cfg.world.height,
             grid_x=self.cfg.world.grid_x, grid_y=self.cfg.world.grid_y,
         )
+        interaction_state = state.get("subject_object_interaction_system")
+        if interaction_state is None:
+            if self.cfg.environment.environment_subject_object_interaction_schema != "disabled":
+                raise ValueError("checkpoint predates enabled ENV-E2 subject/object interaction state")
+            self.subject_object_interaction_system = SubjectObjectInteractionSystem.from_config(self.cfg)
+        else:
+            self.subject_object_interaction_system = SubjectObjectInteractionSystem.restore_state(
+                interaction_state
+            )
+            configured_interaction = SubjectObjectInteractionSystem.from_config(self.cfg)
+            if (
+                self.subject_object_interaction_system.schema != configured_interaction.schema
+                or abs(self.subject_object_interaction_system.contact_radius - configured_interaction.contact_radius) > 1e-12
+                or abs(
+                    self.subject_object_interaction_system.energy_cost_per_material_unit
+                    - configured_interaction.energy_cost_per_material_unit
+                ) > 1e-12
+                or self.subject_object_interaction_system.carry_movement_burden_enabled
+                != configured_interaction.carry_movement_burden_enabled
+            ):
+                raise ValueError("checkpoint ENV-E2 subject/object interaction contract drift")
         if not all(
             hasattr(self.environment, name)
             for name in ("oxygen", "terrain", "wear", "signal_openness")
@@ -1083,6 +1106,7 @@ class SimulationCheckpointMixin:
         )
         branch.entities = copy.deepcopy(self.entities)
         branch.environment = copy.deepcopy(self.environment)
+        branch.subject_object_interaction_system = self.subject_object_interaction_system.clone()
         branch.information = copy.deepcopy(self.information)
         branch.signal_scheduler = copy.deepcopy(self.signal_scheduler)
         branch.spatial = copy.deepcopy(self.spatial)

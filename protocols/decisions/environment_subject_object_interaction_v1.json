@@ -1,0 +1,86 @@
+{
+  "schema": "se-environment-subject-object-interaction-decision-v1",
+  "project_version": "0.193.0",
+  "task_title": "[EVOLVE-ENV] environment: stage conservative subject-object interaction",
+  "integration_disposition": "promote",
+  "validation_profile": "full",
+  "interaction_schema": "conservative-contact-transfer-deposit-v1",
+  "ownership_contract": {
+    "interaction_kinds": [
+      "contact",
+      "transfer",
+      "deposit"
+    ],
+    "carry_representation": "EntityState.resource_store-between-transfer-and-deposit",
+    "carry_is_separate_action": false,
+    "legacy_action_enum_extended": false,
+    "policy_consumer": false,
+    "subject_graph_consumer": false,
+    "environment_observation_required_for_explicit_submission": false,
+    "settlement": "synchronous-prestate-multiconstraint-proportional-scaling-v1",
+    "contact_periodic_distance": true,
+    "object_material_to_subject_store_conservative": true,
+    "subject_store_to_object_material_conservative": true,
+    "material_motion_energy_cost_explicit": true,
+    "movement_burden_owner_if_enabled": "runtime.load_burden",
+    "population_feedback": false,
+    "alive_feedback": false,
+    "lineage_feedback": false,
+    "group_feedback": false,
+    "outcome_feedback": false
+  },
+  "provenance_contract": {
+    "normal_simulation_has_hidden_intent_producer": false,
+    "explicit_staging_interaction_marks_strict_evolutionary_provenance_invalid": true,
+    "checkpoint_missing_enabled_interaction_history": "hard-fail"
+  },
+  "representative_config": "configs/mvp_short_subject_object_interaction_v1.json",
+  "scientific_boundary": {
+    "subject_can_endogenously_choose_object_interaction": false,
+    "subject_graph_object_ingress_qualified": false,
+    "ecological_effectiveness_claim": false,
+    "environmental_plurality_claim": false,
+    "fitness_or_selection_claim": false
+  },
+  "deferred_tip": {
+    "subject_lifecycle_stage_may_change_ecological_interference": true,
+    "current_action": "record-only-no-new-experiment",
+    "revisit_when": "endogenous subject-object interaction exists and stage-dependent interference is observed or becomes design-relevant"
+  },
+  "verified_boundaries": [
+    "ENV-E2 disabled fields strip from legacy config identity",
+    "transfer/deposit conserve combined object material plus subject resource_store up to float32 roundoff ledger",
+    "competing requests use immutable pre-state proportional scaling so intent order is not world semantics",
+    "contact range is physical and periodic; contact has no material side effect",
+    "carry state reuses resource_store and can use existing load-burden mechanism when explicitly enabled",
+    "normal Simulation.run produces zero ENV-E2 settlements without an explicit intent owner",
+    "checkpoint/clone preserve interaction state/accounting and enabled missing-history checkpoints hard fail"
+  ],
+  "not_implemented": [
+    "policy-generated subject-object interaction intents",
+    "Subject Graph generated subject-object interaction intents",
+    "direct ENV-D carrier to Subject Graph ingress",
+    "eat/craft/farm/trade high-level actions",
+    "stage-dependent ecological compensation or supply feedback",
+    "formal environmental plurality qualification panel"
+  ],
+  "formal_environment_plurality_audit_authorized": false,
+  "next_stage": "EVOLVE-SUBJECT interaction-intent ownership: let subject-side mechanism produce low-semantic ENV-E2 intents without hard-wiring environment encoding to fixed Subject Graph ports; keep sensory ingress separately owned.",
+  "representative_staging_smoke": {
+    "config": "configs/mvp_short_subject_object_interaction_v1.json",
+    "seed": 54001,
+    "normal_run_ticks": 3,
+    "normal_run_settlements": 0,
+    "transfer_requested": 0.4,
+    "transfer_settled": 0.4000000059604645,
+    "load_fraction_after_transfer": 0.07988161593675613,
+    "speed_multiplier_after_transfer": 0.9720414280891418,
+    "deposit_requested": 0.15,
+    "deposit_settled": 0.15000000596046448,
+    "final_carried_material_channel0": 0.25,
+    "combined_object_plus_subject_material_delta": 0.0,
+    "interaction_roundoff_total": 0.0,
+    "explicit_staging_strict_provenance_valid": false
+  },
+  "decision_sha256": "6f89d90c55ac66804e8e5323e2483a7b51c25928b81bfd23e685d1f9065aa95f"
+}

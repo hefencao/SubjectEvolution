@@ -752,6 +752,10 @@ class SimulationReportingMixin:
             manifest["environment_object_observation"] = (
                 self.environment.object_observation_system.audit_payload()
             )
+        if self.subject_object_interaction_system.enabled:
+            manifest["environment_subject_object_interaction"] = (
+                self.subject_object_interaction_system.audit_payload()
+            )
         (self.output_dir / "run_manifest.json").write_text(
             json.dumps(manifest, ensure_ascii=False, indent=2), encoding="utf-8"
         )
@@ -800,6 +804,14 @@ class SimulationReportingMixin:
         if direct_interventions:
             violations.append(
                 "direct action replacement: " + ", ".join(direct_interventions)
+            )
+        if (
+            self.subject_object_interaction_system.enabled
+            and self.subject_object_interaction_system.settlements > 0
+        ):
+            violations.append(
+                "ENV-E2 subject/object interactions were submitted through the explicit staging API; "
+                "no policy/Subject Graph interaction owner is qualified yet"
             )
         valid = not violations
         return {

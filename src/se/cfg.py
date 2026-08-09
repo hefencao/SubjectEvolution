@@ -298,6 +298,12 @@ class EnvironmentConfig:
     environment_object_observation_capacity: int = 0
     environment_field_transduction_matrix: tuple[tuple[float, ...], ...] = ()
     environment_object_transduction_matrix: tuple[tuple[float, ...], ...] = ()
+    # ENV-E2 low-semantic Subject/Object interaction ownership seam.  Disabled
+    # defaults are inert and stripped from frozen config identity.  Intent
+    # production is deliberately not owned by policy or Subject Graph here.
+    environment_subject_object_interaction_schema: str = "disabled"
+    environment_subject_object_contact_radius: float = 0.0
+    environment_subject_object_energy_cost_per_material_unit: float = 0.0
     # D1-R structured provinces concentrate each channel into distinct
     # periodic source regions while preserving the channel's global mean
     # renewal scale.  They are environment geometry, not entity or role labels.
@@ -1229,6 +1235,15 @@ def load_config(path: str | Path) -> SimulationConfig:
             ),
             environment_object_transduction_matrix=tuple(
                 tuple(float(v) for v in row) for row in _require(raw, "environment").get("environment_object_transduction_matrix", ())
+            ),
+            environment_subject_object_interaction_schema=str(
+                _require(raw, "environment").get("environment_subject_object_interaction_schema", "disabled")
+            ),
+            environment_subject_object_contact_radius=float(
+                _require(raw, "environment").get("environment_subject_object_contact_radius", 0.0)
+            ),
+            environment_subject_object_energy_cost_per_material_unit=float(
+                _require(raw, "environment").get("environment_subject_object_energy_cost_per_material_unit", 0.0)
             ),
             resource_province_centers=tuple(
                 tuple(float(component) for component in center)
@@ -2488,6 +2503,31 @@ def validate_config(cfg: SimulationConfig) -> None:
             raise ValueError("ENV-D transduction matrices must be finite")
         if not any(abs(float(v)) > 0.0 for row in field_matrix for v in row) or not any(abs(float(v)) > 0.0 for row in object_matrix for v in row):
             raise ValueError("ENV-D transduction matrices must contain at least one non-zero weight")
+
+    interaction_schema = cfg.environment.environment_subject_object_interaction_schema
+    if interaction_schema not in {"disabled", "conservative-contact-transfer-deposit-v1"}:
+        raise ValueError(
+            "environment_subject_object_interaction_schema must be disabled or "
+            "conservative-contact-transfer-deposit-v1"
+        )
+    if interaction_schema == "disabled":
+        if (
+            float(cfg.environment.environment_subject_object_contact_radius) != 0.0
+            or float(cfg.environment.environment_subject_object_energy_cost_per_material_unit) != 0.0
+        ):
+            raise ValueError("disabled ENV-E2 interaction requires inert radius/cost settings")
+    else:
+        if cfg.environment.environment_object_schema != "sparse-multi-axis-object-substrate-v1":
+            raise ValueError("ENV-E2 interaction requires the sparse object substrate")
+        from .differentiation.physiology import resource_metabolism_enabled
+        if not resource_metabolism_enabled(cfg):
+            raise ValueError("ENV-E2 interaction requires subject raw resource_store physiology")
+        radius = float(cfg.environment.environment_subject_object_contact_radius)
+        cost = float(cfg.environment.environment_subject_object_energy_cost_per_material_unit)
+        if not math.isfinite(radius) or radius <= 0.0:
+            raise ValueError("ENV-E2 contact radius must be positive and finite")
+        if not math.isfinite(cost) or cost < 0.0:
+            raise ValueError("ENV-E2 material interaction energy cost must be finite and non-negative")
 
     if cfg.environment.environment_object_process_schema not in {
         "disabled",

@@ -142,6 +142,8 @@ from .state import EntityState, StepStats, _wrap_periodic_float32
 from .subject_vm_activation import initialize_subject_vm_runtime, subject_vm_action_potentials
 from .subject_vm_trace import capture_subject_vm_objective_snapshot, commit_subject_vm_objective_events
 from .observation import RuntimeObservationMixin
+from .subject_object_interaction_runtime import SubjectObjectInteractionMixin
+from .subject_object_interaction import SubjectObjectInteractionSystem
 from .share_settlement import commit_shares, finalize_share_capacity
 from .embodied import apply_material_repair, movement_cost_with_power
 from .harvest_commit import commit_harvest_resolution
@@ -170,7 +172,7 @@ from .functional_execution import (
     initialize_functional_runtime_state,
     record_physiology_capacity_development_cost,
 )
-class Simulation(RuntimeObservationMixin, SimulationRunOrchestrationMixin, SimulationCheckpointMixin, SimulationExperimentMixin, SimulationReportingMixin):
+class Simulation(SubjectObjectInteractionMixin, RuntimeObservationMixin, SimulationRunOrchestrationMixin, SimulationCheckpointMixin, SimulationExperimentMixin, SimulationReportingMixin):
     def __init__(
         self,
         cfg: SimulationConfig,
@@ -218,6 +220,7 @@ class Simulation(RuntimeObservationMixin, SimulationRunOrchestrationMixin, Simul
         self.entities = EntityState(cfg)
         self.entity_device_version = 0
         self.environment = Environment(cfg)
+        self.subject_object_interaction_system = SubjectObjectInteractionSystem.from_config(cfg)
         self.information = InformationSystem(cfg)
         # dense zero-column performance shortcut.
         self.signal_scheduler = SignalEmissionScheduler(

@@ -2,8 +2,8 @@
 版本：**0.193.0**
 ## 当前迭代身份
 - 当前 main 版本：**`0.193.0`**
-- 进度类型：**`[EVOLVE-ENV]` ENV-F Spatial Niche Composition 已实现**
-- 当前建设边界：ENV-A～F 已完成 sparse objects、generic processes、sparse execution、环境侧 partial observation、world-only material closure 与 abiotic-gated process opportunity；ENV-F 仅用独立时空 abiotic 条件开/关既有 process，不创建材料且不读取 population/alive/outcome。下一步是低语义 subject-object interaction 所有权；Subject Graph ingress 继续保持独立。
+- 进度类型：**`[EVOLVE-ENV]` ENV-E2 Subject/Object Interaction ownership staging 已实现**
+- 当前建设边界：ENV-A～F 已完成对象/过程/观测/闭包/时空 opportunity，ENV-E2 进一步建立低语义 subject-object 守恒交互 seam；carry 复用 `resource_store`，policy/Subject Graph 尚无 endogenous intent producer。下一步转向主体侧 interaction-intent ownership；环境多元性正式资格审计继续 PARKED。
 - 当前边界：**C8d 原 panel 与独立复制均确认 transport-mediated founder-lineage demographic response；C8e 的 8/8 source 操纵/健康有效，但预注册 equal-weight communication-capacity 方向性门仅 final 4/8、repeated 4/8，为正式 `DONE-NOT-QUALIFIED`。因此不授权 `natural selection favored communication`、general fitness、de-novo communication 或 language，也不得按 C8e 结果挑轴/方向/阈值/seed/horizon。communication selection 链停止，返回独立主体/环境机制建设。**
 ## 类型化任务进度树
 ```text
@@ -46,9 +46,10 @@ SubjectEvolution
 │   ├── [DONE] ENV-D Observation Boundary：field + local sparse-object perception、subject-specific quality scaling、replaceable transduction；stable object ID 不对主体可见，policy/Subject Graph consumer 关闭
 │   ├── [DONE] ENV-E1 World-only Minimal Material Closure：复用 transfer/transform/decay 构成单一强连通 material cycle；无 Subject/population/alive/outcome feedback
 │   ├── [DONE] ENV-F Spatial Niche Composition：composable abiotic source/target object-cell gate 改变 process opportunity；守恒闭包保持且无 population/alive/outcome feedback
-│   ├── [NEXT] ENV-E2 Subject/Object Interaction：建立低语义 contact/transfer/carry/deposit 的所有权、守恒与成本边界，不以闭包/人口稳定为目标
-│   └── [PARKED] 环境多元性正式资格审计；等待 subject-object interaction 与更完整 opportunity network 达到阶段门
+│   ├── [DONE-STAGED] ENV-E2 Subject/Object Interaction：contact / transfer / carry(resource_store) / deposit 守恒 seam；无 hidden policy/Subject Graph producer
+│   └── [PARKED] 环境多元性正式资格审计；等待 endogenous subject interaction 与更完整 opportunity network 达到阶段门
 ├── [EVOLVE-SUBJECT] 主体能力演化代码
+│   ├── [NEXT] Subject/Object interaction intent owner：从主体状态/观测产生低语义 ENV-E2 intent；与 Subject Graph sensory ingress 分开治理
 │   ├── [DONE] T1～T13：统一事件、可演化 recall、表型成本与物理结算
 │   ├── [BLOCKED] 多历史 parent、多头读取与连续 retention
 │   ├── [DONE-PREREQUISITE] P1 单步 ThoughtEvent content → Subject Graph → real policy action mediation

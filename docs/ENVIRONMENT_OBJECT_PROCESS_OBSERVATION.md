@@ -1,6 +1,6 @@
 # 多元环境对象、过程与观测边界
 
-版本：ENV-A～E1 已实现；ENV-F 设计冻结
+版本：ENV-A～F 与 ENV-E2 interaction seam 已实现
 
 ## 1. 目的
 
@@ -342,9 +342,20 @@ spatial index 是由 authoritative object position 派生的 cache，不进入�
 
 ENV-E1 明确 `world_only=true`：不读取 entity、lineage、group、alive、population 或 experiment outcome，不根据主体状态调节 source/sink，也不提供 subject-object action。主体不同生命周期/能力阶段对未来生态循环的参与强度可能成为重要干扰因素，但当前只保留为 **future tip**：等低语义 subject-object interaction 真正引入、且阶段依赖耦合成为观察到或设计上实际相关的问题时再处理，不为此提前开实验分支。
 
-### ENV-E2 — Subject/Object Interaction — DEFERRED
+### ENV-E2 — Subject/Object Interaction Ownership — DONE-STAGED
 
-`contact / transfer / carry / deposit` 等低语义主体—对象交互仍未实现。它们不属于 ENV-E1 的 world-only 闭包资格，也不应为了维持人口或闭包稳定而被提前注入。是否在 ENV-F 前后启用，由空间生态位建设与主体所有权边界决定。
+已实现 opt-in `conservative-contact-transfer-deposit-v1`，但当前只建立 runtime ownership seam，不把新交互塞进 legacy `Action` 枚举，也不把 ENV-D carrier 直接映射成 Subject Graph port。
+
+- `contact`：仅验证主体/对象身份与周期空间接触半径，不改变 material；
+- `transfer`：object material → `EntityState.resource_store`；
+- `carry`：不是新的高语义动作或对象状态，材料进入已有 `resource_store` 后即由主体携带；若配置启用既有 `raw-store-mobility-burden-v1`，后续移动继续由 `runtime.load_burden` 结算客观负载成本；
+- `deposit`：`EntityState.resource_store` → object material；
+- material movement 另支付冻结的 `energy_cost_per_material_unit`，不添加 reward/utility；
+- 同一 object stock、同一 subject store room/stock 与同一 subject energy budget 的竞争请求都从不可变 pre-state 同步读取，并按需求比例缩放，因此 intent/list 顺序不是世界语义；
+- normal `Simulation.run()` 没有隐藏 intent producer；policy 与 Subject Graph consumer 均为 false。显式 staging API 若实际提交 interaction，会在 `scientific_validity()` 中标记 provenance violation，直到后续主体侧 intent owner 被单独实现并资格化；
+- checkpoint/clone 保存 interaction accounting；启用 ENV-E2 时若 checkpoint 缺该历史则硬失败，不从当前配置伪造历史。
+
+ENV-E2 不承诺主体已经“学会拿取/搬运/存放物品”。它只冻结主体进入 object/material circulation 所需的低语义物理 seam。主体不同生命周期/能力阶段的参与强度仍只保留为 future tip；等 endogenous interaction 真正存在并出现阶段依赖扰动时再处理，不预设补偿机制。
 
 ### ENV-F — Spatial Niche Composition — DONE
 

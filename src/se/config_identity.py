@@ -147,6 +147,19 @@ def strip_checkpoint_inactive_extensions(payload: dict[str, Any]) -> dict[str, A
         ):
             environment.pop(key, None)
 
+    if (
+        isinstance(environment, dict)
+        and environment.get("environment_subject_object_interaction_schema", "disabled") == "disabled"
+        and float(environment.get("environment_subject_object_contact_radius", 0.0)) == 0.0
+        and float(environment.get("environment_subject_object_energy_cost_per_material_unit", 0.0)) == 0.0
+    ):
+        for key in (
+            "environment_subject_object_interaction_schema",
+            "environment_subject_object_contact_radius",
+            "environment_subject_object_energy_cost_per_material_unit",
+        ):
+            environment.pop(key, None)
+
     information = payload.get("information", {})
     if isinstance(information, dict):
         if (
@@ -354,6 +367,19 @@ def strip_inactive_extensions(payload: dict[str, Any]) -> dict[str, Any]:
             "environment_object_observation_capacity",
             "environment_field_transduction_matrix",
             "environment_object_transduction_matrix",
+        ):
+            environment.pop(key, None)
+
+    if (
+        isinstance(environment, dict)
+        and environment.get("environment_subject_object_interaction_schema", "disabled") == "disabled"
+        and float(environment.get("environment_subject_object_contact_radius", 0.0)) == 0.0
+        and float(environment.get("environment_subject_object_energy_cost_per_material_unit", 0.0)) == 0.0
+    ):
+        for key in (
+            "environment_subject_object_interaction_schema",
+            "environment_subject_object_contact_radius",
+            "environment_subject_object_energy_cost_per_material_unit",
         ):
             environment.pop(key, None)
 
