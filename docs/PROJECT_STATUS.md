@@ -3,7 +3,7 @@
 ## 当前迭代身份
 - 当前 main 版本：**`0.193.0`**
 - **SG-11R0 重新审查**：A/B/C/D/E0 的既有“窄归因→写→行为”资格结论已降级。B 的因果变量被直接编码且用 searched separating tick 构造完美双解离；C 由 event-ID 奇偶映射 101/102 并人工注入 eligibility/proposal；D 由 target ID 固定映射两个 experiment actuator；E0 虽有 5 candidate/permutation/cut，但 causal score=1、三 distractor=0 且 DAG 不参与 selector。现仅保留各机制 smoke。
-- **SG-11R1/R2 已建**：R1 证明真实 `activate()` pre-activation eligibility 可在无 event-ID/slot helper 下冻结；R2 进一步只读解析普通 `commit_objective_events()` 已提交 trace 中的 graph-produced proposal + exact eligibility/target binding。event-ID 改码、node-slot permutation、非 latest-event lookup 均保持 stable provenance；eligibility/proposal 任一 cut 都严格 none/no-fallback。未新增 checkpoint/长期 eligibility memory；B/E0 attribution 难度与 SG-11C multi-event consensus 仍未资格，因此多行为 owner 继续阻塞。
+- **SG-11R1～R4 已建**：R1/R2 资格真实 eligibility + committed proposal/target provenance；R3 将候选 membership 收回 runtime-owned retained ThoughtEvent arena。R4 新增只读 runtime-history label-free linear scorer：5 个同时候选、全部非空且真实 parent-chain，candidate position 覆盖 5 槽，permutation、dense token/fact 正交改码、event-ID 改码均不变，causal cut→none，并拒绝伪造 candidate ID/token。但冻结任务仍可被简单线性关联解决且 scorer 不使用 DAG/不自动激活，因此 difficult/general attribution、SG-11C live-write 与多行为 owner 继续阻塞。
 - 当前边界：**C8d 原 panel 与独立复制均确认 transport-mediated founder-lineage demographic response；C8e 的 8/8 source 操纵/健康有效，但预注册 equal-weight communication-capacity 方向性门仅 final 4/8、repeated 4/8，为正式 `DONE-NOT-QUALIFIED`。因此不授权 `natural selection favored communication`、general fitness、de-novo communication 或 language，也不得按 C8e 结果挑轴/方向/阈值/seed/horizon。communication selection 链停止，返回独立主体/环境机制建设。**
 ## 类型化任务进度树
 ```text
@@ -60,7 +60,7 @@ SubjectEvolution
 │   ├── [DONE-NOT-QUALIFIED] 128-founder 1920面板；机制门通过但共同support最低6<8
 │   ├── [DONE-SCALE] paired 256-founder / 16×16规模修复；support最低12，仅资格化底物
 │   ├── [DONE-REPLICATED] 新seed `14301～14306` 256-founder独立复现；support最低12，四block与因果有效性全部通过
-│   ├── [DONE-PREREQUISITE] SG-11R0～R3：真实 eligibility/proposal/target provenance + runtime-state 7-candidate ThoughtEvent snapshot substrate 已资格；credit scorer、相似 noncausal distractor 与 SG-11C consensus 仍阻塞
+│   ├── [DONE-PREREQUISITE] SG-11R0～R4：provenance + runtime-owned candidate substrate + label-free linear scorer 已资格；困难 DAG/temporal attribution、automatic owner 与 SG-11C consensus 仍阻塞
 │   ├── [DONE-PREREQUISITE] COMM-C1～C3：neutral receiver seam、legacy adapter、role-neutral Subject Graph sender projection与content-independent cost
 │   ├── [DONE] COMM-C4/C4b：generic shuffle未资格；balanced-opposite版完整因果通信链资格
 │   ├── [DONE-REPLICATED] COMM-C5/C5R固定instrument生态桥；原panel support最低12，独立`15201～15206` support最低11，72/72均有效
