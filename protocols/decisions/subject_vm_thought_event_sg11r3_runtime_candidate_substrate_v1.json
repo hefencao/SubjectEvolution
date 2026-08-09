@@ -1,0 +1,71 @@
+{
+  "schema": "se-subject-vm-thought-event-sg11r3-runtime-candidate-substrate-decision-v1",
+  "status": "runtime-state-historical-candidate-substrate-qualified-credit-selection-still-blocked",
+  "scientific_review": {
+    "pre_r3_sg11b_selector_owner": "experiment-observer-only",
+    "ordinary_runtime_credit_selector_before_r3": false,
+    "implication": "hardening an observer-side candidate panel alone cannot establish endogenous delayed attribution"
+  },
+  "implementation": {
+    "owner": "se.subject_vm.attribution_candidates.snapshot_runtime_historical_attribution_candidates",
+    "source": "runtime-owned retained SubjectVMThoughtEventArena",
+    "read_only": true,
+    "checkpoint_schema_changed": false,
+    "candidate_truncation": false,
+    "experiment_supplied_candidate_membership": false,
+    "experiment_supplied_candidate_roles": false,
+    "exports": [
+      "token",
+      "parent_count",
+      "parent_event_ids",
+      "parent_weights",
+      "event identity/tick for provenance only"
+    ],
+    "storage_ring_slot_exported": false,
+    "event_identity_source": "ordinary objective-event commit IDs; numeric values are provenance only",
+    "shared_runtime_code_changed": false,
+    "endogenous_activation_owner_built": false
+  },
+  "smoke": {
+    "seed": 14101,
+    "subjects": 8,
+    "history_ticks": 7,
+    "intact_candidate_count": 7,
+    "intact_nonempty_token_count": 7,
+    "intact_parent_linked_candidate_count": 6,
+    "storage_ring_permutation_invariant": true,
+    "zero_content_descendants_empty": true,
+    "corrected_cut_parent_counts": [
+      0,
+      1,
+      1,
+      1,
+      0,
+      1,
+      1
+    ]
+  },
+  "candidate_space_task_difficulty_shortcut_audit": {
+    "candidate_array_position_may_be_scoring_feature": false,
+    "event_id_numeric_magnitude_may_be_scoring_feature": false,
+    "event_tick_or_delay_may_be_causal_label": false,
+    "experiment_arm_or_role_may_be_scoring_feature": false,
+    "future_selector_requires_candidate_permutation_invariance": true,
+    "true_similar_noncausal_distractors_present": false,
+    "credit_scoring_owner_built": false,
+    "task_difficulty_qualified": false
+  },
+  "authorized_claims": [
+    "SubjectVM library can enumerate the full bounded retained historical ThoughtEvent candidate set from runtime-owned arena state",
+    "candidate records expose real nonempty token content and immutable parent-DAG metadata",
+    "candidate snapshot is independent of storage-ring slot placement"
+  ],
+  "forbidden_claims": [
+    "historical causal attribution is qualified",
+    "realistic multi-distractor attribution is qualified",
+    "SG-11C live-write is requalified",
+    "ordinary-runtime behavioral learning is qualified"
+  ],
+  "next_gate": "Build an endogenous permutation-invariant attribution scorer against similar noncausal runtime-owned candidates with representation-equivalent recoding and causal-cut-to-none; only then re-review SG-11C aggregation/consensus.",
+  "decision_sha256": "5a335447585ed9d139587732771e8fa0489b08f5657a8792165ca4be60a526af"
+}

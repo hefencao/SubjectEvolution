@@ -60,7 +60,7 @@ SubjectEvolution
 │   ├── [DONE-NOT-QUALIFIED] 128-founder 1920面板；机制门通过但共同support最低6<8
 │   ├── [DONE-SCALE] paired 256-founder / 16×16规模修复；support最低12，仅资格化底物
 │   ├── [DONE-REPLICATED] 新seed `14301～14306` 256-founder独立复现；support最低12，四block与因果有效性全部通过
-│   ├── [DONE-PREREQUISITE] SG-11R0～R2：撤销 A～E0 过强资格；真实 eligibility 与 committed proposal/target provenance 已资格，shortcut-resistant attribution 与 SG-11C consensus 仍阻塞
+│   ├── [DONE-PREREQUISITE] SG-11R0～R3：真实 eligibility/proposal/target provenance + runtime-state 7-candidate ThoughtEvent snapshot substrate 已资格；credit scorer、相似 noncausal distractor 与 SG-11C consensus 仍阻塞
 │   ├── [DONE-PREREQUISITE] COMM-C1～C3：neutral receiver seam、legacy adapter、role-neutral Subject Graph sender projection与content-independent cost
 │   ├── [DONE] COMM-C4/C4b：generic shuffle未资格；balanced-opposite版完整因果通信链资格
 │   ├── [DONE-REPLICATED] COMM-C5/C5R固定instrument生态桥；原panel support最低12，独立`15201～15206` support最低11，72/72均有效
