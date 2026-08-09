@@ -82,7 +82,8 @@ SubjectEvolution
 └── [DOC-GOV] 文档治理
     ├── [DONE] T28 全面板失败边界与 T29 draw-margin 审计授权冻结
     ├── [DONE] T29 方向特异性失败与当前 donor route 关闭
-    └── [DONE] HOLD/PROMOTE/ARCHIVE、延迟挑拣与 main 晋升门
+    ├── [DONE] HOLD/PROMOTE/ARCHIVE、延迟挑拣与 main 晋升门
+    └── [DONE] 连续负结果路线恢复审查：强制回到项目能力资产/替代根因，禁止局部任务树驱动 calibration chasing 或轻率 PARKED
 ```
 ## 探索与 main 晋升边界
 后续 `[PARAM-EXP]` 和 `[BRANCH-EXP]` 默认使用 `HOLD`：允许在分支上连续提交、冻结项目外证据并生成 exploration snapshot，但不改 main 版本、不写 CHANGELOG、不整体 merge，也不自动执行全量测试。没有重要证据、复用工具、正式默认参数或真实修复时，分支记录为 `HOLD/ARCHIVE`。
