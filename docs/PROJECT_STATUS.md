@@ -54,7 +54,7 @@ SubjectEvolution
 │   ├── [DONE] T1～T13：统一事件、可演化 recall、表型成本与物理结算
 │   ├── [BLOCKED] 多历史 parent、多头读取与连续 retention
 │   ├── [DONE-PREREQUISITE] P1 单步 ThoughtEvent content → Subject Graph → real policy action mediation
-│   ├── [DONE-PREREQUISITE] P2 4/6/8-tick delayed chain-to-action；ordinary memory/node-state bypass已消融
+│   ├── [DONE-PREREQUISITE] P2 4/6/8-tick delayed chain-to-action；cut-chain 全程禁 recall 语义缺陷已修正并以原 6-seed formal panel 重跑通过
 │   ├── [DONE-PREREQUISITE] P3 matched reactive/delayed temporal-contingency environment
 │   ├── [DONE-PREREQUISITE] P4c 480-tick生态因果有效性；独立6-source panel资格
 │   ├── [DONE-NOT-QUALIFIED] 128-founder 1920面板；机制门通过但共同support最低6<8
