@@ -55,10 +55,11 @@ def _state(simulation: "Simulation", rows: np.ndarray) -> np.ndarray:
 def capture_subject_vm_objective_snapshot(
     simulation: "Simulation", intents: ActionIntentBatch
 ) -> SubjectVMObjectiveSnapshot | None:
-    """Capture facts for a new token event or an active evaluation window."""
+    """Capture facts for token trace, evaluation, or one-step feedback ingress."""
     if not (
         simulation.subject_vm.has_pending_thought_tokens
         or simulation.subject_vm.has_active_evaluation_windows
+        or simulation.subject_vm.feedback_ingress_enabled
     ):
         return None
     rows = np.asarray(intents.carrier_index, dtype=np.int32)
@@ -103,7 +104,7 @@ def commit_subject_vm_objective_events(
     snapshot: SubjectVMObjectiveSnapshot | None,
     resolutions: ActionResolutionBatch,
 ) -> SubjectVMAssociationPhysicalCostBatch | None:
-    """Record token events and/or score-free evaluation-window facts."""
+    """Commit token/evaluation facts and/or overwrite one-step feedback state."""
     if snapshot is None:
         return None
     if int(snapshot.tick) != int(simulation.tick):

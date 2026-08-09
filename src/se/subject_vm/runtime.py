@@ -12,6 +12,10 @@ from .activation import SubjectVMActivationResult, execute_activation
 from .activation_contribution import snapshot_temporary_write_lineage
 from .config import SubjectVMConfig
 from .eligibility import SubjectVMLocalEligibilityUsage
+from .feedback_ingress import (
+    commit_latest_objective_feedback,
+    read_latest_objective_feedback,
+)
 from .evaluation import SubjectVMEvaluationLedger
 from .lifecycle import inherit_birth_rows, release_dead_rows
 from .live_write import SubjectVMLiveWriteLedger
@@ -202,6 +206,7 @@ class SubjectVMActivationAccounting:
     output_contribution_units: int = 0
     token_contribution_units: int = 0
     recall_ingress_contribution_units: int = 0
+    feedback_ingress_contribution_units: int = 0
     last_activation_tick: int = -1
 
     def record(self, result: SubjectVMActivationResult) -> None:
@@ -215,6 +220,7 @@ class SubjectVMActivationAccounting:
         self.output_contribution_units += usage.output_contributions
         self.token_contribution_units += usage.token_contributions
         self.recall_ingress_contribution_units += usage.recall_ingress_contributions
+        self.feedback_ingress_contribution_units += usage.feedback_ingress_contributions
         self.last_activation_tick = usage.tick
 
 
@@ -397,6 +403,10 @@ class SubjectVMRuntime:
     @property
     def trace_enabled(self) -> bool:
         return self.cfg.trace_enabled
+
+    @property
+    def feedback_ingress_enabled(self) -> bool:
+        return self.cfg.feedback_ingress.enabled
 
     @property
     def thought_event_enabled(self) -> bool:
@@ -726,6 +736,15 @@ class SubjectVMRuntime:
                     ingress_cost_units=recall_ingress_units,
                 )
 
+        feedback_selection = None
+        if self.cfg.feedback_ingress.enabled:
+            feedback_selection = read_latest_objective_feedback(
+                self.storage,
+                rows=np.asarray(rows, dtype=np.int32),
+                tick=int(tick),
+                fact_clip=float(self.cfg.feedback_ingress.fact_clip),
+            )
+
         result = execute_activation(
             self.storage,
             rows=rows,
@@ -745,6 +764,15 @@ class SubjectVMRuntime:
             ),
             recall_content_mode=(
                 None if recall_selection is None else recall_selection.content_mode
+            ),
+            feedback_values=(
+                None if feedback_selection is None else feedback_selection.values
+            ),
+            feedback_event_ids=(
+                None if feedback_selection is None else feedback_selection.event_ids
+            ),
+            feedback_event_ticks=(
+                None if feedback_selection is None else feedback_selection.event_ticks
             ),
         )
         self.activation_accounting.record(result)
@@ -773,16 +801,20 @@ class SubjectVMRuntime:
     def commit_objective_events(
         self, batch: SubjectVMObjectiveEventBatch
     ) -> SubjectVMAssociationPhysicalCostBatch | None:
-        if not self.trace_enabled or self.trace_storage is None or self.storage is None:
-            raise RuntimeError("subject_vm token/event trace is not enabled")
+        if self.storage is None:
+            raise RuntimeError("subject_vm objective event requires enabled storage")
         self.last_association_physical_cost_batch = None
+        if self.cfg.feedback_ingress.enabled:
+            commit_latest_objective_feedback(self.storage, batch)
         if self.evaluation_ledger is not None:
             self.evaluation_ledger.observe(batch)
         if self._pending_thought_tokens is None:
             self._pending_thought_event_recall = None
-            if self.evaluation_ledger is None:
+            if self.evaluation_ledger is None and not self.cfg.feedback_ingress.enabled:
                 raise RuntimeError("subject_vm objective event has no pending thought token")
             return None
+        if not self.trace_enabled or self.trace_storage is None:
+            raise RuntimeError("subject_vm pending thought token requires token/event trace")
         self.last_association_physical_cost_batch = self.trace_storage.append(
             batch,
             self._pending_thought_tokens,

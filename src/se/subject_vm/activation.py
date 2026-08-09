@@ -16,6 +16,7 @@ import numpy as np
 from .activation_contribution import (
     SubjectVMActivationContributionBatch,
 )
+from .config import SUBJECT_VM_FEEDBACK_EVENT_WIDTH
 from .binding import (
     SubjectVMTargetCandidateBatch,
     snapshot_pre_activation_target_candidates,
@@ -47,6 +48,7 @@ class SubjectVMActivationUsage:
     output_contributions: int
     token_contributions: int
     recall_ingress_contributions: int
+    feedback_ingress_contributions: int
     retained_state_values: int
 
 
@@ -110,6 +112,9 @@ def execute_activation(
     recalled_event_ids: np.ndarray | None = None,
     recalled_event_ticks: np.ndarray | None = None,
     recall_content_mode: str | None = None,
+    feedback_values: np.ndarray | None = None,
+    feedback_event_ids: np.ndarray | None = None,
+    feedback_event_ticks: np.ndarray | None = None,
 ) -> SubjectVMActivationResult:
     """Execute bounded activation and optional graph-defined token readout."""
     normalized_rows = storage._rows(rows)
@@ -146,6 +151,29 @@ def execute_activation(
             raise ValueError("subject_vm recall parent must predate activation tick")
         if np.any(recall_event_ticks[~selected] != -1) or np.any(recall_tokens[~selected] != 0.0):
             raise ValueError("subject_vm missing recall parent requires zero content")
+    feedback_width = SUBJECT_VM_FEEDBACK_EVENT_WIDTH
+    if feedback_values is None:
+        feedback = np.zeros((normalized_rows.size, feedback_width), dtype=np.float32)
+        feedback_ids = np.zeros(normalized_rows.size, dtype=np.uint64)
+        feedback_ticks = np.full(normalized_rows.size, -1, dtype=np.int64)
+    else:
+        feedback = np.asarray(feedback_values, dtype=np.float32)
+        feedback_ids = np.asarray(feedback_event_ids, dtype=np.uint64)
+        feedback_ticks = np.asarray(feedback_event_ticks, dtype=np.int64)
+        if not storage.cfg.feedback_ingress.enabled:
+            raise ValueError("subject_vm activation received feedback while feedback ingress is disabled")
+        if feedback.shape != (normalized_rows.size, feedback_width):
+            raise ValueError("subject_vm feedback batch shape mismatch")
+        if feedback_ids.shape != (normalized_rows.size,) or feedback_ticks.shape != (normalized_rows.size,):
+            raise ValueError("subject_vm feedback event identity batch shape mismatch")
+        if np.any(~np.isfinite(feedback)):
+            raise ValueError("subject_vm feedback batch must be finite")
+        selected_feedback = feedback_ids != 0
+        if np.any(feedback_ticks[selected_feedback] >= int(tick)):
+            raise ValueError("subject_vm feedback event must predate activation tick")
+        if np.any(feedback_ticks[~selected_feedback] != -1) or np.any(feedback[~selected_feedback] != 0.0):
+            raise ValueError("subject_vm missing feedback event requires zero content")
+
     if normalized_rows.size and np.any(~storage.occupied[normalized_rows]):
         raise ValueError("subject_vm activation rows must be occupied")
     capture_rows = (
@@ -196,6 +224,7 @@ def execute_activation(
     output_contributions = 0
     token_contributions = 0
     recall_ingress_contributions = 0
+    feedback_ingress_contributions = 0
     contribution_records: list[dict[str, Any]] = []
     contribution_rows: list[int] = []
 
@@ -215,6 +244,8 @@ def execute_activation(
                         "recalled_event_id": int(recall_event_ids[batch_index]),
                         "recalled_event_tick": int(recall_event_ticks[batch_index]),
                         "recall_content_mode": recall_mode,
+                        "feedback_event_id": int(feedback_ids[batch_index]),
+                        "feedback_event_tick": int(feedback_ticks[batch_index]),
                         "temporary_write_lineage": list(lineage_by_row.get(int(row), [])),
                         "node_activations": [],
                         "edge_transmissions": [],
@@ -262,6 +293,17 @@ def execute_activation(
                     recall_contribution = recall_gate * recall_value
                     accumulator += recall_contribution
                     recall_ingress_contributions += 1
+
+                feedback_port = int(storage.node_feedback_port[row, node])
+                feedback_value = 0.0
+                feedback_gate = 0.0
+                feedback_contribution = 0.0
+                if feedback_port >= 0:
+                    feedback_value = float(feedback[batch_index, feedback_port])
+                    feedback_gate = float(storage.node_feedback_gate[row, node])
+                    feedback_contribution = feedback_gate * feedback_value
+                    accumulator += feedback_contribution
+                    feedback_ingress_contributions += 1
 
                 incoming_total = 0.0
                 if storage.edge_capacity:
@@ -360,6 +402,10 @@ def execute_activation(
                             "recall_value": recall_value if recall_port >= 0 else None,
                             "recall_gate": recall_gate,
                             "recall_contribution": recall_contribution,
+                            "feedback_port": feedback_port,
+                            "feedback_value": feedback_value if feedback_port >= 0 else None,
+                            "feedback_gate": feedback_gate,
+                            "feedback_contribution": feedback_contribution,
                             "incoming_edge_contribution": float(incoming_total),
                             "accumulator": float(accumulator),
                             "operator_argument": operator_argument,
@@ -440,6 +486,8 @@ def execute_activation(
                     "recalled_event_id": int(recall_event_ids[batch_index]),
                     "recalled_event_tick": int(recall_event_ticks[batch_index]),
                     "recall_content_mode": recall_mode,
+                    "feedback_event_id": int(feedback_ids[batch_index]),
+                    "feedback_event_tick": int(feedback_ticks[batch_index]),
                     "temporary_write_lineage": list(lineage_by_row.get(int(row), [])),
                     "node_activations": node_records,
                     "edge_transmissions": edge_records,
@@ -465,6 +513,7 @@ def execute_activation(
         output_contributions=output_contributions,
         token_contributions=token_contributions,
         recall_ingress_contributions=recall_ingress_contributions,
+        feedback_ingress_contributions=feedback_ingress_contributions,
         retained_state_values=int(np.count_nonzero(storage.node_state[normalized_rows])),
     )
     thought_tokens = None

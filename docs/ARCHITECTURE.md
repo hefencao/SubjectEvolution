@@ -155,6 +155,8 @@ activation adapter 读取获准的客观输入端口，按确定性阶段顺序�
 
 同一 phase 内的数组顺序不得产生隐藏的零延迟依赖。delayed edge 只能读取明确保留的先前状态。
 
+FB-I1 提供默认关闭的 one-step objective-feedback ingress：每个稳定主体只保留上一条已结算 event 的实际 Action one-hot 与 21 维 Objective-Fact，且只能在严格更晚 tick 由 `node_feedback_port/node_feedback_gate` 读入普通 graph node。该 carrier 被下一条 settled event 覆盖，不是 ThoughtEvent、长期 trace、reward/value、预测器或独立 learning store，也不能直接改写 Action；出生只继承 port/gate，lifetime feedback 清零。
+
 ### 7.3 长期事件 trace
 
 长期 trace 只保存固定宽度 continuous token 和有限的 post-commit Objective-Fact。它不保存完整执行路径、activation mask、全部 node/edge 身份历史或人类语义标签。

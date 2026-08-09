@@ -1,0 +1,59 @@
+{
+  "schema": "se-subject-vm-feedback-ingress-fbi1-decision-v1",
+  "stage": "FB-I1",
+  "status": "done-substrate",
+  "scope": "default-off one-step previous settled Action plus Objective-Fact ingress into ordinary Subject Graph nodes",
+  "runtime_components": [
+    "src/se/subject_vm/feedback_ingress.py",
+    "src/se/subject_vm/activation.py",
+    "src/se/subject_vm/runtime.py",
+    "src/se/runtime/subject_vm_trace.py"
+  ],
+  "storage_contract": {
+    "feedback_event_width": 29,
+    "action_one_hot_width": 8,
+    "objective_fact_width": 21,
+    "history_depth": 1,
+    "previous_actual_sampled_action": true,
+    "strictly_prior_tick_only": true,
+    "same_tick_read_forbidden": true,
+    "overwritten_on_next_settled_event": true,
+    "thought_event_emission_required": false,
+    "token_trace_required": false,
+    "lifetime_learning_store": false
+  },
+  "graph_contract": {
+    "node_feedback_port": true,
+    "node_feedback_gate": true,
+    "ordinary_node_operator_required": true,
+    "ordinary_action_potential_output_required": true,
+    "direct_action_override": false,
+    "reward_or_value_input": false,
+    "causal_label_input": false,
+    "confidence_input": false
+  },
+  "lifecycle_contract": {
+    "port_gate_structurally_inherited": true,
+    "latest_feedback_inherited_by_child": false,
+    "compaction_preserves_current_owner_feedback": true,
+    "checkpoint_clone_preserve_feedback": true,
+    "storage_v7_restore_defaults_feedback_off": true
+  },
+  "audit_contract": {
+    "activation_contribution_records_feedback_event_id_tick": true,
+    "activation_contribution_records_port_gate_value_contribution": true,
+    "global_feedback_ingress_contribution_accounting": true
+  },
+  "scientific_interpretation": "FB-I1 establishes a role-neutral action→settled-consequence→next-tick-graph causal substrate. It does not establish online reinforcement learning, delayed credit assignment, beneficial adaptation, or natural selection for feedback use.",
+  "authorization": {
+    "subject_vm_feedback_ingress_substrate": true,
+    "feedback_path_birth_mutation": false,
+    "feedback_path_physical_cost": false,
+    "long_horizon_feedback_evolution": false,
+    "reinforcement_learning": false,
+    "legacy_f1_required_before_subject_vm_work": false,
+    "sg11_reopen": false
+  },
+  "next_boundary": "FB-I2 may add bounded birth mutation and content-independent physical cost for node_feedback_port/node_feedback_gate. Only after those contracts and turnover health qualify may a high-feedback-density long-horizon evolution panel test whether feedback-using graph structure is selected.",
+  "decision_sha256": "768a825e38c2e26a06f4423871b77e48ade8e1b16976d96330a6db3049686acf"
+}

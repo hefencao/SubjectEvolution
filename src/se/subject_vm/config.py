@@ -56,6 +56,8 @@ SUBJECT_VM_RECALL_STRUCTURE_COST_DISABLED_SCHEMA = "disabled"
 SUBJECT_VM_RECALL_STRUCTURE_COST_SCHEMA = "phenotype-sensitive-recall-structure-cost-v1"
 SUBJECT_VM_RECALL_PHYSICAL_COST_DISABLED_SCHEMA = "disabled"
 SUBJECT_VM_RECALL_PHYSICAL_COST_SCHEMA = "recall-structure-physical-energy-coupling-v1"
+SUBJECT_VM_FEEDBACK_INGRESS_DISABLED_SCHEMA = "disabled"
+SUBJECT_VM_FEEDBACK_INGRESS_SCHEMA = "latest-prior-action-objective-fact-ingress-v1"
 SUBJECT_VM_SIGNAL_PROJECTION_DISABLED_SCHEMA = "disabled"
 SUBJECT_VM_SIGNAL_PROJECTION_SCHEMA = "bounded-role-neutral-node-carrier-v1"
 SUBJECT_VM_SIGNAL_PROJECTION_EVOLUTION_DISABLED_SCHEMA = "disabled"
@@ -75,6 +77,8 @@ SUBJECT_VM_THOUGHT_EVENT_RECALL_CONTENT_MODES = (
     "deterministic-cross-subject-shuffle-control",
 )
 SUBJECT_VM_MODULATION_FACT_WIDTH = 21
+SUBJECT_VM_FEEDBACK_ACTION_WIDTH = 8
+SUBJECT_VM_FEEDBACK_EVENT_WIDTH = SUBJECT_VM_FEEDBACK_ACTION_WIDTH + SUBJECT_VM_MODULATION_FACT_WIDTH
 SUBJECT_VM_MODULATION_TARGET_NAMES = (
     "node-bias",
     "node-input-gate",
@@ -418,6 +422,23 @@ class SubjectVMThoughtEventConfig:
     recall: SubjectVMThoughtEventRecallConfig = SubjectVMThoughtEventRecallConfig()
 
 
+
+
+@dataclass(frozen=True)
+class SubjectVMFeedbackIngressConfig:
+    """FB-I1 role-neutral one-step action/consequence feedback ingress.
+
+    The ingress exposes only the immediately preceding settled Action one-hot
+    plus its continuous Objective-Fact coordinates. It assigns no value,
+    reward, confidence or causal label and keeps no lifetime learning store.
+    Mutation/evolution of feedback ingress structure is outside FB-I1.
+    """
+
+    schema: str = SUBJECT_VM_FEEDBACK_INGRESS_DISABLED_SCHEMA
+    enabled: bool = False
+    fact_clip: float = 0.0
+    max_ingress_paths: int = 0
+
 @dataclass(frozen=True)
 class SubjectVMSignalProjectionEvolutionConfig:
     """Heritable role-neutral carrier-port mutation contract."""
@@ -512,6 +533,7 @@ class SubjectVMConfig:
     live_write: SubjectVMLiveWriteConfig = SubjectVMLiveWriteConfig()
     evaluation: SubjectVMEvaluationConfig = SubjectVMEvaluationConfig()
     thought_event: SubjectVMThoughtEventConfig = SubjectVMThoughtEventConfig()
+    feedback_ingress: SubjectVMFeedbackIngressConfig = SubjectVMFeedbackIngressConfig()
     signal_projection: SubjectVMSignalProjectionConfig = SubjectVMSignalProjectionConfig()
     signal_target_projection: SubjectVMSignalTargetProjectionConfig = SubjectVMSignalTargetProjectionConfig()
 
@@ -1115,6 +1137,23 @@ def _load_thought_event_config(raw: Any) -> SubjectVMThoughtEventConfig:
     )
 
 
+def _load_feedback_ingress_config(raw: Any) -> SubjectVMFeedbackIngressConfig:
+    if raw is None:
+        return SubjectVMFeedbackIngressConfig()
+    if not isinstance(raw, Mapping):
+        raise ValueError("subject_vm.feedback_ingress must be an object")
+    allowed = {"schema", "enabled", "fact_clip", "max_ingress_paths"}
+    unknown = sorted(set(raw) - allowed)
+    if unknown:
+        raise ValueError(f"unknown subject_vm.feedback_ingress fields: {unknown}")
+    return SubjectVMFeedbackIngressConfig(
+        schema=str(raw.get("schema", SUBJECT_VM_FEEDBACK_INGRESS_DISABLED_SCHEMA)),
+        enabled=bool(raw.get("enabled", False)),
+        fact_clip=float(raw.get("fact_clip", 0.0)),
+        max_ingress_paths=int(raw.get("max_ingress_paths", 0)),
+    )
+
+
 def _load_signal_projection_evolution_config(raw: Any) -> SubjectVMSignalProjectionEvolutionConfig:
     if raw is None:
         return SubjectVMSignalProjectionEvolutionConfig()
@@ -1253,6 +1292,7 @@ def load_subject_vm_config(raw: Mapping[str, Any] | None) -> SubjectVMConfig:
         "live_write",
         "evaluation",
         "thought_event",
+        "feedback_ingress",
         "signal_projection",
         "signal_target_projection",
     }
@@ -1302,6 +1342,7 @@ def load_subject_vm_config(raw: Mapping[str, Any] | None) -> SubjectVMConfig:
         live_write=_load_live_write_config(raw.get("live_write")),
         evaluation=_load_evaluation_config(raw.get("evaluation")),
         thought_event=_load_thought_event_config(raw.get("thought_event")),
+        feedback_ingress=_load_feedback_ingress_config(raw.get("feedback_ingress")),
         signal_projection=_load_signal_projection_config(raw.get("signal_projection")),
         signal_target_projection=_load_signal_target_projection_config(raw.get("signal_target_projection")),
     )
@@ -1855,6 +1896,20 @@ def _validate_evaluation(
         raise ValueError("subject_vm evaluation counted costs must be in [0, 1000000]")
 
 
+def _validate_feedback_ingress(cfg: SubjectVMFeedbackIngressConfig) -> None:
+    if cfg.schema != SUBJECT_VM_FEEDBACK_INGRESS_SCHEMA or not cfg.enabled:
+        raise ValueError("enabled subject_vm feedback ingress requires the approved FB-I1 schema")
+    if not 0.0 < float(cfg.fact_clip) <= 1_000_000.0:
+        raise ValueError("subject_vm feedback ingress fact_clip must be in (0, 1000000]")
+    if not 1 <= int(cfg.max_ingress_paths) <= 64:
+        raise ValueError("subject_vm feedback ingress max_ingress_paths must be in [1, 64]")
+
+
+def _validate_disabled_feedback_ingress(cfg: SubjectVMFeedbackIngressConfig) -> None:
+    if cfg != SubjectVMFeedbackIngressConfig():
+        raise ValueError("disabled subject_vm feedback ingress requires exact defaults")
+
+
 def _validate_signal_projection(cfg: SubjectVMSignalProjectionConfig) -> None:
     if cfg.schema != SUBJECT_VM_SIGNAL_PROJECTION_SCHEMA or not cfg.enabled:
         raise ValueError("enabled subject_vm signal projection requires the approved schema")
@@ -1938,6 +1993,12 @@ def _validate_disabled_signal_target_projection(cfg: SubjectVMSignalTargetProjec
 def validate_subject_vm_config(cfg: SubjectVMConfig) -> None:
     """Validate the frozen Stage-1 through Stage-3C-5 contracts."""
     if cfg.enabled:
+        if cfg.feedback_ingress.enabled:
+            _validate_feedback_ingress(cfg.feedback_ingress)
+            if not cfg.activation_enabled:
+                raise ValueError("subject_vm feedback ingress requires active graph execution")
+        else:
+            _validate_disabled_feedback_ingress(cfg.feedback_ingress)
         if cfg.signal_projection.enabled:
             _validate_signal_projection(cfg.signal_projection)
             if not cfg.activation_enabled:
@@ -2120,6 +2181,7 @@ def validate_subject_vm_config(cfg: SubjectVMConfig) -> None:
     _validate_disabled_live_write(cfg.live_write)
     _validate_disabled_evaluation(cfg.evaluation)
     _validate_disabled_thought_event(cfg.thought_event)
+    _validate_disabled_feedback_ingress(cfg.feedback_ingress)
     _validate_disabled_signal_projection(cfg.signal_projection)
 
 
@@ -2391,6 +2453,19 @@ def _disabled_thought_event_payload(value: Any) -> bool:
     )
 
 
+def _disabled_feedback_ingress_payload(value: Any) -> bool:
+    if value is None:
+        return True
+    if not isinstance(value, Mapping):
+        return False
+    return (
+        value.get("schema") == SUBJECT_VM_FEEDBACK_INGRESS_DISABLED_SCHEMA
+        and value.get("enabled") is False
+        and float(value.get("fact_clip", 0.0)) == 0.0
+        and int(value.get("max_ingress_paths", 0)) == 0
+    )
+
+
 def _disabled_signal_projection_payload(value: Any) -> bool:
     if value is None:
         return True
@@ -2526,6 +2601,10 @@ def strip_disabled_subject_vm_section(payload: dict[str, Any]) -> dict[str, Any]
         section.get("thought_event")
     ):
         section.pop("thought_event", None)
+    if isinstance(section, dict) and _disabled_feedback_ingress_payload(
+        section.get("feedback_ingress")
+    ):
+        section.pop("feedback_ingress", None)
     if isinstance(section, dict) and _disabled_signal_projection_payload(
         section.get("signal_projection")
     ):
@@ -2557,6 +2636,10 @@ __all__ = [
     "SUBJECT_VM_DISABLED_SCHEMA",
     "SUBJECT_VM_ELIGIBILITY_DISABLED_SCHEMA",
     "SUBJECT_VM_ELIGIBILITY_SCHEMA",
+    "SUBJECT_VM_FEEDBACK_INGRESS_DISABLED_SCHEMA",
+    "SUBJECT_VM_FEEDBACK_INGRESS_SCHEMA",
+    "SUBJECT_VM_FEEDBACK_ACTION_WIDTH",
+    "SUBJECT_VM_FEEDBACK_EVENT_WIDTH",
     "SUBJECT_VM_INPUT_PORT_SCHEMA",
     "SUBJECT_VM_MODULATION_DISABLED_SCHEMA",
     "SUBJECT_VM_MODULATION_FACT_WIDTH",
@@ -2624,6 +2707,7 @@ __all__ = [
     "SubjectVMTransactionConfig",
     "SubjectVMLiveWriteConfig",
     "SubjectVMEvaluationConfig",
+    "SubjectVMFeedbackIngressConfig",
     "SubjectVMTraceConfig",
     "SubjectVMThoughtEventConfig",
     "SubjectVMThoughtEventRecallConfig",
