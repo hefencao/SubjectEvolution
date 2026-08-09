@@ -72,6 +72,7 @@ class EnvironmentObjectObservationSystem:
         self,
         cfg: EnvironmentConfig,
         store: EnvironmentObjectStore,
+        custody_system: Any | None = None,
         *,
         world_width: float,
         world_height: float,
@@ -79,6 +80,7 @@ class EnvironmentObjectObservationSystem:
         grid_y: int,
     ) -> None:
         self.cfg = cfg
+        self.custody_system = custody_system
         self.enabled = cfg.environment_object_observation_schema == ENVIRONMENT_OBJECT_OBSERVATION_SCHEMA
         self.world_width = float(world_width)
         self.world_height = float(world_height)
@@ -171,6 +173,19 @@ class EnvironmentObjectObservationSystem:
             dx = dx[within]
             dy = dy[within]
             dist = dist[within]
+            if self.custody_system is not None and self.custody_system.enabled:
+                detected = np.asarray([
+                    self.custody_system.detected(
+                        sensor_quality=float(q[row]), mode=int(store.custody_mode[obj])
+                    )
+                    for obj in candidates.tolist()
+                ], dtype=bool)
+                candidates = candidates[detected]
+                dx = dx[detected]
+                dy = dy[detected]
+                dist = dist[detected]
+                if candidates.size == 0:
+                    continue
             # Physical distance is semantic; object_id is only an invisible tie break.
             order = np.lexsort((store.object_id[candidates], dist))
             take = order[: self.capacity]
@@ -179,15 +194,18 @@ class EnvironmentObjectObservationSystem:
             selected_dist = dist[take].astype(np.float32)
             selected_dx = dx[take].astype(np.float32)
             selected_dy = dy[take].astype(np.float32)
-            raw = np.column_stack(
-                (
-                    store.emission_state[selected],
-                    np.log1p(store.mass[selected]).astype(np.float32),
-                    np.tanh(store.temperature[selected] / 100.0).astype(np.float32),
-                    store.integrity[selected],
-                    store.mobility[selected],
-                )
-            ).astype(np.float32)
+            emission = np.asarray(store.emission_state[selected], dtype=np.float32).copy()
+            physical = np.column_stack((
+                np.log1p(store.mass[selected]).astype(np.float32),
+                np.tanh(store.temperature[selected] / 100.0).astype(np.float32),
+                store.integrity[selected],
+                store.mobility[selected],
+            )).astype(np.float32)
+            if self.custody_system is not None and self.custody_system.enabled:
+                emission_scale, structure_scale = self.custody_system.exposure_scales(store, selected)
+                emission *= emission_scale[:, None]
+                physical *= structure_scale[:, None]
+            raw = np.column_stack((emission, physical)).astype(np.float32)
             transduced = (raw @ self.object_matrix.T) * q[row]
             attenuation = 1.0 - np.clip(selected_dist / max(float(effective_radius[row]), 1.0e-12), 0.0, 1.0)
             encoded[row, :n] = (transduced * attenuation[:, None]).astype(np.float32)
@@ -221,6 +239,11 @@ class EnvironmentObjectObservationSystem:
             "object_feature_width": OBJECT_FEATURE_WIDTH,
             "carrier_width": CARRIER_WIDTH,
             "stable_object_id_subject_visible": False,
+            "custody_carrier_id_subject_visible": False,
+            "custody_mode_subject_visible": False,
+            "custody_exposure_affects_detection_and_carrier": bool(
+                self.custody_system is not None and self.custody_system.enabled
+            ),
             "slot_order": "distance-then-invisible-object-id-tie-break",
             "subject_specific_quality_gain_and_radius": True,
             "policy_consumer": False,

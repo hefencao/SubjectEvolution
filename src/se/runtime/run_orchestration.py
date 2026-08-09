@@ -318,6 +318,10 @@ class SimulationRunOrchestrationMixin:
                 ),
             },
             "environment_object_observation": self.environment.object_observation_system.audit_payload(),
+            "environment_object_custody": (
+                self.environment.object_custody_system.audit_payload()
+                if self.environment.object_custody_system.enabled else None
+            ),
             "environment_subject_object_interaction": (
                 self.subject_object_interaction_system.audit_payload()
                 if self.subject_object_interaction_system.enabled else None

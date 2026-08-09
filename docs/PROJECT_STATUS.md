@@ -37,8 +37,7 @@ SubjectEvolution
 │   ├── [DONE] T28：冻结五点有界剂量/暴露面板，无合格 bridge 剂量
 │   └── [DONE] T29：精确 draw-margin 与 source-specific gene-bound feasibility；不授权追加剂量
 ├── [EVOLVE-ENV] 环境/底物演化代码
-│   ├── [DONE] v5 可组合时空资源场：traveling-wave / moving-province，零均值且无实体反馈
-│   ├── [DONE] v6 可组合非资源物理场：terrain / signal openness / hazard，共享零均值 component grammar 且无实体/结果反馈
+│   ├── [DONE] v5/v6 可组合资源与 abiotic fields：traveling-wave / moving-province / terrain / signal openness / hazard；零均值且无实体/结果反馈
 │   ├── [DESIGN-FROZEN] 正交性退回实验/审计坐标；正式世界允许 sparse multi-axis objects，世界状态与主体 observation/encoding 分离
 │   ├── [DONE] ENV-A Multi-axis Object Substrate：stable identity / position / 4D material / physical sparse store；默认 inert，checkpoint/clone/config identity 已锁定
 │   ├── [DONE] ENV-B Generic Process Operators：同步 transfer / transform / conservative-decay 与 non-material emit；无 Subject/lineage/outcome feedback
@@ -47,6 +46,7 @@ SubjectEvolution
 │   ├── [DONE] ENV-E1 World-only Minimal Material Closure：复用 transfer/transform/decay 构成单一强连通 material cycle；无 Subject/population/alive/outcome feedback
 │   ├── [DONE] ENV-F Spatial Niche Composition：composable abiotic source/target object-cell gate 改变 process opportunity；守恒闭包保持且无 population/alive/outcome feedback
 │   ├── [DONE-STAGED] ENV-E2 Subject/Object Interaction：contact / transfer / carry(resource_store) / deposit 守恒 seam；无 hidden policy/Subject Graph producer
+│   ├── [DONE-STAGED] ENV-E3 Object Custody / Contested Access：identity-preserving exposed/contained custody；detection 与 agility contest 分离；无 social ownership world truth
 │   └── [PARKED] 环境多元性正式资格审计；等待 endogenous subject interaction 与更完整 opportunity network 达到阶段门
 ├── [EVOLVE-SUBJECT] 主体能力演化代码
 │   ├── [DONE-SUBSTRATE] SUBJ-OI1 inherited interaction intent owner：ENV-D carrier + 自身状态 → NONE/CONTACT/TRANSFER/DEPOSIT；contact affordance、gene span、checkpoint/provenance 已锁定，Subject Graph consumer 关闭
@@ -60,6 +60,7 @@ SubjectEvolution
 │   ├── [DONE-NOT-QUALIFIED] 128-founder 1920面板；机制门通过但共同support最低6<8
 │   ├── [DONE-SCALE] paired 256-founder / 16×16规模修复；support最低12，仅资格化底物
 │   ├── [DONE-REPLICATED] 新seed `14301～14306` 256-founder独立复现；support最低12，四block与因果有效性全部通过
+│   ├── [DESIGN-FROZEN] SG-11 delayed attribution→behavior rewrite：最小 custody/contest 双解离；先短/中程 credit→live-write→next-episode behavior，再决定长程 persistence
 │   ├── [DONE-PREREQUISITE] COMM-C1～C3：neutral receiver seam、legacy adapter、role-neutral Subject Graph sender projection与content-independent cost
 │   ├── [DONE] COMM-C4/C4b：generic shuffle未资格；balanced-opposite版完整因果通信链资格
 │   ├── [DONE-REPLICATED] COMM-C5/C5R固定instrument生态桥；原panel support最低12，独立`15201～15206` support最低11，72/72均有效
@@ -106,7 +107,6 @@ T24 在旧 panel `13801～13803` 与新 panel `13901～13903` 上重新运行安
 qualified-eligible-state-and-reproduction-propensity-mediation-audit
 ```
 该结果资格化的是完整概率观测、共同支持和分解恒等式，不是因果中介或自然选择。当前证据表明差异主要位于物理成本改变后形成的 eligible-state/lineage 组成与非共同支持区，部分组还受离散 action sampling 影响；没有任何组由同注册 lineage-state 内 propensity 变化主导。
-
 ## T25 冻结边界
 
 T25 在 T24 的六个 source、五臂 shared-checkpoint controls、安全成本尺度 `0.0000078125` 与 480 tick 周转上注册决定策略概率的完整精确状态。状态包括 policy-time 16 维 features、继承的 8×16 strategy、authoritative action mask、knowledge/Subject VM residual logits 与 temperature；entity ID、tick 和 categorical draw 不进入签名，lineage identity 单独匹配。

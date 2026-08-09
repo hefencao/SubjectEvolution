@@ -502,6 +502,18 @@ class SimulationCheckpointMixin:
             self.environment.object_store.emission_state = np.zeros(
                 (self.environment.object_store.count, 4), dtype=np.float32
             )
+        if not hasattr(self.environment.object_store, "carrier_entity_id"):
+            self.environment.object_store.carrier_entity_id = np.zeros(
+                self.environment.object_store.count, dtype=np.uint64
+            )
+        if not hasattr(self.environment.object_store, "custody_mode"):
+            self.environment.object_store.custody_mode = np.zeros(
+                self.environment.object_store.count, dtype=np.uint8
+            )
+        if not hasattr(self.environment, "object_custody_system"):
+            if self.cfg.environment.environment_object_custody_schema != "disabled":
+                raise ValueError("checkpoint predates enabled ENV-E3 object custody state")
+            self.environment.object_custody_system = ObjectCustodySystem.from_config(self.cfg)
         if not hasattr(self.environment, "object_store_configured_sha256"):
             self.environment.object_store_configured_sha256 = (
                 EnvironmentObjectStore.from_config(self.cfg).state_sha256()
@@ -539,7 +551,7 @@ class SimulationCheckpointMixin:
         # ENV-D observation indexing is derived entirely from authoritative
         # object positions/config; rebuild it rather than checkpointing a cache.
         self.environment.object_observation_system = EnvironmentObjectObservationSystem(
-            self.cfg.environment, self.environment.object_store,
+            self.cfg.environment, self.environment.object_store, self.environment.object_custody_system,
             world_width=self.cfg.world.width, world_height=self.cfg.world.height,
             grid_x=self.cfg.world.grid_x, grid_y=self.cfg.world.grid_y,
         )

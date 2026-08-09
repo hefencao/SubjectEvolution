@@ -304,6 +304,15 @@ class EnvironmentConfig:
     environment_subject_object_interaction_schema: str = "disabled"
     environment_subject_object_contact_radius: float = 0.0
     environment_subject_object_energy_cost_per_material_unit: float = 0.0
+    # ENV-E3 physical object custody/containment/exposure. Social ownership is
+    # intentionally absent: carrier_entity_id is a physical relation key only.
+    environment_object_custody_schema: str = "disabled"
+    environment_object_contained_emission_scale: float = 0.0
+    environment_object_contained_structure_scale: float = 0.0
+    environment_object_detection_threshold: float = 0.0
+    environment_object_contested_access_schema: str = "disabled"
+    environment_object_contained_access_base_probability: float = 0.0
+    environment_object_contested_agility_scale: float = 0.0
     # D1-R structured provinces concentrate each channel into distinct
     # periodic source regions while preserving the channel's global mean
     # renewal scale.  They are environment geometry, not entity or role labels.
@@ -1249,6 +1258,27 @@ def load_config(path: str | Path) -> SimulationConfig:
             ),
             environment_subject_object_energy_cost_per_material_unit=float(
                 _require(raw, "environment").get("environment_subject_object_energy_cost_per_material_unit", 0.0)
+            ),
+            environment_object_custody_schema=str(
+                _require(raw, "environment").get("environment_object_custody_schema", "disabled")
+            ),
+            environment_object_contained_emission_scale=float(
+                _require(raw, "environment").get("environment_object_contained_emission_scale", 0.0)
+            ),
+            environment_object_contained_structure_scale=float(
+                _require(raw, "environment").get("environment_object_contained_structure_scale", 0.0)
+            ),
+            environment_object_detection_threshold=float(
+                _require(raw, "environment").get("environment_object_detection_threshold", 0.0)
+            ),
+            environment_object_contested_access_schema=str(
+                _require(raw, "environment").get("environment_object_contested_access_schema", "disabled")
+            ),
+            environment_object_contained_access_base_probability=float(
+                _require(raw, "environment").get("environment_object_contained_access_base_probability", 0.0)
+            ),
+            environment_object_contested_agility_scale=float(
+                _require(raw, "environment").get("environment_object_contested_agility_scale", 0.0)
             ),
             resource_province_centers=tuple(
                 tuple(float(component) for component in center)
@@ -2533,6 +2563,39 @@ def validate_config(cfg: SimulationConfig) -> None:
             raise ValueError("ENV-E2 contact radius must be positive and finite")
         if not math.isfinite(cost) or cost < 0.0:
             raise ValueError("ENV-E2 material interaction energy cost must be finite and non-negative")
+
+    custody_schema = cfg.environment.environment_object_custody_schema
+    contest_schema = cfg.environment.environment_object_contested_access_schema
+    if custody_schema not in {"disabled", "identity-preserving-object-custody-v1"}:
+        raise ValueError("environment_object_custody_schema must be disabled or identity-preserving-object-custody-v1")
+    custody_values = (
+        float(cfg.environment.environment_object_contained_emission_scale),
+        float(cfg.environment.environment_object_contained_structure_scale),
+        float(cfg.environment.environment_object_detection_threshold),
+        float(cfg.environment.environment_object_contained_access_base_probability),
+        float(cfg.environment.environment_object_contested_agility_scale),
+    )
+    if custody_schema == "disabled":
+        if contest_schema != "disabled" or any(value != 0.0 for value in custody_values):
+            raise ValueError("disabled ENV-E3 custody requires inert exposure/contest settings")
+    else:
+        if cfg.environment.environment_object_schema != "sparse-multi-axis-object-substrate-v1":
+            raise ValueError("ENV-E3 custody requires the sparse object substrate")
+        if contest_schema not in {"disabled", "detection-agility-contested-access-v1"}:
+            raise ValueError("environment_object_contested_access_schema is invalid")
+        emission_scale, structure_scale, detection_threshold, base_access, agility_scale = custody_values
+        if not (0.0 <= emission_scale <= 1.0 and 0.0 <= structure_scale <= 1.0):
+            raise ValueError("ENV-E3 contained exposure scales must be in [0,1]")
+        if not math.isfinite(detection_threshold) or detection_threshold < 0.0:
+            raise ValueError("ENV-E3 detection threshold must be finite and non-negative")
+        if contest_schema == "disabled":
+            if base_access != 0.0 or agility_scale != 0.0:
+                raise ValueError("disabled ENV-E3 contested access requires inert contest settings")
+        else:
+            if not (0.0 < base_access < 1.0):
+                raise ValueError("ENV-E3 contained access base probability must be in (0,1)")
+            if not math.isfinite(agility_scale) or agility_scale <= 0.0:
+                raise ValueError("ENV-E3 contested agility scale must be positive and finite")
 
     intent_schema = cfg.policy.subject_object_intent_schema
     if intent_schema not in {"disabled", "inherited-linear-local-object-intent-v1"}:

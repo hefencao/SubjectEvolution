@@ -1,0 +1,62 @@
+{
+  "schema": "se-environment-object-custody-contested-access-decision-v1",
+  "stage": "ENV-E3",
+  "status": "implemented-staged-substrate",
+  "custody_schema": "identity-preserving-object-custody-v1",
+  "contested_access_schema": "detection-agility-contested-access-v1",
+  "world_truth": {
+    "physical_carrier_relation": true,
+    "custody_mode": [
+      "free",
+      "attached-exposed",
+      "attached-contained"
+    ],
+    "social_ownership": false,
+    "stable_carrier_id_subject_visible": false,
+    "custody_mode_subject_visible": false
+  },
+  "material_vs_object_carry": {
+    "material_carry_owner": "EntityState.resource_store",
+    "object_custody_owner": "EnvironmentObjectStore.carrier_entity_id + custody_mode",
+    "object_identity_preserved_under_custody": true
+  },
+  "exposure_contract": {
+    "contained_changes_detection": true,
+    "contained_scales_emission": true,
+    "contained_scales_structural_features": true,
+    "carrier_itself_has_no_automatic_semantic_owner_signal": true
+  },
+  "contested_access_contract": {
+    "detection_before_contest": true,
+    "detection_uses_subject_sensor_quality": true,
+    "contest_uses_relative_locomotor_capability": true,
+    "carrier_energy_and_integrity_modulate_defense": true,
+    "dead_carrier_defense_zero": true,
+    "dead_carrier_custody_persists_until_identity_disappears": true,
+    "contained_access_has_lower_base_probability": true,
+    "deterministic_draw_from_actor_carrier_object_tick": true,
+    "no_thief_or_property_semantics": true
+  },
+  "transition_contract": {
+    "explicit_staging_attach_contain_expose_release_available": true,
+    "endogenous_pickup_drop_contain_owner": false,
+    "explicit_staging_invalidates_strict_unintervened_provenance": true
+  },
+  "feedback": {
+    "population": false,
+    "alive_target": false,
+    "lineage": false,
+    "group": false,
+    "outcome": false
+  },
+  "claims_not_authorized": [
+    "social ownership cognition",
+    "theft behavior",
+    "property norms",
+    "object permanence",
+    "planning",
+    "learning"
+  ],
+  "next_boundary": "subject-owned endogenous custody transition intents and/or causal-credit experiment prerequisites; do not encode social ownership as world truth",
+  "decision_sha256": "32806bf74a9234201edb006afcf517c5cf8b2f8ea7239ecc77a431da6090a72a"
+}

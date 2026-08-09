@@ -27,6 +27,8 @@ class SubjectObjectInteractionMixin:
         if sync_gpu and self.gpu_runtime is not None:
             self.sync_host_semantic_state()
         system = self.subject_object_interaction_system
+        self.environment.sync_object_custody(self.entities)
+        custody_system = self.environment.object_custody_system
         if not system.enabled:
             return settle_subject_object_interactions(
                 cfg=self.cfg,
@@ -37,6 +39,7 @@ class SubjectObjectInteractionMixin:
                 subject_store_room=np.zeros((self.entities.alive.size, 4), dtype=np.float64),
                 tick=self.tick,
                 origin=origin,
+                custody_system=custody_system,
             )
         if not hasattr(self.entities, "resource_store"):
             raise RuntimeError("ENV-E2 requires subject raw resource_store state")
@@ -58,6 +61,7 @@ class SubjectObjectInteractionMixin:
             subject_store_room=room,
             tick=self.tick,
             origin=origin,
+            custody_system=custody_system,
         )
         if sync_gpu and self.gpu_runtime is not None:
             self.entity_device_version += 1

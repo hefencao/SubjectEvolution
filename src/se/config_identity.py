@@ -61,6 +61,7 @@ def strip_inactive_signal_target_selection(payload: dict[str, Any]) -> dict[str,
     ):
         policy.pop("subject_object_movement_mediation_schema", None)
 
+
     information = payload.get("information", {})
     if (
         isinstance(information, dict)
@@ -171,6 +172,27 @@ def strip_checkpoint_inactive_extensions(payload: dict[str, Any]) -> dict[str, A
             "environment_subject_object_interaction_schema",
             "environment_subject_object_contact_radius",
             "environment_subject_object_energy_cost_per_material_unit",
+        ):
+            environment.pop(key, None)
+
+    if (
+        isinstance(environment, dict)
+        and environment.get("environment_object_custody_schema", "disabled") == "disabled"
+        and environment.get("environment_object_contested_access_schema", "disabled") == "disabled"
+        and float(environment.get("environment_object_contained_emission_scale", 0.0)) == 0.0
+        and float(environment.get("environment_object_contained_structure_scale", 0.0)) == 0.0
+        and float(environment.get("environment_object_detection_threshold", 0.0)) == 0.0
+        and float(environment.get("environment_object_contained_access_base_probability", 0.0)) == 0.0
+        and float(environment.get("environment_object_contested_agility_scale", 0.0)) == 0.0
+    ):
+        for key in (
+            "environment_object_custody_schema",
+            "environment_object_contested_access_schema",
+            "environment_object_contained_emission_scale",
+            "environment_object_contained_structure_scale",
+            "environment_object_detection_threshold",
+            "environment_object_contained_access_base_probability",
+            "environment_object_contested_agility_scale",
         ):
             environment.pop(key, None)
 
@@ -394,6 +416,28 @@ def strip_inactive_extensions(payload: dict[str, Any]) -> dict[str, Any]:
             "environment_subject_object_interaction_schema",
             "environment_subject_object_contact_radius",
             "environment_subject_object_energy_cost_per_material_unit",
+        ):
+            environment.pop(key, None)
+
+
+    if (
+        isinstance(environment, dict)
+        and environment.get("environment_object_custody_schema", "disabled") == "disabled"
+        and environment.get("environment_object_contested_access_schema", "disabled") == "disabled"
+        and float(environment.get("environment_object_contained_emission_scale", 0.0)) == 0.0
+        and float(environment.get("environment_object_contained_structure_scale", 0.0)) == 0.0
+        and float(environment.get("environment_object_detection_threshold", 0.0)) == 0.0
+        and float(environment.get("environment_object_contained_access_base_probability", 0.0)) == 0.0
+        and float(environment.get("environment_object_contested_agility_scale", 0.0)) == 0.0
+    ):
+        for key in (
+            "environment_object_custody_schema",
+            "environment_object_contested_access_schema",
+            "environment_object_contained_emission_scale",
+            "environment_object_contained_structure_scale",
+            "environment_object_detection_threshold",
+            "environment_object_contained_access_base_probability",
+            "environment_object_contested_agility_scale",
         ):
             environment.pop(key, None)
 

@@ -41,6 +41,9 @@ class SubjectObjectInteractionFailure(IntEnum):
     NO_STORE_ROOM = 7
     INSUFFICIENT_ENERGY = 8
     DISABLED = 9
+    OBJECT_NOT_DETECTED = 10
+    CONTESTED_ACCESS_LOST = 11
+    PHYSICALLY_INACCESSIBLE = 12
 
 
 @dataclass(frozen=True)
@@ -170,13 +173,7 @@ class SubjectObjectInteractionSystem:
             conservation_roundoff_total=float(payload.get("conservation_roundoff_total", 0.0)),
             explicit_staging_settlements=int(payload.get("explicit_staging_settlements", 0)),
             endogenous_subject_settlements=int(payload.get("endogenous_subject_settlements", 0)),
-            rejected_by_reason=np.asarray(
-                payload.get(
-                    "rejected_by_reason",
-                    np.zeros(len(SubjectObjectInteractionFailure), dtype=np.int64),
-                ),
-                dtype=np.int64,
-            ).copy(),
+            rejected_by_reason=_restore_failure_counts(payload.get("rejected_by_reason")),
         )
 
     def audit_payload(self) -> dict[str, Any]:
@@ -189,7 +186,10 @@ class SubjectObjectInteractionSystem:
             "environment_observation_required_for_submission": False,
             "contact_radius": float(self.contact_radius),
             "energy_cost_per_material_unit": float(self.energy_cost_per_material_unit),
-            "carry_state_owner": "EntityState.resource_store",
+            "carry_state_owner": "EntityState.resource_store",  # legacy audit alias: material carry only
+            "material_carry_state_owner": "EntityState.resource_store",
+            "identity_preserving_object_custody_owner": "EnvironmentObjectStore.carrier_entity_id+custody_mode",
+            "social_ownership_world_truth": False,
             "carry_movement_burden_owner_if_enabled": "runtime.load_burden",
             "carry_movement_burden_enabled": bool(self.carry_movement_burden_enabled),
             "settlement": "synchronous-prestate-multiconstraint-scaling-v1",
@@ -218,6 +218,15 @@ class SubjectObjectInteractionSystem:
             "formal_environment_plurality_audit_authorized": False,
         }
 
+
+
+def _restore_failure_counts(value: Any) -> np.ndarray:
+    result = np.zeros(len(SubjectObjectInteractionFailure), dtype=np.int64)
+    if value is None:
+        return result
+    source = np.asarray(value, dtype=np.int64).reshape(-1)
+    result[: min(result.size, source.size)] = source[: min(result.size, source.size)]
+    return result
 
 def build_subject_object_interaction_intents(
     *,
@@ -290,6 +299,7 @@ def settle_subject_object_interactions(
     subject_store_room: np.ndarray,
     tick: int,
     origin: str = "explicit-staging",
+    custody_system: Any | None = None,
 ) -> SubjectObjectInteractionResolutionBatch:
     n = intents.size
     success = np.zeros(n, dtype=bool)
@@ -339,27 +349,56 @@ def settle_subject_object_interactions(
     in_contact = np.hypot(dx, dy) <= float(system.contact_radius) + 1e-12
     reason[structurally_valid & ~in_contact] = int(SubjectObjectInteractionFailure.OUT_OF_CONTACT_RANGE)
 
+    custody_access = structurally_valid & in_contact
+    if custody_system is not None and custody_system.enabled and object_store.count:
+        carrier_ids = np.asarray(object_store.carrier_entity_id[clipped_objects], dtype=np.uint64)
+        modes = np.asarray(object_store.custody_mode[clipped_objects], dtype=np.uint8)
+        id_to_row = {int(eid): i for i, eid in enumerate(np.asarray(entities.entity_id).tolist()) if int(eid) > 0}
+        for i in np.flatnonzero(custody_access & (carrier_ids != 0)).tolist():
+            if int(carrier_ids[i]) == int(intents.subject_id[i]):
+                continue
+            carrier_row = id_to_row.get(int(carrier_ids[i]))
+            if carrier_row is None:
+                reason[i] = int(SubjectObjectInteractionFailure.PHYSICALLY_INACCESSIBLE)
+                custody_access[i] = False
+                continue
+            if not custody_system.contested_enabled:
+                if int(modes[i]) == 2:
+                    reason[i] = int(SubjectObjectInteractionFailure.PHYSICALLY_INACCESSIBLE)
+                    custody_access[i] = False
+                continue
+            result = custody_system.contested_access(
+                cfg=cfg, entities=entities, actor_row=int(clipped_rows[i]), carrier_row=int(carrier_row),
+                object_id=int(intents.object_id[i]), mode=int(modes[i]), tick=int(tick),
+            )
+            if not result.detected:
+                reason[i] = int(SubjectObjectInteractionFailure.OBJECT_NOT_DETECTED)
+                custody_access[i] = False
+            elif not result.allowed:
+                reason[i] = int(SubjectObjectInteractionFailure.CONTESTED_ACCESS_LOST)
+                custody_access[i] = False
+
     kinds = np.asarray(intents.kind, dtype=np.int16)
     contacts = kinds == int(SubjectObjectInteractionKind.CONTACT)
     transfers = kinds == int(SubjectObjectInteractionKind.TRANSFER)
     deposits = kinds == int(SubjectObjectInteractionKind.DEPOSIT)
     known_kind = contacts | transfers | deposits
-    reason[structurally_valid & in_contact & ~known_kind] = int(SubjectObjectInteractionFailure.INVALID_AMOUNT)
+    reason[custody_access & ~known_kind] = int(SubjectObjectInteractionFailure.INVALID_AMOUNT)
     channels = np.asarray(intents.material_channel, dtype=np.int16)
     channel_valid = (channels >= 0) & (channels < 4)
     material_kind = transfers | deposits
-    reason[structurally_valid & in_contact & material_kind & ~channel_valid] = int(
+    reason[custody_access & material_kind & ~channel_valid] = int(
         SubjectObjectInteractionFailure.INVALID_MATERIAL_CHANNEL
     )
     amounts = np.asarray(intents.requested_amount, dtype=np.float64)
     amount_valid = np.isfinite(amounts) & (amounts > 0.0)
-    reason[structurally_valid & in_contact & material_kind & channel_valid & ~amount_valid] = int(
+    reason[custody_access & material_kind & channel_valid & ~amount_valid] = int(
         SubjectObjectInteractionFailure.INVALID_AMOUNT
     )
 
-    contact_ok = structurally_valid & in_contact & contacts
+    contact_ok = custody_access & contacts
     success[contact_ok] = True
-    material_ok = structurally_valid & in_contact & material_kind & channel_valid & amount_valid
+    material_ok = custody_access & material_kind & channel_valid & amount_valid
     idx = np.flatnonzero(material_ok)
     if idx.size:
         request = amounts[idx]

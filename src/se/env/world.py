@@ -32,6 +32,7 @@ from .object_processes import EnvironmentObjectProcessSystem
 from .object_process_opportunity import EnvironmentObjectProcessOpportunitySystem
 from .material_closure import EnvironmentMaterialClosureSystem
 from .object_observation import EnvironmentObjectObservationSystem
+from .object_custody import ObjectCustodySystem
 from .physiology import physiology_fields
 from .signal_medium import signal_openness_field
 from ..reductions import stable_segmented_sum, validate_cell_ids
@@ -116,6 +117,7 @@ class Environment:
         self.signal_openness = signal_openness_field(cfg, 0)
         self.object_store = EnvironmentObjectStore.from_config(cfg)
         self.object_store_configured_sha256 = self.object_store.state_sha256()
+        self.object_custody_system = ObjectCustodySystem.from_config(cfg)
         self.object_process_system = EnvironmentObjectProcessSystem.from_config(
             cfg.environment, self.object_store
         )
@@ -128,7 +130,7 @@ class Environment:
             cfg.environment, self.object_store, self.object_process_system
         )
         self.object_observation_system = EnvironmentObjectObservationSystem(
-            cfg.environment, self.object_store,
+            cfg.environment, self.object_store, self.object_custody_system,
             world_width=cfg.world.width, world_height=cfg.world.height,
             grid_x=cfg.world.grid_x, grid_y=cfg.world.grid_y,
         )
@@ -145,6 +147,11 @@ class Environment:
                 self.object_process_opportunity_system.gated_emission_process_indices
             ),
         )
+
+    def sync_object_custody(self, entities: Any) -> None:
+        self.object_custody_system.sync(self.object_store, entities)
+        if self.object_observation_system.enabled:
+            self.object_observation_system.rebuild_index(self.object_store)
 
     def observe_environment_objects(
         self, *, subject_x: np.ndarray, subject_y: np.ndarray,

@@ -342,7 +342,7 @@ spatial index 是由 authoritative object position 派生的 cache，不进入�
 
 ENV-E1 明确 `world_only=true`：不读取 entity、lineage、group、alive、population 或 experiment outcome，不根据主体状态调节 source/sink，也不提供 subject-object action。主体不同生命周期/能力阶段对未来生态循环的参与强度可能成为重要干扰因素，但当前只保留为 **future tip**：等低语义 subject-object interaction 真正引入、且阶段依赖耦合成为观察到或设计上实际相关的问题时再处理，不为此提前开实验分支。
 
-### ENV-E2 — Subject/Object Interaction Ownership — DONE-STAGED
+### ENV-E2 — Subject/Object Interaction Runtime Ownership — DONE-STAGED
 
 已实现 opt-in `conservative-contact-transfer-deposit-v1`，但当前只建立 runtime ownership seam，不把新交互塞进 legacy `Action` 枚举，也不把 ENV-D carrier 直接映射成 Subject Graph port。
 
@@ -356,6 +356,18 @@ ENV-E1 明确 `world_only=true`：不读取 entity、lineage、group、alive、p
 - checkpoint/clone 保存 interaction accounting；启用 ENV-E2 时若 checkpoint 缺该历史则硬失败，不从当前配置伪造历史。
 
 ENV-E2 不承诺主体已经“学会拿取/搬运/存放物品”。它只冻结主体进入 object/material circulation 所需的低语义物理 seam。主体不同生命周期/能力阶段的参与强度仍只保留为 future tip；等 endogenous interaction 真正存在并出现阶段依赖扰动时再处理，不预设补偿机制。
+
+### ENV-E3 — Object Custody / Containment / Contested Access — DONE-STAGED
+
+ENV-E3 区分 **material carry** 与 **identity-preserving object custody**。ENV-E2 的 `resource_store` 继续表示材料进入主体内部/负载后不保留离散 object identity 的 material carry；ENV-E3 则在 `EnvironmentObjectStore` 上保留稳定 object identity，并记录 `carrier_entity_id + custody_mode` 的客观物理关系。`carrier_entity_id` **不是社会 ownership**，不会进入 ENV-D carrier。
+
+首轮 custody mode 只有 `free / attached-exposed / attached-contained`。attached object 的位置随 carrier 物理位置更新；carrier 死亡时不会瞬间“掉落”，只要历史 entity identity 仍存在，对象保留在其最后位置且防护能力归零；只有 carrier identity 消失/槽位复用时才释放为 free。这样“尸体口袋中的对象”和“对象已经被世界释放”是两个物理状态。
+
+`attached-contained` 会分别衰减 object emission 与可见结构 feature，并通过 `sensor_quality × exposure` 的 detection gate 决定该对象是否进入主体的 ENV-D local-object slot。custody mode 与 carrier ID 本身不对主体可见；高观察能力可以发现低 exposure 对象，低观察能力可能完全没有该 slot。当前也不自动给 carrier 一个“我拥有/我知道口袋里有什么”的语义输入；这种持续关系需要后续记忆/主体机制形成。
+
+对其他主体携带的对象，ENV-E2 contact/transfer/deposit 在接触半径之后还需经过两层物理门：先 detection，再 contested access。contested access 使用双方现有 locomotor gene、当前 energy/integrity 与 carrier alive 状态形成相对防护能力；contained 只降低基础可操作机会，不形成绝对不可交互。确定性 draw 由 actor/carrier/object/tick identity 生成，保证 replay；引擎不使用 thief、property、owner、drunk/corpse 等社会语义。低能量/受损 carrier 自然更难防护，dead carrier 防护为 0。
+
+当前只提供 explicit staging 的 attach / expose / contain / release transition seam；这些 transition 会使 strict unintervened provenance 失效。尚未提供 endogenous pickup/drop/contain intent owner，也不资格化 stealing、ownership cognition、property norm、planning 或 object-use learning。
 
 ### SUBJ-OI1 — Inherited Subject/Object Intent Owner — DONE-SUBSTRATE
 

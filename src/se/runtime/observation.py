@@ -47,6 +47,7 @@ class RuntimeObservationMixin:
         self, *, info: Any, active: np.ndarray, cell_ids: np.ndarray
     ) -> None:
         entities = self.entities
+        self.environment.sync_object_custody(entities)
         info.environment_observation = self.environment.observe_environment_objects(
             subject_x=np.asarray(entities.x[active], dtype=np.float32),
             subject_y=np.asarray(entities.y[active], dtype=np.float32),

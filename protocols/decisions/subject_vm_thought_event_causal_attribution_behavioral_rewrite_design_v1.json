@@ -1,0 +1,54 @@
+{
+  "schema": "se-thought-event-causal-attribution-behavioral-rewrite-design-v1",
+  "stage": "SG-11-design",
+  "status": "design-frozen-not-yet-executable",
+  "relationship_to_sg10": "post-SG-10 mechanistic extension; does not retroactively alter qualified SG-10 long-horizon evidence",
+  "scientific_question": "Can a delayed objective consequence be causally assigned to different earlier ThoughtEvent/action loci and produce locus-specific later observable behavioral change?",
+  "environment_requirement": "minimal custody/contest environment; environmental plurality is not a prerequisite",
+  "required_prerequisites": [
+    "ENV-E3 physical custody/exposure/contested-access substrate",
+    "repeatable episode/reset harness with stable subject identity",
+    "two distinguishable causal loci represented by separate historical ThoughtEvents",
+    "guarded-live parameter commit path capable of affecting later custody/action behavior",
+    "registered objective consequence attachment without engine-defined scalar reward"
+  ],
+  "minimal_episode": [
+    "subject physically carries an identity-preserving object",
+    "early locus records custody/exposure-related ThoughtEvent",
+    "later locus records contest/defense-related ThoughtEvent",
+    "contested access may cause object loss and a delayed objective integrity/existence consequence",
+    "later matched episode measures changed custody and defense/action distributions"
+  ],
+  "causal_double_dissociation": {
+    "exposure_causal_world": "custody/exposure changes loss probability while later defense opportunity is matched/non-causal",
+    "defense_causal_world": "custody exposure is matched/non-causal while later defense/action changes loss probability",
+    "purpose": "avoid declaring pocketing or defense globally correct; attribution should follow frozen causal structure rather than a designer value label"
+  },
+  "registered_controls": [
+    "intact ThoughtEvent lineage and guarded-live plasticity",
+    "early-locus eligibility cut with equal execution cost",
+    "late-locus eligibility cut with equal execution cost",
+    "historical-parent shuffle preserving event count/cost",
+    "zero-content/no-recall equal-cost control",
+    "plasticity-disabled replay from shared checkpoint"
+  ],
+  "primary_readouts": [
+    "which historical eligibility/ThoughtEvent locus receives bound live-write proposals",
+    "which graph parameter families actually commit and persist",
+    "next-episode change in exposed-versus-contained custody behavior",
+    "next-episode change in defense/avoidance/action behavior",
+    "object-loss and delayed objective consequence under matched replay"
+  ],
+  "qualification_logic": "first require mechanistic causal double dissociation in short/medium repeated episodes; only after that consider long-horizon persistence/generalization. Do not start with a final ecological long-run panel.",
+  "long_horizon_role": "replicate persistence/generalization after the credit-to-behavior bridge is qualified, not discover the bridge by brute-force long ticks",
+  "claims_not_authorized": [
+    "general causal reasoning",
+    "human-like blame",
+    "property ownership concept",
+    "planning",
+    "general reinforcement learning",
+    "fitness advantage",
+    "natural selection"
+  ],
+  "decision_sha256": "1f87798340d722e1fc837e72d9260e442f66e0d4d7edb2d564eab518624dbe34"
+}

@@ -34,6 +34,9 @@ class EnvironmentObjectStore:
     temperature: np.ndarray
     integrity: np.ndarray
     mobility: np.ndarray
+    # ENV-E3 physical custody.  carrier_entity_id is not social ownership.
+    carrier_entity_id: np.ndarray
+    custody_mode: np.ndarray
 
     @classmethod
     def from_config(cls, cfg: SimulationConfig) -> "EnvironmentObjectStore":
@@ -68,6 +71,8 @@ class EnvironmentObjectStore:
             temperature=temperature,
             integrity=integrity,
             mobility=mobility,
+            carrier_entity_id=np.zeros(count, dtype=np.uint64),
+            custody_mode=np.zeros(count, dtype=np.uint8),
         )
         store.validate(world_width=cfg.world.width, world_height=cfg.world.height)
         return store
@@ -92,6 +97,8 @@ class EnvironmentObjectStore:
             temperature=self.temperature.copy(),
             integrity=self.integrity.copy(),
             mobility=self.mobility.copy(),
+            carrier_entity_id=self.carrier_entity_id.copy(),
+            custody_mode=self.custody_mode.copy(),
         )
 
     def snapshot_state(self) -> dict[str, Any]:
@@ -106,6 +113,8 @@ class EnvironmentObjectStore:
             "temperature": self.temperature.copy(),
             "integrity": self.integrity.copy(),
             "mobility": self.mobility.copy(),
+            "carrier_entity_id": self.carrier_entity_id.copy(),
+            "custody_mode": self.custody_mode.copy(),
         }
 
     @classmethod
@@ -124,6 +133,12 @@ class EnvironmentObjectStore:
             temperature=np.asarray(payload["temperature"], dtype=np.float32).copy(),
             integrity=np.asarray(payload["integrity"], dtype=np.float32).copy(),
             mobility=np.asarray(payload["mobility"], dtype=np.float32).copy(),
+            carrier_entity_id=np.asarray(
+                payload.get("carrier_entity_id", np.zeros(len(payload["object_id"]))), dtype=np.uint64
+            ).copy(),
+            custody_mode=np.asarray(
+                payload.get("custody_mode", np.zeros(len(payload["object_id"]))), dtype=np.uint8
+            ).copy(),
         )
 
     def semantic_payload(self) -> dict[str, Any]:
@@ -150,6 +165,11 @@ class EnvironmentObjectStore:
             payload["emission_state"] = [
                 [float(v) for v in row] for row in self.emission_state.tolist()
             ]
+        if np.any(self.custody_mode != 0) or np.any(self.carrier_entity_id != 0):
+            payload["custody"] = [
+                {"carrier_entity_id": int(self.carrier_entity_id[i]), "mode": int(self.custody_mode[i])}
+                for i in range(self.count)
+            ]
         return payload
 
     def state_sha256(self) -> str:
@@ -162,7 +182,7 @@ class EnvironmentObjectStore:
         n = self.count
         if self.object_id.shape != (n,):
             raise AssertionError("environment object id shape invariant failed")
-        for name in ("x", "y", "mass", "temperature", "integrity", "mobility"):
+        for name in ("x", "y", "mass", "temperature", "integrity", "mobility", "carrier_entity_id", "custody_mode"):
             if getattr(self, name).shape != (n,):
                 raise AssertionError(f"environment object {name} shape invariant failed")
         if self.material_state.shape != (n, MATERIAL_CHANNELS):
@@ -195,6 +215,10 @@ class EnvironmentObjectStore:
             raise AssertionError("environment object integrity must be in [0, 1]")
         if np.any(~np.isfinite(self.mobility)) or np.any(self.mobility < 0.0) or np.any(self.mobility > 1.0):
             raise AssertionError("environment object mobility must be in [0, 1]")
+        if np.any(self.custody_mode > 2):
+            raise AssertionError("environment object custody_mode must be free/exposed/contained")
+        if np.any((self.custody_mode == 0) != (self.carrier_entity_id == 0)):
+            raise AssertionError("free custody requires carrier 0 and attached custody requires carrier")
 
 
 __all__ = ["EMISSION_CHANNELS", "EnvironmentObjectStore", "MATERIAL_CHANNELS", "SPARSE_MULTI_AXIS_OBJECT_SCHEMA"]

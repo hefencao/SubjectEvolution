@@ -50,3 +50,4 @@ ENV-F world-only 时空生态机会机制配置：在 ENV-E1 强连通 material 
 ### `mvp_short_subject_object_endogenous_intent_v1.json`
 
 SUBJ-OI1 主体侧低语义对象交互 intent owner 机制配置：在 ENV-D observation + ENV-E2 resolver 上启用 append-only inherited linear router，产生 `NONE / CONTACT / TRANSFER / DEPOSIT` intent；stable object ID、raw object material、reward/utility、lineage/group/population/outcome 均不是输入，Subject Graph consumer 仍关闭。代表 run 只用于机制/provenance/checkpoint 验证，不构成 object-use、planning、learning、fitness 或 selection 资格。
+- `mvp_short_object_custody_contested_access_v1.json`：ENV-E3 代表配置；在 SUBJ-OM1 world 上启用 identity-preserving object custody、contained exposure/detection 与 detection→agility contested-access。初始对象全部 free，normal run 不自动产生 custody transition。

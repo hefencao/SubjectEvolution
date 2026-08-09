@@ -692,6 +692,7 @@ class Simulation(SubjectObjectMovementMixin, SubjectObjectIntentMixin, SubjectOb
         load_fraction_full = np.zeros(ent.alive.size, dtype=np.float32)
         decay_recent_contest_pressure(ent, cfg)
         settle_resource_metabolism_before_step(self, stats)
+        self.environment.sync_object_custody(ent)
         self.environment.update_object_processes(self.tick)
         policy_energy = ent.energy
         if self.gpu_runtime is None:
@@ -1439,6 +1440,7 @@ class Simulation(SubjectObjectMovementMixin, SubjectObjectIntentMixin, SubjectOb
         else:
             ent.x[movers] = np.clip(ent.x[movers], 0.0, cfg.world.width)
             ent.y[movers] = np.clip(ent.y[movers], 0.0, cfg.world.height)
+        self.environment.sync_object_custody(ent)
         non_movers = active[~np.isin(active, movers)]
         ent.vx[non_movers] = 0.0
         ent.vy[non_movers] = 0.0

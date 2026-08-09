@@ -752,6 +752,10 @@ class SimulationReportingMixin:
             manifest["environment_object_observation"] = (
                 self.environment.object_observation_system.audit_payload()
             )
+        if self.environment.object_custody_system.enabled:
+            manifest["environment_object_custody"] = (
+                self.environment.object_custody_system.audit_payload()
+            )
         if self.subject_object_interaction_system.enabled:
             manifest["environment_subject_object_interaction"] = (
                 self.subject_object_interaction_system.audit_payload()
@@ -819,6 +823,13 @@ class SimulationReportingMixin:
         ):
             violations.append(
                 "ENV-E2 subject/object interactions were submitted through the explicit staging API"
+            )
+        if (
+            self.environment.object_custody_system.enabled
+            and self.environment.object_custody_system.explicit_staging_transitions > 0
+        ):
+            violations.append(
+                "ENV-E3 object custody transitions were submitted through the explicit staging API"
             )
         valid = not violations
         return {
