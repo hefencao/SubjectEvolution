@@ -1,0 +1,50 @@
+{
+  "schema": "se-subject-vm-feedback-ingress-route-recovery-decision-v1",
+  "stage": "FB-ROUTE-1",
+  "status": "f0-prerequisite-passed-legacy-f1-deferred-subject-vm-feedback-ingress-prioritized",
+  "trigger": "user-local F0 result arrived after SG-11 R6-R8 route-recovery review; compare continuing legacy common-garden auditing against adding the missing Subject VM feedback substrate",
+  "f0_evidence": {
+    "source_archive": "legacy_feedback_evolution_f0_results.zip",
+    "source_archive_sha256": "679e140ef92f09f3ef3d9c765cd576fa5414169630efb3b2409deb03a83f8143",
+    "complete_seed_count": 6,
+    "qualified_seed_count": 6,
+    "f0_ready": true,
+    "formal_evidence": false,
+    "feedback_density_all_arms": 1.0,
+    "shuffle_fixed_points_total_all_seeds": 0,
+    "knowledge_policy_and_working_memory_paths_active_both_arms": true,
+    "genetic_feedback_selection_claim_authorized": false
+  },
+  "legacy_f1_incremental_audit_burden": [
+    "endpoint genotype donor selection and provenance",
+    "genotype-only reconstitution with proof that lifetime knowledge, working memory, social and spatial state were cleared",
+    "acute causal ablations across knowledge-policy, working-memory and latent-router owners",
+    "cross-generation genotype provenance and common-garden pairing",
+    "controls preventing post-hoc semantic interpretation of legacy MLP genes"
+  ],
+  "subject_vm_reusable_assets": [
+    "single optional action-residual ownership boundary",
+    "existing 8 Action output interface",
+    "Objective-Fact physical coordinates and action-resolution event identity",
+    "fixed-capacity Subject Graph state, inheritance, clone, checkpoint and compaction",
+    "activation contribution trace and intervention auditing"
+  ],
+  "implementation_discovery": {
+    "generic_objective_fact_trace_available_without_thought_event": false,
+    "reason": "existing SubjectVMTraceStorage records Objective-Fact only for emitted ThoughtEvent tokens",
+    "missing_substrate": "one-step settled action plus Objective-Fact carrier independent of ThoughtEvent emission",
+    "long_term_learning_store_required_for_fbi1": false
+  },
+  "decision": "defer legacy F1 and first build FB-I1: a default-off one-step Subject VM feedback event ingress carrying previous sampled Action one-hot plus Objective-Fact coordinates into ordinary graph nodes",
+  "authorization": {
+    "legacy_f0_prerequisite_passed": true,
+    "legacy_f1_execution": false,
+    "subject_vm_feedback_ingress_substrate": true,
+    "subject_vm_feedback_structure_evolution": false,
+    "reinforcement_learning_qualified": false,
+    "genetic_feedback_selection_qualified": false,
+    "sg11_reopen": false
+  },
+  "next_boundary": "FB-I1 must prove strict next-tick provenance, no ThoughtEvent dependency, ordinary graph mediation, structural inheritance with lifetime carrier reset, and checkpoint/clone/compaction safety before any feedback-path mutation or long-horizon evolution is designed.",
+  "decision_sha256": "fe634d6256b9593f6eb74debc04d053313c96597ea6fe4b1a7dea7a90094dcd9"
+}

@@ -1,0 +1,14 @@
+{
+  "authorization": {
+    "f1_common_garden_design": true,
+    "genetic_feedback_selection_claim": false,
+    "sg11_reopen": false,
+    "subject_vm_feedback_migration": false
+  },
+  "complete_seed_count": 6,
+  "f0_ready": true,
+  "formal_evidence": false,
+  "schema": "se-legacy-feedback-evolution-f0-external-result-manifest-v1",
+  "source_archive_name": "legacy_feedback_evolution_f0_results.zip",
+  "source_archive_sha256": "679e140ef92f09f3ef3d9c765cd576fa5414169630efb3b2409deb03a83f8143"
+}

@@ -4,7 +4,7 @@
 - 当前 main 版本：**`0.193.0`**
 - **SG-11R0 重新审查**：A/B/C/D/E0 的既有“窄归因→写→行为”资格结论已降级。B 的因果变量被直接编码且用 searched separating tick 构造完美双解离；C 由 event-ID 奇偶映射 101/102 并人工注入 eligibility/proposal；D 由 target ID 固定映射两个 experiment actuator；E0 虽有 5 candidate/permutation/cut，但 causal score=1、三 distractor=0 且 DAG 不参与 selector。现仅保留各机制 smoke。
 - **SG-11R1～R8**：R1/R2 收口 eligibility + committed proposal/target provenance；R3 收回 runtime-owned candidate；R4 暴露 token-linear 易解；R5 DAG signal 超出 token-linear baseline 但 causal-cut 4/5；R6 residual calibration 4/8，R7 correspondence max-null 0/8且系统性过拒；R8 四个不重叠16-episode support block 的重复证据门也仅 4/8 holdout 通过，并同时出现 intact 过拒与 causal-cut distractor 跨块重复。冻结 R5 task family 上的进一步 calibration audit，SG-11 暂停等待新的内生 evidence representation/multi-history 能力或独立因果任务。
-- **Feedback route recovery / F0**：连续负结果复审确认项目已有 objective-consequence learning→knowledge policy、prediction-error/observation-delta working memory、遗传 latent router 与 knowledge transfer 闭环；SG-11 保持 PARKED。正式长程前置改用 D1-O 3-seed 已资格 turnover source，冻结 6 个 SHA-derived seed×1920 tick intact/feedback-correspondence-shuffle paired panel；F0 只决定是否进入 genotype-only common-garden F1，不授权 selection、Subject VM migration 或 SG-11 重开。
+- **Feedback route recovery / F0**：用户本地 6-seed×1920 tick D1-O panel 已 6/6 通过 F0 prerequisite：两臂 feedback density=1、shuffle 100% derangement/0 fixed point、knowledge-policy/working-memory 均持续活跃且多代 turnover 成熟；结果仍不授权遗传选择。复杂度复审确认 legacy F1 需新增 genotype-only 重建与多 owner ablation 审计，而多数不能迁入 Subject VM；因此 F1 暂缓，优先补统一图缺失的 one-step feedback ingress。
 - 当前边界：**C8d 原 panel 与独立复制均确认 transport-mediated founder-lineage demographic response；C8e 的 8/8 source 操纵/健康有效，但预注册 equal-weight communication-capacity 方向性门仅 final 4/8、repeated 4/8，为正式 `DONE-NOT-QUALIFIED`。因此不授权 `natural selection favored communication`、general fitness、de-novo communication 或 language，也不得按 C8e 结果挑轴/方向/阈值/seed/horizon。communication selection 链停止，返回独立主体/环境机制建设。**
 ## 类型化任务进度树
 ```text
@@ -62,7 +62,8 @@ SubjectEvolution
 │   ├── [DONE-SCALE] paired 256-founder / 16×16规模修复；support最低12，仅资格化底物
 │   ├── [DONE-REPLICATED] 新seed `14301～14306` 256-founder独立复现；support最低12，四block与因果有效性全部通过
 │   ├── [PARKED] SG-11R0～R8：R5 DAG signal 超出 token-linear baseline；R6/R7/R8 三类 uncertainty/rejection 路径均跨 holdout 失败，停止在同一 synthetic task 上继续调 calibration；等待新的内生 evidence representation/multi-history substrate 或独立任务理由
-│   ├── [STAGED-LOCAL] Legacy feedback F0：D1-O qualified turnover source，6-seed×1920 intact vs correspondence-shuffle；仅资格 feedback exposure/turnover/F1 prerequisite，禁止 selection/Subject VM ownership 解读
+│   ├── [DONE-PREREQUISITE] Legacy feedback F0：D1-O 6-seed×1920 intact vs correspondence-shuffle 全部通过 exposure/derangement/path-activity/turnover 门；遗传选择仍未资格，legacy F1 因专用审计负担暂缓
+│   ├── [IN-PROGRESS] FB-I1：默认关闭的 one-step actual-Action + Objective-Fact → ordinary Subject Graph feedback ingress；只建 substrate，不授权 reward/value、长期 learning 或 feedback-path evolution
 │   ├── [DONE-PREREQUISITE] COMM-C1～C3：neutral receiver seam、legacy adapter、role-neutral Subject Graph sender projection与content-independent cost
 │   ├── [DONE] COMM-C4/C4b：generic shuffle未资格；balanced-opposite版完整因果通信链资格
 │   ├── [DONE-REPLICATED] COMM-C5/C5R固定instrument生态桥；原panel support最低12，独立`15201～15206` support最低11，72/72均有效
