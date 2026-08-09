@@ -13,6 +13,11 @@ from .attribution_live_write import (
     commit_selected_historical_write,
     prepare_selected_historical_write,
 )
+from .attribution_trace_provenance import (
+    ATTRIBUTION_TRACE_PROVENANCE_SCHEMA,
+    SubjectVMCommittedWriteProvenance,
+    resolve_committed_historical_write_target,
+)
 from .attribution_eligibility_provenance import (
     ATTRIBUTION_ELIGIBILITY_PROVENANCE_SCHEMA,
     SubjectVMHistoricalEligibilityLedger,
@@ -295,6 +300,9 @@ from .thought_event import (
 )
 
 __all__ = [
+    "ATTRIBUTION_TRACE_PROVENANCE_SCHEMA",
+    "SubjectVMCommittedWriteProvenance",
+    "resolve_committed_historical_write_target",
     "ATTRIBUTION_ELIGIBILITY_PROVENANCE_SCHEMA",
     "SubjectVMHistoricalEligibilityLedger",
     "SubjectVMHistoricalEligibilitySnapshot",

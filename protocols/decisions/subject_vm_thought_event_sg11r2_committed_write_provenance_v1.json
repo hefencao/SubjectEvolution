@@ -1,0 +1,150 @@
+{
+  "schema": "se-subject-vm-thought-event-sg11r2-committed-write-provenance-decision-v1",
+  "stage": "SG-11R2",
+  "status": "committed-event-proposal-eligibility-target-provenance-qualified-attribution-still-blocked",
+  "relationship_to_sg11r1": "R1 proved that real pre-activation eligibility can be captured without event-ID/slot target mapping. R2 removes the remaining helper-supplied family proposal by resolving the already-committed ordinary Stage-3B/3C event record that contains both graph-produced proposal and exact runtime target binding.",
+  "hypothesis": "A retained committed Subject VM event can be resolved by immutable event identity to the exact graph-produced family proposal and exact pre-activation eligibility target that ordinary runtime binding committed, without experiment-written eligibility, target metadata, family proposal, or latest-slot substitution.",
+  "runtime_component": "src/se/subject_vm/attribution_trace_provenance.py",
+  "smoke_component": "src/se/experiments/subject_vm_thought_event_sg11r2_committed_provenance.py",
+  "provenance_contract": {
+    "source_path": "SubjectVMRuntime.activate -> real local eligibility -> target_candidates -> commit_objective_events -> delayed association -> graph modulation proposal -> ordinary target binding -> committed SubjectVMTraceStorage event",
+    "resolver_is_read_only": true,
+    "new_checkpoint_state": false,
+    "new_long_term_eligibility_copy": false,
+    "experiment_direct_storage_eligibility_write": false,
+    "experiment_direct_binding_metadata_write": false,
+    "experiment_supplied_family_proposal": false,
+    "event_id_selects_target": false,
+    "event_id_selects_proposal": false,
+    "latest_event_fallback": false,
+    "missing_event": "KeyError; never substitute latest event",
+    "retained_unbound_family": "none; never substitute another family or target"
+  },
+  "candidate_space_task_difficulty_shortcut_audit": {
+    "capability_experiment": false,
+    "structurally_eligible_target_nodes": 2,
+    "simultaneously_nonzero_historical_carriers": 1,
+    "target_family_width": 6,
+    "families_exercised": 1,
+    "breadth_claim_authorized": false,
+    "task_difficulty_claim_authorized": false,
+    "shortcut_channels_tested": [
+      "event-ID parity/recoding -> target or proposal",
+      "graph node-slot -> stable target identity",
+      "latest committed trace slot -> requested historical event substitution",
+      "missing eligibility -> target fallback",
+      "missing graph proposal -> proposal/target fallback",
+      "experiment constant -> family proposal"
+    ],
+    "shortcut_channels_not_tested_here": [
+      "realistic similar attribution distractors",
+      "representation-equivalent ThoughtEvent recoding",
+      "real parent-DAG causal relevance",
+      "multi-family competition",
+      "multi-behavior competition"
+    ]
+  },
+  "smoke_results": {
+    "event_id_recoding": {
+      "event_ids": [
+        9100,
+        9101
+      ],
+      "opposite_parity": true,
+      "stable_target_id_each": 101,
+      "eligibility_value_each": 0.5,
+      "eligibility_age_each": 1,
+      "family_proposal_each": 1.0,
+      "stable_signature_preserved": true
+    },
+    "node_slot_permutation": {
+      "orders": [
+        [
+          101,
+          102
+        ],
+        [
+          102,
+          101
+        ]
+      ],
+      "target_indices": [
+        0,
+        1
+      ],
+      "stable_target_id_each": 101,
+      "family_proposal_each": 1.0,
+      "stable_signature_preserved": true
+    },
+    "distinct_runtime_target": {
+      "event_id": 9300,
+      "stable_target_id": 102,
+      "family_proposal": 1.0
+    },
+    "proposal_polarity": {
+      "energy_deltas": [
+        3.0,
+        -3.0
+      ],
+      "stable_target_id_each": 101,
+      "family_proposals": [
+        1.0,
+        -1.0
+      ],
+      "sign_follows_runtime_objective_contrast": true
+    },
+    "eligibility_cut": {
+      "event_id": 9400,
+      "modulation_proposals": 1,
+      "binding_bound_events": 0,
+      "resolved_target": "none",
+      "fallback_used": false
+    },
+    "proposal_cut": {
+      "event_id": 9500,
+      "modulation_proposals": 0,
+      "resolved_target": "none",
+      "fallback_used": false
+    },
+    "nonlatest_event_lookup": {
+      "requested_event_id": 9100,
+      "later_event_id": 19100,
+      "requested_event_binding_preserved": true
+    }
+  },
+  "causal_interventions": [
+    "Removing the prior real target-node activation leaves the graph proposal intact but removes the committed target binding.",
+    "Removing the graph modulation request leaves the historical eligibility carrier available but removes the committed proposal/binding.",
+    "Reversing one objective-fact contrast reverses proposal sign while preserving the same runtime-derived target."
+  ],
+  "alternative_explanations_remaining": [
+    "The graph fixture and one exercised parameter family are experiment configured; R2 proves provenance, not autonomous proposal formation or breadth.",
+    "The committed binding exists only while the bounded ordinary trace event is retained; R2 does not create long-term historical eligibility memory.",
+    "SG-11B/E0 attribution remains shortcut-prone and is not repaired by a correct write-provenance resolver.",
+    "SG-11C currently requires exact consensus across multiple selected events, including eligibility/proposal values; R2 does not show that this aggregation rule is scientifically appropriate or naturally reachable."
+  ],
+  "authorization": {
+    "committed_event_proposal_eligibility_target_provenance": true,
+    "event_id_recoding_robustness": true,
+    "stable_target_identity_under_node_slot_permutation": true,
+    "no_fallback_after_eligibility_or_proposal_cut": true,
+    "historical_causal_attribution": false,
+    "sg11b_selector_qualification": false,
+    "sg11c_panel_selected_consensus": false,
+    "ordinary_runtime_long_term_memory": false,
+    "behavioral_learning": false,
+    "persistent_learning": false,
+    "multi_behavior_competition": false
+  },
+  "what_result_does_not_authorize": [
+    "SG-11B historical causal-credit qualification",
+    "SG-11C multi-event selected-credit write qualification",
+    "SG-11D autonomous behavior learning",
+    "SG-11E realistic multi-distractor attribution",
+    "persistent learning",
+    "planning",
+    "general causal reasoning"
+  ],
+  "next_boundary": "Do not reconnect SG-11C or build the >=5 behavior owner yet. First rebuild attribution with realistic similar distractors, representation-equivalent recoding, true ThoughtEvent DAG/content/recall interventions, candidate permutation, and causal-cut->none. If that selector qualifies, separately review SG-11C's exact multi-event consensus/aggregation rule before live-write reconnection.",
+  "decision_sha256": "3ffd92f75a9fcaa7f477d8da3c44707a614adce4ca44d6268f22bb6bd05db83b"
+}
