@@ -1,12 +1,13 @@
 {
   "schema": "se-thought-event-causal-attribution-behavioral-rewrite-design-v1",
   "stage": "SG-11-design",
-  "status": "design-frozen-not-yet-executable",
+  "status": "sg11a-prerequisite-built-credit-selector-pending",
   "relationship_to_sg10": "post-SG-10 mechanistic extension; does not retroactively alter qualified SG-10 long-horizon evidence",
   "scientific_question": "Can a delayed objective consequence be causally assigned to different earlier ThoughtEvent/action loci and produce locus-specific later observable behavioral change?",
   "environment_requirement": "minimal custody/contest environment; environmental plurality is not a prerequisite",
   "required_prerequisites": [
-    "ENV-E3 physical custody/exposure/contested-access substrate",
+    "ENV-E3 physical custody/exposure/contested-access substrate — BUILT",
+    "SG-11A bounded attribution episode ledger and physical double-dissociation smoke — BUILT",
     "repeatable episode/reset harness with stable subject identity",
     "two distinguishable causal loci represented by separate historical ThoughtEvents",
     "guarded-live parameter commit path capable of affecting later custody/action behavior",
@@ -39,8 +40,8 @@
     "next-episode change in defense/avoidance/action behavior",
     "object-loss and delayed objective consequence under matched replay"
   ],
-  "qualification_logic": "first require mechanistic causal double dissociation in short/medium repeated episodes; only after that consider long-horizon persistence/generalization. Do not start with a final ecological long-run panel.",
-  "long_horizon_role": "replicate persistence/generalization after the credit-to-behavior bridge is qualified, not discover the bridge by brute-force long ticks",
+  "qualification_logic": "SG-11A now freezes the episode/candidate substrate. Next qualify SG-11B historical credit selection under the registered cuts/shuffle/no-recall controls; only after selection qualifies may guarded-live write and next-episode behavioral rewrite be tested. Long-horizon persistence remains later.",
+  "long_horizon_role": "replicate persistence/generalization only after SG-11B credit selection and the later credit→live-write→behavior bridge qualify; do not discover attribution by brute-force long ticks",
   "claims_not_authorized": [
     "general causal reasoning",
     "human-like blame",
@@ -50,5 +51,5 @@
     "fitness advantage",
     "natural selection"
   ],
-  "decision_sha256": "1f87798340d722e1fc837e72d9260e442f66e0d4d7edb2d564eab518624dbe34"
+  "decision_sha256": "fcb277f427eee987ce3363baf36ba78be1e666544b63fca5cdc656479dbcb6c9"
 }

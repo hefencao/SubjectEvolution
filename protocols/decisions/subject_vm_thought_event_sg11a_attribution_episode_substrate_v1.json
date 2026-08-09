@@ -1,0 +1,40 @@
+{
+  "schema": "se-subject-vm-thought-event-sg11a-attribution-episode-substrate-decision-v1",
+  "stage": "SG-11A",
+  "status": "prerequisite-built-credit-selector-pending",
+  "relationship_to_sg11": "first executable prerequisite for the frozen SG-11 delayed attribution→behavior rewrite design",
+  "scope": "register bounded repeated episodes with parent-linked early/late ThoughtEvent identities, delayed objective consequence coordinates, locus eligibility, and frozen control-arm transforms; no credit selection or graph write",
+  "runtime_component": "src/se/subject_vm/attribution_episode.py",
+  "smoke_component": "src/se/experiments/subject_vm_thought_event_sg11a_attribution_episode.py",
+  "episode_ledger_schema": "se-subject-vm-attribution-episode-ledger-sg11a-v1",
+  "controls": [
+    "intact",
+    "early-locus-eligibility-cut",
+    "late-locus-eligibility-cut",
+    "historical-parent-shuffle",
+    "zero-content-no-recall",
+    "plasticity-disabled"
+  ],
+  "physical_double_dissociation": {
+    "exposure_causal": "same actor/carrier/object/draw and defense state; exposed probability 0.5 versus contained 0.12; separating draw at tick 1 yields exposed access=true, contained=false",
+    "defense_causal": "same actor/object/exposed mode/draw; high-defense probability 0.31002551887238755 versus low-defense 0.9253358907616575; separating draw at tick 1 yields high-defense access=false, low-defense=true",
+    "social_ownership_world_truth": false
+  },
+  "objective_consequence_contract": {
+    "fixed_width_coordinates": true,
+    "finite_required": true,
+    "scalar_reward": false,
+    "value_or_valence_semantics": false
+  },
+  "checkpoint_contract": "ledger supports exact snapshot/restore/clone; it is an experiment/prerequisite ledger and is not yet part of ordinary Simulation checkpoint state",
+  "authorization": {
+    "credit_assignment": false,
+    "live_write": false,
+    "behavioral_rewrite": false,
+    "learning": false,
+    "planning": false,
+    "causal_reasoning": false
+  },
+  "next_boundary": "SG-11B must implement and preregister a credit selector that consumes only the frozen SG-11A candidate episode substrate, then test early/late locus selection under intact/cut/shuffle/no-recall controls before any live-write→behavior bridge is attempted.",
+  "decision_sha256": "defde17f0c6f50c0f1679014862259cb610db4198a437ff1bfd6a4733e5d149a"
+}

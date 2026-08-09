@@ -2,8 +2,8 @@
 版本：**0.193.0**
 ## 当前迭代身份
 - 当前 main 版本：**`0.193.0`**
-- 进度类型：**`[EVOLVE-SUBJECT]` SUBJ-OM1 inherited object-bearing movement mediation 已实现**
-- 当前建设边界：ENV-A～F/ENV-E2 与 SUBJ-OI1 已完成低语义对象交互基础链；SUBJ-OM1 现以独立 append-only inherited mediator 让 ENV-D object carrier 偏转既有 locomotor direction，但不重采样 action category，Subject Graph consumer 仍关闭。下一步转向 observation-conditioned locomotion/action activation；环境多元性正式资格审计继续 PARKED。
+- 进度类型：**`[EVOLVE-SUBJECT]` SG-11A attribution episode substrate 已实现**
+- 当前建设边界：ENV-A～F/E2/E3 与 SUBJ-OI1/OM1 已形成对象、观测、custody/contest 和主体交互底物；SG-11A 现把 parent-linked early/late ThoughtEvent、延迟 objective consequence 与六个冻结 attribution controls 登记为可 snapshot 的 episode substrate，并用 ENV-E3 完成 exposure/defense 物理双解离 smoke。credit selector、live-write 与 behavioral rewrite 仍未实现；下一步 SG-11B。
 - 当前边界：**C8d 原 panel 与独立复制均确认 transport-mediated founder-lineage demographic response；C8e 的 8/8 source 操纵/健康有效，但预注册 equal-weight communication-capacity 方向性门仅 final 4/8、repeated 4/8，为正式 `DONE-NOT-QUALIFIED`。因此不授权 `natural selection favored communication`、general fitness、de-novo communication 或 language，也不得按 C8e 结果挑轴/方向/阈值/seed/horizon。communication selection 链停止，返回独立主体/环境机制建设。**
 ## 类型化任务进度树
 ```text
@@ -60,7 +60,7 @@ SubjectEvolution
 │   ├── [DONE-NOT-QUALIFIED] 128-founder 1920面板；机制门通过但共同support最低6<8
 │   ├── [DONE-SCALE] paired 256-founder / 16×16规模修复；support最低12，仅资格化底物
 │   ├── [DONE-REPLICATED] 新seed `14301～14306` 256-founder独立复现；support最低12，四block与因果有效性全部通过
-│   ├── [DESIGN-FROZEN] SG-11 delayed attribution→behavior rewrite：最小 custody/contest 双解离；先短/中程 credit→live-write→next-episode behavior，再决定长程 persistence
+│   ├── [DONE-PREREQUISITE] SG-11A attribution episode substrate：early/late ThoughtEvent lineage + delayed objective consequence + 六控制 + ENV-E3 双解离；credit/live-write 未启用
 │   ├── [DONE-PREREQUISITE] COMM-C1～C3：neutral receiver seam、legacy adapter、role-neutral Subject Graph sender projection与content-independent cost
 │   ├── [DONE] COMM-C4/C4b：generic shuffle未资格；balanced-opposite版完整因果通信链资格
 │   ├── [DONE-REPLICATED] COMM-C5/C5R固定instrument生态桥；原panel support最低12，独立`15201～15206` support最低11，72/72均有效

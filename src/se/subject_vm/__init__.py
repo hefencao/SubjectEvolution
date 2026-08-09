@@ -1,3 +1,9 @@
+from .attribution_episode import (
+    ATTRIBUTION_CONTROL_MODES,
+    ATTRIBUTION_EPISODE_SCHEMA,
+    SubjectVMAttributionEpisodeLedger,
+    SubjectVMAttributionEpisodeRecord,
+)
 from .binding import (
     BINDING_REASON_CODES,
     BINDING_REASON_NAMES,
@@ -267,6 +273,10 @@ from .thought_event import (
 )
 
 __all__ = [
+    "SubjectVMAttributionEpisodeRecord",
+    "SubjectVMAttributionEpisodeLedger",
+    "ATTRIBUTION_EPISODE_SCHEMA",
+    "ATTRIBUTION_CONTROL_MODES",
     "ACTION_PORT_WIDTH",
     "ASSOCIATION_ALIGNMENT_NATIVE",
     "ASSOCIATION_ALIGNMENT_IDENTITY",
