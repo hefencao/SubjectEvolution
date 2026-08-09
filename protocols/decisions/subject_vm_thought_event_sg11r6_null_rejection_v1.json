@@ -1,0 +1,94 @@
+{
+  "schema": "se-subject-vm-thought-event-sg11r6-null-rejection-decision-v1",
+  "stage": "SG-11R6",
+  "status": "BLOCKED-AFTER-R6-CALIBRATION-NOT-GENERAL",
+  "experiment": "se.experiments.subject_vm_thought_event_sg11r6_null_rejection",
+  "formal_evidence": false,
+  "baseline_main": "b5b6910d3087666671ddfefe57ddb7042ef953ab",
+  "preregister_sha256": "2ff02ef213313a4b9d4fa9840b5873a45e33c131bab7851a098d07700c5fa11c",
+  "smoke_file_sha256": "d304cd4cb256f44f4e471be6fc77c9f10a2819d54590fa042b0a5f13cab45c79",
+  "hypothesis": "A label-free residual null calibration can reject R5 distractor fallback without sacrificing intact attribution across deterministic holdout seeds.",
+  "calibration_rule": {
+    "fit_outcomes": 48,
+    "calibration_outcomes": 16,
+    "residual": "drop model top without role labels, retain second-best score",
+    "threshold": "maximum of the 16 residual scores",
+    "acceptance": "unchanged R5 base selection AND best_score > residual maximum"
+  },
+  "holdout_seed_derivation": "uint32_be(sha256(f\"<R5 baseline main>:SG-11R6:holdout:<index>\")[0:4])",
+  "holdout_results": [
+    {
+      "seed": 3477166979,
+      "intact_top1_correct": 5,
+      "causal_cut_none": 5,
+      "seed_gate_pass": true
+    },
+    {
+      "seed": 3865618254,
+      "intact_top1_correct": 3,
+      "causal_cut_none": 5,
+      "seed_gate_pass": false
+    },
+    {
+      "seed": 2951313298,
+      "intact_top1_correct": 4,
+      "causal_cut_none": 5,
+      "seed_gate_pass": false
+    },
+    {
+      "seed": 4261862402,
+      "intact_top1_correct": 3,
+      "causal_cut_none": 5,
+      "seed_gate_pass": false
+    },
+    {
+      "seed": 955266150,
+      "intact_top1_correct": 5,
+      "causal_cut_none": 5,
+      "seed_gate_pass": true
+    },
+    {
+      "seed": 6023808,
+      "intact_top1_correct": 5,
+      "causal_cut_none": 5,
+      "seed_gate_pass": true
+    },
+    {
+      "seed": 3966695992,
+      "intact_top1_correct": 5,
+      "causal_cut_none": 5,
+      "seed_gate_pass": true
+    },
+    {
+      "seed": 2307577466,
+      "intact_top1_correct": 3,
+      "causal_cut_none": 5,
+      "seed_gate_pass": false
+    }
+  ],
+  "frozen_results": {
+    "development_seed_15101": "intact 5/5; causal-cut none 5/5",
+    "holdout_seed_pass_count": "4/8",
+    "canonical_holdout_invariance": true,
+    "all_holdouts_pass": false
+  },
+  "alternative_explanations": [
+    "the residual maximum is sensitive to root-token realization and can over-reject valid intact candidates",
+    "the single-dominant-candidate assumption implicit in dropping the model top is not independently qualified",
+    "the calibration is still an experiment-side observer and not an endogenous runtime owner"
+  ],
+  "authorized_claims": [
+    "The R5 development-seed fallback can be removed by the frozen residual calibration without changing R5 thresholds or relation codes.",
+    "That calibration does not generalize across the preregistered deterministic holdout seed family and is therefore not qualified.",
+    "Representation and candidate-order recoding invariance remains intact on the canonical holdout."
+  ],
+  "forbidden_claims": [
+    "SG-11 no-fallback attribution is qualified",
+    "the residual-max calibration may be installed as an automatic runtime credit owner",
+    "SG-11C guarded live-write is requalified",
+    "ordinary-runtime behavioral or autonomous learning is qualified"
+  ],
+  "next_gate": "Do not tune the R6 split, threshold, holdout seeds, R5 score gates, or relation codes. Replace the single-dominant residual heuristic with a separately justified endogenous uncertainty/evidence-competition mechanism or an independent null model whose acceptance criterion generalizes across source/token realizations before reconsidering automatic ownership or SG-11C.",
+  "what_result_does_not_authorize": "The development seed 5/5 and four passing holdouts do not override the four failing holdouts.",
+  "decision_sha256": "c6edc1794f714b149d87b421a6b5fff27bf1ea69baf40bf7b8b44d1c3a9703d3"
+}

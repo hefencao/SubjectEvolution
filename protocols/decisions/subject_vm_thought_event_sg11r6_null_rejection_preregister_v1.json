@@ -1,0 +1,34 @@
+{
+  "schema": "se-subject-vm-thought-event-sg11r6-null-rejection-preregister-v1",
+  "stage": "SG-11R6",
+  "baseline_main": "b5b6910d3087666671ddfefe57ddb7042ef953ab",
+  "task_title": "[MAIN-EXP] thought-event: test null rejection across fixed seeds",
+  "development_seed": 15101,
+  "holdout_seed_derivation": "uint32_be(sha256(f\"<baseline>:SG-11R6:holdout:<index>\")[0:4])",
+  "holdout_seeds": [
+    3477166979,
+    3865618254,
+    2951313298,
+    4261862402,
+    955266150,
+    6023808,
+    3966695992,
+    2307577466
+  ],
+  "fit_episodes": 48,
+  "calibration_episodes": 16,
+  "evaluation_episodes": 5,
+  "candidate_count": 5,
+  "calibration_rule": "fit R5 DAG scorer on first 48 nonzero historical outcomes; on next 16 outcomes compute label-free second-best residual after dropping each model top; null threshold is the maximum residual; evaluation selection requires the unchanged base R5 selection and best_score > frozen null threshold",
+  "ground_truth_role_used_for_calibration": false,
+  "gate": "all eight holdout seeds must have intact_top1=5/5 and causal_cut_none=5/5; representation/permutation/event-id invariance must hold on canonical holdout seed; any failure is negative and blocks qualification",
+  "no_rescue": [
+    "do not change R5 seed",
+    "do not change holdout seeds",
+    "do not change relation codes",
+    "do not change fit/calibration split",
+    "do not change R5 min_score/min_margin to rescue",
+    "do not drop failing holdout seeds"
+  ],
+  "authorization_if_pass": "experiment-only null-rejection substrate; still no automatic runtime owner, live-write, or behavior learning"
+}
