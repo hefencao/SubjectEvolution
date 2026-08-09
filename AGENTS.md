@@ -55,6 +55,8 @@
 
 探索分支上的多个试验性提交不是 main 历史。不得以 fast-forward 或普通 merge 把整个参数探索、失败尝试或临时诊断链导入 main。
 
+**进度提交与状态原子性硬规则**：`[MAIN-EXP]`、`[BRANCH-EXP]`、`[PARAM-EXP]`、`[EVOLVE-ENV]`、`[EVOLVE-SUBJECT]`、`[ENGINEERING]`、`[DOC-GOV]` 的实质进度提交必须在同一 commit 同步 `docs/PROJECT_STATUS.md`。禁止之后再用独立 status-only commit 补记进度；`[DOC-GOV]` 只用于真正的文档结构/权威/治理调整，不能作为普通项目进度的状态补丁。`se-validate` 必须对 `baseline..HEAD` 执行该 commit-cohesion 检查。
+
 Git 工件职责必须区分：
 
 - 完整项目 handoff archive 可以包含 `.git`，用于直接继续当前正式 main 和仍需保留的本地分支。

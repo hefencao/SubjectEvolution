@@ -49,7 +49,7 @@ def test_parameter_validation_requires_explicit_scope_or_safe_no_test_declaratio
         validation_plan(ROOT, profile="parameter")
     project = _parameter_project(tmp_path, "configs/value.json")
     plan = validation_plan(project, profile="parameter", allow_no_tests=True)
-    assert _names(plan) == ["git-diff-check", "version-consistency"]
+    assert _names(plan) == ["git-diff-check", "progress-status-commit-cohesion", "version-consistency"]
 
 
 def test_parameter_no_test_declaration_rejects_executable_changes(tmp_path: Path) -> None:

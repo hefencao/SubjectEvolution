@@ -115,7 +115,7 @@ git cherry-pick -n <selected-commit...>
 git commit -m "[TYPE] scope: promote accepted change"
 ```
 
-不得整体 merge 参数探索分支。晋升验证由最终改动影响范围决定，而不是沿用探索分支曾经执行过的最大测试。
+不得整体 merge 参数探索分支。晋升验证由最终改动影响范围决定，而不是沿用探索分支曾经执行过的最大测试。所有具名进度提交在晋升验证时还必须通过 progress/status commit-cohesion：当前状态与实质进度同 commit，禁止 status-only 追补；`[DOC-GOV]` 只用于真实文档治理。
 
 多提交探索的 promotion 必须基于可访问的 Git 对象：优先从 exploration snapshot 的 bundle fetch 到权威 main checkout，再按记录顺序挑拣选定非 merge commits。含 merge 的分支默认先清理或重做；只有 release project archive 时不能使用旧 SHA 直接 cherry-pick。
 

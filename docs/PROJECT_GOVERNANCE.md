@@ -217,7 +217,7 @@ git cherry-pick -n <selected-commit-1> <selected-commit-2>
 git commit -m "[TYPE] scope: promote accepted mechanism or evidence"
 ```
 
-允许在 promotion 分支重新实现，而不是机械 cherry-pick。最终 main 提交序列应按被接受的职责组织，不按探索轮次组织；允许 1～N 个相互独立、可审查的 coherent commits，不强制压成单提交。
+允许在 promotion 分支重新实现，而不是机械 cherry-pick。最终 main 提交序列应按被接受的职责组织，不按探索轮次组织；允许 1～N 个相互独立、可审查的 coherent commits，不强制压成单提交。普通项目进度的当前状态必须与产生该进度的实质修改处于同一 commit；禁止随后用只修改 `PROJECT_STATUS.md` 的提交追补。`[DOC-GOV]` 只表示文档结构、权威或治理本身发生变化，不承担普通科学/工程进度的状态同步。
 
 ### 13.4 源码快照与 Git 历史传输
 

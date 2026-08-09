@@ -119,6 +119,19 @@ def validation_plan(
     steps: list[ValidationStep] = []
     if (project / ".git").exists():
         steps.append(ValidationStep("git-diff-check", ("git", "diff", "--check")))
+        steps.append(
+            ValidationStep(
+                "progress-status-commit-cohesion",
+                (
+                    python,
+                    "scripts/check_progress_status_commit_cohesion.py",
+                    "--project",
+                    ".",
+                    "--baseline-ref",
+                    str(baseline_ref),
+                ),
+            )
+        )
     steps.append(
         ValidationStep(
             "version-consistency",

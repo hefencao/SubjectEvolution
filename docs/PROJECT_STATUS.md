@@ -78,7 +78,7 @@ SubjectEvolution
 │   ├── [DONE] independent-replication `verify-inputs`、project-root 路径与派生 source 规范化材料化
 │   ├── [DONE] Exact Patch Replay v1；format-patch + guarded `git am` 精确重建 commit SHA/tree 与正常 branch/main reflog；旧 ref-only Handoff 降级兼容
 │   ├── [DONE] `Simulation` run/checkpoint orchestration 拆出独立 mixin；`sim.py` 2499→2204 行，`<2500` 架构门保持不变
-│   └── [DONE] `se-workspace patch replay` 按 manifest identity 自动发现唯一兼容 patch chain；重复后缀只做内容去重，冲突/fork/损坏硬停止
+│   └── [DONE] `se-workspace patch replay` 自动发现唯一兼容 chain；验证器同时强制实质进度与 `PROJECT_STATUS.md` 同 commit，拒绝 status-only 追补与 `[DOC-GOV]` 滥用
 └── [DOC-GOV] 文档治理
     ├── [DONE] T28 全面板失败边界与 T29 draw-margin 审计授权冻结
     ├── [DONE] T29 方向特异性失败与当前 donor route 关闭
