@@ -263,6 +263,15 @@ class EnvironmentConfig:
     # ENV-C execution policy is an implementation/scaling choice over the frozen
     # ENV-B process semantics.  Eager remains the compatibility default.
     environment_object_process_execution_schema: str = "eager-reference-v1"
+    # ENV-D environment-side partial observation. Disabled defaults are inert.
+    # Matrices map objective world/perception features into replaceable carrier
+    # coordinates; they do not define Subject Graph ports or semantic labels.
+    environment_object_observation_schema: str = "disabled"
+    environment_transduction_schema: str = "disabled"
+    environment_object_observation_radius: float = 0.0
+    environment_object_observation_capacity: int = 0
+    environment_field_transduction_matrix: tuple[tuple[float, ...], ...] = ()
+    environment_object_transduction_matrix: tuple[tuple[float, ...], ...] = ()
     # D1-R structured provinces concentrate each channel into distinct
     # periodic source regions while preserving the channel's global mean
     # renewal scale.  They are environment geometry, not entity or role labels.
@@ -1137,6 +1146,24 @@ def load_config(path: str | Path) -> SimulationConfig:
                 _require(raw, "environment").get(
                     "environment_object_process_execution_schema", "eager-reference-v1"
                 )
+            ),
+            environment_object_observation_schema=str(
+                _require(raw, "environment").get("environment_object_observation_schema", "disabled")
+            ),
+            environment_transduction_schema=str(
+                _require(raw, "environment").get("environment_transduction_schema", "disabled")
+            ),
+            environment_object_observation_radius=float(
+                _require(raw, "environment").get("environment_object_observation_radius", 0.0)
+            ),
+            environment_object_observation_capacity=int(
+                _require(raw, "environment").get("environment_object_observation_capacity", 0)
+            ),
+            environment_field_transduction_matrix=tuple(
+                tuple(float(v) for v in row) for row in _require(raw, "environment").get("environment_field_transduction_matrix", ())
+            ),
+            environment_object_transduction_matrix=tuple(
+                tuple(float(v) for v in row) for row in _require(raw, "environment").get("environment_object_transduction_matrix", ())
             ),
             resource_province_centers=tuple(
                 tuple(float(component) for component in center)
@@ -2363,6 +2390,39 @@ def validate_config(cfg: SimulationConfig) -> None:
                 raise ValueError("environment object integrity must be in [0, 1]")
             if not math.isfinite(float(item.mobility)) or not 0.0 <= float(item.mobility) <= 1.0:
                 raise ValueError("environment object mobility must be in [0, 1]")
+
+    observation_schema = cfg.environment.environment_object_observation_schema
+    transduction_schema = cfg.environment.environment_transduction_schema
+    if observation_schema not in {"disabled", "partial-object-field-observation-v1"}:
+        raise ValueError("environment_object_observation_schema must be disabled or partial-object-field-observation-v1")
+    if observation_schema == "disabled":
+        if (
+            transduction_schema != "disabled"
+            or cfg.environment.environment_object_observation_radius != 0.0
+            or cfg.environment.environment_object_observation_capacity != 0
+            or cfg.environment.environment_field_transduction_matrix
+            or cfg.environment.environment_object_transduction_matrix
+        ):
+            raise ValueError("disabled ENV-D observation requires inert observation/transduction settings")
+    else:
+        if cfg.environment.environment_object_schema != "sparse-multi-axis-object-substrate-v1":
+            raise ValueError("ENV-D object observation requires the sparse object substrate")
+        if transduction_schema != "configurable-linear-carrier-transduction-v1":
+            raise ValueError("ENV-D requires configurable-linear-carrier-transduction-v1")
+        if not math.isfinite(float(cfg.environment.environment_object_observation_radius)) or cfg.environment.environment_object_observation_radius <= 0.0:
+            raise ValueError("ENV-D observation radius must be positive and finite")
+        if not isinstance(cfg.environment.environment_object_observation_capacity, int) or isinstance(cfg.environment.environment_object_observation_capacity, bool) or cfg.environment.environment_object_observation_capacity <= 0:
+            raise ValueError("ENV-D observation capacity must be a positive integer")
+        field_matrix = cfg.environment.environment_field_transduction_matrix
+        object_matrix = cfg.environment.environment_object_transduction_matrix
+        if len(field_matrix) != 4 or any(len(row) != 5 for row in field_matrix):
+            raise ValueError("ENV-D field transduction matrix must be shaped [4, 5]")
+        if len(object_matrix) != 4 or any(len(row) != 8 for row in object_matrix):
+            raise ValueError("ENV-D object transduction matrix must be shaped [4, 8]")
+        if any(not math.isfinite(float(v)) for row in field_matrix for v in row) or any(not math.isfinite(float(v)) for row in object_matrix for v in row):
+            raise ValueError("ENV-D transduction matrices must be finite")
+        if not any(abs(float(v)) > 0.0 for row in field_matrix for v in row) or not any(abs(float(v)) > 0.0 for row in object_matrix for v in row):
+            raise ValueError("ENV-D transduction matrices must contain at least one non-zero weight")
 
     if cfg.environment.environment_object_process_schema not in {
         "disabled",

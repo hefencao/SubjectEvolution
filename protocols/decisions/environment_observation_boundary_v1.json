@@ -1,0 +1,96 @@
+{
+  "schema": "se-environment-observation-boundary-decision-v1",
+  "project_version": "0.193.0",
+  "task_title": "[EVOLVE-ENV] environment: add partial object-field observation boundary",
+  "integration_disposition": "promote",
+  "validation_profile": "full",
+  "environment_object_observation_schema": "partial-object-field-observation-v1",
+  "transduction_schema": "configurable-linear-carrier-transduction-v1",
+  "environment_side_boundary": {
+    "world_state": true,
+    "perception_physics": true,
+    "subject_specific_transduction": true,
+    "observation_encoding": true,
+    "policy_ingress": false,
+    "subject_graph_ingress": false
+  },
+  "field_observation_contract": {
+    "objective_features": [
+      "oxygen",
+      "terrain",
+      "wear",
+      "signal_openness",
+      "hazard"
+    ],
+    "carrier_width": 4,
+    "mapping": "configurable-4x5-linear-matrix",
+    "subject_specific_factor": "existing-sensor-quality-scales-radius-and-carrier-gain"
+  },
+  "local_object_observation_contract": {
+    "spatial_index": "static-periodic-cell-list-v1",
+    "query": "subject-local-radius",
+    "capacity": "bounded-configured-slots",
+    "slot_order": "physical-distance-then-invisible-object-id-tie-break",
+    "world_features": [
+      "emission-0",
+      "emission-1",
+      "emission-2",
+      "emission-3",
+      "log1p-mass",
+      "tanh-temperature/100",
+      "integrity",
+      "mobility"
+    ],
+    "carrier_width": 4,
+    "mapping": "configurable-4x8-linear-matrix",
+    "distance_attenuation": "linear-to-zero-at-effective-radius",
+    "stable_object_id_subject_visible": false,
+    "material_state_directly_visible": false
+  },
+  "representation_boundary": {
+    "physical_domain_equals_subject_channel": false,
+    "subject_channel_equals_graph_region": false,
+    "transduction_profile_replaceable": true,
+    "cross_domain_window_experiment_started": false,
+    "arbitrary_object_storage_order_semantic": false
+  },
+  "runtime_boundary": {
+    "environment_observation_attached_to_information_observation": true,
+    "legacy_policy_reads_environment_observation": false,
+    "subject_vm_reads_environment_observation": false,
+    "world_or_process_state_feedback_from_observation": false,
+    "observation_accounting_semantic_checkpoint_state": false,
+    "spatial_index_checkpointed": false,
+    "spatial_index_rebuilt_from_authoritative_object_positions": true
+  },
+  "verified_boundaries": [
+    "ENV-C frozen checkpoint and canonical config identities preserved when ENV-D is disabled",
+    "stable object IDs remain observer-only provenance and are absent from encoded carriers",
+    "local slots are ordered by physical distance with object_id used only as invisible deterministic tie-break",
+    "subject sensor quality changes effective radius and carrier gain without changing configured transduction profile",
+    "replacing transduction matrices changes encoded observation without changing world object state",
+    "enabled ENV-D boundary is behaviorally inert relative to a matched disabled run because policy and Subject Graph do not consume it",
+    "checkpoint restore rebuilds the derived sparse object index without inventing semantic world history"
+  ],
+  "not_implemented": [
+    "Subject Graph ingress for ENV-D carriers",
+    "policy use of ENV-D carriers",
+    "evolvable cross-domain sensory windows",
+    "occlusion or line-of-sight geometry",
+    "object permanence or stable subject-visible object identity",
+    "subject-object interaction",
+    "ecological closure"
+  ],
+  "not_qualified": [
+    "object cognition",
+    "object permanence",
+    "planning",
+    "environmental plurality",
+    "ecological effectiveness",
+    "communication or language",
+    "fitness or natural selection"
+  ],
+  "formal_environment_plurality_audit_authorized": false,
+  "next_stage": "ENV-E Minimal Ecological Closure: connect a small material/process loop while preserving the ENV-D world/perception/transduction boundary; Subject Graph ingress remains separately subject-owned.",
+  "decision_sha256": "263fae8e9bca3bc4e86f01f72b58ada1bca478e01a9994968cf595ec855be781"
+}

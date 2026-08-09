@@ -725,6 +725,9 @@ class SimulationReportingMixin:
                 "source_json_order_semantic": False,
                 "action_consumer": False,
                 "observation_consumer": False,
+                "observation_boundary_consumer": self.environment.object_observation_system.enabled,
+                "policy_consumer": False,
+                "subject_graph_consumer": False,
                 "process_consumer": self.environment.object_process_system.enabled,
                 "emission_channels": int(self.environment.object_store.emission_state.shape[1]),
                 "subject_value_semantics": False,
@@ -733,6 +736,10 @@ class SimulationReportingMixin:
         if self.environment.object_process_system.enabled:
             manifest["environment_object_processes"] = (
                 self.environment.object_process_system.audit_payload()
+            )
+        if self.environment.object_observation_system.enabled:
+            manifest["environment_object_observation"] = (
+                self.environment.object_observation_system.audit_payload()
             )
         (self.output_dir / "run_manifest.json").write_text(
             json.dumps(manifest, ensure_ascii=False, indent=2), encoding="utf-8"

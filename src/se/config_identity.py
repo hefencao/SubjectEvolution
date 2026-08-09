@@ -114,6 +114,25 @@ def strip_checkpoint_inactive_extensions(payload: dict[str, Any]) -> dict[str, A
     ):
         environment.pop("environment_object_process_execution_schema", None)
 
+    if (
+        isinstance(environment, dict)
+        and environment.get("environment_object_observation_schema", "disabled") == "disabled"
+        and environment.get("environment_transduction_schema", "disabled") == "disabled"
+        and float(environment.get("environment_object_observation_radius", 0.0)) == 0.0
+        and int(environment.get("environment_object_observation_capacity", 0)) == 0
+        and _nested_tuple(environment.get("environment_field_transduction_matrix", ())) == ()
+        and _nested_tuple(environment.get("environment_object_transduction_matrix", ())) == ()
+    ):
+        for key in (
+            "environment_object_observation_schema",
+            "environment_transduction_schema",
+            "environment_object_observation_radius",
+            "environment_object_observation_capacity",
+            "environment_field_transduction_matrix",
+            "environment_object_transduction_matrix",
+        ):
+            environment.pop(key, None)
+
     information = payload.get("information", {})
     if isinstance(information, dict):
         if (
@@ -295,6 +314,24 @@ def strip_inactive_extensions(payload: dict[str, Any]) -> dict[str, Any]:
         == "eager-reference-v1"
     ):
         environment.pop("environment_object_process_execution_schema", None)
+
+    if (
+        environment.get("environment_object_observation_schema", "disabled") == "disabled"
+        and environment.get("environment_transduction_schema", "disabled") == "disabled"
+        and float(environment.get("environment_object_observation_radius", 0.0)) == 0.0
+        and int(environment.get("environment_object_observation_capacity", 0)) == 0
+        and _nested_tuple(environment.get("environment_field_transduction_matrix", ())) == ()
+        and _nested_tuple(environment.get("environment_object_transduction_matrix", ())) == ()
+    ):
+        for key in (
+            "environment_object_observation_schema",
+            "environment_transduction_schema",
+            "environment_object_observation_radius",
+            "environment_object_observation_capacity",
+            "environment_field_transduction_matrix",
+            "environment_object_transduction_matrix",
+        ):
+            environment.pop(key, None)
 
     if (
         environment.get("signal_propagation_schema", "uniform-isotropic-v1")

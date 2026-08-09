@@ -10,10 +10,8 @@ from .. import __version__
 from ..backend import BackendUnavailableError, resolve_backend
 from ..checkpointing import read_checkpoint_bundle, write_checkpoint_bundle
 from ..cfg import SimulationConfig
-from se.subjects.control import (AutonomyRecoveryArbiter, ControlArbiter, ControllerKind,
-    HeuristicSocialGuidanceArbiter, SingleProposalControlArbiter,
-    autonomy_recovery_control_proposal, body_control_proposal,
-    social_guidance_control_proposal)
+from se.subjects.control import (AutonomyRecoveryArbiter, ControlArbiter, ControllerKind, HeuristicSocialGuidanceArbiter, SingleProposalControlArbiter,
+    autonomy_recovery_control_proposal, body_control_proposal, social_guidance_control_proposal)
 from ..device_state import EntityDeviceCommitPlan, build_entity_device_commit_plan
 from se.differentiation.capacity import (
     capacity_development_energy,
@@ -1098,6 +1096,7 @@ class Simulation(RuntimeObservationMixin, SimulationCheckpointMixin, SimulationE
             stats.spatial_seconds = prepared.spatial_seconds
             stats.observation_seconds = prepared.observation_seconds
             stats.policy_seconds = prepared.policy_seconds
+        self._attach_environment_observation(info=info, active=active, cell_ids=cells)
         if effective_resource_affinity_q is None:
             raise RuntimeError("effective resource affinity was not prepared")
         effective_harvest_preference_q = effective_resource_affinity_q.copy()
@@ -2488,6 +2487,7 @@ class Simulation(RuntimeObservationMixin, SimulationCheckpointMixin, SimulationE
                     else 0
                 ),
             },
+            "environment_object_observation": self.environment.object_observation_system.audit_payload(),
             "knowledge": self.knowledge.summary(),
         }
         (self.output_dir / "scientific_validity.json").write_text(json.dumps(self.scientific_validity(), ensure_ascii=False, indent=2), encoding="utf-8")

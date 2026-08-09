@@ -29,6 +29,7 @@ from .diversity import (
 from .niches import AFFINITY_SCALE, RESOURCE_CHANNELS
 from .objects import EnvironmentObjectStore
 from .object_processes import EnvironmentObjectProcessSystem
+from .object_observation import EnvironmentObjectObservationSystem
 from .physiology import physiology_fields
 from .signal_medium import signal_openness_field
 from ..reductions import stable_segmented_sum, validate_cell_ids
@@ -116,9 +117,31 @@ class Environment:
         self.object_process_system = EnvironmentObjectProcessSystem.from_config(
             cfg.environment, self.object_store
         )
+        self.object_observation_system = EnvironmentObjectObservationSystem(
+            cfg.environment, self.object_store,
+            world_width=cfg.world.width, world_height=cfg.world.height,
+            grid_x=cfg.world.grid_x, grid_y=cfg.world.grid_y,
+        )
 
     def update_object_processes(self, tick: int) -> None:
         self.object_process_system.step(self.object_store, tick=tick)
+
+    def observe_environment_objects(
+        self, *, subject_x: np.ndarray, subject_y: np.ndarray,
+        sensor_quality: np.ndarray, cell_ids: np.ndarray,
+    ):
+        cells = validate_cell_ids(cell_ids, self.cfg.world.grid_x * self.cfg.world.grid_y)
+        field_features = np.column_stack((
+            self.oxygen.reshape(-1)[cells],
+            self.terrain.reshape(-1)[cells],
+            self.wear.reshape(-1)[cells],
+            self.signal_openness.reshape(-1)[cells],
+            self.hazard.reshape(-1)[cells],
+        )).astype(np.float32)
+        return self.object_observation_system.observe(
+            self.object_store, subject_x=subject_x, subject_y=subject_y,
+            sensor_quality=sensor_quality, field_features=field_features,
+        )
 
     def validate_object_state(self) -> None:
         self.object_store.validate(

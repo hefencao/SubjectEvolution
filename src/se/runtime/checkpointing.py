@@ -44,6 +44,7 @@ from se.env.diversity import (
 from se.env.process import build_environment_process, environment_process_metadata
 from se.env.objects import EnvironmentObjectStore
 from se.env.object_processes import EnvironmentObjectProcessSystem
+from se.env.object_observation import EnvironmentObjectObservationSystem
 from se.evolution.progress import (
     BENEFIT_FLOW_COUNT,
     BenefitFlowKind,
@@ -510,6 +511,13 @@ class SimulationCheckpointMixin:
             self.environment.object_process_system.ensure_runtime_state(
                 self.cfg.environment, self.environment.object_store
             )
+        # ENV-D observation indexing is derived entirely from authoritative
+        # object positions/config; rebuild it rather than checkpointing a cache.
+        self.environment.object_observation_system = EnvironmentObjectObservationSystem(
+            self.cfg.environment, self.environment.object_store,
+            world_width=self.cfg.world.width, world_height=self.cfg.world.height,
+            grid_x=self.cfg.world.grid_x, grid_y=self.cfg.world.grid_y,
+        )
         if not all(
             hasattr(self.environment, name)
             for name in ("oxygen", "terrain", "wear", "signal_openness")

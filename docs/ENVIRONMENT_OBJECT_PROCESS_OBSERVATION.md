@@ -1,6 +1,6 @@
 # 多元环境对象、过程与观测边界
 
-版本：ENV-A～C 已实现；ENV-D～F 设计冻结
+版本：ENV-A～D 已实现；ENV-E～F 设计冻结
 
 ## 1. 目的
 
@@ -315,11 +315,24 @@ ENV-B 仍采用 eager per-tick reference execution，只用于冻结正确语义
 
 ENV-C 也没有提前实现 object spatial query；当前 process edge 由显式 object identity 连接，不需要按空间搜索。真正的 sparse-object spatial index 应在 ENV-D local object observation 或后续主体/object interaction 首次需要邻域查询时由该 owner 建立，避免为不存在的 consumer 预付复杂度。
 
-### ENV-D — Observation Boundary — NEXT
+### ENV-D — Observation Boundary — DONE
 
-显式分离 world state、perception physics、subject-specific transduction 与 observation encoding；实现 field sample + local sparse-object observation。
+已实现 opt-in `partial-object-field-observation-v1`，环境侧边界冻结为：
 
-首轮可以使用固定 transduction profile，但接口不得假定物理域与 subject channel 永久一一对应。
+```text
+World state
+  → perception physics
+  → subject-specific transduction
+  → EncodedSensoryObservationBatch
+```
+
+首轮 field perception 从 `oxygen / terrain / wear / signal_openness / hazard` 五个客观 field feature 采样，再通过配置化 `4×5` linear transduction matrix 形成四个无语义 carrier。local sparse-object perception 使用静态 periodic cell-list 查询、主体特异 effective radius 和有界 slot capacity；对象侧可观测 feature 首轮只含 4D `emission_state` 与 `log1p(mass) / tanh(temperature/100) / integrity / mobility`，再通过独立 `4×8` matrix 转为 carrier。`material_state` 不直接暴露。
+
+对象 slot 按物理距离排序，稳定 `object_id` 只作为不可见 deterministic tie-break 与 observer provenance，不进入 encoded carrier，因此 ENV-D 不赠送 object permanence。现有 `sensor_quality` 只缩放有效半径和 carrier gain，使不同主体已有感知能力差异，但没有启动可演化 cross-domain window 实验。
+
+**ENV-D 刻意停在环境侧 encoding boundary。** `InformationObservation.environment_observation` 携带该 batch，但 legacy policy 与 Subject Graph 均不读取它。Subject Graph ingress 属于主体架构所有权；未来若启用，必须另立 `[EVOLVE-SUBJECT]` ingress 合同，不能由环境把世界物理域硬编码成固定 input port / graph region。
+
+spatial index 是由 authoritative object position 派生的 cache，不进入语义 checkpoint；恢复时重建。ENV-D 默认 disabled/inert 并从历史 config identity 中剥离。当前不资格化 object cognition、object permanence、planning、environmental plurality 或 language。
 
 ### ENV-E — Minimal Ecological Closure
 

@@ -168,6 +168,10 @@ class InformationObservation:
     # None preserves archived behavior by reusing ``signals`` exactly.
     subject_vm_signals: np.ndarray | None = None
     received_signal_events: ReceivedSignalEventBatch | None = None
+    # ENV-D environment-side encoded sensory observation.  This is not
+    # consumed by legacy policy or Subject Graph unless a later subject-owned
+    # ingress explicitly opts in.
+    environment_observation: Any | None = None
 
 
 @dataclass(frozen=True)

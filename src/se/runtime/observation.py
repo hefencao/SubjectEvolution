@@ -43,6 +43,17 @@ class RuntimeObservationMixin:
             SubjectVMActivationContributionBatch | None
         ) = None
 
+    def _attach_environment_observation(
+        self, *, info: Any, active: np.ndarray, cell_ids: np.ndarray
+    ) -> None:
+        entities = self.entities
+        info.environment_observation = self.environment.observe_environment_objects(
+            subject_x=np.asarray(entities.x[active], dtype=np.float32),
+            subject_y=np.asarray(entities.y[active], dtype=np.float32),
+            sensor_quality=np.asarray(entities.sensor_quality()[active], dtype=np.float32),
+            cell_ids=np.asarray(cell_ids, dtype=np.int32),
+        )
+
     def _observation_metadata(
         self, metadata: dict[str, object] | None
     ) -> dict[str, object]:

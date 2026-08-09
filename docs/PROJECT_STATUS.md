@@ -2,8 +2,8 @@
 版本：**0.193.0**
 ## 当前迭代身份
 - 当前 main 版本：**`0.193.0`**
-- 进度类型：**`[EVOLVE-ENV]` ENV-C Sparse / Dirty Execution 已实现**
-- 当前建设边界：ENV-A～C 已完成 sparse multi-axis objects、generic process semantics 与 sparse/dirty execution；下一步 ENV-D observation boundary。ENV-C 仅优化 process dependency/dirty scheduling，保持 ENV-B eager reference 逐 tick 等价且不做跨 tick time skipping；主体 action/observation/Subject Graph 仍与对象层隔离。
+- 进度类型：**`[EVOLVE-ENV]` ENV-D Observation Boundary 已实现**
+- 当前建设边界：ENV-A～D 已完成 sparse objects、generic processes、sparse execution 与环境侧 partial observation；ENV-D 只产出 replaceable `EncodedSensoryObservationBatch`，policy/Subject Graph 不消费。下一步 ENV-E minimal ecological closure；Subject Graph ingress 另归 `[EVOLVE-SUBJECT]`。
 - 当前边界：**C8d 原 panel 与独立复制均确认 transport-mediated founder-lineage demographic response；C8e 的 8/8 source 操纵/健康有效，但预注册 equal-weight communication-capacity 方向性门仅 final 4/8、repeated 4/8，为正式 `DONE-NOT-QUALIFIED`。因此不授权 `natural selection favored communication`、general fitness、de-novo communication 或 language，也不得按 C8e 结果挑轴/方向/阈值/seed/horizon。communication selection 链停止，返回独立主体/环境机制建设。**
 ## 类型化任务进度树
 ```text
@@ -43,7 +43,7 @@ SubjectEvolution
 │   ├── [DONE] ENV-A Multi-axis Object Substrate：stable identity / position / 4D material / physical sparse store；默认 inert，checkpoint/clone/config identity 已锁定
 │   ├── [DONE] ENV-B Generic Process Operators：同步 transfer / transform / conservative-decay 与 non-material emit；无 Subject/lineage/outcome feedback
 │   ├── [DONE] ENV-C Sparse / Dirty Execution：active source dependency groups、delta wake-up、dirty emit；与 eager reference 逐 tick 等价，time skipping 关闭
-│   ├── [NEXT] ENV-D Observation Boundary：world/perception/transduction/encoding 分层与 local sparse-object observation
+│   ├── [DONE] ENV-D Observation Boundary：field + local sparse-object perception、subject-specific quality scaling、replaceable transduction；stable object ID 不对主体可见，policy/Subject Graph consumer 关闭
 │   ├── [NEXT] ENV-E～F：minimal ecological closure → spatial niche composition
 │   └── [PARKED] 环境多元性正式资格审计；等待对象、过程、观测与闭包达到阶段门
 ├── [EVOLVE-SUBJECT] 主体能力演化代码
@@ -215,5 +215,4 @@ SG-09 与 SG-03 当前路径均未授权永久 retention：
 | 当前迭代记录 | `docs/迭代/v0.191_ThoughtEvent_T28有界剂量与暴露资格面板.md` |
 ## SG-03 target-drain 冻结边界
 固定 7-tick SIGNAL drain + 32-tick SIGNAL→MOVE 日程在 3/3 source 找到 target-free、ledger-backed source，且未复用上一轮 source event ID。12307/12308 的 source 位于 tick 34；此前 temporary-write treatment 已使 guarded-live/control source delta 分叉。12401 的 tick-10 source 保持 exact，并有 3 次 matched、2 次 post-rollback 与 1 次 source-attributed 非零表达。
-
 正式状态为 `sg03-target-drain-commit-available-but-source-history-isolation-failed`，panel 为 `REVERT_REQUIRED`。该结果关闭“target 空闲即可保证 source 同源”的假设；不授权 persistence、永久 retention 或事后改选 source。
