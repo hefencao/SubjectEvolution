@@ -1,0 +1,68 @@
+{
+  "schema": "se-subject-vm-feedback-ingress-fbi2-source-health-target-v1",
+  "stage": "FB-I2",
+  "status": "PREREGISTERED",
+  "source_config": "configs/mvp_small.json",
+  "source_config_sha256": "89bba7e45ab9d33390aa5e38f795282b2fcce60ec06c7d3b157b10b606e236a0",
+  "seeds": [
+    17321,
+    17322,
+    17323
+  ],
+  "lineages": 16,
+  "replacement_generations": 4,
+  "arms": [
+    "enabled-zero-mutation-control",
+    "bounded-hereditary-variation"
+  ],
+  "frozen_parameters": {
+    "expressed_nodes_per_subject": 8,
+    "founder_active_paths": 2,
+    "max_ingress_paths": 4,
+    "mutation_probability": 0.55,
+    "field_mutation_probability": 0.5,
+    "gate_mutation_std": 0.25,
+    "gate_min": -1.5,
+    "gate_max": 1.5,
+    "active_path_cost_units": 2,
+    "energy_per_cost_unit": 7.8125e-06
+  },
+  "qualification_gates": [
+    "zero_mutation_exact_inheritance",
+    "mutation_exposed",
+    "variant_persistence_observed",
+    "path_bound_respected",
+    "lifetime_feedback_never_inherited",
+    "physical_cost_content_invariant",
+    "clone_checkpoint_exact"
+  ],
+  "candidate_space_task_difficulty_shortcut_audit": {
+    "candidate_space": "29 role-neutral feedback coordinates plus disabled port state; up to four expressed paths",
+    "task_difficulty": "controlled source-health only; no behavior or fitness classification task",
+    "shortcut_channels": [
+      "child row index",
+      "feedback coordinate identity",
+      "gate sign/magnitude",
+      "Action semantics",
+      "Objective-Fact sign/magnitude"
+    ],
+    "mitigations": [
+      "mutation seed derives only from stable parent/child identities",
+      "physical cost reads only active path count",
+      "no selection or behavior success metric enters qualification"
+    ]
+  },
+  "no_rescue": [
+    "do not change seeds after results",
+    "do not change mutation probabilities/gate bounds after results",
+    "do not change cost scale after results",
+    "negative result remains negative and blocks ecological selection panel"
+  ],
+  "what_result_does_not_authorize": [
+    "fitness advantage",
+    "natural selection for feedback use",
+    "reinforcement learning",
+    "SG-11 reopening",
+    "long-horizon persistence/generalization"
+  ]
+}
