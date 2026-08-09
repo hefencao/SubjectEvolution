@@ -29,6 +29,7 @@ from .diversity import (
 from .niches import AFFINITY_SCALE, RESOURCE_CHANNELS
 from .objects import EnvironmentObjectStore
 from .object_processes import EnvironmentObjectProcessSystem
+from .object_process_opportunity import EnvironmentObjectProcessOpportunitySystem
 from .material_closure import EnvironmentMaterialClosureSystem
 from .object_observation import EnvironmentObjectObservationSystem
 from .physiology import physiology_fields
@@ -118,6 +119,11 @@ class Environment:
         self.object_process_system = EnvironmentObjectProcessSystem.from_config(
             cfg.environment, self.object_store
         )
+        self.object_process_opportunity_system = (
+            EnvironmentObjectProcessOpportunitySystem.from_config(
+                cfg, self.object_store, self.object_process_system
+            )
+        )
         self.material_closure_system = EnvironmentMaterialClosureSystem.from_config(
             cfg.environment, self.object_store, self.object_process_system
         )
@@ -128,7 +134,17 @@ class Environment:
         )
 
     def update_object_processes(self, tick: int) -> None:
-        self.object_process_system.step(self.object_store, tick=tick)
+        opportunity = self.object_process_opportunity_system.evaluate(
+            self.cfg, self.object_store, self.object_process_system, tick=tick
+        )
+        self.object_process_system.step(
+            self.object_store,
+            tick=tick,
+            opportunity_mask=opportunity,
+            refresh_gated_emissions=bool(
+                self.object_process_opportunity_system.gated_emission_process_indices
+            ),
+        )
 
     def observe_environment_objects(
         self, *, subject_x: np.ndarray, subject_y: np.ndarray,
@@ -152,6 +168,9 @@ class Environment:
             world_width=self.cfg.world.width, world_height=self.cfg.world.height
         )
         self.object_process_system.validate(self.object_store)
+        self.object_process_opportunity_system.validate(
+            self.cfg, self.object_store, self.object_process_system
+        )
         self.material_closure_system.validate(
             self.object_store, self.object_process_system
         )

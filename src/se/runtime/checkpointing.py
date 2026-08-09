@@ -44,6 +44,7 @@ from se.env.diversity import (
 from se.env.process import build_environment_process, environment_process_metadata
 from se.env.objects import EnvironmentObjectStore
 from se.env.object_processes import EnvironmentObjectProcessSystem
+from se.env.object_process_opportunity import EnvironmentObjectProcessOpportunitySystem
 from se.env.object_observation import EnvironmentObjectObservationSystem
 from se.evolution.progress import (
     BENEFIT_FLOW_COUNT,
@@ -510,6 +511,24 @@ class SimulationCheckpointMixin:
         else:
             self.environment.object_process_system.ensure_runtime_state(
                 self.cfg.environment, self.environment.object_store
+            )
+        if not hasattr(self.environment, "object_process_opportunity_system"):
+            if self.cfg.environment.environment_object_process_gate_schema != "disabled":
+                raise ValueError(
+                    "checkpoint predates enabled ENV-F object process opportunity state"
+                )
+            self.environment.object_process_opportunity_system = (
+                EnvironmentObjectProcessOpportunitySystem.from_config(
+                    self.cfg,
+                    self.environment.object_store,
+                    self.environment.object_process_system,
+                )
+            )
+        else:
+            self.environment.object_process_opportunity_system.validate(
+                self.cfg,
+                self.environment.object_store,
+                self.environment.object_process_system,
             )
         # ENV-D observation indexing is derived entirely from authoritative
         # object positions/config; rebuild it rather than checkpointing a cache.

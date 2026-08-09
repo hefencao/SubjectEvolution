@@ -39,6 +39,7 @@ class EnvironmentObjectProcessSystem:
     target_index: np.ndarray
     ticks_settled: int
     requested_material_by_operator: np.ndarray
+    eligible_requested_material_by_operator: np.ndarray
     settled_material_by_operator: np.ndarray
     requested_per_tick_by_operator: np.ndarray
     material_roundoff_total: float
@@ -89,6 +90,7 @@ class EnvironmentObjectProcessSystem:
             target_index=target_index,
             ticks_settled=0,
             requested_material_by_operator=np.zeros(len(_PROCESS_OPERATORS), dtype=np.float64),
+            eligible_requested_material_by_operator=np.zeros(len(_PROCESS_OPERATORS), dtype=np.float64),
             settled_material_by_operator=np.zeros(len(_PROCESS_OPERATORS), dtype=np.float64),
             requested_per_tick_by_operator=requested_per_tick,
             material_roundoff_total=0.0,
@@ -148,6 +150,12 @@ class EnvironmentObjectProcessSystem:
             raise ValueError(
                 "checkpoint environment object process execution schema does not match configuration"
             )
+        if not hasattr(self, "eligible_requested_material_by_operator"):
+            # Pre-ENV-F checkpoints have no gates, so every configured request
+            # was physically eligible whenever it was counted.
+            self.eligible_requested_material_by_operator = np.asarray(
+                self.requested_material_by_operator, dtype=np.float64
+            ).copy()
         if not hasattr(self, "requested_per_tick_by_operator"):
             requested_per_tick = np.zeros(len(_PROCESS_OPERATORS), dtype=np.float64)
             terms: dict[str, list[float]] = {name: [] for name in _PROCESS_OPERATORS}
@@ -173,7 +181,14 @@ class EnvironmentObjectProcessSystem:
                 reconstruct_eager_counters=True,
             )
 
-    def step(self, store: EnvironmentObjectStore, *, tick: int) -> None:
+    def step(
+        self,
+        store: EnvironmentObjectStore,
+        *,
+        tick: int,
+        opportunity_mask: np.ndarray | None = None,
+        refresh_gated_emissions: bool = False,
+    ) -> None:
         if not self.enabled:
             if self.count:
                 raise AssertionError("disabled environment object process system must be empty")
@@ -185,14 +200,32 @@ class EnvironmentObjectProcessSystem:
         if self.count == 0:
             raise AssertionError("enabled environment object process system cannot be empty")
 
+        eligible = (
+            np.ones(self.count, dtype=bool)
+            if opportunity_mask is None
+            else np.asarray(opportunity_mask, dtype=bool)
+        )
+        if eligible.shape != (self.count,):
+            raise AssertionError("environment object process opportunity mask shape invariant failed")
+
         self.requested_material_by_operator += self.requested_per_tick_by_operator
+        eligible_terms: dict[str, list[float]] = {name: [] for name in _PROCESS_OPERATORS}
+        for index, spec in enumerate(self.specs):
+            if eligible[index] and spec.operator != "emit":
+                eligible_terms[spec.operator].append(float(spec.amount_per_tick))
+        for operator, terms in eligible_terms.items():
+            if terms:
+                self.eligible_requested_material_by_operator[_OPERATOR_INDEX[operator]] += math.fsum(
+                    sorted(terms)
+                )
+
         if self.execution_schema == EAGER_PROCESS_EXECUTION_SCHEMA:
-            dirty_coordinates, settled_by_operator = self._step_eager_material(store)
+            dirty_coordinates, settled_by_operator = self._step_eager_material(store, eligible)
             self.scheduler.material_process_evaluations += self.material_process_count
             self.scheduler.source_group_evaluations += self.scheduler.source_group_count
             emission_group_ids = tuple(range(self.scheduler.emission_group_count))
         elif self.execution_schema == SPARSE_DIRTY_PROCESS_EXECUTION_SCHEMA:
-            dirty_coordinates, settled_by_operator = self._step_sparse_material(store)
+            dirty_coordinates, settled_by_operator = self._step_sparse_material(store, eligible)
             self.scheduler.update_active_groups(store, dirty_coordinates)
             emission_group_ids = self.scheduler.dirty_emission_group_ids(dirty_coordinates)
         else:  # validated config should make this unreachable
@@ -206,23 +239,26 @@ class EnvironmentObjectProcessSystem:
                     sorted(terms)
                 )
 
+        if refresh_gated_emissions:
+            emission_group_ids = tuple(range(self.scheduler.emission_group_count))
         self.scheduler.recompute_emission_groups(
             store,
             self.specs,
             self.source_index,
             emission_group_ids,
+            eligible_process_mask=eligible,
         )
         self.ticks_settled += 1
         self.last_tick = int(tick)
         self.validate(store)
 
     def _step_eager_material(
-        self, store: EnvironmentObjectStore
+        self, store: EnvironmentObjectStore, eligible: np.ndarray
     ) -> tuple[set[tuple[int, int]], dict[str, list[float]]]:
         before = store.material_state.astype(np.float64, copy=True)
         demand_terms: dict[tuple[int, int], list[float]] = {}
         for index, spec in enumerate(self.specs):
-            if spec.operator == "emit":
+            if spec.operator == "emit" or not bool(eligible[index]):
                 continue
             key = (int(self.source_index[index]), int(spec.source_material_channel))
             demand_terms.setdefault(key, []).append(float(spec.amount_per_tick))
@@ -238,7 +274,7 @@ class EnvironmentObjectProcessSystem:
             name: [] for name in _PROCESS_OPERATORS
         }
         for index, spec in enumerate(self.specs):
-            if spec.operator == "emit":
+            if spec.operator == "emit" or not bool(eligible[index]):
                 continue
             source_row = int(self.source_index[index])
             source_key = (source_row, int(spec.source_material_channel))
@@ -256,7 +292,7 @@ class EnvironmentObjectProcessSystem:
         return dirty_coordinates, settled_by_operator
 
     def _step_sparse_material(
-        self, store: EnvironmentObjectStore
+        self, store: EnvironmentObjectStore, eligible: np.ndarray
     ) -> tuple[set[tuple[int, int]], dict[str, list[float]]]:
         delta_terms: dict[tuple[int, int], list[float]] = {}
         settled_by_operator: dict[str, list[float]] = {
@@ -269,10 +305,18 @@ class EnvironmentObjectProcessSystem:
             available = float(store.material_state[row, channel])
             if available <= 0.0:
                 continue
-            demand = float(self.scheduler.source_group_demand[group_id])
+            process_indices = tuple(
+                index
+                for index in self.scheduler.source_group_processes[group_id]
+                if bool(eligible[index])
+            )
+            if not process_indices:
+                continue
+            demand = math.fsum(
+                sorted(float(self.specs[index].amount_per_tick) for index in process_indices)
+            )
             scale = min(1.0, available / demand) if demand > 0.0 else 1.0
             self.scheduler.source_group_evaluations += 1
-            process_indices = self.scheduler.source_group_processes[group_id]
             self.scheduler.material_process_evaluations += len(process_indices)
             source_key = (row, channel)
             for index in process_indices:
@@ -350,6 +394,7 @@ class EnvironmentObjectProcessSystem:
             raise AssertionError("environment object process execution schema invariant failed")
         for values, label in (
             (self.requested_material_by_operator, "requested"),
+            (self.eligible_requested_material_by_operator, "eligible-requested"),
             (self.settled_material_by_operator, "settled"),
             (self.requested_per_tick_by_operator, "requested-per-tick"),
         ):
@@ -383,6 +428,10 @@ class EnvironmentObjectProcessSystem:
             "ticks_settled": int(self.ticks_settled),
             "requested_material_by_operator": {
                 name: float(self.requested_material_by_operator[index])
+                for index, name in enumerate(_PROCESS_OPERATORS)
+            },
+            "eligible_requested_material_by_operator": {
+                name: float(self.eligible_requested_material_by_operator[index])
                 for index, name in enumerate(_PROCESS_OPERATORS)
             },
             "settled_material_by_operator": {

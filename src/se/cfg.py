@@ -164,6 +164,23 @@ class EnvironmentObjectProcessConfig:
 
 
 @dataclass(frozen=True)
+class EnvironmentObjectProcessGateConfig:
+    """One objective abiotic opportunity window for an ENV-F process.
+
+    Gates constrain whether a configured world/object process is physically
+    available at a tick.  They do not read entity state, fitness, population,
+    lineage, or outcome variables.  Multiple gates on one process combine by
+    logical AND.
+    """
+
+    process_id: int
+    field: str
+    sample_at: str
+    lower_bound: float
+    upper_bound: float
+
+
+@dataclass(frozen=True)
 class EnvironmentConfig:
     resource_regeneration: tuple[float, float, float, float]
     resource_capacity: tuple[float, float, float, float]
@@ -263,6 +280,11 @@ class EnvironmentConfig:
     # ENV-C execution policy is an implementation/scaling choice over the frozen
     # ENV-B process semantics.  Eager remains the compatibility default.
     environment_object_process_execution_schema: str = "eager-reference-v1"
+    # ENV-F objective abiotic opportunity windows.  Disabled + empty is inert.
+    # Gates sample the composable abiotic fields at source/target object cells;
+    # they never inspect entity, population, lineage, group, or outcome state.
+    environment_object_process_gate_schema: str = "disabled"
+    environment_object_process_gates: tuple[EnvironmentObjectProcessGateConfig, ...] = ()
     # ENV-E1 world-only material closure contract.  The active schema does not
     # add a new operator; it requires all configured material-changing object
     # processes to form one strongly connected, inventory-conserving cycle.
@@ -980,6 +1002,32 @@ def _load_environment_object_processes(
     return tuple(sorted(processes, key=lambda item: item.process_id))
 
 
+def _load_environment_object_process_gates(
+    environment_raw: dict[str, Any],
+) -> tuple[EnvironmentObjectProcessGateConfig, ...]:
+    gates: list[EnvironmentObjectProcessGateConfig] = []
+    for raw_gate in environment_raw.get("environment_object_process_gates", ()):
+        item = dict(raw_gate)
+        raw_process_id = item["process_id"]
+        if not isinstance(raw_process_id, int) or isinstance(raw_process_id, bool):
+            raise ValueError("environment object process gate process_id must be an integer")
+        gates.append(
+            EnvironmentObjectProcessGateConfig(
+                process_id=raw_process_id,
+                field=str(item["field"]),
+                sample_at=str(item.get("sample_at", "source")),
+                lower_bound=float(item["lower_bound"]),
+                upper_bound=float(item["upper_bound"]),
+            )
+        )
+    return tuple(
+        sorted(
+            gates,
+            key=lambda item: (item.process_id, item.field, item.sample_at),
+        )
+    )
+
+
 def load_config(path: str | Path) -> SimulationConfig:
     raw = json.loads(Path(path).read_text(encoding="utf-8"))
     information_raw = _require(raw, "information")
@@ -1150,6 +1198,14 @@ def load_config(path: str | Path) -> SimulationConfig:
                 _require(raw, "environment").get(
                     "environment_object_process_execution_schema", "eager-reference-v1"
                 )
+            ),
+            environment_object_process_gate_schema=str(
+                _require(raw, "environment").get(
+                    "environment_object_process_gate_schema", "disabled"
+                )
+            ),
+            environment_object_process_gates=_load_environment_object_process_gates(
+                _require(raw, "environment")
             ),
             environment_material_closure_schema=str(
                 _require(raw, "environment").get(
@@ -2504,6 +2560,54 @@ def validate_config(cfg: SimulationConfig) -> None:
                     raise ValueError("material-changing object processes require positive finite amount_per_tick")
                 if item.emission_gain != 0.0:
                     raise ValueError("non-emit object processes require emission_gain=0")
+
+    gate_schema = cfg.environment.environment_object_process_gate_schema
+    gate_specs = tuple(cfg.environment.environment_object_process_gates)
+    if gate_schema not in {"disabled", "abiotic-process-window-gates-v1"}:
+        raise ValueError(
+            "environment.environment_object_process_gate_schema must be disabled or "
+            "abiotic-process-window-gates-v1"
+        )
+    if gate_schema == "disabled":
+        if gate_specs:
+            raise ValueError("disabled environment object process gates require an empty gate list")
+    else:
+        if cfg.environment.environment_object_process_schema != "generic-object-process-operators-v1":
+            raise ValueError("ENV-F abiotic process gates require enabled generic object processes")
+        if cfg.environment.abiotic_field_schema != "composable-spatiotemporal-abiotic-fields-v1":
+            raise ValueError("ENV-F abiotic process gates require composable abiotic fields")
+        if not gate_specs:
+            raise ValueError("enabled ENV-F abiotic process gates require at least one gate")
+        process_by_id = {int(item.process_id): item for item in process_specs}
+        seen_gate_keys: set[tuple[int, str, str]] = set()
+        spatial_component_seen = False
+        component_by_field = {
+            "terrain": cfg.environment.terrain_field_components,
+            "signal_openness": cfg.environment.signal_openness_field_components,
+            "hazard": cfg.environment.hazard_field_components,
+        }
+        for gate in gate_specs:
+            if int(gate.process_id) not in process_by_id:
+                raise ValueError("ENV-F process gate process_id must reference an existing process")
+            if gate.field not in component_by_field:
+                raise ValueError("ENV-F process gate field must be terrain, signal_openness, or hazard")
+            if gate.sample_at not in {"source", "target"}:
+                raise ValueError("ENV-F process gate sample_at must be source or target")
+            process = process_by_id[int(gate.process_id)]
+            if gate.sample_at == "target" and process.operator != "transfer":
+                raise ValueError("ENV-F target sampling is only defined for transfer processes")
+            if not (math.isfinite(gate.lower_bound) and math.isfinite(gate.upper_bound)):
+                raise ValueError("ENV-F process gate bounds must be finite")
+            if not 0.0 <= gate.lower_bound <= gate.upper_bound <= 1.0:
+                raise ValueError("ENV-F process gate bounds must satisfy 0 <= lower <= upper <= 1")
+            key = (int(gate.process_id), gate.field, gate.sample_at)
+            if key in seen_gate_keys:
+                raise ValueError("ENV-F process gates must be unique per process/field/sample location")
+            seen_gate_keys.add(key)
+            if component_by_field[gate.field]:
+                spatial_component_seen = True
+        if not spatial_component_seen:
+            raise ValueError("ENV-F process gates require at least one gated abiotic field component")
 
     from se.env.material_closure import validate_material_cycle_contract
     closure_schema = cfg.environment.environment_material_closure_schema

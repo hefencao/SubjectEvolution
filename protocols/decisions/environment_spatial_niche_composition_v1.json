@@ -1,0 +1,92 @@
+{
+  "schema": "se-environment-spatial-niche-composition-decision-v1",
+  "project_version": "0.193.0",
+  "task_title": "[EVOLVE-ENV] environment: add abiotic-gated spatial niche composition",
+  "integration_disposition": "promote",
+  "validation_profile": "full",
+  "environment_object_process_gate_schema": "abiotic-process-window-gates-v1",
+  "opportunity_contract": {
+    "supported_fields": [
+      "terrain",
+      "signal_openness",
+      "hazard"
+    ],
+    "sampling": "object-cell-sample-of-composable-abiotic-field-at-current-tick-v1",
+    "sample_locations": [
+      "source",
+      "target-for-transfer-only"
+    ],
+    "multiple_gates_per_process": "logical-AND",
+    "gate_effect": "process-eligible-or-ineligible-for-current-tick",
+    "process_rate_scaling_added": false,
+    "material_created_by_gate": false,
+    "material_destroyed_by_gate": false,
+    "synchronous_prestep_settlement_preserved": true,
+    "material_closure_contract_preserved": true,
+    "subject_state_feedback": false,
+    "population_feedback": false,
+    "alive_feedback": false,
+    "lineage_feedback": false,
+    "group_feedback": false,
+    "outcome_feedback": false,
+    "subject_stage_dependent_participation": false
+  },
+  "representative_composition": {
+    "config": "configs/mvp_short_spatial_niche_composition_v1.json",
+    "abiotic_fields_used": [
+      "terrain",
+      "hazard"
+    ],
+    "gate_count": 5,
+    "process_count": 5,
+    "ticks": 128,
+    "process_open_evaluations": {
+      "11": 76,
+      "17": 128,
+      "23": 35,
+      "29": 100,
+      "37": 80
+    },
+    "process_closed_evaluations": {
+      "11": 52,
+      "17": 0,
+      "23": 93,
+      "29": 28,
+      "37": 48
+    },
+    "settled_throughput_total": 9.00000158995387,
+    "closure_residual": 0.0
+  },
+  "scientific_boundary": {
+    "world_only": true,
+    "subject_object_interaction": false,
+    "subject_graph_ingress": false,
+    "niche_qualification_claim": false,
+    "environmental_plurality_claim": false,
+    "planning_claim": false,
+    "fitness_or_selection_claim": false
+  },
+  "deferred_tip": {
+    "subject_lifecycle_stage_may_change_ecological_interference": true,
+    "current_action": "record-only-no-new-experiment",
+    "revisit_when": "subject-object interaction exists and stage-dependent interference is observed or becomes design-relevant"
+  },
+  "verified_boundaries": [
+    "ENV-E1 configuration identity remains exact when ENV-F gates are disabled",
+    "gated world-only closure preserves participant inventory up to the existing material roundoff ledger",
+    "eager-reference and sparse-dirty execution remain tick-exact under the same opportunity mask",
+    "source-side and transfer-target-side gate sampling are explicit and deterministic",
+    "checkpoint resume preserves gate history, object/process state, and closure accounting",
+    "run manifest and final metadata expose opportunity counters without subject/population feedback"
+  ],
+  "not_implemented": [
+    "subject-object contact/transfer/carry/deposit",
+    "stage-dependent subject participation in ecological circulation",
+    "abiotic continuous rate scaling",
+    "object movement with dynamic gate-cell reindexing",
+    "formal ecological niche qualification panel"
+  ],
+  "formal_environment_plurality_audit_authorized": false,
+  "next_stage": "ENV-E2 Subject/Object Interaction ownership staging: introduce low-semantic subject-object interaction without population-protective supply feedback; keep Subject Graph ingress separately owned.",
+  "decision_sha256": "b47d197a4a5761c0cef862cfdd189efe81794bbfb237fc038e9e56bc41a4b820"
+}

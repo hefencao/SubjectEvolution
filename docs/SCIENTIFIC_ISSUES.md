@@ -18,7 +18,7 @@
 | LANG-02 | 跨 seed/区域对齐 | OPEN | 同一类型对象在不同 seed、区域或谱系中是否由不同 signal、subgraph 和 region 指称？ | 不按词形、node ID 或 region 硬对齐；需要功能干预、指称分区、关系结构和未见组合上的 observer-side 映射。 |
 | LANG-03 | 成本约束编码同态 | OPEN | 相似环境统计与带宽成本下，不同世界的基础认知/语言是否形成保持组合关系与相对成本序的同态结构？ | “类似哈夫曼编码”只作为假设；不预设离散、prefix-free、无损、静态或信息论最优编码。 |
 | LANG-04 | 原生语言干预 | BLOCKED | 观察者能否分析原生信号后，通过同一物理频道发布消息并产生可迁移干预？ | 依赖通信接口、语言资格和反事实验证；不得直接向 Subject Graph 注入概念向量或建立绝对可信世界频道。 |
-| ENV-01 | 环境构建 | ACTIVE | 如何从正交资源/物理轴扩展为可组合的多轴对象、过程、部分观测和局部生态闭包，而不通过主体/谱系/结果反馈保护多元性？ | v5/v6 与 ENV-A～E1 已完成：ENV-D 建立 replaceable observation boundary，ENV-E1 复用既有 material operators 构成 world-only 强连通闭环，2048-tick inventory 仅按既有 float32 roundoff ledger 漂移且无 population/alive/outcome feedback。下一步 ENV-F spatial niche composition；主体不同阶段参与程度对未来闭环的干扰暂记 future tip，不单开实验；当前不授权正式多元性资格审计。 |
+| ENV-01 | 环境构建 | ACTIVE | 如何从正交资源/物理轴扩展为可组合的多轴对象、过程、部分观测、闭包和时空生态机会，而不通过主体/谱系/结果反馈保护多元性？ | v5/v6 与 ENV-A～F 已完成：ENV-D 建立 replaceable observation boundary，ENV-E1 建立 world-only 强连通 material closure，ENV-F 以独立 composable abiotic fields 对既有 process 施加 source/target object-cell opportunity window，且不创建材料、不读取 population/alive/outcome。下一步处理低语义 subject-object interaction 所有权；主体不同阶段参与程度对未来闭包的干扰继续仅记 future tip，当前仍不授权正式多元性资格审计。 |
 | ENV-02 | 人口结构 | OPEN | source checkpoint 是否足以支持演化解释，而不仅是短程机制诊断？ | 需要 population、descendant、generation depth、founder replacement 与 checkpoint stability gate。 |
 | SOC-01 | 身份 | BLOCKED | 实体死亡后，延迟 partner evidence 如何继续存在而不附着到回收行？ | 需要历史 subject identity 以及 retention、inheritance、eviction 语义。 |
 

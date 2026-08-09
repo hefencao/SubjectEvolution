@@ -187,6 +187,8 @@ class SparseObjectProcessScheduler:
         specs: tuple[EnvironmentObjectProcessConfig, ...],
         source_index: np.ndarray,
         group_ids: Iterable[int],
+        *,
+        eligible_process_mask: np.ndarray | None = None,
     ) -> None:
         ids = tuple(sorted(set(int(group_id) for group_id in group_ids)))
         for group_id in ids:
@@ -196,6 +198,7 @@ class SparseObjectProcessScheduler:
                 float(store.material_state[int(source_index[index]), specs[index].source_material_channel])
                 * float(specs[index].emission_gain)
                 for index in self.emission_group_processes[group_id]
+                if eligible_process_mask is None or bool(eligible_process_mask[index])
             ]
             store.emission_state[row, channel] = np.float32(
                 math.fsum(sorted(contributions))

@@ -2,8 +2,8 @@
 版本：**0.193.0**
 ## 当前迭代身份
 - 当前 main 版本：**`0.193.0`**
-- 进度类型：**`[EVOLVE-ENV]` ENV-E1 World-only Minimal Material Closure 已实现**
-- 当前建设边界：ENV-A～E1 已完成 sparse objects、generic processes、sparse execution、环境侧 partial observation 与 world-only material closure；ENV-E1 复用现有 material operators 构成强连通闭环且不读取 population/alive/outcome。下一步 ENV-F spatial niche composition；Subject Graph ingress 与 subject-object interaction 均保持独立所有权。
+- 进度类型：**`[EVOLVE-ENV]` ENV-F Spatial Niche Composition 已实现**
+- 当前建设边界：ENV-A～F 已完成 sparse objects、generic processes、sparse execution、环境侧 partial observation、world-only material closure 与 abiotic-gated process opportunity；ENV-F 仅用独立时空 abiotic 条件开/关既有 process，不创建材料且不读取 population/alive/outcome。下一步是低语义 subject-object interaction 所有权；Subject Graph ingress 继续保持独立。
 - 当前边界：**C8d 原 panel 与独立复制均确认 transport-mediated founder-lineage demographic response；C8e 的 8/8 source 操纵/健康有效，但预注册 equal-weight communication-capacity 方向性门仅 final 4/8、repeated 4/8，为正式 `DONE-NOT-QUALIFIED`。因此不授权 `natural selection favored communication`、general fitness、de-novo communication 或 language，也不得按 C8e 结果挑轴/方向/阈值/seed/horizon。communication selection 链停止，返回独立主体/环境机制建设。**
 ## 类型化任务进度树
 ```text
@@ -45,8 +45,9 @@ SubjectEvolution
 │   ├── [DONE] ENV-C Sparse / Dirty Execution：active source dependency groups、delta wake-up、dirty emit；与 eager reference 逐 tick 等价，time skipping 关闭
 │   ├── [DONE] ENV-D Observation Boundary：field + local sparse-object perception、subject-specific quality scaling、replaceable transduction；stable object ID 不对主体可见，policy/Subject Graph consumer 关闭
 │   ├── [DONE] ENV-E1 World-only Minimal Material Closure：复用 transfer/transform/decay 构成单一强连通 material cycle；无 Subject/population/alive/outcome feedback
-│   ├── [NEXT] ENV-F Spatial Niche Composition：让独立 abiotic 条件改变 process opportunity；不以人口结果反调环境
-│   └── [PARKED] 环境多元性正式资格审计；等待对象、过程、观测与闭包达到阶段门
+│   ├── [DONE] ENV-F Spatial Niche Composition：composable abiotic source/target object-cell gate 改变 process opportunity；守恒闭包保持且无 population/alive/outcome feedback
+│   ├── [NEXT] ENV-E2 Subject/Object Interaction：建立低语义 contact/transfer/carry/deposit 的所有权、守恒与成本边界，不以闭包/人口稳定为目标
+│   └── [PARKED] 环境多元性正式资格审计；等待 subject-object interaction 与更完整 opportunity network 达到阶段门
 ├── [EVOLVE-SUBJECT] 主体能力演化代码
 │   ├── [DONE] T1～T13：统一事件、可演化 recall、表型成本与物理结算
 │   ├── [BLOCKED] 多历史 parent、多头读取与连续 retention

@@ -1,0 +1,264 @@
+{
+  "run": {
+    "seed": 10025,
+    "ticks": 128,
+    "metrics_period": 128,
+    "checkpoint_period": 100,
+    "gpu_harvest_conflict_planner": true,
+    "experiment_mode": "scientific",
+    "evolution_evaluation_period": 500,
+    "spatial_stress_region_schema": "normalized-fixed-count-grid-v1"
+  },
+  "world": {
+    "width": 256.0,
+    "height": 256.0,
+    "grid_x": 64,
+    "grid_y": 64,
+    "initial_entities": 64,
+    "max_entities": 128,
+    "periodic": true
+  },
+  "environment": {
+    "resource_regeneration": [
+      0.03,
+      0.012,
+      0.008,
+      0.004
+    ],
+    "resource_capacity": [
+      10.0,
+      7.0,
+      5.0,
+      3.0
+    ],
+    "season_period": 400,
+    "season_amplitude": 0.35,
+    "signal_decay": 0.08,
+    "signal_diffusion": 0.12,
+    "environment_object_schema": "sparse-multi-axis-object-substrate-v1",
+    "environment_objects": [
+      {
+        "object_id": 101,
+        "position": [
+          24.0,
+          24.0
+        ],
+        "material_state": [
+          2.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "mass": 1.5,
+        "temperature": 0.15,
+        "integrity": 1.0,
+        "mobility": 0.0
+      },
+      {
+        "object_id": 205,
+        "position": [
+          96.0,
+          40.0
+        ],
+        "material_state": [
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "mass": 2.0,
+        "temperature": 0.35,
+        "integrity": 1.0,
+        "mobility": 0.0
+      },
+      {
+        "object_id": 309,
+        "position": [
+          160.0,
+          128.0
+        ],
+        "material_state": [
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "mass": 1.2,
+        "temperature": 0.55,
+        "integrity": 1.0,
+        "mobility": 0.0
+      }
+    ],
+    "environment_object_process_schema": "generic-object-process-operators-v1",
+    "environment_object_processes": [
+      {
+        "process_id": 11,
+        "operator": "transfer",
+        "source_object_id": 101,
+        "source_material_channel": 0,
+        "target_object_id": 205,
+        "target_material_channel": 0,
+        "amount_per_tick": 0.05
+      },
+      {
+        "process_id": 17,
+        "operator": "transform",
+        "source_object_id": 205,
+        "source_material_channel": 0,
+        "target_material_channel": 1,
+        "amount_per_tick": 0.05
+      },
+      {
+        "process_id": 23,
+        "operator": "transfer",
+        "source_object_id": 205,
+        "source_material_channel": 1,
+        "target_object_id": 309,
+        "target_material_channel": 2,
+        "amount_per_tick": 0.05
+      },
+      {
+        "process_id": 29,
+        "operator": "decay",
+        "source_object_id": 309,
+        "source_material_channel": 2,
+        "target_material_channel": 3,
+        "amount_per_tick": 0.05
+      },
+      {
+        "process_id": 37,
+        "operator": "transfer",
+        "source_object_id": 309,
+        "source_material_channel": 3,
+        "target_object_id": 101,
+        "target_material_channel": 0,
+        "amount_per_tick": 0.05
+      }
+    ],
+    "environment_object_process_execution_schema": "sparse-dirty-scheduler-v1",
+    "environment_material_closure_schema": "closed-object-material-cycle-v1",
+    "abiotic_field_schema": "composable-spatiotemporal-abiotic-fields-v1",
+    "terrain_field_baseline": 0.5,
+    "terrain_field_components": [
+      {
+        "schema": "traveling-wave-v1",
+        "amplitude": 0.3,
+        "temporal_period": 29,
+        "temporal_phase": 0.2,
+        "temporal_direction": 1,
+        "wave_vector": [
+          1.0,
+          0.0
+        ]
+      }
+    ],
+    "hazard_field_baseline": 0.5,
+    "hazard_field_components": [
+      {
+        "schema": "moving-province-v1",
+        "amplitude": 0.25,
+        "temporal_period": 37,
+        "temporal_phase": 0.0,
+        "temporal_direction": 1,
+        "center": [
+          0.58,
+          0.46
+        ],
+        "radius": 0.18,
+        "drift_per_period": [
+          0.27,
+          0.11
+        ]
+      }
+    ],
+    "environment_object_process_gate_schema": "abiotic-process-window-gates-v1",
+    "environment_object_process_gates": [
+      {
+        "process_id": 11,
+        "field": "terrain",
+        "sample_at": "source",
+        "lower_bound": 0.45,
+        "upper_bound": 1.0
+      },
+      {
+        "process_id": 17,
+        "field": "hazard",
+        "sample_at": "source",
+        "lower_bound": 0.3,
+        "upper_bound": 0.7
+      },
+      {
+        "process_id": 23,
+        "field": "hazard",
+        "sample_at": "target",
+        "lower_bound": 0.6,
+        "upper_bound": 0.8
+      },
+      {
+        "process_id": 29,
+        "field": "terrain",
+        "sample_at": "source",
+        "lower_bound": 0.2,
+        "upper_bound": 0.7
+      },
+      {
+        "process_id": 37,
+        "field": "terrain",
+        "sample_at": "source",
+        "lower_bound": 0.35,
+        "upper_bound": 0.85
+      }
+    ]
+  },
+  "entities": {
+    "relation_slots": 8,
+    "maintenance_cost": 0.015,
+    "movement_cost": 0.01,
+    "signal_cost": 0.02,
+    "share_amount": 0.2,
+    "harvest_rate": 0.3,
+    "reproduction_threshold": 2.8,
+    "reproduction_cost": 1.4,
+    "initial_energy": 1.8,
+    "max_energy": 5.0,
+    "max_age": 5000,
+    "reproduction_capacity_arbitration": "stateless-random-v1"
+  },
+  "information": {
+    "channel_loss": 0.15,
+    "receiver_noise": 0.1,
+    "classification_error": 0.05,
+    "memory_decay": 0.01,
+    "max_signal_delay": 3,
+    "direct_message_capacity": 16,
+    "source_noise": 0.03,
+    "signal_flush_periods": [
+      1,
+      1,
+      1
+    ]
+  },
+  "policy": {
+    "temperature": 0.8,
+    "partner_samples": 4,
+    "mutation_std": 0.08,
+    "mutation_probability": 0.01
+  },
+  "social": {
+    "group_update_period": 50,
+    "trust_group_threshold": 0.12,
+    "group_min_members": 6,
+    "relation_decay": 0.002,
+    "trust_gain_share": 0.08,
+    "trust_loss_failed": 0.02,
+    "group_label_schema": "trusted-directed-fixed-round-min-label-v1",
+    "group_label_propagation_rounds": 8
+  },
+  "control": {
+    "heuristic_social_guidance": false,
+    "heuristic_social_guidance_weight": 0.25,
+    "autonomy_recovery_fraction": 0.25,
+    "autonomy_activation_energy_fraction": 0.35,
+    "autonomy_harvest_threshold": 0.05
+  }
+}

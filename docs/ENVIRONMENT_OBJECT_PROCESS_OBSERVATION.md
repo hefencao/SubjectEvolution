@@ -346,11 +346,15 @@ ENV-E1 明确 `world_only=true`：不读取 entity、lineage、group、alive、p
 
 `contact / transfer / carry / deposit` 等低语义主体—对象交互仍未实现。它们不属于 ENV-E1 的 world-only 闭包资格，也不应为了维持人口或闭包稳定而被提前注入。是否在 ENV-F 前后启用，由空间生态位建设与主体所有权边界决定。
 
-### ENV-F — Spatial Niche Composition — NEXT
+### ENV-F — Spatial Niche Composition — DONE
 
-把对象/过程与现有 terrain、signal openness、hazard 及其他 abiotic fields 组合，形成跨区域、跨时间的 process opportunity 差异。
+已实现 opt-in `abiotic-process-window-gates-v1`。ENV-F 不新增 material operator，也不改变 ENV-B 的同步 pre-step settlement；它只把现有 object process 与独立配置的 composable abiotic fields 组合成**时空 process opportunity window**。每个 gate 绑定一个 `process_id`、一个客观 field（`terrain / signal_openness / hazard`）、采样位置（source；transfer 还可选 target）与 `[lower_bound, upper_bound]`。同一 process 的多 gate 使用逻辑 AND。
 
-只有完成这些建设后，才重新评估是否已经值得启动正式“环境多元性资格”审计。
+Gate 在每个 tick 按当前 composable abiotic field 的 object-cell 值判定 process 是否物理可用。关闭 gate 只让该 process 本 tick 不参与 demand/settlement；它不创建材料、不销毁材料、不修改 process rate，也不读取 entity、alive、population、lineage、group 或 outcome。ENV-E1 的 material closure 因而仍只通过既有 material roundoff ledger 漂移。
+
+代表配置 `mvp_short_spatial_niche_composition_v1.json` 在同一 5-edge 强连通闭包上叠加 terrain/hazard 的时空 gate；128 tick 中不同 edge 出现不同 open/closed 历史，同时 `closure_residual=0`。这证明已有对象×过程可以被独立 abiotic geography 切成不同的时空机会窗口，但**不构成 ecological niche differentiation 或 environmental plurality 的正式资格证据**。
+
+ENV-F 仍是 world-only。subject-object interaction、Subject Graph ingress 与主体生命周期阶段对闭包的干预都没有加入；后者继续只作为 future tip。正式多元性资格审计仍保持 PARKED，下一步转向低语义 subject-object interaction 的所有权与守恒边界。
 
 ### Runtime orchestration ownership
 

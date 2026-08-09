@@ -43,3 +43,7 @@ ENV-01 v6 短程机制配置：以统一零均值 component grammar 构造 terra
 ### `mvp_short_minimal_material_closure_v1.json`
 
 ENV-E1 world-only 最小物质闭环机制配置：三个 sparse objects、五个 material coordinates 与五条既有 `transfer / transform / decay` edge 形成单一强连通 material cycle；用于守恒、checkpoint、scheduler 与 observer-side closure accounting 验证。它不启用 subject-object interaction，不按 population/alive/outcome 调节供给，也不构成 environmental plurality 资格。
+
+### `mvp_short_spatial_niche_composition_v1.json`
+
+ENV-F world-only 时空生态机会机制配置：在 ENV-E1 强连通 material cycle 上叠加 `abiotic-process-window-gates-v1`，按 source/transfer-target object cell 采样 composable terrain/hazard，令既有 process 在不同 tick/位置具有不同物理可用窗口。Gate 不创建或销毁 material，不读取 subject/population/alive/outcome，也不构成 ecological niche differentiation 或 environmental plurality 的正式资格。
