@@ -2126,6 +2126,9 @@ class SimulationReportingMixin:
             "subject_vm_recall_physical_energy_step": (
                 stats.subject_vm_recall_physical_energy
             ),
+            "subject_vm_feedback_active_paths_step": stats.subject_vm_feedback_active_paths,
+            "subject_vm_feedback_physical_cost_units_step": stats.subject_vm_feedback_physical_cost_units,
+            "subject_vm_feedback_physical_energy_step": stats.subject_vm_feedback_physical_energy,
             "subject_vm_association_extra_fact_references_step": (
                 stats.subject_vm_association_extra_fact_references
             ),

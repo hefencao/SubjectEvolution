@@ -13,6 +13,9 @@ from .activation_contribution import snapshot_temporary_write_lineage
 from .config import SubjectVMConfig
 from .eligibility import SubjectVMLocalEligibilityUsage
 from .feedback_ingress import (
+    SubjectVMFeedbackIngressAccounting,
+    SubjectVMFeedbackPhysicalCostBatch,
+    build_feedback_physical_cost_batch,
     commit_latest_objective_feedback,
     read_latest_objective_feedback,
 )
@@ -63,7 +66,8 @@ RUNTIME_SCHEMA_V11 = "se-subject-vm-runtime-v11"
 RUNTIME_SCHEMA_V12 = "se-subject-vm-runtime-v12"
 RUNTIME_SCHEMA_V13 = "se-subject-vm-runtime-v13"
 RUNTIME_SCHEMA_V14 = "se-subject-vm-runtime-v14"
-RUNTIME_SCHEMA = "se-subject-vm-runtime-v15"
+RUNTIME_SCHEMA_V15 = "se-subject-vm-runtime-v15"
+RUNTIME_SCHEMA = "se-subject-vm-runtime-v16"
 
 
 @dataclass(frozen=True)
@@ -267,6 +271,7 @@ class SubjectVMRuntime:
         thought_event_accounting: SubjectVMThoughtEventAccounting | None = None,
         thought_event_recall_accounting: SubjectVMThoughtEventRecallAccounting | None = None,
         eligibility_accounting: SubjectVMEligibilityAccounting | None = None,
+        feedback_ingress_accounting: SubjectVMFeedbackIngressAccounting | None = None,
         signal_projection_accounting: SubjectVMSignalProjectionAccounting | None = None,
         signal_target_projection_accounting: SubjectVMSignalTargetProjectionAccounting | None = None,
     ) -> None:
@@ -292,6 +297,9 @@ class SubjectVMRuntime:
         self.eligibility_accounting = (
             eligibility_accounting or SubjectVMEligibilityAccounting()
         )
+        self.feedback_ingress_accounting = (
+            feedback_ingress_accounting or SubjectVMFeedbackIngressAccounting()
+        )
         self.signal_projection_accounting = (
             signal_projection_accounting or SubjectVMSignalProjectionAccounting()
         )
@@ -305,6 +313,7 @@ class SubjectVMRuntime:
             SubjectVMThoughtEventRecallSelectionBatch, np.ndarray
         ] | None = None
         self.last_recall_physical_cost_batch: SubjectVMRecallPhysicalCostBatch | None = None
+        self.last_feedback_physical_cost_batch: SubjectVMFeedbackPhysicalCostBatch | None = None
         self.last_association_physical_cost_batch: (
             SubjectVMAssociationPhysicalCostBatch | None
         ) = None
@@ -575,6 +584,33 @@ class SubjectVMRuntime:
             total_cost_units=total, energy_cost=energy,
         )
 
+    def feedback_physical_cost_for_rows(
+        self, rows: np.ndarray, *, tick: int
+    ) -> SubjectVMFeedbackPhysicalCostBatch:
+        normalized = np.asarray(rows, dtype=np.int32)
+        zeros_u = np.zeros(normalized.size, dtype=np.uint16)
+        zeros_i = np.zeros(normalized.size, dtype=np.int64)
+        zeros_f = np.zeros(normalized.size, dtype=np.float64)
+        batch = self.last_feedback_physical_cost_batch
+        if batch is None or int(batch.tick) != int(tick):
+            return SubjectVMFeedbackPhysicalCostBatch(
+                tick=int(tick), rows=normalized.copy(),
+                active_path_count=zeros_u, counted_cost_units=zeros_i, energy_cost=zeros_f,
+            )
+        index_by_row = {int(row): index for index, row in enumerate(batch.rows.tolist())}
+        active = zeros_u.copy(); units = zeros_i.copy(); energy = zeros_f.copy()
+        for target_index, row in enumerate(normalized.tolist()):
+            source_index = index_by_row.get(int(row))
+            if source_index is None:
+                continue
+            active[target_index] = batch.active_path_count[source_index]
+            units[target_index] = batch.counted_cost_units[source_index]
+            energy[target_index] = batch.energy_cost[source_index]
+        return SubjectVMFeedbackPhysicalCostBatch(
+            tick=int(tick), rows=normalized.copy(), active_path_count=active,
+            counted_cost_units=units, energy_cost=energy,
+        )
+
     def activate(
         self,
         *,
@@ -587,6 +623,7 @@ class SubjectVMRuntime:
         if not self.activation_enabled or self.storage is None:
             raise RuntimeError("subject_vm activation is not enabled")
         self.last_recall_physical_cost_batch = None
+        self.last_feedback_physical_cost_batch = None
         if (
             self._pending_thought_tokens is not None
             or self._pending_target_candidates is not None
@@ -738,11 +775,18 @@ class SubjectVMRuntime:
 
         feedback_selection = None
         if self.cfg.feedback_ingress.enabled:
+            normalized_feedback_rows = np.asarray(rows, dtype=np.int32)
             feedback_selection = read_latest_objective_feedback(
                 self.storage,
-                rows=np.asarray(rows, dtype=np.int32),
+                rows=normalized_feedback_rows,
                 tick=int(tick),
                 fact_clip=float(self.cfg.feedback_ingress.fact_clip),
+            )
+            self.last_feedback_physical_cost_batch = build_feedback_physical_cost_batch(
+                self.storage, rows=normalized_feedback_rows, tick=int(tick)
+            )
+            self.feedback_ingress_accounting.record_activation(
+                feedback_selection, self.last_feedback_physical_cost_batch
             )
 
         result = execute_activation(
@@ -914,6 +958,7 @@ class SubjectVMRuntime:
                 child_entity_ids=entity_ids[child_rows],
                 child_subject_ids=subject_ids[child_rows],
                 accounting=self.thought_event_recall_accounting,
+                feedback_ingress_accounting=self.feedback_ingress_accounting,
                 signal_projection_accounting=self.signal_projection_accounting,
                 signal_target_projection_accounting=self.signal_target_projection_accounting,
             )
@@ -992,6 +1037,7 @@ class SubjectVMRuntime:
             "restore_mode": self.restore_mode,
             "device_contract": self.device_contract.schema,
             "activation_accounting": asdict(self.activation_accounting),
+            "feedback_ingress_accounting": asdict(self.feedback_ingress_accounting),
             "signal_projection_accounting": asdict(self.signal_projection_accounting),
             "signal_target_projection_accounting": asdict(self.signal_target_projection_accounting),
             "storage": self.storage.snapshot_state(),
@@ -1050,6 +1096,7 @@ class SubjectVMRuntime:
         schema = payload.get("schema")
         if schema not in {
             RUNTIME_SCHEMA,
+            RUNTIME_SCHEMA_V15,
             RUNTIME_SCHEMA_V14,
             RUNTIME_SCHEMA_V13,
             RUNTIME_SCHEMA_V12,
@@ -1159,6 +1206,17 @@ class SubjectVMRuntime:
                 for key, default in asdict(SubjectVMActivationAccounting()).items()
             }
         )
+        feedback_ingress_raw = payload.get("feedback_ingress_accounting", {})
+        feedback_ingress_accounting = SubjectVMFeedbackIngressAccounting(
+            **{
+                key: (
+                    float(feedback_ingress_raw.get(key, default))
+                    if isinstance(default, float)
+                    else int(feedback_ingress_raw.get(key, default))
+                )
+                for key, default in asdict(SubjectVMFeedbackIngressAccounting()).items()
+            }
+        )
         signal_projection_raw = payload.get("signal_projection_accounting", {})
         signal_projection_accounting = SubjectVMSignalProjectionAccounting(
             **{
@@ -1223,7 +1281,7 @@ class SubjectVMRuntime:
                 )
             thought_event_arena.validate_owners(alive, entity_ids, subject_ids)
         thought_event_recall_accounting = SubjectVMThoughtEventRecallAccounting()
-        if cfg.thought_event_recall_enabled and schema in {RUNTIME_SCHEMA, RUNTIME_SCHEMA_V14, RUNTIME_SCHEMA_V13}:
+        if cfg.thought_event_recall_enabled and schema in {RUNTIME_SCHEMA, RUNTIME_SCHEMA_V15, RUNTIME_SCHEMA_V14, RUNTIME_SCHEMA_V13}:
             recall_raw = payload.get("thought_event_recall_accounting", {})
             thought_event_recall_accounting = SubjectVMThoughtEventRecallAccounting(
                 **{
@@ -1296,6 +1354,7 @@ class SubjectVMRuntime:
             thought_event_accounting=thought_event_accounting,
             thought_event_recall_accounting=thought_event_recall_accounting,
             eligibility_accounting=eligibility_accounting,
+            feedback_ingress_accounting=feedback_ingress_accounting,
             signal_projection_accounting=signal_projection_accounting,
             signal_target_projection_accounting=signal_target_projection_accounting,
         )
@@ -1330,6 +1389,7 @@ class SubjectVMRuntime:
                 self.thought_event_recall_accounting
             ),
             "eligibility_accounting": asdict(self.eligibility_accounting),
+            "feedback_ingress_accounting": asdict(self.feedback_ingress_accounting),
             "signal_projection_accounting": asdict(self.signal_projection_accounting),
             "signal_target_projection_accounting": asdict(self.signal_target_projection_accounting),
             "trace_storage": (
@@ -1388,6 +1448,9 @@ class SubjectVMRuntime:
             eligibility_accounting=SubjectVMEligibilityAccounting(
                 **asdict(self.eligibility_accounting)
             ),
+            feedback_ingress_accounting=SubjectVMFeedbackIngressAccounting(
+                **asdict(self.feedback_ingress_accounting)
+            ),
             signal_projection_accounting=SubjectVMSignalProjectionAccounting(
                 **asdict(self.signal_projection_accounting)
             ),
@@ -1413,6 +1476,7 @@ __all__ = [
     "RUNTIME_SCHEMA_V12",
     "RUNTIME_SCHEMA_V13",
     "RUNTIME_SCHEMA_V14",
+    "RUNTIME_SCHEMA_V15",
     "STAGE1_DEVICE_CONTRACT",
     "STAGE2_DEVICE_CONTRACT",
     "STAGE3_DEVICE_CONTRACT",

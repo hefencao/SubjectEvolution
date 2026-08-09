@@ -58,6 +58,10 @@ SUBJECT_VM_RECALL_PHYSICAL_COST_DISABLED_SCHEMA = "disabled"
 SUBJECT_VM_RECALL_PHYSICAL_COST_SCHEMA = "recall-structure-physical-energy-coupling-v1"
 SUBJECT_VM_FEEDBACK_INGRESS_DISABLED_SCHEMA = "disabled"
 SUBJECT_VM_FEEDBACK_INGRESS_SCHEMA = "latest-prior-action-objective-fact-ingress-v1"
+SUBJECT_VM_FEEDBACK_INGRESS_EVOLUTION_DISABLED_SCHEMA = "disabled"
+SUBJECT_VM_FEEDBACK_INGRESS_EVOLUTION_SCHEMA = "bounded-heritable-feedback-ingress-v1"
+SUBJECT_VM_FEEDBACK_INGRESS_PHYSICAL_COST_DISABLED_SCHEMA = "disabled"
+SUBJECT_VM_FEEDBACK_INGRESS_PHYSICAL_COST_SCHEMA = "feedback-ingress-physical-energy-v1"
 SUBJECT_VM_SIGNAL_PROJECTION_DISABLED_SCHEMA = "disabled"
 SUBJECT_VM_SIGNAL_PROJECTION_SCHEMA = "bounded-role-neutral-node-carrier-v1"
 SUBJECT_VM_SIGNAL_PROJECTION_EVOLUTION_DISABLED_SCHEMA = "disabled"
@@ -425,19 +429,47 @@ class SubjectVMThoughtEventConfig:
 
 
 @dataclass(frozen=True)
+class SubjectVMFeedbackIngressEvolutionConfig:
+    """FB-I2 bounded hereditary mutation of role-neutral feedback paths."""
+
+    schema: str = SUBJECT_VM_FEEDBACK_INGRESS_EVOLUTION_DISABLED_SCHEMA
+    enabled: bool = False
+    mutation_probability: float = 0.0
+    port_mutation_probability: float = 0.0
+    gate_mutation_probability: float = 0.0
+    gate_mutation_std: float = 0.0
+    gate_min: float = 0.0
+    gate_max: float = 0.0
+
+
+@dataclass(frozen=True)
+class SubjectVMFeedbackIngressPhysicalCostConfig:
+    """Content-independent physical debit for configured active feedback paths."""
+
+    schema: str = SUBJECT_VM_FEEDBACK_INGRESS_PHYSICAL_COST_DISABLED_SCHEMA
+    enabled: bool = False
+    active_path_cost_units: int = 0
+    energy_per_cost_unit: float = 0.0
+
+
+@dataclass(frozen=True)
 class SubjectVMFeedbackIngressConfig:
-    """FB-I1 role-neutral one-step action/consequence feedback ingress.
+    """Role-neutral one-step action/consequence feedback ingress.
 
     The ingress exposes only the immediately preceding settled Action one-hot
     plus its continuous Objective-Fact coordinates. It assigns no value,
     reward, confidence or causal label and keeps no lifetime learning store.
-    Mutation/evolution of feedback ingress structure is outside FB-I1.
+    FB-I2 optionally exposes bounded hereditary port/gate mutation and a
+    content-independent active-path physical cost; both remain disabled by
+    default and do not inspect feedback content or outcomes.
     """
 
     schema: str = SUBJECT_VM_FEEDBACK_INGRESS_DISABLED_SCHEMA
     enabled: bool = False
     fact_clip: float = 0.0
     max_ingress_paths: int = 0
+    evolution: SubjectVMFeedbackIngressEvolutionConfig = SubjectVMFeedbackIngressEvolutionConfig()
+    physical_cost: SubjectVMFeedbackIngressPhysicalCostConfig = SubjectVMFeedbackIngressPhysicalCostConfig()
 
 @dataclass(frozen=True)
 class SubjectVMSignalProjectionEvolutionConfig:
@@ -1137,12 +1169,50 @@ def _load_thought_event_config(raw: Any) -> SubjectVMThoughtEventConfig:
     )
 
 
+def _load_feedback_ingress_evolution_config(raw: Any) -> SubjectVMFeedbackIngressEvolutionConfig:
+    if raw is None:
+        return SubjectVMFeedbackIngressEvolutionConfig()
+    if not isinstance(raw, Mapping):
+        raise ValueError("subject_vm.feedback_ingress.evolution must be an object")
+    allowed = {"schema", "enabled", "mutation_probability", "port_mutation_probability", "gate_mutation_probability", "gate_mutation_std", "gate_min", "gate_max"}
+    unknown = sorted(set(raw) - allowed)
+    if unknown:
+        raise ValueError(f"unknown subject_vm.feedback_ingress.evolution fields: {unknown}")
+    return SubjectVMFeedbackIngressEvolutionConfig(
+        schema=str(raw.get("schema", SUBJECT_VM_FEEDBACK_INGRESS_EVOLUTION_DISABLED_SCHEMA)),
+        enabled=bool(raw.get("enabled", False)),
+        mutation_probability=float(raw.get("mutation_probability", 0.0)),
+        port_mutation_probability=float(raw.get("port_mutation_probability", 0.0)),
+        gate_mutation_probability=float(raw.get("gate_mutation_probability", 0.0)),
+        gate_mutation_std=float(raw.get("gate_mutation_std", 0.0)),
+        gate_min=float(raw.get("gate_min", 0.0)),
+        gate_max=float(raw.get("gate_max", 0.0)),
+    )
+
+
+def _load_feedback_ingress_physical_cost_config(raw: Any) -> SubjectVMFeedbackIngressPhysicalCostConfig:
+    if raw is None:
+        return SubjectVMFeedbackIngressPhysicalCostConfig()
+    if not isinstance(raw, Mapping):
+        raise ValueError("subject_vm.feedback_ingress.physical_cost must be an object")
+    allowed = {"schema", "enabled", "active_path_cost_units", "energy_per_cost_unit"}
+    unknown = sorted(set(raw) - allowed)
+    if unknown:
+        raise ValueError(f"unknown subject_vm.feedback_ingress.physical_cost fields: {unknown}")
+    return SubjectVMFeedbackIngressPhysicalCostConfig(
+        schema=str(raw.get("schema", SUBJECT_VM_FEEDBACK_INGRESS_PHYSICAL_COST_DISABLED_SCHEMA)),
+        enabled=bool(raw.get("enabled", False)),
+        active_path_cost_units=int(raw.get("active_path_cost_units", 0)),
+        energy_per_cost_unit=float(raw.get("energy_per_cost_unit", 0.0)),
+    )
+
+
 def _load_feedback_ingress_config(raw: Any) -> SubjectVMFeedbackIngressConfig:
     if raw is None:
         return SubjectVMFeedbackIngressConfig()
     if not isinstance(raw, Mapping):
         raise ValueError("subject_vm.feedback_ingress must be an object")
-    allowed = {"schema", "enabled", "fact_clip", "max_ingress_paths"}
+    allowed = {"schema", "enabled", "fact_clip", "max_ingress_paths", "evolution", "physical_cost"}
     unknown = sorted(set(raw) - allowed)
     if unknown:
         raise ValueError(f"unknown subject_vm.feedback_ingress fields: {unknown}")
@@ -1151,6 +1221,8 @@ def _load_feedback_ingress_config(raw: Any) -> SubjectVMFeedbackIngressConfig:
         enabled=bool(raw.get("enabled", False)),
         fact_clip=float(raw.get("fact_clip", 0.0)),
         max_ingress_paths=int(raw.get("max_ingress_paths", 0)),
+        evolution=_load_feedback_ingress_evolution_config(raw.get("evolution")),
+        physical_cost=_load_feedback_ingress_physical_cost_config(raw.get("physical_cost")),
     )
 
 
@@ -1898,11 +1970,35 @@ def _validate_evaluation(
 
 def _validate_feedback_ingress(cfg: SubjectVMFeedbackIngressConfig) -> None:
     if cfg.schema != SUBJECT_VM_FEEDBACK_INGRESS_SCHEMA or not cfg.enabled:
-        raise ValueError("enabled subject_vm feedback ingress requires the approved FB-I1 schema")
+        raise ValueError("enabled subject_vm feedback ingress requires the approved schema")
     if not 0.0 < float(cfg.fact_clip) <= 1_000_000.0:
         raise ValueError("subject_vm feedback ingress fact_clip must be in (0, 1000000]")
     if not 1 <= int(cfg.max_ingress_paths) <= 64:
         raise ValueError("subject_vm feedback ingress max_ingress_paths must be in [1, 64]")
+    evolution = cfg.evolution
+    if evolution.enabled:
+        if evolution.schema != SUBJECT_VM_FEEDBACK_INGRESS_EVOLUTION_SCHEMA:
+            raise ValueError("enabled feedback ingress evolution requires approved schema")
+        for name in ("mutation_probability", "port_mutation_probability", "gate_mutation_probability"):
+            value = float(getattr(evolution, name))
+            if not 0.0 <= value <= 1.0:
+                raise ValueError(f"subject_vm feedback ingress {name} must be in [0, 1]")
+        if not 0.0 < evolution.gate_mutation_std <= 64.0:
+            raise ValueError("feedback ingress gate_mutation_std must be in (0, 64]")
+        if not -64.0 <= evolution.gate_min < evolution.gate_max <= 64.0:
+            raise ValueError("feedback ingress gate bounds must be ordered in [-64, 64]")
+    elif evolution != SubjectVMFeedbackIngressEvolutionConfig():
+        raise ValueError("disabled feedback ingress evolution requires exact defaults")
+    physical = cfg.physical_cost
+    if physical.enabled:
+        if physical.schema != SUBJECT_VM_FEEDBACK_INGRESS_PHYSICAL_COST_SCHEMA:
+            raise ValueError("enabled feedback ingress physical cost requires approved schema")
+        if not 1 <= physical.active_path_cost_units <= 1_000_000:
+            raise ValueError("feedback ingress active_path_cost_units must be in [1, 1000000]")
+        if not 0.0 < physical.energy_per_cost_unit <= 1.0:
+            raise ValueError("feedback ingress energy_per_cost_unit must be in (0, 1]")
+    elif physical != SubjectVMFeedbackIngressPhysicalCostConfig():
+        raise ValueError("disabled feedback ingress physical cost requires exact defaults")
 
 
 def _validate_disabled_feedback_ingress(cfg: SubjectVMFeedbackIngressConfig) -> None:
@@ -2453,16 +2549,66 @@ def _disabled_thought_event_payload(value: Any) -> bool:
     )
 
 
+def _disabled_feedback_ingress_evolution_payload(value: Any) -> bool:
+    if value is None:
+        return True
+    return (
+        isinstance(value, Mapping)
+        and value.get("schema") == SUBJECT_VM_FEEDBACK_INGRESS_EVOLUTION_DISABLED_SCHEMA
+        and value.get("enabled") is False
+        and float(value.get("mutation_probability", 0.0)) == 0.0
+        and float(value.get("port_mutation_probability", 0.0)) == 0.0
+        and float(value.get("gate_mutation_probability", 0.0)) == 0.0
+        and float(value.get("gate_mutation_std", 0.0)) == 0.0
+        and float(value.get("gate_min", 0.0)) == 0.0
+        and float(value.get("gate_max", 0.0)) == 0.0
+    )
+
+
+def _disabled_feedback_ingress_physical_cost_payload(value: Any) -> bool:
+    if value is None:
+        return True
+    return (
+        isinstance(value, Mapping)
+        and value.get("schema") == SUBJECT_VM_FEEDBACK_INGRESS_PHYSICAL_COST_DISABLED_SCHEMA
+        and value.get("enabled") is False
+        and int(value.get("active_path_cost_units", 0)) == 0
+        and float(value.get("energy_per_cost_unit", 0.0)) == 0.0
+    )
+
+
 def _disabled_feedback_ingress_payload(value: Any) -> bool:
     if value is None:
         return True
     if not isinstance(value, Mapping):
         return False
+    evolution = value.get("evolution")
+    physical = value.get("physical_cost")
+    evolution_disabled = evolution is None or (
+        isinstance(evolution, Mapping)
+        and evolution.get("schema") == SUBJECT_VM_FEEDBACK_INGRESS_EVOLUTION_DISABLED_SCHEMA
+        and evolution.get("enabled") is False
+        and float(evolution.get("mutation_probability", 0.0)) == 0.0
+        and float(evolution.get("port_mutation_probability", 0.0)) == 0.0
+        and float(evolution.get("gate_mutation_probability", 0.0)) == 0.0
+        and float(evolution.get("gate_mutation_std", 0.0)) == 0.0
+        and float(evolution.get("gate_min", 0.0)) == 0.0
+        and float(evolution.get("gate_max", 0.0)) == 0.0
+    )
+    physical_disabled = physical is None or (
+        isinstance(physical, Mapping)
+        and physical.get("schema") == SUBJECT_VM_FEEDBACK_INGRESS_PHYSICAL_COST_DISABLED_SCHEMA
+        and physical.get("enabled") is False
+        and int(physical.get("active_path_cost_units", 0)) == 0
+        and float(physical.get("energy_per_cost_unit", 0.0)) == 0.0
+    )
     return (
         value.get("schema") == SUBJECT_VM_FEEDBACK_INGRESS_DISABLED_SCHEMA
         and value.get("enabled") is False
         and float(value.get("fact_clip", 0.0)) == 0.0
         and int(value.get("max_ingress_paths", 0)) == 0
+        and evolution_disabled
+        and physical_disabled
     )
 
 
@@ -2601,6 +2747,13 @@ def strip_disabled_subject_vm_section(payload: dict[str, Any]) -> dict[str, Any]
         section.get("thought_event")
     ):
         section.pop("thought_event", None)
+    if isinstance(section, dict):
+        feedback_section = section.get("feedback_ingress")
+        if isinstance(feedback_section, dict):
+            if _disabled_feedback_ingress_evolution_payload(feedback_section.get("evolution")):
+                feedback_section.pop("evolution", None)
+            if _disabled_feedback_ingress_physical_cost_payload(feedback_section.get("physical_cost")):
+                feedback_section.pop("physical_cost", None)
     if isinstance(section, dict) and _disabled_feedback_ingress_payload(
         section.get("feedback_ingress")
     ):
@@ -2638,6 +2791,10 @@ __all__ = [
     "SUBJECT_VM_ELIGIBILITY_SCHEMA",
     "SUBJECT_VM_FEEDBACK_INGRESS_DISABLED_SCHEMA",
     "SUBJECT_VM_FEEDBACK_INGRESS_SCHEMA",
+    "SUBJECT_VM_FEEDBACK_INGRESS_EVOLUTION_DISABLED_SCHEMA",
+    "SUBJECT_VM_FEEDBACK_INGRESS_EVOLUTION_SCHEMA",
+    "SUBJECT_VM_FEEDBACK_INGRESS_PHYSICAL_COST_DISABLED_SCHEMA",
+    "SUBJECT_VM_FEEDBACK_INGRESS_PHYSICAL_COST_SCHEMA",
     "SUBJECT_VM_FEEDBACK_ACTION_WIDTH",
     "SUBJECT_VM_FEEDBACK_EVENT_WIDTH",
     "SUBJECT_VM_INPUT_PORT_SCHEMA",
@@ -2708,6 +2865,8 @@ __all__ = [
     "SubjectVMLiveWriteConfig",
     "SubjectVMEvaluationConfig",
     "SubjectVMFeedbackIngressConfig",
+    "SubjectVMFeedbackIngressEvolutionConfig",
+    "SubjectVMFeedbackIngressPhysicalCostConfig",
     "SubjectVMTraceConfig",
     "SubjectVMThoughtEventConfig",
     "SubjectVMThoughtEventRecallConfig",

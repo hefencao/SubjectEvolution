@@ -35,6 +35,86 @@ class SubjectVMFeedbackIngressBatch:
     values: np.ndarray
 
 
+@dataclass(frozen=True)
+class SubjectVMFeedbackPhysicalCostBatch:
+    """Content-independent FB-I2 cost aligned to an activation row batch."""
+
+    tick: int
+    rows: np.ndarray
+    active_path_count: np.ndarray
+    counted_cost_units: np.ndarray
+    energy_cost: np.ndarray
+
+    @property
+    def total_active_paths(self) -> int:
+        return int(np.sum(self.active_path_count, dtype=np.int64))
+
+    @property
+    def total_counted_cost_units(self) -> int:
+        return int(np.sum(self.counted_cost_units, dtype=np.int64))
+
+    @property
+    def total_physical_energy(self) -> float:
+        return float(np.sum(self.energy_cost, dtype=np.float64))
+
+
+@dataclass
+class SubjectVMFeedbackIngressAccounting:
+    activation_batches: int = 0
+    activated_rows: int = 0
+    selected_feedback_rows: int = 0
+    active_path_units: int = 0
+    counted_cost_units: int = 0
+    physical_energy: float = 0.0
+    inherited_births: int = 0
+    mutated_births: int = 0
+    port_mutations: int = 0
+    gate_mutations: int = 0
+    neutralized_excess_paths: int = 0
+
+    def record_activation(
+        self,
+        feedback: SubjectVMFeedbackIngressBatch,
+        cost: SubjectVMFeedbackPhysicalCostBatch,
+    ) -> None:
+        self.activation_batches += 1
+        self.activated_rows += int(feedback.rows.size)
+        self.selected_feedback_rows += int(np.count_nonzero(feedback.selected))
+        self.active_path_units += cost.total_active_paths
+        self.counted_cost_units += cost.total_counted_cost_units
+        self.physical_energy += cost.total_physical_energy
+
+
+def build_feedback_physical_cost_batch(
+    storage: object, *, rows: np.ndarray, tick: int
+) -> SubjectVMFeedbackPhysicalCostBatch:
+    """Price configured expressed feedback paths without inspecting content."""
+    normalized = storage._rows(rows)
+    cfg = storage.cfg.feedback_ingress
+    active_counts = np.zeros(normalized.size, dtype=np.uint16)
+    for index, row in enumerate(normalized.tolist()):
+        active = np.flatnonzero(
+            storage.node_expressed[row] & (storage.node_feedback_port[row] >= 0)
+        )
+        if active.size > int(cfg.max_ingress_paths):
+            raise ValueError("subject_vm feedback ingress path count exceeds config")
+        active_counts[index] = np.uint16(active.size)
+    physical = cfg.physical_cost
+    if physical.enabled:
+        units = active_counts.astype(np.int64) * int(physical.active_path_cost_units)
+        energy = units.astype(np.float64) * float(physical.energy_per_cost_unit)
+    else:
+        units = np.zeros(normalized.size, dtype=np.int64)
+        energy = np.zeros(normalized.size, dtype=np.float64)
+    return SubjectVMFeedbackPhysicalCostBatch(
+        tick=int(tick),
+        rows=normalized.copy(),
+        active_path_count=active_counts,
+        counted_cost_units=units,
+        energy_cost=energy,
+    )
+
+
 def commit_latest_objective_feedback(
     storage: object,
     batch: SubjectVMObjectiveEventBatch,
@@ -137,7 +217,10 @@ def read_latest_objective_feedback(
 
 
 __all__ = [
+    "SubjectVMFeedbackIngressAccounting",
     "SubjectVMFeedbackIngressBatch",
+    "SubjectVMFeedbackPhysicalCostBatch",
+    "build_feedback_physical_cost_batch",
     "commit_latest_objective_feedback",
     "read_latest_objective_feedback",
 ]
