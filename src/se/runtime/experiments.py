@@ -718,6 +718,23 @@ class SimulationExperimentMixin:
                     self.cfg.knowledge.learning_enabled
                 ),
             }
+        elif normalized == "shuffle-knowledge-feedback-correspondence":
+            if not self.cfg.knowledge.enabled or not self.cfg.knowledge.learning_enabled:
+                raise ValueError(
+                    "shuffle-knowledge-feedback-correspondence requires knowledge learning"
+                )
+            canonical = "shuffle-knowledge-feedback-correspondence"
+            self.knowledge_feedback_correspondence_ablation_enabled = True
+            details = {
+                "objective_world_state_modified": False,
+                "action_resolution_modified": False,
+                "outcome_vector_multiset_preserved_per_tick": True,
+                "working_memory_feedback_correspondence_shuffled": bool(
+                    self.cfg.knowledge.working_memory_enabled
+                ),
+                "knowledge_learning_cost_path_preserved": True,
+                "ordinary_random_stream_modified": False,
+            }
         elif normalized == "disable-knowledge-transfer":
             if not self.cfg.knowledge.enabled:
                 raise ValueError(

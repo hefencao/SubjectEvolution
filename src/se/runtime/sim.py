@@ -91,6 +91,7 @@ from se.evolution.lifecycle import (
 )
 from ..metrics import MetricsWriter
 from .interest_feedback import commit_knowledge_verification_interest
+from .knowledge_feedback_correspondence import shuffle_knowledge_feedback_correspondence
 from .subject_vm_recall_cost import add_subject_vm_recall_physical_cost
 from .subject_vm_association_cost import settle_subject_vm_association_physical_cost
 from .resource_sensing import (
@@ -497,6 +498,10 @@ class Simulation(SubjectObjectMovementMixin, SubjectObjectIntentMixin, SubjectOb
         self.danger_evidence_ablation_enabled = False
         self.knowledge_policy_ablation_enabled = False
         self.knowledge_transfer_ablation_enabled = False
+        self.knowledge_feedback_correspondence_ablation_enabled = False
+        self.knowledge_feedback_correspondence_eligible_rows_total = 0
+        self.knowledge_feedback_correspondence_permuted_rows_total = 0
+        self.knowledge_feedback_correspondence_fixed_points_total = 0
         self.group_refresh_ablation_enabled = False
         self.intervention_history: list[dict[str, object]] = []
         self.checkpoint_lineage: list[dict[str, object]] = []
@@ -1741,6 +1746,22 @@ class Simulation(SubjectObjectMovementMixin, SubjectObjectIntentMixin, SubjectOb
                     post_reproduction - knowledge_pre_reproduction,
                 )
             ).astype(np.float32, copy=False)
+            if self.knowledge_feedback_correspondence_ablation_enabled:
+                outcome_vectors, feedback_audit = shuffle_knowledge_feedback_correspondence(
+                    outcome_vectors,
+                    stable_entity_ids=ent.entity_id[carriers],
+                    seed=int(cfg.run.seed),
+                    tick=int(self.tick),
+                )
+                self.knowledge_feedback_correspondence_eligible_rows_total += int(
+                    feedback_audit.eligible_rows
+                )
+                self.knowledge_feedback_correspondence_permuted_rows_total += int(
+                    feedback_audit.permuted_rows
+                )
+                self.knowledge_feedback_correspondence_fixed_points_total += int(
+                    feedback_audit.fixed_points
+                )
             working_memory_actual_outcomes = outcome_vectors.copy()
             statuses = np.where(
                 resolutions.success,

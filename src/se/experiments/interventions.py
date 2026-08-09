@@ -192,6 +192,12 @@ INTERVENTIONS = (
         aliases=("knowledge-residual-off", "knowledge-policy-off"),
     ),
     InterventionSpec(
+        "shuffle-knowledge-feedback-correspondence",
+        InterventionKind.MODIFY_RULES,
+        "knowledge-action-context-to-objective-consequence-correspondence",
+        aliases=("shuffle-knowledge-feedback", "feedback-correspondence-shuffle"),
+    ),
+    InterventionSpec(
         "disable-knowledge-transfer",
         InterventionKind.MODIFY_RULES,
         "future-knowledge-copy-transfer",

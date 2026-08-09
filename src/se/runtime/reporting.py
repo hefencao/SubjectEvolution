@@ -882,6 +882,14 @@ class SimulationReportingMixin:
                 "knowledge_transfer_ablation_enabled": (
                     self.knowledge_transfer_ablation_enabled
                 ),
+                "knowledge_feedback_correspondence_ablation_enabled": (
+                    self.knowledge_feedback_correspondence_ablation_enabled
+                ),
+                "knowledge_feedback_correspondence_schema": (
+                    "within-tick-stable-id-derangement-v1"
+                    if self.knowledge_feedback_correspondence_ablation_enabled
+                    else "authoritative-holder-correspondence-v1"
+                ),
                 "knowledge_transfer_effective_enabled": (
                     self.cfg.knowledge.enabled
                     and not self.knowledge_transfer_ablation_enabled
@@ -2225,6 +2233,18 @@ class SimulationReportingMixin:
             ),
             "knowledge_transfer_ablation_enabled": int(
                 self.knowledge_transfer_ablation_enabled
+            ),
+            "knowledge_feedback_correspondence_ablation_enabled": int(
+                self.knowledge_feedback_correspondence_ablation_enabled
+            ),
+            "knowledge_feedback_correspondence_eligible_rows_total": int(
+                self.knowledge_feedback_correspondence_eligible_rows_total
+            ),
+            "knowledge_feedback_correspondence_permuted_rows_total": int(
+                self.knowledge_feedback_correspondence_permuted_rows_total
+            ),
+            "knowledge_feedback_correspondence_fixed_points_total": int(
+                self.knowledge_feedback_correspondence_fixed_points_total
             ),
             "knowledge_transfer_effective_enabled": int(
                 self.cfg.knowledge.enabled

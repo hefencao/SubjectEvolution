@@ -406,6 +406,18 @@ class SimulationCheckpointMixin:
             "knowledge_transfer_ablation_enabled": bool(
                 self.knowledge_transfer_ablation_enabled
             ),
+            "knowledge_feedback_correspondence_ablation_enabled": bool(
+                self.knowledge_feedback_correspondence_ablation_enabled
+            ),
+            "knowledge_feedback_correspondence_eligible_rows_total": int(
+                self.knowledge_feedback_correspondence_eligible_rows_total
+            ),
+            "knowledge_feedback_correspondence_permuted_rows_total": int(
+                self.knowledge_feedback_correspondence_permuted_rows_total
+            ),
+            "knowledge_feedback_correspondence_fixed_points_total": int(
+                self.knowledge_feedback_correspondence_fixed_points_total
+            ),
             "group_refresh_ablation_enabled": bool(
                 self.group_refresh_ablation_enabled
             ),
@@ -1036,6 +1048,18 @@ class SimulationCheckpointMixin:
         self.knowledge_transfer_ablation_enabled = bool(
             state.get("knowledge_transfer_ablation_enabled", False)
         )
+        self.knowledge_feedback_correspondence_ablation_enabled = bool(
+            state.get("knowledge_feedback_correspondence_ablation_enabled", False)
+        )
+        self.knowledge_feedback_correspondence_eligible_rows_total = int(
+            state.get("knowledge_feedback_correspondence_eligible_rows_total", 0)
+        )
+        self.knowledge_feedback_correspondence_permuted_rows_total = int(
+            state.get("knowledge_feedback_correspondence_permuted_rows_total", 0)
+        )
+        self.knowledge_feedback_correspondence_fixed_points_total = int(
+            state.get("knowledge_feedback_correspondence_fixed_points_total", 0)
+        )
         self.group_refresh_ablation_enabled = bool(
             state.get("group_refresh_ablation_enabled", False)
         )
@@ -1370,6 +1394,18 @@ class SimulationCheckpointMixin:
         )
         branch.knowledge_transfer_ablation_enabled = (
             self.knowledge_transfer_ablation_enabled
+        )
+        branch.knowledge_feedback_correspondence_ablation_enabled = (
+            self.knowledge_feedback_correspondence_ablation_enabled
+        )
+        branch.knowledge_feedback_correspondence_eligible_rows_total = (
+            self.knowledge_feedback_correspondence_eligible_rows_total
+        )
+        branch.knowledge_feedback_correspondence_permuted_rows_total = (
+            self.knowledge_feedback_correspondence_permuted_rows_total
+        )
+        branch.knowledge_feedback_correspondence_fixed_points_total = (
+            self.knowledge_feedback_correspondence_fixed_points_total
         )
         branch.group_refresh_ablation_enabled = (
             self.group_refresh_ablation_enabled
