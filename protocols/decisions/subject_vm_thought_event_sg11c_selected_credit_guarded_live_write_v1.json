@@ -1,0 +1,74 @@
+{
+  "schema": "se-subject-vm-thought-event-sg11c-selected-credit-guarded-live-write-decision-v1",
+  "stage": "SG-11C",
+  "status": "write-provenance-qualified-behavioral-rewrite-pending",
+  "relationship_to_sg11b": "consumes only qualified SG-11B selected historical event IDs and immutable SG-11A control/plasticity state; does not change SG-11B selector scores or locus choice",
+  "scope": "bind panel-selected historical ThoughtEvent IDs to exact pre-activation local eligibility targets, require selected-event target consensus, then reuse existing Stage 3C-2/3/4 update-safety, shadow-CAS and rollback-window guarded live-write; no next-episode behavior qualification",
+  "runtime_component": "src/se/subject_vm/attribution_live_write.py",
+  "smoke_component": "src/se/experiments/subject_vm_thought_event_sg11c_guarded_live_write.py",
+  "bridge_schema": "se-subject-vm-attribution-live-write-binding-sg11c-v1",
+  "historical_target_contract": {
+    "capture_path": "SubjectVMStorage local eligibility -> snapshot_pre_activation_target_candidates -> immutable event-linked historical target snapshot",
+    "selected_event_target_consensus_required": true,
+    "consensus_fields": "row/family/target kind/index/stable target id + float32 eligibility value + eligibility age + graph-produced family proposal",
+    "arbitrary_representative_target_selection": false,
+    "representative_event_id_use": "transaction provenance only after all selected events reach exact target consensus",
+    "stable_object_id_input": false,
+    "social_ownership_world_truth": false
+  },
+  "write_safety_contract": {
+    "new_graph_update_primitive": false,
+    "reuse_update_safety": true,
+    "reuse_shadow_transaction": true,
+    "reuse_exact_compare_and_swap": true,
+    "reuse_live_write_window_budgets": true,
+    "reuse_due_rollback": true,
+    "consequence_controls_update_sign": false,
+    "objective_consequence_scalar_reward": false
+  },
+  "frozen_controls": {
+    "intact": "qualified selected events prepare and commit their consensus historical target",
+    "early-locus-eligibility-cut": "exposure-causal selection disappears and therefore no target/write exists; defense-causal late path remains",
+    "late-locus-eligibility-cut": "defense-causal selection disappears and therefore no target/write exists; exposure-causal early path remains",
+    "historical-parent-shuffle": "nominal early/late locus flips, but exact write target follows immutable selected ThoughtEvent identity rather than nominal position",
+    "zero-content-no-recall": "no SG-11B selection; no preparation and no ledger mutation",
+    "plasticity-disabled": "same qualified locus/selected event IDs and same exact write preparation as intact, but SG-11C returns before live-write ledger touch"
+  },
+  "smoke_provenance": {
+    "exposure_causal_intact": {
+      "selected_locus": "early",
+      "consensus_target_id": 101,
+      "bounded_delta": 0.2,
+      "commit": true,
+      "due_rollback_exact": true
+    },
+    "defense_causal_intact": {
+      "selected_locus": "late",
+      "consensus_target_id": 102,
+      "bounded_delta": 0.2,
+      "commit": true,
+      "due_rollback_exact": true
+    },
+    "exposure_parent_shuffle": {
+      "nominal_selected_locus": "late",
+      "consensus_target_id": 101
+    },
+    "defense_parent_shuffle": {
+      "nominal_selected_locus": "early",
+      "consensus_target_id": 102
+    },
+    "plasticity_disabled": "preparation matched to intact but graph and live-write ledger remain byte-unchanged",
+    "compare_and_swap": "post-preparation target mutation is rejected by existing Stage 3C-4 compare-and-swap"
+  },
+  "authorization": {
+    "historical_credit_selection": true,
+    "selected_event_to_historical_target_binding": true,
+    "guarded_live_write_provenance": true,
+    "next_episode_behavioral_rewrite": false,
+    "learning": false,
+    "planning": false,
+    "general_causal_reasoning": false
+  },
+  "next_boundary": "SG-11D may construct matched next-episode readouts and ask whether exposure-causal credit produces custody/exposure behavior change while defense-causal credit produces defense/avoidance/action change. It must preserve SG-11B selection and SG-11C exact-write provenance controls rather than infer attribution correctness from behavior alone.",
+  "decision_sha256": "438195a8d3b62ad42a80e4e6a9bf15987d9eb6641e2ae20024301ff3a5783555"
+}

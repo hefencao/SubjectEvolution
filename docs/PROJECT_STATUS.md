@@ -2,8 +2,8 @@
 版本：**0.193.0**
 ## 当前迭代身份
 - 当前 main 版本：**`0.193.0`**
-- 进度类型：**`[EVOLVE-SUBJECT]` SG-11B historical credit selector 已实现**
-- 当前建设边界：SG-11A 已冻结 parent-linked early/late episode substrate；SG-11B 现用 repeated matched episodes 的 sign-symmetric normalized association 选择 historical locus，并在 exposure/defense 双解离与六控制下通过机制 smoke。selector 明确不从单 episode 识因果、不把 consequence 当 reward，也无 live-write 权限；下一步 SG-11C exact selected-event→guarded-live-write provenance。
+- 进度类型：**`[EVOLVE-SUBJECT]` SG-11C selected-credit guarded-live-write provenance 已实现**
+- 当前建设边界：SG-11A/B 已冻结 episode substrate 与 historical credit selector；SG-11C 现要求 selected events 的真实 historical eligibility 达成 exact target consensus，再复用既有 bounded update/shadow-CAS/rollback live-write。exposure→target101、defense→target102，shuffle 跟 event identity，plasticity-disabled 同 preparation 严格 no-write；下一步 SG-11D 只测 next-episode observable behavioral rewrite。
 - 当前边界：**C8d 原 panel 与独立复制均确认 transport-mediated founder-lineage demographic response；C8e 的 8/8 source 操纵/健康有效，但预注册 equal-weight communication-capacity 方向性门仅 final 4/8、repeated 4/8，为正式 `DONE-NOT-QUALIFIED`。因此不授权 `natural selection favored communication`、general fitness、de-novo communication 或 language，也不得按 C8e 结果挑轴/方向/阈值/seed/horizon。communication selection 链停止，返回独立主体/环境机制建设。**
 ## 类型化任务进度树
 ```text
@@ -60,7 +60,7 @@ SubjectEvolution
 │   ├── [DONE-NOT-QUALIFIED] 128-founder 1920面板；机制门通过但共同support最低6<8
 │   ├── [DONE-SCALE] paired 256-founder / 16×16规模修复；support最低12，仅资格化底物
 │   ├── [DONE-REPLICATED] 新seed `14301～14306` 256-founder独立复现；support最低12，四block与因果有效性全部通过
-│   ├── [DONE-PREREQUISITE] SG-11A/B delayed attribution substrate+selector：early/late lineage + 双解离 + 六控制；重复 matched episodes 选 historical locus，live-write 未启用
+│   ├── [DONE-PREREQUISITE] SG-11A/B/C delayed attribution chain：episode+双解离 → historical locus selection → exact selected-event guarded-live-write provenance；behavior rewrite 未资格
 │   ├── [DONE-PREREQUISITE] COMM-C1～C3：neutral receiver seam、legacy adapter、role-neutral Subject Graph sender projection与content-independent cost
 │   ├── [DONE] COMM-C4/C4b：generic shuffle未资格；balanced-opposite版完整因果通信链资格
 │   ├── [DONE-REPLICATED] COMM-C5/C5R固定instrument生态桥；原panel support最低12，独立`15201～15206` support最低11，72/72均有效
