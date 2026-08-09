@@ -1,7 +1,7 @@
 {
   "schema": "se-thought-event-causal-attribution-behavioral-rewrite-design-v1",
   "stage": "SG-11-design",
-  "status": "sg11-validity-review-blocked-historical-provenance-repair-first",
+  "status": "sg11r1-runtime-eligibility-provenance-built-proposal-and-attribution-requalification-pending",
   "relationship_to_sg10": "post-SG-10 mechanistic extension; does not retroactively alter qualified SG-10 long-horizon evidence",
   "scientific_question": "Can a delayed objective consequence be causally assigned to different earlier ThoughtEvent/action loci and produce locus-specific later observable behavioral change?",
   "environment_requirement": "minimal custody/contest environment; environmental plurality is not a prerequisite",
@@ -12,7 +12,7 @@
     "SG-11C guarded-write mechanics — BUILT; historical target/proposal provenance NOT QUALIFIED",
     "SG-11D experiment actuator transduction — BUILT; autonomous/matched behavior-learning qualification REVOKED",
     "SG-11E0 five-candidate interface/permutation/cut mechanics — BUILT; realistic distractor attribution NOT QUALIFIED",
-    "SG-11R1 runtime-derived historical eligibility provenance — REQUIRED BEFORE RECONNECTING LIVE WRITE"
+    "SG-11R1 runtime-derived historical eligibility capture seam — BUILT; proposal/event-link provenance still pending"
   ],
   "minimal_episode": [
     "subject physically carries an identity-preserving object",
@@ -54,9 +54,10 @@
   ],
   "prerequisites": [
     "SG-11R0 scientific validity review — COMPLETE; prior SG-11C/D/E0 qualification downgraded",
-    "SG-11R1 runtime-derived historical eligibility provenance — NEXT"
+    "SG-11R1 runtime-derived historical eligibility capture seam — BUILT",
+    "historical proposal/event-link provenance + shortcut-resistant attribution — PENDING"
   ],
   "candidate_space_task_difficulty_shortcut_audit_required": true,
-  "next_required_prerequisite": "SG-11R1: capture real pre-activation SubjectVM eligibility target candidates from runtime activation history, prove event-ID recoding and node-slot permutation robustness, and prove prior-eligibility cut yields no target/fallback. Historical proposal provenance remains a separate requirement before SG-11C can be requalified.",
-  "decision_sha256": "2a1baa1361b06d0a09c30b155975269b54ef91dae0409ebcb011286d5c059847"
+  "next_required_prerequisite": "After SG-11R1, establish historical family-proposal and event-link provenance without helper mapping or stealth long-term eligibility memory; then redesign attribution candidates/controls for realistic similarity and representation robustness. Ordinary-runtime multi-behavior owner remains blocked.",
+  "decision_sha256": "bbdeaa36593bebd2ab6ab7cf68546c459443008c6e6c09f64c1be3d1e6e0770e"
 }

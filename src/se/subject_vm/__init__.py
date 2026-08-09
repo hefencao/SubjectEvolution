@@ -13,6 +13,13 @@ from .attribution_live_write import (
     commit_selected_historical_write,
     prepare_selected_historical_write,
 )
+from .attribution_eligibility_provenance import (
+    ATTRIBUTION_ELIGIBILITY_PROVENANCE_SCHEMA,
+    SubjectVMHistoricalEligibilityLedger,
+    SubjectVMHistoricalEligibilitySnapshot,
+    SubjectVMHistoricalEligibilityTarget,
+    capture_runtime_historical_eligibility,
+)
 from .attribution_episode import (
     ATTRIBUTION_CONTROL_MODES,
     ATTRIBUTION_EPISODE_SCHEMA,
@@ -288,6 +295,11 @@ from .thought_event import (
 )
 
 __all__ = [
+    "ATTRIBUTION_ELIGIBILITY_PROVENANCE_SCHEMA",
+    "SubjectVMHistoricalEligibilityLedger",
+    "SubjectVMHistoricalEligibilitySnapshot",
+    "SubjectVMHistoricalEligibilityTarget",
+    "capture_runtime_historical_eligibility",
     "SubjectVMAttributionEpisodeRecord",
     "SubjectVMAttributionEpisodeLedger",
     "ATTRIBUTION_EPISODE_SCHEMA",

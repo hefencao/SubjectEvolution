@@ -1,0 +1,107 @@
+{
+  "schema": "se-subject-vm-thought-event-sg11r1-historical-eligibility-provenance-decision-v1",
+  "stage": "SG-11R1",
+  "status": "runtime-eligibility-capture-seam-qualified-proposal-and-attribution-still-blocked",
+  "relationship_to_sg11r0": "implements the first prerequisite mandated by the fresh SG-11 validity review; it does not restore SG-11B/C/D/E0 qualification",
+  "hypothesis": "A historical event identity can freeze the exact pre-activation local eligibility candidate emitted by real SubjectVMRuntime activation history without deriving target identity from event metadata or storage slot position.",
+  "runtime_component": "src/se/subject_vm/attribution_eligibility_provenance.py",
+  "smoke_component": "src/se/experiments/subject_vm_thought_event_sg11r1_historical_eligibility.py",
+  "provenance_contract": {
+    "candidate_source": "SubjectVMRuntime.activate -> SubjectVMActivationResult.target_candidates",
+    "experiment_direct_storage_eligibility_write": false,
+    "experiment_direct_snapshot_pre_activation_call": false,
+    "event_id_attached_after_runtime_candidate_exists": true,
+    "event_id_selects_target": false,
+    "node_slot_selects_stable_target": false,
+    "ledger_is_ordinary_runtime_memory": false,
+    "checkpoint_schema_changed": false,
+    "historical_family_proposal_captured": false
+  },
+  "candidate_space_task_difficulty_shortcut_audit": {
+    "capability_experiment": false,
+    "expressed_node_candidates": 2,
+    "target_family_width": 6,
+    "one_historical_carrier_primed_at_a_time": true,
+    "breadth_claim_authorized": false,
+    "task_difficulty_claim_authorized": false,
+    "shortcut_under_test": [
+      "event-ID parity -> target mapping",
+      "node-slot -> stable-target mapping",
+      "fallback after historical eligibility cut"
+    ],
+    "shortcut_not_tested_here": [
+      "realistic attribution distractor similarity",
+      "historical family-proposal provenance",
+      "ThoughtEvent event-ID linkage in ordinary runtime memory"
+    ]
+  },
+  "negative_controls": {
+    "event_id_recoding": {
+      "event_ids": [
+        9100,
+        9101
+      ],
+      "opposite_parity": true,
+      "stable_target_id_each": 101,
+      "stable_signature_preserved": true
+    },
+    "node_slot_permutation": {
+      "orders": [
+        [
+          101,
+          102
+        ],
+        [
+          102,
+          101
+        ]
+      ],
+      "target_indices": [
+        0,
+        1
+      ],
+      "stable_target_id_each": 101,
+      "preserved": true
+    },
+    "prior_eligibility_cut": {
+      "event_id": 9401,
+      "resolved_target": "none",
+      "fallback_used": false
+    },
+    "distinct_runtime_history": {
+      "event_id": 9300,
+      "stable_target_id": 102
+    }
+  },
+  "causal_intervention": "Removing the tick-0 runtime activity that creates local eligibility removes the tick-1 historical candidate; the ledger does not substitute another expressed node.",
+  "alternative_explanations_remaining": [
+    "The experiment still chooses which input port to stimulate; this is a provenance fixture, not an attribution task.",
+    "Event IDs are attached by the experiment after activation rather than being persisted by an ordinary-runtime ThoughtEvent/eligibility memory owner.",
+    "No historical family proposal is captured, so SG-11C write preparation remains unqualified.",
+    "No realistic multi-distractor attribution is exercised."
+  ],
+  "authorization": {
+    "runtime_derived_historical_eligibility_capture_seam": true,
+    "event_id_recoding_robustness": true,
+    "stable_target_id_under_node_slot_permutation": true,
+    "eligibility_cut_no_fallback": true,
+    "historical_family_proposal_provenance": false,
+    "selected_credit_to_historical_target_binding": false,
+    "sg11c_guarded_live_write_provenance": false,
+    "historical_causal_attribution": false,
+    "ordinary_runtime_long_term_memory": false,
+    "behavioral_learning": false,
+    "persistent_learning": false
+  },
+  "what_result_does_not_authorize": [
+    "SG-11B historical causal-credit qualification",
+    "SG-11C selected-credit live-write provenance",
+    "SG-11D autonomous behavior learning",
+    "SG-11E realistic multi-distractor attribution",
+    "persistent learning",
+    "planning",
+    "general causal reasoning"
+  ],
+  "next_boundary": "Bind proposal provenance and event linkage without changing the Stage 3B no-long-term-eligibility-copy boundary by stealth; then rebuild attribution difficulty/controls before any >=5 ordinary-runtime behavior competition experiment.",
+  "decision_sha256": "d2999a5b3418fd3765704369b8783592c2d0f4ccbd8900cec8f75de4d1c4505c"
+}
