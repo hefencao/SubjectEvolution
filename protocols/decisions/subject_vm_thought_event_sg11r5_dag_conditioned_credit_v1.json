@@ -1,0 +1,77 @@
+{
+  "schema": "se-subject-vm-thought-event-sg11r5-dag-conditioned-credit-decision-v1",
+  "stage": "SG-11R5",
+  "status": "BLOCKED-AFTER-R5-NO-FALLBACK",
+  "owner": "se.subject_vm.attribution_dag_scoring.score_runtime_dag_historical_attribution_candidates",
+  "experiment": "se.experiments.subject_vm_thought_event_sg11r5_dag_conditioned_credit",
+  "formal_evidence": false,
+  "hypothesis": "A read-only scorer using runtime-owned parent->child ThoughtEvent relations can separate a held-out five-candidate panel that simple token-only linear baselines cannot solve.",
+  "alternative_explanations": [
+    "token-only nonlinear structure may still solve the constructed task",
+    "the bilinear relation code is an experiment-designed causal world rather than evidence of general attribution",
+    "the scorer remains an observer/library mechanism and is not automatically activated by ordinary runtime",
+    "a positive distractor score after causal removal can still trigger fallback"
+  ],
+  "shortcut_channels_audited": [
+    "candidate array position",
+    "event-ID magnitude",
+    "dense token coordinate encoding",
+    "dense objective-fact coordinate encoding",
+    "candidate role/name supplied to scorer",
+    "helper-fabricated parent identity/content",
+    "simple token-only linear association",
+    "supervised consequence-conditioned token-only linear ridge diagnostic"
+  ],
+  "candidate_space": {
+    "simultaneous_candidates": 5,
+    "runtime_owned_membership": true,
+    "all_parent_linked": true,
+    "causal_position_rotates_over_all_five_slots": true,
+    "minimum_pairwise_token_cosine": 0.9110034092395798
+  },
+  "frozen_task": {
+    "task_seed": 15101,
+    "training_episodes": 64,
+    "evaluation_episodes": 5,
+    "relation_bits": 8,
+    "common_context": 4.5,
+    "input_scale": 1.0,
+    "min_score": 0.1,
+    "min_margin": 0.05,
+    "linear_ridge": 0.001,
+    "training_relation_consequence_correlations": [
+      1.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0
+    ],
+    "smoke_file_sha256": "472aaa340d039c85408814340359dc6a536443f4fc131004911e573888e21ab2"
+  },
+  "frozen_results": {
+    "dag_top1_correct": "5/5",
+    "r4_token_linear_top1_correct": "2/5",
+    "oracle_conditioned_token_linear_top1_correct": "1/5",
+    "candidate_permutation_invariant": true,
+    "token_orthogonal_recoding_invariant": true,
+    "fact_orthogonal_recoding_invariant": true,
+    "event_id_affine_recoding_invariant": true,
+    "causal_candidate_cut_none": "4/5"
+  },
+  "authorized_claims": [
+    "Runtime-owned parent-DAG relation metadata contains held-out predictive information not recovered by the two frozen token-only linear baselines in this panel.",
+    "The read-only R5 bilinear scorer can use that relation information with candidate/representation/event-ID invariance in the intact panel.",
+    "The frozen R5 no-fallback gate failed and must remain a negative result."
+  ],
+  "forbidden_claims": [
+    "SG-11 historical causal attribution is qualified",
+    "causal-cut no-fallback is qualified",
+    "nonlinear token-only shortcuts are ruled out",
+    "ordinary runtime owns automatic attribution",
+    "SG-11C guarded live-write is requalified",
+    "ordinary-runtime behavioral or autonomous learning is qualified"
+  ],
+  "next_gate": "Do not tune R5 seed, relation codes, thresholds, candidate structure, or causal world. Build a separately preregistered evidence-calibration/no-fallback mechanism or independent negative-control family that can reject distractor fallback without experiment role labels; retain the R5 token-linear and representation controls. Only after that gate passes should automatic runtime credit ownership and SG-11C consensus be reconsidered.",
+  "what_result_does_not_authorize": "The 5/5 intact DAG result does not override the 4/5 causal-cut failure and does not unlock live-write or multi-behavior competition.",
+  "decision_sha256": "aaf9ef270b26b8e43c62e50d67c137dbf00415e3171ccf78d1f1545bc5b0d1c2"
+}
