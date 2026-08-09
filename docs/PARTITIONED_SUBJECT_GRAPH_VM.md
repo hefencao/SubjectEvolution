@@ -127,7 +127,7 @@ world history、graph token history、local eligibility、subject-owned memory �
 - 成本只记录搜索、读取、ingress 和 parent-link 计数，不自动影响 energy 或 retention。
 
 当前 T3 runtime 只提供通用单路径 ingress。T4 已证明其可恢复 observation gap 中的历史 cue；T5 证明 recalled content 可经过普通 node、edge 与 nonlinear operator 后形成 child；T6 又证明 parent coordinate 31 与独立 current signal-1 可经两条普通图路径组合为 child coordinate 29。T7 进一步证明该 composed child 可以在下一 tick 成为真实 parent，并与新 observation 组合为 grandchild coordinate 27。T8 又将同一 latest-parent graph recurrence 连续运行八代，显示 gate 0.5/1.0/1.5 分别形成快速衰减、缓慢衰减和有界非零吸引子趋近。T5～T7 使用的 node、edge 与 readout 仍是 experiment-only fixed bootstrap，不构成长期规范拓扑，也不证明完整思维链、语义记忆或分布式认知。
-SG-11R3～R5 另外提供只读研究 seam：R3 从 runtime-owned retained arena 枚举完整历史 ThoughtEvent 候选；R4 用 committed trace 构造无 candidate-role 输入的线性交叉协方差 scorer；R5 再对 trace+arena parent provenance 做双重核对，并以 centered bilinear parent→child relation×objective-fact scorer 检查 DAG 信息。R5 冻结 held-out 中 DAG scorer 5/5，而旧 token-linear 2/5、带 ground-truth 训练标签的 consequence-conditioned token-linear ridge 1/5；但 causal candidate cut 仅 4/5 返回 none，因此仍不属于已资格的 endogenous credit owner，也不解锁 live-write/behavior。
+SG-11R3～R7 提供只读研究 seam：R3 从 runtime-owned retained arena 枚举 ThoughtEvent 候选；R4 构造无 candidate-role 的 token-linear scorer；R5 以 trace+arena provenance 的 centered bilinear parent→child relation×objective-fact scorer证明 DAG signal 超出两类冻结 token-linear baseline，但 causal-cut 仅4/5 none。R6 residual calibration 在8个SHA holdout仅4/8；R7 预注册31个保持DAG/token与Objective-Fact多重集、仅打乱历史对应的derangement max-null，虽cut-none 40/40却因intact系统性过拒而0/8 seed资格。故这些 seam 均不属于已资格 endogenous credit owner，也不解锁live-write/behavior。
 
 ## 5. 所有权与依赖方向
 

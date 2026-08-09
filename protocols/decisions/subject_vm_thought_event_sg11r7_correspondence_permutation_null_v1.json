@@ -1,0 +1,96 @@
+{
+  "schema": "se-subject-vm-thought-event-sg11r7-correspondence-permutation-null-decision-v1",
+  "stage": "SG-11R7",
+  "status": "BLOCKED-AFTER-R7-CORRESPONDENCE-NULL-OVERCONSERVATIVE",
+  "experiment": "se.experiments.subject_vm_thought_event_sg11r7_correspondence_permutation_null",
+  "formal_evidence": false,
+  "baseline_main": "ae4dd247b38becdb6c529a5dbebdadc85288e62f",
+  "preregister_commit": "0efb8e9ff183b5d52136bcddaaedc107a412ff6c",
+  "preregister_sha256": "7c560d1142b6fc1c7933144b190dea5fb0ab86d5fe33d553833ae9a2f554cc4c",
+  "smoke_file_sha256": "7fd99dd056937ca948651abc32093b3374b02be87041e7cafdb1ada6f6e86b70",
+  "hypothesis": "A label-free correspondence-permutation null can distinguish recurring historical DAG-to-consequence evidence from chance candidate competition without the seed-sensitive residual threshold used in R6.",
+  "null_model": {
+    "training_outcomes": 48,
+    "derangements": 31,
+    "preserved": "ThoughtEvent tokens, parent DAG, candidate membership/order, event identity/timing, query fact, and the multiset of complete training Objective-Fact vectors",
+    "destroyed": "which training Objective-Fact vector is paired with which historical edge context",
+    "acceptance": "unchanged R5 base selection AND observed best score strictly exceeds the maximum max-candidate score across all 31 preregistered derangements"
+  },
+  "development_result": "intact 0/5; causal-cut none 5/5; excluded from qualification",
+  "holdout_results": [
+    {
+      "seed": 1397908529,
+      "intact_top1_correct": 0,
+      "causal_cut_none": 5,
+      "seed_gate_pass": false
+    },
+    {
+      "seed": 389493929,
+      "intact_top1_correct": 0,
+      "causal_cut_none": 5,
+      "seed_gate_pass": false
+    },
+    {
+      "seed": 1227424135,
+      "intact_top1_correct": 2,
+      "causal_cut_none": 5,
+      "seed_gate_pass": false
+    },
+    {
+      "seed": 3487746255,
+      "intact_top1_correct": 2,
+      "causal_cut_none": 5,
+      "seed_gate_pass": false
+    },
+    {
+      "seed": 1081918364,
+      "intact_top1_correct": 1,
+      "causal_cut_none": 5,
+      "seed_gate_pass": false
+    },
+    {
+      "seed": 2364828310,
+      "intact_top1_correct": 1,
+      "causal_cut_none": 5,
+      "seed_gate_pass": false
+    },
+    {
+      "seed": 1536526846,
+      "intact_top1_correct": 1,
+      "causal_cut_none": 5,
+      "seed_gate_pass": false
+    },
+    {
+      "seed": 1645074240,
+      "intact_top1_correct": 1,
+      "causal_cut_none": 5,
+      "seed_gate_pass": false
+    }
+  ],
+  "frozen_results": {
+    "holdout_seed_pass_count": "0/8",
+    "intact_top1_range": "0/5 to 2/5",
+    "causal_cut_none": "40/40",
+    "canonical_holdout_invariance": true,
+    "all_holdouts_pass": false
+  },
+  "alternative_explanations": [
+    "the max over 31 deranged correspondence histories admits strong chance alignments in this structured repeated binary-consequence task and therefore overestimates the evidence required from the true correspondence",
+    "training-outcome exchangeability is not independently established; preserving marginal facts while globally deranging temporal correspondence can create histories that are not a calibrated null for the actual sequential DAG process",
+    "the procedure remains an experiment-side observer rather than an endogenous uncertainty owner"
+  ],
+  "authorized_claims": [
+    "The preregistered correspondence-null family rejects every causal-cut query in all eight holdouts.",
+    "The same max-null rule rejects most intact causal queries, with zero of eight holdout seeds meeting the full gate, so the null family is not qualified.",
+    "Candidate-order, dense token/fact recoding, and event-ID affine recoding remain invariant on the canonical holdout after correcting the none-vs-none audit predicate."
+  ],
+  "forbidden_claims": [
+    "SG-11 no-fallback attribution is qualified",
+    "the 31-derangement max-null may be weakened post hoc to a percentile or smaller null family",
+    "an automatic runtime uncertainty or credit owner is qualified",
+    "SG-11C guarded live-write or ordinary-runtime behavioral learning is requalified"
+  ],
+  "next_gate": "Do not tune the R7 max-null, null count, permutations, R5 gates, relation codes, or holdout seeds. Replace global correspondence exchangeability with a separately justified history-internal evidence-competition mechanism, such as preregistered agreement across disjoint historical support blocks, and require intact/cut discrimination across new SHA-derived holdouts before reconsidering an automatic owner.",
+  "what_result_does_not_authorize": "Perfect causal-cut rejection does not compensate for systematic intact over-rejection; 40/40 cut-none with 0/8 full seed qualification is a negative calibration result.",
+  "decision_sha256": "b297b533fcb068fc3e25c51c2a81ca71de42cc9e42c5b99f5c1e1de0bad3428a"
+}
