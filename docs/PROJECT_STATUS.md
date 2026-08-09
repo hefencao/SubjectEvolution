@@ -3,7 +3,7 @@
 ## 当前迭代身份
 - 当前 main 版本：**`0.193.0`**
 - **SG-11R0 重新审查**：A/B/C/D/E0 的既有“窄归因→写→行为”资格结论已降级。B 的因果变量被直接编码且用 searched separating tick 构造完美双解离；C 由 event-ID 奇偶映射 101/102 并人工注入 eligibility/proposal；D 由 target ID 固定映射两个 experiment actuator；E0 虽有 5 candidate/permutation/cut，但 causal score=1、三 distractor=0 且 DAG 不参与 selector。现仅保留各机制 smoke。
-- **SG-11R1～R6 已建**：R1/R2 收口真实 eligibility + committed proposal/target provenance；R3 收回 runtime-owned candidate membership；R4 暴露 token-linear 易解；R5 证明真实 parent→child DAG relation 可超出冻结 token-linear baselines，但 causal cut 仅 4/5 none。R6 保持 R5 relation/score gate 不变，预先冻结 48-fit + 16 label-free second-best residual-max abstention，并用 R5 baseline SHA 自动派生 8 个 holdout seed；development `15101` 为 5/5+5/5，但 holdout 仅 4/8 seed 同时通过，故 calibration generalization 正式 negative，automatic owner、SG-11C live-write 与多行为 owner继续阻塞。
+- **SG-11R1～R7**：R1/R2 收口真实 eligibility + committed proposal/target provenance；R3 收回 runtime-owned candidate；R4 暴露 token-linear 易解；R5 DAG signal 超出冻结 token-linear baseline 但 causal-cut 4/5；R6 residual-max calibration 在 SHA 派生 holdout 仅 4/8。R7 已在结果执行前冻结 31 个标签无关 correspondence derangement null、8 个新 SHA 派生 holdout 与全通过 gate；当前仅为 preregistered ACTIVE，automatic owner、SG-11C live-write 与多行为 owner继续阻塞。
 - 当前边界：**C8d 原 panel 与独立复制均确认 transport-mediated founder-lineage demographic response；C8e 的 8/8 source 操纵/健康有效，但预注册 equal-weight communication-capacity 方向性门仅 final 4/8、repeated 4/8，为正式 `DONE-NOT-QUALIFIED`。因此不授权 `natural selection favored communication`、general fitness、de-novo communication 或 language，也不得按 C8e 结果挑轴/方向/阈值/seed/horizon。communication selection 链停止，返回独立主体/环境机制建设。**
 ## 类型化任务进度树
 ```text
@@ -60,7 +60,7 @@ SubjectEvolution
 │   ├── [DONE-NOT-QUALIFIED] 128-founder 1920面板；机制门通过但共同support最低6<8
 │   ├── [DONE-SCALE] paired 256-founder / 16×16规模修复；support最低12，仅资格化底物
 │   ├── [DONE-REPLICATED] 新seed `14301～14306` 256-founder独立复现；support最低12，四block与因果有效性全部通过
-│   ├── [DONE-NOT-QUALIFIED] SG-11R0～R6：provenance/runtime-owned candidate 已收口；R5 DAG signal 超出冻结 token-linear baselines但 no-fallback 失败，R6 residual calibration 在 SHA 派生 holdout 仅 4/8 seed 资格，automatic owner 与 SG-11C consensus 仍阻塞
+│   ├── [ACTIVE-PREREGISTERED] SG-11R0～R7：R5 DAG signal 已超出 token-linear baseline，R6 residual calibration 仅 4/8；R7 冻结 31-derangement correspondence-null + 8 新 holdout，尚未执行，automatic owner/SG-11C 仍阻塞
 │   ├── [DONE-PREREQUISITE] COMM-C1～C3：neutral receiver seam、legacy adapter、role-neutral Subject Graph sender projection与content-independent cost
 │   ├── [DONE] COMM-C4/C4b：generic shuffle未资格；balanced-opposite版完整因果通信链资格
 │   ├── [DONE-REPLICATED] COMM-C5/C5R固定instrument生态桥；原panel support最低12，独立`15201～15206` support最低11，72/72均有效
