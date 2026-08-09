@@ -40,8 +40,8 @@
     "next-episode change in defense/avoidance/action behavior",
     "object-loss and delayed objective consequence under matched replay"
   ],
-  "qualification_logic": "SG-11A/B/C separately qualify episode construction, historical locus selection and exact selected-event→guarded-live-write provenance. SG-11D now qualifies temporary exact-write→matched next-episode concrete behavior through frozen experiment actuators before rollback, while explicitly withholding ordinary-runtime endogenous custody/defense behavior and persistence claims.",
-  "long_horizon_role": "Long-horizon persistence/generalization remains blocked until the same control path has an ordinary-runtime endogenous behavior owner; do not treat experiment-actuator SG-11D as persistent learning.",
+  "qualification_logic": "SG-11A-D qualify a narrow two-locus/two-actuator causal chain. SG-11E0 now demonstrates five parent-linked historical candidates with three non-causal distractors: exposure and defense worlds select the correct causal locus under candidate-order permutation and return none when that locus is cut. The underlying model has 32-dimensional ThoughtEvent tokens (up to four parents) and eight policy actions, so the remaining breadth limitation is experiment usage rather than the global ontology.",
+  "long_horizon_role": "Long-horizon persistence/generalization remains blocked. Before ordinary-runtime persistence, the endogenous behavior owner must face at least five competing behavior/action outputs while preserving SG-11E0 multi-locus attribution; do not expand the Action enum merely to satisfy a count.",
   "claims_not_authorized": [
     "general causal reasoning",
     "human-like blame",
@@ -51,5 +51,8 @@
     "fitness advantage",
     "natural selection"
   ],
-  "decision_sha256": "9d883e8ea92afcfbf98fdf82feccf05011e18f590a8aaabb72fb386e5543f42b"
+  "prerequisites": [
+    "SG-11E0 five-locus multi-distractor attribution + global action-breadth audit — BUILT"
+  ],
+  "decision_sha256": "33bb64279880608e712e67bfb5c65bfbf93026e1b0167d40fe4d15400764c7eb"
 }

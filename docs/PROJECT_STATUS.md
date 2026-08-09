@@ -2,8 +2,8 @@
 版本：**0.193.0**
 ## 当前迭代身份
 - 当前 main 版本：**`0.193.0`**
-- **SG-11A/B/C/D**：episode substrate、historical credit selector、exact guarded-live-write provenance 与 rollback 前 matched next-episode experiment-actuator behavior rewrite 均已实现；D 中 exposure `exposed→contained`、defense `2.40→2.75` 跨 contact radius，required cuts/no-recall/plasticity-disabled 控制成立。ordinary runtime endogenous custody/defense owner 与持久学习仍未授权。
-- 当前建设边界：SG-11A/B 已冻结 episode substrate 与 historical credit selector；SG-11C 现要求 selected events 的真实 historical eligibility 达成 exact target consensus，再复用既有 bounded update/shadow-CAS/rollback live-write。exposure→target101、defense→target102，shuffle 跟 event identity，plasticity-disabled 同 preparation 严格 no-write；下一步 SG-11D 只测 next-episode observable behavioral rewrite。
+- **SG-11A～D**：已完成 episode→historical credit→exact guarded live-write→rollback 前 matched next-episode experiment-actuator behavior bridge；该链仍只有 2 historical loci / 2 actuators，因此只授权窄机制结论，不授权一般归因或一般 action learner。
+- **SG-11E0**：底层审计确认 ThoughtEvent 为 32 维连续 token、最多 4 parent，policy 有 8 类 Action；新五候选 panel（2 causal + 3 parent-linked distractor）在 exposure/defense 世界均选对 causal locus，候选顺序置换不变，切掉 causal locus 后返回 none。下一步 ordinary-runtime behavior owner 至少需 5 个竞争行为出口；不为凑数量扩 Action 枚举。
 - 当前边界：**C8d 原 panel 与独立复制均确认 transport-mediated founder-lineage demographic response；C8e 的 8/8 source 操纵/健康有效，但预注册 equal-weight communication-capacity 方向性门仅 final 4/8、repeated 4/8，为正式 `DONE-NOT-QUALIFIED`。因此不授权 `natural selection favored communication`、general fitness、de-novo communication 或 language，也不得按 C8e 结果挑轴/方向/阈值/seed/horizon。communication selection 链停止，返回独立主体/环境机制建设。**
 ## 类型化任务进度树
 ```text

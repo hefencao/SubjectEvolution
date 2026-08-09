@@ -1,0 +1,85 @@
+{
+  "schema": "se-subject-vm-thought-event-sg11e0-attribution-action-diversity-decision-v1",
+  "stage": "SG-11E0",
+  "status": "multi-distractor-attribution-qualified-action-breadth-audited",
+  "relationship_to_sg11d": "does not change SG-11A-D results; audits why the prior 2-locus/2-actuator qualification is too narrow for broader attribution claims and adds a five-locus experiment-only selector substrate",
+  "scope": "five parent-linked historical ThoughtEvent candidates per episode: exposure-state, defense-state and three non-empty distractors; selector must identify the causal candidate, remain invariant to candidate order and return none when the causal candidate is cut",
+  "runtime_component": "src/se/subject_vm/attribution_diversity.py",
+  "smoke_component": "src/se/experiments/subject_vm_thought_event_sg11e0_diversity_audit.py",
+  "underlying_substrate_audit": {
+    "thought_event_token_width": 32,
+    "thought_event_max_parent_count": 4,
+    "representative_thought_event_capacity_per_subject": 16,
+    "global_policy_action_count": 8,
+    "global_policy_actions": [
+      "REST",
+      "MOVE_RESOURCE",
+      "MOVE_SOCIAL",
+      "HARVEST",
+      "SHARE",
+      "SIGNAL",
+      "REPRODUCE",
+      "FLEE"
+    ],
+    "global_action_enum_expansion_required": false
+  },
+  "prior_sg11_narrowness": {
+    "historical_candidate_count": 2,
+    "experiment_actuator_count": 2,
+    "interpretation": "sufficient for a mechanistic double dissociation but too narrow for broader historical attribution or action-selection claims"
+  },
+  "multidistractor_panel": {
+    "candidate_count": 5,
+    "candidate_names": [
+      "pre-context-distractor",
+      "exposure-state",
+      "transition-distractor",
+      "defense-state",
+      "post-context-distractor"
+    ],
+    "distractor_count": 3,
+    "all_candidates_non_empty": true,
+    "single_parent_chain_per_episode": true,
+    "episode_count_per_world": 8,
+    "candidate_order_tie_break": false
+  },
+  "smoke_results": {
+    "exposure_causal": {
+      "selected": "exposure-state",
+      "selected_score": 1.0,
+      "three_distractor_scores": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "order_permutation_preserved_selection": true,
+      "causal_cut": "none"
+    },
+    "defense_causal": {
+      "selected": "defense-state",
+      "selected_score": 1.0,
+      "three_distractor_scores": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "order_permutation_preserved_selection": true,
+      "causal_cut": "none"
+    }
+  },
+  "behavior_diversity_gate": {
+    "minimum_competing_behavior_candidates_for_next_qualification": 5,
+    "ordinary_runtime_owner_built": false,
+    "rationale": "use the existing broad action ontology where possible; do not add action semantics merely to increase a count"
+  },
+  "authorization": {
+    "multi_distractor_historical_attribution_substrate": true,
+    "general_historical_attribution": false,
+    "multi_action_behavioral_rewrite": false,
+    "ordinary_runtime_endogenous_behavior_owner": false,
+    "persistent_learning": false,
+    "planning": false
+  },
+  "next_boundary": "Before treating SG-11D as evidence for a general behavior learner, build an ordinary-runtime behavior owner evaluated against at least five simultaneously available competing behavior outputs or action routes. Preserve the five-locus attribution panel and do not hard-code which candidate action is correct.",
+  "decision_sha256": "3abdc28267111964f433e54603afa9ab74b50219c8722ba1a693ba4376da843e"
+}
