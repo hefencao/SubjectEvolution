@@ -39,3 +39,7 @@ The reusable smoke preset remains `mvp_d3n_exploration_smoke.json`. Candidate-sp
 ### `mvp_short_composable_abiotic_environment_v1.json`
 
 ENV-01 v6 短程机制配置：以统一零均值 component grammar 构造 terrain、signal openness 与 hazard；仅用于机制/CPU-device/checkpoint/provenance 验证，不构成 environmental plurality 资格。
+
+### `mvp_short_minimal_material_closure_v1.json`
+
+ENV-E1 world-only 最小物质闭环机制配置：三个 sparse objects、五个 material coordinates 与五条既有 `transfer / transform / decay` edge 形成单一强连通 material cycle；用于守恒、checkpoint、scheduler 与 observer-side closure accounting 验证。它不启用 subject-object interaction，不按 population/alive/outcome 调节供给，也不构成 environmental plurality 资格。

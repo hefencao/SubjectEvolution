@@ -29,6 +29,7 @@ from .diversity import (
 from .niches import AFFINITY_SCALE, RESOURCE_CHANNELS
 from .objects import EnvironmentObjectStore
 from .object_processes import EnvironmentObjectProcessSystem
+from .material_closure import EnvironmentMaterialClosureSystem
 from .object_observation import EnvironmentObjectObservationSystem
 from .physiology import physiology_fields
 from .signal_medium import signal_openness_field
@@ -117,6 +118,9 @@ class Environment:
         self.object_process_system = EnvironmentObjectProcessSystem.from_config(
             cfg.environment, self.object_store
         )
+        self.material_closure_system = EnvironmentMaterialClosureSystem.from_config(
+            cfg.environment, self.object_store, self.object_process_system
+        )
         self.object_observation_system = EnvironmentObjectObservationSystem(
             cfg.environment, self.object_store,
             world_width=cfg.world.width, world_height=cfg.world.height,
@@ -148,6 +152,9 @@ class Environment:
             world_width=self.cfg.world.width, world_height=self.cfg.world.height
         )
         self.object_process_system.validate(self.object_store)
+        self.material_closure_system.validate(
+            self.object_store, self.object_process_system
+        )
 
     def _normalized_grid(self, xx: np.ndarray, yy: np.ndarray) -> tuple[np.ndarray, np.ndarray]:
         return diversity_normalized_grid(

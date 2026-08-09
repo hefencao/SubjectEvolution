@@ -2,8 +2,8 @@
 版本：**0.193.0**
 ## 当前迭代身份
 - 当前 main 版本：**`0.193.0`**
-- 进度类型：**`[EVOLVE-ENV]` ENV-D Observation Boundary 已实现**
-- 当前建设边界：ENV-A～D 已完成 sparse objects、generic processes、sparse execution 与环境侧 partial observation；ENV-D 只产出 replaceable `EncodedSensoryObservationBatch`，policy/Subject Graph 不消费。下一步 ENV-E minimal ecological closure；Subject Graph ingress 另归 `[EVOLVE-SUBJECT]`。
+- 进度类型：**`[EVOLVE-ENV]` ENV-E1 World-only Minimal Material Closure 已实现**
+- 当前建设边界：ENV-A～E1 已完成 sparse objects、generic processes、sparse execution、环境侧 partial observation 与 world-only material closure；ENV-E1 复用现有 material operators 构成强连通闭环且不读取 population/alive/outcome。下一步 ENV-F spatial niche composition；Subject Graph ingress 与 subject-object interaction 均保持独立所有权。
 - 当前边界：**C8d 原 panel 与独立复制均确认 transport-mediated founder-lineage demographic response；C8e 的 8/8 source 操纵/健康有效，但预注册 equal-weight communication-capacity 方向性门仅 final 4/8、repeated 4/8，为正式 `DONE-NOT-QUALIFIED`。因此不授权 `natural selection favored communication`、general fitness、de-novo communication 或 language，也不得按 C8e 结果挑轴/方向/阈值/seed/horizon。communication selection 链停止，返回独立主体/环境机制建设。**
 ## 类型化任务进度树
 ```text
@@ -44,7 +44,8 @@ SubjectEvolution
 │   ├── [DONE] ENV-B Generic Process Operators：同步 transfer / transform / conservative-decay 与 non-material emit；无 Subject/lineage/outcome feedback
 │   ├── [DONE] ENV-C Sparse / Dirty Execution：active source dependency groups、delta wake-up、dirty emit；与 eager reference 逐 tick 等价，time skipping 关闭
 │   ├── [DONE] ENV-D Observation Boundary：field + local sparse-object perception、subject-specific quality scaling、replaceable transduction；stable object ID 不对主体可见，policy/Subject Graph consumer 关闭
-│   ├── [NEXT] ENV-E～F：minimal ecological closure → spatial niche composition
+│   ├── [DONE] ENV-E1 World-only Minimal Material Closure：复用 transfer/transform/decay 构成单一强连通 material cycle；无 Subject/population/alive/outcome feedback
+│   ├── [NEXT] ENV-F Spatial Niche Composition：让独立 abiotic 条件改变 process opportunity；不以人口结果反调环境
 │   └── [PARKED] 环境多元性正式资格审计；等待对象、过程、观测与闭包达到阶段门
 ├── [EVOLVE-SUBJECT] 主体能力演化代码
 │   ├── [DONE] T1～T13：统一事件、可演化 recall、表型成本与物理结算
@@ -72,6 +73,7 @@ SubjectEvolution
 │   ├── [DONE] self-contained Git bundle、patch series 与原 commit SHA 恢复
 │   ├── [DONE] independent-replication `verify-inputs`、project-root 路径与派生 source 规范化材料化
 │   ├── [DONE] Exact Patch Replay v1；format-patch + guarded `git am` 精确重建 commit SHA/tree 与正常 branch/main reflog；旧 ref-only Handoff 降级兼容
+│   ├── [DONE] `Simulation` run/checkpoint orchestration 拆出独立 mixin；`sim.py` 2499→2204 行，`<2500` 架构门保持不变
 │   └── [DONE] `se-workspace patch replay` 按 manifest identity 自动发现唯一兼容 patch chain；重复后缀只做内容去重，冲突/fork/损坏硬停止
 └── [DOC-GOV] 文档治理
     ├── [DONE] T28 全面板失败边界与 T29 draw-margin 审计授权冻结
@@ -89,7 +91,6 @@ Equal-fact 与 equal-proposal 在 16/20 target 的 vector 上不同，并在 2/2
 T24 在旧 panel `13801～13803` 与新 panel `13901～13903` 上重新运行安全尺度 `0.0000078125`、五臂 shared-checkpoint controls、480 tick horizon、健康门与 mutation-off 合同。study-only observer 每 tick 重建 authoritative policy mask 下的完整 `P(REPRODUCE)`，并分别记录 sampled body action 与最终 reproduction intent。
 运行时没有独立 reproduction cooldown 状态；本轮没有为了填充审计字段新增该机制。Beginning-of-tick energy/fertility eligibility 与 policy-time mask 被明确分开：二者的差异来自同 tick policy 前的 resource-metabolism 结算，完整概率和中介分解只使用 authoritative policy-time mask。
 正式结果：
-
 - 五臂在 6/6 source 中均通过周转健康门；
 - content/no-recall、equal-total 与 observer controls 精确成立；
 - Subject VM 与 knowledge 对 action logits 的非零注入计数均为 `0`；
@@ -97,9 +98,7 @@ T24 在旧 panel `13801～13803` 与新 panel `13901～13903` 上重新运行安
 - 最大分解重建残差 `2.42861286636753e-17`；
 - 12 个 source×phenotype 组中，dominant component 为共同状态/谱系组成 `6`、非共同支持 `3`、分类采样残差 `3`、同注册 lineage-state propensity `0`；
 - 完整概率方向与 sampled intent 方向一致 `11/12`；唯一不一致组为 source `13901` 的 low-cost phenotype，且由分类采样残差主导。
-
 正式状态为：
-
 ```text
 qualified-eligible-state-and-reproduction-propensity-mediation-audit
 ```

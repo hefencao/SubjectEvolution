@@ -49,6 +49,8 @@ src/se/
 
 runtime 拥有 tick 顺序、实体生命周期、随机流推进、checkpoint 边界、branch 身份和最终报告物化。领域系统可以提出 intent 或局部更新，但不得绕过 runtime 的结算顺序独立提交世界状态。
 
+`Simulation.step()` 继续拥有权威逐 tick scientific settlement。粗粒度 `run()` 循环、周期 compact checkpoint、metrics cadence、termination 与 final metadata 已由 `SimulationRunOrchestrationMixin`（`src/se/runtime/run_orchestration.py`）拥有；该拆分把 `sim.py` 从 2499 行降到约 2204 行，包架构 `<2500` 门保持不变，避免以后每次轻微扩展都在阈值边缘修剪。
+
 请求和实际实现必须分开：
 
 ```text
@@ -113,6 +115,7 @@ checkpoint 兼容层只有通过明确的版本化默认值，才能补建旧版
 - ENV-B 已实现 opt-in `generic-object-process-operators-v1`：`transfer / transform / decay` 对 material 使用同一 pre-step snapshot 做同步结算，同一 source coordinate 超额请求同比缩放，v1 的 1:1 material amount 在全局守恒到 float32 roundoff；`emit` 只重算 object-local 4D non-material `emission_state`，当前没有传播/observation consumer；process layer 不读取 entity、lineage、group、policy、fitness 或 outcome；
 - ENV-C 已在不改变 ENV-B settlement contract 的前提下加入 opt-in `sparse-dirty-scheduler-v1`：material process 按 source object/material coordinate 建 dependency groups，仅遍历当前有库存的 active groups；归零后休眠，只有上游 material delta 再次触达该坐标才唤醒；emit 只在首次或依赖 material 变脏时重算。`eager-reference-v1` 保留为逐 tick 对照实现；当前 `time_skipping=false`，因为任意跨 tick 合并会改变共享 source 的同步竞争语义；
 - ENV-D 已实现环境侧 `world state → perception physics → subject-specific transduction → EncodedSensoryObservationBatch`：field 与 local sparse-object observation 分离，配置化 transduction matrix 不等同于 Subject Graph port；稳定 object ID 不对主体可见，legacy policy / Subject Graph 当前均不消费该 batch。后续 Subject Graph ingress 由 `[EVOLVE-SUBJECT]` 单独拥有，物理传播域与主体 input channel/region 不要求永久一一对应；
+- ENV-E1 已实现 opt-in `closed-object-material-cycle-v1`：不新增 material operator，而是要求启用闭包时现有 `transfer / transform / decay` 在 `object_id × material_channel` 上形成单一强连通 material-process component；observer-side audit 只核对 participant inventory、既有 float32 roundoff 与 throughput，不读取或调节 entity、alive、population、lineage、group 或 outcome。当前仍无 subject-object interaction；
 - 延迟 raw-resource metabolism 和 residual-material settlement；
 - 有界 physiology、repair、fatigue 与 messenger state；
 - source-health gate：灾难性人口坍塌后，阻止普通机制解释继续进行。

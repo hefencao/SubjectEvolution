@@ -1,0 +1,88 @@
+{
+  "schema": "se-environment-minimal-material-closure-decision-v1",
+  "project_version": "0.193.0",
+  "task_title": "[EVOLVE-ENV] environment: add world-only minimal material closure",
+  "integration_disposition": "promote",
+  "validation_profile": "full",
+  "environment_material_closure_schema": "closed-object-material-cycle-v1",
+  "closure_contract": {
+    "material_operators_reused": [
+      "transfer",
+      "transform",
+      "decay"
+    ],
+    "new_material_operator_added": false,
+    "configured_material_processes": "all-material-changing-object-processes-participate",
+    "graph": "single-strongly-connected-material-process-component-v1",
+    "material_amount_semantics": "ENV-B-1-to-1-coordinate-transfer",
+    "inventory_reference": "participant-coordinate-sum",
+    "float32_roundoff_accounted": true,
+    "external_source_or_sink": false,
+    "population_feedback": false,
+    "alive_feedback": false,
+    "lineage_feedback": false,
+    "group_feedback": false,
+    "outcome_feedback": false,
+    "subject_interaction": false
+  },
+  "representative_cycle": {
+    "config": "configs/mvp_short_minimal_material_closure_v1.json",
+    "participant_coordinate_count": 5,
+    "process_count": 5,
+    "initial_inventory": 2.0,
+    "execution_schema": "sparse-dirty-scheduler-v1",
+    "world_only": true
+  },
+  "runtime_boundary": {
+    "closure_changes_object_process_settlement": false,
+    "closure_drives_subject_policy": false,
+    "closure_drives_subject_graph": false,
+    "closure_drives_resource_renewal": false,
+    "closure_audit_is_observer_side": true,
+    "subject_stage_dependent_ecological_participation_implemented": false
+  },
+  "simulation_orchestration_refactor": {
+    "sim_py_before_lines": 2499,
+    "sim_py_after_lines": 2204,
+    "extracted_owner": "runtime/run_orchestration.py",
+    "moved_responsibilities": [
+      "run-loop orchestration",
+      "periodic compact checkpoint",
+      "metrics cadence",
+      "termination and final run metadata"
+    ],
+    "authoritative_step_settlement_moved": false,
+    "package_architecture_limit_changed": false
+  },
+  "verified_boundaries": [
+    "ENV-D checkpoint configuration identity remains exact when ENV-E1 is disabled",
+    "open-chain and disconnected-cycle configurations are rejected",
+    "2048-tick world-only material cycle preserves participant inventory up to the existing float32 roundoff ledger",
+    "closure circulation accumulates nonzero settled throughput without entity/population feedback",
+    "full-checkpoint resume preserves object/process state and derived closure accounting",
+    "run manifest and final metadata separate initial closure contract from settled runtime accounting"
+  ],
+  "deferred_tip": {
+    "subject_lifecycle_stage_may_change_ecological_interference": true,
+    "current_action": "record-only-no-new-experiment",
+    "revisit_when": "subject-object interaction is introduced and stage-dependent coupling becomes an observed or design-relevant effect"
+  },
+  "not_implemented": [
+    "subject-object contact/transfer/carry/deposit",
+    "stage-dependent subject participation in the material cycle",
+    "abiotic-field-conditioned process rates",
+    "multiple local material closure components",
+    "spatial niche composition"
+  ],
+  "not_qualified": [
+    "environmental plurality",
+    "ecological effectiveness",
+    "population stability",
+    "ecological niche differentiation",
+    "planning",
+    "fitness or natural selection"
+  ],
+  "formal_environment_plurality_audit_authorized": false,
+  "next_stage": "ENV-F Spatial Niche Composition: make process opportunity depend on independently specified spatial/temporal abiotic conditions without population feedback; subject-object interaction remains separately staged.",
+  "decision_sha256": "9e52cc96b76e5c7a1bd94d9ea5797bf7f020405ca0d28606050115c4470df6ed"
+}

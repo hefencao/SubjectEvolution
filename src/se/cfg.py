@@ -263,6 +263,10 @@ class EnvironmentConfig:
     # ENV-C execution policy is an implementation/scaling choice over the frozen
     # ENV-B process semantics.  Eager remains the compatibility default.
     environment_object_process_execution_schema: str = "eager-reference-v1"
+    # ENV-E1 world-only material closure contract.  The active schema does not
+    # add a new operator; it requires all configured material-changing object
+    # processes to form one strongly connected, inventory-conserving cycle.
+    environment_material_closure_schema: str = "disabled"
     # ENV-D environment-side partial observation. Disabled defaults are inert.
     # Matrices map objective world/perception features into replaceable carrier
     # coordinates; they do not define Subject Graph ports or semantic labels.
@@ -1145,6 +1149,11 @@ def load_config(path: str | Path) -> SimulationConfig:
             environment_object_process_execution_schema=str(
                 _require(raw, "environment").get(
                     "environment_object_process_execution_schema", "eager-reference-v1"
+                )
+            ),
+            environment_material_closure_schema=str(
+                _require(raw, "environment").get(
+                    "environment_material_closure_schema", "disabled"
                 )
             ),
             environment_object_observation_schema=str(
@@ -2496,6 +2505,16 @@ def validate_config(cfg: SimulationConfig) -> None:
                 if item.emission_gain != 0.0:
                     raise ValueError("non-emit object processes require emission_gain=0")
 
+    from se.env.material_closure import validate_material_cycle_contract
+    closure_schema = cfg.environment.environment_material_closure_schema
+    if closure_schema != "disabled":
+        if cfg.environment.environment_object_process_schema != "generic-object-process-operators-v1":
+            raise ValueError("ENV-E1 material closure requires generic object processes")
+        validate_material_cycle_contract(
+            schema=closure_schema,
+            object_specs=object_specs,
+            process_specs=process_specs,
+        )
     if cfg.environment.signal_propagation_schema not in {
         "uniform-isotropic-v1",
         "terrain-resisted-diffusion-v1",

@@ -737,6 +737,13 @@ class SimulationReportingMixin:
             manifest["environment_object_processes"] = (
                 self.environment.object_process_system.audit_payload()
             )
+        if self.environment.material_closure_system.enabled:
+            manifest["environment_material_closure"] = (
+                self.environment.material_closure_system.audit_payload(
+                    self.environment.object_store,
+                    self.environment.object_process_system,
+                )
+            )
         if self.environment.object_observation_system.enabled:
             manifest["environment_object_observation"] = (
                 self.environment.object_observation_system.audit_payload()

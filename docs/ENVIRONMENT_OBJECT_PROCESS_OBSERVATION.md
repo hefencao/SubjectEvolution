@@ -1,6 +1,6 @@
 # 多元环境对象、过程与观测边界
 
-版本：ENV-A～D 已实现；ENV-E～F 设计冻结
+版本：ENV-A～E1 已实现；ENV-F 设计冻结
 
 ## 1. 目的
 
@@ -334,15 +334,27 @@ World state
 
 spatial index 是由 authoritative object position 派生的 cache，不进入语义 checkpoint；恢复时重建。ENV-D 默认 disabled/inert 并从历史 config identity 中剥离。当前不资格化 object cognition、object permanence、planning、environmental plurality 或 language。
 
-### ENV-E — Minimal Ecological Closure
+### ENV-E1 — World-only Minimal Material Closure — DONE
 
-只用少量 material state 与 process 构造第一个可追踪局部闭包，检查守恒、数值稳定和长期无隐式 population feedback。
+已实现 opt-in `closed-object-material-cycle-v1`。ENV-E1 **不新增 material operator**，而是复用 ENV-B 已冻结的 `transfer / transform / decay`，要求启用闭包时全部 material-changing object process 在 `object_id × material_channel` 坐标上构成单一强连通有向图；每个 participant coordinate 必须同时存在入流与出流，并具有有限非负库存。代表配置使用 5 个 material coordinates 和 5 条 process edge 构成最小环。
 
-### ENV-F — Spatial Niche Composition
+闭包的守恒对象是 ENV-B 的 **material-coordinate amount**，不是尚未定义单位关系的物理质量或能量。observer-side audit 记录 participant initial/current inventory、既有 float32 material roundoff ledger、closure residual 与 settled throughput；闭包本身不改变 ENV-B settlement、scheduler、对象状态所有权或主体策略。2048-tick world-only 机制运行中闭包持续循环且 participant inventory 仅按既有 roundoff ledger 漂移。
+
+ENV-E1 明确 `world_only=true`：不读取 entity、lineage、group、alive、population 或 experiment outcome，不根据主体状态调节 source/sink，也不提供 subject-object action。主体不同生命周期/能力阶段对未来生态循环的参与强度可能成为重要干扰因素，但当前只保留为 **future tip**：等低语义 subject-object interaction 真正引入、且阶段依赖耦合成为观察到或设计上实际相关的问题时再处理，不为此提前开实验分支。
+
+### ENV-E2 — Subject/Object Interaction — DEFERRED
+
+`contact / transfer / carry / deposit` 等低语义主体—对象交互仍未实现。它们不属于 ENV-E1 的 world-only 闭包资格，也不应为了维持人口或闭包稳定而被提前注入。是否在 ENV-F 前后启用，由空间生态位建设与主体所有权边界决定。
+
+### ENV-F — Spatial Niche Composition — NEXT
 
 把对象/过程与现有 terrain、signal openness、hazard 及其他 abiotic fields 组合，形成跨区域、跨时间的 process opportunity 差异。
 
 只有完成这些建设后，才重新评估是否已经值得启动正式“环境多元性资格”审计。
+
+### Runtime orchestration ownership
+
+ENV-E1 同轮把 `Simulation` 中已经独立的 coarse run/checkpoint orchestration 移入 `src/se/runtime/run_orchestration.py`：`run()`、周期 compact checkpoint、metrics cadence、termination/final metadata 由 mixin 拥有；权威 per-tick scientific settlement 仍留在 `Simulation.step()`。`sim.py` 从 2499 行降至约 2204 行，`<2500` 架构门不放宽，从结构上留出后续增长余量，而不是继续贴阈值修剪。
 
 ## 10. 当前非目标
 

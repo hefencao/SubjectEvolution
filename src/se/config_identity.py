@@ -116,6 +116,12 @@ def strip_checkpoint_inactive_extensions(payload: dict[str, Any]) -> dict[str, A
 
     if (
         isinstance(environment, dict)
+        and environment.get("environment_material_closure_schema", "disabled") == "disabled"
+    ):
+        environment.pop("environment_material_closure_schema", None)
+
+    if (
+        isinstance(environment, dict)
         and environment.get("environment_object_observation_schema", "disabled") == "disabled"
         and environment.get("environment_transduction_schema", "disabled") == "disabled"
         and float(environment.get("environment_object_observation_radius", 0.0)) == 0.0
@@ -314,6 +320,9 @@ def strip_inactive_extensions(payload: dict[str, Any]) -> dict[str, Any]:
         == "eager-reference-v1"
     ):
         environment.pop("environment_object_process_execution_schema", None)
+
+    if environment.get("environment_material_closure_schema", "disabled") == "disabled":
+        environment.pop("environment_material_closure_schema", None)
 
     if (
         environment.get("environment_object_observation_schema", "disabled") == "disabled"
