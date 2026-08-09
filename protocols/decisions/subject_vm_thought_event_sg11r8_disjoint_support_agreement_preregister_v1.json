@@ -1,0 +1,57 @@
+{
+  "schema": "se-subject-vm-thought-event-sg11r8-disjoint-support-agreement-preregister-v1",
+  "stage": "SG-11R8",
+  "baseline_main": "4a29f48b6cd93635c36e3dc155075f861efd14f1",
+  "task_title": "[MAIN-EXP] thought-event: preregister disjoint-support agreement",
+  "development_seed": 17101,
+  "development_seed_is_qualification_evidence": false,
+  "holdout_seed_derivation": "uint32_be(sha256(f\"<baseline>:SG-11R8:holdout:<index>\")[0:4])",
+  "holdout_seeds": [
+    3052343138,
+    3764949484,
+    1960011161,
+    2212833343,
+    3580350810,
+    289017381,
+    713422494,
+    1026660343
+  ],
+  "training_episodes": 64,
+  "evaluation_episodes": 5,
+  "candidate_count": 5,
+  "support_blocks": [
+    {
+      "episode_start": 0,
+      "episode_stop": 16
+    },
+    {
+      "episode_start": 16,
+      "episode_stop": 32
+    },
+    {
+      "episode_start": 32,
+      "episode_stop": 48
+    },
+    {
+      "episode_start": 48,
+      "episode_stop": 64
+    }
+  ],
+  "support_block_rationale": "Four chronological, non-overlapping 16-episode blocks preserve the frozen R5 world and each independently contains the same designed causal relation while distractor relation/consequence correlations are zero; the split uses no observed R8 score, candidate role, event ID, or holdout outcome.",
+  "base_model": "unchanged SG-11R5 DAG scorer over all 64 training episodes with min_score=0.10 and min_margin=0.05",
+  "block_evidence": "fit the same value-free DAG association separately on each disjoint support block; for the full-history selected candidate record its signed normalized score and within-block rank, without fitting a new numeric score threshold",
+  "acceptance_rule": "the unchanged full-history R5 scorer must select; that same candidate must have strictly positive score in all four disjoint support blocks and rank first in at least two of the four blocks. Otherwise return none. Candidate roles are never inputs to scoring or acceptance.",
+  "causal_cut_rule": "remove only the ground-truth causal candidate for intervention audit; rerun the same full-history scorer plus frozen disjoint-support rule; any fallback candidate is a failure unless the rule returns none",
+  "gate": "all eight holdout seeds must have intact_top1=5/5 and causal_cut_none=5/5; canonical holdout must preserve candidate permutation, dense token recoding, dense objective-fact recoding, and event-id affine recoding; each support block must contain exactly 16 nonzero training outcomes and no event may contribute to more than one support block",
+  "no_rescue": [
+    "do not change holdout seeds after execution",
+    "do not change the four support block boundaries after execution",
+    "do not reduce the required all-four positive-sign agreement",
+    "do not reduce the minimum two independent within-block wins",
+    "do not change R5 relation codes, min_score, or min_margin",
+    "do not change training/evaluation episode counts",
+    "do not drop failing holdout seeds or switch to a subset/percentile rule"
+  ],
+  "authorization_if_pass": "experiment-only history-internal disjoint-support evidence-competition substrate; still no automatic runtime owner, SG-11C live-write, multi-event write aggregation, behavior learning, or general causal-attribution claim",
+  "what_failure_means": "the same historical credit does not reproduce strongly enough across disjoint endogenous history supports, or distractor fallback also reproduces; freeze the negative result and stop threshold/null tuning on the R5 task family"
+}
