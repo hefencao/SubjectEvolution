@@ -1,0 +1,30 @@
+{
+  "schema": "se-feedback-evolution-route-recovery-decision-v1",
+  "status": "STAGED-LEGACY-FEEDBACK-EVOLUTION-PREREQUISITE",
+  "source_main_before_route_recovery": "a05f09f4437c08499835da256e86f5be0aa49f70",
+  "blocked_route": "SG-11 PARKED-AFTER-R8",
+  "failure_diagnosis": [
+    "R5 established useful DAG-conditioned information but not absence-aware no-fallback attribution.",
+    "R6-R8 repeatedly added observer-side evidence-rejection rules to a task whose ordinary training history did not make a none-state independently identifiable.",
+    "The local SG-11 task tree was allowed to dominate route choice even though the project already contained a consequence-learning, recurrent-feedback, inherited-router and knowledge-transfer loop."
+  ],
+  "recovered_existing_capability_assets": {
+    "objective_consequence_learning": "KnowledgeSystem.commit_outcomes over five objective consequence coordinates",
+    "policy_feedback": "knowledge outcome evidence contributes to later Action logits",
+    "recurrent_feedback": "working memory receives actual-minus-expected outcome and observation deltas",
+    "heritable_network": "latent-router and working-memory genes are inherited and mutated through ordinary reproduction",
+    "communication_assistance": "knowledge transfer is enabled and transferred copies can later receive local verification",
+    "ownership_limit": "these mechanisms remain legacy cognition; Subject VM cannot simultaneously own the optional action residual"
+  },
+  "route_choice": "First test the existing legacy feedback loop on a qualified turnover substrate with high natural feedback density and an exact correspondence-shuffle control. Only after genotype-only common-garden evidence may a minimum generic feedback primitive be considered for Subject VM ownership.",
+  "selected_source": {
+    "study": "d1o_budgeted_offspring_investment_v1",
+    "reason": "its frozen three-seed health report is qualified and explicitly authorizes a paired plan while preserving the required knowledge/latent/working-memory/transfer machinery",
+    "rejected_as_formal_source": "d1v_independent_signal_medium_v1",
+    "rejection_reason": "D1-V metadata explicitly marks population_ready=false and formal_multi_seed_environment_panel=false; it remains useful only for short mechanism smoke"
+  },
+  "sg11_status": "PARKED",
+  "subject_vm_feedback_migration_authorized": false,
+  "legacy_feedback_f0_authorized": true,
+  "f1_common_garden_required_before_genetic_selection_claim": true
+}

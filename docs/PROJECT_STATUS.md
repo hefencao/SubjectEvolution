@@ -4,6 +4,7 @@
 - 当前 main 版本：**`0.193.0`**
 - **SG-11R0 重新审查**：A/B/C/D/E0 的既有“窄归因→写→行为”资格结论已降级。B 的因果变量被直接编码且用 searched separating tick 构造完美双解离；C 由 event-ID 奇偶映射 101/102 并人工注入 eligibility/proposal；D 由 target ID 固定映射两个 experiment actuator；E0 虽有 5 candidate/permutation/cut，但 causal score=1、三 distractor=0 且 DAG 不参与 selector。现仅保留各机制 smoke。
 - **SG-11R1～R8**：R1/R2 收口 eligibility + committed proposal/target provenance；R3 收回 runtime-owned candidate；R4 暴露 token-linear 易解；R5 DAG signal 超出 token-linear baseline 但 causal-cut 4/5；R6 residual calibration 4/8，R7 correspondence max-null 0/8且系统性过拒；R8 四个不重叠16-episode support block 的重复证据门也仅 4/8 holdout 通过，并同时出现 intact 过拒与 causal-cut distractor 跨块重复。冻结 R5 task family 上的进一步 calibration audit，SG-11 暂停等待新的内生 evidence representation/multi-history 能力或独立因果任务。
+- **Feedback route recovery / F0**：连续负结果复审确认项目已有 objective-consequence learning→knowledge policy、prediction-error/observation-delta working memory、遗传 latent router 与 knowledge transfer 闭环；SG-11 保持 PARKED。正式长程前置改用 D1-O 3-seed 已资格 turnover source，冻结 6 个 SHA-derived seed×1920 tick intact/feedback-correspondence-shuffle paired panel；F0 只决定是否进入 genotype-only common-garden F1，不授权 selection、Subject VM migration 或 SG-11 重开。
 - 当前边界：**C8d 原 panel 与独立复制均确认 transport-mediated founder-lineage demographic response；C8e 的 8/8 source 操纵/健康有效，但预注册 equal-weight communication-capacity 方向性门仅 final 4/8、repeated 4/8，为正式 `DONE-NOT-QUALIFIED`。因此不授权 `natural selection favored communication`、general fitness、de-novo communication 或 language，也不得按 C8e 结果挑轴/方向/阈值/seed/horizon。communication selection 链停止，返回独立主体/环境机制建设。**
 ## 类型化任务进度树
 ```text
@@ -61,6 +62,7 @@ SubjectEvolution
 │   ├── [DONE-SCALE] paired 256-founder / 16×16规模修复；support最低12，仅资格化底物
 │   ├── [DONE-REPLICATED] 新seed `14301～14306` 256-founder独立复现；support最低12，四block与因果有效性全部通过
 │   ├── [PARKED] SG-11R0～R8：R5 DAG signal 超出 token-linear baseline；R6/R7/R8 三类 uncertainty/rejection 路径均跨 holdout 失败，停止在同一 synthetic task 上继续调 calibration；等待新的内生 evidence representation/multi-history substrate 或独立任务理由
+│   ├── [STAGED-LOCAL] Legacy feedback F0：D1-O qualified turnover source，6-seed×1920 intact vs correspondence-shuffle；仅资格 feedback exposure/turnover/F1 prerequisite，禁止 selection/Subject VM ownership 解读
 │   ├── [DONE-PREREQUISITE] COMM-C1～C3：neutral receiver seam、legacy adapter、role-neutral Subject Graph sender projection与content-independent cost
 │   ├── [DONE] COMM-C4/C4b：generic shuffle未资格；balanced-opposite版完整因果通信链资格
 │   ├── [DONE-REPLICATED] COMM-C5/C5R固定instrument生态桥；原panel support最低12，独立`15201～15206` support最低11，72/72均有效
@@ -198,15 +200,9 @@ SG-03 已建立非标量三态 evidence contract。首轮离线审计为 `UNRESO
 
 ## 下一实现边界
 
-SG-09 与 SG-03 当前路径均未授权永久 retention：
-
-- controlled schedule 已证明可生成重遇，但当前 source-selection 合同未隔离同 target 的既有 temporary write；不得在本面板中重选 event、延长 horizon 或过滤失败 source；
-- 若继续 SG-03，新 panel 必须独立预注册“所选 source 获得 ledger-backed commit”的 availability/target-drain 合同，且不能复用本轮 event IDs 或按本轮时点调参；
-- 若不能提出独立 source-commit 底物，应返回 SG-04 addressing/generalization；
-- 不允许把 descriptive effect 当成 reward/value，也不允许自动开启 permanent write、inheritance、multi-history 或语言能力。
+当前优先执行 Legacy feedback F0 用户本地 6-seed×1920 paired long run；SG-11/SG-03 保持 PARKED/BLOCKED，不与 F0 竞争实现资源。F0 只允许判定 feedback exposure、correspondence manipulation、existing feedback-path activity 与 turnover maturity；不允许从 arm 的 demographic/genotype 差异直接宣称 selection。只有 6/6 paired F0 prerequisite 通过，才设计 genotype-only common-garden F1；F1 之前不得迁移 legacy router 到 Subject VM，也不得用 F0 重开 SG-11。
 
 ## 文档与证据索引
-
 | 需求 | 权威位置 |
 |---|---|
 | 项目使命与解释边界 | `docs/PROJECT_CHARTER.md` |
@@ -216,6 +212,3 @@ SG-09 与 SG-03 当前路径均未授权永久 retention：
 | 当前科学问题 | `docs/SCIENTIFIC_ISSUES.md` |
 | 冻结结果 | `docs/results/THOUGHT_EVENT_RESULTS.md` |
 | 当前迭代记录 | `docs/迭代/v0.191_ThoughtEvent_T28有界剂量与暴露资格面板.md` |
-## SG-03 target-drain 冻结边界
-固定 7-tick SIGNAL drain + 32-tick SIGNAL→MOVE 日程在 3/3 source 找到 target-free、ledger-backed source，且未复用上一轮 source event ID。12307/12308 的 source 位于 tick 34；此前 temporary-write treatment 已使 guarded-live/control source delta 分叉。12401 的 tick-10 source 保持 exact，并有 3 次 matched、2 次 post-rollback 与 1 次 source-attributed 非零表达。
-正式状态为 `sg03-target-drain-commit-available-but-source-history-isolation-failed`，panel 为 `REVERT_REQUIRED`。该结果关闭“target 空闲即可保证 source 同源”的假设；不授权 persistence、永久 retention 或事后改选 source。

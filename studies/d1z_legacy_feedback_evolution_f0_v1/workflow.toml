@@ -1,0 +1,21 @@
+schema = "se-study-workflow-v1"
+study_id = "d1z_legacy_feedback_evolution_f0_v1"
+title = "Legacy feedback-network evolution F0 prerequisite"
+
+[parameters.target]
+type = "path"
+default = "protocols/targets/legacy_feedback_evolution_f0_v1.json"
+description = "Frozen F0 target."
+
+[parameters.result_root]
+type = "result-path"
+default = "d1z_legacy_feedback_evolution_f0_v1/final"
+description = "External long-run result root."
+
+[steps.verify-target]
+description = "Verify qualified D1-O source identity, feedback-learning assets, paired authorization and frozen F0 seeds."
+command = ["python", "-m", "se.experiments.legacy_feedback_evolution_f0", "verify-target", "--target", "{target}"]
+
+[steps.status]
+description = "Inspect the six user-local paired runs without changing or extending them."
+command = ["python", "-m", "se.experiments.legacy_feedback_evolution_f0", "status", "--target", "{target}", "--output-root", "{result_root}"]

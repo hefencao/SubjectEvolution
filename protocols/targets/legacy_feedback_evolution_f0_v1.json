@@ -1,0 +1,129 @@
+{
+  "schema": "se-legacy-feedback-evolution-f0-target-v1",
+  "project_version": "0.193.0",
+  "stage": "LEGACY-FEEDBACK-F0",
+  "task_title": "[MAIN-EXP] legacy-feedback: preregister high-density correspondence evolution prerequisite",
+  "purpose": "Test whether the already-existing consequence-learning / working-memory / latent-router / knowledge-transfer loop remains active across multi-generation turnover when true holder-to-consequence correspondence is preserved versus deranged, before any Subject VM migration or SG-11 reopening.",
+  "route_recovery": {
+    "parked_route": "SG-11R5-R8 observer-side rejection calibration",
+    "recovered_assets": [
+      "K2 local objective-consequence learning",
+      "knowledge-policy consequence feedback",
+      "genotype-controlled quantized working memory",
+      "inherited latent MLP action-residual router",
+      "ordinary genotype inheritance and mutation",
+      "knowledge transfer plus local verification"
+    ],
+    "subject_vm_migration_authorized": false,
+    "sg11_reopen_authorized": false
+  },
+  "source_contract": {
+    "config": "studies/d1o_budgeted_offspring_investment_v1/frozen/qualification/source_config.json",
+    "config_file_sha256": "7d4317eb9424d46afef417e9580ae3acbd3ca8ddb0e847860e980aae385afb13",
+    "qualification_lock": "studies/d1o_budgeted_offspring_investment_v1/frozen/qualification/QUALIFICATION_LOCK.json",
+    "qualification_lock_file_sha256": "287f043bed6814f2c61716b1ea904e39ec700bb5ca721e2812b8dd5bfb59040c",
+    "source_health_report": "studies/d1o_budgeted_offspring_investment_v1/frozen/qualification/source_health_gate.json",
+    "source_health_report_file_sha256": "ee18c2842e6d7a8d5b4b30e09cc2b68502f8f1cea4f0b5a56622bbefa4be31e3",
+    "qualified_seed_count": 3,
+    "paired_plan_authorized": true,
+    "world_initial_entities": 128,
+    "world_max_entities": 2048,
+    "subject_vm_enabled": false,
+    "knowledge_enabled": true,
+    "learning_enabled": true,
+    "policy_influence_enabled": true,
+    "latent_policy_enabled": true,
+    "working_memory_enabled": true,
+    "sparse_selection_enabled": true,
+    "knowledge_transfer_probability": 0.1,
+    "knowledge_transfer_period": 1,
+    "policy_schema": "inherited-variable-latent-router-mlp-v1",
+    "policy_mutation_probability": 0.01,
+    "policy_mutation_std": 0.08
+  },
+  "formal_panel": {
+    "seed_derivation": "uint32_be(sha256(f\"legacy-feedback-evolution-f0-v1:<source-config-sha256>:formal:<index>\")[0:4])",
+    "seeds": [
+      4288819349,
+      3908090716,
+      4093660330,
+      1676404253,
+      2131111858,
+      359732805
+    ],
+    "development_smoke_seed": 17200,
+    "development_smoke_is_qualification_evidence": false,
+    "arms": [
+      {
+        "name": "intact-feedback-correspondence",
+        "intervention": null
+      },
+      {
+        "name": "shuffled-feedback-correspondence",
+        "intervention": "shuffle-knowledge-feedback-correspondence",
+        "intervention_tick": 0,
+        "intervention_schema": "within-tick-stable-id-derangement-v1"
+      }
+    ],
+    "until_tick": 1920,
+    "checkpoint_ticks": [
+      480,
+      960,
+      1440,
+      1920
+    ],
+    "backend": "cpu",
+    "extension_after_results": false
+  },
+  "candidate_space_task_difficulty_shortcut_audit": {
+    "candidate_space": "not an attribution candidate task; every living carrier receives one objective five-coordinate consequence vector per ordinary step when a record is available",
+    "task_difficulty": "long-horizon evolutionary prerequisite rather than an acute classifier task",
+    "shortcut_channels": [
+      "intervention must not change world/action settlement at application",
+      "objective consequence-vector multiset must be preserved per tick",
+      "ordinary random streams must not be consumed or shifted",
+      "knowledge learning, working-memory routing, latent routing, sparse selection, transfer, and their physical costs must remain enabled in both arms",
+      "stable IDs may define the derangement but their numeric values are not learning features"
+    ],
+    "negative_control": "shuffled correspondence retains consequence marginals and compute/learning paths while removing holder/action/context-to-own-consequence correspondence",
+    "what_result_does_not_authorize": [
+      "that a Subject VM feedback owner exists",
+      "that SG-11 historical attribution is qualified",
+      "that endpoint population differences prove genetic evolution of feedback use",
+      "that any individual feedback gene is beneficial or has a human semantic role"
+    ]
+  },
+  "f0_measurement_contract": {
+    "feedback_density": "report knowledge_outcome_records_total / knowledge_working_memory_requested_entities_total as the ordinary per-carrier feedback-coverage proxy; also retain raw totals. Do not tune the environment from these outcomes.",
+    "manipulation": "shuffled arm must report permuted_rows_total == eligible_rows_total and fixed_points_total == 0 whenever eligible_rows_total > 1; baseline must report the ablation disabled",
+    "path_activity": "report knowledge-policy influenced/changed actions, working-memory induced action changes, local outcome updates, routing energy, and knowledge transfer in both arms",
+    "turnover": "report alive, births, deaths, mean/max generation, founder-alive fraction and lineage diagnostics at frozen checkpoints",
+    "genetic_state": "endpoint inherited feedback-network coordinates may be described, but F0 does not assign per-coordinate causal meaning"
+  },
+  "f0_prerequisite_gate": {
+    "all_six_paired_seeds_must_complete": true,
+    "both_arms_must_reach_tick": 1920,
+    "minimum_final_alive": 64,
+    "minimum_final_mean_generation": 1.0,
+    "maximum_final_founder_alive_fraction": 0.25,
+    "minimum_final_max_generation": 3,
+    "minimum_feedback_records_per_entity_tick": 0.9,
+    "require_nonzero_knowledge_policy_changed_actions": true,
+    "require_nonzero_working_memory_induced_action_changes": true,
+    "shuffled_fixed_points_total": 0,
+    "shuffled_permutation_coverage": 1.0,
+    "interpretation": "This gate only determines whether F1 genotype-only common-garden reconstitution is worth running. It is not a selection/adaptation qualification."
+  },
+  "next_stage_if_f0_ready": {
+    "stage": "LEGACY-FEEDBACK-F1",
+    "design": "genotype-only endpoint donor reconstitution into a common fresh environment with lifetime knowledge/working-memory/social/spatial state reset, followed by matched acute feedback-dependence tests",
+    "reason": "separate heritable evolution of feedback-use machinery from accumulated lifetime knowledge and arm-specific ecological history"
+  },
+  "no_rescue": [
+    "do not change formal seeds after execution",
+    "do not change 1920-tick horizon or add result-driven extension",
+    "do not tune D1-O environment, mutation, knowledge-transfer, feedback density, or policy parameters from F0 outcome direction",
+    "do not drop a failed seed or arm from the prerequisite gate",
+    "do not reinterpret acute or demographic arm differences as genetic feedback-network evolution without F1 common-garden reconstitution"
+  ]
+}

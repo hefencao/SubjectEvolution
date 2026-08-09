@@ -1,0 +1,17 @@
+{
+  "schema": "se-study-definition-v1",
+  "study_id": "d1z_legacy_feedback_evolution_f0_v1",
+  "title": "Legacy feedback-network evolution F0 prerequisite",
+  "status": "preregistered-user-local-long-run",
+  "scientific_stage": "feedback-learning-route-recovery-before-subject-vm-migration",
+  "target": "protocols/targets/legacy_feedback_evolution_f0_v1.json",
+  "formal_seed_count": 6,
+  "formal_horizon_ticks": 1920,
+  "authorization": {
+    "user_local_formal_run": true,
+    "legacy_feedback_prerequisite_assessment": true,
+    "selection_or_adaptation_claim": false,
+    "subject_vm_feedback_migration": false,
+    "sg11_reopen": false
+  }
+}
