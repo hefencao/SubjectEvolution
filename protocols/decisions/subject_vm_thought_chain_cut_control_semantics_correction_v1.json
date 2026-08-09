@@ -1,0 +1,49 @@
+{
+  "schema": "se-subject-vm-thought-chain-cut-control-semantics-correction-v1",
+  "status": "source-control-semantics-corrected-formal-p2-rerun-still-qualified",
+  "defect": {
+    "historical_source_behavior": "cut-chain disabled ThoughtEvent recall for the whole arm in _arm_subject_vm",
+    "historical_claim_mismatch": "P2/P3 described one mid-chain ingress cut",
+    "invalidated_interpretation": "the old cut-chain run does not demonstrate a single mid-chain interruption",
+    "p2_core_intact_shuffle_zero_conclusion_invalidated": false
+  },
+  "correction": {
+    "cut_chain_recall_mode": "identity",
+    "intervention": "node recall ingress gate set to zero only at preregistered cut_tick, then restored",
+    "checkpoint_schema_changed": false
+  },
+  "corrected_formal_p2": {
+    "seeds": [
+      14101,
+      14102,
+      14103,
+      14104,
+      14105,
+      14106
+    ],
+    "hidden_ticks": [
+      4,
+      6,
+      8
+    ],
+    "subject_decisions_per_arm": 288,
+    "passed": true,
+    "status": "qualified-multi-step-delayed-thought-chain-to-policy-action-prerequisite",
+    "intact_cue_consistent_actions": 288,
+    "shuffled_cue_consistent_actions": 88,
+    "zero_cue_consistent_actions": 54,
+    "cut_break_exact": true,
+    "study_sha256": "5135352c342fbdb1062c56598c63e53098d557ab9d659bae5f073fefd4ff2d32",
+    "assessment_sha256": "70bb223698f18794e3c8055fb15ef8a7291a0dd3e1ff0839e0ad52c0c769ed64",
+    "fixture": "tests/fixtures/subject_vm_thought_chain_delayed_action_prerequisite_cut_semantics_corrected_v1.json"
+  },
+  "authorized_claims": [
+    "the corrected one-tick mid-chain ingress cut now has source semantics matching its label",
+    "P2 core multi-step delayed chain-to-policy prerequisite remains qualified after correction"
+  ],
+  "forbidden_claims": [
+    "the historical pre-correction cut arm was a one-tick interruption",
+    "the cut control alone proves general causal attribution or long-horizon effectiveness"
+  ],
+  "decision_sha256": "dfa8465d3c2f1b32f85f34e0a3e90675ac5be17c0a304a35c22e77247bf3fd2b"
+}

@@ -1,0 +1,104 @@
+{
+  "schema": "se-subject-vm-thought-chain-delayed-action-prerequisite-assessment-v1",
+  "project_version": "0.193.0",
+  "passed": true,
+  "status": "qualified-multi-step-delayed-thought-chain-to-policy-action-prerequisite",
+  "study_sha256": "5135352c342fbdb1062c56598c63e53098d557ab9d659bae5f073fefd4ff2d32",
+  "seed_count": 6,
+  "hidden_tick_panel": [
+    4,
+    6,
+    8
+  ],
+  "subject_decisions_per_arm": 288,
+  "by_delay": {
+    "4": {
+      "decision_count_per_arm": 96,
+      "cue_consistent_action_count": {
+        "intact-chain": 96,
+        "cut-chain": 25,
+        "shuffled-chain-equal-cost": 24,
+        "zero-content-equal-cost": 25,
+        "no-thought-no-cost": 25
+      },
+      "cue_consistent_fraction": {
+        "intact-chain": 1.0,
+        "cut-chain": 0.2604166666666667,
+        "shuffled-chain-equal-cost": 0.25,
+        "zero-content-equal-cost": 0.2604166666666667,
+        "no-thought-no-cost": 0.2604166666666667
+      }
+    },
+    "6": {
+      "decision_count_per_arm": 96,
+      "cue_consistent_action_count": {
+        "intact-chain": 96,
+        "cut-chain": 14,
+        "shuffled-chain-equal-cost": 28,
+        "zero-content-equal-cost": 14,
+        "no-thought-no-cost": 14
+      },
+      "cue_consistent_fraction": {
+        "intact-chain": 1.0,
+        "cut-chain": 0.14583333333333334,
+        "shuffled-chain-equal-cost": 0.2916666666666667,
+        "zero-content-equal-cost": 0.14583333333333334,
+        "no-thought-no-cost": 0.14583333333333334
+      }
+    },
+    "8": {
+      "decision_count_per_arm": 96,
+      "cue_consistent_action_count": {
+        "intact-chain": 96,
+        "cut-chain": 15,
+        "shuffled-chain-equal-cost": 36,
+        "zero-content-equal-cost": 15,
+        "no-thought-no-cost": 15
+      },
+      "cue_consistent_fraction": {
+        "intact-chain": 1.0,
+        "cut-chain": 0.15625,
+        "shuffled-chain-equal-cost": 0.375,
+        "zero-content-equal-cost": 0.15625,
+        "no-thought-no-cost": 0.15625
+      }
+    }
+  },
+  "action_mediation": {
+    "intact_cue_consistent_actions": 288,
+    "shuffled_cue_consistent_actions": 88,
+    "zero_cue_consistent_actions": 54,
+    "intact_fraction": 1.0,
+    "shuffled_fraction": 0.3055555555555556,
+    "zero_fraction": 0.1875,
+    "multi_step_delayed_action_qualified": true
+  },
+  "continuity_contract": {
+    "intact_latest_parent_exact": true,
+    "intact_full_lineage_exact": true,
+    "shuffled_full_lineage_exact": true,
+    "zero_full_lineage_exact": true,
+    "cut_break_exact": true
+  },
+  "control_integrity": {
+    "intact_shuffle_zero_cost_exact": true,
+    "cut_zero_no_thought_policy_distribution_exact": true,
+    "no_thought_zero_cost_exact": true,
+    "ordinary_memory_and_node_state_bypass_ablated": true
+  },
+  "authorized_claims": [
+    "ordered latest-parent ThoughtEvent content can survive 4, 6 and 8 hidden zero-input ticks and mediate the final real categorical policy",
+    "cross-subject shuffled and zero-content controls preserve recall accounting while removing own ordered content",
+    "the effect does not require ordinary policy memory or retained graph node state in this controlled prerequisite"
+  ],
+  "forbidden_claims": [
+    "long-horizon ecological thought-chain effectiveness",
+    "reward, value, fitness, language, semantics or general reasoning",
+    "temporal-contingency environment qualification",
+    "communication benefit"
+  ],
+  "temporal_contingency_environment_qualified": false,
+  "long_horizon_effectiveness_authorized": false,
+  "next_stage": "Build and qualify P3 temporal-contingency environment before any 480/1920-tick effectiveness run.",
+  "assessment_sha256": "70bb223698f18794e3c8055fb15ef8a7291a0dd3e1ff0839e0ad52c0c769ed64"
+}

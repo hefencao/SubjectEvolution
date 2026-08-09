@@ -582,7 +582,7 @@ Communication 作为独立后续面板：先建立 ThoughtEvent 与 SignalEvent 
 
 ### 9. P2/P3：多步行动桥与 temporal-contingency environment
 
-P2 已在 4、6、8 个 zero-current-input hidden ticks 中验证 latest-parent ThoughtEvent 连续传播到真实 policy。普通 policy memory 为零，每次激活前清空 node state，图只使用非 retained operators；因此结果不能由普通 memory 或节点残留状态解释。
+P2 已在 4、6、8 个 zero-current-input hidden ticks 中验证 latest-parent ThoughtEvent 连续传播到真实 policy。复审发现旧 `_arm_subject_vm("cut-chain")` 实际从初始化起关闭 recall，使历史 cut arm 是 whole-run no-recall，而不是文档所称单次中途 ingress cut；本轮已改为 identity recall，仅在 preregistered `cut_tick` 关闭一次 ingress，并重新执行原 6-seed × 4/6/8 formal panel：仍通过，intact/shuffle/zero 分别为 `288/88/54` cue-consistent actions，且 cut tick 精确断 parent。故 P2 主资格保留，但旧 cut-run 不再作为“单次中断”证据。普通 policy memory 仍为零，每次激活前清空 node state，图只使用非 retained operators。
 
 P3 使用左右对称双走廊，四资源总量、hazard 总量、terrain 与移动距离在 reactive/delayed 和两种 latent cue 间匹配。Reactive decision 重新显示 cue，并因果静默 history→decision edge但保留 recall 成本；delayed decision observation 不含答案且 history edge 有效。双 cue XOR generator 已实现，但尚未完成 policy 资格。
 

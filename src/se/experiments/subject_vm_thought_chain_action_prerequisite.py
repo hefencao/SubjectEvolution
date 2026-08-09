@@ -106,7 +106,11 @@ def _arm_subject_vm(base: Any, arm: str) -> Any:
     if arm == "intact-chain":
         thought = _thought_event(True, "identity")
     elif arm == "cut-chain":
-        thought = _thought_event(True, None)
+        # Keep ordinary identity recall enabled.  P2/P3 apply the declared
+        # intervention by closing the recall ingress gate at exactly cut_tick;
+        # disabling recall here would turn the arm into a whole-run no-recall
+        # control and make the mid-chain cut label scientifically false.
+        thought = _thought_event(True, "identity")
     elif arm == "shuffled-chain-equal-cost":
         thought = _thought_event(True, "deterministic-cross-subject-shuffle-control")
     elif arm == "zero-content-equal-cost":
