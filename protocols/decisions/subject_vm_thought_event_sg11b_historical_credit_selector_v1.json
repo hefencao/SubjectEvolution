@@ -1,0 +1,71 @@
+{
+  "schema": "se-subject-vm-thought-event-sg11b-historical-credit-selector-decision-v1",
+  "stage": "SG-11B",
+  "status": "selector-built-live-write-pending",
+  "relationship_to_sg11a": "consumes only SG-11A parent-linked early/late candidate episode records plus their immutable ThoughtEvent tokens; does not mutate SG-11A ledger semantics",
+  "scope": "select an early/late historical credit locus across repeated matched episodes using sign-symmetric scale-normalized token↔objective-consequence association; reject insufficient or ambiguous evidence; no parameter write or behavioral rewrite",
+  "runtime_component": "src/se/subject_vm/attribution_credit.py",
+  "smoke_component": "src/se/experiments/subject_vm_thought_event_sg11b_historical_credit.py",
+  "selector_schema": "se-subject-vm-historical-credit-selector-sg11b-v1",
+  "identification_contract": {
+    "single_episode_causal_identification": false,
+    "panel_based": true,
+    "repeated_matched_episodes_required": true,
+    "score": "Frobenius norm of centered token×consequence cross-association divided by centered panel norms; sign-symmetric and scale-normalized",
+    "minimum_score": 0.5,
+    "minimum_locus_margin": 0.2,
+    "minimum_samples_per_locus": 4,
+    "positional_tie_break": false,
+    "ambiguous_or_insufficient_result": "none"
+  },
+  "objective_consequence_contract": {
+    "scalar_reward": false,
+    "association_sign_is_value_or_valence": false,
+    "hidden_world_causal_label_input": false,
+    "smoke_consequence_coordinates": "objective access/retention outcome pair only"
+  },
+  "thought_event_fact_contract": {
+    "early_smoke_fact": "carrier's own exposure/containment episode state",
+    "late_smoke_fact": "carrier's own defensive physical episode state",
+    "stable_object_id_input": false,
+    "social_ownership_world_truth": false,
+    "real_parent_linked_event_ids": true
+  },
+  "frozen_controls": {
+    "intact": "selector sees both eligible historical loci",
+    "early-locus-eligibility-cut": "early candidate unavailable; selector must not force an unassociated late locus",
+    "late-locus-eligibility-cut": "late candidate unavailable; selector must not force an unassociated early locus",
+    "historical-parent-shuffle": "SG-11A swaps historical event identities; evidence should move to the opposite nominal locus rather than remain position-locked",
+    "zero-content-no-recall": "no eligible candidate; selector returns none",
+    "plasticity-disabled": "credit selection is unchanged when evidence is intact, but downstream plasticity remains disabled and SG-11B still has no write authority"
+  },
+  "smoke_double_dissociation": {
+    "exposure_causal_intact": {
+      "early_score": 1.0,
+      "late_score": 0.0,
+      "selected_locus": "early"
+    },
+    "defense_causal_intact": {
+      "early_score": 0.0,
+      "late_score": 1.0,
+      "selected_locus": "late"
+    },
+    "exposure_early_cut": "none",
+    "defense_late_cut": "none",
+    "exposure_parent_shuffle": "late",
+    "defense_parent_shuffle": "early",
+    "zero_content_no_recall": "none in both worlds",
+    "plasticity_disabled": "same locus as intact in each world, with plasticity_enabled=false"
+  },
+  "authorization": {
+    "historical_credit_selection": true,
+    "credit_scope": "audit-only locus selection",
+    "live_write": false,
+    "behavioral_rewrite": false,
+    "learning": false,
+    "planning": false,
+    "general_causal_reasoning": false
+  },
+  "next_boundary": "SG-11C may bind SG-11B selected event IDs to the already-existing guarded live-write chain under plasticity-enabled conditions, but must first prove exact target/write provenance and preserve plasticity-disabled as selection-matched no-write control; next-episode behavioral rewrite remains a later SG-11D question.",
+  "decision_sha256": "c726d4ac286ab345503c9f78567d076d5336c5a981018702374ff150bd5ab0de"
+}
