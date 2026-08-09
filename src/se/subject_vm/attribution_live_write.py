@@ -8,9 +8,10 @@ shadow-transaction, compare-and-swap and rollback machinery.
 Selection, target binding and writing remain separate authorities.  A
 plasticity-disabled SG-11A/B control may prepare the same exact target but this
 module must not call the live-write ledger for it.  Consequence coordinates are
-not rewards and do not determine update sign here; the frozen historical target
-snapshot carries the graph-produced family proposal and local eligibility that
-would have existed at the selected ThoughtEvent locus.
+not rewards and do not determine update sign here; the caller-supplied historical target snapshot carries eligibility and a family
+proposal.  Their provenance is a separate requirement: this module verifies
+consensus and write safety but cannot establish that a caller captured them from
+real historical Subject VM execution.
 """
 from __future__ import annotations
 

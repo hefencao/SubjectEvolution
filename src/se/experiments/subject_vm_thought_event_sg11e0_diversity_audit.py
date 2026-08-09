@@ -90,8 +90,8 @@ def run_smoke(*,output:Path)->dict[str,Any]:
             "global_action_enum_expansion_required":False,
             "reason":"the project already exposes eight policy actions; SG-11 evidence was narrow because only two experiment actuators were exercised",
         },
-        "authorization":{"multi_distractor_historical_attribution_substrate":True,"general_attribution":False,"multi_action_behavioral_rewrite":False,"ordinary_runtime_behavior_owner":False,"persistent_learning":False},
-        "claim_boundary":"broadens SG-11 attribution from binary early/late to five parent-linked historical candidates and audits action-space breadth; does not qualify multi-action endogenous behavior",
+        "authorization":{"five_candidate_interface_exercised":True,"permutation_and_cut_mechanics_exercised":True,"realistic_multi_distractor_attribution":False,"general_attribution":False,"multi_action_behavioral_rewrite":False,"ordinary_runtime_behavior_owner":False,"persistent_learning":False},
+        "claim_boundary":"exercises a five-candidate interface plus permutation/cut mechanics; causal=1 and distractors=0 are too easy to qualify realistic attribution; behavior breadth remains unqualified",
     }
     (output/"sg11e0_diversity_audit_report.json").write_text(json.dumps(report,ensure_ascii=False,indent=2)+"\n")
     return report

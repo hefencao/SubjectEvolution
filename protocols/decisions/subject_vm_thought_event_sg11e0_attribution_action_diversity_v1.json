@@ -1,8 +1,8 @@
 {
   "schema": "se-subject-vm-thought-event-sg11e0-attribution-action-diversity-decision-v1",
   "stage": "SG-11E0",
-  "status": "multi-distractor-attribution-qualified-action-breadth-audited",
-  "relationship_to_sg11d": "does not change SG-11A-D results; audits why the prior 2-locus/2-actuator qualification is too narrow for broader attribution claims and adds a five-locus experiment-only selector substrate",
+  "status": "candidate-interface-breadth-built-realistic-attribution-not-qualified",
+  "relationship_to_sg11d": "reassessment preserves the five-candidate interface audit but revokes the prior interpretation that it qualified multi-distractor attribution",
   "scope": "five parent-linked historical ThoughtEvent candidates per episode: exposure-state, defense-state and three non-empty distractors; selector must identify the causal candidate, remain invariant to candidate order and return none when the causal candidate is cut",
   "runtime_component": "src/se/subject_vm/attribution_diversity.py",
   "smoke_component": "src/se/experiments/subject_vm_thought_event_sg11e0_diversity_audit.py",
@@ -73,13 +73,37 @@
     "rationale": "use the existing broad action ontology where possible; do not add action semantics merely to increase a count"
   },
   "authorization": {
-    "multi_distractor_historical_attribution_substrate": true,
+    "multi_distractor_historical_attribution_substrate": false,
     "general_historical_attribution": false,
     "multi_action_behavioral_rewrite": false,
     "ordinary_runtime_endogenous_behavior_owner": false,
     "persistent_learning": false,
-    "planning": false
+    "planning": false,
+    "five_candidate_interface_exercised": true,
+    "permutation_and_cut_mechanics_exercised": true,
+    "realistic_multi_distractor_attribution": false
   },
-  "next_boundary": "Before treating SG-11D as evidence for a general behavior learner, build an ordinary-runtime behavior owner evaluated against at least five simultaneously available competing behavior outputs or action routes. Preserve the five-locus attribution panel and do not hard-code which candidate action is correct.",
-  "decision_sha256": "3abdc28267111964f433e54603afa9ab74b50219c8722ba1a693ba4376da843e"
+  "next_boundary": "First repair SG-11C historical eligibility/proposal provenance, then redesign attribution candidates so distractors are causally plausible/similar and representation-equivalent recodings preserve the result. Behavior breadth remains blocked and is not rescued by the global Action count.",
+  "validity_reassessment": {
+    "causal_score_each_world": 1.0,
+    "all_distractor_scores_each_world": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "distractors_sufficiently_similar": false,
+    "parent_dag_real_storage_links": true,
+    "parent_dag_generated_by_subject_recall_or_composition": false,
+    "parent_dag_used_by_selector": false,
+    "candidate_permutation_control_valid_but_insufficient": true,
+    "causal_cut_returns_none": true,
+    "representation_shortcuts_remaining": [
+      "candidate-specific token coordinate construction",
+      "direct +/-1 causal state encoding",
+      "perfectly orthogonal distractor patterns",
+      "synthetic episode construction"
+    ],
+    "task_difficulty": "too easy to distinguish attribution from a simple classifier"
+  },
+  "decision_sha256": "15773110913a42d64f3c2100b0571e4db59cce055e7fad966bca1efc54c80a3a"
 }

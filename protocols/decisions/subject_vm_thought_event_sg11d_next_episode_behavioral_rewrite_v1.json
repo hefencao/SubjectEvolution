@@ -1,8 +1,8 @@
 {
   "schema": "se-subject-vm-thought-event-sg11d-next-episode-behavioral-rewrite-decision-v1",
   "stage": "SG-11D",
-  "status": "matched-next-episode-experiment-actuator-rewrite-qualified-ordinary-runtime-owner-pending",
-  "relationship_to_sg11c": "consumes SG-11B selection and SG-11C exact historical target/write provenance unchanged; evaluates behavior before rollback and does not infer credit correctness from behavior",
+  "status": "experiment-actuator-transduction-smoke-only-qualification-revoked",
+  "relationship_to_sg11c": "reuses SG-11C supplied target/write fixture; because SG-11C target provenance is not qualified, SG-11D cannot inherit selected-credit provenance",
   "scope": "read the exact live SG-11C target with one matched deterministic binary actuator transfer, then evaluate a matched next episode before due rollback; target 101 drives an experiment custody-exposure actuator and target 102 drives an experiment one-step avoidance actuator",
   "runtime_component": "src/se/subject_vm/attribution_behavior.py",
   "smoke_component": "src/se/experiments/subject_vm_thought_event_sg11d_behavioral_rewrite.py",
@@ -56,15 +56,28 @@
     "plasticity_disabled": "same selected target as intact, no commit, identical pre/post behavior"
   },
   "authorization": {
-    "selected_credit_to_write_provenance": true,
+    "selected_credit_to_write_provenance": false,
     "temporary_write_to_experiment_behavior_readout": true,
-    "matched_next_episode_experiment_behavior_rewrite": true,
+    "matched_next_episode_experiment_behavior_rewrite": false,
     "ordinary_runtime_endogenous_custody_or_defense_behavior": false,
     "persistent_learning": false,
     "general_causal_reasoning": false,
     "planning": false,
-    "fitness_or_selection_claim": false
+    "fitness_or_selection_claim": false,
+    "experiment_actuator_transduction_smoke": true
   },
-  "next_boundary": "Before long-horizon persistence, build or qualify an ordinary-runtime endogenous custody/defense behavior owner that consumes the same subject-side control signal without experiment staging. Only then may repeated-episode persistence/generalization be interpreted as subject behavior rather than an experiment actuator readout.",
-  "decision_sha256": "d5439ded3afa114725c434bc51317a68ea5bebc0720d7d9855008f65da78bb65"
+  "next_boundary": "Do not build the ordinary-runtime multi-behavior owner yet. First repair historical eligibility/proposal provenance and requalify attribution under shortcut-resistant candidates; only then design >=5 real competing behavior exits.",
+  "validity_reassessment": {
+    "target_to_behavior_mapping_supplied_by_experiment": true,
+    "fixed_mapping": {
+      "101": "custody exposure choice",
+      "102": "one-step avoidance"
+    },
+    "experiment_actuator_performs_subject_side_control_translation": true,
+    "ordinary_runtime_action_selection_competes": false,
+    "behavior_candidate_count": 2,
+    "matched_separating_geometry_or_draw_is_fixture_tuned": true,
+    "interpretation": "demonstrates only that a temporary parameter difference can be transduced through two frozen experiment actuators into different world states"
+  },
+  "decision_sha256": "afe8de5bd336f76e32f67ffa6afd9a055e1bcb9f8f838ac4aa16f19aaf853b51"
 }

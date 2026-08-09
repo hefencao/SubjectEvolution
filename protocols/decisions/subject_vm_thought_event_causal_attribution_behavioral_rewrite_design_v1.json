@@ -1,17 +1,18 @@
 {
   "schema": "se-thought-event-causal-attribution-behavioral-rewrite-design-v1",
   "stage": "SG-11-design",
-  "status": "sg11d-experiment-behavior-rewrite-qualified-ordinary-runtime-owner-pending",
+  "status": "sg11-validity-review-blocked-historical-provenance-repair-first",
   "relationship_to_sg10": "post-SG-10 mechanistic extension; does not retroactively alter qualified SG-10 long-horizon evidence",
   "scientific_question": "Can a delayed objective consequence be causally assigned to different earlier ThoughtEvent/action loci and produce locus-specific later observable behavioral change?",
   "environment_requirement": "minimal custody/contest environment; environmental plurality is not a prerequisite",
   "required_prerequisites": [
     "ENV-E3 physical custody/exposure/contested-access substrate — BUILT",
-    "SG-11A bounded attribution episode ledger and physical double-dissociation smoke — BUILT",
-    "SG-11B repeated-panel historical credit selector with cut/shuffle/no-recall controls — BUILT",
-    "SG-11C exact selected-event→historical-eligibility→guarded-live-write provenance bridge — BUILT",
-    "SG-11D matched next-episode exact-write→experiment-actuator behavioral rewrite bridge — BUILT",
-    "registered objective consequence attachment without engine-defined scalar reward"
+    "SG-11A episode metadata substrate — BUILT; control fidelity only ledger-level for parent-shuffle/no-recall",
+    "SG-11B association selector mechanism — BUILT; historical-credit qualification REVOKED",
+    "SG-11C guarded-write mechanics — BUILT; historical target/proposal provenance NOT QUALIFIED",
+    "SG-11D experiment actuator transduction — BUILT; autonomous/matched behavior-learning qualification REVOKED",
+    "SG-11E0 five-candidate interface/permutation/cut mechanics — BUILT; realistic distractor attribution NOT QUALIFIED",
+    "SG-11R1 runtime-derived historical eligibility provenance — REQUIRED BEFORE RECONNECTING LIVE WRITE"
   ],
   "minimal_episode": [
     "subject physically carries an identity-preserving object",
@@ -40,8 +41,8 @@
     "next-episode change in defense/avoidance/action behavior",
     "object-loss and delayed objective consequence under matched replay"
   ],
-  "qualification_logic": "SG-11A-D qualify a narrow two-locus/two-actuator causal chain. SG-11E0 now demonstrates five parent-linked historical candidates with three non-causal distractors: exposure and defense worlds select the correct causal locus under candidate-order permutation and return none when that locus is cut. The underlying model has 32-dimensional ThoughtEvent tokens (up to four parents) and eight policy actions, so the remaining breadth limitation is experiment usage rather than the global ontology.",
-  "long_horizon_role": "Long-horizon persistence/generalization remains blocked. Before ordinary-runtime persistence, the endogenous behavior owner must face at least five competing behavior/action outputs while preserving SG-11E0 multi-locus attribution; do not expand the Action enum merely to satisfy a count.",
+  "qualification_logic": "SG-11R0 re-audit revokes the prior A-D narrow causal-chain and E0 multi-distractor qualification. The current fixtures can be solved through synthetic representation and experiment-helper mappings: B uses direct causal-state token encoding plus searched separating ticks; C maps event-ID parity to injected eligibility targets; D maps target IDs to two fixed experiment actuators; E0 has causal association 1.0 while every distractor is 0.0 and its helper-built DAG is not consumed by the selector. Existing modules remain useful mechanism smokes only.",
+  "long_horizon_role": "Blocked. Do not build long-horizon persistence/generalization or ordinary-runtime multi-behavior learning until provenance and shortcut-resistant attribution are requalified.",
   "claims_not_authorized": [
     "general causal reasoning",
     "human-like blame",
@@ -52,7 +53,10 @@
     "natural selection"
   ],
   "prerequisites": [
-    "SG-11E0 five-locus multi-distractor attribution + global action-breadth audit — BUILT"
+    "SG-11R0 scientific validity review — COMPLETE; prior SG-11C/D/E0 qualification downgraded",
+    "SG-11R1 runtime-derived historical eligibility provenance — NEXT"
   ],
-  "decision_sha256": "33bb64279880608e712e67bfb5c65bfbf93026e1b0167d40fe4d15400764c7eb"
+  "candidate_space_task_difficulty_shortcut_audit_required": true,
+  "next_required_prerequisite": "SG-11R1: capture real pre-activation SubjectVM eligibility target candidates from runtime activation history, prove event-ID recoding and node-slot permutation robustness, and prove prior-eligibility cut yields no target/fallback. Historical proposal provenance remains a separate requirement before SG-11C can be requalified.",
+  "decision_sha256": "2a1baa1361b06d0a09c30b155975269b54ef91dae0409ebcb011286d5c059847"
 }

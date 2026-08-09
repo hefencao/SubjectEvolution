@@ -2,8 +2,8 @@
 版本：**0.193.0**
 ## 当前迭代身份
 - 当前 main 版本：**`0.193.0`**
-- **SG-11A～D**：已完成 episode→historical credit→exact guarded live-write→rollback 前 matched next-episode experiment-actuator behavior bridge；该链仍只有 2 historical loci / 2 actuators，因此只授权窄机制结论，不授权一般归因或一般 action learner。
-- **SG-11E0**：底层审计确认 ThoughtEvent 为 32 维连续 token、最多 4 parent，policy 有 8 类 Action；新五候选 panel（2 causal + 3 parent-linked distractor）在 exposure/defense 世界均选对 causal locus，候选顺序置换不变，切掉 causal locus 后返回 none。下一步 ordinary-runtime behavior owner 至少需 5 个竞争行为出口；不为凑数量扩 Action 枚举。
+- **SG-11R0 重新审查**：A/B/C/D/E0 的既有“窄归因→写→行为”资格结论已降级。B 的因果变量被直接编码且用 searched separating tick 构造完美双解离；C 由 event-ID 奇偶映射 101/102 并人工注入 eligibility/proposal；D 由 target ID 固定映射两个 experiment actuator；E0 虽有 5 candidate/permutation/cut，但 causal score=1、三 distractor=0 且 DAG 不参与 selector。现仅保留各机制 smoke。
+- **下一前置 SG-11R1**：先证明 historical target 来自真实 `SubjectVMRuntime.activate()` 的 pre-activation eligibility candidate；event-ID 改码与 node-slot permutation 不得改变 stable target，切断前序 eligibility 必须得到 no-target 且无 fallback。完成后仍需单独补 historical proposal provenance 与 shortcut-resistant attribution，之后才允许设计 ≥5 个 ordinary-runtime competing behavior exits。
 - 当前边界：**C8d 原 panel 与独立复制均确认 transport-mediated founder-lineage demographic response；C8e 的 8/8 source 操纵/健康有效，但预注册 equal-weight communication-capacity 方向性门仅 final 4/8、repeated 4/8，为正式 `DONE-NOT-QUALIFIED`。因此不授权 `natural selection favored communication`、general fitness、de-novo communication 或 language，也不得按 C8e 结果挑轴/方向/阈值/seed/horizon。communication selection 链停止，返回独立主体/环境机制建设。**
 ## 类型化任务进度树
 ```text
@@ -60,7 +60,7 @@ SubjectEvolution
 │   ├── [DONE-NOT-QUALIFIED] 128-founder 1920面板；机制门通过但共同support最低6<8
 │   ├── [DONE-SCALE] paired 256-founder / 16×16规模修复；support最低12，仅资格化底物
 │   ├── [DONE-REPLICATED] 新seed `14301～14306` 256-founder独立复现；support最低12，四block与因果有效性全部通过
-│   ├── [DONE-PREREQUISITE] SG-11A/B/C delayed attribution chain：episode+双解离 → historical locus selection → exact selected-event guarded-live-write provenance；behavior rewrite 未资格
+│   ├── [DOWNGRADED→PREREQUISITE] SG-11R0：A～E0 科学效度复审撤销 historical-credit / target-provenance / autonomous behavior qualification；R1 先修真实 runtime historical eligibility provenance
 │   ├── [DONE-PREREQUISITE] COMM-C1～C3：neutral receiver seam、legacy adapter、role-neutral Subject Graph sender projection与content-independent cost
 │   ├── [DONE] COMM-C4/C4b：generic shuffle未资格；balanced-opposite版完整因果通信链资格
 │   ├── [DONE-REPLICATED] COMM-C5/C5R固定instrument生态桥；原panel support最低12，独立`15201～15206` support最低11，72/72均有效

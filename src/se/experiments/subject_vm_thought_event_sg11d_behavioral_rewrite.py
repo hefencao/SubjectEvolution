@@ -257,7 +257,7 @@ def run_smoke(*, output: Path) -> dict[str, Any]:
         "ordinary_runtime_behavior_owner": False,
         "persistent_learning_authorized": False,
         "general_causal_reasoning_authorized": False,
-        "claim_boundary": "temporary exact-write to matched next-episode experiment-actuator behavior bridge only; no ordinary-runtime endogenous behavior or persistence qualification",
+        "claim_boundary": "experiment-actuator transduction smoke only; target provenance and ordinary-runtime behavior learning are not qualified",
     }
     (output / "sg11d_smoke_report.json").write_text(json.dumps(report, ensure_ascii=False, indent=2) + "\n")
     return report

@@ -293,9 +293,10 @@ def run_smoke(*, output: Path) -> dict[str, Any]:
         "bridge": live_write_bridge_audit(),
         "worlds": worlds,
         "credit_selection_executed": True,
-        "live_write_provenance_executed": True,
+        "guarded_write_mechanism_executed": True,
+        "historical_target_provenance_qualified": False,
         "behavioral_rewrite_executed": False,
-        "claim_boundary": "selected-event to exact guarded-write provenance only; no next-episode behavior/learning qualification",
+        "claim_boundary": "mechanism smoke only: helper-supplied target reaches existing guarded write; historical eligibility/proposal provenance is not qualified",
     }
     (output / "sg11c_smoke_report.json").write_text(json.dumps(report, ensure_ascii=False, indent=2) + "\n")
     return report

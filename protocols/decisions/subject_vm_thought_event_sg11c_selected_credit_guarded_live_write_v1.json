@@ -1,20 +1,21 @@
 {
   "schema": "se-subject-vm-thought-event-sg11c-selected-credit-guarded-live-write-decision-v1",
   "stage": "SG-11C",
-  "status": "write-provenance-qualified-behavioral-rewrite-pending",
-  "relationship_to_sg11b": "consumes only qualified SG-11B selected historical event IDs and immutable SG-11A control/plasticity state; does not change SG-11B selector scores or locus choice",
+  "status": "guarded-write-mechanism-built-historical-target-provenance-not-qualified",
+  "relationship_to_sg11b": "mechanically consumes SG-11B selection, but SG-11R0 found that the smoke invents target provenance outside ordinary runtime history",
   "scope": "bind panel-selected historical ThoughtEvent IDs to exact pre-activation local eligibility targets, require selected-event target consensus, then reuse existing Stage 3C-2/3/4 update-safety, shadow-CAS and rollback-window guarded live-write; no next-episode behavior qualification",
   "runtime_component": "src/se/subject_vm/attribution_live_write.py",
   "smoke_component": "src/se/experiments/subject_vm_thought_event_sg11c_guarded_live_write.py",
   "bridge_schema": "se-subject-vm-attribution-live-write-binding-sg11c-v1",
   "historical_target_contract": {
-    "capture_path": "SubjectVMStorage local eligibility -> snapshot_pre_activation_target_candidates -> immutable event-linked historical target snapshot",
+    "capture_path": "claimed path invalidated for this smoke: _historical_targets resets eligibility, chooses slot from event_id parity, then calls snapshot_pre_activation_target_candidates",
     "selected_event_target_consensus_required": true,
     "consensus_fields": "row/family/target kind/index/stable target id + float32 eligibility value + eligibility age + graph-produced family proposal",
     "arbitrary_representative_target_selection": false,
     "representative_event_id_use": "transaction provenance only after all selected events reach exact target consensus",
     "stable_object_id_input": false,
-    "social_ownership_world_truth": false
+    "social_ownership_world_truth": false,
+    "family_proposal_source": "experiment helper constant 1.0; not demonstrated as a graph-produced historical proposal"
   },
   "write_safety_contract": {
     "new_graph_update_primitive": false,
@@ -61,14 +62,24 @@
     "compare_and_swap": "post-preparation target mutation is rejected by existing Stage 3C-4 compare-and-swap"
   },
   "authorization": {
-    "historical_credit_selection": true,
-    "selected_event_to_historical_target_binding": true,
-    "guarded_live_write_provenance": true,
+    "historical_credit_selection": false,
+    "selected_event_to_historical_target_binding": false,
+    "guarded_live_write_provenance": false,
     "next_episode_behavioral_rewrite": false,
     "learning": false,
     "planning": false,
-    "general_causal_reasoning": false
+    "general_causal_reasoning": false,
+    "guarded_live_write_mechanism_given_supplied_target": true
   },
-  "next_boundary": "SG-11D may construct matched next-episode readouts and ask whether exposure-causal credit produces custody/exposure behavior change while defense-causal credit produces defense/avoidance/action change. It must preserve SG-11B selection and SG-11C exact-write provenance controls rather than infer attribution correctness from behavior alone.",
-  "decision_sha256": "438195a8d3b62ad42a80e4e6a9bf15987d9eb6641e2ae20024301ff3a5783555"
+  "next_boundary": "SG-11R1 must first capture pre-activation target candidates emitted by real SubjectVMRuntime.activate history with no event-ID/slot helper mapping, prove recoding/permutation robustness and no-candidate-on-cut, and still must not claim full SG-11C until historical proposal provenance is also bound.",
+  "validity_reassessment": {
+    "event_id_to_target_helper_leakage": "odd event ID -> node 101; even event ID -> node 102",
+    "historical_eligibility_from_runtime_activation": false,
+    "eligibility_injected_by_experiment_helper": true,
+    "eligibility_fixture_value": 0.5,
+    "eligibility_fixture_age": 2,
+    "family_proposal_from_historical_subject_vm": false,
+    "safe_write_primitives_still_mechanically_exercised": true
+  },
+  "decision_sha256": "827b3097c1ee0c802455f62a11b69e46bff5fcbaac336977e7b5ad2383e21c34"
 }

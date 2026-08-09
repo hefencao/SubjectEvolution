@@ -1,8 +1,8 @@
 {
   "schema": "se-subject-vm-thought-event-sg11b-historical-credit-selector-decision-v1",
   "stage": "SG-11B",
-  "status": "selector-built-live-write-pending",
-  "relationship_to_sg11a": "consumes only SG-11A parent-linked early/late candidate episode records plus their immutable ThoughtEvent tokens; does not mutate SG-11A ledger semantics",
+  "status": "selector-mechanism-built-historical-credit-qualification-revoked",
+  "relationship_to_sg11a": "consumes SG-11A experiment records and helper-built ThoughtEvent tokens; reassessment found the panel too synthetic/easy to qualify historical causal credit",
   "scope": "select an early/late historical credit locus across repeated matched episodes using sign-symmetric scale-normalized token↔objective-consequence association; reject insufficient or ambiguous evidence; no parameter write or behavioral rewrite",
   "runtime_component": "src/se/subject_vm/attribution_credit.py",
   "smoke_component": "src/se/experiments/subject_vm_thought_event_sg11b_historical_credit.py",
@@ -58,14 +58,28 @@
     "plasticity_disabled": "same locus as intact in each world, with plasticity_enabled=false"
   },
   "authorization": {
-    "historical_credit_selection": true,
-    "credit_scope": "audit-only locus selection",
+    "historical_credit_selection": false,
+    "credit_scope": "mechanism-only association selector; historical causal-credit qualification revoked by SG-11R0 review",
     "live_write": false,
     "behavioral_rewrite": false,
     "learning": false,
     "planning": false,
-    "general_causal_reasoning": false
+    "general_causal_reasoning": false,
+    "synthetic_panel_selector_mechanism": true
   },
-  "next_boundary": "SG-11C may bind SG-11B selected event IDs to the already-existing guarded live-write chain under plasticity-enabled conditions, but must first prove exact target/write provenance and preserve plasticity-disabled as selection-matched no-write control; next-episode behavioral rewrite remains a later SG-11D question.",
-  "decision_sha256": "c726d4ac286ab345503c9f78567d076d5336c5a981018702374ff150bd5ab0de"
+  "next_boundary": "Do not feed SG-11B into autonomous-learning claims. A future attribution qualification needs harder, representation-robust candidates and real intervention fidelity after historical eligibility provenance is repaired.",
+  "validity_reassessment": {
+    "task_difficulty": "causal token coordinate is a direct +/-1 encoding of the manipulated world variable and the matched outcome is perfectly separated by selected RNG ticks",
+    "shortcut_channels": [
+      "helper-built token coordinates",
+      "deterministically searched separating ticks",
+      "binary redundant consequence coordinates",
+      "ledger-level rather than DAG/recall controls"
+    ],
+    "candidate_space": "two loci in SG-11B",
+    "alternative_explanation": "a simple scale-normalized panel classifier can solve the synthetic binary task without demonstrating subject-side causal attribution",
+    "selector_reads_parent_dag": false,
+    "selector_reads_candidate_order_or_nominal_label": false
+  },
+  "decision_sha256": "18f84561f8dbcc317f089a4c8ba8d4f52009b4c69f70279c6d3d490906fc8a42"
 }

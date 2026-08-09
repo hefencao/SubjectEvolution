@@ -1,0 +1,78 @@
+{
+  "schema": "se-subject-vm-thought-event-sg11r0-scientific-validity-review-decision-v1",
+  "stage": "SG-11R0",
+  "status": "review-complete-prior-qualification-downgraded-provenance-repair-required",
+  "scope": "fresh validity review of SG-11A through SG-11E0 against candidate breadth, task difficulty, shortcut channels, helper leakage, representation leakage, causal intervention fidelity and behavior-owner autonomy",
+  "hypothesis": "The existing SG-11 chain demonstrates subject-side historical causal attribution that can safely drive later behavior rather than a synthetic classifier plus experiment-supplied target/actuator mappings.",
+  "result": "not supported by current evidence",
+  "alternative_explanations": [
+    "simple classification of directly encoded causal-state coordinates",
+    "deterministic episode construction that searches for separating RNG draws",
+    "event-ID parity supplies the historical target identity in SG-11C",
+    "fixed target-ID to experiment-actuator mapping supplies behavior semantics in SG-11D",
+    "perfectly orthogonal distractors make SG-11E0 much easier than realistic attribution"
+  ],
+  "shortcut_channels": {
+    "locus_position": "selector itself is not positional, but A/B fixtures retain nominal early/late structure",
+    "candidate_order": "E0 permutation rules out direct ordering dependence for that fixture only",
+    "nominal_labels": "selector API does not consume label strings; helper construction still embeds locus-specific variables",
+    "consequence_encoding": "binary access outcome is redundantly represented as [allowed, not_allowed]",
+    "episode_construction": "separating ticks are searched rather than independently sampled/frozen before observing separability",
+    "token_format": "candidate-specific coordinates and direct +/-1 manipulated-state encoding remain",
+    "event_identity": "SG-11C event_id parity directly determines target slot",
+    "target_identity": "SG-11D target IDs directly determine actuator type"
+  },
+  "candidate_space_breadth": {
+    "sg11a_b_historical_candidates": 2,
+    "sg11e0_historical_candidates": 5,
+    "sg11d_behavior_actuators": 2,
+    "global_action_enum_count": 8,
+    "breadth_symmetric": false,
+    "global_action_enum_is_behavior_evidence": false
+  },
+  "distractor_realism": {
+    "sg11e0_non_empty": true,
+    "parent_linked_in_arena": true,
+    "causal_score": 1.0,
+    "distractor_scores": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "sufficiently_similar": false
+  },
+  "negative_controls": {
+    "candidate_permutation": "passes in E0 but insufficient against representation shortcuts",
+    "causal_candidate_cut": "returns none in E0",
+    "true_parent_dag_shuffle": "not implemented by SG-11A ledger control",
+    "true_zero_content_no_recall": "not implemented by SG-11A ledger control",
+    "plasticity_disabled": "valid no-write safety control, but does not repair attribution provenance"
+  },
+  "causal_interventions": {
+    "physical_double_dissociation_exists": true,
+    "independent_task_sampling": false,
+    "historical_eligibility_cut_from_real_runtime_history": false
+  },
+  "sg11c_provenance_finding": {
+    "runtime_historical_eligibility": false,
+    "helper_injected_eligibility": true,
+    "event_id_parity_target_mapping": true,
+    "helper_family_proposal": 1.0
+  },
+  "sg11d_owner_finding": {
+    "ordinary_runtime_owner": false,
+    "real_competing_exits": 2,
+    "experiment_helper_translates_target_to_behavior": true
+  },
+  "required_next_step": "SG-11R1 runtime-derived historical eligibility provenance before any ordinary-runtime multi-behavior owner",
+  "what_result_does_not_authorize": [
+    "historical causal attribution",
+    "selected-event historical target provenance",
+    "autonomous learning",
+    "ordinary-runtime behavior learning",
+    "general causal reasoning",
+    "planning",
+    "persistent learning"
+  ],
+  "decision_sha256": "66f3fde9543fb8a328b8de31cf5e86dbb63b11cee0f060b836efd0d976996d17"
+}
