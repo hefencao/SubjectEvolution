@@ -574,7 +574,7 @@ class SimulationReportingMixin:
                 if self.cfg.functional_modules.enabled else 0
             ),
             "functional_modules_gene_count": (
-                ParametricPolicy.genome_size_for_config(self.cfg)
+                ParametricPolicy.physiology_gene_start(self.cfg)
                 - ParametricPolicy.functional_module_gene_start(self.cfg)
                 if self.cfg.functional_modules.enabled else 0
             ),
@@ -756,6 +756,10 @@ class SimulationReportingMixin:
             manifest["environment_subject_object_interaction"] = (
                 self.subject_object_interaction_system.audit_payload()
             )
+        if self.subject_object_intent_system.enabled:
+            manifest["subject_object_intent_owner"] = (
+                self.subject_object_intent_system.audit_payload()
+            )
         (self.output_dir / "run_manifest.json").write_text(
             json.dumps(manifest, ensure_ascii=False, indent=2), encoding="utf-8"
         )
@@ -807,11 +811,10 @@ class SimulationReportingMixin:
             )
         if (
             self.subject_object_interaction_system.enabled
-            and self.subject_object_interaction_system.settlements > 0
+            and self.subject_object_interaction_system.explicit_staging_settlements > 0
         ):
             violations.append(
-                "ENV-E2 subject/object interactions were submitted through the explicit staging API; "
-                "no policy/Subject Graph interaction owner is qualified yet"
+                "ENV-E2 subject/object interactions were submitted through the explicit staging API"
             )
         valid = not violations
         return {
@@ -1056,12 +1059,8 @@ class SimulationReportingMixin:
                 "action_preferences_hardcoded": False,
                 "strategy_gene_count": ParametricPolicy.STRATEGY_GENES,
                 "knowledge_preference_gene_count": (
-                    (
-                        ParametricPolicy.KNOWLEDGE_OUTCOME_PREFERENCE_GENES
-                        + 1
-                        + ParametricPolicy.genome_size_for_config(self.cfg)
-                        - ParametricPolicy.LATENT_ROUTER_START
-                    )
+                    ParametricPolicy.core_genome_size_for_config(self.cfg)
+                    - ParametricPolicy.BASE_GENOME_SIZE
                     if self.cfg.knowledge.latent_policy_enabled
                     else (
                         ParametricPolicy.KNOWLEDGE_OUTCOME_PREFERENCE_GENES + 1
@@ -1111,13 +1110,30 @@ class SimulationReportingMixin:
                         else [7]
                     ),
                 },
+                "subject_object_intent_gene_semantics": (
+                    {
+                        "schema": self.cfg.policy.subject_object_intent_schema,
+                        "gene_start": ParametricPolicy.subject_object_intent_gene_start(self.cfg),
+                        "gene_stop": ParametricPolicy.genome_size_for_config(self.cfg),
+                        "gene_count": ParametricPolicy.SUBJECT_OBJECT_INTENT_GENES,
+                        "parameter_origin": "inherited genome",
+                        "mutation_owner": "policy per-gene inherited mutation",
+                        "environment_observation_input": True,
+                        "subject_graph_input": False,
+                        "raw_object_material_input": False,
+                        "stable_object_id_subject_visible": False,
+                        "reward_or_utility_input": False,
+                    }
+                    if ParametricPolicy.subject_object_intent_enabled(self.cfg)
+                    else None
+                ),
                 "knowledge_preference_gene_semantics": (
                     {
                         "knowledge_use_strength_index": (
                             ParametricPolicy.KNOWLEDGE_USE_STRENGTH_INDEX
                         ),
                         "latent_router_gene_start": ParametricPolicy.LATENT_ROUTER_START,
-                        "latent_router_gene_stop": ParametricPolicy.genome_size_for_config(self.cfg),
+                        "latent_router_gene_stop": ParametricPolicy.core_genome_size_for_config(self.cfg),
                         "latent_router_schema": self.cfg.knowledge.latent_router_schema,
                         "latent_router_linear_shadow": (
                             self.cfg.knowledge.latent_router_schema

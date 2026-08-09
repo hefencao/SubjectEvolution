@@ -47,6 +47,15 @@ def _nested_tuple(value: Any) -> Any:
 
 def strip_inactive_signal_target_selection(payload: dict[str, Any]) -> dict[str, Any]:
     """Remove the exact inert legacy receiver-target selector extension."""
+    policy = payload.get("policy", {})
+    if (
+        isinstance(policy, dict)
+        and policy.get("subject_object_intent_schema", "disabled") == "disabled"
+        and float(policy.get("subject_object_intent_max_request_amount", 0.0)) == 0.0
+    ):
+        policy.pop("subject_object_intent_schema", None)
+        policy.pop("subject_object_intent_max_request_amount", None)
+
     information = payload.get("information", {})
     if (
         isinstance(information, dict)
@@ -515,6 +524,15 @@ def strip_inactive_extensions(payload: dict[str, Any]) -> dict[str, Any]:
             "resource_share_reserve_fraction",
         ):
             social.pop(key, None)
+
+    policy = result.get("policy", {})
+    if (
+        isinstance(policy, dict)
+        and policy.get("subject_object_intent_schema", "disabled") == "disabled"
+        and float(policy.get("subject_object_intent_max_request_amount", 0.0)) == 0.0
+    ):
+        policy.pop("subject_object_intent_schema", None)
+        policy.pop("subject_object_intent_max_request_amount", None)
 
     strip_disabled_subject_vm_section(result)
     return result

@@ -124,6 +124,19 @@ class ParametricPolicy:
     STRATEGY_STOP = STRATEGY_START + STRATEGY_GENES
     BASE_GENOME_SIZE = STRATEGY_STOP
     KNOWLEDGE_OUTCOME_PREFERENCE_GENES = OUTCOME_WIDTH
+    # Appended after physiology so all archived offsets stay stable when disabled.
+    SUBJECT_OBJECT_INTENT_KIND_FEATURES = 5
+    SUBJECT_OBJECT_INTENT_KIND_COUNT = 4
+    SUBJECT_OBJECT_INTENT_SLOT_FEATURES = 8
+    SUBJECT_OBJECT_INTENT_CHANNEL_FEATURES = 6
+    SUBJECT_OBJECT_INTENT_CHANNELS = 4
+    SUBJECT_OBJECT_INTENT_AMOUNT_FEATURES = 3
+    SUBJECT_OBJECT_INTENT_GENES = (
+        SUBJECT_OBJECT_INTENT_KIND_FEATURES * SUBJECT_OBJECT_INTENT_KIND_COUNT
+        + SUBJECT_OBJECT_INTENT_SLOT_FEATURES
+        + SUBJECT_OBJECT_INTENT_CHANNEL_FEATURES * SUBJECT_OBJECT_INTENT_CHANNELS
+        + SUBJECT_OBJECT_INTENT_AMOUNT_FEATURES
+    )
     KNOWLEDGE_PREFERENCE_START = BASE_GENOME_SIZE
     KNOWLEDGE_PREFERENCE_STOP = KNOWLEDGE_PREFERENCE_START + KNOWLEDGE_OUTCOME_PREFERENCE_GENES
     KNOWLEDGE_USE_STRENGTH_INDEX = KNOWLEDGE_PREFERENCE_STOP
@@ -210,13 +223,22 @@ class ParametricPolicy:
         return cls.functional_module_gene_start(cfg) + functional_module_gene_count(cfg)
 
     @classmethod
-    def genome_size_for_config(cls, cfg: SimulationConfig) -> int:
+    def subject_object_intent_gene_start(cls, cfg: SimulationConfig) -> int:
         return (
             cls.core_genome_size_for_config(cfg)
             + capacity_gene_count(cfg)
             + functional_module_gene_count(cfg)
             + physiology_gene_count(cfg)
         )
+
+    @classmethod
+    def subject_object_intent_enabled(cls, cfg: SimulationConfig) -> bool:
+        return cfg.policy.subject_object_intent_schema == "inherited-linear-local-object-intent-v1"
+
+    @classmethod
+    def genome_size_for_config(cls, cfg: SimulationConfig) -> int:
+        base = cls.subject_object_intent_gene_start(cfg)
+        return base + (cls.SUBJECT_OBJECT_INTENT_GENES if cls.subject_object_intent_enabled(cfg) else 0)
 
     @classmethod
     def outcome_preferences_from_genotype(cls, genotype: Any) -> Any:

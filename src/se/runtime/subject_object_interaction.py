@@ -88,6 +88,8 @@ class SubjectObjectInteractionSystem:
     material_subject_to_object: np.ndarray
     energy_cost_total: float
     conservation_roundoff_total: float
+    explicit_staging_settlements: int
+    endogenous_subject_settlements: int
     rejected_by_reason: np.ndarray
 
     @classmethod
@@ -110,6 +112,8 @@ class SubjectObjectInteractionSystem:
             material_subject_to_object=np.zeros(4, dtype=np.float64),
             energy_cost_total=0.0,
             conservation_roundoff_total=0.0,
+            explicit_staging_settlements=0,
+            endogenous_subject_settlements=0,
             rejected_by_reason=np.zeros(len(SubjectObjectInteractionFailure), dtype=np.int64),
         )
 
@@ -137,6 +141,8 @@ class SubjectObjectInteractionSystem:
             "material_subject_to_object": self.material_subject_to_object.copy(),
             "energy_cost_total": float(self.energy_cost_total),
             "conservation_roundoff_total": float(self.conservation_roundoff_total),
+            "explicit_staging_settlements": int(self.explicit_staging_settlements),
+            "endogenous_subject_settlements": int(self.endogenous_subject_settlements),
             "rejected_by_reason": self.rejected_by_reason.copy(),
         }
 
@@ -162,6 +168,8 @@ class SubjectObjectInteractionSystem:
             ).copy(),
             energy_cost_total=float(payload.get("energy_cost_total", 0.0)),
             conservation_roundoff_total=float(payload.get("conservation_roundoff_total", 0.0)),
+            explicit_staging_settlements=int(payload.get("explicit_staging_settlements", 0)),
+            endogenous_subject_settlements=int(payload.get("endogenous_subject_settlements", 0)),
             rejected_by_reason=np.asarray(
                 payload.get(
                     "rejected_by_reason",
@@ -196,6 +204,8 @@ class SubjectObjectInteractionSystem:
             "material_subject_to_object": self.material_subject_to_object.tolist(),
             "energy_cost_total": float(self.energy_cost_total),
             "conservation_roundoff_total": float(self.conservation_roundoff_total),
+            "explicit_staging_settlements": int(self.explicit_staging_settlements),
+            "endogenous_subject_settlements": int(self.endogenous_subject_settlements),
             "rejected_by_reason": {
                 reason.name.lower(): int(self.rejected_by_reason[int(reason)])
                 for reason in SubjectObjectInteractionFailure
@@ -279,6 +289,7 @@ def settle_subject_object_interactions(
     intents: SubjectObjectInteractionIntentBatch,
     subject_store_room: np.ndarray,
     tick: int,
+    origin: str = "explicit-staging",
 ) -> SubjectObjectInteractionResolutionBatch:
     n = intents.size
     success = np.zeros(n, dtype=bool)
@@ -453,6 +464,12 @@ def settle_subject_object_interactions(
     roundoff = (after_total - before_total) - requested_net
 
     system.settlements += 1
+    if origin == "explicit-staging":
+        system.explicit_staging_settlements += 1
+    elif origin == "subject-intent-owner":
+        system.endogenous_subject_settlements += 1
+    else:
+        raise ValueError(f"unknown subject-object interaction origin: {origin}")
     system.contact_attempts += int(np.count_nonzero(contacts))
     system.contact_successes += int(np.count_nonzero(success & contacts))
     system.transfer_attempts += int(np.count_nonzero(transfers))

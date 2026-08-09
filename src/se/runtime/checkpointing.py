@@ -47,6 +47,7 @@ from se.env.object_processes import EnvironmentObjectProcessSystem
 from se.env.object_process_opportunity import EnvironmentObjectProcessOpportunitySystem
 from se.env.object_observation import EnvironmentObjectObservationSystem
 from .subject_object_interaction import SubjectObjectInteractionSystem
+from ..subjects.object_interaction_intent import SubjectObjectIntentSystem
 from se.evolution.progress import (
     BENEFIT_FLOW_COUNT,
     BenefitFlowKind,
@@ -168,6 +169,7 @@ class SimulationCheckpointMixin:
             "information": copy.deepcopy(self.information),
             "signal_scheduler": copy.deepcopy(self.signal_scheduler),
             "subject_object_interaction_system": self.subject_object_interaction_system.snapshot_state(),
+            "subject_object_intent_system": self.subject_object_intent_system.snapshot_state(),
             "spatial": {
                 "grid_x": int(self.spatial.grid_x),
                 "grid_y": int(self.spatial.grid_y),
@@ -560,6 +562,19 @@ class SimulationCheckpointMixin:
                 != configured_interaction.carry_movement_burden_enabled
             ):
                 raise ValueError("checkpoint ENV-E2 subject/object interaction contract drift")
+        intent_state = state.get("subject_object_intent_system")
+        if intent_state is None:
+            if ParametricPolicy.subject_object_intent_enabled(self.cfg):
+                raise ValueError("checkpoint predates enabled subject/object intent owner state")
+            self.subject_object_intent_system = SubjectObjectIntentSystem.from_config(self.cfg)
+        else:
+            self.subject_object_intent_system = SubjectObjectIntentSystem.restore_state(intent_state)
+            configured_intent = SubjectObjectIntentSystem.from_config(self.cfg)
+            if (
+                self.subject_object_intent_system.schema != configured_intent.schema
+                or abs(self.subject_object_intent_system.max_request_amount - configured_intent.max_request_amount) > 1e-12
+            ):
+                raise ValueError("checkpoint subject/object intent owner contract drift")
         if not all(
             hasattr(self.environment, name)
             for name in ("oxygen", "terrain", "wear", "signal_openness")
@@ -1107,6 +1122,7 @@ class SimulationCheckpointMixin:
         branch.entities = copy.deepcopy(self.entities)
         branch.environment = copy.deepcopy(self.environment)
         branch.subject_object_interaction_system = self.subject_object_interaction_system.clone()
+        branch.subject_object_intent_system = self.subject_object_intent_system.clone()
         branch.information = copy.deepcopy(self.information)
         branch.signal_scheduler = copy.deepcopy(self.signal_scheduler)
         branch.spatial = copy.deepcopy(self.spatial)

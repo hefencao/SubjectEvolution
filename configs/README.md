@@ -47,3 +47,6 @@ ENV-E1 world-only 最小物质闭环机制配置：三个 sparse objects、五�
 ### `mvp_short_spatial_niche_composition_v1.json`
 
 ENV-F world-only 时空生态机会机制配置：在 ENV-E1 强连通 material cycle 上叠加 `abiotic-process-window-gates-v1`，按 source/transfer-target object cell 采样 composable terrain/hazard，令既有 process 在不同 tick/位置具有不同物理可用窗口。Gate 不创建或销毁 material，不读取 subject/population/alive/outcome，也不构成 ecological niche differentiation 或 environmental plurality 的正式资格。
+### `mvp_short_subject_object_endogenous_intent_v1.json`
+
+SUBJ-OI1 主体侧低语义对象交互 intent owner 机制配置：在 ENV-D observation + ENV-E2 resolver 上启用 append-only inherited linear router，产生 `NONE / CONTACT / TRANSFER / DEPOSIT` intent；stable object ID、raw object material、reward/utility、lineage/group/population/outcome 均不是输入，Subject Graph consumer 仍关闭。代表 run 只用于机制/provenance/checkpoint 验证，不构成 object-use、planning、learning、fitness 或 selection 资格。

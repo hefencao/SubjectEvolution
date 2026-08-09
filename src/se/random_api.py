@@ -34,6 +34,7 @@ class Stream(IntEnum):
     KNOWLEDGE_TRANSFER = 92
     KNOWLEDGE_DAMAGE = 93
     KNOWLEDGE_CHANNEL = 94
+    SUBJECT_OBJECT_INTENT = 95
 
 
 @dataclass(frozen=True)

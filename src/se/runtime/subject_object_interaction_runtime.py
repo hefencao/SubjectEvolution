@@ -16,15 +16,15 @@ class SubjectObjectInteractionMixin:
     def settle_subject_object_interactions(
         self, intents: SubjectObjectInteractionIntentBatch
     ) -> SubjectObjectInteractionResolutionBatch:
-        """Synchronously settle explicit low-semantic subject/object intents.
+        """Settle explicit staging intents; this remains an intervention boundary."""
+        return self._settle_subject_object_interactions(
+            intents, origin="explicit-staging", sync_gpu=True
+        )
 
-        ENV-E2 intentionally leaves intent production outside policy and Subject
-        Graph ownership.  Callers must submit explicit intents against the current
-        host-authoritative state.  Material carried by a subject is represented by
-        the existing ``EntityState.resource_store`` and is therefore already seen
-        by the general movement load-burden mechanism on subsequent ticks.
-        """
-        if self.gpu_runtime is not None:
+    def _settle_subject_object_interactions(
+        self, intents: SubjectObjectInteractionIntentBatch, *, origin: str, sync_gpu: bool = False
+    ) -> SubjectObjectInteractionResolutionBatch:
+        if sync_gpu and self.gpu_runtime is not None:
             self.sync_host_semantic_state()
         system = self.subject_object_interaction_system
         if not system.enabled:
@@ -36,6 +36,7 @@ class SubjectObjectInteractionMixin:
                 intents=intents,
                 subject_store_room=np.zeros((self.entities.alive.size, 4), dtype=np.float64),
                 tick=self.tick,
+                origin=origin,
             )
         if not hasattr(self.entities, "resource_store"):
             raise RuntimeError("ENV-E2 requires subject raw resource_store state")
@@ -56,8 +57,9 @@ class SubjectObjectInteractionMixin:
             intents=intents,
             subject_store_room=room,
             tick=self.tick,
+            origin=origin,
         )
-        if self.gpu_runtime is not None:
+        if sync_gpu and self.gpu_runtime is not None:
             self.entity_device_version += 1
             self.gpu_runtime.sync_entity_from_host(
                 self.entities, self.social, self.entity_device_version

@@ -1,6 +1,6 @@
 # 多元环境对象、过程与观测边界
 
-版本：ENV-A～F 与 ENV-E2 interaction seam 已实现
+版本：ENV-A～F、ENV-E2 interaction seam 与 SUBJ-OI1 endogenous intent owner 已实现
 
 ## 1. 目的
 
@@ -352,10 +352,22 @@ ENV-E1 明确 `world_only=true`：不读取 entity、lineage、group、alive、p
 - `deposit`：`EntityState.resource_store` → object material；
 - material movement 另支付冻结的 `energy_cost_per_material_unit`，不添加 reward/utility；
 - 同一 object stock、同一 subject store room/stock 与同一 subject energy budget 的竞争请求都从不可变 pre-state 同步读取，并按需求比例缩放，因此 intent/list 顺序不是世界语义；
-- normal `Simulation.run()` 没有隐藏 intent producer；policy 与 Subject Graph consumer 均为 false。显式 staging API 若实际提交 interaction，会在 `scientific_validity()` 中标记 provenance violation，直到后续主体侧 intent owner 被单独实现并资格化；
+- ENV-E2 resolver 本身不拥有意图来源；显式 staging API 若实际提交 interaction，会在 `scientific_validity()` 中标记 provenance violation。SUBJ-OI1 已另行提供主体侧 endogenous owner，但仍不属于 Subject Graph mediation；
 - checkpoint/clone 保存 interaction accounting；启用 ENV-E2 时若 checkpoint 缺该历史则硬失败，不从当前配置伪造历史。
 
 ENV-E2 不承诺主体已经“学会拿取/搬运/存放物品”。它只冻结主体进入 object/material circulation 所需的低语义物理 seam。主体不同生命周期/能力阶段的参与强度仍只保留为 future tip；等 endogenous interaction 真正存在并出现阶段依赖扰动时再处理，不预设补偿机制。
+
+### SUBJ-OI1 — Inherited Subject/Object Intent Owner — DONE-SUBSTRATE
+
+已实现 opt-in `inherited-linear-local-object-intent-v1`，所有权归 `[EVOLVE-SUBJECT]` 而非环境。它不扩 legacy `Action`，而用独立 append-only 55-gene block 产生 `NONE / CONTACT / TRANSFER / DEPOSIT` 四类低语义 ENV-E2 intent。旧 ENV-E2 在 owner disabled 时继续保持 704-gene width 与冻结 config identity；启用后 owner 位于 `704..759`。
+
+输入只包括 ENV-D encoded object carrier、相对位置/距离以及主体自身 energy / `resource_store` occupancy/room。raw object material、stable object ID、reward/utility、lineage/group/population/outcome 与 Subject Graph 都不是输入。object ID 只在 inherited slot scorer 已选定 slot 之后，由 runtime 用于解析 ENV-E2 的实际 object target。
+
+非 `NONE` intent 必须至少存在一个 objective contact-reachable slot：用 ENV-D normalized relative distance × effective radius 恢复物理距离，再与 ENV-E2 contact radius 比较。这个 affordance mask 只表达“当前动作是否物理可执行”，不是价值或 reward；visible-but-out-of-contact object 不能产生 CONTACT/TRANSFER/DEPOSIT。
+
+endogenous owner settlement 由 ENV-E2 resolver 正常结算，不自动破坏 strict evolutionary provenance；显式 staging API 仍是 intervention。checkpoint/clone 保存 owner accounting，启用 owner 时缺失历史 hard-fail。当前只资格化**自主低语义 intent generation substrate**，不资格化 object-use learning、object permanence、planning、ecological effectiveness、fitness/selection，也不声称 Subject Graph 已介入。
+
+代表自然 smoke 不通过移动对象、挑 seed 或调基因来制造接触成功；如果该 seed 没有 contact-reachable opportunity，`NONE` 是合法结果。后续真正缺失的是 observation→movement/action mediation，使主体能够通过自身机制改变接触机会；这与 Subject Graph ingress/mediation 继续分开治理。
 
 ### ENV-F — Spatial Niche Composition — DONE
 

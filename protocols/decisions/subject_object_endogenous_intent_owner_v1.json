@@ -1,0 +1,87 @@
+{
+  "schema": "se-subject-object-endogenous-intent-owner-decision-v1",
+  "task": "[EVOLVE-SUBJECT] subject: add inherited object-interaction intent owner",
+  "status": "implemented-unqualified-substrate",
+  "validation": {
+    "level": "FULL",
+    "integration_disposition": "PROMOTE"
+  },
+  "ownership_contract": {
+    "owner": "subject-inherited-linear-router-v1",
+    "intent_schema": "inherited-linear-local-object-intent-v1",
+    "choices": [
+      "none",
+      "contact",
+      "transfer",
+      "deposit"
+    ],
+    "environment_observation_consumer": true,
+    "subject_graph_consumer": false,
+    "raw_object_material_consumer": false,
+    "stable_object_id_subject_visible": false,
+    "reward_or_utility_input": false,
+    "lineage_group_population_outcome_input": false,
+    "target_selection": "shared-inherited-slot-scorer-over-contact-reachable-encoded-object-v1",
+    "material_channel_selection": "inherited-carrier-store-router-v1",
+    "amount_selection": "inherited-bounded-request-fraction-v1",
+    "physical_affordance_mask": "ENV-D-distance-times-effective-radius-within-ENV-E2-contact-radius",
+    "environment_settlement_owner": "ENV-E2-conservative-contact-transfer-deposit-v1"
+  },
+  "genetic_contract": {
+    "append_only": true,
+    "gene_start": 704,
+    "gene_count": 55,
+    "enabled_genome_width": 759,
+    "disabled_env_e2_genome_width": 704,
+    "disabled_env_e2_checkpoint_config_sha256": "acbe1b8a7339706788424cc61fa25cdb3e6a8f3ab78f46534364f7b4151d066c",
+    "disabled_env_e2_canonical_config_sha256": "4bf789bb8c157a51eff8df85061f3af7383113bb26961fde21b759e01f3c1e3f",
+    "transmission": "parental-inheritance-with-existing-policy-mutation",
+    "newborn_exact_copy_when_policy_mutation_probability_zero": true
+  },
+  "provenance_contract": {
+    "endogenous_owner_settlement_invalidates_strict_provenance": false,
+    "explicit_staging_settlement_invalidates_strict_provenance": true,
+    "enabled_owner_checkpoint_missing_state": "hard-fail",
+    "stable_object_id_used_only_after_slot_choice_for_runtime_resolution": true
+  },
+  "representative_config": "configs/mvp_short_subject_object_endogenous_intent_v1.json",
+  "representative_natural_smoke": {
+    "seed": 54002,
+    "ticks": 24,
+    "interpretation": "mechanism smoke only; no capability claim; contact opportunity is not post-hoc manufactured",
+    "expected_boundary": "non-NONE intent requires objective contact-reachable ENV-D slot",
+    "observed_subject_rows": 768,
+    "observed_visible_rows": 97,
+    "observed_generated_by_choice": {
+      "none": 768,
+      "contact": 0,
+      "transfer": 0,
+      "deposit": 0
+    },
+    "resolver_settlements": 0,
+    "resolver_out_of_contact_rejections": 0,
+    "strict_provenance_valid": true
+  },
+  "scientific_boundary": {
+    "autonomous_low_semantic_intent_generation_exists": true,
+    "subject_graph_mediated_object_interaction": false,
+    "object_use_learning_qualified": false,
+    "object_permanence_qualified": false,
+    "planning_qualified": false,
+    "ecological_effectiveness_qualified": false,
+    "fitness_or_selection_qualified": false,
+    "formal_capability_claim_authorized": false,
+    "lifecycle_stage_interference": "future-tip-only-until-endogenous-interaction-produces-real-stage-dependent-evidence"
+  },
+  "next_stage": "[EVOLVE-SUBJECT] observation-to-movement/action mediation: evaluate how ENV-D carrier can influence approach and interaction opportunity without hard-wiring world domains to fixed Subject Graph ports; Subject Graph mediation remains a separate contract.",
+  "forced_genotype_mechanism_test": {
+    "purpose": "prove inherited owner can produce a successful endogenous ENV-E2 transfer when an objective contact opportunity exists; not capability evidence",
+    "requested_amount": 0.15,
+    "observed_object_material_delta": -0.1499999761581421,
+    "observed_subject_store_delta": 0.15000000596046448,
+    "endogenous_settlements": 1,
+    "explicit_staging_settlements": 0,
+    "strict_provenance_valid": true
+  },
+  "decision_sha256": "19e97ccdba482a6e9a0876d84be93adc0fdf89d7191aa551d25ab4ec94922007"
+}

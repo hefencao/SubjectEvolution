@@ -830,6 +830,8 @@ class PolicyConfig:
     # from receiving 128 independent perturbations at every birth.
     mutation_probability: float = 0.01
     schema: str = "inherited-linear-policy-v1"
+    subject_object_intent_schema: str = "disabled"
+    subject_object_intent_max_request_amount: float = 0.0
 
 
 @dataclass(frozen=True)
@@ -2528,6 +2530,24 @@ def validate_config(cfg: SimulationConfig) -> None:
             raise ValueError("ENV-E2 contact radius must be positive and finite")
         if not math.isfinite(cost) or cost < 0.0:
             raise ValueError("ENV-E2 material interaction energy cost must be finite and non-negative")
+
+    intent_schema = cfg.policy.subject_object_intent_schema
+    if intent_schema not in {"disabled", "inherited-linear-local-object-intent-v1"}:
+        raise ValueError(
+            "policy.subject_object_intent_schema must be disabled or "
+            "inherited-linear-local-object-intent-v1"
+        )
+    max_request = float(cfg.policy.subject_object_intent_max_request_amount)
+    if intent_schema == "disabled":
+        if max_request != 0.0:
+            raise ValueError("disabled subject-object intent owner requires zero max request amount")
+    else:
+        if interaction_schema != "conservative-contact-transfer-deposit-v1":
+            raise ValueError("subject-object intent owner requires enabled ENV-E2 interaction")
+        if cfg.environment.environment_object_observation_schema != "partial-object-field-observation-v1":
+            raise ValueError("subject-object intent owner requires enabled ENV-D object observation")
+        if not math.isfinite(max_request) or max_request <= 0.0:
+            raise ValueError("subject-object intent max request amount must be positive and finite")
 
     if cfg.environment.environment_object_process_schema not in {
         "disabled",
