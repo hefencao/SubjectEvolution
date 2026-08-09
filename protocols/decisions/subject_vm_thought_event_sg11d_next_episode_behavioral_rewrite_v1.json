@@ -1,0 +1,70 @@
+{
+  "schema": "se-subject-vm-thought-event-sg11d-next-episode-behavioral-rewrite-decision-v1",
+  "stage": "SG-11D",
+  "status": "matched-next-episode-experiment-actuator-rewrite-qualified-ordinary-runtime-owner-pending",
+  "relationship_to_sg11c": "consumes SG-11B selection and SG-11C exact historical target/write provenance unchanged; evaluates behavior before rollback and does not infer credit correctness from behavior",
+  "scope": "read the exact live SG-11C target with one matched deterministic binary actuator transfer, then evaluate a matched next episode before due rollback; target 101 drives an experiment custody-exposure actuator and target 102 drives an experiment one-step avoidance actuator",
+  "runtime_component": "src/se/subject_vm/attribution_behavior.py",
+  "smoke_component": "src/se/experiments/subject_vm_thought_event_sg11d_behavioral_rewrite.py",
+  "readout_schema": "se-subject-vm-attribution-behavior-readout-sg11d-v1",
+  "behavior_readout_contract": {
+    "credit_selection_authority": false,
+    "graph_write_authority": false,
+    "matched_pre_post_draw": 0.5,
+    "transfer": "sigmoid(8 * exact current target parameter) > matched draw",
+    "objective_consequence_input": false,
+    "nominal_early_late_label_input": false,
+    "stable_object_id_input": false,
+    "reward_or_value_input": false
+  },
+  "frozen_behavior_actuators": {
+    "target_101": "experiment-only custody exposure choice; inactive=attached-exposed, active=attached-contained",
+    "target_102": "experiment-only one ordinary base-speed step directly away before the contest; inactive=no displacement",
+    "ordinary_runtime_behavior_owner": false,
+    "purpose": "qualify exact temporary write -> concrete matched next-episode behavior causality without claiming spontaneous invention of pockets/defense"
+  },
+  "timing_contract": {
+    "guarded_write_tick": 100,
+    "next_episode_readout_tick": 101,
+    "rollback_due_tick": 102,
+    "rollback_horizon_extended": false
+  },
+  "smoke_double_dissociation": {
+    "exposure_intact": {
+      "target_id": 101,
+      "behavior_before": "exposed",
+      "behavior_after": "contained",
+      "same_contest_draw": true,
+      "access_before": true,
+      "access_after": false
+    },
+    "defense_intact": {
+      "target_id": 102,
+      "behavior_before": "no-avoidance",
+      "behavior_after": "one-step-avoidance",
+      "distance_before": 2.3999996185302734,
+      "distance_after": 2.749999618530273,
+      "contact_before": true,
+      "contact_after": false,
+      "access_before": true,
+      "access_after": false
+    },
+    "exposure_required_cut": "early-locus eligibility cut -> no selection/write/rewrite",
+    "defense_required_cut": "late-locus eligibility cut -> no selection/write/rewrite",
+    "historical_parent_shuffle": "nominal locus flips but actuator continues to follow immutable target 101/102 identity",
+    "zero_content_no_recall": "no target/readout/rewrite",
+    "plasticity_disabled": "same selected target as intact, no commit, identical pre/post behavior"
+  },
+  "authorization": {
+    "selected_credit_to_write_provenance": true,
+    "temporary_write_to_experiment_behavior_readout": true,
+    "matched_next_episode_experiment_behavior_rewrite": true,
+    "ordinary_runtime_endogenous_custody_or_defense_behavior": false,
+    "persistent_learning": false,
+    "general_causal_reasoning": false,
+    "planning": false,
+    "fitness_or_selection_claim": false
+  },
+  "next_boundary": "Before long-horizon persistence, build or qualify an ordinary-runtime endogenous custody/defense behavior owner that consumes the same subject-side control signal without experiment staging. Only then may repeated-episode persistence/generalization be interpreted as subject behavior rather than an experiment actuator readout.",
+  "decision_sha256": "d5439ded3afa114725c434bc51317a68ea5bebc0720d7d9855008f65da78bb65"
+}

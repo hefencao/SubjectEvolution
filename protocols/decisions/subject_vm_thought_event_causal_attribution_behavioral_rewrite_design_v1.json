@@ -1,7 +1,7 @@
 {
   "schema": "se-thought-event-causal-attribution-behavioral-rewrite-design-v1",
   "stage": "SG-11-design",
-  "status": "sg11c-write-provenance-built-behavioral-rewrite-pending",
+  "status": "sg11d-experiment-behavior-rewrite-qualified-ordinary-runtime-owner-pending",
   "relationship_to_sg10": "post-SG-10 mechanistic extension; does not retroactively alter qualified SG-10 long-horizon evidence",
   "scientific_question": "Can a delayed objective consequence be causally assigned to different earlier ThoughtEvent/action loci and produce locus-specific later observable behavioral change?",
   "environment_requirement": "minimal custody/contest environment; environmental plurality is not a prerequisite",
@@ -10,7 +10,7 @@
     "SG-11A bounded attribution episode ledger and physical double-dissociation smoke — BUILT",
     "SG-11B repeated-panel historical credit selector with cut/shuffle/no-recall controls — BUILT",
     "SG-11C exact selected-event→historical-eligibility→guarded-live-write provenance bridge — BUILT",
-    "repeatable next-episode/reset harness with stable subject identity",
+    "SG-11D matched next-episode exact-write→experiment-actuator behavioral rewrite bridge — BUILT",
     "registered objective consequence attachment without engine-defined scalar reward"
   ],
   "minimal_episode": [
@@ -40,8 +40,8 @@
     "next-episode change in defense/avoidance/action behavior",
     "object-loss and delayed objective consequence under matched replay"
   ],
-  "qualification_logic": "SG-11A/B/C now separately qualify episode construction, historical locus selection, and exact selected-event→guarded-live-write provenance. Next SG-11D must test locus-specific next-episode observable behavioral rewrite under the same cuts/shuffle/no-recall/plasticity-disabled controls. Long-horizon persistence remains later.",
-  "long_horizon_role": "replicate persistence/generalization only after SG-11D next-episode behavioral rewrite qualifies; do not discover attribution or behavioral rewrite by brute-force long ticks",
+  "qualification_logic": "SG-11A/B/C separately qualify episode construction, historical locus selection and exact selected-event→guarded-live-write provenance. SG-11D now qualifies temporary exact-write→matched next-episode concrete behavior through frozen experiment actuators before rollback, while explicitly withholding ordinary-runtime endogenous custody/defense behavior and persistence claims.",
+  "long_horizon_role": "Long-horizon persistence/generalization remains blocked until the same control path has an ordinary-runtime endogenous behavior owner; do not treat experiment-actuator SG-11D as persistent learning.",
   "claims_not_authorized": [
     "general causal reasoning",
     "human-like blame",
@@ -51,5 +51,5 @@
     "fitness advantage",
     "natural selection"
   ],
-  "decision_sha256": "e0d71bbb0204ba5ed85d1f8b37beed85478719187c62657e304ed63d83fa7eb0"
+  "decision_sha256": "9d883e8ea92afcfbf98fdf82feccf05011e18f590a8aaabb72fb386e5543f42b"
 }

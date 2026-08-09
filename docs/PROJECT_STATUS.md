@@ -2,7 +2,7 @@
 版本：**0.193.0**
 ## 当前迭代身份
 - 当前 main 版本：**`0.193.0`**
-- 进度类型：**`[EVOLVE-SUBJECT]` SG-11C selected-credit guarded-live-write provenance 已实现**
+- **SG-11A/B/C/D**：episode substrate、historical credit selector、exact guarded-live-write provenance 与 rollback 前 matched next-episode experiment-actuator behavior rewrite 均已实现；D 中 exposure `exposed→contained`、defense `2.40→2.75` 跨 contact radius，required cuts/no-recall/plasticity-disabled 控制成立。ordinary runtime endogenous custody/defense owner 与持久学习仍未授权。
 - 当前建设边界：SG-11A/B 已冻结 episode substrate 与 historical credit selector；SG-11C 现要求 selected events 的真实 historical eligibility 达成 exact target consensus，再复用既有 bounded update/shadow-CAS/rollback live-write。exposure→target101、defense→target102，shuffle 跟 event identity，plasticity-disabled 同 preparation 严格 no-write；下一步 SG-11D 只测 next-episode observable behavioral rewrite。
 - 当前边界：**C8d 原 panel 与独立复制均确认 transport-mediated founder-lineage demographic response；C8e 的 8/8 source 操纵/健康有效，但预注册 equal-weight communication-capacity 方向性门仅 final 4/8、repeated 4/8，为正式 `DONE-NOT-QUALIFIED`。因此不授权 `natural selection favored communication`、general fitness、de-novo communication 或 language，也不得按 C8e 结果挑轴/方向/阈值/seed/horizon。communication selection 链停止，返回独立主体/环境机制建设。**
 ## 类型化任务进度树
