@@ -1,0 +1,30 @@
+{
+  "schema": "se-catalytic-attribution-a2-assessment-v1",
+  "stage": "CAT-A2",
+  "status": "QUALIFIED-EFFECT-CONDITIONED-ELIGIBILITY-CANDIDATE",
+  "qualified": true,
+  "formal_result_sha256": "81c29ea5d01687b39d094308b839c099eaaf8b1576430988a1d552fa134a24c9",
+  "target_sha256": "781c91a9d74075a0c89bbf4e82340b537897c88af29f9b9c7636cd8e3f49601a",
+  "qualified_sources": 8,
+  "required_sources": 7,
+  "gate_counts": {
+    "endogenous_state_change_establishes_exact_candidate": 8,
+    "ordinary_noop_establishes_no_candidate": 8,
+    "staging_establishes_no_candidate": 8,
+    "effect_candidate_expires_at_frozen_horizon": 8,
+    "same_relation_competing_effect_supersedes_old_candidate": 8,
+    "candidate_owner_does_not_consume_delayed_consequence_or_provenance": 8,
+    "action_recoding_both_orientations_exercised": 8
+  },
+  "interpretation": "Effect-conditioned candidacy removes the CAT-A1 no-op/staging false-positive class without consuming delayed consequence or evaluator causal provenance. Candidate lifecycle is bounded and same-relation current-state effects supersede earlier candidates under both action recodings.",
+  "route_decision": "ADVANCE-TO-NONORACLE-DELAYED-ASSOCIATION-CUTS",
+  "next": "Test delayed ordinary consequence association over effect-conditioned candidates without conditioning event-ID routing. Require mismatched-relation rejection, expired/stale rejection, competing-live-effect discrimination and staging/no-candidate cuts before any modulation/live-write.",
+  "claims_not_authorized": [
+    "delayed causal credit owner is qualified",
+    "objective provenance event ID is a Subject input",
+    "consequence-driven modulation is authorized",
+    "SG-11 live-write is reopened",
+    "feedback-dependent behavior is qualified",
+    "chronic selection is authorized"
+  ]
+}

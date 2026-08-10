@@ -25,3 +25,12 @@ def test_cat_a2_development_source_passes_noop_staging_expiry_and_competing_cuts
     assert result['source_qualified'] is True
     assert all(result['gates'].values())
     assert {row['recoding'] for row in result['records']} == {'rest-contained','signal-contained'}
+
+
+def test_cat_a2_formal_result_qualifies_candidate_only() -> None:
+    result=json.loads((ROOT/'studies/d1z_catalytic_attribution_a2_effect_eligibility_v1/final/catalytic_attribution_a2_result.json').read_text(encoding='utf-8'))
+    assessment=json.loads((ROOT/'studies/d1z_catalytic_attribution_a2_effect_eligibility_v1/final/cat_a2_assessment.json').read_text(encoding='utf-8'))
+    assert result['qualified'] is True and result['qualified_sources'] == 8
+    assert all(v == 8 for v in result['gate_counts'].values())
+    assert assessment['route_decision'] == 'ADVANCE-TO-NONORACLE-DELAYED-ASSOCIATION-CUTS'
+    assert 'delayed causal credit owner is qualified' in assessment['claims_not_authorized']
