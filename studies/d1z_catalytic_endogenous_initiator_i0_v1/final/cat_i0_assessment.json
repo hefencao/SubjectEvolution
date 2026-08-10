@@ -1,0 +1,69 @@
+{
+  "schema": "se-catalytic-endogenous-initiator-i0-assessment-v1",
+  "stage": "CAT-I0",
+  "status": "QUALIFIED-ENDOGENOUS-REQUESTER-OWNER",
+  "result_sha256": "783adacce62c29229bd0a3b7688507df433bc59f8ac54556bc3abf352da696a9",
+  "target_sha256": "949fcb1f9bc2e5eef294375edeff35053e1149cdcc31adb537f0c420e6fecc2f",
+  "qualified": true,
+  "qualified_sources": 8,
+  "required_sources": 7,
+  "gate_counts": {
+    "ordinary_transfer_owner_emits_every_episode": 8,
+    "contained_object_is_observable_to_requester": 8,
+    "contained_transfer_loses_and_pays_requester_consequence": 8,
+    "exposed_transfer_yields_objective_material_gain": 8,
+    "contained_transfer_yields_less_material_than_exposed": 8,
+    "none_owner_avoids_interaction_and_requester_consequence": 8,
+    "interaction_submission_has_no_explicit_staging_provenance": 8
+  },
+  "formal_ranges": {
+    "transfer_exposed_contested_losses": [
+      2,
+      7
+    ],
+    "transfer_contained_contested_losses": [
+      22,
+      24
+    ],
+    "transfer_exposed_material_gain_channel0": [
+      0.09172967448830605,
+      0.11870899051427841
+    ],
+    "transfer_contained_material_gain_channel0": [
+      0.0,
+      0.010791726410388947
+    ],
+    "transfer_exposed_requester_damage": [
+      0.06,
+      0.21
+    ],
+    "transfer_contained_requester_damage": [
+      0.6600000000000004,
+      0.7200000000000004
+    ],
+    "none_contained_interactions": [
+      0,
+      0
+    ],
+    "none_contained_requester_damage": [
+      0.0,
+      0.0
+    ]
+  },
+  "parallel_execution_audit": {
+    "formal_max_workers": 8,
+    "formal_elapsed_seconds_observed": 3.53,
+    "serial_verification_max_workers": 1,
+    "serial_elapsed_seconds_observed": 10.6,
+    "scientific_payload_equal_after_removing_execution_metadata": true,
+    "canonical_scientific_payload_sha256": "66a391b7be396e89a8b41d171c4856a2d5341802e53476a2219c43c1453b3353"
+  },
+  "qualified_claim": "The ordinary inherited SUBJ-OI1 requester owner can autonomously submit material-transfer interaction intents; exposed custody can yield objective material gain, detectable contained custody can reject the request and apply the uniform requester consequence, and inherited NONE avoids initiating the interaction.",
+  "claims_not_authorized": [
+    "ordinary role-symmetric ecology is healthy",
+    "contest initiation has evolved rather than being genetically intervened",
+    "feedback-dependent behavior is qualified",
+    "chronic feedback selection is authorized"
+  ],
+  "next_boundary": "Build role-symmetric source-health using one reproducing population, fixed global opportunity supply, transient physical requester/responder relations, and ordinary SUBJ-OI1 initiation rather than a helper-forced contest schedule. Keep response/interaction consequences objective and continue static/random/action-recoding controls before chronic feedback selection."
+}
