@@ -4,7 +4,7 @@
 - 当前 main 版本：**`0.193.0`**
 - **SG-11R0 重新审查**：A/B/C/D/E0 的既有“窄归因→写→行为”资格结论已降级。B 的因果变量被直接编码且用 searched separating tick 构造完美双解离；C 由 event-ID 奇偶映射 101/102 并人工注入 eligibility/proposal；D 由 target ID 固定映射两个 experiment actuator；E0 虽有 5 candidate/permutation/cut，但 causal score=1、三 distractor=0 且 DAG 不参与 selector。现仅保留各机制 smoke。
 - **SG-11R1～R8**：R1/R2 收口 eligibility + committed proposal/target provenance；R3 收回 runtime-owned candidate；R4 暴露 token-linear 易解；R5 DAG signal 超出 token-linear baseline 但 causal-cut 4/5；R6 residual calibration 4/8，R7 correspondence max-null 0/8且系统性过拒；R8 四个不重叠16-episode support block 的重复证据门也仅 4/8 holdout 通过，并同时出现 intact 过拒与 causal-cut distractor 跨块重复。冻结 R5 task family 上的进一步 calibration audit，SG-11 暂停等待新的内生 evidence representation/multi-history 能力或独立因果任务。
-- **Feedback route recovery / FB-I1～I3**：用户本地 legacy F0 6/6 仅资格化长程 feedback exposure；F1 因旧多 owner 专用审计负担暂缓。FB-I1 已建立上一实际 Action one-hot + 21D Objective-Fact 的 next-tick graph ingress，FB-I2 的 bounded port/gate birth mutation + active-path-only physical debit 已在无 selection replacement harness 中 3/3 资格。FB-I3 已在结果前预注册：复用 D1-N turnover contract 与 T18 独立 seed/safe scale，使用 8 个完全对称、零 founder-feedback 的 study-only Action readout scaffold 解决 clean-graph reachability；两臂只比较 accounting-only 与 frozen physical cost 的真实生态 source health。scaffold 不授权通用 graph topology evolution，FB-I3 也不授权 feedback selection/RL。
+- **Feedback route recovery / FB-I1～I3**：legacy F0 6/6 仅资格化长程 feedback exposure，F1 因旧多 owner 专用审计负担暂缓。FB-I1 建立上一实际 Action one-hot + 21D Objective-Fact 的 next-tick graph ingress；FB-I2 的 bounded port/gate birth mutation + active-path-only physical debit 已在 controlled replacement 中 3/3 资格。用户本地 FB-I3 正式结果现为 3/3 seed、accounting-only/physical-cost 两臂全部通过 D1-N 480-tick health；founder feedback path=0，branch 后 mutation/path 暴露且 frozen physical cost 精确结算。只资格化固定对称 readout scaffold 的生态 evolvable/cost substrate，不授权 selection、RL 或通用 graph topology evolution。
 - 当前边界：**C8d 原 panel 与独立复制均确认 transport-mediated founder-lineage demographic response；C8e 的 8/8 source 操纵/健康有效，但预注册 equal-weight communication-capacity 方向性门仅 final 4/8、repeated 4/8，为正式 `DONE-NOT-QUALIFIED`。因此不授权 `natural selection favored communication`、general fitness、de-novo communication 或 language，也不得按 C8e 结果挑轴/方向/阈值/seed/horizon。communication selection 链停止，返回独立主体/环境机制建设。**
 ## 类型化任务进度树
 ```text
@@ -63,7 +63,8 @@ SubjectEvolution
 │   ├── [DONE-REPLICATED] 新seed `14301～14306` 256-founder独立复现；support最低12，四block与因果有效性全部通过
 │   ├── [PARKED] SG-11R0～R8：R5 DAG signal 超出 token-linear baseline；R6/R7/R8 三类 uncertainty/rejection 路径均跨 holdout 失败，停止在同一 synthetic task 上继续调 calibration；等待新的内生 evidence representation/multi-history substrate 或独立任务理由
 │   ├── [DONE-PREREQUISITE] Legacy feedback F0：D1-O 6-seed×1920 intact vs correspondence-shuffle 全部通过 exposure/derangement/path-activity/turnover 门；遗传选择仍未资格，legacy F1 因专用审计负担暂缓
-│   ├── [DONE-SUBSTRATE] FB-I1/FB-I2：one-step actual-Action one-hot + 21D Objective-Fact → ordinary Subject Graph；identity-derived bounded feedback port/gate birth mutation + active-path-only physical debit；3/3 controlled 16-lineage×4 replacement source-health 全门通过，下一门为真实生态 turnover/source health，selection/长期 evolution 尚未授权
+│   ├── [DONE-SUBSTRATE] FB-I1/FB-I2：one-step actual-Action one-hot + 21D Objective-Fact → ordinary Subject Graph；identity-derived bounded feedback port/gate birth mutation + active-path-only physical debit；3/3 controlled replacement 全门通过
+│   ├── [DONE-PREREQUISITE] FB-I3：D1-N-derived 3 seed×2 arm×480-tick 真实 turnover 全部通过；零 founder-feedback 对称 8-Action scaffold、mutation/path exposure 与 frozen physical cost 资格；下一门仅允许 fixed-scaffold correspondence selection
 │   ├── [DONE-PREREQUISITE] COMM-C1～C3：neutral receiver seam、legacy adapter、role-neutral Subject Graph sender projection与content-independent cost
 │   ├── [DONE] COMM-C4/C4b：generic shuffle未资格；balanced-opposite版完整因果通信链资格
 │   ├── [DONE-REPLICATED] COMM-C5/C5R固定instrument生态桥；原panel support最低12，独立`15201～15206` support最低11，72/72均有效
@@ -201,7 +202,7 @@ SG-03 已建立非标量三态 evidence contract。首轮离线审计为 `UNRESO
 
 ## 下一实现边界
 
-FB-I3 已完成结果前 preregistration 与 runner/source-neutrality 检查，正式 3 seed × 2 arm × 480-tick panel 因当前容器耗时明确交由用户本地执行；权威命令见 study `LOCAL_RUN_COMMANDS.md`。shared source 的 8-Action 对称 readout scaffold 初始 feedback path=0，branch 后仅 FB-I2 port/gate mutation 可创建 feedback→Action path。不得缩短 horizon 或按中途 trajectory rescue；`qualified=false` 必须原样冻结。通过也只授权固定 scaffold 上的 ecological evolvable/cost substrate，不授权 selection/RL 或通用 graph evolution。
+FB-I3 用户本地正式 panel 已完整回收并 3/3 seed 资格：两臂均满足 480-tick D1-N health，source-neutrality 全部 exact，founder feedback path=0，mutation 后才出现 feedback→Action path，physical-cost arm 精确结算 frozen scale。上一执行环境未在工具窗口内完成仅是运行环境观察，不再视为实验固有耗时。下一步只允许预注册 fixed-scaffold intact-vs-correspondence-shuffle selection；不得从 FB-I3 人口/Action/structure 差异直接宣称 selection、RL 或通用 graph evolution。
 
 ## 文档与证据索引
 | 需求 | 权威位置 |

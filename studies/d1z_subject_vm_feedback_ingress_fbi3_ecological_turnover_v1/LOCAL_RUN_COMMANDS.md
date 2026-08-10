@@ -1,6 +1,6 @@
 # FB-I3 本地正式运行
 
-FB-I3 为 3 seed × 2 arm × 480-tick 真实生态 turnover panel。当前容器中属于长程任务，因此正式结果交由用户本地执行。不要修改 target、seed、horizon、scaffold、mutation、health contract 或 physical scale。
+FB-I3 为 3 seed × 2 arm × 480-tick 真实生态 turnover panel。上一 ChatGPT 执行环境未在工具窗口内完成，因此正式 panel 交由用户本地执行；这只是执行环境记录，不表示该实验固有耗时较长。不要修改 target、seed、horizon、scaffold、mutation、health contract 或 physical scale。
 
 ```bash
 TARGET="protocols/targets/subject_vm_feedback_ingress_fbi3_ecological_turnover_v1.json"

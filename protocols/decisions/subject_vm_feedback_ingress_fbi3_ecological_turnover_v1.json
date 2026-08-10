@@ -1,0 +1,155 @@
+{
+  "schema": "se-subject-vm-feedback-ingress-fbi3-ecological-turnover-decision-v1",
+  "status": "QUALIFIED-ECOLOGICAL-SOURCE-HEALTH",
+  "project_version": "0.193.0",
+  "task_title": "[MAIN-EXP] subject-vm: qualify FB-I3 ecological turnover",
+  "target_sha256": "a7fa3942a0cdb5ccc0e98238a43d88728daafa3bc6e40df08b2afee49d62c927",
+  "study_sha256": "c3de158487a4a4e358d1b5aef4061884626e80eeb9d6676d9849c517eed6a281",
+  "result_bundle_file_sha256": "eb99f219eb586f3ae350243a7af66c757b4260a4ddfefc39bd2e0ee9f7437b08",
+  "qualified_seed_count": 3,
+  "required_seed_count": 3,
+  "qualified": true,
+  "parameters": {
+    "seeds": [
+      13801,
+      13802,
+      13803
+    ],
+    "source_ticks": 1,
+    "branch_ticks": 480,
+    "checkpoints": [
+      120,
+      240,
+      360,
+      480
+    ],
+    "initial_population": 128,
+    "scaffold_nodes": 8,
+    "max_ingress_paths": 4,
+    "mutation_probability": 0.55,
+    "field_mutation_probability": 0.5,
+    "gate_mutation_std": 0.25,
+    "gate_min": -1.5,
+    "gate_max": 1.5,
+    "active_path_cost_units": 2,
+    "energy_per_cost_unit": 7.8125e-06
+  },
+  "source_contract": {
+    "turnover_config_sha256": "8d22e5c5dab1298ace2af582c3710fc89098fc65a0dc914325de9634a6df4cff",
+    "subject_base_config_sha256": "89bba7e45ab9d33390aa5e38f795282b2fcce60ec06c7d3b157b10b606e236a0",
+    "source_health_contract_canonical_sha256": "963414588390b50bb52ee5b776387c133fac74aafce142c23d995d2773f3e23c"
+  },
+  "seed_summary": [
+    {
+      "seed": 13801,
+      "seed_qualified": true,
+      "arms": {
+        "accounting-only": {
+          "qualified": true,
+          "final_alive": 204,
+          "final_births_total": 224,
+          "final_mean_generation": 1.1813725490196079,
+          "final_founder_alive_fraction": 0.23039215686274508,
+          "final_active_feedback_paths_total": 59,
+          "final_subjects_with_active_feedback_path": 56,
+          "final_unique_feedback_structures_alive": 37,
+          "mutated_births": 57,
+          "physical_cost_units_total": 0,
+          "physical_energy_total": 0.0
+        },
+        "physical-cost": {
+          "qualified": true,
+          "final_alive": 203,
+          "final_births_total": 223,
+          "final_mean_generation": 1.1724137931034482,
+          "final_founder_alive_fraction": 0.2315270935960591,
+          "final_active_feedback_paths_total": 60,
+          "final_subjects_with_active_feedback_path": 57,
+          "final_unique_feedback_structures_alive": 38,
+          "mutated_births": 58,
+          "physical_cost_units_total": 27566,
+          "physical_energy_total": 0.21535937500000016
+        }
+      }
+    },
+    {
+      "seed": 13802,
+      "seed_qualified": true,
+      "arms": {
+        "accounting-only": {
+          "qualified": true,
+          "final_alive": 122,
+          "final_births_total": 150,
+          "final_mean_generation": 0.9016393442622951,
+          "final_founder_alive_fraction": 0.3360655737704918,
+          "final_active_feedback_paths_total": 26,
+          "final_subjects_with_active_feedback_path": 25,
+          "final_unique_feedback_structures_alive": 20,
+          "mutated_births": 43,
+          "physical_cost_units_total": 0,
+          "physical_energy_total": 0.0
+        },
+        "physical-cost": {
+          "qualified": true,
+          "final_alive": 122,
+          "final_births_total": 151,
+          "final_mean_generation": 0.9016393442622951,
+          "final_founder_alive_fraction": 0.3360655737704918,
+          "final_active_feedback_paths_total": 25,
+          "final_subjects_with_active_feedback_path": 23,
+          "final_unique_feedback_structures_alive": 20,
+          "mutated_births": 43,
+          "physical_cost_units_total": 16740,
+          "physical_energy_total": 0.1307812500000001
+        }
+      }
+    },
+    {
+      "seed": 13803,
+      "seed_qualified": true,
+      "arms": {
+        "accounting-only": {
+          "qualified": true,
+          "final_alive": 175,
+          "final_births_total": 195,
+          "final_mean_generation": 0.9828571428571429,
+          "final_founder_alive_fraction": 0.3028571428571429,
+          "final_active_feedback_paths_total": 45,
+          "final_subjects_with_active_feedback_path": 40,
+          "final_unique_feedback_structures_alive": 35,
+          "mutated_births": 49,
+          "physical_cost_units_total": 0,
+          "physical_energy_total": 0.0
+        },
+        "physical-cost": {
+          "qualified": true,
+          "final_alive": 174,
+          "final_births_total": 192,
+          "final_mean_generation": 0.9597701149425287,
+          "final_founder_alive_fraction": 0.3045977011494253,
+          "final_active_feedback_paths_total": 44,
+          "final_subjects_with_active_feedback_path": 40,
+          "final_unique_feedback_structures_alive": 34,
+          "mutated_births": 47,
+          "physical_cost_units_total": 20962,
+          "physical_energy_total": 0.16376562499999966
+        }
+      }
+    }
+  ],
+  "qualified_claims": {
+    "real_simulation_birth_death_turnover": true,
+    "role_free_balanced_readout_scaffold": true,
+    "founder_feedback_mapping_absent": true,
+    "feedback_mutation_after_branch": true,
+    "physical_cost_scale_preserves_source_health": true,
+    "fixed_scaffold_feedback_mapping_ecological_evolvability": true
+  },
+  "not_authorized": {
+    "fitness_selection_claim": true,
+    "reinforcement_learning_claim": true,
+    "general_graph_topology_evolution": true
+  },
+  "interpretation": "3/3 independent seeds pass both accounting-only and physical-cost 480-tick D1-N health gates while founder feedback paths remain absent before branch mutation, feedback paths/structures emerge after mutation, and the frozen active-path physical cost is settled exactly. This qualifies the fixed symmetric readout scaffold as an ecological source for a later correspondence-selection test; it does not show selection for feedback use.",
+  "next_gate": "Preregister an independent fixed-scaffold selection panel in which both chronic arms use identical FB-I2 mutation and physical cost, and the only intervention is exact within-tick holder-to-settled-feedback-event correspondence. Use heritable feedback-path prevalence/contribution as the selection readout; do not infer selection from population size alone."
+}
