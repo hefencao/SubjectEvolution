@@ -33,3 +33,12 @@ def test_cat_a3_development_source_passes_relation_causal_cuts(tmp_path: Path) -
     assert competing
     assert all(r['source_a_event_id'] != r['source_b_event_id'] for r in competing)
     assert all(r['live_candidates_before_competing_consequence'] == 2 for r in competing)
+
+
+def test_cat_a3_formal_result_qualifies_association_only() -> None:
+    result=json.loads((ROOT/'studies/d1z_catalytic_attribution_a3_relation_association_v1/final/catalytic_attribution_a3_relation_association_result.json').read_text(encoding='utf-8'))
+    assessment=json.loads((ROOT/'studies/d1z_catalytic_attribution_a3_relation_association_v1/final/cat_a3_assessment.json').read_text(encoding='utf-8'))
+    assert result['qualified'] is True and result['qualified_sources'] == 8
+    assert all(v == 8 for v in result['gate_counts'].values())
+    assert assessment['route_decision'] == 'ADVANCE-TO-SUBJECT-AVAILABLE-CONSEQUENCE-FACT-AUDIT'
+    assert 'credit magnitude or sign is qualified' in assessment['claims_not_authorized']

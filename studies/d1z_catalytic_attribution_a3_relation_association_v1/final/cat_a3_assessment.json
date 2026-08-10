@@ -1,0 +1,28 @@
+{
+  "schema": "se-catalytic-attribution-a3-assessment-v1",
+  "stage": "CAT-A3",
+  "formal_result_sha256": "9db62d3b14bb4d214bb72bb32d7d47744a1e81064c70986d4bd48aac7e0ccb8e",
+  "target_sha256": "b62a46f79e2de981d877932315201f8238a9327a728e832d60843c49e6f39cac",
+  "qualified": true,
+  "qualified_sources": 8,
+  "required_sources": 7,
+  "gate_counts": {
+    "matched_relation_has_enough_real_consequences": 8,
+    "matched_relation_selects_exact_ground_truth_without_event_id_input": 8,
+    "mismatched_other_subject_relation_rejects_wrong_candidate": 8,
+    "expired_true_cause_has_no_fallback_candidate": 8,
+    "staging_relation_has_no_candidate_and_no_endogenous_ancestry": 8,
+    "competing_live_effects_select_target_relation_candidate": 8
+  },
+  "route_decision": "ADVANCE-TO-SUBJECT-AVAILABLE-CONSEQUENCE-FACT-AUDIT",
+  "interpretation": "The ordinary interaction relation/current carrier can select the exact live effect-conditioned candidate without evaluator event-ID routing across matched, mismatched-subject, expired, staging and competing-live-effect causal cuts. This qualifies delayed candidate association only.",
+  "execution_equivalence": "A separate --max-workers 1 rerun produced a scientific payload identical to the formal --max-workers 8 result after removing execution.max_workers metadata.",
+  "claims_not_authorized": [
+    "consequence value/fact ingress to the causal source Subject is qualified",
+    "credit magnitude or sign is qualified",
+    "Subject Graph modulation or live-write is qualified",
+    "feedback-dependent behavior or chronic selection is qualified",
+    "evaluator conditioning event identity may be exposed to the Subject"
+  ],
+  "next": "Audit which objective interaction consequence coordinates are legitimately available to the involved Subject without causal-identity leakage. Only then preregister a causal-cut credit/modulation owner."
+}
