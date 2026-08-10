@@ -1,0 +1,60 @@
+{
+  "schema": "se-catalytic-custody-world-only-w0-target-v1",
+  "status": "PREREGISTERED_INDEPENDENT_WORLD_ONLY_PANEL",
+  "stage": "CAT-W0",
+  "parent_substrate_sha": "a6fc9fa482fc749e5782e1831350af8f3b9814c0",
+  "base_config": "configs/mvp_short_object_custody_contested_access_v1.json",
+  "base_config_sha256": "6d962047daa3df3a19c6c47ce3149627f804db8bc9cf0fa116e2563f98e559e1",
+  "development_smoke_seed": 54002,
+  "development_smoke_role": "implementation-only smoke observed before this independent panel; excluded from all gates",
+  "seeds": [1555194658, 1405200525, 153976664, 352872624, 383931964, 1808548134, 1059205313, 896363427],
+  "seed_derivation": "sha256(parent-substrate-short-sha | CAT-W0 | independent-source | index), first31bits",
+  "orientations": ["row0-carrier/row1-challenger", "row1-carrier/row0-challenger"],
+  "policies": ["context-sensitive", "always-contained", "always-exposed", "frozen-random"],
+  "parameters": {
+    "episodes_per_orientation": 64,
+    "contest_period": 2,
+    "contest_phase": 0,
+    "transition_energy_cost": 0.005,
+    "contained_maintenance_energy_cost": 0.01,
+    "contested_failure_integrity_cost": 0.03,
+    "episode_material": 0.05,
+    "transfer_request_amount": 0.05,
+    "required_directional_sources": 7
+  },
+  "context_schedule": "episode_index mod 2 == 0 is a contest microepisode; otherwise quiet; schedule is fixed and non-adaptive",
+  "context_sensitive_helper": "study-only upper-bound intervention: contained on contest microepisodes and exposed on quiet microepisodes",
+  "frozen_random_policy": "sha256(parent substrate | CAT-W0 | frozen-random | source seed | orientation | episode), low bit; does not read context or outcome",
+  "ordinary_world_owners_used": [
+    "ENV-E3A endogenous custody transition settlement",
+    "ENV-E3A contained maintenance energy debit",
+    "ENV-E2 material transfer settlement",
+    "ENV-E3 contested access",
+    "uniform failed-requester integrity consequence"
+  ],
+  "study_only_interventions": [
+    "microepisode reset to the same objective carrier/challenger/object state",
+    "context-sensitive mode choice supplied by study helper",
+    "initial object/material/contact arrangement"
+  ],
+  "no_scalar_reward": true,
+  "environment_adaptive_to_alive_population_lineage_or_outcome": false,
+  "feedback_learning_claim_authorized": false,
+  "qualification_gate": {
+    "minimum_sources_context_energy_burden_below_always_contained": 7,
+    "minimum_sources_context_contest_material_loss_below_always_exposed": 7,
+    "minimum_sources_always_contained_matches_context_contest_protection": 7,
+    "minimum_sources_always_exposed_energy_burden_below_context": 7,
+    "all_sources_random_exercises_both_modes": true,
+    "all_sources_both_role_orientations_executed": true
+  },
+  "what_qualification_does_not_authorize": [
+    "feedback-dependent behavior",
+    "general reinforcement learning",
+    "evolutionary fitness advantage",
+    "random-policy turnover viability",
+    "memory/feedback identifiability",
+    "canonical Action-index shortcut exclusion"
+  ],
+  "next_if_qualified": "freeze a separate no-learning ecological turnover/source-health experiment with endogenous observable context, random/static baselines and no study helper choosing the effective mode"
+}
