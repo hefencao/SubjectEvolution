@@ -88,7 +88,7 @@ SubjectEvolution
 │   ├── [DONE] `Simulation` run/checkpoint orchestration 拆出独立 mixin；`sim.py` 2499→2204 行，`<2500` 架构门保持不变
 │   ├── [DONE] `se-workspace patch replay` 自动发现唯一兼容 chain；验证器同时强制实质进度与 `PROJECT_STATUS.md` 同 commit，拒绝 status-only 追补与 `[DOC-GOV]` 滥用
 │   ├── [DONE] scientific-only legacy feedback correspondence shuffle：逐 tick 保持 objective consequence multiset、world/action settlement 与反馈计算路径，只打乱 holder↔consequence 对应；支持 clone/checkpoint/dose audit
-│   └── [DONE] Subject VM feedback controls/audit：保留 FB-I4 whole-event holder shuffle；新增 consequence-only shuffle；structure-only 8×21×± interaction probe 仅移植遗传结构并清空 state/carrier，可区分 Fact-only response 与 Action-conditioned Fact interaction，action/fact cut 均有 manipulation check
+│   └── [DONE] Subject VM feedback controls/audit：保留 FB-I4 whole-event holder shuffle；新增 consequence-only shuffle；structure-only 8×21×± interaction probe 仅移植遗传结构并清空 state/carrier；mixing/FB-M1 study workflow 已统一 declarative argv contract，action/fact cut 均有 manipulation check
 └── [DOC-GOV] 文档治理
     ├── [DONE] T28 全面板失败边界与 T29 draw-margin 审计授权冻结
     ├── [DONE] T29 方向特异性失败与当前 donor route 关闭

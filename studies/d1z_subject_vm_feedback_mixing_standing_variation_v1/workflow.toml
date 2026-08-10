@@ -1,14 +1,32 @@
 schema = "se-study-workflow-v1"
-study = "d1z_subject_vm_feedback_mixing_standing_variation_v1"
+study_id = "d1z_subject_vm_feedback_mixing_standing_variation_v1"
+title = "Role-free feedback mixing standing variation"
+validation_profile = "integration"
+
+[parameters.target]
+type = "path"
+default = "protocols/targets/subject_vm_feedback_mixing_standing_variation_v1.json"
+
+[parameters.analysis_root]
+type = "path"
+default = "analyses/d1z_subject_vm_feedback_mixing_standing_variation_v1/final"
+
+[parameters.output]
+type = "result-path"
+default = "subject_vm_feedback_mixing_standing_variation_results.zip"
 
 [steps.verify-target]
-command = "PYTHONPATH=src python -m se.experiments.subject_vm_feedback_mixing_standing_variation verify-target --target protocols/targets/subject_vm_feedback_mixing_standing_variation_v1.json"
+description = "Verify the frozen role-free mixing standing-variation target."
+command = ["python", "-m", "se.experiments.subject_vm_feedback_mixing_standing_variation", "verify-target", "--target", "{target}"]
 
-[steps.run]
-command = "PYTHONPATH=src python -m se.experiments.subject_vm_feedback_mixing_standing_variation run --target protocols/targets/subject_vm_feedback_mixing_standing_variation_v1.json --output-root ${RESULT_ROOT} --overwrite"
+[steps.run-formal]
+description = "Run the frozen three-seed controlled standing-variation panel."
+command = ["python", "-m", "se.experiments.subject_vm_feedback_mixing_standing_variation", "run", "--target", "{target}", "--output-root", "{analysis_root}", "--overwrite"]
 
 [steps.status]
-command = "PYTHONPATH=src python -m se.experiments.subject_vm_feedback_mixing_standing_variation status --target protocols/targets/subject_vm_feedback_mixing_standing_variation_v1.json --output-root ${RESULT_ROOT}"
+description = "Report completeness and qualification; qualified=false remains a valid result."
+command = ["python", "-m", "se.experiments.subject_vm_feedback_mixing_standing_variation", "status", "--target", "{target}", "--output-root", "{analysis_root}"]
 
 [steps.pack-results]
-command = "PYTHONPATH=src python -m se.experiments.subject_vm_feedback_mixing_standing_variation pack-results --target protocols/targets/subject_vm_feedback_mixing_standing_variation_v1.json --output-root ${RESULT_ROOT} --output ${RESULT_BUNDLE}"
+description = "Package the target, three seed records and study report."
+command = ["python", "-m", "se.experiments.subject_vm_feedback_mixing_standing_variation", "pack-results", "--target", "{target}", "--output-root", "{analysis_root}", "--output", "{output}"]
