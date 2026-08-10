@@ -34,3 +34,16 @@ def test_cat_a1_development_causal_cut_rejects_temporal_only_credit(tmp_path: Pa
     assert endogenous["temporal_overlap_count"] == endogenous["contested_count"]
     assert cut["objective_causal_count"] == 0
     assert cut["temporal_false_positive_count"] == cut["contested_count"]
+
+
+def test_cat_a1_formal_result_rejects_temporal_eligibility_as_causal_owner() -> None:
+    result_path = ROOT / "studies/d1z_catalytic_attribution_a1_eligibility_cut_v1/final/catalytic_attribution_a1_result.json"
+    assessment_path = ROOT / "studies/d1z_catalytic_attribution_a1_eligibility_cut_v1/final/cat_a1_assessment.json"
+    result = json.loads(result_path.read_text(encoding="utf-8"))
+    assessment = json.loads(assessment_path.read_text(encoding="utf-8"))
+    assert result["qualified"] is True
+    assert result["qualified_sources"] == 8
+    assert result["required_sources"] == 7
+    assert all(count == 8 for count in result["gate_counts"].values())
+    assert assessment["route_decision"] == "REJECT-TEMPORAL-ELIGIBILITY-AS-CAUSAL-OWNER"
+    assert "temporal eligibility is a causal credit owner" in assessment["claims_not_authorized"]

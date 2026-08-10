@@ -1,0 +1,37 @@
+{
+  "schema": "se-catalytic-attribution-a1-assessment-v1",
+  "stage": "CAT-A1",
+  "status": "QUALIFIED-TEMPORAL-ELIGIBILITY-OVERLAP-BUT-CAUSAL-OWNER-REJECTED",
+  "qualified": true,
+  "formal_result_sha256": "4aa9e5cf34a05196d8e64051a810c5f1f97392aac87936bb0341f67cd83ddacd",
+  "target_sha256": "fa2ba012971735d6c2ae253f410db6aafb2f1d455f881badb9c5c7b26f19aa02",
+  "qualified_sources": 8,
+  "required_sources": 7,
+  "gate_counts": {
+    "endogenous_chain_has_enough_real_consequences": 8,
+    "source_feedback_temporally_overlaps_endogenous_consequence": 8,
+    "endogenous_ground_truth_matches_source_feedback_event": 8,
+    "causal_cut_has_enough_real_consequences": 8,
+    "temporal_eligibility_also_lights_on_noncausal_noop_cut": 8,
+    "causal_cut_has_zero_objective_conditioning_ancestry": 8
+  },
+  "support_range_endogenous_contested": [
+    15,
+    16
+  ],
+  "support_range_noop_cut_contested": [
+    15,
+    16
+  ],
+  "interpretation": "The previous FB-I1 source event can keep ordinary Stage-3B local eligibility live on the delayed consequence tick, but the same temporal carrier also marks a pre-contained/no-op canonical Action that did not establish the causal custody state. Temporal overlap is therefore a candidate carrier, not a causal attribution owner.",
+  "route_decision": "REJECT-TEMPORAL-ELIGIBILITY-AS-CAUSAL-OWNER",
+  "next": "Preregister effect-conditioned eligibility that can be established only when an endogenous canonical action actually changes the relevant objective world state. Before any modulation, test no-op/staging non-establishment, bounded expiry, and competing-effect causal cuts. Objective provenance remains evaluator ground truth and must not be supplied to the Subject graph.",
+  "claims_not_authorized": [
+    "temporal eligibility is a causal credit owner",
+    "objective provenance event ID is a Subject input",
+    "consequence-driven modulation is authorized",
+    "SG-11 live-write is reopened",
+    "feedback-dependent behavior is qualified",
+    "chronic selection is authorized"
+  ]
+}
