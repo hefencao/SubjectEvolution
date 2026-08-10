@@ -99,6 +99,8 @@ class ObjectCustodySystem:
     contained_maintenance_object_ticks: int = 0
     contained_maintenance_energy_cost_total: float = 0.0
     contained_maintenance_energy_shortfall_total: float = 0.0
+    contested_failure_consequence_events: int = 0
+    contested_failure_consequence_energy_or_integrity_shortfall_total: float = 0.0
     sync_updates: int = 0
     released_missing_carrier: int = 0
     contested_attempts: int = 0
@@ -346,11 +348,8 @@ class ObjectCustodySystem:
         )
         self.endogenous_contested_transition_attempts += 1
         if not contest.allowed:
-            damage = float(self.contested_failure_integrity_cost)
-            if damage > 0.0:
-                entities.integrity[actor] = np.float32(float(entities.integrity[actor]) - damage)
+            damage = self.settle_contested_failure_consequence(entities=entities, actor_row=actor)
             self.endogenous_contested_transition_losses += 1
-            self.endogenous_contested_integrity_damage_total += damage
             failure = (
                 ObjectCustodyTransitionFailure.OBJECT_NOT_DETECTED
                 if not contest.detected else ObjectCustodyTransitionFailure.CONTESTED_ACCESS_LOST
@@ -660,12 +659,12 @@ class ObjectCustodySystem:
                 if results[i] is not None:
                     continue
                 contested = bool(len(indices) > 1 or previous_carrier not in (0, int(actor_ids[i])))
-                damage = float(self.contested_failure_integrity_cost) if contested else 0.0
-                if damage > 0.0:
-                    entities.integrity[int(rows[i])] = np.float32(float(entities.integrity[int(rows[i])]) - damage)
+                damage = (
+                    self.settle_contested_failure_consequence(entities=entities, actor_row=int(rows[i]))
+                    if contested else 0.0
+                )
                 if contested:
                     self.endogenous_contested_transition_losses += 1
-                    self.endogenous_contested_integrity_damage_total += damage
                 current_carrier = int(store.carrier_entity_id[pos])
                 current_mode = int(store.custody_mode[pos])
                 results[i] = make_result(
@@ -679,6 +678,20 @@ class ObjectCustodySystem:
         if any(item is None for item in results):
             raise RuntimeError("ENV-E3A transition batch left an unsettled request")
         return tuple(item for item in results if item is not None)
+
+    def settle_contested_failure_consequence(self, *, entities: Any, actor_row: int) -> float:
+        """Apply the uniform objective consequence for one failed contested attempt."""
+        configured = float(self.contested_failure_integrity_cost)
+        if configured <= 0.0:
+            return 0.0
+        row = int(actor_row)
+        before = max(float(entities.integrity[row]), 0.0)
+        paid = min(before, configured)
+        entities.integrity[row] = np.float32(max(before - paid, 0.0))
+        self.contested_failure_consequence_events += 1
+        self.endogenous_contested_integrity_damage_total += paid
+        self.contested_failure_consequence_energy_or_integrity_shortfall_total += configured - paid
+        return float(paid)
 
     def settle_contained_maintenance(self, *, store: Any, entities: Any) -> dict[str, float | int]:
         """Debit uniform per-object maintenance from living contained carriers.
@@ -817,6 +830,9 @@ class ObjectCustodySystem:
             "contained_maintenance_energy_cost_total": self.contained_maintenance_energy_cost_total,
             "contained_maintenance_energy_shortfall_total": self.contained_maintenance_energy_shortfall_total,
             "contained_maintenance_reads_action_or_outcome": False,
+            "contested_failure_consequence_events": self.contested_failure_consequence_events,
+            "contested_failure_consequence_shortfall_total": self.contested_failure_consequence_energy_or_integrity_shortfall_total,
+            "contested_failure_consequence_uniform_across_interaction_kinds": True,
             "sync_updates": self.sync_updates,
             "released_missing_carrier": self.released_missing_carrier,
             "contested_attempts": self.contested_attempts,

@@ -376,6 +376,9 @@ def settle_subject_object_interactions(
                 custody_access[i] = False
             elif not result.allowed:
                 reason[i] = int(SubjectObjectInteractionFailure.CONTESTED_ACCESS_LOST)
+                custody_system.settle_contested_failure_consequence(
+                    entities=entities, actor_row=int(clipped_rows[i])
+                )
                 custody_access[i] = False
 
     kinds = np.asarray(intents.kind, dtype=np.int16)

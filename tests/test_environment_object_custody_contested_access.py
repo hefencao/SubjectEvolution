@@ -436,3 +436,50 @@ def test_env_e3_inert_extensions_preserve_frozen_config_identities() -> None:
     assert "environment_object_custody_transition_energy_cost" not in environment
     assert "environment_object_contested_failure_integrity_cost" not in environment
     assert "environment_object_contained_maintenance_energy_cost" not in environment
+
+
+def test_env_e2_failed_contested_transfer_pays_same_uniform_integrity_consequence(tmp_path: Path) -> None:
+    base = _small(load_config(ENV_E3))
+    cfg = replace(
+        base,
+        environment=replace(base.environment, environment_object_contested_failure_integrity_cost=0.03),
+    )
+    sim = Simulation(cfg, tmp_path / "sim", backend="cpu")
+    store = sim.environment.object_store
+    custody = sim.environment.object_custody_system
+    actor, carrier = 0, 1
+    oid = int(store.object_id[0])
+    carrier_id = int(sim.entities.entity_id[carrier])
+    custody.stage_attach(store, object_id=oid, carrier_entity_id=carrier_id, contained=True)
+    sim.entities.x[[actor, carrier]] = np.float32(40.0)
+    sim.entities.y[[actor, carrier]] = np.float32(40.0)
+    sim.entities.genotype[actor, 0] = np.float32(1.0)
+    sim.entities.information_store[actor] = np.float32(1.0)
+    sim.entities.genotype[actor, 5] = np.float32(-1.0)
+    sim.entities.genotype[carrier, 5] = np.float32(1.0)
+    sim.entities.energy[[actor, carrier]] = np.float32(cfg.entities.max_energy)
+    sim.entities.integrity[[actor, carrier]] = np.float32(1.0)
+    sim.environment.sync_object_custody(sim.entities)
+    probe = custody.contested_access(
+        cfg=cfg, entities=sim.entities, actor_row=actor, carrier_row=carrier,
+        object_id=oid, mode=int(ObjectCustodyMode.ATTACHED_CONTAINED), tick=1,
+    )
+    assert probe.detected
+    tick = next(
+        t for t in range(2, 10000)
+        if custody._stable_draw(
+            actor_id=int(sim.entities.entity_id[actor]), carrier_id=carrier_id,
+            object_id=oid, tick=t,
+        ) >= probe.probability
+    )
+    sim.tick = tick
+    before = float(sim.entities.integrity[actor])
+    result = sim.settle_subject_object_interactions(
+        _intent(sim, actor, oid, SubjectObjectInteractionKind.TRANSFER, amount=0.05)
+    )
+    assert not bool(result.success[0])
+    assert int(result.failure_reason[0]) == int(SubjectObjectInteractionFailure.CONTESTED_ACCESS_LOST)
+    assert float(sim.entities.integrity[actor]) == pytest.approx(before - 0.03, abs=1e-6)
+    audit = custody.audit_payload()
+    assert audit["contested_failure_consequence_events"] == 1
+    assert audit["contested_failure_consequence_uniform_across_interaction_kinds"] is True

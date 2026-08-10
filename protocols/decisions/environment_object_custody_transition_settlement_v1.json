@@ -29,7 +29,9 @@
     "lineage_feedback": false,
     "outcome_adaptation": false,
     "contained_maintenance_energy_cost": "uniform per-contained-object carrier debit each ordinary tick",
-    "contained_maintenance_reads_action_or_outcome": false
+    "contained_maintenance_reads_action_or_outcome": false,
+    "contested_failure_integrity_cost_scope": "uniform across custody-transition and ENV-E2 contested-access failures",
+    "failure_consequence_actor": "current objective interaction requester; no lineage/role/value lookup"
   },
   "provenance": {
     "explicit_stage_attach_contain_release_remains_intervention": true,
@@ -59,5 +61,5 @@
     "contained_protection_has_objective_maintenance_burden": true,
     "maintenance_default_zero_for_frozen_configs": true
   },
-  "decision_sha256": "634abcbddcf8dee70f598baf6087bb9d409d489f2d75257fee4f11cfb9d2183f"
+  "decision_sha256": "54f8ae8f71ad36364459f15a84c073b954a1ffe15cfbc9b220d59a7c2bca35fb"
 }
