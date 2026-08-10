@@ -78,3 +78,42 @@ def test_cat_s1_short_runtime_exercises_fixed_budget_and_pressure_reserve(tmp_pa
     assert record["study_helper"]["fixed_opportunities_per_cycle"] == 2
     assert record["study_helper"]["opportunity_supply_reads_focal_population_size"] is False
     assert record["study_helper"]["pressure_initial_energy_fixed"] == 5.0
+
+
+def test_cat_s1_parallel_source_execution_is_order_preserving_and_execution_only(monkeypatch, tmp_path: Path) -> None:
+    import se.experiments.catalytic_selection_fixed_budget_s1 as mod
+
+    calls: list[tuple[int, int]] = []
+
+    def fake_source(*, source_index, seed, tick_offset, runtime_root, p):
+        calls.append((int(source_index), int(seed)))
+        return {"source_index": int(source_index), "seed": int(seed)}
+
+    class FakeExecutor:
+        def __init__(self, *, max_workers):
+            self.max_workers = max_workers
+
+        def __enter__(self):
+            return self
+
+        def __exit__(self, exc_type, exc, tb):
+            return False
+
+        def map(self, fn, jobs):
+            # Reverse completion order deliberately. _run_sources must restore canonical source order.
+            return [fn(job) for job in reversed(list(jobs))]
+
+    monkeypatch.setattr(mod, "_source", fake_source)
+    sequential = mod._run_sources(runtime_root=tmp_path / "seq", p=Parameters(), max_workers=1)
+    monkeypatch.setattr(mod, "ProcessPoolExecutor", FakeExecutor)
+    parallel = mod._run_sources(runtime_root=tmp_path / "par", p=Parameters(), max_workers=4)
+    assert [row["source_index"] for row in sequential] == list(range(8))
+    assert [row["source_index"] for row in parallel] == list(range(8))
+    assert [(row["source_index"], row["seed"]) for row in parallel] == [
+        (i, seed) for i, seed in enumerate(SEEDS)
+    ]
+
+
+def test_cat_s1_max_workers_does_not_enter_frozen_target_identity() -> None:
+    payload = TARGET.read_text(encoding="utf-8")
+    assert "max_workers" not in payload

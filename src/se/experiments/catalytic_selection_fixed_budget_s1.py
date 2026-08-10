@@ -17,6 +17,7 @@ feedback-dependent behavior, an endogenous context owner, or chronic evolution.
 from __future__ import annotations
 
 import argparse
+from concurrent.futures import ProcessPoolExecutor
 from dataclasses import asdict, dataclass, replace
 import hashlib
 import json
@@ -653,17 +654,40 @@ def verify_target(path: Path) -> dict[str, Any]:
     return {"valid": all(checks.values()), "checks": checks, "target_sha256": _sha256_file(path)}
 
 
-def run(*, target_path: Path, output: Path) -> dict[str, Any]:
+def _source_worker(job: tuple[int, int, int, Path, Parameters]) -> dict[str, Any]:
+    source_index, seed, tick_offset, runtime_root, p = job
+    return _source(
+        source_index=source_index,
+        seed=seed,
+        tick_offset=tick_offset,
+        runtime_root=runtime_root,
+        p=p,
+    )
+
+
+def _run_sources(*, runtime_root: Path, p: Parameters, max_workers: int) -> list[dict[str, Any]]:
+    if not 1 <= int(max_workers) <= len(SEEDS):
+        raise ValueError(f"CAT-S1 max_workers must be in [1, {len(SEEDS)}]")
+    jobs = [
+        (i, seed, TICK_OFFSETS[i], runtime_root, p)
+        for i, seed in enumerate(SEEDS)
+    ]
+    if int(max_workers) == 1:
+        sources = [_source_worker(job) for job in jobs]
+    else:
+        with ProcessPoolExecutor(max_workers=min(int(max_workers), len(jobs))) as executor:
+            sources = list(executor.map(_source_worker, jobs))
+    return sorted(sources, key=lambda source: int(source["source_index"]))
+
+
+def run(*, target_path: Path, output: Path, max_workers: int = 1) -> dict[str, Any]:
     p = Parameters()
     p.validate()
     verified = verify_target(target_path)
     if not verified["valid"]:
         raise ValueError(f"CAT-S1 target invalid: {verified}")
     runtime_root = output.parent / f"{output.stem}_runtime"
-    sources = [
-        _source(source_index=i, seed=seed, tick_offset=TICK_OFFSETS[i], runtime_root=runtime_root, p=p)
-        for i, seed in enumerate(SEEDS)
-    ]
+    sources = _run_sources(runtime_root=runtime_root, p=p, max_workers=int(max_workers))
     gate_names = tuple(sources[0]["gates"].keys())
     gate_counts = {
         name: int(sum(bool(source["gates"][name]) for source in sources)) for name in gate_names
@@ -724,11 +748,17 @@ def main(argv: list[str] | None = None) -> None:
     execute = sub.add_parser("run")
     execute.add_argument("--target", type=Path, required=True)
     execute.add_argument("--output", type=Path, required=True)
+    execute.add_argument(
+        "--max-workers",
+        type=int,
+        default=1,
+        help="parallel independent formal sources only; execution setting, not scientific target identity",
+    )
     args = parser.parse_args(argv)
     if args.command == "verify-target":
         print(json.dumps(verify_target(args.target), ensure_ascii=False, indent=2))
     else:
-        result = run(target_path=args.target, output=args.output)
+        result = run(target_path=args.target, output=args.output, max_workers=args.max_workers)
         print(json.dumps({k: result[k] for k in ("stage", "status", "qualified", "qualified_sources", "gate_counts")}, ensure_ascii=False, indent=2))
 
 
