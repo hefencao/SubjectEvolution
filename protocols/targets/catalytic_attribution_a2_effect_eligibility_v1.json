@@ -1,0 +1,61 @@
+{
+  "schema": "se-catalytic-attribution-a2-effect-eligibility-target-v1",
+  "stage": "CAT-A2",
+  "status": "PREREGISTERED-EFFECT-CONDITIONED-ELIGIBILITY-CANDIDATE-AUDIT",
+  "parent_a1_result_sha256": "4aa9e5cf34a05196d8e64051a810c5f1f97392aac87936bb0341f67cd83ddacd",
+  "parent_a1_commit_sha": "9a0223e504ba6d55f76242545549f76ffe79b927",
+  "effect_eligibility_substrate_commit_sha": "f3b0c6601167095f03ac68ffba30f5f2267d6674",
+  "development_seeds_excluded": [
+    2991,
+    2992
+  ],
+  "seeds": [
+    497822246,
+    754656645,
+    1996186353,
+    469220848,
+    830726114,
+    1460506976,
+    1091161562,
+    547363483
+  ],
+  "tick_offsets": [
+    1872722,
+    8410838,
+    2824924,
+    4822727,
+    4195181,
+    5258825,
+    1401725,
+    6471508
+  ],
+  "parameters": {
+    "episodes": 16,
+    "required_sources": 7,
+    "capacity_per_subject": 4,
+    "max_age_ticks": 2
+  },
+  "action_recodings": {
+    "rest-contained": [
+      0,
+      5
+    ],
+    "signal-contained": [
+      5,
+      0
+    ]
+  },
+  "development_disclosure": [
+    "seed 2991: both REST-contained and SIGNAL-contained recodings passed state-change establishment, no-op/staging rejection, fixed expiry and same-relation supersession",
+    "seed 2992: independently reproduced the same seven candidate-owner gates under both action recodings"
+  ],
+  "delayed_consequence_or_objective_provenance_owner_input": false,
+  "subject_graph_input": false,
+  "policy_input": false,
+  "modulation_authorized": false,
+  "live_write_authorized": false,
+  "credit_assignment_owner_claim_authorized": false,
+  "feedback_learning_claim_authorized": false,
+  "formal_interpretation_boundary": "Passing qualifies only effect-conditioned candidate establishment and bounded lifecycle. It does not show that a delayed consequence can select the correct candidate without an oracle.",
+  "next_if_qualified": "Preregister delayed association over effect-conditioned candidates with mismatched-relation, stale/expired, competing-live-effect and staging causal cuts; no evaluator event-ID routing and no modulation/live-write."
+}
