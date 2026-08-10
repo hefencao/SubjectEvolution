@@ -1,0 +1,37 @@
+{
+  "schema": "se-catalytic-attribution-a5-assessment-v1",
+  "stage": "CAT-A5",
+  "formal_result_sha256": "f6836584b5bec0755a6579b1ce788aeedba95f68c26eb762558562bc484d9a7c",
+  "target_sha256": "160c0c73ed238e354a96cc05faeb6b00c61ae2a8fb0a37366015b5e4954962b5",
+  "qualified": true,
+  "qualified_sources": 8,
+  "required_sources": 7,
+  "gate_counts": {
+    "enough_contained_contested_events": 8,
+    "enough_exposed_realized_transfer_events": 8,
+    "enough_exposed_no_source_events": 8,
+    "ordinary_event_routes_to_current_carrier_relation": 8,
+    "relation_metadata_selects_exact_effect_candidate": 8,
+    "contained_contest_event_is_presence_plus_zero_displacement": 8,
+    "exposed_success_event_has_positive_realized_displacement": 8,
+    "no_source_failure_is_intentionally_ambiguous_with_zero_displacement": 8,
+    "no_attempt_produces_no_carrier_event": 8,
+    "explicit_staging_origin_produces_no_subject_event": 8,
+    "event_schema_excludes_privileged_credit_fields": 8
+  },
+  "route_decision": "ADVANCE-TO-BOUNDED-INTERACTION-EVENT-RECEPTION-LIFECYCLE",
+  "interpretation": "Ordinary carrier-side OI1 settlements can materialize a two-coordinate low-semantic physical interaction event, while stable relation metadata remains internal and privileged credit/evaluator fields remain absent. Deliberate [1,0] ambiguity between contained contest loss and no-source-material demonstrates that the carrier is not a correctness/failure label.",
+  "execution_equivalence": "The formal --max-workers 8 run completed in 6.28 s. A separate --max-workers 1 rerun completed in 17.89 s and produced an identical scientific payload after removing execution metadata; canonical scientific SHA-256 was f50d752d989f6c662fb1226eed0d4c052d6f7e8c425144b340f3791251de1b46 for both.",
+  "subject_vm_reception_qualified": false,
+  "credit_magnitude_or_sign_qualified": false,
+  "modulation_or_live_write_authorized": false,
+  "claims_not_authorized": [
+    "the event is already scheduled or retained in ordinary Subject VM",
+    "internal relation_id/event_id may be exposed as Subject carrier coordinates",
+    "requester integrity damage, failure reason, evaluator ancestry, reward/value/fitness may be added to the carrier",
+    "credit magnitude or sign is qualified",
+    "Subject Graph modulation/live-write is qualified",
+    "feedback-dependent behavior or chronic selection is qualified"
+  ],
+  "next": "Add a bounded ordinary reception lifecycle for the low-semantic event, independently qualify intended receiver/timing/expiry/ordering and no privileged-ID leakage, then test attribution-owned association to the A2/A3 effect candidate before any modulation."
+}
