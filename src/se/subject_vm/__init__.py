@@ -206,6 +206,13 @@ from .topology_evolution import (
     SubjectVMTopologyPhysicalCostBatch,
     build_topology_physical_cost_batch,
 )
+from .effect_eligibility import (
+    EFFECT_CONDITIONED_ELIGIBILITY_SCHEMA,
+    OBJECT_CUSTODY_RELATION_KIND,
+    SubjectVMEffectEligibilityAccounting,
+    SubjectVMEffectEligibilityCandidate,
+    SubjectVMEffectEligibilityOwner,
+)
 from .eligibility import (
     SubjectVMLocalEligibilityUsage,
     advance_local_eligibility,
@@ -466,6 +473,11 @@ __all__ = [
     "SubjectVMLocalEligibilityUsage",
     "ACTIVATION_PHASE_MASK",
     "LOCAL_ELIGIBILITY_FLAG",
+    "SubjectVMEffectEligibilityOwner",
+    "SubjectVMEffectEligibilityCandidate",
+    "SubjectVMEffectEligibilityAccounting",
+    "OBJECT_CUSTODY_RELATION_KIND",
+    "EFFECT_CONDITIONED_ELIGIBILITY_SCHEMA",
     "OP_LINEAR",
     "OP_RETAINED_LINEAR",
     "OP_RETAINED_TANH",
