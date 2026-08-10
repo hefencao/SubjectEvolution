@@ -1,0 +1,62 @@
+{
+  "schema": "se-subject-vm-feedback-ingress-fbi2-source-health-decision-v1",
+  "project_version": "0.193.0",
+  "task_type": "MAIN-EXP",
+  "stage": "FB-I2",
+  "status": "qualified-controlled-feedback-mutation-and-cost-source-health",
+  "preregistered_target": "protocols/targets/subject_vm_feedback_ingress_fbi2_source_health_v1.json",
+  "study_definition": "studies/d1z_subject_vm_feedback_ingress_fbi2_source_health_v1/study.json",
+  "formal_assessment_fixture": "tests/fixtures/subject_vm_feedback_ingress_fbi2_source_health.json",
+  "assessment_file_sha256": "42439e93216d1c9eca373bdb5ba30a7b0854865a0d0d5cff77c3384f41e4d326",
+  "study_sha256": "a43a4c7f3f6a129700b31b2fc8c506374d3e39e24d245447c5fce6ea428d7772",
+  "seed_count": 3,
+  "qualified_seed_count": 3,
+  "source_health_contract": {
+    "zero_mutation_exact_inheritance": true,
+    "mutation_exposed": true,
+    "variant_persistence_observed": true,
+    "path_bound_respected": true,
+    "lifetime_feedback_never_inherited": true,
+    "physical_cost_content_invariant": true,
+    "clone_checkpoint_exact": true,
+    "stable_population_through_four_replacements": true,
+    "selection_enabled": false,
+    "simulation_rng_consumed_by_feedback_mutation": false,
+    "physical_cost_reads_feedback_content": false,
+    "maximum_simultaneous_feedback_paths": 4
+  },
+  "observed_ranges": {
+    "mutated_births": [
+      16,
+      20
+    ],
+    "port_mutations": [
+      16,
+      18
+    ],
+    "gate_mutations": [
+      6,
+      11
+    ],
+    "final_unique_structure_count": [
+      13,
+      14
+    ],
+    "retained_variant_exact_fraction": [
+      0.72,
+      0.8
+    ],
+    "max_observed_active_paths": [
+      4,
+      4
+    ]
+  },
+  "interpretation": {
+    "fbi2_evolvable_cost_substrate_authorized": true,
+    "ecological_turnover_authorized": false,
+    "natural_selection_claim_authorized": false,
+    "reinforcement_learning_claim_authorized": false,
+    "sg11_reopened": false,
+    "next_stage": "FB-I3 real ecological turnover/source-health at a prequalified physical cost scale before any intact-vs-correspondence-shuffle selection panel"
+  }
+}

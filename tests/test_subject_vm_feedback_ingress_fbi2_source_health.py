@@ -1,5 +1,6 @@
 from __future__ import annotations
 
+import json
 from pathlib import Path
 
 from se.experiments.subject_vm_feedback_ingress_fbi2_source_health import (
@@ -36,3 +37,10 @@ def test_fbi2_source_health_smoke_qualifies_without_selection(tmp_path: Path) ->
         assert control["final_founder_exact_fraction"] == 1.0
         assert variation["final_unique_structure_count"] > 1
         assert variation["max_observed_active_paths"] <= 4
+
+    fixture = json.loads(
+        Path("tests/fixtures/subject_vm_feedback_ingress_fbi2_source_health.json").read_text()
+    )
+    assert report["study_sha256"] == fixture["study_sha256"]
+    assert fixture["passed"] is True
+    assert all(fixture["qualification_gates"].values())

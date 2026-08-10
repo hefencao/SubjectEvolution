@@ -1,0 +1,63 @@
+{
+  "schema": "se-subject-vm-feedback-ingress-fbi2-source-health-assessment-v1",
+  "project_version": "0.193.0",
+  "study_sha256": "a43a4c7f3f6a129700b31b2fc8c506374d3e39e24d245447c5fce6ea428d7772",
+  "seed_count": 3,
+  "seeds": [
+    17321,
+    17322,
+    17323
+  ],
+  "status": "qualified-controlled-feedback-mutation-and-cost-source-health",
+  "passed": true,
+  "qualification_gates": {
+    "zero_mutation_exact_inheritance": true,
+    "mutation_exposed": true,
+    "variant_persistence_observed": true,
+    "path_bound_respected": true,
+    "lifetime_feedback_never_inherited": true,
+    "physical_cost_content_invariant": true,
+    "clone_checkpoint_exact": true
+  },
+  "observed_ranges": {
+    "mutated_births": [
+      16,
+      20
+    ],
+    "port_mutations": [
+      16,
+      18
+    ],
+    "gate_mutations": [
+      6,
+      11
+    ],
+    "final_unique_structure_count": [
+      13,
+      14
+    ],
+    "retained_variant_exact_fraction": [
+      0.72,
+      0.8
+    ],
+    "max_observed_active_paths": [
+      4,
+      4
+    ]
+  },
+  "qualification": {
+    "fbi2_evolvable_cost_substrate_authorized": true,
+    "ecological_turnover_authorized": false,
+    "natural_selection_claim_authorized": false,
+    "reinforcement_learning_claim_authorized": false,
+    "sg11_reopened": false,
+    "next_stage": "FB-I3 real ecological turnover/source-health at a prequalified physical cost scale before any intact-vs-correspondence-shuffle selection panel"
+  },
+  "forbidden_claims": [
+    "fitness advantage",
+    "natural selection for feedback use",
+    "reinforcement learning qualified",
+    "SG-11 attribution reopened",
+    "long-horizon persistence/generalization"
+  ]
+}
