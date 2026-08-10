@@ -67,7 +67,7 @@ SubjectEvolution
 │   ├── [DONE-NOT-QUALIFIED] FB-I4：8/8 source 有效，但 whole-event holder shuffle 的 final/repeated path 门仅 3/8、4/8，final contribution-rate 3/8；只否定 self-holder complete-event 一致优势
 │   ├── [DONE-NOT-QUALIFIED-FROZEN] FB-I5：consequence-only control 8/8 source 有效，但 final fact-path prevalence 仅 3/8、repeated 4/8、final fact-gate mass 3/8；正式证据已冻结，不授权 FB-I6 指标/阈值追逐，路线恢复转向 SG-06 relation/topology capacity
 │   ├── [DONE-QUALIFIED-CONTROLLED] SG-06A bounded graph birth evolution：3/3 clean-graph source-health 通过；八类 mutation family 有 exposure，relation-capable/compositional structure 跨代出现并保留，bounds/cost/repeatability/clone/checkpoint exact；selection/useful network 未授权
-│   ├── [ACTIVE-PREREGISTERED] Feedback relation reachability：clean founder + SG-06A topology + FB-I2 feedback mutation，3 seed×16 lineage×6 replacement、selection-off；只要求 Action-family 与 Fact-family feedback 共同进入同一 Action-readout ancestry，不按具体坐标赋义
+│   ├── [DONE-NOT-QUALIFIED] Feedback relation reachability：3/3 valid 但仅1/3形成 Action-family+Fact-family→同一 Action-readout ancestry；搜索空间非空，失败定位为全空图 mutation-only compositional standing-variation 供给不稳定，禁止加代数/提高 mutation rescue，转 role-free neutral mixing bootstrap
 │   ├── [DONE-PREREQUISITE] COMM-C1～C3：neutral receiver seam、legacy adapter、role-neutral Subject Graph sender projection与content-independent cost
 │   ├── [DONE] COMM-C4/C4b：generic shuffle未资格；balanced-opposite版完整因果通信链资格
 │   ├── [DONE-REPLICATED] COMM-C5/C5R固定instrument生态桥；原panel support最低12，独立`15201～15206` support最低11，72/72均有效

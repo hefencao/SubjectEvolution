@@ -28,3 +28,13 @@ consequence-only intervention 保持 holder、event identity 与上一实际 Act
 路线恢复将剩余问题定位到 substrate capacity：FB-I5 固定 scaffold 的每个 Action readout node 只能读取一个 feedback coordinate，并且普通 node/edge topology 尚无 birth-evolution owner，所以多坐标 relation 与 Action×consequence conjunction 并不一般可达。该负结果因此否定的是**当前 fixed single-port scaffold 上的一致 consequence-sensitive selection**，不否定更丰富通用 Subject Graph 中的 feedback learning。下一 prerequisite 转为 SG-06A role-neutral generic graph birth evolution；在其 clean-graph heredity/neutralization/cost/source-health 资格前不创建 FB-I6。
 
 机器决定：`protocols/decisions/subject_vm_feedback_ingress_fbi5_action_consequence_selection_v1.json`。
+
+## Clean-graph feedback relation reachability
+
+在 SG-06A generic topology 与 FB-I2 feedback mutation 均已独立资格后，冻结 panel 从 exactly-empty founder graph 出发，以 `16` lineage、`6` 次完整 replacement、`selection_enabled=false` 检验 Action-family 与 Fact-family feedback 是否能经普通 edge ancestry 汇入同一 Action readout。target SHA 为 `280666793ab557de3b684092df564a548f7f0846e8502bc94bc60e70baaca2a5`，study SHA 为 `ba586f082150b805663870ac0c060614c5ca2368443b315f45e304446c8d271f`。
+
+正式结果仅 `1/3` seed 通过，因此预注册的 robust reachability gate 失败。`1736594934` 在第 6 replacement 首次形成 1 个 joint readout ancestry motif；`684391221` 与 `2120878435` 最终均已有 Action-family feedback、Fact-family feedback、Action output 与大量 generic edge mutation，但没有在同一 lineage/readout ancestry 中闭合。zero-mutation 与 topology-only controls、specialized-ingress isolation、closed-form cost、repeatability、clone/checkpoint 均保持。
+
+这不是“relation search space 不存在”：冻结 panel 已实际观察到 motif；失败的是**从全空图仅靠 mutation 在固定六代内跨 source 稳定提供 compositional standing variation**。禁止通过增加 replacement、提高 mutation probability 或挑 seed rescue。按 COMM-C8a→C8b/C8b2 已接受的治理先例，下一 prerequisite 可使用 study-only、role-free、behavior-neutral generic mixing standing variation，但 founder feedback ports 必须保持全空，bootstrap 本身不得称为 evolved topology 或 feedback learning。
+
+机器决定：`protocols/decisions/subject_vm_feedback_relation_reachability_v1.json`。

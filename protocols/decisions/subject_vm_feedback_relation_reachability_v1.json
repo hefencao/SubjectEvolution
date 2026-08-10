@@ -1,0 +1,59 @@
+{
+  "schema": "se-subject-vm-feedback-relation-reachability-decision-v1",
+  "status": "DONE-NOT-QUALIFIED-MUTATION-ONLY-COMPOSITION-DENSITY",
+  "project_version": "0.193.0",
+  "task_title": "[MAIN-EXP] subject-vm: freeze clean-graph feedback relation reachability result",
+  "target_sha256": "280666793ab557de3b684092df564a548f7f0846e8502bc94bc60e70baaca2a5",
+  "study_sha256": "ba586f082150b805663870ac0c060614c5ca2368443b315f45e304446c8d271f",
+  "valid_seed_count": 3,
+  "qualified_seed_count": 1,
+  "qualified": false,
+  "seed_summary": [
+    {
+      "seed": 1736594934,
+      "seed_qualified": true,
+      "final_action_feedback_subjects": 5,
+      "final_fact_feedback_subjects": 11,
+      "final_action_output_subjects": 14,
+      "final_joint_readout_ancestry_subjects": 1,
+      "joint_motif_exposures": 1
+    },
+    {
+      "seed": 684391221,
+      "seed_qualified": false,
+      "final_action_feedback_subjects": 4,
+      "final_fact_feedback_subjects": 11,
+      "final_action_output_subjects": 13,
+      "final_joint_readout_ancestry_subjects": 0,
+      "joint_motif_exposures": 0
+    },
+    {
+      "seed": 2120878435,
+      "seed_qualified": false,
+      "final_action_feedback_subjects": 2,
+      "final_fact_feedback_subjects": 9,
+      "final_action_output_subjects": 13,
+      "final_joint_readout_ancestry_subjects": 0,
+      "joint_motif_exposures": 0
+    }
+  ],
+  "route_recovery": {
+    "search_space_impossible": false,
+    "joint_motif_observed_in_frozen_panel": true,
+    "all_failed_seeds_still_exposed_action_feedback_fact_feedback_and_action_outputs": true,
+    "mutation_only_compositional_supply_robust_across_sources": false,
+    "increase_replacement_generations_or_mutation_probability_as_rescue_authorized": false,
+    "standing_variation_precedent": "COMM-C8a->C8b/C8b2",
+    "next_prerequisite": "study-only role-free behavior-neutral generic mixing standing variation with founder feedback ports empty"
+  },
+  "authorization": {
+    "clean_graph_feedback_relation_reachability_robust": false,
+    "feedback_relation_search_space_nonempty": true,
+    "fitness_selection": false,
+    "feedback_learning": false,
+    "reinforcement_learning": false,
+    "topology_origin_required_for_feedback_selection": false
+  },
+  "interpretation": "The frozen no-selection panel reaches the registered Action-family + Fact-family feedback ancestry motif in only 1/3 seeds, so the preregistered robust reachability gate fails. This does not show an impossible search space: one source reaches the motif, and both failed sources separately contain Action-family feedback paths, Fact-family feedback paths, Action outputs, and substantial generic topology mutation. The unresolved bottleneck is sparse mutation-only compositional standing-variation supply from an exactly empty graph within the frozen six replacements. Do not rescue by extending replacements or increasing mutation probabilities. Following the already accepted COMM-C8 precedent, the next prerequisite may use a study-only role-free standing-variation bootstrap that is behavior-neutral before feedback paths appear; bootstrap structure must not be called evolved topology.",
+  "next_gate": "Qualify a role-free, stable-identity/permutation-invariant generic mixing standing-variation scaffold with all founder feedback/signal/recall/target inputs disabled, exact zero behavioral contribution before feedback mutation, bounded inherited topology cost, and no environment/outcome/lineage-role input. Then separately verify that FB-I2 mutation can populate Action-family and Fact-family feedback paths on that substrate without fitness selection before any chronic correspondence-selection experiment."
+}
