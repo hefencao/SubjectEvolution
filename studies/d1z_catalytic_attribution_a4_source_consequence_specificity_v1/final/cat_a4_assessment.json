@@ -1,0 +1,28 @@
+{
+  "schema": "se-catalytic-attribution-a4-assessment-v1",
+  "stage": "CAT-A4",
+  "formal_result_sha256": "efb1e45fbb0d1665a5125ab080c78c2d910fa8c851a16a9e2cbaf3adccd3fa20",
+  "target_sha256": "1672476ee90311be519ee9b9a28e736d854a38a5eefc3f92954b0a2ba80a205d",
+  "qualified": true,
+  "qualified_sources": 8,
+  "required_sources": 7,
+  "gate_counts": {
+    "enough_real_contested_consequences": 8,
+    "objective_ancestry_still_exact": 8,
+    "requester_consequence_is_real_and_persists": 8,
+    "causal_source_direct_surface_equal_except_legacy_partner_energy": 8,
+    "legacy_partner_energy_has_unrelated_nointeraction_counterexample": 8,
+    "paired_control_has_no_interaction_resolution": 8
+  },
+  "route_decision": "ADVANCE-TO-LOW-SEMANTIC-INTERACTION-CONSEQUENCE-EVENT-SUBSTRATE",
+  "interpretation": "The A3-associated requester consequence is real and persistent, but current causal-source entity/ENV-D/signal/message/FB-I1 surfaces contain no relation-bound direct difference. Legacy partner_energy is only an occasional indirect downstream difference and has a no-interaction causal counterexample.",
+  "formal_partner_energy_observation": "Across formal sources, contested support showed partner_energy differences in 0-2 episodes/source, while every source had unrelated no-interaction energy perturbations that changed the same carrier.",
+  "claims_not_authorized": [
+    "evaluator requester_integrity_damage may be routed directly into Subject Graph",
+    "legacy partner_energy is a causal attribution signal",
+    "a specific interaction consequence carrier has been qualified",
+    "credit magnitude/sign or modulation/live-write is qualified",
+    "feedback-dependent behavior or chronic selection is qualified"
+  ],
+  "next": "Design a low-semantic physically received interaction-event substrate for involved subjects. Its content/reception must not include evaluator ancestry IDs, fitness/value, or privileged counterparty internal state; qualify reception and causal cuts before credit/modulation."
+}
