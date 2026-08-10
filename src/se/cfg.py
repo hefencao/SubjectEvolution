@@ -312,6 +312,9 @@ class EnvironmentConfig:
     environment_object_detection_threshold: float = 0.0
     environment_object_contested_access_schema: str = "disabled"
     environment_object_contained_access_base_probability: float = 0.0
+    # Compatibility default for active ENV-E3 contested access is 0.5. Disabled
+    # configurations keep this field at 0.0 and strip it from config identity.
+    environment_object_exposed_access_base_probability: float = 0.0
     environment_object_contested_agility_scale: float = 0.0
     # Objective manipulation/contest settlement costs. These are physical
     # world costs, not reward/value channels. Disabled/default zero remains inert.
@@ -1291,6 +1294,17 @@ def load_config(path: str | Path) -> SimulationConfig:
             ),
             environment_object_contained_access_base_probability=float(
                 _require(raw, "environment").get("environment_object_contained_access_base_probability", 0.0)
+            ),
+            environment_object_exposed_access_base_probability=float(
+                _require(raw, "environment").get(
+                    "environment_object_exposed_access_base_probability",
+                    0.5
+                    if _require(raw, "environment").get("environment_object_custody_schema", "disabled")
+                    == "identity-preserving-object-custody-v1"
+                    and _require(raw, "environment").get("environment_object_contested_access_schema", "disabled")
+                    == "detection-agility-contested-access-v1"
+                    else 0.0,
+                )
             ),
             environment_object_contested_agility_scale=float(
                 _require(raw, "environment").get("environment_object_contested_agility_scale", 0.0)
@@ -2597,6 +2611,7 @@ def validate_config(cfg: SimulationConfig) -> None:
         float(cfg.environment.environment_object_contained_structure_scale),
         float(cfg.environment.environment_object_detection_threshold),
         float(cfg.environment.environment_object_contained_access_base_probability),
+        float(cfg.environment.environment_object_exposed_access_base_probability),
         float(cfg.environment.environment_object_contested_agility_scale),
     )
     if custody_schema == "disabled":
@@ -2607,17 +2622,22 @@ def validate_config(cfg: SimulationConfig) -> None:
             raise ValueError("ENV-E3 custody requires the sparse object substrate")
         if contest_schema not in {"disabled", "detection-agility-contested-access-v1"}:
             raise ValueError("environment_object_contested_access_schema is invalid")
-        emission_scale, structure_scale, detection_threshold, base_access, agility_scale = custody_values
+        (
+            emission_scale, structure_scale, detection_threshold, contained_base_access,
+            exposed_base_access, agility_scale,
+        ) = custody_values
         if not (0.0 <= emission_scale <= 1.0 and 0.0 <= structure_scale <= 1.0):
             raise ValueError("ENV-E3 contained exposure scales must be in [0,1]")
         if not math.isfinite(detection_threshold) or detection_threshold < 0.0:
             raise ValueError("ENV-E3 detection threshold must be finite and non-negative")
         if contest_schema == "disabled":
-            if base_access != 0.0 or agility_scale != 0.0:
+            if contained_base_access != 0.0 or exposed_base_access != 0.0 or agility_scale != 0.0:
                 raise ValueError("disabled ENV-E3 contested access requires inert contest settings")
         else:
-            if not (0.0 < base_access < 1.0):
+            if not (0.0 < contained_base_access < 1.0):
                 raise ValueError("ENV-E3 contained access base probability must be in (0,1)")
+            if not (0.0 < exposed_base_access < 1.0):
+                raise ValueError("ENV-E3 exposed access base probability must be in (0,1)")
             if not math.isfinite(agility_scale) or agility_scale <= 0.0:
                 raise ValueError("ENV-E3 contested agility scale must be positive and finite")
 

@@ -45,6 +45,20 @@ def _nested_tuple(value: Any) -> Any:
     return value
 
 
+def _strip_env_e3_exposed_access_compat_default(environment: Any) -> None:
+    """Preserve frozen ENV-E3 identities after exposing the old 0.5 constant."""
+    if not isinstance(environment, dict):
+        return
+    if (
+        environment.get("environment_object_custody_schema", "disabled")
+        == "identity-preserving-object-custody-v1"
+        and environment.get("environment_object_contested_access_schema", "disabled")
+        == "detection-agility-contested-access-v1"
+        and float(environment.get("environment_object_exposed_access_base_probability", 0.5)) == 0.5
+    ):
+        environment.pop("environment_object_exposed_access_base_probability", None)
+
+
 def strip_inactive_signal_target_selection(payload: dict[str, Any]) -> dict[str, Any]:
     """Remove the exact inert legacy receiver-target selector extension."""
     policy = payload.get("policy", {})
@@ -79,6 +93,7 @@ def strip_inactive_signal_target_selection(payload: dict[str, Any]) -> dict[str,
         ):
             if float(environment.get(key, 0.0)) == 0.0:
                 environment.pop(key, None)
+        _strip_env_e3_exposed_access_compat_default(environment)
 
     information = payload.get("information", {})
     if (
@@ -201,6 +216,7 @@ def strip_checkpoint_inactive_extensions(payload: dict[str, Any]) -> dict[str, A
         and float(environment.get("environment_object_contained_structure_scale", 0.0)) == 0.0
         and float(environment.get("environment_object_detection_threshold", 0.0)) == 0.0
         and float(environment.get("environment_object_contained_access_base_probability", 0.0)) == 0.0
+        and float(environment.get("environment_object_exposed_access_base_probability", 0.0)) == 0.0
         and float(environment.get("environment_object_contested_agility_scale", 0.0)) == 0.0
     ):
         for key in (
@@ -210,12 +226,14 @@ def strip_checkpoint_inactive_extensions(payload: dict[str, Any]) -> dict[str, A
             "environment_object_contained_structure_scale",
             "environment_object_detection_threshold",
             "environment_object_contained_access_base_probability",
+            "environment_object_exposed_access_base_probability",
             "environment_object_contested_agility_scale",
             "environment_object_custody_transition_energy_cost",
             "environment_object_contested_failure_integrity_cost",
             "environment_object_contained_maintenance_energy_cost",
         ):
             environment.pop(key, None)
+    _strip_env_e3_exposed_access_compat_default(environment)
 
     information = payload.get("information", {})
     if isinstance(information, dict):
@@ -449,6 +467,7 @@ def strip_inactive_extensions(payload: dict[str, Any]) -> dict[str, Any]:
         and float(environment.get("environment_object_contained_structure_scale", 0.0)) == 0.0
         and float(environment.get("environment_object_detection_threshold", 0.0)) == 0.0
         and float(environment.get("environment_object_contained_access_base_probability", 0.0)) == 0.0
+        and float(environment.get("environment_object_exposed_access_base_probability", 0.0)) == 0.0
         and float(environment.get("environment_object_contested_agility_scale", 0.0)) == 0.0
     ):
         for key in (
@@ -458,12 +477,14 @@ def strip_inactive_extensions(payload: dict[str, Any]) -> dict[str, Any]:
             "environment_object_contained_structure_scale",
             "environment_object_detection_threshold",
             "environment_object_contained_access_base_probability",
+            "environment_object_exposed_access_base_probability",
             "environment_object_contested_agility_scale",
             "environment_object_custody_transition_energy_cost",
             "environment_object_contested_failure_integrity_cost",
             "environment_object_contained_maintenance_energy_cost",
         ):
             environment.pop(key, None)
+    _strip_env_e3_exposed_access_compat_default(environment)
 
     if (
         environment.get("signal_propagation_schema", "uniform-isotropic-v1")
@@ -609,6 +630,7 @@ def strip_inactive_extensions(payload: dict[str, Any]) -> dict[str, Any]:
         ):
             if float(environment.get(key, 0.0)) == 0.0:
                 environment.pop(key, None)
+        _strip_env_e3_exposed_access_compat_default(environment)
 
     policy = result.get("policy", {})
     if (

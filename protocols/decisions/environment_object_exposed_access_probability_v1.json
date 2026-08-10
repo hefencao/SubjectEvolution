@@ -1,0 +1,28 @@
+{
+  "schema": "se-environment-object-exposed-access-probability-decision-v1",
+  "stage": "ENV-E3B",
+  "status": "implemented-parameterized-physical-baseline",
+  "task": "[EVOLVE-ENV] environment: parameterize exposed contested-access baseline",
+  "root_cause": "ENV-E3 previously hard-coded exposed contested-access base probability at 0.5; a failed exposed response therefore made an initiator lose about half of equal-agility contests and receive the same objective failure consequence, creating an unintended free-punishment path in catalytic selection calibration",
+  "world_contract": {
+    "contained_access_base_probability": "existing objective physical parameter",
+    "exposed_access_base_probability": "new objective physical parameter replacing the old hard-coded 0.5 constant",
+    "legacy_active_env_e3_default": 0.5,
+    "disabled_default": 0.0,
+    "subject_visible": false,
+    "reads_action_semantics": false,
+    "reads_lineage_population_fitness_or_outcome": false,
+    "scalar_reward_channel": false
+  },
+  "identity_contract": {
+    "legacy_active_env_e3_value_0_5_is_stripped_from_canonical_identity": true,
+    "non_compatibility_values_remain_in_canonical_identity": true,
+    "frozen_env_e3_config_identity_preserved": true
+  },
+  "scientific_boundary": {
+    "reason_for_parameterization": "permit a separately preregistered catalytic world to make ineffective exposed responses physically likely to lose access without changing historical ENV-E3 studies",
+    "does_not_authorize": "retrospective W0/W0R/W1A reinterpretation or chronic feedback selection",
+    "next": "calibrate and preregister a lifecycle-level catalytic selection substrate where random action can persist but is weak, ineffective static policies fail to reproduce or survive long-term, context-effective policy expands, and successful response imposes objective requester consequence"
+  },
+  "decision_sha256": "170758cc16b408c539fda7fef17c94e688d7521ddbf57514668b8ae66d98b93e"
+}

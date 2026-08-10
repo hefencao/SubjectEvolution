@@ -82,6 +82,7 @@ class ObjectCustodySystem:
     contained_structure_scale: float
     detection_threshold: float
     contained_access_base_probability: float
+    exposed_access_base_probability: float
     contested_agility_scale: float
     transition_energy_cost: float
     contested_failure_integrity_cost: float
@@ -117,6 +118,7 @@ class ObjectCustodySystem:
             contained_structure_scale=float(e.environment_object_contained_structure_scale),
             detection_threshold=float(e.environment_object_detection_threshold),
             contained_access_base_probability=float(e.environment_object_contained_access_base_probability),
+            exposed_access_base_probability=float(e.environment_object_exposed_access_base_probability),
             contested_agility_scale=float(e.environment_object_contested_agility_scale),
             transition_energy_cost=float(e.environment_object_custody_transition_energy_cost),
             contested_failure_integrity_cost=float(e.environment_object_contested_failure_integrity_cost),
@@ -784,7 +786,7 @@ class ObjectCustodySystem:
         if int(mode) == int(ObjectCustodyMode.ATTACHED_CONTAINED):
             base = self.contained_access_base_probability
         else:
-            base = 0.5
+            base = self.exposed_access_base_probability
         base = float(np.clip(base, 1e-9, 1.0 - 1e-9))
         logit = math.log(base / (1.0 - base)) + self.contested_agility_scale * (actor_agility - carrier_agility)
         probability = 1.0 / (1.0 + math.exp(-float(np.clip(logit, -60.0, 60.0))))
@@ -810,6 +812,7 @@ class ObjectCustodySystem:
             "detection_threshold": self.detection_threshold,
             "contested_access_schema": self.contested_access_schema,
             "contained_access_base_probability": self.contained_access_base_probability,
+            "exposed_access_base_probability": self.exposed_access_base_probability,
             "contested_agility_scale": self.contested_agility_scale,
             "transition_energy_cost": self.transition_energy_cost,
             "contested_failure_integrity_cost": self.contested_failure_integrity_cost,

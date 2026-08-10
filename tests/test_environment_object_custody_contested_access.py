@@ -55,6 +55,7 @@ def test_disabled_env_e3_is_identity_inert() -> None:
         "environment_object_contained_structure_scale",
         "environment_object_detection_threshold",
         "environment_object_contained_access_base_probability",
+        "environment_object_exposed_access_base_probability",
         "environment_object_contested_agility_scale",
     ):
         assert key not in payload
@@ -217,6 +218,34 @@ def test_normal_run_has_no_hidden_custody_transition_and_keeps_strict_provenance
     assert sim.scientific_validity()["strict_unintervened_baseline"] is True
 
 
+def test_exposed_access_probability_is_explicit_and_backward_compatible(tmp_path: Path) -> None:
+    base = _small(load_config(ENV_E3))
+    assert base.environment.environment_object_exposed_access_base_probability == pytest.approx(0.5)
+    assert config_sha256(load_config(ENV_E3)) == "fee3b12e21d1f6327c179ee2961a4efaf7366901e90e5b25c3d68dca6e12cfe9"
+    base_payload = strip_inactive_extensions(asdict(load_config(ENV_E3)))["environment"]
+    assert "environment_object_exposed_access_base_probability" not in base_payload
+
+    cfg = replace(
+        base,
+        environment=replace(base.environment, environment_object_exposed_access_base_probability=0.9),
+    )
+    validate_config(cfg)
+    payload = strip_inactive_extensions(asdict(cfg))["environment"]
+    assert payload["environment_object_exposed_access_base_probability"] == pytest.approx(0.9)
+    sim = Simulation(cfg, tmp_path / "sim", backend="cpu")
+    actor, carrier = 0, 1
+    sim.entities.genotype[[actor, carrier], 5] = np.float32(0.0)
+    sim.entities.energy[[actor, carrier]] = np.float32(sim.cfg.entities.max_energy)
+    sim.entities.integrity[[actor, carrier]] = np.float32(1.0)
+    result = sim.environment.object_custody_system.contested_access(
+        cfg=sim.cfg, entities=sim.entities, actor_row=actor, carrier_row=carrier,
+        object_id=int(sim.environment.object_store.object_id[0]),
+        mode=int(ObjectCustodyMode.ATTACHED_EXPOSED), tick=9,
+    )
+    assert result.probability == pytest.approx(0.9)
+    assert sim.environment.object_custody_system.audit_payload()["exposed_access_base_probability"] == pytest.approx(0.9)
+
+
 def test_contained_access_probability_is_lower_than_exposed_at_same_state(tmp_path: Path) -> None:
     sim = Simulation(_small(load_config(ENV_E3)), tmp_path / "sim", backend="cpu")
     custody = sim.environment.object_custody_system
@@ -242,6 +271,7 @@ def test_env_e3_and_sg11_decision_identities_are_canonical() -> None:
     for name in (
         "environment_object_custody_contested_access_v1.json",
         "environment_object_custody_transition_settlement_v1.json",
+        "environment_object_exposed_access_probability_v1.json",
         "subject_vm_thought_event_causal_attribution_behavioral_rewrite_design_v1.json",
     ):
         path = ROOT / "protocols/decisions" / name
@@ -436,6 +466,7 @@ def test_env_e3_inert_extensions_preserve_frozen_config_identities() -> None:
     assert "environment_object_custody_transition_energy_cost" not in environment
     assert "environment_object_contested_failure_integrity_cost" not in environment
     assert "environment_object_contained_maintenance_energy_cost" not in environment
+    assert "environment_object_exposed_access_base_probability" not in environment
 
 
 def test_env_e2_failed_contested_transfer_pays_same_uniform_integrity_consequence(tmp_path: Path) -> None:
