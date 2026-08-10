@@ -18,3 +18,6 @@ analyses/*
 !analyses/README.md
 state/*
 !state/README.md
+
+# Formal experiment runtime scratch is reproducible and not frozen evidence.
+studies/**/final/*_runtime/
