@@ -1,0 +1,36 @@
+{
+  "decision_sha256": "7d964f183a532885e947e83b8cd5456325aca8ea77870f976e607e9b1e0095a9",
+  "independent_source_count_for_contest_draws": 1,
+  "next_boundary": {
+    "do_not_relabel_w0": true,
+    "independent_draw_requirement": "new source panel must vary a preregistered world coordinate that is actually in the contested-access draw key while leaving the physical law and cost parameters unchanged",
+    "new_target_required": true,
+    "preferred_resolution": "source-specific preregistered tick offsets derived before rerun; do not alter entity fitness, outcome, or reward semantics"
+  },
+  "raw_generator_status_preserved": "QUALIFIED_WORLD_ONLY_PHYSICAL_LEVERAGE",
+  "raw_result_canonical_sha256": "d3a96bcd4b5dcf9e1db31673b91a0cd5bc3653ac9db26ed697362732537c35d3",
+  "raw_result_sha256": "e4e4f9ffb23e51ca829649ace73c6d362267cb6f07b5bf1c28bc182e3f6e0a5c",
+  "result_handling": {
+    "directional_world_physics_observation_retained_as_descriptive": true,
+    "eight_source_gate_rejected": true,
+    "feedback_or_fitness_claim_authorized": false,
+    "raw_result_modified": false
+  },
+  "root_cause": {
+    "contested_access_draw_key": "actor_entity_id + carrier_entity_id + object_id + tick",
+    "formal_seed_changes_contest_draws": false,
+    "frozen_random_policy_seeded_separately": true,
+    "initial_actor_carrier_ids_same_across_sources": true,
+    "interpretation": "the eight declared sources replay the same contested-access draw sequence for context-sensitive and both static arms; source replication is therefore pseudo-replication even though the frozen-random mode choices vary by source",
+    "object_id_same_across_sources": true,
+    "simulation_seed_in_contested_draw_key": false,
+    "tick_schedule_same_across_sources": true
+  },
+  "schema": "se-catalytic-custody-world-only-w0-independence-assessment-v1",
+  "scientific_qualification": false,
+  "source_count_declared_by_target": 8,
+  "stage": "CAT-W0",
+  "static_arm_metrics_identical_across_all_declared_sources": true,
+  "status": "INVALID-INDEPENDENT-SOURCE-PANEL",
+  "target_sha256": "7c535bd73e34d69ad9de477ccb36fa7842bb906c54af6bdc13e0010fbe60708b"
+}

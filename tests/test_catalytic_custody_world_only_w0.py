@@ -46,3 +46,18 @@ def test_cat_w0_random_policy_is_context_blind_and_deterministic() -> None:
     ]
     assert first == second
     assert 0 < sum(first) < len(first)
+
+
+def test_cat_w0_independence_assessment_rejects_pseudoreplication() -> None:
+    import json
+    from se.experiments.subject_vm_short_paired_study import _canonical_sha256
+
+    path = ROOT / "protocols/decisions/catalytic_custody_world_only_w0_independence_v1.json"
+    payload = json.loads(path.read_text(encoding="utf-8"))
+    claimed = payload.pop("decision_sha256")
+    assert claimed == _canonical_sha256(payload)
+    assert payload["status"] == "INVALID-INDEPENDENT-SOURCE-PANEL"
+    assert payload["scientific_qualification"] is False
+    assert payload["independent_source_count_for_contest_draws"] == 1
+    assert payload["static_arm_metrics_identical_across_all_declared_sources"] is True
+    assert payload["root_cause"]["simulation_seed_in_contested_draw_key"] is False
