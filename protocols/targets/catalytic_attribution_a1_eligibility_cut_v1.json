@@ -1,0 +1,44 @@
+{
+  "schema": "se-catalytic-attribution-a1-eligibility-cut-target-v1",
+  "stage": "CAT-A1",
+  "status": "PREREGISTERED-TEMPORAL-ELIGIBILITY-CAUSAL-CUT-AUDIT",
+  "parent_a0_result_sha256": "41d119625b7a9c3a8abe337a28155e8032b56c666a1b4394e14609a005eb5577",
+  "parent_a0_commit_sha": "794e22d41ba7be8d2781703cc9679d859d84d8d3",
+  "seeds": [1824277655, 299927990, 1761489529, 682927345, 1288980917, 775599314, 80041710, 359676791],
+  "tick_offsets": [2002544, 6665889, 4076371, 1244213, 8649043, 4849586, 1904539, 3409909],
+  "development_seeds_excluded": [1991, 1992],
+  "arms": ["endogenous-established", "precontained-noop-cut"],
+  "parameters": {
+    "episodes": 16,
+    "required_sources": 7,
+    "minimum_supported_consequences": 8,
+    "eligibility_decay": 0.5,
+    "eligibility_clip": 2.0,
+    "eligibility_max_age_ticks": 2,
+    "feedback_action_coordinate": 0,
+    "eligibility_gate": 1.0,
+    "eligibility_floor": 0.5
+  },
+  "primary_gates": [
+    "endogenous_chain_has_enough_real_consequences",
+    "source_feedback_temporally_overlaps_endogenous_consequence",
+    "endogenous_ground_truth_matches_source_feedback_event",
+    "causal_cut_has_enough_real_consequences",
+    "temporal_eligibility_also_lights_on_noncausal_noop_cut",
+    "causal_cut_has_zero_objective_conditioning_ancestry"
+  ],
+  "development_disclosure": [
+    "seed 1991: endogenous 15/15 temporal overlap and exact objective ancestry; pre-contained/no-op cut 15/15 temporal eligibility false positives with conditioning ancestry zero",
+    "seed 1992: endogenous 16/16 temporal overlap and exact objective ancestry; pre-contained/no-op cut 16/16 temporal eligibility false positives with conditioning ancestry zero"
+  ],
+  "eligibility_source": "ordinary Subject-VM local eligibility marked by a feedback-port node that has no action output",
+  "feedback_coordinate": "previous canonical REST Action one-hot",
+  "objective_provenance_role": "evaluator-ground-truth-only",
+  "objective_provenance_subject_or_graph_input": false,
+  "graph_output_to_policy": false,
+  "live_write_authorized": false,
+  "modulation_authorized": false,
+  "credit_assignment_owner_claim_authorized": false,
+  "no_scalar_reward": true,
+  "next_if_qualified": "reject temporal eligibility alone as a causal owner; preregister effect-conditioned eligibility created only by endogenous objective state-changing action settlement, then test no-op/staging/expiry/competing-effect causal cuts before any modulation"
+}
