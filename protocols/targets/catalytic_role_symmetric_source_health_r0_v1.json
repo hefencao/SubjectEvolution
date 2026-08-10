@@ -1,0 +1,80 @@
+{
+  "schema": "se-catalytic-role-symmetric-source-health-r0-target-v1",
+  "stage": "CAT-R0",
+  "status": "PREREGISTERED-ROLE-SYMMETRIC-SOURCE-HEALTH",
+  "parent_main_sha": "69e15c01fd857a6d5fa64c3f1f2fa6bdfdf91563",
+  "cat_s1_result_sha256": "736a17d4a3731b42d83008987dec4e55493fda46bdd2f899cb346f13c601dc8e",
+  "cat_i0_result_sha256": "783adacce62c29229bd0a3b7688507df433bc59f8ac54556bc3abf352da696a9",
+  "development_seeds": [
+    4001,
+    4002,
+    4003,
+    4004,
+    4005,
+    4101,
+    4102
+  ],
+  "seeds": [
+    2083394467,
+    1888375177,
+    1694788621,
+    2089012008,
+    1679410767,
+    1336143380,
+    853309597,
+    1789437506
+  ],
+  "tick_offsets": [
+    3874041,
+    5065080,
+    5881738,
+    8600778,
+    8646776,
+    5324648,
+    2225974,
+    7442380
+  ],
+  "parameters": {
+    "founders": 64,
+    "max_entities": 192,
+    "cycles": 64,
+    "objects_per_phase": 16,
+    "material_per_channel_per_object": 0.025,
+    "initial_energy": 2.5,
+    "max_energy": 5.0,
+    "base_maintenance_cost": 0.012,
+    "exposed_access_base_probability": 0.95,
+    "contained_access_base_probability": 0.12,
+    "transition_energy_cost": 0.005,
+    "contained_maintenance_energy_cost": 0.02,
+    "contested_failure_integrity_cost": 0.03,
+    "required_sources": 7,
+    "minimum_final_alive_fraction": 0.5,
+    "minimum_births": 1,
+    "minimum_transfer_attempts": 128,
+    "minimum_endogenous_custody_attempts": 128,
+    "minimum_interaction_contested_losses": 1,
+    "minimum_founder_both_role_fraction": 1.0,
+    "maximum_peak_capacity_fraction": 0.75
+  },
+  "requester_owner": "inherited-linear-local-object-intent-v1",
+  "responder_owner": "canonical-action-local-custody-transition-v1",
+  "response_action_map": {
+    "REST": "ATTACHED_CONTAINED",
+    "SIGNAL": "ATTACHED_EXPOSED",
+    "other": "NONE"
+  },
+  "fixed_supply": "16 objects x 4 channels x 0.025 = 1.6 material per world tick; reset every response/request phase regardless of population size",
+  "transient_role_geometry": "16 responder + 16 disjoint requester slots per cycle, source-seed hash-ranked from living entity IDs; role choice does not read lineage/fitness/outcome and does not alter fixed supply or physics",
+  "development_disclosures": [
+    "helper-forced role-symmetric requester scratch seed 2777 caused strong intra-population attrition, motivating ordinary endogenous initiation qualification before R0",
+    "3-object ordinary-owner scratch seeds 4001-4005 showed interaction exposure but insufficient fixed supply / channel accessibility; no formal target used those settings",
+    "16-object fixed 1.6-material-per-world-tick ordinary-owner development with S1 physics and initial_energy=2.5: seed 4101 ended 56 alive / 32 births; seed 4102 ended 59 alive / 26 births; both had all 64 founders in requester and responder roles",
+    "final-code development seeds 4101/4102 initially failed only an overstrict gate requiring every request-phase actor to survive the preceding response phase; before preregistration this was corrected to require the fixed 16-slot schedule and fixed material reset budget, while between-phase actor deaths remain reported as lifecycle outcomes"
+  ],
+  "no_scalar_reward": true,
+  "mutation_enabled": false,
+  "persistent_focal_pressure_identity": false,
+  "feedback_selection_claim_authorized": false,
+  "interpretation_boundary": "Qualifies only staged-geometry role-symmetric source health with ordinary OI1/OA1 owners and ordinary runtime reproduction/death. Does not qualify unconstrained spatial ecology, policy advantage, feedback dependence, or chronic selection."
+}
