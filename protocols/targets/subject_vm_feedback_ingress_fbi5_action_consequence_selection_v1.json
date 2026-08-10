@@ -1,0 +1,54 @@
+{
+  "schema": "se-subject-vm-feedback-ingress-fbi5-action-consequence-selection-target-v1",
+  "status": "PREREGISTERED",
+  "stage": "FB-I5",
+  "fb_i4_negative_study_sha256": "a8a04d98d1413a11c420d8c9aa84517f300e9f76bebef6cab5696746c7e461e2",
+  "turnover_source_config": "studies/d1n_staged_turnover_qualification_v1/frozen/qualification/source_config.json",
+  "subject_base_config": "configs/mvp_small.json",
+  "seeds": [
+    830856774,
+    1413814063,
+    1204287434,
+    730774206,
+    46875080,
+    817298751,
+    455263870,
+    1168044096
+  ],
+  "seed_derivation": "sha256(FB-I4 study sha | FB-I5 | action-consequence-selection-seed | index), first31bits",
+  "seed_derivation_index_range": "0..7",
+  "arms": [
+    "intact-action-consequence-feedback",
+    "shuffled-consequence-correspondence"
+  ],
+  "branch_ticks": 1920,
+  "checkpoints": [480, 960, 1440, 1920],
+  "shared_contract": "both arms use identical D1-N-derived world, zero-founder-feedback 8-Action symmetric scaffold, FB-I2 mutation/path bound/frozen physical cost; only shuffled arm keeps each holder's own event identity and actual sampled Action while deranging the Objective-Fact source fields among same-tick holders",
+  "primary_selection_readout": "living-subject consequence-coordinate feedback-path prevalence: intact minus shuffled",
+  "secondary_required_readout": "living-subject absolute gate mass on consequence-coordinate feedback paths: intact minus shuffled",
+  "descriptive_controls": [
+    "action-coordinate feedback-path prevalence",
+    "action-coordinate absolute gate mass",
+    "full action/fact port histograms",
+    "population size"
+  ],
+  "selection_gate": {
+    "all_8_sources_valid": true,
+    "minimum_sources_with_positive_final_fact_path_prevalence_shift": 7,
+    "minimum_sources_with_positive_fact_path_prevalence_shift_at_two_or_more_checkpoints": 7,
+    "minimum_sources_with_positive_final_fact_gate_abs_mass_shift": 7,
+    "positive_shift_epsilon": 0.0,
+    "numeric_effect_size_floor_added": false
+  },
+  "fbi4_total_path_and_contribution_unit_gates_reused": false,
+  "not_authorized_even_if_qualified": [
+    "general reinforcement learning",
+    "general graph topology evolution",
+    "semantic reward/value",
+    "action-by-consequence conjunction learning",
+    "SG-11 reopening without a new gate"
+  ],
+  "next_if_qualified": "structure-only common-garden plus acute consequence-correspondence shuffle",
+  "turnover_source_config_sha256": "8d22e5c5dab1298ace2af582c3710fc89098fc65a0dc914325de9634a6df4cff",
+  "subject_base_config_sha256": "89bba7e45ab9d33390aa5e38f795282b2fcce60ec06c7d3b157b10b606e236a0"
+}

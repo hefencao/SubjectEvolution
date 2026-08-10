@@ -4,7 +4,7 @@
 - 当前 main 版本：**`0.193.0`**
 - **SG-11R0 重新审查**：A/B/C/D/E0 的既有“窄归因→写→行为”资格结论已降级。B 的因果变量被直接编码且用 searched separating tick 构造完美双解离；C 由 event-ID 奇偶映射 101/102 并人工注入 eligibility/proposal；D 由 target ID 固定映射两个 experiment actuator；E0 虽有 5 candidate/permutation/cut，但 causal score=1、三 distractor=0 且 DAG 不参与 selector。现仅保留各机制 smoke。
 - **SG-11R1～R8**：R1/R2 收口 eligibility + committed proposal/target provenance；R3 收回 runtime-owned candidate；R4 暴露 token-linear 易解；R5 DAG signal 超出 token-linear baseline 但 causal-cut 4/5；R6 residual calibration 4/8，R7 correspondence max-null 0/8且系统性过拒；R8 四个不重叠16-episode support block 的重复证据门也仅 4/8 holdout 通过，并同时出现 intact 过拒与 causal-cut distractor 跨块重复。冻结 R5 task family 上的进一步 calibration audit，SG-11 暂停等待新的内生 evidence representation/multi-history 能力或独立因果任务。
-- **Feedback route recovery / FB-I1～I4**：FB-I1/I2 建立 one-step Action+21D Objective-Fact ingress、bounded birth mutation 与 content-independent physical debit；FB-I3 在真实 D1-N turnover 3/3 资格。FB-I4 8-source whole-event holder shuffle 正式仅 final 3/8、repeated 4/8、contribution-rate 3/8，未资格；路线恢复确认其保留 action→consequence 配对，因此下一门改为 consequence-only correspondence，而不是调阈值或扩 horizon。
+- **Feedback route recovery / FB-I1～I5**：FB-I1/I2 建立 one-step Action+21D Objective-Fact ingress、bounded birth mutation 与 content-independent physical debit；FB-I3 真实 turnover 3/3 资格。FB-I4 whole-event holder shuffle 仅 final 3/8、repeated 4/8，路线恢复确认其保留 action→consequence 配对；FB-I5 已冻结 consequence-only control、新独立 seed 与 fact-port prevalence/gate-mass 7/8 门。
 - 当前边界：**C8d 原 panel 与独立复制均确认 transport-mediated founder-lineage demographic response；C8e 的 8/8 source 操纵/健康有效，但预注册 equal-weight communication-capacity 方向性门仅 final 4/8、repeated 4/8，为正式 `DONE-NOT-QUALIFIED`。因此不授权 `natural selection favored communication`、general fitness、de-novo communication 或 language，也不得按 C8e 结果挑轴/方向/阈值/seed/horizon。communication selection 链停止，返回独立主体/环境机制建设。**
 ## 类型化任务进度树
 ```text
@@ -66,7 +66,7 @@ SubjectEvolution
 │   ├── [DONE-SUBSTRATE] FB-I1/FB-I2：one-step actual-Action one-hot + 21D Objective-Fact → ordinary Subject Graph；identity-derived bounded feedback port/gate birth mutation + active-path-only physical debit；3/3 controlled replacement 全门通过
 │   ├── [DONE-PREREQUISITE] FB-I3：D1-N-derived 3 seed×2 arm×480-tick 真实 turnover 全部通过；零 founder-feedback 对称 8-Action scaffold、mutation/path exposure 与 frozen physical cost 资格
 │   ├── [DONE-NOT-QUALIFIED] FB-I4：8/8 source 有效，但 whole-event holder shuffle 的 final/repeated path 门仅 3/8、4/8，final contribution-rate 3/8；路线恢复确认该 control 保留 event 内 action→consequence 配对，只否定 self-holder complete-event 一致优势
-│   ├── [NEXT] FB-I5：使用 consequence-only derangement 保留 holder/event/actual Action，仅置换 Objective-Fact；新独立 seed、fact-port prevalence + fact gate mass，禁止复用 FB-I4 总 path/contribution-unit 门
+│   ├── [ACTIVE-PREREGISTERED] FB-I5：consequence-only derangement 保留 holder/event/actual Action，仅置换 Objective-Fact；8 个新 SHA-derived source×1920 tick，fact-port prevalence + fact gate mass 均要求 7/8，Action-port 仅描述
 │   ├── [DONE-PREREQUISITE] COMM-C1～C3：neutral receiver seam、legacy adapter、role-neutral Subject Graph sender projection与content-independent cost
 │   ├── [DONE] COMM-C4/C4b：generic shuffle未资格；balanced-opposite版完整因果通信链资格
 │   ├── [DONE-REPLICATED] COMM-C5/C5R固定instrument生态桥；原panel support最低12，独立`15201～15206` support最低11，72/72均有效
@@ -86,8 +86,7 @@ SubjectEvolution
 │   ├── [DONE] `Simulation` run/checkpoint orchestration 拆出独立 mixin；`sim.py` 2499→2204 行，`<2500` 架构门保持不变
 │   ├── [DONE] `se-workspace patch replay` 自动发现唯一兼容 chain；验证器同时强制实质进度与 `PROJECT_STATUS.md` 同 commit，拒绝 status-only 追补与 `[DOC-GOV]` 滥用
 │   ├── [DONE] scientific-only legacy feedback correspondence shuffle：逐 tick 保持 objective consequence multiset、world/action settlement 与反馈计算路径，只打乱 holder↔consequence 对应；支持 clone/checkpoint/dose audit
-│   ├── [DONE] Subject VM whole-event holder shuffle：保持完整 actual-Action+Objective-Fact event 配对，只打乱 holder↔event；用于冻结 FB-I4 重放
-│   └── [DONE] Subject VM consequence-only shuffle：保持 holder/event/actual Action 与 world/action/graph/cost，只同 tick 置换 Objective-Fact source fields；专用于切断 action/context→consequence feedback 对应
+│   └── [DONE] Subject VM feedback controls：保留 FB-I4 whole-event holder shuffle 供重放；新增 consequence-only shuffle，保持 holder/event/actual Action 与 world/action/graph/cost，仅置换 Objective-Fact source fields
 └── [DOC-GOV] 文档治理
     ├── [DONE] T28 全面板失败边界与 T29 draw-margin 审计授权冻结
     ├── [DONE] T29 方向特异性失败与当前 donor route 关闭
@@ -206,7 +205,7 @@ SG-03 已建立非标量三态 evidence contract。首轮离线审计为 `UNRESO
 
 ## 下一实现边界
 
-FB-I4 正式结果已回收：8/8 source/arm 有效，但 final active-path prevalence 正向仅 3/8、repeated 4/8、final contribution-rate 3/8，正式不资格。不得改 threshold/seed/horizon rescue。路线恢复确认当前 whole-event holder shuffle 保留 `Action+Objective-Fact` 内部配对，且 contribution units 只是 active-port 计数；因此该结果只否定 self-holder complete-event 的一致选择优势。consequence-only correspondence control 已作为独立 scientific intervention 实现并通过 world/action identity、complete consequence-multiset、clone/checkpoint 回归：保留主体自身 holder/event/actual Action，仅置换 Objective-Fact source fields。下一实现边界是以 FB-I4 正式 study SHA 派生全新 seed 的 FB-I5 preregistration，只允许 consequence-port prevalence 与 consequence gate-mass 作为方向门；不得复用 FB-I4 总 path/contribution-unit 门。
+FB-I4 正式结果已回收：8/8 source/arm 有效，但 final active-path prevalence 正向仅 3/8、repeated 4/8、final contribution-rate 3/8，正式不资格。不得改 threshold/seed/horizon rescue。路线恢复确认当前 whole-event holder shuffle 保留 `Action+Objective-Fact` 内部配对，且 contribution units 只是 active-port 计数；因此该结果只否定 self-holder complete-event 的一致选择优势。FB-I5 已在结果前冻结：8 个 seed 由 FB-I4 正式 study SHA 独立派生，1920 tick 两臂共享 D1-N source、zero-founder scaffold、FB-I2 mutation/cost；shuffled arm 只切断 holder 自身 Action/context→Objective-Fact consequence。资格门只使用 consequence/fact-port living prevalence 与 fact-port |gate| mass 的 7/8 final/repeated 方向，Action-port 与人口仅描述。不得复用 FB-I4 seed、总 path/contribution-unit 门或按结果挑 Objective-Fact 坐标。
 
 ## 文档与证据索引
 | 需求 | 权威位置 |
