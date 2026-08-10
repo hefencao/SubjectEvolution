@@ -1,0 +1,135 @@
+{
+  "schema": "se-catalytic-selection-substrate-s0-target-v1",
+  "status": "PREREGISTERED_AFTER_DISCLOSED_DEVELOPMENT_CALIBRATION",
+  "stage": "CAT-S0",
+  "parent_runtime_sha": "ab3e4d091d72bced045fdb69e42d6d810b94d4f3",
+  "base_config": "configs/mvp_short_object_custody_contested_access_v1.json",
+  "base_config_sha256": "6d962047daa3df3a19c6c47ce3149627f804db8bc9cf0fa116e2563f98e559e1",
+  "scientific_question": "Does a controlled objective custody/access + material + lifecycle substrate produce a strong, reproducible catalytic selection gradient: rare random effective responses preserve a weak lineage, persistent ineffective responses lose reproduction/survival, context-effective response expands, and requester failure receives objective integrity consequence?",
+  "development_calibration": {
+    "seeds": [
+      777,
+      888
+    ],
+    "excluded_from_formal_panel": true,
+    "disclosed_exploration": [
+      "legacy exposed-access hard-coded 0.5 versus explicit 0.95",
+      "contained maintenance 0.01 / 0.02 / 0.03",
+      "contest schedules 1/2 versus 3/4",
+      "base maintenance 0.01 / 0.012 / 0.015",
+      "opportunity material 0.05 and a non-frozen 0.08 probe",
+      "separate focal-pressure calibration and a mixed-policy population prototype"
+    ],
+    "material_findings_used_to_choose_formal_region": [
+      "exposed access 0.5 created unintended free requester-failure consequence and was rejected",
+      "3/4 contest + exposed access 0.95 + contained maintenance 0.02 produced a large responder-side physical gradient",
+      "base maintenance 0.012 preserved frozen-random founders through 240 cycles while always-exposed began substantial mortality and no reproduction",
+      "mixed-policy closed-population prototype redistributed material across policy lineages and erased the intended responder-side gradient; it is not counted as qualification evidence"
+    ]
+  },
+  "seeds": [
+    973033971,
+    386940229,
+    2125382133,
+    892177644,
+    20671790,
+    1954546332,
+    820040601,
+    914048821
+  ],
+  "tick_offsets": [
+    1311809,
+    2487467,
+    3279266,
+    4136497,
+    5350955,
+    6364836,
+    7286676,
+    8496934
+  ],
+  "tick_offset_contract": "1,000,000 + source_index*1,000,000 + uint32(sha256(parent runtime | CAT-S0 | tick-offset | source index)[0:4]) mod 500,000; persistence ranges are pairwise disjoint",
+  "policies": [
+    "context-effective",
+    "frozen-random-action",
+    "always-contained",
+    "always-exposed"
+  ],
+  "parameters": {
+    "focal_founders": 32,
+    "pressure_entities": 32,
+    "max_entities": 512,
+    "selection_horizon": 120,
+    "persistence_horizon": 240,
+    "contest_modulus": 4,
+    "contest_nonzero_residues": 3,
+    "exposed_access_base_probability": 0.95,
+    "contained_access_base_probability": 0.12,
+    "transition_energy_cost": 0.005,
+    "contained_maintenance_energy_cost": 0.02,
+    "contested_failure_integrity_cost": 0.03,
+    "opportunity_material": 0.05,
+    "energy_channel_probability_numerator": 2,
+    "energy_channel_probability_denominator": 3,
+    "resource_energy_effect": 1.0,
+    "resource_fertility_effect": 1.0,
+    "base_maintenance_cost": 0.012,
+    "initial_energy": 1.8,
+    "max_energy": 5.0,
+    "initial_fertility": 0.25,
+    "reproduction_parent_reserve": 0.8,
+    "reproduction_investment": 0.9,
+    "reproduction_cost": 0.1,
+    "required_directional_sources": 7,
+    "random_min_alive_fraction_at_persistence": 0.5,
+    "exposed_max_alive_fraction_at_persistence": 0.75,
+    "effective_min_birth_multiple_over_each_baseline": 2.0,
+    "effective_max_population_fraction_of_capacity": 0.5
+  },
+  "controlled_study_helper": {
+    "focal_vs_pressure_roles": true,
+    "pressure_entities_do_not_reproduce": true,
+    "resource_opportunity_reset_each_episode": true,
+    "context_effective_policy_reads_current_scheduled_contest_relation": true,
+    "frozen_random_action_uniform_over_eight_canonical_action_indices": true,
+    "random_action_to_custody_map": {
+      "0": "attached-contained",
+      "5": "attached-exposed",
+      "other": "none"
+    },
+    "focal_reproduction_submission": "all physically eligible focal descendants",
+    "role_symmetric_ordinary_ecology": false
+  },
+  "physical_contract": {
+    "resource_consequence": "remaining object material enters existing ENV-E2 resource store then existing resource metabolism; no scalar reward",
+    "requester_consequence": "existing uniform contested-failure integrity debit",
+    "successful_response_effect": "reduces requester access probability, retains objective material, and may eventually remove the current pressure entity through ordinary integrity/death lifecycle",
+    "no_dynamic_population_rescue": true,
+    "no_parameter_adaptation_to_alive_population_lineage_or_outcome": true
+  },
+  "qualification_gate": {
+    "minimum_sources_all_source_gates": 7,
+    "minimum_sources_each_directional_gate": 7,
+    "all_policy_contest_draw_fingerprints_unique_across_sources": true,
+    "effective_births_above_each_random_or_static_baseline": true,
+    "effective_births_at_least_2x_each_baseline_with_zero_baseline_denominator_floored_to_one": true,
+    "effective_alive_above_each_baseline_at_cycle_120": true,
+    "effective_requester_damage_above_random_and_always_exposed": true,
+    "random_alive_at_cycle_240_at_least_50_percent_of_founders_but_below_effective_cycle_120_alive": true,
+    "random_has_at_least_one_effective_contest response": true,
+    "always_exposed_cycle_240_alive_at_most_75_percent_of_founders_and_births_not_above_deaths": true,
+    "effective_cycle_120_population_below_50_percent_of_capacity": true,
+    "no_policy_transition_failure_by_cycle_120": true
+  },
+  "no_scalar_reward": true,
+  "environment_adaptive_to_alive_population_lineage_or_outcome": false,
+  "feedback_selection_claim_authorized": false,
+  "ordinary_runtime_ecology_claim_authorized": false,
+  "what_qualification_does_not_authorize": [
+    "feedback-dependent behavior",
+    "chronic feedback selection",
+    "ordinary role-symmetric ecology",
+    "endogenous context recognition",
+    "general reinforcement learning"
+  ],
+  "next_if_qualified": "Build a role-symmetric ordinary-runtime source-health panel using the same frozen physical region; retain random/static/action-recoding controls before any chronic feedback-selection preregistration."
+}
