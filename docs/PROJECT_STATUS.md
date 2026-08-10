@@ -83,7 +83,8 @@ SubjectEvolution
 │   ├── [DONE] Exact Patch Replay v1；format-patch + guarded `git am` 精确重建 commit SHA/tree 与正常 branch/main reflog；旧 ref-only Handoff 降级兼容
 │   ├── [DONE] `Simulation` run/checkpoint orchestration 拆出独立 mixin；`sim.py` 2499→2204 行，`<2500` 架构门保持不变
 │   ├── [DONE] `se-workspace patch replay` 自动发现唯一兼容 chain；验证器同时强制实质进度与 `PROJECT_STATUS.md` 同 commit，拒绝 status-only 追补与 `[DOC-GOV]` 滥用
-│   └── [DONE] scientific-only feedback correspondence shuffle：逐 tick 保持 objective consequence multiset、world/action settlement 与反馈计算路径，只打乱 holder↔consequence 对应；支持 clone/checkpoint/dose audit
+│   ├── [DONE] scientific-only legacy feedback correspondence shuffle：逐 tick 保持 objective consequence multiset、world/action settlement 与反馈计算路径，只打乱 holder↔consequence 对应；支持 clone/checkpoint/dose audit
+│   └── [DONE] Subject VM settled-feedback correspondence shuffle：保持完整 actual-Action+Objective-Fact event multiset、world/action/graph/cost 与普通随机流，只打乱 holder↔event；原始 ThoughtEvent/evaluation fact 不受影响，支持 clone/checkpoint/dose audit
 └── [DOC-GOV] 文档治理
     ├── [DONE] T28 全面板失败边界与 T29 draw-margin 审计授权冻结
     ├── [DONE] T29 方向特异性失败与当前 donor route 关闭

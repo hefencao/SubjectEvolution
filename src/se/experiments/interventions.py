@@ -198,6 +198,12 @@ INTERVENTIONS = (
         aliases=("shuffle-knowledge-feedback", "feedback-correspondence-shuffle"),
     ),
     InterventionSpec(
+        "shuffle-subject-vm-feedback-correspondence",
+        InterventionKind.MODIFY_RULES,
+        "subject-vm-holder-to-settled-feedback-event-correspondence",
+        aliases=("shuffle-subject-vm-feedback", "subject-vm-feedback-correspondence-shuffle"),
+    ),
+    InterventionSpec(
         "disable-knowledge-transfer",
         InterventionKind.MODIFY_RULES,
         "future-knowledge-copy-transfer",

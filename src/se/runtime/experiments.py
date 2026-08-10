@@ -735,6 +735,21 @@ class SimulationExperimentMixin:
                 "knowledge_learning_cost_path_preserved": True,
                 "ordinary_random_stream_modified": False,
             }
+        elif normalized == "shuffle-subject-vm-feedback-correspondence":
+            if not self.subject_vm.feedback_ingress_enabled:
+                raise ValueError(
+                    "shuffle-subject-vm-feedback-correspondence requires Subject VM feedback ingress"
+                )
+            canonical = "shuffle-subject-vm-feedback-correspondence"
+            self.subject_vm_feedback_correspondence_ablation_enabled = True
+            details = {
+                "objective_world_state_modified": False,
+                "action_resolution_modified": False,
+                "settled_feedback_event_multiset_preserved_per_tick": True,
+                "feedback_graph_and_physical_cost_preserved": True,
+                "thought_event_objective_trace_modified": False,
+                "ordinary_random_stream_modified": False,
+            }
         elif normalized == "disable-knowledge-transfer":
             if not self.cfg.knowledge.enabled:
                 raise ValueError(

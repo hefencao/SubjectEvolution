@@ -11,6 +11,7 @@ from ..subject_vm import (
     SubjectVMAssociationPhysicalCostBatch,
     SubjectVMObjectiveEventBatch,
 )
+from ..subject_vm.feedback_correspondence import shuffle_subject_vm_feedback_correspondence
 
 if TYPE_CHECKING:
     from .sim import Simulation
@@ -118,31 +119,37 @@ def commit_subject_vm_objective_events(
         delta[:, 4] = _periodic_delta(
             after[:, 4], snapshot.state[:, 4], simulation.cfg.world.height
         )
-    return simulation.subject_vm.commit_objective_events(
-        SubjectVMObjectiveEventBatch(
+    objective_batch = SubjectVMObjectiveEventBatch(
+        tick=int(simulation.tick),
+        rows=snapshot.rows,
+        event_ids=snapshot.event_ids,
+        entity_ids=snapshot.entity_ids,
+        subject_ids=snapshot.subject_ids,
+        action_ids=snapshot.action_ids,
+        target_subject_ids=snapshot.target_subject_ids,
+        success=np.asarray(resolutions.success, dtype=bool).copy(),
+        failure_reason=np.asarray(resolutions.failure_reason, dtype=np.uint8).copy(),
+        sampled_probability=snapshot.sampled_probability,
+        objective_delta=np.asarray(delta, dtype=np.float32),
+        resolution_resource_delta=np.asarray(resolutions.resource_delta, dtype=np.float32).copy(),
+        resolution_internal_resource_delta=np.asarray(
+            resolutions.internal_resource_delta, dtype=np.float32
+        ).copy(),
+        resolution_energy_cost=np.asarray(resolutions.energy_cost, dtype=np.float32).copy(),
+    )
+    feedback_batch = None
+    if simulation.subject_vm_feedback_correspondence_ablation_enabled:
+        feedback_batch, audit = shuffle_subject_vm_feedback_correspondence(
+            objective_batch,
+            stable_entity_ids=snapshot.entity_ids,
+            seed=int(simulation.cfg.run.seed),
             tick=int(simulation.tick),
-            rows=snapshot.rows,
-            event_ids=snapshot.event_ids,
-            entity_ids=snapshot.entity_ids,
-            subject_ids=snapshot.subject_ids,
-            action_ids=snapshot.action_ids,
-            target_subject_ids=snapshot.target_subject_ids,
-            success=np.asarray(resolutions.success, dtype=bool).copy(),
-            failure_reason=np.asarray(
-                resolutions.failure_reason, dtype=np.uint8
-            ).copy(),
-            sampled_probability=snapshot.sampled_probability,
-            objective_delta=np.asarray(delta, dtype=np.float32),
-            resolution_resource_delta=np.asarray(
-                resolutions.resource_delta, dtype=np.float32
-            ).copy(),
-            resolution_internal_resource_delta=np.asarray(
-                resolutions.internal_resource_delta, dtype=np.float32
-            ).copy(),
-            resolution_energy_cost=np.asarray(
-                resolutions.energy_cost, dtype=np.float32
-            ).copy(),
         )
+        simulation.subject_vm_feedback_correspondence_eligible_rows_total += int(audit.eligible_rows)
+        simulation.subject_vm_feedback_correspondence_permuted_rows_total += int(audit.permuted_rows)
+        simulation.subject_vm_feedback_correspondence_fixed_points_total += int(audit.fixed_points)
+    return simulation.subject_vm.commit_objective_events(
+        objective_batch, feedback_batch=feedback_batch
     )
 
 

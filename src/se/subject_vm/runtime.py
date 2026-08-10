@@ -843,13 +843,21 @@ class SubjectVMRuntime:
         return result
 
     def commit_objective_events(
-        self, batch: SubjectVMObjectiveEventBatch
+        self,
+        batch: SubjectVMObjectiveEventBatch,
+        *,
+        feedback_batch: SubjectVMObjectiveEventBatch | None = None,
     ) -> SubjectVMAssociationPhysicalCostBatch | None:
         if self.storage is None:
             raise RuntimeError("subject_vm objective event requires enabled storage")
         self.last_association_physical_cost_batch = None
         if self.cfg.feedback_ingress.enabled:
-            commit_latest_objective_feedback(self.storage, batch)
+            selected_feedback_batch = batch if feedback_batch is None else feedback_batch
+            if int(selected_feedback_batch.tick) != int(batch.tick):
+                raise ValueError("subject_vm feedback batch tick differs from objective event")
+            if not np.array_equal(selected_feedback_batch.rows, batch.rows):
+                raise ValueError("subject_vm feedback batch rows differ from objective event")
+            commit_latest_objective_feedback(self.storage, selected_feedback_batch)
         if self.evaluation_ledger is not None:
             self.evaluation_ledger.observe(batch)
         if self._pending_thought_tokens is None:

@@ -890,6 +890,14 @@ class SimulationReportingMixin:
                     if self.knowledge_feedback_correspondence_ablation_enabled
                     else "authoritative-holder-correspondence-v1"
                 ),
+                "subject_vm_feedback_correspondence_ablation_enabled": (
+                    self.subject_vm_feedback_correspondence_ablation_enabled
+                ),
+                "subject_vm_feedback_correspondence_schema": (
+                    "within-tick-subject-vm-feedback-event-derangement-v1"
+                    if self.subject_vm_feedback_correspondence_ablation_enabled
+                    else "authoritative-holder-correspondence-v1"
+                ),
                 "knowledge_transfer_effective_enabled": (
                     self.cfg.knowledge.enabled
                     and not self.knowledge_transfer_ablation_enabled
@@ -2248,6 +2256,18 @@ class SimulationReportingMixin:
             ),
             "knowledge_feedback_correspondence_fixed_points_total": int(
                 self.knowledge_feedback_correspondence_fixed_points_total
+            ),
+            "subject_vm_feedback_correspondence_ablation_enabled": int(
+                self.subject_vm_feedback_correspondence_ablation_enabled
+            ),
+            "subject_vm_feedback_correspondence_eligible_rows_total": int(
+                self.subject_vm_feedback_correspondence_eligible_rows_total
+            ),
+            "subject_vm_feedback_correspondence_permuted_rows_total": int(
+                self.subject_vm_feedback_correspondence_permuted_rows_total
+            ),
+            "subject_vm_feedback_correspondence_fixed_points_total": int(
+                self.subject_vm_feedback_correspondence_fixed_points_total
             ),
             "knowledge_transfer_effective_enabled": int(
                 self.cfg.knowledge.enabled
