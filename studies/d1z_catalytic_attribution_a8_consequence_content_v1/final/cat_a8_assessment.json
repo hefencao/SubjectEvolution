@@ -1,0 +1,40 @@
+{
+  "schema": "se-catalytic-attribution-a8-assessment-v1",
+  "stage": "CAT-A8",
+  "raw_formal_result_sha256": "f2da7509feac81f4d139bf6dad46d42c04262dfae9b2ca1bdcc46da98ac808e4",
+  "target_sha256": "1130a0f7c9e86efedb1b62516d0cff61857593d4af4eadcc3b9ae05952399be6",
+  "raw_runner_status": "NOT-QUALIFIED-VALUE-FREE-SIGNED-RELATION-CONSEQUENCE-CONTENT",
+  "raw_runner_qualified": false,
+  "validity_correction_applied": true,
+  "trajectory_rerun": false,
+  "frozen_target_changed": false,
+  "bug_class": "source-independence-fingerprint-bound-to-deliberately-deterministic-paired-cut",
+  "registered_gate_counts": {
+    "enough_paired_realized_transfer_and_deposit": 8,
+    "legacy_magnitude_carrier_collapses_opposite_physical_directions": 8,
+    "signed_content_preserves_realized_physical_direction_without_valence": 8,
+    "signed_content_remains_exactly_bound_to_historical_effect": 8,
+    "contained_contest_and_no_source_remain_zero_displacement_ambiguous": 8,
+    "no_attempt_produces_no_content_event": 8,
+    "content_schema_excludes_privileged_semantic_credit_fields": 8,
+    "content_is_realized_delta_not_requested_kind_or_amount": 8
+  },
+  "qualified_sources": 8,
+  "required_sources": 7,
+  "source_independence": {
+    "raw_pair_fingerprint_unique": false,
+    "why_raw_pair_fingerprint_is_not_authoritative": "The runner fingerprint hashed the deliberately equal-magnitude TRANSFER/DEPOSIT paired cut. That cut is designed to be physically identical in magnitude across episodes and therefore is not the stochastic source-independence observable.",
+    "stochastic_contained_fingerprints_unique": true,
+    "formal_seeds_unique": true,
+    "formal_tick_offsets_unique": true,
+    "corrected_source_independence": true
+  },
+  "qualified": true,
+  "status": "QUALIFIED-VALUE-FREE-SIGNED-RELATION-CONSEQUENCE-CONTENT-VALIDITY-CORRECTED",
+  "interpretation": "CAT-A8 qualifies only the signed realized relation-material displacement content contract and compatibility with already-qualified reception/historical binding. The raw runner NOT-QUALIFIED label is retained as evidence of a qualification-audit bug: its extra uniqueness condition fingerprinted the deliberately deterministic equal-magnitude pair instead of the stochastic contained contested-access trajectory. Re-auditing only the already-recorded raw trajectories gives 8/8 unique stochastic outcome fingerprints, while all eight preregistered mechanism gates are 8/8. No world trajectory was rerun and no target parameter or gate changed.",
+  "ordinary_runtime_signed_stream_integration_qualified": false,
+  "credit_sign_or_magnitude_qualified": false,
+  "subject_graph_ingress_qualified": false,
+  "modulation_or_live_write_authorized": false,
+  "next": "CAT-A9 must separately integrate the already-qualified signed content into ordinary Simulation automatic enqueue/checkpoint ownership while preserving A6 next-tick bounded lifecycle, A7 as-of-interaction binding, hidden relation/event/candidate identity, and enabled/disabled world-RNG-behavior neutrality. CAT-A9 must still have no credit/graph consumer."
+}

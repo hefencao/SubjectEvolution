@@ -426,6 +426,87 @@ def _source(
     }
 
 
+
+def audit_formal_result_validity(*, result_path: Path, target_path: Path) -> dict[str, Any]:
+    """Audit CAT-A8 source independence without rerunning trajectories.
+
+    The original runner fingerprinted the deliberately paired TRANSFER/DEPOSIT
+    amount records. Those records are expected to be largely identical because
+    the causal cut freezes equal realized magnitudes.  Independence must instead
+    be checked on the already-recorded stochastic contained contested-access
+    outcomes.  This function never changes target parameters, gates, or source
+    trajectories.
+    """
+    result = json.loads(result_path.read_text(encoding="utf-8"))
+    target = json.loads(target_path.read_text(encoding="utf-8"))
+    if result.get("schema") != RESULT_SCHEMA or target.get("schema") != TARGET_SCHEMA:
+        raise ValueError("CAT-A8 validity audit received wrong schema")
+    if result.get("target_sha256") != _sha256_file(target_path):
+        raise ValueError("CAT-A8 raw result does not match target")
+
+    stochastic_fingerprints: list[str] = []
+    source_rows: list[dict[str, Any]] = []
+    for source in result.get("sources", []):
+        trajectory = [
+            (
+                int(row["failure_reason"]),
+                bool(row.get("success", False)),
+                round(float(row["settled_amount"]), 15),
+                round(float(row["direct_requester_integrity_damage"]), 15),
+            )
+            for row in source.get("contained_records", [])
+        ]
+        fingerprint = hashlib.sha256(
+            json.dumps(trajectory, separators=(",", ":")).encode()
+        ).hexdigest()
+        stochastic_fingerprints.append(fingerprint)
+        source_rows.append(
+            {
+                "source_index": int(source["source_index"]),
+                "seed": int(source["seed"]),
+                "tick_offset": int(source["tick_offset"]),
+                "contained_stochastic_outcome_fingerprint": fingerprint,
+                "contained_support": int(source["support"]["contained_contested"]),
+            }
+        )
+
+    gate_counts = {str(k): int(v) for k, v in result.get("gate_counts", {}).items()}
+    required = int(result.get("required_sources", 0))
+    all_registered_gates_pass = bool(gate_counts) and all(v >= required for v in gate_counts.values())
+    seeds = [int(row["seed"]) for row in source_rows]
+    tick_offsets = [int(row["tick_offset"]) for row in source_rows]
+    corrected_independence = (
+        len(source_rows) == len(set(stochastic_fingerprints))
+        and len(seeds) == len(set(seeds))
+        and len(tick_offsets) == len(set(tick_offsets))
+    )
+    corrected_qualified = (
+        int(result.get("qualified_sources", 0)) >= required
+        and all_registered_gates_pass
+        and corrected_independence
+    )
+    return {
+        "schema": "se-catalytic-attribution-a8-validity-audit-v1",
+        "stage": STAGE,
+        "raw_result_sha256": _sha256_file(result_path),
+        "target_sha256": _sha256_file(target_path),
+        "trajectory_rerun": False,
+        "frozen_target_changed": False,
+        "raw_runner_status": result.get("status"),
+        "raw_runner_qualified": bool(result.get("qualified", False)),
+        "raw_pair_fingerprint_unique": bool(result.get("event_fingerprints_unique", False)),
+        "bug_class": "source-independence-fingerprint-bound-to-deliberately-deterministic-paired-cut",
+        "unregistered_extra_gate_detected": "event_fingerprints_unique" not in target,
+        "registered_gate_counts": gate_counts,
+        "all_registered_gates_pass": all_registered_gates_pass,
+        "stochastic_contained_fingerprints_unique": len(source_rows) == len(set(stochastic_fingerprints)),
+        "formal_seeds_unique": len(seeds) == len(set(seeds)),
+        "formal_tick_offsets_unique": len(tick_offsets) == len(set(tick_offsets)),
+        "corrected_source_independence": corrected_independence,
+        "corrected_qualified": corrected_qualified,
+        "sources": source_rows,
+    }
+
 def _worker(job: tuple[Any, ...]) -> dict[str, Any]:
     index, seed, offset, root, params = job
     return _source(
@@ -526,9 +607,12 @@ def main(argv: list[str] | None = None) -> None:
     sub = parser.add_subparsers(dest="command", required=True)
     verify = sub.add_parser("verify-target"); verify.add_argument("--target", type=Path, required=True)
     execute = sub.add_parser("run"); execute.add_argument("--target", type=Path, required=True); execute.add_argument("--output", type=Path, required=True); execute.add_argument("--max-workers", type=int, default=1)
+    audit = sub.add_parser("audit-validity"); audit.add_argument("--target", type=Path, required=True); audit.add_argument("--result", type=Path, required=True)
     args = parser.parse_args(argv)
     if args.command == "verify-target":
         print(json.dumps(verify_target(args.target), ensure_ascii=False, indent=2))
+    elif args.command == "audit-validity":
+        print(json.dumps(audit_formal_result_validity(result_path=args.result, target_path=args.target), ensure_ascii=False, indent=2))
     else:
         print(json.dumps(run(target_path=args.target, output=args.output, max_workers=args.max_workers), ensure_ascii=False, indent=2))
 

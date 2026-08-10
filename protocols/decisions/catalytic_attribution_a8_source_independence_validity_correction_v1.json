@@ -1,0 +1,101 @@
+{
+  "schema": "se-catalytic-attribution-a8-source-independence-validity-correction-v1",
+  "project_version": "0.193.0",
+  "stage": "CAT-A8",
+  "source_result_file_sha256": "f2da7509feac81f4d139bf6dad46d42c04262dfae9b2ca1bdcc46da98ac808e4",
+  "source_target_sha256": "1130a0f7c9e86efedb1b62516d0cff61857593d4af4eadcc3b9ae05952399be6",
+  "trajectory_rerun": false,
+  "frozen_parameters_changed": false,
+  "registered_mechanism_gates_changed": false,
+  "bug_class": "source-independence-fingerprint-bound-to-deliberately-deterministic-paired-cut",
+  "raw_runner": {
+    "qualified": false,
+    "qualified_sources": 8,
+    "pair_fingerprint_unique": false,
+    "status": "NOT-QUALIFIED-VALUE-FREE-SIGNED-RELATION-CONSEQUENCE-CONTENT"
+  },
+  "validity_correction": {
+    "independence_requirement_removed": false,
+    "independence_observable_changed": "deliberately-equal paired transfer/deposit amount fingerprint -> already-recorded stochastic contained contested-access outcome trajectory",
+    "stochastic_contained_fingerprints_unique": true,
+    "unique_fingerprint_count": 8,
+    "formal_seed_count_unique": 8,
+    "formal_tick_offset_count_unique": 8,
+    "unregistered_extra_gate_detected": true
+  },
+  "scientific_reassessment": {
+    "all_preregistered_gate_counts": {
+      "enough_paired_realized_transfer_and_deposit": 8,
+      "legacy_magnitude_carrier_collapses_opposite_physical_directions": 8,
+      "signed_content_preserves_realized_physical_direction_without_valence": 8,
+      "signed_content_remains_exactly_bound_to_historical_effect": 8,
+      "contained_contest_and_no_source_remain_zero_displacement_ambiguous": 8,
+      "no_attempt_produces_no_content_event": 8,
+      "content_schema_excludes_privileged_semantic_credit_fields": 8,
+      "content_is_realized_delta_not_requested_kind_or_amount": 8
+    },
+    "qualified_sources": 8,
+    "required_sources": 7,
+    "corrected_source_independence": true,
+    "qualified": true,
+    "claim_boundary": "signed physical direction content only; no ordinary Simulation signed-stream ingress, credit valence/magnitude, graph write, feedback learning, or chronic selection"
+  },
+  "sources": [
+    {
+      "source_index": 0,
+      "seed": 653608450,
+      "tick_offset": 1171978,
+      "contained_stochastic_outcome_fingerprint": "2ff140966355b5e9dab2f975353850676665a5c831b4990c8cb0fbfaaedac61a",
+      "contained_support": 10
+    },
+    {
+      "source_index": 1,
+      "seed": 426135921,
+      "tick_offset": 8221700,
+      "contained_stochastic_outcome_fingerprint": "872badd0ae8c03c50aeaf6e51b646919dd673bcd5e1b428de8e0d21474660dcf",
+      "contained_support": 9
+    },
+    {
+      "source_index": 2,
+      "seed": 261479038,
+      "tick_offset": 2379947,
+      "contained_stochastic_outcome_fingerprint": "64106e0267911569edee22b3faf37a9cd796bbbff20ab8fb5c08740fddf55ebd",
+      "contained_support": 12
+    },
+    {
+      "source_index": 3,
+      "seed": 1503894669,
+      "tick_offset": 3144936,
+      "contained_stochastic_outcome_fingerprint": "53d4b1e9d8bda3e5866f2f8ce0bf31a3f569ae5ec624e1483b05d795633d62c1",
+      "contained_support": 11
+    },
+    {
+      "source_index": 4,
+      "seed": 1497790060,
+      "tick_offset": 3296456,
+      "contained_stochastic_outcome_fingerprint": "2f8a8c8334f3d5a9e062c1a03b44a8b91592329b23362e0660bc1c1ab5261110",
+      "contained_support": 11
+    },
+    {
+      "source_index": 5,
+      "seed": 1618853538,
+      "tick_offset": 6384312,
+      "contained_stochastic_outcome_fingerprint": "b82ff99f67a3446c990b95b684a10ab6c72a28d0b7e58dcbc8e758fa5730f813",
+      "contained_support": 10
+    },
+    {
+      "source_index": 6,
+      "seed": 171998434,
+      "tick_offset": 5416177,
+      "contained_stochastic_outcome_fingerprint": "dce5db8d27452a922fe84065847dc4f80e6f802a6b2cb41736daa6c9781a5a49",
+      "contained_support": 11
+    },
+    {
+      "source_index": 7,
+      "seed": 453396774,
+      "tick_offset": 2233012,
+      "contained_stochastic_outcome_fingerprint": "d4d89af9daa5102db17b16199f691f018ec50e6943ca1d8c0e796603136bab9c",
+      "contained_support": 10
+    }
+  ]
+}
