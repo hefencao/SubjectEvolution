@@ -68,7 +68,7 @@ SubjectEvolution
 │   ├── [DONE-NOT-QUALIFIED-FROZEN] FB-I5：consequence-only control 8/8 source 有效，但 final fact-path prevalence 仅 3/8、repeated 4/8、final fact-gate mass 3/8；正式证据已冻结，不授权 FB-I6 指标/阈值追逐，路线恢复转向 SG-06 relation/topology capacity
 │   ├── [DONE-QUALIFIED-CONTROLLED] SG-06A bounded graph birth evolution：3/3 clean-graph source-health 通过；八类 mutation family 有 exposure，relation-capable/compositional structure 跨代出现并保留，bounds/cost/repeatability/clone/checkpoint exact；selection/useful network 未授权
 │   ├── [DONE-NOT-QUALIFIED] Feedback relation reachability：3/3 valid 但仅1/3形成 Action-family+Fact-family→同一 Action-readout ancestry；搜索空间非空，失败定位为全空图 mutation-only compositional standing-variation 供给不稳定，禁止加代数/提高 mutation rescue，转 role-free neutral mixing bootstrap
-│   ├── [DONE-QUALIFIED-STUDY-ONLY] Feedback mixing standing variation：3/3 新 seed 通过；64-founder 八节点/八边 role-free mixing bootstrap 在 founder feedback 全空/零 Action 贡献下，经 FB-I2 三代形成 joint relation subject `12/12/11`；bootstrap 不算 evolved topology，下一门要求 chronic selection + structure-only acute correspondence sensitivity
+│   ├── [DONE-QUALIFIED-STUDY-ONLY / PREREGISTERED-NEXT] Feedback mixing standing variation：3/3 资格；role-free 8-node/8-edge bootstrap 保持 founder feedback 全空/零 Action 贡献。FB-M1 已在结果前冻结 8-source×1920 intact vs consequence-only shuffle，topology mutation=0；primary 改为 endpoint structure-only 8×21×± Action-conditioned Fact interaction，不再以 path/gate 漂移过门
 │   ├── [DONE-PREREQUISITE] COMM-C1～C3：neutral receiver seam、legacy adapter、role-neutral Subject Graph sender projection与content-independent cost
 │   ├── [DONE] COMM-C4/C4b：generic shuffle未资格；balanced-opposite版完整因果通信链资格
 │   ├── [DONE-REPLICATED] COMM-C5/C5R固定instrument生态桥；原panel support最低12，独立`15201～15206` support最低11，72/72均有效
@@ -205,7 +205,7 @@ SG-03 已建立非标量三态 evidence contract。首轮离线审计为 `UNRESO
 
 ## 下一实现边界
 
-FB-I5 正式负结果已冻结；SG-06A generic topology 3/3 controlled source-health 资格，clean-graph feedback relation mutation-only reachability 仅 1/3 后按 C8a→C8b2 先例转 role-free neutral mixing standing variation，后者 3/3 资格且 founder feedback 全空/零 Action 贡献。当前不再以 path/gate 数量重跑 FB-I5：已建立 structure-only 8 Action×21 Objective-Fact×± 对称 interaction probe，纯 Fact response 不构成 interaction，Action/Fact 两族经 ordinary edges 汇合才产生 interaction，action/fact cut 必须归零。下一门应在该已资格 mixing architecture 上预注册 chronic intact-vs-consequence-shuffle selection，并以 endpoint structure-only interaction sensitivity 为 primary，人口/path/motif 仅描述；bootstrap 不算 evolved topology，general RL 仍未授权。
+FB-I5 正式负结果已冻结；SG-06A generic topology 3/3 controlled source-health 资格，clean-graph relation mutation-only reachability 仅 1/3 后按 C8a→C8b2 先例转 role-free neutral mixing standing variation，后者 3/3 资格。FB-M1 已在任何正式结果前预注册：8 个由 mixing study SHA 派生的新 source、1920 tick、intact vs consequence-only shuffle；固定 mixing topology 只作为 study-only standing variation且 chronic topology mutation=0。每臂 endpoint 仅按 entity-ID stable hash 取32个遗传结构，清空 node state/feedback carrier/ecology 后运行完整8 Action×21 Fact×± probe；7/8 source 必须同时给出 interaction RMS 与 interaction fraction 的 intact>shuffle，且至少7/8 intact interaction 超过数值非退化门，action/fact cut 全部归零。人口/path/gate/motif 只描述，bootstrap 不算 evolved topology，general RL 仍未授权。
 
 ## 文档与证据索引
 | 需求 | 权威位置 |

@@ -1,0 +1,93 @@
+{
+  "schema": "se-subject-vm-feedback-mixing-interaction-selection-target-v1",
+  "status": "PREREGISTERED",
+  "stage": "FB-M1",
+  "mixing_standing_variation_study_sha256": "67872f7d641dfbe1f4576cbc1e739c4c5827edf693d77c225315f0d183ae91e9",
+  "turnover_source_config": "studies/d1n_staged_turnover_qualification_v1/frozen/qualification/source_config.json",
+  "turnover_source_config_sha256": "8d22e5c5dab1298ace2af582c3710fc89098fc65a0dc914325de9634a6df4cff",
+  "subject_base_config": "configs/mvp_small.json",
+  "subject_base_config_sha256": "89bba7e45ab9d33390aa5e38f795282b2fcce60ec06c7d3b157b10b606e236a0",
+  "source_health_contract": "studies/d1n_staged_turnover_qualification_v1/protocol/source_health.json",
+  "source_health_contract_canonical_sha256": "963414588390b50bb52ee5b776387c133fac74aafce142c23d995d2773f3e23c",
+  "seeds": [148495438, 1912597990, 245655220, 784883799, 321732427, 2106042457, 1089638117, 1958195997],
+  "seed_derivation": "sha256(mixing-standing-variation-study-sha | FB-M1 | interaction-selection-seed | index), first31bits",
+  "seed_derivation_index_range": "0..7",
+  "arms": ["intact-feedback-correspondence", "shuffled-consequence-correspondence"],
+  "branch_ticks": 1920,
+  "checkpoints": [480, 960, 1440, 1920],
+  "endpoint_structure_sample": 32,
+  "endpoint_sample_rule": "stable hash of stage/source-seed/entity-id only; no phenotype, arm outcome, fitness or probe result",
+  "probe_activation_steps": 8,
+  "probe_fact_amplitude": 1.0,
+  "probe_domain": "all 8 Action coordinates x all 21 Objective-Fact coordinates x +/- sign",
+  "probe_state_contract": "copy hereditary Subject-VM structural arrays into fresh runtime; regenerate owner/node/edge identity; clear node state, one-step feedback carrier and ecology history",
+  "probe_primary": "mean structure-only Action-conditioned Fact interaction RMS",
+  "probe_secondary_required": "mean structure-only interaction fraction",
+  "probe_nondegenerate_interaction_rms": 1e-8,
+  "probe_cut_tolerance": 1e-10,
+  "required_directional_sources": 7,
+  "selection_gate": {
+    "all_8_sources_and_both_arms_valid": true,
+    "minimum_sources_with_positive_intact_minus_shuffle_endpoint_interaction_rms": 7,
+    "minimum_sources_with_positive_intact_minus_shuffle_endpoint_interaction_fraction": 7,
+    "minimum_sources_with_nondegenerate_intact_endpoint_interaction": 7,
+    "all_endpoint_action_cut_and_fact_cut_controls_exact": true,
+    "numeric_effect_size_floor_on_between_arm_shift_added": false
+  },
+  "chronic_structure": {
+    "bootstrap": "role-free-behavior-neutral-eight-node-mixing-cycle-v1",
+    "founder_feedback_paths": 0,
+    "topology_mutation_during_chronic_selection": false,
+    "feedback_mutation_probability": 0.55,
+    "feedback_field_mutation_probability": 0.5,
+    "feedback_max_paths": 4,
+    "topology_node_cost_units": 2,
+    "topology_edge_cost_units": 3,
+    "feedback_path_cost_units": 2,
+    "energy_per_cost_unit": 7.8125e-06
+  },
+  "topology_mutation_during_chronic_selection": false,
+  "descriptive_only": [
+    "population size and turnover",
+    "feedback path prevalence and gate mass",
+    "Action-vs-Fact port family prevalence",
+    "fixed mixing-topology standing-variation frequencies"
+  ],
+  "candidate_space_task_difficulty_shortcut_audit": {
+    "candidate_space": "FB-I2 may map any of 29 feedback coordinates onto any expressed node of the role-free 8-node recurrent mixing standing variation; topology does not mutate during the chronic test",
+    "task_difficulty": "qualification is not path presence; endpoint hereditary structures must produce Action-conditioned Fact interaction after all lifetime state/history is removed",
+    "shortcut_channels": [
+      "population/path-count drift",
+      "Fact-only response misreported as Action-conditioned relation",
+      "lifetime feedback or node-state carryover",
+      "endpoint subject cherry-picking",
+      "bootstrap mistaken for evolved topology",
+      "whole-event holder shuffle preserving action-consequence pairing"
+    ],
+    "mitigations": [
+      "population/path/gate metrics descriptive only",
+      "interaction subtracts each Fact response mean across all eight Action conditions",
+      "fresh runtime clears state/carrier/ecology",
+      "stable-hash endpoint sample independent of phenotype/performance",
+      "action-family and fact-family acute cuts must collapse interaction",
+      "consequence-only shuffle preserves holder/event/actual Action and deranges only Objective-Fact"
+    ]
+  },
+  "no_rescue": [
+    "do not change seeds, 1920-tick horizon, endpoint sample size or 7-of-8 directional gates after formal results",
+    "do not choose Action or Fact coordinates after results",
+    "do not add a between-arm effect-size threshold after results",
+    "do not turn chronic topology mutation on after results",
+    "do not use population/path/motif prevalence to rescue a failed interaction gate",
+    "negative result remains negative and triggers project-wide route recovery"
+  ],
+  "what_result_does_not_authorize": [
+    "general reinforcement learning",
+    "general topology evolution",
+    "bootstrap as evolved topology",
+    "semantic reward/value",
+    "ecological utility outside this D1-N substrate",
+    "SG-11 reopening"
+  ],
+  "next_if_qualified": "independent common-garden behavioral feedback-dependence qualification using hereditary structures"
+}

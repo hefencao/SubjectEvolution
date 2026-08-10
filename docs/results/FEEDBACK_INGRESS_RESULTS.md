@@ -48,3 +48,11 @@ clean-graph relation-reachability 仅 `1/3` 通过后，没有增加 replacement
 因此只资格化：**role-free、behavior-neutral generic mixing standing variation 可以稳定提供 feedback relation 搜索空间**。该 topology 是 study-only bootstrap，不是 evolved topology；结果没有 fitness selection，也不证明 feedback learning/RL。下一 selection 协议不得再以 total path count 单独过门，应加入 structure-only acute correspondence sensitivity，使 generic structure drift 本身不能构成成功。
 
 机器决定：`protocols/decisions/subject_vm_feedback_mixing_standing_variation_v1.json`。
+
+## FB-M1 structure-only interaction selection preregistration
+
+在 role-free mixing standing variation 已 3/3 资格后，不再用 path count / gate mass 作为 feedback selection 的主要成功条件。已新增 structure-only `8 Action × 21 Objective-Fact × ±` 对称 probe：endpoint 只复制 hereditary Subject-VM structural arrays 到 fresh runtime，重新生成 owner/node/edge identity，并清空 node state、one-step feedback carrier 与 ecology history。对每个 Fact 先计算正负响应，再减去八个 Action 条件的均值，因此纯 Fact-only response 不构成 Action-conditioned interaction；action-family cut 与 fact-family cut 都必须把 interaction 压回数值零。
+
+新阶段 `FB-M1` 在任何正式结果产生前冻结 8 个由本节 standing-variation study SHA 派生的新 source、1920 tick、intact feedback correspondence 与 consequence-only shuffle 两臂。chronic generic topology mutation 固定为 0，8-node/8-edge bootstrap 只作为 study-only standing variation；FB-I2 feedback mutation 与 topology/feedback physical maintenance cost 在两臂完全一致。每臂 endpoint 仅按 `stage + source seed + entity_id` stable hash 选择 32 个 living structures，不读取 phenotype、fitness 或 probe result。
+
+正式 gate 要求 8/8 source/arm 有效，至少 7/8 source 的 endpoint mean interaction RMS 与 mean interaction fraction 均为 intact>shuffle，且至少 7/8 intact endpoint mean interaction RMS 超过预注册的数值非退化门；所有 action/fact cut manipulation 必须 exact。population、path、gate、motif 与 standing-topology frequency 只作描述。即使通过，也只允许“在固定 role-free mixing architecture 上，正确 consequence correspondence 选择出更强的 heritable Action-conditioned Fact sensitivity”这一有界结论；bootstrap 不算 evolved topology，general RL、general topology evolution、semantic reward/value 与 SG-11 reopening 均未授权。

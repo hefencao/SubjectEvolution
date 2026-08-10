@@ -1,0 +1,32 @@
+schema = "se-study-workflow-v1"
+study_id = "d1z_subject_vm_feedback_mixing_interaction_selection_v1"
+title = "FB-M1 structure-only feedback interaction selection"
+validation_profile = "integration"
+
+[parameters.target]
+type = "path"
+default = "protocols/targets/subject_vm_feedback_mixing_interaction_selection_v1.json"
+
+[parameters.analysis_root]
+type = "path"
+default = "analyses/d1z_subject_vm_feedback_mixing_interaction_selection_v1/final"
+
+[parameters.output]
+type = "result-path"
+default = "subject_vm_feedback_mixing_interaction_selection_results.zip"
+
+[steps.verify-target]
+description = "Verify frozen mixing-standing-variation, source, seed and structure-only probe contracts before formal execution."
+command = ["python", "-m", "se.experiments.subject_vm_feedback_mixing_interaction_selection", "verify-target", "--target", "{target}"]
+
+[steps.run-formal]
+description = "Run the frozen eight-source, two-arm 1920-tick chronic correspondence panel and endpoint structure-only probes."
+command = ["python", "-m", "se.experiments.subject_vm_feedback_mixing_interaction_selection", "run", "--target", "{target}", "--output-root", "{analysis_root}", "--overwrite"]
+
+[steps.status]
+description = "Report completeness and qualification; qualified=false remains a valid formal result."
+command = ["python", "-m", "se.experiments.subject_vm_feedback_mixing_interaction_selection", "status", "--target", "{target}", "--output-root", "{analysis_root}"]
+
+[steps.pack-results]
+description = "Package the frozen target, eight canonical seed records and study report without ecological checkpoints."
+command = ["python", "-m", "se.experiments.subject_vm_feedback_mixing_interaction_selection", "pack-results", "--target", "{target}", "--output-root", "{analysis_root}", "--output", "{output}"]
