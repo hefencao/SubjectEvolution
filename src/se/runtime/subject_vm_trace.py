@@ -11,7 +11,10 @@ from ..subject_vm import (
     SubjectVMAssociationPhysicalCostBatch,
     SubjectVMObjectiveEventBatch,
 )
-from ..subject_vm.feedback_correspondence import shuffle_subject_vm_feedback_correspondence
+from ..subject_vm.feedback_correspondence import (
+    shuffle_subject_vm_feedback_consequence_correspondence,
+    shuffle_subject_vm_feedback_correspondence,
+)
 
 if TYPE_CHECKING:
     from .sim import Simulation
@@ -148,6 +151,16 @@ def commit_subject_vm_objective_events(
         simulation.subject_vm_feedback_correspondence_eligible_rows_total += int(audit.eligible_rows)
         simulation.subject_vm_feedback_correspondence_permuted_rows_total += int(audit.permuted_rows)
         simulation.subject_vm_feedback_correspondence_fixed_points_total += int(audit.fixed_points)
+    elif simulation.subject_vm_feedback_consequence_correspondence_ablation_enabled:
+        feedback_batch, audit = shuffle_subject_vm_feedback_consequence_correspondence(
+            objective_batch,
+            stable_entity_ids=snapshot.entity_ids,
+            seed=int(simulation.cfg.run.seed),
+            tick=int(simulation.tick),
+        )
+        simulation.subject_vm_feedback_consequence_correspondence_eligible_rows_total += int(audit.eligible_rows)
+        simulation.subject_vm_feedback_consequence_correspondence_permuted_rows_total += int(audit.permuted_rows)
+        simulation.subject_vm_feedback_consequence_correspondence_fixed_points_total += int(audit.fixed_points)
     return simulation.subject_vm.commit_objective_events(
         objective_batch, feedback_batch=feedback_batch
     )

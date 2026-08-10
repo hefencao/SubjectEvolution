@@ -740,12 +740,34 @@ class SimulationExperimentMixin:
                 raise ValueError(
                     "shuffle-subject-vm-feedback-correspondence requires Subject VM feedback ingress"
                 )
+            if self.subject_vm_feedback_consequence_correspondence_ablation_enabled:
+                raise ValueError("Subject VM feedback correspondence interventions are mutually exclusive")
             canonical = "shuffle-subject-vm-feedback-correspondence"
             self.subject_vm_feedback_correspondence_ablation_enabled = True
             details = {
                 "objective_world_state_modified": False,
                 "action_resolution_modified": False,
                 "settled_feedback_event_multiset_preserved_per_tick": True,
+                "within_event_action_consequence_pairing_preserved": True,
+                "feedback_graph_and_physical_cost_preserved": True,
+                "thought_event_objective_trace_modified": False,
+                "ordinary_random_stream_modified": False,
+            }
+        elif normalized == "shuffle-subject-vm-feedback-consequence-correspondence":
+            if not self.subject_vm.feedback_ingress_enabled:
+                raise ValueError(
+                    "shuffle-subject-vm-feedback-consequence-correspondence requires Subject VM feedback ingress"
+                )
+            if self.subject_vm_feedback_correspondence_ablation_enabled:
+                raise ValueError("Subject VM feedback correspondence interventions are mutually exclusive")
+            canonical = "shuffle-subject-vm-feedback-consequence-correspondence"
+            self.subject_vm_feedback_consequence_correspondence_ablation_enabled = True
+            details = {
+                "objective_world_state_modified": False,
+                "action_resolution_modified": False,
+                "holder_action_and_event_identity_preserved": True,
+                "objective_consequence_multiset_preserved_per_tick": True,
+                "action_to_consequence_correspondence_shuffled": True,
                 "feedback_graph_and_physical_cost_preserved": True,
                 "thought_event_objective_trace_modified": False,
                 "ordinary_random_stream_modified": False,

@@ -11,7 +11,10 @@ from se.experiments.subject_vm_feedback_ingress_fbi3_ecological_turnover import 
     prime_balanced_action_readout_scaffold,
 )
 from se.runtime.sim import Simulation
-from se.subject_vm.feedback_correspondence import shuffle_subject_vm_feedback_correspondence
+from se.subject_vm.feedback_correspondence import (
+    shuffle_subject_vm_feedback_consequence_correspondence,
+    shuffle_subject_vm_feedback_correspondence,
+)
 from se.subject_vm.trace import SubjectVMObjectiveEventBatch
 
 ROOT = Path(__file__).resolve().parents[1]
@@ -98,3 +101,81 @@ def test_subject_vm_feedback_shuffle_preserves_zero_path_source_and_survives_che
     restored = Simulation.from_checkpoint(checkpoint, tmp_path / "restored", backend="cpu", until_tick=4)
     assert restored.subject_vm_feedback_correspondence_ablation_enabled
     assert restored.subject_vm_feedback_correspondence_permuted_rows_total == shuffled.subject_vm_feedback_correspondence_permuted_rows_total
+
+def test_subject_vm_feedback_consequence_shuffle_preserves_holder_action_and_only_moves_facts() -> None:
+    source = _batch()
+    shuffled, audit = shuffle_subject_vm_feedback_consequence_correspondence(
+        source, stable_entity_ids=source.entity_ids, seed=17, tick=9
+    )
+    assert (audit.eligible_rows, audit.permuted_rows, audit.fixed_points) == (6, 6, 0)
+    np.testing.assert_array_equal(shuffled.rows, source.rows)
+    np.testing.assert_array_equal(shuffled.entity_ids, source.entity_ids)
+    np.testing.assert_array_equal(shuffled.subject_ids, source.subject_ids)
+    np.testing.assert_array_equal(shuffled.event_ids, source.event_ids)
+    np.testing.assert_array_equal(shuffled.action_ids, source.action_ids)
+    np.testing.assert_array_equal(shuffled.target_subject_ids, source.target_subject_ids)
+    # All fact-source fields retain their exact same-tick multisets but every
+    # row receives another holder's unique objective vector.
+    assert sorted(map(tuple, shuffled.objective_delta.tolist())) == sorted(
+        map(tuple, source.objective_delta.tolist())
+    )
+    assert sorted(map(tuple, shuffled.resolution_resource_delta.tolist())) == sorted(
+        map(tuple, source.resolution_resource_delta.tolist())
+    )
+    assert sorted(map(tuple, shuffled.resolution_internal_resource_delta.tolist())) == sorted(
+        map(tuple, source.resolution_internal_resource_delta.tolist())
+    )
+    assert sorted(shuffled.resolution_energy_cost.tolist()) == sorted(
+        source.resolution_energy_cost.tolist()
+    )
+    assert all(
+        not np.array_equal(shuffled.objective_delta[i], source.objective_delta[i])
+        for i in range(6)
+    )
+
+
+def test_subject_vm_feedback_consequence_shuffle_is_distinct_from_whole_event_shuffle() -> None:
+    source = _batch()
+    whole, _ = shuffle_subject_vm_feedback_correspondence(
+        source, stable_entity_ids=source.entity_ids, seed=17, tick=9
+    )
+    consequence, _ = shuffle_subject_vm_feedback_consequence_correspondence(
+        source, stable_entity_ids=source.entity_ids, seed=17, tick=9
+    )
+    assert np.any(whole.action_ids != source.action_ids)
+    np.testing.assert_array_equal(consequence.action_ids, source.action_ids)
+    assert np.any(consequence.objective_delta != source.objective_delta)
+
+
+def test_subject_vm_feedback_consequence_shuffle_preserves_world_and_checkpoint_state(tmp_path: Path) -> None:
+    baseline = _sim(tmp_path, "consequence_baseline")
+    shuffled = baseline.clone(tmp_path / "consequence_shuffled")
+    shuffled.apply_intervention("shuffle-subject-vm-feedback-consequence-correspondence")
+    baseline.step(); shuffled.step()
+    active = np.flatnonzero(baseline.entities.alive)
+    np.testing.assert_allclose(baseline.entities.energy[active], shuffled.entities.energy[active])
+    np.testing.assert_allclose(baseline.entities.integrity[active], shuffled.entities.integrity[active])
+    np.testing.assert_array_equal(baseline.action_counts, shuffled.action_counts)
+    assert shuffled.subject_vm_feedback_consequence_correspondence_ablation_enabled
+    assert shuffled.subject_vm_feedback_consequence_correspondence_eligible_rows_total > 1
+    assert (
+        shuffled.subject_vm_feedback_consequence_correspondence_permuted_rows_total
+        == shuffled.subject_vm_feedback_consequence_correspondence_eligible_rows_total
+    )
+    assert shuffled.subject_vm_feedback_consequence_correspondence_fixed_points_total == 0
+    clone = shuffled.clone(tmp_path / "consequence_clone")
+    assert clone.subject_vm_feedback_consequence_correspondence_ablation_enabled
+    assert (
+        clone.subject_vm_feedback_consequence_correspondence_permuted_rows_total
+        == shuffled.subject_vm_feedback_consequence_correspondence_permuted_rows_total
+    )
+    checkpoint = shuffled.save_full_checkpoint(tmp_path / "consequence_shuffle.sechk")
+    restored = Simulation.from_checkpoint(
+        checkpoint, tmp_path / "consequence_restored", backend="cpu", until_tick=4
+    )
+    assert restored.subject_vm_feedback_consequence_correspondence_ablation_enabled
+    assert (
+        restored.subject_vm_feedback_consequence_correspondence_permuted_rows_total
+        == shuffled.subject_vm_feedback_consequence_correspondence_permuted_rows_total
+    )
+

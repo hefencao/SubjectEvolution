@@ -507,6 +507,10 @@ class Simulation(SubjectObjectMovementMixin, SubjectObjectIntentMixin, SubjectOb
         self.subject_vm_feedback_correspondence_eligible_rows_total = 0
         self.subject_vm_feedback_correspondence_permuted_rows_total = 0
         self.subject_vm_feedback_correspondence_fixed_points_total = 0
+        self.subject_vm_feedback_consequence_correspondence_ablation_enabled = False
+        self.subject_vm_feedback_consequence_correspondence_eligible_rows_total = 0
+        self.subject_vm_feedback_consequence_correspondence_permuted_rows_total = 0
+        self.subject_vm_feedback_consequence_correspondence_fixed_points_total = 0
         self.group_refresh_ablation_enabled = False
         self.intervention_history: list[dict[str, object]] = []
         self.checkpoint_lineage: list[dict[str, object]] = []
