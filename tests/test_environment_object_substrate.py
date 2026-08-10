@@ -128,6 +128,45 @@ def test_checkpoint_clone_and_legacy_missing_store_compatibility(tmp_path: Path)
     compatibility._validate_invariants()
 
 
+
+def test_custody_provenance_roundtrips_without_entering_semantic_state(tmp_path: Path) -> None:
+    cfg = load_config(OBJECTS)
+    sim = Simulation(cfg, tmp_path / "provenance-roundtrip", backend="cpu")
+    store = sim.environment.object_store
+    before = store.state_sha256()
+    store.custody_source_event_id[0] = np.uint64(123456)
+    store.custody_source_event_tick[0] = np.int64(17)
+    store.custody_source_actor_entity_id[0] = np.uint64(41)
+    store.custody_source_actor_subject_id[0] = np.uint64(51)
+    assert store.state_sha256() == before
+    restored = type(store).restore_state(store.snapshot_state())
+    restored.validate(world_width=cfg.world.width, world_height=cfg.world.height)
+    assert int(restored.custody_source_event_id[0]) == 123456
+    assert int(restored.custody_source_event_tick[0]) == 17
+    assert int(restored.custody_source_actor_entity_id[0]) == 41
+    assert int(restored.custody_source_actor_subject_id[0]) == 51
+    assert restored.state_sha256() == before
+
+
+def test_full_checkpoint_legacy_store_backfills_empty_custody_provenance(tmp_path: Path) -> None:
+    cfg = load_config(OBJECTS)
+    source = Simulation(cfg, tmp_path / "legacy-provenance-source", backend="cpu")
+    state = source._full_checkpoint_state()
+    store = state["environment"].object_store
+    for name in (
+        "custody_source_event_id", "custody_source_event_tick",
+        "custody_source_actor_entity_id", "custody_source_actor_subject_id",
+    ):
+        delattr(store, name)
+    restored = Simulation(cfg, tmp_path / "legacy-provenance-restored", backend="cpu")
+    restored._restore_full_checkpoint_state(state)
+    backfilled = restored.environment.object_store
+    assert np.all(backfilled.custody_source_event_id == 0)
+    assert np.all(backfilled.custody_source_event_tick == -1)
+    assert np.all(backfilled.custody_source_actor_entity_id == 0)
+    assert np.all(backfilled.custody_source_actor_subject_id == 0)
+    restored._validate_invariants()
+
 def test_env_a_decision_freezes_substrate_only_claim() -> None:
     decision_path = ROOT / "protocols/decisions/environment_sparse_multi_axis_object_substrate_v1.json"
     decision = json.loads(decision_path.read_text(encoding="utf-8"))

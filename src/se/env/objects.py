@@ -37,6 +37,13 @@ class EnvironmentObjectStore:
     # ENV-E3 physical custody.  carrier_entity_id is not social ownership.
     carrier_entity_id: np.ndarray
     custody_mode: np.ndarray
+    # Observer-side causal provenance for the latest endogenous transition that
+    # established the current custody state.  These coordinates never enter
+    # subject observation, policy, randomness, or semantic world identity.
+    custody_source_event_id: np.ndarray
+    custody_source_event_tick: np.ndarray
+    custody_source_actor_entity_id: np.ndarray
+    custody_source_actor_subject_id: np.ndarray
 
     @classmethod
     def from_config(cls, cfg: SimulationConfig) -> "EnvironmentObjectStore":
@@ -73,6 +80,10 @@ class EnvironmentObjectStore:
             mobility=mobility,
             carrier_entity_id=np.zeros(count, dtype=np.uint64),
             custody_mode=np.zeros(count, dtype=np.uint8),
+            custody_source_event_id=np.zeros(count, dtype=np.uint64),
+            custody_source_event_tick=np.full(count, -1, dtype=np.int64),
+            custody_source_actor_entity_id=np.zeros(count, dtype=np.uint64),
+            custody_source_actor_subject_id=np.zeros(count, dtype=np.uint64),
         )
         store.validate(world_width=cfg.world.width, world_height=cfg.world.height)
         return store
@@ -99,6 +110,10 @@ class EnvironmentObjectStore:
             mobility=self.mobility.copy(),
             carrier_entity_id=self.carrier_entity_id.copy(),
             custody_mode=self.custody_mode.copy(),
+            custody_source_event_id=self.custody_source_event_id.copy(),
+            custody_source_event_tick=self.custody_source_event_tick.copy(),
+            custody_source_actor_entity_id=self.custody_source_actor_entity_id.copy(),
+            custody_source_actor_subject_id=self.custody_source_actor_subject_id.copy(),
         )
 
     def snapshot_state(self) -> dict[str, Any]:
@@ -115,6 +130,10 @@ class EnvironmentObjectStore:
             "mobility": self.mobility.copy(),
             "carrier_entity_id": self.carrier_entity_id.copy(),
             "custody_mode": self.custody_mode.copy(),
+            "custody_source_event_id": self.custody_source_event_id.copy(),
+            "custody_source_event_tick": self.custody_source_event_tick.copy(),
+            "custody_source_actor_entity_id": self.custody_source_actor_entity_id.copy(),
+            "custody_source_actor_subject_id": self.custody_source_actor_subject_id.copy(),
         }
 
     @classmethod
@@ -138,6 +157,18 @@ class EnvironmentObjectStore:
             ).copy(),
             custody_mode=np.asarray(
                 payload.get("custody_mode", np.zeros(len(payload["object_id"]))), dtype=np.uint8
+            ).copy(),
+            custody_source_event_id=np.asarray(
+                payload.get("custody_source_event_id", np.zeros(len(payload["object_id"]))), dtype=np.uint64
+            ).copy(),
+            custody_source_event_tick=np.asarray(
+                payload.get("custody_source_event_tick", np.full(len(payload["object_id"]), -1)), dtype=np.int64
+            ).copy(),
+            custody_source_actor_entity_id=np.asarray(
+                payload.get("custody_source_actor_entity_id", np.zeros(len(payload["object_id"]))), dtype=np.uint64
+            ).copy(),
+            custody_source_actor_subject_id=np.asarray(
+                payload.get("custody_source_actor_subject_id", np.zeros(len(payload["object_id"]))), dtype=np.uint64
             ).copy(),
         )
 
@@ -182,7 +213,12 @@ class EnvironmentObjectStore:
         n = self.count
         if self.object_id.shape != (n,):
             raise AssertionError("environment object id shape invariant failed")
-        for name in ("x", "y", "mass", "temperature", "integrity", "mobility", "carrier_entity_id", "custody_mode"):
+        for name in (
+            "x", "y", "mass", "temperature", "integrity", "mobility",
+            "carrier_entity_id", "custody_mode", "custody_source_event_id",
+            "custody_source_event_tick", "custody_source_actor_entity_id",
+            "custody_source_actor_subject_id",
+        ):
             if getattr(self, name).shape != (n,):
                 raise AssertionError(f"environment object {name} shape invariant failed")
         if self.material_state.shape != (n, MATERIAL_CHANNELS):
@@ -219,6 +255,19 @@ class EnvironmentObjectStore:
             raise AssertionError("environment object custody_mode must be free/exposed/contained")
         if np.any((self.custody_mode == 0) != (self.carrier_entity_id == 0)):
             raise AssertionError("free custody requires carrier 0 and attached custody requires carrier")
+        source_valid = self.custody_source_event_id != 0
+        if np.any(source_valid & (self.custody_source_event_tick < 0)):
+            raise AssertionError("custody source event requires a non-negative tick")
+        if np.any(source_valid & (self.custody_source_actor_entity_id == 0)):
+            raise AssertionError("custody source event requires actor entity identity")
+        if np.any(source_valid & (self.custody_source_actor_subject_id == 0)):
+            raise AssertionError("custody source event requires actor subject identity")
+        if np.any(~source_valid & (self.custody_source_event_tick != -1)):
+            raise AssertionError("empty custody provenance requires tick -1")
+        if np.any(~source_valid & (self.custody_source_actor_entity_id != 0)) or np.any(
+            ~source_valid & (self.custody_source_actor_subject_id != 0)
+        ):
+            raise AssertionError("empty custody provenance requires zero actor identities")
 
 
 __all__ = ["EMISSION_CHANNELS", "EnvironmentObjectStore", "MATERIAL_CHANNELS", "SPARSE_MULTI_AXIS_OBJECT_SCHEMA"]

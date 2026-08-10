@@ -71,6 +71,12 @@ class SubjectObjectInteractionResolutionBatch:
     subject_store_delta: np.ndarray
     object_material_delta: np.ndarray
     energy_cost: np.ndarray
+    requester_integrity_damage: np.ndarray
+    conditioning_custody_event_id: np.ndarray
+    conditioning_custody_event_tick: np.ndarray
+    conditioning_actor_entity_id: np.ndarray
+    conditioning_actor_subject_id: np.ndarray
+    conditioning_carrier_entity_id: np.ndarray
     settle_tick: int
 
 
@@ -308,12 +314,21 @@ def settle_subject_object_interactions(
     subject_delta = np.zeros((n, 4), dtype=np.float64)
     object_delta = np.zeros((n, 4), dtype=np.float64)
     energy_cost = np.zeros(n, dtype=np.float64)
+    requester_integrity_damage = np.zeros(n, dtype=np.float64)
+    conditioning_event_id = np.zeros(n, dtype=np.uint64)
+    conditioning_event_tick = np.full(n, -1, dtype=np.int64)
+    conditioning_actor_entity_id = np.zeros(n, dtype=np.uint64)
+    conditioning_actor_subject_id = np.zeros(n, dtype=np.uint64)
+    conditioning_carrier_entity_id = np.zeros(n, dtype=np.uint64)
     if not system.enabled:
         reason.fill(int(SubjectObjectInteractionFailure.DISABLED))
         return SubjectObjectInteractionResolutionBatch(
             intents.intent_id.copy(), success, reason, settled.astype(np.float32),
             subject_delta.astype(np.float32), object_delta.astype(np.float32),
-            energy_cost.astype(np.float32), int(tick)
+            energy_cost.astype(np.float32), requester_integrity_damage.astype(np.float32),
+            conditioning_event_id.copy(), conditioning_event_tick.copy(),
+            conditioning_actor_entity_id.copy(), conditioning_actor_subject_id.copy(),
+            conditioning_carrier_entity_id.copy(), int(tick)
         )
     if int(intents.submit_tick) > int(tick):
         raise ValueError("subject-object interaction intents cannot be submitted from the future")
@@ -357,6 +372,16 @@ def settle_subject_object_interactions(
         for i in np.flatnonzero(custody_access & (carrier_ids != 0)).tolist():
             if int(carrier_ids[i]) == int(intents.subject_id[i]):
                 continue
+            conditioning_carrier_entity_id[i] = np.uint64(carrier_ids[i])
+            object_i = int(clipped_objects[i])
+            conditioning_event_id[i] = np.uint64(object_store.custody_source_event_id[object_i])
+            conditioning_event_tick[i] = np.int64(object_store.custody_source_event_tick[object_i])
+            conditioning_actor_entity_id[i] = np.uint64(
+                object_store.custody_source_actor_entity_id[object_i]
+            )
+            conditioning_actor_subject_id[i] = np.uint64(
+                object_store.custody_source_actor_subject_id[object_i]
+            )
             carrier_row = id_to_row.get(int(carrier_ids[i]))
             if carrier_row is None:
                 reason[i] = int(SubjectObjectInteractionFailure.PHYSICALLY_INACCESSIBLE)
@@ -376,7 +401,7 @@ def settle_subject_object_interactions(
                 custody_access[i] = False
             elif not result.allowed:
                 reason[i] = int(SubjectObjectInteractionFailure.CONTESTED_ACCESS_LOST)
-                custody_system.settle_contested_failure_consequence(
+                requester_integrity_damage[i] = custody_system.settle_contested_failure_consequence(
                     entities=entities, actor_row=int(clipped_rows[i])
                 )
                 custody_access[i] = False
@@ -540,6 +565,12 @@ def settle_subject_object_interactions(
         subject_store_delta=subject_delta.astype(np.float32),
         object_material_delta=object_delta.astype(np.float32),
         energy_cost=energy_cost.astype(np.float32),
+        requester_integrity_damage=requester_integrity_damage.astype(np.float32),
+        conditioning_custody_event_id=conditioning_event_id.copy(),
+        conditioning_custody_event_tick=conditioning_event_tick.copy(),
+        conditioning_actor_entity_id=conditioning_actor_entity_id.copy(),
+        conditioning_actor_subject_id=conditioning_actor_subject_id.copy(),
+        conditioning_carrier_entity_id=conditioning_carrier_entity_id.copy(),
         settle_tick=int(tick),
     )
 

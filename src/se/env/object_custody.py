@@ -61,6 +61,8 @@ class ObjectCustodyTransitionResult:
     contested: bool
     energy_cost: float
     integrity_damage: float
+    source_action_event_id: int
+    source_action_event_tick: int
 
 
 @dataclass(frozen=True)
@@ -133,6 +135,34 @@ class ObjectCustodySystem:
     def contested_enabled(self) -> bool:
         return self.contested_access_schema == CONTEST_SCHEMA
 
+    @staticmethod
+    def _clear_custody_provenance(store: Any, pos: int) -> None:
+        store.custody_source_event_id[pos] = np.uint64(0)
+        store.custody_source_event_tick[pos] = np.int64(-1)
+        store.custody_source_actor_entity_id[pos] = np.uint64(0)
+        store.custody_source_actor_subject_id[pos] = np.uint64(0)
+
+    @staticmethod
+    def _set_custody_provenance(
+        store: Any,
+        pos: int,
+        *,
+        source_action_event_id: int,
+        source_action_event_tick: int,
+        actor_entity_id: int,
+        actor_subject_id: int,
+    ) -> None:
+        event_id = int(source_action_event_id)
+        if event_id <= 0:
+            ObjectCustodySystem._clear_custody_provenance(store, pos)
+            return
+        if int(source_action_event_tick) < 0 or int(actor_entity_id) <= 0 or int(actor_subject_id) <= 0:
+            raise ValueError("custody endogenous provenance identity is invalid")
+        store.custody_source_event_id[pos] = np.uint64(event_id)
+        store.custody_source_event_tick[pos] = np.int64(source_action_event_tick)
+        store.custody_source_actor_entity_id[pos] = np.uint64(actor_entity_id)
+        store.custody_source_actor_subject_id[pos] = np.uint64(actor_subject_id)
+
     def stage_attach(self, store: Any, *, object_id: int, carrier_entity_id: int, contained: bool) -> None:
         if not self.enabled:
             raise RuntimeError("ENV-E3 custody is disabled")
@@ -145,6 +175,7 @@ class ObjectCustodySystem:
         store.custody_mode[pos] = np.uint8(
             ObjectCustodyMode.ATTACHED_CONTAINED if contained else ObjectCustodyMode.ATTACHED_EXPOSED
         )
+        self._clear_custody_provenance(store, pos)
         self.explicit_staging_transitions += 1
 
     def stage_set_contained(self, store: Any, *, object_id: int, contained: bool) -> None:
@@ -156,6 +187,7 @@ class ObjectCustodySystem:
         store.custody_mode[pos] = np.uint8(
             ObjectCustodyMode.ATTACHED_CONTAINED if contained else ObjectCustodyMode.ATTACHED_EXPOSED
         )
+        self._clear_custody_provenance(store, pos)
         self.explicit_staging_transitions += 1
 
     def stage_release(self, store: Any, *, object_id: int) -> None:
@@ -164,6 +196,7 @@ class ObjectCustodySystem:
             raise ValueError("unknown object_id")
         store.carrier_entity_id[pos] = np.uint64(0)
         store.custody_mode[pos] = np.uint8(ObjectCustodyMode.FREE)
+        self._clear_custody_provenance(store, pos)
         self.explicit_staging_transitions += 1
 
     def sync(self, store: Any, entities: Any) -> None:
@@ -182,6 +215,7 @@ class ObjectCustodySystem:
             if row is None:
                 store.carrier_entity_id[obj] = np.uint64(0)
                 store.custody_mode[obj] = np.uint8(ObjectCustodyMode.FREE)
+                self._clear_custody_provenance(store, obj)
                 self.released_missing_carrier += 1
                 continue
             store.x[obj] = np.float32(entities.x[row])
@@ -200,6 +234,7 @@ class ObjectCustodySystem:
     def settle_transition(
         self, *, cfg: SimulationConfig, store: Any, entities: Any, actor_row: int,
         object_id: int, transition: int, tick: int, contact_radius: float,
+        source_action_event_id: int = 0, source_action_event_tick: int | None = None,
     ) -> ObjectCustodyTransitionResult:
         """Settle one low-semantic endogenous custody transition.
 
@@ -224,6 +259,8 @@ class ObjectCustodySystem:
                 resulting_carrier_entity_id=int(resulting_carrier), previous_mode=int(previous_mode),
                 resulting_mode=int(resulting_mode), contested=bool(contested),
                 energy_cost=float(energy_cost), integrity_damage=float(integrity_damage),
+                source_action_event_id=int(source_action_event_id),
+                source_action_event_tick=int(tick if source_action_event_tick is None else source_action_event_tick),
             )
 
         if not self.enabled:
@@ -291,6 +328,11 @@ class ObjectCustodySystem:
                 )
             store.carrier_entity_id[pos] = np.uint64(actor_id)
             store.custody_mode[pos] = np.uint8(desired_mode)
+            self._set_custody_provenance(
+                store, pos, source_action_event_id=source_action_event_id,
+                source_action_event_tick=int(tick if source_action_event_tick is None else source_action_event_tick),
+                actor_entity_id=actor_id, actor_subject_id=int(entities.primary_subject_id[actor]),
+            )
             self.endogenous_transition_successes += 1
             return result(
                 ObjectCustodyTransitionFailure.NONE, success=True, previous_carrier=0,
@@ -302,6 +344,11 @@ class ObjectCustodySystem:
             if requested == ObjectCustodyTransition.RELEASE:
                 store.carrier_entity_id[pos] = np.uint64(0)
                 store.custody_mode[pos] = np.uint8(ObjectCustodyMode.FREE)
+                self._set_custody_provenance(
+                    store, pos, source_action_event_id=source_action_event_id,
+                    source_action_event_tick=int(tick if source_action_event_tick is None else source_action_event_tick),
+                    actor_entity_id=actor_id, actor_subject_id=int(entities.primary_subject_id[actor]),
+                )
                 self.endogenous_transition_successes += 1
                 return result(
                     ObjectCustodyTransitionFailure.NONE, success=True, previous_carrier=actor_id,
@@ -315,6 +362,11 @@ class ObjectCustodySystem:
                     resulting_mode=previous_mode, energy_cost=attempt_cost,
                 )
             store.custody_mode[pos] = np.uint8(desired_mode)
+            self._set_custody_provenance(
+                store, pos, source_action_event_id=source_action_event_id,
+                source_action_event_tick=int(tick if source_action_event_tick is None else source_action_event_tick),
+                actor_entity_id=actor_id, actor_subject_id=int(entities.primary_subject_id[actor]),
+            )
             self.endogenous_transition_successes += 1
             return result(
                 ObjectCustodyTransitionFailure.NONE, success=True, previous_carrier=actor_id,
@@ -363,6 +415,11 @@ class ObjectCustodySystem:
             )
         store.carrier_entity_id[pos] = np.uint64(actor_id)
         store.custody_mode[pos] = np.uint8(desired_mode)
+        self._set_custody_provenance(
+            store, pos, source_action_event_id=source_action_event_id,
+            source_action_event_tick=int(tick if source_action_event_tick is None else source_action_event_tick),
+            actor_entity_id=actor_id, actor_subject_id=int(entities.primary_subject_id[actor]),
+        )
         self.endogenous_transition_successes += 1
         return result(
             ObjectCustodyTransitionFailure.NONE, success=True, previous_carrier=previous_carrier,
@@ -387,6 +444,8 @@ class ObjectCustodySystem:
         transitions: np.ndarray,
         tick: int,
         contact_radius: float,
+        source_action_event_ids: np.ndarray | None = None,
+        source_action_event_ticks: np.ndarray | None = None,
     ) -> tuple[ObjectCustodyTransitionResult, ...]:
         """Settle simultaneous custody requests without entity-row ordering bias.
 
@@ -404,6 +463,18 @@ class ObjectCustodySystem:
         requested_raw = np.asarray(transitions, dtype=np.int16)
         if rows.ndim != 1 or oids.shape != rows.shape or requested_raw.shape != rows.shape:
             raise ValueError("ENV-E3A transition batch arrays must be aligned 1D vectors")
+        source_ids = (
+            np.zeros(rows.size, dtype=np.uint64)
+            if source_action_event_ids is None
+            else np.asarray(source_action_event_ids, dtype=np.uint64)
+        )
+        source_ticks = (
+            np.full(rows.size, int(tick), dtype=np.int64)
+            if source_action_event_ticks is None
+            else np.asarray(source_action_event_ticks, dtype=np.int64)
+        )
+        if source_ids.shape != rows.shape or source_ticks.shape != rows.shape:
+            raise ValueError("ENV-E3A transition provenance arrays must align with requests")
         if rows.size == 0:
             return ()
         self.sync(store, entities)
@@ -436,6 +507,8 @@ class ObjectCustodySystem:
                 resulting_carrier_entity_id=int(resulting_carrier), previous_mode=int(previous_mode),
                 resulting_mode=int(resulting_mode), contested=bool(contested),
                 energy_cost=float(energy_cost), integrity_damage=float(integrity_damage),
+                source_action_event_id=int(source_ids[i]),
+                source_action_event_tick=int(source_ticks[i]),
             )
 
         attempt_cost = float(self.transition_energy_cost)
@@ -610,6 +683,11 @@ class ObjectCustodySystem:
                 )
                 store.carrier_entity_id[pos] = np.uint64(winner_id)
                 store.custody_mode[pos] = np.uint8(desired_mode)
+                self._set_custody_provenance(
+                    store, pos, source_action_event_id=int(source_ids[winner_index]),
+                    source_action_event_tick=int(source_ticks[winner_index]), actor_entity_id=winner_id,
+                    actor_subject_id=int(entities.primary_subject_id[int(rows[winner_index])]),
+                )
                 self.endogenous_transition_successes += 1
                 results[winner_index] = make_result(
                     winner_index, ObjectCustodyTransitionFailure.NONE, success=True,
@@ -625,6 +703,11 @@ class ObjectCustodySystem:
                 if requested == ObjectCustodyTransition.RELEASE:
                     store.carrier_entity_id[pos] = np.uint64(0)
                     store.custody_mode[pos] = np.uint8(ObjectCustodyMode.FREE)
+                    self._set_custody_provenance(
+                        store, pos, source_action_event_id=int(source_ids[i]),
+                        source_action_event_tick=int(source_ticks[i]), actor_entity_id=actor_id,
+                        actor_subject_id=int(entities.primary_subject_id[int(rows[i])]),
+                    )
                     self.endogenous_transition_successes += 1
                     results[i] = make_result(
                         i, ObjectCustodyTransitionFailure.NONE, success=True,
@@ -647,6 +730,11 @@ class ObjectCustodySystem:
                         )
                     else:
                         store.custody_mode[pos] = np.uint8(desired_mode)
+                        self._set_custody_provenance(
+                            store, pos, source_action_event_id=int(source_ids[i]),
+                            source_action_event_tick=int(source_ticks[i]), actor_entity_id=int(actor_ids[i]),
+                            actor_subject_id=int(entities.primary_subject_id[int(rows[i])]),
+                        )
                         self.endogenous_transition_successes += 1
                         results[i] = make_result(
                             i, ObjectCustodyTransitionFailure.NONE, success=True,
@@ -807,6 +895,10 @@ class ObjectCustodySystem:
             "social_ownership_world_truth": False,
             "carrier_entity_id_subject_visible": False,
             "custody_mode_subject_visible": False,
+            "custody_transition_provenance_subject_visible": False,
+            "custody_transition_provenance_policy_consumer": False,
+            "custody_transition_provenance_random_stream_consumer": False,
+            "custody_transition_provenance_semantic_world_identity_input": False,
             "contained_emission_scale": self.contained_emission_scale,
             "contained_structure_scale": self.contained_structure_scale,
             "detection_threshold": self.detection_threshold,

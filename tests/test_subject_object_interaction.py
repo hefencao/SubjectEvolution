@@ -9,6 +9,7 @@ import pytest
 
 from se.cfg import load_config, validate_config
 from se.config_identity import strip_inactive_extensions
+from se.env.object_custody import ObjectCustodyTransition
 from se.runtime.load_burden import load_speed_multiplier, raw_resource_load_fraction
 from se.runtime.sim import Simulation
 from se.runtime.subject_object_interaction import (
@@ -22,6 +23,7 @@ from se.runtime.subject_object_interaction import (
 ROOT = Path(__file__).resolve().parents[1]
 ENV_F = ROOT / "configs/mvp_short_spatial_niche_composition_v1.json"
 ENV_E2 = ROOT / "configs/mvp_short_subject_object_interaction_v1.json"
+ENV_E3 = ROOT / "configs/mvp_short_object_custody_contested_access_v1.json"
 
 
 def _intent(sim: Simulation, rows, object_ids, kinds, channels, amounts):
@@ -260,3 +262,74 @@ def test_invalid_env_e2_contracts_are_rejected(tmp_path: Path) -> None:
     p.write_text(json.dumps(raw), encoding="utf-8")
     with pytest.raises(ValueError, match="energy cost"):
         load_config(p)
+
+
+def test_interaction_resolution_exposes_conditioning_custody_action_provenance(tmp_path: Path) -> None:
+    base = load_config(ENV_E3)
+    cfg = replace(
+        base,
+        environment=replace(
+            base.environment,
+            environment_object_exposed_access_base_probability=1.0e-9,
+            environment_object_contested_failure_integrity_cost=0.03,
+        ),
+    )
+    validate_config(cfg)
+    sim = Simulation(cfg, tmp_path / "provenance", backend="cpu")
+    requester, carrier = 0, 1
+    store = sim.environment.object_store
+    oid = int(store.object_id[0])
+    _place_at_object(sim, [requester, carrier], 0)
+    sim.entities.genotype[requester, 0] = np.float32(1.0)
+    sim.entities.information_store[requester] = np.float32(1.0)
+    sim.entities.genotype[requester, 5] = np.float32(-1.0)
+    sim.entities.genotype[carrier, 5] = np.float32(1.0)
+    sim.entities.energy[[requester, carrier]] = np.float32(cfg.entities.max_energy)
+    sim.entities.integrity[[requester, carrier]] = np.float32(1.0)
+    source_event_id = 424242
+    source_tick = 11
+    transition = sim.environment.object_custody_system.settle_transition(
+        cfg=cfg, store=store, entities=sim.entities, actor_row=carrier, object_id=oid,
+        transition=int(ObjectCustodyTransition.ATTACHED_EXPOSED), tick=source_tick,
+        contact_radius=float(cfg.environment.environment_subject_object_contact_radius),
+        source_action_event_id=source_event_id, source_action_event_tick=source_tick,
+    )
+    assert transition.success
+    sim.tick = source_tick + 1
+    intents = _intent(
+        sim, [requester], [oid], [SubjectObjectInteractionKind.TRANSFER], [0], [0.1]
+    )
+    result = sim._settle_subject_object_interactions(intents, origin="subject-intent-owner")
+    assert int(result.failure_reason[0]) == int(SubjectObjectInteractionFailure.CONTESTED_ACCESS_LOST)
+    assert float(result.requester_integrity_damage[0]) == pytest.approx(0.03, abs=1e-6)
+    assert int(result.conditioning_custody_event_id[0]) == source_event_id
+    assert int(result.conditioning_custody_event_tick[0]) == source_tick
+    assert int(result.conditioning_actor_entity_id[0]) == int(sim.entities.entity_id[carrier])
+    assert int(result.conditioning_actor_subject_id[0]) == int(sim.entities.primary_subject_id[carrier])
+    assert int(result.conditioning_carrier_entity_id[0]) == int(sim.entities.entity_id[carrier])
+
+
+def test_staged_custody_does_not_fabricate_conditioning_action_event(tmp_path: Path) -> None:
+    base = load_config(ENV_E3)
+    cfg = replace(
+        base,
+        environment=replace(base.environment, environment_object_exposed_access_base_probability=1.0e-9),
+    )
+    validate_config(cfg)
+    sim = Simulation(cfg, tmp_path / "staged-provenance", backend="cpu")
+    requester, carrier = 0, 1
+    store = sim.environment.object_store
+    oid = int(store.object_id[0])
+    _place_at_object(sim, [requester, carrier], 0)
+    sim.environment.object_custody_system.stage_attach(
+        store, object_id=oid, carrier_entity_id=int(sim.entities.entity_id[carrier]), contained=False
+    )
+    sim.tick = 9
+    result = sim._settle_subject_object_interactions(
+        _intent(sim, [requester], [oid], [SubjectObjectInteractionKind.TRANSFER], [0], [0.1]),
+        origin="subject-intent-owner",
+    )
+    assert int(result.conditioning_custody_event_id[0]) == 0
+    assert int(result.conditioning_custody_event_tick[0]) == -1
+    assert int(result.conditioning_actor_entity_id[0]) == 0
+    assert int(result.conditioning_actor_subject_id[0]) == 0

@@ -16,7 +16,7 @@ class SubjectObjectCustodyActionMixin:
         self.last_subject_object_custody_action_request = None
         self.last_subject_object_custody_action_results = None
 
-    def _settle_subject_object_custody_actions(self, *, info, decision, resolutions) -> None:
+    def _settle_subject_object_custody_actions(self, *, info, decision, resolutions, action_event_ids=None) -> None:
         system = self.subject_object_custody_action_system
         if not system.enabled:
             self.last_subject_object_custody_action_request = None
@@ -34,7 +34,12 @@ class SubjectObjectCustodyActionMixin:
         )
         rows = np.flatnonzero(request.settlement_eligible)
         active_rows = np.asarray(self.last_active, dtype=np.int32)
-        if active_rows.size != request.transition.size:
+        event_ids = (
+            np.zeros(request.transition.size, dtype=np.uint64)
+            if action_event_ids is None
+            else np.asarray(action_event_ids, dtype=np.uint64)
+        )
+        if active_rows.size != request.transition.size or event_ids.shape != request.transition.shape:
             raise RuntimeError("SUBJ-OA1 active-row provenance drift")
         if rows.size:
             results = self.environment.object_custody_system.settle_transition_batch(
@@ -46,6 +51,8 @@ class SubjectObjectCustodyActionMixin:
                 transitions=request.transition[rows],
                 tick=int(self.tick),
                 contact_radius=float(self.cfg.environment.environment_subject_object_contact_radius),
+                source_action_event_ids=event_ids[rows],
+                source_action_event_ticks=np.full(rows.size, int(self.tick), dtype=np.int64),
             )
             for result in results:
                 contested_loss = bool(

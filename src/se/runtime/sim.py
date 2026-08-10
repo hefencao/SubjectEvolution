@@ -1441,7 +1441,8 @@ class Simulation(SubjectObjectCustodyActionMixin, SubjectObjectMovementMixin, Su
         # the current Action's feedback event, but before movement so attached
         # objects follow the same-tick carrier world commit.
         self._settle_subject_object_custody_actions(
-            info=info, decision=decision, resolutions=resolutions
+            info=info, decision=decision, resolutions=resolutions,
+            action_event_ids=np.asarray(intents.intent_id, dtype=np.uint64),
         )
         # Containment protection has a uniform physical carrying/maintenance
         # burden.  Settling it here makes the current post-transition custody

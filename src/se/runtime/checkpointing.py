@@ -548,6 +548,12 @@ class SimulationCheckpointMixin:
             self.environment.object_store.custody_mode = np.zeros(
                 self.environment.object_store.count, dtype=np.uint8
             )
+        if not hasattr(self.environment.object_store, "custody_source_event_id"):
+            count = self.environment.object_store.count
+            self.environment.object_store.custody_source_event_id = np.zeros(count, dtype=np.uint64)
+            self.environment.object_store.custody_source_event_tick = np.full(count, -1, dtype=np.int64)
+            self.environment.object_store.custody_source_actor_entity_id = np.zeros(count, dtype=np.uint64)
+            self.environment.object_store.custody_source_actor_subject_id = np.zeros(count, dtype=np.uint64)
         if not hasattr(self.environment, "object_custody_system"):
             if self.cfg.environment.environment_object_custody_schema != "disabled":
                 raise ValueError("checkpoint predates enabled ENV-E3 object custody state")

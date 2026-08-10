@@ -207,6 +207,54 @@ def test_checkpoint_and_clone_preserve_owner_contract_and_counters(tmp_path: Pat
         assert other.subject_object_custody_action_system.snapshot_state() == system.snapshot_state()
 
 
+
+def test_runtime_owner_records_canonical_action_event_provenance(tmp_path: Path) -> None:
+    cfg = _enabled_cfg()
+    sim = Simulation(cfg, tmp_path / "sim-provenance", backend="cpu")
+    row = 0
+    store = sim.environment.object_store
+    oid = int(store.object_id[0])
+    sim.entities.x[row] = store.x[0]
+    sim.entities.y[row] = store.y[0]
+    sim.last_active = np.asarray([row], dtype=np.int32)
+    obs = _observation(object_ids=(oid,), distances=(0.0,), radius=1.0)
+    event_id = np.asarray([987654321], dtype=np.uint64)
+    sim._settle_subject_object_custody_actions(
+        info=SimpleNamespace(environment_observation=obs),
+        decision=_decision(Action.REST),
+        resolutions=SimpleNamespace(success=np.asarray([True], dtype=bool)),
+        action_event_ids=event_id,
+    )
+    assert int(store.custody_source_event_id[0]) == int(event_id[0])
+    assert int(store.custody_source_event_tick[0]) == int(sim.tick)
+    assert int(store.custody_source_actor_entity_id[0]) == int(sim.entities.entity_id[row])
+    assert int(store.custody_source_actor_subject_id[0]) == int(sim.entities.primary_subject_id[row])
+    assert sim.environment.object_store.state_sha256() == sim.environment.object_store.clone().state_sha256()
+
+
+def test_staging_custody_transition_clears_endogenous_event_provenance(tmp_path: Path) -> None:
+    cfg = _enabled_cfg()
+    sim = Simulation(cfg, tmp_path / "sim-staging-clear", backend="cpu")
+    store = sim.environment.object_store
+    custody = sim.environment.object_custody_system
+    row = 0
+    oid = int(store.object_id[0])
+    sim.entities.x[row] = store.x[0]
+    sim.entities.y[row] = store.y[0]
+    result = custody.settle_transition(
+        cfg=cfg, store=store, entities=sim.entities, actor_row=row, object_id=oid,
+        transition=int(ObjectCustodyTransition.ATTACHED_CONTAINED), tick=7,
+        contact_radius=float(cfg.environment.environment_subject_object_contact_radius),
+        source_action_event_id=12345, source_action_event_tick=7,
+    )
+    assert result.success
+    assert int(store.custody_source_event_id[0]) == 12345
+    custody.stage_set_contained(store, object_id=oid, contained=False)
+    assert int(store.custody_source_event_id[0]) == 0
+    assert int(store.custody_source_event_tick[0]) == -1
+    assert int(store.custody_source_actor_entity_id[0]) == 0
+    assert int(store.custody_source_actor_subject_id[0]) == 0
+
 def test_subj_oa1_decision_identity_is_canonical() -> None:
     path = ROOT / "protocols/decisions/subject_object_custody_action_owner_v1.json"
     payload = json.loads(path.read_text(encoding="utf-8"))
