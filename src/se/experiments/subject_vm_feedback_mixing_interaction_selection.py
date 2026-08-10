@@ -61,6 +61,7 @@ TARGET_SCHEMA = "se-subject-vm-feedback-mixing-interaction-selection-target-v1"
 STUDY_SCHEMA = "se-subject-vm-feedback-mixing-interaction-selection-study-v1"
 RECORD_SCHEMA = "se-subject-vm-feedback-mixing-interaction-selection-seed-record-v1"
 BUNDLE_SCHEMA = "se-subject-vm-feedback-mixing-interaction-selection-result-bundle-v1"
+CORRECTION_SCHEMA = "se-subject-vm-feedback-mixing-interaction-selection-validity-correction-v1"
 
 MIXING_STUDY_SHA = "67872f7d641dfbe1f4576cbc1e739c4c5827edf693d77c225315f0d183ae91e9"
 TURNOVER_SOURCE_SHA = "8d22e5c5dab1298ace2af582c3710fc89098fc65a0dc914325de9634a6df4cff"
@@ -144,6 +145,314 @@ class Parameters:
         if self.energy_per_cost_unit != SAFE_ENERGY_PER_COST_UNIT:
             raise ValueError("FB-M1 frozen physical scale changed")
 
+
+
+def _physical_cost_contract_audit(
+    *,
+    cost_units: int,
+    physical_energy: float,
+    energy_per_cost_unit: float,
+    require_positive_units: bool,
+) -> dict[str, Any]:
+    """Audit float telemetry against its exact integer cost-unit owner.
+
+    The physical debit is generated from integer ``cost_units`` and a frozen
+    energy-per-unit scale.  Aggregate float energy is therefore a derived
+    representation whose summation order may introduce binary roundoff.  The
+    exact contract lives in the integer ledger: canonicalize the derived energy
+    back to the nearest cost-unit quantum and compare that integer exactly.
+
+    This intentionally does not use a tunable epsilon.  A discrepancy of half
+    a physical cost quantum or more cannot canonicalize to the registered unit
+    count and fails the contract.
+    """
+    units = int(cost_units)
+    energy = float(physical_energy)
+    scale = float(energy_per_cost_unit)
+    finite = bool(np.isfinite(energy) and np.isfinite(scale) and scale > 0.0)
+    sign_ok = bool(units > 0 if require_positive_units else units >= 0)
+    canonical_units: int | None = None
+    if finite and energy >= 0.0:
+        scaled = energy / scale
+        if np.isfinite(scaled) and scaled <= float(np.iinfo(np.int64).max):
+            canonical_units = int(np.rint(scaled))
+    expected = float(units) * scale if finite else float("nan")
+    exact = bool(sign_ok and canonical_units == units)
+    return {
+        "exact_integer_cost_units": units,
+        "physical_energy": energy,
+        "energy_per_cost_unit": scale,
+        "canonicalized_cost_units": canonical_units,
+        "derived_expected_energy": expected,
+        "binary_roundoff_energy": float(energy - expected) if finite else float("nan"),
+        "contract_exact": exact,
+        "contract_owner": "integer-cost-units",
+        "float_energy_role": "derived-telemetry",
+        "canonicalization": "nearest-physical-cost-quantum",
+    }
+
+
+def _arm_physical_cost_contract_audit(arm_record: dict[str, Any], p: Parameters) -> dict[str, Any]:
+    topology = arm_record["topology_accounting_delta"]
+    feedback = arm_record["feedback_accounting_delta"]
+    topology_units = int(topology.get("maintenance_cost_units", 0)) + int(
+        topology.get("birth_mutation_cost_units", 0)
+    )
+    feedback_units = int(feedback.get("counted_cost_units", 0))
+    topology_audit = _physical_cost_contract_audit(
+        cost_units=topology_units,
+        physical_energy=float(topology.get("physical_energy", 0.0)),
+        energy_per_cost_unit=p.energy_per_cost_unit,
+        require_positive_units=True,
+    )
+    feedback_audit = _physical_cost_contract_audit(
+        cost_units=feedback_units,
+        physical_energy=float(feedback.get("physical_energy", 0.0)),
+        energy_per_cost_unit=p.energy_per_cost_unit,
+        require_positive_units=False,
+    )
+    return {
+        "topology": topology_audit,
+        "feedback": feedback_audit,
+        "contract_exact": bool(topology_audit["contract_exact"] and feedback_audit["contract_exact"]),
+    }
+
+
+def _arm_valid_with_corrected_physical_contract(arm_record: dict[str, Any], p: Parameters) -> tuple[bool, dict[str, Any]]:
+    physical = _arm_physical_cost_contract_audit(arm_record, p)
+    static_checks = {
+        "source_health_480_ready": bool(arm_record.get("source_health_480_ready")),
+        "minimum_alive_met": bool(arm_record.get("minimum_alive_met")),
+        "feedback_mutation_and_birth_turnover_exposed": bool(
+            arm_record.get("feedback_mutation_and_birth_turnover_exposed")
+        ),
+        "topology_mutation_absent": bool(arm_record.get("topology_mutation_absent")),
+        "topology_scaffold_exact": bool(arm_record.get("topology_scaffold_exact")),
+        "manipulation_exact": bool(arm_record.get("manipulation_exact")),
+        "endpoint_cut_controls_exact": bool(
+            arm_record.get("endpoint_structure_probe", {}).get("cut_controls_exact")
+        ),
+        "physical_cost_contract_exact": bool(physical["contract_exact"]),
+    }
+    return bool(all(static_checks.values())), {"checks": static_checks, "physical_cost_audit": physical}
+
+
+def reassess_existing_report(
+    report_path: str | Path,
+    *,
+    result_bundle: str | Path | None = None,
+    output: str | Path | None = None,
+) -> dict[str, Any]:
+    """Reassess an existing FB-M1 report without rerunning trajectories.
+
+    Only the invalid float-aggregation audit is corrected.  Frozen seeds,
+    thresholds, horizons, endpoint values, and directional gates are read from
+    the original report and never changed.
+    """
+    p = Parameters(); p.validate()
+    path = Path(report_path).resolve()
+    report = json.loads(path.read_text(encoding="utf-8"))
+    if report.get("schema") != STUDY_SCHEMA:
+        raise ValueError("not an FB-M1 study report")
+    embedded_sha = str(report.get("study_sha256", ""))
+    unhashed = dict(report); unhashed.pop("study_sha256", None)
+    if _canonical_sha256(unhashed) != embedded_sha:
+        raise ValueError("FB-M1 study report canonical SHA is not self-consistent")
+    frozen_parameters = json.loads(json.dumps(asdict(p)))
+    if report.get("parameters") != frozen_parameters:
+        raise ValueError("FB-M1 report parameters differ from the frozen preregistration")
+    if tuple(report.get("arms", ())) != ARMS:
+        raise ValueError("FB-M1 report arm contract changed")
+    records = list(report.get("seed_records", ()))
+    if tuple(int(item.get("seed")) for item in records) != p.seeds:
+        raise ValueError("FB-M1 report seed panel/order changed")
+
+    turnover_path = Path("studies/d1n_staged_turnover_qualification_v1/frozen/qualification/source_config.json")
+    if _sha256_file(turnover_path) != TURNOVER_SOURCE_SHA:
+        raise ValueError("frozen D1-N source config identity changed")
+    turnover_cfg = load_config(turnover_path)
+    max_entities = int(turnover_cfg.world.max_entities)
+
+    corrected_valid = 0
+    positive_rms = 0
+    positive_fraction = 0
+    intact_nondegenerate = 0
+    seed_audits: list[dict[str, Any]] = []
+    feedback_activated_rows = 0
+    feedback_selected_rows = 0
+    feedback_active_path_units = 0
+    endpoint_above_floor: dict[str, list[int]] = {arm: [] for arm in ARMS}
+    endpoint_action_feedback_fraction: dict[str, list[float]] = {arm: [] for arm in ARMS}
+    endpoint_fact_feedback_fraction: dict[str, list[float]] = {arm: [] for arm in ARMS}
+    endpoint_active_paths: dict[str, list[int]] = {arm: [] for arm in ARMS}
+    checkpoint_alive: dict[int, list[int]] = {tick: [] for tick in p.checkpoints}
+
+    for record in records:
+        seed = int(record["seed"])
+        arm_audits: dict[str, Any] = {}
+        corrected_arm_valid: dict[str, bool] = {}
+        for arm in ARMS:
+            arm_record = record["arms"][arm]
+            valid, audit = _arm_valid_with_corrected_physical_contract(arm_record, p)
+            corrected_arm_valid[arm] = valid
+            arm_audits[arm] = {
+                "original_valid": bool(arm_record.get("valid")),
+                "original_physical_cost_contract_exact": bool(arm_record.get("physical_cost_contract_exact")),
+                "corrected_valid": valid,
+                **audit,
+            }
+            fb = arm_record["feedback_accounting_delta"]
+            feedback_activated_rows += int(fb.get("activated_rows", 0))
+            feedback_selected_rows += int(fb.get("selected_feedback_rows", 0))
+            feedback_active_path_units += int(fb.get("active_path_units", 0))
+            probe = arm_record["endpoint_structure_probe"]
+            endpoint_above_floor[arm].append(int(probe["subjects_above_nondegenerate_interaction_floor"]))
+            final_checkpoint = arm_record["checkpoint_records"][-1]
+            endpoint_action_feedback_fraction[arm].append(float(final_checkpoint["subjects_with_action_feedback_fraction"]))
+            endpoint_fact_feedback_fraction[arm].append(float(final_checkpoint["subjects_with_fact_feedback_fraction"]))
+            endpoint_active_paths[arm].append(int(final_checkpoint["active_feedback_paths_total"]))
+            for cp in arm_record["checkpoint_records"]:
+                tick = int(cp["tick"])
+                if tick in checkpoint_alive:
+                    checkpoint_alive[tick].append(int(cp["alive"]))
+
+        seed_valid = bool(all(corrected_arm_valid.values()))
+        intact_probe = record["arms"][ARMS[0]]["endpoint_structure_probe"]
+        shuffled_probe = record["arms"][ARMS[1]]["endpoint_structure_probe"]
+        delta_rms = float(
+            intact_probe["mean_action_conditioned_interaction_rms"]
+            - shuffled_probe["mean_action_conditioned_interaction_rms"]
+        )
+        delta_fraction = float(
+            intact_probe["mean_interaction_fraction"] - shuffled_probe["mean_interaction_fraction"]
+        )
+        if seed_valid:
+            corrected_valid += 1
+            positive_rms += int(delta_rms > 0.0)
+            positive_fraction += int(delta_fraction > 0.0)
+            intact_nondegenerate += int(
+                float(intact_probe["mean_action_conditioned_interaction_rms"])
+                > p.probe_nondegenerate_interaction_rms
+            )
+        seed_audits.append(
+            {
+                "seed": seed,
+                "original_seed_valid": bool(record.get("seed_valid")),
+                "corrected_seed_valid": seed_valid,
+                "endpoint_mean_interaction_rms_shift": delta_rms,
+                "endpoint_mean_interaction_fraction_shift": delta_fraction,
+                "intact_mean_interaction_rms": float(intact_probe["mean_action_conditioned_interaction_rms"]),
+                "intact_subjects_above_nondegenerate_floor": int(
+                    intact_probe["subjects_above_nondegenerate_interaction_floor"]
+                ),
+                "arms": arm_audits,
+            }
+        )
+
+    corrected_qualified = bool(
+        corrected_valid == len(p.seeds)
+        and positive_rms >= p.required_directional_sources
+        and positive_fraction >= p.required_directional_sources
+        and intact_nondegenerate >= p.required_directional_sources
+    )
+    ceiling = {
+        str(tick): {
+            "arms_observed": len(values),
+            "exact_ceiling_hits": int(sum(value == max_entities for value in values)),
+            "within_two_entities_of_ceiling": int(sum(value >= max_entities - 2 for value in values)),
+            "minimum_alive": int(min(values)),
+            "median_alive": float(np.median(np.asarray(values, dtype=np.float64))),
+            "maximum_alive": int(max(values)),
+        }
+        for tick, values in checkpoint_alive.items()
+    }
+    selected_fraction = float(feedback_selected_rows / max(feedback_activated_rows, 1))
+    topology_energy_per_entity_tick = float(
+        (8 * p.topology_node_cost_units + 8 * p.topology_edge_cost_units) * p.energy_per_cost_unit
+    )
+    feedback_energy_per_path_tick = float(p.feedback_path_cost_units * p.energy_per_cost_unit)
+    maintenance_cost = float(turnover_cfg.entities.maintenance_cost)
+
+    result = {
+        "schema": CORRECTION_SCHEMA,
+        "project_version": __version__,
+        "source_report_file_sha256": _sha256_file(path),
+        "source_study_sha256": embedded_sha,
+        "source_result_bundle_file_sha256": _sha256_file(Path(result_bundle).resolve()) if result_bundle else None,
+        "source_target_sha256": _sha256_file(Path("protocols/targets/subject_vm_feedback_mixing_interaction_selection_v1.json")),
+        "trajectory_rerun": False,
+        "frozen_parameters_changed": False,
+        "original_report": {
+            "valid_source_count": int(report.get("valid_source_count", 0)),
+            "positive_endpoint_interaction_rms_source_count": int(
+                report.get("positive_endpoint_interaction_rms_source_count", 0)
+            ),
+            "positive_endpoint_interaction_fraction_source_count": int(
+                report.get("positive_endpoint_interaction_fraction_source_count", 0)
+            ),
+            "intact_nondegenerate_interaction_source_count": int(
+                report.get("intact_nondegenerate_interaction_source_count", 0)
+            ),
+            "qualified": bool(report.get("qualified")),
+        },
+        "validity_correction": {
+            "bug_class": "binary-float-aggregate-compared-to-derived-energy-with-fixed-epsilon",
+            "authoritative_contract": "exact integer cost_units; physical energy is derived telemetry",
+            "canonicalization": "nearest physical cost quantum back to integer units",
+            "epsilon_relaxation_used": False,
+            "corrected_valid_source_count": corrected_valid,
+            "all_registered_sources_valid_after_correction": corrected_valid == len(p.seeds),
+        },
+        "scientific_reassessment": {
+            "required_directional_sources": p.required_directional_sources,
+            "positive_endpoint_interaction_rms_source_count": positive_rms,
+            "positive_endpoint_interaction_fraction_source_count": positive_fraction,
+            "intact_nondegenerate_interaction_source_count": intact_nondegenerate,
+            "qualified": corrected_qualified,
+            "negative_result_retained": not corrected_qualified,
+        },
+        "selection_pressure_audit": {
+            "population_ceiling": max_entities,
+            "checkpoint_population": ceiling,
+            "terminal_arms_within_two_of_ceiling": ceiling[str(p.branch_ticks)]["within_two_entities_of_ceiling"],
+            "resource_contest_schema": str(turnover_cfg.entities.resource_contest_schema),
+            "object_custody_schema": str(turnover_cfg.environment.environment_object_custody_schema),
+            "object_contested_access_schema": str(turnover_cfg.environment.environment_object_contested_access_schema),
+            "subject_object_interaction_schema": str(turnover_cfg.environment.environment_subject_object_interaction_schema),
+            "subject_object_intent_schema": str(turnover_cfg.policy.subject_object_intent_schema),
+            "feedback_activated_rows_total": feedback_activated_rows,
+            "feedback_selected_rows_total": feedback_selected_rows,
+            "feedback_selected_fraction_of_activated_rows": selected_fraction,
+            "feedback_active_path_units_total": feedback_active_path_units,
+            "endpoint_subjects_above_nondegenerate_floor_by_arm": endpoint_above_floor,
+            "endpoint_action_feedback_subject_fraction_by_arm": endpoint_action_feedback_fraction,
+            "endpoint_fact_feedback_subject_fraction_by_arm": endpoint_fact_feedback_fraction,
+            "endpoint_active_feedback_paths_by_arm": endpoint_active_paths,
+            "topology_energy_per_active_entity_tick": topology_energy_per_entity_tick,
+            "topology_energy_fraction_of_base_maintenance": float(
+                topology_energy_per_entity_tick / maintenance_cost
+            ) if maintenance_cost > 0.0 else None,
+            "feedback_energy_per_active_path_tick": feedback_energy_per_path_tick,
+            "feedback_energy_fraction_of_base_maintenance_per_path": float(
+                feedback_energy_per_path_tick / maintenance_cost
+            ) if maintenance_cost > 0.0 else None,
+            "feedback_energy_fraction_of_base_maintenance_at_max_paths": float(
+                p.feedback_max_paths * feedback_energy_per_path_tick / maintenance_cost
+            ) if maintenance_cost > 0.0 else None,
+            "effective_action_causal_survival_effect_identified": False,
+            "static_action_shortcut_identified": False,
+            "limitations": [
+                "FB-M1 records dense one-step objective feedback but does not expose a registered context-dependent contest world.",
+                "The existing report cannot estimate a counterfactual effective-action effect on individual survival or reproduction.",
+                "Static-action shortcut resistance must be tested in a new world-only baseline before any catalytic chronic preregistration.",
+            ],
+        },
+        "seed_audits": seed_audits,
+    }
+    result["correction_sha256"] = _canonical_sha256(result)
+    if output is not None:
+        _write_json(Path(output).resolve(), result)
+    return result
 
 def _subject_vm_config(p: Parameters, *, feedback_mutate: bool, physical: bool) -> Any:
     mix = MixingParameters()
@@ -439,11 +748,19 @@ def _run_arm(checkpoint: str, arm: str, output: str, p: Parameters, health_contr
     turnover_exposed = bool(int(feedback_delta["inherited_births"]) > 0 and int(feedback_delta["mutated_births"]) > 0)
     topology_mutation_absent = bool(int(topology_delta.get("mutated_births", 0)) == 0)
     scaffold_exact = bool(all(np.isclose(record["topology_scaffold_exact_fraction"], 1.0) for record in records))
+    physical_audit = {
+        "topology": _physical_cost_contract_audit(
+            cost_units=topology_units, physical_energy=topology_energy,
+            energy_per_cost_unit=p.energy_per_cost_unit, require_positive_units=True,
+        ),
+        "feedback": _physical_cost_contract_audit(
+            cost_units=feedback_units, physical_energy=feedback_energy,
+            energy_per_cost_unit=p.energy_per_cost_unit, require_positive_units=False,
+        ),
+    }
     physical_exact = bool(
-        topology_units > 0
-        and np.isclose(topology_energy, topology_units * p.energy_per_cost_unit, rtol=0.0, atol=1e-12)
-        and feedback_units >= 0
-        and np.isclose(feedback_energy, feedback_units * p.energy_per_cost_unit, rtol=0.0, atol=1e-12)
+        physical_audit["topology"]["contract_exact"]
+        and physical_audit["feedback"]["contract_exact"]
     )
     endpoint = _probe_endpoint(sim, seed=int(seed), p=p)
     valid = bool(
@@ -466,6 +783,7 @@ def _run_arm(checkpoint: str, arm: str, output: str, p: Parameters, health_contr
         "topology_mutation_absent": topology_mutation_absent,
         "topology_scaffold_exact": scaffold_exact,
         "physical_cost_contract_exact": physical_exact,
+        "physical_cost_contract_audit": physical_audit,
         "manipulation_exact": manipulation_exact,
         "shuffle_eligible_rows": eligible,
         "shuffle_permuted_rows": permuted,
@@ -647,9 +965,19 @@ def main() -> None:
     run = sub.add_parser("run"); run.add_argument("--target", required=True); run.add_argument("--output-root", required=True); run.add_argument("--overwrite", action="store_true")
     status = sub.add_parser("status"); status.add_argument("--target", required=True); status.add_argument("--output-root", required=True)
     pack = sub.add_parser("pack-results"); pack.add_argument("--target", required=True); pack.add_argument("--output-root", required=True); pack.add_argument("--output", required=True)
+    reassess = sub.add_parser("reassess-existing"); reassess.add_argument("--report", required=True); reassess.add_argument("--result-bundle"); reassess.add_argument("--output", required=True)
     args = parser.parse_args()
     if args.command == "verify-target":
         result = verify_target(args.target); print(json.dumps(result, ensure_ascii=False, sort_keys=True)); raise SystemExit(0 if result["passed"] else 2)
+    if args.command == "reassess-existing":
+        result = reassess_existing_report(args.report, result_bundle=args.result_bundle, output=args.output)
+        print(json.dumps({
+            "source_study_sha256": result["source_study_sha256"],
+            "corrected_valid_source_count": result["validity_correction"]["corrected_valid_source_count"],
+            "qualified": result["scientific_reassessment"]["qualified"],
+            "correction_sha256": result["correction_sha256"],
+        }, ensure_ascii=False, sort_keys=True))
+        return
     target = json.loads(Path(args.target).read_text(encoding="utf-8"))
     if args.command == "run":
         verification = verify_target(args.target)
