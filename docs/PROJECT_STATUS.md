@@ -68,6 +68,7 @@ SubjectEvolution
 │   ├── [DONE-NOT-QUALIFIED-FROZEN] FB-I5：consequence-only control 8/8 source 有效，但 final fact-path prevalence 仅 3/8、repeated 4/8、final fact-gate mass 3/8；正式证据已冻结，不授权 FB-I6 指标/阈值追逐，路线恢复转向 SG-06 relation/topology capacity
 │   ├── [DONE-QUALIFIED-CONTROLLED] SG-06A bounded graph birth evolution：3/3 clean-graph source-health 通过；八类 mutation family 有 exposure，relation-capable/compositional structure 跨代出现并保留，bounds/cost/repeatability/clone/checkpoint exact；selection/useful network 未授权
 │   ├── [DONE-NOT-QUALIFIED] Feedback relation reachability：3/3 valid 但仅1/3形成 Action-family+Fact-family→同一 Action-readout ancestry；搜索空间非空，失败定位为全空图 mutation-only compositional standing-variation 供给不稳定，禁止加代数/提高 mutation rescue，转 role-free neutral mixing bootstrap
+│   ├── [ACTIVE-PREREGISTERED] Feedback mixing standing variation：沿 COMM-C8a→C8b2 先例，64-founder study-only 八节点/八边 generic mixing bootstrap；founder feedback/其它 ingress 全空且零 Action 贡献，只检验 FB-I2 是否能在无 selection 下稳定提供 Action-family+Fact-family relation standing variation
 │   ├── [DONE-PREREQUISITE] COMM-C1～C3：neutral receiver seam、legacy adapter、role-neutral Subject Graph sender projection与content-independent cost
 │   ├── [DONE] COMM-C4/C4b：generic shuffle未资格；balanced-opposite版完整因果通信链资格
 │   ├── [DONE-REPLICATED] COMM-C5/C5R固定instrument生态桥；原panel support最低12，独立`15201～15206` support最低11，72/72均有效
@@ -119,7 +120,6 @@ qualified-eligible-state-and-reproduction-propensity-mediation-audit
 该结果资格化的是完整概率观测、共同支持和分解恒等式，不是因果中介或自然选择。当前证据表明差异主要位于物理成本改变后形成的 eligible-state/lineage 组成与非共同支持区，部分组还受离散 action sampling 影响；没有任何组由同注册 lineage-state 内 propensity 变化主导。
 ## T25 冻结边界
 T25 在 T24 的六个 source、五臂 shared-checkpoint controls、安全成本尺度 `0.0000078125` 与 480 tick 周转上注册决定策略概率的完整精确状态。状态包括 policy-time 16 维 features、继承的 8×16 strategy、authoritative action mask、knowledge/Subject VM residual logits 与 temperature；entity ID、tick 和 categorical draw 不进入签名，lineage identity 单独匹配。
-
 正式结果：
 
 - 五臂健康、content/no-recall、equal-total 与 observer exactness 在 6/6 source 中通过；

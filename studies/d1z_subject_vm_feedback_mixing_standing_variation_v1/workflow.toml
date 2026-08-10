@@ -1,0 +1,14 @@
+schema = "se-study-workflow-v1"
+study = "d1z_subject_vm_feedback_mixing_standing_variation_v1"
+
+[steps.verify-target]
+command = "PYTHONPATH=src python -m se.experiments.subject_vm_feedback_mixing_standing_variation verify-target --target protocols/targets/subject_vm_feedback_mixing_standing_variation_v1.json"
+
+[steps.run]
+command = "PYTHONPATH=src python -m se.experiments.subject_vm_feedback_mixing_standing_variation run --target protocols/targets/subject_vm_feedback_mixing_standing_variation_v1.json --output-root ${RESULT_ROOT} --overwrite"
+
+[steps.status]
+command = "PYTHONPATH=src python -m se.experiments.subject_vm_feedback_mixing_standing_variation status --target protocols/targets/subject_vm_feedback_mixing_standing_variation_v1.json --output-root ${RESULT_ROOT}"
+
+[steps.pack-results]
+command = "PYTHONPATH=src python -m se.experiments.subject_vm_feedback_mixing_standing_variation pack-results --target protocols/targets/subject_vm_feedback_mixing_standing_variation_v1.json --output-root ${RESULT_ROOT} --output ${RESULT_BUNDLE}"
