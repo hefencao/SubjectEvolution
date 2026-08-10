@@ -1,0 +1,30 @@
+{
+  "schema": "se-catalytic-custody-w1-observable-cue-shortcut-target-v1",
+  "stage": "CAT-W1A",
+  "status": "PREREGISTERED_SHORTCUT_HARD_STOP",
+  "parent_main_sha": "373b6d8cbc3c5ce28267bb34bd01e30a19c4d020",
+  "w0r_target_sha256": "6a5dfe670c222369b5db2e7b4f030a533e0588e98661cdcdcdf7d0ad1b610c0a",
+  "w0r_result_sha256": "58ffdfa06874f563d5a52ffc98b757dc805b1ff10d91866c924197ac3cf2f825",
+  "seeds": [1145506213, 751759370, 918874337, 1231965039, 1192464338, 1200162823, 577654220, 413564935],
+  "parameters": {
+    "episodes": 64,
+    "cue_period": 2,
+    "cue_phase": 0,
+    "partner_samples": 4,
+    "cue_entity_count": 10,
+    "required_shortcut_sources": 7,
+    "required_memoryless_correct_episodes": 64,
+    "signal_cost": 0.0
+  },
+  "policies": ["memoryless-cue", "always-contained", "always-exposed", "frozen-random"],
+  "recodings": ["rest-contained", "signal-contained"],
+  "ordinary_policy_feature_under_audit": "partner_exists",
+  "candidate_action_pair": ["REST", "SIGNAL"],
+  "candidate_pair_base_contract": "REST and zero-cost SIGNAL are both unconditional successful base resolutions; only custody transition is interpreted by this audit",
+  "hard_stop": "If >=7/8 sources reproduce all 64 context transitions with the fixed inherited memoryless classifier under both action recodings, this observable-cue task is rejected before ecological turnover or chronic feedback selection.",
+  "no_scalar_reward": true,
+  "learning_or_memory_update_enabled": false,
+  "feedback_selection_claim_authorized": false,
+  "ecological_turnover_run_authorized_if_shortcut_detected": false,
+  "interpretation_boundary": "This target can reject one cheap observable-cue candidate. It cannot reject feedback learning generally and cannot qualify ecological turnover, fitness, or chronic selection."
+}
