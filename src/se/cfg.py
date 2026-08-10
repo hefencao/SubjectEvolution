@@ -317,6 +317,9 @@ class EnvironmentConfig:
     # world costs, not reward/value channels. Disabled/default zero remains inert.
     environment_object_custody_transition_energy_cost: float = 0.0
     environment_object_contested_failure_integrity_cost: float = 0.0
+    # Per-contained-object carrier maintenance paid each ordinary tick.  This
+    # creates an objective protection/exposure trade-off without a reward channel.
+    environment_object_contained_maintenance_energy_cost: float = 0.0
     # D1-R structured provinces concentrate each channel into distinct
     # periodic source regions while preserving the channel's global mean
     # renewal scale.  They are environment geometry, not entity or role labels.
@@ -1297,6 +1300,9 @@ def load_config(path: str | Path) -> SimulationConfig:
             ),
             environment_object_contested_failure_integrity_cost=float(
                 _require(raw, "environment").get("environment_object_contested_failure_integrity_cost", 0.0)
+            ),
+            environment_object_contained_maintenance_energy_cost=float(
+                _require(raw, "environment").get("environment_object_contained_maintenance_energy_cost", 0.0)
             ),
             resource_province_centers=tuple(
                 tuple(float(component) for component in center)
@@ -2621,7 +2627,14 @@ def validate_config(cfg: SimulationConfig) -> None:
         raise ValueError("ENV-E3 custody transition energy cost must be finite and non-negative")
     if not math.isfinite(contested_failure_integrity_cost) or contested_failure_integrity_cost < 0.0:
         raise ValueError("ENV-E3 contested failure integrity cost must be finite and non-negative")
-    if custody_schema == "disabled" and (transition_energy_cost != 0.0 or contested_failure_integrity_cost != 0.0):
+    contained_maintenance_energy_cost = float(cfg.environment.environment_object_contained_maintenance_energy_cost)
+    if not math.isfinite(contained_maintenance_energy_cost) or contained_maintenance_energy_cost < 0.0:
+        raise ValueError("ENV-E3 contained maintenance energy cost must be finite and non-negative")
+    if custody_schema == "disabled" and (
+        transition_energy_cost != 0.0
+        or contested_failure_integrity_cost != 0.0
+        or contained_maintenance_energy_cost != 0.0
+    ):
         raise ValueError("disabled ENV-E3 custody requires inert transition settlement costs")
 
     intent_schema = cfg.policy.subject_object_intent_schema

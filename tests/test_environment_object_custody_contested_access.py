@@ -391,3 +391,48 @@ def test_disabled_custody_rejects_nonzero_transition_settlement_costs() -> None:
     )
     with pytest.raises(ValueError, match="inert transition settlement costs"):
         validate_config(bad)
+
+
+def test_contained_maintenance_is_uniform_physical_cost_and_exposed_is_inert(tmp_path: Path) -> None:
+    base = _small(load_config(ENV_E3))
+    cfg = replace(
+        base,
+        environment=replace(base.environment, environment_object_contained_maintenance_energy_cost=0.04),
+    )
+    validate_config(cfg)
+    sim = Simulation(cfg, tmp_path / "sim", backend="cpu")
+    store = sim.environment.object_store
+    custody = sim.environment.object_custody_system
+    actor = 0
+    oid = int(store.object_id[0])
+    actor_id = int(sim.entities.entity_id[actor])
+    custody.stage_attach(store, object_id=oid, carrier_entity_id=actor_id, contained=True)
+    before = float(sim.entities.energy[actor])
+    settled = custody.settle_contained_maintenance(store=store, entities=sim.entities)
+    assert settled["object_ticks"] == 1
+    assert settled["requested_energy"] == pytest.approx(0.04)
+    assert settled["paid_energy"] == pytest.approx(0.04)
+    assert float(sim.entities.energy[actor]) == pytest.approx(before - 0.04, abs=1e-6)
+    custody.stage_set_contained(store, object_id=oid, contained=False)
+    before_exposed = float(sim.entities.energy[actor])
+    settled_exposed = custody.settle_contained_maintenance(store=store, entities=sim.entities)
+    assert settled_exposed["object_ticks"] == 0
+    assert float(sim.entities.energy[actor]) == pytest.approx(before_exposed)
+    audit = custody.audit_payload()
+    assert audit["contained_maintenance_energy_cost_total"] == pytest.approx(0.04)
+    assert audit["contained_maintenance_reads_action_or_outcome"] is False
+
+
+def test_env_e3_inert_extensions_preserve_frozen_config_identities() -> None:
+    cfg = load_config(ENV_E3)
+    assert config_sha256(cfg) == "fee3b12e21d1f6327c179ee2961a4efaf7366901e90e5b25c3d68dca6e12cfe9"
+    payload = strip_inactive_extensions(asdict(cfg))
+    import hashlib, json
+    canonical = hashlib.sha256(
+        json.dumps(payload, ensure_ascii=False, sort_keys=True, separators=(",", ":")).encode()
+    ).hexdigest()
+    assert canonical == "ca417fcb49a7b0b33cea1e42f4ba83a2c15965938d734b86111d02008e43ab5a"
+    environment = payload["environment"]
+    assert "environment_object_custody_transition_energy_cost" not in environment
+    assert "environment_object_contested_failure_integrity_cost" not in environment
+    assert "environment_object_contained_maintenance_energy_cost" not in environment

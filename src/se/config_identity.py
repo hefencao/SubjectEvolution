@@ -70,6 +70,16 @@ def strip_inactive_signal_target_selection(payload: dict[str, Any]) -> dict[str,
         policy.pop("subject_object_custody_action_map", None)
 
 
+    environment = payload.get("environment", {})
+    if isinstance(environment, dict):
+        for key in (
+            "environment_object_custody_transition_energy_cost",
+            "environment_object_contested_failure_integrity_cost",
+            "environment_object_contained_maintenance_energy_cost",
+        ):
+            if float(environment.get(key, 0.0)) == 0.0:
+                environment.pop(key, None)
+
     information = payload.get("information", {})
     if (
         isinstance(information, dict)
@@ -203,6 +213,7 @@ def strip_checkpoint_inactive_extensions(payload: dict[str, Any]) -> dict[str, A
             "environment_object_contested_agility_scale",
             "environment_object_custody_transition_energy_cost",
             "environment_object_contested_failure_integrity_cost",
+            "environment_object_contained_maintenance_energy_cost",
         ):
             environment.pop(key, None)
 
@@ -450,6 +461,7 @@ def strip_inactive_extensions(payload: dict[str, Any]) -> dict[str, Any]:
             "environment_object_contested_agility_scale",
             "environment_object_custody_transition_energy_cost",
             "environment_object_contested_failure_integrity_cost",
+            "environment_object_contained_maintenance_energy_cost",
         ):
             environment.pop(key, None)
 
@@ -585,6 +597,18 @@ def strip_inactive_extensions(payload: dict[str, Any]) -> dict[str, Any]:
             "resource_share_reserve_fraction",
         ):
             social.pop(key, None)
+
+    # ENV-E3A physical-cost extensions are backward-compatible when exactly zero,
+    # including for older configs where ENV-E3 itself was already enabled.
+    environment = result.get("environment", {})
+    if isinstance(environment, dict):
+        for key in (
+            "environment_object_custody_transition_energy_cost",
+            "environment_object_contested_failure_integrity_cost",
+            "environment_object_contained_maintenance_energy_cost",
+        ):
+            if float(environment.get(key, 0.0)) == 0.0:
+                environment.pop(key, None)
 
     policy = result.get("policy", {})
     if (

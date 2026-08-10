@@ -27,7 +27,9 @@
     "scalar_value_channel": false,
     "population_feedback": false,
     "lineage_feedback": false,
-    "outcome_adaptation": false
+    "outcome_adaptation": false,
+    "contained_maintenance_energy_cost": "uniform per-contained-object carrier debit each ordinary tick",
+    "contained_maintenance_reads_action_or_outcome": false
   },
   "provenance": {
     "explicit_stage_attach_contain_release_remains_intervention": true,
@@ -52,5 +54,10 @@
     "stable_entity_id_semantic_weight": false,
     "losing_requester_physical_consequence": "uniform configured integrity cost"
   },
-  "decision_sha256": "500d47f85e7463a340298979a3656a6d71b526e306b5bdd0fe4e3d96ec62dcba"
+  "shortcut_control": {
+    "always_contained_free_protection_without_cost": false,
+    "contained_protection_has_objective_maintenance_burden": true,
+    "maintenance_default_zero_for_frozen_configs": true
+  },
+  "decision_sha256": "634abcbddcf8dee70f598baf6087bb9d409d489f2d75257fee4f11cfb9d2183f"
 }

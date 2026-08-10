@@ -85,6 +85,7 @@ class ObjectCustodySystem:
     contested_agility_scale: float
     transition_energy_cost: float
     contested_failure_integrity_cost: float
+    contained_maintenance_energy_cost: float
     explicit_staging_transitions: int = 0
     endogenous_transition_attempts: int = 0
     endogenous_transition_successes: int = 0
@@ -94,6 +95,10 @@ class ObjectCustodySystem:
     endogenous_contested_integrity_damage_total: float = 0.0
     endogenous_batch_settlements: int = 0
     endogenous_multi_actor_object_contests: int = 0
+    contained_maintenance_ticks: int = 0
+    contained_maintenance_object_ticks: int = 0
+    contained_maintenance_energy_cost_total: float = 0.0
+    contained_maintenance_energy_shortfall_total: float = 0.0
     sync_updates: int = 0
     released_missing_carrier: int = 0
     contested_attempts: int = 0
@@ -113,6 +118,7 @@ class ObjectCustodySystem:
             contested_agility_scale=float(e.environment_object_contested_agility_scale),
             transition_energy_cost=float(e.environment_object_custody_transition_energy_cost),
             contested_failure_integrity_cost=float(e.environment_object_contested_failure_integrity_cost),
+            contained_maintenance_energy_cost=float(e.environment_object_contained_maintenance_energy_cost),
         )
 
     @property
@@ -674,6 +680,50 @@ class ObjectCustodySystem:
             raise RuntimeError("ENV-E3A transition batch left an unsettled request")
         return tuple(item for item in results if item is not None)
 
+    def settle_contained_maintenance(self, *, store: Any, entities: Any) -> dict[str, float | int]:
+        """Debit uniform per-object maintenance from living contained carriers.
+
+        This is ordinary world physics: it reads only the current physical
+        custody relation and carrier energy.  It does not inspect selected
+        Action, lineage, population, fitness, or outcome.  Zero cost is fully
+        inert for archived ENV-E3 studies.
+        """
+        if not self.enabled or self.contained_maintenance_energy_cost <= 0.0 or store.count == 0:
+            return {"object_ticks": 0, "requested_energy": 0.0, "paid_energy": 0.0, "shortfall_energy": 0.0}
+        id_to_row = {
+            int(eid): i for i, eid in enumerate(np.asarray(entities.entity_id).tolist())
+            if int(eid) > 0 and bool(entities.alive[i])
+        }
+        counts: dict[int, int] = {}
+        for obj in np.flatnonzero(store.custody_mode == int(ObjectCustodyMode.ATTACHED_CONTAINED)).tolist():
+            carrier = int(store.carrier_entity_id[obj])
+            row = id_to_row.get(carrier)
+            if row is not None:
+                counts[row] = counts.get(row, 0) + 1
+        requested_total = 0.0
+        paid_total = 0.0
+        object_ticks = 0
+        per_object = float(self.contained_maintenance_energy_cost)
+        for row, count in counts.items():
+            requested = per_object * int(count)
+            available = max(float(entities.energy[row]), 0.0)
+            paid = min(available, requested)
+            entities.energy[row] = np.float32(max(available - paid, 0.0))
+            requested_total += requested
+            paid_total += paid
+            object_ticks += int(count)
+        shortfall = requested_total - paid_total
+        self.contained_maintenance_ticks += 1
+        self.contained_maintenance_object_ticks += object_ticks
+        self.contained_maintenance_energy_cost_total += paid_total
+        self.contained_maintenance_energy_shortfall_total += shortfall
+        return {
+            "object_ticks": int(object_ticks),
+            "requested_energy": float(requested_total),
+            "paid_energy": float(paid_total),
+            "shortfall_energy": float(shortfall),
+        }
+
     def exposure_scales(self, store: Any, indices: np.ndarray) -> tuple[np.ndarray, np.ndarray]:
         modes = np.asarray(store.custody_mode[indices], dtype=np.uint8)
         contained = modes == int(ObjectCustodyMode.ATTACHED_CONTAINED)
@@ -750,6 +800,7 @@ class ObjectCustodySystem:
             "contested_agility_scale": self.contested_agility_scale,
             "transition_energy_cost": self.transition_energy_cost,
             "contested_failure_integrity_cost": self.contested_failure_integrity_cost,
+            "contained_maintenance_energy_cost": self.contained_maintenance_energy_cost,
             "explicit_staging_transitions": self.explicit_staging_transitions,
             "endogenous_transition_attempts": self.endogenous_transition_attempts,
             "endogenous_transition_successes": self.endogenous_transition_successes,
@@ -761,6 +812,11 @@ class ObjectCustodySystem:
             "endogenous_multi_actor_object_contests": self.endogenous_multi_actor_object_contests,
             "simultaneous_request_arbitration": "prestate-symmetric-softmax-v1",
             "entity_row_order_controls_winner": False,
+            "contained_maintenance_ticks": self.contained_maintenance_ticks,
+            "contained_maintenance_object_ticks": self.contained_maintenance_object_ticks,
+            "contained_maintenance_energy_cost_total": self.contained_maintenance_energy_cost_total,
+            "contained_maintenance_energy_shortfall_total": self.contained_maintenance_energy_shortfall_total,
+            "contained_maintenance_reads_action_or_outcome": False,
             "sync_updates": self.sync_updates,
             "released_missing_carrier": self.released_missing_carrier,
             "contested_attempts": self.contested_attempts,

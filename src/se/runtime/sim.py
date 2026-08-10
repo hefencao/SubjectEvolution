@@ -1443,6 +1443,13 @@ class Simulation(SubjectObjectCustodyActionMixin, SubjectObjectMovementMixin, Su
         self._settle_subject_object_custody_actions(
             info=info, decision=decision, resolutions=resolutions
         )
+        # Containment protection has a uniform physical carrying/maintenance
+        # burden.  Settling it here makes the current post-transition custody
+        # state part of the same objective action-consequence window without
+        # introducing a reward/value channel.
+        self.environment.object_custody_system.settle_contained_maintenance(
+            store=self.environment.object_store, entities=self.entities
+        )
         # ----- World commit phase: only resolved intents may mutate state. -----
         movable_actions = np.isin(intents.action, [Action.MOVE_RESOURCE, Action.MOVE_SOCIAL, Action.FLEE])
         movable_rows = np.flatnonzero(movable_actions & resolutions.success)
