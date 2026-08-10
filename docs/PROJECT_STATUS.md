@@ -88,7 +88,7 @@ SubjectEvolution
 │   ├── [DONE] `Simulation` run/checkpoint orchestration 拆出独立 mixin；`sim.py` 2499→2204 行，`<2500` 架构门保持不变
 │   ├── [DONE] `se-workspace patch replay` 自动发现唯一兼容 chain；验证器同时强制实质进度与 `PROJECT_STATUS.md` 同 commit，拒绝 status-only 追补与 `[DOC-GOV]` 滥用
 │   ├── [DONE] scientific-only legacy feedback correspondence shuffle：逐 tick 保持 objective consequence multiset、world/action settlement 与反馈计算路径，只打乱 holder↔consequence 对应；支持 clone/checkpoint/dose audit
-│   └── [DONE] Subject VM feedback controls：保留 FB-I4 whole-event holder shuffle 供重放；新增 consequence-only shuffle，保持 holder/event/actual Action 与 world/action/graph/cost，仅置换 Objective-Fact source fields
+│   └── [DONE] Subject VM feedback controls/audit：保留 FB-I4 whole-event holder shuffle；新增 consequence-only shuffle；structure-only 8×21×± interaction probe 仅移植遗传结构并清空 state/carrier，可区分 Fact-only response 与 Action-conditioned Fact interaction，action/fact cut 均有 manipulation check
 └── [DOC-GOV] 文档治理
     ├── [DONE] T28 全面板失败边界与 T29 draw-margin 审计授权冻结
     ├── [DONE] T29 方向特异性失败与当前 donor route 关闭
@@ -205,7 +205,7 @@ SG-03 已建立非标量三态 evidence contract。首轮离线审计为 `UNRESO
 
 ## 下一实现边界
 
-FB-I5 正式结果已回收：8/8 source/arm 有效，但 final fact-port prevalence 正向仅 3/8、repeated 4/8、final fact-gate |mass| 3/8，正式不资格；consequence-only control 已排除 FB-I4 的 whole-event shuffle 语义缺陷，因此不得继续以 threshold/seed/horizon/指标 rescue。路线恢复确认 fixed scaffold 每个 Action readout 只有单一 feedback coordinate，且普通 node/edge topology 没有 birth-evolution owner，无法一般表示多输入 relation。SG-06A controlled source-health 已 3/3 资格化 role-neutral generic graph 的 clean-graph reachability、heredity、neutralization、结构上界与 physical maintenance cost。下一步不得机械恢复 FB-I5 gate；必须重新预注册 relation exposure、功能性 correspondence ablation 与 generic-topology drift control，之后才决定是否进入新的 feedback selection；FB-I6 作为旧 fixed-scaffold 延续仍不授权。
+FB-I5 正式负结果已冻结；SG-06A generic topology 3/3 controlled source-health 资格，clean-graph feedback relation mutation-only reachability 仅 1/3 后按 C8a→C8b2 先例转 role-free neutral mixing standing variation，后者 3/3 资格且 founder feedback 全空/零 Action 贡献。当前不再以 path/gate 数量重跑 FB-I5：已建立 structure-only 8 Action×21 Objective-Fact×± 对称 interaction probe，纯 Fact response 不构成 interaction，Action/Fact 两族经 ordinary edges 汇合才产生 interaction，action/fact cut 必须归零。下一门应在该已资格 mixing architecture 上预注册 chronic intact-vs-consequence-shuffle selection，并以 endpoint structure-only interaction sensitivity 为 primary，人口/path/motif 仅描述；bootstrap 不算 evolved topology，general RL 仍未授权。
 
 ## 文档与证据索引
 | 需求 | 权威位置 |
