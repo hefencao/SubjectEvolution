@@ -66,7 +66,7 @@ SubjectEvolution
 │   ├── [DONE-SUBSTRATE] FB-I1～I3：one-step actual-Action+21D Objective-Fact ingress、bounded feedback mutation/cost 与 D1-N 真实 turnover 已资格；固定 8-Action scaffold 仅为 reachability，不代表通用 topology evolution
 │   ├── [DONE-NOT-QUALIFIED] FB-I4：8/8 source 有效，但 whole-event holder shuffle 的 final/repeated path 门仅 3/8、4/8，final contribution-rate 3/8；只否定 self-holder complete-event 一致优势
 │   ├── [DONE-NOT-QUALIFIED-FROZEN] FB-I5：consequence-only control 8/8 source 有效，但 final fact-path prevalence 仅 3/8、repeated 4/8、final fact-gate mass 3/8；正式证据已冻结，不授权 FB-I6 指标/阈值追逐，路线恢复转向 SG-06 relation/topology capacity
-│   ├── [ACTIVE-PREREGISTERED] SG-06A bounded graph birth evolution：generic node/edge birth mutation、neutralization、结构上界与 content-independent maintenance debit 已实现；3-seed clean-graph、16-lineage×4 replacement、selection-off source-health 已在结果前冻结
+│   ├── [DONE-QUALIFIED-CONTROLLED] SG-06A bounded graph birth evolution：3/3 clean-graph source-health 通过；八类 mutation family 有 exposure，relation-capable/compositional structure 跨代出现并保留，bounds/cost/repeatability/clone/checkpoint exact；selection/useful network 未授权
 │   ├── [DONE-PREREQUISITE] COMM-C1～C3：neutral receiver seam、legacy adapter、role-neutral Subject Graph sender projection与content-independent cost
 │   ├── [DONE] COMM-C4/C4b：generic shuffle未资格；balanced-opposite版完整因果通信链资格
 │   ├── [DONE-REPLICATED] COMM-C5/C5R固定instrument生态桥；原panel support最低12，独立`15201～15206` support最低11，72/72均有效
@@ -205,7 +205,7 @@ SG-03 已建立非标量三态 evidence contract。首轮离线审计为 `UNRESO
 
 ## 下一实现边界
 
-FB-I5 正式结果已回收：8/8 source/arm 有效，但 final fact-port prevalence 正向仅 3/8、repeated 4/8、final fact-gate |mass| 3/8，正式不资格；consequence-only control 已排除 FB-I4 的 whole-event shuffle 语义缺陷，因此不得继续以 threshold/seed/horizon/指标 rescue。路线恢复确认 fixed scaffold 每个 Action readout 只有单一 feedback coordinate，且普通 node/edge topology 没有 birth-evolution owner，无法一般表示多输入 relation。当前转向 SG-06A：先资格化 role-neutral generic graph node/edge 的有界遗传、neutralization 与 physical maintenance cost，再决定是否重新设计 feedback selection；FB-I6 暂不授权。
+FB-I5 正式结果已回收：8/8 source/arm 有效，但 final fact-port prevalence 正向仅 3/8、repeated 4/8、final fact-gate |mass| 3/8，正式不资格；consequence-only control 已排除 FB-I4 的 whole-event shuffle 语义缺陷，因此不得继续以 threshold/seed/horizon/指标 rescue。路线恢复确认 fixed scaffold 每个 Action readout 只有单一 feedback coordinate，且普通 node/edge topology 没有 birth-evolution owner，无法一般表示多输入 relation。SG-06A controlled source-health 已 3/3 资格化 role-neutral generic graph 的 clean-graph reachability、heredity、neutralization、结构上界与 physical maintenance cost。下一步不得机械恢复 FB-I5 gate；必须重新预注册 relation exposure、功能性 correspondence ablation 与 generic-topology drift control，之后才决定是否进入新的 feedback selection；FB-I6 作为旧 fixed-scaffold 延续仍不授权。
 
 ## 文档与证据索引
 | 需求 | 权威位置 |

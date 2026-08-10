@@ -1,0 +1,89 @@
+{
+  "schema": "se-subject-vm-topology-evolution-sg06a-source-health-decision-v1",
+  "status": "QUALIFIED-CONTROLLED-GENERIC-GRAPH-SUBSTRATE",
+  "project_version": "0.193.0",
+  "task_title": "[MAIN-EXP] subject-vm: qualify SG-06A graph source health",
+  "mechanism_commit": "acd303ccd1021ee448e71e503e4d09be60248ccc",
+  "target_sha256": "3571cee1916a1a4f69131a8ab24d61ac50bc01606adae0e922fba50295fa8425",
+  "study_sha256": "b8dafc6b2f455eee7f1d50c0b3733e2ba3563671a8a48926f856e56b19577e4c",
+  "valid_seed_count": 3,
+  "qualified_seed_count": 3,
+  "qualified": true,
+  "panel_mutation_coverage": {
+    "totals": {
+      "node_expression_mutations": 90,
+      "node_operator_mutations": 68,
+      "node_phase_mutations": 74,
+      "node_input_mutations": 65,
+      "node_output_mutations": 77,
+      "edge_expression_mutations": 99,
+      "edge_routing_mutations": 59,
+      "edge_parameter_mutations": 57
+    },
+    "all_registered_mutation_families_exercised": true
+  },
+  "seed_summary": [
+    {
+      "seed": 72236556,
+      "seed_qualified": true,
+      "zero_mutation_final_empty": true,
+      "final_relation_capable_subjects": 5,
+      "final_compositional_target_subjects": 5,
+      "final_unique_structure_count": 16,
+      "retained_variant_exact": 7,
+      "max_expressed_nodes": 3,
+      "max_expressed_edges": 3,
+      "clone_exact": true,
+      "checkpoint_exact": true,
+      "repeatability_exact": true
+    },
+    {
+      "seed": 1996298013,
+      "seed_qualified": true,
+      "zero_mutation_final_empty": true,
+      "final_relation_capable_subjects": 4,
+      "final_compositional_target_subjects": 2,
+      "final_unique_structure_count": 13,
+      "retained_variant_exact": 7,
+      "max_expressed_nodes": 4,
+      "max_expressed_edges": 4,
+      "clone_exact": true,
+      "checkpoint_exact": true,
+      "repeatability_exact": true
+    },
+    {
+      "seed": 366108138,
+      "seed_qualified": true,
+      "zero_mutation_final_empty": true,
+      "final_relation_capable_subjects": 3,
+      "final_compositional_target_subjects": 2,
+      "final_unique_structure_count": 15,
+      "retained_variant_exact": 7,
+      "max_expressed_nodes": 3,
+      "max_expressed_edges": 3,
+      "clone_exact": true,
+      "checkpoint_exact": true,
+      "repeatability_exact": true
+    }
+  ],
+  "authorization": {
+    "generic_graph_reachability_heredity_cost_substrate": true,
+    "fitness_selection": false,
+    "feedback_learning": false,
+    "reinforcement_learning": false,
+    "arbitrary_topology_complexity": false,
+    "sg11_reopening": false
+  },
+  "qualified_claim": "From an exactly empty founder graph, bounded stable-identity birth mutation can produce and preserve generic node/edge/input/output standing variation, including relation-capable and compositional-target structures, while respecting structure bounds and content-independent maintenance cost.",
+  "not_authorized": [
+    "fitness selection",
+    "useful computation",
+    "feedback learning",
+    "reinforcement learning",
+    "arbitrary topology complexity",
+    "general topology robustness",
+    "SG-11 reopening"
+  ],
+  "interpretation": "All three frozen sources satisfy the controlled no-selection gate. Zero-mutation controls remain exactly empty across four replacements. Variation arms exercise every registered mutation family across the panel, retain inherited variants, end with relation-capable structures in every seed, preserve specialized ingress emptiness, satisfy closed-form structure cost and cost invariance, and clone/checkpoint/repeat exactly. Because population size is fixed and selection is disabled, this qualifies reachability/heredity/bounds/cost only.",
+  "next_gate": "Reassess the feedback-learning experiment design on a clean graph using SG-06A topology evolution plus the existing FB-I2 feedback ingress. Do not automatically rerun FB-I5 gates: first preregister what relational capacity must be present/exposed and how correspondence ablation distinguishes useful feedback selection from generic topology drift."
+}
