@@ -1,0 +1,58 @@
+{
+  "schema": "se-catalytic-endogenous-initiator-i0-target-v1",
+  "stage": "CAT-I0",
+  "status": "PREREGISTERED-ENDOGENOUS-REQUESTER-OWNER-QUALIFICATION",
+  "parent_main_sha": "69e15c01fd857a6d5fa64c3f1f2fa6bdfdf91563",
+  "cat_s1_target_sha256": "2a8b53c800d8183f2ec68e586bde3e75d0a6e121e076a578e081d9bee1edde3c",
+  "cat_s1_result_sha256": "736a17d4a3731b42d83008987dec4e55493fda46bdd2f899cb346f13c601dc8e",
+  "seeds": [
+    1823102249,
+    322816785,
+    1155489481,
+    1875223602,
+    61559210,
+    847579456,
+    145346435,
+    673824117
+  ],
+  "tick_offsets": [
+    6671904,
+    4415639,
+    5069413,
+    2628490,
+    3190706,
+    1328851,
+    8537249,
+    4925191
+  ],
+  "parameters": {
+    "episodes": 24,
+    "initial_entities": 2,
+    "required_sources": 7,
+    "exposed_access_base_probability": 0.95,
+    "contained_access_base_probability": 0.12,
+    "contested_failure_integrity_cost": 0.03,
+    "contained_maintenance_energy_cost": 0.02,
+    "transfer_amount_logit_bias": -4.0,
+    "minimum_contained_lost_attempts": 8,
+    "minimum_exposed_material_gain": 0.03
+  },
+  "arms": [
+    "transfer-exposed",
+    "transfer-contained",
+    "none-contained"
+  ],
+  "requester_owner": "inherited-linear-local-object-intent-v1",
+  "custody_setup": "study-staged physical carrier/mode only; interaction submission must remain subject-intent-owner",
+  "development_disclosures": [
+    "base-seed 54002 manual ordinary-runtime probe: forced inherited TRANSFER against detectable contained custody produced CONTESTED_ACCESS_LOST, 0.03 custody-audit requester integrity consequence, endogenous_subject_settlements=1, explicit_staging_settlements=0",
+    "role-symmetric scratch seed 2777 with helper-forced 3/4 requester schedule: context-effective intra-population requester consequence caused severe attrition; this motivated qualifying endogenous initiation before any role-symmetric preregistration",
+    "first CAT-I0 development source without episode-level physiology reset: exposed emitted 24/24 TRANSFER intents but contained emitted only 1/24 because post-episode physiology dropped sensor quality below the contained detection threshold; final target isolates owner qualification by resetting observable sensor-support state each micro episode"
+  ],
+  "no_scalar_reward": true,
+  "learning_or_feedback_enabled": false,
+  "role_symmetric_ecology_claim_authorized": false,
+  "feedback_selection_claim_authorized": false,
+  "interpretation_boundary": "Qualifies only the ordinary endogenous requester owner path and its objective gain/loss consequences under staged custody context. Does not qualify ecology, evolved initiation, feedback-dependent behavior, or chronic selection.",
+  "requester_detection_setup": "study-reset each micro episode to genotype[0]=1, information_store=1, and unit physiology sensor support; requester consequence remains ordinary audited settlement"
+}
