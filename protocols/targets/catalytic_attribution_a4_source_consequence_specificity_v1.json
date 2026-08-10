@@ -1,0 +1,59 @@
+{
+  "schema": "se-catalytic-attribution-a4-source-consequence-specificity-target-v1",
+  "stage": "CAT-A4",
+  "status": "PREREGISTERED-CAUSAL-SOURCE-CONSEQUENCE-SPECIFICITY-AUDIT",
+  "parent_a3_result_sha256": "9db62d3b14bb4d214bb72bb32d7d47744a1e81064c70986d4bd48aac7e0ccb8e",
+  "parent_a3_commit_sha": "b1ac82c459cae2d2f82612542887d9e8a251a175",
+  "development_seeds_excluded": [
+    4991,
+    4992,
+    4993
+  ],
+  "seeds": [
+    1999006299,
+    426922470,
+    2069706568,
+    1612584717,
+    2007278758,
+    2015437063,
+    2013116932,
+    279690678
+  ],
+  "tick_offsets": [
+    2278765,
+    8238806,
+    6943630,
+    6201931,
+    4438212,
+    7452708,
+    2398700,
+    1797607
+  ],
+  "parameters": {
+    "episodes": 12,
+    "required_sources": 7,
+    "minimum_supported_consequences": 6,
+    "expected_requester_integrity_damage": 0.03,
+    "damage_tolerance": 5e-06,
+    "observation_delay_ticks": 1,
+    "unrelated_partner_energy_perturbation": 0.2
+  },
+  "current_ordinary_surface_only": true,
+  "new_consequence_ingress_enabled": false,
+  "conditioning_event_identity_subject_input": false,
+  "objective_provenance_evaluator_only": true,
+  "legacy_partner_energy_relation_keyed": false,
+  "unrelated_partner_energy_perturbation_is_study_only_causal_cut": true,
+  "credit_magnitude_owner_enabled": false,
+  "modulation_authorized": false,
+  "live_write_authorized": false,
+  "feedback_learning_claim_authorized": false,
+  "development_disclosure": [
+    "initial complete-surface-equality hypothesis was rejected before preregistration because legacy partner_energy occasionally changed one observation tick after requester integrity damage; the study was redesigned to audit relation-specificity instead of excluding that carrier",
+    "seed 4991: 10 real contested consequences; all direct source surfaces except partner_energy matched no-attempt control, contested partner_energy differed in 1/10 support, and an unrelated no-interaction 0.2 requester-energy perturbation changed partner_energy in 5/12 episodes",
+    "seed 4992: 11 real contested consequences; direct source surfaces except partner_energy matched, contested partner_energy differed in 3/11 support, unrelated no-interaction perturbation changed it in 5/12 episodes",
+    "seed 4993: 9 real contested consequences; direct source surfaces except partner_energy matched, contested partner_energy differed in 0/9 support, unrelated no-interaction perturbation changed it in 4/12 episodes"
+  ],
+  "formal_interpretation_boundary": "Passing qualifies only a causal-specificity gap in the current source Subject surface: the A3-qualified consequence has no direct relation-bound entity/ENV-D/signal/message/FB-I1 carrier, while generic partner_energy can vary for unrelated no-interaction physiology. It does not authorize any particular new consequence event or credit channel.",
+  "next_if_qualified": "Design a low-semantic physical interaction-consequence event substrate for involved subjects, with reception/content justified independently of evaluator ancestry and with no causal event-ID leakage; qualify it before any credit magnitude or modulation."
+}
