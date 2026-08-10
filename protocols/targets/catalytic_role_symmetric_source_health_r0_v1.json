@@ -69,8 +69,9 @@
   "development_disclosures": [
     "helper-forced role-symmetric requester scratch seed 2777 caused strong intra-population attrition, motivating ordinary endogenous initiation qualification before R0",
     "3-object ordinary-owner scratch seeds 4001-4005 showed interaction exposure but insufficient fixed supply / channel accessibility; no formal target used those settings",
-    "16-object fixed 1.6-material-per-world-tick ordinary-owner development with S1 physics and initial_energy=2.5: seed 4101 ended 56 alive / 32 births; seed 4102 ended 59 alive / 26 births; both had all 64 founders in requester and responder roles",
-    "final-code development seeds 4101/4102 initially failed only an overstrict gate requiring every request-phase actor to survive the preceding response phase; before preregistration this was corrected to require the fixed 16-slot schedule and fixed material reset budget, while between-phase actor deaths remain reported as lifecycle outcomes"
+    "16-object fixed 1.6-material-per-world-tick ordinary-owner exact final-code rerun with S1 physics and initial_energy=2.5: seed 4101 ended 64 alive / 26 births; seed 4102 ended 60 alive / 28 births; both had all 64 founders in requester and responder roles",
+    "final-code development seeds 4101/4102 initially failed only an overstrict gate requiring every request-phase actor to survive the preceding response phase; before preregistration this was corrected to require the fixed 16-slot schedule and fixed material reset budget, while between-phase actor deaths remain reported as lifecycle outcomes",
+    "pre-formal disclosure correction: the earlier prereg commit transcribed stale scratch-run 4101/4102 endpoint counts; before any formal source was executed this target was corrected to the exact final-code rerun counts above; no formal seed/result was observed or used"
   ],
   "no_scalar_reward": true,
   "mutation_enabled": false,
