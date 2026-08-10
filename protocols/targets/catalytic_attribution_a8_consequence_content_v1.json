@@ -1,0 +1,80 @@
+{
+  "schema": "se-catalytic-attribution-a8-consequence-content-target-v1",
+  "stage": "CAT-A8",
+  "status": "PREREGISTERED-VALUE-FREE-SIGNED-RELATION-CONSEQUENCE-CONTENT",
+  "parent_a7_result_sha256": "a99b65a3d7d1fb4fc52aef8a764afac10ddd08814300244d7513acfcdd82d486",
+  "parent_a7_commit_sha": "67226c77ca14cdc29d7d10e9bc02bef6cce4830f",
+  "content_substrate_commit_sha": "4e657fc83e9d1aa9b8f2d9e1da5de2d774e06f37",
+  "seeds": [
+    653608450,
+    426135921,
+    261479038,
+    1503894669,
+    1497790060,
+    1618853538,
+    171998434,
+    453396774
+  ],
+  "tick_offsets": [
+    1171978,
+    8221700,
+    2379947,
+    3144936,
+    3296456,
+    6384312,
+    5416177,
+    2233012
+  ],
+  "development_seeds_excluded": [
+    8991,
+    8992
+  ],
+  "development_tick_offsets_excluded": [
+    9908991,
+    9908992
+  ],
+  "parameters": {
+    "episodes": 12,
+    "required_sources": 7,
+    "minimum_supported_events": 6,
+    "capacity_per_subject": 4,
+    "max_age_ticks": 2,
+    "reception_capacity_per_subject": 4,
+    "reception_retention_ticks": 2,
+    "transfer_amount_logit_bias": -4.0,
+    "material_amount": 1.0,
+    "equality_tolerance": 1e-08
+  },
+  "carrier_coordinates": [
+    "interaction-presence",
+    "signed-realized-relation-material-displacement"
+  ],
+  "direction_source": "settled-object-material-delta-sum",
+  "signed_direction_is_value_semantics": false,
+  "legacy_a5_magnitude_collision_registered": true,
+  "contained_and_no_source_zero_displacement_remain_ambiguous": true,
+  "raw_material_channel_identity_carrier": false,
+  "relation_id_subject_visible": false,
+  "event_id_subject_visible": false,
+  "requester_identity_carrier": false,
+  "requested_amount_carrier": false,
+  "interaction_kind_or_failure_reason_carrier": false,
+  "requester_integrity_damage_carrier": false,
+  "conditioning_event_identity_carrier": false,
+  "canonical_action_identity_carrier": false,
+  "reward_value_fitness_carrier": false,
+  "subject_graph_consumer": false,
+  "credit_magnitude_or_sign_qualified": false,
+  "modulation_or_live_write_authorized": false,
+  "ordinary_runtime_signed_stream_integration_qualified": false,
+  "development_disclosure": [
+    "Development seed 8991 / tick 9908991: 12/12 paired realized transfer/deposit; contained contested support 11; no-source support 12; all 8 mechanism gates passed.",
+    "Development seed 8992 / tick 9908992: 12/12 paired realized transfer/deposit; contained contested support 10; no-source support 9; all 8 mechanism gates passed.",
+    "In every realized transfer/deposit development pair, A5 absolute-magnitude carrier was identical while objective relation-material delta had equal magnitude and opposite sign.",
+    "The signed content second coordinate is derived only from settled object-material delta sum. No interaction kind, failure reason, requester damage, conditioning event identity, Action identity, reward/value/fitness is read to construct it.",
+    "Contained contested and exposed NO_SOURCE_MATERIAL remain intentionally identical at [1,0], so the content does not encode a defense-success label.",
+    "A8 uses the already-qualified A6 reception owner and A7 binder in the experiment, but does not yet wire the signed stream into Simulation automatic enqueue/checkpoint ownership."
+  ],
+  "formal_interpretation_boundary": "Passing qualifies only value-free signed realized relation-material displacement content and its compatibility with already-qualified bounded reception/historical binding. Physical sign is not reward/valence; zero displacement remains ambiguous across contained contest and no-source. It does not qualify ordinary Simulation signed-stream integration, credit sign/magnitude, Subject Graph ingress, modulation/live-write, feedback learning or chronic selection.",
+  "next_if_qualified": "Add a separate ordinary-runtime ingress/checkpoint qualification for the signed content stream, reusing A6 lifecycle and A7 binding without exposing internal relation/event/candidate identity. Only after that may a separate value-free credit-association study consume bound physical content; it must not hard-code material-direction valence."
+}

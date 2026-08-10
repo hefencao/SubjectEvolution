@@ -1,0 +1,23 @@
+{
+  "schema": "se-catalytic-attribution-a8-content-contract-decision-v1",
+  "status": "PREREGISTERED",
+  "stage": "CAT-A8",
+  "decision": "Use signed realized relation-material displacement as the minimal value-free refinement of A5 absolute displacement.",
+  "reason": "A5 deterministically collapses equal realized transfer-out and deposit-in into the same magnitude carrier although objective relation material changes have opposite direction.",
+  "carrier_coordinates": [
+    "interaction-presence",
+    "signed-realized-relation-material-displacement"
+  ],
+  "direction_source": "settled-object-material-delta-sum",
+  "value_semantics_assigned": false,
+  "preserved_ambiguity": "contained contested loss and no-source both remain zero realized relation-material displacement",
+  "privileged_inputs_excluded": [
+    "interaction kind/failure reason",
+    "requester damage",
+    "conditioning event identity",
+    "canonical Action identity",
+    "reward/value/fitness"
+  ],
+  "runtime_integration_qualified": false,
+  "credit_or_graph_write_qualified": false
+}
