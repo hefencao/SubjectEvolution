@@ -19,3 +19,12 @@
 
 机器决定：`protocols/decisions/subject_vm_feedback_ingress_fbi4_correspondence_selection_v1.json`。后续不得通过改 FB-I4 threshold、seed 或 horizon rescue；新协议只能基于独立机制理由切断 consequence correspondence。
 
+## FB-I5 action→consequence correspondence selection
+
+正式结果来自冻结 target `subject_vm_feedback_ingress_fbi5_action_consequence_selection_v1`，结果包 target 与仓库冻结 target 逐字节一致，8/8 source/arm 全部有效，study SHA 为 `bf4574eef3f4af3e67cd7b908d989f6b3e29800e1bb9f1c39895b87192cb24d1`。
+
+consequence-only intervention 保持 holder、event identity 与上一实际 Action，只在同 tick holder 间无固定点置换 21D Objective-Fact consequence，因此 FB-I4 的 whole-event shuffle 语义缺陷已被排除。但预注册的跨 source 方向门仍未通过：final fact-port living prevalence 正向 `3/8`，至少两个 checkpoint 正向 `4/8`，final fact-port `|gate|` mass 正向 `3/8`，均低于冻结 `7/8`。方向在 source 间混合，不授权 threshold、seed、horizon、fact-coordinate 或指标 rescue。
+
+路线恢复将剩余问题定位到 substrate capacity：FB-I5 固定 scaffold 的每个 Action readout node 只能读取一个 feedback coordinate，并且普通 node/edge topology 尚无 birth-evolution owner，所以多坐标 relation 与 Action×consequence conjunction 并不一般可达。该负结果因此否定的是**当前 fixed single-port scaffold 上的一致 consequence-sensitive selection**，不否定更丰富通用 Subject Graph 中的 feedback learning。下一 prerequisite 转为 SG-06A role-neutral generic graph birth evolution；在其 clean-graph heredity/neutralization/cost/source-health 资格前不创建 FB-I6。
+
+机器决定：`protocols/decisions/subject_vm_feedback_ingress_fbi5_action_consequence_selection_v1.json`。

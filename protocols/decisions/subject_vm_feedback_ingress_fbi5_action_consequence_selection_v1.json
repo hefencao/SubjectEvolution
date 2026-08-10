@@ -1,0 +1,83 @@
+{
+  "schema": "se-subject-vm-feedback-ingress-fbi5-action-consequence-selection-decision-v1",
+  "status": "DONE-NOT-QUALIFIED-FIXED-SCAFFOLD",
+  "project_version": "0.193.0",
+  "task_title": "[MAIN-EXP] subject-vm: freeze FB-I5 action-consequence result",
+  "target_sha256": "46cac9bc0dd698915fa9c2872abfb55adf2032350d7eb1908084facf01b7ece5",
+  "study_sha256": "bf4574eef3f4af3e67cd7b908d989f6b3e29800e1bb9f1c39895b87192cb24d1",
+  "result_bundle_file_sha256": "069a149347b00cd01dbe8d6c16c364f9e12c9cf71707c3039dbe8d4c18ad8166",
+  "valid_seed_count": 8,
+  "required_seed_count": 8,
+  "final_fact_path_positive_seed_count": 3,
+  "required_final_fact_path_positive_seed_count": 7,
+  "repeated_fact_path_positive_seed_count": 4,
+  "required_repeated_fact_path_positive_seed_count": 7,
+  "final_fact_gate_mass_positive_seed_count": 3,
+  "required_final_fact_gate_mass_positive_seed_count": 7,
+  "qualified": false,
+  "fixed_scaffold_consequence_feedback_selection_claim_authorized": false,
+  "reinforcement_learning_claim_authorized": false,
+  "general_graph_topology_evolution_authorized": false,
+  "seed_summary": [
+    {
+      "seed": 830856774,
+      "final_fact_path_shift": -0.02759564301416706,
+      "positive_checkpoint_count": 0,
+      "final_fact_gate_abs_mass_shift": -0.0051897818284390995
+    },
+    {
+      "seed": 1413814063,
+      "final_fact_path_shift": 0.01981796913165612,
+      "positive_checkpoint_count": 3,
+      "final_fact_gate_abs_mass_shift": 0.009323301040384424
+    },
+    {
+      "seed": 1204287434,
+      "final_fact_path_shift": -0.0068359375,
+      "positive_checkpoint_count": 1,
+      "final_fact_gate_abs_mass_shift": -0.009525794589421821
+    },
+    {
+      "seed": 730774206,
+      "final_fact_path_shift": -0.05908203125,
+      "positive_checkpoint_count": 1,
+      "final_fact_gate_abs_mass_shift": -0.013823116853870943
+    },
+    {
+      "seed": 46875080,
+      "final_fact_path_shift": 0.04520930973680998,
+      "positive_checkpoint_count": 4,
+      "final_fact_gate_abs_mass_shift": 0.0028297008890116743
+    },
+    {
+      "seed": 817298751,
+      "final_fact_path_shift": 0.006617200857962857,
+      "positive_checkpoint_count": 2,
+      "final_fact_gate_abs_mass_shift": -0.0018020197123375797
+    },
+    {
+      "seed": 455263870,
+      "final_fact_path_shift": -0.01416015625,
+      "positive_checkpoint_count": 1,
+      "final_fact_gate_abs_mass_shift": -0.0015063052414632239
+    },
+    {
+      "seed": 1168044096,
+      "final_fact_path_shift": -0.013950961010014695,
+      "positive_checkpoint_count": 2,
+      "final_fact_gate_abs_mass_shift": 0.005358804925564731
+    }
+  ],
+  "route_recovery": {
+    "consequence_only_derangement_preserves_holder_event_and_actual_action": true,
+    "all_sources_valid": true,
+    "directional_signal_remains_mixed_across_sources": true,
+    "fixed_scaffold_has_one_feedback_coordinate_per_action_readout_node": true,
+    "generic_node_edge_birth_evolution_was_absent_in_fbi5": true,
+    "action_consequence_conjunction_or_multi_coordinate_relation_was_not_generally_representable": true,
+    "fbi6_threshold_seed_horizon_or_metric_rescue_authorized": false,
+    "next_prerequisite": "SG-06A role-neutral bounded generic graph birth evolution source-health"
+  },
+  "interpretation": "All 8 registered sources are valid, but the preregistered 7/8 directional gates fail: 3/8 final consequence/fact-path prevalence, 4/8 repeated path prevalence, and 3/8 final fact-gate absolute mass. Because FB-I5 uses consequence-only derangement while preserving holder/event/actual Action, the FB-I4 intervention-identifiability issue is not the remaining explanation. Route recovery identifies a deeper substrate limit: the fixed scaffold exposes only one feedback coordinate per Action readout and lacks generic node/edge birth evolution, so multi-input relational structures and Action×consequence conjunctions are not generally reachable. The negative result is retained; it does not reject feedback learning in a richer graph substrate.",
+  "next_gate": "Do not create FB-I6 by changing selection metrics, thresholds, seeds, or horizon. First qualify SG-06A generic node/edge birth evolution from a clean graph under controlled no-selection replacement, including heredity, neutralization, bounded structure, and content-independent physical cost. Only then reconsider a feedback selection protocol on the newly qualified topology substrate."
+}
