@@ -1,0 +1,38 @@
+{
+  "action_recode_invariant_sources": 8,
+  "candidate_rejected_for_chronic_feedback_selection": true,
+  "claims_not_authorized": [
+    "feedback learning failed",
+    "feedback-dependent behavior is impossible",
+    "ecological turnover under catalytic custody is qualified",
+    "fitness advantage is established"
+  ],
+  "decision_sha256": "6ba0c550dff219cf0ef4bf7369c76793ff8373a259751369566110b3ed026b60",
+  "memoryless_shortcut_contract": {
+    "episodes_per_source_per_recoding": 64,
+    "feature_index": 9,
+    "no_feedback_event_consumer": true,
+    "no_knowledge_plan": true,
+    "no_memory_update": true,
+    "no_scalar_reward": true,
+    "no_subject_graph": true,
+    "ordinary_policy_feature": "partner_exists",
+    "recodings": [
+      "rest-contained",
+      "signal-contained"
+    ]
+  },
+  "next_boundary": "design a role-neutral physical context whose currently relevant action cannot be solved from the same-tick inherited policy feature vector, but whose persistent state can be inferred from ordinary action-consequence feedback; re-run cheap static/memoryless and action-recoding controls before turnover",
+  "preregister_commit_sha": "3bb0f631",
+  "raw_result_canonical_sha256": "449ceca34b0337b9ded82f36257e38796999c1e3ef112586e40c8d8be1ee13d4",
+  "raw_result_sha256": "df85e0dcb7cf94ff7a856316b5d6b5d779727c87f4f5f8c7f41798d2da392357",
+  "required_shortcut_sources": 7,
+  "schema": "se-catalytic-custody-w1-observable-cue-shortcut-assessment-v1",
+  "scientific_interpretation": "The immediately observable partner-presence formulation is not feedback-identifiable: an inherited same-tick memoryless classifier solves the full physical transition schedule under both frozen action recodings.",
+  "shortcut_sources": 8,
+  "source_count": 8,
+  "stage": "CAT-W1A",
+  "status": "REJECTED-FEEDBACK-IDENTIFIABILITY-MEMORYLESS-SHORTCUT",
+  "target_sha256": "58844cf4dc0bff5728fa72ca4d3d61a46567b5506cf2e368b43f21677184b1fe",
+  "turnover_or_chronic_run_authorized": false
+}
