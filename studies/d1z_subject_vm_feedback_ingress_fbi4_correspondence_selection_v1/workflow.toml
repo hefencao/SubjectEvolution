@@ -1,0 +1,32 @@
+schema = "se-study-workflow-v1"
+study_id = "d1z_subject_vm_feedback_ingress_fbi4_correspondence_selection_v1"
+title = "FB-I4 Subject VM feedback correspondence selection"
+validation_profile = "integration"
+
+[parameters.target]
+type = "path"
+default = "protocols/targets/subject_vm_feedback_ingress_fbi4_correspondence_selection_v1.json"
+
+[parameters.analysis_root]
+type = "path"
+default = "analyses/d1z_subject_vm_feedback_ingress_fbi4_correspondence_selection_v1/final"
+
+[parameters.output]
+type = "result-path"
+default = "subject_vm_feedback_ingress_fbi4_correspondence_selection_results.zip"
+
+[steps.verify-target]
+description = "Verify frozen FB-I3 prerequisite, independent seeds, source identities, chronic arms and 7/8 selection gate."
+command = ["python", "-m", "se.experiments.subject_vm_feedback_ingress_fbi4_correspondence_selection", "verify-target", "--target", "{target}"]
+
+[steps.run-formal]
+description = "Run eight shared sources and sixteen frozen 1920-tick chronic correspondence branches."
+command = ["python", "-m", "se.experiments.subject_vm_feedback_ingress_fbi4_correspondence_selection", "run", "--target", "{target}", "--output-root", "{analysis_root}", "--overwrite"]
+
+[steps.status]
+description = "Report complete/qualified without interpreting qualified=false as an execution failure."
+command = ["python", "-m", "se.experiments.subject_vm_feedback_ingress_fbi4_correspondence_selection", "status", "--target", "{target}", "--output-root", "{analysis_root}"]
+
+[steps.pack-results]
+description = "Package target, eight canonical seed records and study report without large checkpoints."
+command = ["python", "-m", "se.experiments.subject_vm_feedback_ingress_fbi4_correspondence_selection", "pack-results", "--target", "{target}", "--output-root", "{analysis_root}", "--output", "{output}"]

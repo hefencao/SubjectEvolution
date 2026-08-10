@@ -64,7 +64,8 @@ SubjectEvolution
 │   ├── [PARKED] SG-11R0～R8：R5 DAG signal 超出 token-linear baseline；R6/R7/R8 三类 uncertainty/rejection 路径均跨 holdout 失败，停止在同一 synthetic task 上继续调 calibration；等待新的内生 evidence representation/multi-history substrate 或独立任务理由
 │   ├── [DONE-PREREQUISITE] Legacy feedback F0：D1-O 6-seed×1920 intact vs correspondence-shuffle 全部通过 exposure/derangement/path-activity/turnover 门；遗传选择仍未资格，legacy F1 因专用审计负担暂缓
 │   ├── [DONE-SUBSTRATE] FB-I1/FB-I2：one-step actual-Action one-hot + 21D Objective-Fact → ordinary Subject Graph；identity-derived bounded feedback port/gate birth mutation + active-path-only physical debit；3/3 controlled replacement 全门通过
-│   ├── [DONE-PREREQUISITE] FB-I3：D1-N-derived 3 seed×2 arm×480-tick 真实 turnover 全部通过；零 founder-feedback 对称 8-Action scaffold、mutation/path exposure 与 frozen physical cost 资格；下一门仅允许 fixed-scaffold correspondence selection
+│   ├── [DONE-PREREQUISITE] FB-I3：D1-N-derived 3 seed×2 arm×480-tick 真实 turnover 全部通过；零 founder-feedback 对称 8-Action scaffold、mutation/path exposure 与 frozen physical cost 资格
+│   ├── [ACTIVE-PREREGISTERED] FB-I4：8 个 SHA-derived 独立 source×intact/shuffled×1920 tick；同 mutation/cost/world，仅切 holder↔settled feedback-event correspondence；主门为 active-path prevalence 7/8 final+repeated 与 contribution-rate 7/8 final
 │   ├── [DONE-PREREQUISITE] COMM-C1～C3：neutral receiver seam、legacy adapter、role-neutral Subject Graph sender projection与content-independent cost
 │   ├── [DONE] COMM-C4/C4b：generic shuffle未资格；balanced-opposite版完整因果通信链资格
 │   ├── [DONE-REPLICATED] COMM-C5/C5R固定instrument生态桥；原panel support最低12，独立`15201～15206` support最低11，72/72均有效
@@ -203,7 +204,7 @@ SG-03 已建立非标量三态 evidence contract。首轮离线审计为 `UNRESO
 
 ## 下一实现边界
 
-FB-I3 用户本地正式 panel 已完整回收并 3/3 seed 资格：两臂均满足 480-tick D1-N health，source-neutrality 全部 exact，founder feedback path=0，mutation 后才出现 feedback→Action path，physical-cost arm 精确结算 frozen scale。上一执行环境未在工具窗口内完成仅是运行环境观察，不再视为实验固有耗时。下一步只允许预注册 fixed-scaffold intact-vs-correspondence-shuffle selection；不得从 FB-I3 人口/Action/structure 差异直接宣称 selection、RL 或通用 graph evolution。
+FB-I3 用户本地正式 panel 已完整回收并 3/3 seed 资格：两臂均满足 480-tick D1-N health，source-neutrality 全部 exact，founder feedback path=0，mutation 后才出现 feedback→Action path，physical-cost arm 精确结算 frozen scale。上一执行环境未在工具窗口内完成仅是运行环境观察，不再视为实验固有耗时。FB-I4 已在结果前冻结 8 个独立 SHA-derived source、1920 tick、intact/shuffled 两臂与 7/8 方向门；人口不是主读数。不得从 FB-I3 或 FB-I4 中途人口/Action 差异 rescue 或宣称 RL；若 FB-I4 通过，下一门仍是 structure-only common-garden + acute shuffle。
 
 ## 文档与证据索引
 | 需求 | 权威位置 |

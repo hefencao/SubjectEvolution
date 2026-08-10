@@ -1,0 +1,51 @@
+{
+  "schema": "se-subject-vm-feedback-ingress-fbi4-correspondence-selection-target-v1",
+  "status": "PREREGISTERED",
+  "stage": "FB-I4",
+  "fb_i3_study_sha256": "c3de158487a4a4e358d1b5aef4061884626e80eeb9d6676d9849c517eed6a281",
+  "turnover_source_config": "studies/d1n_staged_turnover_qualification_v1/frozen/qualification/source_config.json",
+  "subject_base_config": "configs/mvp_small.json",
+  "seeds": [
+    193791241,
+    2664560,
+    1474800146,
+    1717902167,
+    1619869633,
+    704170868,
+    763649203,
+    2122242425
+  ],
+  "seed_derivation": "sha256(FB-I3 study sha | FB-I4 | selection-seed | index), first31bits",
+  "arms": [
+    "intact-feedback-correspondence",
+    "shuffled-feedback-correspondence"
+  ],
+  "branch_ticks": 1920,
+  "checkpoints": [
+    480,
+    960,
+    1440,
+    1920
+  ],
+  "shared_contract": "both arms use identical D1-N-derived world, zero-founder-feedback 8-Action symmetric scaffold, FB-I2 mutation, path bound and frozen physical cost; only shuffled arm deranges complete settled Action+Objective-Fact feedback events among holders within tick",
+  "primary_selection_readout": "living-subject active-feedback-path prevalence: intact minus shuffled",
+  "secondary_required_readout": "cumulative feedback-ingress contribution units per actual feedback-ingress activated row: intact minus shuffled",
+  "selection_gate": {
+    "all_8_sources_valid": true,
+    "minimum_sources_with_positive_final_path_prevalence_shift": 7,
+    "minimum_sources_with_positive_path_prevalence_shift_at_two_or_more_checkpoints": 7,
+    "minimum_sources_with_positive_final_contribution_rate_shift": 7,
+    "positive_shift_epsilon": 0.0,
+    "numeric_effect_size_floor_added": false
+  },
+  "not_authorized_even_if_qualified": [
+    "general reinforcement learning",
+    "general graph topology evolution",
+    "semantic reward/value",
+    "SG-11 reopening without a new gate"
+  ],
+  "next_if_qualified": "structure-only common-garden plus acute correspondence-shuffle evaluation",
+  "turnover_source_config_sha256": "8d22e5c5dab1298ace2af582c3710fc89098fc65a0dc914325de9634a6df4cff",
+  "subject_base_config_sha256": "89bba7e45ab9d33390aa5e38f795282b2fcce60ec06c7d3b157b10b606e236a0",
+  "seed_derivation_index_range": "0..7"
+}
