@@ -30,3 +30,27 @@ def test_cat_w0r_random_policy_is_context_blind_and_nonconstant() -> None:
     b = [_policy_contained("frozen-random", contest=True, seed=seed, orientation=0, episode=i) for i in range(64)]
     assert a == b
     assert 0 < sum(a) < 64
+
+
+def test_cat_w0r_formal_result_has_real_source_independence() -> None:
+    import json
+    from se.experiments.subject_vm_short_paired_study import _canonical_sha256
+
+    result = json.loads((ROOT / "studies/d1z_catalytic_custody_world_only_w0r_v1/final/cat_w0r_result.json").read_text())
+    claimed = result.pop("canonical_sha256")
+    assert claimed == _canonical_sha256(result)
+    assert result["status"] == "QUALIFIED-INDEPENDENT-WORLD-ONLY-PHYSICAL-LEVERAGE"
+    assert result["valid_independent_source_panel"] is True
+    assert all(result["independence"].values())
+    assert all(value == 8 for value in result["direction_counts"].values())
+
+
+def test_cat_w0r_assessment_hash_and_claim_boundary() -> None:
+    import json
+    from se.experiments.subject_vm_short_paired_study import _canonical_sha256
+
+    payload = json.loads((ROOT / "protocols/decisions/catalytic_custody_world_only_w0r_v1.json").read_text())
+    claimed = payload.pop("decision_sha256")
+    assert claimed == _canonical_sha256(payload)
+    assert payload["scientific_qualification"] is True
+    assert "feedback-dependent behavior" in payload["claims_not_authorized"]

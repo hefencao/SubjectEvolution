@@ -1,0 +1,35 @@
+{
+  "claims_not_authorized": [
+    "feedback-dependent behavior",
+    "reinforcement learning",
+    "evolutionary fitness advantage",
+    "random-policy turnover viability",
+    "memory/feedback identifiability",
+    "canonical Action-index shortcut exclusion"
+  ],
+  "decision_sha256": "a4e1178f11e559048740158f5ac6ea8188b46c06acc69559d9b4ee096a3eef25",
+  "direction_counts": {
+    "always_contained_matches_context_contest_protection": 8,
+    "always_exposed_uses_less_energy_than_context": 8,
+    "both_role_orientations_executed": 8,
+    "context_loses_less_contest_material_than_always_exposed": 8,
+    "context_uses_less_energy_than_always_contained": 8,
+    "random_exercises_both_modes": 8
+  },
+  "independence": {
+    "orientation0_unique_draw_fingerprints": true,
+    "orientation1_unique_draw_fingerprints": true,
+    "source_tick_ranges_disjoint": true,
+    "tick_offsets_unique": true
+  },
+  "next_boundary": "remove the context-sensitive study helper: qualify an ordinary-runtime, no-learning ecological source-health setup in which the relevant context is subject-observable, random/static policies remain viable, and no single fixed action dominates before any chronic feedback-selection preregistration",
+  "qualified_claim": "ordinary ENV-E3A/ENV-E2 world physics contains an independently sampled context-dependent tradeoff: containment reduces contested material loss while objective maintenance debit makes perpetual containment costly",
+  "raw_result_canonical_sha256": "6d58685381f09837951b4eb78b51f48028f9f2e51f6319ee73b314318403a8c7",
+  "raw_result_sha256": "58ffdfa06874f563d5a52ffc98b757dc805b1ff10d91866c924197ac3cf2f825",
+  "schema": "se-catalytic-custody-world-only-w0r-assessment-v1",
+  "scientific_qualification": true,
+  "stage": "CAT-W0R",
+  "status": "QUALIFIED-INDEPENDENT-WORLD-ONLY-PHYSICAL-LEVERAGE",
+  "target_sha256": "6a5dfe670c222369b5db2e7b4f030a533e0588e98661cdcdcdf7d0ad1b610c0a",
+  "valid_independent_source_panel": true
+}
