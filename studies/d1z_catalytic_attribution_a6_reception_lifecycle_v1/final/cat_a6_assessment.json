@@ -1,0 +1,38 @@
+{
+  "schema": "se-catalytic-attribution-a6-assessment-v1",
+  "stage": "CAT-A6",
+  "formal_result_sha256": "c9f39c83e84291a64215d39de7552844720ada325910b8aa3d0b88a76f68984b",
+  "target_sha256": "16b8d8526b74f5970efbcb7f03061f50a46002d77defebcc09d152d93137cf94",
+  "qualified": true,
+  "qualified_sources": 8,
+  "required_sources": 7,
+  "gate_counts": {
+    "enough_ordinary_materialized_events": 8,
+    "no_same_tick_reception_and_exact_next_tick_delivery": 8,
+    "low_semantic_carrier_preserved_with_internal_relation_join": 8,
+    "retention_and_expiry_are_exactly_bounded": 8,
+    "no_attempt_produces_no_reception": 8,
+    "receiver_death_clears_pending_before_delivery": 8,
+    "clone_and_checkpoint_preserve_pending_lifecycle": 8,
+    "capacity_and_multi_event_order_are_deterministic": 8,
+    "reception_sidecar_is_behavior_rng_world_neutral": 8,
+    "reception_has_no_graph_policy_credit_consumer": 8
+  },
+  "route_decision": "ADVANCE-TO-ATTRIBUTION-OWNED-RECEPTION-CANDIDATE-BINDING",
+  "interpretation": "The already-qualified A5 low-semantic carrier now has a qualified ordinary Subject-VM reception lifecycle: settle-tick events are unavailable during the creating tick, become receivable exactly at t+1, remain within fixed per-subject capacity/retention, clear on receiver death, do not inherit at birth, and round-trip through clone/full checkpoint without changing behavior, RNG, or world state. Internal event/relation identity remains join metadata only.",
+  "execution_equivalence": "The formal --max-workers 8 run completed in 9.17 s. A separate --max-workers 1 rerun completed in 27.32 s and produced an identical scientific payload after removing execution metadata; canonical scientific SHA-256 was ede023d5f30aae9023ff285176e30ef62f912fecef5be94793ce170f3f8f9d26 for both.",
+  "reception_lifecycle_qualified": true,
+  "reception_to_effect_candidate_binding_qualified": false,
+  "credit_magnitude_or_sign_qualified": false,
+  "subject_graph_ingress_qualified": false,
+  "modulation_or_live_write_authorized": false,
+  "claims_not_authorized": [
+    "a received event is already causally bound to an A2/A3 historical effect candidate",
+    "internal relation_id/event_id may be exposed as Subject-visible carrier coordinates",
+    "requester integrity damage, failure reason, evaluator ancestry, reward/value/fitness may be added to the carrier",
+    "credit magnitude or sign is qualified",
+    "Subject Graph ingress or modulation/live-write is qualified",
+    "feedback-dependent behavior or chronic selection is qualified"
+  ],
+  "next": "Preregister a non-oracle attribution-owned binding cut that combines received A5 carrier with internal A3 relation association to select the corresponding A2 effect candidate, while assigning no value/sign and writing no graph state."
+}
