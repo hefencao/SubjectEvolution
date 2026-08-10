@@ -848,6 +848,11 @@ class PolicyConfig:
     # SUBJ-OM1: inherited, value-free mediation of an already selected
     # locomotor action's direction by ENV-D local object observations.
     subject_object_movement_mediation_schema: str = "disabled"
+    # SUBJ-OA1: subject-owned actuator bridge from the already-selected
+    # canonical Action to low-semantic ENV-E3A custody transitions.  The map
+    # is a frozen actuator wiring, not a value/reward table.
+    subject_object_custody_action_schema: str = "disabled"
+    subject_object_custody_action_map: tuple[int, ...] = (0, 0, 0, 0, 0, 0, 0, 0)
 
 
 @dataclass(frozen=True)
@@ -1059,6 +1064,9 @@ def load_config(path: str | Path) -> SimulationConfig:
     # Accepted for old run files, but no longer used: action preferences are
     # inherited genome data rather than a global hand-authored group weight.
     policy_raw.pop("group_influence", None)
+    policy_raw["subject_object_custody_action_map"] = tuple(
+        int(value) for value in policy_raw.get("subject_object_custody_action_map", (0, 0, 0, 0, 0, 0, 0, 0))
+    )
     cfg = SimulationConfig(
         run=RunConfig(
             **{
@@ -2643,6 +2651,28 @@ def validate_config(cfg: SimulationConfig) -> None:
     if movement_mediation_schema != "disabled":
         if cfg.environment.environment_object_observation_schema != "partial-object-field-observation-v1":
             raise ValueError("subject-object movement mediation requires enabled ENV-D object observation")
+
+    custody_action_schema = cfg.policy.subject_object_custody_action_schema
+    custody_action_map = tuple(int(value) for value in cfg.policy.subject_object_custody_action_map)
+    if custody_action_schema not in {"disabled", "canonical-action-local-custody-transition-v1"}:
+        raise ValueError(
+            "policy.subject_object_custody_action_schema must be disabled or "
+            "canonical-action-local-custody-transition-v1"
+        )
+    if len(custody_action_map) != 8 or any(value < 0 or value > 3 for value in custody_action_map):
+        raise ValueError("subject-object custody action map must contain exactly 8 transition codes in [0,3]")
+    if custody_action_schema == "disabled":
+        if any(custody_action_map):
+            raise ValueError("disabled subject-object custody action owner requires an inert zero map")
+    else:
+        if not any(custody_action_map):
+            raise ValueError("enabled subject-object custody action owner requires at least one mapped transition")
+        if cfg.environment.environment_object_observation_schema != "partial-object-field-observation-v1":
+            raise ValueError("subject-object custody action owner requires enabled ENV-D object observation")
+        if interaction_schema != "conservative-contact-transfer-deposit-v1":
+            raise ValueError("subject-object custody action owner requires enabled ENV-E2 contact physics")
+        if custody_schema != "identity-preserving-object-custody-v1":
+            raise ValueError("subject-object custody action owner requires enabled ENV-E3 custody")
 
     if cfg.environment.environment_object_process_schema not in {
         "disabled",

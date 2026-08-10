@@ -49,6 +49,7 @@ from se.env.object_observation import EnvironmentObjectObservationSystem
 from .subject_object_interaction import SubjectObjectInteractionSystem
 from ..subjects.object_interaction_intent import SubjectObjectIntentSystem
 from ..subjects.object_movement_mediation import SubjectObjectMovementMediationSystem
+from ..subjects.object_custody_action import SubjectObjectCustodyActionSystem
 from se.evolution.progress import (
     BENEFIT_FLOW_COUNT,
     BenefitFlowKind,
@@ -172,6 +173,7 @@ class SimulationCheckpointMixin:
             "subject_object_interaction_system": self.subject_object_interaction_system.snapshot_state(),
             "subject_object_intent_system": self.subject_object_intent_system.snapshot_state(),
             "subject_object_movement_system": self.subject_object_movement_system.snapshot_state(),
+            "subject_object_custody_action_system": self.subject_object_custody_action_system.snapshot_state(),
             "spatial": {
                 "grid_x": int(self.spatial.grid_x),
                 "grid_y": int(self.spatial.grid_y),
@@ -635,6 +637,20 @@ class SimulationCheckpointMixin:
             configured_movement = SubjectObjectMovementMediationSystem.from_config(self.cfg)
             if self.subject_object_movement_system.schema != configured_movement.schema:
                 raise ValueError("checkpoint subject/object movement mediation contract drift")
+        custody_action_state = state.get("subject_object_custody_action_system")
+        if custody_action_state is None:
+            configured_custody_action = SubjectObjectCustodyActionSystem.from_config(self.cfg)
+            if configured_custody_action.enabled:
+                raise ValueError("checkpoint predates enabled subject/object custody action owner state")
+            self.subject_object_custody_action_system = configured_custody_action
+        else:
+            self.subject_object_custody_action_system = SubjectObjectCustodyActionSystem.restore_state(custody_action_state)
+            configured_custody_action = SubjectObjectCustodyActionSystem.from_config(self.cfg)
+            if (
+                self.subject_object_custody_action_system.schema != configured_custody_action.schema
+                or self.subject_object_custody_action_system.action_map != configured_custody_action.action_map
+            ):
+                raise ValueError("checkpoint subject/object custody action owner contract drift")
         if not all(
             hasattr(self.environment, name)
             for name in ("oxygen", "terrain", "wear", "signal_openness")
@@ -1220,6 +1236,7 @@ class SimulationCheckpointMixin:
         branch.subject_object_interaction_system = self.subject_object_interaction_system.clone()
         branch.subject_object_intent_system = self.subject_object_intent_system.clone()
         branch.subject_object_movement_system = self.subject_object_movement_system.clone()
+        branch.subject_object_custody_action_system = self.subject_object_custody_action_system.clone()
         branch.information = copy.deepcopy(self.information)
         branch.signal_scheduler = copy.deepcopy(self.signal_scheduler)
         branch.spatial = copy.deepcopy(self.spatial)

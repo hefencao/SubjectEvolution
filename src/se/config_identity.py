@@ -60,6 +60,14 @@ def strip_inactive_signal_target_selection(payload: dict[str, Any]) -> dict[str,
         and policy.get("subject_object_movement_mediation_schema", "disabled") == "disabled"
     ):
         policy.pop("subject_object_movement_mediation_schema", None)
+    if (
+        isinstance(policy, dict)
+        and policy.get("subject_object_custody_action_schema", "disabled") == "disabled"
+        and tuple(policy.get("subject_object_custody_action_map", (0, 0, 0, 0, 0, 0, 0, 0)))
+        == (0, 0, 0, 0, 0, 0, 0, 0)
+    ):
+        policy.pop("subject_object_custody_action_schema", None)
+        policy.pop("subject_object_custody_action_map", None)
 
 
     information = payload.get("information", {})
@@ -591,6 +599,14 @@ def strip_inactive_extensions(payload: dict[str, Any]) -> dict[str, Any]:
         and policy.get("subject_object_movement_mediation_schema", "disabled") == "disabled"
     ):
         policy.pop("subject_object_movement_mediation_schema", None)
+    if (
+        isinstance(policy, dict)
+        and policy.get("subject_object_custody_action_schema", "disabled") == "disabled"
+        and tuple(policy.get("subject_object_custody_action_map", (0, 0, 0, 0, 0, 0, 0, 0)))
+        == (0, 0, 0, 0, 0, 0, 0, 0)
+    ):
+        policy.pop("subject_object_custody_action_schema", None)
+        policy.pop("subject_object_custody_action_map", None)
 
     strip_disabled_subject_vm_section(result)
     return result

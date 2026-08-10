@@ -1,0 +1,39 @@
+{
+  "schema": "se-subject-object-custody-action-owner-decision-v1",
+  "stage": "SUBJ-OA1",
+  "status": "implemented-substrate",
+  "task": "[EVOLVE-SUBJECT] subject: bind canonical Action to custody transitions",
+  "inputs": {
+    "canonical_action": "already-selected policy Action",
+    "base_action_resolution_success": true,
+    "environment_observation": "ENV-D subject-visible object mask plus distance geometry",
+    "subject_graph_direct": false,
+    "raw_object_material": false,
+    "stable_object_id_for_selection": false,
+    "reward_or_utility": false,
+    "lineage_group_population_fitness_outcome": false
+  },
+  "actuator_contract": {
+    "action_map": "frozen 8-entry Action-to-transition wiring",
+    "transition_codes": [
+      "none",
+      "attached-exposed",
+      "attached-contained",
+      "release"
+    ],
+    "target_selector": "nearest subject-visible contact slot",
+    "object_identity_materialization": "after observable slot selection only",
+    "world_owner": "ENV-E3A settle_transition",
+    "base_action_resolution_gate": true
+  },
+  "scientific_boundary": {
+    "action_recode_permutation_auditable": true,
+    "legacy_action_semantics_confound_resolved": false,
+    "static_action_shortcut_excluded": false,
+    "context_dependent_policy_qualified": false,
+    "feedback_dependent_behavior_qualified": false,
+    "chronic_selection_preregistration_authorized": false
+  },
+  "next_boundary": "Build an independent world-only catalytic feasibility audit that compares random/context-sensitive/always-X and action-recoded mappings while explicitly controlling the base legacy-Action resolution confound before any chronic feedback-selection preregistration.",
+  "decision_sha256": "46cfdb76d1dfe43cf82be50a7a4ecb986a94c3edd0bc14845685e8c22e6182fe"
+}

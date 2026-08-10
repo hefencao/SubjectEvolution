@@ -768,6 +768,10 @@ class SimulationReportingMixin:
             manifest["subject_object_movement_mediation"] = (
                 self.subject_object_movement_system.audit_payload()
             )
+        if self.subject_object_custody_action_system.enabled:
+            manifest["subject_object_custody_action_owner"] = (
+                self.subject_object_custody_action_system.audit_payload()
+            )
         (self.output_dir / "run_manifest.json").write_text(
             json.dumps(manifest, ensure_ascii=False, indent=2), encoding="utf-8"
         )
@@ -1188,6 +1192,23 @@ class SimulationReportingMixin:
                         "action_category_resampled": False,
                     }
                     if ParametricPolicy.subject_object_movement_enabled(self.cfg)
+                    else None
+                ),
+                "subject_object_custody_action_semantics": (
+                    {
+                        "schema": self.cfg.policy.subject_object_custody_action_schema,
+                        "action_map": list(self.cfg.policy.subject_object_custody_action_map),
+                        "parameter_origin": "frozen actuator config",
+                        "canonical_action_input": True,
+                        "base_action_resolution_gate": True,
+                        "environment_observation_input": True,
+                        "subject_graph_direct_input": False,
+                        "raw_object_material_input": False,
+                        "stable_object_id_subject_visible": False,
+                        "reward_or_utility_input": False,
+                        "legacy_action_semantics_confound_resolved": False,
+                    }
+                    if self.subject_object_custody_action_system.enabled
                     else None
                 ),
                 "knowledge_preference_gene_semantics": (

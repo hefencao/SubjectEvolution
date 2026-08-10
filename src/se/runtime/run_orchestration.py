@@ -334,6 +334,10 @@ class SimulationRunOrchestrationMixin:
                 self.subject_object_movement_system.audit_payload()
                 if self.subject_object_movement_system.enabled else None
             ),
+            "subject_object_custody_action_owner": (
+                self.subject_object_custody_action_system.audit_payload()
+                if self.subject_object_custody_action_system.enabled else None
+            ),
             "knowledge": self.knowledge.summary(),
         }
         (self.output_dir / "scientific_validity.json").write_text(json.dumps(self.scientific_validity(), ensure_ascii=False, indent=2), encoding="utf-8")

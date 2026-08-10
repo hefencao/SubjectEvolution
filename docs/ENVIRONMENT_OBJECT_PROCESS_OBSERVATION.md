@@ -1,6 +1,6 @@
 # 多元环境对象、过程与观测边界
 
-版本：ENV-A～F、ENV-E2 interaction seam、SUBJ-OI1 endogenous intent owner 与 SUBJ-OM1 observation-bearing movement mediation 已实现
+版本：ENV-A～F、ENV-E2/ENV-E3A interaction/custody settlement、SUBJ-OI1/OM1/OA1 ordinary subject owners 已实现
 
 ## 1. 目的
 
@@ -390,6 +390,12 @@ endogenous owner settlement 由 ENV-E2 resolver 正常结算，不自动破坏 s
 正/负 sign 不携带世界价值语义；stable object ID、raw object material、reward/utility、lineage/group/population/outcome 与 Subject Graph 都不是 mediator 输入。object ID 只保留 observer/runtime provenance。owner disabled 时旧 SUBJ-OI1 的 759-gene width 与冻结 config identity 精确保持；checkpoint/clone 保存 mediator accounting，启用后缺 state hard-fail。
 
 代表自然 `54002×24` smoke 中 768 个 subject rows 有 41 个 visible+locomotor rows，41/41 实际发生 mediation，其中 19 正、22 负，但 SUBJ-OI1 intent 仍为 768/768 `NONE`。这个结果只证明新 substrate 在普通运行中真实被使用，不说明 contact acquisition 失败或成功，也不据此后验移动对象/换 seed。独立强制 inherited-genotype 机制测试保持 action 为 `MOVE_RESOURCE`，单 tick 将对象距离从 `5.0` 降至 `4.773412704467773`，只证明方向介入链可达。
+
+### SUBJ-OA1 — Canonical-Action Custody Actuator Owner — DONE-SUBSTRATE
+
+SUBJ-OA1 不新建 reward/action，也不重采样 canonical Action。配置冻结一个 8-entry `Action -> custody transition` actuator map；普通 runtime 只在对应 canonical Action 的原 resolution success 后，读取 ENV-D 的 `object_mask + relative_distance/effective_radius`，选择最近的 contact-visible slot，再把该 slot 的 observer-only stable object ID 交给 ENV-E3A 结算。stable ID 不参与选择，raw object material/custody identity、Subject Graph、reward/utility、lineage/group/population/fitness/outcome 均不是 owner 输入。
+
+这个 resolution gate 是为了保持“resolved intent 才能产生普通 world mutation”的既有执行合同，但也暴露一个必须保留的科学限制：canonical Action 的旧物理语义可能改变某个 action 是否能进入 custody actuator。因此 action-map permutation 机制测试只证明 recoding seam 可审计，**不能**证明 static-action shortcut 或 legacy-action confound 已排除。下一步必须在独立 world-only feasibility 中显式比较 random/context-sensitive/always-X/action-frequency 与 action-recoded 条件；在此之前不得预注册 chronic feedback selection，也不得声称 object-use learning 或 feedback-dependent policy 已出现。
 
 当前只资格化 **encoded object observation 可内生改变既有 locomotor direction 的 substrate**。不资格化 observation-conditioned action activation、autonomous contact acquisition、object-use learning、planning、ecological effectiveness、fitness/selection，也不声称 Subject Graph 已介入。下一主体建设点应是 observation-conditioned locomotion/action activation；物理传播域与 Subject Graph port 的映射仍不在本阶段定义。
 

@@ -148,6 +148,7 @@ from .observation import RuntimeObservationMixin
 from .subject_object_interaction_runtime import SubjectObjectInteractionMixin
 from .subject_object_intent_runtime import SubjectObjectIntentMixin
 from .subject_object_movement_runtime import SubjectObjectMovementMixin
+from .subject_object_custody_action_runtime import SubjectObjectCustodyActionMixin
 from .subject_object_interaction import SubjectObjectInteractionSystem
 from .share_settlement import commit_shares, finalize_share_capacity
 from .embodied import apply_material_repair, movement_cost_with_power
@@ -177,7 +178,7 @@ from .functional_execution import (
     initialize_functional_runtime_state,
     record_physiology_capacity_development_cost,
 )
-class Simulation(SubjectObjectMovementMixin, SubjectObjectIntentMixin, SubjectObjectInteractionMixin, RuntimeObservationMixin, SimulationRunOrchestrationMixin, SimulationCheckpointMixin, SimulationExperimentMixin, SimulationReportingMixin):
+class Simulation(SubjectObjectCustodyActionMixin, SubjectObjectMovementMixin, SubjectObjectIntentMixin, SubjectObjectInteractionMixin, RuntimeObservationMixin, SimulationRunOrchestrationMixin, SimulationCheckpointMixin, SimulationExperimentMixin, SimulationReportingMixin):
     def __init__(
         self,
         cfg: SimulationConfig,
@@ -228,6 +229,7 @@ class Simulation(SubjectObjectMovementMixin, SubjectObjectIntentMixin, SubjectOb
         self.subject_object_interaction_system = SubjectObjectInteractionSystem.from_config(cfg)
         self._initialize_subject_object_intent_owner()
         self._initialize_subject_object_movement_mediation()
+        self._initialize_subject_object_custody_action_owner()
         self.information = InformationSystem(cfg)
         # dense zero-column performance shortcut.
         self.signal_scheduler = SignalEmissionScheduler(
@@ -1433,6 +1435,14 @@ class Simulation(SubjectObjectMovementMixin, SubjectObjectIntentMixin, SubjectOb
                 ),
                 np.clip(ent.fertility[active] / 0.5, 0.0, 1.0),
             ).astype(np.float32, copy=False)
+        # SUBJ-OA1 is an ordinary subject-owned actuator side effect of an
+        # already-resolved canonical Action.  It settles after the objective
+        # pre-action snapshot so energy/integrity consequences are visible to
+        # the current Action's feedback event, but before movement so attached
+        # objects follow the same-tick carrier world commit.
+        self._settle_subject_object_custody_actions(
+            info=info, decision=decision, resolutions=resolutions
+        )
         # ----- World commit phase: only resolved intents may mutate state. -----
         movable_actions = np.isin(intents.action, [Action.MOVE_RESOURCE, Action.MOVE_SOCIAL, Action.FLEE])
         movable_rows = np.flatnonzero(movable_actions & resolutions.success)
