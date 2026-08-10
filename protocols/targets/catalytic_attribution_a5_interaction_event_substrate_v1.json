@@ -1,0 +1,68 @@
+{
+  "schema": "se-catalytic-attribution-a5-interaction-event-substrate-target-v1",
+  "stage": "CAT-A5",
+  "status": "PREREGISTERED-LOW-SEMANTIC-INTERACTION-EVENT-SUBSTRATE-AUDIT",
+  "parent_a4_result_sha256": "efb1e45fbb0d1665a5125ab080c78c2d910fa8c851a16a9e2cbaf3adccd3fa20",
+  "parent_a4_commit_sha": "ef7d6c66a92dcf64726f20590a4e974baff36c94",
+  "interaction_event_substrate_commit_sha": "5666225ef56736c7632ec567462997da43336b98",
+  "development_seeds_excluded": [
+    5991,
+    5992
+  ],
+  "development_tick_offsets_excluded": [
+    9905991,
+    9905992
+  ],
+  "seeds": [
+    1692314594,
+    409499826,
+    1308282499,
+    1678424018,
+    1320134743,
+    208627375,
+    1344662214,
+    2139729150
+  ],
+  "tick_offsets": [
+    1931950,
+    3792086,
+    8378549,
+    5402396,
+    6810580,
+    3599379,
+    7688139,
+    5794731
+  ],
+  "parameters": {
+    "episodes": 12,
+    "required_sources": 7,
+    "minimum_supported_events": 6,
+    "material_amount": 1.0,
+    "transfer_amount_logit_bias": -4.0,
+    "capacity_per_subject": 4,
+    "max_age_ticks": 2
+  },
+  "carrier_coordinates": [
+    "interaction-presence",
+    "realized-material-displacement-magnitude"
+  ],
+  "relation_id_subject_visible": false,
+  "event_id_subject_visible": false,
+  "conditioning_event_identity_carrier": false,
+  "requester_integrity_damage_carrier": false,
+  "failure_reason_carrier": false,
+  "requester_identity_carrier": false,
+  "canonical_action_identity_carrier": false,
+  "reward_value_fitness_carrier": false,
+  "subject_graph_consumer": false,
+  "policy_consumer": false,
+  "live_write_authorized": false,
+  "development_disclosure": [
+    "Development seed 5991 at excluded tick offset 9905991: support contained/exposed/no-source = 11/12/11; all 11 mechanism gates passed.",
+    "Development seed 5992 at excluded tick offset 9905992: support contained/exposed/no-source = 11/12/12; all 11 mechanism gates passed.",
+    "Contained contested loss and exposed NO_SOURCE_MATERIAL intentionally both materialize [1,0]; this ambiguity is required so the carrier does not encode failure reason, correctness, or reward. Exposed realized transfer is [1,positive displacement].",
+    "The materializer is not scheduled into Subject VM and has no graph, policy, modulation, credit-sign, or live-write consumer."
+  ],
+  "formal_interpretation_boundary": "Passing qualifies only carrier-side low-semantic event materialization and internal relation join metadata. It does not qualify Subject-VM reception/retention, credit sign or magnitude, evaluator ancestry exposure, graph modulation, live-write, feedback learning, or chronic selection.",
+  "next_if_qualified": "Add and independently qualify a bounded pending/reception lifecycle so ordinary involved subjects receive only the low-semantic carrier at the intended tick while relation/event identities remain internal; then test attribution-owned consequence association before any modulation."
+}
