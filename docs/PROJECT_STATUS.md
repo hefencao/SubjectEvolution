@@ -66,7 +66,7 @@ SubjectEvolution
 │   ├── [DONE-SUBSTRATE] FB-I1～I3：one-step actual-Action+21D Objective-Fact ingress、bounded feedback mutation/cost 与 D1-N 真实 turnover 已资格；固定 8-Action scaffold 仅为 reachability，不代表通用 topology evolution
 │   ├── [DONE-NOT-QUALIFIED] FB-I4：8/8 source 有效，但 whole-event holder shuffle 的 final/repeated path 门仅 3/8、4/8，final contribution-rate 3/8；只否定 self-holder complete-event 一致优势
 │   ├── [DONE-NOT-QUALIFIED-FROZEN] FB-I5：consequence-only control 8/8 source 有效，但 final fact-path prevalence 仅 3/8、repeated 4/8、final fact-gate mass 3/8；正式证据已冻结，不授权 FB-I6 指标/阈值追逐，路线恢复转向 SG-06 relation/topology capacity
-│   ├── [DONE-SUBSTRATE] SG-06A bounded graph birth evolution：generic node expression/operator/phase/input/output 与 ordinary edge expression/routing/parameter 可由 stable identity 有界 birth mutation；专用 ingress owner 不变，节点/边承担 content-independent maintenance debit；controlled clean-graph source-health 待资格
+│   ├── [ACTIVE-PREREGISTERED] SG-06A bounded graph birth evolution：generic node/edge birth mutation、neutralization、结构上界与 content-independent maintenance debit 已实现；3-seed clean-graph、16-lineage×4 replacement、selection-off source-health 已在结果前冻结
 │   ├── [DONE-PREREQUISITE] COMM-C1～C3：neutral receiver seam、legacy adapter、role-neutral Subject Graph sender projection与content-independent cost
 │   ├── [DONE] COMM-C4/C4b：generic shuffle未资格；balanced-opposite版完整因果通信链资格
 │   ├── [DONE-REPLICATED] COMM-C5/C5R固定instrument生态桥；原panel support最低12，独立`15201～15206` support最低11，72/72均有效

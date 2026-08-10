@@ -1,0 +1,32 @@
+schema = "se-study-workflow-v1"
+study_id = "d1z_subject_vm_topology_evolution_sg06a_source_health_v1"
+title = "SG-06A controlled clean-graph topology source health"
+validation_profile = "full"
+
+[parameters.target]
+type = "path"
+default = "protocols/targets/subject_vm_topology_evolution_sg06a_source_health_v1.json"
+
+[parameters.analysis_root]
+type = "path"
+default = "analyses/d1z_subject_vm_topology_evolution_sg06a_source_health_v1/final"
+
+[parameters.output]
+type = "result-path"
+default = "subject_vm_topology_evolution_sg06a_source_health_results.zip"
+
+[steps.verify-target]
+description = "Verify clean founder graph, fixed replacement panel, no-selection contract, mutation bounds and cost gate."
+command = ["python", "-m", "se.experiments.subject_vm_topology_evolution_sg06a_source_health", "verify-target", "--target", "{target}"]
+
+[steps.run-formal]
+description = "Run three frozen clean-graph controlled replacement sources without fitness selection."
+command = ["python", "-m", "se.experiments.subject_vm_topology_evolution_sg06a_source_health", "run", "--target", "{target}", "--output-root", "{analysis_root}", "--overwrite"]
+
+[steps.status]
+description = "Report complete/qualified without treating qualified=false as execution failure."
+command = ["python", "-m", "se.experiments.subject_vm_topology_evolution_sg06a_source_health", "status", "--target", "{target}", "--output-root", "{analysis_root}"]
+
+[steps.pack-results]
+description = "Package target, three canonical seed records, report and manifest."
+command = ["python", "-m", "se.experiments.subject_vm_topology_evolution_sg06a_source_health", "pack-results", "--target", "{target}", "--output-root", "{analysis_root}", "--output", "{output}"]
