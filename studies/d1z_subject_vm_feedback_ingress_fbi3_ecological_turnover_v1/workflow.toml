@@ -1,13 +1,32 @@
 schema = "se-study-workflow-v1"
 study_id = "d1z_subject_vm_feedback_ingress_fbi3_ecological_turnover_v1"
-validation_profile = "INTEGRATION"
+title = "FB-I3 Subject VM feedback-ingress ecological turnover/source-health"
+validation_profile = "integration"
 
-[inputs]
-turnover_config = "studies/d1n_staged_turnover_qualification_v1/frozen/qualification/source_config.json"
-subject_base_config = "configs/mvp_small.json"
-health_contract = "studies/d1n_staged_turnover_qualification_v1/protocol/source_health.json"
+[parameters.target]
+type = "path"
+default = "protocols/targets/subject_vm_feedback_ingress_fbi3_ecological_turnover_v1.json"
 
-[formal]
-seeds = [13801, 13802, 13803]
-source_ticks = 1
-branch_ticks = 480
+[parameters.analysis_root]
+type = "path"
+default = "analyses/d1z_subject_vm_feedback_ingress_fbi3_ecological_turnover_v1/final"
+
+[parameters.output]
+type = "result-path"
+default = "subject_vm_feedback_ingress_fbi3_ecological_turnover_results.zip"
+
+[steps.verify-target]
+description = "Verify frozen D1-N/T18/C8 dependencies and FB-I3 target identity before any formal run."
+command = ["python", "-m", "se.experiments.subject_vm_feedback_ingress_fbi3_ecological_turnover", "verify-target", "--target", "{target}"]
+
+[steps.run-formal]
+description = "Run the frozen three-seed, two-arm 480-tick ecological source-health panel."
+command = ["python", "-m", "se.experiments.subject_vm_feedback_ingress_fbi3_ecological_turnover", "run", "--target", "{target}", "--output-root", "{analysis_root}", "--overwrite"]
+
+[steps.status]
+description = "Report whether the canonical study report is complete; qualified=false remains a valid formal result."
+command = ["python", "-m", "se.experiments.subject_vm_feedback_ingress_fbi3_ecological_turnover", "status", "--target", "{target}", "--output-root", "{analysis_root}"]
+
+[steps.pack-results]
+description = "Package target, three seed records and study report without large checkpoints."
+command = ["python", "-m", "se.experiments.subject_vm_feedback_ingress_fbi3_ecological_turnover", "pack-results", "--target", "{target}", "--output-root", "{analysis_root}", "--output", "{output}"]

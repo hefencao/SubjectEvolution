@@ -22,3 +22,7 @@ clean Subject VM 没有通用 node/edge/output birth mutation owner；FB-I2 只�
 ## 解释边界
 
 通过只授权 FB-I3 ecological source-health。不得根据 arm 间人口、Action 或 genotype 差异宣称 selection。下一步若通过，只允许预注册一个**固定 scaffold 上的 bounded intact-feedback vs correspondence-shuffle selection panel**；通用 graph topology evolution 仍是独立 prerequisite。
+
+## 正式执行
+
+正式 panel 在当前交付环境中属于长程任务；权威用户本地命令见 `LOCAL_RUN_COMMANDS.md`。formal runner 只改变执行进程边界，不改变任何冻结 scientific parameter。

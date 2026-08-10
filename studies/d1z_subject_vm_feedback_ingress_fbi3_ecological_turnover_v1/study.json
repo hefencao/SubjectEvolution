@@ -2,6 +2,6 @@
   "schema": "se-study-definition-v1",
   "study_id": "d1z_subject_vm_feedback_ingress_fbi3_ecological_turnover_v1",
   "target": "protocols/targets/subject_vm_feedback_ingress_fbi3_ecological_turnover_v1.json",
-  "runner": "python -m se.experiments.subject_vm_feedback_ingress_fbi3_ecological_turnover",
+  "runner": "python -m se.experiments.subject_vm_feedback_ingress_fbi3_ecological_turnover run",
   "validation_profile": "INTEGRATION"
 }

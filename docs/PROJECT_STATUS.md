@@ -201,7 +201,7 @@ SG-03 已建立非标量三态 evidence contract。首轮离线审计为 `UNRESO
 
 ## 下一实现边界
 
-当前优先执行 FB-I3 真实生态 turnover/source-health：3 个冻结独立 seed × accounting-only/physical-cost 两臂，480 tick，沿用 D1-N source-health contract。shared source 的 8-Action 对称 readout scaffold 初始 feedback path=0，source step 必须与 Subject VM disabled control 在 world/action/birth/death 上 exact；branch 后仅 FB-I2 port/gate mutation 可创建 feedback→Action path。通过只授权固定 scaffold 上的 ecological evolvable/cost substrate；不得从人口、Action、path/genotype 频率差异宣称 selection，也不得称为通用 feedback network evolution。
+FB-I3 已完成结果前 preregistration 与 runner/source-neutrality 检查，正式 3 seed × 2 arm × 480-tick panel 因当前容器耗时明确交由用户本地执行；权威命令见 study `LOCAL_RUN_COMMANDS.md`。shared source 的 8-Action 对称 readout scaffold 初始 feedback path=0，branch 后仅 FB-I2 port/gate mutation 可创建 feedback→Action path。不得缩短 horizon 或按中途 trajectory rescue；`qualified=false` 必须原样冻结。通过也只授权固定 scaffold 上的 ecological evolvable/cost substrate，不授权 selection/RL 或通用 graph evolution。
 
 ## 文档与证据索引
 | 需求 | 权威位置 |

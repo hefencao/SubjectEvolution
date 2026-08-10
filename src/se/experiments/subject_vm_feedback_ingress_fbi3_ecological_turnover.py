@@ -18,8 +18,10 @@ fitness, reinforcement-learning, or general graph-topology claim is authorized.
 from __future__ import annotations
 
 import argparse
+from concurrent.futures import ProcessPoolExecutor
 from dataclasses import asdict, dataclass, replace
 import json
+import zipfile
 from pathlib import Path
 from typing import Any
 
@@ -385,6 +387,22 @@ def _prepare_source(base: Any, *, seed: int, output: Path, p: Parameters) -> dic
     }
 
 
+def _prepare_source_task(merged_path: str, seed: int, output: str, p: Parameters) -> dict[str, Any]:
+    base = load_config(Path(merged_path))
+    base = replace(base, subject_vm=_subject_vm_config(p, evolution=False, physical=False))
+    return _prepare_source(base, seed=int(seed), output=Path(output), p=p)
+
+
+def _run_arm_task(checkpoint: str, arm: str, output: str, p: Parameters, health_contract: str) -> dict[str, Any]:
+    return _run_arm(
+        Path(checkpoint),
+        arm=arm,
+        output=Path(output),
+        p=p,
+        health_contract_path=Path(health_contract),
+    )
+
+
 def run_study(
     turnover_config: str | Path,
     subject_base_config: str | Path,
@@ -403,22 +421,43 @@ def run_study(
     contract = load_contract(health_path)
     if contract_sha256(contract) != D1N_CONTRACT_SHA256:
         raise ValueError("FB-I3 frozen D1-N source-health contract changed")
-    base = _base_config(turnover, subject_base, root / "merged_source_config.json", parameters)
+    merged_path = root / "merged_source_config.json"
+    _base_config(turnover, subject_base, merged_path, parameters)
+
+    with ProcessPoolExecutor(max_workers=len(parameters.seeds)) as executor:
+        source_futures = {
+            int(seed): executor.submit(
+                _prepare_source_task,
+                str(merged_path),
+                int(seed),
+                str(root / f"seed_{seed}"),
+                parameters,
+            )
+            for seed in parameters.seeds
+        }
+        sources = {seed: future.result() for seed, future in source_futures.items()}
+
+    arm_futures: dict[tuple[int, str], Any] = {}
+    with ProcessPoolExecutor(max_workers=len(parameters.seeds) * len(ARMS)) as executor:
+        for seed in parameters.seeds:
+            source = sources[int(seed)]
+            seed_root = root / f"seed_{seed}"
+            for arm in ARMS:
+                arm_futures[(int(seed), arm)] = executor.submit(
+                    _run_arm_task,
+                    source["checkpoint"],
+                    arm,
+                    str(seed_root / arm),
+                    parameters,
+                    str(health_path),
+                )
+        arm_results = {key: future.result() for key, future in arm_futures.items()}
 
     records: list[dict[str, Any]] = []
     for seed in parameters.seeds:
         seed_root = root / f"seed_{seed}"
-        source = _prepare_source(base, seed=int(seed), output=seed_root, p=parameters)
-        arms = {
-            arm: _run_arm(
-                Path(source["checkpoint"]),
-                arm=arm,
-                output=seed_root / arm,
-                p=parameters,
-                health_contract_path=health_path,
-            )
-            for arm in ARMS
-        }
+        source = sources[int(seed)]
+        arms = {arm: arm_results[(int(seed), arm)] for arm in ARMS}
         record: dict[str, Any] = {
             "schema": RECORD_SCHEMA,
             "project_version": __version__,
@@ -453,6 +492,7 @@ def run_study(
         "qualified_seed_count": int(qualified_seeds),
         "qualified": bool(qualified_seeds == len(parameters.seeds)),
         "shared_source_checkpoint_per_seed": True,
+        "parallelization": "source-per-seed-plus-seed-arm-processes-v1",
         "real_simulation_birth_death_turnover": True,
         "role_free_balanced_readout_scaffold": True,
         "founder_feedback_mapping_absent": True,
@@ -467,22 +507,114 @@ def run_study(
     return report
 
 
+def verify_target(path: str | Path) -> dict[str, Any]:
+    target_path = Path(path).expanduser().resolve()
+    payload = json.loads(target_path.read_text(encoding="utf-8"))
+    expected = Parameters()
+    expected.validate()
+    checks = {
+        "schema": payload.get("schema") == "se-subject-vm-feedback-ingress-fbi3-ecological-turnover-target-v1",
+        "status": payload.get("status") == "PREREGISTERED",
+        "seeds": tuple(payload.get("seeds", ())) == expected.seeds,
+        "arms": tuple(payload.get("arms", ())) == ARMS,
+        "turnover_sha": _sha256_file(Path(payload["turnover_source_config"])) == payload.get("turnover_source_config_sha256"),
+        "subject_base_sha": _sha256_file(Path(payload["subject_base_config"])) == payload.get("subject_base_config_sha256"),
+        "health_file_sha": _sha256_file(Path(payload["source_health_contract"])) == payload.get("source_health_contract_file_sha256"),
+        "health_canonical_sha": contract_sha256(load_contract(Path(payload["source_health_contract"]))) == D1N_CONTRACT_SHA256 == payload.get("source_health_contract_canonical_sha256"),
+        "safe_scale_sha": _sha256_file(Path(payload["safe_scale_evidence"])) == payload.get("safe_scale_evidence_sha256"),
+        "standing_variation_sha": _sha256_file(Path(payload["standing_variation_precedent"])) == payload.get("standing_variation_precedent_sha256"),
+    }
+    result = {
+        "schema": "se-subject-vm-feedback-ingress-fbi3-target-verification-v1",
+        "target": target_path.as_posix(),
+        "checks": checks,
+        "passed": bool(all(checks.values())),
+    }
+    return result
+
+
+def pack_results(target: str | Path, output_root: str | Path, output: str | Path) -> Path:
+    target_path = Path(target).expanduser().resolve()
+    root = Path(output_root).expanduser().resolve()
+    report_path = root / "study_report.json"
+    if not report_path.exists():
+        raise FileNotFoundError("FB-I3 study_report.json is missing; formal run is incomplete")
+    report = json.loads(report_path.read_text(encoding="utf-8"))
+    files: list[tuple[Path, str]] = [(target_path, target_path.name), (report_path, "study_report.json")]
+    for record in report.get("seed_records", []):
+        seed = int(record["seed"])
+        record_path = root / f"seed_{seed}" / "seed_record.json"
+        if not record_path.exists():
+            raise FileNotFoundError(f"missing seed record: {record_path}")
+        files.append((record_path, f"seed_{seed}/seed_record.json"))
+    manifest = {
+        "schema": "se-subject-vm-feedback-ingress-fbi3-result-bundle-v1",
+        "target_sha256": _sha256_file(target_path),
+        "study_sha256": report.get("study_sha256"),
+        "qualified": report.get("qualified"),
+        "files": {arc: _sha256_file(path) for path, arc in files},
+    }
+    output_path = Path(output).expanduser().resolve()
+    output_path.parent.mkdir(parents=True, exist_ok=True)
+    with zipfile.ZipFile(output_path, "w", compression=zipfile.ZIP_DEFLATED) as archive:
+        for path, arc in files:
+            archive.write(path, arcname=arc)
+        archive.writestr("RESULT_BUNDLE_MANIFEST.json", json.dumps(manifest, ensure_ascii=False, indent=2) + "\n")
+    return output_path
+
+
 def main() -> None:
     parser = argparse.ArgumentParser()
-    parser.add_argument("--turnover-config", required=True)
-    parser.add_argument("--subject-base-config", required=True)
-    parser.add_argument("--health-contract", required=True)
-    parser.add_argument("--output", required=True)
-    parser.add_argument("--overwrite", action="store_true")
+    sub = parser.add_subparsers(dest="command", required=True)
+
+    verify = sub.add_parser("verify-target")
+    verify.add_argument("--target", required=True)
+
+    run = sub.add_parser("run")
+    run.add_argument("--target", required=True)
+    run.add_argument("--output-root", required=True)
+    run.add_argument("--overwrite", action="store_true")
+
+    status = sub.add_parser("status")
+    status.add_argument("--target", required=True)
+    status.add_argument("--output-root", required=True)
+
+    pack = sub.add_parser("pack-results")
+    pack.add_argument("--target", required=True)
+    pack.add_argument("--output-root", required=True)
+    pack.add_argument("--output", required=True)
+
     args = parser.parse_args()
-    report = run_study(
-        args.turnover_config,
-        args.subject_base_config,
-        args.health_contract,
-        output_dir=args.output,
-        overwrite=args.overwrite,
-    )
-    print(json.dumps({"study_sha256": report["study_sha256"], "qualified": report["qualified"]}, ensure_ascii=False))
+    if args.command == "verify-target":
+        result = verify_target(args.target)
+        print(json.dumps(result, ensure_ascii=False, sort_keys=True))
+        raise SystemExit(0 if result["passed"] else 2)
+    target = json.loads(Path(args.target).read_text(encoding="utf-8"))
+    if args.command == "run":
+        verification = verify_target(args.target)
+        if not verification["passed"]:
+            raise SystemExit("FB-I3 target verification failed")
+        report = run_study(
+            target["turnover_source_config"],
+            target["subject_base_config"],
+            target["source_health_contract"],
+            output_dir=args.output_root,
+            overwrite=args.overwrite,
+        )
+        print(json.dumps({"study_sha256": report["study_sha256"], "qualified": report["qualified"]}, ensure_ascii=False))
+        return
+    if args.command == "status":
+        root = Path(args.output_root).expanduser().resolve()
+        report_path = root / "study_report.json"
+        if not report_path.exists():
+            found = sorted(path.parent.name for path in root.glob("seed_*/seed_record.json"))
+            print(json.dumps({"complete": False, "study_report": False, "seed_records": found}, ensure_ascii=False))
+            return
+        report = json.loads(report_path.read_text(encoding="utf-8"))
+        print(json.dumps({"complete": True, "study_sha256": report.get("study_sha256"), "qualified": report.get("qualified"), "qualified_seed_count": report.get("qualified_seed_count")}, ensure_ascii=False))
+        return
+    output = pack_results(args.target, args.output_root, args.output)
+    print(output)
 
 
 if __name__ == "__main__":
