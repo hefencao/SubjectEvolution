@@ -1,0 +1,63 @@
+{
+  "birth_inherits_pending_events": false,
+  "credit_or_modulation_consumer": false,
+  "death_clears_pending_events": true,
+  "development_disclosure": [
+    "Development seed 6991: 10/10 mechanism gates passed; formal seed/tick space excludes this run.",
+    "Development seed 6992: 10/10 mechanism gates passed; formal seed/tick space excludes this run.",
+    "Reception is next-tick only: an event settled at t cannot alter the policy/graph execution that created it.",
+    "relation_id/event_id remain internal lifecycle/join metadata; Subject-visible payload remains A5 two-coordinate carrier only.",
+    "Passing does not qualify graph ingress, credit sign/magnitude, modulation, live-write, feedback learning, or chronic selection."
+  ],
+  "development_seeds_excluded": [
+    6991,
+    6992
+  ],
+  "development_tick_offsets_excluded": [
+    9906991,
+    9906992
+  ],
+  "event_id_subject_visible": false,
+  "formal_interpretation_boundary": "Passing qualifies only ordinary bounded next-tick reception/retention lifecycle for the already-qualified A5 low-semantic event. It does not qualify attribution credit value/sign, graph ingress, modulation/live-write, feedback learning, or chronic selection.",
+  "next_if_qualified": "Preregister an attribution-owned reception-to-effect-candidate binding cut that consumes only A5 carrier plus internal A3 relation association, still without assigning value/sign or writing graph parameters.",
+  "parameters": {
+    "capacity_per_subject": 4,
+    "episodes": 10,
+    "material_amount": 1.0,
+    "minimum_supported_events": 6,
+    "required_sources": 7,
+    "retention_ticks": 2,
+    "transfer_amount_logit_bias": -4.0
+  },
+  "parent_a5_commit_sha": "bf1d1856e29efcf25ed087dc81629fd464a47a5e",
+  "parent_a5_result_sha256": "f6836584b5bec0755a6579b1ce788aeedba95f68c26eb762558562bc484d9a7c",
+  "policy_consumer": false,
+  "reception_substrate_commit_sha": "d6b9d960fbc24907b203c9d0fa52c6774c8d12ff",
+  "reception_tick_rule": "interaction_tick + 1",
+  "relation_id_subject_visible": false,
+  "schema": "se-catalytic-attribution-a6-reception-lifecycle-target-v1",
+  "seeds": [
+    1262073772,
+    1190107326,
+    651216797,
+    1096168997,
+    1018118288,
+    1959941065,
+    1546798718,
+    2145029765
+  ],
+  "stage": "CAT-A6",
+  "status": "PREREGISTERED-BOUNDED-INTERACTION-EVENT-RECEPTION-LIFECYCLE",
+  "subject_graph_consumer": false,
+  "subject_visible_carrier_width": 2,
+  "tick_offsets": [
+    6729217,
+    3677971,
+    2423969,
+    1130873,
+    3380767,
+    5724301,
+    6255465,
+    2688256
+  ]
+}
