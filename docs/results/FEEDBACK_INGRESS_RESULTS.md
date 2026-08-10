@@ -11,3 +11,11 @@
 该结果不授权 fitness selection、reinforcement learning、通用 Subject Graph topology evolution，也不得从 accounting-only/physical-cost 的人口、Action 或 structure 差异事后挑指标。下一门仅允许结果前预注册的 intact self-correspondence vs exact correspondence-shuffle selection panel。
 
 机器决定：`protocols/decisions/subject_vm_feedback_ingress_fbi3_ecological_turnover_v1.json`。
+## FB-I4 complete-event holder correspondence selection
+
+正式 8-source×2-arm×1920-tick 结果全部有效，但预注册方向门未通过：final active-feedback-path prevalence 正向仅 `3/8`，至少两个 checkpoint 正向仅 `4/8`，final `feedback_ingress_contribution_units / activated_rows` 正向仅 `3/8`，低于冻结的 `7/8`。因此不授权 feedback selection 或 reinforcement learning。
+
+路线恢复审查进一步收窄该负结果的含义。FB-I4 的 intervention 将完整 `actual Action + Objective-Fact` event 在 holder 间整体搬运，保留了 event 内部 action→consequence 配对；它实际检验的是“self-holder complete event”相对 donor complete event 的选择，而不是 action→consequence correspondence 本身。并且注册的 contribution units 每个 active feedback port/activation 计 1，不是 `gate×value` 效应大小，因此与 path prevalence 不是独立功能证据。
+
+机器决定：`protocols/decisions/subject_vm_feedback_ingress_fbi4_correspondence_selection_v1.json`。后续不得通过改 FB-I4 threshold、seed 或 horizon rescue；新协议只能基于独立机制理由切断 consequence correspondence。
+

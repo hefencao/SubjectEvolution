@@ -1,0 +1,79 @@
+{
+  "schema": "se-subject-vm-feedback-ingress-fbi4-holder-event-selection-decision-v1",
+  "status": "DONE-NOT-QUALIFIED-HOLDER-EVENT-SHUFFLE",
+  "project_version": "0.193.0",
+  "task_title": "[MAIN-EXP] subject-vm: freeze FB-I4 holder-event selection result",
+  "target_sha256": "c65529f9589384e3fc8415617e549097f9c754a75394fc663f3c3fa93fd68d36",
+  "study_sha256": "a8a04d98d1413a11c420d8c9aa84517f300e9f76bebef6cab5696746c7e461e2",
+  "result_bundle_file_sha256": "be498456885a40da80df2154068a2fe91221337d3741fc8f596cea3a82739c8d",
+  "valid_seed_count": 8,
+  "required_seed_count": 8,
+  "final_positive_seed_count": 3,
+  "required_final_positive_seed_count": 7,
+  "repeated_positive_seed_count": 4,
+  "required_repeated_positive_seed_count": 7,
+  "final_contribution_positive_seed_count": 3,
+  "required_final_contribution_positive_seed_count": 7,
+  "qualified": false,
+  "selection_claim_authorized": false,
+  "reinforcement_learning_claim_authorized": false,
+  "seed_summary": [
+    {
+      "seed": 193791241,
+      "final_path_shift": -0.03369140625,
+      "positive_checkpoint_count": 0,
+      "final_contribution_rate_shift": -0.022826639189943987
+    },
+    {
+      "seed": 2664560,
+      "final_path_shift": 0.013671875,
+      "positive_checkpoint_count": 3,
+      "final_contribution_rate_shift": 0.0450323501585328
+    },
+    {
+      "seed": 1474800146,
+      "final_path_shift": -0.07275390625,
+      "positive_checkpoint_count": 0,
+      "final_contribution_rate_shift": -0.10324014115252322
+    },
+    {
+      "seed": 1717902167,
+      "final_path_shift": -0.0260568533982658,
+      "positive_checkpoint_count": 0,
+      "final_contribution_rate_shift": -0.10579253451900439
+    },
+    {
+      "seed": 1619869633,
+      "final_path_shift": -0.022651463816347084,
+      "positive_checkpoint_count": 1,
+      "final_contribution_rate_shift": -0.019654174201785835
+    },
+    {
+      "seed": 704170868,
+      "final_path_shift": 0.035661944308744475,
+      "positive_checkpoint_count": 4,
+      "final_contribution_rate_shift": 0.032856366374895085
+    },
+    {
+      "seed": 763649203,
+      "final_path_shift": -0.020830073354298984,
+      "positive_checkpoint_count": 2,
+      "final_contribution_rate_shift": -0.005927597495846149
+    },
+    {
+      "seed": 2122242425,
+      "final_path_shift": 0.021175159891140827,
+      "positive_checkpoint_count": 4,
+      "final_contribution_rate_shift": 0.031487099092377346
+    }
+  ],
+  "route_recovery": {
+    "whole_event_holder_shuffle_preserves_action_consequence_pairing": true,
+    "legacy_f0_consequence_only_shuffle_was_stronger_for_action_feedback_question": true,
+    "registered_contribution_units_count_active_ports_not_effect_magnitude": true,
+    "therefore_fbi4_tests_holder_event_ownership_not_action_consequence_credit": true,
+    "threshold_or_horizon_rescue_authorized": false
+  },
+  "interpretation": "All 8 sources are valid, but the preregistered 7/8 directional gates fail (3/8 final path prevalence, 4/8 repeated path prevalence, 3/8 final contribution-rate). The negative result is retained. Route recovery shows that the intervention deranged complete Action+Objective-Fact events among holders, preserving within-event action-to-consequence pairing, while the secondary contribution-unit readout counted active ingress paths rather than effect magnitude. Therefore this result rejects a consistent selection advantage for self-holder complete feedback events on the fixed scaffold; it does not test or reject selection for action-to-consequence correspondence itself.",
+  "next_gate": "Introduce an experiment-only consequence-only derangement that preserves each holder's own actual Action/event identity while permuting only Objective-Fact consequence fields. Preregister a new independent-seed panel whose structural readouts are restricted to consequence-coordinate feedback paths and gate mass. Do not change FB-I4 seeds, 7/8 gates, horizon, or interpret whole-event shuffle as reinforcement-learning ablation."
+}

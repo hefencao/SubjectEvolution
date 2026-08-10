@@ -4,7 +4,7 @@
 - 当前 main 版本：**`0.193.0`**
 - **SG-11R0 重新审查**：A/B/C/D/E0 的既有“窄归因→写→行为”资格结论已降级。B 的因果变量被直接编码且用 searched separating tick 构造完美双解离；C 由 event-ID 奇偶映射 101/102 并人工注入 eligibility/proposal；D 由 target ID 固定映射两个 experiment actuator；E0 虽有 5 candidate/permutation/cut，但 causal score=1、三 distractor=0 且 DAG 不参与 selector。现仅保留各机制 smoke。
 - **SG-11R1～R8**：R1/R2 收口 eligibility + committed proposal/target provenance；R3 收回 runtime-owned candidate；R4 暴露 token-linear 易解；R5 DAG signal 超出 token-linear baseline 但 causal-cut 4/5；R6 residual calibration 4/8，R7 correspondence max-null 0/8且系统性过拒；R8 四个不重叠16-episode support block 的重复证据门也仅 4/8 holdout 通过，并同时出现 intact 过拒与 causal-cut distractor 跨块重复。冻结 R5 task family 上的进一步 calibration audit，SG-11 暂停等待新的内生 evidence representation/multi-history 能力或独立因果任务。
-- **Feedback route recovery / FB-I1～I3**：legacy F0 6/6 仅资格化长程 feedback exposure，F1 因旧多 owner 专用审计负担暂缓。FB-I1 建立上一实际 Action one-hot + 21D Objective-Fact 的 next-tick graph ingress；FB-I2 的 bounded port/gate birth mutation + active-path-only physical debit 已在 controlled replacement 中 3/3 资格。用户本地 FB-I3 正式结果现为 3/3 seed、accounting-only/physical-cost 两臂全部通过 D1-N 480-tick health；founder feedback path=0，branch 后 mutation/path 暴露且 frozen physical cost 精确结算。只资格化固定对称 readout scaffold 的生态 evolvable/cost substrate，不授权 selection、RL 或通用 graph topology evolution。
+- **Feedback route recovery / FB-I1～I4**：FB-I1/I2 建立 one-step Action+21D Objective-Fact ingress、bounded birth mutation 与 content-independent physical debit；FB-I3 在真实 D1-N turnover 3/3 资格。FB-I4 8-source whole-event holder shuffle 正式仅 final 3/8、repeated 4/8、contribution-rate 3/8，未资格；路线恢复确认其保留 action→consequence 配对，因此下一门改为 consequence-only correspondence，而不是调阈值或扩 horizon。
 - 当前边界：**C8d 原 panel 与独立复制均确认 transport-mediated founder-lineage demographic response；C8e 的 8/8 source 操纵/健康有效，但预注册 equal-weight communication-capacity 方向性门仅 final 4/8、repeated 4/8，为正式 `DONE-NOT-QUALIFIED`。因此不授权 `natural selection favored communication`、general fitness、de-novo communication 或 language，也不得按 C8e 结果挑轴/方向/阈值/seed/horizon。communication selection 链停止，返回独立主体/环境机制建设。**
 ## 类型化任务进度树
 ```text
@@ -65,7 +65,7 @@ SubjectEvolution
 │   ├── [DONE-PREREQUISITE] Legacy feedback F0：D1-O 6-seed×1920 intact vs correspondence-shuffle 全部通过 exposure/derangement/path-activity/turnover 门；遗传选择仍未资格，legacy F1 因专用审计负担暂缓
 │   ├── [DONE-SUBSTRATE] FB-I1/FB-I2：one-step actual-Action one-hot + 21D Objective-Fact → ordinary Subject Graph；identity-derived bounded feedback port/gate birth mutation + active-path-only physical debit；3/3 controlled replacement 全门通过
 │   ├── [DONE-PREREQUISITE] FB-I3：D1-N-derived 3 seed×2 arm×480-tick 真实 turnover 全部通过；零 founder-feedback 对称 8-Action scaffold、mutation/path exposure 与 frozen physical cost 资格
-│   ├── [ACTIVE-PREREGISTERED] FB-I4：8 个 SHA-derived 独立 source×intact/shuffled×1920 tick；同 mutation/cost/world，仅切 holder↔settled feedback-event correspondence；主门为 active-path prevalence 7/8 final+repeated 与 contribution-rate 7/8 final
+│   ├── [DONE-NOT-QUALIFIED] FB-I4：8/8 source 有效，但 whole-event holder shuffle 的 final/repeated path 门仅 3/8、4/8，final contribution-rate 3/8；路线恢复确认该 control 保留 event 内 action→consequence 配对，只否定 self-holder complete-event 一致优势
 │   ├── [DONE-PREREQUISITE] COMM-C1～C3：neutral receiver seam、legacy adapter、role-neutral Subject Graph sender projection与content-independent cost
 │   ├── [DONE] COMM-C4/C4b：generic shuffle未资格；balanced-opposite版完整因果通信链资格
 │   ├── [DONE-REPLICATED] COMM-C5/C5R固定instrument生态桥；原panel support最低12，独立`15201～15206` support最低11，72/72均有效
@@ -204,7 +204,7 @@ SG-03 已建立非标量三态 evidence contract。首轮离线审计为 `UNRESO
 
 ## 下一实现边界
 
-FB-I3 用户本地正式 panel 已完整回收并 3/3 seed 资格：两臂均满足 480-tick D1-N health，source-neutrality 全部 exact，founder feedback path=0，mutation 后才出现 feedback→Action path，physical-cost arm 精确结算 frozen scale。上一执行环境未在工具窗口内完成仅是运行环境观察，不再视为实验固有耗时。FB-I4 已在结果前冻结 8 个独立 SHA-derived source、1920 tick、intact/shuffled 两臂与 7/8 方向门；人口不是主读数。不得从 FB-I3 或 FB-I4 中途人口/Action 差异 rescue 或宣称 RL；若 FB-I4 通过，下一门仍是 structure-only common-garden + acute shuffle。
+FB-I4 正式结果已回收：8/8 source/arm 有效，但 final active-path prevalence 正向仅 3/8、repeated 4/8、final contribution-rate 3/8，正式不资格。不得改 threshold/seed/horizon rescue。路线恢复确认当前 whole-event holder shuffle 保留 `Action+Objective-Fact` 内部配对，且 contribution units 只是 active-port 计数；因此该结果只否定 self-holder complete-event 的一致选择优势。下一实现边界改为 consequence-only correspondence control：保留主体自身 Action/event identity，仅置换 21D consequence，并在新独立 seed 上只预注册 consequence-port prevalence 与 gate-mass 结构读数。
 
 ## 文档与证据索引
 | 需求 | 权威位置 |
