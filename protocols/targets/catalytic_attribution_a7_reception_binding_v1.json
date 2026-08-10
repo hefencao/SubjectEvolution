@@ -1,0 +1,85 @@
+{
+  "arms": [
+    "matched-prior-effect",
+    "post-consequence-same-tick-supersession",
+    "pre-consequence-supersession",
+    "expired-prior-effect",
+    "competing-relation",
+    "staging-no-candidate"
+  ],
+  "binding_selector_inputs": [
+    "a6-receiver-subject-id-internal-routing",
+    "a6-relation-id-internal-routing",
+    "a6-interaction-tick-internal-routing",
+    "bounded-effect-history-owner"
+  ],
+  "binding_substrate_commit_sha": "4f9b34e9f2b5f56e8d4ec8b7b798c0020d83067e",
+  "binding_time_rule": "effect_tick < interaction_tick <= superseded_tick_if_any",
+  "conditioning_event_identity_selector_input": false,
+  "credit_magnitude_or_sign_qualified": false,
+  "development_disclosure": [
+    "Development seed 7991 / tick 9907991: support matched/post/pre/expired/competing/staging = 11/11/10/9/12/9; all 8 mechanism gates passed.",
+    "Development seed 7992 / tick 9907992: support matched/post/pre/expired/competing/staging = 10/12/9/10/10/11; all 8 mechanism gates passed.",
+    "In post-consequence same-tick supersession, naive current-candidate lookup selected the later OA1 event; as-of-interaction lookup selected the evaluator-confirmed prior event.",
+    "Development evidence is excluded from formal source count and does not set or relax formal gate thresholds."
+  ],
+  "development_seeds_excluded": [
+    7991,
+    7992
+  ],
+  "development_tick_offsets_excluded": [
+    9907991,
+    9907992
+  ],
+  "event_id_subject_visible": false,
+  "failure_reason_selector_input": false,
+  "formal_interpretation_boundary": "Passing qualifies only non-oracle A6 reception binding to the bounded historical effect candidate that was causally prior at interaction time. It does not qualify credit sign/magnitude, A5 carrier-value semantics, Subject Graph ingress, modulation/live-write, feedback learning, or chronic selection.",
+  "modulation_or_live_write_authorized": false,
+  "next_if_qualified": "Preregister a separate value-free credit-content causal cut. Keep received physical event content, historical attribution binding, credit sign/magnitude and graph write ownership as separate contracts; do not feed evaluator causal identity or requester damage as reward.",
+  "ordinary_action_map": {
+    "REST": "attached-contained",
+    "SIGNAL": "release"
+  },
+  "ordinary_runtime_same_tick_order": "OI1-settlement-before-OA1-effect",
+  "parameters": {
+    "capacity_per_subject": 4,
+    "episodes": 12,
+    "material_amount": 1.0,
+    "max_age_ticks": 2,
+    "minimum_supported_consequences": 6,
+    "reception_capacity_per_subject": 4,
+    "reception_retention_ticks": 2,
+    "required_sources": 7,
+    "transfer_amount_logit_bias": -4.0
+  },
+  "parent_a6_commit_sha": "64cfa86fe190be4a9fee37df23aff3d0ca7d2279",
+  "parent_a6_result_sha256": "c9f39c83e84291a64215d39de7552844720ada325910b8aa3d0b88a76f68984b",
+  "relation_id_subject_visible": false,
+  "requester_damage_selector_input": false,
+  "reward_value_fitness_selector_input": false,
+  "schema": "se-catalytic-attribution-a7-reception-binding-target-v1",
+  "seeds": [
+    1611444558,
+    433320413,
+    149339349,
+    2055611017,
+    11784300,
+    947255063,
+    379320280,
+    962559842
+  ],
+  "stage": "CAT-A7",
+  "status": "PREREGISTERED-AS-OF-INTERACTION-RECEPTION-BINDING",
+  "subject_graph_consumer": false,
+  "subject_visible_carrier_width": 2,
+  "tick_offsets": [
+    2222097,
+    2293504,
+    7449653,
+    4095286,
+    6654318,
+    8817652,
+    3129689,
+    7548124
+  ]
+}

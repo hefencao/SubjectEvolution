@@ -52,6 +52,7 @@ TARGET_SCHEMA = "se-catalytic-attribution-a7-reception-binding-target-v1"
 RESULT_SCHEMA = "se-catalytic-attribution-a7-reception-binding-result-v1"
 PARENT_A6_RESULT_SHA256 = "c9f39c83e84291a64215d39de7552844720ada325910b8aa3d0b88a76f68984b"
 PARENT_A6_COMMIT_SHA = "64cfa86fe190be4a9fee37df23aff3d0ca7d2279"
+BINDING_SUBSTRATE_COMMIT_SHA = "4f9b34e9f2b5f56e8d4ec8b7b798c0020d83067e"
 DEVELOPMENT_SEEDS = (7991, 7992)
 DEVELOPMENT_TICK_OFFSETS = (9_907_991, 9_907_992)
 SEEDS = tuple(
@@ -454,12 +455,17 @@ def verify_target(path: Path) -> dict[str, Any]:
         "status": payload.get("status") == "PREREGISTERED-AS-OF-INTERACTION-RECEPTION-BINDING",
         "parent_result": payload.get("parent_a6_result_sha256") == PARENT_A6_RESULT_SHA256,
         "parent_commit": payload.get("parent_a6_commit_sha") == PARENT_A6_COMMIT_SHA,
+        "binding_substrate": payload.get("binding_substrate_commit_sha") == BINDING_SUBSTRATE_COMMIT_SHA,
         "seeds": tuple(payload.get("seeds", ())) == SEEDS,
         "tick_offsets": tuple(payload.get("tick_offsets", ())) == TICK_OFFSETS,
         "development_seeds": tuple(payload.get("development_seeds_excluded", ())) == DEVELOPMENT_SEEDS,
         "development_ticks": tuple(payload.get("development_tick_offsets_excluded", ())) == DEVELOPMENT_TICK_OFFSETS,
         "parameters": payload.get("parameters") == asdict(p),
         "arms": tuple(payload.get("arms", ())) == ARMS,
+        "action_map": payload.get("ordinary_action_map") == {"REST":"attached-contained","SIGNAL":"release"},
+        "carrier_width": payload.get("subject_visible_carrier_width") == 2,
+        "relation_hidden": payload.get("relation_id_subject_visible") is False,
+        "event_hidden": payload.get("event_id_subject_visible") is False,
         "time_rule": payload.get("binding_time_rule") == "effect_tick < interaction_tick <= superseded_tick_if_any",
         "same_tick_order": payload.get("ordinary_runtime_same_tick_order") == "OI1-settlement-before-OA1-effect",
         "selector_inputs": payload.get("binding_selector_inputs") == [
