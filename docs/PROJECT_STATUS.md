@@ -4,7 +4,7 @@
 - 当前 main 版本：**`0.193.0`**
 - **SG-11R0 重新审查**：A/B/C/D/E0 的既有“窄归因→写→行为”资格结论已降级。B 的因果变量被直接编码且用 searched separating tick 构造完美双解离；C 由 event-ID 奇偶映射 101/102 并人工注入 eligibility/proposal；D 由 target ID 固定映射两个 experiment actuator；E0 虽有 5 candidate/permutation/cut，但 causal score=1、三 distractor=0 且 DAG 不参与 selector。现仅保留各机制 smoke。
 - **SG-11R1～R8**：R1/R2 收口 eligibility + committed proposal/target provenance；R3 收回 runtime-owned candidate；R4 暴露 token-linear 易解；R5 DAG signal 超出 token-linear baseline 但 causal-cut 4/5；R6 residual calibration 4/8，R7 correspondence max-null 0/8且系统性过拒；R8 四个不重叠16-episode support block 的重复证据门也仅 4/8 holdout 通过，并同时出现 intact 过拒与 causal-cut distractor 跨块重复。冻结 R5 task family 上的进一步 calibration audit，SG-11 暂停等待新的内生 evidence representation/multi-history 能力或独立因果任务。
-- **Feedback route recovery / FB-I1～I5**：FB-I1/I2 建立 one-step Action+21D Objective-Fact ingress、bounded birth mutation 与 content-independent physical debit；FB-I3 真实 turnover 3/3 资格。FB-I4 whole-event holder shuffle 仅 final 3/8、repeated 4/8，路线恢复确认其保留 action→consequence 配对；FB-I5 已冻结 consequence-only control、新独立 seed 与 fact-port prevalence/gate-mass 7/8 门。
+- **Feedback route recovery / FB-I1～FB-M1**：FB-I1/I2 建立 one-step Action+21D Objective-Fact ingress、bounded birth mutation 与 content-independent physical debit；FB-I3 真实 turnover 3/3 资格。FB-I4/FB-I5 两轮负结果后先补 SG-06A relation/topology capacity 与 role-free mixing standing variation。FB-M1 正式结果的原报告因 float aggregate audit 仅记 2/8 valid；按 integer cost-unit exact owner 修复审计后为 8/8 valid，但预注册方向门仍仅 RMS 5/8、interaction fraction 5/8、intact mean nondegenerate 6/8，故正式冻结为 `DONE-NOT-QUALIFIED-VALIDITY-CORRECTED`，不重跑 trajectory、不改 seed/horizon/7-of-8 gate。
 - 当前边界：**C8d 原 panel 与独立复制均确认 transport-mediated founder-lineage demographic response；C8e 的 8/8 source 操纵/健康有效，但预注册 equal-weight communication-capacity 方向性门仅 final 4/8、repeated 4/8，为正式 `DONE-NOT-QUALIFIED`。因此不授权 `natural selection favored communication`、general fitness、de-novo communication 或 language，也不得按 C8e 结果挑轴/方向/阈值/seed/horizon。communication selection 链停止，返回独立主体/环境机制建设。**
 ## 类型化任务进度树
 ```text
@@ -68,7 +68,8 @@ SubjectEvolution
 │   ├── [DONE-NOT-QUALIFIED-FROZEN] FB-I5：consequence-only control 8/8 source 有效，但 final fact-path prevalence 仅 3/8、repeated 4/8、final fact-gate mass 3/8；正式证据已冻结，不授权 FB-I6 指标/阈值追逐，路线恢复转向 SG-06 relation/topology capacity
 │   ├── [DONE-QUALIFIED-CONTROLLED] SG-06A bounded graph birth evolution：3/3 clean-graph source-health 通过；八类 mutation family 有 exposure，relation-capable/compositional structure 跨代出现并保留，bounds/cost/repeatability/clone/checkpoint exact；selection/useful network 未授权
 │   ├── [DONE-NOT-QUALIFIED] Feedback relation reachability：3/3 valid 但仅1/3形成 Action-family+Fact-family→同一 Action-readout ancestry；搜索空间非空，失败定位为全空图 mutation-only compositional standing-variation 供给不稳定，禁止加代数/提高 mutation rescue，转 role-free neutral mixing bootstrap
-│   ├── [DONE-QUALIFIED-STUDY-ONLY / PREREGISTERED-NEXT] Feedback mixing standing variation：3/3 资格；role-free 8-node/8-edge bootstrap 保持 founder feedback 全空/零 Action 贡献。FB-M1 已在结果前冻结 8-source×1920 intact vs consequence-only shuffle，topology mutation=0；primary 改为 endpoint structure-only 8×21×± Action-conditioned Fact interaction，不再以 path/gate 漂移过门
+│   ├── [DONE-QUALIFIED-STUDY-ONLY] Feedback mixing standing variation：3/3 资格；role-free 8-node/8-edge bootstrap 保持 founder feedback 全空/零 Action 贡献
+│   ├── [DONE-NOT-QUALIFIED-VALIDITY-CORRECTED] FB-M1：原 report 的 6/8 source invalid 仅来自 topology physical-energy binary 累计误差；integer cost-unit 回量化后 8/8 source 有效，但预注册 structure-only 方向门仅 RMS 5/8、fraction 5/8、intact nondegenerate 6/8 < 7/8。正式 negative 保留；1920 tick 时 16 臂中 12 臂已到 2046～2048，而冻结 D1-N 的 resource contest / custody / contested-access / subject-object intent 均 disabled
 │   ├── [DONE-PREREQUISITE] COMM-C1～C3：neutral receiver seam、legacy adapter、role-neutral Subject Graph sender projection与content-independent cost
 │   ├── [DONE] COMM-C4/C4b：generic shuffle未资格；balanced-opposite版完整因果通信链资格
 │   ├── [DONE-REPLICATED] COMM-C5/C5R固定instrument生态桥；原panel support最低12，独立`15201～15206` support最低11，72/72均有效
@@ -131,7 +132,6 @@ T25 在 T24 的六个 source、五臂 shared-checkpoint controls、安全成本�
 - 最大分解重建残差 `2.7755575615628914e-17`。
 
 正式状态：`t25-exact-registered-state-overlap-failed`。这不是 observer 或控制失败，而是 matched replay 的共同支持前置条件不成立。T24 粗分箱 common support 不得提升为 exact causal overlap。
-
 ## T26 冻结边界
 
 T26 复用 T25 冻结的六 source、五臂 480-tick 健康与等成本证据，仅重放 physical/equal-total 直到捕获预注册 exclusive exact state payload。目标必须属于 T25 正式 allowed state set；选择规则不读取 intervention 结果。
@@ -205,9 +205,8 @@ SG-03 已建立非标量三态 evidence contract。首轮离线审计为 `UNRESO
 这里的 `REVERT_REQUIRED` 表示拒绝当前 retention 证据候选，不表示回滚项目代码或再次回滚已自动撤销的 temporary write。不得事后把 seed `12401` 改选为 tick 10 的已提交 event。永久 retention、继承、learned value 和自动 persistence study 仍未授权。
 
 ## 下一实现边界
-
-FB-I5 正式负结果已冻结；SG-06A generic topology 3/3 controlled source-health 资格，clean-graph relation mutation-only reachability 仅 1/3 后按 C8a→C8b2 先例转 role-free neutral mixing standing variation，后者 3/3 资格。FB-M1 已在任何正式结果前预注册：8 个由 mixing study SHA 派生的新 source、1920 tick、intact vs consequence-only shuffle；固定 mixing topology 只作为 study-only standing variation且 chronic topology mutation=0。每臂 endpoint 仅按 entity-ID stable hash 取32个遗传结构，清空 node state/feedback carrier/ecology 后运行完整8 Action×21 Fact×± probe；7/8 source 必须同时给出 interaction RMS 与 interaction fraction 的 intact>shuffle，且至少7/8 intact interaction 超过数值非退化门，action/fact cut 全部归零。人口/path/gate/motif 只描述，bootstrap 不算 evolved topology，general RL 仍未授权。
-
+FB-M1 已完成并冻结 negative。原正式 report `d8bcdddede…` 的 `valid_source_count=2` 来自 verifier 把逐 batch float energy 累加值与 `integer cost_units × scale` 用固定 `1e-12` 比较；6/8 source 的 topology 误差仅为 binary accumulation 量级。修复后的 exact owner 是 integer cost ledger，float energy 只回量化到最近 physical cost quantum；不放宽 epsilon、不重跑世界。既有 trajectories 因而得到 8/8 formal-valid source，但 science gate 仍失败：interaction RMS intact>shuffle 5/8、interaction fraction 5/8、intact mean interaction 非退化 6/8，均未满足冻结 7/8。
+路线恢复同时排除了“原始 feedback event 太少”这一简单解释：16 臂累计 selected feedback / activated rows 约 `0.9981`，但 endpoint functional interaction 仍稀；反馈 physical cost 每条 active path/tick 仅为 D1-N base maintenance 的 `0.15625%`，4-path 上界约 `0.625%`，固定 8-node/8-edge topology maintenance 约 `3.125%`，没有证据支持 graph cost 本身压倒生态收益。相反，1920 tick 时 16 臂中 12 臂已到 `2046～2048 / max_entities=2048`，且冻结 D1-N 的 resource contest、ENV-E3 custody/contested-access、ENV-E2 subject-object interaction 与 SUBJ-OI1 intent 全部 disabled。下一步不再造 FB-M1 threshold/null/selector，而是先建立**独立 world-only 的 context-dependent catalytic interaction feasibility**：随机 policy 必须能活到 turnover，但长期显著弱于 context-sensitive policy；always-X/action-frequency/static baseline 必须失败；多个 Action 在不同 observable context 中分别有效，并通过 action recoding/permutation；环境不得读取 alive/population/lineage/outcome。只有普通 runtime endogenous owner 与这些 world-only 门都通过后，才允许另立新的 chronic feedback-selection preregistration。ENV-E3 可复用 physical custody/contested-access，但 endogenous pickup/drop/contain 仍缺失；D1-U 已明确移除未建模的 harvest-overlap synthetic damage，因此不得简单复活旧 `co-located-harvest-contest-v1` 惩罚。
 ## 文档与证据索引
 | 需求 | 权威位置 |
 |---|---|

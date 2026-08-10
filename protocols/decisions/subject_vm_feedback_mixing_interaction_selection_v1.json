@@ -1,0 +1,214 @@
+{
+  "schema": "se-subject-vm-feedback-mixing-interaction-selection-decision-v1",
+  "stage": "FB-M1",
+  "status": "DONE-NOT-QUALIFIED-VALIDITY-CORRECTED",
+  "project_version": "0.193.0",
+  "task_title": "[MAIN-EXP] subject-vm: freeze FB-M1 validity-corrected negative result",
+  "target_sha256": "7c999af943cecd4dd5457b8904becb4a62878c8a0864d8e75628df3a75a24993",
+  "formal_study_sha256": "d8bcdddedeebd4555686b849d27bf51a2359f9ba742aa36d18701db7f6d867d7",
+  "formal_result_bundle_file_sha256": "509086f09867bbbce00eacad82285ca70f799ef0e4fb860f46881925e9ba346c",
+  "validity_correction_sha256": "a20d9f71a92ce1feee13ba42f69d0fdafb2a9233d45471aa618a34012ce46c42",
+  "trajectory_rerun": false,
+  "frozen_parameters_changed": false,
+  "original_report": {
+    "valid_source_count": 2,
+    "positive_endpoint_interaction_rms_source_count": 2,
+    "positive_endpoint_interaction_fraction_source_count": 2,
+    "intact_nondegenerate_interaction_source_count": 2,
+    "qualified": false
+  },
+  "corrected_formal_validity": {
+    "valid_source_count": 8,
+    "required_valid_source_count": 8,
+    "audit_bug_confirmed": true,
+    "audit_bug": "aggregate binary-float physical energy was compared to integer-ledger-derived energy with a fixed 1e-12 tolerance",
+    "exact_contract_owner": "integer cost_units",
+    "derived_float_energy_canonicalization": "nearest physical cost quantum -> integer cost_units",
+    "epsilon_rescue_used": false,
+    "simulation_physical_settlement_semantics_changed": false
+  },
+  "scientific_reassessment": {
+    "required_directional_sources": 7,
+    "positive_endpoint_interaction_rms_source_count": 5,
+    "positive_endpoint_interaction_fraction_source_count": 5,
+    "intact_nondegenerate_interaction_source_count": 6,
+    "qualified": false,
+    "negative_result_retained": true
+  },
+  "qualified": false,
+  "negative_result_retained": true,
+  "selection_pressure_route_recovery": {
+    "population_ceiling": 2048,
+    "terminal_arms_within_two_entities_of_ceiling": 12,
+    "terminal_arms_total": 16,
+    "checkpoint_population": {
+      "480": {
+        "arms_observed": 16,
+        "exact_ceiling_hits": 0,
+        "within_two_entities_of_ceiling": 0,
+        "minimum_alive": 115,
+        "median_alive": 164.5,
+        "maximum_alive": 186
+      },
+      "960": {
+        "arms_observed": 16,
+        "exact_ceiling_hits": 0,
+        "within_two_entities_of_ceiling": 0,
+        "minimum_alive": 205,
+        "median_alive": 419.0,
+        "maximum_alive": 689
+      },
+      "1440": {
+        "arms_observed": 16,
+        "exact_ceiling_hits": 2,
+        "within_two_entities_of_ceiling": 2,
+        "minimum_alive": 551,
+        "median_alive": 1417.5,
+        "maximum_alive": 2048
+      },
+      "1920": {
+        "arms_observed": 16,
+        "exact_ceiling_hits": 6,
+        "within_two_entities_of_ceiling": 12,
+        "minimum_alive": 1501,
+        "median_alive": 2047.0,
+        "maximum_alive": 2048
+      }
+    },
+    "feedback_selected_fraction_of_activated_rows": 0.9981332027167091,
+    "raw_feedback_event_exposure_sparse_supported": false,
+    "context_dependent_contest_selection_pressure_enabled_in_fbm1": false,
+    "resource_contest_schema": "disabled",
+    "object_custody_schema": "disabled",
+    "object_contested_access_schema": "disabled",
+    "subject_object_interaction_schema": "disabled",
+    "subject_object_intent_schema": "disabled",
+    "topology_energy_fraction_of_base_maintenance": 0.03125,
+    "feedback_energy_fraction_of_base_maintenance_per_path": 0.0015625,
+    "feedback_energy_fraction_of_base_maintenance_at_max_paths": 0.00625,
+    "physical_feedback_cost_overwhelms_base_maintenance_supported": false,
+    "effective_action_survival_reproduction_causal_effect_identified": false,
+    "static_action_shortcut_audited_in_fbm1": false,
+    "representation_capacity_failure_ruled_out": false,
+    "interpretation": "The validity bug explains 6/8 source invalidations but not the scientific negative. Raw one-step feedback is dense, so simple feedback-event sparsity is not the remaining explanation. Late-horizon population saturation and the absence of registered contest/custody/object-interaction pressure in the frozen D1-N world support testing insufficient context-dependent ecological leverage as the next root-cause class, without proving it is the only cause. Existing functional interaction remains sparse enough that representation/learnability is not ruled out."
+  },
+  "candidate_root_causes": [
+    {
+      "class": "verifier/audit bug",
+      "status": "CONFIRMED-FORMAL-VALIDITY-ONLY"
+    },
+    {
+      "class": "raw feedback event exposure",
+      "status": "NOT-SUPPORTED-AS-SPARSITY-CAUSE"
+    },
+    {
+      "class": "population ceiling saturation",
+      "status": "SUPPORTED-LATE-HORIZON-CONFOUND"
+    },
+    {
+      "class": "context-dependent ecological selection leverage",
+      "status": "SUPPORTED-AS-NEXT-TESTABLE-HYPOTHESIS-NOT-PROVEN"
+    },
+    {
+      "class": "physical feedback/topology cost overwhelms ecology",
+      "status": "NOT-SUPPORTED-BY-COST-SCALE"
+    },
+    {
+      "class": "representation/functional phenotype sparsity",
+      "status": "REMAINS-OPEN"
+    },
+    {
+      "class": "static-action shortcut in a future catalyst",
+      "status": "NOT-YET-TESTED-MUST-BE-EXCLUDED-BEFORE-PREREG"
+    }
+  ],
+  "seed_summary": [
+    {
+      "seed": 148495438,
+      "corrected_seed_valid": true,
+      "endpoint_mean_interaction_rms_shift": -4.8438318241394525e-08,
+      "endpoint_mean_interaction_fraction_shift": -4.350202939627253e-06,
+      "intact_mean_interaction_rms": 3.141465095460487e-09,
+      "intact_subjects_above_nondegenerate_floor": 1
+    },
+    {
+      "seed": 1912597990,
+      "corrected_seed_valid": true,
+      "endpoint_mean_interaction_rms_shift": 2.857763034351921e-08,
+      "endpoint_mean_interaction_fraction_shift": 1.0052782655980402e-06,
+      "intact_mean_interaction_rms": 3.333248198176936e-08,
+      "intact_subjects_above_nondegenerate_floor": 1
+    },
+    {
+      "seed": 245655220,
+      "corrected_seed_valid": true,
+      "endpoint_mean_interaction_rms_shift": 1.3006059125819663e-08,
+      "endpoint_mean_interaction_fraction_shift": 4.5906300563040843e-07,
+      "intact_mean_interaction_rms": 5.5654371879970445e-08,
+      "intact_subjects_above_nondegenerate_floor": 4
+    },
+    {
+      "seed": 784883799,
+      "corrected_seed_valid": true,
+      "endpoint_mean_interaction_rms_shift": 1.1820843844521753e-08,
+      "endpoint_mean_interaction_fraction_shift": 2.3629134164975262e-07,
+      "intact_mean_interaction_rms": 3.405675158701629e-08,
+      "intact_subjects_above_nondegenerate_floor": 1
+    },
+    {
+      "seed": 321732427,
+      "corrected_seed_valid": true,
+      "endpoint_mean_interaction_rms_shift": -1.1926856591412457e-07,
+      "endpoint_mean_interaction_fraction_shift": -3.752819482521367e-06,
+      "intact_mean_interaction_rms": 3.237524661731122e-08,
+      "intact_subjects_above_nondegenerate_floor": 3
+    },
+    {
+      "seed": 2106042457,
+      "corrected_seed_valid": true,
+      "endpoint_mean_interaction_rms_shift": -1.3464220265899961e-07,
+      "endpoint_mean_interaction_fraction_shift": -8.30549849582501e-06,
+      "intact_mean_interaction_rms": 5.018181123009298e-11,
+      "intact_subjects_above_nondegenerate_floor": 0
+    },
+    {
+      "seed": 1089638117,
+      "corrected_seed_valid": true,
+      "endpoint_mean_interaction_rms_shift": 7.25796888357835e-07,
+      "endpoint_mean_interaction_fraction_shift": 3.84910827692188e-05,
+      "intact_mean_interaction_rms": 7.283782548229657e-07,
+      "intact_subjects_above_nondegenerate_floor": 7
+    },
+    {
+      "seed": 1958195997,
+      "corrected_seed_valid": true,
+      "endpoint_mean_interaction_rms_shift": 3.91950565597472e-08,
+      "endpoint_mean_interaction_fraction_shift": 7.938939682923043e-07,
+      "intact_mean_interaction_rms": 6.212719803788535e-08,
+      "intact_subjects_above_nondegenerate_floor": 5
+    }
+  ],
+  "claims_not_authorized": [
+    "FB-M1 qualified",
+    "general reinforcement learning",
+    "natural selection favored feedback learning",
+    "feedback route failed generally",
+    "selection pressure is proven to be the sole root cause"
+  ],
+  "next_gate": {
+    "fbm1_rerun_or_threshold_rescue_authorized": false,
+    "new_independent_stage_required": true,
+    "stage_goal": "world-only catalytic context-dependent interaction feasibility before chronic evolution preregistration",
+    "requirements": [
+      "objective role-neutral world consequences only; no scalar reward or lineage/population/outcome adaptation",
+      "random policy remains viable long enough for turnover but is materially weaker than context-sensitive effective policy",
+      "no globally fixed Action or always-X/static-frequency policy solves the world",
+      "multiple Actions are effective in different observable interaction contexts and action recoding/candidate permutation preserves the conclusion",
+      "effective interaction opportunities are frequent enough inside bounded feedback attribution horizons",
+      "the ordinary-runtime endogenous owner exists; explicit staging helpers cannot stand in for chronic capability",
+      "only after world-only and baseline qualification may a new chronic feedback-selection target be preregistered"
+    ],
+    "architecture_inventory_note": "ENV-E3 already owns identity-preserving custody and detection/agility contested-access, but endogenous pickup/drop/contain is still absent; D1-U intentionally removed unmodeled synthetic body damage from harvest-overlap pressure. A catalyst should therefore reuse or add explicit objective interaction physics rather than revive semantic or synthetic penalties."
+  },
+  "decision_sha256": "a83ba588eee98188adead2c9900547f74f94824b9babb3b8fa6d644f46f7d9cb"
+}
