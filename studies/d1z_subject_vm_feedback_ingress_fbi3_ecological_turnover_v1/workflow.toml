@@ -1,0 +1,13 @@
+schema = "se-study-workflow-v1"
+study_id = "d1z_subject_vm_feedback_ingress_fbi3_ecological_turnover_v1"
+validation_profile = "INTEGRATION"
+
+[inputs]
+turnover_config = "studies/d1n_staged_turnover_qualification_v1/frozen/qualification/source_config.json"
+subject_base_config = "configs/mvp_small.json"
+health_contract = "studies/d1n_staged_turnover_qualification_v1/protocol/source_health.json"
+
+[formal]
+seeds = [13801, 13802, 13803]
+source_ticks = 1
+branch_ticks = 480

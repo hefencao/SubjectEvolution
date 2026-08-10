@@ -1,0 +1,93 @@
+{
+  "schema": "se-subject-vm-feedback-ingress-fbi3-ecological-turnover-target-v1",
+  "stage": "FB-I3",
+  "status": "PREREGISTERED",
+  "turnover_source_config": "studies/d1n_staged_turnover_qualification_v1/frozen/qualification/source_config.json",
+  "turnover_source_config_sha256": "8d22e5c5dab1298ace2af582c3710fc89098fc65a0dc914325de9634a6df4cff",
+  "subject_base_config": "configs/mvp_small.json",
+  "subject_base_config_sha256": "89bba7e45ab9d33390aa5e38f795282b2fcce60ec06c7d3b157b10b606e236a0",
+  "source_health_contract": "studies/d1n_staged_turnover_qualification_v1/protocol/source_health.json",
+  "source_health_contract_file_sha256": "1fc8bfc8831571384f832f938847ec29aac3b7c9bf154165d819b7f353c0c372",
+  "source_health_contract_canonical_sha256": "963414588390b50bb52ee5b776387c133fac74aafce142c23d995d2773f3e23c",
+  "safe_scale_evidence": "protocols/decisions/subject_vm_thought_event_t18_independent_lower_cost_scale_v1.json",
+  "safe_scale_evidence_sha256": "4574ab19064fffc001f53094f2557f4f1e8e38b1d042686fd862c1112a1a7448",
+  "standing_variation_precedent": "protocols/decisions/subject_vm_communication_c8b2_standing_variation_v1.json",
+  "standing_variation_precedent_sha256": "a7848efd5d283ae06667d7dd4a366eccc6794c2c072c853b5768c8496ccb1b54",
+  "seeds": [13801, 13802, 13803],
+  "arms": ["accounting-only", "physical-cost"],
+  "frozen_parameters": {
+    "source_ticks": 1,
+    "branch_ticks": 480,
+    "checkpoints": [120, 240, 360, 480],
+    "initial_population": 128,
+    "scaffold_schema": "role-free-balanced-action-readout-feedback-scaffold-v1",
+    "scaffold_nodes": 8,
+    "founder_feedback_paths": 0,
+    "max_ingress_paths": 4,
+    "mutation_probability": 0.55,
+    "field_mutation_probability": 0.5,
+    "gate_mutation_std": 0.25,
+    "gate_min": -1.5,
+    "gate_max": 1.5,
+    "active_path_cost_units": 2,
+    "energy_per_cost_unit": 7.8125e-06
+  },
+  "scaffold_contract": {
+    "purpose": "solve clean-graph reachability without encoding any feedback-to-Action answer",
+    "expressed_nodes": "eight identical fast-sensorimotor linear readout nodes",
+    "output_ports": [0, 1, 2, 3, 4, 5, 6, 7],
+    "output_gate": 1.0,
+    "input_ports": "all disabled",
+    "edges": "all disabled",
+    "feedback_ports": "all disabled at source",
+    "feedback_gates": "all zero at source",
+    "bias_and_state": "all zero",
+    "bootstrap_inputs_forbidden": ["world state", "entity position", "Objective-Fact", "lineage performance", "candidate role", "Action utility/semantic role"]
+  },
+  "qualification_gates": [
+    "zero-path scaffold is behavior-neutral at shared source step",
+    "both arms avoid every D1-N hard-stop floor",
+    "both arms satisfy the final 480-tick D1-N source-health qualification checkpoint",
+    "both arms expose inherited births plus feedback port and gate mutation",
+    "at least one feedback path becomes active under ordinary ecological birth turnover",
+    "maximum active feedback paths per subject never exceeds four",
+    "accounting-only arm has zero feedback physical debit",
+    "physical-cost arm debit equals active-path cost units times the frozen safe scale"
+  ],
+  "candidate_space_task_difficulty_shortcut_audit": {
+    "candidate_space": "29 role-neutral feedback coordinates can mutate onto any of eight symmetric existing Action readout hosts; disabled remains reachable",
+    "task_difficulty": "ecological source-health only; no behavior-success classifier and no fitness-direction qualification",
+    "shortcut_channels": [
+      "prewired feedback-to-Action mapping",
+      "world-state-dependent bootstrap",
+      "Action semantic role",
+      "Objective-Fact sign/magnitude in physical price",
+      "legacy knowledge/latent optional action router",
+      "bootstrap mistaken for evolved graph topology"
+    ],
+    "mitigations": [
+      "all founder feedback ports disabled",
+      "all eight Action output hosts use identical operator/gate/update period",
+      "scaffold contributes exactly zero before feedback mutation",
+      "turnover merge imports ecology but not legacy policy/knowledge routers",
+      "physical cost reads only active path count",
+      "general graph topology evolution remains explicitly unauthorized"
+    ]
+  },
+  "no_rescue": [
+    "do not change seeds after results",
+    "do not change the D1-N health contract after results",
+    "do not change scaffold geometry after results",
+    "do not change mutation probabilities/path bound after results",
+    "do not change physical scale after results",
+    "negative result remains negative and blocks the bounded feedback-selection panel"
+  ],
+  "what_result_does_not_authorize": [
+    "feedback fitness advantage",
+    "natural selection for feedback use",
+    "reinforcement learning",
+    "general Subject Graph topology evolvability",
+    "SG-11 reopening",
+    "long-horizon feedback persistence/generalization"
+  ]
+}

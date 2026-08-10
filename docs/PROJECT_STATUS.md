@@ -4,7 +4,7 @@
 - 当前 main 版本：**`0.193.0`**
 - **SG-11R0 重新审查**：A/B/C/D/E0 的既有“窄归因→写→行为”资格结论已降级。B 的因果变量被直接编码且用 searched separating tick 构造完美双解离；C 由 event-ID 奇偶映射 101/102 并人工注入 eligibility/proposal；D 由 target ID 固定映射两个 experiment actuator；E0 虽有 5 candidate/permutation/cut，但 causal score=1、三 distractor=0 且 DAG 不参与 selector。现仅保留各机制 smoke。
 - **SG-11R1～R8**：R1/R2 收口 eligibility + committed proposal/target provenance；R3 收回 runtime-owned candidate；R4 暴露 token-linear 易解；R5 DAG signal 超出 token-linear baseline 但 causal-cut 4/5；R6 residual calibration 4/8，R7 correspondence max-null 0/8且系统性过拒；R8 四个不重叠16-episode support block 的重复证据门也仅 4/8 holdout 通过，并同时出现 intact 过拒与 causal-cut distractor 跨块重复。冻结 R5 task family 上的进一步 calibration audit，SG-11 暂停等待新的内生 evidence representation/multi-history 能力或独立因果任务。
-- **Feedback route recovery / F0**：用户本地 6-seed×1920 tick D1-O panel 已 6/6 通过 F0 prerequisite，但不授权遗传选择；legacy F1 因 genotype-only 重建与多 owner ablation 的专用审计负担暂缓。FB-I1 已把上一实际 Action one-hot + 21D Objective-Fact 接入下一 tick 普通 Subject Graph；FB-I2 已实现默认关闭的 identity-derived bounded port/gate birth mutation 与 active-path-only physical debit；预注册的 3-seed、16-lineage×4 replacement、无 fitness selection source-health 已 3/3 通过：zero-mutation exact、mutation exposure/variant retention、path bound、lifetime carrier reset、content-invariant cost、clone/checkpoint 全门通过。仅授权 evolvable/cost substrate；下一门是真实生态 turnover/source health，不授权 selection。
+- **Feedback route recovery / FB-I1～I3**：用户本地 legacy F0 6/6 仅资格化长程 feedback exposure；F1 因旧多 owner 专用审计负担暂缓。FB-I1 已建立上一实际 Action one-hot + 21D Objective-Fact 的 next-tick graph ingress，FB-I2 的 bounded port/gate birth mutation + active-path-only physical debit 已在无 selection replacement harness 中 3/3 资格。FB-I3 已在结果前预注册：复用 D1-N turnover contract 与 T18 独立 seed/safe scale，使用 8 个完全对称、零 founder-feedback 的 study-only Action readout scaffold 解决 clean-graph reachability；两臂只比较 accounting-only 与 frozen physical cost 的真实生态 source health。scaffold 不授权通用 graph topology evolution，FB-I3 也不授权 feedback selection/RL。
 - 当前边界：**C8d 原 panel 与独立复制均确认 transport-mediated founder-lineage demographic response；C8e 的 8/8 source 操纵/健康有效，但预注册 equal-weight communication-capacity 方向性门仅 final 4/8、repeated 4/8，为正式 `DONE-NOT-QUALIFIED`。因此不授权 `natural selection favored communication`、general fitness、de-novo communication 或 language，也不得按 C8e 结果挑轴/方向/阈值/seed/horizon。communication selection 链停止，返回独立主体/环境机制建设。**
 ## 类型化任务进度树
 ```text
@@ -201,7 +201,7 @@ SG-03 已建立非标量三态 evidence contract。首轮离线审计为 `UNRESO
 
 ## 下一实现边界
 
-当前优先执行 Legacy feedback F0 用户本地 6-seed×1920 paired long run；SG-11/SG-03 保持 PARKED/BLOCKED，不与 F0 竞争实现资源。F0 只允许判定 feedback exposure、correspondence manipulation、existing feedback-path activity 与 turnover maturity；不允许从 arm 的 demographic/genotype 差异直接宣称 selection。只有 6/6 paired F0 prerequisite 通过，才设计 genotype-only common-garden F1；F1 之前不得迁移 legacy router 到 Subject VM，也不得用 F0 重开 SG-11。
+当前优先执行 FB-I3 真实生态 turnover/source-health：3 个冻结独立 seed × accounting-only/physical-cost 两臂，480 tick，沿用 D1-N source-health contract。shared source 的 8-Action 对称 readout scaffold 初始 feedback path=0，source step 必须与 Subject VM disabled control 在 world/action/birth/death 上 exact；branch 后仅 FB-I2 port/gate mutation 可创建 feedback→Action path。通过只授权固定 scaffold 上的 ecological evolvable/cost substrate；不得从人口、Action、path/genotype 频率差异宣称 selection，也不得称为通用 feedback network evolution。
 
 ## 文档与证据索引
 | 需求 | 权威位置 |
