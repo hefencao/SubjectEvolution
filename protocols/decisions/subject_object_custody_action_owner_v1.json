@@ -23,8 +23,9 @@
     ],
     "target_selector": "nearest subject-visible contact slot",
     "object_identity_materialization": "after observable slot selection only",
-    "world_owner": "ENV-E3A settle_transition",
-    "base_action_resolution_gate": true
+    "world_owner": "ENV-E3A settle_transition_batch grouped by objective object identity",
+    "base_action_resolution_gate": true,
+    "same_object_request_row_order_controls_winner": false
   },
   "scientific_boundary": {
     "action_recode_permutation_auditable": true,
@@ -35,5 +36,5 @@
     "chronic_selection_preregistration_authorized": false
   },
   "next_boundary": "Build an independent world-only catalytic feasibility audit that compares random/context-sensitive/always-X and action-recoded mappings while explicitly controlling the base legacy-Action resolution confound before any chronic feedback-selection preregistration.",
-  "decision_sha256": "46cfdb76d1dfe43cf82be50a7a4ecb986a94c3edd0bc14845685e8c22e6182fe"
+  "decision_sha256": "ff5e1d8cfadacc2ee0b660fc2a5d97e9697a32f7ae5300c5f7e83c184c0785d9"
 }

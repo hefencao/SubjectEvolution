@@ -213,3 +213,88 @@ def test_subj_oa1_decision_identity_is_canonical() -> None:
     recorded = payload.pop("decision_sha256")
     encoded = json.dumps(payload, ensure_ascii=False, sort_keys=True, separators=(",", ":")).encode()
     assert hashlib.sha256(encoded).hexdigest() == recorded
+
+
+def test_batch_free_object_contest_is_invariant_to_request_row_order(tmp_path: Path) -> None:
+    cfg = _enabled_cfg()
+
+    def run(order: tuple[int, int]):
+        sim = Simulation(cfg, tmp_path / f"sim-{order[0]}-{order[1]}", backend="cpu")
+        store = sim.environment.object_store
+        oid = int(store.object_id[0])
+        sim.entities.x[[0, 1]] = store.x[0]
+        sim.entities.y[[0, 1]] = store.y[0]
+        transition_by_actor = {
+            0: int(ObjectCustodyTransition.ATTACHED_EXPOSED),
+            1: int(ObjectCustodyTransition.ATTACHED_CONTAINED),
+        }
+        results = sim.environment.object_custody_system.settle_transition_batch(
+            cfg=cfg,
+            store=store,
+            entities=sim.entities,
+            actor_rows=np.asarray(order, dtype=np.int32),
+            object_ids=np.asarray([oid, oid], dtype=np.uint64),
+            transitions=np.asarray([transition_by_actor[row] for row in order], dtype=np.int16),
+            tick=17,
+            contact_radius=cfg.environment.environment_subject_object_contact_radius,
+        )
+        by_actor = {
+            int(result.actor_entity_id): (bool(result.success), int(result.failure), int(result.resulting_mode))
+            for result in results
+        }
+        return int(store.carrier_entity_id[0]), int(store.custody_mode[0]), by_actor
+
+    forward = run((0, 1))
+    reverse = run((1, 0))
+    assert forward == reverse
+
+
+def test_batch_single_challenger_matches_pairwise_contest_contract(tmp_path: Path) -> None:
+    cfg = _enabled_cfg()
+
+    def prepare(name: str):
+        sim = Simulation(cfg, tmp_path / name, backend="cpu")
+        store = sim.environment.object_store
+        custody = sim.environment.object_custody_system
+        actor, carrier = 0, 1
+        oid = int(store.object_id[0])
+        custody.stage_attach(store, object_id=oid, carrier_entity_id=int(sim.entities.entity_id[carrier]), contained=True)
+        sim.entities.x[[actor, carrier]] = np.float32(40.0)
+        sim.entities.y[[actor, carrier]] = np.float32(40.0)
+        sim.entities.genotype[actor, 0] = np.float32(1.0)
+        sim.entities.information_store[actor] = np.float32(1.0)
+        sim.entities.genotype[actor, 5] = np.float32(-0.25)
+        sim.entities.genotype[carrier, 5] = np.float32(0.25)
+        sim.entities.energy[[actor, carrier]] = np.float32(cfg.entities.max_energy)
+        sim.entities.integrity[[actor, carrier]] = np.float32(1.0)
+        sim.environment.sync_object_custody(sim.entities)
+        return sim, actor, carrier, oid
+
+    single, actor, _carrier, oid = prepare("single")
+    pair = single.environment.object_custody_system.settle_transition(
+        cfg=cfg,
+        store=single.environment.object_store,
+        entities=single.entities,
+        actor_row=actor,
+        object_id=oid,
+        transition=int(ObjectCustodyTransition.ATTACHED_EXPOSED),
+        tick=23,
+        contact_radius=cfg.environment.environment_subject_object_contact_radius,
+    )
+    batch, actor, _carrier, oid = prepare("batch")
+    result = batch.environment.object_custody_system.settle_transition_batch(
+        cfg=cfg,
+        store=batch.environment.object_store,
+        entities=batch.entities,
+        actor_rows=np.asarray([actor], dtype=np.int32),
+        object_ids=np.asarray([oid], dtype=np.uint64),
+        transitions=np.asarray([int(ObjectCustodyTransition.ATTACHED_EXPOSED)], dtype=np.int16),
+        tick=23,
+        contact_radius=cfg.environment.environment_subject_object_contact_radius,
+    )[0]
+    assert result.success == pair.success
+    assert result.failure == pair.failure
+    assert result.resulting_carrier_entity_id == pair.resulting_carrier_entity_id
+    assert result.resulting_mode == pair.resulting_mode
+    assert result.energy_cost == pytest.approx(pair.energy_cost)
+    assert result.integrity_damage == pytest.approx(pair.integrity_damage)

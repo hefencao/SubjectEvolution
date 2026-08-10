@@ -32,34 +32,34 @@ class SubjectObjectCustodyActionMixin:
             observation=observation,
             contact_radius=float(self.cfg.environment.environment_subject_object_contact_radius),
         )
-        results = []
         rows = np.flatnonzero(request.settlement_eligible)
         active_rows = np.asarray(self.last_active, dtype=np.int32)
         if active_rows.size != request.transition.size:
             raise RuntimeError("SUBJ-OA1 active-row provenance drift")
-        custody = self.environment.object_custody_system
-        for local_row in rows.tolist():
-            result = custody.settle_transition(
+        if rows.size:
+            results = self.environment.object_custody_system.settle_transition_batch(
                 cfg=self.cfg,
                 store=self.environment.object_store,
                 entities=self.entities,
-                actor_row=int(active_rows[local_row]),
-                object_id=int(request.target_object_id[local_row]),
-                transition=int(request.transition[local_row]),
+                actor_rows=active_rows[rows],
+                object_ids=request.target_object_id[rows],
+                transitions=request.transition[rows],
                 tick=int(self.tick),
                 contact_radius=float(self.cfg.environment.environment_subject_object_contact_radius),
             )
-            contested_loss = bool(
-                result.contested
-                and not result.success
-                and result.failure == ObjectCustodyTransitionFailure.CONTESTED_ACCESS_LOST
-            )
-            system.record_settlement(
-                success=bool(result.success),
-                contested=bool(result.contested),
-                contested_loss=contested_loss,
-            )
-            results.append(result)
+            for result in results:
+                contested_loss = bool(
+                    result.contested
+                    and not result.success
+                    and result.failure == ObjectCustodyTransitionFailure.CONTESTED_ACCESS_LOST
+                )
+                system.record_settlement(
+                    success=bool(result.success),
+                    contested=bool(result.contested),
+                    contested_loss=contested_loss,
+                )
+        else:
+            results = ()
         self.last_subject_object_custody_action_request = request
         self.last_subject_object_custody_action_results = tuple(results)
 

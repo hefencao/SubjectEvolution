@@ -48,7 +48,7 @@ SubjectEvolution
 │   ├── [DONE] ENV-F Spatial Niche Composition：composable abiotic source/target object-cell gate 改变 process opportunity；守恒闭包保持且无 population/alive/outcome feedback
 │   ├── [DONE-STAGED] ENV-E2 Subject/Object Interaction：contact / transfer / carry(resource_store) / deposit 守恒 seam；无 hidden policy/Subject Graph producer
 │   ├── [DONE-STAGED] ENV-E3 Object Custody / Contested Access：identity-preserving exposed/contained custody；detection 与 agility contest 分离；无 social ownership world truth
-│   ├── [DONE-SUBSTRATE] ENV-E3A custody transition settlement：owner-neutral free/exposed/contained/release 物理结算；统一 attempt energy + contested-loss integrity consequence；无 reward/population/lineage/outcome feedback
+│   ├── [DONE-SUBSTRATE] ENV-E3A custody transition settlement：owner-neutral free/exposed/contained/release + same-object simultaneous symmetric arbitration；统一 attempt energy / loser integrity consequence；row order 无 winner 权；无 reward/population/lineage/outcome feedback
 │   └── [PARKED] 环境多元性正式资格审计；等待 endogenous subject interaction 与更完整 opportunity network 达到阶段门
 ├── [EVOLVE-SUBJECT] 主体能力演化代码
 │   ├── [DONE-SUBSTRATE] SUBJ-OI1 inherited interaction intent owner：ENV-D carrier + 自身状态 → NONE/CONTACT/TRANSFER/DEPOSIT；contact affordance、gene span、checkpoint/provenance 已锁定，Subject Graph consumer 关闭
