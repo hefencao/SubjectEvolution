@@ -1,0 +1,63 @@
+{
+  "schema": "se-catalytic-attribution-a3-relation-association-target-v1",
+  "stage": "CAT-A3",
+  "status": "PREREGISTERED-NONORACLE-RELATION-ASSOCIATION-CAUSAL-CUT",
+  "parent_a2_result_sha256": "81c29ea5d01687b39d094308b839c099eaaf8b1576430988a1d552fa134a24c9",
+  "parent_a2_commit_sha": "23e0e15792281dcc6dcd029f62f9e2eee560c5ce",
+  "development_seeds_excluded": [
+    3991,
+    3992
+  ],
+  "seeds": [
+    1526763822,
+    34021774,
+    514059209,
+    610832357,
+    1344254175,
+    1679448549,
+    1171441439,
+    783523517
+  ],
+  "tick_offsets": [
+    7543371,
+    4020656,
+    2063334,
+    8402188,
+    4735058,
+    7729497,
+    5295874,
+    3148038
+  ],
+  "parameters": {
+    "episodes": 12,
+    "required_sources": 7,
+    "minimum_supported_consequences": 6,
+    "capacity_per_subject": 4,
+    "max_age_ticks": 2
+  },
+  "ordinary_action_map": {
+    "REST": "attached-contained",
+    "SIGNAL": "release"
+  },
+  "association_selector_inputs": [
+    "ordinary-oi1-target-object-relation",
+    "current-physical-carrier-subject",
+    "bounded-effect-candidate-owner"
+  ],
+  "conditioning_event_identity_selector_input": false,
+  "delayed_consequence_value_selector_input": false,
+  "objective_provenance_evaluator_only": true,
+  "subject_graph_input": false,
+  "policy_modulation_input": false,
+  "live_write_authorized": false,
+  "credit_assignment_owner_claim_authorized": false,
+  "feedback_learning_claim_authorized": false,
+  "development_disclosure": [
+    "initial competing-live-effects prototype tried to establish object B while responder still carried object A; ordinary OA1 correctly prioritized the already-carried A relation and returned NO_STATE_CHANGE, so the prototype was rejected before target freeze rather than adding a study target-ID override",
+    "revised competing-live construction uses ordinary REST to contain relation A, ordinary SIGNAL to release A (leaving the current A-release effect candidate), then ordinary REST to contain relation B; this preserves OA1 target semantics and yields two live candidates on distinct relations",
+    "seed 3991 passed all six causal-cut gates after the ordinary release construction; support by arm was 11/10/10/11/12 contested consequences",
+    "seed 3992 independently passed all six gates; support by arm was 11/9/10/11/10 contested consequences"
+  ],
+  "formal_interpretation_boundary": "Passing qualifies only non-oracle delayed association from the ordinary interaction relation/current carrier to an existing bounded effect-conditioned candidate. Evaluator conditioning event identity is ground truth only and no consequence value is delivered to Subject Graph or policy.",
+  "next_if_qualified": "Audit what objective consequence fact is available to the involved Subject without causal-ID leakage, then preregister causal-cut modulation/credit ownership before any chronic feedback selection."
+}
