@@ -165,9 +165,18 @@ def clean_lines(project: Path):
 def canonicalize_tracked_worktree(project: Path):
     # Exact commits/trees live in Git's canonical object database, but a receiver's
     # core.autocrlf setting may rewrite freshly checked-out protocol text to CRLF.
-    # Re-materialize tracked files with conversion disabled after final integration;
-    # .gitattributes in the promoted tree additionally freezes LF on later checkouts.
+    # Re-materialize tracked files with conversion disabled after final integration.
+    # A disaster ZIP may also carry an index stat cache from a CRLF materialization
+    # while the archived worktree bytes are canonical LF.  `git status` can report
+    # that stat-only mismatch as modified even when hashing the file yields the
+    # exact index blob.  Because checkout-index has just overwritten every tracked
+    # path from the index itself, `git add -u` under the same no-conversion setting
+    # is safe only as an index-stat refresh.  The cached-diff guard below makes that
+    # invariant explicit: any actual blob/mode change remains a hard failure.
     run(project,"git","-c","core.autocrlf=false","checkout-index","-a","-f")
+    run(project,"git","-c","core.autocrlf=false","add","-u")
+    staged=git(project,"diff","--cached","--name-only").splitlines()
+    if staged: raise RuntimeError("canonical index refresh changed tracked content: "+json.dumps(staged))
     dirty=clean_lines(project)
     if dirty: raise RuntimeError("canonical worktree materialization is not clean: "+json.dumps(dirty))
 

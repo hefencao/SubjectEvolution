@@ -150,6 +150,33 @@ def test_replay_canonicalizes_tracked_text_with_autocrlf_enabled(tmp_path: Path)
     assert "w/lf" in eol
 
 
+def test_replay_refreshes_stale_autocrlf_index_stat_without_changing_content(tmp_path: Path) -> None:
+    source, baseline, exploration, promotion = make_source(tmp_path)
+    package = tmp_path / "handoff.zip"
+    package_exact_patch_replay(
+        source, package,
+        baseline_ref=baseline,
+        exploration_ref=exploration[-1], exploration_branch="main-exp/demo",
+        promotion_ref=promotion[-1], promotion_branch="promote/demo",
+    )
+    root = extract(package, tmp_path / "package")
+    receiver = receiver_from_source(source, tmp_path, baseline)
+    run(receiver, "git", "config", "core.autocrlf", "true")
+
+    # Simulate a disaster archive whose index stat cache came from a CRLF
+    # checkout while its archived worktree bytes are canonical LF.  The file
+    # hashes to the baseline blob but status may still report a stat-only M.
+    run(receiver, "git", "checkout-index", "-a", "-f")
+    (receiver / "base.txt").write_bytes(b"base\n")
+    assert git(receiver, "hash-object", "--path=base.txt", "base.txt") == git(receiver, "rev-parse", "HEAD:base.txt")
+
+    payload = json.loads(run(receiver, "python3", str(root / "replay.py"), "--project", str(receiver)).stdout)
+    assert payload["passed"] is True
+    assert git(receiver, "rev-parse", "main") == promotion[-1]
+    assert run(receiver, "git", "diff", "--cached", "--quiet", check=False).returncode == 0
+    assert run(receiver, "git", "status", "--porcelain", "--untracked-files=all").stdout.strip() == ""
+
+
 def test_replay_refuses_dirty_worktree_without_creating_branches(tmp_path: Path) -> None:
     source, baseline, exploration, promotion = make_source(tmp_path)
     package = tmp_path / "handoff.zip"
