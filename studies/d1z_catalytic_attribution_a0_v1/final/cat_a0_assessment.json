@@ -1,0 +1,34 @@
+{
+  "schema": "se-catalytic-attribution-a0-assessment-v1",
+  "stage": "CAT-A0",
+  "status": "QUALIFIED-OBJECTIVE-PROVENANCE-FB-COVERAGE-GAP",
+  "qualified": true,
+  "formal_result_sha256": "41d119625b7a9c3a8abe337a28155e8032b56c666a1b4394e14609a005eb5577",
+  "target_sha256": "3575ede34ea01a484a850ee58d43f878fd78c66ff171feb39eb0bea0d7b15add",
+  "qualified_sources": 8,
+  "required_sources": 7,
+  "gate_counts": {
+    "enough_real_contested_consequence_support": 8,
+    "conditioning_event_identity_is_exact": 8,
+    "requester_direct_consequence_is_objective_and_positive": 8,
+    "fb_i1_requester_fact_excludes_pre_snapshot_oi1_damage_exactly": 8,
+    "responder_one_step_event_is_overwritten_before_delayed_consequence_credit": 8,
+    "oi1_intent_identity_is_not_canonical_feedback_action_identity": 8,
+    "staged_custody_does_not_fabricate_endogenous_conditioning_event": 8,
+    "provenance_is_observer_only": 8
+  },
+  "contest_draw_fingerprints_unique": true,
+  "support_range_contested_consequences": [
+    15,
+    16
+  ],
+  "interpretation": "The observer-side custody provenance edge is exact on the endogenous cross-tick OA1->OI1 chain, while current FB-I1 demonstrably omits requester pre-snapshot OI1 damage and overwrites the responder source event before delayed counterparty consequence credit could be consumed.",
+  "route_decision": "REOPEN-NARROW-ATTRIBUTION-OWNER-ONLY",
+  "next": "Design CAT-A1 as an attribution-only, no-live-write owner over the real endogenous causal chain. It must select the exact conditioning historical action event by objective provenance, enforce subject/event identity and expiry, reject staging/no-provenance, and pass causal-cut/mismatched-event controls. Do not reuse the parked synthetic R5 scorer/calibration family as the owner.",
+  "claims_not_authorized": [
+    "credit assignment owner is qualified",
+    "eligibility live-write is authorized",
+    "feedback-dependent behavior is qualified",
+    "chronic selection is authorized"
+  ]
+}

@@ -37,3 +37,17 @@ def test_cat_a0_development_source_separates_provenance_from_credit(tmp_path: Pa
     assert result["coverage_blind_spot_exact_count"] == 16
     assert result["responder_overwrite_count"] == 16
     assert result["staged_control_conditioning_event_id"] == 0
+
+
+def test_cat_a0_formal_result_is_qualified_and_claim_bounded() -> None:
+    result_path = ROOT / "studies/d1z_catalytic_attribution_a0_v1/final/catalytic_attribution_a0_result.json"
+    assessment_path = ROOT / "studies/d1z_catalytic_attribution_a0_v1/final/cat_a0_assessment.json"
+    result = json.loads(result_path.read_text(encoding="utf-8"))
+    assessment = json.loads(assessment_path.read_text(encoding="utf-8"))
+    assert result["qualified"] is True
+    assert result["qualified_sources"] == 8
+    assert result["required_sources"] == 7
+    assert all(count == 8 for count in result["gate_counts"].values())
+    assert result["contest_draw_fingerprints_unique"] is True
+    assert assessment["route_decision"] == "REOPEN-NARROW-ATTRIBUTION-OWNER-ONLY"
+    assert "credit assignment owner is qualified" in assessment["claims_not_authorized"]
