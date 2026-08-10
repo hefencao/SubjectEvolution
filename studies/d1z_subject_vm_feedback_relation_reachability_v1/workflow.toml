@@ -1,0 +1,25 @@
+schema = "se-study-workflow-v1"
+study_id = "d1z_subject_vm_feedback_relation_reachability_v1"
+title = "Clean-graph feedback relation reachability"
+validation_profile = "full"
+[parameters.target]
+type = "path"
+default = "protocols/targets/subject_vm_feedback_relation_reachability_v1.json"
+[parameters.analysis_root]
+type = "path"
+default = "analyses/d1z_subject_vm_feedback_relation_reachability_v1/final"
+[parameters.output]
+type = "result-path"
+default = "subject_vm_feedback_relation_reachability_results.zip"
+[steps.verify-target]
+description = "Verify no-selection clean founder, SG-06A/FB-I2 mutation contract and role-family motif gate."
+command = ["python", "-m", "se.experiments.subject_vm_feedback_relation_reachability", "verify-target", "--target", "{target}"]
+[steps.run-formal]
+description = "Run three controlled zero/topology-only/joint variation sources."
+command = ["python", "-m", "se.experiments.subject_vm_feedback_relation_reachability", "run", "--target", "{target}", "--output-root", "{analysis_root}", "--overwrite"]
+[steps.status]
+description = "Report complete/qualified without treating a negative scientific result as execution failure."
+command = ["python", "-m", "se.experiments.subject_vm_feedback_relation_reachability", "status", "--target", "{target}", "--output-root", "{analysis_root}"]
+[steps.pack-results]
+description = "Package frozen target, three seed records, report and manifest."
+command = ["python", "-m", "se.experiments.subject_vm_feedback_relation_reachability", "pack-results", "--target", "{target}", "--output-root", "{analysis_root}", "--output", "{output}"]
