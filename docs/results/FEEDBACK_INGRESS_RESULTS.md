@@ -38,3 +38,13 @@ consequence-only intervention 保持 holder、event identity 与上一实际 Act
 这不是“relation search space 不存在”：冻结 panel 已实际观察到 motif；失败的是**从全空图仅靠 mutation 在固定六代内跨 source 稳定提供 compositional standing variation**。禁止通过增加 replacement、提高 mutation probability 或挑 seed rescue。按 COMM-C8a→C8b/C8b2 已接受的治理先例，下一 prerequisite 可使用 study-only、role-free、behavior-neutral generic mixing standing variation，但 founder feedback ports 必须保持全空，bootstrap 本身不得称为 evolved topology 或 feedback learning。
 
 机器决定：`protocols/decisions/subject_vm_feedback_relation_reachability_v1.json`。
+
+## Role-free feedback mixing standing variation
+
+clean-graph relation-reachability 仅 `1/3` 通过后，没有增加 replacement 或 mutation rate rescue，而是按 COMM-C8a→C8b2 的既有治理先例冻结 study-only standing variation。bootstrap 对 64 founder 使用 stable entity identity 派生的 8-node/8-edge directed mixing cycle，每个 Action output coordinate 恰好出现一次；generic input、feedback、recall、signal、target 全空，bias/state 为零，因此 founder Action contribution 精确为零。bootstrap 不读取世界状态、outcome、lineage performance 或语义角色。target SHA=`ab708367896f70d2acb1f2dd3e5bcdf12aed97f4b4620ffade49a849ee5783db`。
+
+正式三个新 seed `619543988 / 915933161 / 1444090020` 全部通过。zero-feedback-mutation control 始终保持 0 feedback path；FB-I2 variation 三代后 final joint Action-family+Fact-family readout-ancestry subject 为 `12/12/11`，全程 joint exposure 为 `18/18/15`。stable-ID row permutation、8-node/8-edge topology exact inheritance、closed-form topology/feedback cost、clone/checkpoint/repeatability 全部 exact。study SHA=`67872f7d641dfbe1f4576cbc1e739c4c5827edf693d77c225315f0d183ae91e9`。
+
+因此只资格化：**role-free、behavior-neutral generic mixing standing variation 可以稳定提供 feedback relation 搜索空间**。该 topology 是 study-only bootstrap，不是 evolved topology；结果没有 fitness selection，也不证明 feedback learning/RL。下一 selection 协议不得再以 total path count 单独过门，应加入 structure-only acute correspondence sensitivity，使 generic structure drift 本身不能构成成功。
+
+机器决定：`protocols/decisions/subject_vm_feedback_mixing_standing_variation_v1.json`。

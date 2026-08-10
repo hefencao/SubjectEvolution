@@ -1,0 +1,63 @@
+{
+  "schema": "se-subject-vm-feedback-mixing-standing-variation-decision-v1",
+  "status": "QUALIFIED-STUDY-ONLY-ROLE-FREE-MIXING-STANDING-VARIATION",
+  "project_version": "0.193.0",
+  "task_title": "[MAIN-EXP] subject-vm: qualify role-free feedback mixing standing variation",
+  "dependency_relation_study_sha256": "ba586f082150b805663870ac0c060614c5ca2368443b315f45e304446c8d271f",
+  "target_sha256": "ab708367896f70d2acb1f2dd3e5bcdf12aed97f4b4620ffade49a849ee5783db",
+  "study_sha256": "67872f7d641dfbe1f4576cbc1e739c4c5827edf693d77c225315f0d183ae91e9",
+  "valid_seed_count": 3,
+  "qualified_seed_count": 3,
+  "qualified": true,
+  "seed_summary": [
+    {
+      "seed": 619543988,
+      "final_action_feedback_subjects": 22,
+      "final_fact_feedback_subjects": 44,
+      "final_joint_readout_subjects": 12,
+      "joint_motif_exposures": 18,
+      "final_feedback_paths": 76
+    },
+    {
+      "seed": 915933161,
+      "final_action_feedback_subjects": 21,
+      "final_fact_feedback_subjects": 45,
+      "final_joint_readout_subjects": 12,
+      "joint_motif_exposures": 18,
+      "final_feedback_paths": 81
+    },
+    {
+      "seed": 1444090020,
+      "final_action_feedback_subjects": 17,
+      "final_fact_feedback_subjects": 45,
+      "final_joint_readout_subjects": 11,
+      "joint_motif_exposures": 15,
+      "final_feedback_paths": 83
+    }
+  ],
+  "bootstrap_contract": {
+    "nodes_per_founder": 8,
+    "edges_per_founder": 8,
+    "all_action_outputs_once": true,
+    "generic_input_empty": true,
+    "feedback_empty_at_founder": true,
+    "recall_signal_target_empty": true,
+    "zero_bias_state": true,
+    "zero_action_contribution_before_feedback": true,
+    "stable_identity_row_permutation_invariant": true,
+    "world_outcome_lineage_role_used": false,
+    "bootstrap_is_study_only": true,
+    "bootstrap_is_evolved_result": false
+  },
+  "authorization": {
+    "role_free_mixing_standing_variation_substrate": true,
+    "robust_feedback_relation_standing_variation_supply": true,
+    "bootstrap_as_evolved_topology": false,
+    "fitness_selection": false,
+    "feedback_learning": false,
+    "reinforcement_learning": false,
+    "de_novo_topology_origin": false
+  },
+  "interpretation": "All three frozen seeds pass the study-only bootstrap gate. The zero-feedback-mutation control remains feedback-empty and behavior-zero, while FB-I2 variation alone creates Action-family and Fact-family feedback paths and joint readout ancestry in every source on an identity-derived eight-node/eight-edge generic recurrent mixing scaffold. This qualifies a role-free standing-variation substrate, not topology origin or feedback learning.",
+  "next_gate": "Preregister chronic intact-vs-consequence-shuffle selection from a shared role-free standing-variation source. Do not use total path count alone as the selection claim. Add a structure-only acute correspondence-sensitivity evaluation so generic topology/path drift cannot by itself qualify feedback use; any study-only feedback-path standing variation must be stable-ID balanced, outcome-free and explicitly not an evolved result."
+}
