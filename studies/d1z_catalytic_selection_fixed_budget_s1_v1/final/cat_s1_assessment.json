@@ -1,0 +1,81 @@
+{
+  "schema": "se-catalytic-selection-fixed-budget-s1-assessment-v1",
+  "stage": "CAT-S1",
+  "status": "QUALIFIED-CONTROLLED-CATALYTIC-LIFECYCLE-GRADIENT",
+  "qualified": true,
+  "qualified_sources": 8,
+  "required_sources": 7,
+  "raw_result_sha256": "736a17d4a3731b42d83008987dec4e55493fda46bdd2f899cb346f13c601dc8e",
+  "target_sha256": "2a8b53c800d8183f2ec68e586bde3e75d0a6e121e076a578e081d9bee1edde3c",
+  "gate_counts": {
+    "effective_births_above_each_baseline": 8,
+    "effective_births_at_least_two_x_each_baseline": 8,
+    "effective_alive_above_each_baseline": 8,
+    "effective_requester_damage_above_random_and_exposed": 8,
+    "random_persists_without_population_takeover": 8,
+    "random_exercises_effective_contest_response": 8,
+    "fixed_opportunity_budget_not_population_scaled": 8,
+    "exposed_pressure_persists_under_ineffective_response": 8,
+    "exposed_long_horizon_survival_or_reproduction_failure": 8,
+    "effective_not_capacity_saturated": 8,
+    "no_transition_failure_at_selection_horizon": 8
+  },
+  "source_independence": {
+    "context-effective": true,
+    "frozen-random-action": true,
+    "always-contained": true,
+    "always-exposed": true
+  },
+  "formal_summary": {
+    "context_effective_selection_alive_range": [
+      54,
+      59
+    ],
+    "context_effective_selection_births_range": [
+      22,
+      27
+    ],
+    "context_effective_requester_damage_range": [
+      32.0,
+      32.0
+    ],
+    "frozen_random_persistence_alive_range": [
+      25,
+      31
+    ],
+    "frozen_random_persistence_births_range": [
+      0,
+      3
+    ],
+    "frozen_random_effective_hits_range": [
+      700,
+      730
+    ],
+    "always_contained_selection_births_range": [
+      0,
+      2
+    ],
+    "always_exposed_persistence_alive_range": [
+      2,
+      6
+    ],
+    "always_exposed_persistence_births_range": [
+      0,
+      0
+    ],
+    "always_exposed_pressure_alive_range": [
+      32,
+      32
+    ],
+    "selection_opportunity_events_per_arm": 3840
+  },
+  "interpretation": "CAT-S1 qualifies only the controlled fixed-budget objective lifecycle gradient: effective response expands and removes requesters through objective consequence, frozen-random action persists weakly through rare effective hits, static ineffective exposed response loses survival/reproduction, fixed supply does not scale with focal population, and pressure persists absent effective responder consequence.",
+  "claims_not_authorized": [
+    "ordinary role-symmetric ecology",
+    "endogenous contest initiation",
+    "feedback-dependent behavior",
+    "chronic feedback selection",
+    "general reinforcement learning"
+  ],
+  "next_boundary": "Build a new independently preregistered role-symmetric source-health panel with one reproducing population, fixed global opportunity supply, transient requester/responder relations, and no persistent focal/pressure identity. Retain random/static/action-recoding controls and do not authorize chronic feedback selection yet."
+}
