@@ -12,6 +12,10 @@ from .activation import SubjectVMActivationResult, execute_activation
 from .activation_contribution import snapshot_temporary_write_lineage
 from .config import SubjectVMConfig
 from .eligibility import SubjectVMLocalEligibilityUsage
+from .interaction_event_reception import (
+    SubjectVMInteractionEventReceptionOwner,
+    SubjectVMInteractionReceptionBatch,
+)
 from .feedback_ingress import (
     SubjectVMFeedbackIngressAccounting,
     SubjectVMFeedbackPhysicalCostBatch,
@@ -73,7 +77,8 @@ RUNTIME_SCHEMA_V13 = "se-subject-vm-runtime-v13"
 RUNTIME_SCHEMA_V14 = "se-subject-vm-runtime-v14"
 RUNTIME_SCHEMA_V15 = "se-subject-vm-runtime-v15"
 RUNTIME_SCHEMA_V16 = "se-subject-vm-runtime-v16"
-RUNTIME_SCHEMA = "se-subject-vm-runtime-v17"
+RUNTIME_SCHEMA_V17 = "se-subject-vm-runtime-v17"
+RUNTIME_SCHEMA = "se-subject-vm-runtime-v18"
 
 
 @dataclass(frozen=True)
@@ -271,6 +276,7 @@ class SubjectVMRuntime:
         thought_event_arena: SubjectVMThoughtEventArena | None = None,
         live_write_ledger: SubjectVMLiveWriteLedger | None = None,
         evaluation_ledger: SubjectVMEvaluationLedger | None = None,
+        interaction_event_reception_owner: SubjectVMInteractionEventReceptionOwner | None = None,
         restore_mode: str = "initialized",
         activation_accounting: SubjectVMActivationAccounting | None = None,
         trace_accounting: SubjectVMTraceAccounting | None = None,
@@ -289,6 +295,7 @@ class SubjectVMRuntime:
         self.thought_event_arena = thought_event_arena
         self.live_write_ledger = live_write_ledger
         self.evaluation_ledger = evaluation_ledger
+        self.interaction_event_reception_owner = interaction_event_reception_owner
         self.restore_mode = str(restore_mode)
         self.activation_accounting = (
             activation_accounting or SubjectVMActivationAccounting()
@@ -340,6 +347,8 @@ class SubjectVMRuntime:
             raise ValueError("subject_vm runtime live-write configuration/ledger disagrees")
         if cfg.evaluation_enabled != (evaluation_ledger is not None):
             raise ValueError("subject_vm runtime evaluation configuration/ledger disagrees")
+        if cfg.interaction_event_reception.enabled != (interaction_event_reception_owner is not None):
+            raise ValueError("subject_vm interaction-event reception configuration/owner disagrees")
 
     @classmethod
     def initialize(
@@ -380,6 +389,14 @@ class SubjectVMRuntime:
         )
         if evaluation_ledger is not None:
             evaluation_ledger.initialize_rows(rows)
+        interaction_event_reception_owner = (
+            SubjectVMInteractionEventReceptionOwner(
+                capacity_per_subject=cfg.interaction_event_reception.capacity_per_subject,
+                retention_ticks=cfg.interaction_event_reception.retention_ticks,
+            )
+            if cfg.interaction_event_reception.enabled
+            else None
+        )
         mode = (
             "initialized-stage3c5-empty"
             if cfg.evaluation_enabled
@@ -409,6 +426,7 @@ class SubjectVMRuntime:
             thought_event_arena=thought_event_arena,
             live_write_ledger=live_write_ledger,
             evaluation_ledger=evaluation_ledger,
+            interaction_event_reception_owner=interaction_event_reception_owner,
             restore_mode=mode,
         )
 
@@ -429,12 +447,36 @@ class SubjectVMRuntime:
         return self.cfg.feedback_ingress.enabled
 
     @property
+    def interaction_event_reception_enabled(self) -> bool:
+        return self.cfg.interaction_event_reception.enabled
+
+    @property
     def thought_event_enabled(self) -> bool:
         return self.cfg.thought_event_enabled
 
     @property
     def thought_event_recall_enabled(self) -> bool:
         return self.cfg.thought_event_recall_enabled
+
+    def enqueue_interaction_events(self, batch, *, settle_tick: int) -> None:
+        if self.interaction_event_reception_owner is None:
+            return
+        self.interaction_event_reception_owner.enqueue(batch, settle_tick=int(settle_tick))
+
+    def advance_interaction_event_reception(
+        self, *, tick: int, alive: np.ndarray, entity_ids: np.ndarray, subject_ids: np.ndarray
+    ) -> SubjectVMInteractionReceptionBatch | None:
+        if self.interaction_event_reception_owner is None:
+            return None
+        return self.interaction_event_reception_owner.advance(
+            tick=int(tick), alive=alive, entity_ids=entity_ids, subject_ids=subject_ids
+        )
+
+    @property
+    def last_interaction_event_reception(self) -> SubjectVMInteractionReceptionBatch | None:
+        if self.interaction_event_reception_owner is None:
+            return None
+        return self.interaction_event_reception_owner.last_reception
 
     @property
     def signal_projection_enabled(self) -> bool:
@@ -1048,6 +1090,8 @@ class SubjectVMRuntime:
             self.live_write_ledger.clear_rows(normalized)
         if self.evaluation_ledger is not None:
             self.evaluation_ledger.clear_rows(normalized)
+        if self.interaction_event_reception_owner is not None:
+            self.interaction_event_reception_owner.release_subjects(subject_ids[normalized])
         release_dead_rows(
             self.storage,
             rows=normalized,
@@ -1101,6 +1145,8 @@ class SubjectVMRuntime:
             "signal_target_projection_accounting": asdict(self.signal_target_projection_accounting),
             "storage": self.storage.snapshot_state(),
         }
+        if self.interaction_event_reception_owner is not None:
+            payload["interaction_event_reception"] = self.interaction_event_reception_owner.snapshot_state()
         if self.trace_enabled:
             assert self.trace_storage is not None
             payload["trace_accounting"] = asdict(self.trace_accounting)
@@ -1155,6 +1201,7 @@ class SubjectVMRuntime:
         schema = payload.get("schema")
         if schema not in {
             RUNTIME_SCHEMA,
+            RUNTIME_SCHEMA_V17,
             RUNTIME_SCHEMA_V16,
             RUNTIME_SCHEMA_V15,
             RUNTIME_SCHEMA_V14,
@@ -1203,7 +1250,7 @@ class SubjectVMRuntime:
         )
         compatibility_empty_thought_event = (
             cfg.thought_event_enabled
-            and schema not in {RUNTIME_SCHEMA, RUNTIME_SCHEMA_V16, RUNTIME_SCHEMA_V12}
+            and schema not in {RUNTIME_SCHEMA, RUNTIME_SCHEMA_V17, RUNTIME_SCHEMA_V16, RUNTIME_SCHEMA_V12}
         )
         if schema == RUNTIME_SCHEMA_V1:
             expected_contract = STAGE1_DEVICE_CONTRACT.schema
@@ -1352,7 +1399,7 @@ class SubjectVMRuntime:
                 )
             thought_event_arena.validate_owners(alive, entity_ids, subject_ids)
         thought_event_recall_accounting = SubjectVMThoughtEventRecallAccounting()
-        if cfg.thought_event_recall_enabled and schema in {RUNTIME_SCHEMA, RUNTIME_SCHEMA_V16, RUNTIME_SCHEMA_V15, RUNTIME_SCHEMA_V14, RUNTIME_SCHEMA_V13}:
+        if cfg.thought_event_recall_enabled and schema in {RUNTIME_SCHEMA, RUNTIME_SCHEMA_V17, RUNTIME_SCHEMA_V16, RUNTIME_SCHEMA_V15, RUNTIME_SCHEMA_V14, RUNTIME_SCHEMA_V13}:
             recall_raw = payload.get("thought_event_recall_accounting", {})
             thought_event_recall_accounting = SubjectVMThoughtEventRecallAccounting(
                 **{
@@ -1411,6 +1458,17 @@ class SubjectVMRuntime:
                 evaluation_ledger = SubjectVMEvaluationLedger.from_snapshot(
                     cfg.evaluation, entity_capacity, payload["evaluation_ledger"]
                 )
+        interaction_event_reception_owner = None
+        if cfg.interaction_event_reception.enabled:
+            reception_payload = payload.get("interaction_event_reception")
+            if reception_payload is None:
+                interaction_event_reception_owner = SubjectVMInteractionEventReceptionOwner(
+                    capacity_per_subject=cfg.interaction_event_reception.capacity_per_subject,
+                    retention_ticks=cfg.interaction_event_reception.retention_ticks,
+                )
+                restore_mode = "compatibility-empty-interaction-event-reception-rebuild"
+            else:
+                interaction_event_reception_owner = SubjectVMInteractionEventReceptionOwner.from_snapshot(reception_payload)
         return cls(
             cfg,
             entity_capacity,
@@ -1419,6 +1477,7 @@ class SubjectVMRuntime:
             thought_event_arena=thought_event_arena,
             live_write_ledger=live_write_ledger,
             evaluation_ledger=evaluation_ledger,
+            interaction_event_reception_owner=interaction_event_reception_owner,
             restore_mode=restore_mode,
             activation_accounting=activation_accounting,
             trace_accounting=trace_accounting,
@@ -1463,6 +1522,8 @@ class SubjectVMRuntime:
             "eligibility_accounting": asdict(self.eligibility_accounting),
             "topology_evolution_accounting": asdict(self.topology_evolution_accounting),
             "feedback_ingress_accounting": asdict(self.feedback_ingress_accounting),
+            "interaction_event_reception_enabled": self.interaction_event_reception_enabled,
+            "interaction_event_reception": (None if self.interaction_event_reception_owner is None else self.interaction_event_reception_owner.diagnostics()),
             "signal_projection_accounting": asdict(self.signal_projection_accounting),
             "signal_target_projection_accounting": asdict(self.signal_target_projection_accounting),
             "trace_storage": (
@@ -1506,6 +1567,9 @@ class SubjectVMRuntime:
             ),
             evaluation_ledger=(
                 None if self.evaluation_ledger is None else self.evaluation_ledger.clone()
+            ),
+            interaction_event_reception_owner=(
+                None if self.interaction_event_reception_owner is None else self.interaction_event_reception_owner.clone()
             ),
             restore_mode=self.restore_mode,
             activation_accounting=SubjectVMActivationAccounting(

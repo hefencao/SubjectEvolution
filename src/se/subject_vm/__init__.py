@@ -81,6 +81,8 @@ from .config import (
     SUBJECT_VM_FEEDBACK_INGRESS_EVOLUTION_SCHEMA,
     SUBJECT_VM_FEEDBACK_INGRESS_PHYSICAL_COST_DISABLED_SCHEMA,
     SUBJECT_VM_FEEDBACK_INGRESS_PHYSICAL_COST_SCHEMA,
+    SUBJECT_VM_INTERACTION_EVENT_RECEPTION_DISABLED_SCHEMA,
+    SUBJECT_VM_INTERACTION_EVENT_RECEPTION_SCHEMA,
     SUBJECT_VM_FEEDBACK_ACTION_WIDTH,
     SUBJECT_VM_FEEDBACK_EVENT_WIDTH,
     SUBJECT_VM_TOPOLOGY_EVOLUTION_DISABLED_SCHEMA,
@@ -157,6 +159,7 @@ from .config import (
     SubjectVMFeedbackIngressConfig,
     SubjectVMFeedbackIngressEvolutionConfig,
     SubjectVMFeedbackIngressPhysicalCostConfig,
+    SubjectVMInteractionEventReceptionConfig,
     SubjectVMTopologyEvolutionConfig,
     SubjectVMTopologyPhysicalCostConfig,
     SubjectVMTraceConfig,
@@ -212,6 +215,13 @@ from .effect_eligibility import (
     SubjectVMEffectEligibilityAccounting,
     SubjectVMEffectEligibilityCandidate,
     SubjectVMEffectEligibilityOwner,
+)
+from .interaction_event_reception import (
+    INTERACTION_EVENT_RECEPTION_SCHEMA,
+    SubjectVMInteractionEventReceptionOwner,
+    SubjectVMInteractionReceptionAccounting,
+    SubjectVMInteractionReceptionBatch,
+    SubjectVMReceivedInteractionEvent,
 )
 from .eligibility import (
     SubjectVMLocalEligibilityUsage,

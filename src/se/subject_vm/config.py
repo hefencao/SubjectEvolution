@@ -62,6 +62,8 @@ SUBJECT_VM_FEEDBACK_INGRESS_EVOLUTION_DISABLED_SCHEMA = "disabled"
 SUBJECT_VM_FEEDBACK_INGRESS_EVOLUTION_SCHEMA = "bounded-heritable-feedback-ingress-v1"
 SUBJECT_VM_FEEDBACK_INGRESS_PHYSICAL_COST_DISABLED_SCHEMA = "disabled"
 SUBJECT_VM_FEEDBACK_INGRESS_PHYSICAL_COST_SCHEMA = "feedback-ingress-physical-energy-v1"
+SUBJECT_VM_INTERACTION_EVENT_RECEPTION_DISABLED_SCHEMA = "disabled"
+SUBJECT_VM_INTERACTION_EVENT_RECEPTION_SCHEMA = "bounded-object-interaction-event-reception-v1"
 SUBJECT_VM_SIGNAL_PROJECTION_DISABLED_SCHEMA = "disabled"
 SUBJECT_VM_SIGNAL_PROJECTION_SCHEMA = "bounded-role-neutral-node-carrier-v1"
 SUBJECT_VM_SIGNAL_PROJECTION_EVOLUTION_DISABLED_SCHEMA = "disabled"
@@ -476,6 +478,16 @@ class SubjectVMFeedbackIngressConfig:
     physical_cost: SubjectVMFeedbackIngressPhysicalCostConfig = SubjectVMFeedbackIngressPhysicalCostConfig()
 
 @dataclass(frozen=True)
+class SubjectVMInteractionEventReceptionConfig:
+    """Bounded low-semantic interaction-event reception without graph consumption."""
+
+    schema: str = SUBJECT_VM_INTERACTION_EVENT_RECEPTION_DISABLED_SCHEMA
+    enabled: bool = False
+    capacity_per_subject: int = 0
+    retention_ticks: int = 0
+
+
+@dataclass(frozen=True)
 class SubjectVMSignalProjectionEvolutionConfig:
     """Heritable role-neutral carrier-port mutation contract."""
 
@@ -616,6 +628,7 @@ class SubjectVMConfig:
     thought_event: SubjectVMThoughtEventConfig = SubjectVMThoughtEventConfig()
     topology_evolution: SubjectVMTopologyEvolutionConfig = SubjectVMTopologyEvolutionConfig()
     feedback_ingress: SubjectVMFeedbackIngressConfig = SubjectVMFeedbackIngressConfig()
+    interaction_event_reception: SubjectVMInteractionEventReceptionConfig = SubjectVMInteractionEventReceptionConfig()
     signal_projection: SubjectVMSignalProjectionConfig = SubjectVMSignalProjectionConfig()
     signal_target_projection: SubjectVMSignalTargetProjectionConfig = SubjectVMSignalTargetProjectionConfig()
 
@@ -1276,6 +1289,23 @@ def _load_feedback_ingress_config(raw: Any) -> SubjectVMFeedbackIngressConfig:
     )
 
 
+def _load_interaction_event_reception_config(raw: Any) -> SubjectVMInteractionEventReceptionConfig:
+    if raw is None:
+        return SubjectVMInteractionEventReceptionConfig()
+    if not isinstance(raw, Mapping):
+        raise ValueError("subject_vm.interaction_event_reception must be an object")
+    allowed = {"schema", "enabled", "capacity_per_subject", "retention_ticks"}
+    unknown = sorted(set(raw) - allowed)
+    if unknown:
+        raise ValueError(f"unknown subject_vm.interaction_event_reception fields: {unknown}")
+    return SubjectVMInteractionEventReceptionConfig(
+        schema=str(raw.get("schema", SUBJECT_VM_INTERACTION_EVENT_RECEPTION_DISABLED_SCHEMA)),
+        enabled=bool(raw.get("enabled", False)),
+        capacity_per_subject=int(raw.get("capacity_per_subject", 0)),
+        retention_ticks=int(raw.get("retention_ticks", 0)),
+    )
+
+
 def _load_signal_projection_evolution_config(raw: Any) -> SubjectVMSignalProjectionEvolutionConfig:
     if raw is None:
         return SubjectVMSignalProjectionEvolutionConfig()
@@ -1480,6 +1510,7 @@ def load_subject_vm_config(raw: Mapping[str, Any] | None) -> SubjectVMConfig:
         "thought_event",
         "topology_evolution",
         "feedback_ingress",
+        "interaction_event_reception",
         "signal_projection",
         "signal_target_projection",
     }
@@ -1531,6 +1562,7 @@ def load_subject_vm_config(raw: Mapping[str, Any] | None) -> SubjectVMConfig:
         thought_event=_load_thought_event_config(raw.get("thought_event")),
         topology_evolution=_load_topology_evolution_config(raw.get("topology_evolution")),
         feedback_ingress=_load_feedback_ingress_config(raw.get("feedback_ingress")),
+        interaction_event_reception=_load_interaction_event_reception_config(raw.get("interaction_event_reception")),
         signal_projection=_load_signal_projection_config(raw.get("signal_projection")),
         signal_target_projection=_load_signal_target_projection_config(raw.get("signal_target_projection")),
     )
@@ -2174,6 +2206,20 @@ def _validate_disabled_feedback_ingress(cfg: SubjectVMFeedbackIngressConfig) -> 
         raise ValueError("disabled subject_vm feedback ingress requires exact defaults")
 
 
+def _validate_interaction_event_reception(cfg: SubjectVMInteractionEventReceptionConfig) -> None:
+    if cfg.schema != SUBJECT_VM_INTERACTION_EVENT_RECEPTION_SCHEMA or not cfg.enabled:
+        raise ValueError("enabled interaction event reception requires the approved schema")
+    if not 1 <= int(cfg.capacity_per_subject) <= 64:
+        raise ValueError("interaction event reception capacity_per_subject must be in [1,64]")
+    if not 1 <= int(cfg.retention_ticks) <= 65535:
+        raise ValueError("interaction event reception retention_ticks must be in [1,65535]")
+
+
+def _validate_disabled_interaction_event_reception(cfg: SubjectVMInteractionEventReceptionConfig) -> None:
+    if cfg != SubjectVMInteractionEventReceptionConfig():
+        raise ValueError("disabled interaction event reception requires exact defaults")
+
+
 def _validate_signal_projection(cfg: SubjectVMSignalProjectionConfig) -> None:
     if cfg.schema != SUBJECT_VM_SIGNAL_PROJECTION_SCHEMA or not cfg.enabled:
         raise ValueError("enabled subject_vm signal projection requires the approved schema")
@@ -2269,6 +2315,10 @@ def validate_subject_vm_config(cfg: SubjectVMConfig) -> None:
                 raise ValueError("subject_vm feedback ingress requires active graph execution")
         else:
             _validate_disabled_feedback_ingress(cfg.feedback_ingress)
+        if cfg.interaction_event_reception.enabled:
+            _validate_interaction_event_reception(cfg.interaction_event_reception)
+        else:
+            _validate_disabled_interaction_event_reception(cfg.interaction_event_reception)
         if cfg.signal_projection.enabled:
             _validate_signal_projection(cfg.signal_projection)
             if not cfg.activation_enabled:
@@ -2453,6 +2503,7 @@ def validate_subject_vm_config(cfg: SubjectVMConfig) -> None:
     _validate_disabled_thought_event(cfg.thought_event)
     _validate_disabled_topology_evolution(cfg.topology_evolution)
     _validate_disabled_feedback_ingress(cfg.feedback_ingress)
+    _validate_disabled_interaction_event_reception(cfg.interaction_event_reception)
     _validate_disabled_signal_projection(cfg.signal_projection)
 
 
@@ -2832,6 +2883,18 @@ def _disabled_feedback_ingress_payload(value: Any) -> bool:
     )
 
 
+def _disabled_interaction_event_reception_payload(value: Any) -> bool:
+    if value is None:
+        return True
+    return (
+        isinstance(value, Mapping)
+        and value.get("schema") == SUBJECT_VM_INTERACTION_EVENT_RECEPTION_DISABLED_SCHEMA
+        and value.get("enabled") is False
+        and int(value.get("capacity_per_subject", 0)) == 0
+        and int(value.get("retention_ticks", 0)) == 0
+    )
+
+
 def _disabled_signal_projection_payload(value: Any) -> bool:
     if value is None:
         return True
@@ -2982,6 +3045,10 @@ def strip_disabled_subject_vm_section(payload: dict[str, Any]) -> dict[str, Any]
         section.get("feedback_ingress")
     ):
         section.pop("feedback_ingress", None)
+    if isinstance(section, dict) and _disabled_interaction_event_reception_payload(
+        section.get("interaction_event_reception")
+    ):
+        section.pop("interaction_event_reception", None)
     if isinstance(section, dict) and _disabled_signal_projection_payload(
         section.get("signal_projection")
     ):

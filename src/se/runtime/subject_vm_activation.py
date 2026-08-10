@@ -38,6 +38,12 @@ def subject_vm_action_potentials(
 ) -> np.ndarray | None:
     """Return bounded potentials only when an expressed Stage-2 graph exists."""
     runtime = simulation.subject_vm
+    runtime.advance_interaction_event_reception(
+        tick=simulation.tick,
+        alive=simulation.entities.alive,
+        entity_ids=simulation.entities.entity_id,
+        subject_ids=simulation.entities.primary_subject_id,
+    )
     runtime.advance_thought_events(active, tick=simulation.tick)
     runtime.clear_recall_physical_cost_batch()
     if not runtime.has_expressed_graph(active):
