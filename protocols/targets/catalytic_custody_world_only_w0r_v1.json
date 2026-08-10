@@ -1,0 +1,53 @@
+{
+  "schema": "se-catalytic-custody-world-only-w0r-target-v1",
+  "status": "PREREGISTERED_SOURCE_INDEPENDENCE_CORRECTION",
+  "stage": "CAT-W0R",
+  "parent_substrate_sha": "a6fc9fa482fc749e5782e1831350af8f3b9814c0",
+  "w0_target_sha256": "7c535bd73e34d69ad9de477ccb36fa7842bb906c54af6bdc13e0010fbe60708b",
+  "w0_raw_result_sha256": "e4e4f9ffb23e51ca829649ace73c6d362267cb6f07b5bf1c28bc182e3f6e0a5c",
+  "w0_independence_decision_sha256": "7d964f183a532885e947e83b8cd5456325aca8ea77870f976e607e9b1e0095a9",
+  "correction_scope": "source independence only; no physical parameter, policy arm, episode count or directional gate changes from W0",
+  "base_config": "configs/mvp_short_object_custody_contested_access_v1.json",
+  "base_config_sha256": "6d962047daa3df3a19c6c47ce3149627f804db8bc9cf0fa116e2563f98e559e1",
+  "seeds": [1555194658, 1405200525, 153976664, 352872624, 383931964, 1808548134, 1059205313, 896363427],
+  "tick_offsets": [5356281, 8771479, 4088721, 1215041, 9380734, 6119951, 7398052, 2666016],
+  "tick_offset_derivation": "100000 + uint32(sha256(parent substrate | CAT-W0R | contest-tick-offset | source index)[0:4]) mod 10000000",
+  "source_independence_contract": "world_tick = preregistered source tick_offset + episode; these world ticks enter the existing actor_id/carrier_id/object_id/tick contested-access draw key; source tick ranges are pairwise disjoint and both role orientations require unique draw fingerprints across sources",
+  "orientations": ["row0-carrier/row1-challenger", "row1-carrier/row0-challenger"],
+  "policies": ["context-sensitive", "always-contained", "always-exposed", "frozen-random"],
+  "parameters": {
+    "episodes_per_orientation": 64,
+    "contest_period": 2,
+    "contest_phase": 0,
+    "transition_energy_cost": 0.005,
+    "contained_maintenance_energy_cost": 0.01,
+    "contested_failure_integrity_cost": 0.03,
+    "episode_material": 0.05,
+    "transfer_request_amount": 0.05,
+    "required_directional_sources": 7
+  },
+  "context_schedule": "local episode_index mod 2 == 0 is contest; source-specific world tick only changes the already-existing deterministic contest draw",
+  "frozen_random_policy": "fresh CAT-W0R sha256 schedule, context-blind and outcome-blind",
+  "no_scalar_reward": true,
+  "environment_adaptive_to_alive_population_lineage_or_outcome": false,
+  "feedback_learning_claim_authorized": false,
+  "qualification_gate": {
+    "source_draw_fingerprints_unique_in_both_orientations": true,
+    "source_tick_ranges_pairwise_disjoint": true,
+    "minimum_sources_context_energy_burden_below_always_contained": 7,
+    "minimum_sources_context_contest_material_loss_below_always_exposed": 7,
+    "minimum_sources_always_contained_matches_context_contest_protection": 7,
+    "minimum_sources_always_exposed_energy_burden_below_context": 7,
+    "all_sources_random_exercises_both_modes": true,
+    "all_sources_both_role_orientations_executed": true
+  },
+  "what_qualification_does_not_authorize": [
+    "feedback-dependent behavior",
+    "general reinforcement learning",
+    "evolutionary fitness advantage",
+    "random-policy turnover viability",
+    "memory/feedback identifiability",
+    "canonical Action-index shortcut exclusion"
+  ],
+  "next_if_qualified": "new no-learning ecological turnover/source-health target with endogenous observable context and random/static policies; no study helper may choose the effective custody mode"
+}
