@@ -93,6 +93,7 @@ from ..metrics import MetricsWriter
 from .interest_feedback import commit_knowledge_verification_interest
 from .knowledge_feedback_correspondence import shuffle_knowledge_feedback_correspondence
 from .subject_vm_recall_cost import add_subject_vm_recall_physical_cost
+from .subject_vm_topology_cost import add_subject_vm_topology_physical_cost
 from .subject_vm_feedback_cost import add_subject_vm_feedback_physical_cost
 from .subject_vm_association_cost import settle_subject_vm_association_physical_cost
 from .resource_sensing import (
@@ -1991,6 +1992,7 @@ class Simulation(SubjectObjectMovementMixin, SubjectObjectIntentMixin, SubjectOb
             )
             cost = cost.astype(np.float64) + module_cost
         cost = add_subject_vm_recall_physical_cost(self, current_active, cost, stats)
+        cost = add_subject_vm_topology_physical_cost(self, current_active, cost, stats)
         cost = add_subject_vm_feedback_physical_cost(self, current_active, cost, stats)
         cost = add_resource_sensing_operating_cost(self, current_active, active, cost, stats)
         cost = add_physiology_capacity_maintenance_cost(

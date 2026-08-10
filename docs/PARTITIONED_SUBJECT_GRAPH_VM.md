@@ -274,7 +274,7 @@ VM 必须通过机械约束或测试保证：
 - delayed update；
 - development、duplication、deletion 与 repair。
 
-topology、region capacity、migration、duplication、deletion、inherited readout 与 addressing evolution 继续保持阻塞，直到单独的 `[EVOLVE-SUBJECT]` 合同规定 mutation、development、inheritance、cost、neutralization 与 source-health 要求。
+SG-06A 已新增默认关闭的 role-neutral generic graph birth-evolution substrate：node expression/operator/activation-phase/16D generic input/8D Action output 与 ordinary edge expression/routing/gate/delay/bandwidth 可按 stable parent/child identity 有界 mutation；节点删除会 neutralize incident edge 与该 node 上全部 specialized ingress，但 recall/feedback/signal/target 各自的端口 mutation owner 不变。`max_expressed_nodes/edges` 是 checkpoint/storage 硬边界；expressed node/edge 按数量承担 content-independent maintenance debit。该机制当前只为 clean graph reachability/heredity/cost substrate，source-health、自然选择、任意 topology 复杂度与功能性 relation 均未资格。region capacity migration/duplication 与 addressing evolution 仍阻塞。
 
 ## 11. 证据与资格
 

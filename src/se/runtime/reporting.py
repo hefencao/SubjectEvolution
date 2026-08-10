@@ -2142,6 +2142,10 @@ class SimulationReportingMixin:
             "subject_vm_recall_physical_energy_step": (
                 stats.subject_vm_recall_physical_energy
             ),
+            "subject_vm_topology_expressed_nodes_step": stats.subject_vm_topology_expressed_nodes,
+            "subject_vm_topology_expressed_edges_step": stats.subject_vm_topology_expressed_edges,
+            "subject_vm_topology_physical_cost_units_step": stats.subject_vm_topology_physical_cost_units,
+            "subject_vm_topology_physical_energy_step": stats.subject_vm_topology_physical_energy,
             "subject_vm_feedback_active_paths_step": stats.subject_vm_feedback_active_paths,
             "subject_vm_feedback_physical_cost_units_step": stats.subject_vm_feedback_physical_cost_units,
             "subject_vm_feedback_physical_energy_step": stats.subject_vm_feedback_physical_energy,

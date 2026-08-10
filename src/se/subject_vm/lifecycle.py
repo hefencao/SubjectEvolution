@@ -6,8 +6,9 @@ from dataclasses import dataclass
 import numpy as np
 
 from .config import SUBJECT_VM_FEEDBACK_EVENT_WIDTH, SUBJECT_VM_RECALL_STRUCTURE_EVOLUTION_SCHEMA
-from .storage import SubjectVMStorage
+from .storage import ACTIVATION_PHASE_MASK, SUPPORTED_OPERATOR_IDS, SubjectVMStorage
 from .feedback_ingress import SubjectVMFeedbackIngressAccounting
+from .topology_evolution import SubjectVMTopologyEvolutionAccounting
 from .signal_projection import SubjectVMSignalProjectionAccounting
 from .target_projection import SubjectVMSignalTargetProjectionAccounting
 from .thought_event import SubjectVMThoughtEventRecallAccounting
@@ -184,6 +185,231 @@ def _mutate_recall_structure_row(
         accounting.counted_birth_mutation_cost_units += int(
             cfg.birth_mutation_base_cost_units
         ) + changed_fields * int(cfg.birth_mutation_per_field_cost_units)
+
+
+
+def _disable_edge(storage: SubjectVMStorage, *, row: int, edge: int) -> None:
+    storage.edge_expressed[row, edge] = False
+    storage.edge_source[row, edge] = np.int32(-1)
+    storage.edge_target[row, edge] = np.int32(-1)
+    storage.edge_forward_gate[row, edge] = np.float32(0.0)
+    storage.edge_delay[row, edge] = np.uint16(0)
+    storage.edge_bandwidth[row, edge] = np.float32(0.0)
+    storage.edge_phase_mask[row, edge] = np.uint8(0)
+    storage.edge_eligibility_gate[row, edge] = np.float32(0.0)
+    storage.eligibility_value[row, edge] = np.float32(0.0)
+    storage.eligibility_age[row, edge] = np.uint16(0)
+    storage.plasticity_flags[row, edge] = np.uint8(0)
+
+
+def _disable_node(storage: SubjectVMStorage, *, row: int, node: int) -> int:
+    incident = np.flatnonzero(
+        storage.edge_expressed[row]
+        & ((storage.edge_source[row] == node) | (storage.edge_target[row] == node))
+    )
+    for edge in incident.tolist():
+        _disable_edge(storage, row=row, edge=int(edge))
+    storage.node_expressed[row, node] = False
+    storage.node_operator_id[row, node] = np.uint16(0)
+    storage.node_state[row, node] = np.float32(0.0)
+    storage.node_activation_phase[row, node] = np.uint16(0)
+    storage.node_bias[row, node] = np.float32(0.0)
+    storage.node_retention[row, node] = np.float32(0.0)
+    for port_name, gate_name in (
+        ("node_input_port", "node_input_gate"),
+        ("node_output_port", "node_output_gate"),
+        ("node_trace_port", "node_trace_gate"),
+        ("node_signal_port", "node_signal_gate"),
+        ("node_target_port", "node_target_gate"),
+        ("node_recall_port", "node_recall_gate"),
+        ("node_feedback_port", "node_feedback_gate"),
+    ):
+        getattr(storage, port_name)[row, node] = np.int16(-1)
+        getattr(storage, gate_name)[row, node] = np.float32(0.0)
+    storage.node_eligibility_gate[row, node] = np.float32(0.0)
+    storage.node_eligibility_value[row, node] = np.float32(0.0)
+    storage.node_eligibility_age[row, node] = np.uint16(0)
+    storage.node_plasticity_flags[row, node] = np.uint8(0)
+    return int(incident.size)
+
+
+def _nonzero_gate(cfg: object, seed: int, stream: int, current: float = 0.0) -> float:
+    proposal = float(current) + float(cfg.gate_mutation_std) * _signed_unit(seed, stream)
+    proposal = float(np.clip(proposal, float(cfg.gate_min), float(cfg.gate_max)))
+    if abs(proposal) < 1.0e-7:
+        fallback = max(float(cfg.gate_mutation_std) * 0.5, 1.0e-4)
+        sign = -1.0 if _draw(seed, stream + 1) < 0.5 else 1.0
+        proposal = float(np.clip(sign * fallback, float(cfg.gate_min), float(cfg.gate_max)))
+    return proposal
+
+
+def _mutate_topology_row(
+    storage: SubjectVMStorage,
+    *,
+    parent_row: int,
+    child_row: int,
+    child_entity_id: int,
+    child_subject_id: int,
+    accounting: SubjectVMTopologyEvolutionAccounting,
+) -> None:
+    """Apply SG-06A role-neutral bounded birth mutation to generic graph structure."""
+    cfg = storage.cfg.topology_evolution
+    accounting.inherited_births += 1
+    if not cfg.enabled:
+        return
+    seed = _identity_seed(
+        parent_entity_id=int(storage.owner_entity_id[parent_row]),
+        child_entity_id=int(child_entity_id),
+        child_subject_id=int(child_subject_id),
+    )
+    if _draw(seed, 80) >= float(cfg.mutation_probability):
+        return
+
+    changed_fields = 0
+
+    if storage.node_capacity and _draw(seed, 81) < float(cfg.node_expression_probability):
+        node = int(_draw(seed, 82) * storage.node_capacity) % storage.node_capacity
+        if bool(storage.node_expressed[child_row, node]):
+            removed = _disable_node(storage, row=child_row, node=node)
+            accounting.neutralized_nodes += 1
+            accounting.neutralized_edges += removed
+        else:
+            storage.node_expressed[child_row, node] = True
+            storage.node_operator_id[child_row, node] = np.uint16(0)
+            storage.node_activation_phase[child_row, node] = np.uint16(
+                int(_draw(seed, 83) * (int(cfg.max_activation_phase) + 1))
+            )
+            storage.node_state[child_row, node] = np.float32(0.0)
+        accounting.node_expression_mutations += 1
+        changed_fields += 1
+
+    expressed = np.flatnonzero(storage.node_expressed[child_row])
+    if expressed.size and _draw(seed, 84) < float(cfg.node_operator_probability):
+        node = int(expressed[int(_draw(seed, 85) * expressed.size) % expressed.size])
+        operators = tuple(sorted(int(value) for value in SUPPORTED_OPERATOR_IDS))
+        current = int(storage.node_operator_id[child_row, node])
+        alternatives = [value for value in operators if value != current]
+        if alternatives:
+            choice = alternatives[int(_draw(seed, 86) * len(alternatives)) % len(alternatives)]
+            storage.node_operator_id[child_row, node] = np.uint16(choice)
+            accounting.node_operator_mutations += 1
+            changed_fields += 1
+
+    expressed = np.flatnonzero(storage.node_expressed[child_row])
+    if expressed.size and _draw(seed, 87) < float(cfg.node_phase_probability):
+        node = int(expressed[int(_draw(seed, 88) * expressed.size) % expressed.size])
+        phase_count = int(cfg.max_activation_phase) + 1
+        current = int(storage.node_activation_phase[child_row, node])
+        if phase_count > 1:
+            offset = 1 + int(_draw(seed, 89) * (phase_count - 1)) % (phase_count - 1)
+            storage.node_activation_phase[child_row, node] = np.uint16((current + offset) % phase_count)
+            accounting.node_phase_mutations += 1
+            changed_fields += 1
+
+    expressed = np.flatnonzero(storage.node_expressed[child_row])
+    if expressed.size and _draw(seed, 90) < float(cfg.node_input_probability):
+        node = int(expressed[int(_draw(seed, 91) * expressed.size) % expressed.size])
+        choice = int(_draw(seed, 92) * 17) % 17
+        port = -1 if choice == 16 else choice
+        storage.node_input_port[child_row, node] = np.int16(port)
+        storage.node_input_gate[child_row, node] = np.float32(
+            0.0 if port < 0 else _nonzero_gate(cfg, seed, 93, float(storage.node_input_gate[child_row, node]))
+        )
+        accounting.node_input_mutations += 1
+        changed_fields += 1
+
+    expressed = np.flatnonzero(storage.node_expressed[child_row])
+    if expressed.size and _draw(seed, 95) < float(cfg.node_output_probability):
+        node = int(expressed[int(_draw(seed, 96) * expressed.size) % expressed.size])
+        choice = int(_draw(seed, 97) * 9) % 9
+        port = -1 if choice == 8 else choice
+        storage.node_output_port[child_row, node] = np.int16(port)
+        storage.node_output_gate[child_row, node] = np.float32(
+            0.0 if port < 0 else _nonzero_gate(cfg, seed, 98, float(storage.node_output_gate[child_row, node]))
+        )
+        accounting.node_output_mutations += 1
+        changed_fields += 1
+
+    expressed = np.flatnonzero(storage.node_expressed[child_row])
+    if storage.edge_capacity and _draw(seed, 100) < float(cfg.edge_expression_probability):
+        edge = int(_draw(seed, 101) * storage.edge_capacity) % storage.edge_capacity
+        if bool(storage.edge_expressed[child_row, edge]):
+            _disable_edge(storage, row=child_row, edge=edge)
+        elif expressed.size:
+            source = int(expressed[int(_draw(seed, 102) * expressed.size) % expressed.size])
+            target = int(expressed[int(_draw(seed, 103) * expressed.size) % expressed.size])
+            storage.edge_expressed[child_row, edge] = True
+            storage.edge_source[child_row, edge] = np.int32(source)
+            storage.edge_target[child_row, edge] = np.int32(target)
+            storage.edge_delay[child_row, edge] = np.uint16(1)
+            storage.edge_forward_gate[child_row, edge] = np.float32(_nonzero_gate(cfg, seed, 104))
+            storage.edge_bandwidth[child_row, edge] = np.float32(
+                max(float(cfg.bandwidth_min), min(float(cfg.bandwidth_max), 1.0))
+            )
+            storage.edge_phase_mask[child_row, edge] = ACTIVATION_PHASE_MASK
+        accounting.edge_expression_mutations += 1
+        changed_fields += 1
+
+    expressed_edges = np.flatnonzero(storage.edge_expressed[child_row])
+    expressed = np.flatnonzero(storage.node_expressed[child_row])
+    if expressed_edges.size and expressed.size and _draw(seed, 106) < float(cfg.edge_routing_probability):
+        edge = int(expressed_edges[int(_draw(seed, 107) * expressed_edges.size) % expressed_edges.size])
+        source = int(expressed[int(_draw(seed, 108) * expressed.size) % expressed.size])
+        target = int(expressed[int(_draw(seed, 109) * expressed.size) % expressed.size])
+        storage.edge_source[child_row, edge] = np.int32(source)
+        storage.edge_target[child_row, edge] = np.int32(target)
+        zero_delay_valid = int(storage.node_activation_phase[child_row, source]) < int(storage.node_activation_phase[child_row, target])
+        storage.edge_delay[child_row, edge] = np.uint16(0 if zero_delay_valid and _draw(seed, 110) < 0.5 else 1)
+        storage.edge_phase_mask[child_row, edge] = ACTIVATION_PHASE_MASK
+        accounting.edge_routing_mutations += 1
+        changed_fields += 1
+
+    expressed_edges = np.flatnonzero(storage.edge_expressed[child_row])
+    if expressed_edges.size and _draw(seed, 111) < float(cfg.edge_parameter_probability):
+        edge = int(expressed_edges[int(_draw(seed, 112) * expressed_edges.size) % expressed_edges.size])
+        storage.edge_forward_gate[child_row, edge] = np.float32(
+            _nonzero_gate(cfg, seed, 113, float(storage.edge_forward_gate[child_row, edge]))
+        )
+        bandwidth = float(storage.edge_bandwidth[child_row, edge]) + float(cfg.bandwidth_mutation_std) * _signed_unit(seed, 115)
+        bandwidth = float(np.clip(bandwidth, float(cfg.bandwidth_min), float(cfg.bandwidth_max)))
+        storage.edge_bandwidth[child_row, edge] = np.float32(bandwidth)
+        accounting.edge_parameter_mutations += 1
+        changed_fields += 2
+
+    # Neutralize now-invalid zero-delay edges after phase/node changes.
+    for edge in np.flatnonzero(storage.edge_expressed[child_row]).tolist():
+        source = int(storage.edge_source[child_row, edge])
+        target = int(storage.edge_target[child_row, edge])
+        valid = 0 <= source < storage.node_capacity and 0 <= target < storage.node_capacity
+        valid = valid and bool(storage.node_expressed[child_row, source]) and bool(storage.node_expressed[child_row, target])
+        if valid and int(storage.edge_delay[child_row, edge]) == 0:
+            valid = int(storage.node_activation_phase[child_row, source]) < int(storage.node_activation_phase[child_row, target])
+        if not valid:
+            _disable_edge(storage, row=child_row, edge=int(edge))
+            accounting.neutralized_edges += 1
+
+    # Bound the phenotype without content/role ranking.
+    expressed = np.flatnonzero(storage.node_expressed[child_row])
+    while expressed.size > int(cfg.max_expressed_nodes):
+        victim_index = int(_draw(seed, 120 + int(expressed.size)) * expressed.size) % expressed.size
+        victim = int(expressed[victim_index])
+        removed = _disable_node(storage, row=child_row, node=victim)
+        accounting.neutralized_nodes += 1
+        accounting.neutralized_excess_nodes += 1
+        accounting.neutralized_edges += removed
+        expressed = np.flatnonzero(storage.node_expressed[child_row])
+    expressed_edges = np.flatnonzero(storage.edge_expressed[child_row])
+    while expressed_edges.size > int(cfg.max_expressed_edges):
+        victim_index = int(_draw(seed, 180 + int(expressed_edges.size)) * expressed_edges.size) % expressed_edges.size
+        victim = int(expressed_edges[victim_index])
+        _disable_edge(storage, row=child_row, edge=victim)
+        accounting.neutralized_edges += 1
+        accounting.neutralized_excess_edges += 1
+        expressed_edges = np.flatnonzero(storage.edge_expressed[child_row])
+
+    if changed_fields:
+        accounting.mutated_births += 1
+        accounting.birth_mutation_cost_units += int(cfg.birth_mutation_base_cost_units) + changed_fields * int(cfg.birth_mutation_per_field_cost_units)
 
 
 
@@ -384,6 +610,7 @@ def inherit_birth_rows(
     child_subject_ids: np.ndarray,
     mutation: SubjectVMMutationPlan | None = None,
     accounting: SubjectVMThoughtEventRecallAccounting | None = None,
+    topology_evolution_accounting: SubjectVMTopologyEvolutionAccounting | None = None,
     feedback_ingress_accounting: SubjectVMFeedbackIngressAccounting | None = None,
     signal_projection_accounting: SubjectVMSignalProjectionAccounting | None = None,
     signal_target_projection_accounting: SubjectVMSignalTargetProjectionAccounting | None = None,
@@ -412,6 +639,17 @@ def inherit_birth_rows(
     child_entities = np.asarray(child_entity_ids, dtype=np.uint64)
     child_subjects = np.asarray(child_subject_ids, dtype=np.uint64)
     storage.inherit_structure(parents, children, child_entities, child_subjects)
+    if storage.cfg.topology_evolution.enabled:
+        if topology_evolution_accounting is None:
+            raise ValueError("Subject VM topology evolution inheritance requires accounting")
+        for parent, child, entity_id, subject_id in zip(
+            parents.tolist(), children.tolist(), child_entities.tolist(), child_subjects.tolist(), strict=True,
+        ):
+            _mutate_topology_row(
+                storage, parent_row=int(parent), child_row=int(child),
+                child_entity_id=int(entity_id), child_subject_id=int(subject_id),
+                accounting=topology_evolution_accounting,
+            )
     if storage.cfg.feedback_ingress.enabled:
         if feedback_ingress_accounting is None:
             raise ValueError("Subject VM feedback ingress inheritance requires accounting")

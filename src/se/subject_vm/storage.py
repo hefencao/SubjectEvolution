@@ -771,6 +771,15 @@ class SubjectVMStorage:
                 raise ValueError("expressed subject_vm edge source is invalid")
             if np.any(target < 0) or np.any(target >= self.node_capacity):
                 raise ValueError("expressed subject_vm edge target is invalid")
+        if self.cfg.topology_evolution.enabled:
+            occupied_rows = np.flatnonzero(occupied)
+            if occupied_rows.size:
+                node_counts = np.count_nonzero(self.node_expressed[occupied_rows], axis=1)
+                edge_counts = np.count_nonzero(self.edge_expressed[occupied_rows], axis=1)
+                if np.any(node_counts > int(self.cfg.topology_evolution.max_expressed_nodes)):
+                    raise ValueError("subject_vm expressed node count exceeds topology bound")
+                if np.any(edge_counts > int(self.cfg.topology_evolution.max_expressed_edges)):
+                    raise ValueError("subject_vm expressed edge count exceeds topology bound")
         if self.cfg.eligibility_enabled:
             self._validate_local_eligibility()
         elif (

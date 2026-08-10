@@ -63,10 +63,10 @@ SubjectEvolution
 │   ├── [DONE-REPLICATED] 新seed `14301～14306` 256-founder独立复现；support最低12，四block与因果有效性全部通过
 │   ├── [PARKED] SG-11R0～R8：R5 DAG signal 超出 token-linear baseline；R6/R7/R8 三类 uncertainty/rejection 路径均跨 holdout 失败，停止在同一 synthetic task 上继续调 calibration；等待新的内生 evidence representation/multi-history substrate 或独立任务理由
 │   ├── [DONE-PREREQUISITE] Legacy feedback F0：D1-O 6-seed×1920 intact vs correspondence-shuffle 全部通过 exposure/derangement/path-activity/turnover 门；遗传选择仍未资格，legacy F1 因专用审计负担暂缓
-│   ├── [DONE-SUBSTRATE] FB-I1/FB-I2：one-step actual-Action one-hot + 21D Objective-Fact → ordinary Subject Graph；identity-derived bounded feedback port/gate birth mutation + active-path-only physical debit；3/3 controlled replacement 全门通过
-│   ├── [DONE-PREREQUISITE] FB-I3：D1-N-derived 3 seed×2 arm×480-tick 真实 turnover 全部通过；零 founder-feedback 对称 8-Action scaffold、mutation/path exposure 与 frozen physical cost 资格
-│   ├── [DONE-NOT-QUALIFIED] FB-I4：8/8 source 有效，但 whole-event holder shuffle 的 final/repeated path 门仅 3/8、4/8，final contribution-rate 3/8；路线恢复确认该 control 保留 event 内 action→consequence 配对，只否定 self-holder complete-event 一致优势
-│   ├── [ACTIVE-PREREGISTERED] FB-I5：consequence-only derangement 保留 holder/event/actual Action，仅置换 Objective-Fact；8 个新 SHA-derived source×1920 tick，fact-port prevalence + fact gate mass 均要求 7/8，Action-port 仅描述
+│   ├── [DONE-SUBSTRATE] FB-I1～I3：one-step actual-Action+21D Objective-Fact ingress、bounded feedback mutation/cost 与 D1-N 真实 turnover 已资格；固定 8-Action scaffold 仅为 reachability，不代表通用 topology evolution
+│   ├── [DONE-NOT-QUALIFIED] FB-I4：8/8 source 有效，但 whole-event holder shuffle 的 final/repeated path 门仅 3/8、4/8，final contribution-rate 3/8；只否定 self-holder complete-event 一致优势
+│   ├── [DONE-NOT-QUALIFIED] FB-I5：consequence-only control 8/8 source 有效，但 final fact-path prevalence 仅 3/8、repeated 4/8、final fact-gate mass 3/8；不授权 FB-I6 指标/阈值追逐，路线恢复转向 SG-06 relation/topology capacity
+│   ├── [DONE-SUBSTRATE] SG-06A bounded graph birth evolution：generic node expression/operator/phase/input/output 与 ordinary edge expression/routing/parameter 可由 stable identity 有界 birth mutation；专用 ingress owner 不变，节点/边承担 content-independent maintenance debit；controlled clean-graph source-health 待资格
 │   ├── [DONE-PREREQUISITE] COMM-C1～C3：neutral receiver seam、legacy adapter、role-neutral Subject Graph sender projection与content-independent cost
 │   ├── [DONE] COMM-C4/C4b：generic shuffle未资格；balanced-opposite版完整因果通信链资格
 │   ├── [DONE-REPLICATED] COMM-C5/C5R固定instrument生态桥；原panel support最低12，独立`15201～15206` support最低11，72/72均有效
@@ -205,7 +205,7 @@ SG-03 已建立非标量三态 evidence contract。首轮离线审计为 `UNRESO
 
 ## 下一实现边界
 
-FB-I4 正式结果已回收：8/8 source/arm 有效，但 final active-path prevalence 正向仅 3/8、repeated 4/8、final contribution-rate 3/8，正式不资格。不得改 threshold/seed/horizon rescue。路线恢复确认当前 whole-event holder shuffle 保留 `Action+Objective-Fact` 内部配对，且 contribution units 只是 active-port 计数；因此该结果只否定 self-holder complete-event 的一致选择优势。FB-I5 已在结果前冻结：8 个 seed 由 FB-I4 正式 study SHA 独立派生，1920 tick 两臂共享 D1-N source、zero-founder scaffold、FB-I2 mutation/cost；shuffled arm 只切断 holder 自身 Action/context→Objective-Fact consequence。资格门只使用 consequence/fact-port living prevalence 与 fact-port |gate| mass 的 7/8 final/repeated 方向，Action-port 与人口仅描述。不得复用 FB-I4 seed、总 path/contribution-unit 门或按结果挑 Objective-Fact 坐标。
+FB-I5 正式结果已回收：8/8 source/arm 有效，但 final fact-port prevalence 正向仅 3/8、repeated 4/8、final fact-gate |mass| 3/8，正式不资格；consequence-only control 已排除 FB-I4 的 whole-event shuffle 语义缺陷，因此不得继续以 threshold/seed/horizon/指标 rescue。路线恢复确认 fixed scaffold 每个 Action readout 只有单一 feedback coordinate，且普通 node/edge topology 没有 birth-evolution owner，无法一般表示多输入 relation。当前转向 SG-06A：先资格化 role-neutral generic graph node/edge 的有界遗传、neutralization 与 physical maintenance cost，再决定是否重新设计 feedback selection；FB-I6 暂不授权。
 
 ## 文档与证据索引
 | 需求 | 权威位置 |

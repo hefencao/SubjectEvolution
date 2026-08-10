@@ -19,6 +19,11 @@ from .feedback_ingress import (
     commit_latest_objective_feedback,
     read_latest_objective_feedback,
 )
+from .topology_evolution import (
+    SubjectVMTopologyEvolutionAccounting,
+    SubjectVMTopologyPhysicalCostBatch,
+    build_topology_physical_cost_batch,
+)
 from .evaluation import SubjectVMEvaluationLedger
 from .lifecycle import inherit_birth_rows, release_dead_rows
 from .live_write import SubjectVMLiveWriteLedger
@@ -67,7 +72,8 @@ RUNTIME_SCHEMA_V12 = "se-subject-vm-runtime-v12"
 RUNTIME_SCHEMA_V13 = "se-subject-vm-runtime-v13"
 RUNTIME_SCHEMA_V14 = "se-subject-vm-runtime-v14"
 RUNTIME_SCHEMA_V15 = "se-subject-vm-runtime-v15"
-RUNTIME_SCHEMA = "se-subject-vm-runtime-v16"
+RUNTIME_SCHEMA_V16 = "se-subject-vm-runtime-v16"
+RUNTIME_SCHEMA = "se-subject-vm-runtime-v17"
 
 
 @dataclass(frozen=True)
@@ -271,6 +277,7 @@ class SubjectVMRuntime:
         thought_event_accounting: SubjectVMThoughtEventAccounting | None = None,
         thought_event_recall_accounting: SubjectVMThoughtEventRecallAccounting | None = None,
         eligibility_accounting: SubjectVMEligibilityAccounting | None = None,
+        topology_evolution_accounting: SubjectVMTopologyEvolutionAccounting | None = None,
         feedback_ingress_accounting: SubjectVMFeedbackIngressAccounting | None = None,
         signal_projection_accounting: SubjectVMSignalProjectionAccounting | None = None,
         signal_target_projection_accounting: SubjectVMSignalTargetProjectionAccounting | None = None,
@@ -297,6 +304,9 @@ class SubjectVMRuntime:
         self.eligibility_accounting = (
             eligibility_accounting or SubjectVMEligibilityAccounting()
         )
+        self.topology_evolution_accounting = (
+            topology_evolution_accounting or SubjectVMTopologyEvolutionAccounting()
+        )
         self.feedback_ingress_accounting = (
             feedback_ingress_accounting or SubjectVMFeedbackIngressAccounting()
         )
@@ -313,6 +323,7 @@ class SubjectVMRuntime:
             SubjectVMThoughtEventRecallSelectionBatch, np.ndarray
         ] | None = None
         self.last_recall_physical_cost_batch: SubjectVMRecallPhysicalCostBatch | None = None
+        self.last_topology_physical_cost_batch: SubjectVMTopologyPhysicalCostBatch | None = None
         self.last_feedback_physical_cost_batch: SubjectVMFeedbackPhysicalCostBatch | None = None
         self.last_association_physical_cost_batch: (
             SubjectVMAssociationPhysicalCostBatch | None
@@ -584,6 +595,35 @@ class SubjectVMRuntime:
             total_cost_units=total, energy_cost=energy,
         )
 
+    def topology_physical_cost_for_rows(
+        self, rows: np.ndarray, *, tick: int
+    ) -> SubjectVMTopologyPhysicalCostBatch:
+        normalized = np.asarray(rows, dtype=np.int32)
+        zeros_u = np.zeros(normalized.size, dtype=np.uint16)
+        zeros_i = np.zeros(normalized.size, dtype=np.int64)
+        zeros_f = np.zeros(normalized.size, dtype=np.float64)
+        batch = self.last_topology_physical_cost_batch
+        if batch is None or int(batch.tick) != int(tick):
+            return SubjectVMTopologyPhysicalCostBatch(
+                tick=int(tick), rows=normalized.copy(),
+                expressed_node_count=zeros_u.copy(), expressed_edge_count=zeros_u.copy(),
+                counted_cost_units=zeros_i, energy_cost=zeros_f,
+            )
+        index_by_row = {int(row): index for index, row in enumerate(batch.rows.tolist())}
+        nodes = zeros_u.copy(); edges = zeros_u.copy(); units = zeros_i.copy(); energy = zeros_f.copy()
+        for target_index, row in enumerate(normalized.tolist()):
+            source_index = index_by_row.get(int(row))
+            if source_index is None:
+                continue
+            nodes[target_index] = batch.expressed_node_count[source_index]
+            edges[target_index] = batch.expressed_edge_count[source_index]
+            units[target_index] = batch.counted_cost_units[source_index]
+            energy[target_index] = batch.energy_cost[source_index]
+        return SubjectVMTopologyPhysicalCostBatch(
+            tick=int(tick), rows=normalized.copy(), expressed_node_count=nodes,
+            expressed_edge_count=edges, counted_cost_units=units, energy_cost=energy,
+        )
+
     def feedback_physical_cost_for_rows(
         self, rows: np.ndarray, *, tick: int
     ) -> SubjectVMFeedbackPhysicalCostBatch:
@@ -623,6 +663,7 @@ class SubjectVMRuntime:
         if not self.activation_enabled or self.storage is None:
             raise RuntimeError("subject_vm activation is not enabled")
         self.last_recall_physical_cost_batch = None
+        self.last_topology_physical_cost_batch = None
         self.last_feedback_physical_cost_batch = None
         if (
             self._pending_thought_tokens is not None
@@ -772,6 +813,14 @@ class SubjectVMRuntime:
                     read_cost_units=recall_read_units,
                     ingress_cost_units=recall_ingress_units,
                 )
+
+        if self.cfg.topology_evolution.enabled:
+            self.last_topology_physical_cost_batch = build_topology_physical_cost_batch(
+                self.storage, rows=np.asarray(rows, dtype=np.int32), tick=int(tick)
+            )
+            self.topology_evolution_accounting.record_maintenance(
+                self.last_topology_physical_cost_batch
+            )
 
         feedback_selection = None
         if self.cfg.feedback_ingress.enabled:
@@ -966,6 +1015,7 @@ class SubjectVMRuntime:
                 child_entity_ids=entity_ids[child_rows],
                 child_subject_ids=subject_ids[child_rows],
                 accounting=self.thought_event_recall_accounting,
+                topology_evolution_accounting=self.topology_evolution_accounting,
                 feedback_ingress_accounting=self.feedback_ingress_accounting,
                 signal_projection_accounting=self.signal_projection_accounting,
                 signal_target_projection_accounting=self.signal_target_projection_accounting,
@@ -1045,6 +1095,7 @@ class SubjectVMRuntime:
             "restore_mode": self.restore_mode,
             "device_contract": self.device_contract.schema,
             "activation_accounting": asdict(self.activation_accounting),
+            "topology_evolution_accounting": asdict(self.topology_evolution_accounting),
             "feedback_ingress_accounting": asdict(self.feedback_ingress_accounting),
             "signal_projection_accounting": asdict(self.signal_projection_accounting),
             "signal_target_projection_accounting": asdict(self.signal_target_projection_accounting),
@@ -1104,6 +1155,7 @@ class SubjectVMRuntime:
         schema = payload.get("schema")
         if schema not in {
             RUNTIME_SCHEMA,
+            RUNTIME_SCHEMA_V16,
             RUNTIME_SCHEMA_V15,
             RUNTIME_SCHEMA_V14,
             RUNTIME_SCHEMA_V13,
@@ -1151,7 +1203,7 @@ class SubjectVMRuntime:
         )
         compatibility_empty_thought_event = (
             cfg.thought_event_enabled
-            and schema not in {RUNTIME_SCHEMA, RUNTIME_SCHEMA_V12}
+            and schema not in {RUNTIME_SCHEMA, RUNTIME_SCHEMA_V16, RUNTIME_SCHEMA_V12}
         )
         if schema == RUNTIME_SCHEMA_V1:
             expected_contract = STAGE1_DEVICE_CONTRACT.schema
@@ -1212,6 +1264,17 @@ class SubjectVMRuntime:
             **{
                 key: int(accounting_raw.get(key, default))
                 for key, default in asdict(SubjectVMActivationAccounting()).items()
+            }
+        )
+        topology_evolution_raw = payload.get("topology_evolution_accounting", {})
+        topology_evolution_accounting = SubjectVMTopologyEvolutionAccounting(
+            **{
+                key: (
+                    float(topology_evolution_raw.get(key, default))
+                    if isinstance(default, float)
+                    else int(topology_evolution_raw.get(key, default))
+                )
+                for key, default in asdict(SubjectVMTopologyEvolutionAccounting()).items()
             }
         )
         feedback_ingress_raw = payload.get("feedback_ingress_accounting", {})
@@ -1289,7 +1352,7 @@ class SubjectVMRuntime:
                 )
             thought_event_arena.validate_owners(alive, entity_ids, subject_ids)
         thought_event_recall_accounting = SubjectVMThoughtEventRecallAccounting()
-        if cfg.thought_event_recall_enabled and schema in {RUNTIME_SCHEMA, RUNTIME_SCHEMA_V15, RUNTIME_SCHEMA_V14, RUNTIME_SCHEMA_V13}:
+        if cfg.thought_event_recall_enabled and schema in {RUNTIME_SCHEMA, RUNTIME_SCHEMA_V16, RUNTIME_SCHEMA_V15, RUNTIME_SCHEMA_V14, RUNTIME_SCHEMA_V13}:
             recall_raw = payload.get("thought_event_recall_accounting", {})
             thought_event_recall_accounting = SubjectVMThoughtEventRecallAccounting(
                 **{
@@ -1362,6 +1425,7 @@ class SubjectVMRuntime:
             thought_event_accounting=thought_event_accounting,
             thought_event_recall_accounting=thought_event_recall_accounting,
             eligibility_accounting=eligibility_accounting,
+            topology_evolution_accounting=topology_evolution_accounting,
             feedback_ingress_accounting=feedback_ingress_accounting,
             signal_projection_accounting=signal_projection_accounting,
             signal_target_projection_accounting=signal_target_projection_accounting,
@@ -1397,6 +1461,7 @@ class SubjectVMRuntime:
                 self.thought_event_recall_accounting
             ),
             "eligibility_accounting": asdict(self.eligibility_accounting),
+            "topology_evolution_accounting": asdict(self.topology_evolution_accounting),
             "feedback_ingress_accounting": asdict(self.feedback_ingress_accounting),
             "signal_projection_accounting": asdict(self.signal_projection_accounting),
             "signal_target_projection_accounting": asdict(self.signal_target_projection_accounting),
@@ -1456,6 +1521,9 @@ class SubjectVMRuntime:
             eligibility_accounting=SubjectVMEligibilityAccounting(
                 **asdict(self.eligibility_accounting)
             ),
+            topology_evolution_accounting=SubjectVMTopologyEvolutionAccounting(
+                **asdict(self.topology_evolution_accounting)
+            ),
             feedback_ingress_accounting=SubjectVMFeedbackIngressAccounting(
                 **asdict(self.feedback_ingress_accounting)
             ),
@@ -1485,6 +1553,7 @@ __all__ = [
     "RUNTIME_SCHEMA_V13",
     "RUNTIME_SCHEMA_V14",
     "RUNTIME_SCHEMA_V15",
+    "RUNTIME_SCHEMA_V16",
     "STAGE1_DEVICE_CONTRACT",
     "STAGE2_DEVICE_CONTRACT",
     "STAGE3_DEVICE_CONTRACT",

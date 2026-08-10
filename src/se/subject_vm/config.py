@@ -74,6 +74,10 @@ SUBJECT_VM_SIGNAL_TARGET_PROJECTION_EVOLUTION_DISABLED_SCHEMA = "disabled"
 SUBJECT_VM_SIGNAL_TARGET_PROJECTION_EVOLUTION_SCHEMA = "bounded-heritable-signal-target-projection-v1"
 SUBJECT_VM_SIGNAL_TARGET_PROJECTION_PHYSICAL_COST_DISABLED_SCHEMA = "disabled"
 SUBJECT_VM_SIGNAL_TARGET_PROJECTION_PHYSICAL_COST_SCHEMA = "signal-target-projection-physical-energy-v1"
+SUBJECT_VM_TOPOLOGY_EVOLUTION_DISABLED_SCHEMA = "disabled"
+SUBJECT_VM_TOPOLOGY_EVOLUTION_SCHEMA = "bounded-heritable-graph-structure-v1"
+SUBJECT_VM_TOPOLOGY_PHYSICAL_COST_DISABLED_SCHEMA = "disabled"
+SUBJECT_VM_TOPOLOGY_PHYSICAL_COST_SCHEMA = "graph-structure-physical-energy-v1"
 SUBJECT_VM_THOUGHT_EVENT_RECALL_CONTENT_MODES = (
     "identity",
     "rotate-one-coordinate-control",
@@ -546,6 +550,51 @@ class SubjectVMSignalTargetProjectionConfig:
 
 
 @dataclass(frozen=True)
+class SubjectVMTopologyPhysicalCostConfig:
+    """Content-independent maintenance debit for expressed graph structure."""
+
+    schema: str = SUBJECT_VM_TOPOLOGY_PHYSICAL_COST_DISABLED_SCHEMA
+    enabled: bool = False
+    active_node_cost_units: int = 0
+    active_edge_cost_units: int = 0
+    energy_per_cost_unit: float = 0.0
+
+
+@dataclass(frozen=True)
+class SubjectVMTopologyEvolutionConfig:
+    """SG-06A role-neutral bounded birth evolution of generic graph structure.
+
+    Specialized recall/feedback/signal/target ports keep their existing owners.
+    This contract mutates only generic node expression/operator/phase/input/output
+    and ordinary edge expression/routing/parameters.
+    """
+
+    schema: str = SUBJECT_VM_TOPOLOGY_EVOLUTION_DISABLED_SCHEMA
+    enabled: bool = False
+    mutation_probability: float = 0.0
+    node_expression_probability: float = 0.0
+    node_operator_probability: float = 0.0
+    node_phase_probability: float = 0.0
+    node_input_probability: float = 0.0
+    node_output_probability: float = 0.0
+    edge_expression_probability: float = 0.0
+    edge_routing_probability: float = 0.0
+    edge_parameter_probability: float = 0.0
+    gate_mutation_std: float = 0.0
+    gate_min: float = 0.0
+    gate_max: float = 0.0
+    bandwidth_mutation_std: float = 0.0
+    bandwidth_min: float = 0.0
+    bandwidth_max: float = 0.0
+    max_activation_phase: int = 0
+    max_expressed_nodes: int = 0
+    max_expressed_edges: int = 0
+    birth_mutation_base_cost_units: int = 0
+    birth_mutation_per_field_cost_units: int = 0
+    physical_cost: SubjectVMTopologyPhysicalCostConfig = SubjectVMTopologyPhysicalCostConfig()
+
+
+@dataclass(frozen=True)
 class SubjectVMConfig:
     """Disabled-by-default partitioned graph capacity contract."""
 
@@ -565,6 +614,7 @@ class SubjectVMConfig:
     live_write: SubjectVMLiveWriteConfig = SubjectVMLiveWriteConfig()
     evaluation: SubjectVMEvaluationConfig = SubjectVMEvaluationConfig()
     thought_event: SubjectVMThoughtEventConfig = SubjectVMThoughtEventConfig()
+    topology_evolution: SubjectVMTopologyEvolutionConfig = SubjectVMTopologyEvolutionConfig()
     feedback_ingress: SubjectVMFeedbackIngressConfig = SubjectVMFeedbackIngressConfig()
     signal_projection: SubjectVMSignalProjectionConfig = SubjectVMSignalProjectionConfig()
     signal_target_projection: SubjectVMSignalTargetProjectionConfig = SubjectVMSignalTargetProjectionConfig()
@@ -1342,6 +1392,70 @@ def _load_signal_target_projection_config(raw: Any) -> SubjectVMSignalTargetProj
     )
 
 
+def _load_topology_physical_cost_config(raw: Any) -> SubjectVMTopologyPhysicalCostConfig:
+    if raw is None:
+        return SubjectVMTopologyPhysicalCostConfig()
+    if not isinstance(raw, Mapping):
+        raise ValueError("subject_vm.topology_evolution.physical_cost must be an object")
+    allowed = {"schema", "enabled", "active_node_cost_units", "active_edge_cost_units", "energy_per_cost_unit"}
+    unknown = sorted(set(raw) - allowed)
+    if unknown:
+        raise ValueError(f"unknown subject_vm.topology_evolution.physical_cost fields: {unknown}")
+    return SubjectVMTopologyPhysicalCostConfig(
+        schema=str(raw.get("schema", SUBJECT_VM_TOPOLOGY_PHYSICAL_COST_DISABLED_SCHEMA)),
+        enabled=bool(raw.get("enabled", False)),
+        active_node_cost_units=int(raw.get("active_node_cost_units", 0)),
+        active_edge_cost_units=int(raw.get("active_edge_cost_units", 0)),
+        energy_per_cost_unit=float(raw.get("energy_per_cost_unit", 0.0)),
+    )
+
+
+def _load_topology_evolution_config(raw: Any) -> SubjectVMTopologyEvolutionConfig:
+    if raw is None:
+        return SubjectVMTopologyEvolutionConfig()
+    if not isinstance(raw, Mapping):
+        raise ValueError("subject_vm.topology_evolution must be an object")
+    allowed = {
+        "schema", "enabled", "mutation_probability",
+        "node_expression_probability", "node_operator_probability",
+        "node_phase_probability", "node_input_probability", "node_output_probability",
+        "edge_expression_probability", "edge_routing_probability",
+        "edge_parameter_probability", "gate_mutation_std", "gate_min", "gate_max",
+        "bandwidth_mutation_std", "bandwidth_min", "bandwidth_max",
+        "max_activation_phase", "max_expressed_nodes", "max_expressed_edges",
+        "birth_mutation_base_cost_units", "birth_mutation_per_field_cost_units",
+        "physical_cost",
+    }
+    unknown = sorted(set(raw) - allowed)
+    if unknown:
+        raise ValueError(f"unknown subject_vm.topology_evolution fields: {unknown}")
+    return SubjectVMTopologyEvolutionConfig(
+        schema=str(raw.get("schema", SUBJECT_VM_TOPOLOGY_EVOLUTION_DISABLED_SCHEMA)),
+        enabled=bool(raw.get("enabled", False)),
+        mutation_probability=float(raw.get("mutation_probability", 0.0)),
+        node_expression_probability=float(raw.get("node_expression_probability", 0.0)),
+        node_operator_probability=float(raw.get("node_operator_probability", 0.0)),
+        node_phase_probability=float(raw.get("node_phase_probability", 0.0)),
+        node_input_probability=float(raw.get("node_input_probability", 0.0)),
+        node_output_probability=float(raw.get("node_output_probability", 0.0)),
+        edge_expression_probability=float(raw.get("edge_expression_probability", 0.0)),
+        edge_routing_probability=float(raw.get("edge_routing_probability", 0.0)),
+        edge_parameter_probability=float(raw.get("edge_parameter_probability", 0.0)),
+        gate_mutation_std=float(raw.get("gate_mutation_std", 0.0)),
+        gate_min=float(raw.get("gate_min", 0.0)),
+        gate_max=float(raw.get("gate_max", 0.0)),
+        bandwidth_mutation_std=float(raw.get("bandwidth_mutation_std", 0.0)),
+        bandwidth_min=float(raw.get("bandwidth_min", 0.0)),
+        bandwidth_max=float(raw.get("bandwidth_max", 0.0)),
+        max_activation_phase=int(raw.get("max_activation_phase", 0)),
+        max_expressed_nodes=int(raw.get("max_expressed_nodes", 0)),
+        max_expressed_edges=int(raw.get("max_expressed_edges", 0)),
+        birth_mutation_base_cost_units=int(raw.get("birth_mutation_base_cost_units", 0)),
+        birth_mutation_per_field_cost_units=int(raw.get("birth_mutation_per_field_cost_units", 0)),
+        physical_cost=_load_topology_physical_cost_config(raw.get("physical_cost")),
+    )
+
+
 def load_subject_vm_config(raw: Mapping[str, Any] | None) -> SubjectVMConfig:
     """Parse an optional Subject VM section without inventing legacy fields."""
     if raw is None:
@@ -1364,6 +1478,7 @@ def load_subject_vm_config(raw: Mapping[str, Any] | None) -> SubjectVMConfig:
         "live_write",
         "evaluation",
         "thought_event",
+        "topology_evolution",
         "feedback_ingress",
         "signal_projection",
         "signal_target_projection",
@@ -1414,6 +1529,7 @@ def load_subject_vm_config(raw: Mapping[str, Any] | None) -> SubjectVMConfig:
         live_write=_load_live_write_config(raw.get("live_write")),
         evaluation=_load_evaluation_config(raw.get("evaluation")),
         thought_event=_load_thought_event_config(raw.get("thought_event")),
+        topology_evolution=_load_topology_evolution_config(raw.get("topology_evolution")),
         feedback_ingress=_load_feedback_ingress_config(raw.get("feedback_ingress")),
         signal_projection=_load_signal_projection_config(raw.get("signal_projection")),
         signal_target_projection=_load_signal_target_projection_config(raw.get("signal_target_projection")),
@@ -1968,6 +2084,58 @@ def _validate_evaluation(
         raise ValueError("subject_vm evaluation counted costs must be in [0, 1000000]")
 
 
+def _validate_topology_evolution(cfg: SubjectVMTopologyEvolutionConfig, *, subject_vm: SubjectVMConfig) -> None:
+    if cfg.schema != SUBJECT_VM_TOPOLOGY_EVOLUTION_SCHEMA or not cfg.enabled:
+        raise ValueError("enabled subject_vm topology evolution requires the approved SG-06A schema")
+    for name in (
+        "mutation_probability", "node_expression_probability", "node_operator_probability",
+        "node_phase_probability", "node_input_probability", "node_output_probability",
+        "edge_expression_probability", "edge_routing_probability", "edge_parameter_probability",
+    ):
+        value = float(getattr(cfg, name))
+        if not 0.0 <= value <= 1.0:
+            raise ValueError(f"subject_vm topology evolution {name} must be in [0, 1]")
+    if not 0.0 < float(cfg.gate_mutation_std) <= 64.0:
+        raise ValueError("subject_vm topology evolution gate_mutation_std must be in (0, 64]")
+    if not -64.0 <= float(cfg.gate_min) < float(cfg.gate_max) <= 64.0:
+        raise ValueError("subject_vm topology evolution gate bounds must be ordered in [-64, 64]")
+    if not 0.0 < float(cfg.bandwidth_mutation_std) <= 64.0:
+        raise ValueError("subject_vm topology evolution bandwidth_mutation_std must be in (0, 64]")
+    if not 0.0 < float(cfg.bandwidth_min) < float(cfg.bandwidth_max) <= 64.0:
+        raise ValueError("subject_vm topology bandwidth bounds must satisfy 0 < min < max <= 64")
+    if not 0 <= int(cfg.max_activation_phase) <= 255:
+        raise ValueError("subject_vm topology max_activation_phase must be in [0, 255]")
+    if not 1 <= int(cfg.max_expressed_nodes) <= int(subject_vm.total_node_capacity):
+        raise ValueError("subject_vm topology max_expressed_nodes exceeds node capacity")
+    if not 0 <= int(cfg.max_expressed_edges) <= int(subject_vm.total_edge_capacity):
+        raise ValueError("subject_vm topology max_expressed_edges exceeds edge capacity")
+    if int(cfg.max_expressed_edges) > 0 and int(cfg.max_expressed_nodes) < 1:
+        raise ValueError("subject_vm topology edges require positive node bound")
+    for name in ("birth_mutation_base_cost_units", "birth_mutation_per_field_cost_units"):
+        value = int(getattr(cfg, name))
+        if not 0 <= value <= 1_000_000:
+            raise ValueError(f"subject_vm topology {name} must be in [0, 1000000]")
+    physical = cfg.physical_cost
+    if physical.enabled:
+        if physical.schema != SUBJECT_VM_TOPOLOGY_PHYSICAL_COST_SCHEMA:
+            raise ValueError("enabled subject_vm topology physical cost requires approved schema")
+        if not 0 <= int(physical.active_node_cost_units) <= 1_000_000:
+            raise ValueError("subject_vm topology active_node_cost_units must be in [0, 1000000]")
+        if not 0 <= int(physical.active_edge_cost_units) <= 1_000_000:
+            raise ValueError("subject_vm topology active_edge_cost_units must be in [0, 1000000]")
+        if not (physical.active_node_cost_units or physical.active_edge_cost_units):
+            raise ValueError("subject_vm topology physical cost must price nodes or edges")
+        if not 0.0 < float(physical.energy_per_cost_unit) <= 1.0:
+            raise ValueError("subject_vm topology energy_per_cost_unit must be in (0, 1]")
+    elif physical != SubjectVMTopologyPhysicalCostConfig():
+        raise ValueError("disabled subject_vm topology physical cost requires exact defaults")
+
+
+def _validate_disabled_topology_evolution(cfg: SubjectVMTopologyEvolutionConfig) -> None:
+    if cfg != SubjectVMTopologyEvolutionConfig():
+        raise ValueError("disabled subject_vm topology evolution requires exact defaults")
+
+
 def _validate_feedback_ingress(cfg: SubjectVMFeedbackIngressConfig) -> None:
     if cfg.schema != SUBJECT_VM_FEEDBACK_INGRESS_SCHEMA or not cfg.enabled:
         raise ValueError("enabled subject_vm feedback ingress requires the approved schema")
@@ -2089,6 +2257,12 @@ def _validate_disabled_signal_target_projection(cfg: SubjectVMSignalTargetProjec
 def validate_subject_vm_config(cfg: SubjectVMConfig) -> None:
     """Validate the frozen Stage-1 through Stage-3C-5 contracts."""
     if cfg.enabled:
+        if cfg.topology_evolution.enabled:
+            if not cfg.activation_enabled:
+                raise ValueError("subject_vm topology evolution requires active graph execution")
+            _validate_topology_evolution(cfg.topology_evolution, subject_vm=cfg)
+        else:
+            _validate_disabled_topology_evolution(cfg.topology_evolution)
         if cfg.feedback_ingress.enabled:
             _validate_feedback_ingress(cfg.feedback_ingress)
             if not cfg.activation_enabled:
@@ -2277,6 +2451,7 @@ def validate_subject_vm_config(cfg: SubjectVMConfig) -> None:
     _validate_disabled_live_write(cfg.live_write)
     _validate_disabled_evaluation(cfg.evaluation)
     _validate_disabled_thought_event(cfg.thought_event)
+    _validate_disabled_topology_evolution(cfg.topology_evolution)
     _validate_disabled_feedback_ingress(cfg.feedback_ingress)
     _validate_disabled_signal_projection(cfg.signal_projection)
 
@@ -2549,6 +2724,51 @@ def _disabled_thought_event_payload(value: Any) -> bool:
     )
 
 
+def _disabled_topology_physical_cost_payload(value: Any) -> bool:
+    if value is None:
+        return True
+    return (
+        isinstance(value, Mapping)
+        and value.get("schema") == SUBJECT_VM_TOPOLOGY_PHYSICAL_COST_DISABLED_SCHEMA
+        and value.get("enabled") is False
+        and int(value.get("active_node_cost_units", 0)) == 0
+        and int(value.get("active_edge_cost_units", 0)) == 0
+        and float(value.get("energy_per_cost_unit", 0.0)) == 0.0
+    )
+
+
+def _disabled_topology_evolution_payload(value: Any) -> bool:
+    if value is None:
+        return True
+    if not isinstance(value, Mapping):
+        return False
+    return (
+        value.get("schema") == SUBJECT_VM_TOPOLOGY_EVOLUTION_DISABLED_SCHEMA
+        and value.get("enabled") is False
+        and float(value.get("mutation_probability", 0.0)) == 0.0
+        and float(value.get("node_expression_probability", 0.0)) == 0.0
+        and float(value.get("node_operator_probability", 0.0)) == 0.0
+        and float(value.get("node_phase_probability", 0.0)) == 0.0
+        and float(value.get("node_input_probability", 0.0)) == 0.0
+        and float(value.get("node_output_probability", 0.0)) == 0.0
+        and float(value.get("edge_expression_probability", 0.0)) == 0.0
+        and float(value.get("edge_routing_probability", 0.0)) == 0.0
+        and float(value.get("edge_parameter_probability", 0.0)) == 0.0
+        and float(value.get("gate_mutation_std", 0.0)) == 0.0
+        and float(value.get("gate_min", 0.0)) == 0.0
+        and float(value.get("gate_max", 0.0)) == 0.0
+        and float(value.get("bandwidth_mutation_std", 0.0)) == 0.0
+        and float(value.get("bandwidth_min", 0.0)) == 0.0
+        and float(value.get("bandwidth_max", 0.0)) == 0.0
+        and int(value.get("max_activation_phase", 0)) == 0
+        and int(value.get("max_expressed_nodes", 0)) == 0
+        and int(value.get("max_expressed_edges", 0)) == 0
+        and int(value.get("birth_mutation_base_cost_units", 0)) == 0
+        and int(value.get("birth_mutation_per_field_cost_units", 0)) == 0
+        and _disabled_topology_physical_cost_payload(value.get("physical_cost"))
+    )
+
+
 def _disabled_feedback_ingress_evolution_payload(value: Any) -> bool:
     if value is None:
         return True
@@ -2747,6 +2967,10 @@ def strip_disabled_subject_vm_section(payload: dict[str, Any]) -> dict[str, Any]
         section.get("thought_event")
     ):
         section.pop("thought_event", None)
+    if isinstance(section, dict) and _disabled_topology_evolution_payload(
+        section.get("topology_evolution")
+    ):
+        section.pop("topology_evolution", None)
     if isinstance(section, dict):
         feedback_section = section.get("feedback_ingress")
         if isinstance(feedback_section, dict):
@@ -2789,6 +3013,12 @@ __all__ = [
     "SUBJECT_VM_DISABLED_SCHEMA",
     "SUBJECT_VM_ELIGIBILITY_DISABLED_SCHEMA",
     "SUBJECT_VM_ELIGIBILITY_SCHEMA",
+    "SUBJECT_VM_TOPOLOGY_EVOLUTION_DISABLED_SCHEMA",
+    "SUBJECT_VM_TOPOLOGY_EVOLUTION_SCHEMA",
+    "SUBJECT_VM_TOPOLOGY_PHYSICAL_COST_DISABLED_SCHEMA",
+    "SUBJECT_VM_TOPOLOGY_PHYSICAL_COST_SCHEMA",
+    "SubjectVMTopologyEvolutionConfig",
+    "SubjectVMTopologyPhysicalCostConfig",
     "SUBJECT_VM_FEEDBACK_INGRESS_DISABLED_SCHEMA",
     "SUBJECT_VM_FEEDBACK_INGRESS_SCHEMA",
     "SUBJECT_VM_FEEDBACK_INGRESS_EVOLUTION_DISABLED_SCHEMA",
