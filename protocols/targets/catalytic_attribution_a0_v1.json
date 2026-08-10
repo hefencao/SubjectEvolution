@@ -1,0 +1,49 @@
+{
+  "schema": "se-catalytic-attribution-a0-target-v1",
+  "stage": "CAT-A0",
+  "status": "PREREGISTERED-OBJECTIVE-CAUSAL-PROVENANCE-AND-FB-COVERAGE-AUDIT",
+  "parent_main_sha": "41842802655c27dc38c575b3c3f2c4b90486e155",
+  "attribution_substrate_sha": "6354e75b133170851dd1c4d8daed4c775e5b79d6",
+  "seeds": [2039273075, 1985593942, 1103499924, 1833720469, 625100306, 436620205, 2091051192, 131355345],
+  "tick_offsets": [7468166, 3709216, 4338645, 5286305, 5039143, 3822204, 6588982, 6905793],
+  "development_seeds_excluded": [991, 992],
+  "parameters": {
+    "episodes": 16,
+    "initial_entities": 2,
+    "required_sources": 7,
+    "contained_access_base_probability": 0.12,
+    "exposed_access_base_probability": 0.95,
+    "contested_failure_integrity_cost": 0.03,
+    "contained_maintenance_energy_cost": 0.0,
+    "transfer_amount_logit_bias": -4.0,
+    "minimum_contested_losses": 8,
+    "feedback_integrity_fact_index": 1,
+    "coverage_tolerance": 0.000005
+  },
+  "causal_chain": "canonical Action(t) -> ordinary SUBJ-OA1 custody state -> ordinary SUBJ-OI1 consequence(t+1)",
+  "primary_gates": [
+    "enough_real_contested_consequence_support",
+    "conditioning_event_identity_is_exact",
+    "requester_direct_consequence_is_objective_and_positive",
+    "fb_i1_requester_fact_excludes_pre_snapshot_oi1_damage_exactly",
+    "responder_one_step_event_is_overwritten_before_delayed_consequence_credit",
+    "oi1_intent_identity_is_not_canonical_feedback_action_identity",
+    "staged_custody_does_not_fabricate_endogenous_conditioning_event",
+    "provenance_is_observer_only"
+  ],
+  "development_disclosure": [
+    "seed 991 development chain: 16/16 contested consequences pointed to the exact prior OA1 action event; requester FB-I1 integrity fact omitted the direct 0.03 OI1 damage in 16/16; responder source event was overwritten on the consequence tick in 16/16",
+    "seed 992 independently reproduced the same 16/16 exact provenance, FB coverage-gap, and overwrite pattern",
+    "an earlier development implementation used the wrong audit key name provenance_random_consumer instead of the runtime key provenance_random_stream_consumer; this made only the observer-only gate false and was corrected before preregistration without changing runtime physics or formal seeds"
+  ],
+  "objective_provenance_subject_visible": false,
+  "objective_provenance_policy_consumer": false,
+  "objective_provenance_random_consumer": false,
+  "objective_provenance_semantic_world_identity_input": false,
+  "no_scalar_reward": true,
+  "credit_assignment_owner_claim_authorized": false,
+  "feedback_learning_claim_authorized": false,
+  "sg11_live_write_reopen_authorized": false,
+  "role_symmetric_chronic_selection_authorized": false,
+  "next_if_qualified": "design a separate bounded attribution/eligibility owner that consumes objective provenance without live-write; first qualify exact event selection, expiry, no-fallback, staged-null, and causal-cut controls"
+}
