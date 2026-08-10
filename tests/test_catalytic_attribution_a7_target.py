@@ -27,3 +27,20 @@ def test_cat_a7_target_is_frozen_before_formal_and_credit_neutral() -> None:
     assert payload['subject_graph_consumer'] is False
     assert payload['credit_magnitude_or_sign_qualified'] is False
     assert payload['modulation_or_live_write_authorized'] is False
+
+
+def test_cat_a7_formal_result_qualifies_binding_only() -> None:
+    result_path=ROOT/'studies/d1z_catalytic_attribution_a7_reception_binding_v1/final/catalytic_attribution_a7_reception_binding_result.json'
+    assessment_path=ROOT/'studies/d1z_catalytic_attribution_a7_reception_binding_v1/final/cat_a7_assessment.json'
+    if not result_path.exists() or not assessment_path.exists():
+        return
+    result=json.loads(result_path.read_text(encoding='utf-8'))
+    assessment=json.loads(assessment_path.read_text(encoding='utf-8'))
+    assert result['qualified'] is True and result['qualified_sources'] == 8
+    assert all(value == 8 for value in result['gate_counts'].values())
+    assert result['event_fingerprints_unique'] is True
+    assert assessment['historical_effect_binding_qualified'] is True
+    assert assessment['credit_content_qualified'] is False
+    assert assessment['credit_magnitude_or_sign_qualified'] is False
+    assert assessment['subject_graph_ingress_qualified'] is False
+    assert assessment['modulation_or_live_write_authorized'] is False

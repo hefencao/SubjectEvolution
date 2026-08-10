@@ -66,3 +66,11 @@ clean-graph relation-reachability 仅 `1/3` 通过后，没有增加 replacement
 但科学方向门仍明确失败：endpoint mean Action-conditioned Fact interaction RMS 的 intact>shuffle 仅 `5/8`，mean interaction fraction 仅 `5/8`，intact endpoint mean interaction RMS 超预注册 nondegenerate floor 仅 `6/8`，均低于 `7/8`。因此 FB-M1 正式状态为 **`DONE-NOT-QUALIFIED-VALIDITY-CORRECTED`**；validity correction 不能 rescue scientific qualification。机器决定见 `protocols/decisions/subject_vm_feedback_mixing_interaction_selection_v1.json`，完整逐 seed audit 见 `protocols/decisions/subject_vm_feedback_mixing_interaction_selection_validity_correction_v1.json`。
 
 路线恢复进一步发现：所有 arm 的 one-step feedback selected/activated rows 合计比例约 `0.9981`，所以 raw feedback event sparsity 不是当前解释；feedback physical cost 每条 active path/tick 只占 D1-N base maintenance 的 `0.15625%`，4-path 上界约 `0.625%`，固定 8-node/8-edge topology maintenance 约 `3.125%`。另一方面，1920 tick 时 16 臂中 12 臂已到 `2046～2048`，而 frozen D1-N 的 resource contest、object custody/contested-access、subject-object interaction 与 subject-object intent 均 disabled。现有结果无法从反事实上估计“采取有效 Action”对个体 survival/reproduction 的因果量，也没有审计未来 catalyst 的 static-action shortcut。下一阶段因此不是修改 FB-M1，而是先独立资格化 context-dependent、role-neutral、non-adaptive 的 world-only selection leverage。
+
+## CAT-A7 as-of-interaction attribution binding
+
+在 CAT-A6 已资格的 next-tick reception 之上，CAT-A7 冻结 8-source×6-arm causal-cut，专门审计 reception 到历史 effect candidate 的时序归因。ordinary OI1 在同 tick OA1 之前结算，因此 consequence 后半 tick 的同 relation OA1 effect 是未来 Action；实验保留 CAT-A2 current-candidate API，同时增加有界 superseded history，并以 `effect_tick < interaction_tick <= superseded_tick_if_any` 做 as-of-interaction 查询。
+
+正式结果 8/8 source qualified，8 个冻结 gate 全部 8/8，source fingerprint 唯一。matched arm 精确绑定 evaluator-confirmed prior effect；post-consequence same-tick supersession 中 naive current lookup 指向后来的 OA1 event，但 as-of binder 精确回到 earlier cause；pre-consequence supersession 绑定新的 prior effect；expired/staging 无 fallback；competing relation 只绑定 interaction relation。selector 只读 A6 internal receiver/relation/interaction-tick 与 bounded effect history，不读 evaluator conditioning identity、requester damage/failure、A5 carrier value、reward/value/fitness。
+
+该结果只资格化 non-oracle historical binding，不解释 A5 carrier 的价值，不资格化 credit sign/magnitude、Subject Graph ingress、modulation/live-write 或 chronic feedback selection。下一门只能独立审计 value-free bound-consequence content。

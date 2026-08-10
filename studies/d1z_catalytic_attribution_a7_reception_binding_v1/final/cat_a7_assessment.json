@@ -1,0 +1,36 @@
+{
+  "schema": "se-catalytic-attribution-a7-assessment-v1",
+  "stage": "CAT-A7",
+  "formal_result_sha256": "a99b65a3d7d1fb4fc52aef8a764afac10ddd08814300244d7513acfcdd82d486",
+  "target_sha256": "18883b3ca0e8fac8b5a6dcb02f3d438c27e921b5966e84ed5b44d0d2649e415d",
+  "qualified": true,
+  "qualified_sources": 8,
+  "required_sources": 7,
+  "gate_counts": {
+    "matched_prior_effect_binds_exact_objective_ancestry": 8,
+    "post_consequence_same_tick_effect_cannot_steal_attribution": 8,
+    "pre_consequence_supersession_binds_new_prior_effect": 8,
+    "expired_prior_effect_is_unbound_without_fallback": 8,
+    "competing_relation_binds_only_interaction_relation": 8,
+    "staging_relation_remains_unbound_and_has_no_endogenous_ancestry": 8,
+    "a6_reception_is_next_tick_for_all_supported_events": 8,
+    "binding_has_no_oracle_value_credit_or_graph_inputs": 8
+  },
+  "route_decision": "ADVANCE-TO-VALUE-FREE-BOUND-CONSEQUENCE-CREDIT-CONTENT-CUT",
+  "interpretation": "A6 receptions can be non-oracularly bound to the effect-conditioned historical Action that was causally prior when the ordinary OI1 interaction occurred. The same-tick future-steal cut is decisive: after OI1 consequence settlement, a later same-tick OA1 effect becomes the CAT-A2 current candidate, but CAT-A7 as-of-interaction binding still selects the earlier evaluator-confirmed cause. Pre-consequence supersession selects the newer prior effect; expired/staging relations remain unbound and competing relations remain relation-specific.",
+  "execution_equivalence": "The formal --max-workers 8 run completed in 12.08 s. A separate --max-workers 4 rerun completed in 10.58 s and produced an identical scientific payload after removing execution metadata; canonical scientific SHA-256 was 2bf24ad6c2fddd666983ed87f7a3b914c6b52b850ce1091917e80a222db54a7b for both. A --max-workers 1 attempt exceeded the container call limit and produced no result, so it is not evidence.",
+  "historical_effect_binding_qualified": true,
+  "credit_content_qualified": false,
+  "credit_magnitude_or_sign_qualified": false,
+  "subject_graph_ingress_qualified": false,
+  "modulation_or_live_write_authorized": false,
+  "claims_not_authorized": [
+    "A5 carrier coordinate [1,0] has positive or negative value",
+    "requester damage or failure reason may be injected as a reward/credit label",
+    "binding candidate identity may be exposed as a Subject-visible semantic token",
+    "credit magnitude or sign is qualified",
+    "Subject Graph ingress or modulation/live-write is qualified",
+    "feedback-dependent behavior or chronic selection is qualified"
+  ],
+  "next": "Preregister a value-free bound-consequence content causal cut. It may combine the already-qualified A5 physical carrier with the already-qualified A7 historical binding, but must not read evaluator conditioning identity, requester damage, failure reason, reward/value/fitness, and must keep credit sign/magnitude and graph write ownership separately unqualified."
+}
