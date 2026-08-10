@@ -1,0 +1,77 @@
+{
+  "schema": "se-catalytic-role-symmetric-source-health-r0-assessment-v1",
+  "stage": "CAT-R0",
+  "status": "QUALIFIED-ROLE-SYMMETRIC-SOURCE-HEALTH",
+  "qualified": true,
+  "qualified_sources": 8,
+  "required_sources": 7,
+  "raw_result_sha256": "393b9319a8c275fdbc733c1e4f247c6500d2cc352349cfe5ace7c199b08acbb7",
+  "target_sha256": "0d7ee1781a37c6014de7399e1fa171753800e4f99e7825a94726947252a7fa58",
+  "gate_counts": {
+    "population_retains_half_founder_scale": 8,
+    "ordinary_runtime_produces_births": 8,
+    "founders_experience_both_transient_roles": 8,
+    "ordinary_intent_transfer_exposure_is_nontrivial": 8,
+    "ordinary_custody_actuation_exposure_is_nontrivial": 8,
+    "ordinary_interaction_contest_consequence_occurs": 8,
+    "interaction_submission_has_no_explicit_staging_provenance": 8,
+    "fixed_material_budget_is_population_independent": 8,
+    "population_does_not_hit_capacity": 8,
+    "fixed_role_slot_schedule_not_population_scaled": 8
+  },
+  "role_schedule_fingerprints_unique": true,
+  "formal_summary": {
+    "final_alive_range": [
+      53,
+      71
+    ],
+    "births_range": [
+      21,
+      32
+    ],
+    "peak_alive_range": [
+      78,
+      86
+    ],
+    "founder_both_role_count_range": [
+      64,
+      64
+    ],
+    "ordinary_transfer_attempts_range": [
+      538,
+      634
+    ],
+    "ordinary_custody_attempts_range": [
+      641,
+      717
+    ],
+    "interaction_contested_losses_range": [
+      4,
+      10
+    ],
+    "requester_consequence_events_range": [
+      33,
+      54
+    ],
+    "fixed_material_budget_per_source": 204.8,
+    "scheduled_role_slots_per_role_per_source": 1024,
+    "filled_requester_slots_range": [
+      1018,
+      1023
+    ]
+  },
+  "execution_audit": {
+    "formal_max_workers": 8,
+    "formal_elapsed_seconds_observed": 16.15,
+    "scientific_target_identity_input": false,
+    "parallelism_scope": "independent formal sources only; within-source phase ordering unchanged"
+  },
+  "qualified_claim": "CAT-R0 qualifies staged-geometry role-symmetric source health: one reproducing population retains healthy scale and produces births under fixed population-independent global supply, every founder experiences both transient requester/responder relations, ordinary SUBJ-OI1 initiation and SUBJ-OA1 custody actuation remain exposed, requester contest consequences occur, and interaction submission has no explicit staging provenance.",
+  "claims_not_authorized": [
+    "unconstrained ordinary spatial ecology is qualified",
+    "context-effective policy has a causal fitness advantage in the role-symmetric population",
+    "feedback-dependent behavior is qualified",
+    "chronic feedback selection is authorized"
+  ],
+  "next_boundary": "Test whether the CAT-S1 catalytic advantage survives the CAT-R0 role-symmetric ordinary-owner ecology using a new independently preregistered causal policy-intervention panel before chronic feedback selection. Keep fixed global supply, ordinary endogenous initiation, transient roles, and cheap/static/random shortcut controls; do not infer feedback dependence from source health alone."
+}
