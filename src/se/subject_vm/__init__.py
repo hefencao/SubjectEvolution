@@ -216,6 +216,18 @@ from .effect_eligibility import (
     SubjectVMEffectEligibilityCandidate,
     SubjectVMEffectEligibilityOwner,
 )
+from .effect_history import (
+    EFFECT_ELIGIBILITY_HISTORY_SCHEMA,
+    SubjectVMEffectEligibilityHistoryAccounting,
+    SubjectVMEffectEligibilityHistoryOwner,
+    SubjectVMHistoricalEffectEligibilityEntry,
+)
+from .interaction_attribution_binding import (
+    INTERACTION_ATTRIBUTION_BINDING_SCHEMA,
+    SubjectVMInteractionAttributionBinder,
+    SubjectVMInteractionAttributionBindingAccounting,
+    SubjectVMInteractionAttributionBindingBatch,
+)
 from .interaction_event_reception import (
     INTERACTION_EVENT_RECEPTION_SCHEMA,
     SubjectVMInteractionEventReceptionOwner,
@@ -488,6 +500,14 @@ __all__ = [
     "SubjectVMEffectEligibilityAccounting",
     "OBJECT_CUSTODY_RELATION_KIND",
     "EFFECT_CONDITIONED_ELIGIBILITY_SCHEMA",
+    "EFFECT_ELIGIBILITY_HISTORY_SCHEMA",
+    "SubjectVMEffectEligibilityHistoryAccounting",
+    "SubjectVMEffectEligibilityHistoryOwner",
+    "SubjectVMHistoricalEffectEligibilityEntry",
+    "INTERACTION_ATTRIBUTION_BINDING_SCHEMA",
+    "SubjectVMInteractionAttributionBinder",
+    "SubjectVMInteractionAttributionBindingAccounting",
+    "SubjectVMInteractionAttributionBindingBatch",
     "OP_LINEAR",
     "OP_RETAINED_LINEAR",
     "OP_RETAINED_TANH",
