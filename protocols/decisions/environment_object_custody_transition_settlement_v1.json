@@ -1,0 +1,47 @@
+{
+  "schema": "se-environment-object-custody-transition-settlement-decision-v1",
+  "stage": "ENV-E3A",
+  "status": "implemented-substrate",
+  "task": "[EVOLVE-ENV] environment: add objective custody transition settlement",
+  "baseline_env_e3": "identity-preserving-object-custody-v1 + detection-agility-contested-access-v1",
+  "transition_vocabulary": [
+    "none",
+    "attached-exposed",
+    "attached-contained",
+    "release"
+  ],
+  "settlement_contract": {
+    "requires_objective_contact": true,
+    "free_object_may_attach_exposed_or_contained": true,
+    "current_carrier_may_expose_contain_or_release": true,
+    "other_carrier_requires_detection_and_contested_access": true,
+    "other_carrier_cannot_be_released_by_actor": true,
+    "same_mode_repeat_is_no_state_change": true,
+    "stable_object_identity_preserved": true,
+    "social_ownership_world_truth": false
+  },
+  "physical_consequence_contract": {
+    "transition_attempt_energy_cost": "uniform configured physical debit",
+    "contested_failure_integrity_cost": "uniform configured physical consequence to current actor",
+    "success_reward_channel": false,
+    "scalar_value_channel": false,
+    "population_feedback": false,
+    "lineage_feedback": false,
+    "outcome_adaptation": false
+  },
+  "provenance": {
+    "explicit_stage_attach_contain_release_remains_intervention": true,
+    "settle_transition_is_owner_neutral_world_seam": true,
+    "ordinary_subject_owner_implemented_in_this_stage": false
+  },
+  "claims_not_authorized": [
+    "effective policy selection",
+    "feedback-dependent behavior",
+    "object-use learning",
+    "social ownership",
+    "theft or defense semantics",
+    "ecological fitness advantage"
+  ],
+  "next_boundary": "Bind already-selected canonical Action to the transition seam through a subject-owned, observation-bounded actuator map; then audit shortcut resistance before any chronic selection preregistration.",
+  "decision_sha256": "76c6b55a5fe147690ea915903d6a9e4f10ba29bc2bb57f8acd0178af861fd0fc"
+}

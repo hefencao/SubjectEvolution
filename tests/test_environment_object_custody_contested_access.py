@@ -9,7 +9,11 @@ import pytest
 from se.cfg import load_config, validate_config
 from se.checkpointing import config_sha256
 from se.config_identity import strip_inactive_extensions
-from se.env.object_custody import ObjectCustodyMode
+from se.env.object_custody import (
+    ObjectCustodyMode,
+    ObjectCustodyTransition,
+    ObjectCustodyTransitionFailure,
+)
 from se.runtime.sim import Simulation
 from se.runtime.subject_object_interaction import (
     SubjectObjectInteractionFailure,
@@ -237,6 +241,7 @@ def test_env_e3_and_sg11_decision_identities_are_canonical() -> None:
     import json
     for name in (
         "environment_object_custody_contested_access_v1.json",
+        "environment_object_custody_transition_settlement_v1.json",
         "subject_vm_thought_event_causal_attribution_behavioral_rewrite_design_v1.json",
     ):
         path = ROOT / "protocols/decisions" / name
@@ -244,3 +249,145 @@ def test_env_e3_and_sg11_decision_identities_are_canonical() -> None:
         recorded = payload.pop("decision_sha256")
         encoded = json.dumps(payload, ensure_ascii=False, sort_keys=True, separators=(",", ":")).encode()
         assert hashlib.sha256(encoded).hexdigest() == recorded
+
+
+def test_endogenous_custody_transition_settlement_debits_objective_attempt_cost(tmp_path: Path) -> None:
+    base = _small(load_config(ENV_E3))
+    cfg = replace(
+        base,
+        environment=replace(
+            base.environment,
+            environment_object_custody_transition_energy_cost=0.02,
+            environment_object_contested_failure_integrity_cost=0.03,
+        ),
+    )
+    sim = Simulation(cfg, tmp_path / "sim", backend="cpu")
+    store = sim.environment.object_store
+    custody = sim.environment.object_custody_system
+    actor = 0
+    oid = int(store.object_id[0])
+    sim.entities.x[actor] = store.x[0]
+    sim.entities.y[actor] = store.y[0]
+    before_energy = float(sim.entities.energy[actor])
+    result = custody.settle_transition(
+        cfg=cfg,
+        store=store,
+        entities=sim.entities,
+        actor_row=actor,
+        object_id=oid,
+        transition=int(ObjectCustodyTransition.ATTACHED_EXPOSED),
+        tick=sim.tick,
+        contact_radius=cfg.environment.environment_subject_object_contact_radius,
+    )
+    assert result.success
+    assert result.failure == ObjectCustodyTransitionFailure.NONE
+    assert result.energy_cost == pytest.approx(0.02)
+    assert float(sim.entities.energy[actor]) == pytest.approx(before_energy - 0.02, abs=1e-6)
+    assert int(store.carrier_entity_id[0]) == int(sim.entities.entity_id[actor])
+    assert int(store.custody_mode[0]) == int(ObjectCustodyMode.ATTACHED_EXPOSED)
+    audit = custody.audit_payload()
+    assert audit["endogenous_transition_attempts"] == 1
+    assert audit["endogenous_transition_successes"] == 1
+    assert audit["endogenous_transition_energy_cost_total"] == pytest.approx(0.02)
+    assert audit["population_feedback"] is False
+    assert audit["lineage_feedback"] is False
+    assert audit["outcome_feedback"] is False
+
+
+def test_repeating_same_custody_mode_is_not_a_free_success(tmp_path: Path) -> None:
+    base = _small(load_config(ENV_E3))
+    cfg = replace(
+        base,
+        environment=replace(base.environment, environment_object_custody_transition_energy_cost=0.01),
+    )
+    sim = Simulation(cfg, tmp_path / "sim", backend="cpu")
+    store = sim.environment.object_store
+    custody = sim.environment.object_custody_system
+    actor = 0
+    oid = int(store.object_id[0])
+    sim.entities.x[actor] = store.x[0]
+    sim.entities.y[actor] = store.y[0]
+    first = custody.settle_transition(
+        cfg=cfg, store=store, entities=sim.entities, actor_row=actor, object_id=oid,
+        transition=int(ObjectCustodyTransition.ATTACHED_CONTAINED), tick=1,
+        contact_radius=cfg.environment.environment_subject_object_contact_radius,
+    )
+    before_second = float(sim.entities.energy[actor])
+    second = custody.settle_transition(
+        cfg=cfg, store=store, entities=sim.entities, actor_row=actor, object_id=oid,
+        transition=int(ObjectCustodyTransition.ATTACHED_CONTAINED), tick=2,
+        contact_radius=cfg.environment.environment_subject_object_contact_radius,
+    )
+    assert first.success
+    assert not second.success
+    assert second.failure == ObjectCustodyTransitionFailure.NO_STATE_CHANGE
+    assert float(sim.entities.energy[actor]) == pytest.approx(before_second - 0.01, abs=1e-6)
+
+
+def test_failed_contested_transition_has_symmetric_actor_physical_consequence(tmp_path: Path) -> None:
+    base = _small(load_config(ENV_E3))
+    cfg = replace(
+        base,
+        environment=replace(
+            base.environment,
+            environment_object_custody_transition_energy_cost=0.02,
+            environment_object_contested_failure_integrity_cost=0.03,
+        ),
+    )
+    sim = Simulation(cfg, tmp_path / "sim", backend="cpu")
+    store = sim.environment.object_store
+    custody = sim.environment.object_custody_system
+    actor, carrier = 0, 1
+    oid = int(store.object_id[0])
+    carrier_id = int(sim.entities.entity_id[carrier])
+    custody.stage_attach(store, object_id=oid, carrier_entity_id=carrier_id, contained=True)
+    sim.entities.x[[actor, carrier]] = np.float32(40.0)
+    sim.entities.y[[actor, carrier]] = np.float32(40.0)
+    sim.entities.genotype[actor, 0] = np.float32(1.0)
+    sim.entities.information_store[actor] = np.float32(1.0)
+    sim.entities.genotype[actor, 5] = np.float32(-1.0)
+    sim.entities.genotype[carrier, 5] = np.float32(1.0)
+    sim.entities.energy[[actor, carrier]] = np.float32(cfg.entities.max_energy)
+    sim.entities.integrity[[actor, carrier]] = np.float32(1.0)
+    sim.environment.sync_object_custody(sim.entities)
+    probe = custody.contested_access(
+        cfg=cfg, entities=sim.entities, actor_row=actor, carrier_row=carrier,
+        object_id=oid, mode=int(ObjectCustodyMode.ATTACHED_CONTAINED), tick=1,
+    )
+    assert probe.detected
+    tick = next(
+        t for t in range(2, 10000)
+        if custody._stable_draw(
+            actor_id=int(sim.entities.entity_id[actor]), carrier_id=carrier_id,
+            object_id=oid, tick=t,
+        ) >= probe.probability
+    )
+    before_energy = float(sim.entities.energy[actor])
+    before_integrity = float(sim.entities.integrity[actor])
+    result = custody.settle_transition(
+        cfg=cfg, store=store, entities=sim.entities, actor_row=actor, object_id=oid,
+        transition=int(ObjectCustodyTransition.ATTACHED_EXPOSED), tick=tick,
+        contact_radius=cfg.environment.environment_subject_object_contact_radius,
+    )
+    assert not result.success
+    assert result.failure == ObjectCustodyTransitionFailure.CONTESTED_ACCESS_LOST
+    assert result.contested
+    assert result.energy_cost == pytest.approx(0.02)
+    assert result.integrity_damage == pytest.approx(0.03)
+    assert float(sim.entities.energy[actor]) == pytest.approx(before_energy - 0.02, abs=1e-6)
+    assert float(sim.entities.integrity[actor]) == pytest.approx(before_integrity - 0.03, abs=1e-6)
+    assert int(store.carrier_entity_id[0]) == carrier_id
+    audit = custody.audit_payload()
+    assert audit["endogenous_contested_transition_attempts"] == 1
+    assert audit["endogenous_contested_transition_losses"] == 1
+    assert audit["endogenous_contested_integrity_damage_total"] == pytest.approx(0.03)
+
+
+def test_disabled_custody_rejects_nonzero_transition_settlement_costs() -> None:
+    cfg = load_config(SUBJ_OM1)
+    bad = replace(
+        cfg,
+        environment=replace(cfg.environment, environment_object_custody_transition_energy_cost=0.1),
+    )
+    with pytest.raises(ValueError, match="inert transition settlement costs"):
+        validate_config(bad)

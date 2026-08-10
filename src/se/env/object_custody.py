@@ -27,6 +27,42 @@ class ObjectCustodyMode(IntEnum):
     ATTACHED_CONTAINED = 2
 
 
+class ObjectCustodyTransition(IntEnum):
+    NONE = 0
+    ATTACHED_EXPOSED = 1
+    ATTACHED_CONTAINED = 2
+    RELEASE = 3
+
+
+class ObjectCustodyTransitionFailure(IntEnum):
+    NONE = 0
+    DISABLED = 1
+    INVALID_ACTOR = 2
+    INVALID_OBJECT = 3
+    OUT_OF_CONTACT_RANGE = 4
+    INVALID_TRANSITION = 5
+    INSUFFICIENT_ENERGY = 6
+    NO_STATE_CHANGE = 7
+    OBJECT_NOT_DETECTED = 8
+    CONTESTED_ACCESS_LOST = 9
+    PHYSICALLY_INACCESSIBLE = 10
+
+
+@dataclass(frozen=True)
+class ObjectCustodyTransitionResult:
+    success: bool
+    failure: ObjectCustodyTransitionFailure
+    object_id: int
+    actor_entity_id: int
+    previous_carrier_entity_id: int
+    resulting_carrier_entity_id: int
+    previous_mode: int
+    resulting_mode: int
+    contested: bool
+    energy_cost: float
+    integrity_damage: float
+
+
 @dataclass(frozen=True)
 class ContestedAccessResult:
     detected: bool
@@ -47,7 +83,15 @@ class ObjectCustodySystem:
     detection_threshold: float
     contained_access_base_probability: float
     contested_agility_scale: float
+    transition_energy_cost: float
+    contested_failure_integrity_cost: float
     explicit_staging_transitions: int = 0
+    endogenous_transition_attempts: int = 0
+    endogenous_transition_successes: int = 0
+    endogenous_contested_transition_attempts: int = 0
+    endogenous_contested_transition_losses: int = 0
+    endogenous_transition_energy_cost_total: float = 0.0
+    endogenous_contested_integrity_damage_total: float = 0.0
     sync_updates: int = 0
     released_missing_carrier: int = 0
     contested_attempts: int = 0
@@ -65,6 +109,8 @@ class ObjectCustodySystem:
             detection_threshold=float(e.environment_object_detection_threshold),
             contained_access_base_probability=float(e.environment_object_contained_access_base_probability),
             contested_agility_scale=float(e.environment_object_contested_agility_scale),
+            transition_energy_cost=float(e.environment_object_custody_transition_energy_cost),
+            contested_failure_integrity_cost=float(e.environment_object_contested_failure_integrity_cost),
         )
 
     @property
@@ -129,6 +175,191 @@ class ObjectCustodySystem:
             store.x[obj] = np.float32(entities.x[row])
             store.y[obj] = np.float32(entities.y[row])
             self.sync_updates += 1
+
+    @staticmethod
+    def _periodic_distance(cfg: SimulationConfig, ax: float, ay: float, bx: float, by: float) -> float:
+        dx = abs(float(ax) - float(bx))
+        dy = abs(float(ay) - float(by))
+        if cfg.world.periodic:
+            dx = min(dx, float(cfg.world.width) - dx)
+            dy = min(dy, float(cfg.world.height) - dy)
+        return float(math.hypot(dx, dy))
+
+    def settle_transition(
+        self, *, cfg: SimulationConfig, store: Any, entities: Any, actor_row: int,
+        object_id: int, transition: int, tick: int, contact_radius: float,
+    ) -> ObjectCustodyTransitionResult:
+        """Settle one low-semantic endogenous custody transition.
+
+        The transition is objective world physics only.  It does not decide which
+        transition an entity should request.  A subject-side owner must select the
+        target from subject-visible observation before calling this seam.
+        """
+        actor = int(actor_row)
+        actor_id = 0
+        if 0 <= actor < int(np.asarray(entities.entity_id).size):
+            actor_id = int(entities.entity_id[actor])
+        def result(
+            failure: ObjectCustodyTransitionFailure, *, success: bool = False,
+            previous_carrier: int = 0, resulting_carrier: int = 0,
+            previous_mode: int = int(ObjectCustodyMode.FREE),
+            resulting_mode: int = int(ObjectCustodyMode.FREE),
+            contested: bool = False, energy_cost: float = 0.0, integrity_damage: float = 0.0,
+        ) -> ObjectCustodyTransitionResult:
+            return ObjectCustodyTransitionResult(
+                success=bool(success), failure=failure, object_id=int(object_id),
+                actor_entity_id=int(actor_id), previous_carrier_entity_id=int(previous_carrier),
+                resulting_carrier_entity_id=int(resulting_carrier), previous_mode=int(previous_mode),
+                resulting_mode=int(resulting_mode), contested=bool(contested),
+                energy_cost=float(energy_cost), integrity_damage=float(integrity_damage),
+            )
+
+        if not self.enabled:
+            return result(ObjectCustodyTransitionFailure.DISABLED)
+        if actor_id <= 0 or not bool(entities.alive[actor]):
+            return result(ObjectCustodyTransitionFailure.INVALID_ACTOR)
+        try:
+            requested = ObjectCustodyTransition(int(transition))
+        except ValueError:
+            return result(ObjectCustodyTransitionFailure.INVALID_TRANSITION)
+        if requested == ObjectCustodyTransition.NONE:
+            return result(ObjectCustodyTransitionFailure.INVALID_TRANSITION)
+
+        self.sync(store, entities)
+        pos = int(np.searchsorted(store.object_id, np.uint64(object_id)))
+        if pos >= store.count or int(store.object_id[pos]) != int(object_id):
+            return result(ObjectCustodyTransitionFailure.INVALID_OBJECT)
+        previous_carrier = int(store.carrier_entity_id[pos])
+        previous_mode = int(store.custody_mode[pos])
+        distance = self._periodic_distance(
+            cfg, entities.x[actor], entities.y[actor], store.x[pos], store.y[pos]
+        )
+        if distance > float(contact_radius) + 1.0e-7:
+            return result(
+                ObjectCustodyTransitionFailure.OUT_OF_CONTACT_RANGE,
+                previous_carrier=previous_carrier, resulting_carrier=previous_carrier,
+                previous_mode=previous_mode, resulting_mode=previous_mode,
+            )
+
+        if previous_carrier not in (0, actor_id):
+            if not self.detected(
+                sensor_quality=float(entities.sensor_quality()[actor]), mode=previous_mode
+            ):
+                return result(
+                    ObjectCustodyTransitionFailure.OBJECT_NOT_DETECTED,
+                    previous_carrier=previous_carrier, resulting_carrier=previous_carrier,
+                    previous_mode=previous_mode, resulting_mode=previous_mode,
+                )
+
+        attempt_cost = float(self.transition_energy_cost)
+        if float(entities.energy[actor]) + 1.0e-12 < attempt_cost:
+            return result(
+                ObjectCustodyTransitionFailure.INSUFFICIENT_ENERGY,
+                previous_carrier=previous_carrier, resulting_carrier=previous_carrier,
+                previous_mode=previous_mode, resulting_mode=previous_mode,
+            )
+        if attempt_cost > 0.0:
+            entities.energy[actor] = np.float32(float(entities.energy[actor]) - attempt_cost)
+        self.endogenous_transition_attempts += 1
+        self.endogenous_transition_energy_cost_total += attempt_cost
+
+        desired_mode = (
+            int(ObjectCustodyMode.ATTACHED_EXPOSED)
+            if requested == ObjectCustodyTransition.ATTACHED_EXPOSED
+            else int(ObjectCustodyMode.ATTACHED_CONTAINED)
+            if requested == ObjectCustodyTransition.ATTACHED_CONTAINED
+            else int(ObjectCustodyMode.FREE)
+        )
+        if previous_carrier == 0:
+            if requested == ObjectCustodyTransition.RELEASE:
+                return result(
+                    ObjectCustodyTransitionFailure.NO_STATE_CHANGE,
+                    previous_carrier=0, resulting_carrier=0, previous_mode=previous_mode,
+                    resulting_mode=previous_mode, energy_cost=attempt_cost,
+                )
+            store.carrier_entity_id[pos] = np.uint64(actor_id)
+            store.custody_mode[pos] = np.uint8(desired_mode)
+            self.endogenous_transition_successes += 1
+            return result(
+                ObjectCustodyTransitionFailure.NONE, success=True, previous_carrier=0,
+                resulting_carrier=actor_id, previous_mode=previous_mode,
+                resulting_mode=desired_mode, energy_cost=attempt_cost,
+            )
+
+        if previous_carrier == actor_id:
+            if requested == ObjectCustodyTransition.RELEASE:
+                store.carrier_entity_id[pos] = np.uint64(0)
+                store.custody_mode[pos] = np.uint8(ObjectCustodyMode.FREE)
+                self.endogenous_transition_successes += 1
+                return result(
+                    ObjectCustodyTransitionFailure.NONE, success=True, previous_carrier=actor_id,
+                    resulting_carrier=0, previous_mode=previous_mode,
+                    resulting_mode=int(ObjectCustodyMode.FREE), energy_cost=attempt_cost,
+                )
+            if previous_mode == desired_mode:
+                return result(
+                    ObjectCustodyTransitionFailure.NO_STATE_CHANGE, previous_carrier=actor_id,
+                    resulting_carrier=actor_id, previous_mode=previous_mode,
+                    resulting_mode=previous_mode, energy_cost=attempt_cost,
+                )
+            store.custody_mode[pos] = np.uint8(desired_mode)
+            self.endogenous_transition_successes += 1
+            return result(
+                ObjectCustodyTransitionFailure.NONE, success=True, previous_carrier=actor_id,
+                resulting_carrier=actor_id, previous_mode=previous_mode,
+                resulting_mode=desired_mode, energy_cost=attempt_cost,
+            )
+
+        if requested == ObjectCustodyTransition.RELEASE:
+            return result(
+                ObjectCustodyTransitionFailure.INVALID_TRANSITION,
+                previous_carrier=previous_carrier, resulting_carrier=previous_carrier,
+                previous_mode=previous_mode, resulting_mode=previous_mode, energy_cost=attempt_cost,
+            )
+        if not self.contested_enabled:
+            return result(
+                ObjectCustodyTransitionFailure.PHYSICALLY_INACCESSIBLE,
+                previous_carrier=previous_carrier, resulting_carrier=previous_carrier,
+                previous_mode=previous_mode, resulting_mode=previous_mode, energy_cost=attempt_cost,
+            )
+        id_to_row = {
+            int(eid): i for i, eid in enumerate(np.asarray(entities.entity_id).tolist()) if int(eid) > 0
+        }
+        carrier_row = id_to_row.get(previous_carrier)
+        if carrier_row is None:
+            return result(
+                ObjectCustodyTransitionFailure.PHYSICALLY_INACCESSIBLE,
+                previous_carrier=previous_carrier, resulting_carrier=previous_carrier,
+                previous_mode=previous_mode, resulting_mode=previous_mode, energy_cost=attempt_cost,
+            )
+        contest = self.contested_access(
+            cfg=cfg, entities=entities, actor_row=actor, carrier_row=int(carrier_row),
+            object_id=int(object_id), mode=previous_mode, tick=int(tick),
+        )
+        self.endogenous_contested_transition_attempts += 1
+        if not contest.allowed:
+            damage = float(self.contested_failure_integrity_cost)
+            if damage > 0.0:
+                entities.integrity[actor] = np.float32(float(entities.integrity[actor]) - damage)
+            self.endogenous_contested_transition_losses += 1
+            self.endogenous_contested_integrity_damage_total += damage
+            failure = (
+                ObjectCustodyTransitionFailure.OBJECT_NOT_DETECTED
+                if not contest.detected else ObjectCustodyTransitionFailure.CONTESTED_ACCESS_LOST
+            )
+            return result(
+                failure, previous_carrier=previous_carrier, resulting_carrier=previous_carrier,
+                previous_mode=previous_mode, resulting_mode=previous_mode, contested=True,
+                energy_cost=attempt_cost, integrity_damage=damage,
+            )
+        store.carrier_entity_id[pos] = np.uint64(actor_id)
+        store.custody_mode[pos] = np.uint8(desired_mode)
+        self.endogenous_transition_successes += 1
+        return result(
+            ObjectCustodyTransitionFailure.NONE, success=True, previous_carrier=previous_carrier,
+            resulting_carrier=actor_id, previous_mode=previous_mode, resulting_mode=desired_mode,
+            contested=True, energy_cost=attempt_cost,
+        )
 
     def exposure_scales(self, store: Any, indices: np.ndarray) -> tuple[np.ndarray, np.ndarray]:
         modes = np.asarray(store.custody_mode[indices], dtype=np.uint8)
@@ -204,7 +435,15 @@ class ObjectCustodySystem:
             "contested_access_schema": self.contested_access_schema,
             "contained_access_base_probability": self.contained_access_base_probability,
             "contested_agility_scale": self.contested_agility_scale,
+            "transition_energy_cost": self.transition_energy_cost,
+            "contested_failure_integrity_cost": self.contested_failure_integrity_cost,
             "explicit_staging_transitions": self.explicit_staging_transitions,
+            "endogenous_transition_attempts": self.endogenous_transition_attempts,
+            "endogenous_transition_successes": self.endogenous_transition_successes,
+            "endogenous_contested_transition_attempts": self.endogenous_contested_transition_attempts,
+            "endogenous_contested_transition_losses": self.endogenous_contested_transition_losses,
+            "endogenous_transition_energy_cost_total": self.endogenous_transition_energy_cost_total,
+            "endogenous_contested_integrity_damage_total": self.endogenous_contested_integrity_damage_total,
             "sync_updates": self.sync_updates,
             "released_missing_carrier": self.released_missing_carrier,
             "contested_attempts": self.contested_attempts,
@@ -216,4 +455,8 @@ class ObjectCustodySystem:
         }
 
 
-__all__ = ["CONTEST_SCHEMA", "CUSTODY_SCHEMA", "ContestedAccessResult", "ObjectCustodyMode", "ObjectCustodySystem"]
+__all__ = [
+    "CONTEST_SCHEMA", "CUSTODY_SCHEMA", "ContestedAccessResult", "ObjectCustodyMode",
+    "ObjectCustodySystem", "ObjectCustodyTransition", "ObjectCustodyTransitionFailure",
+    "ObjectCustodyTransitionResult",
+]

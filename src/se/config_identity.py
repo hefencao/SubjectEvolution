@@ -193,6 +193,8 @@ def strip_checkpoint_inactive_extensions(payload: dict[str, Any]) -> dict[str, A
             "environment_object_detection_threshold",
             "environment_object_contained_access_base_probability",
             "environment_object_contested_agility_scale",
+            "environment_object_custody_transition_energy_cost",
+            "environment_object_contested_failure_integrity_cost",
         ):
             environment.pop(key, None)
 
@@ -438,6 +440,8 @@ def strip_inactive_extensions(payload: dict[str, Any]) -> dict[str, Any]:
             "environment_object_detection_threshold",
             "environment_object_contained_access_base_probability",
             "environment_object_contested_agility_scale",
+            "environment_object_custody_transition_energy_cost",
+            "environment_object_contested_failure_integrity_cost",
         ):
             environment.pop(key, None)
 

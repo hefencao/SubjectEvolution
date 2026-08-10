@@ -367,7 +367,9 @@ ENV-E3 区分 **material carry** 与 **identity-preserving object custody**。EN
 
 对其他主体携带的对象，ENV-E2 contact/transfer/deposit 在接触半径之后还需经过两层物理门：先 detection，再 contested access。contested access 使用双方现有 locomotor gene、当前 energy/integrity 与 carrier alive 状态形成相对防护能力；contained 只降低基础可操作机会，不形成绝对不可交互。确定性 draw 由 actor/carrier/object/tick identity 生成，保证 replay；引擎不使用 thief、property、owner、drunk/corpse 等社会语义。低能量/受损 carrier 自然更难防护，dead carrier 防护为 0。
 
-当前只提供 explicit staging 的 attach / expose / contain / release transition seam；这些 transition 会使 strict unintervened provenance 失效。尚未提供 endogenous pickup/drop/contain intent owner，也不资格化 stealing、ownership cognition、property norm、planning 或 object-use learning。
+explicit staging 的 attach / expose / contain / release 仍保留为 intervention，并继续使 strict unintervened provenance 失效。ENV-E3A 新增 owner-neutral `settle_transition` 普通物理 seam：任意 actor 都必须在同一 contact radius 内；free object 可转为 exposed/contained attach，当前 physical carrier 可 expose/contain/release，其他 carrier 则必须先 detection 再走既有 contested-access。transition attempt 可配置统一 energy debit，contested loss 可配置统一 integrity consequence；两者都不读取 entity identity 之外的社会标签、lineage/population/fitness/outcome，也不产生 success reward。重复请求当前同一 custody mode 返回 `NO_STATE_CHANGE` 而不是免费成功。
+
+ENV-E3A **仍不拥有 intent**：谁提出哪种 transition 必须由主体侧普通 runtime owner 决定；因此 endogenous pickup/drop/contain、action activation、Subject Graph mediation 与生态有效性仍未资格，也不资格化 stealing、ownership cognition、property norm、planning 或 object-use learning。
 
 ### SUBJ-OI1 — Inherited Subject/Object Intent Owner — DONE-SUBSTRATE
 
