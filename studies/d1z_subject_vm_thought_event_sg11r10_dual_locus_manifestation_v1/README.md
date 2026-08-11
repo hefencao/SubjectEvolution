@@ -21,3 +21,9 @@
 ## 解释边界
 
 若通过，只资格化 `ThoughtEvent chain → ordinary Action/OA1 → delayed OI1 consequence → A6/A7 → early/late real ThoughtEvent locus` 的双层行为显化。它仍不资格化 credit propagation/write、credit sign/magnitude、reward/value、causal knowledge learning、RL、遗传或催化选择。
+
+## 正式结果
+
+同一冻结 target 正式 8-source 全部通过（7 个 gate 均 8/8，ordinary contested-access source fingerprint 8/8 唯一）。`exposure-causal` 的 A7 delayed binding 稳定落到 early ThoughtEvent（latest ancestry depth 4）；`defense-causal` 稳定落到 late ThoughtEvent（depth 2）。selected-stage recall cut 使被选层位的 paired cue→ordinary Action 显化坍缩；zero-content 保留 ThoughtEvent DAG/计算成本但消除内容→Action 因果；no-thought 保留 ordinary Action/OA1/OI1/A7 binding 而 ThoughtEvent locus resolution fail-closed。
+
+`--max-workers 8` 与 `4` 去除 execution metadata 后 scientific payload 逐字段完全一致，canonical scientific SHA-256 为 `ae2d70a5a61417a7e4c5d612f340dbc35f00bd63ffdccb5ac87f4892b670c695`。本结果只关闭 thought-chain→attribution-locus 的双层行为显化；下一阶段进入 attribution-selected real ThoughtEvent locus 上的 causal-knowledge propagation/write，不授权 reward/value、credit sign/magnitude、RL、遗传或催化选择。

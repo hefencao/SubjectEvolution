@@ -1,0 +1,30 @@
+{
+  "schema": "se-subject-vm-thought-event-sg11r10-dual-locus-manifestation-assessment-v1",
+  "stage": "SG-11R10",
+  "status": "QUALIFIED-DUAL-LOCUS-THOUGHTEVENT-ATTRIBUTION-MANIFESTATION",
+  "qualified": true,
+  "qualified_sources": 8,
+  "required_sources": 7,
+  "gate_counts": {
+    "ordinary_delayed_binding_matches_objective_custody_provenance": 8,
+    "world_causal_structure_selects_early_vs_late_real_thought_event_locus": 8,
+    "selected_thought_locus_manifests_as_paired_ordinary_action_divergence": 8,
+    "attribution_selected_stage_recall_cut_collapses_paired_action_manifestation": 8,
+    "zero_content_equal_cost_preserves_chain_structure_but_removes_stage_action_content_causality": 8,
+    "no_thought_preserves_ordinary_effect_binding_but_thought_locus_resolution_fails_closed": 8,
+    "selection_and_manifestation_have_no_synthetic_target_or_value_write_inputs": 8
+  },
+  "source_independence": true,
+  "claim_boundary": {
+    "qualified_claim": "delayed ordinary consequence can select different early/late real ThoughtEvent loci under a physical dual dissociation, and the selected locus is behaviorally manifest as an ordinary policy Action",
+    "not_qualified": [
+      "credit propagation or write into the selected ThoughtEvent",
+      "credit sign or magnitude",
+      "reward/value semantics",
+      "causal knowledge learning",
+      "reinforcement learning",
+      "genetic inheritance of learned content",
+      "chronic or catalytic selection"
+    ]
+  }
+}
