@@ -244,7 +244,6 @@ T8 因此资格化有界 repeated processing，同时否定“lineage 越深就�
 
 下一阶段只允许在健康 source 中观察 recall 结构变异能否跨后代持续，并建立 population、descendant、generation-depth、founder-replacement 与 neutral-control 合同。不得把 mutation 频率或后代保留直接解释为认知价值。
 
-
 第一阶段只记录 reactivation、reference count、age 与后代数量，不立即让它们决定寿命。高调用频率既可能表示复用，也可能表示自激回声，不能自动解释为“有用”。只有在 T7 之后且另有成本、消融和反垄断合同，才可讨论 retention promotion。
 
 ## 5. 通信、信号与语言
@@ -492,7 +491,6 @@ T11 在完全共享 source/checkpoint、分支后关闭 mutation 和匹配 birth
 
 当前 count-only maintenance cost 只计算 active path 与 routed edge。八个 source 的有效单路径表型都为 12；一个 source 仅因 inactive path 出现 0/12。故成本轴没有有效结构表型的跨 source 分辨率。T12 必须先建立对 port、gate、bandwidth、search/read、routing 和 neutralization 状态敏感的成本合同。
 
-
 ## 13. T12：表型敏感、价值中立的结构成本
 
 T12 将粗粒度 active/inactive 计数扩展为 active path、单 coordinate ingress、gate magnitude、routing gate、bandwidth、cross-region 和 neutralization 的可分项成本。相同宽度 port identity 不被赋予不同价格；identity 与 zero-content 也保持等结构成本。
@@ -505,11 +503,9 @@ T13 将 T12 count units 经普通实体能量结算路径扣除。结构与操�
 
 八 tick 内没有立即人口崩落，但没有 birth/death，故不能宣称健康周转、自然选择、适应度或认知价值。T14 必须在共享 checkpoint 下检验真实多代周转，语言、multi-head 和 retention 继续阻塞。
 
-
 ## T15：真实周转物理成本尺度面板
 
 T15 在相同三个 shared source、480 tick 和 T14 健康门槛下比较 `0～0.0005` 预注册尺度。最低正尺度 `0.00003125` 仅 2/3 source 合格，因此不能升级为周转安全尺度。该失败不否定物理成本机制，只说明当前面板仍过高；下一步只能建立新的、更低预注册面板。
-
 
 ## T16：更低物理成本尺度资格
 
@@ -517,16 +513,13 @@ T16 在 13701～13703 的冻结 shared source 上预注册连续二分尺度。`
 
 该结果只资格化当前 source 上的成本尺度边界，不等于自然选择、生态适应度、认知价值或通用安全性。下一步必须在新独立 source 上复现。
 
-
 ### T17：独立 source 成本边界复现
 
 新 source 13801～13803 中，`0.000015625` 与 `0.00003125` 均只通过 2/3 source。Accounting baseline 为 3/3，等成本 controls 精确成立，因此复现失败属于物理尺度跨 source 稳健性不足，不是 recalled content 差异。该结果继续阻塞自然选择、lineage-frequency、认知价值与语言机制。
 
-
 ### T18：独立 source 更低成本尺度资格
 
 T18 在 13801～13803 上测试 `0.0000009765625～0.000015625`。`0.0000078125` 及以下均为 3/3 source 合格，`0.000015625` 仍为 2/3；identity、zero-content 和 no-recall 等成本 controls 精确成立。该结果只恢复物理成本尺度的跨面板资格，不证明自然选择、适应度、认知价值或语言。T19 只能审计共享 source 下的 lineage-frequency 响应。
-
 
 ### T19：共享 source 成本介导谱系频率审计
 
@@ -534,13 +527,11 @@ T19 在 `0.0000078125` 安全尺度下使用四类 phenotype 平衡 founder 和�
 
 但预注册资格还要求每个 source 至少两个检查点重复相对 equal-total control 的 mean-cost 下降与 low-cost frequency 上升。source 13801 仅在期末满足，因此 T19 不获稳定谱系频率资格。T20 只能在相同尺度、source、horizon 和健康门下增加预注册时间分辨率，审计 onset、sign reversal 和连续稳定窗口；不得把期末单点称为自然选择或认知优势。
 
-
 ### T20：成本介导谱系频率时序稳定性审计
 
 T20 保持 T19 的 source、尺度、五臂控制和 480 tick，只增加每 40 tick 一次的只读观察。期末 3/3 source 均表现为平均结构成本下降、低成本 phenotype 频率上升和负成本斜率，但只有 source 13802 满足期末连续四点、覆盖 120 tick 的稳定窗口。
 
 source 13801 在中期反复失去 low-frequency 方向，期末连续三点；source 13803 在早期连续四点后发生反转，期末只恢复一个点。因此 T20 不获跨 source 时序稳定资格。下一项只能分解出生、死亡、存续和 lineage expansion/extinction，不能把期末方向或单个 source 的窗口称为自然选择、认知优势或语言前兆。
-
 
 ## T21 冻结：phenotype-specific 人口流分解
 
@@ -550,7 +541,6 @@ T21 没有修改通用 Subject VM runtime。它保持 T20 的 source、安全尺
 
 因此 T21 只资格化可观测的人口流分解，不资格化单一普适选择机制。T22 只能在新的独立 source 上复现这些模式；不得引入 reward、value、multi-head、retention 或语言。
 
-
 ## T22 冻结：独立 source 人口机制类别部分复现
 
 T22 没有修改通用 Subject VM runtime。它在新 source `13901～13903` 上复用 T21 的安全尺度、五臂 shared-checkpoint controls、480 tick、mutation-off 和 committed lifecycle 人口流记录。
@@ -558,7 +548,6 @@ T22 没有修改通用 Subject VM runtime。它在新 source `13901～13903` 上
 正式结果只复现 birth-driven 类别：相对 equal-total 的期末主导项在三个新 source 中均为 high-cost birth suppression；T21 的 low-survival / high-mortality survival-driven 类别没有在新 panel 成为主导项。部分 source 仍复现 low-cost lineage expansion 或 high-cost lineage extinction，但不足以资格化完整机制异质性。
 
 因此 T22 冻结为部分复现失败。T23 只能记录精确 entity-ticks、lineage-ticks、reproduction opportunities，并比较 raw count 与 exposure-normalized birth/death hazard；不得改变 safe scale、source、horizon、控制或类别定义，也不得引入 reward、value、multi-head、retention 或语言。
-
 
 ## T25：精确注册状态与 overlap 前置条件
 
@@ -598,12 +587,12 @@ SG-11R1/R2 已把 provenance 缺口分两步收口：R1 从真实 `SubjectVMRunt
 A0～A9 的 ordinary-runtime 归因链现在构成了上述“新的内生 evidence representation/独立因果任务”条件，但它们本身不是 SG-11 的终点。项目原始显化问题仍是：延迟 consequence 能否从 causal Action/effect 继续归回产生该 Action 的 ThoughtEvent，并沿 ThoughtEvent parent DAG 向上到达真实历史思维链层位。ordinary runtime 已有一个关键身份事实：当本 tick Subject VM emitted ThoughtEvent 时，ThoughtEvent 使用与 canonical Action objective event 相同的 immutable event ID；因此 A7 bound effect candidate 的 `source_action_event_id` 可以作为不依赖 token/value 的 ThoughtEvent 根 identity。
 为此新增只读 `thought_event_causal_ancestry` substrate：depth 0 是与 causal Action 同 event-ID 的 ThoughtEvent，depth 1+ 只沿该 subject retained `parent_event_id`；过期/缺失 parent 明确报告 missing，不允许 nearest/latest fallback。SG-11R9 已把它接入真实 `thought-chain→ordinary policy Action→OA1 effect→OI1 consequence→A6/A7`：8/8 source、7/7 gate 资格，hidden4 在 reception 时可回到 root（depth5），hidden6/8 受 retention=8 限制只能解析到 depth6；mid-cut 精确截断上层 ancestry，zero-content 保留结构/成本却消除 cue→Action 内容因果，no-thought 保留 A7 effect binding 但 ThoughtEvent fail-closed。R9 只证明“延迟归因路径可达”，不等于 credit 已传播。SG-11R10 因而恢复原始双层显化：`exposure-causal` 让早期普通 custody effect 持续、后期重复 Action 为 no-state-change，使 A7 回到较早 ThoughtEvent；`defense-causal` 在后期前加入 cue-independent physical release，使后期普通 Action 重建 custody 并成为 A7 cause。最终同一 frozen target 正式 8/8、7/7 gate 资格：exposure/defense 分别稳定选择 latest ancestry depth4/depth2 的真实 ThoughtEvent；selected-stage recall cut 会让被选层位的 paired cue→ordinary Action 显化坍缩，zero-content 保留 DAG/成本却消除内容因果，no-thought 保留 ordinary A7 effect binding 而 locus resolution fail-closed，8/4 workers scientific payload exact。至此已经关闭“归因链上层必须接回真实思维链”的双层行为显化，而非仅重复 ThoughtEvent 可机械影响若干层。下一阶段直接在 attribution-selected real ThoughtEvent locus 上研究低语义 consequence 的因果知识传播/写入；R10 本身仍不授权 reward/value、credit sign/magnitude、RL、遗传或催化选择。 SG-11R11 已在 formal 前把该入口具体化为 `A7 selected real ThoughtEvent event-id → 该 event ordinary committed eligibility/target/proposal provenance → existing update-safety/shadow transaction/guarded live-write`；delayed signed consequence 只参与前面的因果事件选择，不参与 write sign/magnitude，旧 SG-11B panel scorer 不再是写入 authority。正式 target 将用 intact-write / plasticity-disabled / selected-provenance-cut 验证 exact selected-locus write 与 no-fallback。 正式结果为 7/8 source 资格：A7 locus/provenance/no-fallback/rollback/no-value 输入均 8/8，guarded commit/graph-produced distinct delta/plasticity paired preparation 为 7/8；唯一失败 source 的 cue=-1 provenance 存在但内生 candidate 低于既有 update-safety `min_abs_delta=0.005`，故 fail-closed 为 `update-not-proposed`，未调阈值救结果。8/4 workers scientific payload exact。至此归因链已真正写回 attribution-selected real ThoughtEvent locus；R12 才检验该写入能否在后续 ordinary policy/Action 中产生因果显化，仍禁止 synthetic actuator、consequence-value credit、reward/value、遗传或催化选择。
 
-## SG-11R12：写入后的普通 policy / Action 显化（formal-before-result）
-
+## SG-11R12：写入后的普通 policy / Action 显化（正式结果已冻结）
 R11 的 write target 已经是普通 Subject Graph 在 REST/SIGNAL policy readout 中实际读取的 node bias，因此下一门不需要再造“知识对象”或 synthetic target→behavior actuator。R12 直接保留 R11 的 A7 selected real ThoughtEvent→historical eligibility/target/proposal→guarded write，只在 write 之后增加一个后续普通 policy probe。
-
 为区分“历史 write 的残留参数效应”和“当前还在 recall 原 cue”，四臂在 probe tick 一律关闭 current recall ingress；不覆盖 Action、不覆盖 logit、不直接调用额外 helper sampler，canonical Action 仍由普通 ParametricPolicy、Subject Graph residual 与 counter-based POLICY_ACTION sampler 产生。`rollback-before-probe` 必须先真实 commit 同一 selected-locus write，再用既有 live-write ledger 精确回滚并恢复 no-write distribution/Action；`plasticity-disabled` 保留同一 selected preparation 但禁止 graph mutation；`selected-provenance-cut` 继续要求 unselected provenance 存在时也不得 fallback。
-
 development-only 初版曾把“每个 source 至少一次 paired sampled Action flip”作为 source gate。两个 development source 的 write→policy logit/probability shift、rollback/cut/plasticity controls 均成立，但只有一个 source 的单次 frozen draw 跨分类边界，因此该 gate 在 formal preregistration 前被判定为混入抽样运气。没有调整主体或 write 机制参数；冻结 formal 设计仍要求 7/8 source 通过确定性的 distribution causal gates，并把 sampled ordinary Action manifestation 改成整个 8-source 独立 panel 的门：至少 2 个 paired divergence，且来自至少 2 个独立 source。不增加额外 sampler slot，也不允许 formal 后救结果。
-
 即使 R12 通过，也只资格化 `selected-locus write → later ordinary policy distribution → sampled ordinary Action` 的传播桥；不能把 write direction 解释成 reward/value，不能宣称行为改善、RL、稳定 causal knowledge、多更新积累、遗传 acquired content 或催化选择。
+
+正式 8-source panel 已资格：8/8 source 的 A7 exact locus、paired policy random key、committed write→logit causal shift、plasticity-disabled paired preparation、rollback-before-probe、selected-provenance-cut no-fallback 与 no-synthetic/value audit 全过；30/32 world×cue pair actual commit。冻结 sampled-Action panel 门要求至少 2 个 paired divergence 且来自至少 2 个独立 source，实际为 11 个 divergence / 6 source。两个 source 虽然 distribution shift 成立但 frozen draw 未翻 Action，这与 development 暴露的随机门问题一致，并进一步证明不能把单次 categorical crossing 当作每 source 的确定性能力条件。8/4 workers scientific payload exact。
+
+因此当前“思维链归因实验”的因果链已经闭合到后续普通 Action：`Thought Chain → real ThoughtEvent → ordinary Action/world effect → delayed consequence → A7 attribution → selected ThoughtEvent historical provenance → guarded graph write → later ordinary policy / sampled Action`。下一阶段若继续，应另立“多次内生更新能否形成可复用 causal knowledge / reinforcement utility”的新科学问题，而不是继续给 R12 增加阈值、draw 或 actuator；在该新门通过前仍不得进入遗传 acquired content 或催化选择。

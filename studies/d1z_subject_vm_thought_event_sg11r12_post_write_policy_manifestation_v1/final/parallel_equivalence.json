@@ -1,0 +1,18 @@
+{
+  "schema": "se-subject-vm-thought-event-sg11r12-parallel-equivalence-v1",
+  "stage": "SG-11R12",
+  "excluded_execution_metadata": [
+    "execution"
+  ],
+  "scientific_payload_equal": true,
+  "runs": [
+    {
+      "max_workers": 8,
+      "scientific_payload_sha256": "a45fde0c0f1164e1b2be63f691fc52a5b20f76a8e0fd22a522425277aa6f5684"
+    },
+    {
+      "max_workers": 4,
+      "scientific_payload_sha256": "a45fde0c0f1164e1b2be63f691fc52a5b20f76a8e0fd22a522425277aa6f5684"
+    }
+  ]
+}

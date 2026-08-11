@@ -41,3 +41,19 @@ probe 仍由普通 `ParametricPolicy + Subject Graph residual + counter-based PO
 - 多次更新积累成稳定 causal knowledge；
 - acquired content 的遗传；
 - 催化选择或 chronic selection。
+
+## 正式结果
+
+冻结的 8-source formal panel 结果为 `QUALIFIED-POST-WRITE-ORDINARY-POLICY-MANIFESTATION`：
+
+- 8/8 source 通过全部 7 个确定性 source gate，冻结要求为 7/8；
+- 30/32 world×cue pair 形成 actual guarded commit；剩余 2 个 pair 位于同一 source 的 cue=-1，existing update-safety 未形成可执行 update，结果保留；
+- 每个 committed pair 的 post-write Subject-VM REST/SIGNAL logit shift 都与 `output_gate × bounded_delta` 的图机制预测精确一致；
+- `plasticity-disabled` 保留同一 selected historical preparation 但 graph 不变；
+- `rollback-before-probe` 在 probe 前精确回到 no-write distribution 与同一 sampled Action；
+- `selected-provenance-cut` 在 unselected provenance 仍存在时保持 no-fallback，并恢复 no-write policy；
+- sampled ordinary Action divergence 为 11 个 pair，来自 6/8 独立 source，超过冻结的 `>=2 pair / >=2 source` formal-panel 门；
+- ordinary contested-access fingerprint 与 post-write policy random-key fingerprint 均 8/8 source 唯一；
+- `--max-workers 8` 与 `4` 去除 `execution` metadata 后 scientific payload 逐字段一致。
+
+这关闭的是**归因写入到后续普通行为生成的因果传播桥**，不是 reinforcement utility。两个 formal source 即使 policy distribution 已改变也没有 sampled Action flip，说明“参数/概率改变”和“某一次随机动作翻转”仍必须区分；R12 的 formal-panel Action 门正是为了避免把单 source 抽样运气伪装成能力门。
