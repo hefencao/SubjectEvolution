@@ -451,6 +451,10 @@ class SubjectVMRuntime:
         return self.cfg.interaction_event_reception.enabled
 
     @property
+    def interaction_event_reception_carrier_schema(self) -> str:
+        return self.cfg.interaction_event_reception.carrier_schema
+
+    @property
     def thought_event_enabled(self) -> bool:
         return self.cfg.thought_event_enabled
 

@@ -64,6 +64,8 @@ SUBJECT_VM_FEEDBACK_INGRESS_PHYSICAL_COST_DISABLED_SCHEMA = "disabled"
 SUBJECT_VM_FEEDBACK_INGRESS_PHYSICAL_COST_SCHEMA = "feedback-ingress-physical-energy-v1"
 SUBJECT_VM_INTERACTION_EVENT_RECEPTION_DISABLED_SCHEMA = "disabled"
 SUBJECT_VM_INTERACTION_EVENT_RECEPTION_SCHEMA = "bounded-object-interaction-event-reception-v1"
+SUBJECT_VM_INTERACTION_EVENT_RECEPTION_LEGACY_CARRIER_SCHEMA = "carrier-side-object-interaction-event-v1"
+SUBJECT_VM_INTERACTION_EVENT_RECEPTION_SIGNED_CARRIER_SCHEMA = "carrier-side-object-interaction-signed-relation-delta-v1"
 SUBJECT_VM_SIGNAL_PROJECTION_DISABLED_SCHEMA = "disabled"
 SUBJECT_VM_SIGNAL_PROJECTION_SCHEMA = "bounded-role-neutral-node-carrier-v1"
 SUBJECT_VM_SIGNAL_PROJECTION_EVOLUTION_DISABLED_SCHEMA = "disabled"
@@ -485,6 +487,7 @@ class SubjectVMInteractionEventReceptionConfig:
     enabled: bool = False
     capacity_per_subject: int = 0
     retention_ticks: int = 0
+    carrier_schema: str = SUBJECT_VM_INTERACTION_EVENT_RECEPTION_LEGACY_CARRIER_SCHEMA
 
 
 @dataclass(frozen=True)
@@ -817,6 +820,7 @@ def _load_trace_config(raw: Any) -> SubjectVMTraceConfig:
         token_clip=float(raw.get("token_clip", 0.0)),
         capacity_per_subject=int(raw.get("capacity_per_subject", 0)),
         retention_ticks=int(raw.get("retention_ticks", 0)),
+        carrier_schema=str(raw.get("carrier_schema", SUBJECT_VM_INTERACTION_EVENT_RECEPTION_LEGACY_CARRIER_SCHEMA)),
     )
 
 
@@ -1294,7 +1298,7 @@ def _load_interaction_event_reception_config(raw: Any) -> SubjectVMInteractionEv
         return SubjectVMInteractionEventReceptionConfig()
     if not isinstance(raw, Mapping):
         raise ValueError("subject_vm.interaction_event_reception must be an object")
-    allowed = {"schema", "enabled", "capacity_per_subject", "retention_ticks"}
+    allowed = {"schema", "enabled", "capacity_per_subject", "retention_ticks", "carrier_schema"}
     unknown = sorted(set(raw) - allowed)
     if unknown:
         raise ValueError(f"unknown subject_vm.interaction_event_reception fields: {unknown}")
@@ -2213,6 +2217,11 @@ def _validate_interaction_event_reception(cfg: SubjectVMInteractionEventReceptio
         raise ValueError("interaction event reception capacity_per_subject must be in [1,64]")
     if not 1 <= int(cfg.retention_ticks) <= 65535:
         raise ValueError("interaction event reception retention_ticks must be in [1,65535]")
+    if cfg.carrier_schema not in {
+        SUBJECT_VM_INTERACTION_EVENT_RECEPTION_LEGACY_CARRIER_SCHEMA,
+        SUBJECT_VM_INTERACTION_EVENT_RECEPTION_SIGNED_CARRIER_SCHEMA,
+    }:
+        raise ValueError("interaction event reception carrier_schema is not approved")
 
 
 def _validate_disabled_interaction_event_reception(cfg: SubjectVMInteractionEventReceptionConfig) -> None:
@@ -2533,6 +2542,8 @@ def _disabled_trace_payload(value: Any) -> bool:
         and float(value.get("token_clip", 0.0)) == 0.0
         and int(value.get("capacity_per_subject", 0)) == 0
         and int(value.get("retention_ticks", 0)) == 0
+        and value.get("carrier_schema", SUBJECT_VM_INTERACTION_EVENT_RECEPTION_LEGACY_CARRIER_SCHEMA)
+        == SUBJECT_VM_INTERACTION_EVENT_RECEPTION_LEGACY_CARRIER_SCHEMA
     )
 
 
@@ -3045,6 +3056,14 @@ def strip_disabled_subject_vm_section(payload: dict[str, Any]) -> dict[str, Any]
         section.get("feedback_ingress")
     ):
         section.pop("feedback_ingress", None)
+    if isinstance(section, dict):
+        reception_section = section.get("interaction_event_reception")
+        if (
+            isinstance(reception_section, dict)
+            and reception_section.get("carrier_schema", SUBJECT_VM_INTERACTION_EVENT_RECEPTION_LEGACY_CARRIER_SCHEMA)
+            == SUBJECT_VM_INTERACTION_EVENT_RECEPTION_LEGACY_CARRIER_SCHEMA
+        ):
+            reception_section.pop("carrier_schema", None)
     if isinstance(section, dict) and _disabled_interaction_event_reception_payload(
         section.get("interaction_event_reception")
     ):
