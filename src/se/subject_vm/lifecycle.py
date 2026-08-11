@@ -194,6 +194,7 @@ def _disable_edge(storage: SubjectVMStorage, *, row: int, edge: int) -> None:
     storage.edge_source[row, edge] = np.int32(-1)
     storage.edge_target[row, edge] = np.int32(-1)
     storage.edge_forward_gate[row, edge] = np.float32(0.0)
+    storage.edge_learned_forward_gate_delta[row, edge] = np.float32(0.0)
     storage.edge_delay[row, edge] = np.uint16(0)
     storage.edge_bandwidth[row, edge] = np.float32(0.0)
     storage.edge_phase_mask[row, edge] = np.uint8(0)
@@ -215,6 +216,7 @@ def _disable_node(storage: SubjectVMStorage, *, row: int, node: int) -> int:
     storage.node_state[row, node] = np.float32(0.0)
     storage.node_activation_phase[row, node] = np.uint16(0)
     storage.node_bias[row, node] = np.float32(0.0)
+    storage.node_learned_bias_delta[row, node] = np.float32(0.0)
     storage.node_retention[row, node] = np.float32(0.0)
     for port_name, gate_name in (
         ("node_input_port", "node_input_gate"),

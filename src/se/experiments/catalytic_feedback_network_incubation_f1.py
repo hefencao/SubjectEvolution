@@ -19,9 +19,11 @@ variation.  Before ecological selection, each founder lineage undergoes three
 outcome-free mutation-only inheritance steps in a temporary SubjectVMRuntime.
 The resulting feedback ports and local plasticity participation are copied into
 founders.  During the ecological panel this variation is frozen: descendants
-inherit structure but no new feedback/plasticity mutation occurs.  Therefore
-an intact-vs-plasticity-cut pair tests selection on the same pre-existing
-heritable search space rather than selecting a helper-supplied response.
+inherit structure but no new feedback/plasticity mutation occurs. Lifetime
+learned node/edge deltas are phenotype state and reset at birth; only the
+learning structure is heritable. Therefore an intact-vs-plasticity-cut pair
+tests selection on the same pre-existing heritable learning search space rather
+than selecting a helper-supplied response or inheriting acquired content.
 """
 from __future__ import annotations
 
@@ -724,6 +726,16 @@ def _run_arm(*, seed: int, arm: str, output_root: Path, p: Parameters) -> dict[s
 
     final = _phenotype_metrics(sim)
     final_lineage_health = _lineage_health(sim)
+    storage = sim.subject_vm.storage
+    assert storage is not None
+    living_rows = np.flatnonzero(sim.entities.alive).astype(np.int32)
+    final_lifetime_acquired_delta_l1 = float(
+        np.sum(np.abs(storage.node_learned_bias_delta[living_rows]), dtype=np.float64)
+        + np.sum(
+            np.abs(storage.edge_learned_forward_gate_delta[living_rows]),
+            dtype=np.float64,
+        )
+    )
     interaction = sim.subject_object_interaction_system.audit_payload()
     custody_audit = custody.audit_payload()
     action_counts = [int(x) for x in sim.action_counts.tolist()]
@@ -770,6 +782,7 @@ def _run_arm(*, seed: int, arm: str, output_root: Path, p: Parameters) -> dict[s
         "custody_audit": custody_audit,
         "feedback_accounting": asdict(sim.subject_vm.feedback_ingress_accounting),
         "feedback_plasticity_accounting": asdict(sim.subject_vm.feedback_plasticity_accounting),
+        "final_lifetime_acquired_delta_l1": final_lifetime_acquired_delta_l1,
         "knowledge_policy_influence_enabled": bool(sim.cfg.knowledge.policy_influence_enabled),
         "knowledge_sparse_selection_enabled": bool(sim.cfg.knowledge.sparse_selection_enabled),
         "a7_attribution_binder_used": False,
@@ -784,6 +797,7 @@ def _run_arm(*, seed: int, arm: str, output_root: Path, p: Parameters) -> dict[s
             "resource_access_after_contest_uses_ordinary_oi1_only": True,
             "access_phase_stages_current_carrier_only": True,
             "all_eight_actions_remain_policy_candidates_subject_to_ordinary_masks": True,
+            "lifetime_acquired_parameter_delta_inherited": False,
             "fixed_material_budget_is_population_independent": (
                 material_reset_events == expected_material_reset_events
                 and abs(observed_material_budget - expected_material_budget) <= 1e-9

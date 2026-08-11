@@ -37,7 +37,12 @@ from se.subject_vm.config import (
 from se.subject_vm.feedback_ingress import SubjectVMFeedbackIngressAccounting
 from se.subject_vm.feedback_plasticity import SubjectVMFeedbackPlasticityAccounting
 from se.subject_vm.lifecycle import inherit_birth_rows
-from se.subject_vm.storage import ACTIVATION_PHASE_MASK, LOCAL_ELIGIBILITY_FLAG, SubjectVMStorage
+from se.subject_vm.storage import (
+    ACTIVATION_PHASE_MASK,
+    LOCAL_ELIGIBILITY_FLAG,
+    STORAGE_SCHEMA_V8,
+    SubjectVMStorage,
+)
 
 
 def _cfg(*, plasticity: bool = True, physical: bool = True, evolution: bool = False) -> SubjectVMConfig:
@@ -181,6 +186,8 @@ def test_selector_free_feedback_plasticity_uses_prior_eligibility_and_updates_al
 
     pre_bias = float(storage.node_bias[0, 0])
     pre_edge = float(storage.edge_forward_gate[0, 0])
+    assert float(storage.node_learned_bias_delta[0, 0]) == 0.0
+    assert float(storage.edge_learned_forward_gate_delta[0, 0]) == 0.0
     result = _activate(storage, feedback)
 
     # Current action was produced before the lifetime write.
@@ -190,8 +197,12 @@ def test_selector_free_feedback_plasticity_uses_prior_eligibility_and_updates_al
     assert batch.feedback_routed.tolist() == [True]
     assert batch.updated_nodes.tolist() == [1]
     assert batch.updated_edges.tolist() == [1]
-    assert float(storage.node_bias[0, 0]) != pytest.approx(pre_bias)
-    assert float(storage.edge_forward_gate[0, 0]) != pytest.approx(pre_edge)
+    # Genetic/structural parameters stay unchanged; lifetime learning is held in
+    # non-inherited phenotype deltas.
+    assert float(storage.node_bias[0, 0]) == pytest.approx(pre_bias)
+    assert float(storage.edge_forward_gate[0, 0]) == pytest.approx(pre_edge)
+    assert float(storage.node_learned_bias_delta[0, 0]) != pytest.approx(0.0)
+    assert float(storage.edge_learned_forward_gate_delta[0, 0]) != pytest.approx(0.0)
     assert batch.cost_units.tolist() == [8]  # base 2 + 2 targets * 3
     assert batch.energy_cost.tolist() == pytest.approx([8.0e-5])
 
@@ -206,6 +217,8 @@ def test_current_tick_marks_cannot_self_select_into_same_feedback_update() -> No
     feedback[0, 0] = 1.0
     pre_bias = storage.node_bias.copy()
     pre_edge = storage.edge_forward_gate.copy()
+    pre_bias_delta = storage.node_learned_bias_delta.copy()
+    pre_edge_delta = storage.edge_learned_forward_gate_delta.copy()
 
     result = _activate(storage, feedback)
     assert result.feedback_plasticity is not None
@@ -215,6 +228,8 @@ def test_current_tick_marks_cannot_self_select_into_same_feedback_update() -> No
     assert np.any(storage.node_eligibility_value[0] != 0.0)
     np.testing.assert_array_equal(storage.node_bias, pre_bias)
     np.testing.assert_array_equal(storage.edge_forward_gate, pre_edge)
+    np.testing.assert_array_equal(storage.node_learned_bias_delta, pre_bias_delta)
+    np.testing.assert_array_equal(storage.edge_learned_forward_gate_delta, pre_edge_delta)
 
 
 def test_feedback_presence_without_graph_routing_cannot_trigger_plasticity() -> None:
@@ -225,12 +240,14 @@ def test_feedback_presence_without_graph_routing_cannot_trigger_plasticity() -> 
     feedback = np.zeros((1, width), dtype=np.float32)
     feedback[0, 0] = 1.0
     pre_bias = storage.node_bias.copy()
+    pre_delta = storage.node_learned_bias_delta.copy()
 
     result = _activate(storage, feedback)
     assert result.feedback_plasticity is not None
     assert result.feedback_plasticity.feedback_routed.tolist() == [False]
     assert result.feedback_plasticity.total_updated_targets == 0
     np.testing.assert_array_equal(storage.node_bias, pre_bias)
+    np.testing.assert_array_equal(storage.node_learned_bias_delta, pre_delta)
 
 
 def test_raw_feedback_sign_is_not_used_as_direct_reward_sign() -> None:
@@ -250,6 +267,12 @@ def test_raw_feedback_sign_is_not_used_as_direct_reward_sign() -> None:
     _activate(b, negative)
     assert float(a.node_bias[0, 0]) == pytest.approx(float(b.node_bias[0, 0]))
     assert float(a.edge_forward_gate[0, 0]) == pytest.approx(float(b.edge_forward_gate[0, 0]))
+    assert float(a.node_learned_bias_delta[0, 0]) == pytest.approx(
+        float(b.node_learned_bias_delta[0, 0])
+    )
+    assert float(a.edge_learned_forward_gate_delta[0, 0]) == pytest.approx(
+        float(b.edge_learned_forward_gate_delta[0, 0])
+    )
 
 
 def test_feedback_plasticity_requires_feedback_and_eligibility_and_disabled_identity_is_exact() -> None:
@@ -281,6 +304,10 @@ def test_feedback_plasticity_participation_has_heritable_birth_variation_without
     storage.edge_forward_gate[0, 0] = np.float32(0.2)
     storage.edge_bandwidth[0, 0] = np.float32(8.0)
     storage.edge_phase_mask[0, 0] = ACTIVATION_PHASE_MASK
+    # Parent has lifetime-acquired changes. These are phenotype state and must
+    # not be copied to the child even though the learning participation genes are.
+    storage.node_learned_bias_delta[0, 0] = np.float32(0.375)
+    storage.edge_learned_forward_gate_delta[0, 0] = np.float32(-0.125)
     accounting = SubjectVMFeedbackPlasticityAccounting()
     inherit_birth_rows(
         storage,
@@ -302,6 +329,53 @@ def test_feedback_plasticity_participation_has_heritable_birth_variation_without
     # Dynamic eligibility state itself is not inherited.
     assert not np.any(storage.node_eligibility_value[1])
     assert not np.any(storage.eligibility_value[1])
+    # Acquired parameter content is also reset at birth.
+    assert not np.any(storage.node_learned_bias_delta[1])
+    assert not np.any(storage.edge_learned_forward_gate_delta[1])
+
+
+def test_feedback_plasticity_learned_deltas_checkpoint_but_do_not_backfill_legacy_v8() -> None:
+    cfg = _cfg(physical=False)
+    storage = _storage(cfg)
+    storage.node_learned_bias_delta[0, 0] = np.float32(0.25)
+    storage.edge_learned_forward_gate_delta[0, 0] = np.float32(-0.125)
+    payload = storage.snapshot_state()
+    restored = SubjectVMStorage.from_snapshot(cfg, 1, payload)
+    np.testing.assert_array_equal(
+        restored.node_learned_bias_delta, storage.node_learned_bias_delta
+    )
+    np.testing.assert_array_equal(
+        restored.edge_learned_forward_gate_delta,
+        storage.edge_learned_forward_gate_delta,
+    )
+
+    legacy = storage.snapshot_state()
+    legacy["schema"] = STORAGE_SCHEMA_V8
+    legacy["arrays"].pop("node_learned_bias_delta")
+    legacy["arrays"].pop("edge_learned_forward_gate_delta")
+    restored_legacy = SubjectVMStorage.from_snapshot(cfg, 1, legacy)
+    assert not np.any(restored_legacy.node_learned_bias_delta)
+    assert not np.any(restored_legacy.edge_learned_forward_gate_delta)
+
+
+def test_lifetime_delta_changes_next_activation_without_mutating_inherited_base() -> None:
+    cfg = _cfg(physical=False)
+    storage = _storage(cfg)
+    width = subject_vm_feedback_event_width(cfg.feedback_ingress)
+    feedback = np.zeros((1, width), dtype=np.float32)
+    feedback[0, 0] = 1.0
+    base_bias = float(storage.node_bias[0, 0])
+    first = _activate(storage, feedback, tick=1)
+    learned = float(storage.node_learned_bias_delta[0, 0])
+    assert learned != 0.0
+    # Disable fresh feedback so the second probe reads the already learned
+    # phenotype without another write.
+    second = _activate(storage, np.zeros_like(feedback), tick=2)
+    assert float(storage.node_bias[0, 0]) == pytest.approx(base_bias)
+    assert float(second.action_potentials[0, 0]) != pytest.approx(
+        float(first.action_potentials[0, 0])
+    )
+
 
 
 def _small_sim_config(subject_vm: SubjectVMConfig):

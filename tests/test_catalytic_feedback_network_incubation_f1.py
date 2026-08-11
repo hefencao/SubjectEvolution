@@ -80,6 +80,8 @@ def test_f1_neutral_standing_variation_is_structural_and_leaves_dynamic_eligibil
     np.testing.assert_array_equal(sim.entities.resource_store, pre_resources)
     assert not np.any(storage.node_eligibility_value[rows])
     assert not np.any(storage.eligibility_value[rows])
+    assert not np.any(storage.node_learned_bias_delta[rows])
+    assert not np.any(storage.edge_learned_forward_gate_delta[rows])
     assert np.any((storage.node_plasticity_flags[rows] & LOCAL_ELIGIBILITY_FLAG) != 0)
     assert np.any((storage.plasticity_flags[rows] & LOCAL_ELIGIBILITY_FLAG) != 0)
 
@@ -99,6 +101,8 @@ def test_f1_short_development_has_ordinary_access_and_real_feedback_updates(tmp_
     assert row["study_helper"]["access_phase_stages_current_carrier_only"] is True
     assert row["study_helper"]["fixed_material_budget_is_population_independent"] is True
     assert row["study_helper"]["material_flux_matches_cat_r0_per_world_tick"] is True
+    assert row["study_helper"]["lifetime_acquired_parameter_delta_inherited"] is False
+    assert row["final_lifetime_acquired_delta_l1"] > 0.0
     assert row["material_reset_events"] == row["world_ticks"] * p.objects_per_cycle
     assert abs(row["observed_material_budget"] - row["expected_material_budget"]) <= 1e-9
     assert row["interaction_audit"]["endogenous_subject_settlements"] > 0

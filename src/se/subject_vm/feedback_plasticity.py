@@ -188,7 +188,9 @@ def apply_distributed_feedback_plasticity(
         edge_applied = 0
         row_l1 = 0.0
         for local_index, node in enumerate(node_indices.tolist()):
-            current = float(storage.node_bias[row, node])
+            base = float(storage.node_bias[row, node])
+            learned = float(storage.node_learned_bias_delta[row, node])
+            current = base + learned
             next_value = float(np.clip(
                 current + float(node_delta[local_index]),
                 -float(cfg.node_bias_bound),
@@ -197,11 +199,13 @@ def apply_distributed_feedback_plasticity(
             delta = next_value - current
             if delta == 0.0:
                 continue
-            storage.node_bias[row, node] = np.float32(next_value)
+            storage.node_learned_bias_delta[row, node] = np.float32(next_value - base)
             node_applied += 1
             row_l1 += abs(delta)
         for local_index, edge in enumerate(edge_indices.tolist()):
-            current = float(storage.edge_forward_gate[row, edge])
+            base = float(storage.edge_forward_gate[row, edge])
+            learned = float(storage.edge_learned_forward_gate_delta[row, edge])
+            current = base + learned
             next_value = float(np.clip(
                 current + float(edge_delta[local_index]),
                 -float(cfg.edge_forward_gate_bound),
@@ -210,7 +214,7 @@ def apply_distributed_feedback_plasticity(
             delta = next_value - current
             if delta == 0.0:
                 continue
-            storage.edge_forward_gate[row, edge] = np.float32(next_value)
+            storage.edge_learned_forward_gate_delta[row, edge] = np.float32(next_value - base)
             edge_applied += 1
             row_l1 += abs(delta)
 

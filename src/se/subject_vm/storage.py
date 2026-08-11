@@ -30,7 +30,8 @@ STORAGE_SCHEMA_V4 = "se-subject-vm-storage-v4"
 STORAGE_SCHEMA_V5 = "se-subject-vm-storage-v5"
 STORAGE_SCHEMA_V6 = "se-subject-vm-storage-v6"
 STORAGE_SCHEMA_V7 = "se-subject-vm-storage-v7"
-STORAGE_SCHEMA = "se-subject-vm-storage-v8"
+STORAGE_SCHEMA_V8 = "se-subject-vm-storage-v8"
+STORAGE_SCHEMA = "se-subject-vm-storage-v9"
 ACTIVATION_PHASE_MASK = np.uint8(1)
 LOCAL_ELIGIBILITY_FLAG = np.uint8(1)
 SUPPORTED_PLASTICITY_FLAGS = np.uint8(LOCAL_ELIGIBILITY_FLAG)
@@ -81,6 +82,10 @@ class SubjectVMStorage:
         self.node_activation_period = np.zeros((e, n), dtype=np.uint16)
         self.node_activation_phase = np.zeros((e, n), dtype=np.uint16)
         self.node_bias = np.zeros((e, n), dtype=np.float32)
+        # Lifetime plasticity is phenotype state, not inherited graph structure.
+        # Keeping it separate prevents acquired parameter updates from leaking
+        # into offspring through structural inheritance.
+        self.node_learned_bias_delta = np.zeros((e, n), dtype=np.float32)
         self.node_retention = np.zeros((e, n), dtype=np.float32)
         self.node_input_port = np.full((e, n), -1, dtype=np.int16)
         self.node_input_gate = np.zeros((e, n), dtype=np.float32)
@@ -112,6 +117,7 @@ class SubjectVMStorage:
         self.edge_source = np.full((e, m), -1, dtype=np.int32)
         self.edge_target = np.full((e, m), -1, dtype=np.int32)
         self.edge_forward_gate = np.zeros((e, m), dtype=np.float32)
+        self.edge_learned_forward_gate_delta = np.zeros((e, m), dtype=np.float32)
         self.edge_delay = np.zeros((e, m), dtype=np.uint16)
         self.edge_bandwidth = np.zeros((e, m), dtype=np.float32)
         self.edge_phase_mask = np.zeros((e, m), dtype=np.uint8)
@@ -194,6 +200,7 @@ class SubjectVMStorage:
         self.node_activation_period[rows] = 0
         self.node_activation_phase[rows] = 0
         self.node_bias[rows] = 0.0
+        self.node_learned_bias_delta[rows] = 0.0
         self.node_retention[rows] = 0.0
         self.node_input_port[rows] = -1
         self.node_input_gate[rows] = 0.0
@@ -226,6 +233,7 @@ class SubjectVMStorage:
             self.edge_source[rows] = -1
             self.edge_target[rows] = -1
             self.edge_forward_gate[rows] = 0.0
+            self.edge_learned_forward_gate_delta[rows] = 0.0
             self.edge_delay[rows] = 0
             self.edge_bandwidth[rows] = 0.0
             self.edge_phase_mask[rows] = 0
@@ -404,6 +412,7 @@ class SubjectVMStorage:
         names = cls.stage7_snapshot_array_names()
         insertion = names.index("node_recall_port")
         return names[:insertion] + (
+            "node_learned_bias_delta",
             "node_feedback_port",
             "node_feedback_gate",
             "feedback_valid",
@@ -411,6 +420,7 @@ class SubjectVMStorage:
             "feedback_event_tick",
             "feedback_action_id",
             "feedback_fact",
+            "edge_learned_forward_gate_delta",
         ) + names[insertion:]
 
     def snapshot_state(self) -> dict[str, Any]:
@@ -435,7 +445,7 @@ class SubjectVMStorage:
     ) -> "SubjectVMStorage":
         schema = payload.get("schema")
         if schema not in {
-            STORAGE_SCHEMA, STORAGE_SCHEMA_V7, STORAGE_SCHEMA_V6, STORAGE_SCHEMA_V5, STORAGE_SCHEMA_V4, STORAGE_SCHEMA_V3, STORAGE_SCHEMA_V2, STORAGE_SCHEMA_V1
+            STORAGE_SCHEMA, STORAGE_SCHEMA_V8, STORAGE_SCHEMA_V7, STORAGE_SCHEMA_V6, STORAGE_SCHEMA_V5, STORAGE_SCHEMA_V4, STORAGE_SCHEMA_V3, STORAGE_SCHEMA_V2, STORAGE_SCHEMA_V1
         }:
             raise ValueError("unsupported subject_vm storage snapshot schema")
         if schema == STORAGE_SCHEMA_V1 and cfg.activation_enabled:
@@ -472,6 +482,14 @@ class SubjectVMStorage:
             names = result.stage6_snapshot_array_names()
         elif schema == STORAGE_SCHEMA_V7:
             names = result.stage7_snapshot_array_names()
+        elif schema == STORAGE_SCHEMA_V8:
+            # v8 predates the separation of inherited graph parameters from
+            # lifetime-learned phenotype deltas. Restoring it therefore starts
+            # with zero acquired deltas while preserving all structural fields.
+            names = result.snapshot_array_names()
+            names = tuple(name for name in names if name not in {
+                "node_learned_bias_delta", "edge_learned_forward_gate_delta"
+            })
         else:
             names = result.snapshot_array_names()
         for name in names:
@@ -581,6 +599,7 @@ class SubjectVMStorage:
             raise ValueError("expressed Stage-2 subject_vm node requires a period")
         for name in (
             "node_bias",
+            "node_learned_bias_delta",
             "node_retention",
             "node_input_gate",
             "node_output_gate",
@@ -653,6 +672,37 @@ class SubjectVMStorage:
                     raise ValueError("subject_vm feedback ingress path count exceeds config")
         elif np.any(self.node_feedback_port != -1) or np.any(self.node_feedback_gate != 0.0):
             raise ValueError("subject_vm cannot contain feedback ingress while feedback is disabled")
+
+    def _validate_feedback_learned_deltas(self) -> None:
+        if not self.cfg.feedback_plasticity.enabled:
+            if np.any(self.node_learned_bias_delta != 0.0) or np.any(
+                self.edge_learned_forward_gate_delta != 0.0
+            ):
+                raise ValueError(
+                    "disabled subject_vm feedback plasticity requires zero learned deltas"
+                )
+            return
+        cfg = self.cfg.feedback_plasticity
+        if np.any(~np.isfinite(self.node_learned_bias_delta)) or np.any(
+            ~np.isfinite(self.edge_learned_forward_gate_delta)
+        ):
+            raise ValueError("subject_vm learned feedback deltas must be finite")
+        effective_bias = self.node_bias + self.node_learned_bias_delta
+        effective_gate = self.edge_forward_gate + self.edge_learned_forward_gate_delta
+        if np.any(
+            np.abs(effective_bias[self.node_expressed])
+            > float(cfg.node_bias_bound) + 1e-6
+        ):
+            raise ValueError(
+                "subject_vm learned node bias exceeds feedback-plasticity bound"
+            )
+        if np.any(
+            np.abs(effective_gate[self.edge_expressed])
+            > float(cfg.edge_forward_gate_bound) + 1e-6
+        ):
+            raise ValueError(
+                "subject_vm learned edge gate exceeds feedback-plasticity bound"
+            )
 
     def _validate_signal_projection(self) -> None:
         cfg = self.cfg.signal_projection
@@ -834,6 +884,7 @@ class SubjectVMStorage:
         if not self.cfg.feedback_ingress.enabled and np.any(valid_feedback):
             raise ValueError("disabled subject_vm feedback ingress cannot retain feedback state")
         self._validate_signal_projection()
+        self._validate_feedback_learned_deltas()
         if self.cfg.activation_enabled:
             self._validate_stage2_nodes()
             self._validate_stage2_edges()

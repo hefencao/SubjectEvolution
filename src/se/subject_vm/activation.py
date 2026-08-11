@@ -292,7 +292,10 @@ def execute_activation(
                 due & (storage.node_activation_phase[row] == phase)
             )
             for node in phase_nodes.tolist():
-                bias_value = float(storage.node_bias[row, node])
+                bias_value = float(
+                    storage.node_bias[row, node]
+                    + storage.node_learned_bias_delta[row, node]
+                )
                 accumulator = bias_value
                 input_port = int(storage.node_input_port[row, node])
                 input_value = 0.0
@@ -343,7 +346,10 @@ def execute_activation(
                         source_value = (
                             current[source] if delay == 0 else previous[source]
                         )
-                        forward_gate = float(storage.edge_forward_gate[row, edge])
+                        forward_gate = float(
+                            storage.edge_forward_gate[row, edge]
+                            + storage.edge_learned_forward_gate_delta[row, edge]
+                        )
                         contribution = source_value * forward_gate
                         bandwidth = float(storage.edge_bandwidth[row, edge])
                         bounded_contribution = float(
