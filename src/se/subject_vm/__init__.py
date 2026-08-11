@@ -349,6 +349,12 @@ from .storage import (
     SubjectVMRegionUsage,
     SubjectVMStorage,
 )
+from .thought_event_causal_ancestry import (
+    THOUGHT_EVENT_CAUSAL_ANCESTRY_SCHEMA,
+    SubjectVMThoughtEventAncestryNode,
+    SubjectVMThoughtEventCausalAncestry,
+    resolve_causal_action_thought_ancestry,
+)
 from .thought_event import (
     THOUGHT_EVENT_ARENA_SCHEMA,
     SubjectVMThoughtEventAccounting,
@@ -481,6 +487,10 @@ __all__ = [
     "SubjectVMRecallStructureCostBatch",
     "build_recall_physical_cost_batch",
     "recall_structure_cost_rows",
+    "THOUGHT_EVENT_CAUSAL_ANCESTRY_SCHEMA",
+    "SubjectVMThoughtEventAncestryNode",
+    "SubjectVMThoughtEventCausalAncestry",
+    "resolve_causal_action_thought_ancestry",
     "SubjectVMThoughtEventAccounting",
     "SubjectVMThoughtEventAppendBatch",
     "SubjectVMThoughtEventArena",
