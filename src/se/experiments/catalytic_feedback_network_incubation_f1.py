@@ -18,12 +18,15 @@ A role-neutral eight-node/eight-edge scaffold is reused only as study standing
 variation.  Before ecological selection, each founder lineage undergoes three
 outcome-free mutation-only inheritance steps in a temporary SubjectVMRuntime.
 The resulting feedback ports and local plasticity participation are copied into
-founders.  During the ecological panel this variation is frozen: descendants
-inherit structure but no new feedback/plasticity mutation occurs. Lifetime
-learned node/edge deltas are phenotype state and reset at birth; only the
-learning structure is heritable. Therefore an intact-vs-plasticity-cut pair
-tests selection on the same pre-existing heritable learning search space rather
-than selecting a helper-supplied response or inheriting acquired content.
+founders.  During the ecological panel the same identity-derived hereditary
+mutation owner remains active, so selection has an ongoing supply of generic
+feedback-routing and local-plasticity structural variation. Lifetime learned
+node/edge deltas are phenotype state and reset at birth; only the learning
+structure is heritable. The plasticity-write-cut arm keeps the same learning
+substrate, mutation owner and physical update cost, but the study intervention
+clears acquired deltas after every ordinary world step before they can affect a
+later Action. Therefore the pair tests lifetime write utility without freezing
+the evolutionary search space or inheriting acquired content.
 """
 from __future__ import annotations
 
@@ -71,7 +74,7 @@ from .subject_vm_topology_evolution_sg06a_source_health import SAFE_ENERGY_PER_C
 from .subject_vm_short_paired_study import _write_json
 
 STAGE = "FB-F1"
-DEVELOPMENT_SCHEMA = "se-catalytic-feedback-network-incubation-f1-development-v1"
+DEVELOPMENT_SCHEMA = "se-catalytic-feedback-network-incubation-f1-development-v2"
 STANDING_VARIATION_SCHEMA = "selector-free-feedback-learning-standing-variation-v1"
 ARMS = ("intact-lifetime-plasticity", "plasticity-write-cut")
 DEVELOPMENT_SEEDS = (5201, 5202, 5203, 5204)
@@ -125,10 +128,11 @@ class Parameters:
     plasticity_update_base_cost_units: int = 1
     plasticity_per_target_cost_units: int = 1
     energy_per_cost_unit: float = SAFE_ENERGY_PER_COST_UNIT
+    diagnostic_interval_cycles: int = 8
 
     def validate(self) -> None:
-        if self.founders not in (64, 128, 256):
-            raise ValueError("F1 development supports only 64-, 128- or 256-founder scale panels")
+        if self.founders not in (64, 128, 256, 512):
+            raise ValueError("F1 development supports only 64-, 128-, 256- or 512-founder scale panels")
         if self.max_entities != self.founders * 3:
             raise ValueError("F1 max_entities must remain three times founder scale")
         if self.objects_per_cycle != self.founders // 4:
@@ -147,6 +151,8 @@ class Parameters:
             raise ValueError("F1 A9/A6 reception lifecycle changed")
         if self.feedback_max_paths != 4:
             raise ValueError("F1 feedback path bound changed")
+        if self.diagnostic_interval_cycles < 1:
+            raise ValueError("F1 diagnostic_interval_cycles must be positive")
 
     @property
     def material_budget_per_cycle(self) -> float:
@@ -265,7 +271,7 @@ def _subject_vm_config(p: Parameters, *, plasticity_enabled: bool, mutation_enab
     return cfg
 
 
-def _formal_cfg(*, seed: int, p: Parameters, plasticity_enabled: bool):
+def _formal_cfg(*, seed: int, p: Parameters):
     base = load_config(BASE_CONFIG)
     effects = [list(row) for row in base.environment.resource_effect_matrix]
     effects[0][0] = 1.0
@@ -275,7 +281,7 @@ def _formal_cfg(*, seed: int, p: Parameters, plasticity_enabled: bool):
         replace(
             proto,
             object_id=1001 + index,
-            position=_object_position(index),
+            position=_object_position(index, p.objects_per_cycle),
             material_state=(0.0, 0.0, 0.0, 0.0),
             mass=1.0,
             temperature=0.0,
@@ -321,8 +327,11 @@ def _formal_cfg(*, seed: int, p: Parameters, plasticity_enabled: bool):
             mutation_probability=0.0,
             mutation_std=0.0,
         ),
+        # Ecological births continue to mutate the generic learning structure.
+        # This is the actual evolutionary incubation; only acquired lifetime
+        # deltas are non-Lamarckian and reset at birth.
         subject_vm=_subject_vm_config(
-            p, plasticity_enabled=plasticity_enabled, mutation_enabled=False
+            p, plasticity_enabled=True, mutation_enabled=True
         ),
     )
     validate_config(cfg)
@@ -375,16 +384,28 @@ def _stage_far(sim: Simulation) -> None:
     sim.entities.y[rows] = np.float32(4.0)
 
 
-def _object_position(index: int) -> tuple[float, float]:
-    # Preserve the original 8-column geometry through the 128-founder panel.
-    # The 256-founder panel needs 64 simultaneous opportunities; use a bounded
-    # 16x4 lattice that stays inside the 128x128 periodic world without object
-    # overlap or out-of-domain helper coordinates.
-    if index < 32:
-        return 16.0 + 8.0 * (index % 8), 32.0 + 24.0 * (index // 8)
-    column = index % 16
-    row = index // 16
-    return 8.0 + 7.0 * column, 16.0 + 24.0 * row
+def _object_position(index: int, total_objects: int = 64) -> tuple[float, float]:
+    # Preserve the historical <=64-object geometry exactly for comparability.
+    if total_objects <= 64:
+        if index < 32:
+            return 16.0 + 8.0 * (index % 8), 32.0 + 24.0 * (index // 8)
+        column = index % 16
+        row = index // 16
+        return 8.0 + 7.0 * column, 16.0 + 24.0 * row
+    # Scale-8 uses 128 simultaneous opportunities.  A deterministic 16x8
+    # lattice preserves opportunity density without colliding helper positions.
+    if total_objects == 128:
+        column = index % 16
+        row = index // 16
+        return 4.0 + 7.5 * column, 11.5 + 15.0 * row
+    raise ValueError("unsupported F1 object geometry")
+
+
+def _backend_for_founders(founders: int) -> str:
+    # Small/medium panels are cheaper and more reproducible on CPU.  At 512+
+    # founders allow the normal auto backend to use GPU when the host has one
+    # and to fall back to CPU otherwise.
+    return "cpu" if int(founders) < 500 else "auto"
 
 
 def _refill_once(sim: Simulation, p: Parameters) -> None:
@@ -545,12 +566,68 @@ def _lineage_health(sim: Simulation) -> dict[str, Any]:
     }
 
 
+def _clear_acquired_write(sim: Simulation) -> float:
+    storage = sim.subject_vm.storage
+    if storage is None:
+        return 0.0
+    reverted = float(
+        np.sum(np.abs(storage.node_learned_bias_delta), dtype=np.float64)
+        + np.sum(np.abs(storage.edge_learned_forward_gate_delta), dtype=np.float64)
+    )
+    storage.node_learned_bias_delta.fill(np.float32(0.0))
+    storage.edge_learned_forward_gate_delta.fill(np.float32(0.0))
+    return reverted
+
+
+def _learning_structure_diversity(sim: Simulation) -> dict[str, Any]:
+    storage = sim.subject_vm.storage
+    rows = np.flatnonzero(sim.entities.alive).astype(np.int32)
+    if storage is None or rows.size == 0:
+        return {
+            "distinct_learning_structure_signatures": 0,
+            "largest_learning_structure_signature_members": 0,
+            "largest_learning_structure_signature_fraction": 0.0,
+        }
+    counts: dict[bytes, int] = {}
+    for row in rows.tolist():
+        word = b"".join((
+            storage.node_feedback_port[row].tobytes(),
+            storage.node_feedback_gate[row].tobytes(),
+            storage.node_plasticity_flags[row].tobytes(),
+            storage.node_eligibility_gate[row].tobytes(),
+            storage.plasticity_flags[row].tobytes(),
+            storage.edge_eligibility_gate[row].tobytes(),
+        ))
+        counts[word] = counts.get(word, 0) + 1
+    largest = max(counts.values(), default=0)
+    return {
+        "distinct_learning_structure_signatures": len(counts),
+        "largest_learning_structure_signature_members": int(largest),
+        "largest_learning_structure_signature_fraction": float(largest / rows.size),
+    }
+
+
+def _trajectory_snapshot(sim: Simulation, *, cycle: int) -> dict[str, Any]:
+    return {
+        "cycle": int(cycle),
+        "world_tick": int(sim.tick),
+        "lineage_health": _lineage_health(sim),
+        "phenotype": _phenotype_metrics(sim),
+        "learning_structure_diversity": _learning_structure_diversity(sim),
+        "births": int(sim.total_births),
+        "deaths": int(sim.total_deaths),
+        "feedback_mutation_accounting": asdict(sim.subject_vm.feedback_ingress_accounting),
+        "plasticity_mutation_accounting": asdict(sim.subject_vm.feedback_plasticity_accounting),
+    }
+
+
 def _run_arm(*, seed: int, arm: str, output_root: Path, p: Parameters) -> dict[str, Any]:
     if arm not in ARMS:
         raise ValueError(f"unknown F1 arm: {arm}")
     intact = arm == ARMS[0]
-    cfg = _formal_cfg(seed=seed, p=p, plasticity_enabled=intact)
-    sim = Simulation(cfg, output_root / f"{seed}_{arm}", backend="cpu")
+    cfg = _formal_cfg(seed=seed, p=p)
+    requested_backend = _backend_for_founders(p.founders)
+    sim = Simulation(cfg, output_root / f"{seed}_{arm}", backend=requested_backend)
     initial = np.flatnonzero(sim.entities.alive).astype(np.int32)
     # Equal detection support; no response/value gene is forced.
     sim.entities.genotype[initial, 0] = np.float32(1.0)
@@ -561,6 +638,8 @@ def _run_arm(*, seed: int, arm: str, output_root: Path, p: Parameters) -> dict[s
     minimum_alive = int(initial_lineage_health["alive"])
     minimum_living_lineages = int(initial_lineage_health["living_lineages"])
     maximum_lineage_fraction = float(initial_lineage_health["largest_lineage_fraction"])
+    trajectory = [_trajectory_snapshot(sim, cycle=0)]
+    write_cut_reverted_l1 = 0.0
 
     store = sim.environment.object_store
     custody = sim.environment.object_custody_system
@@ -599,18 +678,20 @@ def _run_arm(*, seed: int, arm: str, output_root: Path, p: Parameters) -> dict[s
             oid = int(store.object_id[index])
             if int(store.carrier_entity_id[index]) != 0:
                 custody.stage_release(store, object_id=oid)
-            x, y = _object_position(index)
+            x, y = _object_position(index, store.count)
             store.x[index] = np.float32(x)
             store.y[index] = np.float32(y)
         for index, entity_id in enumerate(responders):
             row = _row_for_id(sim, entity_id)
             if row is not None:
-                x, y = _object_position(index)
+                x, y = _object_position(index, store.count)
                 sim.entities.x[row] = np.float32(x)
                 sim.entities.y[row] = np.float32(y)
         pre_active = np.flatnonzero(sim.entities.alive).astype(np.int32)
         pre_entity_ids = sim.entities.entity_id[pre_active].copy()
         sim.step()
+        if not intact:
+            write_cut_reverted_l1 += _clear_acquired_write(sim)
         phase_lineage = _lineage_health(sim)
         minimum_alive = min(minimum_alive, int(phase_lineage["alive"]))
         minimum_living_lineages = min(
@@ -662,6 +743,8 @@ def _run_arm(*, seed: int, arm: str, output_root: Path, p: Parameters) -> dict[s
                 sim.entities.y[carrier_row] = np.float32(y)
         sim.environment.sync_object_custody(sim.entities)
         sim.step()
+        if not intact:
+            write_cut_reverted_l1 += _clear_acquired_write(sim)
         phase_lineage = _lineage_health(sim)
         minimum_alive = min(minimum_alive, int(phase_lineage["alive"]))
         minimum_living_lineages = min(
@@ -704,6 +787,8 @@ def _run_arm(*, seed: int, arm: str, output_root: Path, p: Parameters) -> dict[s
             original_responder_by_carrier[carrier_id] = int(responder_id)
         sim.environment.sync_object_custody(sim.entities)
         sim.step()
+        if not intact:
+            write_cut_reverted_l1 += _clear_acquired_write(sim)
         phase_lineage = _lineage_health(sim)
         minimum_alive = min(minimum_alive, int(phase_lineage["alive"]))
         minimum_living_lineages = min(
@@ -723,6 +808,9 @@ def _run_arm(*, seed: int, arm: str, output_root: Path, p: Parameters) -> dict[s
             post_contest_carrier_resource_gain += gain
             if int(original_responder_by_carrier[carrier_id]) == int(carrier_id):
                 original_responder_resource_gain += gain
+
+        if (cycle + 1) % p.diagnostic_interval_cycles == 0 or cycle + 1 == p.cycles:
+            trajectory.append(_trajectory_snapshot(sim, cycle=cycle + 1))
 
     final = _phenotype_metrics(sim)
     final_lineage_health = _lineage_health(sim)
@@ -751,11 +839,14 @@ def _run_arm(*, seed: int, arm: str, output_root: Path, p: Parameters) -> dict[s
         "seed": int(seed),
         "cycles": int(p.cycles),
         "world_ticks": world_ticks,
+        "requested_backend": requested_backend,
+        "execution_backend": str(sim.execution_backend),
         "standing_variation": standing,
         "starting_phenotype": starting,
         "final_phenotype": final,
         "initial_lineage_health": initial_lineage_health,
         "final_lineage_health": final_lineage_health,
+        "trajectory": trajectory,
         "minimum_alive_observed": int(minimum_alive),
         "minimum_living_lineages_observed": int(minimum_living_lineages),
         "maximum_lineage_fraction_observed": float(maximum_lineage_fraction),
@@ -783,6 +874,7 @@ def _run_arm(*, seed: int, arm: str, output_root: Path, p: Parameters) -> dict[s
         "feedback_accounting": asdict(sim.subject_vm.feedback_ingress_accounting),
         "feedback_plasticity_accounting": asdict(sim.subject_vm.feedback_plasticity_accounting),
         "final_lifetime_acquired_delta_l1": final_lifetime_acquired_delta_l1,
+        "plasticity_write_cut_reverted_l1": float(write_cut_reverted_l1),
         "knowledge_policy_influence_enabled": bool(sim.cfg.knowledge.policy_influence_enabled),
         "knowledge_sparse_selection_enabled": bool(sim.cfg.knowledge.sparse_selection_enabled),
         "a7_attribution_binder_used": False,
@@ -798,12 +890,18 @@ def _run_arm(*, seed: int, arm: str, output_root: Path, p: Parameters) -> dict[s
             "access_phase_stages_current_carrier_only": True,
             "all_eight_actions_remain_policy_candidates_subject_to_ordinary_masks": True,
             "lifetime_acquired_parameter_delta_inherited": False,
+            "ecological_learning_structure_mutation_enabled": True,
+            "plasticity_write_cut_reverts_after_each_world_step": bool(not intact),
+            "plasticity_write_cut_preserves_update_cost": True,
             "fixed_material_budget_is_population_independent": (
                 material_reset_events == expected_material_reset_events
                 and abs(observed_material_budget - expected_material_budget) <= 1e-9
             ),
-            "material_flux_matches_cat_r0_per_world_tick": (
-                abs(p.material_budget_per_world_tick - 1.6) <= 1e-12
+            "material_flux_matches_scaled_cat_r0_per_world_tick": (
+                abs(p.material_budget_per_world_tick - 1.6 * (p.founders / 64.0)) <= 1e-12
+            ),
+            "material_flux_per_founder_matches_cat_r0": (
+                abs((p.material_budget_per_world_tick / p.founders) - (1.6 / 64.0)) <= 1e-12
             ),
         },
     }
@@ -817,8 +915,8 @@ def run_development(
     max_workers: int,
     population_scale: int = 1,
 ) -> dict[str, Any]:
-    if population_scale not in (1, 2, 4):
-        raise ValueError("F1 development population_scale must be 1, 2 or 4")
+    if population_scale not in (1, 2, 4, 8):
+        raise ValueError("F1 development population_scale must be 1, 2, 4 or 8")
     p = replace(
         Parameters(),
         cycles=int(cycles),
@@ -893,7 +991,7 @@ def main(argv: list[str] | None = None) -> None:
     development.add_argument("--cycles", type=int, default=64)
     development.add_argument("--seeds", nargs="*", type=int, default=list(DEVELOPMENT_SEEDS[:2]))
     development.add_argument("--max-workers", type=int, default=1)
-    development.add_argument("--population-scale", type=int, choices=(1, 2, 4), default=1)
+    development.add_argument("--population-scale", type=int, choices=(1, 2, 4, 8), default=1)
     args = parser.parse_args(argv)
     if args.command == "development":
         result = run_development(

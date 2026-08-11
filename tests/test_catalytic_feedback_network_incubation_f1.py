@@ -12,6 +12,7 @@ from se.experiments.catalytic_feedback_network_incubation_f1 import (
     ARMS,
     Parameters,
     _action_map,
+    _backend_for_founders,
     _contest_slot,
     _formal_cfg,
     _object_position,
@@ -39,12 +40,17 @@ def test_f1_subject_vm_uses_all_event_slots_and_selector_free_plasticity() -> No
 
 def test_f1_route_a_disables_legacy_knowledge_evaluator_and_keeps_eight_actions() -> None:
     p = Parameters()
-    cfg = _formal_cfg(seed=5201, p=p, plasticity_enabled=True)
+    cfg = _formal_cfg(seed=5201, p=p)
     assert cfg.knowledge.enabled is False
     assert cfg.knowledge.policy_influence_enabled is False
     assert cfg.knowledge.sparse_selection_enabled is False
     assert cfg.policy.schema == "inherited-linear-policy-v1"
     assert cfg.policy.mutation_probability == 0.0
+    assert cfg.subject_vm.feedback_ingress.evolution.enabled is True
+    assert cfg.subject_vm.feedback_ingress.evolution.mutation_probability == p.feedback_mutation_probability
+    assert cfg.subject_vm.feedback_plasticity.enabled is True
+    assert cfg.subject_vm.feedback_plasticity.evolution.enabled is True
+    assert cfg.subject_vm.feedback_plasticity.evolution.mutation_probability == p.plasticity_mutation_probability
     assert len(_action_map()) == len(Action) == 8
     assert sum(value != 0 for value in _action_map()) == 2  # physical adapter only; policy still has all 8 actions
 
@@ -63,7 +69,7 @@ def test_f1_contest_regime_and_slots_are_seed_schedule_only() -> None:
 
 def test_f1_neutral_standing_variation_is_structural_and_leaves_dynamic_eligibility_fresh(tmp_path: Path) -> None:
     p = Parameters()
-    sim = Simulation(_formal_cfg(seed=5201, p=p, plasticity_enabled=True), tmp_path / "sim", backend="cpu")
+    sim = Simulation(_formal_cfg(seed=5201, p=p), tmp_path / "sim", backend="cpu")
     rows = np.flatnonzero(sim.entities.alive).astype(np.int32)
     pre_energy = sim.entities.energy.copy()
     pre_resources = sim.entities.resource_store.copy()
@@ -100,7 +106,9 @@ def test_f1_short_development_has_ordinary_access_and_real_feedback_updates(tmp_
     assert row["study_helper"]["resource_access_after_contest_uses_ordinary_oi1_only"] is True
     assert row["study_helper"]["access_phase_stages_current_carrier_only"] is True
     assert row["study_helper"]["fixed_material_budget_is_population_independent"] is True
-    assert row["study_helper"]["material_flux_matches_cat_r0_per_world_tick"] is True
+    assert row["study_helper"]["material_flux_matches_scaled_cat_r0_per_world_tick"] is True
+    assert row["study_helper"]["material_flux_per_founder_matches_cat_r0"] is True
+    assert row["study_helper"]["ecological_learning_structure_mutation_enabled"] is True
     assert row["study_helper"]["lifetime_acquired_parameter_delta_inherited"] is False
     assert row["final_lifetime_acquired_delta_l1"] > 0.0
     assert row["material_reset_events"] == row["world_ticks"] * p.objects_per_cycle
@@ -123,6 +131,37 @@ def test_f1_scale_panel_preserves_opportunity_ratio() -> None:
     p4.validate()
     assert p4.objects_per_cycle * 4 == p4.founders
     assert p4.material_budget_per_world_tick == 6.4
-    positions = [_object_position(index) for index in range(64)]
+    positions = [_object_position(index, 64) for index in range(64)]
     assert len(set(positions)) == 64
     assert all(0.0 <= x < 128.0 and 0.0 <= y < 128.0 for x, y in positions)
+    p8 = replace(Parameters(), founders=512, max_entities=1536, objects_per_cycle=128)
+    p8.validate()
+    assert p8.objects_per_cycle * 4 == p8.founders
+    assert p8.material_budget_per_world_tick == 12.8
+    positions8 = [_object_position(index, 128) for index in range(128)]
+    assert len(set(positions8)) == 128
+    assert all(0.0 <= x < 128.0 and 0.0 <= y < 128.0 for x, y in positions8)
+    assert _backend_for_founders(64) == "cpu"
+    assert _backend_for_founders(256) == "cpu"
+    assert _backend_for_founders(499) == "cpu"
+    assert _backend_for_founders(500) == "auto"
+    assert _backend_for_founders(512) == "auto"
+
+
+def test_f1_write_cut_keeps_learning_substrate_and_reverts_only_acquired_delta(tmp_path: Path) -> None:
+    p = replace(Parameters(), cycles=8)
+    intact_cfg = _formal_cfg(seed=5201, p=p)
+    cut_cfg = _formal_cfg(seed=5201, p=p)
+    assert intact_cfg.subject_vm == cut_cfg.subject_vm
+    row = _run_arm(seed=5201, arm=ARMS[1], output_root=tmp_path, p=p)
+    accounting = row["feedback_plasticity_accounting"]
+    assert accounting["activation_rows"] > 0
+    assert accounting["routed_feedback_rows"] > 0
+    assert accounting["updated_nodes"] + accounting["updated_edges"] > 0
+    assert row["plasticity_write_cut_reverted_l1"] > 0.0
+    assert row["final_lifetime_acquired_delta_l1"] == 0.0
+    assert row["study_helper"]["plasticity_write_cut_reverts_after_each_world_step"] is True
+    assert row["study_helper"]["plasticity_write_cut_preserves_update_cost"] is True
+    assert row["study_helper"]["ecological_learning_structure_mutation_enabled"] is True
+    assert len(row["trajectory"]) >= 2
+    assert row["trajectory"][-1]["learning_structure_diversity"]["distinct_learning_structure_signatures"] > 0
