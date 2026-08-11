@@ -355,6 +355,10 @@ def _episode(
             sim.entities.x[row] = np.float32(5.0 + row)
             sim.entities.y[row] = np.float32(5.0 + row)
     store = sim.environment.object_store
+    for other_object in range(store.count):
+        if other_object != 0:
+            store.x[other_object] = np.float32(70.0 + other_object)
+            store.y[other_object] = np.float32(70.0 + other_object)
     object_id = int(store.object_id[0])
     sim.environment.object_custody_system.stage_release(store, object_id=object_id)
     store.material_state[0, :] = np.float32(0.0)
