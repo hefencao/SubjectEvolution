@@ -1,0 +1,30 @@
+{
+  "schema": "se-subject-vm-thought-event-sg11r9-invalid-execution-assessment-v1",
+  "stage": "SG-11R9",
+  "status": "INVALID-SOURCE-INDEPENDENCE-RUNNER-TICK-OFFSET-NOT-APPLIED",
+  "raw_result_sha256": "ea982e35d75bf2f78c9afcc56bdb932a8406b7511385b1db73aaa57c2d40267c",
+  "raw_runner_status": "NOT-QUALIFIED-CAUSAL-THOUGHTEVENT-ANCESTRY-MANIFESTATION",
+  "mechanism_gate_counts": {
+    "ordinary_delayed_consequence_binds_exact_canonical_action_event": 8,
+    "intact_thought_content_manifests_as_paired_real_action_divergence": 8,
+    "intact_delayed_attribution_reaches_frozen_retention_limited_thought_depth": 8,
+    "mid_chain_cut_truncates_upper_ancestry_and_collapses_paired_cue_effect": 8,
+    "zero_content_preserves_thought_structure_but_removes_paired_content_causality": 8,
+    "no_thought_preserves_action_effect_binding_but_thought_ancestry_fails_closed": 8,
+    "ancestry_resolution_has_no_oracle_value_credit_or_graph_inputs": 8
+  },
+  "qualified_sources_before_independence_guard": 8,
+  "source_fingerprint_unique": false,
+  "root_cause": "Frozen source-specific tick_offsets were used only in synthetic root event identity; Simulation world tick was reset to 1 in every episode, so the intended ordinary OI1/contested-access source randomization was not applied.",
+  "scientific_interpretation": "The raw run is invalid for cross-source qualification. Its 8/8 mechanism gates are retained as execution observations but are not promoted to formal SG-11R9 evidence.",
+  "correction_boundary": {
+    "target_changed": false,
+    "seeds_changed": false,
+    "tick_offsets_changed": false,
+    "arms_changed": false,
+    "gates_changed": false,
+    "retention_changed": false,
+    "allowed_change": "Apply the already-frozen tick_offset as the absolute root/world tick origin and repair relative cut-tick bookkeeping; then rerun the same frozen target."
+  },
+  "no_reward_or_credit_change": true
+}
