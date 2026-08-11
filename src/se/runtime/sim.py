@@ -95,6 +95,7 @@ from .knowledge_feedback_correspondence import shuffle_knowledge_feedback_corres
 from .subject_vm_recall_cost import add_subject_vm_recall_physical_cost
 from .subject_vm_topology_cost import add_subject_vm_topology_physical_cost
 from .subject_vm_feedback_cost import add_subject_vm_feedback_physical_cost
+from .subject_vm_feedback_plasticity_cost import add_subject_vm_feedback_plasticity_physical_cost
 from .subject_vm_association_cost import settle_subject_vm_association_physical_cost
 from .resource_sensing import (
     add_resource_sensing_operating_cost,
@@ -2012,6 +2013,7 @@ class Simulation(SubjectObjectCustodyActionMixin, SubjectObjectMovementMixin, Su
         cost = add_subject_vm_recall_physical_cost(self, current_active, cost, stats)
         cost = add_subject_vm_topology_physical_cost(self, current_active, cost, stats)
         cost = add_subject_vm_feedback_physical_cost(self, current_active, cost, stats)
+        cost = add_subject_vm_feedback_plasticity_physical_cost(self, current_active, cost, stats)
         cost = add_resource_sensing_operating_cost(self, current_active, active, cost, stats)
         cost = add_physiology_capacity_maintenance_cost(
             self, current_active, cost, stats

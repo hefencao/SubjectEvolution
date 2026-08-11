@@ -16,6 +16,10 @@ from .interaction_event_reception import (
     SubjectVMInteractionEventReceptionOwner,
     SubjectVMInteractionReceptionBatch,
 )
+from .feedback_plasticity import (
+    SubjectVMFeedbackPlasticityAccounting,
+    SubjectVMFeedbackPlasticityBatch,
+)
 from .feedback_ingress import (
     SubjectVMFeedbackIngressAccounting,
     SubjectVMFeedbackPhysicalCostBatch,
@@ -78,7 +82,8 @@ RUNTIME_SCHEMA_V14 = "se-subject-vm-runtime-v14"
 RUNTIME_SCHEMA_V15 = "se-subject-vm-runtime-v15"
 RUNTIME_SCHEMA_V16 = "se-subject-vm-runtime-v16"
 RUNTIME_SCHEMA_V17 = "se-subject-vm-runtime-v17"
-RUNTIME_SCHEMA = "se-subject-vm-runtime-v18"
+RUNTIME_SCHEMA_V18 = "se-subject-vm-runtime-v18"
+RUNTIME_SCHEMA = "se-subject-vm-runtime-v19"
 
 
 @dataclass(frozen=True)
@@ -285,6 +290,7 @@ class SubjectVMRuntime:
         eligibility_accounting: SubjectVMEligibilityAccounting | None = None,
         topology_evolution_accounting: SubjectVMTopologyEvolutionAccounting | None = None,
         feedback_ingress_accounting: SubjectVMFeedbackIngressAccounting | None = None,
+        feedback_plasticity_accounting: SubjectVMFeedbackPlasticityAccounting | None = None,
         signal_projection_accounting: SubjectVMSignalProjectionAccounting | None = None,
         signal_target_projection_accounting: SubjectVMSignalTargetProjectionAccounting | None = None,
     ) -> None:
@@ -317,6 +323,9 @@ class SubjectVMRuntime:
         self.feedback_ingress_accounting = (
             feedback_ingress_accounting or SubjectVMFeedbackIngressAccounting()
         )
+        self.feedback_plasticity_accounting = (
+            feedback_plasticity_accounting or SubjectVMFeedbackPlasticityAccounting()
+        )
         self.signal_projection_accounting = (
             signal_projection_accounting or SubjectVMSignalProjectionAccounting()
         )
@@ -332,6 +341,7 @@ class SubjectVMRuntime:
         self.last_recall_physical_cost_batch: SubjectVMRecallPhysicalCostBatch | None = None
         self.last_topology_physical_cost_batch: SubjectVMTopologyPhysicalCostBatch | None = None
         self.last_feedback_physical_cost_batch: SubjectVMFeedbackPhysicalCostBatch | None = None
+        self.last_feedback_plasticity_batch: SubjectVMFeedbackPlasticityBatch | None = None
         self.last_association_physical_cost_batch: (
             SubjectVMAssociationPhysicalCostBatch | None
         ) = None
@@ -449,6 +459,10 @@ class SubjectVMRuntime:
     @property
     def interaction_event_reception_enabled(self) -> bool:
         return self.cfg.interaction_event_reception.enabled
+
+    @property
+    def feedback_plasticity_enabled(self) -> bool:
+        return self.cfg.feedback_plasticity.enabled
 
     @property
     def interaction_event_reception_carrier_schema(self) -> str:
@@ -697,6 +711,48 @@ class SubjectVMRuntime:
             counted_cost_units=units, energy_cost=energy,
         )
 
+    def feedback_plasticity_physical_cost_for_rows(
+        self, rows: np.ndarray, *, tick: int
+    ) -> SubjectVMFeedbackPlasticityBatch:
+        normalized = np.asarray(rows, dtype=np.int32)
+        zeros_b = np.zeros(normalized.size, dtype=bool)
+        zeros_f32 = np.zeros(normalized.size, dtype=np.float32)
+        zeros_u = np.zeros(normalized.size, dtype=np.uint32)
+        zeros_i = np.zeros(normalized.size, dtype=np.int64)
+        zeros_f64 = np.zeros(normalized.size, dtype=np.float64)
+        batch = self.last_feedback_plasticity_batch
+        if batch is None or int(batch.tick) != int(tick):
+            return SubjectVMFeedbackPlasticityBatch(
+                tick=int(tick), rows=normalized.copy(), feedback_routed=zeros_b,
+                modulation=zeros_f32.copy(), updated_nodes=zeros_u.copy(),
+                updated_edges=zeros_u.copy(), applied_l1_delta=zeros_f32.copy(),
+                cost_units=zeros_i, energy_cost=zeros_f64,
+            )
+        index_by_row = {int(row): index for index, row in enumerate(batch.rows.tolist())}
+        routed = zeros_b.copy()
+        modulation = zeros_f32.copy()
+        nodes = zeros_u.copy()
+        edges = zeros_u.copy()
+        l1 = zeros_f32.copy()
+        units = zeros_i.copy()
+        energy = zeros_f64.copy()
+        for target_index, row in enumerate(normalized.tolist()):
+            source_index = index_by_row.get(int(row))
+            if source_index is None:
+                continue
+            routed[target_index] = batch.feedback_routed[source_index]
+            modulation[target_index] = batch.modulation[source_index]
+            nodes[target_index] = batch.updated_nodes[source_index]
+            edges[target_index] = batch.updated_edges[source_index]
+            l1[target_index] = batch.applied_l1_delta[source_index]
+            units[target_index] = batch.cost_units[source_index]
+            energy[target_index] = batch.energy_cost[source_index]
+        return SubjectVMFeedbackPlasticityBatch(
+            tick=int(tick), rows=normalized.copy(), feedback_routed=routed,
+            modulation=modulation, updated_nodes=nodes, updated_edges=edges,
+            applied_l1_delta=l1, cost_units=units, energy_cost=energy,
+        )
+
     def activate(
         self,
         *,
@@ -922,6 +978,9 @@ class SubjectVMRuntime:
         self.activation_accounting.record(result)
         if result.eligibility_usage is not None:
             self.eligibility_accounting.record(result.eligibility_usage)
+        self.last_feedback_plasticity_batch = result.feedback_plasticity
+        if result.feedback_plasticity is not None:
+            self.feedback_plasticity_accounting.record(result.feedback_plasticity)
         self._pending_thought_tokens = (
             result.thought_tokens
             if result.thought_tokens is not None
@@ -1068,6 +1127,7 @@ class SubjectVMRuntime:
                 accounting=self.thought_event_recall_accounting,
                 topology_evolution_accounting=self.topology_evolution_accounting,
                 feedback_ingress_accounting=self.feedback_ingress_accounting,
+                feedback_plasticity_accounting=self.feedback_plasticity_accounting,
                 signal_projection_accounting=self.signal_projection_accounting,
                 signal_target_projection_accounting=self.signal_target_projection_accounting,
             )
@@ -1150,6 +1210,7 @@ class SubjectVMRuntime:
             "activation_accounting": asdict(self.activation_accounting),
             "topology_evolution_accounting": asdict(self.topology_evolution_accounting),
             "feedback_ingress_accounting": asdict(self.feedback_ingress_accounting),
+            "feedback_plasticity_accounting": asdict(self.feedback_plasticity_accounting),
             "signal_projection_accounting": asdict(self.signal_projection_accounting),
             "signal_target_projection_accounting": asdict(self.signal_target_projection_accounting),
             "storage": self.storage.snapshot_state(),
@@ -1210,6 +1271,7 @@ class SubjectVMRuntime:
         schema = payload.get("schema")
         if schema not in {
             RUNTIME_SCHEMA,
+            RUNTIME_SCHEMA_V18,
             RUNTIME_SCHEMA_V17,
             RUNTIME_SCHEMA_V16,
             RUNTIME_SCHEMA_V15,
@@ -1342,6 +1404,17 @@ class SubjectVMRuntime:
                     else int(feedback_ingress_raw.get(key, default))
                 )
                 for key, default in asdict(SubjectVMFeedbackIngressAccounting()).items()
+            }
+        )
+        feedback_plasticity_raw = payload.get("feedback_plasticity_accounting", {})
+        feedback_plasticity_accounting = SubjectVMFeedbackPlasticityAccounting(
+            **{
+                key: (
+                    float(feedback_plasticity_raw.get(key, default))
+                    if isinstance(default, float)
+                    else int(feedback_plasticity_raw.get(key, default))
+                )
+                for key, default in asdict(SubjectVMFeedbackPlasticityAccounting()).items()
             }
         )
         signal_projection_raw = payload.get("signal_projection_accounting", {})
@@ -1495,6 +1568,7 @@ class SubjectVMRuntime:
             eligibility_accounting=eligibility_accounting,
             topology_evolution_accounting=topology_evolution_accounting,
             feedback_ingress_accounting=feedback_ingress_accounting,
+            feedback_plasticity_accounting=feedback_plasticity_accounting,
             signal_projection_accounting=signal_projection_accounting,
             signal_target_projection_accounting=signal_target_projection_accounting,
         )
@@ -1531,6 +1605,7 @@ class SubjectVMRuntime:
             "eligibility_accounting": asdict(self.eligibility_accounting),
             "topology_evolution_accounting": asdict(self.topology_evolution_accounting),
             "feedback_ingress_accounting": asdict(self.feedback_ingress_accounting),
+            "feedback_plasticity_accounting": asdict(self.feedback_plasticity_accounting),
             "interaction_event_reception_enabled": self.interaction_event_reception_enabled,
             "interaction_event_reception": (None if self.interaction_event_reception_owner is None else self.interaction_event_reception_owner.diagnostics()),
             "signal_projection_accounting": asdict(self.signal_projection_accounting),
@@ -1599,6 +1674,9 @@ class SubjectVMRuntime:
             ),
             feedback_ingress_accounting=SubjectVMFeedbackIngressAccounting(
                 **asdict(self.feedback_ingress_accounting)
+            ),
+            feedback_plasticity_accounting=SubjectVMFeedbackPlasticityAccounting(
+                **asdict(self.feedback_plasticity_accounting)
             ),
             signal_projection_accounting=SubjectVMSignalProjectionAccounting(
                 **asdict(self.signal_projection_accounting)

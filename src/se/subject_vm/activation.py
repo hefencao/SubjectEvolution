@@ -21,6 +21,10 @@ from .binding import (
     SubjectVMTargetCandidateBatch,
     snapshot_pre_activation_target_candidates,
 )
+from .feedback_plasticity import (
+    SubjectVMFeedbackPlasticityBatch,
+    apply_distributed_feedback_plasticity,
+)
 from .eligibility import (
     SubjectVMLocalEligibilityUsage,
     advance_local_eligibility,
@@ -60,6 +64,7 @@ class SubjectVMActivationResult:
     eligibility_usage: SubjectVMLocalEligibilityUsage | None = None
     target_candidates: SubjectVMTargetCandidateBatch | None = None
     contribution_trace: SubjectVMActivationContributionBatch | None = None
+    feedback_plasticity: SubjectVMFeedbackPlasticityBatch | None = None
 
 
 def _operator_values(
@@ -196,6 +201,16 @@ def execute_activation(
     storage.validate_internal()
     eligibility_usage = advance_local_eligibility(
         storage, rows=normalized_rows, tick=int(tick)
+    )
+    prior_node_eligibility = (
+        storage.node_eligibility_value[normalized_rows].copy()
+        if storage.cfg.feedback_plasticity.enabled
+        else None
+    )
+    prior_edge_eligibility = (
+        storage.eligibility_value[normalized_rows].copy()
+        if storage.cfg.feedback_plasticity.enabled
+        else None
     )
     target_candidates = (
         snapshot_pre_activation_target_candidates(
@@ -508,6 +523,19 @@ def execute_activation(
                 }
             )
 
+    feedback_plasticity = None
+    if storage.cfg.feedback_plasticity.enabled:
+        assert prior_node_eligibility is not None
+        assert prior_edge_eligibility is not None
+        feedback_plasticity = apply_distributed_feedback_plasticity(
+            storage,
+            rows=normalized_rows,
+            feedback_values=feedback,
+            prior_node_eligibility=prior_node_eligibility,
+            prior_edge_eligibility=prior_edge_eligibility,
+            tick=int(tick),
+        )
+
     usage = SubjectVMActivationUsage(
         tick=int(tick),
         active_rows=int(normalized_rows.size),
@@ -545,6 +573,7 @@ def execute_activation(
         eligibility_usage=eligibility_usage,
         target_candidates=target_candidates,
         contribution_trace=contribution_trace,
+        feedback_plasticity=feedback_plasticity,
     )
 
 

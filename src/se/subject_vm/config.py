@@ -62,6 +62,12 @@ SUBJECT_VM_FEEDBACK_INGRESS_EVOLUTION_DISABLED_SCHEMA = "disabled"
 SUBJECT_VM_FEEDBACK_INGRESS_EVOLUTION_SCHEMA = "bounded-heritable-feedback-ingress-v1"
 SUBJECT_VM_FEEDBACK_INGRESS_PHYSICAL_COST_DISABLED_SCHEMA = "disabled"
 SUBJECT_VM_FEEDBACK_INGRESS_PHYSICAL_COST_SCHEMA = "feedback-ingress-physical-energy-v1"
+SUBJECT_VM_FEEDBACK_PLASTICITY_DISABLED_SCHEMA = "disabled"
+SUBJECT_VM_FEEDBACK_PLASTICITY_SCHEMA = "distributed-endogenous-feedback-plasticity-v1"
+SUBJECT_VM_FEEDBACK_PLASTICITY_EVOLUTION_DISABLED_SCHEMA = "disabled"
+SUBJECT_VM_FEEDBACK_PLASTICITY_EVOLUTION_SCHEMA = "bounded-heritable-feedback-plasticity-v1"
+SUBJECT_VM_FEEDBACK_PLASTICITY_PHYSICAL_COST_DISABLED_SCHEMA = "disabled"
+SUBJECT_VM_FEEDBACK_PLASTICITY_PHYSICAL_COST_SCHEMA = "feedback-plasticity-physical-energy-v1"
 SUBJECT_VM_INTERACTION_EVENT_RECEPTION_DISABLED_SCHEMA = "disabled"
 SUBJECT_VM_INTERACTION_EVENT_RECEPTION_SCHEMA = "bounded-object-interaction-event-reception-v1"
 SUBJECT_VM_INTERACTION_EVENT_RECEPTION_LEGACY_CARRIER_SCHEMA = "carrier-side-object-interaction-event-v1"
@@ -491,6 +497,67 @@ def subject_vm_feedback_event_width(cfg: SubjectVMFeedbackIngressConfig) -> int:
 
 
 @dataclass(frozen=True)
+class SubjectVMFeedbackPlasticityEvolutionConfig:
+    """Bounded hereditary mutation of local plasticity participation.
+
+    The mutation touches only generic local eligibility flags/gates.  It does
+    not inspect feedback content, action identity, attribution labels or world
+    outcomes, and consumes no simulation RNG stream.
+    """
+
+    schema: str = SUBJECT_VM_FEEDBACK_PLASTICITY_EVOLUTION_DISABLED_SCHEMA
+    enabled: bool = False
+    mutation_probability: float = 0.0
+    node_eligibility_probability: float = 0.0
+    edge_eligibility_probability: float = 0.0
+    disable_probability: float = 0.0
+    gate_mutation_std: float = 0.0
+    gate_min: float = 0.0
+    gate_max: float = 0.0
+
+
+@dataclass(frozen=True)
+class SubjectVMFeedbackPlasticityPhysicalCostConfig:
+    """Operation-count physical debit for selector-free lifetime plasticity.
+
+    Cost depends only on whether a distributed update operation was executed and
+    how many local eligibility carriers changed parameters.  Feedback content,
+    update sign, action identity and world outcomes never alter the unit price.
+    """
+
+    schema: str = SUBJECT_VM_FEEDBACK_PLASTICITY_PHYSICAL_COST_DISABLED_SCHEMA
+    enabled: bool = False
+    update_base_cost_units: int = 0
+    per_updated_target_cost_units: int = 0
+    energy_per_cost_unit: float = 0.0
+
+
+@dataclass(frozen=True)
+class SubjectVMFeedbackPlasticityConfig:
+    """Selector-free three-factor lifetime plasticity.
+
+    A current feedback-bearing graph activation produces one role-neutral
+    endogenous modulation scalar from the mean expressed graph state.  That
+    scalar acts in parallel on every *prior* local eligibility carrier.  The
+    contract contains no historical-event selector, target winner, reward,
+    Objective-Fact preference or action-value table.  All bounds are numerical
+    safety envelopes and the feature is disabled by default.
+    """
+
+    schema: str = SUBJECT_VM_FEEDBACK_PLASTICITY_DISABLED_SCHEMA
+    enabled: bool = False
+    modulation_clip: float = 0.0
+    step_scale: float = 0.0
+    node_bias_delta_clip: float = 0.0
+    edge_forward_gate_delta_clip: float = 0.0
+    node_bias_bound: float = 0.0
+    edge_forward_gate_bound: float = 0.0
+    max_l1_delta_per_tick: float = 0.0
+    evolution: SubjectVMFeedbackPlasticityEvolutionConfig = SubjectVMFeedbackPlasticityEvolutionConfig()
+    physical_cost: SubjectVMFeedbackPlasticityPhysicalCostConfig = SubjectVMFeedbackPlasticityPhysicalCostConfig()
+
+
+@dataclass(frozen=True)
 class SubjectVMInteractionEventReceptionConfig:
     """Bounded low-semantic interaction-event reception without graph consumption."""
 
@@ -642,6 +709,7 @@ class SubjectVMConfig:
     thought_event: SubjectVMThoughtEventConfig = SubjectVMThoughtEventConfig()
     topology_evolution: SubjectVMTopologyEvolutionConfig = SubjectVMTopologyEvolutionConfig()
     feedback_ingress: SubjectVMFeedbackIngressConfig = SubjectVMFeedbackIngressConfig()
+    feedback_plasticity: SubjectVMFeedbackPlasticityConfig = SubjectVMFeedbackPlasticityConfig()
     interaction_event_reception: SubjectVMInteractionEventReceptionConfig = SubjectVMInteractionEventReceptionConfig()
     signal_projection: SubjectVMSignalProjectionConfig = SubjectVMSignalProjectionConfig()
     signal_target_projection: SubjectVMSignalTargetProjectionConfig = SubjectVMSignalTargetProjectionConfig()
@@ -1304,6 +1372,75 @@ def _load_feedback_ingress_config(raw: Any) -> SubjectVMFeedbackIngressConfig:
     )
 
 
+def _load_feedback_plasticity_evolution_config(raw: Any) -> SubjectVMFeedbackPlasticityEvolutionConfig:
+    if raw is None:
+        return SubjectVMFeedbackPlasticityEvolutionConfig()
+    if not isinstance(raw, Mapping):
+        raise ValueError("subject_vm.feedback_plasticity.evolution must be an object")
+    allowed = {"schema", "enabled", "mutation_probability", "node_eligibility_probability", "edge_eligibility_probability", "disable_probability", "gate_mutation_std", "gate_min", "gate_max"}
+    unknown = sorted(set(raw) - allowed)
+    if unknown:
+        raise ValueError(f"unknown subject_vm.feedback_plasticity.evolution fields: {unknown}")
+    return SubjectVMFeedbackPlasticityEvolutionConfig(
+        schema=str(raw.get("schema", SUBJECT_VM_FEEDBACK_PLASTICITY_EVOLUTION_DISABLED_SCHEMA)),
+        enabled=bool(raw.get("enabled", False)),
+        mutation_probability=float(raw.get("mutation_probability", 0.0)),
+        node_eligibility_probability=float(raw.get("node_eligibility_probability", 0.0)),
+        edge_eligibility_probability=float(raw.get("edge_eligibility_probability", 0.0)),
+        disable_probability=float(raw.get("disable_probability", 0.0)),
+        gate_mutation_std=float(raw.get("gate_mutation_std", 0.0)),
+        gate_min=float(raw.get("gate_min", 0.0)),
+        gate_max=float(raw.get("gate_max", 0.0)),
+    )
+
+
+def _load_feedback_plasticity_physical_cost_config(raw: Any) -> SubjectVMFeedbackPlasticityPhysicalCostConfig:
+    if raw is None:
+        return SubjectVMFeedbackPlasticityPhysicalCostConfig()
+    if not isinstance(raw, Mapping):
+        raise ValueError("subject_vm.feedback_plasticity.physical_cost must be an object")
+    allowed = {"schema", "enabled", "update_base_cost_units", "per_updated_target_cost_units", "energy_per_cost_unit"}
+    unknown = sorted(set(raw) - allowed)
+    if unknown:
+        raise ValueError(f"unknown subject_vm.feedback_plasticity.physical_cost fields: {unknown}")
+    return SubjectVMFeedbackPlasticityPhysicalCostConfig(
+        schema=str(raw.get("schema", SUBJECT_VM_FEEDBACK_PLASTICITY_PHYSICAL_COST_DISABLED_SCHEMA)),
+        enabled=bool(raw.get("enabled", False)),
+        update_base_cost_units=int(raw.get("update_base_cost_units", 0)),
+        per_updated_target_cost_units=int(raw.get("per_updated_target_cost_units", 0)),
+        energy_per_cost_unit=float(raw.get("energy_per_cost_unit", 0.0)),
+    )
+
+
+def _load_feedback_plasticity_config(raw: Any) -> SubjectVMFeedbackPlasticityConfig:
+    if raw is None:
+        return SubjectVMFeedbackPlasticityConfig()
+    if not isinstance(raw, Mapping):
+        raise ValueError("subject_vm.feedback_plasticity must be an object")
+    allowed = {
+        "schema", "enabled", "modulation_clip", "step_scale",
+        "node_bias_delta_clip", "edge_forward_gate_delta_clip",
+        "node_bias_bound", "edge_forward_gate_bound",
+        "max_l1_delta_per_tick", "evolution", "physical_cost",
+    }
+    unknown = sorted(set(raw) - allowed)
+    if unknown:
+        raise ValueError(f"unknown subject_vm.feedback_plasticity fields: {unknown}")
+    return SubjectVMFeedbackPlasticityConfig(
+        schema=str(raw.get("schema", SUBJECT_VM_FEEDBACK_PLASTICITY_DISABLED_SCHEMA)),
+        enabled=bool(raw.get("enabled", False)),
+        modulation_clip=float(raw.get("modulation_clip", 0.0)),
+        step_scale=float(raw.get("step_scale", 0.0)),
+        node_bias_delta_clip=float(raw.get("node_bias_delta_clip", 0.0)),
+        edge_forward_gate_delta_clip=float(raw.get("edge_forward_gate_delta_clip", 0.0)),
+        node_bias_bound=float(raw.get("node_bias_bound", 0.0)),
+        edge_forward_gate_bound=float(raw.get("edge_forward_gate_bound", 0.0)),
+        max_l1_delta_per_tick=float(raw.get("max_l1_delta_per_tick", 0.0)),
+        evolution=_load_feedback_plasticity_evolution_config(raw.get("evolution")),
+        physical_cost=_load_feedback_plasticity_physical_cost_config(raw.get("physical_cost")),
+    )
+
+
 def _load_interaction_event_reception_config(raw: Any) -> SubjectVMInteractionEventReceptionConfig:
     if raw is None:
         return SubjectVMInteractionEventReceptionConfig()
@@ -1531,6 +1668,7 @@ def load_subject_vm_config(raw: Mapping[str, Any] | None) -> SubjectVMConfig:
         "thought_event",
         "topology_evolution",
         "feedback_ingress",
+        "feedback_plasticity",
         "interaction_event_reception",
         "signal_projection",
         "signal_target_projection",
@@ -1583,6 +1721,7 @@ def load_subject_vm_config(raw: Mapping[str, Any] | None) -> SubjectVMConfig:
         thought_event=_load_thought_event_config(raw.get("thought_event")),
         topology_evolution=_load_topology_evolution_config(raw.get("topology_evolution")),
         feedback_ingress=_load_feedback_ingress_config(raw.get("feedback_ingress")),
+        feedback_plasticity=_load_feedback_plasticity_config(raw.get("feedback_plasticity")),
         interaction_event_reception=_load_interaction_event_reception_config(raw.get("interaction_event_reception")),
         signal_projection=_load_signal_projection_config(raw.get("signal_projection")),
         signal_target_projection=_load_signal_target_projection_config(raw.get("signal_target_projection")),
@@ -2229,6 +2368,54 @@ def _validate_disabled_feedback_ingress(cfg: SubjectVMFeedbackIngressConfig) -> 
         raise ValueError("disabled subject_vm feedback ingress requires exact defaults")
 
 
+def _validate_feedback_plasticity(cfg: SubjectVMFeedbackPlasticityConfig) -> None:
+    if cfg.schema != SUBJECT_VM_FEEDBACK_PLASTICITY_SCHEMA or not cfg.enabled:
+        raise ValueError("enabled subject_vm feedback plasticity requires approved schema")
+    if not 0.0 < float(cfg.modulation_clip) <= 64.0:
+        raise ValueError("subject_vm feedback plasticity modulation_clip must be in (0, 64]")
+    if not 0.0 < float(cfg.step_scale) <= 1.0:
+        raise ValueError("subject_vm feedback plasticity step_scale must be in (0, 1]")
+    for name in ("node_bias_delta_clip", "edge_forward_gate_delta_clip", "max_l1_delta_per_tick"):
+        value = float(getattr(cfg, name))
+        if not 0.0 < value <= 64.0:
+            raise ValueError(f"subject_vm feedback plasticity {name} must be in (0, 64]")
+    for name in ("node_bias_bound", "edge_forward_gate_bound"):
+        value = float(getattr(cfg, name))
+        if not 0.0 < value <= 64.0:
+            raise ValueError(f"subject_vm feedback plasticity {name} must be in (0, 64]")
+    evolution = cfg.evolution
+    if evolution.enabled:
+        if evolution.schema != SUBJECT_VM_FEEDBACK_PLASTICITY_EVOLUTION_SCHEMA:
+            raise ValueError("enabled feedback plasticity evolution requires approved schema")
+        for name in ("mutation_probability", "node_eligibility_probability", "edge_eligibility_probability", "disable_probability"):
+            value = float(getattr(evolution, name))
+            if not 0.0 <= value <= 1.0:
+                raise ValueError(f"subject_vm feedback plasticity {name} must be in [0, 1]")
+        if not 0.0 < float(evolution.gate_mutation_std) <= 64.0:
+            raise ValueError("feedback plasticity gate_mutation_std must be in (0, 64]")
+        if not -64.0 <= float(evolution.gate_min) < float(evolution.gate_max) <= 64.0:
+            raise ValueError("feedback plasticity gate bounds must be ordered in [-64, 64]")
+    elif evolution != SubjectVMFeedbackPlasticityEvolutionConfig():
+        raise ValueError("disabled feedback plasticity evolution requires exact defaults")
+    physical = cfg.physical_cost
+    if physical.enabled:
+        if physical.schema != SUBJECT_VM_FEEDBACK_PLASTICITY_PHYSICAL_COST_SCHEMA:
+            raise ValueError("enabled feedback plasticity physical cost requires approved schema")
+        if not 0 <= int(physical.update_base_cost_units) <= 1_000_000:
+            raise ValueError("feedback plasticity update_base_cost_units must be in [0, 1000000]")
+        if not 1 <= int(physical.per_updated_target_cost_units) <= 1_000_000:
+            raise ValueError("feedback plasticity per_updated_target_cost_units must be in [1, 1000000]")
+        if not 0.0 < float(physical.energy_per_cost_unit) <= 1.0:
+            raise ValueError("feedback plasticity energy_per_cost_unit must be in (0, 1]")
+    elif physical != SubjectVMFeedbackPlasticityPhysicalCostConfig():
+        raise ValueError("disabled feedback plasticity physical cost requires exact defaults")
+
+
+def _validate_disabled_feedback_plasticity(cfg: SubjectVMFeedbackPlasticityConfig) -> None:
+    if cfg != SubjectVMFeedbackPlasticityConfig():
+        raise ValueError("disabled subject_vm feedback plasticity requires exact defaults")
+
+
 def _validate_interaction_event_reception(cfg: SubjectVMInteractionEventReceptionConfig) -> None:
     if cfg.schema != SUBJECT_VM_INTERACTION_EVENT_RECEPTION_SCHEMA or not cfg.enabled:
         raise ValueError("enabled interaction event reception requires the approved schema")
@@ -2343,6 +2530,14 @@ def validate_subject_vm_config(cfg: SubjectVMConfig) -> None:
                 raise ValueError("subject_vm feedback ingress requires active graph execution")
         else:
             _validate_disabled_feedback_ingress(cfg.feedback_ingress)
+        if cfg.feedback_plasticity.enabled:
+            _validate_feedback_plasticity(cfg.feedback_plasticity)
+            if not cfg.feedback_ingress.enabled:
+                raise ValueError("feedback plasticity requires feedback ingress")
+            if not cfg.eligibility_enabled:
+                raise ValueError("feedback plasticity requires local eligibility")
+        else:
+            _validate_disabled_feedback_plasticity(cfg.feedback_plasticity)
         if cfg.interaction_event_reception.enabled:
             _validate_interaction_event_reception(cfg.interaction_event_reception)
         else:
@@ -2541,6 +2736,7 @@ def validate_subject_vm_config(cfg: SubjectVMConfig) -> None:
     _validate_disabled_thought_event(cfg.thought_event)
     _validate_disabled_topology_evolution(cfg.topology_evolution)
     _validate_disabled_feedback_ingress(cfg.feedback_ingress)
+    _validate_disabled_feedback_plasticity(cfg.feedback_plasticity)
     _validate_disabled_interaction_event_reception(cfg.interaction_event_reception)
     _validate_disabled_signal_projection(cfg.signal_projection)
 
@@ -2922,6 +3118,48 @@ def _disabled_feedback_ingress_payload(value: Any) -> bool:
     )
 
 
+def _disabled_feedback_plasticity_payload(value: Any) -> bool:
+    if value is None:
+        return True
+    if not isinstance(value, Mapping):
+        return False
+    evolution = value.get("evolution")
+    evolution_disabled = evolution is None or (
+        isinstance(evolution, Mapping)
+        and evolution.get("schema") == SUBJECT_VM_FEEDBACK_PLASTICITY_EVOLUTION_DISABLED_SCHEMA
+        and evolution.get("enabled") is False
+        and float(evolution.get("mutation_probability", 0.0)) == 0.0
+        and float(evolution.get("node_eligibility_probability", 0.0)) == 0.0
+        and float(evolution.get("edge_eligibility_probability", 0.0)) == 0.0
+        and float(evolution.get("disable_probability", 0.0)) == 0.0
+        and float(evolution.get("gate_mutation_std", 0.0)) == 0.0
+        and float(evolution.get("gate_min", 0.0)) == 0.0
+        and float(evolution.get("gate_max", 0.0)) == 0.0
+    )
+    physical = value.get("physical_cost")
+    physical_disabled = physical is None or (
+        isinstance(physical, Mapping)
+        and physical.get("schema") == SUBJECT_VM_FEEDBACK_PLASTICITY_PHYSICAL_COST_DISABLED_SCHEMA
+        and physical.get("enabled") is False
+        and int(physical.get("update_base_cost_units", 0)) == 0
+        and int(physical.get("per_updated_target_cost_units", 0)) == 0
+        and float(physical.get("energy_per_cost_unit", 0.0)) == 0.0
+    )
+    return (
+        value.get("schema") == SUBJECT_VM_FEEDBACK_PLASTICITY_DISABLED_SCHEMA
+        and value.get("enabled") is False
+        and float(value.get("modulation_clip", 0.0)) == 0.0
+        and float(value.get("step_scale", 0.0)) == 0.0
+        and float(value.get("node_bias_delta_clip", 0.0)) == 0.0
+        and float(value.get("edge_forward_gate_delta_clip", 0.0)) == 0.0
+        and float(value.get("node_bias_bound", 0.0)) == 0.0
+        and float(value.get("edge_forward_gate_bound", 0.0)) == 0.0
+        and float(value.get("max_l1_delta_per_tick", 0.0)) == 0.0
+        and evolution_disabled
+        and physical_disabled
+    )
+
+
 def _disabled_interaction_event_reception_payload(value: Any) -> bool:
     if value is None:
         return True
@@ -3086,6 +3324,10 @@ def strip_disabled_subject_vm_section(payload: dict[str, Any]) -> dict[str, Any]
         section.get("feedback_ingress")
     ):
         section.pop("feedback_ingress", None)
+    if isinstance(section, dict) and _disabled_feedback_plasticity_payload(
+        section.get("feedback_plasticity")
+    ):
+        section.pop("feedback_plasticity", None)
     if isinstance(section, dict):
         reception_section = section.get("interaction_event_reception")
         if (

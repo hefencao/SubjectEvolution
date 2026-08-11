@@ -8,6 +8,7 @@ import numpy as np
 from .config import SUBJECT_VM_RECALL_STRUCTURE_EVOLUTION_SCHEMA, subject_vm_feedback_event_width
 from .storage import ACTIVATION_PHASE_MASK, SUPPORTED_OPERATOR_IDS, SubjectVMStorage
 from .feedback_ingress import SubjectVMFeedbackIngressAccounting
+from .feedback_plasticity import SubjectVMFeedbackPlasticityAccounting
 from .topology_evolution import SubjectVMTopologyEvolutionAccounting
 from .signal_projection import SubjectVMSignalProjectionAccounting
 from .target_projection import SubjectVMSignalTargetProjectionAccounting
@@ -487,6 +488,62 @@ def _mutate_feedback_ingress_row(
     if changed:
         accounting.mutated_births += 1
 
+def _mutate_feedback_plasticity_row(
+    storage: SubjectVMStorage,
+    *,
+    parent_row: int,
+    child_row: int,
+    child_entity_id: int,
+    child_subject_id: int,
+    accounting: SubjectVMFeedbackPlasticityAccounting,
+) -> None:
+    """Mutate only generic local-eligibility participation at birth."""
+    cfg = storage.cfg.feedback_plasticity.evolution
+    accounting.inherited_births += 1
+    if not cfg.enabled:
+        return
+    seed = _identity_seed(
+        parent_entity_id=int(storage.owner_entity_id[parent_row]),
+        child_entity_id=int(child_entity_id),
+        child_subject_id=int(child_subject_id),
+    )
+    if _draw(seed, 100) >= float(cfg.mutation_probability):
+        return
+    changed = False
+    expressed_nodes = np.flatnonzero(storage.node_expressed[child_row])
+    if expressed_nodes.size and _draw(seed, 101) < float(cfg.node_eligibility_probability):
+        node = int(expressed_nodes[int(_draw(seed, 102) * expressed_nodes.size) % expressed_nodes.size])
+        active = bool(storage.node_plasticity_flags[child_row, node] & np.uint8(1))
+        if active and _draw(seed, 103) < float(cfg.disable_probability):
+            storage.node_plasticity_flags[child_row, node] &= np.uint8(~1 & 0xFF)
+            storage.node_eligibility_gate[child_row, node] = np.float32(0.0)
+            accounting.disabled_carriers += 1
+        else:
+            storage.node_plasticity_flags[child_row, node] |= np.uint8(1)
+            storage.node_eligibility_gate[child_row, node] = np.float32(
+                _nonzero_gate(cfg, seed, 104, float(storage.node_eligibility_gate[child_row, node]))
+            )
+        accounting.node_eligibility_mutations += 1
+        changed = True
+    expressed_edges = np.flatnonzero(storage.edge_expressed[child_row])
+    if expressed_edges.size and _draw(seed, 106) < float(cfg.edge_eligibility_probability):
+        edge = int(expressed_edges[int(_draw(seed, 107) * expressed_edges.size) % expressed_edges.size])
+        active = bool(storage.plasticity_flags[child_row, edge] & np.uint8(1))
+        if active and _draw(seed, 108) < float(cfg.disable_probability):
+            storage.plasticity_flags[child_row, edge] &= np.uint8(~1 & 0xFF)
+            storage.edge_eligibility_gate[child_row, edge] = np.float32(0.0)
+            accounting.disabled_carriers += 1
+        else:
+            storage.plasticity_flags[child_row, edge] |= np.uint8(1)
+            storage.edge_eligibility_gate[child_row, edge] = np.float32(
+                _nonzero_gate(cfg, seed, 109, float(storage.edge_eligibility_gate[child_row, edge]))
+            )
+        accounting.edge_eligibility_mutations += 1
+        changed = True
+    if changed:
+        accounting.mutated_births += 1
+
+
 def _mutate_signal_projection_row(
     storage: SubjectVMStorage,
     *,
@@ -613,6 +670,7 @@ def inherit_birth_rows(
     accounting: SubjectVMThoughtEventRecallAccounting | None = None,
     topology_evolution_accounting: SubjectVMTopologyEvolutionAccounting | None = None,
     feedback_ingress_accounting: SubjectVMFeedbackIngressAccounting | None = None,
+    feedback_plasticity_accounting: SubjectVMFeedbackPlasticityAccounting | None = None,
     signal_projection_accounting: SubjectVMSignalProjectionAccounting | None = None,
     signal_target_projection_accounting: SubjectVMSignalTargetProjectionAccounting | None = None,
 ) -> None:
@@ -668,6 +726,17 @@ def inherit_birth_rows(
                 child_entity_id=int(entity_id),
                 child_subject_id=int(subject_id),
                 accounting=feedback_ingress_accounting,
+            )
+    if storage.cfg.feedback_plasticity.enabled:
+        if feedback_plasticity_accounting is None:
+            raise ValueError("Subject VM feedback plasticity inheritance requires accounting")
+        for parent, child, entity_id, subject_id in zip(
+            parents.tolist(), children.tolist(), child_entities.tolist(), child_subjects.tolist(), strict=True,
+        ):
+            _mutate_feedback_plasticity_row(
+                storage, parent_row=int(parent), child_row=int(child),
+                child_entity_id=int(entity_id), child_subject_id=int(subject_id),
+                accounting=feedback_plasticity_accounting,
             )
     if storage.cfg.signal_projection.enabled:
         if signal_projection_accounting is None:

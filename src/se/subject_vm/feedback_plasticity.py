@@ -1,0 +1,245 @@
+"""Selector-free endogenous feedback plasticity for Subject VM.
+
+This substrate deliberately does not select a historical event or a single
+parameter target.  A feedback-bearing ordinary graph activation yields one
+role-neutral modulation scalar from the graph's expressed state; the scalar is
+then applied in parallel to every still-live *prior* local eligibility carrier.
+
+The feedback carrier itself is never interpreted as reward, value, utility or
+polarity.  Its sign can affect learning only through ordinary graph routing and
+state.  Updates happen after the current action potentials have been produced,
+so they can influence only later behavior.
+"""
+from __future__ import annotations
+
+from dataclasses import dataclass
+
+import numpy as np
+
+from .storage import LOCAL_ELIGIBILITY_FLAG, SubjectVMStorage
+
+
+@dataclass(frozen=True)
+class SubjectVMFeedbackPlasticityBatch:
+    tick: int
+    rows: np.ndarray
+    feedback_routed: np.ndarray
+    modulation: np.ndarray
+    updated_nodes: np.ndarray
+    updated_edges: np.ndarray
+    applied_l1_delta: np.ndarray
+    cost_units: np.ndarray
+    energy_cost: np.ndarray
+
+    @property
+    def total_updated_targets(self) -> int:
+        return int(np.sum(self.updated_nodes, dtype=np.int64) + np.sum(self.updated_edges, dtype=np.int64))
+
+    @property
+    def total_cost_units(self) -> int:
+        return int(np.sum(self.cost_units, dtype=np.int64))
+
+
+@dataclass
+class SubjectVMFeedbackPlasticityAccounting:
+    inherited_births: int = 0
+    mutated_births: int = 0
+    node_eligibility_mutations: int = 0
+    edge_eligibility_mutations: int = 0
+    disabled_carriers: int = 0
+    activation_rows: int = 0
+    routed_feedback_rows: int = 0
+    modulated_rows: int = 0
+    updated_nodes: int = 0
+    updated_edges: int = 0
+    total_applied_l1_delta: float = 0.0
+    counted_cost_units: int = 0
+
+    def record(self, batch: SubjectVMFeedbackPlasticityBatch) -> None:
+        self.activation_rows += int(batch.rows.size)
+        self.routed_feedback_rows += int(np.count_nonzero(batch.feedback_routed))
+        self.modulated_rows += int(np.count_nonzero(batch.modulation))
+        self.updated_nodes += int(np.sum(batch.updated_nodes, dtype=np.int64))
+        self.updated_edges += int(np.sum(batch.updated_edges, dtype=np.int64))
+        self.total_applied_l1_delta += float(np.sum(batch.applied_l1_delta, dtype=np.float64))
+        self.counted_cost_units += int(np.sum(batch.cost_units, dtype=np.int64))
+
+
+def _feedback_is_routed(
+    storage: SubjectVMStorage,
+    *,
+    row: int,
+    feedback_row: np.ndarray,
+) -> bool:
+    nodes = np.flatnonzero(
+        storage.node_expressed[row] & (storage.node_feedback_port[row] >= 0)
+    )
+    for node in nodes.tolist():
+        port = int(storage.node_feedback_port[row, node])
+        if float(feedback_row[port]) * float(storage.node_feedback_gate[row, node]) != 0.0:
+            return True
+    return False
+
+
+def apply_distributed_feedback_plasticity(
+    storage: SubjectVMStorage,
+    *,
+    rows: np.ndarray,
+    feedback_values: np.ndarray,
+    prior_node_eligibility: np.ndarray,
+    prior_edge_eligibility: np.ndarray,
+    tick: int,
+) -> SubjectVMFeedbackPlasticityBatch:
+    """Apply graph-generated modulation to all prior local eligibility carriers.
+
+    No threshold, winner, event identity or target identity is consulted.  The
+    only sparsity comes from the graph's own inherited local-eligibility flags,
+    expired/zero carriers, absent feedback routing, and numerical parameter
+    bounds.  A global L1 envelope, when active, scales all surviving candidates
+    proportionally instead of choosing among them.
+    """
+    cfg = storage.cfg.feedback_plasticity
+    if not cfg.enabled:
+        raise ValueError("subject_vm feedback plasticity is disabled")
+
+    normalized = storage._rows(rows)
+    feedback = np.asarray(feedback_values, dtype=np.float32)
+    node_prior = np.asarray(prior_node_eligibility, dtype=np.float32)
+    edge_prior = np.asarray(prior_edge_eligibility, dtype=np.float32)
+    if feedback.ndim != 2 or feedback.shape[0] != normalized.size:
+        raise ValueError("feedback plasticity feedback batch must align with rows")
+    if node_prior.shape != (normalized.size, storage.node_capacity):
+        raise ValueError("feedback plasticity prior node eligibility shape mismatch")
+    if edge_prior.shape != (normalized.size, storage.edge_capacity):
+        raise ValueError("feedback plasticity prior edge eligibility shape mismatch")
+    if np.any(~np.isfinite(feedback)) or np.any(~np.isfinite(node_prior)) or np.any(~np.isfinite(edge_prior)):
+        raise ValueError("feedback plasticity inputs must be finite")
+
+    nrows = normalized.size
+    routed = np.zeros(nrows, dtype=bool)
+    modulation = np.zeros(nrows, dtype=np.float32)
+    updated_nodes = np.zeros(nrows, dtype=np.uint32)
+    updated_edges = np.zeros(nrows, dtype=np.uint32)
+    applied_l1 = np.zeros(nrows, dtype=np.float32)
+    cost_units = np.zeros(nrows, dtype=np.int64)
+    energy_cost = np.zeros(nrows, dtype=np.float64)
+
+    for batch_index, row in enumerate(normalized.tolist()):
+        if not _feedback_is_routed(storage, row=row, feedback_row=feedback[batch_index]):
+            continue
+        routed[batch_index] = True
+        expressed_nodes = storage.node_expressed[row]
+        if not np.any(expressed_nodes):
+            continue
+
+        graph_state = storage.node_state[row, expressed_nodes, 0].astype(np.float64)
+        mod = float(np.mean(graph_state, dtype=np.float64))
+        mod = float(np.clip(mod, -float(cfg.modulation_clip), float(cfg.modulation_clip)))
+        if not np.isfinite(mod):
+            raise ValueError("feedback plasticity endogenous modulation must be finite")
+        modulation[batch_index] = np.float32(mod)
+        if mod == 0.0:
+            continue
+
+        node_mask = (
+            expressed_nodes
+            & ((storage.node_plasticity_flags[row] & LOCAL_ELIGIBILITY_FLAG) != 0)
+            & (node_prior[batch_index] != 0.0)
+        )
+        edge_mask = (
+            storage.edge_expressed[row]
+            & ((storage.plasticity_flags[row] & LOCAL_ELIGIBILITY_FLAG) != 0)
+            & (edge_prior[batch_index] != 0.0)
+        )
+        node_indices = np.flatnonzero(node_mask)
+        edge_indices = np.flatnonzero(edge_mask)
+        if node_indices.size == 0 and edge_indices.size == 0:
+            continue
+
+        node_delta = (
+            node_prior[batch_index, node_indices].astype(np.float64)
+            * mod
+            * float(cfg.step_scale)
+        )
+        edge_delta = (
+            edge_prior[batch_index, edge_indices].astype(np.float64)
+            * mod
+            * float(cfg.step_scale)
+        )
+        if node_delta.size:
+            node_delta = np.clip(
+                node_delta,
+                -float(cfg.node_bias_delta_clip),
+                float(cfg.node_bias_delta_clip),
+            )
+        if edge_delta.size:
+            edge_delta = np.clip(
+                edge_delta,
+                -float(cfg.edge_forward_gate_delta_clip),
+                float(cfg.edge_forward_gate_delta_clip),
+            )
+
+        l1 = float(np.sum(np.abs(node_delta), dtype=np.float64) + np.sum(np.abs(edge_delta), dtype=np.float64))
+        scale = 1.0 if l1 == 0.0 or l1 <= float(cfg.max_l1_delta_per_tick) else float(cfg.max_l1_delta_per_tick) / l1
+        node_delta *= scale
+        edge_delta *= scale
+
+        node_applied = 0
+        edge_applied = 0
+        row_l1 = 0.0
+        for local_index, node in enumerate(node_indices.tolist()):
+            current = float(storage.node_bias[row, node])
+            next_value = float(np.clip(
+                current + float(node_delta[local_index]),
+                -float(cfg.node_bias_bound),
+                float(cfg.node_bias_bound),
+            ))
+            delta = next_value - current
+            if delta == 0.0:
+                continue
+            storage.node_bias[row, node] = np.float32(next_value)
+            node_applied += 1
+            row_l1 += abs(delta)
+        for local_index, edge in enumerate(edge_indices.tolist()):
+            current = float(storage.edge_forward_gate[row, edge])
+            next_value = float(np.clip(
+                current + float(edge_delta[local_index]),
+                -float(cfg.edge_forward_gate_bound),
+                float(cfg.edge_forward_gate_bound),
+            ))
+            delta = next_value - current
+            if delta == 0.0:
+                continue
+            storage.edge_forward_gate[row, edge] = np.float32(next_value)
+            edge_applied += 1
+            row_l1 += abs(delta)
+
+        updated_nodes[batch_index] = np.uint32(node_applied)
+        updated_edges[batch_index] = np.uint32(edge_applied)
+        applied_l1[batch_index] = np.float32(row_l1)
+        target_count = node_applied + edge_applied
+        if target_count and cfg.physical_cost.enabled:
+            units = int(cfg.physical_cost.update_base_cost_units) + target_count * int(
+                cfg.physical_cost.per_updated_target_cost_units
+            )
+            cost_units[batch_index] = np.int64(units)
+            energy_cost[batch_index] = float(units) * float(cfg.physical_cost.energy_per_cost_unit)
+
+    return SubjectVMFeedbackPlasticityBatch(
+        tick=int(tick),
+        rows=normalized.copy(),
+        feedback_routed=routed,
+        modulation=modulation,
+        updated_nodes=updated_nodes,
+        updated_edges=updated_edges,
+        applied_l1_delta=applied_l1,
+        cost_units=cost_units,
+        energy_cost=energy_cost,
+    )
+
+
+__all__ = [
+    "SubjectVMFeedbackPlasticityAccounting",
+    "SubjectVMFeedbackPlasticityBatch",
+    "apply_distributed_feedback_plasticity",
+]
