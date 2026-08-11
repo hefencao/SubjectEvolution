@@ -1,0 +1,32 @@
+{
+  "schema": "se-catalytic-attribution-a9-assessment-v1",
+  "stage": "CAT-A9",
+  "formal_result_sha256": "a495c4e8c0425c9ffa403ce9922213c050821cddb155c22c3ca991f274e51759",
+  "target_sha256": "e2afded64efe27c3cadb8f3ca7e4df9a898ae8112b9172822f0b3c276bff7f36",
+  "qualified": true,
+  "qualified_sources": 7,
+  "required_sources": 7,
+  "gate_counts": {
+    "automatic_signed_batch_matches_next_tick_reception": 8,
+    "transfer_and_deposit_preserve_opposite_realized_direction": 8,
+    "contained_and_no_source_zero_displacement_ambiguity_preserved": 8,
+    "ordinary_signed_reception_binds_exact_historical_effect": 8,
+    "pending_signed_reception_clone_checkpoint_exact": 8,
+    "legacy_and_signed_reception_are_world_behavior_neutral": 7,
+    "signed_ingress_remains_low_semantic_and_has_no_credit_graph_consumer": 8,
+    "legacy_reception_config_identity_remains_distinct_only_when_signed_is_explicit": 8
+  },
+  "source_independence_fingerprints_unique": true,
+  "physical_world_neutrality_sources": 8,
+  "neutrality_probe_zero_displacement_sources": [
+    2
+  ],
+  "interpretation": "CAT-A9 qualifies ordinary Simulation automatic A8-signed materialize/enqueue, A6 next-tick bounded reception and checkpoint ownership, plus compatibility with A7 historical binding. The only per-source gate miss was source 2 in the compound neutrality probe: physical_state_equal and legacy A5 batch equality were true, but that single probe realized zero displacement so both legacy/signed carriers were [1,0] and the probe-specific >0/<0 subcondition was not exercised. The independently frozen transfer/deposit direction gate still passed in that source. No target or result correction is applied.",
+  "execution_equivalence": "Formal --max-workers 8 completed in 8.59 s. A separate --max-workers 4 rerun completed in 7.09 s and produced an identical scientific payload after removing execution metadata; canonical scientific SHA-256 was 3b5a6592ab5b98fb9f0f406d622782397f98116a493362399fe209061c06aae4 for both.",
+  "ordinary_runtime_signed_stream_integration_qualified": true,
+  "credit_sign_or_magnitude_qualified": false,
+  "subject_graph_ingress_qualified": false,
+  "modulation_or_live_write_authorized": false,
+  "route_decision": "ADVANCE-TO-VALUE-FREE-CREDIT-EVIDENCE-CUT",
+  "next": "CAT-A10 must ask what value-free evidence, if any, can be formed from an A7-bound A9 physical consequence without hard-coding material direction as good/bad. It must use causal cuts where the same signed delta can have different downstream relevance and must keep graph write/modulation disabled."
+}
