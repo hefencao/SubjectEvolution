@@ -347,6 +347,13 @@ def _episode(
     if sim.subject_vm.cfg.thought_event_recall_enabled:
         sim.subject_vm.storage.node_recall_gate[responder, 8] = np.float32(1.0)
     _setup_contact(sim, requester=requester, carrier=responder, object_index=0)
+    # The manifestation tick is an ordinary single-actor OA1 opportunity.
+    # Other entities remain in the same world but are moved outside this
+    # object's local action geometry until the delayed OI1 tick below.
+    for row in range(sim.entities.alive.size):
+        if row != responder:
+            sim.entities.x[row] = np.float32(5.0 + row)
+            sim.entities.y[row] = np.float32(5.0 + row)
     store = sim.environment.object_store
     object_id = int(store.object_id[0])
     sim.environment.object_custody_system.stage_release(store, object_id=object_id)

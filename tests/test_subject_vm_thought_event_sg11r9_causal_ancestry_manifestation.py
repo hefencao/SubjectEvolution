@@ -77,3 +77,20 @@ def test_sg11r9_frozen_tick_offset_is_the_absolute_world_tick_origin(tmp_path):
     assert row["effect_tick"] == DEVELOPMENT_TICK_OFFSETS[0] + 5
     assert row["interaction_tick"] == DEVELOPMENT_TICK_OFFSETS[0] + 6
     assert row["reception_tick"] == DEVELOPMENT_TICK_OFFSETS[0] + 7
+
+
+def test_sg11r9_absolute_tick_manifestation_effect_is_single_actor_ordinary_oa1(tmp_path):
+    from se.experiments.subject_vm_thought_event_sg11r9_causal_ancestry_manifestation import _episode
+    row = _episode(
+        seed=SEEDS[0],
+        tick_offset=TICK_OFFSETS[0],
+        source_index=0,
+        hidden_delay=4,
+        cue=1.0,
+        arm="intact-chain",
+        runtime_dir=tmp_path / "formal-like-effect",
+        p=Parameters(),
+    )
+    assert row["final_action_name"] == "REST"
+    assert row["final_action_event_id"] == row["oa1_source_action_event_id"]
+    assert row["a7_selected_candidate_event_id"] == row["final_action_event_id"]
