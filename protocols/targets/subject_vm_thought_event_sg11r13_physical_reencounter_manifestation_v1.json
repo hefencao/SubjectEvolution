@@ -1,0 +1,441 @@
+{
+  "schema": "se-subject-vm-thought-event-sg11r13-physical-reencounter-manifestation-target-v1",
+  "stage": "SG-11R13",
+  "status": "PREREGISTERED",
+  "parent_main_sha": "cca1399f35e096c8208ef446dcee2e769863026b",
+  "scientific_question": "When delayed objective consequence selects an early versus late real ThoughtEvent through the qualified R10/R11 chain, does the selected locus write cause a later ordinary canonical Action to produce an objective custody-state difference in the matching physical re-encounter: FREE custody for the early locus and ATTACHED_EXPOSED custody with a nearby competitor for the late locus?",
+  "sources": [
+    {
+      "source_index": 0,
+      "seed": 1157547659,
+      "tick_offset": 42671891
+    },
+    {
+      "source_index": 1,
+      "seed": 715462407,
+      "tick_offset": 46190525
+    },
+    {
+      "source_index": 2,
+      "seed": 1944889792,
+      "tick_offset": 49735265
+    },
+    {
+      "source_index": 3,
+      "seed": 1590709880,
+      "tick_offset": 49669738
+    },
+    {
+      "source_index": 4,
+      "seed": 576440520,
+      "tick_offset": 49915948
+    },
+    {
+      "source_index": 5,
+      "seed": 506350820,
+      "tick_offset": 49078683
+    },
+    {
+      "source_index": 6,
+      "seed": 834587048,
+      "tick_offset": 45864457
+    },
+    {
+      "source_index": 7,
+      "seed": 1670935303,
+      "tick_offset": 48537897
+    }
+  ],
+  "development_exclusions": {
+    "seeds": [
+      34345,
+      34346,
+      34347,
+      34348,
+      34349,
+      34350,
+      34351,
+      34352,
+      34353,
+      34354
+    ],
+    "tick_offsets": [
+      41343450,
+      41343460,
+      41343470,
+      41343480,
+      41343490,
+      41343500,
+      41343510,
+      41343520,
+      41343530,
+      41343540
+    ]
+  },
+  "development_disclosure": {
+    "development_source_count": 10,
+    "qualified_sources": 10,
+    "source_gate_vectors": [
+      {
+        "a7_selects_exact_real_thought_event_locus": true,
+        "physical_reencounter_context_is_exactly_paired_across_write_controls": true,
+        "post_write_probe_uses_exact_paired_policy_random_key": true,
+        "ordinary_sampled_action_is_the_only_probe_custody_transition_authority": true,
+        "every_committed_selected_locus_write_changes_later_ordinary_policy_logits_as_graph_mechanics_predict": true,
+        "every_sampled_action_divergence_manifests_as_objective_custody_divergence": true,
+        "plasticity_disabled_preserves_selected_preparation_without_graph_mutation": true,
+        "rollback_before_probe_restores_no_write_policy_and_physical_behavior": true,
+        "selected_provenance_cut_blocks_policy_and_physical_effect_without_unselected_fallback": true,
+        "physical_manifestation_has_no_synthetic_actuator_or_value_input": true
+      },
+      {
+        "a7_selects_exact_real_thought_event_locus": true,
+        "physical_reencounter_context_is_exactly_paired_across_write_controls": true,
+        "post_write_probe_uses_exact_paired_policy_random_key": true,
+        "ordinary_sampled_action_is_the_only_probe_custody_transition_authority": true,
+        "every_committed_selected_locus_write_changes_later_ordinary_policy_logits_as_graph_mechanics_predict": true,
+        "every_sampled_action_divergence_manifests_as_objective_custody_divergence": true,
+        "plasticity_disabled_preserves_selected_preparation_without_graph_mutation": true,
+        "rollback_before_probe_restores_no_write_policy_and_physical_behavior": true,
+        "selected_provenance_cut_blocks_policy_and_physical_effect_without_unselected_fallback": true,
+        "physical_manifestation_has_no_synthetic_actuator_or_value_input": true
+      },
+      {
+        "a7_selects_exact_real_thought_event_locus": true,
+        "physical_reencounter_context_is_exactly_paired_across_write_controls": true,
+        "post_write_probe_uses_exact_paired_policy_random_key": true,
+        "ordinary_sampled_action_is_the_only_probe_custody_transition_authority": true,
+        "every_committed_selected_locus_write_changes_later_ordinary_policy_logits_as_graph_mechanics_predict": true,
+        "every_sampled_action_divergence_manifests_as_objective_custody_divergence": true,
+        "plasticity_disabled_preserves_selected_preparation_without_graph_mutation": true,
+        "rollback_before_probe_restores_no_write_policy_and_physical_behavior": true,
+        "selected_provenance_cut_blocks_policy_and_physical_effect_without_unselected_fallback": true,
+        "physical_manifestation_has_no_synthetic_actuator_or_value_input": true
+      },
+      {
+        "a7_selects_exact_real_thought_event_locus": true,
+        "physical_reencounter_context_is_exactly_paired_across_write_controls": true,
+        "post_write_probe_uses_exact_paired_policy_random_key": true,
+        "ordinary_sampled_action_is_the_only_probe_custody_transition_authority": true,
+        "every_committed_selected_locus_write_changes_later_ordinary_policy_logits_as_graph_mechanics_predict": true,
+        "every_sampled_action_divergence_manifests_as_objective_custody_divergence": true,
+        "plasticity_disabled_preserves_selected_preparation_without_graph_mutation": true,
+        "rollback_before_probe_restores_no_write_policy_and_physical_behavior": true,
+        "selected_provenance_cut_blocks_policy_and_physical_effect_without_unselected_fallback": true,
+        "physical_manifestation_has_no_synthetic_actuator_or_value_input": true
+      },
+      {
+        "a7_selects_exact_real_thought_event_locus": true,
+        "physical_reencounter_context_is_exactly_paired_across_write_controls": true,
+        "post_write_probe_uses_exact_paired_policy_random_key": true,
+        "ordinary_sampled_action_is_the_only_probe_custody_transition_authority": true,
+        "every_committed_selected_locus_write_changes_later_ordinary_policy_logits_as_graph_mechanics_predict": true,
+        "every_sampled_action_divergence_manifests_as_objective_custody_divergence": true,
+        "plasticity_disabled_preserves_selected_preparation_without_graph_mutation": true,
+        "rollback_before_probe_restores_no_write_policy_and_physical_behavior": true,
+        "selected_provenance_cut_blocks_policy_and_physical_effect_without_unselected_fallback": true,
+        "physical_manifestation_has_no_synthetic_actuator_or_value_input": true
+      },
+      {
+        "a7_selects_exact_real_thought_event_locus": true,
+        "physical_reencounter_context_is_exactly_paired_across_write_controls": true,
+        "post_write_probe_uses_exact_paired_policy_random_key": true,
+        "ordinary_sampled_action_is_the_only_probe_custody_transition_authority": true,
+        "every_committed_selected_locus_write_changes_later_ordinary_policy_logits_as_graph_mechanics_predict": true,
+        "every_sampled_action_divergence_manifests_as_objective_custody_divergence": true,
+        "plasticity_disabled_preserves_selected_preparation_without_graph_mutation": true,
+        "rollback_before_probe_restores_no_write_policy_and_physical_behavior": true,
+        "selected_provenance_cut_blocks_policy_and_physical_effect_without_unselected_fallback": true,
+        "physical_manifestation_has_no_synthetic_actuator_or_value_input": true
+      },
+      {
+        "a7_selects_exact_real_thought_event_locus": true,
+        "physical_reencounter_context_is_exactly_paired_across_write_controls": true,
+        "post_write_probe_uses_exact_paired_policy_random_key": true,
+        "ordinary_sampled_action_is_the_only_probe_custody_transition_authority": true,
+        "every_committed_selected_locus_write_changes_later_ordinary_policy_logits_as_graph_mechanics_predict": true,
+        "every_sampled_action_divergence_manifests_as_objective_custody_divergence": true,
+        "plasticity_disabled_preserves_selected_preparation_without_graph_mutation": true,
+        "rollback_before_probe_restores_no_write_policy_and_physical_behavior": true,
+        "selected_provenance_cut_blocks_policy_and_physical_effect_without_unselected_fallback": true,
+        "physical_manifestation_has_no_synthetic_actuator_or_value_input": true
+      },
+      {
+        "a7_selects_exact_real_thought_event_locus": true,
+        "physical_reencounter_context_is_exactly_paired_across_write_controls": true,
+        "post_write_probe_uses_exact_paired_policy_random_key": true,
+        "ordinary_sampled_action_is_the_only_probe_custody_transition_authority": true,
+        "every_committed_selected_locus_write_changes_later_ordinary_policy_logits_as_graph_mechanics_predict": true,
+        "every_sampled_action_divergence_manifests_as_objective_custody_divergence": true,
+        "plasticity_disabled_preserves_selected_preparation_without_graph_mutation": true,
+        "rollback_before_probe_restores_no_write_policy_and_physical_behavior": true,
+        "selected_provenance_cut_blocks_policy_and_physical_effect_without_unselected_fallback": true,
+        "physical_manifestation_has_no_synthetic_actuator_or_value_input": true
+      },
+      {
+        "a7_selects_exact_real_thought_event_locus": true,
+        "physical_reencounter_context_is_exactly_paired_across_write_controls": true,
+        "post_write_probe_uses_exact_paired_policy_random_key": true,
+        "ordinary_sampled_action_is_the_only_probe_custody_transition_authority": true,
+        "every_committed_selected_locus_write_changes_later_ordinary_policy_logits_as_graph_mechanics_predict": true,
+        "every_sampled_action_divergence_manifests_as_objective_custody_divergence": true,
+        "plasticity_disabled_preserves_selected_preparation_without_graph_mutation": true,
+        "rollback_before_probe_restores_no_write_policy_and_physical_behavior": true,
+        "selected_provenance_cut_blocks_policy_and_physical_effect_without_unselected_fallback": true,
+        "physical_manifestation_has_no_synthetic_actuator_or_value_input": true
+      },
+      {
+        "a7_selects_exact_real_thought_event_locus": true,
+        "physical_reencounter_context_is_exactly_paired_across_write_controls": true,
+        "post_write_probe_uses_exact_paired_policy_random_key": true,
+        "ordinary_sampled_action_is_the_only_probe_custody_transition_authority": true,
+        "every_committed_selected_locus_write_changes_later_ordinary_policy_logits_as_graph_mechanics_predict": true,
+        "every_sampled_action_divergence_manifests_as_objective_custody_divergence": true,
+        "plasticity_disabled_preserves_selected_preparation_without_graph_mutation": true,
+        "rollback_before_probe_restores_no_write_policy_and_physical_behavior": true,
+        "selected_provenance_cut_blocks_policy_and_physical_effect_without_unselected_fallback": true,
+        "physical_manifestation_has_no_synthetic_actuator_or_value_input": true
+      }
+    ],
+    "manifestation_counts": [
+      {
+        "committed_pairs": 2,
+        "logit_manifest_pairs": 2,
+        "sampled_action_divergence_pairs": 0,
+        "physical_custody_divergence_pairs": 0,
+        "world_physical_custody_divergence_pairs": {
+          "exposure-causal": 0,
+          "defense-causal": 0
+        },
+        "paired_preparation_pairs": 2,
+        "plasticity_disabled_pairs": 2,
+        "rollback_restoration_pairs": 2,
+        "provenance_cut_pairs": 4
+      },
+      {
+        "committed_pairs": 2,
+        "logit_manifest_pairs": 2,
+        "sampled_action_divergence_pairs": 1,
+        "physical_custody_divergence_pairs": 1,
+        "world_physical_custody_divergence_pairs": {
+          "exposure-causal": 1,
+          "defense-causal": 0
+        },
+        "paired_preparation_pairs": 2,
+        "plasticity_disabled_pairs": 2,
+        "rollback_restoration_pairs": 2,
+        "provenance_cut_pairs": 4
+      },
+      {
+        "committed_pairs": 3,
+        "logit_manifest_pairs": 3,
+        "sampled_action_divergence_pairs": 1,
+        "physical_custody_divergence_pairs": 1,
+        "world_physical_custody_divergence_pairs": {
+          "exposure-causal": 1,
+          "defense-causal": 0
+        },
+        "paired_preparation_pairs": 3,
+        "plasticity_disabled_pairs": 3,
+        "rollback_restoration_pairs": 3,
+        "provenance_cut_pairs": 4
+      },
+      {
+        "committed_pairs": 3,
+        "logit_manifest_pairs": 3,
+        "sampled_action_divergence_pairs": 0,
+        "physical_custody_divergence_pairs": 0,
+        "world_physical_custody_divergence_pairs": {
+          "exposure-causal": 0,
+          "defense-causal": 0
+        },
+        "paired_preparation_pairs": 3,
+        "plasticity_disabled_pairs": 3,
+        "rollback_restoration_pairs": 3,
+        "provenance_cut_pairs": 4
+      },
+      {
+        "committed_pairs": 4,
+        "logit_manifest_pairs": 4,
+        "sampled_action_divergence_pairs": 0,
+        "physical_custody_divergence_pairs": 0,
+        "world_physical_custody_divergence_pairs": {
+          "exposure-causal": 0,
+          "defense-causal": 0
+        },
+        "paired_preparation_pairs": 4,
+        "plasticity_disabled_pairs": 4,
+        "rollback_restoration_pairs": 4,
+        "provenance_cut_pairs": 4
+      },
+      {
+        "committed_pairs": 4,
+        "logit_manifest_pairs": 4,
+        "sampled_action_divergence_pairs": 2,
+        "physical_custody_divergence_pairs": 2,
+        "world_physical_custody_divergence_pairs": {
+          "exposure-causal": 1,
+          "defense-causal": 1
+        },
+        "paired_preparation_pairs": 4,
+        "plasticity_disabled_pairs": 4,
+        "rollback_restoration_pairs": 4,
+        "provenance_cut_pairs": 4
+      },
+      {
+        "committed_pairs": 4,
+        "logit_manifest_pairs": 4,
+        "sampled_action_divergence_pairs": 2,
+        "physical_custody_divergence_pairs": 2,
+        "world_physical_custody_divergence_pairs": {
+          "exposure-causal": 1,
+          "defense-causal": 1
+        },
+        "paired_preparation_pairs": 4,
+        "plasticity_disabled_pairs": 4,
+        "rollback_restoration_pairs": 4,
+        "provenance_cut_pairs": 4
+      },
+      {
+        "committed_pairs": 4,
+        "logit_manifest_pairs": 4,
+        "sampled_action_divergence_pairs": 2,
+        "physical_custody_divergence_pairs": 2,
+        "world_physical_custody_divergence_pairs": {
+          "exposure-causal": 1,
+          "defense-causal": 1
+        },
+        "paired_preparation_pairs": 4,
+        "plasticity_disabled_pairs": 4,
+        "rollback_restoration_pairs": 4,
+        "provenance_cut_pairs": 4
+      },
+      {
+        "committed_pairs": 4,
+        "logit_manifest_pairs": 4,
+        "sampled_action_divergence_pairs": 0,
+        "physical_custody_divergence_pairs": 0,
+        "world_physical_custody_divergence_pairs": {
+          "exposure-causal": 0,
+          "defense-causal": 0
+        },
+        "paired_preparation_pairs": 4,
+        "plasticity_disabled_pairs": 4,
+        "rollback_restoration_pairs": 4,
+        "provenance_cut_pairs": 4
+      },
+      {
+        "committed_pairs": 2,
+        "logit_manifest_pairs": 2,
+        "sampled_action_divergence_pairs": 0,
+        "physical_custody_divergence_pairs": 0,
+        "world_physical_custody_divergence_pairs": {
+          "exposure-causal": 0,
+          "defense-causal": 0
+        },
+        "paired_preparation_pairs": 2,
+        "plasticity_disabled_pairs": 2,
+        "rollback_restoration_pairs": 2,
+        "provenance_cut_pairs": 4
+      }
+    ],
+    "development_physical_manifestation": {
+      "paired_custody_divergence_pairs": 8,
+      "independent_sources_with_custody_divergence": 5,
+      "exposure_causal_divergence_pairs": 5,
+      "defense_causal_divergence_pairs": 3
+    },
+    "design_revision_before_formal_preregistration": "R12 already separated deterministic write->policy causality from single-draw Action luck. R13 retained that rule and added only a matched physical re-encounter plus ordinary SUBJ-OA1 outcome audit. Ten disjoint development sources were run before formal preregistration; all deterministic source gates passed and stochastic custody divergence was observed in both worlds. No formal source was executed and no mechanism parameter was changed.",
+    "mechanism_parameter_changes_after_initial_development": false,
+    "formal_sources_executed_before_preregistration": false,
+    "parameter_search_after_final_mechanism": false
+  },
+  "worlds": [
+    "exposure-causal",
+    "defense-causal"
+  ],
+  "arms": [
+    "intact-write",
+    "plasticity-disabled",
+    "selected-provenance-cut",
+    "rollback-before-probe"
+  ],
+  "paired_root_cues": [
+    -1.0,
+    1.0
+  ],
+  "parameters": {
+    "required_sources": 7,
+    "pre_early_hidden_ticks": 3,
+    "thought_retention_ticks": 10,
+    "thought_capacity_per_subject": 16,
+    "max_parent_count": 4,
+    "reception_capacity_per_subject": 4,
+    "reception_retention_ticks": 2,
+    "effect_history_capacity_per_subject": 8,
+    "effect_history_max_age_ticks": 4,
+    "output_gate": 10.0,
+    "temperature": 0.5,
+    "transfer_amount_logit_bias": -4.0,
+    "material_amount": 1.0,
+    "ancestry_max_depth": 16,
+    "association_min_delay_ticks": 3,
+    "association_max_delay_ticks": 6,
+    "update_step_scale": 0.1,
+    "rollback_after_ticks": 2
+  },
+  "source_independence": {
+    "ordinary_contested_access_fingerprint_required_unique": 8,
+    "physical_reencounter_policy_draw_fingerprint_required_unique": 8
+  },
+  "frozen_probe_contract": {
+    "upstream_chain": "reuse R10/R11 thought->ordinary Action->world effect->delayed consequence->A7-selected real ThoughtEvent->that event's committed graph provenance->guarded write",
+    "recall_cut": "disable current ThoughtEvent recall only for the one later physical probe tick in every arm",
+    "early_reencounter": "stage the target object FREE at responder contact and keep other entities outside contact; after sampling, only ordinary SUBJ-OA1 may establish exposed or contained custody",
+    "late_reencounter": "stage the target object ATTACHED_EXPOSED to the responder with one competitor at the same local position; competitor OI1 intent remains NONE during the probe; after sampling, only ordinary SUBJ-OA1 may retain exposed custody or change it to contained",
+    "policy_owner": "ordinary ParametricPolicy plus Subject Graph residual and counter-based POLICY_ACTION sampler",
+    "custody_owner": "ordinary SUBJ-OA1 canonical-Action-local-custody-transition-v1; no post-sample study transition",
+    "intact_write": "keep selected-locus write live through the physical probe, then exact rollback",
+    "plasticity_disabled": "same selected-event preparation but no graph mutation",
+    "selected_provenance_cut": "cut selected locus provenance at the predeclared early/late stage; no fallback to unselected locus",
+    "rollback_before_probe": "commit the same selected-locus write then invoke existing exact rollback before staging the matched re-encounter",
+    "contained_or_exposed_has_value_semantics": false,
+    "write_direction_has_value_semantics": false,
+    "synthetic_target_to_behavior_actuator": false
+  },
+  "gates": [
+    "a7_selects_exact_real_thought_event_locus",
+    "physical_reencounter_context_is_exactly_paired_across_write_controls",
+    "post_write_probe_uses_exact_paired_policy_random_key",
+    "ordinary_sampled_action_is_the_only_probe_custody_transition_authority",
+    "every_committed_selected_locus_write_changes_later_ordinary_policy_logits_as_graph_mechanics_predict",
+    "every_sampled_action_divergence_manifests_as_objective_custody_divergence",
+    "plasticity_disabled_preserves_selected_preparation_without_graph_mutation",
+    "rollback_before_probe_restores_no_write_policy_and_physical_behavior",
+    "selected_provenance_cut_blocks_policy_and_physical_effect_without_unselected_fallback",
+    "physical_manifestation_has_no_synthetic_actuator_or_value_input"
+  ],
+  "formal_panel_physical_manifestation_gate": {
+    "minimum_paired_custody_divergence_pairs": 2,
+    "minimum_independent_sources_with_custody_divergence": 2,
+    "minimum_exposure_causal_divergence_pairs": 1,
+    "minimum_defense_causal_divergence_pairs": 1,
+    "rationale": "The canonical Action is stochastic. Source qualification therefore uses exact causal distribution/ownership controls; the frozen independent panel must nevertheless visibly cross the physical custody boundary in both attribution loci/contexts rather than stopping at logits."
+  },
+  "interpretation_boundary": {
+    "qualified_claim": "an early-versus-late attribution-selected real ThoughtEvent write can propagate through the ordinary policy and ordinary custody actuator into later objective custody behavior; when the same paired Action draw crosses because of the write, the early FREE re-encounter can differ between exposed and contained acquisition and the late ATTACHED_EXPOSED re-encounter can differ between remaining exposed and becoming contained",
+    "observer_examples_only": {
+      "early_FREE_to_ATTACHED_CONTAINED": "可观察为提前收纳/放入口袋式行为",
+      "late_ATTACHED_EXPOSED_to_ATTACHED_CONTAINED": "可观察为暴露携带状态下转入保护式行为"
+    },
+    "not_qualified": [
+      "contained is intrinsically good or exposed is intrinsically bad",
+      "reward/value semantics or behavioral improvement",
+      "the subject has a human concept of pocket, protection, attack or ownership",
+      "persistent causal knowledge or repeated reinforcement utility",
+      "multi-update learning accumulation",
+      "genetic inheritance of acquired content",
+      "catalytic or chronic selection"
+    ]
+  }
+}
