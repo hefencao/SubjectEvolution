@@ -216,4 +216,4 @@ FB-M1 已完成并冻结 negative。原正式 report `d8bcdddede…` 的 `valid_
 | ThoughtEvent、思维链与语言设计 | `docs/THOUGHT_EVENT_LANGUAGE_COGNITION.md` |
 | 当前科学问题 | `docs/SCIENTIFIC_ISSUES.md` |
 | 冻结结果 | `docs/results/THOUGHT_EVENT_RESULTS.md` |
-| 当前迭代记录 | `docs/迭代/v0.191_ThoughtEvent_T28有界剂量与暴露资格面板.md` |
+| 当前迭代记录 | `docs/迭代/v0.191_ThoughtEvent_T28有界剂量与暴露资格面板.md` | SG-11R11 当前实现边界已重新锁定到原思维链显化主线：A7/R10 只选择真实 causal ThoughtEvent event identity；新增 exact-event guarded-write bridge 不再依赖旧 SG-11B panel scorer，只允许该 event 已提交的普通 Subject Graph eligibility/target/proposal provenance 进入现有 update-safety、shadow transaction 与 live-write ledger。delayed consequence 的 signed content 不参与 write target、sign 或 magnitude；该 substrate 本身不资格化 causal learning 或行为强化。

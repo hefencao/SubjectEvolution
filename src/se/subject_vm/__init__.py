@@ -9,9 +9,12 @@ from .attribution_live_write import (
     SubjectVMHistoricalWriteCommit,
     SubjectVMHistoricalWritePreparation,
     SubjectVMHistoricalWriteTarget,
+    SubjectVMExactHistoricalWriteRequest,
     capture_historical_write_target,
     commit_selected_historical_write,
+    commit_exact_historical_write,
     prepare_selected_historical_write,
+    prepare_exact_historical_write,
 )
 from .attribution_trace_provenance import (
     ATTRIBUTION_TRACE_PROVENANCE_SCHEMA,

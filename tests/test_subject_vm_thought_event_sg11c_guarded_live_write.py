@@ -225,3 +225,82 @@ def test_sg11c_decision_identity_is_canonical() -> None:
         recorded = payload.pop("decision_sha256")
         encoded = json.dumps(payload, ensure_ascii=False, sort_keys=True, separators=(",", ":")).encode()
         assert hashlib.sha256(encoded).hexdigest() == recorded
+
+
+def test_exact_event_bridge_prepares_and_commits_without_sg11b_panel_selection() -> None:
+    from se.subject_vm.attribution_live_write import (
+        SubjectVMExactHistoricalWriteRequest,
+        commit_exact_historical_write,
+        prepare_exact_historical_write,
+    )
+    runtime = _runtime()
+    assert runtime.storage is not None and runtime.live_write_ledger is not None
+    target = _targets(runtime, (1001,))[1001]
+    request = SubjectVMExactHistoricalWriteRequest(event_id=1001, selected_locus="causal-thought-event")
+    before = np.float32(runtime.storage.node_bias[0, 0])
+    prep = prepare_exact_historical_write(
+        runtime.storage,
+        request=request,
+        target=target,
+        update_cfg=runtime.cfg.update_safety,
+        transaction_cfg=runtime.cfg.transaction,
+    )
+    assert prep.prepared and prep.representative_event_id == 1001
+    assert prep.selected_event_ids == (1001,)
+    assert prep.consensus_target == target
+    result = commit_exact_historical_write(
+        runtime.storage,
+        request=request,
+        preparation=prep,
+        live_write_ledger=runtime.live_write_ledger,
+        tick=100,
+    )
+    assert result.authorized and result.committed
+    assert runtime.storage.node_bias[0, 0] != before
+    assert result.live_write is not None
+    slot = result.live_write.ledger_slot
+    assert int(runtime.live_write_ledger.event_id[0, slot]) == 1001
+
+
+def test_exact_event_bridge_fails_closed_on_event_target_mismatch_and_plasticity_cut() -> None:
+    from se.subject_vm.attribution_live_write import (
+        PREPARATION_REASON_TARGET_LOOKUP_FAILED,
+        SubjectVMExactHistoricalWriteRequest,
+        commit_exact_historical_write,
+        prepare_exact_historical_write,
+    )
+    runtime = _runtime()
+    assert runtime.storage is not None and runtime.live_write_ledger is not None
+    target = _targets(runtime, (1001,))[1001]
+    bad_request = SubjectVMExactHistoricalWriteRequest(event_id=1003)
+    bad = prepare_exact_historical_write(
+        runtime.storage,
+        request=bad_request,
+        target=target,
+        update_cfg=runtime.cfg.update_safety,
+        transaction_cfg=runtime.cfg.transaction,
+    )
+    assert not bad.prepared and bad.reason == PREPARATION_REASON_TARGET_LOOKUP_FAILED
+
+    cut_request = SubjectVMExactHistoricalWriteRequest(event_id=1001, plasticity_enabled=False)
+    prep = prepare_exact_historical_write(
+        runtime.storage,
+        request=cut_request,
+        target=target,
+        update_cfg=runtime.cfg.update_safety,
+        transaction_cfg=runtime.cfg.transaction,
+    )
+    before = runtime.storage.node_bias.copy()
+    ledger_before = runtime.live_write_ledger.entry_valid.copy()
+    result = commit_exact_historical_write(
+        runtime.storage,
+        request=cut_request,
+        preparation=prep,
+        live_write_ledger=runtime.live_write_ledger,
+        tick=100,
+    )
+    assert prep.prepared
+    assert not result.authorized and not result.committed
+    assert result.reason == COMMIT_REASON_PLASTICITY_DISABLED
+    assert np.array_equal(runtime.storage.node_bias, before)
+    assert np.array_equal(runtime.live_write_ledger.entry_valid, ledger_before)

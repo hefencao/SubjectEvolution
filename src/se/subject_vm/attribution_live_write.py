@@ -297,10 +297,121 @@ def commit_selected_historical_write(
     )
 
 
+
+@dataclass(frozen=True)
+class SubjectVMExactHistoricalWriteRequest:
+    """One externally selected causal historical event, without panel scoring."""
+
+    event_id: int
+    selected_locus: str = "causal-thought-event"
+    plasticity_enabled: bool = True
+
+    def __post_init__(self) -> None:
+        if int(self.event_id) <= 0:
+            raise ValueError("exact historical write event identity must be positive")
+        if not str(self.selected_locus):
+            raise ValueError("exact historical write locus label must be non-empty")
+
+
+def prepare_exact_historical_write(
+    storage: SubjectVMStorage,
+    *,
+    request: SubjectVMExactHistoricalWriteRequest,
+    target: SubjectVMHistoricalWriteTarget,
+    update_cfg: SubjectVMUpdateSafetyConfig,
+    transaction_cfg: SubjectVMTransactionConfig,
+) -> SubjectVMHistoricalWritePreparation:
+    """Prepare one exact already-selected historical event target.
+
+    Selection authority is intentionally outside this function.  In SG-11R11
+    the event identity comes from A7/R10 causal binding and the target/proposal
+    comes from ordinary committed Subject VM trace provenance.  No consequence
+    value, scorer, or panel consensus participates in update sign/magnitude.
+    """
+    event_id = int(request.event_id)
+    if int(target.event_id) != event_id:
+        return SubjectVMHistoricalWritePreparation(
+            requested=True, prepared=False, reason=PREPARATION_REASON_TARGET_LOOKUP_FAILED,
+            selected_locus=str(request.selected_locus), selected_event_ids=(event_id,),
+            representative_event_id=0, consensus_target=None, binding=None, update=None, transaction=None,
+        )
+    binding = _binding_from_target(target)
+    update = propose_safe_parameter_deltas(
+        storage, row=int(target.row), binding=binding, cfg=update_cfg
+    )
+    common = dict(
+        selected_locus=str(request.selected_locus),
+        selected_event_ids=(event_id,),
+        representative_event_id=event_id,
+        consensus_target=target,
+        binding=binding,
+        update=update,
+    )
+    if not update.proposed_any:
+        return SubjectVMHistoricalWritePreparation(
+            True, False, PREPARATION_REASON_UPDATE_NOT_PROPOSED, transaction=None, **common
+        )
+    transaction = prepare_shadow_transaction(
+        storage, row=int(target.row), binding=binding, update=update, cfg=transaction_cfg
+    )
+    if not transaction.prepared or not transaction.rollback_verified:
+        return SubjectVMHistoricalWritePreparation(
+            True, False, PREPARATION_REASON_TRANSACTION_NOT_PREPARED, transaction=transaction, **common
+        )
+    return SubjectVMHistoricalWritePreparation(
+        True, True, PREPARATION_REASON_PREPARED, transaction=transaction, **common
+    )
+
+
+def commit_exact_historical_write(
+    storage: SubjectVMStorage,
+    *,
+    request: SubjectVMExactHistoricalWriteRequest,
+    preparation: SubjectVMHistoricalWritePreparation,
+    live_write_ledger: SubjectVMLiveWriteLedger,
+    tick: int,
+) -> SubjectVMHistoricalWriteCommit:
+    """Commit one exact historical write through the existing guarded ledger."""
+    event_id = int(request.event_id)
+    base = dict(
+        selected_locus=str(request.selected_locus),
+        selected_event_ids=(event_id,),
+        representative_event_id=event_id,
+        plasticity_enabled=bool(request.plasticity_enabled),
+    )
+    if (
+        not preparation.prepared
+        or preparation.consensus_target is None
+        or preparation.binding is None
+        or preparation.update is None
+        or preparation.transaction is None
+        or preparation.selected_event_ids != (event_id,)
+        or int(preparation.representative_event_id) != event_id
+    ):
+        return SubjectVMHistoricalWriteCommit(
+            requested=bool(preparation.requested), authorized=False, committed=False,
+            reason=COMMIT_REASON_PREPARATION_NOT_READY, live_write=None, **base
+        )
+    if not request.plasticity_enabled:
+        return SubjectVMHistoricalWriteCommit(
+            requested=True, authorized=False, committed=False,
+            reason=COMMIT_REASON_PLASTICITY_DISABLED, live_write=None, **base
+        )
+    result = live_write_ledger.commit(
+        storage, row=int(preparation.consensus_target.row), tick=int(tick),
+        event_id=event_id, binding=preparation.binding, update=preparation.update,
+        transaction=preparation.transaction,
+    )
+    return SubjectVMHistoricalWriteCommit(
+        requested=True, authorized=bool(result.authorized), committed=bool(result.committed),
+        reason=COMMIT_REASON_LEDGER_RESULT, live_write=result, **base
+    )
+
 def audit_payload() -> dict[str, object]:
     return {
         "schema": ATTRIBUTION_LIVE_WRITE_SCHEMA,
         "requires_sg11b_selected_panel": True,
+        "exact_event_bridge_available_without_panel_scorer": True,
         "selected_event_target_consensus_required": True,
         "reuses_existing_update_safety": True,
         "reuses_existing_shadow_transaction": True,
@@ -323,8 +434,11 @@ __all__ = [
     "SubjectVMHistoricalWriteCommit",
     "SubjectVMHistoricalWritePreparation",
     "SubjectVMHistoricalWriteTarget",
+    "SubjectVMExactHistoricalWriteRequest",
     "audit_payload",
     "capture_historical_write_target",
     "commit_selected_historical_write",
     "prepare_selected_historical_write",
+    "commit_exact_historical_write",
+    "prepare_exact_historical_write",
 ]
