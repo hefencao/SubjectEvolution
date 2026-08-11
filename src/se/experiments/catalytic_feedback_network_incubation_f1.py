@@ -579,6 +579,83 @@ def _clear_acquired_write(sim: Simulation) -> float:
     return reverted
 
 
+def _new_response_leverage_audit() -> dict[str, dict[str, float | int]]:
+    """Observer-only response-to-world leverage ledger.
+
+    This ledger never enters SubjectVM/policy/random streams. It asks whether
+    the catalytic world actually gives different objective consequences to the
+    physical response states that ordinary Actions can create.
+    """
+    return {
+        f"{regime}:{mode}": {
+            "response_slots": 0,
+            "response_attached_slots": 0,
+            "scheduled_contest_slots": 0,
+            "realized_requester_present_slots": 0,
+            "retained_after_contest_slots": 0,
+            "lost_after_contest_slots": 0,
+            "response_attached_with_realized_requester_slots": 0,
+            "retained_after_contest_with_requester_slots": 0,
+            "lost_after_contest_with_requester_slots": 0,
+            "requester_became_carrier_slots": 0,
+            "responder_survived_access_slots": 0,
+            "responder_resource_gain_total": 0.0,
+            "responder_integrity_loss_total": 0.0,
+            "requester_integrity_loss_total": 0.0,
+        }
+        for regime in ("high", "low")
+        for mode in ("free", "contained", "exposed")
+    }
+
+
+def _custody_mode_name(mode: int) -> str:
+    if int(mode) == int(ObjectCustodyMode.ATTACHED_CONTAINED):
+        return "contained"
+    if int(mode) == int(ObjectCustodyMode.ATTACHED_EXPOSED):
+        return "exposed"
+    return "free"
+
+
+def _finalize_response_leverage_audit(
+    raw: dict[str, dict[str, float | int]],
+) -> dict[str, Any]:
+    buckets: dict[str, dict[str, float | int | None]] = {}
+    for key, source in raw.items():
+        row = dict(source)
+        slots = int(source["response_slots"])
+        attached = int(source["response_attached_slots"])
+        realized = int(source["realized_requester_present_slots"])
+        retained = int(source["retained_after_contest_slots"])
+        attached_with_requester = int(source["response_attached_with_realized_requester_slots"])
+        retained_with_requester = int(source["retained_after_contest_with_requester_slots"])
+        row["response_attached_fraction"] = float(attached / slots) if slots else None
+        row["retention_fraction_given_attached"] = float(retained / attached) if attached else None
+        row["retention_fraction_given_realized_requester_and_attached"] = (
+            float(retained_with_requester / attached_with_requester)
+            if attached_with_requester
+            else None
+        )
+        row["mean_responder_resource_gain_per_slot"] = (
+            float(source["responder_resource_gain_total"]) / slots if slots else None
+        )
+        row["mean_responder_integrity_loss_per_slot"] = (
+            float(source["responder_integrity_loss_total"]) / slots if slots else None
+        )
+        row["mean_requester_integrity_loss_per_realized_requester"] = (
+            float(source["requester_integrity_loss_total"]) / realized if realized else None
+        )
+        buckets[key] = row
+    return {
+        "schema": "observer-response-physical-leverage-v1",
+        "subject_visible": False,
+        "policy_consumer": False,
+        "subject_graph_consumer": False,
+        "random_stream_consumer": False,
+        "reward_or_value_semantics": False,
+        "buckets": buckets,
+    }
+
+
 def _learning_structure_diversity(sim: Simulation) -> dict[str, Any]:
     storage = sim.subject_vm.storage
     rows = np.flatnonzero(sim.entities.alive).astype(np.int32)
@@ -655,6 +732,7 @@ def _run_arm(*, seed: int, arm: str, output_root: Path, p: Parameters) -> dict[s
     material_reset_events = 0
     contest_regime_high_cycles = 0
     contest_regime_low_cycles = 0
+    response_leverage_raw = _new_response_leverage_audit()
 
     for cycle in range(p.cycles):
         high = _regime_high(seed, cycle, p)
@@ -706,6 +784,8 @@ def _run_arm(*, seed: int, arm: str, output_root: Path, p: Parameters) -> dict[s
         else:
             response_actions_low += np.asarray(counts, dtype=np.int64)
         modes = response_modes_high if high else response_modes_low
+        cycle_leverage: list[dict[str, Any]] = []
+        regime_name = "high" if high else "low"
         for index in range(min(len(responders), store.count)):
             mode = int(store.custody_mode[index])
             if mode == int(ObjectCustodyMode.ATTACHED_CONTAINED):
@@ -714,6 +794,26 @@ def _run_arm(*, seed: int, arm: str, output_root: Path, p: Parameters) -> dict[s
                 modes[2] += 1
             else:
                 modes[0] += 1
+            mode_name = _custody_mode_name(mode)
+            key = f"{regime_name}:{mode_name}"
+            bucket = response_leverage_raw[key]
+            bucket["response_slots"] = int(bucket["response_slots"]) + 1
+            responder_id = int(responders[index])
+            requester_id = int(requesters[index]) if index < len(requesters) else 0
+            response_attached = int(store.carrier_entity_id[index]) == responder_id
+            if response_attached:
+                bucket["response_attached_slots"] = int(bucket["response_attached_slots"]) + 1
+            scheduled = bool(_contest_slot(seed, cycle, index, p))
+            if scheduled:
+                bucket["scheduled_contest_slots"] = int(bucket["scheduled_contest_slots"]) + 1
+            cycle_leverage.append({
+                "index": int(index),
+                "key": key,
+                "responder_id": responder_id,
+                "requester_id": requester_id,
+                "response_attached": bool(response_attached),
+                "scheduled": scheduled,
+            })
 
         # Contest phase: requesters are staged only after the response Action.
         # The object-slot schedule depends only on seed/cycle/index, not on any
@@ -741,6 +841,22 @@ def _run_arm(*, seed: int, arm: str, output_root: Path, p: Parameters) -> dict[s
             if carrier_row is not None:
                 sim.entities.x[carrier_row] = np.float32(x)
                 sim.entities.y[carrier_row] = np.float32(y)
+        for observation in cycle_leverage:
+            responder_row = _row_for_id(sim, int(observation["responder_id"]))
+            requester_row = _row_for_id(sim, int(observation["requester_id"]))
+            requester_present = bool(observation["scheduled"] and requester_row is not None)
+            observation["requester_present"] = requester_present
+            observation["responder_integrity_before_contest"] = (
+                None if responder_row is None else float(sim.entities.integrity[responder_row])
+            )
+            observation["requester_integrity_before_contest"] = (
+                None if requester_row is None else float(sim.entities.integrity[requester_row])
+            )
+            if requester_present:
+                bucket = response_leverage_raw[str(observation["key"])]
+                bucket["realized_requester_present_slots"] = (
+                    int(bucket["realized_requester_present_slots"]) + 1
+                )
         sim.environment.sync_object_custody(sim.entities)
         sim.step()
         if not intact:
@@ -753,6 +869,54 @@ def _run_arm(*, seed: int, arm: str, output_root: Path, p: Parameters) -> dict[s
         maximum_lineage_fraction = max(
             maximum_lineage_fraction, float(phase_lineage["largest_lineage_fraction"])
         )
+        for observation in cycle_leverage:
+            index = int(observation["index"])
+            bucket = response_leverage_raw[str(observation["key"])]
+            responder_id = int(observation["responder_id"])
+            requester_id = int(observation["requester_id"])
+            current_carrier = int(store.carrier_entity_id[index]) if index < store.count else 0
+            if bool(observation["response_attached"]):
+                if bool(observation.get("requester_present", False)):
+                    bucket["response_attached_with_realized_requester_slots"] = (
+                        int(bucket["response_attached_with_realized_requester_slots"]) + 1
+                    )
+                if current_carrier == responder_id:
+                    bucket["retained_after_contest_slots"] = (
+                        int(bucket["retained_after_contest_slots"]) + 1
+                    )
+                    if bool(observation.get("requester_present", False)):
+                        bucket["retained_after_contest_with_requester_slots"] = (
+                            int(bucket["retained_after_contest_with_requester_slots"]) + 1
+                        )
+                else:
+                    bucket["lost_after_contest_slots"] = (
+                        int(bucket["lost_after_contest_slots"]) + 1
+                    )
+                    if bool(observation.get("requester_present", False)):
+                        bucket["lost_after_contest_with_requester_slots"] = (
+                            int(bucket["lost_after_contest_with_requester_slots"]) + 1
+                        )
+            if requester_id > 0 and current_carrier == requester_id:
+                bucket["requester_became_carrier_slots"] = (
+                    int(bucket["requester_became_carrier_slots"]) + 1
+                )
+            responder_row = _row_for_id(sim, responder_id)
+            requester_row = _row_for_id(sim, requester_id) if requester_id else None
+            responder_before = observation.get("responder_integrity_before_contest")
+            requester_before = observation.get("requester_integrity_before_contest")
+            if responder_row is not None and responder_before is not None:
+                bucket["responder_integrity_loss_total"] = float(
+                    bucket["responder_integrity_loss_total"]
+                ) + max(0.0, float(responder_before) - float(sim.entities.integrity[responder_row]))
+                observation["responder_resource_before_access"] = float(
+                    np.sum(sim.entities.resource_store[responder_row], dtype=np.float64)
+                )
+            else:
+                observation["responder_resource_before_access"] = None
+            if requester_row is not None and requester_before is not None:
+                bucket["requester_integrity_loss_total"] = float(
+                    bucket["requester_integrity_loss_total"]
+                ) + max(0.0, float(requester_before) - float(sim.entities.integrity[requester_row]))
 
         # Access phase: no requester is staged.  Remaining object material is
         # not transferred by a helper; ordinary OI1 alone may move it into the
@@ -797,6 +961,24 @@ def _run_arm(*, seed: int, arm: str, output_root: Path, p: Parameters) -> dict[s
         maximum_lineage_fraction = max(
             maximum_lineage_fraction, float(phase_lineage["largest_lineage_fraction"])
         )
+        for observation in cycle_leverage:
+            bucket = response_leverage_raw[str(observation["key"])]
+            responder_id = int(observation["responder_id"])
+            responder_row = _row_for_id(sim, responder_id)
+            if responder_row is not None:
+                bucket["responder_survived_access_slots"] = (
+                    int(bucket["responder_survived_access_slots"]) + 1
+                )
+                before = observation.get("responder_resource_before_access")
+                if before is not None:
+                    gain = max(
+                        0.0,
+                        float(np.sum(sim.entities.resource_store[responder_row], dtype=np.float64))
+                        - float(before),
+                    )
+                    bucket["responder_resource_gain_total"] = float(
+                        bucket["responder_resource_gain_total"]
+                    ) + gain
         for carrier_id, before in before_by_carrier.items():
             row = _row_for_id(sim, carrier_id)
             if row is None:
@@ -869,6 +1051,9 @@ def _run_arm(*, seed: int, arm: str, output_root: Path, p: Parameters) -> dict[s
         "observed_material_budget": float(observed_material_budget),
         "expected_material_budget": float(expected_material_budget),
         "role_schedule_fingerprint": hashlib.sha256("\n".join(role_words).encode()).hexdigest(),
+        "response_physical_leverage_audit": _finalize_response_leverage_audit(
+            response_leverage_raw
+        ),
         "interaction_audit": interaction,
         "custody_audit": custody_audit,
         "feedback_accounting": asdict(sim.subject_vm.feedback_ingress_accounting),
@@ -903,6 +1088,9 @@ def _run_arm(*, seed: int, arm: str, output_root: Path, p: Parameters) -> dict[s
             "material_flux_per_founder_matches_cat_r0": (
                 abs((p.material_budget_per_world_tick / p.founders) - (1.6 / 64.0)) <= 1e-12
             ),
+            "response_physical_leverage_audit_subject_visible": False,
+            "response_physical_leverage_audit_policy_consumer": False,
+            "response_physical_leverage_audit_subject_graph_consumer": False,
         },
     }
 

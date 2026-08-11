@@ -119,6 +119,31 @@ def test_f1_short_development_has_ordinary_access_and_real_feedback_updates(tmp_
     assert row["initial_lineage_health"]["living_lineages"] == p.founders
     assert 0 < row["minimum_living_lineages_observed"] <= p.founders
     assert row["final_lineage_health"]["living_lineages"] <= row["final_alive"]
+    leverage = row["response_physical_leverage_audit"]
+    assert leverage["schema"] == "observer-response-physical-leverage-v1"
+    assert leverage["subject_visible"] is False
+    assert leverage["policy_consumer"] is False
+    assert leverage["subject_graph_consumer"] is False
+    assert leverage["random_stream_consumer"] is False
+    assert leverage["reward_or_value_semantics"] is False
+    assert sum(int(bucket["response_slots"]) for bucket in leverage["buckets"].values()) > 0
+    for regime in ("high", "low"):
+        observed = sum(
+            int(leverage["buckets"][f"{regime}:{mode}"]["response_slots"])
+            for mode in ("free", "contained", "exposed")
+        )
+        expected = sum(
+            row[f"response_custody_modes_{regime}_regime"]
+        )
+        assert observed == expected
+        for mode in ("contained", "exposed"):
+            bucket = leverage["buckets"][f"{regime}:{mode}"]
+            fraction = bucket["retention_fraction_given_realized_requester_and_attached"]
+            if fraction is not None:
+                assert 0.0 <= float(fraction) <= 1.0
+    assert row["study_helper"]["response_physical_leverage_audit_subject_visible"] is False
+    assert row["study_helper"]["response_physical_leverage_audit_policy_consumer"] is False
+    assert row["study_helper"]["response_physical_leverage_audit_subject_graph_consumer"] is False
 
 
 def test_f1_scale_panel_preserves_opportunity_ratio() -> None:
