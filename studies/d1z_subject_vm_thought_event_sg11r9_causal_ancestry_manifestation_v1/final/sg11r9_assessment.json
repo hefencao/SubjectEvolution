@@ -1,0 +1,85 @@
+{
+  "schema": "se-subject-vm-thought-event-sg11r9-formal-assessment-v1",
+  "stage": "SG-11R9",
+  "status": "QUALIFIED-CAUSAL-THOUGHTEVENT-ANCESTRY-MANIFESTATION",
+  "qualified": true,
+  "result_sha256": "edb116a0e0794045ef2c1da3bed8562c9770ae0352e7a7e842299e88c45b75b6",
+  "target_sha256": "f4a6ef14f53be5ab8cbee2dcd48fbdec5daa9f9e896cfce6edf3ad99d0fad41f",
+  "qualified_sources": 8,
+  "required_sources": 7,
+  "gate_counts": {
+    "ordinary_delayed_consequence_binds_exact_canonical_action_event": 8,
+    "intact_thought_content_manifests_as_paired_real_action_divergence": 8,
+    "intact_delayed_attribution_reaches_frozen_retention_limited_thought_depth": 8,
+    "mid_chain_cut_truncates_upper_ancestry_and_collapses_paired_cue_effect": 8,
+    "zero_content_preserves_thought_structure_but_removes_paired_content_causality": 8,
+    "no_thought_preserves_action_effect_binding_but_thought_ancestry_fails_closed": 8,
+    "ancestry_resolution_has_no_oracle_value_credit_or_graph_inputs": 8
+  },
+  "source_fingerprints_unique": true,
+  "intact_attribution_reach_at_reception": {
+    "4": {
+      "records": 16,
+      "depths": [
+        5
+      ],
+      "root_reachable_values": [
+        true
+      ],
+      "missing_counts": [
+        0
+      ]
+    },
+    "6": {
+      "records": 16,
+      "depths": [
+        6
+      ],
+      "root_reachable_values": [
+        false
+      ],
+      "missing_counts": [
+        1
+      ]
+    },
+    "8": {
+      "records": 16,
+      "depths": [
+        6
+      ],
+      "root_reachable_values": [
+        false
+      ],
+      "missing_counts": [
+        1
+      ]
+    }
+  },
+  "formal_interpretation": [
+    "The delayed ordinary OI1 consequence binds exactly to the final ordinary canonical Action/OA1 effect event.",
+    "That immutable event identity resolves to the ThoughtEvent emitted by the same action tick, and retained parent edges resolve upward without token/value selection.",
+    "Under frozen ThoughtEvent retention=8 and the ordinary effect→OI1→A6 timing, hidden=4 reaches the root at depth 5; hidden=6/8 reaches depth 6 and the next parent has expired.",
+    "A preregistered single mid-chain recall cut removes all pre-cut ancestry and collapses the paired cue action effect; zero-content keeps structure/cost but collapses paired content causality; no-thought keeps action/effect/A7 binding but has no ThoughtEvent ancestry."
+  ],
+  "invalid_runs_retained": [
+    "sg11r9_raw_invalid_tick_offset_result.json: frozen tick offset was not applied to world tick; invalid source independence.",
+    "sg11r9_raw_invalid_unpaired_rng_result.json: unregistered per-episode tick shift broke paired RNG; invalid causal-cut inference."
+  ],
+  "execution_equivalence": {
+    "workers_compared": [
+      8,
+      4
+    ],
+    "scientific_payload_equal": true,
+    "canonical_scientific_sha256": "f0500fb8c6339ad54274c69c5c3676633a8c9a562d3a1fd7fd471a1d15116aa2"
+  },
+  "not_qualified": [
+    "credit propagation through ThoughtEvent ancestors",
+    "ancestor-specific learned update",
+    "credit sign or magnitude",
+    "reward/value semantics",
+    "Subject Graph live-write/modulation",
+    "chronic feedback selection"
+  ],
+  "next_boundary": "SG-11R10 must use the A7-bound action ThoughtEvent and its retained parent ancestry as the actual target set for attribution propagation/manifestation; it may not reintroduce event-ID parity, synthetic causal-state token labels, helper target→behavior actuators, or generic ThoughtEvent layer-influence tests."
+}
