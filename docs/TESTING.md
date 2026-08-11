@@ -7,6 +7,6 @@
 - `hardware`：真实设备/驱动 parity。FULL 不运行；RELEASE 由 parity 步骤单独负责。
 - `all`：仅用于测试体系维护，显式运行全部文件。
 
-FULL runner 还会把每个 shard 切成最多 12 个文件的隔离 pytest batch，避免历史测试的进程级状态在长 shard 内累积；不会并行这些 batch。
+FULL runner 还会把每个 shard 切成最多 12 个文件的隔离 pytest batch，避免历史测试的进程级状态在长 shard 内累积；不会并行这些 batch。每个 core batch 有 90 秒硬 deadline，并在独立 process group/session 中运行：超时必须终止整个 pytest 进程组、记录 `timed_out=true`/return code 124 后立即使 FULL 失败；即使 pytest parent 正常退出，也会清理该 process group 中遗留的子进程，避免污染下一 batch。FULL report 在每个通过 batch 后原子增量落盘；`--resume` 仅在 source fingerprint、suite、shard count、batch size 与 timeout 全部一致时复用已通过 batch，因此外层终端/执行窗口中断后可继续而不是从头重跑。research/hardware 的默认 batch deadline 为 900 秒，长程实验本身不应伪装成 pytest。
 
 分类权威在 `scripts/test_tiers.py`。新增测试默认归入 `core`；只有明确 study/protocol-specific 或真实硬件依赖时才能加入其他 tier。不得为了让 FULL 通过而把共享 runtime/checkpoint/config 回归移入 `research`。

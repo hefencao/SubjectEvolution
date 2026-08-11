@@ -139,4 +139,4 @@ formal 完成后的权威回收顺序固定为 `status → assemble → offline 
 
 ## 7. 测试 suite ownership
 
-全面验证不再等同于执行全部历史研究测试。`FULL` 的权威集合是 `scripts/test_tiers.py` 分类出的 `core`；`research` 必须由对应 study/协议变更显式触发；`hardware` 由 RELEASE parity 触发。详细合同见 `docs/TESTING.md`。
+全面验证不再等同于执行全部历史研究测试。`FULL` 的权威集合是 `scripts/test_tiers.py` 分类出的 `core`；`research` 必须由对应 study/协议变更显式触发；`hardware` 由 RELEASE parity 触发。core pytest batch 还必须受硬 deadline 与 process-group cleanup 约束，禁止靠无限 heartbeat 等待卡死测试。详细合同见 `docs/TESTING.md`。

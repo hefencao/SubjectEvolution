@@ -91,6 +91,10 @@ def test_full_and_release_are_explicit_escalations() -> None:
     full_command = next(step.command for step in full if step.name == "full-test-shards")
     assert "--suite" in full_command
     assert full_command[full_command.index("--suite") + 1] == "core"
+    assert "--batch-timeout-seconds" in full_command
+    assert full_command[full_command.index("--batch-timeout-seconds") + 1] == "90"
+    assert "--report" in full_command
+    assert "--resume" in full_command
     assert _names(release)[-5:] == [
         "version-consistency",
         "full-test-shards",

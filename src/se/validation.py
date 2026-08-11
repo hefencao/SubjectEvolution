@@ -148,6 +148,7 @@ def validation_plan(
     elif profile == "integration":
         selected = _dedupe((*explicit, *_INTEGRATION_CONTRACT_TESTS))
     elif profile == "full":
+        full_report = test_report or Path(".validation/FULL_TEST_REPORT.json")
         command = [
             python,
             "scripts/run_test_shards.py",
@@ -157,9 +158,12 @@ def validation_plan(
             "5",
             "--suite",
             "core",
+            "--batch-timeout-seconds",
+            "90",
+            "--report",
+            str(full_report),
+            "--resume",
         ]
-        if test_report is not None:
-            command.extend(("--report", str(test_report)))
         steps.append(ValidationStep("full-test-shards", tuple(command)))
         return tuple(steps)
     else:  # release
@@ -177,8 +181,11 @@ def validation_plan(
                         "5",
                         "--suite",
                         "core",
+                        "--batch-timeout-seconds",
+                        "90",
                         "--report",
                         str(full_report),
+                        "--resume",
                     ),
                 ),
                 ValidationStep("cpu-parity", (python, "-m", "pytest", "-q", "tests/test_parity.py")),
