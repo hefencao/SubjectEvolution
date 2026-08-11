@@ -1,0 +1,141 @@
+{
+  "schema": "se-subject-vm-thought-event-sg11r9-causal-ancestry-manifestation-target-v1",
+  "stage": "SG-11R9",
+  "status": "PREREGISTERED-CAUSAL-THOUGHTEVENT-ANCESTRY-MANIFESTATION",
+  "parent_main_sha": "efda39c29519559bb040f7e130bce2dbed362a7e",
+  "bridge_substrate_commit_sha": "cde5a59fa0f516f4e83ce7e7c20f9c117e5c3046",
+  "development_seeds_excluded": [
+    12345,
+    12346
+  ],
+  "development_tick_offsets_excluded": [
+    9911345,
+    9911346
+  ],
+  "seeds": [
+    1421003383,
+    1130998523,
+    1159643445,
+    1126502668,
+    557363159,
+    1323777331,
+    91190461,
+    1778969373
+  ],
+  "tick_offsets": [
+    4303984,
+    7927902,
+    7042906,
+    7511281,
+    8395420,
+    7279553,
+    2758808,
+    3835718
+  ],
+  "hidden_delays": [
+    4,
+    6,
+    8
+  ],
+  "cues": [
+    -1.0,
+    1.0
+  ],
+  "arms": [
+    "intact-chain",
+    "mid-chain-cut",
+    "zero-content-equal-cost",
+    "no-thought-no-cost"
+  ],
+  "parameters": {
+    "required_sources": 7,
+    "token_width": 32,
+    "recall_port": 27,
+    "thought_retention_ticks": 8,
+    "thought_capacity_per_subject": 16,
+    "max_parent_count": 4,
+    "reception_capacity_per_subject": 4,
+    "reception_retention_ticks": 2,
+    "effect_history_capacity_per_subject": 4,
+    "effect_history_max_age_ticks": 2,
+    "output_gate": 10.0,
+    "temperature": 0.5,
+    "transfer_amount_logit_bias": -4.0,
+    "material_amount": 1.0,
+    "ancestry_max_depth": 16
+  },
+  "source_independence_fingerprint": "ordinary-oi1-consequence-trajectory-v1",
+  "ordinary_manifestation_chain": [
+    "ThoughtEvent-parent-DAG",
+    "ordinary-Subject-Graph-recall",
+    "ordinary-categorical-policy-Action",
+    "ordinary-SUBJ-OA1-custody-effect",
+    "ordinary-SUBJ-OI1-delayed-interaction",
+    "A9-signed-ordinary-reception",
+    "A7-as-of-interaction-binding",
+    "same-event-id-ThoughtEvent-root",
+    "retained-parent-DAG-ancestry"
+  ],
+  "action_manifestation_map": {
+    "REST": "attached-contained",
+    "SIGNAL": "attached-exposed"
+  },
+  "intact_expected_by_hidden_delay": {
+    "4": {
+      "root_reachable": true,
+      "max_resolved_depth": 5,
+      "missing_parent_count": 0
+    },
+    "6": {
+      "root_reachable": false,
+      "max_resolved_depth": 6,
+      "missing_parent_count": 1
+    },
+    "8": {
+      "root_reachable": false,
+      "max_resolved_depth": 6,
+      "missing_parent_count": 1
+    }
+  },
+  "attribution_question": "how-far-delayed-consequence-attribution-can-resolve-up-the-real-ThoughtEvent-parent-chain-at-A6-reception-time",
+  "thought_content_used_by_ancestry_selector": false,
+  "consequence_value_used_by_ancestry_selector": false,
+  "conditioning_event_identity_used_by_ancestry_selector": false,
+  "reward_value_fitness_input": false,
+  "credit_sign_or_magnitude_qualified": false,
+  "subject_graph_write_authorized": false,
+  "modulation_or_live_write_authorized": false,
+  "development_disclosure": {
+    "seeds": [
+      12345,
+      12346
+    ],
+    "tick_offsets": [
+      9911345,
+      9911346
+    ],
+    "all_mechanism_gates_passed": true,
+    "ordinary_consequence_trajectory_fingerprints": [
+      "e5c4887f806a3b8cd7dbb00879a1a2c8e341bc360f9334d9b5a7ab9fdd21d4c4",
+      "c62890f5d78f4f93ebc2ef9d6ff54a985527183a0ed00ed07a0a31d7f7c45866"
+    ],
+    "intact_observed_depths": {
+      "4": {
+        "root_reachable": true,
+        "max_resolved_depth": 5
+      },
+      "6": {
+        "root_reachable": false,
+        "max_resolved_depth": 6
+      },
+      "8": {
+        "root_reachable": false,
+        "max_resolved_depth": 6
+      }
+    },
+    "mid_cut_observation": "cut-tick ThoughtEvent becomes a new parentless root; no pre-cut ancestry remains; paired cue final actions collapse",
+    "zero_content_observation": "parent DAG remains but paired cue final actions collapse",
+    "no_thought_observation": "ordinary action/effect/A7 binding remains while ThoughtEvent ancestry fails closed"
+  },
+  "interpretation_boundary": "Qualification means the endogenous delayed consequence can be bound to the real thought-mediated Action and the retained ThoughtEvent parent chain can be resolved only as far as the frozen retention/delivery lifecycle permits.  It does not mean credit has propagated through those ancestors, learned weights changed, or thought content is valuable/rewarded."
+}
