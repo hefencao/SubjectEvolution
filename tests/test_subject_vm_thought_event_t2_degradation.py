@@ -11,14 +11,20 @@ from se.experiments.subject_vm_thought_event_t2_degradation import (
 )
 
 
-def test_t2_parameters_are_frozen_to_cpu_reference_backend() -> None:
+def test_t2_backend_defaults_to_auto_with_explicit_cpu_gpu_overrides() -> None:
     params = ThoughtEventT2Parameters(seeds=(12501, 12502, 12503))
-    assert params.backend == "cpu"
+    assert params.backend == "auto"
     params.validate()
+    ThoughtEventT2Parameters(
+        seeds=(12501, 12502, 12503), backend="cpu"
+    ).validate()
+    ThoughtEventT2Parameters(
+        seeds=(12501, 12502, 12503), backend="gpu"
+    ).validate()
     import pytest
-    with pytest.raises(ValueError, match="CPU reference backend"):
+    with pytest.raises(ValueError, match="cpu, gpu, auto"):
         ThoughtEventT2Parameters(
-            seeds=(12501, 12502, 12503), backend="auto"
+            seeds=(12501, 12502, 12503), backend="bogus"
         ).validate()
 
 

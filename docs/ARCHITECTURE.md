@@ -67,6 +67,7 @@ requested value 是因果意图，realized value 是受约束结果。分析或�
 - 高层默认值是 `auto`，并必须记录实际解析到的 backend；
 - `cpu` 是权威语义参考；
 - 加速 backend 必须保持 checkpoint 权威状态和报告边界；
+- Subject VM 保持 host-authoritative，但允许嵌入 `gpu-hybrid-accelerated` world：GPU observation/policy 热路径只在显式 host boundary 下载 Subject VM 所需 observation，Subject VM action potentials 再回送 GPU policy sampler；不得因 Subject VM 启用而把高层 `auto` 静默降为 CPU；
 - parity 是验证边界，不是科学干预；
 - allocator cache、编译产物和设备可用性都是工程因素，不得解释为生物或认知效应。
 

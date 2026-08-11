@@ -12,7 +12,7 @@ from __future__ import annotations
 
 from dataclasses import dataclass
 import time
-from typing import Any
+from typing import Any, Callable
 
 import numpy as np
 
@@ -809,6 +809,7 @@ class HybridGpuRuntime:
         resource_store_allocation_ablation_enabled: bool = False,
         danger_evidence_ablation_enabled: bool = False,
         knowledge_policy_ablation_enabled: bool = False,
+        subject_vm_potential_provider: Callable[[np.ndarray, np.ndarray, InformationObservation], np.ndarray | None] | None = None,
     ) -> GpuPreparedStep:
         """Construct observations and actions, returning the CPU commit view."""
         xp = self.backend.xp
@@ -1258,6 +1259,59 @@ class HybridGpuRuntime:
                 if self._measure_transfers:
                     self._host_to_device_bytes += knowledge_policy_plan.semantic_transfer_nbytes
 
+        host_info_for_subject_vm: InformationObservation | None = None
+        subject_vm_potentials_device = None
+        if subject_vm_potential_provider is not None:
+            if local_resources_host is None:
+                local_resources_host = self._download(local_resources).astype(
+                    np.float32, copy=False
+                )
+            if policy_local_resources_host is None:
+                affinity_host = (
+                    np.full(
+                        (capacity, RESOURCE_CHANNELS),
+                        AFFINITY_SCALE,
+                        dtype=np.int32,
+                    )
+                    if resource_affinity_ablation_enabled
+                    else resource_affinity_quantized(entity.genotype, self.cfg)
+                )
+                policy_local_resources_host = policy_resource_view(
+                    local_resources_host,
+                    entity.genotype[active_host],
+                    self.cfg,
+                    resource_affinity_q=affinity_host[active_host],
+                    storage_room_fraction=active_storage_room_fraction,
+                )
+            host_info_for_subject_vm = InformationObservation(
+                signals=self._download(device_info.signals).astype(np.float32, copy=False),
+                signal_mask=self._download(device_info.signal_mask).astype(bool, copy=False),
+                signal_age=self._download(device_info.signal_age).astype(np.float32, copy=False),
+                messages=np.empty((active_host.size, 0, 3), dtype=np.float32),
+                message_mask=np.empty((active_host.size, 0), dtype=bool),
+                message_age=np.empty((active_host.size, 0), dtype=np.uint32),
+                message_confidence=np.empty((active_host.size, 0), dtype=np.float32),
+                message_source_id=np.empty((active_host.size, 0), dtype=np.uint64),
+                message_corruption=np.empty((active_host.size, 0), dtype=np.uint8),
+                partner_energy=self._download(device_info.partner_energy).astype(np.float32, copy=False),
+                partner_group_match=self._download(device_info.partner_group_match).astype(np.float32, copy=False),
+                partner_mask=self._download(device_info.partner_mask).astype(bool, copy=False),
+                uncertainty=self._download(device_info.uncertainty).astype(np.float32, copy=False),
+                subject_vm_signals=(
+                    None
+                    if device_info.subject_vm_signals is None
+                    else self._download(device_info.subject_vm_signals).astype(np.float32, copy=False)
+                ),
+                received_signal_events=direct_events,
+            )
+            subject_vm_potentials_host = subject_vm_potential_provider(
+                active_host, policy_local_resources_host, host_info_for_subject_vm
+            )
+            if subject_vm_potentials_host is not None:
+                subject_vm_potentials_device = self._upload(
+                    subject_vm_potentials_host, dtype=xp.float32
+                )
+
         timer = time.perf_counter()
         if social_control_enabled:
             group_direction = (state.group_dir_x, state.group_dir_y)
@@ -1287,6 +1341,7 @@ class HybridGpuRuntime:
                 knowledge_plan=cost_free_plan,
                 position_x=x,
                 position_y=y,
+                subject_vm_potentials=subject_vm_potentials_device,
             )
         memory_free_device_decision = None
         if self.cfg.knowledge.working_memory_enabled:
@@ -1309,6 +1364,7 @@ class HybridGpuRuntime:
                 knowledge_plan=knowledge_policy_plan,
                 position_x=x,
                 position_y=y,
+                subject_vm_potentials=subject_vm_potentials_device,
             )
         device_decision = policy.decide(
             active=active,
@@ -1329,6 +1385,7 @@ class HybridGpuRuntime:
             knowledge_plan=knowledge_policy_plan,
             position_x=x,
             position_y=y,
+            subject_vm_potentials=subject_vm_potentials_device,
             capture_categorical_sampling_trace=capture_categorical_sampling_trace,
         )
         self.backend.synchronize()
@@ -1365,7 +1422,8 @@ class HybridGpuRuntime:
             else 0.0
         )
         need_host_information = (
-            retain_policy_diagnostics
+            subject_vm_potential_provider is not None
+            or retain_policy_diagnostics
             or not self.cfg.knowledge.working_memory_enabled
         )
         if self._measure_transfers and not need_host_information:
@@ -1375,7 +1433,7 @@ class HybridGpuRuntime:
                 + device_info.partner_mask.nbytes
                 + device_info.uncertainty.nbytes
             )
-        host_info = (
+        host_info = host_info_for_subject_vm if host_info_for_subject_vm is not None else (
             InformationObservation(
                 signals=self._download(device_info.signals).astype(
                     np.float32, copy=False
@@ -1485,6 +1543,11 @@ class HybridGpuRuntime:
             knowledge_logits=(
                 self._download(device_decision.knowledge_logits).astype(np.float32, copy=False)
                 if retain_policy_diagnostics and device_decision.knowledge_logits is not None
+                else None
+            ),
+            subject_vm_logits=(
+                self._download(device_decision.subject_vm_logits).astype(np.float32, copy=False)
+                if device_decision.subject_vm_logits is not None
                 else None
             ),
             genetic_action=(

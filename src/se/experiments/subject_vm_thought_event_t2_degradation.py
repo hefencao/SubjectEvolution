@@ -35,7 +35,6 @@ from .subject_vm_short_paired_study import (
 
 THOUGHT_EVENT_T2_STUDY_SCHEMA = "se-subject-vm-thought-event-t2-study-v1"
 THOUGHT_EVENT_T2_RECORD_SCHEMA = "se-subject-vm-thought-event-t2-seed-record-v1"
-T2_REFERENCE_BACKEND = "cpu"
 _T2_ARMS = {
     "duplicate-coordinate-control": 11,
     "rank-two-candidate": 7,
@@ -51,7 +50,7 @@ class ThoughtEventT2Parameters:
     capacity_per_subject: int = 16
     retention_ticks: int = 8
     max_parent_count: int = 4
-    backend: str = T2_REFERENCE_BACKEND
+    backend: str = "auto"
 
     def validate(self) -> None:
         if len(self.seeds) < 3 or len(set(self.seeds)) != len(self.seeds):
@@ -70,8 +69,8 @@ class ThoughtEventT2Parameters:
             raise ValueError("T2 retention_ticks is frozen at 8")
         if self.max_parent_count != 4:
             raise ValueError("T2 max_parent_count is frozen at 4")
-        if self.backend != T2_REFERENCE_BACKEND:
-            raise ValueError("T2 is frozen to the CPU reference backend")
+        if self.backend not in {"cpu", "gpu", "auto"}:
+            raise ValueError("T2 backend must be one of: cpu, gpu, auto")
 
 
 def _prepare_output(path: Path, *, overwrite: bool) -> None:
@@ -252,6 +251,8 @@ def _run_arm(
         "bootstrap_subject_ids": list(subject_ids),
         "bootstrap_lineage": lineage,
         "config_sha256": run_config_sha256,
+        "requested_backend": parameters.backend,
+        "execution_backend": simulation.execution_backend,
         "event_file": event_path.relative_to(root).as_posix(),
         "event_file_sha256": _sha256_file(event_path),
         "emitted_event_count": int(sum(record["event_id"].size for record in records)),
@@ -378,7 +379,7 @@ def main() -> None:
     parser.add_argument("--source-ticks", type=int, default=2)
     parser.add_argument("--audit-ticks", type=int, default=12)
     parser.add_argument("--bootstrap-subjects", type=int, default=16)
-    parser.add_argument("--backend", choices=(T2_REFERENCE_BACKEND,), default=T2_REFERENCE_BACKEND)
+    parser.add_argument("--backend", choices=("cpu", "gpu", "auto"), default="auto")
     parser.add_argument("--output", required=True)
     parser.add_argument("--overwrite", action="store_true")
     args = parser.parse_args()

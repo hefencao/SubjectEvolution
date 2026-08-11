@@ -97,6 +97,14 @@ class SubjectVMDeviceContract:
     supported_execution_backends: tuple[str, ...]
 
 
+HOST_AUTHORITATIVE_SUBJECT_VM_BACKENDS = (
+    "cpu",
+    "cpu-fallback-no-gpu",
+    "gpu-strict-reference",
+    "gpu-hybrid-accelerated",
+)
+
+
 STAGE1_DEVICE_CONTRACT = SubjectVMDeviceContract(
     schema="subject-vm-stage1-host-inert-device-contract-v1",
     host_authoritative=True,
@@ -119,7 +127,7 @@ STAGE2_DEVICE_CONTRACT = SubjectVMDeviceContract(
     device_sync=False,
     consumes_random_numbers=False,
     affects_action_or_cost=True,
-    supported_execution_backends=("cpu",),
+    supported_execution_backends=HOST_AUTHORITATIVE_SUBJECT_VM_BACKENDS,
 )
 
 STAGE3_DEVICE_CONTRACT = SubjectVMDeviceContract(
@@ -129,7 +137,7 @@ STAGE3_DEVICE_CONTRACT = SubjectVMDeviceContract(
     device_sync=False,
     consumes_random_numbers=False,
     affects_action_or_cost=True,
-    supported_execution_backends=("cpu",),
+    supported_execution_backends=HOST_AUTHORITATIVE_SUBJECT_VM_BACKENDS,
 )
 
 STAGE3B_DEVICE_CONTRACT = SubjectVMDeviceContract(
@@ -139,7 +147,7 @@ STAGE3B_DEVICE_CONTRACT = SubjectVMDeviceContract(
     device_sync=False,
     consumes_random_numbers=False,
     affects_action_or_cost=True,
-    supported_execution_backends=("cpu",),
+    supported_execution_backends=HOST_AUTHORITATIVE_SUBJECT_VM_BACKENDS,
 )
 
 STAGE3B2_DEVICE_CONTRACT = SubjectVMDeviceContract(
@@ -149,7 +157,7 @@ STAGE3B2_DEVICE_CONTRACT = SubjectVMDeviceContract(
     device_sync=False,
     consumes_random_numbers=False,
     affects_action_or_cost=True,
-    supported_execution_backends=("cpu",),
+    supported_execution_backends=HOST_AUTHORITATIVE_SUBJECT_VM_BACKENDS,
 )
 
 STAGE3B3_DEVICE_CONTRACT = SubjectVMDeviceContract(
@@ -159,7 +167,7 @@ STAGE3B3_DEVICE_CONTRACT = SubjectVMDeviceContract(
     device_sync=False,
     consumes_random_numbers=False,
     affects_action_or_cost=True,
-    supported_execution_backends=("cpu",),
+    supported_execution_backends=HOST_AUTHORITATIVE_SUBJECT_VM_BACKENDS,
 )
 
 STAGE3C1_DEVICE_CONTRACT = SubjectVMDeviceContract(
@@ -169,7 +177,7 @@ STAGE3C1_DEVICE_CONTRACT = SubjectVMDeviceContract(
     device_sync=False,
     consumes_random_numbers=False,
     affects_action_or_cost=True,
-    supported_execution_backends=("cpu",),
+    supported_execution_backends=HOST_AUTHORITATIVE_SUBJECT_VM_BACKENDS,
 )
 
 STAGE3C2_DEVICE_CONTRACT = SubjectVMDeviceContract(
@@ -179,7 +187,7 @@ STAGE3C2_DEVICE_CONTRACT = SubjectVMDeviceContract(
     device_sync=False,
     consumes_random_numbers=False,
     affects_action_or_cost=True,
-    supported_execution_backends=("cpu",),
+    supported_execution_backends=HOST_AUTHORITATIVE_SUBJECT_VM_BACKENDS,
 )
 
 STAGE3C3_DEVICE_CONTRACT = SubjectVMDeviceContract(
@@ -189,7 +197,7 @@ STAGE3C3_DEVICE_CONTRACT = SubjectVMDeviceContract(
     device_sync=False,
     consumes_random_numbers=False,
     affects_action_or_cost=True,
-    supported_execution_backends=("cpu",),
+    supported_execution_backends=HOST_AUTHORITATIVE_SUBJECT_VM_BACKENDS,
 )
 
 
@@ -200,7 +208,7 @@ STAGE3C4_DEVICE_CONTRACT = SubjectVMDeviceContract(
     device_sync=False,
     consumes_random_numbers=False,
     affects_action_or_cost=True,
-    supported_execution_backends=("cpu",),
+    supported_execution_backends=HOST_AUTHORITATIVE_SUBJECT_VM_BACKENDS,
 )
 
 
@@ -211,7 +219,7 @@ STAGE3C5_DEVICE_CONTRACT = SubjectVMDeviceContract(
     device_sync=False,
     consumes_random_numbers=False,
     affects_action_or_cost=True,
-    supported_execution_backends=("cpu",),
+    supported_execution_backends=HOST_AUTHORITATIVE_SUBJECT_VM_BACKENDS,
 )
 
 
@@ -592,12 +600,7 @@ class SubjectVMRuntime:
         self, backend: str, *, requested_backend: str | None = None
     ) -> None:
         resolved = str(backend)
-        if self.activation_enabled:
-            allowed = resolved == "cpu" or (
-                resolved == "cpu-fallback-no-gpu" and requested_backend == "auto"
-            )
-        else:
-            allowed = resolved in self.device_contract.supported_execution_backends
+        allowed = resolved in self.device_contract.supported_execution_backends
         if not allowed:
             raise RuntimeError(
                 f"{self.device_contract.schema} does not support backend {backend!r}"

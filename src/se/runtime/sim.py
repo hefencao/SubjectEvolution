@@ -1031,6 +1031,20 @@ class Simulation(SubjectObjectCustodyActionMixin, SubjectObjectMovementMixin, Su
                 resource_store_allocation_ablation_enabled=self.resource_store_allocation_ablation_enabled,
                 danger_evidence_ablation_enabled=self.danger_evidence_ablation_enabled,
                 knowledge_policy_ablation_enabled=self.knowledge_policy_ablation_enabled,
+                subject_vm_potential_provider=(
+                    (
+                        lambda active_rows, local_resource_view, host_information:
+                        subject_vm_action_potentials(
+                            self,
+                            active_rows,
+                            self.entities.energy[active_rows],
+                            local_resource_view,
+                            host_information,
+                        )
+                    )
+                    if self.subject_vm.activation_enabled
+                    else None
+                ),
             )
             active = prepared.active
             if active.size == 0:

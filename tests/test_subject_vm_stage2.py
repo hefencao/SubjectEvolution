@@ -97,9 +97,17 @@ def _runtime(cfg: SubjectVMConfig, capacity: int = 2) -> SubjectVMRuntime:
 def test_stage2_config_requires_frozen_role_neutral_port_contract() -> None:
     runtime = _runtime(_stage2_config(), capacity=1)
     assert runtime.activation_enabled is True
-    assert runtime.device_contract.supported_execution_backends == ("cpu",)
-    with pytest.raises(RuntimeError, match="does not support backend"):
-        runtime.require_execution_backend("gpu")
+    assert "cpu" in runtime.device_contract.supported_execution_backends
+    assert "gpu-hybrid-accelerated" in runtime.device_contract.supported_execution_backends
+    runtime.require_execution_backend(
+        "gpu-hybrid-accelerated", requested_backend="auto"
+    )
+    runtime.require_execution_backend(
+        "cpu-fallback-no-gpu", requested_backend="auto"
+    )
+    runtime.require_execution_backend(
+        "cpu-fallback-no-gpu", requested_backend="gpu"
+    )
 
     bad = replace(
         _stage2_config(),

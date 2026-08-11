@@ -80,7 +80,7 @@ SubjectEvolution
 │   ├── [DONE-NOT-QUALIFIED] COMM-C8e `16021～16028` directional capacity selection；8/8 transport/demographic valid，final/repeated positive 均 4/8 < 7/8；禁止 response-conditioned redesign
 │   └── [PARKED] delayed-two-cue composition 行为资格；与communication保持正交
 ├── [ENGINEERING] 运行时、工具、测试与打包
-│   ├── [DONE] 测试治理：FULL 改为 core suite；study-specific research 与 hardware parity 分层运行；bounded pytest batch 隔离进程级状态；同步修复 GPU signal partner snapshot、CPU-only T2 smoke 与临时目录/CPU checkpoint fixture 环境依赖
+│   ├── [DONE] 测试治理：FULL 改为 core suite；study-specific research 与 hardware parity 分层运行；bounded pytest batch 隔离进程级状态；同步修复 GPU signal partner snapshot、T2 `auto→CPU/GPU` backend 语义、临时目录与 checkpoint fixture 环境依赖
 │   ├── [DONE] 完整 masked action probability 的 study-only 只读重建
 │   ├── [DONE] beginning/policy-time eligibility 分离
 │   ├── [DONE] lineage/state/common-support 精确分解恒等式
