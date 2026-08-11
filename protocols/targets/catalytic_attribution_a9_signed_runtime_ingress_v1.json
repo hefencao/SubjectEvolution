@@ -1,0 +1,71 @@
+{
+  "schema": "se-catalytic-attribution-a9-signed-runtime-ingress-target-v1",
+  "stage": "CAT-A9",
+  "status": "PREREGISTERED-ORDINARY-SIGNED-CONSEQUENCE-INGRESS",
+  "parent_a8_assessment_sha256": "558cd293de8fb97abd6bf59bf857f2f9c82bb591ef72356ed3705f706d2d2f24",
+  "parent_a8_validity_decision_sha256": "c3a05caeed10fd23e395b8bdfa1b573523ca9dfa4b5bf70d5e5237b84b2ae8e7",
+  "parent_a8_commit_sha": "6c55ac47e0cd7865cbc18e26626d12c94027326b",
+  "ingress_substrate_commit_sha": "66015b32c20e10309f10b599bd3bb40ba9046806",
+  "seeds": [
+    1065752100,
+    1785294701,
+    1880764271,
+    270622695,
+    627240071,
+    907484163,
+    458352147,
+    1177490041
+  ],
+  "tick_offsets": [
+    4903209,
+    3359617,
+    8910724,
+    1736233,
+    4987235,
+    6403940,
+    7386892,
+    6094346
+  ],
+  "development_seeds_excluded": [
+    9991,
+    9992
+  ],
+  "development_tick_offsets_excluded": [
+    9909991,
+    9909992
+  ],
+  "parameters": {
+    "episodes": 12,
+    "required_sources": 7,
+    "minimum_supported_events": 6,
+    "effect_history_capacity_per_subject": 4,
+    "effect_history_max_age_ticks": 2,
+    "reception_capacity_per_subject": 4,
+    "reception_retention_ticks": 2,
+    "transfer_amount_logit_bias": -4.0,
+    "material_amount": 1.0,
+    "equality_tolerance": 1e-08
+  },
+  "carrier_schema": "carrier-side-object-interaction-signed-relation-delta-v1",
+  "source_independence_fingerprint": "contained-contested-access-outcome-trajectory-v1",
+  "require_unique_source_independence_fingerprint": true,
+  "ordinary_simulation_automatic_materialize_enqueue": true,
+  "same_tick_consumption_authorized": false,
+  "next_tick_reception_required": true,
+  "clone_checkpoint_pending_lifecycle_required": true,
+  "legacy_a6_carrier_default_preserved": true,
+  "world_rng_behavior_effect_authorized": false,
+  "relation_event_candidate_identity_subject_visible": false,
+  "credit_sign_or_magnitude_qualified": false,
+  "subject_graph_consumer": false,
+  "modulation_or_live_write_authorized": false,
+  "development_disclosure": [
+    "Development seed 9991 / tick 9909991: transfer=12, deposit=12, contained contested support=11, no-source=12; all eight mechanism gates passed.",
+    "Development seed 9992 / tick 9909992: transfer=12, deposit=12, contained contested support=8, no-source=12; all eight mechanism gates passed.",
+    "The two development contained contested-access outcome fingerprints were distinct. Development seeds/ticks are excluded from formal sources.",
+    "A6 default legacy reception config SHA for the frozen seed-7441 fixture remained d622e048479a2b6a713e26a540ebfe9a87d3d49b4d039f4f6eebaf9831916333 after adding carrier_schema; canonical stripping removes the omitted/default legacy selector.",
+    "A9 uses the same A6 bounded reception owner; only the ordinary OI1 adapter selects the already-qualified A8 signed materializer when carrier_schema is explicitly signed."
+  ],
+  "formal_interpretation_boundary": "Passing qualifies only automatic ordinary-Simulation signed consequence materialize/enqueue/next-tick reception/checkpoint ownership and compatibility with A7 historical binding. Physical sign remains non-valenced. It does not qualify credit sign/magnitude, Subject Graph ingress, modulation/live-write, feedback learning or chronic selection.",
+  "next_if_qualified": "Only after CAT-A9 may a separate causal cut ask how a correctly bound signed physical consequence can participate in value-free credit evidence. It must not hard-code material-direction valence and must keep graph write separately gated."
+}

@@ -1,0 +1,15 @@
+{
+  "schema": "se-catalytic-attribution-a9-ingress-contract-v1",
+  "stage": "CAT-A9",
+  "owner": "SubjectVM bounded interaction-event reception; ordinary OI1 adapter selects carrier materializer",
+  "legacy_default_carrier_schema": "carrier-side-object-interaction-event-v1",
+  "signed_carrier_schema": "carrier-side-object-interaction-signed-relation-delta-v1",
+  "legacy_default_canonical_identity_preserved": true,
+  "signed_selection_requires_explicit_config": true,
+  "same_queue_lifecycle_reused": true,
+  "new_parallel_reception_queue": false,
+  "relation_event_candidate_identity_subject_visible": false,
+  "credit_or_graph_consumer": false,
+  "source_independence_fingerprint": "contained-contested-access-outcome-trajectory-v1",
+  "source_independence_gate_preregistered": true
+}
