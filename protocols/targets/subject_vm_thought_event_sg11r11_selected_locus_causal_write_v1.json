@@ -1,0 +1,226 @@
+{
+  "schema": "se-subject-vm-thought-event-sg11r11-selected-locus-causal-write-target-v1",
+  "stage": "SG-11R11",
+  "status": "PREREGISTERED",
+  "parent_main_sha": "fc9ab0e0597f923b1d46c610f2074b317f6fbb76",
+  "substrate_commit_sha": "1a9365abdbce57b91d84ede688a875470a095afe",
+  "r10_qualification_commit_sha": "fc9ab0e0597f923b1d46c610f2074b317f6fbb76",
+  "scientific_question": "Can the A7-selected real causal ThoughtEvent become the exact origin of one bounded Subject-Graph write using only that event's ordinary committed eligibility, target binding and graph-produced proposal provenance?",
+  "sources": [
+    {
+      "source_index": 0,
+      "seed": 350160615,
+      "tick_offset": 26856723
+    },
+    {
+      "source_index": 1,
+      "seed": 1377141825,
+      "tick_offset": 24628773
+    },
+    {
+      "source_index": 2,
+      "seed": 1025638503,
+      "tick_offset": 27380066
+    },
+    {
+      "source_index": 3,
+      "seed": 1044392426,
+      "tick_offset": 26343698
+    },
+    {
+      "source_index": 4,
+      "seed": 967534900,
+      "tick_offset": 23612922
+    },
+    {
+      "source_index": 5,
+      "seed": 1756935425,
+      "tick_offset": 29097506
+    },
+    {
+      "source_index": 6,
+      "seed": 1879253440,
+      "tick_offset": 29258814
+    },
+    {
+      "source_index": 7,
+      "seed": 1261400790,
+      "tick_offset": 22683196
+    }
+  ],
+  "development_exclusions": {
+    "seeds": [
+      32345,
+      32346
+    ],
+    "tick_offsets": [
+      21323450,
+      21323460
+    ]
+  },
+  "development_disclosure": {
+    "qualified_sources": 2,
+    "source_gate_vectors": [
+      {
+        "a7_selects_exact_real_thought_event_locus": true,
+        "selected_locus_carries_ordinary_committed_proposal_eligibility_target_provenance": true,
+        "guarded_write_commits_exact_a7_selected_thought_event": true,
+        "selected_and_unselected_loci_have_distinct_graph_produced_candidate_delta": true,
+        "plasticity_disabled_preserves_preparation_but_blocks_graph_and_ledger_mutation": true,
+        "selected_locus_provenance_cut_fails_closed_without_unselected_fallback": true,
+        "guarded_selected_locus_write_rolls_back_exactly": true,
+        "write_owner_has_no_consequence_value_or_sg11b_scorer_input": true
+      },
+      {
+        "a7_selects_exact_real_thought_event_locus": true,
+        "selected_locus_carries_ordinary_committed_proposal_eligibility_target_provenance": true,
+        "guarded_write_commits_exact_a7_selected_thought_event": true,
+        "selected_and_unselected_loci_have_distinct_graph_produced_candidate_delta": true,
+        "plasticity_disabled_preserves_preparation_but_blocks_graph_and_ledger_mutation": true,
+        "selected_locus_provenance_cut_fails_closed_without_unselected_fallback": true,
+        "guarded_selected_locus_write_rolls_back_exactly": true,
+        "write_owner_has_no_consequence_value_or_sg11b_scorer_input": true
+      }
+    ],
+    "intact_selected_vs_unselected_bounded_delta": [
+      {
+        "source_index": 0,
+        "world": "exposure-causal",
+        "cue": -1.0,
+        "selected_stage": "early",
+        "selected_delta": 0.013162929564714432,
+        "unselected_delta": 0.019669873639941216
+      },
+      {
+        "source_index": 0,
+        "world": "exposure-causal",
+        "cue": 1.0,
+        "selected_stage": "early",
+        "selected_delta": -0.035303253680467606,
+        "unselected_delta": -0.03741227090358734
+      },
+      {
+        "source_index": 0,
+        "world": "defense-causal",
+        "cue": -1.0,
+        "selected_stage": "late",
+        "selected_delta": 0.019669873639941216,
+        "unselected_delta": 0.013162929564714432
+      },
+      {
+        "source_index": 0,
+        "world": "defense-causal",
+        "cue": 1.0,
+        "selected_stage": "late",
+        "selected_delta": -0.03741227090358734,
+        "unselected_delta": -0.035303253680467606
+      },
+      {
+        "source_index": 1,
+        "world": "exposure-causal",
+        "cue": -1.0,
+        "selected_stage": "early",
+        "selected_delta": 0.02938125841319561,
+        "unselected_delta": 0.024552149698138237
+      },
+      {
+        "source_index": 1,
+        "world": "exposure-causal",
+        "cue": 1.0,
+        "selected_stage": "early",
+        "selected_delta": -0.061870403587818146,
+        "unselected_delta": -0.06849800795316696
+      },
+      {
+        "source_index": 1,
+        "world": "defense-causal",
+        "cue": -1.0,
+        "selected_stage": "late",
+        "selected_delta": 0.024552149698138237,
+        "unselected_delta": 0.02938125841319561
+      },
+      {
+        "source_index": 1,
+        "world": "defense-causal",
+        "cue": 1.0,
+        "selected_stage": "late",
+        "selected_delta": -0.06849800795316696,
+        "unselected_delta": -0.061870403587818146
+      }
+    ],
+    "parameter_search_after_final_mechanism": false
+  },
+  "worlds": [
+    "exposure-causal",
+    "defense-causal"
+  ],
+  "arms": [
+    "intact-write",
+    "plasticity-disabled",
+    "selected-provenance-cut"
+  ],
+  "paired_root_cues": [
+    -1.0,
+    1.0
+  ],
+  "parameters": {
+    "required_sources": 7,
+    "pre_early_hidden_ticks": 3,
+    "thought_retention_ticks": 10,
+    "thought_capacity_per_subject": 16,
+    "max_parent_count": 4,
+    "reception_capacity_per_subject": 4,
+    "reception_retention_ticks": 2,
+    "effect_history_capacity_per_subject": 8,
+    "effect_history_max_age_ticks": 4,
+    "output_gate": 10.0,
+    "temperature": 0.5,
+    "transfer_amount_logit_bias": -4.0,
+    "material_amount": 1.0,
+    "ancestry_max_depth": 16,
+    "association_min_delay_ticks": 3,
+    "association_max_delay_ticks": 6,
+    "update_step_scale": 0.1,
+    "rollback_after_ticks": 2
+  },
+  "source_independence": {
+    "observable": "ordinary-contested-access-stable-draw-selected-write-v1",
+    "required_unique_sources": 8
+  },
+  "frozen_write_contract": {
+    "event_selection": "A7 historical binding only; selected event must resolve to same-event real ThoughtEvent",
+    "write_target": "selected event ordinary committed trace target/eligibility/proposal only",
+    "target_node": "ordinary REST readout node with local eligibility; no experiment direct eligibility/binding/proposal metadata writes",
+    "proposal_fact_projection": "ordinary objective fact coordinate 1 (integrity delta); no engine value semantics",
+    "association_window_ticks": [
+      3,
+      6
+    ],
+    "selected_provenance_cut": "disable only modulation-request trace contribution at the physically predeclared causal stage; unselected provenance may remain but must not be used as fallback",
+    "plasticity_disabled": "same exact selected-event preparation, no guarded ledger mutation",
+    "write_rollback_ticks": 2,
+    "signed_consequence_controls_update_sign_or_magnitude": false,
+    "sg11b_panel_scorer_used": false
+  },
+  "gates": [
+    "a7_selects_exact_real_thought_event_locus",
+    "selected_locus_carries_ordinary_committed_proposal_eligibility_target_provenance",
+    "guarded_write_commits_exact_a7_selected_thought_event",
+    "selected_and_unselected_loci_have_distinct_graph_produced_candidate_delta",
+    "plasticity_disabled_preserves_preparation_but_blocks_graph_and_ledger_mutation",
+    "selected_locus_provenance_cut_fails_closed_without_unselected_fallback",
+    "guarded_selected_locus_write_rolls_back_exactly",
+    "write_owner_has_no_consequence_value_or_sg11b_scorer_input"
+  ],
+  "interpretation_boundary": {
+    "qualified_claim": "A7-selected real ThoughtEvent can serve as the exact origin of one bounded guarded Subject-Graph write whose target, eligibility and proposal were produced by that ThoughtEvent's ordinary committed graph execution.",
+    "not_qualified": [
+      "persistent causal knowledge learning",
+      "subsequent behavioral reinforcement",
+      "credit sign or magnitude semantics",
+      "scalar reward/value",
+      "genetic inheritance of acquired content",
+      "catalytic or chronic selection"
+    ]
+  }
+}
