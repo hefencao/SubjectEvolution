@@ -820,7 +820,6 @@ def _load_trace_config(raw: Any) -> SubjectVMTraceConfig:
         token_clip=float(raw.get("token_clip", 0.0)),
         capacity_per_subject=int(raw.get("capacity_per_subject", 0)),
         retention_ticks=int(raw.get("retention_ticks", 0)),
-        carrier_schema=str(raw.get("carrier_schema", SUBJECT_VM_INTERACTION_EVENT_RECEPTION_LEGACY_CARRIER_SCHEMA)),
     )
 
 
@@ -1307,6 +1306,12 @@ def _load_interaction_event_reception_config(raw: Any) -> SubjectVMInteractionEv
         enabled=bool(raw.get("enabled", False)),
         capacity_per_subject=int(raw.get("capacity_per_subject", 0)),
         retention_ticks=int(raw.get("retention_ticks", 0)),
+        carrier_schema=str(
+            raw.get(
+                "carrier_schema",
+                SUBJECT_VM_INTERACTION_EVENT_RECEPTION_LEGACY_CARRIER_SCHEMA,
+            )
+        ),
     )
 
 
@@ -2542,8 +2547,6 @@ def _disabled_trace_payload(value: Any) -> bool:
         and float(value.get("token_clip", 0.0)) == 0.0
         and int(value.get("capacity_per_subject", 0)) == 0
         and int(value.get("retention_ticks", 0)) == 0
-        and value.get("carrier_schema", SUBJECT_VM_INTERACTION_EVENT_RECEPTION_LEGACY_CARRIER_SCHEMA)
-        == SUBJECT_VM_INTERACTION_EVENT_RECEPTION_LEGACY_CARRIER_SCHEMA
     )
 
 

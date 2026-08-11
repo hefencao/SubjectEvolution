@@ -1,11 +1,13 @@
 from __future__ import annotations
 
-from dataclasses import replace
+from dataclasses import asdict, replace
 from pathlib import Path
+import json
 
 import numpy as np
 
 from se.checkpointing import config_sha256
+from se.cfg import load_config
 from se.policy import Action
 from se.runtime.sim import Simulation
 from se.subject_vm import SubjectVMEffectEligibilityOwner
@@ -67,6 +69,23 @@ def _advance_without_interaction(sim: Simulation) -> None:
 
 def test_legacy_a6_reception_config_identity_is_unchanged() -> None:
     assert config_sha256(_cfg(7441, signed=False)) == LEGACY_A6_CONFIG_SHA_7441
+
+
+def test_resolved_config_roundtrips_legacy_and_signed_reception_schema(tmp_path: Path) -> None:
+    for index, signed in enumerate((False, True)):
+        cfg = _cfg(7450 + index, signed=signed)
+        resolved = tmp_path / f"resolved-{index}.json"
+        resolved.write_text(
+            json.dumps(asdict(cfg), ensure_ascii=False, indent=2),
+            encoding="utf-8",
+        )
+        loaded = load_config(resolved)
+        assert loaded.subject_vm.trace == cfg.subject_vm.trace
+        assert (
+            loaded.subject_vm.interaction_event_reception.carrier_schema
+            == cfg.subject_vm.interaction_event_reception.carrier_schema
+        )
+        assert config_sha256(loaded) == config_sha256(cfg)
 
 
 def test_ordinary_runtime_signed_stream_enqueues_and_delivers_next_tick(tmp_path: Path) -> None:
