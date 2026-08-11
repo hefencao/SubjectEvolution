@@ -26,7 +26,7 @@ def run(
     report: Path | None,
     *,
     suite: str = "core",
-    files_per_process: int = 2,
+    files_per_process: int = 12,
 ) -> int:
     project = project.resolve()
     discovered = sorted((project / "tests").glob("test_*.py"))
@@ -146,7 +146,7 @@ def main() -> None:
     parser.add_argument("--shards", type=int, default=3)
     parser.add_argument("--report")
     parser.add_argument("--suite", choices=TEST_SUITES, default="core")
-    parser.add_argument("--files-per-process", type=int, default=2)
+    parser.add_argument("--files-per-process", type=int, default=12)
     args = parser.parse_args()
     raise SystemExit(
         run(

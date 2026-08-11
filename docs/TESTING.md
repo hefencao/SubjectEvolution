@@ -7,6 +7,6 @@
 - `hardware`：真实设备/驱动 parity。FULL 不运行；RELEASE 由 parity 步骤单独负责。
 - `all`：仅用于测试体系维护，显式运行全部文件。
 
-FULL runner 还会把每个 shard 切成最多 2 个文件的隔离 pytest batch，避免历史测试的进程级状态在长 shard 内累积；不会并行这些 batch。
+FULL runner 还会把每个 shard 切成最多 12 个文件的隔离 pytest batch，避免历史测试的进程级状态在长 shard 内累积；不会并行这些 batch。
 
 分类权威在 `scripts/test_tiers.py`。新增测试默认归入 `core`；只有明确 study/protocol-specific 或真实硬件依赖时才能加入其他 tier。不得为了让 FULL 通过而把共享 runtime/checkpoint/config 回归移入 `research`。
