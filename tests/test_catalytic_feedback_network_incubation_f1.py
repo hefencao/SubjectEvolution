@@ -17,6 +17,8 @@ from se.experiments.catalytic_feedback_network_incubation_f1 import (
     _formal_cfg,
     _object_position,
     _prime_learning_standing_variation,
+    _neutralize_inherited_strategy_shortcut,
+    _strategy_shortcut_audit,
     _regime_high,
     _run_arm,
     _subject_vm_config,
@@ -36,6 +38,28 @@ def test_f1_subject_vm_uses_all_event_slots_and_selector_free_plasticity() -> No
     text = repr(cfg).lower()
     assert "reward" not in text
     assert "outcome_preference" not in text
+
+
+def test_f1_inherited_static_policy_shortcut_is_neutralized_without_touching_morphology(tmp_path: Path) -> None:
+    p = Parameters()
+    sim = Simulation(_formal_cfg(seed=5201, p=p), tmp_path / "sim", backend="cpu")
+    rows = np.flatnonzero(sim.entities.alive).astype(np.int32)
+    morphology_before = sim.entities.genotype[rows, : sim.policy.STRATEGY_START].copy()
+    assert np.any(
+        sim.entities.genotype[rows, sim.policy.STRATEGY_START : sim.policy.STRATEGY_STOP]
+        != 0.0
+    )
+
+    audit = _neutralize_inherited_strategy_shortcut(sim, rows)
+
+    np.testing.assert_array_equal(
+        sim.entities.genotype[rows, : sim.policy.STRATEGY_START], morphology_before
+    )
+    assert audit["nonzero_gene_count"] == 0
+    assert audit["mean_abs_strategy_gene"] == 0.0
+    assert audit["max_abs_strategy_gene"] == 0.0
+    assert _strategy_shortcut_audit(sim, rows) == audit
+    assert sim.cfg.policy.mutation_probability == 0.0
 
 
 def test_f1_route_a_disables_legacy_knowledge_evaluator_and_keeps_eight_actions() -> None:
@@ -130,6 +154,11 @@ def test_f1_short_development_has_ordinary_access_and_real_feedback_updates(tmp_
     assert row["interaction_audit"]["endogenous_subject_settlements"] > 0
     assert row["feedback_plasticity_accounting"]["updated_nodes"] + row["feedback_plasticity_accounting"]["updated_edges"] > 0
     assert row["actions_observed"] >= 6
+    assert row["initial_inherited_policy_shortcut_audit"]["nonzero_gene_count"] == 0
+    assert row["final_inherited_policy_shortcut_audit"]["nonzero_gene_count"] == 0
+    assert row["study_helper"]["inherited_linear_policy_strategy_shortcut_neutralized"] is True
+    assert row["study_helper"]["inherited_linear_policy_strategy_mutation_enabled"] is False
+    assert row["study_helper"]["systematic_action_preference_must_come_from_subject_vm_potentials"] is True
     assert row["initial_lineage_health"]["living_lineages"] == p.founders
     assert 0 < row["minimum_living_lineages_observed"] <= p.founders
     assert row["final_lineage_health"]["living_lineages"] <= row["final_alive"]
@@ -158,6 +187,15 @@ def test_f1_short_development_has_ordinary_access_and_real_feedback_updates(tmp_
     assert row["study_helper"]["response_physical_leverage_audit_subject_visible"] is False
     assert row["study_helper"]["response_physical_leverage_audit_policy_consumer"] is False
     assert row["study_helper"]["response_physical_leverage_audit_subject_graph_consumer"] is False
+    readout = row["response_policy_output_differential_audit"]
+    assert readout["response_rows"] > 0
+    assert readout["diagnostic_rows"] > 0
+    assert readout["genetic_logit_max_abs"] == 0.0
+    assert readout["mean_total_logit_span"] is not None
+    assert readout["mean_top2_logit_margin"] is not None
+    assert len(readout["response_action_fingerprint"]) == 64
+    assert readout["subject_visible"] is False
+    assert readout["policy_consumer"] is False
 
 
 def test_f1_scale_panel_preserves_opportunity_ratio() -> None:

@@ -74,7 +74,7 @@ from .subject_vm_topology_evolution_sg06a_source_health import SAFE_ENERGY_PER_C
 from .subject_vm_short_paired_study import _write_json
 
 STAGE = "FB-F1"
-DEVELOPMENT_SCHEMA = "se-catalytic-feedback-network-incubation-f1-development-v3"
+DEVELOPMENT_SCHEMA = "se-catalytic-feedback-network-incubation-f1-development-v4"
 STANDING_VARIATION_SCHEMA = "selector-free-feedback-learning-standing-variation-v1"
 ARMS = ("intact-lifetime-plasticity", "plasticity-write-cut")
 DEVELOPMENT_SEEDS = (5201, 5202, 5203, 5204)
@@ -436,6 +436,163 @@ def _backend_for_founders(founders: int) -> str:
     return "cpu" if int(founders) < 500 else "auto"
 
 
+def _strategy_shortcut_audit(sim: Simulation, rows: np.ndarray) -> dict[str, Any]:
+    """Audit the inherited linear-policy slice without reading outcomes.
+
+    F1 is intended to incubate a feedback-using network from broad Action
+    exploration.  A random inherited strategy matrix would be a direct static
+    shortcut: ecological selection could sweep an always-X/action-frequency
+    genotype without using delayed consequence feedback at all.  The audit is
+    observer-only and therefore reports only the raw inherited strategy slice.
+    """
+
+    rows = np.asarray(rows, dtype=np.int32)
+    strategy = sim.entities.genotype[
+        rows, sim.policy.STRATEGY_START : sim.policy.STRATEGY_STOP
+    ]
+    absolute = np.abs(strategy.astype(np.float64, copy=False))
+    return {
+        "schema": "f1-inherited-linear-policy-shortcut-audit-v1",
+        "rows": int(rows.size),
+        "strategy_gene_count_per_subject": int(
+            sim.policy.STRATEGY_STOP - sim.policy.STRATEGY_START
+        ),
+        "nonzero_gene_count": int(np.count_nonzero(strategy)),
+        "mean_abs_strategy_gene": float(np.mean(absolute)) if absolute.size else 0.0,
+        "max_abs_strategy_gene": float(np.max(absolute)) if absolute.size else 0.0,
+        "subject_visible": False,
+        "policy_consumer": False,
+        "subject_graph_consumer": False,
+        "reward_or_value_semantics": False,
+    }
+
+
+def _neutralize_inherited_strategy_shortcut(sim: Simulation, rows: np.ndarray) -> dict[str, Any]:
+    """Remove the static inherited Action-preference shortcut for F1.
+
+    Only the ParametricPolicy strategy slice is zeroed. Morphology/physiology
+    genes, ordinary Action masks and all eight Action identities remain
+    untouched. With policy mutation disabled by the F1 config, descendants
+    inherit the same zero strategy slice; any systematic Action preference must
+    therefore come from SubjectVM potentials rather than a frozen linear-policy
+    genotype.
+    """
+
+    if float(sim.cfg.policy.mutation_probability) != 0.0:
+        raise RuntimeError("F1 strategy-neutral route requires policy mutation_probability=0")
+    rows = np.asarray(rows, dtype=np.int32)
+    sim.entities.genotype[
+        rows, sim.policy.STRATEGY_START : sim.policy.STRATEGY_STOP
+    ] = np.float32(0.0)
+    audit = _strategy_shortcut_audit(sim, rows)
+    if audit["nonzero_gene_count"] != 0:
+        raise RuntimeError("F1 inherited policy shortcut neutralization failed")
+    return audit
+
+
+def _new_policy_readout_audit() -> dict[str, Any]:
+    return {
+        "schema": "f1-response-policy-output-differential-audit-v1",
+        "response_rows": 0,
+        "diagnostic_rows": 0,
+        "nonzero_total_logit_rows": 0,
+        "total_logit_span_sum": 0.0,
+        "total_logit_span_max": 0.0,
+        "top2_logit_margin_sum": 0.0,
+        "top2_logit_margin_max": 0.0,
+        "genetic_logit_max_abs": 0.0,
+        "selected_probability_sum": 0.0,
+        "entropy_sum": 0.0,
+        "action_words": [],
+    }
+
+
+def _observe_policy_readout(
+    audit: dict[str, Any],
+    sim: Simulation,
+    *,
+    pre_entity_ids: np.ndarray,
+    responder_ids: list[int],
+    cycle: int,
+) -> None:
+    """Observe actual response-policy output without changing policy state.
+
+    The F1-v4 inherited strategy slice is identically zero, so the ordinary
+    total policy logits are a direct readout of SubjectVM action potentials
+    (knowledge residual is disabled).  This audit only reads the already-made
+    PolicyDecision after the ordinary response step.
+    """
+
+    decision = sim.last_policy_decision
+    if decision is None:
+        return
+    action = np.asarray(decision.action)
+    audit["response_rows"] = int(audit["response_rows"]) + len(responder_ids)
+    id_to_index = {int(eid): index for index, eid in enumerate(pre_entity_ids.tolist())}
+    total_logits = None if decision.logits is None else np.asarray(decision.logits, dtype=np.float64)
+    genetic_logits = (
+        None
+        if decision.genetic_logits is None
+        else np.asarray(decision.genetic_logits, dtype=np.float64)
+    )
+    action_mask = None if decision.action_mask is None else np.asarray(decision.action_mask, dtype=bool)
+    probability = np.asarray(decision.probability, dtype=np.float64)
+    entropy = np.asarray(decision.entropy, dtype=np.float64)
+    for stable_id in responder_ids:
+        batch_index = id_to_index.get(int(stable_id))
+        if batch_index is None or batch_index >= action.shape[0]:
+            continue
+        chosen = int(action[batch_index])
+        audit["action_words"].append(f"{cycle}:{int(stable_id)}:{chosen}")
+        if total_logits is None or action_mask is None:
+            continue
+        allowed = total_logits[batch_index][action_mask[batch_index]]
+        if allowed.size == 0:
+            continue
+        audit["diagnostic_rows"] = int(audit["diagnostic_rows"]) + 1
+        span = float(np.max(allowed) - np.min(allowed))
+        audit["total_logit_span_sum"] = float(audit["total_logit_span_sum"]) + span
+        audit["total_logit_span_max"] = max(float(audit["total_logit_span_max"]), span)
+        if np.any(np.abs(allowed) > 1e-12):
+            audit["nonzero_total_logit_rows"] = int(audit["nonzero_total_logit_rows"]) + 1
+        ordered = np.sort(allowed)
+        margin = float(ordered[-1] - ordered[-2]) if ordered.size >= 2 else 0.0
+        audit["top2_logit_margin_sum"] = float(audit["top2_logit_margin_sum"]) + margin
+        audit["top2_logit_margin_max"] = max(float(audit["top2_logit_margin_max"]), margin)
+        audit["selected_probability_sum"] = float(audit["selected_probability_sum"]) + float(
+            probability[batch_index]
+        )
+        audit["entropy_sum"] = float(audit["entropy_sum"]) + float(entropy[batch_index])
+        if genetic_logits is not None:
+            audit["genetic_logit_max_abs"] = max(
+                float(audit["genetic_logit_max_abs"]),
+                float(np.max(np.abs(genetic_logits[batch_index]))),
+            )
+
+
+def _finalize_policy_readout_audit(audit: dict[str, Any]) -> dict[str, Any]:
+    result = dict(audit)
+    words = result.pop("action_words")
+    count = int(result["diagnostic_rows"])
+    result["mean_total_logit_span"] = (
+        float(result["total_logit_span_sum"]) / count if count else None
+    )
+    result["mean_top2_logit_margin"] = (
+        float(result["top2_logit_margin_sum"]) / count if count else None
+    )
+    result["mean_selected_probability"] = (
+        float(result["selected_probability_sum"]) / count if count else None
+    )
+    result["mean_entropy"] = float(result["entropy_sum"]) / count if count else None
+    result["response_action_fingerprint"] = hashlib.sha256("\n".join(words).encode()).hexdigest()
+    result["subject_visible"] = False
+    result["policy_consumer"] = False
+    result["subject_graph_consumer"] = False
+    result["random_stream_consumer"] = False
+    result["reward_or_value_semantics"] = False
+    return result
+
+
 def _refill_once(sim: Simulation, p: Parameters) -> None:
     sim.environment.object_store.material_state[:, :] = np.float32(
         p.material_per_channel_per_object
@@ -734,9 +891,12 @@ def _run_arm(*, seed: int, arm: str, output_root: Path, p: Parameters) -> dict[s
     requested_backend = _backend_for_founders(p.founders)
     sim = Simulation(cfg, output_root / f"{seed}_{arm}", backend=requested_backend)
     initial = np.flatnonzero(sim.entities.alive).astype(np.int32)
-    # Equal detection support; no response/value gene is forced.
+    # Equal detection support.  The inherited linear-policy strategy slice is
+    # deliberately neutralized: otherwise founder-specific static Action biases
+    # are a direct shortcut around the feedback-learning route.
     sim.entities.genotype[initial, 0] = np.float32(1.0)
     sim.entities.information_store[initial] = np.float32(1.0)
+    initial_strategy_shortcut_audit = _neutralize_inherited_strategy_shortcut(sim, initial)
     standing = _prime_learning_standing_variation(sim, initial, seed=seed, p=p)
     starting = _phenotype_metrics(sim)
     initial_lineage_health = _lineage_health(sim)
@@ -761,6 +921,7 @@ def _run_arm(*, seed: int, arm: str, output_root: Path, p: Parameters) -> dict[s
     contest_regime_high_cycles = 0
     contest_regime_low_cycles = 0
     response_leverage_raw = _new_response_leverage_audit()
+    response_policy_readout_raw = _new_policy_readout_audit()
 
     for cycle in range(p.cycles):
         high = _regime_high(seed, cycle, p)
@@ -796,6 +957,13 @@ def _run_arm(*, seed: int, arm: str, output_root: Path, p: Parameters) -> dict[s
         pre_active = np.flatnonzero(sim.entities.alive).astype(np.int32)
         pre_entity_ids = sim.entities.entity_id[pre_active].copy()
         sim.step()
+        _observe_policy_readout(
+            response_policy_readout_raw,
+            sim,
+            pre_entity_ids=pre_entity_ids,
+            responder_ids=responders,
+            cycle=cycle,
+        )
         if not intact:
             write_cut_reverted_l1 += _clear_acquired_write(sim)
         phase_lineage = _lineage_health(sim)
@@ -1020,6 +1188,12 @@ def _run_arm(*, seed: int, arm: str, output_root: Path, p: Parameters) -> dict[s
                 original_responder_resource_gain += gain
 
         if (cycle + 1) % p.diagnostic_interval_cycles == 0 or cycle + 1 == p.cycles:
+            living_for_shortcut_audit = np.flatnonzero(sim.entities.alive).astype(np.int32)
+            shortcut_audit = _strategy_shortcut_audit(sim, living_for_shortcut_audit)
+            if shortcut_audit["nonzero_gene_count"] != 0:
+                raise RuntimeError(
+                    "F1 inherited linear-policy shortcut reappeared during ecology"
+                )
             trajectory.append(_trajectory_snapshot(sim, cycle=cycle + 1))
 
     final = _phenotype_metrics(sim)
@@ -1027,6 +1201,9 @@ def _run_arm(*, seed: int, arm: str, output_root: Path, p: Parameters) -> dict[s
     storage = sim.subject_vm.storage
     assert storage is not None
     living_rows = np.flatnonzero(sim.entities.alive).astype(np.int32)
+    final_strategy_shortcut_audit = _strategy_shortcut_audit(sim, living_rows)
+    if final_strategy_shortcut_audit["nonzero_gene_count"] != 0:
+        raise RuntimeError("F1 final population regained a static inherited-policy shortcut")
     final_lifetime_acquired_delta_l1 = float(
         np.sum(np.abs(storage.node_learned_bias_delta[living_rows]), dtype=np.float64)
         + np.sum(
@@ -1065,6 +1242,8 @@ def _run_arm(*, seed: int, arm: str, output_root: Path, p: Parameters) -> dict[s
         "deaths": int(sim.total_deaths),
         "action_counts": action_counts,
         "actions_observed": actions_observed,
+        "initial_inherited_policy_shortcut_audit": initial_strategy_shortcut_audit,
+        "final_inherited_policy_shortcut_audit": final_strategy_shortcut_audit,
         "response_action_counts_high_regime": response_actions_high.tolist(),
         "response_action_counts_low_regime": response_actions_low.tolist(),
         "response_custody_modes_high_regime": response_modes_high.tolist(),
@@ -1081,6 +1260,9 @@ def _run_arm(*, seed: int, arm: str, output_root: Path, p: Parameters) -> dict[s
         "role_schedule_fingerprint": hashlib.sha256("\n".join(role_words).encode()).hexdigest(),
         "response_physical_leverage_audit": _finalize_response_leverage_audit(
             response_leverage_raw
+        ),
+        "response_policy_output_differential_audit": _finalize_policy_readout_audit(
+            response_policy_readout_raw
         ),
         "interaction_audit": interaction,
         "custody_audit": custody_audit,
@@ -1102,6 +1284,9 @@ def _run_arm(*, seed: int, arm: str, output_root: Path, p: Parameters) -> dict[s
             "resource_access_after_contest_uses_ordinary_oi1_only": True,
             "access_phase_stages_current_carrier_only": True,
             "all_eight_actions_remain_policy_candidates_subject_to_ordinary_masks": True,
+            "inherited_linear_policy_strategy_shortcut_neutralized": True,
+            "inherited_linear_policy_strategy_mutation_enabled": False,
+            "systematic_action_preference_must_come_from_subject_vm_potentials": True,
             "lifetime_acquired_parameter_delta_inherited": False,
             "ecological_learning_structure_mutation_enabled": True,
             "standing_and_ecological_mutation_timescales_separated": True,
@@ -1126,6 +1311,8 @@ def _run_arm(*, seed: int, arm: str, output_root: Path, p: Parameters) -> dict[s
             "response_physical_leverage_audit_subject_visible": False,
             "response_physical_leverage_audit_policy_consumer": False,
             "response_physical_leverage_audit_subject_graph_consumer": False,
+            "response_policy_output_differential_audit_subject_visible": False,
+            "response_policy_output_differential_audit_policy_consumer": False,
         },
     }
 
@@ -1189,7 +1376,7 @@ def run_development(
         "records": records,
         "paired_summary": by_seed,
         "claim_boundary": (
-            "Development only.  This can diagnose exposure, standing-variation, ordinary physical leverage and whether selector-free lifetime plasticity begins to alter behavior/lifecycle.  It cannot qualify reinforcement learning, attribution, ThoughtEvent credit, propagated knowledge or inherited acquired content."
+            "Development only.  This can diagnose exposure, standing-variation, ordinary physical leverage, static-policy-shortcut removal and whether selector-free lifetime plasticity begins to alter behavior/lifecycle.  It cannot qualify reinforcement learning, attribution, ThoughtEvent credit, propagated knowledge or inherited acquired content."
         ),
     }
     _write_json(output, payload)
