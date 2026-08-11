@@ -27,3 +27,9 @@ R11 不使用旧 SG-11B panel score。A7 只给出 causal Action event identity�
 ## 解释边界
 
 通过只资格化：`real ThoughtEvent locus -> ordinary historical proposal/eligibility/target -> bounded guarded write`。它仍不证明该写入形成了持久因果知识，也不证明后续 policy/Action 已改变；credit 的“正负/大小”、reward/value、遗传 acquired content 与催化选择仍未授权。下一层才应检验这一 selected-locus write 是否能显化为后续普通行为变化。
+
+## 正式结果
+
+正式 8-source panel：`7/8` source 通过，冻结要求为 `7/8`，因此结果为 `QUALIFIED-SELECTED-THOUGHTEVENT-CAUSAL-GUARDED-WRITE`。A7 精确 real-ThoughtEvent locus、ordinary committed provenance、selected-provenance cut no-fallback、rollback 与 no-value/no-SG-11B 输入均为 8/8；actual guarded write、selected/unselected graph-produced candidate delta 与 plasticity-disabled paired preparation 为 7/8。唯一未通过 source 的 cue=-1 ordinary graph proposal×eligibility 候选低于既有 `min_abs_delta=0.005`，update-safety 正确返回 `update-not-proposed`；未修改阈值、seed、target 或 gate。`--max-workers 8` 与 `4` 去掉 execution metadata 后 scientific payload exact。
+
+该资格只证明 **A7 selected real ThoughtEvent → 该 locus 自身 ordinary historical eligibility/target/proposal → bounded guarded write**。它尚不证明该写入在后续 ordinary policy/Action 中产生学习显化，也不授权 consequence-value credit、reward、RL、遗传或催化选择。下一门为 R12：检验 selected-locus write 是否因果改变后续普通行为。

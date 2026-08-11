@@ -1,0 +1,55 @@
+{
+  "schema": "se-subject-vm-thought-event-sg11r11-selected-locus-causal-write-assessment-v1",
+  "stage": "SG-11R11",
+  "status": "QUALIFIED-SELECTED-THOUGHTEVENT-CAUSAL-GUARDED-WRITE",
+  "qualified": true,
+  "qualified_sources": 7,
+  "required_sources": 7,
+  "gate_counts": {
+    "a7_selects_exact_real_thought_event_locus": 8,
+    "selected_locus_carries_ordinary_committed_proposal_eligibility_target_provenance": 8,
+    "guarded_write_commits_exact_a7_selected_thought_event": 7,
+    "selected_and_unselected_loci_have_distinct_graph_produced_candidate_delta": 7,
+    "plasticity_disabled_preserves_preparation_but_blocks_graph_and_ledger_mutation": 7,
+    "selected_locus_provenance_cut_fails_closed_without_unselected_fallback": 8,
+    "guarded_selected_locus_write_rolls_back_exactly": 8,
+    "write_owner_has_no_consequence_value_or_sg11b_scorer_input": 8
+  },
+  "source_independence": true,
+  "target_sha256": "5d2b95758356d7b4eef8cf7a678c2a2fc80068e372ced6118aee8614680cf011",
+  "raw_result_sha256": "57e6d133a2f213f61c59f5ac390d32337c9efd34a2ef2e2eeeb027679a5bcb81",
+  "parallel_execution_equivalence": {
+    "workers_compared": [
+      8,
+      4
+    ],
+    "scientific_payload_equal_after_removing_execution_metadata": true,
+    "canonical_scientific_payload_sha256": "b82e9b4b00886c8f95e04ffb595d99fe3b83aa5e8d7f15b554dd15c2a07b4225"
+  },
+  "qualified_claim": "An A7-selected real causal ThoughtEvent can serve as the exact historical origin of a bounded guarded Subject-Graph write using only that ThoughtEvent's ordinary committed local eligibility, exact target binding and graph-produced family proposal; the selected locus is the write authority and unselected provenance cannot substitute when selected provenance is cut.",
+  "formal_boundary_observation": {
+    "failed_source_index": 0,
+    "failed_seed": 350160615,
+    "interpretation": "The sole non-qualified source retained exact A7 ThoughtEvent selection and committed provenance, but cue=-1 graph-produced candidate deltas were below the pre-existing update-safety min_abs_delta=0.005 (early≈0.00484125, late≈0.000614891), so guarded preparation correctly returned update-not-proposed. No threshold or frozen target parameter was changed.",
+    "does_not_indicate_attribution_misselection": true,
+    "does_not_indicate_provenance_absence": true
+  },
+  "write_ownership": {
+    "event_selection_authority": "A7 selected causal ThoughtEvent event identity",
+    "target_source": "ordinary committed historical target binding of the selected ThoughtEvent",
+    "eligibility_source": "ordinary committed local eligibility of the selected ThoughtEvent",
+    "proposal_source": "ordinary graph-produced family proposal of the selected ThoughtEvent",
+    "delayed_signed_consequence_controls_write_sign_or_magnitude": false,
+    "sg11b_panel_scorer_used": false,
+    "reward_value_fitness_input": false
+  },
+  "not_qualified": [
+    "persistent causal knowledge retention beyond the guarded temporary-write/rollback contract",
+    "subsequent ordinary policy or Action change caused by the selected-locus write",
+    "reinforcement-learning semantics or credit sign/magnitude derived from consequence value",
+    "scalar reward or externally defined value",
+    "genetic inheritance of acquired causal content",
+    "catalytic or chronic evolutionary selection caused by this write"
+  ],
+  "next_experiment": "SG-11R12 should test whether the R11 A7-selected-locus guarded write causally changes a later ordinary policy/Action under paired intact, plasticity-disabled, selected-provenance-cut and rollback/revert controls, without introducing a synthetic behavior actuator or allowing delayed consequence value to set update sign/magnitude."
+}
