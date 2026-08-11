@@ -61,7 +61,12 @@ from ..subject_vm import (
     SubjectVMTraceConfig,
     validate_subject_vm_config,
 )
-from ..subject_vm.config import SUBJECT_VM_INTERACTION_EVENT_RECEPTION_SIGNED_CARRIER_SCHEMA
+from ..subject_vm.config import (
+    SUBJECT_VM_FEEDBACK_ACTION_WIDTH,
+    SUBJECT_VM_FEEDBACK_EVENT_WIDTH,
+    SUBJECT_VM_INTERACTION_EVENT_CARRIER_WIDTH,
+    SUBJECT_VM_INTERACTION_EVENT_RECEPTION_SIGNED_CARRIER_SCHEMA,
+)
 from ..subject_vm.storage import LOCAL_ELIGIBILITY_FLAG
 from ..subjects.object_custody_action import SUBJECT_OBJECT_CUSTODY_ACTION_SCHEMA
 from ..env.object_custody import ObjectCustodyMode, ObjectCustodyTransition
@@ -841,6 +846,103 @@ def _finalize_response_leverage_audit(
     }
 
 
+def _feedback_structure_coordinate_audit(sim: Simulation) -> dict[str, Any]:
+    """Observer-only structural audit of graph-visible feedback coordinates.
+
+    This reuses the same coordinate partition already exercised by FB-I5/FB-M1
+    instead of inventing a new selector. It does not ask whether a coordinate is
+    good/bad; it only reports whether surviving hereditary feedback paths cover
+    previous-Action, Objective-Fact, or delayed interaction-carrier coordinates
+    and which ordinary Action output node those direct paths can reach.
+    """
+
+    storage = sim.subject_vm.storage
+    rows = np.flatnonzero(sim.entities.alive).astype(np.int32)
+    classes = (
+        "previous_action",
+        "objective_fact",
+        "interaction_presence",
+        "interaction_signed_delta",
+        "other",
+    )
+    counts = {name: 0 for name in classes}
+    nonzero_gate_counts = {name: 0 for name in classes}
+    abs_gate_mass = {name: 0.0 for name in classes}
+    direct_output_abs_mass = {name: [0.0] * len(Action) for name in classes}
+    output_local_plasticity_count = [0] * len(Action)
+    output_local_plasticity_abs_gate_mass = [0.0] * len(Action)
+    if storage is None or rows.size == 0:
+        return {
+            "schema": "f1-feedback-structure-coordinate-audit-v1",
+            "alive": int(rows.size),
+            "path_count_by_coordinate_class": counts,
+            "nonzero_gate_path_count_by_coordinate_class": nonzero_gate_counts,
+            "abs_feedback_gate_mass_by_coordinate_class": abs_gate_mass,
+            "direct_feedback_to_action_output_abs_mass": direct_output_abs_mass,
+            "output_node_local_plasticity_count_by_action": output_local_plasticity_count,
+            "output_node_local_plasticity_abs_gate_mass_by_action": output_local_plasticity_abs_gate_mass,
+            "subject_visible": False,
+            "policy_consumer": False,
+            "subject_graph_consumer": False,
+            "reward_or_value_semantics": False,
+        }
+
+    interaction_start = int(SUBJECT_VM_FEEDBACK_EVENT_WIDTH)
+    interaction_stop = interaction_start + int(
+        storage.cfg.feedback_ingress.interaction_event_slots
+    ) * int(SUBJECT_VM_INTERACTION_EVENT_CARRIER_WIDTH)
+
+    def classify(port: int) -> str:
+        if 0 <= port < int(SUBJECT_VM_FEEDBACK_ACTION_WIDTH):
+            return "previous_action"
+        if int(SUBJECT_VM_FEEDBACK_ACTION_WIDTH) <= port < int(SUBJECT_VM_FEEDBACK_EVENT_WIDTH):
+            return "objective_fact"
+        if interaction_start <= port < interaction_stop:
+            relative = port - interaction_start
+            return "interaction_presence" if relative % int(SUBJECT_VM_INTERACTION_EVENT_CARRIER_WIDTH) == 0 else "interaction_signed_delta"
+        return "other"
+
+    for row in rows.tolist():
+        for node in np.flatnonzero(storage.node_expressed[row]).tolist():
+            output = int(storage.node_output_port[row, node])
+            if 0 <= output < len(Action) and (
+                int(storage.node_plasticity_flags[row, node]) & int(LOCAL_ELIGIBILITY_FLAG)
+            ):
+                output_local_plasticity_count[output] += 1
+                output_local_plasticity_abs_gate_mass[output] += abs(
+                    float(storage.node_eligibility_gate[row, node])
+                    * float(storage.node_output_gate[row, node])
+                )
+            port = int(storage.node_feedback_port[row, node])
+            if port < 0:
+                continue
+            name = classify(port)
+            gate = float(storage.node_feedback_gate[row, node])
+            counts[name] += 1
+            abs_gate_mass[name] += abs(gate)
+            if gate != 0.0:
+                nonzero_gate_counts[name] += 1
+            if 0 <= output < len(Action):
+                direct_output_abs_mass[name][output] += abs(
+                    gate * float(storage.node_output_gate[row, node])
+                )
+
+    return {
+        "schema": "f1-feedback-structure-coordinate-audit-v1",
+        "alive": int(rows.size),
+        "path_count_by_coordinate_class": counts,
+        "nonzero_gate_path_count_by_coordinate_class": nonzero_gate_counts,
+        "abs_feedback_gate_mass_by_coordinate_class": abs_gate_mass,
+        "direct_feedback_to_action_output_abs_mass": direct_output_abs_mass,
+        "output_node_local_plasticity_count_by_action": output_local_plasticity_count,
+        "output_node_local_plasticity_abs_gate_mass_by_action": output_local_plasticity_abs_gate_mass,
+        "subject_visible": False,
+        "policy_consumer": False,
+        "subject_graph_consumer": False,
+        "reward_or_value_semantics": False,
+    }
+
+
 def _learning_structure_diversity(sim: Simulation) -> dict[str, Any]:
     storage = sim.subject_vm.storage
     rows = np.flatnonzero(sim.entities.alive).astype(np.int32)
@@ -876,6 +978,7 @@ def _trajectory_snapshot(sim: Simulation, *, cycle: int) -> dict[str, Any]:
         "lineage_health": _lineage_health(sim),
         "phenotype": _phenotype_metrics(sim),
         "learning_structure_diversity": _learning_structure_diversity(sim),
+        "feedback_structure_coordinate_audit": _feedback_structure_coordinate_audit(sim),
         "births": int(sim.total_births),
         "deaths": int(sim.total_deaths),
         "feedback_mutation_accounting": asdict(sim.subject_vm.feedback_ingress_accounting),
@@ -1231,6 +1334,7 @@ def _run_arm(*, seed: int, arm: str, output_root: Path, p: Parameters) -> dict[s
         "standing_variation": standing,
         "starting_phenotype": starting,
         "final_phenotype": final,
+        "final_feedback_structure_coordinate_audit": _feedback_structure_coordinate_audit(sim),
         "initial_lineage_health": initial_lineage_health,
         "final_lineage_health": final_lineage_health,
         "trajectory": trajectory,
@@ -1264,6 +1368,9 @@ def _run_arm(*, seed: int, arm: str, output_root: Path, p: Parameters) -> dict[s
         "response_policy_output_differential_audit": _finalize_policy_readout_audit(
             response_policy_readout_raw
         ),
+        # Private development-only payload removed by run_development after
+        # paired action comparison; never serialized into the result JSON.
+        "_response_action_words": list(response_policy_readout_raw["action_words"]),
         "interaction_audit": interaction,
         "custody_audit": custody_audit,
         "feedback_accounting": asdict(sim.subject_vm.feedback_ingress_accounting),
@@ -1313,6 +1420,8 @@ def _run_arm(*, seed: int, arm: str, output_root: Path, p: Parameters) -> dict[s
             "response_physical_leverage_audit_subject_graph_consumer": False,
             "response_policy_output_differential_audit_subject_visible": False,
             "response_policy_output_differential_audit_policy_consumer": False,
+            "feedback_structure_coordinate_audit_subject_visible": False,
+            "feedback_structure_coordinate_audit_policy_consumer": False,
         },
     }
 
@@ -1358,6 +1467,19 @@ def run_development(
         pair = {row["arm"]: row for row in records if int(row["seed"]) == int(seed)}
         intact = pair[ARMS[0]]
         cut = pair[ARMS[1]]
+        def _action_map_from_words(words: list[str]) -> dict[tuple[int, int], int]:
+            parsed: dict[tuple[int, int], int] = {}
+            for word in words:
+                cycle_text, entity_text, action_text = str(word).split(":", 2)
+                parsed[(int(cycle_text), int(entity_text))] = int(action_text)
+            return parsed
+
+        intact_actions = _action_map_from_words(intact["_response_action_words"])
+        cut_actions = _action_map_from_words(cut["_response_action_words"])
+        shared_slots = sorted(set(intact_actions) & set(cut_actions))
+        paired_action_divergences = sum(
+            intact_actions[key] != cut_actions[key] for key in shared_slots
+        )
         by_seed[str(seed)] = {
             "intact_minus_cut_final_alive": int(intact["final_alive"]) - int(cut["final_alive"]),
             "intact_minus_cut_births": int(intact["births"]) - int(cut["births"]),
@@ -1365,7 +1487,16 @@ def run_development(
             "intact_lifetime_updates": int(intact["feedback_plasticity_accounting"]["updated_nodes"]) + int(intact["feedback_plasticity_accounting"]["updated_edges"]),
             "intact_l1_delta": float(intact["feedback_plasticity_accounting"]["total_applied_l1_delta"]),
             "both_arms_all_eight_actions_observed": bool(intact["actions_observed"] == len(Action) and cut["actions_observed"] == len(Action)),
+            "paired_response_shared_slots": int(len(shared_slots)),
+            "paired_response_action_divergences": int(paired_action_divergences),
+            "paired_response_action_divergence_fraction": (
+                float(paired_action_divergences / len(shared_slots)) if shared_slots else None
+            ),
+            "intact_only_response_slots": int(len(set(intact_actions) - set(cut_actions))),
+            "cut_only_response_slots": int(len(set(cut_actions) - set(intact_actions))),
         }
+    for row in records:
+        row.pop("_response_action_words", None)
     payload = {
         "schema": DEVELOPMENT_SCHEMA,
         "stage": STAGE,

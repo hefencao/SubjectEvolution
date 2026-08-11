@@ -13,6 +13,7 @@ from se.experiments.catalytic_feedback_network_incubation_f1 import (
     Parameters,
     _action_map,
     _backend_for_founders,
+    _feedback_structure_coordinate_audit,
     _contest_slot,
     _formal_cfg,
     _object_position,
@@ -130,6 +131,24 @@ def test_f1_neutral_standing_variation_is_structural_and_leaves_dynamic_eligibil
     assert np.any((storage.plasticity_flags[rows] & LOCAL_ELIGIBILITY_FLAG) != 0)
 
 
+def test_f1_feedback_structure_coordinate_audit_partitions_all_paths(tmp_path: Path) -> None:
+    p = Parameters()
+    sim = Simulation(_formal_cfg(seed=5201, p=p), tmp_path / "sim", backend="cpu")
+    rows = np.flatnonzero(sim.entities.alive).astype(np.int32)
+    _neutralize_inherited_strategy_shortcut(sim, rows)
+    _prime_learning_standing_variation(sim, rows, seed=5201, p=p)
+    audit = _feedback_structure_coordinate_audit(sim)
+    phenotype_paths = int(np.count_nonzero(
+        sim.subject_vm.storage.node_expressed[rows]
+        & (sim.subject_vm.storage.node_feedback_port[rows] >= 0)
+    ))
+    assert sum(audit["path_count_by_coordinate_class"].values()) == phenotype_paths
+    assert audit["path_count_by_coordinate_class"]["previous_action"] > 0
+    assert audit["path_count_by_coordinate_class"]["objective_fact"] > 0
+    assert audit["path_count_by_coordinate_class"]["interaction_presence"] + audit["path_count_by_coordinate_class"]["interaction_signed_delta"] > 0
+    assert sum(audit["output_node_local_plasticity_count_by_action"]) > 0
+
+
 def test_f1_short_development_has_ordinary_access_and_real_feedback_updates(tmp_path: Path) -> None:
     p = replace(Parameters(), cycles=8)
     row = _run_arm(seed=5201, arm=ARMS[0], output_root=tmp_path, p=p)
@@ -159,6 +178,12 @@ def test_f1_short_development_has_ordinary_access_and_real_feedback_updates(tmp_
     assert row["study_helper"]["inherited_linear_policy_strategy_shortcut_neutralized"] is True
     assert row["study_helper"]["inherited_linear_policy_strategy_mutation_enabled"] is False
     assert row["study_helper"]["systematic_action_preference_must_come_from_subject_vm_potentials"] is True
+    structure = row["final_feedback_structure_coordinate_audit"]
+    assert structure["subject_visible"] is False
+    assert structure["policy_consumer"] is False
+    assert sum(structure["path_count_by_coordinate_class"].values()) == row["final_phenotype"]["feedback_path_count"]
+    assert len(structure["direct_feedback_to_action_output_abs_mass"]["interaction_presence"]) == len(Action)
+    assert len(structure["output_node_local_plasticity_count_by_action"]) == len(Action)
     assert row["initial_lineage_health"]["living_lineages"] == p.founders
     assert 0 < row["minimum_living_lineages_observed"] <= p.founders
     assert row["final_lineage_health"]["living_lineages"] <= row["final_alive"]
@@ -196,6 +221,23 @@ def test_f1_short_development_has_ordinary_access_and_real_feedback_updates(tmp_
     assert len(readout["response_action_fingerprint"]) == 64
     assert readout["subject_visible"] is False
     assert readout["policy_consumer"] is False
+
+
+def test_f1_development_reports_paired_response_action_divergence_without_serializing_words(tmp_path: Path) -> None:
+    result = run_development(
+        seeds=(5201,),
+        output=tmp_path / "development.json",
+        cycles=8,
+        max_workers=1,
+        population_scale=1,
+    )
+    pair = result["paired_summary"]["5201"]
+    assert pair["paired_response_shared_slots"] > 0
+    assert 0 <= pair["paired_response_action_divergences"] <= pair["paired_response_shared_slots"]
+    fraction = pair["paired_response_action_divergence_fraction"]
+    assert fraction is not None and 0.0 <= float(fraction) <= 1.0
+    assert all("_response_action_words" not in row for row in result["records"])
+    assert "_response_action_words" not in (tmp_path / "development.json").read_text()
 
 
 def test_f1_scale_panel_preserves_opportunity_ratio() -> None:
