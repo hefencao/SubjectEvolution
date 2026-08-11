@@ -18,11 +18,25 @@ from .config import (
     SUBJECT_VM_FEEDBACK_ACTION_WIDTH,
     SUBJECT_VM_FEEDBACK_EVENT_WIDTH,
     SUBJECT_VM_INTERACTION_EVENT_CARRIER_WIDTH,
+    SUBJECT_VM_KNOWLEDGE_RESPONSE_CARRIER_WIDTH,
+    SUBJECT_VM_KNOWLEDGE_RESPONSE_CONTEXT_BITS,
+    SUBJECT_VM_KNOWLEDGE_RESPONSE_OUTCOME_WIDTH,
     SUBJECT_VM_MODULATION_FACT_WIDTH,
     subject_vm_feedback_event_width,
 )
 from .modulation import objective_fact_vector
 from .trace import SubjectVMObjectiveEventBatch
+
+
+
+class _KnowledgeResponseObservation(Protocol):
+    tick: int
+    holder_subject_ids: np.ndarray
+    holder_starts: np.ndarray
+    holder_counts: np.ndarray
+    context_keys: np.ndarray
+    action_ids: np.ndarray
+    outcome_vectors: np.ndarray
 
 class _InteractionReceptionBatch(Protocol):
     tick: int
@@ -185,6 +199,7 @@ def read_latest_objective_feedback(
     tick: int,
     fact_clip: float,
     interaction_reception: _InteractionReceptionBatch | None = None,
+    knowledge_response: _KnowledgeResponseObservation | None = None,
 ) -> SubjectVMFeedbackIngressBatch:
     """Read the latest settled event only when it strictly predates activation."""
     normalized = storage._rows(rows)
@@ -281,6 +296,65 @@ def read_latest_objective_feedback(
             values[row_index, start:stop] = carriers[reception_index]
             used_slots[row_index] = np.int16(slot + 1)
             selected[row_index] = True
+
+    knowledge_slots = int(storage.cfg.feedback_ingress.knowledge_response_slots)
+    if knowledge_slots:
+        if knowledge_response is None:
+            raise ValueError("knowledge response slots require current knowledge observation")
+        if int(knowledge_response.tick) > int(tick):
+            raise ValueError("knowledge response observation cannot come from the future")
+        holders = np.asarray(knowledge_response.holder_subject_ids, dtype=np.uint64)
+        starts = np.asarray(knowledge_response.holder_starts, dtype=np.int32)
+        counts = np.asarray(knowledge_response.holder_counts, dtype=np.int32)
+        contexts = np.asarray(knowledge_response.context_keys, dtype=np.uint64)
+        knowledge_actions = np.asarray(knowledge_response.action_ids, dtype=np.int16)
+        outcomes = np.asarray(knowledge_response.outcome_vectors, dtype=np.float32)
+        if holders.shape != starts.shape or holders.shape != counts.shape:
+            raise ValueError("knowledge response holder segments are malformed")
+        if contexts.shape != knowledge_actions.shape or outcomes.shape != (contexts.size, SUBJECT_VM_KNOWLEDGE_RESPONSE_OUTCOME_WIDTH):
+            raise ValueError("knowledge response copy arrays are malformed")
+        if np.any(holders == 0) or np.any(counts < 0) or np.any(starts < 0):
+            raise ValueError("knowledge response holder segments contain invalid identities")
+        if np.any(knowledge_actions < 0) or np.any(knowledge_actions >= SUBJECT_VM_FEEDBACK_ACTION_WIDTH):
+            raise ValueError("knowledge response action identity is outside Action width")
+        if np.any(~np.isfinite(outcomes)):
+            raise ValueError("knowledge response outcomes must be finite")
+        holder_segment = {
+            int(holder): (int(start), int(count))
+            for holder, start, count in zip(holders.tolist(), starts.tolist(), counts.tolist(), strict=True)
+        }
+        base = SUBJECT_VM_FEEDBACK_EVENT_WIDTH + (
+            int(storage.cfg.feedback_ingress.interaction_event_slots)
+            * SUBJECT_VM_INTERACTION_EVENT_CARRIER_WIDTH
+        )
+        outcome_clip = float(storage.cfg.feedback_ingress.knowledge_outcome_clip)
+        for row_index, row in enumerate(normalized.tolist()):
+            segment = holder_segment.get(int(storage.owner_subject_id[row]))
+            if segment is None:
+                continue
+            start, count = segment
+            if count > knowledge_slots:
+                raise ValueError(
+                    "knowledge response holder copy count exceeds configured all-copy slots"
+                )
+            if start + count > contexts.size:
+                raise ValueError("knowledge response holder segment exceeds copy arrays")
+            for slot in range(count):
+                copy_row = start + slot
+                carrier_start = base + slot * SUBJECT_VM_KNOWLEDGE_RESPONSE_CARRIER_WIDTH
+                context = int(contexts[copy_row])
+                for bit in range(SUBJECT_VM_KNOWLEDGE_RESPONSE_CONTEXT_BITS):
+                    values[row_index, carrier_start + bit] = np.float32((context >> bit) & 1)
+                action_start = carrier_start + SUBJECT_VM_KNOWLEDGE_RESPONSE_CONTEXT_BITS
+                values[row_index, action_start + int(knowledge_actions[copy_row])] = np.float32(1.0)
+                outcome_start = action_start + SUBJECT_VM_FEEDBACK_ACTION_WIDTH
+                values[
+                    row_index, outcome_start : outcome_start + SUBJECT_VM_KNOWLEDGE_RESPONSE_OUTCOME_WIDTH
+                ] = np.clip(
+                    outcomes[copy_row], -outcome_clip, outcome_clip
+                ).astype(np.float32)
+            if count:
+                selected[row_index] = True
 
     return SubjectVMFeedbackIngressBatch(
         tick=int(tick),

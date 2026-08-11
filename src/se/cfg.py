@@ -3418,6 +3418,30 @@ def validate_config(cfg: SimulationConfig) -> None:
         raise ValueError("knowledge.learning_enabled requires knowledge.enabled")
     if cfg.knowledge.enabled and cfg.knowledge.holder_capacity_bytes <= 0:
         raise ValueError("enabled knowledge requires a positive holder_capacity_bytes")
+    knowledge_response_slots = int(cfg.subject_vm.feedback_ingress.knowledge_response_slots)
+    if knowledge_response_slots > 0:
+        if not cfg.knowledge.enabled:
+            raise ValueError("subject_vm knowledge response ingress requires knowledge.enabled")
+        if cfg.knowledge.policy_influence_enabled:
+            raise ValueError(
+                "subject_vm knowledge response ingress forbids legacy knowledge policy influence"
+            )
+        if cfg.knowledge.sparse_selection_enabled:
+            raise ValueError(
+                "subject_vm knowledge response ingress forbids legacy sparse knowledge selection"
+            )
+        minimum_copy_bytes = int(cfg.knowledge.encoded_bytes_per_copy)
+        if cfg.knowledge.latent_policy_enabled:
+            minimum_copy_bytes = int(cfg.knowledge.latent_base_encoded_bytes) + int(
+                min(cfg.knowledge.latent_length_levels)
+            ) * int(cfg.knowledge.latent_bytes_per_value)
+        maximum_holder_copies = int(cfg.knowledge.holder_capacity_bytes) // max(
+            minimum_copy_bytes, 1
+        )
+        if knowledge_response_slots < maximum_holder_copies:
+            raise ValueError(
+                "subject_vm knowledge response ingress must expose all physically possible holder copies"
+            )
     if not isinstance(cfg.knowledge.policy_influence_enabled, bool):
         raise ValueError("knowledge.policy_influence_enabled must be a boolean")
     if cfg.knowledge.policy_residual_schema not in {

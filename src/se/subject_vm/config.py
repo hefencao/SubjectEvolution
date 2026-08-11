@@ -62,6 +62,8 @@ SUBJECT_VM_FEEDBACK_INGRESS_EVOLUTION_DISABLED_SCHEMA = "disabled"
 SUBJECT_VM_FEEDBACK_INGRESS_EVOLUTION_SCHEMA = "bounded-heritable-feedback-ingress-v1"
 SUBJECT_VM_FEEDBACK_INGRESS_PHYSICAL_COST_DISABLED_SCHEMA = "disabled"
 SUBJECT_VM_FEEDBACK_INGRESS_PHYSICAL_COST_SCHEMA = "feedback-ingress-physical-energy-v1"
+SUBJECT_VM_KNOWLEDGE_RESPONSE_INGRESS_DISABLED_SCHEMA = "disabled"
+SUBJECT_VM_KNOWLEDGE_RESPONSE_INGRESS_SCHEMA = "all-held-response-copies-v1"
 SUBJECT_VM_FEEDBACK_PLASTICITY_DISABLED_SCHEMA = "disabled"
 SUBJECT_VM_FEEDBACK_PLASTICITY_SCHEMA = "distributed-endogenous-feedback-plasticity-v1"
 SUBJECT_VM_FEEDBACK_PLASTICITY_EVOLUTION_DISABLED_SCHEMA = "disabled"
@@ -98,6 +100,13 @@ SUBJECT_VM_MODULATION_FACT_WIDTH = 21
 SUBJECT_VM_FEEDBACK_ACTION_WIDTH = 8
 SUBJECT_VM_FEEDBACK_EVENT_WIDTH = SUBJECT_VM_FEEDBACK_ACTION_WIDTH + SUBJECT_VM_MODULATION_FACT_WIDTH
 SUBJECT_VM_INTERACTION_EVENT_CARRIER_WIDTH = 2
+SUBJECT_VM_KNOWLEDGE_RESPONSE_CONTEXT_BITS = 32
+SUBJECT_VM_KNOWLEDGE_RESPONSE_OUTCOME_WIDTH = 5
+SUBJECT_VM_KNOWLEDGE_RESPONSE_CARRIER_WIDTH = (
+    SUBJECT_VM_KNOWLEDGE_RESPONSE_CONTEXT_BITS
+    + SUBJECT_VM_FEEDBACK_ACTION_WIDTH
+    + SUBJECT_VM_KNOWLEDGE_RESPONSE_OUTCOME_WIDTH
+)
 SUBJECT_VM_MODULATION_TARGET_NAMES = (
     "node-bias",
     "node-input-gate",
@@ -486,13 +495,18 @@ class SubjectVMFeedbackIngressConfig:
     fact_clip: float = 0.0
     max_ingress_paths: int = 0
     interaction_event_slots: int = 0
+    knowledge_response_schema: str = SUBJECT_VM_KNOWLEDGE_RESPONSE_INGRESS_DISABLED_SCHEMA
+    knowledge_response_slots: int = 0
+    knowledge_outcome_clip: float = 0.0
     evolution: SubjectVMFeedbackIngressEvolutionConfig = SubjectVMFeedbackIngressEvolutionConfig()
     physical_cost: SubjectVMFeedbackIngressPhysicalCostConfig = SubjectVMFeedbackIngressPhysicalCostConfig()
 
 def subject_vm_feedback_event_width(cfg: SubjectVMFeedbackIngressConfig) -> int:
     """Return the graph-visible feedback width without selecting any event."""
-    return int(SUBJECT_VM_FEEDBACK_EVENT_WIDTH) + int(cfg.interaction_event_slots) * int(
-        SUBJECT_VM_INTERACTION_EVENT_CARRIER_WIDTH
+    return (
+        int(SUBJECT_VM_FEEDBACK_EVENT_WIDTH)
+        + int(cfg.interaction_event_slots) * int(SUBJECT_VM_INTERACTION_EVENT_CARRIER_WIDTH)
+        + int(cfg.knowledge_response_slots) * int(SUBJECT_VM_KNOWLEDGE_RESPONSE_CARRIER_WIDTH)
     )
 
 
@@ -1357,7 +1371,7 @@ def _load_feedback_ingress_config(raw: Any) -> SubjectVMFeedbackIngressConfig:
         return SubjectVMFeedbackIngressConfig()
     if not isinstance(raw, Mapping):
         raise ValueError("subject_vm.feedback_ingress must be an object")
-    allowed = {"schema", "enabled", "fact_clip", "max_ingress_paths", "interaction_event_slots", "evolution", "physical_cost"}
+    allowed = {"schema", "enabled", "fact_clip", "max_ingress_paths", "interaction_event_slots", "knowledge_response_schema", "knowledge_response_slots", "knowledge_outcome_clip", "evolution", "physical_cost"}
     unknown = sorted(set(raw) - allowed)
     if unknown:
         raise ValueError(f"unknown subject_vm.feedback_ingress fields: {unknown}")
@@ -1367,6 +1381,9 @@ def _load_feedback_ingress_config(raw: Any) -> SubjectVMFeedbackIngressConfig:
         fact_clip=float(raw.get("fact_clip", 0.0)),
         max_ingress_paths=int(raw.get("max_ingress_paths", 0)),
         interaction_event_slots=int(raw.get("interaction_event_slots", 0)),
+        knowledge_response_schema=str(raw.get("knowledge_response_schema", SUBJECT_VM_KNOWLEDGE_RESPONSE_INGRESS_DISABLED_SCHEMA)),
+        knowledge_response_slots=int(raw.get("knowledge_response_slots", 0)),
+        knowledge_outcome_clip=float(raw.get("knowledge_outcome_clip", 0.0)),
         evolution=_load_feedback_ingress_evolution_config(raw.get("evolution")),
         physical_cost=_load_feedback_ingress_physical_cost_config(raw.get("physical_cost")),
     )
@@ -2337,6 +2354,18 @@ def _validate_feedback_ingress(cfg: SubjectVMFeedbackIngressConfig) -> None:
         raise ValueError("subject_vm feedback ingress max_ingress_paths must be in [1, 64]")
     if not 0 <= int(cfg.interaction_event_slots) <= 64:
         raise ValueError("subject_vm feedback ingress interaction_event_slots must be in [0, 64]")
+    if not 0 <= int(cfg.knowledge_response_slots) <= 64:
+        raise ValueError("subject_vm feedback ingress knowledge_response_slots must be in [0, 64]")
+    if int(cfg.knowledge_response_slots) > 0:
+        if cfg.knowledge_response_schema != SUBJECT_VM_KNOWLEDGE_RESPONSE_INGRESS_SCHEMA:
+            raise ValueError("knowledge response ingress slots require approved schema")
+        if not 0.0 < float(cfg.knowledge_outcome_clip) <= 1_000_000.0:
+            raise ValueError("knowledge response ingress outcome clip must be in (0, 1000000]")
+    elif (
+        cfg.knowledge_response_schema != SUBJECT_VM_KNOWLEDGE_RESPONSE_INGRESS_DISABLED_SCHEMA
+        or float(cfg.knowledge_outcome_clip) != 0.0
+    ):
+        raise ValueError("disabled knowledge response ingress requires exact defaults")
     evolution = cfg.evolution
     if evolution.enabled:
         if evolution.schema != SUBJECT_VM_FEEDBACK_INGRESS_EVOLUTION_SCHEMA:
@@ -3113,6 +3142,9 @@ def _disabled_feedback_ingress_payload(value: Any) -> bool:
         and float(value.get("fact_clip", 0.0)) == 0.0
         and int(value.get("max_ingress_paths", 0)) == 0
         and int(value.get("interaction_event_slots", 0)) == 0
+        and value.get("knowledge_response_schema", SUBJECT_VM_KNOWLEDGE_RESPONSE_INGRESS_DISABLED_SCHEMA) == SUBJECT_VM_KNOWLEDGE_RESPONSE_INGRESS_DISABLED_SCHEMA
+        and int(value.get("knowledge_response_slots", 0)) == 0
+        and float(value.get("knowledge_outcome_clip", 0.0)) == 0.0
         and evolution_disabled
         and physical_disabled
     )
@@ -3316,6 +3348,10 @@ def strip_disabled_subject_vm_section(payload: dict[str, Any]) -> dict[str, Any]
         if isinstance(feedback_section, dict):
             if int(feedback_section.get("interaction_event_slots", 0)) == 0:
                 feedback_section.pop("interaction_event_slots", None)
+            if int(feedback_section.get("knowledge_response_slots", 0)) == 0:
+                feedback_section.pop("knowledge_response_slots", None)
+                feedback_section.pop("knowledge_response_schema", None)
+                feedback_section.pop("knowledge_outcome_clip", None)
             if _disabled_feedback_ingress_evolution_payload(feedback_section.get("evolution")):
                 feedback_section.pop("evolution", None)
             if _disabled_feedback_ingress_physical_cost_payload(feedback_section.get("physical_cost")):
@@ -3386,6 +3422,11 @@ __all__ = [
     "SUBJECT_VM_FEEDBACK_ACTION_WIDTH",
     "SUBJECT_VM_FEEDBACK_EVENT_WIDTH",
     "SUBJECT_VM_INTERACTION_EVENT_CARRIER_WIDTH",
+    "SUBJECT_VM_KNOWLEDGE_RESPONSE_INGRESS_DISABLED_SCHEMA",
+    "SUBJECT_VM_KNOWLEDGE_RESPONSE_INGRESS_SCHEMA",
+    "SUBJECT_VM_KNOWLEDGE_RESPONSE_CONTEXT_BITS",
+    "SUBJECT_VM_KNOWLEDGE_RESPONSE_OUTCOME_WIDTH",
+    "SUBJECT_VM_KNOWLEDGE_RESPONSE_CARRIER_WIDTH",
     "SUBJECT_VM_INPUT_PORT_SCHEMA",
     "SUBJECT_VM_MODULATION_DISABLED_SCHEMA",
     "SUBJECT_VM_MODULATION_FACT_WIDTH",

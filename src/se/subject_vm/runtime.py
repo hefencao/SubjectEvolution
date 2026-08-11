@@ -761,6 +761,7 @@ class SubjectVMRuntime:
         tick: int,
         output_width: int,
         contribution_trace_rows: np.ndarray | None = None,
+        knowledge_response_observation: object | None = None,
     ) -> SubjectVMActivationResult:
         if not self.activation_enabled or self.storage is None:
             raise RuntimeError("subject_vm activation is not enabled")
@@ -935,6 +936,11 @@ class SubjectVMRuntime:
                 interaction_reception=(
                     self.last_interaction_event_reception
                     if int(self.cfg.feedback_ingress.interaction_event_slots) > 0
+                    else None
+                ),
+                knowledge_response=(
+                    knowledge_response_observation
+                    if int(self.cfg.feedback_ingress.knowledge_response_slots) > 0
                     else None
                 ),
             )

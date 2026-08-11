@@ -75,6 +75,11 @@ def subject_vm_action_potentials(
         contribution_trace_rows=(
             simulation._subject_vm_activation_contribution_rows(active)
         ),
+        knowledge_response_observation=(
+            simulation.knowledge.observation
+            if int(runtime.cfg.feedback_ingress.knowledge_response_slots) > 0
+            else None
+        ),
     )
     simulation._stage_subject_vm_activation_contribution_trace(
         result.contribution_trace
