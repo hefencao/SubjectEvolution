@@ -1,0 +1,51 @@
+{
+  "schema": "se-subject-vm-thought-event-sg11r13-physical-reencounter-manifestation-assessment-v1",
+  "stage": "SG-11R13",
+  "status": "QUALIFIED-DUAL-LOCUS-PHYSICAL-REENCOUNTER-MANIFESTATION",
+  "qualified": true,
+  "qualified_sources": 7,
+  "required_sources": 7,
+  "gate_counts": {
+    "a7_selects_exact_real_thought_event_locus": 8,
+    "physical_reencounter_context_is_exactly_paired_across_write_controls": 8,
+    "post_write_probe_uses_exact_paired_policy_random_key": 8,
+    "ordinary_sampled_action_is_the_only_probe_custody_transition_authority": 7,
+    "every_committed_selected_locus_write_changes_later_ordinary_policy_logits_as_graph_mechanics_predict": 8,
+    "every_sampled_action_divergence_manifests_as_objective_custody_divergence": 7,
+    "plasticity_disabled_preserves_selected_preparation_without_graph_mutation": 8,
+    "rollback_before_probe_restores_no_write_policy_and_physical_behavior": 8,
+    "selected_provenance_cut_blocks_policy_and_physical_effect_without_unselected_fallback": 8,
+    "physical_manifestation_has_no_synthetic_actuator_or_value_input": 8
+  },
+  "source_independence": {
+    "ordinary_contested_access": true,
+    "physical_reencounter_policy_draw": true
+  },
+  "formal_panel_physical_manifestation": {
+    "paired_custody_divergence_pairs": 11,
+    "independent_sources_with_custody_divergence": 6,
+    "exposure_causal_divergence_pairs": 6,
+    "defense_causal_divergence_pairs": 5,
+    "required_pairs": 2,
+    "required_independent_sources": 2,
+    "required_exposure_pairs": 1,
+    "required_defense_pairs": 1,
+    "passed": true
+  },
+  "claim_boundary": {
+    "qualified_claim": "an early-versus-late attribution-selected real ThoughtEvent write can propagate through the ordinary policy and ordinary custody actuator into later objective custody behavior; when the same paired Action draw crosses because of the write, the early FREE re-encounter can differ between exposed and contained acquisition and the late ATTACHED_EXPOSED re-encounter can differ between remaining exposed and becoming contained",
+    "observer_examples_only": {
+      "early_FREE_to_ATTACHED_CONTAINED": "可观察为提前收纳/放入口袋式行为",
+      "late_ATTACHED_EXPOSED_to_ATTACHED_CONTAINED": "可观察为暴露携带状态下转入保护式行为"
+    },
+    "not_qualified": [
+      "contained is intrinsically good or exposed is intrinsically bad",
+      "reward/value semantics or behavioral improvement",
+      "the subject has a human concept of pocket, protection, attack or ownership",
+      "persistent causal knowledge or repeated reinforcement utility",
+      "multi-update learning accumulation",
+      "genetic inheritance of acquired content",
+      "catalytic or chronic selection"
+    ]
+  }
+}

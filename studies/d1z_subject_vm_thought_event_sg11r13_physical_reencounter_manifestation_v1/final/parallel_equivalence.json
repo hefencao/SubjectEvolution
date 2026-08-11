@@ -1,0 +1,12 @@
+{
+  "schema": "se-subject-vm-thought-event-sg11r13-parallel-equivalence-v1",
+  "max_workers_compared": [
+    8,
+    4
+  ],
+  "scientific_payload_equal": true,
+  "scientific_payload_sha256": "0fce5004b2ac37680a09c2573fe8e1ebde972021c2bd2fa83d1b584f6ba01dd9",
+  "ignored_fields": [
+    "execution"
+  ]
+}

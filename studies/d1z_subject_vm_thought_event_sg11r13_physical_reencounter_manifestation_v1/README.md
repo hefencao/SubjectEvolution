@@ -22,3 +22,11 @@ canonical Action 是随机抽样，因此不要求每个 source 都发生物理�
 ## 解释边界
 
 若通过，只能说明：`early/late causal ThoughtEvent attribution → selected-locus historical write → ordinary policy → ordinary custody actuator → later objective custody behavior` 可以闭合。`contained` 不代表价值更高，`exposed` 不代表错误；“口袋”“保护”只是观察者对物理状态变化的描述。R13 不证明行为改善、reward/RL、稳定 causal knowledge、多次学习积累、遗传 acquired content 或催化选择。
+
+## 正式结果
+
+冻结 8-source formal panel 为 `QUALIFIED-DUAL-LOCUS-PHYSICAL-REENCOUNTER-MANIFESTATION`：7/8 source 通过全部 10 个 source gate，达到冻结 required=7。物理显化门远超最低要求：11 个 paired custody divergence，来自 6/8 独立 source；`exposure-causal` 6 个、`defense-causal` 5 个。每个通过的 committed selected-locus write 都按图机制改变后续 ordinary policy；plasticity-disabled、rollback-before-probe、selected-provenance-cut 与 no-value/no-synthetic audit 保持成立。`--max-workers 8` 与 `4` 去除 execution metadata 后 scientific payload 完全一致。
+
+唯一未全门通过的 source 2 必须保留为正式边界，而不是被 7/8 汇总隐藏：late/defense 重遇中 nearby competitor 作为普通活跃实体先通过 ordinary SUBJ-OA1 竞争取得对象，responder 随后的 REST/SIGNAL custody settlement 均得到 `CONTESTED_ACCESS_LOST`。因此该 source 中确实有 responder sampled Action divergence，但其中一个 late pair 没转成 responder custody-state divergence。它不是 attribution/write 失败，也不是 experiment helper 覆盖行为；它说明在真正多主体世界里，“学到/选择了不同 Action”与“最终物理保护成功”仍会被同步竞争结果分开。
+
+所以 R13 支持的结论应精确写成：**early/late real ThoughtEvent attribution-selected write 已经可以通过 ordinary policy 与 ordinary custody actuator，在匹配重遇中产生可观察的“提前 contained acquisition”或“exposed→contained response”差异；但后者不是保证成功的 protection outcome，竞争者可能在同 tick 抢先改变 custody。** 这恰好保留了世界因果，而没有把“保护成功”写成固定 reward 或 helper actuator。

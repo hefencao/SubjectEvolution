@@ -1,0 +1,73 @@
+{
+  "schema": "se-subject-vm-thought-event-sg11r13-formal-boundary-diagnosis-v1",
+  "source_index": 2,
+  "observation": "the nearby competitor is an ordinary active entity; in the late re-encounter it can win contested access before the responder SUBJ-OA1 settlement, so a responder Action divergence need not yield a responder custody-state divergence",
+  "classification": "ordinary-world competition boundary; not attribution failure, not write failure, and not study-helper custody override",
+  "gate_effect": {
+    "ordinary_sampled_action_is_the_only_probe_custody_transition_authority": false,
+    "every_sampled_action_divergence_manifests_as_objective_custody_divergence": false
+  },
+  "rows": [
+    {
+      "cue": -1.0,
+      "arm": "intact-write",
+      "action": "SIGNAL",
+      "pre_carrier_entity_id": 2,
+      "post_carrier_entity_id": 1,
+      "result_success": false,
+      "result_failure": 9,
+      "result_failure_name": "CONTESTED_ACCESS_LOST"
+    },
+    {
+      "cue": 1.0,
+      "arm": "intact-write",
+      "action": "REST",
+      "pre_carrier_entity_id": 2,
+      "post_carrier_entity_id": 1,
+      "result_success": false,
+      "result_failure": 9,
+      "result_failure_name": "CONTESTED_ACCESS_LOST"
+    },
+    {
+      "cue": -1.0,
+      "arm": "plasticity-disabled",
+      "action": "SIGNAL",
+      "pre_carrier_entity_id": 2,
+      "post_carrier_entity_id": 1,
+      "result_success": false,
+      "result_failure": 9,
+      "result_failure_name": "CONTESTED_ACCESS_LOST"
+    },
+    {
+      "cue": 1.0,
+      "arm": "plasticity-disabled",
+      "action": "SIGNAL",
+      "pre_carrier_entity_id": 2,
+      "post_carrier_entity_id": 1,
+      "result_success": false,
+      "result_failure": 9,
+      "result_failure_name": "CONTESTED_ACCESS_LOST"
+    },
+    {
+      "cue": -1.0,
+      "arm": "rollback-before-probe",
+      "action": "SIGNAL",
+      "pre_carrier_entity_id": 2,
+      "post_carrier_entity_id": 1,
+      "result_success": false,
+      "result_failure": 9,
+      "result_failure_name": "CONTESTED_ACCESS_LOST"
+    },
+    {
+      "cue": 1.0,
+      "arm": "rollback-before-probe",
+      "action": "SIGNAL",
+      "pre_carrier_entity_id": 2,
+      "post_carrier_entity_id": 1,
+      "result_success": false,
+      "result_failure": 9,
+      "result_failure_name": "CONTESTED_ACCESS_LOST"
+    }
+  ],
+  "retuning_performed": false
+}
