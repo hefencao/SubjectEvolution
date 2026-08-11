@@ -26,7 +26,7 @@ from se.experiments.catalytic_feedback_network_incubation_f1 import (
 
 def test_f1_subject_vm_uses_all_event_slots_and_selector_free_plasticity() -> None:
     p = Parameters()
-    cfg = _subject_vm_config(p, plasticity_enabled=True, mutation_enabled=False)
+    cfg = _subject_vm_config(p, plasticity_enabled=True, mutation_profile="none")
     assert cfg.feedback_ingress.interaction_event_slots == p.reception_capacity_per_subject
     assert cfg.interaction_event_reception.capacity_per_subject == p.reception_capacity_per_subject
     assert cfg.feedback_plasticity.enabled is True
@@ -47,13 +47,27 @@ def test_f1_route_a_disables_legacy_knowledge_evaluator_and_keeps_eight_actions(
     assert cfg.policy.schema == "inherited-linear-policy-v1"
     assert cfg.policy.mutation_probability == 0.0
     assert cfg.subject_vm.feedback_ingress.evolution.enabled is True
-    assert cfg.subject_vm.feedback_ingress.evolution.mutation_probability == p.feedback_mutation_probability
+    assert cfg.subject_vm.feedback_ingress.evolution.mutation_probability == p.ecological_feedback_mutation_probability
     assert cfg.subject_vm.feedback_plasticity.enabled is True
     assert cfg.subject_vm.feedback_plasticity.evolution.enabled is True
-    assert cfg.subject_vm.feedback_plasticity.evolution.mutation_probability == p.plasticity_mutation_probability
+    assert cfg.subject_vm.feedback_plasticity.evolution.mutation_probability == p.ecological_plasticity_mutation_probability
     assert len(_action_map()) == len(Action) == 8
     assert sum(value != 0 for value in _action_map()) == 2  # physical adapter only; policy still has all 8 actions
 
+
+
+def test_f1_standing_variation_and_ecological_mutation_use_distinct_timescales() -> None:
+    p = Parameters()
+    standing = _subject_vm_config(p, plasticity_enabled=True, mutation_profile="standing")
+    ecological = _subject_vm_config(p, plasticity_enabled=True, mutation_profile="ecological")
+    assert standing.feedback_ingress.evolution.mutation_probability == p.standing_feedback_mutation_probability
+    assert standing.feedback_plasticity.evolution.mutation_probability == p.standing_plasticity_mutation_probability
+    assert ecological.feedback_ingress.evolution.mutation_probability == p.ecological_feedback_mutation_probability
+    assert ecological.feedback_plasticity.evolution.mutation_probability == p.ecological_plasticity_mutation_probability
+    assert ecological.feedback_ingress.evolution.mutation_probability < standing.feedback_ingress.evolution.mutation_probability
+    assert ecological.feedback_plasticity.evolution.mutation_probability < standing.feedback_plasticity.evolution.mutation_probability
+    assert p.ecological_feedback_mutation_probability == 0.01
+    assert p.ecological_plasticity_mutation_probability == 0.01
 
 def test_f1_contest_regime_and_slots_are_seed_schedule_only() -> None:
     p = Parameters()

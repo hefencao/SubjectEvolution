@@ -74,7 +74,7 @@ from .subject_vm_topology_evolution_sg06a_source_health import SAFE_ENERGY_PER_C
 from .subject_vm_short_paired_study import _write_json
 
 STAGE = "FB-F1"
-DEVELOPMENT_SCHEMA = "se-catalytic-feedback-network-incubation-f1-development-v2"
+DEVELOPMENT_SCHEMA = "se-catalytic-feedback-network-incubation-f1-development-v3"
 STANDING_VARIATION_SCHEMA = "selector-free-feedback-learning-standing-variation-v1"
 ARMS = ("intact-lifetime-plasticity", "plasticity-write-cut")
 DEVELOPMENT_SEEDS = (5201, 5202, 5203, 5204)
@@ -106,9 +106,16 @@ class Parameters:
     reception_capacity_per_subject: int = 4
     reception_retention_ticks: int = 2
     feedback_max_paths: int = 4
-    feedback_mutation_probability: float = 0.75
-    feedback_field_mutation_probability: float = 0.65
-    plasticity_mutation_probability: float = 0.75
+    # Fast, outcome-free bootstrap used only to create broad initial standing variation.
+    standing_feedback_mutation_probability: float = 0.75
+    standing_feedback_field_mutation_probability: float = 0.65
+    standing_plasticity_mutation_probability: float = 0.75
+    # Ordinary ecological inheritance must preserve selected structures while
+    # still supplying new variants.  Use the project's generic per-birth
+    # inherited-policy mutation incidence (1%) rather than the bootstrap rate.
+    ecological_feedback_mutation_probability: float = 0.01
+    ecological_feedback_field_mutation_probability: float = 0.65
+    ecological_plasticity_mutation_probability: float = 0.01
     node_eligibility_probability: float = 0.50
     edge_eligibility_probability: float = 0.50
     eligibility_disable_probability: float = 0.05
@@ -182,7 +189,9 @@ def _action_map() -> tuple[int, ...]:
     return tuple(values)
 
 
-def _plasticity_config(p: Parameters, *, enabled: bool, evolution: bool) -> SubjectVMFeedbackPlasticityConfig:
+def _plasticity_config(
+    p: Parameters, *, enabled: bool, evolution_mutation_probability: float
+) -> SubjectVMFeedbackPlasticityConfig:
     if not enabled:
         return SubjectVMFeedbackPlasticityConfig()
     return SubjectVMFeedbackPlasticityConfig(
@@ -199,7 +208,7 @@ def _plasticity_config(p: Parameters, *, enabled: bool, evolution: bool) -> Subj
             SubjectVMFeedbackPlasticityEvolutionConfig(
                 schema=SUBJECT_VM_FEEDBACK_PLASTICITY_EVOLUTION_SCHEMA,
                 enabled=True,
-                mutation_probability=p.plasticity_mutation_probability,
+                mutation_probability=float(evolution_mutation_probability),
                 node_eligibility_probability=p.node_eligibility_probability,
                 edge_eligibility_probability=p.edge_eligibility_probability,
                 disable_probability=p.eligibility_disable_probability,
@@ -207,7 +216,7 @@ def _plasticity_config(p: Parameters, *, enabled: bool, evolution: bool) -> Subj
                 gate_min=p.gate_min,
                 gate_max=p.gate_max,
             )
-            if evolution
+            if evolution_mutation_probability > 0.0
             else SubjectVMFeedbackPlasticityEvolutionConfig()
         ),
         physical_cost=SubjectVMFeedbackPlasticityPhysicalCostConfig(
@@ -220,15 +229,32 @@ def _plasticity_config(p: Parameters, *, enabled: bool, evolution: bool) -> Subj
     )
 
 
-def _subject_vm_config(p: Parameters, *, plasticity_enabled: bool, mutation_enabled: bool):
+def _subject_vm_config(
+    p: Parameters, *, plasticity_enabled: bool, mutation_profile: str
+):
+    if mutation_profile == "standing":
+        feedback_probability = p.standing_feedback_mutation_probability
+        field_probability = p.standing_feedback_field_mutation_probability
+        plasticity_probability = p.standing_plasticity_mutation_probability
+    elif mutation_profile == "ecological":
+        feedback_probability = p.ecological_feedback_mutation_probability
+        field_probability = p.ecological_feedback_field_mutation_probability
+        plasticity_probability = p.ecological_plasticity_mutation_probability
+    elif mutation_profile == "none":
+        feedback_probability = 0.0
+        field_probability = 0.0
+        plasticity_probability = 0.0
+    else:
+        raise ValueError(f"unsupported learning-structure mutation profile: {mutation_profile!r}")
+
     mix = MixingParameters()
-    base = _mixing_subject_vm_config(mix, feedback_mutate=mutation_enabled)
+    base = _mixing_subject_vm_config(mix, feedback_mutate=feedback_probability > 0.0)
     feedback_evolution = replace(
         base.feedback_ingress.evolution,
         enabled=True,
-        mutation_probability=p.feedback_mutation_probability if mutation_enabled else 0.0,
-        port_mutation_probability=p.feedback_field_mutation_probability if mutation_enabled else 0.0,
-        gate_mutation_probability=p.feedback_field_mutation_probability if mutation_enabled else 0.0,
+        mutation_probability=float(feedback_probability),
+        port_mutation_probability=float(field_probability) if feedback_probability > 0.0 else 0.0,
+        gate_mutation_probability=float(field_probability) if feedback_probability > 0.0 else 0.0,
         gate_mutation_std=p.gate_mutation_std,
         gate_min=p.gate_min,
         gate_max=p.gate_max,
@@ -257,7 +283,9 @@ def _subject_vm_config(p: Parameters, *, plasticity_enabled: bool, mutation_enab
             evolution=feedback_evolution,
         ),
         feedback_plasticity=_plasticity_config(
-            p, enabled=plasticity_enabled, evolution=mutation_enabled
+            p,
+            enabled=plasticity_enabled,
+            evolution_mutation_probability=plasticity_probability,
         ),
         interaction_event_reception=SubjectVMInteractionEventReceptionConfig(
             schema=SUBJECT_VM_INTERACTION_EVENT_RECEPTION_SCHEMA,
@@ -331,7 +359,7 @@ def _formal_cfg(*, seed: int, p: Parameters):
         # This is the actual evolutionary incubation; only acquired lifetime
         # deltas are non-Lamarckian and reset at birth.
         subject_vm=_subject_vm_config(
-            p, plasticity_enabled=True, mutation_enabled=True
+            p, plasticity_enabled=True, mutation_profile="ecological"
         ),
     )
     validate_config(cfg)
@@ -434,7 +462,7 @@ def _prime_learning_standing_variation(
     entity_ids[parent] = sim.entities.entity_id[rows]
     subject_ids[parent] = sim.entities.primary_subject_id[rows]
     variation_cfg = _subject_vm_config(
-        p, plasticity_enabled=True, mutation_enabled=True
+        p, plasticity_enabled=True, mutation_profile="standing"
     )
     runtime = SubjectVMRuntime.initialize(
         variation_cfg,
@@ -1076,6 +1104,13 @@ def _run_arm(*, seed: int, arm: str, output_root: Path, p: Parameters) -> dict[s
             "all_eight_actions_remain_policy_candidates_subject_to_ordinary_masks": True,
             "lifetime_acquired_parameter_delta_inherited": False,
             "ecological_learning_structure_mutation_enabled": True,
+            "standing_and_ecological_mutation_timescales_separated": True,
+            "standing_feedback_mutation_probability": p.standing_feedback_mutation_probability,
+            "ecological_feedback_mutation_probability": p.ecological_feedback_mutation_probability,
+            "standing_plasticity_mutation_probability": p.standing_plasticity_mutation_probability,
+            "ecological_plasticity_mutation_probability": p.ecological_plasticity_mutation_probability,
+            "ecological_mutation_incidence_basis": "project-generic-inherited-policy-per-birth-v1",
+            "ecological_mutation_reads_outcome_or_fitness": False,
             "plasticity_write_cut_reverts_after_each_world_step": bool(not intact),
             "plasticity_write_cut_preserves_update_cost": True,
             "fixed_material_budget_is_population_independent": (
