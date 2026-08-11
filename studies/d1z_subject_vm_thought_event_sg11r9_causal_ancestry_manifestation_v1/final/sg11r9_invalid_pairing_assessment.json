@@ -1,0 +1,38 @@
+{
+  "schema": "se-subject-vm-thought-event-sg11r9-invalid-pairing-assessment-v1",
+  "stage": "SG-11R9",
+  "status": "INVALID-PAIRED-CAUSAL-EXECUTION-UNREGISTERED-PER-EPISODE-TICK-SHIFT",
+  "raw_result_sha256": "999510754d8bc94c411ecea96665daa8b5f945e72fcfc1249204818e4c7ff185",
+  "raw_status": "NOT-QUALIFIED-CAUSAL-THOUGHTEVENT-ANCESTRY-MANIFESTATION",
+  "raw_gate_counts": {
+    "ordinary_delayed_consequence_binds_exact_canonical_action_event": 8,
+    "intact_thought_content_manifests_as_paired_real_action_divergence": 8,
+    "intact_delayed_attribution_reaches_frozen_retention_limited_thought_depth": 8,
+    "mid_chain_cut_truncates_upper_ancestry_and_collapses_paired_cue_effect": 1,
+    "zero_content_preserves_thought_structure_but_removes_paired_content_causality": 2,
+    "no_thought_preserves_action_effect_binding_but_thought_ancestry_fails_closed": 8,
+    "ancestry_resolution_has_no_oracle_value_credit_or_graph_inputs": 8
+  },
+  "source_fingerprints_unique": true,
+  "valid_observations_not_promoted": [
+    "ordinary Action/OA1/OI1/A7 exact identity gate 8/8",
+    "intact cue-mediated real Action divergence 8/8",
+    "intact retention-limited ancestry depth gate 8/8",
+    "no-thought ancestry fail-closed gate 8/8"
+  ],
+  "invalid_pairing_observations": [
+    "mid-chain cut collapse 1/8",
+    "zero-content collapse 2/8"
+  ],
+  "root_cause": "Runner added episode_index*64 to the one frozen source tick_offset, so cue=-1/+1 controls were executed at different absolute world ticks and therefore different ordinary policy RNG draws. This extra per-episode tick schedule was not part of the preregistered target.",
+  "correction_boundary": {
+    "target_changed": false,
+    "seeds_changed": false,
+    "source_tick_offsets_changed": false,
+    "arms_changed": false,
+    "gates_changed": false,
+    "retention_changed": false,
+    "allowed_change": "Use the single frozen source tick_offset as the common absolute root tick for all separate paired simulations in that source. Arm/cue interventions may differ; the ordinary RNG clock may not."
+  },
+  "scientific_interpretation": "The raw run is invalid for paired causal-cut inference and cannot be interpreted as evidence against ThoughtEvent content or mid-chain cutting."
+}
