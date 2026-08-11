@@ -1,0 +1,179 @@
+{
+  "schema": "se-subject-vm-thought-event-sg11r12-post-write-policy-manifestation-target-v1",
+  "stage": "SG-11R12",
+  "status": "PREREGISTERED",
+  "parent_main_sha": "942cbbb80aa6ea73fb17c6fdbc22e18e7353b522",
+  "scientific_question": "Does an R11 A7-selected real ThoughtEvent guarded write causally alter a later ordinary policy distribution after current recall content is cut, does that distributional effect manifest in sampled ordinary Action somewhere across independent formal sources, and does exact rollback restore the no-write outcome?",
+  "sources": [
+    {
+      "source_index": 0,
+      "seed": 1083187626,
+      "tick_offset": 34316609
+    },
+    {
+      "source_index": 1,
+      "seed": 973096323,
+      "tick_offset": 37425539
+    },
+    {
+      "source_index": 2,
+      "seed": 1264079836,
+      "tick_offset": 34983931
+    },
+    {
+      "source_index": 3,
+      "seed": 778633092,
+      "tick_offset": 33049737
+    },
+    {
+      "source_index": 4,
+      "seed": 785576786,
+      "tick_offset": 39134647
+    },
+    {
+      "source_index": 5,
+      "seed": 1018128046,
+      "tick_offset": 36284579
+    },
+    {
+      "source_index": 6,
+      "seed": 907813035,
+      "tick_offset": 34213189
+    },
+    {
+      "source_index": 7,
+      "seed": 1155378163,
+      "tick_offset": 39792930
+    }
+  ],
+  "development_exclusions": {
+    "seeds": [
+      33345,
+      33346
+    ],
+    "tick_offsets": [
+      31333450,
+      31333460
+    ]
+  },
+  "development_disclosure": {
+    "qualified_sources": 2,
+    "source_gate_vectors": [
+      {
+        "a7_selects_exact_real_thought_event_locus": true,
+        "post_write_probe_uses_exact_paired_policy_random_key": true,
+        "every_committed_selected_locus_write_changes_later_ordinary_policy_logits_as_graph_mechanics_predict": true,
+        "plasticity_disabled_preserves_selected_preparation_without_graph_mutation": true,
+        "rollback_before_probe_restores_no_write_policy_distribution_and_action": true,
+        "selected_provenance_cut_blocks_later_policy_effect_without_unselected_fallback": true,
+        "post_write_manifestation_has_no_synthetic_actuator_or_value_input": true
+      },
+      {
+        "a7_selects_exact_real_thought_event_locus": true,
+        "post_write_probe_uses_exact_paired_policy_random_key": true,
+        "every_committed_selected_locus_write_changes_later_ordinary_policy_logits_as_graph_mechanics_predict": true,
+        "plasticity_disabled_preserves_selected_preparation_without_graph_mutation": true,
+        "rollback_before_probe_restores_no_write_policy_distribution_and_action": true,
+        "selected_provenance_cut_blocks_later_policy_effect_without_unselected_fallback": true,
+        "post_write_manifestation_has_no_synthetic_actuator_or_value_input": true
+      }
+    ],
+    "manifestation_counts": [
+      {
+        "committed_pairs": 4,
+        "logit_manifest_pairs": 4,
+        "sampled_action_divergence_pairs": 2,
+        "paired_preparation_pairs": 4,
+        "plasticity_disabled_pairs": 4,
+        "rollback_restoration_pairs": 4,
+        "provenance_cut_pairs": 4
+      },
+      {
+        "committed_pairs": 3,
+        "logit_manifest_pairs": 3,
+        "sampled_action_divergence_pairs": 0,
+        "paired_preparation_pairs": 3,
+        "plasticity_disabled_pairs": 3,
+        "rollback_restoration_pairs": 3,
+        "provenance_cut_pairs": 4
+      }
+    ],
+    "design_revision_before_formal_preregistration": "An initial development-only source gate required at least one paired sampled-Action flip per source. It was rejected as a stochastic source-qualification criterion after development showed exact write->policy distribution shifts and rollback/cut restoration in both sources but a sampled flip in only one. No mechanism parameter was changed. The frozen formal design qualifies each source on the causal distribution shift and controls, while requiring sampled ordinary-Action manifestation across at least two independent formal sources.",
+    "mechanism_parameter_changes_after_initial_development": false,
+    "parameter_search_after_final_mechanism": false
+  },
+  "worlds": [
+    "exposure-causal",
+    "defense-causal"
+  ],
+  "arms": [
+    "intact-write",
+    "plasticity-disabled",
+    "selected-provenance-cut",
+    "rollback-before-probe"
+  ],
+  "paired_root_cues": [
+    -1.0,
+    1.0
+  ],
+  "parameters": {
+    "required_sources": 7,
+    "pre_early_hidden_ticks": 3,
+    "thought_retention_ticks": 10,
+    "thought_capacity_per_subject": 16,
+    "max_parent_count": 4,
+    "reception_capacity_per_subject": 4,
+    "reception_retention_ticks": 2,
+    "effect_history_capacity_per_subject": 8,
+    "effect_history_max_age_ticks": 4,
+    "output_gate": 10.0,
+    "temperature": 0.5,
+    "transfer_amount_logit_bias": -4.0,
+    "material_amount": 1.0,
+    "ancestry_max_depth": 16,
+    "association_min_delay_ticks": 3,
+    "association_max_delay_ticks": 6,
+    "update_step_scale": 0.1,
+    "rollback_after_ticks": 2
+  },
+  "source_independence": {
+    "ordinary_contested_access_fingerprint_required_unique": 8,
+    "post_write_policy_draw_fingerprint_required_unique": 8
+  },
+  "frozen_probe_contract": {
+    "upstream_chain": "reuse R11/R10 thought->ordinary Action->world effect->delayed consequence->A7 selected ThoughtEvent->ordinary committed provenance->guarded write",
+    "content_neutral_probe": "disable recall ingress only for the one later probe tick in every arm; do not override action/logits, inject extra sampler draws, or bypass Subject Graph",
+    "policy_owner": "ordinary ParametricPolicy plus Subject Graph residual and counter-based POLICY_ACTION sampler",
+    "intact_write": "keep selected-locus write live through the probe, then exact rollback",
+    "plasticity_disabled": "same selected-event preparation but no graph mutation",
+    "selected_provenance_cut": "cut selected locus provenance at the predeclared early/late stage; no fallback to unselected locus",
+    "rollback_before_probe": "commit the same selected-locus write then invoke existing exact rollback before the probe",
+    "write_direction_has_value_semantics": false,
+    "synthetic_target_to_behavior_actuator": false
+  },
+  "gates": [
+    "a7_selects_exact_real_thought_event_locus",
+    "post_write_probe_uses_exact_paired_policy_random_key",
+    "every_committed_selected_locus_write_changes_later_ordinary_policy_logits_as_graph_mechanics_predict",
+    "plasticity_disabled_preserves_selected_preparation_without_graph_mutation",
+    "rollback_before_probe_restores_no_write_policy_distribution_and_action",
+    "selected_provenance_cut_blocks_later_policy_effect_without_unselected_fallback",
+    "post_write_manifestation_has_no_synthetic_actuator_or_value_input"
+  ],
+  "formal_panel_action_gate": {
+    "minimum_paired_action_divergence_pairs": 2,
+    "minimum_independent_sources_with_action_divergence": 2,
+    "rationale": "Action is stochastic. Source qualification is based on the causal policy-distribution shift and exact controls; sampled Action manifestation is required across the frozen independent formal panel rather than per-source seed luck."
+  },
+  "interpretation_boundary": {
+    "qualified_claim": "the exact graph mutation produced from an attribution-selected real ThoughtEvent can causally propagate into a later ordinary policy distribution, and this distributional change manifests in paired sampled ordinary Actions across independent formal sources, independent of continuing recall content",
+    "not_qualified": [
+      "reward or value semantics",
+      "behavioral improvement or reinforcement utility",
+      "persistent causal knowledge",
+      "multi-update learning accumulation",
+      "genetic inheritance of acquired content",
+      "catalytic or chronic selection"
+    ]
+  }
+}
