@@ -1,8 +1,9 @@
 """Bounded ordinary reception lifecycle for low-semantic object-interaction events.
 
 This owner stores only A5's two carrier coordinates for the receiving subject.
-Stable event/relation/entity/subject identities remain internal lifecycle keys;
-there is no Subject Graph or policy consumer in this module.
+Stable event/relation/entity/subject identities remain internal lifecycle keys.
+When explicitly enabled, feedback_ingress may expose every delivered carrier
+coordinate to Subject Graph without exposing those identities or selecting an event.
 """
 from __future__ import annotations
 
@@ -11,8 +12,10 @@ from typing import Any, Protocol
 
 import numpy as np
 
+from .config import SUBJECT_VM_INTERACTION_EVENT_CARRIER_WIDTH
+
 INTERACTION_EVENT_RECEPTION_SCHEMA = "bounded-object-interaction-event-reception-v1"
-INTERACTION_EVENT_RECEPTION_CARRIER_WIDTH = 2
+INTERACTION_EVENT_RECEPTION_CARRIER_WIDTH = SUBJECT_VM_INTERACTION_EVENT_CARRIER_WIDTH
 
 
 class InteractionEventReceptionInputBatch(Protocol):

@@ -91,6 +91,7 @@ SUBJECT_VM_THOUGHT_EVENT_RECALL_CONTENT_MODES = (
 SUBJECT_VM_MODULATION_FACT_WIDTH = 21
 SUBJECT_VM_FEEDBACK_ACTION_WIDTH = 8
 SUBJECT_VM_FEEDBACK_EVENT_WIDTH = SUBJECT_VM_FEEDBACK_ACTION_WIDTH + SUBJECT_VM_MODULATION_FACT_WIDTH
+SUBJECT_VM_INTERACTION_EVENT_CARRIER_WIDTH = 2
 SUBJECT_VM_MODULATION_TARGET_NAMES = (
     "node-bias",
     "node-input-gate",
@@ -464,9 +465,11 @@ class SubjectVMFeedbackIngressPhysicalCostConfig:
 class SubjectVMFeedbackIngressConfig:
     """Role-neutral one-step action/consequence feedback ingress.
 
-    The ingress exposes only the immediately preceding settled Action one-hot
-    plus its continuous Objective-Fact coordinates. It assigns no value,
-    reward, confidence or causal label and keeps no lifetime learning store.
+    The ingress exposes the immediately preceding settled Action one-hot plus
+    its continuous Objective-Fact coordinates. When ``interaction_event_slots``
+    is enabled it also appends every low-semantic interaction carrier delivered
+    by the ordinary bounded reception owner on the current activation tick.
+    Event/relation identity, attribution labels and value are never projected.
     FB-I2 optionally exposes bounded hereditary port/gate mutation and a
     content-independent active-path physical cost; both remain disabled by
     default and do not inspect feedback content or outcomes.
@@ -476,8 +479,16 @@ class SubjectVMFeedbackIngressConfig:
     enabled: bool = False
     fact_clip: float = 0.0
     max_ingress_paths: int = 0
+    interaction_event_slots: int = 0
     evolution: SubjectVMFeedbackIngressEvolutionConfig = SubjectVMFeedbackIngressEvolutionConfig()
     physical_cost: SubjectVMFeedbackIngressPhysicalCostConfig = SubjectVMFeedbackIngressPhysicalCostConfig()
+
+def subject_vm_feedback_event_width(cfg: SubjectVMFeedbackIngressConfig) -> int:
+    """Return the graph-visible feedback width without selecting any event."""
+    return int(SUBJECT_VM_FEEDBACK_EVENT_WIDTH) + int(cfg.interaction_event_slots) * int(
+        SUBJECT_VM_INTERACTION_EVENT_CARRIER_WIDTH
+    )
+
 
 @dataclass(frozen=True)
 class SubjectVMInteractionEventReceptionConfig:
@@ -1278,7 +1289,7 @@ def _load_feedback_ingress_config(raw: Any) -> SubjectVMFeedbackIngressConfig:
         return SubjectVMFeedbackIngressConfig()
     if not isinstance(raw, Mapping):
         raise ValueError("subject_vm.feedback_ingress must be an object")
-    allowed = {"schema", "enabled", "fact_clip", "max_ingress_paths", "evolution", "physical_cost"}
+    allowed = {"schema", "enabled", "fact_clip", "max_ingress_paths", "interaction_event_slots", "evolution", "physical_cost"}
     unknown = sorted(set(raw) - allowed)
     if unknown:
         raise ValueError(f"unknown subject_vm.feedback_ingress fields: {unknown}")
@@ -1287,6 +1298,7 @@ def _load_feedback_ingress_config(raw: Any) -> SubjectVMFeedbackIngressConfig:
         enabled=bool(raw.get("enabled", False)),
         fact_clip=float(raw.get("fact_clip", 0.0)),
         max_ingress_paths=int(raw.get("max_ingress_paths", 0)),
+        interaction_event_slots=int(raw.get("interaction_event_slots", 0)),
         evolution=_load_feedback_ingress_evolution_config(raw.get("evolution")),
         physical_cost=_load_feedback_ingress_physical_cost_config(raw.get("physical_cost")),
     )
@@ -2184,6 +2196,8 @@ def _validate_feedback_ingress(cfg: SubjectVMFeedbackIngressConfig) -> None:
         raise ValueError("subject_vm feedback ingress fact_clip must be in (0, 1000000]")
     if not 1 <= int(cfg.max_ingress_paths) <= 64:
         raise ValueError("subject_vm feedback ingress max_ingress_paths must be in [1, 64]")
+    if not 0 <= int(cfg.interaction_event_slots) <= 64:
+        raise ValueError("subject_vm feedback ingress interaction_event_slots must be in [0, 64]")
     evolution = cfg.evolution
     if evolution.enabled:
         if evolution.schema != SUBJECT_VM_FEEDBACK_INGRESS_EVOLUTION_SCHEMA:
@@ -2333,6 +2347,16 @@ def validate_subject_vm_config(cfg: SubjectVMConfig) -> None:
             _validate_interaction_event_reception(cfg.interaction_event_reception)
         else:
             _validate_disabled_interaction_event_reception(cfg.interaction_event_reception)
+        interaction_slots = int(cfg.feedback_ingress.interaction_event_slots)
+        if interaction_slots:
+            if not cfg.feedback_ingress.enabled or not cfg.interaction_event_reception.enabled:
+                raise ValueError(
+                    "interaction feedback slots require enabled feedback ingress and interaction reception"
+                )
+            if interaction_slots != int(cfg.interaction_event_reception.capacity_per_subject):
+                raise ValueError(
+                    "interaction feedback slots must equal reception capacity to avoid hidden event selection"
+                )
         if cfg.signal_projection.enabled:
             _validate_signal_projection(cfg.signal_projection)
             if not cfg.activation_enabled:
@@ -2892,6 +2916,7 @@ def _disabled_feedback_ingress_payload(value: Any) -> bool:
         and value.get("enabled") is False
         and float(value.get("fact_clip", 0.0)) == 0.0
         and int(value.get("max_ingress_paths", 0)) == 0
+        and int(value.get("interaction_event_slots", 0)) == 0
         and evolution_disabled
         and physical_disabled
     )
@@ -3051,6 +3076,8 @@ def strip_disabled_subject_vm_section(payload: dict[str, Any]) -> dict[str, Any]
     if isinstance(section, dict):
         feedback_section = section.get("feedback_ingress")
         if isinstance(feedback_section, dict):
+            if int(feedback_section.get("interaction_event_slots", 0)) == 0:
+                feedback_section.pop("interaction_event_slots", None)
             if _disabled_feedback_ingress_evolution_payload(feedback_section.get("evolution")):
                 feedback_section.pop("evolution", None)
             if _disabled_feedback_ingress_physical_cost_payload(feedback_section.get("physical_cost")):
@@ -3116,6 +3143,7 @@ __all__ = [
     "SUBJECT_VM_FEEDBACK_INGRESS_PHYSICAL_COST_SCHEMA",
     "SUBJECT_VM_FEEDBACK_ACTION_WIDTH",
     "SUBJECT_VM_FEEDBACK_EVENT_WIDTH",
+    "SUBJECT_VM_INTERACTION_EVENT_CARRIER_WIDTH",
     "SUBJECT_VM_INPUT_PORT_SCHEMA",
     "SUBJECT_VM_MODULATION_DISABLED_SCHEMA",
     "SUBJECT_VM_MODULATION_FACT_WIDTH",
@@ -3184,6 +3212,7 @@ __all__ = [
     "SubjectVMLiveWriteConfig",
     "SubjectVMEvaluationConfig",
     "SubjectVMFeedbackIngressConfig",
+    "subject_vm_feedback_event_width",
     "SubjectVMFeedbackIngressEvolutionConfig",
     "SubjectVMFeedbackIngressPhysicalCostConfig",
     "SubjectVMTraceConfig",

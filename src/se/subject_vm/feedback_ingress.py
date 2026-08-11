@@ -1,25 +1,39 @@
-"""Role-neutral one-step action/consequence feedback for Subject VM.
+"""Role-neutral objective feedback ingress for Subject VM.
 
-FB-I1 deliberately stores only the latest settled event for each subject row:
-the actual sampled Action as a one-hot coordinate plus the continuous
-Objective-Fact vector already used elsewhere by Subject VM.  It is not a
-reward, value estimate, causal label, predictor, or lifetime learning store.
-The previous event can be read only on a strictly later activation tick and is
-overwritten by the next settled event.
+FB-I1 stores the latest settled own Action plus continuous Objective-Fact.
+The interaction extension may additionally expose every low-semantic carrier
+delivered by the ordinary A6/A9 reception owner on this activation tick.  It
+never exposes event/relation identity, selects a causal event, or assigns
+reward/value/good-bad meaning.  The carrier is only raw graph input from which
+an evolvable network may or may not form useful correspondence.
 """
 from __future__ import annotations
 
 from dataclasses import dataclass
+from typing import Protocol
 
 import numpy as np
 
 from .config import (
     SUBJECT_VM_FEEDBACK_ACTION_WIDTH,
     SUBJECT_VM_FEEDBACK_EVENT_WIDTH,
+    SUBJECT_VM_INTERACTION_EVENT_CARRIER_WIDTH,
     SUBJECT_VM_MODULATION_FACT_WIDTH,
+    subject_vm_feedback_event_width,
 )
 from .modulation import objective_fact_vector
 from .trace import SubjectVMObjectiveEventBatch
+
+class _InteractionReceptionBatch(Protocol):
+    tick: int
+    event_ids: np.ndarray
+    receiver_entity_ids: np.ndarray
+    receiver_subject_ids: np.ndarray
+    interaction_ticks: np.ndarray
+    carrier_values: np.ndarray
+
+    @property
+    def size(self) -> int: ...
 
 
 @dataclass(frozen=True)
@@ -170,6 +184,7 @@ def read_latest_objective_feedback(
     rows: np.ndarray,
     tick: int,
     fact_clip: float,
+    interaction_reception: _InteractionReceptionBatch | None = None,
 ) -> SubjectVMFeedbackIngressBatch:
     """Read the latest settled event only when it strictly predates activation."""
     normalized = storage._rows(rows)
@@ -181,7 +196,8 @@ def read_latest_objective_feedback(
     event_ids = np.zeros(count, dtype=np.uint64)
     event_ticks = np.full(count, -1, dtype=np.int64)
     action_ids = np.full(count, -1, dtype=np.int16)
-    values = np.zeros((count, SUBJECT_VM_FEEDBACK_EVENT_WIDTH), dtype=np.float32)
+    feedback_width = subject_vm_feedback_event_width(storage.cfg.feedback_ingress)
+    values = np.zeros((count, feedback_width), dtype=np.float32)
 
     for index, row in enumerate(normalized.tolist()):
         if not bool(storage.feedback_valid[row]):
@@ -197,13 +213,74 @@ def read_latest_objective_feedback(
         if facts.shape != (SUBJECT_VM_MODULATION_FACT_WIDTH,) or np.any(~np.isfinite(facts)):
             raise ValueError("subject_vm feedback fact carrier is invalid")
         values[index, action_id] = np.float32(1.0)
-        values[index, SUBJECT_VM_FEEDBACK_ACTION_WIDTH:] = np.clip(
-            facts, -float(fact_clip), float(fact_clip)
-        ).astype(np.float32)
+        values[
+            index, SUBJECT_VM_FEEDBACK_ACTION_WIDTH:SUBJECT_VM_FEEDBACK_EVENT_WIDTH
+        ] = np.clip(facts, -float(fact_clip), float(fact_clip)).astype(np.float32)
         selected[index] = True
         event_ids[index] = np.uint64(event_id)
         event_ticks[index] = np.int64(event_tick)
         action_ids[index] = np.int16(action_id)
+
+    slots = int(storage.cfg.feedback_ingress.interaction_event_slots)
+    if slots:
+        if interaction_reception is None:
+            raise ValueError("interaction feedback slots require current reception batch")
+        if int(interaction_reception.tick) != int(tick):
+            raise ValueError("interaction feedback reception batch must match activation tick")
+        event_values = np.asarray(interaction_reception.event_ids, dtype=np.uint64)
+        receiver_entities = np.asarray(
+            interaction_reception.receiver_entity_ids, dtype=np.uint64
+        )
+        receiver_subjects = np.asarray(
+            interaction_reception.receiver_subject_ids, dtype=np.uint64
+        )
+        interaction_ticks = np.asarray(
+            interaction_reception.interaction_ticks, dtype=np.int64
+        )
+        carriers = np.asarray(interaction_reception.carrier_values, dtype=np.float32)
+        reception_count = int(interaction_reception.size)
+        expected_vector = (reception_count,)
+        if (
+            event_values.shape != expected_vector
+            or receiver_entities.shape != expected_vector
+            or receiver_subjects.shape != expected_vector
+            or interaction_ticks.shape != expected_vector
+            or carriers.shape
+            != (reception_count, SUBJECT_VM_INTERACTION_EVENT_CARRIER_WIDTH)
+        ):
+            raise ValueError("interaction feedback reception batch shape mismatch")
+        if np.any(event_values == 0) or np.any(receiver_subjects == 0):
+            raise ValueError("interaction feedback reception requires stable identities")
+        if np.any(interaction_ticks >= int(tick)):
+            raise ValueError("interaction feedback event must predate activation tick")
+        if np.any(~np.isfinite(carriers)):
+            raise ValueError("interaction feedback carrier must be finite")
+
+        row_by_subject = {
+            int(storage.owner_subject_id[row]): (index, row)
+            for index, row in enumerate(normalized.tolist())
+        }
+        used_slots = np.zeros(count, dtype=np.int16)
+        for reception_index in range(reception_count):
+            subject_id = int(receiver_subjects[reception_index])
+            mapped = row_by_subject.get(subject_id)
+            if mapped is None:
+                continue
+            row_index, row = mapped
+            if int(storage.owner_entity_id[row]) != int(receiver_entities[reception_index]):
+                raise ValueError("interaction feedback entity ownership is stale")
+            slot = int(used_slots[row_index])
+            if slot >= slots:
+                raise ValueError(
+                    "interaction feedback reception exceeds configured all-event slots"
+                )
+            start = SUBJECT_VM_FEEDBACK_EVENT_WIDTH + (
+                slot * SUBJECT_VM_INTERACTION_EVENT_CARRIER_WIDTH
+            )
+            stop = start + SUBJECT_VM_INTERACTION_EVENT_CARRIER_WIDTH
+            values[row_index, start:stop] = carriers[reception_index]
+            used_slots[row_index] = np.int16(slot + 1)
+            selected[row_index] = True
 
     return SubjectVMFeedbackIngressBatch(
         tick=int(tick),

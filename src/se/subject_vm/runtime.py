@@ -876,6 +876,11 @@ class SubjectVMRuntime:
                 rows=normalized_feedback_rows,
                 tick=int(tick),
                 fact_clip=float(self.cfg.feedback_ingress.fact_clip),
+                interaction_reception=(
+                    self.last_interaction_event_reception
+                    if int(self.cfg.feedback_ingress.interaction_event_slots) > 0
+                    else None
+                ),
             )
             self.last_feedback_physical_cost_batch = build_feedback_physical_cost_batch(
                 self.storage, rows=normalized_feedback_rows, tick=int(tick)

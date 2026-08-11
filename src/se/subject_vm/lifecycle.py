@@ -5,7 +5,7 @@ from dataclasses import dataclass
 
 import numpy as np
 
-from .config import SUBJECT_VM_FEEDBACK_EVENT_WIDTH, SUBJECT_VM_RECALL_STRUCTURE_EVOLUTION_SCHEMA
+from .config import SUBJECT_VM_RECALL_STRUCTURE_EVOLUTION_SCHEMA, subject_vm_feedback_event_width
 from .storage import ACTIVATION_PHASE_MASK, SUPPORTED_OPERATOR_IDS, SubjectVMStorage
 from .feedback_ingress import SubjectVMFeedbackIngressAccounting
 from .topology_evolution import SubjectVMTopologyEvolutionAccounting
@@ -440,9 +440,10 @@ def _mutate_feedback_ingress_row(
     host = int(expressed[int(_draw(seed, 61) * expressed.size) % expressed.size])
     changed = False
     if _draw(seed, 62) < float(cfg.port_mutation_probability):
-        choices = int(SUBJECT_VM_FEEDBACK_EVENT_WIDTH) + 1
+        feedback_width = subject_vm_feedback_event_width(storage.cfg.feedback_ingress)
+        choices = int(feedback_width) + 1
         choice = int(_draw(seed, 63) * choices) % choices
-        new_port = -1 if choice == int(SUBJECT_VM_FEEDBACK_EVENT_WIDTH) else choice
+        new_port = -1 if choice == int(feedback_width) else choice
         storage.node_feedback_port[child_row, host] = np.int16(new_port)
         if new_port < 0:
             storage.node_feedback_gate[child_row, host] = np.float32(0.0)

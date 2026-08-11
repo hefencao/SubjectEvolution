@@ -16,7 +16,7 @@ import numpy as np
 from .activation_contribution import (
     SubjectVMActivationContributionBatch,
 )
-from .config import SUBJECT_VM_FEEDBACK_EVENT_WIDTH
+from .config import SUBJECT_VM_FEEDBACK_EVENT_WIDTH, subject_vm_feedback_event_width
 from .binding import (
     SubjectVMTargetCandidateBatch,
     snapshot_pre_activation_target_candidates,
@@ -151,7 +151,7 @@ def execute_activation(
             raise ValueError("subject_vm recall parent must predate activation tick")
         if np.any(recall_event_ticks[~selected] != -1) or np.any(recall_tokens[~selected] != 0.0):
             raise ValueError("subject_vm missing recall parent requires zero content")
-    feedback_width = SUBJECT_VM_FEEDBACK_EVENT_WIDTH
+    feedback_width = subject_vm_feedback_event_width(storage.cfg.feedback_ingress)
     if feedback_values is None:
         feedback = np.zeros((normalized_rows.size, feedback_width), dtype=np.float32)
         feedback_ids = np.zeros(normalized_rows.size, dtype=np.uint64)
@@ -171,8 +171,14 @@ def execute_activation(
         selected_feedback = feedback_ids != 0
         if np.any(feedback_ticks[selected_feedback] >= int(tick)):
             raise ValueError("subject_vm feedback event must predate activation tick")
-        if np.any(feedback_ticks[~selected_feedback] != -1) or np.any(feedback[~selected_feedback] != 0.0):
-            raise ValueError("subject_vm missing feedback event requires zero content")
+        if np.any(feedback_ticks[~selected_feedback] != -1):
+            raise ValueError("subject_vm missing objective feedback event requires tick=-1")
+        if np.any(
+            feedback[~selected_feedback, :SUBJECT_VM_FEEDBACK_EVENT_WIDTH] != 0.0
+        ):
+            raise ValueError(
+                "subject_vm missing objective feedback event requires zero objective content"
+            )
 
     if normalized_rows.size and np.any(~storage.occupied[normalized_rows]):
         raise ValueError("subject_vm activation rows must be occupied")

@@ -9,7 +9,7 @@ import numpy as np
 from .config import (
     SUBJECT_VM_STAGE2_SCHEMA,
     SUBJECT_VM_FEEDBACK_ACTION_WIDTH,
-    SUBJECT_VM_FEEDBACK_EVENT_WIDTH,
+    subject_vm_feedback_event_width,
     SUBJECT_VM_MODULATION_FACT_WIDTH,
     SUBJECT_VM_STAGE3_SCHEMA,
     SUBJECT_VM_STAGE3B_SCHEMA,
@@ -642,7 +642,8 @@ class SubjectVMStorage:
         feedback_port = self.node_feedback_port[expressed]
         feedback_gate = self.node_feedback_gate[expressed]
         if self.cfg.feedback_ingress.enabled:
-            if np.any(feedback_port < -1) or np.any(feedback_port >= SUBJECT_VM_FEEDBACK_EVENT_WIDTH):
+            feedback_width = subject_vm_feedback_event_width(self.cfg.feedback_ingress)
+            if np.any(feedback_port < -1) or np.any(feedback_port >= feedback_width):
                 raise ValueError("subject_vm feedback port is outside the feedback event width")
             if np.any((feedback_port == -1) & (feedback_gate != 0.0)):
                 raise ValueError("subject_vm disabled node feedback port requires zero gate")
