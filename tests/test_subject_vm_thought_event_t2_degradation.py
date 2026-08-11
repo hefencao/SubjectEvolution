@@ -11,6 +11,17 @@ from se.experiments.subject_vm_thought_event_t2_degradation import (
 )
 
 
+def test_t2_parameters_are_frozen_to_cpu_reference_backend() -> None:
+    params = ThoughtEventT2Parameters(seeds=(12501, 12502, 12503))
+    assert params.backend == "cpu"
+    params.validate()
+    import pytest
+    with pytest.raises(ValueError, match="CPU reference backend"):
+        ThoughtEventT2Parameters(
+            seeds=(12501, 12502, 12503), backend="auto"
+        ).validate()
+
+
 def test_t2_config_enables_only_t1_arena() -> None:
     cfg = load_config("configs/mvp_short_subject_vm_thought_event_t2_audit.json")
     assert cfg.subject_vm.thought_event_enabled

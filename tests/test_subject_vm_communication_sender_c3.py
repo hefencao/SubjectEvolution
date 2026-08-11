@@ -149,7 +149,7 @@ def test_v5_storage_snapshot_restores_with_signal_projection_neutral() -> None:
     restored.validate_internal()
 
 
-def test_real_direct_signal_uses_projected_carrier_without_changing_public_plan() -> None:
+def test_real_direct_signal_uses_projected_carrier_without_changing_public_plan(tmp_path: Path) -> None:
     base = load_config(BASE)
     svm = replace(_arm_subject_vm(base, "intact-chain"), signal_projection=_projection())
     cfg = replace(
@@ -164,7 +164,7 @@ def test_real_direct_signal_uses_projected_carrier_without_changing_public_plan(
             max_signal_delay=0,
         ),
     )
-    sim = Simulation(cfg, "/mnt/data/c3_sender_transport_test", backend="cpu")
+    sim = Simulation(cfg, tmp_path / "c3_sender_transport_test", backend="cpu")
     p = replace(ChainParameters(), subjects=4)
     _configure_graph(sim.subject_vm, p)
     storage = sim.subject_vm.storage

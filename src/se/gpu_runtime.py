@@ -422,6 +422,7 @@ class HybridGpuRuntime:
         self._device_resident_host_bytes_avoided = 0
         self._device_latent_root_rows = 0
         self._prepared_resource_gradient: tuple[Any, Any] | None = None
+        self._prepared_partners: Any | None = None
         self.memory_pool = GpuMemoryPoolController(
             self.backend.xp,
             policy=cfg.run.gpu_memory_pool_policy,
@@ -441,6 +442,7 @@ class HybridGpuRuntime:
         self._device_resident_host_bytes_avoided = 0
         self._device_latent_root_rows = 0
         self._prepared_resource_gradient = None
+        self._prepared_partners = None
 
     def finish_step_transfer_measurement(self) -> GpuTransferStats:
         memory = self.memory_pool.finish_step()
@@ -480,6 +482,14 @@ class HybridGpuRuntime:
         if self._measure_transfers:
             self._device_to_host_bytes += int(value.nbytes)
         return self.backend.to_numpy(value)
+
+    def download_prepared_partners(self) -> np.ndarray:
+        """Materialize policy-time partner candidates only when CPU commit needs them."""
+
+        prepared = self._prepared_partners
+        if prepared is None:
+            raise RuntimeError("GPU step has no prepared partner candidates")
+        return self._download(prepared).astype(np.int32, copy=False)
 
     def download_prepared_resource_gradient(self) -> tuple[np.ndarray, np.ndarray]:
         """Materialize the current step's device gradient only when CPU commit needs it.
@@ -855,6 +865,7 @@ class HybridGpuRuntime:
                 ),
             )
             self._prepared_resource_gradient = None
+            self._prepared_partners = None
             return GpuPreparedStep(
                 empty,
                 empty,
@@ -897,6 +908,7 @@ class HybridGpuRuntime:
             tick,
             self.cfg.policy.partner_samples,
         )
+        self._prepared_partners = partners
         cells = self.spatial.entity_cells[active]
         self.backend.synchronize()
         spatial_seconds = time.perf_counter() - timer

@@ -276,3 +276,14 @@ def test_gpu_prepared_gradient_rejects_missing_step_state() -> None:
 
     with pytest.raises(RuntimeError, match="no prepared resource gradient"):
         runtime.download_prepared_resource_gradient()
+
+
+def test_gpu_runtime_retains_policy_time_partner_candidates_for_lazy_signal_commit() -> None:
+    runtime = HybridGpuRuntime.__new__(HybridGpuRuntime)
+    runtime._prepared_partners = np.asarray([[2, 3], [4, -1]], dtype=np.int32)
+    runtime._download = lambda value: np.asarray(value)  # type: ignore[method-assign]
+    actual = runtime.download_prepared_partners()
+    np.testing.assert_array_equal(actual, [[2, 3], [4, -1]])
+    runtime._prepared_partners = None
+    with pytest.raises(RuntimeError, match="no prepared partner candidates"):
+        runtime.download_prepared_partners()

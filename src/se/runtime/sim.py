@@ -708,6 +708,7 @@ class Simulation(SubjectObjectCustodyActionMixin, SubjectObjectMovementMixin, Su
         functional_context_metrics: dict[str, object] = {}
         effective_danger_evidence_q: np.ndarray | None = None
         load_fraction_full = np.zeros(ent.alive.size, dtype=np.float32)
+        partners: np.ndarray | None = None
         decay_recent_contest_pressure(ent, cfg)
         settle_resource_metabolism_before_step(self, stats)
         self.environment.sync_object_custody(ent)
@@ -1519,6 +1520,10 @@ class Simulation(SubjectObjectCustodyActionMixin, SubjectObjectMovementMixin, Su
         self._record_benefit_boundary(share, stats)
         signal_plan = SignalEmissionPlan(())
         if signal_rows.size:
+            if partners is None:
+                if self.gpu_runtime is None:
+                    raise RuntimeError("signal commit has no partner candidate snapshot")
+                partners = self.gpu_runtime.download_prepared_partners()
             signal_actors = intents.carrier_index[signal_rows]
             signal_observation_rows = np.searchsorted(active, signal_actors)
             (

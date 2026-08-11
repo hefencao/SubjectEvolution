@@ -88,6 +88,9 @@ def test_full_and_release_are_explicit_escalations() -> None:
     full = validation_plan(ROOT, profile="full")
     release = validation_plan(ROOT, profile="release")
     assert "full-test-shards" in _names(full)
+    full_command = next(step.command for step in full if step.name == "full-test-shards")
+    assert "--suite" in full_command
+    assert full_command[full_command.index("--suite") + 1] == "core"
     assert _names(release)[-5:] == [
         "version-consistency",
         "full-test-shards",

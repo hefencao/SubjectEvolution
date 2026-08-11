@@ -80,6 +80,7 @@ SubjectEvolution
 │   ├── [DONE-NOT-QUALIFIED] COMM-C8e `16021～16028` directional capacity selection；8/8 transport/demographic valid，final/repeated positive 均 4/8 < 7/8；禁止 response-conditioned redesign
 │   └── [PARKED] delayed-two-cue composition 行为资格；与communication保持正交
 ├── [ENGINEERING] 运行时、工具、测试与打包
+│   ├── [DONE] 测试治理：FULL 改为 core suite；study-specific research 与 hardware parity 分层运行；bounded pytest batch 隔离进程级状态；同步修复 GPU signal partner snapshot、CPU-only T2 smoke 与临时目录/CPU checkpoint fixture 环境依赖
 │   ├── [DONE] 完整 masked action probability 的 study-only 只读重建
 │   ├── [DONE] beginning/policy-time eligibility 分离
 │   ├── [DONE] lineage/state/common-support 精确分解恒等式
@@ -180,7 +181,6 @@ T28 保持 T27 六个 source、目标 lineage、donor direction、equal-L2 ortho
 - 没有剂量达到冻结的 `4/6` same-state action crossing 与 `4/6` world divergence 门。
 
 正式状态：`t28-no-bounded-dose-qualified-categorical-world-bridge`。该结果说明现有 donor direction 和连续 120-tick 单行干预在共同基因边界内不能形成跨 source 稳定 world bridge；不得向 T28 追加 `0.42` 等剂量，也不得用延长 horizon 替代 draw crossing。
-
 ## T29 冻结边界
 
 T29 从相同 shared source checkpoint 配对运行 plain physical baseline 与 observation-only traced baseline。六个 source 的 final state、action counts、physical debit 与 health 均逐项一致；闭式 one-logit softmax boundary solver 从 baseline exact uniform draw、masked logits 与 CDF 重建 T28 的五点 crossing，6/6 source 全部匹配。

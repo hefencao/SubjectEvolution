@@ -138,7 +138,7 @@ def test_d2_intervention_persists_through_checkpoint_and_is_analyzed(
     simulation.apply_intervention("neutralize-functional-modules")
     simulation.run(until_tick=3)
     checkpoint = source / "checkpoint_00000003.sechk"
-    restored = Simulation.from_checkpoint(checkpoint, tmp_path / "restored", until_tick=6)
+    restored = Simulation.from_checkpoint(checkpoint, tmp_path / "restored", backend="cpu", until_tick=6)
     assert restored.functional_modules_ablation_enabled is True
     restored.run(until_tick=6)
 
@@ -371,7 +371,10 @@ def test_coupling_neutralization_preserves_structure_cost_and_checkpoint(tmp_pat
     assert np.array_equal(before, after)
     sim.run(until_tick=2)
     restored = Simulation.from_checkpoint(
-        output / "checkpoint_00000002.sechk", tmp_path / "restored", until_tick=4
+        output / "checkpoint_00000002.sechk",
+        tmp_path / "restored",
+        backend="cpu",
+        until_tick=4,
     )
     assert restored.functional_module_coupling_ablation_enabled is True
     restored.run(until_tick=4)

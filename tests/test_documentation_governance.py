@@ -90,7 +90,8 @@ def test_workflow_profiles_separate_small_fixes_from_release_handoffs() -> None:
     assert "默认不要求" in text
     for level in ("DOCS", "PARAMETER", "SCOPED", "INTEGRATION", "FULL", "RELEASE"):
         assert level in text
-    assert "全部 deterministic test shards" in text
+    assert "core" in text and "research" in text and "hardware" in text
+    assert "不再把每个历史实验回归都塞入每轮 FULL" in _text("docs/TESTING.md")
     assert "补丁重放" in text
     assert "EXPLORATION-HANDOFF" in text
     assert "不得整体 merge 参数探索分支" in text

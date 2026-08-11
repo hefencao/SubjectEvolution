@@ -155,6 +155,8 @@ def validation_plan(
             ".",
             "--shards",
             "5",
+            "--suite",
+            "core",
         ]
         if test_report is not None:
             command.extend(("--report", str(test_report)))
@@ -173,6 +175,8 @@ def validation_plan(
                         ".",
                         "--shards",
                         "5",
+                        "--suite",
+                        "core",
                         "--report",
                         str(full_report),
                     ),

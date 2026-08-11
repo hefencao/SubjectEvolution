@@ -20,7 +20,7 @@
 | `PARAMETER` | 参数、配置、study 定义、局部 analysis 或结果 fixture；共享运行时不变 | 明确列出的 study/analysis 测试、版本检查；纯数据变化可显式 `--allow-no-tests` | 全量分片、checkpoint 全链、release |
 | `SCOPED` | 局部代码、测试、CLI 子命令，影响边界清晰 | 直接测试 + 文档/版本合同 | 全量分片、parity、重放 |
 | `INTEGRATION` | 跨模块接口、共享工具、workspace、workflow、公共 CLI | 直接测试 + 受影响合同/归档/workspace 集成测试 | 默认不跑全部科学测试 |
-| `FULL` | 共享 runtime、checkpoint/config schema、广泛公共接口，或 promotion 审查要求 | 全部 deterministic test shards | distribution/replay 可另选 |
+| `FULL` | 共享 runtime、checkpoint/config schema、广泛公共接口，或 promotion 审查要求 | `core` deterministic test shards；特定研究测试按对应 study 显式运行 | distribution/replay 可另选 |
 | `RELEASE` | main 版本发布前的源码与 distribution 验证 | `FULL` + parity + portable docs + distribution audit | patch replay 与归档属于 `RELEASE-HANDOFF` |
 
 标准命令：
@@ -30,7 +30,7 @@ se-validate --profile docs
 se-validate --profile parameter --test tests/test_specific_study.py
 se-validate --profile scoped --test tests/test_changed_module.py
 se-validate --profile integration --test tests/test_changed_interface.py
-se-validate --profile full
+se-validate --profile full  # 只运行 core suite
 se-validate --profile release
 ```
 
@@ -136,3 +136,7 @@ Promotion 完成后，线性 exploration/promotion 历史默认使用 `se-exact-
 6. 中断续跑必须有明确 checkpoint 合同：完成 shard 不重跑，未完成 shard 只从经 checksum/target/source identity 验证的注册 checkpoint 恢复；首个 checkpoint 前允许从 immutable shared source 确定性重启，不得把整 branch 重跑称为 checkpoint resume。
 
 formal 完成后的权威回收顺序固定为 `status → assemble → offline assess → pack-final`。最终轻量包必须足以在不携带 raw runtime/checkpoint 的情况下重新做 canonical assessment；raw shard/checkpoint 只作为可选审计材料。
+
+## 7. 测试 suite ownership
+
+全面验证不再等同于执行全部历史研究测试。`FULL` 的权威集合是 `scripts/test_tiers.py` 分类出的 `core`；`research` 必须由对应 study/协议变更显式触发；`hardware` 由 RELEASE parity 触发。详细合同见 `docs/TESTING.md`。
