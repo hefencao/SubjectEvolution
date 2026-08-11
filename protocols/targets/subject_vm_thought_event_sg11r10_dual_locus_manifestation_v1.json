@@ -1,0 +1,122 @@
+{
+  "schema": "se-subject-vm-thought-event-sg11r10-dual-locus-manifestation-target-v1",
+  "stage": "SG-11R10",
+  "status": "PREREGISTERED",
+  "parent_main_sha": "efda39c29519559bb040f7e130bce2dbed362a7e",
+  "r9_qualification_commit_sha": "9735cf12c5078650eb2d72316f17bceec3a1032a",
+  "scientific_question": "Can one delayed ordinary-world consequence select an earlier versus later real ThoughtEvent locus solely because the physical world makes that thought-mediated custody effect causal, and does the selected locus correspond to a concrete ordinary Action manifestation?",
+  "sources": [
+    {
+      "source_index": 0,
+      "seed": 911337660,
+      "tick_offset": 16300883
+    },
+    {
+      "source_index": 1,
+      "seed": 201980752,
+      "tick_offset": 11944438
+    },
+    {
+      "source_index": 2,
+      "seed": 491204917,
+      "tick_offset": 14265819
+    },
+    {
+      "source_index": 3,
+      "seed": 1377002485,
+      "tick_offset": 16837265
+    },
+    {
+      "source_index": 4,
+      "seed": 1267061021,
+      "tick_offset": 11554542
+    },
+    {
+      "source_index": 5,
+      "seed": 2052396633,
+      "tick_offset": 18793698
+    },
+    {
+      "source_index": 6,
+      "seed": 1538718361,
+      "tick_offset": 14489723
+    },
+    {
+      "source_index": 7,
+      "seed": 1473297162,
+      "tick_offset": 17381657
+    }
+  ],
+  "development_exclusions": {
+    "seeds": [
+      22345,
+      22346
+    ],
+    "tick_offsets": [
+      10223450,
+      10223460
+    ]
+  },
+  "worlds": [
+    "exposure-causal",
+    "defense-causal"
+  ],
+  "arms": [
+    "intact-chain",
+    "selected-stage-cut",
+    "zero-content-equal-cost",
+    "no-thought-no-cost"
+  ],
+  "paired_root_cues": [
+    -1.0,
+    1.0
+  ],
+  "parameters": {
+    "required_sources": 7,
+    "pre_early_hidden_ticks": 3,
+    "bridge_ticks": 1,
+    "thought_retention_ticks": 10,
+    "thought_capacity_per_subject": 16,
+    "max_parent_count": 4,
+    "reception_capacity_per_subject": 4,
+    "reception_retention_ticks": 2,
+    "effect_history_capacity_per_subject": 8,
+    "effect_history_max_age_ticks": 4,
+    "output_gate": 10.0,
+    "temperature": 0.5,
+    "transfer_amount_logit_bias": -4.0,
+    "material_amount": 1.0,
+    "ancestry_max_depth": 16
+  },
+  "source_independence": {
+    "observable": "ordinary-contested-access-stable-draw-dual-locus-v1",
+    "required_unique_sources": 8
+  },
+  "frozen_causal_contract": {
+    "exposure_causal": "early ordinary custody Action changes FREE relation; bridge/late repeated state is no-op; A7 must retain the early effect candidate",
+    "defense_causal": "one cue-independent external release occurs before the late thought; late ordinary custody Action rebuilds relation and must supersede early effect candidate",
+    "selected_stage_cut": "disable recall ingress only at the A7-expected causal stage; policy RNG clock and all physical parameters remain paired",
+    "no_synthetic_mapping": true
+  },
+  "gates": [
+    "ordinary_delayed_binding_matches_objective_custody_provenance",
+    "world_causal_structure_selects_early_vs_late_real_thought_event_locus",
+    "selected_thought_locus_manifests_as_paired_ordinary_action_divergence",
+    "attribution_selected_stage_recall_cut_collapses_paired_action_manifestation",
+    "zero_content_equal_cost_preserves_chain_structure_but_removes_stage_action_content_causality",
+    "no_thought_preserves_ordinary_effect_binding_but_thought_locus_resolution_fails_closed",
+    "selection_and_manifestation_have_no_synthetic_target_or_value_write_inputs"
+  ],
+  "interpretation_boundary": {
+    "qualified_claim": "delayed ordinary consequence can select different early/late real ThoughtEvent loci under a physical dual dissociation, and the selected locus is behaviorally manifest as an ordinary policy Action",
+    "not_qualified": [
+      "credit propagation or write into the selected ThoughtEvent",
+      "credit sign or magnitude",
+      "reward/value semantics",
+      "causal knowledge learning",
+      "reinforcement learning",
+      "genetic inheritance of learned content",
+      "chronic or catalytic selection"
+    ]
+  }
+}
