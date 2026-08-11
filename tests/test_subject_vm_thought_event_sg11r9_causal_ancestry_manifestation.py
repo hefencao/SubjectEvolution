@@ -59,3 +59,21 @@ def test_sg11r9_target_forbids_credit_or_oracle_shortcuts():
     assert payload["credit_sign_or_magnitude_qualified"] is False
     assert payload["subject_graph_write_authorized"] is False
     assert payload["modulation_or_live_write_authorized"] is False
+
+
+def test_sg11r9_frozen_tick_offset_is_the_absolute_world_tick_origin(tmp_path):
+    from se.experiments.subject_vm_thought_event_sg11r9_causal_ancestry_manifestation import _episode
+    row = _episode(
+        seed=DEVELOPMENT_SEEDS[0],
+        tick_offset=DEVELOPMENT_TICK_OFFSETS[0],
+        source_index=0,
+        hidden_delay=4,
+        cue=1.0,
+        arm="intact-chain",
+        runtime_dir=tmp_path / "tick-origin",
+        p=Parameters(),
+    )
+    assert row["root_tick"] == DEVELOPMENT_TICK_OFFSETS[0]
+    assert row["effect_tick"] == DEVELOPMENT_TICK_OFFSETS[0] + 5
+    assert row["interaction_tick"] == DEVELOPMENT_TICK_OFFSETS[0] + 6
+    assert row["reception_tick"] == DEVELOPMENT_TICK_OFFSETS[0] + 7

@@ -233,7 +233,7 @@ def _quiet_intents(sim: Simulation, *, p: Parameters) -> None:
         )
 
 
-def _append_root(sim: Simulation, *, responder: int, event_id: int, cue: float, p: Parameters) -> bool:
+def _append_root(sim: Simulation, *, responder: int, event_id: int, cue: float, root_tick: int, p: Parameters) -> bool:
     arena = sim.subject_vm.thought_event_arena
     if arena is None:
         return False
@@ -243,7 +243,7 @@ def _append_root(sim: Simulation, *, responder: int, event_id: int, cue: float, 
     subject_id = int(sim.entities.primary_subject_id[responder])
     arena.append(
         SubjectVMThoughtEventAppendBatch(
-            tick=0,
+            tick=int(root_tick),
             rows=np.asarray([responder], dtype=np.int32),
             event_ids=np.asarray([event_id], dtype=np.uint64),
             entity_ids=np.asarray([entity_id], dtype=np.uint64),
@@ -321,21 +321,23 @@ def _episode(
         ^ (1 if cue > 0 else 2)
         ^ (ARMS.index(arm) + 1)
     )
+    root_tick = int(tick_offset)
     root_appended = _append_root(
-        sim, responder=responder, event_id=root_event_id, cue=float(cue), p=p
+        sim, responder=responder, event_id=root_event_id, cue=float(cue), root_tick=root_tick, p=p
     )
-    sim.tick = 1
+    sim.tick = root_tick + 1
     sim.environment.object_store.x[:] = np.float32(5.0)
     sim.environment.object_store.y[:] = np.float32(5.0)
     sim.entities.x[:] = np.float32(40.0)
     sim.entities.y[:] = np.float32(40.0)
-    cut_tick = (hidden_delay + 1) // 2 if arm == "mid-chain-cut" else 0
+    cut_step = (hidden_delay + 1) // 2 if arm == "mid-chain-cut" else 0
+    cut_tick = root_tick + cut_step if cut_step else 0
     hidden_actions: list[int] = []
     hidden_event_ids: list[int] = []
     for t in range(1, hidden_delay + 1):
         _quiet_intents(sim, p=p)
         if arm == "mid-chain-cut":
-            sim.subject_vm.storage.node_recall_gate[responder, 8] = np.float32(0.0 if t == cut_tick else 1.0)
+            sim.subject_vm.storage.node_recall_gate[responder, 8] = np.float32(0.0 if t == cut_step else 1.0)
         sim.step()
         hidden_actions.append(int(sim.last_intents.action[responder]))
         hidden_event_ids.append(int(sim.last_intents.intent_id[responder]))
@@ -420,6 +422,8 @@ def _episode(
         "cue": float(cue),
         "arm": arm,
         "root_event_id": int(root_event_id),
+        "root_tick": int(root_tick),
+        "cut_step": int(cut_step),
         "root_appended": bool(root_appended),
         "cut_tick": int(cut_tick),
         "hidden_actions": hidden_actions,
