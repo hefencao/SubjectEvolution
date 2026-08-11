@@ -486,14 +486,13 @@ def _source(
     *, source_index: int, seed: int, tick_offset: int, runtime_root: Path, p: Parameters
 ) -> dict[str, Any]:
     records: list[dict[str, Any]] = []
-    episode_index = 0
     for hidden in HIDDEN_DELAYS:
         for arm in ARMS:
             for cue in CUES:
                 records.append(
                     _episode(
                         seed=seed,
-                        tick_offset=tick_offset + episode_index * 64,
+                        tick_offset=tick_offset,
                         source_index=source_index,
                         hidden_delay=hidden,
                         cue=cue,
@@ -502,7 +501,6 @@ def _source(
                         p=p,
                     )
                 )
-                episode_index += 1
 
     identity_exact = all(
         r["a7_selected_candidate_event_id"]

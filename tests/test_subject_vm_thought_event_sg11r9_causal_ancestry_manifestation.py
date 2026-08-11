@@ -94,3 +94,20 @@ def test_sg11r9_absolute_tick_manifestation_effect_is_single_actor_ordinary_oa1(
     assert row["final_action_name"] == "REST"
     assert row["final_action_event_id"] == row["oa1_source_action_event_id"]
     assert row["a7_selected_candidate_event_id"] == row["final_action_event_id"]
+
+
+def test_sg11r9_paired_zero_content_controls_share_frozen_rng_clock(tmp_path):
+    from se.experiments.subject_vm_thought_event_sg11r9_causal_ancestry_manifestation import _episode
+    common = dict(
+        seed=DEVELOPMENT_SEEDS[0],
+        tick_offset=DEVELOPMENT_TICK_OFFSETS[0],
+        source_index=0,
+        hidden_delay=4,
+        arm="zero-content-equal-cost",
+        p=Parameters(),
+    )
+    neg = _episode(cue=-1.0, runtime_dir=tmp_path / "neg", **common)
+    pos = _episode(cue=1.0, runtime_dir=tmp_path / "pos", **common)
+    assert neg["root_tick"] == pos["root_tick"] == DEVELOPMENT_TICK_OFFSETS[0]
+    assert neg["effect_tick"] == pos["effect_tick"]
+    assert neg["final_action"] == pos["final_action"]
