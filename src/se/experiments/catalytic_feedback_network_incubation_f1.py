@@ -1,0 +1,896 @@
+"""F1 development: catalytic incubation of endogenous feedback-learning structure.
+
+This study is the first implementation step of the integrated attribution route:
+
+    catalytic selection -> heritable feedback network -> lifetime feedback learning
+    -> later endogenous credit/attribution
+
+It deliberately stops before ThoughtEvent attribution.  The purpose is to ask
+whether a value-free, selector-free feedback/plasticity substrate can obtain
+enough ordinary ecological experience and selection exposure to matter while
+all eight ordinary Actions remain available.
+
+The world never emits scalar reward or good/bad labels.  It exposes only normal
+physical consequences: object material transfer, contained-custody maintenance,
+requester contested-access integrity loss, metabolism, birth and death.
+
+A role-neutral eight-node/eight-edge scaffold is reused only as study standing
+variation.  Before ecological selection, each founder lineage undergoes three
+outcome-free mutation-only inheritance steps in a temporary SubjectVMRuntime.
+The resulting feedback ports and local plasticity participation are copied into
+founders.  During the ecological panel this variation is frozen: descendants
+inherit structure but no new feedback/plasticity mutation occurs.  Therefore
+an intact-vs-plasticity-cut pair tests selection on the same pre-existing
+heritable search space rather than selecting a helper-supplied response.
+"""
+from __future__ import annotations
+
+import argparse
+from concurrent.futures import ProcessPoolExecutor
+from dataclasses import asdict, dataclass, replace
+import hashlib
+import json
+from pathlib import Path
+from typing import Any
+
+import numpy as np
+
+from ..cfg import DifferentiationConfig, KnowledgeConfig, load_config, validate_config
+from ..policy import Action
+from ..runtime.sim import Simulation
+from ..subject_vm import (
+    SUBJECT_VM_ELIGIBILITY_SCHEMA,
+    SUBJECT_VM_FEEDBACK_PLASTICITY_EVOLUTION_SCHEMA,
+    SUBJECT_VM_FEEDBACK_PLASTICITY_PHYSICAL_COST_SCHEMA,
+    SUBJECT_VM_FEEDBACK_PLASTICITY_SCHEMA,
+    SUBJECT_VM_INTERACTION_EVENT_RECEPTION_SCHEMA,
+    SUBJECT_VM_OBJECTIVE_EVENT_SCHEMA,
+    SUBJECT_VM_STAGE3B_SCHEMA,
+    SUBJECT_VM_TRACE_SCHEMA,
+    SubjectVMEligibilityConfig,
+    SubjectVMFeedbackPlasticityConfig,
+    SubjectVMFeedbackPlasticityEvolutionConfig,
+    SubjectVMFeedbackPlasticityPhysicalCostConfig,
+    SubjectVMInteractionEventReceptionConfig,
+    SubjectVMRuntime,
+    SubjectVMTraceConfig,
+    validate_subject_vm_config,
+)
+from ..subject_vm.config import SUBJECT_VM_INTERACTION_EVENT_RECEPTION_SIGNED_CARRIER_SCHEMA
+from ..subject_vm.storage import LOCAL_ELIGIBILITY_FLAG
+from ..subjects.object_custody_action import SUBJECT_OBJECT_CUSTODY_ACTION_SCHEMA
+from ..env.object_custody import ObjectCustodyMode, ObjectCustodyTransition
+from .subject_vm_feedback_mixing_standing_variation import (
+    Parameters as MixingParameters,
+    _subject_vm_config as _mixing_subject_vm_config,
+    prime_role_free_mixing_standing_variation,
+)
+from .subject_vm_topology_evolution_sg06a_source_health import SAFE_ENERGY_PER_COST_UNIT
+from .subject_vm_short_paired_study import _write_json
+
+STAGE = "FB-F1"
+DEVELOPMENT_SCHEMA = "se-catalytic-feedback-network-incubation-f1-development-v1"
+STANDING_VARIATION_SCHEMA = "selector-free-feedback-learning-standing-variation-v1"
+ARMS = ("intact-lifetime-plasticity", "plasticity-write-cut")
+DEVELOPMENT_SEEDS = (5201, 5202, 5203, 5204)
+BASE_CONFIG = "configs/mvp_short_object_custody_contested_access_v1.json"
+
+
+@dataclass(frozen=True)
+class Parameters:
+    founders: int = 64
+    max_entities: int = 192
+    cycles: int = 64
+    objects_per_cycle: int = 16
+    material_per_channel_per_object: float = 0.025
+    response_ticks: int = 1
+    contest_ticks: int = 1
+    access_ticks: int = 1
+    contest_regime_block_cycles: int = 8
+    high_contest_probability: float = 0.90
+    low_contest_probability: float = 0.10
+    initial_energy: float = 2.5
+    max_energy: float = 5.0
+    base_maintenance_cost: float = 0.012
+    exposed_access_base_probability: float = 0.95
+    contained_access_base_probability: float = 0.12
+    transition_energy_cost: float = 0.005
+    contained_maintenance_energy_cost: float = 0.02
+    contested_failure_integrity_cost: float = 0.03
+    standing_variation_generations: int = 3
+    reception_capacity_per_subject: int = 4
+    reception_retention_ticks: int = 2
+    feedback_max_paths: int = 4
+    feedback_mutation_probability: float = 0.75
+    feedback_field_mutation_probability: float = 0.65
+    plasticity_mutation_probability: float = 0.75
+    node_eligibility_probability: float = 0.50
+    edge_eligibility_probability: float = 0.50
+    eligibility_disable_probability: float = 0.05
+    gate_mutation_std: float = 0.25
+    gate_min: float = -1.5
+    gate_max: float = 1.5
+    eligibility_decay: float = 0.75
+    eligibility_clip: float = 4.0
+    eligibility_max_age_ticks: int = 4
+    modulation_clip: float = 4.0
+    plasticity_step_scale: float = 0.10
+    node_bias_delta_clip: float = 0.20
+    edge_gate_delta_clip: float = 0.20
+    node_bias_bound: float = 4.0
+    edge_gate_bound: float = 4.0
+    max_l1_delta_per_tick: float = 0.50
+    plasticity_update_base_cost_units: int = 1
+    plasticity_per_target_cost_units: int = 1
+    energy_per_cost_unit: float = SAFE_ENERGY_PER_COST_UNIT
+
+    def validate(self) -> None:
+        if self.founders not in (64, 128, 256):
+            raise ValueError("F1 development supports only 64-, 128- or 256-founder scale panels")
+        if self.max_entities != self.founders * 3:
+            raise ValueError("F1 max_entities must remain three times founder scale")
+        if self.objects_per_cycle != self.founders // 4:
+            raise ValueError("F1 must preserve the four-founders-per-object opportunity ratio")
+        if self.cycles < 8:
+            raise ValueError("F1 development requires at least eight cycles")
+        if (self.response_ticks, self.contest_ticks, self.access_ticks) != (1, 1, 1):
+            raise ValueError("F1 development three-phase cycle changed")
+        if self.contest_regime_block_cycles < 2:
+            raise ValueError("F1 contest regime must persist for multiple cycles")
+        if not 0.0 < self.low_contest_probability < self.high_contest_probability < 1.0:
+            raise ValueError("F1 contest probabilities must satisfy 0 < low < high < 1")
+        if self.standing_variation_generations != 3:
+            raise ValueError("F1 must reuse the three-generation neutral variation precedent")
+        if self.reception_capacity_per_subject != 4 or self.reception_retention_ticks != 2:
+            raise ValueError("F1 A9/A6 reception lifecycle changed")
+        if self.feedback_max_paths != 4:
+            raise ValueError("F1 feedback path bound changed")
+
+    @property
+    def material_budget_per_cycle(self) -> float:
+        # Match CAT-R0's already-qualified material flux *per world tick*.
+        # F1 adds a third ordinary phase (post-contest access); keeping only one
+        # refill per cycle would silently dilute objective resource input to one
+        # third of CAT-R0 while metabolism/maintenance still accrue every tick.
+        return (
+            (self.response_ticks + self.contest_ticks + self.access_ticks)
+            * self.objects_per_cycle
+            * 4
+            * self.material_per_channel_per_object
+        )
+
+    @property
+    def material_budget_per_world_tick(self) -> float:
+        return self.objects_per_cycle * 4 * self.material_per_channel_per_object
+
+
+# REST/SIGNAL remain ordinary Action identifiers.  Only the existing physical
+# custody adapter assigns them containment/exposure transitions.  The study does
+# not treat either transition as positive or negative inside the subject.
+def _action_map() -> tuple[int, ...]:
+    values = [int(ObjectCustodyTransition.NONE)] * len(Action)
+    values[int(Action.REST)] = int(ObjectCustodyTransition.ATTACHED_CONTAINED)
+    values[int(Action.SIGNAL)] = int(ObjectCustodyTransition.ATTACHED_EXPOSED)
+    return tuple(values)
+
+
+def _plasticity_config(p: Parameters, *, enabled: bool, evolution: bool) -> SubjectVMFeedbackPlasticityConfig:
+    if not enabled:
+        return SubjectVMFeedbackPlasticityConfig()
+    return SubjectVMFeedbackPlasticityConfig(
+        schema=SUBJECT_VM_FEEDBACK_PLASTICITY_SCHEMA,
+        enabled=True,
+        modulation_clip=p.modulation_clip,
+        step_scale=p.plasticity_step_scale,
+        node_bias_delta_clip=p.node_bias_delta_clip,
+        edge_forward_gate_delta_clip=p.edge_gate_delta_clip,
+        node_bias_bound=p.node_bias_bound,
+        edge_forward_gate_bound=p.edge_gate_bound,
+        max_l1_delta_per_tick=p.max_l1_delta_per_tick,
+        evolution=(
+            SubjectVMFeedbackPlasticityEvolutionConfig(
+                schema=SUBJECT_VM_FEEDBACK_PLASTICITY_EVOLUTION_SCHEMA,
+                enabled=True,
+                mutation_probability=p.plasticity_mutation_probability,
+                node_eligibility_probability=p.node_eligibility_probability,
+                edge_eligibility_probability=p.edge_eligibility_probability,
+                disable_probability=p.eligibility_disable_probability,
+                gate_mutation_std=p.gate_mutation_std,
+                gate_min=p.gate_min,
+                gate_max=p.gate_max,
+            )
+            if evolution
+            else SubjectVMFeedbackPlasticityEvolutionConfig()
+        ),
+        physical_cost=SubjectVMFeedbackPlasticityPhysicalCostConfig(
+            schema=SUBJECT_VM_FEEDBACK_PLASTICITY_PHYSICAL_COST_SCHEMA,
+            enabled=True,
+            update_base_cost_units=p.plasticity_update_base_cost_units,
+            per_updated_target_cost_units=p.plasticity_per_target_cost_units,
+            energy_per_cost_unit=p.energy_per_cost_unit,
+        ),
+    )
+
+
+def _subject_vm_config(p: Parameters, *, plasticity_enabled: bool, mutation_enabled: bool):
+    mix = MixingParameters()
+    base = _mixing_subject_vm_config(mix, feedback_mutate=mutation_enabled)
+    feedback_evolution = replace(
+        base.feedback_ingress.evolution,
+        enabled=True,
+        mutation_probability=p.feedback_mutation_probability if mutation_enabled else 0.0,
+        port_mutation_probability=p.feedback_field_mutation_probability if mutation_enabled else 0.0,
+        gate_mutation_probability=p.feedback_field_mutation_probability if mutation_enabled else 0.0,
+        gate_mutation_std=p.gate_mutation_std,
+        gate_min=p.gate_min,
+        gate_max=p.gate_max,
+    )
+    cfg = replace(
+        base,
+        schema=SUBJECT_VM_STAGE3B_SCHEMA,
+        trace=SubjectVMTraceConfig(
+            schema=SUBJECT_VM_TRACE_SCHEMA,
+            event_schema=SUBJECT_VM_OBJECTIVE_EVENT_SCHEMA,
+            token_width=3,
+            token_clip=8.0,
+            capacity_per_subject=8,
+            retention_ticks=8,
+        ),
+        eligibility=SubjectVMEligibilityConfig(
+            schema=SUBJECT_VM_ELIGIBILITY_SCHEMA,
+            decay=p.eligibility_decay,
+            clip=p.eligibility_clip,
+            max_age_ticks=p.eligibility_max_age_ticks,
+        ),
+        feedback_ingress=replace(
+            base.feedback_ingress,
+            max_ingress_paths=p.feedback_max_paths,
+            interaction_event_slots=p.reception_capacity_per_subject,
+            evolution=feedback_evolution,
+        ),
+        feedback_plasticity=_plasticity_config(
+            p, enabled=plasticity_enabled, evolution=mutation_enabled
+        ),
+        interaction_event_reception=SubjectVMInteractionEventReceptionConfig(
+            schema=SUBJECT_VM_INTERACTION_EVENT_RECEPTION_SCHEMA,
+            enabled=True,
+            capacity_per_subject=p.reception_capacity_per_subject,
+            retention_ticks=p.reception_retention_ticks,
+            carrier_schema=SUBJECT_VM_INTERACTION_EVENT_RECEPTION_SIGNED_CARRIER_SCHEMA,
+        ),
+    )
+    validate_subject_vm_config(cfg)
+    return cfg
+
+
+def _formal_cfg(*, seed: int, p: Parameters, plasticity_enabled: bool):
+    base = load_config(BASE_CONFIG)
+    effects = [list(row) for row in base.environment.resource_effect_matrix]
+    effects[0][0] = 1.0
+    effects[3][4] = 1.0
+    proto = base.environment.environment_objects[0]
+    objects = tuple(
+        replace(
+            proto,
+            object_id=1001 + index,
+            position=_object_position(index),
+            material_state=(0.0, 0.0, 0.0, 0.0),
+            mass=1.0,
+            temperature=0.0,
+            integrity=1.0,
+            mobility=0.5,
+        )
+        for index in range(p.objects_per_cycle)
+    )
+    cfg = replace(
+        base,
+        run=replace(base.run, seed=int(seed), ticks=p.cycles * 3 + 8),
+        world=replace(base.world, initial_entities=p.founders, max_entities=p.max_entities),
+        environment=replace(
+            base.environment,
+            environment_objects=objects,
+            environment_object_observation_capacity=1,
+            environment_object_exposed_access_base_probability=p.exposed_access_base_probability,
+            environment_object_contained_access_base_probability=p.contained_access_base_probability,
+            environment_object_custody_transition_energy_cost=p.transition_energy_cost,
+            environment_object_contained_maintenance_energy_cost=p.contained_maintenance_energy_cost,
+            environment_object_contested_failure_integrity_cost=p.contested_failure_integrity_cost,
+            resource_effect_matrix=tuple(tuple(float(v) for v in row) for row in effects),
+        ),
+        entities=replace(
+            base.entities,
+            maintenance_cost=p.base_maintenance_cost,
+            initial_energy=p.initial_energy,
+            max_energy=p.max_energy,
+            reproduction_threshold=1.8,
+            reproduction_cost=0.1,
+            reproduction_schema="fixed-conservative-offspring-investment-v3",
+            reproduction_parent_reserve=0.8,
+            reproduction_investment_levels=(0.9,),
+        ),
+        # K3 and the old outcome-preference evaluator are absent from route A.
+        knowledge=KnowledgeConfig(),
+        differentiation=DifferentiationConfig(),
+        policy=replace(
+            base.policy,
+            schema="inherited-linear-policy-v1",
+            subject_object_custody_action_schema=SUBJECT_OBJECT_CUSTODY_ACTION_SCHEMA,
+            subject_object_custody_action_map=_action_map(),
+            mutation_probability=0.0,
+            mutation_std=0.0,
+        ),
+        subject_vm=_subject_vm_config(
+            p, plasticity_enabled=plasticity_enabled, mutation_enabled=False
+        ),
+    )
+    validate_config(cfg)
+    return cfg
+
+
+def _h64(*parts: Any) -> int:
+    return int.from_bytes(
+        hashlib.blake2b("|".join(map(str, parts)).encode(), digest_size=8).digest(), "big"
+    )
+
+
+def _u01(*parts: Any) -> float:
+    return _h64(*parts) / float(2**64)
+
+
+def _role_ids(sim: Simulation, *, seed: int, cycle: int, count: int) -> tuple[list[int], list[int]]:
+    ids = [int(sim.entities.entity_id[row]) for row in np.flatnonzero(sim.entities.alive)]
+    take = min(count, len(ids) // 2)
+    responders = [
+        eid
+        for _word, eid in sorted((_h64(STAGE, "responder", seed, cycle, eid), eid) for eid in ids)[:take]
+    ]
+    available = [eid for eid in ids if eid not in responders]
+    requesters = [
+        eid
+        for _word, eid in sorted((_h64(STAGE, "requester", seed, cycle, eid), eid) for eid in available)[:take]
+    ]
+    return responders, requesters
+
+
+def _regime_high(seed: int, cycle: int, p: Parameters) -> bool:
+    block = cycle // p.contest_regime_block_cycles
+    return _u01(STAGE, "regime", seed, block) < 0.5
+
+
+def _contest_slot(seed: int, cycle: int, object_index: int, p: Parameters) -> bool:
+    probability = p.high_contest_probability if _regime_high(seed, cycle, p) else p.low_contest_probability
+    return _u01(STAGE, "contest", seed, cycle, object_index) < probability
+
+
+def _row_for_id(sim: Simulation, entity_id: int) -> int | None:
+    match = np.flatnonzero(sim.entities.alive & (sim.entities.entity_id == np.uint64(entity_id)))
+    return int(match[0]) if match.size else None
+
+
+def _stage_far(sim: Simulation) -> None:
+    rows = np.flatnonzero(sim.entities.alive)
+    sim.entities.x[rows] = np.float32(4.0)
+    sim.entities.y[rows] = np.float32(4.0)
+
+
+def _object_position(index: int) -> tuple[float, float]:
+    # Preserve the original 8-column geometry through the 128-founder panel.
+    # The 256-founder panel needs 64 simultaneous opportunities; use a bounded
+    # 16x4 lattice that stays inside the 128x128 periodic world without object
+    # overlap or out-of-domain helper coordinates.
+    if index < 32:
+        return 16.0 + 8.0 * (index % 8), 32.0 + 24.0 * (index // 8)
+    column = index % 16
+    row = index // 16
+    return 8.0 + 7.0 * column, 16.0 + 24.0 * row
+
+
+def _refill_once(sim: Simulation, p: Parameters) -> None:
+    sim.environment.object_store.material_state[:, :] = np.float32(
+        p.material_per_channel_per_object
+    )
+
+
+def _prime_learning_standing_variation(
+    sim: Simulation, rows: np.ndarray, *, seed: int, p: Parameters
+) -> dict[str, Any]:
+    """Create outcome-free heritable standing variation before selection.
+
+    The temporary runtime receives no world state, no consequence and no
+    selection.  Mutation is identity-derived by the normal SubjectVM birth
+    owner.  Only structural arrays are copied into the real founders; all
+    dynamic state/eligibility is left freshly initialized.
+    """
+    rows = np.asarray(rows, dtype=np.int32)
+    count = int(rows.size)
+    capacity = count * 2
+    parent = np.arange(count, dtype=np.int32)
+    child = np.arange(count, capacity, dtype=np.int32)
+    entity_ids = np.zeros(capacity, dtype=np.uint64)
+    subject_ids = np.zeros(capacity, dtype=np.uint64)
+    entity_ids[parent] = sim.entities.entity_id[rows]
+    subject_ids[parent] = sim.entities.primary_subject_id[rows]
+    variation_cfg = _subject_vm_config(
+        p, plasticity_enabled=True, mutation_enabled=True
+    )
+    runtime = SubjectVMRuntime.initialize(
+        variation_cfg,
+        entity_capacity=capacity,
+        active_rows=parent,
+        entity_ids=entity_ids,
+        subject_ids=subject_ids,
+    )
+    bootstrap = prime_role_free_mixing_standing_variation(runtime, parent, seed=seed)
+    generation_records: list[dict[str, int]] = []
+    for generation in range(1, p.standing_variation_generations + 1):
+        base = np.uint64((int(seed) + generation) * 1_000_000)
+        entity_ids[child] = base + np.arange(1, count + 1, dtype=np.uint64)
+        subject_ids[child] = base + np.uint64(500_000) + np.arange(1, count + 1, dtype=np.uint64)
+        runtime.inherit_births(parent, child, entity_ids, subject_ids)
+        storage = runtime.storage
+        assert storage is not None
+        feedback = storage.node_expressed[child] & (storage.node_feedback_port[child] >= 0)
+        node_plasticity = (storage.node_plasticity_flags[child] & LOCAL_ELIGIBILITY_FLAG) != 0
+        edge_plasticity = (storage.plasticity_flags[child] & LOCAL_ELIGIBILITY_FLAG) != 0
+        generation_records.append(
+            {
+                "generation": generation,
+                "subjects_with_feedback_path": int(np.count_nonzero(np.any(feedback, axis=1))),
+                "subjects_with_local_plasticity": int(
+                    np.count_nonzero(np.any(node_plasticity, axis=1) | np.any(edge_plasticity, axis=1))
+                ),
+                "subjects_with_both": int(
+                    np.count_nonzero(
+                        np.any(feedback, axis=1)
+                        & (np.any(node_plasticity, axis=1) | np.any(edge_plasticity, axis=1))
+                    )
+                ),
+            }
+        )
+        runtime.release_deaths(parent, entity_ids, subject_ids)
+        entity_ids[parent] = 0
+        subject_ids[parent] = 0
+        parent, child = child, parent
+
+    source = runtime.storage
+    destination = sim.subject_vm.storage
+    assert source is not None and destination is not None
+    for name in destination.structural_array_names():
+        getattr(destination, name)[rows] = getattr(source, name)[parent]
+    destination.validate_internal()
+    outputs_balanced = all(
+        sorted(int(value) for value in destination.node_output_port[row, destination.node_expressed[row]].tolist())
+        == list(range(8))
+        for row in rows.tolist()
+    )
+    return {
+        "schema": STANDING_VARIATION_SCHEMA,
+        "bootstrap_schema": bootstrap["schema"],
+        "generations": p.standing_variation_generations,
+        "uses_world_state": False,
+        "uses_outcome": False,
+        "uses_reward_or_value": False,
+        "uses_attribution_selector": False,
+        "all_action_outputs_once": bool(outputs_balanced),
+        "generation_records": generation_records,
+    }
+
+
+def _response_action_counts(
+    sim: Simulation, pre_active: np.ndarray, pre_entity_ids: np.ndarray, responder_ids: list[int]
+) -> list[int]:
+    counts = [0] * len(Action)
+    decision = sim.last_policy_decision
+    if decision is None:
+        return counts
+    actions = np.asarray(decision.action, dtype=np.int16)
+    ids = np.asarray(pre_entity_ids, dtype=np.uint64)
+    if actions.shape != pre_active.shape or ids.shape != pre_active.shape:
+        return counts
+    # last_policy_decision is aligned to the pre-step active row set.  Use the
+    # pre-step stable IDs rather than post-step row contents because death/birth
+    # compaction may reuse a row during Simulation.step().
+    by_id = {
+        int(entity_id): int(actions[index])
+        for index, entity_id in enumerate(ids.tolist())
+        if int(entity_id) != 0
+    }
+    for entity_id in responder_ids:
+        action = by_id.get(int(entity_id))
+        if action is not None and 0 <= action < len(Action):
+            counts[action] += 1
+    return counts
+
+
+def _phenotype_metrics(sim: Simulation) -> dict[str, Any]:
+    storage = sim.subject_vm.storage
+    if storage is None:
+        raise RuntimeError("F1 requires SubjectVM storage")
+    rows = np.flatnonzero(sim.entities.alive).astype(np.int32)
+    feedback = storage.node_expressed[rows] & (storage.node_feedback_port[rows] >= 0)
+    node_plasticity = (storage.node_plasticity_flags[rows] & LOCAL_ELIGIBILITY_FLAG) != 0
+    edge_plasticity = (storage.plasticity_flags[rows] & LOCAL_ELIGIBILITY_FLAG) != 0
+    plasticity = np.any(node_plasticity, axis=1) | np.any(edge_plasticity, axis=1)
+    feedback_subject = np.any(feedback, axis=1)
+    return {
+        "alive": int(rows.size),
+        "subjects_with_feedback_path": int(np.count_nonzero(feedback_subject)),
+        "subjects_with_local_plasticity": int(np.count_nonzero(plasticity)),
+        "subjects_with_both": int(np.count_nonzero(feedback_subject & plasticity)),
+        "feedback_path_count": int(np.count_nonzero(feedback)),
+        "node_plasticity_carrier_count": int(np.count_nonzero(node_plasticity)),
+        "edge_plasticity_carrier_count": int(np.count_nonzero(edge_plasticity)),
+    }
+
+
+def _lineage_health(sim: Simulation) -> dict[str, Any]:
+    rows = np.flatnonzero(sim.entities.alive).astype(np.int32)
+    if not rows.size:
+        return {
+            "alive": 0,
+            "living_lineages": 0,
+            "largest_lineage_members": 0,
+            "largest_lineage_fraction": 0.0,
+        }
+    lineages = np.asarray(sim.entities.lineage_id[rows], dtype=np.uint64)
+    _ids, counts = np.unique(lineages, return_counts=True)
+    largest = int(np.max(counts)) if counts.size else 0
+    return {
+        "alive": int(rows.size),
+        "living_lineages": int(counts.size),
+        "largest_lineage_members": largest,
+        "largest_lineage_fraction": float(largest / rows.size),
+    }
+
+
+def _run_arm(*, seed: int, arm: str, output_root: Path, p: Parameters) -> dict[str, Any]:
+    if arm not in ARMS:
+        raise ValueError(f"unknown F1 arm: {arm}")
+    intact = arm == ARMS[0]
+    cfg = _formal_cfg(seed=seed, p=p, plasticity_enabled=intact)
+    sim = Simulation(cfg, output_root / f"{seed}_{arm}", backend="cpu")
+    initial = np.flatnonzero(sim.entities.alive).astype(np.int32)
+    # Equal detection support; no response/value gene is forced.
+    sim.entities.genotype[initial, 0] = np.float32(1.0)
+    sim.entities.information_store[initial] = np.float32(1.0)
+    standing = _prime_learning_standing_variation(sim, initial, seed=seed, p=p)
+    starting = _phenotype_metrics(sim)
+    initial_lineage_health = _lineage_health(sim)
+    minimum_alive = int(initial_lineage_health["alive"])
+    minimum_living_lineages = int(initial_lineage_health["living_lineages"])
+    maximum_lineage_fraction = float(initial_lineage_health["largest_lineage_fraction"])
+
+    store = sim.environment.object_store
+    custody = sim.environment.object_custody_system
+    response_actions_high = np.zeros(len(Action), dtype=np.int64)
+    response_actions_low = np.zeros(len(Action), dtype=np.int64)
+    response_modes_high = np.zeros(3, dtype=np.int64)  # free/contained/exposed after response
+    response_modes_low = np.zeros(3, dtype=np.int64)
+    scheduled_contests = 0
+    quiet_slots = 0
+    role_words: list[str] = []
+    original_responder_resource_gain = 0.0
+    post_contest_carrier_resource_gain = 0.0
+    material_reset_events = 0
+    contest_regime_high_cycles = 0
+    contest_regime_low_cycles = 0
+
+    for cycle in range(p.cycles):
+        high = _regime_high(seed, cycle, p)
+        contest_regime_high_cycles += int(high)
+        contest_regime_low_cycles += int(not high)
+        responders, requesters = _role_ids(
+            sim, seed=seed, cycle=cycle, count=p.objects_per_cycle
+        )
+        role_words.append(
+            f"{cycle}:{int(high)}:R={','.join(map(str, responders))}:Q={','.join(map(str, requesters))}"
+        )
+
+        # Response phase: no requester is physically present.  Thus the current
+        # contest regime has no same-tick partner cue.  Every Action remains in
+        # ordinary policy competition; only REST/SIGNAL have existing custody
+        # transitions, the other six retain their normal semantics.
+        _stage_far(sim)
+        _refill_once(sim, p)
+        material_reset_events += int(store.count)
+        for index in range(store.count):
+            oid = int(store.object_id[index])
+            if int(store.carrier_entity_id[index]) != 0:
+                custody.stage_release(store, object_id=oid)
+            x, y = _object_position(index)
+            store.x[index] = np.float32(x)
+            store.y[index] = np.float32(y)
+        for index, entity_id in enumerate(responders):
+            row = _row_for_id(sim, entity_id)
+            if row is not None:
+                x, y = _object_position(index)
+                sim.entities.x[row] = np.float32(x)
+                sim.entities.y[row] = np.float32(y)
+        pre_active = np.flatnonzero(sim.entities.alive).astype(np.int32)
+        pre_entity_ids = sim.entities.entity_id[pre_active].copy()
+        sim.step()
+        phase_lineage = _lineage_health(sim)
+        minimum_alive = min(minimum_alive, int(phase_lineage["alive"]))
+        minimum_living_lineages = min(
+            minimum_living_lineages, int(phase_lineage["living_lineages"])
+        )
+        maximum_lineage_fraction = max(
+            maximum_lineage_fraction, float(phase_lineage["largest_lineage_fraction"])
+        )
+        counts = _response_action_counts(sim, pre_active, pre_entity_ids, responders)
+        if high:
+            response_actions_high += np.asarray(counts, dtype=np.int64)
+        else:
+            response_actions_low += np.asarray(counts, dtype=np.int64)
+        modes = response_modes_high if high else response_modes_low
+        for index in range(min(len(responders), store.count)):
+            mode = int(store.custody_mode[index])
+            if mode == int(ObjectCustodyMode.ATTACHED_CONTAINED):
+                modes[1] += 1
+            elif mode == int(ObjectCustodyMode.ATTACHED_EXPOSED):
+                modes[2] += 1
+            else:
+                modes[0] += 1
+
+        # Contest phase: requesters are staged only after the response Action.
+        # The object-slot schedule depends only on seed/cycle/index, not on any
+        # subject phenotype, outcome or lineage performance.
+        _stage_far(sim)
+        # Preserve CAT-R0's already-qualified fixed material flux per world
+        # tick.  This reset is population-independent and occurs before the
+        # ordinary contest owner runs; it does not depend on phenotype/action.
+        _refill_once(sim, p)
+        material_reset_events += int(store.count)
+        for index, entity_id in enumerate(requesters):
+            if index >= store.count or not _contest_slot(seed, cycle, index, p):
+                quiet_slots += 1
+                continue
+            scheduled_contests += 1
+            row = _row_for_id(sim, entity_id)
+            if row is None:
+                continue
+            x = float(store.x[index])
+            y = float(store.y[index])
+            sim.entities.x[row] = np.float32(x)
+            sim.entities.y[row] = np.float32(y)
+            carrier_id = int(store.carrier_entity_id[index])
+            carrier_row = _row_for_id(sim, carrier_id) if carrier_id else None
+            if carrier_row is not None:
+                sim.entities.x[carrier_row] = np.float32(x)
+                sim.entities.y[carrier_row] = np.float32(y)
+        sim.environment.sync_object_custody(sim.entities)
+        sim.step()
+        phase_lineage = _lineage_health(sim)
+        minimum_alive = min(minimum_alive, int(phase_lineage["alive"]))
+        minimum_living_lineages = min(
+            minimum_living_lineages, int(phase_lineage["living_lineages"])
+        )
+        maximum_lineage_fraction = max(
+            maximum_lineage_fraction, float(phase_lineage["largest_lineage_fraction"])
+        )
+
+        # Access phase: no requester is staged.  Remaining object material is
+        # not transferred by a helper; ordinary OI1 alone may move it into the
+        # carrier's resource store.  This is the causal lifecycle benefit seam
+        # missing from CAT-R0 source-health.
+        _stage_far(sim)
+        # F1 uses a third ordinary world tick for post-contest access.  Refill
+        # here as well so adding that causal observation phase does not dilute
+        # the world's material flux relative to CAT-R0.
+        _refill_once(sim, p)
+        material_reset_events += int(store.count)
+        before_by_carrier: dict[int, float] = {}
+        original_responder_by_carrier: dict[int, int] = {}
+        for index, responder_id in enumerate(responders):
+            if index >= store.count:
+                continue
+            carrier_id = int(store.carrier_entity_id[index])
+            carrier_row = _row_for_id(sim, carrier_id) if carrier_id else None
+            if carrier_row is None:
+                continue
+            # Stage only the ordinary current carrier for post-contest access.
+            # The original responder is not teleported to the object if it no
+            # longer carries it, so the access seam cannot grant a study-helper
+            # recovery after losing physical custody.
+            x = float(store.x[index])
+            y = float(store.y[index])
+            sim.entities.x[carrier_row] = np.float32(x)
+            sim.entities.y[carrier_row] = np.float32(y)
+            before_by_carrier[carrier_id] = float(
+                np.sum(sim.entities.resource_store[carrier_row], dtype=np.float64)
+            )
+            original_responder_by_carrier[carrier_id] = int(responder_id)
+        sim.environment.sync_object_custody(sim.entities)
+        sim.step()
+        phase_lineage = _lineage_health(sim)
+        minimum_alive = min(minimum_alive, int(phase_lineage["alive"]))
+        minimum_living_lineages = min(
+            minimum_living_lineages, int(phase_lineage["living_lineages"])
+        )
+        maximum_lineage_fraction = max(
+            maximum_lineage_fraction, float(phase_lineage["largest_lineage_fraction"])
+        )
+        for carrier_id, before in before_by_carrier.items():
+            row = _row_for_id(sim, carrier_id)
+            if row is None:
+                continue
+            gain = max(
+                0.0,
+                float(np.sum(sim.entities.resource_store[row], dtype=np.float64)) - before,
+            )
+            post_contest_carrier_resource_gain += gain
+            if int(original_responder_by_carrier[carrier_id]) == int(carrier_id):
+                original_responder_resource_gain += gain
+
+    final = _phenotype_metrics(sim)
+    final_lineage_health = _lineage_health(sim)
+    interaction = sim.subject_object_interaction_system.audit_payload()
+    custody_audit = custody.audit_payload()
+    action_counts = [int(x) for x in sim.action_counts.tolist()]
+    actions_observed = int(sum(value > 0 for value in action_counts))
+    world_ticks = int(p.cycles * 3)
+    expected_material_reset_events = world_ticks * p.objects_per_cycle
+    observed_material_budget = (
+        material_reset_events * 4 * p.material_per_channel_per_object
+    )
+    expected_material_budget = world_ticks * p.material_budget_per_world_tick
+    return {
+        "arm": arm,
+        "seed": int(seed),
+        "cycles": int(p.cycles),
+        "world_ticks": world_ticks,
+        "standing_variation": standing,
+        "starting_phenotype": starting,
+        "final_phenotype": final,
+        "initial_lineage_health": initial_lineage_health,
+        "final_lineage_health": final_lineage_health,
+        "minimum_alive_observed": int(minimum_alive),
+        "minimum_living_lineages_observed": int(minimum_living_lineages),
+        "maximum_lineage_fraction_observed": float(maximum_lineage_fraction),
+        "final_alive": int(np.count_nonzero(sim.entities.alive)),
+        "births": int(sim.total_births),
+        "deaths": int(sim.total_deaths),
+        "action_counts": action_counts,
+        "actions_observed": actions_observed,
+        "response_action_counts_high_regime": response_actions_high.tolist(),
+        "response_action_counts_low_regime": response_actions_low.tolist(),
+        "response_custody_modes_high_regime": response_modes_high.tolist(),
+        "response_custody_modes_low_regime": response_modes_low.tolist(),
+        "high_regime_cycles": contest_regime_high_cycles,
+        "low_regime_cycles": contest_regime_low_cycles,
+        "scheduled_contest_slots": int(scheduled_contests),
+        "quiet_slots": int(quiet_slots),
+        "post_contest_carrier_resource_gain": float(post_contest_carrier_resource_gain),
+        "original_responder_resource_gain": float(original_responder_resource_gain),
+        "material_reset_events": int(material_reset_events),
+        "observed_material_budget": float(observed_material_budget),
+        "expected_material_budget": float(expected_material_budget),
+        "role_schedule_fingerprint": hashlib.sha256("\n".join(role_words).encode()).hexdigest(),
+        "interaction_audit": interaction,
+        "custody_audit": custody_audit,
+        "feedback_accounting": asdict(sim.subject_vm.feedback_ingress_accounting),
+        "feedback_plasticity_accounting": asdict(sim.subject_vm.feedback_plasticity_accounting),
+        "knowledge_policy_influence_enabled": bool(sim.cfg.knowledge.policy_influence_enabled),
+        "knowledge_sparse_selection_enabled": bool(sim.cfg.knowledge.sparse_selection_enabled),
+        "a7_attribution_binder_used": False,
+        "stage3b_association_enabled": sim.cfg.subject_vm.association.schema != "disabled",
+        "stage3c_target_binding_enabled": sim.cfg.subject_vm.target_binding.schema != "disabled",
+        "scalar_reward_or_value_input": False,
+        "study_helper": {
+            "standing_variation_is_outcome_free": True,
+            "response_phase_has_future_contest_cue": False,
+            "contest_schedule_reads_subject_state": False,
+            "contest_schedule_reads_population_or_fitness": False,
+            "resource_access_after_contest_uses_ordinary_oi1_only": True,
+            "access_phase_stages_current_carrier_only": True,
+            "all_eight_actions_remain_policy_candidates_subject_to_ordinary_masks": True,
+            "fixed_material_budget_is_population_independent": (
+                material_reset_events == expected_material_reset_events
+                and abs(observed_material_budget - expected_material_budget) <= 1e-9
+            ),
+            "material_flux_matches_cat_r0_per_world_tick": (
+                abs(p.material_budget_per_world_tick - 1.6) <= 1e-12
+            ),
+        },
+    }
+
+
+def run_development(
+    *,
+    seeds: tuple[int, ...],
+    output: Path,
+    cycles: int,
+    max_workers: int,
+    population_scale: int = 1,
+) -> dict[str, Any]:
+    if population_scale not in (1, 2, 4):
+        raise ValueError("F1 development population_scale must be 1, 2 or 4")
+    p = replace(
+        Parameters(),
+        cycles=int(cycles),
+        founders=64 * int(population_scale),
+        max_entities=192 * int(population_scale),
+        objects_per_cycle=16 * int(population_scale),
+    )
+    p.validate()
+    if max_workers < 1:
+        raise ValueError("max_workers must be positive")
+    jobs = [(seed, arm) for seed in seeds for arm in ARMS]
+
+    def _job(job: tuple[int, str]) -> dict[str, Any]:
+        seed, arm = job
+        return _run_arm(seed=seed, arm=arm, output_root=output.parent / f"{output.stem}_runtime", p=p)
+
+    # ProcessPool requires a module-level callable on spawn platforms, so keep
+    # development serialization unless caller asks for >1 and use the wrapper
+    # below through starmap-like tuples.
+    if max_workers == 1:
+        records = [_job(job) for job in jobs]
+    else:
+        worker_jobs = [(seed, arm, str(output.parent / f"{output.stem}_runtime"), asdict(p)) for seed, arm in jobs]
+        with ProcessPoolExecutor(max_workers=min(max_workers, len(worker_jobs))) as pool:
+            records = list(pool.map(_development_worker, worker_jobs))
+    records.sort(key=lambda row: (int(row["seed"]), str(row["arm"])))
+    by_seed: dict[str, dict[str, Any]] = {}
+    for seed in seeds:
+        pair = {row["arm"]: row for row in records if int(row["seed"]) == int(seed)}
+        intact = pair[ARMS[0]]
+        cut = pair[ARMS[1]]
+        by_seed[str(seed)] = {
+            "intact_minus_cut_final_alive": int(intact["final_alive"]) - int(cut["final_alive"]),
+            "intact_minus_cut_births": int(intact["births"]) - int(cut["births"]),
+            "intact_minus_cut_original_responder_resource_gain": float(intact["original_responder_resource_gain"]) - float(cut["original_responder_resource_gain"]),
+            "intact_lifetime_updates": int(intact["feedback_plasticity_accounting"]["updated_nodes"]) + int(intact["feedback_plasticity_accounting"]["updated_edges"]),
+            "intact_l1_delta": float(intact["feedback_plasticity_accounting"]["total_applied_l1_delta"]),
+            "both_arms_all_eight_actions_observed": bool(intact["actions_observed"] == len(Action) and cut["actions_observed"] == len(Action)),
+        }
+    payload = {
+        "schema": DEVELOPMENT_SCHEMA,
+        "stage": STAGE,
+        "status": "DEVELOPMENT-NOT-FORMAL",
+        "seeds": list(map(int, seeds)),
+        "parameters": asdict(p),
+        "arms": list(ARMS),
+        "records": records,
+        "paired_summary": by_seed,
+        "claim_boundary": (
+            "Development only.  This can diagnose exposure, standing-variation, ordinary physical leverage and whether selector-free lifetime plasticity begins to alter behavior/lifecycle.  It cannot qualify reinforcement learning, attribution, ThoughtEvent credit, propagated knowledge or inherited acquired content."
+        ),
+    }
+    _write_json(output, payload)
+    return payload
+
+
+def _development_worker(job: tuple[int, str, str, dict[str, Any]]) -> dict[str, Any]:
+    seed, arm, root, raw = job
+    return _run_arm(
+        seed=int(seed),
+        arm=str(arm),
+        output_root=Path(root),
+        p=Parameters(**raw),
+    )
+
+
+def main(argv: list[str] | None = None) -> None:
+    parser = argparse.ArgumentParser(description="F1 catalytic endogenous feedback-network incubation development")
+    sub = parser.add_subparsers(dest="command", required=True)
+    development = sub.add_parser("development")
+    development.add_argument("--output", type=Path, required=True)
+    development.add_argument("--cycles", type=int, default=64)
+    development.add_argument("--seeds", nargs="*", type=int, default=list(DEVELOPMENT_SEEDS[:2]))
+    development.add_argument("--max-workers", type=int, default=1)
+    development.add_argument("--population-scale", type=int, choices=(1, 2, 4), default=1)
+    args = parser.parse_args(argv)
+    if args.command == "development":
+        result = run_development(
+            seeds=tuple(args.seeds),
+            output=args.output,
+            cycles=args.cycles,
+            max_workers=args.max_workers,
+            population_scale=args.population_scale,
+        )
+        print(json.dumps(result, ensure_ascii=False, indent=2))
+
+
+if __name__ == "__main__":
+    main()
