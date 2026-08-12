@@ -256,6 +256,15 @@ def test_f1_short_development_has_ordinary_access_and_real_feedback_updates(tmp_
     assert modulation["subject_visible"] is False
     assert modulation["policy_consumer"] is False
     assert modulation["phases"]["response"]["routed_rows"] > 0
+    cause = row["response_cause_persistence_audit"]
+    assert cause["schema"] == "observer-response-cause-persistence-v1"
+    assert cause["contest_interaction_resolutions"] > 0
+    assert cause["subject_visible"] is False
+    assert cause["policy_consumer"] is False
+    if cause["resolutions_with_response_custody_provenance"] > 0:
+        assert cause["exact_response_conditioning_fraction"] is not None
+        assert 0.0 <= float(cause["exact_response_conditioning_fraction"]) <= 1.0
+
     temporal = row["temporal_eligibility_mixing_audit"]
     assert temporal["schema"] == "observer-temporal-eligibility-mixing-v1"
     assert temporal["paired_responder_phase_observations"] > 0

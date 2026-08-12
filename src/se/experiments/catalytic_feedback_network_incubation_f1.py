@@ -700,6 +700,125 @@ def _record_phase_physical_delta(
 
 
 
+
+def _new_response_cause_persistence_audit() -> dict[str, Any]:
+    return {
+        "schema": "observer-response-cause-persistence-v1",
+        "contest_interaction_resolutions": 0,
+        "resolutions_with_response_custody_provenance": 0,
+        "resolutions_with_nonzero_conditioning_event": 0,
+        "exact_response_conditioning_event": 0,
+        "different_nonzero_conditioning_event": 0,
+        "response_provenance_but_zero_conditioning_event": 0,
+        "conditioning_event_without_response_provenance": 0,
+        "conditioning_tick_mismatch_for_exact_event": 0,
+        "subject_visible": False,
+        "policy_consumer": False,
+        "subject_graph_consumer": False,
+        "random_stream_consumer": False,
+        "reward_or_value_semantics": False,
+    }
+
+
+def _response_custody_provenance_by_object(
+    sim: Simulation, responder_ids: list[int]
+) -> dict[int, dict[str, int]]:
+    store = sim.environment.object_store
+    result: dict[int, dict[str, int]] = {}
+    for index in range(min(store.count, len(responder_ids))):
+        result[int(store.object_id[index])] = {
+            "response_entity_id": int(responder_ids[index]),
+            "carrier_entity_id": int(store.carrier_entity_id[index]),
+            "event_id": int(store.custody_source_event_id[index]),
+            "event_tick": int(store.custody_source_event_tick[index]),
+        }
+    return result
+
+
+def _record_response_cause_persistence(
+    audit: dict[str, Any],
+    sim: Simulation,
+    *,
+    response_provenance: dict[int, dict[str, int]],
+) -> None:
+    intents = sim.last_subject_object_interaction_intents
+    resolution = sim.last_subject_object_interaction_resolution
+    if intents is None or resolution is None:
+        return
+    if int(intents.size) != int(resolution.intent_id.size):
+        raise RuntimeError("F1 response-cause audit intent/resolution size mismatch")
+    for i in range(int(intents.size)):
+        oid = int(intents.object_id[i])
+        source = response_provenance.get(oid)
+        if source is None:
+            continue
+        response_event = int(source["event_id"])
+        response_tick = int(source["event_tick"])
+        response_carrier = int(source["carrier_entity_id"])
+        # A carrier's own OI1 intent cannot generate a carrier-side contest
+        # consequence about itself. Restrict this audit to other-actor intents,
+        # which are the only resolutions relevant to delayed A9 carrier feedback.
+        if response_carrier != 0 and int(intents.subject_id[i]) == response_carrier:
+            continue
+        audit["contest_interaction_resolutions"] = int(
+            audit["contest_interaction_resolutions"]
+        ) + 1
+        conditioning_event = int(resolution.conditioning_custody_event_id[i])
+        conditioning_tick = int(resolution.conditioning_custody_event_tick[i])
+        conditioning_carrier = int(resolution.conditioning_carrier_entity_id[i])
+        has_response_cause = (
+            response_event != 0
+            and response_carrier == int(source["response_entity_id"])
+        )
+        if has_response_cause:
+            audit["resolutions_with_response_custody_provenance"] = int(
+                audit["resolutions_with_response_custody_provenance"]
+            ) + 1
+        if conditioning_event != 0:
+            audit["resolutions_with_nonzero_conditioning_event"] = int(
+                audit["resolutions_with_nonzero_conditioning_event"]
+            ) + 1
+        if has_response_cause and conditioning_event == response_event:
+            audit["exact_response_conditioning_event"] = int(
+                audit["exact_response_conditioning_event"]
+            ) + 1
+            if conditioning_tick != response_tick:
+                audit["conditioning_tick_mismatch_for_exact_event"] = int(
+                    audit["conditioning_tick_mismatch_for_exact_event"]
+                ) + 1
+            if conditioning_carrier != response_carrier:
+                raise RuntimeError(
+                    "F1 response-cause audit found exact event with mismatched carrier"
+                )
+        elif has_response_cause and conditioning_event != 0:
+            audit["different_nonzero_conditioning_event"] = int(
+                audit["different_nonzero_conditioning_event"]
+            ) + 1
+        elif has_response_cause:
+            audit["response_provenance_but_zero_conditioning_event"] = int(
+                audit["response_provenance_but_zero_conditioning_event"]
+            ) + 1
+        elif conditioning_event != 0:
+            audit["conditioning_event_without_response_provenance"] = int(
+                audit["conditioning_event_without_response_provenance"]
+            ) + 1
+
+
+def _finalize_response_cause_persistence_audit(audit: dict[str, Any]) -> dict[str, Any]:
+    result = dict(audit)
+    supported = int(result["resolutions_with_response_custody_provenance"])
+    exact = int(result["exact_response_conditioning_event"])
+    result["exact_response_conditioning_fraction"] = (
+        float(exact / supported) if supported else None
+    )
+    result["interpretation_boundary"] = (
+        "Observer-only ENV-E3 provenance comparison. Conditioning event identity is "
+        "not provided to SubjectVM/policy/plasticity and is used only to determine "
+        "whether the contest consequence is physically conditioned by the response-phase custody event."
+    )
+    return result
+
+
 def _new_temporal_eligibility_mixing_audit() -> dict[str, Any]:
     return {
         "schema": "observer-temporal-eligibility-mixing-v1",
@@ -1470,6 +1589,7 @@ def _run_arm(*, seed: int, arm: str, output_root: Path, p: Parameters) -> dict[s
     acquired_parameter_mediation_raw = _new_acquired_parameter_mediation_audit()
     phase_physical_delta_raw = _new_phase_physical_delta_audit()
     temporal_eligibility_mixing_raw = _new_temporal_eligibility_mixing_audit()
+    response_cause_persistence_raw = _new_response_cause_persistence_audit()
 
     for cycle in range(p.cycles):
         high = _regime_high(seed, cycle, p)
@@ -1570,6 +1690,10 @@ def _run_arm(*, seed: int, arm: str, output_root: Path, p: Parameters) -> dict[s
                 "scheduled": scheduled,
             })
 
+        response_custody_provenance = _response_custody_provenance_by_object(
+            sim, responders
+        )
+
         # Contest phase: requesters are staged only after the response Action.
         # The object-slot schedule depends only on seed/cycle/index, not on any
         # subject phenotype, outcome or lineage performance.
@@ -1623,6 +1747,11 @@ def _run_arm(*, seed: int, arm: str, output_root: Path, p: Parameters) -> dict[s
         phase_before = _physical_audit_snapshot(sim)
         sim.step()
         post_contest_eligibility = _eligibility_snapshot_by_entity(sim, responders)
+        _record_response_cause_persistence(
+            response_cause_persistence_raw,
+            sim,
+            response_provenance=response_custody_provenance,
+        )
         _record_temporal_eligibility_mixing(
             temporal_eligibility_mixing_raw,
             sim,
@@ -1887,6 +2016,9 @@ def _run_arm(*, seed: int, arm: str, output_root: Path, p: Parameters) -> dict[s
         "temporal_eligibility_mixing_audit": _finalize_temporal_eligibility_mixing_audit(
             temporal_eligibility_mixing_raw
         ),
+        "response_cause_persistence_audit": _finalize_response_cause_persistence_audit(
+            response_cause_persistence_raw
+        ),
         # Private development-only payload removed by run_development after
         # paired action comparison; never serialized into the result JSON.
         "_response_action_words": list(response_policy_readout_raw["action_words"]),
@@ -1954,6 +2086,8 @@ def _run_arm(*, seed: int, arm: str, output_root: Path, p: Parameters) -> dict[s
             "phase_physical_delta_audit_subject_visible": False,
             "temporal_eligibility_mixing_audit_subject_visible": False,
             "temporal_eligibility_mixing_audit_changes_eligibility_state": False,
+            "response_cause_persistence_audit_subject_visible": False,
+            "response_cause_persistence_audit_policy_consumer": False,
             "phase_physical_delta_audit_policy_consumer": False,
             "feedback_structure_coordinate_audit_subject_visible": False,
             "feedback_structure_coordinate_audit_policy_consumer": False,
