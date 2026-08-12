@@ -1,0 +1,176 @@
+{
+  "schema": "se-f1-v14-scale8-longrun-causal-ancestry-assessment-v1",
+  "stage": "FB-F1",
+  "status": "PRELIMINARY-SELECTION-ADVANTAGE-REQUIRES-INDEPENDENT-REPLICATION",
+  "input": {
+    "name": "catalytic_feedback_network_incubation_f1_v14_sampled_policy_causal_ancestry_scale8_1024cycle_development.json",
+    "sha256": "3103ce844b2101cf1b86bda7a1730ba27cd0a82a63929de8d23ee9d38ac92dc4",
+    "source_schema": "se-catalytic-feedback-network-incubation-f1-development-v14",
+    "seeds": [
+      5201,
+      5202,
+      5203,
+      5204,
+      5205,
+      5206,
+      5207,
+      5208
+    ],
+    "founders": 512,
+    "cycles": 1024,
+    "experience_density_multiplier": 2
+  },
+  "aggregate": {
+    "shared_response_slots": 144586,
+    "action_divergences": 4508,
+    "action_divergence_fraction": 0.031178675667077035,
+    "v13_action_divergence_fraction": 0.027367358257135137,
+    "v12_action_divergence_fraction": 0.01698411906958191,
+    "clean_v7_action_divergence_fraction": 0.018294752764758778,
+    "positive_alive_sources": 6,
+    "positive_birth_sources": 6,
+    "positive_resource_sources": 5,
+    "alive_median": 7.0,
+    "birth_median": 35.5,
+    "resource_gain_median": 96.11131398325597,
+    "alive_sum": 132,
+    "birth_sum": 520,
+    "resource_gain_sum": 1063.888409114882
+  },
+  "by_seed": [
+    {
+      "seed": 5201,
+      "shared_response_slots": 17892,
+      "action_divergences": 446,
+      "action_divergence_fraction": 0.02492734182875028,
+      "intact_minus_cut_final_alive": 32,
+      "intact_minus_cut_births": 162,
+      "intact_minus_cut_original_responder_resource_gain": 275.36058868438704,
+      "intact_lifetime_updates": 63018,
+      "intact_l1_delta": 2.4776126461764223
+    },
+    {
+      "seed": 5202,
+      "shared_response_slots": 27839,
+      "action_divergences": 1257,
+      "action_divergence_fraction": 0.04515248392542836,
+      "intact_minus_cut_final_alive": 82,
+      "intact_minus_cut_births": 283,
+      "intact_minus_cut_original_responder_resource_gain": 535.81633618877,
+      "intact_lifetime_updates": 188666,
+      "intact_l1_delta": 4.307573119737592
+    },
+    {
+      "seed": 5203,
+      "shared_response_slots": 16119,
+      "action_divergences": 270,
+      "action_divergence_fraction": 0.01675041876046901,
+      "intact_minus_cut_final_alive": -11,
+      "intact_minus_cut_births": -65,
+      "intact_minus_cut_original_responder_resource_gain": -24.420796215883456,
+      "intact_lifetime_updates": 48922,
+      "intact_l1_delta": 4.404745464023437
+    },
+    {
+      "seed": 5204,
+      "shared_response_slots": 15582,
+      "action_divergences": 665,
+      "action_divergence_fraction": 0.0426774483378257,
+      "intact_minus_cut_final_alive": -5,
+      "intact_minus_cut_births": -18,
+      "intact_minus_cut_original_responder_resource_gain": -27.466359700272733,
+      "intact_lifetime_updates": 42700,
+      "intact_l1_delta": 1.5298183267523775
+    },
+    {
+      "seed": 5205,
+      "shared_response_slots": 18343,
+      "action_divergences": 550,
+      "action_divergence_fraction": 0.02998419015428229,
+      "intact_minus_cut_final_alive": 4,
+      "intact_minus_cut_births": 2,
+      "intact_minus_cut_original_responder_resource_gain": -40.666566545067326,
+      "intact_lifetime_updates": 94012,
+      "intact_l1_delta": 1.4401136620332964
+    },
+    {
+      "seed": 5206,
+      "shared_response_slots": 16710,
+      "action_divergences": 469,
+      "action_divergence_fraction": 0.028067025733093956,
+      "intact_minus_cut_final_alive": 1,
+      "intact_minus_cut_births": 6,
+      "intact_minus_cut_original_responder_resource_gain": 60.343206172736245,
+      "intact_lifetime_updates": 46067,
+      "intact_l1_delta": 1.3896655955608184
+    },
+    {
+      "seed": 5207,
+      "shared_response_slots": 16088,
+      "action_divergences": 460,
+      "action_divergence_fraction": 0.028592739930382895,
+      "intact_minus_cut_final_alive": 10,
+      "intact_minus_cut_births": 85,
+      "intact_minus_cut_original_responder_resource_gain": 131.8794217937757,
+      "intact_lifetime_updates": 42429,
+      "intact_l1_delta": 1.3134930062751393
+    },
+    {
+      "seed": 5208,
+      "shared_response_slots": 16013,
+      "action_divergences": 391,
+      "action_divergence_fraction": 0.02441766065072129,
+      "intact_minus_cut_final_alive": 19,
+      "intact_minus_cut_births": 65,
+      "intact_minus_cut_original_responder_resource_gain": 153.04257873643655,
+      "intact_lifetime_updates": 40309,
+      "intact_l1_delta": 1.4418881720803811
+    }
+  ],
+  "mechanism_contract": {
+    "all_16_arms_requested_backend_auto": true,
+    "all_intact_sources_have_causal_edge_marks": true,
+    "all_intact_sources_have_edge_updates": true,
+    "all_arms_commit_after_categorical_sample": true,
+    "all_arms_no_outcome_feedback_phase_or_value_consumer": true,
+    "all_arms_routing_actual_equals_exchangeable": true,
+    "all_arms_slot_mismatch_zero": true,
+    "all_arms_shadow_exact": true
+  },
+  "decision": "FREEZE-CREDIT-SUBSTRATE-AND-REPLICATE: v14 raises aggregate paired Action mediation to 4508/144586=3.1179% and ecological direction is positive in 6/8 alive sources, 6/8 birth sources and 5/8 resource sources with all three medians positive. This is stronger than the preregistered stop condition, so do not alter environment or expand credit structure before an independent seed replication.",
+  "replication_preregistration": {
+    "seeds": [
+      6201,
+      6202,
+      6203,
+      6204,
+      6205,
+      6206,
+      6207,
+      6208
+    ],
+    "seed_derivation": "screen-seed-plus-1000-v1",
+    "selection_gate": {
+      "positive_alive_sources_at_least": 6,
+      "positive_birth_sources_at_least": 6,
+      "alive_median_positive": true,
+      "birth_median_positive": true,
+      "resource_gain_median_positive": true,
+      "all_seeds_nonzero_action_mediation": true
+    },
+    "if_selection_fails": "STOP-CREDIT-STRUCTURE-EXPANSION and move to selection/world-consequence identifiability.",
+    "if_selection_passes": "Qualify replicated F1 lifetime-plasticity selection advantage only; do not overclaim RL/ThoughtEvent attribution/propagated knowledge."
+  },
+  "forbidden_result_adaptive_changes": [
+    "drop/replace seeds",
+    "extend horizon",
+    "increase density",
+    "retune temporal basis",
+    "retune categorical score/temperature",
+    "increase ancestry depth",
+    "add response-specific slot",
+    "add historical selector",
+    "use A7/K3/reward/value",
+    "narrow 8-Action space"
+  ]
+}

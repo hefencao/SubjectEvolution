@@ -1,0 +1,96 @@
+{
+  "schema": "se-catalytic-feedback-network-incubation-f1-selection-replication-target-v1",
+  "stage": "FB-F1R",
+  "protocol": "independent-causal-ancestry-selection-replication-v1",
+  "source_development_schema": "se-catalytic-feedback-network-incubation-f1-development-v14",
+  "source_f1_sha256": "09d52c9a7011f42824e752cfe90a623bb3d6ff2da134fe232e28fbe98f9450e4",
+  "screen_evidence": {
+    "seeds": [
+      5201,
+      5202,
+      5203,
+      5204,
+      5205,
+      5206,
+      5207,
+      5208
+    ],
+    "result_sha256": "3103ce844b2101cf1b86bda7a1730ba27cd0a82a63929de8d23ee9d38ac92dc4",
+    "action_divergence_fraction": 0.031178675667077035,
+    "alive_positive_sources": 6,
+    "birth_positive_sources": 6,
+    "resource_positive_sources": 5,
+    "alive_median": 7.0,
+    "birth_median": 35.5,
+    "resource_median": 96.11131398325597
+  },
+  "formal_panel": {
+    "seeds": [
+      6201,
+      6202,
+      6203,
+      6204,
+      6205,
+      6206,
+      6207,
+      6208
+    ],
+    "seed_derivation": "screen-seed-plus-1000-v1",
+    "screen_seed_overlap": false,
+    "cycles": 1024,
+    "population_scale": 8,
+    "founders": 512,
+    "objects_per_cycle": 256,
+    "experience_density": 2,
+    "backend_rule": "founders>=500 => auto",
+    "max_workers_required_for_run_all": true,
+    "extension_after_results": false
+  },
+  "selection_gate": {
+    "minimum_positive_alive_sources": 6,
+    "minimum_positive_birth_sources": 6,
+    "require_positive_alive_median": true,
+    "require_positive_birth_median": true,
+    "require_positive_resource_median": true,
+    "resource_positive_source_count_is_descriptive_only": true,
+    "action_divergence_must_be_nonzero_in_every_seed": true,
+    "screen_or_v13_fraction_is_not_a_tunable_threshold": true
+  },
+  "hard_mechanism_gate": {
+    "all_eight_actions_both_arms": true,
+    "ancestry_audit_schema": "observer-sampled-policy-causal-eligibility-v2",
+    "decision_schema": "sampled-categorical-causal-ancestry-score-v1",
+    "commit_after_categorical_sample": true,
+    "sampled_action_fact_consumer": true,
+    "current_policy_reentry_consumer": false,
+    "world_outcome_consumer": false,
+    "feedback_consumer": false,
+    "phase_or_event_identity": false,
+    "reward_or_value_semantics": false,
+    "intact_requires_marked_causal_edges": true,
+    "intact_requires_edge_updates": true,
+    "interaction_actual_equals_exchangeable": true,
+    "interaction_slot_mismatch_zero": true,
+    "full_shadow_action_exact": 1.0,
+    "full_shadow_modulation_exact": 1.0,
+    "direct_route_changed_modulation": 1.0,
+    "direct_route_changed_action": 1.0
+  },
+  "decision_rule": {
+    "qualified": "All hard mechanism gates pass; every seed has nonzero paired Action mediation; alive and births are positive in at least 6/8 independent seeds; median alive, births and original-responder resource gain are all positive.",
+    "if_mediation_without_selection": "Freeze sampled-policy causal ancestry; STOP-CREDIT-STRUCTURE-EXPANSION and move to selection/world-consequence identifiability without retuning credit parameters.",
+    "if_qualified": "Qualify replicated F1 lifetime-plasticity selection advantage only.  This does not qualify reinforcement learning, ThoughtEvent attribution, propagated knowledge, scalar value, or inherited acquired content."
+  },
+  "forbidden_after_results": [
+    "drop or replace seeds",
+    "extend horizon",
+    "increase experience density",
+    "retune temporal decay or mix",
+    "retune categorical score or temperature",
+    "increase ancestry depth",
+    "add response-specific credit slots",
+    "add historical selector",
+    "use A7/K3/reward/value",
+    "narrow eight-Action space"
+  ]
+}
