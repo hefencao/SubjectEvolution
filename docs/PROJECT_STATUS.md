@@ -126,7 +126,6 @@ qualified-eligible-state-and-reproduction-propensity-mediation-audit
 ## T25 冻结边界
 T25 在 T24 的六个 source、五臂 shared-checkpoint controls、安全成本尺度 `0.0000078125` 与 480 tick 周转上注册决定策略概率的完整精确状态。状态包括 policy-time 16 维 features、继承的 8×16 strategy、authoritative action mask、knowledge/Subject VM residual logits 与 temperature；entity ID、tick 和 categorical draw 不进入签名，lineage identity 单独匹配。
 正式结果：
-
 - 五臂健康、content/no-recall、equal-total 与 observer exactness 在 6/6 source 中通过；
 - 12/12 source×phenotype 组的 exact policy-state common cell 数为 `0`；
 - 12/12 组的 exact lineage-state matched exposure 为 `0`；
@@ -153,7 +152,6 @@ T26 复用 T25 冻结的六 source、五臂 480-tick 健康与等成本证据，
 - state feature 响应以 `energy` 最大，其后为 `mean_partner_need`。
 
 正式状态：`qualified-exclusive-state-policy-function-intervention-strategy-dominant`。该结果只资格化固定策略函数敏感性，不证明 world trajectory、自然选择、适应度或认知意图。
-
 ## T27 冻结边界
 
 T27 使用六个冻结 source、共享 checkpoint、安全成本尺度与四臂设计，对每个 source 中 T26 REPRODUCE-row 响应较大的目标 lineage 施加 transient policy-time 单行干预。donor-direction 与 equal-dose orthogonal control 的实现剂量均为 L2 `0.08`，前 120 tick 干预，后 120 tick follow-up；genotype 不写回、不遗传。
@@ -168,7 +166,6 @@ T27 使用六个冻结 source、共享 checkpoint、安全成本尺度与四臂�
 - world trajectory divergence：0/6 source。
 
 正式状态：`t27-bounded-strategy-probability-response-did-not-bridge-world-trajectory`。失败来自冻结剂量未跨越 sampled action，而不是 health、reachability、sham、equal-dose 或 follow-up horizon。
-
 ## T28 冻结边界
 T28 保持 T27 六个 source、目标 lineage、donor direction、equal-L2 orthogonal control 与 120-tick intervention window，预注册 L2 `0.08/0.16/0.24/0.32/0.40`。六个 source 的 donor/orthogonal 共同可行边界下界为 `0.43695935280443726`，因此全部剂量均按原值实现，没有静默截断。
 
@@ -195,7 +192,6 @@ T29 从相同 shared source checkpoint 配对运行 plain physical baseline 与 
 - `13901/13903` 中 orthogonal 所需 L2 低于 donor，说明较高剂量 crossing 不能归因于 donor direction 特异性。
 
 正式状态：`t29-bounded-crossing-feasible-but-not-donor-direction-specific`。当前 donor-direction dose-escalation route 关闭；不得自动追加 T30 intervention、脉冲或 horizon。任何后续 target/direction 必须有新的预注册科学依据，不能从 T28/T29 结果反馈设计。
-
 ## SG-03 冻结边界
 SG-03 已建立非标量三态 evidence contract。首轮离线审计为 `UNRESOLVED`；3-source、24-tick 连续自然轨迹面板仍无 matched/post-rollback re-encounter，因此自然等待路径关闭。
 
@@ -217,3 +213,7 @@ FB-M1 已完成并冻结 negative。原正式 report `d8bcdddede…` 的 `valid_
 | 当前科学问题 | `docs/SCIENTIFIC_ISSUES.md` |
 | 冻结结果 | `docs/results/THOUGHT_EVENT_RESULTS.md` |
 | 当前迭代记录 | `docs/THOUGHT_EVENT_LANGUAGE_COGNITION.md` | F1-v15 独立 6201～6208 formal replication 已完成：8/8 mechanism hard gates 与 8/8 非零 Action mediation 均通过，aggregate paired divergence=`4044/139963=2.8893%`，但 intact-minus-cut final alive/birth/original-responder-resource 仅各 `1/8` source 为正，median 分别 `-5.5/-46.5/-49.7363`；预注册 selection gate 明确失败，因此 `STOP-CREDIT-STRUCTURE-EXPANSION` 已生效。F1-v16 不新增 credit/world physics，而改为同一 world 内 256 对 exact matched founders 的 intact/write-cut lineage competition，控制跨世界人口—机会—资源路径依赖；scale1×64 三开发seed与scale8×8 两开发seed均通过 exact pairing、真实 cut clear、两cohort同付学习成本/有 causal edge marks 等 mechanics gate。formal 512-founder×1024×8-seed target 已绑定 source SHA、128-cycle checkpoint cadence 与 pair-level selection gate，开发阶段 `0/8` formal seeds 被执行。backend仍 `<500→cpu`、`>=500→auto`，多source显式 `--max-workers`。 |
+## F1-v16～v17：shared-world selection 失败与 latent context reversal 预注册
+F1-v16 正式 shared-world 8-source panel 已完成。8/8 source 的 exact pairing、authoritative write-cut clear、两 cohort plasticity cost/updates/causal-edge marks、8 Action 与 staging/material hard gates 全部有效，但预注册 selection gate 未通过：intact-minus-cut final alive、cumulative births、birth-pair wins 分别只有 `5/8、5/8、4/8` source 为正；median 分别为 `+10、+109.5、0`。因此 cohort totals 的正 median 不能替代 pair-level 可重复选择，`STOP-CREDIT-STRUCTURE-EXPANSION` 继续生效；不得再扩 ancestry/time basis/score，也不得通过 seed、density、horizon 救援。
+
+F1-v17 只改变 selection-identifiability 的 world context schedule，不改变 F1-v14 credit substrate 或单次 custody/contest/material physics。context 使用 `balanced-latent-paired-epoch-reversal-v1`：每个 epoch `64 cycles = 192 world ticks`，每相邻两个 epoch 恰有一个 high/一个 low，orientation 由 source hash 结果前决定；1024-cycle formal panel 固定 16 epochs、8 high/8 low、8 次 pair 内 reversal。context identity 不进入 SubjectVM、policy、feedback 或 random stream，主体只能从普通 objective consequence 中学习当前映射。development 64-founder×256-cycle 三 source 仅资格化机制：3/3 balanced reversal/shared-world/write-cut hard gate 通过，selection/adaptation 方向混合且不用于调参。正式 512-founder×1024-cycle×8-source target 已结果前冻结，formal seeds 尚未运行；formal qualification 除 v16 survival/birth/pair-win gate 外，还要求 intact 相对 write-cut 的 `high-vs-low contained-share` context-adaptation contrast 至少 `6/8` source 为正且 median>0。

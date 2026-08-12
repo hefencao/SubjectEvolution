@@ -1,0 +1,131 @@
+{
+  "schema": "se-catalytic-feedback-network-incubation-f1-within-world-selection-assessment-v1",
+  "formal_evidence": true,
+  "status": "SHARED-WORLD-SELECTION-DIRECTION-NOT-QUALIFIED",
+  "qualified": false,
+  "selection_checks": {
+    "all_hard_mechanism_gates": true,
+    "positive_final_alive_sources_at_least_6_of_8": false,
+    "positive_cumulative_birth_sources_at_least_6_of_8": false,
+    "positive_birth_pair_win_sources_at_least_6_of_8": false,
+    "median_final_alive_difference_positive": true,
+    "median_cumulative_birth_difference_positive": true,
+    "median_birth_pair_win_difference_positive": false
+  },
+  "aggregate": {
+    "positive_final_alive_sources": 5,
+    "positive_cumulative_birth_sources": 5,
+    "positive_birth_pair_win_sources": 4,
+    "positive_final_alive_pair_win_sources_descriptive": 4,
+    "final_alive_difference_median": 10.0,
+    "cumulative_birth_difference_median": 109.5,
+    "birth_pair_win_difference_median": 0.0,
+    "final_alive_pair_win_difference_median_descriptive": 0.5,
+    "final_alive_difference_sum": 316,
+    "cumulative_birth_difference_sum": 1180,
+    "birth_pair_win_difference_sum": -2
+  },
+  "by_seed": [
+    {
+      "seed": 1947974183,
+      "hard_gate_passed": true,
+      "intact_minus_cut_final_alive": -9,
+      "intact_minus_cut_living_lineages": 0,
+      "intact_minus_cut_cumulative_births": -132,
+      "intact_minus_cut_cumulative_deaths": -123,
+      "intact_minus_cut_final_alive_pair_wins": 0,
+      "intact_minus_cut_birth_pair_wins": 8
+    },
+    {
+      "seed": 1065547219,
+      "hard_gate_passed": true,
+      "intact_minus_cut_final_alive": 11,
+      "intact_minus_cut_living_lineages": 1,
+      "intact_minus_cut_cumulative_births": 149,
+      "intact_minus_cut_cumulative_deaths": 138,
+      "intact_minus_cut_final_alive_pair_wins": 1,
+      "intact_minus_cut_birth_pair_wins": 6
+    },
+    {
+      "seed": 442191659,
+      "hard_gate_passed": true,
+      "intact_minus_cut_final_alive": 194,
+      "intact_minus_cut_living_lineages": 0,
+      "intact_minus_cut_cumulative_births": 637,
+      "intact_minus_cut_cumulative_deaths": 443,
+      "intact_minus_cut_final_alive_pair_wins": 0,
+      "intact_minus_cut_birth_pair_wins": 20
+    },
+    {
+      "seed": 1138538036,
+      "hard_gate_passed": true,
+      "intact_minus_cut_final_alive": 19,
+      "intact_minus_cut_living_lineages": 2,
+      "intact_minus_cut_cumulative_births": 127,
+      "intact_minus_cut_cumulative_deaths": 108,
+      "intact_minus_cut_final_alive_pair_wins": 2,
+      "intact_minus_cut_birth_pair_wins": -11
+    },
+    {
+      "seed": 1030197546,
+      "hard_gate_passed": true,
+      "intact_minus_cut_final_alive": 127,
+      "intact_minus_cut_living_lineages": 0,
+      "intact_minus_cut_cumulative_births": 606,
+      "intact_minus_cut_cumulative_deaths": 479,
+      "intact_minus_cut_final_alive_pair_wins": 1,
+      "intact_minus_cut_birth_pair_wins": -17
+    },
+    {
+      "seed": 493537548,
+      "hard_gate_passed": true,
+      "intact_minus_cut_final_alive": 9,
+      "intact_minus_cut_living_lineages": 1,
+      "intact_minus_cut_cumulative_births": 92,
+      "intact_minus_cut_cumulative_deaths": 83,
+      "intact_minus_cut_final_alive_pair_wins": 1,
+      "intact_minus_cut_birth_pair_wins": 5
+    },
+    {
+      "seed": 2058518923,
+      "hard_gate_passed": true,
+      "intact_minus_cut_final_alive": -14,
+      "intact_minus_cut_living_lineages": -1,
+      "intact_minus_cut_cumulative_births": -180,
+      "intact_minus_cut_cumulative_deaths": -166,
+      "intact_minus_cut_final_alive_pair_wins": -1,
+      "intact_minus_cut_birth_pair_wins": -5
+    },
+    {
+      "seed": 1470656320,
+      "hard_gate_passed": true,
+      "intact_minus_cut_final_alive": -21,
+      "intact_minus_cut_living_lineages": -1,
+      "intact_minus_cut_cumulative_births": -119,
+      "intact_minus_cut_cumulative_deaths": -98,
+      "intact_minus_cut_final_alive_pair_wins": -1,
+      "intact_minus_cut_birth_pair_wins": -8
+    }
+  ],
+  "decision": "Keep STOP-CREDIT-STRUCTURE-EXPANSION. With mechanism intact but shared-world selection not qualified, move next to a world-consequence/context-requirement substrate; do not retune credit, seeds, density, or horizon.",
+  "claim_boundary": "Preregistered shared-world selection-identifiability panel for the already-frozen F1-v14 sampled-policy causal-ancestry lifetime-plasticity substrate. It can qualify only a relative within-world survival/reproduction advantage under common ecological noise. It cannot by itself qualify reinforcement learning, ThoughtEvent attribution, propagated knowledge, scalar value, or inherited acquired content.",
+  "source_bundle": {
+    "filename": "catalytic_feedback_network_incubation_f1_v16_shared_world_selection_final.zip",
+    "sha256": "48143b6cc7ef110f6f3a68aedcad9e48687a14836b8ac40e9fe0de539d15baa2",
+    "target_sha256": "a86f94cebc9945f2560d949e6a1c9f81150c160f52dc44094268ffb75cb0730b",
+    "complete_seed_count": 8,
+    "required_seed_count": 8
+  },
+  "frozen_followup": {
+    "decision": "STOP-CREDIT-STRUCTURE-EXPANSION",
+    "next_root_cause_class": "world-consequence/context-requirement selection identifiability",
+    "forbidden_rescues": [
+      "credit ancestry expansion",
+      "temporal basis expansion",
+      "score/temperature tuning",
+      "seed replacement",
+      "density increase",
+      "horizon extension"
+    ]
+  }
+}

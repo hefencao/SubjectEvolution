@@ -1,0 +1,114 @@
+{
+  "schema": "se-f1-v17-context-reversal-bounded-assessment-v1",
+  "status": "CONTEXT-REVERSAL-MECHANISM-QUALIFIED-FORMAL-SELECTION-PENDING",
+  "formal_evidence": false,
+  "development_input": {
+    "filename": "f1_v17_context_reversal_scale1_256cycle_3seed.json",
+    "sha256": "e9d0ce79d041f4cf107692360bbc94e4ab1a0a5fed15ffd133ab0d76044d44f6",
+    "schema": "se-catalytic-feedback-network-incubation-f1-context-reversal-v17",
+    "seeds": [
+      1630913170,
+      1413438573,
+      780074810
+    ],
+    "founders": 64,
+    "cycles": 256,
+    "experience_density_multiplier": 2
+  },
+  "architecture_contract": {
+    "credit_substrate": "frozen F1-v14 sampled-policy causal ancestry",
+    "context_schema": "balanced-latent-paired-epoch-reversal-v1",
+    "context_epoch_cycles": 64,
+    "epoch_world_ticks": 192,
+    "context_subject_visible": false,
+    "context_feedback_consumer": false,
+    "per_event_world_physics_unchanged_from_f1_v14": true,
+    "shared_world_exact_matched_intact_write_cut": true
+  },
+  "mechanism_by_seed": [
+    {
+      "seed": 780074810,
+      "context_hard_gate_passed": true,
+      "shared_world_mechanism_hard_gate_passed": true,
+      "context_states": [
+        "low",
+        "high",
+        "low",
+        "high"
+      ],
+      "high_epochs": 2,
+      "low_epochs": 2,
+      "within_pair_reversals": 2,
+      "intact_minus_cut_final_alive": -9,
+      "intact_minus_cut_cumulative_births": -7,
+      "intact_minus_cut_birth_pair_wins": 1,
+      "context_adaptation_contrast": 0.20699896270752327,
+      "requested_backend": "cpu",
+      "execution_backend": "cpu",
+      "cut_clear_reverted_l1": 0.03751179767095716,
+      "cut_final_acquired_l1": 0.0
+    },
+    {
+      "seed": 1413438573,
+      "context_hard_gate_passed": true,
+      "shared_world_mechanism_hard_gate_passed": true,
+      "context_states": [
+        "low",
+        "high",
+        "high",
+        "low"
+      ],
+      "high_epochs": 2,
+      "low_epochs": 2,
+      "within_pair_reversals": 2,
+      "intact_minus_cut_final_alive": -4,
+      "intact_minus_cut_cumulative_births": -15,
+      "intact_minus_cut_birth_pair_wins": -2,
+      "context_adaptation_contrast": 0.01243736896249431,
+      "requested_backend": "cpu",
+      "execution_backend": "cpu",
+      "cut_clear_reverted_l1": 0.18171165244173265,
+      "cut_final_acquired_l1": 0.0
+    },
+    {
+      "seed": 1630913170,
+      "context_hard_gate_passed": true,
+      "shared_world_mechanism_hard_gate_passed": true,
+      "context_states": [
+        "high",
+        "low",
+        "high",
+        "low"
+      ],
+      "high_epochs": 2,
+      "low_epochs": 2,
+      "within_pair_reversals": 2,
+      "intact_minus_cut_final_alive": -1,
+      "intact_minus_cut_cumulative_births": -3,
+      "intact_minus_cut_birth_pair_wins": -2,
+      "context_adaptation_contrast": -0.11708025458644283,
+      "requested_backend": "cpu",
+      "execution_backend": "cpu",
+      "cut_clear_reverted_l1": 0.056843265305648843,
+      "cut_final_acquired_l1": 0.0
+    }
+  ],
+  "hard_gates": {
+    "all_sources_context_gate_pass": true,
+    "all_sources_shared_world_mechanism_gate_pass": true,
+    "all_sources_balanced_high_low": true,
+    "all_sources_have_two_forced_pair_reversals": true,
+    "all_sources_cut_intervention_real": true,
+    "all_sources_requested_backend_cpu": true
+  },
+  "descriptive_nonqualifying_direction": {
+    "positive_final_alive_sources": 0,
+    "positive_birth_sources": 0,
+    "positive_birth_pair_win_sources": 1,
+    "positive_context_adaptation_sources": 2,
+    "context_adaptation_median": 0.01243736896249431,
+    "interpretation": "Development direction is explicitly non-qualifying and was not used to tune epoch length, contest probability/cost, credit, density, horizon, or formal seeds."
+  },
+  "decision": "Mechanism qualified only. Preregister the independent 512-founder x 1024-cycle formal panel with selection plus context-adaptation gates; do not execute formal seeds during development.",
+  "claim_boundary": "No RL, ThoughtEvent attribution, propagated knowledge, scalar value, or formal selection advantage is qualified by this development panel."
+}
