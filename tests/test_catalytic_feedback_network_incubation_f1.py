@@ -20,6 +20,8 @@ from se.experiments.catalytic_feedback_network_incubation_f1 import (
     _object_position,
     _prime_learning_standing_variation,
     _neutralize_inherited_strategy_shortcut,
+    _staging_geometry_audit,
+    _staging_position,
     _strategy_shortcut_audit,
     _regime_high,
     _run_arm,
@@ -391,6 +393,37 @@ def test_f1_double_experience_density_preserves_total_material_flux() -> None:
     positions = [_object_position(index, 256) for index in range(256)]
     assert len(set(positions)) == 256
     assert all(0.0 <= x < 128.0 and 0.0 <= y < 128.0 for x, y in positions)
+    assert _staging_position(16) == (4.0, 4.0)
+    assert _staging_position(32) == (4.0, 4.0)
+    assert _staging_position(64) == (4.0, 4.0)
+    assert _staging_position(128) == (4.0, 4.0)
+    assert _staging_position(256) == (0.0, 0.0)
+    assert _staging_position(256) not in set(positions)
+
+
+def test_f1_scale8_density2_staging_is_outside_object_contact_geometry(tmp_path: Path) -> None:
+    dense = replace(
+        Parameters(),
+        founders=512,
+        max_entities=1536,
+        objects_per_cycle=256,
+        material_per_channel_per_object=0.0125,
+        experience_density_multiplier=2,
+        cycles=8,
+    )
+    dense.validate()
+    sim = Simulation(_formal_cfg(seed=5201, p=dense), tmp_path / "dense-scale8", backend="cpu")
+    audit = _staging_geometry_audit(sim)
+    assert audit["schema"] == "f1-helper-staging-geometry-audit-v1"
+    assert audit["object_count"] == 256
+    assert audit["staging_position"] == [0.0, 0.0]
+    assert audit["nearest_object_index"] == 0
+    assert audit["minimum_periodic_object_distance"] > audit["contact_radius"]
+    assert audit["contact_clear"] is True
+    assert audit["subject_visible"] is False
+    assert audit["policy_consumer"] is False
+    assert audit["subject_graph_consumer"] is False
+    assert audit["reward_or_value_semantics"] is False
 
 
 def test_f1_development_accepts_double_experience_density(tmp_path: Path) -> None:

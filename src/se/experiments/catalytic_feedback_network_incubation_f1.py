@@ -82,7 +82,7 @@ from .subject_vm_topology_evolution_sg06a_source_health import SAFE_ENERGY_PER_C
 from .subject_vm_short_paired_study import _write_json
 
 STAGE = "FB-F1"
-DEVELOPMENT_SCHEMA = "se-catalytic-feedback-network-incubation-f1-development-v6"
+DEVELOPMENT_SCHEMA = "se-catalytic-feedback-network-incubation-f1-development-v7"
 STANDING_VARIATION_SCHEMA = "selector-free-feedback-learning-standing-variation-v1"
 ARMS = ("intact-lifetime-plasticity", "plasticity-write-cut")
 DEVELOPMENT_SEEDS = (5201, 5202, 5203, 5204)
@@ -475,10 +475,23 @@ def _row_for_id(sim: Simulation, entity_id: int) -> int | None:
     return int(match[0]) if match.size else None
 
 
+def _staging_position(total_objects: int) -> tuple[float, float]:
+    # Keep every already-clean <=128-object panel bit-for-bit on the historical
+    # helper staging point.  The 256-object density-2 lattice includes (4, 4),
+    # so using the same point there makes every otherwise-unstaged subject an
+    # accidental actor on object 0.  Move only that new geometry's helper point.
+    if total_objects in (16, 32, 64, 128):
+        return 4.0, 4.0
+    if total_objects == 256:
+        return 0.0, 0.0
+    raise ValueError("unsupported F1 object geometry")
+
+
 def _stage_far(sim: Simulation) -> None:
     rows = np.flatnonzero(sim.entities.alive)
-    sim.entities.x[rows] = np.float32(4.0)
-    sim.entities.y[rows] = np.float32(4.0)
+    x, y = _staging_position(int(sim.environment.object_store.count))
+    sim.entities.x[rows] = np.float32(x)
+    sim.entities.y[rows] = np.float32(y)
 
 
 def _object_position(index: int, total_objects: int = 64) -> tuple[float, float]:
@@ -503,6 +516,43 @@ def _object_position(index: int, total_objects: int = 64) -> tuple[float, float]
         row = index // 16
         return 4.0 + 7.5 * column, 4.0 + 7.5 * row
     raise ValueError("unsupported F1 object geometry")
+
+
+def _staging_geometry_audit(sim: Simulation) -> dict[str, Any]:
+    """Observer-only fail-fast check for helper/object contact collisions."""
+    store = sim.environment.object_store
+    stage_x, stage_y = _staging_position(int(store.count))
+    width = float(sim.cfg.world.width)
+    height = float(sim.cfg.world.height)
+    radius = float(sim.cfg.environment.environment_subject_object_contact_radius)
+    minimum_distance = float("inf")
+    nearest_index = -1
+    for index in range(int(store.count)):
+        object_x, object_y = _object_position(index, int(store.count))
+        dx = abs(stage_x - object_x)
+        dy = abs(stage_y - object_y)
+        if sim.cfg.world.periodic:
+            dx = min(dx, width - dx)
+            dy = min(dy, height - dy)
+        distance = float(np.hypot(dx, dy))
+        if distance < minimum_distance:
+            minimum_distance = distance
+            nearest_index = index
+    contact_clear = bool(minimum_distance > radius + 1.0e-7)
+    return {
+        "schema": "f1-helper-staging-geometry-audit-v1",
+        "staging_position": [float(stage_x), float(stage_y)],
+        "object_count": int(store.count),
+        "nearest_object_index": int(nearest_index),
+        "minimum_periodic_object_distance": float(minimum_distance),
+        "contact_radius": float(radius),
+        "contact_clear": contact_clear,
+        "subject_visible": False,
+        "policy_consumer": False,
+        "subject_graph_consumer": False,
+        "random_stream_consumer": False,
+        "reward_or_value_semantics": False,
+    }
 
 
 def _backend_for_founders(founders: int) -> str:
@@ -1588,6 +1638,11 @@ def _run_arm(*, seed: int, arm: str, output_root: Path, p: Parameters) -> dict[s
 
     store = sim.environment.object_store
     custody = sim.environment.object_custody_system
+    staging_geometry_audit = _staging_geometry_audit(sim)
+    if not bool(staging_geometry_audit["contact_clear"]):
+        raise RuntimeError(
+            "F1 helper staging point overlaps ordinary object contact geometry"
+        )
     response_actions_high = np.zeros(len(Action), dtype=np.int64)
     response_actions_low = np.zeros(len(Action), dtype=np.int64)
     response_modes_high = np.zeros(3, dtype=np.int64)  # free/contained/exposed after response
@@ -2030,6 +2085,7 @@ def _run_arm(*, seed: int, arm: str, output_root: Path, p: Parameters) -> dict[s
             acquired_parameter_mediation_raw
         ),
         "phase_physical_delta_audit": phase_physical_delta_raw,
+        "staging_geometry_audit": staging_geometry_audit,
         "temporal_eligibility_mixing_audit": _finalize_temporal_eligibility_mixing_audit(
             temporal_eligibility_mixing_raw
         ),
@@ -2082,6 +2138,8 @@ def _run_arm(*, seed: int, arm: str, output_root: Path, p: Parameters) -> dict[s
             "plasticity_write_cut_reverts_after_each_world_step": bool(not intact),
             "plasticity_write_cut_preserves_update_cost": True,
             "experience_density_multiplier": int(p.experience_density_multiplier),
+            "experience_density_keeps_per_event_world_consequence_parameters_fixed": True,
+            "experience_density_guarantees_aggregate_physical_cost_exposure_fixed": False,
             "experience_density_preserves_total_material_flux": (
                 abs(p.material_budget_per_world_tick - 1.6 * (p.founders / 64.0)) <= 1e-12
             ),
@@ -2105,6 +2163,8 @@ def _run_arm(*, seed: int, arm: str, output_root: Path, p: Parameters) -> dict[s
             "acquired_parameter_mediation_audit_subject_visible": False,
             "acquired_parameter_mediation_audit_policy_consumer": False,
             "phase_physical_delta_audit_subject_visible": False,
+            "staging_geometry_audit_subject_visible": False,
+            "staging_geometry_contact_clear": bool(staging_geometry_audit["contact_clear"]),
             "temporal_eligibility_mixing_audit_subject_visible": False,
             "temporal_eligibility_mixing_audit_changes_eligibility_state": False,
             "response_cause_persistence_audit_subject_visible": False,
