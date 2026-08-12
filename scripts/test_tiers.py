@@ -46,6 +46,17 @@ _RESEARCH_EXACT = {
     "test_source_health.py",
     "test_structure_env_analysis.py",
     "test_thought_event_causal_ancestry.py",
+    # Study/protocol-specific regression surfaces that were historically named
+    # like generic unit tests. They remain runnable in the research suite but do
+    # not belong to every shared-runtime FULL.
+    "test_equilibrium_flux.py",
+    "test_integrated_baseline.py",
+    "test_legacy_feedback_evolution_f0.py",
+    "test_subject_vm_feedback_ingress_fbi2_source_health.py",
+    "test_subject_vm_feedback_mixing_standing_variation.py",
+    "test_subject_vm_feedback_relation_reachability.py",
+    "test_subject_vm_feedback_structure_interaction_probe.py",
+    "test_subject_vm_topology_evolution_sg06a_source_health.py",
 }
 
 _HARDWARE_EXACT = {"test_parity.py"}

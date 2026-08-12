@@ -30,6 +30,42 @@ _DEFAULT_BATCH_TIMEOUT_SECONDS = {
 }
 
 
+
+_ISOLATED_TEST_FILES = frozenset({
+    # This suite creates/clones multiple Git repositories and runs embedded replay
+    # scripts. Keeping the whole file in one fresh pytest process avoids coupling
+    # its subprocess lifetime to unrelated core regression files.
+    "test_exact_patch_replay.py",
+})
+
+
+def _split_batches(group: list[Path], files_per_process: int) -> list[list[Path]]:
+    """Split a shard into bounded batches, honoring file-level isolation.
+
+    Isolation is an engineering execution property, not a suite/tier change: the
+    file remains in core and is still covered by FULL.
+    """
+
+    limit = int(files_per_process)
+    if limit < 1:
+        raise ValueError("files_per_process must be positive")
+    batches: list[list[Path]] = []
+    pending: list[Path] = []
+    for path in group:
+        if path.name in _ISOLATED_TEST_FILES:
+            if pending:
+                batches.append(pending)
+                pending = []
+            batches.append([path])
+            continue
+        pending.append(path)
+        if len(pending) >= limit:
+            batches.append(pending)
+            pending = []
+    if pending:
+        batches.append(pending)
+    return batches
+
 def _resolved_batch_timeout_seconds(suite: str, requested: float | None) -> float:
     value = _DEFAULT_BATCH_TIMEOUT_SECONDS[suite] if requested is None else float(requested)
     if not value > 0.0:
@@ -117,6 +153,7 @@ def run(
     files_per_process: int = 12,
     batch_timeout_seconds: float | None = None,
     resume: bool = False,
+    max_new_batches: int | None = None,
 ) -> int:
     project = project.resolve()
     discovered = sorted((project / "tests").glob("test_*.py"))
@@ -127,9 +164,13 @@ def run(
         raise RuntimeError(f"test suite {suite!r} selected no files")
     if int(files_per_process) < 1:
         raise ValueError("files_per_process must be positive")
+    if max_new_batches is not None and int(max_new_batches) < 1:
+        raise ValueError("max_new_batches must be positive when provided")
     resolved_timeout = _resolved_batch_timeout_seconds(suite, batch_timeout_seconds)
     shard_count = max(1, min(int(shards), len(files)))
     groups = [files[index::shard_count] for index in range(shard_count)]
+    planned_batches = [_split_batches(group, int(files_per_process)) for group in groups]
+    planned_batch_count = sum(len(batches) for batches in planned_batches)
     started = time.perf_counter()
     source_sha256 = source_tree_fingerprint(project)
     reusable = _resume_batch_results(
@@ -143,22 +184,29 @@ def run(
     )
     results: list[dict[str, object]] = []
     passed = True
+    discovered_suite_counts = suite_counts(discovered)
+    new_batches_executed = 0
+
+    def completed_batch_count() -> int:
+        return sum(len(shard.get("batch_results", [])) for shard in results)
 
     def payload(*, complete: bool) -> dict[str, object]:
         return {
             "passed": bool(passed and complete),
             "complete": bool(complete),
-            "schema": "deterministic-pytest-file-shards-v2",
-            "execution_mode": "sequential-bounded-batch-subprocesses-v3",
+            "schema": "deterministic-pytest-file-shards-v3",
+            "execution_mode": "sequential-bounded-batch-subprocesses-v4",
             "files_per_process": int(files_per_process),
             "batch_timeout_seconds": resolved_timeout,
             "source_tree_sha256": source_sha256,
             "python": sys.executable,
             "suite": suite,
-            "suite_counts": suite_counts(discovered),
+            "suite_counts": discovered_suite_counts,
             "discovered_test_file_count": len(discovered),
             "shard_count": shard_count,
             "test_file_count": len(files),
+            "planned_batch_count": planned_batch_count,
+            "completed_batch_count": completed_batch_count(),
             "elapsed_seconds": time.perf_counter() - started,
             "shards": results,
         }
@@ -169,10 +217,7 @@ def run(
     with tempfile.TemporaryDirectory(prefix="se-test-shards-") as temporary:
         log_dir = Path(temporary)
         for index, group in enumerate(groups):
-            batches = [
-                group[offset : offset + int(files_per_process)]
-                for offset in range(0, len(group), int(files_per_process))
-            ]
+            batches = planned_batches[index]
             print(
                 f"starting pytest shard {index + 1}/{shard_count} "
                 f"({len(group)} files in {len(batches)} isolated batches)",
@@ -205,7 +250,11 @@ def run(
                         f"{len(batch)} files: resumed rc=0",
                         flush=True,
                     )
-                    _write_report(report, payload=payload(complete=False))
+                    # Nothing new was executed, so the existing checkpoint already
+                    # contains all durable information for this resumed batch.
+                    # Rewriting the growing full report here makes resume cost scale
+                    # with historical progress and can itself dominate short shell
+                    # execution windows. Persist only after newly executed work.
                     continue
                 command = [sys.executable, "-m", "pytest", "-q", *map(str, batch)]
                 log_path = log_dir / f"shard-{index + 1}-batch-{batch_index}.log"
@@ -272,12 +321,28 @@ def run(
                     }
                 )
                 shard_result["stdout_tail"] = batch_results[-1]["stdout_tail"]
+                new_batches_executed += 1
                 _write_report(report, payload=payload(complete=False))
                 if returncode != 0:
                     shard_returncode = returncode
                     passed = False
                     print(stdout, end="" if stdout.endswith("\n") else "\n")
                     break
+                if (
+                    max_new_batches is not None
+                    and new_batches_executed >= int(max_new_batches)
+                    and completed_batch_count() < planned_batch_count
+                ):
+                    checkpoint_payload = payload(complete=False)
+                    print(
+                        "bounded test slice checkpointed after "
+                        f"{new_batches_executed} new batches; "
+                        f"{completed_batch_count()}/{planned_batch_count} batches complete",
+                        flush=True,
+                    )
+                    print(json.dumps(checkpoint_payload, ensure_ascii=False))
+                    _write_report(report, payload=checkpoint_payload)
+                    return 0
             shard_result["returncode"] = shard_returncode
             if shard_returncode != 0:
                 break
@@ -304,6 +369,14 @@ def main() -> None:
         action="store_true",
         help="reuse passed batches from a compatible incremental report",
     )
+    parser.add_argument(
+        "--max-new-batches",
+        type=int,
+        help=(
+            "checkpoint and exit successfully after at most this many newly executed "
+            "batches; use with --resume for bounded shell/tool execution windows"
+        ),
+    )
     args = parser.parse_args()
     raise SystemExit(
         run(
@@ -314,6 +387,7 @@ def main() -> None:
             files_per_process=args.files_per_process,
             batch_timeout_seconds=args.batch_timeout_seconds,
             resume=args.resume,
+            max_new_batches=args.max_new_batches,
         )
     )
 
