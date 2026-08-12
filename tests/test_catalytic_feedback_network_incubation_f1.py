@@ -374,3 +374,37 @@ def test_f1_write_cut_keeps_learning_substrate_and_reverts_only_acquired_delta(t
     assert len(row["trajectory"]) >= 2
     assert row["trajectory"][-1]["learning_structure_diversity"]["distinct_learning_structure_signatures"] > 0
     assert "topology_mutation_accounting" in row["trajectory"][-1]
+
+
+def test_f1_double_experience_density_preserves_total_material_flux() -> None:
+    base = Parameters()
+    dense = replace(
+        Parameters(),
+        objects_per_cycle=32,
+        material_per_channel_per_object=0.0125,
+        experience_density_multiplier=2,
+    )
+    dense.validate()
+    assert dense.objects_per_cycle == base.objects_per_cycle * 2
+    assert dense.material_budget_per_world_tick == base.material_budget_per_world_tick
+    assert dense.material_budget_per_cycle == base.material_budget_per_cycle
+    positions = [_object_position(index, 256) for index in range(256)]
+    assert len(set(positions)) == 256
+    assert all(0.0 <= x < 128.0 and 0.0 <= y < 128.0 for x, y in positions)
+
+
+def test_f1_development_accepts_double_experience_density(tmp_path: Path) -> None:
+    result = run_development(
+        seeds=(5201,),
+        output=tmp_path / "dense.json",
+        cycles=8,
+        max_workers=1,
+        population_scale=1,
+        experience_density_multiplier=2,
+    )
+    assert result["parameters"]["experience_density_multiplier"] == 2
+    assert result["parameters"]["objects_per_cycle"] == 32
+    assert result["parameters"]["material_per_channel_per_object"] == 0.0125
+    assert result["records"][0]["study_helper"]["experience_density_multiplier"] == 2
+    assert result["records"][0]["study_helper"]["experience_density_preserves_total_material_flux"] is True
+    assert result["records"][0]["study_helper"]["material_flux_matches_scaled_cat_r0_per_world_tick"] is True

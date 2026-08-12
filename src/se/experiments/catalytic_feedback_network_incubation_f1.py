@@ -96,6 +96,7 @@ class Parameters:
     cycles: int = 64
     objects_per_cycle: int = 16
     material_per_channel_per_object: float = 0.025
+    experience_density_multiplier: int = 1
     response_ticks: int = 1
     contest_ticks: int = 1
     access_ticks: int = 1
@@ -161,8 +162,17 @@ class Parameters:
             raise ValueError("F1 development supports only 64-, 128-, 256- or 512-founder scale panels")
         if self.max_entities != self.founders * 3:
             raise ValueError("F1 max_entities must remain three times founder scale")
-        if self.objects_per_cycle != self.founders // 4:
-            raise ValueError("F1 must preserve the four-founders-per-object opportunity ratio")
+        if self.experience_density_multiplier not in (1, 2):
+            raise ValueError("F1 experience_density_multiplier must be 1 or 2")
+        expected_objects = (self.founders // 4) * self.experience_density_multiplier
+        if self.objects_per_cycle != expected_objects:
+            raise ValueError("F1 object opportunities do not match experience density")
+        expected_material_per_object = 0.025 / self.experience_density_multiplier
+        if not np.isclose(
+            self.material_per_channel_per_object, expected_material_per_object,
+            rtol=0.0, atol=1e-12,
+        ):
+            raise ValueError("F1 experience density must preserve total material flux")
         if self.cycles < 8:
             raise ValueError("F1 development requires at least eight cycles")
         if (self.response_ticks, self.contest_ticks, self.access_ticks) != (1, 1, 1):
@@ -479,12 +489,19 @@ def _object_position(index: int, total_objects: int = 64) -> tuple[float, float]
         column = index % 16
         row = index // 16
         return 8.0 + 7.0 * column, 16.0 + 24.0 * row
-    # Scale-8 uses 128 simultaneous opportunities.  A deterministic 16x8
-    # lattice preserves opportunity density without colliding helper positions.
+    # Scale-8 baseline uses 128 simultaneous opportunities. A deterministic
+    # 16x8 lattice preserves the historical geometry exactly.
     if total_objects == 128:
         column = index % 16
         row = index // 16
         return 4.0 + 7.5 * column, 11.5 + 15.0 * row
+    # The 2x effective-experience development uses 256 opportunities while
+    # halving material/object, so total material/world-tick is unchanged.
+    # A 16x16 lattice keeps every helper object position distinct.
+    if total_objects == 256:
+        column = index % 16
+        row = index // 16
+        return 4.0 + 7.5 * column, 4.0 + 7.5 * row
     raise ValueError("unsupported F1 object geometry")
 
 
@@ -2064,6 +2081,10 @@ def _run_arm(*, seed: int, arm: str, output_root: Path, p: Parameters) -> dict[s
             "ecological_mutation_reads_outcome_or_fitness": False,
             "plasticity_write_cut_reverts_after_each_world_step": bool(not intact),
             "plasticity_write_cut_preserves_update_cost": True,
+            "experience_density_multiplier": int(p.experience_density_multiplier),
+            "experience_density_preserves_total_material_flux": (
+                abs(p.material_budget_per_world_tick - 1.6 * (p.founders / 64.0)) <= 1e-12
+            ),
             "fixed_material_budget_is_population_independent": (
                 material_reset_events == expected_material_reset_events
                 and abs(observed_material_budget - expected_material_budget) <= 1e-9
@@ -2102,15 +2123,20 @@ def run_development(
     cycles: int,
     max_workers: int,
     population_scale: int = 1,
+    experience_density_multiplier: int = 1,
 ) -> dict[str, Any]:
     if population_scale not in (1, 2, 4, 8):
         raise ValueError("F1 development population_scale must be 1, 2, 4 or 8")
+    if experience_density_multiplier not in (1, 2):
+        raise ValueError("F1 development experience_density_multiplier must be 1 or 2")
     p = replace(
         Parameters(),
         cycles=int(cycles),
         founders=64 * int(population_scale),
         max_entities=192 * int(population_scale),
-        objects_per_cycle=16 * int(population_scale),
+        objects_per_cycle=(16 * int(population_scale) * int(experience_density_multiplier)),
+        material_per_channel_per_object=(0.025 / int(experience_density_multiplier)),
+        experience_density_multiplier=int(experience_density_multiplier),
     )
     p.validate()
     if max_workers < 1:
@@ -2192,7 +2218,7 @@ def run_development(
         "records": records,
         "paired_summary": by_seed,
         "claim_boundary": (
-            "Development only.  This can diagnose exposure, evolvable feedback-network dynamics, standing variation, ordinary physical leverage, static-policy-shortcut removal and whether selector-free lifetime plasticity begins to alter behavior/lifecycle.  It cannot qualify reinforcement learning, attribution, ThoughtEvent credit, propagated knowledge or inherited acquired content."
+            "Development only.  This can diagnose attributable-interaction exposure density, evolvable feedback-network dynamics, standing variation, ordinary physical leverage, static-policy-shortcut removal and whether selector-free lifetime plasticity begins to alter behavior/lifecycle.  It cannot qualify reinforcement learning, attribution, ThoughtEvent credit, propagated knowledge or inherited acquired content."
         ),
     }
     _write_json(output, payload)
@@ -2218,6 +2244,7 @@ def main(argv: list[str] | None = None) -> None:
     development.add_argument("--seeds", nargs="*", type=int, default=list(DEVELOPMENT_SEEDS[:2]))
     development.add_argument("--max-workers", type=int, default=1)
     development.add_argument("--population-scale", type=int, choices=(1, 2, 4, 8), default=1)
+    development.add_argument("--experience-density", type=int, choices=(1, 2), default=1)
     args = parser.parse_args(argv)
     if args.command == "development":
         result = run_development(
@@ -2226,6 +2253,7 @@ def main(argv: list[str] | None = None) -> None:
             cycles=args.cycles,
             max_workers=args.max_workers,
             population_scale=args.population_scale,
+            experience_density_multiplier=args.experience_density,
         )
         print(json.dumps(result, ensure_ascii=False, indent=2))
 
