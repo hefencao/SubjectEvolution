@@ -14,6 +14,7 @@ from se.experiments.catalytic_feedback_network_incubation_f1 import (
     _action_map,
     _backend_for_founders,
     _feedback_structure_coordinate_audit,
+    _finalize_temporal_eligibility_mixing_audit,
     _contest_slot,
     _formal_cfg,
     _object_position,
@@ -255,10 +256,51 @@ def test_f1_short_development_has_ordinary_access_and_real_feedback_updates(tmp_
     assert modulation["subject_visible"] is False
     assert modulation["policy_consumer"] is False
     assert modulation["phases"]["response"]["routed_rows"] > 0
+    temporal = row["temporal_eligibility_mixing_audit"]
+    assert temporal["schema"] == "observer-temporal-eligibility-mixing-v1"
+    assert temporal["paired_responder_phase_observations"] > 0
+    assert temporal["response_mark_carriers"] > 0
+    assert temporal["contest_mark_carriers"] > 0
+    assert temporal["subject_visible"] is False
+    assert temporal["policy_consumer"] is False
+    assert temporal["changes_eligibility_state"] is False
+    assert temporal["response_carrier_remixed_fraction"] is not None
+    assert 0.0 <= float(temporal["response_carrier_remixed_fraction"]) <= 1.0
     mediation = row["acquired_parameter_mediation_audit"]
     assert mediation["subject_visible"] is False
     assert mediation["policy_consumer"] is False
     assert mediation["response_observations"] > 0
+
+
+def test_f1_temporal_eligibility_mixing_finalizer_is_observer_only() -> None:
+    audit = {
+        "schema": "observer-temporal-eligibility-mixing-v1",
+        "paired_responder_phase_observations": 2,
+        "response_mark_carriers": 4,
+        "contest_mark_carriers": 3,
+        "response_contest_mixed_carriers": 2,
+        "response_contest_opposite_sign_carriers": 1,
+        "response_mark_abs_sum": 8.0,
+        "contest_mark_abs_sum": 6.0,
+        "mixed_response_mark_abs_sum": 3.0,
+        "mixed_contest_mark_abs_sum": 2.0,
+        "counterfactual_access_response_mark_abs_sum": 4.5,
+        "counterfactual_access_contest_mark_abs_sum": 4.5,
+        "response_phase_clip_boundary_carriers": 0,
+        "contest_phase_clip_boundary_carriers": 0,
+        "subject_visible": False,
+        "policy_consumer": False,
+        "subject_graph_consumer": False,
+        "random_stream_consumer": False,
+        "reward_or_value_semantics": False,
+        "changes_eligibility_state": False,
+    }
+    result = _finalize_temporal_eligibility_mixing_audit(audit)
+    assert result["response_carrier_remixed_fraction"] == 0.5
+    assert result["response_abs_mass_remixed_fraction"] == 0.375
+    assert result["counterfactual_access_response_share_of_response_plus_contest"] == 0.5
+    assert result["subject_visible"] is False
+    assert result["changes_eligibility_state"] is False
 
 
 def test_f1_development_reports_paired_response_action_divergence_without_serializing_words(tmp_path: Path) -> None:

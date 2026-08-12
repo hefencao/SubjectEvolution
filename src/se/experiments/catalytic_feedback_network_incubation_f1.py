@@ -82,7 +82,7 @@ from .subject_vm_topology_evolution_sg06a_source_health import SAFE_ENERGY_PER_C
 from .subject_vm_short_paired_study import _write_json
 
 STAGE = "FB-F1"
-DEVELOPMENT_SCHEMA = "se-catalytic-feedback-network-incubation-f1-development-v5"
+DEVELOPMENT_SCHEMA = "se-catalytic-feedback-network-incubation-f1-development-v6"
 STANDING_VARIATION_SCHEMA = "selector-free-feedback-learning-standing-variation-v1"
 ARMS = ("intact-lifetime-plasticity", "plasticity-write-cut")
 DEVELOPMENT_SEEDS = (5201, 5202, 5203, 5204)
@@ -699,6 +699,190 @@ def _record_phase_physical_delta(
         bucket[key] = int(bucket[key]) + delta
 
 
+
+def _new_temporal_eligibility_mixing_audit() -> dict[str, Any]:
+    return {
+        "schema": "observer-temporal-eligibility-mixing-v1",
+        "paired_responder_phase_observations": 0,
+        "response_mark_carriers": 0,
+        "contest_mark_carriers": 0,
+        "response_contest_mixed_carriers": 0,
+        "response_contest_opposite_sign_carriers": 0,
+        "response_mark_abs_sum": 0.0,
+        "contest_mark_abs_sum": 0.0,
+        "mixed_response_mark_abs_sum": 0.0,
+        "mixed_contest_mark_abs_sum": 0.0,
+        "counterfactual_access_response_mark_abs_sum": 0.0,
+        "counterfactual_access_contest_mark_abs_sum": 0.0,
+        "response_phase_clip_boundary_carriers": 0,
+        "contest_phase_clip_boundary_carriers": 0,
+        "subject_visible": False,
+        "policy_consumer": False,
+        "subject_graph_consumer": False,
+        "random_stream_consumer": False,
+        "reward_or_value_semantics": False,
+        "changes_eligibility_state": False,
+    }
+
+
+def _eligibility_snapshot_by_entity(
+    sim: Simulation, entity_ids: list[int]
+) -> dict[int, dict[str, Any]]:
+    storage = sim.subject_vm.storage
+    if storage is None or not storage.cfg.eligibility_enabled:
+        return {}
+    result: dict[int, dict[str, Any]] = {}
+    for entity_id in entity_ids:
+        row = _row_for_id(sim, int(entity_id))
+        if row is None:
+            continue
+        result[int(entity_id)] = {
+            "tick": int(sim.tick),
+            "last_tick": int(storage.eligibility_last_tick[row]),
+            "node_values": storage.node_eligibility_value[row].astype(np.float64).copy(),
+            "node_ages": storage.node_eligibility_age[row].astype(np.int64).copy(),
+            "edge_values": storage.eligibility_value[row].astype(np.float64).copy(),
+            "edge_ages": storage.eligibility_age[row].astype(np.int64).copy(),
+        }
+    return result
+
+
+def _advanced_eligibility_snapshot(
+    snapshot: dict[str, Any], *, target_tick: int, decay: float, max_age: int
+) -> tuple[np.ndarray, np.ndarray]:
+    elapsed = 0 if int(snapshot["last_tick"]) < 0 else int(target_tick) - int(snapshot["last_tick"])
+    if elapsed < 0:
+        raise RuntimeError("F1 temporal eligibility audit observed a backwards tick")
+
+    def _advance(values_key: str, ages_key: str) -> np.ndarray:
+        values = np.asarray(snapshot[values_key], dtype=np.float64).copy()
+        ages = np.asarray(snapshot[ages_key], dtype=np.int64).copy()
+        if elapsed <= 0:
+            return values
+        active = values != 0.0
+        values[active] *= float(decay) ** int(elapsed)
+        new_ages = ages[active] + int(elapsed)
+        expired = (new_ages > int(max_age)) | (values[active] == 0.0)
+        if np.any(expired):
+            indices = np.flatnonzero(active)[expired]
+            values[indices] = 0.0
+        return values
+
+    return _advance("node_values", "node_ages"), _advance("edge_values", "edge_ages")
+
+
+def _record_temporal_eligibility_mixing(
+    audit: dict[str, Any],
+    sim: Simulation,
+    *,
+    pre_response: dict[int, dict[str, Any]],
+    post_response: dict[int, dict[str, Any]],
+    post_contest: dict[int, dict[str, Any]],
+) -> None:
+    storage = sim.subject_vm.storage
+    if storage is None or not storage.cfg.eligibility_enabled:
+        return
+    cfg = storage.cfg.eligibility
+    decay = float(cfg.decay)
+    max_age = int(cfg.max_age_ticks)
+    clip = float(cfg.clip)
+    entity_ids = sorted(set(pre_response) & set(post_response) & set(post_contest))
+    for entity_id in entity_ids:
+        pre = pre_response[entity_id]
+        response = post_response[entity_id]
+        contest = post_contest[entity_id]
+        expected_pre_node, expected_pre_edge = _advanced_eligibility_snapshot(
+            pre, target_tick=int(response["last_tick"]), decay=decay, max_age=max_age
+        )
+        response_node_mark = np.asarray(response["node_values"], dtype=np.float64) - expected_pre_node
+        response_edge_mark = np.asarray(response["edge_values"], dtype=np.float64) - expected_pre_edge
+        expected_response_node, expected_response_edge = _advanced_eligibility_snapshot(
+            response, target_tick=int(contest["last_tick"]), decay=decay, max_age=max_age
+        )
+        contest_node_mark = np.asarray(contest["node_values"], dtype=np.float64) - expected_response_node
+        contest_edge_mark = np.asarray(contest["edge_values"], dtype=np.float64) - expected_response_edge
+
+        response_marks = np.concatenate((response_node_mark, response_edge_mark))
+        contest_marks = np.concatenate((contest_node_mark, contest_edge_mark))
+        response_nonzero = response_marks != 0.0
+        contest_nonzero = contest_marks != 0.0
+        mixed = response_nonzero & contest_nonzero
+        opposite = mixed & (np.signbit(response_marks) != np.signbit(contest_marks))
+        audit["paired_responder_phase_observations"] = int(
+            audit["paired_responder_phase_observations"]
+        ) + 1
+        audit["response_mark_carriers"] = int(audit["response_mark_carriers"]) + int(
+            np.count_nonzero(response_nonzero)
+        )
+        audit["contest_mark_carriers"] = int(audit["contest_mark_carriers"]) + int(
+            np.count_nonzero(contest_nonzero)
+        )
+        audit["response_contest_mixed_carriers"] = int(
+            audit["response_contest_mixed_carriers"]
+        ) + int(np.count_nonzero(mixed))
+        audit["response_contest_opposite_sign_carriers"] = int(
+            audit["response_contest_opposite_sign_carriers"]
+        ) + int(np.count_nonzero(opposite))
+        response_abs = np.abs(response_marks)
+        contest_abs = np.abs(contest_marks)
+        audit["response_mark_abs_sum"] = float(audit["response_mark_abs_sum"]) + float(
+            np.sum(response_abs, dtype=np.float64)
+        )
+        audit["contest_mark_abs_sum"] = float(audit["contest_mark_abs_sum"]) + float(
+            np.sum(contest_abs, dtype=np.float64)
+        )
+        audit["mixed_response_mark_abs_sum"] = float(
+            audit["mixed_response_mark_abs_sum"]
+        ) + float(np.sum(response_abs[mixed], dtype=np.float64))
+        audit["mixed_contest_mark_abs_sum"] = float(
+            audit["mixed_contest_mark_abs_sum"]
+        ) + float(np.sum(contest_abs[mixed], dtype=np.float64))
+        # Counterfactual independent temporal components at the access activation:
+        # response marks would have decayed twice, contest marks once.  Runtime does
+        # not keep them separately; this audit does not feed these values back.
+        audit["counterfactual_access_response_mark_abs_sum"] = float(
+            audit["counterfactual_access_response_mark_abs_sum"]
+        ) + float(np.sum(response_abs, dtype=np.float64) * (decay ** 2))
+        audit["counterfactual_access_contest_mark_abs_sum"] = float(
+            audit["counterfactual_access_contest_mark_abs_sum"]
+        ) + float(np.sum(contest_abs, dtype=np.float64) * decay)
+        response_values = np.concatenate((response["node_values"], response["edge_values"]))
+        contest_values = np.concatenate((contest["node_values"], contest["edge_values"]))
+        audit["response_phase_clip_boundary_carriers"] = int(
+            audit["response_phase_clip_boundary_carriers"]
+        ) + int(np.count_nonzero(np.abs(response_values) >= clip - 1e-12))
+        audit["contest_phase_clip_boundary_carriers"] = int(
+            audit["contest_phase_clip_boundary_carriers"]
+        ) + int(np.count_nonzero(np.abs(contest_values) >= clip - 1e-12))
+
+
+def _finalize_temporal_eligibility_mixing_audit(audit: dict[str, Any]) -> dict[str, Any]:
+    result = dict(audit)
+    response_carriers = int(result["response_mark_carriers"])
+    mixed_carriers = int(result["response_contest_mixed_carriers"])
+    response_abs = float(result["response_mark_abs_sum"])
+    mixed_response_abs = float(result["mixed_response_mark_abs_sum"])
+    access_response_abs = float(result["counterfactual_access_response_mark_abs_sum"])
+    access_contest_abs = float(result["counterfactual_access_contest_mark_abs_sum"])
+    result["response_carrier_remixed_fraction"] = (
+        float(mixed_carriers / response_carriers) if response_carriers else None
+    )
+    result["response_abs_mass_remixed_fraction"] = (
+        float(mixed_response_abs / response_abs) if response_abs > 0.0 else None
+    )
+    result["counterfactual_access_response_share_of_response_plus_contest"] = (
+        float(access_response_abs / (access_response_abs + access_contest_abs))
+        if access_response_abs + access_contest_abs > 0.0
+        else None
+    )
+    result["interpretation_boundary"] = (
+        "Observer-only net-mark decomposition. Runtime still stores one scalar eligibility "
+        "per node/edge, so a contest mark on a response-marked carrier refreshes and mixes "
+        "the same carrier instead of preserving temporal identity. Counterfactual access "
+        "shares describe independent temporal components only and are not runtime state."
+    )
+    return result
+
 def _new_acquired_parameter_mediation_audit() -> dict[str, Any]:
     return {
         "response_observations": 0,
@@ -1285,6 +1469,7 @@ def _run_arm(*, seed: int, arm: str, output_root: Path, p: Parameters) -> dict[s
     feedback_modulation_raw = _new_feedback_modulation_audit()
     acquired_parameter_mediation_raw = _new_acquired_parameter_mediation_audit()
     phase_physical_delta_raw = _new_phase_physical_delta_audit()
+    temporal_eligibility_mixing_raw = _new_temporal_eligibility_mixing_audit()
 
     for cycle in range(p.cycles):
         high = _regime_high(seed, cycle, p)
@@ -1322,8 +1507,10 @@ def _run_arm(*, seed: int, arm: str, output_root: Path, p: Parameters) -> dict[s
         _observe_acquired_parameter_mediation(
             acquired_parameter_mediation_raw, sim, responder_ids=responders
         )
+        pre_response_eligibility = _eligibility_snapshot_by_entity(sim, responders)
         phase_before = _physical_audit_snapshot(sim)
         sim.step()
+        post_response_eligibility = _eligibility_snapshot_by_entity(sim, responders)
         _record_phase_physical_delta(
             phase_physical_delta_raw, phase="response", before=phase_before,
             after=_physical_audit_snapshot(sim),
@@ -1435,6 +1622,14 @@ def _run_arm(*, seed: int, arm: str, output_root: Path, p: Parameters) -> dict[s
         sim.environment.sync_object_custody(sim.entities)
         phase_before = _physical_audit_snapshot(sim)
         sim.step()
+        post_contest_eligibility = _eligibility_snapshot_by_entity(sim, responders)
+        _record_temporal_eligibility_mixing(
+            temporal_eligibility_mixing_raw,
+            sim,
+            pre_response=pre_response_eligibility,
+            post_response=post_response_eligibility,
+            post_contest=post_contest_eligibility,
+        )
         _record_phase_physical_delta(
             phase_physical_delta_raw, phase="contest", before=phase_before,
             after=_physical_audit_snapshot(sim),
@@ -1689,6 +1884,9 @@ def _run_arm(*, seed: int, arm: str, output_root: Path, p: Parameters) -> dict[s
             acquired_parameter_mediation_raw
         ),
         "phase_physical_delta_audit": phase_physical_delta_raw,
+        "temporal_eligibility_mixing_audit": _finalize_temporal_eligibility_mixing_audit(
+            temporal_eligibility_mixing_raw
+        ),
         # Private development-only payload removed by run_development after
         # paired action comparison; never serialized into the result JSON.
         "_response_action_words": list(response_policy_readout_raw["action_words"]),
@@ -1754,6 +1952,8 @@ def _run_arm(*, seed: int, arm: str, output_root: Path, p: Parameters) -> dict[s
             "acquired_parameter_mediation_audit_subject_visible": False,
             "acquired_parameter_mediation_audit_policy_consumer": False,
             "phase_physical_delta_audit_subject_visible": False,
+            "temporal_eligibility_mixing_audit_subject_visible": False,
+            "temporal_eligibility_mixing_audit_changes_eligibility_state": False,
             "phase_physical_delta_audit_policy_consumer": False,
             "feedback_structure_coordinate_audit_subject_visible": False,
             "feedback_structure_coordinate_audit_policy_consumer": False,
