@@ -143,7 +143,11 @@ from .experiments import SimulationExperimentMixin
 from .reporting import SimulationReportingMixin
 from .run_orchestration import SimulationRunOrchestrationMixin
 from .state import EntityState, StepStats, _wrap_periodic_float32
-from .subject_vm_activation import initialize_subject_vm_runtime, subject_vm_action_potentials
+from .subject_vm_activation import (
+    commit_subject_vm_policy_decision_eligibility,
+    initialize_subject_vm_runtime,
+    subject_vm_action_potentials,
+)
 from .subject_vm_trace import capture_subject_vm_objective_snapshot, commit_subject_vm_objective_events
 from .observation import RuntimeObservationMixin
 from .subject_object_interaction_runtime import SubjectObjectInteractionMixin
@@ -1006,7 +1010,11 @@ class Simulation(SubjectObjectCustodyActionMixin, SubjectObjectMovementMixin, Su
                 retain_logits=(
                     self._trajectory_file is not None or cfg.run.validation_mode
                 ),
-                retain_policy_diagnostics=(evaluation_due or cfg.run.validation_mode),
+                retain_policy_diagnostics=(
+                    evaluation_due
+                    or cfg.run.validation_mode
+                    or self.subject_vm.policy_decision_eligibility_enabled
+                ),
                 capture_categorical_sampling_trace=self.categorical_sampling_trace_enabled,
                 need_host_resource_gradient=(
                     self.autonomy_recovery_enabled
@@ -1095,6 +1103,7 @@ class Simulation(SubjectObjectCustodyActionMixin, SubjectObjectMovementMixin, Su
         decision = self._mediate_subject_object_movement(
             info=info, active=active, decision=decision
         )
+        commit_subject_vm_policy_decision_eligibility(self, active, decision)
         self._settle_endogenous_subject_object_intents(info=info, active=active)
         if effective_resource_affinity_q is None:
             raise RuntimeError("effective resource affinity was not prepared")

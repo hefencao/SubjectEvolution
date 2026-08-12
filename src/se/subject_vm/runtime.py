@@ -10,7 +10,10 @@ from .binding import SubjectVMTargetCandidateBatch
 from .association_cost import SubjectVMAssociationPhysicalCostBatch
 from .activation import SubjectVMActivationResult, execute_activation
 from .activation_contribution import snapshot_temporary_write_lineage
-from .config import SubjectVMConfig
+from .config import (
+    SUBJECT_VM_POLICY_DECISION_ELIGIBILITY_SCHEMA,
+    SubjectVMConfig,
+)
 from .eligibility import SubjectVMLocalEligibilityUsage
 from .interaction_event_reception import (
     SubjectVMInteractionEventReceptionOwner,
@@ -19,6 +22,10 @@ from .interaction_event_reception import (
 from .feedback_plasticity import (
     SubjectVMFeedbackPlasticityAccounting,
     SubjectVMFeedbackPlasticityBatch,
+)
+from .policy_decision_eligibility import (
+    SubjectVMPolicyDecisionEligibilityBatch,
+    commit_sampled_policy_eligibility,
 )
 from .feedback_ingress import (
     SubjectVMFeedbackIngressAccounting,
@@ -350,6 +357,9 @@ class SubjectVMRuntime:
         self.last_topology_physical_cost_batch: SubjectVMTopologyPhysicalCostBatch | None = None
         self.last_feedback_physical_cost_batch: SubjectVMFeedbackPhysicalCostBatch | None = None
         self.last_feedback_plasticity_batch: SubjectVMFeedbackPlasticityBatch | None = None
+        self.last_policy_decision_eligibility_batch: (
+            SubjectVMPolicyDecisionEligibilityBatch | None
+        ) = None
         self.last_association_physical_cost_batch: (
             SubjectVMAssociationPhysicalCostBatch | None
         ) = None
@@ -471,6 +481,14 @@ class SubjectVMRuntime:
     @property
     def feedback_plasticity_enabled(self) -> bool:
         return self.cfg.feedback_plasticity.enabled
+
+    @property
+    def policy_decision_eligibility_enabled(self) -> bool:
+        return (
+            self.cfg.eligibility_enabled
+            and self.cfg.eligibility.policy_decision_schema
+            == SUBJECT_VM_POLICY_DECISION_ELIGIBILITY_SCHEMA
+        )
 
     @property
     def interaction_event_reception_carrier_schema(self) -> str:
@@ -1009,6 +1027,39 @@ class SubjectVMRuntime:
             else (recall_selection, recall_parent_weights)
         )
         return result
+
+    def commit_policy_decision_eligibility(
+        self,
+        *,
+        rows: np.ndarray,
+        sampled_actions: np.ndarray,
+        logits: np.ndarray,
+        action_mask: np.ndarray,
+        temperature: float,
+        tick: int,
+    ) -> SubjectVMPolicyDecisionEligibilityBatch | None:
+        """Commit post-sample causal eligibility for the ordinary policy event.
+
+        This method is intentionally separate from ``activate``: the current
+        Action must already have been sampled, and the resulting eligibility
+        cannot feed back into that same decision.
+        """
+        self.last_policy_decision_eligibility_batch = None
+        if not self.policy_decision_eligibility_enabled:
+            return None
+        if self.storage is None:
+            raise RuntimeError("subject_vm policy-decision eligibility requires storage")
+        batch = commit_sampled_policy_eligibility(
+            self.storage,
+            rows=np.asarray(rows, dtype=np.int32),
+            sampled_actions=np.asarray(sampled_actions, dtype=np.int16),
+            logits=np.asarray(logits, dtype=np.float32),
+            action_mask=np.asarray(action_mask, dtype=bool),
+            temperature=float(temperature),
+            tick=int(tick),
+        )
+        self.last_policy_decision_eligibility_batch = batch
+        return batch
 
     def commit_objective_events(
         self,

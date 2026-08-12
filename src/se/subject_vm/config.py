@@ -32,6 +32,8 @@ SUBJECT_VM_ELIGIBILITY_DISABLED_SCHEMA = "disabled"
 SUBJECT_VM_ELIGIBILITY_SCHEMA = "local-decaying-activity-eligibility-v1"
 SUBJECT_VM_ELIGIBILITY_TEMPORAL_BASIS_SCALAR_SCHEMA = "single-exponential-scalar-v1"
 SUBJECT_VM_ELIGIBILITY_TEMPORAL_BASIS_DUAL_SCHEMA = "dual-exponential-role-neutral-basis-v1"
+SUBJECT_VM_POLICY_DECISION_ELIGIBILITY_DISABLED_SCHEMA = "disabled"
+SUBJECT_VM_POLICY_DECISION_ELIGIBILITY_SCHEMA = "sampled-categorical-output-score-v1"
 SUBJECT_VM_ASSOCIATION_DISABLED_SCHEMA = "disabled"
 SUBJECT_VM_ASSOCIATION_SCHEMA = "bounded-delayed-token-similarity-candidate-v1"
 SUBJECT_VM_ASSOCIATION_FACT_COST_DISABLED_SCHEMA = "disabled"
@@ -70,6 +72,8 @@ SUBJECT_VM_KNOWLEDGE_RESPONSE_INGRESS_DISABLED_SCHEMA = "disabled"
 SUBJECT_VM_KNOWLEDGE_RESPONSE_INGRESS_SCHEMA = "all-held-response-copies-v1"
 SUBJECT_VM_FEEDBACK_PLASTICITY_DISABLED_SCHEMA = "disabled"
 SUBJECT_VM_FEEDBACK_PLASTICITY_SCHEMA = "distributed-endogenous-feedback-plasticity-v1"
+SUBJECT_VM_FEEDBACK_PLASTICITY_ELIGIBILITY_LOCAL_SCHEMA = "local-activity-v1"
+SUBJECT_VM_FEEDBACK_PLASTICITY_ELIGIBILITY_POLICY_DECISION_SCHEMA = "sampled-policy-decision-v1"
 SUBJECT_VM_FEEDBACK_PLASTICITY_EVOLUTION_DISABLED_SCHEMA = "disabled"
 SUBJECT_VM_FEEDBACK_PLASTICITY_EVOLUTION_SCHEMA = "bounded-heritable-feedback-plasticity-v1"
 SUBJECT_VM_FEEDBACK_PLASTICITY_PHYSICAL_COST_DISABLED_SCHEMA = "disabled"
@@ -202,6 +206,7 @@ class SubjectVMEligibilityConfig:
     max_age_ticks: int = 0
     temporal_basis_schema: str = SUBJECT_VM_ELIGIBILITY_TEMPORAL_BASIS_SCALAR_SCHEMA
     temporal_mix_clip: float = 0.0
+    policy_decision_schema: str = SUBJECT_VM_POLICY_DECISION_ELIGIBILITY_DISABLED_SCHEMA
 
 
 @dataclass(frozen=True)
@@ -574,6 +579,7 @@ class SubjectVMFeedbackPlasticityConfig:
     node_bias_bound: float = 0.0
     edge_forward_gate_bound: float = 0.0
     max_l1_delta_per_tick: float = 0.0
+    eligibility_source_schema: str = SUBJECT_VM_FEEDBACK_PLASTICITY_ELIGIBILITY_LOCAL_SCHEMA
     evolution: SubjectVMFeedbackPlasticityEvolutionConfig = SubjectVMFeedbackPlasticityEvolutionConfig()
     physical_cost: SubjectVMFeedbackPlasticityPhysicalCostConfig = SubjectVMFeedbackPlasticityPhysicalCostConfig()
 
@@ -928,7 +934,10 @@ def _load_eligibility_config(raw: Any) -> SubjectVMEligibilityConfig:
         return SubjectVMEligibilityConfig()
     if not isinstance(raw, Mapping):
         raise ValueError("subject_vm.eligibility must be an object")
-    allowed = {"schema", "decay", "clip", "max_age_ticks", "temporal_basis_schema", "temporal_mix_clip"}
+    allowed = {
+        "schema", "decay", "clip", "max_age_ticks", "temporal_basis_schema",
+        "temporal_mix_clip", "policy_decision_schema",
+    }
     unknown = sorted(set(raw) - allowed)
     if unknown:
         raise ValueError(f"unknown subject_vm.eligibility fields: {unknown}")
@@ -939,6 +948,7 @@ def _load_eligibility_config(raw: Any) -> SubjectVMEligibilityConfig:
         max_age_ticks=int(raw.get("max_age_ticks", 0)),
         temporal_basis_schema=str(raw.get("temporal_basis_schema", SUBJECT_VM_ELIGIBILITY_TEMPORAL_BASIS_SCALAR_SCHEMA)),
         temporal_mix_clip=float(raw.get("temporal_mix_clip", 0.0)),
+        policy_decision_schema=str(raw.get("policy_decision_schema", SUBJECT_VM_POLICY_DECISION_ELIGIBILITY_DISABLED_SCHEMA)),
     )
 
 
@@ -1448,7 +1458,7 @@ def _load_feedback_plasticity_config(raw: Any) -> SubjectVMFeedbackPlasticityCon
         "schema", "enabled", "modulation_clip", "step_scale",
         "node_bias_delta_clip", "edge_forward_gate_delta_clip",
         "node_bias_bound", "edge_forward_gate_bound",
-        "max_l1_delta_per_tick", "evolution", "physical_cost",
+        "max_l1_delta_per_tick", "eligibility_source_schema", "evolution", "physical_cost",
     }
     unknown = sorted(set(raw) - allowed)
     if unknown:
@@ -1463,6 +1473,10 @@ def _load_feedback_plasticity_config(raw: Any) -> SubjectVMFeedbackPlasticityCon
         node_bias_bound=float(raw.get("node_bias_bound", 0.0)),
         edge_forward_gate_bound=float(raw.get("edge_forward_gate_bound", 0.0)),
         max_l1_delta_per_tick=float(raw.get("max_l1_delta_per_tick", 0.0)),
+        eligibility_source_schema=str(raw.get(
+            "eligibility_source_schema",
+            SUBJECT_VM_FEEDBACK_PLASTICITY_ELIGIBILITY_LOCAL_SCHEMA,
+        )),
         evolution=_load_feedback_plasticity_evolution_config(raw.get("evolution")),
         physical_cost=_load_feedback_plasticity_physical_cost_config(raw.get("physical_cost")),
     )
@@ -2096,6 +2110,11 @@ def _validate_eligibility(cfg: SubjectVMEligibilityConfig) -> None:
             raise ValueError("scalar subject_vm eligibility requires temporal_mix_clip=0")
     elif not 0.0 < cfg.temporal_mix_clip <= 8.0:
         raise ValueError("dual-basis subject_vm eligibility temporal_mix_clip must be in (0, 8]")
+    if cfg.policy_decision_schema not in {
+        SUBJECT_VM_POLICY_DECISION_ELIGIBILITY_DISABLED_SCHEMA,
+        SUBJECT_VM_POLICY_DECISION_ELIGIBILITY_SCHEMA,
+    }:
+        raise ValueError("subject_vm policy-decision eligibility schema is unsupported")
 
 
 def _validate_association(
@@ -2439,6 +2458,11 @@ def _validate_feedback_plasticity(cfg: SubjectVMFeedbackPlasticityConfig) -> Non
         value = float(getattr(cfg, name))
         if not 0.0 < value <= 64.0:
             raise ValueError(f"subject_vm feedback plasticity {name} must be in (0, 64]")
+    if cfg.eligibility_source_schema not in {
+        SUBJECT_VM_FEEDBACK_PLASTICITY_ELIGIBILITY_LOCAL_SCHEMA,
+        SUBJECT_VM_FEEDBACK_PLASTICITY_ELIGIBILITY_POLICY_DECISION_SCHEMA,
+    }:
+        raise ValueError("subject_vm feedback plasticity eligibility_source_schema is unsupported")
     evolution = cfg.evolution
     if evolution.enabled:
         if evolution.schema != SUBJECT_VM_FEEDBACK_PLASTICITY_EVOLUTION_SCHEMA:
@@ -2592,6 +2616,15 @@ def validate_subject_vm_config(cfg: SubjectVMConfig) -> None:
                 raise ValueError("feedback plasticity requires feedback ingress")
             if not cfg.eligibility_enabled:
                 raise ValueError("feedback plasticity requires local eligibility")
+            if (
+                cfg.feedback_plasticity.eligibility_source_schema
+                == SUBJECT_VM_FEEDBACK_PLASTICITY_ELIGIBILITY_POLICY_DECISION_SCHEMA
+                and cfg.eligibility.policy_decision_schema
+                != SUBJECT_VM_POLICY_DECISION_ELIGIBILITY_SCHEMA
+            ):
+                raise ValueError(
+                    "policy-decision feedback plasticity requires sampled-policy eligibility"
+                )
         else:
             _validate_disabled_feedback_plasticity(cfg.feedback_plasticity)
         if cfg.interaction_event_reception.enabled:
@@ -2838,6 +2871,7 @@ def _disabled_eligibility_payload(value: Any) -> bool:
         and int(value.get("max_age_ticks", 0)) == 0
         and value.get("temporal_basis_schema", SUBJECT_VM_ELIGIBILITY_TEMPORAL_BASIS_SCALAR_SCHEMA) == SUBJECT_VM_ELIGIBILITY_TEMPORAL_BASIS_SCALAR_SCHEMA
         and float(value.get("temporal_mix_clip", 0.0)) == 0.0
+        and value.get("policy_decision_schema", SUBJECT_VM_POLICY_DECISION_ELIGIBILITY_DISABLED_SCHEMA) == SUBJECT_VM_POLICY_DECISION_ELIGIBILITY_DISABLED_SCHEMA
     )
 
 
@@ -3216,6 +3250,7 @@ def _disabled_feedback_plasticity_payload(value: Any) -> bool:
         and float(value.get("node_bias_bound", 0.0)) == 0.0
         and float(value.get("edge_forward_gate_bound", 0.0)) == 0.0
         and float(value.get("max_l1_delta_per_tick", 0.0)) == 0.0
+        and value.get("eligibility_source_schema", SUBJECT_VM_FEEDBACK_PLASTICITY_ELIGIBILITY_LOCAL_SCHEMA) == SUBJECT_VM_FEEDBACK_PLASTICITY_ELIGIBILITY_LOCAL_SCHEMA
         and evolution_disabled
         and physical_disabled
     )
@@ -3321,6 +3356,10 @@ def strip_disabled_subject_vm_section(payload: dict[str, Any]) -> dict[str, Any]
         ) == SUBJECT_VM_ELIGIBILITY_TEMPORAL_BASIS_SCALAR_SCHEMA:
             eligibility_section.pop("temporal_basis_schema", None)
             eligibility_section.pop("temporal_mix_clip", None)
+        if isinstance(eligibility_section, dict) and eligibility_section.get(
+            "policy_decision_schema", SUBJECT_VM_POLICY_DECISION_ELIGIBILITY_DISABLED_SCHEMA
+        ) == SUBJECT_VM_POLICY_DECISION_ELIGIBILITY_DISABLED_SCHEMA:
+            eligibility_section.pop("policy_decision_schema", None)
     if isinstance(section, dict) and _disabled_eligibility_payload(
         section.get("eligibility")
     ):
@@ -3399,6 +3438,12 @@ def strip_disabled_subject_vm_section(payload: dict[str, Any]) -> dict[str, Any]
         section.get("feedback_ingress")
     ):
         section.pop("feedback_ingress", None)
+    if isinstance(section, dict):
+        plasticity_section = section.get("feedback_plasticity")
+        if isinstance(plasticity_section, dict) and plasticity_section.get(
+            "eligibility_source_schema", SUBJECT_VM_FEEDBACK_PLASTICITY_ELIGIBILITY_LOCAL_SCHEMA
+        ) == SUBJECT_VM_FEEDBACK_PLASTICITY_ELIGIBILITY_LOCAL_SCHEMA:
+            plasticity_section.pop("eligibility_source_schema", None)
     if isinstance(section, dict) and _disabled_feedback_plasticity_payload(
         section.get("feedback_plasticity")
     ):
@@ -3448,6 +3493,10 @@ __all__ = [
     "SUBJECT_VM_ELIGIBILITY_SCHEMA",
     "SUBJECT_VM_ELIGIBILITY_TEMPORAL_BASIS_SCALAR_SCHEMA",
     "SUBJECT_VM_ELIGIBILITY_TEMPORAL_BASIS_DUAL_SCHEMA",
+    "SUBJECT_VM_POLICY_DECISION_ELIGIBILITY_DISABLED_SCHEMA",
+    "SUBJECT_VM_POLICY_DECISION_ELIGIBILITY_SCHEMA",
+    "SUBJECT_VM_FEEDBACK_PLASTICITY_ELIGIBILITY_LOCAL_SCHEMA",
+    "SUBJECT_VM_FEEDBACK_PLASTICITY_ELIGIBILITY_POLICY_DECISION_SCHEMA",
     "SUBJECT_VM_TOPOLOGY_EVOLUTION_DISABLED_SCHEMA",
     "SUBJECT_VM_TOPOLOGY_EVOLUTION_SCHEMA",
     "SUBJECT_VM_TOPOLOGY_PHYSICAL_COST_DISABLED_SCHEMA",

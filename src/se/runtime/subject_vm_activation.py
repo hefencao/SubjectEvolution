@@ -5,7 +5,8 @@ from typing import TYPE_CHECKING
 
 import numpy as np
 
-from ..policy import Action
+from ..backend import backend_from_array
+from ..policy import Action, PolicyDecision
 from ..subject_vm import SubjectVMRuntime, build_objective_input_ports
 
 if TYPE_CHECKING:
@@ -87,4 +88,34 @@ def subject_vm_action_potentials(
     return result.action_potentials
 
 
-__all__ = ["initialize_subject_vm_runtime", "subject_vm_action_potentials"]
+def commit_subject_vm_policy_decision_eligibility(
+    simulation: "Simulation",
+    active: np.ndarray,
+    decision: PolicyDecision,
+) -> None:
+    """Commit the already-sampled canonical Action into Subject VM eligibility."""
+    runtime = simulation.subject_vm
+    if not runtime.policy_decision_eligibility_enabled:
+        return
+    if decision.action_mask is None:
+        raise RuntimeError(
+            "sampled-policy Subject VM eligibility requires the ordinary Action mask"
+        )
+    logits = backend_from_array(decision.logits).to_numpy(decision.logits)
+    action = backend_from_array(decision.action).to_numpy(decision.action)
+    action_mask = backend_from_array(decision.action_mask).to_numpy(decision.action_mask)
+    runtime.commit_policy_decision_eligibility(
+        rows=np.asarray(active, dtype=np.int32),
+        sampled_actions=np.asarray(action, dtype=np.int16),
+        logits=np.asarray(logits, dtype=np.float32),
+        action_mask=np.asarray(action_mask, dtype=bool),
+        temperature=float(simulation.cfg.policy.temperature),
+        tick=int(simulation.tick),
+    )
+
+
+__all__ = [
+    "commit_subject_vm_policy_decision_eligibility",
+    "initialize_subject_vm_runtime",
+    "subject_vm_action_potentials",
+]

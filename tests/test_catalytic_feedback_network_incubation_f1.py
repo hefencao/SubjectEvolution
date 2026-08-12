@@ -270,8 +270,27 @@ def test_f1_short_development_has_ordinary_access_and_real_feedback_updates(tmp_
         assert cause["exact_response_conditioning_fraction"] is not None
         assert 0.0 <= float(cause["exact_response_conditioning_fraction"]) <= 1.0
 
+    decision_eligibility = row["sampled_policy_causal_eligibility_audit"]
+    assert decision_eligibility["schema"] == "observer-sampled-policy-causal-eligibility-v1"
+    assert decision_eligibility["commit_batches"] == row["world_ticks"]
+    assert decision_eligibility["rows"] > 0
+    assert decision_eligibility["eligible_output_nodes"] > 0
+    assert decision_eligibility["marked_output_nodes"] > 0
+    assert 0.0 < float(decision_eligibility["marked_fraction_of_eligible_output_nodes"]) <= 1.0
+    assert decision_eligibility["commit_after_categorical_sample"] is True
+    assert decision_eligibility["sampled_action_fact_consumer"] is True
+    assert decision_eligibility["current_policy_reentry_consumer"] is False
+    assert decision_eligibility["world_outcome_consumer"] is False
+    assert decision_eligibility["feedback_consumer"] is False
+    assert decision_eligibility["phase_or_event_identity"] is False
+    assert decision_eligibility["reward_or_value_semantics"] is False
+    assert row["study_helper"]["sampled_policy_decision_eligibility_enabled"] is True
+    assert row["study_helper"]["feedback_plasticity_eligibility_source_schema"] == "sampled-policy-decision-v1"
+    assert row["feedback_plasticity_accounting"]["updated_edges"] == 0
+
     temporal = row["temporal_eligibility_mixing_audit"]
-    assert temporal["schema"] == "observer-temporal-eligibility-mixing-v3"
+    assert temporal["schema"] == "observer-temporal-eligibility-mixing-v4"
+    assert temporal["eligibility_source_schema"] == "sampled-policy-decision-v1"
     assert temporal["paired_responder_phase_observations"] > 0
     assert temporal["response_mark_carriers"] > 0
     assert temporal["contest_mark_carriers"] > 0
@@ -325,7 +344,7 @@ def test_f1_short_development_has_ordinary_access_and_real_feedback_updates(tmp_
 
 def test_f1_temporal_eligibility_mixing_finalizer_is_observer_only() -> None:
     audit = {
-        "schema": "observer-temporal-eligibility-mixing-v3",
+        "schema": "observer-temporal-eligibility-mixing-v4",
         "paired_responder_phase_observations": 2,
         "response_mark_carriers": 4,
         "contest_mark_carriers": 3,

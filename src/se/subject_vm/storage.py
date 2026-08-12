@@ -9,6 +9,7 @@ import numpy as np
 from .config import (
     SUBJECT_VM_STAGE2_SCHEMA,
     SUBJECT_VM_ELIGIBILITY_TEMPORAL_BASIS_DUAL_SCHEMA,
+    SUBJECT_VM_POLICY_DECISION_ELIGIBILITY_DISABLED_SCHEMA,
     SUBJECT_VM_FEEDBACK_ACTION_WIDTH,
     subject_vm_feedback_event_width,
     SUBJECT_VM_MODULATION_FACT_WIDTH,
@@ -33,7 +34,8 @@ STORAGE_SCHEMA_V6 = "se-subject-vm-storage-v6"
 STORAGE_SCHEMA_V7 = "se-subject-vm-storage-v7"
 STORAGE_SCHEMA_V8 = "se-subject-vm-storage-v8"
 STORAGE_SCHEMA_V9 = "se-subject-vm-storage-v9"
-STORAGE_SCHEMA = "se-subject-vm-storage-v10"
+STORAGE_SCHEMA_V10 = "se-subject-vm-storage-v10"
+STORAGE_SCHEMA = "se-subject-vm-storage-v11"
 ACTIVATION_PHASE_MASK = np.uint8(1)
 LOCAL_ELIGIBILITY_FLAG = np.uint8(1)
 SUPPORTED_PLASTICITY_FLAGS = np.uint8(LOCAL_ELIGIBILITY_FLAG)
@@ -113,6 +115,11 @@ class SubjectVMStorage:
         self.node_eligibility_fast_value = np.zeros((e, n), dtype=np.float32)
         self.node_eligibility_temporal_mix = np.zeros((e, n), dtype=np.float32)
         self.node_eligibility_age = np.zeros((e, n), dtype=np.uint16)
+        # Dynamic sampled-policy causal eligibility.  This is committed only
+        # after the ordinary categorical Action sample and is never inherited.
+        self.node_policy_eligibility_value = np.zeros((e, n), dtype=np.float32)
+        self.node_policy_eligibility_fast_value = np.zeros((e, n), dtype=np.float32)
+        self.node_policy_eligibility_age = np.zeros((e, n), dtype=np.uint16)
         self.node_plasticity_flags = np.zeros((e, n), dtype=np.uint8)
 
         self.edge_id = np.zeros((e, m), dtype=np.uint32)
@@ -232,6 +239,9 @@ class SubjectVMStorage:
         self.node_eligibility_fast_value[rows] = 0.0
         self.node_eligibility_temporal_mix[rows] = 0.0
         self.node_eligibility_age[rows] = 0
+        self.node_policy_eligibility_value[rows] = 0.0
+        self.node_policy_eligibility_fast_value[rows] = 0.0
+        self.node_policy_eligibility_age[rows] = 0
         self.node_plasticity_flags[rows] = 0
         self.eligibility_last_tick[rows] = -1
         if self.edge_capacity:
@@ -435,6 +445,9 @@ class SubjectVMStorage:
             "edge_learned_forward_gate_delta",
             "node_eligibility_fast_value",
             "node_eligibility_temporal_mix",
+            "node_policy_eligibility_value",
+            "node_policy_eligibility_fast_value",
+            "node_policy_eligibility_age",
             "eligibility_fast_value",
             "edge_eligibility_temporal_mix",
         ) + names[insertion:]
@@ -461,7 +474,7 @@ class SubjectVMStorage:
     ) -> "SubjectVMStorage":
         schema = payload.get("schema")
         if schema not in {
-            STORAGE_SCHEMA, STORAGE_SCHEMA_V9, STORAGE_SCHEMA_V8, STORAGE_SCHEMA_V7, STORAGE_SCHEMA_V6, STORAGE_SCHEMA_V5, STORAGE_SCHEMA_V4, STORAGE_SCHEMA_V3, STORAGE_SCHEMA_V2, STORAGE_SCHEMA_V1
+            STORAGE_SCHEMA, STORAGE_SCHEMA_V10, STORAGE_SCHEMA_V9, STORAGE_SCHEMA_V8, STORAGE_SCHEMA_V7, STORAGE_SCHEMA_V6, STORAGE_SCHEMA_V5, STORAGE_SCHEMA_V4, STORAGE_SCHEMA_V3, STORAGE_SCHEMA_V2, STORAGE_SCHEMA_V1
         }:
             raise ValueError("unsupported subject_vm storage snapshot schema")
         if schema == STORAGE_SCHEMA_V1 and cfg.activation_enabled:
@@ -512,6 +525,13 @@ class SubjectVMStorage:
             names = tuple(name for name in result.snapshot_array_names() if name not in {
                 "node_eligibility_fast_value", "node_eligibility_temporal_mix",
                 "eligibility_fast_value", "edge_eligibility_temporal_mix",
+                "node_policy_eligibility_value", "node_policy_eligibility_fast_value",
+                "node_policy_eligibility_age",
+            })
+        elif schema == STORAGE_SCHEMA_V10:
+            names = tuple(name for name in result.snapshot_array_names() if name not in {
+                "node_policy_eligibility_value", "node_policy_eligibility_fast_value",
+                "node_policy_eligibility_age",
             })
         else:
             names = result.snapshot_array_names()
@@ -786,6 +806,8 @@ class SubjectVMStorage:
             "node_eligibility_value",
             "node_eligibility_fast_value",
             "node_eligibility_temporal_mix",
+            "node_policy_eligibility_value",
+            "node_policy_eligibility_fast_value",
             "edge_eligibility_gate",
             "eligibility_value",
             "eligibility_fast_value",
@@ -797,6 +819,8 @@ class SubjectVMStorage:
             np.abs(self.eligibility_value) > cfg.clip
         ) or np.any(np.abs(self.node_eligibility_fast_value) > cfg.clip) or np.any(
             np.abs(self.eligibility_fast_value) > cfg.clip
+        ) or np.any(np.abs(self.node_policy_eligibility_value) > cfg.clip) or np.any(
+            np.abs(self.node_policy_eligibility_fast_value) > cfg.clip
         ):
             raise ValueError("subject_vm local eligibility exceeds configured clip")
         if cfg.temporal_basis_schema == SUBJECT_VM_ELIGIBILITY_TEMPORAL_BASIS_DUAL_SCHEMA:
@@ -806,32 +830,58 @@ class SubjectVMStorage:
                 raise ValueError("subject_vm eligibility temporal mix exceeds configured clip")
         elif np.any(self.node_eligibility_fast_value) or np.any(self.eligibility_fast_value) or np.any(
             self.node_eligibility_temporal_mix
-        ) or np.any(self.edge_eligibility_temporal_mix):
+        ) or np.any(self.edge_eligibility_temporal_mix) or np.any(
+            self.node_policy_eligibility_fast_value
+        ):
             raise ValueError("scalar subject_vm eligibility cannot carry temporal basis state")
+        if (
+            cfg.policy_decision_schema == SUBJECT_VM_POLICY_DECISION_ELIGIBILITY_DISABLED_SCHEMA
+            and (
+                np.any(self.node_policy_eligibility_value)
+                or np.any(self.node_policy_eligibility_fast_value)
+                or np.any(self.node_policy_eligibility_age)
+            )
+        ):
+            raise ValueError(
+                "disabled policy-decision eligibility cannot carry dynamic state"
+            )
         if np.any(self.node_eligibility_age > cfg.max_age_ticks) or np.any(
             self.eligibility_age > cfg.max_age_ticks
-        ):
+        ) or np.any(self.node_policy_eligibility_age > cfg.max_age_ticks):
             raise ValueError("subject_vm local eligibility age exceeds configured horizon")
         if np.any(self.node_plasticity_flags & ~SUPPORTED_PLASTICITY_FLAGS) or np.any(
             self.plasticity_flags & ~SUPPORTED_PLASTICITY_FLAGS
         ):
             raise ValueError("subject_vm local eligibility has unsupported flags")
         node_active = (self.node_eligibility_value != 0.0) | (self.node_eligibility_fast_value != 0.0)
+        policy_node_active = (self.node_policy_eligibility_value != 0.0) | (
+            self.node_policy_eligibility_fast_value != 0.0
+        )
         edge_active = (self.eligibility_value != 0.0) | (self.eligibility_fast_value != 0.0)
         if np.any(node_active & ~self.node_expressed) or np.any(
             node_active
             & ((self.node_plasticity_flags & LOCAL_ELIGIBILITY_FLAG) == 0)
         ):
             raise ValueError("node eligibility requires an expressed flagged node")
+        if np.any(policy_node_active & ~self.node_expressed) or np.any(
+            policy_node_active
+            & ((self.node_plasticity_flags & LOCAL_ELIGIBILITY_FLAG) == 0)
+        ):
+            raise ValueError("policy-decision eligibility requires an expressed flagged node")
+        if np.any(policy_node_active & (self.node_output_port < 0)):
+            raise ValueError("policy-decision eligibility requires an Action-output node")
         if np.any(edge_active & ~self.edge_expressed) or np.any(
             edge_active & ((self.plasticity_flags & LOCAL_ELIGIBILITY_FLAG) == 0)
         ):
             raise ValueError("edge eligibility requires an expressed flagged edge")
         zero_nodes = (self.node_eligibility_value == 0.0) & (self.node_eligibility_fast_value == 0.0)
+        zero_policy_nodes = (self.node_policy_eligibility_value == 0.0) & (
+            self.node_policy_eligibility_fast_value == 0.0
+        )
         zero_edges = (self.eligibility_value == 0.0) & (self.eligibility_fast_value == 0.0)
         if np.any(self.node_eligibility_age[zero_nodes] != 0) or np.any(
             self.eligibility_age[zero_edges] != 0
-        ):
+        ) or np.any(self.node_policy_eligibility_age[zero_policy_nodes] != 0):
             raise ValueError("zero local eligibility must have zero age")
         occupied_ticks = self.eligibility_last_tick[self.occupied]
         empty_ticks = self.eligibility_last_tick[~self.occupied]
@@ -874,6 +924,9 @@ class SubjectVMStorage:
         elif (
             np.any(self.node_eligibility_value)
             or np.any(self.node_eligibility_age)
+            or np.any(self.node_policy_eligibility_value)
+            or np.any(self.node_policy_eligibility_fast_value)
+            or np.any(self.node_policy_eligibility_age)
             or np.any(self.node_eligibility_gate)
             or np.any(self.node_plasticity_flags)
             or np.any(self.eligibility_value)

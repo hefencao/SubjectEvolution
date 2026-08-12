@@ -47,9 +47,11 @@ from ..runtime.sim import Simulation
 from ..subject_vm import (
     SUBJECT_VM_ELIGIBILITY_SCHEMA,
     SUBJECT_VM_ELIGIBILITY_TEMPORAL_BASIS_DUAL_SCHEMA,
+    SUBJECT_VM_POLICY_DECISION_ELIGIBILITY_SCHEMA,
     SUBJECT_VM_FEEDBACK_PLASTICITY_EVOLUTION_SCHEMA,
     SUBJECT_VM_FEEDBACK_PLASTICITY_PHYSICAL_COST_SCHEMA,
     SUBJECT_VM_FEEDBACK_PLASTICITY_SCHEMA,
+    SUBJECT_VM_FEEDBACK_PLASTICITY_ELIGIBILITY_POLICY_DECISION_SCHEMA,
     SUBJECT_VM_INTERACTION_EVENT_RECEPTION_SCHEMA,
     SUBJECT_VM_INTERACTION_EVENT_ROUTING_PERMUTATION_INVARIANT_SUM_SCHEMA,
     SUBJECT_VM_OBJECTIVE_EVENT_SCHEMA,
@@ -86,7 +88,7 @@ from .subject_vm_topology_evolution_sg06a_source_health import SAFE_ENERGY_PER_C
 from .subject_vm_short_paired_study import _write_json
 
 STAGE = "FB-F1"
-DEVELOPMENT_SCHEMA = "se-catalytic-feedback-network-incubation-f1-development-v12"
+DEVELOPMENT_SCHEMA = "se-catalytic-feedback-network-incubation-f1-development-v13"
 STANDING_VARIATION_SCHEMA = "selector-free-feedback-learning-standing-variation-v1"
 ARMS = ("intact-lifetime-plasticity", "plasticity-write-cut")
 DEVELOPMENT_SEEDS = (5201, 5202, 5203, 5204)
@@ -245,6 +247,9 @@ def _plasticity_config(
         node_bias_bound=p.node_bias_bound,
         edge_forward_gate_bound=p.edge_gate_bound,
         max_l1_delta_per_tick=p.max_l1_delta_per_tick,
+        eligibility_source_schema=(
+            SUBJECT_VM_FEEDBACK_PLASTICITY_ELIGIBILITY_POLICY_DECISION_SCHEMA
+        ),
         evolution=(
             SubjectVMFeedbackPlasticityEvolutionConfig(
                 schema=SUBJECT_VM_FEEDBACK_PLASTICITY_EVOLUTION_SCHEMA,
@@ -350,6 +355,7 @@ def _subject_vm_config(
             max_age_ticks=p.eligibility_max_age_ticks,
             temporal_basis_schema=SUBJECT_VM_ELIGIBILITY_TEMPORAL_BASIS_DUAL_SCHEMA,
             temporal_mix_clip=p.gate_max,
+            policy_decision_schema=SUBJECT_VM_POLICY_DECISION_ELIGIBILITY_SCHEMA,
         ),
         feedback_ingress=replace(
             base.feedback_ingress,
@@ -895,7 +901,8 @@ def _finalize_response_cause_persistence_audit(audit: dict[str, Any]) -> dict[st
 
 def _new_temporal_eligibility_mixing_audit() -> dict[str, Any]:
     return {
-        "schema": "observer-temporal-eligibility-mixing-v3",
+        "schema": "observer-temporal-eligibility-mixing-v4",
+        "eligibility_source_schema": SUBJECT_VM_FEEDBACK_PLASTICITY_ELIGIBILITY_POLICY_DECISION_SCHEMA,
         "paired_responder_phase_observations": 0,
         "response_mark_carriers": 0,
         "contest_mark_carriers": 0,
@@ -945,21 +952,57 @@ def _eligibility_snapshot_by_entity(
     if storage is None or not storage.cfg.eligibility_enabled:
         return {}
     result: dict[int, dict[str, Any]] = {}
+    decision_source = (
+        storage.cfg.feedback_plasticity.enabled
+        and storage.cfg.feedback_plasticity.eligibility_source_schema
+        == SUBJECT_VM_FEEDBACK_PLASTICITY_ELIGIBILITY_POLICY_DECISION_SCHEMA
+    )
     for entity_id in entity_ids:
         row = _row_for_id(sim, int(entity_id))
         if row is None:
             continue
+        node_values = (
+            storage.node_policy_eligibility_value[row]
+            if decision_source
+            else storage.node_eligibility_value[row]
+        )
+        node_fast_values = (
+            storage.node_policy_eligibility_fast_value[row]
+            if decision_source
+            else storage.node_eligibility_fast_value[row]
+        )
+        node_ages = (
+            storage.node_policy_eligibility_age[row]
+            if decision_source
+            else storage.node_eligibility_age[row]
+        )
+        edge_values = (
+            np.zeros(storage.edge_capacity, dtype=np.float32)
+            if decision_source
+            else storage.eligibility_value[row]
+        )
+        edge_fast_values = (
+            np.zeros(storage.edge_capacity, dtype=np.float32)
+            if decision_source
+            else storage.eligibility_fast_value[row]
+        )
+        edge_ages = (
+            np.zeros(storage.edge_capacity, dtype=np.uint16)
+            if decision_source
+            else storage.eligibility_age[row]
+        )
         result[int(entity_id)] = {
             "tick": int(sim.tick),
             "last_tick": int(storage.eligibility_last_tick[row]),
-            "node_values": storage.node_eligibility_value[row].astype(np.float64).copy(),
-            "node_fast_values": storage.node_eligibility_fast_value[row].astype(np.float64).copy(),
+            "eligibility_source_schema": storage.cfg.feedback_plasticity.eligibility_source_schema,
+            "node_values": np.asarray(node_values, dtype=np.float64).copy(),
+            "node_fast_values": np.asarray(node_fast_values, dtype=np.float64).copy(),
             "node_temporal_mix": storage.node_eligibility_temporal_mix[row].astype(np.float64).copy(),
-            "node_ages": storage.node_eligibility_age[row].astype(np.int64).copy(),
-            "edge_values": storage.eligibility_value[row].astype(np.float64).copy(),
-            "edge_fast_values": storage.eligibility_fast_value[row].astype(np.float64).copy(),
+            "node_ages": np.asarray(node_ages, dtype=np.int64).copy(),
+            "edge_values": np.asarray(edge_values, dtype=np.float64).copy(),
+            "edge_fast_values": np.asarray(edge_fast_values, dtype=np.float64).copy(),
             "edge_temporal_mix": storage.edge_eligibility_temporal_mix[row].astype(np.float64).copy(),
-            "edge_ages": storage.eligibility_age[row].astype(np.int64).copy(),
+            "edge_ages": np.asarray(edge_ages, dtype=np.int64).copy(),
         }
     return result
 
@@ -1931,6 +1974,56 @@ def _finalize_feedback_modulation_audit(audit: dict[str, Any]) -> dict[str, Any]
     return result
 
 
+def _new_policy_decision_eligibility_audit() -> dict[str, Any]:
+    return {
+        "schema": "observer-sampled-policy-causal-eligibility-v1",
+        "commit_batches": 0,
+        "rows": 0,
+        "eligible_output_nodes": 0,
+        "marked_output_nodes": 0,
+        "score_abs_sum": 0.0,
+        "mark_abs_sum": 0.0,
+    }
+
+
+def _observe_policy_decision_eligibility(audit: dict[str, Any], sim: Simulation) -> None:
+    batch = sim.subject_vm.last_policy_decision_eligibility_batch
+    if batch is None:
+        return
+    audit["commit_batches"] = int(audit["commit_batches"]) + 1
+    audit["rows"] = int(audit["rows"]) + int(batch.rows.size)
+    audit["eligible_output_nodes"] = int(audit["eligible_output_nodes"]) + int(
+        np.sum(batch.eligible_output_nodes, dtype=np.int64)
+    )
+    audit["marked_output_nodes"] = int(audit["marked_output_nodes"]) + int(
+        np.sum(batch.marked_output_nodes, dtype=np.int64)
+    )
+    audit["score_abs_sum"] = float(audit["score_abs_sum"]) + float(
+        np.sum(batch.score_abs_sum, dtype=np.float64)
+    )
+    audit["mark_abs_sum"] = float(audit["mark_abs_sum"]) + float(
+        np.sum(batch.mark_abs_sum, dtype=np.float64)
+    )
+
+
+def _finalize_policy_decision_eligibility_audit(audit: dict[str, Any]) -> dict[str, Any]:
+    result = dict(audit)
+    eligible = int(result["eligible_output_nodes"])
+    result["marked_fraction_of_eligible_output_nodes"] = (
+        float(result["marked_output_nodes"] / eligible) if eligible else None
+    )
+    result.update({
+        "commit_after_categorical_sample": True,
+        "sampled_action_fact_consumer": True,
+        "current_policy_reentry_consumer": False,
+        "world_outcome_consumer": False,
+        "feedback_consumer": False,
+        "phase_or_event_identity": False,
+        "reward_or_value_semantics": False,
+    })
+    return result
+
+
 def _refill_once(sim: Simulation, p: Parameters) -> None:
     sim.environment.object_store.material_state[:, :] = np.float32(
         p.material_per_channel_per_object
@@ -2424,6 +2517,7 @@ def _run_arm(*, seed: int, arm: str, output_root: Path, p: Parameters) -> dict[s
     acquired_parameter_mediation_raw = _new_acquired_parameter_mediation_audit()
     phase_physical_delta_raw = _new_phase_physical_delta_audit()
     temporal_eligibility_mixing_raw = _new_temporal_eligibility_mixing_audit()
+    policy_decision_eligibility_raw = _new_policy_decision_eligibility_audit()
     response_cause_persistence_raw = _new_response_cause_persistence_audit()
 
     for cycle in range(p.cycles):
@@ -2465,6 +2559,7 @@ def _run_arm(*, seed: int, arm: str, output_root: Path, p: Parameters) -> dict[s
         pre_response_eligibility = _eligibility_snapshot_by_entity(sim, responders)
         phase_before = _physical_audit_snapshot(sim)
         sim.step()
+        _observe_policy_decision_eligibility(policy_decision_eligibility_raw, sim)
         post_response_eligibility = _eligibility_snapshot_by_entity(sim, responders)
         _record_phase_physical_delta(
             phase_physical_delta_raw, phase="response", before=phase_before,
@@ -2581,6 +2676,7 @@ def _run_arm(*, seed: int, arm: str, output_root: Path, p: Parameters) -> dict[s
         sim.environment.sync_object_custody(sim.entities)
         phase_before = _physical_audit_snapshot(sim)
         sim.step()
+        _observe_policy_decision_eligibility(policy_decision_eligibility_raw, sim)
         post_contest_eligibility = _eligibility_snapshot_by_entity(sim, responders)
         _record_response_cause_persistence(
             response_cause_persistence_raw,
@@ -2714,6 +2810,7 @@ def _run_arm(*, seed: int, arm: str, output_root: Path, p: Parameters) -> dict[s
         _, modulation_contribution_trace = _step_with_activation_capture(
             sim, modulation_capture_rows
         )
+        _observe_policy_decision_eligibility(policy_decision_eligibility_raw, sim)
         _record_phase_physical_delta(
             phase_physical_delta_raw, phase="access", before=phase_before,
             after=_physical_audit_snapshot(sim),
@@ -2886,6 +2983,9 @@ def _run_arm(*, seed: int, arm: str, output_root: Path, p: Parameters) -> dict[s
         "temporal_eligibility_mixing_audit": _finalize_temporal_eligibility_mixing_audit(
             temporal_eligibility_mixing_raw
         ),
+        "sampled_policy_causal_eligibility_audit": _finalize_policy_decision_eligibility_audit(
+            policy_decision_eligibility_raw
+        ),
         "response_cause_persistence_audit": _finalize_response_cause_persistence_audit(
             response_cause_persistence_raw
         ),
@@ -2967,6 +3067,18 @@ def _run_arm(*, seed: int, arm: str, output_root: Path, p: Parameters) -> dict[s
             "staging_geometry_contact_clear": bool(staging_geometry_audit["contact_clear"]),
             "temporal_eligibility_mixing_audit_subject_visible": False,
             "temporal_eligibility_mixing_audit_changes_eligibility_state": False,
+            "sampled_policy_decision_eligibility_enabled": bool(
+                sim.subject_vm.policy_decision_eligibility_enabled
+            ),
+            "feedback_plasticity_eligibility_source_schema": (
+                sim.cfg.subject_vm.feedback_plasticity.eligibility_source_schema
+            ),
+            "sampled_policy_causal_eligibility_sampled_action_fact_consumer": True,
+            "sampled_policy_causal_eligibility_current_policy_reentry_consumer": False,
+            "sampled_policy_causal_eligibility_world_outcome_consumer": False,
+            "sampled_policy_causal_eligibility_feedback_consumer": False,
+            "sampled_policy_causal_eligibility_phase_or_event_identity": False,
+            "sampled_policy_causal_eligibility_reward_or_value_semantics": False,
             "response_cause_persistence_audit_subject_visible": False,
             "response_cause_persistence_audit_policy_consumer": False,
             "phase_physical_delta_audit_policy_consumer": False,

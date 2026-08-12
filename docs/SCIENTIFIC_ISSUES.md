@@ -95,3 +95,9 @@ T26 证明固定 policy function 对 inherited strategy replacement 敏感，T27
 T29 进一步配对 plain/traced baseline，直接读取 exact uniform draw、masked logits 与 CDF，并用 one-changing-logit softmax boundary 闭式求解 source-specific gene-bound 内的首次 action crossing。T28 五点 crossing 在 6/6 source 中被精确重建；donor direction 可跨 5/6，orthogonal 可跨 2/6，但 donor 的最小 crossing L2 只在 3/6 source 中优于 orthogonal，未达到冻结的 4/6 方向特异门。`13901/13903` 的 orthogonal boundary 更近，`13802` 只有一次 eligible exposure 且两方向都不可达。
 
 因此当前 donor-direction dose-escalation route 关闭。任何后续 target、direction 或 pulse 必须提出独立的预注册科学依据，不能从 T28/T29 结果反馈设计；也不得继续机械增加剂量、整 genotype 替换、reward/value 或自然选择表述。
+
+## F1-v12/v13：时间自由度之后的 sampled-policy causal owner
+
+上传的 F1-v12 scale8×1024、8-source long-run 保持 v11 routing 合同，但 aggregate paired Action divergence 仅从 v11 的 `2706/160354=1.6887%` 变为 `2725/160444=1.6984%`，仍低于 clean-v7 的 `3072/167917=1.8295%`；5202、5204～5208 的 divergence count 与 v11 完全相同，生态 alive/birth/resource 方向继续跨 source 正负混合。dual temporal basis 在长程仍存在且 response/contest/older contribution 继续 source-dependent，因此正式停止第三时间尺度、decay/mix/seed/horizon/density rescue。
+
+源码 ownership 复审确认更强缺口：local eligibility 在 Subject-VM activation 内、categorical Action sampling 前提交。它能记录 node/edge activity 与时间，但无法知道哪一个随机 sampled Action 真正跨过 policy→world 因果边界。F1-v13 因而只新增 sampled-policy decision owner：普通 categorical sample 后，用真实 sampled Action 的 categorical score residual 与 Action-output node 局部贡献写独立 decision eligibility；不读 outcome、feedback、phase/event identity、reward/value，也不回流当前 Action。后续 ordinary feedback graph modulation 才消费 prior decision trace。64-founder×64 三 source 与 512-founder×8 双 source bounded 机制门已确认大量 post-sample marks、decision-source temporal readout、node-only update、routing exact/mismatch=0；这只资格化 owner seam，1024-cycle mediation/选择仍待检验。若 v13 长程仍不能形成跨 source 更稳定 mediation/生态方向，下一步应优先重审 F1 selection identifiability/world consequence distribution，而不是继续增加 credit 参数。
