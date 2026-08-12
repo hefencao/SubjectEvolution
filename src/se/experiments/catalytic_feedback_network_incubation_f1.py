@@ -82,7 +82,7 @@ from .subject_vm_topology_evolution_sg06a_source_health import SAFE_ENERGY_PER_C
 from .subject_vm_short_paired_study import _write_json
 
 STAGE = "FB-F1"
-DEVELOPMENT_SCHEMA = "se-catalytic-feedback-network-incubation-f1-development-v7"
+DEVELOPMENT_SCHEMA = "se-catalytic-feedback-network-incubation-f1-development-v8"
 STANDING_VARIATION_SCHEMA = "selector-free-feedback-learning-standing-variation-v1"
 ARMS = ("intact-lifetime-plasticity", "plasticity-write-cut")
 DEVELOPMENT_SEEDS = (5201, 5202, 5203, 5204)
@@ -888,7 +888,7 @@ def _finalize_response_cause_persistence_audit(audit: dict[str, Any]) -> dict[st
 
 def _new_temporal_eligibility_mixing_audit() -> dict[str, Any]:
     return {
-        "schema": "observer-temporal-eligibility-mixing-v1",
+        "schema": "observer-temporal-eligibility-mixing-v2",
         "paired_responder_phase_observations": 0,
         "response_mark_carriers": 0,
         "contest_mark_carriers": 0,
@@ -902,6 +902,26 @@ def _new_temporal_eligibility_mixing_audit() -> dict[str, Any]:
         "counterfactual_access_contest_mark_abs_sum": 0.0,
         "response_phase_clip_boundary_carriers": 0,
         "contest_phase_clip_boundary_carriers": 0,
+        # Access-tick raw plasticity decomposition for rows that actually receive
+        # delayed low-semantic interaction feedback.  These counters are purely
+        # observer-side and never modify eligibility, modulation or learned deltas.
+        "access_interaction_reception_rows": 0,
+        "access_feedback_routed_reception_rows": 0,
+        "access_nonzero_modulation_reception_rows": 0,
+        "raw_response_update_abs_sum": 0.0,
+        "raw_contest_update_abs_sum": 0.0,
+        "raw_older_update_abs_sum": 0.0,
+        "raw_actual_update_abs_sum": 0.0,
+        "raw_output_response_update_abs_sum": 0.0,
+        "raw_output_contest_update_abs_sum": 0.0,
+        "raw_output_older_update_abs_sum": 0.0,
+        "raw_output_actual_update_abs_sum": 0.0,
+        "response_active_targets": 0,
+        "response_contest_coactive_targets": 0,
+        "response_actual_sign_disagreement_targets": 0,
+        "response_contest_opposite_sign_targets": 0,
+        "per_target_clip_candidate_targets": 0,
+        "global_l1_envelope_candidate_rows": 0,
         "subject_visible": False,
         "policy_consumer": False,
         "subject_graph_consumer": False,
@@ -964,15 +984,16 @@ def _record_temporal_eligibility_mixing(
     pre_response: dict[int, dict[str, Any]],
     post_response: dict[int, dict[str, Any]],
     post_contest: dict[int, dict[str, Any]],
-) -> None:
+) -> dict[int, dict[str, Any]]:
     storage = sim.subject_vm.storage
     if storage is None or not storage.cfg.eligibility_enabled:
-        return
+        return {}
     cfg = storage.cfg.eligibility
     decay = float(cfg.decay)
     max_age = int(cfg.max_age_ticks)
     clip = float(cfg.clip)
     entity_ids = sorted(set(pre_response) & set(post_response) & set(post_contest))
+    decomposition: dict[int, dict[str, Any]] = {}
     for entity_id in entity_ids:
         pre = pre_response[entity_id]
         response = post_response[entity_id]
@@ -987,6 +1008,15 @@ def _record_temporal_eligibility_mixing(
         )
         contest_node_mark = np.asarray(contest["node_values"], dtype=np.float64) - expected_response_node
         contest_edge_mark = np.asarray(contest["edge_values"], dtype=np.float64) - expected_response_edge
+        decomposition[int(entity_id)] = {
+            "response_tick": int(response["last_tick"]),
+            "contest_tick": int(contest["last_tick"]),
+            "post_contest": contest,
+            "response_node_mark": response_node_mark.copy(),
+            "response_edge_mark": response_edge_mark.copy(),
+            "contest_node_mark": contest_node_mark.copy(),
+            "contest_edge_mark": contest_edge_mark.copy(),
+        }
 
         response_marks = np.concatenate((response_node_mark, response_edge_mark))
         contest_marks = np.concatenate((contest_node_mark, contest_edge_mark))
@@ -1040,6 +1070,181 @@ def _record_temporal_eligibility_mixing(
         audit["contest_phase_clip_boundary_carriers"] = int(
             audit["contest_phase_clip_boundary_carriers"]
         ) + int(np.count_nonzero(np.abs(contest_values) >= clip - 1e-12))
+    return decomposition
+
+
+def _record_temporal_credit_update_decomposition(
+    audit: dict[str, Any],
+    sim: Simulation,
+    *,
+    decomposition: dict[int, dict[str, Any]],
+    access_entity_by_row: dict[int, int],
+) -> None:
+    """Decompose the real access-tick raw update without changing runtime state.
+
+    The observer is intentionally restricted to entity rows that actually receive
+    delayed interaction reception at the access activation.  It reconstructs the
+    prior eligibility seen by the real plasticity batch, then linearly separates
+    the response mark, immediately following contest mark and older residual.
+    No event identity, phase label or decomposition is exposed to SubjectVM.
+    """
+    storage = sim.subject_vm.storage
+    batch = sim.subject_vm.last_feedback_plasticity_batch
+    reception = sim.subject_vm.last_interaction_event_reception
+    if (
+        storage is None
+        or batch is None
+        or reception is None
+        or not storage.cfg.eligibility_enabled
+        or not decomposition
+    ):
+        return
+    receiver_entities = set(
+        int(value) for value in np.asarray(reception.receiver_entity_ids, dtype=np.uint64).tolist()
+    )
+    if not receiver_entities:
+        return
+    cfg = storage.cfg.eligibility
+    plasticity = storage.cfg.feedback_plasticity
+    decay = float(cfg.decay)
+    max_age = int(cfg.max_age_ticks)
+    step = float(plasticity.step_scale)
+    node_clip = float(plasticity.node_bias_delta_clip)
+    edge_clip = float(plasticity.edge_forward_gate_delta_clip)
+    max_l1 = float(plasticity.max_l1_delta_per_tick)
+
+    for batch_index, row in enumerate(np.asarray(batch.rows, dtype=np.int32).tolist()):
+        entity_id = int(access_entity_by_row.get(int(row), 0))
+        parts = decomposition.get(entity_id)
+        if parts is None or entity_id not in receiver_entities:
+            continue
+        audit["access_interaction_reception_rows"] = int(
+            audit["access_interaction_reception_rows"]
+        ) + 1
+        if not bool(batch.feedback_routed[batch_index]):
+            continue
+        audit["access_feedback_routed_reception_rows"] = int(
+            audit["access_feedback_routed_reception_rows"]
+        ) + 1
+        mod = float(batch.modulation[batch_index])
+        if mod == 0.0:
+            continue
+        audit["access_nonzero_modulation_reception_rows"] = int(
+            audit["access_nonzero_modulation_reception_rows"]
+        ) + 1
+
+        target_tick = int(batch.tick)
+        actual_node, actual_edge = _advanced_eligibility_snapshot(
+            parts["post_contest"],
+            target_tick=target_tick,
+            decay=decay,
+            max_age=max_age,
+        )
+        response_elapsed = target_tick - int(parts["response_tick"])
+        contest_elapsed = target_tick - int(parts["contest_tick"])
+        if response_elapsed < 0 or contest_elapsed < 0:
+            raise RuntimeError("F1 temporal credit audit observed a backwards access tick")
+
+        def _component(values: np.ndarray, elapsed: int) -> np.ndarray:
+            if elapsed > max_age:
+                return np.zeros_like(values, dtype=np.float64)
+            return np.asarray(values, dtype=np.float64) * (decay ** elapsed)
+
+        response_node = _component(parts["response_node_mark"], response_elapsed)
+        response_edge = _component(parts["response_edge_mark"], response_elapsed)
+        contest_node = _component(parts["contest_node_mark"], contest_elapsed)
+        contest_edge = _component(parts["contest_edge_mark"], contest_elapsed)
+        older_node = actual_node - response_node - contest_node
+        older_edge = actual_edge - response_edge - contest_edge
+
+        node_mask = (
+            storage.node_expressed[row]
+            & ((storage.node_plasticity_flags[row] & LOCAL_ELIGIBILITY_FLAG) != 0)
+            & (actual_node != 0.0)
+        )
+        edge_mask = (
+            storage.edge_expressed[row]
+            & ((storage.plasticity_flags[row] & LOCAL_ELIGIBILITY_FLAG) != 0)
+            & (actual_edge != 0.0)
+        )
+        output_mask = node_mask & (storage.node_output_port[row] >= 0)
+
+        def _raw(component: np.ndarray, mask: np.ndarray) -> np.ndarray:
+            result = np.zeros_like(component, dtype=np.float64)
+            result[mask] = component[mask] * mod * step
+            return result
+
+        r_node = _raw(response_node, node_mask)
+        c_node = _raw(contest_node, node_mask)
+        o_node = _raw(older_node, node_mask)
+        a_node = _raw(actual_node, node_mask)
+        r_edge = _raw(response_edge, edge_mask)
+        c_edge = _raw(contest_edge, edge_mask)
+        o_edge = _raw(older_edge, edge_mask)
+        a_edge = _raw(actual_edge, edge_mask)
+
+        for key, node_values, edge_values in (
+            ("response", r_node, r_edge),
+            ("contest", c_node, c_edge),
+            ("older", o_node, o_edge),
+            ("actual", a_node, a_edge),
+        ):
+            audit[f"raw_{key}_update_abs_sum"] = float(
+                audit[f"raw_{key}_update_abs_sum"]
+            ) + float(
+                np.sum(np.abs(node_values[node_mask]), dtype=np.float64)
+                + np.sum(np.abs(edge_values[edge_mask]), dtype=np.float64)
+            )
+            audit[f"raw_output_{key}_update_abs_sum"] = float(
+                audit[f"raw_output_{key}_update_abs_sum"]
+            ) + float(np.sum(np.abs(node_values[output_mask]), dtype=np.float64))
+
+        response_node_active = node_mask & (r_node != 0.0)
+        response_edge_active = edge_mask & (r_edge != 0.0)
+        response_active = int(np.count_nonzero(response_node_active)) + int(
+            np.count_nonzero(response_edge_active)
+        )
+        audit["response_active_targets"] = int(audit["response_active_targets"]) + response_active
+
+        node_coactive = response_node_active & (c_node != 0.0)
+        edge_coactive = response_edge_active & (c_edge != 0.0)
+        audit["response_contest_coactive_targets"] = int(
+            audit["response_contest_coactive_targets"]
+        ) + int(np.count_nonzero(node_coactive)) + int(np.count_nonzero(edge_coactive))
+        audit["response_contest_opposite_sign_targets"] = int(
+            audit["response_contest_opposite_sign_targets"]
+        ) + int(np.count_nonzero(node_coactive & (np.signbit(r_node) != np.signbit(c_node)))) + int(
+            np.count_nonzero(edge_coactive & (np.signbit(r_edge) != np.signbit(c_edge)))
+        )
+        audit["response_actual_sign_disagreement_targets"] = int(
+            audit["response_actual_sign_disagreement_targets"]
+        ) + int(
+            np.count_nonzero(
+                response_node_active
+                & (a_node != 0.0)
+                & (np.signbit(r_node) != np.signbit(a_node))
+            )
+        ) + int(
+            np.count_nonzero(
+                response_edge_active
+                & (a_edge != 0.0)
+                & (np.signbit(r_edge) != np.signbit(a_edge))
+            )
+        )
+
+        audit["per_target_clip_candidate_targets"] = int(
+            audit["per_target_clip_candidate_targets"]
+        ) + int(np.count_nonzero(np.abs(a_node[node_mask]) > node_clip)) + int(
+            np.count_nonzero(np.abs(a_edge[edge_mask]) > edge_clip)
+        )
+        raw_l1 = float(
+            np.sum(np.minimum(np.abs(a_node[node_mask]), node_clip), dtype=np.float64)
+            + np.sum(np.minimum(np.abs(a_edge[edge_mask]), edge_clip), dtype=np.float64)
+        )
+        if raw_l1 > max_l1:
+            audit["global_l1_envelope_candidate_rows"] = int(
+                audit["global_l1_envelope_candidate_rows"]
+            ) + 1
 
 
 def _finalize_temporal_eligibility_mixing_audit(audit: dict[str, Any]) -> dict[str, Any]:
@@ -1061,11 +1266,75 @@ def _finalize_temporal_eligibility_mixing_audit(audit: dict[str, Any]) -> dict[s
         if access_response_abs + access_contest_abs > 0.0
         else None
     )
+    raw_response = float(result["raw_response_update_abs_sum"])
+    raw_contest = float(result["raw_contest_update_abs_sum"])
+    raw_output_response = float(result["raw_output_response_update_abs_sum"])
+    raw_output_contest = float(result["raw_output_contest_update_abs_sum"])
+    response_targets = int(result["response_active_targets"])
+    result["raw_response_share_of_response_plus_contest_update_abs"] = (
+        raw_response / (raw_response + raw_contest)
+        if raw_response + raw_contest > 0.0
+        else None
+    )
+    result["raw_output_response_share_of_response_plus_contest_update_abs"] = (
+        raw_output_response / (raw_output_response + raw_output_contest)
+        if raw_output_response + raw_output_contest > 0.0
+        else None
+    )
+    result["response_actual_sign_disagreement_fraction"] = (
+        float(result["response_actual_sign_disagreement_targets"]) / response_targets
+        if response_targets
+        else None
+    )
+    result["response_contest_coactive_fraction"] = (
+        float(result["response_contest_coactive_targets"]) / response_targets
+        if response_targets
+        else None
+    )
+    coactive_targets = int(result["response_contest_coactive_targets"])
+    result["response_contest_opposite_sign_fraction_given_coactive"] = (
+        float(result["response_contest_opposite_sign_targets"]) / coactive_targets
+        if coactive_targets
+        else None
+    )
+    component_abs = raw_response + raw_contest + float(result["raw_older_update_abs_sum"])
+    output_component_abs = (
+        raw_output_response
+        + raw_output_contest
+        + float(result["raw_output_older_update_abs_sum"])
+    )
+    for name, value in (
+        ("response", raw_response),
+        ("contest", raw_contest),
+        ("older", float(result["raw_older_update_abs_sum"])),
+    ):
+        result[f"raw_{name}_share_of_all_component_update_abs"] = (
+            value / component_abs if component_abs > 0.0 else None
+        )
+    for name, value in (
+        ("response", raw_output_response),
+        ("contest", raw_output_contest),
+        ("older", float(result["raw_output_older_update_abs_sum"])),
+    ):
+        result[f"raw_output_{name}_share_of_all_component_update_abs"] = (
+            value / output_component_abs if output_component_abs > 0.0 else None
+        )
+    result["raw_actual_to_component_abs_ratio"] = (
+        float(result["raw_actual_update_abs_sum"]) / component_abs
+        if component_abs > 0.0
+        else None
+    )
+    result["raw_output_actual_to_component_abs_ratio"] = (
+        float(result["raw_output_actual_update_abs_sum"]) / output_component_abs
+        if output_component_abs > 0.0
+        else None
+    )
     result["interpretation_boundary"] = (
-        "Observer-only net-mark decomposition. Runtime still stores one scalar eligibility "
-        "per node/edge, so a contest mark on a response-marked carrier refreshes and mixes "
-        "the same carrier instead of preserving temporal identity. Counterfactual access "
-        "shares describe independent temporal components only and are not runtime state."
+        "Observer-only decomposition. Runtime still stores one scalar eligibility per node/edge, "
+        "so a contest mark on a response-marked carrier refreshes and mixes the same carrier. "
+        "The access update decomposition is restricted to rows with delivered interaction feedback "
+        "and reconstructs raw pre-clip proposals from the real modulation batch; response/contest/older "
+        "components are never runtime state and cannot select a historical event or target."
     )
     return result
 
@@ -1824,7 +2093,7 @@ def _run_arm(*, seed: int, arm: str, output_root: Path, p: Parameters) -> dict[s
             sim,
             response_provenance=response_custody_provenance,
         )
-        _record_temporal_eligibility_mixing(
+        temporal_credit_decomposition = _record_temporal_eligibility_mixing(
             temporal_eligibility_mixing_raw,
             sim,
             pre_response=pre_response_eligibility,
@@ -1931,6 +2200,15 @@ def _run_arm(*, seed: int, arm: str, output_root: Path, p: Parameters) -> dict[s
             for index in range(store.count)
         }
         access_staged_carriers = set(before_by_carrier)
+        access_storage = sim.subject_vm.storage
+        access_entity_by_row = (
+            {}
+            if access_storage is None
+            else {
+                int(row): int(access_storage.owner_entity_id[row])
+                for row in np.flatnonzero(access_storage.occupied).tolist()
+            }
+        )
         sim.environment.sync_object_custody(sim.entities)
         phase_before = _physical_audit_snapshot(sim)
         sim.step()
@@ -1960,6 +2238,12 @@ def _run_arm(*, seed: int, arm: str, output_root: Path, p: Parameters) -> dict[s
                         int(access_bucket["custody_loss_actor_was_not_staged_carrier"]) + 1
                     )
         _observe_feedback_modulation(feedback_modulation_raw, sim, phase="access")
+        _record_temporal_credit_update_decomposition(
+            temporal_eligibility_mixing_raw,
+            sim,
+            decomposition=temporal_credit_decomposition,
+            access_entity_by_row=access_entity_by_row,
+        )
         if not intact:
             write_cut_reverted_l1 += _clear_acquired_write(sim)
         phase_lineage = _lineage_health(sim)
