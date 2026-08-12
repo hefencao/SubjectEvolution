@@ -84,7 +84,7 @@ from .subject_vm_topology_evolution_sg06a_source_health import SAFE_ENERGY_PER_C
 from .subject_vm_short_paired_study import _write_json
 
 STAGE = "FB-F1"
-DEVELOPMENT_SCHEMA = "se-catalytic-feedback-network-incubation-f1-development-v9"
+DEVELOPMENT_SCHEMA = "se-catalytic-feedback-network-incubation-f1-development-v10"
 STANDING_VARIATION_SCHEMA = "selector-free-feedback-learning-standing-variation-v1"
 ARMS = ("intact-lifetime-plasticity", "plasticity-write-cut")
 DEVELOPMENT_SEEDS = (5201, 5202, 5203, 5204)
@@ -1343,13 +1343,21 @@ def _finalize_temporal_eligibility_mixing_audit(audit: dict[str, Any]) -> dict[s
 
 def _new_feedback_modulation_specificity_audit() -> dict[str, Any]:
     return {
-        "schema": "observer-interaction-conditioned-modulation-specificity-v1",
+        "schema": "observer-interaction-conditioned-modulation-specificity-v2",
         "access_shadow_steps": 0,
         "interaction_reception_rows": 0,
         "captured_activation_rows": 0,
         "full_shadow_action_exact_rows": 0,
         "full_shadow_modulation_exact_rows": 0,
         "interaction_direct_route_rows": 0,
+        "interaction_structural_route_rows": 0,
+        "interaction_exchangeable_coordinate_route_rows": 0,
+        "interaction_slot_mismatch_rows": 0,
+        "interaction_active_feedback_paths_on_reception_rows": 0,
+        "interaction_structural_path_units_on_reception_rows": 0,
+        "interaction_occupied_slots_on_reception_rows": 0,
+        "interaction_reception_rows_with_one_occupied_slot": 0,
+        "interaction_reception_rows_with_multiple_occupied_slots": 0,
         "interaction_only_route_rows": 0,
         "base_feedback_route_rows": 0,
         "interaction_changed_graph_modulation_rows": 0,
@@ -1538,11 +1546,57 @@ def _record_feedback_modulation_specificity(
                 audit["full_shadow_modulation_exact_rows"]
             ) + 1
 
+        all_feedback_nodes = np.flatnonzero(
+            pre_storage.node_expressed[row]
+            & (pre_storage.node_feedback_port[row] >= 0)
+        )
         expressed_feedback_nodes = np.flatnonzero(
             pre_storage.node_expressed[row]
             & (pre_storage.node_feedback_port[row] >= interaction_start)
             & (pre_storage.node_feedback_port[row] < interaction_stop)
         )
+        interaction_matrix = feedback.values[
+            local_index, interaction_start:interaction_stop
+        ].reshape(
+            int(pre_storage.cfg.feedback_ingress.interaction_event_slots),
+            SUBJECT_VM_INTERACTION_EVENT_CARRIER_WIDTH,
+        )
+        occupied_slots = np.any(interaction_matrix != 0.0, axis=1)
+        occupied_slot_count = int(np.count_nonzero(occupied_slots))
+        audit["interaction_active_feedback_paths_on_reception_rows"] = int(
+            audit["interaction_active_feedback_paths_on_reception_rows"]
+        ) + int(all_feedback_nodes.size)
+        audit["interaction_structural_path_units_on_reception_rows"] = int(
+            audit["interaction_structural_path_units_on_reception_rows"]
+        ) + int(expressed_feedback_nodes.size)
+        audit["interaction_occupied_slots_on_reception_rows"] = int(
+            audit["interaction_occupied_slots_on_reception_rows"]
+        ) + occupied_slot_count
+        if occupied_slot_count == 1:
+            audit["interaction_reception_rows_with_one_occupied_slot"] = int(
+                audit["interaction_reception_rows_with_one_occupied_slot"]
+            ) + 1
+        elif occupied_slot_count > 1:
+            audit["interaction_reception_rows_with_multiple_occupied_slots"] = int(
+                audit["interaction_reception_rows_with_multiple_occupied_slots"]
+            ) + 1
+        structural_route = bool(expressed_feedback_nodes.size)
+        if structural_route:
+            audit["interaction_structural_route_rows"] = int(
+                audit["interaction_structural_route_rows"]
+            ) + 1
+        exchangeable_coordinate_route = False
+        for node in expressed_feedback_nodes.tolist():
+            port = int(pre_storage.node_feedback_port[row, node])
+            relative = int(port - interaction_start)
+            carrier_coordinate = relative % SUBJECT_VM_INTERACTION_EVENT_CARRIER_WIDTH
+            if np.any(interaction_matrix[:, carrier_coordinate] != 0.0):
+                exchangeable_coordinate_route = True
+                break
+        if exchangeable_coordinate_route:
+            audit["interaction_exchangeable_coordinate_route_rows"] = int(
+                audit["interaction_exchangeable_coordinate_route_rows"]
+            ) + 1
         direct_contribution_abs = 0.0
         for node in expressed_feedback_nodes.tolist():
             port = int(pre_storage.node_feedback_port[row, node])
@@ -1560,6 +1614,10 @@ def _record_feedback_modulation_specificity(
             audit["interaction_direct_contribution_abs_sum"]
         ) + direct_contribution_abs
         direct_route = direct_contribution_abs != 0.0
+        if exchangeable_coordinate_route and not direct_route:
+            audit["interaction_slot_mismatch_rows"] = int(
+                audit["interaction_slot_mismatch_rows"]
+            ) + 1
         if not direct_route:
             continue
         audit["interaction_direct_route_rows"] = int(audit["interaction_direct_route_rows"]) + 1
@@ -1616,6 +1674,10 @@ def _finalize_feedback_modulation_specificity_audit(
     result = dict(audit)
     reception = int(result["interaction_reception_rows"])
     direct = int(result["interaction_direct_route_rows"])
+    structural = int(result["interaction_structural_route_rows"])
+    exchangeable = int(result["interaction_exchangeable_coordinate_route_rows"])
+    active_path_units = int(result["interaction_active_feedback_paths_on_reception_rows"])
+    structural_path_units = int(result["interaction_structural_path_units_on_reception_rows"])
     changed_mod = int(result["interaction_changed_graph_modulation_rows"])
     changed_action = int(result["interaction_changed_action_potential_rows"])
     full_abs = float(result["full_graph_modulation_abs_sum_on_direct_routes"])
@@ -1629,6 +1691,32 @@ def _finalize_feedback_modulation_specificity_audit(
     )
     result["interaction_direct_route_fraction_of_reception"] = (
         direct / reception if reception else None
+    )
+    result["interaction_structural_route_fraction_of_reception"] = (
+        structural / reception if reception else None
+    )
+    result["interaction_exchangeable_coordinate_route_fraction_of_reception"] = (
+        exchangeable / reception if reception else None
+    )
+    result["interaction_direct_fraction_given_structural_route"] = (
+        direct / structural if structural else None
+    )
+    result["interaction_slot_mismatch_fraction_given_structural_route"] = (
+        float(result["interaction_slot_mismatch_rows"]) / structural if structural else None
+    )
+    result["interaction_exchangeable_gain_over_direct_fraction"] = (
+        (exchangeable - direct) / reception if reception else None
+    )
+    result["interaction_structural_path_fraction_of_active_feedback_paths_on_reception_rows"] = (
+        structural_path_units / active_path_units if active_path_units else None
+    )
+    result["interaction_mean_occupied_slots_per_reception_row"] = (
+        float(result["interaction_occupied_slots_on_reception_rows"]) / reception
+        if reception else None
+    )
+    result["interaction_single_occupied_slot_fraction_of_reception"] = (
+        float(result["interaction_reception_rows_with_one_occupied_slot"]) / reception
+        if reception else None
     )
     result["interaction_only_route_fraction_of_direct"] = (
         float(result["interaction_only_route_rows"]) / direct if direct else None
@@ -1652,7 +1740,11 @@ def _finalize_feedback_modulation_specificity_audit(
         "carrier slots while preserving previous Action/Objective-Fact feedback, graph state, learned "
         "parameters, eligibility and objective inputs. Shadow outputs never enter policy, graph state, "
         "plasticity, inheritance or world settlement. This diagnoses modulation specificity; it does "
-        "not create a temporal selector, response credit slot, reward or value authority."
+        "not create a temporal selector, response credit slot, reward or value authority. "
+        "The v2 exchangeability decomposition is also observer-only: it asks whether an inherited "
+        "interaction-family path misses a currently delivered carrier only because the path names "
+        "a different positional all-event slot. Its permutation-invariant coordinate coverage is a "
+        "counterfactual diagnostic, never a runtime route or subject-visible aggregation."
     )
     return result
 

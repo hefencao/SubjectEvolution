@@ -278,7 +278,7 @@ def test_f1_short_development_has_ordinary_access_and_real_feedback_updates(tmp_
     assert temporal["response_carrier_remixed_fraction"] is not None
     assert 0.0 <= float(temporal["response_carrier_remixed_fraction"]) <= 1.0
     specificity = row["feedback_modulation_specificity_audit"]
-    assert specificity["schema"] == "observer-interaction-conditioned-modulation-specificity-v1"
+    assert specificity["schema"] == "observer-interaction-conditioned-modulation-specificity-v2"
     assert specificity["subject_visible"] is False
     assert specificity["policy_consumer"] is False
     assert specificity["subject_graph_consumer"] is False
@@ -291,6 +291,11 @@ def test_f1_short_development_has_ordinary_access_and_real_feedback_updates(tmp_
         assert specificity["full_shadow_modulation_exact_rows"] == specificity["interaction_reception_rows"]
         assert specificity["full_shadow_action_exact_fraction"] == 1.0
         assert specificity["full_shadow_modulation_exact_fraction"] == 1.0
+        assert 0 <= specificity["interaction_direct_route_rows"] <= specificity["interaction_exchangeable_coordinate_route_rows"] <= specificity["interaction_structural_route_rows"] <= specificity["interaction_reception_rows"]
+        assert specificity["interaction_slot_mismatch_rows"] == specificity["interaction_exchangeable_coordinate_route_rows"] - specificity["interaction_direct_route_rows"]
+        assert specificity["interaction_reception_rows_with_one_occupied_slot"] + specificity["interaction_reception_rows_with_multiple_occupied_slots"] == specificity["interaction_reception_rows"]
+        assert specificity["interaction_mean_occupied_slots_per_reception_row"] >= 1.0
+        assert 0.0 <= float(specificity["interaction_structural_path_fraction_of_active_feedback_paths_on_reception_rows"]) <= 1.0
     assert row["study_helper"]["feedback_modulation_specificity_audit_subject_visible"] is False
     assert row["study_helper"]["feedback_modulation_specificity_audit_policy_consumer"] is False
     assert row["study_helper"]["feedback_modulation_specificity_audit_changes_runtime_state"] is False
