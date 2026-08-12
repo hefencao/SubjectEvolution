@@ -1,0 +1,101 @@
+{
+  "schema": "se-catalytic-feedback-network-incubation-f1-within-world-selection-target-v1",
+  "stage": "FB-F1SW",
+  "protocol": "shared-world-matched-lineage-plasticity-selection-v1",
+  "parent_authority": "33d33243c5626d2211163779c9643aea02eec869",
+  "source_development_schema": "se-catalytic-feedback-network-incubation-f1-within-world-selection-v16",
+  "source_execution_sha256": "df9aeb37cb121c1ae9b50449473140f2356def8d67f2d1c297e956f6f8121518",
+  "source_f1_v14_sha256": "09d52c9a7011f42824e752cfe90a623bb3d6ff2da134fe232e28fbe98f9450e4",
+  "prerequisite_evidence": {
+    "v15_final_bundle_sha256": "1565eb43863b72f2ba372485ad2a5d8ca681750c193baffe078384f7f162518d",
+    "v15_assessment_sha256": "11f152815bbf81f0c219d451309cf33903481dbf05be1dd5a5979295523e4cd9",
+    "v15_status": "MEDIATION-REPLICATED-SELECTION-DIRECTION-NOT-QUALIFIED",
+    "v15_action_divergence_fraction": 0.028893350385459014,
+    "v14_screen_action_divergence_fraction": 0.031178675667077035,
+    "decision": "STOP-CREDIT-STRUCTURE-EXPANSION"
+  },
+  "formal_panel": {
+    "seeds": [
+      1947974183,
+      1065547219,
+      442191659,
+      1138538036,
+      1030197546,
+      493537548,
+      2058518923,
+      1470656320
+    ],
+    "seed_derivation_schema": "sha256-parent-authority-f1-v16-shared-world-selection-v1",
+    "seed_derivation_parent_authority": "33d33243c5626d2211163779c9643aea02eec869",
+    "development_seeds": [
+      1316712821,
+      1729301426,
+      1926531216
+    ],
+    "formal_development_overlap": false,
+    "cycles": 1024,
+    "population_scale": 8,
+    "founders": 512,
+    "matched_founder_pairs": 256,
+    "initial_lineages_per_cohort": 256,
+    "objects_per_cycle": 256,
+    "experience_density": 2,
+    "backend_rule": "founders>=500 => auto",
+    "max_workers_required_for_run_all": true,
+    "checkpoint_interval_cycles": 128,
+    "extension_after_results": false
+  },
+  "treatment_contract": {
+    "shared_world": true,
+    "exact_matched_founder_pairs": true,
+    "one_intact_and_one_write_cut_lineage_per_pair": true,
+    "pair_label_assignment": "result-blind-pair-hash-v1",
+    "both_cohorts_execute_feedback_plasticity": true,
+    "both_cohorts_pay_feedback_plasticity_cost": true,
+    "write_cut_only_clears_acquired_node_and_edge_deltas_after_each_world_step": true,
+    "cohort_identity_subject_visible": false,
+    "cohort_identity_policy_consumer": false,
+    "cohort_identity_subject_graph_consumer": false,
+    "cohort_identity_environment_consumer": false,
+    "cohort_identity_random_stream_consumer": false,
+    "world_physics_unchanged_from_f1_v14": true,
+    "credit_substrate_unchanged_from_f1_v14": true
+  },
+  "hard_mechanism_gate": {
+    "all_execution_hard_gate_fields_true": true,
+    "cut_clear_reverted_l1_positive": true,
+    "cut_final_acquired_l1_zero": true,
+    "both_cohorts_plasticity_cost_positive": true,
+    "both_cohorts_updated_targets_positive": true,
+    "both_cohorts_causal_edge_marks_positive": true,
+    "all_eight_actions_observed": true
+  },
+  "selection_gate": {
+    "minimum_positive_final_alive_sources": 6,
+    "minimum_positive_cumulative_birth_sources": 6,
+    "minimum_positive_birth_pair_win_sources": 6,
+    "require_positive_final_alive_median": true,
+    "require_positive_cumulative_birth_median": true,
+    "require_positive_birth_pair_win_median": true,
+    "final_alive_pair_win_direction_is_descriptive": true,
+    "resource_or_action_distribution_is_descriptive": true
+  },
+  "decision_rule": {
+    "if_qualified": "Qualify a replicated relative within-world selection advantage for the frozen F1-v14 lifetime-plasticity substrate under common ecological noise. Keep credit structure frozen. This supports the interpretation that the v15 two-world direction failure was selection-identifiability/path-dependence rather than loss of mediation, but does not by itself qualify RL or ThoughtEvent attribution.",
+    "if_not_qualified_with_mechanism_intact": "Keep STOP-CREDIT-STRUCTURE-EXPANSION. Move to a new world-consequence/context requirement substrate because the existing F1 world does not reproducibly select the acquired behavior even under shared-world matched competition. Do not retune ancestry, temporal basis, score, density, horizon, or seeds."
+  },
+  "forbidden_after_results": [
+    "drop or replace formal seeds",
+    "extend horizon",
+    "increase experience density",
+    "change pair assignment",
+    "retune temporal decay or mix",
+    "retune categorical score or temperature",
+    "increase ancestry depth",
+    "add response-specific credit slots",
+    "add historical selector",
+    "use A7/K3/reward/value",
+    "narrow eight-Action space",
+    "change F1-v14 world physics inside this protocol"
+  ]
+}

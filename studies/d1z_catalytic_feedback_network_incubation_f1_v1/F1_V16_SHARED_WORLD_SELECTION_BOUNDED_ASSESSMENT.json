@@ -1,0 +1,152 @@
+{
+  "schema": "se-f1-v16-shared-world-selection-bounded-assessment-v1",
+  "status": "SHARED-WORLD-SELECTION-IDENTIFIABILITY-BOUNDED-QUALIFIED-FORMAL-PENDING",
+  "v15_prerequisite_status": "MEDIATION-REPLICATED-SELECTION-DIRECTION-NOT-QUALIFIED",
+  "v15_decision": "STOP-CREDIT-STRUCTURE-EXPANSION",
+  "mechanism_panel": {
+    "source_file": "f1_v16_shared_world_scale1_64cycle_3seed.json",
+    "source_sha256": "63eec47b6a842daad20ff0d22295bd429b4bbc55c327b8504f55e418a2c2fb87",
+    "founders": 64,
+    "cycles": 64,
+    "experience_density": 2,
+    "records": [
+      {
+        "seed": 1316712821,
+        "requested_backend": "cpu",
+        "execution_backend": "cpu",
+        "pairs": 32,
+        "initial_intact_alive": 32,
+        "initial_write_cut_alive": 32,
+        "hard_gate_passed": true,
+        "cut_clear_reverted_l1": 0.06842460594302217,
+        "cut_final_acquired_l1": 0.0,
+        "intact_plasticity_cost_units": 4393,
+        "write_cut_plasticity_cost_units": 3661,
+        "intact_causal_edge_marks": 1889,
+        "write_cut_causal_edge_marks": 1218,
+        "selection_contrast_descriptive_only": {
+          "intact_minus_cut_final_alive": -14,
+          "intact_minus_cut_living_lineages": -9,
+          "intact_minus_cut_cumulative_births": -5,
+          "intact_minus_cut_cumulative_deaths": 9,
+          "intact_minus_cut_final_alive_pair_wins": -10,
+          "intact_minus_cut_birth_pair_wins": -5
+        }
+      },
+      {
+        "seed": 1729301426,
+        "requested_backend": "cpu",
+        "execution_backend": "cpu",
+        "pairs": 32,
+        "initial_intact_alive": 32,
+        "initial_write_cut_alive": 32,
+        "hard_gate_passed": true,
+        "cut_clear_reverted_l1": 0.051009576369371895,
+        "cut_final_acquired_l1": 0.0,
+        "intact_plasticity_cost_units": 2977,
+        "write_cut_plasticity_cost_units": 3223,
+        "intact_causal_edge_marks": 1654,
+        "write_cut_causal_edge_marks": 1072,
+        "selection_contrast_descriptive_only": {
+          "intact_minus_cut_final_alive": 4,
+          "intact_minus_cut_living_lineages": 4,
+          "intact_minus_cut_cumulative_births": -9,
+          "intact_minus_cut_cumulative_deaths": -13,
+          "intact_minus_cut_final_alive_pair_wins": 4,
+          "intact_minus_cut_birth_pair_wins": -8
+        }
+      },
+      {
+        "seed": 1926531216,
+        "requested_backend": "cpu",
+        "execution_backend": "cpu",
+        "pairs": 32,
+        "initial_intact_alive": 32,
+        "initial_write_cut_alive": 32,
+        "hard_gate_passed": true,
+        "cut_clear_reverted_l1": 0.03996252803831577,
+        "cut_final_acquired_l1": 0.0,
+        "intact_plasticity_cost_units": 4554,
+        "write_cut_plasticity_cost_units": 4620,
+        "intact_causal_edge_marks": 1407,
+        "write_cut_causal_edge_marks": 830,
+        "selection_contrast_descriptive_only": {
+          "intact_minus_cut_final_alive": 1,
+          "intact_minus_cut_living_lineages": 3,
+          "intact_minus_cut_cumulative_births": 10,
+          "intact_minus_cut_cumulative_deaths": 9,
+          "intact_minus_cut_final_alive_pair_wins": 2,
+          "intact_minus_cut_birth_pair_wins": 10
+        }
+      }
+    ]
+  },
+  "scale8_smoke": {
+    "source_file": "f1_v16_shared_world_scale8_8cycle_2seed.json",
+    "source_sha256": "f9ab40a13098779785f1b6adacd2c0eaf2a4d438f0c44a0e195e7d2a46586082",
+    "founders": 512,
+    "cycles": 8,
+    "experience_density": 2,
+    "records": [
+      {
+        "seed": 1316712821,
+        "requested_backend": "auto",
+        "execution_backend": "cpu-fallback-no-gpu",
+        "pairs": 256,
+        "initial_intact_alive": 256,
+        "initial_write_cut_alive": 256,
+        "hard_gate_passed": true,
+        "cut_clear_reverted_l1": 0.09482219957089609,
+        "cut_final_acquired_l1": 0.0,
+        "intact_plasticity_cost_units": 3739,
+        "write_cut_plasticity_cost_units": 3390,
+        "intact_causal_edge_marks": 1471,
+        "write_cut_causal_edge_marks": 1007,
+        "selection_contrast_descriptive_only": {
+          "intact_minus_cut_final_alive": 21,
+          "intact_minus_cut_living_lineages": 0,
+          "intact_minus_cut_cumulative_births": 21,
+          "intact_minus_cut_cumulative_deaths": 0,
+          "intact_minus_cut_final_alive_pair_wins": 21,
+          "intact_minus_cut_birth_pair_wins": 21
+        }
+      },
+      {
+        "seed": 1729301426,
+        "requested_backend": "auto",
+        "execution_backend": "cpu-fallback-no-gpu",
+        "pairs": 256,
+        "initial_intact_alive": 256,
+        "initial_write_cut_alive": 256,
+        "hard_gate_passed": true,
+        "cut_clear_reverted_l1": 0.07291772736418017,
+        "cut_final_acquired_l1": 0.0,
+        "intact_plasticity_cost_units": 3314,
+        "write_cut_plasticity_cost_units": 3267,
+        "intact_causal_edge_marks": 1246,
+        "write_cut_causal_edge_marks": 775,
+        "selection_contrast_descriptive_only": {
+          "intact_minus_cut_final_alive": -1,
+          "intact_minus_cut_living_lineages": 0,
+          "intact_minus_cut_cumulative_births": -1,
+          "intact_minus_cut_cumulative_deaths": 0,
+          "intact_minus_cut_final_alive_pair_wins": -1,
+          "intact_minus_cut_birth_pair_wins": -1
+        }
+      }
+    ]
+  },
+  "hard_gates": {
+    "all_scale1_sources_pass_execution_gate": true,
+    "all_scale8_sources_pass_execution_gate": true,
+    "exact_pairing_all_sources": true,
+    "cut_clear_nonzero_and_final_zero_all_sources": true,
+    "both_cohorts_pay_cost_all_sources": true,
+    "both_cohorts_causal_edges_all_sources": true,
+    "scale8_backend_requested_auto": true
+  },
+  "scientific_boundary": "Bounded runs qualify only the shared-world intervention identity and execution mechanics. Positive or negative short-run cohort selection contrasts are explicitly descriptive and may not be used to alter formal seeds, thresholds, world physics, ancestry, temporal basis, score, density, or horizon.",
+  "formal_target": "F1_V16_SHARED_WORLD_SELECTION_TARGET.json",
+  "formal_target_sha256": "a86f94cebc9945f2560d949e6a1c9f81150c160f52dc44094268ffb75cb0730b",
+  "formal_seeds_executed_during_development": 0
+}
