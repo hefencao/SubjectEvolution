@@ -7,6 +7,7 @@ import numpy as np
 
 from se.policy import Action
 from se.runtime.sim import Simulation
+from se.subject_vm import SUBJECT_VM_INTERACTION_EVENT_ROUTING_PERMUTATION_INVARIANT_SUM_SCHEMA
 from se.subject_vm.storage import LOCAL_ELIGIBILITY_FLAG
 from se.experiments.catalytic_feedback_network_incubation_f1 import (
     ARMS,
@@ -34,6 +35,7 @@ def test_f1_subject_vm_uses_all_event_slots_and_selector_free_plasticity() -> No
     p = Parameters()
     cfg = _subject_vm_config(p, plasticity_enabled=True, mutation_profile="none")
     assert cfg.feedback_ingress.interaction_event_slots == p.reception_capacity_per_subject
+    assert cfg.feedback_ingress.interaction_event_routing_schema == SUBJECT_VM_INTERACTION_EVENT_ROUTING_PERMUTATION_INVARIANT_SUM_SCHEMA
     assert cfg.interaction_event_reception.capacity_per_subject == p.reception_capacity_per_subject
     assert cfg.feedback_plasticity.enabled is True
     assert cfg.feedback_plasticity.evolution.enabled is False
@@ -278,7 +280,7 @@ def test_f1_short_development_has_ordinary_access_and_real_feedback_updates(tmp_
     assert temporal["response_carrier_remixed_fraction"] is not None
     assert 0.0 <= float(temporal["response_carrier_remixed_fraction"]) <= 1.0
     specificity = row["feedback_modulation_specificity_audit"]
-    assert specificity["schema"] == "observer-interaction-conditioned-modulation-specificity-v2"
+    assert specificity["schema"] == "observer-interaction-conditioned-modulation-specificity-v3"
     assert specificity["subject_visible"] is False
     assert specificity["policy_consumer"] is False
     assert specificity["subject_graph_consumer"] is False

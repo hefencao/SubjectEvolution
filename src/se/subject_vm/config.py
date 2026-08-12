@@ -62,6 +62,8 @@ SUBJECT_VM_FEEDBACK_INGRESS_EVOLUTION_DISABLED_SCHEMA = "disabled"
 SUBJECT_VM_FEEDBACK_INGRESS_EVOLUTION_SCHEMA = "bounded-heritable-feedback-ingress-v1"
 SUBJECT_VM_FEEDBACK_INGRESS_PHYSICAL_COST_DISABLED_SCHEMA = "disabled"
 SUBJECT_VM_FEEDBACK_INGRESS_PHYSICAL_COST_SCHEMA = "feedback-ingress-physical-energy-v1"
+SUBJECT_VM_INTERACTION_EVENT_ROUTING_POSITIONAL_SCHEMA = "positional-all-event-slots-v1"
+SUBJECT_VM_INTERACTION_EVENT_ROUTING_PERMUTATION_INVARIANT_SUM_SCHEMA = "permutation-invariant-interaction-family-sum-v1"
 SUBJECT_VM_KNOWLEDGE_RESPONSE_INGRESS_DISABLED_SCHEMA = "disabled"
 SUBJECT_VM_KNOWLEDGE_RESPONSE_INGRESS_SCHEMA = "all-held-response-copies-v1"
 SUBJECT_VM_FEEDBACK_PLASTICITY_DISABLED_SCHEMA = "disabled"
@@ -495,6 +497,7 @@ class SubjectVMFeedbackIngressConfig:
     fact_clip: float = 0.0
     max_ingress_paths: int = 0
     interaction_event_slots: int = 0
+    interaction_event_routing_schema: str = SUBJECT_VM_INTERACTION_EVENT_ROUTING_POSITIONAL_SCHEMA
     knowledge_response_schema: str = SUBJECT_VM_KNOWLEDGE_RESPONSE_INGRESS_DISABLED_SCHEMA
     knowledge_response_slots: int = 0
     knowledge_outcome_clip: float = 0.0
@@ -1371,7 +1374,7 @@ def _load_feedback_ingress_config(raw: Any) -> SubjectVMFeedbackIngressConfig:
         return SubjectVMFeedbackIngressConfig()
     if not isinstance(raw, Mapping):
         raise ValueError("subject_vm.feedback_ingress must be an object")
-    allowed = {"schema", "enabled", "fact_clip", "max_ingress_paths", "interaction_event_slots", "knowledge_response_schema", "knowledge_response_slots", "knowledge_outcome_clip", "evolution", "physical_cost"}
+    allowed = {"schema", "enabled", "fact_clip", "max_ingress_paths", "interaction_event_slots", "interaction_event_routing_schema", "knowledge_response_schema", "knowledge_response_slots", "knowledge_outcome_clip", "evolution", "physical_cost"}
     unknown = sorted(set(raw) - allowed)
     if unknown:
         raise ValueError(f"unknown subject_vm.feedback_ingress fields: {unknown}")
@@ -1381,6 +1384,7 @@ def _load_feedback_ingress_config(raw: Any) -> SubjectVMFeedbackIngressConfig:
         fact_clip=float(raw.get("fact_clip", 0.0)),
         max_ingress_paths=int(raw.get("max_ingress_paths", 0)),
         interaction_event_slots=int(raw.get("interaction_event_slots", 0)),
+        interaction_event_routing_schema=str(raw.get("interaction_event_routing_schema", SUBJECT_VM_INTERACTION_EVENT_ROUTING_POSITIONAL_SCHEMA)),
         knowledge_response_schema=str(raw.get("knowledge_response_schema", SUBJECT_VM_KNOWLEDGE_RESPONSE_INGRESS_DISABLED_SCHEMA)),
         knowledge_response_slots=int(raw.get("knowledge_response_slots", 0)),
         knowledge_outcome_clip=float(raw.get("knowledge_outcome_clip", 0.0)),
@@ -2354,6 +2358,13 @@ def _validate_feedback_ingress(cfg: SubjectVMFeedbackIngressConfig) -> None:
         raise ValueError("subject_vm feedback ingress max_ingress_paths must be in [1, 64]")
     if not 0 <= int(cfg.interaction_event_slots) <= 64:
         raise ValueError("subject_vm feedback ingress interaction_event_slots must be in [0, 64]")
+    if cfg.interaction_event_routing_schema not in {
+        SUBJECT_VM_INTERACTION_EVENT_ROUTING_POSITIONAL_SCHEMA,
+        SUBJECT_VM_INTERACTION_EVENT_ROUTING_PERMUTATION_INVARIANT_SUM_SCHEMA,
+    }:
+        raise ValueError("subject_vm feedback ingress interaction_event_routing_schema is unsupported")
+    if int(cfg.interaction_event_slots) == 0 and cfg.interaction_event_routing_schema != SUBJECT_VM_INTERACTION_EVENT_ROUTING_POSITIONAL_SCHEMA:
+        raise ValueError("interaction event routing mode requires interaction_event_slots")
     if not 0 <= int(cfg.knowledge_response_slots) <= 64:
         raise ValueError("subject_vm feedback ingress knowledge_response_slots must be in [0, 64]")
     if int(cfg.knowledge_response_slots) > 0:
@@ -3348,6 +3359,9 @@ def strip_disabled_subject_vm_section(payload: dict[str, Any]) -> dict[str, Any]
         if isinstance(feedback_section, dict):
             if int(feedback_section.get("interaction_event_slots", 0)) == 0:
                 feedback_section.pop("interaction_event_slots", None)
+                feedback_section.pop("interaction_event_routing_schema", None)
+            elif feedback_section.get("interaction_event_routing_schema", SUBJECT_VM_INTERACTION_EVENT_ROUTING_POSITIONAL_SCHEMA) == SUBJECT_VM_INTERACTION_EVENT_ROUTING_POSITIONAL_SCHEMA:
+                feedback_section.pop("interaction_event_routing_schema", None)
             if int(feedback_section.get("knowledge_response_slots", 0)) == 0:
                 feedback_section.pop("knowledge_response_slots", None)
                 feedback_section.pop("knowledge_response_schema", None)
@@ -3419,6 +3433,8 @@ __all__ = [
     "SUBJECT_VM_FEEDBACK_INGRESS_EVOLUTION_SCHEMA",
     "SUBJECT_VM_FEEDBACK_INGRESS_PHYSICAL_COST_DISABLED_SCHEMA",
     "SUBJECT_VM_FEEDBACK_INGRESS_PHYSICAL_COST_SCHEMA",
+    "SUBJECT_VM_INTERACTION_EVENT_ROUTING_POSITIONAL_SCHEMA",
+    "SUBJECT_VM_INTERACTION_EVENT_ROUTING_PERMUTATION_INVARIANT_SUM_SCHEMA",
     "SUBJECT_VM_FEEDBACK_ACTION_WIDTH",
     "SUBJECT_VM_FEEDBACK_EVENT_WIDTH",
     "SUBJECT_VM_INTERACTION_EVENT_CARRIER_WIDTH",

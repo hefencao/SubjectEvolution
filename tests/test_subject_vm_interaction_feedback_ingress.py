@@ -10,6 +10,8 @@ from se.subject_vm import (
     SUBJECT_VM_ACTIVATION_SCHEMA,
     SUBJECT_VM_FEEDBACK_EVENT_WIDTH,
     SUBJECT_VM_FEEDBACK_INGRESS_SCHEMA,
+    SUBJECT_VM_INTERACTION_EVENT_ROUTING_PERMUTATION_INVARIANT_SUM_SCHEMA,
+    SUBJECT_VM_INTERACTION_EVENT_ROUTING_POSITIONAL_SCHEMA,
     SUBJECT_VM_INPUT_PORT_SCHEMA,
     SUBJECT_VM_OUTPUT_PORT_SCHEMA,
     SUBJECT_VM_REGION_NAMES,
@@ -187,6 +189,150 @@ def test_interaction_carrier_paths_use_existing_content_independent_feedback_cos
     )
     assert cost.active_path_count.tolist() == [2]
 
+
+def test_interaction_routing_config_preserves_legacy_default_and_serializes_opt_in_mode() -> None:
+    positional = _cfg(slots=2, capacity=2)
+    assert (
+        positional.feedback_ingress.interaction_event_routing_schema
+        == SUBJECT_VM_INTERACTION_EVENT_ROUTING_POSITIONAL_SCHEMA
+    )
+    stripped_positional = strip_disabled_subject_vm_section(
+        {"subject_vm": asdict(positional)}
+    )
+    assert (
+        "interaction_event_routing_schema"
+        not in stripped_positional["subject_vm"]["feedback_ingress"]
+    )
+
+    invariant = replace(
+        positional,
+        feedback_ingress=replace(
+            positional.feedback_ingress,
+            interaction_event_routing_schema=(
+                SUBJECT_VM_INTERACTION_EVENT_ROUTING_PERMUTATION_INVARIANT_SUM_SCHEMA
+            ),
+        ),
+    )
+    validate_subject_vm_config(invariant)
+    stripped_invariant = strip_disabled_subject_vm_section(
+        {"subject_vm": asdict(invariant)}
+    )
+    assert (
+        stripped_invariant["subject_vm"]["feedback_ingress"][
+            "interaction_event_routing_schema"
+        ]
+        == SUBJECT_VM_INTERACTION_EVENT_ROUTING_PERMUTATION_INVARIANT_SUM_SCHEMA
+    )
+
+    with pytest.raises(ValueError, match="interaction_event_routing_schema is unsupported"):
+        validate_subject_vm_config(
+            replace(
+                positional,
+                feedback_ingress=replace(
+                    positional.feedback_ingress,
+                    interaction_event_routing_schema="designer-route-v1",
+                ),
+            )
+        )
+
+
+def test_permutation_invariant_interaction_routing_reads_all_events_without_selecting_one() -> None:
+    cfg = _cfg(slots=2, capacity=2)
+    cfg = replace(
+        cfg,
+        feedback_ingress=replace(
+            cfg.feedback_ingress,
+            interaction_event_routing_schema=SUBJECT_VM_INTERACTION_EVENT_ROUTING_PERMUTATION_INVARIANT_SUM_SCHEMA,
+        ),
+    )
+    validate_subject_vm_config(cfg)
+    runtime = SubjectVMRuntime.initialize(
+        cfg,
+        entity_capacity=1,
+        active_rows=np.array([0], dtype=np.int32),
+        entity_ids=np.array([11], dtype=np.uint64),
+        subject_ids=np.array([101], dtype=np.uint64),
+    )
+    assert runtime.storage is not None
+    storage = runtime.storage
+    storage.node_expressed[0, :2] = True
+    storage.node_operator_id[0, :2] = OP_LINEAR
+    storage.node_activation_phase[0, :2] = 0
+    # Deliberately route through the second positional slot.  In invariant mode
+    # the slot index is neutral: each port names only presence or signed delta.
+    storage.node_feedback_port[0, 0] = SUBJECT_VM_FEEDBACK_EVENT_WIDTH + 2
+    storage.node_feedback_port[0, 1] = SUBJECT_VM_FEEDBACK_EVENT_WIDTH + 3
+    storage.node_feedback_gate[0, :2] = 1.0
+    storage.node_output_port[0, 0] = 0
+    storage.node_output_port[0, 1] = 1
+    storage.node_output_gate[0, :2] = 1.0
+    storage.validate_internal()
+
+    runtime.enqueue_interaction_events(_batch(), settle_tick=5)
+    runtime.advance_interaction_event_reception(
+        tick=6,
+        alive=np.array([True]),
+        entity_ids=np.array([11], dtype=np.uint64),
+        subject_ids=np.array([101], dtype=np.uint64),
+    )
+    result = runtime.activate(
+        rows=np.array([0], dtype=np.int32),
+        input_values=np.zeros((1, 16), dtype=np.float32),
+        tick=6,
+        output_width=8,
+    )
+    # Both delivered events contribute; there is no top-k/latest/winner.
+    assert result.action_potentials[0, :2].tolist() == pytest.approx([2.0, -0.25])
+
+def test_permutation_invariant_interaction_routing_hits_even_when_only_other_slot_is_occupied() -> None:
+    cfg = _cfg(slots=2, capacity=2)
+    cfg = replace(
+        cfg,
+        feedback_ingress=replace(
+            cfg.feedback_ingress,
+            interaction_event_routing_schema=SUBJECT_VM_INTERACTION_EVENT_ROUTING_PERMUTATION_INVARIANT_SUM_SCHEMA,
+        ),
+    )
+    runtime = SubjectVMRuntime.initialize(
+        cfg,
+        entity_capacity=1,
+        active_rows=np.array([0], dtype=np.int32),
+        entity_ids=np.array([11], dtype=np.uint64),
+        subject_ids=np.array([101], dtype=np.uint64),
+    )
+    assert runtime.storage is not None
+    storage = runtime.storage
+    storage.node_expressed[0, 0] = True
+    storage.node_operator_id[0, 0] = OP_LINEAR
+    storage.node_activation_phase[0, 0] = 0
+    storage.node_feedback_port[0, 0] = SUBJECT_VM_FEEDBACK_EVENT_WIDTH + 2
+    storage.node_feedback_gate[0, 0] = 1.0
+    storage.node_output_port[0, 0] = 0
+    storage.node_output_gate[0, 0] = 1.0
+    storage.validate_internal()
+    one = SubjectVMInteractionReceptionBatch(
+        tick=5,
+        event_ids=np.array([101], dtype=np.uint64),
+        relation_ids=np.array([9001], dtype=np.uint64),
+        receiver_entity_ids=np.array([11], dtype=np.uint64),
+        receiver_subject_ids=np.array([101], dtype=np.uint64),
+        interaction_ticks=np.array([5], dtype=np.int64),
+        carrier_values=np.array([[1.0, -0.5]], dtype=np.float32),
+    )
+    runtime.enqueue_interaction_events(one, settle_tick=5)
+    runtime.advance_interaction_event_reception(
+        tick=6,
+        alive=np.array([True]),
+        entity_ids=np.array([11], dtype=np.uint64),
+        subject_ids=np.array([101], dtype=np.uint64),
+    )
+    result = runtime.activate(
+        rows=np.array([0], dtype=np.int32),
+        input_values=np.zeros((1, 16), dtype=np.float32),
+        tick=6,
+        output_width=8,
+    )
+    assert result.action_potentials[0, 0] == pytest.approx(1.0)
 
 def test_pending_interaction_feedback_and_dynamic_ports_survive_runtime_snapshot_restore() -> None:
     runtime = _runtime()

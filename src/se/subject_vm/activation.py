@@ -16,7 +16,12 @@ import numpy as np
 from .activation_contribution import (
     SubjectVMActivationContributionBatch,
 )
-from .config import SUBJECT_VM_FEEDBACK_EVENT_WIDTH, subject_vm_feedback_event_width
+from .config import (
+    SUBJECT_VM_FEEDBACK_EVENT_WIDTH,
+    SUBJECT_VM_INTERACTION_EVENT_CARRIER_WIDTH,
+    SUBJECT_VM_INTERACTION_EVENT_ROUTING_PERMUTATION_INVARIANT_SUM_SCHEMA,
+    subject_vm_feedback_event_width,
+)
 from .binding import (
     SubjectVMTargetCandidateBatch,
     snapshot_pre_activation_target_candidates,
@@ -65,6 +70,39 @@ class SubjectVMActivationResult:
     target_candidates: SubjectVMTargetCandidateBatch | None = None
     contribution_trace: SubjectVMActivationContributionBatch | None = None
     feedback_plasticity: SubjectVMFeedbackPlasticityBatch | None = None
+
+
+def _feedback_port_value(
+    storage: SubjectVMStorage,
+    feedback_row: np.ndarray,
+    feedback_port: int,
+) -> float:
+    """Resolve a hereditary feedback port without selecting an interaction event.
+
+    In permutation-invariant interaction routing mode, any positional interaction
+    port names only the low-semantic carrier coordinate (presence or signed delta).
+    The port therefore reads the sum of that coordinate across every delivered
+    all-event slot.  The reception owner still preserves every event and the raw
+    feedback vector still stores every slot; only the hereditary route interpretation
+    stops depending on arbitrary within-batch slot position.
+    """
+    port = int(feedback_port)
+    cfg = storage.cfg.feedback_ingress
+    slots = int(cfg.interaction_event_slots)
+    start = int(SUBJECT_VM_FEEDBACK_EVENT_WIDTH)
+    stop = start + slots * int(SUBJECT_VM_INTERACTION_EVENT_CARRIER_WIDTH)
+    if (
+        slots > 0
+        and cfg.interaction_event_routing_schema
+        == SUBJECT_VM_INTERACTION_EVENT_ROUTING_PERMUTATION_INVARIANT_SUM_SCHEMA
+        and start <= port < stop
+    ):
+        coordinate = (port - start) % int(SUBJECT_VM_INTERACTION_EVENT_CARRIER_WIDTH)
+        values = feedback_row[
+            start + coordinate : stop : int(SUBJECT_VM_INTERACTION_EVENT_CARRIER_WIDTH)
+        ]
+        return float(np.sum(values, dtype=np.float64))
+    return float(feedback_row[port])
 
 
 def _operator_values(
@@ -323,7 +361,9 @@ def execute_activation(
                 feedback_gate = 0.0
                 feedback_contribution = 0.0
                 if feedback_port >= 0:
-                    feedback_value = float(feedback[batch_index, feedback_port])
+                    feedback_value = _feedback_port_value(
+                        storage, feedback[batch_index], feedback_port
+                    )
                     feedback_gate = float(storage.node_feedback_gate[row, node])
                     feedback_contribution = feedback_gate * feedback_value
                     accumulator += feedback_contribution

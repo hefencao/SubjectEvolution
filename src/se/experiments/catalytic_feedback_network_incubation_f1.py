@@ -50,6 +50,7 @@ from ..subject_vm import (
     SUBJECT_VM_FEEDBACK_PLASTICITY_PHYSICAL_COST_SCHEMA,
     SUBJECT_VM_FEEDBACK_PLASTICITY_SCHEMA,
     SUBJECT_VM_INTERACTION_EVENT_RECEPTION_SCHEMA,
+    SUBJECT_VM_INTERACTION_EVENT_ROUTING_PERMUTATION_INVARIANT_SUM_SCHEMA,
     SUBJECT_VM_OBJECTIVE_EVENT_SCHEMA,
     SUBJECT_VM_STAGE3B_SCHEMA,
     SUBJECT_VM_TRACE_SCHEMA,
@@ -84,7 +85,7 @@ from .subject_vm_topology_evolution_sg06a_source_health import SAFE_ENERGY_PER_C
 from .subject_vm_short_paired_study import _write_json
 
 STAGE = "FB-F1"
-DEVELOPMENT_SCHEMA = "se-catalytic-feedback-network-incubation-f1-development-v10"
+DEVELOPMENT_SCHEMA = "se-catalytic-feedback-network-incubation-f1-development-v11"
 STANDING_VARIATION_SCHEMA = "selector-free-feedback-learning-standing-variation-v1"
 ARMS = ("intact-lifetime-plasticity", "plasticity-write-cut")
 DEVELOPMENT_SEEDS = (5201, 5202, 5203, 5204)
@@ -351,6 +352,7 @@ def _subject_vm_config(
             base.feedback_ingress,
             max_ingress_paths=p.feedback_max_paths,
             interaction_event_slots=p.reception_capacity_per_subject,
+            interaction_event_routing_schema=SUBJECT_VM_INTERACTION_EVENT_ROUTING_PERMUTATION_INVARIANT_SUM_SCHEMA,
             evolution=feedback_evolution,
         ),
         feedback_plasticity=_plasticity_config(
@@ -1343,7 +1345,7 @@ def _finalize_temporal_eligibility_mixing_audit(audit: dict[str, Any]) -> dict[s
 
 def _new_feedback_modulation_specificity_audit() -> dict[str, Any]:
     return {
-        "schema": "observer-interaction-conditioned-modulation-specificity-v2",
+        "schema": "observer-interaction-conditioned-modulation-specificity-v3",
         "access_shadow_steps": 0,
         "interaction_reception_rows": 0,
         "captured_activation_rows": 0,
@@ -1375,6 +1377,7 @@ def _new_feedback_modulation_specificity_audit() -> dict[str, Any]:
         "random_stream_consumer": False,
         "reward_or_value_semantics": False,
         "changes_runtime_state": False,
+        "interaction_routing_schema": None,
     }
 
 
@@ -1563,6 +1566,8 @@ def _record_feedback_modulation_specificity(
         )
         occupied_slots = np.any(interaction_matrix != 0.0, axis=1)
         occupied_slot_count = int(np.count_nonzero(occupied_slots))
+        routing_schema = str(pre_storage.cfg.feedback_ingress.interaction_event_routing_schema)
+        audit["interaction_routing_schema"] = routing_schema
         audit["interaction_active_feedback_paths_on_reception_rows"] = int(
             audit["interaction_active_feedback_paths_on_reception_rows"]
         ) + int(all_feedback_nodes.size)
@@ -1600,9 +1605,16 @@ def _record_feedback_modulation_specificity(
         direct_contribution_abs = 0.0
         for node in expressed_feedback_nodes.tolist():
             port = int(pre_storage.node_feedback_port[row, node])
+            if routing_schema == SUBJECT_VM_INTERACTION_EVENT_ROUTING_PERMUTATION_INVARIANT_SUM_SCHEMA:
+                relative = int(port - interaction_start)
+                carrier_coordinate = relative % SUBJECT_VM_INTERACTION_EVENT_CARRIER_WIDTH
+                routed_value = float(
+                    np.sum(interaction_matrix[:, carrier_coordinate], dtype=np.float64)
+                )
+            else:
+                routed_value = float(feedback.values[local_index, port])
             direct_contribution_abs += abs(
-                float(feedback.values[local_index, port])
-                * float(pre_storage.node_feedback_gate[row, node])
+                routed_value * float(pre_storage.node_feedback_gate[row, node])
             )
         interaction_values = feedback.values[
             local_index, interaction_start:interaction_stop
@@ -1741,10 +1753,11 @@ def _finalize_feedback_modulation_specificity_audit(
         "parameters, eligibility and objective inputs. Shadow outputs never enter policy, graph state, "
         "plasticity, inheritance or world settlement. This diagnoses modulation specificity; it does "
         "not create a temporal selector, response credit slot, reward or value authority. "
-        "The v2 exchangeability decomposition is also observer-only: it asks whether an inherited "
-        "interaction-family path misses a currently delivered carrier only because the path names "
-        "a different positional all-event slot. Its permutation-invariant coordinate coverage is a "
-        "counterfactual diagnostic, never a runtime route or subject-visible aggregation."
+        "The exchangeability decomposition remains observer-only. Under legacy positional routing it "
+        "measures the counterfactual coordinate hit that would ignore arbitrary slot index. Under the "
+        "v11 permutation-invariant runtime mode, actual direct-route accounting uses the configured "
+        "family-sum semantics while the raw all-event reception slots remain available to the observer. "
+        "No shadow output or exchangeability statistic is subject-visible."
     )
     return result
 
