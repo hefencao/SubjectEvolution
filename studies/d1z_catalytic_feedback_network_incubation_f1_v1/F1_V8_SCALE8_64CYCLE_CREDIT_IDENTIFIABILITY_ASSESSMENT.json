@@ -1,0 +1,292 @@
+{
+  "schema": "se-f1-v8-scale8-credit-identifiability-assessment-v1",
+  "stage": "FB-F1",
+  "status": "MECHANISM-EVIDENCE-NOT-LONGRUN-SELECTION",
+  "source": {
+    "name": "catalytic_feedback_network_incubation_f1_v8_credit_identifiability_scale8_64cycle_development.json",
+    "sha256": "d79e3dc5b7f987cb73d1ba3ef69aa2d78babc0a98b1fdd6667929f73659a5c5e",
+    "schema": "se-catalytic-feedback-network-incubation-f1-development-v8",
+    "founders": 512,
+    "cycles": 64,
+    "experience_density_multiplier": 2,
+    "seeds": [
+      5201,
+      5202,
+      5203,
+      5204,
+      5205,
+      5206,
+      5207,
+      5208
+    ]
+  },
+  "hard_gates": {
+    "all_16_arms_geometry_contact_clear": true,
+    "all_16_arms_response_accidental_contested_custody_loss_zero": true,
+    "all_16_arms_access_accidental_contested_custody_loss_zero": true,
+    "all_16_arms_access_oi1_contested_rejection_zero": true,
+    "all_16_arms_different_nonzero_conditioning_event_zero": true,
+    "all_16_arms_all_8_actions": true
+  },
+  "intact_ranges": {
+    "response_share_of_all_component_update_abs": [
+      0.1595845132576477,
+      0.3606500478653434
+    ],
+    "contest_share_of_all_component_update_abs": [
+      0.09232201149373592,
+      0.5282244854228056
+    ],
+    "older_share_of_all_component_update_abs": [
+      0.29015799464514797,
+      0.6361163809017161
+    ],
+    "output_response_share_of_all_component_update_abs": [
+      0.05914852871334845,
+      0.40630374088671556
+    ],
+    "response_contest_coactive_fraction": [
+      0.9623287671232876,
+      1.0
+    ],
+    "response_actual_sign_disagreement_fraction": [
+      0.12080536912751678,
+      0.25161290322580643
+    ],
+    "response_contest_opposite_sign_fraction_given_coactive": [
+      0.1076923076923077,
+      0.23125
+    ],
+    "phase_mean_abs_modulation_response": [
+      0.005192562089928833,
+      0.007109670023591432
+    ],
+    "phase_mean_abs_modulation_contest": [
+      0.005494247179194697,
+      0.007207407088637618
+    ],
+    "phase_mean_abs_modulation_access": [
+      0.005481889426939772,
+      0.007382796913446732
+    ]
+  },
+  "intact_by_seed": [
+    {
+      "seed": 5201,
+      "response_share_of_all_component_update_abs": 0.1595845132576477,
+      "contest_share_of_all_component_update_abs": 0.31168540468475725,
+      "older_share_of_all_component_update_abs": 0.528730082057595,
+      "output_response_share_of_all_component_update_abs": 0.05914852871334845,
+      "output_contest_share_of_all_component_update_abs": 0.20086875180536448,
+      "output_older_share_of_all_component_update_abs": 0.739982719481287,
+      "response_contest_coactive_fraction": 0.9623287671232876,
+      "response_actual_sign_disagreement_fraction": 0.23972602739726026,
+      "response_contest_opposite_sign_fraction_given_coactive": 0.199288256227758,
+      "access_interaction_reception_rows": 1015,
+      "access_feedback_routed_reception_rows": 277,
+      "per_target_clip_candidate_targets": 0,
+      "global_l1_envelope_candidate_rows": 0,
+      "phase_mean_abs_modulation": {
+        "response": 0.0061991963347177645,
+        "contest": 0.006616703749990487,
+        "access": 0.006549701524353511
+      },
+      "response_accidental_contested_custody_loss": 0,
+      "access_accidental_contested_custody_loss": 0,
+      "access_oi1_contested_rejection": 0,
+      "different_nonzero_conditioning_event": 0,
+      "actions_observed": 8
+    },
+    {
+      "seed": 5202,
+      "response_share_of_all_component_update_abs": 0.3606500478653434,
+      "contest_share_of_all_component_update_abs": 0.3491919574895087,
+      "older_share_of_all_component_update_abs": 0.29015799464514797,
+      "output_response_share_of_all_component_update_abs": 0.40630374088671556,
+      "output_contest_share_of_all_component_update_abs": 0.1692062222958197,
+      "output_older_share_of_all_component_update_abs": 0.42449003681746467,
+      "response_contest_coactive_fraction": 0.9932885906040269,
+      "response_actual_sign_disagreement_fraction": 0.12080536912751678,
+      "response_contest_opposite_sign_fraction_given_coactive": 0.14864864864864866,
+      "access_interaction_reception_rows": 401,
+      "access_feedback_routed_reception_rows": 115,
+      "per_target_clip_candidate_targets": 0,
+      "global_l1_envelope_candidate_rows": 0,
+      "phase_mean_abs_modulation": {
+        "response": 0.006061920034373815,
+        "contest": 0.0063698750079764985,
+        "access": 0.006140683776584511
+      },
+      "response_accidental_contested_custody_loss": 0,
+      "access_accidental_contested_custody_loss": 0,
+      "access_oi1_contested_rejection": 0,
+      "different_nonzero_conditioning_event": 0,
+      "actions_observed": 8
+    },
+    {
+      "seed": 5203,
+      "response_share_of_all_component_update_abs": 0.2919254922870114,
+      "contest_share_of_all_component_update_abs": 0.09232201149373592,
+      "older_share_of_all_component_update_abs": 0.6157524962192527,
+      "output_response_share_of_all_component_update_abs": 0.30317659947960396,
+      "output_contest_share_of_all_component_update_abs": 0.11822995224326957,
+      "output_older_share_of_all_component_update_abs": 0.5785934482771264,
+      "response_contest_coactive_fraction": 0.9870967741935484,
+      "response_actual_sign_disagreement_fraction": 0.25161290322580643,
+      "response_contest_opposite_sign_fraction_given_coactive": 0.21568627450980393,
+      "access_interaction_reception_rows": 409,
+      "access_feedback_routed_reception_rows": 121,
+      "per_target_clip_candidate_targets": 0,
+      "global_l1_envelope_candidate_rows": 0,
+      "phase_mean_abs_modulation": {
+        "response": 0.006607466211291308,
+        "contest": 0.006801281117565599,
+        "access": 0.006505927037121482
+      },
+      "response_accidental_contested_custody_loss": 0,
+      "access_accidental_contested_custody_loss": 0,
+      "access_oi1_contested_rejection": 0,
+      "different_nonzero_conditioning_event": 0,
+      "actions_observed": 8
+    },
+    {
+      "seed": 5204,
+      "response_share_of_all_component_update_abs": 0.1641418679276295,
+      "contest_share_of_all_component_update_abs": 0.5282244854228056,
+      "older_share_of_all_component_update_abs": 0.30763364664956483,
+      "output_response_share_of_all_component_update_abs": 0.39906234494013276,
+      "output_contest_share_of_all_component_update_abs": 0.23708197707847697,
+      "output_older_share_of_all_component_update_abs": 0.3638556779813903,
+      "response_contest_coactive_fraction": 0.9847328244274809,
+      "response_actual_sign_disagreement_fraction": 0.183206106870229,
+      "response_contest_opposite_sign_fraction_given_coactive": 0.1937984496124031,
+      "access_interaction_reception_rows": 850,
+      "access_feedback_routed_reception_rows": 241,
+      "per_target_clip_candidate_targets": 0,
+      "global_l1_envelope_candidate_rows": 0,
+      "phase_mean_abs_modulation": {
+        "response": 0.0059540455454676145,
+        "contest": 0.0061763180727493535,
+        "access": 0.006086564652788418
+      },
+      "response_accidental_contested_custody_loss": 0,
+      "access_accidental_contested_custody_loss": 0,
+      "access_oi1_contested_rejection": 0,
+      "different_nonzero_conditioning_event": 0,
+      "actions_observed": 8
+    },
+    {
+      "seed": 5205,
+      "response_share_of_all_component_update_abs": 0.17013386456531884,
+      "contest_share_of_all_component_update_abs": 0.5175763700642251,
+      "older_share_of_all_component_update_abs": 0.312289765370456,
+      "output_response_share_of_all_component_update_abs": 0.24939127785956694,
+      "output_contest_share_of_all_component_update_abs": 0.4618829610408969,
+      "output_older_share_of_all_component_update_abs": 0.2887257610995362,
+      "response_contest_coactive_fraction": 1.0,
+      "response_actual_sign_disagreement_fraction": 0.16363636363636364,
+      "response_contest_opposite_sign_fraction_given_coactive": 0.10909090909090909,
+      "access_interaction_reception_rows": 261,
+      "access_feedback_routed_reception_rows": 56,
+      "per_target_clip_candidate_targets": 0,
+      "global_l1_envelope_candidate_rows": 0,
+      "phase_mean_abs_modulation": {
+        "response": 0.005693836303937208,
+        "contest": 0.005624651450078999,
+        "access": 0.005599267905568989
+      },
+      "response_accidental_contested_custody_loss": 0,
+      "access_accidental_contested_custody_loss": 0,
+      "access_oi1_contested_rejection": 0,
+      "different_nonzero_conditioning_event": 0,
+      "actions_observed": 8
+    },
+    {
+      "seed": 5206,
+      "response_share_of_all_component_update_abs": 0.29430540178644726,
+      "contest_share_of_all_component_update_abs": 0.09362499847138529,
+      "older_share_of_all_component_update_abs": 0.6120695997421675,
+      "output_response_share_of_all_component_update_abs": 0.17309884774043416,
+      "output_contest_share_of_all_component_update_abs": 0.06921232131621102,
+      "output_older_share_of_all_component_update_abs": 0.7576888309433548,
+      "response_contest_coactive_fraction": 0.9937888198757764,
+      "response_actual_sign_disagreement_fraction": 0.2360248447204969,
+      "response_contest_opposite_sign_fraction_given_coactive": 0.23125,
+      "access_interaction_reception_rows": 592,
+      "access_feedback_routed_reception_rows": 152,
+      "per_target_clip_candidate_targets": 0,
+      "global_l1_envelope_candidate_rows": 0,
+      "phase_mean_abs_modulation": {
+        "response": 0.007109670023591432,
+        "contest": 0.007207407088637618,
+        "access": 0.007382796913446732
+      },
+      "response_accidental_contested_custody_loss": 0,
+      "access_accidental_contested_custody_loss": 0,
+      "access_oi1_contested_rejection": 0,
+      "different_nonzero_conditioning_event": 0,
+      "actions_observed": 8
+    },
+    {
+      "seed": 5207,
+      "response_share_of_all_component_update_abs": 0.20060912759694924,
+      "contest_share_of_all_component_update_abs": 0.16327449150133477,
+      "older_share_of_all_component_update_abs": 0.6361163809017161,
+      "output_response_share_of_all_component_update_abs": 0.22557088568451872,
+      "output_contest_share_of_all_component_update_abs": 0.16276345787817134,
+      "output_older_share_of_all_component_update_abs": 0.6116656564373099,
+      "response_contest_coactive_fraction": 1.0,
+      "response_actual_sign_disagreement_fraction": 0.2,
+      "response_contest_opposite_sign_fraction_given_coactive": 0.1076923076923077,
+      "access_interaction_reception_rows": 422,
+      "access_feedback_routed_reception_rows": 132,
+      "per_target_clip_candidate_targets": 0,
+      "global_l1_envelope_candidate_rows": 0,
+      "phase_mean_abs_modulation": {
+        "response": 0.005951265363627555,
+        "contest": 0.006259266791065483,
+        "access": 0.005967807072378357
+      },
+      "response_accidental_contested_custody_loss": 0,
+      "access_accidental_contested_custody_loss": 0,
+      "access_oi1_contested_rejection": 0,
+      "different_nonzero_conditioning_event": 0,
+      "actions_observed": 8
+    },
+    {
+      "seed": 5208,
+      "response_share_of_all_component_update_abs": 0.2786796952153481,
+      "contest_share_of_all_component_update_abs": 0.17078432168764798,
+      "older_share_of_all_component_update_abs": 0.550535983097004,
+      "output_response_share_of_all_component_update_abs": 0.09062035750831406,
+      "output_contest_share_of_all_component_update_abs": 0.2632992091080515,
+      "output_older_share_of_all_component_update_abs": 0.6460804333836345,
+      "response_contest_coactive_fraction": 0.994413407821229,
+      "response_actual_sign_disagreement_fraction": 0.1340782122905028,
+      "response_contest_opposite_sign_fraction_given_coactive": 0.12359550561797752,
+      "access_interaction_reception_rows": 553,
+      "access_feedback_routed_reception_rows": 162,
+      "per_target_clip_candidate_targets": 0,
+      "global_l1_envelope_candidate_rows": 0,
+      "phase_mean_abs_modulation": {
+        "response": 0.005192562089928833,
+        "contest": 0.005494247179194697,
+        "access": 0.005481889426939772
+      },
+      "response_accidental_contested_custody_loss": 0,
+      "access_accidental_contested_custody_loss": 0,
+      "access_oi1_contested_rejection": 0,
+      "different_nonzero_conditioning_event": 0,
+      "actions_observed": 8
+    }
+  ],
+  "clip_saturation": {
+    "all_intact_per_target_clip_candidate_targets_zero": true,
+    "all_intact_global_l1_envelope_candidate_rows_zero": true
+  },
+  "interpretation": {
+    "supported": "Temporal mixing enters real pre-clip plasticity proposals across all eight sources and is source-dependent; it is not explained by target clipping or the global L1 envelope.",
+    "not_supported": "The panel does not by itself show that contest is always dominant, does not identify a fixed decay repair, and does not justify a response-specific credit slot or temporal selector.",
+    "next_gate": "Separate temporal-credit identifiability from interaction-conditioned endogenous-modulation specificity before changing the shared learning substrate."
+  }
+}

@@ -60,6 +60,8 @@ from ..subject_vm import (
     SubjectVMInteractionEventReceptionConfig,
     SubjectVMRuntime,
     SubjectVMTraceConfig,
+    execute_activation,
+    read_latest_objective_feedback,
     validate_subject_vm_config,
 )
 from ..subject_vm.config import (
@@ -82,7 +84,7 @@ from .subject_vm_topology_evolution_sg06a_source_health import SAFE_ENERGY_PER_C
 from .subject_vm_short_paired_study import _write_json
 
 STAGE = "FB-F1"
-DEVELOPMENT_SCHEMA = "se-catalytic-feedback-network-incubation-f1-development-v8"
+DEVELOPMENT_SCHEMA = "se-catalytic-feedback-network-incubation-f1-development-v9"
 STANDING_VARIATION_SCHEMA = "selector-free-feedback-learning-standing-variation-v1"
 ARMS = ("intact-lifetime-plasticity", "plasticity-write-cut")
 DEVELOPMENT_SEEDS = (5201, 5202, 5203, 5204)
@@ -1338,6 +1340,322 @@ def _finalize_temporal_eligibility_mixing_audit(audit: dict[str, Any]) -> dict[s
     )
     return result
 
+
+def _new_feedback_modulation_specificity_audit() -> dict[str, Any]:
+    return {
+        "schema": "observer-interaction-conditioned-modulation-specificity-v1",
+        "access_shadow_steps": 0,
+        "interaction_reception_rows": 0,
+        "captured_activation_rows": 0,
+        "full_shadow_action_exact_rows": 0,
+        "full_shadow_modulation_exact_rows": 0,
+        "interaction_direct_route_rows": 0,
+        "interaction_only_route_rows": 0,
+        "base_feedback_route_rows": 0,
+        "interaction_changed_graph_modulation_rows": 0,
+        "interaction_changed_action_potential_rows": 0,
+        "interaction_graph_modulation_sign_flip_rows": 0,
+        "interaction_input_abs_sum": 0.0,
+        "interaction_direct_contribution_abs_sum": 0.0,
+        "full_graph_modulation_abs_sum_on_direct_routes": 0.0,
+        "cut_graph_modulation_abs_sum_on_direct_routes": 0.0,
+        "interaction_graph_modulation_marginal_abs_sum": 0.0,
+        "interaction_action_potential_marginal_l1_sum": 0.0,
+        "subject_visible": False,
+        "policy_consumer": False,
+        "subject_graph_consumer": False,
+        "random_stream_consumer": False,
+        "reward_or_value_semantics": False,
+        "changes_runtime_state": False,
+    }
+
+
+def _due_interaction_feedback_rows(sim: Simulation) -> np.ndarray:
+    """Observer-only rows whose ordinary A6 inbox has an event due this tick."""
+    storage = sim.subject_vm.storage
+    owner = sim.subject_vm.interaction_event_reception_owner
+    if storage is None or owner is None:
+        return np.empty(0, dtype=np.int32)
+    snapshot = owner.snapshot_state()
+    due_subjects: set[int] = set()
+    for records in snapshot.get("records", {}).values():
+        for record in records:
+            if int(record["available_tick"]) == int(sim.tick):
+                due_subjects.add(int(record["receiver_subject_id"]))
+    if not due_subjects:
+        return np.empty(0, dtype=np.int32)
+    occupied = np.flatnonzero(storage.occupied).astype(np.int32)
+    selected = [
+        int(row)
+        for row in occupied.tolist()
+        if int(storage.owner_subject_id[row]) in due_subjects
+    ]
+    return np.asarray(selected, dtype=np.int32)
+
+
+def _step_with_activation_capture(
+    sim: Simulation, capture_rows: np.ndarray
+) -> tuple[Any, Any]:
+    """Run one authoritative step while capturing selected activation rows in memory.
+
+    This deliberately uses the existing contribution-trace executor but does not
+    enable its file writer.  The temporary method overrides affect only observer
+    row selection/staging; policy, graph execution and random streams are untouched.
+    """
+    wanted = np.asarray(capture_rows, dtype=np.int32)
+    if wanted.size == 0:
+        return sim.step(), None
+    if sim.subject_vm_activation_contribution_trace_enabled:
+        raise RuntimeError("F1 modulation-specificity audit requires no external activation trace writer")
+    captured: dict[str, Any] = {"batch": None}
+
+    def _rows(active: np.ndarray) -> np.ndarray:
+        active_rows = np.asarray(active, dtype=np.int32)
+        return active_rows[np.isin(active_rows, wanted)]
+
+    def _stage(batch: Any) -> None:
+        captured["batch"] = batch
+
+    setattr(sim, "_subject_vm_activation_contribution_rows", _rows)
+    setattr(sim, "_stage_subject_vm_activation_contribution_trace", _stage)
+    try:
+        stats = sim.step()
+    finally:
+        delattr(sim, "_subject_vm_activation_contribution_rows")
+        delattr(sim, "_stage_subject_vm_activation_contribution_trace")
+    return stats, captured["batch"]
+
+
+def _clipped_graph_mean(storage: Any, row: int) -> np.float32:
+    expressed = np.asarray(storage.node_expressed[row], dtype=bool)
+    if not np.any(expressed):
+        return np.float32(0.0)
+    value = float(np.mean(storage.node_state[row, expressed, 0].astype(np.float64)))
+    clip = float(storage.cfg.feedback_plasticity.modulation_clip)
+    return np.float32(np.clip(value, -clip, clip))
+
+
+def _record_feedback_modulation_specificity(
+    audit: dict[str, Any],
+    sim: Simulation,
+    *,
+    pre_storage: Any | None,
+    contribution_trace: Any | None,
+) -> None:
+    """Shadow-replay current interaction feedback without changing authoritative state.
+
+    Full replay reconstructs the authoritative SubjectVM activation from the
+    pre-access storage snapshot and captured objective inputs.  The paired shadow
+    then zeroes only this tick's A6/A9 interaction-carrier slots while preserving
+    the same previous-Action/Objective-Fact feedback, graph, learned parameters,
+    eligibility state and inputs.  No shadow result is consumed by the subject.
+    """
+    if pre_storage is None or contribution_trace is None:
+        return
+    reception = sim.subject_vm.last_interaction_event_reception
+    authoritative = sim.subject_vm.last_feedback_plasticity_batch
+    if reception is None or authoritative is None or int(reception.size) == 0:
+        return
+    rows = np.asarray(contribution_trace.rows, dtype=np.int32)
+    if rows.size == 0:
+        return
+    if int(contribution_trace.tick) != int(reception.tick):
+        raise RuntimeError("F1 modulation-specificity trace/reception tick mismatch")
+    records_by_row = {
+        int(record["world_row"]): record for record in contribution_trace.records
+    }
+    if set(records_by_row) != set(map(int, rows.tolist())):
+        raise RuntimeError("F1 modulation-specificity contribution trace row mismatch")
+    inputs = np.asarray(
+        [records_by_row[int(row)]["input_values"] for row in rows.tolist()],
+        dtype=np.float32,
+    )
+    feedback = read_latest_objective_feedback(
+        pre_storage,
+        rows=rows,
+        tick=int(contribution_trace.tick),
+        fact_clip=float(pre_storage.cfg.feedback_ingress.fact_clip),
+        interaction_reception=reception,
+    )
+    full_storage = pre_storage.clone()
+    full = execute_activation(
+        full_storage,
+        rows=rows,
+        input_values=inputs,
+        tick=int(contribution_trace.tick),
+        output_width=len(Action),
+        feedback_values=feedback.values,
+        feedback_event_ids=feedback.event_ids,
+        feedback_event_ticks=feedback.event_ticks,
+    )
+    cut_values = np.asarray(feedback.values, dtype=np.float32).copy()
+    interaction_start = SUBJECT_VM_FEEDBACK_EVENT_WIDTH
+    interaction_stop = interaction_start + (
+        int(pre_storage.cfg.feedback_ingress.interaction_event_slots)
+        * SUBJECT_VM_INTERACTION_EVENT_CARRIER_WIDTH
+    )
+    cut_values[:, interaction_start:interaction_stop] = np.float32(0.0)
+    cut_storage = pre_storage.clone()
+    cut = execute_activation(
+        cut_storage,
+        rows=rows,
+        input_values=inputs,
+        tick=int(contribution_trace.tick),
+        output_width=len(Action),
+        feedback_values=cut_values,
+        feedback_event_ids=feedback.event_ids,
+        feedback_event_ticks=feedback.event_ticks,
+    )
+    if full.feedback_plasticity is None or cut.feedback_plasticity is None:
+        raise RuntimeError("F1 modulation-specificity shadow missing feedback plasticity batch")
+
+    authoritative_index = {
+        int(row): index for index, row in enumerate(authoritative.rows.tolist())
+    }
+    receiver_entities = set(map(int, reception.receiver_entity_ids.tolist()))
+    audit["access_shadow_steps"] = int(audit["access_shadow_steps"]) + 1
+    for local_index, row in enumerate(rows.tolist()):
+        entity_id = int(pre_storage.owner_entity_id[row])
+        if entity_id not in receiver_entities:
+            continue
+        record = records_by_row[int(row)]
+        auth_index = authoritative_index.get(int(row))
+        if auth_index is None:
+            continue
+        audit["interaction_reception_rows"] = int(audit["interaction_reception_rows"]) + 1
+        audit["captured_activation_rows"] = int(audit["captured_activation_rows"]) + 1
+
+        authoritative_action = np.asarray(record["action_potentials"], dtype=np.float32)
+        if np.array_equal(authoritative_action, full.action_potentials[local_index]):
+            audit["full_shadow_action_exact_rows"] = int(
+                audit["full_shadow_action_exact_rows"]
+            ) + 1
+        authoritative_mod = np.float32(authoritative.modulation[auth_index])
+        if np.asarray(authoritative_mod).view(np.uint32) == np.asarray(
+            full.feedback_plasticity.modulation[local_index], dtype=np.float32
+        ).view(np.uint32):
+            audit["full_shadow_modulation_exact_rows"] = int(
+                audit["full_shadow_modulation_exact_rows"]
+            ) + 1
+
+        expressed_feedback_nodes = np.flatnonzero(
+            pre_storage.node_expressed[row]
+            & (pre_storage.node_feedback_port[row] >= interaction_start)
+            & (pre_storage.node_feedback_port[row] < interaction_stop)
+        )
+        direct_contribution_abs = 0.0
+        for node in expressed_feedback_nodes.tolist():
+            port = int(pre_storage.node_feedback_port[row, node])
+            direct_contribution_abs += abs(
+                float(feedback.values[local_index, port])
+                * float(pre_storage.node_feedback_gate[row, node])
+            )
+        interaction_values = feedback.values[
+            local_index, interaction_start:interaction_stop
+        ].astype(np.float64)
+        audit["interaction_input_abs_sum"] = float(audit["interaction_input_abs_sum"]) + float(
+            np.sum(np.abs(interaction_values), dtype=np.float64)
+        )
+        audit["interaction_direct_contribution_abs_sum"] = float(
+            audit["interaction_direct_contribution_abs_sum"]
+        ) + direct_contribution_abs
+        direct_route = direct_contribution_abs != 0.0
+        if not direct_route:
+            continue
+        audit["interaction_direct_route_rows"] = int(audit["interaction_direct_route_rows"]) + 1
+        full_routed = bool(full.feedback_plasticity.feedback_routed[local_index])
+        cut_routed = bool(cut.feedback_plasticity.feedback_routed[local_index])
+        if full_routed and not cut_routed:
+            audit["interaction_only_route_rows"] = int(audit["interaction_only_route_rows"]) + 1
+        if cut_routed:
+            audit["base_feedback_route_rows"] = int(audit["base_feedback_route_rows"]) + 1
+
+        full_graph_mod = _clipped_graph_mean(full_storage, int(row))
+        cut_graph_mod = _clipped_graph_mean(cut_storage, int(row))
+        marginal = np.float32(full_graph_mod - cut_graph_mod)
+        audit["full_graph_modulation_abs_sum_on_direct_routes"] = float(
+            audit["full_graph_modulation_abs_sum_on_direct_routes"]
+        ) + abs(float(full_graph_mod))
+        audit["cut_graph_modulation_abs_sum_on_direct_routes"] = float(
+            audit["cut_graph_modulation_abs_sum_on_direct_routes"]
+        ) + abs(float(cut_graph_mod))
+        audit["interaction_graph_modulation_marginal_abs_sum"] = float(
+            audit["interaction_graph_modulation_marginal_abs_sum"]
+        ) + abs(float(marginal))
+        if np.asarray(full_graph_mod).view(np.uint32) != np.asarray(cut_graph_mod).view(np.uint32):
+            audit["interaction_changed_graph_modulation_rows"] = int(
+                audit["interaction_changed_graph_modulation_rows"]
+            ) + 1
+        if (
+            float(full_graph_mod) != 0.0
+            and float(cut_graph_mod) != 0.0
+            and np.signbit(full_graph_mod) != np.signbit(cut_graph_mod)
+        ):
+            audit["interaction_graph_modulation_sign_flip_rows"] = int(
+                audit["interaction_graph_modulation_sign_flip_rows"]
+            ) + 1
+
+        action_delta = full.action_potentials[local_index].astype(np.float64) - cut.action_potentials[
+            local_index
+        ].astype(np.float64)
+        action_l1 = float(np.sum(np.abs(action_delta), dtype=np.float64))
+        audit["interaction_action_potential_marginal_l1_sum"] = float(
+            audit["interaction_action_potential_marginal_l1_sum"]
+        ) + action_l1
+        if not np.array_equal(
+            full.action_potentials[local_index], cut.action_potentials[local_index]
+        ):
+            audit["interaction_changed_action_potential_rows"] = int(
+                audit["interaction_changed_action_potential_rows"]
+            ) + 1
+
+
+def _finalize_feedback_modulation_specificity_audit(
+    audit: dict[str, Any]
+) -> dict[str, Any]:
+    result = dict(audit)
+    reception = int(result["interaction_reception_rows"])
+    direct = int(result["interaction_direct_route_rows"])
+    changed_mod = int(result["interaction_changed_graph_modulation_rows"])
+    changed_action = int(result["interaction_changed_action_potential_rows"])
+    full_abs = float(result["full_graph_modulation_abs_sum_on_direct_routes"])
+    cut_abs = float(result["cut_graph_modulation_abs_sum_on_direct_routes"])
+    marginal_abs = float(result["interaction_graph_modulation_marginal_abs_sum"])
+    result["full_shadow_action_exact_fraction"] = (
+        float(result["full_shadow_action_exact_rows"]) / reception if reception else None
+    )
+    result["full_shadow_modulation_exact_fraction"] = (
+        float(result["full_shadow_modulation_exact_rows"]) / reception if reception else None
+    )
+    result["interaction_direct_route_fraction_of_reception"] = (
+        direct / reception if reception else None
+    )
+    result["interaction_only_route_fraction_of_direct"] = (
+        float(result["interaction_only_route_rows"]) / direct if direct else None
+    )
+    result["interaction_changed_graph_modulation_fraction_of_direct"] = (
+        changed_mod / direct if direct else None
+    )
+    result["interaction_changed_action_potential_fraction_of_direct"] = (
+        changed_action / direct if direct else None
+    )
+    result["interaction_graph_modulation_marginal_abs_to_full_abs_ratio"] = (
+        marginal_abs / full_abs if full_abs > 0.0 else None
+    )
+    result["cut_graph_modulation_abs_to_full_abs_ratio"] = (
+        cut_abs / full_abs if full_abs > 0.0 else None
+    )
+    result["interpretation_boundary"] = (
+        "Observer-only exact shadow replay. The full shadow must reproduce the authoritative "
+        "Action potentials and feedback-plasticity modulation before the paired shadow is read. "
+        "The intervention zeros only the current activation tick's low-semantic A6/A9 interaction "
+        "carrier slots while preserving previous Action/Objective-Fact feedback, graph state, learned "
+        "parameters, eligibility and objective inputs. Shadow outputs never enter policy, graph state, "
+        "plasticity, inheritance or world settlement. This diagnoses modulation specificity; it does "
+        "not create a temporal selector, response credit slot, reward or value authority."
+    )
+    return result
+
 def _new_acquired_parameter_mediation_audit() -> dict[str, Any]:
     return {
         "response_observations": 0,
@@ -1927,6 +2245,7 @@ def _run_arm(*, seed: int, arm: str, output_root: Path, p: Parameters) -> dict[s
     response_leverage_raw = _new_response_leverage_audit()
     response_policy_readout_raw = _new_policy_readout_audit()
     feedback_modulation_raw = _new_feedback_modulation_audit()
+    feedback_modulation_specificity_raw = _new_feedback_modulation_specificity_audit()
     acquired_parameter_mediation_raw = _new_acquired_parameter_mediation_audit()
     phase_physical_delta_raw = _new_phase_physical_delta_audit()
     temporal_eligibility_mixing_raw = _new_temporal_eligibility_mixing_audit()
@@ -2210,8 +2529,16 @@ def _run_arm(*, seed: int, arm: str, output_root: Path, p: Parameters) -> dict[s
             }
         )
         sim.environment.sync_object_custody(sim.entities)
+        modulation_capture_rows = _due_interaction_feedback_rows(sim)
+        modulation_pre_storage = (
+            None
+            if modulation_capture_rows.size == 0 or sim.subject_vm.storage is None
+            else sim.subject_vm.storage.clone()
+        )
         phase_before = _physical_audit_snapshot(sim)
-        sim.step()
+        _, modulation_contribution_trace = _step_with_activation_capture(
+            sim, modulation_capture_rows
+        )
         _record_phase_physical_delta(
             phase_physical_delta_raw, phase="access", before=phase_before,
             after=_physical_audit_snapshot(sim),
@@ -2238,6 +2565,12 @@ def _run_arm(*, seed: int, arm: str, output_root: Path, p: Parameters) -> dict[s
                         int(access_bucket["custody_loss_actor_was_not_staged_carrier"]) + 1
                     )
         _observe_feedback_modulation(feedback_modulation_raw, sim, phase="access")
+        _record_feedback_modulation_specificity(
+            feedback_modulation_specificity_raw,
+            sim,
+            pre_storage=modulation_pre_storage,
+            contribution_trace=modulation_contribution_trace,
+        )
         _record_temporal_credit_update_decomposition(
             temporal_eligibility_mixing_raw,
             sim,
@@ -2365,6 +2698,9 @@ def _run_arm(*, seed: int, arm: str, output_root: Path, p: Parameters) -> dict[s
         "feedback_modulation_audit": _finalize_feedback_modulation_audit(
             feedback_modulation_raw
         ),
+        "feedback_modulation_specificity_audit": _finalize_feedback_modulation_specificity_audit(
+            feedback_modulation_specificity_raw
+        ),
         "acquired_parameter_mediation_audit": _finalize_acquired_parameter_mediation_audit(
             acquired_parameter_mediation_raw
         ),
@@ -2444,6 +2780,9 @@ def _run_arm(*, seed: int, arm: str, output_root: Path, p: Parameters) -> dict[s
             "response_policy_output_differential_audit_policy_consumer": False,
             "feedback_modulation_audit_subject_visible": False,
             "feedback_modulation_audit_policy_consumer": False,
+            "feedback_modulation_specificity_audit_subject_visible": False,
+            "feedback_modulation_specificity_audit_policy_consumer": False,
+            "feedback_modulation_specificity_audit_changes_runtime_state": False,
             "acquired_parameter_mediation_audit_subject_visible": False,
             "acquired_parameter_mediation_audit_policy_consumer": False,
             "phase_physical_delta_audit_subject_visible": False,

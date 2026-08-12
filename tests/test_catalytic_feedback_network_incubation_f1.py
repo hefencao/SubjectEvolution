@@ -277,6 +277,23 @@ def test_f1_short_development_has_ordinary_access_and_real_feedback_updates(tmp_
     assert temporal["changes_eligibility_state"] is False
     assert temporal["response_carrier_remixed_fraction"] is not None
     assert 0.0 <= float(temporal["response_carrier_remixed_fraction"]) <= 1.0
+    specificity = row["feedback_modulation_specificity_audit"]
+    assert specificity["schema"] == "observer-interaction-conditioned-modulation-specificity-v1"
+    assert specificity["subject_visible"] is False
+    assert specificity["policy_consumer"] is False
+    assert specificity["subject_graph_consumer"] is False
+    assert specificity["random_stream_consumer"] is False
+    assert specificity["reward_or_value_semantics"] is False
+    assert specificity["changes_runtime_state"] is False
+    if specificity["interaction_reception_rows"] > 0:
+        assert specificity["captured_activation_rows"] == specificity["interaction_reception_rows"]
+        assert specificity["full_shadow_action_exact_rows"] == specificity["interaction_reception_rows"]
+        assert specificity["full_shadow_modulation_exact_rows"] == specificity["interaction_reception_rows"]
+        assert specificity["full_shadow_action_exact_fraction"] == 1.0
+        assert specificity["full_shadow_modulation_exact_fraction"] == 1.0
+    assert row["study_helper"]["feedback_modulation_specificity_audit_subject_visible"] is False
+    assert row["study_helper"]["feedback_modulation_specificity_audit_policy_consumer"] is False
+    assert row["study_helper"]["feedback_modulation_specificity_audit_changes_runtime_state"] is False
     mediation = row["acquired_parameter_mediation_audit"]
     assert mediation["subject_visible"] is False
     assert mediation["policy_consumer"] is False
@@ -465,3 +482,8 @@ def test_f1_development_accepts_double_experience_density(tmp_path: Path) -> Non
     assert result["records"][0]["study_helper"]["experience_density_multiplier"] == 2
     assert result["records"][0]["study_helper"]["experience_density_preserves_total_material_flux"] is True
     assert result["records"][0]["study_helper"]["material_flux_matches_scaled_cat_r0_per_world_tick"] is True
+    specificity = result["records"][0]["feedback_modulation_specificity_audit"]
+    assert specificity["interaction_reception_rows"] > 0
+    assert specificity["captured_activation_rows"] == specificity["interaction_reception_rows"]
+    assert specificity["full_shadow_action_exact_fraction"] == 1.0
+    assert specificity["full_shadow_modulation_exact_fraction"] == 1.0
