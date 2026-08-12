@@ -1,0 +1,150 @@
+{
+  "schema": "se-f1-v12-dual-timescale-eligibility-bounded-assessment-v1",
+  "status": "BOUNDED-MECHANISM-QUALIFIED-NOT-LONGRUN-SELECTION",
+  "design": {
+    "eligibility_temporal_basis_schema": "dual-exponential-role-neutral-basis-v1",
+    "slow_decay": 0.75,
+    "fast_decay": 0.5625,
+    "readout": "slow + inherited_temporal_mix * fast",
+    "runtime_phase_or_event_identity": false,
+    "response_specific_slot": false,
+    "fixed_time_window_selector": false
+  },
+  "inputs": [
+    {
+      "name": "f1_v12_dual_basis_scale1_64.json",
+      "sha256": "784fac93b3dafe9afb368e97936bb228af1ff5f676e2f6e7f7568e1dfc1c4ec5",
+      "founders": 64,
+      "cycles": 64,
+      "seeds": [
+        5201,
+        5202,
+        5204
+      ]
+    },
+    {
+      "name": "f1_v12_dual_basis_scale8_8cycle.json",
+      "sha256": "d63b19c3e03076a1bc76249d8d2f591121f4b766feab2516fc9b6673d0c8135f",
+      "founders": 512,
+      "cycles": 8,
+      "seeds": [
+        5201,
+        5202
+      ]
+    }
+  ],
+  "scale1_64_intact": [
+    {
+      "seed": 5201,
+      "requested_backend": "cpu",
+      "execution_backend": "cpu",
+      "active_carriers": 137,
+      "nonzero_temporal_mix_carriers": 137,
+      "positive_temporal_mix_carriers": 68,
+      "negative_temporal_mix_carriers": 69,
+      "temporal_mix_abs_max": 0.7659270763397217,
+      "adjacent_age_basis_abs_determinant": 0.0791015625,
+      "adjacent_age_basis_linearly_independent": true,
+      "direct_route_fraction": 0.2631578947368421,
+      "exchangeable_route_fraction": 0.2631578947368421,
+      "slot_mismatch_fraction_given_structural": 0.0,
+      "full_shadow_action_exact_fraction": 1.0,
+      "full_shadow_modulation_exact_fraction": 1.0,
+      "response_share": 0.008675077614157579,
+      "contest_share": 0.25126055559233806,
+      "older_share": 0.7400643667935043
+    },
+    {
+      "seed": 5202,
+      "requested_backend": "cpu",
+      "execution_backend": "cpu",
+      "active_carriers": 127,
+      "nonzero_temporal_mix_carriers": 127,
+      "positive_temporal_mix_carriers": 64,
+      "negative_temporal_mix_carriers": 63,
+      "temporal_mix_abs_max": 0.7908068895339966,
+      "adjacent_age_basis_abs_determinant": 0.0791015625,
+      "adjacent_age_basis_linearly_independent": true,
+      "direct_route_fraction": 0.3793103448275862,
+      "exchangeable_route_fraction": 0.3793103448275862,
+      "slot_mismatch_fraction_given_structural": 0.0,
+      "full_shadow_action_exact_fraction": 1.0,
+      "full_shadow_modulation_exact_fraction": 1.0,
+      "response_share": 0.5396020402867182,
+      "contest_share": 0.03319822073211917,
+      "older_share": 0.4271997389811626
+    },
+    {
+      "seed": 5204,
+      "requested_backend": "cpu",
+      "execution_backend": "cpu",
+      "active_carriers": 118,
+      "nonzero_temporal_mix_carriers": 118,
+      "positive_temporal_mix_carriers": 61,
+      "negative_temporal_mix_carriers": 57,
+      "temporal_mix_abs_max": 0.749504804611206,
+      "adjacent_age_basis_abs_determinant": 0.0791015625,
+      "adjacent_age_basis_linearly_independent": true,
+      "direct_route_fraction": 0.152,
+      "exchangeable_route_fraction": 0.152,
+      "slot_mismatch_fraction_given_structural": 0.0,
+      "full_shadow_action_exact_fraction": 1.0,
+      "full_shadow_modulation_exact_fraction": 1.0,
+      "response_share": 0.13278164462272332,
+      "contest_share": 0.36462512951890086,
+      "older_share": 0.5025932258583758
+    }
+  ],
+  "scale8_8_intact": [
+    {
+      "seed": 5201,
+      "requested_backend": "auto",
+      "execution_backend": "cpu-fallback-no-gpu",
+      "active_carriers": 1064,
+      "nonzero_temporal_mix_carriers": 1064,
+      "positive_temporal_mix_carriers": 549,
+      "negative_temporal_mix_carriers": 515,
+      "temporal_mix_abs_max": 1.1522877216339111,
+      "adjacent_age_basis_abs_determinant": 0.0791015625,
+      "adjacent_age_basis_linearly_independent": true,
+      "direct_route_fraction": 0.25,
+      "exchangeable_route_fraction": 0.25,
+      "slot_mismatch_fraction_given_structural": 0.0,
+      "full_shadow_action_exact_fraction": 1.0,
+      "full_shadow_modulation_exact_fraction": 1.0,
+      "response_share": 0.28750231498224016,
+      "contest_share": 0.7124882658719012,
+      "older_share": 9.419145858684716e-06
+    },
+    {
+      "seed": 5202,
+      "requested_backend": "auto",
+      "execution_backend": "cpu-fallback-no-gpu",
+      "active_carriers": 1076,
+      "nonzero_temporal_mix_carriers": 1076,
+      "positive_temporal_mix_carriers": 543,
+      "negative_temporal_mix_carriers": 533,
+      "temporal_mix_abs_max": 0.9673423171043396,
+      "adjacent_age_basis_abs_determinant": 0.0791015625,
+      "adjacent_age_basis_linearly_independent": true,
+      "direct_route_fraction": 0.08,
+      "exchangeable_route_fraction": 0.08,
+      "slot_mismatch_fraction_given_structural": 0.0,
+      "full_shadow_action_exact_fraction": 1.0,
+      "full_shadow_modulation_exact_fraction": 1.0,
+      "response_share": 0.5611792139657439,
+      "contest_share": 0.2823793193714222,
+      "older_share": 0.15644146666283382
+    }
+  ],
+  "mechanism_gates": {
+    "all_starting_active_carriers_nonzero_mix": true,
+    "all_sources_positive_and_negative_mix": true,
+    "all_sources_adjacent_age_basis_linearly_independent": true,
+    "all_sources_routing_actual_equals_exchangeable": true,
+    "all_sources_slot_mismatch_zero": true,
+    "all_sources_full_shadow_exact": true
+  },
+  "claim_boundary": "Dual basis provides generic time-translation-invariant linearly independent temporal signatures and evolvable signed readout mix without phase/event labels. Bounded runs do not qualify improved Action mediation, attribution, RL, or selection.",
+  "next_gate": "Run the same 512-founder, density2, 8-seed, 1024-cycle paired long-run and compare against v11 and clean-v7. If mediation/adaptive direction does not become more source-stable, do not tune decay/mix bounds; re-audit target/readout/selection identifiability."
+}

@@ -12,6 +12,7 @@ from se.subject_vm.activation import execute_activation
 from se.subject_vm.config import (
     SUBJECT_VM_ACTIVATION_SCHEMA,
     SUBJECT_VM_ELIGIBILITY_SCHEMA,
+    SUBJECT_VM_ELIGIBILITY_TEMPORAL_BASIS_DUAL_SCHEMA,
     SUBJECT_VM_FEEDBACK_INGRESS_SCHEMA,
     SUBJECT_VM_FEEDBACK_PLASTICITY_PHYSICAL_COST_SCHEMA,
     SUBJECT_VM_FEEDBACK_PLASTICITY_EVOLUTION_SCHEMA,
@@ -45,7 +46,7 @@ from se.subject_vm.storage import (
 )
 
 
-def _cfg(*, plasticity: bool = True, physical: bool = True, evolution: bool = False) -> SubjectVMConfig:
+def _cfg(*, plasticity: bool = True, physical: bool = True, evolution: bool = False, dual_basis: bool = False) -> SubjectVMConfig:
     regions = tuple(
         SubjectVMRegionConfig(name=name, node_capacity=2, edge_capacity=2, update_period=1)
         for name in SUBJECT_VM_REGION_NAMES
@@ -114,6 +115,10 @@ def _cfg(*, plasticity: bool = True, physical: bool = True, evolution: bool = Fa
             decay=0.5,
             clip=4.0,
             max_age_ticks=4,
+            temporal_basis_schema=(
+                SUBJECT_VM_ELIGIBILITY_TEMPORAL_BASIS_DUAL_SCHEMA if dual_basis else "single-exponential-scalar-v1"
+            ),
+            temporal_mix_clip=2.0 if dual_basis else 0.0,
         ),
         feedback_ingress=SubjectVMFeedbackIngressConfig(
             schema=SUBJECT_VM_FEEDBACK_INGRESS_SCHEMA,
@@ -444,3 +449,104 @@ def test_feedback_plasticity_operation_cost_is_debited_by_ordinary_simulation(tm
     assert pbatch.cost_units[0] > 0
     expected = float(pbatch.energy_cost[0])
     assert float(free.entities.energy[row] - paid.entities.energy[row]) == pytest.approx(expected, abs=1e-7)
+
+
+def test_dual_temporal_basis_separates_adjacent_marks_without_event_identity() -> None:
+    cfg = _cfg(dual_basis=True)
+    storage = _storage(cfg)
+    # A signed mix is a hereditary carrier-local temporal readout, not an event selector.
+    storage.node_eligibility_temporal_mix[0, 0] = np.float32(-1.0)
+    storage.node_eligibility_value[0, 0] = np.float32(0.0)
+    storage.node_eligibility_fast_value[0, 0] = np.float32(0.0)
+    storage.node_eligibility_age[0, 0] = np.uint16(0)
+    storage.eligibility_last_tick[0] = np.int64(0)
+
+    from se.subject_vm.eligibility import advance_local_eligibility, mark_node_eligibility
+
+    assert mark_node_eligibility(storage, row=0, node=0, local_activity=1.0)
+    assert float(storage.node_eligibility_value[0, 0]) == pytest.approx(1.0)
+    assert float(storage.node_eligibility_fast_value[0, 0]) == pytest.approx(1.0)
+    advance_local_eligibility(storage, rows=np.asarray([0], dtype=np.int32), tick=1)
+    # slow decay=.5, fast decay=.25.  Equal marks therefore acquire distinct time signatures.
+    assert float(storage.node_eligibility_value[0, 0]) == pytest.approx(0.5)
+    assert float(storage.node_eligibility_fast_value[0, 0]) == pytest.approx(0.25)
+    older_effective = float(storage.node_eligibility_value[0, 0] - storage.node_eligibility_fast_value[0, 0])
+    assert older_effective == pytest.approx(0.25)
+    assert mark_node_eligibility(storage, row=0, node=0, local_activity=1.0)
+    newer_effective = float(storage.node_eligibility_value[0, 0] - storage.node_eligibility_fast_value[0, 0])
+    assert newer_effective == pytest.approx(0.25)
+    # No phase/event/relation/action identity is stored by the basis.
+    assert storage.node_eligibility_fast_value.shape == storage.node_eligibility_value.shape
+
+
+def test_dual_temporal_basis_inherits_mix_but_not_dynamic_basis_state() -> None:
+    cfg = _cfg(dual_basis=True, evolution=True)
+    storage = SubjectVMStorage(cfg, 2)
+    storage.initialize_rows(
+        np.asarray([0], dtype=np.int32),
+        np.asarray([11], dtype=np.uint64),
+        np.asarray([101], dtype=np.uint64),
+    )
+    storage.node_expressed[0, 0] = True
+    storage.node_plasticity_flags[0, 0] = LOCAL_ELIGIBILITY_FLAG
+    storage.node_eligibility_gate[0, 0] = np.float32(1.0)
+    storage.node_eligibility_temporal_mix[0, 0] = np.float32(-0.75)
+    storage.node_eligibility_value[0, 0] = np.float32(1.5)
+    storage.node_eligibility_fast_value[0, 0] = np.float32(0.5)
+    storage.eligibility_last_tick[0] = np.int64(3)
+    storage.edge_expressed[0, 0] = True
+    storage.edge_source[0, 0] = 0
+    storage.edge_target[0, 0] = 0
+    storage.edge_bandwidth[0, 0] = np.float32(1.0)
+    storage.edge_phase_mask[0, 0] = ACTIVATION_PHASE_MASK
+
+    storage.inherit_structure(
+        np.asarray([0], dtype=np.int32),
+        np.asarray([1], dtype=np.int32),
+        np.asarray([12], dtype=np.uint64),
+        np.asarray([102], dtype=np.uint64),
+    )
+    assert float(storage.node_eligibility_temporal_mix[1, 0]) == pytest.approx(-0.75)
+    assert not np.any(storage.node_eligibility_value[1])
+    assert not np.any(storage.node_eligibility_fast_value[1])
+    assert int(storage.eligibility_last_tick[1]) == -1
+
+
+def test_v9_snapshot_restores_dual_basis_extensions_as_zero_for_compatibility() -> None:
+    cfg = _cfg()
+    storage = _storage(cfg)
+    snapshot = storage.snapshot_state()
+    snapshot["schema"] = "se-subject-vm-storage-v9"
+    for name in (
+        "node_eligibility_fast_value",
+        "node_eligibility_temporal_mix",
+        "eligibility_fast_value",
+        "edge_eligibility_temporal_mix",
+    ):
+        snapshot["arrays"].pop(name)
+    restored = SubjectVMStorage.from_snapshot(cfg, 1, snapshot)
+    assert not np.any(restored.node_eligibility_fast_value)
+    assert not np.any(restored.node_eligibility_temporal_mix)
+    assert not np.any(restored.eligibility_fast_value)
+    assert not np.any(restored.edge_eligibility_temporal_mix)
+
+
+def test_dual_temporal_basis_snapshot_roundtrip_is_exact() -> None:
+    cfg = _cfg(dual_basis=True)
+    storage = _storage(cfg)
+    storage.node_eligibility_value[0, 0] = np.float32(1.25)
+    storage.node_eligibility_fast_value[0, 0] = np.float32(0.75)
+    storage.node_eligibility_temporal_mix[0, 0] = np.float32(-0.625)
+    storage.eligibility_value[0, 0] = np.float32(-1.5)
+    storage.eligibility_fast_value[0, 0] = np.float32(-0.5)
+    storage.edge_eligibility_temporal_mix[0, 0] = np.float32(0.875)
+    restored = SubjectVMStorage.from_snapshot(cfg, 1, storage.snapshot_state())
+    for name in (
+        "node_eligibility_value",
+        "node_eligibility_fast_value",
+        "node_eligibility_temporal_mix",
+        "eligibility_value",
+        "eligibility_fast_value",
+        "edge_eligibility_temporal_mix",
+    ):
+        np.testing.assert_array_equal(getattr(restored, name), getattr(storage, name))

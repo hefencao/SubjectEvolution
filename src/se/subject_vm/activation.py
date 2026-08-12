@@ -245,8 +245,18 @@ def execute_activation(
         if storage.cfg.feedback_plasticity.enabled
         else None
     )
+    prior_node_eligibility_fast = (
+        storage.node_eligibility_fast_value[normalized_rows].copy()
+        if storage.cfg.feedback_plasticity.enabled
+        else None
+    )
     prior_edge_eligibility = (
         storage.eligibility_value[normalized_rows].copy()
+        if storage.cfg.feedback_plasticity.enabled
+        else None
+    )
+    prior_edge_eligibility_fast = (
+        storage.eligibility_fast_value[normalized_rows].copy()
         if storage.cfg.feedback_plasticity.enabled
         else None
     )
@@ -578,7 +588,9 @@ def execute_activation(
             rows=normalized_rows,
             feedback_values=feedback,
             prior_node_eligibility=prior_node_eligibility,
+            prior_node_eligibility_fast=prior_node_eligibility_fast,
             prior_edge_eligibility=prior_edge_eligibility,
+            prior_edge_eligibility_fast=prior_edge_eligibility_fast,
             tick=int(tick),
         )
 

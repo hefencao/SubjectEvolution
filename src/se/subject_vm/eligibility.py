@@ -11,6 +11,7 @@ from dataclasses import dataclass
 
 import numpy as np
 
+from .config import SUBJECT_VM_ELIGIBILITY_TEMPORAL_BASIS_DUAL_SCHEMA
 from .storage import LOCAL_ELIGIBILITY_FLAG, SubjectVMStorage
 
 
@@ -29,27 +30,32 @@ class SubjectVMLocalEligibilityUsage:
 
 def _advance_values(
     values: np.ndarray,
+    fast_values: np.ndarray,
     ages: np.ndarray,
     *,
     elapsed: int,
     decay: float,
+    fast_decay: float,
     max_age: int,
 ) -> tuple[int, int]:
-    active = values != 0.0
+    active = (values != 0.0) | (fast_values != 0.0)
     count = int(np.count_nonzero(active))
     if count == 0:
         return 0, 0
     values[active] *= np.float32(decay**elapsed)
+    fast_values[active] *= np.float32(fast_decay**elapsed)
     current_age = ages[active].astype(np.uint32) + np.uint32(elapsed)
-    expired_active = (current_age > np.uint32(max_age)) | (values[active] == 0.0)
+    expired_active = (current_age > np.uint32(max_age)) | (
+        (values[active] == 0.0) & (fast_values[active] == 0.0)
+    )
     ages[active] = np.minimum(current_age, np.iinfo(np.uint16).max).astype(np.uint16)
     if np.any(expired_active):
         active_indices = np.flatnonzero(active)
         expired_indices = active_indices[expired_active]
         values[expired_indices] = 0.0
+        fast_values[expired_indices] = 0.0
         ages[expired_indices] = 0
     return count, int(np.count_nonzero(expired_active))
-
 
 def advance_local_eligibility(
     storage: SubjectVMStorage, *, rows: np.ndarray, tick: int
@@ -73,16 +79,20 @@ def advance_local_eligibility(
         usage.decay_calls += 1
         node_count, node_expired = _advance_values(
             storage.node_eligibility_value[row],
+            storage.node_eligibility_fast_value[row],
             storage.node_eligibility_age[row],
             elapsed=elapsed,
             decay=float(cfg.decay),
+            fast_decay=float(cfg.decay) ** 2 if cfg.temporal_basis_schema == SUBJECT_VM_ELIGIBILITY_TEMPORAL_BASIS_DUAL_SCHEMA else 0.0,
             max_age=int(cfg.max_age_ticks),
         )
         edge_count, edge_expired = _advance_values(
             storage.eligibility_value[row],
+            storage.eligibility_fast_value[row],
             storage.eligibility_age[row],
             elapsed=elapsed,
             decay=float(cfg.decay),
+            fast_decay=float(cfg.decay) ** 2 if cfg.temporal_basis_schema == SUBJECT_VM_ELIGIBILITY_TEMPORAL_BASIS_DUAL_SCHEMA else 0.0,
             max_age=int(cfg.max_age_ticks),
         )
         usage.decayed_nodes += node_count
@@ -94,6 +104,7 @@ def advance_local_eligibility(
 
 def _mark(
     values: np.ndarray,
+    fast_values: np.ndarray,
     ages: np.ndarray,
     index: int,
     *,
@@ -108,6 +119,8 @@ def _mark(
         raise ValueError("subject_vm local eligibility mark must be finite")
     updated = float(np.clip(float(values[index]) + mark, -clip, clip))
     values[index] = np.float32(updated)
+    if fast_values.size:
+        fast_values[index] = np.float32(np.clip(float(fast_values[index]) + mark, -clip, clip))
     ages[index] = np.uint16(0)
     return True
 
@@ -123,6 +136,7 @@ def mark_node_eligibility(
         return False
     return _mark(
         storage.node_eligibility_value[row],
+        storage.node_eligibility_fast_value[row] if storage.cfg.eligibility.temporal_basis_schema == SUBJECT_VM_ELIGIBILITY_TEMPORAL_BASIS_DUAL_SCHEMA else np.empty(0, dtype=np.float32),
         storage.node_eligibility_age[row],
         node,
         local_activity=local_activity,
@@ -140,6 +154,7 @@ def mark_edge_eligibility(
         return False
     return _mark(
         storage.eligibility_value[row],
+        storage.eligibility_fast_value[row] if storage.cfg.eligibility.temporal_basis_schema == SUBJECT_VM_ELIGIBILITY_TEMPORAL_BASIS_DUAL_SCHEMA else np.empty(0, dtype=np.float32),
         storage.eligibility_age[row],
         edge,
         local_activity=local_activity,

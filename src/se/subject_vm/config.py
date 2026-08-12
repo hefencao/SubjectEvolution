@@ -30,6 +30,8 @@ SUBJECT_VM_TRACE_SCHEMA = "continuous-internal-token-objective-event-v1"
 SUBJECT_VM_OBJECTIVE_EVENT_SCHEMA = "objective-action-state-delta-v1"
 SUBJECT_VM_ELIGIBILITY_DISABLED_SCHEMA = "disabled"
 SUBJECT_VM_ELIGIBILITY_SCHEMA = "local-decaying-activity-eligibility-v1"
+SUBJECT_VM_ELIGIBILITY_TEMPORAL_BASIS_SCALAR_SCHEMA = "single-exponential-scalar-v1"
+SUBJECT_VM_ELIGIBILITY_TEMPORAL_BASIS_DUAL_SCHEMA = "dual-exponential-role-neutral-basis-v1"
 SUBJECT_VM_ASSOCIATION_DISABLED_SCHEMA = "disabled"
 SUBJECT_VM_ASSOCIATION_SCHEMA = "bounded-delayed-token-similarity-candidate-v1"
 SUBJECT_VM_ASSOCIATION_FACT_COST_DISABLED_SCHEMA = "disabled"
@@ -198,6 +200,8 @@ class SubjectVMEligibilityConfig:
     decay: float = 0.0
     clip: float = 0.0
     max_age_ticks: int = 0
+    temporal_basis_schema: str = SUBJECT_VM_ELIGIBILITY_TEMPORAL_BASIS_SCALAR_SCHEMA
+    temporal_mix_clip: float = 0.0
 
 
 @dataclass(frozen=True)
@@ -924,7 +928,7 @@ def _load_eligibility_config(raw: Any) -> SubjectVMEligibilityConfig:
         return SubjectVMEligibilityConfig()
     if not isinstance(raw, Mapping):
         raise ValueError("subject_vm.eligibility must be an object")
-    allowed = {"schema", "decay", "clip", "max_age_ticks"}
+    allowed = {"schema", "decay", "clip", "max_age_ticks", "temporal_basis_schema", "temporal_mix_clip"}
     unknown = sorted(set(raw) - allowed)
     if unknown:
         raise ValueError(f"unknown subject_vm.eligibility fields: {unknown}")
@@ -933,6 +937,8 @@ def _load_eligibility_config(raw: Any) -> SubjectVMEligibilityConfig:
         decay=float(raw.get("decay", 0.0)),
         clip=float(raw.get("clip", 0.0)),
         max_age_ticks=int(raw.get("max_age_ticks", 0)),
+        temporal_basis_schema=str(raw.get("temporal_basis_schema", SUBJECT_VM_ELIGIBILITY_TEMPORAL_BASIS_SCALAR_SCHEMA)),
+        temporal_mix_clip=float(raw.get("temporal_mix_clip", 0.0)),
     )
 
 
@@ -2080,6 +2086,16 @@ def _validate_eligibility(cfg: SubjectVMEligibilityConfig) -> None:
         raise ValueError("subject_vm eligibility clip must be in (0, 64]")
     if not 1 <= cfg.max_age_ticks <= 65535:
         raise ValueError("subject_vm eligibility max_age_ticks must be in [1, 65535]")
+    if cfg.temporal_basis_schema not in {
+        SUBJECT_VM_ELIGIBILITY_TEMPORAL_BASIS_SCALAR_SCHEMA,
+        SUBJECT_VM_ELIGIBILITY_TEMPORAL_BASIS_DUAL_SCHEMA,
+    }:
+        raise ValueError("subject_vm eligibility temporal_basis_schema is unsupported")
+    if cfg.temporal_basis_schema == SUBJECT_VM_ELIGIBILITY_TEMPORAL_BASIS_SCALAR_SCHEMA:
+        if cfg.temporal_mix_clip != 0.0:
+            raise ValueError("scalar subject_vm eligibility requires temporal_mix_clip=0")
+    elif not 0.0 < cfg.temporal_mix_clip <= 8.0:
+        raise ValueError("dual-basis subject_vm eligibility temporal_mix_clip must be in (0, 8]")
 
 
 def _validate_association(
@@ -2820,6 +2836,8 @@ def _disabled_eligibility_payload(value: Any) -> bool:
         and float(value.get("decay", 0.0)) == 0.0
         and float(value.get("clip", 0.0)) == 0.0
         and int(value.get("max_age_ticks", 0)) == 0
+        and value.get("temporal_basis_schema", SUBJECT_VM_ELIGIBILITY_TEMPORAL_BASIS_SCALAR_SCHEMA) == SUBJECT_VM_ELIGIBILITY_TEMPORAL_BASIS_SCALAR_SCHEMA
+        and float(value.get("temporal_mix_clip", 0.0)) == 0.0
     )
 
 
@@ -3296,6 +3314,13 @@ def strip_disabled_subject_vm_section(payload: dict[str, Any]) -> dict[str, Any]
         return payload
     if isinstance(section, dict) and _disabled_trace_payload(section.get("trace")):
         section.pop("trace", None)
+    if isinstance(section, dict):
+        eligibility_section = section.get("eligibility")
+        if isinstance(eligibility_section, dict) and eligibility_section.get(
+            "temporal_basis_schema", SUBJECT_VM_ELIGIBILITY_TEMPORAL_BASIS_SCALAR_SCHEMA
+        ) == SUBJECT_VM_ELIGIBILITY_TEMPORAL_BASIS_SCALAR_SCHEMA:
+            eligibility_section.pop("temporal_basis_schema", None)
+            eligibility_section.pop("temporal_mix_clip", None)
     if isinstance(section, dict) and _disabled_eligibility_payload(
         section.get("eligibility")
     ):
@@ -3421,6 +3446,8 @@ __all__ = [
     "SUBJECT_VM_DISABLED_SCHEMA",
     "SUBJECT_VM_ELIGIBILITY_DISABLED_SCHEMA",
     "SUBJECT_VM_ELIGIBILITY_SCHEMA",
+    "SUBJECT_VM_ELIGIBILITY_TEMPORAL_BASIS_SCALAR_SCHEMA",
+    "SUBJECT_VM_ELIGIBILITY_TEMPORAL_BASIS_DUAL_SCHEMA",
     "SUBJECT_VM_TOPOLOGY_EVOLUTION_DISABLED_SCHEMA",
     "SUBJECT_VM_TOPOLOGY_EVOLUTION_SCHEMA",
     "SUBJECT_VM_TOPOLOGY_PHYSICAL_COST_DISABLED_SCHEMA",

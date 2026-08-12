@@ -189,6 +189,13 @@ def test_stage3b_config_is_local_and_rejects_value_semantics() -> None:
     assert "eligibility" not in payload["subject_vm"]
 
 
+def test_scalar_temporal_basis_defaults_do_not_change_stage3b_canonical_identity() -> None:
+    payload = strip_inactive_extensions(asdict(_small_config(_stage3b_config())))
+    eligibility = payload["subject_vm"]["eligibility"]
+    assert "temporal_basis_schema" not in eligibility
+    assert "temporal_mix_clip" not in eligibility
+
+
 def test_local_eligibility_marks_decays_and_expires_without_parameter_update() -> None:
     runtime = _runtime(_stage3b_config(), capacity=1)
     _express_graph(runtime, eligibility=True)

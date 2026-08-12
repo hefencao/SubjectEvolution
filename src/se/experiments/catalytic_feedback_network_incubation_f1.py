@@ -46,6 +46,7 @@ from ..policy import Action
 from ..runtime.sim import Simulation
 from ..subject_vm import (
     SUBJECT_VM_ELIGIBILITY_SCHEMA,
+    SUBJECT_VM_ELIGIBILITY_TEMPORAL_BASIS_DUAL_SCHEMA,
     SUBJECT_VM_FEEDBACK_PLASTICITY_EVOLUTION_SCHEMA,
     SUBJECT_VM_FEEDBACK_PLASTICITY_PHYSICAL_COST_SCHEMA,
     SUBJECT_VM_FEEDBACK_PLASTICITY_SCHEMA,
@@ -85,7 +86,7 @@ from .subject_vm_topology_evolution_sg06a_source_health import SAFE_ENERGY_PER_C
 from .subject_vm_short_paired_study import _write_json
 
 STAGE = "FB-F1"
-DEVELOPMENT_SCHEMA = "se-catalytic-feedback-network-incubation-f1-development-v11"
+DEVELOPMENT_SCHEMA = "se-catalytic-feedback-network-incubation-f1-development-v12"
 STANDING_VARIATION_SCHEMA = "selector-free-feedback-learning-standing-variation-v1"
 ARMS = ("intact-lifetime-plasticity", "plasticity-write-cut")
 DEVELOPMENT_SEEDS = (5201, 5202, 5203, 5204)
@@ -347,6 +348,8 @@ def _subject_vm_config(
             decay=p.eligibility_decay,
             clip=p.eligibility_clip,
             max_age_ticks=p.eligibility_max_age_ticks,
+            temporal_basis_schema=SUBJECT_VM_ELIGIBILITY_TEMPORAL_BASIS_DUAL_SCHEMA,
+            temporal_mix_clip=p.gate_max,
         ),
         feedback_ingress=replace(
             base.feedback_ingress,
@@ -892,7 +895,7 @@ def _finalize_response_cause_persistence_audit(audit: dict[str, Any]) -> dict[st
 
 def _new_temporal_eligibility_mixing_audit() -> dict[str, Any]:
     return {
-        "schema": "observer-temporal-eligibility-mixing-v2",
+        "schema": "observer-temporal-eligibility-mixing-v3",
         "paired_responder_phase_observations": 0,
         "response_mark_carriers": 0,
         "contest_mark_carriers": 0,
@@ -950,8 +953,12 @@ def _eligibility_snapshot_by_entity(
             "tick": int(sim.tick),
             "last_tick": int(storage.eligibility_last_tick[row]),
             "node_values": storage.node_eligibility_value[row].astype(np.float64).copy(),
+            "node_fast_values": storage.node_eligibility_fast_value[row].astype(np.float64).copy(),
+            "node_temporal_mix": storage.node_eligibility_temporal_mix[row].astype(np.float64).copy(),
             "node_ages": storage.node_eligibility_age[row].astype(np.int64).copy(),
             "edge_values": storage.eligibility_value[row].astype(np.float64).copy(),
+            "edge_fast_values": storage.eligibility_fast_value[row].astype(np.float64).copy(),
+            "edge_temporal_mix": storage.edge_eligibility_temporal_mix[row].astype(np.float64).copy(),
             "edge_ages": storage.eligibility_age[row].astype(np.int64).copy(),
         }
     return result
@@ -959,18 +966,18 @@ def _eligibility_snapshot_by_entity(
 
 def _advanced_eligibility_snapshot(
     snapshot: dict[str, Any], *, target_tick: int, decay: float, max_age: int
-) -> tuple[np.ndarray, np.ndarray]:
+) -> tuple[np.ndarray, np.ndarray, np.ndarray, np.ndarray]:
     elapsed = 0 if int(snapshot["last_tick"]) < 0 else int(target_tick) - int(snapshot["last_tick"])
     if elapsed < 0:
         raise RuntimeError("F1 temporal eligibility audit observed a backwards tick")
 
-    def _advance(values_key: str, ages_key: str) -> np.ndarray:
+    def _advance(values_key: str, ages_key: str, basis_decay: float) -> np.ndarray:
         values = np.asarray(snapshot[values_key], dtype=np.float64).copy()
         ages = np.asarray(snapshot[ages_key], dtype=np.int64).copy()
         if elapsed <= 0:
             return values
         active = values != 0.0
-        values[active] *= float(decay) ** int(elapsed)
+        values[active] *= float(basis_decay) ** int(elapsed)
         new_ages = ages[active] + int(elapsed)
         expired = (new_ages > int(max_age)) | (values[active] == 0.0)
         if np.any(expired):
@@ -978,8 +985,13 @@ def _advanced_eligibility_snapshot(
             values[indices] = 0.0
         return values
 
-    return _advance("node_values", "node_ages"), _advance("edge_values", "edge_ages")
-
+    fast_decay = float(decay) ** 2
+    return (
+        _advance("node_values", "node_ages", decay),
+        _advance("edge_values", "edge_ages", decay),
+        _advance("node_fast_values", "node_ages", fast_decay),
+        _advance("edge_fast_values", "edge_ages", fast_decay),
+    )
 
 def _record_temporal_eligibility_mixing(
     audit: dict[str, Any],
@@ -1002,24 +1014,32 @@ def _record_temporal_eligibility_mixing(
         pre = pre_response[entity_id]
         response = post_response[entity_id]
         contest = post_contest[entity_id]
-        expected_pre_node, expected_pre_edge = _advanced_eligibility_snapshot(
+        expected_pre_node, expected_pre_edge, expected_pre_node_fast, expected_pre_edge_fast = _advanced_eligibility_snapshot(
             pre, target_tick=int(response["last_tick"]), decay=decay, max_age=max_age
         )
         response_node_mark = np.asarray(response["node_values"], dtype=np.float64) - expected_pre_node
         response_edge_mark = np.asarray(response["edge_values"], dtype=np.float64) - expected_pre_edge
-        expected_response_node, expected_response_edge = _advanced_eligibility_snapshot(
+        response_node_fast_mark = np.asarray(response["node_fast_values"], dtype=np.float64) - expected_pre_node_fast
+        response_edge_fast_mark = np.asarray(response["edge_fast_values"], dtype=np.float64) - expected_pre_edge_fast
+        expected_response_node, expected_response_edge, expected_response_node_fast, expected_response_edge_fast = _advanced_eligibility_snapshot(
             response, target_tick=int(contest["last_tick"]), decay=decay, max_age=max_age
         )
         contest_node_mark = np.asarray(contest["node_values"], dtype=np.float64) - expected_response_node
         contest_edge_mark = np.asarray(contest["edge_values"], dtype=np.float64) - expected_response_edge
+        contest_node_fast_mark = np.asarray(contest["node_fast_values"], dtype=np.float64) - expected_response_node_fast
+        contest_edge_fast_mark = np.asarray(contest["edge_fast_values"], dtype=np.float64) - expected_response_edge_fast
         decomposition[int(entity_id)] = {
             "response_tick": int(response["last_tick"]),
             "contest_tick": int(contest["last_tick"]),
             "post_contest": contest,
             "response_node_mark": response_node_mark.copy(),
             "response_edge_mark": response_edge_mark.copy(),
+            "response_node_fast_mark": response_node_fast_mark.copy(),
+            "response_edge_fast_mark": response_edge_fast_mark.copy(),
             "contest_node_mark": contest_node_mark.copy(),
             "contest_edge_mark": contest_edge_mark.copy(),
+            "contest_node_fast_mark": contest_node_fast_mark.copy(),
+            "contest_edge_fast_mark": contest_edge_fast_mark.copy(),
         }
 
         response_marks = np.concatenate((response_node_mark, response_edge_mark))
@@ -1138,26 +1158,32 @@ def _record_temporal_credit_update_decomposition(
         ) + 1
 
         target_tick = int(batch.tick)
-        actual_node, actual_edge = _advanced_eligibility_snapshot(
+        actual_node_slow, actual_edge_slow, actual_node_fast, actual_edge_fast = _advanced_eligibility_snapshot(
             parts["post_contest"],
             target_tick=target_tick,
             decay=decay,
             max_age=max_age,
         )
+        node_mix = np.asarray(parts["post_contest"]["node_temporal_mix"], dtype=np.float64)
+        edge_mix = np.asarray(parts["post_contest"]["edge_temporal_mix"], dtype=np.float64)
+        actual_node = actual_node_slow + node_mix * actual_node_fast
+        actual_edge = actual_edge_slow + edge_mix * actual_edge_fast
         response_elapsed = target_tick - int(parts["response_tick"])
         contest_elapsed = target_tick - int(parts["contest_tick"])
         if response_elapsed < 0 or contest_elapsed < 0:
             raise RuntimeError("F1 temporal credit audit observed a backwards access tick")
 
-        def _component(values: np.ndarray, elapsed: int) -> np.ndarray:
+        def _component(values: np.ndarray, fast_values: np.ndarray, mix: np.ndarray, elapsed: int) -> np.ndarray:
             if elapsed > max_age:
                 return np.zeros_like(values, dtype=np.float64)
-            return np.asarray(values, dtype=np.float64) * (decay ** elapsed)
+            slow = np.asarray(values, dtype=np.float64) * (decay ** elapsed)
+            fast = np.asarray(fast_values, dtype=np.float64) * ((decay ** 2) ** elapsed)
+            return slow + np.asarray(mix, dtype=np.float64) * fast
 
-        response_node = _component(parts["response_node_mark"], response_elapsed)
-        response_edge = _component(parts["response_edge_mark"], response_elapsed)
-        contest_node = _component(parts["contest_node_mark"], contest_elapsed)
-        contest_edge = _component(parts["contest_edge_mark"], contest_elapsed)
+        response_node = _component(parts["response_node_mark"], parts["response_node_fast_mark"], node_mix, response_elapsed)
+        response_edge = _component(parts["response_edge_mark"], parts["response_edge_fast_mark"], edge_mix, response_elapsed)
+        contest_node = _component(parts["contest_node_mark"], parts["contest_node_fast_mark"], node_mix, contest_elapsed)
+        contest_edge = _component(parts["contest_edge_mark"], parts["contest_edge_fast_mark"], edge_mix, contest_elapsed)
         older_node = actual_node - response_node - contest_node
         older_edge = actual_edge - response_edge - contest_edge
 
@@ -1334,8 +1360,8 @@ def _finalize_temporal_eligibility_mixing_audit(audit: dict[str, Any]) -> dict[s
         else None
     )
     result["interpretation_boundary"] = (
-        "Observer-only decomposition. Runtime still stores one scalar eligibility per node/edge, "
-        "so a contest mark on a response-marked carrier refreshes and mixes the same carrier. "
+        "Observer-only decomposition. Legacy runtime uses one scalar eligibility per node/edge; "
+        "the v12 dual-basis runtime keeps role-neutral slow/fast exponential traces and an inherited signed readout mix without phase/event identity. "
         "The access update decomposition is restricted to rows with delivered interaction feedback "
         "and reconstructs raw pre-clip proposals from the real modulation batch; response/contest/older "
         "components are never runtime state and cannot select a historical event or target."
@@ -2154,6 +2180,49 @@ def _finalize_response_leverage_audit(
     }
 
 
+def _temporal_basis_structure_audit(sim: Simulation) -> dict[str, Any]:
+    storage = sim.subject_vm.storage
+    if storage is None:
+        raise RuntimeError("F1 temporal basis audit requires SubjectVM storage")
+    rows = np.flatnonzero(storage.occupied).astype(np.int32)
+    if rows.size:
+        node_mask = storage.node_expressed[rows] & ((storage.node_plasticity_flags[rows] & LOCAL_ELIGIBILITY_FLAG) != 0)
+        edge_mask = storage.edge_expressed[rows] & ((storage.plasticity_flags[rows] & LOCAL_ELIGIBILITY_FLAG) != 0)
+        node_mix = storage.node_eligibility_temporal_mix[rows][node_mask].astype(np.float64)
+        edge_mix = storage.edge_eligibility_temporal_mix[rows][edge_mask].astype(np.float64)
+    else:
+        node_mix = np.empty(0, dtype=np.float64)
+        edge_mix = np.empty(0, dtype=np.float64)
+    values = np.concatenate((node_mix, edge_mix))
+    slow_decay = float(storage.cfg.eligibility.decay)
+    fast_decay = slow_decay**2
+    # Generic age-1/age-2 basis signatures are [d, d^2] and [d^2, d^4].
+    # Their non-zero determinant proves that adjacent elapsed times are
+    # linearly distinguishable without storing a phase/event label.
+    adjacent_age_basis_abs_determinant = abs(
+        slow_decay * (fast_decay**2) - (slow_decay**2) * fast_decay
+    )
+    return {
+        "schema": "f1-role-neutral-temporal-basis-structure-audit-v1",
+        "eligibility_temporal_basis_schema": storage.cfg.eligibility.temporal_basis_schema,
+        "slow_decay": slow_decay,
+        "fast_decay": fast_decay,
+        "adjacent_age_basis_abs_determinant": float(adjacent_age_basis_abs_determinant),
+        "adjacent_age_basis_linearly_independent": bool(adjacent_age_basis_abs_determinant > 0.0),
+        "temporal_mix_clip": float(storage.cfg.eligibility.temporal_mix_clip),
+        "active_carriers": int(values.size),
+        "nonzero_temporal_mix_carriers": int(np.count_nonzero(values)),
+        "positive_temporal_mix_carriers": int(np.count_nonzero(values > 0.0)),
+        "negative_temporal_mix_carriers": int(np.count_nonzero(values < 0.0)),
+        "temporal_mix_abs_sum": float(np.sum(np.abs(values), dtype=np.float64)),
+        "temporal_mix_abs_max": float(np.max(np.abs(values))) if values.size else 0.0,
+        "subject_visible": False,
+        "policy_consumer": False,
+        "reward_or_value_semantics": False,
+        "phase_or_event_identity": False,
+    }
+
+
 def _feedback_structure_coordinate_audit(sim: Simulation) -> dict[str, Any]:
     """Observer-only structural audit of graph-visible feedback coordinates.
 
@@ -2321,6 +2390,7 @@ def _run_arm(*, seed: int, arm: str, output_root: Path, p: Parameters) -> dict[s
     initial_strategy_shortcut_audit = _neutralize_inherited_strategy_shortcut(sim, initial)
     standing = _prime_learning_standing_variation(sim, initial, seed=seed, p=p)
     starting = _phenotype_metrics(sim)
+    initial_temporal_basis_structure_audit = _temporal_basis_structure_audit(sim)
     initial_lineage_health = _lineage_health(sim)
     minimum_alive = int(initial_lineage_health["alive"])
     minimum_living_lineages = int(initial_lineage_health["living_lineages"])
@@ -2765,7 +2835,9 @@ def _run_arm(*, seed: int, arm: str, output_root: Path, p: Parameters) -> dict[s
         "execution_backend": str(sim.execution_backend),
         "standing_variation": standing,
         "starting_phenotype": starting,
+        "initial_temporal_basis_structure_audit": initial_temporal_basis_structure_audit,
         "final_phenotype": final,
+        "final_temporal_basis_structure_audit": _temporal_basis_structure_audit(sim),
         "final_feedback_structure_coordinate_audit": _feedback_structure_coordinate_audit(sim),
         "initial_lineage_health": initial_lineage_health,
         "final_lineage_health": final_lineage_health,

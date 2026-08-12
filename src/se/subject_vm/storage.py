@@ -8,6 +8,7 @@ import numpy as np
 
 from .config import (
     SUBJECT_VM_STAGE2_SCHEMA,
+    SUBJECT_VM_ELIGIBILITY_TEMPORAL_BASIS_DUAL_SCHEMA,
     SUBJECT_VM_FEEDBACK_ACTION_WIDTH,
     subject_vm_feedback_event_width,
     SUBJECT_VM_MODULATION_FACT_WIDTH,
@@ -31,7 +32,8 @@ STORAGE_SCHEMA_V5 = "se-subject-vm-storage-v5"
 STORAGE_SCHEMA_V6 = "se-subject-vm-storage-v6"
 STORAGE_SCHEMA_V7 = "se-subject-vm-storage-v7"
 STORAGE_SCHEMA_V8 = "se-subject-vm-storage-v8"
-STORAGE_SCHEMA = "se-subject-vm-storage-v9"
+STORAGE_SCHEMA_V9 = "se-subject-vm-storage-v9"
+STORAGE_SCHEMA = "se-subject-vm-storage-v10"
 ACTIVATION_PHASE_MASK = np.uint8(1)
 LOCAL_ELIGIBILITY_FLAG = np.uint8(1)
 SUPPORTED_PLASTICITY_FLAGS = np.uint8(LOCAL_ELIGIBILITY_FLAG)
@@ -108,6 +110,8 @@ class SubjectVMStorage:
         self.feedback_fact = np.zeros((e, SUBJECT_VM_MODULATION_FACT_WIDTH), dtype=np.float32)
         self.node_eligibility_gate = np.zeros((e, n), dtype=np.float32)
         self.node_eligibility_value = np.zeros((e, n), dtype=np.float32)
+        self.node_eligibility_fast_value = np.zeros((e, n), dtype=np.float32)
+        self.node_eligibility_temporal_mix = np.zeros((e, n), dtype=np.float32)
         self.node_eligibility_age = np.zeros((e, n), dtype=np.uint16)
         self.node_plasticity_flags = np.zeros((e, n), dtype=np.uint8)
 
@@ -122,9 +126,11 @@ class SubjectVMStorage:
         self.edge_bandwidth = np.zeros((e, m), dtype=np.float32)
         self.edge_phase_mask = np.zeros((e, m), dtype=np.uint8)
         self.edge_eligibility_gate = np.zeros((e, m), dtype=np.float32)
+        self.edge_eligibility_temporal_mix = np.zeros((e, m), dtype=np.float32)
 
         # Stage 3B-1 may write only short-lived local eligibility.
         self.eligibility_value = np.zeros((e, m), dtype=np.float32)
+        self.eligibility_fast_value = np.zeros((e, m), dtype=np.float32)
         self.eligibility_age = np.zeros((e, m), dtype=np.uint16)
         self.plasticity_flags = np.zeros((e, m), dtype=np.uint8)
         self.eligibility_last_tick = np.full(e, -1, dtype=np.int64)
@@ -223,6 +229,8 @@ class SubjectVMStorage:
         self.feedback_fact[rows] = 0.0
         self.node_eligibility_gate[rows] = 0.0
         self.node_eligibility_value[rows] = 0.0
+        self.node_eligibility_fast_value[rows] = 0.0
+        self.node_eligibility_temporal_mix[rows] = 0.0
         self.node_eligibility_age[rows] = 0
         self.node_plasticity_flags[rows] = 0
         self.eligibility_last_tick[rows] = -1
@@ -238,7 +246,9 @@ class SubjectVMStorage:
             self.edge_bandwidth[rows] = 0.0
             self.edge_phase_mask[rows] = 0
             self.edge_eligibility_gate[rows] = 0.0
+            self.edge_eligibility_temporal_mix[rows] = 0.0
             self.eligibility_value[rows] = 0.0
+            self.eligibility_fast_value[rows] = 0.0
             self.eligibility_age[rows] = 0
             self.plasticity_flags[rows] = 0
 
@@ -306,6 +316,7 @@ class SubjectVMStorage:
             "node_feedback_port",
             "node_feedback_gate",
             "node_eligibility_gate",
+            "node_eligibility_temporal_mix",
             "node_plasticity_flags",
             "edge_expressed",
             "edge_region",
@@ -316,6 +327,7 @@ class SubjectVMStorage:
             "edge_bandwidth",
             "edge_phase_mask",
             "edge_eligibility_gate",
+            "edge_eligibility_temporal_mix",
             "plasticity_flags",
         )
 
@@ -421,6 +433,10 @@ class SubjectVMStorage:
             "feedback_action_id",
             "feedback_fact",
             "edge_learned_forward_gate_delta",
+            "node_eligibility_fast_value",
+            "node_eligibility_temporal_mix",
+            "eligibility_fast_value",
+            "edge_eligibility_temporal_mix",
         ) + names[insertion:]
 
     def snapshot_state(self) -> dict[str, Any]:
@@ -445,7 +461,7 @@ class SubjectVMStorage:
     ) -> "SubjectVMStorage":
         schema = payload.get("schema")
         if schema not in {
-            STORAGE_SCHEMA, STORAGE_SCHEMA_V8, STORAGE_SCHEMA_V7, STORAGE_SCHEMA_V6, STORAGE_SCHEMA_V5, STORAGE_SCHEMA_V4, STORAGE_SCHEMA_V3, STORAGE_SCHEMA_V2, STORAGE_SCHEMA_V1
+            STORAGE_SCHEMA, STORAGE_SCHEMA_V9, STORAGE_SCHEMA_V8, STORAGE_SCHEMA_V7, STORAGE_SCHEMA_V6, STORAGE_SCHEMA_V5, STORAGE_SCHEMA_V4, STORAGE_SCHEMA_V3, STORAGE_SCHEMA_V2, STORAGE_SCHEMA_V1
         }:
             raise ValueError("unsupported subject_vm storage snapshot schema")
         if schema == STORAGE_SCHEMA_V1 and cfg.activation_enabled:
@@ -488,7 +504,14 @@ class SubjectVMStorage:
             # with zero acquired deltas while preserving all structural fields.
             names = result.snapshot_array_names()
             names = tuple(name for name in names if name not in {
-                "node_learned_bias_delta", "edge_learned_forward_gate_delta"
+                "node_learned_bias_delta", "edge_learned_forward_gate_delta",
+                "node_eligibility_fast_value", "node_eligibility_temporal_mix",
+                "eligibility_fast_value", "edge_eligibility_temporal_mix",
+            })
+        elif schema == STORAGE_SCHEMA_V9:
+            names = tuple(name for name in result.snapshot_array_names() if name not in {
+                "node_eligibility_fast_value", "node_eligibility_temporal_mix",
+                "eligibility_fast_value", "edge_eligibility_temporal_mix",
             })
         else:
             names = result.snapshot_array_names()
@@ -761,15 +784,30 @@ class SubjectVMStorage:
         for name in (
             "node_eligibility_gate",
             "node_eligibility_value",
+            "node_eligibility_fast_value",
+            "node_eligibility_temporal_mix",
             "edge_eligibility_gate",
             "eligibility_value",
+            "eligibility_fast_value",
+            "edge_eligibility_temporal_mix",
         ):
             if np.any(~np.isfinite(getattr(self, name))):
                 raise ValueError(f"subject_vm {name} must be finite")
         if np.any(np.abs(self.node_eligibility_value) > cfg.clip) or np.any(
             np.abs(self.eligibility_value) > cfg.clip
+        ) or np.any(np.abs(self.node_eligibility_fast_value) > cfg.clip) or np.any(
+            np.abs(self.eligibility_fast_value) > cfg.clip
         ):
             raise ValueError("subject_vm local eligibility exceeds configured clip")
+        if cfg.temporal_basis_schema == SUBJECT_VM_ELIGIBILITY_TEMPORAL_BASIS_DUAL_SCHEMA:
+            if np.any(np.abs(self.node_eligibility_temporal_mix) > cfg.temporal_mix_clip) or np.any(
+                np.abs(self.edge_eligibility_temporal_mix) > cfg.temporal_mix_clip
+            ):
+                raise ValueError("subject_vm eligibility temporal mix exceeds configured clip")
+        elif np.any(self.node_eligibility_fast_value) or np.any(self.eligibility_fast_value) or np.any(
+            self.node_eligibility_temporal_mix
+        ) or np.any(self.edge_eligibility_temporal_mix):
+            raise ValueError("scalar subject_vm eligibility cannot carry temporal basis state")
         if np.any(self.node_eligibility_age > cfg.max_age_ticks) or np.any(
             self.eligibility_age > cfg.max_age_ticks
         ):
@@ -778,8 +816,8 @@ class SubjectVMStorage:
             self.plasticity_flags & ~SUPPORTED_PLASTICITY_FLAGS
         ):
             raise ValueError("subject_vm local eligibility has unsupported flags")
-        node_active = self.node_eligibility_value != 0.0
-        edge_active = self.eligibility_value != 0.0
+        node_active = (self.node_eligibility_value != 0.0) | (self.node_eligibility_fast_value != 0.0)
+        edge_active = (self.eligibility_value != 0.0) | (self.eligibility_fast_value != 0.0)
         if np.any(node_active & ~self.node_expressed) or np.any(
             node_active
             & ((self.node_plasticity_flags & LOCAL_ELIGIBILITY_FLAG) == 0)
@@ -789,8 +827,8 @@ class SubjectVMStorage:
             edge_active & ((self.plasticity_flags & LOCAL_ELIGIBILITY_FLAG) == 0)
         ):
             raise ValueError("edge eligibility requires an expressed flagged edge")
-        zero_nodes = self.node_eligibility_value == 0.0
-        zero_edges = self.eligibility_value == 0.0
+        zero_nodes = (self.node_eligibility_value == 0.0) & (self.node_eligibility_fast_value == 0.0)
+        zero_edges = (self.eligibility_value == 0.0) & (self.eligibility_fast_value == 0.0)
         if np.any(self.node_eligibility_age[zero_nodes] != 0) or np.any(
             self.eligibility_age[zero_edges] != 0
         ):

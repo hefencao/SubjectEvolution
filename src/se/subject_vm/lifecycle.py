@@ -519,12 +519,19 @@ def _mutate_feedback_plasticity_row(
         if active and _draw(seed, 103) < float(cfg.disable_probability):
             storage.node_plasticity_flags[child_row, node] &= np.uint8(~1 & 0xFF)
             storage.node_eligibility_gate[child_row, node] = np.float32(0.0)
+            storage.node_eligibility_temporal_mix[child_row, node] = np.float32(0.0)
             accounting.disabled_carriers += 1
         else:
             storage.node_plasticity_flags[child_row, node] |= np.uint8(1)
             storage.node_eligibility_gate[child_row, node] = np.float32(
                 _nonzero_gate(cfg, seed, 104, float(storage.node_eligibility_gate[child_row, node]))
             )
+            if storage.cfg.eligibility.temporal_mix_clip > 0.0:
+                mix = float(storage.node_eligibility_temporal_mix[child_row, node]) + float(cfg.gate_mutation_std) * _signed_unit(seed, 105)
+                storage.node_eligibility_temporal_mix[child_row, node] = np.float32(
+                    np.clip(mix, -float(storage.cfg.eligibility.temporal_mix_clip), float(storage.cfg.eligibility.temporal_mix_clip))
+                )
+                accounting.node_temporal_mix_mutations += 1
         accounting.node_eligibility_mutations += 1
         changed = True
     expressed_edges = np.flatnonzero(storage.edge_expressed[child_row])
@@ -534,12 +541,19 @@ def _mutate_feedback_plasticity_row(
         if active and _draw(seed, 108) < float(cfg.disable_probability):
             storage.plasticity_flags[child_row, edge] &= np.uint8(~1 & 0xFF)
             storage.edge_eligibility_gate[child_row, edge] = np.float32(0.0)
+            storage.edge_eligibility_temporal_mix[child_row, edge] = np.float32(0.0)
             accounting.disabled_carriers += 1
         else:
             storage.plasticity_flags[child_row, edge] |= np.uint8(1)
             storage.edge_eligibility_gate[child_row, edge] = np.float32(
                 _nonzero_gate(cfg, seed, 109, float(storage.edge_eligibility_gate[child_row, edge]))
             )
+            if storage.cfg.eligibility.temporal_mix_clip > 0.0:
+                mix = float(storage.edge_eligibility_temporal_mix[child_row, edge]) + float(cfg.gate_mutation_std) * _signed_unit(seed, 110)
+                storage.edge_eligibility_temporal_mix[child_row, edge] = np.float32(
+                    np.clip(mix, -float(storage.cfg.eligibility.temporal_mix_clip), float(storage.cfg.eligibility.temporal_mix_clip))
+                )
+                accounting.edge_temporal_mix_mutations += 1
         accounting.edge_eligibility_mutations += 1
         changed = True
     if changed:

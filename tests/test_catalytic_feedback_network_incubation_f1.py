@@ -4,6 +4,7 @@ from dataclasses import replace
 from pathlib import Path
 
 import numpy as np
+import pytest
 
 from se.policy import Action
 from se.runtime.sim import Simulation
@@ -270,7 +271,7 @@ def test_f1_short_development_has_ordinary_access_and_real_feedback_updates(tmp_
         assert 0.0 <= float(cause["exact_response_conditioning_fraction"]) <= 1.0
 
     temporal = row["temporal_eligibility_mixing_audit"]
-    assert temporal["schema"] == "observer-temporal-eligibility-mixing-v2"
+    assert temporal["schema"] == "observer-temporal-eligibility-mixing-v3"
     assert temporal["paired_responder_phase_observations"] > 0
     assert temporal["response_mark_carriers"] > 0
     assert temporal["contest_mark_carriers"] > 0
@@ -279,6 +280,21 @@ def test_f1_short_development_has_ordinary_access_and_real_feedback_updates(tmp_
     assert temporal["changes_eligibility_state"] is False
     assert temporal["response_carrier_remixed_fraction"] is not None
     assert 0.0 <= float(temporal["response_carrier_remixed_fraction"]) <= 1.0
+
+    temporal_structure = row["initial_temporal_basis_structure_audit"]
+    assert temporal_structure["schema"] == "f1-role-neutral-temporal-basis-structure-audit-v1"
+    assert temporal_structure["eligibility_temporal_basis_schema"] == "dual-exponential-role-neutral-basis-v1"
+    assert temporal_structure["slow_decay"] == pytest.approx(0.75)
+    assert temporal_structure["fast_decay"] == pytest.approx(0.75**2)
+    assert temporal_structure["adjacent_age_basis_abs_determinant"] == pytest.approx(0.75**4 * 0.25)
+    assert temporal_structure["adjacent_age_basis_linearly_independent"] is True
+    assert temporal_structure["nonzero_temporal_mix_carriers"] > 0
+    assert temporal_structure["positive_temporal_mix_carriers"] > 0
+    assert temporal_structure["negative_temporal_mix_carriers"] > 0
+    assert temporal_structure["subject_visible"] is False
+    assert temporal_structure["policy_consumer"] is False
+    assert temporal_structure["reward_or_value_semantics"] is False
+    assert temporal_structure["phase_or_event_identity"] is False
     specificity = row["feedback_modulation_specificity_audit"]
     assert specificity["schema"] == "observer-interaction-conditioned-modulation-specificity-v3"
     assert specificity["subject_visible"] is False
@@ -309,7 +325,7 @@ def test_f1_short_development_has_ordinary_access_and_real_feedback_updates(tmp_
 
 def test_f1_temporal_eligibility_mixing_finalizer_is_observer_only() -> None:
     audit = {
-        "schema": "observer-temporal-eligibility-mixing-v2",
+        "schema": "observer-temporal-eligibility-mixing-v3",
         "paired_responder_phase_observations": 2,
         "response_mark_carriers": 4,
         "contest_mark_carriers": 3,

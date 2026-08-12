@@ -16,6 +16,7 @@ from dataclasses import dataclass
 
 import numpy as np
 
+from .config import SUBJECT_VM_ELIGIBILITY_TEMPORAL_BASIS_DUAL_SCHEMA
 from .storage import LOCAL_ELIGIBILITY_FLAG, SubjectVMStorage
 
 
@@ -46,6 +47,8 @@ class SubjectVMFeedbackPlasticityAccounting:
     mutated_births: int = 0
     node_eligibility_mutations: int = 0
     edge_eligibility_mutations: int = 0
+    node_temporal_mix_mutations: int = 0
+    edge_temporal_mix_mutations: int = 0
     disabled_carriers: int = 0
     activation_rows: int = 0
     routed_feedback_rows: int = 0
@@ -89,6 +92,8 @@ def apply_distributed_feedback_plasticity(
     prior_node_eligibility: np.ndarray,
     prior_edge_eligibility: np.ndarray,
     tick: int,
+    prior_node_eligibility_fast: np.ndarray | None = None,
+    prior_edge_eligibility_fast: np.ndarray | None = None,
 ) -> SubjectVMFeedbackPlasticityBatch:
     """Apply graph-generated modulation to all prior local eligibility carriers.
 
@@ -106,13 +111,17 @@ def apply_distributed_feedback_plasticity(
     feedback = np.asarray(feedback_values, dtype=np.float32)
     node_prior = np.asarray(prior_node_eligibility, dtype=np.float32)
     edge_prior = np.asarray(prior_edge_eligibility, dtype=np.float32)
+    node_fast = np.zeros_like(node_prior) if prior_node_eligibility_fast is None else np.asarray(prior_node_eligibility_fast, dtype=np.float32)
+    edge_fast = np.zeros_like(edge_prior) if prior_edge_eligibility_fast is None else np.asarray(prior_edge_eligibility_fast, dtype=np.float32)
     if feedback.ndim != 2 or feedback.shape[0] != normalized.size:
         raise ValueError("feedback plasticity feedback batch must align with rows")
     if node_prior.shape != (normalized.size, storage.node_capacity):
         raise ValueError("feedback plasticity prior node eligibility shape mismatch")
     if edge_prior.shape != (normalized.size, storage.edge_capacity):
         raise ValueError("feedback plasticity prior edge eligibility shape mismatch")
-    if np.any(~np.isfinite(feedback)) or np.any(~np.isfinite(node_prior)) or np.any(~np.isfinite(edge_prior)):
+    if node_fast.shape != node_prior.shape or edge_fast.shape != edge_prior.shape:
+        raise ValueError("feedback plasticity temporal basis shape mismatch")
+    if np.any(~np.isfinite(feedback)) or np.any(~np.isfinite(node_prior)) or np.any(~np.isfinite(edge_prior)) or np.any(~np.isfinite(node_fast)) or np.any(~np.isfinite(edge_fast)):
         raise ValueError("feedback plasticity inputs must be finite")
 
     nrows = normalized.size
@@ -141,15 +150,20 @@ def apply_distributed_feedback_plasticity(
         if mod == 0.0:
             continue
 
+        node_effective = node_prior[batch_index].astype(np.float64)
+        edge_effective = edge_prior[batch_index].astype(np.float64)
+        if storage.cfg.eligibility.temporal_basis_schema == SUBJECT_VM_ELIGIBILITY_TEMPORAL_BASIS_DUAL_SCHEMA:
+            node_effective = node_effective + storage.node_eligibility_temporal_mix[row].astype(np.float64) * node_fast[batch_index].astype(np.float64)
+            edge_effective = edge_effective + storage.edge_eligibility_temporal_mix[row].astype(np.float64) * edge_fast[batch_index].astype(np.float64)
         node_mask = (
             expressed_nodes
             & ((storage.node_plasticity_flags[row] & LOCAL_ELIGIBILITY_FLAG) != 0)
-            & (node_prior[batch_index] != 0.0)
+            & (node_effective != 0.0)
         )
         edge_mask = (
             storage.edge_expressed[row]
             & ((storage.plasticity_flags[row] & LOCAL_ELIGIBILITY_FLAG) != 0)
-            & (edge_prior[batch_index] != 0.0)
+            & (edge_effective != 0.0)
         )
         node_indices = np.flatnonzero(node_mask)
         edge_indices = np.flatnonzero(edge_mask)
@@ -157,12 +171,12 @@ def apply_distributed_feedback_plasticity(
             continue
 
         node_delta = (
-            node_prior[batch_index, node_indices].astype(np.float64)
+            node_effective[node_indices]
             * mod
             * float(cfg.step_scale)
         )
         edge_delta = (
-            edge_prior[batch_index, edge_indices].astype(np.float64)
+            edge_effective[edge_indices]
             * mod
             * float(cfg.step_scale)
         )
