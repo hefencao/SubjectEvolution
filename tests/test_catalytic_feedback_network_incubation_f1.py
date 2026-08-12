@@ -71,6 +71,14 @@ def test_f1_route_a_disables_legacy_knowledge_evaluator_and_keeps_eight_actions(
     assert cfg.knowledge.sparse_selection_enabled is False
     assert cfg.policy.schema == "inherited-linear-policy-v1"
     assert cfg.policy.mutation_probability == 0.0
+    assert cfg.subject_vm.topology_evolution.enabled is True
+    assert cfg.subject_vm.topology_evolution.mutation_probability == p.ecological_topology_mutation_probability
+    assert cfg.subject_vm.topology_evolution.node_expression_probability == 0.0
+    assert cfg.subject_vm.topology_evolution.edge_expression_probability == 0.0
+    assert cfg.subject_vm.topology_evolution.node_output_probability == 0.0
+    assert cfg.subject_vm.topology_evolution.node_operator_probability == p.ecological_topology_field_mutation_probability
+    assert cfg.subject_vm.topology_evolution.edge_routing_probability == p.ecological_topology_field_mutation_probability
+    assert cfg.subject_vm.topology_evolution.edge_parameter_probability == p.ecological_topology_field_mutation_probability
     assert cfg.subject_vm.feedback_ingress.evolution.enabled is True
     assert cfg.subject_vm.feedback_ingress.evolution.mutation_probability == p.ecological_feedback_mutation_probability
     assert cfg.subject_vm.feedback_plasticity.enabled is True
@@ -85,12 +93,16 @@ def test_f1_standing_variation_and_ecological_mutation_use_distinct_timescales()
     p = Parameters()
     standing = _subject_vm_config(p, plasticity_enabled=True, mutation_profile="standing")
     ecological = _subject_vm_config(p, plasticity_enabled=True, mutation_profile="ecological")
+    assert standing.topology_evolution.mutation_probability == p.standing_topology_mutation_probability
     assert standing.feedback_ingress.evolution.mutation_probability == p.standing_feedback_mutation_probability
     assert standing.feedback_plasticity.evolution.mutation_probability == p.standing_plasticity_mutation_probability
+    assert ecological.topology_evolution.mutation_probability == p.ecological_topology_mutation_probability
     assert ecological.feedback_ingress.evolution.mutation_probability == p.ecological_feedback_mutation_probability
     assert ecological.feedback_plasticity.evolution.mutation_probability == p.ecological_plasticity_mutation_probability
+    assert ecological.topology_evolution.mutation_probability < standing.topology_evolution.mutation_probability
     assert ecological.feedback_ingress.evolution.mutation_probability < standing.feedback_ingress.evolution.mutation_probability
     assert ecological.feedback_plasticity.evolution.mutation_probability < standing.feedback_plasticity.evolution.mutation_probability
+    assert p.ecological_topology_mutation_probability == 0.01
     assert p.ecological_feedback_mutation_probability == 0.01
     assert p.ecological_plasticity_mutation_probability == 0.01
 
@@ -121,6 +133,13 @@ def test_f1_neutral_standing_variation_is_structural_and_leaves_dynamic_eligibil
     assert result["uses_attribution_selector"] is False
     assert result["all_action_outputs_once"] is True
     assert result["generation_records"][-1]["subjects_with_both"] > 0
+    topology = result["topology_accounting"]
+    assert topology["mutated_births"] > 0
+    assert topology["node_operator_mutations"] + topology["node_phase_mutations"] > 0
+    assert topology["edge_routing_mutations"] + topology["edge_parameter_mutations"] > 0
+    assert topology["node_expression_mutations"] == 0
+    assert topology["node_output_mutations"] == 0
+    assert topology["edge_expression_mutations"] == 0
     np.testing.assert_array_equal(sim.entities.energy, pre_energy)
     np.testing.assert_array_equal(sim.entities.resource_store, pre_resources)
     assert not np.any(storage.node_eligibility_value[rows])
@@ -162,10 +181,21 @@ def test_f1_short_development_has_ordinary_access_and_real_feedback_updates(tmp_
     assert row["quiet_slots"] > 0
     assert row["study_helper"]["resource_access_after_contest_uses_ordinary_oi1_only"] is True
     assert row["study_helper"]["access_phase_stages_current_carrier_only"] is True
+    assert row["study_helper"]["quiet_contest_slots_preserve_carrier_object_geometry"] is True
+    phase = row["phase_physical_delta_audit"]
+    assert phase["response"]["custody_contested_transition_losses"] == 0
+    assert phase["access"]["custody_contested_transition_losses"] == 0
+    assert phase["access"]["interaction_contested_access_losses"] == 0
+    assert phase["access"]["custody_loss_actor_was_not_staged_carrier"] == 0
     assert row["study_helper"]["fixed_material_budget_is_population_independent"] is True
     assert row["study_helper"]["material_flux_matches_scaled_cat_r0_per_world_tick"] is True
     assert row["study_helper"]["material_flux_per_founder_matches_cat_r0"] is True
     assert row["study_helper"]["ecological_learning_structure_mutation_enabled"] is True
+    assert row["study_helper"]["feedback_network_dynamics_evolution_enabled"] is True
+    assert row["study_helper"]["topology_node_expression_mutation_enabled"] is False
+    assert row["study_helper"]["topology_edge_expression_mutation_enabled"] is False
+    assert row["study_helper"]["topology_action_output_identity_mutation_enabled"] is False
+    assert row["topology_evolution_accounting"]["maintenance_rows"] > 0
     assert row["study_helper"]["lifetime_acquired_parameter_delta_inherited"] is False
     assert row["final_lifetime_acquired_delta_l1"] > 0.0
     assert row["material_reset_events"] == row["world_ticks"] * p.objects_per_cycle
@@ -221,6 +251,14 @@ def test_f1_short_development_has_ordinary_access_and_real_feedback_updates(tmp_
     assert len(readout["response_action_fingerprint"]) == 64
     assert readout["subject_visible"] is False
     assert readout["policy_consumer"] is False
+    modulation = row["feedback_modulation_audit"]
+    assert modulation["subject_visible"] is False
+    assert modulation["policy_consumer"] is False
+    assert modulation["phases"]["response"]["routed_rows"] > 0
+    mediation = row["acquired_parameter_mediation_audit"]
+    assert mediation["subject_visible"] is False
+    assert mediation["policy_consumer"] is False
+    assert mediation["response_observations"] > 0
 
 
 def test_f1_development_reports_paired_response_action_divergence_without_serializing_words(tmp_path: Path) -> None:
@@ -284,3 +322,4 @@ def test_f1_write_cut_keeps_learning_substrate_and_reverts_only_acquired_delta(t
     assert row["study_helper"]["ecological_learning_structure_mutation_enabled"] is True
     assert len(row["trajectory"]) >= 2
     assert row["trajectory"][-1]["learning_structure_diversity"]["distinct_learning_structure_signatures"] > 0
+    assert "topology_mutation_accounting" in row["trajectory"][-1]

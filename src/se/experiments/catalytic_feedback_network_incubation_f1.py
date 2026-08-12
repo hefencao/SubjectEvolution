@@ -17,10 +17,11 @@ requester contested-access integrity loss, metabolism, birth and death.
 A role-neutral eight-node/eight-edge scaffold is reused only as study standing
 variation.  Before ecological selection, each founder lineage undergoes three
 outcome-free mutation-only inheritance steps in a temporary SubjectVMRuntime.
-The resulting feedback ports and local plasticity participation are copied into
-founders.  During the ecological panel the same identity-derived hereditary
-mutation owner remains active, so selection has an ongoing supply of generic
-feedback-routing and local-plasticity structural variation. Lifetime learned
+The resulting recurrent dynamics, feedback ports and local plasticity participation
+are copied into founders.  During the ecological panel the existing SG-06A
+identity-derived topology owner plus feedback/plasticity owners remain active at
+low mutation incidence, so selection has an ongoing supply of generic network
+dynamics, feedback-routing and local-plasticity structural variation. Lifetime learned
 node/edge deltas are phenotype state and reset at birth; only the learning
 structure is heritable. The plasticity-write-cut arm keeps the same learning
 substrate, mutation owner and physical update cost, but the study intervention
@@ -69,7 +70,9 @@ from ..subject_vm.config import (
 )
 from ..subject_vm.storage import LOCAL_ELIGIBILITY_FLAG
 from ..subjects.object_custody_action import SUBJECT_OBJECT_CUSTODY_ACTION_SCHEMA
-from ..env.object_custody import ObjectCustodyMode, ObjectCustodyTransition
+from ..env.object_custody import (
+    ObjectCustodyMode, ObjectCustodyTransition, ObjectCustodyTransitionFailure,
+)
 from .subject_vm_feedback_mixing_standing_variation import (
     Parameters as MixingParameters,
     _subject_vm_config as _mixing_subject_vm_config,
@@ -79,7 +82,7 @@ from .subject_vm_topology_evolution_sg06a_source_health import SAFE_ENERGY_PER_C
 from .subject_vm_short_paired_study import _write_json
 
 STAGE = "FB-F1"
-DEVELOPMENT_SCHEMA = "se-catalytic-feedback-network-incubation-f1-development-v4"
+DEVELOPMENT_SCHEMA = "se-catalytic-feedback-network-incubation-f1-development-v5"
 STANDING_VARIATION_SCHEMA = "selector-free-feedback-learning-standing-variation-v1"
 ARMS = ("intact-lifetime-plasticity", "plasticity-write-cut")
 DEVELOPMENT_SEEDS = (5201, 5202, 5203, 5204)
@@ -115,18 +118,29 @@ class Parameters:
     standing_feedback_mutation_probability: float = 0.75
     standing_feedback_field_mutation_probability: float = 0.65
     standing_plasticity_mutation_probability: float = 0.75
+    # The feedback network itself must also vary.  Reuse the already-qualified
+    # SG-06A role-neutral topology owner, but keep node/edge expression and
+    # Action-output identity fixed so all eight ordinary Actions stay represented.
+    standing_topology_mutation_probability: float = 0.75
+    standing_topology_field_mutation_probability: float = 0.65
     # Ordinary ecological inheritance must preserve selected structures while
     # still supplying new variants.  Use the project's generic per-birth
     # inherited-policy mutation incidence (1%) rather than the bootstrap rate.
     ecological_feedback_mutation_probability: float = 0.01
     ecological_feedback_field_mutation_probability: float = 0.65
     ecological_plasticity_mutation_probability: float = 0.01
+    ecological_topology_mutation_probability: float = 0.01
+    ecological_topology_field_mutation_probability: float = 0.65
     node_eligibility_probability: float = 0.50
     edge_eligibility_probability: float = 0.50
     eligibility_disable_probability: float = 0.05
     gate_mutation_std: float = 0.25
     gate_min: float = -1.5
     gate_max: float = 1.5
+    topology_bandwidth_mutation_std: float = 0.25
+    topology_bandwidth_min: float = 0.25
+    topology_bandwidth_max: float = 2.0
+    topology_max_activation_phase: int = 3
     eligibility_decay: float = 0.75
     eligibility_clip: float = 4.0
     eligibility_max_age_ticks: int = 4
@@ -163,6 +177,14 @@ class Parameters:
             raise ValueError("F1 A9/A6 reception lifecycle changed")
         if self.feedback_max_paths != 4:
             raise ValueError("F1 feedback path bound changed")
+        if (self.standing_topology_mutation_probability, self.standing_topology_field_mutation_probability) != (0.75, 0.65):
+            raise ValueError("F1 standing topology mutation contract changed")
+        if (self.ecological_topology_mutation_probability, self.ecological_topology_field_mutation_probability) != (0.01, 0.65):
+            raise ValueError("F1 ecological topology mutation contract changed")
+        if (self.topology_bandwidth_mutation_std, self.topology_bandwidth_min, self.topology_bandwidth_max) != (0.25, 0.25, 2.0):
+            raise ValueError("F1 topology bandwidth mutation contract changed")
+        if self.topology_max_activation_phase != 3:
+            raise ValueError("F1 topology activation-phase bound changed")
         if self.diagnostic_interval_cycles < 1:
             raise ValueError("F1 diagnostic_interval_cycles must be positive")
 
@@ -241,14 +263,20 @@ def _subject_vm_config(
         feedback_probability = p.standing_feedback_mutation_probability
         field_probability = p.standing_feedback_field_mutation_probability
         plasticity_probability = p.standing_plasticity_mutation_probability
+        topology_probability = p.standing_topology_mutation_probability
+        topology_field_probability = p.standing_topology_field_mutation_probability
     elif mutation_profile == "ecological":
         feedback_probability = p.ecological_feedback_mutation_probability
         field_probability = p.ecological_feedback_field_mutation_probability
         plasticity_probability = p.ecological_plasticity_mutation_probability
+        topology_probability = p.ecological_topology_mutation_probability
+        topology_field_probability = p.ecological_topology_field_mutation_probability
     elif mutation_profile == "none":
         feedback_probability = 0.0
         field_probability = 0.0
         plasticity_probability = 0.0
+        topology_probability = 0.0
+        topology_field_probability = 0.0
     else:
         raise ValueError(f"unsupported learning-structure mutation profile: {mutation_profile!r}")
 
@@ -264,9 +292,35 @@ def _subject_vm_config(
         gate_min=p.gate_min,
         gate_max=p.gate_max,
     )
+    topology_evolution = replace(
+        base.topology_evolution,
+        enabled=True,
+        mutation_probability=float(topology_probability),
+        # Preserve the registered eight-node/eight-edge carrier geometry and
+        # one output coordinate per Action.  Evolution changes the network
+        # dynamics, not Action availability or identity.
+        node_expression_probability=0.0,
+        node_operator_probability=(float(topology_field_probability) if topology_probability > 0.0 else 0.0),
+        node_phase_probability=(float(topology_field_probability) if topology_probability > 0.0 else 0.0),
+        node_input_probability=0.0,
+        node_output_probability=0.0,
+        edge_expression_probability=0.0,
+        edge_routing_probability=(float(topology_field_probability) if topology_probability > 0.0 else 0.0),
+        edge_parameter_probability=(float(topology_field_probability) if topology_probability > 0.0 else 0.0),
+        gate_mutation_std=p.gate_mutation_std,
+        gate_min=p.gate_min,
+        gate_max=p.gate_max,
+        bandwidth_mutation_std=p.topology_bandwidth_mutation_std,
+        bandwidth_min=p.topology_bandwidth_min,
+        bandwidth_max=p.topology_bandwidth_max,
+        max_activation_phase=p.topology_max_activation_phase,
+        max_expressed_nodes=8,
+        max_expressed_edges=8,
+    )
     cfg = replace(
         base,
         schema=SUBJECT_VM_STAGE3B_SCHEMA,
+        topology_evolution=topology_evolution,
         trace=SubjectVMTraceConfig(
             schema=SUBJECT_VM_TRACE_SCHEMA,
             event_schema=SUBJECT_VM_OBJECTIVE_EVENT_SCHEMA,
@@ -598,6 +652,197 @@ def _finalize_policy_readout_audit(audit: dict[str, Any]) -> dict[str, Any]:
     return result
 
 
+def _new_phase_physical_delta_audit() -> dict[str, Any]:
+    return {
+        phase: {
+            "world_steps": 0,
+            "custody_transition_attempts": 0,
+            "custody_transition_successes": 0,
+            "custody_contested_transition_losses": 0,
+            "interaction_transfer_attempts": 0,
+            "interaction_contested_access_losses": 0,
+            "custody_loss_actor_was_target_precarrier": 0,
+            "custody_loss_actor_was_any_staged_carrier": 0,
+            "custody_loss_actor_was_not_staged_carrier": 0,
+        }
+        for phase in ("response", "contest", "access")
+    }
+
+
+def _physical_audit_snapshot(sim: Simulation) -> dict[str, int]:
+    custody = sim.environment.object_custody_system.audit_payload()
+    interaction = sim.subject_object_interaction_system.audit_payload()
+    return {
+        "custody_transition_attempts": int(custody["endogenous_transition_attempts"]),
+        "custody_transition_successes": int(custody["endogenous_transition_successes"]),
+        "custody_contested_transition_losses": int(custody["endogenous_contested_transition_losses"]),
+        "interaction_transfer_attempts": int(interaction["transfer_attempts"]),
+        "interaction_contested_access_losses": int(
+            interaction["rejected_by_reason"]["contested_access_lost"]
+        ),
+    }
+
+
+def _record_phase_physical_delta(
+    audit: dict[str, Any],
+    *,
+    phase: str,
+    before: dict[str, int],
+    after: dict[str, int],
+) -> None:
+    bucket = audit[phase]
+    bucket["world_steps"] = int(bucket["world_steps"]) + 1
+    for key in before:
+        delta = int(after[key]) - int(before[key])
+        if delta < 0:
+            raise RuntimeError(f"F1 phase physical audit counter regressed: {phase}:{key}")
+        bucket[key] = int(bucket[key]) + delta
+
+
+def _new_acquired_parameter_mediation_audit() -> dict[str, Any]:
+    return {
+        "response_observations": 0,
+        "rows_with_any_acquired_delta": 0,
+        "rows_with_output_node_bias_delta": 0,
+        "all_node_bias_delta_abs_sum": 0.0,
+        "output_node_bias_delta_abs_sum": 0.0,
+        "nonoutput_node_bias_delta_abs_sum": 0.0,
+        "edge_gate_delta_abs_sum": 0.0,
+        "output_node_bias_delta_abs_max": 0.0,
+        "edge_gate_delta_abs_max": 0.0,
+        "output_node_bias_delta_abs_sum_by_action": [0.0] * len(Action),
+        "subject_visible": False,
+        "policy_consumer": False,
+        "subject_graph_consumer": False,
+        "random_stream_consumer": False,
+        "reward_or_value_semantics": False,
+    }
+
+
+def _observe_acquired_parameter_mediation(
+    audit: dict[str, Any],
+    sim: Simulation,
+    *,
+    responder_ids: list[int],
+) -> None:
+    storage = sim.subject_vm.storage
+    if storage is None:
+        return
+    for entity_id in responder_ids:
+        row = _row_for_id(sim, int(entity_id))
+        if row is None:
+            continue
+        audit["response_observations"] = int(audit["response_observations"]) + 1
+        node_delta = storage.node_learned_bias_delta[row].astype(np.float64)
+        edge_delta = storage.edge_learned_forward_gate_delta[row].astype(np.float64)
+        expressed_nodes = storage.node_expressed[row]
+        output_nodes = expressed_nodes & (storage.node_output_port[row] >= 0)
+        nonoutput_nodes = expressed_nodes & ~output_nodes
+        node_abs = np.abs(node_delta)
+        edge_abs = np.abs(edge_delta)
+        all_sum = float(np.sum(node_abs[expressed_nodes], dtype=np.float64))
+        output_sum = float(np.sum(node_abs[output_nodes], dtype=np.float64))
+        nonoutput_sum = float(np.sum(node_abs[nonoutput_nodes], dtype=np.float64))
+        edge_sum = float(np.sum(edge_abs[storage.edge_expressed[row]], dtype=np.float64))
+        if all_sum > 0.0 or edge_sum > 0.0:
+            audit["rows_with_any_acquired_delta"] = int(audit["rows_with_any_acquired_delta"]) + 1
+        if output_sum > 0.0:
+            audit["rows_with_output_node_bias_delta"] = int(audit["rows_with_output_node_bias_delta"]) + 1
+        audit["all_node_bias_delta_abs_sum"] = float(audit["all_node_bias_delta_abs_sum"]) + all_sum
+        audit["output_node_bias_delta_abs_sum"] = float(audit["output_node_bias_delta_abs_sum"]) + output_sum
+        audit["nonoutput_node_bias_delta_abs_sum"] = float(audit["nonoutput_node_bias_delta_abs_sum"]) + nonoutput_sum
+        audit["edge_gate_delta_abs_sum"] = float(audit["edge_gate_delta_abs_sum"]) + edge_sum
+        audit["output_node_bias_delta_abs_max"] = max(
+            float(audit["output_node_bias_delta_abs_max"]),
+            float(np.max(node_abs[output_nodes], initial=0.0)),
+        )
+        audit["edge_gate_delta_abs_max"] = max(
+            float(audit["edge_gate_delta_abs_max"]),
+            float(np.max(edge_abs[storage.edge_expressed[row]], initial=0.0)),
+        )
+        by_action = audit["output_node_bias_delta_abs_sum_by_action"]
+        for node in np.flatnonzero(output_nodes).tolist():
+            action = int(storage.node_output_port[row, node])
+            if 0 <= action < len(Action):
+                by_action[action] = float(by_action[action]) + float(node_abs[node])
+
+
+def _finalize_acquired_parameter_mediation_audit(audit: dict[str, Any]) -> dict[str, Any]:
+    result = dict(audit)
+    rows = int(audit["response_observations"])
+    result["mean_output_node_bias_delta_abs_per_response"] = (
+        float(audit["output_node_bias_delta_abs_sum"]) / rows if rows else 0.0
+    )
+    result["mean_edge_gate_delta_abs_per_response"] = (
+        float(audit["edge_gate_delta_abs_sum"]) / rows if rows else 0.0
+    )
+    result["output_delta_row_fraction"] = (
+        int(audit["rows_with_output_node_bias_delta"]) / rows if rows else 0.0
+    )
+    return result
+
+
+def _new_feedback_modulation_audit() -> dict[str, Any]:
+    return {
+        "schema": "f1-feedback-modulation-audit-v1",
+        "phases": {
+            phase: {
+                "rows": 0,
+                "routed_rows": 0,
+                "nonzero_rows": 0,
+                "positive_rows": 0,
+                "negative_rows": 0,
+                "abs_modulation_sum": 0.0,
+                "abs_modulation_max": 0.0,
+            }
+            for phase in ("response", "contest", "access")
+        },
+    }
+
+
+def _observe_feedback_modulation(audit: dict[str, Any], sim: Simulation, *, phase: str) -> None:
+    """Observer-only read of the already-applied selector-free modulation batch."""
+    batch = sim.subject_vm.last_feedback_plasticity_batch
+    if batch is None:
+        return
+    bucket = audit["phases"][phase]
+    values = np.asarray(batch.modulation, dtype=np.float64)
+    routed = np.asarray(batch.feedback_routed, dtype=bool)
+    bucket["rows"] += int(values.size)
+    bucket["routed_rows"] += int(np.count_nonzero(routed))
+    nonzero = values != 0.0
+    bucket["nonzero_rows"] += int(np.count_nonzero(nonzero))
+    bucket["positive_rows"] += int(np.count_nonzero(values > 0.0))
+    bucket["negative_rows"] += int(np.count_nonzero(values < 0.0))
+    absolute = np.abs(values)
+    bucket["abs_modulation_sum"] += float(np.sum(absolute, dtype=np.float64))
+    if absolute.size:
+        bucket["abs_modulation_max"] = max(
+            float(bucket["abs_modulation_max"]), float(np.max(absolute))
+        )
+
+
+def _finalize_feedback_modulation_audit(audit: dict[str, Any]) -> dict[str, Any]:
+    result = {"schema": audit["schema"], "phases": {}}
+    for phase, raw in audit["phases"].items():
+        bucket = dict(raw)
+        nonzero = int(bucket["nonzero_rows"])
+        routed = int(bucket["routed_rows"])
+        bucket["mean_abs_modulation_per_nonzero_row"] = (
+            float(bucket["abs_modulation_sum"]) / nonzero if nonzero else None
+        )
+        bucket["nonzero_fraction_of_routed"] = (
+            float(nonzero / routed) if routed else None
+        )
+        result["phases"][phase] = bucket
+    result["subject_visible"] = False
+    result["policy_consumer"] = False
+    result["subject_graph_consumer"] = False
+    result["random_stream_consumer"] = False
+    result["reward_or_value_semantics"] = False
+    return result
+
+
 def _refill_once(sim: Simulation, p: Parameters) -> None:
     sim.environment.object_store.material_state[:, :] = np.float32(
         p.material_per_channel_per_object
@@ -679,6 +924,7 @@ def _prime_learning_standing_variation(
     return {
         "schema": STANDING_VARIATION_SCHEMA,
         "bootstrap_schema": bootstrap["schema"],
+        "topology_accounting": asdict(runtime.topology_evolution_accounting),
         "generations": p.standing_variation_generations,
         "uses_world_state": False,
         "uses_outcome": False,
@@ -955,6 +1201,16 @@ def _learning_structure_diversity(sim: Simulation) -> dict[str, Any]:
     counts: dict[bytes, int] = {}
     for row in rows.tolist():
         word = b"".join((
+            # Generic recurrent dynamics are part of the heritable learning
+            # structure in F1-v5, not a frozen experiment scaffold.
+            storage.node_operator_id[row].tobytes(),
+            storage.node_activation_phase[row].tobytes(),
+            storage.node_output_port[row].tobytes(),
+            storage.edge_source[row].tobytes(),
+            storage.edge_target[row].tobytes(),
+            storage.edge_delay[row].tobytes(),
+            storage.edge_forward_gate[row].tobytes(),
+            storage.edge_bandwidth[row].tobytes(),
             storage.node_feedback_port[row].tobytes(),
             storage.node_feedback_gate[row].tobytes(),
             storage.node_plasticity_flags[row].tobytes(),
@@ -981,6 +1237,7 @@ def _trajectory_snapshot(sim: Simulation, *, cycle: int) -> dict[str, Any]:
         "feedback_structure_coordinate_audit": _feedback_structure_coordinate_audit(sim),
         "births": int(sim.total_births),
         "deaths": int(sim.total_deaths),
+        "topology_mutation_accounting": asdict(sim.subject_vm.topology_evolution_accounting),
         "feedback_mutation_accounting": asdict(sim.subject_vm.feedback_ingress_accounting),
         "plasticity_mutation_accounting": asdict(sim.subject_vm.feedback_plasticity_accounting),
     }
@@ -1025,6 +1282,9 @@ def _run_arm(*, seed: int, arm: str, output_root: Path, p: Parameters) -> dict[s
     contest_regime_low_cycles = 0
     response_leverage_raw = _new_response_leverage_audit()
     response_policy_readout_raw = _new_policy_readout_audit()
+    feedback_modulation_raw = _new_feedback_modulation_audit()
+    acquired_parameter_mediation_raw = _new_acquired_parameter_mediation_audit()
+    phase_physical_delta_raw = _new_phase_physical_delta_audit()
 
     for cycle in range(p.cycles):
         high = _regime_high(seed, cycle, p)
@@ -1059,7 +1319,16 @@ def _run_arm(*, seed: int, arm: str, output_root: Path, p: Parameters) -> dict[s
                 sim.entities.y[row] = np.float32(y)
         pre_active = np.flatnonzero(sim.entities.alive).astype(np.int32)
         pre_entity_ids = sim.entities.entity_id[pre_active].copy()
+        _observe_acquired_parameter_mediation(
+            acquired_parameter_mediation_raw, sim, responder_ids=responders
+        )
+        phase_before = _physical_audit_snapshot(sim)
         sim.step()
+        _record_phase_physical_delta(
+            phase_physical_delta_raw, phase="response", before=phase_before,
+            after=_physical_audit_snapshot(sim),
+        )
+        _observe_feedback_modulation(feedback_modulation_raw, sim, phase="response")
         _observe_policy_readout(
             response_policy_readout_raw,
             sim,
@@ -1124,22 +1393,29 @@ def _run_arm(*, seed: int, arm: str, output_root: Path, p: Parameters) -> dict[s
         _refill_once(sim, p)
         material_reset_events += int(store.count)
         for index, entity_id in enumerate(requesters):
-            if index >= store.count or not _contest_slot(seed, cycle, index, p):
+            if index >= store.count:
+                quiet_slots += 1
+                continue
+            # Keep the current carrier at the object's pre-staging location on
+            # every slot.  Otherwise _stage_far() followed by custody sync would
+            # drag quiet-slot attached objects to the common far point and turn
+            # the later access phase into an accidental many-actor contest.
+            x = float(store.x[index])
+            y = float(store.y[index])
+            carrier_id = int(store.carrier_entity_id[index])
+            carrier_row = _row_for_id(sim, carrier_id) if carrier_id else None
+            if carrier_row is not None:
+                sim.entities.x[carrier_row] = np.float32(x)
+                sim.entities.y[carrier_row] = np.float32(y)
+            if not _contest_slot(seed, cycle, index, p):
                 quiet_slots += 1
                 continue
             scheduled_contests += 1
             row = _row_for_id(sim, entity_id)
             if row is None:
                 continue
-            x = float(store.x[index])
-            y = float(store.y[index])
             sim.entities.x[row] = np.float32(x)
             sim.entities.y[row] = np.float32(y)
-            carrier_id = int(store.carrier_entity_id[index])
-            carrier_row = _row_for_id(sim, carrier_id) if carrier_id else None
-            if carrier_row is not None:
-                sim.entities.x[carrier_row] = np.float32(x)
-                sim.entities.y[carrier_row] = np.float32(y)
         for observation in cycle_leverage:
             responder_row = _row_for_id(sim, int(observation["responder_id"]))
             requester_row = _row_for_id(sim, int(observation["requester_id"]))
@@ -1157,7 +1433,13 @@ def _run_arm(*, seed: int, arm: str, output_root: Path, p: Parameters) -> dict[s
                     int(bucket["realized_requester_present_slots"]) + 1
                 )
         sim.environment.sync_object_custody(sim.entities)
+        phase_before = _physical_audit_snapshot(sim)
         sim.step()
+        _record_phase_physical_delta(
+            phase_physical_delta_raw, phase="contest", before=phase_before,
+            after=_physical_audit_snapshot(sim),
+        )
+        _observe_feedback_modulation(feedback_modulation_raw, sim, phase="contest")
         if not intact:
             write_cut_reverted_l1 += _clear_acquired_write(sim)
         phase_lineage = _lineage_health(sim)
@@ -1248,8 +1530,40 @@ def _run_arm(*, seed: int, arm: str, output_root: Path, p: Parameters) -> dict[s
                 np.sum(sim.entities.resource_store[carrier_row], dtype=np.float64)
             )
             original_responder_by_carrier[carrier_id] = int(responder_id)
+        access_precarrier_by_object = {
+            int(store.object_id[index]): int(store.carrier_entity_id[index])
+            for index in range(store.count)
+        }
+        access_staged_carriers = set(before_by_carrier)
         sim.environment.sync_object_custody(sim.entities)
+        phase_before = _physical_audit_snapshot(sim)
         sim.step()
+        _record_phase_physical_delta(
+            phase_physical_delta_raw, phase="access", before=phase_before,
+            after=_physical_audit_snapshot(sim),
+        )
+        access_bucket = phase_physical_delta_raw["access"]
+        for result in sim.last_subject_object_custody_action_results or ():
+            if (
+                not result.success
+                and result.contested
+                and result.failure == ObjectCustodyTransitionFailure.CONTESTED_ACCESS_LOST
+            ):
+                actor = int(result.actor_entity_id)
+                precarrier = int(access_precarrier_by_object.get(int(result.object_id), 0))
+                if actor == precarrier and actor != 0:
+                    access_bucket["custody_loss_actor_was_target_precarrier"] = (
+                        int(access_bucket["custody_loss_actor_was_target_precarrier"]) + 1
+                    )
+                elif actor in access_staged_carriers:
+                    access_bucket["custody_loss_actor_was_any_staged_carrier"] = (
+                        int(access_bucket["custody_loss_actor_was_any_staged_carrier"]) + 1
+                    )
+                else:
+                    access_bucket["custody_loss_actor_was_not_staged_carrier"] = (
+                        int(access_bucket["custody_loss_actor_was_not_staged_carrier"]) + 1
+                    )
+        _observe_feedback_modulation(feedback_modulation_raw, sim, phase="access")
         if not intact:
             write_cut_reverted_l1 += _clear_acquired_write(sim)
         phase_lineage = _lineage_health(sim)
@@ -1368,11 +1682,19 @@ def _run_arm(*, seed: int, arm: str, output_root: Path, p: Parameters) -> dict[s
         "response_policy_output_differential_audit": _finalize_policy_readout_audit(
             response_policy_readout_raw
         ),
+        "feedback_modulation_audit": _finalize_feedback_modulation_audit(
+            feedback_modulation_raw
+        ),
+        "acquired_parameter_mediation_audit": _finalize_acquired_parameter_mediation_audit(
+            acquired_parameter_mediation_raw
+        ),
+        "phase_physical_delta_audit": phase_physical_delta_raw,
         # Private development-only payload removed by run_development after
         # paired action comparison; never serialized into the result JSON.
         "_response_action_words": list(response_policy_readout_raw["action_words"]),
         "interaction_audit": interaction,
         "custody_audit": custody_audit,
+        "topology_evolution_accounting": asdict(sim.subject_vm.topology_evolution_accounting),
         "feedback_accounting": asdict(sim.subject_vm.feedback_ingress_accounting),
         "feedback_plasticity_accounting": asdict(sim.subject_vm.feedback_plasticity_accounting),
         "final_lifetime_acquired_delta_l1": final_lifetime_acquired_delta_l1,
@@ -1390,13 +1712,20 @@ def _run_arm(*, seed: int, arm: str, output_root: Path, p: Parameters) -> dict[s
             "contest_schedule_reads_population_or_fitness": False,
             "resource_access_after_contest_uses_ordinary_oi1_only": True,
             "access_phase_stages_current_carrier_only": True,
+            "quiet_contest_slots_preserve_carrier_object_geometry": True,
             "all_eight_actions_remain_policy_candidates_subject_to_ordinary_masks": True,
             "inherited_linear_policy_strategy_shortcut_neutralized": True,
             "inherited_linear_policy_strategy_mutation_enabled": False,
             "systematic_action_preference_must_come_from_subject_vm_potentials": True,
             "lifetime_acquired_parameter_delta_inherited": False,
             "ecological_learning_structure_mutation_enabled": True,
+            "feedback_network_dynamics_evolution_enabled": True,
+            "topology_node_expression_mutation_enabled": False,
+            "topology_edge_expression_mutation_enabled": False,
+            "topology_action_output_identity_mutation_enabled": False,
             "standing_and_ecological_mutation_timescales_separated": True,
+            "standing_topology_mutation_probability": p.standing_topology_mutation_probability,
+            "ecological_topology_mutation_probability": p.ecological_topology_mutation_probability,
             "standing_feedback_mutation_probability": p.standing_feedback_mutation_probability,
             "ecological_feedback_mutation_probability": p.ecological_feedback_mutation_probability,
             "standing_plasticity_mutation_probability": p.standing_plasticity_mutation_probability,
@@ -1420,6 +1749,12 @@ def _run_arm(*, seed: int, arm: str, output_root: Path, p: Parameters) -> dict[s
             "response_physical_leverage_audit_subject_graph_consumer": False,
             "response_policy_output_differential_audit_subject_visible": False,
             "response_policy_output_differential_audit_policy_consumer": False,
+            "feedback_modulation_audit_subject_visible": False,
+            "feedback_modulation_audit_policy_consumer": False,
+            "acquired_parameter_mediation_audit_subject_visible": False,
+            "acquired_parameter_mediation_audit_policy_consumer": False,
+            "phase_physical_delta_audit_subject_visible": False,
+            "phase_physical_delta_audit_policy_consumer": False,
             "feedback_structure_coordinate_audit_subject_visible": False,
             "feedback_structure_coordinate_audit_policy_consumer": False,
         },
@@ -1480,6 +1815,21 @@ def run_development(
         paired_action_divergences = sum(
             intact_actions[key] != cut_actions[key] for key in shared_slots
         )
+        divergence_by_block: dict[str, dict[str, int | float]] = {}
+        block_width = int(p.diagnostic_interval_cycles)
+        for block_start in range(0, int(p.cycles), block_width):
+            block_end = min(int(p.cycles), block_start + block_width)
+            block_slots = [key for key in shared_slots if block_start <= key[0] < block_end]
+            block_divergences = sum(
+                intact_actions[key] != cut_actions[key] for key in block_slots
+            )
+            divergence_by_block[f"{block_start}:{block_end}"] = {
+                "shared_slots": int(len(block_slots)),
+                "action_divergences": int(block_divergences),
+                "divergence_fraction": (
+                    float(block_divergences / len(block_slots)) if block_slots else 0.0
+                ),
+            }
         by_seed[str(seed)] = {
             "intact_minus_cut_final_alive": int(intact["final_alive"]) - int(cut["final_alive"]),
             "intact_minus_cut_births": int(intact["births"]) - int(cut["births"]),
@@ -1494,6 +1844,7 @@ def run_development(
             ),
             "intact_only_response_slots": int(len(set(intact_actions) - set(cut_actions))),
             "cut_only_response_slots": int(len(set(cut_actions) - set(intact_actions))),
+            "paired_response_divergence_by_cycle_block": divergence_by_block,
         }
     for row in records:
         row.pop("_response_action_words", None)
@@ -1507,7 +1858,7 @@ def run_development(
         "records": records,
         "paired_summary": by_seed,
         "claim_boundary": (
-            "Development only.  This can diagnose exposure, standing-variation, ordinary physical leverage, static-policy-shortcut removal and whether selector-free lifetime plasticity begins to alter behavior/lifecycle.  It cannot qualify reinforcement learning, attribution, ThoughtEvent credit, propagated knowledge or inherited acquired content."
+            "Development only.  This can diagnose exposure, evolvable feedback-network dynamics, standing variation, ordinary physical leverage, static-policy-shortcut removal and whether selector-free lifetime plasticity begins to alter behavior/lifecycle.  It cannot qualify reinforcement learning, attribution, ThoughtEvent credit, propagated knowledge or inherited acquired content."
         ),
     }
     _write_json(output, payload)
