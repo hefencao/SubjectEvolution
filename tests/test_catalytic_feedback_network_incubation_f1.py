@@ -271,12 +271,19 @@ def test_f1_short_development_has_ordinary_access_and_real_feedback_updates(tmp_
         assert 0.0 <= float(cause["exact_response_conditioning_fraction"]) <= 1.0
 
     decision_eligibility = row["sampled_policy_causal_eligibility_audit"]
-    assert decision_eligibility["schema"] == "observer-sampled-policy-causal-eligibility-v1"
+    assert decision_eligibility["schema"] == "observer-sampled-policy-causal-eligibility-v2"
+    assert decision_eligibility["decision_eligibility_schema"] == "sampled-categorical-causal-ancestry-score-v1"
     assert decision_eligibility["commit_batches"] == row["world_ticks"]
     assert decision_eligibility["rows"] > 0
     assert decision_eligibility["eligible_output_nodes"] > 0
     assert decision_eligibility["marked_output_nodes"] > 0
+    assert decision_eligibility["eligible_causal_nodes"] > 0
+    assert decision_eligibility["marked_causal_nodes"] > 0
+    assert decision_eligibility["eligible_causal_edges"] > 0
+    assert decision_eligibility["marked_causal_edges"] > 0
     assert 0.0 < float(decision_eligibility["marked_fraction_of_eligible_output_nodes"]) <= 1.0
+    assert 0.0 < float(decision_eligibility["marked_fraction_of_eligible_causal_nodes"]) <= 1.0
+    assert 0.0 < float(decision_eligibility["marked_fraction_of_eligible_causal_edges"]) <= 1.0
     assert decision_eligibility["commit_after_categorical_sample"] is True
     assert decision_eligibility["sampled_action_fact_consumer"] is True
     assert decision_eligibility["current_policy_reentry_consumer"] is False
@@ -286,7 +293,7 @@ def test_f1_short_development_has_ordinary_access_and_real_feedback_updates(tmp_
     assert decision_eligibility["reward_or_value_semantics"] is False
     assert row["study_helper"]["sampled_policy_decision_eligibility_enabled"] is True
     assert row["study_helper"]["feedback_plasticity_eligibility_source_schema"] == "sampled-policy-decision-v1"
-    assert row["feedback_plasticity_accounting"]["updated_edges"] == 0
+    assert row["feedback_plasticity_accounting"]["updated_edges"] > 0
 
     temporal = row["temporal_eligibility_mixing_audit"]
     assert temporal["schema"] == "observer-temporal-eligibility-mixing-v4"

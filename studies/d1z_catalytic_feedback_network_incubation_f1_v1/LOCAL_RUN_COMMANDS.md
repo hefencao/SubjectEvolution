@@ -2,21 +2,21 @@
 
 本目录只提供执行入口；两条归因路径的设计权威仍是 `docs/THOUGHT_EVENT_LANGUAGE_COGNITION.md`，不得从本文件反推新的局部实验树。
 
-clean-v7 density2 已触发 density stop rule；v11 已修复 interaction-family positional routing；v12 dual-timescale temporal basis 在 512-founder×1024-cycle×8-source long-run 中只把 aggregate paired Action divergence 从 v11 的 `2706/160354=1.6887%` 变为 `2725/160444=1.6984%`，仍低于 clean-v7 的 `1.8295%`，生态方向也继续混合。因此停止第三时间尺度、decay/mix、seed、density 与 horizon rescue。
+v11 已修复 interaction-family positional routing；v12 dual-timescale long-run 仅为 `2725/160444=1.6984%`，因此停止 temporal 参数救援。上传的 v13 512-founder×1024-cycle×8-source long-run 在 post-sample sampled-policy owner 下达到 `3849/140642=2.7367%`，且7/8 source 的 divergence fraction 高于 v12，说明跨 categorical sample 的 causal owner 是真实能力增益；但 alive/birth/resource 仍跨 source 混合，不能资格化适应性选择。
 
-源码 ownership 复审确认旧 local eligibility 在 Subject-VM activation 内、ordinary categorical Action sample **之前**提交，无法表达哪一个 stochastic policy decision 实际跨过 policy→world 因果边界。F1-v13 显式启用默认关闭的 `sampled-categorical-output-score-v1`：ordinary categorical sample 完成后，以 `(one_hot(sampled_action)-p)/temperature` 的 score residual 乘 Action-output node 的局部可微贡献写独立 slow/fast decision eligibility；commit 不读取 world outcome、feedback、response/contest phase、A7/K3 或 reward/value，也不能回流当前 Action。F1-v13 的 feedback plasticity 只读取 prior `sampled-policy-decision-v1` output-node trace，edge/local-activity eligibility 不参与本轮 parameter update，用于隔离检验缺失 owner。
+源码复审确认 v13 只给 Action-output node bias 写 sampled-policy decision trace，不能把已 sampled Action 的 causal credit 传回产生该 logit 的上游 graph 参数。F1-v14 显式启用 `sampled-categorical-causal-ancestry-score-v1`：ordinary categorical sample 完成后，用同一 categorical score residual 沿当前 tick 实际执行的 SubjectVM causal Jacobian 回传到 eligible node bias 与 edge forward-gate。delay>0 edge 只可按其实际 previous-state input 获自身 gate credit，不跨 tick 追溯 source node；clip/饱和边界 fail-closed。该 commit 不读取 world outcome、feedback、response/contest phase、A7/K3、reward/value 或历史 selector，也不能回流当前 Action。
 
-64-founder×64 三 source 与 512-founder×8 双 source bounded mechanism 已通过：每 source/arm 都有大量 post-sample decision marks，`updated_edges=0`；temporal observer 读取 decision source；v11 routing 继续保持 actual=exchangeable、slot mismatch=0、full shadow exact，direct route 后 modulation/Action 仍改变。该证据只资格化 sampled-policy causal eligibility seam，不资格化 RL、正确归因或适应性选择。
+64-founder×64 三 source 与 512-founder×8 双 source bounded mechanism 已通过：三 source 的 upstream edge marks 为 `3209/3624/2809`、edge updates 为 `1828/1909/1398`；scale8 双 source edge marks 为 `2289/2870`、edge updates 为 `1406/1663`。v11 routing 继续 actual=exchangeable、slot mismatch=0、full shadow exact。该证据只资格化 sampled-policy causal ancestry seam，不资格化 RL、正确归因或适应性选择。
 
 规模规则继续固化在 F1 harness：`founders < 500` 显式 CPU；`founders >= 500` 请求 `auto`，有 GPU 时使用 hybrid GPU、无 GPU 时 CPU fallback。所有多 source 命令必须显式 `--max-workers`。
 
 ```bash
 RESULT_ROOT="$(se-workspace path result)"
 
-# F1-v13 scale8 / density2 / 1024-cycle paired long-run：
+# F1-v14 scale8 / density2 / 1024-cycle paired long-run：
 # 512 founders / 256 objects / 3072 world ticks / 8 independent sources。
 PYTHONPATH=src python -m se.experiments.catalytic_feedback_network_incubation_f1 development \
-  --output "$RESULT_ROOT/catalytic_feedback_network_incubation_f1_v13_sampled_policy_causal_eligibility_scale8_1024cycle_development.json" \
+  --output "$RESULT_ROOT/catalytic_feedback_network_incubation_f1_v14_sampled_policy_causal_ancestry_scale8_1024cycle_development.json" \
   --cycles 1024 \
   --population-scale 8 \
   --experience-density 2 \
@@ -27,9 +27,9 @@ PYTHONPATH=src python -m se.experiments.catalytic_feedback_network_incubation_f1
 解释顺序固定：
 
 1. 先过既有 geometry / response-cause / 8-Action 硬门；污染时停止 science interpretation。
-2. `sampled_policy_causal_eligibility_audit` 必须显示大量 post-sample marks；`commit_after_categorical_sample=true`、`sampled_action_fact_consumer=true`，但 `current_policy_reentry_consumer=false`、`world_outcome_consumer=false`、`feedback_consumer=false`、`phase_or_event_identity=false`、`reward_or_value_semantics=false`。
-3. `temporal_eligibility_mixing_audit.eligibility_source_schema` 必须是 `sampled-policy-decision-v1`；intact 的 `feedback_plasticity_accounting.updated_edges` 必须为 0，证明本轮只读 Action-output decision trace。
+2. `sampled_policy_causal_eligibility_audit.schema` 必须是 v2，并确认 ancestry decision schema；`commit_after_categorical_sample=true`、`sampled_action_fact_consumer=true`，但 `current_policy_reentry_consumer=false`、`world_outcome_consumer=false`、`feedback_consumer=false`、`phase_or_event_identity=false`、`reward_or_value_semantics=false`。
+3. intact 必须有非零 `marked_causal_edges`，且 `feedback_plasticity_accounting.updated_edges > 0`；这证明 v14 真正把 sampled-policy causal owner 扩到上游 graph 参数，而不是退回 v13 output-bias-only。
 4. v11 routing 合同必须保持：actual direct=exchangeable、slot mismatch=0、full-shadow Action/modulation exact=1，direct route 后 modulation/Action potential 改变=1。
-5. 与 v12、v11、clean-v7 同8 seed比较 paired shared-response Action divergence 的 onset/count/fraction/block/source stability，并比较 intact-vs-cut alive、births、original-responder resource gain；不得以单一 source 改善资格化。
-6. temporal decomposition 此时必须解释 **decision-conditioned eligibility** 的 response/contest/older contribution，而不是旧 local-activity trace；observer component 仍不得进入 runtime。
-7. 若 v13 仍不能形成跨 source 更稳定的 mediation/生态方向，不得调 score residual、temperature、temporal decay/mix、seed/horizon/density，也不得再加 credit selector。下一步优先重审 F1 selection identifiability/world consequence distribution：当前生态是否可被静态遗传策略近似解决、是否缺乏必须依赖 lifetime learning 的 regime-dependent tradeoff。
+5. 与 v13、v12、clean-v7 同8 seed比较 paired shared-response Action divergence 的 onset/count/fraction/block/source stability，并比较 intact-vs-cut alive、births、original-responder resource gain；不得以单一 source 改善资格化。
+6. 若 v14 mediation 继续提高但 ecology 仍混合，执行 `STOP-CREDIT-STRUCTURE-EXPANSION`：不再增加 ancestry depth、时间尺度、score 变体或 selector，下一步转向 selection/world-consequence identifiability，检查当前世界是否缺少必须依赖 lifetime learning 的可辨识 tradeoff。
+7. 禁止 score residual/temperature/temporal decay/mix、seed/horizon/density rescue；禁止 A7/K3/value、response-specific slot、历史 event selector、Action-space 缩减。

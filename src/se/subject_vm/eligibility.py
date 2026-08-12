@@ -23,9 +23,11 @@ class SubjectVMLocalEligibilityUsage:
     decayed_nodes: int = 0
     decayed_edges: int = 0
     decayed_policy_nodes: int = 0
+    decayed_policy_edges: int = 0
     expired_nodes: int = 0
     expired_edges: int = 0
     expired_policy_nodes: int = 0
+    expired_policy_edges: int = 0
     node_marks: int = 0
     edge_marks: int = 0
 
@@ -106,12 +108,23 @@ def advance_local_eligibility(
             fast_decay=float(cfg.decay) ** 2 if cfg.temporal_basis_schema == SUBJECT_VM_ELIGIBILITY_TEMPORAL_BASIS_DUAL_SCHEMA else 0.0,
             max_age=int(cfg.max_age_ticks),
         )
+        policy_edge_count, policy_edge_expired = _advance_values(
+            storage.edge_policy_eligibility_value[row],
+            storage.edge_policy_eligibility_fast_value[row],
+            storage.edge_policy_eligibility_age[row],
+            elapsed=elapsed,
+            decay=float(cfg.decay),
+            fast_decay=float(cfg.decay) ** 2 if cfg.temporal_basis_schema == SUBJECT_VM_ELIGIBILITY_TEMPORAL_BASIS_DUAL_SCHEMA else 0.0,
+            max_age=int(cfg.max_age_ticks),
+        )
         usage.decayed_nodes += node_count
         usage.decayed_edges += edge_count
         usage.decayed_policy_nodes += policy_count
+        usage.decayed_policy_edges += policy_edge_count
         usage.expired_nodes += node_expired
         usage.expired_edges += edge_expired
         usage.expired_policy_nodes += policy_expired
+        usage.expired_policy_edges += policy_edge_expired
     return usage
 
 

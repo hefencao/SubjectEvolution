@@ -8,10 +8,11 @@ import numpy as np
 
 from .binding import SubjectVMTargetCandidateBatch
 from .association_cost import SubjectVMAssociationPhysicalCostBatch
-from .activation import SubjectVMActivationResult, execute_activation
+from .activation import SubjectVMActivationResult, SubjectVMPolicyCausalTraceBatch, execute_activation
 from .activation_contribution import snapshot_temporary_write_lineage
 from .config import (
     SUBJECT_VM_POLICY_DECISION_ELIGIBILITY_SCHEMA,
+    SUBJECT_VM_POLICY_DECISION_ELIGIBILITY_ANCESTRY_SCHEMA,
     SubjectVMConfig,
 )
 from .eligibility import SubjectVMLocalEligibilityUsage
@@ -90,7 +91,8 @@ RUNTIME_SCHEMA_V15 = "se-subject-vm-runtime-v15"
 RUNTIME_SCHEMA_V16 = "se-subject-vm-runtime-v16"
 RUNTIME_SCHEMA_V17 = "se-subject-vm-runtime-v17"
 RUNTIME_SCHEMA_V18 = "se-subject-vm-runtime-v18"
-RUNTIME_SCHEMA = "se-subject-vm-runtime-v19"
+RUNTIME_SCHEMA_V19 = "se-subject-vm-runtime-v19"
+RUNTIME_SCHEMA = "se-subject-vm-runtime-v20"
 
 
 @dataclass(frozen=True)
@@ -265,8 +267,12 @@ class SubjectVMEligibilityAccounting:
     decay_calls: int = 0
     decayed_node_units: int = 0
     decayed_edge_units: int = 0
+    decayed_policy_node_units: int = 0
+    decayed_policy_edge_units: int = 0
     expired_node_units: int = 0
     expired_edge_units: int = 0
+    expired_policy_node_units: int = 0
+    expired_policy_edge_units: int = 0
     node_mark_units: int = 0
     edge_mark_units: int = 0
     last_eligibility_tick: int = -1
@@ -276,8 +282,12 @@ class SubjectVMEligibilityAccounting:
         self.decay_calls += int(usage.decay_calls)
         self.decayed_node_units += int(usage.decayed_nodes)
         self.decayed_edge_units += int(usage.decayed_edges)
+        self.decayed_policy_node_units += int(usage.decayed_policy_nodes)
+        self.decayed_policy_edge_units += int(usage.decayed_policy_edges)
         self.expired_node_units += int(usage.expired_nodes)
         self.expired_edge_units += int(usage.expired_edges)
+        self.expired_policy_node_units += int(usage.expired_policy_nodes)
+        self.expired_policy_edge_units += int(usage.expired_policy_edges)
         self.node_mark_units += int(usage.node_marks)
         self.edge_mark_units += int(usage.edge_marks)
         self.last_eligibility_tick = int(usage.tick)
@@ -360,6 +370,7 @@ class SubjectVMRuntime:
         self.last_policy_decision_eligibility_batch: (
             SubjectVMPolicyDecisionEligibilityBatch | None
         ) = None
+        self._pending_policy_causal_trace: SubjectVMPolicyCausalTraceBatch | None = None
         self.last_association_physical_cost_batch: (
             SubjectVMAssociationPhysicalCostBatch | None
         ) = None
@@ -487,7 +498,10 @@ class SubjectVMRuntime:
         return (
             self.cfg.eligibility_enabled
             and self.cfg.eligibility.policy_decision_schema
-            == SUBJECT_VM_POLICY_DECISION_ELIGIBILITY_SCHEMA
+            in {
+                SUBJECT_VM_POLICY_DECISION_ELIGIBILITY_SCHEMA,
+                SUBJECT_VM_POLICY_DECISION_ELIGIBILITY_ANCESTRY_SCHEMA,
+            }
         )
 
     @property
@@ -793,6 +807,7 @@ class SubjectVMRuntime:
             self._pending_thought_tokens is not None
             or self._pending_target_candidates is not None
             or self._pending_thought_event_recall is not None
+            or self._pending_policy_causal_trace is not None
         ):
             raise RuntimeError("subject_vm prior activation metadata was not committed")
         if self.live_write_ledger is not None:
@@ -1003,6 +1018,7 @@ class SubjectVMRuntime:
             ),
         )
         self.activation_accounting.record(result)
+        self._pending_policy_causal_trace = result.policy_causal_trace
         if result.eligibility_usage is not None:
             self.eligibility_accounting.record(result.eligibility_usage)
         self.last_feedback_plasticity_batch = result.feedback_plasticity
@@ -1057,7 +1073,9 @@ class SubjectVMRuntime:
             action_mask=np.asarray(action_mask, dtype=bool),
             temperature=float(temperature),
             tick=int(tick),
+            causal_trace=self._pending_policy_causal_trace,
         )
+        self._pending_policy_causal_trace = None
         self.last_policy_decision_eligibility_batch = batch
         return batch
 
@@ -1261,6 +1279,7 @@ class SubjectVMRuntime:
             self._pending_thought_tokens is not None
             or self._pending_target_candidates is not None
             or self._pending_thought_event_recall is not None
+            or self._pending_policy_causal_trace is not None
         ):
             raise RuntimeError("subject_vm cannot checkpoint a partial activation phase")
         payload: dict[str, Any] = {
@@ -1331,6 +1350,7 @@ class SubjectVMRuntime:
         schema = payload.get("schema")
         if schema not in {
             RUNTIME_SCHEMA,
+            RUNTIME_SCHEMA_V19,
             RUNTIME_SCHEMA_V18,
             RUNTIME_SCHEMA_V17,
             RUNTIME_SCHEMA_V16,
@@ -1692,6 +1712,7 @@ class SubjectVMRuntime:
             self._pending_thought_tokens is not None
             or self._pending_target_candidates is not None
             or self._pending_thought_event_recall is not None
+            or self._pending_policy_causal_trace is not None
         ):
             raise RuntimeError("subject_vm cannot clone a partial activation phase")
         return type(self)(

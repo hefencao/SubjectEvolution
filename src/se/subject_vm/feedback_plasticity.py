@@ -99,6 +99,8 @@ def apply_distributed_feedback_plasticity(
     prior_edge_eligibility_fast: np.ndarray | None = None,
     prior_node_policy_eligibility: np.ndarray | None = None,
     prior_node_policy_eligibility_fast: np.ndarray | None = None,
+    prior_edge_policy_eligibility: np.ndarray | None = None,
+    prior_edge_policy_eligibility_fast: np.ndarray | None = None,
 ) -> SubjectVMFeedbackPlasticityBatch:
     """Apply graph-generated modulation to all prior local eligibility carriers.
 
@@ -120,6 +122,8 @@ def apply_distributed_feedback_plasticity(
     edge_fast = np.zeros_like(edge_prior) if prior_edge_eligibility_fast is None else np.asarray(prior_edge_eligibility_fast, dtype=np.float32)
     node_policy_prior = np.zeros_like(node_prior) if prior_node_policy_eligibility is None else np.asarray(prior_node_policy_eligibility, dtype=np.float32)
     node_policy_fast = np.zeros_like(node_prior) if prior_node_policy_eligibility_fast is None else np.asarray(prior_node_policy_eligibility_fast, dtype=np.float32)
+    edge_policy_prior = np.zeros_like(edge_prior) if prior_edge_policy_eligibility is None else np.asarray(prior_edge_policy_eligibility, dtype=np.float32)
+    edge_policy_fast = np.zeros_like(edge_prior) if prior_edge_policy_eligibility_fast is None else np.asarray(prior_edge_policy_eligibility_fast, dtype=np.float32)
     if feedback.ndim != 2 or feedback.shape[0] != normalized.size:
         raise ValueError("feedback plasticity feedback batch must align with rows")
     if node_prior.shape != (normalized.size, storage.node_capacity):
@@ -131,6 +135,8 @@ def apply_distributed_feedback_plasticity(
         or edge_fast.shape != edge_prior.shape
         or node_policy_prior.shape != node_prior.shape
         or node_policy_fast.shape != node_prior.shape
+        or edge_policy_prior.shape != edge_prior.shape
+        or edge_policy_fast.shape != edge_prior.shape
     ):
         raise ValueError("feedback plasticity temporal basis shape mismatch")
     if (
@@ -141,6 +147,8 @@ def apply_distributed_feedback_plasticity(
         or np.any(~np.isfinite(edge_fast))
         or np.any(~np.isfinite(node_policy_prior))
         or np.any(~np.isfinite(node_policy_fast))
+        or np.any(~np.isfinite(edge_policy_prior))
+        or np.any(~np.isfinite(edge_policy_fast))
     ):
         raise ValueError("feedback plasticity inputs must be finite")
 
@@ -180,7 +188,7 @@ def apply_distributed_feedback_plasticity(
             else node_prior[batch_index].astype(np.float64)
         )
         edge_effective = (
-            np.zeros(storage.edge_capacity, dtype=np.float64)
+            edge_policy_prior[batch_index].astype(np.float64)
             if decision_source
             else edge_prior[batch_index].astype(np.float64)
         )
@@ -190,8 +198,11 @@ def apply_distributed_feedback_plasticity(
                 if decision_source
                 else node_fast[batch_index].astype(np.float64)
             )
-            if not decision_source:
-                edge_effective = edge_effective + storage.edge_eligibility_temporal_mix[row].astype(np.float64) * edge_fast[batch_index].astype(np.float64)
+            edge_effective = edge_effective + storage.edge_eligibility_temporal_mix[row].astype(np.float64) * (
+                edge_policy_fast[batch_index].astype(np.float64)
+                if decision_source
+                else edge_fast[batch_index].astype(np.float64)
+            )
         node_mask = (
             expressed_nodes
             & ((storage.node_plasticity_flags[row] & LOCAL_ELIGIBILITY_FLAG) != 0)

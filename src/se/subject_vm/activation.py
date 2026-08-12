@@ -20,6 +20,7 @@ from .config import (
     SUBJECT_VM_FEEDBACK_EVENT_WIDTH,
     SUBJECT_VM_INTERACTION_EVENT_CARRIER_WIDTH,
     SUBJECT_VM_INTERACTION_EVENT_ROUTING_PERMUTATION_INVARIANT_SUM_SCHEMA,
+    SUBJECT_VM_POLICY_DECISION_ELIGIBILITY_ANCESTRY_SCHEMA,
     subject_vm_feedback_event_width,
 )
 from .binding import (
@@ -62,6 +63,25 @@ class SubjectVMActivationUsage:
 
 
 @dataclass(frozen=True)
+class SubjectVMPolicyCausalTraceBatch:
+    """Ephemeral same-tick Jacobian tape for a later sampled policy event.
+
+    This tape contains only derivatives of the already executed SubjectVM graph.
+    It is neither serialized nor inherited and contains no sampled Action, world
+    outcome, feedback, reward/value, or phase/event identity.
+    """
+
+    tick: int
+    rows: np.ndarray
+    node_execution_rank: np.ndarray
+    node_local_derivative: np.ndarray
+    edge_transmitted: np.ndarray
+    edge_gate_derivative: np.ndarray
+    edge_source_derivative: np.ndarray
+    output_clip_derivative: np.ndarray
+
+
+@dataclass(frozen=True)
 class SubjectVMActivationResult:
     action_potentials: np.ndarray
     usage: SubjectVMActivationUsage
@@ -70,6 +90,7 @@ class SubjectVMActivationResult:
     target_candidates: SubjectVMTargetCandidateBatch | None = None
     contribution_trace: SubjectVMActivationContributionBatch | None = None
     feedback_plasticity: SubjectVMFeedbackPlasticityBatch | None = None
+    policy_causal_trace: SubjectVMPolicyCausalTraceBatch | None = None
 
 
 def _feedback_port_value(
@@ -260,6 +281,16 @@ def execute_activation(
         if storage.cfg.feedback_plasticity.enabled
         else None
     )
+    prior_edge_policy_eligibility = (
+        storage.edge_policy_eligibility_value[normalized_rows].copy()
+        if storage.cfg.feedback_plasticity.enabled
+        else None
+    )
+    prior_edge_policy_eligibility_fast = (
+        storage.edge_policy_eligibility_fast_value[normalized_rows].copy()
+        if storage.cfg.feedback_plasticity.enabled
+        else None
+    )
     prior_edge_eligibility = (
         storage.eligibility_value[normalized_rows].copy()
         if storage.cfg.feedback_plasticity.enabled
@@ -306,6 +337,40 @@ def execute_activation(
     feedback_ingress_contributions = 0
     contribution_records: list[dict[str, Any]] = []
     contribution_rows: list[int] = []
+    capture_policy_causal_trace = (
+        storage.cfg.eligibility.policy_decision_schema
+        == SUBJECT_VM_POLICY_DECISION_ELIGIBILITY_ANCESTRY_SCHEMA
+    )
+    policy_node_rank = (
+        np.full((normalized_rows.size, storage.node_capacity), -1, dtype=np.int16)
+        if capture_policy_causal_trace
+        else None
+    )
+    policy_node_local_derivative = (
+        np.zeros((normalized_rows.size, storage.node_capacity), dtype=np.float32)
+        if capture_policy_causal_trace
+        else None
+    )
+    policy_edge_transmitted = (
+        np.zeros((normalized_rows.size, storage.edge_capacity), dtype=bool)
+        if capture_policy_causal_trace
+        else None
+    )
+    policy_edge_gate_derivative = (
+        np.zeros((normalized_rows.size, storage.edge_capacity), dtype=np.float32)
+        if capture_policy_causal_trace
+        else None
+    )
+    policy_edge_source_derivative = (
+        np.zeros((normalized_rows.size, storage.edge_capacity), dtype=np.float32)
+        if capture_policy_causal_trace
+        else None
+    )
+    policy_output_clip_derivative = (
+        np.zeros((normalized_rows.size, output_width), dtype=bool)
+        if capture_policy_causal_trace
+        else None
+    )
 
     for batch_index, row in enumerate(normalized_rows.tolist()):
         capture = row in capture_row_set
@@ -337,6 +402,7 @@ def execute_activation(
             continue
         previous = storage.node_state[row, :, 0].astype(np.float64, copy=True)
         current = previous.copy()
+        policy_execution_counter = 0
         periods = storage.node_activation_period[row]
         due = np.zeros_like(expressed)
         expressed_nodes = np.flatnonzero(expressed)
@@ -415,6 +481,26 @@ def execute_activation(
                         bounded_contribution = float(
                             np.clip(contribution, -bandwidth, bandwidth)
                         )
+                        if capture_policy_causal_trace:
+                            assert policy_node_rank is not None
+                            assert policy_edge_transmitted is not None
+                            assert policy_edge_gate_derivative is not None
+                            assert policy_edge_source_derivative is not None
+                            policy_edge_transmitted[batch_index, edge] = True
+                            # Fail closed at the non-differentiable bandwidth boundary.
+                            bandwidth_derivative = (
+                                1.0 if abs(float(contribution)) < bandwidth else 0.0
+                            )
+                            policy_edge_gate_derivative[batch_index, edge] = np.float32(
+                                float(source_value) * bandwidth_derivative
+                            )
+                            if (
+                                delay == 0
+                                and int(policy_node_rank[batch_index, source]) >= 0
+                            ):
+                                policy_edge_source_derivative[batch_index, edge] = np.float32(
+                                    forward_gate * bandwidth_derivative
+                                )
                         accumulator += bounded_contribution
                         incoming_total += bounded_contribution
                         transmitted_edges += 1
@@ -465,6 +551,21 @@ def execute_activation(
                     activation_clip,
                 )
                 current[node] = node_value
+                if capture_policy_causal_trace:
+                    assert policy_node_rank is not None
+                    assert policy_node_local_derivative is not None
+                    policy_node_rank[batch_index, node] = np.int16(policy_execution_counter)
+                    policy_execution_counter += 1
+                    if not np.isclose(operator_transformed, node_value, rtol=0.0, atol=1e-12):
+                        local_derivative = 0.0
+                    elif operator_id in {OP_LINEAR, OP_RETAINED_LINEAR}:
+                        local_derivative = 1.0 if abs(float(node_value)) < activation_clip else 0.0
+                    elif operator_id in {OP_TANH, OP_RETAINED_TANH}:
+                        ratio = float(np.clip(operator_transformed / activation_clip, -1.0, 1.0))
+                        local_derivative = max(0.0, 1.0 - ratio * ratio)
+                    else:
+                        raise ValueError(f"unsupported Subject VM operator ID: {operator_id}")
+                    policy_node_local_derivative[batch_index, node] = np.float32(local_derivative)
                 if capture:
                     node_records.append(
                         {
@@ -538,6 +639,11 @@ def execute_activation(
                 )
             output_contributions += 1
         raw_action_potentials = potentials[batch_index].copy()
+        if capture_policy_causal_trace:
+            assert policy_output_clip_derivative is not None
+            policy_output_clip_derivative[batch_index] = (
+                np.abs(raw_action_potentials.astype(np.float64)) < output_clip
+            )
         np.clip(
             potentials[batch_index],
             -output_clip,
@@ -603,6 +709,8 @@ def execute_activation(
             prior_edge_eligibility_fast=prior_edge_eligibility_fast,
             prior_node_policy_eligibility=prior_node_policy_eligibility,
             prior_node_policy_eligibility_fast=prior_node_policy_eligibility_fast,
+            prior_edge_policy_eligibility=prior_edge_policy_eligibility,
+            prior_edge_policy_eligibility_fast=prior_edge_policy_eligibility_fast,
             tick=int(tick),
         )
 
@@ -629,6 +737,25 @@ def execute_activation(
             tokens=tokens,
             action_potentials=potentials.copy(),
         )
+    policy_causal_trace = None
+    if capture_policy_causal_trace:
+        assert policy_node_rank is not None
+        assert policy_node_local_derivative is not None
+        assert policy_edge_transmitted is not None
+        assert policy_edge_gate_derivative is not None
+        assert policy_edge_source_derivative is not None
+        assert policy_output_clip_derivative is not None
+        policy_causal_trace = SubjectVMPolicyCausalTraceBatch(
+            tick=int(tick),
+            rows=normalized_rows.copy(),
+            node_execution_rank=policy_node_rank,
+            node_local_derivative=policy_node_local_derivative,
+            edge_transmitted=policy_edge_transmitted,
+            edge_gate_derivative=policy_edge_gate_derivative,
+            edge_source_derivative=policy_edge_source_derivative,
+            output_clip_derivative=policy_output_clip_derivative,
+        )
+
     contribution_trace = None
     if capture_rows is not None:
         contribution_trace = SubjectVMActivationContributionBatch(
@@ -644,6 +771,7 @@ def execute_activation(
         target_candidates=target_candidates,
         contribution_trace=contribution_trace,
         feedback_plasticity=feedback_plasticity,
+        policy_causal_trace=policy_causal_trace,
     )
 
 
@@ -653,6 +781,7 @@ __all__ = [
     "OP_RETAINED_TANH",
     "OP_TANH",
     "SubjectVMActivationResult",
+    "SubjectVMPolicyCausalTraceBatch",
     "SubjectVMActivationUsage",
     "execute_activation",
 ]

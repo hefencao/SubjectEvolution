@@ -47,6 +47,7 @@ from ..runtime.sim import Simulation
 from ..subject_vm import (
     SUBJECT_VM_ELIGIBILITY_SCHEMA,
     SUBJECT_VM_ELIGIBILITY_TEMPORAL_BASIS_DUAL_SCHEMA,
+    SUBJECT_VM_POLICY_DECISION_ELIGIBILITY_ANCESTRY_SCHEMA,
     SUBJECT_VM_POLICY_DECISION_ELIGIBILITY_SCHEMA,
     SUBJECT_VM_FEEDBACK_PLASTICITY_EVOLUTION_SCHEMA,
     SUBJECT_VM_FEEDBACK_PLASTICITY_PHYSICAL_COST_SCHEMA,
@@ -88,7 +89,7 @@ from .subject_vm_topology_evolution_sg06a_source_health import SAFE_ENERGY_PER_C
 from .subject_vm_short_paired_study import _write_json
 
 STAGE = "FB-F1"
-DEVELOPMENT_SCHEMA = "se-catalytic-feedback-network-incubation-f1-development-v13"
+DEVELOPMENT_SCHEMA = "se-catalytic-feedback-network-incubation-f1-development-v14"
 STANDING_VARIATION_SCHEMA = "selector-free-feedback-learning-standing-variation-v1"
 ARMS = ("intact-lifetime-plasticity", "plasticity-write-cut")
 DEVELOPMENT_SEEDS = (5201, 5202, 5203, 5204)
@@ -355,7 +356,7 @@ def _subject_vm_config(
             max_age_ticks=p.eligibility_max_age_ticks,
             temporal_basis_schema=SUBJECT_VM_ELIGIBILITY_TEMPORAL_BASIS_DUAL_SCHEMA,
             temporal_mix_clip=p.gate_max,
-            policy_decision_schema=SUBJECT_VM_POLICY_DECISION_ELIGIBILITY_SCHEMA,
+            policy_decision_schema=SUBJECT_VM_POLICY_DECISION_ELIGIBILITY_ANCESTRY_SCHEMA,
         ),
         feedback_ingress=replace(
             base.feedback_ingress,
@@ -977,17 +978,17 @@ def _eligibility_snapshot_by_entity(
             else storage.node_eligibility_age[row]
         )
         edge_values = (
-            np.zeros(storage.edge_capacity, dtype=np.float32)
+            storage.edge_policy_eligibility_value[row]
             if decision_source
             else storage.eligibility_value[row]
         )
         edge_fast_values = (
-            np.zeros(storage.edge_capacity, dtype=np.float32)
+            storage.edge_policy_eligibility_fast_value[row]
             if decision_source
             else storage.eligibility_fast_value[row]
         )
         edge_ages = (
-            np.zeros(storage.edge_capacity, dtype=np.uint16)
+            storage.edge_policy_eligibility_age[row]
             if decision_source
             else storage.eligibility_age[row]
         )
@@ -1976,11 +1977,16 @@ def _finalize_feedback_modulation_audit(audit: dict[str, Any]) -> dict[str, Any]
 
 def _new_policy_decision_eligibility_audit() -> dict[str, Any]:
     return {
-        "schema": "observer-sampled-policy-causal-eligibility-v1",
+        "schema": "observer-sampled-policy-causal-eligibility-v2",
+        "decision_eligibility_schema": SUBJECT_VM_POLICY_DECISION_ELIGIBILITY_ANCESTRY_SCHEMA,
         "commit_batches": 0,
         "rows": 0,
         "eligible_output_nodes": 0,
         "marked_output_nodes": 0,
+        "eligible_causal_nodes": 0,
+        "marked_causal_nodes": 0,
+        "eligible_causal_edges": 0,
+        "marked_causal_edges": 0,
         "score_abs_sum": 0.0,
         "mark_abs_sum": 0.0,
     }
@@ -1998,6 +2004,18 @@ def _observe_policy_decision_eligibility(audit: dict[str, Any], sim: Simulation)
     audit["marked_output_nodes"] = int(audit["marked_output_nodes"]) + int(
         np.sum(batch.marked_output_nodes, dtype=np.int64)
     )
+    audit["eligible_causal_nodes"] = int(audit["eligible_causal_nodes"]) + int(
+        np.sum(batch.eligible_causal_nodes, dtype=np.int64)
+    )
+    audit["marked_causal_nodes"] = int(audit["marked_causal_nodes"]) + int(
+        np.sum(batch.marked_causal_nodes, dtype=np.int64)
+    )
+    audit["eligible_causal_edges"] = int(audit["eligible_causal_edges"]) + int(
+        np.sum(batch.eligible_causal_edges, dtype=np.int64)
+    )
+    audit["marked_causal_edges"] = int(audit["marked_causal_edges"]) + int(
+        np.sum(batch.marked_causal_edges, dtype=np.int64)
+    )
     audit["score_abs_sum"] = float(audit["score_abs_sum"]) + float(
         np.sum(batch.score_abs_sum, dtype=np.float64)
     )
@@ -2011,6 +2029,14 @@ def _finalize_policy_decision_eligibility_audit(audit: dict[str, Any]) -> dict[s
     eligible = int(result["eligible_output_nodes"])
     result["marked_fraction_of_eligible_output_nodes"] = (
         float(result["marked_output_nodes"] / eligible) if eligible else None
+    )
+    eligible_nodes = int(result["eligible_causal_nodes"])
+    eligible_edges = int(result["eligible_causal_edges"])
+    result["marked_fraction_of_eligible_causal_nodes"] = (
+        float(result["marked_causal_nodes"] / eligible_nodes) if eligible_nodes else None
+    )
+    result["marked_fraction_of_eligible_causal_edges"] = (
+        float(result["marked_causal_edges"] / eligible_edges) if eligible_edges else None
     )
     result.update({
         "commit_after_categorical_sample": True,

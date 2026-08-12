@@ -34,6 +34,7 @@ SUBJECT_VM_ELIGIBILITY_TEMPORAL_BASIS_SCALAR_SCHEMA = "single-exponential-scalar
 SUBJECT_VM_ELIGIBILITY_TEMPORAL_BASIS_DUAL_SCHEMA = "dual-exponential-role-neutral-basis-v1"
 SUBJECT_VM_POLICY_DECISION_ELIGIBILITY_DISABLED_SCHEMA = "disabled"
 SUBJECT_VM_POLICY_DECISION_ELIGIBILITY_SCHEMA = "sampled-categorical-output-score-v1"
+SUBJECT_VM_POLICY_DECISION_ELIGIBILITY_ANCESTRY_SCHEMA = "sampled-categorical-causal-ancestry-score-v1"
 SUBJECT_VM_ASSOCIATION_DISABLED_SCHEMA = "disabled"
 SUBJECT_VM_ASSOCIATION_SCHEMA = "bounded-delayed-token-similarity-candidate-v1"
 SUBJECT_VM_ASSOCIATION_FACT_COST_DISABLED_SCHEMA = "disabled"
@@ -2113,6 +2114,7 @@ def _validate_eligibility(cfg: SubjectVMEligibilityConfig) -> None:
     if cfg.policy_decision_schema not in {
         SUBJECT_VM_POLICY_DECISION_ELIGIBILITY_DISABLED_SCHEMA,
         SUBJECT_VM_POLICY_DECISION_ELIGIBILITY_SCHEMA,
+        SUBJECT_VM_POLICY_DECISION_ELIGIBILITY_ANCESTRY_SCHEMA,
     }:
         raise ValueError("subject_vm policy-decision eligibility schema is unsupported")
 
@@ -2620,7 +2622,10 @@ def validate_subject_vm_config(cfg: SubjectVMConfig) -> None:
                 cfg.feedback_plasticity.eligibility_source_schema
                 == SUBJECT_VM_FEEDBACK_PLASTICITY_ELIGIBILITY_POLICY_DECISION_SCHEMA
                 and cfg.eligibility.policy_decision_schema
-                != SUBJECT_VM_POLICY_DECISION_ELIGIBILITY_SCHEMA
+                not in {
+                    SUBJECT_VM_POLICY_DECISION_ELIGIBILITY_SCHEMA,
+                    SUBJECT_VM_POLICY_DECISION_ELIGIBILITY_ANCESTRY_SCHEMA,
+                }
             ):
                 raise ValueError(
                     "policy-decision feedback plasticity requires sampled-policy eligibility"
@@ -3495,6 +3500,7 @@ __all__ = [
     "SUBJECT_VM_ELIGIBILITY_TEMPORAL_BASIS_DUAL_SCHEMA",
     "SUBJECT_VM_POLICY_DECISION_ELIGIBILITY_DISABLED_SCHEMA",
     "SUBJECT_VM_POLICY_DECISION_ELIGIBILITY_SCHEMA",
+    "SUBJECT_VM_POLICY_DECISION_ELIGIBILITY_ANCESTRY_SCHEMA",
     "SUBJECT_VM_FEEDBACK_PLASTICITY_ELIGIBILITY_LOCAL_SCHEMA",
     "SUBJECT_VM_FEEDBACK_PLASTICITY_ELIGIBILITY_POLICY_DECISION_SCHEMA",
     "SUBJECT_VM_TOPOLOGY_EVOLUTION_DISABLED_SCHEMA",
