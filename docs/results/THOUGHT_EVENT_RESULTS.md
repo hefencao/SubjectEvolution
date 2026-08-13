@@ -670,3 +670,10 @@ seed `12401` 的冻结 source event `55834574863` 在 tick 13 transaction-prepar
 ## SG-11G1：可遗传双向 value-interpretation substrate
 
 结果前冻结的 8-source formal panel 已完成，状态为 `QUALIFIED-HERITABLE-BIDIRECTIONAL-VALUE-INTERPRETATION-SUBSTRATE`。父代六个等价 feedback-only node 的 gate 全为 0；普通 `inherit_births()` / FB-I2 只允许 result-independent gate mutation，port/topology/eligibility 不变。8/8 source 都产生足够正负后代，正 gate 的 G0 hidden8 delayed-learning gain 为 `+0.3617～+0.6795`，负 gate 为 `-0.0676～-0.1052`，zero-gate control gain 全部为 `0`；父子除 `node_feedback_gate` 外 structural arrays exact。该结果只资格“存在可遗传、双向有符号且行为可区分的 value locus”，不资格化 evolved value、catalytic selection、autonomous attribution 或 general RL。
+
+
+## SG-11G2 controlled catalytic value→lifecycle bridge
+
+正式状态：`QUALIFIED-CONTROLLED-CATALYTIC-VALUE-LIFECYCLE-SELECTION-BRIDGE`，qualified source=`8/8`，study SHA=`4008b10a9e1435709c19a580b777b00115e7ddcb4355d98dacf3e9d65ed1af17`。8 个 source 的 positive-intact final alive=`21～25`、births=`9～17`、HARVEST=`3228～3730`；positive-write-cut final alive=`0～2`、HARVEST=`189～266`；negative-intact final alive=`0`、HARVEST=`42～66`。8 个 action-trajectory fingerprint 唯一；固定 global ephemeral material opportunity 与 initial structure/value-sign contract 全部通过。
+
+该结果只资格 controlled inherited value sign → existing lifetime Subject Graph plasticity → objective resource/survival/reproduction lifecycle bridge。它不是 de-novo value evolution；static HARVEST opportunity 也不资格 context-generalized value。

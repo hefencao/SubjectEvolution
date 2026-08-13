@@ -1,0 +1,1043 @@
+{
+  "schema": "se-subject-vm-catalytic-value-lifecycle-bridge-g2-study-v1",
+  "project_version": "0.193.0",
+  "config": "mvp_short_subject_vm_thought_event_t8_chain_dynamics.json",
+  "config_file_sha256": "1ff687d96bffedef865e6ab7d7f6ccad82929c20f8d224d8018befac7a21e95b",
+  "parameters": {
+    "seeds": [
+      306697079,
+      747182875,
+      906453908,
+      1840930644,
+      1147887488,
+      1794807532,
+      1417100145,
+      1198637737
+    ],
+    "founders_per_cohort": 12,
+    "max_entities": 256,
+    "horizon_ticks": 180,
+    "grid_x": 2,
+    "grid_y": 2,
+    "energy_budget_per_tick": 3.6,
+    "fertility_budget_per_tick": 1.8,
+    "maintenance_cost": 0.04,
+    "initial_energy": 3.2,
+    "max_energy": 5.0,
+    "initial_fertility": 0.5,
+    "reproduction_threshold": 2.8,
+    "reproduction_cost": 1.4,
+    "value_gate_magnitude": 8.0
+  },
+  "target_identity": {
+    "target_file": "subject_vm_catalytic_value_lifecycle_bridge_g2_v1.json",
+    "target_file_sha256": "a88e0bf17e26801fb129f6922f11037d2b45c68daef79cecc2a26089263ddfb9",
+    "target_schema": "se-subject-vm-catalytic-value-lifecycle-bridge-g2-target-v1"
+  },
+  "records": [
+    {
+      "schema": "se-subject-vm-catalytic-value-lifecycle-bridge-g2-record-v1",
+      "seed": 306697079,
+      "final": {
+        "positive-intact": {
+          "alive": 25,
+          "births": 15,
+          "harvest_attempts": 3730,
+          "harvest_successes": 3730,
+          "mean_energy": 4.839929141998291,
+          "mean_fertility": 2.9302400493621827,
+          "mean_harvest_node_learned_bias": 2.2750546741485596,
+          "plasticity_cost_energy_audit": 0.016328124999999968
+        },
+        "positive-write-cut": {
+          "alive": 0,
+          "births": 11,
+          "harvest_attempts": 211,
+          "harvest_successes": 211,
+          "mean_energy": 0.0,
+          "mean_fertility": 0.0,
+          "mean_harvest_node_learned_bias": 0.0,
+          "plasticity_cost_energy_audit": 0.005140625000000004
+        },
+        "negative-intact": {
+          "alive": 0,
+          "births": 9,
+          "harvest_attempts": 60,
+          "harvest_successes": 60,
+          "mean_energy": 0.0,
+          "mean_fertility": 0.0,
+          "mean_harvest_node_learned_bias": 0.0,
+          "plasticity_cost_energy_audit": 0.002203125000000001
+        }
+      },
+      "snapshots": {
+        "40": {
+          "positive-intact": {
+            "alive": 21,
+            "births": 9,
+            "harvest_attempts": 520
+          },
+          "positive-write-cut": {
+            "alive": 17,
+            "births": 11,
+            "harvest_attempts": 101
+          },
+          "negative-intact": {
+            "alive": 16,
+            "births": 9,
+            "harvest_attempts": 51
+          }
+        },
+        "80": {
+          "positive-intact": {
+            "alive": 23,
+            "births": 12,
+            "harvest_attempts": 1366
+          },
+          "positive-write-cut": {
+            "alive": 8,
+            "births": 11,
+            "harvest_attempts": 185
+          },
+          "negative-intact": {
+            "alive": 2,
+            "births": 9,
+            "harvest_attempts": 60
+          }
+        },
+        "120": {
+          "positive-intact": {
+            "alive": 24,
+            "births": 13,
+            "harvest_attempts": 2283
+          },
+          "positive-write-cut": {
+            "alive": 1,
+            "births": 11,
+            "harvest_attempts": 207
+          },
+          "negative-intact": {
+            "alive": 0,
+            "births": 9,
+            "harvest_attempts": 60
+          }
+        },
+        "180": {
+          "positive-intact": {
+            "alive": 25,
+            "births": 15,
+            "harvest_attempts": 3730
+          },
+          "positive-write-cut": {
+            "alive": 0,
+            "births": 11,
+            "harvest_attempts": 211
+          },
+          "negative-intact": {
+            "alive": 0,
+            "births": 9,
+            "harvest_attempts": 60
+          }
+        }
+      },
+      "resource_budget_exact_every_tick": true,
+      "fixed_global_budget_reads_population": false,
+      "initial_structure_exactness": {
+        "positive-write-cut": true,
+        "negative-intact": true,
+        "feedback_gate_only_difference": true
+      },
+      "initial_action_mask_min_width": 7,
+      "initial_action_mask_max_width": 8,
+      "ordinary_action_space_width": 8,
+      "subject_path_uses_scalar_reward": false,
+      "subject_path_uses_attribution_selector": false,
+      "subject_path_uses_a7_or_causal_resolver": false,
+      "subject_path_uses_candidate_credit_field": false,
+      "subject_path_uses_bespoke_write": false,
+      "positive_write_cut_after_ordinary_cost_accounting": true,
+      "staged_value_signs_are_controlled_variants_not_evolved_value": true,
+      "static_harvest_opportunity_is_not_context_generalization": true,
+      "action_trajectory_fingerprint": "874e9cfc08a794be4217ca59660e190e765d7b5fbc80c721eb79fa37b6e03f23"
+    },
+    {
+      "schema": "se-subject-vm-catalytic-value-lifecycle-bridge-g2-record-v1",
+      "seed": 747182875,
+      "final": {
+        "positive-intact": {
+          "alive": 25,
+          "births": 15,
+          "harvest_attempts": 3520,
+          "harvest_successes": 3520,
+          "mean_energy": 4.959999408721924,
+          "mean_fertility": 2.999500036239624,
+          "mean_harvest_node_learned_bias": 2.258806324005127,
+          "plasticity_cost_energy_audit": 0.019656249999999927
+        },
+        "positive-write-cut": {
+          "alive": 1,
+          "births": 6,
+          "harvest_attempts": 255,
+          "harvest_successes": 255,
+          "mean_energy": 1.2013479471206665,
+          "mean_fertility": 2.167003631591797,
+          "mean_harvest_node_learned_bias": 0.0,
+          "plasticity_cost_energy_audit": 0.0060781250000000045
+        },
+        "negative-intact": {
+          "alive": 0,
+          "births": 8,
+          "harvest_attempts": 49,
+          "harvest_successes": 49,
+          "mean_energy": 0.0,
+          "mean_fertility": 0.0,
+          "mean_harvest_node_learned_bias": 0.0,
+          "plasticity_cost_energy_audit": 0.002203125000000001
+        }
+      },
+      "snapshots": {
+        "40": {
+          "positive-intact": {
+            "alive": 20,
+            "births": 8,
+            "harvest_attempts": 340
+          },
+          "positive-write-cut": {
+            "alive": 18,
+            "births": 6,
+            "harvest_attempts": 92
+          },
+          "negative-intact": {
+            "alive": 18,
+            "births": 8,
+            "harvest_attempts": 43
+          }
+        },
+        "80": {
+          "positive-intact": {
+            "alive": 25,
+            "births": 14,
+            "harvest_attempts": 1088
+          },
+          "positive-write-cut": {
+            "alive": 13,
+            "births": 6,
+            "harvest_attempts": 183
+          },
+          "negative-intact": {
+            "alive": 1,
+            "births": 8,
+            "harvest_attempts": 49
+          }
+        },
+        "120": {
+          "positive-intact": {
+            "alive": 25,
+            "births": 14,
+            "harvest_attempts": 2033
+          },
+          "positive-write-cut": {
+            "alive": 5,
+            "births": 6,
+            "harvest_attempts": 232
+          },
+          "negative-intact": {
+            "alive": 0,
+            "births": 8,
+            "harvest_attempts": 49
+          }
+        },
+        "180": {
+          "positive-intact": {
+            "alive": 25,
+            "births": 15,
+            "harvest_attempts": 3520
+          },
+          "positive-write-cut": {
+            "alive": 1,
+            "births": 6,
+            "harvest_attempts": 255
+          },
+          "negative-intact": {
+            "alive": 0,
+            "births": 8,
+            "harvest_attempts": 49
+          }
+        }
+      },
+      "resource_budget_exact_every_tick": true,
+      "fixed_global_budget_reads_population": false,
+      "initial_structure_exactness": {
+        "positive-write-cut": true,
+        "negative-intact": true,
+        "feedback_gate_only_difference": true
+      },
+      "initial_action_mask_min_width": 7,
+      "initial_action_mask_max_width": 8,
+      "ordinary_action_space_width": 8,
+      "subject_path_uses_scalar_reward": false,
+      "subject_path_uses_attribution_selector": false,
+      "subject_path_uses_a7_or_causal_resolver": false,
+      "subject_path_uses_candidate_credit_field": false,
+      "subject_path_uses_bespoke_write": false,
+      "positive_write_cut_after_ordinary_cost_accounting": true,
+      "staged_value_signs_are_controlled_variants_not_evolved_value": true,
+      "static_harvest_opportunity_is_not_context_generalization": true,
+      "action_trajectory_fingerprint": "6d04090e850916256fb6a0f3c27ef879b1e8095d642c21fc6b9c448229f93344"
+    },
+    {
+      "schema": "se-subject-vm-catalytic-value-lifecycle-bridge-g2-record-v1",
+      "seed": 906453908,
+      "final": {
+        "positive-intact": {
+          "alive": 21,
+          "births": 10,
+          "harvest_attempts": 3228,
+          "harvest_successes": 3228,
+          "mean_energy": 4.858789466676258,
+          "mean_fertility": 2.929833389463879,
+          "mean_harvest_node_learned_bias": 2.3640826089041576,
+          "plasticity_cost_energy_audit": 0.01232812500000001
+        },
+        "positive-write-cut": {
+          "alive": 2,
+          "births": 10,
+          "harvest_attempts": 266,
+          "harvest_successes": 266,
+          "mean_energy": 0.4692040830850601,
+          "mean_fertility": 1.823001742362976,
+          "mean_harvest_node_learned_bias": 0.0,
+          "plasticity_cost_energy_audit": 0.005828125000000004
+        },
+        "negative-intact": {
+          "alive": 0,
+          "births": 10,
+          "harvest_attempts": 66,
+          "harvest_successes": 66,
+          "mean_energy": 0.0,
+          "mean_fertility": 0.0,
+          "mean_harvest_node_learned_bias": 0.0,
+          "plasticity_cost_energy_audit": 0.0024531250000000013
+        }
+      },
+      "snapshots": {
+        "40": {
+          "positive-intact": {
+            "alive": 20,
+            "births": 9,
+            "harvest_attempts": 434
+          },
+          "positive-write-cut": {
+            "alive": 17,
+            "births": 10,
+            "harvest_attempts": 99
+          },
+          "negative-intact": {
+            "alive": 19,
+            "births": 10,
+            "harvest_attempts": 61
+          }
+        },
+        "80": {
+          "positive-intact": {
+            "alive": 20,
+            "births": 9,
+            "harvest_attempts": 1203
+          },
+          "positive-write-cut": {
+            "alive": 11,
+            "births": 10,
+            "harvest_attempts": 189
+          },
+          "negative-intact": {
+            "alive": 0,
+            "births": 10,
+            "harvest_attempts": 66
+          }
+        },
+        "120": {
+          "positive-intact": {
+            "alive": 20,
+            "births": 9,
+            "harvest_attempts": 2002
+          },
+          "positive-write-cut": {
+            "alive": 5,
+            "births": 10,
+            "harvest_attempts": 232
+          },
+          "negative-intact": {
+            "alive": 0,
+            "births": 10,
+            "harvest_attempts": 66
+          }
+        },
+        "180": {
+          "positive-intact": {
+            "alive": 21,
+            "births": 10,
+            "harvest_attempts": 3228
+          },
+          "positive-write-cut": {
+            "alive": 2,
+            "births": 10,
+            "harvest_attempts": 266
+          },
+          "negative-intact": {
+            "alive": 0,
+            "births": 10,
+            "harvest_attempts": 66
+          }
+        }
+      },
+      "resource_budget_exact_every_tick": true,
+      "fixed_global_budget_reads_population": false,
+      "initial_structure_exactness": {
+        "positive-write-cut": true,
+        "negative-intact": true,
+        "feedback_gate_only_difference": true
+      },
+      "initial_action_mask_min_width": 7,
+      "initial_action_mask_max_width": 8,
+      "ordinary_action_space_width": 8,
+      "subject_path_uses_scalar_reward": false,
+      "subject_path_uses_attribution_selector": false,
+      "subject_path_uses_a7_or_causal_resolver": false,
+      "subject_path_uses_candidate_credit_field": false,
+      "subject_path_uses_bespoke_write": false,
+      "positive_write_cut_after_ordinary_cost_accounting": true,
+      "staged_value_signs_are_controlled_variants_not_evolved_value": true,
+      "static_harvest_opportunity_is_not_context_generalization": true,
+      "action_trajectory_fingerprint": "61ded13a3f4ec2f60158434a2fb5f06e141ec7da228f165ae1c5d6bc2c63e21d"
+    },
+    {
+      "schema": "se-subject-vm-catalytic-value-lifecycle-bridge-g2-record-v1",
+      "seed": 1840930644,
+      "final": {
+        "positive-intact": {
+          "alive": 21,
+          "births": 10,
+          "harvest_attempts": 3368,
+          "harvest_successes": 3368,
+          "mean_energy": 4.960000038146973,
+          "mean_fertility": 2.999500036239624,
+          "mean_harvest_node_learned_bias": 2.253580104737055,
+          "plasticity_cost_energy_audit": 0.01265625000000001
+        },
+        "positive-write-cut": {
+          "alive": 0,
+          "births": 11,
+          "harvest_attempts": 189,
+          "harvest_successes": 189,
+          "mean_energy": 0.0,
+          "mean_fertility": 0.0,
+          "mean_harvest_node_learned_bias": 0.0,
+          "plasticity_cost_energy_audit": 0.004484375000000003
+        },
+        "negative-intact": {
+          "alive": 0,
+          "births": 10,
+          "harvest_attempts": 46,
+          "harvest_successes": 46,
+          "mean_energy": 0.0,
+          "mean_fertility": 0.0,
+          "mean_harvest_node_learned_bias": 0.0,
+          "plasticity_cost_energy_audit": 0.002187500000000001
+        }
+      },
+      "snapshots": {
+        "40": {
+          "positive-intact": {
+            "alive": 21,
+            "births": 10,
+            "harvest_attempts": 445
+          },
+          "positive-write-cut": {
+            "alive": 22,
+            "births": 11,
+            "harvest_attempts": 93
+          },
+          "negative-intact": {
+            "alive": 16,
+            "births": 10,
+            "harvest_attempts": 42
+          }
+        },
+        "80": {
+          "positive-intact": {
+            "alive": 21,
+            "births": 10,
+            "harvest_attempts": 1271
+          },
+          "positive-write-cut": {
+            "alive": 9,
+            "births": 11,
+            "harvest_attempts": 173
+          },
+          "negative-intact": {
+            "alive": 1,
+            "births": 10,
+            "harvest_attempts": 46
+          }
+        },
+        "120": {
+          "positive-intact": {
+            "alive": 21,
+            "births": 10,
+            "harvest_attempts": 2111
+          },
+          "positive-write-cut": {
+            "alive": 1,
+            "births": 11,
+            "harvest_attempts": 189
+          },
+          "negative-intact": {
+            "alive": 0,
+            "births": 10,
+            "harvest_attempts": 46
+          }
+        },
+        "180": {
+          "positive-intact": {
+            "alive": 21,
+            "births": 10,
+            "harvest_attempts": 3368
+          },
+          "positive-write-cut": {
+            "alive": 0,
+            "births": 11,
+            "harvest_attempts": 189
+          },
+          "negative-intact": {
+            "alive": 0,
+            "births": 10,
+            "harvest_attempts": 46
+          }
+        }
+      },
+      "resource_budget_exact_every_tick": true,
+      "fixed_global_budget_reads_population": false,
+      "initial_structure_exactness": {
+        "positive-write-cut": true,
+        "negative-intact": true,
+        "feedback_gate_only_difference": true
+      },
+      "initial_action_mask_min_width": 7,
+      "initial_action_mask_max_width": 8,
+      "ordinary_action_space_width": 8,
+      "subject_path_uses_scalar_reward": false,
+      "subject_path_uses_attribution_selector": false,
+      "subject_path_uses_a7_or_causal_resolver": false,
+      "subject_path_uses_candidate_credit_field": false,
+      "subject_path_uses_bespoke_write": false,
+      "positive_write_cut_after_ordinary_cost_accounting": true,
+      "staged_value_signs_are_controlled_variants_not_evolved_value": true,
+      "static_harvest_opportunity_is_not_context_generalization": true,
+      "action_trajectory_fingerprint": "b437beb9d64c3d78af621f3761aa0fbeeacb43a1ceaee27211a5ee7b41dbb7d4"
+    },
+    {
+      "schema": "se-subject-vm-catalytic-value-lifecycle-bridge-g2-record-v1",
+      "seed": 1147887488,
+      "final": {
+        "positive-intact": {
+          "alive": 21,
+          "births": 9,
+          "harvest_attempts": 3250,
+          "harvest_successes": 3250,
+          "mean_energy": 4.960000038146973,
+          "mean_fertility": 2.999500036239624,
+          "mean_harvest_node_learned_bias": 2.251725514729818,
+          "plasticity_cost_energy_audit": 0.01262500000000001
+        },
+        "positive-write-cut": {
+          "alive": 1,
+          "births": 10,
+          "harvest_attempts": 243,
+          "harvest_successes": 243,
+          "mean_energy": 0.5730268359184265,
+          "mean_fertility": 1.5475002527236938,
+          "mean_harvest_node_learned_bias": 0.0,
+          "plasticity_cost_energy_audit": 0.005656250000000004
+        },
+        "negative-intact": {
+          "alive": 0,
+          "births": 8,
+          "harvest_attempts": 51,
+          "harvest_successes": 51,
+          "mean_energy": 0.0,
+          "mean_fertility": 0.0,
+          "mean_harvest_node_learned_bias": 0.0,
+          "plasticity_cost_energy_audit": 0.002218750000000001
+        }
+      },
+      "snapshots": {
+        "40": {
+          "positive-intact": {
+            "alive": 21,
+            "births": 9,
+            "harvest_attempts": 358
+          },
+          "positive-write-cut": {
+            "alive": 21,
+            "births": 10,
+            "harvest_attempts": 94
+          },
+          "negative-intact": {
+            "alive": 17,
+            "births": 8,
+            "harvest_attempts": 44
+          }
+        },
+        "80": {
+          "positive-intact": {
+            "alive": 21,
+            "births": 9,
+            "harvest_attempts": 1151
+          },
+          "positive-write-cut": {
+            "alive": 11,
+            "births": 10,
+            "harvest_attempts": 192
+          },
+          "negative-intact": {
+            "alive": 1,
+            "births": 8,
+            "harvest_attempts": 50
+          }
+        },
+        "120": {
+          "positive-intact": {
+            "alive": 21,
+            "births": 9,
+            "harvest_attempts": 1991
+          },
+          "positive-write-cut": {
+            "alive": 3,
+            "births": 10,
+            "harvest_attempts": 230
+          },
+          "negative-intact": {
+            "alive": 0,
+            "births": 8,
+            "harvest_attempts": 51
+          }
+        },
+        "180": {
+          "positive-intact": {
+            "alive": 21,
+            "births": 9,
+            "harvest_attempts": 3250
+          },
+          "positive-write-cut": {
+            "alive": 1,
+            "births": 10,
+            "harvest_attempts": 243
+          },
+          "negative-intact": {
+            "alive": 0,
+            "births": 8,
+            "harvest_attempts": 51
+          }
+        }
+      },
+      "resource_budget_exact_every_tick": true,
+      "fixed_global_budget_reads_population": false,
+      "initial_structure_exactness": {
+        "positive-write-cut": true,
+        "negative-intact": true,
+        "feedback_gate_only_difference": true
+      },
+      "initial_action_mask_min_width": 7,
+      "initial_action_mask_max_width": 8,
+      "ordinary_action_space_width": 8,
+      "subject_path_uses_scalar_reward": false,
+      "subject_path_uses_attribution_selector": false,
+      "subject_path_uses_a7_or_causal_resolver": false,
+      "subject_path_uses_candidate_credit_field": false,
+      "subject_path_uses_bespoke_write": false,
+      "positive_write_cut_after_ordinary_cost_accounting": true,
+      "staged_value_signs_are_controlled_variants_not_evolved_value": true,
+      "static_harvest_opportunity_is_not_context_generalization": true,
+      "action_trajectory_fingerprint": "ac6f0efeedad6d06b2a784597258df42433dc6ba1f5f5ffc85a5aed4dbfd74a6"
+    },
+    {
+      "schema": "se-subject-vm-catalytic-value-lifecycle-bridge-g2-record-v1",
+      "seed": 1794807532,
+      "final": {
+        "positive-intact": {
+          "alive": 25,
+          "births": 15,
+          "harvest_attempts": 3494,
+          "harvest_successes": 3494,
+          "mean_energy": 4.956785564422607,
+          "mean_fertility": 2.934900050163269,
+          "mean_harvest_node_learned_bias": 2.417039785385132,
+          "plasticity_cost_energy_audit": 0.01607812499999998
+        },
+        "positive-write-cut": {
+          "alive": 1,
+          "births": 10,
+          "harvest_attempts": 236,
+          "harvest_successes": 236,
+          "mean_energy": 0.5858325958251953,
+          "mean_fertility": 1.8330029249191284,
+          "mean_harvest_node_learned_bias": 0.0,
+          "plasticity_cost_energy_audit": 0.005718750000000004
+        },
+        "negative-intact": {
+          "alive": 0,
+          "births": 10,
+          "harvest_attempts": 65,
+          "harvest_successes": 65,
+          "mean_energy": 0.0,
+          "mean_fertility": 0.0,
+          "mean_harvest_node_learned_bias": 0.0,
+          "plasticity_cost_energy_audit": 0.0024375000000000013
+        }
+      },
+      "snapshots": {
+        "40": {
+          "positive-intact": {
+            "alive": 21,
+            "births": 9,
+            "harvest_attempts": 404
+          },
+          "positive-write-cut": {
+            "alive": 21,
+            "births": 10,
+            "harvest_attempts": 102
+          },
+          "negative-intact": {
+            "alive": 14,
+            "births": 10,
+            "harvest_attempts": 56
+          }
+        },
+        "80": {
+          "positive-intact": {
+            "alive": 23,
+            "births": 12,
+            "harvest_attempts": 1160
+          },
+          "positive-write-cut": {
+            "alive": 11,
+            "births": 10,
+            "harvest_attempts": 189
+          },
+          "negative-intact": {
+            "alive": 1,
+            "births": 10,
+            "harvest_attempts": 65
+          }
+        },
+        "120": {
+          "positive-intact": {
+            "alive": 24,
+            "births": 14,
+            "harvest_attempts": 2049
+          },
+          "positive-write-cut": {
+            "alive": 3,
+            "births": 10,
+            "harvest_attempts": 226
+          },
+          "negative-intact": {
+            "alive": 0,
+            "births": 10,
+            "harvest_attempts": 65
+          }
+        },
+        "180": {
+          "positive-intact": {
+            "alive": 25,
+            "births": 15,
+            "harvest_attempts": 3494
+          },
+          "positive-write-cut": {
+            "alive": 1,
+            "births": 10,
+            "harvest_attempts": 236
+          },
+          "negative-intact": {
+            "alive": 0,
+            "births": 10,
+            "harvest_attempts": 65
+          }
+        }
+      },
+      "resource_budget_exact_every_tick": true,
+      "fixed_global_budget_reads_population": false,
+      "initial_structure_exactness": {
+        "positive-write-cut": true,
+        "negative-intact": true,
+        "feedback_gate_only_difference": true
+      },
+      "initial_action_mask_min_width": 7,
+      "initial_action_mask_max_width": 8,
+      "ordinary_action_space_width": 8,
+      "subject_path_uses_scalar_reward": false,
+      "subject_path_uses_attribution_selector": false,
+      "subject_path_uses_a7_or_causal_resolver": false,
+      "subject_path_uses_candidate_credit_field": false,
+      "subject_path_uses_bespoke_write": false,
+      "positive_write_cut_after_ordinary_cost_accounting": true,
+      "staged_value_signs_are_controlled_variants_not_evolved_value": true,
+      "static_harvest_opportunity_is_not_context_generalization": true,
+      "action_trajectory_fingerprint": "a50049d88af4f0741cc2fbc979f6d3a64b7592f75ac84a87d699b34a1fdf80a3"
+    },
+    {
+      "schema": "se-subject-vm-catalytic-value-lifecycle-bridge-g2-record-v1",
+      "seed": 1417100145,
+      "final": {
+        "positive-intact": {
+          "alive": 24,
+          "births": 16,
+          "harvest_attempts": 3558,
+          "harvest_successes": 3558,
+          "mean_energy": 4.7433327237765,
+          "mean_fertility": 2.869000024472674,
+          "mean_harvest_node_learned_bias": 2.224958429733912,
+          "plasticity_cost_energy_audit": 0.016484374999999944
+        },
+        "positive-write-cut": {
+          "alive": 0,
+          "births": 11,
+          "harvest_attempts": 258,
+          "harvest_successes": 258,
+          "mean_energy": 0.0,
+          "mean_fertility": 0.0,
+          "mean_harvest_node_learned_bias": 0.0,
+          "plasticity_cost_energy_audit": 0.005921875000000004
+        },
+        "negative-intact": {
+          "alive": 0,
+          "births": 6,
+          "harvest_attempts": 42,
+          "harvest_successes": 42,
+          "mean_energy": 0.0,
+          "mean_fertility": 0.0,
+          "mean_harvest_node_learned_bias": 0.0,
+          "plasticity_cost_energy_audit": 0.0018750000000000008
+        }
+      },
+      "snapshots": {
+        "40": {
+          "positive-intact": {
+            "alive": 24,
+            "births": 12,
+            "harvest_attempts": 426
+          },
+          "positive-write-cut": {
+            "alive": 22,
+            "births": 11,
+            "harvest_attempts": 108
+          },
+          "negative-intact": {
+            "alive": 15,
+            "births": 6,
+            "harvest_attempts": 37
+          }
+        },
+        "80": {
+          "positive-intact": {
+            "alive": 23,
+            "births": 14,
+            "harvest_attempts": 1270
+          },
+          "positive-write-cut": {
+            "alive": 13,
+            "births": 11,
+            "harvest_attempts": 229
+          },
+          "negative-intact": {
+            "alive": 1,
+            "births": 6,
+            "harvest_attempts": 42
+          }
+        },
+        "120": {
+          "positive-intact": {
+            "alive": 23,
+            "births": 15,
+            "harvest_attempts": 2181
+          },
+          "positive-write-cut": {
+            "alive": 1,
+            "births": 11,
+            "harvest_attempts": 251
+          },
+          "negative-intact": {
+            "alive": 0,
+            "births": 6,
+            "harvest_attempts": 42
+          }
+        },
+        "180": {
+          "positive-intact": {
+            "alive": 24,
+            "births": 16,
+            "harvest_attempts": 3558
+          },
+          "positive-write-cut": {
+            "alive": 0,
+            "births": 11,
+            "harvest_attempts": 258
+          },
+          "negative-intact": {
+            "alive": 0,
+            "births": 6,
+            "harvest_attempts": 42
+          }
+        }
+      },
+      "resource_budget_exact_every_tick": true,
+      "fixed_global_budget_reads_population": false,
+      "initial_structure_exactness": {
+        "positive-write-cut": true,
+        "negative-intact": true,
+        "feedback_gate_only_difference": true
+      },
+      "initial_action_mask_min_width": 7,
+      "initial_action_mask_max_width": 8,
+      "ordinary_action_space_width": 8,
+      "subject_path_uses_scalar_reward": false,
+      "subject_path_uses_attribution_selector": false,
+      "subject_path_uses_a7_or_causal_resolver": false,
+      "subject_path_uses_candidate_credit_field": false,
+      "subject_path_uses_bespoke_write": false,
+      "positive_write_cut_after_ordinary_cost_accounting": true,
+      "staged_value_signs_are_controlled_variants_not_evolved_value": true,
+      "static_harvest_opportunity_is_not_context_generalization": true,
+      "action_trajectory_fingerprint": "0c7b23aae6b3a3c4625360b19bfff4ec474be017a3e2e9e66f043c6619d40d08"
+    },
+    {
+      "schema": "se-subject-vm-catalytic-value-lifecycle-bridge-g2-record-v1",
+      "seed": 1198637737,
+      "final": {
+        "positive-intact": {
+          "alive": 25,
+          "births": 17,
+          "harvest_attempts": 3646,
+          "harvest_successes": 3646,
+          "mean_energy": 4.689635274410247,
+          "mean_fertility": 2.8687695300579072,
+          "mean_harvest_node_learned_bias": 2.1377956330776215,
+          "plasticity_cost_energy_audit": 0.016515624999999957
+        },
+        "positive-write-cut": {
+          "alive": 1,
+          "births": 10,
+          "harvest_attempts": 207,
+          "harvest_successes": 207,
+          "mean_energy": 1.3280153274536133,
+          "mean_fertility": 2.2262301445007324,
+          "mean_harvest_node_learned_bias": 0.0,
+          "plasticity_cost_energy_audit": 0.005109375000000004
+        },
+        "negative-intact": {
+          "alive": 0,
+          "births": 9,
+          "harvest_attempts": 56,
+          "harvest_successes": 56,
+          "mean_energy": 0.0,
+          "mean_fertility": 0.0,
+          "mean_harvest_node_learned_bias": 0.0,
+          "plasticity_cost_energy_audit": 0.002328125000000001
+        }
+      },
+      "snapshots": {
+        "40": {
+          "positive-intact": {
+            "alive": 23,
+            "births": 12,
+            "harvest_attempts": 447
+          },
+          "positive-write-cut": {
+            "alive": 20,
+            "births": 10,
+            "harvest_attempts": 97
+          },
+          "negative-intact": {
+            "alive": 16,
+            "births": 9,
+            "harvest_attempts": 51
+          }
+        },
+        "80": {
+          "positive-intact": {
+            "alive": 24,
+            "births": 15,
+            "harvest_attempts": 1302
+          },
+          "positive-write-cut": {
+            "alive": 6,
+            "births": 10,
+            "harvest_attempts": 176
+          },
+          "negative-intact": {
+            "alive": 1,
+            "births": 9,
+            "harvest_attempts": 56
+          }
+        },
+        "120": {
+          "positive-intact": {
+            "alive": 24,
+            "births": 15,
+            "harvest_attempts": 2222
+          },
+          "positive-write-cut": {
+            "alive": 2,
+            "births": 10,
+            "harvest_attempts": 191
+          },
+          "negative-intact": {
+            "alive": 0,
+            "births": 9,
+            "harvest_attempts": 56
+          }
+        },
+        "180": {
+          "positive-intact": {
+            "alive": 25,
+            "births": 17,
+            "harvest_attempts": 3646
+          },
+          "positive-write-cut": {
+            "alive": 1,
+            "births": 10,
+            "harvest_attempts": 207
+          },
+          "negative-intact": {
+            "alive": 0,
+            "births": 9,
+            "harvest_attempts": 56
+          }
+        }
+      },
+      "resource_budget_exact_every_tick": true,
+      "fixed_global_budget_reads_population": false,
+      "initial_structure_exactness": {
+        "positive-write-cut": true,
+        "negative-intact": true,
+        "feedback_gate_only_difference": true
+      },
+      "initial_action_mask_min_width": 7,
+      "initial_action_mask_max_width": 8,
+      "ordinary_action_space_width": 8,
+      "subject_path_uses_scalar_reward": false,
+      "subject_path_uses_attribution_selector": false,
+      "subject_path_uses_a7_or_causal_resolver": false,
+      "subject_path_uses_candidate_credit_field": false,
+      "subject_path_uses_bespoke_write": false,
+      "positive_write_cut_after_ordinary_cost_accounting": true,
+      "staged_value_signs_are_controlled_variants_not_evolved_value": true,
+      "static_harvest_opportunity_is_not_context_generalization": true,
+      "action_trajectory_fingerprint": "19ed44cf1178e25af014b66c4eddc2a84b365d3c8d21a50df0a9e8d809bb7ba9"
+    }
+  ],
+  "execution": {
+    "max_workers": 4
+  },
+  "study_sha256": "4008b10a9e1435709c19a580b777b00115e7ddcb4355d98dacf3e9d65ed1af17"
+}
