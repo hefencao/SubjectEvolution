@@ -1,0 +1,92 @@
+{
+  "schema": "se-subject-vm-heritable-value-interpretation-g1-target-v1",
+  "stage": "SG-11G1",
+  "status": "PREREGISTERED",
+  "parent_main_sha": "fd09f5a681fc8e7b8423d8f7ffd192246ab97b4d",
+  "scientific_question": "Can ordinary result-independent SubjectVM birth mutation produce both signed variants of a heritable low-semantic feedback interpretation locus in the already-qualified unified G0 graph, such that the inherited sign alone reverses the direction of the same graph-native delayed-learning loop, without changing feedback port, topology, eligibility, attribution, or write authority?",
+  "claim_scope": "heritable bidirectional value-interpretation substrate prerequisite only; not catalytic selection, evolved value, autonomous attribution, fitness, or general reinforcement learning",
+  "experiment_source_sha256": "90653c2e1ce8d8a294acdf4e315b933776fcc04f5a2de610f4719695b23abd2d",
+  "config_file": "mvp_short_subject_vm_thought_event_t8_chain_dynamics.json",
+  "config_file_sha256": "1ff687d96bffedef865e6ab7d7f6ccad82929c20f8d224d8018befac7a21e95b",
+  "formal_seed_derivation": "first 31 bits of sha256('SG11G1|formal|fd09f5a681fc8e7b8423d8f7ffd192246ab97b4d|source_index')",
+  "formal_seeds": [
+    883560012,
+    2012738911,
+    466049507,
+    860209843,
+    1631214677,
+    146910016,
+    1370372982,
+    359907149
+  ],
+  "development_exclusions": {
+    "seeds": [
+      17201,
+      17202
+    ],
+    "study_sha256": "60d98de017e581d5646d6c22ed0003e502aadaa662286ab5275478d5843e2c3f"
+  },
+  "parameters": {
+    "parents": 36,
+    "training_episodes": 20,
+    "hidden_ticks": 8,
+    "mutation_gate_std": 12.0,
+    "mutation_gate_min": -12.0,
+    "mutation_gate_max": 12.0,
+    "minimum_mutated_offspring": 18,
+    "minimum_each_sign": 6
+  },
+  "mechanism_contract": {
+    "parent_feedback_value_gates_start_zero": true,
+    "feedback_only_nodes": [
+      11,
+      12,
+      13,
+      14,
+      15,
+      16
+    ],
+    "birth_mutation_owner": "ordinary SubjectVM inherit_births / FB-I2 identity-derived gate mutation",
+    "birth_mutation_reads_world_feedback_or_outcome": false,
+    "port_mutation_probability": 0.0,
+    "topology_mutation_enabled": false,
+    "plasticity_structure_mutation_enabled": false,
+    "all_other_structural_arrays_parent_child_exact": true,
+    "all_eight_actions_available": true,
+    "delayed_learning_owner": "existing G0 single recall + sampled-policy eligibility + ordinary FB-I1 + mean(graph_state) feedback plasticity",
+    "post_decision_recall_cleared_before_feedback_probe": "study isolation of value readout; decision eligibility persists; does not test recall-at-feedback",
+    "subject_path_forbids": [
+      "A7/resolver",
+      "association selector",
+      "candidate/current field",
+      "historical winner",
+      "target binding",
+      "guarded live-write authority",
+      "observer causal truth"
+    ]
+  },
+  "qualification": {
+    "minimum_qualified_sources": 7,
+    "minimum_mutated_offspring": 18,
+    "minimum_positive_offspring": 6,
+    "minimum_negative_offspring": 6,
+    "pre_correct_probability_expected": 0.125,
+    "pre_probability_abs_tolerance": 1e-12,
+    "positive_post_correct_probability_min": 0.45,
+    "positive_learning_gain_min": 0.25,
+    "negative_post_correct_probability_max": 0.1,
+    "negative_learning_gain_max": -0.03,
+    "positive_minus_negative_post_probability_min": 0.35,
+    "zero_gate_learning_gain_abs_max": 1e-12,
+    "structure_identical_outside_feedback_gate": true,
+    "port_mutations_expected": 0,
+    "all_subject_path_oracle_flags_false": true
+  },
+  "interpretation_prohibitions": [
+    "Do not call bidirectional inherited gate variants an evolved value system.",
+    "Do not call this catalytic selection or fitness selection.",
+    "Do not infer that the fixed G0 outcome sign is a natural reward.",
+    "Do not tune mutation IDs, gate bounds, thresholds, training horizon, or formal seeds after seeing formal outcomes.",
+    "A positive result only authorizes the next controlled lifecycle-selection bridge on this value locus."
+  ]
+}
