@@ -152,7 +152,7 @@ knowledge provenance 仍是客观外部 store。functional module 仍是具身�
 → 世界执行与结算
 ```
 
-零延迟 routing 只能指向允许的更早 activation phase。其他 recurrence 必须读取上一个保留状态或明确 delayed edge。
+零延迟 routing 只能指向允许的更早 activation phase。其他 recurrence 必须读取上一个保留状态或明确 delayed edge。普通 activation 中 `node_input`、single ThoughtEvent `node_recall`、`node_feedback`、incoming edge 与 retained `node_state` 汇入同一 node accumulator，Thought token 与 Action 只是同图 readout；feedback plasticity 已直接写 lifetime learned deltas，global modulation 当前固定为 `mean(expressed node_state)` baseline。当前 recall 仍是 latest strict-prior 的 single-coordinate/single-ingress bootstrap，multi-history/read-head 尚未成为通用能力，未来扩展不得由实验 harness 指定“正确历史事件”。
 
 ### 6.2 客观事件轨迹（Objective trace）
 
@@ -244,7 +244,7 @@ experiment-only intervention 必须：
 - 证明操纵实际发生；
 - 不增加语义化价值或生产 policy。
 
-这些 policy 是科学仪器，不会自动成为可演化机制。
+这些 policy 是科学仪器，不会自动成为可演化机制；A0～A9 objective provenance/effect history/A7 binder、ThoughtEvent ancestry resolver、experiment-only selector 或 historical candidate field 也按同一边界解释：它们可以验证 adapter、因果可观察性、selected-locus 后半链或事后 alignment，但当实验目标是 autonomous attribution / graph-native delayed learning 时，其输出不得参与 Subject Graph 的 candidate/target selection、update sign/magnitude 或 write。
 
 ## 9. 安全不变量
 

@@ -198,7 +198,8 @@ def test_thought_event_language_contract_is_chinese_and_non_runtime() -> None:
         "不增加独立 `RETHINK`",
     ):
         assert marker in text
-    assert "状态：**T29 证明 donor crossing 在 5/6 source 的基因边界内可行，但方向特异性仅 3/6、未资格；当前 donor route 关闭，语言与通信仍未实现**" in text
+    assert "主体图统一能力实验已重新对齐" in text
+    assert "docs/迭代/v0.193_主体图统一能力实验重新对齐.md" in text
     assert len(text.splitlines()) < 600
 
 

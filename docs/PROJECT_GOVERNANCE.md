@@ -28,6 +28,14 @@
 
 这个审查用于防止局部实验树绑架项目主路线。它不授权结果导向 rescue：seed、阈值、方向、环境因果关系和候选结构仍必须遵守预注册与独立 holdout 规则。
 
+### 1.2 被验证能力与探针隔离
+
+任何实验都必须先声明**被验证能力 owner**。实验探针、observer、oracle、selector、causal binder、ground-truth resolver 可以任意精确地用于观测、分层、component test 或下游链路验证，但其输出不得回流参与正在被验证能力的主体路径。
+
+例如：若实验只验证 `selected locus → graph write → future policy/world`，experiment-only selector 可以作为上游探针；若实验验证“Subject Graph 能否自主归因”，同一 selector 只能在主体学习完成后做 observer-side 对齐审计，不能决定候选、target、update sign/magnitude 或 write。不得把“探针选对以后下游可工作”升级解释为“主体自己具有 select/归因能力”。
+
+独立 adapter 可以作为长期架构存在，但其职责只能是**通用信息转导、对齐、容量/时序管理与物理成本结算**。当 adapter 所转换的信息正是实验目标时，必须先单独证明 adapter 的普通运行正确；adapter 不得额外编码该实验所要验证的答案、价值、因果 locus、角色语义或 winner。
+
 ## 2. 类型化工作、分支纪律与 main 晋升
 
 每项修改必须有且只有一个主要类型和 Git 标题：
