@@ -1,0 +1,282 @@
+{
+  "schema": "se-subject-vm-g4-g5-reversal-root-cause-comparison-v1",
+  "pair_count": 16,
+  "trajectory_match": {
+    "formal_seed_panels_identical": true,
+    "max_forward_metric_abs_diff": 0.0,
+    "max_legacy_probe_ratio_abs_diff": 0.0
+  },
+  "descriptive_pearson_with_reversal_gain": {
+    "pre_reversal_correct_probability": 0.653717791896876,
+    "reversal_phase_correct_fraction": 0.8289641686990732,
+    "corrected_history_to_terminal_ratio": -0.43994189716536186,
+    "corrected_history_dominance_fraction": -0.5626196963232198,
+    "fast_basis_recency_ratio_gap": 0.12958566918699832,
+    "forward_terminal_sampled_probability_mean": -0.610587908124068,
+    "forward_hidden_sampled_probability_mean": -0.5341129640468419
+  },
+  "descriptive_ranges": {
+    "pre_reversal_correct_probability": [
+      0.0001475058457828478,
+      0.2223415312480643
+    ],
+    "reversal_phase_correct_fraction": [
+      0.0,
+      0.3611111111111111
+    ],
+    "corrected_history_to_terminal_ratio": [
+      0.8143122910812925,
+      2.6887758088517986
+    ],
+    "corrected_history_dominance_fraction": [
+      0.75,
+      1.0
+    ],
+    "fast_basis_recency_ratio_gap": [
+      0.08520399279193513,
+      0.5656349285730826
+    ],
+    "forward_terminal_sampled_probability_mean": [
+      0.5728663697373122,
+      0.9556292742490768
+    ],
+    "forward_hidden_sampled_probability_mean": [
+      0.6162645163842373,
+      0.9323304254428001
+    ]
+  },
+  "pairs": [
+    {
+      "seed": 993048701,
+      "scheme": "move-resource-social",
+      "pre_reversal_correct_probability": 0.06239803324422281,
+      "reversal_phase_correct_fraction": 0.1388888888888889,
+      "reversal_gain": 0.1233654013065468,
+      "post_reversal_correct_probability": 0.1857634345507696,
+      "old_mapping_probability_after_reversal": 0.6095500525532909,
+      "corrected_history_to_terminal_ratio": 0.8437728503141044,
+      "corrected_history_dominance_fraction": 0.7916666666666666,
+      "fast_basis_recency_ratio_gap": 0.3477686532525026,
+      "forward_terminal_sampled_probability_mean": 0.8516716286540031,
+      "forward_hidden_sampled_probability_mean": 0.8038696693730782
+    },
+    {
+      "seed": 993048701,
+      "scheme": "rest-signal",
+      "pre_reversal_correct_probability": 0.05622205320279546,
+      "reversal_phase_correct_fraction": 0.0763888888888889,
+      "reversal_gain": 0.06470784164654897,
+      "post_reversal_correct_probability": 0.12092989484934442,
+      "old_mapping_probability_after_reversal": 0.648427506832889,
+      "corrected_history_to_terminal_ratio": 1.3587693885277383,
+      "corrected_history_dominance_fraction": 0.875,
+      "fast_basis_recency_ratio_gap": 0.08520399279193513,
+      "forward_terminal_sampled_probability_mean": 0.8709622547030449,
+      "forward_hidden_sampled_probability_mean": 0.8527001872469016
+    },
+    {
+      "seed": 135340609,
+      "scheme": "move-resource-social",
+      "pre_reversal_correct_probability": 0.09064855004910295,
+      "reversal_phase_correct_fraction": 0.1284722222222222,
+      "reversal_gain": 0.07180190833193408,
+      "post_reversal_correct_probability": 0.16245045838103703,
+      "old_mapping_probability_after_reversal": 0.5800816176796103,
+      "corrected_history_to_terminal_ratio": 1.1312830419381756,
+      "corrected_history_dominance_fraction": 0.8333333333333334,
+      "fast_basis_recency_ratio_gap": 0.3803472974904475,
+      "forward_terminal_sampled_probability_mean": 0.6583932666108012,
+      "forward_hidden_sampled_probability_mean": 0.7283812447330328
+    },
+    {
+      "seed": 135340609,
+      "scheme": "rest-signal",
+      "pre_reversal_correct_probability": 0.10744714050482736,
+      "reversal_phase_correct_fraction": 0.14930555555555555,
+      "reversal_gain": 0.07965859370795965,
+      "post_reversal_correct_probability": 0.187105734212787,
+      "old_mapping_probability_after_reversal": 0.5581243688106357,
+      "corrected_history_to_terminal_ratio": 0.9134503480734889,
+      "corrected_history_dominance_fraction": 0.75,
+      "fast_basis_recency_ratio_gap": 0.341367701241061,
+      "forward_terminal_sampled_probability_mean": 0.6719363800269397,
+      "forward_hidden_sampled_probability_mean": 0.6162645163842373
+    },
+    {
+      "seed": 44616390,
+      "scheme": "move-resource-social",
+      "pre_reversal_correct_probability": 0.01760764888914584,
+      "reversal_phase_correct_fraction": 0.09722222222222222,
+      "reversal_gain": 0.13087465423716088,
+      "post_reversal_correct_probability": 0.14848230312630673,
+      "old_mapping_probability_after_reversal": 0.665019810582098,
+      "corrected_history_to_terminal_ratio": 2.6887758088517986,
+      "corrected_history_dominance_fraction": 1.0,
+      "fast_basis_recency_ratio_gap": 0.437675629674636,
+      "forward_terminal_sampled_probability_mean": 0.7245217255937556,
+      "forward_hidden_sampled_probability_mean": 0.717976396912019
+    },
+    {
+      "seed": 44616390,
+      "scheme": "rest-signal",
+      "pre_reversal_correct_probability": 0.05967082562862989,
+      "reversal_phase_correct_fraction": 0.12152777777777778,
+      "reversal_gain": 0.07236640218830526,
+      "post_reversal_correct_probability": 0.13203722781693514,
+      "old_mapping_probability_after_reversal": 0.6962676232140591,
+      "corrected_history_to_terminal_ratio": 1.3544696795788513,
+      "corrected_history_dominance_fraction": 0.875,
+      "fast_basis_recency_ratio_gap": 0.4224647467285463,
+      "forward_terminal_sampled_probability_mean": 0.7858835272490978,
+      "forward_hidden_sampled_probability_mean": 0.7507055070751382
+    },
+    {
+      "seed": 375396826,
+      "scheme": "move-resource-social",
+      "pre_reversal_correct_probability": 0.0021206392479636966,
+      "reversal_phase_correct_fraction": 0.03125,
+      "reversal_gain": 0.06851864900623315,
+      "post_reversal_correct_probability": 0.07063928825419685,
+      "old_mapping_probability_after_reversal": 0.8341776245728368,
+      "corrected_history_to_terminal_ratio": 1.6871948639925491,
+      "corrected_history_dominance_fraction": 0.875,
+      "fast_basis_recency_ratio_gap": 0.55281737843888,
+      "forward_terminal_sampled_probability_mean": 0.754043240721027,
+      "forward_hidden_sampled_probability_mean": 0.7682147384836787
+    },
+    {
+      "seed": 375396826,
+      "scheme": "rest-signal",
+      "pre_reversal_correct_probability": 0.015255922688027895,
+      "reversal_phase_correct_fraction": 0.052083333333333336,
+      "reversal_gain": 0.09168803143914143,
+      "post_reversal_correct_probability": 0.10694395412716932,
+      "old_mapping_probability_after_reversal": 0.6492163498696837,
+      "corrected_history_to_terminal_ratio": 1.5866031109733068,
+      "corrected_history_dominance_fraction": 0.875,
+      "fast_basis_recency_ratio_gap": 0.5656349285730826,
+      "forward_terminal_sampled_probability_mean": 0.745415098965168,
+      "forward_hidden_sampled_probability_mean": 0.7328395841673396
+    },
+    {
+      "seed": 1440730150,
+      "scheme": "move-resource-social",
+      "pre_reversal_correct_probability": 0.0001475058457828478,
+      "reversal_phase_correct_fraction": 0.0,
+      "reversal_gain": 0.002742883857187452,
+      "post_reversal_correct_probability": 0.0028903897029702997,
+      "old_mapping_probability_after_reversal": 0.8268087938399313,
+      "corrected_history_to_terminal_ratio": 2.351957199590479,
+      "corrected_history_dominance_fraction": 1.0,
+      "fast_basis_recency_ratio_gap": 0.424457055813379,
+      "forward_terminal_sampled_probability_mean": 0.9556292742490768,
+      "forward_hidden_sampled_probability_mean": 0.9323304254428001
+    },
+    {
+      "seed": 1440730150,
+      "scheme": "rest-signal",
+      "pre_reversal_correct_probability": 0.0005804761515640271,
+      "reversal_phase_correct_fraction": 0.003472222222222222,
+      "reversal_gain": 0.004011475127457864,
+      "post_reversal_correct_probability": 0.004591951279021891,
+      "old_mapping_probability_after_reversal": 0.7290811160267247,
+      "corrected_history_to_terminal_ratio": 1.7950076839427132,
+      "corrected_history_dominance_fraction": 0.9166666666666666,
+      "fast_basis_recency_ratio_gap": 0.5438948239173735,
+      "forward_terminal_sampled_probability_mean": 0.7564251956840357,
+      "forward_hidden_sampled_probability_mean": 0.7201089887379634
+    },
+    {
+      "seed": 279780215,
+      "scheme": "move-resource-social",
+      "pre_reversal_correct_probability": 0.2223415312480643,
+      "reversal_phase_correct_fraction": 0.3611111111111111,
+      "reversal_gain": 0.19457266361736988,
+      "post_reversal_correct_probability": 0.4169141948654342,
+      "old_mapping_probability_after_reversal": 0.43748891395762857,
+      "corrected_history_to_terminal_ratio": 0.9557437615568217,
+      "corrected_history_dominance_fraction": 0.75,
+      "fast_basis_recency_ratio_gap": 0.5189949668555279,
+      "forward_terminal_sampled_probability_mean": 0.6248644792164365,
+      "forward_hidden_sampled_probability_mean": 0.6708522635917352
+    },
+    {
+      "seed": 279780215,
+      "scheme": "rest-signal",
+      "pre_reversal_correct_probability": 0.0010997654909597487,
+      "reversal_phase_correct_fraction": 0.034722222222222224,
+      "reversal_gain": 0.07531362995455149,
+      "post_reversal_correct_probability": 0.07641339544551123,
+      "old_mapping_probability_after_reversal": 0.6607281182980741,
+      "corrected_history_to_terminal_ratio": 0.8143122910812925,
+      "corrected_history_dominance_fraction": 0.875,
+      "fast_basis_recency_ratio_gap": 0.4732858094975233,
+      "forward_terminal_sampled_probability_mean": 0.6564185630413704,
+      "forward_hidden_sampled_probability_mean": 0.7839609098629337
+    },
+    {
+      "seed": 1023628507,
+      "scheme": "move-resource-social",
+      "pre_reversal_correct_probability": 0.0643774599775342,
+      "reversal_phase_correct_fraction": 0.13541666666666666,
+      "reversal_gain": 0.120119999073949,
+      "post_reversal_correct_probability": 0.1844974590514832,
+      "old_mapping_probability_after_reversal": 0.5378826283595131,
+      "corrected_history_to_terminal_ratio": 1.0277677450141403,
+      "corrected_history_dominance_fraction": 0.8333333333333334,
+      "fast_basis_recency_ratio_gap": 0.45871809417998344,
+      "forward_terminal_sampled_probability_mean": 0.5728663697373122,
+      "forward_hidden_sampled_probability_mean": 0.6588977816238724
+    },
+    {
+      "seed": 1023628507,
+      "scheme": "rest-signal",
+      "pre_reversal_correct_probability": 0.0010801021669997026,
+      "reversal_phase_correct_fraction": 0.003472222222222222,
+      "reversal_gain": 0.019037214005595347,
+      "post_reversal_correct_probability": 0.02011731617259505,
+      "old_mapping_probability_after_reversal": 0.6955476741530461,
+      "corrected_history_to_terminal_ratio": 1.913492469192451,
+      "corrected_history_dominance_fraction": 0.9166666666666666,
+      "fast_basis_recency_ratio_gap": 0.39185948855767616,
+      "forward_terminal_sampled_probability_mean": 0.8336699170370897,
+      "forward_hidden_sampled_probability_mean": 0.7443690302661033
+    },
+    {
+      "seed": 626360507,
+      "scheme": "move-resource-social",
+      "pre_reversal_correct_probability": 0.015651236690638996,
+      "reversal_phase_correct_fraction": 0.059027777777777776,
+      "reversal_gain": 0.07145145767922359,
+      "post_reversal_correct_probability": 0.08710269436986258,
+      "old_mapping_probability_after_reversal": 0.6341867494511084,
+      "corrected_history_to_terminal_ratio": 0.8719926658031637,
+      "corrected_history_dominance_fraction": 0.875,
+      "fast_basis_recency_ratio_gap": 0.31663115237211914,
+      "forward_terminal_sampled_probability_mean": 0.8494903594255447,
+      "forward_hidden_sampled_probability_mean": 0.8004934506413216
+    },
+    {
+      "seed": 626360507,
+      "scheme": "rest-signal",
+      "pre_reversal_correct_probability": 0.06385772254006523,
+      "reversal_phase_correct_fraction": 0.07291666666666667,
+      "reversal_gain": 0.018897526547628454,
+      "post_reversal_correct_probability": 0.08275524908769369,
+      "old_mapping_probability_after_reversal": 0.7633905257717398,
+      "corrected_history_to_terminal_ratio": 2.381801408440985,
+      "corrected_history_dominance_fraction": 0.9166666666666666,
+      "fast_basis_recency_ratio_gap": 0.3685934605726471,
+      "forward_terminal_sampled_probability_mean": 0.9503945112228394,
+      "forward_hidden_sampled_probability_mean": 0.9100102455833823
+    }
+  ],
+  "interpretation_boundary": {
+    "causal_claim": false,
+    "independent_samples_claim": false,
+    "observer_result_writes_back": false,
+    "use": "root-cause triage only; choose the next controlled mechanism test without changing G4/G5 qualification"
+  },
+  "g4_report_sha256": "2f77878cb8a20041cc798cb817c2e843e4acd271937bae275d3deed2930fb785",
+  "g5_report_sha256": "8a567194eaac9f563a96b2788456ca15c8459eb71c4af2575f151d75af8d7e68"
+}

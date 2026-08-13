@@ -1,0 +1,1098 @@
+{
+  "schema": "se-subject-vm-temporal-policy-eligibility-geometry-g5-study-v1",
+  "project_version": "0.193.0",
+  "config": "mvp_short_subject_vm_thought_event_t8_chain_dynamics.json",
+  "config_file_sha256": "1ff687d96bffedef865e6ab7d7f6ccad82929c20f8d224d8018befac7a21e95b",
+  "parameters": {
+    "seeds": [
+      993048701,
+      135340609,
+      44616390,
+      375396826,
+      1440730150,
+      279780215,
+      1023628507,
+      626360507
+    ],
+    "subjects": 12,
+    "forward_episodes": 24,
+    "hidden_ticks": 8,
+    "observer_unit_temporal_mix": 1.0,
+    "temporal_mix_clip": 4.0
+  },
+  "target_identity": {
+    "target_file": "subject_vm_temporal_policy_eligibility_geometry_g5_v1.json",
+    "target_file_sha256": "e0ae4c4937e03f2f915967bd5e5d3ebc1fedffdfc3c00b4e3b63fb85515870bc",
+    "target_schema": "se-subject-vm-temporal-policy-eligibility-geometry-g5-target-v1"
+  },
+  "records": [
+    {
+      "schema": "se-subject-vm-temporal-policy-eligibility-geometry-g5-record-v1",
+      "seed": 993048701,
+      "schemes": {
+        "move-resource-social": {
+          "scheme": "move-resource-social",
+          "actions": [
+            1,
+            2
+          ],
+          "pre_forward": {
+            "correct_probability_mean": 0.125,
+            "correct_probability_min": 0.125,
+            "recalled_hidden_rows": 192
+          },
+          "post_forward": {
+            "correct_probability_mean": 0.7817756067899618,
+            "correct_probability_min": 0.005470336515741688,
+            "recalled_hidden_rows": 192
+          },
+          "forward_gain": 0.6567756067899618,
+          "phase": {
+            "end_tick": 364,
+            "correct_fraction": 0.4270833333333333,
+            "updated_targets": 576,
+            "cost_units": 864,
+            "energy_cost": 0.006750000000000004
+          },
+          "geometry_probe": {
+            "rows": 12,
+            "edge_coordinates": 2,
+            "decision_rows_before_terminal": 108,
+            "hidden_expected_action_match_fraction": 0.8518518518518519,
+            "hidden_sampled_probability_mean": 0.8038696693730782,
+            "terminal_expected_action_match_fraction": 0.9166666666666666,
+            "terminal_sampled_probability_mean": 0.8516716286540031,
+            "commit_score_abs_sum_mean": 0.2966567449514344,
+            "commit_mark_abs_sum_mean": 0.6972803770922814,
+            "legacy_pre_activation_history_abs_mean": 0.3922308434551572,
+            "corrected_history_at_decision_abs_mean": 0.29417312474379287,
+            "terminal_slow_increment_abs_mean": 0.3486401875034062,
+            "legacy_terminal_estimate_abs_mean": 0.3135559618813204,
+            "preactivation_to_decision_decay_abs_mean": 0.09805771871136433,
+            "legacy_history_to_terminal_ratio": 1.2509117705872705,
+            "corrected_history_to_terminal_ratio": 0.8437728503141044,
+            "corrected_history_dominance_fraction": 0.7916666666666666,
+            "corrected_terminal_sign_overwritten_fraction": 0.041666666666666664,
+            "fast_history_abs_mean": 0.19186892810239442,
+            "terminal_fast_increment_abs_mean": 0.3486401813095957,
+            "fast_to_slow_history_abs_ratio": 0.6522313289818733,
+            "fast_to_slow_terminal_abs_ratio": 0.9999999822343759,
+            "observer_unit_temporal_mix": 1.0,
+            "unit_dual_history_abs_mean": 0.43536940002544117,
+            "unit_dual_terminal_abs_mean": 0.6972803688130019,
+            "unit_dual_history_to_terminal_ratio": 0.624382127330763,
+            "unit_dual_history_dominance_fraction": 0.7916666666666666,
+            "subject_temporal_mix_is_zero": true,
+            "observer_only_no_subject_write": true,
+            "terminal_flag_or_response_window_consumer": false,
+            "outcome_or_feedback_consumer": false,
+            "thought_event_or_causal_winner_consumer": false
+          },
+          "dual_basis_enabled_subject_mix_zero": true
+        },
+        "rest-signal": {
+          "scheme": "rest-signal",
+          "actions": [
+            0,
+            5
+          ],
+          "pre_forward": {
+            "correct_probability_mean": 0.125,
+            "correct_probability_min": 0.125,
+            "recalled_hidden_rows": 192
+          },
+          "post_forward": {
+            "correct_probability_mean": 0.8663917749207452,
+            "correct_probability_min": 0.0017285849536415004,
+            "recalled_hidden_rows": 192
+          },
+          "forward_gain": 0.7413917749207452,
+          "phase": {
+            "end_tick": 364,
+            "correct_fraction": 0.5972222222222222,
+            "updated_targets": 576,
+            "cost_units": 864,
+            "energy_cost": 0.006750000000000004
+          },
+          "geometry_probe": {
+            "rows": 12,
+            "edge_coordinates": 2,
+            "decision_rows_before_terminal": 108,
+            "hidden_expected_action_match_fraction": 0.8796296296296297,
+            "hidden_sampled_probability_mean": 0.8527001872469016,
+            "terminal_expected_action_match_fraction": 0.9166666666666666,
+            "terminal_sampled_probability_mean": 0.8709622547030449,
+            "commit_score_abs_sum_mean": 0.2580755012102742,
+            "commit_mark_abs_sum_mean": 0.3647690327591908,
+            "legacy_pre_activation_history_abs_mean": 0.33042465036063123,
+            "corrected_history_at_decision_abs_mean": 0.24781849362125286,
+            "terminal_slow_increment_abs_mean": 0.18238451330565417,
+            "legacy_terminal_estimate_abs_mean": 0.21638084567014934,
+            "preactivation_to_decision_decay_abs_mean": 0.08260615673937839,
+            "legacy_history_to_terminal_ratio": 1.52705129392243,
+            "corrected_history_to_terminal_ratio": 1.3587693885277383,
+            "corrected_history_dominance_fraction": 0.875,
+            "corrected_terminal_sign_overwritten_fraction": 0.041666666666666664,
+            "fast_history_abs_mean": 0.22670336935599758,
+            "terminal_fast_increment_abs_mean": 0.18238451395253227,
+            "fast_to_slow_history_abs_ratio": 0.9147960107548468,
+            "fast_to_slow_terminal_abs_ratio": 1.000000003546782,
+            "observer_unit_temporal_mix": 1.0,
+            "unit_dual_history_abs_mean": 0.47452186297725046,
+            "unit_dual_terminal_abs_mean": 0.36476902725818644,
+            "unit_dual_history_to_terminal_ratio": 1.3008831000373837,
+            "unit_dual_history_dominance_fraction": 0.9166666666666666,
+            "subject_temporal_mix_is_zero": true,
+            "observer_only_no_subject_write": true,
+            "terminal_flag_or_response_window_consumer": false,
+            "outcome_or_feedback_consumer": false,
+            "thought_event_or_causal_winner_consumer": false
+          },
+          "dual_basis_enabled_subject_mix_zero": true
+        }
+      },
+      "subject_path_uses_terminal_selector": false,
+      "subject_path_uses_latest_selector_for_credit": false,
+      "subject_path_uses_outcome_identity_for_credit": false,
+      "subject_path_uses_a7_or_causal_resolver": false,
+      "subject_path_temporal_mix_fixed_zero": true,
+      "observer_counterfactual_writes_back": false,
+      "replays_g4_intact_rng_identity": true
+    },
+    {
+      "schema": "se-subject-vm-temporal-policy-eligibility-geometry-g5-record-v1",
+      "seed": 135340609,
+      "schemes": {
+        "move-resource-social": {
+          "scheme": "move-resource-social",
+          "actions": [
+            1,
+            2
+          ],
+          "pre_forward": {
+            "correct_probability_mean": 0.125,
+            "correct_probability_min": 0.125,
+            "recalled_hidden_rows": 192
+          },
+          "post_forward": {
+            "correct_probability_mean": 0.7659320749787577,
+            "correct_probability_min": 0.005020259753166687,
+            "recalled_hidden_rows": 192
+          },
+          "forward_gain": 0.6409320749787577,
+          "phase": {
+            "end_tick": 364,
+            "correct_fraction": 0.4861111111111111,
+            "updated_targets": 576,
+            "cost_units": 864,
+            "energy_cost": 0.006750000000000004
+          },
+          "geometry_probe": {
+            "rows": 12,
+            "edge_coordinates": 2,
+            "decision_rows_before_terminal": 108,
+            "hidden_expected_action_match_fraction": 0.7407407407407407,
+            "hidden_sampled_probability_mean": 0.7283812447330328,
+            "terminal_expected_action_match_fraction": 0.6666666666666666,
+            "terminal_sampled_probability_mean": 0.6583932666108012,
+            "commit_score_abs_sum_mean": 0.6832134696291439,
+            "commit_mark_abs_sum_mean": 0.9087781809285819,
+            "legacy_pre_activation_history_abs_mean": 0.6590561318698747,
+            "corrected_history_at_decision_abs_mean": 0.49429210177913774,
+            "terminal_slow_increment_abs_mean": 0.4369305323734807,
+            "legacy_terminal_estimate_abs_mean": 0.49347241898946476,
+            "preactivation_to_decision_decay_abs_mean": 0.16476403009073692,
+            "legacy_history_to_terminal_ratio": 1.3355480600506369,
+            "corrected_history_to_terminal_ratio": 1.1312830419381756,
+            "corrected_history_dominance_fraction": 0.8333333333333334,
+            "corrected_terminal_sign_overwritten_fraction": 0.08333333333333333,
+            "fast_history_abs_mean": 0.318491147602496,
+            "terminal_fast_increment_abs_mean": 0.4477162601300127,
+            "fast_to_slow_history_abs_ratio": 0.6443379258056726,
+            "fast_to_slow_terminal_abs_ratio": 1.02468522329612,
+            "observer_unit_temporal_mix": 1.0,
+            "unit_dual_history_abs_mean": 0.8127832493816337,
+            "unit_dual_terminal_abs_mean": 0.8846467925034934,
+            "unit_dual_history_to_terminal_ratio": 0.9187658354375643,
+            "unit_dual_history_dominance_fraction": 0.7916666666666666,
+            "subject_temporal_mix_is_zero": true,
+            "observer_only_no_subject_write": true,
+            "terminal_flag_or_response_window_consumer": false,
+            "outcome_or_feedback_consumer": false,
+            "thought_event_or_causal_winner_consumer": false
+          },
+          "dual_basis_enabled_subject_mix_zero": true
+        },
+        "rest-signal": {
+          "scheme": "rest-signal",
+          "actions": [
+            0,
+            5
+          ],
+          "pre_forward": {
+            "correct_probability_mean": 0.125,
+            "correct_probability_min": 0.125,
+            "recalled_hidden_rows": 192
+          },
+          "post_forward": {
+            "correct_probability_mean": 0.7369341578900085,
+            "correct_probability_min": 9.493082613533354e-05,
+            "recalled_hidden_rows": 192
+          },
+          "forward_gain": 0.6119341578900085,
+          "phase": {
+            "end_tick": 364,
+            "correct_fraction": 0.4652777777777778,
+            "updated_targets": 576,
+            "cost_units": 864,
+            "energy_cost": 0.006750000000000004
+          },
+          "geometry_probe": {
+            "rows": 12,
+            "edge_coordinates": 2,
+            "decision_rows_before_terminal": 108,
+            "hidden_expected_action_match_fraction": 0.6481481481481481,
+            "hidden_sampled_probability_mean": 0.6162645163842373,
+            "terminal_expected_action_match_fraction": 0.6666666666666666,
+            "terminal_sampled_probability_mean": 0.6719363800269397,
+            "commit_score_abs_sum_mean": 0.6561272427903901,
+            "commit_mark_abs_sum_mean": 1.192662358745751,
+            "legacy_pre_activation_history_abs_mean": 0.7261772907628862,
+            "corrected_history_at_decision_abs_mean": 0.5446329620450948,
+            "terminal_slow_increment_abs_mean": 0.5962370731958799,
+            "legacy_terminal_estimate_abs_mean": 0.6620408619649728,
+            "preactivation_to_decision_decay_abs_mean": 0.18154432871779136,
+            "legacy_history_to_terminal_ratio": 1.0968768432322333,
+            "corrected_history_to_terminal_ratio": 0.9134503480734889,
+            "corrected_history_dominance_fraction": 0.75,
+            "corrected_terminal_sign_overwritten_fraction": 0.20833333333333334,
+            "fast_history_abs_mean": 0.358798827243542,
+            "terminal_fast_increment_abs_mean": 0.596331186107515,
+            "fast_to_slow_history_abs_ratio": 0.6587901435422743,
+            "fast_to_slow_terminal_abs_ratio": 1.0001578447833352,
+            "observer_unit_temporal_mix": 1.0,
+            "unit_dual_history_abs_mean": 0.886117202500221,
+            "unit_dual_terminal_abs_mean": 1.192568259303395,
+            "unit_dual_history_to_terminal_ratio": 0.743032690655226,
+            "unit_dual_history_dominance_fraction": 0.6666666666666666,
+            "subject_temporal_mix_is_zero": true,
+            "observer_only_no_subject_write": true,
+            "terminal_flag_or_response_window_consumer": false,
+            "outcome_or_feedback_consumer": false,
+            "thought_event_or_causal_winner_consumer": false
+          },
+          "dual_basis_enabled_subject_mix_zero": true
+        }
+      },
+      "subject_path_uses_terminal_selector": false,
+      "subject_path_uses_latest_selector_for_credit": false,
+      "subject_path_uses_outcome_identity_for_credit": false,
+      "subject_path_uses_a7_or_causal_resolver": false,
+      "subject_path_temporal_mix_fixed_zero": true,
+      "observer_counterfactual_writes_back": false,
+      "replays_g4_intact_rng_identity": true
+    },
+    {
+      "schema": "se-subject-vm-temporal-policy-eligibility-geometry-g5-record-v1",
+      "seed": 44616390,
+      "schemes": {
+        "move-resource-social": {
+          "scheme": "move-resource-social",
+          "actions": [
+            1,
+            2
+          ],
+          "pre_forward": {
+            "correct_probability_mean": 0.125,
+            "correct_probability_min": 0.125,
+            "recalled_hidden_rows": 192
+          },
+          "post_forward": {
+            "correct_probability_mean": 0.8011715037002474,
+            "correct_probability_min": 0.07062669332226479,
+            "recalled_hidden_rows": 192
+          },
+          "forward_gain": 0.6761715037002474,
+          "phase": {
+            "end_tick": 364,
+            "correct_fraction": 0.46875,
+            "updated_targets": 576,
+            "cost_units": 864,
+            "energy_cost": 0.006750000000000004
+          },
+          "geometry_probe": {
+            "rows": 12,
+            "edge_coordinates": 2,
+            "decision_rows_before_terminal": 108,
+            "hidden_expected_action_match_fraction": 0.7685185185185185,
+            "hidden_sampled_probability_mean": 0.717976396912019,
+            "terminal_expected_action_match_fraction": 0.75,
+            "terminal_sampled_probability_mean": 0.7245217255937556,
+            "commit_score_abs_sum_mean": 0.5509565569833808,
+            "commit_mark_abs_sum_mean": 0.6318429493387029,
+            "legacy_pre_activation_history_abs_mean": 0.7751829214691194,
+            "corrected_history_at_decision_abs_mean": 0.581387194964312,
+            "terminal_slow_increment_abs_mean": 0.2162274716435301,
+            "legacy_terminal_estimate_abs_mean": 0.22585120201802056,
+            "preactivation_to_decision_decay_abs_mean": 0.19379572650480745,
+            "legacy_history_to_terminal_ratio": 3.432272728870701,
+            "corrected_history_to_terminal_ratio": 2.6887758088517986,
+            "corrected_history_dominance_fraction": 1.0,
+            "corrected_terminal_sign_overwritten_fraction": 0.20833333333333334,
+            "fast_history_abs_mean": 0.41095243322358027,
+            "terminal_fast_increment_abs_mean": 0.2474774719683713,
+            "fast_to_slow_history_abs_ratio": 0.7068480984497882,
+            "fast_to_slow_terminal_abs_ratio": 1.1445237281244243,
+            "observer_unit_temporal_mix": 1.0,
+            "unit_dual_history_abs_mean": 0.9923396281878922,
+            "unit_dual_terminal_abs_mean": 0.4637049436119014,
+            "unit_dual_history_to_terminal_ratio": 2.140023827346625,
+            "unit_dual_history_dominance_fraction": 1.0,
+            "subject_temporal_mix_is_zero": true,
+            "observer_only_no_subject_write": true,
+            "terminal_flag_or_response_window_consumer": false,
+            "outcome_or_feedback_consumer": false,
+            "thought_event_or_causal_winner_consumer": false
+          },
+          "dual_basis_enabled_subject_mix_zero": true
+        },
+        "rest-signal": {
+          "scheme": "rest-signal",
+          "actions": [
+            0,
+            5
+          ],
+          "pre_forward": {
+            "correct_probability_mean": 0.125,
+            "correct_probability_min": 0.125,
+            "recalled_hidden_rows": 192
+          },
+          "post_forward": {
+            "correct_probability_mean": 0.7761609076357168,
+            "correct_probability_min": 0.005020840880939917,
+            "recalled_hidden_rows": 192
+          },
+          "forward_gain": 0.6511609076357168,
+          "phase": {
+            "end_tick": 364,
+            "correct_fraction": 0.5416666666666666,
+            "updated_targets": 576,
+            "cost_units": 864,
+            "energy_cost": 0.006750000000000004
+          },
+          "geometry_probe": {
+            "rows": 12,
+            "edge_coordinates": 2,
+            "decision_rows_before_terminal": 108,
+            "hidden_expected_action_match_fraction": 0.7685185185185185,
+            "hidden_sampled_probability_mean": 0.7507055070751382,
+            "terminal_expected_action_match_fraction": 0.9166666666666666,
+            "terminal_sampled_probability_mean": 0.7858835272490978,
+            "commit_score_abs_sum_mean": 0.42823295963274566,
+            "commit_mark_abs_sum_mean": 0.8133875264919633,
+            "legacy_pre_activation_history_abs_mean": 0.699650894700729,
+            "corrected_history_at_decision_abs_mean": 0.5247381735886544,
+            "terminal_slow_increment_abs_mean": 0.3874122702782188,
+            "legacy_terminal_estimate_abs_mean": 0.44212904962478206,
+            "preactivation_to_decision_decay_abs_mean": 0.1749127211120746,
+            "legacy_history_to_terminal_ratio": 1.5824585498159325,
+            "corrected_history_to_terminal_ratio": 1.3544696795788513,
+            "corrected_history_dominance_fraction": 0.875,
+            "corrected_terminal_sign_overwritten_fraction": 0.25,
+            "fast_history_abs_mean": 0.3291709936738698,
+            "terminal_fast_increment_abs_mean": 0.4066937647870266,
+            "fast_to_slow_history_abs_ratio": 0.6273052166620321,
+            "fast_to_slow_terminal_abs_ratio": 1.0497699633905784,
+            "observer_unit_temporal_mix": 1.0,
+            "unit_dual_history_abs_mean": 0.8464818237847188,
+            "unit_dual_terminal_abs_mean": 0.7941060350652455,
+            "unit_dual_history_to_terminal_ratio": 1.0659556613433494,
+            "unit_dual_history_dominance_fraction": 0.8333333333333334,
+            "subject_temporal_mix_is_zero": true,
+            "observer_only_no_subject_write": true,
+            "terminal_flag_or_response_window_consumer": false,
+            "outcome_or_feedback_consumer": false,
+            "thought_event_or_causal_winner_consumer": false
+          },
+          "dual_basis_enabled_subject_mix_zero": true
+        }
+      },
+      "subject_path_uses_terminal_selector": false,
+      "subject_path_uses_latest_selector_for_credit": false,
+      "subject_path_uses_outcome_identity_for_credit": false,
+      "subject_path_uses_a7_or_causal_resolver": false,
+      "subject_path_temporal_mix_fixed_zero": true,
+      "observer_counterfactual_writes_back": false,
+      "replays_g4_intact_rng_identity": true
+    },
+    {
+      "schema": "se-subject-vm-temporal-policy-eligibility-geometry-g5-record-v1",
+      "seed": 375396826,
+      "schemes": {
+        "move-resource-social": {
+          "scheme": "move-resource-social",
+          "actions": [
+            1,
+            2
+          ],
+          "pre_forward": {
+            "correct_probability_mean": 0.125,
+            "correct_probability_min": 0.125,
+            "recalled_hidden_rows": 192
+          },
+          "post_forward": {
+            "correct_probability_mean": 0.8936760773284668,
+            "correct_probability_min": 0.12209219154239712,
+            "recalled_hidden_rows": 192
+          },
+          "forward_gain": 0.7686760773284668,
+          "phase": {
+            "end_tick": 364,
+            "correct_fraction": 0.59375,
+            "updated_targets": 576,
+            "cost_units": 864,
+            "energy_cost": 0.006750000000000004
+          },
+          "geometry_probe": {
+            "rows": 12,
+            "edge_coordinates": 2,
+            "decision_rows_before_terminal": 108,
+            "hidden_expected_action_match_fraction": 0.8148148148148148,
+            "hidden_sampled_probability_mean": 0.7682147384836787,
+            "terminal_expected_action_match_fraction": 0.75,
+            "terminal_sampled_probability_mean": 0.754043240721027,
+            "commit_score_abs_sum_mean": 0.4919135226985412,
+            "commit_mark_abs_sum_mean": 0.5541537447387477,
+            "legacy_pre_activation_history_abs_mean": 0.5020982579383902,
+            "corrected_history_at_decision_abs_mean": 0.37657369391278434,
+            "terminal_slow_increment_abs_mean": 0.223195140021744,
+            "legacy_terminal_estimate_abs_mean": 0.24813930046548194,
+            "preactivation_to_decision_decay_abs_mean": 0.12552456402560588,
+            "legacy_history_to_terminal_ratio": 2.02345318535399,
+            "corrected_history_to_terminal_ratio": 1.6871948639925491,
+            "corrected_history_dominance_fraction": 0.875,
+            "corrected_terminal_sign_overwritten_fraction": 0.125,
+            "fast_history_abs_mean": 0.21768836490900867,
+            "terminal_fast_increment_abs_mean": 0.2524099949896481,
+            "fast_to_slow_history_abs_ratio": 0.5780763989303671,
+            "fast_to_slow_terminal_abs_ratio": 1.1308937773692471,
+            "observer_unit_temporal_mix": 1.0,
+            "unit_dual_history_abs_mean": 0.583630844382545,
+            "unit_dual_terminal_abs_mean": 0.4756051350113921,
+            "unit_dual_history_to_terminal_ratio": 1.2271331855333423,
+            "unit_dual_history_dominance_fraction": 0.8333333333333334,
+            "subject_temporal_mix_is_zero": true,
+            "observer_only_no_subject_write": true,
+            "terminal_flag_or_response_window_consumer": false,
+            "outcome_or_feedback_consumer": false,
+            "thought_event_or_causal_winner_consumer": false
+          },
+          "dual_basis_enabled_subject_mix_zero": true
+        },
+        "rest-signal": {
+          "scheme": "rest-signal",
+          "actions": [
+            0,
+            5
+          ],
+          "pre_forward": {
+            "correct_probability_mean": 0.125,
+            "correct_probability_min": 0.125,
+            "recalled_hidden_rows": 192
+          },
+          "post_forward": {
+            "correct_probability_mean": 0.8403037662020644,
+            "correct_probability_min": 0.05103174591556051,
+            "recalled_hidden_rows": 192
+          },
+          "forward_gain": 0.7153037662020644,
+          "phase": {
+            "end_tick": 364,
+            "correct_fraction": 0.4722222222222222,
+            "updated_targets": 576,
+            "cost_units": 864,
+            "energy_cost": 0.006750000000000004
+          },
+          "geometry_probe": {
+            "rows": 12,
+            "edge_coordinates": 2,
+            "decision_rows_before_terminal": 108,
+            "hidden_expected_action_match_fraction": 0.7777777777777778,
+            "hidden_sampled_probability_mean": 0.7328395841673396,
+            "terminal_expected_action_match_fraction": 0.75,
+            "terminal_sampled_probability_mean": 0.745415098965168,
+            "commit_score_abs_sum_mean": 0.5091698079406871,
+            "commit_mark_abs_sum_mean": 0.5537189980163286,
+            "legacy_pre_activation_history_abs_mean": 0.545055462639842,
+            "corrected_history_at_decision_abs_mean": 0.40879159869912957,
+            "terminal_slow_increment_abs_mean": 0.257652084426051,
+            "legacy_terminal_estimate_abs_mean": 0.2646576923095078,
+            "preactivation_to_decision_decay_abs_mean": 0.13626386394071233,
+            "legacy_history_to_terminal_ratio": 2.0594733441657116,
+            "corrected_history_to_terminal_ratio": 1.5866031109733068,
+            "corrected_history_dominance_fraction": 0.875,
+            "corrected_terminal_sign_overwritten_fraction": 0.16666666666666666,
+            "fast_history_abs_mean": 0.2080393302255743,
+            "terminal_fast_increment_abs_mean": 0.2768594955593926,
+            "fast_to_slow_history_abs_ratio": 0.5089129299320341,
+            "fast_to_slow_terminal_abs_ratio": 1.0745478585051167,
+            "observer_unit_temporal_mix": 1.0,
+            "unit_dual_history_abs_mean": 0.6106607210961101,
+            "unit_dual_terminal_abs_mean": 0.5345115799854435,
+            "unit_dual_history_to_terminal_ratio": 1.1424649043389115,
+            "unit_dual_history_dominance_fraction": 0.875,
+            "subject_temporal_mix_is_zero": true,
+            "observer_only_no_subject_write": true,
+            "terminal_flag_or_response_window_consumer": false,
+            "outcome_or_feedback_consumer": false,
+            "thought_event_or_causal_winner_consumer": false
+          },
+          "dual_basis_enabled_subject_mix_zero": true
+        }
+      },
+      "subject_path_uses_terminal_selector": false,
+      "subject_path_uses_latest_selector_for_credit": false,
+      "subject_path_uses_outcome_identity_for_credit": false,
+      "subject_path_uses_a7_or_causal_resolver": false,
+      "subject_path_temporal_mix_fixed_zero": true,
+      "observer_counterfactual_writes_back": false,
+      "replays_g4_intact_rng_identity": true
+    },
+    {
+      "schema": "se-subject-vm-temporal-policy-eligibility-geometry-g5-record-v1",
+      "seed": 1440730150,
+      "schemes": {
+        "move-resource-social": {
+          "scheme": "move-resource-social",
+          "actions": [
+            1,
+            2
+          ],
+          "pre_forward": {
+            "correct_probability_mean": 0.125,
+            "correct_probability_min": 0.125,
+            "recalled_hidden_rows": 192
+          },
+          "post_forward": {
+            "correct_probability_mean": 0.9010039512319635,
+            "correct_probability_min": 0.4807268384872687,
+            "recalled_hidden_rows": 192
+          },
+          "forward_gain": 0.7760039512319635,
+          "phase": {
+            "end_tick": 364,
+            "correct_fraction": 0.5277777777777778,
+            "updated_targets": 576,
+            "cost_units": 864,
+            "energy_cost": 0.006750000000000004
+          },
+          "geometry_probe": {
+            "rows": 12,
+            "edge_coordinates": 2,
+            "decision_rows_before_terminal": 108,
+            "hidden_expected_action_match_fraction": 0.9722222222222222,
+            "hidden_sampled_probability_mean": 0.9323304254428001,
+            "terminal_expected_action_match_fraction": 1.0,
+            "terminal_sampled_probability_mean": 0.9556292742490768,
+            "commit_score_abs_sum_mean": 0.0887414636031227,
+            "commit_mark_abs_sum_mean": 0.17815031463820644,
+            "legacy_pre_activation_history_abs_mean": 0.27933461151337724,
+            "corrected_history_at_decision_abs_mean": 0.2095009553796293,
+            "terminal_slow_increment_abs_mean": 0.08907515639149703,
+            "legacy_terminal_estimate_abs_mean": 0.05994199053376784,
+            "preactivation_to_decision_decay_abs_mean": 0.06983365613374796,
+            "legacy_history_to_terminal_ratio": 4.660082340042016,
+            "corrected_history_to_terminal_ratio": 2.351957199590479,
+            "corrected_history_dominance_fraction": 1.0,
+            "corrected_terminal_sign_overwritten_fraction": 0.08333333333333333,
+            "fast_history_abs_mean": 0.1205767972776736,
+            "terminal_fast_increment_abs_mean": 0.08907515665024827,
+            "fast_to_slow_history_abs_ratio": 0.5755429470914853,
+            "fast_to_slow_terminal_abs_ratio": 1.0000000029048643,
+            "observer_unit_temporal_mix": 1.0,
+            "unit_dual_history_abs_mean": 0.3300777526573029,
+            "unit_dual_terminal_abs_mean": 0.1781503130417453,
+            "unit_dual_history_to_terminal_ratio": 1.8528047861468364,
+            "unit_dual_history_dominance_fraction": 1.0,
+            "subject_temporal_mix_is_zero": true,
+            "observer_only_no_subject_write": true,
+            "terminal_flag_or_response_window_consumer": false,
+            "outcome_or_feedback_consumer": false,
+            "thought_event_or_causal_winner_consumer": false
+          },
+          "dual_basis_enabled_subject_mix_zero": true
+        },
+        "rest-signal": {
+          "scheme": "rest-signal",
+          "actions": [
+            0,
+            5
+          ],
+          "pre_forward": {
+            "correct_probability_mean": 0.125,
+            "correct_probability_min": 0.125,
+            "recalled_hidden_rows": 192
+          },
+          "post_forward": {
+            "correct_probability_mean": 0.8585451960857752,
+            "correct_probability_min": 0.10542029954424109,
+            "recalled_hidden_rows": 192
+          },
+          "forward_gain": 0.7335451960857752,
+          "phase": {
+            "end_tick": 364,
+            "correct_fraction": 0.5069444444444444,
+            "updated_targets": 576,
+            "cost_units": 864,
+            "energy_cost": 0.006750000000000004
+          },
+          "geometry_probe": {
+            "rows": 12,
+            "edge_coordinates": 2,
+            "decision_rows_before_terminal": 108,
+            "hidden_expected_action_match_fraction": 0.8425925925925926,
+            "hidden_sampled_probability_mean": 0.7201089887379634,
+            "terminal_expected_action_match_fraction": 0.8333333333333334,
+            "terminal_sampled_probability_mean": 0.7564251956840357,
+            "commit_score_abs_sum_mean": 0.48714961843670795,
+            "commit_mark_abs_sum_mean": 0.5387783299576105,
+            "legacy_pre_activation_history_abs_mean": 0.5996005451840271,
+            "corrected_history_at_decision_abs_mean": 0.4497004050999749,
+            "terminal_slow_increment_abs_mean": 0.2505284011443412,
+            "legacy_terminal_estimate_abs_mean": 0.14865157931126305,
+            "preactivation_to_decision_decay_abs_mean": 0.1499001400840522,
+            "legacy_history_to_terminal_ratio": 4.0335968710330175,
+            "corrected_history_to_terminal_ratio": 1.7950076839427132,
+            "corrected_history_dominance_fraction": 0.9166666666666666,
+            "corrected_terminal_sign_overwritten_fraction": 0.041666666666666664,
+            "fast_history_abs_mean": 0.23896588924405174,
+            "terminal_fast_increment_abs_mean": 0.2693891598443467,
+            "fast_to_slow_history_abs_ratio": 0.5313890904566256,
+            "fast_to_slow_terminal_abs_ratio": 1.0752839143739992,
+            "observer_unit_temporal_mix": 1.0,
+            "unit_dual_history_abs_mean": 0.6856332576674807,
+            "unit_dual_terminal_abs_mean": 0.5199175609886879,
+            "unit_dual_history_to_terminal_ratio": 1.318734563155866,
+            "unit_dual_history_dominance_fraction": 0.9166666666666666,
+            "subject_temporal_mix_is_zero": true,
+            "observer_only_no_subject_write": true,
+            "terminal_flag_or_response_window_consumer": false,
+            "outcome_or_feedback_consumer": false,
+            "thought_event_or_causal_winner_consumer": false
+          },
+          "dual_basis_enabled_subject_mix_zero": true
+        }
+      },
+      "subject_path_uses_terminal_selector": false,
+      "subject_path_uses_latest_selector_for_credit": false,
+      "subject_path_uses_outcome_identity_for_credit": false,
+      "subject_path_uses_a7_or_causal_resolver": false,
+      "subject_path_temporal_mix_fixed_zero": true,
+      "observer_counterfactual_writes_back": false,
+      "replays_g4_intact_rng_identity": true
+    },
+    {
+      "schema": "se-subject-vm-temporal-policy-eligibility-geometry-g5-record-v1",
+      "seed": 279780215,
+      "schemes": {
+        "move-resource-social": {
+          "scheme": "move-resource-social",
+          "actions": [
+            1,
+            2
+          ],
+          "pre_forward": {
+            "correct_probability_mean": 0.125,
+            "correct_probability_min": 0.125,
+            "recalled_hidden_rows": 192
+          },
+          "post_forward": {
+            "correct_probability_mean": 0.5041245503274728,
+            "correct_probability_min": 0.003315018465172476,
+            "recalled_hidden_rows": 192
+          },
+          "forward_gain": 0.37912455032747283,
+          "phase": {
+            "end_tick": 364,
+            "correct_fraction": 0.3125,
+            "updated_targets": 576,
+            "cost_units": 864,
+            "energy_cost": 0.006750000000000004
+          },
+          "geometry_probe": {
+            "rows": 12,
+            "edge_coordinates": 2,
+            "decision_rows_before_terminal": 108,
+            "hidden_expected_action_match_fraction": 0.5462962962962963,
+            "hidden_sampled_probability_mean": 0.6708522635917352,
+            "terminal_expected_action_match_fraction": 0.5833333333333334,
+            "terminal_sampled_probability_mean": 0.6248644792164365,
+            "commit_score_abs_sum_mean": 0.7502710541425451,
+            "commit_mark_abs_sum_mean": 1.1477050471800316,
+            "legacy_pre_activation_history_abs_mean": 0.7139418047524183,
+            "corrected_history_at_decision_abs_mean": 0.5354563566688739,
+            "terminal_slow_increment_abs_mean": 0.5602509565918202,
+            "legacy_terminal_estimate_abs_mean": 0.5040498091336,
+            "preactivation_to_decision_decay_abs_mean": 0.1784854480835444,
+            "legacy_history_to_terminal_ratio": 1.4164112193189737,
+            "corrected_history_to_terminal_ratio": 0.9557437615568217,
+            "corrected_history_dominance_fraction": 0.75,
+            "corrected_terminal_sign_overwritten_fraction": 0.08333333333333333,
+            "fast_history_abs_mean": 0.2705568194519401,
+            "terminal_fast_increment_abs_mean": 0.5738525278370616,
+            "fast_to_slow_history_abs_ratio": 0.5052826735218915,
+            "fast_to_slow_terminal_abs_ratio": 1.0242776403774194,
+            "observer_unit_temporal_mix": 1.0,
+            "unit_dual_history_abs_mean": 0.7859105538229111,
+            "unit_dual_terminal_abs_mean": 1.1341034844288818,
+            "unit_dual_history_to_terminal_ratio": 0.692979577801654,
+            "unit_dual_history_dominance_fraction": 0.75,
+            "subject_temporal_mix_is_zero": true,
+            "observer_only_no_subject_write": true,
+            "terminal_flag_or_response_window_consumer": false,
+            "outcome_or_feedback_consumer": false,
+            "thought_event_or_causal_winner_consumer": false
+          },
+          "dual_basis_enabled_subject_mix_zero": true
+        },
+        "rest-signal": {
+          "scheme": "rest-signal",
+          "actions": [
+            0,
+            5
+          ],
+          "pre_forward": {
+            "correct_probability_mean": 0.125,
+            "correct_probability_min": 0.125,
+            "recalled_hidden_rows": 192
+          },
+          "post_forward": {
+            "correct_probability_mean": 0.8389502917239872,
+            "correct_probability_min": 0.3088794746950377,
+            "recalled_hidden_rows": 192
+          },
+          "forward_gain": 0.7139502917239872,
+          "phase": {
+            "end_tick": 364,
+            "correct_fraction": 0.4409722222222222,
+            "updated_targets": 576,
+            "cost_units": 864,
+            "energy_cost": 0.006750000000000004
+          },
+          "geometry_probe": {
+            "rows": 12,
+            "edge_coordinates": 2,
+            "decision_rows_before_terminal": 108,
+            "hidden_expected_action_match_fraction": 0.8611111111111112,
+            "hidden_sampled_probability_mean": 0.7839609098629337,
+            "terminal_expected_action_match_fraction": 0.6666666666666666,
+            "terminal_sampled_probability_mean": 0.6564185630413704,
+            "commit_score_abs_sum_mean": 0.6871628701175192,
+            "commit_mark_abs_sum_mean": 1.3267282465016572,
+            "legacy_pre_activation_history_abs_mean": 0.612597243862183,
+            "corrected_history_at_decision_abs_mean": 0.4594479283829666,
+            "terminal_slow_increment_abs_mean": 0.5642158830402574,
+            "legacy_terminal_estimate_abs_mean": 0.5012027506763843,
+            "preactivation_to_decision_decay_abs_mean": 0.15314931547921637,
+            "legacy_history_to_terminal_ratio": 1.2222543532242576,
+            "corrected_history_to_terminal_ratio": 0.8143122910812925,
+            "corrected_history_dominance_fraction": 0.875,
+            "corrected_terminal_sign_overwritten_fraction": 0.08333333333333333,
+            "fast_history_abs_mean": 0.26744499414022965,
+            "terminal_fast_increment_abs_mean": 0.5954658724394903,
+            "fast_to_slow_history_abs_ratio": 0.5821007727284918,
+            "fast_to_slow_terminal_abs_ratio": 1.0553865822260151,
+            "observer_unit_temporal_mix": 1.0,
+            "unit_dual_history_abs_mean": 0.7195142872160432,
+            "unit_dual_terminal_abs_mean": 1.1596817554797478,
+            "unit_dual_history_to_terminal_ratio": 0.6204411544944827,
+            "unit_dual_history_dominance_fraction": 0.8333333333333334,
+            "subject_temporal_mix_is_zero": true,
+            "observer_only_no_subject_write": true,
+            "terminal_flag_or_response_window_consumer": false,
+            "outcome_or_feedback_consumer": false,
+            "thought_event_or_causal_winner_consumer": false
+          },
+          "dual_basis_enabled_subject_mix_zero": true
+        }
+      },
+      "subject_path_uses_terminal_selector": false,
+      "subject_path_uses_latest_selector_for_credit": false,
+      "subject_path_uses_outcome_identity_for_credit": false,
+      "subject_path_uses_a7_or_causal_resolver": false,
+      "subject_path_temporal_mix_fixed_zero": true,
+      "observer_counterfactual_writes_back": false,
+      "replays_g4_intact_rng_identity": true
+    },
+    {
+      "schema": "se-subject-vm-temporal-policy-eligibility-geometry-g5-record-v1",
+      "seed": 1023628507,
+      "schemes": {
+        "move-resource-social": {
+          "scheme": "move-resource-social",
+          "actions": [
+            1,
+            2
+          ],
+          "pre_forward": {
+            "correct_probability_mean": 0.125,
+            "correct_probability_min": 0.125,
+            "recalled_hidden_rows": 192
+          },
+          "post_forward": {
+            "correct_probability_mean": 0.738340265382412,
+            "correct_probability_min": 0.00534973261170954,
+            "recalled_hidden_rows": 192
+          },
+          "forward_gain": 0.613340265382412,
+          "phase": {
+            "end_tick": 364,
+            "correct_fraction": 0.4201388888888889,
+            "updated_targets": 576,
+            "cost_units": 864,
+            "energy_cost": 0.006750000000000004
+          },
+          "geometry_probe": {
+            "rows": 12,
+            "edge_coordinates": 2,
+            "decision_rows_before_terminal": 108,
+            "hidden_expected_action_match_fraction": 0.7222222222222222,
+            "hidden_sampled_probability_mean": 0.6588977816238724,
+            "terminal_expected_action_match_fraction": 0.6666666666666666,
+            "terminal_sampled_probability_mean": 0.5728663697373122,
+            "commit_score_abs_sum_mean": 0.8542672713255718,
+            "commit_mark_abs_sum_mean": 1.3853212330398614,
+            "legacy_pre_activation_history_abs_mean": 0.8414717853714441,
+            "corrected_history_at_decision_abs_mean": 0.6311038322928653,
+            "terminal_slow_increment_abs_mean": 0.6140529661048882,
+            "legacy_terminal_estimate_abs_mean": 0.5550588973565027,
+            "preactivation_to_decision_decay_abs_mean": 0.21036795307857878,
+            "legacy_history_to_terminal_ratio": 1.5160044985838401,
+            "corrected_history_to_terminal_ratio": 1.0277677450141403,
+            "corrected_history_dominance_fraction": 0.8333333333333334,
+            "corrected_terminal_sign_overwritten_fraction": 0.08333333333333333,
+            "fast_history_abs_mean": 0.3851427953710906,
+            "terminal_fast_increment_abs_mean": 0.6564143950060194,
+            "fast_to_slow_history_abs_ratio": 0.610268509972166,
+            "fast_to_slow_terminal_abs_ratio": 1.0689866041521494,
+            "observer_unit_temporal_mix": 1.0,
+            "unit_dual_history_abs_mean": 1.0150366809266416,
+            "unit_dual_terminal_abs_mean": 1.2704673611109076,
+            "unit_dual_history_to_terminal_ratio": 0.7989474676776306,
+            "unit_dual_history_dominance_fraction": 0.8333333333333334,
+            "subject_temporal_mix_is_zero": true,
+            "observer_only_no_subject_write": true,
+            "terminal_flag_or_response_window_consumer": false,
+            "outcome_or_feedback_consumer": false,
+            "thought_event_or_causal_winner_consumer": false
+          },
+          "dual_basis_enabled_subject_mix_zero": true
+        },
+        "rest-signal": {
+          "scheme": "rest-signal",
+          "actions": [
+            0,
+            5
+          ],
+          "pre_forward": {
+            "correct_probability_mean": 0.125,
+            "correct_probability_min": 0.125,
+            "recalled_hidden_rows": 192
+          },
+          "post_forward": {
+            "correct_probability_mean": 0.8860077454055287,
+            "correct_probability_min": 0.13556892384993863,
+            "recalled_hidden_rows": 192
+          },
+          "forward_gain": 0.7610077454055287,
+          "phase": {
+            "end_tick": 364,
+            "correct_fraction": 0.6215277777777778,
+            "updated_targets": 576,
+            "cost_units": 864,
+            "energy_cost": 0.006750000000000004
+          },
+          "geometry_probe": {
+            "rows": 12,
+            "edge_coordinates": 2,
+            "decision_rows_before_terminal": 108,
+            "hidden_expected_action_match_fraction": 0.8055555555555556,
+            "hidden_sampled_probability_mean": 0.7443690302661033,
+            "terminal_expected_action_match_fraction": 0.9166666666666666,
+            "terminal_sampled_probability_mean": 0.8336699170370897,
+            "commit_score_abs_sum_mean": 0.33266016701576967,
+            "commit_mark_abs_sum_mean": 0.42677424565007566,
+            "legacy_pre_activation_history_abs_mean": 0.5444195301382327,
+            "corrected_history_at_decision_abs_mean": 0.4083146515822591,
+            "terminal_slow_increment_abs_mean": 0.21338712232015192,
+            "legacy_terminal_estimate_abs_mean": 0.21914106736160952,
+            "preactivation_to_decision_decay_abs_mean": 0.1361048785559736,
+            "legacy_history_to_terminal_ratio": 2.4843336609284377,
+            "corrected_history_to_terminal_ratio": 1.913492469192451,
+            "corrected_history_dominance_fraction": 0.9166666666666666,
+            "corrected_terminal_sign_overwritten_fraction": 0.08333333333333333,
+            "fast_history_abs_mean": 0.24831267311174088,
+            "terminal_fast_increment_abs_mean": 0.213387118175433,
+            "fast_to_slow_history_abs_ratio": 0.6081404920188512,
+            "fast_to_slow_terminal_abs_ratio": 0.9999999805765274,
+            "observer_unit_temporal_mix": 1.0,
+            "unit_dual_history_abs_mean": 0.6466823753949029,
+            "unit_dual_terminal_abs_mean": 0.42677424049558493,
+            "unit_dual_history_to_terminal_ratio": 1.5152797756583272,
+            "unit_dual_history_dominance_fraction": 0.875,
+            "subject_temporal_mix_is_zero": true,
+            "observer_only_no_subject_write": true,
+            "terminal_flag_or_response_window_consumer": false,
+            "outcome_or_feedback_consumer": false,
+            "thought_event_or_causal_winner_consumer": false
+          },
+          "dual_basis_enabled_subject_mix_zero": true
+        }
+      },
+      "subject_path_uses_terminal_selector": false,
+      "subject_path_uses_latest_selector_for_credit": false,
+      "subject_path_uses_outcome_identity_for_credit": false,
+      "subject_path_uses_a7_or_causal_resolver": false,
+      "subject_path_temporal_mix_fixed_zero": true,
+      "observer_counterfactual_writes_back": false,
+      "replays_g4_intact_rng_identity": true
+    },
+    {
+      "schema": "se-subject-vm-temporal-policy-eligibility-geometry-g5-record-v1",
+      "seed": 626360507,
+      "schemes": {
+        "move-resource-social": {
+          "scheme": "move-resource-social",
+          "actions": [
+            1,
+            2
+          ],
+          "pre_forward": {
+            "correct_probability_mean": 0.125,
+            "correct_probability_min": 0.125,
+            "recalled_hidden_rows": 192
+          },
+          "post_forward": {
+            "correct_probability_mean": 0.8345133631525142,
+            "correct_probability_min": 0.0504988203482428,
+            "recalled_hidden_rows": 192
+          },
+          "forward_gain": 0.7095133631525142,
+          "phase": {
+            "end_tick": 364,
+            "correct_fraction": 0.4722222222222222,
+            "updated_targets": 576,
+            "cost_units": 864,
+            "energy_cost": 0.006750000000000004
+          },
+          "geometry_probe": {
+            "rows": 12,
+            "edge_coordinates": 2,
+            "decision_rows_before_terminal": 108,
+            "hidden_expected_action_match_fraction": 0.8518518518518519,
+            "hidden_sampled_probability_mean": 0.8004934506413216,
+            "terminal_expected_action_match_fraction": 0.9166666666666666,
+            "terminal_sampled_probability_mean": 0.8494903594255447,
+            "commit_score_abs_sum_mean": 0.3010192831055019,
+            "commit_mark_abs_sum_mean": 0.6210688782764852,
+            "legacy_pre_activation_history_abs_mean": 0.36104499848443083,
+            "corrected_history_at_decision_abs_mean": 0.27078375196651905,
+            "terminal_slow_increment_abs_mean": 0.3105344374853303,
+            "legacy_terminal_estimate_abs_mean": 0.2656771582684693,
+            "preactivation_to_decision_decay_abs_mean": 0.09026124651791179,
+            "legacy_history_to_terminal_ratio": 1.358961383197239,
+            "corrected_history_to_terminal_ratio": 0.8719926658031637,
+            "corrected_history_dominance_fraction": 0.875,
+            "corrected_terminal_sign_overwritten_fraction": 0.041666666666666664,
+            "fast_history_abs_mean": 0.18504518548252236,
+            "terminal_fast_increment_abs_mean": 0.31053444315602974,
+            "fast_to_slow_history_abs_ratio": 0.6833688658889777,
+            "fast_to_slow_terminal_abs_ratio": 1.0000000182610969,
+            "observer_unit_temporal_mix": 1.0,
+            "unit_dual_history_abs_mean": 0.4558289374490414,
+            "unit_dual_terminal_abs_mean": 0.62106888064136,
+            "unit_dual_history_to_terminal_ratio": 0.7339426457469902,
+            "unit_dual_history_dominance_fraction": 0.875,
+            "subject_temporal_mix_is_zero": true,
+            "observer_only_no_subject_write": true,
+            "terminal_flag_or_response_window_consumer": false,
+            "outcome_or_feedback_consumer": false,
+            "thought_event_or_causal_winner_consumer": false
+          },
+          "dual_basis_enabled_subject_mix_zero": true
+        },
+        "rest-signal": {
+          "scheme": "rest-signal",
+          "actions": [
+            0,
+            5
+          ],
+          "pre_forward": {
+            "correct_probability_mean": 0.125,
+            "correct_probability_min": 0.125,
+            "recalled_hidden_rows": 192
+          },
+          "post_forward": {
+            "correct_probability_mean": 0.8618027057571499,
+            "correct_probability_min": 0.0006400755648448735,
+            "recalled_hidden_rows": 192
+          },
+          "forward_gain": 0.7368027057571499,
+          "phase": {
+            "end_tick": 364,
+            "correct_fraction": 0.5381944444444444,
+            "updated_targets": 576,
+            "cost_units": 864,
+            "energy_cost": 0.006750000000000004
+          },
+          "geometry_probe": {
+            "rows": 12,
+            "edge_coordinates": 2,
+            "decision_rows_before_terminal": 108,
+            "hidden_expected_action_match_fraction": 0.8703703703703703,
+            "hidden_sampled_probability_mean": 0.9100102455833823,
+            "terminal_expected_action_match_fraction": 0.9166666666666666,
+            "terminal_sampled_probability_mean": 0.9503945112228394,
+            "commit_score_abs_sum_mean": 0.09921098960922171,
+            "commit_mark_abs_sum_mean": 0.19905576183318383,
+            "legacy_pre_activation_history_abs_mean": 0.3160742032550843,
+            "corrected_history_at_decision_abs_mean": 0.2370556549367393,
+            "terminal_slow_increment_abs_mean": 0.09952788427138633,
+            "legacy_terminal_estimate_abs_mean": 0.09549398514930847,
+            "preactivation_to_decision_decay_abs_mean": 0.07901854831834498,
+            "legacy_history_to_terminal_ratio": 3.3098859866502615,
+            "corrected_history_to_terminal_ratio": 2.381801408440985,
+            "corrected_history_dominance_fraction": 0.9166666666666666,
+            "corrected_terminal_sign_overwritten_fraction": 0.08333333333333333,
+            "fast_history_abs_mean": 0.14967847624082728,
+            "terminal_fast_increment_abs_mean": 0.09952787818588149,
+            "fast_to_slow_history_abs_ratio": 0.6314064782836355,
+            "fast_to_slow_terminal_abs_ratio": 0.9999999388562826,
+            "observer_unit_temporal_mix": 1.0,
+            "unit_dual_history_abs_mean": 0.38540131326794835,
+            "unit_dual_terminal_abs_mean": 0.19905576245726783,
+            "unit_dual_history_to_terminal_ratio": 1.9361474820438023,
+            "unit_dual_history_dominance_fraction": 0.9166666666666666,
+            "subject_temporal_mix_is_zero": true,
+            "observer_only_no_subject_write": true,
+            "terminal_flag_or_response_window_consumer": false,
+            "outcome_or_feedback_consumer": false,
+            "thought_event_or_causal_winner_consumer": false
+          },
+          "dual_basis_enabled_subject_mix_zero": true
+        }
+      },
+      "subject_path_uses_terminal_selector": false,
+      "subject_path_uses_latest_selector_for_credit": false,
+      "subject_path_uses_outcome_identity_for_credit": false,
+      "subject_path_uses_a7_or_causal_resolver": false,
+      "subject_path_temporal_mix_fixed_zero": true,
+      "observer_counterfactual_writes_back": false,
+      "replays_g4_intact_rng_identity": true
+    }
+  ],
+  "execution": {
+    "max_workers": 8
+  },
+  "study_sha256": "fe33360bdfff024c72a7bcaff32a9daf73c3ac57d0dd43d9a8512ae313094407"
+}

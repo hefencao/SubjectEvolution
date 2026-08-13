@@ -689,4 +689,20 @@ seed `12401` 的冻结 source event `55834574863` 在 tick 13 transaction-prepar
 
 正式状态：`QUALIFIED-STATIC-ACTION-RECODING-GENERALIZATION-REVERSAL-ADAPTATION-NOT-QUALIFIED`。8 个冻结 source 中 forward claim=`7/8`、reversal claim=`0/8`，study SHA=`04b20f0e0def353c1ec31e0ab3372fad998c4e31873827f4f28bb6ce8e89260c`。同一 G3 positive resource-delta value 在 `MOVE_RESOURCE↔MOVE_SOCIAL` 与 `REST↔SIGNAL` 两套完全不相交 recoding 上均可形成强 forward learning；write-cut 为零，因此 G3 不能再仅解释为 HARVEST-specific reinforcement shortcut。
 
-同一 learned graph 在 mapping reversal 后却未形成预注册 adaptation：0/8 source 同时通过两个 recoding。observer-only eligibility-history probe 在 formal source 中显示 hidden-chain 历史 policy eligibility 常大于 terminal decision 新增 mark（history dominance `0.792～1.000`，mean-abs ratio `1.10～4.66`）。该 probe 不进入 subject path/gate；结果只定位当前 cumulative sampled-policy eligibility 的 dynamic credit boundary，不授权 latest/terminal select、decay/horizon/threshold rescue。
+同一 learned graph 在 mapping reversal 后却未形成预注册 adaptation：0/8 source 同时通过两个 recoding。G4 当时的 observer-only eligibility-history probe 报告 history dominance `0.792～1.000`、mean-abs ratio `1.10～4.66`；该 probe 从未进入 subject path/gate，因此不影响 G4 static/reversal 正式资格。**后续 G5 已证明该 probe 的 `terminal increment` 分解边界混入了 terminal activation 前后的旧 eligibility decay；因此这些 ratio 只保留为历史原始观测，不再作为当前根因证据。** G4 本身仍不授权 latest/terminal select、decay/horizon/threshold rescue。
+
+## SG-11G5：G4 eligibility 因果边界校正 / existing dual temporal basis 审计
+
+G5 不修改 shared runtime，也不重跑 reversal 形成新能力 claim。它使用冻结 G4 formal `8` seed panel 与完全相同的 intact RNG namespace 重放 forward trajectory，并把既有 `dual-exponential-role-neutral-basis-v1` 打开但将所有 subject-side `node/edge_eligibility_temporal_mix` 固定为 `0`。因此 slow eligibility、Action、learning 与 G4 forward trajectory 完全一致，fast trace 只作为 observer-side 既有 substrate；固定 `+1` unit mix 仅作描述性几何诊断，不写回主体、不是候选正式规则。
+
+G5 首先修正 G4 probe 的边界：`SubjectVMRuntime.activate()` 会在 terminal categorical sample 之前推进/衰减旧 eligibility，所以真正的 terminal contribution 必须用 `post-commit - post-activation/pre-commit`，不能用 `post-commit - pre-activation`。正式 replay 中 G4 与 G5 的 pre/post/forward-gain 最大绝对差为 `0.0`，G5 的未校正 legacy ratio 也与 G4 逐项最大差 `0.0`，从而确认改变只在 observer decomposition。
+
+预注册 formal 结果：forward source health=`7/8`；corrected cumulative-history-dominance source=`4/8`；existing dual-basis recency-separation source=`7/8`。正式状态为 `G4-HISTORY-DOMINANCE-LOCALIZATION-NOT-QUALIFIED-AFTER-CAUSAL-BOUNDARY-CORRECTION`。16 个 scheme 的 corrected mean-abs history/terminal ratio 范围 `0.8143122910812925～2.6887758088517986`，其中 `11/16 > 1`；coordinate-level dominance fraction 则为 `0.75～1.00`（`16/16 >= 0.75`）。fast/slow 的 terminal-vs-history recency-ratio gap 范围 `0.08520399279193513～0.5656349285730826`；按预注册每 source 两 recoding 同时通过 `>=0.10` 门计为 `7/8`。
+
+- canonical study SHA-256：`fe33360bdfff024c72a7bcaff32a9daf73c3ac57d0dd43d9a8512ae313094407`；
+- study file SHA-256：`8a567194eaac9f563a96b2788456ca15c8459eb71c4af2575f151d75af8d7e68`；
+- assessment SHA-256：`417075942dfeead4cf69671ea91b28931df1d1c65e789c9dd6aea48ccc4c9ec2`；
+- target SHA-256：`e0ae4c4937e03f2f915967bd5e5d3ebc1fedffdfc3c00b4e3b63fb85515870bc`；
+- trajectory-matched root-cause comparison SHA-256：`b0682a643916e63a9f4906b7dff1a646c5803cbfcf658ec28b987e80f70c816d`。
+
+附加 root-cause comparison 只作 observer triage，不是 qualification gate：在 `16` 个 trajectory-matched scheme pair 中，reversal-phase correct-action fraction 与 G4 reversal gain 的描述性 Pearson 关联为 `+0.8289641686990732`，pre-reversal reversed-action probability 为 `+0.653717791896876`；corrected history ratio 为 `-0.43994189716536186`、coordinate dominance fraction 为 `-0.5626196963232198`。pair 并非独立样本，相关性不能建立因果。当前合法结论是：**不能把 cumulative history dominance 晋升为 G4 reversal negative 的单一根因；下一门应优先把有效 reversed-Action 暴露 / policy confidence 与 thought-period ordinary Action accumulation 分开检验。** G5 不授权 fixed temporal mix、latest/terminal selector、decay/horizon/learning-rate rescue，也不推翻 G4 reversal `0/8`。
