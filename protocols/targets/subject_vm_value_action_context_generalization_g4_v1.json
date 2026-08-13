@@ -1,0 +1,56 @@
+{
+  "schema": "se-subject-vm-value-action-context-generalization-g4-target-v1",
+  "status": "PREREGISTERED",
+  "parent_main": "abbb60e45f08d746c4e575b18b85268e8303e5e1",
+  "experiment_source": "src/se/experiments/subject_vm_value_action_context_generalization_g4.py",
+  "experiment_source_sha256": "b263e7a8e20a94561b62f93fceefb0b18a55de513f786defe0f00c26182c8d07",
+  "config_file": "mvp_short_subject_vm_thought_event_t8_chain_dynamics.json",
+  "config_file_sha256": "1ff687d96bffedef865e6ab7d7f6ccad82929c20f8d224d8018befac7a21e95b",
+  "formal_seeds": [993048701, 135340609, 44616390, 375396826, 1440730150, 279780215, 1023628507, 626360507],
+  "parameters": {
+    "subjects": 12,
+    "episodes_per_phase": 24,
+    "hidden_ticks": 8
+  },
+  "qualification": {
+    "required_qualified_sources": 7,
+    "minimum_forward_post_correct_probability": 0.55,
+    "minimum_forward_learning_gain": 0.40,
+    "write_cut_gain_abs_max": 1e-12,
+    "minimum_reversed_post_correct_probability": 0.55,
+    "minimum_reversal_learning_gain": 0.30,
+    "maximum_old_mapping_probability_after_reversal": 0.35
+  },
+  "claims": {
+    "forward_action_recoding_generalization": "assessed independently across both disjoint Action recodings",
+    "reversal_adaptation": "assessed independently across both disjoint Action recodings",
+    "eligibility_history_probe": "observer-only descriptive; never a gate or subject input"
+  },
+  "controls": {
+    "action_recodings": [[1, 2], [0, 5]],
+    "recodings_disjoint": true,
+    "all_eight_actions_remain_in_policy_space": true,
+    "g3_selected_positive_resource_delta_value_is_component_input": true,
+    "write_cut_after_ordinary_update_and_cost": true,
+    "subject_path_scalar_reward": false,
+    "subject_path_attribution_selector": false,
+    "subject_path_a7_or_causal_resolver": false,
+    "subject_path_candidate_field": false,
+    "subject_path_bespoke_write": false
+  },
+  "development_disclosure": {
+    "seeds": [20001, 20002],
+    "forward_learning": "both recodings strong in both sources",
+    "reversal_learning": "weak in both recodings and both sources",
+    "observer_eligibility_history_dominance_fraction": "0.917-1.000",
+    "observer_history_to_terminal_mean_abs_ratio": "1.99-3.77",
+    "formal_claims_are_independent_replication_of_both_capability_boundaries": true
+  },
+  "nonclaims": [
+    "dynamic reversal learning unless the reversal gate independently qualifies",
+    "general value system",
+    "autonomous historical attribution",
+    "multi-history Thought recall sufficiency",
+    "reopening F1-v16/v17 parameter rescue"
+  ]
+}
