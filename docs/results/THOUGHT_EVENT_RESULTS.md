@@ -666,3 +666,7 @@ seed `12401` 的冻结 source event `55834574863` 在 tick 13 transaction-prepar
 正式状态冻结为 `QUALIFIED-CONTROLLED-POST-VALUE-GRAPH-NATIVE-DELAYED-LEARNING-PREREQUISITE`。raw result SHA-256 为 `8b0f15aea13e7a0a829dc123b86ed9f87f5b25d87485e867e23ac2e277e301d4`，assessment SHA-256 为 `18ba67da3f05f46192c51f9d2531d6d27b40b89cbef98e53d8f06ec1cbd3e320`，target SHA-256 为 `7ba1b54ed109a395edae1fa52b3678729d929c63b33e0c79af83f9f409967123`。
 
 该结果只说明：在固定 post-value 方向已给定时，**现有统一 Subject Graph 已经能在不借助 attribution sidecar 的情况下完成 observation→Thought recall→Action→ordinary feedback→existing eligibility/plasticity→persistent future behavior 的 delayed-learning 闭环**。它不证明 graph 已自主判断 delayed feedback 应归到哪个历史 ThoughtEvent，不证明 single recall 的一般充分性，也不证明价值体系已经演化。下一科学门必须把价值形成重新接回催化 evolution，而不是把 G0 的固定 sign 当作最终 reward。
+
+## SG-11G1：可遗传双向 value-interpretation substrate
+
+结果前冻结的 8-source formal panel 已完成，状态为 `QUALIFIED-HERITABLE-BIDIRECTIONAL-VALUE-INTERPRETATION-SUBSTRATE`。父代六个等价 feedback-only node 的 gate 全为 0；普通 `inherit_births()` / FB-I2 只允许 result-independent gate mutation，port/topology/eligibility 不变。8/8 source 都产生足够正负后代，正 gate 的 G0 hidden8 delayed-learning gain 为 `+0.3617～+0.6795`，负 gate 为 `-0.0676～-0.1052`，zero-gate control gain 全部为 `0`；父子除 `node_feedback_gate` 外 structural arrays exact。该结果只资格“存在可遗传、双向有符号且行为可区分的 value locus”，不资格化 evolved value、catalytic selection、autonomous attribution 或 general RL。

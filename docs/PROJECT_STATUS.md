@@ -66,7 +66,7 @@ SubjectEvolution
 │   ├── [PARKED] SG-11R0～R8：R5 DAG signal 超出 token-linear baseline；R6/R7/R8 三类 uncertainty/rejection 路径均跨 holdout 失败，停止在同一 synthetic task 上继续调 calibration；等待新的内生 evidence representation/multi-history substrate 或独立任务理由
 │   ├── [DONE-PREREQUISITE] Legacy feedback F0：D1-O 6-seed×1920 intact vs correspondence-shuffle 全部通过 exposure/derangement/path-activity/turnover 门；遗传选择仍未资格，legacy F1 因专用审计负担暂缓
 │   ├── [DONE-QUALIFIED-PREREQUISITE] SG-11G0 unified graph delayed-learning：不改 runtime、不用 A7/select/binder/candidate-field；固定 post-value sign 只作后半链 fixture。正式 8-source×hidden4/8 全部资格：intact gain `+0.5227～+0.7876`，holder-shuffle `+0.0308～+0.2343` 且 intact gap 最低 `+0.4034`，write-cut/zero-recall 全部 `0`；四臂 routing/update/cost exact。只资格 existing Subject Graph 的 post-value delayed-learning 闭环，不授权 evolved value/autonomous attribution/RL。
-│   ├── [ACTIVE-PREREGISTERED] SG-11G1 heritable value interpretation：复用 G0 完整统一图与普通 FB-I2 birth owner；父代六个等价 feedback-only node gate=0，仅允许 result-independent gate mutation，正式 8-source 结果前冻结。目标只资格“可遗传双向 value locus + sign 对 delayed-learning 的因果方向”，不授权 evolved value/catalytic selection。
+│   ├── [DONE-QUALIFIED-PREREQUISITE] SG-11G1 heritable value interpretation：8/8 formal 资格；ordinary FB-I2 gate mutation 在 fixed 36-offspring panel 自然产生正/负 value locus，正 sign learning gain `+0.3617～+0.6795`、负 sign `-0.0676～-0.1052`、zero gate 全 `0`，且除 feedback gate 外父子 structural arrays exact。只授权下一门 controlled catalytic lifecycle-selection bridge，不授权 evolved value/fitness。
 │   ├── [DONE-NOT-QUALIFIED] FB-I4：8/8 source 有效，但 whole-event holder shuffle 的 final/repeated path 门仅 3/8、4/8，final contribution-rate 3/8；只否定 self-holder complete-event 一致优势
 │   ├── [DONE-NOT-QUALIFIED-FROZEN] FB-I5：consequence-only control 8/8 source 有效，但 final fact-path prevalence 仅 3/8、repeated 4/8、final fact-gate mass 3/8；正式证据已冻结，不授权 FB-I6 指标/阈值追逐，路线恢复转向 SG-06 relation/topology capacity
 │   ├── [DONE-QUALIFIED-CONTROLLED] SG-06A bounded graph birth evolution：3/3 clean-graph source-health 通过；八类 mutation family 有 exposure，relation-capable/compositional structure 跨代出现并保留，bounds/cost/repeatability/clone/checkpoint exact；selection/useful network 未授权
@@ -202,7 +202,7 @@ SG-03 已建立非标量三态 evidence contract。首轮离线审计为 `UNRESO
 这里的 `REVERT_REQUIRED` 表示拒绝当前 retention 证据候选，不表示回滚项目代码或再次回滚已自动撤销的 temporary write。不得事后把 seed `12401` 改选为 tick 10 的已提交 event。永久 retention、继承、learned value 和自动 persistence study 仍未授权。
 ## 下一实现边界
 SG-11G0 已正式 `8/8` 资格 post-value graph-native delayed-learning prerequisite：固定价值方向下，现有 single recall + sampled-policy eligibility + FB-I1 + existing feedback plasticity 足以形成 hidden4/8 持久行为学习，且无需 A7/select/binder/R14～R16 candidate-field。该结论不授权自主 attribution、evolved value、RL 或 single recall 一般充分性。
-SG-11G1 已结果前冻结：先确认现有 Subject Graph 的 ordinary birth mutation 能否产生可遗传、双向有符号且行为可区分的 value-interpretation locus；若通过，下一门才把该 locus 放入 CAT-S1/I0/R0 已资格的客观 lifecycle gradient 做 controlled selection bridge。F1-v16/v17 negative 仍冻结，G0 固定 sign 不得作为最终 value authority。
+SG-11G1 已 8/8 formal 资格，关闭“是否存在普通 birth mutation 可作用的遗传 value locus”前置门。下一门把**同一 value locus**置于 CAT-S1/I0/R0 已资格的客观 lifecycle gradient 做 controlled selection bridge：比较遗传 value interpretation 对普通生存/资源/繁殖的影响，但仍不得把手工 sign phenotype 称为 evolved value；只有 controlled selection bridge 成立后才允许 de-novo mutation+selection。F1-v16/v17 negative 仍冻结。
 ## 文档与证据索引
 | 需求 | 权威位置 |
 |---|---|

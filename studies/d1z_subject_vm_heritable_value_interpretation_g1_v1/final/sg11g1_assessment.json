@@ -1,0 +1,186 @@
+{
+  "schema": "se-subject-vm-heritable-value-interpretation-g1-assessment-v1",
+  "status": "QUALIFIED-HERITABLE-BIDIRECTIONAL-VALUE-INTERPRETATION-SUBSTRATE",
+  "qualified": true,
+  "qualified_sources": 8,
+  "required_qualified_sources": 7,
+  "target_file": "subject_vm_heritable_value_interpretation_g1_v1.json",
+  "target_file_sha256": "7a92965f1b93e40f0257e59afd3c78f6890ba3e3c08ab1df81024d39cc26ba80",
+  "study_file": "study_report.json",
+  "study_file_sha256": "60885b64e6c716da180326c61c5c9f806ed3516640fd2e51d9c26c8600e8782c",
+  "study_sha256": "66688b1e4d5d7c23cb1fc0e91b9ba4acdfcafc169fecd095468a915d0db91e23",
+  "source_assessments": [
+    {
+      "seed": 883560012,
+      "qualified": true,
+      "gates": {
+        "mutation_support": true,
+        "pre_probability_exact": true,
+        "positive_value_learning": true,
+        "negative_value_anti_learning": true,
+        "bidirectional_separation": true,
+        "zero_gate_collapse": true,
+        "gate_is_only_structural_treatment": true,
+        "subject_path_clean": true
+      },
+      "mutated_offspring": 26,
+      "positive_offspring": 13,
+      "negative_offspring": 13,
+      "positive_gain": 0.44456977348054355,
+      "negative_gain": -0.08427765389564,
+      "positive_post": 0.5695697734805436,
+      "negative_post": 0.04072234610436
+    },
+    {
+      "seed": 2012738911,
+      "qualified": true,
+      "gates": {
+        "mutation_support": true,
+        "pre_probability_exact": true,
+        "positive_value_learning": true,
+        "negative_value_anti_learning": true,
+        "bidirectional_separation": true,
+        "zero_gate_collapse": true,
+        "gate_is_only_structural_treatment": true,
+        "subject_path_clean": true
+      },
+      "mutated_offspring": 24,
+      "positive_offspring": 11,
+      "negative_offspring": 13,
+      "positive_gain": 0.6794778145273077,
+      "negative_gain": -0.0998124715287681,
+      "positive_post": 0.8044778145273077,
+      "negative_post": 0.02518752847123191
+    },
+    {
+      "seed": 466049507,
+      "qualified": true,
+      "gates": {
+        "mutation_support": true,
+        "pre_probability_exact": true,
+        "positive_value_learning": true,
+        "negative_value_anti_learning": true,
+        "bidirectional_separation": true,
+        "zero_gate_collapse": true,
+        "gate_is_only_structural_treatment": true,
+        "subject_path_clean": true
+      },
+      "mutated_offspring": 23,
+      "positive_offspring": 10,
+      "negative_offspring": 13,
+      "positive_gain": 0.6114731040699717,
+      "negative_gain": -0.06760901338254552,
+      "positive_post": 0.7364731040699717,
+      "negative_post": 0.05739098661745449
+    },
+    {
+      "seed": 860209843,
+      "qualified": true,
+      "gates": {
+        "mutation_support": true,
+        "pre_probability_exact": true,
+        "positive_value_learning": true,
+        "negative_value_anti_learning": true,
+        "bidirectional_separation": true,
+        "zero_gate_collapse": true,
+        "gate_is_only_structural_treatment": true,
+        "subject_path_clean": true
+      },
+      "mutated_offspring": 23,
+      "positive_offspring": 10,
+      "negative_offspring": 13,
+      "positive_gain": 0.5655505710516072,
+      "negative_gain": -0.08955903820558933,
+      "positive_post": 0.6905505710516072,
+      "negative_post": 0.035440961794410655
+    },
+    {
+      "seed": 1631214677,
+      "qualified": true,
+      "gates": {
+        "mutation_support": true,
+        "pre_probability_exact": true,
+        "positive_value_learning": true,
+        "negative_value_anti_learning": true,
+        "bidirectional_separation": true,
+        "zero_gate_collapse": true,
+        "gate_is_only_structural_treatment": true,
+        "subject_path_clean": true
+      },
+      "mutated_offspring": 23,
+      "positive_offspring": 10,
+      "negative_offspring": 13,
+      "positive_gain": 0.5256561274539686,
+      "negative_gain": -0.09496998224440503,
+      "positive_post": 0.6506561274539686,
+      "negative_post": 0.03003001775559497
+    },
+    {
+      "seed": 146910016,
+      "qualified": true,
+      "gates": {
+        "mutation_support": true,
+        "pre_probability_exact": true,
+        "positive_value_learning": true,
+        "negative_value_anti_learning": true,
+        "bidirectional_separation": true,
+        "zero_gate_collapse": true,
+        "gate_is_only_structural_treatment": true,
+        "subject_path_clean": true
+      },
+      "mutated_offspring": 27,
+      "positive_offspring": 15,
+      "negative_offspring": 12,
+      "positive_gain": 0.5187884395520482,
+      "negative_gain": -0.08609727090281033,
+      "positive_post": 0.6437884395520482,
+      "negative_post": 0.03890272909718966
+    },
+    {
+      "seed": 1370372982,
+      "qualified": true,
+      "gates": {
+        "mutation_support": true,
+        "pre_probability_exact": true,
+        "positive_value_learning": true,
+        "negative_value_anti_learning": true,
+        "bidirectional_separation": true,
+        "zero_gate_collapse": true,
+        "gate_is_only_structural_treatment": true,
+        "subject_path_clean": true
+      },
+      "mutated_offspring": 25,
+      "positive_offspring": 12,
+      "negative_offspring": 13,
+      "positive_gain": 0.3617126308793009,
+      "negative_gain": -0.09183665000148594,
+      "positive_post": 0.4867126308793009,
+      "negative_post": 0.03316334999851404
+    },
+    {
+      "seed": 359907149,
+      "qualified": true,
+      "gates": {
+        "mutation_support": true,
+        "pre_probability_exact": true,
+        "positive_value_learning": true,
+        "negative_value_anti_learning": true,
+        "bidirectional_separation": true,
+        "zero_gate_collapse": true,
+        "gate_is_only_structural_treatment": true,
+        "subject_path_clean": true
+      },
+      "mutated_offspring": 21,
+      "positive_offspring": 10,
+      "negative_offspring": 11,
+      "positive_gain": 0.5587506970217174,
+      "negative_gain": -0.10516776784031633,
+      "positive_post": 0.6837506970217173,
+      "negative_post": 0.019832232159683685
+    }
+  ],
+  "claim_scope": "heritable bidirectional value-interpretation substrate prerequisite only; not catalytic selection, evolved value, autonomous attribution, fitness, or general reinforcement learning",
+  "evolved_value_qualified": false,
+  "catalytic_selection_qualified": false,
+  "autonomous_attribution_qualified": false
+}
