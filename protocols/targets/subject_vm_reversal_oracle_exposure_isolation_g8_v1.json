@@ -1,0 +1,57 @@
+{
+  "schema": "se-subject-vm-reversal-oracle-exposure-isolation-g8-target-v1",
+  "status": "PREREGISTERED",
+  "parent_main": "721897c3d65336cd27195d7c9d20a52234cbf58f",
+  "experiment_source": "src/se/experiments/subject_vm_reversal_oracle_exposure_isolation_g8.py",
+  "experiment_source_sha256": "b4645e79d7df5373cd13e5ee99d5db40d0034cd2470e55609c651c251253bba0",
+  "config_file": "mvp_short_subject_vm_thought_event_t8_chain_dynamics.json",
+  "config_file_sha256": "1ff687d96bffedef865e6ab7d7f6ccad82929c20f8d224d8018befac7a21e95b",
+  "formal_seeds": [993048701, 135340609, 44616390, 375396826, 1440730150, 279780215, 1023628507, 626360507],
+  "parameters": {
+    "subjects": 12,
+    "episodes_per_phase": 24,
+    "hidden_ticks": 8
+  },
+  "qualification": {
+    "required_qualified_sources": 7,
+    "minimum_forward_post_correct_probability": 0.55,
+    "minimum_forward_learning_gain": 0.40,
+    "maximum_natural_post_reversal_probability_for_negative_control": 0.55,
+    "minimum_oracle_post_reversal_probability": 0.55,
+    "minimum_oracle_reversal_gain": 0.30,
+    "minimum_oracle_phase_ordinary_sample_correct_fraction": 0.30,
+    "maximum_natural_vs_frozen_g4_metric_abs_diff": 1e-12
+  },
+  "controls": {
+    "formal_seed_panel_reuses_frozen_g4_panel": true,
+    "forward_and_natural_rng_namespace_replay_g4_intact": true,
+    "oracle_intervention_only_after_terminal_policy_logits_exist": true,
+    "oracle_action_uses_same_categorical_score_eligibility": true,
+    "oracle_not_used_in_post_reversal_evaluation": true,
+    "hidden_history_semantics_changed": false,
+    "temperature_changed": false,
+    "temporal_mix_changed": false,
+    "horizon_changed": false,
+    "learning_rate_changed": false
+  },
+  "development_disclosure": {
+    "seeds": [20301, 20302],
+    "natural_post_reversal_probability_range": [0.0153, 0.0926],
+    "oracle_post_reversal_probability_range": [0.8506, 0.8922],
+    "oracle_reversal_gain_range": [0.8152, 0.8917],
+    "oracle_phase_ordinary_sample_correct_fraction_range": [0.4305, 0.5069],
+    "interpretation": "development supports a strong causal-isolation test: effective reversed-Action exposure can unlock the unchanged downstream learning loop within the frozen G4 horizon; formal replication must not be described as autonomous exposure capability"
+  },
+  "claims": {
+    "exposure_sufficiency_component_test": "tests whether supplying the otherwise-sparse reversed-correct terminal Action is sufficient for the existing graph-native downstream learning loop to adapt despite unchanged hidden-history interference",
+    "natural_negative_control": "replays the frozen G4 intact path from the same forward-trained state",
+    "post_oracle_natural_policy": "evaluation contains no oracle and therefore measures whether the learned policy itself moved"
+  },
+  "nonclaims": [
+    "the subject can discover or force the reversed-correct Action autonomously",
+    "oracle selection is a valid production mechanism",
+    "hidden-history interference is absent or solved",
+    "G4 reversal capability is qualified",
+    "fixed exploration temperature or forced exploration is authorized as a final mechanism"
+  ]
+}
