@@ -1,0 +1,102 @@
+{
+  "schema": "se-subject-vm-catalytic-value-lifecycle-bridge-g2-target-v1",
+  "stage": "SG-11G2",
+  "status": "PREREGISTERED",
+  "parent_main_sha": "a3b5445e567a9c673f5bbad445a982a9806c973c",
+  "scientific_question": "Does the G1-qualified inherited Subject-Graph feedback-value sign, with no scalar reward or attribution selector, drive a reproducible objective lifecycle difference only through ordinary FB-I1 -> sampled-policy eligibility -> feedback plasticity -> HARVEST behavior under a population-independent fixed material opportunity budget?",
+  "claim_scope": "controlled inherited value-sign -> lifetime graph learning -> objective lifecycle selection bridge only; not de-novo evolved value, context generalization, autonomous attribution, or general reinforcement learning",
+  "experiment_source_sha256": "6e46ab8ab76d2c3a8df50d0eaedef19a5e1d0a4feeda4ab55549fb1ea08a07e0",
+  "config_file": "mvp_short_subject_vm_thought_event_t8_chain_dynamics.json",
+  "config_file_sha256": "1ff687d96bffedef865e6ab7d7f6ccad82929c20f8d224d8018befac7a21e95b",
+  "formal_seed_derivation": "first 31 bits of sha256('SG11G2|formal|a3b5445e567a9c673f5bbad445a982a9806c973c|source_index')",
+  "formal_seeds": [
+    306697079,
+    747182875,
+    906453908,
+    1840930644,
+    1147887488,
+    1794807532,
+    1417100145,
+    1198637737
+  ],
+  "development_exclusions": {
+    "seeds": [
+      18001,
+      18002
+    ],
+    "study_sha256": "f96b466eda0bc778af681b7345ee64de258fa1c675d830be7405045887207090"
+  },
+  "parameters": {
+    "founders_per_cohort": 12,
+    "max_entities": 256,
+    "horizon_ticks": 180,
+    "grid_x": 2,
+    "grid_y": 2,
+    "energy_budget_per_tick": 3.6,
+    "fertility_budget_per_tick": 1.8,
+    "maintenance_cost": 0.04,
+    "initial_energy": 3.2,
+    "max_energy": 5.0,
+    "initial_fertility": 0.5,
+    "reproduction_threshold": 2.8,
+    "reproduction_cost": 1.4,
+    "value_gate_magnitude": 8.0
+  },
+  "mechanism_contract": {
+    "cohorts": [
+      "positive-intact",
+      "positive-write-cut",
+      "negative-intact"
+    ],
+    "initial_structural_difference": "feedback gate sign only; positive-write-cut has same positive inherited graph plus explicit post-step acquired-delta clear treatment",
+    "resource_opportunity": "fixed ephemeral 2x2 stock every tick: total channel0=3.6 and channel3=1.8; helper does not inspect alive/population/lineage/action/result",
+    "ordinary_world_owners": [
+      "8-Action policy",
+      "HARVEST resolution",
+      "resource commit",
+      "energy/fertility effects",
+      "reproduction",
+      "death",
+      "FB-I1",
+      "sampled-policy eligibility",
+      "feedback plasticity",
+      "SubjectVM birth inheritance"
+    ],
+    "positive_write_cut_timing": "clear learned node/edge deltas only after ordinary world step, feedback update and physical-cost accounting",
+    "genotype_mutation_enabled": false,
+    "subject_graph_value_mutation_enabled": false,
+    "static_harvest_shortcut_is_intentional_controlled_bridge": true,
+    "subject_path_forbids": [
+      "scalar reward",
+      "A7/resolver",
+      "association selector",
+      "candidate/current field",
+      "historical winner",
+      "target binding",
+      "guarded live-write authority",
+      "observer causal truth"
+    ]
+  },
+  "qualification_gates": {
+    "required_qualified_sources": 7,
+    "positive_min_final_alive": 12,
+    "positive_min_births": 6,
+    "negative_max_final_alive": 2,
+    "write_cut_max_final_alive": 4,
+    "positive_min_alive_gap": 10,
+    "positive_min_harvest_multiple_over_write_cut": 5.0,
+    "positive_min_learned_bias": 0.5,
+    "write_cut_max_abs_learned_bias": 1e-12,
+    "action_trajectory_fingerprints_unique": true,
+    "fixed_resource_budget_exact_every_tick": true,
+    "structure_identical_outside_value_sign": true,
+    "all_subject_path_oracle_flags_false": true
+  },
+  "interpretation_prohibitions": [
+    "Do not call the staged positive sign an evolved value system; G2 starts from controlled inherited variants.",
+    "Do not call the static HARVEST bridge context-generalized value or generalized reinforcement learning.",
+    "Do not use G2 to reopen F1 epoch/contest/seed/density/horizon/credit tuning.",
+    "Do not tune resource budget, maintenance, horizon, cohort size, gate magnitude, formal seeds, or qualification thresholds after formal outcomes.",
+    "A positive result only authorizes a separate de-novo birth-mutation + lifecycle-selection preregistration with shortcut/context controls."
+  ]
+}
