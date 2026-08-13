@@ -1,0 +1,589 @@
+{
+  "schema": "se-subject-vm-value-action-context-generalization-g4-assessment-v1",
+  "status": "QUALIFIED-STATIC-ACTION-RECODING-GENERALIZATION-REVERSAL-ADAPTATION-NOT-QUALIFIED",
+  "source_count": 8,
+  "forward_qualified_source_count": 7,
+  "reversal_qualified_source_count": 0,
+  "required_qualified_sources": 7,
+  "source_results": [
+    {
+      "seed": 993048701,
+      "forward_action_recoding_qualified": true,
+      "reversal_adaptation_qualified": false,
+      "no_oracle_subject_path": true,
+      "schemes": {
+        "move-resource-social": {
+          "forward_qualified": true,
+          "reversal_qualified": false,
+          "forward_checks": {
+            "intact_post": true,
+            "intact_gain": true,
+            "write_cut_zero": true,
+            "eight_action_surface": true
+          },
+          "reversal_checks": {
+            "reversed_post": false,
+            "reversal_gain": false,
+            "old_mapping_suppressed": false,
+            "write_cut_zero": true
+          },
+          "forward_gain": 0.6567756067899618,
+          "post_forward": 0.7817756067899618,
+          "reversal_gain": 0.1233654013065468,
+          "post_reversed": 0.1857634345507696,
+          "old_mapping_after_reversal": 0.6095500525532909
+        },
+        "rest-signal": {
+          "forward_qualified": true,
+          "reversal_qualified": false,
+          "forward_checks": {
+            "intact_post": true,
+            "intact_gain": true,
+            "write_cut_zero": true,
+            "eight_action_surface": true
+          },
+          "reversal_checks": {
+            "reversed_post": false,
+            "reversal_gain": false,
+            "old_mapping_suppressed": false,
+            "write_cut_zero": true
+          },
+          "forward_gain": 0.7413917749207452,
+          "post_forward": 0.8663917749207452,
+          "reversal_gain": 0.06470784164654897,
+          "post_reversed": 0.12092989484934442,
+          "old_mapping_after_reversal": 0.648427506832889
+        }
+      },
+      "eligibility_history_diagnostics": {
+        "move-resource-social": {
+          "rows": 12,
+          "edge_coordinates": 2,
+          "mean_abs_history_eligibility": 0.3922308434551572,
+          "mean_abs_terminal_increment": 0.3135559618813204,
+          "mean_abs_combined_eligibility": 0.6187687687424841,
+          "history_dominance_fraction": 0.8333333333333334,
+          "terminal_sign_overwritten_fraction": 0.041666666666666664,
+          "observer_only_no_subject_write": true
+        },
+        "rest-signal": {
+          "rows": 12,
+          "edge_coordinates": 2,
+          "mean_abs_history_eligibility": 0.33042465036063123,
+          "mean_abs_terminal_increment": 0.21638084567014934,
+          "mean_abs_combined_eligibility": 0.2578413734969824,
+          "history_dominance_fraction": 0.875,
+          "terminal_sign_overwritten_fraction": 0.041666666666666664,
+          "observer_only_no_subject_write": true
+        }
+      }
+    },
+    {
+      "seed": 135340609,
+      "forward_action_recoding_qualified": true,
+      "reversal_adaptation_qualified": false,
+      "no_oracle_subject_path": true,
+      "schemes": {
+        "move-resource-social": {
+          "forward_qualified": true,
+          "reversal_qualified": false,
+          "forward_checks": {
+            "intact_post": true,
+            "intact_gain": true,
+            "write_cut_zero": true,
+            "eight_action_surface": true
+          },
+          "reversal_checks": {
+            "reversed_post": false,
+            "reversal_gain": false,
+            "old_mapping_suppressed": false,
+            "write_cut_zero": true
+          },
+          "forward_gain": 0.6409320749787577,
+          "post_forward": 0.7659320749787577,
+          "reversal_gain": 0.07180190833193408,
+          "post_reversed": 0.16245045838103703,
+          "old_mapping_after_reversal": 0.5800816176796103
+        },
+        "rest-signal": {
+          "forward_qualified": true,
+          "reversal_qualified": false,
+          "forward_checks": {
+            "intact_post": true,
+            "intact_gain": true,
+            "write_cut_zero": true,
+            "eight_action_surface": true
+          },
+          "reversal_checks": {
+            "reversed_post": false,
+            "reversal_gain": false,
+            "old_mapping_suppressed": false,
+            "write_cut_zero": true
+          },
+          "forward_gain": 0.6119341578900085,
+          "post_forward": 0.7369341578900085,
+          "reversal_gain": 0.07965859370795965,
+          "post_reversed": 0.187105734212787,
+          "old_mapping_after_reversal": 0.5581243688106357
+        }
+      },
+      "eligibility_history_diagnostics": {
+        "move-resource-social": {
+          "rows": 12,
+          "edge_coordinates": 2,
+          "mean_abs_history_eligibility": 0.6590561318698747,
+          "mean_abs_terminal_increment": 0.49347241898946476,
+          "mean_abs_combined_eligibility": 0.5962832735340271,
+          "history_dominance_fraction": 0.8333333333333334,
+          "terminal_sign_overwritten_fraction": 0.08333333333333333,
+          "observer_only_no_subject_write": true
+        },
+        "rest-signal": {
+          "rows": 12,
+          "edge_coordinates": 2,
+          "mean_abs_history_eligibility": 0.7261772907628862,
+          "mean_abs_terminal_increment": 0.6620408619649728,
+          "mean_abs_combined_eligibility": 0.83662835097554,
+          "history_dominance_fraction": 0.9166666666666666,
+          "terminal_sign_overwritten_fraction": 0.20833333333333334,
+          "observer_only_no_subject_write": true
+        }
+      }
+    },
+    {
+      "seed": 44616390,
+      "forward_action_recoding_qualified": true,
+      "reversal_adaptation_qualified": false,
+      "no_oracle_subject_path": true,
+      "schemes": {
+        "move-resource-social": {
+          "forward_qualified": true,
+          "reversal_qualified": false,
+          "forward_checks": {
+            "intact_post": true,
+            "intact_gain": true,
+            "write_cut_zero": true,
+            "eight_action_surface": true
+          },
+          "reversal_checks": {
+            "reversed_post": false,
+            "reversal_gain": false,
+            "old_mapping_suppressed": false,
+            "write_cut_zero": true
+          },
+          "forward_gain": 0.6761715037002474,
+          "post_forward": 0.8011715037002474,
+          "reversal_gain": 0.13087465423716088,
+          "post_reversed": 0.14848230312630673,
+          "old_mapping_after_reversal": 0.665019810582098
+        },
+        "rest-signal": {
+          "forward_qualified": true,
+          "reversal_qualified": false,
+          "forward_checks": {
+            "intact_post": true,
+            "intact_gain": true,
+            "write_cut_zero": true,
+            "eight_action_surface": true
+          },
+          "reversal_checks": {
+            "reversed_post": false,
+            "reversal_gain": false,
+            "old_mapping_suppressed": false,
+            "write_cut_zero": true
+          },
+          "forward_gain": 0.6511609076357168,
+          "post_forward": 0.7761609076357168,
+          "reversal_gain": 0.07236640218830526,
+          "post_reversed": 0.13203722781693514,
+          "old_mapping_after_reversal": 0.6962676232140591
+        }
+      },
+      "eligibility_history_diagnostics": {
+        "move-resource-social": {
+          "rows": 12,
+          "edge_coordinates": 2,
+          "mean_abs_history_eligibility": 0.7751829214691194,
+          "mean_abs_terminal_increment": 0.22585120201802056,
+          "mean_abs_combined_eligibility": 0.5695444919535172,
+          "history_dominance_fraction": 1.0,
+          "terminal_sign_overwritten_fraction": 0.21739130434782608,
+          "observer_only_no_subject_write": true
+        },
+        "rest-signal": {
+          "rows": 12,
+          "edge_coordinates": 2,
+          "mean_abs_history_eligibility": 0.699650894700729,
+          "mean_abs_terminal_increment": 0.44212904962478206,
+          "mean_abs_combined_eligibility": 0.8197228387246772,
+          "history_dominance_fraction": 0.9166666666666666,
+          "terminal_sign_overwritten_fraction": 0.25,
+          "observer_only_no_subject_write": true
+        }
+      }
+    },
+    {
+      "seed": 375396826,
+      "forward_action_recoding_qualified": true,
+      "reversal_adaptation_qualified": false,
+      "no_oracle_subject_path": true,
+      "schemes": {
+        "move-resource-social": {
+          "forward_qualified": true,
+          "reversal_qualified": false,
+          "forward_checks": {
+            "intact_post": true,
+            "intact_gain": true,
+            "write_cut_zero": true,
+            "eight_action_surface": true
+          },
+          "reversal_checks": {
+            "reversed_post": false,
+            "reversal_gain": false,
+            "old_mapping_suppressed": false,
+            "write_cut_zero": true
+          },
+          "forward_gain": 0.7686760773284668,
+          "post_forward": 0.8936760773284668,
+          "reversal_gain": 0.06851864900623315,
+          "post_reversed": 0.07063928825419685,
+          "old_mapping_after_reversal": 0.8341776245728368
+        },
+        "rest-signal": {
+          "forward_qualified": true,
+          "reversal_qualified": false,
+          "forward_checks": {
+            "intact_post": true,
+            "intact_gain": true,
+            "write_cut_zero": true,
+            "eight_action_surface": true
+          },
+          "reversal_checks": {
+            "reversed_post": false,
+            "reversal_gain": false,
+            "old_mapping_suppressed": false,
+            "write_cut_zero": true
+          },
+          "forward_gain": 0.7153037662020644,
+          "post_forward": 0.8403037662020644,
+          "reversal_gain": 0.09168803143914143,
+          "post_reversed": 0.10694395412716932,
+          "old_mapping_after_reversal": 0.6492163498696837
+        }
+      },
+      "eligibility_history_diagnostics": {
+        "move-resource-social": {
+          "rows": 12,
+          "edge_coordinates": 2,
+          "mean_abs_history_eligibility": 0.5020982579383902,
+          "mean_abs_terminal_increment": 0.24813930046548194,
+          "mean_abs_combined_eligibility": 0.38524669569657516,
+          "history_dominance_fraction": 0.875,
+          "terminal_sign_overwritten_fraction": 0.125,
+          "observer_only_no_subject_write": true
+        },
+        "rest-signal": {
+          "rows": 12,
+          "edge_coordinates": 2,
+          "mean_abs_history_eligibility": 0.545055462639842,
+          "mean_abs_terminal_increment": 0.2646576923095078,
+          "mean_abs_combined_eligibility": 0.5808031756854083,
+          "history_dominance_fraction": 0.9166666666666666,
+          "terminal_sign_overwritten_fraction": 0.16666666666666666,
+          "observer_only_no_subject_write": true
+        }
+      }
+    },
+    {
+      "seed": 1440730150,
+      "forward_action_recoding_qualified": true,
+      "reversal_adaptation_qualified": false,
+      "no_oracle_subject_path": true,
+      "schemes": {
+        "move-resource-social": {
+          "forward_qualified": true,
+          "reversal_qualified": false,
+          "forward_checks": {
+            "intact_post": true,
+            "intact_gain": true,
+            "write_cut_zero": true,
+            "eight_action_surface": true
+          },
+          "reversal_checks": {
+            "reversed_post": false,
+            "reversal_gain": false,
+            "old_mapping_suppressed": false,
+            "write_cut_zero": true
+          },
+          "forward_gain": 0.7760039512319635,
+          "post_forward": 0.9010039512319635,
+          "reversal_gain": 0.002742883857187452,
+          "post_reversed": 0.0028903897029702997,
+          "old_mapping_after_reversal": 0.8268087938399313
+        },
+        "rest-signal": {
+          "forward_qualified": true,
+          "reversal_qualified": false,
+          "forward_checks": {
+            "intact_post": true,
+            "intact_gain": true,
+            "write_cut_zero": true,
+            "eight_action_surface": true
+          },
+          "reversal_checks": {
+            "reversed_post": false,
+            "reversal_gain": false,
+            "old_mapping_suppressed": false,
+            "write_cut_zero": true
+          },
+          "forward_gain": 0.7335451960857752,
+          "post_forward": 0.8585451960857752,
+          "reversal_gain": 0.004011475127457864,
+          "post_reversed": 0.004591951279021891,
+          "old_mapping_after_reversal": 0.7290811160267247
+        }
+      },
+      "eligibility_history_diagnostics": {
+        "move-resource-social": {
+          "rows": 12,
+          "edge_coordinates": 2,
+          "mean_abs_history_eligibility": 0.27933461151337724,
+          "mean_abs_terminal_increment": 0.05994199053376784,
+          "mean_abs_combined_eligibility": 0.22742675262437237,
+          "history_dominance_fraction": 1.0,
+          "terminal_sign_overwritten_fraction": 0.08333333333333333,
+          "observer_only_no_subject_write": true
+        },
+        "rest-signal": {
+          "rows": 12,
+          "edge_coordinates": 2,
+          "mean_abs_history_eligibility": 0.5996005451840271,
+          "mean_abs_terminal_increment": 0.14865157931126305,
+          "mean_abs_combined_eligibility": 0.5823965503841464,
+          "history_dominance_fraction": 0.9166666666666666,
+          "terminal_sign_overwritten_fraction": 0.043478260869565216,
+          "observer_only_no_subject_write": true
+        }
+      }
+    },
+    {
+      "seed": 279780215,
+      "forward_action_recoding_qualified": false,
+      "reversal_adaptation_qualified": false,
+      "no_oracle_subject_path": true,
+      "schemes": {
+        "move-resource-social": {
+          "forward_qualified": false,
+          "reversal_qualified": false,
+          "forward_checks": {
+            "intact_post": false,
+            "intact_gain": false,
+            "write_cut_zero": true,
+            "eight_action_surface": true
+          },
+          "reversal_checks": {
+            "reversed_post": false,
+            "reversal_gain": false,
+            "old_mapping_suppressed": false,
+            "write_cut_zero": true
+          },
+          "forward_gain": 0.37912455032747283,
+          "post_forward": 0.5041245503274728,
+          "reversal_gain": 0.19457266361736988,
+          "post_reversed": 0.4169141948654342,
+          "old_mapping_after_reversal": 0.43748891395762857
+        },
+        "rest-signal": {
+          "forward_qualified": true,
+          "reversal_qualified": false,
+          "forward_checks": {
+            "intact_post": true,
+            "intact_gain": true,
+            "write_cut_zero": true,
+            "eight_action_surface": true
+          },
+          "reversal_checks": {
+            "reversed_post": false,
+            "reversal_gain": false,
+            "old_mapping_suppressed": false,
+            "write_cut_zero": true
+          },
+          "forward_gain": 0.7139502917239872,
+          "post_forward": 0.8389502917239872,
+          "reversal_gain": 0.07531362995455149,
+          "post_reversed": 0.07641339544551123,
+          "old_mapping_after_reversal": 0.6607281182980741
+        }
+      },
+      "eligibility_history_diagnostics": {
+        "move-resource-social": {
+          "rows": 12,
+          "edge_coordinates": 2,
+          "mean_abs_history_eligibility": 0.7139418047524183,
+          "mean_abs_terminal_increment": 0.5040498091336,
+          "mean_abs_combined_eligibility": 0.8432353136849997,
+          "history_dominance_fraction": 0.7916666666666666,
+          "terminal_sign_overwritten_fraction": 0.08333333333333333,
+          "observer_only_no_subject_write": true
+        },
+        "rest-signal": {
+          "rows": 12,
+          "edge_coordinates": 2,
+          "mean_abs_history_eligibility": 0.612597243862183,
+          "mean_abs_terminal_increment": 0.5012027506763843,
+          "mean_abs_combined_eligibility": 0.8355945426725763,
+          "history_dominance_fraction": 0.9166666666666666,
+          "terminal_sign_overwritten_fraction": 0.08695652173913043,
+          "observer_only_no_subject_write": true
+        }
+      }
+    },
+    {
+      "seed": 1023628507,
+      "forward_action_recoding_qualified": true,
+      "reversal_adaptation_qualified": false,
+      "no_oracle_subject_path": true,
+      "schemes": {
+        "move-resource-social": {
+          "forward_qualified": true,
+          "reversal_qualified": false,
+          "forward_checks": {
+            "intact_post": true,
+            "intact_gain": true,
+            "write_cut_zero": true,
+            "eight_action_surface": true
+          },
+          "reversal_checks": {
+            "reversed_post": false,
+            "reversal_gain": false,
+            "old_mapping_suppressed": false,
+            "write_cut_zero": true
+          },
+          "forward_gain": 0.613340265382412,
+          "post_forward": 0.738340265382412,
+          "reversal_gain": 0.120119999073949,
+          "post_reversed": 0.1844974590514832,
+          "old_mapping_after_reversal": 0.5378826283595131
+        },
+        "rest-signal": {
+          "forward_qualified": true,
+          "reversal_qualified": false,
+          "forward_checks": {
+            "intact_post": true,
+            "intact_gain": true,
+            "write_cut_zero": true,
+            "eight_action_surface": true
+          },
+          "reversal_checks": {
+            "reversed_post": false,
+            "reversal_gain": false,
+            "old_mapping_suppressed": false,
+            "write_cut_zero": true
+          },
+          "forward_gain": 0.7610077454055287,
+          "post_forward": 0.8860077454055287,
+          "reversal_gain": 0.019037214005595347,
+          "post_reversed": 0.02011731617259505,
+          "old_mapping_after_reversal": 0.6955476741530461
+        }
+      },
+      "eligibility_history_diagnostics": {
+        "move-resource-social": {
+          "rows": 12,
+          "edge_coordinates": 2,
+          "mean_abs_history_eligibility": 0.8414717853714441,
+          "mean_abs_terminal_increment": 0.5550588973565027,
+          "mean_abs_combined_eligibility": 0.9590933986110031,
+          "history_dominance_fraction": 0.8333333333333334,
+          "terminal_sign_overwritten_fraction": 0.08695652173913043,
+          "observer_only_no_subject_write": true
+        },
+        "rest-signal": {
+          "rows": 12,
+          "edge_coordinates": 2,
+          "mean_abs_history_eligibility": 0.5444195301382327,
+          "mean_abs_terminal_increment": 0.21914106736160952,
+          "mean_abs_combined_eligibility": 0.4792003079261728,
+          "history_dominance_fraction": 0.9166666666666666,
+          "terminal_sign_overwritten_fraction": 0.08333333333333333,
+          "observer_only_no_subject_write": true
+        }
+      }
+    },
+    {
+      "seed": 626360507,
+      "forward_action_recoding_qualified": true,
+      "reversal_adaptation_qualified": false,
+      "no_oracle_subject_path": true,
+      "schemes": {
+        "move-resource-social": {
+          "forward_qualified": true,
+          "reversal_qualified": false,
+          "forward_checks": {
+            "intact_post": true,
+            "intact_gain": true,
+            "write_cut_zero": true,
+            "eight_action_surface": true
+          },
+          "reversal_checks": {
+            "reversed_post": false,
+            "reversal_gain": false,
+            "old_mapping_suppressed": false,
+            "write_cut_zero": true
+          },
+          "forward_gain": 0.7095133631525142,
+          "post_forward": 0.8345133631525142,
+          "reversal_gain": 0.07145145767922359,
+          "post_reversed": 0.08710269436986258,
+          "old_mapping_after_reversal": 0.6341867494511084
+        },
+        "rest-signal": {
+          "forward_qualified": true,
+          "reversal_qualified": false,
+          "forward_checks": {
+            "intact_post": true,
+            "intact_gain": true,
+            "write_cut_zero": true,
+            "eight_action_surface": true
+          },
+          "reversal_checks": {
+            "reversed_post": false,
+            "reversal_gain": false,
+            "old_mapping_suppressed": false,
+            "write_cut_zero": true
+          },
+          "forward_gain": 0.7368027057571499,
+          "post_forward": 0.8618027057571499,
+          "reversal_gain": 0.018897526547628454,
+          "post_reversed": 0.08275524908769369,
+          "old_mapping_after_reversal": 0.7633905257717398
+        }
+      },
+      "eligibility_history_diagnostics": {
+        "move-resource-social": {
+          "rows": 12,
+          "edge_coordinates": 2,
+          "mean_abs_history_eligibility": 0.36104499848443083,
+          "mean_abs_terminal_increment": 0.2656771582684693,
+          "mean_abs_combined_eligibility": 0.4571316028632282,
+          "history_dominance_fraction": 0.875,
+          "terminal_sign_overwritten_fraction": 0.041666666666666664,
+          "observer_only_no_subject_write": true
+        },
+        "rest-signal": {
+          "rows": 12,
+          "edge_coordinates": 2,
+          "mean_abs_history_eligibility": 0.3160742032550843,
+          "mean_abs_terminal_increment": 0.09549398514930847,
+          "mean_abs_combined_eligibility": 0.263036952339462,
+          "history_dominance_fraction": 0.9583333333333334,
+          "terminal_sign_overwritten_fraction": 0.08333333333333333,
+          "observer_only_no_subject_write": true
+        }
+      }
+    }
+  ],
+  "target_file_sha256": "6a7a5e859ddce2571087536a35f006b70a2dc26bba38a371e733d20f177e4941",
+  "study_file_sha256": "2f77878cb8a20041cc798cb817c2e843e4acd271937bae275d3deed2930fb785",
+  "interpretation": "Forward action-recoding and reversal adaptation are independent capability claims. The eligibility-history probe is observer-only descriptive evidence and is not a qualification gate. A forward-only qualification does not establish dynamic/context-reversal learning or a general value system."
+}

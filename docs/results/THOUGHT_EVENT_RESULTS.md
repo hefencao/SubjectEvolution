@@ -683,3 +683,10 @@ seed `12401` 的冻结 source event `55834574863` 在 tick 13 transaction-prepar
 正式状态：`QUALIFIED-DE-NOVO-STATIC-VALUE-SELECTION`，qualified source=`8/8`，study SHA=`d4006acd0688e9877456c8d6555e8896c41559732eb7185a6a2beff282caecf3`。48 个 founder 的 feedback-value gate 全为 0；ordinary FB-I2 birth mutation 是唯一非零 sign 来源。8 个 source 的 neutral-parent mutation supply positive fraction 为 `0.3846～0.6400`，而 mutation-intact 最终 nonzero survivors 均为 `100% positive / 0 negative`，相对 supply enrichment=`+0.3600～+0.6154`；paired write-cut enrichment=`-0.0667～+0.1356`，learning-specific enrichment gap=`+0.3422～+0.6385`。action-trajectory fingerprint 8/8 唯一。
 
 该结果资格化 neutral founder → ordinary birth mutation → existing Subject Graph lifetime learning → lifecycle sign enrichment 的 **de-novo static value selection**。它仍不资格 context-generalized value：当前机会固定为 HARVEST，下一门必须以 context reversal / Action recoding 排除固定 action shortcut，也不授权 autonomous attribution 或重新开启 F1 参数树。
+
+
+## SG-11G4：static Action recoding 资格 / reversal adaptation 未资格
+
+正式状态：`QUALIFIED-STATIC-ACTION-RECODING-GENERALIZATION-REVERSAL-ADAPTATION-NOT-QUALIFIED`。8 个冻结 source 中 forward claim=`7/8`、reversal claim=`0/8`，study SHA=`04b20f0e0def353c1ec31e0ab3372fad998c4e31873827f4f28bb6ce8e89260c`。同一 G3 positive resource-delta value 在 `MOVE_RESOURCE↔MOVE_SOCIAL` 与 `REST↔SIGNAL` 两套完全不相交 recoding 上均可形成强 forward learning；write-cut 为零，因此 G3 不能再仅解释为 HARVEST-specific reinforcement shortcut。
+
+同一 learned graph 在 mapping reversal 后却未形成预注册 adaptation：0/8 source 同时通过两个 recoding。observer-only eligibility-history probe 在 formal source 中显示 hidden-chain 历史 policy eligibility 常大于 terminal decision 新增 mark（history dominance `0.792～1.000`，mean-abs ratio `1.10～4.66`）。该 probe 不进入 subject path/gate；结果只定位当前 cumulative sampled-policy eligibility 的 dynamic credit boundary，不授权 latest/terminal select、decay/horizon/threshold rescue。

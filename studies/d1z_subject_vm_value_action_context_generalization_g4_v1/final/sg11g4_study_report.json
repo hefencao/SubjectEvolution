@@ -1,0 +1,2107 @@
+{
+  "schema": "se-subject-vm-value-action-context-generalization-g4-study-v1",
+  "project_version": "0.193.0",
+  "config": "mvp_short_subject_vm_thought_event_t8_chain_dynamics.json",
+  "config_file_sha256": "1ff687d96bffedef865e6ab7d7f6ccad82929c20f8d224d8018befac7a21e95b",
+  "parameters": {
+    "seeds": [
+      993048701,
+      135340609,
+      44616390,
+      375396826,
+      1440730150,
+      279780215,
+      1023628507,
+      626360507
+    ],
+    "subjects": 12,
+    "episodes_per_phase": 24,
+    "hidden_ticks": 8
+  },
+  "target_identity": {
+    "target_file": "subject_vm_value_action_context_generalization_g4_v1.json",
+    "target_file_sha256": "6a7a5e859ddce2571087536a35f006b70a2dc26bba38a371e733d20f177e4941",
+    "target_schema": "se-subject-vm-value-action-context-generalization-g4-target-v1"
+  },
+  "records": [
+    {
+      "schema": "se-subject-vm-value-action-context-generalization-g4-record-v1",
+      "seed": 993048701,
+      "schemes": {
+        "move-resource-social": {
+          "intact": {
+            "scheme": "move-resource-social",
+            "actions": [
+              1,
+              2
+            ],
+            "write_cut": false,
+            "pre_forward": {
+              "correct_probability_mean": 0.125,
+              "correct_probability_min": 0.125,
+              "recalled_hidden_rows": 192
+            },
+            "post_forward": {
+              "correct_probability_mean": 0.7817756067899618,
+              "correct_probability_min": 0.005470336515741688,
+              "recalled_hidden_rows": 192
+            },
+            "pre_reversed": {
+              "correct_probability_mean": 0.06239803324422281,
+              "correct_probability_min": 7.313810050457411e-06,
+              "recalled_hidden_rows": 192
+            },
+            "post_reversed": {
+              "correct_probability_mean": 0.1857634345507696,
+              "correct_probability_min": 4.25393265093908e-06,
+              "recalled_hidden_rows": 192
+            },
+            "forward_after_reversal": {
+              "correct_probability_mean": 0.6095500525532909,
+              "correct_probability_min": 5.2901418097273725e-06,
+              "recalled_hidden_rows": 192
+            },
+            "forward_gain": 0.6567756067899618,
+            "reversal_gain": 0.1233654013065468,
+            "phase1": {
+              "end_tick": 364,
+              "correct_fraction": 0.4270833333333333,
+              "updated_targets": 576,
+              "cost_units": 864,
+              "energy_cost": 0.006750000000000004
+            },
+            "phase2": {
+              "end_tick": 828,
+              "correct_fraction": 0.1388888888888889,
+              "updated_targets": 576,
+              "cost_units": 864,
+              "energy_cost": 0.006750000000000004
+            },
+            "eligibility_history_probe": {
+              "rows": 12,
+              "edge_coordinates": 2,
+              "mean_abs_history_eligibility": 0.3922308434551572,
+              "mean_abs_terminal_increment": 0.3135559618813204,
+              "mean_abs_combined_eligibility": 0.6187687687424841,
+              "history_dominance_fraction": 0.8333333333333334,
+              "terminal_sign_overwritten_fraction": 0.041666666666666664,
+              "observer_only_no_subject_write": true
+            },
+            "learned_edge_means": [
+              0.46099206805229187,
+              -0.5890053597589334
+            ],
+            "all_eight_actions_remain_in_policy_space": true,
+            "objective_material_consequence_fixture_is_not_value_authority": true
+          },
+          "write-cut": {
+            "scheme": "move-resource-social",
+            "actions": [
+              1,
+              2
+            ],
+            "write_cut": true,
+            "pre_forward": {
+              "correct_probability_mean": 0.125,
+              "correct_probability_min": 0.125,
+              "recalled_hidden_rows": 192
+            },
+            "post_forward": {
+              "correct_probability_mean": 0.125,
+              "correct_probability_min": 0.125,
+              "recalled_hidden_rows": 192
+            },
+            "pre_reversed": {
+              "correct_probability_mean": 0.125,
+              "correct_probability_min": 0.125,
+              "recalled_hidden_rows": 192
+            },
+            "post_reversed": {
+              "correct_probability_mean": 0.125,
+              "correct_probability_min": 0.125,
+              "recalled_hidden_rows": 192
+            },
+            "forward_after_reversal": {
+              "correct_probability_mean": 0.125,
+              "correct_probability_min": 0.125,
+              "recalled_hidden_rows": 192
+            },
+            "forward_gain": 0.0,
+            "reversal_gain": 0.0,
+            "phase1": {
+              "end_tick": 364,
+              "correct_fraction": 0.11458333333333333,
+              "updated_targets": 576,
+              "cost_units": 864,
+              "energy_cost": 0.006750000000000004
+            },
+            "phase2": {
+              "end_tick": 828,
+              "correct_fraction": 0.1597222222222222,
+              "updated_targets": 576,
+              "cost_units": 864,
+              "energy_cost": 0.006750000000000004
+            },
+            "eligibility_history_probe": null,
+            "learned_edge_means": [
+              0.0,
+              0.0
+            ],
+            "all_eight_actions_remain_in_policy_space": true,
+            "objective_material_consequence_fixture_is_not_value_authority": true
+          }
+        },
+        "rest-signal": {
+          "intact": {
+            "scheme": "rest-signal",
+            "actions": [
+              0,
+              5
+            ],
+            "write_cut": false,
+            "pre_forward": {
+              "correct_probability_mean": 0.125,
+              "correct_probability_min": 0.125,
+              "recalled_hidden_rows": 192
+            },
+            "post_forward": {
+              "correct_probability_mean": 0.8663917749207452,
+              "correct_probability_min": 0.0017285849536415004,
+              "recalled_hidden_rows": 192
+            },
+            "pre_reversed": {
+              "correct_probability_mean": 0.05622205320279546,
+              "correct_probability_min": 4.296897062690464e-06,
+              "recalled_hidden_rows": 192
+            },
+            "post_reversed": {
+              "correct_probability_mean": 0.12092989484934442,
+              "correct_probability_min": 4.403903637996225e-06,
+              "recalled_hidden_rows": 192
+            },
+            "forward_after_reversal": {
+              "correct_probability_mean": 0.648427506832889,
+              "correct_probability_min": 6.655175868965347e-06,
+              "recalled_hidden_rows": 192
+            },
+            "forward_gain": 0.7413917749207452,
+            "reversal_gain": 0.06470784164654897,
+            "phase1": {
+              "end_tick": 364,
+              "correct_fraction": 0.5972222222222222,
+              "updated_targets": 576,
+              "cost_units": 864,
+              "energy_cost": 0.006750000000000004
+            },
+            "phase2": {
+              "end_tick": 828,
+              "correct_fraction": 0.0763888888888889,
+              "updated_targets": 576,
+              "cost_units": 864,
+              "energy_cost": 0.006750000000000004
+            },
+            "eligibility_history_probe": {
+              "rows": 12,
+              "edge_coordinates": 2,
+              "mean_abs_history_eligibility": 0.33042465036063123,
+              "mean_abs_terminal_increment": 0.21638084567014934,
+              "mean_abs_combined_eligibility": 0.2578413734969824,
+              "history_dominance_fraction": 0.875,
+              "terminal_sign_overwritten_fraction": 0.041666666666666664,
+              "observer_only_no_subject_write": true
+            },
+            "learned_edge_means": [
+              0.7278500624621907,
+              -0.5967851256330808
+            ],
+            "all_eight_actions_remain_in_policy_space": true,
+            "objective_material_consequence_fixture_is_not_value_authority": true
+          },
+          "write-cut": {
+            "scheme": "rest-signal",
+            "actions": [
+              0,
+              5
+            ],
+            "write_cut": true,
+            "pre_forward": {
+              "correct_probability_mean": 0.125,
+              "correct_probability_min": 0.125,
+              "recalled_hidden_rows": 192
+            },
+            "post_forward": {
+              "correct_probability_mean": 0.125,
+              "correct_probability_min": 0.125,
+              "recalled_hidden_rows": 192
+            },
+            "pre_reversed": {
+              "correct_probability_mean": 0.125,
+              "correct_probability_min": 0.125,
+              "recalled_hidden_rows": 192
+            },
+            "post_reversed": {
+              "correct_probability_mean": 0.125,
+              "correct_probability_min": 0.125,
+              "recalled_hidden_rows": 192
+            },
+            "forward_after_reversal": {
+              "correct_probability_mean": 0.125,
+              "correct_probability_min": 0.125,
+              "recalled_hidden_rows": 192
+            },
+            "forward_gain": 0.0,
+            "reversal_gain": 0.0,
+            "phase1": {
+              "end_tick": 364,
+              "correct_fraction": 0.1076388888888889,
+              "updated_targets": 576,
+              "cost_units": 864,
+              "energy_cost": 0.006750000000000004
+            },
+            "phase2": {
+              "end_tick": 828,
+              "correct_fraction": 0.13194444444444445,
+              "updated_targets": 576,
+              "cost_units": 864,
+              "energy_cost": 0.006750000000000004
+            },
+            "eligibility_history_probe": null,
+            "learned_edge_means": [
+              0.0,
+              0.0
+            ],
+            "all_eight_actions_remain_in_policy_space": true,
+            "objective_material_consequence_fixture_is_not_value_authority": true
+          }
+        }
+      },
+      "value_feedback_gate": 8.0,
+      "subject_path_uses_scalar_reward": false,
+      "subject_path_uses_attribution_selector": false,
+      "subject_path_uses_a7_or_causal_resolver": false,
+      "subject_path_uses_candidate_credit_field": false,
+      "subject_path_uses_bespoke_write": false,
+      "g3_selected_positive_value_direction_is_component_input": true
+    },
+    {
+      "schema": "se-subject-vm-value-action-context-generalization-g4-record-v1",
+      "seed": 135340609,
+      "schemes": {
+        "move-resource-social": {
+          "intact": {
+            "scheme": "move-resource-social",
+            "actions": [
+              1,
+              2
+            ],
+            "write_cut": false,
+            "pre_forward": {
+              "correct_probability_mean": 0.125,
+              "correct_probability_min": 0.125,
+              "recalled_hidden_rows": 192
+            },
+            "post_forward": {
+              "correct_probability_mean": 0.7659320749787577,
+              "correct_probability_min": 0.005020259753166687,
+              "recalled_hidden_rows": 192
+            },
+            "pre_reversed": {
+              "correct_probability_mean": 0.09064855004910295,
+              "correct_probability_min": 4.865146657242844e-06,
+              "recalled_hidden_rows": 192
+            },
+            "post_reversed": {
+              "correct_probability_mean": 0.16245045838103703,
+              "correct_probability_min": 2.2955571387896182e-05,
+              "recalled_hidden_rows": 192
+            },
+            "forward_after_reversal": {
+              "correct_probability_mean": 0.5800816176796103,
+              "correct_probability_min": 4.056021676108665e-06,
+              "recalled_hidden_rows": 192
+            },
+            "forward_gain": 0.6409320749787577,
+            "reversal_gain": 0.07180190833193408,
+            "phase1": {
+              "end_tick": 364,
+              "correct_fraction": 0.4861111111111111,
+              "updated_targets": 576,
+              "cost_units": 864,
+              "energy_cost": 0.006750000000000004
+            },
+            "phase2": {
+              "end_tick": 828,
+              "correct_fraction": 0.1284722222222222,
+              "updated_targets": 576,
+              "cost_units": 864,
+              "energy_cost": 0.006750000000000004
+            },
+            "eligibility_history_probe": {
+              "rows": 12,
+              "edge_coordinates": 2,
+              "mean_abs_history_eligibility": 0.6590561318698747,
+              "mean_abs_terminal_increment": 0.49347241898946476,
+              "mean_abs_combined_eligibility": 0.5962832735340271,
+              "history_dominance_fraction": 0.8333333333333334,
+              "terminal_sign_overwritten_fraction": 0.08333333333333333,
+              "observer_only_no_subject_write": true
+            },
+            "learned_edge_means": [
+              0.5730649248386422,
+              -0.3460543031493823
+            ],
+            "all_eight_actions_remain_in_policy_space": true,
+            "objective_material_consequence_fixture_is_not_value_authority": true
+          },
+          "write-cut": {
+            "scheme": "move-resource-social",
+            "actions": [
+              1,
+              2
+            ],
+            "write_cut": true,
+            "pre_forward": {
+              "correct_probability_mean": 0.125,
+              "correct_probability_min": 0.125,
+              "recalled_hidden_rows": 192
+            },
+            "post_forward": {
+              "correct_probability_mean": 0.125,
+              "correct_probability_min": 0.125,
+              "recalled_hidden_rows": 192
+            },
+            "pre_reversed": {
+              "correct_probability_mean": 0.125,
+              "correct_probability_min": 0.125,
+              "recalled_hidden_rows": 192
+            },
+            "post_reversed": {
+              "correct_probability_mean": 0.125,
+              "correct_probability_min": 0.125,
+              "recalled_hidden_rows": 192
+            },
+            "forward_after_reversal": {
+              "correct_probability_mean": 0.125,
+              "correct_probability_min": 0.125,
+              "recalled_hidden_rows": 192
+            },
+            "forward_gain": 0.0,
+            "reversal_gain": 0.0,
+            "phase1": {
+              "end_tick": 364,
+              "correct_fraction": 0.1284722222222222,
+              "updated_targets": 576,
+              "cost_units": 864,
+              "energy_cost": 0.006750000000000004
+            },
+            "phase2": {
+              "end_tick": 828,
+              "correct_fraction": 0.14930555555555555,
+              "updated_targets": 576,
+              "cost_units": 864,
+              "energy_cost": 0.006750000000000004
+            },
+            "eligibility_history_probe": null,
+            "learned_edge_means": [
+              0.0,
+              0.0
+            ],
+            "all_eight_actions_remain_in_policy_space": true,
+            "objective_material_consequence_fixture_is_not_value_authority": true
+          }
+        },
+        "rest-signal": {
+          "intact": {
+            "scheme": "rest-signal",
+            "actions": [
+              0,
+              5
+            ],
+            "write_cut": false,
+            "pre_forward": {
+              "correct_probability_mean": 0.125,
+              "correct_probability_min": 0.125,
+              "recalled_hidden_rows": 192
+            },
+            "post_forward": {
+              "correct_probability_mean": 0.7369341578900085,
+              "correct_probability_min": 9.493082613533354e-05,
+              "recalled_hidden_rows": 192
+            },
+            "pre_reversed": {
+              "correct_probability_mean": 0.10744714050482736,
+              "correct_probability_min": 8.050180633080178e-06,
+              "recalled_hidden_rows": 192
+            },
+            "post_reversed": {
+              "correct_probability_mean": 0.187105734212787,
+              "correct_probability_min": 3.388413270292631e-06,
+              "recalled_hidden_rows": 192
+            },
+            "forward_after_reversal": {
+              "correct_probability_mean": 0.5581243688106357,
+              "correct_probability_min": 2.3913614219882437e-06,
+              "recalled_hidden_rows": 192
+            },
+            "forward_gain": 0.6119341578900085,
+            "reversal_gain": 0.07965859370795965,
+            "phase1": {
+              "end_tick": 364,
+              "correct_fraction": 0.4652777777777778,
+              "updated_targets": 576,
+              "cost_units": 864,
+              "energy_cost": 0.006750000000000004
+            },
+            "phase2": {
+              "end_tick": 828,
+              "correct_fraction": 0.14930555555555555,
+              "updated_targets": 576,
+              "cost_units": 864,
+              "energy_cost": 0.006750000000000004
+            },
+            "eligibility_history_probe": {
+              "rows": 12,
+              "edge_coordinates": 2,
+              "mean_abs_history_eligibility": 0.7261772907628862,
+              "mean_abs_terminal_increment": 0.6620408619649728,
+              "mean_abs_combined_eligibility": 0.83662835097554,
+              "history_dominance_fraction": 0.9166666666666666,
+              "terminal_sign_overwritten_fraction": 0.20833333333333334,
+              "observer_only_no_subject_write": true
+            },
+            "learned_edge_means": [
+              0.37473292276263237,
+              -0.4023892978827159
+            ],
+            "all_eight_actions_remain_in_policy_space": true,
+            "objective_material_consequence_fixture_is_not_value_authority": true
+          },
+          "write-cut": {
+            "scheme": "rest-signal",
+            "actions": [
+              0,
+              5
+            ],
+            "write_cut": true,
+            "pre_forward": {
+              "correct_probability_mean": 0.125,
+              "correct_probability_min": 0.125,
+              "recalled_hidden_rows": 192
+            },
+            "post_forward": {
+              "correct_probability_mean": 0.125,
+              "correct_probability_min": 0.125,
+              "recalled_hidden_rows": 192
+            },
+            "pre_reversed": {
+              "correct_probability_mean": 0.125,
+              "correct_probability_min": 0.125,
+              "recalled_hidden_rows": 192
+            },
+            "post_reversed": {
+              "correct_probability_mean": 0.125,
+              "correct_probability_min": 0.125,
+              "recalled_hidden_rows": 192
+            },
+            "forward_after_reversal": {
+              "correct_probability_mean": 0.125,
+              "correct_probability_min": 0.125,
+              "recalled_hidden_rows": 192
+            },
+            "forward_gain": 0.0,
+            "reversal_gain": 0.0,
+            "phase1": {
+              "end_tick": 364,
+              "correct_fraction": 0.16319444444444445,
+              "updated_targets": 576,
+              "cost_units": 864,
+              "energy_cost": 0.006750000000000004
+            },
+            "phase2": {
+              "end_tick": 828,
+              "correct_fraction": 0.11805555555555555,
+              "updated_targets": 576,
+              "cost_units": 864,
+              "energy_cost": 0.006750000000000004
+            },
+            "eligibility_history_probe": null,
+            "learned_edge_means": [
+              0.0,
+              0.0
+            ],
+            "all_eight_actions_remain_in_policy_space": true,
+            "objective_material_consequence_fixture_is_not_value_authority": true
+          }
+        }
+      },
+      "value_feedback_gate": 8.0,
+      "subject_path_uses_scalar_reward": false,
+      "subject_path_uses_attribution_selector": false,
+      "subject_path_uses_a7_or_causal_resolver": false,
+      "subject_path_uses_candidate_credit_field": false,
+      "subject_path_uses_bespoke_write": false,
+      "g3_selected_positive_value_direction_is_component_input": true
+    },
+    {
+      "schema": "se-subject-vm-value-action-context-generalization-g4-record-v1",
+      "seed": 44616390,
+      "schemes": {
+        "move-resource-social": {
+          "intact": {
+            "scheme": "move-resource-social",
+            "actions": [
+              1,
+              2
+            ],
+            "write_cut": false,
+            "pre_forward": {
+              "correct_probability_mean": 0.125,
+              "correct_probability_min": 0.125,
+              "recalled_hidden_rows": 192
+            },
+            "post_forward": {
+              "correct_probability_mean": 0.8011715037002474,
+              "correct_probability_min": 0.07062669332226479,
+              "recalled_hidden_rows": 192
+            },
+            "pre_reversed": {
+              "correct_probability_mean": 0.01760764888914584,
+              "correct_probability_min": 8.800852098568498e-06,
+              "recalled_hidden_rows": 192
+            },
+            "post_reversed": {
+              "correct_probability_mean": 0.14848230312630673,
+              "correct_probability_min": 1.4130728049576107e-05,
+              "recalled_hidden_rows": 192
+            },
+            "forward_after_reversal": {
+              "correct_probability_mean": 0.665019810582098,
+              "correct_probability_min": 1.8977285721921818e-05,
+              "recalled_hidden_rows": 192
+            },
+            "forward_gain": 0.6761715037002474,
+            "reversal_gain": 0.13087465423716088,
+            "phase1": {
+              "end_tick": 364,
+              "correct_fraction": 0.46875,
+              "updated_targets": 576,
+              "cost_units": 864,
+              "energy_cost": 0.006750000000000004
+            },
+            "phase2": {
+              "end_tick": 828,
+              "correct_fraction": 0.09722222222222222,
+              "updated_targets": 576,
+              "cost_units": 864,
+              "energy_cost": 0.006750000000000004
+            },
+            "eligibility_history_probe": {
+              "rows": 12,
+              "edge_coordinates": 2,
+              "mean_abs_history_eligibility": 0.7751829214691194,
+              "mean_abs_terminal_increment": 0.22585120201802056,
+              "mean_abs_combined_eligibility": 0.5695444919535172,
+              "history_dominance_fraction": 1.0,
+              "terminal_sign_overwritten_fraction": 0.21739130434782608,
+              "observer_only_no_subject_write": true
+            },
+            "learned_edge_means": [
+              0.6786784107486407,
+              -0.6190591578682264
+            ],
+            "all_eight_actions_remain_in_policy_space": true,
+            "objective_material_consequence_fixture_is_not_value_authority": true
+          },
+          "write-cut": {
+            "scheme": "move-resource-social",
+            "actions": [
+              1,
+              2
+            ],
+            "write_cut": true,
+            "pre_forward": {
+              "correct_probability_mean": 0.125,
+              "correct_probability_min": 0.125,
+              "recalled_hidden_rows": 192
+            },
+            "post_forward": {
+              "correct_probability_mean": 0.125,
+              "correct_probability_min": 0.125,
+              "recalled_hidden_rows": 192
+            },
+            "pre_reversed": {
+              "correct_probability_mean": 0.125,
+              "correct_probability_min": 0.125,
+              "recalled_hidden_rows": 192
+            },
+            "post_reversed": {
+              "correct_probability_mean": 0.125,
+              "correct_probability_min": 0.125,
+              "recalled_hidden_rows": 192
+            },
+            "forward_after_reversal": {
+              "correct_probability_mean": 0.125,
+              "correct_probability_min": 0.125,
+              "recalled_hidden_rows": 192
+            },
+            "forward_gain": 0.0,
+            "reversal_gain": 0.0,
+            "phase1": {
+              "end_tick": 364,
+              "correct_fraction": 0.1111111111111111,
+              "updated_targets": 576,
+              "cost_units": 864,
+              "energy_cost": 0.006750000000000004
+            },
+            "phase2": {
+              "end_tick": 828,
+              "correct_fraction": 0.1388888888888889,
+              "updated_targets": 576,
+              "cost_units": 864,
+              "energy_cost": 0.006750000000000004
+            },
+            "eligibility_history_probe": null,
+            "learned_edge_means": [
+              0.0,
+              0.0
+            ],
+            "all_eight_actions_remain_in_policy_space": true,
+            "objective_material_consequence_fixture_is_not_value_authority": true
+          }
+        },
+        "rest-signal": {
+          "intact": {
+            "scheme": "rest-signal",
+            "actions": [
+              0,
+              5
+            ],
+            "write_cut": false,
+            "pre_forward": {
+              "correct_probability_mean": 0.125,
+              "correct_probability_min": 0.125,
+              "recalled_hidden_rows": 192
+            },
+            "post_forward": {
+              "correct_probability_mean": 0.7761609076357168,
+              "correct_probability_min": 0.005020840880939917,
+              "recalled_hidden_rows": 192
+            },
+            "pre_reversed": {
+              "correct_probability_mean": 0.05967082562862989,
+              "correct_probability_min": 7.3396658936788885e-06,
+              "recalled_hidden_rows": 192
+            },
+            "post_reversed": {
+              "correct_probability_mean": 0.13203722781693514,
+              "correct_probability_min": 1.0888083727917247e-05,
+              "recalled_hidden_rows": 192
+            },
+            "forward_after_reversal": {
+              "correct_probability_mean": 0.6962676232140591,
+              "correct_probability_min": 3.2643964794118734e-05,
+              "recalled_hidden_rows": 192
+            },
+            "forward_gain": 0.6511609076357168,
+            "reversal_gain": 0.07236640218830526,
+            "phase1": {
+              "end_tick": 364,
+              "correct_fraction": 0.5416666666666666,
+              "updated_targets": 576,
+              "cost_units": 864,
+              "energy_cost": 0.006750000000000004
+            },
+            "phase2": {
+              "end_tick": 828,
+              "correct_fraction": 0.12152777777777778,
+              "updated_targets": 576,
+              "cost_units": 864,
+              "energy_cost": 0.006750000000000004
+            },
+            "eligibility_history_probe": {
+              "rows": 12,
+              "edge_coordinates": 2,
+              "mean_abs_history_eligibility": 0.699650894700729,
+              "mean_abs_terminal_increment": 0.44212904962478206,
+              "mean_abs_combined_eligibility": 0.8197228387246772,
+              "history_dominance_fraction": 0.9166666666666666,
+              "terminal_sign_overwritten_fraction": 0.25,
+              "observer_only_no_subject_write": true
+            },
+            "learned_edge_means": [
+              0.756583275894324,
+              -0.7126499220418433
+            ],
+            "all_eight_actions_remain_in_policy_space": true,
+            "objective_material_consequence_fixture_is_not_value_authority": true
+          },
+          "write-cut": {
+            "scheme": "rest-signal",
+            "actions": [
+              0,
+              5
+            ],
+            "write_cut": true,
+            "pre_forward": {
+              "correct_probability_mean": 0.125,
+              "correct_probability_min": 0.125,
+              "recalled_hidden_rows": 192
+            },
+            "post_forward": {
+              "correct_probability_mean": 0.125,
+              "correct_probability_min": 0.125,
+              "recalled_hidden_rows": 192
+            },
+            "pre_reversed": {
+              "correct_probability_mean": 0.125,
+              "correct_probability_min": 0.125,
+              "recalled_hidden_rows": 192
+            },
+            "post_reversed": {
+              "correct_probability_mean": 0.125,
+              "correct_probability_min": 0.125,
+              "recalled_hidden_rows": 192
+            },
+            "forward_after_reversal": {
+              "correct_probability_mean": 0.125,
+              "correct_probability_min": 0.125,
+              "recalled_hidden_rows": 192
+            },
+            "forward_gain": 0.0,
+            "reversal_gain": 0.0,
+            "phase1": {
+              "end_tick": 364,
+              "correct_fraction": 0.13541666666666666,
+              "updated_targets": 576,
+              "cost_units": 864,
+              "energy_cost": 0.006750000000000004
+            },
+            "phase2": {
+              "end_tick": 828,
+              "correct_fraction": 0.15625,
+              "updated_targets": 576,
+              "cost_units": 864,
+              "energy_cost": 0.006750000000000004
+            },
+            "eligibility_history_probe": null,
+            "learned_edge_means": [
+              0.0,
+              0.0
+            ],
+            "all_eight_actions_remain_in_policy_space": true,
+            "objective_material_consequence_fixture_is_not_value_authority": true
+          }
+        }
+      },
+      "value_feedback_gate": 8.0,
+      "subject_path_uses_scalar_reward": false,
+      "subject_path_uses_attribution_selector": false,
+      "subject_path_uses_a7_or_causal_resolver": false,
+      "subject_path_uses_candidate_credit_field": false,
+      "subject_path_uses_bespoke_write": false,
+      "g3_selected_positive_value_direction_is_component_input": true
+    },
+    {
+      "schema": "se-subject-vm-value-action-context-generalization-g4-record-v1",
+      "seed": 375396826,
+      "schemes": {
+        "move-resource-social": {
+          "intact": {
+            "scheme": "move-resource-social",
+            "actions": [
+              1,
+              2
+            ],
+            "write_cut": false,
+            "pre_forward": {
+              "correct_probability_mean": 0.125,
+              "correct_probability_min": 0.125,
+              "recalled_hidden_rows": 192
+            },
+            "post_forward": {
+              "correct_probability_mean": 0.8936760773284668,
+              "correct_probability_min": 0.12209219154239712,
+              "recalled_hidden_rows": 192
+            },
+            "pre_reversed": {
+              "correct_probability_mean": 0.0021206392479636966,
+              "correct_probability_min": 6.700721968505448e-06,
+              "recalled_hidden_rows": 192
+            },
+            "post_reversed": {
+              "correct_probability_mean": 0.07063928825419685,
+              "correct_probability_min": 1.7296403991887355e-06,
+              "recalled_hidden_rows": 192
+            },
+            "forward_after_reversal": {
+              "correct_probability_mean": 0.8341776245728368,
+              "correct_probability_min": 0.0002085767891742212,
+              "recalled_hidden_rows": 192
+            },
+            "forward_gain": 0.7686760773284668,
+            "reversal_gain": 0.06851864900623315,
+            "phase1": {
+              "end_tick": 364,
+              "correct_fraction": 0.59375,
+              "updated_targets": 576,
+              "cost_units": 864,
+              "energy_cost": 0.006750000000000004
+            },
+            "phase2": {
+              "end_tick": 828,
+              "correct_fraction": 0.03125,
+              "updated_targets": 576,
+              "cost_units": 864,
+              "energy_cost": 0.006750000000000004
+            },
+            "eligibility_history_probe": {
+              "rows": 12,
+              "edge_coordinates": 2,
+              "mean_abs_history_eligibility": 0.5020982579383902,
+              "mean_abs_terminal_increment": 0.24813930046548194,
+              "mean_abs_combined_eligibility": 0.38524669569657516,
+              "history_dominance_fraction": 0.875,
+              "terminal_sign_overwritten_fraction": 0.125,
+              "observer_only_no_subject_write": true
+            },
+            "learned_edge_means": [
+              1.1485032041867573,
+              -0.924109605451425
+            ],
+            "all_eight_actions_remain_in_policy_space": true,
+            "objective_material_consequence_fixture_is_not_value_authority": true
+          },
+          "write-cut": {
+            "scheme": "move-resource-social",
+            "actions": [
+              1,
+              2
+            ],
+            "write_cut": true,
+            "pre_forward": {
+              "correct_probability_mean": 0.125,
+              "correct_probability_min": 0.125,
+              "recalled_hidden_rows": 192
+            },
+            "post_forward": {
+              "correct_probability_mean": 0.125,
+              "correct_probability_min": 0.125,
+              "recalled_hidden_rows": 192
+            },
+            "pre_reversed": {
+              "correct_probability_mean": 0.125,
+              "correct_probability_min": 0.125,
+              "recalled_hidden_rows": 192
+            },
+            "post_reversed": {
+              "correct_probability_mean": 0.125,
+              "correct_probability_min": 0.125,
+              "recalled_hidden_rows": 192
+            },
+            "forward_after_reversal": {
+              "correct_probability_mean": 0.125,
+              "correct_probability_min": 0.125,
+              "recalled_hidden_rows": 192
+            },
+            "forward_gain": 0.0,
+            "reversal_gain": 0.0,
+            "phase1": {
+              "end_tick": 364,
+              "correct_fraction": 0.09375,
+              "updated_targets": 576,
+              "cost_units": 864,
+              "energy_cost": 0.006750000000000004
+            },
+            "phase2": {
+              "end_tick": 828,
+              "correct_fraction": 0.13541666666666666,
+              "updated_targets": 576,
+              "cost_units": 864,
+              "energy_cost": 0.006750000000000004
+            },
+            "eligibility_history_probe": null,
+            "learned_edge_means": [
+              0.0,
+              0.0
+            ],
+            "all_eight_actions_remain_in_policy_space": true,
+            "objective_material_consequence_fixture_is_not_value_authority": true
+          }
+        },
+        "rest-signal": {
+          "intact": {
+            "scheme": "rest-signal",
+            "actions": [
+              0,
+              5
+            ],
+            "write_cut": false,
+            "pre_forward": {
+              "correct_probability_mean": 0.125,
+              "correct_probability_min": 0.125,
+              "recalled_hidden_rows": 192
+            },
+            "post_forward": {
+              "correct_probability_mean": 0.8403037662020644,
+              "correct_probability_min": 0.05103174591556051,
+              "recalled_hidden_rows": 192
+            },
+            "pre_reversed": {
+              "correct_probability_mean": 0.015255922688027895,
+              "correct_probability_min": 5.332195028810627e-06,
+              "recalled_hidden_rows": 192
+            },
+            "post_reversed": {
+              "correct_probability_mean": 0.10694395412716932,
+              "correct_probability_min": 4.453724447273954e-05,
+              "recalled_hidden_rows": 192
+            },
+            "forward_after_reversal": {
+              "correct_probability_mean": 0.6492163498696837,
+              "correct_probability_min": 0.0005499255977710906,
+              "recalled_hidden_rows": 192
+            },
+            "forward_gain": 0.7153037662020644,
+            "reversal_gain": 0.09168803143914143,
+            "phase1": {
+              "end_tick": 364,
+              "correct_fraction": 0.4722222222222222,
+              "updated_targets": 576,
+              "cost_units": 864,
+              "energy_cost": 0.006750000000000004
+            },
+            "phase2": {
+              "end_tick": 828,
+              "correct_fraction": 0.052083333333333336,
+              "updated_targets": 576,
+              "cost_units": 864,
+              "energy_cost": 0.006750000000000004
+            },
+            "eligibility_history_probe": {
+              "rows": 12,
+              "edge_coordinates": 2,
+              "mean_abs_history_eligibility": 0.545055462639842,
+              "mean_abs_terminal_increment": 0.2646576923095078,
+              "mean_abs_combined_eligibility": 0.5808031756854083,
+              "history_dominance_fraction": 0.9166666666666666,
+              "terminal_sign_overwritten_fraction": 0.16666666666666666,
+              "observer_only_no_subject_write": true
+            },
+            "learned_edge_means": [
+              0.7542586401104927,
+              -0.5951176546514034
+            ],
+            "all_eight_actions_remain_in_policy_space": true,
+            "objective_material_consequence_fixture_is_not_value_authority": true
+          },
+          "write-cut": {
+            "scheme": "rest-signal",
+            "actions": [
+              0,
+              5
+            ],
+            "write_cut": true,
+            "pre_forward": {
+              "correct_probability_mean": 0.125,
+              "correct_probability_min": 0.125,
+              "recalled_hidden_rows": 192
+            },
+            "post_forward": {
+              "correct_probability_mean": 0.125,
+              "correct_probability_min": 0.125,
+              "recalled_hidden_rows": 192
+            },
+            "pre_reversed": {
+              "correct_probability_mean": 0.125,
+              "correct_probability_min": 0.125,
+              "recalled_hidden_rows": 192
+            },
+            "post_reversed": {
+              "correct_probability_mean": 0.125,
+              "correct_probability_min": 0.125,
+              "recalled_hidden_rows": 192
+            },
+            "forward_after_reversal": {
+              "correct_probability_mean": 0.125,
+              "correct_probability_min": 0.125,
+              "recalled_hidden_rows": 192
+            },
+            "forward_gain": 0.0,
+            "reversal_gain": 0.0,
+            "phase1": {
+              "end_tick": 364,
+              "correct_fraction": 0.1111111111111111,
+              "updated_targets": 576,
+              "cost_units": 864,
+              "energy_cost": 0.006750000000000004
+            },
+            "phase2": {
+              "end_tick": 828,
+              "correct_fraction": 0.14583333333333334,
+              "updated_targets": 576,
+              "cost_units": 864,
+              "energy_cost": 0.006750000000000004
+            },
+            "eligibility_history_probe": null,
+            "learned_edge_means": [
+              0.0,
+              0.0
+            ],
+            "all_eight_actions_remain_in_policy_space": true,
+            "objective_material_consequence_fixture_is_not_value_authority": true
+          }
+        }
+      },
+      "value_feedback_gate": 8.0,
+      "subject_path_uses_scalar_reward": false,
+      "subject_path_uses_attribution_selector": false,
+      "subject_path_uses_a7_or_causal_resolver": false,
+      "subject_path_uses_candidate_credit_field": false,
+      "subject_path_uses_bespoke_write": false,
+      "g3_selected_positive_value_direction_is_component_input": true
+    },
+    {
+      "schema": "se-subject-vm-value-action-context-generalization-g4-record-v1",
+      "seed": 1440730150,
+      "schemes": {
+        "move-resource-social": {
+          "intact": {
+            "scheme": "move-resource-social",
+            "actions": [
+              1,
+              2
+            ],
+            "write_cut": false,
+            "pre_forward": {
+              "correct_probability_mean": 0.125,
+              "correct_probability_min": 0.125,
+              "recalled_hidden_rows": 192
+            },
+            "post_forward": {
+              "correct_probability_mean": 0.9010039512319635,
+              "correct_probability_min": 0.4807268384872687,
+              "recalled_hidden_rows": 192
+            },
+            "pre_reversed": {
+              "correct_probability_mean": 0.0001475058457828478,
+              "correct_probability_min": 1.4148813433218085e-06,
+              "recalled_hidden_rows": 192
+            },
+            "post_reversed": {
+              "correct_probability_mean": 0.0028903897029702997,
+              "correct_probability_min": 3.3425543959527336e-06,
+              "recalled_hidden_rows": 192
+            },
+            "forward_after_reversal": {
+              "correct_probability_mean": 0.8268087938399313,
+              "correct_probability_min": 0.31590852392378704,
+              "recalled_hidden_rows": 192
+            },
+            "forward_gain": 0.7760039512319635,
+            "reversal_gain": 0.002742883857187452,
+            "phase1": {
+              "end_tick": 364,
+              "correct_fraction": 0.5277777777777778,
+              "updated_targets": 576,
+              "cost_units": 864,
+              "energy_cost": 0.006750000000000004
+            },
+            "phase2": {
+              "end_tick": 828,
+              "correct_fraction": 0.0,
+              "updated_targets": 576,
+              "cost_units": 864,
+              "energy_cost": 0.006750000000000004
+            },
+            "eligibility_history_probe": {
+              "rows": 12,
+              "edge_coordinates": 2,
+              "mean_abs_history_eligibility": 0.27933461151337724,
+              "mean_abs_terminal_increment": 0.05994199053376784,
+              "mean_abs_combined_eligibility": 0.22742675262437237,
+              "history_dominance_fraction": 1.0,
+              "terminal_sign_overwritten_fraction": 0.08333333333333333,
+              "observer_only_no_subject_write": true
+            },
+            "learned_edge_means": [
+              1.1134683042764664,
+              -1.0520721872647603
+            ],
+            "all_eight_actions_remain_in_policy_space": true,
+            "objective_material_consequence_fixture_is_not_value_authority": true
+          },
+          "write-cut": {
+            "scheme": "move-resource-social",
+            "actions": [
+              1,
+              2
+            ],
+            "write_cut": true,
+            "pre_forward": {
+              "correct_probability_mean": 0.125,
+              "correct_probability_min": 0.125,
+              "recalled_hidden_rows": 192
+            },
+            "post_forward": {
+              "correct_probability_mean": 0.125,
+              "correct_probability_min": 0.125,
+              "recalled_hidden_rows": 192
+            },
+            "pre_reversed": {
+              "correct_probability_mean": 0.125,
+              "correct_probability_min": 0.125,
+              "recalled_hidden_rows": 192
+            },
+            "post_reversed": {
+              "correct_probability_mean": 0.125,
+              "correct_probability_min": 0.125,
+              "recalled_hidden_rows": 192
+            },
+            "forward_after_reversal": {
+              "correct_probability_mean": 0.125,
+              "correct_probability_min": 0.125,
+              "recalled_hidden_rows": 192
+            },
+            "forward_gain": 0.0,
+            "reversal_gain": 0.0,
+            "phase1": {
+              "end_tick": 364,
+              "correct_fraction": 0.10069444444444445,
+              "updated_targets": 576,
+              "cost_units": 864,
+              "energy_cost": 0.006750000000000004
+            },
+            "phase2": {
+              "end_tick": 828,
+              "correct_fraction": 0.16319444444444445,
+              "updated_targets": 576,
+              "cost_units": 864,
+              "energy_cost": 0.006750000000000004
+            },
+            "eligibility_history_probe": null,
+            "learned_edge_means": [
+              0.0,
+              0.0
+            ],
+            "all_eight_actions_remain_in_policy_space": true,
+            "objective_material_consequence_fixture_is_not_value_authority": true
+          }
+        },
+        "rest-signal": {
+          "intact": {
+            "scheme": "rest-signal",
+            "actions": [
+              0,
+              5
+            ],
+            "write_cut": false,
+            "pre_forward": {
+              "correct_probability_mean": 0.125,
+              "correct_probability_min": 0.125,
+              "recalled_hidden_rows": 192
+            },
+            "post_forward": {
+              "correct_probability_mean": 0.8585451960857752,
+              "correct_probability_min": 0.10542029954424109,
+              "recalled_hidden_rows": 192
+            },
+            "pre_reversed": {
+              "correct_probability_mean": 0.0005804761515640271,
+              "correct_probability_min": 6.95678933450613e-06,
+              "recalled_hidden_rows": 192
+            },
+            "post_reversed": {
+              "correct_probability_mean": 0.004591951279021891,
+              "correct_probability_min": 1.7760804391205293e-05,
+              "recalled_hidden_rows": 192
+            },
+            "forward_after_reversal": {
+              "correct_probability_mean": 0.7290811160267247,
+              "correct_probability_min": 0.1467175559464925,
+              "recalled_hidden_rows": 192
+            },
+            "forward_gain": 0.7335451960857752,
+            "reversal_gain": 0.004011475127457864,
+            "phase1": {
+              "end_tick": 364,
+              "correct_fraction": 0.5069444444444444,
+              "updated_targets": 576,
+              "cost_units": 864,
+              "energy_cost": 0.006750000000000004
+            },
+            "phase2": {
+              "end_tick": 828,
+              "correct_fraction": 0.003472222222222222,
+              "updated_targets": 576,
+              "cost_units": 864,
+              "energy_cost": 0.006750000000000004
+            },
+            "eligibility_history_probe": {
+              "rows": 12,
+              "edge_coordinates": 2,
+              "mean_abs_history_eligibility": 0.5996005451840271,
+              "mean_abs_terminal_increment": 0.14865157931126305,
+              "mean_abs_combined_eligibility": 0.5823965503841464,
+              "history_dominance_fraction": 0.9166666666666666,
+              "terminal_sign_overwritten_fraction": 0.043478260869565216,
+              "observer_only_no_subject_write": true
+            },
+            "learned_edge_means": [
+              0.8213083501905203,
+              -1.036426460603252
+            ],
+            "all_eight_actions_remain_in_policy_space": true,
+            "objective_material_consequence_fixture_is_not_value_authority": true
+          },
+          "write-cut": {
+            "scheme": "rest-signal",
+            "actions": [
+              0,
+              5
+            ],
+            "write_cut": true,
+            "pre_forward": {
+              "correct_probability_mean": 0.125,
+              "correct_probability_min": 0.125,
+              "recalled_hidden_rows": 192
+            },
+            "post_forward": {
+              "correct_probability_mean": 0.125,
+              "correct_probability_min": 0.125,
+              "recalled_hidden_rows": 192
+            },
+            "pre_reversed": {
+              "correct_probability_mean": 0.125,
+              "correct_probability_min": 0.125,
+              "recalled_hidden_rows": 192
+            },
+            "post_reversed": {
+              "correct_probability_mean": 0.125,
+              "correct_probability_min": 0.125,
+              "recalled_hidden_rows": 192
+            },
+            "forward_after_reversal": {
+              "correct_probability_mean": 0.125,
+              "correct_probability_min": 0.125,
+              "recalled_hidden_rows": 192
+            },
+            "forward_gain": 0.0,
+            "reversal_gain": 0.0,
+            "phase1": {
+              "end_tick": 364,
+              "correct_fraction": 0.1527777777777778,
+              "updated_targets": 576,
+              "cost_units": 864,
+              "energy_cost": 0.006750000000000004
+            },
+            "phase2": {
+              "end_tick": 828,
+              "correct_fraction": 0.10416666666666667,
+              "updated_targets": 576,
+              "cost_units": 864,
+              "energy_cost": 0.006750000000000004
+            },
+            "eligibility_history_probe": null,
+            "learned_edge_means": [
+              0.0,
+              0.0
+            ],
+            "all_eight_actions_remain_in_policy_space": true,
+            "objective_material_consequence_fixture_is_not_value_authority": true
+          }
+        }
+      },
+      "value_feedback_gate": 8.0,
+      "subject_path_uses_scalar_reward": false,
+      "subject_path_uses_attribution_selector": false,
+      "subject_path_uses_a7_or_causal_resolver": false,
+      "subject_path_uses_candidate_credit_field": false,
+      "subject_path_uses_bespoke_write": false,
+      "g3_selected_positive_value_direction_is_component_input": true
+    },
+    {
+      "schema": "se-subject-vm-value-action-context-generalization-g4-record-v1",
+      "seed": 279780215,
+      "schemes": {
+        "move-resource-social": {
+          "intact": {
+            "scheme": "move-resource-social",
+            "actions": [
+              1,
+              2
+            ],
+            "write_cut": false,
+            "pre_forward": {
+              "correct_probability_mean": 0.125,
+              "correct_probability_min": 0.125,
+              "recalled_hidden_rows": 192
+            },
+            "post_forward": {
+              "correct_probability_mean": 0.5041245503274728,
+              "correct_probability_min": 0.003315018465172476,
+              "recalled_hidden_rows": 192
+            },
+            "pre_reversed": {
+              "correct_probability_mean": 0.2223415312480643,
+              "correct_probability_min": 6.9538985989658935e-06,
+              "recalled_hidden_rows": 192
+            },
+            "post_reversed": {
+              "correct_probability_mean": 0.4169141948654342,
+              "correct_probability_min": 3.90553286164985e-06,
+              "recalled_hidden_rows": 192
+            },
+            "forward_after_reversal": {
+              "correct_probability_mean": 0.43748891395762857,
+              "correct_probability_min": 7.322681962266493e-06,
+              "recalled_hidden_rows": 192
+            },
+            "forward_gain": 0.37912455032747283,
+            "reversal_gain": 0.19457266361736988,
+            "phase1": {
+              "end_tick": 364,
+              "correct_fraction": 0.3125,
+              "updated_targets": 576,
+              "cost_units": 864,
+              "energy_cost": 0.006750000000000004
+            },
+            "phase2": {
+              "end_tick": 828,
+              "correct_fraction": 0.3611111111111111,
+              "updated_targets": 576,
+              "cost_units": 864,
+              "energy_cost": 0.006750000000000004
+            },
+            "eligibility_history_probe": {
+              "rows": 12,
+              "edge_coordinates": 2,
+              "mean_abs_history_eligibility": 0.7139418047524183,
+              "mean_abs_terminal_increment": 0.5040498091336,
+              "mean_abs_combined_eligibility": 0.8432353136849997,
+              "history_dominance_fraction": 0.7916666666666666,
+              "terminal_sign_overwritten_fraction": 0.08333333333333333,
+              "observer_only_no_subject_write": true
+            },
+            "learned_edge_means": [
+              0.12800755724310875,
+              0.09879101564486821
+            ],
+            "all_eight_actions_remain_in_policy_space": true,
+            "objective_material_consequence_fixture_is_not_value_authority": true
+          },
+          "write-cut": {
+            "scheme": "move-resource-social",
+            "actions": [
+              1,
+              2
+            ],
+            "write_cut": true,
+            "pre_forward": {
+              "correct_probability_mean": 0.125,
+              "correct_probability_min": 0.125,
+              "recalled_hidden_rows": 192
+            },
+            "post_forward": {
+              "correct_probability_mean": 0.125,
+              "correct_probability_min": 0.125,
+              "recalled_hidden_rows": 192
+            },
+            "pre_reversed": {
+              "correct_probability_mean": 0.125,
+              "correct_probability_min": 0.125,
+              "recalled_hidden_rows": 192
+            },
+            "post_reversed": {
+              "correct_probability_mean": 0.125,
+              "correct_probability_min": 0.125,
+              "recalled_hidden_rows": 192
+            },
+            "forward_after_reversal": {
+              "correct_probability_mean": 0.125,
+              "correct_probability_min": 0.125,
+              "recalled_hidden_rows": 192
+            },
+            "forward_gain": 0.0,
+            "reversal_gain": 0.0,
+            "phase1": {
+              "end_tick": 364,
+              "correct_fraction": 0.1111111111111111,
+              "updated_targets": 576,
+              "cost_units": 864,
+              "energy_cost": 0.006750000000000004
+            },
+            "phase2": {
+              "end_tick": 828,
+              "correct_fraction": 0.125,
+              "updated_targets": 576,
+              "cost_units": 864,
+              "energy_cost": 0.006750000000000004
+            },
+            "eligibility_history_probe": null,
+            "learned_edge_means": [
+              0.0,
+              0.0
+            ],
+            "all_eight_actions_remain_in_policy_space": true,
+            "objective_material_consequence_fixture_is_not_value_authority": true
+          }
+        },
+        "rest-signal": {
+          "intact": {
+            "scheme": "rest-signal",
+            "actions": [
+              0,
+              5
+            ],
+            "write_cut": false,
+            "pre_forward": {
+              "correct_probability_mean": 0.125,
+              "correct_probability_min": 0.125,
+              "recalled_hidden_rows": 192
+            },
+            "post_forward": {
+              "correct_probability_mean": 0.8389502917239872,
+              "correct_probability_min": 0.3088794746950377,
+              "recalled_hidden_rows": 192
+            },
+            "pre_reversed": {
+              "correct_probability_mean": 0.0010997654909597487,
+              "correct_probability_min": 1.3402275509335775e-05,
+              "recalled_hidden_rows": 192
+            },
+            "post_reversed": {
+              "correct_probability_mean": 0.07641339544551123,
+              "correct_probability_min": 5.935635288174281e-06,
+              "recalled_hidden_rows": 192
+            },
+            "forward_after_reversal": {
+              "correct_probability_mean": 0.6607281182980741,
+              "correct_probability_min": 0.000264481535876376,
+              "recalled_hidden_rows": 192
+            },
+            "forward_gain": 0.7139502917239872,
+            "reversal_gain": 0.07531362995455149,
+            "phase1": {
+              "end_tick": 364,
+              "correct_fraction": 0.4409722222222222,
+              "updated_targets": 576,
+              "cost_units": 864,
+              "energy_cost": 0.006750000000000004
+            },
+            "phase2": {
+              "end_tick": 828,
+              "correct_fraction": 0.034722222222222224,
+              "updated_targets": 576,
+              "cost_units": 864,
+              "energy_cost": 0.006750000000000004
+            },
+            "eligibility_history_probe": {
+              "rows": 12,
+              "edge_coordinates": 2,
+              "mean_abs_history_eligibility": 0.612597243862183,
+              "mean_abs_terminal_increment": 0.5012027506763843,
+              "mean_abs_combined_eligibility": 0.8355945426725763,
+              "history_dominance_fraction": 0.9166666666666666,
+              "terminal_sign_overwritten_fraction": 0.08695652173913043,
+              "observer_only_no_subject_write": true
+            },
+            "learned_edge_means": [
+              0.7405613803615173,
+              -0.7389077991247177
+            ],
+            "all_eight_actions_remain_in_policy_space": true,
+            "objective_material_consequence_fixture_is_not_value_authority": true
+          },
+          "write-cut": {
+            "scheme": "rest-signal",
+            "actions": [
+              0,
+              5
+            ],
+            "write_cut": true,
+            "pre_forward": {
+              "correct_probability_mean": 0.125,
+              "correct_probability_min": 0.125,
+              "recalled_hidden_rows": 192
+            },
+            "post_forward": {
+              "correct_probability_mean": 0.125,
+              "correct_probability_min": 0.125,
+              "recalled_hidden_rows": 192
+            },
+            "pre_reversed": {
+              "correct_probability_mean": 0.125,
+              "correct_probability_min": 0.125,
+              "recalled_hidden_rows": 192
+            },
+            "post_reversed": {
+              "correct_probability_mean": 0.125,
+              "correct_probability_min": 0.125,
+              "recalled_hidden_rows": 192
+            },
+            "forward_after_reversal": {
+              "correct_probability_mean": 0.125,
+              "correct_probability_min": 0.125,
+              "recalled_hidden_rows": 192
+            },
+            "forward_gain": 0.0,
+            "reversal_gain": 0.0,
+            "phase1": {
+              "end_tick": 364,
+              "correct_fraction": 0.12152777777777778,
+              "updated_targets": 576,
+              "cost_units": 864,
+              "energy_cost": 0.006750000000000004
+            },
+            "phase2": {
+              "end_tick": 828,
+              "correct_fraction": 0.1076388888888889,
+              "updated_targets": 576,
+              "cost_units": 864,
+              "energy_cost": 0.006750000000000004
+            },
+            "eligibility_history_probe": null,
+            "learned_edge_means": [
+              0.0,
+              0.0
+            ],
+            "all_eight_actions_remain_in_policy_space": true,
+            "objective_material_consequence_fixture_is_not_value_authority": true
+          }
+        }
+      },
+      "value_feedback_gate": 8.0,
+      "subject_path_uses_scalar_reward": false,
+      "subject_path_uses_attribution_selector": false,
+      "subject_path_uses_a7_or_causal_resolver": false,
+      "subject_path_uses_candidate_credit_field": false,
+      "subject_path_uses_bespoke_write": false,
+      "g3_selected_positive_value_direction_is_component_input": true
+    },
+    {
+      "schema": "se-subject-vm-value-action-context-generalization-g4-record-v1",
+      "seed": 1023628507,
+      "schemes": {
+        "move-resource-social": {
+          "intact": {
+            "scheme": "move-resource-social",
+            "actions": [
+              1,
+              2
+            ],
+            "write_cut": false,
+            "pre_forward": {
+              "correct_probability_mean": 0.125,
+              "correct_probability_min": 0.125,
+              "recalled_hidden_rows": 192
+            },
+            "post_forward": {
+              "correct_probability_mean": 0.738340265382412,
+              "correct_probability_min": 0.00534973261170954,
+              "recalled_hidden_rows": 192
+            },
+            "pre_reversed": {
+              "correct_probability_mean": 0.0643774599775342,
+              "correct_probability_min": 3.3670791246737016e-05,
+              "recalled_hidden_rows": 192
+            },
+            "post_reversed": {
+              "correct_probability_mean": 0.1844974590514832,
+              "correct_probability_min": 6.276665157725969e-05,
+              "recalled_hidden_rows": 192
+            },
+            "forward_after_reversal": {
+              "correct_probability_mean": 0.5378826283595131,
+              "correct_probability_min": 2.5668829504718063e-05,
+              "recalled_hidden_rows": 192
+            },
+            "forward_gain": 0.613340265382412,
+            "reversal_gain": 0.120119999073949,
+            "phase1": {
+              "end_tick": 364,
+              "correct_fraction": 0.4201388888888889,
+              "updated_targets": 576,
+              "cost_units": 864,
+              "energy_cost": 0.006750000000000004
+            },
+            "phase2": {
+              "end_tick": 828,
+              "correct_fraction": 0.13541666666666666,
+              "updated_targets": 576,
+              "cost_units": 864,
+              "energy_cost": 0.006750000000000004
+            },
+            "eligibility_history_probe": {
+              "rows": 12,
+              "edge_coordinates": 2,
+              "mean_abs_history_eligibility": 0.8414717853714441,
+              "mean_abs_terminal_increment": 0.5550588973565027,
+              "mean_abs_combined_eligibility": 0.9590933986110031,
+              "history_dominance_fraction": 0.8333333333333334,
+              "terminal_sign_overwritten_fraction": 0.08695652173913043,
+              "observer_only_no_subject_write": true
+            },
+            "learned_edge_means": [
+              0.4147200584411621,
+              -0.3636581028501193
+            ],
+            "all_eight_actions_remain_in_policy_space": true,
+            "objective_material_consequence_fixture_is_not_value_authority": true
+          },
+          "write-cut": {
+            "scheme": "move-resource-social",
+            "actions": [
+              1,
+              2
+            ],
+            "write_cut": true,
+            "pre_forward": {
+              "correct_probability_mean": 0.125,
+              "correct_probability_min": 0.125,
+              "recalled_hidden_rows": 192
+            },
+            "post_forward": {
+              "correct_probability_mean": 0.125,
+              "correct_probability_min": 0.125,
+              "recalled_hidden_rows": 192
+            },
+            "pre_reversed": {
+              "correct_probability_mean": 0.125,
+              "correct_probability_min": 0.125,
+              "recalled_hidden_rows": 192
+            },
+            "post_reversed": {
+              "correct_probability_mean": 0.125,
+              "correct_probability_min": 0.125,
+              "recalled_hidden_rows": 192
+            },
+            "forward_after_reversal": {
+              "correct_probability_mean": 0.125,
+              "correct_probability_min": 0.125,
+              "recalled_hidden_rows": 192
+            },
+            "forward_gain": 0.0,
+            "reversal_gain": 0.0,
+            "phase1": {
+              "end_tick": 364,
+              "correct_fraction": 0.125,
+              "updated_targets": 576,
+              "cost_units": 864,
+              "energy_cost": 0.006750000000000004
+            },
+            "phase2": {
+              "end_tick": 828,
+              "correct_fraction": 0.13541666666666666,
+              "updated_targets": 576,
+              "cost_units": 864,
+              "energy_cost": 0.006750000000000004
+            },
+            "eligibility_history_probe": null,
+            "learned_edge_means": [
+              0.0,
+              0.0
+            ],
+            "all_eight_actions_remain_in_policy_space": true,
+            "objective_material_consequence_fixture_is_not_value_authority": true
+          }
+        },
+        "rest-signal": {
+          "intact": {
+            "scheme": "rest-signal",
+            "actions": [
+              0,
+              5
+            ],
+            "write_cut": false,
+            "pre_forward": {
+              "correct_probability_mean": 0.125,
+              "correct_probability_min": 0.125,
+              "recalled_hidden_rows": 192
+            },
+            "post_forward": {
+              "correct_probability_mean": 0.8860077454055287,
+              "correct_probability_min": 0.13556892384993863,
+              "recalled_hidden_rows": 192
+            },
+            "pre_reversed": {
+              "correct_probability_mean": 0.0010801021669997026,
+              "correct_probability_min": 1.0291569027710436e-05,
+              "recalled_hidden_rows": 192
+            },
+            "post_reversed": {
+              "correct_probability_mean": 0.02011731617259505,
+              "correct_probability_min": 2.5904083320740418e-05,
+              "recalled_hidden_rows": 192
+            },
+            "forward_after_reversal": {
+              "correct_probability_mean": 0.6955476741530461,
+              "correct_probability_min": 0.041813697482897275,
+              "recalled_hidden_rows": 192
+            },
+            "forward_gain": 0.7610077454055287,
+            "reversal_gain": 0.019037214005595347,
+            "phase1": {
+              "end_tick": 364,
+              "correct_fraction": 0.6215277777777778,
+              "updated_targets": 576,
+              "cost_units": 864,
+              "energy_cost": 0.006750000000000004
+            },
+            "phase2": {
+              "end_tick": 828,
+              "correct_fraction": 0.003472222222222222,
+              "updated_targets": 576,
+              "cost_units": 864,
+              "energy_cost": 0.006750000000000004
+            },
+            "eligibility_history_probe": {
+              "rows": 12,
+              "edge_coordinates": 2,
+              "mean_abs_history_eligibility": 0.5444195301382327,
+              "mean_abs_terminal_increment": 0.21914106736160952,
+              "mean_abs_combined_eligibility": 0.4792003079261728,
+              "history_dominance_fraction": 0.9166666666666666,
+              "terminal_sign_overwritten_fraction": 0.08333333333333333,
+              "observer_only_no_subject_write": true
+            },
+            "learned_edge_means": [
+              0.93812354033192,
+              -0.669322373966376
+            ],
+            "all_eight_actions_remain_in_policy_space": true,
+            "objective_material_consequence_fixture_is_not_value_authority": true
+          },
+          "write-cut": {
+            "scheme": "rest-signal",
+            "actions": [
+              0,
+              5
+            ],
+            "write_cut": true,
+            "pre_forward": {
+              "correct_probability_mean": 0.125,
+              "correct_probability_min": 0.125,
+              "recalled_hidden_rows": 192
+            },
+            "post_forward": {
+              "correct_probability_mean": 0.125,
+              "correct_probability_min": 0.125,
+              "recalled_hidden_rows": 192
+            },
+            "pre_reversed": {
+              "correct_probability_mean": 0.125,
+              "correct_probability_min": 0.125,
+              "recalled_hidden_rows": 192
+            },
+            "post_reversed": {
+              "correct_probability_mean": 0.125,
+              "correct_probability_min": 0.125,
+              "recalled_hidden_rows": 192
+            },
+            "forward_after_reversal": {
+              "correct_probability_mean": 0.125,
+              "correct_probability_min": 0.125,
+              "recalled_hidden_rows": 192
+            },
+            "forward_gain": 0.0,
+            "reversal_gain": 0.0,
+            "phase1": {
+              "end_tick": 364,
+              "correct_fraction": 0.16319444444444445,
+              "updated_targets": 576,
+              "cost_units": 864,
+              "energy_cost": 0.006750000000000004
+            },
+            "phase2": {
+              "end_tick": 828,
+              "correct_fraction": 0.13194444444444445,
+              "updated_targets": 576,
+              "cost_units": 864,
+              "energy_cost": 0.006750000000000004
+            },
+            "eligibility_history_probe": null,
+            "learned_edge_means": [
+              0.0,
+              0.0
+            ],
+            "all_eight_actions_remain_in_policy_space": true,
+            "objective_material_consequence_fixture_is_not_value_authority": true
+          }
+        }
+      },
+      "value_feedback_gate": 8.0,
+      "subject_path_uses_scalar_reward": false,
+      "subject_path_uses_attribution_selector": false,
+      "subject_path_uses_a7_or_causal_resolver": false,
+      "subject_path_uses_candidate_credit_field": false,
+      "subject_path_uses_bespoke_write": false,
+      "g3_selected_positive_value_direction_is_component_input": true
+    },
+    {
+      "schema": "se-subject-vm-value-action-context-generalization-g4-record-v1",
+      "seed": 626360507,
+      "schemes": {
+        "move-resource-social": {
+          "intact": {
+            "scheme": "move-resource-social",
+            "actions": [
+              1,
+              2
+            ],
+            "write_cut": false,
+            "pre_forward": {
+              "correct_probability_mean": 0.125,
+              "correct_probability_min": 0.125,
+              "recalled_hidden_rows": 192
+            },
+            "post_forward": {
+              "correct_probability_mean": 0.8345133631525142,
+              "correct_probability_min": 0.0504988203482428,
+              "recalled_hidden_rows": 192
+            },
+            "pre_reversed": {
+              "correct_probability_mean": 0.015651236690638996,
+              "correct_probability_min": 8.457324220345721e-06,
+              "recalled_hidden_rows": 192
+            },
+            "post_reversed": {
+              "correct_probability_mean": 0.08710269436986258,
+              "correct_probability_min": 1.1038108243125128e-05,
+              "recalled_hidden_rows": 192
+            },
+            "forward_after_reversal": {
+              "correct_probability_mean": 0.6341867494511084,
+              "correct_probability_min": 0.0001290806385632813,
+              "recalled_hidden_rows": 192
+            },
+            "forward_gain": 0.7095133631525142,
+            "reversal_gain": 0.07145145767922359,
+            "phase1": {
+              "end_tick": 364,
+              "correct_fraction": 0.4722222222222222,
+              "updated_targets": 576,
+              "cost_units": 864,
+              "energy_cost": 0.006750000000000004
+            },
+            "phase2": {
+              "end_tick": 828,
+              "correct_fraction": 0.059027777777777776,
+              "updated_targets": 576,
+              "cost_units": 864,
+              "energy_cost": 0.006750000000000004
+            },
+            "eligibility_history_probe": {
+              "rows": 12,
+              "edge_coordinates": 2,
+              "mean_abs_history_eligibility": 0.36104499848443083,
+              "mean_abs_terminal_increment": 0.2656771582684693,
+              "mean_abs_combined_eligibility": 0.4571316028632282,
+              "history_dominance_fraction": 0.875,
+              "terminal_sign_overwritten_fraction": 0.041666666666666664,
+              "observer_only_no_subject_write": true
+            },
+            "learned_edge_means": [
+              0.522869506229957,
+              -0.8028771504759789
+            ],
+            "all_eight_actions_remain_in_policy_space": true,
+            "objective_material_consequence_fixture_is_not_value_authority": true
+          },
+          "write-cut": {
+            "scheme": "move-resource-social",
+            "actions": [
+              1,
+              2
+            ],
+            "write_cut": true,
+            "pre_forward": {
+              "correct_probability_mean": 0.125,
+              "correct_probability_min": 0.125,
+              "recalled_hidden_rows": 192
+            },
+            "post_forward": {
+              "correct_probability_mean": 0.125,
+              "correct_probability_min": 0.125,
+              "recalled_hidden_rows": 192
+            },
+            "pre_reversed": {
+              "correct_probability_mean": 0.125,
+              "correct_probability_min": 0.125,
+              "recalled_hidden_rows": 192
+            },
+            "post_reversed": {
+              "correct_probability_mean": 0.125,
+              "correct_probability_min": 0.125,
+              "recalled_hidden_rows": 192
+            },
+            "forward_after_reversal": {
+              "correct_probability_mean": 0.125,
+              "correct_probability_min": 0.125,
+              "recalled_hidden_rows": 192
+            },
+            "forward_gain": 0.0,
+            "reversal_gain": 0.0,
+            "phase1": {
+              "end_tick": 364,
+              "correct_fraction": 0.10416666666666667,
+              "updated_targets": 576,
+              "cost_units": 864,
+              "energy_cost": 0.006750000000000004
+            },
+            "phase2": {
+              "end_tick": 828,
+              "correct_fraction": 0.12152777777777778,
+              "updated_targets": 576,
+              "cost_units": 864,
+              "energy_cost": 0.006750000000000004
+            },
+            "eligibility_history_probe": null,
+            "learned_edge_means": [
+              0.0,
+              0.0
+            ],
+            "all_eight_actions_remain_in_policy_space": true,
+            "objective_material_consequence_fixture_is_not_value_authority": true
+          }
+        },
+        "rest-signal": {
+          "intact": {
+            "scheme": "rest-signal",
+            "actions": [
+              0,
+              5
+            ],
+            "write_cut": false,
+            "pre_forward": {
+              "correct_probability_mean": 0.125,
+              "correct_probability_min": 0.125,
+              "recalled_hidden_rows": 192
+            },
+            "post_forward": {
+              "correct_probability_mean": 0.8618027057571499,
+              "correct_probability_min": 0.0006400755648448735,
+              "recalled_hidden_rows": 192
+            },
+            "pre_reversed": {
+              "correct_probability_mean": 0.06385772254006523,
+              "correct_probability_min": 3.5846658243044883e-06,
+              "recalled_hidden_rows": 192
+            },
+            "post_reversed": {
+              "correct_probability_mean": 0.08275524908769369,
+              "correct_probability_min": 8.750286248899571e-06,
+              "recalled_hidden_rows": 192
+            },
+            "forward_after_reversal": {
+              "correct_probability_mean": 0.7633905257717398,
+              "correct_probability_min": 3.2340460747536966e-06,
+              "recalled_hidden_rows": 192
+            },
+            "forward_gain": 0.7368027057571499,
+            "reversal_gain": 0.018897526547628454,
+            "phase1": {
+              "end_tick": 364,
+              "correct_fraction": 0.5381944444444444,
+              "updated_targets": 576,
+              "cost_units": 864,
+              "energy_cost": 0.006750000000000004
+            },
+            "phase2": {
+              "end_tick": 828,
+              "correct_fraction": 0.07291666666666667,
+              "updated_targets": 576,
+              "cost_units": 864,
+              "energy_cost": 0.006750000000000004
+            },
+            "eligibility_history_probe": {
+              "rows": 12,
+              "edge_coordinates": 2,
+              "mean_abs_history_eligibility": 0.3160742032550843,
+              "mean_abs_terminal_increment": 0.09549398514930847,
+              "mean_abs_combined_eligibility": 0.263036952339462,
+              "history_dominance_fraction": 0.9583333333333334,
+              "terminal_sign_overwritten_fraction": 0.08333333333333333,
+              "observer_only_no_subject_write": true
+            },
+            "learned_edge_means": [
+              0.764947826663653,
+              -1.0162117630243301
+            ],
+            "all_eight_actions_remain_in_policy_space": true,
+            "objective_material_consequence_fixture_is_not_value_authority": true
+          },
+          "write-cut": {
+            "scheme": "rest-signal",
+            "actions": [
+              0,
+              5
+            ],
+            "write_cut": true,
+            "pre_forward": {
+              "correct_probability_mean": 0.125,
+              "correct_probability_min": 0.125,
+              "recalled_hidden_rows": 192
+            },
+            "post_forward": {
+              "correct_probability_mean": 0.125,
+              "correct_probability_min": 0.125,
+              "recalled_hidden_rows": 192
+            },
+            "pre_reversed": {
+              "correct_probability_mean": 0.125,
+              "correct_probability_min": 0.125,
+              "recalled_hidden_rows": 192
+            },
+            "post_reversed": {
+              "correct_probability_mean": 0.125,
+              "correct_probability_min": 0.125,
+              "recalled_hidden_rows": 192
+            },
+            "forward_after_reversal": {
+              "correct_probability_mean": 0.125,
+              "correct_probability_min": 0.125,
+              "recalled_hidden_rows": 192
+            },
+            "forward_gain": 0.0,
+            "reversal_gain": 0.0,
+            "phase1": {
+              "end_tick": 364,
+              "correct_fraction": 0.1423611111111111,
+              "updated_targets": 576,
+              "cost_units": 864,
+              "energy_cost": 0.006750000000000004
+            },
+            "phase2": {
+              "end_tick": 828,
+              "correct_fraction": 0.1284722222222222,
+              "updated_targets": 576,
+              "cost_units": 864,
+              "energy_cost": 0.006750000000000004
+            },
+            "eligibility_history_probe": null,
+            "learned_edge_means": [
+              0.0,
+              0.0
+            ],
+            "all_eight_actions_remain_in_policy_space": true,
+            "objective_material_consequence_fixture_is_not_value_authority": true
+          }
+        }
+      },
+      "value_feedback_gate": 8.0,
+      "subject_path_uses_scalar_reward": false,
+      "subject_path_uses_attribution_selector": false,
+      "subject_path_uses_a7_or_causal_resolver": false,
+      "subject_path_uses_candidate_credit_field": false,
+      "subject_path_uses_bespoke_write": false,
+      "g3_selected_positive_value_direction_is_component_input": true
+    }
+  ],
+  "execution": {
+    "max_workers": 1,
+    "bounded_source_execution": true,
+    "source_count": 8,
+    "note": "execution metadata excluded from scientific identity"
+  },
+  "study_sha256": "04b20f0e0def353c1ec31e0ab3372fad998c4e31873827f4f28bb6ce8e89260c"
+}
