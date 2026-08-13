@@ -10,7 +10,7 @@
 |---|---|---|---|
 | SG-10 | single-latest/single-coordinate Thought recall 的一般容量是否足够 | 已能支持受控 delayed chain，但未资格 multi-history、branch merge、旧 thought 重调用 | 只有在独立能力失败表明确认 recall capacity 是瓶颈后，才设计 bounded multi-history/multi-head ingress；禁止 oracle 选“正确 thought” |
 | SG-11 | high-confidence policy 下 dynamic reversal 如何内生产生替代 Action exposure，并与 delayed credit geometry 协同 | G6：exposure/confidence `7/8`、history interference `8/8`、downstream clean `8/8`；G7 slow graph-owned gain development HOLD；G8 oracle component test 在 unchanged credit geometry 下 `7/8` source、`16/16` oracle scheme 通过，证明 effective alternative-Action exposure 对既有 learning loop 因果充分，但不证明 autonomous exposure | 先审查现有 stochastic / graph-state / evolutionary substrate 是否可形成通用 endogenous alternative-Action exposure；不得读 phase/correct Action，不得用 oracle/fixed epsilon/fixed高 temperature；不要复活 G7 slow gain，也不要与 temporal-mix 同轮混合 |
-| SG-12 | `mean(expressed graph state)` 作为 global modulation readout 是否限制价值表达 | G0～G4 证明 fixed mean baseline 可形成多种受控/演化价值效应，但不是最优性证据 | 暂不修改；未来只有独立架构问题需要时，与 evolved/local modulation readout 做对照 |
+| SG-12 | global modulation owner 是否把 value interpretation 与一般 graph computation 错误耦合 | **已资格问题**：minimal diagnostic 在 objective fact 精确为 0、初始 policy exact-match 时，仅增加 output-disconnected own-Action reader 即得到 `8/8 routed`、modulation≈`0.1667`、16 edge updates / L1≈`0.1`；control 全为 0 | 设计单一 architecture control：将 modulation readout 限定为 graph-owned objective-fact causal subgraph/明确 value readout，同时保留 fixed-mean compatibility schema；shared semantics 变化必须 bounded FULL |
 | ENV-01 | 环境多元性是否足以支撑更一般主体能力 | 已有 multi-axis object/process/niche/custody substrate，但正式多元资格仍 parked | 先继续主体能力与 opportunity network；不得根据 alive/谱系结果闭环调单资源 |
 | LANG-01 | signal/communication 何时资格为语言或认知 token | transport 与部分 communication substrate 已有，language selection/general language 未资格 | 必须先有跨情境组合、指称、未见组合与因果使用证据；禁止把路标码直接叫词义 |
 | LANG-02 | 不同 seed/区域的对象指称如何比较 | node ID/token 不能直接对齐 | 使用功能/因果/结构/成本层级映射；observer mapping 不反馈给主体 |
@@ -50,7 +50,8 @@ G0～G3 已经分别关闭 post-value delayed learning、heritable value locus�
 4. **downstream realization / parameter bound（当前排除，8/8 clean）**：actual update 与 combined linear signal 符号一致率 `0.993～1.0`，parameter-bound fraction 全为 `0`。G8 强学习进一步支持当前不要在 write/bound 上打补丁。
 5. **下一 exposure substrate 的搜索边界**：优先盘点现有 categorical stochasticity、Subject Graph state/structure、birth mutation/evolution 与 ordinary Action ownership 是否已有可复用的、任务无关的 alternative-Action exposure 来源。只有确认缺 owner 后才新增 substrate。不得把 fixed epsilon、固定升温、phase-aware novelty、correct-Action selector 或 observer score 写回主体。
 6. **temporal basis / modulation geometry**：existing dual basis 继续作为独立 substrate；不得因为 G8 qualified 就把 temporal mix 与下一 exposure candidate 绑在一起。
-7. **Thought recall**：仍无独立证据指认为瓶颈，SG-10 保持 blocked 条件。
+7. **SG-12 modulation ownership（已资格架构问题）**：zero-objective minimal diagnostic 中，两臂 initial logits / sampled Actions exact-match；仅加入 8 个无 output / 无 plasticity Action-feedback reader 后，feedback routed 从 `0/8` 变 `8/8`，modulation abs mean 从 `0` 变 `0.16666667`，learned-edge update 从 `0` 变 16 个 / L1 `0.1`。这证明当前 `any feedback path routes → mean(all expressed state)` 会让 non-value graph state 进入 value modulation。下一步允许 architecture control，但不得与 exposure/temporal credit 一起改。
+8. **Thought recall**：仍无独立证据指认为瓶颈，SG-10 保持 blocked 条件。
 
 ## 4. SG-10：Thought recall 容量问题
 

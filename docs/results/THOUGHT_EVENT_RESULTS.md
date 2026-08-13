@@ -744,3 +744,20 @@ formal assembled study 与冻结 G4 的 post-forward、forward gain、pre-revers
 - assembled study file SHA-256：`1f7165903c7dbda46bc96a4a3ac4838e6836c1414970db77d0c3fd36d765fbe9`；
 - assessment SHA-256：`3d07f39c65effc058416e93d68a52147464fa690e35a835aff1239e1c7206441`；
 - target SHA-256：`a1fdd3c1f26f8bc6d498c8e5e8bcdbd360563e05f17f700c2a01b2d47bdc1fb0`。
+
+
+## SG-12：global mean modulation ownership coupling minimal diagnostic
+
+在 G8 之后的 development triage 中，G9 dense consequential exposure、G10 Action-conditioned transition learning 与 G11 adverse self-inhibition component 都没有形成可晋升 autonomous exposure；其中 G11 的 capacity-matched control 进一步暴露：仅增加不接 Action output 的计算节点也会改变现有 feedback learning。SG-12 因此不再测试新的 exposure mechanism，而是独立验证当前 fixed global modulation baseline 的 ownership。
+
+minimal diagnostic 两臂使用相同 runtime/config capacity、相同 G4 graph Action path、相同 ordinary categorical policy draw 与相同 prior sampled-policy eligibility。objective event 的所有 outcome fact delta **精确为 0**。augmented arm 唯一增加 8 个 own-Action one-hot reader（一 Action 一 node）；这些 node 没有 output port、没有 local plasticity、没有 edge 接入 Action logits。decision tick 尚无 prior feedback，因此两臂 initial logits 与 sampled Actions exact-match。
+
+下一 feedback tick：
+
+- value-feedback-only control：`feedback_routed_rows=0/8`，modulation abs mean=`0.0`，updated edges=`0`，learned-edge delta L1=`0.0`；
+- 8-Action-reader augmented：`feedback_routed_rows=8/8`，modulation abs mean=`0.1666666716337204`，updated edges=`16`，learned-edge delta L1=`0.10000000149011612`；
+- augmented 第一行共有 `12` expressed nodes，state sum=`2.0`：一个 own-Action one-hot reader state=`1`，另一个既有普通 graph carrier state=`1`。一旦 Action reader 使 feedback route 成立，当前 owner 会把**所有 expressed state** 一起取 mean，因此非价值 carrier/computation state 也进入 modulation。
+
+正式诊断状态冻结为 `QUALIFIED-GLOBAL-MEAN-MODULATION-OWNERSHIP-COUPLING`。它不推翻 G0～G8 在 fixed-mean baseline 下已经冻结的能力证据；它资格化的是新的 architecture issue：`feedback routing`、一般 graph computation 与 `value modulation readout` 当前没有 owner 隔离。下一合法动作是单独比较 fixed mean compatibility schema 与 graph-owned objective-fact causal/value readout；不得借此同时改 policy exposure、temporal eligibility、learning rate 或历史 selector。
+
+- result file SHA-256：`fe3598dc8ed7d159eb1fe1ebd66869284d4c2ac9fcd6d2a836df1d77ac22ab36`。

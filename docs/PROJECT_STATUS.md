@@ -4,10 +4,10 @@
 
 ## 当前迭代身份
 
-- 当前科学链已推进到 SG-11G8 oracle exposure causal-isolation component bridge；工程验证链继续包含 `12b18282` bounded-FULL impact guard；`[DOC-GOV]` 文档职责边界保持冻结。SG-11G4 static recoding 资格 / reversal negative、G5 因果边界校正与 G6 mixed diagnosis 均保持冻结；G7 graph-owned slow policy-gain 候选只在 exploration development 中 HOLD，未进入 main shared runtime。
+- 当前科学链已推进到 **SG-12 global modulation ownership diagnostic**；SG-11G4 static Action recoding / reversal negative、G5/G6 diagnosis 与 G8 exposure component 资格继续冻结；工程验证链继续包含 `12b18282` bounded-FULL impact guard；`[DOC-GOV]` 文档职责边界保持冻结。SG-11G8 已证明 effective alternative-Action exposure 对 unchanged downstream loop 因果充分；随后 G9/G10/G11 三条 task-agnostic exposure/component development 路线均按 negative/HOLD 停止，未进入 main shared runtime。SG-12 现已独立资格化 `mean(expressed node_state)` 对非价值 graph state 的 ownership coupling。
 - 统一 Subject Graph 是当前被验证对象：observation / retained node state / Thought recall / ordinary feedback 进入同一 graph，graph 同时产生 Thought/Action，并由现有 policy eligibility + feedback plasticity 形成 lifetime learned deltas。
 - 探针/select 只能 observer-side 或用于“select 已知后的 downstream component”；不得参与 autonomous attribution / value / learning 本身。
-- `mean(expressed graph state)` modulation 暂保留为 fixed baseline；single-latest/single-coordinate Thought recall 仍是当前有界 bootstrap，不等同 multi-head。
+- `mean(expressed graph state)` modulation 仍是当前 runtime fixed baseline，但 **SG-12 已独立证明它会让 non-value Action-feedback/computation state 在 zero objective fact 下触发 lifetime update**；因此它不再是“暂不触碰”的中性 baseline，而是下一 architecture-control 边界。single-latest/single-coordinate Thought recall 仍是当前有界 bootstrap，不等同 multi-head。
 - G0～G6、G8 的完整数值、source count、SHA 和正式资格只在 `docs/results/THOUGHT_EVENT_RESULTS.md` 维护；G7 仅为 development HOLD，不是正式资格；本页只记录当前状态。
 
 ## 类型化任务进度树
@@ -26,7 +26,11 @@ SubjectEvolution
 │           ├── [DONE-DIAGNOSTIC] G5 corrected eligibility geometry：history-dominance single-cause not qualified；existing dual recency separation 7/8
 │           ├── [DONE-QUALIFIED-DIAGNOSTIC] G6 mixed reversal bottleneck：exposure/confidence 7/8；history interference 8/8；downstream clean 8/8
 │           ├── [HOLD-DEVELOPMENT] G7 graph-owned slow policy-gain：4/4 development scheme 未过冻结 reversal gate；shared candidate 未晋升 main
-│           └── [DONE-QUALIFIED-COMPONENT] G8 oracle exposure sufficiency：7/8 source；16/16 oracle scheme 过 reversal gate；不资格 autonomous exposure
+│           ├── [DONE-QUALIFIED-COMPONENT] G8 oracle exposure sufficiency：7/8 source；16/16 oracle scheme 过 reversal gate；不资格 autonomous exposure
+│           ├── [HOLD-DEVELOPMENT] G9 dense consequential exposure：4/4 development 强化 forward 饱和但 reversal 仍失败；不晋升
+│           ├── [HOLD-DEVELOPMENT] G10 previous-Action→current-Action transition learning：两个 disjoint recoding 均无 reversal exposure；不晋升
+│           ├── [HOLD-DEVELOPMENT] G11 adverse self-inhibition component：capacity-matched control 被 global modulation coupling 污染，component 不资格；不晋升
+│           └── [DONE-QUALIFIED-DIAGNOSTIC] SG-12 global modulation ownership：zero objective fact + output-disconnected Action reader 可产生 nonzero modulation 与 lifetime update
 ├── [BRANCH-EXP]
 │   └── [FROZEN/HISTORY] T2～T29 等既有分支实验；完整结论只查 results ledger
 ├── [PARAM-EXP]
@@ -38,7 +42,7 @@ SubjectEvolution
 │   ├── [DONE-SUBSTRATE] SUBJ-OI1 / OM1 / OA1 ordinary interaction/action owners
 │   ├── [DONE] ThoughtEvent T1～T13、communication substrate、feedback ingress/plasticity 基础能力
 │   ├── [BLOCKED] multi-history / multi-head recall 与更一般 temporal memory
-│   └── [NEXT] G8 已证明有效 alternative-Action exposure 对现有 downstream loop 因果充分；下一门寻找 endogenous/general exposure generation，先盘点现有随机/图状态/演化 substrate，不复活 G7 slow gain，也不与 temporal-mix 同轮混合
+│   └── [NEXT] SG-12 先解除 value-modulation owner 与一般 graph computation 的结构耦合；必须保留 G0～G8 mean-baseline 作为 compatibility control，不能把 exposure/temporal-mix 同轮混进 architecture fix
 ├── [ENGINEERING]
 │   ├── [DONE] test tier：FULL=core；research/hardware 分离
 │   ├── [DONE] shared-runtime impact guard：不能用 scoped/integration 代替 FULL
@@ -58,6 +62,14 @@ G8 随后从未污染的 G6 main 重新开始，只做 downstream component orac
 正式结果：**natural-vs-G4 max abs diff=`0.0`；qualified source=`7/8`；oracle scheme gate=`16/16`。** oracle post-reversal probability=`0.824～0.924`，reversal gain=`0.693～0.915`；更关键的是 oracle phase 中、每次 intervention 之前的 ordinary policy terminal correct fraction 已自然回升到 `0.410～0.628`。唯一未通过完整 source qualification 的 seed `279780215` 是其 `MOVE_RESOURCE↔MOVE_SOCIAL` forward source health 原本就低于 G4 门，而该 scheme 的 oracle reversal 本身仍强通过。正式状态为 `QUALIFIED-ORACLE-EXPOSURE-SUFFICIENCY-COMPONENT-BRIDGE-NOT-AUTONOMOUS-EXPOSURE`。
 
 因此当前可以把 **effective alternative-Action exposure** 从 G6 的相关/混合瓶颈进一步定位为：在 unchanged hidden-history interference 下，它对现有 graph-native downstream lifetime-learning loop 是**因果充分的 component 条件**。这仍不证明主体会自主发现/强制正确替代 Action，也不授权 oracle、固定 epsilon、固定高 temperature 或 forced exploration 作为生产机制。下一门应重新审查已有 graph/policy/evolution substrate 能否产生**内生、任务无关、非 oracle 的 alternative-Action exposure**；G7 已排除“仅让同一个慢 lifetime loop 学一个 policy-gain control”作为当前可行候选。hidden-history interference 仍是独立次级问题，不因 G8 而消失。
+
+### SG-12：global modulation ownership 已成为 architecture gate
+
+G9 验证“同 horizon 内把 ordinary Action 都变成 consequential interaction”并不能恢复 reversal，反而把 forward 推到约 `0.995～0.998` 后继续锁死；因此 effective experience density alone 为 development HOLD。G10 又证明现有 own-Action one-hot carrier + ordinary learnable Action-transition edges 不能从饱和 policy 中自行拉起 alternative exposure；两个 disjoint recoding 的 treatment reversal-phase correct fraction 都为 `0`，按 development-negative 规则停止。G11 尝试只用现有 graph primitives 表达 generic adverse-feedback self-inhibition，但 capacity-matched control 在 circuit-output gate 为零时 forward 已崩坏，暴露出更上游的 identifiability 问题。
+
+SG-12 随后做最小 diagnostic：两臂的 config/capacity、初始 categorical logits、sampled Actions、prior sampled-policy eligibility 与 objective event 完全相同，且 objective fact delta 精确为 `0`。control 只有原 value-feedback path，结果 `feedback_routed=0`、`modulation=0`、learned delta=`0`；augmented arm 只增加 8 个 output-disconnected、non-plastic own-Action one-hot reader，初始 policy decision 仍 exact-match，但下一 tick `feedback_routed=8/8`、modulation abs mean=`0.16666667`、updated edges=`16`、learned-edge delta L1=`0.1`。因此正式诊断状态为 `QUALIFIED-GLOBAL-MEAN-MODULATION-OWNERSHIP-COUPLING`。
+
+合法结论不是“Action feedback 不该存在”，而是：当前 `feedback routed by any nonzero feedback path → mean(all expressed node_state)` 把 **feedback routing、一般 graph computation 与 value modulation ownership** 混为同一件事。下一门可以合法研究 architecture control，但必须一次只改变 modulation owner/readout；G0～G8 的 fixed-mean 结果继续作为历史/compatibility baseline，不得用新 readout 反写旧资格。
 
 ### 当前不继续的路线
 

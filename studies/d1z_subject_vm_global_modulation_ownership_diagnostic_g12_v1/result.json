@@ -1,0 +1,253 @@
+{
+  "schema": "se-subject-vm-global-modulation-ownership-diagnostic-g12-v1",
+  "status": "QUALIFIED-GLOBAL-MEAN-MODULATION-OWNERSHIP-COUPLING",
+  "shared_runtime_changed": false,
+  "same_initial_policy_decision": true,
+  "control": {
+    "arm": "value-feedback-only-control",
+    "sampled_actions": [
+      0,
+      0,
+      6,
+      6,
+      6,
+      3,
+      5,
+      3
+    ],
+    "initial_logits": [
+      [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ]
+    ],
+    "objective_fact_delta_is_exact_zero": true,
+    "feedback_routed_rows": 0,
+    "modulation": [
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0
+    ],
+    "modulation_abs_mean": 0.0,
+    "expressed_node_count": 4,
+    "feedback_tick_expressed_state_sum_first_row": 1.0,
+    "feedback_tick_expressed_states_first_row": [
+      1.0,
+      0.0,
+      0.0,
+      0.0
+    ],
+    "updated_edges": 0,
+    "learned_edge_delta_abs_sum": 0.0,
+    "action_reader_nodes_have_no_output_ports": true
+  },
+  "augmented": {
+    "arm": "eight-action-feedback-readers",
+    "sampled_actions": [
+      0,
+      0,
+      6,
+      6,
+      6,
+      3,
+      5,
+      3
+    ],
+    "initial_logits": [
+      [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ]
+    ],
+    "objective_fact_delta_is_exact_zero": true,
+    "feedback_routed_rows": 8,
+    "modulation": [
+      0.1666666716337204,
+      0.1666666716337204,
+      0.1666666716337204,
+      0.1666666716337204,
+      0.1666666716337204,
+      0.1666666716337204,
+      0.1666666716337204,
+      0.1666666716337204
+    ],
+    "modulation_abs_mean": 0.1666666716337204,
+    "expressed_node_count": 12,
+    "feedback_tick_expressed_state_sum_first_row": 2.0,
+    "feedback_tick_expressed_states_first_row": [
+      1.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      1.0,
+      0.0,
+      0.0,
+      0.0
+    ],
+    "updated_edges": 16,
+    "learned_edge_delta_abs_sum": 0.10000000149011612,
+    "action_reader_nodes_have_no_output_ports": true
+  },
+  "diagnostic_claim": "A non-value own-Action feedback reader can route zero-objective feedback and contribute to mean(expressed node_state), producing lifetime parameter updates despite exact-zero objective fact deltas."
+}
