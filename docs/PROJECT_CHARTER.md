@@ -251,16 +251,6 @@ Epoch 名称只规定证据边界，不是运行时身份、策略提示、奖�
 
 ## 12. 文档权威
 
-| 问题 | 权威文档 |
-|---|---|
-| 项目为何存在、允许提出什么结论 | `PROJECT_CHARTER.md` |
-| 跨版本证据与流程规则 | `PROJECT_GOVERNANCE.md` 与 `AGENTS.md` |
-| 当前系统结构 | `ARCHITECTURE.md` |
-| 当前 Subject Graph VM 机制语义 | `PARTITIONED_SUBJECT_GRAPH_VM.md` 与 `protocols/decisions/` |
-| 当前类型化任务树 | `PROJECT_STATUS.md` |
-| 当前未解决科学问题 | `SCIENTIFIC_ISSUES.md` |
-| 已冻结且验证的结果 | `docs/results/` |
-| 版本历史 | `CHANGELOG.md` |
-| 当前迭代记录 | `docs/迭代/` |
+本宪章只拥有项目使命、范围和最高解释限制。**全局文档职责矩阵只在 `docs/PROJECT_GOVERNANCE.md` 维护**，本文件不复制第二份表。
 
-具体实验中，若自然语言与可执行 decision protocol 冲突，以更具体且冻结的协议控制执行；项目层面的允许解释仍受本宪章限制。状态条目或迭代记录不得无声修改本宪章。
+具体实验中，若自然语言与更具体且已冻结的 machine-readable decision protocol 冲突，以该协议控制执行；任何协议、状态条目或迭代记录都不得超出本宪章允许的解释边界。

@@ -1,4 +1,6 @@
-# 全世界 checkpoint 恢复与离线反事实重放（v0.9.0）
+# Historical — 全世界 checkpoint 恢复与离线反事实重放（v0.9.0）
+
+> non-normative 历史快照：只用于追溯当时实现/计划/验证，不是当前架构、状态、流程或下一步 authority。当前权威位置见 `docs/PROJECT_GOVERNANCE.md` 的文档职责矩阵。
 
 ## 阶段边界
 

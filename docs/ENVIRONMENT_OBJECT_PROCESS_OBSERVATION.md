@@ -1,6 +1,6 @@
-# 多元环境对象、过程与观测边界
+# 多元环境对象、过程与观测专项机制合同
 
-版本：ENV-A～F、ENV-E2/ENV-E3A interaction/custody settlement、SUBJ-OI1/OM1/OA1 ordinary subject owners 已实现
+定位：**环境对象、过程、观测与 subject/object 物理 seam 的详细专项机制 owner。** 本文可以定义当前机器合同与 owner 边界，但不维护全项目状态、下一实验或正式资格数字；这些分别属于 `docs/PROJECT_STATUS.md`、`docs/SCIENTIFIC_ISSUES.md` 与 `docs/results/`。
 
 ## 1. 目的
 
@@ -269,11 +269,11 @@ checkpoint paired branch 已能承担部分 ghost/shadow 需求；当前不另�
 
 当前架构要求只是：不要把“一个世界物理域 = 一个固定 subject input channel = 一个固定 graph region”写死成不可替换的本体关系。
 
-## 9. 建设顺序
+## 9. 机制层级与依赖
 
-### ENV-A — Multi-axis Object Substrate — DONE
+### ENV-A — Multi-axis Object Substrate
 
-已实现 `sparse-multi-axis-object-substrate-v1`。当前机器合同刻意保持最小：
+`sparse-multi-axis-object-substrate-v1` 的机器合同刻意保持最小：
 
 - 每个对象使用正 `uint64` `object_id` 作为稳定身份；
 - `position` 为世界坐标，首轮不提供 extent / shape；
@@ -285,11 +285,11 @@ checkpoint paired branch 已能承担部分 ghost/shadow 需求；当前不另�
 - `disabled + empty` 从冻结 config identity 中剥离，旧配置与旧 checkpoint identity 不漂移；
 - run manifest 记录 schema、object count、material dimension、configured state identity，以及当前不存在 action / observation / process consumer。
 
-ENV-A 对象在运行中完全 inert。当前没有 lifecycle、transfer、transform、emit、decay、spatial index 或 Subject observation 路径；因此 ENV-A 只资格化“对象底物已经存在且可重放”，不资格化环境多元性、生态闭包、对象认知或规划能力。
+ENV-A 对象在该层保持 inert；lifecycle、transfer、transform、emit、decay、spatial index 与 Subject observation 必须由后续独立 owner 引入。该机制合同本身不承担环境多元性、生态闭包、对象认知或规划能力的资格解释。
 
-### ENV-B — Generic Process Operators — DONE
+### ENV-B — Generic Process Operators
 
-已实现 opt-in `generic-object-process-operators-v1`，只作用于 ENV-A sparse object store，不读取 Subject、lineage、group、policy、fitness 或实验 outcome。v1 冻结以下 reference semantics：
+opt-in `generic-object-process-operators-v1` 只作用于 ENV-A sparse object store，不读取 Subject、lineage、group、policy、fitness 或实验 outcome。v1 冻结以下 reference semantics：
 
 - `transfer`：显式 process edge 将一个对象 material channel 的量转移到另一个对象 material channel；edge 本身是配置中的世界拓扑，不等价于主体搬运或空间邻接；
 - `transform`：同一对象内一个 material channel 以 1:1 amount unit 转到另一个 channel；
@@ -298,11 +298,11 @@ ENV-A 对象在运行中完全 inert。当前没有 lifecycle、transfer、trans
 
 所有 material-changing process 同步读取同一 pre-step snapshot。若多个 process 对同一 `object_id × source_material_channel` 的总请求超过库存，则统一按同一比例缩放；因此 process JSON 顺序与 process_id 排列不决定抢占结果。global material-coordinate sum 在该 1:1 v1 中守恒到 float32 roundoff，并有累计 roundoff ledger。
 
-ENV-B 仍采用 eager per-tick reference execution，只用于冻结正确语义；不把它当作可扩展性能方案。checkpoint / clone 保存 process counters、last settled tick、material 与 emission state；旧 ENV-A/更早配置保持 `disabled + empty` identity。主体 action、现有 dense fields 与 Subject Graph 仍不读取该 process layer，因此 ENV-B 不资格化生态效用、对象认知或环境多元性。
+ENV-B 仍采用 eager per-tick reference execution，只用于冻结正确语义；不把它当作可扩展性能方案。checkpoint / clone 保存 process counters、last settled tick、material 与 emission state；旧 ENV-A/更早配置保持 `disabled + empty` identity。主体 action、dense fields 与 Subject Graph 不应由 ENV-B 隐式读取该 process layer；生态效用、对象认知和环境多元性属于独立实验解释。
 
-### ENV-C — Sparse / Dirty Execution — DONE
+### ENV-C — Sparse / Dirty Execution
 
-已实现 opt-in `sparse-dirty-scheduler-v1`，并保留 `eager-reference-v1` 作为冻结 ENV-B 语义的 reference executor。当前实现遵循：
+opt-in `sparse-dirty-scheduler-v1` 并保留 `eager-reference-v1` 作为冻结 ENV-B 语义的 reference executor。当前实现遵循：
 
 - material-changing process 按 `source object index × material channel` 建 dependency group；每 tick 只遍历当前 source stock > 0 的 active groups，不扫描 dormant process；
 - dormant source group 只有在 settlement 的 material delta 再次触达该坐标并使其变为正库存时才唤醒；这保持“本 tick 新流入、下 tick 才可作为 source 使用”的 ENV-B pre-step snapshot 语义；
@@ -315,9 +315,9 @@ ENV-B 仍采用 eager per-tick reference execution，只用于冻结正确语义
 
 ENV-C 也没有提前实现 object spatial query；当前 process edge 由显式 object identity 连接，不需要按空间搜索。真正的 sparse-object spatial index 应在 ENV-D local object observation 或后续主体/object interaction 首次需要邻域查询时由该 owner 建立，避免为不存在的 consumer 预付复杂度。
 
-### ENV-D — Observation Boundary — DONE
+### ENV-D — Observation Boundary
 
-已实现 opt-in `partial-object-field-observation-v1`，环境侧边界冻结为：
+opt-in `partial-object-field-observation-v1` 的环境侧边界为：
 
 ```text
 World state
@@ -332,19 +332,19 @@ World state
 
 **ENV-D 刻意停在环境侧 encoding boundary。** `InformationObservation.environment_observation` 携带该 batch，但 legacy policy 与 Subject Graph 均不读取它。Subject Graph ingress 属于主体架构所有权；未来若启用，必须另立 `[EVOLVE-SUBJECT]` ingress 合同，不能由环境把世界物理域硬编码成固定 input port / graph region。
 
-spatial index 是由 authoritative object position 派生的 cache，不进入语义 checkpoint；恢复时重建。ENV-D 默认 disabled/inert 并从历史 config identity 中剥离。当前不资格化 object cognition、object permanence、planning、environmental plurality 或 language。
+spatial index 是由 authoritative object position 派生的 cache，不进入语义 checkpoint；恢复时重建。ENV-D 默认 disabled/inert 并从历史 config identity 中剥离。object cognition、object permanence、planning、environmental plurality 与 language 不由该环境侧 encoding 合同直接声明。
 
-### ENV-E1 — World-only Minimal Material Closure — DONE
+### ENV-E1 — World-only Minimal Material Closure
 
-已实现 opt-in `closed-object-material-cycle-v1`。ENV-E1 **不新增 material operator**，而是复用 ENV-B 已冻结的 `transfer / transform / decay`，要求启用闭包时全部 material-changing object process 在 `object_id × material_channel` 坐标上构成单一强连通有向图；每个 participant coordinate 必须同时存在入流与出流，并具有有限非负库存。代表配置使用 5 个 material coordinates 和 5 条 process edge 构成最小环。
+opt-in `closed-object-material-cycle-v1` ENV-E1 **不新增 material operator**，而是复用 ENV-B 已冻结的 `transfer / transform / decay`，要求启用闭包时全部 material-changing object process 在 `object_id × material_channel` 坐标上构成单一强连通有向图；每个 participant coordinate 必须同时存在入流与出流，并具有有限非负库存。代表配置使用 5 个 material coordinates 和 5 条 process edge 构成最小环。
 
-闭包的守恒对象是 ENV-B 的 **material-coordinate amount**，不是尚未定义单位关系的物理质量或能量。observer-side audit 记录 participant initial/current inventory、既有 float32 material roundoff ledger、closure residual 与 settled throughput；闭包本身不改变 ENV-B settlement、scheduler、对象状态所有权或主体策略。2048-tick world-only 机制运行中闭包持续循环且 participant inventory 仅按既有 roundoff ledger 漂移。
+闭包的守恒对象是 ENV-B 的 **material-coordinate amount**，不是尚未定义单位关系的物理质量或能量。observer-side audit 记录 participant initial/current inventory、既有 float32 material roundoff ledger、closure residual 与 settled throughput；闭包本身不改变 ENV-B settlement、scheduler、对象状态所有权或主体策略。具体验证轨迹只记录在结果/迭代证据中。
 
 ENV-E1 明确 `world_only=true`：不读取 entity、lineage、group、alive、population 或 experiment outcome，不根据主体状态调节 source/sink，也不提供 subject-object action。主体不同生命周期/能力阶段对未来生态循环的参与强度可能成为重要干扰因素，但当前只保留为 **future tip**：等低语义 subject-object interaction 真正引入、且阶段依赖耦合成为观察到或设计上实际相关的问题时再处理，不为此提前开实验分支。
 
-### ENV-E2 — Subject/Object Interaction Runtime Ownership — DONE-STAGED
+### ENV-E2 — Subject/Object Interaction Runtime Ownership
 
-已实现 opt-in `conservative-contact-transfer-deposit-v1`，但当前只建立 runtime ownership seam，不把新交互塞进 legacy `Action` 枚举，也不把 ENV-D carrier 直接映射成 Subject Graph port。
+opt-in `conservative-contact-transfer-deposit-v1` 但当前只建立 runtime ownership seam，不把新交互塞进 legacy `Action` 枚举，也不把 ENV-D carrier 直接映射成 Subject Graph port。
 
 - `contact`：仅验证主体/对象身份与周期空间接触半径，不改变 material；
 - `transfer`：object material → `EntityState.resource_store`；
@@ -357,7 +357,7 @@ ENV-E1 明确 `world_only=true`：不读取 entity、lineage、group、alive、p
 
 ENV-E2 不承诺主体已经“学会拿取/搬运/存放物品”。它只冻结主体进入 object/material circulation 所需的低语义物理 seam。主体不同生命周期/能力阶段的参与强度仍只保留为 future tip；等 endogenous interaction 真正存在并出现阶段依赖扰动时再处理，不预设补偿机制。
 
-### ENV-E3 — Object Custody / Containment / Contested Access — DONE-STAGED
+### ENV-E3 — Object Custody / Containment / Contested Access
 
 ENV-E3 区分 **material carry** 与 **identity-preserving object custody**。ENV-E2 的 `resource_store` 继续表示材料进入主体内部/负载后不保留离散 object identity 的 material carry；ENV-E3 则在 `EnvironmentObjectStore` 上保留稳定 object identity，并记录 `carrier_entity_id + custody_mode` 的客观物理关系。`carrier_entity_id` **不是社会 ownership**，不会进入 ENV-D carrier。
 
@@ -371,9 +371,9 @@ explicit staging 的 attach / expose / contain / release 仍保留为 interventi
 
 ENV-E3A **仍不拥有 intent**：谁提出哪种 transition 必须由主体侧普通 runtime owner 决定；因此 endogenous pickup/drop/contain、action activation、Subject Graph mediation 与生态有效性仍未资格，也不资格化 stealing、ownership cognition、property norm、planning 或 object-use learning。
 
-### SUBJ-OI1 — Inherited Subject/Object Intent Owner — DONE-SUBSTRATE
+### SUBJ-OI1 — Inherited Subject/Object Intent Owner
 
-已实现 opt-in `inherited-linear-local-object-intent-v1`，所有权归 `[EVOLVE-SUBJECT]` 而非环境。它不扩 legacy `Action`，而用独立 append-only 55-gene block 产生 `NONE / CONTACT / TRANSFER / DEPOSIT` 四类低语义 ENV-E2 intent。旧 ENV-E2 在 owner disabled 时继续保持 704-gene width 与冻结 config identity；启用后 owner 位于 `704..759`。
+opt-in `inherited-linear-local-object-intent-v1` 所有权归 `[EVOLVE-SUBJECT]` 而非环境。它不扩 legacy `Action`，而用独立 append-only 55-gene block 产生 `NONE / CONTACT / TRANSFER / DEPOSIT` 四类低语义 ENV-E2 intent。旧 ENV-E2 在 owner disabled 时继续保持 704-gene width 与冻结 config identity；启用后 owner 位于 `704..759`。
 
 输入只包括 ENV-D encoded object carrier、相对位置/距离以及主体自身 energy / `resource_store` occupancy/room。raw object material、stable object ID、reward/utility、lineage/group/population/outcome 与 Subject Graph 都不是输入。object ID 只在 inherited slot scorer 已选定 slot 之后，由 runtime 用于解析 ENV-E2 的实际 object target。
 
@@ -383,39 +383,37 @@ endogenous owner settlement 由 ENV-E2 resolver 正常结算，不自动破坏 s
 
 代表自然 smoke 不通过移动对象、挑 seed 或调基因来制造接触成功；如果该 seed 没有 contact-reachable opportunity，`NONE` 是合法结果。SUBJ-OM1 已接续解决 observation 对**既有 locomotor direction** 的 inherited mediation；action category activation 与 Subject Graph mediation 仍继续分开治理。
 
-### SUBJ-OM1 — Inherited Object-bearing Movement Mediation — DONE-SUBSTRATE
+### SUBJ-OM1 — Inherited Object-bearing Movement Mediation
 
-已实现 opt-in `inherited-linear-object-bearing-direction-v1`，以独立 append-only 16-gene block（`759..775`）消费 ENV-D encoded object carrier、relative bearing/distance 与主体 energy / `resource_store` occupancy。它只在 legacy policy 已经选择 `MOVE_RESOURCE / MOVE_SOCIAL / FLEE` 时工作：inherited slot scorer 选择 visible object slot，另一个 inherited signed projection 产生 `[-1,1]` bearing strength，把既有 movement vector 朝或背离该 bearing 偏转；**不新增 Action，也不重采样 action category**。
+opt-in `inherited-linear-object-bearing-direction-v1` 以独立 append-only 16-gene block（`759..775`）消费 ENV-D encoded object carrier、relative bearing/distance 与主体 energy / `resource_store` occupancy。它只在 legacy policy 已经选择 `MOVE_RESOURCE / MOVE_SOCIAL / FLEE` 时工作：inherited slot scorer 选择 visible object slot，另一个 inherited signed projection 产生 `[-1,1]` bearing strength，把既有 movement vector 朝或背离该 bearing 偏转；**不新增 Action，也不重采样 action category**。
 
 正/负 sign 不携带世界价值语义；stable object ID、raw object material、reward/utility、lineage/group/population/outcome 与 Subject Graph 都不是 mediator 输入。object ID 只保留 observer/runtime provenance。owner disabled 时旧 SUBJ-OI1 的 759-gene width 与冻结 config identity 精确保持；checkpoint/clone 保存 mediator accounting，启用后缺 state hard-fail。
 
-代表自然 `54002×24` smoke 中 768 个 subject rows 有 41 个 visible+locomotor rows，41/41 实际发生 mediation，其中 19 正、22 负，但 SUBJ-OI1 intent 仍为 768/768 `NONE`。这个结果只证明新 substrate 在普通运行中真实被使用，不说明 contact acquisition 失败或成功，也不据此后验移动对象/换 seed。独立强制 inherited-genotype 机制测试保持 action 为 `MOVE_RESOURCE`，单 tick 将对象距离从 `5.0` 降至 `4.773412704467773`，只证明方向介入链可达。
+具体自然 smoke、强制 genotype 机制测试和数值结果只保存在结果/迭代证据中；本合同只要求 action category 不被 mediator 重采样，且 sign 不携带世界价值语义。
 
-### SUBJ-OA1 — Canonical-Action Custody Actuator Owner — DONE-SUBSTRATE
+### SUBJ-OA1 — Canonical-Action Custody Actuator Owner
 
 SUBJ-OA1 不新建 reward/action，也不重采样 canonical Action。配置冻结一个 8-entry `Action -> custody transition` actuator map；普通 runtime 只在对应 canonical Action 的原 resolution success 后，读取 ENV-D 的 `object_mask + relative_distance/effective_radius`，选择最近的 contact-visible slot，再把该 slot 的 observer-only stable object ID 交给 ENV-E3A 结算。stable ID 不参与选择，raw object material/custody identity、Subject Graph、reward/utility、lineage/group/population/fitness/outcome 均不是 owner 输入。
 
-这个 resolution gate 是为了保持“resolved intent 才能产生普通 world mutation”的既有执行合同，但也暴露一个必须保留的科学限制：canonical Action 的旧物理语义可能改变某个 action 是否能进入 custody actuator。因此 action-map permutation 机制测试只证明 recoding seam 可审计，**不能**证明 static-action shortcut 或 legacy-action confound 已排除。下一步必须在独立 world-only feasibility 中显式比较 random/context-sensitive/always-X/action-frequency 与 action-recoded 条件；在此之前不得预注册 chronic feedback selection，也不得声称 object-use learning 或 feedback-dependent policy 已出现。
+该 resolution gate 保持“resolved intent 才能产生 ordinary world mutation”的执行合同。canonical Action 的旧物理语义仍可能影响某个 action 是否能进入 custody actuator，因此 action-map permutation 只属于 recoding seam 的机制审计；static-action shortcut、feedback-dependent policy、object-use learning 与 Subject Graph mediation必须由独立能力实验判断。
 
-当前只资格化 **encoded object observation 可内生改变既有 locomotor direction 的 substrate**。不资格化 observation-conditioned action activation、autonomous contact acquisition、object-use learning、planning、ecological effectiveness、fitness/selection，也不声称 Subject Graph 已介入。下一主体建设点应是 observation-conditioned locomotion/action activation；物理传播域与 Subject Graph port 的映射仍不在本阶段定义。
+### ENV-F — Spatial Niche Composition
 
-### ENV-F — Spatial Niche Composition — DONE
-
-已实现 opt-in `abiotic-process-window-gates-v1`。ENV-F 不新增 material operator，也不改变 ENV-B 的同步 pre-step settlement；它只把现有 object process 与独立配置的 composable abiotic fields 组合成**时空 process opportunity window**。每个 gate 绑定一个 `process_id`、一个客观 field（`terrain / signal_openness / hazard`）、采样位置（source；transfer 还可选 target）与 `[lower_bound, upper_bound]`。同一 process 的多 gate 使用逻辑 AND。
+opt-in `abiotic-process-window-gates-v1` ENV-F 不新增 material operator，也不改变 ENV-B 的同步 pre-step settlement；它只把现有 object process 与独立配置的 composable abiotic fields 组合成**时空 process opportunity window**。每个 gate 绑定一个 `process_id`、一个客观 field（`terrain / signal_openness / hazard`）、采样位置（source；transfer 还可选 target）与 `[lower_bound, upper_bound]`。同一 process 的多 gate 使用逻辑 AND。
 
 Gate 在每个 tick 按当前 composable abiotic field 的 object-cell 值判定 process 是否物理可用。关闭 gate 只让该 process 本 tick 不参与 demand/settlement；它不创建材料、不销毁材料、不修改 process rate，也不读取 entity、alive、population、lineage、group 或 outcome。ENV-E1 的 material closure 因而仍只通过既有 material roundoff ledger 漂移。
 
-代表配置 `mvp_short_spatial_niche_composition_v1.json` 在同一 5-edge 强连通闭包上叠加 terrain/hazard 的时空 gate；128 tick 中不同 edge 出现不同 open/closed 历史，同时 `closure_residual=0`。这证明已有对象×过程可以被独立 abiotic geography 切成不同的时空机会窗口，但**不构成 ecological niche differentiation 或 environmental plurality 的正式资格证据**。
+代表配置可在同一强连通 material closure 上叠加 terrain/hazard 时空 gate；具体轨迹与守恒验证属于结果/迭代证据。该机制合同只说明 gate 如何改变 process opportunity，不承担 ecological niche differentiation 或 environmental plurality 的资格结论。
 
-ENV-F 仍是 world-only。subject-object interaction、Subject Graph ingress 与主体生命周期阶段对闭包的干预都没有加入；后者继续只作为 future tip。正式多元性资格审计仍保持 PARKED，下一步转向低语义 subject-object interaction 的所有权与守恒边界。
+ENV-F 仍是 world-only；subject-object interaction、Subject Graph ingress 与主体生命周期阶段对闭包的干预由各自 owner 管理，不在本层隐式加入。
 
 ### Runtime orchestration ownership
 
-ENV-E1 同轮把 `Simulation` 中已经独立的 coarse run/checkpoint orchestration 移入 `src/se/runtime/run_orchestration.py`：`run()`、周期 compact checkpoint、metrics cadence、termination/final metadata 由 mixin 拥有；权威 per-tick scientific settlement 仍留在 `Simulation.step()`。`sim.py` 从 2499 行降至约 2204 行，`<2500` 架构门不放宽，从结构上留出后续增长余量，而不是继续贴阈值修剪。
+coarse run/checkpoint orchestration 与 authoritative per-tick scientific settlement 保持分离：`run()`、周期 checkpoint、metrics cadence、termination/final metadata 由 orchestration owner 管理，per-tick world settlement 由 `Simulation.step()` 的相应 runtime owner 管理。历史重构行数与提交结果不属于本文。
 
-## 10. 当前非目标
+## 10. 合同非目标
 
-当前阶段不做：
+本文合同不定义：
 
 - 以《环世界》《文明》的物品/收益类别直接建模；
 - 大量 object archetype 枚举；

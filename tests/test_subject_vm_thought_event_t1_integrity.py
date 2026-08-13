@@ -184,19 +184,17 @@ def test_epoch_contract_marks_t1_through_sg03_natural_reencounter_boundary() -> 
     )
 
 
-def test_thought_event_documentation_keeps_language_blocked_and_t14_failure_narrow() -> None:
-    text = Path("docs/THOUGHT_EVENT_LANGUAGE_COGNITION.md").read_text(
-        encoding="utf-8"
-    )
-    assert "T4：延迟信息恢复与 lineage echo 审计" in text
-    assert "T5：图中介 parent-child 变换审计" in text
-    assert "T6：跨 coordinate 历史—当前图组合审计" in text
-    assert "T7：多代重组合审计" in text
-    assert "T8：有界链动力学审计" in text
-    assert "T9：可演化 recall 结构底物" in text
-    assert "T10：source-health 与遗传变异审计" in text
-    assert "T11：共享 source 选择分离审计" in text
-    assert "T12：表型敏感、价值中立的结构成本" in text
-    assert "T13：价值中立的物理成本耦合" in text
-    assert "不能自动升级为完整思维链" in text
+def test_thought_event_documentation_keeps_research_contract_separate_from_results() -> None:
+    text = Path("docs/THOUGHT_EVENT_LANGUAGE_COGNITION.md").read_text(encoding="utf-8")
+    ledger = Path("docs/results/THOUGHT_EVENT_RESULTS.md").read_text(encoding="utf-8")
+    assert "T4：延迟信息恢复" in text
+    assert "T5：图中介 parent-child 变换" in text
+    assert "T6：历史 × 当前信息组合" in text
+    assert "T7：多代重组合" in text
+    assert "T8：有界链动力学" in text
+    assert "T9：可演化 recall 结构" in text
+    assert "T10：source-health / hereditary variation" in text
+    assert "不得把单路径 recurrence 直接叫完整思维链" in text
     assert "communication interface" in text
+    assert "## 11. T10：source-health / hereditary variation" not in text
+    assert "T11" in ledger and "T12" in ledger and "T13" in ledger

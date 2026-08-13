@@ -307,18 +307,17 @@ def test_local_execution_decision_and_epoch_do_not_claim_a_formal_result() -> No
 
 
 def test_governance_requires_canonical_local_long_run_handoff() -> None:
+    workflow = (ROOT / "docs/WORKFLOW_PROFILES.md").read_text(encoding="utf-8")
     agents = (ROOT / "AGENTS.md").read_text(encoding="utf-8")
-    assert "大型 checkpoint 保留在本地" not in agents  # instructions remain generic, not study-specific
+    assert "用户本地长跑" in workflow
+    assert "status → assemble → offline assess → pack-final" in workflow
     assert "大规模长 tick 正式面板可以交由操作员本地运行" in agents
-    assert "canonical status/assemble" in agents
-    status = (ROOT / "docs/PROJECT_STATUS.md").read_text(encoding="utf-8")
-    # The status page must preserve the failed 128-founder boundary while also
-    # reflecting the later 256-founder scale qualification and independent
-    # replication; do not freeze one obsolete sentence as the project advances.
-    assert "128-founder" in status and "support" in status
-    assert "256-founder" in status
-    assert "independent" in status.lower() or "独立复现" in status
-    assert "独立复现" in status
+    # Historical scale/result details live in the frozen result ledger, not current status.
+    support = (ROOT / "docs/results/THOUGHT_CHAIN_SUPPORT_SCALE_256.md").read_text(encoding="utf-8")
+    replication = (ROOT / "docs/results/THOUGHT_CHAIN_INDEPENDENT_REPLICATION_256.md").read_text(encoding="utf-8")
+    assert "128-founder" in support
+    assert "256-founder" in support
+    assert "独立" in replication
 
 
 def test_returned_128_founder_result_is_canonical_and_fails_only_support() -> None:

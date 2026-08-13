@@ -1,6 +1,6 @@
 # ThoughtEvent、思维链与语言认知研究合同
 
-状态：**主体图统一能力实验已重新对齐；F1-v17 选择/适应未资格，SG-11 回到 Subject Graph 自身的思维链—归因—内生反馈学习能力验证**
+定位：**ThoughtEvent、思维链、communication 与语言认知的长期研究合同；当前状态和冻结结果分别由 PROJECT_STATUS / docs/results 拥有。**
 适用边界：统一 Subject Graph 后续 `[EVOLVE-SUBJECT]` 能力、通信/语言实验与观察者侧跨世界分析。
 
 本文档将思维链、较长期记忆、主体间信号与语言研究放在同一设计边界内。当前统一能力实验以 **Subject Graph 本身**为被验证对象：adapter 只做通用转导，observer/select 可以验证下游链但不得把正在被验证的归因答案回流给主体；现有 `feedback → graph → lifetime learned delta → future graph/action` 闭环不再另建学习模块，single-latest/single-coordinate recall 作为当前能力边界，`mean(expressed graph state)` modulation 暂保留为固定 baseline。完整重对齐、既有实验降级和催化内生价值合同见 `docs/迭代/v0.193_主体图统一能力实验重新对齐.md`。本文档不声明语言、对象词、组合语法或跨世界认知同态，也不授权固定 reward、confidence、词典或人工语义标签塑形主体。
@@ -172,79 +172,51 @@ lineage cap、near-duplicate suppression、多 head、temperature、stochastic r
 
 带宽和成本可以形成信息选择压力，但不能提前宣称必然产生抽象。若图读取多个旧 thought 后生成 summary ThoughtEvent，该 summary 必须是 Subject Graph 的正常输出，而不是存储系统强制压缩。
 
-## 4. 分阶段实现与资格
+## 4. 思维链能力资格顺序
+
+这里定义能力阶梯，不保存每轮正式 panel 数字。对应已冻结证据见 `docs/results/`。
 
 ### T1：统一 ThoughtEvent 基础设施
 
-已完成。当前实现包括 schema、identity、parent DAG、bounded arena、lifecycle metadata、checkpoint/clone/branch identity、成本计量和默认关闭。事件核心复用 graph-produced token，但与 action、Objective-Fact 和 modulation 结果分离；当前 runtime emission 的 parent_count 为 0，不接入前向 recall。
+要求：统一 token/event identity、parent DAG、bounded arena、lifecycle、checkpoint/clone、默认关闭与成本计量。只资格基础设施，不资格思维链。
 
-### T2：只读退化审计
+### T2：表示退化/低秩审计
 
-已完成。正式 panel 使用 9 个新 seed、16 个稳定主体和 12 tick 窗口，对比 `port 11 + port 11` 重复坐标负对照与 `port 11 + port 7` rank-two 候选。两臂保持 event identity、action、sampled probability 与 action potentials 一致，只允许第二个 readout coordinate 不同。
+要求：能够识别重复 coordinate、低秩 readout、局部高相似 echo 等表示退化。observer 只读，不反馈给主体。
 
-负对照在所有 seed 中稳定为 centered rank 1，精确重复比例为 95.83%～98.44%。rank-two 候选在所有 seed 中产生 192/192 个精确不同事件并保持 centered rank 2，但连续同主体 token 的 cosine 中位数仍为 0.999049～0.999097。arena 生命周期、expiry 和成本计量符合 T1 合同，runtime parent_count 保持 0。
+### T3：最小前向 recall
 
-该结果证明诊断可以识别 rank-one collapse，也证明候选 readout 避免了完全重复；但它仍是低秩、高局部相似的 fixed-bootstrap 表示。不得据此声明已经形成思维链、分布式认知或语言。
+要求：严格读取 prior retained ThoughtEvent，经普通 graph ingress 进入下一轮；selector 本身是 bounded bootstrap，不得被解释为 attention/归因。
 
-### T3：最小短期前向 recall
+### T4：延迟信息恢复
 
-已完成。当前实现使用一个确定性的最近严格历史事件 selector，不使用 query network、随机检索、temperature 或固定认知角色。recalled coordinate 通过 fixed-bootstrap readout-only node 9 的声明式 ingress 进入普通 node accumulator；commit 后将实际 selected event 记录为 child 的 parent DAG edge。
+验证历史内容能否跨 observation gap 继续影响 graph-produced representation，同时用 no-recall/zero-content/equal-cost control 排除纯执行差异。
 
-正式九 seed panel 使用 `no-recall`、`identity-recall`、`rotate-one-coordinate-control` 与 `zero-content-equal-cost-control`。每 enabled arm/seed 形成 144 条严格滞后一 tick 的 parent link，enabled 三臂搜索、读取、ingress 与 parent-link 成本一致；zero-content 与 no-recall 的 token 完全一致；identity/rotate 只改变 coordinate 30，且可由 parent token 与 ingress gate 精确重建。四臂 action、sampled probability 与 action potentials 不变。
+### T5：图中介 parent-child 变换
 
-该结果只证明最小 recall 机制、真实 parent DAG 和等成本 control 可以运行。identity parent-child cosine 的跨 seed 中位数仍为 0.999081～0.999789，必须解释为低秩 fixed-bootstrap 下的 echo risk，而不是已形成思维链。
+历史内容必须经过普通 node/edge/operator 形成 child，而不是由实验代码直接线性复制 parent token。
 
-### T4：延迟信息恢复与 lineage echo 审计
+### T6：历史 × 当前信息组合
 
-已完成。T4 在不改变 T3 selector、ingress、成本和 action 语义的条件下，使用平衡双 cue probe 验证历史 ThoughtEvent 能在当前 probe 输入归零后保留最近 cue。identity arm 的隐藏 cue 符号恢复率为 1.0；rotate control 为 0.5；no-recall 与 zero-content 不保留 cue。
+验证历史 ThoughtEvent 与独立 current observation 能否在同一 graph 中共同形成新的 child representation。
 
-同时，latest-parent selector 在每个主体内形成单 root、最大深度 9 的完整 lineage 集中，coordinate 30 严格遵循 `current + 0.25 × parent` 的标量递归。相反 cue 到来时旧 echo 仅占 `0.00390625`，未压制新 cue，但也没有观察到跨 coordinate 的图内加工。
+### T7：多代重组合
 
-该结果只资格化内容特异的延迟表示恢复，不资格化生态效用、完整思维链、分布式认知或语义记忆。
+验证 composed child 能否成为后续真实 parent 并再次与新 observation 组合；仍不自动资格 branching/multi-history。
 
-### T5：图中介 parent-child 变换审计
+### T8：有界链动力学
 
-已完成。T5 保持 T3/T4 的 latest-prior selector、统一 arena、真实 parent DAG 与 action 语义不变，把历史 coordinate 31 依次送入 node 8 `tanh`、phase-ordered zero-delay edge 1 和 node 10 `tanh` integrator，再从 coordinate 31 产生 child ThoughtEvent。
+验证多代 recurrent processing 的稳定性、衰减/吸引子和成本边界；不得把单路径 recurrence 直接叫完整思维链。
 
-正式九 seed panel 同时包含直接回灌、graph no-recall、identity、内容坐标置换、routing shuffle 和 zero-content 等成本 control。图路径最大重建残差为 `2.1920419812637704e-08`；在当前 input 为零的 lag 中，最佳固定 scalar parent 系数仍留下 `0.00039002192223752674` 最大残差。routing shuffle 将 recalled effect 改道到 coordinate 30，child coordinate 31 回到 no-recall；zero-content 与 graph no-recall 完全一致。
+### T9：可演化 recall 结构
 
-该结果证明历史内容可以经过普通 node、edge 和 nonlinear operator 后再形成 child，而不再只是 T4 的直接线性残差。但 parent 与 child 仍使用同一个 coordinate 31；每主体仍只有一个 root、一个 latest parent，最大 depth 为 9。T5 不构成完整思维链、分布式认知或抽象资格。
+允许 recall port/gate/routing 成为有界遗传结构，并要求非法路径中和、成本与 checkpoint identity。
 
-### T6：跨 coordinate 历史—当前图组合审计
+### T10：source-health / hereditary variation
 
-已完成。T6 保持统一 arena、latest-prior selector、真实 parent DAG、单 recall ingress 与 action 语义不变，将 parent coordinate 31 和独立 current signal-1 分别经过 node 8 / edge 1 与 node 10 / edge 2，再由 node 11 `tanh` integrator 产生 child coordinate 29。
+验证 recall 结构在普通 birth/death、inheritance/mutation 下可持续、可审计；mutation exposure 不是认知价值或自然选择证据。
 
-正式九 seed panel 覆盖平衡的 history/current/distractor 组合，并比较 no-composition、history-only、current-only zero-history equal-cost、joint identity、rotated-history 与 routing-shuffle 六臂。图路径最大重建残差为 `2.1920419812637704e-08`；移除历史来源的最小 child 变化为 `0.9550930857658386`，移除当前来源为 `0.9601118564605713`；同号分层出现 `0.029615819454193115` 的非加性交互。routing shuffle 将历史贡献转移到 coordinate 28，coordinate 29 回到 current-only。
-
-该结果证明固定图可把一个历史 coordinate 与一个独立当前 observation 组合为不同 child coordinate。但 lineage 仍是单 root、单 latest parent、最大 depth 9；没有 multiple historical-parent composition，也没有证明 composed child 可在下一代继续加工。
-
-### T7：多代重组合审计
-
-已完成。T7 保持统一 arena、latest-prior selector、每 tick 最多一个 recall ingress、真实 parent DAG、retention 与 action 语义不变。固定 probe 先执行 `A + B → C`，再在下一 tick 将真实 recalled C 与新 observation D 组合为 grandchild E。
-
-正式九 seed panel 中，第一代与第二代图路径最大重建残差分别为 `7.2324346511720705e-09` 和 `2.2886927353304998e-08`。grandchild 的直接 parent identity 精确等于上一 tick 的 C event，grandparent identity 精确等于再前一 tick 的 A event。移除 C、D、祖先 A 或祖先 B 均改变全部注册 recomposition event；内容、routing、第一代断链和 zero-content 等成本 controls 均按声明生效。
-
-该结果资格化固定图中的两代重组合，但每一代仍只有一个历史 parent，maximum lineage depth 仅为 2，没有 branching 或 multiple historical-parent composition。它不能自动升级为完整思维链、分布式认知、语义记忆或抽象资格。
-
-### T8：有界链动力学审计
-
-已完成。T8 保持统一 arena、latest-prior selector、每 tick 最多一个 recall ingress、真实 parent DAG、retention 与 action 语义不变，将同一 graph-mediated recurrence 连续运行八代。前四代加入新的交替 observation，后四代关闭新输入。
-
-正式九 seed panel 表明：history gate 0.5 产生快速衰减，gate 1.0 产生缓慢衰减，gate 1.5 在 clip 内趋近非零有界吸引子。八代路径均可精确重建，新 observation 在驱动阶段保持必要性；但 lineage 仍是单 root、单 coordinate、每代单 parent。
-
-T8 因此资格化有界 repeated processing，同时否定“lineage 越深就越接近思维深度”的简单解释。它不资格化开放式思维链、branching、多历史 parent、长期 retention 或语言。
-
-### T9：可演化 recall 结构底物
-
-已完成。recall ingress port、gate 与相关 routing 已成为有界、可遗传、可表达、可中和的 Subject Graph 结构参数。出生 mutation 由稳定 identity 确定性派生，不消耗仿真随机流；clone、checkpoint、disabled-neutrality、非法结构中和和计数成本合同已建立。
-
-正式九 seed smoke 只证明底物可运行，不证明选择已偏好任何 recall 结构，也不构成思维链、语义记忆或认知优势。
-
-### T10：source-health 与遗传变异审计
-
-下一阶段只允许在健康 source 中观察 recall 结构变异能否跨后代持续，并建立 population、descendant、generation-depth、founder-replacement 与 neutral-control 合同。不得把 mutation 频率或后代保留直接解释为认知价值。
-
-第一阶段只记录 reactivation、reference count、age 与后代数量，不立即让它们决定寿命。高调用频率既可能表示复用，也可能表示自激回声，不能自动解释为“有用”。只有在 T7 之后且另有成本、消融和反垄断合同，才可讨论 retention promotion。
+后续是否需要 multi-history、多头、retention promotion 或更复杂 addressing，必须由独立能力边界证据打开，不按 T 编号自动推进。
 
 ## 5. 通信、信号与语言
 
@@ -255,21 +227,11 @@ T8 因此资格化有界 repeated processing，同时否定“lineage 越深就�
 - 将内部图状态投影为可发送 signal；
 - 对 signal 进行时序化和物理传播；
 - 记录来源、强度、延迟、噪声与成本；
-- 将接收到的 SignalEvent 路由回统一 Subject Graph。
+- 将接收到的 SignalEvent 通过中立 adapter 路由回统一 Subject Graph。
 
-它不拥有：
+它不拥有对象概念、方位概念、危险/高价值语义、固定词义或预设语法角色。receiver batch、sender projection、target projection 等 adapter 可以独立实现和演化，但只负责 carrier/transduction/routing；stable sender/receiver/event identity 只用于 transport/审计，不得偷偷成为 action/value owner。
 
-- 对象概念；
-- 方位概念；
-- 危险或高价值语义；
-- 固定词义；
-- 预设语法角色。
-
-COMM-C1/C2 已实现 receiver 侧最小 seam：direct physical message 先形成 `ReceivedSignalEventBatch`，保留独立 event key、sender/receiver stable ID、emit/scheduled-receive/observation tick、carrier coordinates 与 transport/reception confidence；随后才由 legacy adapter执行历史三通道 classification，并继续送入现有 `signal-0..2`。该 seam 不增加新的 Subject VM port，也不把 event metadata 作为 action owner。未来 ST-0/structured sensory ingress 若启用，应复用同一 neutral batch作为另一 adapter，而不是重写物理 transport。
-
-COMM-C3 已在统一 Subject Graph 节点上增加 `node_signal_port/node_signal_gate` role-neutral sender readout。ThoughtEvent 仍先经普通 recall ingress 形成 node state，再投影为三个无语义 direct carrier；projection structure可继承并接受有界 mutation，成本只按 active path 数结算。公共环境 signal field仍保持历史三通道语义，C3 不增加语言区或专用认知网络。
-
-COMM-C4 v1 的 generic cross-subject shuffle 在二值 cue 面板中仍保留过多 own-cue information，因此正式拒绝；没有降低门或调整 carrier/receiver threshold。C4b 使用独立 seed 与 study-only balanced opposite-content intervention，在保持全局 content multiset 和 sender projection/transport 成本的同时逐 pair 破坏 own-cue mapping，并资格化完整 `ThoughtEvent → physical SignalEvent → receiver Subject Graph → real action` 因果链。该固定协议仍只是科学仪器，不是演化语言。下一步 C5 只能检验非对称可观测生态中的 communication off/on effect；语言资格仍需5.3的跨情境、未见组合与认知复用合同。
+当前已实现机制的字段和 owner 只在 `ARCHITECTURE.md` / `PARTITIONED_SUBJECT_GRAPH_VM.md` 描述；历史 COMM-Cx 资格只在 `docs/results/`。未来 ST-0/structured sensory ingress 若启用，只能作为同一 neutral receiver event 的另一种通用 transduction adapter，而不是重写 transport 或预装语义。本研究合同只规定 evolved communication、language qualification 的门。
 
 区域只是塑形和接口偏置，不是独立语言认知网络。语言单位可以成为分布式认知状态的公共可传输把手，但不等于完整认知状态。
 
@@ -458,139 +420,54 @@ ThoughtEvent / node state
 - 把成本瓶颈导致压缩当作已证实抽象；
 - 把跨 seed observer mapping 反馈回主体或用于选择性演化。
 
-## 11. T10：source-health 与遗传变异审计
+## 11. 统一 Subject Graph 能力实验合同
 
-T10 使用 16 条稳定 lineage，连续完成 4 次全量 birth/death 代际替换，并比较结构演化关闭、开启但零 mutation 与 bounded hereditary variation。正式九 seed 结果表明：
+当前实验不再把“思维链、归因、feedback network、select”当成四套互相串接的主体模块。被验证对象是**同一个 Subject Graph**：
 
-- disabled/zero-mutation 在每一代保持精确继承；
-- bounded arm 最终保留 13～16 种结构；
-- 变异父代在未再次 mutation 时的精确保留率为 36.36%～65.38%；
-- 最终有效 recall path fraction 为 93.75%～100%；
-- clone/checkpoint、gate bounds、中和和成本合同保持有效；
-- 人口规模由审计 harness 固定，selection 与 fitness 解释均未启用。
+```text
+current observation / body state
++ retained node state
++ bounded ThoughtEvent recall
++ ordinary feedback ingress
++ graph edges
+→ same Subject Graph activation
+→ Thought token + Action potentials
+→ ordinary categorical Action
+→ ordinary world consequence
+→ later feedback
+→ existing eligibility / plasticity
+→ future graph computation
+```
 
-因此 T10 只资格化多代遗传变异的 source health 与可诊断性，不证明自然选择偏好任何 recall 结构。
+ThoughtEvent 是 graph-produced temporal event/可审计记录；observer 可以追 Action→world→Thought ancestry，但不得把 causal answer 作为 subject-side selector。
 
-## 12. 下一实现边界
+### 11.1 探针与 component test
 
-下一项为 T11 shared-source neutral drift versus downstream selection audit。T10 已满足：
+- A7/causal provenance/oracle selector 可以验证“正确 locus 已知以后”的 write→policy→world；
+- 如果实验声称 autonomous attribution，则上述探针只能事后比较；
+- candidate/current-field 等历史原型可以作为诊断或 component fixture，不能成为“Subject Graph 已自主归因”的证据；
+- 实验允许 study-only fixture 给定 value sign 来验证后半 learning loop，但必须明确不资格化 evolved value。
 
-1. recall ingress port、gate 与 routing 成为有界结构参数，而不是实验 runner 每 tick 外部指定；
-2. 参数可遗传、clone、checkpoint，并能在非法引用时确定性中和；
-3. 默认关闭保持 v0.171 以前配置、checkpoint、branch identity、action 与随机流不变；
-4. 搜索、读取、ingress 和结构维护具有明确成本；
-5. mutation 只改变通用结构，不预设记忆角色或语言语义；
-6. 首轮只验证机制与中立性，不宣称演化已选择思维链；
-7. 不增加 multi-head、随机检索、reference-count retention、多历史 parent selector、语言或世界频道。
+完整长期治理见 `PROJECT_GOVERNANCE.md`。
 
-T10 已确认这种变异可在受控健康 source 与四代真实 birth/death lifecycle 中持续，同时保持 neutral control 和可诊断性。T11 必须在共享 source/checkpoint 下分离中性漂移、结构成本与任何下游选择差异；在此之前仍不得作适应性或认知优势结论。
+### 11.2 当前 recall 边界
 
-## 12. T11：共享 source 选择分离审计
+当前 forward recall 仍是 bounded single-history bootstrap，不是 multi-head。是否需要 multi-history/read heads 必须由独立能力失败定位，而不是因为架构审美提前实现。未来若增加多历史读取，应允许多个历史项按主体自身 addressing/weight 聚合；实验不得选择“正确 thought”。
 
-T11 在完全共享 source/checkpoint、分支后关闭 mutation 和匹配 birth/death 预算下，分离 neutral drift、downstream-expression 与 score-permutation control。九个 source 均出现 downstream-expression 条件响应，但该 observer-side readout 只是一种预注册表型，不具有 reward、value、fitness 或认知正确性语义。
+### 11.3 当前价值/学习边界
 
-当前 count-only maintenance cost 只计算 active path 与 routed edge。八个 source 的有效单路径表型都为 12；一个 source 仅因 inactive path 出现 0/12。故成本轴没有有效结构表型的跨 source 分辨率。T12 必须先建立对 port、gate、bandwidth、search/read、routing 和 neutralization 状态敏感的成本合同。
+催化实验的职责是让客观资源、生存、繁殖和 interaction consequence 对可遗传 Subject Graph 结构形成选择梯度，使“如何解释 feedback”能够被演化筛选；不是由实验代码提供 designer reward。
 
-## 13. T12：表型敏感、价值中立的结构成本
+G0～G4 的冻结结果不在本文复制，统一见 `docs/results/THOUGHT_EVENT_RESULTS.md`。当前下一科学边界见 `PROJECT_STATUS.md` 与 `SCIENTIFIC_ISSUES.md`。
 
-T12 将粗粒度 active/inactive 计数扩展为 active path、单 coordinate ingress、gate magnitude、routing gate、bandwidth、cross-region 和 neutralization 的可分项成本。相同宽度 port identity 不被赋予不同价格；identity 与 zero-content 也保持等结构成本。
+## 12. 文档边界
 
-这些成本尚未扣除实体 energy，不具有 reward、fitness、正确性或认知价值语义。T13 只能研究声明式物理扣除和消融，不能把 T11 observer score 直接转成收益，也不能提前授权语言、multi-head 或 retention。
+本文只维护 ThoughtEvent、思维链、语言认知的**研究合同、未来设计和禁止越级解释**。以下内容明确不属于本文：
 
-## 14. T13：价值中立的物理成本耦合
+- Txx/SGxx 正式 source 数、数值、SHA、assessment：`docs/results/`；
+- 当前下一任务：`PROJECT_STATUS.md`；
+- 当前 unresolved issue：`SCIENTIFIC_ISSUES.md`；
+- 已实现 VM 字段/phase owner：`PARTITIONED_SUBJECT_GRAPH_VM.md`；
+- workflow/test/replay 命令：`WORKFLOW_PROFILES.md`、`TESTING.md`。
 
-T13 将 T12 count units 经普通实体能量结算路径扣除。结构与操作分项精确相加，identity/zero-content 在结构相同时等成本，study-only no-recall control 使用相同物理扣除但没有 recalled content。Objective-Fact、value、observer score 和语言语义均不参与成本。
-
-八 tick 内没有立即人口崩落，但没有 birth/death，故不能宣称健康周转、自然选择、适应度或认知价值。T14 必须在共享 checkpoint 下检验真实多代周转，语言、multi-head 和 retention 继续阻塞。
-
-## T15：真实周转物理成本尺度面板
-
-T15 在相同三个 shared source、480 tick 和 T14 健康门槛下比较 `0～0.0005` 预注册尺度。最低正尺度 `0.00003125` 仅 2/3 source 合格，因此不能升级为周转安全尺度。该失败不否定物理成本机制，只说明当前面板仍过高；下一步只能建立新的、更低预注册面板。
-
-## T16：更低物理成本尺度资格
-
-T16 在 13701～13703 的冻结 shared source 上预注册连续二分尺度。`0.000001953125`、`0.00000390625`、`0.0000078125`、`0.000015625` 均通过 3/3 source 健康门槛，`0.00003125` 仍仅通过 2/3。等成本 zero-content/no-recall controls 全部精确成立。
-
-该结果只资格化当前 source 上的成本尺度边界，不等于自然选择、生态适应度、认知价值或通用安全性。下一步必须在新独立 source 上复现。
-
-### T17：独立 source 成本边界复现
-
-新 source 13801～13803 中，`0.000015625` 与 `0.00003125` 均只通过 2/3 source。Accounting baseline 为 3/3，等成本 controls 精确成立，因此复现失败属于物理尺度跨 source 稳健性不足，不是 recalled content 差异。该结果继续阻塞自然选择、lineage-frequency、认知价值与语言机制。
-
-### T18：独立 source 更低成本尺度资格
-
-T18 在 13801～13803 上测试 `0.0000009765625～0.000015625`。`0.0000078125` 及以下均为 3/3 source 合格，`0.000015625` 仍为 2/3；identity、zero-content 和 no-recall 等成本 controls 精确成立。该结果只恢复物理成本尺度的跨面板资格，不证明自然选择、适应度、认知价值或语言。T19 只能审计共享 source 下的 lineage-frequency 响应。
-
-### T19：共享 source 成本介导谱系频率审计
-
-T19 在 `0.0000078125` 安全尺度下使用四类 phenotype 平衡 founder 和五臂 shared-checkpoint control。期末 3/3 source 均出现低成本方向；zero-content/no-recall 和 equal-total controls 证明该方向不依赖 recalled content，也不能只由总体扣除解释。
-
-但预注册资格还要求每个 source 至少两个检查点重复相对 equal-total control 的 mean-cost 下降与 low-cost frequency 上升。source 13801 仅在期末满足，因此 T19 不获稳定谱系频率资格。T20 只能在相同尺度、source、horizon 和健康门下增加预注册时间分辨率，审计 onset、sign reversal 和连续稳定窗口；不得把期末单点称为自然选择或认知优势。
-
-### T20：成本介导谱系频率时序稳定性审计
-
-T20 保持 T19 的 source、尺度、五臂控制和 480 tick，只增加每 40 tick 一次的只读观察。期末 3/3 source 均表现为平均结构成本下降、低成本 phenotype 频率上升和负成本斜率，但只有 source 13802 满足期末连续四点、覆盖 120 tick 的稳定窗口。
-
-source 13801 在中期反复失去 low-frequency 方向，期末连续三点；source 13803 在早期连续四点后发生反转，期末只恢复一个点。因此 T20 不获跨 source 时序稳定资格。下一项只能分解出生、死亡、存续和 lineage expansion/extinction，不能把期末方向或单个 source 的窗口称为自然选择、认知优势或语言前兆。
-
-## T21 冻结：phenotype-specific 人口流分解
-
-T21 没有修改通用 Subject VM runtime。它保持 T20 的 source、安全尺度、五臂 shared-checkpoint controls、480 tick、mutation-off 和密集观察点，直接从 committed BirthAllocationPlan 与 DeathEventPlan 记录每个 phenotype 的出生、死亡、founder/descendant survival 与 lineage expansion/extinction。
-
-所有 arm/phenotype/observation 的 `initial + births - deaths = alive` 恒等式精确成立；三个 source 的每次完整方向切换均伴随实测人口流差异。但 source 13801 的期末 equal-total 差异主要来自 low-cost birth advantage，13802/13803 主要来自 low-cost survival advantage；相对 accounting 的高成本 birth suppression/mortality 也不统一。
-
-因此 T21 只资格化可观测的人口流分解，不资格化单一普适选择机制。T22 只能在新的独立 source 上复现这些模式；不得引入 reward、value、multi-head、retention 或语言。
-
-## T22 冻结：独立 source 人口机制类别部分复现
-
-T22 没有修改通用 Subject VM runtime。它在新 source `13901～13903` 上复用 T21 的安全尺度、五臂 shared-checkpoint controls、480 tick、mutation-off 和 committed lifecycle 人口流记录。
-
-正式结果只复现 birth-driven 类别：相对 equal-total 的期末主导项在三个新 source 中均为 high-cost birth suppression；T21 的 low-survival / high-mortality survival-driven 类别没有在新 panel 成为主导项。部分 source 仍复现 low-cost lineage expansion 或 high-cost lineage extinction，但不足以资格化完整机制异质性。
-
-因此 T22 冻结为部分复现失败。T23 只能记录精确 entity-ticks、lineage-ticks、reproduction opportunities，并比较 raw count 与 exposure-normalized birth/death hazard；不得改变 safe scale、source、horizon、控制或类别定义，也不得引入 reward、value、multi-head、retention 或语言。
-
-## T25：精确注册状态与 overlap 前置条件
-
-T25 不增加 ThoughtEvent、recall path、action-logit route 或语言机制。Study-only observer 注册决定 action probability 的完整 policy-time 状态，并验证 physical、zero-content、no-recall 的注册状态 digest 一致。Physical 与 equal-total 只允许在实际共有的精确 lineage-state 上共同随机数重放。
-
-正式六 source 结果中，12 个 source×phenotype 组的 exact policy-state 与 exact lineage-state overlap 均为零。该结果说明物理成本改变后的轨迹立即进入不同的精确状态支持；它不说明哪一个 exclusive state 具有认知意义，也不允许用粗分箱、nearest-neighbor 或浮点量化替代精确支持。T26 只允许对实际 exclusive-support state 做预注册 policy-time intervention。语言、对象指称、跨 seed 编码同态、world channel 和 signal 反向干预继续阻塞。
-
-## 8. 长 tick 思维链有效性实验的前置门
-
-### 8.1 思维链专属科学资格顺序
-
-长程思维链有效性实验必须依次通过 `P1 content→policy`、`P2 multi-step delayed chain→action`、`P3 temporal-contingency environment` 与 `P4 ecological integration/source-health`。任一门缺失时不得用增加 tick、seed 或环境难度替代前置实现。`Communication interface / SignalEvent mapping` 是与内部思维链主效应正交的后续因子，不得以通信结果替代 P1～P4 的内部链资格。
-
-这是 ThoughtEvent/思维链专属科学协议，而不是仓库所有任务都必须加载的通用代理规则。迁移到本文件只改变治理归属，不改变既有 P1～P4、1920-tick 长程有效性和独立 256-founder 复现的冻结身份、资格结论或解释边界。
-
-单步 action prerequisite 已证明 retained ThoughtEvent 内容可以通过普通图 action-output port 改变真实 policy，并已具备切断、跨主体确定性打乱、零内容等成本和无思维无成本控制。该结果不能自动推广到多步 chain 或生态有效性。
-
-正式长 tick 实验必须先完成：4～8 tick 无当前 cue 的 delayed chain-to-action；reactive/delayed 成对的 temporal-contingency environment；ordinary entity memory 与 retained node state 旁路消融；shared-checkpoint、等成本与无思维零成本验证。
-
-Communication 作为独立后续面板：先建立 ThoughtEvent 与 SignalEvent 分离 identity、发送/传播/接收成本和 receiver graph ingress，再在非对称可观测环境中比较通信是否替代或增强内部链。完整机器合同见 `protocols/targets/subject_vm_thought_chain_long_horizon_effectiveness_v1.json`。
-### 9. P2/P3：多步行动桥与 temporal-contingency environment
-
-P2 已在 4、6、8 个 zero-current-input hidden ticks 中验证 latest-parent ThoughtEvent 连续传播到真实 policy。复审发现旧 `_arm_subject_vm("cut-chain")` 实际从初始化起关闭 recall，使历史 cut arm 是 whole-run no-recall，而不是文档所称单次中途 ingress cut；本轮已改为 identity recall，仅在 preregistered `cut_tick` 关闭一次 ingress，并重新执行原 6-seed × 4/6/8 formal panel：仍通过，intact/shuffle/zero 分别为 `288/88/54` cue-consistent actions，且 cut tick 精确断 parent。故 P2 主资格保留，但旧 cut-run 不再作为“单次中断”证据。普通 policy memory 仍为零，每次激活前清空 node state，图只使用非 retained operators。
-
-P3 使用左右对称双走廊，四资源总量、hazard 总量、terrain 与移动距离在 reactive/delayed 和两种 latent cue 间匹配。Reactive decision 重新显示 cue，并因果静默 history→decision edge但保留 recall 成本；delayed decision observation 不含答案且 history edge 有效。双 cue XOR generator 已实现，但尚未完成 policy 资格。
-
-这仍不是长程思维链有效性：在 P4 将任务嵌入健康 birth/death source、完成 480-tick paired-support/source-health 前，不得执行 1920-tick正式面板或宣称生态效用。Communication interface / SignalEvent mapping 应作为之后的正交维度，而不是替代内部链主效应。
-### 10. 独立 256-founder 长程复现与下一通信边界
-
-`14301～14306` 新 seed 的 256-founder、16×16 reservoir、1920-tick 独立 panel 已在不合并 paired scale-repair 数据的条件下通过冻结 assessment。四个 480-tick block 均保持 task-demand-specific `intact > shuffled`，support 下界为 12，reactive/delayed validity、equal-cost/no-cost 与 registered integrity consequence 均通过。
-该结论只资格化无 communication、单 cue delayed-contingency 下的 ordered own-ThoughtEvent continuity，不等于人口/适应度优势，也不授权语言或世界频道。下一阶段应先建设 `ThoughtEvent/node-state → SignalEvent → physical medium → receiver ingress` 的身份、延迟、噪声和成本合同，再建立 communication off/on 的独立 factorial。双 cue composition 保持另一个正交环境难度，不与 communication 首轮资格混合。
-### 11. SG-11：延迟归因链的效度复审与修复边界
-SG-11R0 对 A～E0 从代码与冻结 smoke 重新审查后，撤销此前“窄 attribution→guarded write→behavior bridge 已资格化”的表述。A 的 `historical-parent-shuffle` 只是 ledger 中交换 early/late event ID，`zero-content-no-recall` 只是关 eligibility；B 的 smoke 直接把被操纵 exposure/defense 状态编码为 ±1 token，并搜索能保证物理双解离的 RNG tick，因此更像容易的 panel classifier，而不是已排除 shortcut 的历史因果归因。
-C 是当前最基础阻断：`_historical_targets` 根据 event-ID 奇偶选择 node 101/102，随后人工写入 eligibility=0.5、age=2，并把 `family_proposal=1.0` 交给写桥；所以 Stage 3C-2/3/4 的 update-safety、shadow transaction、CAS、rollback 仍被真实执行，但“selected ThoughtEvent→其真实历史 eligibility/proposal→target”的 provenance 没有被证明。D 又固定把 target 101 翻译为 exposure actuator、102 翻译为一步 avoidance，experiment helper 承担了本应由主体控制层完成的 target→behavior 映射，只保留 transduction smoke。
-E0 确实把接口扩到 5 个非空 parent-linked event，并验证 candidate permutation 与 causal-cut→none；但两个世界都是 causal association=1、三个 distractor 全为 0，parent chain 由 helper 构建且 selector 根本不读取 DAG。它只证明五候选接口与 permutation/cut 机械性质，不证明相似 distractor、等价编码或困难任务下的 attribution。底层 32 维 token / 4 parent / 8 Action 也不能替代 SG-11 行为侧证据，因为 D 没有进入 ordinary action-selection competition。
-SG-11R1/R2 已把 provenance 缺口分两步收口：R1 从真实 `SubjectVMRuntime.activate()` 冻结 pre-activation eligibility；R2 再按 immutable event ID 只读恢复 ordinary committed trace 的 graph-produced proposal + exact binding，且改码、node-slot permutation、非 latest lookup 与 eligibility/proposal cut 均 fail-closed。R3 将 historical candidate membership 收回 retained ThoughtEvent arena；R4 建立无 role 输入的 runtime-history token-linear scorer，却反向证明冻结任务仍可被简单线性关联解决。R5 因而固定 5 个 parent-linked、高相似 child token 的 relational panel：parent→child relation 才携带 consequence association；held-out DAG bilinear scorer 5/5，旧 R4 token-linear 2/5，甚至给 ground-truth 训练 role 的 consequence-conditioned token-linear ridge 仅 1/5，permutation、dense token/fact orthogonal recoding 与 event-ID affine recoding 均保持。但 causal candidate cut 只有 4/5 返回 none，故 R5 no-fallback gate 为 negative。R6 保持 R5 relation/score gate，冻结 48-fit + 16 label-free residual-max calibration并用 baseline SHA 派生8个holdout；仅4/8通过。R7 又在执行前冻结31个history-correspondence derangement null与8个新SHA holdout：它保留DAG/token/候选以及训练Objective-Fact多重集，只打乱fact与历史edge context的对应，并要求真实best严格超过全部null最大竞争分；结果cut-none 40/40但intact每seed仅0～2/5，0/8全门通过，因此global correspondence max-null判定为系统性过拒，禁止改percentile、缩null family或调R5 gate救结果。R8 随后在任何结果前冻结四个互不重叠的16-episode历史support block，不改变R5全历史门；同一候选必须四块得分均为正且至少两块成为严格局部winner。8个新SHA holdout仍仅4/8全门通过：部分intact因base ambiguity或support sign disagreement被拒，另有causal-cut distractor在不同support block中重复获证，说明“历史重复支持”本身仍不是充分的absence-aware credit标准。当前 `PARKED-AFTER-R8`：停止在同一R5 synthetic task上继续调threshold/null/block规则；只有新的内生evidence representation/multi-history能力或独立因果任务理由出现后才重开SG-11。automatic owner、SG-11C live-write 与 ≥5 behavior owner 均未授权；机器决定见 `subject_vm_thought_event_sg11r8_disjoint_support_agreement_v1.json`。
-A0～A9 的 ordinary-runtime 归因链现在构成了上述“新的内生 evidence representation/独立因果任务”条件，但它们本身不是 SG-11 的终点。项目原始显化问题仍是：延迟 consequence 能否从 causal Action/effect 继续归回产生该 Action 的 ThoughtEvent，并沿 ThoughtEvent parent DAG 向上到达真实历史思维链层位。ordinary runtime 已有一个关键身份事实：当本 tick Subject VM emitted ThoughtEvent 时，ThoughtEvent 使用与 canonical Action objective event 相同的 immutable event ID；因此 A7 bound effect candidate 的 `source_action_event_id` 可以作为不依赖 token/value 的 ThoughtEvent 根 identity。
-为此已有只读 `thought_event_causal_ancestry`、A7 objective binding 与 R9/R10 双层显化证据：研究者可以从真实 `ThoughtEvent → ordinary Action → world consequence` 链解析 causal ancestry，并区分 early/late objective locus；这些结构现在统一解释为 **observer ground truth / reachability instrumentation**，不是 Subject Graph 的自主归因 owner。R11～R13 同样只证明“若正确 historical locus 已知”，该 locus 的 committed provenance 能经过既有 update-safety/guarded write 改变 future ordinary policy，并显化到真实 custody behavior；它们是 selected-locus 后半链 component test，不再授权“主体已自主 select/归因”。
-
-R14～R16 的 historical candidate ledger、own-action effect exposure 与 distributed current-field 原型保留为诊断/恢复证据，但原 `distributed current-field → guarded causal write` 不再是当前自主归因主线。若 selector、binder、candidate field 或 ThoughtEvent resolver 的结果参与主体 write，该实验最多验证“给定归因结果后的 downstream write”，不能用来验证归因本身。当前 autonomous attribution / reinforcement-like learning 实验的主体路径只能消费普通 observation/state、现有 single ThoughtEvent recall、ordinary feedback/response-knowledge ingress、Subject Graph state、existing local/sampled-policy eligibility 与 lifetime learned deltas；A7/causal resolver 只能在学习发生后做 observer-side alignment 和 causal ablation。
-
-当前 recall 仍是 deterministic latest strict-prior、single-coordinate、每主体至多一条 ingress 的 bootstrap；recurrent `node_state` 可以跨 tick 延续信息，因此不能预先判定 single recall 必然断链，但 multi-history、旧 thought 重访、支路汇合和历史加权仍是明确结构能力边界。若后续证据定位到这里，新增能力必须是通用 bounded multi-history/read-head graph substrate，而不能由实验 harness 指定“正确 thought”。当前 `distributed-endogenous-feedback-plasticity-v1` 已直接形成 `feedback → graph → lifetime learned delta → future graph/action` 闭环，global modulation 的 `mean(expressed node_state)` 暂保留为固定 baseline；未来只有独立架构证据才允许把它与 evolved weighted/local modulation 做对照。
-
-催化路线的价值语义也按统一图重新解释：项目没有 designer scalar reward，但目标正是通过客观资源、生存、繁殖与 requester physical consequence 形成 lifecycle gradient，使演化筛选“哪些 graph routing/topology/operator/feedback/eligibility 结构会把客观事实解释成何种内生 modulation”。F1-v14～v17 只测试了缩窄的 feedback-driven recurrent graph 子集；v16/v17 selection/adaptation 均未过预注册跨 source 门并已冻结，不能外推成完整 Subject Graph 思维链—归因—强化学习失败，也不得通过 seed/density/horizon/epoch/contest/credit/selector rescue。
-
-当前完整实验顺序、旧证据降级和禁止项以 `docs/迭代/v0.193_主体图统一能力实验重新对齐.md` 为本轮设计权威；长期探针隔离规则见 `docs/PROJECT_GOVERNANCE.md` §1.2。后续若实现与该边界冲突，必须先显式修改文档并说明为何原边界失效，禁止在 study harness 中静默绕过。
+主体图统一能力实验重新对齐的形成过程保留在 `docs/迭代/v0.193_主体图统一能力实验重新对齐.md`，它是迭代设计记录，不替代本文长期合同。

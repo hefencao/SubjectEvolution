@@ -19,17 +19,82 @@ def test_active_architecture_is_current_contract_not_version_diary() -> None:
     assert "## 10. 文档边界" in text
 
 
-def test_scientific_issues_is_active_registry_not_append_only_history() -> None:
-    text = _text("docs/SCIENTIFIC_ISSUES.md")
+def test_project_charter_is_durable_and_not_current_status() -> None:
+    text = _text("docs/PROJECT_CHARTER.md")
+    assert "## 1. 项目使命" in text
+    assert "## 12. 文档权威" in text
+    assert "当前项目状态" not in text
     assert not re.search(r"^##\s+(?:v0\.\d+|Stage 3C-\d+)", text, re.MULTILINE)
-    assert "## 2. 活动问题注册表" in text
-    assert "SG-10" in text and "ENV-01" in text
-    assert "| SG-09 |" not in text
-    assert Path(ROOT / "docs/results/SG09_PROPOSAL_FORMATION.md").is_file()
-    assert len(text.splitlines()) < 350
+    assert len(text.splitlines()) < 500
 
 
-def test_project_status_has_typed_tree_without_stage_result_sections() -> None:
+def test_governance_owns_scientific_rules_and_document_authority_not_commands() -> None:
+    text = _text("docs/PROJECT_GOVERNANCE.md")
+    assert "## 1. 每轮治理检查" in text
+    assert "## 9. 文档权威" in text
+    assert "探针可以验证能力之后的链路" in text
+    assert "Objective-Fact 是客观事实，不是价值" in text
+    assert "一个事实只有一个活动文档 owner" in text
+    assert "se-workspace patch replay --project" not in text
+    assert "--max-new-batches" not in text
+    assert len(text.splitlines()) < 300
+
+
+def test_agents_is_entrypoint_not_second_governance_or_workflow_manual() -> None:
+    text = _text("AGENTS.md")
+    for tag in (
+        "[MAIN-EXP]",
+        "[BRANCH-EXP]",
+        "[PARAM-EXP]",
+        "[EVOLVE-ENV]",
+        "[EVOLVE-SUBJECT]",
+        "[ENGINEERING]",
+        "[DOC-GOV]",
+    ):
+        assert tag in text
+    assert "`[BRANCH-EXP]` 必须使用额外 Git 分支" in text
+    assert "docs/PROJECT_GOVERNANCE.md" in text
+    assert "docs/WORKFLOW_PROFILES.md" in text
+    assert "docs/TESTING.md" in text
+    assert "日常本地源码同步的操作员入口固定为 `se-workspace patch replay`" in text
+    # Detailed commands/parameters have one owner elsewhere.
+    assert "git cherry-pick -n" not in text
+    assert "git am -k --3way" not in text
+    assert "--max-new-batches" not in text
+    assert len(text.splitlines()) < 120
+
+
+def test_workflow_profiles_is_unique_operator_workflow_owner() -> None:
+    text = _text("docs/WORKFLOW_PROFILES.md")
+    for level in ("DOCS", "PARAMETER", "SCOPED", "INTEGRATION", "FULL", "RELEASE"):
+        assert level in text
+    for disposition in ("HOLD", "PROMOTE", "ARCHIVE"):
+        assert disposition in text
+    assert "git cherry-pick -n" in text
+    assert "git merge --ff-only" in text
+    assert "se-workspace exploration-record" in text
+    assert "se-workspace patch replay --project . --dry-run" in text
+    assert "subject_evolution_patch_replay_report.json" in text
+    assert "操作员唯一日常入口" in text
+    assert "不再维护第二份" not in text  # workflow itself is the owner, not a redirect page
+    assert "--max-new-batches" not in text  # testing owns batch mechanics
+    assert len(text.splitlines()) < 260
+
+
+def test_testing_is_unique_test_tier_and_bounded_full_owner() -> None:
+    text = _text("docs/TESTING.md")
+    for tier in ("core", "research", "hardware", "all"):
+        assert tier in text
+    assert "scripts/test_tiers.py" in text
+    assert "每次最多执行 1 个新 core batch" in text
+    assert "complete=false" in text and "complete=true" in text
+    assert "90s" in text
+    assert "se-workspace patch replay" not in text
+    assert "git cherry-pick" not in text
+    assert len(text.splitlines()) < 180
+
+
+def test_project_status_is_current_state_not_result_ledger() -> None:
     text = _text("docs/PROJECT_STATUS.md")
     for tag in (
         "[MAIN-EXP]",
@@ -41,131 +106,89 @@ def test_project_status_has_typed_tree_without_stage_result_sections() -> None:
         "[DOC-GOV]",
     ):
         assert tag in text
-    assert not re.search(r"^##\s+Stage 3C-\d+", text, re.MULTILINE)
-    assert "Test and release-freshness boundary" not in text
-    assert len(text.splitlines()) < 220
+    assert "SG-11G4" in text
+    assert "12b18282" in text
+    # Full numerical narratives belong only to result ledgers.
+    assert "0.5227381660993966" not in text
+    assert "4008b10a9e143570" not in text
+    assert "d4006acd0688e987" not in text
+    assert len(text.splitlines()) < 160
 
 
-def test_agents_enforces_git_title_branch_and_document_placement() -> None:
-    text = _text("AGENTS.md")
-    for tag in (
-        "[MAIN-EXP]",
-        "[BRANCH-EXP]",
-        "[PARAM-EXP]",
-        "[EVOLVE-ENV]",
-        "[EVOLVE-SUBJECT]",
-        "[DOC-GOV]",
-    ):
-        assert tag in text
-    assert "`[BRANCH-EXP]` 必须使用额外 Git 分支" in text
-    assert "不得把暂定结果" in text
-    assert "项目使命与解释边界" in text
-    assert "当前 Subject Graph VM 机制合同" in text
-    assert "docs/WORKFLOW_PROFILES.md" in text
-    assert "集成处置" in text and "验证等级" in text
-    assert "`HOLD`" in text and "`PROMOTE`" in text and "`ARCHIVE`" in text
-    assert "不得整体合并探索分支" in text
-    assert "se-workspace exploration-record" in text
-    assert "package_exploration_snapshot.py" in text
-    assert "Exact Patch Replay v1" in text
-    assert "git am -k --3way" in text
-    assert "failed" not in text.lower() or "replay" in text.lower()
-    assert "se-workspace path patch" in text
-    assert "se-study config --set-patch-dir" not in text
-    assert "\nPATCH_DIR=" not in text
-    assert "新聊天中 Git 命令格式的长期权威规则" in text
-    assert "main-exp/" in text and "docs/" in text
-    assert "## 6. Release gate" not in text
+def test_scientific_issues_contains_only_active_questions() -> None:
+    text = _text("docs/SCIENTIFIC_ISSUES.md")
+    assert "## 2. 活动问题注册表" in text
+    assert "SG-11" in text and "ENV-01" in text
+    assert "G4 static recoding 已资格" in text
+    assert "F1-v16～v17：selection identifiability" not in text
+    assert "study SHA" not in text
+    assert len(text.splitlines()) < 180
 
 
-def test_workflow_profiles_separate_small_fixes_from_release_handoffs() -> None:
-    text = _text("docs/WORKFLOW_PROFILES.md")
-    for profile in (
-        "SCOPED-FIX",
-        "STANDARD-CODE",
-        "SCIENTIFIC-FREEZE",
-        "RELEASE-HANDOFF",
-    ):
-        assert profile in text
-    assert "默认不要求" in text
-    for level in ("DOCS", "PARAMETER", "SCOPED", "INTEGRATION", "FULL", "RELEASE"):
-        assert level in text
-    assert "core" in text and "research" in text and "hardware" in text
-    assert "不再把每个历史实验回归都塞入每轮 FULL" in _text("docs/TESTING.md")
-    assert "补丁重放" in text
-    assert "EXPLORATION-HANDOFF" in text
-    assert "不得整体 merge 参数探索分支" in text
-    assert "se-validate" in text
-
-
-def test_exploration_is_held_outside_main_until_explicit_promotion() -> None:
-    agents = _text("AGENTS.md")
-    governance = _text("docs/PROJECT_GOVERNANCE.md")
-    profiles = _text("docs/WORKFLOW_PROFILES.md")
-    for text in (agents, governance, profiles):
-        assert "HOLD" in text and "PROMOTE" in text and "ARCHIVE" in text
-    assert "promote/<scope>" in agents
-    assert "git cherry-pick -n" in governance
-    assert "最终 main 提交序列应按被接受的职责组织" in governance
-    assert "允许 1～N 个" in governance
-    assert "PROJECT_ARCHIVE_HANDOFF.json" in governance
-    assert "EXPLORATION_HISTORY/history.bundle" in governance
-    assert "record 只负责索引" in governance
-    assert "Exact Patch Replay v1" in governance
-    assert "git format-patch -k --binary --full-index" in governance
-    assert "git am -k --3way" in governance
-    assert "git merge --ff-only" in governance
-    assert "update-ref" in governance and "不再作为线性历史默认恢复语义" in governance
-    assert "legacy-ref-only" in governance
-    assert "unique commits relative to baseline == 1" in governance
-    assert "任何多提交 branch" in governance
-    assert "main 版本只在 `PROMOTE` 后更新" in profiles
-    assert "snapshot 不是 release" in governance
-
-
-def test_frozen_stage_results_live_in_dedicated_ledger() -> None:
-    text = _text("docs/results/SUBJECT_VM_STAGE3C_RESULTS.md")
-    assert "| 3C-17 |" in text
-    assert "| 3C-33 |" in text
-    assert "| 3C-34 |" in text
-    assert "| 3C-35 |" in text
-    assert "| 3C-36 |" in text
-    assert "| 3C-37 |" in text
-    assert "| 3C-38 |" in text
-    assert "| 3C-39 |" in text
-    assert "| 3C-40 |" in text
-    assert "| 3C-41 |" in text
-    assert "| 3C-42 |" in text
-
-
-def test_project_charter_is_durable_and_not_current_status() -> None:
-    text = _text("docs/PROJECT_CHARTER.md")
-    assert "## 1. 项目使命" in text
-    assert "## 12. 文档权威" in text
-    assert "当前项目状态" not in text
-    assert "探索阶段至少 10 个" not in text
-    assert "核心条件至少 30 个" not in text
-    assert not re.search(r"^##\s+(?:v0\.\d+|Stage 3C-\d+)", text, re.MULTILINE)
-    assert len(text.splitlines()) < 500
-
-
-def test_project_governance_is_cross_version_contract_not_version_diary() -> None:
-    text = _text("docs/PROJECT_GOVERNANCE.md")
-    assert "## 1. 每轮治理检查" in text
-    assert "## 11. 文档权威" in text
-    assert not re.search(r"^##\s+v0\.\d+", text, re.MULTILINE)
-    assert "已冻结且验证的科学结果" in text
-    assert len(text.splitlines()) < 400
-
-
-def test_subject_vm_document_is_current_contract_not_stage_diary() -> None:
+def test_subject_vm_document_is_current_mechanism_not_stage_diary() -> None:
     text = _text("docs/PARTITIONED_SUBJECT_GRAPH_VM.md")
     assert "## 1. 架构决策" in text
     assert "## 13. 当前能力边界" in text
-    assert not re.search(r"^##\s+(?:v0\.\d+|Stage 3C-\d+)", text, re.MULTILINE)
+    assert "## 15. 文档边界" in text
     assert "docs/results/SUBJECT_VM_STAGE3C_RESULTS.md" in text
     assert "runtime score comparator 是 selection semantics 的唯一权威" in text
-    assert len(text.splitlines()) < 500
+    assert "## T9 冻结" not in text
+    assert "## T26" not in text
+    assert len(text.splitlines()) < 450
+
+
+def test_thought_event_contract_keeps_research_design_without_result_diary() -> None:
+    text = _text("docs/THOUGHT_EVENT_LANGUAGE_COGNITION.md")
+    for marker in (
+        "统一 ThoughtEvent",
+        "成本约束编码同态假设",
+        "跨 seed/区域",
+        "communication interface",
+        "不增加独立 `RETHINK`",
+        "统一 Subject Graph 能力实验合同",
+    ):
+        assert marker in text
+    assert "docs/迭代/v0.193_主体图统一能力实验重新对齐.md" in text
+    assert "## T15：真实周转物理成本尺度面板" not in text
+    assert "## T29" not in text
+    assert "8/8 source" not in text
+    assert len(text.splitlines()) < 550
+
+
+def test_frozen_g0_g4_results_live_only_in_result_ledger() -> None:
+    ledger = _text("docs/results/THOUGHT_EVENT_RESULTS.md")
+    status = _text("docs/PROJECT_STATUS.md")
+    thought = _text("docs/THOUGHT_EVENT_LANGUAGE_COGNITION.md")
+    for marker in ("## SG-11G0", "## SG-11G1", "## SG-11G2", "## SG-11G3", "## SG-11G4"):
+        assert marker in ledger
+    assert "0.5227381660993966" in ledger
+    assert "0.5227381660993966" not in status
+    assert "0.5227381660993966" not in thought
+
+
+def test_replay_operator_commands_have_single_owner() -> None:
+    docs = {
+        "agents": _text("AGENTS.md"),
+        "governance": _text("docs/PROJECT_GOVERNANCE.md"),
+        "workflow": _text("docs/WORKFLOW_PROFILES.md"),
+        "testing": _text("docs/TESTING.md"),
+    }
+    command = "se-workspace patch replay --project . --dry-run"
+    owners = [name for name, text in docs.items() if command in text]
+    assert owners == ["workflow"]
+    assert "replay.py --dry-run" not in docs["agents"]
+    assert "replay.py --dry-run" not in docs["governance"]
+
+
+def test_bounded_full_parameters_have_single_owner() -> None:
+    testing = _text("docs/TESTING.md")
+    workflow = _text("docs/WORKFLOW_PROFILES.md")
+    agents = _text("AGENTS.md")
+    governance = _text("docs/PROJECT_GOVERNANCE.md")
+    assert "每次最多执行 1 个新 core batch" in testing
+    assert "每次最多执行 1 个新 core batch" not in workflow
+    assert "每次最多执行 1 个新 core batch" not in agents
+    assert "每次最多执行 1 个新 core batch" not in governance
 
 
 def test_active_normative_documents_are_chinese_authoritative() -> None:
@@ -179,6 +202,7 @@ def test_active_normative_documents_are_chinese_authoritative() -> None:
         "docs/PROJECT_STATUS.md": ("当前项目状态", "类型化任务进度树"),
         "docs/SCIENTIFIC_ISSUES.md": ("当前科学问题", "活动问题注册表"),
         "docs/WORKFLOW_PROFILES.md": ("工作流档位", "验证等级"),
+        "docs/TESTING.md": ("测试分层合同", "Bounded FULL"),
         "docs/results/SUBJECT_VM_STAGE3C_RESULTS.md": ("冻结结果台账", "当前冻结链"),
         "docs/results/THOUGHT_EVENT_RESULTS.md": ("ThoughtEvent 冻结结果台账", "T3：最小前向 ThoughtEvent recall"),
     }
@@ -188,74 +212,67 @@ def test_active_normative_documents_are_chinese_authoritative() -> None:
             assert marker in text, (relative, marker)
 
 
-def test_thought_event_language_contract_is_chinese_and_non_runtime() -> None:
-    text = _text("docs/THOUGHT_EVENT_LANGUAGE_COGNITION.md")
-    for marker in (
-        "统一 ThoughtEvent",
-        "成本约束编码同态假设",
-        "跨 seed/区域",
-        "communication interface",
-        "不增加独立 `RETHINK`",
+def test_historical_snapshots_remain_non_normative() -> None:
+    for base, names in (
+        ("docs/history/v0.153", ("PROJECT_CHARTER.md", "PROJECT_GOVERNANCE.md", "PARTITIONED_SUBJECT_GRAPH_VM.md")),
+        ("docs/history/v0.147", ("ARCHITECTURE.md", "SCIENTIFIC_ISSUES.md", "PROJECT_STATUS.md")),
     ):
-        assert marker in text
-    assert "主体图统一能力实验已重新对齐" in text
-    assert "docs/迭代/v0.193_主体图统一能力实验重新对齐.md" in text
-    assert len(text.splitlines()) < 600
+        for name in names:
+            text = _text(f"{base}/{name}")
+            assert text.startswith("# Historical")
+            assert "non-normative" in text
 
 
-def test_v0153_core_contract_snapshots_are_non_normative() -> None:
-    for name in (
-        "PROJECT_CHARTER.md",
-        "PROJECT_GOVERNANCE.md",
-        "PARTITIONED_SUBJECT_GRAPH_VM.md",
-    ):
-        text = _text(f"docs/history/v0.153/{name}")
-        assert text.startswith("# Historical v0.153 snapshot — non-normative")
-        assert "Do not update or cite it as the current project contract" in text
+def test_document_authority_matrix_is_only_in_governance() -> None:
+    gov = _text("docs/PROJECT_GOVERNANCE.md")
+    assert "| 内容 | 唯一权威位置 |" in gov
+    assert "文档职责的唯一权威矩阵" in _text("AGENTS.md")
+    # Other docs may carry small local reference tables, but must not declare a second global authority matrix.
+    for relative in ("docs/WORKFLOW_PROFILES.md", "docs/TESTING.md", "docs/SCIENTIFIC_ISSUES.md"):
+        assert "| 内容 | 唯一权威位置 |" not in _text(relative)
 
 
-def test_previous_active_docs_are_explicitly_non_normative_snapshots() -> None:
-    for name in ("ARCHITECTURE.md", "SCIENTIFIC_ISSUES.md", "PROJECT_STATUS.md"):
-        text = _text(f"docs/history/v0.147/{name}")
-        assert text.startswith("# Historical v0.147 snapshot — non-normative")
-        assert "Do not update or cite it as the current project contract" in text
+def test_retired_stage_documents_live_only_under_history() -> None:
+    retired_roots = (
+        "docs/GPU_FOUNDATION.md",
+        "docs/IMPLEMENTATION_STATUS.md",
+        "docs/NEXT_GPU_PHASE.md",
+        "docs/CHECKPOINT_REPLAY_IMPLEMENTATION.md",
+        "docs/CHECKPOINT_REPLAY_CONTROL_MATRIX_REPORT.md",
+    )
+    for relative in retired_roots:
+        assert not (ROOT / relative).exists(), relative
+    archived = (
+        "docs/history/v0.4/GPU_FOUNDATION.md",
+        "docs/history/v0.4/IMPLEMENTATION_STATUS.md",
+        "docs/history/v0.4/NEXT_GPU_PHASE.md",
+        "docs/history/v0.9/CHECKPOINT_REPLAY_IMPLEMENTATION.md",
+        "docs/history/v0.9/CHECKPOINT_REPLAY_CONTROL_MATRIX_REPORT.md",
+    )
+    for relative in archived:
+        text = _text(relative)
+        assert text.startswith("# Historical")
+        assert "non-normative" in text
 
 
-def test_durable_governance_uses_non_overlapping_document_authority() -> None:
-    text = _text("docs/PROJECT_GOVERNANCE.md")
-    assert "## 11. 文档权威" in text
-    assert "durable cross-version conclusions belong" not in text
-    assert "| 已冻结且验证的科学结果 | `docs/results/` |" in text
+def test_specialized_active_documents_do_not_claim_global_status_ownership() -> None:
+    intervention = _text("docs/INTERVENTION_PROTOCOL.md")
+    environment = _text("docs/ENVIRONMENT_OBJECT_PROCESS_OBSERVATION.md")
+    knowledge = _text("docs/KNOWLEDGE_ARCHITECTURE.md")
+    differentiation = _text("docs/DIFFERENTIATION_ARCHITECTURE_ASSESSMENT.md")
+    assert "只定义 intervention taxonomy" in intervention
+    assert "详细专项机制 owner" in environment
+    assert "长期专项设计评估" in knowledge
+    assert "长期专项架构评估" in differentiation
+    for text in (intervention, environment, knowledge, differentiation):
+        assert "| 内容 | 唯一权威位置 |" not in text
+        assert "se-workspace patch replay --project . --dry-run" not in text
+        assert "每次最多执行 1 个新 core batch" not in text
 
 
-def test_build_before_audit_and_no_single_resource_feedback_rules() -> None:
-    text = _text("AGENTS.md")
-    assert "先构建、后资格" in text
-    assert "环境多元性不等于资源种类数量" in text
-    assert "单一资源库存" in text
-    assert "不得把目标谱系比例写入环境" in text
-    assert "不能成为无限追加审计轮次的理由" in text
-
-
-def test_exact_patch_replay_reflog_and_branch_preservation_boundary_is_documented() -> None:
-    text = _text("docs/PROJECT_GOVERNANCE.md")
-    assert "旧 `promotion handoff v2`" in text
-    assert "synthetic reflog" in text
-    assert "降级为历史兼容" in text
-    assert "git reflog <branch>" in text
-    assert "git reflog main" in text
-    assert "正常的 `am:` reflog" in text
-    assert "不得删除已经生成的 replay 分支" in text
-    assert "legacy-ref-only" in text
-
-
-def test_daily_main_updates_require_standalone_checked_patch_replay_delivery() -> None:
-    agents = (ROOT / "AGENTS.md").read_text(encoding="utf-8")
-    governance = (ROOT / "docs" / "PROJECT_GOVERNANCE.md").read_text(encoding="utf-8")
-    workflow = (ROOT / "docs" / "WORKFLOW_PROFILES.md").read_text(encoding="utf-8")
-    assert "日常增量交付硬规则" in agents
-    assert "完整包只用于新环境、仓库损坏或操作员主动选择的灾难恢复" in agents
-    assert "独立增量工件" in governance
-    assert "dry-run/apply/verify" in governance
-    assert "完整项目 ZIP" in governance and "灾难恢复" in governance
-    assert "必须额外导出独立 Exact Patch Replay 增量包" in workflow
+def test_intervention_protocol_does_not_recreate_global_experiment_governance() -> None:
+    text = _text("docs/INTERVENTION_PROTOCOL.md")
+    assert "类型化干预" in text
+    assert "`scientific` 与 `entertainment`" in text
+    assert "通用科学推断、probe 隔离" in text
+    assert len(text.splitlines()) < 100

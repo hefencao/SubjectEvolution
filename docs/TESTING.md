@@ -1,14 +1,68 @@
 # 测试分层合同
 
-测试文件继续统一放在 `tests/`，但不再把每个历史实验回归都塞入每轮 FULL。运行所有测试并不等于更强的共享运行时验证；大量 study-specific smoke/formal fixture 只应在对应研究发生变化时运行。
+本文档是**测试体系的唯一权威**。分支/promotion/replay 不在这里维护。
 
-- `core`：共享 runtime、checkpoint/config、组件/单元合同、工程与治理工具。`se-validate --profile full` 只运行该 suite。
-- `research`：特定 D1～D4、Catalytic、ThoughtEvent/ThoughtChain、Communication、后期 Stage3C 审计等研究/协议测试。使用对应 `PARAMETER/SCOPED` 的显式 `--test`，或维护测试仓库时运行 `python scripts/run_test_shards.py --suite research --shards <N>`。
-- `hardware`：真实设备/驱动 parity。FULL 不运行；RELEASE 由 parity 步骤单独负责。
-- `all`：仅用于测试体系维护，显式运行全部文件。
+## 1. Suite ownership
 
-FULL runner 还会把每个 shard 切成最多 12 个文件的隔离 pytest batch，避免历史测试的进程级状态在长 shard 内累积；不会并行这些 batch。会大量创建临时 Git 仓库/嵌套 replay 子进程的 `test_exact_patch_replay.py` 保持 `core` 身份，但强制单文件独立 pytest process，不能与无关 core 文件共享进程。每个 core batch 有 90 秒硬 deadline，并在独立 process group/session 中运行：超时必须终止整个 pytest 进程组、记录 `timed_out=true`/return code 124 后立即使 FULL 失败；即使 pytest parent 正常退出，也会清理该 process group 中遗留的子进程，避免污染下一 batch。FULL report 在**新执行**的通过 batch 后原子增量落盘；`--resume` 跳过已持久化通过 batch 时只重建内存中的最终报告，不为每个 reused batch 反复重写增长中的 JSON。`--resume` 仍仅在 source fingerprint、suite、shard count、batch size 与 timeout 全部一致时复用结果。对聊天工具、CI step 或远程 shell 这类外层执行窗口受限的环境，可额外传 `--max-new-batches N`：runner 最多执行 N 个**新** batch 后主动写入 `complete=false` checkpoint 并以成功状态退出；随后使用同一命令加 `--resume` 继续。只有最终 report 同时 `complete=true` 且 `passed=true` 才构成 FULL 通过，bounded slice 的退出成功本身不等于验证完成。research/hardware 的默认 batch deadline 为 900 秒，长程实验本身不应伪装成 pytest。
+- `core`：共享 runtime、checkpoint/config、组件/API、工程与治理工具。`FULL` 只运行该 suite。
+- `research`：特定 study、冻结 target、formal panel、`se.experiments.*` 研究 runner。只在对应研究变化时显式运行。
+- `hardware`：真实设备/驱动 parity，由 RELEASE 单独触发。
+- `all`：只用于测试体系维护。
 
-分类权威在 `scripts/test_tiers.py`。新增测试默认归入 `core`；只有明确 study/protocol-specific 或真实硬件依赖时才能加入其他 tier。文件名看起来像通用单测并不足以进入 core：若测试的主要 authority 是某个冻结 target、study workflow、formal panel 或 `se.experiments.*` study runner，而不是共享 runtime/API 合同，应归入 `research` 并由对应研究显式触发。不得为了让 FULL 通过而把共享 runtime/checkpoint/config 回归移入 `research`。
+分类权威是 `scripts/test_tiers.py`。新增测试默认 `core`；只有明确 study/protocol-specific 或真实硬件依赖时才能移出 core。不得为了让 FULL 通过而把 shared runtime/checkpoint/config 回归降到 research。
 
-共享 runtime/checkpoint/config/Subject-VM policy eligibility 等 FULL-required owner 一旦变化，`se-validate` 会基于 `--baseline-ref` 自动拒绝 `scoped/integration` 降级；focused pytest 仍可用于定位，但最终必须进入 FULL。`se-validate --profile full` 默认每次只执行 2 个新 core batch 并 resume；`complete=false` 只表示可续跑断点，不是通过。
+## 2. Focused pytest 的边界
+
+允许为定位问题运行少量明确相关的 pytest 文件。但 focused pytest：
+
+- 只证明这些直接回归；
+- 不能通过不断追加文件替代 FULL；
+- shared-runtime 变更最终必须经 `se-validate --profile full --baseline-ref <BASELINE>`；
+- `se-validate` impact guard 会拒绝不合法降级。
+
+## 3. FULL core runner
+
+`FULL` 使用 `scripts/run_test_shards.py`，而不是单进程裸全仓 pytest。
+
+当前合同：
+
+- suite=`core`；
+- shard 内再切为最多 12 files/process 的 pytest batch；
+- batch 串行执行，避免进程级状态跨 batch 累积；
+- core batch hard deadline=`90s`；
+- 每个 batch 使用独立 process group/session，timeout 或 parent 退出后清理 descendants；
+- `test_exact_patch_replay.py` 保持 core，但强制单文件独立 process；
+- report 在新执行 batch 后原子 checkpoint；
+- `--resume` 只有在 source fingerprint、suite、shards、batch size、timeout 一致时复用。
+
+## 4. Bounded FULL
+
+外层聊天工具、CI step 或远程 shell 可能比单个 pytest batch 更早限制父进程运行时间，因此 `se-validate --profile full` 默认**每次最多执行 1 个新 core batch**并 resume 同一 report。
+
+单次 slice 尚未完成时必须返回：
+
+```text
+complete=false
+passed=false
+resumable=true
+```
+
+这不是失败，也不是 FULL 通过。重复同一 `se-validate --profile full --baseline-ref <BASELINE>`，直到 report 同时：
+
+```text
+complete=true
+passed=true
+```
+
+才算 FULL 完成。
+
+不得为了加快而：
+
+- 去掉 90s batch deadline；
+- 把多个 FULL slice 塞进一个外层长命令；
+- 改成裸全仓 pytest；
+- 因 outer timeout 丢弃已有 resume report 从头重跑。
+
+## 5. Research / hardware
+
+research/hardware 默认 batch deadline 可更长（当前 900s），但长程 simulation 本身不应伪装成 pytest。多 source 正式实验应使用对应 study runner，并显式 `--max-workers`；worker 数不得进入 scientific identity。

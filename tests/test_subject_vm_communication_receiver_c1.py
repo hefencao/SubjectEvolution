@@ -70,5 +70,6 @@ def test_receiver_docs_keep_structural_transfer_as_future_adapter_only() -> None
     )
     assert "physical direct message → ReceivedSignalEventBatch → legacy 3-channel adapter" in arch
     assert "未来 ST-0/structured sensory ingress" in thought
-    assert "COMM-C3 已在统一 Subject Graph 节点上增加" in thought
-    assert "未来 ST-0/structured sensory ingress" in thought
+    # Current sender/receiver implementation belongs to architecture/VM; research contract does not duplicate COMM result history.
+    assert "历史 COMM-Cx 资格只在 `docs/results/`" in thought
+    assert "COMM-C3 已在统一 Subject Graph 节点上增加" not in thought
