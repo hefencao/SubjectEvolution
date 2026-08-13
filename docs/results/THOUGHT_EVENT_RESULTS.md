@@ -729,3 +729,18 @@ G6 的合法结论是 **mixed bottleneck**：高置信旧 policy 造成 reversed
 - assembled study file SHA-256：`f5623cc1a2d3cce4098a0e21830a85cb66f14f3eba7e1c687f75213beaec4944`；
 - assessment SHA-256：`e00a843675261dae79d5c1fdcf022a9be21bfa68c7924eb086b6cdb00f164640`；
 - target SHA-256：`ec3569daabb2dcde099ea4dc0d15bb862084d983db53c7c28135739e4b96724e`。
+
+## SG-11G8：oracle alternative-Action exposure 因果充分性 component bridge
+
+G7 的前置 development 只作为路线筛除：独立 exploration 中的 graph-owned slow policy-gain candidate 在标准化 readout 尺度后，`2 seeds × 2 recoding` 的 post-reversal probability 仅约 `0.047～0.127`、reversal gain `0.035～0.115`，4/4 未过冻结 G4 reversal 门，因此状态为 development HOLD；没有 formal target、没有 FULL promotion，shared ninth policy-control port 不属于当前 main 能力。
+
+G8 从未污染的 G6 main 重新开始，预注册冻结 G4 formal 8-source panel。forward 与 natural reversal 使用相同 intact RNG namespace；oracle arm 仅在 terminal policy logits 已经存在后，把 actual world Action 干预为已知 reversed-correct Action，并以该 Action 在同一 categorical logits 下的 score 提交既有 sampled-policy eligibility。hidden Thought-period Action、eligibility geometry/decay、feedback modulation、temperature、learning rate 与 `24 episodes/phase × hidden8` 均不改变；post-reversal evaluation 完全不使用 oracle。该设计是治理允许的 downstream component test，oracle 明确进入 intervention arm 的 subject path，因此不能用于证明 autonomous exposure。
+
+formal assembled study 与冻结 G4 的 post-forward、forward gain、pre-reversed、natural post-reversal、natural reversal gain、phase-2 correct fraction 逐项最大绝对差为 `0.0`。预注册完整 source qualification=`7/8`；oracle scheme gate=`16/16`。oracle post-reversal probability 范围 `0.8242077688024949～0.9241297606982952`，reversal gain=`0.6929515967461812～0.9154112576337126`；oracle phase 中 intervention 前的 ordinary terminal correct fraction=`0.4097222222222222～0.6284722222222222`。natural post-reversal 仍仅为 `0.0028903897029702997～0.4169141948654342`。唯一未通过完整 source gate 的 seed `279780215` 是其 `MOVE_RESOURCE↔MOVE_SOCIAL` forward source health 低于冻结门；该 scheme 的 oracle post-reversal=`0.91529312799` / gain=`0.69295159675` 本身仍通过。
+
+正式状态冻结为 `QUALIFIED-ORACLE-EXPOSURE-SUFFICIENCY-COMPONENT-BRIDGE-NOT-AUTONOMOUS-EXPOSURE`。合法结论是：**在 unchanged hidden-history interference 与 unchanged downstream learning loop 下，提供有效 alternative-Action exposure 足以在冻结 G4 horizon 内使 learned natural policy 适应 reversal；因此 exposure 是 causal gating bottleneck 的 component 级证据，而不只是 G6 的描述性相关。** G8 不证明主体能自主发现/强制 reversed-correct Action，不授权 oracle、correct-Action selector、fixed epsilon、固定提高 temperature 或 forced exploration；也不说明 hidden-history interference 已解决。下一门应寻找 task-agnostic endogenous alternative-Action exposure substrate，并与 temporal-credit 候选继续分开。
+
+- canonical study SHA-256：`5bc859588d3c28a10fe9a3ab12a8c939aa4b4c73939d4c52602dc7634499a312`；
+- assembled study file SHA-256：`1f7165903c7dbda46bc96a4a3ac4838e6836c1414970db77d0c3fd36d765fbe9`；
+- assessment SHA-256：`3d07f39c65effc058416e93d68a52147464fa690e35a835aff1239e1c7206441`；
+- target SHA-256：`a1fdd3c1f26f8bc6d498c8e5e8bcdbd360563e05f17f700c2a01b2d47bdc1fb0`。

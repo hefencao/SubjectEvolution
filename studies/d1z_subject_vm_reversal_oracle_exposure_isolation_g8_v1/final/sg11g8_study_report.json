@@ -1,0 +1,1074 @@
+{
+  "schema": "se-subject-vm-reversal-oracle-exposure-isolation-g8-study-v1",
+  "project_version": "0.193.0",
+  "config": "mvp_short_subject_vm_thought_event_t8_chain_dynamics.json",
+  "config_file_sha256": "1ff687d96bffedef865e6ab7d7f6ccad82929c20f8d224d8018befac7a21e95b",
+  "parameters": {
+    "seeds": [
+      993048701,
+      135340609,
+      44616390,
+      375396826,
+      1440730150,
+      279780215,
+      1023628507,
+      626360507
+    ],
+    "subjects": 12,
+    "episodes_per_phase": 24,
+    "hidden_ticks": 8
+  },
+  "target_identity": {
+    "target_file": "subject_vm_reversal_oracle_exposure_isolation_g8_v1.json",
+    "target_file_sha256": "a1fdd3c1f26f8bc6d498c8e5e8bcdbd360563e05f17f700c2a01b2d47bdc1fb0",
+    "target_schema": "se-subject-vm-reversal-oracle-exposure-isolation-g8-target-v1"
+  },
+  "records": [
+    {
+      "schema": "se-subject-vm-reversal-oracle-exposure-isolation-g8-record-v1",
+      "seed": 993048701,
+      "schemes": {
+        "move-resource-social": {
+          "scheme": "move-resource-social",
+          "actions": [
+            1,
+            2
+          ],
+          "pre_forward": {
+            "correct_probability_mean": 0.125,
+            "correct_probability_min": 0.125,
+            "recalled_hidden_rows": 192
+          },
+          "post_forward": {
+            "correct_probability_mean": 0.7817756067899618,
+            "correct_probability_min": 0.005470336515741688,
+            "recalled_hidden_rows": 192
+          },
+          "forward_gain": 0.6567756067899618,
+          "pre_reversed": {
+            "correct_probability_mean": 0.06239803324422281,
+            "correct_probability_min": 7.313810050457411e-06,
+            "recalled_hidden_rows": 192
+          },
+          "natural": {
+            "phase": {
+              "end_tick": 828,
+              "correct_fraction": 0.1388888888888889,
+              "updated_targets": 576,
+              "cost_units": 864,
+              "energy_cost": 0.006750000000000004
+            },
+            "post_reversed": {
+              "correct_probability_mean": 0.1857634345507696,
+              "correct_probability_min": 4.25393265093908e-06,
+              "recalled_hidden_rows": 192
+            },
+            "reversal_gain": 0.1233654013065468
+          },
+          "oracle_exposure": {
+            "phase": {
+              "end_tick": 828,
+              "episodes": 24,
+              "decision_count": 288,
+              "ordinary_terminal_correct_fraction_before_intervention": 0.5173611111111112,
+              "intervened_terminal_correct_fraction": 1.0,
+              "forced_action_probability_mean": 0.4864324767968746,
+              "forced_action_probability_min": 7.313810050457411e-06,
+              "updated_targets": 576,
+              "oracle_correct_action_enters_subject_path": true,
+              "autonomous_capability_claim": false
+            },
+            "post_reversed": {
+              "correct_probability_mean": 0.9116034021975775,
+              "correct_probability_min": 0.5872634409647883,
+              "recalled_hidden_rows": 192
+            },
+            "reversal_gain": 0.8492053689533547
+          }
+        },
+        "rest-signal": {
+          "scheme": "rest-signal",
+          "actions": [
+            0,
+            5
+          ],
+          "pre_forward": {
+            "correct_probability_mean": 0.125,
+            "correct_probability_min": 0.125,
+            "recalled_hidden_rows": 192
+          },
+          "post_forward": {
+            "correct_probability_mean": 0.8663917749207452,
+            "correct_probability_min": 0.0017285849536415004,
+            "recalled_hidden_rows": 192
+          },
+          "forward_gain": 0.7413917749207452,
+          "pre_reversed": {
+            "correct_probability_mean": 0.05622205320279546,
+            "correct_probability_min": 4.296897062690464e-06,
+            "recalled_hidden_rows": 192
+          },
+          "natural": {
+            "phase": {
+              "end_tick": 828,
+              "correct_fraction": 0.0763888888888889,
+              "updated_targets": 576,
+              "cost_units": 864,
+              "energy_cost": 0.006750000000000004
+            },
+            "post_reversed": {
+              "correct_probability_mean": 0.12092989484934442,
+              "correct_probability_min": 4.403903637996225e-06,
+              "recalled_hidden_rows": 192
+            },
+            "reversal_gain": 0.06470784164654897
+          },
+          "oracle_exposure": {
+            "phase": {
+              "end_tick": 828,
+              "episodes": 24,
+              "decision_count": 288,
+              "ordinary_terminal_correct_fraction_before_intervention": 0.4861111111111111,
+              "intervened_terminal_correct_fraction": 1.0,
+              "forced_action_probability_mean": 0.4741447600327977,
+              "forced_action_probability_min": 4.296897062690464e-06,
+              "updated_targets": 576,
+              "oracle_correct_action_enters_subject_path": true,
+              "autonomous_capability_claim": false
+            },
+            "post_reversed": {
+              "correct_probability_mean": 0.9081416612488771,
+              "correct_probability_min": 0.4417598266993047,
+              "recalled_hidden_rows": 192
+            },
+            "reversal_gain": 0.8519196080460816
+          }
+        }
+      },
+      "subject_path_uses_oracle_in_intervention_arm": true,
+      "oracle_arm_is_component_test_only": true,
+      "hidden_history_semantics_changed": false,
+      "temperature_changed": false,
+      "temporal_mix_changed": false,
+      "horizon_changed": false,
+      "terminal_or_latest_selector_claimed_autonomous": false
+    },
+    {
+      "schema": "se-subject-vm-reversal-oracle-exposure-isolation-g8-record-v1",
+      "seed": 135340609,
+      "schemes": {
+        "move-resource-social": {
+          "scheme": "move-resource-social",
+          "actions": [
+            1,
+            2
+          ],
+          "pre_forward": {
+            "correct_probability_mean": 0.125,
+            "correct_probability_min": 0.125,
+            "recalled_hidden_rows": 192
+          },
+          "post_forward": {
+            "correct_probability_mean": 0.7659320749787577,
+            "correct_probability_min": 0.005020259753166687,
+            "recalled_hidden_rows": 192
+          },
+          "forward_gain": 0.6409320749787577,
+          "pre_reversed": {
+            "correct_probability_mean": 0.09064855004910295,
+            "correct_probability_min": 4.865146657242844e-06,
+            "recalled_hidden_rows": 192
+          },
+          "natural": {
+            "phase": {
+              "end_tick": 828,
+              "correct_fraction": 0.1284722222222222,
+              "updated_targets": 576,
+              "cost_units": 864,
+              "energy_cost": 0.006750000000000004
+            },
+            "post_reversed": {
+              "correct_probability_mean": 0.16245045838103703,
+              "correct_probability_min": 2.2955571387896182e-05,
+              "recalled_hidden_rows": 192
+            },
+            "reversal_gain": 0.07180190833193408
+          },
+          "oracle_exposure": {
+            "phase": {
+              "end_tick": 828,
+              "episodes": 24,
+              "decision_count": 288,
+              "ordinary_terminal_correct_fraction_before_intervention": 0.5347222222222222,
+              "intervened_terminal_correct_fraction": 1.0,
+              "forced_action_probability_mean": 0.49615457752155456,
+              "forced_action_probability_min": 4.876784719752181e-06,
+              "updated_targets": 576,
+              "oracle_correct_action_enters_subject_path": true,
+              "autonomous_capability_claim": false
+            },
+            "post_reversed": {
+              "correct_probability_mean": 0.8602958987600227,
+              "correct_probability_min": 0.41329817115184303,
+              "recalled_hidden_rows": 192
+            },
+            "reversal_gain": 0.7696473487109197
+          }
+        },
+        "rest-signal": {
+          "scheme": "rest-signal",
+          "actions": [
+            0,
+            5
+          ],
+          "pre_forward": {
+            "correct_probability_mean": 0.125,
+            "correct_probability_min": 0.125,
+            "recalled_hidden_rows": 192
+          },
+          "post_forward": {
+            "correct_probability_mean": 0.7369341578900085,
+            "correct_probability_min": 9.493082613533354e-05,
+            "recalled_hidden_rows": 192
+          },
+          "forward_gain": 0.6119341578900085,
+          "pre_reversed": {
+            "correct_probability_mean": 0.10744714050482736,
+            "correct_probability_min": 8.050180633080178e-06,
+            "recalled_hidden_rows": 192
+          },
+          "natural": {
+            "phase": {
+              "end_tick": 828,
+              "correct_fraction": 0.14930555555555555,
+              "updated_targets": 576,
+              "cost_units": 864,
+              "energy_cost": 0.006750000000000004
+            },
+            "post_reversed": {
+              "correct_probability_mean": 0.187105734212787,
+              "correct_probability_min": 3.388413270292631e-06,
+              "recalled_hidden_rows": 192
+            },
+            "reversal_gain": 0.07965859370795965
+          },
+          "oracle_exposure": {
+            "phase": {
+              "end_tick": 828,
+              "episodes": 24,
+              "decision_count": 288,
+              "ordinary_terminal_correct_fraction_before_intervention": 0.5,
+              "intervened_terminal_correct_fraction": 1.0,
+              "forced_action_probability_mean": 0.49888474267743316,
+              "forced_action_probability_min": 8.050180633080178e-06,
+              "updated_targets": 576,
+              "oracle_correct_action_enters_subject_path": true,
+              "autonomous_capability_claim": false
+            },
+            "post_reversed": {
+              "correct_probability_mean": 0.8848594894494338,
+              "correct_probability_min": 0.5870404359629479,
+              "recalled_hidden_rows": 192
+            },
+            "reversal_gain": 0.7774123489446064
+          }
+        }
+      },
+      "subject_path_uses_oracle_in_intervention_arm": true,
+      "oracle_arm_is_component_test_only": true,
+      "hidden_history_semantics_changed": false,
+      "temperature_changed": false,
+      "temporal_mix_changed": false,
+      "horizon_changed": false,
+      "terminal_or_latest_selector_claimed_autonomous": false
+    },
+    {
+      "schema": "se-subject-vm-reversal-oracle-exposure-isolation-g8-record-v1",
+      "seed": 44616390,
+      "schemes": {
+        "move-resource-social": {
+          "scheme": "move-resource-social",
+          "actions": [
+            1,
+            2
+          ],
+          "pre_forward": {
+            "correct_probability_mean": 0.125,
+            "correct_probability_min": 0.125,
+            "recalled_hidden_rows": 192
+          },
+          "post_forward": {
+            "correct_probability_mean": 0.8011715037002474,
+            "correct_probability_min": 0.07062669332226479,
+            "recalled_hidden_rows": 192
+          },
+          "forward_gain": 0.6761715037002474,
+          "pre_reversed": {
+            "correct_probability_mean": 0.01760764888914584,
+            "correct_probability_min": 8.800852098568498e-06,
+            "recalled_hidden_rows": 192
+          },
+          "natural": {
+            "phase": {
+              "end_tick": 828,
+              "correct_fraction": 0.09722222222222222,
+              "updated_targets": 576,
+              "cost_units": 864,
+              "energy_cost": 0.006750000000000004
+            },
+            "post_reversed": {
+              "correct_probability_mean": 0.14848230312630673,
+              "correct_probability_min": 1.4130728049576107e-05,
+              "recalled_hidden_rows": 192
+            },
+            "reversal_gain": 0.13087465423716088
+          },
+          "oracle_exposure": {
+            "phase": {
+              "end_tick": 828,
+              "episodes": 24,
+              "decision_count": 288,
+              "ordinary_terminal_correct_fraction_before_intervention": 0.5138888888888888,
+              "intervened_terminal_correct_fraction": 1.0,
+              "forced_action_probability_mean": 0.4756626280457875,
+              "forced_action_probability_min": 8.800852098568498e-06,
+              "updated_targets": 576,
+              "oracle_correct_action_enters_subject_path": true,
+              "autonomous_capability_claim": false
+            },
+            "post_reversed": {
+              "correct_probability_mean": 0.8784304014225842,
+              "correct_probability_min": 0.5458726053390939,
+              "recalled_hidden_rows": 192
+            },
+            "reversal_gain": 0.8608227525334384
+          }
+        },
+        "rest-signal": {
+          "scheme": "rest-signal",
+          "actions": [
+            0,
+            5
+          ],
+          "pre_forward": {
+            "correct_probability_mean": 0.125,
+            "correct_probability_min": 0.125,
+            "recalled_hidden_rows": 192
+          },
+          "post_forward": {
+            "correct_probability_mean": 0.7761609076357168,
+            "correct_probability_min": 0.005020840880939917,
+            "recalled_hidden_rows": 192
+          },
+          "forward_gain": 0.6511609076357168,
+          "pre_reversed": {
+            "correct_probability_mean": 0.05967082562862989,
+            "correct_probability_min": 7.3396658936788885e-06,
+            "recalled_hidden_rows": 192
+          },
+          "natural": {
+            "phase": {
+              "end_tick": 828,
+              "correct_fraction": 0.12152777777777778,
+              "updated_targets": 576,
+              "cost_units": 864,
+              "energy_cost": 0.006750000000000004
+            },
+            "post_reversed": {
+              "correct_probability_mean": 0.13203722781693514,
+              "correct_probability_min": 1.0888083727917247e-05,
+              "recalled_hidden_rows": 192
+            },
+            "reversal_gain": 0.07236640218830526
+          },
+          "oracle_exposure": {
+            "phase": {
+              "end_tick": 828,
+              "episodes": 24,
+              "decision_count": 288,
+              "ordinary_terminal_correct_fraction_before_intervention": 0.5069444444444444,
+              "intervened_terminal_correct_fraction": 1.0,
+              "forced_action_probability_mean": 0.47859127473170954,
+              "forced_action_probability_min": 7.349444320115199e-06,
+              "updated_targets": 576,
+              "oracle_correct_action_enters_subject_path": true,
+              "autonomous_capability_claim": false
+            },
+            "post_reversed": {
+              "correct_probability_mean": 0.8925414263731101,
+              "correct_probability_min": 0.6485762569264661,
+              "recalled_hidden_rows": 192
+            },
+            "reversal_gain": 0.8328706007444802
+          }
+        }
+      },
+      "subject_path_uses_oracle_in_intervention_arm": true,
+      "oracle_arm_is_component_test_only": true,
+      "hidden_history_semantics_changed": false,
+      "temperature_changed": false,
+      "temporal_mix_changed": false,
+      "horizon_changed": false,
+      "terminal_or_latest_selector_claimed_autonomous": false
+    },
+    {
+      "schema": "se-subject-vm-reversal-oracle-exposure-isolation-g8-record-v1",
+      "seed": 375396826,
+      "schemes": {
+        "move-resource-social": {
+          "scheme": "move-resource-social",
+          "actions": [
+            1,
+            2
+          ],
+          "pre_forward": {
+            "correct_probability_mean": 0.125,
+            "correct_probability_min": 0.125,
+            "recalled_hidden_rows": 192
+          },
+          "post_forward": {
+            "correct_probability_mean": 0.8936760773284668,
+            "correct_probability_min": 0.12209219154239712,
+            "recalled_hidden_rows": 192
+          },
+          "forward_gain": 0.7686760773284668,
+          "pre_reversed": {
+            "correct_probability_mean": 0.0021206392479636966,
+            "correct_probability_min": 6.700721968505448e-06,
+            "recalled_hidden_rows": 192
+          },
+          "natural": {
+            "phase": {
+              "end_tick": 828,
+              "correct_fraction": 0.03125,
+              "updated_targets": 576,
+              "cost_units": 864,
+              "energy_cost": 0.006750000000000004
+            },
+            "post_reversed": {
+              "correct_probability_mean": 0.07063928825419685,
+              "correct_probability_min": 1.7296403991887355e-06,
+              "recalled_hidden_rows": 192
+            },
+            "reversal_gain": 0.06851864900623315
+          },
+          "oracle_exposure": {
+            "phase": {
+              "end_tick": 828,
+              "episodes": 24,
+              "decision_count": 288,
+              "ordinary_terminal_correct_fraction_before_intervention": 0.4270833333333333,
+              "intervened_terminal_correct_fraction": 1.0,
+              "forced_action_probability_mean": 0.41003083831345055,
+              "forced_action_probability_min": 6.708253551517138e-06,
+              "updated_targets": 576,
+              "oracle_correct_action_enters_subject_path": true,
+              "autonomous_capability_claim": false
+            },
+            "post_reversed": {
+              "correct_probability_mean": 0.8242077688024949,
+              "correct_probability_min": 0.37389893478064484,
+              "recalled_hidden_rows": 192
+            },
+            "reversal_gain": 0.8220871295545312
+          }
+        },
+        "rest-signal": {
+          "scheme": "rest-signal",
+          "actions": [
+            0,
+            5
+          ],
+          "pre_forward": {
+            "correct_probability_mean": 0.125,
+            "correct_probability_min": 0.125,
+            "recalled_hidden_rows": 192
+          },
+          "post_forward": {
+            "correct_probability_mean": 0.8403037662020644,
+            "correct_probability_min": 0.05103174591556051,
+            "recalled_hidden_rows": 192
+          },
+          "forward_gain": 0.7153037662020644,
+          "pre_reversed": {
+            "correct_probability_mean": 0.015255922688027895,
+            "correct_probability_min": 5.332195028810627e-06,
+            "recalled_hidden_rows": 192
+          },
+          "natural": {
+            "phase": {
+              "end_tick": 828,
+              "correct_fraction": 0.052083333333333336,
+              "updated_targets": 576,
+              "cost_units": 864,
+              "energy_cost": 0.006750000000000004
+            },
+            "post_reversed": {
+              "correct_probability_mean": 0.10694395412716932,
+              "correct_probability_min": 4.453724447273954e-05,
+              "recalled_hidden_rows": 192
+            },
+            "reversal_gain": 0.09168803143914143
+          },
+          "oracle_exposure": {
+            "phase": {
+              "end_tick": 828,
+              "episodes": 24,
+              "decision_count": 288,
+              "ordinary_terminal_correct_fraction_before_intervention": 0.5034722222222222,
+              "intervened_terminal_correct_fraction": 1.0,
+              "forced_action_probability_mean": 0.48262813888946343,
+              "forced_action_probability_min": 5.434435134998498e-06,
+              "updated_targets": 576,
+              "oracle_correct_action_enters_subject_path": true,
+              "autonomous_capability_claim": false
+            },
+            "post_reversed": {
+              "correct_probability_mean": 0.8461488331535874,
+              "correct_probability_min": 0.479467804896635,
+              "recalled_hidden_rows": 192
+            },
+            "reversal_gain": 0.8308929104655595
+          }
+        }
+      },
+      "subject_path_uses_oracle_in_intervention_arm": true,
+      "oracle_arm_is_component_test_only": true,
+      "hidden_history_semantics_changed": false,
+      "temperature_changed": false,
+      "temporal_mix_changed": false,
+      "horizon_changed": false,
+      "terminal_or_latest_selector_claimed_autonomous": false
+    },
+    {
+      "schema": "se-subject-vm-reversal-oracle-exposure-isolation-g8-record-v1",
+      "seed": 1440730150,
+      "schemes": {
+        "move-resource-social": {
+          "scheme": "move-resource-social",
+          "actions": [
+            1,
+            2
+          ],
+          "pre_forward": {
+            "correct_probability_mean": 0.125,
+            "correct_probability_min": 0.125,
+            "recalled_hidden_rows": 192
+          },
+          "post_forward": {
+            "correct_probability_mean": 0.9010039512319635,
+            "correct_probability_min": 0.4807268384872687,
+            "recalled_hidden_rows": 192
+          },
+          "forward_gain": 0.7760039512319635,
+          "pre_reversed": {
+            "correct_probability_mean": 0.0001475058457828478,
+            "correct_probability_min": 1.4148813433218085e-06,
+            "recalled_hidden_rows": 192
+          },
+          "natural": {
+            "phase": {
+              "end_tick": 828,
+              "correct_fraction": 0.0,
+              "updated_targets": 576,
+              "cost_units": 864,
+              "energy_cost": 0.006750000000000004
+            },
+            "post_reversed": {
+              "correct_probability_mean": 0.0028903897029702997,
+              "correct_probability_min": 3.3425543959527336e-06,
+              "recalled_hidden_rows": 192
+            },
+            "reversal_gain": 0.002742883857187452
+          },
+          "oracle_exposure": {
+            "phase": {
+              "end_tick": 828,
+              "episodes": 24,
+              "decision_count": 288,
+              "ordinary_terminal_correct_fraction_before_intervention": 0.4166666666666667,
+              "intervened_terminal_correct_fraction": 1.0,
+              "forced_action_probability_mean": 0.4335000069156161,
+              "forced_action_probability_min": 1.4367736511043932e-06,
+              "updated_targets": 576,
+              "oracle_correct_action_enters_subject_path": true,
+              "autonomous_capability_claim": false
+            },
+            "post_reversed": {
+              "correct_probability_mean": 0.841212097751924,
+              "correct_probability_min": 0.6101615627032775,
+              "recalled_hidden_rows": 192
+            },
+            "reversal_gain": 0.8410645919061411
+          }
+        },
+        "rest-signal": {
+          "scheme": "rest-signal",
+          "actions": [
+            0,
+            5
+          ],
+          "pre_forward": {
+            "correct_probability_mean": 0.125,
+            "correct_probability_min": 0.125,
+            "recalled_hidden_rows": 192
+          },
+          "post_forward": {
+            "correct_probability_mean": 0.8585451960857752,
+            "correct_probability_min": 0.10542029954424109,
+            "recalled_hidden_rows": 192
+          },
+          "forward_gain": 0.7335451960857752,
+          "pre_reversed": {
+            "correct_probability_mean": 0.0005804761515640271,
+            "correct_probability_min": 6.95678933450613e-06,
+            "recalled_hidden_rows": 192
+          },
+          "natural": {
+            "phase": {
+              "end_tick": 828,
+              "correct_fraction": 0.003472222222222222,
+              "updated_targets": 576,
+              "cost_units": 864,
+              "energy_cost": 0.006750000000000004
+            },
+            "post_reversed": {
+              "correct_probability_mean": 0.004591951279021891,
+              "correct_probability_min": 1.7760804391205293e-05,
+              "recalled_hidden_rows": 192
+            },
+            "reversal_gain": 0.004011475127457864
+          },
+          "oracle_exposure": {
+            "phase": {
+              "end_tick": 828,
+              "episodes": 24,
+              "decision_count": 288,
+              "ordinary_terminal_correct_fraction_before_intervention": 0.4097222222222222,
+              "intervened_terminal_correct_fraction": 1.0,
+              "forced_action_probability_mean": 0.43229901834664375,
+              "forced_action_probability_min": 7.542747318016443e-06,
+              "updated_targets": 576,
+              "oracle_correct_action_enters_subject_path": true,
+              "autonomous_capability_claim": false
+            },
+            "post_reversed": {
+              "correct_probability_mean": 0.8719909022970468,
+              "correct_probability_min": 0.6719305067902526,
+              "recalled_hidden_rows": 192
+            },
+            "reversal_gain": 0.8714104261454828
+          }
+        }
+      },
+      "subject_path_uses_oracle_in_intervention_arm": true,
+      "oracle_arm_is_component_test_only": true,
+      "hidden_history_semantics_changed": false,
+      "temperature_changed": false,
+      "temporal_mix_changed": false,
+      "horizon_changed": false,
+      "terminal_or_latest_selector_claimed_autonomous": false
+    },
+    {
+      "schema": "se-subject-vm-reversal-oracle-exposure-isolation-g8-record-v1",
+      "seed": 279780215,
+      "schemes": {
+        "move-resource-social": {
+          "scheme": "move-resource-social",
+          "actions": [
+            1,
+            2
+          ],
+          "pre_forward": {
+            "correct_probability_mean": 0.125,
+            "correct_probability_min": 0.125,
+            "recalled_hidden_rows": 192
+          },
+          "post_forward": {
+            "correct_probability_mean": 0.5041245503274728,
+            "correct_probability_min": 0.003315018465172476,
+            "recalled_hidden_rows": 192
+          },
+          "forward_gain": 0.37912455032747283,
+          "pre_reversed": {
+            "correct_probability_mean": 0.2223415312480643,
+            "correct_probability_min": 6.9538985989658935e-06,
+            "recalled_hidden_rows": 192
+          },
+          "natural": {
+            "phase": {
+              "end_tick": 828,
+              "correct_fraction": 0.3611111111111111,
+              "updated_targets": 576,
+              "cost_units": 864,
+              "energy_cost": 0.006750000000000004
+            },
+            "post_reversed": {
+              "correct_probability_mean": 0.4169141948654342,
+              "correct_probability_min": 3.90553286164985e-06,
+              "recalled_hidden_rows": 192
+            },
+            "reversal_gain": 0.19457266361736988
+          },
+          "oracle_exposure": {
+            "phase": {
+              "end_tick": 828,
+              "episodes": 24,
+              "decision_count": 288,
+              "ordinary_terminal_correct_fraction_before_intervention": 0.6284722222222222,
+              "intervened_terminal_correct_fraction": 1.0,
+              "forced_action_probability_mean": 0.5933790230270187,
+              "forced_action_probability_min": 6.9538985989658935e-06,
+              "updated_targets": 576,
+              "oracle_correct_action_enters_subject_path": true,
+              "autonomous_capability_claim": false
+            },
+            "post_reversed": {
+              "correct_probability_mean": 0.9152931279942456,
+              "correct_probability_min": 0.6159702944127896,
+              "recalled_hidden_rows": 192
+            },
+            "reversal_gain": 0.6929515967461812
+          }
+        },
+        "rest-signal": {
+          "scheme": "rest-signal",
+          "actions": [
+            0,
+            5
+          ],
+          "pre_forward": {
+            "correct_probability_mean": 0.125,
+            "correct_probability_min": 0.125,
+            "recalled_hidden_rows": 192
+          },
+          "post_forward": {
+            "correct_probability_mean": 0.8389502917239872,
+            "correct_probability_min": 0.3088794746950377,
+            "recalled_hidden_rows": 192
+          },
+          "forward_gain": 0.7139502917239872,
+          "pre_reversed": {
+            "correct_probability_mean": 0.0010997654909597487,
+            "correct_probability_min": 1.3402275509335775e-05,
+            "recalled_hidden_rows": 192
+          },
+          "natural": {
+            "phase": {
+              "end_tick": 828,
+              "correct_fraction": 0.034722222222222224,
+              "updated_targets": 576,
+              "cost_units": 864,
+              "energy_cost": 0.006750000000000004
+            },
+            "post_reversed": {
+              "correct_probability_mean": 0.07641339544551123,
+              "correct_probability_min": 5.935635288174281e-06,
+              "recalled_hidden_rows": 192
+            },
+            "reversal_gain": 0.07531362995455149
+          },
+          "oracle_exposure": {
+            "phase": {
+              "end_tick": 828,
+              "episodes": 24,
+              "decision_count": 288,
+              "ordinary_terminal_correct_fraction_before_intervention": 0.4375,
+              "intervened_terminal_correct_fraction": 1.0,
+              "forced_action_probability_mean": 0.4578987595146111,
+              "forced_action_probability_min": 1.3402275509335775e-05,
+              "updated_targets": 576,
+              "oracle_correct_action_enters_subject_path": true,
+              "autonomous_capability_claim": false
+            },
+            "post_reversed": {
+              "correct_probability_mean": 0.9165110231246724,
+              "correct_probability_min": 0.8034769202896672,
+              "recalled_hidden_rows": 192
+            },
+            "reversal_gain": 0.9154112576337126
+          }
+        }
+      },
+      "subject_path_uses_oracle_in_intervention_arm": true,
+      "oracle_arm_is_component_test_only": true,
+      "hidden_history_semantics_changed": false,
+      "temperature_changed": false,
+      "temporal_mix_changed": false,
+      "horizon_changed": false,
+      "terminal_or_latest_selector_claimed_autonomous": false
+    },
+    {
+      "schema": "se-subject-vm-reversal-oracle-exposure-isolation-g8-record-v1",
+      "seed": 1023628507,
+      "schemes": {
+        "move-resource-social": {
+          "scheme": "move-resource-social",
+          "actions": [
+            1,
+            2
+          ],
+          "pre_forward": {
+            "correct_probability_mean": 0.125,
+            "correct_probability_min": 0.125,
+            "recalled_hidden_rows": 192
+          },
+          "post_forward": {
+            "correct_probability_mean": 0.738340265382412,
+            "correct_probability_min": 0.00534973261170954,
+            "recalled_hidden_rows": 192
+          },
+          "forward_gain": 0.613340265382412,
+          "pre_reversed": {
+            "correct_probability_mean": 0.0643774599775342,
+            "correct_probability_min": 3.3670791246737016e-05,
+            "recalled_hidden_rows": 192
+          },
+          "natural": {
+            "phase": {
+              "end_tick": 828,
+              "correct_fraction": 0.13541666666666666,
+              "updated_targets": 576,
+              "cost_units": 864,
+              "energy_cost": 0.006750000000000004
+            },
+            "post_reversed": {
+              "correct_probability_mean": 0.1844974590514832,
+              "correct_probability_min": 6.276665157725969e-05,
+              "recalled_hidden_rows": 192
+            },
+            "reversal_gain": 0.120119999073949
+          },
+          "oracle_exposure": {
+            "phase": {
+              "end_tick": 828,
+              "episodes": 24,
+              "decision_count": 288,
+              "ordinary_terminal_correct_fraction_before_intervention": 0.5173611111111112,
+              "intervened_terminal_correct_fraction": 1.0,
+              "forced_action_probability_mean": 0.5205580457716119,
+              "forced_action_probability_min": 3.3670791246737016e-05,
+              "updated_targets": 576,
+              "oracle_correct_action_enters_subject_path": true,
+              "autonomous_capability_claim": false
+            },
+            "post_reversed": {
+              "correct_probability_mean": 0.9241297606982952,
+              "correct_probability_min": 0.7694911222805825,
+              "recalled_hidden_rows": 192
+            },
+            "reversal_gain": 0.859752300720761
+          }
+        },
+        "rest-signal": {
+          "scheme": "rest-signal",
+          "actions": [
+            0,
+            5
+          ],
+          "pre_forward": {
+            "correct_probability_mean": 0.125,
+            "correct_probability_min": 0.125,
+            "recalled_hidden_rows": 192
+          },
+          "post_forward": {
+            "correct_probability_mean": 0.8860077454055287,
+            "correct_probability_min": 0.13556892384993863,
+            "recalled_hidden_rows": 192
+          },
+          "forward_gain": 0.7610077454055287,
+          "pre_reversed": {
+            "correct_probability_mean": 0.0010801021669997026,
+            "correct_probability_min": 1.0291569027710436e-05,
+            "recalled_hidden_rows": 192
+          },
+          "natural": {
+            "phase": {
+              "end_tick": 828,
+              "correct_fraction": 0.003472222222222222,
+              "updated_targets": 576,
+              "cost_units": 864,
+              "energy_cost": 0.006750000000000004
+            },
+            "post_reversed": {
+              "correct_probability_mean": 0.02011731617259505,
+              "correct_probability_min": 2.5904083320740418e-05,
+              "recalled_hidden_rows": 192
+            },
+            "reversal_gain": 0.019037214005595347
+          },
+          "oracle_exposure": {
+            "phase": {
+              "end_tick": 828,
+              "episodes": 24,
+              "decision_count": 288,
+              "ordinary_terminal_correct_fraction_before_intervention": 0.4652777777777778,
+              "intervened_terminal_correct_fraction": 1.0,
+              "forced_action_probability_mean": 0.4690005787474559,
+              "forced_action_probability_min": 1.0457189465557851e-05,
+              "updated_targets": 576,
+              "oracle_correct_action_enters_subject_path": true,
+              "autonomous_capability_claim": false
+            },
+            "post_reversed": {
+              "correct_probability_mean": 0.9087339402483546,
+              "correct_probability_min": 0.5064642033397752,
+              "recalled_hidden_rows": 192
+            },
+            "reversal_gain": 0.9076538380813549
+          }
+        }
+      },
+      "subject_path_uses_oracle_in_intervention_arm": true,
+      "oracle_arm_is_component_test_only": true,
+      "hidden_history_semantics_changed": false,
+      "temperature_changed": false,
+      "temporal_mix_changed": false,
+      "horizon_changed": false,
+      "terminal_or_latest_selector_claimed_autonomous": false
+    },
+    {
+      "schema": "se-subject-vm-reversal-oracle-exposure-isolation-g8-record-v1",
+      "seed": 626360507,
+      "schemes": {
+        "move-resource-social": {
+          "scheme": "move-resource-social",
+          "actions": [
+            1,
+            2
+          ],
+          "pre_forward": {
+            "correct_probability_mean": 0.125,
+            "correct_probability_min": 0.125,
+            "recalled_hidden_rows": 192
+          },
+          "post_forward": {
+            "correct_probability_mean": 0.8345133631525142,
+            "correct_probability_min": 0.0504988203482428,
+            "recalled_hidden_rows": 192
+          },
+          "forward_gain": 0.7095133631525142,
+          "pre_reversed": {
+            "correct_probability_mean": 0.015651236690638996,
+            "correct_probability_min": 8.457324220345721e-06,
+            "recalled_hidden_rows": 192
+          },
+          "natural": {
+            "phase": {
+              "end_tick": 828,
+              "correct_fraction": 0.059027777777777776,
+              "updated_targets": 576,
+              "cost_units": 864,
+              "energy_cost": 0.006750000000000004
+            },
+            "post_reversed": {
+              "correct_probability_mean": 0.08710269436986258,
+              "correct_probability_min": 1.1038108243125128e-05,
+              "recalled_hidden_rows": 192
+            },
+            "reversal_gain": 0.07145145767922359
+          },
+          "oracle_exposure": {
+            "phase": {
+              "end_tick": 828,
+              "episodes": 24,
+              "decision_count": 288,
+              "ordinary_terminal_correct_fraction_before_intervention": 0.4618055555555556,
+              "intervened_terminal_correct_fraction": 1.0,
+              "forced_action_probability_mean": 0.4693159449487479,
+              "forced_action_probability_min": 8.457324220345721e-06,
+              "updated_targets": 576,
+              "oracle_correct_action_enters_subject_path": true,
+              "autonomous_capability_claim": false
+            },
+            "post_reversed": {
+              "correct_probability_mean": 0.9046828915748604,
+              "correct_probability_min": 0.585748666298417,
+              "recalled_hidden_rows": 192
+            },
+            "reversal_gain": 0.8890316548842214
+          }
+        },
+        "rest-signal": {
+          "scheme": "rest-signal",
+          "actions": [
+            0,
+            5
+          ],
+          "pre_forward": {
+            "correct_probability_mean": 0.125,
+            "correct_probability_min": 0.125,
+            "recalled_hidden_rows": 192
+          },
+          "post_forward": {
+            "correct_probability_mean": 0.8618027057571499,
+            "correct_probability_min": 0.0006400755648448735,
+            "recalled_hidden_rows": 192
+          },
+          "forward_gain": 0.7368027057571499,
+          "pre_reversed": {
+            "correct_probability_mean": 0.06385772254006523,
+            "correct_probability_min": 3.5846658243044883e-06,
+            "recalled_hidden_rows": 192
+          },
+          "natural": {
+            "phase": {
+              "end_tick": 828,
+              "correct_fraction": 0.07291666666666667,
+              "updated_targets": 576,
+              "cost_units": 864,
+              "energy_cost": 0.006750000000000004
+            },
+            "post_reversed": {
+              "correct_probability_mean": 0.08275524908769369,
+              "correct_probability_min": 8.750286248899571e-06,
+              "recalled_hidden_rows": 192
+            },
+            "reversal_gain": 0.018897526547628454
+          },
+          "oracle_exposure": {
+            "phase": {
+              "end_tick": 828,
+              "episodes": 24,
+              "decision_count": 288,
+              "ordinary_terminal_correct_fraction_before_intervention": 0.4722222222222222,
+              "intervened_terminal_correct_fraction": 1.0,
+              "forced_action_probability_mean": 0.47551996335156826,
+              "forced_action_probability_min": 3.5846658243044883e-06,
+              "updated_targets": 576,
+              "oracle_correct_action_enters_subject_path": true,
+              "autonomous_capability_claim": false
+            },
+            "post_reversed": {
+              "correct_probability_mean": 0.913682958931274,
+              "correct_probability_min": 0.5739747266161264,
+              "recalled_hidden_rows": 192
+            },
+            "reversal_gain": 0.8498252363912088
+          }
+        }
+      },
+      "subject_path_uses_oracle_in_intervention_arm": true,
+      "oracle_arm_is_component_test_only": true,
+      "hidden_history_semantics_changed": false,
+      "temperature_changed": false,
+      "temporal_mix_changed": false,
+      "horizon_changed": false,
+      "terminal_or_latest_selector_claimed_autonomous": false
+    }
+  ],
+  "execution": {
+    "assembled_source_shards": 8,
+    "source_shard_sha256": [
+      "904780b9398e11a73c0a6fe646bd9b1ccae823b3d216f2519d28810cfeb42ec7",
+      "ff54d5f36fa4683c08b75c17aaec08d9b68d2d25d5068e734be050258fb3d45a",
+      "12224110960c5cf8c4bc681e8197a1462fbf61638fe5b254a65e9563c013f4ec",
+      "3b098fdfd756dfe860345a3830e9e48d037f97f72c38fd3e02361cab9030097f",
+      "3947ca0a2dd6dae1a607f9ccf88aa809686c414e808cf9b5726427db3d1d4228",
+      "d5716e8db0fefb0354871640d10acf9451a5b1d982a73e5e069b9fa5cb1c15b9",
+      "1a3a1a1248f7d8d7f15036ccb56ec4cd1cab9bb97fa559a1380ba297db205447",
+      "c1b0c10aab0758337a2e7de6b9d7bad2989d683cce4f7882f062c25de587c246"
+    ]
+  },
+  "study_sha256": "5bc859588d3c28a10fe9a3ab12a8c939aa4b4c73939d4c52602dc7634499a312"
+}
