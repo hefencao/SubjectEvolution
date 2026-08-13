@@ -22,6 +22,28 @@ VALIDATION_PROFILES = (
     "release",
 )
 
+
+_FULL_REQUIRED_PREFIXES = (
+    "src/se/runtime/",
+)
+
+_FULL_REQUIRED_EXACT_PATHS = frozenset({
+    "src/se/checkpointing.py",
+    "src/se/config_identity.py",
+    "src/se/random_api.py",
+    "src/se/subject_vm/activation.py",
+    "src/se/subject_vm/config.py",
+    "src/se/subject_vm/feedback_ingress.py",
+    "src/se/subject_vm/feedback_plasticity.py",
+    "src/se/subject_vm/lifecycle.py",
+    "src/se/subject_vm/modulation.py",
+    "src/se/subject_vm/policy_decision_eligibility.py",
+    "src/se/subject_vm/runtime.py",
+    "src/se/subject_vm/storage.py",
+    "src/se/subject_vm/thought_event.py",
+    "src/se/subject_vm/trace.py",
+})
+
 _DOC_TESTS = (
     "tests/test_documentation_governance.py",
     "tests/test_version_consistency.py",
@@ -75,6 +97,27 @@ def _git_changed_paths(project: Path, baseline_ref: str) -> tuple[str, ...]:
     return tuple(sorted(changed))
 
 
+def _full_required_changes(project: Path, baseline_ref: str) -> tuple[str, ...]:
+    changed = _git_changed_paths(project, baseline_ref)
+    return tuple(
+        path
+        for path in changed
+        if path in _FULL_REQUIRED_EXACT_PATHS
+        or any(path.startswith(prefix) for prefix in _FULL_REQUIRED_PREFIXES)
+    )
+
+
+def _assert_profile_covers_impact(project: Path, baseline_ref: str, profile: str) -> None:
+    if profile in {"full", "release"} or not (project / ".git").exists():
+        return
+    required = _full_required_changes(project, baseline_ref)
+    if required:
+        raise ValueError(
+            "shared runtime/checkpoint/config impact requires --profile full; "
+            f"FULL-required changes found: {list(required)}"
+        )
+
+
 def _assert_no_test_parameter_scope(project: Path, baseline_ref: str) -> None:
     changed = _git_changed_paths(project, baseline_ref)
     executable_prefixes = ("src/", "scripts/", "tests/")
@@ -101,11 +144,13 @@ def validation_plan(
     allow_no_tests: bool = False,
     baseline_ref: str = "main",
     test_report: Path | None = None,
+    max_new_batches: int | None = 1,
 ) -> tuple[ValidationStep, ...]:
     project = project.resolve()
     if profile not in VALIDATION_PROFILES:
         raise ValueError(f"unsupported validation profile: {profile!r}")
     explicit = _dedupe(str(Path(item)) for item in tests)
+    _assert_profile_covers_impact(project, baseline_ref, profile)
     if profile in {"parameter", "scoped", "integration"} and not explicit and not allow_no_tests:
         raise ValueError(
             f"{profile} validation requires at least one explicit --test or --allow-no-tests"
@@ -164,6 +209,10 @@ def validation_plan(
             str(full_report),
             "--resume",
         ]
+        if max_new_batches is not None:
+            if int(max_new_batches) < 1:
+                raise ValueError("max_new_batches must be positive when provided")
+            command.extend(("--max-new-batches", str(int(max_new_batches))))
         steps.append(ValidationStep("full-test-shards", tuple(command)))
         return tuple(steps)
     else:  # release

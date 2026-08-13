@@ -95,6 +95,8 @@ def test_full_and_release_are_explicit_escalations() -> None:
     assert full_command[full_command.index("--batch-timeout-seconds") + 1] == "90"
     assert "--report" in full_command
     assert "--resume" in full_command
+    assert "--max-new-batches" in full_command
+    assert full_command[full_command.index("--max-new-batches") + 1] == "1"
     assert _names(release)[-5:] == [
         "version-consistency",
         "full-test-shards",
@@ -102,3 +104,28 @@ def test_full_and_release_are_explicit_escalations() -> None:
         "portable-docs",
         "release-artifact-audit",
     ]
+
+
+def test_integration_rejects_full_required_shared_runtime_change(tmp_path: Path) -> None:
+    project = _parameter_project(tmp_path, "src/se/runtime/example.py")
+    with pytest.raises(ValueError, match="requires --profile full"):
+        validation_plan(
+            project,
+            profile="integration",
+            tests=("tests/test_validation_profiles.py",),
+            baseline_ref="main",
+        )
+    full = validation_plan(project, profile="full", baseline_ref="main")
+    command = next(step.command for step in full if step.name == "full-test-shards")
+    assert "--max-new-batches" in command
+
+
+def test_scoped_rejects_subject_vm_policy_eligibility_change(tmp_path: Path) -> None:
+    project = _parameter_project(tmp_path, "src/se/subject_vm/policy_decision_eligibility.py")
+    with pytest.raises(ValueError, match="FULL-required changes found"):
+        validation_plan(
+            project,
+            profile="scoped",
+            tests=("tests/test_validation_profiles.py",),
+            baseline_ref="main",
+        )

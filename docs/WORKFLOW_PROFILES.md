@@ -30,11 +30,15 @@ se-validate --profile docs
 se-validate --profile parameter --test tests/test_specific_study.py
 se-validate --profile scoped --test tests/test_changed_module.py
 se-validate --profile integration --test tests/test_changed_interface.py
-se-validate --profile full  # 只运行 core suite
+se-validate --profile full --baseline-ref <BASELINE>  # 只运行 core suite；默认每次最多 1 个新 batch，重复同一命令自动 resume，直到 complete=true
 se-validate --profile release
 ```
 
 `parameter/scoped/integration` 必须显式列出直接测试；只有纯参数、纯配置或纯结果数据且没有可执行逻辑变化时，`parameter --allow-no-tests` 才合法。验证报告必须记录所选等级和实际命令，不得声称未执行的等级已经通过。
+
+`se-validate` 对 Git checkout 会按 `--baseline-ref...HEAD` 加未提交变化做 impact guard：一旦触及共享 runtime、Subject VM activation/config/storage/feedback-plasticity/policy-eligibility/checkpoint/random identity 等 FULL-required owner，`DOCS/PARAMETER/SCOPED/INTEGRATION` 必须直接拒绝，禁止用手工不断追加 pytest 文件替代 FULL。focused pytest 只用于定位和直接回归，不构成共享运行时的最终验证。
+
+`FULL` 默认使用 bounded core slices：`se-validate --profile full` 向 `run_test_shards.py` 传 `--max-new-batches 2 --resume`。单次 slice 成功但 report 为 `complete=false` 时，`se-validate` 必须返回“resumable/incomplete”而不是宣称通过；重复同一命令直到同一 report 同时 `complete=true`、`passed=true`，才构成 FULL 通过。需要不同 slice 大小时可显式 `--max-new-batches N`，不得通过去掉 batch deadline 或改成裸全仓 pytest 规避。
 
 ## 3. 何时必须升级验证
 

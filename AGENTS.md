@@ -45,6 +45,8 @@
 
 具体规则和命令由 `docs/WORKFLOW_PROFILES.md` 规定。修改 console entry、依赖、包结构或 `pyproject.toml` 时，仍必须执行所选等级规定的环境同步步骤。
 
+**验证降级硬门**：shared runtime、checkpoint/config、random/identity、Subject VM activation/storage/feedback-plasticity/policy-decision eligibility 等 FULL-required owner 发生变化时，最终验证必须使用 `FULL`。允许先跑少量 focused pytest 定位问题，但禁止通过不断扩大手工 pytest 文件列表来替代 FULL。`se-validate` 必须按 `--baseline-ref` 自动拒绝这种降级。FULL 在外层执行窗口受限环境中必须使用 bounded core slice + `--resume`；单次 `complete=false` checkpoint 不得声称 FULL 已通过。
+
 ## 3. Git 交接合同
 
 每次最终回复都必须给出与集成处置和验证等级相符的具体 Git 命令。分支名和精确提交标题始终必须提供。

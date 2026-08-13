@@ -81,7 +81,7 @@ SubjectEvolution
 │   ├── [DONE-NOT-QUALIFIED] COMM-C8e `16021～16028` directional capacity selection；8/8 transport/demographic valid，final/repeated positive 均 4/8 < 7/8；禁止 response-conditioned redesign
 │   └── [PARKED] delayed-two-cue composition 行为资格；与communication保持正交
 ├── [ENGINEERING] 运行时、工具、测试与打包
-│   ├── [DONE] 测试治理：FULL=core、research/hardware 分层；明确绑定 frozen target/study/formal runner 的历史回归不再伪装成 core。core batch=90s 硬 deadline + process-group descendant cleanup；Git/replay 重子进程测试保持 core 但单文件进程隔离。FULL report 仅在新执行 batch 后增量 checkpoint，`--resume` 不再为 reused batch 反复重写整份报告；兼容 fingerprint/suite/shard/batch/timeout 时续跑，并支持 `--max-new-batches` 主动切片，避免外层执行窗口强杀后才形成断点。已修 GPU partner、T2 `auto→CPU/GPU`、临时目录/checkpoint fixture
+│   ├── [DONE] 测试治理：FULL=core、research/hardware 分层；历史 study/formal runner 回归不再伪装 core。core batch=90s hard deadline + process-group cleanup，Git/replay 重子进程测试单文件隔离；FULL report 新 batch 原子 checkpoint、`--resume` 复用、`--max-new-batches` 主动切片。`se-validate` 现按 baseline impact 对 shared runtime/checkpoint/config/random/identity/Subject-VM activation-storage-feedback-plasticity-policy-eligibility 强制 FULL，禁止手工扩大 pytest 列表代替；FULL 默认每次 1 个新 batch，`complete=false` 只作可续跑断点，直到 complete+passed 才资格。
 │   ├── [DONE] 完整 masked action probability 的 study-only 只读重建
 │   ├── [DONE] beginning/policy-time eligibility 分离
 │   ├── [DONE] lineage/state/common-support 精确分解恒等式
