@@ -26,6 +26,7 @@ from se.subject_vm import (
     validate_subject_vm_config,
 )
 from se.subject_vm.runtime import RUNTIME_SCHEMA_V16
+from se.subject_vm.storage import STORAGE_SCHEMA_V12
 
 
 def _regions() -> tuple[SubjectVMRegionConfig, ...]:
@@ -58,6 +59,7 @@ def _cfg(*, mutate: bool = True, physical: bool = True) -> SubjectVMConfig:
             node_phase_probability=probability,
             node_input_probability=probability,
             node_output_probability=probability,
+            node_modulation_probability=probability,
             edge_expression_probability=probability,
             edge_routing_probability=probability,
             edge_parameter_probability=probability,
@@ -117,6 +119,7 @@ def _structure(runtime: SubjectVMRuntime, row: int = 1) -> dict[str, np.ndarray]
     names = (
         "node_expressed", "node_operator_id", "node_activation_phase",
         "node_input_port", "node_input_gate", "node_output_port", "node_output_gate",
+        "node_modulation_gate",
         "edge_expressed", "edge_source", "edge_target", "edge_forward_gate",
         "edge_delay", "edge_bandwidth", "edge_phase_mask",
     )
@@ -142,6 +145,10 @@ def test_sg06a_config_is_opt_in_and_preserves_prior_canonical_identity() -> None
     validate_subject_vm_config(enabled)
     payload = strip_inactive_extensions(asdict(replace(load_config("configs/mvp_small.json"), subject_vm=disabled)))
     assert "topology_evolution" not in payload["subject_vm"]
+    legacy_enabled = strip_inactive_extensions(
+        asdict(replace(load_config("configs/mvp_small.json"), subject_vm=_cfg(mutate=False, physical=False)))
+    )
+    assert "node_modulation_probability" not in legacy_enabled["subject_vm"]["topology_evolution"]
     assert "reward" not in str(asdict(enabled)).lower()
     assert "value" not in str(asdict(enabled.topology_evolution)).lower()
     base = load_config("configs/mvp_small.json")
@@ -169,6 +176,8 @@ def test_sg06a_clean_graph_birth_mutation_is_identity_derived_and_rng_free() -> 
         assert accounting["inherited_births"] == 1
         assert accounting["mutated_births"] == 1
         assert accounting["node_expression_mutations"] == 1
+        assert accounting["node_modulation_mutations"] == 1
+        assert np.count_nonzero(structure["node_modulation_gate"]) >= 1
         assert accounting["birth_mutation_cost_units"] > 0
         return structure, accounting
 
@@ -189,6 +198,7 @@ def test_sg06a_zero_mutation_is_exact_structural_inheritance() -> None:
     storage.node_input_gate[0, 0] = np.float32(-0.5)
     storage.node_output_port[0, 1] = 4
     storage.node_output_gate[0, 1] = np.float32(0.75)
+    storage.node_modulation_gate[0, 1] = np.float32(-0.33)
     storage.edge_expressed[0, 0] = True
     storage.edge_source[0, 0] = 0
     storage.edge_target[0, 0] = 1
@@ -281,3 +291,31 @@ def test_sg06a_clone_and_v16_runtime_restore_preserve_compatibility() -> None:
         subject_ids=np.array([5001, 5002], dtype=np.uint64),
     )
     assert asdict(restored.topology_evolution_accounting) == asdict(type(restored.topology_evolution_accounting)())
+
+
+def test_sg12c_modulation_gate_current_snapshot_roundtrip_and_v12_compatibility() -> None:
+    cfg = _cfg(mutate=False, physical=False)
+    runtime = _runtime(cfg)
+    storage = runtime.storage
+    assert storage is not None
+    storage.node_expressed[0, 0] = True
+    storage.node_modulation_gate[0, 0] = np.float32(-0.75)
+    storage.validate_internal()
+
+    clone = runtime.clone()
+    assert clone.storage is not None
+    assert float(clone.storage.node_modulation_gate[0, 0]) == -0.75
+
+    legacy = runtime.snapshot_state()
+    legacy["storage"]["schema"] = STORAGE_SCHEMA_V12
+    legacy["storage"]["arrays"].pop("node_modulation_gate")
+    restored = SubjectVMRuntime.restore(
+        cfg,
+        payload=legacy,
+        entity_capacity=2,
+        alive=np.array([True, True], dtype=bool),
+        entity_ids=np.array([1001, 1002], dtype=np.uint64),
+        subject_ids=np.array([5001, 5002], dtype=np.uint64),
+    )
+    assert restored.storage is not None
+    assert np.count_nonzero(restored.storage.node_modulation_gate) == 0

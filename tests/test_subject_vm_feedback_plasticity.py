@@ -13,9 +13,11 @@ from se.subject_vm.config import (
     SUBJECT_VM_ACTIVATION_SCHEMA,
     SUBJECT_VM_ELIGIBILITY_SCHEMA,
     SUBJECT_VM_ELIGIBILITY_TEMPORAL_BASIS_DUAL_SCHEMA,
+    SUBJECT_VM_FEEDBACK_ACTION_WIDTH,
     SUBJECT_VM_FEEDBACK_INGRESS_SCHEMA,
     SUBJECT_VM_FEEDBACK_PLASTICITY_PHYSICAL_COST_SCHEMA,
     SUBJECT_VM_FEEDBACK_PLASTICITY_MODULATION_FACT_CAUSAL_SCHEMA,
+    SUBJECT_VM_FEEDBACK_PLASTICITY_MODULATION_GRAPH_OWNED_SCHEMA,
     SUBJECT_VM_FEEDBACK_PLASTICITY_MODULATION_MEAN_EXPRESSED_SCHEMA,
     SUBJECT_VM_FEEDBACK_PLASTICITY_EVOLUTION_SCHEMA,
     SUBJECT_VM_FEEDBACK_PLASTICITY_SCHEMA,
@@ -208,6 +210,23 @@ def test_modulation_readout_schema_preserves_legacy_identity_and_serializes_opt_
     assert serialized["subject_vm"]["feedback_plasticity"][
         "modulation_readout_schema"
     ] == SUBJECT_VM_FEEDBACK_PLASTICITY_MODULATION_FACT_CAUSAL_SCHEMA
+
+    graph_owned = replace(
+        cfg,
+        feedback_plasticity=replace(
+            cfg.feedback_plasticity,
+            modulation_readout_schema=(
+                SUBJECT_VM_FEEDBACK_PLASTICITY_MODULATION_GRAPH_OWNED_SCHEMA
+            ),
+        ),
+    )
+    validate_subject_vm_config(graph_owned)
+    graph_owned_serialized = strip_disabled_subject_vm_section(
+        {"subject_vm": asdict(graph_owned)}
+    )
+    assert graph_owned_serialized["subject_vm"]["feedback_plasticity"][
+        "modulation_readout_schema"
+    ] == SUBJECT_VM_FEEDBACK_PLASTICITY_MODULATION_GRAPH_OWNED_SCHEMA
 
     explicit_legacy = replace(
         cfg,
@@ -590,3 +609,49 @@ def test_dual_temporal_basis_snapshot_roundtrip_is_exact() -> None:
         "edge_eligibility_temporal_mix",
     ):
         np.testing.assert_array_equal(getattr(restored, name), getattr(storage, name))
+
+
+def test_graph_owned_modulation_gate_excludes_zero_gated_fact_descendants() -> None:
+    base = _cfg(physical=False)
+    cfg = replace(
+        base,
+        feedback_plasticity=replace(
+            base.feedback_plasticity,
+            modulation_readout_schema=(
+                SUBJECT_VM_FEEDBACK_PLASTICITY_MODULATION_GRAPH_OWNED_SCHEMA
+            ),
+        ),
+    )
+
+    def once(*, descendant_gate: float):
+        storage = _storage(cfg)
+        storage.node_feedback_port[0, 1] = np.int16(SUBJECT_VM_FEEDBACK_ACTION_WIDTH)
+        storage.node_feedback_gate[0, 1] = np.float32(4.0)
+        storage.node_activation_phase[0, 1] = np.uint16(0)
+        storage.node_activation_phase[0, 2] = np.uint16(1)
+        storage.node_bias[0, 2] = np.float32(0.0)
+        storage.edge_delay[0, 0] = np.uint16(1)
+        storage.node_modulation_gate[0, 1] = np.float32(1.0)
+        storage.node_modulation_gate[0, 2] = np.float32(descendant_gate)
+        storage.edge_expressed[0, 1] = True
+        storage.edge_source[0, 1] = np.int32(1)
+        storage.edge_target[0, 1] = np.int32(2)
+        storage.edge_forward_gate[0, 1] = np.float32(-1.0)
+        storage.edge_delay[0, 1] = np.uint16(0)
+        storage.edge_bandwidth[0, 1] = np.float32(8.0)
+        storage.edge_phase_mask[0, 1] = ACTIVATION_PHASE_MASK
+        storage.validate_internal()
+        width = subject_vm_feedback_event_width(cfg.feedback_ingress)
+        feedback = np.zeros((1, width), dtype=np.float32)
+        feedback[0, SUBJECT_VM_FEEDBACK_ACTION_WIDTH] = np.float32(1.0)
+        result = _activate(storage, feedback)
+        assert result.feedback_plasticity is not None
+        return result.feedback_plasticity
+
+    unowned = once(descendant_gate=0.0)
+    coowned = once(descendant_gate=1.0)
+    assert unowned.feedback_routed.tolist() == [True]
+    assert float(unowned.modulation[0]) == pytest.approx(4.0)
+    assert float(coowned.modulation[0]) == pytest.approx(0.0)
+    assert int(unowned.updated_edges[0]) == 1
+    assert int(coowned.updated_edges[0]) == 0

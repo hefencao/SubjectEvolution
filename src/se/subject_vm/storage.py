@@ -37,7 +37,8 @@ STORAGE_SCHEMA_V8 = "se-subject-vm-storage-v8"
 STORAGE_SCHEMA_V9 = "se-subject-vm-storage-v9"
 STORAGE_SCHEMA_V10 = "se-subject-vm-storage-v10"
 STORAGE_SCHEMA_V11 = "se-subject-vm-storage-v11"
-STORAGE_SCHEMA = "se-subject-vm-storage-v12"
+STORAGE_SCHEMA_V12 = "se-subject-vm-storage-v12"
+STORAGE_SCHEMA = "se-subject-vm-storage-v13"
 ACTIVATION_PHASE_MASK = np.uint8(1)
 LOCAL_ELIGIBILITY_FLAG = np.uint8(1)
 SUPPORTED_PLASTICITY_FLAGS = np.uint8(LOCAL_ELIGIBILITY_FLAG)
@@ -97,6 +98,10 @@ class SubjectVMStorage:
         self.node_input_gate = np.zeros((e, n), dtype=np.float32)
         self.node_output_port = np.full((e, n), -1, dtype=np.int16)
         self.node_output_gate = np.zeros((e, n), dtype=np.float32)
+        # Heritable graph-owned feedback-modulation readout weight. Zero means
+        # the node participates in ordinary computation but does not own the
+        # explicit modulation readout.
+        self.node_modulation_gate = np.zeros((e, n), dtype=np.float32)
         self.node_trace_port = np.full((e, n), -1, dtype=np.int16)
         self.node_trace_gate = np.zeros((e, n), dtype=np.float32)
         self.node_signal_port = np.full((e, n), -1, dtype=np.int16)
@@ -227,6 +232,7 @@ class SubjectVMStorage:
         self.node_input_gate[rows] = 0.0
         self.node_output_port[rows] = -1
         self.node_output_gate[rows] = 0.0
+        self.node_modulation_gate[rows] = 0.0
         self.node_trace_port[rows] = -1
         self.node_trace_gate[rows] = 0.0
         self.node_signal_port[rows] = -1
@@ -326,6 +332,7 @@ class SubjectVMStorage:
             "node_input_gate",
             "node_output_port",
             "node_output_gate",
+            "node_modulation_gate",
             "node_trace_port",
             "node_trace_gate",
             "node_signal_port",
@@ -445,6 +452,7 @@ class SubjectVMStorage:
         names = cls.stage7_snapshot_array_names()
         insertion = names.index("node_recall_port")
         return names[:insertion] + (
+            "node_modulation_gate",
             "node_learned_bias_delta",
             "node_feedback_port",
             "node_feedback_gate",
@@ -488,7 +496,7 @@ class SubjectVMStorage:
     ) -> "SubjectVMStorage":
         schema = payload.get("schema")
         if schema not in {
-            STORAGE_SCHEMA, STORAGE_SCHEMA_V11, STORAGE_SCHEMA_V10, STORAGE_SCHEMA_V9, STORAGE_SCHEMA_V8, STORAGE_SCHEMA_V7, STORAGE_SCHEMA_V6, STORAGE_SCHEMA_V5, STORAGE_SCHEMA_V4, STORAGE_SCHEMA_V3, STORAGE_SCHEMA_V2, STORAGE_SCHEMA_V1
+            STORAGE_SCHEMA, STORAGE_SCHEMA_V12, STORAGE_SCHEMA_V11, STORAGE_SCHEMA_V10, STORAGE_SCHEMA_V9, STORAGE_SCHEMA_V8, STORAGE_SCHEMA_V7, STORAGE_SCHEMA_V6, STORAGE_SCHEMA_V5, STORAGE_SCHEMA_V4, STORAGE_SCHEMA_V3, STORAGE_SCHEMA_V2, STORAGE_SCHEMA_V1
         }:
             raise ValueError("unsupported subject_vm storage snapshot schema")
         if schema == STORAGE_SCHEMA_V1 and cfg.activation_enabled:
@@ -556,6 +564,8 @@ class SubjectVMStorage:
             })
         else:
             names = result.snapshot_array_names()
+        if schema != STORAGE_SCHEMA:
+            names = tuple(name for name in names if name != "node_modulation_gate")
         for name in names:
             if name not in arrays:
                 raise ValueError(f"subject_vm checkpoint is missing array {name}")
@@ -667,6 +677,7 @@ class SubjectVMStorage:
             "node_retention",
             "node_input_gate",
             "node_output_gate",
+            "node_modulation_gate",
             "node_trace_gate",
             "node_recall_gate",
             "node_feedback_gate",

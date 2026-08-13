@@ -1,0 +1,1162 @@
+{
+  "schema": "se-subject-vm-graph-owned-modulation-readout-g12c-v1",
+  "status": "QUALIFIED-GRAPH-OWNED-MODULATION-READOUT-SUBSTRATE-CONTROL",
+  "shared_runtime_candidate": true,
+  "same_initial_policy_decision_all_arms": true,
+  "readout_formula": "sum(gate_i * state_i) / sum(abs(gate_i)) over fact-causal nodes with nonzero node_modulation_gate",
+  "objective_fact_is_value_authority": false,
+  "observer_or_selector_in_subject_path": false,
+  "arms": {
+    "legacy_zero_action_readers": {
+      "arm": "legacy-zero-action-readers",
+      "readout_schema": "mean-expressed-v1",
+      "objective_outcome": 0.0,
+      "fact_interpretation_gate": 8.0,
+      "fact_readout_gate": 0.0,
+      "mirror_present": false,
+      "mirror_readout_gate": 0.0,
+      "sampled_actions": [
+        0,
+        3,
+        0,
+        2,
+        2,
+        0,
+        0,
+        2
+      ],
+      "initial_logits": [
+        [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ]
+      ],
+      "routed_rows": 8,
+      "modulation": [
+        0.1666666716337204,
+        0.1666666716337204,
+        0.1666666716337204,
+        0.1666666716337204,
+        0.1666666716337204,
+        0.1666666716337204,
+        0.1666666716337204,
+        0.1666666716337204
+      ],
+      "modulation_mean": 0.1666666716337204,
+      "updated_edges": 16,
+      "learned_edge_delta_abs_sum": 0.21249999897554517
+    },
+    "fact_causal_zero_action_readers": {
+      "arm": "fact-causal-zero-action-readers",
+      "readout_schema": "non-action-feedback-causal-subgraph-mean-v1",
+      "objective_outcome": 0.0,
+      "fact_interpretation_gate": 8.0,
+      "fact_readout_gate": 0.0,
+      "mirror_present": false,
+      "mirror_readout_gate": 0.0,
+      "sampled_actions": [
+        0,
+        3,
+        0,
+        2,
+        2,
+        0,
+        0,
+        2
+      ],
+      "initial_logits": [
+        [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ]
+      ],
+      "routed_rows": 0,
+      "modulation": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "modulation_mean": 0.0,
+      "updated_edges": 0,
+      "learned_edge_delta_abs_sum": 0.0
+    },
+    "graph_owned_zero_action_readers": {
+      "arm": "graph-owned-zero-action-readers",
+      "readout_schema": "fact-causal-node-gated-readout-v1",
+      "objective_outcome": 0.0,
+      "fact_interpretation_gate": 8.0,
+      "fact_readout_gate": 1.0,
+      "mirror_present": false,
+      "mirror_readout_gate": 0.0,
+      "sampled_actions": [
+        0,
+        3,
+        0,
+        2,
+        2,
+        0,
+        0,
+        2
+      ],
+      "initial_logits": [
+        [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ]
+      ],
+      "routed_rows": 0,
+      "modulation": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "modulation_mean": 0.0,
+      "updated_edges": 0,
+      "learned_edge_delta_abs_sum": 0.0
+    },
+    "fact_causal_positive_mirror": {
+      "arm": "fact-causal-positive-mirror",
+      "readout_schema": "non-action-feedback-causal-subgraph-mean-v1",
+      "objective_outcome": 1.0,
+      "fact_interpretation_gate": 8.0,
+      "fact_readout_gate": 0.0,
+      "mirror_present": true,
+      "mirror_readout_gate": 0.0,
+      "sampled_actions": [
+        0,
+        3,
+        0,
+        2,
+        2,
+        0,
+        0,
+        2
+      ],
+      "initial_logits": [
+        [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ]
+      ],
+      "routed_rows": 8,
+      "modulation": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "modulation_mean": 0.0,
+      "updated_edges": 0,
+      "learned_edge_delta_abs_sum": 0.0
+    },
+    "graph_owned_positive_root": {
+      "arm": "graph-owned-positive-root",
+      "readout_schema": "fact-causal-node-gated-readout-v1",
+      "objective_outcome": 1.0,
+      "fact_interpretation_gate": 8.0,
+      "fact_readout_gate": 1.0,
+      "mirror_present": false,
+      "mirror_readout_gate": 0.0,
+      "sampled_actions": [
+        0,
+        3,
+        0,
+        2,
+        2,
+        0,
+        0,
+        2
+      ],
+      "initial_logits": [
+        [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ]
+      ],
+      "routed_rows": 8,
+      "modulation": [
+        4.0,
+        4.0,
+        4.0,
+        4.0,
+        4.0,
+        4.0,
+        4.0,
+        4.0
+      ],
+      "modulation_mean": 4.0,
+      "updated_edges": 16,
+      "learned_edge_delta_abs_sum": 2.550000086426735
+    },
+    "graph_owned_positive_unowned_mirror": {
+      "arm": "graph-owned-positive-unowned-mirror",
+      "readout_schema": "fact-causal-node-gated-readout-v1",
+      "objective_outcome": 1.0,
+      "fact_interpretation_gate": 8.0,
+      "fact_readout_gate": 1.0,
+      "mirror_present": true,
+      "mirror_readout_gate": 0.0,
+      "sampled_actions": [
+        0,
+        3,
+        0,
+        2,
+        2,
+        0,
+        0,
+        2
+      ],
+      "initial_logits": [
+        [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ]
+      ],
+      "routed_rows": 8,
+      "modulation": [
+        4.0,
+        4.0,
+        4.0,
+        4.0,
+        4.0,
+        4.0,
+        4.0,
+        4.0
+      ],
+      "modulation_mean": 4.0,
+      "updated_edges": 16,
+      "learned_edge_delta_abs_sum": 2.550000086426735
+    },
+    "graph_owned_positive_owned_mirror": {
+      "arm": "graph-owned-positive-owned-mirror",
+      "readout_schema": "fact-causal-node-gated-readout-v1",
+      "objective_outcome": 1.0,
+      "fact_interpretation_gate": 8.0,
+      "fact_readout_gate": 1.0,
+      "mirror_present": true,
+      "mirror_readout_gate": 1.0,
+      "sampled_actions": [
+        0,
+        3,
+        0,
+        2,
+        2,
+        0,
+        0,
+        2
+      ],
+      "initial_logits": [
+        [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ]
+      ],
+      "routed_rows": 8,
+      "modulation": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "modulation_mean": 0.0,
+      "updated_edges": 0,
+      "learned_edge_delta_abs_sum": 0.0
+    },
+    "graph_owned_negative_root": {
+      "arm": "graph-owned-negative-root",
+      "readout_schema": "fact-causal-node-gated-readout-v1",
+      "objective_outcome": -1.0,
+      "fact_interpretation_gate": 8.0,
+      "fact_readout_gate": 1.0,
+      "mirror_present": false,
+      "mirror_readout_gate": 0.0,
+      "sampled_actions": [
+        0,
+        3,
+        0,
+        2,
+        2,
+        0,
+        0,
+        2
+      ],
+      "initial_logits": [
+        [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ]
+      ],
+      "routed_rows": 8,
+      "modulation": [
+        -4.0,
+        -4.0,
+        -4.0,
+        -4.0,
+        -4.0,
+        -4.0,
+        -4.0,
+        -4.0
+      ],
+      "modulation_mean": -4.0,
+      "updated_edges": 16,
+      "learned_edge_delta_abs_sum": 2.550000086426735
+    },
+    "graph_owned_positive_inverted_fact_gate": {
+      "arm": "graph-owned-positive-inverted-fact-gate",
+      "readout_schema": "fact-causal-node-gated-readout-v1",
+      "objective_outcome": 1.0,
+      "fact_interpretation_gate": -8.0,
+      "fact_readout_gate": 1.0,
+      "mirror_present": false,
+      "mirror_readout_gate": 0.0,
+      "sampled_actions": [
+        0,
+        3,
+        0,
+        2,
+        2,
+        0,
+        0,
+        2
+      ],
+      "initial_logits": [
+        [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ]
+      ],
+      "routed_rows": 8,
+      "modulation": [
+        -4.0,
+        -4.0,
+        -4.0,
+        -4.0,
+        -4.0,
+        -4.0,
+        -4.0,
+        -4.0
+      ],
+      "modulation_mean": -4.0,
+      "updated_edges": 16,
+      "learned_edge_delta_abs_sum": 2.550000086426735
+    },
+    "graph_owned_positive_inverted_readout_gate": {
+      "arm": "graph-owned-positive-inverted-readout-gate",
+      "readout_schema": "fact-causal-node-gated-readout-v1",
+      "objective_outcome": 1.0,
+      "fact_interpretation_gate": 8.0,
+      "fact_readout_gate": -1.0,
+      "mirror_present": false,
+      "mirror_readout_gate": 0.0,
+      "sampled_actions": [
+        0,
+        3,
+        0,
+        2,
+        2,
+        0,
+        0,
+        2
+      ],
+      "initial_logits": [
+        [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ]
+      ],
+      "routed_rows": 8,
+      "modulation": [
+        -4.0,
+        -4.0,
+        -4.0,
+        -4.0,
+        -4.0,
+        -4.0,
+        -4.0,
+        -4.0
+      ],
+      "modulation_mean": -4.0,
+      "updated_edges": 16,
+      "learned_edge_delta_abs_sum": 2.550000086426735
+    }
+  },
+  "claim": "A heritable graph node gate can own the modulation readout without making every fact-causal descendant an implicit co-owner; zero-gated downstream computation is behaviorally present but readout-neutral, while graph feedback/readout gate signs retain endogenous value interpretation."
+}

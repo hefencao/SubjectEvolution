@@ -138,7 +138,7 @@ material-interest 与 transferred-knowledge 机制保留为固定认知比较基
 
 Subject VM 是一个由稳定主体拥有的、内部带分区的统一 node/edge graph。区域可以提供初始塑形偏置，但不是彼此独立的语义网络，也不构成对认知、角色、利益或价值的证据。
 
-当前图使用固定 topology 和有限状态。topology mutation、region-capacity evolution、developmental expression、migration 与永久 retention 均未获授权。
+当前图使用固定容量和有限状态；已有 opt-in、bounded、birth-time generic topology evolution，可对普通 node/edge structure 形成可遗传 standing variation。region-capacity evolution、developmental migration 与永久 retention 仍未获授权。
 
 ### 7.2 Activation 边界
 
@@ -151,14 +151,14 @@ action system 继续拥有 feasibility mask、categorical sampling、intent 与 
 ```text
 prior graph/action eligibility
 + later ordinary feedback routed through node_feedback_port/gate
-→ same graph state / fixed modulation baseline
+→ same graph state / versioned modulation readout
 → bounded lifetime learned deltas
 → future graph computation
 ```
 
 遗传 base `node_bias/edge_forward_gate` 与 lifetime `node_learned_bias_delta/edge_learned_forward_gate_delta` 分离。eligibility 可以使用普通 local activity trace，或显式 sampled-policy decision trace；sampled-policy trace 只在 ordinary categorical Action 已提交后记录该 policy event 的 causal score/同 tick graph ancestry，不读取 outcome、value、A7、ThoughtEvent selector 或历史 winner。
 
-默认兼容配置保持旧 schema；显式 temporal basis、interaction-family routing、sampled-policy ancestry 等扩展必须进入 normalized config/checkpoint identity。任何实验是否资格化某种学习/归因结论不属于架构文档，统一见 `docs/results/`。
+默认兼容配置保持旧 schema；显式 temporal basis、interaction-family routing、sampled-policy ancestry 与 modulation-readout schema 等扩展必须进入 normalized config/checkpoint identity。SG-12C 新候选把 modulation readout weight 作为普通节点结构字段 `node_modulation_gate`：默认零、随结构继承，并可由 generic topology birth mutation 产生/改变；它不把 Objective-Fact 本身变成 value label。任何实验是否资格化某种学习/归因结论不属于架构文档，统一见 `docs/results/`。
 
 ### 7.3 长期事件 trace
 

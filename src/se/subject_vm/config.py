@@ -75,6 +75,7 @@ SUBJECT_VM_FEEDBACK_PLASTICITY_DISABLED_SCHEMA = "disabled"
 SUBJECT_VM_FEEDBACK_PLASTICITY_SCHEMA = "distributed-endogenous-feedback-plasticity-v1"
 SUBJECT_VM_FEEDBACK_PLASTICITY_MODULATION_MEAN_EXPRESSED_SCHEMA = "mean-expressed-v1"
 SUBJECT_VM_FEEDBACK_PLASTICITY_MODULATION_FACT_CAUSAL_SCHEMA = "non-action-feedback-causal-subgraph-mean-v1"
+SUBJECT_VM_FEEDBACK_PLASTICITY_MODULATION_GRAPH_OWNED_SCHEMA = "fact-causal-node-gated-readout-v1"
 SUBJECT_VM_FEEDBACK_PLASTICITY_ELIGIBILITY_LOCAL_SCHEMA = "local-activity-v1"
 SUBJECT_VM_FEEDBACK_PLASTICITY_ELIGIBILITY_POLICY_DECISION_SCHEMA = "sampled-policy-decision-v1"
 SUBJECT_VM_FEEDBACK_PLASTICITY_EVOLUTION_DISABLED_SCHEMA = "disabled"
@@ -691,8 +692,9 @@ class SubjectVMTopologyEvolutionConfig:
     """SG-06A role-neutral bounded birth evolution of generic graph structure.
 
     Specialized recall/feedback/signal/target ports keep their existing owners.
-    This contract mutates only generic node expression/operator/phase/input/output
-    and ordinary edge expression/routing/parameters.
+    This contract mutates generic node expression/operator/phase/input/output,
+    graph-owned modulation-readout weight, and ordinary edge
+    expression/routing/parameters.
     """
 
     schema: str = SUBJECT_VM_TOPOLOGY_EVOLUTION_DISABLED_SCHEMA
@@ -703,6 +705,7 @@ class SubjectVMTopologyEvolutionConfig:
     node_phase_probability: float = 0.0
     node_input_probability: float = 0.0
     node_output_probability: float = 0.0
+    node_modulation_probability: float = 0.0
     edge_expression_probability: float = 0.0
     edge_routing_probability: float = 0.0
     edge_parameter_probability: float = 0.0
@@ -1655,6 +1658,7 @@ def _load_topology_evolution_config(raw: Any) -> SubjectVMTopologyEvolutionConfi
         "schema", "enabled", "mutation_probability",
         "node_expression_probability", "node_operator_probability",
         "node_phase_probability", "node_input_probability", "node_output_probability",
+        "node_modulation_probability",
         "edge_expression_probability", "edge_routing_probability",
         "edge_parameter_probability", "gate_mutation_std", "gate_min", "gate_max",
         "bandwidth_mutation_std", "bandwidth_min", "bandwidth_max",
@@ -1674,6 +1678,7 @@ def _load_topology_evolution_config(raw: Any) -> SubjectVMTopologyEvolutionConfi
         node_phase_probability=float(raw.get("node_phase_probability", 0.0)),
         node_input_probability=float(raw.get("node_input_probability", 0.0)),
         node_output_probability=float(raw.get("node_output_probability", 0.0)),
+        node_modulation_probability=float(raw.get("node_modulation_probability", 0.0)),
         edge_expression_probability=float(raw.get("edge_expression_probability", 0.0)),
         edge_routing_probability=float(raw.get("edge_routing_probability", 0.0)),
         edge_parameter_probability=float(raw.get("edge_parameter_probability", 0.0)),
@@ -2346,6 +2351,7 @@ def _validate_topology_evolution(cfg: SubjectVMTopologyEvolutionConfig, *, subje
     for name in (
         "mutation_probability", "node_expression_probability", "node_operator_probability",
         "node_phase_probability", "node_input_probability", "node_output_probability",
+        "node_modulation_probability",
         "edge_expression_probability", "edge_routing_probability", "edge_parameter_probability",
     ):
         value = float(getattr(cfg, name))
@@ -2459,6 +2465,7 @@ def _validate_feedback_plasticity(cfg: SubjectVMFeedbackPlasticityConfig) -> Non
     if cfg.modulation_readout_schema not in {
         SUBJECT_VM_FEEDBACK_PLASTICITY_MODULATION_MEAN_EXPRESSED_SCHEMA,
         SUBJECT_VM_FEEDBACK_PLASTICITY_MODULATION_FACT_CAUSAL_SCHEMA,
+        SUBJECT_VM_FEEDBACK_PLASTICITY_MODULATION_GRAPH_OWNED_SCHEMA,
     }:
         raise ValueError("subject_vm feedback plasticity modulation_readout_schema is unsupported")
     if not 0.0 < float(cfg.step_scale) <= 1.0:
@@ -3144,6 +3151,7 @@ def _disabled_topology_evolution_payload(value: Any) -> bool:
         and float(value.get("node_phase_probability", 0.0)) == 0.0
         and float(value.get("node_input_probability", 0.0)) == 0.0
         and float(value.get("node_output_probability", 0.0)) == 0.0
+        and float(value.get("node_modulation_probability", 0.0)) == 0.0
         and float(value.get("edge_expression_probability", 0.0)) == 0.0
         and float(value.get("edge_routing_probability", 0.0)) == 0.0
         and float(value.get("edge_parameter_probability", 0.0)) == 0.0
@@ -3431,6 +3439,12 @@ def strip_disabled_subject_vm_section(payload: dict[str, Any]) -> dict[str, Any]
         section.get("thought_event")
     ):
         section.pop("thought_event", None)
+    if isinstance(section, dict):
+        topology_section = section.get("topology_evolution")
+        if isinstance(topology_section, dict) and float(
+            topology_section.get("node_modulation_probability", 0.0)
+        ) == 0.0:
+            topology_section.pop("node_modulation_probability", None)
     if isinstance(section, dict) and _disabled_topology_evolution_payload(
         section.get("topology_evolution")
     ):
@@ -3519,6 +3533,7 @@ __all__ = [
     "SUBJECT_VM_POLICY_DECISION_ELIGIBILITY_ANCESTRY_SCHEMA",
     "SUBJECT_VM_FEEDBACK_PLASTICITY_MODULATION_MEAN_EXPRESSED_SCHEMA",
     "SUBJECT_VM_FEEDBACK_PLASTICITY_MODULATION_FACT_CAUSAL_SCHEMA",
+    "SUBJECT_VM_FEEDBACK_PLASTICITY_MODULATION_GRAPH_OWNED_SCHEMA",
     "SUBJECT_VM_FEEDBACK_PLASTICITY_ELIGIBILITY_LOCAL_SCHEMA",
     "SUBJECT_VM_FEEDBACK_PLASTICITY_ELIGIBILITY_POLICY_DECISION_SCHEMA",
     "SUBJECT_VM_TOPOLOGY_EVOLUTION_DISABLED_SCHEMA",

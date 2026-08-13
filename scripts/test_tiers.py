@@ -57,6 +57,7 @@ _RESEARCH_EXACT = {
     "test_subject_vm_feedback_relation_reachability.py",
     "test_subject_vm_feedback_structure_interaction_probe.py",
     "test_subject_vm_topology_evolution_sg06a_source_health.py",
+    "test_subject_vm_graph_owned_modulation_readout_g12c.py",
 }
 
 _HARDWARE_EXACT = {"test_parity.py"}

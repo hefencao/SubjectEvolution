@@ -4,10 +4,10 @@
 
 ## 当前迭代身份
 
-- 当前科学链已推进到 **SG-12B fact-causal descendant ownership diagnostic**；SG-11G4 static Action recoding / reversal negative、G5/G6 diagnosis 与 G8 exposure component 资格继续冻结。G9/G10/G11 三条 task-agnostic exposure/component development 路线均按 negative/HOLD 停止，未进入 main shared runtime；SG-12 已资格化 legacy `mean(expressed node_state)` 的 ownership coupling。SG-12A 已证明 opt-in fact-causal readout 可阻断 zero-fact Action-only lifetime write，同时保留由普通 graph gate 决定符号的 Objective-Fact modulation；shared config/runtime change 已完成 bounded FULL `15/15` 且晋升 main，当前可作为显式 opt-in architecture control；工程验证链继续保留 `12b18282` bounded-FULL impact guard。
+- 当前科学链已推进到 **SG-12C graph-owned modulation readout substrate control（bounded FULL `16/16` 已通过，当前可用 opt-in control）**；SG-11G4 static Action recoding / reversal negative、G5/G6 diagnosis 与 G8 exposure component 资格继续冻结。G9/G10/G11 三条 task-agnostic exposure/component development 路线均按 negative/HOLD 停止，未进入 main shared runtime；SG-12 已资格化 legacy `mean(expressed node_state)` 的 ownership coupling。SG-12A 已证明 opt-in fact-causal readout 可阻断 zero-fact Action-only lifetime write，同时保留由普通 graph gate 决定符号的 Objective-Fact modulation；shared config/runtime change 已完成 bounded FULL `15/15` 且晋升 main，当前可作为显式 opt-in architecture control；工程验证链继续保留 `12b18282` bounded-FULL impact guard。
 - 统一 Subject Graph 是当前被验证对象：observation / retained node state / Thought recall / ordinary feedback 进入同一 graph，graph 同时产生 Thought/Action，并由现有 policy eligibility + feedback plasticity 形成 lifetime learned deltas。
 - 探针/select 只能 observer-side 或用于“select 已知后的 downstream component”；不得参与 autonomous attribution / value / learning 本身。
-- `mean-expressed-v1` modulation 保持历史兼容默认，G0～G8 冻结结果不重解释；**SG-12 已独立证明该默认会让 non-value Action-feedback/computation state 在 zero Objective-Fact 下触发 lifetime update**。SG-12A 新增 opt-in `non-action-feedback-causal-subgraph-mean-v1`，只允许本 tick 非零基础 Objective-Fact 建立 modulation causal root，Action-only 与 extended interaction carrier 均不能单独建立 root；Objective-Fact 本身仍不是 good/bad label。single-latest/single-coordinate Thought recall 仍是当前有界 bootstrap，不等同 multi-head。
+- `mean-expressed-v1` modulation 保持历史兼容默认，G0～G8 冻结结果不重解释；**SG-12 已独立证明该默认会让 non-value Action-feedback/computation state 在 zero Objective-Fact 下触发 lifetime update**。SG-12A 新增 opt-in `non-action-feedback-causal-subgraph-mean-v1`，只允许本 tick 非零基础 Objective-Fact 建立 modulation causal root；SG-12C `fact-causal-node-gated-readout-v1` 进一步以可遗传/可变 `node_modulation_gate` 显式拥有 readout，zero-gated downstream computation 不自动成为 co-owner；bounded FULL `16/16` 已通过。Objective-Fact 本身仍不是 good/bad label；该 schema 现在可作为显式 opt-in architecture control。single-latest/single-coordinate Thought recall 仍是当前有界 bootstrap，不等同 multi-head。
 - G0～G6、G8 的完整数值、source count、SHA 和正式资格只在 `docs/results/THOUGHT_EVENT_RESULTS.md` 维护；G7 仅为 development HOLD，不是正式资格；本页只记录当前状态。
 
 ## 类型化任务进度树
@@ -33,7 +33,8 @@ SubjectEvolution
 │           ├── [DONE-QUALIFIED-DIAGNOSTIC] SG-12 global modulation ownership：zero objective fact + output-disconnected Action reader 可产生 nonzero modulation 与 lifetime update
 │           ├── [DONE-QUALIFIED-ARCH-CONTROL / FULL-PASSED] SG-12A fact-causal modulation readout：zero-fact Action-only write 被隔离；±fact 与 graph-gate sign control 保留；shared promotion 已完成 bounded FULL `15/15`
 │           ├── [HOLD-DEVELOPMENT] G13 fact-causal lose-shift：capacity-matched control 未保留 forward source health，treatment 未运行/未调参；HOLD 源码只在 exploration branch
-│           └── [DONE-QUALIFIED-DIAGNOSTIC] SG-12B fact-causal descendant ownership：仅加 output-disconnected/non-plastic fact descendant 即可把同一 +fact modulation `+4→0`、lifetime write `16→0`
+│           ├── [DONE-QUALIFIED-DIAGNOSTIC] SG-12B fact-causal descendant ownership：仅加 output-disconnected/non-plastic fact descendant 即可把同一 +fact modulation `+4→0`、lifetime write `16→0`
+│           └── [QUALIFIED-CONTROL] SG-12C graph-owned modulation readout：component control + storage/config/lifecycle bounded FULL `16/16` 已通过
 ├── [BRANCH-EXP]
 │   └── [FROZEN/HISTORY] T2～T29 等既有分支实验；完整结论只查 results ledger
 ├── [PARAM-EXP]
@@ -45,7 +46,7 @@ SubjectEvolution
 │   ├── [DONE-SUBSTRATE] SUBJ-OI1 / OM1 / OA1 ordinary interaction/action owners
 │   ├── [DONE] ThoughtEvent T1～T13、communication substrate、feedback ingress/plasticity 基础能力
 │   ├── [BLOCKED] multi-history / multi-head recall 与更一般 temporal memory
-│   └── [NEXT] SG-12C 先建立真正 graph-owned modulation readout owner，解除“所有 fact descendants 自动共同拥有 value readout”的剩余耦合；不得借此修改 exposure/temporal eligibility
+│   └── [NEXT] 在 SG-12C graph-owned modulation readout 下重新审查 SG-11 endogenous exposure；仍不得与 temporal eligibility 同轮混合
 ├── [ENGINEERING]
 │   ├── [DONE] test tier：FULL=core；research/hardware 分离
 │   ├── [DONE] shared-runtime impact guard：不能用 scoped/integration 代替 FULL
@@ -102,3 +103,8 @@ shared runtime / checkpoint / config / Subject VM activation/storage/feedback-pl
 | 分支/验证/promotion/replay 操作 | `docs/WORKFLOW_PROFILES.md` |
 | test tier / bounded FULL | `docs/TESTING.md` |
 | 当前迭代设计记录 | `docs/迭代/` |
+
+
+### SG-12C：graph-owned modulation readout substrate control
+
+SG-12C 只处理 SG-12B 已资格化的 readout-owner 泄漏。新增普通节点结构字段 `node_modulation_gate`；该字段默认 `0`、随结构遗传，并可由 generic topology birth mutation 改变。SG-12A 的 Objective-Fact causal-root mask 不变；新 readout 在 causal mask 内对非零 owner gate 做 `Σ(gate·state)/Σ|gate|`。component control 中，SG-12B 的 `mirror=-fact` descendant 在 readout gate=`0` 时与 root-only arm 的 modulation/update 完全一致；只有显式给 mirror 非零 owner gate 时它才参与并可抵消 modulation。反转普通 fact ingress gate或 readout gate都能在同一 Objective-Fact 下反转 modulation sign。该结果资格化 graph-owned modulation readout substrate/control；shared config/storage/lifecycle semantics 已完成 bounded FULL `16/16`，因此该 schema 现在可作为显式 opt-in architecture control。它仍不等于 evolved value interpretation，也不等于 autonomous exposure。

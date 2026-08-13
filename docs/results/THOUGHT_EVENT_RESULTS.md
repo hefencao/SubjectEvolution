@@ -795,3 +795,16 @@ SG-12B 因此只做最小 ownership diagnostic：两臂使用完全相同的 `+1
 正式状态冻结为 `QUALIFIED-FACT-CAUSAL-DESCENDANT-OWNERSHIP-COUPLING`。合法结论是：**SG-12A 的 causal-root gate 是必要但不充分的 ownership separation；只要 readout 仍对全部 zero-delay fact descendants 求 mean，普通 downstream graph computation 即使不接 Action output、不可塑，也能改变 lifetime value modulation/write。** 该结果不授权 root-only/latest selector；下一 architecture candidate 必须让 modulation readout 本身成为 Subject Graph 可拥有的明确 substrate，同时保留 Objective-Fact 只是客观 causal input 的边界。
 
 - result file SHA-256：`169bc5db1c58e0b286826cf44803111410a1881930468382a9c3f3870c09312e`。
+
+
+## SG-12C：graph-owned modulation readout substrate control
+
+SG-12C 只改变 modulation readout ownership，不改变 categorical policy、Action exposure、sampled-policy eligibility、temporal basis、learning rate、Objective-Fact 定义或历史 selector。新增 `node_modulation_gate` 作为普通 Subject Graph 节点结构字段：默认 `0`、随 structural inheritance 复制，并可由 generic topology birth mutation 产生/改变。SG-12A 的基础 Objective-Fact causal-root / zero-delay causal mask 保持不变；新 readout 只对 causal mask 内非零 owner gate 做 `Σ(gate·state)/Σ|gate|`。
+
+component control 的 initial logits / sampled Actions 全部 exact-match。关键结果：legacy zero-fact Action readers 仍产生 modulation mean=`0.1666666716337204` 与 lifetime write；SG-12A 与 SG-12C 的 zero-fact arm 均严格 modulation/update=`0`。同一 +fact 下，graph-owned root-only arm modulation=`+4.0`、updated edges=`16`、learned-edge delta L1=`2.550000086426735`；增加 SG-12B 的 `mirror=-fact` descendant 且 mirror readout gate=`0` 时三项数值与 root-only **完全相同**；仅把 mirror readout gate 改为 `1` 后 modulation=`0`、update=`0`。negative fact、同一 positive fact + 反向 graph feedback gate、同一 positive fact + 反向 readout gate 三种 arm 的 modulation 均为 `-4.0`。
+
+shared storage/config/lifecycle/runtime 变更随后通过 bounded FULL：`16/16` core batches，`complete=true && passed=true`，source fingerprint=`64eced384e84c491079b4d288f2de74dd5a9472ca8cafa2163b03547ed8327c1`。因此 `fact-causal-node-gated-readout-v1` 可作为显式 opt-in architecture control；这仍不证明 evolved value interpretation 或 autonomous exposure。
+
+component 状态冻结为 `QUALIFIED-GRAPH-OWNED-MODULATION-READOUT-SUBSTRATE-CONTROL`。合法结论是：**Subject Graph 可以用可遗传/可变的节点结构 gate 显式拥有 modulation readout，而不让每个 fact-causal downstream computation 自动成为 co-owner；Objective-Fact 仍只是 causal input，value sign 仍由 graph structure 决定。** 该结论不证明 evolution 已选择有效 readout，不资格 autonomous value/exposure；shared runtime/config/storage/lifecycle change 仍需 bounded FULL 后才可成为当前可用 architecture control。
+
+- result file SHA-256：`e240955d14bf90ce32e2dd181c715b733103bc20e43394d5db9648c4eac21d18`。

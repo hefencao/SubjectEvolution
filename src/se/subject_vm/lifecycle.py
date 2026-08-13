@@ -218,6 +218,7 @@ def _disable_node(storage: SubjectVMStorage, *, row: int, node: int) -> int:
     storage.node_bias[row, node] = np.float32(0.0)
     storage.node_learned_bias_delta[row, node] = np.float32(0.0)
     storage.node_retention[row, node] = np.float32(0.0)
+    storage.node_modulation_gate[row, node] = np.float32(0.0)
     for port_name, gate_name in (
         ("node_input_port", "node_input_gate"),
         ("node_output_port", "node_output_gate"),
@@ -378,6 +379,17 @@ def _mutate_topology_row(
         storage.edge_bandwidth[child_row, edge] = np.float32(bandwidth)
         accounting.edge_parameter_mutations += 1
         changed_fields += 2
+
+    expressed = np.flatnonzero(storage.node_expressed[child_row])
+    if expressed.size and _draw(seed, 116) < float(cfg.node_modulation_probability):
+        node = int(expressed[int(_draw(seed, 117) * expressed.size) % expressed.size])
+        storage.node_modulation_gate[child_row, node] = np.float32(
+            _nonzero_gate(
+                cfg, seed, 118, float(storage.node_modulation_gate[child_row, node])
+            )
+        )
+        accounting.node_modulation_mutations += 1
+        changed_fields += 1
 
     # Neutralize now-invalid zero-delay edges after phase/node changes.
     for edge in np.flatnonzero(storage.edge_expressed[child_row]).tolist():

@@ -2,8 +2,8 @@
 
 This substrate deliberately does not select a historical event or a single
 parameter target.  A feedback-bearing ordinary graph activation yields one
-role-neutral modulation scalar from the graph's expressed state; the scalar is
-then applied in parallel to every still-live *prior* local eligibility carrier.
+role-neutral modulation scalar through the configured graph readout; the scalar
+is then applied in parallel to every still-live *prior* local eligibility carrier.
 
 The feedback carrier itself is never interpreted as reward, value, utility or
 polarity.  Its sign can affect learning only through ordinary graph routing and
@@ -22,6 +22,7 @@ from .config import (
     SUBJECT_VM_FEEDBACK_EVENT_WIDTH,
     SUBJECT_VM_FEEDBACK_PLASTICITY_ELIGIBILITY_POLICY_DECISION_SCHEMA,
     SUBJECT_VM_FEEDBACK_PLASTICITY_MODULATION_FACT_CAUSAL_SCHEMA,
+    SUBJECT_VM_FEEDBACK_PLASTICITY_MODULATION_GRAPH_OWNED_SCHEMA,
     SUBJECT_VM_FEEDBACK_PLASTICITY_MODULATION_MEAN_EXPRESSED_SCHEMA,
 )
 from .storage import LOCAL_ELIGIBILITY_FLAG, SubjectVMStorage
@@ -147,9 +148,35 @@ def _feedback_modulation_state_mask(
     schema = storage.cfg.feedback_plasticity.modulation_readout_schema
     if schema == SUBJECT_VM_FEEDBACK_PLASTICITY_MODULATION_MEAN_EXPRESSED_SCHEMA:
         return storage.node_expressed[row].copy()
-    if schema == SUBJECT_VM_FEEDBACK_PLASTICITY_MODULATION_FACT_CAUSAL_SCHEMA:
+    if schema in {
+        SUBJECT_VM_FEEDBACK_PLASTICITY_MODULATION_FACT_CAUSAL_SCHEMA,
+        SUBJECT_VM_FEEDBACK_PLASTICITY_MODULATION_GRAPH_OWNED_SCHEMA,
+    }:
         return _fact_causal_modulation_nodes(storage, row=row, feedback_row=feedback_row)
     raise ValueError("unsupported feedback plasticity modulation readout schema")
+
+def _feedback_modulation_value(
+    storage: SubjectVMStorage, *, row: int, readout_nodes: np.ndarray
+) -> float:
+    schema = storage.cfg.feedback_plasticity.modulation_readout_schema
+    graph_state = storage.node_state[row, readout_nodes, 0].astype(np.float64)
+    if schema in {
+        SUBJECT_VM_FEEDBACK_PLASTICITY_MODULATION_MEAN_EXPRESSED_SCHEMA,
+        SUBJECT_VM_FEEDBACK_PLASTICITY_MODULATION_FACT_CAUSAL_SCHEMA,
+    }:
+        return float(np.mean(graph_state, dtype=np.float64))
+    if schema == SUBJECT_VM_FEEDBACK_PLASTICITY_MODULATION_GRAPH_OWNED_SCHEMA:
+        gates = storage.node_modulation_gate[row, readout_nodes].astype(np.float64)
+        active = gates != 0.0
+        if not np.any(active):
+            return 0.0
+        numerator = float(np.sum(gates[active] * graph_state[active], dtype=np.float64))
+        denominator = float(np.sum(np.abs(gates[active]), dtype=np.float64))
+        if denominator <= 0.0 or not np.isfinite(denominator):
+            raise ValueError("feedback plasticity graph-owned readout normalization is invalid")
+        return numerator / denominator
+    raise ValueError("unsupported feedback plasticity modulation readout schema")
+
 
 def apply_distributed_feedback_plasticity(
     storage: SubjectVMStorage,
@@ -239,8 +266,9 @@ def apply_distributed_feedback_plasticity(
         if not np.any(readout_nodes):
             continue
 
-        graph_state = storage.node_state[row, readout_nodes, 0].astype(np.float64)
-        mod = float(np.mean(graph_state, dtype=np.float64))
+        mod = _feedback_modulation_value(
+            storage, row=row, readout_nodes=readout_nodes
+        )
         mod = float(np.clip(mod, -float(cfg.modulation_clip), float(cfg.modulation_clip)))
         if not np.isfinite(mod):
             raise ValueError("feedback plasticity endogenous modulation must be finite")
