@@ -1,0 +1,91 @@
+{
+  "schema": "se-subject-vm-unified-graph-delayed-learning-g0-target-v1",
+  "stage": "SG-11G0",
+  "status": "PREREGISTERED",
+  "parent_main_sha": "59623655dc26c1e4a1db1bbbdcd41149060f079a",
+  "scientific_question": "Given a fixed post-value feedback sign only as a component-test fixture, can the existing unified Subject Graph itself close ordinary signal observation -> graph-produced ThoughtEvent -> single ordinary recall -> sampled eight-Action policy decision -> FB-I1 objective feedback -> sampled-policy eligibility/plasticity -> persistent future policy learning, without any attribution selector, A7/resolver, candidate-credit field, or bespoke write authority in the subject path?",
+  "claim_scope": "controlled post-value graph-native delayed-learning prerequisite only; not autonomous attribution, evolved value, reinforcement-learning qualification, fitness, or catalytic selection",
+  "experiment_source_sha256": "66ac823ccfcd76553a6819794ba68c0fb8cd3b120a8bd22fc9feab815073809e",
+  "config_file": "mvp_short_subject_vm_thought_event_t8_chain_dynamics.json",
+  "config_file_sha256": "1ff687d96bffedef865e6ab7d7f6ccad82929c20f8d224d8018befac7a21e95b",
+  "formal_seed_derivation": "first 31 bits of sha256('SG11G0|formal|59623655dc26c1e4a1db1bbbdcd41149060f079a|source_index')",
+  "formal_seeds": [528876375, 1779487459, 1945943845, 887027476, 1668992556, 1202356203, 1426144980, 449273407],
+  "development_exclusions": {
+    "seeds": [17101, 17102],
+    "study_sha256": "f5ad7ba7698fd45e9a4fd629543eee5fa5a8b08486f7554b0c64eccb5d34f3aa"
+  },
+  "parameters": {
+    "subjects": 12,
+    "training_episodes": 24,
+    "hidden_ticks": [4, 8],
+    "token_width": 8,
+    "thought_retention_ticks": 12,
+    "feedback_fact_clip": 4.0,
+    "feedback_gate": 8.0,
+    "action_output_gate": 4.0,
+    "temperature": 1.0,
+    "eligibility_decay": 0.75,
+    "eligibility_clip": 4.0,
+    "eligibility_max_age_ticks": 12,
+    "plasticity_step_scale": 0.1,
+    "node_bias_delta_clip": 0.2,
+    "edge_gate_delta_clip": 0.2,
+    "parameter_bound": 4.0,
+    "max_l1_delta_per_tick": 0.5,
+    "plasticity_update_base_cost_units": 1,
+    "plasticity_per_target_cost_units": 1,
+    "energy_per_cost_unit": 0.0000078125
+  },
+  "arms": [
+    "intact",
+    "plasticity-write-cut-equal-update",
+    "zero-recall-content",
+    "feedback-holder-shuffle"
+  ],
+  "mechanism_contract": {
+    "current_cue_absent_at_terminal_decision": true,
+    "node_state_cleared_between_hidden_activations": true,
+    "root_thought_event_graph_produced": true,
+    "recall_contract": "current single latest strict-prior ThoughtEvent / token coordinate 0 / one recall ingress",
+    "all_eight_actions_available_through_ordinary_policy_mask": true,
+    "feedback_carrier": "ordinary FB-I1 Action one-hot + objective facts; resource-resolution-delta-0 supplies the fixed post-value component consequence",
+    "plasticity_owner": "existing selector-free feedback plasticity using sampled-policy causal eligibility and mean(expressed graph state) modulation",
+    "write_cut_semantics": "perform and account the same feedback-plasticity operation, then clear only acquired edge learned deltas",
+    "holder_shuffle_semantics": "strict per-episode content-independent identity-hash derangement preserving exact feedback-value multiset",
+    "subject_path_forbids": [
+      "association selector",
+      "A7 or causal resolver",
+      "historical ThoughtEvent winner",
+      "candidate-credit/current-field",
+      "target binding",
+      "guarded live-write authority",
+      "observer causal truth"
+    ]
+  },
+  "qualification": {
+    "minimum_qualified_sources": 7,
+    "source_must_pass_both_hidden_horizons": true,
+    "pre_correct_probability_expected": 0.125,
+    "pre_probability_abs_tolerance": 1e-12,
+    "intact_post_correct_probability_min": 0.5,
+    "intact_learning_gain_min": 0.25,
+    "intact_minus_holder_shuffle_learning_gain_min": 0.25,
+    "write_cut_learning_gain_abs_max": 1e-12,
+    "zero_recall_learning_gain_abs_max": 1e-12,
+    "expected_terminal_recall_rows_per_arm": 288,
+    "expected_feedback_routed_rows_per_arm": 288,
+    "expected_updated_targets_per_arm": 576,
+    "expected_plasticity_cost_units_per_arm": 864,
+    "expected_accounted_energy_cost_per_arm": 0.00675,
+    "accounted_energy_abs_tolerance": 1e-12,
+    "all_subject_path_oracle_flags_false": true,
+    "all_eight_actions_available": true
+  },
+  "interpretation_prohibitions": [
+    "Do not call the fixed feedback sign an evolved value system.",
+    "Do not call a positive result autonomous delayed attribution.",
+    "Do not call a positive result general reinforcement learning.",
+    "Do not infer that single recall is sufficient beyond hidden ticks 4/8.",
+    "Do not use formal outcomes to tune the registered thresholds, holder permutation, hidden horizons, seeds, feedback sign, or plasticity parameters."
+  ]
+}
