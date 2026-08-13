@@ -1,0 +1,1386 @@
+{
+  "schema": "se-subject-vm-reversal-realized-credit-g6-study-v1",
+  "project_version": "0.193.0",
+  "config": "mvp_short_subject_vm_thought_event_t8_chain_dynamics.json",
+  "config_file_sha256": "1ff687d96bffedef865e6ab7d7f6ccad82929c20f8d224d8018befac7a21e95b",
+  "parameters": {
+    "seeds": [
+      993048701,
+      135340609,
+      44616390,
+      375396826,
+      1440730150,
+      279780215,
+      1023628507,
+      626360507
+    ],
+    "subjects": 12,
+    "episodes_per_phase": 24,
+    "hidden_ticks": 8
+  },
+  "target_identity": {
+    "target_file": "subject_vm_reversal_realized_credit_g6_v1.json",
+    "target_file_sha256": "ec3569daabb2dcde099ea4dc0d15bb862084d983db53c7c28135739e4b96724e",
+    "target_schema": "se-subject-vm-reversal-realized-credit-g6-target-v1"
+  },
+  "records": [
+    {
+      "schema": "se-subject-vm-reversal-realized-credit-g6-record-v1",
+      "seed": 993048701,
+      "schemes": {
+        "move-resource-social": {
+          "scheme": "move-resource-social",
+          "actions": [
+            1,
+            2
+          ],
+          "pre_forward": {
+            "correct_probability_mean": 0.125,
+            "correct_probability_min": 0.125,
+            "recalled_hidden_rows": 192
+          },
+          "post_forward": {
+            "correct_probability_mean": 0.7817756067899618,
+            "correct_probability_min": 0.005470336515741688,
+            "recalled_hidden_rows": 192
+          },
+          "forward_gain": 0.6567756067899618,
+          "pre_reversed": {
+            "correct_probability_mean": 0.06239803324422281,
+            "correct_probability_min": 7.313810050457411e-06,
+            "recalled_hidden_rows": 192
+          },
+          "post_reversed": {
+            "correct_probability_mean": 0.1857634345507696,
+            "correct_probability_min": 4.25393265093908e-06,
+            "recalled_hidden_rows": 192
+          },
+          "reversal_gain": 0.1233654013065468,
+          "forward_after_reversal": {
+            "correct_probability_mean": 0.6095500525532909,
+            "correct_probability_min": 5.2901418097273725e-06,
+            "recalled_hidden_rows": 192
+          },
+          "phase1": {
+            "end_tick": 364,
+            "correct_fraction": 0.4270833333333333,
+            "updated_targets": 576,
+            "cost_units": 864,
+            "energy_cost": 0.006750000000000004
+          },
+          "phase2_diagnostic": {
+            "end_tick": 828,
+            "rows": 12,
+            "episodes": 24,
+            "decision_count": 288,
+            "terminal_correct_fraction": 0.1388888888888889,
+            "terminal_old_mapping_fraction": 0.6979166666666666,
+            "terminal_other_action_fraction": 0.16319444444444445,
+            "reversed_correct_probability_mean": 0.13452769458226027,
+            "old_mapping_probability_mean": 0.676686040809087,
+            "sampled_probability_mean": 0.7475453086525603,
+            "history_linear_reversal_signal_mean": 0.01716093964922684,
+            "terminal_linear_reversal_signal_mean": 0.04022881921430883,
+            "combined_linear_reversal_signal_mean": 0.057389758863535666,
+            "terminal_linear_reversal_signal_positive_fraction": 0.8784722222222222,
+            "combined_linear_reversal_signal_positive_fraction": 0.75,
+            "actual_reversal_margin_update_mean": 0.03716643459887968,
+            "actual_reversal_margin_update_positive_fraction": 0.75,
+            "actual_update_mean_given_terminal_correct": 0.08501377492211759,
+            "actual_update_mean_given_old_mapping": 0.0507578361473644,
+            "actual_update_mean_given_other_action": -0.061679636128246784,
+            "history_opposes_terminal_signal_fraction": 0.2951388888888889,
+            "history_flips_positive_terminal_signal_fraction": 0.14930555555555555,
+            "actual_matches_combined_signal_sign_fraction": 1.0,
+            "zero_actual_update_with_nonzero_combined_signal_fraction": 0.0,
+            "parameter_bound_row_fraction_before_feedback": 0.0,
+            "feedback_modulation_abs_mean": 1.9981307366655932,
+            "applied_l1_delta_mean": 0.11580218306340208,
+            "gate_reversal_margin_before_mean": -1.9419918581843376,
+            "gate_reversal_margin_after_mean": -1.0499974278112252,
+            "gate_reversal_margin_change_mean": 0.8919944303731123,
+            "observer_only": true,
+            "subject_path_changed": false,
+            "terminal_or_latest_selector_writes_back": false,
+            "response_window_credit_owner": false,
+            "outcome_identity_credit_owner": false
+          }
+        },
+        "rest-signal": {
+          "scheme": "rest-signal",
+          "actions": [
+            0,
+            5
+          ],
+          "pre_forward": {
+            "correct_probability_mean": 0.125,
+            "correct_probability_min": 0.125,
+            "recalled_hidden_rows": 192
+          },
+          "post_forward": {
+            "correct_probability_mean": 0.8663917749207452,
+            "correct_probability_min": 0.0017285849536415004,
+            "recalled_hidden_rows": 192
+          },
+          "forward_gain": 0.7413917749207452,
+          "pre_reversed": {
+            "correct_probability_mean": 0.05622205320279546,
+            "correct_probability_min": 4.296897062690464e-06,
+            "recalled_hidden_rows": 192
+          },
+          "post_reversed": {
+            "correct_probability_mean": 0.12092989484934442,
+            "correct_probability_min": 4.403903637996225e-06,
+            "recalled_hidden_rows": 192
+          },
+          "reversal_gain": 0.06470784164654897,
+          "forward_after_reversal": {
+            "correct_probability_mean": 0.648427506832889,
+            "correct_probability_min": 6.655175868965347e-06,
+            "recalled_hidden_rows": 192
+          },
+          "phase1": {
+            "end_tick": 364,
+            "correct_fraction": 0.5972222222222222,
+            "updated_targets": 576,
+            "cost_units": 864,
+            "energy_cost": 0.006750000000000004
+          },
+          "phase2_diagnostic": {
+            "end_tick": 828,
+            "rows": 12,
+            "episodes": 24,
+            "decision_count": 288,
+            "terminal_correct_fraction": 0.0763888888888889,
+            "terminal_old_mapping_fraction": 0.78125,
+            "terminal_other_action_fraction": 0.1423611111111111,
+            "reversed_correct_probability_mean": 0.07830500133853484,
+            "old_mapping_probability_mean": 0.7728506345757359,
+            "sampled_probability_mean": 0.7751759481664825,
+            "history_linear_reversal_signal_mean": 0.01263889701556007,
+            "terminal_linear_reversal_signal_mean": 0.03225516015698276,
+            "combined_linear_reversal_signal_mean": 0.04489405717254283,
+            "terminal_linear_reversal_signal_positive_fraction": 0.8923611111111112,
+            "combined_linear_reversal_signal_positive_fraction": 0.7777777777777778,
+            "actual_reversal_margin_update_mean": 0.038126452709548175,
+            "actual_reversal_margin_update_positive_fraction": 0.7777777777777778,
+            "actual_update_mean_given_terminal_correct": 0.07157523185014725,
+            "actual_update_mean_given_old_mapping": 0.05126431599259376,
+            "actual_update_mean_given_other_action": -0.05191970289480395,
+            "history_opposes_terminal_signal_fraction": 0.2951388888888889,
+            "history_flips_positive_terminal_signal_fraction": 0.14583333333333334,
+            "actual_matches_combined_signal_sign_fraction": 1.0,
+            "zero_actual_update_with_nonzero_combined_signal_fraction": 0.0,
+            "parameter_bound_row_fraction_before_feedback": 0.0,
+            "feedback_modulation_abs_mean": 1.9989496763381693,
+            "applied_l1_delta_mean": 0.11189170975881603,
+            "gate_reversal_margin_before_mean": -2.239670053124428,
+            "gate_reversal_margin_after_mean": -1.3246351880952716,
+            "gate_reversal_margin_change_mean": 0.9150348650291562,
+            "observer_only": true,
+            "subject_path_changed": false,
+            "terminal_or_latest_selector_writes_back": false,
+            "response_window_credit_owner": false,
+            "outcome_identity_credit_owner": false
+          }
+        }
+      },
+      "replays_g4_intact_rng_identity": true,
+      "subject_path_changed": false,
+      "observer_writes_back": false,
+      "terminal_or_latest_selector": false,
+      "outcome_identity_credit": false,
+      "response_window_credit_owner": false
+    },
+    {
+      "schema": "se-subject-vm-reversal-realized-credit-g6-record-v1",
+      "seed": 135340609,
+      "schemes": {
+        "move-resource-social": {
+          "scheme": "move-resource-social",
+          "actions": [
+            1,
+            2
+          ],
+          "pre_forward": {
+            "correct_probability_mean": 0.125,
+            "correct_probability_min": 0.125,
+            "recalled_hidden_rows": 192
+          },
+          "post_forward": {
+            "correct_probability_mean": 0.7659320749787577,
+            "correct_probability_min": 0.005020259753166687,
+            "recalled_hidden_rows": 192
+          },
+          "forward_gain": 0.6409320749787577,
+          "pre_reversed": {
+            "correct_probability_mean": 0.09064855004910295,
+            "correct_probability_min": 4.865146657242844e-06,
+            "recalled_hidden_rows": 192
+          },
+          "post_reversed": {
+            "correct_probability_mean": 0.16245045838103703,
+            "correct_probability_min": 2.2955571387896182e-05,
+            "recalled_hidden_rows": 192
+          },
+          "reversal_gain": 0.07180190833193408,
+          "forward_after_reversal": {
+            "correct_probability_mean": 0.5800816176796103,
+            "correct_probability_min": 4.056021676108665e-06,
+            "recalled_hidden_rows": 192
+          },
+          "phase1": {
+            "end_tick": 364,
+            "correct_fraction": 0.4861111111111111,
+            "updated_targets": 576,
+            "cost_units": 864,
+            "energy_cost": 0.006750000000000004
+          },
+          "phase2_diagnostic": {
+            "end_tick": 828,
+            "rows": 12,
+            "episodes": 24,
+            "decision_count": 288,
+            "terminal_correct_fraction": 0.1284722222222222,
+            "terminal_old_mapping_fraction": 0.7152777777777778,
+            "terminal_other_action_fraction": 0.15625,
+            "reversed_correct_probability_mean": 0.12993949837944047,
+            "old_mapping_probability_mean": 0.6960320288262032,
+            "sampled_probability_mean": 0.7594712628488196,
+            "history_linear_reversal_signal_mean": 0.012608641438132435,
+            "terminal_linear_reversal_signal_mean": 0.03457291911473734,
+            "combined_linear_reversal_signal_mean": 0.04718156055286977,
+            "terminal_linear_reversal_signal_positive_fraction": 0.8819444444444444,
+            "combined_linear_reversal_signal_positive_fraction": 0.7534722222222222,
+            "actual_reversal_margin_update_mean": 0.039783397986967534,
+            "actual_reversal_margin_update_positive_fraction": 0.7534722222222222,
+            "actual_update_mean_given_terminal_correct": 0.06889404401787229,
+            "actual_update_mean_given_old_mapping": 0.0628335978804033,
+            "actual_update_mean_given_other_action": -0.08967071492839346,
+            "history_opposes_terminal_signal_fraction": 0.2986111111111111,
+            "history_flips_positive_terminal_signal_fraction": 0.14930555555555555,
+            "actual_matches_combined_signal_sign_fraction": 1.0,
+            "zero_actual_update_with_nonzero_combined_signal_fraction": 0.0,
+            "parameter_bound_row_fraction_before_feedback": 0.0,
+            "feedback_modulation_abs_mean": 1.990966533207231,
+            "applied_l1_delta_mean": 0.11291197048639232,
+            "gate_reversal_margin_before_mean": -1.8739207796752453,
+            "gate_reversal_margin_after_mean": -0.9191192279880246,
+            "gate_reversal_margin_change_mean": 0.9548015516872207,
+            "observer_only": true,
+            "subject_path_changed": false,
+            "terminal_or_latest_selector_writes_back": false,
+            "response_window_credit_owner": false,
+            "outcome_identity_credit_owner": false
+          }
+        },
+        "rest-signal": {
+          "scheme": "rest-signal",
+          "actions": [
+            0,
+            5
+          ],
+          "pre_forward": {
+            "correct_probability_mean": 0.125,
+            "correct_probability_min": 0.125,
+            "recalled_hidden_rows": 192
+          },
+          "post_forward": {
+            "correct_probability_mean": 0.7369341578900085,
+            "correct_probability_min": 9.493082613533354e-05,
+            "recalled_hidden_rows": 192
+          },
+          "forward_gain": 0.6119341578900085,
+          "pre_reversed": {
+            "correct_probability_mean": 0.10744714050482736,
+            "correct_probability_min": 8.050180633080178e-06,
+            "recalled_hidden_rows": 192
+          },
+          "post_reversed": {
+            "correct_probability_mean": 0.187105734212787,
+            "correct_probability_min": 3.388413270292631e-06,
+            "recalled_hidden_rows": 192
+          },
+          "reversal_gain": 0.07965859370795965,
+          "forward_after_reversal": {
+            "correct_probability_mean": 0.5581243688106357,
+            "correct_probability_min": 2.3913614219882437e-06,
+            "recalled_hidden_rows": 192
+          },
+          "phase1": {
+            "end_tick": 364,
+            "correct_fraction": 0.4652777777777778,
+            "updated_targets": 576,
+            "cost_units": 864,
+            "energy_cost": 0.006750000000000004
+          },
+          "phase2_diagnostic": {
+            "end_tick": 828,
+            "rows": 12,
+            "episodes": 24,
+            "decision_count": 288,
+            "terminal_correct_fraction": 0.14930555555555555,
+            "terminal_old_mapping_fraction": 0.65625,
+            "terminal_other_action_fraction": 0.19444444444444445,
+            "reversed_correct_probability_mean": 0.14671435143165573,
+            "old_mapping_probability_mean": 0.653854178964406,
+            "sampled_probability_mean": 0.7063575113859568,
+            "history_linear_reversal_signal_mean": 0.007399940993815061,
+            "terminal_linear_reversal_signal_mean": 0.036973950895872694,
+            "combined_linear_reversal_signal_mean": 0.04437389188968776,
+            "terminal_linear_reversal_signal_positive_fraction": 0.8298611111111112,
+            "combined_linear_reversal_signal_positive_fraction": 0.6979166666666666,
+            "actual_reversal_margin_update_mean": 0.034013999729520746,
+            "actual_reversal_margin_update_positive_fraction": 0.6909722222222222,
+            "actual_update_mean_given_terminal_correct": 0.05343964132805203,
+            "actual_update_mean_given_old_mapping": 0.06622348102942976,
+            "actual_update_mean_given_other_action": -0.08960911731368729,
+            "history_opposes_terminal_signal_fraction": 0.3645833333333333,
+            "history_flips_positive_terminal_signal_fraction": 0.1597222222222222,
+            "actual_matches_combined_signal_sign_fraction": 0.9930555555555556,
+            "zero_actual_update_with_nonzero_combined_signal_fraction": 0.003472222222222222,
+            "parameter_bound_row_fraction_before_feedback": 0.0,
+            "feedback_modulation_abs_mean": 2.0105866148240037,
+            "applied_l1_delta_mean": 0.12945524638538095,
+            "gate_reversal_margin_before_mean": -1.593458214153846,
+            "gate_reversal_margin_after_mean": -0.7771222206453482,
+            "gate_reversal_margin_change_mean": 0.8163359935084978,
+            "observer_only": true,
+            "subject_path_changed": false,
+            "terminal_or_latest_selector_writes_back": false,
+            "response_window_credit_owner": false,
+            "outcome_identity_credit_owner": false
+          }
+        }
+      },
+      "replays_g4_intact_rng_identity": true,
+      "subject_path_changed": false,
+      "observer_writes_back": false,
+      "terminal_or_latest_selector": false,
+      "outcome_identity_credit": false,
+      "response_window_credit_owner": false
+    },
+    {
+      "schema": "se-subject-vm-reversal-realized-credit-g6-record-v1",
+      "seed": 44616390,
+      "schemes": {
+        "move-resource-social": {
+          "scheme": "move-resource-social",
+          "actions": [
+            1,
+            2
+          ],
+          "pre_forward": {
+            "correct_probability_mean": 0.125,
+            "correct_probability_min": 0.125,
+            "recalled_hidden_rows": 192
+          },
+          "post_forward": {
+            "correct_probability_mean": 0.8011715037002474,
+            "correct_probability_min": 0.07062669332226479,
+            "recalled_hidden_rows": 192
+          },
+          "forward_gain": 0.6761715037002474,
+          "pre_reversed": {
+            "correct_probability_mean": 0.01760764888914584,
+            "correct_probability_min": 8.800852098568498e-06,
+            "recalled_hidden_rows": 192
+          },
+          "post_reversed": {
+            "correct_probability_mean": 0.14848230312630673,
+            "correct_probability_min": 1.4130728049576107e-05,
+            "recalled_hidden_rows": 192
+          },
+          "reversal_gain": 0.13087465423716088,
+          "forward_after_reversal": {
+            "correct_probability_mean": 0.665019810582098,
+            "correct_probability_min": 1.8977285721921818e-05,
+            "recalled_hidden_rows": 192
+          },
+          "phase1": {
+            "end_tick": 364,
+            "correct_fraction": 0.46875,
+            "updated_targets": 576,
+            "cost_units": 864,
+            "energy_cost": 0.006750000000000004
+          },
+          "phase2_diagnostic": {
+            "end_tick": 828,
+            "rows": 12,
+            "episodes": 24,
+            "decision_count": 288,
+            "terminal_correct_fraction": 0.09722222222222222,
+            "terminal_old_mapping_fraction": 0.7118055555555556,
+            "terminal_other_action_fraction": 0.1909722222222222,
+            "reversed_correct_probability_mean": 0.09020126276176123,
+            "old_mapping_probability_mean": 0.7302483576193199,
+            "sampled_probability_mean": 0.7224503488533729,
+            "history_linear_reversal_signal_mean": 0.008477347594785859,
+            "terminal_linear_reversal_signal_mean": 0.027512954038574417,
+            "combined_linear_reversal_signal_mean": 0.035990301633360276,
+            "terminal_linear_reversal_signal_positive_fraction": 0.8506944444444444,
+            "combined_linear_reversal_signal_positive_fraction": 0.7013888888888888,
+            "actual_reversal_margin_update_mean": 0.03010877076950338,
+            "actual_reversal_margin_update_positive_fraction": 0.7013888888888888,
+            "actual_update_mean_given_terminal_correct": 0.07183530783679869,
+            "actual_update_mean_given_old_mapping": 0.05212473233525709,
+            "actual_update_mean_given_other_action": -0.07319332302801988,
+            "history_opposes_terminal_signal_fraction": 0.3333333333333333,
+            "history_flips_positive_terminal_signal_fraction": 0.1701388888888889,
+            "actual_matches_combined_signal_sign_fraction": 1.0,
+            "zero_actual_update_with_nonzero_combined_signal_fraction": 0.0,
+            "parameter_bound_row_fraction_before_feedback": 0.0,
+            "feedback_modulation_abs_mean": 2.0004805939065085,
+            "applied_l1_delta_mean": 0.12360994673933116,
+            "gate_reversal_margin_before_mean": -2.020348067084948,
+            "gate_reversal_margin_after_mean": -1.297737568616867,
+            "gate_reversal_margin_change_mean": 0.7226104984680811,
+            "observer_only": true,
+            "subject_path_changed": false,
+            "terminal_or_latest_selector_writes_back": false,
+            "response_window_credit_owner": false,
+            "outcome_identity_credit_owner": false
+          }
+        },
+        "rest-signal": {
+          "scheme": "rest-signal",
+          "actions": [
+            0,
+            5
+          ],
+          "pre_forward": {
+            "correct_probability_mean": 0.125,
+            "correct_probability_min": 0.125,
+            "recalled_hidden_rows": 192
+          },
+          "post_forward": {
+            "correct_probability_mean": 0.7761609076357168,
+            "correct_probability_min": 0.005020840880939917,
+            "recalled_hidden_rows": 192
+          },
+          "forward_gain": 0.6511609076357168,
+          "pre_reversed": {
+            "correct_probability_mean": 0.05967082562862989,
+            "correct_probability_min": 7.3396658936788885e-06,
+            "recalled_hidden_rows": 192
+          },
+          "post_reversed": {
+            "correct_probability_mean": 0.13203722781693514,
+            "correct_probability_min": 1.0888083727917247e-05,
+            "recalled_hidden_rows": 192
+          },
+          "reversal_gain": 0.07236640218830526,
+          "forward_after_reversal": {
+            "correct_probability_mean": 0.6962676232140591,
+            "correct_probability_min": 3.2643964794118734e-05,
+            "recalled_hidden_rows": 192
+          },
+          "phase1": {
+            "end_tick": 364,
+            "correct_fraction": 0.5416666666666666,
+            "updated_targets": 576,
+            "cost_units": 864,
+            "energy_cost": 0.006750000000000004
+          },
+          "phase2_diagnostic": {
+            "end_tick": 828,
+            "rows": 12,
+            "episodes": 24,
+            "decision_count": 288,
+            "terminal_correct_fraction": 0.12152777777777778,
+            "terminal_old_mapping_fraction": 0.7256944444444444,
+            "terminal_other_action_fraction": 0.1527777777777778,
+            "reversed_correct_probability_mean": 0.11210175582909049,
+            "old_mapping_probability_mean": 0.7287721509487533,
+            "sampled_probability_mean": 0.7764258989429638,
+            "history_linear_reversal_signal_mean": -0.00551158516179341,
+            "terminal_linear_reversal_signal_mean": 0.021579582798555094,
+            "combined_linear_reversal_signal_mean": 0.016067997636761682,
+            "terminal_linear_reversal_signal_positive_fraction": 0.8923611111111112,
+            "combined_linear_reversal_signal_positive_fraction": 0.7256944444444444,
+            "actual_reversal_margin_update_mean": 0.02120916533102799,
+            "actual_reversal_margin_update_positive_fraction": 0.7256944444444444,
+            "actual_update_mean_given_terminal_correct": 0.08782358193503959,
+            "actual_update_mean_given_old_mapping": 0.03522128954921898,
+            "actual_update_mean_given_other_action": -0.098337165185843,
+            "history_opposes_terminal_signal_fraction": 0.2951388888888889,
+            "history_flips_positive_terminal_signal_fraction": 0.18055555555555555,
+            "actual_matches_combined_signal_sign_fraction": 1.0,
+            "zero_actual_update_with_nonzero_combined_signal_fraction": 0.0,
+            "parameter_bound_row_fraction_before_feedback": 0.0,
+            "feedback_modulation_abs_mean": 2.0392973791393967,
+            "applied_l1_delta_mean": 0.11039483924105298,
+            "gate_reversal_margin_before_mean": -1.978253165880839,
+            "gate_reversal_margin_after_mean": -1.4692331979361672,
+            "gate_reversal_margin_change_mean": 0.5090199679446717,
+            "observer_only": true,
+            "subject_path_changed": false,
+            "terminal_or_latest_selector_writes_back": false,
+            "response_window_credit_owner": false,
+            "outcome_identity_credit_owner": false
+          }
+        }
+      },
+      "replays_g4_intact_rng_identity": true,
+      "subject_path_changed": false,
+      "observer_writes_back": false,
+      "terminal_or_latest_selector": false,
+      "outcome_identity_credit": false,
+      "response_window_credit_owner": false
+    },
+    {
+      "schema": "se-subject-vm-reversal-realized-credit-g6-record-v1",
+      "seed": 375396826,
+      "schemes": {
+        "move-resource-social": {
+          "scheme": "move-resource-social",
+          "actions": [
+            1,
+            2
+          ],
+          "pre_forward": {
+            "correct_probability_mean": 0.125,
+            "correct_probability_min": 0.125,
+            "recalled_hidden_rows": 192
+          },
+          "post_forward": {
+            "correct_probability_mean": 0.8936760773284668,
+            "correct_probability_min": 0.12209219154239712,
+            "recalled_hidden_rows": 192
+          },
+          "forward_gain": 0.7686760773284668,
+          "pre_reversed": {
+            "correct_probability_mean": 0.0021206392479636966,
+            "correct_probability_min": 6.700721968505448e-06,
+            "recalled_hidden_rows": 192
+          },
+          "post_reversed": {
+            "correct_probability_mean": 0.07063928825419685,
+            "correct_probability_min": 1.7296403991887355e-06,
+            "recalled_hidden_rows": 192
+          },
+          "reversal_gain": 0.06851864900623315,
+          "forward_after_reversal": {
+            "correct_probability_mean": 0.8341776245728368,
+            "correct_probability_min": 0.0002085767891742212,
+            "recalled_hidden_rows": 192
+          },
+          "phase1": {
+            "end_tick": 364,
+            "correct_fraction": 0.59375,
+            "updated_targets": 576,
+            "cost_units": 864,
+            "energy_cost": 0.006750000000000004
+          },
+          "phase2_diagnostic": {
+            "end_tick": 828,
+            "rows": 12,
+            "episodes": 24,
+            "decision_count": 288,
+            "terminal_correct_fraction": 0.03125,
+            "terminal_old_mapping_fraction": 0.8263888888888888,
+            "terminal_other_action_fraction": 0.1423611111111111,
+            "reversed_correct_probability_mean": 0.03348060996416413,
+            "old_mapping_probability_mean": 0.8445891730904533,
+            "sampled_probability_mean": 0.7967656960980902,
+            "history_linear_reversal_signal_mean": -0.009751664145642778,
+            "terminal_linear_reversal_signal_mean": 0.008713337640220191,
+            "combined_linear_reversal_signal_mean": -0.001038326505422588,
+            "terminal_linear_reversal_signal_positive_fraction": 0.8819444444444444,
+            "combined_linear_reversal_signal_positive_fraction": 0.7048611111111112,
+            "actual_reversal_margin_update_mean": 0.011771098490700953,
+            "actual_reversal_margin_update_positive_fraction": 0.7048611111111112,
+            "actual_update_mean_given_terminal_correct": 0.05945982618464364,
+            "actual_update_mean_given_old_mapping": 0.03018091363879312,
+            "actual_update_mean_given_other_action": -0.10556389064323611,
+            "history_opposes_terminal_signal_fraction": 0.2986111111111111,
+            "history_flips_positive_terminal_signal_fraction": 0.1840277777777778,
+            "actual_matches_combined_signal_sign_fraction": 1.0,
+            "zero_actual_update_with_nonzero_combined_signal_fraction": 0.0,
+            "parameter_bound_row_fraction_before_feedback": 0.0,
+            "feedback_modulation_abs_mean": 2.0322051834728985,
+            "applied_l1_delta_mean": 0.1087258172295454,
+            "gate_reversal_margin_before_mean": -2.355119173415005,
+            "gate_reversal_margin_after_mean": -2.072612809638182,
+            "gate_reversal_margin_change_mean": 0.28250636377682287,
+            "observer_only": true,
+            "subject_path_changed": false,
+            "terminal_or_latest_selector_writes_back": false,
+            "response_window_credit_owner": false,
+            "outcome_identity_credit_owner": false
+          }
+        },
+        "rest-signal": {
+          "scheme": "rest-signal",
+          "actions": [
+            0,
+            5
+          ],
+          "pre_forward": {
+            "correct_probability_mean": 0.125,
+            "correct_probability_min": 0.125,
+            "recalled_hidden_rows": 192
+          },
+          "post_forward": {
+            "correct_probability_mean": 0.8403037662020644,
+            "correct_probability_min": 0.05103174591556051,
+            "recalled_hidden_rows": 192
+          },
+          "forward_gain": 0.7153037662020644,
+          "pre_reversed": {
+            "correct_probability_mean": 0.015255922688027895,
+            "correct_probability_min": 5.332195028810627e-06,
+            "recalled_hidden_rows": 192
+          },
+          "post_reversed": {
+            "correct_probability_mean": 0.10694395412716932,
+            "correct_probability_min": 4.453724447273954e-05,
+            "recalled_hidden_rows": 192
+          },
+          "reversal_gain": 0.09168803143914143,
+          "forward_after_reversal": {
+            "correct_probability_mean": 0.6492163498696837,
+            "correct_probability_min": 0.0005499255977710906,
+            "recalled_hidden_rows": 192
+          },
+          "phase1": {
+            "end_tick": 364,
+            "correct_fraction": 0.4722222222222222,
+            "updated_targets": 576,
+            "cost_units": 864,
+            "energy_cost": 0.006750000000000004
+          },
+          "phase2_diagnostic": {
+            "end_tick": 828,
+            "rows": 12,
+            "episodes": 24,
+            "decision_count": 288,
+            "terminal_correct_fraction": 0.052083333333333336,
+            "terminal_old_mapping_fraction": 0.7604166666666666,
+            "terminal_other_action_fraction": 0.1875,
+            "reversed_correct_probability_mean": 0.05295544622423065,
+            "old_mapping_probability_mean": 0.7701678060021906,
+            "sampled_probability_mean": 0.7481930390980173,
+            "history_linear_reversal_signal_mean": 0.01506215390849243,
+            "terminal_linear_reversal_signal_mean": 0.019875601681281524,
+            "combined_linear_reversal_signal_mean": 0.03493775558977395,
+            "terminal_linear_reversal_signal_positive_fraction": 0.8680555555555556,
+            "combined_linear_reversal_signal_positive_fraction": 0.7291666666666666,
+            "actual_reversal_margin_update_mean": 0.034003162678952016,
+            "actual_reversal_margin_update_positive_fraction": 0.7256944444444444,
+            "actual_update_mean_given_terminal_correct": 0.0652935373907288,
+            "actual_update_mean_given_old_mapping": 0.05127839565906486,
+            "actual_update_mean_given_other_action": -0.04474927516033252,
+            "history_opposes_terminal_signal_fraction": 0.3229166666666667,
+            "history_flips_positive_terminal_signal_fraction": 0.1701388888888889,
+            "actual_matches_combined_signal_sign_fraction": 0.9965277777777778,
+            "zero_actual_update_with_nonzero_combined_signal_fraction": 0.0,
+            "parameter_bound_row_fraction_before_feedback": 0.0,
+            "feedback_modulation_abs_mean": 1.9943801570269797,
+            "applied_l1_delta_mean": 0.12251449015457183,
+            "gate_reversal_margin_before_mean": -2.1654521990567446,
+            "gate_reversal_margin_after_mean": -1.3493762947618961,
+            "gate_reversal_margin_change_mean": 0.8160759042948484,
+            "observer_only": true,
+            "subject_path_changed": false,
+            "terminal_or_latest_selector_writes_back": false,
+            "response_window_credit_owner": false,
+            "outcome_identity_credit_owner": false
+          }
+        }
+      },
+      "replays_g4_intact_rng_identity": true,
+      "subject_path_changed": false,
+      "observer_writes_back": false,
+      "terminal_or_latest_selector": false,
+      "outcome_identity_credit": false,
+      "response_window_credit_owner": false
+    },
+    {
+      "schema": "se-subject-vm-reversal-realized-credit-g6-record-v1",
+      "seed": 1440730150,
+      "schemes": {
+        "move-resource-social": {
+          "scheme": "move-resource-social",
+          "actions": [
+            1,
+            2
+          ],
+          "pre_forward": {
+            "correct_probability_mean": 0.125,
+            "correct_probability_min": 0.125,
+            "recalled_hidden_rows": 192
+          },
+          "post_forward": {
+            "correct_probability_mean": 0.9010039512319635,
+            "correct_probability_min": 0.4807268384872687,
+            "recalled_hidden_rows": 192
+          },
+          "forward_gain": 0.7760039512319635,
+          "pre_reversed": {
+            "correct_probability_mean": 0.0001475058457828478,
+            "correct_probability_min": 1.4148813433218085e-06,
+            "recalled_hidden_rows": 192
+          },
+          "post_reversed": {
+            "correct_probability_mean": 0.0028903897029702997,
+            "correct_probability_min": 3.3425543959527336e-06,
+            "recalled_hidden_rows": 192
+          },
+          "reversal_gain": 0.002742883857187452,
+          "forward_after_reversal": {
+            "correct_probability_mean": 0.8268087938399313,
+            "correct_probability_min": 0.31590852392378704,
+            "recalled_hidden_rows": 192
+          },
+          "phase1": {
+            "end_tick": 364,
+            "correct_fraction": 0.5277777777777778,
+            "updated_targets": 576,
+            "cost_units": 864,
+            "energy_cost": 0.006750000000000004
+          },
+          "phase2_diagnostic": {
+            "end_tick": 828,
+            "rows": 12,
+            "episodes": 24,
+            "decision_count": 288,
+            "terminal_correct_fraction": 0.0,
+            "terminal_old_mapping_fraction": 0.8472222222222222,
+            "terminal_other_action_fraction": 0.1527777777777778,
+            "reversed_correct_probability_mean": 0.0006182159795780779,
+            "old_mapping_probability_mean": 0.8723370856878387,
+            "sampled_probability_mean": 0.7785063038390945,
+            "history_linear_reversal_signal_mean": -0.01056412374859776,
+            "terminal_linear_reversal_signal_mean": -0.011696071209623193,
+            "combined_linear_reversal_signal_mean": -0.02226019495822095,
+            "terminal_linear_reversal_signal_positive_fraction": 0.8472222222222222,
+            "combined_linear_reversal_signal_positive_fraction": 0.6979166666666666,
+            "actual_reversal_margin_update_mean": 0.008634438841707177,
+            "actual_reversal_margin_update_positive_fraction": 0.6979166666666666,
+            "actual_update_mean_given_terminal_correct": 0.0,
+            "actual_update_mean_given_old_mapping": 0.041775814242294575,
+            "actual_update_mean_given_other_action": -0.1751495520160957,
+            "history_opposes_terminal_signal_fraction": 0.2986111111111111,
+            "history_flips_positive_terminal_signal_fraction": 0.1597222222222222,
+            "actual_matches_combined_signal_sign_fraction": 1.0,
+            "zero_actual_update_with_nonzero_combined_signal_fraction": 0.0,
+            "parameter_bound_row_fraction_before_feedback": 0.0,
+            "feedback_modulation_abs_mean": 1.9995401584439807,
+            "applied_l1_delta_mean": 0.10375856088851126,
+            "gate_reversal_margin_before_mean": -2.372767023742199,
+            "gate_reversal_margin_after_mean": -2.165540491541227,
+            "gate_reversal_margin_change_mean": 0.20722653220097223,
+            "observer_only": true,
+            "subject_path_changed": false,
+            "terminal_or_latest_selector_writes_back": false,
+            "response_window_credit_owner": false,
+            "outcome_identity_credit_owner": false
+          }
+        },
+        "rest-signal": {
+          "scheme": "rest-signal",
+          "actions": [
+            0,
+            5
+          ],
+          "pre_forward": {
+            "correct_probability_mean": 0.125,
+            "correct_probability_min": 0.125,
+            "recalled_hidden_rows": 192
+          },
+          "post_forward": {
+            "correct_probability_mean": 0.8585451960857752,
+            "correct_probability_min": 0.10542029954424109,
+            "recalled_hidden_rows": 192
+          },
+          "forward_gain": 0.7335451960857752,
+          "pre_reversed": {
+            "correct_probability_mean": 0.0005804761515640271,
+            "correct_probability_min": 6.95678933450613e-06,
+            "recalled_hidden_rows": 192
+          },
+          "post_reversed": {
+            "correct_probability_mean": 0.004591951279021891,
+            "correct_probability_min": 1.7760804391205293e-05,
+            "recalled_hidden_rows": 192
+          },
+          "reversal_gain": 0.004011475127457864,
+          "forward_after_reversal": {
+            "correct_probability_mean": 0.7290811160267247,
+            "correct_probability_min": 0.1467175559464925,
+            "recalled_hidden_rows": 192
+          },
+          "phase1": {
+            "end_tick": 364,
+            "correct_fraction": 0.5069444444444444,
+            "updated_targets": 576,
+            "cost_units": 864,
+            "energy_cost": 0.006750000000000004
+          },
+          "phase2_diagnostic": {
+            "end_tick": 828,
+            "rows": 12,
+            "episodes": 24,
+            "decision_count": 288,
+            "terminal_correct_fraction": 0.003472222222222222,
+            "terminal_old_mapping_fraction": 0.8159722222222222,
+            "terminal_other_action_fraction": 0.18055555555555555,
+            "reversed_correct_probability_mean": 0.001630922426433741,
+            "old_mapping_probability_mean": 0.8141890354776888,
+            "sampled_probability_mean": 0.7313342348869709,
+            "history_linear_reversal_signal_mean": -0.004986752276923739,
+            "terminal_linear_reversal_signal_mean": 0.00808691535775604,
+            "combined_linear_reversal_signal_mean": 0.0031001630808323005,
+            "terminal_linear_reversal_signal_positive_fraction": 0.8194444444444444,
+            "combined_linear_reversal_signal_positive_fraction": 0.6840277777777778,
+            "actual_reversal_margin_update_mean": 0.015151573878635341,
+            "actual_reversal_margin_update_positive_fraction": 0.6840277777777778,
+            "actual_update_mean_given_terminal_correct": 0.399999987334013,
+            "actual_update_mean_given_old_mapping": 0.046466080697768544,
+            "actual_update_mean_given_other_action": -0.1337668398896662,
+            "history_opposes_terminal_signal_fraction": 0.3472222222222222,
+            "history_flips_positive_terminal_signal_fraction": 0.16319444444444445,
+            "actual_matches_combined_signal_sign_fraction": 1.0,
+            "zero_actual_update_with_nonzero_combined_signal_fraction": 0.0,
+            "parameter_bound_row_fraction_before_feedback": 0.0,
+            "feedback_modulation_abs_mean": 1.9971713552044497,
+            "applied_l1_delta_mean": 0.11272090725469752,
+            "gate_reversal_margin_before_mean": -2.2213725838810205,
+            "gate_reversal_margin_after_mean": -1.8577348107937723,
+            "gate_reversal_margin_change_mean": 0.3636377730872482,
+            "observer_only": true,
+            "subject_path_changed": false,
+            "terminal_or_latest_selector_writes_back": false,
+            "response_window_credit_owner": false,
+            "outcome_identity_credit_owner": false
+          }
+        }
+      },
+      "replays_g4_intact_rng_identity": true,
+      "subject_path_changed": false,
+      "observer_writes_back": false,
+      "terminal_or_latest_selector": false,
+      "outcome_identity_credit": false,
+      "response_window_credit_owner": false
+    },
+    {
+      "schema": "se-subject-vm-reversal-realized-credit-g6-record-v1",
+      "seed": 279780215,
+      "schemes": {
+        "move-resource-social": {
+          "scheme": "move-resource-social",
+          "actions": [
+            1,
+            2
+          ],
+          "pre_forward": {
+            "correct_probability_mean": 0.125,
+            "correct_probability_min": 0.125,
+            "recalled_hidden_rows": 192
+          },
+          "post_forward": {
+            "correct_probability_mean": 0.5041245503274728,
+            "correct_probability_min": 0.003315018465172476,
+            "recalled_hidden_rows": 192
+          },
+          "forward_gain": 0.37912455032747283,
+          "pre_reversed": {
+            "correct_probability_mean": 0.2223415312480643,
+            "correct_probability_min": 6.9538985989658935e-06,
+            "recalled_hidden_rows": 192
+          },
+          "post_reversed": {
+            "correct_probability_mean": 0.4169141948654342,
+            "correct_probability_min": 3.90553286164985e-06,
+            "recalled_hidden_rows": 192
+          },
+          "reversal_gain": 0.19457266361736988,
+          "forward_after_reversal": {
+            "correct_probability_mean": 0.43748891395762857,
+            "correct_probability_min": 7.322681962266493e-06,
+            "recalled_hidden_rows": 192
+          },
+          "phase1": {
+            "end_tick": 364,
+            "correct_fraction": 0.3125,
+            "updated_targets": 576,
+            "cost_units": 864,
+            "energy_cost": 0.006750000000000004
+          },
+          "phase2_diagnostic": {
+            "end_tick": 828,
+            "rows": 12,
+            "episodes": 24,
+            "decision_count": 288,
+            "terminal_correct_fraction": 0.3611111111111111,
+            "terminal_old_mapping_fraction": 0.4722222222222222,
+            "terminal_other_action_fraction": 0.16666666666666666,
+            "reversed_correct_probability_mean": 0.331924120951955,
+            "old_mapping_probability_mean": 0.4923696231105341,
+            "sampled_probability_mean": 0.7561142554792847,
+            "history_linear_reversal_signal_mean": 0.021291731408307427,
+            "terminal_linear_reversal_signal_mean": 0.04532260947752536,
+            "combined_linear_reversal_signal_mean": 0.06661434088583279,
+            "terminal_linear_reversal_signal_positive_fraction": 0.8854166666666666,
+            "combined_linear_reversal_signal_positive_fraction": 0.7256944444444444,
+            "actual_reversal_margin_update_mean": 0.036520485300570726,
+            "actual_reversal_margin_update_positive_fraction": 0.7256944444444444,
+            "actual_update_mean_given_terminal_correct": 0.06640368073175733,
+            "actual_update_mean_given_old_mapping": 0.032780927604215,
+            "actual_update_mean_given_other_action": -0.017631024660659023,
+            "history_opposes_terminal_signal_fraction": 0.3159722222222222,
+            "history_flips_positive_terminal_signal_fraction": 0.1840277777777778,
+            "actual_matches_combined_signal_sign_fraction": 1.0,
+            "zero_actual_update_with_nonzero_combined_signal_fraction": 0.0,
+            "parameter_bound_row_fraction_before_feedback": 0.0,
+            "feedback_modulation_abs_mean": 2.0269477599196963,
+            "applied_l1_delta_mean": 0.11910671775452404,
+            "gate_reversal_margin_before_mean": -0.9057081888119379,
+            "gate_reversal_margin_after_mean": -0.029216541598240536,
+            "gate_reversal_margin_change_mean": 0.8764916472136974,
+            "observer_only": true,
+            "subject_path_changed": false,
+            "terminal_or_latest_selector_writes_back": false,
+            "response_window_credit_owner": false,
+            "outcome_identity_credit_owner": false
+          }
+        },
+        "rest-signal": {
+          "scheme": "rest-signal",
+          "actions": [
+            0,
+            5
+          ],
+          "pre_forward": {
+            "correct_probability_mean": 0.125,
+            "correct_probability_min": 0.125,
+            "recalled_hidden_rows": 192
+          },
+          "post_forward": {
+            "correct_probability_mean": 0.8389502917239872,
+            "correct_probability_min": 0.3088794746950377,
+            "recalled_hidden_rows": 192
+          },
+          "forward_gain": 0.7139502917239872,
+          "pre_reversed": {
+            "correct_probability_mean": 0.0010997654909597487,
+            "correct_probability_min": 1.3402275509335775e-05,
+            "recalled_hidden_rows": 192
+          },
+          "post_reversed": {
+            "correct_probability_mean": 0.07641339544551123,
+            "correct_probability_min": 5.935635288174281e-06,
+            "recalled_hidden_rows": 192
+          },
+          "reversal_gain": 0.07531362995455149,
+          "forward_after_reversal": {
+            "correct_probability_mean": 0.6607281182980741,
+            "correct_probability_min": 0.000264481535876376,
+            "recalled_hidden_rows": 192
+          },
+          "phase1": {
+            "end_tick": 364,
+            "correct_fraction": 0.4409722222222222,
+            "updated_targets": 576,
+            "cost_units": 864,
+            "energy_cost": 0.006750000000000004
+          },
+          "phase2_diagnostic": {
+            "end_tick": 828,
+            "rows": 12,
+            "episodes": 24,
+            "decision_count": 288,
+            "terminal_correct_fraction": 0.034722222222222224,
+            "terminal_old_mapping_fraction": 0.7708333333333334,
+            "terminal_other_action_fraction": 0.19444444444444445,
+            "reversed_correct_probability_mean": 0.032820306208306116,
+            "old_mapping_probability_mean": 0.7462210536106959,
+            "sampled_probability_mean": 0.713593189846708,
+            "history_linear_reversal_signal_mean": 0.007207375537872655,
+            "terminal_linear_reversal_signal_mean": 0.037822448417435116,
+            "combined_linear_reversal_signal_mean": 0.045029823955307774,
+            "terminal_linear_reversal_signal_positive_fraction": 0.8402777777777778,
+            "combined_linear_reversal_signal_positive_fraction": 0.7083333333333334,
+            "actual_reversal_margin_update_mean": 0.02771119346531729,
+            "actual_reversal_margin_update_positive_fraction": 0.7048611111111112,
+            "actual_update_mean_given_terminal_correct": 0.14385163178667426,
+            "actual_update_mean_given_old_mapping": 0.0483216769817109,
+            "actual_update_mean_given_other_action": -0.07473401588919971,
+            "history_opposes_terminal_signal_fraction": 0.3333333333333333,
+            "history_flips_positive_terminal_signal_fraction": 0.1701388888888889,
+            "actual_matches_combined_signal_sign_fraction": 0.9965277777777778,
+            "zero_actual_update_with_nonzero_combined_signal_fraction": 0.0,
+            "parameter_bound_row_fraction_before_feedback": 0.0,
+            "feedback_modulation_abs_mean": 1.9947130675945017,
+            "applied_l1_delta_mean": 0.11702634834930198,
+            "gate_reversal_margin_before_mean": -2.14453782265385,
+            "gate_reversal_margin_after_mean": -1.479469179486235,
+            "gate_reversal_margin_change_mean": 0.6650686431676149,
+            "observer_only": true,
+            "subject_path_changed": false,
+            "terminal_or_latest_selector_writes_back": false,
+            "response_window_credit_owner": false,
+            "outcome_identity_credit_owner": false
+          }
+        }
+      },
+      "replays_g4_intact_rng_identity": true,
+      "subject_path_changed": false,
+      "observer_writes_back": false,
+      "terminal_or_latest_selector": false,
+      "outcome_identity_credit": false,
+      "response_window_credit_owner": false
+    },
+    {
+      "schema": "se-subject-vm-reversal-realized-credit-g6-record-v1",
+      "seed": 1023628507,
+      "schemes": {
+        "move-resource-social": {
+          "scheme": "move-resource-social",
+          "actions": [
+            1,
+            2
+          ],
+          "pre_forward": {
+            "correct_probability_mean": 0.125,
+            "correct_probability_min": 0.125,
+            "recalled_hidden_rows": 192
+          },
+          "post_forward": {
+            "correct_probability_mean": 0.738340265382412,
+            "correct_probability_min": 0.00534973261170954,
+            "recalled_hidden_rows": 192
+          },
+          "forward_gain": 0.613340265382412,
+          "pre_reversed": {
+            "correct_probability_mean": 0.0643774599775342,
+            "correct_probability_min": 3.3670791246737016e-05,
+            "recalled_hidden_rows": 192
+          },
+          "post_reversed": {
+            "correct_probability_mean": 0.1844974590514832,
+            "correct_probability_min": 6.276665157725969e-05,
+            "recalled_hidden_rows": 192
+          },
+          "reversal_gain": 0.120119999073949,
+          "forward_after_reversal": {
+            "correct_probability_mean": 0.5378826283595131,
+            "correct_probability_min": 2.5668829504718063e-05,
+            "recalled_hidden_rows": 192
+          },
+          "phase1": {
+            "end_tick": 364,
+            "correct_fraction": 0.4201388888888889,
+            "updated_targets": 576,
+            "cost_units": 864,
+            "energy_cost": 0.006750000000000004
+          },
+          "phase2_diagnostic": {
+            "end_tick": 828,
+            "rows": 12,
+            "episodes": 24,
+            "decision_count": 288,
+            "terminal_correct_fraction": 0.13541666666666666,
+            "terminal_old_mapping_fraction": 0.6631944444444444,
+            "terminal_other_action_fraction": 0.2013888888888889,
+            "reversed_correct_probability_mean": 0.12050197316114201,
+            "old_mapping_probability_mean": 0.6729983615661599,
+            "sampled_probability_mean": 0.6874067679746076,
+            "history_linear_reversal_signal_mean": 0.015843169250697606,
+            "terminal_linear_reversal_signal_mean": 0.025499629324760856,
+            "combined_linear_reversal_signal_mean": 0.04134279857545846,
+            "terminal_linear_reversal_signal_positive_fraction": 0.8298611111111112,
+            "combined_linear_reversal_signal_positive_fraction": 0.6666666666666666,
+            "actual_reversal_margin_update_mean": 0.03528631468200021,
+            "actual_reversal_margin_update_positive_fraction": 0.6666666666666666,
+            "actual_update_mean_given_terminal_correct": 0.08331115971295497,
+            "actual_update_mean_given_old_mapping": 0.06941904316787945,
+            "actual_update_mean_given_other_action": -0.10940885940438201,
+            "history_opposes_terminal_signal_fraction": 0.3715277777777778,
+            "history_flips_positive_terminal_signal_fraction": 0.17708333333333334,
+            "actual_matches_combined_signal_sign_fraction": 1.0,
+            "zero_actual_update_with_nonzero_combined_signal_fraction": 0.0,
+            "parameter_bound_row_fraction_before_feedback": 0.0,
+            "feedback_modulation_abs_mean": 1.9940786523123581,
+            "applied_l1_delta_mean": 0.13737102674551555,
+            "gate_reversal_margin_before_mean": -1.6252497136592865,
+            "gate_reversal_margin_after_mean": -0.7783781612912813,
+            "gate_reversal_margin_change_mean": 0.8468715523680052,
+            "observer_only": true,
+            "subject_path_changed": false,
+            "terminal_or_latest_selector_writes_back": false,
+            "response_window_credit_owner": false,
+            "outcome_identity_credit_owner": false
+          }
+        },
+        "rest-signal": {
+          "scheme": "rest-signal",
+          "actions": [
+            0,
+            5
+          ],
+          "pre_forward": {
+            "correct_probability_mean": 0.125,
+            "correct_probability_min": 0.125,
+            "recalled_hidden_rows": 192
+          },
+          "post_forward": {
+            "correct_probability_mean": 0.8860077454055287,
+            "correct_probability_min": 0.13556892384993863,
+            "recalled_hidden_rows": 192
+          },
+          "forward_gain": 0.7610077454055287,
+          "pre_reversed": {
+            "correct_probability_mean": 0.0010801021669997026,
+            "correct_probability_min": 1.0291569027710436e-05,
+            "recalled_hidden_rows": 192
+          },
+          "post_reversed": {
+            "correct_probability_mean": 0.02011731617259505,
+            "correct_probability_min": 2.5904083320740418e-05,
+            "recalled_hidden_rows": 192
+          },
+          "reversal_gain": 0.019037214005595347,
+          "forward_after_reversal": {
+            "correct_probability_mean": 0.6955476741530461,
+            "correct_probability_min": 0.041813697482897275,
+            "recalled_hidden_rows": 192
+          },
+          "phase1": {
+            "end_tick": 364,
+            "correct_fraction": 0.6215277777777778,
+            "updated_targets": 576,
+            "cost_units": 864,
+            "energy_cost": 0.006750000000000004
+          },
+          "phase2_diagnostic": {
+            "end_tick": 828,
+            "rows": 12,
+            "episodes": 24,
+            "decision_count": 288,
+            "terminal_correct_fraction": 0.003472222222222222,
+            "terminal_old_mapping_fraction": 0.8541666666666666,
+            "terminal_other_action_fraction": 0.1423611111111111,
+            "reversed_correct_probability_mean": 0.0035883158772278346,
+            "old_mapping_probability_mean": 0.8406798948152142,
+            "sampled_probability_mean": 0.7712604904696087,
+            "history_linear_reversal_signal_mean": 0.010185414456110709,
+            "terminal_linear_reversal_signal_mean": 0.01628630693978071,
+            "combined_linear_reversal_signal_mean": 0.026471721395891424,
+            "terminal_linear_reversal_signal_positive_fraction": 0.8680555555555556,
+            "combined_linear_reversal_signal_positive_fraction": 0.6944444444444444,
+            "actual_reversal_margin_update_mean": 0.027329245220041938,
+            "actual_reversal_margin_update_positive_fraction": 0.6944444444444444,
+            "actual_update_mean_given_terminal_correct": 0.3999999985098839,
+            "actual_update_mean_given_old_mapping": 0.052310793266851244,
+            "actual_update_mean_given_other_action": -0.13164957362885882,
+            "history_opposes_terminal_signal_fraction": 0.3333333333333333,
+            "history_flips_positive_terminal_signal_fraction": 0.1875,
+            "actual_matches_combined_signal_sign_fraction": 1.0,
+            "zero_actual_update_with_nonzero_combined_signal_fraction": 0.0,
+            "parameter_bound_row_fraction_before_feedback": 0.0,
+            "feedback_modulation_abs_mean": 1.9989797717167272,
+            "applied_l1_delta_mean": 0.11994554307461334,
+            "gate_reversal_margin_before_mean": -2.2633477995793023,
+            "gate_reversal_margin_after_mean": -1.607445914298296,
+            "gate_reversal_margin_change_mean": 0.6559018852810065,
+            "observer_only": true,
+            "subject_path_changed": false,
+            "terminal_or_latest_selector_writes_back": false,
+            "response_window_credit_owner": false,
+            "outcome_identity_credit_owner": false
+          }
+        }
+      },
+      "replays_g4_intact_rng_identity": true,
+      "subject_path_changed": false,
+      "observer_writes_back": false,
+      "terminal_or_latest_selector": false,
+      "outcome_identity_credit": false,
+      "response_window_credit_owner": false
+    },
+    {
+      "schema": "se-subject-vm-reversal-realized-credit-g6-record-v1",
+      "seed": 626360507,
+      "schemes": {
+        "move-resource-social": {
+          "scheme": "move-resource-social",
+          "actions": [
+            1,
+            2
+          ],
+          "pre_forward": {
+            "correct_probability_mean": 0.125,
+            "correct_probability_min": 0.125,
+            "recalled_hidden_rows": 192
+          },
+          "post_forward": {
+            "correct_probability_mean": 0.8345133631525142,
+            "correct_probability_min": 0.0504988203482428,
+            "recalled_hidden_rows": 192
+          },
+          "forward_gain": 0.7095133631525142,
+          "pre_reversed": {
+            "correct_probability_mean": 0.015651236690638996,
+            "correct_probability_min": 8.457324220345721e-06,
+            "recalled_hidden_rows": 192
+          },
+          "post_reversed": {
+            "correct_probability_mean": 0.08710269436986258,
+            "correct_probability_min": 1.1038108243125128e-05,
+            "recalled_hidden_rows": 192
+          },
+          "reversal_gain": 0.07145145767922359,
+          "forward_after_reversal": {
+            "correct_probability_mean": 0.6341867494511084,
+            "correct_probability_min": 0.0001290806385632813,
+            "recalled_hidden_rows": 192
+          },
+          "phase1": {
+            "end_tick": 364,
+            "correct_fraction": 0.4722222222222222,
+            "updated_targets": 576,
+            "cost_units": 864,
+            "energy_cost": 0.006750000000000004
+          },
+          "phase2_diagnostic": {
+            "end_tick": 828,
+            "rows": 12,
+            "episodes": 24,
+            "decision_count": 288,
+            "terminal_correct_fraction": 0.059027777777777776,
+            "terminal_old_mapping_fraction": 0.7777777777777778,
+            "terminal_other_action_fraction": 0.16319444444444445,
+            "reversed_correct_probability_mean": 0.06020841230694666,
+            "old_mapping_probability_mean": 0.7618423974911348,
+            "sampled_probability_mean": 0.7503976357006145,
+            "history_linear_reversal_signal_mean": 0.019426600472333473,
+            "terminal_linear_reversal_signal_mean": 0.02855311389054284,
+            "combined_linear_reversal_signal_mean": 0.0479797143628763,
+            "terminal_linear_reversal_signal_positive_fraction": 0.8645833333333334,
+            "combined_linear_reversal_signal_positive_fraction": 0.7013888888888888,
+            "actual_reversal_margin_update_mean": 0.03252550587058067,
+            "actual_reversal_margin_update_positive_fraction": 0.7013888888888888,
+            "actual_update_mean_given_terminal_correct": 0.09016152317909633,
+            "actual_update_mean_given_old_mapping": 0.052892802534708086,
+            "actual_update_mean_given_other_action": -0.0853912334274897,
+            "history_opposes_terminal_signal_fraction": 0.3472222222222222,
+            "history_flips_positive_terminal_signal_fraction": 0.1840277777777778,
+            "actual_matches_combined_signal_sign_fraction": 1.0,
+            "zero_actual_update_with_nonzero_combined_signal_fraction": 0.0,
+            "parameter_bound_row_fraction_before_feedback": 0.0,
+            "feedback_modulation_abs_mean": 2.000567050443755,
+            "applied_l1_delta_mean": 0.1177826691047004,
+            "gate_reversal_margin_before_mean": -2.106358797599872,
+            "gate_reversal_margin_after_mean": -1.3257466567059357,
+            "gate_reversal_margin_change_mean": 0.7806121408939362,
+            "observer_only": true,
+            "subject_path_changed": false,
+            "terminal_or_latest_selector_writes_back": false,
+            "response_window_credit_owner": false,
+            "outcome_identity_credit_owner": false
+          }
+        },
+        "rest-signal": {
+          "scheme": "rest-signal",
+          "actions": [
+            0,
+            5
+          ],
+          "pre_forward": {
+            "correct_probability_mean": 0.125,
+            "correct_probability_min": 0.125,
+            "recalled_hidden_rows": 192
+          },
+          "post_forward": {
+            "correct_probability_mean": 0.8618027057571499,
+            "correct_probability_min": 0.0006400755648448735,
+            "recalled_hidden_rows": 192
+          },
+          "forward_gain": 0.7368027057571499,
+          "pre_reversed": {
+            "correct_probability_mean": 0.06385772254006523,
+            "correct_probability_min": 3.5846658243044883e-06,
+            "recalled_hidden_rows": 192
+          },
+          "post_reversed": {
+            "correct_probability_mean": 0.08275524908769369,
+            "correct_probability_min": 8.750286248899571e-06,
+            "recalled_hidden_rows": 192
+          },
+          "reversal_gain": 0.018897526547628454,
+          "forward_after_reversal": {
+            "correct_probability_mean": 0.7633905257717398,
+            "correct_probability_min": 3.2340460747536966e-06,
+            "recalled_hidden_rows": 192
+          },
+          "phase1": {
+            "end_tick": 364,
+            "correct_fraction": 0.5381944444444444,
+            "updated_targets": 576,
+            "cost_units": 864,
+            "energy_cost": 0.006750000000000004
+          },
+          "phase2_diagnostic": {
+            "end_tick": 828,
+            "rows": 12,
+            "episodes": 24,
+            "decision_count": 288,
+            "terminal_correct_fraction": 0.07291666666666667,
+            "terminal_old_mapping_fraction": 0.8229166666666666,
+            "terminal_other_action_fraction": 0.10416666666666667,
+            "reversed_correct_probability_mean": 0.07846831664481733,
+            "old_mapping_probability_mean": 0.8166210743505119,
+            "sampled_probability_mean": 0.8397862870980235,
+            "history_linear_reversal_signal_mean": -0.0018145258343199686,
+            "terminal_linear_reversal_signal_mean": 0.009693986259728449,
+            "combined_linear_reversal_signal_mean": 0.00787946042540848,
+            "terminal_linear_reversal_signal_positive_fraction": 0.90625,
+            "combined_linear_reversal_signal_positive_fraction": 0.7430555555555556,
+            "actual_reversal_margin_update_mean": 0.015840472239587042,
+            "actual_reversal_margin_update_positive_fraction": 0.7430555555555556,
+            "actual_update_mean_given_terminal_correct": 0.040749896140325634,
+            "actual_update_mean_given_old_mapping": 0.027172232290360494,
+            "actual_update_mean_given_other_action": -0.09111702889204025,
+            "history_opposes_terminal_signal_fraction": 0.3263888888888889,
+            "history_flips_positive_terminal_signal_fraction": 0.18055555555555555,
+            "actual_matches_combined_signal_sign_fraction": 1.0,
+            "zero_actual_update_with_nonzero_combined_signal_fraction": 0.0,
+            "parameter_bound_row_fraction_before_feedback": 0.0,
+            "feedback_modulation_abs_mean": 2.006419885903597,
+            "applied_l1_delta_mean": 0.08952958092070024,
+            "gate_reversal_margin_before_mean": -2.161330923438072,
+            "gate_reversal_margin_after_mean": -1.7811595896879833,
+            "gate_reversal_margin_change_mean": 0.380171333750089,
+            "observer_only": true,
+            "subject_path_changed": false,
+            "terminal_or_latest_selector_writes_back": false,
+            "response_window_credit_owner": false,
+            "outcome_identity_credit_owner": false
+          }
+        }
+      },
+      "replays_g4_intact_rng_identity": true,
+      "subject_path_changed": false,
+      "observer_writes_back": false,
+      "terminal_or_latest_selector": false,
+      "outcome_identity_credit": false,
+      "response_window_credit_owner": false
+    }
+  ],
+  "execution": {
+    "assembled_source_shards": 8,
+    "source_shard_sha256": [
+      "468f542188751aeb1ea6c6c149b805b1bdc25ffee732d9ccfe0f90b9d9b02d5a",
+      "74c4e68c044f6384d2997eae88846a55feb772f607f6d403d1c9f0585b122181",
+      "fc357da6ff184349f2df9e55106377a277745a77fb9e6eac40e711d9ab53c9de",
+      "87d8e650f483dc6102f00ab91d095f2dbc6d2f8b6d70bb60f6a27c8bcfe0084a",
+      "721047bdd9048b55546c2d69828c5e4f2fcc731bd7f46379c83a3629945455c9",
+      "5a2a87ea2e2bd9d7bee51ae36ddd9ccba34fb4fc33b61ada1bccfc4a62816669",
+      "ad8a251caba671f6ee0cb965efd6c7981f78cab85139b8bda1611cf5bdb374f1",
+      "e891d74e3ead004199bd40a47ec0e40bc9acb58c3230af17c74f059f2809aa4a"
+    ]
+  },
+  "study_sha256": "cba9b9d7e386199c0051026fcfd4f99093cf353b126502e1cba371daee0834e4"
+}

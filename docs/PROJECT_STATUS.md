@@ -4,11 +4,11 @@
 
 ## 当前迭代身份
 
-- 当前科学 authority 从 `3ebe4aed1dcbf517da9f6ee0e94cd5a0c00c4f1b` 继续；`[DOC-GOV]` 文档职责边界保持冻结。SG-11G5 已完成 G4 eligibility observer 因果边界校正与现有 dual temporal basis 审计。
+- 当前科学 authority 从 `3ebe4aed1dcbf517da9f6ee0e94cd5a0c00c4f1b` 继续；工程验证链继续包含 `12b18282` bounded-FULL impact guard；`[DOC-GOV]` 文档职责边界保持冻结。SG-11G6 已完成冻结 G4 reversal trajectory 的 exposure / realized-credit 拆分；SG-11G4 static recoding 资格 / reversal negative 与 G5 边界保持冻结。
 - 统一 Subject Graph 是当前被验证对象：observation / retained node state / Thought recall / ordinary feedback 进入同一 graph，graph 同时产生 Thought/Action，并由现有 policy eligibility + feedback plasticity 形成 lifetime learned deltas。
 - 探针/select 只能 observer-side 或用于“select 已知后的 downstream component”；不得参与 autonomous attribution / value / learning 本身。
 - `mean(expressed graph state)` modulation 暂保留为 fixed baseline；single-latest/single-coordinate Thought recall 仍是当前有界 bootstrap，不等同 multi-head。
-- G0～G5 的完整数值、source count、SHA 和正式资格只在 `docs/results/THOUGHT_EVENT_RESULTS.md` 维护；本页只记录当前状态。
+- G0～G6 的完整数值、source count、SHA 和正式资格只在 `docs/results/THOUGHT_EVENT_RESULTS.md` 维护；本页只记录当前状态。
 
 ## 类型化任务进度树
 
@@ -35,7 +35,7 @@ SubjectEvolution
 │   ├── [DONE-SUBSTRATE] SUBJ-OI1 / OM1 / OA1 ordinary interaction/action owners
 │   ├── [DONE] ThoughtEvent T1～T13、communication substrate、feedback ingress/plasticity 基础能力
 │   ├── [BLOCKED] multi-history / multi-head recall 与更一般 temporal memory
-│   └── [NEXT] 区分 reversed-Action exposure / policy confidence 与 thought-period ordinary Action accumulation；G5 不授权直接晋升 fixed temporal mix
+│   └── [NEXT] 在 G6 mixed diagnosis 后一次只测试一个通用 graph-owned 候选；优先 exposure/confidence，不与 temporal-mix rescue 同轮混合
 ├── [ENGINEERING]
 │   ├── [DONE] test tier：FULL=core；research/hardware 分离
 │   ├── [DONE] shared-runtime impact guard：不能用 scoped/integration 代替 FULL
@@ -46,13 +46,13 @@ SubjectEvolution
 
 ## 当前科学边界
 
-### SG-11G5 之后
+### SG-11G6 之后
 
-G4 的 static Action recoding 资格与 reversal `0/8` negative 保持不变。G5 发现旧 G4 observer probe 把 terminal `activate()` 造成的旧 eligibility decay 混入了 `after-before`，因此旧 `mean-abs ratio 1.10～4.66` 不能继续作为当前因果分解。G5 用同一 G4 formal seed panel、同一 intact RNG namespace 精确重放 forward trajectory；未校正的 legacy ratio 与 G4 逐项完全一致，证明校正只改变 observer 分解而非主体轨迹。
+G4 的 static Action recoding 资格与 reversal `0/8` negative 保持不变；G5 的 corrected geometry negative 也保持。G6 使用冻结 G4 formal 8-source panel 与相同 intact RNG namespace 精确重放完整 forward→reversal trajectory，`max G4 trajectory abs diff = 0.0`，主体路径没有任何机制变化。
 
-校正后，“两套 recoding 都由累计历史平均幅度压过 terminal 增量”的预注册 source gate 只有 `4/8`，所以 **history dominance 作为单一 G4 根因未资格**。但全部 `16/16` scheme 的 coordinate-level dominance fraction 仍为 `0.75～1.00`，并且仓库既有 dual slow/fast basis 的 recency-separation gate 为 `7/8` source；这说明 temporal geometry 仍是候选因素，但不能据此直接把 observer `+1` mix 或其他 fixed mix 晋升为主体规则。
+正式 mixed diagnosis：**exposure/confidence=`7/8` source；hidden-history interference=`8/8`；downstream realization clean=`8/8`**。16 个 scheme 的 pre-reversal reversed-correct probability 均值约 `0.0488`，phase-2 terminal correct exposure 均值约 `0.0916`，old-mapping probability 均值约 `0.7432`。与此同时 terminal-only linear reversal signal 有 `0.819～0.906` 的 row 朝正确 reversal 方向，但加入 hidden accumulated eligibility 后只剩 `0.667～0.778`；history 使 positive terminal signal 翻为 non-positive 的比例为 `0.146～0.188`。actual learned update 与 combined signal 符号一致率 `0.993～1.0`，parameter-bound fraction 全为 `0`。
 
-当前下一步先区分 **reversed-Action 有效暴露 / 已固化 policy confidence** 与 **thought-period ordinary Action eligibility accumulation**。trajectory-matched observer comparison 中，reversal-phase correct-action exposure 与 reversal gain 的描述性 Pearson 关联为 `+0.829`，pre-reversal reversed-action probability 为 `+0.654`；这些只是 root-cause triage，不是因果资格。下一实验必须保持 ordinary Subject Graph/Action owner，不得预先假定 terminal/latest、正确 causal locus、response window，也不得通过延长 horizon、调 decay/learning rate/threshold 救援 G4。
+因此当前不能再把问题压成单一 temporal geometry，也不能把它说成单纯“没有探索”。合法结论是：**高置信旧 policy 导致 reversed Action 暴露稀疏是已资格瓶颈，同时 thought-period ordinary Action accumulation 是稳定的次级 credit 干扰；combined credit 之后的写入/参数边界不是当前主要故障点。** 下一候选一次只处理一个 root-cause class。优先研究通用、graph-owned 的 exposure/confidence 调节；不得使用 reversal phase label、correct Action、terminal/latest selector，也不得把 temperature 常数调高当作能力机制。temporal-mix 候选留作独立后续门，不能同轮叠加。
 
 ### 当前不继续的路线
 

@@ -706,3 +706,26 @@ G5 首先修正 G4 probe 的边界：`SubjectVMRuntime.activate()` 会在 termin
 - trajectory-matched root-cause comparison SHA-256：`b0682a643916e63a9f4906b7dff1a646c5803cbfcf658ec28b987e80f70c816d`。
 
 附加 root-cause comparison 只作 observer triage，不是 qualification gate：在 `16` 个 trajectory-matched scheme pair 中，reversal-phase correct-action fraction 与 G4 reversal gain 的描述性 Pearson 关联为 `+0.8289641686990732`，pre-reversal reversed-action probability 为 `+0.653717791896876`；corrected history ratio 为 `-0.43994189716536186`、coordinate dominance fraction 为 `-0.5626196963232198`。pair 并非独立样本，相关性不能建立因果。当前合法结论是：**不能把 cumulative history dominance 晋升为 G4 reversal negative 的单一根因；下一门应优先把有效 reversed-Action 暴露 / policy confidence 与 thought-period ordinary Action accumulation 分开检验。** G5 不授权 fixed temporal mix、latest/terminal selector、decay/horizon/learning-rate rescue，也不推翻 G4 reversal `0/8`。
+
+## SG-11G6：reversal Action exposure / realized-credit mixed root-cause qualification
+
+G6 不改变 shared runtime 或主体路径，使用冻结 G4 formal `8` seed panel、相同 intact RNG namespace 和完全相同的 `12 subjects × 24 episodes/phase × hidden8` contract 重放 forward→reversal。由于当前远程执行器的长进程 `spawn` 会被外层超时截断，本轮加入 **target-bound source shard + strict assembler**：每个 shard 必须绑定同一 target digest / formal panel，assembler 要求 8 个 seed 恰好齐全、无重复后才产生 canonical study report。该执行切片不进入 scientific identity。正式 assembled report 与 G4 的 forward gain、reversal gain、post-reversal probability、phase-2 correct fraction 逐项最大绝对差为 `0.0`。
+
+预注册 formal 状态为 `QUALIFIED-MIXED-REVERSAL-EXPOSURE-CONFIDENCE-AND-HIDDEN-HISTORY-INTERFERENCE`：
+
+- exposure/confidence source=`7/8`；
+- hidden-history interference source=`8/8`；
+- downstream realization clean source=`8/8`。
+
+16 个 recoding scheme 的 pre-reversal reversed-correct probability 范围 `0.0001475～0.222342`，均值约 `0.048782`；phase-2 terminal correct exposure 为 `0～0.361111`，均值约 `0.091580`；old-mapping probability 为 `0.492370～0.872337`，均值约 `0.743154`。唯一没有通过 exposure source gate 的 formal source 是 `279780215`，其 `MOVE_RESOURCE↔MOVE_SOCIAL` recoding 已有 `0.2223` pre-reversal correct probability / `0.3611` terminal correct exposure，因此 exposure scarcity 不是 8/8 绝对规律。
+
+在真实 ordinary feedback modulation 下，若只看 terminal 新增 sampled-policy eligibility，朝 reversed mapping 正方向的 row fraction 为 `0.819444～0.906250`；加入 hidden Thought ticks 累积的 ordinary Action eligibility 后，combined 正向比例降到 `0.666667～0.777778`，interference gap=`0.114583～0.177083`。positive terminal signal 被 history 翻为 non-positive 的比例=`0.145833～0.187500`。因此 history accumulation 是跨 `8/8` source、两套不相交 recoding 都成立的稳定干扰，但 G6 不证明它单独足以解释 reversal `0/8`。
+
+combined signal 形成后的 realized update 基本忠实：actual-vs-combined sign agreement=`0.993056～1.0`，parameter-bound row fraction 在全部 scheme 为 `0`，nonzero combined signal 却得到 zero actual update 的 fraction 最高仅 `0.003472`。因此当前不支持 parameter bound / downstream write realization 作为主要根因。
+
+G6 的合法结论是 **mixed bottleneck**：高置信旧 policy 造成 reversed-Action 暴露稀疏，同时 hidden thought-period Action eligibility 稳定削弱/翻转一部分本来正确的 terminal credit；写入之后的 bound/clipping 不是当前主要故障点。下一候选必须一次只处理一个 root-cause class。优先 exposure/confidence，但不得把固定 temperature 调高当作能力机制，也不得读 reversal phase/correct Action；fixed/evolved temporal mix 必须留作独立候选，不能与 exposure 机制同轮混合。G4 reversal `0/8` 保持不变。
+
+- canonical study SHA-256：`cba9b9d7e386199c0051026fcfd4f99093cf353b126502e1cba371daee0834e4`；
+- assembled study file SHA-256：`f5623cc1a2d3cce4098a0e21830a85cb66f14f3eba7e1c687f75213beaec4944`；
+- assessment SHA-256：`e00a843675261dae79d5c1fdcf022a9be21bfa68c7924eb086b6cdb00f164640`；
+- target SHA-256：`ec3569daabb2dcde099ea4dc0d15bb862084d983db53c7c28135739e4b96724e`。
