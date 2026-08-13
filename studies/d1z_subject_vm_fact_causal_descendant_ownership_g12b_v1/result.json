@@ -1,0 +1,231 @@
+{
+  "schema": "se-subject-vm-fact-causal-descendant-ownership-g12b-v1",
+  "status": "QUALIFIED-FACT-CAUSAL-DESCENDANT-OWNERSHIP-COUPLING",
+  "shared_runtime_changed": false,
+  "same_initial_policy_decision": true,
+  "objective_fact_identical": true,
+  "policy_output_path_identical": true,
+  "control": {
+    "arm": "fact-root-only-control",
+    "sampled_actions": [
+      5,
+      7,
+      2,
+      3,
+      1,
+      5,
+      0,
+      7
+    ],
+    "initial_logits": [
+      [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ]
+    ],
+    "routed_rows": 8,
+    "modulation": [
+      4.0,
+      4.0,
+      4.0,
+      4.0,
+      4.0,
+      4.0,
+      4.0,
+      4.0
+    ],
+    "modulation_mean": 4.0,
+    "updated_edges": 16,
+    "learned_edge_delta_abs_sum": 2.500000089406967,
+    "mirror_output_disconnected": false,
+    "mirror_non_plastic": false
+  },
+  "output_disconnected_mirror": {
+    "arm": "output-disconnected-mirror",
+    "sampled_actions": [
+      5,
+      7,
+      2,
+      3,
+      1,
+      5,
+      0,
+      7
+    ],
+    "initial_logits": [
+      [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ]
+    ],
+    "routed_rows": 8,
+    "modulation": [
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0
+    ],
+    "modulation_mean": 0.0,
+    "updated_edges": 0,
+    "learned_edge_delta_abs_sum": 0.0,
+    "mirror_output_disconnected": true,
+    "mirror_non_plastic": true
+  },
+  "claim": "The SG-12A readout still gives ordinary zero-delay descendants of an Objective-Fact root implicit ownership of value modulation; an output-disconnected non-plastic mirror can change the modulation/write while policy and objective fact are held fixed."
+}

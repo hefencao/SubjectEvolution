@@ -778,3 +778,20 @@ component control 使用相同 graph capacity、相同 Action readers、相同 p
 正式 component 状态为 `QUALIFIED-FACT-CAUSAL-MODULATION-READOUT-CONTROL`。合法结论是：**modulation routing 可以与 Action-only graph state 隔离，同时 Objective-Fact 仍只作为 causal root；其 value sign 由普通 Subject Graph routing/gate/operator 解释，而不是由 Objective-Fact 自身直接充当 reward sign。** 该结论不资格 autonomous evolved value readout，也不说明 SG-11 exposure 已解决；shared runtime/config semantics 随后已完成 bounded FULL：core suite `15/15` batch 全部通过，`complete=true && passed=true`；独立 promotion tree 与 exploration tree 一致，并以 `--ff-only` 晋升 main。因此该 readout 现为当前可用的显式 opt-in architecture control，同时 legacy `mean-expressed-v1` 继续保持默认兼容。
 
 - result file SHA-256：`ecbeab52fa88dc392212177b7d69bb9c1ce0f2afcb96fe035f61d41c685d502e`。
+
+
+## SG-12B：fact-causal descendant ownership minimal diagnostic
+
+SG-12A 晋升后，G13 从 clean main 重新实现 controlled value-conditioned lose-shift component；它没有复用 G11 HOLD 源码。capacity-matched response control 在 treatment 尚未启用前 post-forward 已降到 `0.009307159885961258`，因此按 development stop rule 直接 HOLD，没有运行 treatment，也没有调整 circuit geometry。这个结果提示：SG-12A 虽然阻断了 zero-fact Action-only state，但 fact-driven downstream computation 仍可能改变 modulation mean。
+
+SG-12B 因此只做最小 ownership diagnostic：两臂使用完全相同的 `+1` Objective-Fact、G4 `+8` value-interpretation gate、初始 logits、sampled Actions、policy eligibility 与 Action output path。实验臂唯一增加一个 output-disconnected、non-plastic、zero-delay `mirror=-fact_interpretation` node。
+
+结果：
+
+- initial logits / sampled Actions：exact match；
+- fact-root-only control：`8/8 routed`，modulation mean=`+4.0`，updated edges=`16`，learned-edge delta L1=`2.500000089406967`；
+- output-disconnected mirror：`8/8 routed`，modulation mean=`0.0`，updated edges=`0`，learned-edge delta L1=`0.0`。
+
+正式状态冻结为 `QUALIFIED-FACT-CAUSAL-DESCENDANT-OWNERSHIP-COUPLING`。合法结论是：**SG-12A 的 causal-root gate 是必要但不充分的 ownership separation；只要 readout 仍对全部 zero-delay fact descendants 求 mean，普通 downstream graph computation 即使不接 Action output、不可塑，也能改变 lifetime value modulation/write。** 该结果不授权 root-only/latest selector；下一 architecture candidate 必须让 modulation readout 本身成为 Subject Graph 可拥有的明确 substrate，同时保留 Objective-Fact 只是客观 causal input 的边界。
+
+- result file SHA-256：`169bc5db1c58e0b286826cf44803111410a1881930468382a9c3f3870c09312e`。

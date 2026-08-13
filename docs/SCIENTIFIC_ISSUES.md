@@ -10,6 +10,7 @@
 |---|---|---|---|
 | SG-10 | single-latest/single-coordinate Thought recall 的一般容量是否足够 | 已能支持受控 delayed chain，但未资格 multi-history、branch merge、旧 thought 重调用 | 只有在独立能力失败表明确认 recall capacity 是瓶颈后，才设计 bounded multi-history/multi-head ingress；禁止 oracle 选“正确 thought” |
 | SG-11 | high-confidence policy 下 dynamic reversal 如何内生产生替代 Action exposure，并与 delayed credit geometry 协同 | G6：exposure/confidence `7/8`、history interference `8/8`、downstream clean `8/8`；G7 slow graph-owned gain development HOLD；G8 oracle component test 在 unchanged credit geometry 下 `7/8` source、`16/16` oracle scheme 通过，证明 effective alternative-Action exposure 对既有 learning loop 因果充分，但不证明 autonomous exposure | 先审查现有 stochastic / graph-state / evolutionary substrate 是否可形成通用 endogenous alternative-Action exposure；不得读 phase/correct Action，不得用 oracle/fixed epsilon/fixed高 temperature；不要复活 G7 slow gain，也不要与 temporal-mix 同轮混合 |
+| SG-12 | fact-causal value modulation 如何获得明确 graph-owned readout owner，而不是由所有 causal descendants 自动共同拥有 | SG-12A 已隔离 zero-fact Action-only leakage并通过 FULL；SG-12B 又证明同一 +fact/同一 policy 下，仅增加 1 个 output-disconnected non-plastic mirror descendant 就可令 modulation `+4→0`、edge update `16→0` | 设计显式但 graph-owned、可遗传/可变的 modulation readout substrate；不能用 latest/root-only/observer selector，也不能把 Objective-Fact sign 直接变成 reward；一次只改 readout owner |
 | ENV-01 | 环境多元性是否足以支撑更一般主体能力 | 已有 multi-axis object/process/niche/custody substrate，但正式多元资格仍 parked | 先继续主体能力与 opportunity network；不得根据 alive/谱系结果闭环调单资源 |
 | LANG-01 | signal/communication 何时资格为语言或认知 token | transport 与部分 communication substrate 已有，language selection/general language 未资格 | 必须先有跨情境组合、指称、未见组合与因果使用证据；禁止把路标码直接叫词义 |
 | LANG-02 | 不同 seed/区域的对象指称如何比较 | node ID/token 不能直接对齐 | 使用功能/因果/结构/成本层级映射；observer mapping 不反馈给主体 |
@@ -49,7 +50,7 @@ G0～G3 已经分别关闭 post-value delayed learning、heritable value locus�
 4. **downstream realization / parameter bound（当前排除，8/8 clean）**：actual update 与 combined linear signal 符号一致率 `0.993～1.0`，parameter-bound fraction 全为 `0`。G8 强学习进一步支持当前不要在 write/bound 上打补丁。
 5. **下一 exposure substrate 的搜索边界**：优先盘点现有 categorical stochasticity、Subject Graph state/structure、birth mutation/evolution 与 ordinary Action ownership 是否已有可复用的、任务无关的 alternative-Action exposure 来源。只有确认缺 owner 后才新增 substrate。不得把 fixed epsilon、固定升温、phase-aware novelty、correct-Action selector 或 observer score 写回主体。
 6. **temporal basis / modulation geometry**：existing dual basis 继续作为独立 substrate；不得因为 G8 qualified 就把 temporal mix 与下一 exposure candidate 绑在一起。
-7. **已关闭的 modulation ownership 边界**：SG-12/SG-12A 已在结果 ledger 冻结；opt-in fact-causal readout 已完成 bounded FULL `15/15` 并进入 main，legacy `mean-expressed-v1` 继续作为历史 compatibility schema。当前 SG-11 exposure 实验可使用新 readout 做 architecture control，但不得借此重解释 G0～G8，也不得把 interaction-event 扩展 carrier 自动当成 value root。
+7. **modulation ownership 仍是当前 architecture gate**：SG-12A 已完成 bounded FULL 并关闭 zero-fact Action-only leakage，但 SG-12B 证明 `mean(all fact-causal descendants)` 仍把普通 downstream computation 变成隐式 value-readout co-owner。G13 因 control forward gate 先失败而 HOLD，不能继续把 exposure circuit 的结果归因给 exposure owner。下一步必须先建立 graph-owned modulation readout owner；不得用 root-only/latest/observer selector，也不得把 Objective-Fact sign 直接当 reward。
 8. **Thought recall**：仍无独立证据指认为瓶颈，SG-10 保持 blocked 条件。
 
 ## 4. SG-10：Thought recall 容量问题
