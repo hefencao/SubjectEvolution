@@ -65,7 +65,7 @@ SubjectEvolution
 │   ├── [DONE-REPLICATED] 新seed `14301～14306` 256-founder独立复现；support最低12，四block与因果有效性全部通过
 │   ├── [PARKED] SG-11R0～R8：R5 DAG signal 超出 token-linear baseline；R6/R7/R8 三类 uncertainty/rejection 路径均跨 holdout 失败，停止在同一 synthetic task 上继续调 calibration；等待新的内生 evidence representation/multi-history substrate 或独立任务理由
 │   ├── [DONE-PREREQUISITE] Legacy feedback F0：D1-O 6-seed×1920 intact vs correspondence-shuffle 全部通过 exposure/derangement/path-activity/turnover 门；遗传选择仍未资格，legacy F1 因专用审计负担暂缓
-│   ├── [ACTIVE-PREREG] SG-11G0 unified graph delayed-learning：不改 runtime、不用 A7/select/binder/candidate-field；固定 post-value sign 仅作后半链 fixture，现有 observation→graph-produced Thought→single recall→8-Action sample→FB-I1→policy eligibility/plasticity→learned delta 为唯一主体路径。17101/17102 development 在 hidden4/8 均显示 intact 强学习、write-cut/zero-recall 坍缩且 holder-shuffle 明显较弱；formal 8-source target 已结果前冻结，只有通过后才资格 `post-value graph-native delayed-learning prerequisite`，不授权 evolved value/autonomous attribution/RL。
+│   ├── [DONE-QUALIFIED-PREREQUISITE] SG-11G0 unified graph delayed-learning：不改 runtime、不用 A7/select/binder/candidate-field；固定 post-value sign 只作后半链 fixture。正式 8-source×hidden4/8 全部资格：intact gain `+0.5227～+0.7876`，holder-shuffle `+0.0308～+0.2343` 且 intact gap 最低 `+0.4034`，write-cut/zero-recall 全部 `0`；四臂 routing/update/cost exact。只资格 existing Subject Graph 的 post-value delayed-learning 闭环，不授权 evolved value/autonomous attribution/RL。
 │   ├── [DONE-NOT-QUALIFIED] FB-I4：8/8 source 有效，但 whole-event holder shuffle 的 final/repeated path 门仅 3/8、4/8，final contribution-rate 3/8；只否定 self-holder complete-event 一致优势
 │   ├── [DONE-NOT-QUALIFIED-FROZEN] FB-I5：consequence-only control 8/8 source 有效，但 final fact-path prevalence 仅 3/8、repeated 4/8、final fact-gate mass 3/8；正式证据已冻结，不授权 FB-I6 指标/阈值追逐，路线恢复转向 SG-06 relation/topology capacity
 │   ├── [DONE-QUALIFIED-CONTROLLED] SG-06A bounded graph birth evolution：3/3 clean-graph source-health 通过；八类 mutation family 有 exposure，relation-capable/compositional structure 跨代出现并保留，bounds/cost/repeatability/clone/checkpoint exact；selection/useful network 未授权
@@ -200,8 +200,8 @@ SG-03 已建立非标量三态 evidence contract。首轮离线审计为 `UNRESO
 正式结果：plain/observed final state 与输入日程在 12/12 branch 精确。seed `12307/12308` 分别得到 `9/14` 次 matched 与 `8/10` 次 post-rollback re-encounter，并满足当前 source integrity/support，结果为 `KEEP_ELIGIBLE`。seed `12401` 的冻结 source event `55834574863` 在先前同 target temporary write 尚 active 时形成 proposal，未获得新 ledger entry，且 live/control source delta 分叉；该 source 为 `REVERT_REQUIRED`。整个三 source panel 按冻结合同为 `REVERT_REQUIRED`。
 这里的 `REVERT_REQUIRED` 表示拒绝当前 retention 证据候选，不表示回滚项目代码或再次回滚已自动撤销的 temporary write。不得事后把 seed `12401` 改选为 tick 10 的已提交 event。永久 retention、继承、learned value 和自动 persistence study 仍未授权。
 ## 下一实现边界
-SG-11G0 formal target 已冻结：先只验证“固定 post-value 方向已给定时，现有统一 Subject Graph 是否能自行完成 delayed learning”，主体路径禁止 A7/select/binder/R14～R16 candidate-field；single recall 与 `mean(graph_state)` 都保持现状。通过只资格 post-value learning prerequisite，失败则按现有图闭环定位能力缺口，不允许用 selector rescue。
-真正的自主归因/强化学习仍必须把**价值形成**交回催化演化：CAT-S1/I0/R0 等 world/lifecycle substrate 与 ordinary feedback adapter 保留，F1-v16/v17 negative 继续冻结；未来只有在演化产生内生 feedback interpretation 后，才可检验该价值能否沿 graph-native temporal eligibility 强化 causal thought/action pathway。G0 的固定 sign 绝不能进入该资格结论。
+SG-11G0 已正式 `8/8` 资格 post-value graph-native delayed-learning prerequisite：固定价值方向下，现有 single recall + sampled-policy eligibility + FB-I1 + existing feedback plasticity 足以形成 hidden4/8 持久行为学习，且无需 A7/select/binder/R14～R16 candidate-field。该结论不授权自主 attribution、evolved value、RL 或 single recall 一般充分性。
+下一门回到催化演化的原职责：复用 CAT-S1/I0/R0 等 world/lifecycle substrate 与 ordinary feedback adapter，让**内生 value interpretation** 由生命周期选择产生，再检验它能否沿同一 graph-native temporal learning substrate 强化 causal thought/action pathway；F1-v16/v17 negative 仍冻结，G0 固定 sign 禁止带入该价值资格实验。
 ## 文档与证据索引
 | 需求 | 权威位置 |
 |---|---|

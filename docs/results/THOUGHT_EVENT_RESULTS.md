@@ -648,3 +648,21 @@ SG-03 在 3 个独立 source 上预注册 24-tick 连续轨迹、6-tick temporar
 seed `12401` 的冻结 source event `55834574863` 在 tick 13 transaction-prepared，但 tick 10 的同 target temporary write 尚未 rollback；该 event 没有新 ledger entry，且 live/control source delta 分叉。禁止事后改选 tick 10 event。因此第三 source 为 `REVERT_REQUIRED`，整个 panel 正式状态为 `sg03-scheduled-reencounter-panel-rejected-source-overlap-integrity-failure`，panel outcome 为 `REVERT_REQUIRED`。
 
 该结论只拒绝当前 retention 证据候选，不授权或要求永久 graph revert；下一阶段必须独立注册 ledger-backed source commit availability / target isolation，或返回 SG-04 addressing。
+
+## SG-11G0：统一 Subject Graph 原生延迟学习前置（post-v0.193）
+
+主体图统一能力实验重新对齐后，SG-11G0 首先隔离“**价值方向已经给定以后，现有 Subject Graph 能否自己完成 delayed learning**”这一后半链。实验不改 shared runtime，不使用 A7/select/binder、R14～R16 candidate/current-field、target binding 或 guarded live-write；ordinary `signal-0` 经同一 graph 生成 ThoughtEvent，当前 cue 随后移除并逐 tick 清 node state，hidden `4/8` 只能依靠当前 single-latest/single-coordinate recall 保留信息。terminal 决策保持普通 8-Action mask 全开放，sampled Action 先提交已有 policy-decision eligibility，再由 ordinary FB-I1 于下一 tick 进入现有 `mean(expressed graph state)` modulation / feedback-plasticity owner。
+
+固定 `resolution_resource_delta[0]=+1/-1` 只作为 post-value component fixture：correct/incorrect 的价值方向由 study 显式给定，因此该实验**不能**资格化 evolved value 或自主归因。四臂为 intact、先正常更新/计费再清 learned delta 的 write-cut、保留 ThoughtEvent 机制但 recall content 归零、以及只按 source identity+episode 做严格 content-independent derangement 的 feedback-holder-shuffle。
+
+正式 target 在任何 formal source 执行前冻结 8 个独立 seed；每 source 必须同时通过 hidden4/8，预注册门为 7/8 source。正式结果为 **8/8 source 全部资格**：
+
+- intact post correct probability 范围 `0.6477381660993966～0.9125748404327331`，learning gain `+0.5227381660993966～+0.7875748404327331`；
+- holder-shuffle gain 为 `+0.030838753075692726～+0.23425112032848583`，intact-minus-shuffle gap 在所有 source/horizon 均通过，范围 `+0.4033870509722309～+0.7489176722356591`；
+- write-cut 与 zero-recall 的 learning gain 在 16/16 source×horizon 中均精确为 `0.0`；
+- 四臂每 source/horizon 都精确有 `288` feedback-routed rows、`576` updated targets、`864` counted plasticity cost units、`0.00675` accounted energy，以及 `288` terminal recall rows；
+- subject-path oracle/select/candidate-field 均未启用，8 Action availability 硬门全程成立。
+
+正式状态冻结为 `QUALIFIED-CONTROLLED-POST-VALUE-GRAPH-NATIVE-DELAYED-LEARNING-PREREQUISITE`。raw result SHA-256 为 `8b0f15aea13e7a0a829dc123b86ed9f87f5b25d87485e867e23ac2e277e301d4`，assessment SHA-256 为 `18ba67da3f05f46192c51f9d2531d6d27b40b89cbef98e53d8f06ec1cbd3e320`，target SHA-256 为 `7ba1b54ed109a395edae1fa52b3678729d929c63b33e0c79af83f9f409967123`。
+
+该结果只说明：在固定 post-value 方向已给定时，**现有统一 Subject Graph 已经能在不借助 attribution sidecar 的情况下完成 observation→Thought recall→Action→ordinary feedback→existing eligibility/plasticity→persistent future behavior 的 delayed-learning 闭环**。它不证明 graph 已自主判断 delayed feedback 应归到哪个历史 ThoughtEvent，不证明 single recall 的一般充分性，也不证明价值体系已经演化。下一科学门必须把价值形成重新接回催化 evolution，而不是把 G0 的固定 sign 当作最终 reward。

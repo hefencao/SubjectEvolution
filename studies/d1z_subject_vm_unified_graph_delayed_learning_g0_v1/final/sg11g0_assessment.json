@@ -1,0 +1,324 @@
+{
+  "autonomous_attribution_qualified": false,
+  "claim_scope": "controlled post-value graph-native delayed-learning prerequisite only; not autonomous attribution, evolved value, reinforcement-learning qualification, fitness, or catalytic selection",
+  "evolved_value_qualified": false,
+  "formal_source_count": 8,
+  "qualified": true,
+  "qualified_sources": 8,
+  "reinforcement_learning_qualified": false,
+  "required_qualified_sources": 7,
+  "schema": "se-subject-vm-unified-graph-delayed-learning-g0-assessment-v1",
+  "single_recall_general_sufficiency_qualified": false,
+  "source_assessments": [
+    {
+      "horizons": [
+        {
+          "accounting_exact": true,
+          "feedback_holder_correspondence": true,
+          "hidden_ticks": 4,
+          "holder_shuffle_gain": 0.18220859422499808,
+          "intact_behavior": true,
+          "intact_gain": 0.6325602106504896,
+          "intact_minus_holder_shuffle_gain": 0.45035161642549154,
+          "intact_post": 0.7575602106504896,
+          "intact_pre": 0.125,
+          "pre_probability_exact": true,
+          "qualified": true,
+          "subject_path_clean": true,
+          "write_cut_collapse": true,
+          "zero_recall_collapse": true
+        },
+        {
+          "accounting_exact": true,
+          "feedback_holder_correspondence": true,
+          "hidden_ticks": 8,
+          "holder_shuffle_gain": 0.06332980423033541,
+          "intact_behavior": true,
+          "intact_gain": 0.5227381660993966,
+          "intact_minus_holder_shuffle_gain": 0.4594083618690612,
+          "intact_post": 0.6477381660993966,
+          "intact_pre": 0.125,
+          "pre_probability_exact": true,
+          "qualified": true,
+          "subject_path_clean": true,
+          "write_cut_collapse": true,
+          "zero_recall_collapse": true
+        }
+      ],
+      "qualified": true,
+      "seed": 528876375
+    },
+    {
+      "horizons": [
+        {
+          "accounting_exact": true,
+          "feedback_holder_correspondence": true,
+          "hidden_ticks": 4,
+          "holder_shuffle_gain": 0.030838753075692726,
+          "intact_behavior": true,
+          "intact_gain": 0.7797564253113518,
+          "intact_minus_holder_shuffle_gain": 0.7489176722356591,
+          "intact_post": 0.9047564253113518,
+          "intact_pre": 0.125,
+          "pre_probability_exact": true,
+          "qualified": true,
+          "subject_path_clean": true,
+          "write_cut_collapse": true,
+          "zero_recall_collapse": true
+        },
+        {
+          "accounting_exact": true,
+          "feedback_holder_correspondence": true,
+          "hidden_ticks": 8,
+          "holder_shuffle_gain": 0.10737371170786666,
+          "intact_behavior": true,
+          "intact_gain": 0.6644726497913251,
+          "intact_minus_holder_shuffle_gain": 0.5570989380834585,
+          "intact_post": 0.7894726497913251,
+          "intact_pre": 0.125,
+          "pre_probability_exact": true,
+          "qualified": true,
+          "subject_path_clean": true,
+          "write_cut_collapse": true,
+          "zero_recall_collapse": true
+        }
+      ],
+      "qualified": true,
+      "seed": 1779487459
+    },
+    {
+      "horizons": [
+        {
+          "accounting_exact": true,
+          "feedback_holder_correspondence": true,
+          "hidden_ticks": 4,
+          "holder_shuffle_gain": 0.23425112032848583,
+          "intact_behavior": true,
+          "intact_gain": 0.7875748404327331,
+          "intact_minus_holder_shuffle_gain": 0.5533237201042472,
+          "intact_post": 0.9125748404327331,
+          "intact_pre": 0.125,
+          "pre_probability_exact": true,
+          "qualified": true,
+          "subject_path_clean": true,
+          "write_cut_collapse": true,
+          "zero_recall_collapse": true
+        },
+        {
+          "accounting_exact": true,
+          "feedback_holder_correspondence": true,
+          "hidden_ticks": 8,
+          "holder_shuffle_gain": 0.08319255327925187,
+          "intact_behavior": true,
+          "intact_gain": 0.6756562381697414,
+          "intact_minus_holder_shuffle_gain": 0.5924636848904895,
+          "intact_post": 0.8006562381697414,
+          "intact_pre": 0.125,
+          "pre_probability_exact": true,
+          "qualified": true,
+          "subject_path_clean": true,
+          "write_cut_collapse": true,
+          "zero_recall_collapse": true
+        }
+      ],
+      "qualified": true,
+      "seed": 1945943845
+    },
+    {
+      "horizons": [
+        {
+          "accounting_exact": true,
+          "feedback_holder_correspondence": true,
+          "hidden_ticks": 4,
+          "holder_shuffle_gain": 0.1717751737915843,
+          "intact_behavior": true,
+          "intact_gain": 0.7012549342881229,
+          "intact_minus_holder_shuffle_gain": 0.5294797604965387,
+          "intact_post": 0.8262549342881229,
+          "intact_pre": 0.125,
+          "pre_probability_exact": true,
+          "qualified": true,
+          "subject_path_clean": true,
+          "write_cut_collapse": true,
+          "zero_recall_collapse": true
+        },
+        {
+          "accounting_exact": true,
+          "feedback_holder_correspondence": true,
+          "hidden_ticks": 8,
+          "holder_shuffle_gain": 0.11535022001318562,
+          "intact_behavior": true,
+          "intact_gain": 0.7038602611246375,
+          "intact_minus_holder_shuffle_gain": 0.5885100411114519,
+          "intact_post": 0.8288602611246375,
+          "intact_pre": 0.125,
+          "pre_probability_exact": true,
+          "qualified": true,
+          "subject_path_clean": true,
+          "write_cut_collapse": true,
+          "zero_recall_collapse": true
+        }
+      ],
+      "qualified": true,
+      "seed": 887027476
+    },
+    {
+      "horizons": [
+        {
+          "accounting_exact": true,
+          "feedback_holder_correspondence": true,
+          "hidden_ticks": 4,
+          "holder_shuffle_gain": 0.045788388669013136,
+          "intact_behavior": true,
+          "intact_gain": 0.7164629848664115,
+          "intact_minus_holder_shuffle_gain": 0.6706745961973983,
+          "intact_post": 0.8414629848664115,
+          "intact_pre": 0.125,
+          "pre_probability_exact": true,
+          "qualified": true,
+          "subject_path_clean": true,
+          "write_cut_collapse": true,
+          "zero_recall_collapse": true
+        },
+        {
+          "accounting_exact": true,
+          "feedback_holder_correspondence": true,
+          "hidden_ticks": 8,
+          "holder_shuffle_gain": 0.17170669216738305,
+          "intact_behavior": true,
+          "intact_gain": 0.6355112664323052,
+          "intact_minus_holder_shuffle_gain": 0.4638045742649221,
+          "intact_post": 0.7605112664323052,
+          "intact_pre": 0.125,
+          "pre_probability_exact": true,
+          "qualified": true,
+          "subject_path_clean": true,
+          "write_cut_collapse": true,
+          "zero_recall_collapse": true
+        }
+      ],
+      "qualified": true,
+      "seed": 1668992556
+    },
+    {
+      "horizons": [
+        {
+          "accounting_exact": true,
+          "feedback_holder_correspondence": true,
+          "hidden_ticks": 4,
+          "holder_shuffle_gain": 0.20755693913601703,
+          "intact_behavior": true,
+          "intact_gain": 0.7472785455067467,
+          "intact_minus_holder_shuffle_gain": 0.5397216063707296,
+          "intact_post": 0.8722785455067467,
+          "intact_pre": 0.125,
+          "pre_probability_exact": true,
+          "qualified": true,
+          "subject_path_clean": true,
+          "write_cut_collapse": true,
+          "zero_recall_collapse": true
+        },
+        {
+          "accounting_exact": true,
+          "feedback_holder_correspondence": true,
+          "hidden_ticks": 8,
+          "holder_shuffle_gain": 0.15820612820449853,
+          "intact_behavior": true,
+          "intact_gain": 0.7173360820931798,
+          "intact_minus_holder_shuffle_gain": 0.5591299538886813,
+          "intact_post": 0.8423360820931798,
+          "intact_pre": 0.125,
+          "pre_probability_exact": true,
+          "qualified": true,
+          "subject_path_clean": true,
+          "write_cut_collapse": true,
+          "zero_recall_collapse": true
+        }
+      ],
+      "qualified": true,
+      "seed": 1202356203
+    },
+    {
+      "horizons": [
+        {
+          "accounting_exact": true,
+          "feedback_holder_correspondence": true,
+          "hidden_ticks": 4,
+          "holder_shuffle_gain": 0.15857275880434146,
+          "intact_behavior": true,
+          "intact_gain": 0.5619598097765723,
+          "intact_minus_holder_shuffle_gain": 0.4033870509722309,
+          "intact_post": 0.6869598097765723,
+          "intact_pre": 0.125,
+          "pre_probability_exact": true,
+          "qualified": true,
+          "subject_path_clean": true,
+          "write_cut_collapse": true,
+          "zero_recall_collapse": true
+        },
+        {
+          "accounting_exact": true,
+          "feedback_holder_correspondence": true,
+          "hidden_ticks": 8,
+          "holder_shuffle_gain": 0.08224860440354373,
+          "intact_behavior": true,
+          "intact_gain": 0.6208647464034905,
+          "intact_minus_holder_shuffle_gain": 0.5386161419999468,
+          "intact_post": 0.7458647464034905,
+          "intact_pre": 0.125,
+          "pre_probability_exact": true,
+          "qualified": true,
+          "subject_path_clean": true,
+          "write_cut_collapse": true,
+          "zero_recall_collapse": true
+        }
+      ],
+      "qualified": true,
+      "seed": 1426144980
+    },
+    {
+      "horizons": [
+        {
+          "accounting_exact": true,
+          "feedback_holder_correspondence": true,
+          "hidden_ticks": 4,
+          "holder_shuffle_gain": 0.15841588487826458,
+          "intact_behavior": true,
+          "intact_gain": 0.6872850069963635,
+          "intact_minus_holder_shuffle_gain": 0.528869122118099,
+          "intact_post": 0.8122850069963635,
+          "intact_pre": 0.125,
+          "pre_probability_exact": true,
+          "qualified": true,
+          "subject_path_clean": true,
+          "write_cut_collapse": true,
+          "zero_recall_collapse": true
+        },
+        {
+          "accounting_exact": true,
+          "feedback_holder_correspondence": true,
+          "hidden_ticks": 8,
+          "holder_shuffle_gain": 0.21008222198213317,
+          "intact_behavior": true,
+          "intact_gain": 0.6566590788583059,
+          "intact_minus_holder_shuffle_gain": 0.4465768568761727,
+          "intact_post": 0.7816590788583059,
+          "intact_pre": 0.125,
+          "pre_probability_exact": true,
+          "qualified": true,
+          "subject_path_clean": true,
+          "write_cut_collapse": true,
+          "zero_recall_collapse": true
+        }
+      ],
+      "qualified": true,
+      "seed": 449273407
+    }
+  ],
+  "status": "QUALIFIED-CONTROLLED-POST-VALUE-GRAPH-NATIVE-DELAYED-LEARNING-PREREQUISITE",
+  "study_file": "study_report.json",
+  "study_file_sha256": "8b0f15aea13e7a0a829dc123b86ed9f87f5b25d87485e867e23ac2e277e301d4",
+  "study_sha256": "b6b1456fd2fcaa11357295b5384a6a49f8c9ae740f0ec0a0a8ae0228eb1b8121",
+  "target_file": "subject_vm_unified_graph_delayed_learning_g0_v1.json",
+  "target_file_sha256": "7ba1b54ed109a395edae1fa52b3678729d929c63b33e0c79af83f9f409967123"
+}
