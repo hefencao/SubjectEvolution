@@ -677,3 +677,9 @@ seed `12401` 的冻结 source event `55834574863` 在 tick 13 transaction-prepar
 正式状态：`QUALIFIED-CONTROLLED-CATALYTIC-VALUE-LIFECYCLE-SELECTION-BRIDGE`，qualified source=`8/8`，study SHA=`4008b10a9e1435709c19a580b777b00115e7ddcb4355d98dacf3e9d65ed1af17`。8 个 source 的 positive-intact final alive=`21～25`、births=`9～17`、HARVEST=`3228～3730`；positive-write-cut final alive=`0～2`、HARVEST=`189～266`；negative-intact final alive=`0`、HARVEST=`42～66`。8 个 action-trajectory fingerprint 唯一；固定 global ephemeral material opportunity 与 initial structure/value-sign contract 全部通过。
 
 该结果只资格 controlled inherited value sign → existing lifetime Subject Graph plasticity → objective resource/survival/reproduction lifecycle bridge。它不是 de-novo value evolution；static HARVEST opportunity 也不资格 context-generalized value。
+
+## SG-11G3 de-novo static value selection
+
+正式状态：`QUALIFIED-DE-NOVO-STATIC-VALUE-SELECTION`，qualified source=`8/8`，study SHA=`d4006acd0688e9877456c8d6555e8896c41559732eb7185a6a2beff282caecf3`。48 个 founder 的 feedback-value gate 全为 0；ordinary FB-I2 birth mutation 是唯一非零 sign 来源。8 个 source 的 neutral-parent mutation supply positive fraction 为 `0.3846～0.6400`，而 mutation-intact 最终 nonzero survivors 均为 `100% positive / 0 negative`，相对 supply enrichment=`+0.3600～+0.6154`；paired write-cut enrichment=`-0.0667～+0.1356`，learning-specific enrichment gap=`+0.3422～+0.6385`。action-trajectory fingerprint 8/8 唯一。
+
+该结果资格化 neutral founder → ordinary birth mutation → existing Subject Graph lifetime learning → lifecycle sign enrichment 的 **de-novo static value selection**。它仍不资格 context-generalized value：当前机会固定为 HARVEST，下一门必须以 context reversal / Action recoding 排除固定 action shortcut，也不授权 autonomous attribution 或重新开启 F1 参数树。

@@ -1,0 +1,556 @@
+{
+  "schema": "se-subject-vm-de-novo-static-value-selection-g3-assessment-v1",
+  "status": "QUALIFIED-DE-NOVO-STATIC-VALUE-SELECTION",
+  "qualified_source_count": 8,
+  "source_count": 8,
+  "action_trajectory_fingerprints_unique": true,
+  "source_results": [
+    {
+      "seed": 333997879,
+      "qualified": true,
+      "checks": {
+        "neutral_founders": true,
+        "fixed_budget": true,
+        "mutation_supply": true,
+        "intact_positive_survival": true,
+        "intact_negative_suppression": true,
+        "intact_positive_fraction": true,
+        "intact_sign_enrichment": true,
+        "learning_specific_enrichment": true,
+        "positive_lifetime_learning": true,
+        "write_cut_zero": true,
+        "no_oracle_subject_path": true
+      },
+      "intact_enrichment": 0.5,
+      "write_cut_enrichment": 0.05662285136501516,
+      "enrichment_gap": 0.44337714863498484,
+      "intact": {
+        "supply": {
+          "count": 32,
+          "positive": 16,
+          "negative": 16,
+          "zero": 0,
+          "positive_fraction_nonzero": 0.5,
+          "mean": 0.2607774012722075,
+          "median": 0.36506668478250504
+        },
+        "final": {
+          "count": 23,
+          "positive": 18,
+          "negative": 0,
+          "zero": 5,
+          "positive_fraction_nonzero": 1.0,
+          "mean": 5.988990978054378,
+          "median": 5.767582416534424
+        },
+        "final_positive_alive": 18,
+        "final_negative_alive": 0,
+        "positive_mean_harvest_learned_bias": 2.4318176640404596,
+        "alive": 23,
+        "births": 51
+      },
+      "write_cut": {
+        "supply": {
+          "count": 43,
+          "positive": 20,
+          "negative": 23,
+          "zero": 0,
+          "positive_fraction_nonzero": 0.46511627906976744,
+          "mean": 0.48480562380580017,
+          "median": -0.20544852316379547
+        },
+        "final": {
+          "count": 63,
+          "positive": 12,
+          "negative": 11,
+          "zero": 40,
+          "positive_fraction_nonzero": 0.5217391304347826,
+          "mean": 0.39565088138693855,
+          "median": 0.0
+        },
+        "alive": 63,
+        "births": 68
+      },
+      "fingerprint": "f704eacd69cd40120ed28dc8d75682c39438f4a313e4f46fdce1155eb65c22cc"
+    },
+    {
+      "seed": 318685725,
+      "qualified": true,
+      "checks": {
+        "neutral_founders": true,
+        "fixed_budget": true,
+        "mutation_supply": true,
+        "intact_positive_survival": true,
+        "intact_negative_suppression": true,
+        "intact_positive_fraction": true,
+        "intact_sign_enrichment": true,
+        "learning_specific_enrichment": true,
+        "positive_lifetime_learning": true,
+        "write_cut_zero": true,
+        "no_oracle_subject_path": true
+      },
+      "intact_enrichment": 0.47619047619047616,
+      "write_cut_enrichment": 0.059523809523809534,
+      "enrichment_gap": 0.41666666666666663,
+      "intact": {
+        "supply": {
+          "count": 21,
+          "positive": 11,
+          "negative": 10,
+          "zero": 0,
+          "positive_fraction_nonzero": 0.5238095238095238,
+          "mean": 0.14874830700102307,
+          "median": 1.962650179862976
+        },
+        "final": {
+          "count": 39,
+          "positive": 12,
+          "negative": 0,
+          "zero": 27,
+          "positive_fraction_nonzero": 1.0,
+          "mean": 2.5625777397400293,
+          "median": 0.0
+        },
+        "final_positive_alive": 12,
+        "final_negative_alive": 0,
+        "positive_mean_harvest_learned_bias": 2.460908889770508,
+        "alive": 39,
+        "births": 46
+      },
+      "write_cut": {
+        "supply": {
+          "count": 28,
+          "positive": 17,
+          "negative": 11,
+          "zero": 0,
+          "positive_fraction_nonzero": 0.6071428571428571,
+          "mean": 1.9869201268468584,
+          "median": 3.157401204109192
+        },
+        "final": {
+          "count": 70,
+          "positive": 14,
+          "negative": 7,
+          "zero": 49,
+          "positive_fraction_nonzero": 0.6666666666666666,
+          "mean": 0.9533648610115051,
+          "median": 0.0
+        },
+        "alive": 70,
+        "births": 57
+      },
+      "fingerprint": "97231041291ffffb40f6c9055a556afdfbfd72d7623f1fa8fd34ed4fc5cbe65b"
+    },
+    {
+      "seed": 747783842,
+      "qualified": true,
+      "checks": {
+        "neutral_founders": true,
+        "fixed_budget": true,
+        "mutation_supply": true,
+        "intact_positive_survival": true,
+        "intact_negative_suppression": true,
+        "intact_positive_fraction": true,
+        "intact_sign_enrichment": true,
+        "learning_specific_enrichment": true,
+        "positive_lifetime_learning": true,
+        "write_cut_zero": true,
+        "no_oracle_subject_path": true
+      },
+      "intact_enrichment": 0.5,
+      "write_cut_enrichment": -0.03897849462365599,
+      "enrichment_gap": 0.538978494623656,
+      "intact": {
+        "supply": {
+          "count": 22,
+          "positive": 11,
+          "negative": 11,
+          "zero": 0,
+          "positive_fraction_nonzero": 0.5,
+          "mean": -0.3662234932522882,
+          "median": 0.055325498804450035
+        },
+        "final": {
+          "count": 31,
+          "positive": 14,
+          "negative": 0,
+          "zero": 17,
+          "positive_fraction_nonzero": 1.0,
+          "mean": 3.5982869851493064,
+          "median": 0.0
+        },
+        "final_positive_alive": 14,
+        "final_negative_alive": 0,
+        "positive_mean_harvest_learned_bias": 2.447611689567566,
+        "alive": 31,
+        "births": 46
+      },
+      "write_cut": {
+        "supply": {
+          "count": 31,
+          "positive": 18,
+          "negative": 13,
+          "zero": 0,
+          "positive_fraction_nonzero": 0.5806451612903226,
+          "mean": 0.7006266638636589,
+          "median": 1.3648338317871094
+        },
+        "final": {
+          "count": 73,
+          "positive": 13,
+          "negative": 11,
+          "zero": 49,
+          "positive_fraction_nonzero": 0.5416666666666666,
+          "mean": 0.3254365186168723,
+          "median": 0.0
+        },
+        "alive": 73,
+        "births": 66
+      },
+      "fingerprint": "dd5d6bf4193e2b2b2f9bde6246c9edc0315afc622b6a301068f8844c887d982e"
+    },
+    {
+      "seed": 1962408085,
+      "qualified": true,
+      "checks": {
+        "neutral_founders": true,
+        "fixed_budget": true,
+        "mutation_supply": true,
+        "intact_positive_survival": true,
+        "intact_negative_suppression": true,
+        "intact_positive_fraction": true,
+        "intact_sign_enrichment": true,
+        "learning_specific_enrichment": true,
+        "positive_lifetime_learning": true,
+        "write_cut_zero": true,
+        "no_oracle_subject_path": true
+      },
+      "intact_enrichment": 0.36,
+      "write_cut_enrichment": -0.02941176470588236,
+      "enrichment_gap": 0.38941176470588235,
+      "intact": {
+        "supply": {
+          "count": 25,
+          "positive": 16,
+          "negative": 9,
+          "zero": 0,
+          "positive_fraction_nonzero": 0.64,
+          "mean": 2.4344135189056395,
+          "median": 2.57193922996521
+        },
+        "final": {
+          "count": 26,
+          "positive": 20,
+          "negative": 0,
+          "zero": 6,
+          "positive_fraction_nonzero": 1.0,
+          "mean": 7.1011063777483425,
+          "median": 8.91512393951416
+        },
+        "final_positive_alive": 20,
+        "final_negative_alive": 0,
+        "positive_mean_harvest_learned_bias": 2.4242526054382325,
+        "alive": 26,
+        "births": 50
+      },
+      "write_cut": {
+        "supply": {
+          "count": 36,
+          "positive": 18,
+          "negative": 18,
+          "zero": 0,
+          "positive_fraction_nonzero": 0.5,
+          "mean": -0.2053546839290195,
+          "median": -0.3249504566192627
+        },
+        "final": {
+          "count": 66,
+          "positive": 8,
+          "negative": 9,
+          "zero": 49,
+          "positive_fraction_nonzero": 0.47058823529411764,
+          "mean": -0.012153889193679348,
+          "median": 0.0
+        },
+        "alive": 66,
+        "births": 61
+      },
+      "fingerprint": "d228a7c74799fd6669782f5ed14f57fd2e4e275d65012199f7b682ccdfe29241"
+    },
+    {
+      "seed": 1629475417,
+      "qualified": true,
+      "checks": {
+        "neutral_founders": true,
+        "fixed_budget": true,
+        "mutation_supply": true,
+        "intact_positive_survival": true,
+        "intact_negative_suppression": true,
+        "intact_positive_fraction": true,
+        "intact_sign_enrichment": true,
+        "learning_specific_enrichment": true,
+        "positive_lifetime_learning": true,
+        "write_cut_zero": true,
+        "no_oracle_subject_path": true
+      },
+      "intact_enrichment": 0.5833333333333333,
+      "write_cut_enrichment": -0.05462184873949577,
+      "enrichment_gap": 0.6379551820728291,
+      "intact": {
+        "supply": {
+          "count": 24,
+          "positive": 10,
+          "negative": 14,
+          "zero": 0,
+          "positive_fraction_nonzero": 0.4166666666666667,
+          "mean": -2.0090609677135944,
+          "median": -2.9551597833633423
+        },
+        "final": {
+          "count": 36,
+          "positive": 12,
+          "negative": 0,
+          "zero": 24,
+          "positive_fraction_nonzero": 1.0,
+          "mean": 2.20199963864353,
+          "median": 0.0
+        },
+        "final_positive_alive": 12,
+        "final_negative_alive": 0,
+        "positive_mean_harvest_learned_bias": 2.4004432956377664,
+        "alive": 36,
+        "births": 51
+      },
+      "write_cut": {
+        "supply": {
+          "count": 34,
+          "positive": 14,
+          "negative": 20,
+          "zero": 0,
+          "positive_fraction_nonzero": 0.4117647058823529,
+          "mean": -1.5123181018759222,
+          "median": -3.2787548899650574
+        },
+        "final": {
+          "count": 73,
+          "positive": 10,
+          "negative": 18,
+          "zero": 45,
+          "positive_fraction_nonzero": 0.35714285714285715,
+          "mean": -0.608004044180047,
+          "median": 0.0
+        },
+        "alive": 73,
+        "births": 71
+      },
+      "fingerprint": "8209a1151d5b303b2140af247a011cc45ea69c9e12fa2813e489e93ed58b970c"
+    },
+    {
+      "seed": 164717578,
+      "qualified": true,
+      "checks": {
+        "neutral_founders": true,
+        "fixed_budget": true,
+        "mutation_supply": true,
+        "intact_positive_survival": true,
+        "intact_negative_suppression": true,
+        "intact_positive_fraction": true,
+        "intact_sign_enrichment": true,
+        "learning_specific_enrichment": true,
+        "positive_lifetime_learning": true,
+        "write_cut_zero": true,
+        "no_oracle_subject_path": true
+      },
+      "intact_enrichment": 0.5,
+      "write_cut_enrichment": -0.06743421052631582,
+      "enrichment_gap": 0.5674342105263158,
+      "intact": {
+        "supply": {
+          "count": 24,
+          "positive": 12,
+          "negative": 12,
+          "zero": 0,
+          "positive_fraction_nonzero": 0.5,
+          "mean": -0.5362893529236317,
+          "median": -0.5935289710760117
+        },
+        "final": {
+          "count": 30,
+          "positive": 12,
+          "negative": 0,
+          "zero": 18,
+          "positive_fraction_nonzero": 1.0,
+          "mean": 3.1262135237455366,
+          "median": 0.0
+        },
+        "final_positive_alive": 12,
+        "final_negative_alive": 0,
+        "positive_mean_harvest_learned_bias": 2.497952918211619,
+        "alive": 30,
+        "births": 45
+      },
+      "write_cut": {
+        "supply": {
+          "count": 32,
+          "positive": 19,
+          "negative": 13,
+          "zero": 0,
+          "positive_fraction_nonzero": 0.59375,
+          "mean": 1.9958360502496362,
+          "median": 3.4566279649734497
+        },
+        "final": {
+          "count": 71,
+          "positive": 10,
+          "negative": 9,
+          "zero": 52,
+          "positive_fraction_nonzero": 0.5263157894736842,
+          "mean": -0.052984330855624776,
+          "median": 0.0
+        },
+        "alive": 71,
+        "births": 62
+      },
+      "fingerprint": "26f355237d00d4573574585e04eeaf75de0077850b56a200afde647dd47ac006"
+    },
+    {
+      "seed": 870998011,
+      "qualified": true,
+      "checks": {
+        "neutral_founders": true,
+        "fixed_budget": true,
+        "mutation_supply": true,
+        "intact_positive_survival": true,
+        "intact_negative_suppression": true,
+        "intact_positive_fraction": true,
+        "intact_sign_enrichment": true,
+        "learning_specific_enrichment": true,
+        "positive_lifetime_learning": true,
+        "write_cut_zero": true,
+        "no_oracle_subject_path": true
+      },
+      "intact_enrichment": 0.6153846153846154,
+      "write_cut_enrichment": 0.04814814814814811,
+      "enrichment_gap": 0.5672364672364674,
+      "intact": {
+        "supply": {
+          "count": 26,
+          "positive": 10,
+          "negative": 16,
+          "zero": 0,
+          "positive_fraction_nonzero": 0.38461538461538464,
+          "mean": -1.9721593653353362,
+          "median": -2.924184203147888
+        },
+        "final": {
+          "count": 34,
+          "positive": 13,
+          "negative": 0,
+          "zero": 21,
+          "positive_fraction_nonzero": 1.0,
+          "mean": 3.3059221484205303,
+          "median": 0.0
+        },
+        "final_positive_alive": 13,
+        "final_negative_alive": 0,
+        "positive_mean_harvest_learned_bias": 2.2431620084322414,
+        "alive": 34,
+        "births": 54
+      },
+      "write_cut": {
+        "supply": {
+          "count": 30,
+          "positive": 13,
+          "negative": 17,
+          "zero": 0,
+          "positive_fraction_nonzero": 0.43333333333333335,
+          "mean": -1.2244602990647158,
+          "median": -0.9624030441045761
+        },
+        "final": {
+          "count": 76,
+          "positive": 13,
+          "negative": 14,
+          "zero": 49,
+          "positive_fraction_nonzero": 0.48148148148148145,
+          "mean": -0.23838501551041477,
+          "median": 0.0
+        },
+        "alive": 76,
+        "births": 68
+      },
+      "fingerprint": "a98ac7847df06f7e26508650f826453af88092b2623270096a47a34c04e70d26"
+    },
+    {
+      "seed": 136758472,
+      "qualified": true,
+      "checks": {
+        "neutral_founders": true,
+        "fixed_budget": true,
+        "mutation_supply": true,
+        "intact_positive_survival": true,
+        "intact_negative_suppression": true,
+        "intact_positive_fraction": true,
+        "intact_sign_enrichment": true,
+        "learning_specific_enrichment": true,
+        "positive_lifetime_learning": true,
+        "write_cut_zero": true,
+        "no_oracle_subject_path": true
+      },
+      "intact_enrichment": 0.4782608695652174,
+      "write_cut_enrichment": 0.13601532567049812,
+      "enrichment_gap": 0.3422455438947193,
+      "intact": {
+        "supply": {
+          "count": 23,
+          "positive": 12,
+          "negative": 11,
+          "zero": 0,
+          "positive_fraction_nonzero": 0.5217391304347826,
+          "mean": 1.0835193836170693,
+          "median": 0.4726759195327759
+        },
+        "final": {
+          "count": 26,
+          "positive": 18,
+          "negative": 0,
+          "zero": 8,
+          "positive_fraction_nonzero": 1.0,
+          "mean": 4.999307281695879,
+          "median": 3.1312317848205566
+        },
+        "final_positive_alive": 18,
+        "final_negative_alive": 0,
+        "positive_mean_harvest_learned_bias": 2.44380603896247,
+        "alive": 26,
+        "births": 51
+      },
+      "write_cut": {
+        "supply": {
+          "count": 29,
+          "positive": 17,
+          "negative": 12,
+          "zero": 0,
+          "positive_fraction_nonzero": 0.5862068965517241,
+          "mean": 2.1184825177850395,
+          "median": 3.6534388065338135
+        },
+        "final": {
+          "count": 71,
+          "positive": 13,
+          "negative": 5,
+          "zero": 53,
+          "positive_fraction_nonzero": 0.7222222222222222,
+          "mean": 1.064476059356206,
+          "median": 0.0
+        },
+        "alive": 71,
+        "births": 64
+      },
+      "fingerprint": "ffbb3c566d15c8521fa0f18ce0c4855b361755a4b500e9c0648583549f65afe5"
+    }
+  ],
+  "target_file_sha256": "1db651d317a88aa9c849051375282cc127612ccbc63a9c498a9b950112e7f4ab",
+  "study_file_sha256": "d44937a51f6e5a26fe4354697cf09f40844b521b8d97150b91ab18157317a2c6",
+  "interpretation": "Qualifies only de-novo birth-mutation supply and lifecycle enrichment of a static HARVEST value sign through ordinary Subject-Graph lifetime learning; it does not qualify context-generalized value, language/cognition value, or autonomous attribution."
+}
