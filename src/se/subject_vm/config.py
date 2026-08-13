@@ -73,6 +73,8 @@ SUBJECT_VM_KNOWLEDGE_RESPONSE_INGRESS_DISABLED_SCHEMA = "disabled"
 SUBJECT_VM_KNOWLEDGE_RESPONSE_INGRESS_SCHEMA = "all-held-response-copies-v1"
 SUBJECT_VM_FEEDBACK_PLASTICITY_DISABLED_SCHEMA = "disabled"
 SUBJECT_VM_FEEDBACK_PLASTICITY_SCHEMA = "distributed-endogenous-feedback-plasticity-v1"
+SUBJECT_VM_FEEDBACK_PLASTICITY_MODULATION_MEAN_EXPRESSED_SCHEMA = "mean-expressed-v1"
+SUBJECT_VM_FEEDBACK_PLASTICITY_MODULATION_FACT_CAUSAL_SCHEMA = "non-action-feedback-causal-subgraph-mean-v1"
 SUBJECT_VM_FEEDBACK_PLASTICITY_ELIGIBILITY_LOCAL_SCHEMA = "local-activity-v1"
 SUBJECT_VM_FEEDBACK_PLASTICITY_ELIGIBILITY_POLICY_DECISION_SCHEMA = "sampled-policy-decision-v1"
 SUBJECT_VM_FEEDBACK_PLASTICITY_EVOLUTION_DISABLED_SCHEMA = "disabled"
@@ -565,15 +567,18 @@ class SubjectVMFeedbackPlasticityConfig:
 
     A current feedback-bearing graph activation produces one role-neutral
     endogenous modulation scalar from the mean expressed graph state.  That
-    scalar acts in parallel on every *prior* local eligibility carrier.  The
+    scalar acts in parallel on every *prior* local eligibility carrier. The
+    versioned modulation readout may use the historical mean of all expressed
+    state or an opt-in current Objective-Fact-causal graph subgraph. The
     contract contains no historical-event selector, target winner, reward,
-    Objective-Fact preference or action-value table.  All bounds are numerical
+    Objective-Fact preference or action-value table. All bounds are numerical
     safety envelopes and the feature is disabled by default.
     """
 
     schema: str = SUBJECT_VM_FEEDBACK_PLASTICITY_DISABLED_SCHEMA
     enabled: bool = False
     modulation_clip: float = 0.0
+    modulation_readout_schema: str = SUBJECT_VM_FEEDBACK_PLASTICITY_MODULATION_MEAN_EXPRESSED_SCHEMA
     step_scale: float = 0.0
     node_bias_delta_clip: float = 0.0
     edge_forward_gate_delta_clip: float = 0.0
@@ -1456,7 +1461,7 @@ def _load_feedback_plasticity_config(raw: Any) -> SubjectVMFeedbackPlasticityCon
     if not isinstance(raw, Mapping):
         raise ValueError("subject_vm.feedback_plasticity must be an object")
     allowed = {
-        "schema", "enabled", "modulation_clip", "step_scale",
+        "schema", "enabled", "modulation_clip", "modulation_readout_schema", "step_scale",
         "node_bias_delta_clip", "edge_forward_gate_delta_clip",
         "node_bias_bound", "edge_forward_gate_bound",
         "max_l1_delta_per_tick", "eligibility_source_schema", "evolution", "physical_cost",
@@ -1468,6 +1473,7 @@ def _load_feedback_plasticity_config(raw: Any) -> SubjectVMFeedbackPlasticityCon
         schema=str(raw.get("schema", SUBJECT_VM_FEEDBACK_PLASTICITY_DISABLED_SCHEMA)),
         enabled=bool(raw.get("enabled", False)),
         modulation_clip=float(raw.get("modulation_clip", 0.0)),
+        modulation_readout_schema=str(raw.get("modulation_readout_schema", SUBJECT_VM_FEEDBACK_PLASTICITY_MODULATION_MEAN_EXPRESSED_SCHEMA)),
         step_scale=float(raw.get("step_scale", 0.0)),
         node_bias_delta_clip=float(raw.get("node_bias_delta_clip", 0.0)),
         edge_forward_gate_delta_clip=float(raw.get("edge_forward_gate_delta_clip", 0.0)),
@@ -2450,6 +2456,11 @@ def _validate_feedback_plasticity(cfg: SubjectVMFeedbackPlasticityConfig) -> Non
         raise ValueError("enabled subject_vm feedback plasticity requires approved schema")
     if not 0.0 < float(cfg.modulation_clip) <= 64.0:
         raise ValueError("subject_vm feedback plasticity modulation_clip must be in (0, 64]")
+    if cfg.modulation_readout_schema not in {
+        SUBJECT_VM_FEEDBACK_PLASTICITY_MODULATION_MEAN_EXPRESSED_SCHEMA,
+        SUBJECT_VM_FEEDBACK_PLASTICITY_MODULATION_FACT_CAUSAL_SCHEMA,
+    }:
+        raise ValueError("subject_vm feedback plasticity modulation_readout_schema is unsupported")
     if not 0.0 < float(cfg.step_scale) <= 1.0:
         raise ValueError("subject_vm feedback plasticity step_scale must be in (0, 1]")
     for name in ("node_bias_delta_clip", "edge_forward_gate_delta_clip", "max_l1_delta_per_tick"):
@@ -3249,6 +3260,7 @@ def _disabled_feedback_plasticity_payload(value: Any) -> bool:
         value.get("schema") == SUBJECT_VM_FEEDBACK_PLASTICITY_DISABLED_SCHEMA
         and value.get("enabled") is False
         and float(value.get("modulation_clip", 0.0)) == 0.0
+        and value.get("modulation_readout_schema", SUBJECT_VM_FEEDBACK_PLASTICITY_MODULATION_MEAN_EXPRESSED_SCHEMA) == SUBJECT_VM_FEEDBACK_PLASTICITY_MODULATION_MEAN_EXPRESSED_SCHEMA
         and float(value.get("step_scale", 0.0)) == 0.0
         and float(value.get("node_bias_delta_clip", 0.0)) == 0.0
         and float(value.get("edge_forward_gate_delta_clip", 0.0)) == 0.0
@@ -3449,6 +3461,10 @@ def strip_disabled_subject_vm_section(payload: dict[str, Any]) -> dict[str, Any]
             "eligibility_source_schema", SUBJECT_VM_FEEDBACK_PLASTICITY_ELIGIBILITY_LOCAL_SCHEMA
         ) == SUBJECT_VM_FEEDBACK_PLASTICITY_ELIGIBILITY_LOCAL_SCHEMA:
             plasticity_section.pop("eligibility_source_schema", None)
+        if isinstance(plasticity_section, dict) and plasticity_section.get(
+            "modulation_readout_schema", SUBJECT_VM_FEEDBACK_PLASTICITY_MODULATION_MEAN_EXPRESSED_SCHEMA
+        ) == SUBJECT_VM_FEEDBACK_PLASTICITY_MODULATION_MEAN_EXPRESSED_SCHEMA:
+            plasticity_section.pop("modulation_readout_schema", None)
     if isinstance(section, dict) and _disabled_feedback_plasticity_payload(
         section.get("feedback_plasticity")
     ):
@@ -3501,6 +3517,8 @@ __all__ = [
     "SUBJECT_VM_POLICY_DECISION_ELIGIBILITY_DISABLED_SCHEMA",
     "SUBJECT_VM_POLICY_DECISION_ELIGIBILITY_SCHEMA",
     "SUBJECT_VM_POLICY_DECISION_ELIGIBILITY_ANCESTRY_SCHEMA",
+    "SUBJECT_VM_FEEDBACK_PLASTICITY_MODULATION_MEAN_EXPRESSED_SCHEMA",
+    "SUBJECT_VM_FEEDBACK_PLASTICITY_MODULATION_FACT_CAUSAL_SCHEMA",
     "SUBJECT_VM_FEEDBACK_PLASTICITY_ELIGIBILITY_LOCAL_SCHEMA",
     "SUBJECT_VM_FEEDBACK_PLASTICITY_ELIGIBILITY_POLICY_DECISION_SCHEMA",
     "SUBJECT_VM_TOPOLOGY_EVOLUTION_DISABLED_SCHEMA",

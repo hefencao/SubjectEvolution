@@ -151,7 +151,7 @@ knowledge provenance 仍是客观外部 store。functional module 仍是具身�
 → 世界执行与结算
 ```
 
-零延迟 routing 只能指向允许的更早 activation phase。其他 recurrence 必须读取上一个保留状态或明确 delayed edge。普通 activation 中 `node_input`、single ThoughtEvent `node_recall`、`node_feedback`、incoming edge 与 retained `node_state` 汇入同一 node accumulator，Thought token 与 Action 只是同图 readout；feedback plasticity 已直接写 lifetime learned deltas，global modulation 当前固定为 `mean(expressed node_state)` baseline。当前 recall 仍是 latest strict-prior 的 single-coordinate/single-ingress bootstrap，multi-history/read-head 尚未成为通用能力，未来扩展不得由实验 harness 指定“正确历史事件”。
+零延迟 routing 只能指向允许的更早 activation phase。其他 recurrence 必须读取上一个保留状态或明确 delayed edge。普通 activation 中 `node_input`、single ThoughtEvent `node_recall`、`node_feedback`、incoming edge 与 retained `node_state` 汇入同一 node accumulator，Thought token 与 Action 只是同图 readout；feedback plasticity 已直接写 lifetime learned deltas。`mean-expressed-v1` 保留为历史兼容的默认 modulation readout；可选 `non-action-feedback-causal-subgraph-mean-v1` 只把当前 tick 中实际非零的基础 Objective-Fact feedback path 作为 causal root，并沿当前 tick、zero-delay、nonzero-gate graph path 扩展 readout mask。own-Action one-hot 不能单独建立 modulation root，但可以在 fact-causal graph computation 中经普通 edge 参与；interaction-event 扩展 carrier 当前也不自动取得 modulation-root 权限。当前 recall 仍是 latest strict-prior 的 single-coordinate/single-ingress bootstrap，multi-history/read-head 尚未成为通用能力，未来扩展不得由实验 harness 指定“正确历史事件”。
 
 ### 6.2 客观事件轨迹（Objective trace）
 
@@ -220,7 +220,7 @@ ThoughtEvent core 只包含 token、tick、entity/subject/event identity、expir
 
 ordinary feedback ingress 由上一条 settled Action one-hot、Objective-Fact 和已授权的低语义 interaction carrier 组成，只能在严格更晚 tick 经 `node_feedback_port/node_feedback_gate` 进入同一 graph。interaction event 的 event/relation identity 仅供内部 routing/join，不进入低语义 carrier；permutation-invariant family routing 只聚合同族 coordinate，不执行 Top-k/latest/causal-event 选择。
 
-`distributed-endogenous-feedback-plasticity-v1` 使用普通 graph activation 形成 role-neutral modulation，并作用于 feedback 到达前已经存在的有效 eligibility。遗传 base 与 lifetime learned delta 分离；动态 eligibility/learned delta 出生清零。可选 slow/fast temporal basis 只提供一般时间滤波，不保存 response/contest/phase/event 标签。
+`distributed-endogenous-feedback-plasticity-v1` 使用普通 graph activation 形成 role-neutral modulation，并作用于 feedback 到达前已经存在的有效 eligibility。遗传 base 与 lifetime learned delta 分离；动态 eligibility/learned delta 出生清零。modulation readout 有两个版本化 schema：历史默认 `mean-expressed-v1` 在任一普通 feedback path 路由后读取全部 expressed node state；SG-12A 引入的 opt-in `non-action-feedback-causal-subgraph-mean-v1` 则要求基础 Objective-Fact path 本 tick 实际非零，并只读取其当前 tick zero-delay causal subgraph。后者没有固定 good/bad sign：Objective-Fact 只是 root，node feedback gate/operator/graph edge 仍决定其状态与符号；反转普通 graph feedback gate 可以在 Objective-Fact 不变时反转 modulation。可选 slow/fast temporal basis 只提供一般时间滤波，不保存 response/contest/phase/event 标签。
 
 sampled-policy eligibility 是独立于 local-activity trace 的 stochastic policy owner：ordinary categorical sample 完成后，记录 sampled Action 对 output node 或 same-tick causal graph ancestry 的 policy score contribution。它不读取随后 outcome、feedback、value、A7/K3、ThoughtEvent identity 或历史 selector；当前 sampled Action 不可被该 trace 回流。
 

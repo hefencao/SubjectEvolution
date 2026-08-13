@@ -45,9 +45,9 @@ def _parameter_project(tmp_path: Path, changed: str) -> Path:
 def test_parameter_validation_requires_explicit_scope_or_safe_no_test_declaration(
     tmp_path: Path,
 ) -> None:
-    with pytest.raises(ValueError, match="requires at least one explicit"):
-        validation_plan(ROOT, profile="parameter")
     project = _parameter_project(tmp_path, "configs/value.json")
+    with pytest.raises(ValueError, match="requires at least one explicit"):
+        validation_plan(project, profile="parameter")
     plan = validation_plan(project, profile="parameter", allow_no_tests=True)
     assert _names(plan) == ["git-diff-check", "progress-status-commit-cohesion", "version-consistency"]
 
@@ -58,9 +58,10 @@ def test_parameter_no_test_declaration_rejects_executable_changes(tmp_path: Path
         validation_plan(project, profile="parameter", allow_no_tests=True)
 
 
-def test_parameter_validation_runs_only_declared_tests() -> None:
+def test_parameter_validation_runs_only_declared_tests(tmp_path: Path) -> None:
+    project = _parameter_project(tmp_path, "configs/value.json")
     plan = validation_plan(
-        ROOT,
+        project,
         profile="parameter",
         tests=("tests/test_subject_vm_thought_event_t28_dose_exposure_panel.py",),
     )
@@ -71,9 +72,12 @@ def test_parameter_validation_runs_only_declared_tests() -> None:
     assert "scripts/run_test_shards.py" not in command
 
 
-def test_integration_validation_adds_shared_contracts_without_full_shards() -> None:
+def test_integration_validation_adds_shared_contracts_without_full_shards(
+    tmp_path: Path,
+) -> None:
+    project = _parameter_project(tmp_path, "configs/value.json")
     plan = validation_plan(
-        ROOT,
+        project,
         profile="integration",
         tests=("tests/test_validation_profiles.py",),
     )

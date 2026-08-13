@@ -15,6 +15,8 @@ from se.subject_vm.config import (
     SUBJECT_VM_ELIGIBILITY_TEMPORAL_BASIS_DUAL_SCHEMA,
     SUBJECT_VM_FEEDBACK_INGRESS_SCHEMA,
     SUBJECT_VM_FEEDBACK_PLASTICITY_PHYSICAL_COST_SCHEMA,
+    SUBJECT_VM_FEEDBACK_PLASTICITY_MODULATION_FACT_CAUSAL_SCHEMA,
+    SUBJECT_VM_FEEDBACK_PLASTICITY_MODULATION_MEAN_EXPRESSED_SCHEMA,
     SUBJECT_VM_FEEDBACK_PLASTICITY_EVOLUTION_SCHEMA,
     SUBJECT_VM_FEEDBACK_PLASTICITY_SCHEMA,
     SUBJECT_VM_INPUT_PORT_SCHEMA,
@@ -33,6 +35,7 @@ from se.subject_vm.config import (
     SubjectVMRegionConfig,
     SubjectVMTraceConfig,
     subject_vm_feedback_event_width,
+    strip_disabled_subject_vm_section,
     validate_subject_vm_config,
 )
 from se.subject_vm.feedback_ingress import SubjectVMFeedbackIngressAccounting
@@ -181,6 +184,43 @@ def _activate(storage: SubjectVMStorage, feedback: np.ndarray, *, tick: int = 1)
         feedback_event_ticks=np.asarray([0], dtype=np.int64),
     )
 
+
+
+def test_modulation_readout_schema_preserves_legacy_identity_and_serializes_opt_in() -> None:
+    cfg = _cfg(physical=False)
+    legacy = strip_disabled_subject_vm_section({"subject_vm": asdict(cfg)})
+    plasticity = legacy["subject_vm"]["feedback_plasticity"]
+    assert "modulation_readout_schema" not in plasticity
+
+    fact_causal = replace(
+        cfg,
+        feedback_plasticity=replace(
+            cfg.feedback_plasticity,
+            modulation_readout_schema=(
+                SUBJECT_VM_FEEDBACK_PLASTICITY_MODULATION_FACT_CAUSAL_SCHEMA
+            ),
+        ),
+    )
+    validate_subject_vm_config(fact_causal)
+    serialized = strip_disabled_subject_vm_section(
+        {"subject_vm": asdict(fact_causal)}
+    )
+    assert serialized["subject_vm"]["feedback_plasticity"][
+        "modulation_readout_schema"
+    ] == SUBJECT_VM_FEEDBACK_PLASTICITY_MODULATION_FACT_CAUSAL_SCHEMA
+
+    explicit_legacy = replace(
+        cfg,
+        feedback_plasticity=replace(
+            cfg.feedback_plasticity,
+            modulation_readout_schema=(
+                SUBJECT_VM_FEEDBACK_PLASTICITY_MODULATION_MEAN_EXPRESSED_SCHEMA
+            ),
+        ),
+    )
+    assert strip_disabled_subject_vm_section(
+        {"subject_vm": asdict(explicit_legacy)}
+    ) == legacy
 
 def test_selector_free_feedback_plasticity_uses_prior_eligibility_and_updates_all_live_carriers() -> None:
     cfg = _cfg()

@@ -761,3 +761,20 @@ minimal diagnostic 两臂使用相同 runtime/config capacity、相同 G4 graph 
 正式诊断状态冻结为 `QUALIFIED-GLOBAL-MEAN-MODULATION-OWNERSHIP-COUPLING`。它不推翻 G0～G8 在 fixed-mean baseline 下已经冻结的能力证据；它资格化的是新的 architecture issue：`feedback routing`、一般 graph computation 与 `value modulation readout` 当前没有 owner 隔离。下一合法动作是单独比较 fixed mean compatibility schema 与 graph-owned objective-fact causal/value readout；不得借此同时改 policy exposure、temporal eligibility、learning rate 或历史 selector。
 
 - result file SHA-256：`fe3598dc8ed7d159eb1fe1ebd66869284d4c2ac9fcd6d2a836df1d77ac22ab36`。
+
+
+## SG-12A：fact-causal modulation readout architecture control
+
+SG-12A 只改变 feedback plasticity 的 modulation readout owner，不改变 categorical policy、Action exposure、sampled-policy eligibility、temporal basis、learning rate 或历史 selector。历史 `mean-expressed-v1` 保持默认并从 canonical config identity 中按旧默认剥离；新 `non-action-feedback-causal-subgraph-mean-v1` 为显式 opt-in shared schema。新 schema 只允许当前 tick 实际非零的基础 Objective-Fact feedback path 建立 causal root，并沿 zero-delay、nonzero-gate graph path扩展 readout mask；own-Action one-hot 不能单独建 root，interaction-event 扩展 carrier 当前也不自动取得该权限。
+
+component control 使用相同 graph capacity、相同 Action readers、相同 prior sampled-policy eligibility 和 exact-match initial policy decision。五个 arm 的关键结果：
+
+- legacy mean + zero Objective-Fact：`8/8 routed`，modulation mean=`+0.1666666716337204`，16 edge updates，learned-edge delta L1=`0.1375000006519258`；
+- fact-causal + zero Objective-Fact：`0/8 routed`，modulation=`0`，update=`0`；
+- fact-causal + positive Objective-Fact / graph feedback gate `+8`：`8/8 routed`，modulation mean=`+4.0`，learned-edge delta L1=`2.4500000923871994`；
+- fact-causal + negative Objective-Fact / graph feedback gate `+8`：`8/8 routed`，modulation mean=`-4.0`，learned-edge delta L1=`2.4500000923871994`；
+- fact-causal + **同一 positive Objective-Fact** / graph feedback gate 从 `+8` 反转为 `-8`：modulation mean=`-4.0`。
+
+正式 component 状态为 `QUALIFIED-FACT-CAUSAL-MODULATION-READOUT-CONTROL`。合法结论是：**modulation routing 可以与 Action-only graph state 隔离，同时 Objective-Fact 仍只作为 causal root；其 value sign 由普通 Subject Graph routing/gate/operator 解释，而不是由 Objective-Fact 自身直接充当 reward sign。** 该结论不资格 autonomous evolved value readout，也不说明 SG-11 exposure 已解决；shared runtime/config semantics 的工程晋升仍必须经过 bounded FULL。
+
+- result file SHA-256：`ecbeab52fa88dc392212177b7d69bb9c1ce0f2afcb96fe035f61d41c685d502e`。

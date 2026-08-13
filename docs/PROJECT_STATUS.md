@@ -4,10 +4,10 @@
 
 ## 当前迭代身份
 
-- 当前科学链已推进到 **SG-12 global modulation ownership diagnostic**；SG-11G4 static Action recoding / reversal negative、G5/G6 diagnosis 与 G8 exposure component 资格继续冻结；工程验证链继续包含 `12b18282` bounded-FULL impact guard；`[DOC-GOV]` 文档职责边界保持冻结。SG-11G8 已证明 effective alternative-Action exposure 对 unchanged downstream loop 因果充分；随后 G9/G10/G11 三条 task-agnostic exposure/component development 路线均按 negative/HOLD 停止，未进入 main shared runtime。SG-12 现已独立资格化 `mean(expressed node_state)` 对非价值 graph state 的 ownership coupling。
+- 当前科学链已推进到 **SG-12A fact-causal modulation readout architecture control**；SG-11G4 static Action recoding / reversal negative、G5/G6 diagnosis 与 G8 exposure component 资格继续冻结。G9/G10/G11 三条 task-agnostic exposure/component development 路线均按 negative/HOLD 停止，未进入 main shared runtime；SG-12 已资格化 legacy `mean(expressed node_state)` 的 ownership coupling。SG-12A component gate 已证明 opt-in fact-causal readout 可阻断 zero-fact Action-only lifetime write，同时保留由普通 graph gate 决定符号的 Objective-Fact modulation；因为触及 shared config/runtime，当前晋升门是 bounded FULL；工程验证链继续保留 `12b18282` bounded-FULL impact guard。
 - 统一 Subject Graph 是当前被验证对象：observation / retained node state / Thought recall / ordinary feedback 进入同一 graph，graph 同时产生 Thought/Action，并由现有 policy eligibility + feedback plasticity 形成 lifetime learned deltas。
 - 探针/select 只能 observer-side 或用于“select 已知后的 downstream component”；不得参与 autonomous attribution / value / learning 本身。
-- `mean(expressed graph state)` modulation 仍是当前 runtime fixed baseline，但 **SG-12 已独立证明它会让 non-value Action-feedback/computation state 在 zero objective fact 下触发 lifetime update**；因此它不再是“暂不触碰”的中性 baseline，而是下一 architecture-control 边界。single-latest/single-coordinate Thought recall 仍是当前有界 bootstrap，不等同 multi-head。
+- `mean-expressed-v1` modulation 保持历史兼容默认，G0～G8 冻结结果不重解释；**SG-12 已独立证明该默认会让 non-value Action-feedback/computation state 在 zero Objective-Fact 下触发 lifetime update**。SG-12A 新增 opt-in `non-action-feedback-causal-subgraph-mean-v1`，只允许本 tick 非零基础 Objective-Fact 建立 modulation causal root，Action-only 与 extended interaction carrier 均不能单独建立 root；Objective-Fact 本身仍不是 good/bad label。single-latest/single-coordinate Thought recall 仍是当前有界 bootstrap，不等同 multi-head。
 - G0～G6、G8 的完整数值、source count、SHA 和正式资格只在 `docs/results/THOUGHT_EVENT_RESULTS.md` 维护；G7 仅为 development HOLD，不是正式资格；本页只记录当前状态。
 
 ## 类型化任务进度树
@@ -30,7 +30,8 @@ SubjectEvolution
 │           ├── [HOLD-DEVELOPMENT] G9 dense consequential exposure：4/4 development 强化 forward 饱和但 reversal 仍失败；不晋升
 │           ├── [HOLD-DEVELOPMENT] G10 previous-Action→current-Action transition learning：两个 disjoint recoding 均无 reversal exposure；不晋升
 │           ├── [HOLD-DEVELOPMENT] G11 adverse self-inhibition component：capacity-matched control 被 global modulation coupling 污染，component 不资格；不晋升
-│           └── [DONE-QUALIFIED-DIAGNOSTIC] SG-12 global modulation ownership：zero objective fact + output-disconnected Action reader 可产生 nonzero modulation 与 lifetime update
+│           ├── [DONE-QUALIFIED-DIAGNOSTIC] SG-12 global modulation ownership：zero objective fact + output-disconnected Action reader 可产生 nonzero modulation 与 lifetime update
+│           └── [DONE-QUALIFIED-ARCH-CONTROL / FULL-GATED] SG-12A fact-causal modulation readout：zero-fact Action-only write 被隔离；±fact 与 graph-gate sign control 保留；shared promotion 需 bounded FULL
 ├── [BRANCH-EXP]
 │   └── [FROZEN/HISTORY] T2～T29 等既有分支实验；完整结论只查 results ledger
 ├── [PARAM-EXP]

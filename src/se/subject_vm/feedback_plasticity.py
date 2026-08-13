@@ -18,7 +18,11 @@ import numpy as np
 
 from .config import (
     SUBJECT_VM_ELIGIBILITY_TEMPORAL_BASIS_DUAL_SCHEMA,
+    SUBJECT_VM_FEEDBACK_ACTION_WIDTH,
+    SUBJECT_VM_FEEDBACK_EVENT_WIDTH,
     SUBJECT_VM_FEEDBACK_PLASTICITY_ELIGIBILITY_POLICY_DECISION_SCHEMA,
+    SUBJECT_VM_FEEDBACK_PLASTICITY_MODULATION_FACT_CAUSAL_SCHEMA,
+    SUBJECT_VM_FEEDBACK_PLASTICITY_MODULATION_MEAN_EXPRESSED_SCHEMA,
 )
 from .storage import LOCAL_ELIGIBILITY_FLAG, SubjectVMStorage
 
@@ -86,6 +90,66 @@ def _feedback_is_routed(
             return True
     return False
 
+
+
+def _fact_causal_modulation_nodes(
+    storage: SubjectVMStorage, *, row: int, feedback_row: np.ndarray
+) -> np.ndarray:
+    """Return current-tick graph nodes causally rooted in non-Action feedback facts.
+
+    Objective/fact carriers are facts, not values.  Their graph gates/operators
+    still determine sign and interpretation.  Own-Action one-hot coordinates
+    alone cannot seed this readout, but they may influence any downstream node
+    that is also reached from an active fact path.
+    """
+    expressed = storage.node_expressed[row]
+    causal = np.zeros(storage.node_capacity, dtype=bool)
+    feedback_ports = storage.node_feedback_port[row]
+    seeds = np.flatnonzero(
+        expressed
+        & (feedback_ports >= SUBJECT_VM_FEEDBACK_ACTION_WIDTH)
+        & (feedback_ports < SUBJECT_VM_FEEDBACK_EVENT_WIDTH)
+    )
+    for node in seeds.tolist():
+        port = int(feedback_ports[node])
+        if port >= int(feedback_row.size):
+            continue
+        if float(feedback_row[port]) * float(storage.node_feedback_gate[row, node]) != 0.0:
+            causal[node] = True
+    if not np.any(causal) or not storage.edge_capacity:
+        return causal
+    # Current-fact ownership only follows zero-delay, nonzero-gate graph paths.
+    # Delayed edges consume prior state and therefore are not current-fact causal.
+    changed = True
+    while changed:
+        changed = False
+        for edge in np.flatnonzero(storage.edge_expressed[row]).tolist():
+            if int(storage.edge_delay[row, edge]) != 0:
+                continue
+            source = int(storage.edge_source[row, edge])
+            target = int(storage.edge_target[row, edge])
+            if not causal[source] or causal[target] or not bool(expressed[target]):
+                continue
+            gate = float(
+                storage.edge_forward_gate[row, edge]
+                + storage.edge_learned_forward_gate_delta[row, edge]
+            )
+            if gate == 0.0:
+                continue
+            causal[target] = True
+            changed = True
+    return causal
+
+
+def _feedback_modulation_state_mask(
+    storage: SubjectVMStorage, *, row: int, feedback_row: np.ndarray
+) -> np.ndarray:
+    schema = storage.cfg.feedback_plasticity.modulation_readout_schema
+    if schema == SUBJECT_VM_FEEDBACK_PLASTICITY_MODULATION_MEAN_EXPRESSED_SCHEMA:
+        return storage.node_expressed[row].copy()
+    if schema == SUBJECT_VM_FEEDBACK_PLASTICITY_MODULATION_FACT_CAUSAL_SCHEMA:
+        return _fact_causal_modulation_nodes(storage, row=row, feedback_row=feedback_row)
+    raise ValueError("unsupported feedback plasticity modulation readout schema")
 
 def apply_distributed_feedback_plasticity(
     storage: SubjectVMStorage,
@@ -162,14 +226,20 @@ def apply_distributed_feedback_plasticity(
     energy_cost = np.zeros(nrows, dtype=np.float64)
 
     for batch_index, row in enumerate(normalized.tolist()):
-        if not _feedback_is_routed(storage, row=row, feedback_row=feedback[batch_index]):
+        readout_nodes = _feedback_modulation_state_mask(
+            storage, row=row, feedback_row=feedback[batch_index]
+        )
+        if storage.cfg.feedback_plasticity.modulation_readout_schema == SUBJECT_VM_FEEDBACK_PLASTICITY_MODULATION_MEAN_EXPRESSED_SCHEMA:
+            is_routed = _feedback_is_routed(storage, row=row, feedback_row=feedback[batch_index])
+        else:
+            is_routed = bool(np.any(readout_nodes))
+        if not is_routed:
             continue
         routed[batch_index] = True
-        expressed_nodes = storage.node_expressed[row]
-        if not np.any(expressed_nodes):
+        if not np.any(readout_nodes):
             continue
 
-        graph_state = storage.node_state[row, expressed_nodes, 0].astype(np.float64)
+        graph_state = storage.node_state[row, readout_nodes, 0].astype(np.float64)
         mod = float(np.mean(graph_state, dtype=np.float64))
         mod = float(np.clip(mod, -float(cfg.modulation_clip), float(cfg.modulation_clip)))
         if not np.isfinite(mod):
@@ -178,6 +248,7 @@ def apply_distributed_feedback_plasticity(
         if mod == 0.0:
             continue
 
+        expressed_nodes = storage.node_expressed[row]
         decision_source = (
             cfg.eligibility_source_schema
             == SUBJECT_VM_FEEDBACK_PLASTICITY_ELIGIBILITY_POLICY_DECISION_SCHEMA
