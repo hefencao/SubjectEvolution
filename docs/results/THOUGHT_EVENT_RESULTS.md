@@ -775,6 +775,6 @@ component control 使用相同 graph capacity、相同 Action readers、相同 p
 - fact-causal + negative Objective-Fact / graph feedback gate `+8`：`8/8 routed`，modulation mean=`-4.0`，learned-edge delta L1=`2.4500000923871994`；
 - fact-causal + **同一 positive Objective-Fact** / graph feedback gate 从 `+8` 反转为 `-8`：modulation mean=`-4.0`。
 
-正式 component 状态为 `QUALIFIED-FACT-CAUSAL-MODULATION-READOUT-CONTROL`。合法结论是：**modulation routing 可以与 Action-only graph state 隔离，同时 Objective-Fact 仍只作为 causal root；其 value sign 由普通 Subject Graph routing/gate/operator 解释，而不是由 Objective-Fact 自身直接充当 reward sign。** 该结论不资格 autonomous evolved value readout，也不说明 SG-11 exposure 已解决；shared runtime/config semantics 的工程晋升仍必须经过 bounded FULL。
+正式 component 状态为 `QUALIFIED-FACT-CAUSAL-MODULATION-READOUT-CONTROL`。合法结论是：**modulation routing 可以与 Action-only graph state 隔离，同时 Objective-Fact 仍只作为 causal root；其 value sign 由普通 Subject Graph routing/gate/operator 解释，而不是由 Objective-Fact 自身直接充当 reward sign。** 该结论不资格 autonomous evolved value readout，也不说明 SG-11 exposure 已解决；shared runtime/config semantics 随后已完成 bounded FULL：core suite `15/15` batch 全部通过，`complete=true && passed=true`；独立 promotion tree 与 exploration tree 一致，并以 `--ff-only` 晋升 main。因此该 readout 现为当前可用的显式 opt-in architecture control，同时 legacy `mean-expressed-v1` 继续保持默认兼容。
 
 - result file SHA-256：`ecbeab52fa88dc392212177b7d69bb9c1ce0f2afcb96fe035f61d41c685d502e`。

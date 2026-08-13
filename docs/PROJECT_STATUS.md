@@ -4,7 +4,7 @@
 
 ## 当前迭代身份
 
-- 当前科学链已推进到 **SG-12A fact-causal modulation readout architecture control**；SG-11G4 static Action recoding / reversal negative、G5/G6 diagnosis 与 G8 exposure component 资格继续冻结。G9/G10/G11 三条 task-agnostic exposure/component development 路线均按 negative/HOLD 停止，未进入 main shared runtime；SG-12 已资格化 legacy `mean(expressed node_state)` 的 ownership coupling。SG-12A component gate 已证明 opt-in fact-causal readout 可阻断 zero-fact Action-only lifetime write，同时保留由普通 graph gate 决定符号的 Objective-Fact modulation；因为触及 shared config/runtime，当前晋升门是 bounded FULL；工程验证链继续保留 `12b18282` bounded-FULL impact guard。
+- 当前科学链已推进到 **SG-12A fact-causal modulation readout architecture control**；SG-11G4 static Action recoding / reversal negative、G5/G6 diagnosis 与 G8 exposure component 资格继续冻结。G9/G10/G11 三条 task-agnostic exposure/component development 路线均按 negative/HOLD 停止，未进入 main shared runtime；SG-12 已资格化 legacy `mean(expressed node_state)` 的 ownership coupling。SG-12A 已证明 opt-in fact-causal readout 可阻断 zero-fact Action-only lifetime write，同时保留由普通 graph gate 决定符号的 Objective-Fact modulation；shared config/runtime change 已完成 bounded FULL `15/15` 且晋升 main，当前可作为显式 opt-in architecture control；工程验证链继续保留 `12b18282` bounded-FULL impact guard。
 - 统一 Subject Graph 是当前被验证对象：observation / retained node state / Thought recall / ordinary feedback 进入同一 graph，graph 同时产生 Thought/Action，并由现有 policy eligibility + feedback plasticity 形成 lifetime learned deltas。
 - 探针/select 只能 observer-side 或用于“select 已知后的 downstream component”；不得参与 autonomous attribution / value / learning 本身。
 - `mean-expressed-v1` modulation 保持历史兼容默认，G0～G8 冻结结果不重解释；**SG-12 已独立证明该默认会让 non-value Action-feedback/computation state 在 zero Objective-Fact 下触发 lifetime update**。SG-12A 新增 opt-in `non-action-feedback-causal-subgraph-mean-v1`，只允许本 tick 非零基础 Objective-Fact 建立 modulation causal root，Action-only 与 extended interaction carrier 均不能单独建立 root；Objective-Fact 本身仍不是 good/bad label。single-latest/single-coordinate Thought recall 仍是当前有界 bootstrap，不等同 multi-head。
@@ -31,7 +31,7 @@ SubjectEvolution
 │           ├── [HOLD-DEVELOPMENT] G10 previous-Action→current-Action transition learning：两个 disjoint recoding 均无 reversal exposure；不晋升
 │           ├── [HOLD-DEVELOPMENT] G11 adverse self-inhibition component：capacity-matched control 被 global modulation coupling 污染，component 不资格；不晋升
 │           ├── [DONE-QUALIFIED-DIAGNOSTIC] SG-12 global modulation ownership：zero objective fact + output-disconnected Action reader 可产生 nonzero modulation 与 lifetime update
-│           └── [DONE-QUALIFIED-ARCH-CONTROL / FULL-GATED] SG-12A fact-causal modulation readout：zero-fact Action-only write 被隔离；±fact 与 graph-gate sign control 保留；shared promotion 需 bounded FULL
+│           └── [DONE-QUALIFIED-ARCH-CONTROL / FULL-PASSED] SG-12A fact-causal modulation readout：zero-fact Action-only write 被隔离；±fact 与 graph-gate sign control 保留；shared promotion 已完成 bounded FULL `15/15`
 ├── [BRANCH-EXP]
 │   └── [FROZEN/HISTORY] T2～T29 等既有分支实验；完整结论只查 results ledger
 ├── [PARAM-EXP]
@@ -43,7 +43,7 @@ SubjectEvolution
 │   ├── [DONE-SUBSTRATE] SUBJ-OI1 / OM1 / OA1 ordinary interaction/action owners
 │   ├── [DONE] ThoughtEvent T1～T13、communication substrate、feedback ingress/plasticity 基础能力
 │   ├── [BLOCKED] multi-history / multi-head recall 与更一般 temporal memory
-│   └── [NEXT] SG-12 先解除 value-modulation owner 与一般 graph computation 的结构耦合；必须保留 G0～G8 mean-baseline 作为 compatibility control，不能把 exposure/temporal-mix 同轮混进 architecture fix
+│   └── [NEXT] 回到 SG-11 endogenous exposure：在 SG-12A opt-in fact-causal readout 下重新审查现有 graph/policy/evolution substrate；仍须保留 `mean-expressed-v1` 作为历史 compatibility control，且 exposure 与 temporal-mix 分门验证
 ├── [ENGINEERING]
 │   ├── [DONE] test tier：FULL=core；research/hardware 分离
 │   ├── [DONE] shared-runtime impact guard：不能用 scoped/integration 代替 FULL
@@ -70,7 +70,7 @@ G9 验证“同 horizon 内把 ordinary Action 都变成 consequential interacti
 
 SG-12 随后做最小 diagnostic：两臂的 config/capacity、初始 categorical logits、sampled Actions、prior sampled-policy eligibility 与 objective event 完全相同，且 objective fact delta 精确为 `0`。control 只有原 value-feedback path，结果 `feedback_routed=0`、`modulation=0`、learned delta=`0`；augmented arm 只增加 8 个 output-disconnected、non-plastic own-Action one-hot reader，初始 policy decision 仍 exact-match，但下一 tick `feedback_routed=8/8`、modulation abs mean=`0.16666667`、updated edges=`16`、learned-edge delta L1=`0.1`。因此正式诊断状态为 `QUALIFIED-GLOBAL-MEAN-MODULATION-OWNERSHIP-COUPLING`。
 
-合法结论不是“Action feedback 不该存在”，而是：当前 `feedback routed by any nonzero feedback path → mean(all expressed node_state)` 把 **feedback routing、一般 graph computation 与 value modulation ownership** 混为同一件事。下一门可以合法研究 architecture control，但必须一次只改变 modulation owner/readout；G0～G8 的 fixed-mean 结果继续作为历史/compatibility baseline，不得用新 readout 反写旧资格。
+合法结论不是“Action feedback 不该存在”，而是：legacy `feedback routed by any nonzero feedback path → mean(all expressed node_state)` 把 **feedback routing、一般 graph computation 与 value modulation ownership** 混为同一件事。SG-12A 已以单一 readout 变更完成 architecture control，并通过 bounded FULL `15/15` 后晋升；G0～G8 的 fixed-mean 结果继续作为历史/compatibility baseline，不得用新 readout 反写旧资格。下一科学门重新回到 SG-11 endogenous alternative-Action exposure，仍不得与 temporal eligibility 同轮混合。
 
 ### 当前不继续的路线
 
