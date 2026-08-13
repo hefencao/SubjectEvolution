@@ -1,0 +1,61 @@
+{
+  "schema": "se-subject-vm-de-novo-static-value-selection-g3-target-v1",
+  "status": "PREREGISTERED",
+  "parent_main": "2d8756311391f562a1e0ddc1e09a43f85571c5d7",
+  "experiment_source": "src/se/experiments/subject_vm_de_novo_static_value_selection_g3.py",
+  "experiment_source_sha256": "1d67679f09df802ecaa2d86c4004ba17bdfc1275f47a2c940355613901e6fc38",
+  "config_file": "mvp_short_subject_vm_thought_event_t8_chain_dynamics.json",
+  "config_file_sha256": "1ff687d96bffedef865e6ab7d7f6ccad82929c20f8d224d8018befac7a21e95b",
+  "formal_seeds": [333997879, 318685725, 747783842, 1962408085, 1629475417, 164717578, 870998011, 136758472],
+  "parameters": {
+    "founders": 48,
+    "max_entities": 384,
+    "horizon_ticks": 240,
+    "grid_x": 2,
+    "grid_y": 2,
+    "energy_budget_per_tick": 4.8,
+    "fertility_budget_per_tick": 2.4,
+    "maintenance_cost": 0.04,
+    "initial_energy": 3.2,
+    "max_energy": 5.0,
+    "initial_fertility": 0.5,
+    "reproduction_threshold": 2.8,
+    "reproduction_cost": 1.4,
+    "mutation_gate_std": 12.0,
+    "mutation_gate_min": -12.0,
+    "mutation_gate_max": 12.0
+  },
+  "qualification": {
+    "required_qualified_sources": 7,
+    "minimum_neutral_parent_mutants": 16,
+    "minimum_each_sign": 5,
+    "minimum_final_positive_alive": 8,
+    "maximum_final_negative_alive": 2,
+    "minimum_final_positive_fraction_nonzero": 0.85,
+    "minimum_positive_fraction_enrichment": 0.20,
+    "minimum_enrichment_gap_over_write_cut": 0.20,
+    "minimum_positive_mean_harvest_learned_bias": 0.5,
+    "write_cut_learned_bias_abs_max": 1e-12,
+    "require_unique_action_trajectory_fingerprints": true
+  },
+  "controls": {
+    "founder_feedback_gate": 0.0,
+    "ordinary_birth_feedback_gate_mutation_only": true,
+    "feedback_port_mutation": false,
+    "policy_genotype_mutation": false,
+    "write_cut_after_ordinary_update_and_cost": true,
+    "world_budget_reads_population_or_result": false,
+    "subject_path_scalar_reward": false,
+    "subject_path_attribution_selector": false,
+    "subject_path_a7_or_causal_resolver": false,
+    "subject_path_candidate_field": false,
+    "subject_path_bespoke_write": false
+  },
+  "nonclaims": [
+    "context-generalized value system",
+    "autonomous attribution",
+    "general reinforcement learning",
+    "language/cognition value semantics",
+    "reopening F1-v16/v17 parameter rescue"
+  ]
+}
