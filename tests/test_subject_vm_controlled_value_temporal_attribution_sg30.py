@@ -10,6 +10,7 @@ from se.experiments.subject_vm_controlled_value_temporal_attribution_sg30 import
     _cue_pair,
     _run_record,
     _source_assessment,
+    verify_target,
 )
 
 
@@ -71,3 +72,16 @@ def test_sg30_development_assessment_is_nonformal() -> None:
     assert set(assessment["recodings"]) == {"move-pair", "state-pair"}
     assert all(set(item["worlds"]) == {"stage-a", "stage-b"} for item in assessment["recodings"].values())
 
+
+
+def test_sg30_formal_target_is_frozen_and_source_bound() -> None:
+    target = Path("protocols/targets/subject_vm_controlled_value_temporal_attribution_sg30_v1.json")
+    p, identity = verify_target(target)
+    assert len(p.seeds) == 8
+    assert p.required_source_count == 7
+    assert p.causal_gain_floor == 0.20
+    assert p.attribution_margin_floor == 0.15
+    assert p.causal_edge_alignment_floor == 0.25
+    assert p.noncausal_gain_abs_ceiling == 0.20
+    assert p.control_gain_abs_ceiling == 0.15
+    assert identity["target_schema"] == "se-subject-vm-controlled-value-temporal-attribution-sg30-target-v1"

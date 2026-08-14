@@ -45,3 +45,9 @@ Development 只用于冻结 formal effect-size 门，不是正式证据。
 ## execution
 
 每个 `seed × recoding × arm × causal-stage` record 独立原子落盘；execution plan 同时绑定 experiment source SHA，只有同一 source/config/parameters/target identity 才可 resume 已完成 record。`--max-workers` 仅控制并发，不改变 subject/episode/source/arm 数。
+
+## development / formal preregistration
+
+Development sources `33001, 33002` 均显示 early/late causal stage 可分离学习：intact causal gain 约 `0.482–0.488`，development 最大 `|noncausal gain|≈0.158`、holder-shuffle `|gain|≈0.083`，zero-recall/write-cut retained gain 为0；两个 causal world 的 first-feedback prehistory exact。development 仅用于效应尺度观察。
+
+Formal 在查看任何 formal source 前冻结为8个独立 source；每个 source 的两套 Action recoding 与 A/B causal world 都必须同时通过：causal gain `>=0.20`、attribution margin `>=0.15`、causal edge alignment `>=0.25`、`|noncausal gain|<=0.20`、holder-shuffle/zero-recall `|causal gain|<=0.15`、write-cut retained gain/alignment exact zero；最终要求 `>=7/8` source。
