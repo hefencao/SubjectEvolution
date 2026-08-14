@@ -85,3 +85,33 @@ def test_sg30_formal_target_is_frozen_and_source_bound() -> None:
     assert p.noncausal_gain_abs_ceiling == 0.20
     assert p.control_gain_abs_ceiling == 0.15
     assert identity["target_schema"] == "se-subject-vm-controlled-value-temporal-attribution-sg30-target-v1"
+
+
+def test_sg30_frozen_formal_result_preserves_qualified_boundary() -> None:
+    import json
+
+    path = Path(
+        "studies/d1z_subject_vm_controlled_value_temporal_attribution_sg30_v1/formal/sg30_formal_assessment.json"
+    )
+    assessment = json.loads(path.read_text(encoding="utf-8"))
+    assert assessment["status"] == "QUALIFIED-CONTROLLED-VALUE-GRAPH-NATIVE-TEMPORAL-ATTRIBUTION"
+    assert assessment["qualified"] is True
+    assert assessment["qualified_source_count"] == 7
+    assert assessment["required_source_count"] == 7
+    assert assessment["source_count"] == 8
+    failed = [source for source in assessment["sources"] if not source["qualified"]]
+    assert [source["seed"] for source in failed] == [1095288289]
+    assert all(
+        recoding["first_feedback_prehistory_exact_between_causal_worlds"]
+        for source in assessment["sources"]
+        for recoding in source["recodings"].values()
+    )
+    worlds = [
+        world
+        for source in assessment["sources"]
+        for recoding in source["recodings"].values()
+        for world in recoding["worlds"].values()
+    ]
+    assert sum(int(world["qualified"]) for world in worlds) == 31
+    assert all(world["zero_recall_causal_gain"] == 0.0 for world in worlds)
+    assert all(world["write_cut_causal_gain"] == 0.0 for world in worlds)

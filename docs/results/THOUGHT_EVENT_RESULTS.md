@@ -937,3 +937,20 @@ sign-resolved pooled observer：positive origin=`15`、negative=`18`；有 final
 这修正了 SG-21～23 的实验前提：在继续解释“positive reproduction value 为什么没有 stable lineage fitness”之前，必须先证明 positive 相对 neutral/negative 本身是可识别的选择方向。下一 component 使用 controlled-value middleware 的 mutation-like rare focal sign vs neutral resident；不得用等频 sign population，也不得用会同时切断 acquisition learning 的 whole-graph write-cut。
 
 - audit SHA-256：`6b45785497af6addb09579fd540778330faab3d2f16f395f366257c53f54316e`。
+
+## SG-30：controlled-value graph-native temporal attribution formal
+
+SG-30 按主体图统一能力重新对齐的诊断边界，暂时用 controlled-value middleware 固定 Objective-Fact 的 value interpretation，只隔离验证归因后半链；它不把 fixed value sign 当最终 value authority。每个 episode 先后产生两个互相独立的 ThoughtEvent-mediated temporal stage（A/B），两个 cue 为 exact 2×2 balanced cross-product、普通 8-Action categorical policy 全开放。两个 stage 均已提交 sampled-policy causal eligibility 后才产生 delayed Objective-Fact；`causal_stage` 只决定哪一个已提交 stage 的 `cue × sampled-Action polarity` 产生 consequence，不进入 observation、ThoughtEvent、graph、eligibility 或 feedback carrier。A/B causal world 在**第一次 feedback 前**的 cue/Action/eligibility history 必须 exact；第一次 feedback 后允许因合法 lifetime learning 分叉。
+
+实验没有使用 A7、ThoughtEvent causal resolver、historical selector、candidate/current-field、target binder 或 correct-Action write。两套不相交 Action recoding（`MOVE_RESOURCE/MOVE_SOCIAL`、`REST/SIGNAL`）同时资格；controls 为 identity-based strict holder derangement、zero-recall-content 与 perform-update-then-rollback retained write-cut。现有 single-latest/single-ingress recall 合同保持不变；两个 temporal locus 通过固定 episode phase 一次只开放一个普通 recall ingress，routing 在 A/B causal world 完全相同。
+
+两个 development source 后冻结 formal 8 source 与门：每 source 的两套 recoding × A/B causal world 必须同时 causal gain≥`0.20`、attribution margin≥`0.15`、causal edge alignment≥`0.25`、`|noncausal gain|≤0.20`、holder/zero-recall `|causal gain|≤0.15`，write-cut retained gain/alignment exact zero；最终要求 `7/8` source。
+
+formal 128/128 records 完成：16/16 source×recoding first-feedback prehistory exact；32 个 intact causal world 中 causal gain=`0.480721～0.490864`（mean=`0.485937`），noncausal gain=`-0.137991～+0.099285`（mean=`-0.013431`），attribution margin=`0.382828～0.621829`（mean=`0.499368`），causal edge alignment=`1.029177～1.314482`（mean=`1.145316`）。intact pair-Action exposure=`0.992188～0.998372`，terminal Thought recall 全部 exact expected；zero-recall 与 write-cut causal gain 32/32 exact zero。holder-shuffle overall mean causal gain=`-0.004874`，但 seed `1095288289` 的 `state-pair/stage-b`=`+0.209282`，超过冻结 ceiling，因此该 source 按预注册合同失败；其余7 source完整通过。
+
+正式状态冻结为 `QUALIFIED-CONTROLLED-VALUE-GRAPH-NATIVE-TEMPORAL-ATTRIBUTION`。合法结论是：**在 value interpretation 已由 controlled middleware 隔离、两个 temporal graph loci 已预分离的条件下，现有 sampled-policy causal eligibility + delayed graph-owned feedback plasticity 能在没有 observer causal selector 回流的情况下，把 retained learning 稳定集中到真正决定 delayed consequence 的 early 或 late Thought-mediated stage；它不是固定 recency-only 更新。**
+
+该结果仍不资格 arbitrary historical ThoughtEvent event-id 的自主检索/选择、未预分离 multi-history credit assignment、multi-head recall、de-novo/evolved value 或 general reinforcement learning。其项目级意义是：bounded attribution 后半链已不应继续作为 VAL-01 value-system formation negative 的默认根因；下一主线可以回到 endogenous context-value formation，只有独立新失败指向 recall/attribution capacity 时才扩展该能力。
+
+- formal assessment SHA-256：`50de6356f0c68d940871e6c04e80be340fe955094266e0a5bf237f4e41045791`。
+- formal report file SHA-256：`a9f8ffcd6e4a1143f27ff4e30b52257a21e9a4b6dc8786705e7cae5b8fe4b3db`。

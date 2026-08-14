@@ -51,3 +51,22 @@ Development 只用于冻结 formal effect-size 门，不是正式证据。
 Development sources `33001, 33002` 均显示 early/late causal stage 可分离学习：intact causal gain 约 `0.482–0.488`，development 最大 `|noncausal gain|≈0.158`、holder-shuffle `|gain|≈0.083`，zero-recall/write-cut retained gain 为0；两个 causal world 的 first-feedback prehistory exact。development 仅用于效应尺度观察。
 
 Formal 在查看任何 formal source 前冻结为8个独立 source；每个 source 的两套 Action recoding 与 A/B causal world 都必须同时通过：causal gain `>=0.20`、attribution margin `>=0.15`、causal edge alignment `>=0.25`、`|noncausal gain|<=0.20`、holder-shuffle/zero-recall `|causal gain|<=0.15`、write-cut retained gain/alignment exact zero；最终要求 `>=7/8` source。
+
+## formal frozen result
+
+正式状态：`QUALIFIED-CONTROLLED-VALUE-GRAPH-NATIVE-TEMPORAL-ATTRIBUTION`，`7/8` source 通过预注册的 source-level all-recoding/all-causal-world gate。16/16 source×recoding 的 first-feedback prehistory A/B-causal exact；32 个 intact causal world 中 `31/32` world-level gate通过。
+
+- intact causal gain：`0.480721…0.490864`，mean `0.485937`；
+- noncausal gain：`-0.137991…+0.099285`，mean `-0.013431`；
+- attribution margin：`0.382828…0.621829`，mean `0.499368`；
+- causal edge alignment：`1.029177…1.314482`，mean `1.145316`；
+- intact pair-Action exposure：`0.992188…0.998372`；terminal Thought recall 全部达到 expected；
+- zero-recall 与 plasticity-write-cut causal gain：32/32 exact `0`；
+- holder-shuffle causal gain overall mean=`-0.004874`，但 seed `1095288289` 的 `state-pair/stage-b`=`+0.209282`，超过冻结 `0.15` ceiling，因此该 source 原样为 control failure；其余7 source满足整套门。
+
+因此本门资格化的只是：**value interpretation 已由 controlled middleware 隔离时，在两个预分离、ThoughtEvent-mediated temporal loci 上，现有 sampled-policy causal eligibility + delayed graph-owned feedback plasticity 能在没有 A7/历史 selector 的情况下把 retained learning 稳定集中到真实 causal stage。**
+
+不资格：任意历史 ThoughtEvent event-id 的自主检索/选择、未预分离多历史 credit assignment、multi-head recall、de-novo/evolved value、一般强化学习。SG-30 的作用是隔离并证明“bounded attribution 后半链不是当前 value-system formation 的缺失 owner”；下一主线应回到 endogenous context-value formation，而不是因为此前 value selection negative 再默认怀疑 feedback attribution 网络。
+
+Formal assessment SHA-256：`50de6356f0c68d940871e6c04e80be340fe955094266e0a5bf237f4e41045791`。
+Formal report file SHA-256：`a9f8ffcd6e4a1143f27ff4e30b52257a21e9a4b6dc8786705e7cae5b8fe4b3db`。

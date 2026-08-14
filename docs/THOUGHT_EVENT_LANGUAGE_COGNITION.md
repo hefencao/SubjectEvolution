@@ -447,6 +447,7 @@ ThoughtEvent 是 graph-produced temporal event/可审计记录；observer 可以
 - 如果实验声称 autonomous attribution，则上述探针只能事后比较；
 - candidate/current-field 等历史原型可以作为诊断或 component fixture，不能成为“Subject Graph 已自主归因”的证据；
 - 实验允许 study-only fixture 给定 value sign 来验证后半 learning loop，但必须明确不资格化 evolved value。
+- SG-30 已在该边界内资格化预分离 A/B temporal loci 的 controlled-value bounded attribution：A7/历史 selector 不进入 subject path，existing sampled-policy eligibility + delayed plasticity 可把 learning 集中到真实 causal stage；这不等于 arbitrary event-id selector 或 multi-history credit assignment。
 
 完整长期治理见 `PROJECT_GOVERNANCE.md`。
 
@@ -458,7 +459,7 @@ ThoughtEvent 是 graph-produced temporal event/可审计记录；observer 可以
 
 催化实验的职责是让客观资源、生存、繁殖和 interaction consequence 对可遗传 Subject Graph 结构形成选择梯度，使“如何解释 feedback”能够被演化筛选；不是由实验代码提供 designer reward。
 
-G0～G4 的冻结结果不在本文复制，统一见 `docs/results/THOUGHT_EVENT_RESULTS.md`。当前下一科学边界见 `PROJECT_STATUS.md` 与 `SCIENTIFIC_ISSUES.md`。
+G0～G4 与 SG-30 的冻结结果不在本文复制，统一见 `docs/results/THOUGHT_EVENT_RESULTS.md`。SG-30 只关闭 controlled-value、预分离 temporal loci 的 bounded attribution，不关闭 multi-history/general attribution。当前下一科学边界见 `PROJECT_STATUS.md` 与 `SCIENTIFIC_ISSUES.md`。
 
 ## 12. 文档边界
 

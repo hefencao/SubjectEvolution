@@ -1,0 +1,947 @@
+{
+  "schema": "se-subject-vm-controlled-value-temporal-attribution-sg30-assessment-v1",
+  "status": "QUALIFIED-CONTROLLED-VALUE-GRAPH-NATIVE-TEMPORAL-ATTRIBUTION",
+  "formal": true,
+  "qualified": true,
+  "source_count": 8,
+  "qualified_source_count": 7,
+  "required_source_count": 7,
+  "sources": [
+    {
+      "seed": 271394956,
+      "qualified": true,
+      "recodings": {
+        "move-pair": {
+          "qualified": true,
+          "first_feedback_prehistory_exact_between_causal_worlds": true,
+          "full_training_history_expected_to_diverge_after_learning": true,
+          "worlds": {
+            "stage-a": {
+              "qualified": true,
+              "causal_gain": 0.48415679892929553,
+              "noncausal_gain": -0.07294516691333541,
+              "attribution_margin": 0.5571019658426309,
+              "causal_edge_alignment": 1.064323315396905,
+              "noncausal_edge_alignment": -0.18223755628423532,
+              "pair_action_exposure_fraction": 0.9964192708333334,
+              "holder_shuffle_causal_gain": 0.02289485461752494,
+              "zero_recall_causal_gain": 0.0,
+              "write_cut_causal_gain": 0.0,
+              "gates": {
+                "pair_exposure": true,
+                "terminal_thought_recall": true,
+                "causal_gain": true,
+                "noncausal_gain": true,
+                "attribution_margin": true,
+                "causal_edge_alignment": true,
+                "holder_shuffle": true,
+                "zero_recall": true,
+                "write_cut": true
+              },
+              "noncausal_stage": "stage-b"
+            },
+            "stage-b": {
+              "qualified": true,
+              "causal_gain": 0.4893289050310692,
+              "noncausal_gain": 0.013576995663994285,
+              "attribution_margin": 0.4757519093670749,
+              "causal_edge_alignment": 1.2448365557938814,
+              "noncausal_edge_alignment": 0.026034700218588114,
+              "pair_action_exposure_fraction": 0.9944661458333334,
+              "holder_shuffle_causal_gain": -0.00622112178888079,
+              "zero_recall_causal_gain": 0.0,
+              "write_cut_causal_gain": 0.0,
+              "gates": {
+                "pair_exposure": true,
+                "terminal_thought_recall": true,
+                "causal_gain": true,
+                "noncausal_gain": true,
+                "attribution_margin": true,
+                "causal_edge_alignment": true,
+                "holder_shuffle": true,
+                "zero_recall": true,
+                "write_cut": true
+              },
+              "noncausal_stage": "stage-a"
+            }
+          }
+        },
+        "state-pair": {
+          "qualified": true,
+          "first_feedback_prehistory_exact_between_causal_worlds": true,
+          "full_training_history_expected_to_diverge_after_learning": true,
+          "worlds": {
+            "stage-a": {
+              "qualified": true,
+              "causal_gain": 0.48383796104866883,
+              "noncausal_gain": -0.13799112866641172,
+              "attribution_margin": 0.6218290897150806,
+              "causal_edge_alignment": 1.055498887784779,
+              "noncausal_edge_alignment": -0.314223108580336,
+              "pair_action_exposure_fraction": 0.9977213541666666,
+              "holder_shuffle_causal_gain": 0.06491166635733436,
+              "zero_recall_causal_gain": 0.0,
+              "write_cut_causal_gain": 0.0,
+              "gates": {
+                "pair_exposure": true,
+                "terminal_thought_recall": true,
+                "causal_gain": true,
+                "noncausal_gain": true,
+                "attribution_margin": true,
+                "causal_edge_alignment": true,
+                "holder_shuffle": true,
+                "zero_recall": true,
+                "write_cut": true
+              },
+              "noncausal_stage": "stage-b"
+            },
+            "stage-b": {
+              "qualified": true,
+              "causal_gain": 0.48937476769297705,
+              "noncausal_gain": -0.00915949763412649,
+              "attribution_margin": 0.49853426532710354,
+              "causal_edge_alignment": 1.2435742234811187,
+              "noncausal_edge_alignment": -0.0136014255695045,
+              "pair_action_exposure_fraction": 0.9967447916666666,
+              "holder_shuffle_causal_gain": -0.0477908209729076,
+              "zero_recall_causal_gain": 0.0,
+              "write_cut_causal_gain": 0.0,
+              "gates": {
+                "pair_exposure": true,
+                "terminal_thought_recall": true,
+                "causal_gain": true,
+                "noncausal_gain": true,
+                "attribution_margin": true,
+                "causal_edge_alignment": true,
+                "holder_shuffle": true,
+                "zero_recall": true,
+                "write_cut": true
+              },
+              "noncausal_stage": "stage-a"
+            }
+          }
+        }
+      }
+    },
+    {
+      "seed": 1926619683,
+      "qualified": true,
+      "recodings": {
+        "move-pair": {
+          "qualified": true,
+          "first_feedback_prehistory_exact_between_causal_worlds": true,
+          "full_training_history_expected_to_diverge_after_learning": true,
+          "worlds": {
+            "stage-a": {
+              "qualified": true,
+              "causal_gain": 0.48270014566101715,
+              "noncausal_gain": -0.041989033349796534,
+              "attribution_margin": 0.5246891790108137,
+              "causal_edge_alignment": 1.0522677656263113,
+              "noncausal_edge_alignment": -0.12053961562924087,
+              "pair_action_exposure_fraction": 0.9977213541666666,
+              "holder_shuffle_causal_gain": -0.09140790983995833,
+              "zero_recall_causal_gain": 0.0,
+              "write_cut_causal_gain": 0.0,
+              "gates": {
+                "pair_exposure": true,
+                "terminal_thought_recall": true,
+                "causal_gain": true,
+                "noncausal_gain": true,
+                "attribution_margin": true,
+                "causal_edge_alignment": true,
+                "holder_shuffle": true,
+                "zero_recall": true,
+                "write_cut": true
+              },
+              "noncausal_stage": "stage-b"
+            },
+            "stage-b": {
+              "qualified": true,
+              "causal_gain": 0.48821079635119846,
+              "noncausal_gain": 0.059724673453846244,
+              "attribution_margin": 0.4284861228973522,
+              "causal_edge_alignment": 1.2142421277239919,
+              "noncausal_edge_alignment": 0.10827907163184136,
+              "pair_action_exposure_fraction": 0.9977213541666666,
+              "holder_shuffle_causal_gain": -0.12020733814916962,
+              "zero_recall_causal_gain": 0.0,
+              "write_cut_causal_gain": 0.0,
+              "gates": {
+                "pair_exposure": true,
+                "terminal_thought_recall": true,
+                "causal_gain": true,
+                "noncausal_gain": true,
+                "attribution_margin": true,
+                "causal_edge_alignment": true,
+                "holder_shuffle": true,
+                "zero_recall": true,
+                "write_cut": true
+              },
+              "noncausal_stage": "stage-a"
+            }
+          }
+        },
+        "state-pair": {
+          "qualified": true,
+          "first_feedback_prehistory_exact_between_causal_worlds": true,
+          "full_training_history_expected_to_diverge_after_learning": true,
+          "worlds": {
+            "stage-a": {
+              "qualified": true,
+              "causal_gain": 0.4830681790796797,
+              "noncausal_gain": -0.043273101371884004,
+              "attribution_margin": 0.5263412804515637,
+              "causal_edge_alignment": 1.057085309177637,
+              "noncausal_edge_alignment": -0.12355533399386331,
+              "pair_action_exposure_fraction": 0.998046875,
+              "holder_shuffle_causal_gain": -0.034966947360141,
+              "zero_recall_causal_gain": 0.0,
+              "write_cut_causal_gain": 0.0,
+              "gates": {
+                "pair_exposure": true,
+                "terminal_thought_recall": true,
+                "causal_gain": true,
+                "noncausal_gain": true,
+                "attribution_margin": true,
+                "causal_edge_alignment": true,
+                "holder_shuffle": true,
+                "zero_recall": true,
+                "write_cut": true
+              },
+              "noncausal_stage": "stage-b"
+            },
+            "stage-b": {
+              "qualified": true,
+              "causal_gain": 0.4875635495666737,
+              "noncausal_gain": 0.0397771750855499,
+              "attribution_margin": 0.4477863744811238,
+              "causal_edge_alignment": 1.2081563482061028,
+              "noncausal_edge_alignment": 0.06309533870080486,
+              "pair_action_exposure_fraction": 0.9983723958333334,
+              "holder_shuffle_causal_gain": -0.05556399512851545,
+              "zero_recall_causal_gain": 0.0,
+              "write_cut_causal_gain": 0.0,
+              "gates": {
+                "pair_exposure": true,
+                "terminal_thought_recall": true,
+                "causal_gain": true,
+                "noncausal_gain": true,
+                "attribution_margin": true,
+                "causal_edge_alignment": true,
+                "holder_shuffle": true,
+                "zero_recall": true,
+                "write_cut": true
+              },
+              "noncausal_stage": "stage-a"
+            }
+          }
+        }
+      }
+    },
+    {
+      "seed": 556484608,
+      "qualified": true,
+      "recodings": {
+        "move-pair": {
+          "qualified": true,
+          "first_feedback_prehistory_exact_between_causal_worlds": true,
+          "full_training_history_expected_to_diverge_after_learning": true,
+          "worlds": {
+            "stage-a": {
+              "qualified": true,
+              "causal_gain": 0.4807212212128712,
+              "noncausal_gain": -0.03763731070251353,
+              "attribution_margin": 0.5183585319153847,
+              "causal_edge_alignment": 1.0572910020127892,
+              "noncausal_edge_alignment": -0.09571669762954116,
+              "pair_action_exposure_fraction": 0.9967447916666666,
+              "holder_shuffle_causal_gain": 0.05293619084222789,
+              "zero_recall_causal_gain": 0.0,
+              "write_cut_causal_gain": 0.0,
+              "gates": {
+                "pair_exposure": true,
+                "terminal_thought_recall": true,
+                "causal_gain": true,
+                "noncausal_gain": true,
+                "attribution_margin": true,
+                "causal_edge_alignment": true,
+                "holder_shuffle": true,
+                "zero_recall": true,
+                "write_cut": true
+              },
+              "noncausal_stage": "stage-b"
+            },
+            "stage-b": {
+              "qualified": true,
+              "causal_gain": 0.49086360785733707,
+              "noncausal_gain": -0.0688663491539967,
+              "attribution_margin": 0.5597299570113338,
+              "causal_edge_alignment": 1.3144817259162664,
+              "noncausal_edge_alignment": -0.15087584417779,
+              "pair_action_exposure_fraction": 0.9957682291666666,
+              "holder_shuffle_causal_gain": -0.023430130378539915,
+              "zero_recall_causal_gain": 0.0,
+              "write_cut_causal_gain": 0.0,
+              "gates": {
+                "pair_exposure": true,
+                "terminal_thought_recall": true,
+                "causal_gain": true,
+                "noncausal_gain": true,
+                "attribution_margin": true,
+                "causal_edge_alignment": true,
+                "holder_shuffle": true,
+                "zero_recall": true,
+                "write_cut": true
+              },
+              "noncausal_stage": "stage-a"
+            }
+          }
+        },
+        "state-pair": {
+          "qualified": true,
+          "first_feedback_prehistory_exact_between_causal_worlds": true,
+          "full_training_history_expected_to_diverge_after_learning": true,
+          "worlds": {
+            "stage-a": {
+              "qualified": true,
+              "causal_gain": 0.4811898215025362,
+              "noncausal_gain": -0.055510183761164344,
+              "attribution_margin": 0.5367000052637005,
+              "causal_edge_alignment": 1.0620522070676088,
+              "noncausal_edge_alignment": -0.1004245625808835,
+              "pair_action_exposure_fraction": 0.9973958333333334,
+              "holder_shuffle_causal_gain": 0.018114192270838103,
+              "zero_recall_causal_gain": 0.0,
+              "write_cut_causal_gain": 0.0,
+              "gates": {
+                "pair_exposure": true,
+                "terminal_thought_recall": true,
+                "causal_gain": true,
+                "noncausal_gain": true,
+                "attribution_margin": true,
+                "causal_edge_alignment": true,
+                "holder_shuffle": true,
+                "zero_recall": true,
+                "write_cut": true
+              },
+              "noncausal_stage": "stage-b"
+            },
+            "stage-b": {
+              "qualified": true,
+              "causal_gain": 0.49023649227246757,
+              "noncausal_gain": 0.03422085564648514,
+              "attribution_margin": 0.45601563662598243,
+              "causal_edge_alignment": 1.2896905727684498,
+              "noncausal_edge_alignment": 0.021242784336209297,
+              "pair_action_exposure_fraction": 0.9967447916666666,
+              "holder_shuffle_causal_gain": 0.0903183361450034,
+              "zero_recall_causal_gain": 0.0,
+              "write_cut_causal_gain": 0.0,
+              "gates": {
+                "pair_exposure": true,
+                "terminal_thought_recall": true,
+                "causal_gain": true,
+                "noncausal_gain": true,
+                "attribution_margin": true,
+                "causal_edge_alignment": true,
+                "holder_shuffle": true,
+                "zero_recall": true,
+                "write_cut": true
+              },
+              "noncausal_stage": "stage-a"
+            }
+          }
+        }
+      }
+    },
+    {
+      "seed": 1644758577,
+      "qualified": true,
+      "recodings": {
+        "move-pair": {
+          "qualified": true,
+          "first_feedback_prehistory_exact_between_causal_worlds": true,
+          "full_training_history_expected_to_diverge_after_learning": true,
+          "worlds": {
+            "stage-a": {
+              "qualified": true,
+              "causal_gain": 0.48467507584008684,
+              "noncausal_gain": 0.01650302096603906,
+              "attribution_margin": 0.4681720548740478,
+              "causal_edge_alignment": 1.0691244835034013,
+              "noncausal_edge_alignment": 0.039568983294884674,
+              "pair_action_exposure_fraction": 0.9957682291666666,
+              "holder_shuffle_causal_gain": 0.007247621547165073,
+              "zero_recall_causal_gain": 0.0,
+              "write_cut_causal_gain": 0.0,
+              "gates": {
+                "pair_exposure": true,
+                "terminal_thought_recall": true,
+                "causal_gain": true,
+                "noncausal_gain": true,
+                "attribution_margin": true,
+                "causal_edge_alignment": true,
+                "holder_shuffle": true,
+                "zero_recall": true,
+                "write_cut": true
+              },
+              "noncausal_stage": "stage-b"
+            },
+            "stage-b": {
+              "qualified": true,
+              "causal_gain": 0.48823175836823773,
+              "noncausal_gain": -0.028742182755148615,
+              "attribution_margin": 0.5169739411233863,
+              "causal_edge_alignment": 1.2507482878863811,
+              "noncausal_edge_alignment": -0.053740732324513374,
+              "pair_action_exposure_fraction": 0.9957682291666666,
+              "holder_shuffle_causal_gain": 0.0961295510357002,
+              "zero_recall_causal_gain": 0.0,
+              "write_cut_causal_gain": 0.0,
+              "gates": {
+                "pair_exposure": true,
+                "terminal_thought_recall": true,
+                "causal_gain": true,
+                "noncausal_gain": true,
+                "attribution_margin": true,
+                "causal_edge_alignment": true,
+                "holder_shuffle": true,
+                "zero_recall": true,
+                "write_cut": true
+              },
+              "noncausal_stage": "stage-a"
+            }
+          }
+        },
+        "state-pair": {
+          "qualified": true,
+          "first_feedback_prehistory_exact_between_causal_worlds": true,
+          "full_training_history_expected_to_diverge_after_learning": true,
+          "worlds": {
+            "stage-a": {
+              "qualified": true,
+              "causal_gain": 0.48473152269176245,
+              "noncausal_gain": 0.015548470847066342,
+              "attribution_margin": 0.4691830518446961,
+              "causal_edge_alignment": 1.0643674228340387,
+              "noncausal_edge_alignment": 0.048946069087833166,
+              "pair_action_exposure_fraction": 0.99609375,
+              "holder_shuffle_causal_gain": 0.003413686721495335,
+              "zero_recall_causal_gain": 0.0,
+              "write_cut_causal_gain": 0.0,
+              "gates": {
+                "pair_exposure": true,
+                "terminal_thought_recall": true,
+                "causal_gain": true,
+                "noncausal_gain": true,
+                "attribution_margin": true,
+                "causal_edge_alignment": true,
+                "holder_shuffle": true,
+                "zero_recall": true,
+                "write_cut": true
+              },
+              "noncausal_stage": "stage-b"
+            },
+            "stage-b": {
+              "qualified": true,
+              "causal_gain": 0.4868866811849054,
+              "noncausal_gain": -0.04820054054758727,
+              "attribution_margin": 0.5350872217324927,
+              "causal_edge_alignment": 1.2467298335395753,
+              "noncausal_edge_alignment": -0.07782988902181387,
+              "pair_action_exposure_fraction": 0.9964192708333334,
+              "holder_shuffle_causal_gain": 0.0077397381404052945,
+              "zero_recall_causal_gain": 0.0,
+              "write_cut_causal_gain": 0.0,
+              "gates": {
+                "pair_exposure": true,
+                "terminal_thought_recall": true,
+                "causal_gain": true,
+                "noncausal_gain": true,
+                "attribution_margin": true,
+                "causal_edge_alignment": true,
+                "holder_shuffle": true,
+                "zero_recall": true,
+                "write_cut": true
+              },
+              "noncausal_stage": "stage-a"
+            }
+          }
+        }
+      }
+    },
+    {
+      "seed": 491476836,
+      "qualified": true,
+      "recodings": {
+        "move-pair": {
+          "qualified": true,
+          "first_feedback_prehistory_exact_between_causal_worlds": true,
+          "full_training_history_expected_to_diverge_after_learning": true,
+          "worlds": {
+            "stage-a": {
+              "qualified": true,
+              "causal_gain": 0.48221995339580304,
+              "noncausal_gain": 0.06543365959848546,
+              "attribution_margin": 0.4167862937973176,
+              "causal_edge_alignment": 1.0291770650073886,
+              "noncausal_edge_alignment": 0.09591125685255975,
+              "pair_action_exposure_fraction": 0.9947916666666666,
+              "holder_shuffle_causal_gain": -0.025674944157808133,
+              "zero_recall_causal_gain": 0.0,
+              "write_cut_causal_gain": 0.0,
+              "gates": {
+                "pair_exposure": true,
+                "terminal_thought_recall": true,
+                "causal_gain": true,
+                "noncausal_gain": true,
+                "attribution_margin": true,
+                "causal_edge_alignment": true,
+                "holder_shuffle": true,
+                "zero_recall": true,
+                "write_cut": true
+              },
+              "noncausal_stage": "stage-b"
+            },
+            "stage-b": {
+              "qualified": true,
+              "causal_gain": 0.4884058153219216,
+              "noncausal_gain": -0.005560811674953259,
+              "attribution_margin": 0.4939666269968749,
+              "causal_edge_alignment": 1.2130376128479838,
+              "noncausal_edge_alignment": -0.01705751894041896,
+              "pair_action_exposure_fraction": 0.9947916666666666,
+              "holder_shuffle_causal_gain": 0.14594070979488538,
+              "zero_recall_causal_gain": 0.0,
+              "write_cut_causal_gain": 0.0,
+              "gates": {
+                "pair_exposure": true,
+                "terminal_thought_recall": true,
+                "causal_gain": true,
+                "noncausal_gain": true,
+                "attribution_margin": true,
+                "causal_edge_alignment": true,
+                "holder_shuffle": true,
+                "zero_recall": true,
+                "write_cut": true
+              },
+              "noncausal_stage": "stage-a"
+            }
+          }
+        },
+        "state-pair": {
+          "qualified": true,
+          "first_feedback_prehistory_exact_between_causal_worlds": true,
+          "full_training_history_expected_to_diverge_after_learning": true,
+          "worlds": {
+            "stage-a": {
+              "qualified": true,
+              "causal_gain": 0.48211276310488693,
+              "noncausal_gain": 0.09928474532349929,
+              "attribution_margin": 0.38282801778138764,
+              "causal_edge_alignment": 1.0316913705319166,
+              "noncausal_edge_alignment": 0.1766494846669957,
+              "pair_action_exposure_fraction": 0.9957682291666666,
+              "holder_shuffle_causal_gain": -0.007135171287614206,
+              "zero_recall_causal_gain": 0.0,
+              "write_cut_causal_gain": 0.0,
+              "gates": {
+                "pair_exposure": true,
+                "terminal_thought_recall": true,
+                "causal_gain": true,
+                "noncausal_gain": true,
+                "attribution_margin": true,
+                "causal_edge_alignment": true,
+                "holder_shuffle": true,
+                "zero_recall": true,
+                "write_cut": true
+              },
+              "noncausal_stage": "stage-b"
+            },
+            "stage-b": {
+              "qualified": true,
+              "causal_gain": 0.4881747932056796,
+              "noncausal_gain": -0.032930039857991866,
+              "attribution_margin": 0.5211048330636714,
+              "causal_edge_alignment": 1.1987938424572349,
+              "noncausal_edge_alignment": -0.05428209429373965,
+              "pair_action_exposure_fraction": 0.99609375,
+              "holder_shuffle_causal_gain": 0.10337520048694226,
+              "zero_recall_causal_gain": 0.0,
+              "write_cut_causal_gain": 0.0,
+              "gates": {
+                "pair_exposure": true,
+                "terminal_thought_recall": true,
+                "causal_gain": true,
+                "noncausal_gain": true,
+                "attribution_margin": true,
+                "causal_edge_alignment": true,
+                "holder_shuffle": true,
+                "zero_recall": true,
+                "write_cut": true
+              },
+              "noncausal_stage": "stage-a"
+            }
+          }
+        }
+      }
+    },
+    {
+      "seed": 931496909,
+      "qualified": true,
+      "recodings": {
+        "move-pair": {
+          "qualified": true,
+          "first_feedback_prehistory_exact_between_causal_worlds": true,
+          "full_training_history_expected_to_diverge_after_learning": true,
+          "worlds": {
+            "stage-a": {
+              "qualified": true,
+              "causal_gain": 0.48316212821587234,
+              "noncausal_gain": -0.05219911301310087,
+              "attribution_margin": 0.5353612412289732,
+              "causal_edge_alignment": 1.0473238844424486,
+              "noncausal_edge_alignment": -0.11962710303487256,
+              "pair_action_exposure_fraction": 0.9954427083333334,
+              "holder_shuffle_causal_gain": -0.09385122018680281,
+              "zero_recall_causal_gain": 0.0,
+              "write_cut_causal_gain": 0.0,
+              "gates": {
+                "pair_exposure": true,
+                "terminal_thought_recall": true,
+                "causal_gain": true,
+                "noncausal_gain": true,
+                "attribution_margin": true,
+                "causal_edge_alignment": true,
+                "holder_shuffle": true,
+                "zero_recall": true,
+                "write_cut": true
+              },
+              "noncausal_stage": "stage-b"
+            },
+            "stage-b": {
+              "qualified": true,
+              "causal_gain": 0.48958619326244157,
+              "noncausal_gain": 0.07206798756216182,
+              "attribution_margin": 0.41751820570027975,
+              "causal_edge_alignment": 1.2511370591819286,
+              "noncausal_edge_alignment": 0.1709916068939492,
+              "pair_action_exposure_fraction": 0.9954427083333334,
+              "holder_shuffle_causal_gain": -0.03645855452545399,
+              "zero_recall_causal_gain": 0.0,
+              "write_cut_causal_gain": 0.0,
+              "gates": {
+                "pair_exposure": true,
+                "terminal_thought_recall": true,
+                "causal_gain": true,
+                "noncausal_gain": true,
+                "attribution_margin": true,
+                "causal_edge_alignment": true,
+                "holder_shuffle": true,
+                "zero_recall": true,
+                "write_cut": true
+              },
+              "noncausal_stage": "stage-a"
+            }
+          }
+        },
+        "state-pair": {
+          "qualified": true,
+          "first_feedback_prehistory_exact_between_causal_worlds": true,
+          "full_training_history_expected_to_diverge_after_learning": true,
+          "worlds": {
+            "stage-a": {
+              "qualified": true,
+              "causal_gain": 0.48320246902482367,
+              "noncausal_gain": -0.048453555661307046,
+              "attribution_margin": 0.5316560246861307,
+              "causal_edge_alignment": 1.0499380147084594,
+              "noncausal_edge_alignment": -0.10142211825586855,
+              "pair_action_exposure_fraction": 0.9973958333333334,
+              "holder_shuffle_causal_gain": -0.11759690320169952,
+              "zero_recall_causal_gain": 0.0,
+              "write_cut_causal_gain": 0.0,
+              "gates": {
+                "pair_exposure": true,
+                "terminal_thought_recall": true,
+                "causal_gain": true,
+                "noncausal_gain": true,
+                "attribution_margin": true,
+                "causal_edge_alignment": true,
+                "holder_shuffle": true,
+                "zero_recall": true,
+                "write_cut": true
+              },
+              "noncausal_stage": "stage-b"
+            },
+            "stage-b": {
+              "qualified": true,
+              "causal_gain": 0.48928684364267017,
+              "noncausal_gain": 0.015933414279546976,
+              "attribution_margin": 0.4733534293631232,
+              "causal_edge_alignment": 1.2661042446270585,
+              "noncausal_edge_alignment": 0.06424594653071836,
+              "pair_action_exposure_fraction": 0.9951171875,
+              "holder_shuffle_causal_gain": -0.0046500075552065034,
+              "zero_recall_causal_gain": 0.0,
+              "write_cut_causal_gain": 0.0,
+              "gates": {
+                "pair_exposure": true,
+                "terminal_thought_recall": true,
+                "causal_gain": true,
+                "noncausal_gain": true,
+                "attribution_margin": true,
+                "causal_edge_alignment": true,
+                "holder_shuffle": true,
+                "zero_recall": true,
+                "write_cut": true
+              },
+              "noncausal_stage": "stage-a"
+            }
+          }
+        }
+      }
+    },
+    {
+      "seed": 1095288289,
+      "qualified": false,
+      "recodings": {
+        "move-pair": {
+          "qualified": true,
+          "first_feedback_prehistory_exact_between_causal_worlds": true,
+          "full_training_history_expected_to_diverge_after_learning": true,
+          "worlds": {
+            "stage-a": {
+              "qualified": true,
+              "causal_gain": 0.4813600990027743,
+              "noncausal_gain": 0.008766539200204204,
+              "attribution_margin": 0.4725935598025701,
+              "causal_edge_alignment": 1.0298484982922673,
+              "noncausal_edge_alignment": 0.004101541708223522,
+              "pair_action_exposure_fraction": 0.9967447916666666,
+              "holder_shuffle_causal_gain": -0.05246287621575452,
+              "zero_recall_causal_gain": 0.0,
+              "write_cut_causal_gain": 0.0,
+              "gates": {
+                "pair_exposure": true,
+                "terminal_thought_recall": true,
+                "causal_gain": true,
+                "noncausal_gain": true,
+                "attribution_margin": true,
+                "causal_edge_alignment": true,
+                "holder_shuffle": true,
+                "zero_recall": true,
+                "write_cut": true
+              },
+              "noncausal_stage": "stage-b"
+            },
+            "stage-b": {
+              "qualified": true,
+              "causal_gain": 0.48870343729354715,
+              "noncausal_gain": -0.04949084815393706,
+              "attribution_margin": 0.5381942854474842,
+              "causal_edge_alignment": 1.21889528632164,
+              "noncausal_edge_alignment": -0.09741731634130701,
+              "pair_action_exposure_fraction": 0.99609375,
+              "holder_shuffle_causal_gain": 0.11657241904415383,
+              "zero_recall_causal_gain": 0.0,
+              "write_cut_causal_gain": 0.0,
+              "gates": {
+                "pair_exposure": true,
+                "terminal_thought_recall": true,
+                "causal_gain": true,
+                "noncausal_gain": true,
+                "attribution_margin": true,
+                "causal_edge_alignment": true,
+                "holder_shuffle": true,
+                "zero_recall": true,
+                "write_cut": true
+              },
+              "noncausal_stage": "stage-a"
+            }
+          }
+        },
+        "state-pair": {
+          "qualified": false,
+          "first_feedback_prehistory_exact_between_causal_worlds": true,
+          "full_training_history_expected_to_diverge_after_learning": true,
+          "worlds": {
+            "stage-a": {
+              "qualified": true,
+              "causal_gain": 0.4836484292549127,
+              "noncausal_gain": -0.08438608108272938,
+              "attribution_margin": 0.5680345103376421,
+              "causal_edge_alignment": 1.0459166876971722,
+              "noncausal_edge_alignment": -0.19224671320989728,
+              "pair_action_exposure_fraction": 0.99609375,
+              "holder_shuffle_causal_gain": -0.03975209532666779,
+              "zero_recall_causal_gain": 0.0,
+              "write_cut_causal_gain": 0.0,
+              "gates": {
+                "pair_exposure": true,
+                "terminal_thought_recall": true,
+                "causal_gain": true,
+                "noncausal_gain": true,
+                "attribution_margin": true,
+                "causal_edge_alignment": true,
+                "holder_shuffle": true,
+                "zero_recall": true,
+                "write_cut": true
+              },
+              "noncausal_stage": "stage-b"
+            },
+            "stage-b": {
+              "qualified": false,
+              "causal_gain": 0.48894878496150385,
+              "noncausal_gain": -0.07747171477315346,
+              "attribution_margin": 0.5664204997346574,
+              "causal_edge_alignment": 1.2205609967932105,
+              "noncausal_edge_alignment": -0.1332235224545002,
+              "pair_action_exposure_fraction": 0.9921875,
+              "holder_shuffle_causal_gain": 0.20928216335285243,
+              "zero_recall_causal_gain": 0.0,
+              "write_cut_causal_gain": 0.0,
+              "gates": {
+                "pair_exposure": true,
+                "terminal_thought_recall": true,
+                "causal_gain": true,
+                "noncausal_gain": true,
+                "attribution_margin": true,
+                "causal_edge_alignment": true,
+                "holder_shuffle": false,
+                "zero_recall": true,
+                "write_cut": true
+              },
+              "noncausal_stage": "stage-a"
+            }
+          }
+        }
+      }
+    },
+    {
+      "seed": 696819036,
+      "qualified": true,
+      "recodings": {
+        "move-pair": {
+          "qualified": true,
+          "first_feedback_prehistory_exact_between_causal_worlds": true,
+          "full_training_history_expected_to_diverge_after_learning": true,
+          "worlds": {
+            "stage-a": {
+              "qualified": true,
+              "causal_gain": 0.48347757094649435,
+              "noncausal_gain": -0.030505291784040156,
+              "attribution_margin": 0.5139828627305345,
+              "causal_edge_alignment": 1.0576319638639688,
+              "noncausal_edge_alignment": -0.08027337631210685,
+              "pair_action_exposure_fraction": 0.9967447916666666,
+              "holder_shuffle_causal_gain": -0.11626633441520923,
+              "zero_recall_causal_gain": 0.0,
+              "write_cut_causal_gain": 0.0,
+              "gates": {
+                "pair_exposure": true,
+                "terminal_thought_recall": true,
+                "causal_gain": true,
+                "noncausal_gain": true,
+                "attribution_margin": true,
+                "causal_edge_alignment": true,
+                "holder_shuffle": true,
+                "zero_recall": true,
+                "write_cut": true
+              },
+              "noncausal_stage": "stage-b"
+            },
+            "stage-b": {
+              "qualified": true,
+              "causal_gain": 0.489242673457167,
+              "noncausal_gain": 0.02171382328889382,
+              "attribution_margin": 0.46752885016827317,
+              "causal_edge_alignment": 1.215467724017799,
+              "noncausal_edge_alignment": 0.04680437099887058,
+              "pair_action_exposure_fraction": 0.9957682291666666,
+              "holder_shuffle_causal_gain": -0.034157811693479256,
+              "zero_recall_causal_gain": 0.0,
+              "write_cut_causal_gain": 0.0,
+              "gates": {
+                "pair_exposure": true,
+                "terminal_thought_recall": true,
+                "causal_gain": true,
+                "noncausal_gain": true,
+                "attribution_margin": true,
+                "causal_edge_alignment": true,
+                "holder_shuffle": true,
+                "zero_recall": true,
+                "write_cut": true
+              },
+              "noncausal_stage": "stage-a"
+            }
+          }
+        },
+        "state-pair": {
+          "qualified": true,
+          "first_feedback_prehistory_exact_between_causal_worlds": true,
+          "full_training_history_expected_to_diverge_after_learning": true,
+          "worlds": {
+            "stage-a": {
+              "qualified": true,
+              "causal_gain": 0.48328450669256884,
+              "noncausal_gain": -0.02437264252780752,
+              "attribution_margin": 0.5076571492203763,
+              "causal_edge_alignment": 1.057620968669653,
+              "noncausal_edge_alignment": -0.06367722293362021,
+              "pair_action_exposure_fraction": 0.9977213541666666,
+              "holder_shuffle_causal_gain": -0.06294482782438388,
+              "zero_recall_causal_gain": 0.0,
+              "write_cut_causal_gain": 0.0,
+              "gates": {
+                "pair_exposure": true,
+                "terminal_thought_recall": true,
+                "causal_gain": true,
+                "noncausal_gain": true,
+                "attribution_margin": true,
+                "causal_edge_alignment": true,
+                "holder_shuffle": true,
+                "zero_recall": true,
+                "write_cut": true
+              },
+              "noncausal_stage": "stage-b"
+            },
+            "stage-b": {
+              "qualified": true,
+              "causal_gain": 0.48937808235107505,
+              "noncausal_gain": 0.05734142688478827,
+              "attribution_margin": 0.4320366554662868,
+              "causal_edge_alignment": 1.2224907027557492,
+              "noncausal_edge_alignment": 0.0820485876465682,
+              "pair_action_exposure_fraction": 0.9973958333333334,
+              "holder_shuffle_causal_gain": -0.12431026018945235,
+              "zero_recall_causal_gain": 0.0,
+              "write_cut_causal_gain": 0.0,
+              "gates": {
+                "pair_exposure": true,
+                "terminal_thought_recall": true,
+                "causal_gain": true,
+                "noncausal_gain": true,
+                "attribution_margin": true,
+                "causal_edge_alignment": true,
+                "holder_shuffle": true,
+                "zero_recall": true,
+                "write_cut": true
+              },
+              "noncausal_stage": "stage-a"
+            }
+          }
+        }
+      }
+    }
+  ],
+  "controlled_value_middleware_used": true,
+  "evolved_value_qualified": false,
+  "autonomous_temporal_stage_attribution_qualified": true,
+  "unrestricted_historical_thought_event_attribution_qualified": false,
+  "general_reinforcement_learning_qualified": false,
+  "observer_output_enters_subject_path": false,
+  "causal_stage_enters_subject_path": false,
+  "runtime_scientific_mechanism_modified": false
+}
