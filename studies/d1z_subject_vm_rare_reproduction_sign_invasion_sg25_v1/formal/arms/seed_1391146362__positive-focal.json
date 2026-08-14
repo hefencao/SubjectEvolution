@@ -1,0 +1,119 @@
+{
+  "schema": "se-subject-vm-rare-reproduction-sign-invasion-sg25-arm-v1",
+  "study_schema": "se-subject-vm-rare-reproduction-sign-invasion-sg25-study-v1",
+  "seed": 1391146362,
+  "arm": "positive-focal",
+  "parameters": {
+    "seeds": [
+      1391146362
+    ],
+    "founders": 48,
+    "max_entities": 384,
+    "horizon_ticks": 300,
+    "grid_x": 2,
+    "grid_y": 2,
+    "energy_budget_per_tick": 5.6,
+    "fertility_budget_per_tick": 2.8,
+    "acquisition_period_ticks": 4,
+    "acquisition_offset_ticks": 2,
+    "acquisition_duration_ticks": 1,
+    "acquisition_window_resource_budget": 22.4,
+    "baseline_harvest_rate": 0.3,
+    "acquisition_window_harvest_rate": 1.2,
+    "reproduction_period_ticks": 4,
+    "reproduction_offset_ticks": 0,
+    "reproduction_duration_ticks": 1,
+    "season_fertility": 0.5,
+    "off_season_fertility": 0.0,
+    "maintenance_cost": 0.04,
+    "initial_energy": 3.2,
+    "max_energy": 5.0,
+    "initial_fertility": 0.0,
+    "reproduction_threshold": 2.8,
+    "reproduction_cost": 1.4,
+    "feedback_signal_gate": 8.0,
+    "controlled_readout_gate": 1.0,
+    "action_output_gate": 4.0,
+    "edge_bandwidth": 4.0,
+    "mutation_gate_std": 12.0,
+    "mutation_gate_min": -12.0,
+    "mutation_gate_max": 12.0
+  },
+  "founders": {
+    "focal": 8,
+    "resident": 40
+  },
+  "focal_founder_entity_ids": [
+    3,
+    8,
+    10,
+    18,
+    20,
+    32,
+    36,
+    43
+  ],
+  "focal_reproduction_sign": 1.0,
+  "schedule_exact": true,
+  "off_acquisition_attempts": 3324,
+  "off_reproduction_attempts": 0,
+  "gate_inheritance_mismatch": 0,
+  "acquisition_gate_mismatch": 0,
+  "reproduction_gate_mismatch": 0,
+  "births": {
+    "focal": 59,
+    "resident": 195
+  },
+  "attempts": {
+    "acquisition": {
+      "focal": 1794,
+      "resident": 6825
+    },
+    "reproduction": {
+      "focal": 59,
+      "resident": 195
+    }
+  },
+  "successes": {
+    "acquisition": {
+      "focal": 1092,
+      "resident": 4203
+    },
+    "reproduction": {
+      "focal": 59,
+      "resident": 195
+    }
+  },
+  "final_alive": {
+    "focal": 27,
+    "resident": 97
+  },
+  "final_energy_mean": {
+    "focal": 1.5311914431276146,
+    "resident": 2.0125325933559655
+  },
+  "observed_edge_delta_mean": {
+    "acquisition": {
+      "focal": 1.8858885229047802,
+      "resident": 2.078771316912025
+    },
+    "reproduction": {
+      "focal": 0.46634589860008824,
+      "resident": 0.015387376731972104
+    }
+  },
+  "final_edge_delta_mean": {
+    "acquisition": {
+      "focal": 1.8858885229047802,
+      "resident": 2.078771316912025
+    },
+    "reproduction": {
+      "focal": 0.46634589860008824,
+      "resident": 0.015387376731972104
+    }
+  },
+  "final_log_focal_resident_expansion": -1.2788741124990537,
+  "birth_log_focal_resident_expansion": -1.2548928947531928,
+  "reproduction_attempt_log_focal_resident_expansion": -1.2548928947531928,
+  "shared_runtime_changed": false
+}

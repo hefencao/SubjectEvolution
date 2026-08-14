@@ -1,0 +1,423 @@
+{
+  "schema": "se-subject-vm-reproduction-sign-source-decomposition-sg26-v1",
+  "status": "OBSERVER-ATTRIBUTION-PROXIMAL-REPRODUCTION-LEVERAGE-LOST-AFTER-BIRTH",
+  "observer_only": true,
+  "qualified_capability_claim": false,
+  "frozen_sg25_status": "NOT-QUALIFIED-STABLE-CONTROLLED-RARE-REPRODUCTION-SIGN-FITNESS-LANDSCAPE",
+  "all_sources": {
+    "source_count": 8,
+    "birth_composition_effect": {
+      "positive_count": 7,
+      "negative_count": 1,
+      "mean": 0.20695960865463436,
+      "values": [
+        0.041769412876294876,
+        0.23484913187863765,
+        0.255330237810111,
+        -0.030503454293414833,
+        0.5214804280544225,
+        0.18604404360321203,
+        0.39295291407466415,
+        0.05375415523314753
+      ]
+    },
+    "reproduction_attempt_composition_effect": {
+      "positive_count": 7,
+      "negative_count": 1,
+      "mean": 0.20695960865463436,
+      "values": [
+        0.041769412876294876,
+        0.23484913187863765,
+        0.255330237810111,
+        -0.030503454293414833,
+        0.5214804280544225,
+        0.18604404360321203,
+        0.39295291407466415,
+        0.05375415523314753
+      ]
+    },
+    "post_birth_conversion_effect": {
+      "positive_count": 2,
+      "negative_count": 6,
+      "mean": -0.1118992242735056,
+      "values": [
+        -0.20373874082135113,
+        0.17656676468550403,
+        -0.285479439867242,
+        -0.22390382927349384,
+        0.07635657270119789,
+        -0.19170978113888926,
+        -0.18953118524062296,
+        -0.05375415523314753
+      ]
+    },
+    "post_attempt_conversion_effect": {
+      "positive_count": 2,
+      "negative_count": 6,
+      "mean": -0.1118992242735056,
+      "values": [
+        -0.20373874082135113,
+        0.17656676468550403,
+        -0.285479439867242,
+        -0.22390382927349384,
+        0.07635657270119789,
+        -0.19170978113888926,
+        -0.18953118524062296,
+        -0.05375415523314753
+      ]
+    },
+    "reproduction_final_role_gap_shift": {
+      "positive_count": 8,
+      "negative_count": 0,
+      "mean": 0.42195509809781007,
+      "values": [
+        0.35503268291403417,
+        0.3936092429124848,
+        0.42872800096906966,
+        0.40663861832351095,
+        0.5219295803673867,
+        0.5325671247299246,
+        0.38612314338554277,
+        0.35101239118052724
+      ]
+    },
+    "acquisition_final_role_gap_shift": {
+      "positive_count": 4,
+      "negative_count": 4,
+      "mean": 0.021938010838765676,
+      "values": [
+        0.05477954207468261,
+        -0.31198719968981314,
+        0.021875197513641753,
+        -0.09108329322599928,
+        -0.14307573167607202,
+        0.652937905543763,
+        0.07021621680719847,
+        -0.07815855063727595
+      ]
+    },
+    "resident_birth_log_effect": {
+      "positive_count": 4,
+      "negative_count": 4,
+      "mean": -0.004219506434310717,
+      "values": [
+        0.004739345363896568,
+        -0.06916335993677201,
+        0.04774176288521523,
+        0.03043713218586323,
+        -0.019950786419348682,
+        -0.03182086661107902,
+        -0.028917677639579656,
+        0.033178398697318603
+      ]
+    },
+    "resident_final_log_effect": {
+      "positive_count": 4,
+      "negative_count": 3,
+      "mean": -0.01101010029059313,
+      "values": [
+        0.028303776162851724,
+        -0.05971923470162231,
+        0.06488762220587481,
+        0.01793770068666725,
+        -0.08659252881596713,
+        0.06989743961737833,
+        -0.1227955774799277,
+        0.0
+      ]
+    }
+  },
+  "grouped_by_frozen_sg25_final_sign": {
+    "positive": {
+      "source_count": 3,
+      "birth_composition_effect": {
+        "positive_count": 3,
+        "negative_count": 0,
+        "mean": 0.3830941580025748,
+        "values": [
+          0.23484913187863765,
+          0.5214804280544225,
+          0.39295291407466415
+        ]
+      },
+      "reproduction_attempt_composition_effect": {
+        "positive_count": 3,
+        "negative_count": 0,
+        "mean": 0.3830941580025748,
+        "values": [
+          0.23484913187863765,
+          0.5214804280544225,
+          0.39295291407466415
+        ]
+      },
+      "post_birth_conversion_effect": {
+        "positive_count": 2,
+        "negative_count": 1,
+        "mean": 0.02113071738202632,
+        "values": [
+          0.17656676468550403,
+          0.07635657270119789,
+          -0.18953118524062296
+        ]
+      },
+      "post_attempt_conversion_effect": {
+        "positive_count": 2,
+        "negative_count": 1,
+        "mean": 0.02113071738202632,
+        "values": [
+          0.17656676468550403,
+          0.07635657270119789,
+          -0.18953118524062296
+        ]
+      },
+      "reproduction_final_role_gap_shift": {
+        "positive_count": 3,
+        "negative_count": 0,
+        "mean": 0.4338873222218047,
+        "values": [
+          0.3936092429124848,
+          0.5219295803673867,
+          0.38612314338554277
+        ]
+      },
+      "acquisition_final_role_gap_shift": {
+        "positive_count": 1,
+        "negative_count": 2,
+        "mean": -0.1282822381862289,
+        "values": [
+          -0.31198719968981314,
+          -0.14307573167607202,
+          0.07021621680719847
+        ]
+      },
+      "resident_birth_log_effect": {
+        "positive_count": 0,
+        "negative_count": 3,
+        "mean": -0.03934394133190012,
+        "values": [
+          -0.06916335993677201,
+          -0.019950786419348682,
+          -0.028917677639579656
+        ]
+      },
+      "resident_final_log_effect": {
+        "positive_count": 0,
+        "negative_count": 3,
+        "mean": -0.08970244699917239,
+        "values": [
+          -0.05971923470162231,
+          -0.08659252881596713,
+          -0.1227955774799277
+        ]
+      }
+    },
+    "nonpositive": {
+      "source_count": 5,
+      "birth_composition_effect": {
+        "positive_count": 4,
+        "negative_count": 1,
+        "mean": 0.10127887904587012,
+        "values": [
+          0.041769412876294876,
+          0.255330237810111,
+          -0.030503454293414833,
+          0.18604404360321203,
+          0.05375415523314753
+        ]
+      },
+      "reproduction_attempt_composition_effect": {
+        "positive_count": 4,
+        "negative_count": 1,
+        "mean": 0.10127887904587012,
+        "values": [
+          0.041769412876294876,
+          0.255330237810111,
+          -0.030503454293414833,
+          0.18604404360321203,
+          0.05375415523314753
+        ]
+      },
+      "post_birth_conversion_effect": {
+        "positive_count": 0,
+        "negative_count": 5,
+        "mean": -0.19171718926682474,
+        "values": [
+          -0.20373874082135113,
+          -0.285479439867242,
+          -0.22390382927349384,
+          -0.19170978113888926,
+          -0.05375415523314753
+        ]
+      },
+      "post_attempt_conversion_effect": {
+        "positive_count": 0,
+        "negative_count": 5,
+        "mean": -0.19171718926682474,
+        "values": [
+          -0.20373874082135113,
+          -0.285479439867242,
+          -0.22390382927349384,
+          -0.19170978113888926,
+          -0.05375415523314753
+        ]
+      },
+      "reproduction_final_role_gap_shift": {
+        "positive_count": 5,
+        "negative_count": 0,
+        "mean": 0.41479576362341336,
+        "values": [
+          0.35503268291403417,
+          0.42872800096906966,
+          0.40663861832351095,
+          0.5325671247299246,
+          0.35101239118052724
+        ]
+      },
+      "acquisition_final_role_gap_shift": {
+        "positive_count": 3,
+        "negative_count": 2,
+        "mean": 0.11207016025376242,
+        "values": [
+          0.05477954207468261,
+          0.021875197513641753,
+          -0.09108329322599928,
+          0.652937905543763,
+          -0.07815855063727595
+        ]
+      },
+      "resident_birth_log_effect": {
+        "positive_count": 4,
+        "negative_count": 1,
+        "mean": 0.016855154504242926,
+        "values": [
+          0.004739345363896568,
+          0.04774176288521523,
+          0.03043713218586323,
+          -0.03182086661107902,
+          0.033178398697318603
+        ]
+      },
+      "resident_final_log_effect": {
+        "positive_count": 4,
+        "negative_count": 0,
+        "mean": 0.03620530773455442,
+        "values": [
+          0.028303776162851724,
+          0.06488762220587481,
+          0.01793770068666725,
+          0.06989743961737833,
+          0.0
+        ]
+      }
+    }
+  },
+  "per_source": [
+    {
+      "seed": 466568027,
+      "sg25_final_positive_invasion_effect": -0.16196932794505625,
+      "birth_composition_effect": 0.041769412876294876,
+      "reproduction_attempt_composition_effect": 0.041769412876294876,
+      "post_birth_conversion_effect": -0.20373874082135113,
+      "post_attempt_conversion_effect": -0.20373874082135113,
+      "reproduction_final_role_gap_shift": 0.35503268291403417,
+      "acquisition_final_role_gap_shift": 0.05477954207468261,
+      "resident_birth_log_effect": 0.004739345363896568,
+      "resident_final_log_effect": 0.028303776162851724,
+      "neutral_sham_focal_placement_log_ratio": -1.466337068793427
+    },
+    {
+      "seed": 1391146362,
+      "sg25_final_positive_invasion_effect": 0.4114158965641417,
+      "birth_composition_effect": 0.23484913187863765,
+      "reproduction_attempt_composition_effect": 0.23484913187863765,
+      "post_birth_conversion_effect": 0.17656676468550403,
+      "post_attempt_conversion_effect": 0.17656676468550403,
+      "reproduction_final_role_gap_shift": 0.3936092429124848,
+      "acquisition_final_role_gap_shift": -0.31198719968981314,
+      "resident_birth_log_effect": -0.06916335993677201,
+      "resident_final_log_effect": -0.05971923470162231,
+      "neutral_sham_focal_placement_log_ratio": -1.6902900090631954
+    },
+    {
+      "seed": 546152122,
+      "sg25_final_positive_invasion_effect": -0.030149202057131008,
+      "birth_composition_effect": 0.255330237810111,
+      "reproduction_attempt_composition_effect": 0.255330237810111,
+      "post_birth_conversion_effect": -0.285479439867242,
+      "post_attempt_conversion_effect": -0.285479439867242,
+      "reproduction_final_role_gap_shift": 0.42872800096906966,
+      "acquisition_final_role_gap_shift": 0.021875197513641753,
+      "resident_birth_log_effect": 0.04774176288521523,
+      "resident_final_log_effect": 0.06488762220587481,
+      "neutral_sham_focal_placement_log_ratio": -1.1564318595569358
+    },
+    {
+      "seed": 1902577949,
+      "sg25_final_positive_invasion_effect": -0.25440728356690867,
+      "birth_composition_effect": -0.030503454293414833,
+      "reproduction_attempt_composition_effect": -0.030503454293414833,
+      "post_birth_conversion_effect": -0.22390382927349384,
+      "post_attempt_conversion_effect": -0.22390382927349384,
+      "reproduction_final_role_gap_shift": 0.40663861832351095,
+      "acquisition_final_role_gap_shift": -0.09108329322599928,
+      "resident_birth_log_effect": 0.03043713218586323,
+      "resident_final_log_effect": 0.01793770068666725,
+      "neutral_sham_focal_placement_log_ratio": -1.7560413866259759
+    },
+    {
+      "seed": 551581054,
+      "sg25_final_positive_invasion_effect": 0.5978370007556204,
+      "birth_composition_effect": 0.5214804280544225,
+      "reproduction_attempt_composition_effect": 0.5214804280544225,
+      "post_birth_conversion_effect": 0.07635657270119789,
+      "post_attempt_conversion_effect": 0.07635657270119789,
+      "reproduction_final_role_gap_shift": 0.5219295803673867,
+      "acquisition_final_role_gap_shift": -0.14307573167607202,
+      "resident_birth_log_effect": -0.019950786419348682,
+      "resident_final_log_effect": -0.08659252881596713,
+      "neutral_sham_focal_placement_log_ratio": -1.791759469228055
+    },
+    {
+      "seed": 386243388,
+      "sg25_final_positive_invasion_effect": -0.005665737535677229,
+      "birth_composition_effect": 0.18604404360321203,
+      "reproduction_attempt_composition_effect": 0.18604404360321203,
+      "post_birth_conversion_effect": -0.19170978113888926,
+      "post_attempt_conversion_effect": -0.19170978113888926,
+      "reproduction_final_role_gap_shift": 0.5325671247299246,
+      "acquisition_final_role_gap_shift": 0.652937905543763,
+      "resident_birth_log_effect": -0.03182086661107902,
+      "resident_final_log_effect": 0.06989743961737833,
+      "neutral_sham_focal_placement_log_ratio": -1.9924301646902063
+    },
+    {
+      "seed": 1004448851,
+      "sg25_final_positive_invasion_effect": 0.2034217288340412,
+      "birth_composition_effect": 0.39295291407466415,
+      "reproduction_attempt_composition_effect": 0.39295291407466415,
+      "post_birth_conversion_effect": -0.18953118524062296,
+      "post_attempt_conversion_effect": -0.18953118524062296,
+      "reproduction_final_role_gap_shift": 0.38612314338554277,
+      "acquisition_final_role_gap_shift": 0.07021621680719847,
+      "resident_birth_log_effect": -0.028917677639579656,
+      "resident_final_log_effect": -0.1227955774799277,
+      "neutral_sham_focal_placement_log_ratio": -1.540445040947149
+    },
+    {
+      "seed": 1565664966,
+      "sg25_final_positive_invasion_effect": 0.0,
+      "birth_composition_effect": 0.05375415523314753,
+      "reproduction_attempt_composition_effect": 0.05375415523314753,
+      "post_birth_conversion_effect": -0.05375415523314753,
+      "post_attempt_conversion_effect": -0.05375415523314753,
+      "reproduction_final_role_gap_shift": 0.35101239118052724,
+      "acquisition_final_role_gap_shift": -0.07815855063727595,
+      "resident_birth_log_effect": 0.033178398697318603,
+      "resident_final_log_effect": 0.0,
+      "neutral_sham_focal_placement_log_ratio": -1.5533484457830569
+    }
+  ],
+  "interpretation_boundary": "Positive reproduction sign has the expected graph response and usually produces proximal focal birth leverage, but that leverage is frequently lost between births and final lineage representation. This localizes the missing conversion stage without qualifying a turnover, competition, or lifecycle owner.",
+  "next_component_boundary": "Replay the frozen SG-25 positive-focal and neutral-sham paths with preregistered age-banded cohort/turnover observers and exact baseline projection. Do not return to newborn provisioning or alter value/feedback/lifecycle parameters.",
+  "shared_runtime_changed": false
+}
