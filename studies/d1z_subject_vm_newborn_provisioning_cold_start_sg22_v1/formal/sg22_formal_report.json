@@ -1,0 +1,87 @@
+{
+  "schema": "se-subject-vm-newborn-provisioning-cold-start-sg22-formal-report-v1",
+  "baseline_main": "133b46e6aee7d3ea3301ec8503b417b92942bb8f",
+  "target": "protocols/targets/subject_vm_newborn_provisioning_cold_start_sg22_v1.json",
+  "formal_seeds": [
+    1718459204,
+    594068237,
+    1469975311,
+    821346955,
+    195046328,
+    1085362744,
+    1532609817,
+    672419830
+  ],
+  "planned_arm_count": 48,
+  "completed_arm_count": 48,
+  "max_workers": 4,
+  "resume_execution_only": true,
+  "source_count": 8,
+  "assessment": {
+    "schema": "se-subject-vm-newborn-provisioning-cold-start-sg22-assessment-v1",
+    "formal": true,
+    "status": "NOT-QUALIFIED-PROVISIONING-SUFFICIENCY",
+    "qualified": false,
+    "compatibility_source_count": 8,
+    "positive_final_increment_sources": 4,
+    "mean_incremental_sham_corrected_log_final_effect": 0.08160061066747085,
+    "mean_incremental_sham_corrected_log_birth_effect": 0.014101386154063242,
+    "per_source": [
+      {
+        "seed": 1718459204,
+        "compatibility_exact": true,
+        "incremental_final_effect": 0.20955828378320351,
+        "incremental_birth_effect": 0.13986411873163868
+      },
+      {
+        "seed": 594068237,
+        "compatibility_exact": true,
+        "incremental_final_effect": 0.6552008463221677,
+        "incremental_birth_effect": 0.23242188669178887
+      },
+      {
+        "seed": 1469975311,
+        "compatibility_exact": true,
+        "incremental_final_effect": 0.1920124333460448,
+        "incremental_birth_effect": 0.04104291154521625
+      },
+      {
+        "seed": 821346955,
+        "compatibility_exact": true,
+        "incremental_final_effect": 0.14211067830922244,
+        "incremental_birth_effect": 0.042552242928875716
+      },
+      {
+        "seed": 195046328,
+        "compatibility_exact": true,
+        "incremental_final_effect": -0.20615675865037247,
+        "incremental_birth_effect": -0.08821041214990133
+      },
+      {
+        "seed": 1085362744,
+        "compatibility_exact": true,
+        "incremental_final_effect": -0.01299308629394852,
+        "incremental_birth_effect": -0.11009432873278624
+      },
+      {
+        "seed": 1532609817,
+        "compatibility_exact": true,
+        "incremental_final_effect": -0.05350358779990044,
+        "incremental_birth_effect": -0.10557797787462334
+      },
+      {
+        "seed": 672419830,
+        "compatibility_exact": true,
+        "incremental_final_effect": -0.27342392367665014,
+        "incremental_birth_effect": -0.03918735190770267
+      }
+    ],
+    "qualification": {
+      "required_compatibility_sources": 8,
+      "minimum_positive_final_increment_sources": 6,
+      "minimum_mean_final_log_increment": 0.05
+    },
+    "physics_control": "parent debit=1.4 and eligibility=2.8 conserved; only 0.27 formerly dissipated energy is reallocated to newborn",
+    "shared_runtime_changed": false
+  }
+}

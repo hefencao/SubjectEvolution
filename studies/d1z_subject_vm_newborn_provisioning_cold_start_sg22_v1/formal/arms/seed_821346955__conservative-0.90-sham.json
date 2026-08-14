@@ -1,0 +1,34 @@
+{
+  "schema": "se-subject-vm-newborn-provisioning-cold-start-sg22-arm-v1",
+  "seed": 821346955,
+  "arm": "conservative-0.90-sham",
+  "variant": "conservative-0.90",
+  "mixed": false,
+  "physics": {
+    "schema": "fixed-conservative-offspring-investment-v3",
+    "parent_debit": 1.399999976158142,
+    "eligibility_requirement": 2.799999952316284,
+    "newborn_endowment": 0.8999999761581421
+  },
+  "founders": {
+    "A": 24,
+    "B": 24
+  },
+  "births": {
+    "A": 106,
+    "B": 132
+  },
+  "final": {
+    "A": 68,
+    "B": 67
+  },
+  "expansion": {
+    "A": 2.8333333333333335,
+    "B": 2.7916666666666665
+  },
+  "B_over_A_birth_ratio": 1.2452830188679245,
+  "B_over_A_final_ratio": 0.9852941176470589,
+  "schedule_exact": true,
+  "mutation_enabled": false,
+  "shared_runtime_changed": false
+}

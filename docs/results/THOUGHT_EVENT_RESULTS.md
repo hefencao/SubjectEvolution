@@ -907,3 +907,12 @@ SG-21 在 mutation-off 的同一个 SG-18 world 中混合 24 个 acquisition-pos
 8-source formal 中 reproduction-positive 的 proximate birth leverage 通过：7/8 source 的 sham-corrected log birth effect 为正，mean=`+0.220998`。但 net lineage fitness 未资格：final-descendant expansion 只有 4/8 source 为正，mean corrected log expansion=`+0.095177`，未过 prereg 6/8 与 0.10 门，因此正式 `NOT-QUALIFIED-REPRODUCTION-MARGINAL-LINEAGE-FITNESS-DESPITE-BIRTH-LEVERAGE`。
 
 冻结计数的 observer-only survival accounting 显示 mixed arm joint-positive B 相对 acquisition-only A 的 pooled birth ratio=`1.3113`、final ratio=`1.1570`、death ratio=`1.3293`；sham 对应=`1.0559/1.0507/1.0439`，sham-corrected log death effect=`+0.2417`。这支持“额外 births 被额外死亡/周转显著抵消”的定位，但不改变 formal qualification。源码审查同时确认当前 legacy reproduction parent debit=1.4、newborn endowment=0.63，且 lifetime learned context-edge delta 出生归零；下一步优先做 debit-conserved offspring-provisioning cold-start component。
+
+
+## SG-22：debit-conserved newborn provisioning cold-start formal
+
+SG-22 针对 SG-21 “更多 births 未稳定转成更多 final descendants”做受控 cold-start component，而不改 feedback/value/opportunity。legacy reproduction 的 parent debit=`1.4`、eligibility requirement=`2.8`、newborn endowment=`0.63`。`conservative-0.63` 使用 fixed conservative offspring-investment，把 investment=`0.63`、overhead=`0.77`、reserve=`1.4` 配成与 legacy 完全相同的 parent debit / eligibility / newborn endowment；`conservative-0.90` 保持 parent debit=`1.4`、eligibility=`2.8`，仅将 investment=`0.90`、overhead=`0.50`，即把原本耗散的 `0.27` 能量转给 newborn，不凭空增加世界能量、不降低亲本繁殖代价。每个 schema 都使用 SG-21 的 mixed/sham lineage competition。
+
+两个 development seed 中 `conservative-0.63` 与 legacy 的 sham-corrected birth/final effects 逐值 exact；`conservative-0.90` 的 final-lineage log effect 相对 compatibility 增量为 `+0.06284 / +0.16840`，因此在 formal 前预注册 8 个新 seed：compatibility 必须 8/8 exact，provisioned-minus-compatibility final effect 至少6/8 source为正且均值增量≥`+0.05`。
+
+48-arm formal 完成后 compatibility=`8/8` exact；provisioned final-lineage log effect 的 pooled mean increment=`+0.08160061066747085`，但只有 `4/8` source 为正；mean incremental birth effect=`+0.014101386154063242`。逐 source final increment=`+0.2096,+0.6552,+0.1920,+0.1421,-0.2062,-0.0130,-0.0535,-0.2734`。因此正式状态为 `NOT-QUALIFIED-PROVISIONING-SUFFICIENCY`。合法结论是：将既有耗散能量转为 newborn provisioning 在部分生态轨迹可显著改善 birth→lineage 转换，但**不是跨 source 稳定的充分原因**，不能用 development 两个正 seed 覆盖 formal negative，也不授权继续把 endowment 调高追门。下一步只允许 observer-side 比较正/负 source 的 newborn cold-start、首次 acquisition exposure、turnover/density 等既有 lifecycle owner，再决定是否存在新的可识别 substrate 缺口。
