@@ -8,7 +8,7 @@ SG-30 服从 `docs/迭代/v0.193_主体图统一能力实验重新对齐.md`，�
 
 每个 episode 有两个互相独立、都依赖 ordinary ThoughtEvent recall 的 temporal stage：`stage-a` 与 `stage-b`。两个 stage 都执行普通 8-Action categorical policy，并把 sampled-policy causal eligibility 留在同一 Subject Graph 中。两个 stage 都结束后才产生一次 delayed Objective-Fact。
 
-study world 只在 source 条件层固定：该 delayed consequence 由 `stage-a` 还是 `stage-b` 的已经提交 Action 与该 stage 的普通 cue 共同决定。这个 `causal_stage` bit 不进入 observation、ThoughtEvent、graph、feedback carrier 或 eligibility。相同 seed / recoding / arm 的两个 causal world 在 consequence 生成前必须有 exact 相同的 cue、sampled Action 与 eligibility 历史。
+study world 只在 source 条件层固定：该 delayed consequence 由 `stage-a` 还是 `stage-b` 的已经提交 Action 与该 stage 的普通 cue 共同决定。这个 `causal_stage` bit 不进入 observation、ThoughtEvent、graph、feedback carrier 或 eligibility。相同 seed / recoding / arm 的两个 causal world 在**第一次 delayed consequence 生成前**必须有 exact 相同的 cue、sampled Action 与 eligibility 历史。第一次 feedback 之后，两 world 因合法 lifetime learning 进入不同内部状态，后续 history 允许且预期分叉；不得把这种学习后分叉误判为 causal-stage 泄漏。
 
 因此本门真正问的是：在 value sign 已由 controlled middleware 提供后，existing eligibility + feedback plasticity 能否通过多 episode 的真实相关结构，把 retained learning 集中到 causal temporal locus，而不是固定偏向最近 stage。
 
@@ -44,4 +44,4 @@ Development 只用于冻结 formal effect-size 门，不是正式证据。
 
 ## execution
 
-每个 `seed × recoding × arm × causal-stage` record 独立原子落盘；同一 execution plan 可直接 resume 已完成 record。`--max-workers` 仅控制并发，不改变 subject/episode/source/arm 数。
+每个 `seed × recoding × arm × causal-stage` record 独立原子落盘；execution plan 同时绑定 experiment source SHA，只有同一 source/config/parameters/target identity 才可 resume 已完成 record。`--max-workers` 仅控制并发，不改变 subject/episode/source/arm 数。

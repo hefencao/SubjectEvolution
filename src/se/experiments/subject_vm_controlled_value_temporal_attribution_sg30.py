@@ -792,7 +792,12 @@ def _run_record(
         "plasticity_cost_units": int(plasticity_cost_units),
         "terminal_recall_rows": terminal_recall,
         "expected_terminal_recall_rows_per_stage": int(p.subjects * p.training_episodes),
-        "pre_outcome_history_sha256": hashlib.sha256("|".join(pre_outcome_hashes).encode()).hexdigest(),
+        "first_pre_outcome_history_sha256": pre_outcome_hashes[0],
+        # Subsequent histories are expected to diverge between A/B-causal
+        # worlds after legitimate learning from earlier episodes.  Keep the
+        # full-training digest descriptive only; qualification uses the first
+        # feedback prehistory, where causal_stage has not yet affected state.
+        "training_pre_outcome_history_sha256": hashlib.sha256("|".join(pre_outcome_hashes).encode()).hexdigest(),
         "learned_edge_delta_sha256": hashlib.sha256(np.asarray(learned, dtype=np.float32).tobytes()).hexdigest(),
         "controlled_value_middleware": True,
         "controlled_value_is_evolved_claim": False,
@@ -881,9 +886,12 @@ def _source_assessment(seed: int, records: dict[str, Any], p: Parameters) -> dic
     for recoding in RECODINGS:
         intact_a = records[f"{recoding}|intact|stage-a"]
         intact_b = records[f"{recoding}|intact|stage-b"]
-        pre_feedback_exact = intact_a["pre_outcome_history_sha256"] == intact_b["pre_outcome_history_sha256"]
+        first_pre_feedback_exact = (
+            intact_a["first_pre_outcome_history_sha256"]
+            == intact_b["first_pre_outcome_history_sha256"]
+        )
         worlds: dict[str, Any] = {}
-        recoding_ok = pre_feedback_exact
+        recoding_ok = first_pre_feedback_exact
         for causal_stage, intact in (("stage-a", intact_a), ("stage-b", intact_b)):
             noncausal = "stage-b" if causal_stage == "stage-a" else "stage-a"
             controls = {
@@ -942,7 +950,8 @@ def _source_assessment(seed: int, records: dict[str, Any], p: Parameters) -> dic
             recoding_ok = recoding_ok and world_ok
         recoding_results[recoding] = {
             "qualified": bool(recoding_ok),
-            "pre_feedback_history_exact_between_causal_worlds": bool(pre_feedback_exact),
+            "first_feedback_prehistory_exact_between_causal_worlds": bool(first_pre_feedback_exact),
+            "full_training_history_expected_to_diverge_after_learning": True,
             "worlds": worlds,
         }
         all_qualified = all_qualified and recoding_ok
@@ -1007,6 +1016,7 @@ def run(
         "project_version": __version__,
         "config_file": config_path.name,
         "config_file_sha256": _sha256_file(config_path),
+        "experiment_source_sha256": _sha256_file(Path(__file__).resolve()),
         "parameters": asdict(parameters),
         "recodings": {name: list(pair) for name, pair in RECODINGS.items()},
         "causal_stages": list(CAUSAL_STAGES),

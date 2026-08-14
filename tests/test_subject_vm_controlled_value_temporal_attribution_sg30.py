@@ -35,7 +35,7 @@ def test_sg30_causal_world_bit_does_not_enter_pre_feedback_history() -> None:
         base, seed=p.seeds[0], recoding="move-pair", causal_stage="stage-b",
         arm="intact", p=p,
     )
-    assert a["pre_outcome_history_sha256"] == b["pre_outcome_history_sha256"]
+    assert a["first_pre_outcome_history_sha256"] == b["first_pre_outcome_history_sha256"]
     for record in (a, b):
         assert record["causal_stage_enters_subject_path"] is False
         assert record["subject_path_uses_a7_or_causal_resolver"] is False
@@ -45,7 +45,7 @@ def test_sg30_causal_world_bit_does_not_enter_pre_feedback_history() -> None:
 
 def _synthetic_record(*, causal_gain: float = 0.2, noncausal_gain: float = 0.0, edge: float = 0.2, history: str = "same") -> dict:
     return {
-        "pre_outcome_history_sha256": history,
+        "first_pre_outcome_history_sha256": history,
         "pair_action_exposure_fraction": 1.0,
         "terminal_recall_rows": {"stage-a": 32, "stage-b": 32},
         "expected_terminal_recall_rows_per_stage": 32,
