@@ -37,3 +37,14 @@ def test_source_assessment_is_sign_symmetric_and_sham_corrected():
     assert np.isclose(r['negative_invasion_effect'],0.0)
     assert np.isclose(r['positive_minus_negative_effect'],np.log(2.0))
     assert set(arms)==set(ARMS)
+
+
+def test_frozen_target_is_sign_symmetric_and_not_development_fitted():
+    import json
+    from pathlib import Path
+    t=json.loads(Path('protocols/targets/subject_vm_rare_reproduction_sign_invasion_sg25_v1.json').read_text())
+    assert len(t['formal_seeds'])==8 and t['formal_seeds'] != [33101,33102]
+    assert t['arms']==list(ARMS)
+    assert t['qualification']['minimum_directional_sources']==6
+    assert np.isclose(t['qualification']['minimum_mean_log_effect'],0.10)
+    assert t['development_is_formal_evidence'] is False

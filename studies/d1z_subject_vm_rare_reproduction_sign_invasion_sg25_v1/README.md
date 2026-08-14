@@ -20,3 +20,7 @@ SG-24 证明 frozen SG-19 的 actual second-locus origin 在 source 内 sign res
 ## 阶段
 
 先运行 `33101,33102` development，仅检验结构和 effect 可识别性；development 数值不得用于事后调 formal gate。formal target 必须在 development 后作为独立 commit 冻结。
+
+## Formal target（development 后冻结）
+
+formal seeds 固定为 8-source panel；结构健康要求 `8/8`，pathway health `>=7/8`，方向性要求 `>=6/8` 且 mean log effect `>=0.10`。positive/negative 都必须同时胜过 neutral sham 与 opposite sign；neutral 只有在 positive、negative 两个非零 sign 相对 sham 都稳定有害时才可成为唯一 winner。formal 后禁止改 seed、focal fraction、gate、threshold 或 lifecycle 参数救门。

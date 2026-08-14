@@ -1,0 +1,50 @@
+{
+  "schema": "se-subject-vm-rare-reproduction-sign-invasion-sg25-development-v1",
+  "formal_evidence": false,
+  "seeds": [
+    33101,
+    33102
+  ],
+  "sources": [
+    {
+      "seed": 33101,
+      "structural_health": true,
+      "pathway_health": true,
+      "positive_reproduction_edge_role_gap": 0.284430036206014,
+      "negative_reproduction_edge_role_gap": -0.407237611837419,
+      "positive_invasion_effect": 0.2912250345281251,
+      "negative_invasion_effect": -0.1493313933913094,
+      "positive_minus_negative_effect": 0.4405564279194345,
+      "neutral_sham_final_log_ratio": -1.508896683212223
+    },
+    {
+      "seed": 33102,
+      "structural_health": true,
+      "pathway_health": true,
+      "positive_reproduction_edge_role_gap": 0.41422137087526595,
+      "negative_reproduction_edge_role_gap": -0.313741301994068,
+      "positive_invasion_effect": 0.041672696400568254,
+      "negative_invasion_effect": -0.4669107739597329,
+      "positive_minus_negative_effect": 0.5085834703603012,
+      "neutral_sham_final_log_ratio": -1.289130612666243
+    }
+  ],
+  "structural_health_count": 2,
+  "pathway_health_count": 2,
+  "positive_invasion_effects": [
+    0.2912250345281251,
+    0.041672696400568254
+  ],
+  "negative_invasion_effects": [
+    -0.1493313933913094,
+    -0.4669107739597329
+  ],
+  "positive_minus_negative_effects": [
+    0.4405564279194345,
+    0.5085834703603012
+  ],
+  "mean_positive_invasion_effect": 0.16644886546434667,
+  "mean_negative_invasion_effect": -0.30812108367552116,
+  "mean_positive_minus_negative_effect": 0.47456994913986783,
+  "qualification_boundary": "development only; no formal threshold may be tuned from these values"
+}

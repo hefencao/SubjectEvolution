@@ -1,0 +1,45 @@
+{
+  "schema": "se-subject-vm-rare-reproduction-sign-invasion-sg25-target-v1",
+  "study_schema": "se-subject-vm-rare-reproduction-sign-invasion-sg25-study-v1",
+  "formal": true,
+  "formal_seeds": [
+    466568027,
+    1391146362,
+    546152122,
+    1902577949,
+    551581054,
+    386243388,
+    1004448851,
+    1565664966
+  ],
+  "arms": [
+    "positive-focal",
+    "negative-focal",
+    "neutral-sham"
+  ],
+  "focal_founders": 8,
+  "resident_founders": 40,
+  "focal_fraction": "8/48",
+  "reproduction_gate_magnitude": 1.0,
+  "qualification": {
+    "required_structural_sources": 8,
+    "required_pathway_health_sources": 7,
+    "minimum_directional_sources": 6,
+    "minimum_mean_log_effect": 0.1,
+    "winner_rule": "exactly one of positive, negative, neutral sign candidates may qualify; positive/negative require both sham and opposite-sign contrasts, neutral requires both non-neutral invasions to be harmful"
+  },
+  "source_sha256": "e186d1c2f63634ba33a7d73c42da140b3c924b8328f5f092b65711d5965b279c",
+  "development_report_sha256": "26d149da079ef015c72459523980d1d7930a8922dfdee42fcc2873ecaf9990e6",
+  "development_is_formal_evidence": false,
+  "post_target_retuning_forbidden": [
+    "formal_seeds",
+    "arms",
+    "focal_founders",
+    "reproduction_gate_magnitude",
+    "qualification",
+    "newborn_endowment",
+    "feedback_learning",
+    "opportunity_schedule"
+  ],
+  "interpretation_boundary": "A formal winner would qualify only this controlled rare-focal sign-fitness component, not de-novo value-system formation."
+}
