@@ -78,3 +78,55 @@ def test_sg32_value_scaffold_is_focal_only_and_resident_reproduction_value_is_ne
         assert not np.any(storage.edge_expressed[resident_rows, edge])
     assert np.allclose(storage.node_modulation_gate[resident_rows, REP_READOUT_NODE], 0.0, atol=0.0)
     assert np.allclose(storage.node_modulation_gate[focal_rows, REP_READOUT_NODE], 1.0, atol=0.0)
+
+
+def _synthetic_sg32_sources(score_rows: list[dict[str, float]]) -> list[dict]:
+    return [
+        {
+            "seed": index,
+            "candidates": {
+                candidate: {
+                    "lineage_score_vs_neutral": float(row[candidate]),
+                }
+                for candidate in CANDIDATES
+            },
+        }
+        for index, row in enumerate(score_rows)
+    ]
+
+
+def test_sg32_formal_winner_rule_is_sign_agnostic_and_can_select_any_panel_member() -> None:
+    from se.experiments.subject_vm_context_value_selection_identifiability_sg32 import (
+        FORMAL_PHENOTYPES,
+        _pairwise_winner_assessment,
+    )
+
+    assert FORMAL_PHENOTYPES == ("neutral", "static-positive", "static-negative", "crossing-increasing", "crossing-decreasing")
+    for expected in FORMAL_PHENOTYPES:
+        rows = []
+        for _ in range(8):
+            row = {candidate: -0.25 for candidate in CANDIDATES}
+            if expected != "neutral":
+                row[expected] = 0.30
+            rows.append(row)
+        _, winners = _pairwise_winner_assessment(
+            _synthetic_sg32_sources(rows),
+            minimum_directional_sources=6,
+            minimum_mean_pairwise_log_effect=0.10,
+        )
+        assert winners == [expected]
+
+
+def test_sg32_formal_winner_rule_rejects_nonunique_or_weak_landscape() -> None:
+    from se.experiments.subject_vm_context_value_selection_identifiability_sg32 import _pairwise_winner_assessment
+
+    rows = [
+        {candidate: (0.05 if candidate in ("static-positive", "crossing-decreasing") else -0.02) for candidate in CANDIDATES}
+        for _ in range(8)
+    ]
+    _, winners = _pairwise_winner_assessment(
+        _synthetic_sg32_sources(rows),
+        minimum_directional_sources=6,
+        minimum_mean_pairwise_log_effect=0.10,
+    )
+    assert winners == []

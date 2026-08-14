@@ -28,3 +28,12 @@ Development 只用于确认 matched controls、真实 context exposure 与 pheno
 这只说明 phenotype→lineage fitness 可测，不能据此预定 formal winner。尤其不能因为 development 中 `static-positive` 较强，就把 positive/static 写成目标。
 
 四个 candidate-specific `modulation-cut` 在每个 seed 去除 candidate identity metadata 后主体/世界路径 projection exact；因此 formal 可使用一个 shared neutral sham，避免重复四次物理上完全相同的 neutral world。resident 上 zero-modulation、无输出、ThoughtEvent-disabled 的 inert value scaffold execution 优化另有 exact representative replay audit；不属于科学 claim。
+
+
+## Formal gate（结果前冻结）
+
+Formal phenotype panel 为 `neutral / static-positive / static-negative / crossing-increasing / crossing-decreasing`，不预定 winner。development 已证明四个 candidate-specific modulation-cut 的主体/世界路径 projection exact，因此 formal 每个 source 只运行一个 shared neutral sham 与四个 intact candidate。
+
+稳定 winner 使用对称 pairwise gate：某 phenotype 对其余四个 rival 均需至少 `6/8` source paired log effect `>0`，且 mean paired log effect `>=0.10`。该强度复用 SG-25 已存在的 cross-source selection gate，不从 SG-32 development 数值回调。另需 `8/8` source structural health；`crossing-increasing/decreasing` 各至少 `7/8` source 的 focal post-reproduction context 同时覆盖 `<0.5` 与 `>0.5`，否则 crossing phenotype comparison 本身不具可识别性。必须且只能有一个 stable winner。
+
+无论 winner 是 neutral/static/crossing 中哪一类，本门都只资格化 controlled standing-phenotype lifecycle selection/task-identifiability；不资格 mutation+selection integration，不资格 de-novo/evolved value。

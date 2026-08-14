@@ -60,9 +60,14 @@ from .subject_vm_rare_reproduction_sign_invasion_sg25 import (
 STUDY_SCHEMA = "se-subject-vm-context-value-selection-identifiability-sg32-study-v1"
 ARM_SCHEMA = "se-subject-vm-context-value-selection-identifiability-sg32-arm-v1"
 DEVELOPMENT_SCHEMA = "se-subject-vm-context-value-selection-identifiability-sg32-development-v1"
+TARGET_SCHEMA = "se-subject-vm-context-value-selection-identifiability-sg32-target-v1"
+FORMAL_REPORT_SCHEMA = "se-subject-vm-context-value-selection-identifiability-sg32-formal-report-v1"
+FORMAL_ASSESSMENT_SCHEMA = "se-subject-vm-context-value-selection-identifiability-sg32-formal-assessment-v1"
 DEVELOPMENT_SEEDS = (32001, 32002)
 CANDIDATES = ("static-positive", "static-negative", "crossing-increasing", "crossing-decreasing")
 ARMS = tuple(f"{candidate}-{mode}" for candidate in CANDIDATES for mode in ("intact", "modulation-cut"))
+FORMAL_PHENOTYPES = ("neutral",) + CANDIDATES
+FORMAL_ARMS = ("neutral-sham",) + tuple(f"{candidate}-intact" for candidate in CANDIDATES)
 BODY_ENERGY_RATIO_PORT = 1
 VALUE_CONTEXT_NODE = 15
 VALUE_FACT_NODE = 16
@@ -89,6 +94,11 @@ def _candidate_contract(candidate: str, p: Parameters) -> tuple[float, float, fl
 
 
 def _parse_arm(arm: str) -> tuple[str, bool]:
+    if arm == "neutral-sham":
+        # Development proved all four candidate-specific zero-modulation cuts
+        # have bit-exact subject/world path projections.  Formal therefore
+        # reuses the cheapest representative scaffold as one shared neutral.
+        return "static-positive", True
     for candidate in CANDIDATES:
         if arm == f"{candidate}-intact":
             return candidate, False
@@ -207,6 +217,7 @@ def _expected_modulation(candidate: str, energy_ratio: float, p: Parameters) -> 
 
 def _run_arm(*, seed: int, arm: str) -> dict[str, Any]:
     candidate, modulation_cut = _parse_arm(arm)
+    neutral_sham = arm == "neutral-sham"
     p = Parameters(seeds=(int(seed),))
     p.validate()
     cfg = _configured(int(seed), p, evolve_readout=False)
@@ -319,8 +330,10 @@ def _run_arm(*, seed: int, arm: str) -> dict[str, Any]:
         "study_schema": STUDY_SCHEMA,
         "seed": int(seed),
         "arm": arm,
-        "candidate": candidate,
+        "candidate": "neutral" if neutral_sham else candidate,
+        "scaffold_candidate": candidate,
         "modulation_cut": bool(modulation_cut),
+        "shared_neutral_sham": bool(neutral_sham),
         "parameters": asdict(p),
         "founders": {"focal": FOCAL_COUNT, "resident": int(p.founders - FOCAL_COUNT)},
         "focal_founder_entity_ids": sorted(focal_ids),
@@ -400,13 +413,13 @@ def _run_arm_subprocess(*, seed: int, arm: str, output: Path) -> None:
     )
 
 
-def run_panel(*, seeds: tuple[int, ...], arm_dir: str | Path, max_workers: int) -> dict[str, Any]:
+def _run_arm_panel(*, seeds: tuple[int, ...], arms: tuple[str, ...], arm_dir: str | Path, max_workers: int) -> dict[str, Any]:
     root = Path(arm_dir)
     root.mkdir(parents=True, exist_ok=True)
     jobs: list[tuple[int, str, Path]] = []
     completed: list[str] = []
     for seed in seeds:
-        for arm in ARMS:
+        for arm in arms:
             path = root / f"seed_{seed}__{arm}.json"
             if path.is_file():
                 try:
@@ -443,6 +456,10 @@ def run_panel(*, seeds: tuple[int, ...], arm_dir: str | Path, max_workers: int) 
     }
 
 
+def run_panel(*, seeds: tuple[int, ...], arm_dir: str | Path, max_workers: int) -> dict[str, Any]:
+    return _run_arm_panel(seeds=seeds, arms=ARMS, arm_dir=arm_dir, max_workers=max_workers)
+
+
 def _neutral_path_projection(arm: dict[str, Any]) -> dict[str, Any]:
     """Drop only candidate-identity metadata from a modulation-cut arm.
 
@@ -458,7 +475,6 @@ def _neutral_path_projection(arm: dict[str, Any]) -> dict[str, Any]:
 
 
 def _canonical_sha256(payload: Any) -> str:
-    import hashlib
     return hashlib.sha256(
         json.dumps(payload, sort_keys=True, separators=(",", ":"), ensure_ascii=False).encode("utf-8")
     ).hexdigest()
@@ -531,6 +547,200 @@ def assemble_development(*, arm_dir: str | Path, output: str | Path) -> dict[str
     return report
 
 
+
+
+def _sha256_file(path: str | Path) -> str:
+    return hashlib.sha256(Path(path).read_bytes()).hexdigest()
+
+
+def _formal_source(seed: int, root: Path) -> dict[str, Any]:
+    neutral = json.loads((root / f"seed_{seed}__neutral-sham.json").read_text(encoding="utf-8"))
+    if neutral.get("arm") != "neutral-sham" or neutral.get("candidate") != "neutral":
+        raise ValueError("SG-32 formal neutral sham identity mismatch")
+    if not _structural_health(neutral):
+        neutral_health = False
+    else:
+        neutral_health = True
+    neutral_log = float(neutral["final_log_focal_resident_expansion"])
+    neutral_focal_ids = neutral["focal_founder_entity_ids"]
+    candidates: dict[str, Any] = {}
+    for candidate in CANDIDATES:
+        arm = json.loads((root / f"seed_{seed}__{candidate}-intact.json").read_text(encoding="utf-8"))
+        if arm.get("candidate") != candidate or arm.get("arm") != f"{candidate}-intact":
+            raise ValueError("SG-32 formal candidate arm identity mismatch")
+        if arm["focal_founder_entity_ids"] != neutral_focal_ids:
+            raise ValueError("SG-32 formal focal placement mismatch")
+        focal_context = arm["post_reproduction_energy_ratio"]["focal"]
+        candidates[candidate] = {
+            "candidate": candidate,
+            "structural_health": bool(_structural_health(arm)),
+            "lineage_score_vs_neutral": float(arm["final_log_focal_resident_expansion"] - neutral_log),
+            "birth_score_vs_neutral": float(arm["birth_log_focal_resident_expansion"] - neutral["birth_log_focal_resident_expansion"]),
+            "reproduction_edge_role_gap": float(
+                arm["final_edge_delta_mean"]["reproduction"]["focal"]
+                - arm["final_edge_delta_mean"]["reproduction"]["resident"]
+            ),
+            "focal_post_reproduction_energy_ratio": focal_context,
+            "crossing_context_exposure_both_sides": bool(
+                int(focal_context["below_center_count"]) > 0 and int(focal_context["above_center_count"]) > 0
+            ) if candidate.startswith("crossing-") else None,
+            "final_alive": arm["final_alive"],
+            "births": arm["births"],
+        }
+    return {
+        "seed": int(seed),
+        "neutral_structural_health": bool(neutral_health),
+        "neutral_final_alive": neutral["final_alive"],
+        "neutral_births": neutral["births"],
+        "candidates": candidates,
+    }
+
+
+def _pairwise_winner_assessment(
+    sources: list[dict[str, Any]],
+    *,
+    minimum_directional_sources: int,
+    minimum_mean_pairwise_log_effect: float,
+) -> tuple[dict[str, Any], list[str]]:
+    scores = {
+        phenotype: [
+            0.0 if phenotype == "neutral" else float(source["candidates"][phenotype]["lineage_score_vs_neutral"])
+            for source in sources
+        ]
+        for phenotype in FORMAL_PHENOTYPES
+    }
+    assessment: dict[str, Any] = {}
+    winners: list[str] = []
+    for phenotype in FORMAL_PHENOTYPES:
+        rivals: dict[str, Any] = {}
+        stable = True
+        for rival in FORMAL_PHENOTYPES:
+            if rival == phenotype:
+                continue
+            diffs = [float(a - b) for a, b in zip(scores[phenotype], scores[rival], strict=True)]
+            directional = int(sum(v > 0.0 for v in diffs))
+            mean_diff = _mean(diffs)
+            passed = bool(
+                directional >= int(minimum_directional_sources)
+                and mean_diff >= float(minimum_mean_pairwise_log_effect)
+            )
+            rivals[rival] = {
+                "paired_log_effects": diffs,
+                "positive_source_count": directional,
+                "mean_log_effect": mean_diff,
+                "passed": passed,
+            }
+            stable &= passed
+        assessment[phenotype] = {"stable_winner": bool(stable), "rivals": rivals}
+        if stable:
+            winners.append(phenotype)
+    return assessment, winners
+
+
+def _load_formal_target(path: str | Path) -> dict[str, Any]:
+    target_path = Path(path).resolve()
+    target = json.loads(target_path.read_text(encoding="utf-8"))
+    if target.get("schema") != TARGET_SCHEMA:
+        raise ValueError("SG-32 formal target schema mismatch")
+    source_path = Path(__file__).resolve()
+    if target.get("experiment_source_sha256") != _sha256_file(source_path):
+        raise ValueError("SG-32 target experiment source identity mismatch")
+    config_path = Path(target["config_path"]).resolve()
+    if target.get("config_sha256") != _sha256_file(config_path):
+        raise ValueError("SG-32 target config identity mismatch")
+    development_path = Path(target["development_report_path"]).resolve()
+    if target.get("development_report_sha256") != _sha256_file(development_path):
+        raise ValueError("SG-32 target development identity mismatch")
+    development = json.loads(development_path.read_text(encoding="utf-8"))
+    if not bool(development.get("shared_neutral_sham_authorized_for_formal")):
+        raise ValueError("SG-32 target requires frozen shared-neutral development equivalence")
+    if tuple(target.get("formal_phenotypes", ())) != FORMAL_PHENOTYPES:
+        raise ValueError("SG-32 formal phenotype panel mismatch")
+    if tuple(target.get("formal_arms", ())) != FORMAL_ARMS:
+        raise ValueError("SG-32 formal arm panel mismatch")
+    return target
+
+
+def run_formal_panel(*, target_path: str | Path, arm_dir: str | Path, max_workers: int) -> dict[str, Any]:
+    target = _load_formal_target(target_path)
+    seeds = tuple(int(v) for v in target["formal_seeds"])
+    return _run_arm_panel(seeds=seeds, arms=FORMAL_ARMS, arm_dir=arm_dir, max_workers=max_workers)
+
+
+def assemble_formal(
+    *,
+    target_path: str | Path,
+    arm_dir: str | Path,
+    report_output: str | Path,
+    assessment_output: str | Path,
+) -> dict[str, Any]:
+    target = _load_formal_target(target_path)
+    seeds = tuple(int(v) for v in target["formal_seeds"])
+    root = Path(arm_dir)
+    sources = [_formal_source(seed, root) for seed in seeds]
+    q = dict(target["qualification"])
+    structural_count = int(sum(
+        source["neutral_structural_health"]
+        and all(candidate["structural_health"] for candidate in source["candidates"].values())
+        for source in sources
+    ))
+    crossing_exposure_counts = {
+        candidate: int(sum(bool(source["candidates"][candidate]["crossing_context_exposure_both_sides"]) for source in sources))
+        for candidate in ("crossing-increasing", "crossing-decreasing")
+    }
+    pairwise, winners = _pairwise_winner_assessment(
+        sources,
+        minimum_directional_sources=int(q["minimum_directional_sources"]),
+        minimum_mean_pairwise_log_effect=float(q["minimum_mean_pairwise_log_effect"]),
+    )
+    context_identifiable = bool(all(
+        count >= int(q["minimum_crossing_context_exposure_sources"])
+        for count in crossing_exposure_counts.values()
+    ))
+    qualified = bool(
+        structural_count >= int(q["required_structural_sources"])
+        and context_identifiable
+        and len(winners) == 1
+    )
+    status = (
+        "QUALIFIED-SIGN-AGNOSTIC-CONTEXT-VALUE-SELECTION-IDENTIFIABILITY-COMPONENT"
+        if qualified
+        else "NOT-QUALIFIED-SIGN-AGNOSTIC-CONTEXT-VALUE-SELECTION-IDENTIFIABILITY-COMPONENT"
+    )
+    report = {
+        "schema": FORMAL_REPORT_SCHEMA,
+        "target": target,
+        "sources": sources,
+        "shared_neutral_sham": True,
+        "evolved_context_value_qualified": False,
+        "shared_runtime_changed": False,
+    }
+    assessment = {
+        "schema": FORMAL_ASSESSMENT_SCHEMA,
+        "formal": True,
+        "status": status,
+        "qualified": qualified,
+        "source_count": len(sources),
+        "structural_health_count": structural_count,
+        "crossing_context_exposure_source_counts": crossing_exposure_counts,
+        "context_identifiable": context_identifiable,
+        "pairwise_winner_assessment": pairwise,
+        "stable_winner_candidates": winners,
+        "stable_winner": winners[0] if qualified else None,
+        "qualification": q,
+        "claim_scope": "controlled standing-phenotype lifecycle-selection/task-identifiability only; no mutation+selection integration and no evolved value formation",
+        "evolved_context_value_qualified": False,
+        "winner_identity_predeclared": False,
+        "correct_sign_used": False,
+        "correct_action_used": False,
+        "fitness_selector_used": False,
+    }
+    Path(report_output).parent.mkdir(parents=True, exist_ok=True)
+    Path(assessment_output).parent.mkdir(parents=True, exist_ok=True)
+    Path(report_output).write_text(json.dumps(report, ensure_ascii=False, indent=2), encoding="utf-8")
+    Path(assessment_output).write_text(json.dumps(assessment, ensure_ascii=False, indent=2), encoding="utf-8")
+    return assessment
+
 def main() -> None:
     parser = argparse.ArgumentParser()
     sub = parser.add_subparsers(dest="cmd", required=True)
@@ -545,6 +755,16 @@ def main() -> None:
     ass = sub.add_parser("assemble-development")
     ass.add_argument("--arm-dir", required=True)
     ass.add_argument("--output", required=True)
+    formal_run = sub.add_parser("run-formal")
+    formal_run.add_argument("--target", required=True)
+    formal_run.add_argument("--arm-dir", required=True)
+    formal_run.add_argument("--max-workers", type=int, required=True)
+    formal_run.add_argument("--execution-output")
+    formal_ass = sub.add_parser("assemble-formal")
+    formal_ass.add_argument("--target", required=True)
+    formal_ass.add_argument("--arm-dir", required=True)
+    formal_ass.add_argument("--report-output", required=True)
+    formal_ass.add_argument("--assessment-output", required=True)
     args = parser.parse_args()
     if args.cmd == "run-arm":
         payload = _run_arm(seed=int(args.seed), arm=str(args.arm))
@@ -559,8 +779,15 @@ def main() -> None:
         if args.execution_output:
             Path(args.execution_output).write_text(json.dumps(result, ensure_ascii=False, indent=2), encoding="utf-8")
         print(json.dumps(result, ensure_ascii=False, indent=2))
-    else:
+    elif args.cmd == "assemble-development":
         print(json.dumps(assemble_development(arm_dir=args.arm_dir, output=args.output), ensure_ascii=False, indent=2))
+    elif args.cmd == "run-formal":
+        result = run_formal_panel(target_path=args.target, arm_dir=args.arm_dir, max_workers=int(args.max_workers))
+        if args.execution_output:
+            Path(args.execution_output).write_text(json.dumps(result, ensure_ascii=False, indent=2), encoding="utf-8")
+        print(json.dumps(result, ensure_ascii=False, indent=2))
+    else:
+        print(json.dumps(assemble_formal(target_path=args.target, arm_dir=args.arm_dir, report_output=args.report_output, assessment_output=args.assessment_output), ensure_ascii=False, indent=2))
 
 
 if __name__ == "__main__":
