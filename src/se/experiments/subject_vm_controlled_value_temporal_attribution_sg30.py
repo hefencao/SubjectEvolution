@@ -1116,10 +1116,13 @@ def verify_target(target_path: str | Path) -> tuple[Parameters, dict[str, Any]]:
     if target.get("schema") != TARGET_SCHEMA or target.get("status") != "PREREGISTERED":
         raise ValueError("SG-30 target is not a preregistered compatible target")
     source_path = Path(__file__).resolve()
-    config_path = Path(target["config_file"]).resolve()
+    config_path = Path(BASE_CONFIG).resolve()
     if target.get("experiment_source_sha256") != _sha256_file(source_path):
         raise ValueError("SG-30 source does not match preregistered target")
-    if target.get("config_file_sha256") != _sha256_file(config_path):
+    if (
+        target.get("config_file") != config_path.name
+        or target.get("config_file_sha256") != _sha256_file(config_path)
+    ):
         raise ValueError("SG-30 config does not match preregistered target")
     raw = dict(target["parameters"])
     raw["seeds"] = tuple(int(seed) for seed in target["formal_seeds"])
