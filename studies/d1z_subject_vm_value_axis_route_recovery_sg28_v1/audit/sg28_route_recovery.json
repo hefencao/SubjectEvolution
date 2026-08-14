@@ -1,0 +1,194 @@
+{
+  "schema": "se-subject-vm-value-axis-route-recovery-sg28-v1",
+  "status": "ROUTE-RECOVERY-STATIC-REPRODUCTION-SIGN-IDENTIFIABILITY-NOT-ESTABLISHED",
+  "observer_only": true,
+  "retrospective_route_recovery": true,
+  "qualified_capability_claim": false,
+  "reruns_world": false,
+  "reproduction_objective_fact": {
+    "experiment_label": "reproduction",
+    "fact_coordinate": "resolution_energy_cost",
+    "fact_index": 20,
+    "objective_fact_encodes_good_bad": false,
+    "fixed_positive_sign_is_value_authority": false
+  },
+  "sg19_axis_evidence": {
+    "acquisition": {
+      "source_count": 8,
+      "positive_enrichment_positive_count": 8,
+      "positive_enrichment_negative_count": 0,
+      "mean_positive_enrichment": 0.47008976173750877,
+      "learning_specific_gap_positive_count": 8,
+      "learning_specific_gap_negative_count": 0,
+      "mean_learning_specific_enrichment_gap": 0.6542121650694709,
+      "per_source": [
+        {
+          "seed": 1007181675,
+          "supply_positive_fraction_nonzero": 0.3333333333333333,
+          "final_positive_fraction_nonzero": 0.9565217391304348,
+          "positive_enrichment": 0.6231884057971016,
+          "write_cut_positive_enrichment": -0.08441558441558444,
+          "learning_specific_enrichment_gap": 0.707603990212686
+        },
+        {
+          "seed": 690780948,
+          "supply_positive_fraction_nonzero": 0.6428571428571429,
+          "final_positive_fraction_nonzero": 1.0,
+          "positive_enrichment": 0.3571428571428571,
+          "write_cut_positive_enrichment": -0.13333333333333336,
+          "learning_specific_enrichment_gap": 0.49047619047619045
+        },
+        {
+          "seed": 794516577,
+          "supply_positive_fraction_nonzero": 0.4117647058823529,
+          "final_positive_fraction_nonzero": 1.0,
+          "positive_enrichment": 0.5882352941176471,
+          "write_cut_positive_enrichment": -0.2720588235294118,
+          "learning_specific_enrichment_gap": 0.8602941176470589
+        },
+        {
+          "seed": 1486508829,
+          "supply_positive_fraction_nonzero": 0.7777777777777778,
+          "final_positive_fraction_nonzero": 0.9491525423728814,
+          "positive_enrichment": 0.1713747645951036,
+          "write_cut_positive_enrichment": -0.20535714285714285,
+          "learning_specific_enrichment_gap": 0.37673190745224644
+        },
+        {
+          "seed": 1456999654,
+          "supply_positive_fraction_nonzero": 0.125,
+          "final_positive_fraction_nonzero": 0.9,
+          "positive_enrichment": 0.775,
+          "write_cut_positive_enrichment": -0.06363636363636366,
+          "learning_specific_enrichment_gap": 0.8386363636363636
+        },
+        {
+          "seed": 1356117140,
+          "supply_positive_fraction_nonzero": 0.4166666666666667,
+          "final_positive_fraction_nonzero": 1.0,
+          "positive_enrichment": 0.5833333333333333,
+          "write_cut_positive_enrichment": -0.5,
+          "learning_specific_enrichment_gap": 1.0833333333333333
+        },
+        {
+          "seed": 799672069,
+          "supply_positive_fraction_nonzero": 0.38461538461538464,
+          "final_positive_fraction_nonzero": 0.5,
+          "positive_enrichment": 0.11538461538461536,
+          "write_cut_positive_enrichment": -0.12820512820512825,
+          "learning_specific_enrichment_gap": 0.2435897435897436
+        },
+        {
+          "seed": 1208317090,
+          "supply_positive_fraction_nonzero": 0.35294117647058826,
+          "final_positive_fraction_nonzero": 0.9,
+          "positive_enrichment": 0.5470588235294118,
+          "write_cut_positive_enrichment": -0.085972850678733,
+          "learning_specific_enrichment_gap": 0.6330316742081448
+        }
+      ]
+    },
+    "reproduction": {
+      "source_count": 8,
+      "positive_enrichment_positive_count": 3,
+      "positive_enrichment_negative_count": 4,
+      "mean_positive_enrichment": -0.07783189033189032,
+      "learning_specific_gap_positive_count": 5,
+      "learning_specific_gap_negative_count": 3,
+      "mean_learning_specific_enrichment_gap": 0.0324321511821512,
+      "per_source": [
+        {
+          "seed": 1007181675,
+          "supply_positive_fraction_nonzero": 0.875,
+          "final_positive_fraction_nonzero": 0.8,
+          "positive_enrichment": -0.07499999999999996,
+          "write_cut_positive_enrichment": -0.4,
+          "learning_specific_enrichment_gap": 0.32500000000000007
+        },
+        {
+          "seed": 690780948,
+          "supply_positive_fraction_nonzero": 0.5,
+          "final_positive_fraction_nonzero": 0.5,
+          "positive_enrichment": 0.0,
+          "write_cut_positive_enrichment": 0.1282051282051282,
+          "learning_specific_enrichment_gap": -0.1282051282051282
+        },
+        {
+          "seed": 794516577,
+          "supply_positive_fraction_nonzero": 0.5,
+          "final_positive_fraction_nonzero": 0.09090909090909091,
+          "positive_enrichment": -0.40909090909090906,
+          "write_cut_positive_enrichment": -0.10000000000000003,
+          "learning_specific_enrichment_gap": -0.309090909090909
+        },
+        {
+          "seed": 1486508829,
+          "supply_positive_fraction_nonzero": 0.3333333333333333,
+          "final_positive_fraction_nonzero": 0.5833333333333334,
+          "positive_enrichment": 0.25000000000000006,
+          "write_cut_positive_enrichment": 0.1333333333333333,
+          "learning_specific_enrichment_gap": 0.11666666666666675
+        },
+        {
+          "seed": 1456999654,
+          "supply_positive_fraction_nonzero": 0.18181818181818182,
+          "final_positive_fraction_nonzero": 0.2,
+          "positive_enrichment": 0.018181818181818188,
+          "write_cut_positive_enrichment": -0.2222222222222222,
+          "learning_specific_enrichment_gap": 0.2404040404040404
+        },
+        {
+          "seed": 1356117140,
+          "supply_positive_fraction_nonzero": 0.3333333333333333,
+          "final_positive_fraction_nonzero": 0.0,
+          "positive_enrichment": -0.3333333333333333,
+          "write_cut_positive_enrichment": 0.19999999999999996,
+          "learning_specific_enrichment_gap": -0.5333333333333332
+        },
+        {
+          "seed": 799672069,
+          "supply_positive_fraction_nonzero": 0.6428571428571429,
+          "final_positive_fraction_nonzero": 0.5,
+          "positive_enrichment": -0.1428571428571429,
+          "write_cut_positive_enrichment": -0.3714285714285714,
+          "learning_specific_enrichment_gap": 0.22857142857142848
+        },
+        {
+          "seed": 1208317090,
+          "supply_positive_fraction_nonzero": 0.5555555555555556,
+          "final_positive_fraction_nonzero": 0.625,
+          "positive_enrichment": 0.06944444444444442,
+          "write_cut_positive_enrichment": -0.25,
+          "learning_specific_enrichment_gap": 0.3194444444444444
+        }
+      ]
+    },
+    "frozen_acquisition_selection_qualified": true,
+    "frozen_joint_positive_selection_qualified": false
+  },
+  "sg25_controlled_reproduction_sign_surface": {
+    "source_count": 8,
+    "positive_vs_neutral_positive_count": 3,
+    "negative_vs_neutral_negative_count": 7,
+    "positive_vs_negative_positive_count": 6,
+    "mean_positive_vs_neutral": 0.09506038438112877,
+    "mean_negative_vs_neutral": -0.21175458961263263,
+    "mean_positive_vs_negative": 0.3068149739937614,
+    "winner_candidates": {
+      "positive": false,
+      "negative": false,
+      "neutral": false
+    },
+    "stable_winner_sign": null
+  },
+  "route_decision": {
+    "static_reproduction_positive_is_known_correct_direction": false,
+    "static_reproduction_scalar_sign_identifiability_established": false,
+    "continue_later_turnover_as_primary_value_system_route": false,
+    "retain_sg26_sg27_as_negative_localization_evidence": true,
+    "next_capability_question": "Can the unified Subject Graph make interpretation of the same objective reproduction-cost fact depend on ordinary endogenous context/state, and can that graph-owned interpretation drive the existing lifetime-learning path without an experiment-side sign selector?"
+  },
+  "interpretation_boundary": "SG-19 supports a stable selected direction on the acquisition axis, but its reproduction-cost axis is source-heterogeneous; SG-25 independently fails to identify positive, negative, or neutral as a stable controlled rare-focal scalar winner. Therefore later-cohort turnover may explain individual trajectories but must not be used to rescue a designer-chosen positive reproduction sign as the VAL-01 target.",
+  "next_component_boundary": "Use controlled-value middleware only to test the downstream expressivity of context-conditioned, graph-owned interpretation of the same Objective-Fact using ordinary Subject Graph state/input. Do not encode a correct sign in the world, do not feed lifecycle outcome back as a selector, and do not change shared runtime unless an actual generic substrate gap is demonstrated.",
+  "shared_runtime_changed": false
+}
