@@ -1,0 +1,33 @@
+{
+  "schema": "se-subject-vm-reproduction-opportunity-leverage-sg16-development-summary-v1",
+  "rejected_attempt": {
+    "seed": 27001,
+    "design": "joint positive acquisition+reproduction diagnostic middleware",
+    "reason": "HARVEST learning consumed categorical probability mass, so the arm did not isolate reproduction opportunity leverage",
+    "harvest_learned_bias_intact": 1.9738918508802141,
+    "reproduce_learned_bias_intact": -0.019286351082181293,
+    "births_intact": 26,
+    "births_write_cut": 73,
+    "used_as_scientific_evidence": false
+  },
+  "accepted_diagnostic_design": "reproduction-only controlled readout; acquisition readout gate fixed zero only in middleware diagnostic",
+  "development_sources": [
+    {
+      "seed": 27011,
+      "birth_ratio_intact_over_cut": 1.7894736842105263,
+      "season_reproduce_attempt_ratio_intact_over_cut": 1.7894736842105263,
+      "reproduce_learned_bias_intact": 0.10959302840462651,
+      "reproduce_learned_bias_write_cut": 0.0,
+      "qualified_development": true
+    },
+    {
+      "seed": 27012,
+      "birth_ratio_intact_over_cut": 1.507462686567164,
+      "season_reproduce_attempt_ratio_intact_over_cut": 1.507462686567164,
+      "reproduce_learned_bias_intact": 0.12943881998459497,
+      "reproduce_learned_bias_write_cut": 0.0,
+      "qualified_development": true
+    }
+  ],
+  "period_or_threshold_retuned_after_accepted_design": false
+}

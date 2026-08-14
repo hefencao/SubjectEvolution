@@ -1,0 +1,92 @@
+{
+  "schema": "se-subject-vm-reproduction-opportunity-leverage-sg16-assessment-v1",
+  "formal": true,
+  "source_count": 8,
+  "qualified_source_count": 8,
+  "required_qualified_sources": 7,
+  "qualified": true,
+  "sources": [
+    {
+      "seed": 27101,
+      "qualified": true,
+      "birth_ratio_intact_over_cut": 2.138888888888889,
+      "season_reproduce_attempt_ratio_intact_over_cut": 2.138888888888889,
+      "reproduce_learned_bias_intact": 0.13037135575002837,
+      "reproduce_learned_bias_write_cut": 0.0,
+      "births_intact": 154,
+      "births_write_cut": 72
+    },
+    {
+      "seed": 27102,
+      "qualified": true,
+      "birth_ratio_intact_over_cut": 2.1466666666666665,
+      "season_reproduce_attempt_ratio_intact_over_cut": 2.1466666666666665,
+      "reproduce_learned_bias_intact": 0.16653456147184076,
+      "reproduce_learned_bias_write_cut": 0.0,
+      "births_intact": 161,
+      "births_write_cut": 75
+    },
+    {
+      "seed": 27103,
+      "qualified": true,
+      "birth_ratio_intact_over_cut": 1.9594594594594594,
+      "season_reproduce_attempt_ratio_intact_over_cut": 1.9594594594594594,
+      "reproduce_learned_bias_intact": 0.13603038897639827,
+      "reproduce_learned_bias_write_cut": 0.0,
+      "births_intact": 145,
+      "births_write_cut": 74
+    },
+    {
+      "seed": 27104,
+      "qualified": true,
+      "birth_ratio_intact_over_cut": 1.4875,
+      "season_reproduce_attempt_ratio_intact_over_cut": 1.4875,
+      "reproduce_learned_bias_intact": 0.11962213148089017,
+      "reproduce_learned_bias_write_cut": 0.0,
+      "births_intact": 119,
+      "births_write_cut": 80
+    },
+    {
+      "seed": 27105,
+      "qualified": true,
+      "birth_ratio_intact_over_cut": 1.6153846153846154,
+      "season_reproduce_attempt_ratio_intact_over_cut": 1.6153846153846154,
+      "reproduce_learned_bias_intact": 0.1383497092834453,
+      "reproduce_learned_bias_write_cut": 0.0,
+      "births_intact": 126,
+      "births_write_cut": 78
+    },
+    {
+      "seed": 27106,
+      "qualified": true,
+      "birth_ratio_intact_over_cut": 1.9733333333333334,
+      "season_reproduce_attempt_ratio_intact_over_cut": 1.9733333333333334,
+      "reproduce_learned_bias_intact": 0.15890476567165873,
+      "reproduce_learned_bias_write_cut": 0.0,
+      "births_intact": 148,
+      "births_write_cut": 75
+    },
+    {
+      "seed": 27107,
+      "qualified": true,
+      "birth_ratio_intact_over_cut": 2.3285714285714287,
+      "season_reproduce_attempt_ratio_intact_over_cut": 2.3285714285714287,
+      "reproduce_learned_bias_intact": 0.14604403783700295,
+      "reproduce_learned_bias_write_cut": 0.0,
+      "births_intact": 163,
+      "births_write_cut": 70
+    },
+    {
+      "seed": 27108,
+      "qualified": true,
+      "birth_ratio_intact_over_cut": 1.3472222222222223,
+      "season_reproduce_attempt_ratio_intact_over_cut": 1.3472222222222223,
+      "reproduce_learned_bias_intact": 0.14137903781551303,
+      "reproduce_learned_bias_write_cut": 0.0,
+      "births_intact": 97,
+      "births_write_cut": 72
+    }
+  ],
+  "status": "QUALIFIED-SEASONAL-REPRODUCTION-OPPORTUNITY-SELECTION-LEVERAGE",
+  "controlled_value_middleware_role": "diagnostic only; not final value authority"
+}

@@ -847,3 +847,18 @@ SG-15 从 SG-14 static HARVEST multi-fact readout 向两个 ordinary world owner
 development seed `26001` 已足够触发 HOLD，不再运行第二 seed、也没有冻结 formal target。controlled intact 中 HARVEST learned bias=`+1.9428385806452368`、REPRODUCE learned bias=`+0.12796463512184103`，matched write-cut 两者均为 `0`，所以两条 feedback-learning write 均可工作；HARVEST attempts=`23701 vs 3568`（`6.6427×`），但 accepted REPRODUCE=`86 vs 83`（仅 `1.0361×`）。这说明当前随机 Action 已几乎耗尽可用 reproduction opportunity，增强 REPRODUCE preference 没有形成足够 lifecycle selection leverage。
 
 de-novo intact 的 acquisition zero-locus mutation supply positive fraction=`0.25`、final nonzero positive fraction=`0.60`；reproduction 为 `0.6667→0.7273`。但最终 `64` 个 survivor 仅 `1` 个同时拥有 acquisition/reproduction 两个非零 readout，且 joint-positive=`0`。因此正式开发状态冻结为 `DEVELOPMENT-HOLD-REPRODUCTION-OPPORTUNITY-SELECTION-LEVERAGE-INSUFFICIENT`。该结果**不得解释为 feedback network failure 或 value formation capability failure**；下一步应先构造 ordinary reproduction opportunity，使 Action preference 对 accepted offspring / lifecycle outcome 具有实质因果杠杆，再重测 joint value-system formation。禁止通过提高 learning rate、调 readout/feedback gate、降低门槛或单纯延长 horizon 来救援。
+
+
+## SG-16：seasonal reproduction opportunity leverage prerequisite
+
+SG-16 只关闭 SG-15 的 opportunity/selection-pressure identifiability，不测试 de-novo value。study fixture 把 reproduction eligibility 设为 deterministic tick-only short season：`period=4`、`duration=1`，season fertility=`0.5`、off-season=`0`；resource0 固定 budget=`5.6/tick`，其余 resource channel 为 0。普通 policy mask、REPRODUCE resolver、birth allocator/commit、learning rate、reproduction threshold/cost 和 SG-12C readout runtime 都不变。controlled middleware 为避免 HARVEST categorical competition，只预设 reproduction readout positive；acquisition/distractor readout 在该诊断中为 0，且 middleware 永远不是 final value authority。
+
+第一版 joint-positive middleware（seed 27001）因 HARVEST learned bias≈`+1.97` 抢占 probability mass，REPRODUCE learned bias≈`-0.019`、births=`26 vs 73`，因此标记为 rejected diagnostic design，不计科学 evidence，也没有据此调整 season period/threshold。冻结 reproduction-only diagnostic 后，development seeds 27011/27012 的 birth leverage=`1.7895× / 1.5075×`。
+
+8-source formal target 随后冻结：required=`7/8`，每 source 要求 resource budget exact、off-season REPRODUCE attempt=0、intact reproduction learned bias `>0`、write-cut=`0`，且 accepted births 与 season-REPRODUCE attempts intact/cut 均 `>=1.25×`。正式结果 `8/8` source 全通过；birth/season-attempt leverage=`1.3472222222～2.3285714286×`，intact reproduction learned bias=`0.1196221315～0.1665345615`，write-cut 全为 `0`。
+
+正式状态：`QUALIFIED-SEASONAL-REPRODUCTION-OPPORTUNITY-SELECTION-LEVERAGE`。该结果资格化“time-limited ordinary fertility opportunity 可让 REPRODUCE preference 实质改变 accepted offspring”，并把 SG-15 的 `1.0361×` 定位为长期开放资格窗口的 identifiability 问题；不资格 de-novo/joint/context-general value。
+
+- target SHA-256：`9db42a84e144535d55a4a3b05940752240982f3707b706b7180a38328007dd98`；
+- formal report SHA-256：`6939938f37e6c067fb678efbca15a94ca561cdccb5bf055835e37103af0df5de`；
+- formal assessment SHA-256：`c5e74df189e33d064156b5edf569bf3e8abfba80e34239cfa8e7b63ef3823271`。

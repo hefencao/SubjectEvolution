@@ -1,0 +1,23 @@
+{
+  "schema": "se-subject-vm-reproduction-opportunity-leverage-sg16-arm-v1",
+  "seed": 27011,
+  "arm": "controlled-value-intact",
+  "write_cut": false,
+  "season_period_ticks": 4,
+  "season_duration_ticks": 1,
+  "season_ticks": 75,
+  "season_eligible_entity_ticks": 5963,
+  "resource_budget_exact_every_tick": true,
+  "final_alive": 83,
+  "total_births": 136,
+  "total_deaths": 101,
+  "harvest_attempts": 3626,
+  "reproduce_attempts": 136,
+  "reproduce_successes": 136,
+  "season_reproduce_attempts": 136,
+  "season_reproduce_successes": 136,
+  "off_season_reproduce_attempts": 0,
+  "final_mean_harvest_learned_bias": 0.032005549778780305,
+  "final_mean_reproduce_learned_bias": 0.10959302840462651,
+  "action_trajectory_fingerprint": "0140979c325fda761e8ab7ed8286dd486e4bde964c51348135a7136c34b7c9c4"
+}

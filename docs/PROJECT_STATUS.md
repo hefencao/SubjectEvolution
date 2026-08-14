@@ -6,6 +6,7 @@
 
 - 当前科学主线已从 **SG-13A G4 retained-state-cut diagnostic** 重新对齐到 **value-system formation / catalytic selection**。SG-14 已在 SG-12C graph-owned modulation readout 上完成 8-source formal：controlled-value middleware health=`8/8`，de-novo multi-fact readout selection=`8/8`，正式资格为 `QUALIFIED-DE-NOVO-MULTIFACT-GRAPH-OWNED-VALUE-READOUT-SELECTION`。这说明 feedback learner 在给定稳定 value interpretation 时是健康的，同时 neutral founder 的多个 Objective-Fact readout ownership 可经 ordinary birth mutation + lifetime learning + lifecycle selection 定向成形；但仍是 static HARVEST opportunity，不等于 context-generalized 完整价值体系。G4 reversal / retained continuity 保持冻结为次级能力边界，不再在价值体系尚未充分成形前继续堆 local feedback/credit knob。工程验证链继续保留 `12b18282` bounded-FULL impact guard。
 - SG-15 development 把机会扩到 ordinary HARVEST acquisition + accepted REPRODUCE birth，但在 seed `26001` 立即暴露 selection-pressure/identifiability 边界：controlled middleware 的 HARVEST / REPRODUCE learned bias 分别为 `+1.9428 / +0.1280`（write-cut 均 `0`），说明两条 feedback write 都可工作；然而 accepted REPRODUCE 仅 `86 vs 83`，随机 Action 已近乎耗尽机会，de-novo 最终仅 `1/64` survivor 同时具有两个非零 readout且 joint-positive=`0`。因此 SG-15 冻结 development HOLD，不把该结果归咎于 feedback network，也不通过调 learning/value 参数救援；下一步优先重构客观 reproduction opportunity 的 lifecycle leverage。
+- SG-16 已把 SG-15 的 reproduction opportunity identifiability 单独关闭：固定 tick-only `period=4 / duration=1` 的短 fertility season，controlled middleware 只给 reproduction readout 正值、acquisition readout 置 0 以隔离 Action 竞争。8/8 formal source 中 intact/cut accepted births 与 season-REPRODUCE attempts 比均为 `1.3472～2.3286×`，intact reproduction learned bias=`0.1196～0.1665`、write-cut=`0`，正式资格为 `QUALIFIED-SEASONAL-REPRODUCTION-OPPORTUNITY-SELECTION-LEVERAGE`。因此 SG-15 的 `1.0361×` 被定位为长期开放资格窗口造成的 selection-leverage 不足，而非 REPRODUCE feedback-learning 上限。该 middleware 仍只作诊断；下一步在这个已资格化机会结构上重新测试 neutral-founder acquisition+reproduction joint value-system formation。
 - 统一 Subject Graph 是当前被验证对象：observation / retained node state / Thought recall / ordinary feedback 进入同一 graph，graph 同时产生 Thought/Action，并由现有 policy eligibility + feedback plasticity 形成 lifetime learned deltas。
 - 探针/select 只能 observer-side 或用于“select 已知后的 downstream component”；不得参与 autonomous attribution / value / learning 本身。
 - `mean-expressed-v1` modulation 保持历史兼容默认，G0～G8 冻结结果不重解释；**SG-12 已独立证明该默认会让 non-value Action-feedback/computation state 在 zero Objective-Fact 下触发 lifetime update**。SG-12A 新增 opt-in `non-action-feedback-causal-subgraph-mean-v1`，只允许本 tick 非零基础 Objective-Fact 建立 modulation causal root；SG-12C `fact-causal-node-gated-readout-v1` 进一步以可遗传/可变 `node_modulation_gate` 显式拥有 readout，zero-gated downstream computation 不自动成为 co-owner；bounded FULL `16/16` 已通过。Objective-Fact 本身仍不是 good/bad label；该 schema 现在可作为显式 opt-in architecture control。single-latest/single-coordinate Thought recall 仍是当前有界 bootstrap，不等同 multi-head。
@@ -40,7 +41,8 @@ SubjectEvolution
 │           ├── [DONE-QUALIFIED-SUBSTRATE / FULL-PASSED] SG-13 retained-state evolvability owner：generic birth mutation 可产生非零 `node_retention` 并形成真实跨 tick retained state；shared config/lifecycle bounded FULL `16/16` 已通过
 │           ├── [DONE-QUALIFIED-DIAGNOSTIC] SG-13A G4 retained-state cut：历史 G0/G4 `_run_tick` 每 tick 清零 node state，冻结 G4 graph 无 retained node；但 latest Action/Objective-Fact carrier 跨 episode reset 保留
 │           ├── [DONE-QUALIFIED] SG-14 multi-fact graph-owned value-readout selection：controlled-value health 8/8；neutral-founder de-novo readout selection 8/8；static HARVEST only
-│           └── [HOLD-DEVELOPMENT] SG-15 multi-opportunity acquisition+reproduction value formation：controlled middleware 证明两条 feedback write 都工作，但 REPRODUCE preference 对 accepted births 仅 `86 vs 83`，joint nonzero readout survivor=`1/64`、joint-positive=`0`；先补生态 opportunity selection leverage，不调 feedback/value 参数
+│           ├── [HOLD-DEVELOPMENT] SG-15 multi-opportunity acquisition+reproduction value formation：controlled middleware 证明两条 feedback write 都工作，但 REPRODUCE preference 对 accepted births 仅 `86 vs 83`，joint nonzero readout survivor=`1/64`、joint-positive=`0`；先补生态 opportunity selection leverage，不调 feedback/value 参数
+│           └── [DONE-QUALIFIED-PREREQUISITE] SG-16 seasonal reproduction opportunity leverage：tick-only short fertility season；controlled reproduction-value intact/cut accepted births=`1.3472～2.3286×`，8/8 formal source 通过；只资格生态 selection leverage，不资格 de-novo/joint value
 ├── [BRANCH-EXP]
 │   └── [FROZEN/HISTORY] T2～T29 等既有分支实验；完整结论只查 results ledger
 ├── [PARAM-EXP]
@@ -52,7 +54,7 @@ SubjectEvolution
 │   ├── [DONE-SUBSTRATE] SUBJ-OI1 / OM1 / OA1 ordinary interaction/action owners
 │   ├── [DONE] ThoughtEvent T1～T13、communication substrate、feedback ingress/plasticity 基础能力
 │   ├── [BLOCKED] multi-history / multi-head recall 与更一般 temporal memory
-│   └── [NEXT] 扩展 value-system formation：SG-15 已证明直接并置 HARVEST+REPRODUCE 时 reproduction opportunity leverage 不足；下一步先构造能让 ordinary REPRODUCE preference 实质改变 accepted offspring/lifecycle outcome 的生态机会，再重新测试 joint acquisition+reproduction value formation；controlled-value middleware 仅作 feedback-health 诊断
+│   └── [NEXT] 扩展 value-system formation：SG-16 已资格化短季节繁殖机会的 accepted-offspring leverage；下一步在**同一冻结 opportunity fixture**上恢复 neutral-founder readout mutation/lifecycle selection，重新测试 acquisition+reproduction joint value formation；controlled-value middleware 继续仅作分层诊断，不成为最终 value authority
 ├── [ENGINEERING]
 │   ├── [DONE] test tier：FULL=core；research/hardware 分离
 │   ├── [DONE] shared-runtime impact guard：不能用 scoped/integration 代替 FULL
@@ -138,3 +140,14 @@ shared runtime / checkpoint / config / Subject VM activation/storage/feedback-pl
 ### SG-12C：graph-owned modulation readout substrate control
 
 SG-12C 只处理 SG-12B 已资格化的 readout-owner 泄漏。新增普通节点结构字段 `node_modulation_gate`；该字段默认 `0`、随结构遗传，并可由 generic topology birth mutation 改变。SG-12A 的 Objective-Fact causal-root mask 不变；新 readout 在 causal mask 内对非零 owner gate 做 `Σ(gate·state)/Σ|gate|`。component control 中，SG-12B 的 `mirror=-fact` descendant 在 readout gate=`0` 时与 root-only arm 的 modulation/update 完全一致；只有显式给 mirror 非零 owner gate 时它才参与并可抵消 modulation。反转普通 fact ingress gate或 readout gate都能在同一 Objective-Fact 下反转 modulation sign。该结果资格化 graph-owned modulation readout substrate/control；shared config/storage/lifecycle semantics 已完成 bounded FULL `16/16`，因此该 schema 现在可作为显式 opt-in architecture control。它仍不等于 evolved value interpretation，也不等于 autonomous exposure。
+
+
+### SG-16：seasonal reproduction opportunity selection-leverage prerequisite
+
+SG-16 不直接重跑 de-novo value selection，而先关闭 SG-15 暴露的 opportunity/selection-pressure identifiability。历史 SG-15 中具备 `fertility>=0.5` 后资格长期保持，seed 26001 的 REPRODUCE attempts 全部被接受（`86/86` 与 `83/83`），所以随机 `1/8` Action 已能近乎耗尽机会。SG-16 只在 study fixture 中加入 outcome-blind、tick-only 的短 fertility season：每 4 tick 开放 1 tick，season 内当前存活主体 fertility=`0.5`，其余 tick=`0`；普通 policy mask、REPRODUCE resolver、birth allocator/commit、learning rate、feedback/readout gate、reproduction threshold/cost 全部不改。
+
+为只诊断“繁殖 preference 是否能转成 lifecycle leverage”，controlled middleware 仅给 reproduction Objective-Fact readout 正 gate；acquisition readout 在该诊断中固定为 0。最初 seed 27001 曾同时打开 acquisition+reproduction readout，HARVEST learned bias≈`+1.97`、REPRODUCE≈`-0.019`、births=`26 vs 73`，证明该 arm 被 Action probability competition 混淆，因此明确标记为 rejected design、不作为科学证据，也没有据此调整 season period/threshold。冻结 reproduction-only 诊断后，development seeds 27011/27012 的 birth leverage 分别为 `1.7895× / 1.5075×`。
+
+随后冻结 8 个全新 formal seeds 与 `>=1.25×` birth/season-REPRODUCE leverage、intact reproduction learned bias `>0`、write-cut=`0`、required=`7/8` 的资格门。formal 最终 `8/8` source 通过：accepted births 与 season-REPRODUCE attempts intact/cut 比=`1.3472～2.3286×`；intact reproduction learned bias=`0.1196～0.1665`，write-cut 全为 `0`。正式状态：`QUALIFIED-SEASONAL-REPRODUCTION-OPPORTUNITY-SELECTION-LEVERAGE`。
+
+合法结论仅为：**不改 feedback/plasticity 学习规则时，只要普通 reproduction eligibility 变成真正会错过的短生态机会，REPRODUCE preference 就可以对 accepted offspring 产生实质因果杠杆。** 这把 SG-15 的 reproduction 失败类定位到 opportunity identifiability，而不是 feedback learner。它仍不资格 de-novo reproduction value、joint acquisition+reproduction value system、context-general value 或 designer reward。下一门应复用同一冻结 opportunity fixture，让 readout ownership/sign 再次从 neutral founder + ordinary mutation + lifecycle selection 形成。

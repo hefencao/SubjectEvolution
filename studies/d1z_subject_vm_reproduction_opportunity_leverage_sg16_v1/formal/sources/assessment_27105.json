@@ -1,0 +1,15 @@
+{
+  "schema": "se-subject-vm-reproduction-opportunity-leverage-sg16-assessment-v1",
+  "seed": 27105,
+  "controlled_feedback_health": true,
+  "birth_ratio_intact_over_cut": 1.6153846153846154,
+  "season_reproduce_attempt_ratio_intact_over_cut": 1.6153846153846154,
+  "opportunity_leverage_qualified": true,
+  "qualification_contract": {
+    "minimum_birth_ratio_intact_over_cut": 1.25,
+    "minimum_season_reproduce_attempt_ratio_intact_over_cut": 1.25,
+    "reproduce_learned_bias_intact_positive": true,
+    "reproduce_learned_bias_write_cut_zero": true
+  },
+  "claim": "seasonal reproduction opportunity leverage prerequisite"
+}
