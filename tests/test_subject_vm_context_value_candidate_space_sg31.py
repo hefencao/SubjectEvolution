@@ -90,3 +90,27 @@ def test_sg31_fast_observer_is_exact_with_runtime_graph_owned_readout() -> None:
         for value in p.context_grid
     ], axis=1)
     np.testing.assert_array_equal(np.asarray(fast, dtype=np.float32), np.asarray(reference, dtype=np.float32))
+
+
+def test_sg31_frozen_formal_result_preserves_candidate_space_only_claim() -> None:
+    import json
+    from pathlib import Path
+    assessment = json.loads(Path(
+        "studies/d1z_subject_vm_context_value_candidate_space_sg31_v1/formal/sg31_formal_assessment.json"
+    ).read_text(encoding="utf-8"))
+    assert assessment["status"] == "QUALIFIED-ORDINARY-CONTEXT-VALUE-CANDIDATE-SPACE-REACHABILITY"
+    assert assessment["qualified"] is True
+    assert assessment["qualified_sources"] == 8
+    assert assessment["total_sources"] == 8
+    assert assessment["evolved_context_value_qualified"] is False
+    assert assessment["selection_claim_authorized"] is False
+    for source in assessment["sources"]:
+        assert source["passed"] is True
+        assert source["zero_mutation_control_ok"] is True
+        assert source["ordinary_mutation_owner_ok"] is True
+        assert source["helper_shortcut_audit_ok"] is True
+        assert source["context_fact_cut_spans_zero"] is True
+        assert source["repeatability_exact"] is True
+        assert source["increasing_crossing_exposures"] >= 1
+        assert source["decreasing_crossing_exposures"] >= 1
+        assert source["total_crossing_exposures"] >= 4

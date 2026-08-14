@@ -39,3 +39,9 @@ SG-31 回到 `VAL-01` 的 endogenous context-value formation，但**先不做 li
 冻结 formal 前的 2-source development（seed `31001/31002`）在 64 lineage × 8 fixed-replacement generations 下，ordinary mutation 分别产生 total sign-crossing exposures `21 / 13`；两 source 都至少访问一次 increasing 与 decreasing orientation，final crossing count=`4 / 3`。zero-mutation control 保持 64/64 neutral；clone/checkpoint/repeatability exact；context/fact edge cut span exact 0。development study SHA256=`d86a6976b24e3e1d504c1f43631db31145a03ec441042652df093f3bb18bcdf5`。
 
 据此 formal gate 在看 formal seed 前冻结为 source-level reachability：两种 crossing orientation 各至少 1 exposure、总 crossing exposure至少4，并要求普通 mutation owner / zero-control / cuts / clone / checkpoint / repeatability 全健康；7/8 source 才资格化。final-generation orientation 共存不作为门，因为 SG-31 明确没有 fitness selection。
+
+## Formal frozen result
+
+状态：`QUALIFIED-ORDINARY-CONTEXT-VALUE-CANDIDATE-SPACE-REACHABILITY`。8/8 formal source 通过预登记 source gate；total crossing exposure=`12～36`，每 source increasing exposure=`2～12`、decreasing exposure=`3～29`。zero-mutation control、ordinary mutation-owner audit、helper/shortcut audit、context/fact cuts、clone/checkpoint/repeatability 全部通过。
+
+该结果只排除“现有 ordinary generic graph mutation 根本到不了 context-conditioned value interpretation”这一上游解释。它**不**资格 lifecycle selection、adaptive orientation、evolved value 或 value-system formation；final-generation orientation coexistence 也不是本门 qualification。

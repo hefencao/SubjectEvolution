@@ -1,0 +1,5008 @@
+{
+  "schema": "se-subject-vm-context-value-candidate-space-sg31-study-v1",
+  "project_version": "0.193.0",
+  "formal": true,
+  "parameters": {
+    "seeds": [
+      506044606,
+      1728302849,
+      1121973685,
+      62992162,
+      1360177989,
+      1994223123,
+      1839569640,
+      170156517
+    ],
+    "lineages": 64,
+    "replacement_generations": 8,
+    "context_grid": [
+      0.1,
+      0.3,
+      0.5,
+      0.7,
+      0.9
+    ],
+    "objective_fact_value": 1.0,
+    "mutation_probability": 0.75,
+    "field_mutation_probability": 0.65,
+    "gate_mutation_std": 0.25,
+    "gate_min": -1.5,
+    "gate_max": 1.5,
+    "bandwidth_mutation_std": 0.25,
+    "bandwidth_min": 0.25,
+    "bandwidth_max": 2.0
+  },
+  "target_file": "subject_vm_context_value_candidate_space_sg31_v1.json",
+  "target_sha256": "24c5b99f2399889397e71849c56adcb14be17f3d7897ab66f4413fe48d665211",
+  "sources": [
+    {
+      "seed": 506044606,
+      "zero-mutation-control": {
+        "schema": "se-subject-vm-context-value-candidate-space-sg31-seed-v1",
+        "seed": 506044606,
+        "mutation_enabled": false,
+        "fixed_replacement_no_fitness_selection": true,
+        "founder_value_ownership_zero": true,
+        "carrier_scaffold_fixed": true,
+        "body_context_threshold_or_basis_helper_used": false,
+        "correct_sign_used": false,
+        "correct_action_used": false,
+        "observer_output_enters_subject_path": false,
+        "founder": {
+          "context_grid": [
+            0.1,
+            0.3,
+            0.5,
+            0.7,
+            0.9
+          ],
+          "neutral_count": 64,
+          "static_positive_count": 0,
+          "static_negative_count": 0,
+          "sign_crossing_count": 0,
+          "increasing_sign_crossing_count": 0,
+          "decreasing_sign_crossing_count": 0,
+          "context_cut_span_abs_max": 0.0,
+          "fact_cut_span_abs_max": 0.0,
+          "modulation_abs_max": 0.0,
+          "context_edge_nonzero_count": 0,
+          "fact_edge_nonzero_count": 0,
+          "readout_modulation_nonzero_count": 0,
+          "fact_root_modulation_nonzero_count": 0,
+          "matrix_sha256": "bfe492baf731a0dbf6e1e050f5bc3fe8c1b049383194dcdf82f023bfa409f462"
+        },
+        "generations": [
+          {
+            "generation": 1,
+            "phenotype": {
+              "context_grid": [
+                0.1,
+                0.3,
+                0.5,
+                0.7,
+                0.9
+              ],
+              "neutral_count": 64,
+              "static_positive_count": 0,
+              "static_negative_count": 0,
+              "sign_crossing_count": 0,
+              "increasing_sign_crossing_count": 0,
+              "decreasing_sign_crossing_count": 0,
+              "context_cut_span_abs_max": 0.0,
+              "fact_cut_span_abs_max": 0.0,
+              "modulation_abs_max": 0.0,
+              "context_edge_nonzero_count": 0,
+              "fact_edge_nonzero_count": 0,
+              "readout_modulation_nonzero_count": 0,
+              "fact_root_modulation_nonzero_count": 0,
+              "matrix_sha256": "bfe492baf731a0dbf6e1e050f5bc3fe8c1b049383194dcdf82f023bfa409f462"
+            }
+          },
+          {
+            "generation": 2,
+            "phenotype": {
+              "context_grid": [
+                0.1,
+                0.3,
+                0.5,
+                0.7,
+                0.9
+              ],
+              "neutral_count": 64,
+              "static_positive_count": 0,
+              "static_negative_count": 0,
+              "sign_crossing_count": 0,
+              "increasing_sign_crossing_count": 0,
+              "decreasing_sign_crossing_count": 0,
+              "context_cut_span_abs_max": 0.0,
+              "fact_cut_span_abs_max": 0.0,
+              "modulation_abs_max": 0.0,
+              "context_edge_nonzero_count": 0,
+              "fact_edge_nonzero_count": 0,
+              "readout_modulation_nonzero_count": 0,
+              "fact_root_modulation_nonzero_count": 0,
+              "matrix_sha256": "bfe492baf731a0dbf6e1e050f5bc3fe8c1b049383194dcdf82f023bfa409f462"
+            }
+          },
+          {
+            "generation": 3,
+            "phenotype": {
+              "context_grid": [
+                0.1,
+                0.3,
+                0.5,
+                0.7,
+                0.9
+              ],
+              "neutral_count": 64,
+              "static_positive_count": 0,
+              "static_negative_count": 0,
+              "sign_crossing_count": 0,
+              "increasing_sign_crossing_count": 0,
+              "decreasing_sign_crossing_count": 0,
+              "context_cut_span_abs_max": 0.0,
+              "fact_cut_span_abs_max": 0.0,
+              "modulation_abs_max": 0.0,
+              "context_edge_nonzero_count": 0,
+              "fact_edge_nonzero_count": 0,
+              "readout_modulation_nonzero_count": 0,
+              "fact_root_modulation_nonzero_count": 0,
+              "matrix_sha256": "bfe492baf731a0dbf6e1e050f5bc3fe8c1b049383194dcdf82f023bfa409f462"
+            }
+          },
+          {
+            "generation": 4,
+            "phenotype": {
+              "context_grid": [
+                0.1,
+                0.3,
+                0.5,
+                0.7,
+                0.9
+              ],
+              "neutral_count": 64,
+              "static_positive_count": 0,
+              "static_negative_count": 0,
+              "sign_crossing_count": 0,
+              "increasing_sign_crossing_count": 0,
+              "decreasing_sign_crossing_count": 0,
+              "context_cut_span_abs_max": 0.0,
+              "fact_cut_span_abs_max": 0.0,
+              "modulation_abs_max": 0.0,
+              "context_edge_nonzero_count": 0,
+              "fact_edge_nonzero_count": 0,
+              "readout_modulation_nonzero_count": 0,
+              "fact_root_modulation_nonzero_count": 0,
+              "matrix_sha256": "bfe492baf731a0dbf6e1e050f5bc3fe8c1b049383194dcdf82f023bfa409f462"
+            }
+          },
+          {
+            "generation": 5,
+            "phenotype": {
+              "context_grid": [
+                0.1,
+                0.3,
+                0.5,
+                0.7,
+                0.9
+              ],
+              "neutral_count": 64,
+              "static_positive_count": 0,
+              "static_negative_count": 0,
+              "sign_crossing_count": 0,
+              "increasing_sign_crossing_count": 0,
+              "decreasing_sign_crossing_count": 0,
+              "context_cut_span_abs_max": 0.0,
+              "fact_cut_span_abs_max": 0.0,
+              "modulation_abs_max": 0.0,
+              "context_edge_nonzero_count": 0,
+              "fact_edge_nonzero_count": 0,
+              "readout_modulation_nonzero_count": 0,
+              "fact_root_modulation_nonzero_count": 0,
+              "matrix_sha256": "bfe492baf731a0dbf6e1e050f5bc3fe8c1b049383194dcdf82f023bfa409f462"
+            }
+          },
+          {
+            "generation": 6,
+            "phenotype": {
+              "context_grid": [
+                0.1,
+                0.3,
+                0.5,
+                0.7,
+                0.9
+              ],
+              "neutral_count": 64,
+              "static_positive_count": 0,
+              "static_negative_count": 0,
+              "sign_crossing_count": 0,
+              "increasing_sign_crossing_count": 0,
+              "decreasing_sign_crossing_count": 0,
+              "context_cut_span_abs_max": 0.0,
+              "fact_cut_span_abs_max": 0.0,
+              "modulation_abs_max": 0.0,
+              "context_edge_nonzero_count": 0,
+              "fact_edge_nonzero_count": 0,
+              "readout_modulation_nonzero_count": 0,
+              "fact_root_modulation_nonzero_count": 0,
+              "matrix_sha256": "bfe492baf731a0dbf6e1e050f5bc3fe8c1b049383194dcdf82f023bfa409f462"
+            }
+          },
+          {
+            "generation": 7,
+            "phenotype": {
+              "context_grid": [
+                0.1,
+                0.3,
+                0.5,
+                0.7,
+                0.9
+              ],
+              "neutral_count": 64,
+              "static_positive_count": 0,
+              "static_negative_count": 0,
+              "sign_crossing_count": 0,
+              "increasing_sign_crossing_count": 0,
+              "decreasing_sign_crossing_count": 0,
+              "context_cut_span_abs_max": 0.0,
+              "fact_cut_span_abs_max": 0.0,
+              "modulation_abs_max": 0.0,
+              "context_edge_nonzero_count": 0,
+              "fact_edge_nonzero_count": 0,
+              "readout_modulation_nonzero_count": 0,
+              "fact_root_modulation_nonzero_count": 0,
+              "matrix_sha256": "bfe492baf731a0dbf6e1e050f5bc3fe8c1b049383194dcdf82f023bfa409f462"
+            }
+          },
+          {
+            "generation": 8,
+            "phenotype": {
+              "context_grid": [
+                0.1,
+                0.3,
+                0.5,
+                0.7,
+                0.9
+              ],
+              "neutral_count": 64,
+              "static_positive_count": 0,
+              "static_negative_count": 0,
+              "sign_crossing_count": 0,
+              "increasing_sign_crossing_count": 0,
+              "decreasing_sign_crossing_count": 0,
+              "context_cut_span_abs_max": 0.0,
+              "fact_cut_span_abs_max": 0.0,
+              "modulation_abs_max": 0.0,
+              "context_edge_nonzero_count": 0,
+              "fact_edge_nonzero_count": 0,
+              "readout_modulation_nonzero_count": 0,
+              "fact_root_modulation_nonzero_count": 0,
+              "matrix_sha256": "bfe492baf731a0dbf6e1e050f5bc3fe8c1b049383194dcdf82f023bfa409f462"
+            }
+          }
+        ],
+        "final": {
+          "context_grid": [
+            0.1,
+            0.3,
+            0.5,
+            0.7,
+            0.9
+          ],
+          "neutral_count": 64,
+          "static_positive_count": 0,
+          "static_negative_count": 0,
+          "sign_crossing_count": 0,
+          "increasing_sign_crossing_count": 0,
+          "decreasing_sign_crossing_count": 0,
+          "context_cut_span_abs_max": 0.0,
+          "fact_cut_span_abs_max": 0.0,
+          "modulation_abs_max": 0.0,
+          "context_edge_nonzero_count": 0,
+          "fact_edge_nonzero_count": 0,
+          "readout_modulation_nonzero_count": 0,
+          "fact_root_modulation_nonzero_count": 0,
+          "matrix_sha256": "bfe492baf731a0dbf6e1e050f5bc3fe8c1b049383194dcdf82f023bfa409f462"
+        },
+        "topology_accounting": {
+          "inherited_births": 512,
+          "mutated_births": 0,
+          "node_expression_mutations": 0,
+          "node_operator_mutations": 0,
+          "node_phase_mutations": 0,
+          "node_input_mutations": 0,
+          "node_output_mutations": 0,
+          "node_modulation_mutations": 0,
+          "node_retention_mutations": 0,
+          "edge_expression_mutations": 0,
+          "edge_routing_mutations": 0,
+          "edge_parameter_mutations": 0,
+          "neutralized_nodes": 0,
+          "neutralized_edges": 0,
+          "neutralized_excess_nodes": 0,
+          "neutralized_excess_edges": 0,
+          "birth_mutation_cost_units": 0,
+          "maintenance_batches": 0,
+          "maintenance_rows": 0,
+          "expressed_node_ticks": 0,
+          "expressed_edge_ticks": 0,
+          "maintenance_cost_units": 0,
+          "physical_energy": 0.0
+        },
+        "clone_exact": true,
+        "checkpoint_exact": true,
+        "final_structure_sha256": "3125b33c27f7a322a1ebf192467d0e214bed8c3fc8910bca56956a35b4e4d98c"
+      },
+      "ordinary-standing-variation": {
+        "schema": "se-subject-vm-context-value-candidate-space-sg31-seed-v1",
+        "seed": 506044606,
+        "mutation_enabled": true,
+        "fixed_replacement_no_fitness_selection": true,
+        "founder_value_ownership_zero": true,
+        "carrier_scaffold_fixed": true,
+        "body_context_threshold_or_basis_helper_used": false,
+        "correct_sign_used": false,
+        "correct_action_used": false,
+        "observer_output_enters_subject_path": false,
+        "founder": {
+          "context_grid": [
+            0.1,
+            0.3,
+            0.5,
+            0.7,
+            0.9
+          ],
+          "neutral_count": 64,
+          "static_positive_count": 0,
+          "static_negative_count": 0,
+          "sign_crossing_count": 0,
+          "increasing_sign_crossing_count": 0,
+          "decreasing_sign_crossing_count": 0,
+          "context_cut_span_abs_max": 0.0,
+          "fact_cut_span_abs_max": 0.0,
+          "modulation_abs_max": 0.0,
+          "context_edge_nonzero_count": 0,
+          "fact_edge_nonzero_count": 0,
+          "readout_modulation_nonzero_count": 0,
+          "fact_root_modulation_nonzero_count": 0,
+          "matrix_sha256": "bfe492baf731a0dbf6e1e050f5bc3fe8c1b049383194dcdf82f023bfa409f462"
+        },
+        "generations": [
+          {
+            "generation": 1,
+            "phenotype": {
+              "context_grid": [
+                0.1,
+                0.3,
+                0.5,
+                0.7,
+                0.9
+              ],
+              "neutral_count": 52,
+              "static_positive_count": 6,
+              "static_negative_count": 6,
+              "sign_crossing_count": 0,
+              "increasing_sign_crossing_count": 0,
+              "decreasing_sign_crossing_count": 0,
+              "context_cut_span_abs_max": 0.0,
+              "fact_cut_span_abs_max": 0.0,
+              "modulation_abs_max": 1.0,
+              "context_edge_nonzero_count": 21,
+              "fact_edge_nonzero_count": 15,
+              "readout_modulation_nonzero_count": 12,
+              "fact_root_modulation_nonzero_count": 9,
+              "matrix_sha256": "a04715cf2d767366abfe5265471b49b7befc7aec3a0c2ecfa7f5125fe646da8b"
+            }
+          },
+          {
+            "generation": 2,
+            "phenotype": {
+              "context_grid": [
+                0.1,
+                0.3,
+                0.5,
+                0.7,
+                0.9
+              ],
+              "neutral_count": 43,
+              "static_positive_count": 10,
+              "static_negative_count": 11,
+              "sign_crossing_count": 0,
+              "increasing_sign_crossing_count": 0,
+              "decreasing_sign_crossing_count": 0,
+              "context_cut_span_abs_max": 0.0,
+              "fact_cut_span_abs_max": 0.0,
+              "modulation_abs_max": 1.0,
+              "context_edge_nonzero_count": 30,
+              "fact_edge_nonzero_count": 25,
+              "readout_modulation_nonzero_count": 19,
+              "fact_root_modulation_nonzero_count": 16,
+              "matrix_sha256": "8af5305bb7c30fef537f3d01d733fc57a59ac7203b6a150d96ef48987c281cee"
+            }
+          },
+          {
+            "generation": 3,
+            "phenotype": {
+              "context_grid": [
+                0.1,
+                0.3,
+                0.5,
+                0.7,
+                0.9
+              ],
+              "neutral_count": 33,
+              "static_positive_count": 16,
+              "static_negative_count": 15,
+              "sign_crossing_count": 0,
+              "increasing_sign_crossing_count": 0,
+              "decreasing_sign_crossing_count": 0,
+              "context_cut_span_abs_max": 0.0,
+              "fact_cut_span_abs_max": 0.0,
+              "modulation_abs_max": 1.0,
+              "context_edge_nonzero_count": 37,
+              "fact_edge_nonzero_count": 35,
+              "readout_modulation_nonzero_count": 32,
+              "fact_root_modulation_nonzero_count": 19,
+              "matrix_sha256": "72c7d952e4dbc8e1ce45f948949a97f963893e96c30d410f6afaff4ac7d4306e"
+            }
+          },
+          {
+            "generation": 4,
+            "phenotype": {
+              "context_grid": [
+                0.1,
+                0.3,
+                0.5,
+                0.7,
+                0.9
+              ],
+              "neutral_count": 23,
+              "static_positive_count": 19,
+              "static_negative_count": 21,
+              "sign_crossing_count": 1,
+              "increasing_sign_crossing_count": 0,
+              "decreasing_sign_crossing_count": 1,
+              "context_cut_span_abs_max": 0.0,
+              "fact_cut_span_abs_max": 0.0,
+              "modulation_abs_max": 1.0,
+              "context_edge_nonzero_count": 41,
+              "fact_edge_nonzero_count": 42,
+              "readout_modulation_nonzero_count": 36,
+              "fact_root_modulation_nonzero_count": 27,
+              "matrix_sha256": "3fc1027147cb202a43931b68a9dd79d1e4531247fba5257fcc1171ad4bbac5fb"
+            }
+          },
+          {
+            "generation": 5,
+            "phenotype": {
+              "context_grid": [
+                0.1,
+                0.3,
+                0.5,
+                0.7,
+                0.9
+              ],
+              "neutral_count": 18,
+              "static_positive_count": 17,
+              "static_negative_count": 23,
+              "sign_crossing_count": 6,
+              "increasing_sign_crossing_count": 2,
+              "decreasing_sign_crossing_count": 4,
+              "context_cut_span_abs_max": 0.0,
+              "fact_cut_span_abs_max": 0.0,
+              "modulation_abs_max": 1.0,
+              "context_edge_nonzero_count": 49,
+              "fact_edge_nonzero_count": 47,
+              "readout_modulation_nonzero_count": 40,
+              "fact_root_modulation_nonzero_count": 30,
+              "matrix_sha256": "50a2d124de1f77e6552c453ba715e49ec1275f3bc710dba2f40892c582d12421"
+            }
+          },
+          {
+            "generation": 6,
+            "phenotype": {
+              "context_grid": [
+                0.1,
+                0.3,
+                0.5,
+                0.7,
+                0.9
+              ],
+              "neutral_count": 12,
+              "static_positive_count": 22,
+              "static_negative_count": 25,
+              "sign_crossing_count": 5,
+              "increasing_sign_crossing_count": 1,
+              "decreasing_sign_crossing_count": 4,
+              "context_cut_span_abs_max": 0.0,
+              "fact_cut_span_abs_max": 0.0,
+              "modulation_abs_max": 1.0,
+              "context_edge_nonzero_count": 50,
+              "fact_edge_nonzero_count": 52,
+              "readout_modulation_nonzero_count": 44,
+              "fact_root_modulation_nonzero_count": 36,
+              "matrix_sha256": "cc9e755e9c55b04e31397bbd50bd8ac8cda789b0ba31b6f11f292bd3fef9b202"
+            }
+          },
+          {
+            "generation": 7,
+            "phenotype": {
+              "context_grid": [
+                0.1,
+                0.3,
+                0.5,
+                0.7,
+                0.9
+              ],
+              "neutral_count": 9,
+              "static_positive_count": 23,
+              "static_negative_count": 26,
+              "sign_crossing_count": 6,
+              "increasing_sign_crossing_count": 1,
+              "decreasing_sign_crossing_count": 5,
+              "context_cut_span_abs_max": 0.0,
+              "fact_cut_span_abs_max": 0.0,
+              "modulation_abs_max": 1.104141116142273,
+              "context_edge_nonzero_count": 52,
+              "fact_edge_nonzero_count": 55,
+              "readout_modulation_nonzero_count": 45,
+              "fact_root_modulation_nonzero_count": 42,
+              "matrix_sha256": "7eccf62e9651ca9796e2ba8944b6068284cd2a4d52770bfe9fc106b6f2956dbd"
+            }
+          },
+          {
+            "generation": 8,
+            "phenotype": {
+              "context_grid": [
+                0.1,
+                0.3,
+                0.5,
+                0.7,
+                0.9
+              ],
+              "neutral_count": 6,
+              "static_positive_count": 30,
+              "static_negative_count": 24,
+              "sign_crossing_count": 4,
+              "increasing_sign_crossing_count": 2,
+              "decreasing_sign_crossing_count": 2,
+              "context_cut_span_abs_max": 0.0,
+              "fact_cut_span_abs_max": 0.0,
+              "modulation_abs_max": 1.0140714645385742,
+              "context_edge_nonzero_count": 55,
+              "fact_edge_nonzero_count": 57,
+              "readout_modulation_nonzero_count": 50,
+              "fact_root_modulation_nonzero_count": 45,
+              "matrix_sha256": "504e7188821458cd4ff5778554f6bd27e23eeb673229f5c1de6295dfe9be6839"
+            }
+          }
+        ],
+        "final": {
+          "context_grid": [
+            0.1,
+            0.3,
+            0.5,
+            0.7,
+            0.9
+          ],
+          "neutral_count": 6,
+          "static_positive_count": 30,
+          "static_negative_count": 24,
+          "sign_crossing_count": 4,
+          "increasing_sign_crossing_count": 2,
+          "decreasing_sign_crossing_count": 2,
+          "context_cut_span_abs_max": 0.0,
+          "fact_cut_span_abs_max": 0.0,
+          "modulation_abs_max": 1.0140714645385742,
+          "context_edge_nonzero_count": 55,
+          "fact_edge_nonzero_count": 57,
+          "readout_modulation_nonzero_count": 50,
+          "fact_root_modulation_nonzero_count": 45,
+          "matrix_sha256": "504e7188821458cd4ff5778554f6bd27e23eeb673229f5c1de6295dfe9be6839"
+        },
+        "topology_accounting": {
+          "inherited_births": 512,
+          "mutated_births": 325,
+          "node_expression_mutations": 0,
+          "node_operator_mutations": 0,
+          "node_phase_mutations": 0,
+          "node_input_mutations": 0,
+          "node_output_mutations": 0,
+          "node_modulation_mutations": 232,
+          "node_retention_mutations": 0,
+          "edge_expression_mutations": 0,
+          "edge_routing_mutations": 0,
+          "edge_parameter_mutations": 256,
+          "neutralized_nodes": 0,
+          "neutralized_edges": 0,
+          "neutralized_excess_nodes": 0,
+          "neutralized_excess_edges": 0,
+          "birth_mutation_cost_units": 0,
+          "maintenance_batches": 0,
+          "maintenance_rows": 0,
+          "expressed_node_ticks": 0,
+          "expressed_edge_ticks": 0,
+          "maintenance_cost_units": 0,
+          "physical_energy": 0.0
+        },
+        "clone_exact": true,
+        "checkpoint_exact": true,
+        "final_structure_sha256": "26833846970e766d6cb90f11415539101c84b57e50550c26ae60b7de8e9da474"
+      },
+      "repeatability_exact": true
+    },
+    {
+      "seed": 1728302849,
+      "zero-mutation-control": {
+        "schema": "se-subject-vm-context-value-candidate-space-sg31-seed-v1",
+        "seed": 1728302849,
+        "mutation_enabled": false,
+        "fixed_replacement_no_fitness_selection": true,
+        "founder_value_ownership_zero": true,
+        "carrier_scaffold_fixed": true,
+        "body_context_threshold_or_basis_helper_used": false,
+        "correct_sign_used": false,
+        "correct_action_used": false,
+        "observer_output_enters_subject_path": false,
+        "founder": {
+          "context_grid": [
+            0.1,
+            0.3,
+            0.5,
+            0.7,
+            0.9
+          ],
+          "neutral_count": 64,
+          "static_positive_count": 0,
+          "static_negative_count": 0,
+          "sign_crossing_count": 0,
+          "increasing_sign_crossing_count": 0,
+          "decreasing_sign_crossing_count": 0,
+          "context_cut_span_abs_max": 0.0,
+          "fact_cut_span_abs_max": 0.0,
+          "modulation_abs_max": 0.0,
+          "context_edge_nonzero_count": 0,
+          "fact_edge_nonzero_count": 0,
+          "readout_modulation_nonzero_count": 0,
+          "fact_root_modulation_nonzero_count": 0,
+          "matrix_sha256": "bfe492baf731a0dbf6e1e050f5bc3fe8c1b049383194dcdf82f023bfa409f462"
+        },
+        "generations": [
+          {
+            "generation": 1,
+            "phenotype": {
+              "context_grid": [
+                0.1,
+                0.3,
+                0.5,
+                0.7,
+                0.9
+              ],
+              "neutral_count": 64,
+              "static_positive_count": 0,
+              "static_negative_count": 0,
+              "sign_crossing_count": 0,
+              "increasing_sign_crossing_count": 0,
+              "decreasing_sign_crossing_count": 0,
+              "context_cut_span_abs_max": 0.0,
+              "fact_cut_span_abs_max": 0.0,
+              "modulation_abs_max": 0.0,
+              "context_edge_nonzero_count": 0,
+              "fact_edge_nonzero_count": 0,
+              "readout_modulation_nonzero_count": 0,
+              "fact_root_modulation_nonzero_count": 0,
+              "matrix_sha256": "bfe492baf731a0dbf6e1e050f5bc3fe8c1b049383194dcdf82f023bfa409f462"
+            }
+          },
+          {
+            "generation": 2,
+            "phenotype": {
+              "context_grid": [
+                0.1,
+                0.3,
+                0.5,
+                0.7,
+                0.9
+              ],
+              "neutral_count": 64,
+              "static_positive_count": 0,
+              "static_negative_count": 0,
+              "sign_crossing_count": 0,
+              "increasing_sign_crossing_count": 0,
+              "decreasing_sign_crossing_count": 0,
+              "context_cut_span_abs_max": 0.0,
+              "fact_cut_span_abs_max": 0.0,
+              "modulation_abs_max": 0.0,
+              "context_edge_nonzero_count": 0,
+              "fact_edge_nonzero_count": 0,
+              "readout_modulation_nonzero_count": 0,
+              "fact_root_modulation_nonzero_count": 0,
+              "matrix_sha256": "bfe492baf731a0dbf6e1e050f5bc3fe8c1b049383194dcdf82f023bfa409f462"
+            }
+          },
+          {
+            "generation": 3,
+            "phenotype": {
+              "context_grid": [
+                0.1,
+                0.3,
+                0.5,
+                0.7,
+                0.9
+              ],
+              "neutral_count": 64,
+              "static_positive_count": 0,
+              "static_negative_count": 0,
+              "sign_crossing_count": 0,
+              "increasing_sign_crossing_count": 0,
+              "decreasing_sign_crossing_count": 0,
+              "context_cut_span_abs_max": 0.0,
+              "fact_cut_span_abs_max": 0.0,
+              "modulation_abs_max": 0.0,
+              "context_edge_nonzero_count": 0,
+              "fact_edge_nonzero_count": 0,
+              "readout_modulation_nonzero_count": 0,
+              "fact_root_modulation_nonzero_count": 0,
+              "matrix_sha256": "bfe492baf731a0dbf6e1e050f5bc3fe8c1b049383194dcdf82f023bfa409f462"
+            }
+          },
+          {
+            "generation": 4,
+            "phenotype": {
+              "context_grid": [
+                0.1,
+                0.3,
+                0.5,
+                0.7,
+                0.9
+              ],
+              "neutral_count": 64,
+              "static_positive_count": 0,
+              "static_negative_count": 0,
+              "sign_crossing_count": 0,
+              "increasing_sign_crossing_count": 0,
+              "decreasing_sign_crossing_count": 0,
+              "context_cut_span_abs_max": 0.0,
+              "fact_cut_span_abs_max": 0.0,
+              "modulation_abs_max": 0.0,
+              "context_edge_nonzero_count": 0,
+              "fact_edge_nonzero_count": 0,
+              "readout_modulation_nonzero_count": 0,
+              "fact_root_modulation_nonzero_count": 0,
+              "matrix_sha256": "bfe492baf731a0dbf6e1e050f5bc3fe8c1b049383194dcdf82f023bfa409f462"
+            }
+          },
+          {
+            "generation": 5,
+            "phenotype": {
+              "context_grid": [
+                0.1,
+                0.3,
+                0.5,
+                0.7,
+                0.9
+              ],
+              "neutral_count": 64,
+              "static_positive_count": 0,
+              "static_negative_count": 0,
+              "sign_crossing_count": 0,
+              "increasing_sign_crossing_count": 0,
+              "decreasing_sign_crossing_count": 0,
+              "context_cut_span_abs_max": 0.0,
+              "fact_cut_span_abs_max": 0.0,
+              "modulation_abs_max": 0.0,
+              "context_edge_nonzero_count": 0,
+              "fact_edge_nonzero_count": 0,
+              "readout_modulation_nonzero_count": 0,
+              "fact_root_modulation_nonzero_count": 0,
+              "matrix_sha256": "bfe492baf731a0dbf6e1e050f5bc3fe8c1b049383194dcdf82f023bfa409f462"
+            }
+          },
+          {
+            "generation": 6,
+            "phenotype": {
+              "context_grid": [
+                0.1,
+                0.3,
+                0.5,
+                0.7,
+                0.9
+              ],
+              "neutral_count": 64,
+              "static_positive_count": 0,
+              "static_negative_count": 0,
+              "sign_crossing_count": 0,
+              "increasing_sign_crossing_count": 0,
+              "decreasing_sign_crossing_count": 0,
+              "context_cut_span_abs_max": 0.0,
+              "fact_cut_span_abs_max": 0.0,
+              "modulation_abs_max": 0.0,
+              "context_edge_nonzero_count": 0,
+              "fact_edge_nonzero_count": 0,
+              "readout_modulation_nonzero_count": 0,
+              "fact_root_modulation_nonzero_count": 0,
+              "matrix_sha256": "bfe492baf731a0dbf6e1e050f5bc3fe8c1b049383194dcdf82f023bfa409f462"
+            }
+          },
+          {
+            "generation": 7,
+            "phenotype": {
+              "context_grid": [
+                0.1,
+                0.3,
+                0.5,
+                0.7,
+                0.9
+              ],
+              "neutral_count": 64,
+              "static_positive_count": 0,
+              "static_negative_count": 0,
+              "sign_crossing_count": 0,
+              "increasing_sign_crossing_count": 0,
+              "decreasing_sign_crossing_count": 0,
+              "context_cut_span_abs_max": 0.0,
+              "fact_cut_span_abs_max": 0.0,
+              "modulation_abs_max": 0.0,
+              "context_edge_nonzero_count": 0,
+              "fact_edge_nonzero_count": 0,
+              "readout_modulation_nonzero_count": 0,
+              "fact_root_modulation_nonzero_count": 0,
+              "matrix_sha256": "bfe492baf731a0dbf6e1e050f5bc3fe8c1b049383194dcdf82f023bfa409f462"
+            }
+          },
+          {
+            "generation": 8,
+            "phenotype": {
+              "context_grid": [
+                0.1,
+                0.3,
+                0.5,
+                0.7,
+                0.9
+              ],
+              "neutral_count": 64,
+              "static_positive_count": 0,
+              "static_negative_count": 0,
+              "sign_crossing_count": 0,
+              "increasing_sign_crossing_count": 0,
+              "decreasing_sign_crossing_count": 0,
+              "context_cut_span_abs_max": 0.0,
+              "fact_cut_span_abs_max": 0.0,
+              "modulation_abs_max": 0.0,
+              "context_edge_nonzero_count": 0,
+              "fact_edge_nonzero_count": 0,
+              "readout_modulation_nonzero_count": 0,
+              "fact_root_modulation_nonzero_count": 0,
+              "matrix_sha256": "bfe492baf731a0dbf6e1e050f5bc3fe8c1b049383194dcdf82f023bfa409f462"
+            }
+          }
+        ],
+        "final": {
+          "context_grid": [
+            0.1,
+            0.3,
+            0.5,
+            0.7,
+            0.9
+          ],
+          "neutral_count": 64,
+          "static_positive_count": 0,
+          "static_negative_count": 0,
+          "sign_crossing_count": 0,
+          "increasing_sign_crossing_count": 0,
+          "decreasing_sign_crossing_count": 0,
+          "context_cut_span_abs_max": 0.0,
+          "fact_cut_span_abs_max": 0.0,
+          "modulation_abs_max": 0.0,
+          "context_edge_nonzero_count": 0,
+          "fact_edge_nonzero_count": 0,
+          "readout_modulation_nonzero_count": 0,
+          "fact_root_modulation_nonzero_count": 0,
+          "matrix_sha256": "bfe492baf731a0dbf6e1e050f5bc3fe8c1b049383194dcdf82f023bfa409f462"
+        },
+        "topology_accounting": {
+          "inherited_births": 512,
+          "mutated_births": 0,
+          "node_expression_mutations": 0,
+          "node_operator_mutations": 0,
+          "node_phase_mutations": 0,
+          "node_input_mutations": 0,
+          "node_output_mutations": 0,
+          "node_modulation_mutations": 0,
+          "node_retention_mutations": 0,
+          "edge_expression_mutations": 0,
+          "edge_routing_mutations": 0,
+          "edge_parameter_mutations": 0,
+          "neutralized_nodes": 0,
+          "neutralized_edges": 0,
+          "neutralized_excess_nodes": 0,
+          "neutralized_excess_edges": 0,
+          "birth_mutation_cost_units": 0,
+          "maintenance_batches": 0,
+          "maintenance_rows": 0,
+          "expressed_node_ticks": 0,
+          "expressed_edge_ticks": 0,
+          "maintenance_cost_units": 0,
+          "physical_energy": 0.0
+        },
+        "clone_exact": true,
+        "checkpoint_exact": true,
+        "final_structure_sha256": "3125b33c27f7a322a1ebf192467d0e214bed8c3fc8910bca56956a35b4e4d98c"
+      },
+      "ordinary-standing-variation": {
+        "schema": "se-subject-vm-context-value-candidate-space-sg31-seed-v1",
+        "seed": 1728302849,
+        "mutation_enabled": true,
+        "fixed_replacement_no_fitness_selection": true,
+        "founder_value_ownership_zero": true,
+        "carrier_scaffold_fixed": true,
+        "body_context_threshold_or_basis_helper_used": false,
+        "correct_sign_used": false,
+        "correct_action_used": false,
+        "observer_output_enters_subject_path": false,
+        "founder": {
+          "context_grid": [
+            0.1,
+            0.3,
+            0.5,
+            0.7,
+            0.9
+          ],
+          "neutral_count": 64,
+          "static_positive_count": 0,
+          "static_negative_count": 0,
+          "sign_crossing_count": 0,
+          "increasing_sign_crossing_count": 0,
+          "decreasing_sign_crossing_count": 0,
+          "context_cut_span_abs_max": 0.0,
+          "fact_cut_span_abs_max": 0.0,
+          "modulation_abs_max": 0.0,
+          "context_edge_nonzero_count": 0,
+          "fact_edge_nonzero_count": 0,
+          "readout_modulation_nonzero_count": 0,
+          "fact_root_modulation_nonzero_count": 0,
+          "matrix_sha256": "bfe492baf731a0dbf6e1e050f5bc3fe8c1b049383194dcdf82f023bfa409f462"
+        },
+        "generations": [
+          {
+            "generation": 1,
+            "phenotype": {
+              "context_grid": [
+                0.1,
+                0.3,
+                0.5,
+                0.7,
+                0.9
+              ],
+              "neutral_count": 49,
+              "static_positive_count": 8,
+              "static_negative_count": 7,
+              "sign_crossing_count": 0,
+              "increasing_sign_crossing_count": 0,
+              "decreasing_sign_crossing_count": 0,
+              "context_cut_span_abs_max": 0.0,
+              "fact_cut_span_abs_max": 0.0,
+              "modulation_abs_max": 1.0,
+              "context_edge_nonzero_count": 11,
+              "fact_edge_nonzero_count": 14,
+              "readout_modulation_nonzero_count": 13,
+              "fact_root_modulation_nonzero_count": 11,
+              "matrix_sha256": "8fdb2328c6d698fcc5d2ed3c802252a0189e390ca523fa5a1334ab590d908483"
+            }
+          },
+          {
+            "generation": 2,
+            "phenotype": {
+              "context_grid": [
+                0.1,
+                0.3,
+                0.5,
+                0.7,
+                0.9
+              ],
+              "neutral_count": 35,
+              "static_positive_count": 13,
+              "static_negative_count": 16,
+              "sign_crossing_count": 0,
+              "increasing_sign_crossing_count": 0,
+              "decreasing_sign_crossing_count": 0,
+              "context_cut_span_abs_max": 0.0,
+              "fact_cut_span_abs_max": 0.0,
+              "modulation_abs_max": 1.0,
+              "context_edge_nonzero_count": 20,
+              "fact_edge_nonzero_count": 22,
+              "readout_modulation_nonzero_count": 22,
+              "fact_root_modulation_nonzero_count": 25,
+              "matrix_sha256": "17d6640aaa255b9afac8d3362c4edd535a7c12394b6fd9fc4d0420f4249ee266"
+            }
+          },
+          {
+            "generation": 3,
+            "phenotype": {
+              "context_grid": [
+                0.1,
+                0.3,
+                0.5,
+                0.7,
+                0.9
+              ],
+              "neutral_count": 29,
+              "static_positive_count": 15,
+              "static_negative_count": 20,
+              "sign_crossing_count": 0,
+              "increasing_sign_crossing_count": 0,
+              "decreasing_sign_crossing_count": 0,
+              "context_cut_span_abs_max": 0.0,
+              "fact_cut_span_abs_max": 0.0,
+              "modulation_abs_max": 1.0,
+              "context_edge_nonzero_count": 28,
+              "fact_edge_nonzero_count": 30,
+              "readout_modulation_nonzero_count": 30,
+              "fact_root_modulation_nonzero_count": 30,
+              "matrix_sha256": "3cc88d93b04b24e22502fb2b77c4121590143d90c4d908423bc3d76a377cf5e4"
+            }
+          },
+          {
+            "generation": 4,
+            "phenotype": {
+              "context_grid": [
+                0.1,
+                0.3,
+                0.5,
+                0.7,
+                0.9
+              ],
+              "neutral_count": 20,
+              "static_positive_count": 22,
+              "static_negative_count": 21,
+              "sign_crossing_count": 1,
+              "increasing_sign_crossing_count": 1,
+              "decreasing_sign_crossing_count": 0,
+              "context_cut_span_abs_max": 0.0,
+              "fact_cut_span_abs_max": 0.0,
+              "modulation_abs_max": 1.0,
+              "context_edge_nonzero_count": 39,
+              "fact_edge_nonzero_count": 39,
+              "readout_modulation_nonzero_count": 33,
+              "fact_root_modulation_nonzero_count": 36,
+              "matrix_sha256": "2e9f5878c2e844d961228d30d505ca4938f7a9a6c10603a43cc96991297ceef3"
+            }
+          },
+          {
+            "generation": 5,
+            "phenotype": {
+              "context_grid": [
+                0.1,
+                0.3,
+                0.5,
+                0.7,
+                0.9
+              ],
+              "neutral_count": 17,
+              "static_positive_count": 27,
+              "static_negative_count": 17,
+              "sign_crossing_count": 3,
+              "increasing_sign_crossing_count": 2,
+              "decreasing_sign_crossing_count": 1,
+              "context_cut_span_abs_max": 0.0,
+              "fact_cut_span_abs_max": 0.0,
+              "modulation_abs_max": 1.0,
+              "context_edge_nonzero_count": 47,
+              "fact_edge_nonzero_count": 44,
+              "readout_modulation_nonzero_count": 37,
+              "fact_root_modulation_nonzero_count": 39,
+              "matrix_sha256": "d5a3ddc7ef5dd16e815e4569cd15a918b98b5f921ee89904aa9053bb4e9e22ef"
+            }
+          },
+          {
+            "generation": 6,
+            "phenotype": {
+              "context_grid": [
+                0.1,
+                0.3,
+                0.5,
+                0.7,
+                0.9
+              ],
+              "neutral_count": 13,
+              "static_positive_count": 28,
+              "static_negative_count": 19,
+              "sign_crossing_count": 4,
+              "increasing_sign_crossing_count": 3,
+              "decreasing_sign_crossing_count": 1,
+              "context_cut_span_abs_max": 0.0,
+              "fact_cut_span_abs_max": 0.0,
+              "modulation_abs_max": 1.0,
+              "context_edge_nonzero_count": 49,
+              "fact_edge_nonzero_count": 50,
+              "readout_modulation_nonzero_count": 43,
+              "fact_root_modulation_nonzero_count": 40,
+              "matrix_sha256": "6315fc12c762e2505391becba709e3f92ae06f5340281b2ac51bd4fcc12afd01"
+            }
+          },
+          {
+            "generation": 7,
+            "phenotype": {
+              "context_grid": [
+                0.1,
+                0.3,
+                0.5,
+                0.7,
+                0.9
+              ],
+              "neutral_count": 11,
+              "static_positive_count": 30,
+              "static_negative_count": 20,
+              "sign_crossing_count": 3,
+              "increasing_sign_crossing_count": 2,
+              "decreasing_sign_crossing_count": 1,
+              "context_cut_span_abs_max": 0.0,
+              "fact_cut_span_abs_max": 0.0,
+              "modulation_abs_max": 1.0,
+              "context_edge_nonzero_count": 50,
+              "fact_edge_nonzero_count": 53,
+              "readout_modulation_nonzero_count": 48,
+              "fact_root_modulation_nonzero_count": 43,
+              "matrix_sha256": "f4f1ce83a3aaa4388806ada5a42d6052436654fdae6c9355047b1376b0983b94"
+            }
+          },
+          {
+            "generation": 8,
+            "phenotype": {
+              "context_grid": [
+                0.1,
+                0.3,
+                0.5,
+                0.7,
+                0.9
+              ],
+              "neutral_count": 7,
+              "static_positive_count": 31,
+              "static_negative_count": 22,
+              "sign_crossing_count": 4,
+              "increasing_sign_crossing_count": 2,
+              "decreasing_sign_crossing_count": 2,
+              "context_cut_span_abs_max": 0.0,
+              "fact_cut_span_abs_max": 0.0,
+              "modulation_abs_max": 1.0,
+              "context_edge_nonzero_count": 53,
+              "fact_edge_nonzero_count": 56,
+              "readout_modulation_nonzero_count": 51,
+              "fact_root_modulation_nonzero_count": 44,
+              "matrix_sha256": "3e6e65bc4dd487b4e750506a8691ab9635f0e5dd003a79872743a383194fe154"
+            }
+          }
+        ],
+        "final": {
+          "context_grid": [
+            0.1,
+            0.3,
+            0.5,
+            0.7,
+            0.9
+          ],
+          "neutral_count": 7,
+          "static_positive_count": 31,
+          "static_negative_count": 22,
+          "sign_crossing_count": 4,
+          "increasing_sign_crossing_count": 2,
+          "decreasing_sign_crossing_count": 2,
+          "context_cut_span_abs_max": 0.0,
+          "fact_cut_span_abs_max": 0.0,
+          "modulation_abs_max": 1.0,
+          "context_edge_nonzero_count": 53,
+          "fact_edge_nonzero_count": 56,
+          "readout_modulation_nonzero_count": 51,
+          "fact_root_modulation_nonzero_count": 44,
+          "matrix_sha256": "3e6e65bc4dd487b4e750506a8691ab9635f0e5dd003a79872743a383194fe154"
+        },
+        "topology_accounting": {
+          "inherited_births": 512,
+          "mutated_births": 326,
+          "node_expression_mutations": 0,
+          "node_operator_mutations": 0,
+          "node_phase_mutations": 0,
+          "node_input_mutations": 0,
+          "node_output_mutations": 0,
+          "node_modulation_mutations": 259,
+          "node_retention_mutations": 0,
+          "edge_expression_mutations": 0,
+          "edge_routing_mutations": 0,
+          "edge_parameter_mutations": 230,
+          "neutralized_nodes": 0,
+          "neutralized_edges": 0,
+          "neutralized_excess_nodes": 0,
+          "neutralized_excess_edges": 0,
+          "birth_mutation_cost_units": 0,
+          "maintenance_batches": 0,
+          "maintenance_rows": 0,
+          "expressed_node_ticks": 0,
+          "expressed_edge_ticks": 0,
+          "maintenance_cost_units": 0,
+          "physical_energy": 0.0
+        },
+        "clone_exact": true,
+        "checkpoint_exact": true,
+        "final_structure_sha256": "d251e6f1f8aef0a59572749717fcb5c6d91345dc0e62c061861f8af8504f119b"
+      },
+      "repeatability_exact": true
+    },
+    {
+      "seed": 1121973685,
+      "zero-mutation-control": {
+        "schema": "se-subject-vm-context-value-candidate-space-sg31-seed-v1",
+        "seed": 1121973685,
+        "mutation_enabled": false,
+        "fixed_replacement_no_fitness_selection": true,
+        "founder_value_ownership_zero": true,
+        "carrier_scaffold_fixed": true,
+        "body_context_threshold_or_basis_helper_used": false,
+        "correct_sign_used": false,
+        "correct_action_used": false,
+        "observer_output_enters_subject_path": false,
+        "founder": {
+          "context_grid": [
+            0.1,
+            0.3,
+            0.5,
+            0.7,
+            0.9
+          ],
+          "neutral_count": 64,
+          "static_positive_count": 0,
+          "static_negative_count": 0,
+          "sign_crossing_count": 0,
+          "increasing_sign_crossing_count": 0,
+          "decreasing_sign_crossing_count": 0,
+          "context_cut_span_abs_max": 0.0,
+          "fact_cut_span_abs_max": 0.0,
+          "modulation_abs_max": 0.0,
+          "context_edge_nonzero_count": 0,
+          "fact_edge_nonzero_count": 0,
+          "readout_modulation_nonzero_count": 0,
+          "fact_root_modulation_nonzero_count": 0,
+          "matrix_sha256": "bfe492baf731a0dbf6e1e050f5bc3fe8c1b049383194dcdf82f023bfa409f462"
+        },
+        "generations": [
+          {
+            "generation": 1,
+            "phenotype": {
+              "context_grid": [
+                0.1,
+                0.3,
+                0.5,
+                0.7,
+                0.9
+              ],
+              "neutral_count": 64,
+              "static_positive_count": 0,
+              "static_negative_count": 0,
+              "sign_crossing_count": 0,
+              "increasing_sign_crossing_count": 0,
+              "decreasing_sign_crossing_count": 0,
+              "context_cut_span_abs_max": 0.0,
+              "fact_cut_span_abs_max": 0.0,
+              "modulation_abs_max": 0.0,
+              "context_edge_nonzero_count": 0,
+              "fact_edge_nonzero_count": 0,
+              "readout_modulation_nonzero_count": 0,
+              "fact_root_modulation_nonzero_count": 0,
+              "matrix_sha256": "bfe492baf731a0dbf6e1e050f5bc3fe8c1b049383194dcdf82f023bfa409f462"
+            }
+          },
+          {
+            "generation": 2,
+            "phenotype": {
+              "context_grid": [
+                0.1,
+                0.3,
+                0.5,
+                0.7,
+                0.9
+              ],
+              "neutral_count": 64,
+              "static_positive_count": 0,
+              "static_negative_count": 0,
+              "sign_crossing_count": 0,
+              "increasing_sign_crossing_count": 0,
+              "decreasing_sign_crossing_count": 0,
+              "context_cut_span_abs_max": 0.0,
+              "fact_cut_span_abs_max": 0.0,
+              "modulation_abs_max": 0.0,
+              "context_edge_nonzero_count": 0,
+              "fact_edge_nonzero_count": 0,
+              "readout_modulation_nonzero_count": 0,
+              "fact_root_modulation_nonzero_count": 0,
+              "matrix_sha256": "bfe492baf731a0dbf6e1e050f5bc3fe8c1b049383194dcdf82f023bfa409f462"
+            }
+          },
+          {
+            "generation": 3,
+            "phenotype": {
+              "context_grid": [
+                0.1,
+                0.3,
+                0.5,
+                0.7,
+                0.9
+              ],
+              "neutral_count": 64,
+              "static_positive_count": 0,
+              "static_negative_count": 0,
+              "sign_crossing_count": 0,
+              "increasing_sign_crossing_count": 0,
+              "decreasing_sign_crossing_count": 0,
+              "context_cut_span_abs_max": 0.0,
+              "fact_cut_span_abs_max": 0.0,
+              "modulation_abs_max": 0.0,
+              "context_edge_nonzero_count": 0,
+              "fact_edge_nonzero_count": 0,
+              "readout_modulation_nonzero_count": 0,
+              "fact_root_modulation_nonzero_count": 0,
+              "matrix_sha256": "bfe492baf731a0dbf6e1e050f5bc3fe8c1b049383194dcdf82f023bfa409f462"
+            }
+          },
+          {
+            "generation": 4,
+            "phenotype": {
+              "context_grid": [
+                0.1,
+                0.3,
+                0.5,
+                0.7,
+                0.9
+              ],
+              "neutral_count": 64,
+              "static_positive_count": 0,
+              "static_negative_count": 0,
+              "sign_crossing_count": 0,
+              "increasing_sign_crossing_count": 0,
+              "decreasing_sign_crossing_count": 0,
+              "context_cut_span_abs_max": 0.0,
+              "fact_cut_span_abs_max": 0.0,
+              "modulation_abs_max": 0.0,
+              "context_edge_nonzero_count": 0,
+              "fact_edge_nonzero_count": 0,
+              "readout_modulation_nonzero_count": 0,
+              "fact_root_modulation_nonzero_count": 0,
+              "matrix_sha256": "bfe492baf731a0dbf6e1e050f5bc3fe8c1b049383194dcdf82f023bfa409f462"
+            }
+          },
+          {
+            "generation": 5,
+            "phenotype": {
+              "context_grid": [
+                0.1,
+                0.3,
+                0.5,
+                0.7,
+                0.9
+              ],
+              "neutral_count": 64,
+              "static_positive_count": 0,
+              "static_negative_count": 0,
+              "sign_crossing_count": 0,
+              "increasing_sign_crossing_count": 0,
+              "decreasing_sign_crossing_count": 0,
+              "context_cut_span_abs_max": 0.0,
+              "fact_cut_span_abs_max": 0.0,
+              "modulation_abs_max": 0.0,
+              "context_edge_nonzero_count": 0,
+              "fact_edge_nonzero_count": 0,
+              "readout_modulation_nonzero_count": 0,
+              "fact_root_modulation_nonzero_count": 0,
+              "matrix_sha256": "bfe492baf731a0dbf6e1e050f5bc3fe8c1b049383194dcdf82f023bfa409f462"
+            }
+          },
+          {
+            "generation": 6,
+            "phenotype": {
+              "context_grid": [
+                0.1,
+                0.3,
+                0.5,
+                0.7,
+                0.9
+              ],
+              "neutral_count": 64,
+              "static_positive_count": 0,
+              "static_negative_count": 0,
+              "sign_crossing_count": 0,
+              "increasing_sign_crossing_count": 0,
+              "decreasing_sign_crossing_count": 0,
+              "context_cut_span_abs_max": 0.0,
+              "fact_cut_span_abs_max": 0.0,
+              "modulation_abs_max": 0.0,
+              "context_edge_nonzero_count": 0,
+              "fact_edge_nonzero_count": 0,
+              "readout_modulation_nonzero_count": 0,
+              "fact_root_modulation_nonzero_count": 0,
+              "matrix_sha256": "bfe492baf731a0dbf6e1e050f5bc3fe8c1b049383194dcdf82f023bfa409f462"
+            }
+          },
+          {
+            "generation": 7,
+            "phenotype": {
+              "context_grid": [
+                0.1,
+                0.3,
+                0.5,
+                0.7,
+                0.9
+              ],
+              "neutral_count": 64,
+              "static_positive_count": 0,
+              "static_negative_count": 0,
+              "sign_crossing_count": 0,
+              "increasing_sign_crossing_count": 0,
+              "decreasing_sign_crossing_count": 0,
+              "context_cut_span_abs_max": 0.0,
+              "fact_cut_span_abs_max": 0.0,
+              "modulation_abs_max": 0.0,
+              "context_edge_nonzero_count": 0,
+              "fact_edge_nonzero_count": 0,
+              "readout_modulation_nonzero_count": 0,
+              "fact_root_modulation_nonzero_count": 0,
+              "matrix_sha256": "bfe492baf731a0dbf6e1e050f5bc3fe8c1b049383194dcdf82f023bfa409f462"
+            }
+          },
+          {
+            "generation": 8,
+            "phenotype": {
+              "context_grid": [
+                0.1,
+                0.3,
+                0.5,
+                0.7,
+                0.9
+              ],
+              "neutral_count": 64,
+              "static_positive_count": 0,
+              "static_negative_count": 0,
+              "sign_crossing_count": 0,
+              "increasing_sign_crossing_count": 0,
+              "decreasing_sign_crossing_count": 0,
+              "context_cut_span_abs_max": 0.0,
+              "fact_cut_span_abs_max": 0.0,
+              "modulation_abs_max": 0.0,
+              "context_edge_nonzero_count": 0,
+              "fact_edge_nonzero_count": 0,
+              "readout_modulation_nonzero_count": 0,
+              "fact_root_modulation_nonzero_count": 0,
+              "matrix_sha256": "bfe492baf731a0dbf6e1e050f5bc3fe8c1b049383194dcdf82f023bfa409f462"
+            }
+          }
+        ],
+        "final": {
+          "context_grid": [
+            0.1,
+            0.3,
+            0.5,
+            0.7,
+            0.9
+          ],
+          "neutral_count": 64,
+          "static_positive_count": 0,
+          "static_negative_count": 0,
+          "sign_crossing_count": 0,
+          "increasing_sign_crossing_count": 0,
+          "decreasing_sign_crossing_count": 0,
+          "context_cut_span_abs_max": 0.0,
+          "fact_cut_span_abs_max": 0.0,
+          "modulation_abs_max": 0.0,
+          "context_edge_nonzero_count": 0,
+          "fact_edge_nonzero_count": 0,
+          "readout_modulation_nonzero_count": 0,
+          "fact_root_modulation_nonzero_count": 0,
+          "matrix_sha256": "bfe492baf731a0dbf6e1e050f5bc3fe8c1b049383194dcdf82f023bfa409f462"
+        },
+        "topology_accounting": {
+          "inherited_births": 512,
+          "mutated_births": 0,
+          "node_expression_mutations": 0,
+          "node_operator_mutations": 0,
+          "node_phase_mutations": 0,
+          "node_input_mutations": 0,
+          "node_output_mutations": 0,
+          "node_modulation_mutations": 0,
+          "node_retention_mutations": 0,
+          "edge_expression_mutations": 0,
+          "edge_routing_mutations": 0,
+          "edge_parameter_mutations": 0,
+          "neutralized_nodes": 0,
+          "neutralized_edges": 0,
+          "neutralized_excess_nodes": 0,
+          "neutralized_excess_edges": 0,
+          "birth_mutation_cost_units": 0,
+          "maintenance_batches": 0,
+          "maintenance_rows": 0,
+          "expressed_node_ticks": 0,
+          "expressed_edge_ticks": 0,
+          "maintenance_cost_units": 0,
+          "physical_energy": 0.0
+        },
+        "clone_exact": true,
+        "checkpoint_exact": true,
+        "final_structure_sha256": "3125b33c27f7a322a1ebf192467d0e214bed8c3fc8910bca56956a35b4e4d98c"
+      },
+      "ordinary-standing-variation": {
+        "schema": "se-subject-vm-context-value-candidate-space-sg31-seed-v1",
+        "seed": 1121973685,
+        "mutation_enabled": true,
+        "fixed_replacement_no_fitness_selection": true,
+        "founder_value_ownership_zero": true,
+        "carrier_scaffold_fixed": true,
+        "body_context_threshold_or_basis_helper_used": false,
+        "correct_sign_used": false,
+        "correct_action_used": false,
+        "observer_output_enters_subject_path": false,
+        "founder": {
+          "context_grid": [
+            0.1,
+            0.3,
+            0.5,
+            0.7,
+            0.9
+          ],
+          "neutral_count": 64,
+          "static_positive_count": 0,
+          "static_negative_count": 0,
+          "sign_crossing_count": 0,
+          "increasing_sign_crossing_count": 0,
+          "decreasing_sign_crossing_count": 0,
+          "context_cut_span_abs_max": 0.0,
+          "fact_cut_span_abs_max": 0.0,
+          "modulation_abs_max": 0.0,
+          "context_edge_nonzero_count": 0,
+          "fact_edge_nonzero_count": 0,
+          "readout_modulation_nonzero_count": 0,
+          "fact_root_modulation_nonzero_count": 0,
+          "matrix_sha256": "bfe492baf731a0dbf6e1e050f5bc3fe8c1b049383194dcdf82f023bfa409f462"
+        },
+        "generations": [
+          {
+            "generation": 1,
+            "phenotype": {
+              "context_grid": [
+                0.1,
+                0.3,
+                0.5,
+                0.7,
+                0.9
+              ],
+              "neutral_count": 48,
+              "static_positive_count": 12,
+              "static_negative_count": 4,
+              "sign_crossing_count": 0,
+              "increasing_sign_crossing_count": 0,
+              "decreasing_sign_crossing_count": 0,
+              "context_cut_span_abs_max": 0.0,
+              "fact_cut_span_abs_max": 0.0,
+              "modulation_abs_max": 1.0,
+              "context_edge_nonzero_count": 6,
+              "fact_edge_nonzero_count": 19,
+              "readout_modulation_nonzero_count": 9,
+              "fact_root_modulation_nonzero_count": 12,
+              "matrix_sha256": "6a6ac15d923615042e95117e818c51c6a072f86916f780f6b94121bba1082559"
+            }
+          },
+          {
+            "generation": 2,
+            "phenotype": {
+              "context_grid": [
+                0.1,
+                0.3,
+                0.5,
+                0.7,
+                0.9
+              ],
+              "neutral_count": 37,
+              "static_positive_count": 18,
+              "static_negative_count": 9,
+              "sign_crossing_count": 0,
+              "increasing_sign_crossing_count": 0,
+              "decreasing_sign_crossing_count": 0,
+              "context_cut_span_abs_max": 0.0,
+              "fact_cut_span_abs_max": 0.0,
+              "modulation_abs_max": 1.0,
+              "context_edge_nonzero_count": 15,
+              "fact_edge_nonzero_count": 32,
+              "readout_modulation_nonzero_count": 15,
+              "fact_root_modulation_nonzero_count": 21,
+              "matrix_sha256": "7debe7d508867d619ffaf7ffd8ed6d9fa074935eb77d2a0fbcf6107b7a86053f"
+            }
+          },
+          {
+            "generation": 3,
+            "phenotype": {
+              "context_grid": [
+                0.1,
+                0.3,
+                0.5,
+                0.7,
+                0.9
+              ],
+              "neutral_count": 29,
+              "static_positive_count": 24,
+              "static_negative_count": 9,
+              "sign_crossing_count": 2,
+              "increasing_sign_crossing_count": 2,
+              "decreasing_sign_crossing_count": 0,
+              "context_cut_span_abs_max": 0.0,
+              "fact_cut_span_abs_max": 0.0,
+              "modulation_abs_max": 1.0,
+              "context_edge_nonzero_count": 25,
+              "fact_edge_nonzero_count": 44,
+              "readout_modulation_nonzero_count": 22,
+              "fact_root_modulation_nonzero_count": 24,
+              "matrix_sha256": "12d264c815a717c80b34d6157a1434c855c9473efda0b9098ea37152aa5042cc"
+            }
+          },
+          {
+            "generation": 4,
+            "phenotype": {
+              "context_grid": [
+                0.1,
+                0.3,
+                0.5,
+                0.7,
+                0.9
+              ],
+              "neutral_count": 23,
+              "static_positive_count": 27,
+              "static_negative_count": 12,
+              "sign_crossing_count": 2,
+              "increasing_sign_crossing_count": 2,
+              "decreasing_sign_crossing_count": 0,
+              "context_cut_span_abs_max": 0.0,
+              "fact_cut_span_abs_max": 0.0,
+              "modulation_abs_max": 1.0,
+              "context_edge_nonzero_count": 33,
+              "fact_edge_nonzero_count": 50,
+              "readout_modulation_nonzero_count": 27,
+              "fact_root_modulation_nonzero_count": 28,
+              "matrix_sha256": "333b296cbfc0786628d3c99b55d88de4c5c6ecfa81c23bbeef7d2131ed1bef2b"
+            }
+          },
+          {
+            "generation": 5,
+            "phenotype": {
+              "context_grid": [
+                0.1,
+                0.3,
+                0.5,
+                0.7,
+                0.9
+              ],
+              "neutral_count": 16,
+              "static_positive_count": 31,
+              "static_negative_count": 15,
+              "sign_crossing_count": 2,
+              "increasing_sign_crossing_count": 2,
+              "decreasing_sign_crossing_count": 0,
+              "context_cut_span_abs_max": 0.0,
+              "fact_cut_span_abs_max": 0.0,
+              "modulation_abs_max": 1.0,
+              "context_edge_nonzero_count": 39,
+              "fact_edge_nonzero_count": 53,
+              "readout_modulation_nonzero_count": 38,
+              "fact_root_modulation_nonzero_count": 32,
+              "matrix_sha256": "5c3734dd692ea3dbc9e6381cdbe122e31ad6bd706f5537de45207b6e94a45c28"
+            }
+          },
+          {
+            "generation": 6,
+            "phenotype": {
+              "context_grid": [
+                0.1,
+                0.3,
+                0.5,
+                0.7,
+                0.9
+              ],
+              "neutral_count": 11,
+              "static_positive_count": 32,
+              "static_negative_count": 18,
+              "sign_crossing_count": 3,
+              "increasing_sign_crossing_count": 2,
+              "decreasing_sign_crossing_count": 1,
+              "context_cut_span_abs_max": 0.0,
+              "fact_cut_span_abs_max": 0.0,
+              "modulation_abs_max": 1.0,
+              "context_edge_nonzero_count": 43,
+              "fact_edge_nonzero_count": 56,
+              "readout_modulation_nonzero_count": 40,
+              "fact_root_modulation_nonzero_count": 38,
+              "matrix_sha256": "c89ae199d517bf0f1fc07cbc379244609c2fad73778ed11c013cacabafc2743d"
+            }
+          },
+          {
+            "generation": 7,
+            "phenotype": {
+              "context_grid": [
+                0.1,
+                0.3,
+                0.5,
+                0.7,
+                0.9
+              ],
+              "neutral_count": 10,
+              "static_positive_count": 34,
+              "static_negative_count": 18,
+              "sign_crossing_count": 2,
+              "increasing_sign_crossing_count": 2,
+              "decreasing_sign_crossing_count": 0,
+              "context_cut_span_abs_max": 0.0,
+              "fact_cut_span_abs_max": 0.0,
+              "modulation_abs_max": 1.0,
+              "context_edge_nonzero_count": 50,
+              "fact_edge_nonzero_count": 57,
+              "readout_modulation_nonzero_count": 42,
+              "fact_root_modulation_nonzero_count": 41,
+              "matrix_sha256": "e133008480007a0a5517524bc0a0ad91147fbe27fcedc5aa3ed40ebd50ed4a8b"
+            }
+          },
+          {
+            "generation": 8,
+            "phenotype": {
+              "context_grid": [
+                0.1,
+                0.3,
+                0.5,
+                0.7,
+                0.9
+              ],
+              "neutral_count": 8,
+              "static_positive_count": 34,
+              "static_negative_count": 18,
+              "sign_crossing_count": 4,
+              "increasing_sign_crossing_count": 2,
+              "decreasing_sign_crossing_count": 2,
+              "context_cut_span_abs_max": 0.0,
+              "fact_cut_span_abs_max": 0.0,
+              "modulation_abs_max": 1.0,
+              "context_edge_nonzero_count": 55,
+              "fact_edge_nonzero_count": 59,
+              "readout_modulation_nonzero_count": 47,
+              "fact_root_modulation_nonzero_count": 42,
+              "matrix_sha256": "c047f20deeedae78d1e6f440f4d8fcada9ad76be2e39acf39a4989581e5cfb0f"
+            }
+          }
+        ],
+        "final": {
+          "context_grid": [
+            0.1,
+            0.3,
+            0.5,
+            0.7,
+            0.9
+          ],
+          "neutral_count": 8,
+          "static_positive_count": 34,
+          "static_negative_count": 18,
+          "sign_crossing_count": 4,
+          "increasing_sign_crossing_count": 2,
+          "decreasing_sign_crossing_count": 2,
+          "context_cut_span_abs_max": 0.0,
+          "fact_cut_span_abs_max": 0.0,
+          "modulation_abs_max": 1.0,
+          "context_edge_nonzero_count": 55,
+          "fact_edge_nonzero_count": 59,
+          "readout_modulation_nonzero_count": 47,
+          "fact_root_modulation_nonzero_count": 42,
+          "matrix_sha256": "c047f20deeedae78d1e6f440f4d8fcada9ad76be2e39acf39a4989581e5cfb0f"
+        },
+        "topology_accounting": {
+          "inherited_births": 512,
+          "mutated_births": 337,
+          "node_expression_mutations": 0,
+          "node_operator_mutations": 0,
+          "node_phase_mutations": 0,
+          "node_input_mutations": 0,
+          "node_output_mutations": 0,
+          "node_modulation_mutations": 237,
+          "node_retention_mutations": 0,
+          "edge_expression_mutations": 0,
+          "edge_routing_mutations": 0,
+          "edge_parameter_mutations": 255,
+          "neutralized_nodes": 0,
+          "neutralized_edges": 0,
+          "neutralized_excess_nodes": 0,
+          "neutralized_excess_edges": 0,
+          "birth_mutation_cost_units": 0,
+          "maintenance_batches": 0,
+          "maintenance_rows": 0,
+          "expressed_node_ticks": 0,
+          "expressed_edge_ticks": 0,
+          "maintenance_cost_units": 0,
+          "physical_energy": 0.0
+        },
+        "clone_exact": true,
+        "checkpoint_exact": true,
+        "final_structure_sha256": "87eb2c55c30c1eb49b083c0e64a286b5aadea303010fdbea64b45a7094c9e3d6"
+      },
+      "repeatability_exact": true
+    },
+    {
+      "seed": 62992162,
+      "zero-mutation-control": {
+        "schema": "se-subject-vm-context-value-candidate-space-sg31-seed-v1",
+        "seed": 62992162,
+        "mutation_enabled": false,
+        "fixed_replacement_no_fitness_selection": true,
+        "founder_value_ownership_zero": true,
+        "carrier_scaffold_fixed": true,
+        "body_context_threshold_or_basis_helper_used": false,
+        "correct_sign_used": false,
+        "correct_action_used": false,
+        "observer_output_enters_subject_path": false,
+        "founder": {
+          "context_grid": [
+            0.1,
+            0.3,
+            0.5,
+            0.7,
+            0.9
+          ],
+          "neutral_count": 64,
+          "static_positive_count": 0,
+          "static_negative_count": 0,
+          "sign_crossing_count": 0,
+          "increasing_sign_crossing_count": 0,
+          "decreasing_sign_crossing_count": 0,
+          "context_cut_span_abs_max": 0.0,
+          "fact_cut_span_abs_max": 0.0,
+          "modulation_abs_max": 0.0,
+          "context_edge_nonzero_count": 0,
+          "fact_edge_nonzero_count": 0,
+          "readout_modulation_nonzero_count": 0,
+          "fact_root_modulation_nonzero_count": 0,
+          "matrix_sha256": "bfe492baf731a0dbf6e1e050f5bc3fe8c1b049383194dcdf82f023bfa409f462"
+        },
+        "generations": [
+          {
+            "generation": 1,
+            "phenotype": {
+              "context_grid": [
+                0.1,
+                0.3,
+                0.5,
+                0.7,
+                0.9
+              ],
+              "neutral_count": 64,
+              "static_positive_count": 0,
+              "static_negative_count": 0,
+              "sign_crossing_count": 0,
+              "increasing_sign_crossing_count": 0,
+              "decreasing_sign_crossing_count": 0,
+              "context_cut_span_abs_max": 0.0,
+              "fact_cut_span_abs_max": 0.0,
+              "modulation_abs_max": 0.0,
+              "context_edge_nonzero_count": 0,
+              "fact_edge_nonzero_count": 0,
+              "readout_modulation_nonzero_count": 0,
+              "fact_root_modulation_nonzero_count": 0,
+              "matrix_sha256": "bfe492baf731a0dbf6e1e050f5bc3fe8c1b049383194dcdf82f023bfa409f462"
+            }
+          },
+          {
+            "generation": 2,
+            "phenotype": {
+              "context_grid": [
+                0.1,
+                0.3,
+                0.5,
+                0.7,
+                0.9
+              ],
+              "neutral_count": 64,
+              "static_positive_count": 0,
+              "static_negative_count": 0,
+              "sign_crossing_count": 0,
+              "increasing_sign_crossing_count": 0,
+              "decreasing_sign_crossing_count": 0,
+              "context_cut_span_abs_max": 0.0,
+              "fact_cut_span_abs_max": 0.0,
+              "modulation_abs_max": 0.0,
+              "context_edge_nonzero_count": 0,
+              "fact_edge_nonzero_count": 0,
+              "readout_modulation_nonzero_count": 0,
+              "fact_root_modulation_nonzero_count": 0,
+              "matrix_sha256": "bfe492baf731a0dbf6e1e050f5bc3fe8c1b049383194dcdf82f023bfa409f462"
+            }
+          },
+          {
+            "generation": 3,
+            "phenotype": {
+              "context_grid": [
+                0.1,
+                0.3,
+                0.5,
+                0.7,
+                0.9
+              ],
+              "neutral_count": 64,
+              "static_positive_count": 0,
+              "static_negative_count": 0,
+              "sign_crossing_count": 0,
+              "increasing_sign_crossing_count": 0,
+              "decreasing_sign_crossing_count": 0,
+              "context_cut_span_abs_max": 0.0,
+              "fact_cut_span_abs_max": 0.0,
+              "modulation_abs_max": 0.0,
+              "context_edge_nonzero_count": 0,
+              "fact_edge_nonzero_count": 0,
+              "readout_modulation_nonzero_count": 0,
+              "fact_root_modulation_nonzero_count": 0,
+              "matrix_sha256": "bfe492baf731a0dbf6e1e050f5bc3fe8c1b049383194dcdf82f023bfa409f462"
+            }
+          },
+          {
+            "generation": 4,
+            "phenotype": {
+              "context_grid": [
+                0.1,
+                0.3,
+                0.5,
+                0.7,
+                0.9
+              ],
+              "neutral_count": 64,
+              "static_positive_count": 0,
+              "static_negative_count": 0,
+              "sign_crossing_count": 0,
+              "increasing_sign_crossing_count": 0,
+              "decreasing_sign_crossing_count": 0,
+              "context_cut_span_abs_max": 0.0,
+              "fact_cut_span_abs_max": 0.0,
+              "modulation_abs_max": 0.0,
+              "context_edge_nonzero_count": 0,
+              "fact_edge_nonzero_count": 0,
+              "readout_modulation_nonzero_count": 0,
+              "fact_root_modulation_nonzero_count": 0,
+              "matrix_sha256": "bfe492baf731a0dbf6e1e050f5bc3fe8c1b049383194dcdf82f023bfa409f462"
+            }
+          },
+          {
+            "generation": 5,
+            "phenotype": {
+              "context_grid": [
+                0.1,
+                0.3,
+                0.5,
+                0.7,
+                0.9
+              ],
+              "neutral_count": 64,
+              "static_positive_count": 0,
+              "static_negative_count": 0,
+              "sign_crossing_count": 0,
+              "increasing_sign_crossing_count": 0,
+              "decreasing_sign_crossing_count": 0,
+              "context_cut_span_abs_max": 0.0,
+              "fact_cut_span_abs_max": 0.0,
+              "modulation_abs_max": 0.0,
+              "context_edge_nonzero_count": 0,
+              "fact_edge_nonzero_count": 0,
+              "readout_modulation_nonzero_count": 0,
+              "fact_root_modulation_nonzero_count": 0,
+              "matrix_sha256": "bfe492baf731a0dbf6e1e050f5bc3fe8c1b049383194dcdf82f023bfa409f462"
+            }
+          },
+          {
+            "generation": 6,
+            "phenotype": {
+              "context_grid": [
+                0.1,
+                0.3,
+                0.5,
+                0.7,
+                0.9
+              ],
+              "neutral_count": 64,
+              "static_positive_count": 0,
+              "static_negative_count": 0,
+              "sign_crossing_count": 0,
+              "increasing_sign_crossing_count": 0,
+              "decreasing_sign_crossing_count": 0,
+              "context_cut_span_abs_max": 0.0,
+              "fact_cut_span_abs_max": 0.0,
+              "modulation_abs_max": 0.0,
+              "context_edge_nonzero_count": 0,
+              "fact_edge_nonzero_count": 0,
+              "readout_modulation_nonzero_count": 0,
+              "fact_root_modulation_nonzero_count": 0,
+              "matrix_sha256": "bfe492baf731a0dbf6e1e050f5bc3fe8c1b049383194dcdf82f023bfa409f462"
+            }
+          },
+          {
+            "generation": 7,
+            "phenotype": {
+              "context_grid": [
+                0.1,
+                0.3,
+                0.5,
+                0.7,
+                0.9
+              ],
+              "neutral_count": 64,
+              "static_positive_count": 0,
+              "static_negative_count": 0,
+              "sign_crossing_count": 0,
+              "increasing_sign_crossing_count": 0,
+              "decreasing_sign_crossing_count": 0,
+              "context_cut_span_abs_max": 0.0,
+              "fact_cut_span_abs_max": 0.0,
+              "modulation_abs_max": 0.0,
+              "context_edge_nonzero_count": 0,
+              "fact_edge_nonzero_count": 0,
+              "readout_modulation_nonzero_count": 0,
+              "fact_root_modulation_nonzero_count": 0,
+              "matrix_sha256": "bfe492baf731a0dbf6e1e050f5bc3fe8c1b049383194dcdf82f023bfa409f462"
+            }
+          },
+          {
+            "generation": 8,
+            "phenotype": {
+              "context_grid": [
+                0.1,
+                0.3,
+                0.5,
+                0.7,
+                0.9
+              ],
+              "neutral_count": 64,
+              "static_positive_count": 0,
+              "static_negative_count": 0,
+              "sign_crossing_count": 0,
+              "increasing_sign_crossing_count": 0,
+              "decreasing_sign_crossing_count": 0,
+              "context_cut_span_abs_max": 0.0,
+              "fact_cut_span_abs_max": 0.0,
+              "modulation_abs_max": 0.0,
+              "context_edge_nonzero_count": 0,
+              "fact_edge_nonzero_count": 0,
+              "readout_modulation_nonzero_count": 0,
+              "fact_root_modulation_nonzero_count": 0,
+              "matrix_sha256": "bfe492baf731a0dbf6e1e050f5bc3fe8c1b049383194dcdf82f023bfa409f462"
+            }
+          }
+        ],
+        "final": {
+          "context_grid": [
+            0.1,
+            0.3,
+            0.5,
+            0.7,
+            0.9
+          ],
+          "neutral_count": 64,
+          "static_positive_count": 0,
+          "static_negative_count": 0,
+          "sign_crossing_count": 0,
+          "increasing_sign_crossing_count": 0,
+          "decreasing_sign_crossing_count": 0,
+          "context_cut_span_abs_max": 0.0,
+          "fact_cut_span_abs_max": 0.0,
+          "modulation_abs_max": 0.0,
+          "context_edge_nonzero_count": 0,
+          "fact_edge_nonzero_count": 0,
+          "readout_modulation_nonzero_count": 0,
+          "fact_root_modulation_nonzero_count": 0,
+          "matrix_sha256": "bfe492baf731a0dbf6e1e050f5bc3fe8c1b049383194dcdf82f023bfa409f462"
+        },
+        "topology_accounting": {
+          "inherited_births": 512,
+          "mutated_births": 0,
+          "node_expression_mutations": 0,
+          "node_operator_mutations": 0,
+          "node_phase_mutations": 0,
+          "node_input_mutations": 0,
+          "node_output_mutations": 0,
+          "node_modulation_mutations": 0,
+          "node_retention_mutations": 0,
+          "edge_expression_mutations": 0,
+          "edge_routing_mutations": 0,
+          "edge_parameter_mutations": 0,
+          "neutralized_nodes": 0,
+          "neutralized_edges": 0,
+          "neutralized_excess_nodes": 0,
+          "neutralized_excess_edges": 0,
+          "birth_mutation_cost_units": 0,
+          "maintenance_batches": 0,
+          "maintenance_rows": 0,
+          "expressed_node_ticks": 0,
+          "expressed_edge_ticks": 0,
+          "maintenance_cost_units": 0,
+          "physical_energy": 0.0
+        },
+        "clone_exact": true,
+        "checkpoint_exact": true,
+        "final_structure_sha256": "3125b33c27f7a322a1ebf192467d0e214bed8c3fc8910bca56956a35b4e4d98c"
+      },
+      "ordinary-standing-variation": {
+        "schema": "se-subject-vm-context-value-candidate-space-sg31-seed-v1",
+        "seed": 62992162,
+        "mutation_enabled": true,
+        "fixed_replacement_no_fitness_selection": true,
+        "founder_value_ownership_zero": true,
+        "carrier_scaffold_fixed": true,
+        "body_context_threshold_or_basis_helper_used": false,
+        "correct_sign_used": false,
+        "correct_action_used": false,
+        "observer_output_enters_subject_path": false,
+        "founder": {
+          "context_grid": [
+            0.1,
+            0.3,
+            0.5,
+            0.7,
+            0.9
+          ],
+          "neutral_count": 64,
+          "static_positive_count": 0,
+          "static_negative_count": 0,
+          "sign_crossing_count": 0,
+          "increasing_sign_crossing_count": 0,
+          "decreasing_sign_crossing_count": 0,
+          "context_cut_span_abs_max": 0.0,
+          "fact_cut_span_abs_max": 0.0,
+          "modulation_abs_max": 0.0,
+          "context_edge_nonzero_count": 0,
+          "fact_edge_nonzero_count": 0,
+          "readout_modulation_nonzero_count": 0,
+          "fact_root_modulation_nonzero_count": 0,
+          "matrix_sha256": "bfe492baf731a0dbf6e1e050f5bc3fe8c1b049383194dcdf82f023bfa409f462"
+        },
+        "generations": [
+          {
+            "generation": 1,
+            "phenotype": {
+              "context_grid": [
+                0.1,
+                0.3,
+                0.5,
+                0.7,
+                0.9
+              ],
+              "neutral_count": 49,
+              "static_positive_count": 5,
+              "static_negative_count": 10,
+              "sign_crossing_count": 0,
+              "increasing_sign_crossing_count": 0,
+              "decreasing_sign_crossing_count": 0,
+              "context_cut_span_abs_max": 0.0,
+              "fact_cut_span_abs_max": 0.0,
+              "modulation_abs_max": 1.0,
+              "context_edge_nonzero_count": 20,
+              "fact_edge_nonzero_count": 19,
+              "readout_modulation_nonzero_count": 12,
+              "fact_root_modulation_nonzero_count": 11,
+              "matrix_sha256": "107061728056ed5ca3944fb70f15578090d80efb11c8d4e00ed131869c562ffb"
+            }
+          },
+          {
+            "generation": 2,
+            "phenotype": {
+              "context_grid": [
+                0.1,
+                0.3,
+                0.5,
+                0.7,
+                0.9
+              ],
+              "neutral_count": 39,
+              "static_positive_count": 13,
+              "static_negative_count": 12,
+              "sign_crossing_count": 0,
+              "increasing_sign_crossing_count": 0,
+              "decreasing_sign_crossing_count": 0,
+              "context_cut_span_abs_max": 0.0,
+              "fact_cut_span_abs_max": 0.0,
+              "modulation_abs_max": 1.0,
+              "context_edge_nonzero_count": 31,
+              "fact_edge_nonzero_count": 30,
+              "readout_modulation_nonzero_count": 21,
+              "fact_root_modulation_nonzero_count": 19,
+              "matrix_sha256": "101b50b778439dd583a0a5573c8670c84aee5a20baa5ce99e821afa21b5ec297"
+            }
+          },
+          {
+            "generation": 3,
+            "phenotype": {
+              "context_grid": [
+                0.1,
+                0.3,
+                0.5,
+                0.7,
+                0.9
+              ],
+              "neutral_count": 30,
+              "static_positive_count": 17,
+              "static_negative_count": 17,
+              "sign_crossing_count": 0,
+              "increasing_sign_crossing_count": 0,
+              "decreasing_sign_crossing_count": 0,
+              "context_cut_span_abs_max": 0.0,
+              "fact_cut_span_abs_max": 0.0,
+              "modulation_abs_max": 1.0,
+              "context_edge_nonzero_count": 40,
+              "fact_edge_nonzero_count": 34,
+              "readout_modulation_nonzero_count": 28,
+              "fact_root_modulation_nonzero_count": 24,
+              "matrix_sha256": "7e821a10a48ca0ea9e58b963457a981397dd7e0056267218967a1d483f0d620f"
+            }
+          },
+          {
+            "generation": 4,
+            "phenotype": {
+              "context_grid": [
+                0.1,
+                0.3,
+                0.5,
+                0.7,
+                0.9
+              ],
+              "neutral_count": 20,
+              "static_positive_count": 22,
+              "static_negative_count": 21,
+              "sign_crossing_count": 1,
+              "increasing_sign_crossing_count": 0,
+              "decreasing_sign_crossing_count": 1,
+              "context_cut_span_abs_max": 0.0,
+              "fact_cut_span_abs_max": 0.0,
+              "modulation_abs_max": 1.0,
+              "context_edge_nonzero_count": 44,
+              "fact_edge_nonzero_count": 44,
+              "readout_modulation_nonzero_count": 37,
+              "fact_root_modulation_nonzero_count": 29,
+              "matrix_sha256": "9b45b48b894664581047450bb045cb979f75862b015654f47c007af14a7f7e48"
+            }
+          },
+          {
+            "generation": 5,
+            "phenotype": {
+              "context_grid": [
+                0.1,
+                0.3,
+                0.5,
+                0.7,
+                0.9
+              ],
+              "neutral_count": 16,
+              "static_positive_count": 26,
+              "static_negative_count": 20,
+              "sign_crossing_count": 2,
+              "increasing_sign_crossing_count": 1,
+              "decreasing_sign_crossing_count": 1,
+              "context_cut_span_abs_max": 0.0,
+              "fact_cut_span_abs_max": 0.0,
+              "modulation_abs_max": 1.0,
+              "context_edge_nonzero_count": 47,
+              "fact_edge_nonzero_count": 52,
+              "readout_modulation_nonzero_count": 38,
+              "fact_root_modulation_nonzero_count": 33,
+              "matrix_sha256": "8ff5e6bea0fe22ecadb3b11d097433224af47af4aa23aa5029a7e6a0dde9f69d"
+            }
+          },
+          {
+            "generation": 6,
+            "phenotype": {
+              "context_grid": [
+                0.1,
+                0.3,
+                0.5,
+                0.7,
+                0.9
+              ],
+              "neutral_count": 10,
+              "static_positive_count": 28,
+              "static_negative_count": 24,
+              "sign_crossing_count": 2,
+              "increasing_sign_crossing_count": 0,
+              "decreasing_sign_crossing_count": 2,
+              "context_cut_span_abs_max": 0.0,
+              "fact_cut_span_abs_max": 0.0,
+              "modulation_abs_max": 1.268181562423706,
+              "context_edge_nonzero_count": 51,
+              "fact_edge_nonzero_count": 55,
+              "readout_modulation_nonzero_count": 41,
+              "fact_root_modulation_nonzero_count": 41,
+              "matrix_sha256": "61c585e81408d60affcbbcac32b44adc422433332be18cdb0eab41bf539cc171"
+            }
+          },
+          {
+            "generation": 7,
+            "phenotype": {
+              "context_grid": [
+                0.1,
+                0.3,
+                0.5,
+                0.7,
+                0.9
+              ],
+              "neutral_count": 7,
+              "static_positive_count": 28,
+              "static_negative_count": 25,
+              "sign_crossing_count": 4,
+              "increasing_sign_crossing_count": 2,
+              "decreasing_sign_crossing_count": 2,
+              "context_cut_span_abs_max": 0.0,
+              "fact_cut_span_abs_max": 0.0,
+              "modulation_abs_max": 1.268181562423706,
+              "context_edge_nonzero_count": 54,
+              "fact_edge_nonzero_count": 58,
+              "readout_modulation_nonzero_count": 45,
+              "fact_root_modulation_nonzero_count": 44,
+              "matrix_sha256": "f73dd4590ab4285b21cd5e48a9244e39f829fc083042281954be6395fda7c0bb"
+            }
+          },
+          {
+            "generation": 8,
+            "phenotype": {
+              "context_grid": [
+                0.1,
+                0.3,
+                0.5,
+                0.7,
+                0.9
+              ],
+              "neutral_count": 4,
+              "static_positive_count": 29,
+              "static_negative_count": 28,
+              "sign_crossing_count": 3,
+              "increasing_sign_crossing_count": 3,
+              "decreasing_sign_crossing_count": 0,
+              "context_cut_span_abs_max": 0.0,
+              "fact_cut_span_abs_max": 0.0,
+              "modulation_abs_max": 1.3436368703842163,
+              "context_edge_nonzero_count": 59,
+              "fact_edge_nonzero_count": 61,
+              "readout_modulation_nonzero_count": 47,
+              "fact_root_modulation_nonzero_count": 49,
+              "matrix_sha256": "047eacd14c8ac062f88ca977c7a6e9fe3e8f873646d37f7d65c97d4fd3d68014"
+            }
+          }
+        ],
+        "final": {
+          "context_grid": [
+            0.1,
+            0.3,
+            0.5,
+            0.7,
+            0.9
+          ],
+          "neutral_count": 4,
+          "static_positive_count": 29,
+          "static_negative_count": 28,
+          "sign_crossing_count": 3,
+          "increasing_sign_crossing_count": 3,
+          "decreasing_sign_crossing_count": 0,
+          "context_cut_span_abs_max": 0.0,
+          "fact_cut_span_abs_max": 0.0,
+          "modulation_abs_max": 1.3436368703842163,
+          "context_edge_nonzero_count": 59,
+          "fact_edge_nonzero_count": 61,
+          "readout_modulation_nonzero_count": 47,
+          "fact_root_modulation_nonzero_count": 49,
+          "matrix_sha256": "047eacd14c8ac062f88ca977c7a6e9fe3e8f873646d37f7d65c97d4fd3d68014"
+        },
+        "topology_accounting": {
+          "inherited_births": 512,
+          "mutated_births": 348,
+          "node_expression_mutations": 0,
+          "node_operator_mutations": 0,
+          "node_phase_mutations": 0,
+          "node_input_mutations": 0,
+          "node_output_mutations": 0,
+          "node_modulation_mutations": 263,
+          "node_retention_mutations": 0,
+          "edge_expression_mutations": 0,
+          "edge_routing_mutations": 0,
+          "edge_parameter_mutations": 257,
+          "neutralized_nodes": 0,
+          "neutralized_edges": 0,
+          "neutralized_excess_nodes": 0,
+          "neutralized_excess_edges": 0,
+          "birth_mutation_cost_units": 0,
+          "maintenance_batches": 0,
+          "maintenance_rows": 0,
+          "expressed_node_ticks": 0,
+          "expressed_edge_ticks": 0,
+          "maintenance_cost_units": 0,
+          "physical_energy": 0.0
+        },
+        "clone_exact": true,
+        "checkpoint_exact": true,
+        "final_structure_sha256": "9942002e3ede192b07235238fecdcfe58c253ed8f867017696ea78b3ed1ca0ae"
+      },
+      "repeatability_exact": true
+    },
+    {
+      "seed": 1360177989,
+      "zero-mutation-control": {
+        "schema": "se-subject-vm-context-value-candidate-space-sg31-seed-v1",
+        "seed": 1360177989,
+        "mutation_enabled": false,
+        "fixed_replacement_no_fitness_selection": true,
+        "founder_value_ownership_zero": true,
+        "carrier_scaffold_fixed": true,
+        "body_context_threshold_or_basis_helper_used": false,
+        "correct_sign_used": false,
+        "correct_action_used": false,
+        "observer_output_enters_subject_path": false,
+        "founder": {
+          "context_grid": [
+            0.1,
+            0.3,
+            0.5,
+            0.7,
+            0.9
+          ],
+          "neutral_count": 64,
+          "static_positive_count": 0,
+          "static_negative_count": 0,
+          "sign_crossing_count": 0,
+          "increasing_sign_crossing_count": 0,
+          "decreasing_sign_crossing_count": 0,
+          "context_cut_span_abs_max": 0.0,
+          "fact_cut_span_abs_max": 0.0,
+          "modulation_abs_max": 0.0,
+          "context_edge_nonzero_count": 0,
+          "fact_edge_nonzero_count": 0,
+          "readout_modulation_nonzero_count": 0,
+          "fact_root_modulation_nonzero_count": 0,
+          "matrix_sha256": "bfe492baf731a0dbf6e1e050f5bc3fe8c1b049383194dcdf82f023bfa409f462"
+        },
+        "generations": [
+          {
+            "generation": 1,
+            "phenotype": {
+              "context_grid": [
+                0.1,
+                0.3,
+                0.5,
+                0.7,
+                0.9
+              ],
+              "neutral_count": 64,
+              "static_positive_count": 0,
+              "static_negative_count": 0,
+              "sign_crossing_count": 0,
+              "increasing_sign_crossing_count": 0,
+              "decreasing_sign_crossing_count": 0,
+              "context_cut_span_abs_max": 0.0,
+              "fact_cut_span_abs_max": 0.0,
+              "modulation_abs_max": 0.0,
+              "context_edge_nonzero_count": 0,
+              "fact_edge_nonzero_count": 0,
+              "readout_modulation_nonzero_count": 0,
+              "fact_root_modulation_nonzero_count": 0,
+              "matrix_sha256": "bfe492baf731a0dbf6e1e050f5bc3fe8c1b049383194dcdf82f023bfa409f462"
+            }
+          },
+          {
+            "generation": 2,
+            "phenotype": {
+              "context_grid": [
+                0.1,
+                0.3,
+                0.5,
+                0.7,
+                0.9
+              ],
+              "neutral_count": 64,
+              "static_positive_count": 0,
+              "static_negative_count": 0,
+              "sign_crossing_count": 0,
+              "increasing_sign_crossing_count": 0,
+              "decreasing_sign_crossing_count": 0,
+              "context_cut_span_abs_max": 0.0,
+              "fact_cut_span_abs_max": 0.0,
+              "modulation_abs_max": 0.0,
+              "context_edge_nonzero_count": 0,
+              "fact_edge_nonzero_count": 0,
+              "readout_modulation_nonzero_count": 0,
+              "fact_root_modulation_nonzero_count": 0,
+              "matrix_sha256": "bfe492baf731a0dbf6e1e050f5bc3fe8c1b049383194dcdf82f023bfa409f462"
+            }
+          },
+          {
+            "generation": 3,
+            "phenotype": {
+              "context_grid": [
+                0.1,
+                0.3,
+                0.5,
+                0.7,
+                0.9
+              ],
+              "neutral_count": 64,
+              "static_positive_count": 0,
+              "static_negative_count": 0,
+              "sign_crossing_count": 0,
+              "increasing_sign_crossing_count": 0,
+              "decreasing_sign_crossing_count": 0,
+              "context_cut_span_abs_max": 0.0,
+              "fact_cut_span_abs_max": 0.0,
+              "modulation_abs_max": 0.0,
+              "context_edge_nonzero_count": 0,
+              "fact_edge_nonzero_count": 0,
+              "readout_modulation_nonzero_count": 0,
+              "fact_root_modulation_nonzero_count": 0,
+              "matrix_sha256": "bfe492baf731a0dbf6e1e050f5bc3fe8c1b049383194dcdf82f023bfa409f462"
+            }
+          },
+          {
+            "generation": 4,
+            "phenotype": {
+              "context_grid": [
+                0.1,
+                0.3,
+                0.5,
+                0.7,
+                0.9
+              ],
+              "neutral_count": 64,
+              "static_positive_count": 0,
+              "static_negative_count": 0,
+              "sign_crossing_count": 0,
+              "increasing_sign_crossing_count": 0,
+              "decreasing_sign_crossing_count": 0,
+              "context_cut_span_abs_max": 0.0,
+              "fact_cut_span_abs_max": 0.0,
+              "modulation_abs_max": 0.0,
+              "context_edge_nonzero_count": 0,
+              "fact_edge_nonzero_count": 0,
+              "readout_modulation_nonzero_count": 0,
+              "fact_root_modulation_nonzero_count": 0,
+              "matrix_sha256": "bfe492baf731a0dbf6e1e050f5bc3fe8c1b049383194dcdf82f023bfa409f462"
+            }
+          },
+          {
+            "generation": 5,
+            "phenotype": {
+              "context_grid": [
+                0.1,
+                0.3,
+                0.5,
+                0.7,
+                0.9
+              ],
+              "neutral_count": 64,
+              "static_positive_count": 0,
+              "static_negative_count": 0,
+              "sign_crossing_count": 0,
+              "increasing_sign_crossing_count": 0,
+              "decreasing_sign_crossing_count": 0,
+              "context_cut_span_abs_max": 0.0,
+              "fact_cut_span_abs_max": 0.0,
+              "modulation_abs_max": 0.0,
+              "context_edge_nonzero_count": 0,
+              "fact_edge_nonzero_count": 0,
+              "readout_modulation_nonzero_count": 0,
+              "fact_root_modulation_nonzero_count": 0,
+              "matrix_sha256": "bfe492baf731a0dbf6e1e050f5bc3fe8c1b049383194dcdf82f023bfa409f462"
+            }
+          },
+          {
+            "generation": 6,
+            "phenotype": {
+              "context_grid": [
+                0.1,
+                0.3,
+                0.5,
+                0.7,
+                0.9
+              ],
+              "neutral_count": 64,
+              "static_positive_count": 0,
+              "static_negative_count": 0,
+              "sign_crossing_count": 0,
+              "increasing_sign_crossing_count": 0,
+              "decreasing_sign_crossing_count": 0,
+              "context_cut_span_abs_max": 0.0,
+              "fact_cut_span_abs_max": 0.0,
+              "modulation_abs_max": 0.0,
+              "context_edge_nonzero_count": 0,
+              "fact_edge_nonzero_count": 0,
+              "readout_modulation_nonzero_count": 0,
+              "fact_root_modulation_nonzero_count": 0,
+              "matrix_sha256": "bfe492baf731a0dbf6e1e050f5bc3fe8c1b049383194dcdf82f023bfa409f462"
+            }
+          },
+          {
+            "generation": 7,
+            "phenotype": {
+              "context_grid": [
+                0.1,
+                0.3,
+                0.5,
+                0.7,
+                0.9
+              ],
+              "neutral_count": 64,
+              "static_positive_count": 0,
+              "static_negative_count": 0,
+              "sign_crossing_count": 0,
+              "increasing_sign_crossing_count": 0,
+              "decreasing_sign_crossing_count": 0,
+              "context_cut_span_abs_max": 0.0,
+              "fact_cut_span_abs_max": 0.0,
+              "modulation_abs_max": 0.0,
+              "context_edge_nonzero_count": 0,
+              "fact_edge_nonzero_count": 0,
+              "readout_modulation_nonzero_count": 0,
+              "fact_root_modulation_nonzero_count": 0,
+              "matrix_sha256": "bfe492baf731a0dbf6e1e050f5bc3fe8c1b049383194dcdf82f023bfa409f462"
+            }
+          },
+          {
+            "generation": 8,
+            "phenotype": {
+              "context_grid": [
+                0.1,
+                0.3,
+                0.5,
+                0.7,
+                0.9
+              ],
+              "neutral_count": 64,
+              "static_positive_count": 0,
+              "static_negative_count": 0,
+              "sign_crossing_count": 0,
+              "increasing_sign_crossing_count": 0,
+              "decreasing_sign_crossing_count": 0,
+              "context_cut_span_abs_max": 0.0,
+              "fact_cut_span_abs_max": 0.0,
+              "modulation_abs_max": 0.0,
+              "context_edge_nonzero_count": 0,
+              "fact_edge_nonzero_count": 0,
+              "readout_modulation_nonzero_count": 0,
+              "fact_root_modulation_nonzero_count": 0,
+              "matrix_sha256": "bfe492baf731a0dbf6e1e050f5bc3fe8c1b049383194dcdf82f023bfa409f462"
+            }
+          }
+        ],
+        "final": {
+          "context_grid": [
+            0.1,
+            0.3,
+            0.5,
+            0.7,
+            0.9
+          ],
+          "neutral_count": 64,
+          "static_positive_count": 0,
+          "static_negative_count": 0,
+          "sign_crossing_count": 0,
+          "increasing_sign_crossing_count": 0,
+          "decreasing_sign_crossing_count": 0,
+          "context_cut_span_abs_max": 0.0,
+          "fact_cut_span_abs_max": 0.0,
+          "modulation_abs_max": 0.0,
+          "context_edge_nonzero_count": 0,
+          "fact_edge_nonzero_count": 0,
+          "readout_modulation_nonzero_count": 0,
+          "fact_root_modulation_nonzero_count": 0,
+          "matrix_sha256": "bfe492baf731a0dbf6e1e050f5bc3fe8c1b049383194dcdf82f023bfa409f462"
+        },
+        "topology_accounting": {
+          "inherited_births": 512,
+          "mutated_births": 0,
+          "node_expression_mutations": 0,
+          "node_operator_mutations": 0,
+          "node_phase_mutations": 0,
+          "node_input_mutations": 0,
+          "node_output_mutations": 0,
+          "node_modulation_mutations": 0,
+          "node_retention_mutations": 0,
+          "edge_expression_mutations": 0,
+          "edge_routing_mutations": 0,
+          "edge_parameter_mutations": 0,
+          "neutralized_nodes": 0,
+          "neutralized_edges": 0,
+          "neutralized_excess_nodes": 0,
+          "neutralized_excess_edges": 0,
+          "birth_mutation_cost_units": 0,
+          "maintenance_batches": 0,
+          "maintenance_rows": 0,
+          "expressed_node_ticks": 0,
+          "expressed_edge_ticks": 0,
+          "maintenance_cost_units": 0,
+          "physical_energy": 0.0
+        },
+        "clone_exact": true,
+        "checkpoint_exact": true,
+        "final_structure_sha256": "3125b33c27f7a322a1ebf192467d0e214bed8c3fc8910bca56956a35b4e4d98c"
+      },
+      "ordinary-standing-variation": {
+        "schema": "se-subject-vm-context-value-candidate-space-sg31-seed-v1",
+        "seed": 1360177989,
+        "mutation_enabled": true,
+        "fixed_replacement_no_fitness_selection": true,
+        "founder_value_ownership_zero": true,
+        "carrier_scaffold_fixed": true,
+        "body_context_threshold_or_basis_helper_used": false,
+        "correct_sign_used": false,
+        "correct_action_used": false,
+        "observer_output_enters_subject_path": false,
+        "founder": {
+          "context_grid": [
+            0.1,
+            0.3,
+            0.5,
+            0.7,
+            0.9
+          ],
+          "neutral_count": 64,
+          "static_positive_count": 0,
+          "static_negative_count": 0,
+          "sign_crossing_count": 0,
+          "increasing_sign_crossing_count": 0,
+          "decreasing_sign_crossing_count": 0,
+          "context_cut_span_abs_max": 0.0,
+          "fact_cut_span_abs_max": 0.0,
+          "modulation_abs_max": 0.0,
+          "context_edge_nonzero_count": 0,
+          "fact_edge_nonzero_count": 0,
+          "readout_modulation_nonzero_count": 0,
+          "fact_root_modulation_nonzero_count": 0,
+          "matrix_sha256": "bfe492baf731a0dbf6e1e050f5bc3fe8c1b049383194dcdf82f023bfa409f462"
+        },
+        "generations": [
+          {
+            "generation": 1,
+            "phenotype": {
+              "context_grid": [
+                0.1,
+                0.3,
+                0.5,
+                0.7,
+                0.9
+              ],
+              "neutral_count": 46,
+              "static_positive_count": 7,
+              "static_negative_count": 11,
+              "sign_crossing_count": 0,
+              "increasing_sign_crossing_count": 0,
+              "decreasing_sign_crossing_count": 0,
+              "context_cut_span_abs_max": 0.0,
+              "fact_cut_span_abs_max": 0.0,
+              "modulation_abs_max": 1.0,
+              "context_edge_nonzero_count": 16,
+              "fact_edge_nonzero_count": 20,
+              "readout_modulation_nonzero_count": 8,
+              "fact_root_modulation_nonzero_count": 14,
+              "matrix_sha256": "abe83b0d3c5114c8f365a7b9f64bfbe623e03cd035a816116595749d15fd78a8"
+            }
+          },
+          {
+            "generation": 2,
+            "phenotype": {
+              "context_grid": [
+                0.1,
+                0.3,
+                0.5,
+                0.7,
+                0.9
+              ],
+              "neutral_count": 30,
+              "static_positive_count": 11,
+              "static_negative_count": 20,
+              "sign_crossing_count": 3,
+              "increasing_sign_crossing_count": 0,
+              "decreasing_sign_crossing_count": 3,
+              "context_cut_span_abs_max": 0.0,
+              "fact_cut_span_abs_max": 0.0,
+              "modulation_abs_max": 1.0,
+              "context_edge_nonzero_count": 29,
+              "fact_edge_nonzero_count": 32,
+              "readout_modulation_nonzero_count": 17,
+              "fact_root_modulation_nonzero_count": 23,
+              "matrix_sha256": "cf85d1992c8f6422a24aa37fa4ce111f19775ed820af541e8d57fd9c83e95839"
+            }
+          },
+          {
+            "generation": 3,
+            "phenotype": {
+              "context_grid": [
+                0.1,
+                0.3,
+                0.5,
+                0.7,
+                0.9
+              ],
+              "neutral_count": 22,
+              "static_positive_count": 16,
+              "static_negative_count": 19,
+              "sign_crossing_count": 7,
+              "increasing_sign_crossing_count": 1,
+              "decreasing_sign_crossing_count": 6,
+              "context_cut_span_abs_max": 0.0,
+              "fact_cut_span_abs_max": 0.0,
+              "modulation_abs_max": 1.0,
+              "context_edge_nonzero_count": 36,
+              "fact_edge_nonzero_count": 36,
+              "readout_modulation_nonzero_count": 26,
+              "fact_root_modulation_nonzero_count": 30,
+              "matrix_sha256": "53b5a0712991b783b1bf889692d129be1a9ff639fd83fedc4b53de5ad568692c"
+            }
+          },
+          {
+            "generation": 4,
+            "phenotype": {
+              "context_grid": [
+                0.1,
+                0.3,
+                0.5,
+                0.7,
+                0.9
+              ],
+              "neutral_count": 17,
+              "static_positive_count": 20,
+              "static_negative_count": 20,
+              "sign_crossing_count": 7,
+              "increasing_sign_crossing_count": 1,
+              "decreasing_sign_crossing_count": 6,
+              "context_cut_span_abs_max": 0.0,
+              "fact_cut_span_abs_max": 0.0,
+              "modulation_abs_max": 1.0,
+              "context_edge_nonzero_count": 43,
+              "fact_edge_nonzero_count": 41,
+              "readout_modulation_nonzero_count": 34,
+              "fact_root_modulation_nonzero_count": 31,
+              "matrix_sha256": "972ac97292dec7b55038d19a7d40fed75491ce6d4fa5a03ce5079f33fb5ba477"
+            }
+          },
+          {
+            "generation": 5,
+            "phenotype": {
+              "context_grid": [
+                0.1,
+                0.3,
+                0.5,
+                0.7,
+                0.9
+              ],
+              "neutral_count": 12,
+              "static_positive_count": 27,
+              "static_negative_count": 20,
+              "sign_crossing_count": 5,
+              "increasing_sign_crossing_count": 1,
+              "decreasing_sign_crossing_count": 4,
+              "context_cut_span_abs_max": 0.0,
+              "fact_cut_span_abs_max": 0.0,
+              "modulation_abs_max": 1.0,
+              "context_edge_nonzero_count": 47,
+              "fact_edge_nonzero_count": 47,
+              "readout_modulation_nonzero_count": 38,
+              "fact_root_modulation_nonzero_count": 39,
+              "matrix_sha256": "fb605751ce97c49c3a556382ea511e63698429ef0279e520e25b7500920373a3"
+            }
+          },
+          {
+            "generation": 6,
+            "phenotype": {
+              "context_grid": [
+                0.1,
+                0.3,
+                0.5,
+                0.7,
+                0.9
+              ],
+              "neutral_count": 8,
+              "static_positive_count": 28,
+              "static_negative_count": 23,
+              "sign_crossing_count": 5,
+              "increasing_sign_crossing_count": 1,
+              "decreasing_sign_crossing_count": 4,
+              "context_cut_span_abs_max": 0.0,
+              "fact_cut_span_abs_max": 0.0,
+              "modulation_abs_max": 1.0,
+              "context_edge_nonzero_count": 52,
+              "fact_edge_nonzero_count": 50,
+              "readout_modulation_nonzero_count": 40,
+              "fact_root_modulation_nonzero_count": 45,
+              "matrix_sha256": "aa7f3963dd607f323a49256316e038793c2bdc3e1267b1ea986338618f9488e5"
+            }
+          },
+          {
+            "generation": 7,
+            "phenotype": {
+              "context_grid": [
+                0.1,
+                0.3,
+                0.5,
+                0.7,
+                0.9
+              ],
+              "neutral_count": 5,
+              "static_positive_count": 27,
+              "static_negative_count": 27,
+              "sign_crossing_count": 5,
+              "increasing_sign_crossing_count": 2,
+              "decreasing_sign_crossing_count": 3,
+              "context_cut_span_abs_max": 0.0,
+              "fact_cut_span_abs_max": 0.0,
+              "modulation_abs_max": 1.0,
+              "context_edge_nonzero_count": 54,
+              "fact_edge_nonzero_count": 51,
+              "readout_modulation_nonzero_count": 43,
+              "fact_root_modulation_nonzero_count": 48,
+              "matrix_sha256": "77f2b94aadc7455ca7a0b13a87e6f76e0193319ede88192f58ae3415ce787a59"
+            }
+          },
+          {
+            "generation": 8,
+            "phenotype": {
+              "context_grid": [
+                0.1,
+                0.3,
+                0.5,
+                0.7,
+                0.9
+              ],
+              "neutral_count": 3,
+              "static_positive_count": 30,
+              "static_negative_count": 27,
+              "sign_crossing_count": 4,
+              "increasing_sign_crossing_count": 1,
+              "decreasing_sign_crossing_count": 3,
+              "context_cut_span_abs_max": 0.0,
+              "fact_cut_span_abs_max": 0.0,
+              "modulation_abs_max": 1.0,
+              "context_edge_nonzero_count": 55,
+              "fact_edge_nonzero_count": 54,
+              "readout_modulation_nonzero_count": 44,
+              "fact_root_modulation_nonzero_count": 52,
+              "matrix_sha256": "635187e98c800f1f783f555d01ac1e875561e7dfde9d40cd8709cacf12088047"
+            }
+          }
+        ],
+        "final": {
+          "context_grid": [
+            0.1,
+            0.3,
+            0.5,
+            0.7,
+            0.9
+          ],
+          "neutral_count": 3,
+          "static_positive_count": 30,
+          "static_negative_count": 27,
+          "sign_crossing_count": 4,
+          "increasing_sign_crossing_count": 1,
+          "decreasing_sign_crossing_count": 3,
+          "context_cut_span_abs_max": 0.0,
+          "fact_cut_span_abs_max": 0.0,
+          "modulation_abs_max": 1.0,
+          "context_edge_nonzero_count": 55,
+          "fact_edge_nonzero_count": 54,
+          "readout_modulation_nonzero_count": 44,
+          "fact_root_modulation_nonzero_count": 52,
+          "matrix_sha256": "635187e98c800f1f783f555d01ac1e875561e7dfde9d40cd8709cacf12088047"
+        },
+        "topology_accounting": {
+          "inherited_births": 512,
+          "mutated_births": 333,
+          "node_expression_mutations": 0,
+          "node_operator_mutations": 0,
+          "node_phase_mutations": 0,
+          "node_input_mutations": 0,
+          "node_output_mutations": 0,
+          "node_modulation_mutations": 254,
+          "node_retention_mutations": 0,
+          "edge_expression_mutations": 0,
+          "edge_routing_mutations": 0,
+          "edge_parameter_mutations": 235,
+          "neutralized_nodes": 0,
+          "neutralized_edges": 0,
+          "neutralized_excess_nodes": 0,
+          "neutralized_excess_edges": 0,
+          "birth_mutation_cost_units": 0,
+          "maintenance_batches": 0,
+          "maintenance_rows": 0,
+          "expressed_node_ticks": 0,
+          "expressed_edge_ticks": 0,
+          "maintenance_cost_units": 0,
+          "physical_energy": 0.0
+        },
+        "clone_exact": true,
+        "checkpoint_exact": true,
+        "final_structure_sha256": "dc0cbbd89d4381fb8d9e89ea7894e29f7deda3d7ba1fbfea679badd1c88b9bd1"
+      },
+      "repeatability_exact": true
+    },
+    {
+      "seed": 1994223123,
+      "zero-mutation-control": {
+        "schema": "se-subject-vm-context-value-candidate-space-sg31-seed-v1",
+        "seed": 1994223123,
+        "mutation_enabled": false,
+        "fixed_replacement_no_fitness_selection": true,
+        "founder_value_ownership_zero": true,
+        "carrier_scaffold_fixed": true,
+        "body_context_threshold_or_basis_helper_used": false,
+        "correct_sign_used": false,
+        "correct_action_used": false,
+        "observer_output_enters_subject_path": false,
+        "founder": {
+          "context_grid": [
+            0.1,
+            0.3,
+            0.5,
+            0.7,
+            0.9
+          ],
+          "neutral_count": 64,
+          "static_positive_count": 0,
+          "static_negative_count": 0,
+          "sign_crossing_count": 0,
+          "increasing_sign_crossing_count": 0,
+          "decreasing_sign_crossing_count": 0,
+          "context_cut_span_abs_max": 0.0,
+          "fact_cut_span_abs_max": 0.0,
+          "modulation_abs_max": 0.0,
+          "context_edge_nonzero_count": 0,
+          "fact_edge_nonzero_count": 0,
+          "readout_modulation_nonzero_count": 0,
+          "fact_root_modulation_nonzero_count": 0,
+          "matrix_sha256": "bfe492baf731a0dbf6e1e050f5bc3fe8c1b049383194dcdf82f023bfa409f462"
+        },
+        "generations": [
+          {
+            "generation": 1,
+            "phenotype": {
+              "context_grid": [
+                0.1,
+                0.3,
+                0.5,
+                0.7,
+                0.9
+              ],
+              "neutral_count": 64,
+              "static_positive_count": 0,
+              "static_negative_count": 0,
+              "sign_crossing_count": 0,
+              "increasing_sign_crossing_count": 0,
+              "decreasing_sign_crossing_count": 0,
+              "context_cut_span_abs_max": 0.0,
+              "fact_cut_span_abs_max": 0.0,
+              "modulation_abs_max": 0.0,
+              "context_edge_nonzero_count": 0,
+              "fact_edge_nonzero_count": 0,
+              "readout_modulation_nonzero_count": 0,
+              "fact_root_modulation_nonzero_count": 0,
+              "matrix_sha256": "bfe492baf731a0dbf6e1e050f5bc3fe8c1b049383194dcdf82f023bfa409f462"
+            }
+          },
+          {
+            "generation": 2,
+            "phenotype": {
+              "context_grid": [
+                0.1,
+                0.3,
+                0.5,
+                0.7,
+                0.9
+              ],
+              "neutral_count": 64,
+              "static_positive_count": 0,
+              "static_negative_count": 0,
+              "sign_crossing_count": 0,
+              "increasing_sign_crossing_count": 0,
+              "decreasing_sign_crossing_count": 0,
+              "context_cut_span_abs_max": 0.0,
+              "fact_cut_span_abs_max": 0.0,
+              "modulation_abs_max": 0.0,
+              "context_edge_nonzero_count": 0,
+              "fact_edge_nonzero_count": 0,
+              "readout_modulation_nonzero_count": 0,
+              "fact_root_modulation_nonzero_count": 0,
+              "matrix_sha256": "bfe492baf731a0dbf6e1e050f5bc3fe8c1b049383194dcdf82f023bfa409f462"
+            }
+          },
+          {
+            "generation": 3,
+            "phenotype": {
+              "context_grid": [
+                0.1,
+                0.3,
+                0.5,
+                0.7,
+                0.9
+              ],
+              "neutral_count": 64,
+              "static_positive_count": 0,
+              "static_negative_count": 0,
+              "sign_crossing_count": 0,
+              "increasing_sign_crossing_count": 0,
+              "decreasing_sign_crossing_count": 0,
+              "context_cut_span_abs_max": 0.0,
+              "fact_cut_span_abs_max": 0.0,
+              "modulation_abs_max": 0.0,
+              "context_edge_nonzero_count": 0,
+              "fact_edge_nonzero_count": 0,
+              "readout_modulation_nonzero_count": 0,
+              "fact_root_modulation_nonzero_count": 0,
+              "matrix_sha256": "bfe492baf731a0dbf6e1e050f5bc3fe8c1b049383194dcdf82f023bfa409f462"
+            }
+          },
+          {
+            "generation": 4,
+            "phenotype": {
+              "context_grid": [
+                0.1,
+                0.3,
+                0.5,
+                0.7,
+                0.9
+              ],
+              "neutral_count": 64,
+              "static_positive_count": 0,
+              "static_negative_count": 0,
+              "sign_crossing_count": 0,
+              "increasing_sign_crossing_count": 0,
+              "decreasing_sign_crossing_count": 0,
+              "context_cut_span_abs_max": 0.0,
+              "fact_cut_span_abs_max": 0.0,
+              "modulation_abs_max": 0.0,
+              "context_edge_nonzero_count": 0,
+              "fact_edge_nonzero_count": 0,
+              "readout_modulation_nonzero_count": 0,
+              "fact_root_modulation_nonzero_count": 0,
+              "matrix_sha256": "bfe492baf731a0dbf6e1e050f5bc3fe8c1b049383194dcdf82f023bfa409f462"
+            }
+          },
+          {
+            "generation": 5,
+            "phenotype": {
+              "context_grid": [
+                0.1,
+                0.3,
+                0.5,
+                0.7,
+                0.9
+              ],
+              "neutral_count": 64,
+              "static_positive_count": 0,
+              "static_negative_count": 0,
+              "sign_crossing_count": 0,
+              "increasing_sign_crossing_count": 0,
+              "decreasing_sign_crossing_count": 0,
+              "context_cut_span_abs_max": 0.0,
+              "fact_cut_span_abs_max": 0.0,
+              "modulation_abs_max": 0.0,
+              "context_edge_nonzero_count": 0,
+              "fact_edge_nonzero_count": 0,
+              "readout_modulation_nonzero_count": 0,
+              "fact_root_modulation_nonzero_count": 0,
+              "matrix_sha256": "bfe492baf731a0dbf6e1e050f5bc3fe8c1b049383194dcdf82f023bfa409f462"
+            }
+          },
+          {
+            "generation": 6,
+            "phenotype": {
+              "context_grid": [
+                0.1,
+                0.3,
+                0.5,
+                0.7,
+                0.9
+              ],
+              "neutral_count": 64,
+              "static_positive_count": 0,
+              "static_negative_count": 0,
+              "sign_crossing_count": 0,
+              "increasing_sign_crossing_count": 0,
+              "decreasing_sign_crossing_count": 0,
+              "context_cut_span_abs_max": 0.0,
+              "fact_cut_span_abs_max": 0.0,
+              "modulation_abs_max": 0.0,
+              "context_edge_nonzero_count": 0,
+              "fact_edge_nonzero_count": 0,
+              "readout_modulation_nonzero_count": 0,
+              "fact_root_modulation_nonzero_count": 0,
+              "matrix_sha256": "bfe492baf731a0dbf6e1e050f5bc3fe8c1b049383194dcdf82f023bfa409f462"
+            }
+          },
+          {
+            "generation": 7,
+            "phenotype": {
+              "context_grid": [
+                0.1,
+                0.3,
+                0.5,
+                0.7,
+                0.9
+              ],
+              "neutral_count": 64,
+              "static_positive_count": 0,
+              "static_negative_count": 0,
+              "sign_crossing_count": 0,
+              "increasing_sign_crossing_count": 0,
+              "decreasing_sign_crossing_count": 0,
+              "context_cut_span_abs_max": 0.0,
+              "fact_cut_span_abs_max": 0.0,
+              "modulation_abs_max": 0.0,
+              "context_edge_nonzero_count": 0,
+              "fact_edge_nonzero_count": 0,
+              "readout_modulation_nonzero_count": 0,
+              "fact_root_modulation_nonzero_count": 0,
+              "matrix_sha256": "bfe492baf731a0dbf6e1e050f5bc3fe8c1b049383194dcdf82f023bfa409f462"
+            }
+          },
+          {
+            "generation": 8,
+            "phenotype": {
+              "context_grid": [
+                0.1,
+                0.3,
+                0.5,
+                0.7,
+                0.9
+              ],
+              "neutral_count": 64,
+              "static_positive_count": 0,
+              "static_negative_count": 0,
+              "sign_crossing_count": 0,
+              "increasing_sign_crossing_count": 0,
+              "decreasing_sign_crossing_count": 0,
+              "context_cut_span_abs_max": 0.0,
+              "fact_cut_span_abs_max": 0.0,
+              "modulation_abs_max": 0.0,
+              "context_edge_nonzero_count": 0,
+              "fact_edge_nonzero_count": 0,
+              "readout_modulation_nonzero_count": 0,
+              "fact_root_modulation_nonzero_count": 0,
+              "matrix_sha256": "bfe492baf731a0dbf6e1e050f5bc3fe8c1b049383194dcdf82f023bfa409f462"
+            }
+          }
+        ],
+        "final": {
+          "context_grid": [
+            0.1,
+            0.3,
+            0.5,
+            0.7,
+            0.9
+          ],
+          "neutral_count": 64,
+          "static_positive_count": 0,
+          "static_negative_count": 0,
+          "sign_crossing_count": 0,
+          "increasing_sign_crossing_count": 0,
+          "decreasing_sign_crossing_count": 0,
+          "context_cut_span_abs_max": 0.0,
+          "fact_cut_span_abs_max": 0.0,
+          "modulation_abs_max": 0.0,
+          "context_edge_nonzero_count": 0,
+          "fact_edge_nonzero_count": 0,
+          "readout_modulation_nonzero_count": 0,
+          "fact_root_modulation_nonzero_count": 0,
+          "matrix_sha256": "bfe492baf731a0dbf6e1e050f5bc3fe8c1b049383194dcdf82f023bfa409f462"
+        },
+        "topology_accounting": {
+          "inherited_births": 512,
+          "mutated_births": 0,
+          "node_expression_mutations": 0,
+          "node_operator_mutations": 0,
+          "node_phase_mutations": 0,
+          "node_input_mutations": 0,
+          "node_output_mutations": 0,
+          "node_modulation_mutations": 0,
+          "node_retention_mutations": 0,
+          "edge_expression_mutations": 0,
+          "edge_routing_mutations": 0,
+          "edge_parameter_mutations": 0,
+          "neutralized_nodes": 0,
+          "neutralized_edges": 0,
+          "neutralized_excess_nodes": 0,
+          "neutralized_excess_edges": 0,
+          "birth_mutation_cost_units": 0,
+          "maintenance_batches": 0,
+          "maintenance_rows": 0,
+          "expressed_node_ticks": 0,
+          "expressed_edge_ticks": 0,
+          "maintenance_cost_units": 0,
+          "physical_energy": 0.0
+        },
+        "clone_exact": true,
+        "checkpoint_exact": true,
+        "final_structure_sha256": "3125b33c27f7a322a1ebf192467d0e214bed8c3fc8910bca56956a35b4e4d98c"
+      },
+      "ordinary-standing-variation": {
+        "schema": "se-subject-vm-context-value-candidate-space-sg31-seed-v1",
+        "seed": 1994223123,
+        "mutation_enabled": true,
+        "fixed_replacement_no_fitness_selection": true,
+        "founder_value_ownership_zero": true,
+        "carrier_scaffold_fixed": true,
+        "body_context_threshold_or_basis_helper_used": false,
+        "correct_sign_used": false,
+        "correct_action_used": false,
+        "observer_output_enters_subject_path": false,
+        "founder": {
+          "context_grid": [
+            0.1,
+            0.3,
+            0.5,
+            0.7,
+            0.9
+          ],
+          "neutral_count": 64,
+          "static_positive_count": 0,
+          "static_negative_count": 0,
+          "sign_crossing_count": 0,
+          "increasing_sign_crossing_count": 0,
+          "decreasing_sign_crossing_count": 0,
+          "context_cut_span_abs_max": 0.0,
+          "fact_cut_span_abs_max": 0.0,
+          "modulation_abs_max": 0.0,
+          "context_edge_nonzero_count": 0,
+          "fact_edge_nonzero_count": 0,
+          "readout_modulation_nonzero_count": 0,
+          "fact_root_modulation_nonzero_count": 0,
+          "matrix_sha256": "bfe492baf731a0dbf6e1e050f5bc3fe8c1b049383194dcdf82f023bfa409f462"
+        },
+        "generations": [
+          {
+            "generation": 1,
+            "phenotype": {
+              "context_grid": [
+                0.1,
+                0.3,
+                0.5,
+                0.7,
+                0.9
+              ],
+              "neutral_count": 52,
+              "static_positive_count": 8,
+              "static_negative_count": 4,
+              "sign_crossing_count": 0,
+              "increasing_sign_crossing_count": 0,
+              "decreasing_sign_crossing_count": 0,
+              "context_cut_span_abs_max": 0.0,
+              "fact_cut_span_abs_max": 0.0,
+              "modulation_abs_max": 1.0,
+              "context_edge_nonzero_count": 17,
+              "fact_edge_nonzero_count": 12,
+              "readout_modulation_nonzero_count": 6,
+              "fact_root_modulation_nonzero_count": 11,
+              "matrix_sha256": "6018b8b005b321a31a896cdb33c4869d0a578904e1718fd466e0d5740ea61873"
+            }
+          },
+          {
+            "generation": 2,
+            "phenotype": {
+              "context_grid": [
+                0.1,
+                0.3,
+                0.5,
+                0.7,
+                0.9
+              ],
+              "neutral_count": 41,
+              "static_positive_count": 13,
+              "static_negative_count": 10,
+              "sign_crossing_count": 0,
+              "increasing_sign_crossing_count": 0,
+              "decreasing_sign_crossing_count": 0,
+              "context_cut_span_abs_max": 0.0,
+              "fact_cut_span_abs_max": 0.0,
+              "modulation_abs_max": 1.0,
+              "context_edge_nonzero_count": 26,
+              "fact_edge_nonzero_count": 24,
+              "readout_modulation_nonzero_count": 16,
+              "fact_root_modulation_nonzero_count": 20,
+              "matrix_sha256": "d082f1d888f9c567b4d13b859d62702b93741ee81844a714be06fb8a1e152e8f"
+            }
+          },
+          {
+            "generation": 3,
+            "phenotype": {
+              "context_grid": [
+                0.1,
+                0.3,
+                0.5,
+                0.7,
+                0.9
+              ],
+              "neutral_count": 30,
+              "static_positive_count": 18,
+              "static_negative_count": 14,
+              "sign_crossing_count": 2,
+              "increasing_sign_crossing_count": 1,
+              "decreasing_sign_crossing_count": 1,
+              "context_cut_span_abs_max": 0.0,
+              "fact_cut_span_abs_max": 0.0,
+              "modulation_abs_max": 1.0,
+              "context_edge_nonzero_count": 34,
+              "fact_edge_nonzero_count": 36,
+              "readout_modulation_nonzero_count": 21,
+              "fact_root_modulation_nonzero_count": 26,
+              "matrix_sha256": "b248868535c9b6aa34cf24b330a7feb0a57f046904ba8bc959d91704873f9be9"
+            }
+          },
+          {
+            "generation": 4,
+            "phenotype": {
+              "context_grid": [
+                0.1,
+                0.3,
+                0.5,
+                0.7,
+                0.9
+              ],
+              "neutral_count": 23,
+              "static_positive_count": 23,
+              "static_negative_count": 16,
+              "sign_crossing_count": 2,
+              "increasing_sign_crossing_count": 0,
+              "decreasing_sign_crossing_count": 2,
+              "context_cut_span_abs_max": 0.0,
+              "fact_cut_span_abs_max": 0.0,
+              "modulation_abs_max": 1.0,
+              "context_edge_nonzero_count": 39,
+              "fact_edge_nonzero_count": 38,
+              "readout_modulation_nonzero_count": 29,
+              "fact_root_modulation_nonzero_count": 31,
+              "matrix_sha256": "24d5c37a6dbf0b16ad219c3e35750c790899785498fd5dd668fbf38bead3a58a"
+            }
+          },
+          {
+            "generation": 5,
+            "phenotype": {
+              "context_grid": [
+                0.1,
+                0.3,
+                0.5,
+                0.7,
+                0.9
+              ],
+              "neutral_count": 12,
+              "static_positive_count": 28,
+              "static_negative_count": 20,
+              "sign_crossing_count": 4,
+              "increasing_sign_crossing_count": 1,
+              "decreasing_sign_crossing_count": 3,
+              "context_cut_span_abs_max": 0.0,
+              "fact_cut_span_abs_max": 0.0,
+              "modulation_abs_max": 1.0,
+              "context_edge_nonzero_count": 44,
+              "fact_edge_nonzero_count": 47,
+              "readout_modulation_nonzero_count": 36,
+              "fact_root_modulation_nonzero_count": 38,
+              "matrix_sha256": "5f91c4436d671259913ae9088c1d647b28610f7d894c8c39b9e2a62ad0f05614"
+            }
+          },
+          {
+            "generation": 6,
+            "phenotype": {
+              "context_grid": [
+                0.1,
+                0.3,
+                0.5,
+                0.7,
+                0.9
+              ],
+              "neutral_count": 9,
+              "static_positive_count": 29,
+              "static_negative_count": 23,
+              "sign_crossing_count": 3,
+              "increasing_sign_crossing_count": 1,
+              "decreasing_sign_crossing_count": 2,
+              "context_cut_span_abs_max": 0.0,
+              "fact_cut_span_abs_max": 0.0,
+              "modulation_abs_max": 1.0,
+              "context_edge_nonzero_count": 47,
+              "fact_edge_nonzero_count": 51,
+              "readout_modulation_nonzero_count": 39,
+              "fact_root_modulation_nonzero_count": 43,
+              "matrix_sha256": "41451f13308fa80d454eac4c7437f41947cac1b001a81cf93c2c497dfffba3c5"
+            }
+          },
+          {
+            "generation": 7,
+            "phenotype": {
+              "context_grid": [
+                0.1,
+                0.3,
+                0.5,
+                0.7,
+                0.9
+              ],
+              "neutral_count": 6,
+              "static_positive_count": 31,
+              "static_negative_count": 25,
+              "sign_crossing_count": 2,
+              "increasing_sign_crossing_count": 1,
+              "decreasing_sign_crossing_count": 1,
+              "context_cut_span_abs_max": 0.0,
+              "fact_cut_span_abs_max": 0.0,
+              "modulation_abs_max": 1.0,
+              "context_edge_nonzero_count": 52,
+              "fact_edge_nonzero_count": 55,
+              "readout_modulation_nonzero_count": 43,
+              "fact_root_modulation_nonzero_count": 44,
+              "matrix_sha256": "0a00d98a69a95266f4236e41677fc893f41929fddbaf596a395399f22164b7a2"
+            }
+          },
+          {
+            "generation": 8,
+            "phenotype": {
+              "context_grid": [
+                0.1,
+                0.3,
+                0.5,
+                0.7,
+                0.9
+              ],
+              "neutral_count": 6,
+              "static_positive_count": 32,
+              "static_negative_count": 25,
+              "sign_crossing_count": 1,
+              "increasing_sign_crossing_count": 0,
+              "decreasing_sign_crossing_count": 1,
+              "context_cut_span_abs_max": 0.0,
+              "fact_cut_span_abs_max": 0.0,
+              "modulation_abs_max": 1.0,
+              "context_edge_nonzero_count": 53,
+              "fact_edge_nonzero_count": 56,
+              "readout_modulation_nonzero_count": 47,
+              "fact_root_modulation_nonzero_count": 46,
+              "matrix_sha256": "2f088e0a1bef5eeb2fc3efc363fca34a2e0ea9aa5a76104dd8c043f844340af9"
+            }
+          }
+        ],
+        "final": {
+          "context_grid": [
+            0.1,
+            0.3,
+            0.5,
+            0.7,
+            0.9
+          ],
+          "neutral_count": 6,
+          "static_positive_count": 32,
+          "static_negative_count": 25,
+          "sign_crossing_count": 1,
+          "increasing_sign_crossing_count": 0,
+          "decreasing_sign_crossing_count": 1,
+          "context_cut_span_abs_max": 0.0,
+          "fact_cut_span_abs_max": 0.0,
+          "modulation_abs_max": 1.0,
+          "context_edge_nonzero_count": 53,
+          "fact_edge_nonzero_count": 56,
+          "readout_modulation_nonzero_count": 47,
+          "fact_root_modulation_nonzero_count": 46,
+          "matrix_sha256": "2f088e0a1bef5eeb2fc3efc363fca34a2e0ea9aa5a76104dd8c043f844340af9"
+        },
+        "topology_accounting": {
+          "inherited_births": 512,
+          "mutated_births": 322,
+          "node_expression_mutations": 0,
+          "node_operator_mutations": 0,
+          "node_phase_mutations": 0,
+          "node_input_mutations": 0,
+          "node_output_mutations": 0,
+          "node_modulation_mutations": 237,
+          "node_retention_mutations": 0,
+          "edge_expression_mutations": 0,
+          "edge_routing_mutations": 0,
+          "edge_parameter_mutations": 242,
+          "neutralized_nodes": 0,
+          "neutralized_edges": 0,
+          "neutralized_excess_nodes": 0,
+          "neutralized_excess_edges": 0,
+          "birth_mutation_cost_units": 0,
+          "maintenance_batches": 0,
+          "maintenance_rows": 0,
+          "expressed_node_ticks": 0,
+          "expressed_edge_ticks": 0,
+          "maintenance_cost_units": 0,
+          "physical_energy": 0.0
+        },
+        "clone_exact": true,
+        "checkpoint_exact": true,
+        "final_structure_sha256": "05deafaaf563c24f5a90ef045f3ba438ea249b8c340d6a2b33fbd664ee2d63a4"
+      },
+      "repeatability_exact": true
+    },
+    {
+      "seed": 1839569640,
+      "zero-mutation-control": {
+        "schema": "se-subject-vm-context-value-candidate-space-sg31-seed-v1",
+        "seed": 1839569640,
+        "mutation_enabled": false,
+        "fixed_replacement_no_fitness_selection": true,
+        "founder_value_ownership_zero": true,
+        "carrier_scaffold_fixed": true,
+        "body_context_threshold_or_basis_helper_used": false,
+        "correct_sign_used": false,
+        "correct_action_used": false,
+        "observer_output_enters_subject_path": false,
+        "founder": {
+          "context_grid": [
+            0.1,
+            0.3,
+            0.5,
+            0.7,
+            0.9
+          ],
+          "neutral_count": 64,
+          "static_positive_count": 0,
+          "static_negative_count": 0,
+          "sign_crossing_count": 0,
+          "increasing_sign_crossing_count": 0,
+          "decreasing_sign_crossing_count": 0,
+          "context_cut_span_abs_max": 0.0,
+          "fact_cut_span_abs_max": 0.0,
+          "modulation_abs_max": 0.0,
+          "context_edge_nonzero_count": 0,
+          "fact_edge_nonzero_count": 0,
+          "readout_modulation_nonzero_count": 0,
+          "fact_root_modulation_nonzero_count": 0,
+          "matrix_sha256": "bfe492baf731a0dbf6e1e050f5bc3fe8c1b049383194dcdf82f023bfa409f462"
+        },
+        "generations": [
+          {
+            "generation": 1,
+            "phenotype": {
+              "context_grid": [
+                0.1,
+                0.3,
+                0.5,
+                0.7,
+                0.9
+              ],
+              "neutral_count": 64,
+              "static_positive_count": 0,
+              "static_negative_count": 0,
+              "sign_crossing_count": 0,
+              "increasing_sign_crossing_count": 0,
+              "decreasing_sign_crossing_count": 0,
+              "context_cut_span_abs_max": 0.0,
+              "fact_cut_span_abs_max": 0.0,
+              "modulation_abs_max": 0.0,
+              "context_edge_nonzero_count": 0,
+              "fact_edge_nonzero_count": 0,
+              "readout_modulation_nonzero_count": 0,
+              "fact_root_modulation_nonzero_count": 0,
+              "matrix_sha256": "bfe492baf731a0dbf6e1e050f5bc3fe8c1b049383194dcdf82f023bfa409f462"
+            }
+          },
+          {
+            "generation": 2,
+            "phenotype": {
+              "context_grid": [
+                0.1,
+                0.3,
+                0.5,
+                0.7,
+                0.9
+              ],
+              "neutral_count": 64,
+              "static_positive_count": 0,
+              "static_negative_count": 0,
+              "sign_crossing_count": 0,
+              "increasing_sign_crossing_count": 0,
+              "decreasing_sign_crossing_count": 0,
+              "context_cut_span_abs_max": 0.0,
+              "fact_cut_span_abs_max": 0.0,
+              "modulation_abs_max": 0.0,
+              "context_edge_nonzero_count": 0,
+              "fact_edge_nonzero_count": 0,
+              "readout_modulation_nonzero_count": 0,
+              "fact_root_modulation_nonzero_count": 0,
+              "matrix_sha256": "bfe492baf731a0dbf6e1e050f5bc3fe8c1b049383194dcdf82f023bfa409f462"
+            }
+          },
+          {
+            "generation": 3,
+            "phenotype": {
+              "context_grid": [
+                0.1,
+                0.3,
+                0.5,
+                0.7,
+                0.9
+              ],
+              "neutral_count": 64,
+              "static_positive_count": 0,
+              "static_negative_count": 0,
+              "sign_crossing_count": 0,
+              "increasing_sign_crossing_count": 0,
+              "decreasing_sign_crossing_count": 0,
+              "context_cut_span_abs_max": 0.0,
+              "fact_cut_span_abs_max": 0.0,
+              "modulation_abs_max": 0.0,
+              "context_edge_nonzero_count": 0,
+              "fact_edge_nonzero_count": 0,
+              "readout_modulation_nonzero_count": 0,
+              "fact_root_modulation_nonzero_count": 0,
+              "matrix_sha256": "bfe492baf731a0dbf6e1e050f5bc3fe8c1b049383194dcdf82f023bfa409f462"
+            }
+          },
+          {
+            "generation": 4,
+            "phenotype": {
+              "context_grid": [
+                0.1,
+                0.3,
+                0.5,
+                0.7,
+                0.9
+              ],
+              "neutral_count": 64,
+              "static_positive_count": 0,
+              "static_negative_count": 0,
+              "sign_crossing_count": 0,
+              "increasing_sign_crossing_count": 0,
+              "decreasing_sign_crossing_count": 0,
+              "context_cut_span_abs_max": 0.0,
+              "fact_cut_span_abs_max": 0.0,
+              "modulation_abs_max": 0.0,
+              "context_edge_nonzero_count": 0,
+              "fact_edge_nonzero_count": 0,
+              "readout_modulation_nonzero_count": 0,
+              "fact_root_modulation_nonzero_count": 0,
+              "matrix_sha256": "bfe492baf731a0dbf6e1e050f5bc3fe8c1b049383194dcdf82f023bfa409f462"
+            }
+          },
+          {
+            "generation": 5,
+            "phenotype": {
+              "context_grid": [
+                0.1,
+                0.3,
+                0.5,
+                0.7,
+                0.9
+              ],
+              "neutral_count": 64,
+              "static_positive_count": 0,
+              "static_negative_count": 0,
+              "sign_crossing_count": 0,
+              "increasing_sign_crossing_count": 0,
+              "decreasing_sign_crossing_count": 0,
+              "context_cut_span_abs_max": 0.0,
+              "fact_cut_span_abs_max": 0.0,
+              "modulation_abs_max": 0.0,
+              "context_edge_nonzero_count": 0,
+              "fact_edge_nonzero_count": 0,
+              "readout_modulation_nonzero_count": 0,
+              "fact_root_modulation_nonzero_count": 0,
+              "matrix_sha256": "bfe492baf731a0dbf6e1e050f5bc3fe8c1b049383194dcdf82f023bfa409f462"
+            }
+          },
+          {
+            "generation": 6,
+            "phenotype": {
+              "context_grid": [
+                0.1,
+                0.3,
+                0.5,
+                0.7,
+                0.9
+              ],
+              "neutral_count": 64,
+              "static_positive_count": 0,
+              "static_negative_count": 0,
+              "sign_crossing_count": 0,
+              "increasing_sign_crossing_count": 0,
+              "decreasing_sign_crossing_count": 0,
+              "context_cut_span_abs_max": 0.0,
+              "fact_cut_span_abs_max": 0.0,
+              "modulation_abs_max": 0.0,
+              "context_edge_nonzero_count": 0,
+              "fact_edge_nonzero_count": 0,
+              "readout_modulation_nonzero_count": 0,
+              "fact_root_modulation_nonzero_count": 0,
+              "matrix_sha256": "bfe492baf731a0dbf6e1e050f5bc3fe8c1b049383194dcdf82f023bfa409f462"
+            }
+          },
+          {
+            "generation": 7,
+            "phenotype": {
+              "context_grid": [
+                0.1,
+                0.3,
+                0.5,
+                0.7,
+                0.9
+              ],
+              "neutral_count": 64,
+              "static_positive_count": 0,
+              "static_negative_count": 0,
+              "sign_crossing_count": 0,
+              "increasing_sign_crossing_count": 0,
+              "decreasing_sign_crossing_count": 0,
+              "context_cut_span_abs_max": 0.0,
+              "fact_cut_span_abs_max": 0.0,
+              "modulation_abs_max": 0.0,
+              "context_edge_nonzero_count": 0,
+              "fact_edge_nonzero_count": 0,
+              "readout_modulation_nonzero_count": 0,
+              "fact_root_modulation_nonzero_count": 0,
+              "matrix_sha256": "bfe492baf731a0dbf6e1e050f5bc3fe8c1b049383194dcdf82f023bfa409f462"
+            }
+          },
+          {
+            "generation": 8,
+            "phenotype": {
+              "context_grid": [
+                0.1,
+                0.3,
+                0.5,
+                0.7,
+                0.9
+              ],
+              "neutral_count": 64,
+              "static_positive_count": 0,
+              "static_negative_count": 0,
+              "sign_crossing_count": 0,
+              "increasing_sign_crossing_count": 0,
+              "decreasing_sign_crossing_count": 0,
+              "context_cut_span_abs_max": 0.0,
+              "fact_cut_span_abs_max": 0.0,
+              "modulation_abs_max": 0.0,
+              "context_edge_nonzero_count": 0,
+              "fact_edge_nonzero_count": 0,
+              "readout_modulation_nonzero_count": 0,
+              "fact_root_modulation_nonzero_count": 0,
+              "matrix_sha256": "bfe492baf731a0dbf6e1e050f5bc3fe8c1b049383194dcdf82f023bfa409f462"
+            }
+          }
+        ],
+        "final": {
+          "context_grid": [
+            0.1,
+            0.3,
+            0.5,
+            0.7,
+            0.9
+          ],
+          "neutral_count": 64,
+          "static_positive_count": 0,
+          "static_negative_count": 0,
+          "sign_crossing_count": 0,
+          "increasing_sign_crossing_count": 0,
+          "decreasing_sign_crossing_count": 0,
+          "context_cut_span_abs_max": 0.0,
+          "fact_cut_span_abs_max": 0.0,
+          "modulation_abs_max": 0.0,
+          "context_edge_nonzero_count": 0,
+          "fact_edge_nonzero_count": 0,
+          "readout_modulation_nonzero_count": 0,
+          "fact_root_modulation_nonzero_count": 0,
+          "matrix_sha256": "bfe492baf731a0dbf6e1e050f5bc3fe8c1b049383194dcdf82f023bfa409f462"
+        },
+        "topology_accounting": {
+          "inherited_births": 512,
+          "mutated_births": 0,
+          "node_expression_mutations": 0,
+          "node_operator_mutations": 0,
+          "node_phase_mutations": 0,
+          "node_input_mutations": 0,
+          "node_output_mutations": 0,
+          "node_modulation_mutations": 0,
+          "node_retention_mutations": 0,
+          "edge_expression_mutations": 0,
+          "edge_routing_mutations": 0,
+          "edge_parameter_mutations": 0,
+          "neutralized_nodes": 0,
+          "neutralized_edges": 0,
+          "neutralized_excess_nodes": 0,
+          "neutralized_excess_edges": 0,
+          "birth_mutation_cost_units": 0,
+          "maintenance_batches": 0,
+          "maintenance_rows": 0,
+          "expressed_node_ticks": 0,
+          "expressed_edge_ticks": 0,
+          "maintenance_cost_units": 0,
+          "physical_energy": 0.0
+        },
+        "clone_exact": true,
+        "checkpoint_exact": true,
+        "final_structure_sha256": "3125b33c27f7a322a1ebf192467d0e214bed8c3fc8910bca56956a35b4e4d98c"
+      },
+      "ordinary-standing-variation": {
+        "schema": "se-subject-vm-context-value-candidate-space-sg31-seed-v1",
+        "seed": 1839569640,
+        "mutation_enabled": true,
+        "fixed_replacement_no_fitness_selection": true,
+        "founder_value_ownership_zero": true,
+        "carrier_scaffold_fixed": true,
+        "body_context_threshold_or_basis_helper_used": false,
+        "correct_sign_used": false,
+        "correct_action_used": false,
+        "observer_output_enters_subject_path": false,
+        "founder": {
+          "context_grid": [
+            0.1,
+            0.3,
+            0.5,
+            0.7,
+            0.9
+          ],
+          "neutral_count": 64,
+          "static_positive_count": 0,
+          "static_negative_count": 0,
+          "sign_crossing_count": 0,
+          "increasing_sign_crossing_count": 0,
+          "decreasing_sign_crossing_count": 0,
+          "context_cut_span_abs_max": 0.0,
+          "fact_cut_span_abs_max": 0.0,
+          "modulation_abs_max": 0.0,
+          "context_edge_nonzero_count": 0,
+          "fact_edge_nonzero_count": 0,
+          "readout_modulation_nonzero_count": 0,
+          "fact_root_modulation_nonzero_count": 0,
+          "matrix_sha256": "bfe492baf731a0dbf6e1e050f5bc3fe8c1b049383194dcdf82f023bfa409f462"
+        },
+        "generations": [
+          {
+            "generation": 1,
+            "phenotype": {
+              "context_grid": [
+                0.1,
+                0.3,
+                0.5,
+                0.7,
+                0.9
+              ],
+              "neutral_count": 51,
+              "static_positive_count": 5,
+              "static_negative_count": 8,
+              "sign_crossing_count": 0,
+              "increasing_sign_crossing_count": 0,
+              "decreasing_sign_crossing_count": 0,
+              "context_cut_span_abs_max": 0.0,
+              "fact_cut_span_abs_max": 0.0,
+              "modulation_abs_max": 1.0,
+              "context_edge_nonzero_count": 12,
+              "fact_edge_nonzero_count": 11,
+              "readout_modulation_nonzero_count": 9,
+              "fact_root_modulation_nonzero_count": 12,
+              "matrix_sha256": "7c50e59f47c0740b70f797f1d37db86fd5545a15914bfeda70dc183b1202801e"
+            }
+          },
+          {
+            "generation": 2,
+            "phenotype": {
+              "context_grid": [
+                0.1,
+                0.3,
+                0.5,
+                0.7,
+                0.9
+              ],
+              "neutral_count": 32,
+              "static_positive_count": 13,
+              "static_negative_count": 19,
+              "sign_crossing_count": 0,
+              "increasing_sign_crossing_count": 0,
+              "decreasing_sign_crossing_count": 0,
+              "context_cut_span_abs_max": 0.0,
+              "fact_cut_span_abs_max": 0.0,
+              "modulation_abs_max": 1.0,
+              "context_edge_nonzero_count": 21,
+              "fact_edge_nonzero_count": 27,
+              "readout_modulation_nonzero_count": 22,
+              "fact_root_modulation_nonzero_count": 23,
+              "matrix_sha256": "ad38dfbe68e7392412b068ea2f8d99c67ee8209c63e1a94b0eb51f302d12647d"
+            }
+          },
+          {
+            "generation": 3,
+            "phenotype": {
+              "context_grid": [
+                0.1,
+                0.3,
+                0.5,
+                0.7,
+                0.9
+              ],
+              "neutral_count": 20,
+              "static_positive_count": 19,
+              "static_negative_count": 24,
+              "sign_crossing_count": 1,
+              "increasing_sign_crossing_count": 0,
+              "decreasing_sign_crossing_count": 1,
+              "context_cut_span_abs_max": 0.0,
+              "fact_cut_span_abs_max": 0.0,
+              "modulation_abs_max": 1.0,
+              "context_edge_nonzero_count": 35,
+              "fact_edge_nonzero_count": 36,
+              "readout_modulation_nonzero_count": 29,
+              "fact_root_modulation_nonzero_count": 31,
+              "matrix_sha256": "f3d1bd0e07887a28d5a71bb35582f3d6087111dd40afe0242d9fff7461fa3078"
+            }
+          },
+          {
+            "generation": 4,
+            "phenotype": {
+              "context_grid": [
+                0.1,
+                0.3,
+                0.5,
+                0.7,
+                0.9
+              ],
+              "neutral_count": 14,
+              "static_positive_count": 19,
+              "static_negative_count": 28,
+              "sign_crossing_count": 3,
+              "increasing_sign_crossing_count": 1,
+              "decreasing_sign_crossing_count": 2,
+              "context_cut_span_abs_max": 0.0,
+              "fact_cut_span_abs_max": 0.0,
+              "modulation_abs_max": 1.0,
+              "context_edge_nonzero_count": 43,
+              "fact_edge_nonzero_count": 43,
+              "readout_modulation_nonzero_count": 35,
+              "fact_root_modulation_nonzero_count": 36,
+              "matrix_sha256": "29b95cae8be30c8bd829627c187d30f6c098d38195c1da578c1867b203239e4b"
+            }
+          },
+          {
+            "generation": 5,
+            "phenotype": {
+              "context_grid": [
+                0.1,
+                0.3,
+                0.5,
+                0.7,
+                0.9
+              ],
+              "neutral_count": 10,
+              "static_positive_count": 20,
+              "static_negative_count": 31,
+              "sign_crossing_count": 3,
+              "increasing_sign_crossing_count": 1,
+              "decreasing_sign_crossing_count": 2,
+              "context_cut_span_abs_max": 0.0,
+              "fact_cut_span_abs_max": 0.0,
+              "modulation_abs_max": 1.0,
+              "context_edge_nonzero_count": 49,
+              "fact_edge_nonzero_count": 51,
+              "readout_modulation_nonzero_count": 39,
+              "fact_root_modulation_nonzero_count": 40,
+              "matrix_sha256": "a882e9e1f0aceb6e03acfe99f8779c7e8bd5e682d509577230a1fba00df7af6c"
+            }
+          },
+          {
+            "generation": 6,
+            "phenotype": {
+              "context_grid": [
+                0.1,
+                0.3,
+                0.5,
+                0.7,
+                0.9
+              ],
+              "neutral_count": 7,
+              "static_positive_count": 23,
+              "static_negative_count": 32,
+              "sign_crossing_count": 2,
+              "increasing_sign_crossing_count": 0,
+              "decreasing_sign_crossing_count": 2,
+              "context_cut_span_abs_max": 0.0,
+              "fact_cut_span_abs_max": 0.0,
+              "modulation_abs_max": 1.029293417930603,
+              "context_edge_nonzero_count": 54,
+              "fact_edge_nonzero_count": 53,
+              "readout_modulation_nonzero_count": 47,
+              "fact_root_modulation_nonzero_count": 44,
+              "matrix_sha256": "9ce497e9f7bb652141c2340cd538a254b58bb2a22a983506e2a8060dc93e92cf"
+            }
+          },
+          {
+            "generation": 7,
+            "phenotype": {
+              "context_grid": [
+                0.1,
+                0.3,
+                0.5,
+                0.7,
+                0.9
+              ],
+              "neutral_count": 6,
+              "static_positive_count": 21,
+              "static_negative_count": 34,
+              "sign_crossing_count": 3,
+              "increasing_sign_crossing_count": 0,
+              "decreasing_sign_crossing_count": 3,
+              "context_cut_span_abs_max": 0.0,
+              "fact_cut_span_abs_max": 0.0,
+              "modulation_abs_max": 1.029293417930603,
+              "context_edge_nonzero_count": 55,
+              "fact_edge_nonzero_count": 57,
+              "readout_modulation_nonzero_count": 53,
+              "fact_root_modulation_nonzero_count": 47,
+              "matrix_sha256": "41a3c55961441d0d527b8c658580756da3be7aed55e59c33e71d9a7f7c484f6c"
+            }
+          },
+          {
+            "generation": 8,
+            "phenotype": {
+              "context_grid": [
+                0.1,
+                0.3,
+                0.5,
+                0.7,
+                0.9
+              ],
+              "neutral_count": 4,
+              "static_positive_count": 25,
+              "static_negative_count": 32,
+              "sign_crossing_count": 3,
+              "increasing_sign_crossing_count": 0,
+              "decreasing_sign_crossing_count": 3,
+              "context_cut_span_abs_max": 0.0,
+              "fact_cut_span_abs_max": 0.0,
+              "modulation_abs_max": 1.0,
+              "context_edge_nonzero_count": 58,
+              "fact_edge_nonzero_count": 58,
+              "readout_modulation_nonzero_count": 56,
+              "fact_root_modulation_nonzero_count": 48,
+              "matrix_sha256": "42ed5eebd06ca81eb213bbb6a9e9d61fb8b32d5be069184dfe377a77fbae2e0d"
+            }
+          }
+        ],
+        "final": {
+          "context_grid": [
+            0.1,
+            0.3,
+            0.5,
+            0.7,
+            0.9
+          ],
+          "neutral_count": 4,
+          "static_positive_count": 25,
+          "static_negative_count": 32,
+          "sign_crossing_count": 3,
+          "increasing_sign_crossing_count": 0,
+          "decreasing_sign_crossing_count": 3,
+          "context_cut_span_abs_max": 0.0,
+          "fact_cut_span_abs_max": 0.0,
+          "modulation_abs_max": 1.0,
+          "context_edge_nonzero_count": 58,
+          "fact_edge_nonzero_count": 58,
+          "readout_modulation_nonzero_count": 56,
+          "fact_root_modulation_nonzero_count": 48,
+          "matrix_sha256": "42ed5eebd06ca81eb213bbb6a9e9d61fb8b32d5be069184dfe377a77fbae2e0d"
+        },
+        "topology_accounting": {
+          "inherited_births": 512,
+          "mutated_births": 342,
+          "node_expression_mutations": 0,
+          "node_operator_mutations": 0,
+          "node_phase_mutations": 0,
+          "node_input_mutations": 0,
+          "node_output_mutations": 0,
+          "node_modulation_mutations": 250,
+          "node_retention_mutations": 0,
+          "edge_expression_mutations": 0,
+          "edge_routing_mutations": 0,
+          "edge_parameter_mutations": 255,
+          "neutralized_nodes": 0,
+          "neutralized_edges": 0,
+          "neutralized_excess_nodes": 0,
+          "neutralized_excess_edges": 0,
+          "birth_mutation_cost_units": 0,
+          "maintenance_batches": 0,
+          "maintenance_rows": 0,
+          "expressed_node_ticks": 0,
+          "expressed_edge_ticks": 0,
+          "maintenance_cost_units": 0,
+          "physical_energy": 0.0
+        },
+        "clone_exact": true,
+        "checkpoint_exact": true,
+        "final_structure_sha256": "f2452f93ce7861b97b43564d95400eb52c05ea9f8bca6f00f555c1153a5389d0"
+      },
+      "repeatability_exact": true
+    },
+    {
+      "seed": 170156517,
+      "zero-mutation-control": {
+        "schema": "se-subject-vm-context-value-candidate-space-sg31-seed-v1",
+        "seed": 170156517,
+        "mutation_enabled": false,
+        "fixed_replacement_no_fitness_selection": true,
+        "founder_value_ownership_zero": true,
+        "carrier_scaffold_fixed": true,
+        "body_context_threshold_or_basis_helper_used": false,
+        "correct_sign_used": false,
+        "correct_action_used": false,
+        "observer_output_enters_subject_path": false,
+        "founder": {
+          "context_grid": [
+            0.1,
+            0.3,
+            0.5,
+            0.7,
+            0.9
+          ],
+          "neutral_count": 64,
+          "static_positive_count": 0,
+          "static_negative_count": 0,
+          "sign_crossing_count": 0,
+          "increasing_sign_crossing_count": 0,
+          "decreasing_sign_crossing_count": 0,
+          "context_cut_span_abs_max": 0.0,
+          "fact_cut_span_abs_max": 0.0,
+          "modulation_abs_max": 0.0,
+          "context_edge_nonzero_count": 0,
+          "fact_edge_nonzero_count": 0,
+          "readout_modulation_nonzero_count": 0,
+          "fact_root_modulation_nonzero_count": 0,
+          "matrix_sha256": "bfe492baf731a0dbf6e1e050f5bc3fe8c1b049383194dcdf82f023bfa409f462"
+        },
+        "generations": [
+          {
+            "generation": 1,
+            "phenotype": {
+              "context_grid": [
+                0.1,
+                0.3,
+                0.5,
+                0.7,
+                0.9
+              ],
+              "neutral_count": 64,
+              "static_positive_count": 0,
+              "static_negative_count": 0,
+              "sign_crossing_count": 0,
+              "increasing_sign_crossing_count": 0,
+              "decreasing_sign_crossing_count": 0,
+              "context_cut_span_abs_max": 0.0,
+              "fact_cut_span_abs_max": 0.0,
+              "modulation_abs_max": 0.0,
+              "context_edge_nonzero_count": 0,
+              "fact_edge_nonzero_count": 0,
+              "readout_modulation_nonzero_count": 0,
+              "fact_root_modulation_nonzero_count": 0,
+              "matrix_sha256": "bfe492baf731a0dbf6e1e050f5bc3fe8c1b049383194dcdf82f023bfa409f462"
+            }
+          },
+          {
+            "generation": 2,
+            "phenotype": {
+              "context_grid": [
+                0.1,
+                0.3,
+                0.5,
+                0.7,
+                0.9
+              ],
+              "neutral_count": 64,
+              "static_positive_count": 0,
+              "static_negative_count": 0,
+              "sign_crossing_count": 0,
+              "increasing_sign_crossing_count": 0,
+              "decreasing_sign_crossing_count": 0,
+              "context_cut_span_abs_max": 0.0,
+              "fact_cut_span_abs_max": 0.0,
+              "modulation_abs_max": 0.0,
+              "context_edge_nonzero_count": 0,
+              "fact_edge_nonzero_count": 0,
+              "readout_modulation_nonzero_count": 0,
+              "fact_root_modulation_nonzero_count": 0,
+              "matrix_sha256": "bfe492baf731a0dbf6e1e050f5bc3fe8c1b049383194dcdf82f023bfa409f462"
+            }
+          },
+          {
+            "generation": 3,
+            "phenotype": {
+              "context_grid": [
+                0.1,
+                0.3,
+                0.5,
+                0.7,
+                0.9
+              ],
+              "neutral_count": 64,
+              "static_positive_count": 0,
+              "static_negative_count": 0,
+              "sign_crossing_count": 0,
+              "increasing_sign_crossing_count": 0,
+              "decreasing_sign_crossing_count": 0,
+              "context_cut_span_abs_max": 0.0,
+              "fact_cut_span_abs_max": 0.0,
+              "modulation_abs_max": 0.0,
+              "context_edge_nonzero_count": 0,
+              "fact_edge_nonzero_count": 0,
+              "readout_modulation_nonzero_count": 0,
+              "fact_root_modulation_nonzero_count": 0,
+              "matrix_sha256": "bfe492baf731a0dbf6e1e050f5bc3fe8c1b049383194dcdf82f023bfa409f462"
+            }
+          },
+          {
+            "generation": 4,
+            "phenotype": {
+              "context_grid": [
+                0.1,
+                0.3,
+                0.5,
+                0.7,
+                0.9
+              ],
+              "neutral_count": 64,
+              "static_positive_count": 0,
+              "static_negative_count": 0,
+              "sign_crossing_count": 0,
+              "increasing_sign_crossing_count": 0,
+              "decreasing_sign_crossing_count": 0,
+              "context_cut_span_abs_max": 0.0,
+              "fact_cut_span_abs_max": 0.0,
+              "modulation_abs_max": 0.0,
+              "context_edge_nonzero_count": 0,
+              "fact_edge_nonzero_count": 0,
+              "readout_modulation_nonzero_count": 0,
+              "fact_root_modulation_nonzero_count": 0,
+              "matrix_sha256": "bfe492baf731a0dbf6e1e050f5bc3fe8c1b049383194dcdf82f023bfa409f462"
+            }
+          },
+          {
+            "generation": 5,
+            "phenotype": {
+              "context_grid": [
+                0.1,
+                0.3,
+                0.5,
+                0.7,
+                0.9
+              ],
+              "neutral_count": 64,
+              "static_positive_count": 0,
+              "static_negative_count": 0,
+              "sign_crossing_count": 0,
+              "increasing_sign_crossing_count": 0,
+              "decreasing_sign_crossing_count": 0,
+              "context_cut_span_abs_max": 0.0,
+              "fact_cut_span_abs_max": 0.0,
+              "modulation_abs_max": 0.0,
+              "context_edge_nonzero_count": 0,
+              "fact_edge_nonzero_count": 0,
+              "readout_modulation_nonzero_count": 0,
+              "fact_root_modulation_nonzero_count": 0,
+              "matrix_sha256": "bfe492baf731a0dbf6e1e050f5bc3fe8c1b049383194dcdf82f023bfa409f462"
+            }
+          },
+          {
+            "generation": 6,
+            "phenotype": {
+              "context_grid": [
+                0.1,
+                0.3,
+                0.5,
+                0.7,
+                0.9
+              ],
+              "neutral_count": 64,
+              "static_positive_count": 0,
+              "static_negative_count": 0,
+              "sign_crossing_count": 0,
+              "increasing_sign_crossing_count": 0,
+              "decreasing_sign_crossing_count": 0,
+              "context_cut_span_abs_max": 0.0,
+              "fact_cut_span_abs_max": 0.0,
+              "modulation_abs_max": 0.0,
+              "context_edge_nonzero_count": 0,
+              "fact_edge_nonzero_count": 0,
+              "readout_modulation_nonzero_count": 0,
+              "fact_root_modulation_nonzero_count": 0,
+              "matrix_sha256": "bfe492baf731a0dbf6e1e050f5bc3fe8c1b049383194dcdf82f023bfa409f462"
+            }
+          },
+          {
+            "generation": 7,
+            "phenotype": {
+              "context_grid": [
+                0.1,
+                0.3,
+                0.5,
+                0.7,
+                0.9
+              ],
+              "neutral_count": 64,
+              "static_positive_count": 0,
+              "static_negative_count": 0,
+              "sign_crossing_count": 0,
+              "increasing_sign_crossing_count": 0,
+              "decreasing_sign_crossing_count": 0,
+              "context_cut_span_abs_max": 0.0,
+              "fact_cut_span_abs_max": 0.0,
+              "modulation_abs_max": 0.0,
+              "context_edge_nonzero_count": 0,
+              "fact_edge_nonzero_count": 0,
+              "readout_modulation_nonzero_count": 0,
+              "fact_root_modulation_nonzero_count": 0,
+              "matrix_sha256": "bfe492baf731a0dbf6e1e050f5bc3fe8c1b049383194dcdf82f023bfa409f462"
+            }
+          },
+          {
+            "generation": 8,
+            "phenotype": {
+              "context_grid": [
+                0.1,
+                0.3,
+                0.5,
+                0.7,
+                0.9
+              ],
+              "neutral_count": 64,
+              "static_positive_count": 0,
+              "static_negative_count": 0,
+              "sign_crossing_count": 0,
+              "increasing_sign_crossing_count": 0,
+              "decreasing_sign_crossing_count": 0,
+              "context_cut_span_abs_max": 0.0,
+              "fact_cut_span_abs_max": 0.0,
+              "modulation_abs_max": 0.0,
+              "context_edge_nonzero_count": 0,
+              "fact_edge_nonzero_count": 0,
+              "readout_modulation_nonzero_count": 0,
+              "fact_root_modulation_nonzero_count": 0,
+              "matrix_sha256": "bfe492baf731a0dbf6e1e050f5bc3fe8c1b049383194dcdf82f023bfa409f462"
+            }
+          }
+        ],
+        "final": {
+          "context_grid": [
+            0.1,
+            0.3,
+            0.5,
+            0.7,
+            0.9
+          ],
+          "neutral_count": 64,
+          "static_positive_count": 0,
+          "static_negative_count": 0,
+          "sign_crossing_count": 0,
+          "increasing_sign_crossing_count": 0,
+          "decreasing_sign_crossing_count": 0,
+          "context_cut_span_abs_max": 0.0,
+          "fact_cut_span_abs_max": 0.0,
+          "modulation_abs_max": 0.0,
+          "context_edge_nonzero_count": 0,
+          "fact_edge_nonzero_count": 0,
+          "readout_modulation_nonzero_count": 0,
+          "fact_root_modulation_nonzero_count": 0,
+          "matrix_sha256": "bfe492baf731a0dbf6e1e050f5bc3fe8c1b049383194dcdf82f023bfa409f462"
+        },
+        "topology_accounting": {
+          "inherited_births": 512,
+          "mutated_births": 0,
+          "node_expression_mutations": 0,
+          "node_operator_mutations": 0,
+          "node_phase_mutations": 0,
+          "node_input_mutations": 0,
+          "node_output_mutations": 0,
+          "node_modulation_mutations": 0,
+          "node_retention_mutations": 0,
+          "edge_expression_mutations": 0,
+          "edge_routing_mutations": 0,
+          "edge_parameter_mutations": 0,
+          "neutralized_nodes": 0,
+          "neutralized_edges": 0,
+          "neutralized_excess_nodes": 0,
+          "neutralized_excess_edges": 0,
+          "birth_mutation_cost_units": 0,
+          "maintenance_batches": 0,
+          "maintenance_rows": 0,
+          "expressed_node_ticks": 0,
+          "expressed_edge_ticks": 0,
+          "maintenance_cost_units": 0,
+          "physical_energy": 0.0
+        },
+        "clone_exact": true,
+        "checkpoint_exact": true,
+        "final_structure_sha256": "3125b33c27f7a322a1ebf192467d0e214bed8c3fc8910bca56956a35b4e4d98c"
+      },
+      "ordinary-standing-variation": {
+        "schema": "se-subject-vm-context-value-candidate-space-sg31-seed-v1",
+        "seed": 170156517,
+        "mutation_enabled": true,
+        "fixed_replacement_no_fitness_selection": true,
+        "founder_value_ownership_zero": true,
+        "carrier_scaffold_fixed": true,
+        "body_context_threshold_or_basis_helper_used": false,
+        "correct_sign_used": false,
+        "correct_action_used": false,
+        "observer_output_enters_subject_path": false,
+        "founder": {
+          "context_grid": [
+            0.1,
+            0.3,
+            0.5,
+            0.7,
+            0.9
+          ],
+          "neutral_count": 64,
+          "static_positive_count": 0,
+          "static_negative_count": 0,
+          "sign_crossing_count": 0,
+          "increasing_sign_crossing_count": 0,
+          "decreasing_sign_crossing_count": 0,
+          "context_cut_span_abs_max": 0.0,
+          "fact_cut_span_abs_max": 0.0,
+          "modulation_abs_max": 0.0,
+          "context_edge_nonzero_count": 0,
+          "fact_edge_nonzero_count": 0,
+          "readout_modulation_nonzero_count": 0,
+          "fact_root_modulation_nonzero_count": 0,
+          "matrix_sha256": "bfe492baf731a0dbf6e1e050f5bc3fe8c1b049383194dcdf82f023bfa409f462"
+        },
+        "generations": [
+          {
+            "generation": 1,
+            "phenotype": {
+              "context_grid": [
+                0.1,
+                0.3,
+                0.5,
+                0.7,
+                0.9
+              ],
+              "neutral_count": 48,
+              "static_positive_count": 7,
+              "static_negative_count": 9,
+              "sign_crossing_count": 0,
+              "increasing_sign_crossing_count": 0,
+              "decreasing_sign_crossing_count": 0,
+              "context_cut_span_abs_max": 0.0,
+              "fact_cut_span_abs_max": 0.0,
+              "modulation_abs_max": 1.0,
+              "context_edge_nonzero_count": 22,
+              "fact_edge_nonzero_count": 7,
+              "readout_modulation_nonzero_count": 11,
+              "fact_root_modulation_nonzero_count": 15,
+              "matrix_sha256": "a6b9ec4a348ef62590d2a2037e996d7700add5e63a65e7bd3ba55585a7f9b075"
+            }
+          },
+          {
+            "generation": 2,
+            "phenotype": {
+              "context_grid": [
+                0.1,
+                0.3,
+                0.5,
+                0.7,
+                0.9
+              ],
+              "neutral_count": 38,
+              "static_positive_count": 11,
+              "static_negative_count": 15,
+              "sign_crossing_count": 0,
+              "increasing_sign_crossing_count": 0,
+              "decreasing_sign_crossing_count": 0,
+              "context_cut_span_abs_max": 0.0,
+              "fact_cut_span_abs_max": 0.0,
+              "modulation_abs_max": 1.0,
+              "context_edge_nonzero_count": 33,
+              "fact_edge_nonzero_count": 15,
+              "readout_modulation_nonzero_count": 13,
+              "fact_root_modulation_nonzero_count": 22,
+              "matrix_sha256": "4860042b537a02a7844db7bf5eb4eae1247c0e5e4acb353a2d4e45856e12be8c"
+            }
+          },
+          {
+            "generation": 3,
+            "phenotype": {
+              "context_grid": [
+                0.1,
+                0.3,
+                0.5,
+                0.7,
+                0.9
+              ],
+              "neutral_count": 25,
+              "static_positive_count": 15,
+              "static_negative_count": 20,
+              "sign_crossing_count": 4,
+              "increasing_sign_crossing_count": 2,
+              "decreasing_sign_crossing_count": 2,
+              "context_cut_span_abs_max": 0.0,
+              "fact_cut_span_abs_max": 0.0,
+              "modulation_abs_max": 1.0,
+              "context_edge_nonzero_count": 40,
+              "fact_edge_nonzero_count": 33,
+              "readout_modulation_nonzero_count": 25,
+              "fact_root_modulation_nonzero_count": 29,
+              "matrix_sha256": "0ffba696c17b613348e3ecd501323acbe3d6434a069fd6c7829c777c009bd85d"
+            }
+          },
+          {
+            "generation": 4,
+            "phenotype": {
+              "context_grid": [
+                0.1,
+                0.3,
+                0.5,
+                0.7,
+                0.9
+              ],
+              "neutral_count": 19,
+              "static_positive_count": 21,
+              "static_negative_count": 23,
+              "sign_crossing_count": 1,
+              "increasing_sign_crossing_count": 1,
+              "decreasing_sign_crossing_count": 0,
+              "context_cut_span_abs_max": 0.0,
+              "fact_cut_span_abs_max": 0.0,
+              "modulation_abs_max": 1.0,
+              "context_edge_nonzero_count": 45,
+              "fact_edge_nonzero_count": 43,
+              "readout_modulation_nonzero_count": 30,
+              "fact_root_modulation_nonzero_count": 35,
+              "matrix_sha256": "eab2d48ddf1167c840bb33208bbdf90f6405ff889e964c156fd3f014205a4d4f"
+            }
+          },
+          {
+            "generation": 5,
+            "phenotype": {
+              "context_grid": [
+                0.1,
+                0.3,
+                0.5,
+                0.7,
+                0.9
+              ],
+              "neutral_count": 14,
+              "static_positive_count": 24,
+              "static_negative_count": 23,
+              "sign_crossing_count": 3,
+              "increasing_sign_crossing_count": 0,
+              "decreasing_sign_crossing_count": 3,
+              "context_cut_span_abs_max": 0.0,
+              "fact_cut_span_abs_max": 0.0,
+              "modulation_abs_max": 1.0,
+              "context_edge_nonzero_count": 49,
+              "fact_edge_nonzero_count": 46,
+              "readout_modulation_nonzero_count": 39,
+              "fact_root_modulation_nonzero_count": 40,
+              "matrix_sha256": "7d70557ea259271164c9bb6533fa753140121102a0d9decf7b140f400c375662"
+            }
+          },
+          {
+            "generation": 6,
+            "phenotype": {
+              "context_grid": [
+                0.1,
+                0.3,
+                0.5,
+                0.7,
+                0.9
+              ],
+              "neutral_count": 12,
+              "static_positive_count": 29,
+              "static_negative_count": 20,
+              "sign_crossing_count": 3,
+              "increasing_sign_crossing_count": 1,
+              "decreasing_sign_crossing_count": 2,
+              "context_cut_span_abs_max": 0.0,
+              "fact_cut_span_abs_max": 0.0,
+              "modulation_abs_max": 1.0,
+              "context_edge_nonzero_count": 52,
+              "fact_edge_nonzero_count": 48,
+              "readout_modulation_nonzero_count": 40,
+              "fact_root_modulation_nonzero_count": 45,
+              "matrix_sha256": "3dfdc726f1a1dff6e461ffe574be27ddaab31783b5f2d7ee03c125371bda2367"
+            }
+          },
+          {
+            "generation": 7,
+            "phenotype": {
+              "context_grid": [
+                0.1,
+                0.3,
+                0.5,
+                0.7,
+                0.9
+              ],
+              "neutral_count": 10,
+              "static_positive_count": 25,
+              "static_negative_count": 21,
+              "sign_crossing_count": 8,
+              "increasing_sign_crossing_count": 3,
+              "decreasing_sign_crossing_count": 5,
+              "context_cut_span_abs_max": 0.0,
+              "fact_cut_span_abs_max": 0.0,
+              "modulation_abs_max": 1.0,
+              "context_edge_nonzero_count": 56,
+              "fact_edge_nonzero_count": 49,
+              "readout_modulation_nonzero_count": 46,
+              "fact_root_modulation_nonzero_count": 45,
+              "matrix_sha256": "5ac20ef6d59bf7f0375b890a6da6326d095eeceb0834a3e32cd70b441de4041d"
+            }
+          },
+          {
+            "generation": 8,
+            "phenotype": {
+              "context_grid": [
+                0.1,
+                0.3,
+                0.5,
+                0.7,
+                0.9
+              ],
+              "neutral_count": 9,
+              "static_positive_count": 27,
+              "static_negative_count": 23,
+              "sign_crossing_count": 5,
+              "increasing_sign_crossing_count": 2,
+              "decreasing_sign_crossing_count": 3,
+              "context_cut_span_abs_max": 0.0,
+              "fact_cut_span_abs_max": 0.0,
+              "modulation_abs_max": 1.0,
+              "context_edge_nonzero_count": 56,
+              "fact_edge_nonzero_count": 52,
+              "readout_modulation_nonzero_count": 49,
+              "fact_root_modulation_nonzero_count": 46,
+              "matrix_sha256": "d23b7ff430ee6ef11fc282572a669321004248949989bb50cf7d761ff6e7435f"
+            }
+          }
+        ],
+        "final": {
+          "context_grid": [
+            0.1,
+            0.3,
+            0.5,
+            0.7,
+            0.9
+          ],
+          "neutral_count": 9,
+          "static_positive_count": 27,
+          "static_negative_count": 23,
+          "sign_crossing_count": 5,
+          "increasing_sign_crossing_count": 2,
+          "decreasing_sign_crossing_count": 3,
+          "context_cut_span_abs_max": 0.0,
+          "fact_cut_span_abs_max": 0.0,
+          "modulation_abs_max": 1.0,
+          "context_edge_nonzero_count": 56,
+          "fact_edge_nonzero_count": 52,
+          "readout_modulation_nonzero_count": 49,
+          "fact_root_modulation_nonzero_count": 46,
+          "matrix_sha256": "d23b7ff430ee6ef11fc282572a669321004248949989bb50cf7d761ff6e7435f"
+        },
+        "topology_accounting": {
+          "inherited_births": 512,
+          "mutated_births": 326,
+          "node_expression_mutations": 0,
+          "node_operator_mutations": 0,
+          "node_phase_mutations": 0,
+          "node_input_mutations": 0,
+          "node_output_mutations": 0,
+          "node_modulation_mutations": 248,
+          "node_retention_mutations": 0,
+          "edge_expression_mutations": 0,
+          "edge_routing_mutations": 0,
+          "edge_parameter_mutations": 241,
+          "neutralized_nodes": 0,
+          "neutralized_edges": 0,
+          "neutralized_excess_nodes": 0,
+          "neutralized_excess_edges": 0,
+          "birth_mutation_cost_units": 0,
+          "maintenance_batches": 0,
+          "maintenance_rows": 0,
+          "expressed_node_ticks": 0,
+          "expressed_edge_ticks": 0,
+          "maintenance_cost_units": 0,
+          "physical_energy": 0.0
+        },
+        "clone_exact": true,
+        "checkpoint_exact": true,
+        "final_structure_sha256": "a75c581d75875470a518fb61b1c4eb71dbd33dec74c7d0b8c061125a42136ceb"
+      },
+      "repeatability_exact": true
+    }
+  ],
+  "assessment": {
+    "status": "QUALIFIED-ORDINARY-CONTEXT-VALUE-CANDIDATE-SPACE-REACHABILITY",
+    "qualified": true,
+    "qualified_sources": 8,
+    "total_sources": 8,
+    "qualification": {
+      "minimum_qualified_sources": 7,
+      "expected_lineages": 64,
+      "minimum_increasing_crossing_exposures": 1,
+      "minimum_decreasing_crossing_exposures": 1,
+      "minimum_total_crossing_exposures": 4,
+      "zero_mutation_control_must_remain_neutral": true,
+      "edge_parameter_mutation_must_be_observed": true,
+      "node_modulation_mutation_must_be_observed": true,
+      "all_other_topology_mutation_families_must_remain_zero": true,
+      "context_and_fact_cut_span_abs_max": 1e-12,
+      "clone_checkpoint_repeatability_must_be_exact": true,
+      "final_generation_orientation_coexistence_required": false
+    },
+    "sources": [
+      {
+        "seed": 506044606,
+        "passed": true,
+        "zero_mutation_control_ok": true,
+        "ordinary_mutation_owner_ok": true,
+        "helper_shortcut_audit_ok": true,
+        "repeatability_exact": true,
+        "clone_exact": true,
+        "checkpoint_exact": true,
+        "context_fact_cut_spans_zero": true,
+        "increasing_crossing_exposures": 6,
+        "decreasing_crossing_exposures": 16,
+        "total_crossing_exposures": 22,
+        "static_positive_exposures": 143,
+        "static_negative_exposures": 151,
+        "final_sign_crossing_count": 4,
+        "final_increasing_sign_crossing_count": 2,
+        "final_decreasing_sign_crossing_count": 2,
+        "edge_parameter_mutations": 256,
+        "node_modulation_mutations": 232
+      },
+      {
+        "seed": 1728302849,
+        "passed": true,
+        "zero_mutation_control_ok": true,
+        "ordinary_mutation_owner_ok": true,
+        "helper_shortcut_audit_ok": true,
+        "repeatability_exact": true,
+        "clone_exact": true,
+        "checkpoint_exact": true,
+        "context_fact_cut_spans_zero": true,
+        "increasing_crossing_exposures": 10,
+        "decreasing_crossing_exposures": 5,
+        "total_crossing_exposures": 15,
+        "static_positive_exposures": 174,
+        "static_negative_exposures": 142,
+        "final_sign_crossing_count": 4,
+        "final_increasing_sign_crossing_count": 2,
+        "final_decreasing_sign_crossing_count": 2,
+        "edge_parameter_mutations": 230,
+        "node_modulation_mutations": 259
+      },
+      {
+        "seed": 1121973685,
+        "passed": true,
+        "zero_mutation_control_ok": true,
+        "ordinary_mutation_owner_ok": true,
+        "helper_shortcut_audit_ok": true,
+        "repeatability_exact": true,
+        "clone_exact": true,
+        "checkpoint_exact": true,
+        "context_fact_cut_spans_zero": true,
+        "increasing_crossing_exposures": 12,
+        "decreasing_crossing_exposures": 3,
+        "total_crossing_exposures": 15,
+        "static_positive_exposures": 212,
+        "static_negative_exposures": 103,
+        "final_sign_crossing_count": 4,
+        "final_increasing_sign_crossing_count": 2,
+        "final_decreasing_sign_crossing_count": 2,
+        "edge_parameter_mutations": 255,
+        "node_modulation_mutations": 237
+      },
+      {
+        "seed": 62992162,
+        "passed": true,
+        "zero_mutation_control_ok": true,
+        "ordinary_mutation_owner_ok": true,
+        "helper_shortcut_audit_ok": true,
+        "repeatability_exact": true,
+        "clone_exact": true,
+        "checkpoint_exact": true,
+        "context_fact_cut_spans_zero": true,
+        "increasing_crossing_exposures": 6,
+        "decreasing_crossing_exposures": 6,
+        "total_crossing_exposures": 12,
+        "static_positive_exposures": 168,
+        "static_negative_exposures": 157,
+        "final_sign_crossing_count": 3,
+        "final_increasing_sign_crossing_count": 3,
+        "final_decreasing_sign_crossing_count": 0,
+        "edge_parameter_mutations": 257,
+        "node_modulation_mutations": 263
+      },
+      {
+        "seed": 1360177989,
+        "passed": true,
+        "zero_mutation_control_ok": true,
+        "ordinary_mutation_owner_ok": true,
+        "helper_shortcut_audit_ok": true,
+        "repeatability_exact": true,
+        "clone_exact": true,
+        "checkpoint_exact": true,
+        "context_fact_cut_spans_zero": true,
+        "increasing_crossing_exposures": 7,
+        "decreasing_crossing_exposures": 29,
+        "total_crossing_exposures": 36,
+        "static_positive_exposures": 166,
+        "static_negative_exposures": 167,
+        "final_sign_crossing_count": 4,
+        "final_increasing_sign_crossing_count": 1,
+        "final_decreasing_sign_crossing_count": 3,
+        "edge_parameter_mutations": 235,
+        "node_modulation_mutations": 254
+      },
+      {
+        "seed": 1994223123,
+        "passed": true,
+        "zero_mutation_control_ok": true,
+        "ordinary_mutation_owner_ok": true,
+        "helper_shortcut_audit_ok": true,
+        "repeatability_exact": true,
+        "clone_exact": true,
+        "checkpoint_exact": true,
+        "context_fact_cut_spans_zero": true,
+        "increasing_crossing_exposures": 4,
+        "decreasing_crossing_exposures": 10,
+        "total_crossing_exposures": 14,
+        "static_positive_exposures": 182,
+        "static_negative_exposures": 137,
+        "final_sign_crossing_count": 1,
+        "final_increasing_sign_crossing_count": 0,
+        "final_decreasing_sign_crossing_count": 1,
+        "edge_parameter_mutations": 242,
+        "node_modulation_mutations": 237
+      },
+      {
+        "seed": 1839569640,
+        "passed": true,
+        "zero_mutation_control_ok": true,
+        "ordinary_mutation_owner_ok": true,
+        "helper_shortcut_audit_ok": true,
+        "repeatability_exact": true,
+        "clone_exact": true,
+        "checkpoint_exact": true,
+        "context_fact_cut_spans_zero": true,
+        "increasing_crossing_exposures": 2,
+        "decreasing_crossing_exposures": 13,
+        "total_crossing_exposures": 15,
+        "static_positive_exposures": 145,
+        "static_negative_exposures": 208,
+        "final_sign_crossing_count": 3,
+        "final_increasing_sign_crossing_count": 0,
+        "final_decreasing_sign_crossing_count": 3,
+        "edge_parameter_mutations": 255,
+        "node_modulation_mutations": 250
+      },
+      {
+        "seed": 170156517,
+        "passed": true,
+        "zero_mutation_control_ok": true,
+        "ordinary_mutation_owner_ok": true,
+        "helper_shortcut_audit_ok": true,
+        "repeatability_exact": true,
+        "clone_exact": true,
+        "checkpoint_exact": true,
+        "context_fact_cut_spans_zero": true,
+        "increasing_crossing_exposures": 9,
+        "decreasing_crossing_exposures": 15,
+        "total_crossing_exposures": 24,
+        "static_positive_exposures": 159,
+        "static_negative_exposures": 154,
+        "final_sign_crossing_count": 5,
+        "final_increasing_sign_crossing_count": 2,
+        "final_decreasing_sign_crossing_count": 3,
+        "edge_parameter_mutations": 241,
+        "node_modulation_mutations": 248
+      }
+    ],
+    "claim_scope": "ordinary generic graph-mutation candidate-space reachability only; no fitness selection and no evolved value qualification",
+    "evolved_context_value_qualified": false,
+    "selection_claim_authorized": false
+  },
+  "shared_runtime_changed": false,
+  "candidate_space_scope": "fixed low-semantic context/fact carrier scaffold; ordinary generic edge-parameter + node-modulation birth mutation only; no lifecycle selection",
+  "evolved_context_value_qualified": false,
+  "selection_claim_authorized": false,
+  "execution": {
+    "max_workers": 8
+  },
+  "study_sha256": "3f460f6381ba285077e050caa693d8cb868e266d4db16c725f89f31eac31d78d"
+}
