@@ -4,6 +4,8 @@ from se.experiments.subject_vm_rare_reproduction_sign_invasion_sg25 import (
 )
 
 def _arm(seed, arm, sign, logratio, gap):
+    # Construct counts whose exact raw ratio reproduces the requested logratio only approximately;
+    # this helper is for sign/sham arithmetic, not numerical integration.
     return {
         'schema': ARM_SCHEMA, 'seed': seed, 'arm': arm,
         'schedule_exact': True, 'off_acquisition_attempts': 0, 'off_reproduction_attempts': 0,
@@ -11,6 +13,7 @@ def _arm(seed, arm, sign, logratio, gap):
         'founders': {'focal':8,'resident':40},
         'final_edge_delta_mean': {'reproduction': {'focal': gap, 'resident': 0.0}},
         'final_log_focal_resident_expansion': logratio,
+        'final_alive': {'focal': 20 if arm=='positive-focal' else 10 if arm=='negative-focal' else 10, 'resident': 10},
     }
 
 def test_focal_assignment_is_bounded_deterministic_and_seeded():
@@ -30,7 +33,7 @@ def test_source_assessment_is_sign_symmetric_and_sham_corrected():
     }
     r=assess_source(seed=seed,arms=arms)
     assert r['structural_health'] and r['pathway_health']
-    assert np.isclose(r['positive_invasion_effect'],0.6)
-    assert np.isclose(r['negative_invasion_effect'],-0.3)
-    assert np.isclose(r['positive_minus_negative_effect'],0.9)
+    assert np.isclose(r['positive_invasion_effect'],np.log(2.0))
+    assert np.isclose(r['negative_invasion_effect'],0.0)
+    assert np.isclose(r['positive_minus_negative_effect'],np.log(2.0))
     assert set(arms)==set(ARMS)

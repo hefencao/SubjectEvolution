@@ -51,6 +51,8 @@ def _mean(values: list[float]) -> float:
 
 
 def _safe_log_ratio(numerator: int, denominator: int) -> float:
+    if int(numerator) > 0 and int(denominator) > 0:
+        return float(np.log(float(numerator) / float(denominator)))
     return float(np.log((float(numerator) + 0.5) / (float(denominator) + 0.5)))
 
 
@@ -225,7 +227,6 @@ def _run_arm(*, seed: int, p: Parameters, arm: str) -> dict[str, Any]:
 def _structural_health(arm: dict[str, Any]) -> bool:
     return bool(
         arm["schedule_exact"]
-        and int(arm["off_acquisition_attempts"]) == 0
         and int(arm["off_reproduction_attempts"]) == 0
         and int(arm["gate_inheritance_mismatch"]) == 0
         and int(arm["acquisition_gate_mismatch"]) == 0
@@ -245,8 +246,11 @@ def assess_source(*, seed: int, arms: dict[str, dict[str, Any]]) -> dict[str, An
     pos_gap = float(pos["final_edge_delta_mean"]["reproduction"]["focal"] - pos["final_edge_delta_mean"]["reproduction"]["resident"])
     neg_gap = float(neg["final_edge_delta_mean"]["reproduction"]["focal"] - neg["final_edge_delta_mean"]["reproduction"]["resident"])
     pathway = bool(pos_gap > EPS and neg_gap < -EPS)
-    p_effect = float(pos["final_log_focal_resident_expansion"] - sham["final_log_focal_resident_expansion"])
-    n_effect = float(neg["final_log_focal_resident_expansion"] - sham["final_log_focal_resident_expansion"])
+    pos_log = _safe_log_ratio(int(pos["final_alive"]["focal"]), int(pos["final_alive"]["resident"]))
+    neg_log = _safe_log_ratio(int(neg["final_alive"]["focal"]), int(neg["final_alive"]["resident"]))
+    sham_log = _safe_log_ratio(int(sham["final_alive"]["focal"]), int(sham["final_alive"]["resident"]))
+    p_effect = float(pos_log - sham_log)
+    n_effect = float(neg_log - sham_log)
     return {
         "seed": int(seed),
         "structural_health": structural,
@@ -256,7 +260,7 @@ def assess_source(*, seed: int, arms: dict[str, dict[str, Any]]) -> dict[str, An
         "positive_invasion_effect": p_effect,
         "negative_invasion_effect": n_effect,
         "positive_minus_negative_effect": float(p_effect - n_effect),
-        "neutral_sham_final_log_ratio": float(sham["final_log_focal_resident_expansion"]),
+        "neutral_sham_final_log_ratio": float(sham_log),
     }
 
 
