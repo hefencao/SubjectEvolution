@@ -839,3 +839,11 @@ de-novo selection 也为 `8/8`：resource0/resource3 useful-readout neutral-pare
 - assessment SHA-256：`af2c9c74d459c4e66ac2bc3ea9aebcd0fe48a771a3118cad2fea997539513c05`；
 - distractor audit SHA-256：`1637596e4a7c1911019aeea5a8a521add6664c59a22aef93c38daf8c7093a3e9`；
 - target SHA-256：`917d45db28dc7b615fbee1ff83e8165d1f7bec03ecab640c575c783c1f5af97e`。
+
+## SG-15：multi-opportunity acquisition + reproduction value formation development HOLD
+
+SG-15 从 SG-14 static HARVEST multi-fact readout 向两个 ordinary world owner 推进一步：`HARVEST` acquisition 使用 `resolution_resource_delta[0]`，被 ordinary birth allocator 接受的 `REPRODUCE` 使用其 `resolution_energy_cost` 客观事实并随后发生普通 birth commit。controlled-value middleware 只在诊断臂把 acquisition/reproduction readout gate 暂置为正；de-novo founder 三个 readout gate 全为 `0`，非零 owner/sign 仍只来自 ordinary generic topology birth mutation。information-store distractor 在四臂 observer audit 中 exact zero。
+
+development seed `26001` 已足够触发 HOLD，不再运行第二 seed、也没有冻结 formal target。controlled intact 中 HARVEST learned bias=`+1.9428385806452368`、REPRODUCE learned bias=`+0.12796463512184103`，matched write-cut 两者均为 `0`，所以两条 feedback-learning write 均可工作；HARVEST attempts=`23701 vs 3568`（`6.6427×`），但 accepted REPRODUCE=`86 vs 83`（仅 `1.0361×`）。这说明当前随机 Action 已几乎耗尽可用 reproduction opportunity，增强 REPRODUCE preference 没有形成足够 lifecycle selection leverage。
+
+de-novo intact 的 acquisition zero-locus mutation supply positive fraction=`0.25`、final nonzero positive fraction=`0.60`；reproduction 为 `0.6667→0.7273`。但最终 `64` 个 survivor 仅 `1` 个同时拥有 acquisition/reproduction 两个非零 readout，且 joint-positive=`0`。因此正式开发状态冻结为 `DEVELOPMENT-HOLD-REPRODUCTION-OPPORTUNITY-SELECTION-LEVERAGE-INSUFFICIENT`。该结果**不得解释为 feedback network failure 或 value formation capability failure**；下一步应先构造 ordinary reproduction opportunity，使 Action preference 对 accepted offspring / lifecycle outcome 具有实质因果杠杆，再重测 joint value-system formation。禁止通过提高 learning rate、调 readout/feedback gate、降低门槛或单纯延长 horizon 来救援。

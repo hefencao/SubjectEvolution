@@ -5,6 +5,7 @@
 ## 当前迭代身份
 
 - 当前科学主线已从 **SG-13A G4 retained-state-cut diagnostic** 重新对齐到 **value-system formation / catalytic selection**。SG-14 已在 SG-12C graph-owned modulation readout 上完成 8-source formal：controlled-value middleware health=`8/8`，de-novo multi-fact readout selection=`8/8`，正式资格为 `QUALIFIED-DE-NOVO-MULTIFACT-GRAPH-OWNED-VALUE-READOUT-SELECTION`。这说明 feedback learner 在给定稳定 value interpretation 时是健康的，同时 neutral founder 的多个 Objective-Fact readout ownership 可经 ordinary birth mutation + lifetime learning + lifecycle selection 定向成形；但仍是 static HARVEST opportunity，不等于 context-generalized 完整价值体系。G4 reversal / retained continuity 保持冻结为次级能力边界，不再在价值体系尚未充分成形前继续堆 local feedback/credit knob。工程验证链继续保留 `12b18282` bounded-FULL impact guard。
+- SG-15 development 把机会扩到 ordinary HARVEST acquisition + accepted REPRODUCE birth，但在 seed `26001` 立即暴露 selection-pressure/identifiability 边界：controlled middleware 的 HARVEST / REPRODUCE learned bias 分别为 `+1.9428 / +0.1280`（write-cut 均 `0`），说明两条 feedback write 都可工作；然而 accepted REPRODUCE 仅 `86 vs 83`，随机 Action 已近乎耗尽机会，de-novo 最终仅 `1/64` survivor 同时具有两个非零 readout且 joint-positive=`0`。因此 SG-15 冻结 development HOLD，不把该结果归咎于 feedback network，也不通过调 learning/value 参数救援；下一步优先重构客观 reproduction opportunity 的 lifecycle leverage。
 - 统一 Subject Graph 是当前被验证对象：observation / retained node state / Thought recall / ordinary feedback 进入同一 graph，graph 同时产生 Thought/Action，并由现有 policy eligibility + feedback plasticity 形成 lifetime learned deltas。
 - 探针/select 只能 observer-side 或用于“select 已知后的 downstream component”；不得参与 autonomous attribution / value / learning 本身。
 - `mean-expressed-v1` modulation 保持历史兼容默认，G0～G8 冻结结果不重解释；**SG-12 已独立证明该默认会让 non-value Action-feedback/computation state 在 zero Objective-Fact 下触发 lifetime update**。SG-12A 新增 opt-in `non-action-feedback-causal-subgraph-mean-v1`，只允许本 tick 非零基础 Objective-Fact 建立 modulation causal root；SG-12C `fact-causal-node-gated-readout-v1` 进一步以可遗传/可变 `node_modulation_gate` 显式拥有 readout，zero-gated downstream computation 不自动成为 co-owner；bounded FULL `16/16` 已通过。Objective-Fact 本身仍不是 good/bad label；该 schema 现在可作为显式 opt-in architecture control。single-latest/single-coordinate Thought recall 仍是当前有界 bootstrap，不等同 multi-head。
@@ -38,7 +39,8 @@ SubjectEvolution
 │           ├── [HOLD-DEVELOPMENT] G14～G20 post-SG12C local routes：output lifetime plasticity / lose-shift / binary affordance / temporal recency / factorial / effect-bearing eligibility 均不足或拮抗；均未晋升 main
 │           ├── [DONE-QUALIFIED-SUBSTRATE / FULL-PASSED] SG-13 retained-state evolvability owner：generic birth mutation 可产生非零 `node_retention` 并形成真实跨 tick retained state；shared config/lifecycle bounded FULL `16/16` 已通过
 │           ├── [DONE-QUALIFIED-DIAGNOSTIC] SG-13A G4 retained-state cut：历史 G0/G4 `_run_tick` 每 tick 清零 node state，冻结 G4 graph 无 retained node；但 latest Action/Objective-Fact carrier 跨 episode reset 保留
-│           └── [DONE-QUALIFIED] SG-14 multi-fact graph-owned value-readout selection：controlled-value health 8/8；neutral-founder de-novo readout selection 8/8；static HARVEST only
+│           ├── [DONE-QUALIFIED] SG-14 multi-fact graph-owned value-readout selection：controlled-value health 8/8；neutral-founder de-novo readout selection 8/8；static HARVEST only
+│           └── [HOLD-DEVELOPMENT] SG-15 multi-opportunity acquisition+reproduction value formation：controlled middleware 证明两条 feedback write 都工作，但 REPRODUCE preference 对 accepted births 仅 `86 vs 83`，joint nonzero readout survivor=`1/64`、joint-positive=`0`；先补生态 opportunity selection leverage，不调 feedback/value 参数
 ├── [BRANCH-EXP]
 │   └── [FROZEN/HISTORY] T2～T29 等既有分支实验；完整结论只查 results ledger
 ├── [PARAM-EXP]
@@ -50,7 +52,7 @@ SubjectEvolution
 │   ├── [DONE-SUBSTRATE] SUBJ-OI1 / OM1 / OA1 ordinary interaction/action owners
 │   ├── [DONE] ThoughtEvent T1～T13、communication substrate、feedback ingress/plasticity 基础能力
 │   ├── [BLOCKED] multi-history / multi-head recall 与更一般 temporal memory
-│   └── [NEXT] 扩展 value-system formation：从 SG-14 static HARVEST multi-fact readout selection 进入多 context / 多 opportunity 的催化选择；controlled-value middleware 仅作 feedback-health 诊断，不得成为最终 value authority
+│   └── [NEXT] 扩展 value-system formation：SG-15 已证明直接并置 HARVEST+REPRODUCE 时 reproduction opportunity leverage 不足；下一步先构造能让 ordinary REPRODUCE preference 实质改变 accepted offspring/lifecycle outcome 的生态机会，再重新测试 joint acquisition+reproduction value formation；controlled-value middleware 仅作 feedback-health 诊断
 ├── [ENGINEERING]
 │   ├── [DONE] test tier：FULL=core；research/hardware 分离
 │   ├── [DONE] shared-runtime impact guard：不能用 scoped/integration 代替 FULL

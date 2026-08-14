@@ -1,0 +1,44 @@
+{
+  "schema": "se-subject-vm-multiopportunity-value-system-sg15-development-hold-v1",
+  "status": "DEVELOPMENT-HOLD-REPRODUCTION-OPPORTUNITY-SELECTION-LEVERAGE-INSUFFICIENT",
+  "seed": 26001,
+  "formal_target_frozen": false,
+  "second_development_seed_run": false,
+  "stop_rule": "single-source controlled health plus joint-locus failure was sufficient to identify opportunity/selection-pressure weakness; no parameter rescue",
+  "controlled_value_health": {
+    "harvest_learned_bias_intact": 1.9428385806452368,
+    "harvest_learned_bias_write_cut": 0.0,
+    "harvest_attempt_ratio_over_cut": 6.642656950672646,
+    "reproduce_learned_bias_intact": 0.12796463512184103,
+    "reproduce_learned_bias_write_cut": 0.0,
+    "reproduce_successes_intact": 86,
+    "reproduce_successes_write_cut": 83,
+    "reproduce_success_ratio_over_cut": 1.036144578313253,
+    "interpretation": "both feedback-learning writes are functional, but reproduction preference has little additional lifecycle leverage in this fixture"
+  },
+  "de_novo": {
+    "acquisition_zero_locus_supply_positive_fraction": 0.25,
+    "final_acquisition_positive_fraction": 0.6,
+    "reproduction_zero_locus_supply_positive_fraction": 0.6666666666666666,
+    "final_reproduction_positive_fraction": 0.7272727272727273,
+    "final_joint_nonzero_survivors": 1,
+    "final_joint_positive_survivors": 0,
+    "final_alive": 64,
+    "write_cut_final_joint_nonzero_survivors": 1,
+    "write_cut_final_joint_positive_survivors": 1
+  },
+  "distractor_exact_zero": true,
+  "diagnosis": [
+    "do not attribute this development HOLD to a broken feedback network: controlled middleware produced nonzero learned bias for both HARVEST and REPRODUCE and write-cut removed it",
+    "ordinary random REPRODUCE already consumed almost all accepted reproduction opportunities, so increasing learned REPRODUCE preference had only ~1.04x accepted-birth leverage",
+    "joint value-system formation is therefore underidentified/underselected in this fixture; only one de-novo survivor carried both nonzero opportunity readouts and it was not joint-positive"
+  ],
+  "forbidden_rescues": [
+    "raise learning rate",
+    "change feedback/value gate magnitude",
+    "lower qualification thresholds",
+    "extend horizon just to force joint accumulation",
+    "resume G4 local feedback/eligibility rescue"
+  ],
+  "next_boundary": "construct an ordinary ecological reproduction opportunity in which action preference materially changes accepted offspring/lifecycle success, while retaining controlled-value middleware as diagnostic only; then re-test joint acquisition+reproduction value formation from neutral founders"
+}
