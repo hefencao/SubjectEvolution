@@ -1,0 +1,24 @@
+{
+  "schema": "se-subject-vm-positive-lineage-turnover-attribution-sg27-v1",
+  "completed": [
+    "seed_1004448851__neutral-sham.json",
+    "seed_1004448851__positive-focal.json",
+    "seed_1391146362__neutral-sham.json",
+    "seed_1391146362__positive-focal.json",
+    "seed_1565664966__neutral-sham.json",
+    "seed_1565664966__positive-focal.json",
+    "seed_1902577949__neutral-sham.json",
+    "seed_1902577949__positive-focal.json",
+    "seed_386243388__neutral-sham.json",
+    "seed_386243388__positive-focal.json",
+    "seed_466568027__neutral-sham.json",
+    "seed_466568027__positive-focal.json",
+    "seed_546152122__neutral-sham.json",
+    "seed_546152122__positive-focal.json",
+    "seed_551581054__neutral-sham.json",
+    "seed_551581054__positive-focal.json"
+  ],
+  "pending": [],
+  "max_workers": 8,
+  "baseline_projection_exact_count": 16
+}

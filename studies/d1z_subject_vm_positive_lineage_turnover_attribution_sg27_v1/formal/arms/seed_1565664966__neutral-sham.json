@@ -1,0 +1,330 @@
+{
+  "schema": "se-subject-vm-positive-lineage-turnover-attribution-sg27-arm-v1",
+  "seed": 1565664966,
+  "arm": "neutral-sham",
+  "baseline_projection_exact": true,
+  "baseline_projection": {
+    "schema": "se-subject-vm-rare-reproduction-sign-invasion-sg25-arm-v1",
+    "study_schema": "se-subject-vm-rare-reproduction-sign-invasion-sg25-study-v1",
+    "seed": 1565664966,
+    "arm": "neutral-sham",
+    "parameters": {
+      "seeds": [
+        1565664966
+      ],
+      "founders": 48,
+      "max_entities": 384,
+      "horizon_ticks": 300,
+      "grid_x": 2,
+      "grid_y": 2,
+      "energy_budget_per_tick": 5.6,
+      "fertility_budget_per_tick": 2.8,
+      "acquisition_period_ticks": 4,
+      "acquisition_offset_ticks": 2,
+      "acquisition_duration_ticks": 1,
+      "acquisition_window_resource_budget": 22.4,
+      "baseline_harvest_rate": 0.3,
+      "acquisition_window_harvest_rate": 1.2,
+      "reproduction_period_ticks": 4,
+      "reproduction_offset_ticks": 0,
+      "reproduction_duration_ticks": 1,
+      "season_fertility": 0.5,
+      "off_season_fertility": 0.0,
+      "maintenance_cost": 0.04,
+      "initial_energy": 3.2,
+      "max_energy": 5.0,
+      "initial_fertility": 0.0,
+      "reproduction_threshold": 2.8,
+      "reproduction_cost": 1.4,
+      "feedback_signal_gate": 8.0,
+      "controlled_readout_gate": 1.0,
+      "action_output_gate": 4.0,
+      "edge_bandwidth": 4.0,
+      "mutation_gate_std": 12.0,
+      "mutation_gate_min": -12.0,
+      "mutation_gate_max": 12.0
+    },
+    "founders": {
+      "focal": 8,
+      "resident": 40
+    },
+    "focal_founder_entity_ids": [
+      2,
+      16,
+      29,
+      35,
+      36,
+      39,
+      40,
+      43
+    ],
+    "focal_reproduction_sign": 0.0,
+    "schedule_exact": true,
+    "off_acquisition_attempts": 3153,
+    "off_reproduction_attempts": 0,
+    "gate_inheritance_mismatch": 0,
+    "acquisition_gate_mismatch": 0,
+    "reproduction_gate_mismatch": 0,
+    "births": {
+      "focal": 44,
+      "resident": 207
+    },
+    "attempts": {
+      "acquisition": {
+        "focal": 1507,
+        "resident": 6546
+      },
+      "reproduction": {
+        "focal": 44,
+        "resident": 207
+      }
+    },
+    "successes": {
+      "acquisition": {
+        "focal": 904,
+        "resident": 3996
+      },
+      "reproduction": {
+        "focal": 44,
+        "resident": 207
+      }
+    },
+    "final_alive": {
+      "focal": 22,
+      "resident": 104
+    },
+    "final_energy_mean": {
+      "focal": 2.1128388074311344,
+      "resident": 1.9674793026195123
+    },
+    "observed_edge_delta_mean": {
+      "acquisition": {
+        "focal": 1.9935850727541202,
+        "resident": 1.9122417222242802
+      },
+      "reproduction": {
+        "focal": -0.025970408729005034,
+        "resident": 0.00958011388921967
+      }
+    },
+    "final_edge_delta_mean": {
+      "acquisition": {
+        "focal": 1.9935850727541202,
+        "resident": 1.9122417222242802
+      },
+      "reproduction": {
+        "focal": -0.025970408729005034,
+        "resident": 0.00958011388921967
+      }
+    },
+    "final_log_focal_resident_expansion": -1.5533484457830569,
+    "birth_log_focal_resident_expansion": -1.55814461804655,
+    "reproduction_attempt_log_focal_resident_expansion": -1.55814461804655,
+    "shared_runtime_changed": false
+  },
+  "observer": {
+    "focal": {
+      "births": 44,
+      "final_survival_fraction": 0.3181818181818182,
+      "mean_birth_alive_population": 103.61363636363636,
+      "mean_death_alive_population_pre": 109.66666666666667,
+      "mean_death_latency_ticks": 30.7,
+      "age_bands": {
+        "0-8": {
+          "at_risk": 44,
+          "deaths": 0,
+          "death_fraction": 0.0,
+          "cause_fraction_of_at_risk": {
+            "energy": 0.0,
+            "integrity": 0.0,
+            "max_age": 0.0
+          }
+        },
+        "9-16": {
+          "at_risk": 42,
+          "deaths": 8,
+          "death_fraction": 0.19047619047619047,
+          "cause_fraction_of_at_risk": {
+            "energy": 0.19047619047619047,
+            "integrity": 0.0,
+            "max_age": 0.0
+          }
+        },
+        "17-32": {
+          "at_risk": 33,
+          "deaths": 9,
+          "death_fraction": 0.2727272727272727,
+          "cause_fraction_of_at_risk": {
+            "energy": 0.2727272727272727,
+            "integrity": 0.0,
+            "max_age": 0.0
+          }
+        },
+        ">=33": {
+          "at_risk": 23,
+          "deaths": 13,
+          "death_fraction": 0.5652173913043478,
+          "cause_fraction_of_at_risk": {
+            "energy": 0.5652173913043478,
+            "integrity": 0.0,
+            "max_age": 0.0
+          }
+        }
+      },
+      "acquisition_checkpoints": {
+        "1": {
+          "observed_count": 44,
+          "alive_after_fraction": 1.0,
+          "attempt_fraction": 0.20454545454545456,
+          "success_fraction": 0.20454545454545456,
+          "parent_alive_fraction": 1.0,
+          "parent_simultaneous_harvest_fraction": 0.8181818181818182,
+          "mean_alive_population": 102.88636363636364,
+          "mean_edge_delta_pre": 0.0
+        },
+        "2": {
+          "observed_count": 43,
+          "alive_after_fraction": 1.0,
+          "attempt_fraction": 0.27906976744186046,
+          "success_fraction": 0.27906976744186046,
+          "parent_alive_fraction": 1.0,
+          "parent_simultaneous_harvest_fraction": 0.8372093023255814,
+          "mean_alive_population": 102.34883720930233,
+          "mean_edge_delta_pre": 0.026421377857670535
+        },
+        "3": {
+          "observed_count": 42,
+          "alive_after_fraction": 0.9523809523809523,
+          "attempt_fraction": 0.2619047619047619,
+          "success_fraction": 0.2619047619047619,
+          "parent_alive_fraction": 1.0,
+          "parent_simultaneous_harvest_fraction": 0.8571428571428571,
+          "mean_alive_population": 103.0952380952381,
+          "mean_edge_delta_pre": 0.07053377249810312
+        }
+      },
+      "successful_acquisition_bins": {
+        "0": {
+          "count": 21,
+          "final_survival_fraction": 0.19047619047619047
+        },
+        "1": {
+          "count": 16,
+          "final_survival_fraction": 0.4375
+        },
+        "2": {
+          "count": 5,
+          "final_survival_fraction": 0.2
+        },
+        ">=3": {
+          "count": 2,
+          "final_survival_fraction": 1.0
+        }
+      }
+    },
+    "resident": {
+      "births": 207,
+      "final_survival_fraction": 0.3285024154589372,
+      "mean_birth_alive_population": 99.5072463768116,
+      "mean_death_alive_population_pre": 103.2589928057554,
+      "mean_death_latency_ticks": 29.035971223021583,
+      "age_bands": {
+        "0-8": {
+          "at_risk": 207,
+          "deaths": 0,
+          "death_fraction": 0.0,
+          "cause_fraction_of_at_risk": {
+            "energy": 0.0,
+            "integrity": 0.0,
+            "max_age": 0.0
+          }
+        },
+        "9-16": {
+          "at_risk": 200,
+          "deaths": 30,
+          "death_fraction": 0.15,
+          "cause_fraction_of_at_risk": {
+            "energy": 0.15,
+            "integrity": 0.0,
+            "max_age": 0.0
+          }
+        },
+        "17-32": {
+          "at_risk": 167,
+          "deaths": 68,
+          "death_fraction": 0.40718562874251496,
+          "cause_fraction_of_at_risk": {
+            "energy": 0.40718562874251496,
+            "integrity": 0.0,
+            "max_age": 0.0
+          }
+        },
+        ">=33": {
+          "at_risk": 95,
+          "deaths": 41,
+          "death_fraction": 0.43157894736842106,
+          "cause_fraction_of_at_risk": {
+            "energy": 0.43157894736842106,
+            "integrity": 0.0,
+            "max_age": 0.0
+          }
+        }
+      },
+      "acquisition_checkpoints": {
+        "1": {
+          "observed_count": 207,
+          "alive_after_fraction": 1.0,
+          "attempt_fraction": 0.16908212560386474,
+          "success_fraction": 0.16908212560386474,
+          "parent_alive_fraction": 1.0,
+          "parent_simultaneous_harvest_fraction": 0.8309178743961353,
+          "mean_alive_population": 98.85507246376811,
+          "mean_edge_delta_pre": 0.0
+        },
+        "2": {
+          "observed_count": 204,
+          "alive_after_fraction": 1.0,
+          "attempt_fraction": 0.1568627450980392,
+          "success_fraction": 0.1568627450980392,
+          "parent_alive_fraction": 1.0,
+          "parent_simultaneous_harvest_fraction": 0.8235294117647058,
+          "mean_alive_population": 99.44607843137256,
+          "mean_edge_delta_pre": 0.03135811094954774
+        },
+        "3": {
+          "observed_count": 200,
+          "alive_after_fraction": 0.985,
+          "attempt_fraction": 0.145,
+          "success_fraction": 0.145,
+          "parent_alive_fraction": 1.0,
+          "parent_simultaneous_harvest_fraction": 0.85,
+          "mean_alive_population": 99.985,
+          "mean_edge_delta_pre": 0.05489507861435414
+        }
+      },
+      "successful_acquisition_bins": {
+        "0": {
+          "count": 130,
+          "final_survival_fraction": 0.2153846153846154
+        },
+        "1": {
+          "count": 62,
+          "final_survival_fraction": 0.5
+        },
+        "2": {
+          "count": 11,
+          "final_survival_fraction": 0.6363636363636364
+        },
+        ">=3": {
+          "count": 4,
+          "final_survival_fraction": 0.5
+        }
+      }
+    },
+    "capacity_saturation_tick_count": 0,
+    "capacity_max_candidate_count": 9,
+    "capacity_min_available_slots": 256
+  },
+  "observer_only": true,
+  "shared_runtime_changed": false
+}

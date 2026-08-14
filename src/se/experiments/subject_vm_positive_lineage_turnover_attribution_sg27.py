@@ -212,6 +212,10 @@ def assemble(*,arm_dir:str|Path,output:str|Path)->dict[str,Any]:
             lab=_label(lo,hi); out['age_bands'][lab]={k:stat([r['age_bands'][lab][k] for r in rows]) for k in ('death_fraction_did','energy_cause_fraction_did','integrity_cause_fraction_did','max_age_cause_fraction_did')}
         for k in ACQ_CHECKPOINTS:
             kk=str(k); out['acquisition_checkpoints'][kk]={m:stat([r['acquisition_checkpoints'][kk][m] for r in rows]) for m in per[0]['acquisition_checkpoints'][kk]}
+        out['successful_acquisition_bins']={}
+        for b in ('0','1','2','>=3'):
+            vals=[float(r['successful_acquisition_bins'][b]['final_survival_did']) for r in rows if r['successful_acquisition_bins'][b]['all_cells_nonempty'] and r['successful_acquisition_bins'][b]['final_survival_did'] is not None]
+            out['successful_acquisition_bins'][b]={'available_source_count':len(vals),'final_survival_did':stat(vals) if vals else {'positive_count':0,'negative_count':0,'zero_count':0,'mean':0.0,'values':[]}}
         return out
     positive=[r for r in per if r['sg25_final_positive_invasion_effect']>0]; nonpositive=[r for r in per if r['sg25_final_positive_invasion_effect']<=0]
     out={'schema':ASSESSMENT_SCHEMA,'status':STATUS,'observer_only':True,'qualified_capability_claim':False,'baseline_projection_exact_count':16,'capacity_saturation_arm_count':sum(int(r['capacity_saturation_ticks_positive']>0)+int(r['capacity_saturation_ticks_sham']>0) for r in per),'all_sources':desc(per),'grouped_by_frozen_sg25_final_sign':{'positive':desc(positive),'nonpositive':desc(nonpositive)},'per_source':per,'interpretation_boundary':'The observer may localize when birth leverage is lost, but descriptive age/density/parent-overlap correlations do not qualify a causal lifecycle owner.','shared_runtime_changed':False}

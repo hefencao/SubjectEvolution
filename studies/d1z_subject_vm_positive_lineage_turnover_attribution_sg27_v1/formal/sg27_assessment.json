@@ -1,0 +1,2564 @@
+{
+  "schema": "se-subject-vm-positive-lineage-turnover-attribution-sg27-assessment-v1",
+  "status": "OBSERVER-ATTRIBUTION-LATER-COHORT-CONVERSION-NO-SINGLE-STABLE-CAUSE",
+  "observer_only": true,
+  "qualified_capability_claim": false,
+  "baseline_projection_exact_count": 16,
+  "capacity_saturation_arm_count": 0,
+  "all_sources": {
+    "source_count": 8,
+    "offspring_final_survival_did": {
+      "positive_count": 2,
+      "negative_count": 6,
+      "zero_count": 0,
+      "mean": -0.02622617962917205,
+      "values": [
+        -0.09930859030385097,
+        0.10568989143476207,
+        -0.11448580510565112,
+        -0.13627886387240506,
+        0.12050533582673692,
+        -0.03559565330865777,
+        -0.039238903498563515,
+        -0.011096848205746968
+      ]
+    },
+    "mean_birth_alive_population_did": {
+      "positive_count": 3,
+      "negative_count": 5,
+      "zero_count": 0,
+      "mean": -0.5940912384106198,
+      "values": [
+        1.0319833405141452,
+        0.6941299497409972,
+        -0.9433094049985158,
+        -1.7375321037115299,
+        -0.2584355389355011,
+        -1.6912265404417894,
+        0.337684333758304,
+        -2.186023943211069
+      ]
+    },
+    "mean_death_alive_population_pre_did": {
+      "positive_count": 4,
+      "negative_count": 4,
+      "zero_count": 0,
+      "mean": 0.22564076433459235,
+      "values": [
+        2.720845070422527,
+        -0.05854657512871597,
+        -3.0081872727034096,
+        -1.0129325372614062,
+        2.416851955722379,
+        3.19354169662833,
+        0.7769539284245184,
+        -3.2234001514274837
+      ]
+    },
+    "mean_death_latency_did": {
+      "positive_count": 2,
+      "negative_count": 6,
+      "zero_count": 0,
+      "mean": -2.440507874476643,
+      "values": [
+        -7.7129851330203465,
+        0.02475815259790437,
+        -3.44957330602492,
+        2.1786509631308277,
+        -2.3199813352637264,
+        -5.098507664833363,
+        -0.8263334704511145,
+        -2.3200912019484043
+      ]
+    },
+    "age_bands": {
+      "0-8": {
+        "death_fraction_did": {
+          "positive_count": 0,
+          "negative_count": 0,
+          "zero_count": 8,
+          "mean": 0.0,
+          "values": [
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ]
+        },
+        "energy_cause_fraction_did": {
+          "positive_count": 0,
+          "negative_count": 0,
+          "zero_count": 8,
+          "mean": 0.0,
+          "values": [
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ]
+        },
+        "integrity_cause_fraction_did": {
+          "positive_count": 0,
+          "negative_count": 0,
+          "zero_count": 8,
+          "mean": 0.0,
+          "values": [
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ]
+        },
+        "max_age_cause_fraction_did": {
+          "positive_count": 0,
+          "negative_count": 0,
+          "zero_count": 8,
+          "mean": 0.0,
+          "values": [
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ]
+        }
+      },
+      "9-16": {
+        "death_fraction_did": {
+          "positive_count": 5,
+          "negative_count": 3,
+          "zero_count": 0,
+          "mean": 0.027375218825678796,
+          "values": [
+            0.09468653837195604,
+            0.06526624744413903,
+            0.07094620635723395,
+            0.02215518686106921,
+            -0.06579162335012276,
+            -0.006618101526732478,
+            0.056258236087957464,
+            -0.017900939640070057
+          ]
+        },
+        "energy_cause_fraction_did": {
+          "positive_count": 5,
+          "negative_count": 3,
+          "zero_count": 0,
+          "mean": 0.027375218825678796,
+          "values": [
+            0.09468653837195604,
+            0.06526624744413903,
+            0.07094620635723395,
+            0.02215518686106921,
+            -0.06579162335012276,
+            -0.006618101526732478,
+            0.056258236087957464,
+            -0.017900939640070057
+          ]
+        },
+        "integrity_cause_fraction_did": {
+          "positive_count": 0,
+          "negative_count": 0,
+          "zero_count": 8,
+          "mean": 0.0,
+          "values": [
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ]
+        },
+        "max_age_cause_fraction_did": {
+          "positive_count": 0,
+          "negative_count": 0,
+          "zero_count": 8,
+          "mean": 0.0,
+          "values": [
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ]
+        }
+      },
+      "17-32": {
+        "death_fraction_did": {
+          "positive_count": 6,
+          "negative_count": 2,
+          "zero_count": 0,
+          "mean": 0.024979276589792935,
+          "values": [
+            0.09665586719474636,
+            -0.27249998570828327,
+            0.06814979460370363,
+            0.06600294558759462,
+            -0.007628772562824626,
+            0.07994995200877553,
+            0.003858024691358042,
+            0.1653463869032732
+          ]
+        },
+        "energy_cause_fraction_did": {
+          "positive_count": 6,
+          "negative_count": 2,
+          "zero_count": 0,
+          "mean": 0.024979276589792935,
+          "values": [
+            0.09665586719474636,
+            -0.27249998570828327,
+            0.06814979460370363,
+            0.06600294558759462,
+            -0.007628772562824626,
+            0.07994995200877553,
+            0.003858024691358042,
+            0.1653463869032732
+          ]
+        },
+        "integrity_cause_fraction_did": {
+          "positive_count": 0,
+          "negative_count": 0,
+          "zero_count": 8,
+          "mean": 0.0,
+          "values": [
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ]
+        },
+        "max_age_cause_fraction_did": {
+          "positive_count": 0,
+          "negative_count": 0,
+          "zero_count": 8,
+          "mean": 0.0,
+          "values": [
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ]
+        }
+      },
+      ">=33": {
+        "death_fraction_did": {
+          "positive_count": 3,
+          "negative_count": 5,
+          "zero_count": 0,
+          "mean": -0.026790631890984337,
+          "values": [
+            0.05143745143745143,
+            -0.02568445141588427,
+            0.04781947261663283,
+            0.24019539019539027,
+            -0.2487833249725549,
+            -0.17852894528152263,
+            -0.0053366482159051265,
+            -0.0954439994914823
+          ]
+        },
+        "energy_cause_fraction_did": {
+          "positive_count": 3,
+          "negative_count": 5,
+          "zero_count": 0,
+          "mean": -0.026790631890984337,
+          "values": [
+            0.05143745143745143,
+            -0.02568445141588427,
+            0.04781947261663283,
+            0.24019539019539027,
+            -0.2487833249725549,
+            -0.17852894528152263,
+            -0.0053366482159051265,
+            -0.0954439994914823
+          ]
+        },
+        "integrity_cause_fraction_did": {
+          "positive_count": 0,
+          "negative_count": 0,
+          "zero_count": 8,
+          "mean": 0.0,
+          "values": [
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ]
+        },
+        "max_age_cause_fraction_did": {
+          "positive_count": 0,
+          "negative_count": 0,
+          "zero_count": 8,
+          "mean": 0.0,
+          "values": [
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ]
+        }
+      }
+    },
+    "acquisition_checkpoints": {
+      "1": {
+        "alive_after_fraction_did": {
+          "positive_count": 0,
+          "negative_count": 0,
+          "zero_count": 8,
+          "mean": 0.0,
+          "values": [
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ]
+        },
+        "attempt_fraction_did": {
+          "positive_count": 5,
+          "negative_count": 3,
+          "zero_count": 0,
+          "mean": 0.001466612696310281,
+          "values": [
+            -0.012742865349500407,
+            -0.08502573251904208,
+            0.0376222847154678,
+            0.0569524098902351,
+            -0.050818200064356236,
+            0.02475561724440649,
+            0.03595427422726015,
+            0.005035113426011428
+          ]
+        },
+        "success_fraction_did": {
+          "positive_count": 5,
+          "negative_count": 3,
+          "zero_count": 0,
+          "mean": 0.001466612696310281,
+          "values": [
+            -0.012742865349500407,
+            -0.08502573251904208,
+            0.0376222847154678,
+            0.0569524098902351,
+            -0.050818200064356236,
+            0.02475561724440649,
+            0.03595427422726015,
+            0.005035113426011428
+          ]
+        },
+        "parent_alive_fraction_did": {
+          "positive_count": 0,
+          "negative_count": 0,
+          "zero_count": 8,
+          "mean": 0.0,
+          "values": [
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ]
+        },
+        "parent_simultaneous_harvest_fraction_did": {
+          "positive_count": 4,
+          "negative_count": 4,
+          "zero_count": 0,
+          "mean": 0.016686534466572908,
+          "values": [
+            -0.02178556041115265,
+            0.031132334807624784,
+            0.01977312132617237,
+            -0.04449073461673969,
+            0.08803882353515391,
+            -0.000204640899708175,
+            0.06542683216320844,
+            -0.004397900171975722
+          ]
+        },
+        "mean_alive_population_did": {
+          "positive_count": 3,
+          "negative_count": 5,
+          "zero_count": 0,
+          "mean": -0.646943278169724,
+          "values": [
+            1.0360661455448081,
+            0.7491776198823601,
+            -1.105307931943429,
+            -1.9482680039447757,
+            -0.2648676921409816,
+            -1.5419128289083375,
+            0.20577975712815544,
+            -2.3062132909755917
+          ]
+        },
+        "mean_edge_delta_pre_did": {
+          "positive_count": 0,
+          "negative_count": 0,
+          "zero_count": 8,
+          "mean": 0.0,
+          "values": [
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ]
+        }
+      },
+      "2": {
+        "alive_after_fraction_did": {
+          "positive_count": 0,
+          "negative_count": 0,
+          "zero_count": 8,
+          "mean": 0.0,
+          "values": [
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ]
+        },
+        "attempt_fraction_did": {
+          "positive_count": 3,
+          "negative_count": 5,
+          "zero_count": 0,
+          "mean": -0.02299447129197376,
+          "values": [
+            -0.06568102949681896,
+            0.00753070629633637,
+            -0.042825770611603226,
+            0.06962362237471406,
+            -0.04651350949017646,
+            0.04344938243046037,
+            -0.012710792229578965,
+            -0.13682837960912325
+          ]
+        },
+        "success_fraction_did": {
+          "positive_count": 3,
+          "negative_count": 5,
+          "zero_count": 0,
+          "mean": -0.02299447129197376,
+          "values": [
+            -0.06568102949681896,
+            0.00753070629633637,
+            -0.042825770611603226,
+            0.06962362237471406,
+            -0.04651350949017646,
+            0.04344938243046037,
+            -0.012710792229578965,
+            -0.13682837960912325
+          ]
+        },
+        "parent_alive_fraction_did": {
+          "positive_count": 0,
+          "negative_count": 0,
+          "zero_count": 8,
+          "mean": 0.0,
+          "values": [
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ]
+        },
+        "parent_simultaneous_harvest_fraction_did": {
+          "positive_count": 7,
+          "negative_count": 1,
+          "zero_count": 0,
+          "mean": 0.030628128688360526,
+          "values": [
+            0.04923366107576643,
+            0.0036816857894076405,
+            0.03592558366792009,
+            0.006171761280931665,
+            0.08168797702439068,
+            0.06523978038690692,
+            0.02583979604158937,
+            -0.02275521576002859
+          ]
+        },
+        "mean_alive_population_did": {
+          "positive_count": 4,
+          "negative_count": 4,
+          "zero_count": 0,
+          "mean": -0.008387011975795389,
+          "values": [
+            1.9055023923444878,
+            0.856476508309413,
+            -0.7170841034138391,
+            -1.2355084217093122,
+            0.170368320415335,
+            -0.9644679107471035,
+            1.267285244509381,
+            -1.3496681255147251
+          ]
+        },
+        "mean_edge_delta_pre_did": {
+          "positive_count": 5,
+          "negative_count": 3,
+          "zero_count": 0,
+          "mean": 0.0033173160960949916,
+          "values": [
+            -0.014109467745079367,
+            -0.011338391083109002,
+            0.011202782286321662,
+            0.01741465555644499,
+            -0.009356989988665704,
+            0.011306380594949983,
+            0.00812903851881203,
+            0.013290520629085343
+          ]
+        }
+      },
+      "3": {
+        "alive_after_fraction_did": {
+          "positive_count": 3,
+          "negative_count": 5,
+          "zero_count": 0,
+          "mean": -0.015666417713440864,
+          "values": [
+            -0.07942927760925744,
+            -0.021933966085425638,
+            -0.025620695633459256,
+            0.013252890899949743,
+            0.029152148664343902,
+            -0.009334167011808003,
+            -0.04459752321981425,
+            0.013179248287944034
+          ]
+        },
+        "attempt_fraction_did": {
+          "positive_count": 3,
+          "negative_count": 5,
+          "zero_count": 0,
+          "mean": -0.057809274743443974,
+          "values": [
+            -0.05212623410359479,
+            -0.0395880033852644,
+            0.02648931209506647,
+            -0.16391486509133568,
+            0.01910644438810838,
+            0.028909085061391934,
+            -0.119294673334921,
+            -0.16205526357700273
+          ]
+        },
+        "success_fraction_did": {
+          "positive_count": 3,
+          "negative_count": 5,
+          "zero_count": 0,
+          "mean": -0.057809274743443974,
+          "values": [
+            -0.05212623410359479,
+            -0.0395880033852644,
+            0.02648931209506647,
+            -0.16391486509133568,
+            0.01910644438810838,
+            0.028909085061391934,
+            -0.119294673334921,
+            -0.16205526357700273
+          ]
+        },
+        "parent_alive_fraction_did": {
+          "positive_count": 0,
+          "negative_count": 0,
+          "zero_count": 8,
+          "mean": 0.0,
+          "values": [
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ]
+        },
+        "parent_simultaneous_harvest_fraction_did": {
+          "positive_count": 6,
+          "negative_count": 2,
+          "zero_count": 0,
+          "mean": 0.03952396527098914,
+          "values": [
+            -0.007921828459942937,
+            0.02261456942897777,
+            0.05749927433773305,
+            0.05800569800569799,
+            0.024084915492616377,
+            0.05470506494632443,
+            0.12709772167976496,
+            -0.019893693263258516
+          ]
+        },
+        "mean_alive_population_did": {
+          "positive_count": 4,
+          "negative_count": 4,
+          "zero_count": 0,
+          "mean": -0.09296252744731426,
+          "values": [
+            1.871231240118263,
+            0.7614317538200766,
+            -0.542347592480283,
+            -1.3313490866432147,
+            1.0833550489239485,
+            -0.3891705954305138,
+            0.1257616892911102,
+            -2.3226126771779008
+          ]
+        },
+        "mean_edge_delta_pre_did": {
+          "positive_count": 3,
+          "negative_count": 5,
+          "zero_count": 0,
+          "mean": -0.0024372843599521077,
+          "values": [
+            -0.02303171255362057,
+            -0.009773442336284736,
+            0.003562231295566827,
+            0.02482002434669584,
+            -0.017372173490791912,
+            0.014103825938895177,
+            -0.0027682307212937712,
+            -0.00903879735878372
+          ]
+        }
+      }
+    },
+    "successful_acquisition_bins": {
+      "0": {
+        "available_source_count": 8,
+        "final_survival_did": {
+          "positive_count": 3,
+          "negative_count": 5,
+          "zero_count": 0,
+          "mean": -0.02384469208193368,
+          "values": [
+            -0.12863683079510416,
+            0.19662297489763222,
+            0.00011840484986266886,
+            -0.08195108984582672,
+            -0.048629227352631615,
+            -0.14792948331469982,
+            -0.015210958759345833,
+            0.03485867366464382
+          ]
+        }
+      },
+      "1": {
+        "available_source_count": 8,
+        "final_survival_did": {
+          "positive_count": 5,
+          "negative_count": 3,
+          "zero_count": 0,
+          "mean": 0.010445179358983613,
+          "values": [
+            0.06468678380443077,
+            0.07535074987905177,
+            -0.18445413282369805,
+            -0.36666666666666664,
+            0.408576480990274,
+            0.15009501453163426,
+            -0.15192362023998274,
+            0.08789682539682542
+          ]
+        }
+      },
+      "2": {
+        "available_source_count": 6,
+        "final_survival_did": {
+          "positive_count": 2,
+          "negative_count": 4,
+          "zero_count": 0,
+          "mean": 0.08053964009846361,
+          "values": [
+            -0.047619047619047505,
+            -0.2534759358288772,
+            -0.6517857142857143,
+            0.875,
+            0.603921568627451,
+            -0.04280303030303034
+          ]
+        }
+      },
+      ">=3": {
+        "available_source_count": 1,
+        "final_survival_did": {
+          "positive_count": 0,
+          "negative_count": 0,
+          "zero_count": 1,
+          "mean": 0.0,
+          "values": [
+            0.0
+          ]
+        }
+      }
+    }
+  },
+  "grouped_by_frozen_sg25_final_sign": {
+    "positive": {
+      "source_count": 3,
+      "offspring_final_survival_did": {
+        "positive_count": 2,
+        "negative_count": 1,
+        "zero_count": 0,
+        "mean": 0.062318774587645155,
+        "values": [
+          0.10568989143476207,
+          0.12050533582673692,
+          -0.039238903498563515
+        ]
+      },
+      "mean_birth_alive_population_did": {
+        "positive_count": 2,
+        "negative_count": 1,
+        "zero_count": 0,
+        "mean": 0.25779291485460004,
+        "values": [
+          0.6941299497409972,
+          -0.2584355389355011,
+          0.337684333758304
+        ]
+      },
+      "mean_death_alive_population_pre_did": {
+        "positive_count": 2,
+        "negative_count": 1,
+        "zero_count": 0,
+        "mean": 1.0450864363393937,
+        "values": [
+          -0.05854657512871597,
+          2.416851955722379,
+          0.7769539284245184
+        ]
+      },
+      "mean_death_latency_did": {
+        "positive_count": 1,
+        "negative_count": 2,
+        "zero_count": 0,
+        "mean": -1.040518884372312,
+        "values": [
+          0.02475815259790437,
+          -2.3199813352637264,
+          -0.8263334704511145
+        ]
+      },
+      "age_bands": {
+        "0-8": {
+          "death_fraction_did": {
+            "positive_count": 0,
+            "negative_count": 0,
+            "zero_count": 3,
+            "mean": 0.0,
+            "values": [
+              0.0,
+              0.0,
+              0.0
+            ]
+          },
+          "energy_cause_fraction_did": {
+            "positive_count": 0,
+            "negative_count": 0,
+            "zero_count": 3,
+            "mean": 0.0,
+            "values": [
+              0.0,
+              0.0,
+              0.0
+            ]
+          },
+          "integrity_cause_fraction_did": {
+            "positive_count": 0,
+            "negative_count": 0,
+            "zero_count": 3,
+            "mean": 0.0,
+            "values": [
+              0.0,
+              0.0,
+              0.0
+            ]
+          },
+          "max_age_cause_fraction_did": {
+            "positive_count": 0,
+            "negative_count": 0,
+            "zero_count": 3,
+            "mean": 0.0,
+            "values": [
+              0.0,
+              0.0,
+              0.0
+            ]
+          }
+        },
+        "9-16": {
+          "death_fraction_did": {
+            "positive_count": 2,
+            "negative_count": 1,
+            "zero_count": 0,
+            "mean": 0.018577620060657912,
+            "values": [
+              0.06526624744413903,
+              -0.06579162335012276,
+              0.056258236087957464
+            ]
+          },
+          "energy_cause_fraction_did": {
+            "positive_count": 2,
+            "negative_count": 1,
+            "zero_count": 0,
+            "mean": 0.018577620060657912,
+            "values": [
+              0.06526624744413903,
+              -0.06579162335012276,
+              0.056258236087957464
+            ]
+          },
+          "integrity_cause_fraction_did": {
+            "positive_count": 0,
+            "negative_count": 0,
+            "zero_count": 3,
+            "mean": 0.0,
+            "values": [
+              0.0,
+              0.0,
+              0.0
+            ]
+          },
+          "max_age_cause_fraction_did": {
+            "positive_count": 0,
+            "negative_count": 0,
+            "zero_count": 3,
+            "mean": 0.0,
+            "values": [
+              0.0,
+              0.0,
+              0.0
+            ]
+          }
+        },
+        "17-32": {
+          "death_fraction_did": {
+            "positive_count": 1,
+            "negative_count": 2,
+            "zero_count": 0,
+            "mean": -0.09209024452658328,
+            "values": [
+              -0.27249998570828327,
+              -0.007628772562824626,
+              0.003858024691358042
+            ]
+          },
+          "energy_cause_fraction_did": {
+            "positive_count": 1,
+            "negative_count": 2,
+            "zero_count": 0,
+            "mean": -0.09209024452658328,
+            "values": [
+              -0.27249998570828327,
+              -0.007628772562824626,
+              0.003858024691358042
+            ]
+          },
+          "integrity_cause_fraction_did": {
+            "positive_count": 0,
+            "negative_count": 0,
+            "zero_count": 3,
+            "mean": 0.0,
+            "values": [
+              0.0,
+              0.0,
+              0.0
+            ]
+          },
+          "max_age_cause_fraction_did": {
+            "positive_count": 0,
+            "negative_count": 0,
+            "zero_count": 3,
+            "mean": 0.0,
+            "values": [
+              0.0,
+              0.0,
+              0.0
+            ]
+          }
+        },
+        ">=33": {
+          "death_fraction_did": {
+            "positive_count": 0,
+            "negative_count": 3,
+            "zero_count": 0,
+            "mean": -0.09326814153478143,
+            "values": [
+              -0.02568445141588427,
+              -0.2487833249725549,
+              -0.0053366482159051265
+            ]
+          },
+          "energy_cause_fraction_did": {
+            "positive_count": 0,
+            "negative_count": 3,
+            "zero_count": 0,
+            "mean": -0.09326814153478143,
+            "values": [
+              -0.02568445141588427,
+              -0.2487833249725549,
+              -0.0053366482159051265
+            ]
+          },
+          "integrity_cause_fraction_did": {
+            "positive_count": 0,
+            "negative_count": 0,
+            "zero_count": 3,
+            "mean": 0.0,
+            "values": [
+              0.0,
+              0.0,
+              0.0
+            ]
+          },
+          "max_age_cause_fraction_did": {
+            "positive_count": 0,
+            "negative_count": 0,
+            "zero_count": 3,
+            "mean": 0.0,
+            "values": [
+              0.0,
+              0.0,
+              0.0
+            ]
+          }
+        }
+      },
+      "acquisition_checkpoints": {
+        "1": {
+          "alive_after_fraction_did": {
+            "positive_count": 0,
+            "negative_count": 0,
+            "zero_count": 3,
+            "mean": 0.0,
+            "values": [
+              0.0,
+              0.0,
+              0.0
+            ]
+          },
+          "attempt_fraction_did": {
+            "positive_count": 1,
+            "negative_count": 2,
+            "zero_count": 0,
+            "mean": -0.033296552785379394,
+            "values": [
+              -0.08502573251904208,
+              -0.050818200064356236,
+              0.03595427422726015
+            ]
+          },
+          "success_fraction_did": {
+            "positive_count": 1,
+            "negative_count": 2,
+            "zero_count": 0,
+            "mean": -0.033296552785379394,
+            "values": [
+              -0.08502573251904208,
+              -0.050818200064356236,
+              0.03595427422726015
+            ]
+          },
+          "parent_alive_fraction_did": {
+            "positive_count": 0,
+            "negative_count": 0,
+            "zero_count": 3,
+            "mean": 0.0,
+            "values": [
+              0.0,
+              0.0,
+              0.0
+            ]
+          },
+          "parent_simultaneous_harvest_fraction_did": {
+            "positive_count": 3,
+            "negative_count": 0,
+            "zero_count": 0,
+            "mean": 0.06153266350199571,
+            "values": [
+              0.031132334807624784,
+              0.08803882353515391,
+              0.06542683216320844
+            ]
+          },
+          "mean_alive_population_did": {
+            "positive_count": 2,
+            "negative_count": 1,
+            "zero_count": 0,
+            "mean": 0.2300298949565113,
+            "values": [
+              0.7491776198823601,
+              -0.2648676921409816,
+              0.20577975712815544
+            ]
+          },
+          "mean_edge_delta_pre_did": {
+            "positive_count": 0,
+            "negative_count": 0,
+            "zero_count": 3,
+            "mean": 0.0,
+            "values": [
+              0.0,
+              0.0,
+              0.0
+            ]
+          }
+        },
+        "2": {
+          "alive_after_fraction_did": {
+            "positive_count": 0,
+            "negative_count": 0,
+            "zero_count": 3,
+            "mean": 0.0,
+            "values": [
+              0.0,
+              0.0,
+              0.0
+            ]
+          },
+          "attempt_fraction_did": {
+            "positive_count": 1,
+            "negative_count": 2,
+            "zero_count": 0,
+            "mean": -0.01723119847447302,
+            "values": [
+              0.00753070629633637,
+              -0.04651350949017646,
+              -0.012710792229578965
+            ]
+          },
+          "success_fraction_did": {
+            "positive_count": 1,
+            "negative_count": 2,
+            "zero_count": 0,
+            "mean": -0.01723119847447302,
+            "values": [
+              0.00753070629633637,
+              -0.04651350949017646,
+              -0.012710792229578965
+            ]
+          },
+          "parent_alive_fraction_did": {
+            "positive_count": 0,
+            "negative_count": 0,
+            "zero_count": 3,
+            "mean": 0.0,
+            "values": [
+              0.0,
+              0.0,
+              0.0
+            ]
+          },
+          "parent_simultaneous_harvest_fraction_did": {
+            "positive_count": 3,
+            "negative_count": 0,
+            "zero_count": 0,
+            "mean": 0.03706981961846256,
+            "values": [
+              0.0036816857894076405,
+              0.08168797702439068,
+              0.02583979604158937
+            ]
+          },
+          "mean_alive_population_did": {
+            "positive_count": 3,
+            "negative_count": 0,
+            "zero_count": 0,
+            "mean": 0.7647100244113764,
+            "values": [
+              0.856476508309413,
+              0.170368320415335,
+              1.267285244509381
+            ]
+          },
+          "mean_edge_delta_pre_did": {
+            "positive_count": 1,
+            "negative_count": 2,
+            "zero_count": 0,
+            "mean": -0.004188780850987559,
+            "values": [
+              -0.011338391083109002,
+              -0.009356989988665704,
+              0.00812903851881203
+            ]
+          }
+        },
+        "3": {
+          "alive_after_fraction_did": {
+            "positive_count": 1,
+            "negative_count": 2,
+            "zero_count": 0,
+            "mean": -0.012459780213631996,
+            "values": [
+              -0.021933966085425638,
+              0.029152148664343902,
+              -0.04459752321981425
+            ]
+          },
+          "attempt_fraction_did": {
+            "positive_count": 1,
+            "negative_count": 2,
+            "zero_count": 0,
+            "mean": -0.04659207744402568,
+            "values": [
+              -0.0395880033852644,
+              0.01910644438810838,
+              -0.119294673334921
+            ]
+          },
+          "success_fraction_did": {
+            "positive_count": 1,
+            "negative_count": 2,
+            "zero_count": 0,
+            "mean": -0.04659207744402568,
+            "values": [
+              -0.0395880033852644,
+              0.01910644438810838,
+              -0.119294673334921
+            ]
+          },
+          "parent_alive_fraction_did": {
+            "positive_count": 0,
+            "negative_count": 0,
+            "zero_count": 3,
+            "mean": 0.0,
+            "values": [
+              0.0,
+              0.0,
+              0.0
+            ]
+          },
+          "parent_simultaneous_harvest_fraction_did": {
+            "positive_count": 3,
+            "negative_count": 0,
+            "zero_count": 0,
+            "mean": 0.05793240220045304,
+            "values": [
+              0.02261456942897777,
+              0.024084915492616377,
+              0.12709772167976496
+            ]
+          },
+          "mean_alive_population_did": {
+            "positive_count": 3,
+            "negative_count": 0,
+            "zero_count": 0,
+            "mean": 0.656849497345045,
+            "values": [
+              0.7614317538200766,
+              1.0833550489239485,
+              0.1257616892911102
+            ]
+          },
+          "mean_edge_delta_pre_did": {
+            "positive_count": 0,
+            "negative_count": 3,
+            "zero_count": 0,
+            "mean": -0.00997128218279014,
+            "values": [
+              -0.009773442336284736,
+              -0.017372173490791912,
+              -0.0027682307212937712
+            ]
+          }
+        }
+      },
+      "successful_acquisition_bins": {
+        "0": {
+          "available_source_count": 3,
+          "final_survival_did": {
+            "positive_count": 1,
+            "negative_count": 2,
+            "zero_count": 0,
+            "mean": 0.04426092959521826,
+            "values": [
+              0.19662297489763222,
+              -0.048629227352631615,
+              -0.015210958759345833
+            ]
+          }
+        },
+        "1": {
+          "available_source_count": 3,
+          "final_survival_did": {
+            "positive_count": 2,
+            "negative_count": 1,
+            "zero_count": 0,
+            "mean": 0.11066787020978101,
+            "values": [
+              0.07535074987905177,
+              0.408576480990274,
+              -0.15192362023998274
+            ]
+          }
+        },
+        "2": {
+          "available_source_count": 3,
+          "final_survival_did": {
+            "positive_count": 2,
+            "negative_count": 1,
+            "zero_count": 0,
+            "mean": 0.40848187759952465,
+            "values": [
+              -0.2534759358288772,
+              0.875,
+              0.603921568627451
+            ]
+          }
+        },
+        ">=3": {
+          "available_source_count": 1,
+          "final_survival_did": {
+            "positive_count": 0,
+            "negative_count": 0,
+            "zero_count": 1,
+            "mean": 0.0,
+            "values": [
+              0.0
+            ]
+          }
+        }
+      }
+    },
+    "nonpositive": {
+      "source_count": 5,
+      "offspring_final_survival_did": {
+        "positive_count": 0,
+        "negative_count": 5,
+        "zero_count": 0,
+        "mean": -0.07935315215926238,
+        "values": [
+          -0.09930859030385097,
+          -0.11448580510565112,
+          -0.13627886387240506,
+          -0.03559565330865777,
+          -0.011096848205746968
+        ]
+      },
+      "mean_birth_alive_population_did": {
+        "positive_count": 1,
+        "negative_count": 4,
+        "zero_count": 0,
+        "mean": -1.1052217303697518,
+        "values": [
+          1.0319833405141452,
+          -0.9433094049985158,
+          -1.7375321037115299,
+          -1.6912265404417894,
+          -2.186023943211069
+        ]
+      },
+      "mean_death_alive_population_pre_did": {
+        "positive_count": 2,
+        "negative_count": 3,
+        "zero_count": 0,
+        "mean": -0.2660266388682885,
+        "values": [
+          2.720845070422527,
+          -3.0081872727034096,
+          -1.0129325372614062,
+          3.19354169662833,
+          -3.2234001514274837
+        ]
+      },
+      "mean_death_latency_did": {
+        "positive_count": 1,
+        "negative_count": 4,
+        "zero_count": 0,
+        "mean": -3.280501268539241,
+        "values": [
+          -7.7129851330203465,
+          -3.44957330602492,
+          2.1786509631308277,
+          -5.098507664833363,
+          -2.3200912019484043
+        ]
+      },
+      "age_bands": {
+        "0-8": {
+          "death_fraction_did": {
+            "positive_count": 0,
+            "negative_count": 0,
+            "zero_count": 5,
+            "mean": 0.0,
+            "values": [
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0
+            ]
+          },
+          "energy_cause_fraction_did": {
+            "positive_count": 0,
+            "negative_count": 0,
+            "zero_count": 5,
+            "mean": 0.0,
+            "values": [
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0
+            ]
+          },
+          "integrity_cause_fraction_did": {
+            "positive_count": 0,
+            "negative_count": 0,
+            "zero_count": 5,
+            "mean": 0.0,
+            "values": [
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0
+            ]
+          },
+          "max_age_cause_fraction_did": {
+            "positive_count": 0,
+            "negative_count": 0,
+            "zero_count": 5,
+            "mean": 0.0,
+            "values": [
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0
+            ]
+          }
+        },
+        "9-16": {
+          "death_fraction_did": {
+            "positive_count": 3,
+            "negative_count": 2,
+            "zero_count": 0,
+            "mean": 0.03265377808469133,
+            "values": [
+              0.09468653837195604,
+              0.07094620635723395,
+              0.02215518686106921,
+              -0.006618101526732478,
+              -0.017900939640070057
+            ]
+          },
+          "energy_cause_fraction_did": {
+            "positive_count": 3,
+            "negative_count": 2,
+            "zero_count": 0,
+            "mean": 0.03265377808469133,
+            "values": [
+              0.09468653837195604,
+              0.07094620635723395,
+              0.02215518686106921,
+              -0.006618101526732478,
+              -0.017900939640070057
+            ]
+          },
+          "integrity_cause_fraction_did": {
+            "positive_count": 0,
+            "negative_count": 0,
+            "zero_count": 5,
+            "mean": 0.0,
+            "values": [
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0
+            ]
+          },
+          "max_age_cause_fraction_did": {
+            "positive_count": 0,
+            "negative_count": 0,
+            "zero_count": 5,
+            "mean": 0.0,
+            "values": [
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0
+            ]
+          }
+        },
+        "17-32": {
+          "death_fraction_did": {
+            "positive_count": 5,
+            "negative_count": 0,
+            "zero_count": 0,
+            "mean": 0.09522098925961867,
+            "values": [
+              0.09665586719474636,
+              0.06814979460370363,
+              0.06600294558759462,
+              0.07994995200877553,
+              0.1653463869032732
+            ]
+          },
+          "energy_cause_fraction_did": {
+            "positive_count": 5,
+            "negative_count": 0,
+            "zero_count": 0,
+            "mean": 0.09522098925961867,
+            "values": [
+              0.09665586719474636,
+              0.06814979460370363,
+              0.06600294558759462,
+              0.07994995200877553,
+              0.1653463869032732
+            ]
+          },
+          "integrity_cause_fraction_did": {
+            "positive_count": 0,
+            "negative_count": 0,
+            "zero_count": 5,
+            "mean": 0.0,
+            "values": [
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0
+            ]
+          },
+          "max_age_cause_fraction_did": {
+            "positive_count": 0,
+            "negative_count": 0,
+            "zero_count": 5,
+            "mean": 0.0,
+            "values": [
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0
+            ]
+          }
+        },
+        ">=33": {
+          "death_fraction_did": {
+            "positive_count": 3,
+            "negative_count": 2,
+            "zero_count": 0,
+            "mean": 0.01309587389529392,
+            "values": [
+              0.05143745143745143,
+              0.04781947261663283,
+              0.24019539019539027,
+              -0.17852894528152263,
+              -0.0954439994914823
+            ]
+          },
+          "energy_cause_fraction_did": {
+            "positive_count": 3,
+            "negative_count": 2,
+            "zero_count": 0,
+            "mean": 0.01309587389529392,
+            "values": [
+              0.05143745143745143,
+              0.04781947261663283,
+              0.24019539019539027,
+              -0.17852894528152263,
+              -0.0954439994914823
+            ]
+          },
+          "integrity_cause_fraction_did": {
+            "positive_count": 0,
+            "negative_count": 0,
+            "zero_count": 5,
+            "mean": 0.0,
+            "values": [
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0
+            ]
+          },
+          "max_age_cause_fraction_did": {
+            "positive_count": 0,
+            "negative_count": 0,
+            "zero_count": 5,
+            "mean": 0.0,
+            "values": [
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0
+            ]
+          }
+        }
+      },
+      "acquisition_checkpoints": {
+        "1": {
+          "alive_after_fraction_did": {
+            "positive_count": 0,
+            "negative_count": 0,
+            "zero_count": 5,
+            "mean": 0.0,
+            "values": [
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0
+            ]
+          },
+          "attempt_fraction_did": {
+            "positive_count": 4,
+            "negative_count": 1,
+            "zero_count": 0,
+            "mean": 0.022324511985324084,
+            "values": [
+              -0.012742865349500407,
+              0.0376222847154678,
+              0.0569524098902351,
+              0.02475561724440649,
+              0.005035113426011428
+            ]
+          },
+          "success_fraction_did": {
+            "positive_count": 4,
+            "negative_count": 1,
+            "zero_count": 0,
+            "mean": 0.022324511985324084,
+            "values": [
+              -0.012742865349500407,
+              0.0376222847154678,
+              0.0569524098902351,
+              0.02475561724440649,
+              0.005035113426011428
+            ]
+          },
+          "parent_alive_fraction_did": {
+            "positive_count": 0,
+            "negative_count": 0,
+            "zero_count": 5,
+            "mean": 0.0,
+            "values": [
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0
+            ]
+          },
+          "parent_simultaneous_harvest_fraction_did": {
+            "positive_count": 1,
+            "negative_count": 4,
+            "zero_count": 0,
+            "mean": -0.010221142954680773,
+            "values": [
+              -0.02178556041115265,
+              0.01977312132617237,
+              -0.04449073461673969,
+              -0.000204640899708175,
+              -0.004397900171975722
+            ]
+          },
+          "mean_alive_population_did": {
+            "positive_count": 1,
+            "negative_count": 4,
+            "zero_count": 0,
+            "mean": -1.1731271820454652,
+            "values": [
+              1.0360661455448081,
+              -1.105307931943429,
+              -1.9482680039447757,
+              -1.5419128289083375,
+              -2.3062132909755917
+            ]
+          },
+          "mean_edge_delta_pre_did": {
+            "positive_count": 0,
+            "negative_count": 0,
+            "zero_count": 5,
+            "mean": 0.0,
+            "values": [
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0
+            ]
+          }
+        },
+        "2": {
+          "alive_after_fraction_did": {
+            "positive_count": 0,
+            "negative_count": 0,
+            "zero_count": 5,
+            "mean": 0.0,
+            "values": [
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0
+            ]
+          },
+          "attempt_fraction_did": {
+            "positive_count": 2,
+            "negative_count": 3,
+            "zero_count": 0,
+            "mean": -0.026452434982474203,
+            "values": [
+              -0.06568102949681896,
+              -0.042825770611603226,
+              0.06962362237471406,
+              0.04344938243046037,
+              -0.13682837960912325
+            ]
+          },
+          "success_fraction_did": {
+            "positive_count": 2,
+            "negative_count": 3,
+            "zero_count": 0,
+            "mean": -0.026452434982474203,
+            "values": [
+              -0.06568102949681896,
+              -0.042825770611603226,
+              0.06962362237471406,
+              0.04344938243046037,
+              -0.13682837960912325
+            ]
+          },
+          "parent_alive_fraction_did": {
+            "positive_count": 0,
+            "negative_count": 0,
+            "zero_count": 5,
+            "mean": 0.0,
+            "values": [
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0
+            ]
+          },
+          "parent_simultaneous_harvest_fraction_did": {
+            "positive_count": 4,
+            "negative_count": 1,
+            "zero_count": 0,
+            "mean": 0.026763114130299304,
+            "values": [
+              0.04923366107576643,
+              0.03592558366792009,
+              0.006171761280931665,
+              0.06523978038690692,
+              -0.02275521576002859
+            ]
+          },
+          "mean_alive_population_did": {
+            "positive_count": 1,
+            "negative_count": 4,
+            "zero_count": 0,
+            "mean": -0.4722452338080984,
+            "values": [
+              1.9055023923444878,
+              -0.7170841034138391,
+              -1.2355084217093122,
+              -0.9644679107471035,
+              -1.3496681255147251
+            ]
+          },
+          "mean_edge_delta_pre_did": {
+            "positive_count": 4,
+            "negative_count": 1,
+            "zero_count": 0,
+            "mean": 0.007820974264344522,
+            "values": [
+              -0.014109467745079367,
+              0.011202782286321662,
+              0.01741465555644499,
+              0.011306380594949983,
+              0.013290520629085343
+            ]
+          }
+        },
+        "3": {
+          "alive_after_fraction_did": {
+            "positive_count": 2,
+            "negative_count": 3,
+            "zero_count": 0,
+            "mean": -0.017590400213326186,
+            "values": [
+              -0.07942927760925744,
+              -0.025620695633459256,
+              0.013252890899949743,
+              -0.009334167011808003,
+              0.013179248287944034
+            ]
+          },
+          "attempt_fraction_did": {
+            "positive_count": 2,
+            "negative_count": 3,
+            "zero_count": 0,
+            "mean": -0.06453959312309496,
+            "values": [
+              -0.05212623410359479,
+              0.02648931209506647,
+              -0.16391486509133568,
+              0.028909085061391934,
+              -0.16205526357700273
+            ]
+          },
+          "success_fraction_did": {
+            "positive_count": 2,
+            "negative_count": 3,
+            "zero_count": 0,
+            "mean": -0.06453959312309496,
+            "values": [
+              -0.05212623410359479,
+              0.02648931209506647,
+              -0.16391486509133568,
+              0.028909085061391934,
+              -0.16205526357700273
+            ]
+          },
+          "parent_alive_fraction_did": {
+            "positive_count": 0,
+            "negative_count": 0,
+            "zero_count": 5,
+            "mean": 0.0,
+            "values": [
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0
+            ]
+          },
+          "parent_simultaneous_harvest_fraction_did": {
+            "positive_count": 3,
+            "negative_count": 2,
+            "zero_count": 0,
+            "mean": 0.028478903113310805,
+            "values": [
+              -0.007921828459942937,
+              0.05749927433773305,
+              0.05800569800569799,
+              0.05470506494632443,
+              -0.019893693263258516
+            ]
+          },
+          "mean_alive_population_did": {
+            "positive_count": 1,
+            "negative_count": 4,
+            "zero_count": 0,
+            "mean": -0.5428497423227299,
+            "values": [
+              1.871231240118263,
+              -0.542347592480283,
+              -1.3313490866432147,
+              -0.3891705954305138,
+              -2.3226126771779008
+            ]
+          },
+          "mean_edge_delta_pre_did": {
+            "positive_count": 3,
+            "negative_count": 2,
+            "zero_count": 0,
+            "mean": 0.0020831143337507116,
+            "values": [
+              -0.02303171255362057,
+              0.003562231295566827,
+              0.02482002434669584,
+              0.014103825938895177,
+              -0.00903879735878372
+            ]
+          }
+        }
+      },
+      "successful_acquisition_bins": {
+        "0": {
+          "available_source_count": 5,
+          "final_survival_did": {
+            "positive_count": 2,
+            "negative_count": 3,
+            "zero_count": 0,
+            "mean": -0.06470806508822484,
+            "values": [
+              -0.12863683079510416,
+              0.00011840484986266886,
+              -0.08195108984582672,
+              -0.14792948331469982,
+              0.03485867366464382
+            ]
+          }
+        },
+        "1": {
+          "available_source_count": 5,
+          "final_survival_did": {
+            "positive_count": 3,
+            "negative_count": 2,
+            "zero_count": 0,
+            "mean": -0.04968843515149485,
+            "values": [
+              0.06468678380443077,
+              -0.18445413282369805,
+              -0.36666666666666664,
+              0.15009501453163426,
+              0.08789682539682542
+            ]
+          }
+        },
+        "2": {
+          "available_source_count": 3,
+          "final_survival_did": {
+            "positive_count": 0,
+            "negative_count": 3,
+            "zero_count": 0,
+            "mean": -0.2474025974025974,
+            "values": [
+              -0.047619047619047505,
+              -0.6517857142857143,
+              -0.04280303030303034
+            ]
+          }
+        },
+        ">=3": {
+          "available_source_count": 0,
+          "final_survival_did": {
+            "positive_count": 0,
+            "negative_count": 0,
+            "zero_count": 0,
+            "mean": 0.0,
+            "values": []
+          }
+        }
+      }
+    }
+  },
+  "per_source": [
+    {
+      "seed": 466568027,
+      "sg25_final_positive_invasion_effect": -0.16196932794505625,
+      "capacity_saturation_ticks_positive": 0,
+      "capacity_saturation_ticks_sham": 0,
+      "offspring_final_survival_did": -0.09930859030385097,
+      "mean_birth_alive_population_did": 1.0319833405141452,
+      "mean_death_alive_population_pre_did": 2.720845070422527,
+      "mean_death_latency_did": -7.7129851330203465,
+      "age_bands": {
+        "0-8": {
+          "death_fraction_did": 0.0,
+          "energy_cause_fraction_did": 0.0,
+          "integrity_cause_fraction_did": 0.0,
+          "max_age_cause_fraction_did": 0.0
+        },
+        "9-16": {
+          "death_fraction_did": 0.09468653837195604,
+          "energy_cause_fraction_did": 0.09468653837195604,
+          "integrity_cause_fraction_did": 0.0,
+          "max_age_cause_fraction_did": 0.0
+        },
+        "17-32": {
+          "death_fraction_did": 0.09665586719474636,
+          "energy_cause_fraction_did": 0.09665586719474636,
+          "integrity_cause_fraction_did": 0.0,
+          "max_age_cause_fraction_did": 0.0
+        },
+        ">=33": {
+          "death_fraction_did": 0.05143745143745143,
+          "energy_cause_fraction_did": 0.05143745143745143,
+          "integrity_cause_fraction_did": 0.0,
+          "max_age_cause_fraction_did": 0.0
+        }
+      },
+      "acquisition_checkpoints": {
+        "1": {
+          "alive_after_fraction_did": 0.0,
+          "attempt_fraction_did": -0.012742865349500407,
+          "success_fraction_did": -0.012742865349500407,
+          "parent_alive_fraction_did": 0.0,
+          "parent_simultaneous_harvest_fraction_did": -0.02178556041115265,
+          "mean_alive_population_did": 1.0360661455448081,
+          "mean_edge_delta_pre_did": 0.0
+        },
+        "2": {
+          "alive_after_fraction_did": 0.0,
+          "attempt_fraction_did": -0.06568102949681896,
+          "success_fraction_did": -0.06568102949681896,
+          "parent_alive_fraction_did": 0.0,
+          "parent_simultaneous_harvest_fraction_did": 0.04923366107576643,
+          "mean_alive_population_did": 1.9055023923444878,
+          "mean_edge_delta_pre_did": -0.014109467745079367
+        },
+        "3": {
+          "alive_after_fraction_did": -0.07942927760925744,
+          "attempt_fraction_did": -0.05212623410359479,
+          "success_fraction_did": -0.05212623410359479,
+          "parent_alive_fraction_did": 0.0,
+          "parent_simultaneous_harvest_fraction_did": -0.007921828459942937,
+          "mean_alive_population_did": 1.871231240118263,
+          "mean_edge_delta_pre_did": -0.02303171255362057
+        }
+      },
+      "successful_acquisition_bins": {
+        "0": {
+          "all_cells_nonempty": true,
+          "final_survival_did": -0.12863683079510416
+        },
+        "1": {
+          "all_cells_nonempty": true,
+          "final_survival_did": 0.06468678380443077
+        },
+        "2": {
+          "all_cells_nonempty": true,
+          "final_survival_did": -0.047619047619047505
+        },
+        ">=3": {
+          "all_cells_nonempty": false,
+          "final_survival_did": null
+        }
+      }
+    },
+    {
+      "seed": 1391146362,
+      "sg25_final_positive_invasion_effect": 0.4114158965641417,
+      "capacity_saturation_ticks_positive": 0,
+      "capacity_saturation_ticks_sham": 0,
+      "offspring_final_survival_did": 0.10568989143476207,
+      "mean_birth_alive_population_did": 0.6941299497409972,
+      "mean_death_alive_population_pre_did": -0.05854657512871597,
+      "mean_death_latency_did": 0.02475815259790437,
+      "age_bands": {
+        "0-8": {
+          "death_fraction_did": 0.0,
+          "energy_cause_fraction_did": 0.0,
+          "integrity_cause_fraction_did": 0.0,
+          "max_age_cause_fraction_did": 0.0
+        },
+        "9-16": {
+          "death_fraction_did": 0.06526624744413903,
+          "energy_cause_fraction_did": 0.06526624744413903,
+          "integrity_cause_fraction_did": 0.0,
+          "max_age_cause_fraction_did": 0.0
+        },
+        "17-32": {
+          "death_fraction_did": -0.27249998570828327,
+          "energy_cause_fraction_did": -0.27249998570828327,
+          "integrity_cause_fraction_did": 0.0,
+          "max_age_cause_fraction_did": 0.0
+        },
+        ">=33": {
+          "death_fraction_did": -0.02568445141588427,
+          "energy_cause_fraction_did": -0.02568445141588427,
+          "integrity_cause_fraction_did": 0.0,
+          "max_age_cause_fraction_did": 0.0
+        }
+      },
+      "acquisition_checkpoints": {
+        "1": {
+          "alive_after_fraction_did": 0.0,
+          "attempt_fraction_did": -0.08502573251904208,
+          "success_fraction_did": -0.08502573251904208,
+          "parent_alive_fraction_did": 0.0,
+          "parent_simultaneous_harvest_fraction_did": 0.031132334807624784,
+          "mean_alive_population_did": 0.7491776198823601,
+          "mean_edge_delta_pre_did": 0.0
+        },
+        "2": {
+          "alive_after_fraction_did": 0.0,
+          "attempt_fraction_did": 0.00753070629633637,
+          "success_fraction_did": 0.00753070629633637,
+          "parent_alive_fraction_did": 0.0,
+          "parent_simultaneous_harvest_fraction_did": 0.0036816857894076405,
+          "mean_alive_population_did": 0.856476508309413,
+          "mean_edge_delta_pre_did": -0.011338391083109002
+        },
+        "3": {
+          "alive_after_fraction_did": -0.021933966085425638,
+          "attempt_fraction_did": -0.0395880033852644,
+          "success_fraction_did": -0.0395880033852644,
+          "parent_alive_fraction_did": 0.0,
+          "parent_simultaneous_harvest_fraction_did": 0.02261456942897777,
+          "mean_alive_population_did": 0.7614317538200766,
+          "mean_edge_delta_pre_did": -0.009773442336284736
+        }
+      },
+      "successful_acquisition_bins": {
+        "0": {
+          "all_cells_nonempty": true,
+          "final_survival_did": 0.19662297489763222
+        },
+        "1": {
+          "all_cells_nonempty": true,
+          "final_survival_did": 0.07535074987905177
+        },
+        "2": {
+          "all_cells_nonempty": true,
+          "final_survival_did": -0.2534759358288772
+        },
+        ">=3": {
+          "all_cells_nonempty": false,
+          "final_survival_did": null
+        }
+      }
+    },
+    {
+      "seed": 546152122,
+      "sg25_final_positive_invasion_effect": -0.030149202057131008,
+      "capacity_saturation_ticks_positive": 0,
+      "capacity_saturation_ticks_sham": 0,
+      "offspring_final_survival_did": -0.11448580510565112,
+      "mean_birth_alive_population_did": -0.9433094049985158,
+      "mean_death_alive_population_pre_did": -3.0081872727034096,
+      "mean_death_latency_did": -3.44957330602492,
+      "age_bands": {
+        "0-8": {
+          "death_fraction_did": 0.0,
+          "energy_cause_fraction_did": 0.0,
+          "integrity_cause_fraction_did": 0.0,
+          "max_age_cause_fraction_did": 0.0
+        },
+        "9-16": {
+          "death_fraction_did": 0.07094620635723395,
+          "energy_cause_fraction_did": 0.07094620635723395,
+          "integrity_cause_fraction_did": 0.0,
+          "max_age_cause_fraction_did": 0.0
+        },
+        "17-32": {
+          "death_fraction_did": 0.06814979460370363,
+          "energy_cause_fraction_did": 0.06814979460370363,
+          "integrity_cause_fraction_did": 0.0,
+          "max_age_cause_fraction_did": 0.0
+        },
+        ">=33": {
+          "death_fraction_did": 0.04781947261663283,
+          "energy_cause_fraction_did": 0.04781947261663283,
+          "integrity_cause_fraction_did": 0.0,
+          "max_age_cause_fraction_did": 0.0
+        }
+      },
+      "acquisition_checkpoints": {
+        "1": {
+          "alive_after_fraction_did": 0.0,
+          "attempt_fraction_did": 0.0376222847154678,
+          "success_fraction_did": 0.0376222847154678,
+          "parent_alive_fraction_did": 0.0,
+          "parent_simultaneous_harvest_fraction_did": 0.01977312132617237,
+          "mean_alive_population_did": -1.105307931943429,
+          "mean_edge_delta_pre_did": 0.0
+        },
+        "2": {
+          "alive_after_fraction_did": 0.0,
+          "attempt_fraction_did": -0.042825770611603226,
+          "success_fraction_did": -0.042825770611603226,
+          "parent_alive_fraction_did": 0.0,
+          "parent_simultaneous_harvest_fraction_did": 0.03592558366792009,
+          "mean_alive_population_did": -0.7170841034138391,
+          "mean_edge_delta_pre_did": 0.011202782286321662
+        },
+        "3": {
+          "alive_after_fraction_did": -0.025620695633459256,
+          "attempt_fraction_did": 0.02648931209506647,
+          "success_fraction_did": 0.02648931209506647,
+          "parent_alive_fraction_did": 0.0,
+          "parent_simultaneous_harvest_fraction_did": 0.05749927433773305,
+          "mean_alive_population_did": -0.542347592480283,
+          "mean_edge_delta_pre_did": 0.003562231295566827
+        }
+      },
+      "successful_acquisition_bins": {
+        "0": {
+          "all_cells_nonempty": true,
+          "final_survival_did": 0.00011840484986266886
+        },
+        "1": {
+          "all_cells_nonempty": true,
+          "final_survival_did": -0.18445413282369805
+        },
+        "2": {
+          "all_cells_nonempty": true,
+          "final_survival_did": -0.6517857142857143
+        },
+        ">=3": {
+          "all_cells_nonempty": false,
+          "final_survival_did": null
+        }
+      }
+    },
+    {
+      "seed": 1902577949,
+      "sg25_final_positive_invasion_effect": -0.25440728356690867,
+      "capacity_saturation_ticks_positive": 0,
+      "capacity_saturation_ticks_sham": 0,
+      "offspring_final_survival_did": -0.13627886387240506,
+      "mean_birth_alive_population_did": -1.7375321037115299,
+      "mean_death_alive_population_pre_did": -1.0129325372614062,
+      "mean_death_latency_did": 2.1786509631308277,
+      "age_bands": {
+        "0-8": {
+          "death_fraction_did": 0.0,
+          "energy_cause_fraction_did": 0.0,
+          "integrity_cause_fraction_did": 0.0,
+          "max_age_cause_fraction_did": 0.0
+        },
+        "9-16": {
+          "death_fraction_did": 0.02215518686106921,
+          "energy_cause_fraction_did": 0.02215518686106921,
+          "integrity_cause_fraction_did": 0.0,
+          "max_age_cause_fraction_did": 0.0
+        },
+        "17-32": {
+          "death_fraction_did": 0.06600294558759462,
+          "energy_cause_fraction_did": 0.06600294558759462,
+          "integrity_cause_fraction_did": 0.0,
+          "max_age_cause_fraction_did": 0.0
+        },
+        ">=33": {
+          "death_fraction_did": 0.24019539019539027,
+          "energy_cause_fraction_did": 0.24019539019539027,
+          "integrity_cause_fraction_did": 0.0,
+          "max_age_cause_fraction_did": 0.0
+        }
+      },
+      "acquisition_checkpoints": {
+        "1": {
+          "alive_after_fraction_did": 0.0,
+          "attempt_fraction_did": 0.0569524098902351,
+          "success_fraction_did": 0.0569524098902351,
+          "parent_alive_fraction_did": 0.0,
+          "parent_simultaneous_harvest_fraction_did": -0.04449073461673969,
+          "mean_alive_population_did": -1.9482680039447757,
+          "mean_edge_delta_pre_did": 0.0
+        },
+        "2": {
+          "alive_after_fraction_did": 0.0,
+          "attempt_fraction_did": 0.06962362237471406,
+          "success_fraction_did": 0.06962362237471406,
+          "parent_alive_fraction_did": 0.0,
+          "parent_simultaneous_harvest_fraction_did": 0.006171761280931665,
+          "mean_alive_population_did": -1.2355084217093122,
+          "mean_edge_delta_pre_did": 0.01741465555644499
+        },
+        "3": {
+          "alive_after_fraction_did": 0.013252890899949743,
+          "attempt_fraction_did": -0.16391486509133568,
+          "success_fraction_did": -0.16391486509133568,
+          "parent_alive_fraction_did": 0.0,
+          "parent_simultaneous_harvest_fraction_did": 0.05800569800569799,
+          "mean_alive_population_did": -1.3313490866432147,
+          "mean_edge_delta_pre_did": 0.02482002434669584
+        }
+      },
+      "successful_acquisition_bins": {
+        "0": {
+          "all_cells_nonempty": true,
+          "final_survival_did": -0.08195108984582672
+        },
+        "1": {
+          "all_cells_nonempty": true,
+          "final_survival_did": -0.36666666666666664
+        },
+        "2": {
+          "all_cells_nonempty": false,
+          "final_survival_did": null
+        },
+        ">=3": {
+          "all_cells_nonempty": false,
+          "final_survival_did": null
+        }
+      }
+    },
+    {
+      "seed": 551581054,
+      "sg25_final_positive_invasion_effect": 0.5978370007556204,
+      "capacity_saturation_ticks_positive": 0,
+      "capacity_saturation_ticks_sham": 0,
+      "offspring_final_survival_did": 0.12050533582673692,
+      "mean_birth_alive_population_did": -0.2584355389355011,
+      "mean_death_alive_population_pre_did": 2.416851955722379,
+      "mean_death_latency_did": -2.3199813352637264,
+      "age_bands": {
+        "0-8": {
+          "death_fraction_did": 0.0,
+          "energy_cause_fraction_did": 0.0,
+          "integrity_cause_fraction_did": 0.0,
+          "max_age_cause_fraction_did": 0.0
+        },
+        "9-16": {
+          "death_fraction_did": -0.06579162335012276,
+          "energy_cause_fraction_did": -0.06579162335012276,
+          "integrity_cause_fraction_did": 0.0,
+          "max_age_cause_fraction_did": 0.0
+        },
+        "17-32": {
+          "death_fraction_did": -0.007628772562824626,
+          "energy_cause_fraction_did": -0.007628772562824626,
+          "integrity_cause_fraction_did": 0.0,
+          "max_age_cause_fraction_did": 0.0
+        },
+        ">=33": {
+          "death_fraction_did": -0.2487833249725549,
+          "energy_cause_fraction_did": -0.2487833249725549,
+          "integrity_cause_fraction_did": 0.0,
+          "max_age_cause_fraction_did": 0.0
+        }
+      },
+      "acquisition_checkpoints": {
+        "1": {
+          "alive_after_fraction_did": 0.0,
+          "attempt_fraction_did": -0.050818200064356236,
+          "success_fraction_did": -0.050818200064356236,
+          "parent_alive_fraction_did": 0.0,
+          "parent_simultaneous_harvest_fraction_did": 0.08803882353515391,
+          "mean_alive_population_did": -0.2648676921409816,
+          "mean_edge_delta_pre_did": 0.0
+        },
+        "2": {
+          "alive_after_fraction_did": 0.0,
+          "attempt_fraction_did": -0.04651350949017646,
+          "success_fraction_did": -0.04651350949017646,
+          "parent_alive_fraction_did": 0.0,
+          "parent_simultaneous_harvest_fraction_did": 0.08168797702439068,
+          "mean_alive_population_did": 0.170368320415335,
+          "mean_edge_delta_pre_did": -0.009356989988665704
+        },
+        "3": {
+          "alive_after_fraction_did": 0.029152148664343902,
+          "attempt_fraction_did": 0.01910644438810838,
+          "success_fraction_did": 0.01910644438810838,
+          "parent_alive_fraction_did": 0.0,
+          "parent_simultaneous_harvest_fraction_did": 0.024084915492616377,
+          "mean_alive_population_did": 1.0833550489239485,
+          "mean_edge_delta_pre_did": -0.017372173490791912
+        }
+      },
+      "successful_acquisition_bins": {
+        "0": {
+          "all_cells_nonempty": true,
+          "final_survival_did": -0.048629227352631615
+        },
+        "1": {
+          "all_cells_nonempty": true,
+          "final_survival_did": 0.408576480990274
+        },
+        "2": {
+          "all_cells_nonempty": true,
+          "final_survival_did": 0.875
+        },
+        ">=3": {
+          "all_cells_nonempty": true,
+          "final_survival_did": 0.0
+        }
+      }
+    },
+    {
+      "seed": 386243388,
+      "sg25_final_positive_invasion_effect": -0.005665737535677229,
+      "capacity_saturation_ticks_positive": 0,
+      "capacity_saturation_ticks_sham": 0,
+      "offspring_final_survival_did": -0.03559565330865777,
+      "mean_birth_alive_population_did": -1.6912265404417894,
+      "mean_death_alive_population_pre_did": 3.19354169662833,
+      "mean_death_latency_did": -5.098507664833363,
+      "age_bands": {
+        "0-8": {
+          "death_fraction_did": 0.0,
+          "energy_cause_fraction_did": 0.0,
+          "integrity_cause_fraction_did": 0.0,
+          "max_age_cause_fraction_did": 0.0
+        },
+        "9-16": {
+          "death_fraction_did": -0.006618101526732478,
+          "energy_cause_fraction_did": -0.006618101526732478,
+          "integrity_cause_fraction_did": 0.0,
+          "max_age_cause_fraction_did": 0.0
+        },
+        "17-32": {
+          "death_fraction_did": 0.07994995200877553,
+          "energy_cause_fraction_did": 0.07994995200877553,
+          "integrity_cause_fraction_did": 0.0,
+          "max_age_cause_fraction_did": 0.0
+        },
+        ">=33": {
+          "death_fraction_did": -0.17852894528152263,
+          "energy_cause_fraction_did": -0.17852894528152263,
+          "integrity_cause_fraction_did": 0.0,
+          "max_age_cause_fraction_did": 0.0
+        }
+      },
+      "acquisition_checkpoints": {
+        "1": {
+          "alive_after_fraction_did": 0.0,
+          "attempt_fraction_did": 0.02475561724440649,
+          "success_fraction_did": 0.02475561724440649,
+          "parent_alive_fraction_did": 0.0,
+          "parent_simultaneous_harvest_fraction_did": -0.000204640899708175,
+          "mean_alive_population_did": -1.5419128289083375,
+          "mean_edge_delta_pre_did": 0.0
+        },
+        "2": {
+          "alive_after_fraction_did": 0.0,
+          "attempt_fraction_did": 0.04344938243046037,
+          "success_fraction_did": 0.04344938243046037,
+          "parent_alive_fraction_did": 0.0,
+          "parent_simultaneous_harvest_fraction_did": 0.06523978038690692,
+          "mean_alive_population_did": -0.9644679107471035,
+          "mean_edge_delta_pre_did": 0.011306380594949983
+        },
+        "3": {
+          "alive_after_fraction_did": -0.009334167011808003,
+          "attempt_fraction_did": 0.028909085061391934,
+          "success_fraction_did": 0.028909085061391934,
+          "parent_alive_fraction_did": 0.0,
+          "parent_simultaneous_harvest_fraction_did": 0.05470506494632443,
+          "mean_alive_population_did": -0.3891705954305138,
+          "mean_edge_delta_pre_did": 0.014103825938895177
+        }
+      },
+      "successful_acquisition_bins": {
+        "0": {
+          "all_cells_nonempty": true,
+          "final_survival_did": -0.14792948331469982
+        },
+        "1": {
+          "all_cells_nonempty": true,
+          "final_survival_did": 0.15009501453163426
+        },
+        "2": {
+          "all_cells_nonempty": false,
+          "final_survival_did": null
+        },
+        ">=3": {
+          "all_cells_nonempty": false,
+          "final_survival_did": null
+        }
+      }
+    },
+    {
+      "seed": 1004448851,
+      "sg25_final_positive_invasion_effect": 0.2034217288340412,
+      "capacity_saturation_ticks_positive": 0,
+      "capacity_saturation_ticks_sham": 0,
+      "offspring_final_survival_did": -0.039238903498563515,
+      "mean_birth_alive_population_did": 0.337684333758304,
+      "mean_death_alive_population_pre_did": 0.7769539284245184,
+      "mean_death_latency_did": -0.8263334704511145,
+      "age_bands": {
+        "0-8": {
+          "death_fraction_did": 0.0,
+          "energy_cause_fraction_did": 0.0,
+          "integrity_cause_fraction_did": 0.0,
+          "max_age_cause_fraction_did": 0.0
+        },
+        "9-16": {
+          "death_fraction_did": 0.056258236087957464,
+          "energy_cause_fraction_did": 0.056258236087957464,
+          "integrity_cause_fraction_did": 0.0,
+          "max_age_cause_fraction_did": 0.0
+        },
+        "17-32": {
+          "death_fraction_did": 0.003858024691358042,
+          "energy_cause_fraction_did": 0.003858024691358042,
+          "integrity_cause_fraction_did": 0.0,
+          "max_age_cause_fraction_did": 0.0
+        },
+        ">=33": {
+          "death_fraction_did": -0.0053366482159051265,
+          "energy_cause_fraction_did": -0.0053366482159051265,
+          "integrity_cause_fraction_did": 0.0,
+          "max_age_cause_fraction_did": 0.0
+        }
+      },
+      "acquisition_checkpoints": {
+        "1": {
+          "alive_after_fraction_did": 0.0,
+          "attempt_fraction_did": 0.03595427422726015,
+          "success_fraction_did": 0.03595427422726015,
+          "parent_alive_fraction_did": 0.0,
+          "parent_simultaneous_harvest_fraction_did": 0.06542683216320844,
+          "mean_alive_population_did": 0.20577975712815544,
+          "mean_edge_delta_pre_did": 0.0
+        },
+        "2": {
+          "alive_after_fraction_did": 0.0,
+          "attempt_fraction_did": -0.012710792229578965,
+          "success_fraction_did": -0.012710792229578965,
+          "parent_alive_fraction_did": 0.0,
+          "parent_simultaneous_harvest_fraction_did": 0.02583979604158937,
+          "mean_alive_population_did": 1.267285244509381,
+          "mean_edge_delta_pre_did": 0.00812903851881203
+        },
+        "3": {
+          "alive_after_fraction_did": -0.04459752321981425,
+          "attempt_fraction_did": -0.119294673334921,
+          "success_fraction_did": -0.119294673334921,
+          "parent_alive_fraction_did": 0.0,
+          "parent_simultaneous_harvest_fraction_did": 0.12709772167976496,
+          "mean_alive_population_did": 0.1257616892911102,
+          "mean_edge_delta_pre_did": -0.0027682307212937712
+        }
+      },
+      "successful_acquisition_bins": {
+        "0": {
+          "all_cells_nonempty": true,
+          "final_survival_did": -0.015210958759345833
+        },
+        "1": {
+          "all_cells_nonempty": true,
+          "final_survival_did": -0.15192362023998274
+        },
+        "2": {
+          "all_cells_nonempty": true,
+          "final_survival_did": 0.603921568627451
+        },
+        ">=3": {
+          "all_cells_nonempty": false,
+          "final_survival_did": null
+        }
+      }
+    },
+    {
+      "seed": 1565664966,
+      "sg25_final_positive_invasion_effect": 0.0,
+      "capacity_saturation_ticks_positive": 0,
+      "capacity_saturation_ticks_sham": 0,
+      "offspring_final_survival_did": -0.011096848205746968,
+      "mean_birth_alive_population_did": -2.186023943211069,
+      "mean_death_alive_population_pre_did": -3.2234001514274837,
+      "mean_death_latency_did": -2.3200912019484043,
+      "age_bands": {
+        "0-8": {
+          "death_fraction_did": 0.0,
+          "energy_cause_fraction_did": 0.0,
+          "integrity_cause_fraction_did": 0.0,
+          "max_age_cause_fraction_did": 0.0
+        },
+        "9-16": {
+          "death_fraction_did": -0.017900939640070057,
+          "energy_cause_fraction_did": -0.017900939640070057,
+          "integrity_cause_fraction_did": 0.0,
+          "max_age_cause_fraction_did": 0.0
+        },
+        "17-32": {
+          "death_fraction_did": 0.1653463869032732,
+          "energy_cause_fraction_did": 0.1653463869032732,
+          "integrity_cause_fraction_did": 0.0,
+          "max_age_cause_fraction_did": 0.0
+        },
+        ">=33": {
+          "death_fraction_did": -0.0954439994914823,
+          "energy_cause_fraction_did": -0.0954439994914823,
+          "integrity_cause_fraction_did": 0.0,
+          "max_age_cause_fraction_did": 0.0
+        }
+      },
+      "acquisition_checkpoints": {
+        "1": {
+          "alive_after_fraction_did": 0.0,
+          "attempt_fraction_did": 0.005035113426011428,
+          "success_fraction_did": 0.005035113426011428,
+          "parent_alive_fraction_did": 0.0,
+          "parent_simultaneous_harvest_fraction_did": -0.004397900171975722,
+          "mean_alive_population_did": -2.3062132909755917,
+          "mean_edge_delta_pre_did": 0.0
+        },
+        "2": {
+          "alive_after_fraction_did": 0.0,
+          "attempt_fraction_did": -0.13682837960912325,
+          "success_fraction_did": -0.13682837960912325,
+          "parent_alive_fraction_did": 0.0,
+          "parent_simultaneous_harvest_fraction_did": -0.02275521576002859,
+          "mean_alive_population_did": -1.3496681255147251,
+          "mean_edge_delta_pre_did": 0.013290520629085343
+        },
+        "3": {
+          "alive_after_fraction_did": 0.013179248287944034,
+          "attempt_fraction_did": -0.16205526357700273,
+          "success_fraction_did": -0.16205526357700273,
+          "parent_alive_fraction_did": 0.0,
+          "parent_simultaneous_harvest_fraction_did": -0.019893693263258516,
+          "mean_alive_population_did": -2.3226126771779008,
+          "mean_edge_delta_pre_did": -0.00903879735878372
+        }
+      },
+      "successful_acquisition_bins": {
+        "0": {
+          "all_cells_nonempty": true,
+          "final_survival_did": 0.03485867366464382
+        },
+        "1": {
+          "all_cells_nonempty": true,
+          "final_survival_did": 0.08789682539682542
+        },
+        "2": {
+          "all_cells_nonempty": true,
+          "final_survival_did": -0.04280303030303034
+        },
+        ">=3": {
+          "all_cells_nonempty": false,
+          "final_survival_did": null
+        }
+      }
+    }
+  ],
+  "interpretation_boundary": "The observer may localize when birth leverage is lost, but descriptive age/density/parent-overlap correlations do not qualify a causal lifecycle owner.",
+  "shared_runtime_changed": false
+}
