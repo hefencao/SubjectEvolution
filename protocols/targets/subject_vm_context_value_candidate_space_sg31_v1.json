@@ -5,19 +5,37 @@
   "parent_main_sha": "4c5fc163428240bc3c3b5dd890773636a52dac05",
   "scientific_question": "Starting from a neutral context/fact carrier scaffold with zero edge interpretation weights and zero node modulation ownership, can existing ordinary generic topology birth mutation alone reach both orientations of context-conditioned graph-owned Objective-Fact interpretation, without lifecycle selection, correct sign, threshold/bias helper, Action target, reward, or observer write-back?",
   "claim_scope": "ordinary generic graph-mutation candidate-space reachability / standing variation only; not lifecycle selection, evolved value, adaptive value sign, or general value-system qualification",
-  "experiment_source_sha256": "6cbcdfba4a0a55c8d5f0c377ac440a13ad100f36219a65c33a562a4acf0e6e45",
+  "experiment_source_sha256": "7907d8944aa4d920867cbe02e5ebab0c2855d857b7cda0723b17c977a3b27140",
   "config_file": "mvp_short_subject_vm_thought_event_t8_chain_dynamics.json",
   "config_file_sha256": "1ff687d96bffedef865e6ab7d7f6ccad82929c20f8d224d8018befac7a21e95b",
   "formal_seed_derivation": "first 31 bits of sha256('SG31|formal|4c5fc163428240bc3c3b5dd890773636a52dac05|source_index')",
-  "formal_seeds": [506044606, 1728302849, 1121973685, 62992162, 1360177989, 1994223123, 1839569640, 170156517],
+  "formal_seeds": [
+    506044606,
+    1728302849,
+    1121973685,
+    62992162,
+    1360177989,
+    1994223123,
+    1839569640,
+    170156517
+  ],
   "development_exclusions": {
-    "seeds": [31001, 31002],
+    "seeds": [
+      31001,
+      31002
+    ],
     "study_sha256": "d86a6976b24e3e1d504c1f43631db31145a03ec441042652df093f3bb18bcdf5"
   },
   "parameters": {
     "lineages": 64,
     "replacement_generations": 8,
-    "context_grid": [0.1, 0.3, 0.5, 0.7, 0.9],
+    "context_grid": [
+      0.1,
+      0.3,
+      0.5,
+      0.7,
+      0.9
+    ],
     "objective_fact_value": 1.0,
     "mutation_probability": 0.75,
     "field_mutation_probability": 0.65,
