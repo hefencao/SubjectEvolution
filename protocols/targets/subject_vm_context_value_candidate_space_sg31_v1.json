@@ -5,7 +5,7 @@
   "parent_main_sha": "4c5fc163428240bc3c3b5dd890773636a52dac05",
   "scientific_question": "Starting from a neutral context/fact carrier scaffold with zero edge interpretation weights and zero node modulation ownership, can existing ordinary generic topology birth mutation alone reach both orientations of context-conditioned graph-owned Objective-Fact interpretation, without lifecycle selection, correct sign, threshold/bias helper, Action target, reward, or observer write-back?",
   "claim_scope": "ordinary generic graph-mutation candidate-space reachability / standing variation only; not lifecycle selection, evolved value, adaptive value sign, or general value-system qualification",
-  "experiment_source_sha256": "7907d8944aa4d920867cbe02e5ebab0c2855d857b7cda0723b17c977a3b27140",
+  "experiment_source_sha256": "7ecb83a8df0d0fab6b4df8cec6c40c2d74d76ae40d5ab2c5e034ff08ab52d066",
   "config_file": "mvp_short_subject_vm_thought_event_t8_chain_dynamics.json",
   "config_file_sha256": "1ff687d96bffedef865e6ab7d7f6ccad82929c20f8d224d8018befac7a21e95b",
   "formal_seed_derivation": "first 31 bits of sha256('SG31|formal|4c5fc163428240bc3c3b5dd890773636a52dac05|source_index')",
