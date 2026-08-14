@@ -1021,7 +1021,10 @@ def run(
     output_root.mkdir(parents=True, exist_ok=True)
     if plan_path.exists():
         existing_plan = json.loads(plan_path.read_text(encoding="utf-8"))
-        if existing_plan != plan:
+        # JSON round-tripping converts tuple-valued dataclass fields (notably
+        # seeds) to lists.  Resume identity is therefore the canonical plan
+        # digest, not Python container-type equality.
+        if existing_plan.get("plan_sha256") != plan.get("plan_sha256"):
             raise ValueError("SG-30 resume output belongs to a different execution plan")
     else:
         _write_atomic_json(plan_path, plan)
