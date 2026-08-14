@@ -1,0 +1,38 @@
+{
+  "schema": "se-subject-vm-staggered-joint-value-formation-sg17-development-hold-v1",
+  "status": "DEVELOPMENT-HOLD-JOINT-CONTROLLED-CONTEXT-COUPLING-UNIDENTIFIABLE",
+  "formal_target_frozen": false,
+  "de_novo_arms_run": false,
+  "rejected_initial_temporal_compression": {
+    "seed": 28001,
+    "reason": "resource supply was time-compressed but per-Action HARVEST throughput was not; write-cut extinct, so joint opportunity comparison was not interpretable",
+    "intact_final_alive": 50,
+    "write_cut_final_alive": 0,
+    "intact_harvest_bias": 1.9605832815170288,
+    "intact_reproduce_bias": 0.05638211279176176,
+    "births_intact": 18,
+    "births_write_cut": 17,
+    "used_as_value_system_evidence": false
+  },
+  "throughput_conserved_joint_control": {
+    "seed": 28011,
+    "acquisition_harvest_rate": 1.2,
+    "intact_harvest_bias": 2.000070145053248,
+    "intact_reproduce_bias": 0.011041241412561747,
+    "write_cut_harvest_bias": 0.0,
+    "write_cut_reproduce_bias": 0.0,
+    "acquisition_success_ratio": 5.679945054945055,
+    "birth_ratio": 0.3208955223880597,
+    "births_intact": 43,
+    "births_write_cut": 134,
+    "final_alive_intact": 62,
+    "final_alive_write_cut": 50
+  },
+  "diagnosis": "Both controlled value channels write, but lifetime preference is expressed as context-global Action bias; strong acquisition preference remains active during reproduction season and suppresses REPRODUCE probability. The next gate is context-conditioned policy coupling using existing objective input ports and ordinary edge plasticity, not de-novo value selection.",
+  "forbidden_rescues": [
+    "learning-rate tuning",
+    "readout-gate tuning",
+    "season/resource threshold tuning",
+    "running de-novo despite failed controlled gate"
+  ]
+}

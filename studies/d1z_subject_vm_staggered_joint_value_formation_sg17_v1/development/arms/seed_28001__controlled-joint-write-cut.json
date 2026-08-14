@@ -1,0 +1,137 @@
+{
+  "schema": "se-subject-vm-staggered-joint-value-formation-sg17-arm-v1",
+  "seed": 28001,
+  "arm": "controlled-joint-write-cut",
+  "controlled_value": true,
+  "evolve_readout": false,
+  "write_cut": true,
+  "founder_gate_vectors": [
+    [
+      1.0,
+      1.0,
+      0.0
+    ],
+    [
+      1.0,
+      1.0,
+      0.0
+    ],
+    [
+      1.0,
+      1.0,
+      0.0
+    ],
+    [
+      1.0,
+      1.0,
+      0.0
+    ]
+  ],
+  "resource_schedule_exact_every_tick": true,
+  "acquisition_ticks": 75,
+  "reproduction_ticks": 75,
+  "final_alive": 0,
+  "total_births": 17,
+  "total_deaths": 65,
+  "acquisition_harvest_attempts": 176,
+  "acquisition_harvest_successes": 176,
+  "off_acquisition_harvest_attempts": 505,
+  "season_reproduce_attempts": 17,
+  "season_reproduce_successes": 17,
+  "off_season_reproduce_attempts": 0,
+  "neutral_parent_mutation_supply": {
+    "acquisition": {
+      "count": 0,
+      "positive": 0,
+      "negative": 0,
+      "zero": 0,
+      "positive_fraction_nonzero": 0.0,
+      "mean": 0.0
+    },
+    "reproduction": {
+      "count": 0,
+      "positive": 0,
+      "negative": 0,
+      "zero": 0,
+      "positive_fraction_nonzero": 0.0,
+      "mean": 0.0
+    },
+    "distractor": {
+      "count": 0,
+      "positive": 0,
+      "negative": 0,
+      "zero": 0,
+      "positive_fraction_nonzero": 0.0,
+      "mean": 0.0
+    }
+  },
+  "zero_locus_mutation_supply": {
+    "acquisition": {
+      "count": 0,
+      "positive": 0,
+      "negative": 0,
+      "zero": 0,
+      "positive_fraction_nonzero": 0.0,
+      "mean": 0.0
+    },
+    "reproduction": {
+      "count": 0,
+      "positive": 0,
+      "negative": 0,
+      "zero": 0,
+      "positive_fraction_nonzero": 0.0,
+      "mean": 0.0
+    },
+    "distractor": {
+      "count": 0,
+      "positive": 0,
+      "negative": 0,
+      "zero": 0,
+      "positive_fraction_nonzero": 0.0,
+      "mean": 0.0
+    }
+  },
+  "mutation_site_counts": {
+    "acquisition": 0,
+    "reproduction": 0,
+    "distractor": 0,
+    "other": 0
+  },
+  "final_acquisition_readout": {
+    "count": 0,
+    "positive": 0,
+    "negative": 0,
+    "zero": 0,
+    "positive_fraction_nonzero": 0.0,
+    "mean": 0.0
+  },
+  "final_reproduction_readout": {
+    "count": 0,
+    "positive": 0,
+    "negative": 0,
+    "zero": 0,
+    "positive_fraction_nonzero": 0.0,
+    "mean": 0.0
+  },
+  "final_distractor_readout": {
+    "count": 0,
+    "positive": 0,
+    "negative": 0,
+    "zero": 0,
+    "positive_fraction_nonzero": 0.0,
+    "mean": 0.0
+  },
+  "final_joint_readout": {
+    "count": 0,
+    "both_nonzero": 0,
+    "joint_positive": 0,
+    "joint_positive_fraction_both_nonzero": 0.0
+  },
+  "final_mean_harvest_learned_bias": 0.0,
+  "final_mean_reproduce_learned_bias": 0.0,
+  "final_joint_positive_mean_harvest_learned_bias": 0.0,
+  "final_joint_positive_mean_reproduce_learned_bias": 0.0,
+  "distractor_observations": 4795,
+  "distractor_nonzero_observations": 0,
+  "action_trajectory_fingerprint": "68827a88976402de50853a7f535f272742de567064d82dc18dee05dc0b6a1c52"
+}

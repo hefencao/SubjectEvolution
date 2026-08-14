@@ -862,3 +862,11 @@ SG-16 只关闭 SG-15 的 opportunity/selection-pressure identifiability，不�
 - target SHA-256：`9db42a84e144535d55a4a3b05940752240982f3707b706b7180a38328007dd98`；
 - formal report SHA-256：`6939938f37e6c067fb678efbca15a94ca561cdccb5bf055835e37103af0df5de`；
 - formal assessment SHA-256：`c5e74df189e33d064156b5edf569bf3e8abfba80e34239cfa8e7b63ef3823271`。
+
+## SG-17：staggered joint opportunity controlled-health development HOLD
+
+SG-17 试图在 SG-16 已资格化的短 reproduction season 上，把 acquisition 也改成 outcome-blind、非重叠的短 resource0 opportunity，再恢复 joint controlled middleware。第一版 seed `28001` 虽把 4-tick resource supply 聚合成 1-tick pulse，却遗漏 per-Action `harvest_rate` 的时间压缩，write-cut final alive=`0`；该 attempt 明确作为 fixture-throughput confound 拒绝，不用于 value-system 结论。
+
+随后只做一次物理等价校正：resource pulse=`22.4=5.6×4`，窗口 `harvest_rate=1.2=0.3×4`，保持 4-tick cycle 的资源供给和单个成功 HARVEST throughput 同量纲；learning rate、readout gate、reproduction season/threshold/cost 与 horizon 均不改。seed `28011` 的 joint controlled intact 中 HARVEST learned bias=`+2.0000701451`、REPRODUCE learned bias=`+0.0110412414`，write-cut 两者为 `0`，因此 feedback write 本身仍健康；acquisition-window HARVEST success=`4135 vs 728`，但 accepted births=`43 vs 134`。强 acquisition lifetime bias 在 reproduction season 仍占据 categorical probability mass，导致两个不同机会不能由 context-global Action bias 同时健康表达。
+
+因此冻结 `DEVELOPMENT-HOLD-JOINT-CONTROLLED-CONTEXT-COUPLING-UNIDENTIFIABLE`；de-novo arms **未运行**、formal target **未冻结**。合法下一步不是再调 opportunity/value/learning 参数，而是先验证仓库已有 `local-resource-ratio-0`、`body-fertility` objective input port + ordinary graph edge plasticity 能否形成 context-conditioned HARVEST/REPRODUCE coupling。只有 controlled context-specific learner 过门后，才恢复 neutral-founder joint value selection。
