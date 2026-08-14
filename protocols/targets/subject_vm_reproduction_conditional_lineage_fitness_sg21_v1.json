@@ -1,0 +1,25 @@
+{
+  "schema": "se-subject-vm-reproduction-conditional-lineage-fitness-sg21-target-v1",
+  "baseline_main": "f2cc147da23be937053bbf4b36ab7782a8d4d408",
+  "formal_seeds": [
+    1842649694,
+    733982751,
+    1204571801,
+    455174328,
+    1632038417,
+    987456201,
+    1324906543,
+    608135977
+  ],
+  "experiment_source": "src/se/experiments/subject_vm_reproduction_conditional_lineage_fitness_sg21.py",
+  "experiment_source_sha256": "4be5f2ef14810ce241db62d1e76d12299dbbcc53c9513f8ee04a6633baa07c20",
+  "qualification": {
+    "minimum_positive_birth_effect_sources": 6,
+    "minimum_mean_log_birth_effect": 0.1,
+    "minimum_positive_expansion_effect_sources": 6,
+    "minimum_mean_log_expansion_effect": 0.1
+  },
+  "scientific_question": "Does a positive reproduction value locus add net lineage fitness conditional on an acquisition-positive background, beyond its proximate birth leverage?",
+  "mutation_enabled": false,
+  "observer_group_affects_subject": false
+}

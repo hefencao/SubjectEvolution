@@ -1,0 +1,92 @@
+{
+  "schema": "se-subject-vm-reproduction-conditional-lineage-fitness-sg21-study-v1",
+  "seed": 31102,
+  "arms": {
+    "mixed-acquisition-only-vs-joint-positive": {
+      "schema": "se-subject-vm-reproduction-conditional-lineage-fitness-sg21-arm-v1",
+      "seed": 31102,
+      "arm": "mixed-acquisition-only-vs-joint-positive",
+      "schedule_exact": true,
+      "founder_counts": {
+        "A": 24,
+        "B": 24
+      },
+      "birth_counts": {
+        "A": 122,
+        "B": 163
+      },
+      "final_alive_by_group": {
+        "A": 58,
+        "B": 64
+      },
+      "final_expansion_by_group": {
+        "A": 2.4166666666666665,
+        "B": 2.6666666666666665
+      },
+      "B_over_A_final_expansion_ratio": 1.103448275862069,
+      "B_over_A_birth_ratio": 1.3360655737704918,
+      "final_mean_acquisition_edge_delta": {
+        "A": 1.9126060569080814,
+        "B": 2.078793844295433
+      },
+      "final_mean_reproduction_edge_delta": {
+        "A": 0.04668512866543285,
+        "B": 0.5175236280047102
+      },
+      "final_mean_reproduction_readout_gate": {
+        "A": 0.0,
+        "B": 1.0
+      },
+      "mutation_enabled": false,
+      "observer_group_affects_subject": false,
+      "shared_runtime_changed": false
+    },
+    "sham-acquisition-only-vs-acquisition-only": {
+      "schema": "se-subject-vm-reproduction-conditional-lineage-fitness-sg21-arm-v1",
+      "seed": 31102,
+      "arm": "sham-acquisition-only-vs-acquisition-only",
+      "schedule_exact": true,
+      "founder_counts": {
+        "A": 24,
+        "B": 24
+      },
+      "birth_counts": {
+        "A": 133,
+        "B": 142
+      },
+      "final_alive_by_group": {
+        "A": 61,
+        "B": 64
+      },
+      "final_expansion_by_group": {
+        "A": 2.5416666666666665,
+        "B": 2.6666666666666665
+      },
+      "B_over_A_final_expansion_ratio": 1.0491803278688525,
+      "B_over_A_birth_ratio": 1.0676691729323309,
+      "final_mean_acquisition_edge_delta": {
+        "A": 1.9639663850186302,
+        "B": 1.9011551183648407
+      },
+      "final_mean_reproduction_edge_delta": {
+        "A": 0.04984022799085398,
+        "B": 0.046669585826748516
+      },
+      "final_mean_reproduction_readout_gate": {
+        "A": 0.0,
+        "B": 0.0
+      },
+      "mutation_enabled": false,
+      "observer_group_affects_subject": false,
+      "shared_runtime_changed": false
+    }
+  },
+  "diagnostic": {
+    "mixed_B_over_A_expansion": 1.103448275862069,
+    "mixed_B_over_A_births": 1.3360655737704918,
+    "sham_B_over_A_expansion": 1.0491803278688525,
+    "sham_B_over_A_births": 1.0676691729323309,
+    "difference_in_log_expansion": 0.05043085362689185,
+    "difference_in_log_births": 0.22425122669399877
+  }
+}

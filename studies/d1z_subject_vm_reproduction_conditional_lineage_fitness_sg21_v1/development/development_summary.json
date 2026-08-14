@@ -1,0 +1,26 @@
+{
+  "schema": "sg21-development-summary-v1",
+  "seeds": [
+    31101,
+    31102
+  ],
+  "records": [
+    {
+      "mixed_B_over_A_expansion": 0.9538461538461539,
+      "mixed_B_over_A_births": 1.2125984251968505,
+      "sham_B_over_A_expansion": 1.0793650793650795,
+      "sham_B_over_A_births": 1.0223880597014925,
+      "difference_in_log_expansion": -0.12362586363511965,
+      "difference_in_log_births": 0.17062439007782443
+    },
+    {
+      "mixed_B_over_A_expansion": 1.103448275862069,
+      "mixed_B_over_A_births": 1.3360655737704918,
+      "sham_B_over_A_expansion": 1.0491803278688525,
+      "sham_B_over_A_births": 1.0676691729323309,
+      "difference_in_log_expansion": 0.05043085362689185,
+      "difference_in_log_births": 0.22425122669399877
+    }
+  ],
+  "interpretation": "Both development seeds show positive sham-corrected birth effect, while final descendant expansion is not consistently positive. Formal separates proximate birth leverage from net lineage fitness without ecology tuning."
+}
