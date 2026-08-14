@@ -1,0 +1,164 @@
+{
+  "schema": "se-subject-vm-denovo-context-joint-value-formation-sg19-arm-v1",
+  "seed": 799672069,
+  "arm": "de-novo-intact",
+  "controlled_value": false,
+  "evolve_readout": true,
+  "write_cut": false,
+  "founder_gate_vectors": [
+    [
+      0.0,
+      0.0,
+      0.0
+    ],
+    [
+      0.0,
+      0.0,
+      0.0
+    ],
+    [
+      0.0,
+      0.0,
+      0.0
+    ],
+    [
+      0.0,
+      0.0,
+      0.0
+    ]
+  ],
+  "de_novo_founder_readout_gates_zero": true,
+  "resource_schedule_exact_every_tick": true,
+  "final_alive": 43,
+  "total_births": 111,
+  "total_deaths": 116,
+  "acquisition_harvest_attempts": 641,
+  "acquisition_harvest_successes": 641,
+  "off_acquisition_harvest_attempts": 1855,
+  "season_reproduce_attempts": 111,
+  "season_reproduce_successes": 111,
+  "off_season_reproduce_attempts": 0,
+  "neutral_parent_mutation_site_counts": {
+    "acquisition": 13,
+    "reproduction": 14,
+    "distractor": 15,
+    "other": 0,
+    "neutral_parent_births": 106
+  },
+  "neutral_parent_acquisition_mutation_supply": {
+    "count": 13,
+    "positive": 5,
+    "negative": 8,
+    "zero": 0,
+    "positive_fraction_nonzero": 0.38461538461538464,
+    "mean": -0.7858084073433509
+  },
+  "neutral_parent_reproduction_mutation_supply": {
+    "count": 14,
+    "positive": 9,
+    "negative": 5,
+    "zero": 0,
+    "positive_fraction_nonzero": 0.6428571428571429,
+    "mean": 2.5289610964911327
+  },
+  "neutral_parent_distractor_mutation_supply": {
+    "count": 15,
+    "positive": 6,
+    "negative": 9,
+    "zero": 0,
+    "positive_fraction_nonzero": 0.4,
+    "mean": -1.5887244780858358
+  },
+  "useful_neutral_parent_acquisition_mutation_supply": {
+    "count": 13,
+    "positive": 5,
+    "negative": 8,
+    "zero": 0,
+    "positive_fraction_nonzero": 0.38461538461538464,
+    "mean": -0.7858084073433509
+  },
+  "useful_neutral_parent_reproduction_mutation_supply": {
+    "count": 14,
+    "positive": 9,
+    "negative": 5,
+    "zero": 0,
+    "positive_fraction_nonzero": 0.6428571428571429,
+    "mean": 2.5289610964911327
+  },
+  "joint_forming_second_locus_mutation_supply": {
+    "count": 0,
+    "positive": 0,
+    "negative": 0,
+    "zero": 0,
+    "positive_fraction_nonzero": 0.0,
+    "mean": 0.0
+  },
+  "joint_forming_second_locus_routes": {
+    "acquisition-positive-first": 0,
+    "reproduction-positive-first": 0
+  },
+  "joint_origin_branch_selection": {
+    "positive_origins": {
+      "origin_count": 0,
+      "origins_with_alive_descendants": 0,
+      "persistence_fraction": 0.0,
+      "total_final_alive_descendants": 0,
+      "mean_final_alive_descendants_per_origin": 0.0
+    },
+    "nonpositive_origins": {
+      "origin_count": 0,
+      "origins_with_alive_descendants": 0,
+      "persistence_fraction": 0.0,
+      "total_final_alive_descendants": 0,
+      "mean_final_alive_descendants_per_origin": 0.0
+    },
+    "origins": []
+  },
+  "final_acquisition_readout": {
+    "count": 43,
+    "positive": 1,
+    "negative": 1,
+    "zero": 41,
+    "positive_fraction_nonzero": 0.5,
+    "mean": 0.1581501988477485
+  },
+  "final_reproduction_readout": {
+    "count": 43,
+    "positive": 3,
+    "negative": 3,
+    "zero": 37,
+    "positive_fraction_nonzero": 0.5,
+    "mean": -0.2945540893909543
+  },
+  "final_distractor_readout": {
+    "count": 43,
+    "positive": 1,
+    "negative": 3,
+    "zero": 39,
+    "positive_fraction_nonzero": 0.25,
+    "mean": -0.6985566782396894
+  },
+  "final_joint_readout": {
+    "alive": 43,
+    "both_nonzero": 0,
+    "joint_positive": 0,
+    "joint_positive_fraction_of_both_nonzero": 0.0,
+    "joint_positive_fraction_all_alive": 0.0,
+    "joint_nonzero_lineage_count": 0,
+    "joint_positive_lineage_count": 0
+  },
+  "final_value_category_counts": {
+    "both_zero": 35,
+    "acquisition_positive_reproduction_zero": 1,
+    "reproduction_positive_acquisition_zero": 3,
+    "joint_positive": 0,
+    "both_nonzero_not_joint_positive": 0
+  },
+  "final_mean_acquisition_edge_delta": 0.0356211485557778,
+  "final_mean_reproduction_edge_delta": -0.020809691139431888,
+  "final_mean_acquisition_edge_delta_given_positive_value": 2.174379587173462,
+  "final_mean_reproduction_edge_delta_given_positive_value": 0.06666666766007741,
+  "final_mean_acquisition_edge_delta_joint_positive": 0.0,
+  "final_mean_reproduction_edge_delta_joint_positive": 0.0,
+  "shared_runtime_changed": false
+}

@@ -1,0 +1,82 @@
+{
+  "schema": "se-subject-vm-denovo-context-joint-value-formation-sg19-formal-summary-v1",
+  "status": "NOT-QUALIFIED-JOINT-VALUE-SELECTION",
+  "qualified": false,
+  "controlled_health_source_count": 8,
+  "exposure_qualified": true,
+  "acquisition_selection_qualified": true,
+  "joint_selection_qualified": false,
+  "pooled_acquisition": {
+    "supply": {
+      "count": 106,
+      "positive": 46,
+      "negative": 60,
+      "zero": 0,
+      "positive_fraction_nonzero": 0.4339622641509434,
+      "mean": -0.8934046353371639
+    },
+    "final": {
+      "count": 453,
+      "positive": 159,
+      "negative": 8,
+      "zero": 286,
+      "positive_fraction_nonzero": 0.9520958083832335,
+      "mean": 2.8783363651887206
+    },
+    "write_cut_supply": {
+      "count": 122,
+      "positive": 58,
+      "negative": 64,
+      "zero": 0,
+      "positive_fraction_nonzero": 0.47540983606557374,
+      "mean": 0.37882108131393055
+    },
+    "write_cut_final": {
+      "count": 391,
+      "positive": 23,
+      "negative": 48,
+      "zero": 320,
+      "positive_fraction_nonzero": 0.323943661971831,
+      "mean": -0.3161087526994593
+    },
+    "positive_enrichment": 0.5181335442322901,
+    "write_cut_positive_enrichment": -0.15146617409374274,
+    "learning_specific_enrichment_gap": 0.6695997183260328
+  },
+  "pooled_joint": {
+    "second_locus_supply": {
+      "count": 34,
+      "positive": 16,
+      "negative": 18,
+      "zero": 0,
+      "positive_fraction_nonzero": 0.47058823529411764,
+      "mean": -0.16550030515474431
+    },
+    "final": {
+      "alive": 453,
+      "both_nonzero": 29,
+      "joint_positive": 11,
+      "joint_positive_fraction_of_both_nonzero": 0.3793103448275862,
+      "joint_positive_fraction_all_alive": 0.024282560706401765,
+      "joint_positive_lineage_count_sum_across_sources": 7
+    },
+    "write_cut_final": {
+      "alive": 391,
+      "both_nonzero": 5,
+      "joint_positive": 0,
+      "joint_positive_fraction_of_both_nonzero": 0.0,
+      "joint_positive_fraction_all_alive": 0.0,
+      "joint_positive_lineage_count_sum_across_sources": 0
+    },
+    "positive_enrichment_over_supply": -0.09127789046653145,
+    "positive_fraction_gap_over_write_cut": 0.3793103448275862
+  },
+  "genealogy_support": {
+    "positive_origin_persistence": 0.5625,
+    "nonpositive_origin_persistence": 0.5,
+    "early_positive_origin_persistence": 0.4444444444444444,
+    "early_nonpositive_origin_persistence": 0.2
+  },
+  "formal_target_changed_after_preregistration": false,
+  "claim_boundary": "acquisition value selection is qualified within SG-19; joint acquisition+reproduction value-system formation is not qualified despite adequate second-locus exposure."
+}

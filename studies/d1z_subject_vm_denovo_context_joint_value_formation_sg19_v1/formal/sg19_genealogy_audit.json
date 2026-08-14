@@ -1,0 +1,174 @@
+{
+  "schema": "se-subject-vm-denovo-context-joint-value-formation-sg19-genealogy-audit-v1",
+  "observer_only": true,
+  "changes_subject_state": false,
+  "positive_joint_origins": {
+    "origin_count": 16,
+    "persistent_count": 9,
+    "persistence_fraction": 0.5625,
+    "total_final_alive_descendants": 11,
+    "mean_final_alive_descendants": 0.6875,
+    "median_origin_tick": 230.0,
+    "early_tick_le_240": {
+      "origin_count": 9,
+      "persistent_count": 4,
+      "persistence_fraction": 0.4444444444444444,
+      "total_final_alive_descendants": 6,
+      "mean_final_alive_descendants": 0.6666666666666666
+    }
+  },
+  "nonpositive_joint_origins": {
+    "origin_count": 18,
+    "persistent_count": 9,
+    "persistence_fraction": 0.5,
+    "total_final_alive_descendants": 10,
+    "mean_final_alive_descendants": 0.5555555555555556,
+    "median_origin_tick": 222.0,
+    "early_tick_le_240": {
+      "origin_count": 10,
+      "persistent_count": 2,
+      "persistence_fraction": 0.2,
+      "total_final_alive_descendants": 2,
+      "mean_final_alive_descendants": 0.2
+    }
+  },
+  "per_source": [
+    {
+      "seed": 1007181675,
+      "positive_origins": {
+        "origin_count": 1,
+        "origins_with_alive_descendants": 1,
+        "persistence_fraction": 1.0,
+        "total_final_alive_descendants": 1,
+        "mean_final_alive_descendants_per_origin": 1.0
+      },
+      "nonpositive_origins": {
+        "origin_count": 0,
+        "origins_with_alive_descendants": 0,
+        "persistence_fraction": 0.0,
+        "total_final_alive_descendants": 0,
+        "mean_final_alive_descendants_per_origin": 0.0
+      }
+    },
+    {
+      "seed": 1208317090,
+      "positive_origins": {
+        "origin_count": 0,
+        "origins_with_alive_descendants": 0,
+        "persistence_fraction": 0.0,
+        "total_final_alive_descendants": 0,
+        "mean_final_alive_descendants_per_origin": 0.0
+      },
+      "nonpositive_origins": {
+        "origin_count": 0,
+        "origins_with_alive_descendants": 0,
+        "persistence_fraction": 0.0,
+        "total_final_alive_descendants": 0,
+        "mean_final_alive_descendants_per_origin": 0.0
+      }
+    },
+    {
+      "seed": 1356117140,
+      "positive_origins": {
+        "origin_count": 0,
+        "origins_with_alive_descendants": 0,
+        "persistence_fraction": 0.0,
+        "total_final_alive_descendants": 0,
+        "mean_final_alive_descendants_per_origin": 0.0
+      },
+      "nonpositive_origins": {
+        "origin_count": 1,
+        "origins_with_alive_descendants": 0,
+        "persistence_fraction": 0.0,
+        "total_final_alive_descendants": 0,
+        "mean_final_alive_descendants_per_origin": 0.0
+      }
+    },
+    {
+      "seed": 1456999654,
+      "positive_origins": {
+        "origin_count": 5,
+        "origins_with_alive_descendants": 1,
+        "persistence_fraction": 0.2,
+        "total_final_alive_descendants": 1,
+        "mean_final_alive_descendants_per_origin": 0.2
+      },
+      "nonpositive_origins": {
+        "origin_count": 3,
+        "origins_with_alive_descendants": 3,
+        "persistence_fraction": 1.0,
+        "total_final_alive_descendants": 4,
+        "mean_final_alive_descendants_per_origin": 1.3333333333333333
+      }
+    },
+    {
+      "seed": 1486508829,
+      "positive_origins": {
+        "origin_count": 7,
+        "origins_with_alive_descendants": 5,
+        "persistence_fraction": 0.7142857142857143,
+        "total_final_alive_descendants": 7,
+        "mean_final_alive_descendants_per_origin": 1.0
+      },
+      "nonpositive_origins": {
+        "origin_count": 11,
+        "origins_with_alive_descendants": 4,
+        "persistence_fraction": 0.36363636363636365,
+        "total_final_alive_descendants": 4,
+        "mean_final_alive_descendants_per_origin": 0.36363636363636365
+      }
+    },
+    {
+      "seed": 690780948,
+      "positive_origins": {
+        "origin_count": 3,
+        "origins_with_alive_descendants": 2,
+        "persistence_fraction": 0.6666666666666666,
+        "total_final_alive_descendants": 2,
+        "mean_final_alive_descendants_per_origin": 0.6666666666666666
+      },
+      "nonpositive_origins": {
+        "origin_count": 3,
+        "origins_with_alive_descendants": 2,
+        "persistence_fraction": 0.6666666666666666,
+        "total_final_alive_descendants": 2,
+        "mean_final_alive_descendants_per_origin": 0.6666666666666666
+      }
+    },
+    {
+      "seed": 794516577,
+      "positive_origins": {
+        "origin_count": 0,
+        "origins_with_alive_descendants": 0,
+        "persistence_fraction": 0.0,
+        "total_final_alive_descendants": 0,
+        "mean_final_alive_descendants_per_origin": 0.0
+      },
+      "nonpositive_origins": {
+        "origin_count": 0,
+        "origins_with_alive_descendants": 0,
+        "persistence_fraction": 0.0,
+        "total_final_alive_descendants": 0,
+        "mean_final_alive_descendants_per_origin": 0.0
+      }
+    },
+    {
+      "seed": 799672069,
+      "positive_origins": {
+        "origin_count": 0,
+        "origins_with_alive_descendants": 0,
+        "persistence_fraction": 0.0,
+        "total_final_alive_descendants": 0,
+        "mean_final_alive_descendants_per_origin": 0.0
+      },
+      "nonpositive_origins": {
+        "origin_count": 0,
+        "origins_with_alive_descendants": 0,
+        "persistence_fraction": 0.0,
+        "total_final_alive_descendants": 0,
+        "mean_final_alive_descendants_per_origin": 0.0
+      }
+    }
+  ],
+  "interpretation": "positive joint-origin branches show a small pooled persistence advantage, stronger among earlier origins, while the preregistered final gate cross-section does not enrich joint-positive states. This is supporting evidence only because origin time differs and the formal qualification remains NOT-QUALIFIED-JOINT-VALUE-SELECTION. The next diagnostic should test mutation-load stability before changing mutation rate."
+}

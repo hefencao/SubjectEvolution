@@ -880,3 +880,14 @@ SG-17 已把多机会 controlled failure 收窄到 context-global Action bias：
 formal `8/8` 通过：acquisition-window HARVEST success intact/cut=`7.6555～9.3745×`，accepted births=`2.2541～3.3587×`；intact acquisition context-edge delta=`1.9246～2.0381`，reproduction context-edge delta=`0.3622～0.4865`，write-cut 两条 edge delta 全部 `0`。因此正式状态冻结为 `QUALIFIED-CONTEXT-CONDITIONED-JOINT-OPPORTUNITY-LEARNING-PREREQUISITE`。
 
 合法结论仅为：**当前 Subject Graph 已有的客观 context input + ordinary edge eligibility/plasticity 足以在两个非重叠 ecological opportunity 中同时表达 lifetime preference；SG-17 的 joint failure 是 context-global parameterization 的 task-identifiability 问题，不需要新增 feedback/value runtime。** fixed-positive middleware 仍不是 final value authority；该结果不资格 neutral-founder joint value formation。下一门才恢复 graph-owned readout mutation + lifecycle selection。
+
+
+## SG-19：de-novo context-conditioned joint value-system formation formal
+
+SG-19 严格复用 SG-18 已资格化的错峰 acquisition/reproduction opportunity 与 ordinary context→Action edge learning，不改 opportunity schedule、HARVEST throughput、learning rate、feedback/readout gate。controlled-value middleware 继续只作 health diagnostic；de-novo founders 的 acquisition/reproduction/distractor `node_modulation_gate` 全为 0，非零 ownership/sign 只能由 generic role-neutral topology birth mutation产生。context edges 的 base gate=0，只有 lifetime learned forward-gate delta。
+
+development seeds `29001/29002` 的两次 observer 增强均与原行为指标 bit-equivalent。development 显示 acquisition-positive first-locus selection 强，但 clean second-locus mutation仅 5～7 次/source，故 formal 在运行前冻结为 pooled exposure-first 资格：若 joint mutation supply不足只能判 `INCONCLUSIVE-JOINT-MUTATION-EXPOSURE`；只有 exposure 足够才判断 joint selection。formal target/source/config SHA 均在运行前冻结，8 个 formal seed 与 development 分离，32/32 arm 以显式 `--max-workers 4` resumable execution 完成。
+
+formal 结果：controlled health=`8/8`；pooled acquisition useful-neutral mutation supply=`106`（正/负=`46/60`，positive fraction=`0.43396`），final nonzero acquisition readout=`159/167` 正，positive fraction=`0.95210`，positive enrichment=`+0.51813`；matched write-cut enrichment=`-0.15147`，learning-specific gap=`+0.66960`，因此 acquisition selection 通过。joint clean second-locus mutation supply=`34`（正/负=`16/18`，positive fraction=`0.47059`），final both-nonzero survivor=`29`、joint-positive=`11`，positive fraction=`0.37931`；write-cut final both-nonzero=`5`、joint-positive=`0`。joint exposure prereg gate通过，但 final joint-positive 相对 supply enrichment=`-0.09128`，且 joint-positive lineage sum=`7`，未过 prereg selection gate。正式状态：`NOT-QUALIFIED-JOINT-VALUE-SELECTION`。
+
+observer-only genealogy audit 不改主体状态：positive joint-origin persistence=`9/16=0.5625`，nonpositive=`9/18=0.5`；只看 tick≤240 的 origin 为 `4/9=0.4444` vs `2/10=0.2`。这提示 positive joint mutation 可能有轻微 branch advantage，但 origin 出生时间不同且该指标未预注册，因此只能作为 root-cause supporting evidence，不能覆盖正式 negative。下一步先诊断 SG-14/19 为制造 mutation supply 使用的 every-birth `node_modulation_gate` mutation 是否形成 multi-locus mutation load；不得直接调低 mutation rate 救结果。
