@@ -237,6 +237,23 @@ def _disable_node(storage: SubjectVMStorage, *, row: int, node: int) -> int:
     return int(incident.size)
 
 
+def _mutated_retention(cfg: object, seed: int, stream: int, current: float) -> float:
+    """Role-neutral bounded mutation for the existing retained-state coefficient."""
+    low = float(cfg.retention_min)
+    high = float(cfg.retention_max)
+    std = float(cfg.retention_mutation_std)
+    proposal = float(np.clip(float(current) + std * _signed_unit(seed, stream), low, high))
+    if np.isclose(proposal, float(current), rtol=0.0, atol=1.0e-8):
+        step = max(std * 0.5, 1.0e-4)
+        if float(current) <= low + 1.0e-8:
+            proposal = min(high, low + step)
+        elif float(current) >= high - 1.0e-8:
+            proposal = max(low, high - step)
+        else:
+            proposal = min(high, float(current) + step)
+    return float(proposal)
+
+
 def _nonzero_gate(cfg: object, seed: int, stream: int, current: float = 0.0) -> float:
     proposal = float(current) + float(cfg.gate_mutation_std) * _signed_unit(seed, stream)
     proposal = float(np.clip(proposal, float(cfg.gate_min), float(cfg.gate_max)))
@@ -366,6 +383,17 @@ def _mutate_topology_row(
         storage.edge_delay[child_row, edge] = np.uint16(0 if zero_delay_valid and _draw(seed, 110) < 0.5 else 1)
         storage.edge_phase_mask[child_row, edge] = ACTIVATION_PHASE_MASK
         accounting.edge_routing_mutations += 1
+        changed_fields += 1
+
+    expressed = np.flatnonzero(storage.node_expressed[child_row])
+    if expressed.size and _draw(seed, 500) < float(cfg.node_retention_probability):
+        node = int(expressed[int(_draw(seed, 501) * expressed.size) % expressed.size])
+        storage.node_retention[child_row, node] = np.float32(
+            _mutated_retention(
+                cfg, seed, 502, float(storage.node_retention[child_row, node])
+            )
+        )
+        accounting.node_retention_mutations += 1
         changed_fields += 1
 
     expressed_edges = np.flatnonzero(storage.edge_expressed[child_row])

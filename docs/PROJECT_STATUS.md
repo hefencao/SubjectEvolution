@@ -4,7 +4,7 @@
 
 ## 当前迭代身份
 
-- 当前科学链已推进到 **SG-12C graph-owned modulation readout substrate control（bounded FULL `16/16` 已通过，当前可用 opt-in control）**；SG-11G4 static Action recoding / reversal negative、G5/G6 diagnosis 与 G8 exposure component 资格继续冻结。G9/G10/G11 三条 task-agnostic exposure/component development 路线均按 negative/HOLD 停止，未进入 main shared runtime；SG-12 已资格化 legacy `mean(expressed node_state)` 的 ownership coupling。SG-12A 已证明 opt-in fact-causal readout 可阻断 zero-fact Action-only lifetime write，同时保留由普通 graph gate 决定符号的 Objective-Fact modulation；shared config/runtime change 已完成 bounded FULL `15/15` 且晋升 main，当前可作为显式 opt-in architecture control；工程验证链继续保留 `12b18282` bounded-FULL impact guard。
+- 当前科学链已推进到 **SG-13 retained-state evolvability owner 候选（component 已资格，shared change 等待 bounded FULL）**。SG-12C graph-owned modulation readout 已完成 bounded FULL `16/16` 并作为当前 opt-in control；SG-11G4 reversal negative、G5/G6 diagnosis 与 G8 oracle exposure component 资格继续冻结。SG-12C 之后的 G14～G20 已分别排除/限制 lifetime output-coupling、即时 lose-shift、二元 affordance、现有 temporal mix/fast basis、两轴 factorial 与 effect-bearing eligibility ownership 等局部路线；这些 development HOLD 均未进入 main。新的架构审查确认 runtime/storage 已支持 retained operator 与 `node_retention`，但 generic birth topology evolution 无法从 zero lineage 产生非零 retention；SG-13 只补这一 role-neutral evolvability owner，不宣称已解决 G4 reversal。工程验证链继续保留 `12b18282` bounded-FULL impact guard。
 - 统一 Subject Graph 是当前被验证对象：observation / retained node state / Thought recall / ordinary feedback 进入同一 graph，graph 同时产生 Thought/Action，并由现有 policy eligibility + feedback plasticity 形成 lifetime learned deltas。
 - 探针/select 只能 observer-side 或用于“select 已知后的 downstream component”；不得参与 autonomous attribution / value / learning 本身。
 - `mean-expressed-v1` modulation 保持历史兼容默认，G0～G8 冻结结果不重解释；**SG-12 已独立证明该默认会让 non-value Action-feedback/computation state 在 zero Objective-Fact 下触发 lifetime update**。SG-12A 新增 opt-in `non-action-feedback-causal-subgraph-mean-v1`，只允许本 tick 非零基础 Objective-Fact 建立 modulation causal root；SG-12C `fact-causal-node-gated-readout-v1` 进一步以可遗传/可变 `node_modulation_gate` 显式拥有 readout，zero-gated downstream computation 不自动成为 co-owner；bounded FULL `16/16` 已通过。Objective-Fact 本身仍不是 good/bad label；该 schema 现在可作为显式 opt-in architecture control。single-latest/single-coordinate Thought recall 仍是当前有界 bootstrap，不等同 multi-head。
@@ -34,7 +34,9 @@ SubjectEvolution
 │           ├── [DONE-QUALIFIED-ARCH-CONTROL / FULL-PASSED] SG-12A fact-causal modulation readout：zero-fact Action-only write 被隔离；±fact 与 graph-gate sign control 保留；shared promotion 已完成 bounded FULL `15/15`
 │           ├── [HOLD-DEVELOPMENT] G13 fact-causal lose-shift：capacity-matched control 未保留 forward source health，treatment 未运行/未调参；HOLD 源码只在 exploration branch
 │           ├── [DONE-QUALIFIED-DIAGNOSTIC] SG-12B fact-causal descendant ownership：仅加 output-disconnected/non-plastic fact descendant 即可把同一 +fact modulation `+4→0`、lifetime write `16→0`
-│           └── [QUALIFIED-CONTROL] SG-12C graph-owned modulation readout：component control + storage/config/lifecycle bounded FULL `16/16` 已通过
+│           ├── [DONE-QUALIFIED-CONTROL / FULL-PASSED] SG-12C graph-owned modulation readout：component control + storage/config/lifecycle bounded FULL `16/16` 已通过
+│           ├── [HOLD-DEVELOPMENT] G14～G20 post-SG12C local routes：output lifetime plasticity / lose-shift / binary affordance / temporal recency / factorial / effect-bearing eligibility 均不足或拮抗；均未晋升 main
+│           └── [QUALIFIED-COMPONENT / FULL-PENDING] SG-13 retained-state evolvability owner：generic birth mutation 可产生非零 `node_retention` 并形成真实跨 tick retained state；shared config/lifecycle change 待 bounded FULL
 ├── [BRANCH-EXP]
 │   └── [FROZEN/HISTORY] T2～T29 等既有分支实验；完整结论只查 results ledger
 ├── [PARAM-EXP]
@@ -46,7 +48,7 @@ SubjectEvolution
 │   ├── [DONE-SUBSTRATE] SUBJ-OI1 / OM1 / OA1 ordinary interaction/action owners
 │   ├── [DONE] ThoughtEvent T1～T13、communication substrate、feedback ingress/plasticity 基础能力
 │   ├── [BLOCKED] multi-history / multi-head recall 与更一般 temporal memory
-│   └── [NEXT] 在 SG-12C graph-owned modulation readout 下重新审查 SG-11 endogenous exposure；仍不得与 temporal eligibility 同轮混合
+│   └── [NEXT] SG-13 若 FULL 通过，先做 G4 episode-boundary / retained-state continuity 的 task-identifiability control；不得把当前 G4 negative 扩张解释为 retained-state reversal failure
 ├── [ENGINEERING]
 │   ├── [DONE] test tier：FULL=core；research/hardware 分离
 │   ├── [DONE] shared-runtime impact guard：不能用 scoped/integration 代替 FULL
@@ -76,6 +78,14 @@ SG-12 随后做最小 diagnostic：两臂的 config/capacity、初始 categorica
 合法结论不是“Action feedback 不该存在”，而是：legacy `feedback routed by any nonzero feedback path → mean(all expressed node_state)` 把 **feedback routing、一般 graph computation 与 value modulation ownership** 混为同一件事。SG-12A 已以单一 readout 变更完成 architecture control，并通过 bounded FULL `15/15` 后晋升；G0～G8 的 fixed-mean 结果继续作为历史/compatibility baseline，不得用新 readout 反写旧资格。下一科学门重新回到 SG-11 endogenous alternative-Action exposure，仍不得与 temporal eligibility 同轮混合。
 
 SG-12A 之后从 clean main 重新尝试 G13 controlled lose-shift 时，capacity-matched control 在 treatment 尚未启用前 post-forward 已降至 `0.009307159885961258`，因此按预定门直接 HOLD。该异常不再来自 zero-fact Action-only state：G13 使用 SG-12A fact-causal schema。SG-12B 随后固定同一 +Objective-Fact、同一初始 policy/sampled Action 与同一 Action output path，只增加 1 个 `mirror=-fact interpretation`、output-disconnected、non-plastic zero-delay descendant；control modulation=`+4`、16 edge updates，mirror arm modulation=`0`、0 update。正式状态为 `QUALIFIED-FACT-CAUSAL-DESCENDANT-OWNERSHIP-COUPLING`。因此 SG-12A 只关闭“谁能建立 root”，尚未关闭“谁拥有 modulation readout”；下一门必须先解决 readout owner，而不是继续 exposure circuit。
+
+### SG-12C 之后：局部 reversal 路线收口与 SG-13 retained-state ownership
+
+SG-12C 解除 modulation readout ownership 污染后，G14～G20 逐项重新审查了 G6 两类瓶颈。G14 让既有 Action output coupling 获得 lifetime plasticity，机制实际产生 learned delta，但 reversal 比 control 更差；G15 在干净 readout 下的 adverse-value-conditioned lose-shift 只带来局部改善，仍未过冻结 reversal 门；G16 把 Action affordance 收缩到 recoding 的两个候选仍不能 reversal。G17 的既有 `slow+fast` temporal mix 与 G18 的 fast-only basis 都能改善 reversal、但单独不足；G19 预先分解后的 exposure × temporal 2×2 factorial 出现拮抗而非联合充分；G20 只让 nonzero objective-effect Action 拥有新增 policy mark，同样只强化 forward 饱和而不恢复 alternative exposure。上述路线均按 development HOLD 停止，未通过调参、延长 horizon 或 selector 救援。
+
+随后从 unified Subject Graph capability inventory 重新审查 temporal state。runtime/storage/checkpoint 已存在 `OP_RETAINED_LINEAR/TANH` 与结构字段 `node_retention`，activation 也真正使用 `retention × previous_state + input`；但 generic topology birth mutation 原先不会改变 `node_retention`，新节点又从 `0` 开始，因此 zero-retention lineage 无法通过自然 birth mutation 获得非零 retained coefficient。SG-13 只补这一通用 evolvability owner：role-neutral birth mutation 可以对现有 retained node 产生 bounded `node_retention` standing variation，默认概率为 `0`，旧 identity/语义保持兼容。component 中 control child 的 zero-input next-tick state=`0`，treatment child 自主获得 retention=`0.25` 后 next-tick state=`0.25`。这只资格化 **retained-state evolvability substrate**；shared config/lifecycle change 仍须 bounded FULL。
+
+SG-13 即使通过 FULL，也不能把 G4 reversal negative 改写为“retained memory 已失败”。G4 fixture 每 episode 会清空 graph node state / ThoughtEvent transient，且现有 G4 graph 没有非零 retained substrate，因此下一科学门应先做 episode-boundary/retained-state continuity 的 task-identifiability control：区分“需要跨 episode 的即时状态记忆”与“纯 lifetime parameter reversal”能力边界，再决定是否需要新的 exposure/credit mechanism。
 
 ### 当前不继续的路线
 

@@ -138,7 +138,7 @@ material-interest 与 transferred-knowledge 机制保留为固定认知比较基
 
 Subject VM 是一个由稳定主体拥有的、内部带分区的统一 node/edge graph。区域可以提供初始塑形偏置，但不是彼此独立的语义网络，也不构成对认知、角色、利益或价值的证据。
 
-当前图使用固定容量和有限状态；已有 opt-in、bounded、birth-time generic topology evolution，可对普通 node/edge structure 形成可遗传 standing variation。region-capacity evolution、developmental migration 与永久 retention 仍未获授权。
+当前图使用固定容量和有限状态；已有 opt-in、bounded、birth-time generic topology evolution，可对普通 node/edge structure 形成可遗传 standing variation，并可对既有结构字段 `node_retention` 产生 role-neutral 有界 standing variation。region-capacity evolution、developmental migration 与 transaction 意义上的永久 retention 仍未获授权。
 
 ### 7.2 Activation 边界
 

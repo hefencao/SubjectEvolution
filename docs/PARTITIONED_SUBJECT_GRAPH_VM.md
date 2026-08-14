@@ -271,7 +271,7 @@ VM 必须通过机械约束或测试保证：
 - delayed update；
 - development、duplication、deletion 与 repair。
 
-默认关闭的 role-neutral generic graph birth-evolution substrate允许 node expression/operator/activation-phase/generic input/Action output 与 ordinary edge expression/routing/gate/delay/bandwidth 按 stable parent/child identity 做有界 mutation。节点删除必须 neutralize incident edge 与该 node 的 specialized ingress；recall/feedback/signal/target 端口仍由各自 mutation owner 管理。`max_expressed_nodes/edges` 是 checkpoint/storage 硬边界，expressed node/edge 按数量承担 content-independent maintenance debit。region capacity migration/duplication 与更一般 addressing evolution 仍不属于当前通用机制。
+默认关闭的 role-neutral generic graph birth-evolution substrate允许 node expression/operator/activation-phase/generic input/Action output、`node_retention`、graph-owned `node_modulation_gate` 与 ordinary edge expression/routing/gate/delay/bandwidth 按 stable parent/child identity 做有界 mutation。`node_retention` 仍使用既有 `[0,1]` runtime 合法区间；其 mutation 默认概率为 `0`，只有显式 opt-in 才产生 standing variation。节点删除必须 neutralize incident edge 与该 node 的 specialized ingress；recall/feedback/signal/target 端口仍由各自 mutation owner 管理。`max_expressed_nodes/edges` 是 checkpoint/storage 硬边界，expressed node/edge 按数量承担 content-independent maintenance debit。region capacity migration/duplication 与更一般 addressing evolution 仍不属于当前通用机制。
 
 ## 11. 机制证据接口
 

@@ -1,8 +1,8 @@
 """Role-neutral bounded Subject Graph birth evolution and maintenance cost.
 
 SG-06A exposes generic graph structure as hereditary standing variation without
-assigning semantics to node positions, ports, modulation-readout gates, edge
-routes, outcomes, or action coordinates.  The module owns only accounting and content-independent physical
+assigning semantics to node positions, ports, retained-state coefficients,
+modulation-readout gates, edge routes, outcomes, or action coordinates.  The module owns only accounting and content-independent physical
 maintenance pricing; actual birth mutation is performed by ``lifecycle.py`` so
 it shares the existing stable-owner inheritance boundary.
 """
@@ -51,6 +51,7 @@ class SubjectVMTopologyEvolutionAccounting:
     node_input_mutations: int = 0
     node_output_mutations: int = 0
     node_modulation_mutations: int = 0
+    node_retention_mutations: int = 0
     edge_expression_mutations: int = 0
     edge_routing_mutations: int = 0
     edge_parameter_mutations: int = 0

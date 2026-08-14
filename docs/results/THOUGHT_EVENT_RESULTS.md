@@ -808,3 +808,11 @@ shared storage/config/lifecycle/runtime 变更随后通过 bounded FULL：`16/16
 component 状态冻结为 `QUALIFIED-GRAPH-OWNED-MODULATION-READOUT-SUBSTRATE-CONTROL`。合法结论是：**Subject Graph 可以用可遗传/可变的节点结构 gate 显式拥有 modulation readout，而不让每个 fact-causal downstream computation 自动成为 co-owner；Objective-Fact 仍只是 causal input，value sign 仍由 graph structure 决定。** 该结论不证明 evolution 已选择有效 readout，不资格 autonomous value/exposure；shared runtime/config/storage/lifecycle change 仍需 bounded FULL 后才可成为当前可用 architecture control。
 
 - result file SHA-256：`e240955d14bf90ce32e2dd181c715b733103bc20e43394d5db9648c4eac21d18`。
+
+## SG-13：retained-state 可演化参数 owner component
+
+SG-11G14～G20 对 post-SG-12C reversal 的多条局部路线继续给出 negative/partial：output-gate lifetime plasticity、binary affordance、effect-bearing eligibility ownership 未恢复 reversal；SG-12C lose-shift 与 existing fast temporal basis 各自只有部分改善，2×2 joint component 反而出现非加性/拮抗。因此不再继续调 exposure scale、temporal mix、decay 或 terminal ownership。重新审查统一 Subject Graph capability inventory 后发现一个更上游的真实 substrate 缺口：runtime/storage 已支持 retained operator 与 `node_retention`，但 generic topology birth evolution 过去没有 `node_retention` mutation owner，零 retention 谱系无法自然产生非零 retained-state coefficient。
+
+SG-13 只补该 role-neutral owner。确定性 component 中，zero-mutation control child retention=`0.0`，tick1 输入后 node state=`1.0`，下一 zero-input tick state=`0.0`；相同 parent/child identity 的 opt-in retention mutation 得到 child retention=`0.25`，下一 zero-input tick state=`0.25`。`node_retention` 本来就是 structural field，零 mutation 时非零 retention 精确遗传；mutation accounting=`1`，不读取 Action、feedback、value、outcome 或 node role。旧配置在新字段默认关闭时 canonical identity 不变。
+
+正式机制状态为 `QUALIFIED-RETENTION-EVOLVABILITY-SUBSTRATE-COMPONENT`。该结果只资格化“统一 Subject Graph 的 retained-state 参数现在能由 generic birth evolution 产生 standing variation”，不证明 retained memory 已解决 G4 reversal，也不授权手工 retention、episode reset 变更或 task-specific memory circuit。下一门先做 G4 episode boundary / retained-state continuity 的 task-identifiability control。

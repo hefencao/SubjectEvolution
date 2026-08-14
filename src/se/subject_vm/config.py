@@ -693,8 +693,8 @@ class SubjectVMTopologyEvolutionConfig:
 
     Specialized recall/feedback/signal/target ports keep their existing owners.
     This contract mutates generic node expression/operator/phase/input/output,
-    graph-owned modulation-readout weight, and ordinary edge
-    expression/routing/parameters.
+    retained-state coefficient, graph-owned modulation-readout weight, and
+    ordinary edge expression/routing/parameters.
     """
 
     schema: str = SUBJECT_VM_TOPOLOGY_EVOLUTION_DISABLED_SCHEMA
@@ -706,6 +706,10 @@ class SubjectVMTopologyEvolutionConfig:
     node_input_probability: float = 0.0
     node_output_probability: float = 0.0
     node_modulation_probability: float = 0.0
+    node_retention_probability: float = 0.0
+    retention_mutation_std: float = 0.0
+    retention_min: float = 0.0
+    retention_max: float = 0.0
     edge_expression_probability: float = 0.0
     edge_routing_probability: float = 0.0
     edge_parameter_probability: float = 0.0
@@ -1658,7 +1662,8 @@ def _load_topology_evolution_config(raw: Any) -> SubjectVMTopologyEvolutionConfi
         "schema", "enabled", "mutation_probability",
         "node_expression_probability", "node_operator_probability",
         "node_phase_probability", "node_input_probability", "node_output_probability",
-        "node_modulation_probability",
+        "node_modulation_probability", "node_retention_probability",
+        "retention_mutation_std", "retention_min", "retention_max",
         "edge_expression_probability", "edge_routing_probability",
         "edge_parameter_probability", "gate_mutation_std", "gate_min", "gate_max",
         "bandwidth_mutation_std", "bandwidth_min", "bandwidth_max",
@@ -1679,6 +1684,10 @@ def _load_topology_evolution_config(raw: Any) -> SubjectVMTopologyEvolutionConfi
         node_input_probability=float(raw.get("node_input_probability", 0.0)),
         node_output_probability=float(raw.get("node_output_probability", 0.0)),
         node_modulation_probability=float(raw.get("node_modulation_probability", 0.0)),
+        node_retention_probability=float(raw.get("node_retention_probability", 0.0)),
+        retention_mutation_std=float(raw.get("retention_mutation_std", 0.0)),
+        retention_min=float(raw.get("retention_min", 0.0)),
+        retention_max=float(raw.get("retention_max", 0.0)),
         edge_expression_probability=float(raw.get("edge_expression_probability", 0.0)),
         edge_routing_probability=float(raw.get("edge_routing_probability", 0.0)),
         edge_parameter_probability=float(raw.get("edge_parameter_probability", 0.0)),
@@ -2351,12 +2360,24 @@ def _validate_topology_evolution(cfg: SubjectVMTopologyEvolutionConfig, *, subje
     for name in (
         "mutation_probability", "node_expression_probability", "node_operator_probability",
         "node_phase_probability", "node_input_probability", "node_output_probability",
-        "node_modulation_probability",
+        "node_modulation_probability", "node_retention_probability",
         "edge_expression_probability", "edge_routing_probability", "edge_parameter_probability",
     ):
         value = float(getattr(cfg, name))
         if not 0.0 <= value <= 1.0:
             raise ValueError(f"subject_vm topology evolution {name} must be in [0, 1]")
+    retention_probability = float(cfg.node_retention_probability)
+    if retention_probability > 0.0:
+        if not 0.0 < float(cfg.retention_mutation_std) <= 1.0:
+            raise ValueError("subject_vm topology retention_mutation_std must be in (0, 1]")
+        if not 0.0 <= float(cfg.retention_min) < float(cfg.retention_max) <= 1.0:
+            raise ValueError("subject_vm topology retention bounds must satisfy 0 <= min < max <= 1")
+    elif (
+        float(cfg.retention_mutation_std) != 0.0
+        or float(cfg.retention_min) != 0.0
+        or float(cfg.retention_max) != 0.0
+    ):
+        raise ValueError("disabled subject_vm retention mutation requires zero retention parameters")
     if not 0.0 < float(cfg.gate_mutation_std) <= 64.0:
         raise ValueError("subject_vm topology evolution gate_mutation_std must be in (0, 64]")
     if not -64.0 <= float(cfg.gate_min) < float(cfg.gate_max) <= 64.0:
@@ -3152,6 +3173,10 @@ def _disabled_topology_evolution_payload(value: Any) -> bool:
         and float(value.get("node_input_probability", 0.0)) == 0.0
         and float(value.get("node_output_probability", 0.0)) == 0.0
         and float(value.get("node_modulation_probability", 0.0)) == 0.0
+        and float(value.get("node_retention_probability", 0.0)) == 0.0
+        and float(value.get("retention_mutation_std", 0.0)) == 0.0
+        and float(value.get("retention_min", 0.0)) == 0.0
+        and float(value.get("retention_max", 0.0)) == 0.0
         and float(value.get("edge_expression_probability", 0.0)) == 0.0
         and float(value.get("edge_routing_probability", 0.0)) == 0.0
         and float(value.get("edge_parameter_probability", 0.0)) == 0.0
@@ -3445,6 +3470,17 @@ def strip_disabled_subject_vm_section(payload: dict[str, Any]) -> dict[str, Any]
             topology_section.get("node_modulation_probability", 0.0)
         ) == 0.0:
             topology_section.pop("node_modulation_probability", None)
+        if (
+            isinstance(topology_section, dict)
+            and float(topology_section.get("node_retention_probability", 0.0)) == 0.0
+            and float(topology_section.get("retention_mutation_std", 0.0)) == 0.0
+            and float(topology_section.get("retention_min", 0.0)) == 0.0
+            and float(topology_section.get("retention_max", 0.0)) == 0.0
+        ):
+            topology_section.pop("node_retention_probability", None)
+            topology_section.pop("retention_mutation_std", None)
+            topology_section.pop("retention_min", None)
+            topology_section.pop("retention_max", None)
     if isinstance(section, dict) and _disabled_topology_evolution_payload(
         section.get("topology_evolution")
     ):
