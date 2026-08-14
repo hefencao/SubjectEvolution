@@ -41,3 +41,7 @@ study world 只在 source 条件层固定：该 delayed consequence 由 `stage-a
 - 一般强化学习或自然生态行为效用。
 
 Development 只用于冻结 formal effect-size 门，不是正式证据。
+
+## execution
+
+每个 `seed × recoding × arm × causal-stage` record 独立原子落盘；同一 execution plan 可直接 resume 已完成 record。`--max-workers` 仅控制并发，不改变 subject/episode/source/arm 数。

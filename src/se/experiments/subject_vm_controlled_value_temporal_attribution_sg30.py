@@ -807,6 +807,55 @@ def _run_record(
     }
 
 
+
+def _record_key(seed: int, recoding: str, arm: str, causal_stage: str) -> str:
+    return f"{int(seed)}__{recoding}__{arm}__{causal_stage}"
+
+
+def _record_path(output_root: Path, seed: int, recoding: str, arm: str, causal_stage: str) -> Path:
+    return output_root / "records" / f"{_record_key(seed, recoding, arm, causal_stage)}.json"
+
+
+def _write_atomic_json(path: Path, payload: dict[str, Any]) -> None:
+    path.parent.mkdir(parents=True, exist_ok=True)
+    temporary = path.with_suffix(path.suffix + ".tmp")
+    temporary.write_text(json.dumps(payload, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
+    temporary.replace(path)
+
+
+def _run_record_job(job: tuple[str, int, Parameters, str, str, str, str]) -> tuple[int, str, str, str, dict[str, Any]]:
+    config, seed, p, recoding, arm, causal_stage, output_root = job
+    base = load_config(Path(config))
+    record = _run_record(
+        base,
+        seed=int(seed),
+        recoding=recoding,
+        causal_stage=causal_stage,
+        arm=arm,
+        p=p,
+    )
+    path = _record_path(Path(output_root), int(seed), recoding, arm, causal_stage)
+    _write_atomic_json(path, record)
+    return int(seed), recoding, arm, causal_stage, record
+
+
+def _load_completed_record(path: Path, *, seed: int, recoding: str, arm: str, causal_stage: str) -> dict[str, Any] | None:
+    if not path.exists():
+        return None
+    try:
+        record = json.loads(path.read_text(encoding="utf-8"))
+    except (OSError, json.JSONDecodeError):
+        return None
+    if (
+        record.get("schema") != RECORD_SCHEMA
+        or int(record.get("seed", -1)) != int(seed)
+        or record.get("recoding") != recoding
+        or record.get("arm") != arm
+        or record.get("causal_stage") != causal_stage
+    ):
+        return None
+    return record
+
 def _run_seed(job: tuple[str, int, Parameters]) -> dict[str, Any]:
     config, seed, p = job
     base = load_config(Path(config))
@@ -947,26 +996,73 @@ def run(
 ) -> dict[str, Any]:
     formal = target_identity is not None
     parameters.validate(formal=formal)
-    if not 1 <= int(max_workers) <= len(parameters.seeds):
-        raise ValueError("SG-30 max_workers must be within source count")
     config_path = Path(config).resolve()
     output_root = Path(output).resolve()
-    if output_root.exists():
-        if not overwrite:
-            raise FileExistsError(output_root)
+    record_count = len(parameters.seeds) * len(RECODINGS) * len(ARMS) * len(CAUSAL_STAGES)
+    if not 1 <= int(max_workers) <= record_count:
+        raise ValueError("SG-30 max_workers must be within record count")
+
+    plan = {
+        "schema": "se-subject-vm-controlled-value-temporal-attribution-sg30-execution-plan-v1",
+        "project_version": __version__,
+        "config_file": config_path.name,
+        "config_file_sha256": _sha256_file(config_path),
+        "parameters": asdict(parameters),
+        "recodings": {name: list(pair) for name, pair in RECODINGS.items()},
+        "causal_stages": list(CAUSAL_STAGES),
+        "arms": list(ARMS),
+        "target_identity": None if target_identity is None else dict(target_identity),
+    }
+    plan["plan_sha256"] = _canonical_sha256(plan)
+    plan_path = output_root / "execution_plan.json"
+    if output_root.exists() and overwrite:
         import shutil
         shutil.rmtree(output_root)
-    output_root.mkdir(parents=True)
-    jobs = [(str(config_path), int(seed), parameters) for seed in parameters.seeds]
-    if int(max_workers) == 1:
-        grouped = [_run_seed(job) for job in jobs]
+    output_root.mkdir(parents=True, exist_ok=True)
+    if plan_path.exists():
+        existing_plan = json.loads(plan_path.read_text(encoding="utf-8"))
+        if existing_plan != plan:
+            raise ValueError("SG-30 resume output belongs to a different execution plan")
     else:
-        with ProcessPoolExecutor(
-            max_workers=min(int(max_workers), len(jobs)),
-            mp_context=mp.get_context("spawn"),
-        ) as pool:
-            grouped = list(pool.map(_run_seed, jobs))
-    records = {str(seed): result for seed, result in zip(parameters.seeds, grouped, strict=True)}
+        _write_atomic_json(plan_path, plan)
+
+    records: dict[str, dict[str, Any]] = {str(seed): {} for seed in parameters.seeds}
+    pending_jobs: list[tuple[str, int, Parameters, str, str, str, str]] = []
+    resumed_count = 0
+    for seed in parameters.seeds:
+        for recoding in RECODINGS:
+            for arm in ARMS:
+                for causal_stage in CAUSAL_STAGES:
+                    key = f"{recoding}|{arm}|{causal_stage}"
+                    path = _record_path(output_root, int(seed), recoding, arm, causal_stage)
+                    completed = _load_completed_record(
+                        path, seed=int(seed), recoding=recoding, arm=arm, causal_stage=causal_stage
+                    )
+                    if completed is not None:
+                        records[str(seed)][key] = completed
+                        resumed_count += 1
+                    else:
+                        pending_jobs.append((
+                            str(config_path), int(seed), parameters, recoding, arm, causal_stage, str(output_root)
+                        ))
+
+    if pending_jobs:
+        if int(max_workers) == 1:
+            completed_results = [_run_record_job(job) for job in pending_jobs]
+        else:
+            with ProcessPoolExecutor(
+                max_workers=min(int(max_workers), len(pending_jobs)),
+                mp_context=mp.get_context("spawn"),
+            ) as pool:
+                completed_results = list(pool.map(_run_record_job, pending_jobs))
+        for seed, recoding, arm, causal_stage, record in completed_results:
+            records[str(seed)][f"{recoding}|{arm}|{causal_stage}"] = record
+
+    expected_per_source = len(RECODINGS) * len(ARMS) * len(CAUSAL_STAGES)
+    for seed in parameters.seeds:
+        if len(records[str(seed)]) != expected_per_source:
+            raise RuntimeError(f"SG-30 incomplete source after execution: {seed}")
+
     report: dict[str, Any] = {
         "schema": STUDY_SCHEMA,
         "project_version": __version__,
@@ -988,9 +1084,16 @@ def run(
         report["preregistered_target"] = dict(target_identity)
     report["assessment"] = _assessment(report, parameters, formal=formal)
     report["study_sha256"] = _canonical_sha256(report)
-    report["execution"] = {"max_workers": int(max_workers), "scientific_target_identity_input": False}
-    _write_json(output_root / "study_report.json", report)
-    _write_json(output_root / "assessment.json", report["assessment"])
+    report["execution"] = {
+        "max_workers": int(max_workers),
+        "granularity": "seed-recoding-arm-causal-stage",
+        "record_count": int(record_count),
+        "resumed_record_count": int(resumed_count),
+        "executed_record_count": int(record_count - resumed_count),
+        "scientific_target_identity_input": False,
+    }
+    _write_atomic_json(output_root / "study_report.json", report)
+    _write_atomic_json(output_root / "assessment.json", report["assessment"])
     return report
 
 
