@@ -1,0 +1,92 @@
+{
+  "schema": "se-subject-vm-reproduction-conditional-lineage-fitness-sg21-study-v1",
+  "seed": 987456201,
+  "arms": {
+    "mixed-acquisition-only-vs-joint-positive": {
+      "schema": "se-subject-vm-reproduction-conditional-lineage-fitness-sg21-arm-v1",
+      "seed": 987456201,
+      "arm": "mixed-acquisition-only-vs-joint-positive",
+      "schedule_exact": true,
+      "founder_counts": {
+        "A": 24,
+        "B": 24
+      },
+      "birth_counts": {
+        "A": 125,
+        "B": 147
+      },
+      "final_alive_by_group": {
+        "A": 60,
+        "B": 66
+      },
+      "final_expansion_by_group": {
+        "A": 2.5,
+        "B": 2.75
+      },
+      "B_over_A_final_expansion_ratio": 1.1,
+      "B_over_A_birth_ratio": 1.176,
+      "final_mean_acquisition_edge_delta": {
+        "A": 2.0090017278989154,
+        "B": 1.940439444606785
+      },
+      "final_mean_reproduction_edge_delta": {
+        "A": 0.037735974648967385,
+        "B": 0.4743379575172157
+      },
+      "final_mean_reproduction_readout_gate": {
+        "A": 0.0,
+        "B": 1.0
+      },
+      "mutation_enabled": false,
+      "observer_group_affects_subject": false,
+      "shared_runtime_changed": false
+    },
+    "sham-acquisition-only-vs-acquisition-only": {
+      "schema": "se-subject-vm-reproduction-conditional-lineage-fitness-sg21-arm-v1",
+      "seed": 987456201,
+      "arm": "sham-acquisition-only-vs-acquisition-only",
+      "schedule_exact": true,
+      "founder_counts": {
+        "A": 24,
+        "B": 24
+      },
+      "birth_counts": {
+        "A": 127,
+        "B": 130
+      },
+      "final_alive_by_group": {
+        "A": 66,
+        "B": 58
+      },
+      "final_expansion_by_group": {
+        "A": 2.75,
+        "B": 2.4166666666666665
+      },
+      "B_over_A_final_expansion_ratio": 0.8787878787878788,
+      "B_over_A_birth_ratio": 1.0236220472440944,
+      "final_mean_acquisition_edge_delta": {
+        "A": 2.0511916250442015,
+        "B": 2.0941736836885583
+      },
+      "final_mean_reproduction_edge_delta": {
+        "A": 0.03956259565540787,
+        "B": 0.09754305950552626
+      },
+      "final_mean_reproduction_readout_gate": {
+        "A": 0.0,
+        "B": 0.0
+      },
+      "mutation_enabled": false,
+      "observer_group_affects_subject": false,
+      "shared_runtime_changed": false
+    }
+  },
+  "diagnostic": {
+    "mixed_B_over_A_expansion": 1.1,
+    "mixed_B_over_A_births": 1.176,
+    "sham_B_over_A_expansion": 0.8787878787878788,
+    "sham_B_over_A_births": 1.0236220472440944,
+    "difference_in_log_expansion": 0.22452191128433116,
+    "difference_in_log_births": 0.138771485479444
+  }
+}

@@ -1,0 +1,61 @@
+{
+  "schema": "se-subject-vm-reproduction-conditional-lineage-fitness-sg21-assessment-v1",
+  "formal": true,
+  "status": "NOT-QUALIFIED-REPRODUCTION-MARGINAL-LINEAGE-FITNESS-DESPITE-BIRTH-LEVERAGE",
+  "qualified": false,
+  "proximate_birth_leverage_qualified": true,
+  "positive_birth_effect_sources": 7,
+  "positive_expansion_effect_sources": 4,
+  "mean_sham_corrected_log_birth_effect": 0.22099761115666136,
+  "mean_sham_corrected_log_expansion_effect": 0.09517661869397083,
+  "per_source": [
+    {
+      "seed": 1842649694,
+      "log_birth_effect": 0.42783368729390014,
+      "log_expansion_effect": 0.54878450709885
+    },
+    {
+      "seed": 733982751,
+      "log_birth_effect": -0.014868256466839286,
+      "log_expansion_effect": -0.07977392659410631
+    },
+    {
+      "seed": 1204571801,
+      "log_birth_effect": 0.03653246575188701,
+      "log_expansion_effect": -0.28467584300285464
+    },
+    {
+      "seed": 455174328,
+      "log_birth_effect": 0.2868752954818407,
+      "log_expansion_effect": 0.26113746557677486
+    },
+    {
+      "seed": 1632038417,
+      "log_birth_effect": 0.24800927050186714,
+      "log_expansion_effect": -0.02465333606398243
+    },
+    {
+      "seed": 987456201,
+      "log_birth_effect": 0.138771485479444,
+      "log_expansion_effect": 0.22452191128433116
+    },
+    {
+      "seed": 1324906543,
+      "log_birth_effect": 0.06899287148695155,
+      "log_expansion_effect": -0.1854032233313627
+    },
+    {
+      "seed": 608135977,
+      "log_birth_effect": 0.5758340697242397,
+      "log_expansion_effect": 0.30147539458411676
+    }
+  ],
+  "qualification": {
+    "minimum_positive_birth_effect_sources": 6,
+    "minimum_mean_log_birth_effect": 0.1,
+    "minimum_positive_expansion_effect_sources": 6,
+    "minimum_mean_log_expansion_effect": 0.1
+  },
+  "interpretation_boundary": "controlled mixed-lineage diagnostic only; group label is observer-only; no mutation or reward",
+  "shared_runtime_changed": false
+}

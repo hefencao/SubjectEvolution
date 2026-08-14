@@ -898,3 +898,12 @@ observer-only genealogy audit 不改主体状态：positive joint-origin persist
 SG-20 直接检验 SG-19 的 every-birth modulation-gate mutation supply 是否足以持续打散已经成形的双正 value。所有 founder 固定 acquisition/reproduction readout positive、distractor zero；SG-18 context/opportunity 与 learner 不变；formal 只比较 mutation OFF、SG-19 原样 mutation ON、mutation ON + write-cut，不搜索 mutation rate/std。
 
 8-source formal 中 mutation OFF pooled joint-positive=`1.000`；mutation ON 实际发生 652 次 useful-locus mutation，其中 300 次直接把 joint-positive parent 的 child 打成非 joint-positive，但期末 pooled joint 仍=`0.950617`，相对 OFF 仅下降 `0.049383`；write-cut pooled joint=`0.874644`。预注册 sufficient-cause gate 要求下降至少 `0.20` 且 mutation arm 期末 joint≤`0.80`，因此正式状态 `NOT-QUALIFIED-MUTATION-LOAD-AS-SUFFICIENT-CAUSE`。这排除“当前 mutation load 单独足以解释 SG-19 joint selection failure”，但不声称 mutation 完全无成本。下一步转向 reproduction 第二 locus 在 acquisition-positive 背景上的 conditional lifecycle/lineage fitness。
+
+
+## SG-21：reproduction conditional lineage fitness formal
+
+SG-21 在 mutation-off 的同一个 SG-18 world 中混合 24 个 acquisition-positive/reproduction-neutral founder 与 24 个 acquisition+reproduction joint-positive founder；observer A/B 标签仅沿真实 parent→child 传播，不进入主体。sham arm 两组都为 acquisition-positive/reproduction-neutral，并使用同 seed 的 balanced random label layout。
+
+8-source formal 中 reproduction-positive 的 proximate birth leverage 通过：7/8 source 的 sham-corrected log birth effect 为正，mean=`+0.220998`。但 net lineage fitness 未资格：final-descendant expansion 只有 4/8 source 为正，mean corrected log expansion=`+0.095177`，未过 prereg 6/8 与 0.10 门，因此正式 `NOT-QUALIFIED-REPRODUCTION-MARGINAL-LINEAGE-FITNESS-DESPITE-BIRTH-LEVERAGE`。
+
+冻结计数的 observer-only survival accounting 显示 mixed arm joint-positive B 相对 acquisition-only A 的 pooled birth ratio=`1.3113`、final ratio=`1.1570`、death ratio=`1.3293`；sham 对应=`1.0559/1.0507/1.0439`，sham-corrected log death effect=`+0.2417`。这支持“额外 births 被额外死亡/周转显著抵消”的定位，但不改变 formal qualification。源码审查同时确认当前 legacy reproduction parent debit=1.4、newborn endowment=0.63，且 lifetime learned context-edge delta 出生归零；下一步优先做 debit-conserved offspring-provisioning cold-start component。

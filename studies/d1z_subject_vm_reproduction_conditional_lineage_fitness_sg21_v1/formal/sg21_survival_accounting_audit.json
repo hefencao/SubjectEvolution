@@ -1,0 +1,383 @@
+{
+  "schema": "se-subject-vm-reproduction-conditional-lineage-fitness-sg21-survival-audit-v1",
+  "observer_only": true,
+  "changes_subject_state": false,
+  "records": [
+    {
+      "seed": 1204571801,
+      "arms": {
+        "mixed-acquisition-only-vs-joint-positive": {
+          "A": {
+            "founders": 24,
+            "births": 117,
+            "final": 62,
+            "deaths": 79,
+            "survival_fraction_of_entries": 0.4397163120567376,
+            "death_fraction_of_entries": 0.5602836879432624
+          },
+          "B": {
+            "founders": 24,
+            "births": 167,
+            "final": 66,
+            "deaths": 125,
+            "survival_fraction_of_entries": 0.34554973821989526,
+            "death_fraction_of_entries": 0.6544502617801047
+          }
+        },
+        "sham-acquisition-only-vs-acquisition-only": {
+          "A": {
+            "founders": 24,
+            "births": 109,
+            "final": 53,
+            "deaths": 80,
+            "survival_fraction_of_entries": 0.39849624060150374,
+            "death_fraction_of_entries": 0.6015037593984962
+          },
+          "B": {
+            "founders": 24,
+            "births": 150,
+            "final": 75,
+            "deaths": 99,
+            "survival_fraction_of_entries": 0.43103448275862066,
+            "death_fraction_of_entries": 0.5689655172413793
+          }
+        }
+      }
+    },
+    {
+      "seed": 1324906543,
+      "arms": {
+        "mixed-acquisition-only-vs-joint-positive": {
+          "A": {
+            "founders": 24,
+            "births": 130,
+            "final": 62,
+            "deaths": 92,
+            "survival_fraction_of_entries": 0.4025974025974026,
+            "death_fraction_of_entries": 0.5974025974025974
+          },
+          "B": {
+            "founders": 24,
+            "births": 135,
+            "final": 54,
+            "deaths": 105,
+            "survival_fraction_of_entries": 0.33962264150943394,
+            "death_fraction_of_entries": 0.660377358490566
+          }
+        },
+        "sham-acquisition-only-vs-acquisition-only": {
+          "A": {
+            "founders": 24,
+            "births": 130,
+            "final": 62,
+            "deaths": 92,
+            "survival_fraction_of_entries": 0.4025974025974026,
+            "death_fraction_of_entries": 0.5974025974025974
+          },
+          "B": {
+            "founders": 24,
+            "births": 126,
+            "final": 65,
+            "deaths": 85,
+            "survival_fraction_of_entries": 0.43333333333333335,
+            "death_fraction_of_entries": 0.5666666666666667
+          }
+        }
+      }
+    },
+    {
+      "seed": 1632038417,
+      "arms": {
+        "mixed-acquisition-only-vs-joint-positive": {
+          "A": {
+            "founders": 24,
+            "births": 103,
+            "final": 57,
+            "deaths": 70,
+            "survival_fraction_of_entries": 0.44881889763779526,
+            "death_fraction_of_entries": 0.5511811023622047
+          },
+          "B": {
+            "founders": 24,
+            "births": 139,
+            "final": 69,
+            "deaths": 94,
+            "survival_fraction_of_entries": 0.4233128834355828,
+            "death_fraction_of_entries": 0.5766871165644172
+          }
+        },
+        "sham-acquisition-only-vs-acquisition-only": {
+          "A": {
+            "founders": 24,
+            "births": 113,
+            "final": 54,
+            "deaths": 83,
+            "survival_fraction_of_entries": 0.39416058394160586,
+            "death_fraction_of_entries": 0.6058394160583942
+          },
+          "B": {
+            "founders": 24,
+            "births": 119,
+            "final": 67,
+            "deaths": 76,
+            "survival_fraction_of_entries": 0.46853146853146854,
+            "death_fraction_of_entries": 0.5314685314685315
+          }
+        }
+      }
+    },
+    {
+      "seed": 1842649694,
+      "arms": {
+        "mixed-acquisition-only-vs-joint-positive": {
+          "A": {
+            "founders": 24,
+            "births": 131,
+            "final": 61,
+            "deaths": 94,
+            "survival_fraction_of_entries": 0.3935483870967742,
+            "death_fraction_of_entries": 0.6064516129032258
+          },
+          "B": {
+            "founders": 24,
+            "births": 149,
+            "final": 66,
+            "deaths": 107,
+            "survival_fraction_of_entries": 0.3815028901734104,
+            "death_fraction_of_entries": 0.6184971098265896
+          }
+        },
+        "sham-acquisition-only-vs-acquisition-only": {
+          "A": {
+            "founders": 24,
+            "births": 147,
+            "final": 80,
+            "deaths": 91,
+            "survival_fraction_of_entries": 0.4678362573099415,
+            "death_fraction_of_entries": 0.5321637426900585
+          },
+          "B": {
+            "founders": 24,
+            "births": 109,
+            "final": 50,
+            "deaths": 83,
+            "survival_fraction_of_entries": 0.37593984962406013,
+            "death_fraction_of_entries": 0.6240601503759399
+          }
+        }
+      }
+    },
+    {
+      "seed": 455174328,
+      "arms": {
+        "mixed-acquisition-only-vs-joint-positive": {
+          "A": {
+            "founders": 24,
+            "births": 90,
+            "final": 44,
+            "deaths": 70,
+            "survival_fraction_of_entries": 0.38596491228070173,
+            "death_fraction_of_entries": 0.6140350877192983
+          },
+          "B": {
+            "founders": 24,
+            "births": 177,
+            "final": 83,
+            "deaths": 118,
+            "survival_fraction_of_entries": 0.4129353233830846,
+            "death_fraction_of_entries": 0.5870646766169154
+          }
+        },
+        "sham-acquisition-only-vs-acquisition-only": {
+          "A": {
+            "founders": 24,
+            "births": 105,
+            "final": 53,
+            "deaths": 76,
+            "survival_fraction_of_entries": 0.4108527131782946,
+            "death_fraction_of_entries": 0.5891472868217055
+          },
+          "B": {
+            "founders": 24,
+            "births": 155,
+            "final": 77,
+            "deaths": 102,
+            "survival_fraction_of_entries": 0.4301675977653631,
+            "death_fraction_of_entries": 0.5698324022346368
+          }
+        }
+      }
+    },
+    {
+      "seed": 608135977,
+      "arms": {
+        "mixed-acquisition-only-vs-joint-positive": {
+          "A": {
+            "founders": 24,
+            "births": 111,
+            "final": 54,
+            "deaths": 81,
+            "survival_fraction_of_entries": 0.4,
+            "death_fraction_of_entries": 0.6
+          },
+          "B": {
+            "founders": 24,
+            "births": 172,
+            "final": 73,
+            "deaths": 123,
+            "survival_fraction_of_entries": 0.37244897959183676,
+            "death_fraction_of_entries": 0.6275510204081632
+          }
+        },
+        "sham-acquisition-only-vs-acquisition-only": {
+          "A": {
+            "founders": 24,
+            "births": 132,
+            "final": 64,
+            "deaths": 92,
+            "survival_fraction_of_entries": 0.41025641025641024,
+            "death_fraction_of_entries": 0.5897435897435898
+          },
+          "B": {
+            "founders": 24,
+            "births": 115,
+            "final": 64,
+            "deaths": 75,
+            "survival_fraction_of_entries": 0.460431654676259,
+            "death_fraction_of_entries": 0.539568345323741
+          }
+        }
+      }
+    },
+    {
+      "seed": 733982751,
+      "arms": {
+        "mixed-acquisition-only-vs-joint-positive": {
+          "A": {
+            "founders": 24,
+            "births": 131,
+            "final": 65,
+            "deaths": 90,
+            "survival_fraction_of_entries": 0.41935483870967744,
+            "death_fraction_of_entries": 0.5806451612903226
+          },
+          "B": {
+            "founders": 24,
+            "births": 144,
+            "final": 61,
+            "deaths": 107,
+            "survival_fraction_of_entries": 0.3630952380952381,
+            "death_fraction_of_entries": 0.6369047619047619
+          }
+        },
+        "sham-acquisition-only-vs-acquisition-only": {
+          "A": {
+            "founders": 24,
+            "births": 121,
+            "final": 61,
+            "deaths": 84,
+            "survival_fraction_of_entries": 0.4206896551724138,
+            "death_fraction_of_entries": 0.5793103448275863
+          },
+          "B": {
+            "founders": 24,
+            "births": 135,
+            "final": 62,
+            "deaths": 97,
+            "survival_fraction_of_entries": 0.389937106918239,
+            "death_fraction_of_entries": 0.610062893081761
+          }
+        }
+      }
+    },
+    {
+      "seed": 987456201,
+      "arms": {
+        "mixed-acquisition-only-vs-joint-positive": {
+          "A": {
+            "founders": 24,
+            "births": 125,
+            "final": 60,
+            "deaths": 89,
+            "survival_fraction_of_entries": 0.40268456375838924,
+            "death_fraction_of_entries": 0.5973154362416108
+          },
+          "B": {
+            "founders": 24,
+            "births": 147,
+            "final": 66,
+            "deaths": 105,
+            "survival_fraction_of_entries": 0.38596491228070173,
+            "death_fraction_of_entries": 0.6140350877192983
+          }
+        },
+        "sham-acquisition-only-vs-acquisition-only": {
+          "A": {
+            "founders": 24,
+            "births": 127,
+            "final": 66,
+            "deaths": 85,
+            "survival_fraction_of_entries": 0.4370860927152318,
+            "death_fraction_of_entries": 0.5629139072847682
+          },
+          "B": {
+            "founders": 24,
+            "births": 130,
+            "final": 58,
+            "deaths": 96,
+            "survival_fraction_of_entries": 0.37662337662337664,
+            "death_fraction_of_entries": 0.6233766233766234
+          }
+        }
+      }
+    }
+  ],
+  "pooled": {
+    "mixed-acquisition-only-vs-joint-positive": {
+      "A": {
+        "founders": 192,
+        "births": 938,
+        "final": 465,
+        "deaths": 665,
+        "survival_fraction_of_entries": 0.41150442477876104,
+        "death_fraction_of_entries": 0.588495575221239
+      },
+      "B": {
+        "founders": 192,
+        "births": 1230,
+        "final": 538,
+        "deaths": 884,
+        "survival_fraction_of_entries": 0.37834036568213786,
+        "death_fraction_of_entries": 0.6216596343178622
+      }
+    },
+    "sham-acquisition-only-vs-acquisition-only": {
+      "A": {
+        "founders": 192,
+        "births": 984,
+        "final": 493,
+        "deaths": 683,
+        "survival_fraction_of_entries": 0.4192176870748299,
+        "death_fraction_of_entries": 0.58078231292517
+      },
+      "B": {
+        "founders": 192,
+        "births": 1039,
+        "final": 518,
+        "deaths": 713,
+        "survival_fraction_of_entries": 0.4207961007311129,
+        "death_fraction_of_entries": 0.579203899268887
+      }
+    }
+  },
+  "mixed_B_over_A_birth_ratio": 1.3113006396588487,
+  "mixed_B_over_A_final_ratio": 1.156989247311828,
+  "mixed_B_over_A_death_ratio": 1.3293233082706768,
+  "sham_B_over_A_birth_ratio": 1.0558943089430894,
+  "sham_B_over_A_final_ratio": 1.050709939148073,
+  "sham_B_over_A_death_ratio": 1.0439238653001464,
+  "sham_corrected_log_birth_effect": 0.21663140531326458,
+  "sham_corrected_log_final_effect": 0.09635508635763518,
+  "sham_corrected_log_death_effect": 0.24168346113828354,
+  "interpretation": "Arithmetic identity from frozen SG-21 counts; extra births that do not survive to final representation appear as extra deaths/turnover. Supporting audit only; does not change preregistered qualification."
+}

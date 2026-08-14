@@ -1,0 +1,39 @@
+{
+  "schema": "se-subject-vm-reproduction-conditional-lineage-fitness-sg21-arm-v1",
+  "seed": 1842649694,
+  "arm": "mixed-acquisition-only-vs-joint-positive",
+  "schedule_exact": true,
+  "founder_counts": {
+    "A": 24,
+    "B": 24
+  },
+  "birth_counts": {
+    "A": 131,
+    "B": 149
+  },
+  "final_alive_by_group": {
+    "A": 61,
+    "B": 66
+  },
+  "final_expansion_by_group": {
+    "A": 2.5416666666666665,
+    "B": 2.75
+  },
+  "B_over_A_final_expansion_ratio": 1.0819672131147542,
+  "B_over_A_birth_ratio": 1.1374045801526718,
+  "final_mean_acquisition_edge_delta": {
+    "A": 1.9845947029343882,
+    "B": 1.9113859781487421
+  },
+  "final_mean_reproduction_edge_delta": {
+    "A": 0.00514803661919031,
+    "B": 0.3994189365908052
+  },
+  "final_mean_reproduction_readout_gate": {
+    "A": 0.0,
+    "B": 1.0
+  },
+  "mutation_enabled": false,
+  "observer_group_affects_subject": false,
+  "shared_runtime_changed": false
+}
