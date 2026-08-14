@@ -1,0 +1,26 @@
+{
+  "schema": "se-subject-vm-joint-value-mutation-load-sg20-development-summary-v1",
+  "seeds": [
+    30001,
+    30002
+  ],
+  "records": [
+    {
+      "no_mutation_joint_fraction": 1.0,
+      "mutation_joint_fraction": 0.9416666666666667,
+      "mutation_write_cut_joint_fraction": 0.9117647058823529,
+      "joint_fraction_drop_due_to_mutation": 0.05833333333333335,
+      "useful_mutation_events": 85,
+      "destructive_joint_mutations": 33
+    },
+    {
+      "no_mutation_joint_fraction": 1.0,
+      "mutation_joint_fraction": 0.9508196721311475,
+      "mutation_write_cut_joint_fraction": 0.8923076923076924,
+      "joint_fraction_drop_due_to_mutation": 0.049180327868852514,
+      "useful_mutation_events": 86,
+      "destructive_joint_mutations": 37
+    }
+  ],
+  "interpretation": "Every-birth useful-locus mutations are frequent and sometimes destructive, but intact final joint-positive state remains about 94-95%; proceed to preregistered formal sufficient-cause diagnostic without rate tuning."
+}

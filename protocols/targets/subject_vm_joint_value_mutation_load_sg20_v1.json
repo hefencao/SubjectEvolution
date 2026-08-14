@@ -1,0 +1,24 @@
+{
+  "schema": "se-subject-vm-joint-value-mutation-load-sg20-target-v1",
+  "baseline_main": "1822c16c89cc4a54f0c71c7f90be3b1de785fd93",
+  "formal_seeds": [
+    1180562992,
+    1924964211,
+    642143180,
+    1505383914,
+    434262301,
+    1804535267,
+    907485226,
+    1298614733
+  ],
+  "experiment_source": "src/se/experiments/subject_vm_joint_value_mutation_load_sg20.py",
+  "experiment_source_sha256": "7ba46b1857f26f1558cddf717ca7b0064fb4e04ca7a6ed8f3ce6402896e9e14e",
+  "qualification": {
+    "minimum_no_mutation_joint_fraction": 0.98,
+    "minimum_useful_mutation_events": 200,
+    "minimum_joint_fraction_drop_for_sufficient_load": 0.2,
+    "maximum_mutation_joint_fraction_for_sufficient_load": 0.8
+  },
+  "scientific_question": "Can the exact SG-19 every-birth modulation-gate mutation regime, without rate tuning, substantially destabilize an already joint-positive value system?",
+  "controlled_only": true
+}

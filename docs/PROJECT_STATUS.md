@@ -48,7 +48,7 @@ SubjectEvolution
 │           ├── [DONE-QUALIFIED-PREREQUISITE] SG-16 seasonal reproduction opportunity leverage：tick-only short fertility season；controlled reproduction-value intact/cut accepted births=`1.3472～2.3286×`，8/8 formal source 通过；只资格生态 selection leverage，不资格 de-novo/joint value
 │           ├── [HOLD-DEVELOPMENT] SG-17 staggered joint controlled health：两条 value write 均工作，但 context-global HARVEST bias 抑制 reproduction-season Action；de-novo 未运行，先资格 context-conditioned policy coupling
 │           ├── [DONE-QUALIFIED-PREREQUISITE] SG-18 context-conditioned joint opportunity learner：8/8 formal；现有 objective input + edge plasticity 足以同时学习 acquisition/reproduction
-│           └── [FORMAL-NOT-QUALIFIED] SG-19 de-novo context-conditioned joint value：controlled health 与 acquisition selection 通过、joint exposure 足够，但 joint-positive selection 未过 prereg gate；下一步先查 every-birth modulation mutation load
+│           └── [FORMAL-NOT-QUALIFIED → SG-20 PREREG] SG-19 joint selection 未资格；SG-20 development 虽有 frequent destructive mutation 但 joint state 仍约 95%，formal 只检验现行 mutation regime 是否为充分原因
 ├── [BRANCH-EXP]
 │   └── [FROZEN/HISTORY] T2～T29 等既有分支实验；完整结论只查 results ledger
 ├── [PARAM-EXP]
@@ -60,7 +60,7 @@ SubjectEvolution
 │   ├── [DONE-SUBSTRATE] SUBJ-OI1 / OM1 / OA1 ordinary interaction/action owners
 │   ├── [DONE] ThoughtEvent T1～T13、communication substrate、feedback ingress/plasticity 基础能力
 │   ├── [BLOCKED] multi-history / multi-head recall 与更一般 temporal memory
-│   └── [NEXT] 扩展 value-system formation：SG-19 已证明 acquisition value 可继续 de-novo selection，但 joint value 在 exposure 充分时仍未资格；下一步先做 controlled joint-readout mutation-load stability diagnostic，禁止先调 feedback/opportunity/mutation rate
+│   └── [NEXT] 扩展 value-system formation：SG-19 joint value 在 exposure 充分时仍未资格；SG-20 已以 mutation OFF=`1.0`、ON≈`0.95` 完成 development 并预注册 formal sufficient-cause gate，禁止先调 feedback/opportunity/mutation rate
 ├── [ENGINEERING]
 │   ├── [DONE] test tier：FULL=core；research/hardware 分离
 │   ├── [DONE] shared-runtime impact guard：不能用 scoped/integration 代替 FULL
