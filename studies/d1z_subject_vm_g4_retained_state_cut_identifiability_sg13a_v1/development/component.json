@@ -1,0 +1,85 @@
+{
+  "schema": "se-subject-vm-g4-retained-state-cut-identifiability-sg13a-v1",
+  "parameters": {
+    "seed": 20001,
+    "subjects": 1,
+    "retention": 0.5
+  },
+  "historical_g0_g4_tick_helper": {
+    "tick1_state": 1.0,
+    "tick2_zero_input_state": 0.0
+  },
+  "continuity_counterfactual_same_transaction_without_node_state_cut": {
+    "tick1_state": 1.0,
+    "tick2_zero_input_state": 0.5
+  },
+  "frozen_g4_graph_audit": {
+    "expressed_nodes": 4,
+    "expressed_retained_operator_nodes": 0,
+    "expressed_nonzero_retention_nodes": 0,
+    "g4_graph_has_retained_state_substrate": false
+  },
+  "episode_reset_feedback_carrier_audit": {
+    "before": {
+      "valid": true,
+      "action_id": 1,
+      "fact": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        -1.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ]
+    },
+    "after": {
+      "valid": true,
+      "action_id": 1,
+      "fact": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        -1.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ]
+    },
+    "latest_feedback_exactly_preserved_by_episode_reset": true
+  },
+  "qualified": true,
+  "status": "QUALIFIED-G4-RETAINED-STATE-CUT-IDENTIFIABILITY-BOUNDARY",
+  "observer_or_component_only": true,
+  "changes_subject_learning_rule": false,
+  "claims_g4_reversal_solved": false,
+  "claims_all_cross_episode_feedback_is_erased": false
+}

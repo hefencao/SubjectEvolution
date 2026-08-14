@@ -1,0 +1,21 @@
+{
+  "schema": "se-subject-vm-g4-retained-state-cut-identifiability-sg13a-assessment-v1",
+  "status": "QUALIFIED-G4-RETAINED-STATE-CUT-IDENTIFIABILITY-BOUNDARY",
+  "qualified": true,
+  "historical_tick1_state": 1.0,
+  "historical_tick2_zero_input_state": 0.0,
+  "continuity_tick1_state": 1.0,
+  "continuity_tick2_zero_input_state": 0.5,
+  "frozen_g4_expressed_nodes": 4,
+  "frozen_g4_expressed_retained_operator_nodes": 0,
+  "frozen_g4_expressed_nonzero_retention_nodes": 0,
+  "latest_feedback_exactly_preserved_by_episode_reset": true,
+  "interpretation": "G4 explicitly cuts graph-retained node state at every ordinary tick and configures no retained-state node, so its reversal negative cannot qualify retained-state reversal failure. Latest settled Action/Objective-Fact remains available across episode transient reset, so the result does not imply all cross-episode feedback is erased.",
+  "not_qualified": [
+    "retained state solves G4 reversal",
+    "G4 erases all cross-episode feedback",
+    "manual retention or task-specific memory circuit",
+    "phase/correct-Action/terminal selector"
+  ],
+  "next": "Design a behavioral retained-state continuity control from current authority that exposes an ordinary graph-retained path without encoding the correct Action or reversal phase; compare against the historical retained-state cut before adding any new exposure/credit mechanism."
+}

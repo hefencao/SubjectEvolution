@@ -816,3 +816,11 @@ SG-11G14～G20 对 post-SG-12C reversal 的多条局部路线继续给出 negati
 SG-13 只补该 role-neutral owner。确定性 component 中，zero-mutation control child retention=`0.0`，tick1 输入后 node state=`1.0`，下一 zero-input tick state=`0.0`；相同 parent/child identity 的 opt-in retention mutation 得到 child retention=`0.25`，下一 zero-input tick state=`0.25`。`node_retention` 本来就是 structural field，零 mutation 时非零 retention 精确遗传；mutation accounting=`1`，不读取 Action、feedback、value、outcome 或 node role。旧配置在新字段默认关闭时 canonical identity 不变。
 
 正式机制状态为 `QUALIFIED-RETENTION-EVOLVABILITY-SUBSTRATE-COMPONENT`。shared config/lifecycle 变更已完成 bounded FULL `16/16`（`complete=true && passed=true`），因此该 role-neutral evolvability owner 现在可作为当前通用 substrate；该结果只资格化“统一 Subject Graph 的 retained-state 参数现在能由 generic birth evolution 产生 standing variation”，不证明 retained memory 已解决 G4 reversal，也不授权手工 retention、episode reset 变更或 task-specific memory circuit。下一门先做 G4 episode boundary / retained-state continuity 的 task-identifiability control。
+
+## SG-13A：G4 retained-state cut task-identifiability diagnostic
+
+SG-13A 不改变生产 runtime，只审计历史 G4 fixture 是否实际允许 retained-state temporal computation。冻结 G4 graph 的 expressed node=`4`，其中 retained operator=`0`、nonzero retention=`0`；G4 继承的 G0 `_run_tick()` 又在每个 ordinary activation 前显式清零 `storage.node_state`，terminal decision 前同样清零。
+
+确定性 probe 使用 output-disconnected、non-feedback、non-modulation-owner 的 `OP_RETAINED_LINEAR` node，retention=`0.5`。历史 helper 下 tick1 input=`1` 得 state=`1.0`，tick2 zero input 得 `0.0`；完全相同 policy/eligibility/objective-event transaction、只省略 per-tick state clear 时，tick2 state=`0.5`。另一个 audit 表明 `_reset_episode_transients()` 前后 latest settled Action ID 与 Objective-Fact exact-match，因此不能把 G4 描述成擦除所有跨 episode feedback。
+
+正式状态为 `QUALIFIED-G4-RETAINED-STATE-CUT-IDENTIFIABILITY-BOUNDARY`。合法结论仅为：G4 reversal negative 没有测试 graph-retained state，不能外推为 retained-state reversal failure。它不证明 retained state 能解决 reversal，也不授权手填 retention、correct Action、phase 或 terminal/latest selector。下一门做 retained-state continuity behavioral control。
