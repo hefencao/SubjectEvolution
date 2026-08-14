@@ -1,0 +1,30 @@
+{
+  "schema": "se-subject-vm-newborn-provisioning-cold-start-sg22-target-v1",
+  "baseline_main": "133b46e6aee7d3ea3301ec8503b417b92942bb8f",
+  "formal_seeds": [
+    1718459204,
+    594068237,
+    1469975311,
+    821346955,
+    195046328,
+    1085362744,
+    1532609817,
+    672419830
+  ],
+  "experiment_source": "src/se/experiments/subject_vm_newborn_provisioning_cold_start_sg22.py",
+  "experiment_source_sha256": "e660d2ceb462b5d4ab18a66729409246e2528e92a7dfae6721c238c907aa6c04",
+  "qualification": {
+    "required_compatibility_sources": 8,
+    "minimum_positive_final_increment_sources": 6,
+    "minimum_mean_final_log_increment": 0.05
+  },
+  "controlled_only": true,
+  "physics_conservation": {
+    "legacy_parent_debit": 1.4,
+    "legacy_requirement": 2.8,
+    "compatibility_endowment": 0.63,
+    "provisioned_endowment": 0.9,
+    "provisioned_parent_debit": 1.4,
+    "provisioned_requirement": 2.8
+  }
+}

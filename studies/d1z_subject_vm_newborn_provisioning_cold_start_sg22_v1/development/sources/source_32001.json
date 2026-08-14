@@ -1,0 +1,242 @@
+{
+  "schema": "se-subject-vm-newborn-provisioning-cold-start-sg22-study-v1",
+  "seed": 32001,
+  "arms": {
+    "legacy-mixed": {
+      "schema": "se-subject-vm-newborn-provisioning-cold-start-sg22-arm-v1",
+      "seed": 32001,
+      "arm": "legacy-mixed",
+      "variant": "legacy",
+      "mixed": true,
+      "physics": {
+        "schema": "legacy-fixed-threshold-loss-v1",
+        "parent_debit": 1.399999976158142,
+        "eligibility_requirement": 2.799999952316284,
+        "newborn_endowment": 0.6299999952316284
+      },
+      "founders": {
+        "A": 24,
+        "B": 24
+      },
+      "births": {
+        "A": 114,
+        "B": 153
+      },
+      "final": {
+        "A": 57,
+        "B": 74
+      },
+      "expansion": {
+        "A": 2.375,
+        "B": 3.0833333333333335
+      },
+      "B_over_A_birth_ratio": 1.3421052631578947,
+      "B_over_A_final_ratio": 1.2982456140350878,
+      "schedule_exact": true,
+      "mutation_enabled": false,
+      "shared_runtime_changed": false
+    },
+    "legacy-sham": {
+      "schema": "se-subject-vm-newborn-provisioning-cold-start-sg22-arm-v1",
+      "seed": 32001,
+      "arm": "legacy-sham",
+      "variant": "legacy",
+      "mixed": false,
+      "physics": {
+        "schema": "legacy-fixed-threshold-loss-v1",
+        "parent_debit": 1.399999976158142,
+        "eligibility_requirement": 2.799999952316284,
+        "newborn_endowment": 0.6299999952316284
+      },
+      "founders": {
+        "A": 24,
+        "B": 24
+      },
+      "births": {
+        "A": 125,
+        "B": 138
+      },
+      "final": {
+        "A": 58,
+        "B": 63
+      },
+      "expansion": {
+        "A": 2.4166666666666665,
+        "B": 2.625
+      },
+      "B_over_A_birth_ratio": 1.104,
+      "B_over_A_final_ratio": 1.0862068965517242,
+      "schedule_exact": true,
+      "mutation_enabled": false,
+      "shared_runtime_changed": false
+    },
+    "conservative-0.63-mixed": {
+      "schema": "se-subject-vm-newborn-provisioning-cold-start-sg22-arm-v1",
+      "seed": 32001,
+      "arm": "conservative-0.63-mixed",
+      "variant": "conservative-0.63",
+      "mixed": true,
+      "physics": {
+        "schema": "fixed-conservative-offspring-investment-v3",
+        "parent_debit": 1.399999976158142,
+        "eligibility_requirement": 2.799999952316284,
+        "newborn_endowment": 0.6299999952316284
+      },
+      "founders": {
+        "A": 24,
+        "B": 24
+      },
+      "births": {
+        "A": 114,
+        "B": 153
+      },
+      "final": {
+        "A": 57,
+        "B": 74
+      },
+      "expansion": {
+        "A": 2.375,
+        "B": 3.0833333333333335
+      },
+      "B_over_A_birth_ratio": 1.3421052631578947,
+      "B_over_A_final_ratio": 1.2982456140350878,
+      "schedule_exact": true,
+      "mutation_enabled": false,
+      "shared_runtime_changed": false
+    },
+    "conservative-0.63-sham": {
+      "schema": "se-subject-vm-newborn-provisioning-cold-start-sg22-arm-v1",
+      "seed": 32001,
+      "arm": "conservative-0.63-sham",
+      "variant": "conservative-0.63",
+      "mixed": false,
+      "physics": {
+        "schema": "fixed-conservative-offspring-investment-v3",
+        "parent_debit": 1.399999976158142,
+        "eligibility_requirement": 2.799999952316284,
+        "newborn_endowment": 0.6299999952316284
+      },
+      "founders": {
+        "A": 24,
+        "B": 24
+      },
+      "births": {
+        "A": 125,
+        "B": 138
+      },
+      "final": {
+        "A": 58,
+        "B": 63
+      },
+      "expansion": {
+        "A": 2.4166666666666665,
+        "B": 2.625
+      },
+      "B_over_A_birth_ratio": 1.104,
+      "B_over_A_final_ratio": 1.0862068965517242,
+      "schedule_exact": true,
+      "mutation_enabled": false,
+      "shared_runtime_changed": false
+    },
+    "conservative-0.90-mixed": {
+      "schema": "se-subject-vm-newborn-provisioning-cold-start-sg22-arm-v1",
+      "seed": 32001,
+      "arm": "conservative-0.90-mixed",
+      "variant": "conservative-0.90",
+      "mixed": true,
+      "physics": {
+        "schema": "fixed-conservative-offspring-investment-v3",
+        "parent_debit": 1.399999976158142,
+        "eligibility_requirement": 2.799999952316284,
+        "newborn_endowment": 0.8999999761581421
+      },
+      "founders": {
+        "A": 24,
+        "B": 24
+      },
+      "births": {
+        "A": 117,
+        "B": 137
+      },
+      "final": {
+        "A": 66,
+        "B": 72
+      },
+      "expansion": {
+        "A": 2.75,
+        "B": 3.0
+      },
+      "B_over_A_birth_ratio": 1.170940170940171,
+      "B_over_A_final_ratio": 1.0909090909090908,
+      "schedule_exact": true,
+      "mutation_enabled": false,
+      "shared_runtime_changed": false
+    },
+    "conservative-0.90-sham": {
+      "schema": "se-subject-vm-newborn-provisioning-cold-start-sg22-arm-v1",
+      "seed": 32001,
+      "arm": "conservative-0.90-sham",
+      "variant": "conservative-0.90",
+      "mixed": false,
+      "physics": {
+        "schema": "fixed-conservative-offspring-investment-v3",
+        "parent_debit": 1.399999976158142,
+        "eligibility_requirement": 2.799999952316284,
+        "newborn_endowment": 0.8999999761581421
+      },
+      "founders": {
+        "A": 24,
+        "B": 24
+      },
+      "births": {
+        "A": 125,
+        "B": 116
+      },
+      "final": {
+        "A": 70,
+        "B": 60
+      },
+      "expansion": {
+        "A": 2.9166666666666665,
+        "B": 2.5
+      },
+      "B_over_A_birth_ratio": 0.928,
+      "B_over_A_final_ratio": 0.8571428571428571,
+      "schedule_exact": true,
+      "mutation_enabled": false,
+      "shared_runtime_changed": false
+    }
+  },
+  "diagnostic": {
+    "legacy": {
+      "log_birth_effect": 0.1952995251430363,
+      "log_final_effect": 0.17832210952450622,
+      "physics": {
+        "schema": "legacy-fixed-threshold-loss-v1",
+        "parent_debit": 1.399999976158142,
+        "eligibility_requirement": 2.799999952316284,
+        "newborn_endowment": 0.6299999952316284
+      }
+    },
+    "conservative-0.63": {
+      "log_birth_effect": 0.1952995251430363,
+      "log_final_effect": 0.17832210952450622,
+      "physics": {
+        "schema": "fixed-conservative-offspring-investment-v3",
+        "parent_debit": 1.399999976158142,
+        "eligibility_requirement": 2.799999952316284,
+        "newborn_endowment": 0.6299999952316284
+      }
+    },
+    "conservative-0.90": {
+      "log_birth_effect": 0.2325305372263053,
+      "log_final_effect": 0.24116205681688807,
+      "physics": {
+        "schema": "fixed-conservative-offspring-investment-v3",
+        "parent_debit": 1.399999976158142,
+        "eligibility_requirement": 2.799999952316284,
+        "newborn_endowment": 0.8999999761581421
+      }
+    }
+  }
+}

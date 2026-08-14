@@ -1,0 +1,70 @@
+{
+  "schema": "sg22-development-summary-v1",
+  "records": [
+    {
+      "legacy": {
+        "log_birth_effect": 0.1952995251430363,
+        "log_final_effect": 0.17832210952450622,
+        "physics": {
+          "schema": "legacy-fixed-threshold-loss-v1",
+          "parent_debit": 1.399999976158142,
+          "eligibility_requirement": 2.799999952316284,
+          "newborn_endowment": 0.6299999952316284
+        }
+      },
+      "conservative-0.63": {
+        "log_birth_effect": 0.1952995251430363,
+        "log_final_effect": 0.17832210952450622,
+        "physics": {
+          "schema": "fixed-conservative-offspring-investment-v3",
+          "parent_debit": 1.399999976158142,
+          "eligibility_requirement": 2.799999952316284,
+          "newborn_endowment": 0.6299999952316284
+        }
+      },
+      "conservative-0.90": {
+        "log_birth_effect": 0.2325305372263053,
+        "log_final_effect": 0.24116205681688807,
+        "physics": {
+          "schema": "fixed-conservative-offspring-investment-v3",
+          "parent_debit": 1.399999976158142,
+          "eligibility_requirement": 2.799999952316284,
+          "newborn_endowment": 0.8999999761581421
+        }
+      }
+    },
+    {
+      "legacy": {
+        "log_birth_effect": 0.21916369682189346,
+        "log_final_effect": 0.08079904200935151,
+        "physics": {
+          "schema": "legacy-fixed-threshold-loss-v1",
+          "parent_debit": 1.399999976158142,
+          "eligibility_requirement": 2.799999952316284,
+          "newborn_endowment": 0.6299999952316284
+        }
+      },
+      "conservative-0.63": {
+        "log_birth_effect": 0.21916369682189346,
+        "log_final_effect": 0.08079904200935151,
+        "physics": {
+          "schema": "fixed-conservative-offspring-investment-v3",
+          "parent_debit": 1.399999976158142,
+          "eligibility_requirement": 2.799999952316284,
+          "newborn_endowment": 0.6299999952316284
+        }
+      },
+      "conservative-0.90": {
+        "log_birth_effect": 0.22781729701408931,
+        "log_final_effect": 0.2491942285141523,
+        "physics": {
+          "schema": "fixed-conservative-offspring-investment-v3",
+          "parent_debit": 1.399999976158142,
+          "eligibility_requirement": 2.799999952316284,
+          "newborn_endowment": 0.8999999761581421
+        }
+      }
+    }
+  ],
+  "interpretation": "0.63 conservative compatibility is behavior-identical to legacy in both seeds; debit-conserved 0.90 provisioning increases sham-corrected net descendant effect in both. Formal preregistered without changing ecology/value/learning."
+}
