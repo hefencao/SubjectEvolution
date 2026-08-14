@@ -1,0 +1,59 @@
+{
+  "schema": "se-subject-vm-context-conditioned-value-interpretation-sg29-target-v1",
+  "status": "PREREGISTERED",
+  "formal_seeds": [
+    502112070,
+    1314686689,
+    1114912183,
+    2093827931,
+    1761177667,
+    1630197000,
+    1569570522,
+    1026044942
+  ],
+  "config_file": "mvp_short_subject_vm_thought_event_t8_chain_dynamics.json",
+  "config_file_sha256": "1ff687d96bffedef865e6ab7d7f6ccad82929c20f8d224d8018befac7a21e95b",
+  "experiment_source_sha256": "86c05216a5a746f8e9fc9639fe01cfb22f1991159d41a2874ad614ad989bcd88",
+  "parameters": {
+    "subjects": 128,
+    "low_context": 0.25,
+    "high_context": 0.75,
+    "context_cut_value": 0.5,
+    "objective_energy_cost_fact": 1.0,
+    "context_feature_gate": 2.0,
+    "action_bias": 1.5,
+    "action_output_gate": 4.0,
+    "fact_feedback_gate": 1.0,
+    "fact_to_readout_gate": 0.25,
+    "readout_context_gate": 4.0,
+    "readout_bias": -2.25,
+    "readout_modulation_gate": 1.0,
+    "pair_action_exposure_floor": 0.95,
+    "exact_tolerance": 1e-09
+  },
+  "qualification_contract": {
+    "all_sources_required": 8,
+    "initial_policy_and_samples_exact_across_arms": true,
+    "balanced_contexts_required": true,
+    "pair_action_exposure_floor": 0.95,
+    "intact_low_modulation_exact": -1.0,
+    "intact_high_modulation_exact": 1.0,
+    "context_input_cut_modulation_exact_zero": true,
+    "fact_path_cut_modulation_exact_zero": true,
+    "write_cut_raw_update_exact_intact": true,
+    "write_cut_retained_delta_exact_zero": true,
+    "same_context_low_sampled_pair_probability_direction": "strictly-negative",
+    "same_context_high_sampled_pair_probability_direction": "strictly-positive",
+    "opposite_context_sampled_pair_probability_change": "exact-zero-within-1e-9"
+  },
+  "scientific_boundary": {
+    "objective_fact": "resolution_energy_cost",
+    "objective_fact_encodes_good_bad": false,
+    "correct_action_in_subject_path": false,
+    "experiment_side_context_sign_selector": false,
+    "observer_output_enters_subject_path": false,
+    "controlled_graph_fixture_is_evolved_value_claim": false,
+    "qualified_claim_if_passed": "downstream context-conditioned graph-owned value interpretation + existing lifetime plasticity component only",
+    "evolved_context_value_qualified": false
+  }
+}
