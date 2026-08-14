@@ -1,0 +1,64 @@
+{
+  "schema": "se-subject-vm-multifact-value-readout-selection-sg14-target-v1",
+  "status": "PREREGISTERED",
+  "parent_main": "90da74cb0fed041e556ae1787cd3156caba073dc",
+  "experiment_source": "src/se/experiments/subject_vm_multifact_value_readout_selection_sg14.py",
+  "experiment_source_sha256": "e1836c8f39584c79258257217f5da2620bdb83a3c0642d31f75dcfd7f699b0ef",
+  "config_file": "mvp_short_subject_vm_thought_event_t8_chain_dynamics.json",
+  "config_file_sha256": "1ff687d96bffedef865e6ab7d7f6ccad82929c20f8d224d8018befac7a21e95b",
+  "formal_seeds": [
+    1723328168,
+    1806592930,
+    760048475,
+    874722272,
+    1739532333,
+    1588825786,
+    1312015894,
+    1560488283
+  ],
+  "parameters": {
+    "founders": 48,
+    "max_entities": 384,
+    "horizon_ticks": 240,
+    "grid_x": 2,
+    "grid_y": 2,
+    "energy_budget_per_tick": 4.8,
+    "fertility_budget_per_tick": 2.4,
+    "feedback_signal_gate": 8.0,
+    "controlled_readout_gate": 1.0,
+    "mutation_gate_std": 12.0,
+    "mutation_gate_min": -12.0,
+    "mutation_gate_max": 12.0
+  },
+  "qualification": {
+    "required_qualified_sources": 7,
+    "minimum_controlled_learned_bias": 1.0,
+    "write_cut_learned_bias_abs_max": 1e-12,
+    "minimum_controlled_harvest_ratio_over_cut": 3.0,
+    "minimum_useful_mutation_supply": 16,
+    "minimum_each_useful_sign": 5,
+    "minimum_final_useful_positive_fraction": 0.85,
+    "minimum_useful_positive_enrichment": 0.25,
+    "minimum_learning_specific_enrichment_gap": 0.2,
+    "minimum_positive_useful_learned_bias": 0.5
+  },
+  "controls": {
+    "controlled_value_middleware_is_diagnostic_only": true,
+    "controlled_value_resource0_readout_gate": 1.0,
+    "controlled_value_resource3_readout_gate": 1.0,
+    "controlled_value_distractor_readout_gate": 0.0,
+    "de_novo_founder_readout_gates_zero": true,
+    "de_novo_nonzero_readout_source": "ordinary generic topology birth mutation only",
+    "fixed_feedback_signal_gate_is_not_value_sign": true,
+    "write_cut_after_ordinary_update": true,
+    "subject_path_scalar_reward": false,
+    "subject_path_correct_action_selector": false,
+    "observer_writeback": false
+  },
+  "nonclaims": [
+    "context-generalized value system",
+    "autonomous attribution",
+    "general reinforcement learning",
+    "learning-rule evolution"
+  ]
+}

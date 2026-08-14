@@ -1,0 +1,10 @@
+{
+  "schema": "se-subject-vm-sg14-distractor-zero-audit-v1",
+  "seed": 26001,
+  "fact_index": 7,
+  "observations": 18398,
+  "nonzero_count": 0,
+  "max_abs": 0.0,
+  "zero_exact": true,
+  "subject_state_changed_by_audit": false
+}

@@ -1,0 +1,2489 @@
+{
+  "schema": "se-subject-vm-multifact-value-readout-selection-sg14-study-v1",
+  "parameters": {
+    "seeds": [
+      1723328168,
+      1806592930,
+      760048475,
+      874722272,
+      1739532333,
+      1588825786,
+      1312015894,
+      1560488283
+    ],
+    "founders": 48,
+    "max_entities": 384,
+    "horizon_ticks": 240,
+    "grid_x": 2,
+    "grid_y": 2,
+    "energy_budget_per_tick": 4.8,
+    "fertility_budget_per_tick": 2.4,
+    "maintenance_cost": 0.04,
+    "initial_energy": 3.2,
+    "max_energy": 5.0,
+    "initial_fertility": 0.5,
+    "reproduction_threshold": 2.8,
+    "reproduction_cost": 1.4,
+    "feedback_signal_gate": 8.0,
+    "controlled_readout_gate": 1.0,
+    "mutation_gate_std": 12.0,
+    "mutation_gate_min": -12.0,
+    "mutation_gate_max": 12.0
+  },
+  "records": [
+    {
+      "seed": 1723328168,
+      "arms": {
+        "controlled-value-intact": {
+          "label": "controlled-intact",
+          "controlled_value": true,
+          "evolve_readout": false,
+          "write_cut": false,
+          "founder_gate_vectors": [
+            [
+              1.0,
+              1.0,
+              0.0
+            ],
+            [
+              1.0,
+              1.0,
+              0.0
+            ],
+            [
+              1.0,
+              1.0,
+              0.0
+            ],
+            [
+              1.0,
+              1.0,
+              0.0
+            ]
+          ],
+          "resource_budget_exact_every_tick": true,
+          "final_alive": 75,
+          "total_births": 55,
+          "total_deaths": 28,
+          "harvest_attempts": 16024,
+          "harvest_successes": 16024,
+          "neutral_parent_useful_mutation_supply": {
+            "count": 0,
+            "positive": 0,
+            "negative": 0,
+            "zero": 0,
+            "positive_fraction_nonzero": 0.0,
+            "mean": 0.0
+          },
+          "neutral_parent_distractor_mutation_supply": {
+            "count": 0,
+            "positive": 0,
+            "negative": 0,
+            "zero": 0,
+            "positive_fraction_nonzero": 0.0,
+            "mean": 0.0
+          },
+          "neutral_parent_mutation_site_counts": {
+            "resource0": 0,
+            "resource3": 0,
+            "distractor": 0,
+            "other": 0
+          },
+          "final_useful_readout_score": {
+            "count": 75,
+            "positive": 75,
+            "negative": 0,
+            "zero": 0,
+            "positive_fraction_nonzero": 1.0,
+            "mean": 2.0
+          },
+          "final_distractor_readout": {
+            "count": 75,
+            "positive": 0,
+            "negative": 0,
+            "zero": 75,
+            "positive_fraction_nonzero": 0.0,
+            "mean": 0.0
+          },
+          "final_mean_harvest_learned_bias": 1.8287595796585083,
+          "final_positive_useful_mean_harvest_learned_bias": 1.8287595796585083,
+          "action_trajectory_fingerprint": "f88e3376dc1de4cf70c5eafe5f919dd95438e8986cbb325cf554960539441928"
+        },
+        "controlled-value-write-cut": {
+          "label": "controlled-cut",
+          "controlled_value": true,
+          "evolve_readout": false,
+          "write_cut": true,
+          "founder_gate_vectors": [
+            [
+              1.0,
+              1.0,
+              0.0
+            ],
+            [
+              1.0,
+              1.0,
+              0.0
+            ],
+            [
+              1.0,
+              1.0,
+              0.0
+            ],
+            [
+              1.0,
+              1.0,
+              0.0
+            ]
+          ],
+          "resource_budget_exact_every_tick": true,
+          "final_alive": 68,
+          "total_births": 72,
+          "total_deaths": 52,
+          "harvest_attempts": 2733,
+          "harvest_successes": 2733,
+          "neutral_parent_useful_mutation_supply": {
+            "count": 0,
+            "positive": 0,
+            "negative": 0,
+            "zero": 0,
+            "positive_fraction_nonzero": 0.0,
+            "mean": 0.0
+          },
+          "neutral_parent_distractor_mutation_supply": {
+            "count": 0,
+            "positive": 0,
+            "negative": 0,
+            "zero": 0,
+            "positive_fraction_nonzero": 0.0,
+            "mean": 0.0
+          },
+          "neutral_parent_mutation_site_counts": {
+            "resource0": 0,
+            "resource3": 0,
+            "distractor": 0,
+            "other": 0
+          },
+          "final_useful_readout_score": {
+            "count": 68,
+            "positive": 68,
+            "negative": 0,
+            "zero": 0,
+            "positive_fraction_nonzero": 1.0,
+            "mean": 2.0
+          },
+          "final_distractor_readout": {
+            "count": 68,
+            "positive": 0,
+            "negative": 0,
+            "zero": 68,
+            "positive_fraction_nonzero": 0.0,
+            "mean": 0.0
+          },
+          "final_mean_harvest_learned_bias": 0.0,
+          "final_positive_useful_mean_harvest_learned_bias": 0.0,
+          "action_trajectory_fingerprint": "c159dcda30d2cb9b9b30bea59a448994a7d27f48b05bfb9651d3498138adac5a"
+        },
+        "de-novo-intact": {
+          "label": "de-novo-intact",
+          "controlled_value": false,
+          "evolve_readout": true,
+          "write_cut": false,
+          "founder_gate_vectors": [
+            [
+              0.0,
+              0.0,
+              0.0
+            ],
+            [
+              0.0,
+              0.0,
+              0.0
+            ],
+            [
+              0.0,
+              0.0,
+              0.0
+            ],
+            [
+              0.0,
+              0.0,
+              0.0
+            ]
+          ],
+          "resource_budget_exact_every_tick": true,
+          "final_alive": 33,
+          "total_births": 56,
+          "total_deaths": 71,
+          "harvest_attempts": 4306,
+          "harvest_successes": 4306,
+          "neutral_parent_useful_mutation_supply": {
+            "count": 24,
+            "positive": 12,
+            "negative": 12,
+            "zero": 0,
+            "positive_fraction_nonzero": 0.5,
+            "mean": 0.30036862194538116
+          },
+          "neutral_parent_distractor_mutation_supply": {
+            "count": 13,
+            "positive": 6,
+            "negative": 7,
+            "zero": 0,
+            "positive_fraction_nonzero": 0.46153846153846156,
+            "mean": -2.6848999972526846
+          },
+          "neutral_parent_mutation_site_counts": {
+            "resource0": 13,
+            "resource3": 11,
+            "distractor": 13,
+            "other": 0
+          },
+          "final_useful_readout_score": {
+            "count": 33,
+            "positive": 17,
+            "negative": 0,
+            "zero": 16,
+            "positive_fraction_nonzero": 1.0,
+            "mean": 4.560198910308607
+          },
+          "final_distractor_readout": {
+            "count": 33,
+            "positive": 4,
+            "negative": 4,
+            "zero": 25,
+            "positive_fraction_nonzero": 0.5,
+            "mean": 0.21626803346655585
+          },
+          "final_mean_harvest_learned_bias": 1.033255884141633,
+          "final_positive_useful_mean_harvest_learned_bias": 2.0057320103925815,
+          "action_trajectory_fingerprint": "7f24664f263c55249f3301ffeb4c80c0f2c591bbcec927ab323ec97d2cdffbae"
+        },
+        "de-novo-write-cut": {
+          "label": "de-novo-cut",
+          "controlled_value": false,
+          "evolve_readout": true,
+          "write_cut": true,
+          "founder_gate_vectors": [
+            [
+              0.0,
+              0.0,
+              0.0
+            ],
+            [
+              0.0,
+              0.0,
+              0.0
+            ],
+            [
+              0.0,
+              0.0,
+              0.0
+            ],
+            [
+              0.0,
+              0.0,
+              0.0
+            ]
+          ],
+          "resource_budget_exact_every_tick": true,
+          "final_alive": 68,
+          "total_births": 70,
+          "total_deaths": 50,
+          "harvest_attempts": 2764,
+          "harvest_successes": 2764,
+          "neutral_parent_useful_mutation_supply": {
+            "count": 28,
+            "positive": 15,
+            "negative": 13,
+            "zero": 0,
+            "positive_fraction_nonzero": 0.5357142857142857,
+            "mean": -0.1166576040642602
+          },
+          "neutral_parent_distractor_mutation_supply": {
+            "count": 18,
+            "positive": 6,
+            "negative": 12,
+            "zero": 0,
+            "positive_fraction_nonzero": 0.3333333333333333,
+            "mean": -4.260250992245144
+          },
+          "neutral_parent_mutation_site_counts": {
+            "resource0": 14,
+            "resource3": 14,
+            "distractor": 18,
+            "other": 0
+          },
+          "final_useful_readout_score": {
+            "count": 68,
+            "positive": 8,
+            "negative": 10,
+            "zero": 50,
+            "positive_fraction_nonzero": 0.4444444444444444,
+            "mean": -0.26028454128433676
+          },
+          "final_distractor_readout": {
+            "count": 68,
+            "positive": 4,
+            "negative": 6,
+            "zero": 58,
+            "positive_fraction_nonzero": 0.4,
+            "mean": -0.4439513683319092
+          },
+          "final_mean_harvest_learned_bias": 0.0,
+          "final_positive_useful_mean_harvest_learned_bias": 0.0,
+          "action_trajectory_fingerprint": "46818d5a9eaf78b65844a1027047e324ab9a43490265ac23c36e406f89c68488"
+        }
+      }
+    },
+    {
+      "seed": 1806592930,
+      "arms": {
+        "controlled-value-intact": {
+          "label": "controlled-intact",
+          "controlled_value": true,
+          "evolve_readout": false,
+          "write_cut": false,
+          "founder_gate_vectors": [
+            [
+              1.0,
+              1.0,
+              0.0
+            ],
+            [
+              1.0,
+              1.0,
+              0.0
+            ],
+            [
+              1.0,
+              1.0,
+              0.0
+            ],
+            [
+              1.0,
+              1.0,
+              0.0
+            ]
+          ],
+          "resource_budget_exact_every_tick": true,
+          "final_alive": 77,
+          "total_births": 53,
+          "total_deaths": 24,
+          "harvest_attempts": 15663,
+          "harvest_successes": 15663,
+          "neutral_parent_useful_mutation_supply": {
+            "count": 0,
+            "positive": 0,
+            "negative": 0,
+            "zero": 0,
+            "positive_fraction_nonzero": 0.0,
+            "mean": 0.0
+          },
+          "neutral_parent_distractor_mutation_supply": {
+            "count": 0,
+            "positive": 0,
+            "negative": 0,
+            "zero": 0,
+            "positive_fraction_nonzero": 0.0,
+            "mean": 0.0
+          },
+          "neutral_parent_mutation_site_counts": {
+            "resource0": 0,
+            "resource3": 0,
+            "distractor": 0,
+            "other": 0
+          },
+          "final_useful_readout_score": {
+            "count": 77,
+            "positive": 77,
+            "negative": 0,
+            "zero": 0,
+            "positive_fraction_nonzero": 1.0,
+            "mean": 2.0
+          },
+          "final_distractor_readout": {
+            "count": 77,
+            "positive": 0,
+            "negative": 0,
+            "zero": 77,
+            "positive_fraction_nonzero": 0.0,
+            "mean": 0.0
+          },
+          "final_mean_harvest_learned_bias": 1.7951370131272775,
+          "final_positive_useful_mean_harvest_learned_bias": 1.7951370131272775,
+          "action_trajectory_fingerprint": "132fc19a517ca5dfe7b83d91af80b67e56908f61d0cc285d4fc9f83041765abe"
+        },
+        "controlled-value-write-cut": {
+          "label": "controlled-cut",
+          "controlled_value": true,
+          "evolve_readout": false,
+          "write_cut": true,
+          "founder_gate_vectors": [
+            [
+              1.0,
+              1.0,
+              0.0
+            ],
+            [
+              1.0,
+              1.0,
+              0.0
+            ],
+            [
+              1.0,
+              1.0,
+              0.0
+            ],
+            [
+              1.0,
+              1.0,
+              0.0
+            ]
+          ],
+          "resource_budget_exact_every_tick": true,
+          "final_alive": 72,
+          "total_births": 70,
+          "total_deaths": 46,
+          "harvest_attempts": 2830,
+          "harvest_successes": 2830,
+          "neutral_parent_useful_mutation_supply": {
+            "count": 0,
+            "positive": 0,
+            "negative": 0,
+            "zero": 0,
+            "positive_fraction_nonzero": 0.0,
+            "mean": 0.0
+          },
+          "neutral_parent_distractor_mutation_supply": {
+            "count": 0,
+            "positive": 0,
+            "negative": 0,
+            "zero": 0,
+            "positive_fraction_nonzero": 0.0,
+            "mean": 0.0
+          },
+          "neutral_parent_mutation_site_counts": {
+            "resource0": 0,
+            "resource3": 0,
+            "distractor": 0,
+            "other": 0
+          },
+          "final_useful_readout_score": {
+            "count": 72,
+            "positive": 72,
+            "negative": 0,
+            "zero": 0,
+            "positive_fraction_nonzero": 1.0,
+            "mean": 2.0
+          },
+          "final_distractor_readout": {
+            "count": 72,
+            "positive": 0,
+            "negative": 0,
+            "zero": 72,
+            "positive_fraction_nonzero": 0.0,
+            "mean": 0.0
+          },
+          "final_mean_harvest_learned_bias": 0.0,
+          "final_positive_useful_mean_harvest_learned_bias": 0.0,
+          "action_trajectory_fingerprint": "5440a7d8f62b95961179e805b948bb774211c70b6957863ec508de9d6f9616ad"
+        },
+        "de-novo-intact": {
+          "label": "de-novo-intact",
+          "controlled_value": false,
+          "evolve_readout": true,
+          "write_cut": false,
+          "founder_gate_vectors": [
+            [
+              0.0,
+              0.0,
+              0.0
+            ],
+            [
+              0.0,
+              0.0,
+              0.0
+            ],
+            [
+              0.0,
+              0.0,
+              0.0
+            ],
+            [
+              0.0,
+              0.0,
+              0.0
+            ]
+          ],
+          "resource_budget_exact_every_tick": true,
+          "final_alive": 28,
+          "total_births": 50,
+          "total_deaths": 70,
+          "harvest_attempts": 4495,
+          "harvest_successes": 4495,
+          "neutral_parent_useful_mutation_supply": {
+            "count": 26,
+            "positive": 14,
+            "negative": 12,
+            "zero": 0,
+            "positive_fraction_nonzero": 0.5384615384615384,
+            "mean": 0.6105711706555806
+          },
+          "neutral_parent_distractor_mutation_supply": {
+            "count": 9,
+            "positive": 4,
+            "negative": 5,
+            "zero": 0,
+            "positive_fraction_nonzero": 0.4444444444444444,
+            "mean": -1.6328717867533367
+          },
+          "neutral_parent_mutation_site_counts": {
+            "resource0": 15,
+            "resource3": 11,
+            "distractor": 9,
+            "other": 0
+          },
+          "final_useful_readout_score": {
+            "count": 28,
+            "positive": 17,
+            "negative": 0,
+            "zero": 11,
+            "positive_fraction_nonzero": 1.0,
+            "mean": 4.768297412033592
+          },
+          "final_distractor_readout": {
+            "count": 28,
+            "positive": 1,
+            "negative": 0,
+            "zero": 27,
+            "positive_fraction_nonzero": 1.0,
+            "mean": 0.24477011816842215
+          },
+          "final_mean_harvest_learned_bias": 1.231417492032051,
+          "final_positive_useful_mean_harvest_learned_bias": 2.028217045699849,
+          "action_trajectory_fingerprint": "a9705d67a4e40defd1fab10a673b76d2b21433beb096cbb4953f9e662aac8ef8"
+        },
+        "de-novo-write-cut": {
+          "label": "de-novo-cut",
+          "controlled_value": false,
+          "evolve_readout": true,
+          "write_cut": true,
+          "founder_gate_vectors": [
+            [
+              0.0,
+              0.0,
+              0.0
+            ],
+            [
+              0.0,
+              0.0,
+              0.0
+            ],
+            [
+              0.0,
+              0.0,
+              0.0
+            ],
+            [
+              0.0,
+              0.0,
+              0.0
+            ]
+          ],
+          "resource_budget_exact_every_tick": true,
+          "final_alive": 74,
+          "total_births": 68,
+          "total_deaths": 42,
+          "harvest_attempts": 2835,
+          "harvest_successes": 2835,
+          "neutral_parent_useful_mutation_supply": {
+            "count": 31,
+            "positive": 18,
+            "negative": 13,
+            "zero": 0,
+            "positive_fraction_nonzero": 0.5806451612903226,
+            "mean": 1.4798862681754175
+          },
+          "neutral_parent_distractor_mutation_supply": {
+            "count": 13,
+            "positive": 4,
+            "negative": 9,
+            "zero": 0,
+            "positive_fraction_nonzero": 0.3076923076923077,
+            "mean": -4.213939416867036
+          },
+          "neutral_parent_mutation_site_counts": {
+            "resource0": 17,
+            "resource3": 14,
+            "distractor": 13,
+            "other": 0
+          },
+          "final_useful_readout_score": {
+            "count": 74,
+            "positive": 10,
+            "negative": 6,
+            "zero": 58,
+            "positive_fraction_nonzero": 0.625,
+            "mean": 0.5139097175686747
+          },
+          "final_distractor_readout": {
+            "count": 74,
+            "positive": 3,
+            "negative": 6,
+            "zero": 65,
+            "positive_fraction_nonzero": 0.3333333333333333,
+            "mean": -0.4638272052681124
+          },
+          "final_mean_harvest_learned_bias": 0.0,
+          "final_positive_useful_mean_harvest_learned_bias": 0.0,
+          "action_trajectory_fingerprint": "5b36d47d2e4af861fdb2bc6633566c6e779a7554a04a7ad79a84026c5fce2649"
+        }
+      }
+    },
+    {
+      "seed": 760048475,
+      "arms": {
+        "controlled-value-intact": {
+          "label": "controlled-intact",
+          "controlled_value": true,
+          "evolve_readout": false,
+          "write_cut": false,
+          "founder_gate_vectors": [
+            [
+              1.0,
+              1.0,
+              0.0
+            ],
+            [
+              1.0,
+              1.0,
+              0.0
+            ],
+            [
+              1.0,
+              1.0,
+              0.0
+            ],
+            [
+              1.0,
+              1.0,
+              0.0
+            ]
+          ],
+          "resource_budget_exact_every_tick": true,
+          "final_alive": 78,
+          "total_births": 55,
+          "total_deaths": 25,
+          "harvest_attempts": 16311,
+          "harvest_successes": 16311,
+          "neutral_parent_useful_mutation_supply": {
+            "count": 0,
+            "positive": 0,
+            "negative": 0,
+            "zero": 0,
+            "positive_fraction_nonzero": 0.0,
+            "mean": 0.0
+          },
+          "neutral_parent_distractor_mutation_supply": {
+            "count": 0,
+            "positive": 0,
+            "negative": 0,
+            "zero": 0,
+            "positive_fraction_nonzero": 0.0,
+            "mean": 0.0
+          },
+          "neutral_parent_mutation_site_counts": {
+            "resource0": 0,
+            "resource3": 0,
+            "distractor": 0,
+            "other": 0
+          },
+          "final_useful_readout_score": {
+            "count": 78,
+            "positive": 78,
+            "negative": 0,
+            "zero": 0,
+            "positive_fraction_nonzero": 1.0,
+            "mean": 2.0
+          },
+          "final_distractor_readout": {
+            "count": 78,
+            "positive": 0,
+            "negative": 0,
+            "zero": 78,
+            "positive_fraction_nonzero": 0.0,
+            "mean": 0.0
+          },
+          "final_mean_harvest_learned_bias": 1.8043722961193476,
+          "final_positive_useful_mean_harvest_learned_bias": 1.8043722961193476,
+          "action_trajectory_fingerprint": "7e906dc40210709e0eec18d3d8c8fc023aa2ab195a880e3aa216236e0bf013bc"
+        },
+        "controlled-value-write-cut": {
+          "label": "controlled-cut",
+          "controlled_value": true,
+          "evolve_readout": false,
+          "write_cut": true,
+          "founder_gate_vectors": [
+            [
+              1.0,
+              1.0,
+              0.0
+            ],
+            [
+              1.0,
+              1.0,
+              0.0
+            ],
+            [
+              1.0,
+              1.0,
+              0.0
+            ],
+            [
+              1.0,
+              1.0,
+              0.0
+            ]
+          ],
+          "resource_budget_exact_every_tick": true,
+          "final_alive": 66,
+          "total_births": 63,
+          "total_deaths": 45,
+          "harvest_attempts": 2840,
+          "harvest_successes": 2840,
+          "neutral_parent_useful_mutation_supply": {
+            "count": 0,
+            "positive": 0,
+            "negative": 0,
+            "zero": 0,
+            "positive_fraction_nonzero": 0.0,
+            "mean": 0.0
+          },
+          "neutral_parent_distractor_mutation_supply": {
+            "count": 0,
+            "positive": 0,
+            "negative": 0,
+            "zero": 0,
+            "positive_fraction_nonzero": 0.0,
+            "mean": 0.0
+          },
+          "neutral_parent_mutation_site_counts": {
+            "resource0": 0,
+            "resource3": 0,
+            "distractor": 0,
+            "other": 0
+          },
+          "final_useful_readout_score": {
+            "count": 66,
+            "positive": 66,
+            "negative": 0,
+            "zero": 0,
+            "positive_fraction_nonzero": 1.0,
+            "mean": 2.0
+          },
+          "final_distractor_readout": {
+            "count": 66,
+            "positive": 0,
+            "negative": 0,
+            "zero": 66,
+            "positive_fraction_nonzero": 0.0,
+            "mean": 0.0
+          },
+          "final_mean_harvest_learned_bias": 0.0,
+          "final_positive_useful_mean_harvest_learned_bias": 0.0,
+          "action_trajectory_fingerprint": "fb6c72a7e83da86758d85df48316ab0c8abf0920c1f8795cc7cba301cb18af14"
+        },
+        "de-novo-intact": {
+          "label": "de-novo-intact",
+          "controlled_value": false,
+          "evolve_readout": true,
+          "write_cut": false,
+          "founder_gate_vectors": [
+            [
+              0.0,
+              0.0,
+              0.0
+            ],
+            [
+              0.0,
+              0.0,
+              0.0
+            ],
+            [
+              0.0,
+              0.0,
+              0.0
+            ],
+            [
+              0.0,
+              0.0,
+              0.0
+            ]
+          ],
+          "resource_budget_exact_every_tick": true,
+          "final_alive": 31,
+          "total_births": 59,
+          "total_deaths": 76,
+          "harvest_attempts": 4007,
+          "harvest_successes": 4007,
+          "neutral_parent_useful_mutation_supply": {
+            "count": 27,
+            "positive": 9,
+            "negative": 18,
+            "zero": 0,
+            "positive_fraction_nonzero": 0.3333333333333333,
+            "mean": -2.6751144285555237
+          },
+          "neutral_parent_distractor_mutation_supply": {
+            "count": 18,
+            "positive": 12,
+            "negative": 6,
+            "zero": 0,
+            "positive_fraction_nonzero": 0.6666666666666666,
+            "mean": 2.2939085910717645
+          },
+          "neutral_parent_mutation_site_counts": {
+            "resource0": 16,
+            "resource3": 11,
+            "distractor": 18,
+            "other": 0
+          },
+          "final_useful_readout_score": {
+            "count": 31,
+            "positive": 13,
+            "negative": 1,
+            "zero": 17,
+            "positive_fraction_nonzero": 0.9285714285714286,
+            "mean": 3.447184847247216
+          },
+          "final_distractor_readout": {
+            "count": 31,
+            "positive": 2,
+            "negative": 1,
+            "zero": 28,
+            "positive_fraction_nonzero": 0.6666666666666666,
+            "mean": 0.059658427392282797
+          },
+          "final_mean_harvest_learned_bias": 0.882491361710333,
+          "final_positive_useful_mean_harvest_learned_bias": 1.9748310309190016,
+          "action_trajectory_fingerprint": "1089898fb156b192c71e5b5247bc4654dde48b8f0bb32ab4c79c469e590873c3"
+        },
+        "de-novo-write-cut": {
+          "label": "de-novo-cut",
+          "controlled_value": false,
+          "evolve_readout": true,
+          "write_cut": true,
+          "founder_gate_vectors": [
+            [
+              0.0,
+              0.0,
+              0.0
+            ],
+            [
+              0.0,
+              0.0,
+              0.0
+            ],
+            [
+              0.0,
+              0.0,
+              0.0
+            ],
+            [
+              0.0,
+              0.0,
+              0.0
+            ]
+          ],
+          "resource_budget_exact_every_tick": true,
+          "final_alive": 68,
+          "total_births": 63,
+          "total_deaths": 43,
+          "harvest_attempts": 2860,
+          "harvest_successes": 2860,
+          "neutral_parent_useful_mutation_supply": {
+            "count": 28,
+            "positive": 9,
+            "negative": 19,
+            "zero": 0,
+            "positive_fraction_nonzero": 0.32142857142857145,
+            "mean": -3.1900172041995183
+          },
+          "neutral_parent_distractor_mutation_supply": {
+            "count": 20,
+            "positive": 12,
+            "negative": 8,
+            "zero": 0,
+            "positive_fraction_nonzero": 0.6,
+            "mean": 2.477211427688599
+          },
+          "neutral_parent_mutation_site_counts": {
+            "resource0": 17,
+            "resource3": 11,
+            "distractor": 20,
+            "other": 0
+          },
+          "final_useful_readout_score": {
+            "count": 68,
+            "positive": 5,
+            "negative": 5,
+            "zero": 58,
+            "positive_fraction_nonzero": 0.5,
+            "mean": 0.14787743810345144
+          },
+          "final_distractor_readout": {
+            "count": 68,
+            "positive": 11,
+            "negative": 5,
+            "zero": 52,
+            "positive_fraction_nonzero": 0.6875,
+            "mean": 0.8289366627440733
+          },
+          "final_mean_harvest_learned_bias": 0.0,
+          "final_positive_useful_mean_harvest_learned_bias": 0.0,
+          "action_trajectory_fingerprint": "a143dc55bd7c966c9005cfd00b5d28f7fd73b4bb80f26eab0e35eab884bc45c8"
+        }
+      }
+    },
+    {
+      "seed": 874722272,
+      "arms": {
+        "controlled-value-intact": {
+          "label": "controlled-intact",
+          "controlled_value": true,
+          "evolve_readout": false,
+          "write_cut": false,
+          "founder_gate_vectors": [
+            [
+              1.0,
+              1.0,
+              0.0
+            ],
+            [
+              1.0,
+              1.0,
+              0.0
+            ],
+            [
+              1.0,
+              1.0,
+              0.0
+            ],
+            [
+              1.0,
+              1.0,
+              0.0
+            ]
+          ],
+          "resource_budget_exact_every_tick": true,
+          "final_alive": 79,
+          "total_births": 46,
+          "total_deaths": 15,
+          "harvest_attempts": 16953,
+          "harvest_successes": 16953,
+          "neutral_parent_useful_mutation_supply": {
+            "count": 0,
+            "positive": 0,
+            "negative": 0,
+            "zero": 0,
+            "positive_fraction_nonzero": 0.0,
+            "mean": 0.0
+          },
+          "neutral_parent_distractor_mutation_supply": {
+            "count": 0,
+            "positive": 0,
+            "negative": 0,
+            "zero": 0,
+            "positive_fraction_nonzero": 0.0,
+            "mean": 0.0
+          },
+          "neutral_parent_mutation_site_counts": {
+            "resource0": 0,
+            "resource3": 0,
+            "distractor": 0,
+            "other": 0
+          },
+          "final_useful_readout_score": {
+            "count": 79,
+            "positive": 79,
+            "negative": 0,
+            "zero": 0,
+            "positive_fraction_nonzero": 1.0,
+            "mean": 2.0
+          },
+          "final_distractor_readout": {
+            "count": 79,
+            "positive": 0,
+            "negative": 0,
+            "zero": 79,
+            "positive_fraction_nonzero": 0.0,
+            "mean": 0.0
+          },
+          "final_mean_harvest_learned_bias": 1.8685471768714959,
+          "final_positive_useful_mean_harvest_learned_bias": 1.8685471768714959,
+          "action_trajectory_fingerprint": "03e2cd08e1a74bb4bdf471c40ca0f30bdeb83979bb4820adacb5994cbb4c1b77"
+        },
+        "controlled-value-write-cut": {
+          "label": "controlled-cut",
+          "controlled_value": true,
+          "evolve_readout": false,
+          "write_cut": true,
+          "founder_gate_vectors": [
+            [
+              1.0,
+              1.0,
+              0.0
+            ],
+            [
+              1.0,
+              1.0,
+              0.0
+            ],
+            [
+              1.0,
+              1.0,
+              0.0
+            ],
+            [
+              1.0,
+              1.0,
+              0.0
+            ]
+          ],
+          "resource_budget_exact_every_tick": true,
+          "final_alive": 69,
+          "total_births": 65,
+          "total_deaths": 44,
+          "harvest_attempts": 2661,
+          "harvest_successes": 2661,
+          "neutral_parent_useful_mutation_supply": {
+            "count": 0,
+            "positive": 0,
+            "negative": 0,
+            "zero": 0,
+            "positive_fraction_nonzero": 0.0,
+            "mean": 0.0
+          },
+          "neutral_parent_distractor_mutation_supply": {
+            "count": 0,
+            "positive": 0,
+            "negative": 0,
+            "zero": 0,
+            "positive_fraction_nonzero": 0.0,
+            "mean": 0.0
+          },
+          "neutral_parent_mutation_site_counts": {
+            "resource0": 0,
+            "resource3": 0,
+            "distractor": 0,
+            "other": 0
+          },
+          "final_useful_readout_score": {
+            "count": 69,
+            "positive": 69,
+            "negative": 0,
+            "zero": 0,
+            "positive_fraction_nonzero": 1.0,
+            "mean": 2.0
+          },
+          "final_distractor_readout": {
+            "count": 69,
+            "positive": 0,
+            "negative": 0,
+            "zero": 69,
+            "positive_fraction_nonzero": 0.0,
+            "mean": 0.0
+          },
+          "final_mean_harvest_learned_bias": 0.0,
+          "final_positive_useful_mean_harvest_learned_bias": 0.0,
+          "action_trajectory_fingerprint": "41d7f702db02eec27dee0095b8a921a0fb6312e6e89b4faa9ff1c1cae9e3df07"
+        },
+        "de-novo-intact": {
+          "label": "de-novo-intact",
+          "controlled_value": false,
+          "evolve_readout": true,
+          "write_cut": false,
+          "founder_gate_vectors": [
+            [
+              0.0,
+              0.0,
+              0.0
+            ],
+            [
+              0.0,
+              0.0,
+              0.0
+            ],
+            [
+              0.0,
+              0.0,
+              0.0
+            ],
+            [
+              0.0,
+              0.0,
+              0.0
+            ]
+          ],
+          "resource_budget_exact_every_tick": true,
+          "final_alive": 36,
+          "total_births": 50,
+          "total_deaths": 62,
+          "harvest_attempts": 3839,
+          "harvest_successes": 3839,
+          "neutral_parent_useful_mutation_supply": {
+            "count": 20,
+            "positive": 11,
+            "negative": 9,
+            "zero": 0,
+            "positive_fraction_nonzero": 0.55,
+            "mean": 1.0054007023572922
+          },
+          "neutral_parent_distractor_mutation_supply": {
+            "count": 14,
+            "positive": 5,
+            "negative": 9,
+            "zero": 0,
+            "positive_fraction_nonzero": 0.35714285714285715,
+            "mean": -1.337620198726654
+          },
+          "neutral_parent_mutation_site_counts": {
+            "resource0": 9,
+            "resource3": 11,
+            "distractor": 14,
+            "other": 0
+          },
+          "final_useful_readout_score": {
+            "count": 36,
+            "positive": 11,
+            "negative": 0,
+            "zero": 25,
+            "positive_fraction_nonzero": 1.0,
+            "mean": 2.1646921899583607
+          },
+          "final_distractor_readout": {
+            "count": 36,
+            "positive": 2,
+            "negative": 0,
+            "zero": 34,
+            "positive_fraction_nonzero": 1.0,
+            "mean": 0.39261534478929305
+          },
+          "final_mean_harvest_learned_bias": 0.6424485312567817,
+          "final_positive_useful_mean_harvest_learned_bias": 2.102558829567649,
+          "action_trajectory_fingerprint": "5a12117fb766e2a392a4c520394f899a3e5b926319bf64dfb83a938087bfeb38"
+        },
+        "de-novo-write-cut": {
+          "label": "de-novo-cut",
+          "controlled_value": false,
+          "evolve_readout": true,
+          "write_cut": true,
+          "founder_gate_vectors": [
+            [
+              0.0,
+              0.0,
+              0.0
+            ],
+            [
+              0.0,
+              0.0,
+              0.0
+            ],
+            [
+              0.0,
+              0.0,
+              0.0
+            ],
+            [
+              0.0,
+              0.0,
+              0.0
+            ]
+          ],
+          "resource_budget_exact_every_tick": true,
+          "final_alive": 74,
+          "total_births": 67,
+          "total_deaths": 41,
+          "harvest_attempts": 2738,
+          "harvest_successes": 2738,
+          "neutral_parent_useful_mutation_supply": {
+            "count": 31,
+            "positive": 18,
+            "negative": 13,
+            "zero": 0,
+            "positive_fraction_nonzero": 0.5806451612903226,
+            "mean": 2.5284669764580263
+          },
+          "neutral_parent_distractor_mutation_supply": {
+            "count": 17,
+            "positive": 6,
+            "negative": 11,
+            "zero": 0,
+            "positive_fraction_nonzero": 0.35294117647058826,
+            "mean": -1.7155812558005838
+          },
+          "neutral_parent_mutation_site_counts": {
+            "resource0": 19,
+            "resource3": 12,
+            "distractor": 17,
+            "other": 0
+          },
+          "final_useful_readout_score": {
+            "count": 74,
+            "positive": 13,
+            "negative": 11,
+            "zero": 50,
+            "positive_fraction_nonzero": 0.5416666666666666,
+            "mean": 0.6477887936540552
+          },
+          "final_distractor_readout": {
+            "count": 74,
+            "positive": 3,
+            "negative": 4,
+            "zero": 67,
+            "positive_fraction_nonzero": 0.42857142857142855,
+            "mean": 0.1369275096300486
+          },
+          "final_mean_harvest_learned_bias": 0.0,
+          "final_positive_useful_mean_harvest_learned_bias": 0.0,
+          "action_trajectory_fingerprint": "d46cca7decce476d20af4b8782e6304ddfa5251dadff7a1007eff33df410f01f"
+        }
+      }
+    },
+    {
+      "seed": 1739532333,
+      "arms": {
+        "controlled-value-intact": {
+          "label": "controlled-intact",
+          "controlled_value": true,
+          "evolve_readout": false,
+          "write_cut": false,
+          "founder_gate_vectors": [
+            [
+              1.0,
+              1.0,
+              0.0
+            ],
+            [
+              1.0,
+              1.0,
+              0.0
+            ],
+            [
+              1.0,
+              1.0,
+              0.0
+            ],
+            [
+              1.0,
+              1.0,
+              0.0
+            ]
+          ],
+          "resource_budget_exact_every_tick": true,
+          "final_alive": 78,
+          "total_births": 55,
+          "total_deaths": 25,
+          "harvest_attempts": 17046,
+          "harvest_successes": 17046,
+          "neutral_parent_useful_mutation_supply": {
+            "count": 0,
+            "positive": 0,
+            "negative": 0,
+            "zero": 0,
+            "positive_fraction_nonzero": 0.0,
+            "mean": 0.0
+          },
+          "neutral_parent_distractor_mutation_supply": {
+            "count": 0,
+            "positive": 0,
+            "negative": 0,
+            "zero": 0,
+            "positive_fraction_nonzero": 0.0,
+            "mean": 0.0
+          },
+          "neutral_parent_mutation_site_counts": {
+            "resource0": 0,
+            "resource3": 0,
+            "distractor": 0,
+            "other": 0
+          },
+          "final_useful_readout_score": {
+            "count": 78,
+            "positive": 78,
+            "negative": 0,
+            "zero": 0,
+            "positive_fraction_nonzero": 1.0,
+            "mean": 2.0
+          },
+          "final_distractor_readout": {
+            "count": 78,
+            "positive": 0,
+            "negative": 0,
+            "zero": 78,
+            "positive_fraction_nonzero": 0.0,
+            "mean": 0.0
+          },
+          "final_mean_harvest_learned_bias": 1.8310346526977344,
+          "final_positive_useful_mean_harvest_learned_bias": 1.8310346526977344,
+          "action_trajectory_fingerprint": "68ee89f49588efedd97f62401211aa5d1fcbc1758af08b9989a571a3832c5aa7"
+        },
+        "controlled-value-write-cut": {
+          "label": "controlled-cut",
+          "controlled_value": true,
+          "evolve_readout": false,
+          "write_cut": true,
+          "founder_gate_vectors": [
+            [
+              1.0,
+              1.0,
+              0.0
+            ],
+            [
+              1.0,
+              1.0,
+              0.0
+            ],
+            [
+              1.0,
+              1.0,
+              0.0
+            ],
+            [
+              1.0,
+              1.0,
+              0.0
+            ]
+          ],
+          "resource_budget_exact_every_tick": true,
+          "final_alive": 60,
+          "total_births": 67,
+          "total_deaths": 55,
+          "harvest_attempts": 2679,
+          "harvest_successes": 2679,
+          "neutral_parent_useful_mutation_supply": {
+            "count": 0,
+            "positive": 0,
+            "negative": 0,
+            "zero": 0,
+            "positive_fraction_nonzero": 0.0,
+            "mean": 0.0
+          },
+          "neutral_parent_distractor_mutation_supply": {
+            "count": 0,
+            "positive": 0,
+            "negative": 0,
+            "zero": 0,
+            "positive_fraction_nonzero": 0.0,
+            "mean": 0.0
+          },
+          "neutral_parent_mutation_site_counts": {
+            "resource0": 0,
+            "resource3": 0,
+            "distractor": 0,
+            "other": 0
+          },
+          "final_useful_readout_score": {
+            "count": 60,
+            "positive": 60,
+            "negative": 0,
+            "zero": 0,
+            "positive_fraction_nonzero": 1.0,
+            "mean": 2.0
+          },
+          "final_distractor_readout": {
+            "count": 60,
+            "positive": 0,
+            "negative": 0,
+            "zero": 60,
+            "positive_fraction_nonzero": 0.0,
+            "mean": 0.0
+          },
+          "final_mean_harvest_learned_bias": 0.0,
+          "final_positive_useful_mean_harvest_learned_bias": 0.0,
+          "action_trajectory_fingerprint": "a1d1eb24ccfa82d84cacc7ca1409980ea1aa49624dc3fac5c628857659141e96"
+        },
+        "de-novo-intact": {
+          "label": "de-novo-intact",
+          "controlled_value": false,
+          "evolve_readout": true,
+          "write_cut": false,
+          "founder_gate_vectors": [
+            [
+              0.0,
+              0.0,
+              0.0
+            ],
+            [
+              0.0,
+              0.0,
+              0.0
+            ],
+            [
+              0.0,
+              0.0,
+              0.0
+            ],
+            [
+              0.0,
+              0.0,
+              0.0
+            ]
+          ],
+          "resource_budget_exact_every_tick": true,
+          "final_alive": 32,
+          "total_births": 58,
+          "total_deaths": 74,
+          "harvest_attempts": 4157,
+          "harvest_successes": 4157,
+          "neutral_parent_useful_mutation_supply": {
+            "count": 21,
+            "positive": 10,
+            "negative": 11,
+            "zero": 0,
+            "positive_fraction_nonzero": 0.47619047619047616,
+            "mean": 0.8155553028697059
+          },
+          "neutral_parent_distractor_mutation_supply": {
+            "count": 17,
+            "positive": 8,
+            "negative": 9,
+            "zero": 0,
+            "positive_fraction_nonzero": 0.47058823529411764,
+            "mean": -0.6916853347245384
+          },
+          "neutral_parent_mutation_site_counts": {
+            "resource0": 11,
+            "resource3": 10,
+            "distractor": 17,
+            "other": 0
+          },
+          "final_useful_readout_score": {
+            "count": 32,
+            "positive": 15,
+            "negative": 0,
+            "zero": 17,
+            "positive_fraction_nonzero": 1.0,
+            "mean": 4.438698303070851
+          },
+          "final_distractor_readout": {
+            "count": 32,
+            "positive": 2,
+            "negative": 1,
+            "zero": 29,
+            "positive_fraction_nonzero": 0.6666666666666666,
+            "mean": -0.05186490807682276
+          },
+          "final_mean_harvest_learned_bias": 0.8017069601919502,
+          "final_positive_useful_mean_harvest_learned_bias": 1.7103081817428272,
+          "action_trajectory_fingerprint": "d447f52f60f5f5e43ccc73b66415b72593bbd42064829c306a40feb39a43d693"
+        },
+        "de-novo-write-cut": {
+          "label": "de-novo-cut",
+          "controlled_value": false,
+          "evolve_readout": true,
+          "write_cut": true,
+          "founder_gate_vectors": [
+            [
+              0.0,
+              0.0,
+              0.0
+            ],
+            [
+              0.0,
+              0.0,
+              0.0
+            ],
+            [
+              0.0,
+              0.0,
+              0.0
+            ],
+            [
+              0.0,
+              0.0,
+              0.0
+            ]
+          ],
+          "resource_budget_exact_every_tick": true,
+          "final_alive": 60,
+          "total_births": 67,
+          "total_deaths": 55,
+          "harvest_attempts": 2679,
+          "harvest_successes": 2679,
+          "neutral_parent_useful_mutation_supply": {
+            "count": 31,
+            "positive": 10,
+            "negative": 21,
+            "zero": 0,
+            "positive_fraction_nonzero": 0.3225806451612903,
+            "mean": -1.666162183688533
+          },
+          "neutral_parent_distractor_mutation_supply": {
+            "count": 18,
+            "positive": 7,
+            "negative": 11,
+            "zero": 0,
+            "positive_fraction_nonzero": 0.3888888888888889,
+            "mean": -2.0982015480597815
+          },
+          "neutral_parent_mutation_site_counts": {
+            "resource0": 18,
+            "resource3": 13,
+            "distractor": 18,
+            "other": 0
+          },
+          "final_useful_readout_score": {
+            "count": 60,
+            "positive": 4,
+            "negative": 13,
+            "zero": 43,
+            "positive_fraction_nonzero": 0.23529411764705882,
+            "mean": -0.6108405383924643
+          },
+          "final_distractor_readout": {
+            "count": 60,
+            "positive": 5,
+            "negative": 3,
+            "zero": 52,
+            "positive_fraction_nonzero": 0.625,
+            "mean": 0.1331991011897723
+          },
+          "final_mean_harvest_learned_bias": 0.0,
+          "final_positive_useful_mean_harvest_learned_bias": 0.0,
+          "action_trajectory_fingerprint": "b3e78485e8492c5c468469e4ff1395fc0e876af5977bf1401ec3f422999dee84"
+        }
+      }
+    },
+    {
+      "seed": 1588825786,
+      "arms": {
+        "controlled-value-intact": {
+          "label": "controlled-intact",
+          "controlled_value": true,
+          "evolve_readout": false,
+          "write_cut": false,
+          "founder_gate_vectors": [
+            [
+              1.0,
+              1.0,
+              0.0
+            ],
+            [
+              1.0,
+              1.0,
+              0.0
+            ],
+            [
+              1.0,
+              1.0,
+              0.0
+            ],
+            [
+              1.0,
+              1.0,
+              0.0
+            ]
+          ],
+          "resource_budget_exact_every_tick": true,
+          "final_alive": 78,
+          "total_births": 52,
+          "total_deaths": 22,
+          "harvest_attempts": 16249,
+          "harvest_successes": 16249,
+          "neutral_parent_useful_mutation_supply": {
+            "count": 0,
+            "positive": 0,
+            "negative": 0,
+            "zero": 0,
+            "positive_fraction_nonzero": 0.0,
+            "mean": 0.0
+          },
+          "neutral_parent_distractor_mutation_supply": {
+            "count": 0,
+            "positive": 0,
+            "negative": 0,
+            "zero": 0,
+            "positive_fraction_nonzero": 0.0,
+            "mean": 0.0
+          },
+          "neutral_parent_mutation_site_counts": {
+            "resource0": 0,
+            "resource3": 0,
+            "distractor": 0,
+            "other": 0
+          },
+          "final_useful_readout_score": {
+            "count": 78,
+            "positive": 78,
+            "negative": 0,
+            "zero": 0,
+            "positive_fraction_nonzero": 1.0,
+            "mean": 2.0
+          },
+          "final_distractor_readout": {
+            "count": 78,
+            "positive": 0,
+            "negative": 0,
+            "zero": 78,
+            "positive_fraction_nonzero": 0.0,
+            "mean": 0.0
+          },
+          "final_mean_harvest_learned_bias": 1.7588722560650263,
+          "final_positive_useful_mean_harvest_learned_bias": 1.7588722560650263,
+          "action_trajectory_fingerprint": "4cdb9f54a142250e0055a4fc28a466a0c1aaada19c7947ab792c1998af5ef4dc"
+        },
+        "controlled-value-write-cut": {
+          "label": "controlled-cut",
+          "controlled_value": true,
+          "evolve_readout": false,
+          "write_cut": true,
+          "founder_gate_vectors": [
+            [
+              1.0,
+              1.0,
+              0.0
+            ],
+            [
+              1.0,
+              1.0,
+              0.0
+            ],
+            [
+              1.0,
+              1.0,
+              0.0
+            ],
+            [
+              1.0,
+              1.0,
+              0.0
+            ]
+          ],
+          "resource_budget_exact_every_tick": true,
+          "final_alive": 72,
+          "total_births": 68,
+          "total_deaths": 44,
+          "harvest_attempts": 2864,
+          "harvest_successes": 2864,
+          "neutral_parent_useful_mutation_supply": {
+            "count": 0,
+            "positive": 0,
+            "negative": 0,
+            "zero": 0,
+            "positive_fraction_nonzero": 0.0,
+            "mean": 0.0
+          },
+          "neutral_parent_distractor_mutation_supply": {
+            "count": 0,
+            "positive": 0,
+            "negative": 0,
+            "zero": 0,
+            "positive_fraction_nonzero": 0.0,
+            "mean": 0.0
+          },
+          "neutral_parent_mutation_site_counts": {
+            "resource0": 0,
+            "resource3": 0,
+            "distractor": 0,
+            "other": 0
+          },
+          "final_useful_readout_score": {
+            "count": 72,
+            "positive": 72,
+            "negative": 0,
+            "zero": 0,
+            "positive_fraction_nonzero": 1.0,
+            "mean": 2.0
+          },
+          "final_distractor_readout": {
+            "count": 72,
+            "positive": 0,
+            "negative": 0,
+            "zero": 72,
+            "positive_fraction_nonzero": 0.0,
+            "mean": 0.0
+          },
+          "final_mean_harvest_learned_bias": 0.0,
+          "final_positive_useful_mean_harvest_learned_bias": 0.0,
+          "action_trajectory_fingerprint": "439c89fd0adf7e8facfef0194b11ca85bebdf732b972c6eebb0d61d357df575c"
+        },
+        "de-novo-intact": {
+          "label": "de-novo-intact",
+          "controlled_value": false,
+          "evolve_readout": true,
+          "write_cut": false,
+          "founder_gate_vectors": [
+            [
+              0.0,
+              0.0,
+              0.0
+            ],
+            [
+              0.0,
+              0.0,
+              0.0
+            ],
+            [
+              0.0,
+              0.0,
+              0.0
+            ],
+            [
+              0.0,
+              0.0,
+              0.0
+            ]
+          ],
+          "resource_budget_exact_every_tick": true,
+          "final_alive": 30,
+          "total_births": 53,
+          "total_deaths": 71,
+          "harvest_attempts": 4260,
+          "harvest_successes": 4260,
+          "neutral_parent_useful_mutation_supply": {
+            "count": 23,
+            "positive": 12,
+            "negative": 11,
+            "zero": 0,
+            "positive_fraction_nonzero": 0.5217391304347826,
+            "mean": -0.14263282133185345
+          },
+          "neutral_parent_distractor_mutation_supply": {
+            "count": 12,
+            "positive": 6,
+            "negative": 6,
+            "zero": 0,
+            "positive_fraction_nonzero": 0.5,
+            "mean": 0.8053823709487915
+          },
+          "neutral_parent_mutation_site_counts": {
+            "resource0": 16,
+            "resource3": 7,
+            "distractor": 12,
+            "other": 0
+          },
+          "final_useful_readout_score": {
+            "count": 30,
+            "positive": 14,
+            "negative": 0,
+            "zero": 16,
+            "positive_fraction_nonzero": 1.0,
+            "mean": 3.679228091239929
+          },
+          "final_distractor_readout": {
+            "count": 30,
+            "positive": 2,
+            "negative": 4,
+            "zero": 24,
+            "positive_fraction_nonzero": 0.3333333333333333,
+            "mean": -0.6510294119517008
+          },
+          "final_mean_harvest_learned_bias": 1.0823665936787923,
+          "final_positive_useful_mean_harvest_learned_bias": 2.319356986454555,
+          "action_trajectory_fingerprint": "8ff4427bf943e9a5ad3730585a7f30f608a8694c2ef055afa9adddd774e3c835"
+        },
+        "de-novo-write-cut": {
+          "label": "de-novo-cut",
+          "controlled_value": false,
+          "evolve_readout": true,
+          "write_cut": true,
+          "founder_gate_vectors": [
+            [
+              0.0,
+              0.0,
+              0.0
+            ],
+            [
+              0.0,
+              0.0,
+              0.0
+            ],
+            [
+              0.0,
+              0.0,
+              0.0
+            ],
+            [
+              0.0,
+              0.0,
+              0.0
+            ]
+          ],
+          "resource_budget_exact_every_tick": true,
+          "final_alive": 73,
+          "total_births": 71,
+          "total_deaths": 46,
+          "harvest_attempts": 2880,
+          "harvest_successes": 2880,
+          "neutral_parent_useful_mutation_supply": {
+            "count": 26,
+            "positive": 11,
+            "negative": 15,
+            "zero": 0,
+            "positive_fraction_nonzero": 0.4230769230769231,
+            "mean": -0.9760531072433178
+          },
+          "neutral_parent_distractor_mutation_supply": {
+            "count": 17,
+            "positive": 11,
+            "negative": 6,
+            "zero": 0,
+            "positive_fraction_nonzero": 0.6470588235294118,
+            "mean": 3.494208532221177
+          },
+          "neutral_parent_mutation_site_counts": {
+            "resource0": 16,
+            "resource3": 10,
+            "distractor": 17,
+            "other": 0
+          },
+          "final_useful_readout_score": {
+            "count": 73,
+            "positive": 7,
+            "negative": 13,
+            "zero": 53,
+            "positive_fraction_nonzero": 0.35,
+            "mean": -0.6131908134238361
+          },
+          "final_distractor_readout": {
+            "count": 73,
+            "positive": 5,
+            "negative": 9,
+            "zero": 59,
+            "positive_fraction_nonzero": 0.35714285714285715,
+            "mean": -0.37064047708903275
+          },
+          "final_mean_harvest_learned_bias": 0.0,
+          "final_positive_useful_mean_harvest_learned_bias": 0.0,
+          "action_trajectory_fingerprint": "b0530117ad768b838e5fa2af58a9778c1701f1a028c3c6479f06313cb98aa541"
+        }
+      }
+    },
+    {
+      "seed": 1312015894,
+      "arms": {
+        "controlled-value-intact": {
+          "label": "controlled-intact",
+          "controlled_value": true,
+          "evolve_readout": false,
+          "write_cut": false,
+          "founder_gate_vectors": [
+            [
+              1.0,
+              1.0,
+              0.0
+            ],
+            [
+              1.0,
+              1.0,
+              0.0
+            ],
+            [
+              1.0,
+              1.0,
+              0.0
+            ],
+            [
+              1.0,
+              1.0,
+              0.0
+            ]
+          ],
+          "resource_budget_exact_every_tick": true,
+          "final_alive": 72,
+          "total_births": 46,
+          "total_deaths": 22,
+          "harvest_attempts": 14868,
+          "harvest_successes": 14868,
+          "neutral_parent_useful_mutation_supply": {
+            "count": 0,
+            "positive": 0,
+            "negative": 0,
+            "zero": 0,
+            "positive_fraction_nonzero": 0.0,
+            "mean": 0.0
+          },
+          "neutral_parent_distractor_mutation_supply": {
+            "count": 0,
+            "positive": 0,
+            "negative": 0,
+            "zero": 0,
+            "positive_fraction_nonzero": 0.0,
+            "mean": 0.0
+          },
+          "neutral_parent_mutation_site_counts": {
+            "resource0": 0,
+            "resource3": 0,
+            "distractor": 0,
+            "other": 0
+          },
+          "final_useful_readout_score": {
+            "count": 72,
+            "positive": 72,
+            "negative": 0,
+            "zero": 0,
+            "positive_fraction_nonzero": 1.0,
+            "mean": 2.0
+          },
+          "final_distractor_readout": {
+            "count": 72,
+            "positive": 0,
+            "negative": 0,
+            "zero": 72,
+            "positive_fraction_nonzero": 0.0,
+            "mean": 0.0
+          },
+          "final_mean_harvest_learned_bias": 1.7687119725677702,
+          "final_positive_useful_mean_harvest_learned_bias": 1.7687119725677702,
+          "action_trajectory_fingerprint": "6785761d4c7374e8ebbb9bd47f9c69a4aefb4b41378519f5b96b4f8bda662488"
+        },
+        "controlled-value-write-cut": {
+          "label": "controlled-cut",
+          "controlled_value": true,
+          "evolve_readout": false,
+          "write_cut": true,
+          "founder_gate_vectors": [
+            [
+              1.0,
+              1.0,
+              0.0
+            ],
+            [
+              1.0,
+              1.0,
+              0.0
+            ],
+            [
+              1.0,
+              1.0,
+              0.0
+            ],
+            [
+              1.0,
+              1.0,
+              0.0
+            ]
+          ],
+          "resource_budget_exact_every_tick": true,
+          "final_alive": 54,
+          "total_births": 65,
+          "total_deaths": 59,
+          "harvest_attempts": 2493,
+          "harvest_successes": 2493,
+          "neutral_parent_useful_mutation_supply": {
+            "count": 0,
+            "positive": 0,
+            "negative": 0,
+            "zero": 0,
+            "positive_fraction_nonzero": 0.0,
+            "mean": 0.0
+          },
+          "neutral_parent_distractor_mutation_supply": {
+            "count": 0,
+            "positive": 0,
+            "negative": 0,
+            "zero": 0,
+            "positive_fraction_nonzero": 0.0,
+            "mean": 0.0
+          },
+          "neutral_parent_mutation_site_counts": {
+            "resource0": 0,
+            "resource3": 0,
+            "distractor": 0,
+            "other": 0
+          },
+          "final_useful_readout_score": {
+            "count": 54,
+            "positive": 54,
+            "negative": 0,
+            "zero": 0,
+            "positive_fraction_nonzero": 1.0,
+            "mean": 2.0
+          },
+          "final_distractor_readout": {
+            "count": 54,
+            "positive": 0,
+            "negative": 0,
+            "zero": 54,
+            "positive_fraction_nonzero": 0.0,
+            "mean": 0.0
+          },
+          "final_mean_harvest_learned_bias": 0.0,
+          "final_positive_useful_mean_harvest_learned_bias": 0.0,
+          "action_trajectory_fingerprint": "6f67712d73a1fa225b29f23c73b5a983f8a21bd1cbcafecdf97f07f5620afdee"
+        },
+        "de-novo-intact": {
+          "label": "de-novo-intact",
+          "controlled_value": false,
+          "evolve_readout": true,
+          "write_cut": false,
+          "founder_gate_vectors": [
+            [
+              0.0,
+              0.0,
+              0.0
+            ],
+            [
+              0.0,
+              0.0,
+              0.0
+            ],
+            [
+              0.0,
+              0.0,
+              0.0
+            ],
+            [
+              0.0,
+              0.0,
+              0.0
+            ]
+          ],
+          "resource_budget_exact_every_tick": true,
+          "final_alive": 28,
+          "total_births": 59,
+          "total_deaths": 79,
+          "harvest_attempts": 4134,
+          "harvest_successes": 4134,
+          "neutral_parent_useful_mutation_supply": {
+            "count": 22,
+            "positive": 10,
+            "negative": 12,
+            "zero": 0,
+            "positive_fraction_nonzero": 0.45454545454545453,
+            "mean": -1.9275872328064658
+          },
+          "neutral_parent_distractor_mutation_supply": {
+            "count": 18,
+            "positive": 9,
+            "negative": 9,
+            "zero": 0,
+            "positive_fraction_nonzero": 0.5,
+            "mean": -0.24126291275024414
+          },
+          "neutral_parent_mutation_site_counts": {
+            "resource0": 13,
+            "resource3": 9,
+            "distractor": 18,
+            "other": 0
+          },
+          "final_useful_readout_score": {
+            "count": 28,
+            "positive": 16,
+            "negative": 2,
+            "zero": 10,
+            "positive_fraction_nonzero": 0.8888888888888888,
+            "mean": 3.961244365998677
+          },
+          "final_distractor_readout": {
+            "count": 28,
+            "positive": 3,
+            "negative": 1,
+            "zero": 24,
+            "positive_fraction_nonzero": 0.75,
+            "mean": 0.4167646510260446
+          },
+          "final_mean_harvest_learned_bias": 1.120572030544281,
+          "final_positive_useful_mean_harvest_learned_bias": 1.985434576869011,
+          "action_trajectory_fingerprint": "7aa66bcbe880aeb41a60a83b7572644521729d6bceb33de0b1e550295d676ee0"
+        },
+        "de-novo-write-cut": {
+          "label": "de-novo-cut",
+          "controlled_value": false,
+          "evolve_readout": true,
+          "write_cut": true,
+          "founder_gate_vectors": [
+            [
+              0.0,
+              0.0,
+              0.0
+            ],
+            [
+              0.0,
+              0.0,
+              0.0
+            ],
+            [
+              0.0,
+              0.0,
+              0.0
+            ],
+            [
+              0.0,
+              0.0,
+              0.0
+            ]
+          ],
+          "resource_budget_exact_every_tick": true,
+          "final_alive": 62,
+          "total_births": 66,
+          "total_deaths": 52,
+          "harvest_attempts": 2619,
+          "harvest_successes": 2619,
+          "neutral_parent_useful_mutation_supply": {
+            "count": 23,
+            "positive": 12,
+            "negative": 11,
+            "zero": 0,
+            "positive_fraction_nonzero": 0.5217391304347826,
+            "mean": -1.5390954121299412
+          },
+          "neutral_parent_distractor_mutation_supply": {
+            "count": 17,
+            "positive": 7,
+            "negative": 10,
+            "zero": 0,
+            "positive_fraction_nonzero": 0.4117647058823529,
+            "mean": -0.5175646473379696
+          },
+          "neutral_parent_mutation_site_counts": {
+            "resource0": 10,
+            "resource3": 13,
+            "distractor": 17,
+            "other": 0
+          },
+          "final_useful_readout_score": {
+            "count": 62,
+            "positive": 4,
+            "negative": 8,
+            "zero": 50,
+            "positive_fraction_nonzero": 0.3333333333333333,
+            "mean": -0.8746095145902326
+          },
+          "final_distractor_readout": {
+            "count": 62,
+            "positive": 6,
+            "negative": 11,
+            "zero": 45,
+            "positive_fraction_nonzero": 0.35294117647058826,
+            "mean": -0.2167525791352795
+          },
+          "final_mean_harvest_learned_bias": 0.0,
+          "final_positive_useful_mean_harvest_learned_bias": 0.0,
+          "action_trajectory_fingerprint": "1a63c9efe5436bb60ef40476e7a4255ccc84ce6e5c042b9d46cbffb53acb94da"
+        }
+      }
+    },
+    {
+      "seed": 1560488283,
+      "arms": {
+        "controlled-value-intact": {
+          "label": "controlled-intact",
+          "controlled_value": true,
+          "evolve_readout": false,
+          "write_cut": false,
+          "founder_gate_vectors": [
+            [
+              1.0,
+              1.0,
+              0.0
+            ],
+            [
+              1.0,
+              1.0,
+              0.0
+            ],
+            [
+              1.0,
+              1.0,
+              0.0
+            ],
+            [
+              1.0,
+              1.0,
+              0.0
+            ]
+          ],
+          "resource_budget_exact_every_tick": true,
+          "final_alive": 77,
+          "total_births": 49,
+          "total_deaths": 20,
+          "harvest_attempts": 16364,
+          "harvest_successes": 16364,
+          "neutral_parent_useful_mutation_supply": {
+            "count": 0,
+            "positive": 0,
+            "negative": 0,
+            "zero": 0,
+            "positive_fraction_nonzero": 0.0,
+            "mean": 0.0
+          },
+          "neutral_parent_distractor_mutation_supply": {
+            "count": 0,
+            "positive": 0,
+            "negative": 0,
+            "zero": 0,
+            "positive_fraction_nonzero": 0.0,
+            "mean": 0.0
+          },
+          "neutral_parent_mutation_site_counts": {
+            "resource0": 0,
+            "resource3": 0,
+            "distractor": 0,
+            "other": 0
+          },
+          "final_useful_readout_score": {
+            "count": 77,
+            "positive": 77,
+            "negative": 0,
+            "zero": 0,
+            "positive_fraction_nonzero": 1.0,
+            "mean": 2.0
+          },
+          "final_distractor_readout": {
+            "count": 77,
+            "positive": 0,
+            "negative": 0,
+            "zero": 77,
+            "positive_fraction_nonzero": 0.0,
+            "mean": 0.0
+          },
+          "final_mean_harvest_learned_bias": 1.8376556646514248,
+          "final_positive_useful_mean_harvest_learned_bias": 1.8376556646514248,
+          "action_trajectory_fingerprint": "dbf8b3eab2f696b3cf004b920e11e2a9da7470b6d670c7c1ac44e80ad33923a7"
+        },
+        "controlled-value-write-cut": {
+          "label": "controlled-cut",
+          "controlled_value": true,
+          "evolve_readout": false,
+          "write_cut": true,
+          "founder_gate_vectors": [
+            [
+              1.0,
+              1.0,
+              0.0
+            ],
+            [
+              1.0,
+              1.0,
+              0.0
+            ],
+            [
+              1.0,
+              1.0,
+              0.0
+            ],
+            [
+              1.0,
+              1.0,
+              0.0
+            ]
+          ],
+          "resource_budget_exact_every_tick": true,
+          "final_alive": 64,
+          "total_births": 68,
+          "total_deaths": 52,
+          "harvest_attempts": 2807,
+          "harvest_successes": 2807,
+          "neutral_parent_useful_mutation_supply": {
+            "count": 0,
+            "positive": 0,
+            "negative": 0,
+            "zero": 0,
+            "positive_fraction_nonzero": 0.0,
+            "mean": 0.0
+          },
+          "neutral_parent_distractor_mutation_supply": {
+            "count": 0,
+            "positive": 0,
+            "negative": 0,
+            "zero": 0,
+            "positive_fraction_nonzero": 0.0,
+            "mean": 0.0
+          },
+          "neutral_parent_mutation_site_counts": {
+            "resource0": 0,
+            "resource3": 0,
+            "distractor": 0,
+            "other": 0
+          },
+          "final_useful_readout_score": {
+            "count": 64,
+            "positive": 64,
+            "negative": 0,
+            "zero": 0,
+            "positive_fraction_nonzero": 1.0,
+            "mean": 2.0
+          },
+          "final_distractor_readout": {
+            "count": 64,
+            "positive": 0,
+            "negative": 0,
+            "zero": 64,
+            "positive_fraction_nonzero": 0.0,
+            "mean": 0.0
+          },
+          "final_mean_harvest_learned_bias": 0.0,
+          "final_positive_useful_mean_harvest_learned_bias": 0.0,
+          "action_trajectory_fingerprint": "99224b7c5c97f9027a30e57b0c6789a651041487e460726d324d4662e4ab05a8"
+        },
+        "de-novo-intact": {
+          "label": "de-novo-intact",
+          "controlled_value": false,
+          "evolve_readout": true,
+          "write_cut": false,
+          "founder_gate_vectors": [
+            [
+              0.0,
+              0.0,
+              0.0
+            ],
+            [
+              0.0,
+              0.0,
+              0.0
+            ],
+            [
+              0.0,
+              0.0,
+              0.0
+            ],
+            [
+              0.0,
+              0.0,
+              0.0
+            ]
+          ],
+          "resource_budget_exact_every_tick": true,
+          "final_alive": 28,
+          "total_births": 53,
+          "total_deaths": 73,
+          "harvest_attempts": 4158,
+          "harvest_successes": 4158,
+          "neutral_parent_useful_mutation_supply": {
+            "count": 23,
+            "positive": 10,
+            "negative": 13,
+            "zero": 0,
+            "positive_fraction_nonzero": 0.43478260869565216,
+            "mean": -0.7604554528775422
+          },
+          "neutral_parent_distractor_mutation_supply": {
+            "count": 13,
+            "positive": 5,
+            "negative": 8,
+            "zero": 0,
+            "positive_fraction_nonzero": 0.38461538461538464,
+            "mean": -2.146612419818456
+          },
+          "neutral_parent_mutation_site_counts": {
+            "resource0": 11,
+            "resource3": 12,
+            "distractor": 13,
+            "other": 0
+          },
+          "final_useful_readout_score": {
+            "count": 28,
+            "positive": 14,
+            "negative": 0,
+            "zero": 14,
+            "positive_fraction_nonzero": 1.0,
+            "mean": 3.0260172486305237
+          },
+          "final_distractor_readout": {
+            "count": 28,
+            "positive": 2,
+            "negative": 2,
+            "zero": 24,
+            "positive_fraction_nonzero": 0.5,
+            "mean": 0.34644503252846853
+          },
+          "final_mean_harvest_learned_bias": 1.0910698218005044,
+          "final_positive_useful_mean_harvest_learned_bias": 2.1821396436010088,
+          "action_trajectory_fingerprint": "4d07956e9d22bab6a450b902922ba13b4eae1a84a431f7d1cd62df825f1ed484"
+        },
+        "de-novo-write-cut": {
+          "label": "de-novo-cut",
+          "controlled_value": false,
+          "evolve_readout": true,
+          "write_cut": true,
+          "founder_gate_vectors": [
+            [
+              0.0,
+              0.0,
+              0.0
+            ],
+            [
+              0.0,
+              0.0,
+              0.0
+            ],
+            [
+              0.0,
+              0.0,
+              0.0
+            ],
+            [
+              0.0,
+              0.0,
+              0.0
+            ]
+          ],
+          "resource_budget_exact_every_tick": true,
+          "final_alive": 70,
+          "total_births": 69,
+          "total_deaths": 47,
+          "harvest_attempts": 2736,
+          "harvest_successes": 2736,
+          "neutral_parent_useful_mutation_supply": {
+            "count": 29,
+            "positive": 12,
+            "negative": 17,
+            "zero": 0,
+            "positive_fraction_nonzero": 0.41379310344827586,
+            "mean": -1.1142209973828545
+          },
+          "neutral_parent_distractor_mutation_supply": {
+            "count": 16,
+            "positive": 6,
+            "negative": 10,
+            "zero": 0,
+            "positive_fraction_nonzero": 0.375,
+            "mean": -2.496788829797879
+          },
+          "neutral_parent_mutation_site_counts": {
+            "resource0": 13,
+            "resource3": 16,
+            "distractor": 16,
+            "other": 0
+          },
+          "final_useful_readout_score": {
+            "count": 70,
+            "positive": 6,
+            "negative": 9,
+            "zero": 55,
+            "positive_fraction_nonzero": 0.4,
+            "mean": -0.6000335693359375
+          },
+          "final_distractor_readout": {
+            "count": 70,
+            "positive": 4,
+            "negative": 9,
+            "zero": 57,
+            "positive_fraction_nonzero": 0.3076923076923077,
+            "mean": -0.4932793566691024
+          },
+          "final_mean_harvest_learned_bias": 0.0,
+          "final_positive_useful_mean_harvest_learned_bias": 0.0,
+          "action_trajectory_fingerprint": "5283a4285ec34dffb0587692a9a56f7c439e63c332cc737921b5420e2fd9fde1"
+        }
+      }
+    }
+  ],
+  "execution": {
+    "mode": "target-bound-single-source-shards",
+    "requested_max_workers": 4,
+    "scientific_identity_includes_workers": false
+  },
+  "target_identity": {
+    "target_file": "subject_vm_multifact_value_readout_selection_sg14_v1.json",
+    "target_sha256": "917d45db28dc7b615fbee1ff83e8165d1f7bec03ecab640c575c783c1f5af97e"
+  },
+  "diagnostic_value_middleware_is_final_authority": false,
+  "objective_fact_encodes_good_bad": false,
+  "de_novo_founder_modulation_gates_zero": true,
+  "de_novo_nonzero_readout_source": "ordinary generic topology birth mutation only",
+  "claim_scope": "multi-fact graph-owned value-readout formation prerequisite; not context-generalized value"
+}

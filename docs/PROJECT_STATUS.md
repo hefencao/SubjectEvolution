@@ -4,7 +4,7 @@
 
 ## 当前迭代身份
 
-- 当前科学链已推进到 **SG-13A G4 retained-state-cut task-identifiability diagnostic（qualified）**；SG-13 retained-state evolvability owner 已完成 bounded FULL `16/16`，当前通用 substrate 可用。SG-12C graph-owned modulation readout 已完成 bounded FULL `16/16` 并作为当前 opt-in control；SG-11G4 reversal negative、G5/G6 diagnosis 与 G8 oracle exposure component 资格继续冻结。SG-12C 之后的 G14～G20 已分别排除/限制 lifetime output-coupling、即时 lose-shift、二元 affordance、现有 temporal mix/fast basis、两轴 factorial 与 effect-bearing eligibility ownership 等局部路线；这些 development HOLD 均未进入 main。新的架构审查确认 runtime/storage 已支持 retained operator 与 `node_retention`，但 generic birth topology evolution 无法从 zero lineage 产生非零 retention；SG-13 只补这一 role-neutral evolvability owner，不宣称已解决 G4 reversal。工程验证链继续保留 `12b18282` bounded-FULL impact guard。
+- 当前科学主线已从 **SG-13A G4 retained-state-cut diagnostic** 重新对齐到 **value-system formation / catalytic selection**。SG-14 已在 SG-12C graph-owned modulation readout 上完成 8-source formal：controlled-value middleware health=`8/8`，de-novo multi-fact readout selection=`8/8`，正式资格为 `QUALIFIED-DE-NOVO-MULTIFACT-GRAPH-OWNED-VALUE-READOUT-SELECTION`。这说明 feedback learner 在给定稳定 value interpretation 时是健康的，同时 neutral founder 的多个 Objective-Fact readout ownership 可经 ordinary birth mutation + lifetime learning + lifecycle selection 定向成形；但仍是 static HARVEST opportunity，不等于 context-generalized 完整价值体系。G4 reversal / retained continuity 保持冻结为次级能力边界，不再在价值体系尚未充分成形前继续堆 local feedback/credit knob。工程验证链继续保留 `12b18282` bounded-FULL impact guard。
 - 统一 Subject Graph 是当前被验证对象：observation / retained node state / Thought recall / ordinary feedback 进入同一 graph，graph 同时产生 Thought/Action，并由现有 policy eligibility + feedback plasticity 形成 lifetime learned deltas。
 - 探针/select 只能 observer-side 或用于“select 已知后的 downstream component”；不得参与 autonomous attribution / value / learning 本身。
 - `mean-expressed-v1` modulation 保持历史兼容默认，G0～G8 冻结结果不重解释；**SG-12 已独立证明该默认会让 non-value Action-feedback/computation state 在 zero Objective-Fact 下触发 lifetime update**。SG-12A 新增 opt-in `non-action-feedback-causal-subgraph-mean-v1`，只允许本 tick 非零基础 Objective-Fact 建立 modulation causal root；SG-12C `fact-causal-node-gated-readout-v1` 进一步以可遗传/可变 `node_modulation_gate` 显式拥有 readout，zero-gated downstream computation 不自动成为 co-owner；bounded FULL `16/16` 已通过。Objective-Fact 本身仍不是 good/bad label；该 schema 现在可作为显式 opt-in architecture control。single-latest/single-coordinate Thought recall 仍是当前有界 bootstrap，不等同 multi-head。
@@ -22,7 +22,7 @@ SubjectEvolution
 │           ├── [DONE-QUALIFIED] G1 heritable bidirectional value-interpretation locus
 │           ├── [DONE-QUALIFIED] G2 controlled value→lifecycle selection bridge
 │           ├── [DONE-QUALIFIED] G3 de-novo static value selection
-│           ├── [DONE-BOUNDARY] G4 static Action recoding qualified；mapping reversal not qualified
+│           ├── [DONE-BOUNDARY] SG-11G4 static Action recoding qualified；mapping reversal not qualified
 │           ├── [DONE-DIAGNOSTIC] G5 corrected eligibility geometry：history-dominance single-cause not qualified；existing dual recency separation 7/8
 │           ├── [DONE-QUALIFIED-DIAGNOSTIC] G6 mixed reversal bottleneck：exposure/confidence 7/8；history interference 8/8；downstream clean 8/8
 │           ├── [HOLD-DEVELOPMENT] G7 graph-owned slow policy-gain：4/4 development scheme 未过冻结 reversal gate；shared candidate 未晋升 main
@@ -37,7 +37,8 @@ SubjectEvolution
 │           ├── [DONE-QUALIFIED-CONTROL / FULL-PASSED] SG-12C graph-owned modulation readout：component control + storage/config/lifecycle bounded FULL `16/16` 已通过
 │           ├── [HOLD-DEVELOPMENT] G14～G20 post-SG12C local routes：output lifetime plasticity / lose-shift / binary affordance / temporal recency / factorial / effect-bearing eligibility 均不足或拮抗；均未晋升 main
 │           ├── [DONE-QUALIFIED-SUBSTRATE / FULL-PASSED] SG-13 retained-state evolvability owner：generic birth mutation 可产生非零 `node_retention` 并形成真实跨 tick retained state；shared config/lifecycle bounded FULL `16/16` 已通过
-│           └── [DONE-QUALIFIED-DIAGNOSTIC] SG-13A G4 retained-state cut：历史 G0/G4 `_run_tick` 每 tick 清零 node state，冻结 G4 graph 无 retained node；但 latest Action/Objective-Fact carrier 跨 episode reset 保留
+│           ├── [DONE-QUALIFIED-DIAGNOSTIC] SG-13A G4 retained-state cut：历史 G0/G4 `_run_tick` 每 tick 清零 node state，冻结 G4 graph 无 retained node；但 latest Action/Objective-Fact carrier 跨 episode reset 保留
+│           └── [DONE-QUALIFIED] SG-14 multi-fact graph-owned value-readout selection：controlled-value health 8/8；neutral-founder de-novo readout selection 8/8；static HARVEST only
 ├── [BRANCH-EXP]
 │   └── [FROZEN/HISTORY] T2～T29 等既有分支实验；完整结论只查 results ledger
 ├── [PARAM-EXP]
@@ -49,7 +50,7 @@ SubjectEvolution
 │   ├── [DONE-SUBSTRATE] SUBJ-OI1 / OM1 / OA1 ordinary interaction/action owners
 │   ├── [DONE] ThoughtEvent T1～T13、communication substrate、feedback ingress/plasticity 基础能力
 │   ├── [BLOCKED] multi-history / multi-head recall 与更一般 temporal memory
-│   └── [NEXT] 设计 retained-state continuity behavioral control：只打开普通 graph-retained path，对照历史 per-tick state cut；不得编码 correct Action/phase，也不得把 latest feedback carrier误称为已被 reset 清除
+│   └── [NEXT] 扩展 value-system formation：从 SG-14 static HARVEST multi-fact readout selection 进入多 context / 多 opportunity 的催化选择；controlled-value middleware 仅作 feedback-health 诊断，不得成为最终 value authority
 ├── [ENGINEERING]
 │   ├── [DONE] test tier：FULL=core；research/hardware 分离
 │   ├── [DONE] shared-runtime impact guard：不能用 scoped/integration 代替 FULL
@@ -101,6 +102,14 @@ SG-13A 重新审查 G4 fixture，而不是修改生产 runtime。冻结 G4 graph
 - R14～R16 distributed candidate/current-field 不再作为 autonomous attribution 主线；可保留为历史诊断或“已知 attribution 后”的 component fixture。
 - F1-v16/v17 selection/context reversal negative 保持冻结，不再通过 seed/density/horizon/credit/time-basis rescue。
 - G4 reversal 不通过延长 episode、调 decay、提高学习率或 terminal-only reset/select 救援。
+
+### SG-14：multi-fact graph-owned value-readout selection
+
+SG-14 用同一 richer graph 同时保留 controlled-value diagnostic 与 de-novo selection，避免把“value 尚未形成”误诊成 feedback learner 故障。controlled arm 预设 resource0/resource3 的正 `node_modulation_gate`，仅用来验证后半链；matched write-cut 保持同一 Objective-Fact、graph/readout 与物理环境，但清除 acquired lifetime deltas。8/8 formal source 中 controlled intact 的 HARVEST / write-cut 比为 `5.53～6.37×`，final HARVEST learned bias=`1.759～1.869`，而 write-cut learned bias=`0`，因此 richer multi-fact feedback/plasticity path 健康。
+
+de-novo arm 的三个 readout gate founder 全为 `0`，唯一非零来源是 generic topology birth mutation；固定 feedback gate 只做信号尺度，不决定 value sign。两个有用 resource-fact readout 的 neutral-parent mutation supply 正号比例仅 `0.333～0.550`，但 final surviving nonzero useful readout 正号达到 `0.889～1.000`，enrichment=`+0.434～+0.595`；相对 matched write-cut 的 learning-specific enrichment gap=`+0.417～+0.623`。独立 observer audit 在 `18,398` 个 carrier observation 上确认 information-store distractor fact 始终 exact zero。
+
+正式状态：`QUALIFIED-DE-NOVO-MULTIFACT-GRAPH-OWNED-VALUE-READOUT-SELECTION`。该结果比 G3 单一 feedback-gate sign 更进一步，资格化“哪些 Objective-Fact 维度进入价值 readout、以何种方向参与”可以被 selection 塑造；但当前 resource0/resource3 仍来自同一 static HARVEST opportunity，不能称为 context-generalized value system。下一主线应增加相互区分的 ecological contexts / opportunity consequences，让不同事实组合在不同条件下产生真实 lifecycle pressure；G4 reversal 暂停作为次级能力问题。
 
 ## 当前工程边界
 

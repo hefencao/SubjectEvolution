@@ -824,3 +824,18 @@ SG-13A 不改变生产 runtime，只审计历史 G4 fixture 是否实际允许 r
 确定性 probe 使用 output-disconnected、non-feedback、non-modulation-owner 的 `OP_RETAINED_LINEAR` node，retention=`0.5`。历史 helper 下 tick1 input=`1` 得 state=`1.0`，tick2 zero input 得 `0.0`；完全相同 policy/eligibility/objective-event transaction、只省略 per-tick state clear 时，tick2 state=`0.5`。另一个 audit 表明 `_reset_episode_transients()` 前后 latest settled Action ID 与 Objective-Fact exact-match，因此不能把 G4 描述成擦除所有跨 episode feedback。
 
 正式状态为 `QUALIFIED-G4-RETAINED-STATE-CUT-IDENTIFIABILITY-BOUNDARY`。合法结论仅为：G4 reversal negative 没有测试 graph-retained state，不能外推为 retained-state reversal failure。它不证明 retained state 能解决 reversal，也不授权手填 retention、correct Action、phase 或 terminal/latest selector。下一门做 retained-state continuity behavioral control。
+
+## SG-14：multi-fact graph-owned value-readout selection
+
+SG-14 回到 value-system formation 主线，并显式把“反馈 learner 是否健康”与“value interpretation 是否已被 selection 塑造”分开。四臂使用相同 static material/lifecycle fixture 与 SG-12C `fact-causal-node-gated-readout-v1`：`controlled-value-intact` / `controlled-value-write-cut` 预设 resource0/resource3 的正 readout gate，只作诊断中间件；`de-novo-intact` / `de-novo-write-cut` 的三个 `node_modulation_gate` founder 全为 `0`，唯一非零 readout source 是 ordinary generic topology birth mutation。固定 `node_feedback_gate=+8` 仅作 Objective-Fact 信号尺度，不承担 value sign；Objective-Fact、observer、correct Action、scalar reward 均不写入 value authority。
+
+8-source formal target 在两个 development seed 之后冻结且不复用 development seed。controlled-value health=`8/8`：intact 相对 write-cut 的 HARVEST attempt ratio=`5.5346～6.3709`，intact final HARVEST learned bias=`1.7589～1.8685`，write-cut learned bias 全为 `0`。因此 richer multi-fact graph 上 existing feedback ingress / eligibility / modulation / lifetime write 链本身健康。
+
+de-novo selection 也为 `8/8`：resource0/resource3 useful-readout neutral-parent mutation supply 的 positive fraction=`0.3333～0.5500`，final surviving nonzero useful-score positive fraction=`0.8889～1.0000`，positive enrichment=`+0.4343～+0.5952`；相对 matched write-cut 的 learning-specific enrichment gap=`+0.4167～+0.6227`。positive-useful survivors 的 HARVEST learned bias=`1.7103～2.3194`。一个独立 observer-only audit 对 `18,398` 个 feedback carrier observation 检查 information-store distractor fact，nonzero count=`0`、max abs=`0.0`；formal 中 distractor readout 的 survivor sign 不作为资格门，也没有跨 source 的一致正向定向。
+
+正式状态冻结为 `QUALIFIED-DE-NOVO-MULTIFACT-GRAPH-OWNED-VALUE-READOUT-SELECTION`。该结果资格化的不是“完整价值体系已经完成”，而是：相对 G3 的单一 feedback-gate sign，Subject Graph 已能让多个候选 Objective-Fact readout ownership 的有用方向从 neutral founder 经 ordinary birth mutation → graph-native lifetime learning → lifecycle selection 成形。当前两个有用 fact 仍来自同一 static HARVEST opportunity，因此不资格 context-generalized value、autonomous attribution、general RL 或 learning-rule evolution。下一门应把 selection pressure 扩到可区分 context / opportunity consequence，同时继续保留 controlled-value middleware 作为后半 feedback-learning 的诊断夹具，而不得把它当最终 value authority。
+
+- study report SHA-256：`a2c72f44b775d673162467cc04ac88761b22fbbc51f7fa242c2df7bb40d205c0`；
+- assessment SHA-256：`af2c9c74d459c4e66ac2bc3ea9aebcd0fe48a771a3118cad2fea997539513c05`；
+- distractor audit SHA-256：`1637596e4a7c1911019aeea5a8a521add6664c59a22aef93c38daf8c7093a3e9`；
+- target SHA-256：`917d45db28dc7b615fbee1ff83e8165d1f7bec03ecab640c575c783c1f5af97e`。
