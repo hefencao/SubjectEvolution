@@ -1,0 +1,74 @@
+import numpy as np
+
+from se.cfg import load_config
+from se.experiments.subject_vm_context_value_candidate_space_sg31 import (
+    CONTEXT_EDGE,
+    FACT_EDGE,
+    READOUT_NODE,
+    Parameters,
+    _configure_neutral_scaffold,
+    _phenotype_panel,
+    _subject_vm,
+)
+from se.subject_vm import SubjectVMRuntime
+
+
+def _runtime() -> tuple[SubjectVMRuntime, Parameters, np.ndarray]:
+    p = Parameters(seeds=(31001,))
+    base = load_config("configs/mvp_short_subject_vm_thought_event_t8_chain_dynamics.json")
+    svm = _subject_vm(base, p, mutate=False)
+    rows = np.arange(4, dtype=np.int32)
+    runtime = SubjectVMRuntime.initialize(
+        svm,
+        entity_capacity=4,
+        active_rows=rows,
+        entity_ids=np.arange(1001, 1005, dtype=np.uint64),
+        subject_ids=np.arange(5001, 5005, dtype=np.uint64),
+    )
+    _configure_neutral_scaffold(runtime, rows)
+    return runtime, p, rows
+
+
+def test_sg31_neutral_scaffold_has_no_value_interpretation() -> None:
+    runtime, p, rows = _runtime()
+    panel = _phenotype_panel(runtime, rows, p)
+    assert panel["neutral_count"] == 4
+    assert panel["sign_crossing_count"] == 0
+    assert panel["modulation_abs_max"] == 0.0
+    assert panel["context_edge_nonzero_count"] == 0
+    assert panel["fact_edge_nonzero_count"] == 0
+    assert panel["readout_modulation_nonzero_count"] == 0
+
+
+def test_sg31_existing_generic_graph_parameters_can_express_sign_crossing_without_bias_or_threshold() -> None:
+    runtime, p, rows = _runtime()
+    storage = runtime.storage
+    assert storage is not None
+    # Same raw context and same fact for every row.  These are ordinary graph
+    # parameters, not a helper-computed sign: m * (1.0*context - 0.5*fact).
+    storage.edge_forward_gate[rows, CONTEXT_EDGE] = np.float32(1.0)
+    storage.edge_forward_gate[rows, FACT_EDGE] = np.float32(-0.5)
+    storage.node_modulation_gate[rows, READOUT_NODE] = np.float32(1.0)
+    panel = _phenotype_panel(runtime, rows, p)
+    assert panel["sign_crossing_count"] == 4
+    assert panel["increasing_sign_crossing_count"] == 4
+    assert panel["decreasing_sign_crossing_count"] == 0
+    # Removing either ordinary causal edge removes context-dependent *span*.
+    assert panel["context_cut_span_abs_max"] == 0.0
+    assert panel["fact_cut_span_abs_max"] == 0.0
+
+
+def test_sg31_mutation_config_reuses_existing_generic_owner_without_task_specific_families() -> None:
+    p = Parameters(seeds=(31001,))
+    base = load_config("configs/mvp_short_subject_vm_thought_event_t8_chain_dynamics.json")
+    svm = _subject_vm(base, p, mutate=True)
+    evo = svm.topology_evolution
+    assert evo.mutation_probability == 0.75
+    assert evo.edge_parameter_probability == 0.65
+    assert evo.node_modulation_probability == 0.65
+    assert evo.node_input_probability == 0.0
+    assert evo.node_expression_probability == 0.0
+    assert evo.edge_routing_probability == 0.0
+    assert evo.node_output_probability == 0.0
+    assert evo.gate_mutation_std == 0.25
+    assert evo.gate_min == -1.5 and evo.gate_max == 1.5
