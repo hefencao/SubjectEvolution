@@ -1,0 +1,22 @@
+{
+  "schema": "se-subject-vm-context-conditioned-joint-opportunity-sg18-arm-panel-execution-v1",
+  "completed_jobs": [
+    "28201:controlled-context-intact",
+    "28201:controlled-context-write-cut",
+    "28202:controlled-context-intact",
+    "28202:controlled-context-write-cut",
+    "28203:controlled-context-intact",
+    "28203:controlled-context-write-cut",
+    "28204:controlled-context-intact",
+    "28204:controlled-context-write-cut",
+    "28205:controlled-context-intact",
+    "28205:controlled-context-write-cut",
+    "28206:controlled-context-intact",
+    "28206:controlled-context-write-cut",
+    "28207:controlled-context-intact",
+    "28207:controlled-context-write-cut",
+    "28208:controlled-context-intact",
+    "28208:controlled-context-write-cut"
+  ],
+  "max_workers": 4
+}

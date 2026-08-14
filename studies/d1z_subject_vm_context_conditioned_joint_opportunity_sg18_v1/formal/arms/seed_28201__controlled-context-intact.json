@@ -1,0 +1,23 @@
+{
+  "schema": "se-subject-vm-context-conditioned-joint-opportunity-sg18-arm-v1",
+  "seed": 28201,
+  "arm": "controlled-context-intact",
+  "write_cut": false,
+  "resource_schedule_exact_every_tick": true,
+  "final_alive": 119,
+  "total_births": 288,
+  "total_deaths": 217,
+  "acquisition_harvest_attempts": 4946,
+  "acquisition_harvest_successes": 4946,
+  "off_acquisition_harvest_attempts": 3234,
+  "season_reproduce_attempts": 288,
+  "season_reproduce_successes": 288,
+  "off_season_reproduce_attempts": 0,
+  "final_mean_acquisition_edge_delta": 2.0381060460418023,
+  "final_mean_reproduction_edge_delta": 0.48652254035618125,
+  "context_inputs": {
+    "acquisition": "local-resource-ratio-0",
+    "reproduction": "body-fertility"
+  },
+  "shared_runtime_changed": false
+}

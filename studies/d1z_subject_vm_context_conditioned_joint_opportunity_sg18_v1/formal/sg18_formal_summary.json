@@ -1,0 +1,25 @@
+{
+  "schema": "se-subject-vm-context-conditioned-joint-opportunity-sg18-summary-v1",
+  "status": "QUALIFIED-CONTEXT-CONDITIONED-JOINT-OPPORTUNITY-LEARNING-PREREQUISITE",
+  "qualified_source_count": 8,
+  "required_qualified_sources": 7,
+  "acquisition_success_ratio_range": [
+    7.655523255813954,
+    9.374493927125506
+  ],
+  "birth_ratio_range": [
+    2.2540983606557377,
+    3.358695652173913
+  ],
+  "acquisition_edge_delta_range": [
+    1.9245568319174708,
+    2.0381060460418023
+  ],
+  "reproduction_edge_delta_range": [
+    0.3622393062499564,
+    0.48652254035618125
+  ],
+  "write_cut_edge_deltas_all_zero": true,
+  "shared_runtime_changed": false,
+  "claim_scope": "controlled context-conditioned joint opportunity learning prerequisite only; not de-novo value formation"
+}

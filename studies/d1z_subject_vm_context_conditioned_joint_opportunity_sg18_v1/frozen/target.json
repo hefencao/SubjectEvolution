@@ -1,0 +1,25 @@
+{
+  "schema": "se-subject-vm-context-conditioned-joint-opportunity-sg18-target-v1",
+  "formal_seeds": [28201, 28202, 28203, 28204, 28205, 28206, 28207, 28208],
+  "qualification": {
+    "minimum_acquisition_success_ratio_intact_over_cut": 1.25,
+    "minimum_birth_ratio_intact_over_cut": 1.25,
+    "acquisition_edge_delta_intact_positive": true,
+    "reproduction_edge_delta_intact_positive": true,
+    "write_cut_edge_delta_abs_max": 1e-12,
+    "off_season_reproduce_attempts": 0,
+    "required_qualified_sources": 7
+  },
+  "fixed_fixture": {
+    "founders": 48,
+    "horizon_ticks": 300,
+    "reproduction_period_duration_offset": [4, 1, 0],
+    "acquisition_period_duration_offset": [4, 1, 2],
+    "resource_budget_per_cycle": 22.4,
+    "acquisition_window_harvest_rate": 1.2,
+    "controlled_readout_gate": 1.0,
+    "feedback_signal_gate": 8.0
+  },
+  "controlled_value_middleware_is_final_authority": false,
+  "formal_seed_disjoint_from_development": true
+}

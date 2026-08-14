@@ -1,0 +1,12 @@
+{
+  "schema": "se-subject-vm-context-conditioned-joint-opportunity-sg18-assessment-v1",
+  "seed": 28203,
+  "qualified": true,
+  "acquisition_success_ratio_intact_over_cut": 9.374493927125506,
+  "birth_ratio_intact_over_cut": 3.358695652173913,
+  "acquisition_edge_delta_intact": 1.9255107561711313,
+  "reproduction_edge_delta_intact": 0.47534328945412124,
+  "acquisition_edge_delta_cut": 0.0,
+  "reproduction_edge_delta_cut": 0.0,
+  "status": "QUALIFIED-CONTEXT-CONDITIONED-JOINT-OPPORTUNITY-LEARNING-PREREQUISITE"
+}

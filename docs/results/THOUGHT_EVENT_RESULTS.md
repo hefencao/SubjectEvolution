@@ -870,3 +870,13 @@ SG-17 试图在 SG-16 已资格化的短 reproduction season 上，把 acquisiti
 随后只做一次物理等价校正：resource pulse=`22.4=5.6×4`，窗口 `harvest_rate=1.2=0.3×4`，保持 4-tick cycle 的资源供给和单个成功 HARVEST throughput 同量纲；learning rate、readout gate、reproduction season/threshold/cost 与 horizon 均不改。seed `28011` 的 joint controlled intact 中 HARVEST learned bias=`+2.0000701451`、REPRODUCE learned bias=`+0.0110412414`，write-cut 两者为 `0`，因此 feedback write 本身仍健康；acquisition-window HARVEST success=`4135 vs 728`，但 accepted births=`43 vs 134`。强 acquisition lifetime bias 在 reproduction season 仍占据 categorical probability mass，导致两个不同机会不能由 context-global Action bias 同时健康表达。
 
 因此冻结 `DEVELOPMENT-HOLD-JOINT-CONTROLLED-CONTEXT-COUPLING-UNIDENTIFIABLE`；de-novo arms **未运行**、formal target **未冻结**。合法下一步不是再调 opportunity/value/learning 参数，而是先验证仓库已有 `local-resource-ratio-0`、`body-fertility` objective input port + ordinary graph edge plasticity 能否形成 context-conditioned HARVEST/REPRODUCE coupling。只有 controlled context-specific learner 过门后，才恢复 neutral-founder joint value selection。
+
+## SG-18：context-conditioned joint opportunity learning prerequisite
+
+SG-17 已把多机会 controlled failure 收窄到 context-global Action bias：两条 value write 均工作，但强 acquisition bias 在 reproduction season 继续抢占 categorical probability mass。SG-18 不新增 runtime，而复用现有 Subject Graph objective input 与 edge plasticity：`local-resource-ratio-0 → learnable edge → HARVEST`，`body-fertility → learnable edge → REPRODUCE`。两条 edge 使用普通 sampled-policy eligibility / lifetime learned forward-gate delta；context 为 0 时对应 edge 没有当前行为贡献。acquisition/reproduction fixed-positive graph-owned readout 仍只作 controlled middleware。
+
+生态 fixture 沿用 SG-17 corrected staggered opportunity：reproduction=`period 4 / offset 0 / duration 1`，acquisition=`period 4 / offset 2 / duration 1`；resource0 pulse=`22.4=5.6×4`，acquisition-window `harvest_rate=1.2=0.3×4`，保持 4-tick cycle 的供给与 per-Action throughput 同量纲。development seeds `28111/28112` 均通过事前门，随后冻结 8 个全新 formal seeds 与 required=`7/8`、两类 objective leverage 均 `>=1.25×` 的资格，不再调参数。
+
+formal `8/8` 通过：acquisition-window HARVEST success intact/cut=`7.6555～9.3745×`，accepted births=`2.2541～3.3587×`；intact acquisition context-edge delta=`1.9246～2.0381`，reproduction context-edge delta=`0.3622～0.4865`，write-cut 两条 edge delta 全部 `0`。因此正式状态冻结为 `QUALIFIED-CONTEXT-CONDITIONED-JOINT-OPPORTUNITY-LEARNING-PREREQUISITE`。
+
+合法结论仅为：**当前 Subject Graph 已有的客观 context input + ordinary edge eligibility/plasticity 足以在两个非重叠 ecological opportunity 中同时表达 lifetime preference；SG-17 的 joint failure 是 context-global parameterization 的 task-identifiability 问题，不需要新增 feedback/value runtime。** fixed-positive middleware 仍不是 final value authority；该结果不资格 neutral-founder joint value formation。下一门才恢复 graph-owned readout mutation + lifecycle selection。

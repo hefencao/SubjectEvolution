@@ -1,0 +1,108 @@
+{
+  "schema": "se-subject-vm-context-conditioned-joint-opportunity-sg18-assessment-v1",
+  "formal": true,
+  "source_count": 8,
+  "qualified_source_count": 8,
+  "required_qualified_sources": 7,
+  "qualified": true,
+  "sources": [
+    {
+      "schema": "se-subject-vm-context-conditioned-joint-opportunity-sg18-assessment-v1",
+      "seed": 28201,
+      "qualified": true,
+      "acquisition_success_ratio_intact_over_cut": 8.175206611570248,
+      "birth_ratio_intact_over_cut": 3.0638297872340425,
+      "acquisition_edge_delta_intact": 2.0381060460418023,
+      "reproduction_edge_delta_intact": 0.48652254035618125,
+      "acquisition_edge_delta_cut": 0.0,
+      "reproduction_edge_delta_cut": 0.0,
+      "status": "QUALIFIED-CONTEXT-CONDITIONED-JOINT-OPPORTUNITY-LEARNING-PREREQUISITE"
+    },
+    {
+      "schema": "se-subject-vm-context-conditioned-joint-opportunity-sg18-assessment-v1",
+      "seed": 28202,
+      "qualified": true,
+      "acquisition_success_ratio_intact_over_cut": 8.61487603305785,
+      "birth_ratio_intact_over_cut": 2.5,
+      "acquisition_edge_delta_intact": 2.0183157927071256,
+      "reproduction_edge_delta_intact": 0.48523435852820834,
+      "acquisition_edge_delta_cut": 0.0,
+      "reproduction_edge_delta_cut": 0.0,
+      "status": "QUALIFIED-CONTEXT-CONDITIONED-JOINT-OPPORTUNITY-LEARNING-PREREQUISITE"
+    },
+    {
+      "schema": "se-subject-vm-context-conditioned-joint-opportunity-sg18-assessment-v1",
+      "seed": 28203,
+      "qualified": true,
+      "acquisition_success_ratio_intact_over_cut": 9.374493927125506,
+      "birth_ratio_intact_over_cut": 3.358695652173913,
+      "acquisition_edge_delta_intact": 1.9255107561711313,
+      "reproduction_edge_delta_intact": 0.47534328945412124,
+      "acquisition_edge_delta_cut": 0.0,
+      "reproduction_edge_delta_cut": 0.0,
+      "status": "QUALIFIED-CONTEXT-CONDITIONED-JOINT-OPPORTUNITY-LEARNING-PREREQUISITE"
+    },
+    {
+      "schema": "se-subject-vm-context-conditioned-joint-opportunity-sg18-assessment-v1",
+      "seed": 28204,
+      "qualified": true,
+      "acquisition_success_ratio_intact_over_cut": 7.655523255813954,
+      "birth_ratio_intact_over_cut": 2.2540983606557377,
+      "acquisition_edge_delta_intact": 2.0166031649101557,
+      "reproduction_edge_delta_intact": 0.4572232552129394,
+      "acquisition_edge_delta_cut": 0.0,
+      "reproduction_edge_delta_cut": 0.0,
+      "status": "QUALIFIED-CONTEXT-CONDITIONED-JOINT-OPPORTUNITY-LEARNING-PREREQUISITE"
+    },
+    {
+      "schema": "se-subject-vm-context-conditioned-joint-opportunity-sg18-assessment-v1",
+      "seed": 28205,
+      "qualified": true,
+      "acquisition_success_ratio_intact_over_cut": 8.63361344537815,
+      "birth_ratio_intact_over_cut": 2.552380952380952,
+      "acquisition_edge_delta_intact": 1.941892322475516,
+      "reproduction_edge_delta_intact": 0.4263599586918745,
+      "acquisition_edge_delta_cut": 0.0,
+      "reproduction_edge_delta_cut": 0.0,
+      "status": "QUALIFIED-CONTEXT-CONDITIONED-JOINT-OPPORTUNITY-LEARNING-PREREQUISITE"
+    },
+    {
+      "schema": "se-subject-vm-context-conditioned-joint-opportunity-sg18-assessment-v1",
+      "seed": 28206,
+      "qualified": true,
+      "acquisition_success_ratio_intact_over_cut": 7.898021308980213,
+      "birth_ratio_intact_over_cut": 2.5145631067961167,
+      "acquisition_edge_delta_intact": 1.991353321541834,
+      "reproduction_edge_delta_intact": 0.3974602968417343,
+      "acquisition_edge_delta_cut": 0.0,
+      "reproduction_edge_delta_cut": 0.0,
+      "status": "QUALIFIED-CONTEXT-CONDITIONED-JOINT-OPPORTUNITY-LEARNING-PREREQUISITE"
+    },
+    {
+      "schema": "se-subject-vm-context-conditioned-joint-opportunity-sg18-assessment-v1",
+      "seed": 28207,
+      "qualified": true,
+      "acquisition_success_ratio_intact_over_cut": 9.35483870967742,
+      "birth_ratio_intact_over_cut": 2.797872340425532,
+      "acquisition_edge_delta_intact": 1.9877852664125615,
+      "reproduction_edge_delta_intact": 0.3622393062499564,
+      "acquisition_edge_delta_cut": 0.0,
+      "reproduction_edge_delta_cut": 0.0,
+      "status": "QUALIFIED-CONTEXT-CONDITIONED-JOINT-OPPORTUNITY-LEARNING-PREREQUISITE"
+    },
+    {
+      "schema": "se-subject-vm-context-conditioned-joint-opportunity-sg18-assessment-v1",
+      "seed": 28208,
+      "qualified": true,
+      "acquisition_success_ratio_intact_over_cut": 8.147011308562197,
+      "birth_ratio_intact_over_cut": 2.657142857142857,
+      "acquisition_edge_delta_intact": 1.9245568319174708,
+      "reproduction_edge_delta_intact": 0.4046799408897641,
+      "acquisition_edge_delta_cut": 0.0,
+      "reproduction_edge_delta_cut": 0.0,
+      "status": "QUALIFIED-CONTEXT-CONDITIONED-JOINT-OPPORTUNITY-LEARNING-PREREQUISITE"
+    }
+  ],
+  "status": "QUALIFIED-CONTEXT-CONDITIONED-JOINT-OPPORTUNITY-LEARNING-PREREQUISITE",
+  "controlled_value_middleware_role": "diagnostic only; not final value authority"
+}
