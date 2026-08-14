@@ -1,0 +1,105 @@
+{
+  "schema": "se-subject-vm-context-value-selection-identifiability-sg32-execution-equivalence-v1",
+  "scope": "execution-only focal-scaffold optimization; not scientific qualification evidence",
+  "representative_arm_exact_records": [
+    {
+      "arm_file": "seed_32001__crossing-decreasing-intact.json",
+      "reference_sha256": "370f0d571f8fe934da0ae9e5aa84dc59744b521355dbc764e53a3c57dd1da305",
+      "optimized_sha256": "370f0d571f8fe934da0ae9e5aa84dc59744b521355dbc764e53a3c57dd1da305",
+      "exact": true
+    },
+    {
+      "arm_file": "seed_32001__crossing-decreasing-modulation-cut.json",
+      "reference_sha256": "238380140d1e73bd9585a136eb65ccd95fbeb5c9c8b00b7f7e8b25ed43c4e0f4",
+      "optimized_sha256": "238380140d1e73bd9585a136eb65ccd95fbeb5c9c8b00b7f7e8b25ed43c4e0f4",
+      "exact": true
+    },
+    {
+      "arm_file": "seed_32001__crossing-increasing-intact.json",
+      "reference_sha256": "18d2351efabe7f4628126977c1281688d47f0851d8dab8314e510711ac9bc283",
+      "optimized_sha256": "18d2351efabe7f4628126977c1281688d47f0851d8dab8314e510711ac9bc283",
+      "exact": true
+    },
+    {
+      "arm_file": "seed_32001__crossing-increasing-modulation-cut.json",
+      "reference_sha256": "ac3ad8c03b00e8795f42d4a7782edef4705905371dac0565167d33e7e93334a5",
+      "optimized_sha256": "ac3ad8c03b00e8795f42d4a7782edef4705905371dac0565167d33e7e93334a5",
+      "exact": true
+    },
+    {
+      "arm_file": "seed_32001__static-negative-intact.json",
+      "reference_sha256": "b7720d2181acb665e5ad9d18fbb9b173340214142df024a745976a9d2296058a",
+      "optimized_sha256": "b7720d2181acb665e5ad9d18fbb9b173340214142df024a745976a9d2296058a",
+      "exact": true
+    },
+    {
+      "arm_file": "seed_32001__static-negative-modulation-cut.json",
+      "reference_sha256": "1d800a4640d208134e632518ff89c4b59087352e8b5c656c63225d3248fd3d23",
+      "optimized_sha256": "1d800a4640d208134e632518ff89c4b59087352e8b5c656c63225d3248fd3d23",
+      "exact": true
+    },
+    {
+      "arm_file": "seed_32001__static-positive-intact.json",
+      "reference_sha256": "c3f1010b831c1403322cad3a66131bd8a709fbb204c4e84b0488e91165f1a396",
+      "optimized_sha256": "c3f1010b831c1403322cad3a66131bd8a709fbb204c4e84b0488e91165f1a396",
+      "exact": true
+    },
+    {
+      "arm_file": "seed_32001__static-positive-modulation-cut.json",
+      "reference_sha256": "13ae43d3dbd859ddc2c8e7b0835517bc684425f3f209ffdaf2bad279e9a024ac",
+      "optimized_sha256": "13ae43d3dbd859ddc2c8e7b0835517bc684425f3f209ffdaf2bad279e9a024ac",
+      "exact": true
+    },
+    {
+      "arm_file": "seed_32002__crossing-decreasing-intact.json",
+      "reference_sha256": "e7106dd13739d5e10974400ef080f7aa6981ae3c2854ceb4753a208dd9d15612",
+      "optimized_sha256": "e7106dd13739d5e10974400ef080f7aa6981ae3c2854ceb4753a208dd9d15612",
+      "exact": true
+    },
+    {
+      "arm_file": "seed_32002__crossing-decreasing-modulation-cut.json",
+      "reference_sha256": "d06db97756fc97007edd32a912c0fe66dffabadbd3dfcdffb735500dcfa7c793",
+      "optimized_sha256": "d06db97756fc97007edd32a912c0fe66dffabadbd3dfcdffb735500dcfa7c793",
+      "exact": true
+    },
+    {
+      "arm_file": "seed_32002__crossing-increasing-intact.json",
+      "reference_sha256": "463f379aacd7c27d67d013b7efb26436d4a5e03096023fb57e513cba7cbc3e58",
+      "optimized_sha256": "463f379aacd7c27d67d013b7efb26436d4a5e03096023fb57e513cba7cbc3e58",
+      "exact": true
+    },
+    {
+      "arm_file": "seed_32002__crossing-increasing-modulation-cut.json",
+      "reference_sha256": "f6f9b141ab513219aeb926e2958769a3e167134e63a6e80ebc43f14b7ba60769",
+      "optimized_sha256": "f6f9b141ab513219aeb926e2958769a3e167134e63a6e80ebc43f14b7ba60769",
+      "exact": true
+    },
+    {
+      "arm_file": "seed_32002__static-negative-intact.json",
+      "reference_sha256": "219d490c0920ab4e084dabc9ed341fb994c1d205f57b81814a378b1c8d724416",
+      "optimized_sha256": "219d490c0920ab4e084dabc9ed341fb994c1d205f57b81814a378b1c8d724416",
+      "exact": true
+    },
+    {
+      "arm_file": "seed_32002__static-negative-modulation-cut.json",
+      "reference_sha256": "ccfc8471fffdaf1f59e327c019af307f69b344611ad6a0f031e9f7a4ae5ede66",
+      "optimized_sha256": "ccfc8471fffdaf1f59e327c019af307f69b344611ad6a0f031e9f7a4ae5ede66",
+      "exact": true
+    },
+    {
+      "arm_file": "seed_32002__static-positive-intact.json",
+      "reference_sha256": "b9d95fdbcc6407a130e2f0c754f833ac8fc70c65a277633528b2a5b8dbbb3125",
+      "optimized_sha256": "b9d95fdbcc6407a130e2f0c754f833ac8fc70c65a277633528b2a5b8dbbb3125",
+      "exact": true
+    },
+    {
+      "arm_file": "seed_32002__static-positive-modulation-cut.json",
+      "reference_sha256": "a752cce1dffb43871803a42716f0d6e8ca86095d3011b0e3aa1bf6dfdad62a75",
+      "optimized_sha256": "a752cce1dffb43871803a42716f0d6e8ca86095d3011b0e3aa1bf6dfdad62a75",
+      "exact": true
+    }
+  ],
+  "all_recorded_exact": true,
+  "resident_value_scaffold_semantics": "reproduction modulation exact zero; value nodes/edges have no Action output; ThoughtEvent config is disabled-default in frozen SG-18/25 world",
+  "formal_scientific_identity_changed": false
+}

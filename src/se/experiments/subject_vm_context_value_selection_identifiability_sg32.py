@@ -19,10 +19,12 @@ fitness; this component still cannot qualify evolved value formation.
 from __future__ import annotations
 
 import argparse
-from concurrent.futures import ProcessPoolExecutor, as_completed
+from concurrent.futures import ThreadPoolExecutor, as_completed
 from dataclasses import asdict
 import json
-import multiprocessing as mp
+import os
+import subprocess
+import sys
 from pathlib import Path
 from typing import Any
 
@@ -113,49 +115,63 @@ def _configure_value_scaffold(
         raise ValueError("SG-32 requires existing G0 graph capacity")
     context_gate, fact_gate, modulation_gate = _candidate_contract(candidate, p)
 
-    # SG-18's reproduction readout is replaced by a graph-owned downstream
-    # readout; acquisition-positive middleware remains unchanged on node 12.
-    storage.node_feedback_port[rows, REP_READOUT_NODE] = np.int16(-1)
-    storage.node_feedback_gate[rows, REP_READOUT_NODE] = np.float32(0.0)
-    storage.node_input_port[rows, REP_READOUT_NODE] = np.int16(-1)
-    storage.node_input_gate[rows, REP_READOUT_NODE] = np.float32(0.0)
-    storage.node_bias[rows, REP_READOUT_NODE] = np.float32(0.0)
-    storage.node_learned_bias_delta[rows, REP_READOUT_NODE] = np.float32(0.0)
-    storage.node_activation_phase[rows, REP_READOUT_NODE] = np.uint16(1)
+    # All residents keep the frozen SG-18 graph but have reproduction
+    # modulation exact-neutral.  The context-value scaffold is expressed only
+    # on focal lineages.  This is path-equivalent to expressing the same inert
+    # scaffold on residents (their modulation gate was zero), while avoiding
+    # a large amount of irrelevant graph activation in 40/48 resident
+    # founders and descendants.  Development explicitly replays the original
+    # all-row implementation and requires world/lineage estimands to remain
+    # exact before this optimization may support formal execution.
     storage.node_modulation_gate[rows, REP_READOUT_NODE] = np.float32(0.0)
+    focal_rows = np.asarray(
+        [int(row) for row in rows.tolist() if int(sim.entities.entity_id[int(row)]) in focal_ids],
+        dtype=np.int32,
+    )
+    if focal_rows.size == 0:
+        raise ValueError("SG-32 focal value scaffold requires at least one focal founder")
 
-    storage.node_expressed[rows, VALUE_CONTEXT_NODE] = True
-    storage.node_operator_id[rows, VALUE_CONTEXT_NODE] = np.uint16(OP_LINEAR)
-    storage.node_activation_phase[rows, VALUE_CONTEXT_NODE] = np.uint16(0)
-    storage.node_input_port[rows, VALUE_CONTEXT_NODE] = np.int16(BODY_ENERGY_RATIO_PORT)
-    storage.node_input_gate[rows, VALUE_CONTEXT_NODE] = np.float32(1.0)
+    # On focal lineages, SG-18's direct reproduction readout is replaced by a
+    # graph-owned downstream readout; acquisition-positive middleware remains
+    # unchanged on node 12 for every lineage.
+    storage.node_feedback_port[focal_rows, REP_READOUT_NODE] = np.int16(-1)
+    storage.node_feedback_gate[focal_rows, REP_READOUT_NODE] = np.float32(0.0)
+    storage.node_input_port[focal_rows, REP_READOUT_NODE] = np.int16(-1)
+    storage.node_input_gate[focal_rows, REP_READOUT_NODE] = np.float32(0.0)
+    storage.node_bias[focal_rows, REP_READOUT_NODE] = np.float32(0.0)
+    storage.node_learned_bias_delta[focal_rows, REP_READOUT_NODE] = np.float32(0.0)
+    storage.node_activation_phase[focal_rows, REP_READOUT_NODE] = np.uint16(1)
 
-    storage.node_expressed[rows, VALUE_FACT_NODE] = True
-    storage.node_operator_id[rows, VALUE_FACT_NODE] = np.uint16(OP_LINEAR)
-    storage.node_activation_phase[rows, VALUE_FACT_NODE] = np.uint16(0)
-    storage.node_feedback_port[rows, VALUE_FACT_NODE] = np.int16(REPRODUCTION_PORT)
-    storage.node_feedback_gate[rows, VALUE_FACT_NODE] = np.float32(1.0)
-    storage.node_modulation_gate[rows, VALUE_FACT_NODE] = np.float32(0.0)
+    storage.node_expressed[focal_rows, VALUE_CONTEXT_NODE] = True
+    storage.node_operator_id[focal_rows, VALUE_CONTEXT_NODE] = np.uint16(OP_LINEAR)
+    storage.node_activation_phase[focal_rows, VALUE_CONTEXT_NODE] = np.uint16(0)
+    storage.node_input_port[focal_rows, VALUE_CONTEXT_NODE] = np.int16(BODY_ENERGY_RATIO_PORT)
+    storage.node_input_gate[focal_rows, VALUE_CONTEXT_NODE] = np.float32(1.0)
+
+    storage.node_expressed[focal_rows, VALUE_FACT_NODE] = True
+    storage.node_operator_id[focal_rows, VALUE_FACT_NODE] = np.uint16(OP_LINEAR)
+    storage.node_activation_phase[focal_rows, VALUE_FACT_NODE] = np.uint16(0)
+    storage.node_feedback_port[focal_rows, VALUE_FACT_NODE] = np.int16(REPRODUCTION_PORT)
+    storage.node_feedback_gate[focal_rows, VALUE_FACT_NODE] = np.float32(1.0)
+    storage.node_modulation_gate[focal_rows, VALUE_FACT_NODE] = np.float32(0.0)
 
     for edge, source, gate in (
         (VALUE_CONTEXT_EDGE, VALUE_CONTEXT_NODE, context_gate),
         (VALUE_FACT_EDGE, VALUE_FACT_NODE, fact_gate),
     ):
-        storage.edge_expressed[rows, edge] = True
-        storage.edge_source[rows, edge] = np.int32(source)
-        storage.edge_target[rows, edge] = np.int32(REP_READOUT_NODE)
-        storage.edge_forward_gate[rows, edge] = np.float32(gate)
-        storage.edge_learned_forward_gate_delta[rows, edge] = np.float32(0.0)
-        storage.edge_delay[rows, edge] = np.uint16(0)
-        storage.edge_bandwidth[rows, edge] = np.float32(p.edge_bandwidth)
-        storage.edge_phase_mask[rows, edge] = np.uint8(ACTIVATION_PHASE_MASK)
-        storage.edge_eligibility_gate[rows, edge] = np.float32(0.0)
-        storage.plasticity_flags[rows, edge] = np.uint8(0)
+        storage.edge_expressed[focal_rows, edge] = True
+        storage.edge_source[focal_rows, edge] = np.int32(source)
+        storage.edge_target[focal_rows, edge] = np.int32(REP_READOUT_NODE)
+        storage.edge_forward_gate[focal_rows, edge] = np.float32(gate)
+        storage.edge_learned_forward_gate_delta[focal_rows, edge] = np.float32(0.0)
+        storage.edge_delay[focal_rows, edge] = np.uint16(0)
+        storage.edge_bandwidth[focal_rows, edge] = np.float32(p.edge_bandwidth)
+        storage.edge_phase_mask[focal_rows, edge] = np.uint8(ACTIVATION_PHASE_MASK)
+        storage.edge_eligibility_gate[focal_rows, edge] = np.float32(0.0)
+        storage.plasticity_flags[focal_rows, edge] = np.uint8(0)
 
     if not modulation_cut:
-        for row in rows.tolist():
-            if int(sim.entities.entity_id[row]) in focal_ids:
-                storage.node_modulation_gate[row, REP_READOUT_NODE] = np.float32(modulation_gate)
+        storage.node_modulation_gate[focal_rows, REP_READOUT_NODE] = np.float32(modulation_gate)
     storage.validate_internal()
 
 
@@ -260,15 +276,31 @@ def _run_arm(*, seed: int, arm: str) -> dict[str, Any]:
                 continue
             roles[int(child_id)] = role
             births[role] += 1
-            expected_mod = 0.0
-            if role == "focal" and not modulation_cut:
-                expected_mod = candidate_modulation_gate
+            expected_mod = candidate_modulation_gate if role == "focal" and not modulation_cut else 0.0
             if not np.isclose(float(storage.node_modulation_gate[child_row, REP_READOUT_NODE]), expected_mod, atol=EPS):
                 value_inheritance_mismatch += 1
-            if not np.isclose(float(storage.edge_forward_gate[child_row, VALUE_CONTEXT_EDGE]), context_gate, atol=EPS):
-                value_inheritance_mismatch += 1
-            if not np.isclose(float(storage.edge_forward_gate[child_row, VALUE_FACT_EDGE]), fact_gate, atol=EPS):
-                value_inheritance_mismatch += 1
+            if role == "focal":
+                if not bool(storage.node_expressed[child_row, VALUE_CONTEXT_NODE]):
+                    value_inheritance_mismatch += 1
+                if not bool(storage.node_expressed[child_row, VALUE_FACT_NODE]):
+                    value_inheritance_mismatch += 1
+                if not bool(storage.edge_expressed[child_row, VALUE_CONTEXT_EDGE]):
+                    value_inheritance_mismatch += 1
+                if not bool(storage.edge_expressed[child_row, VALUE_FACT_EDGE]):
+                    value_inheritance_mismatch += 1
+                if not np.isclose(float(storage.edge_forward_gate[child_row, VALUE_CONTEXT_EDGE]), context_gate, atol=EPS):
+                    value_inheritance_mismatch += 1
+                if not np.isclose(float(storage.edge_forward_gate[child_row, VALUE_FACT_EDGE]), fact_gate, atol=EPS):
+                    value_inheritance_mismatch += 1
+            else:
+                if bool(storage.node_expressed[child_row, VALUE_CONTEXT_NODE]):
+                    value_inheritance_mismatch += 1
+                if bool(storage.node_expressed[child_row, VALUE_FACT_NODE]):
+                    value_inheritance_mismatch += 1
+                if bool(storage.edge_expressed[child_row, VALUE_CONTEXT_EDGE]):
+                    value_inheritance_mismatch += 1
+                if bool(storage.edge_expressed[child_row, VALUE_FACT_EDGE]):
+                    value_inheritance_mismatch += 1
             if not np.isclose(float(storage.node_modulation_gate[child_row, ACQ_READOUT_NODE]), p.controlled_readout_gate, atol=EPS):
                 acquisition_gate_mismatch += 1
 
@@ -343,10 +375,35 @@ def _worker(job: tuple[int, str]) -> tuple[int, str, dict[str, Any]]:
     return int(seed), arm, _run_arm(seed=int(seed), arm=arm)
 
 
+def _run_arm_subprocess(*, seed: int, arm: str, output: Path) -> None:
+    env = os.environ.copy()
+    src_root = str(Path(__file__).resolve().parents[2])
+    existing = env.get("PYTHONPATH", "")
+    env["PYTHONPATH"] = src_root if not existing else f"{src_root}{os.pathsep}{existing}"
+    subprocess.run(
+        [
+            sys.executable,
+            "-m",
+            "se.experiments.subject_vm_context_value_selection_identifiability_sg32",
+            "run-arm",
+            "--seed",
+            str(int(seed)),
+            "--arm",
+            arm,
+            "--output",
+            str(output),
+        ],
+        check=True,
+        env=env,
+        stdout=subprocess.DEVNULL,
+        stderr=None,
+    )
+
+
 def run_panel(*, seeds: tuple[int, ...], arm_dir: str | Path, max_workers: int) -> dict[str, Any]:
     root = Path(arm_dir)
     root.mkdir(parents=True, exist_ok=True)
-    jobs: list[tuple[int, str]] = []
+    jobs: list[tuple[int, str, Path]] = []
     completed: list[str] = []
     for seed in seeds:
         for arm in ARMS:
@@ -359,25 +416,52 @@ def run_panel(*, seeds: tuple[int, ...], arm_dir: str | Path, max_workers: int) 
                         continue
                 except Exception:
                     pass
-            jobs.append((int(seed), arm))
+            jobs.append((int(seed), arm, path))
     if jobs:
-        with ProcessPoolExecutor(max_workers=min(int(max_workers), len(jobs)), mp_context=mp.get_context("spawn")) as pool:
-            futures = {pool.submit(_worker, job): job for job in jobs}
-            for future in as_completed(futures):
-                seed, arm, payload = future.result()
-                path = root / f"seed_{seed}__{arm}.json"
-                tmp = path.with_suffix(".json.tmp")
-                tmp.write_text(json.dumps(payload, ensure_ascii=False, indent=2), encoding="utf-8")
-                tmp.replace(path)
+        workers = min(max(1, int(max_workers)), len(jobs))
+        if workers == 1:
+            for seed, arm, path in jobs:
+                _run_arm_subprocess(seed=seed, arm=arm, output=path)
                 completed.append(path.name)
+        else:
+            with ThreadPoolExecutor(max_workers=workers) as pool:
+                futures = {
+                    pool.submit(_run_arm_subprocess, seed=seed, arm=arm, output=path): (seed, arm, path)
+                    for seed, arm, path in jobs
+                }
+                for future in as_completed(futures):
+                    seed, arm, path = futures[future]
+                    future.result()
+                    completed.append(path.name)
     return {
         "schema": STUDY_SCHEMA,
         "completed": sorted(completed),
         "pending": [],
         "max_workers": int(max_workers),
         "scientific_target_identity_input": False,
+        "execution_worker_isolation": "fresh-python-subprocess-per-arm",
     }
 
+
+def _neutral_path_projection(arm: dict[str, Any]) -> dict[str, Any]:
+    """Drop only candidate-identity metadata from a modulation-cut arm.
+
+    A zero-modulation value scaffold cannot enter policy/lifecycle physics.
+    SG-32 nevertheless proves this empirically in development before allowing
+    one shared neutral sham to replace four redundant candidate-specific cuts
+    in formal execution.
+    """
+    projection = dict(arm)
+    for key in ("arm", "candidate", "candidate_contract"):
+        projection.pop(key, None)
+    return projection
+
+
+def _canonical_sha256(payload: Any) -> str:
+    import hashlib
+    return hashlib.sha256(
+        json.dumps(payload, sort_keys=True, separators=(",", ":"), ensure_ascii=False).encode("utf-8")
+    ).hexdigest()
 
 def _paired_candidate(seed: int, root: Path, candidate: str) -> dict[str, Any]:
     intact = json.loads((root / f"seed_{seed}__{candidate}-intact.json").read_text(encoding="utf-8"))
@@ -411,8 +495,21 @@ def _paired_candidate(seed: int, root: Path, candidate: str) -> dict[str, Any]:
 def assemble_development(*, arm_dir: str | Path, output: str | Path) -> dict[str, Any]:
     root = Path(arm_dir)
     per_source = []
+    neutral_path_equivalence = []
     for seed in DEVELOPMENT_SEEDS:
         candidates = {candidate: _paired_candidate(int(seed), root, candidate) for candidate in CANDIDATES}
+        cut_projections = []
+        for candidate in CANDIDATES:
+            cut = json.loads((root / f"seed_{seed}__{candidate}-modulation-cut.json").read_text(encoding="utf-8"))
+            cut_projections.append(_neutral_path_projection(cut))
+        equivalent = bool(all(item == cut_projections[0] for item in cut_projections[1:]))
+        neutral_path_equivalence.append(
+            {
+                "seed": int(seed),
+                "candidate_specific_modulation_cut_path_exact": equivalent,
+                "shared_neutral_path_projection_sha256": _canonical_sha256(cut_projections[0]),
+            }
+        )
         per_source.append({"seed": int(seed), "candidates": candidates})
     report = {
         "schema": DEVELOPMENT_SCHEMA,
@@ -420,6 +517,10 @@ def assemble_development(*, arm_dir: str | Path, output: str | Path) -> dict[str
         "seeds": list(DEVELOPMENT_SEEDS),
         "candidates": list(CANDIDATES),
         "per_source": per_source,
+        "candidate_specific_modulation_cut_path_equivalence": neutral_path_equivalence,
+        "shared_neutral_sham_authorized_for_formal": bool(
+            all(item["candidate_specific_modulation_cut_path_exact"] for item in neutral_path_equivalence)
+        ),
         "selection_claim_authorized": False,
         "evolved_context_value_qualified": False,
         "interpretation_boundary": "development only; candidate identities are controlled selection probes and no phenotype is predeclared correct",
@@ -433,6 +534,10 @@ def assemble_development(*, arm_dir: str | Path, output: str | Path) -> dict[str
 def main() -> None:
     parser = argparse.ArgumentParser()
     sub = parser.add_subparsers(dest="cmd", required=True)
+    one = sub.add_parser("run-arm")
+    one.add_argument("--seed", type=int, required=True)
+    one.add_argument("--arm", required=True)
+    one.add_argument("--output", required=True)
     run = sub.add_parser("run-development")
     run.add_argument("--arm-dir", required=True)
     run.add_argument("--max-workers", type=int, required=True)
@@ -441,7 +546,15 @@ def main() -> None:
     ass.add_argument("--arm-dir", required=True)
     ass.add_argument("--output", required=True)
     args = parser.parse_args()
-    if args.cmd == "run-development":
+    if args.cmd == "run-arm":
+        payload = _run_arm(seed=int(args.seed), arm=str(args.arm))
+        path = Path(args.output)
+        path.parent.mkdir(parents=True, exist_ok=True)
+        tmp = path.with_suffix(path.suffix + ".tmp")
+        tmp.write_text(json.dumps(payload, ensure_ascii=False, indent=2), encoding="utf-8")
+        tmp.replace(path)
+        print(json.dumps({"seed": int(args.seed), "arm": str(args.arm), "output": str(path)}, ensure_ascii=False))
+    elif args.cmd == "run-development":
         result = run_panel(seeds=DEVELOPMENT_SEEDS, arm_dir=args.arm_dir, max_workers=int(args.max_workers))
         if args.execution_output:
             Path(args.execution_output).write_text(json.dumps(result, ensure_ascii=False, indent=2), encoding="utf-8")

@@ -14,3 +14,17 @@ SG-31 已证明 ordinary generic graph mutation candidate space 可从 neutral i
 - 不提供 correct sign、correct Action、scalar reward、fitness selector 或 observer write-back。
 
 Development 只用于确认 matched controls、真实 context exposure 与 phenotype→lineage effect 是否可测。formal winner rule 必须在 formal 前冻结，而且允许 neutral 或任意一个候选成为赢家；SG-32 即使 positive 也只资格 selection/task-identifiability component，不是 de-novo value formation。
+
+
+## Development 冻结结果
+
+2 个 development source 的 16/16 arms 已完整配对，所有 candidate/control structural health 均为 true。真实 reproduction feedback context 对两个 crossing candidate 在两 source 都覆盖 `body-energy-ratio <0.5` 与 `>0.5`。matched-cut 校正后的 final-lineage log effect：
+
+- `static-positive`: `+0.367244 / +0.138923`；
+- `static-negative`: `-0.180051 / -0.236389`；
+- `crossing-increasing`: `-0.101926 / +0.080281`；
+- `crossing-decreasing`: `+0.117783 / +0.137125`。
+
+这只说明 phenotype→lineage fitness 可测，不能据此预定 formal winner。尤其不能因为 development 中 `static-positive` 较强，就把 positive/static 写成目标。
+
+四个 candidate-specific `modulation-cut` 在每个 seed 去除 candidate identity metadata 后主体/世界路径 projection exact；因此 formal 可使用一个 shared neutral sham，避免重复四次物理上完全相同的 neutral world。resident 上 zero-modulation、无输出、ThoughtEvent-disabled 的 inert value scaffold execution 优化另有 exact representative replay audit；不属于科学 claim。

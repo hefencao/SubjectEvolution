@@ -34,3 +34,47 @@ def test_sg32_candidate_contract_contains_no_declared_correct_phenotype() -> Non
     # The fixture enumerates the symmetric panel; winner identity belongs only
     # to later cross-source fitness assessment.
     assert set(CANDIDATES) == {"static-positive", "static-negative", "crossing-increasing", "crossing-decreasing"}
+
+
+def test_sg32_value_scaffold_is_focal_only_and_resident_reproduction_value_is_neutral(tmp_path) -> None:
+    from se.runtime.sim import Simulation
+    from se.experiments.subject_vm_context_value_selection_identifiability_sg32 import (
+        REP_READOUT_NODE,
+        VALUE_CONTEXT_EDGE,
+        VALUE_CONTEXT_NODE,
+        VALUE_FACT_EDGE,
+        VALUE_FACT_NODE,
+        _configure_value_scaffold,
+    )
+    from se.experiments.subject_vm_de_novo_static_value_selection_g3 import _alive_rows
+    from se.experiments.subject_vm_denovo_context_joint_value_formation_sg19 import _configured
+    from se.experiments.subject_vm_rare_reproduction_sign_invasion_sg25 import _focal_entities
+
+    seed = DEVELOPMENT_SEEDS[0]
+    p = Parameters(seeds=(seed,))
+    sim = Simulation(_configured(seed, p, evolve_readout=False), tmp_path / "sg32-focal-scaffold", backend="cpu")
+    initial = _alive_rows(sim)
+    founder_ids = np.asarray(sim.entities.entity_id[initial], dtype=np.uint64)
+    focal_ids = _focal_entities(founder_ids, seed)
+    _configure_value_scaffold(
+        sim,
+        initial,
+        p,
+        candidate="crossing-increasing",
+        focal_ids=focal_ids,
+        modulation_cut=False,
+    )
+    storage = sim.subject_vm.storage
+    assert storage is not None
+    focal_rows = np.asarray([row for row in initial.tolist() if int(sim.entities.entity_id[row]) in focal_ids], dtype=np.int32)
+    resident_rows = np.asarray([row for row in initial.tolist() if int(sim.entities.entity_id[row]) not in focal_ids], dtype=np.int32)
+    assert focal_rows.size == 8
+    assert resident_rows.size == int(p.founders) - 8
+    for node in (VALUE_CONTEXT_NODE, VALUE_FACT_NODE):
+        assert np.all(storage.node_expressed[focal_rows, node])
+        assert not np.any(storage.node_expressed[resident_rows, node])
+    for edge in (VALUE_CONTEXT_EDGE, VALUE_FACT_EDGE):
+        assert np.all(storage.edge_expressed[focal_rows, edge])
+        assert not np.any(storage.edge_expressed[resident_rows, edge])
+    assert np.allclose(storage.node_modulation_gate[resident_rows, REP_READOUT_NODE], 0.0, atol=0.0)
+    assert np.allclose(storage.node_modulation_gate[focal_rows, REP_READOUT_NODE], 1.0, atol=0.0)
