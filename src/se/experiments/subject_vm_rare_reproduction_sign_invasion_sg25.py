@@ -123,10 +123,6 @@ def _run_arm(*, seed: int, p: Parameters, arm: str) -> dict[str, Any]:
         "acquisition": {"focal": 0, "resident": 0},
         "reproduction": {"focal": 0, "resident": 0},
     }
-    observed: dict[str, dict[str, list[float]]] = {
-        "acquisition": {"focal": [], "resident": []},
-        "reproduction": {"focal": [], "resident": []},
-    }
     gate_inheritance_mismatch = 0
     acquisition_gate_mismatch = 0
     reproduction_gate_mismatch = 0
@@ -135,7 +131,6 @@ def _run_arm(*, seed: int, p: Parameters, arm: str) -> dict[str, Any]:
         sim.tick = int(tick)
         acq_open, rep_open, exact = _apply_opportunities(sim, p, tick)
         schedule_exact &= bool(exact)
-        before_role = dict(role_by_entity)
         sim.step()
 
         intents, resolutions = sim.last_intents, sim.last_resolutions
@@ -144,7 +139,7 @@ def _run_arm(*, seed: int, p: Parameters, arm: str) -> dict[str, Any]:
             actions = np.asarray(intents.action, dtype=np.int16)
             ok = np.asarray(resolutions.success, dtype=bool)
             for eid, action, success in zip(actor_ids.tolist(), actions.tolist(), ok.tolist(), strict=True):
-                role = before_role.get(int(eid), role_by_entity.get(int(eid)))
+                role = role_by_entity.get(int(eid))
                 if role not in ("focal", "resident"):
                     continue
                 if int(action) == int(Action.HARVEST):
@@ -165,7 +160,7 @@ def _run_arm(*, seed: int, p: Parameters, arm: str) -> dict[str, Any]:
             np.asarray(plan.offspring_entity_ids, dtype=np.uint64).tolist(),
             strict=True,
         ):
-            role = before_role.get(int(parent_id), role_by_entity.get(int(parent_id)))
+            role = role_by_entity.get(int(parent_id))
             child_row = row_by_id.get(int(child_id))
             if role not in ("focal", "resident") or child_row is None:
                 continue
@@ -180,12 +175,6 @@ def _run_arm(*, seed: int, p: Parameters, arm: str) -> dict[str, Any]:
                 acquisition_gate_mismatch += 1
             if not np.isclose(actual_rep, expected_rep, atol=EPS):
                 reproduction_gate_mismatch += 1
-
-        means_a = _role_means(storage, sim, role_by_entity, ACQ_EDGE)
-        means_r = _role_means(storage, sim, role_by_entity, REP_EDGE)
-        for role in ("focal", "resident"):
-            observed["acquisition"][role].append(means_a[role])
-            observed["reproduction"][role].append(means_r[role])
 
     alive = _alive_rows(sim)
     final_alive = {"focal": 0, "resident": 0}
@@ -219,8 +208,8 @@ def _run_arm(*, seed: int, p: Parameters, arm: str) -> dict[str, Any]:
         "final_alive": final_alive,
         "final_energy_mean": {k: _mean(v) for k, v in final_energy.items()},
         "observed_edge_delta_mean": {
-            edge: {role: _mean(values) for role, values in role_values.items()}
-            for edge, role_values in observed.items()
+            "acquisition": dict(final_acq),
+            "reproduction": dict(final_rep),
         },
         "final_edge_delta_mean": {
             "acquisition": final_acq,
