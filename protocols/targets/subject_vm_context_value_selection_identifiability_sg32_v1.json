@@ -4,7 +4,7 @@
   "baseline_main_sha": "cbe05891b43fe46dd6274bf4153707e9a3809b21",
   "gate_commit_sha": "4934b60372295548c5d97c72ce51c2d15874ed92",
   "experiment_source_path": "src/se/experiments/subject_vm_context_value_selection_identifiability_sg32.py",
-  "experiment_source_sha256": "edf9d4e2fb24eefc6e4dfba35819f4e3ab88e74331ee30d8e368d19b45d2d155",
+  "experiment_source_sha256": "675951aa400a5ccca29ca0ea10d73d80970af5fe2ba7c88a42ce1b954403e22c",
   "config_path": "configs/mvp_short_subject_vm_thought_event_t8_chain_dynamics.json",
   "config_sha256": "1ff687d96bffedef865e6ab7d7f6ccad82929c20f8d224d8018befac7a21e95b",
   "development_report_path": "studies/d1z_subject_vm_context_value_selection_identifiability_sg32_v1/development/sg32_development_report.json",
@@ -88,5 +88,6 @@
   "correct_action_used": false,
   "fitness_selector_used": false,
   "shared_neutral_sham_authorized_by_development_exact_path": true,
-  "claim_boundary": "controlled standing-phenotype lifecycle selection/task-identifiability only; not mutation+selection integration and not evolved value formation"
+  "claim_boundary": "controlled standing-phenotype lifecycle selection/task-identifiability only; not mutation+selection integration and not evolved value formation",
+  "source_rebind_reason": "pre-formal verifier import correction only; scientific target fields unchanged"
 }
