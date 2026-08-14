@@ -1,0 +1,241 @@
+{
+  "schema": "se-subject-vm-reproduction-sign-origin-audit-sg24-v1",
+  "status": "OBSERVER-ATTRIBUTION-INSUFFICIENT-REPRODUCTION-SIGN-RESOLUTION",
+  "observer_only": true,
+  "qualified_capability_claim": false,
+  "sg19_formal_seed_count": 8,
+  "sg19_pooled_exposure_qualified": true,
+  "reproduction_second_locus_sources_with_any_origin": 5,
+  "reproduction_second_locus_sources_with_both_signs": 3,
+  "pooled": {
+    "positive": {
+      "origin_count": 15,
+      "origins_with_final_alive_descendants": 8,
+      "persistence_fraction": 0.5333333333333333,
+      "total_final_alive_descendants": 10,
+      "mean_final_alive_descendants_per_origin": 0.6666666666666666,
+      "mean_origin_tick": 220.53333333333333,
+      "median_origin_tick": 236.0,
+      "mean_abs_gate": 6.401835852861405
+    },
+    "negative": {
+      "origin_count": 18,
+      "origins_with_final_alive_descendants": 9,
+      "persistence_fraction": 0.5,
+      "total_final_alive_descendants": 10,
+      "mean_final_alive_descendants_per_origin": 0.5555555555555556,
+      "mean_origin_tick": 216.44444444444446,
+      "median_origin_tick": 222.0,
+      "mean_abs_gate": 6.046021090613471
+    }
+  },
+  "route_counts_all_joint_origins": {
+    "acquisition-positive-first": 33,
+    "reproduction-positive-first": 1
+  },
+  "per_source": [
+    {
+      "seed": 1007181675,
+      "reproduction_second_locus_origin_count": 1,
+      "positive": {
+        "origin_count": 1,
+        "origins_with_final_alive_descendants": 1,
+        "persistence_fraction": 1.0,
+        "total_final_alive_descendants": 1,
+        "mean_final_alive_descendants_per_origin": 1.0,
+        "mean_origin_tick": 288.0,
+        "median_origin_tick": 288.0,
+        "mean_abs_gate": 7.634464740753174
+      },
+      "negative": {
+        "origin_count": 0,
+        "origins_with_final_alive_descendants": 0,
+        "persistence_fraction": 0.0,
+        "total_final_alive_descendants": 0,
+        "mean_final_alive_descendants_per_origin": 0.0,
+        "mean_origin_tick": null,
+        "median_origin_tick": null,
+        "mean_abs_gate": null
+      },
+      "paired_sign_contrast_available": false
+    },
+    {
+      "seed": 690780948,
+      "reproduction_second_locus_origin_count": 5,
+      "positive": {
+        "origin_count": 2,
+        "origins_with_final_alive_descendants": 1,
+        "persistence_fraction": 0.5,
+        "total_final_alive_descendants": 1,
+        "mean_final_alive_descendants_per_origin": 0.5,
+        "mean_origin_tick": 274.0,
+        "median_origin_tick": 274.0,
+        "mean_abs_gate": 2.378468468785286
+      },
+      "negative": {
+        "origin_count": 3,
+        "origins_with_final_alive_descendants": 2,
+        "persistence_fraction": 0.6666666666666666,
+        "total_final_alive_descendants": 2,
+        "mean_final_alive_descendants_per_origin": 0.6666666666666666,
+        "mean_origin_tick": 206.66666666666666,
+        "median_origin_tick": 248.0,
+        "mean_abs_gate": 2.8492089112599692
+      },
+      "paired_sign_contrast_available": true
+    },
+    {
+      "seed": 794516577,
+      "reproduction_second_locus_origin_count": 0,
+      "positive": {
+        "origin_count": 0,
+        "origins_with_final_alive_descendants": 0,
+        "persistence_fraction": 0.0,
+        "total_final_alive_descendants": 0,
+        "mean_final_alive_descendants_per_origin": 0.0,
+        "mean_origin_tick": null,
+        "median_origin_tick": null,
+        "mean_abs_gate": null
+      },
+      "negative": {
+        "origin_count": 0,
+        "origins_with_final_alive_descendants": 0,
+        "persistence_fraction": 0.0,
+        "total_final_alive_descendants": 0,
+        "mean_final_alive_descendants_per_origin": 0.0,
+        "mean_origin_tick": null,
+        "median_origin_tick": null,
+        "mean_abs_gate": null
+      },
+      "paired_sign_contrast_available": false
+    },
+    {
+      "seed": 1486508829,
+      "reproduction_second_locus_origin_count": 18,
+      "positive": {
+        "origin_count": 7,
+        "origins_with_final_alive_descendants": 5,
+        "persistence_fraction": 0.7142857142857143,
+        "total_final_alive_descendants": 7,
+        "mean_final_alive_descendants_per_origin": 1.0,
+        "mean_origin_tick": 196.0,
+        "median_origin_tick": 168.0,
+        "mean_abs_gate": 6.4603850330625265
+      },
+      "negative": {
+        "origin_count": 11,
+        "origins_with_final_alive_descendants": 4,
+        "persistence_fraction": 0.36363636363636365,
+        "total_final_alive_descendants": 4,
+        "mean_final_alive_descendants_per_origin": 0.36363636363636365,
+        "mean_origin_tick": 215.27272727272728,
+        "median_origin_tick": 212.0,
+        "mean_abs_gate": 5.947750958529386
+      },
+      "paired_sign_contrast_available": true
+    },
+    {
+      "seed": 1456999654,
+      "reproduction_second_locus_origin_count": 8,
+      "positive": {
+        "origin_count": 5,
+        "origins_with_final_alive_descendants": 1,
+        "persistence_fraction": 0.2,
+        "total_final_alive_descendants": 1,
+        "mean_final_alive_descendants_per_origin": 0.2,
+        "mean_origin_tick": 220.0,
+        "median_origin_tick": 236.0,
+        "mean_abs_gate": 7.6826881766319275
+      },
+      "negative": {
+        "origin_count": 3,
+        "origins_with_final_alive_descendants": 3,
+        "persistence_fraction": 1.0,
+        "total_final_alive_descendants": 4,
+        "mean_final_alive_descendants_per_origin": 1.3333333333333333,
+        "mean_origin_tick": 236.0,
+        "median_origin_tick": 276.0,
+        "mean_abs_gate": 9.165016253789267
+      },
+      "paired_sign_contrast_available": true
+    },
+    {
+      "seed": 1356117140,
+      "reproduction_second_locus_origin_count": 1,
+      "positive": {
+        "origin_count": 0,
+        "origins_with_final_alive_descendants": 0,
+        "persistence_fraction": 0.0,
+        "total_final_alive_descendants": 0,
+        "mean_final_alive_descendants_per_origin": 0.0,
+        "mean_origin_tick": null,
+        "median_origin_tick": null,
+        "mean_abs_gate": null
+      },
+      "negative": {
+        "origin_count": 1,
+        "origins_with_final_alive_descendants": 0,
+        "persistence_fraction": 0.0,
+        "total_final_alive_descendants": 0,
+        "mean_final_alive_descendants_per_origin": 0.0,
+        "mean_origin_tick": 200.0,
+        "median_origin_tick": 200.0,
+        "mean_abs_gate": 7.360443592071533
+      },
+      "paired_sign_contrast_available": false
+    },
+    {
+      "seed": 799672069,
+      "reproduction_second_locus_origin_count": 0,
+      "positive": {
+        "origin_count": 0,
+        "origins_with_final_alive_descendants": 0,
+        "persistence_fraction": 0.0,
+        "total_final_alive_descendants": 0,
+        "mean_final_alive_descendants_per_origin": 0.0,
+        "mean_origin_tick": null,
+        "median_origin_tick": null,
+        "mean_abs_gate": null
+      },
+      "negative": {
+        "origin_count": 0,
+        "origins_with_final_alive_descendants": 0,
+        "persistence_fraction": 0.0,
+        "total_final_alive_descendants": 0,
+        "mean_final_alive_descendants_per_origin": 0.0,
+        "mean_origin_tick": null,
+        "median_origin_tick": null,
+        "mean_abs_gate": null
+      },
+      "paired_sign_contrast_available": false
+    },
+    {
+      "seed": 1208317090,
+      "reproduction_second_locus_origin_count": 0,
+      "positive": {
+        "origin_count": 0,
+        "origins_with_final_alive_descendants": 0,
+        "persistence_fraction": 0.0,
+        "total_final_alive_descendants": 0,
+        "mean_final_alive_descendants_per_origin": 0.0,
+        "mean_origin_tick": null,
+        "median_origin_tick": null,
+        "mean_abs_gate": null
+      },
+      "negative": {
+        "origin_count": 0,
+        "origins_with_final_alive_descendants": 0,
+        "persistence_fraction": 0.0,
+        "total_final_alive_descendants": 0,
+        "mean_final_alive_descendants_per_origin": 0.0,
+        "mean_origin_tick": null,
+        "median_origin_tick": null,
+        "mean_abs_gate": null
+      },
+      "paired_sign_contrast_available": false
+    }
+  ],
+  "interpretation_boundary": "SG-19 pooled second-locus exposure is sufficient for its preregistered joint gate, but sign-resolved lineage attribution is cross-source sparse; pooled descendant summaries cannot privilege either sign because origin timing, magnitude, and source composition differ.",
+  "next_component_boundary": "If sign identifiability is tested causally, use controlled-value middleware with a mutation-like rare focal lineage against a neutral resident background; do not use equal-frequency sign groups or a write-cut that also removes acquisition learning.",
+  "shared_runtime_changed": false
+}

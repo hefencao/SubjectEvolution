@@ -926,3 +926,14 @@ SG-23 不修改任何主体/runtime/lifecycle 参数，只以 observer-only book
 跨 source 的 provisioning heterogeneity 主要在较晚阶段出现。SG-22 四个 positive source 的 sham-corrected provisioning effect 在 final newborn survival 上均值=`+0.09247`，四个 nonpositive source均值=`-0.04698`；second-acquisition success effect 均值约=`+0.02358` vs `-0.06137`。但 second-success 的逐 source 正号仅 `2/4` vs `1/4`，birth/first-acquisition population crowding 也没有稳定 `4/4 vs 0/4` 分离，因此 current observer evidence 不支持把其中任一指标晋升为单一 sufficient owner。
 
 正式 observer 状态冻结为 `OBSERVER-ATTRIBUTION-NO-SINGLE-STABLE-EARLY-COLD-START-CAUSE`。合法结论是：**SG-22 source heterogeneity 不是由 newborn 在第一次资源窗前立即饿死、出生时相差异或 HARVEST resolver 拒绝稳定造成；non-Lamarckian edge cold-start 确实存在，但其影响主要要从第二次 acquisition 以后、较晚 cohort turnover 与 density-mediated parent/offspring competition 中继续定位。** 这不授权提高 newborn endowment、降低 maintenance、修改 learning/value/feedback 或 opportunity schedule。下一步只做 observer-first 的 age-banded cohort survival / density-competition attribution，只有出现明确 owner 缺口后才设计 component。
+
+
+## SG-24：frozen SG-19 reproduction-sign origin observer audit
+
+SG-24 不重跑世界、不修改 runtime，而是路线恢复式复用 SG-19 已冻结 `de-novo-intact` genealogy。SG-19 formal 的 pooled clean second-locus supply=`34`（`16+/18-`）确实通过原 exposure gate，但真正 `acquisition-positive-first → reproduction second-locus` origin=`33`，只分布在 `5/8` source，且同一 source 同时有 positive/negative reproduction sign 的只有 `3/8`。因此原 pooled exposure 足以回答 SG-19 的预注册 joint-positive gate，却不足以支持稳定 source-paired sign attribution。
+
+sign-resolved pooled observer：positive origin=`15`、negative=`18`；有 final alive descendants 的 origin=`8 vs 9`，persistence=`0.5333 vs 0.5`；total final alive descendants=`10 vs 10`。positive/negative mean origin tick=`220.53 vs 216.44`、mean abs gate=`6.40 vs 6.05`，source composition 也不同，因此 pooled 微差不能解释为任一 sign advantage。observer 状态冻结为 `OBSERVER-ATTRIBUTION-INSUFFICIENT-REPRODUCTION-SIGN-RESOLUTION`。
+
+这修正了 SG-21～23 的实验前提：在继续解释“positive reproduction value 为什么没有 stable lineage fitness”之前，必须先证明 positive 相对 neutral/negative 本身是可识别的选择方向。下一 component 使用 controlled-value middleware 的 mutation-like rare focal sign vs neutral resident；不得用等频 sign population，也不得用会同时切断 acquisition learning 的 whole-graph write-cut。
+
+- audit SHA-256：`6b45785497af6addb09579fd540778330faab3d2f16f395f366257c53f54316e`。
