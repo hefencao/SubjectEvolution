@@ -19,6 +19,7 @@ fitness; this component still cannot qualify evolved value formation.
 from __future__ import annotations
 
 import argparse
+import hashlib
 from concurrent.futures import ThreadPoolExecutor, as_completed
 from dataclasses import asdict
 import json
