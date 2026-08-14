@@ -374,6 +374,24 @@ def _seed_job(job: tuple[int, Parameters, bool]) -> dict[str, Any]:
     return _run_seed(int(seed), p, mutate=bool(mutate))
 
 
+def _formal_source_bundle_job(job: tuple[int, Parameters]) -> dict[str, Any]:
+    seed, p = job
+    variation = _run_seed(int(seed), p, mutate=True)
+    control = _run_seed(int(seed), p, mutate=False)
+    repeat = _run_seed(int(seed), p, mutate=True)
+    repeat_exact = bool(
+        variation["final_structure_sha256"] == repeat["final_structure_sha256"]
+        and variation["final"]["matrix_sha256"] == repeat["final"]["matrix_sha256"]
+        and variation["topology_accounting"] == repeat["topology_accounting"]
+    )
+    return {
+        "seed": int(seed),
+        "zero-mutation-control": control,
+        "ordinary-standing-variation": variation,
+        "repeatability_exact": repeat_exact,
+    }
+
+
 def run_development(*, output: str | Path, max_workers: int, overwrite: bool = False) -> dict[str, Any]:
     p = Parameters()
     p.validate()
@@ -547,27 +565,12 @@ def run_formal(*, target: str | Path, output: str | Path, max_workers: int, over
         import shutil
         shutil.rmtree(root)
     root.mkdir(parents=True)
-    jobs = [(int(seed), p, True) for seed in p.seeds]
+    jobs = [(int(seed), p) for seed in p.seeds]
     if int(max_workers) == 1:
-        variation = [_seed_job(job) for job in jobs]
+        sources = [_formal_source_bundle_job(job) for job in jobs]
     else:
         with ProcessPoolExecutor(max_workers=int(max_workers), mp_context=mp.get_context("spawn")) as pool:
-            variation = list(pool.map(_seed_job, jobs))
-    controls = [_run_seed(int(seed), p, mutate=False) for seed in p.seeds]
-    repeats = [_run_seed(int(seed), p, mutate=True) for seed in p.seeds]
-    sources: list[dict[str, Any]] = []
-    for seed, var, control, repeat in zip(p.seeds, variation, controls, repeats, strict=True):
-        repeat_exact = bool(
-            var["final_structure_sha256"] == repeat["final_structure_sha256"]
-            and var["final"]["matrix_sha256"] == repeat["final"]["matrix_sha256"]
-            and var["topology_accounting"] == repeat["topology_accounting"]
-        )
-        sources.append({
-            "seed": int(seed),
-            "zero-mutation-control": control,
-            "ordinary-standing-variation": var,
-            "repeatability_exact": repeat_exact,
-        })
+            sources = list(pool.map(_formal_source_bundle_job, jobs))
     qualification = dict(target_payload["qualification"])
     source_assessments = [_assess_source(source, qualification) for source in sources]
     qualified_sources = int(sum(1 for source in source_assessments if source["passed"]))
