@@ -1,0 +1,376 @@
+{
+  "schema": "se-subject-vm-newborn-survival-attribution-sg23-assessment-v1",
+  "formal_sg22_evidence_replayed": true,
+  "audit_arm_count": 32,
+  "baseline_projection_exact_arm_count": 32,
+  "positive_effect_sources": [
+    1718459204,
+    594068237,
+    1469975311,
+    821346955
+  ],
+  "nonpositive_effect_sources": [
+    195046328,
+    1085362744,
+    1532609817,
+    672419830
+  ],
+  "birth_phase_mod4_values": [
+    0
+  ],
+  "first_acquisition_wait_ticks_values": [
+    2
+  ],
+  "per_source": [
+    {
+      "seed": 1718459204,
+      "sg22_incremental_final_effect": 0.20955828378320351,
+      "sg22_effect_sign": "positive",
+      "observer_effects": {
+        "death_before_first_acq_fraction": 0.0,
+        "energy_death_before_first_acq_fraction": 0.0,
+        "first_acq_attempt_fraction": -0.011470095338380185,
+        "first_acq_success_fraction": -0.011470095338380185,
+        "first_acq_success_given_attempt": 0.0,
+        "mean_birth_alive_population": 1.488173270874455,
+        "mean_first_acq_energy_pre": -0.007733800721800299,
+        "mean_first_acq_edge_delta_pre": 0.0,
+        "mean_first_acq_alive_population": 1.4309449559255114,
+        "second_acq_attempt_fraction": -0.05482002185128726,
+        "second_acq_success_fraction": -0.05482002185128726,
+        "mean_second_acq_energy_pre": 0.05232013661989959,
+        "mean_second_acq_edge_delta_pre": 0.002476472226140898,
+        "energy_death_within_8_ticks_fraction": 0.0,
+        "mean_energy_death_latency_ticks": 3.3665743493251057,
+        "final_newborn_survival_fraction": 0.03427534655333156
+      },
+      "birth_phase_values": [
+        0
+      ],
+      "first_acq_wait_values": [
+        2
+      ]
+    },
+    {
+      "seed": 594068237,
+      "sg22_incremental_final_effect": 0.6552008463221677,
+      "sg22_effect_sign": "positive",
+      "observer_effects": {
+        "death_before_first_acq_fraction": 0.0,
+        "energy_death_before_first_acq_fraction": 0.0,
+        "first_acq_attempt_fraction": -0.10135717248047324,
+        "first_acq_success_fraction": -0.10135717248047324,
+        "first_acq_success_given_attempt": 0.0,
+        "mean_birth_alive_population": 5.42541288405225,
+        "mean_first_acq_energy_pre": 0.008107825956440884,
+        "mean_first_acq_edge_delta_pre": 0.0,
+        "mean_first_acq_alive_population": 5.1899521492105976,
+        "second_acq_attempt_fraction": 0.13300881834453773,
+        "second_acq_success_fraction": 0.13300881834453773,
+        "mean_second_acq_energy_pre": 0.03655807948948042,
+        "mean_second_acq_edge_delta_pre": 0.0046071985851731945,
+        "energy_death_within_8_ticks_fraction": 0.0,
+        "mean_energy_death_latency_ticks": 0.21285417419072772,
+        "final_newborn_survival_fraction": 0.24439376162937387
+      },
+      "birth_phase_values": [
+        0
+      ],
+      "first_acq_wait_values": [
+        2
+      ]
+    },
+    {
+      "seed": 1469975311,
+      "sg22_incremental_final_effect": 0.1920124333460448,
+      "sg22_effect_sign": "positive",
+      "observer_effects": {
+        "death_before_first_acq_fraction": 0.0,
+        "energy_death_before_first_acq_fraction": 0.0,
+        "first_acq_attempt_fraction": 0.01900823776446095,
+        "first_acq_success_fraction": 0.01900823776446095,
+        "first_acq_success_given_attempt": 0.0,
+        "mean_birth_alive_population": 1.9455618097191945,
+        "mean_first_acq_energy_pre": 0.01721889545080868,
+        "mean_first_acq_edge_delta_pre": 0.0,
+        "mean_first_acq_alive_population": 1.9663256277647037,
+        "second_acq_attempt_fraction": -0.005503842795429287,
+        "second_acq_success_fraction": -0.005503842795429287,
+        "mean_second_acq_energy_pre": 0.06629397766931638,
+        "mean_second_acq_edge_delta_pre": 0.013955856853337566,
+        "energy_death_within_8_ticks_fraction": 0.0,
+        "mean_energy_death_latency_ticks": -4.834687291101687,
+        "final_newborn_survival_fraction": 0.062044680691340115
+      },
+      "birth_phase_values": [
+        0
+      ],
+      "first_acq_wait_values": [
+        2
+      ]
+    },
+    {
+      "seed": 821346955,
+      "sg22_incremental_final_effect": 0.14211067830922244,
+      "sg22_effect_sign": "positive",
+      "observer_effects": {
+        "death_before_first_acq_fraction": 0.0,
+        "energy_death_before_first_acq_fraction": 0.0,
+        "first_acq_attempt_fraction": -0.049379896978593185,
+        "first_acq_success_fraction": -0.049379896978593185,
+        "first_acq_success_given_attempt": 0.0,
+        "mean_birth_alive_population": -0.17795494120889543,
+        "mean_first_acq_energy_pre": 0.01818903318469356,
+        "mean_first_acq_edge_delta_pre": 0.0,
+        "mean_first_acq_alive_population": -0.20705268105741936,
+        "second_acq_attempt_fraction": 0.021624568824318235,
+        "second_acq_success_fraction": 0.021624568824318235,
+        "mean_second_acq_energy_pre": 0.031176378119540382,
+        "mean_second_acq_edge_delta_pre": -0.009227619010593258,
+        "energy_death_within_8_ticks_fraction": 0.0,
+        "mean_energy_death_latency_ticks": 2.585448555374544,
+        "final_newborn_survival_fraction": 0.029185498089396578
+      },
+      "birth_phase_values": [
+        0
+      ],
+      "first_acq_wait_values": [
+        2
+      ]
+    },
+    {
+      "seed": 195046328,
+      "sg22_incremental_final_effect": -0.20615675865037247,
+      "sg22_effect_sign": "nonpositive",
+      "observer_effects": {
+        "death_before_first_acq_fraction": 0.0,
+        "energy_death_before_first_acq_fraction": 0.0,
+        "first_acq_attempt_fraction": -0.006974312849744382,
+        "first_acq_success_fraction": -0.006974312849744382,
+        "first_acq_success_given_attempt": 0.0,
+        "mean_birth_alive_population": 0.47583815111946137,
+        "mean_first_acq_energy_pre": 0.003494770087068555,
+        "mean_first_acq_edge_delta_pre": 0.0,
+        "mean_first_acq_alive_population": 0.6068773908883145,
+        "second_acq_attempt_fraction": -0.05418693324363408,
+        "second_acq_success_fraction": -0.05418693324363408,
+        "mean_second_acq_energy_pre": 0.0350287744754082,
+        "mean_second_acq_edge_delta_pre": 0.008645897990899445,
+        "energy_death_within_8_ticks_fraction": 0.0,
+        "mean_energy_death_latency_ticks": 4.430593375868664,
+        "final_newborn_survival_fraction": -0.07494938582894728
+      },
+      "birth_phase_values": [
+        0
+      ],
+      "first_acq_wait_values": [
+        2
+      ]
+    },
+    {
+      "seed": 1085362744,
+      "sg22_incremental_final_effect": -0.01299308629394852,
+      "sg22_effect_sign": "nonpositive",
+      "observer_effects": {
+        "death_before_first_acq_fraction": 0.0,
+        "energy_death_before_first_acq_fraction": 0.0,
+        "first_acq_attempt_fraction": 0.08430586431175108,
+        "first_acq_success_fraction": 0.08430586431175108,
+        "first_acq_success_given_attempt": 0.0,
+        "mean_birth_alive_population": -1.0616055919820013,
+        "mean_first_acq_energy_pre": -0.0038929059002409394,
+        "mean_first_acq_edge_delta_pre": 0.0,
+        "mean_first_acq_alive_population": -1.5118855615070004,
+        "second_acq_attempt_fraction": 0.050887601712192254,
+        "second_acq_success_fraction": 0.050887601712192254,
+        "mean_second_acq_energy_pre": 0.053334456299271915,
+        "mean_second_acq_edge_delta_pre": 0.0136293888962099,
+        "energy_death_within_8_ticks_fraction": 0.0,
+        "mean_energy_death_latency_ticks": 11.779834937954135,
+        "final_newborn_survival_fraction": 0.019477800926048477
+      },
+      "birth_phase_values": [
+        0
+      ],
+      "first_acq_wait_values": [
+        2
+      ]
+    },
+    {
+      "seed": 1532609817,
+      "sg22_incremental_final_effect": -0.05350358779990044,
+      "sg22_effect_sign": "nonpositive",
+      "observer_effects": {
+        "death_before_first_acq_fraction": 0.0,
+        "energy_death_before_first_acq_fraction": 0.0,
+        "first_acq_attempt_fraction": -0.0120219781490018,
+        "first_acq_success_fraction": -0.0120219781490018,
+        "first_acq_success_given_attempt": 0.0,
+        "mean_birth_alive_population": 0.2156841231896891,
+        "mean_first_acq_energy_pre": -0.03716796148020718,
+        "mean_first_acq_edge_delta_pre": 0.0,
+        "mean_first_acq_alive_population": -0.37748900401864205,
+        "second_acq_attempt_fraction": -0.07379659927916465,
+        "second_acq_success_fraction": -0.07379659927916465,
+        "mean_second_acq_energy_pre": -0.026287481814327107,
+        "mean_second_acq_edge_delta_pre": -0.007824806409584335,
+        "energy_death_within_8_ticks_fraction": 0.0,
+        "mean_energy_death_latency_ticks": -4.223224487937848,
+        "final_newborn_survival_fraction": 0.028229660119120648
+      },
+      "birth_phase_values": [
+        0
+      ],
+      "first_acq_wait_values": [
+        2
+      ]
+    },
+    {
+      "seed": 672419830,
+      "sg22_incremental_final_effect": -0.27342392367665014,
+      "sg22_effect_sign": "nonpositive",
+      "observer_effects": {
+        "death_before_first_acq_fraction": 0.0,
+        "energy_death_before_first_acq_fraction": 0.0,
+        "first_acq_attempt_fraction": 0.16601141743478504,
+        "first_acq_success_fraction": 0.16601141743478504,
+        "first_acq_success_given_attempt": 0.0,
+        "mean_birth_alive_population": -0.741107714313074,
+        "mean_first_acq_energy_pre": 0.013975452465070481,
+        "mean_first_acq_edge_delta_pre": 0.0,
+        "mean_first_acq_alive_population": -0.8646252461625892,
+        "second_acq_attempt_fraction": -0.1683746932982893,
+        "second_acq_success_fraction": -0.1683746932982893,
+        "mean_second_acq_energy_pre": -0.004062538781095526,
+        "mean_second_acq_edge_delta_pre": 0.009904123903906194,
+        "energy_death_within_8_ticks_fraction": 0.0,
+        "mean_energy_death_latency_ticks": 0.3063931545605314,
+        "final_newborn_survival_fraction": -0.16067346983983832
+      },
+      "birth_phase_values": [
+        0
+      ],
+      "first_acq_wait_values": [
+        2
+      ]
+    }
+  ],
+  "cross_source_comparison": {
+    "death_before_first_acq_fraction": {
+      "positive_source_mean": 0.0,
+      "nonpositive_source_mean": 0.0,
+      "between_group_mean_difference": 0.0,
+      "positive_source_sign_count": 0,
+      "nonpositive_source_sign_count": 0
+    },
+    "energy_death_before_first_acq_fraction": {
+      "positive_source_mean": 0.0,
+      "nonpositive_source_mean": 0.0,
+      "between_group_mean_difference": 0.0,
+      "positive_source_sign_count": 0,
+      "nonpositive_source_sign_count": 0
+    },
+    "first_acq_attempt_fraction": {
+      "positive_source_mean": -0.03579973175824641,
+      "nonpositive_source_mean": 0.057830247686947486,
+      "between_group_mean_difference": -0.0936299794451939,
+      "positive_source_sign_count": 1,
+      "nonpositive_source_sign_count": 2
+    },
+    "first_acq_success_fraction": {
+      "positive_source_mean": -0.03579973175824641,
+      "nonpositive_source_mean": 0.057830247686947486,
+      "between_group_mean_difference": -0.0936299794451939,
+      "positive_source_sign_count": 1,
+      "nonpositive_source_sign_count": 2
+    },
+    "first_acq_success_given_attempt": {
+      "positive_source_mean": 0.0,
+      "nonpositive_source_mean": 0.0,
+      "between_group_mean_difference": 0.0,
+      "positive_source_sign_count": 0,
+      "nonpositive_source_sign_count": 0
+    },
+    "mean_birth_alive_population": {
+      "positive_source_mean": 2.170298255859251,
+      "nonpositive_source_mean": -0.2777977579964812,
+      "between_group_mean_difference": 2.448096013855732,
+      "positive_source_sign_count": 3,
+      "nonpositive_source_sign_count": 2
+    },
+    "mean_first_acq_energy_pre": {
+      "positive_source_mean": 0.008945488467535706,
+      "nonpositive_source_mean": -0.0058976612070772705,
+      "between_group_mean_difference": 0.014843149674612977,
+      "positive_source_sign_count": 3,
+      "nonpositive_source_sign_count": 2
+    },
+    "mean_first_acq_edge_delta_pre": {
+      "positive_source_mean": 0.0,
+      "nonpositive_source_mean": 0.0,
+      "between_group_mean_difference": 0.0,
+      "positive_source_sign_count": 0,
+      "nonpositive_source_sign_count": 0
+    },
+    "mean_first_acq_alive_population": {
+      "positive_source_mean": 2.0950425129608483,
+      "nonpositive_source_mean": -0.5367806051999793,
+      "between_group_mean_difference": 2.6318231181608276,
+      "positive_source_sign_count": 3,
+      "nonpositive_source_sign_count": 1
+    },
+    "second_acq_attempt_fraction": {
+      "positive_source_mean": 0.023577380630534855,
+      "nonpositive_source_mean": -0.061367656027223945,
+      "between_group_mean_difference": 0.0849450366577588,
+      "positive_source_sign_count": 2,
+      "nonpositive_source_sign_count": 1
+    },
+    "second_acq_success_fraction": {
+      "positive_source_mean": 0.023577380630534855,
+      "nonpositive_source_mean": -0.061367656027223945,
+      "between_group_mean_difference": 0.0849450366577588,
+      "positive_source_sign_count": 2,
+      "nonpositive_source_sign_count": 1
+    },
+    "mean_second_acq_energy_pre": {
+      "positive_source_mean": 0.046587142974559195,
+      "nonpositive_source_mean": 0.01450330254481437,
+      "between_group_mean_difference": 0.032083840429744825,
+      "positive_source_sign_count": 4,
+      "nonpositive_source_sign_count": 2
+    },
+    "mean_second_acq_edge_delta_pre": {
+      "positive_source_mean": 0.0029529771635146,
+      "nonpositive_source_mean": 0.006088651095357801,
+      "between_group_mean_difference": -0.003135673931843201,
+      "positive_source_sign_count": 3,
+      "nonpositive_source_sign_count": 3
+    },
+    "energy_death_within_8_ticks_fraction": {
+      "positive_source_mean": 0.0,
+      "nonpositive_source_mean": 0.0,
+      "between_group_mean_difference": 0.0,
+      "positive_source_sign_count": 0,
+      "nonpositive_source_sign_count": 0
+    },
+    "mean_energy_death_latency_ticks": {
+      "positive_source_mean": 0.33254744694717253,
+      "nonpositive_source_mean": 3.0733992451113705,
+      "between_group_mean_difference": -2.740851798164198,
+      "positive_source_sign_count": 3,
+      "nonpositive_source_sign_count": 3
+    },
+    "final_newborn_survival_fraction": {
+      "positive_source_mean": 0.09247482174086052,
+      "nonpositive_source_mean": -0.04697884865590412,
+      "between_group_mean_difference": 0.13945367039676465,
+      "positive_source_sign_count": 4,
+      "nonpositive_source_sign_count": 2
+    }
+  },
+  "observer_only": true,
+  "qualification_claim": null,
+  "interpretation_boundary": "descriptive cross-source attribution of already-frozen SG-22 formal heterogeneity; no observer value is written to subject/runtime and no new capability is qualified",
+  "shared_runtime_changed": false
+}

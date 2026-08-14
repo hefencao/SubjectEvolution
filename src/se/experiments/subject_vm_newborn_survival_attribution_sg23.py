@@ -294,13 +294,17 @@ def assemble(*, arm_dir: str | Path, output: str | Path) -> dict[str, Any]:
         "energy_death_before_first_acq_fraction",
         "first_acq_attempt_fraction",
         "first_acq_success_fraction",
+        "first_acq_success_given_attempt",
+        "mean_birth_alive_population",
         "mean_first_acq_energy_pre",
         "mean_first_acq_edge_delta_pre",
         "mean_first_acq_alive_population",
+        "second_acq_attempt_fraction",
         "second_acq_success_fraction",
         "mean_second_acq_energy_pre",
         "mean_second_acq_edge_delta_pre",
         "energy_death_within_8_ticks_fraction",
+        "mean_energy_death_latency_ticks",
         "final_newborn_survival_fraction",
     )
     for seed in FORMAL_SEEDS:

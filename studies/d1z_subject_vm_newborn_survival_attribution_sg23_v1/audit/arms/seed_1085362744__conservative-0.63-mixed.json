@@ -1,0 +1,97 @@
+{
+  "schema": "se-subject-vm-newborn-survival-attribution-sg23-arm-v1",
+  "seed": 1085362744,
+  "arm": "conservative-0.63-mixed",
+  "variant": "conservative-0.63",
+  "mixed": true,
+  "baseline_projection_exact": true,
+  "baseline_projection": {
+    "schema": "se-subject-vm-newborn-provisioning-cold-start-sg22-arm-v1",
+    "seed": 1085362744,
+    "arm": "conservative-0.63-mixed",
+    "variant": "conservative-0.63",
+    "mixed": true,
+    "physics": {
+      "schema": "fixed-conservative-offspring-investment-v3",
+      "parent_debit": 1.399999976158142,
+      "eligibility_requirement": 2.799999952316284,
+      "newborn_endowment": 0.6299999952316284
+    },
+    "founders": {
+      "A": 24,
+      "B": 24
+    },
+    "births": {
+      "A": 153,
+      "B": 139
+    },
+    "final": {
+      "A": 65,
+      "B": 53
+    },
+    "expansion": {
+      "A": 2.7083333333333335,
+      "B": 2.2083333333333335
+    },
+    "B_over_A_birth_ratio": 0.9084967320261438,
+    "B_over_A_final_ratio": 0.8153846153846154,
+    "schedule_exact": true,
+    "mutation_enabled": false,
+    "shared_runtime_changed": false
+  },
+  "observer": {
+    "A": {
+      "births": 153,
+      "mean_birth_alive_population": 104.26143790849673,
+      "mean_first_acq_wait_ticks": 2.0,
+      "death_before_first_acq_fraction": 0.0,
+      "energy_death_before_first_acq_fraction": 0.0,
+      "first_acq_observed_fraction": 1.0,
+      "first_acq_attempt_fraction": 0.11764705882352941,
+      "first_acq_success_fraction": 0.11764705882352941,
+      "first_acq_success_given_attempt": 1.0,
+      "mean_first_acq_energy_pre": 0.5583005085879681,
+      "mean_first_acq_edge_delta_pre": 0.0,
+      "mean_first_acq_alive_population": 103.3202614379085,
+      "second_acq_observed_fraction": 0.9869281045751634,
+      "second_acq_attempt_fraction": 0.17647058823529413,
+      "second_acq_success_fraction": 0.17647058823529413,
+      "mean_second_acq_energy_pre": 0.4829664064558926,
+      "mean_second_acq_edge_delta_pre": 0.02030304464086002,
+      "energy_death_within_8_ticks_fraction": 0.0,
+      "mean_energy_death_latency_ticks": 30.072727272727274,
+      "final_newborn_survival_fraction": 0.28104575163398693
+    },
+    "B": {
+      "births": 139,
+      "mean_birth_alive_population": 102.27338129496403,
+      "mean_first_acq_wait_ticks": 2.0,
+      "death_before_first_acq_fraction": 0.0,
+      "energy_death_before_first_acq_fraction": 0.0,
+      "first_acq_observed_fraction": 1.0,
+      "first_acq_attempt_fraction": 0.12949640287769784,
+      "first_acq_success_fraction": 0.12949640287769784,
+      "first_acq_success_given_attempt": 1.0,
+      "mean_first_acq_energy_pre": 0.5549637083526996,
+      "mean_first_acq_edge_delta_pre": 0.0,
+      "mean_first_acq_alive_population": 101.4820143884892,
+      "second_acq_observed_fraction": 0.9856115107913669,
+      "second_acq_attempt_fraction": 0.07913669064748201,
+      "second_acq_success_fraction": 0.07913669064748201,
+      "mean_second_acq_energy_pre": 0.4949102127639047,
+      "mean_second_acq_edge_delta_pre": 0.02518961942979019,
+      "energy_death_within_8_ticks_fraction": 0.0,
+      "mean_energy_death_latency_ticks": 29.2,
+      "final_newborn_survival_fraction": 0.2446043165467626
+    },
+    "all_birth_phase_mod4_values": [
+      0
+    ],
+    "all_first_acq_wait_values": [
+      2
+    ],
+    "newborn_record_count": 292
+  },
+  "observer_only": true,
+  "shared_runtime_changed": false
+}

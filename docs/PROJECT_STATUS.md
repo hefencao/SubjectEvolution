@@ -60,7 +60,7 @@ SubjectEvolution
 │   ├── [DONE-SUBSTRATE] SUBJ-OI1 / OM1 / OA1 ordinary interaction/action owners
 │   ├── [DONE] ThoughtEvent T1～T13、communication substrate、feedback ingress/plasticity 基础能力
 │   ├── [BLOCKED] multi-history / multi-head recall 与更一般 temporal memory
-│   └── [ACTIVE] SG-23 observer-only cross-source newborn survival attribution：复放 SG-22 conservative 0.63/0.90 mixed+sham，要求 baseline projection bit-equivalent；预先审计 birth phase、first/second acquisition、early energy death、crowding 与 edge cold-start；不产生新 qualification
+│   └── [OBSERVER-FROZEN] SG-23 cross-source newborn survival attribution：32/32 SG-22 replay exact；birth phase=0、first acquisition=+2 tick、first-window 前死亡=0、8 tick energy death=0，排除稳定 immediate cold-start starvation；source 异质性从第二 acquisition/较晚 survival 开始但尚无单一稳定 owner。NEXT：age-banded turnover / density-mediated parent-offspring competition observer audit
 ├── [ENGINEERING]
 │   ├── [DONE] test tier：FULL=core；research/hardware 分离
 │   ├── [DONE] shared-runtime impact guard：不能用 scoped/integration 代替 FULL

@@ -1,0 +1,73 @@
+{
+  "schema": "se-subject-vm-newborn-survival-attribution-sg23-assessment-v1",
+  "status": "OBSERVER-ATTRIBUTION-NO-SINGLE-STABLE-EARLY-COLD-START-CAUSE",
+  "qualified_capability_claim": false,
+  "audit_arms_exact": 32,
+  "audit_arms_total": 32,
+  "birth_phase_mod4_values": [
+    0
+  ],
+  "first_acquisition_wait_ticks_values": [
+    2
+  ],
+  "absolute_early_invariants": {
+    "maximum_death_before_first_acq_fraction": 0.0,
+    "maximum_energy_death_within_8_ticks_fraction": 0.0,
+    "maximum_abs_first_acq_edge_delta_pre": 0.0,
+    "first_acq_success_given_attempt_values": [
+      1.0
+    ],
+    "maximum_second_attempt_minus_success_fraction_abs": 0.0
+  },
+  "cross_source": {
+    "positive_sg22_sources": [
+      1718459204,
+      594068237,
+      1469975311,
+      821346955
+    ],
+    "nonpositive_sg22_sources": [
+      195046328,
+      1085362744,
+      1532609817,
+      672419830
+    ],
+    "final_newborn_survival_effect": {
+      "positive_source_mean": 0.09247482174086052,
+      "nonpositive_source_mean": -0.04697884865590412,
+      "between_group_mean_difference": 0.13945367039676465,
+      "positive_source_sign_count": 4,
+      "nonpositive_source_sign_count": 2
+    },
+    "second_acq_success_effect": {
+      "positive_source_mean": 0.023577380630534855,
+      "nonpositive_source_mean": -0.061367656027223945,
+      "between_group_mean_difference": 0.0849450366577588,
+      "positive_source_sign_count": 2,
+      "nonpositive_source_sign_count": 1
+    },
+    "birth_alive_population_effect": {
+      "positive_source_mean": 2.170298255859251,
+      "nonpositive_source_mean": -0.2777977579964812,
+      "between_group_mean_difference": 2.448096013855732,
+      "positive_source_sign_count": 3,
+      "nonpositive_source_sign_count": 2
+    },
+    "first_acq_alive_population_effect": {
+      "positive_source_mean": 2.0950425129608483,
+      "nonpositive_source_mean": -0.5367806051999793,
+      "between_group_mean_difference": 2.6318231181608276,
+      "positive_source_sign_count": 3,
+      "nonpositive_source_sign_count": 1
+    }
+  },
+  "interpretation": [
+    "Immediate birth-to-first-acquisition starvation/timing is not supported: all births occur at phase 0, first acquisition is +2 ticks, and no audited newborn dies before it or from energy within 8 ticks.",
+    "Acquisition physical resolution is not the early bottleneck: every first-acquisition HARVEST attempt succeeds, and second-window attempt/success fractions are identical.",
+    "The acquisition context edge is still at zero before the first acquisition opportunity, confirming non-Lamarckian newborn learning cold start, but this cold start does not itself cause immediate death.",
+    "Positive SG-22 sources show a larger mean provisioning effect on later second-acquisition success and final newborn survival, but crowding/second-window metrics are not sign-stable enough across 4+4 sources to identify one sufficient owner.",
+    "Do not tune newborn endowment, maintenance, learning, value, feedback, or opportunity. Next audit should localize delayed age-banded turnover and density-mediated parent/offspring competition after the first two acquisition opportunities."
+  ],
+  "observer_only": true,
+  "shared_runtime_changed": false
+}
