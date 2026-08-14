@@ -424,6 +424,192 @@ def run_development(*, output: str | Path, max_workers: int, overwrite: bool = F
     return report
 
 
+
+def _sha256_file(path: str | Path) -> str:
+    return hashlib.sha256(Path(path).read_bytes()).hexdigest()
+
+
+def _all_cut_spans_zero(record: dict[str, Any]) -> bool:
+    panels = [record["founder"], *(entry["phenotype"] for entry in record["generations"]), record["final"]]
+    return all(
+        float(panel["context_cut_span_abs_max"]) <= 1.0e-12
+        and float(panel["fact_cut_span_abs_max"]) <= 1.0e-12
+        for panel in panels
+    )
+
+
+def _assess_source(source: dict[str, Any], qualification: dict[str, Any]) -> dict[str, Any]:
+    variation = source["ordinary-standing-variation"]
+    control = source["zero-mutation-control"]
+    accounting = variation["topology_accounting"]
+    forbidden_mutation_fields = (
+        "node_expression_mutations",
+        "node_operator_mutations",
+        "node_phase_mutations",
+        "node_input_mutations",
+        "node_output_mutations",
+        "node_retention_mutations",
+        "edge_expression_mutations",
+        "edge_routing_mutations",
+    )
+    generation_panels = [entry["phenotype"] for entry in variation["generations"]]
+    increasing_exposures = int(sum(int(panel["increasing_sign_crossing_count"]) for panel in generation_panels))
+    decreasing_exposures = int(sum(int(panel["decreasing_sign_crossing_count"]) for panel in generation_panels))
+    crossing_exposures = int(sum(int(panel["sign_crossing_count"]) for panel in generation_panels))
+    static_positive_exposures = int(sum(int(panel["static_positive_count"]) for panel in generation_panels))
+    static_negative_exposures = int(sum(int(panel["static_negative_count"]) for panel in generation_panels))
+    zero_control_ok = bool(
+        int(control["founder"]["neutral_count"]) == int(qualification["expected_lineages"])
+        and int(control["final"]["neutral_count"]) == int(qualification["expected_lineages"])
+        and float(control["final"]["modulation_abs_max"]) <= 1.0e-12
+        and int(control["topology_accounting"]["edge_parameter_mutations"]) == 0
+        and int(control["topology_accounting"]["node_modulation_mutations"]) == 0
+    )
+    mutation_owner_ok = bool(
+        int(accounting["edge_parameter_mutations"]) > 0
+        and int(accounting["node_modulation_mutations"]) > 0
+        and all(int(accounting[name]) == 0 for name in forbidden_mutation_fields)
+    )
+    helper_audit_ok = bool(
+        variation["founder_value_ownership_zero"]
+        and variation["carrier_scaffold_fixed"]
+        and not variation["body_context_threshold_or_basis_helper_used"]
+        and not variation["correct_sign_used"]
+        and not variation["correct_action_used"]
+        and not variation["observer_output_enters_subject_path"]
+        and variation["fixed_replacement_no_fitness_selection"]
+    )
+    orientation_ok = bool(
+        increasing_exposures >= int(qualification["minimum_increasing_crossing_exposures"])
+        and decreasing_exposures >= int(qualification["minimum_decreasing_crossing_exposures"])
+        and crossing_exposures >= int(qualification["minimum_total_crossing_exposures"])
+    )
+    passed = bool(
+        zero_control_ok
+        and mutation_owner_ok
+        and helper_audit_ok
+        and source["repeatability_exact"]
+        and variation["clone_exact"]
+        and variation["checkpoint_exact"]
+        and _all_cut_spans_zero(variation)
+        and orientation_ok
+    )
+    return {
+        "seed": int(source["seed"]),
+        "passed": passed,
+        "zero_mutation_control_ok": zero_control_ok,
+        "ordinary_mutation_owner_ok": mutation_owner_ok,
+        "helper_shortcut_audit_ok": helper_audit_ok,
+        "repeatability_exact": bool(source["repeatability_exact"]),
+        "clone_exact": bool(variation["clone_exact"]),
+        "checkpoint_exact": bool(variation["checkpoint_exact"]),
+        "context_fact_cut_spans_zero": bool(_all_cut_spans_zero(variation)),
+        "increasing_crossing_exposures": increasing_exposures,
+        "decreasing_crossing_exposures": decreasing_exposures,
+        "total_crossing_exposures": crossing_exposures,
+        "static_positive_exposures": static_positive_exposures,
+        "static_negative_exposures": static_negative_exposures,
+        "final_sign_crossing_count": int(variation["final"]["sign_crossing_count"]),
+        "final_increasing_sign_crossing_count": int(variation["final"]["increasing_sign_crossing_count"]),
+        "final_decreasing_sign_crossing_count": int(variation["final"]["decreasing_sign_crossing_count"]),
+        "edge_parameter_mutations": int(accounting["edge_parameter_mutations"]),
+        "node_modulation_mutations": int(accounting["node_modulation_mutations"]),
+    }
+
+
+def _parameters_from_target(target_path: str | Path) -> tuple[Parameters, dict[str, Any]]:
+    target_path = Path(target_path).resolve()
+    target = json.loads(target_path.read_text(encoding="utf-8"))
+    if target.get("schema") != "se-subject-vm-context-value-candidate-space-sg31-target-v1":
+        raise ValueError("SG-31 target schema mismatch")
+    source_path = Path(__file__).resolve()
+    config_path = Path(BASE_CONFIG).resolve()
+    if target.get("experiment_source_sha256") != _sha256_file(source_path):
+        raise ValueError("SG-31 target experiment source identity mismatch")
+    if target.get("config_file") != config_path.name or target.get("config_file_sha256") != _sha256_file(config_path):
+        raise ValueError("SG-31 target config identity mismatch")
+    parameters = dict(target["parameters"])
+    parameters["seeds"] = tuple(int(v) for v in target["formal_seeds"] )
+    parameters["context_grid"] = tuple(float(v) for v in parameters["context_grid"])
+    p = Parameters(**parameters)
+    p.validate()
+    return p, target
+
+
+def run_formal(*, target: str | Path, output: str | Path, max_workers: int, overwrite: bool = False) -> dict[str, Any]:
+    p, target_payload = _parameters_from_target(target)
+    if not 1 <= int(max_workers) <= len(p.seeds):
+        raise ValueError("SG-31 max_workers must be within formal source count")
+    root = Path(output).resolve()
+    if root.exists():
+        if not overwrite:
+            raise FileExistsError(root)
+        import shutil
+        shutil.rmtree(root)
+    root.mkdir(parents=True)
+    jobs = [(int(seed), p, True) for seed in p.seeds]
+    if int(max_workers) == 1:
+        variation = [_seed_job(job) for job in jobs]
+    else:
+        with ProcessPoolExecutor(max_workers=int(max_workers), mp_context=mp.get_context("spawn")) as pool:
+            variation = list(pool.map(_seed_job, jobs))
+    controls = [_run_seed(int(seed), p, mutate=False) for seed in p.seeds]
+    repeats = [_run_seed(int(seed), p, mutate=True) for seed in p.seeds]
+    sources: list[dict[str, Any]] = []
+    for seed, var, control, repeat in zip(p.seeds, variation, controls, repeats, strict=True):
+        repeat_exact = bool(
+            var["final_structure_sha256"] == repeat["final_structure_sha256"]
+            and var["final"]["matrix_sha256"] == repeat["final"]["matrix_sha256"]
+            and var["topology_accounting"] == repeat["topology_accounting"]
+        )
+        sources.append({
+            "seed": int(seed),
+            "zero-mutation-control": control,
+            "ordinary-standing-variation": var,
+            "repeatability_exact": repeat_exact,
+        })
+    qualification = dict(target_payload["qualification"])
+    source_assessments = [_assess_source(source, qualification) for source in sources]
+    qualified_sources = int(sum(1 for source in source_assessments if source["passed"]))
+    qualified = qualified_sources >= int(qualification["minimum_qualified_sources"])
+    status = (
+        "QUALIFIED-ORDINARY-CONTEXT-VALUE-CANDIDATE-SPACE-REACHABILITY"
+        if qualified
+        else "NOT-QUALIFIED-ORDINARY-CONTEXT-VALUE-CANDIDATE-SPACE-REACHABILITY"
+    )
+    report = {
+        "schema": STUDY_SCHEMA,
+        "project_version": __version__,
+        "formal": True,
+        "parameters": asdict(p),
+        "target_file": Path(target).name,
+        "target_sha256": _sha256_file(target),
+        "sources": sources,
+        "assessment": {
+            "status": status,
+            "qualified": qualified,
+            "qualified_sources": qualified_sources,
+            "total_sources": len(source_assessments),
+            "qualification": qualification,
+            "sources": source_assessments,
+            "claim_scope": "ordinary generic graph-mutation candidate-space reachability only; no fitness selection and no evolved value qualification",
+            "evolved_context_value_qualified": False,
+            "selection_claim_authorized": False,
+        },
+        "shared_runtime_changed": False,
+        "candidate_space_scope": "fixed low-semantic context/fact carrier scaffold; ordinary generic edge-parameter + node-modulation birth mutation only; no lifecycle selection",
+        "evolved_context_value_qualified": False,
+        "selection_claim_authorized": False,
+        "execution": {"max_workers": int(max_workers)},
+    }
+    report["study_sha256"] = _canonical_sha256(report)
+    _write_json(root / "sg31_formal_report.json", report)
+    _write_json(root / "sg31_formal_assessment.json", report["assessment"] | {
+        "study_sha256": report["study_sha256"],
+        "target_sha256": report["target_sha256"],
+    })
+    return report
+
 def main() -> None:
     parser = argparse.ArgumentParser()
     sub = parser.add_subparsers(dest="command", required=True)
@@ -431,6 +617,11 @@ def main() -> None:
     development.add_argument("--output", required=True)
     development.add_argument("--max-workers", type=int, required=True)
     development.add_argument("--overwrite", action="store_true")
+    formal = sub.add_parser("formal")
+    formal.add_argument("--target", required=True)
+    formal.add_argument("--output", required=True)
+    formal.add_argument("--max-workers", type=int, required=True)
+    formal.add_argument("--overwrite", action="store_true")
     args = parser.parse_args()
     if args.command == "development":
         report = run_development(output=args.output, max_workers=int(args.max_workers), overwrite=bool(args.overwrite))
@@ -450,6 +641,14 @@ def main() -> None:
             ],
         }
         print(json.dumps(summary, ensure_ascii=False, indent=2))
+    elif args.command == "formal":
+        report = run_formal(
+            target=args.target,
+            output=args.output,
+            max_workers=int(args.max_workers),
+            overwrite=bool(args.overwrite),
+        )
+        print(json.dumps(report["assessment"], ensure_ascii=False, indent=2))
 
 
 if __name__ == "__main__":

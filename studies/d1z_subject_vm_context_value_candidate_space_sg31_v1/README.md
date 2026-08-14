@@ -33,3 +33,9 @@ SG-31 回到 `VAL-01` 的 endogenous context-value formation，但**先不做 li
 - `context-edge-cut` / `fact-edge-cut` 的只读 span 分解。
 
 本门即使 positive，也只资格 **candidate-space reachability / standing variation**；不能称 evolved value。下一步只有在 ordinary mutation 对两种 crossing orientation 都有充分支持后，才允许设计 sign-agnostic lifecycle-selection identifiability component。
+
+## Development disclosure
+
+冻结 formal 前的 2-source development（seed `31001/31002`）在 64 lineage × 8 fixed-replacement generations 下，ordinary mutation 分别产生 total sign-crossing exposures `21 / 13`；两 source 都至少访问一次 increasing 与 decreasing orientation，final crossing count=`4 / 3`。zero-mutation control 保持 64/64 neutral；clone/checkpoint/repeatability exact；context/fact edge cut span exact 0。development study SHA256=`d86a6976b24e3e1d504c1f43631db31145a03ec441042652df093f3bb18bcdf5`。
+
+据此 formal gate 在看 formal seed 前冻结为 source-level reachability：两种 crossing orientation 各至少 1 exposure、总 crossing exposure至少4，并要求普通 mutation owner / zero-control / cuts / clone / checkpoint / repeatability 全健康；7/8 source 才资格化。final-generation orientation 共存不作为门，因为 SG-31 明确没有 fitness selection。
