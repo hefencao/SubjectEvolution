@@ -20,3 +20,20 @@ SG-29 直接服从 `docs/迭代/v0.193_主体图统一能力实验重新对齐.m
 - `plasticity-write-cut`：先执行与 intact 完全相同的 update，再只清除 acquired learned edge delta；update accounting 必须与 intact 一致，但未来行为不得改变。
 
 Formal gate 不设置行为效应量阈值：8 个预登记 source 必须全部满足结构 exact、control silent、low/high modulation `-1/+1`、同 context 下 sampled pair Action 概率分别下降/上升、opposite context 不变。`pair_action_exposure >= 0.95` 只作为普通 categorical exposure 健康门，不定义 value 方向。
+
+## Formal 结果
+
+8 个预登记 source × 4 arms 已全部运行，正式状态：
+
+`QUALIFIED-CONTEXT-CONDITIONED-GRAPH-OWNED-VALUE-INTERPRETATION-COMPONENT`
+
+- source qualification=`8/8`；
+- intact low/high modulation exact=`-1/+1`；
+- `context-input-cut` 与 `fact-path-cut` modulation/write exact zero；
+- `plasticity-write-cut` 的 raw update 与 intact exact，但 retained learned delta exact zero；
+- ordinary categorical Action pair exposure=`0.984375～1.0`；
+- intact 每 source `plasticity_updated_targets=256`；
+- same-context sampled pair Action probability delta：low=`-0.2662833912`，high=`+0.2674456765`；
+- opposite-context sampled pair probability delta exact=`0`。
+
+该 formal **不资格化 evolved context value**。它只关闭重新对齐主线中的 downstream capability question：现有 unified Subject Graph 能让同一 value-neutral Objective-Fact 与 ordinary context 在 graph 内形成不同 modulation，并通过既有 sampled-policy eligibility / lifetime plasticity 留下 context-localized 行为变化。下一科学门必须把 context interpretation 的形成权交回 ordinary heritable graph variation + lifecycle selection，而不是把本实验固定 graph 参数晋升为 value authority。

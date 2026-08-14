@@ -52,3 +52,16 @@ def test_sg29_readme_preserves_unified_graph_scope() -> None:
     assert "resolution_energy_cost = +1" in text
     assert "controlled-value middleware" in text
     assert "不得把 positive result" in text
+
+
+def test_sg29_frozen_formal_qualifies_component_not_evolved_value() -> None:
+    assessment = json.loads(
+        Path("studies/d1z_subject_vm_context_conditioned_value_interpretation_sg29_v1/formal/sg29_formal_assessment.json").read_text(encoding="utf-8")
+    )
+    assert assessment["qualified"] is True
+    assert assessment["qualified_source_count"] == assessment["source_count"] == 8
+    assert assessment["status"] == "QUALIFIED-CONTEXT-CONDITIONED-GRAPH-OWNED-VALUE-INTERPRETATION-COMPONENT"
+    assert assessment["evolved_context_value_qualified"] is False
+    assert assessment["designer_reward_used"] is False
+    assert assessment["correct_action_used_in_subject_path"] is False
+    assert all(source["qualified"] for source in assessment["sources"])

@@ -1,0 +1,110 @@
+{
+  "schema": "se-subject-vm-context-conditioned-value-interpretation-sg29-assessment-v1",
+  "status": "QUALIFIED-CONTEXT-CONDITIONED-GRAPH-OWNED-VALUE-INTERPRETATION-COMPONENT",
+  "formal": true,
+  "source_count": 8,
+  "qualified_source_count": 8,
+  "qualified": true,
+  "sources": [
+    {
+      "seed": 502112070,
+      "qualified": true,
+      "initial_identity_exact": true,
+      "balanced_contexts": true,
+      "subject_path_boundary_healthy": true,
+      "pair_action_exposure_qualified": true,
+      "intact_context_conditioned_modulation_qualified": true,
+      "context_and_fact_controls_silent": true,
+      "write_cut_exact_after_equal_update": true,
+      "context_localized_future_behavior_qualified": true
+    },
+    {
+      "seed": 1314686689,
+      "qualified": true,
+      "initial_identity_exact": true,
+      "balanced_contexts": true,
+      "subject_path_boundary_healthy": true,
+      "pair_action_exposure_qualified": true,
+      "intact_context_conditioned_modulation_qualified": true,
+      "context_and_fact_controls_silent": true,
+      "write_cut_exact_after_equal_update": true,
+      "context_localized_future_behavior_qualified": true
+    },
+    {
+      "seed": 1114912183,
+      "qualified": true,
+      "initial_identity_exact": true,
+      "balanced_contexts": true,
+      "subject_path_boundary_healthy": true,
+      "pair_action_exposure_qualified": true,
+      "intact_context_conditioned_modulation_qualified": true,
+      "context_and_fact_controls_silent": true,
+      "write_cut_exact_after_equal_update": true,
+      "context_localized_future_behavior_qualified": true
+    },
+    {
+      "seed": 2093827931,
+      "qualified": true,
+      "initial_identity_exact": true,
+      "balanced_contexts": true,
+      "subject_path_boundary_healthy": true,
+      "pair_action_exposure_qualified": true,
+      "intact_context_conditioned_modulation_qualified": true,
+      "context_and_fact_controls_silent": true,
+      "write_cut_exact_after_equal_update": true,
+      "context_localized_future_behavior_qualified": true
+    },
+    {
+      "seed": 1761177667,
+      "qualified": true,
+      "initial_identity_exact": true,
+      "balanced_contexts": true,
+      "subject_path_boundary_healthy": true,
+      "pair_action_exposure_qualified": true,
+      "intact_context_conditioned_modulation_qualified": true,
+      "context_and_fact_controls_silent": true,
+      "write_cut_exact_after_equal_update": true,
+      "context_localized_future_behavior_qualified": true
+    },
+    {
+      "seed": 1630197000,
+      "qualified": true,
+      "initial_identity_exact": true,
+      "balanced_contexts": true,
+      "subject_path_boundary_healthy": true,
+      "pair_action_exposure_qualified": true,
+      "intact_context_conditioned_modulation_qualified": true,
+      "context_and_fact_controls_silent": true,
+      "write_cut_exact_after_equal_update": true,
+      "context_localized_future_behavior_qualified": true
+    },
+    {
+      "seed": 1569570522,
+      "qualified": true,
+      "initial_identity_exact": true,
+      "balanced_contexts": true,
+      "subject_path_boundary_healthy": true,
+      "pair_action_exposure_qualified": true,
+      "intact_context_conditioned_modulation_qualified": true,
+      "context_and_fact_controls_silent": true,
+      "write_cut_exact_after_equal_update": true,
+      "context_localized_future_behavior_qualified": true
+    },
+    {
+      "seed": 1026044942,
+      "qualified": true,
+      "initial_identity_exact": true,
+      "balanced_contexts": true,
+      "subject_path_boundary_healthy": true,
+      "pair_action_exposure_qualified": true,
+      "intact_context_conditioned_modulation_qualified": true,
+      "context_and_fact_controls_silent": true,
+      "write_cut_exact_after_equal_update": true,
+      "context_localized_future_behavior_qualified": true
+    }
+  ],
+  "claim_scope": "Existing unified Subject Graph computation can make the same Objective-Fact produce context-dependent graph-owned modulation, route that modulation through existing sampled-policy eligibility/plasticity, and produce context-localized later Action-probability changes. The controlled graph mapping is not an evolved value system.",
+  "evolved_context_value_qualified": false,
+  "designer_reward_used": false,
+  "correct_action_used_in_subject_path": false
+}
