@@ -6,7 +6,9 @@ from se.experiments.subject_vm_context_value_candidate_space_sg31 import (
     FACT_EDGE,
     READOUT_NODE,
     Parameters,
+    _analytic_modulation_matrix,
     _configure_neutral_scaffold,
+    _probe_modulation,
     _phenotype_panel,
     _subject_vm,
 )
@@ -72,3 +74,19 @@ def test_sg31_mutation_config_reuses_existing_generic_owner_without_task_specifi
     assert evo.node_output_probability == 0.0
     assert evo.gate_mutation_std == 0.25
     assert evo.gate_min == -1.5 and evo.gate_max == 1.5
+
+
+def test_sg31_fast_observer_is_exact_with_runtime_graph_owned_readout() -> None:
+    runtime, p, rows = _runtime()
+    storage = runtime.storage
+    assert storage is not None
+    storage.edge_forward_gate[rows, CONTEXT_EDGE] = np.asarray([1.0, -0.75, 0.3, -0.2], dtype=np.float32)
+    storage.edge_forward_gate[rows, FACT_EDGE] = np.asarray([-0.5, 0.6, -0.4, 0.25], dtype=np.float32)
+    storage.node_modulation_gate[rows, READOUT_NODE] = np.asarray([1.0, -0.8, 0.5, -0.4], dtype=np.float32)
+    storage.node_modulation_gate[rows, 9] = np.asarray([0.2, -0.1, 0.3, -0.2], dtype=np.float32)
+    fast = _analytic_modulation_matrix(runtime, rows, p)
+    reference = np.stack([
+        _probe_modulation(runtime, rows, np.full(rows.size, value, dtype=np.float32), fact_value=p.objective_fact_value)
+        for value in p.context_grid
+    ], axis=1)
+    np.testing.assert_array_equal(np.asarray(fast, dtype=np.float32), np.asarray(reference, dtype=np.float32))

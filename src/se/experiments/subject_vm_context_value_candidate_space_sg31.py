@@ -35,7 +35,7 @@ from ..subject_vm import OP_LINEAR, SubjectVMObjectiveEventBatch, SubjectVMRunti
 from ..subject_vm.config import (
     SUBJECT_VM_FEEDBACK_PLASTICITY_MODULATION_GRAPH_OWNED_SCHEMA,
     SUBJECT_VM_TOPOLOGY_EVOLUTION_SCHEMA,
-    SubjectVMThoughtEventRecallConfig,
+    SubjectVMThoughtEventConfig,
     SubjectVMTopologyEvolutionConfig,
     validate_subject_vm_config,
 )
@@ -118,7 +118,7 @@ def _subject_vm(base: Any, p: Parameters, *, mutate: bool) -> Any:
     )
     svm = replace(
         svm,
-        thought_event=replace(svm.thought_event, recall=SubjectVMThoughtEventRecallConfig()),
+        thought_event=SubjectVMThoughtEventConfig(),
         feedback_plasticity=replace(
             svm.feedback_plasticity,
             modulation_readout_schema=SUBJECT_VM_FEEDBACK_PLASTICITY_MODULATION_GRAPH_OWNED_SCHEMA,
@@ -238,19 +238,82 @@ def _probe_modulation(
     return np.asarray(result.feedback_plasticity.modulation, dtype=np.float64)
 
 
+def _analytic_modulation_matrix(
+    runtime: SubjectVMRuntime,
+    rows: np.ndarray,
+    p: Parameters,
+    *,
+    context_edge_cut: bool = False,
+    fact_edge_cut: bool = False,
+) -> np.ndarray:
+    """Evaluate the fixed SG-31 scaffold exactly as production activation does."""
+    storage = runtime.storage
+    assert storage is not None
+    rows = np.asarray(rows, dtype=np.int32)
+    context_inputs = _objective_inputs(np.asarray(p.context_grid, dtype=np.float32))[:, BODY_ENERGY_RATIO_PORT]
+    matrix = np.zeros((rows.size, context_inputs.size), dtype=np.float32)
+    activation_clip = float(storage.cfg.activation.activation_clip)
+    modulation_clip = float(storage.cfg.feedback_plasticity.modulation_clip)
+
+    for out_index, row in enumerate(rows.tolist()):
+        raw_context_gate = float(
+            storage.edge_forward_gate[row, CONTEXT_EDGE]
+            + storage.edge_learned_forward_gate_delta[row, CONTEXT_EDGE]
+        )
+        raw_fact_gate = float(
+            storage.edge_forward_gate[row, FACT_EDGE]
+            + storage.edge_learned_forward_gate_delta[row, FACT_EDGE]
+        )
+        context_gate = 0.0 if context_edge_cut else raw_context_gate
+        fact_gate = 0.0 if fact_edge_cut else raw_fact_gate
+        context_bandwidth = float(storage.edge_bandwidth[row, CONTEXT_EDGE])
+        fact_bandwidth = float(storage.edge_bandwidth[row, FACT_EDGE])
+
+        fact_accumulator = float(
+            storage.node_bias[row, FACT_NODE] + storage.node_learned_bias_delta[row, FACT_NODE]
+        )
+        fact_accumulator += float(storage.node_feedback_gate[row, FACT_NODE]) * float(np.float32(p.objective_fact_value))
+        fact_state = np.float32(np.clip(fact_accumulator, -activation_clip, activation_clip))
+        fact_modulation = float(storage.node_modulation_gate[row, FACT_NODE])
+        readout_modulation = float(storage.node_modulation_gate[row, READOUT_NODE])
+        include_readout = fact_gate != 0.0
+
+        for context_index, input_value in enumerate(context_inputs.tolist()):
+            context_accumulator = float(
+                storage.node_bias[row, CONTEXT_NODE]
+                + storage.node_learned_bias_delta[row, CONTEXT_NODE]
+            )
+            context_accumulator += float(storage.node_input_gate[row, CONTEXT_NODE]) * float(input_value)
+            context_state = np.float32(np.clip(context_accumulator, -activation_clip, activation_clip))
+
+            readout_accumulator = float(
+                storage.node_bias[row, READOUT_NODE]
+                + storage.node_learned_bias_delta[row, READOUT_NODE]
+            )
+            context_contribution = float(context_state) * context_gate
+            readout_accumulator += float(np.clip(context_contribution, -context_bandwidth, context_bandwidth))
+            fact_contribution = float(fact_state) * fact_gate
+            readout_accumulator += float(np.clip(fact_contribution, -fact_bandwidth, fact_bandwidth))
+            readout_state = np.float32(np.clip(readout_accumulator, -activation_clip, activation_clip))
+
+            denominator = abs(fact_modulation) if fact_modulation != 0.0 else 0.0
+            numerator = fact_modulation * float(fact_state) if fact_modulation != 0.0 else 0.0
+            if include_readout and readout_modulation != 0.0:
+                denominator += abs(readout_modulation)
+                numerator += readout_modulation * float(readout_state)
+            if denominator <= 0.0:
+                modulation = 0.0
+            else:
+                modulation = float(np.clip(numerator / denominator, -modulation_clip, modulation_clip))
+            matrix[out_index, context_index] = np.float32(modulation)
+    return matrix
+
+
 def _phenotype_panel(runtime: SubjectVMRuntime, rows: np.ndarray, p: Parameters) -> dict[str, Any]:
     rows = np.asarray(rows, dtype=np.int32)
-    by_context: list[np.ndarray] = []
-    context_cut: list[np.ndarray] = []
-    fact_cut: list[np.ndarray] = []
-    for value in p.context_grid:
-        ratios = np.full(rows.size, np.float32(value), dtype=np.float32)
-        by_context.append(_probe_modulation(runtime, rows, ratios, fact_value=p.objective_fact_value))
-        context_cut.append(_probe_modulation(runtime, rows, ratios, fact_value=p.objective_fact_value, context_edge_cut=True))
-        fact_cut.append(_probe_modulation(runtime, rows, ratios, fact_value=p.objective_fact_value, fact_edge_cut=True))
-    matrix = np.stack(by_context, axis=1)
-    context_cut_matrix = np.stack(context_cut, axis=1)
-    fact_cut_matrix = np.stack(fact_cut, axis=1)
+    matrix = _analytic_modulation_matrix(runtime, rows, p)
+    context_cut_matrix = _analytic_modulation_matrix(runtime, rows, p, context_edge_cut=True)
+    fact_cut_matrix = _analytic_modulation_matrix(runtime, rows, p, fact_edge_cut=True)
     minimum = np.min(matrix, axis=1)
     maximum = np.max(matrix, axis=1)
     crossing = (minimum < -EPS) & (maximum > EPS)
