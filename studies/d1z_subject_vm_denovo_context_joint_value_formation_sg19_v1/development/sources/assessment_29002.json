@@ -1,0 +1,104 @@
+{
+  "schema": "se-subject-vm-denovo-context-joint-value-formation-sg19-assessment-v1",
+  "seed": 29002,
+  "controlled_value_health": {
+    "qualified": true,
+    "acquisition_success_ratio_intact_over_cut": 7.647743813682679,
+    "birth_ratio_intact_over_cut": 2.4954128440366974
+  },
+  "acquisition": {
+    "supply": {
+      "count": 13,
+      "positive": 4,
+      "negative": 9,
+      "zero": 0,
+      "positive_fraction_nonzero": 0.3076923076923077,
+      "mean": -3.908622374901405
+    },
+    "cut_supply": {
+      "count": 17,
+      "positive": 7,
+      "negative": 10,
+      "zero": 0,
+      "positive_fraction_nonzero": 0.4117647058823529,
+      "mean": -2.083905009662404
+    },
+    "final": {
+      "count": 67,
+      "positive": 28,
+      "negative": 1,
+      "zero": 38,
+      "positive_fraction_nonzero": 0.9655172413793104,
+      "mean": 3.97791533683663
+    },
+    "cut_final": {
+      "count": 55,
+      "positive": 4,
+      "negative": 3,
+      "zero": 48,
+      "positive_fraction_nonzero": 0.5714285714285714,
+      "mean": 0.035481288216330786
+    },
+    "positive_enrichment": 0.6578249336870027,
+    "write_cut_positive_enrichment": 0.15966386554621848,
+    "learning_specific_enrichment_gap": 0.4981610681407842
+  },
+  "reproduction": {
+    "supply": {
+      "count": 12,
+      "positive": 7,
+      "negative": 5,
+      "zero": 0,
+      "positive_fraction_nonzero": 0.5833333333333334,
+      "mean": 3.686856225132942
+    },
+    "cut_supply": {
+      "count": 14,
+      "positive": 9,
+      "negative": 5,
+      "zero": 0,
+      "positive_fraction_nonzero": 0.6428571428571429,
+      "mean": 3.804306732756751
+    },
+    "final": {
+      "count": 67,
+      "positive": 3,
+      "negative": 5,
+      "zero": 59,
+      "positive_fraction_nonzero": 0.375,
+      "mean": 0.08949985788829291
+    },
+    "cut_final": {
+      "count": 55,
+      "positive": 5,
+      "negative": 4,
+      "zero": 46,
+      "positive_fraction_nonzero": 0.5555555555555556,
+      "mean": -0.07865965366363525
+    },
+    "positive_enrichment": -0.20833333333333337,
+    "write_cut_positive_enrichment": -0.08730158730158732,
+    "learning_specific_enrichment_gap": -0.12103174603174605
+  },
+  "joint_intact": {
+    "alive": 67,
+    "both_nonzero": 4,
+    "joint_positive": 1,
+    "joint_positive_fraction_of_both_nonzero": 0.25,
+    "joint_positive_fraction_all_alive": 0.014925373134328358,
+    "joint_nonzero_lineage_count": 3,
+    "joint_positive_lineage_count": 1
+  },
+  "joint_write_cut": {
+    "alive": 55,
+    "both_nonzero": 1,
+    "joint_positive": 0,
+    "joint_positive_fraction_of_both_nonzero": 0.0,
+    "joint_positive_fraction_all_alive": 0.0,
+    "joint_nonzero_lineage_count": 1,
+    "joint_positive_lineage_count": 0
+  },
+  "joint_positive_fraction_all_alive_gap_over_cut": 0.014925373134328358,
+  "selection_qualified": null,
+  "status": "DEVELOPMENT"
+}

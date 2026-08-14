@@ -1,0 +1,82 @@
+{
+  "seed_29001__controlled-value-intact.json": {
+    "final_alive": 128,
+    "total_births": 277,
+    "acquisition_harvest_attempts": 5307,
+    "acquisition_harvest_successes": 5307,
+    "season_reproduce_attempts": 277,
+    "season_reproduce_successes": 277,
+    "final_mean_acquisition_edge_delta": 1.968653309821093,
+    "final_mean_reproduction_edge_delta": 0.4705349709101938
+  },
+  "seed_29001__controlled-value-write-cut.json": {
+    "final_alive": 45,
+    "total_births": 118,
+    "acquisition_harvest_attempts": 690,
+    "acquisition_harvest_successes": 690,
+    "season_reproduce_attempts": 118,
+    "season_reproduce_successes": 118,
+    "final_mean_acquisition_edge_delta": 0.0,
+    "final_mean_reproduction_edge_delta": 0.0
+  },
+  "seed_29001__de-novo-intact.json": {
+    "final_alive": 67,
+    "total_births": 159,
+    "acquisition_harvest_attempts": 1107,
+    "acquisition_harvest_successes": 1107,
+    "season_reproduce_attempts": 159,
+    "season_reproduce_successes": 159,
+    "final_mean_acquisition_edge_delta": 0.7344112829513737,
+    "final_mean_reproduction_edge_delta": -0.018812780195513544
+  },
+  "seed_29001__de-novo-write-cut.json": {
+    "final_alive": 40,
+    "total_births": 126,
+    "acquisition_harvest_attempts": 691,
+    "acquisition_harvest_successes": 691,
+    "season_reproduce_attempts": 126,
+    "season_reproduce_successes": 126,
+    "final_mean_acquisition_edge_delta": 0.0,
+    "final_mean_reproduction_edge_delta": 0.0
+  },
+  "seed_29002__controlled-value-intact.json": {
+    "final_alive": 126,
+    "total_births": 272,
+    "acquisition_harvest_attempts": 5254,
+    "acquisition_harvest_successes": 5254,
+    "season_reproduce_attempts": 272,
+    "season_reproduce_successes": 272,
+    "final_mean_acquisition_edge_delta": 2.0191899642259594,
+    "final_mean_reproduction_edge_delta": 0.40305077184789945
+  },
+  "seed_29002__controlled-value-write-cut.json": {
+    "final_alive": 52,
+    "total_births": 109,
+    "acquisition_harvest_attempts": 687,
+    "acquisition_harvest_successes": 687,
+    "season_reproduce_attempts": 109,
+    "season_reproduce_successes": 109,
+    "final_mean_acquisition_edge_delta": 0.0,
+    "final_mean_reproduction_edge_delta": 0.0
+  },
+  "seed_29002__de-novo-intact.json": {
+    "final_alive": 67,
+    "total_births": 139,
+    "acquisition_harvest_attempts": 1007,
+    "acquisition_harvest_successes": 1007,
+    "season_reproduce_attempts": 139,
+    "season_reproduce_successes": 139,
+    "final_mean_acquisition_edge_delta": 0.5716413181664338,
+    "final_mean_reproduction_edge_delta": -0.0487750367080765
+  },
+  "seed_29002__de-novo-write-cut.json": {
+    "final_alive": 55,
+    "total_births": 110,
+    "acquisition_harvest_attempts": 698,
+    "acquisition_harvest_successes": 698,
+    "season_reproduce_attempts": 110,
+    "season_reproduce_successes": 110,
+    "final_mean_acquisition_edge_delta": 0.0,
+    "final_mean_reproduction_edge_delta": 0.0
+  }
+}

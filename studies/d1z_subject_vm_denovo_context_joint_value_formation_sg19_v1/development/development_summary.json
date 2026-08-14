@@ -1,0 +1,344 @@
+{
+  "schema": "se-subject-vm-denovo-context-joint-value-formation-sg19-development-summary-v1",
+  "development_seeds": [
+    29001,
+    29002
+  ],
+  "observer_upgrades_behavior_bit_equivalent": true,
+  "records": [
+    {
+      "seed": 29001,
+      "controlled_health": {
+        "qualified": true,
+        "acquisition_success_ratio_intact_over_cut": 7.691304347826087,
+        "birth_ratio_intact_over_cut": 2.347457627118644
+      },
+      "acquisition": {
+        "supply": {
+          "count": 21,
+          "positive": 9,
+          "negative": 12,
+          "zero": 0,
+          "positive_fraction_nonzero": 0.42857142857142855,
+          "mean": -1.0238276038851057
+        },
+        "final": {
+          "count": 67,
+          "positive": 45,
+          "negative": 0,
+          "zero": 22,
+          "positive_fraction_nonzero": 1.0,
+          "mean": 4.174267131890824
+        },
+        "learning_specific_gap": 0.12925696594427255
+      },
+      "reproduction": {
+        "supply": {
+          "count": 11,
+          "positive": 6,
+          "negative": 5,
+          "zero": 0,
+          "positive_fraction_nonzero": 0.5454545454545454,
+          "mean": 0.267216140573675
+        },
+        "final": {
+          "count": 67,
+          "positive": 5,
+          "negative": 4,
+          "zero": 58,
+          "positive_fraction_nonzero": 0.5555555555555556,
+          "mean": -0.012305558617435285
+        },
+        "learning_specific_gap": 0.27222222222222225
+      },
+      "joint_forming_supply": {
+        "count": 7,
+        "positive": 4,
+        "negative": 3,
+        "zero": 0,
+        "positive_fraction_nonzero": 0.5714285714285714,
+        "mean": 1.6527581214904785
+      },
+      "joint_routes": {
+        "acquisition-positive-first": 6,
+        "reproduction-positive-first": 1
+      },
+      "joint_final": {
+        "alive": 67,
+        "both_nonzero": 4,
+        "joint_positive": 3,
+        "joint_positive_fraction_of_both_nonzero": 0.75,
+        "joint_positive_fraction_all_alive": 0.04477611940298507,
+        "joint_nonzero_lineage_count": 3,
+        "joint_positive_lineage_count": 2
+      },
+      "joint_write_cut_final": {
+        "alive": 40,
+        "both_nonzero": 0,
+        "joint_positive": 0,
+        "joint_positive_fraction_of_both_nonzero": 0.0,
+        "joint_positive_fraction_all_alive": 0.0,
+        "joint_nonzero_lineage_count": 0,
+        "joint_positive_lineage_count": 0
+      },
+      "joint_origin_branch_selection": {
+        "positive_origins": {
+          "origin_count": 4,
+          "origins_with_alive_descendants": 3,
+          "persistence_fraction": 0.75,
+          "total_final_alive_descendants": 3,
+          "mean_final_alive_descendants_per_origin": 0.75
+        },
+        "nonpositive_origins": {
+          "origin_count": 3,
+          "origins_with_alive_descendants": 1,
+          "persistence_fraction": 0.3333333333333333,
+          "total_final_alive_descendants": 1,
+          "mean_final_alive_descendants_per_origin": 0.3333333333333333
+        },
+        "origins": [
+          {
+            "origin_entity_id": 92,
+            "tick": 56,
+            "route": "acquisition-positive-first",
+            "joint_positive_at_origin": true,
+            "origin_gate_vector": [
+              3.1876473426818848,
+              12.0,
+              0.0
+            ],
+            "final_alive_descendants": 1
+          },
+          {
+            "origin_entity_id": 125,
+            "tick": 128,
+            "route": "acquisition-positive-first",
+            "joint_positive_at_origin": false,
+            "origin_gate_vector": [
+              12.0,
+              -11.484596252441406,
+              0.0
+            ],
+            "final_alive_descendants": 0
+          },
+          {
+            "origin_entity_id": 143,
+            "tick": 168,
+            "route": "reproduction-positive-first",
+            "joint_positive_at_origin": false,
+            "origin_gate_vector": [
+              -3.7348756790161133,
+              6.7260661125183105,
+              0.0
+            ],
+            "final_alive_descendants": 0
+          },
+          {
+            "origin_entity_id": 149,
+            "tick": 200,
+            "route": "acquisition-positive-first",
+            "joint_positive_at_origin": true,
+            "origin_gate_vector": [
+              3.1876473426818848,
+              2.44102144241333,
+              -12.0
+            ],
+            "final_alive_descendants": 1
+          },
+          {
+            "origin_entity_id": 168,
+            "tick": 240,
+            "route": "acquisition-positive-first",
+            "joint_positive_at_origin": false,
+            "origin_gate_vector": [
+              8.926970481872559,
+              -11.652242660522461,
+              0.0
+            ],
+            "final_alive_descendants": 1
+          },
+          {
+            "origin_entity_id": 179,
+            "tick": 252,
+            "route": "acquisition-positive-first",
+            "joint_positive_at_origin": true,
+            "origin_gate_vector": [
+              3.1876473426818848,
+              12.0,
+              -12.0
+            ],
+            "final_alive_descendants": 0
+          },
+          {
+            "origin_entity_id": 203,
+            "tick": 288,
+            "route": "acquisition-positive-first",
+            "joint_positive_at_origin": true,
+            "origin_gate_vector": [
+              12.0,
+              12.0,
+              0.0
+            ],
+            "final_alive_descendants": 1
+          }
+        ]
+      }
+    },
+    {
+      "seed": 29002,
+      "controlled_health": {
+        "qualified": true,
+        "acquisition_success_ratio_intact_over_cut": 7.647743813682679,
+        "birth_ratio_intact_over_cut": 2.4954128440366974
+      },
+      "acquisition": {
+        "supply": {
+          "count": 13,
+          "positive": 4,
+          "negative": 9,
+          "zero": 0,
+          "positive_fraction_nonzero": 0.3076923076923077,
+          "mean": -3.908622374901405
+        },
+        "final": {
+          "count": 67,
+          "positive": 28,
+          "negative": 1,
+          "zero": 38,
+          "positive_fraction_nonzero": 0.9655172413793104,
+          "mean": 3.97791533683663
+        },
+        "learning_specific_gap": 0.4981610681407842
+      },
+      "reproduction": {
+        "supply": {
+          "count": 12,
+          "positive": 7,
+          "negative": 5,
+          "zero": 0,
+          "positive_fraction_nonzero": 0.5833333333333334,
+          "mean": 3.686856225132942
+        },
+        "final": {
+          "count": 67,
+          "positive": 3,
+          "negative": 5,
+          "zero": 59,
+          "positive_fraction_nonzero": 0.375,
+          "mean": 0.08949985788829291
+        },
+        "learning_specific_gap": -0.12103174603174605
+      },
+      "joint_forming_supply": {
+        "count": 5,
+        "positive": 3,
+        "negative": 2,
+        "zero": 0,
+        "positive_fraction_nonzero": 0.6,
+        "mean": 0.9999756336212158
+      },
+      "joint_routes": {
+        "acquisition-positive-first": 4,
+        "reproduction-positive-first": 1
+      },
+      "joint_final": {
+        "alive": 67,
+        "both_nonzero": 4,
+        "joint_positive": 1,
+        "joint_positive_fraction_of_both_nonzero": 0.25,
+        "joint_positive_fraction_all_alive": 0.014925373134328358,
+        "joint_nonzero_lineage_count": 3,
+        "joint_positive_lineage_count": 1
+      },
+      "joint_write_cut_final": {
+        "alive": 55,
+        "both_nonzero": 1,
+        "joint_positive": 0,
+        "joint_positive_fraction_of_both_nonzero": 0.0,
+        "joint_positive_fraction_all_alive": 0.0,
+        "joint_nonzero_lineage_count": 1,
+        "joint_positive_lineage_count": 0
+      },
+      "joint_origin_branch_selection": {
+        "positive_origins": {
+          "origin_count": 3,
+          "origins_with_alive_descendants": 1,
+          "persistence_fraction": 0.3333333333333333,
+          "total_final_alive_descendants": 1,
+          "mean_final_alive_descendants_per_origin": 0.3333333333333333
+        },
+        "nonpositive_origins": {
+          "origin_count": 2,
+          "origins_with_alive_descendants": 1,
+          "persistence_fraction": 0.5,
+          "total_final_alive_descendants": 2,
+          "mean_final_alive_descendants_per_origin": 1.0
+        },
+        "origins": [
+          {
+            "origin_entity_id": 107,
+            "tick": 112,
+            "route": "acquisition-positive-first",
+            "joint_positive_at_origin": false,
+            "origin_gate_vector": [
+              8.726202964782715,
+              -11.908846855163574,
+              0.0
+            ],
+            "final_alive_descendants": 0
+          },
+          {
+            "origin_entity_id": 131,
+            "tick": 180,
+            "route": "acquisition-positive-first",
+            "joint_positive_at_origin": true,
+            "origin_gate_vector": [
+              12.0,
+              2.8227016925811768,
+              0.0
+            ],
+            "final_alive_descendants": 0
+          },
+          {
+            "origin_entity_id": 145,
+            "tick": 200,
+            "route": "acquisition-positive-first",
+            "joint_positive_at_origin": false,
+            "origin_gate_vector": [
+              12.0,
+              -7.2439680099487305,
+              0.0
+            ],
+            "final_alive_descendants": 2
+          },
+          {
+            "origin_entity_id": 152,
+            "tick": 216,
+            "route": "acquisition-positive-first",
+            "joint_positive_at_origin": true,
+            "origin_gate_vector": [
+              8.726202964782715,
+              12.0,
+              0.0
+            ],
+            "final_alive_descendants": 0
+          },
+          {
+            "origin_entity_id": 179,
+            "tick": 284,
+            "route": "reproduction-positive-first",
+            "joint_positive_at_origin": true,
+            "origin_gate_vector": [
+              9.329991340637207,
+              12.0,
+              0.0
+            ],
+            "final_alive_descendants": 1
+          }
+        ]
+      }
+    }
+  ],
+  "interpretation": "controlled prerequisite healthy; acquisition-positive first-locus selection strong; joint second-locus exposure is sparse and development direction is mixed, so formal uses preregistered pooled exposure-first assessment rather than source-wise joint pass/fail.",
+  "parameters_tuned_after_de_novo_results": false
+}
