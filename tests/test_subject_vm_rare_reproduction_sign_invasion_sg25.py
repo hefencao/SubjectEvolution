@@ -48,3 +48,15 @@ def test_frozen_target_is_sign_symmetric_and_not_development_fitted():
     assert t['qualification']['minimum_directional_sources']==6
     assert np.isclose(t['qualification']['minimum_mean_log_effect'],0.10)
     assert t['development_is_formal_evidence'] is False
+
+def test_frozen_formal_negative_cannot_be_rewritten_as_near_miss():
+    import json
+    from pathlib import Path
+    a=json.loads(Path('studies/d1z_subject_vm_rare_reproduction_sign_invasion_sg25_v1/formal/sg25_formal_assessment.json').read_text())
+    assert a['qualified'] is False and a['stable_winner_sign'] is None
+    assert a['winner_candidates']=={'positive':False,'negative':False,'neutral':False}
+    assert a['structural_health_count']==8 and a['pathway_health_count']==8
+    assert a['positive_directional_count']==3
+    assert a['negative_negative_count']==7
+    assert a['positive_minus_negative_directional_count']==6
+    assert a['mean_positive_invasion_effect'] < 0.10

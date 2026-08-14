@@ -1,0 +1,138 @@
+{
+  "schema": "se-subject-vm-rare-reproduction-sign-invasion-sg25-formal-report-v1",
+  "target": {
+    "schema": "se-subject-vm-rare-reproduction-sign-invasion-sg25-target-v1",
+    "study_schema": "se-subject-vm-rare-reproduction-sign-invasion-sg25-study-v1",
+    "formal": true,
+    "formal_seeds": [
+      466568027,
+      1391146362,
+      546152122,
+      1902577949,
+      551581054,
+      386243388,
+      1004448851,
+      1565664966
+    ],
+    "arms": [
+      "positive-focal",
+      "negative-focal",
+      "neutral-sham"
+    ],
+    "focal_founders": 8,
+    "resident_founders": 40,
+    "focal_fraction": "8/48",
+    "reproduction_gate_magnitude": 1.0,
+    "qualification": {
+      "required_structural_sources": 8,
+      "required_pathway_health_sources": 7,
+      "minimum_directional_sources": 6,
+      "minimum_mean_log_effect": 0.1,
+      "winner_rule": "exactly one of positive, negative, neutral sign candidates may qualify; positive/negative require both sham and opposite-sign contrasts, neutral requires both non-neutral invasions to be harmful"
+    },
+    "source_sha256": "e186d1c2f63634ba33a7d73c42da140b3c924b8328f5f092b65711d5965b279c",
+    "development_report_sha256": "26d149da079ef015c72459523980d1d7930a8922dfdee42fcc2873ecaf9990e6",
+    "development_is_formal_evidence": false,
+    "post_target_retuning_forbidden": [
+      "formal_seeds",
+      "arms",
+      "focal_founders",
+      "reproduction_gate_magnitude",
+      "qualification",
+      "newborn_endowment",
+      "feedback_learning",
+      "opportunity_schedule"
+    ],
+    "interpretation_boundary": "A formal winner would qualify only this controlled rare-focal sign-fitness component, not de-novo value-system formation."
+  },
+  "records": [
+    {
+      "seed": 466568027,
+      "structural_health": true,
+      "pathway_health": true,
+      "positive_reproduction_edge_role_gap": 0.4502030241073281,
+      "negative_reproduction_edge_role_gap": -0.37753129907175825,
+      "positive_invasion_effect": -0.16196932794505625,
+      "negative_invasion_effect": -0.3706789920227489,
+      "positive_minus_negative_effect": 0.20870966407769265,
+      "neutral_sham_final_log_ratio": -1.466337068793427
+    },
+    {
+      "seed": 1391146362,
+      "structural_health": true,
+      "pathway_health": true,
+      "positive_reproduction_edge_role_gap": 0.45095852186811614,
+      "negative_reproduction_edge_role_gap": -0.46971926089557786,
+      "positive_invasion_effect": 0.4114158965641417,
+      "negative_invasion_effect": -0.2650988839466617,
+      "positive_minus_negative_effect": 0.6765147805108034,
+      "neutral_sham_final_log_ratio": -1.6902900090631954
+    },
+    {
+      "seed": 546152122,
+      "structural_health": true,
+      "pathway_health": true,
+      "positive_reproduction_edge_role_gap": 0.41648372120212107,
+      "negative_reproduction_edge_role_gap": -0.3353928208617228,
+      "positive_invasion_effect": -0.030149202057131008,
+      "negative_invasion_effect": -0.6071567327044229,
+      "positive_minus_negative_effect": 0.5770075306472919,
+      "neutral_sham_final_log_ratio": -1.1564318595569358
+    },
+    {
+      "seed": 1902577949,
+      "structural_health": true,
+      "pathway_health": true,
+      "positive_reproduction_edge_role_gap": 0.3091311482288542,
+      "negative_reproduction_edge_role_gap": -0.30496299789805525,
+      "positive_invasion_effect": -0.25440728356690867,
+      "negative_invasion_effect": -0.13480898524631013,
+      "positive_minus_negative_effect": -0.11959829832059854,
+      "neutral_sham_final_log_ratio": -1.7560413866259759
+    },
+    {
+      "seed": 551581054,
+      "structural_health": true,
+      "pathway_health": true,
+      "positive_reproduction_edge_role_gap": 0.5393052680220343,
+      "negative_reproduction_edge_role_gap": -0.2947462014539818,
+      "positive_invasion_effect": 0.5978370007556204,
+      "negative_invasion_effect": -0.0363676441708749,
+      "positive_minus_negative_effect": 0.6342046449264953,
+      "neutral_sham_final_log_ratio": -1.791759469228055
+    },
+    {
+      "seed": 386243388,
+      "structural_health": true,
+      "pathway_health": true,
+      "positive_reproduction_edge_role_gap": 0.4735365557559308,
+      "negative_reproduction_edge_role_gap": -0.34931502433775696,
+      "positive_invasion_effect": -0.005665737535677229,
+      "negative_invasion_effect": 0.07367100470084398,
+      "positive_minus_negative_effect": -0.07933674223652121,
+      "neutral_sham_final_log_ratio": -1.9924301646902063
+    },
+    {
+      "seed": 1004448851,
+      "structural_health": true,
+      "pathway_health": true,
+      "positive_reproduction_edge_role_gap": 0.4123384917644088,
+      "negative_reproduction_edge_role_gap": -0.4076541018781316,
+      "positive_invasion_effect": 0.2034217288340412,
+      "negative_invasion_effect": -0.18794481434831667,
+      "positive_minus_negative_effect": 0.39136654318235786,
+      "neutral_sham_final_log_ratio": -1.540445040947149
+    },
+    {
+      "seed": 1565664966,
+      "structural_health": true,
+      "pathway_health": true,
+      "positive_reproduction_edge_role_gap": 0.3154618685623025,
+      "negative_reproduction_edge_role_gap": -0.4371180589773654,
+      "positive_invasion_effect": 0.0,
+      "negative_invasion_effect": -0.1656516691625698,
+      "positive_minus_negative_effect": 0.1656516691625698,
+      "neutral_sham_final_log_ratio": -1.5533484457830569
+    }
+  ]
+}

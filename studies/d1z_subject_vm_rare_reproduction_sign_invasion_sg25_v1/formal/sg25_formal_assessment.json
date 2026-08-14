@@ -1,0 +1,54 @@
+{
+  "schema": "se-subject-vm-rare-reproduction-sign-invasion-sg25-formal-assessment-v1",
+  "formal": true,
+  "source_count": 8,
+  "structural_health_count": 8,
+  "pathway_health_count": 8,
+  "positive_invasion_effects": [
+    -0.16196932794505625,
+    0.4114158965641417,
+    -0.030149202057131008,
+    -0.25440728356690867,
+    0.5978370007556204,
+    -0.005665737535677229,
+    0.2034217288340412,
+    0.0
+  ],
+  "negative_invasion_effects": [
+    -0.3706789920227489,
+    -0.2650988839466617,
+    -0.6071567327044229,
+    -0.13480898524631013,
+    -0.0363676441708749,
+    0.07367100470084398,
+    -0.18794481434831667,
+    -0.1656516691625698
+  ],
+  "positive_minus_negative_effects": [
+    0.20870966407769265,
+    0.6765147805108034,
+    0.5770075306472919,
+    -0.11959829832059854,
+    0.6342046449264953,
+    -0.07933674223652121,
+    0.39136654318235786,
+    0.1656516691625698
+  ],
+  "positive_directional_count": 3,
+  "positive_negative_count": 4,
+  "negative_directional_count": 1,
+  "negative_negative_count": 7,
+  "positive_minus_negative_directional_count": 6,
+  "mean_positive_invasion_effect": 0.09506038438112877,
+  "mean_negative_invasion_effect": -0.21175458961263263,
+  "mean_positive_minus_negative_effect": 0.3068149739937614,
+  "winner_candidates": {
+    "positive": false,
+    "negative": false,
+    "neutral": false
+  },
+  "stable_winner_sign": null,
+  "qualified": false,
+  "status": "NOT-QUALIFIED-STABLE-CONTROLLED-RARE-REPRODUCTION-SIGN-FITNESS-LANDSCAPE",
+  "interpretation_boundary": "A controlled sign winner, if qualified, is only a bounded component result; it is not de-novo value-system formation. Failure must not be rescued by retuning focal fraction, gates, seeds, newborn endowment, or qualification thresholds."
+}

@@ -1,0 +1,46 @@
+{
+  "schema": "se-subject-vm-rare-reproduction-sign-invasion-sg25-study-v1",
+  "seeds": [
+    466568027,
+    1391146362,
+    546152122,
+    1902577949,
+    551581054,
+    386243388,
+    1004448851,
+    1565664966
+  ],
+  "arms": [
+    "positive-focal",
+    "negative-focal",
+    "neutral-sham"
+  ],
+  "completed": [
+    "1004448851:negative-focal",
+    "1004448851:neutral-sham",
+    "1004448851:positive-focal",
+    "1391146362:negative-focal",
+    "1391146362:neutral-sham",
+    "1391146362:positive-focal",
+    "1565664966:negative-focal",
+    "1565664966:neutral-sham",
+    "1565664966:positive-focal",
+    "1902577949:negative-focal",
+    "1902577949:neutral-sham",
+    "1902577949:positive-focal",
+    "386243388:negative-focal",
+    "386243388:neutral-sham",
+    "386243388:positive-focal",
+    "466568027:negative-focal",
+    "466568027:neutral-sham",
+    "466568027:positive-focal",
+    "546152122:negative-focal",
+    "546152122:neutral-sham",
+    "546152122:positive-focal",
+    "551581054:negative-focal",
+    "551581054:neutral-sham",
+    "551581054:positive-focal"
+  ],
+  "pending": [],
+  "max_workers": 8
+}

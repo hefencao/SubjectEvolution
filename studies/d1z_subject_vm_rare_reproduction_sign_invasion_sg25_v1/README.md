@@ -24,3 +24,15 @@ SG-24 证明 frozen SG-19 的 actual second-locus origin 在 source 内 sign res
 ## Formal target（development 后冻结）
 
 formal seeds 固定为 8-source panel；结构健康要求 `8/8`，pathway health `>=7/8`，方向性要求 `>=6/8` 且 mean log effect `>=0.10`。positive/negative 都必须同时胜过 neutral sham 与 opposite sign；neutral 只有在 positive、negative 两个非零 sign 相对 sham 都稳定有害时才可成为唯一 winner。formal 后禁止改 seed、focal fraction、gate、threshold 或 lifecycle 参数救门。
+
+## Formal frozen result
+
+状态：`NOT-QUALIFIED-STABLE-CONTROLLED-RARE-REPRODUCTION-SIGN-FITNESS-LANDSCAPE`。
+
+- structural/pathway health=`8/8`；
+- positive vs neutral：`3/8` 为正，mean=`+0.0950603844`；
+- negative vs neutral：`7/8` 为负，mean=`-0.2117545896`；
+- positive vs negative：`6/8` 为正，mean=`+0.3068149740`；
+- positive/negative/neutral winner candidates 全为 false。
+
+合法解释只有：negative sign 在此 controlled component 中稳定较差，positive 通常优于 negative，但 positive 并没有稳定优于 neutral。不得把 `0.095 < 0.10` 写成 near-miss，也不得修改 formal gate、seed、focal fraction、newborn/lifecycle 或 feedback 参数追门。下一步先分解 positive-vs-neutral source 异质性发生在 reproduction leverage 之前还是 birth→lineage conversion 之后。
