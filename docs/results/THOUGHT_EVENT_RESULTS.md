@@ -891,3 +891,10 @@ development seeds `29001/29002` 的两次 observer 增强均与原行为指标 b
 formal 结果：controlled health=`8/8`；pooled acquisition useful-neutral mutation supply=`106`（正/负=`46/60`，positive fraction=`0.43396`），final nonzero acquisition readout=`159/167` 正，positive fraction=`0.95210`，positive enrichment=`+0.51813`；matched write-cut enrichment=`-0.15147`，learning-specific gap=`+0.66960`，因此 acquisition selection 通过。joint clean second-locus mutation supply=`34`（正/负=`16/18`，positive fraction=`0.47059`），final both-nonzero survivor=`29`、joint-positive=`11`，positive fraction=`0.37931`；write-cut final both-nonzero=`5`、joint-positive=`0`。joint exposure prereg gate通过，但 final joint-positive 相对 supply enrichment=`-0.09128`，且 joint-positive lineage sum=`7`，未过 prereg selection gate。正式状态：`NOT-QUALIFIED-JOINT-VALUE-SELECTION`。
 
 observer-only genealogy audit 不改主体状态：positive joint-origin persistence=`9/16=0.5625`，nonpositive=`9/18=0.5`；只看 tick≤240 的 origin 为 `4/9=0.4444` vs `2/10=0.2`。这提示 positive joint mutation 可能有轻微 branch advantage，但 origin 出生时间不同且该指标未预注册，因此只能作为 root-cause supporting evidence，不能覆盖正式 negative。下一步先诊断 SG-14/19 为制造 mutation supply 使用的 every-birth `node_modulation_gate` mutation 是否形成 multi-locus mutation load；不得直接调低 mutation rate 救结果。
+
+
+## SG-20：joint-value mutation-load stability formal
+
+SG-20 直接检验 SG-19 的 every-birth modulation-gate mutation supply 是否足以持续打散已经成形的双正 value。所有 founder 固定 acquisition/reproduction readout positive、distractor zero；SG-18 context/opportunity 与 learner 不变；formal 只比较 mutation OFF、SG-19 原样 mutation ON、mutation ON + write-cut，不搜索 mutation rate/std。
+
+8-source formal 中 mutation OFF pooled joint-positive=`1.000`；mutation ON 实际发生 652 次 useful-locus mutation，其中 300 次直接把 joint-positive parent 的 child 打成非 joint-positive，但期末 pooled joint 仍=`0.950617`，相对 OFF 仅下降 `0.049383`；write-cut pooled joint=`0.874644`。预注册 sufficient-cause gate 要求下降至少 `0.20` 且 mutation arm 期末 joint≤`0.80`，因此正式状态 `NOT-QUALIFIED-MUTATION-LOAD-AS-SUFFICIENT-CAUSE`。这排除“当前 mutation load 单独足以解释 SG-19 joint selection failure”，但不声称 mutation 完全无成本。下一步转向 reproduction 第二 locus 在 acquisition-positive 背景上的 conditional lifecycle/lineage fitness。

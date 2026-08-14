@@ -1,0 +1,22 @@
+{
+  "schema": "se-subject-vm-joint-value-mutation-load-sg20-assessment-v1",
+  "formal": true,
+  "status": "NOT-QUALIFIED-MUTATION-LOAD-AS-SUFFICIENT-CAUSE",
+  "qualified": false,
+  "mutation_exposure_health": true,
+  "source_count": 8,
+  "pooled_no_mutation_joint_fraction": 1.0,
+  "pooled_mutation_joint_fraction": 0.9506172839506173,
+  "pooled_write_cut_joint_fraction": 0.8746438746438746,
+  "joint_fraction_drop_due_to_mutation": 0.04938271604938271,
+  "useful_readout_mutation_events": 652,
+  "destructive_joint_positive_mutations": 300,
+  "qualification": {
+    "minimum_no_mutation_joint_fraction": 0.98,
+    "minimum_useful_mutation_events": 200,
+    "minimum_joint_fraction_drop_for_sufficient_load": 0.2,
+    "maximum_mutation_joint_fraction_for_sufficient_load": 0.8
+  },
+  "shared_runtime_changed": false,
+  "interpretation_boundary": "controlled stability diagnostic only; does not qualify endogenous value formation"
+}

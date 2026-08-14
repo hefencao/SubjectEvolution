@@ -1,0 +1,48 @@
+{
+  "schema": "se-subject-vm-joint-value-mutation-load-sg20-arm-v1",
+  "seed": 434262301,
+  "arm": "joint-positive-every-birth-mutation-write-cut",
+  "mutation_enabled": true,
+  "write_cut": true,
+  "founder_gate_vectors": [
+    [
+      1.0,
+      1.0,
+      0.0
+    ],
+    [
+      1.0,
+      1.0,
+      0.0
+    ],
+    [
+      1.0,
+      1.0,
+      0.0
+    ],
+    [
+      1.0,
+      1.0,
+      0.0
+    ]
+  ],
+  "schedule_exact": true,
+  "total_births": 102,
+  "final_alive": 46,
+  "acquisition_successes": 642,
+  "accepted_births": 102,
+  "useful_readout_mutation_events": 33,
+  "destructive_joint_positive_mutations": 13,
+  "joint_positive_parent_births": 98,
+  "joint_positive_child_births": 85,
+  "joint_positive_child_fraction_given_joint_parent": 0.8673469387755102,
+  "final_joint_positive": 40,
+  "final_both_nonzero": 46,
+  "final_joint_positive_fraction_all_alive": 0.8695652173913043,
+  "final_joint_positive_fraction_of_both_nonzero": 0.8695652173913043,
+  "final_acquisition_positive_fraction": 0.9347826086956522,
+  "final_reproduction_positive_fraction": 0.9347826086956522,
+  "final_mean_acquisition_edge_delta": 0.0,
+  "final_mean_reproduction_edge_delta": 0.0,
+  "shared_runtime_changed": false
+}

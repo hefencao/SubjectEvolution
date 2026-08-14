@@ -1,0 +1,158 @@
+{
+  "schema": "se-subject-vm-joint-value-mutation-load-sg20-study-v1",
+  "seed": 642143180,
+  "arms": {
+    "joint-positive-no-mutation": {
+      "schema": "se-subject-vm-joint-value-mutation-load-sg20-arm-v1",
+      "seed": 642143180,
+      "arm": "joint-positive-no-mutation",
+      "mutation_enabled": false,
+      "write_cut": false,
+      "founder_gate_vectors": [
+        [
+          1.0,
+          1.0,
+          0.0
+        ],
+        [
+          1.0,
+          1.0,
+          0.0
+        ],
+        [
+          1.0,
+          1.0,
+          0.0
+        ],
+        [
+          1.0,
+          1.0,
+          0.0
+        ]
+      ],
+      "schedule_exact": true,
+      "total_births": 299,
+      "final_alive": 121,
+      "acquisition_successes": 4866,
+      "accepted_births": 299,
+      "useful_readout_mutation_events": 0,
+      "destructive_joint_positive_mutations": 0,
+      "joint_positive_parent_births": 299,
+      "joint_positive_child_births": 299,
+      "joint_positive_child_fraction_given_joint_parent": 1.0,
+      "final_joint_positive": 121,
+      "final_both_nonzero": 121,
+      "final_joint_positive_fraction_all_alive": 1.0,
+      "final_joint_positive_fraction_of_both_nonzero": 1.0,
+      "final_acquisition_positive_fraction": 1.0,
+      "final_reproduction_positive_fraction": 1.0,
+      "final_mean_acquisition_edge_delta": 1.970887718922343,
+      "final_mean_reproduction_edge_delta": 0.5039581811779048,
+      "shared_runtime_changed": false
+    },
+    "joint-positive-every-birth-mutation": {
+      "schema": "se-subject-vm-joint-value-mutation-load-sg20-arm-v1",
+      "seed": 642143180,
+      "arm": "joint-positive-every-birth-mutation",
+      "mutation_enabled": true,
+      "write_cut": false,
+      "founder_gate_vectors": [
+        [
+          1.0,
+          1.0,
+          0.0
+        ],
+        [
+          1.0,
+          1.0,
+          0.0
+        ],
+        [
+          1.0,
+          1.0,
+          0.0
+        ],
+        [
+          1.0,
+          1.0,
+          0.0
+        ]
+      ],
+      "schedule_exact": true,
+      "total_births": 301,
+      "final_alive": 121,
+      "acquisition_successes": 4784,
+      "accepted_births": 301,
+      "useful_readout_mutation_events": 77,
+      "destructive_joint_positive_mutations": 39,
+      "joint_positive_parent_births": 300,
+      "joint_positive_child_births": 261,
+      "joint_positive_child_fraction_given_joint_parent": 0.87,
+      "final_joint_positive": 115,
+      "final_both_nonzero": 121,
+      "final_joint_positive_fraction_all_alive": 0.9504132231404959,
+      "final_joint_positive_fraction_of_both_nonzero": 0.9504132231404959,
+      "final_acquisition_positive_fraction": 1.0,
+      "final_reproduction_positive_fraction": 0.9504132231404959,
+      "final_mean_acquisition_edge_delta": 1.9280490621016169,
+      "final_mean_reproduction_edge_delta": 0.4460766656335813,
+      "shared_runtime_changed": false
+    },
+    "joint-positive-every-birth-mutation-write-cut": {
+      "schema": "se-subject-vm-joint-value-mutation-load-sg20-arm-v1",
+      "seed": 642143180,
+      "arm": "joint-positive-every-birth-mutation-write-cut",
+      "mutation_enabled": true,
+      "write_cut": true,
+      "founder_gate_vectors": [
+        [
+          1.0,
+          1.0,
+          0.0
+        ],
+        [
+          1.0,
+          1.0,
+          0.0
+        ],
+        [
+          1.0,
+          1.0,
+          0.0
+        ],
+        [
+          1.0,
+          1.0,
+          0.0
+        ]
+      ],
+      "schedule_exact": true,
+      "total_births": 133,
+      "final_alive": 55,
+      "acquisition_successes": 707,
+      "accepted_births": 133,
+      "useful_readout_mutation_events": 37,
+      "destructive_joint_positive_mutations": 14,
+      "joint_positive_parent_births": 130,
+      "joint_positive_child_births": 116,
+      "joint_positive_child_fraction_given_joint_parent": 0.8923076923076924,
+      "final_joint_positive": 49,
+      "final_both_nonzero": 55,
+      "final_joint_positive_fraction_all_alive": 0.8909090909090909,
+      "final_joint_positive_fraction_of_both_nonzero": 0.8909090909090909,
+      "final_acquisition_positive_fraction": 0.9636363636363636,
+      "final_reproduction_positive_fraction": 0.9272727272727272,
+      "final_mean_acquisition_edge_delta": 0.0,
+      "final_mean_reproduction_edge_delta": 0.0,
+      "shared_runtime_changed": false
+    }
+  },
+  "diagnostic": {
+    "no_mutation_joint_fraction": 1.0,
+    "mutation_joint_fraction": 0.9504132231404959,
+    "mutation_write_cut_joint_fraction": 0.8909090909090909,
+    "joint_fraction_drop_due_to_mutation": 0.04958677685950408,
+    "useful_mutation_events": 77,
+    "destructive_joint_mutations": 39
+  }
+}
