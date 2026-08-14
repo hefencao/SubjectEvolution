@@ -1,0 +1,454 @@
+"""SG-32: sign-agnostic selection identifiability for context-value phenotypes.
+
+SG-31 established that existing ordinary generic graph mutation can reach both
+orientations of context-conditioned Objective-Fact interpretation.  SG-32 does
+*not* yet combine mutation with selection.  It isolates the next prerequisite:
+can the frozen SG-18/SG-25 ecology convert controlled, SG-31-reachable value
+phenotypes into a reproducible lineage-fitness ordering?
+
+Acquisition-positive value remains a controlled middleware background for all
+lineages.  Reproduction ``resolution_energy_cost`` is interpreted by a
+fact-causal affine graph using raw ``body-energy-ratio``.  Four non-neutral
+candidate phenotypes (static +/- and crossing increasing/decreasing) compete as
+8/48 focal founder lineages against neutral residents.  Every candidate has a
+matched modulation-cut arm with identical graph structure and edge parameters.
+No candidate is declared correct.  A later formal winner rule may name neutral
+or any of the four non-neutral candidates only from cross-source lineage
+fitness; this component still cannot qualify evolved value formation.
+"""
+from __future__ import annotations
+
+import argparse
+from concurrent.futures import ProcessPoolExecutor, as_completed
+from dataclasses import asdict
+import json
+import multiprocessing as mp
+from pathlib import Path
+from typing import Any
+
+import numpy as np
+
+from ..policy import Action
+from ..runtime.sim import Simulation
+from ..subject_vm import OP_LINEAR
+from ..subject_vm.storage import ACTIVATION_PHASE_MASK
+from .subject_vm_context_conditioned_joint_opportunity_sg18 import (
+    ACQ_EDGE,
+    ACQ_READOUT_NODE,
+    REP_EDGE,
+    REP_READOUT_NODE,
+    _apply_opportunities,
+)
+from .subject_vm_de_novo_static_value_selection_g3 import _alive_rows, _row_by_entity_id
+from .subject_vm_denovo_context_joint_value_formation_sg19 import (
+    EPS,
+    Parameters,
+    _configure_graph,
+    _configured,
+)
+from .subject_vm_multiopportunity_value_system_sg15 import REPRODUCTION_PORT
+from .subject_vm_rare_reproduction_sign_invasion_sg25 import (
+    FOCAL_ASSIGNMENT_XOR,
+    FOCAL_COUNT,
+    _focal_entities,
+    _mean,
+    _safe_log_ratio,
+)
+
+STUDY_SCHEMA = "se-subject-vm-context-value-selection-identifiability-sg32-study-v1"
+ARM_SCHEMA = "se-subject-vm-context-value-selection-identifiability-sg32-arm-v1"
+DEVELOPMENT_SCHEMA = "se-subject-vm-context-value-selection-identifiability-sg32-development-v1"
+DEVELOPMENT_SEEDS = (32001, 32002)
+CANDIDATES = ("static-positive", "static-negative", "crossing-increasing", "crossing-decreasing")
+ARMS = tuple(f"{candidate}-{mode}" for candidate in CANDIDATES for mode in ("intact", "modulation-cut"))
+BODY_ENERGY_RATIO_PORT = 1
+VALUE_CONTEXT_NODE = 15
+VALUE_FACT_NODE = 16
+VALUE_CONTEXT_EDGE = 3
+VALUE_FACT_EDGE = 4
+CROSSING_CONTEXT_CENTER = 0.5
+
+
+def _candidate_contract(candidate: str, p: Parameters) -> tuple[float, float, float]:
+    """Return context-edge, fact-edge, modulation gates for a controlled candidate."""
+    if candidate == "static-positive":
+        return 0.0, 1.0, 1.0
+    if candidate == "static-negative":
+        return 0.0, 1.0, -1.0
+    # resolution_energy_cost == p.reproduction_cost on successful reproduction;
+    # this centers the affine crossing at the representation-neutral midpoint
+    # body-energy-ratio=0.5 without assigning which side is good.
+    fact_gate = -float(CROSSING_CONTEXT_CENTER) / float(p.reproduction_cost)
+    if candidate == "crossing-increasing":
+        return 1.0, fact_gate, 1.0
+    if candidate == "crossing-decreasing":
+        return 1.0, fact_gate, -1.0
+    raise ValueError(f"unknown SG-32 candidate {candidate!r}")
+
+
+def _parse_arm(arm: str) -> tuple[str, bool]:
+    for candidate in CANDIDATES:
+        if arm == f"{candidate}-intact":
+            return candidate, False
+        if arm == f"{candidate}-modulation-cut":
+            return candidate, True
+    raise ValueError(f"unknown SG-32 arm {arm!r}")
+
+
+def _configure_value_scaffold(
+    sim: Simulation,
+    rows: np.ndarray,
+    p: Parameters,
+    *,
+    candidate: str,
+    focal_ids: set[int],
+    modulation_cut: bool,
+) -> None:
+    """Embed the SG-31 affine value scaffold without changing SG-18 policy owners."""
+    rows = np.asarray(rows, dtype=np.int32)
+    _configure_graph(sim, rows, p, controlled_value=True)
+    storage = sim.subject_vm.storage
+    assert storage is not None
+    if storage.node_capacity <= VALUE_FACT_NODE or storage.edge_capacity <= VALUE_FACT_EDGE:
+        raise ValueError("SG-32 requires existing G0 graph capacity")
+    context_gate, fact_gate, modulation_gate = _candidate_contract(candidate, p)
+
+    # SG-18's reproduction readout is replaced by a graph-owned downstream
+    # readout; acquisition-positive middleware remains unchanged on node 12.
+    storage.node_feedback_port[rows, REP_READOUT_NODE] = np.int16(-1)
+    storage.node_feedback_gate[rows, REP_READOUT_NODE] = np.float32(0.0)
+    storage.node_input_port[rows, REP_READOUT_NODE] = np.int16(-1)
+    storage.node_input_gate[rows, REP_READOUT_NODE] = np.float32(0.0)
+    storage.node_bias[rows, REP_READOUT_NODE] = np.float32(0.0)
+    storage.node_learned_bias_delta[rows, REP_READOUT_NODE] = np.float32(0.0)
+    storage.node_activation_phase[rows, REP_READOUT_NODE] = np.uint16(1)
+    storage.node_modulation_gate[rows, REP_READOUT_NODE] = np.float32(0.0)
+
+    storage.node_expressed[rows, VALUE_CONTEXT_NODE] = True
+    storage.node_operator_id[rows, VALUE_CONTEXT_NODE] = np.uint16(OP_LINEAR)
+    storage.node_activation_phase[rows, VALUE_CONTEXT_NODE] = np.uint16(0)
+    storage.node_input_port[rows, VALUE_CONTEXT_NODE] = np.int16(BODY_ENERGY_RATIO_PORT)
+    storage.node_input_gate[rows, VALUE_CONTEXT_NODE] = np.float32(1.0)
+
+    storage.node_expressed[rows, VALUE_FACT_NODE] = True
+    storage.node_operator_id[rows, VALUE_FACT_NODE] = np.uint16(OP_LINEAR)
+    storage.node_activation_phase[rows, VALUE_FACT_NODE] = np.uint16(0)
+    storage.node_feedback_port[rows, VALUE_FACT_NODE] = np.int16(REPRODUCTION_PORT)
+    storage.node_feedback_gate[rows, VALUE_FACT_NODE] = np.float32(1.0)
+    storage.node_modulation_gate[rows, VALUE_FACT_NODE] = np.float32(0.0)
+
+    for edge, source, gate in (
+        (VALUE_CONTEXT_EDGE, VALUE_CONTEXT_NODE, context_gate),
+        (VALUE_FACT_EDGE, VALUE_FACT_NODE, fact_gate),
+    ):
+        storage.edge_expressed[rows, edge] = True
+        storage.edge_source[rows, edge] = np.int32(source)
+        storage.edge_target[rows, edge] = np.int32(REP_READOUT_NODE)
+        storage.edge_forward_gate[rows, edge] = np.float32(gate)
+        storage.edge_learned_forward_gate_delta[rows, edge] = np.float32(0.0)
+        storage.edge_delay[rows, edge] = np.uint16(0)
+        storage.edge_bandwidth[rows, edge] = np.float32(p.edge_bandwidth)
+        storage.edge_phase_mask[rows, edge] = np.uint8(ACTIVATION_PHASE_MASK)
+        storage.edge_eligibility_gate[rows, edge] = np.float32(0.0)
+        storage.plasticity_flags[rows, edge] = np.uint8(0)
+
+    if not modulation_cut:
+        for row in rows.tolist():
+            if int(sim.entities.entity_id[row]) in focal_ids:
+                storage.node_modulation_gate[row, REP_READOUT_NODE] = np.float32(modulation_gate)
+    storage.validate_internal()
+
+
+def _role_means(storage: Any, sim: Simulation, roles: dict[int, str], edge: int) -> dict[str, float]:
+    values: dict[str, list[float]] = {"focal": [], "resident": []}
+    for row in _alive_rows(sim).tolist():
+        role = roles.get(int(sim.entities.entity_id[row]))
+        if role in values:
+            values[role].append(float(storage.edge_learned_forward_gate_delta[row, edge]))
+    return {role: _mean(vals) for role, vals in values.items()}
+
+
+def _distribution(values: list[float]) -> dict[str, Any]:
+    if not values:
+        return {"count": 0, "min": None, "q25": None, "median": None, "q75": None, "max": None, "below_center_count": 0, "above_center_count": 0}
+    arr = np.asarray(values, dtype=np.float64)
+    return {
+        "count": int(arr.size),
+        "min": float(np.min(arr)),
+        "q25": float(np.quantile(arr, 0.25)),
+        "median": float(np.median(arr)),
+        "q75": float(np.quantile(arr, 0.75)),
+        "max": float(np.max(arr)),
+        "below_center_count": int(np.count_nonzero(arr < CROSSING_CONTEXT_CENTER)),
+        "above_center_count": int(np.count_nonzero(arr > CROSSING_CONTEXT_CENTER)),
+    }
+
+
+def _expected_modulation(candidate: str, energy_ratio: float, p: Parameters) -> float:
+    context_gate, fact_gate, modulation_gate = _candidate_contract(candidate, p)
+    return float(modulation_gate * (context_gate * float(energy_ratio) + fact_gate * float(p.reproduction_cost)))
+
+
+def _run_arm(*, seed: int, arm: str) -> dict[str, Any]:
+    candidate, modulation_cut = _parse_arm(arm)
+    p = Parameters(seeds=(int(seed),))
+    p.validate()
+    cfg = _configured(int(seed), p, evolve_readout=False)
+    sim = Simulation(cfg, Path("/tmp") / f"sg32-{seed}-{arm}", backend="cpu")
+    sim.freeze_genotype = True
+    initial = _alive_rows(sim)
+    sim.entities.genotype[initial] = np.float32(0.0)
+    sim.entities.energy[initial] = np.float32(p.initial_energy)
+    sim.entities.integrity[initial] = np.float32(1.0)
+    sim.entities.fertility[initial] = np.float32(0.0)
+    sim.entities.x[initial] = np.float32(0.5)
+    sim.entities.y[initial] = np.float32(0.5)
+    founder_ids = np.asarray(sim.entities.entity_id[initial], dtype=np.uint64)
+    focal_ids = _focal_entities(founder_ids, int(seed))
+    roles = {int(eid): ("focal" if int(eid) in focal_ids else "resident") for eid in founder_ids.tolist()}
+    _configure_value_scaffold(sim, initial, p, candidate=candidate, focal_ids=focal_ids, modulation_cut=modulation_cut)
+    storage = sim.subject_vm.storage
+    assert storage is not None
+    context_gate, fact_gate, candidate_modulation_gate = _candidate_contract(candidate, p)
+
+    schedule_exact = True
+    off_acquisition_attempts = 0
+    off_reproduction_attempts = 0
+    births = {"focal": 0, "resident": 0}
+    attempts = {"acquisition": {"focal": 0, "resident": 0}, "reproduction": {"focal": 0, "resident": 0}}
+    successes = {"acquisition": {"focal": 0, "resident": 0}, "reproduction": {"focal": 0, "resident": 0}}
+    post_reproduction_energy_ratio = {"focal": [], "resident": []}
+    value_inheritance_mismatch = 0
+    acquisition_gate_mismatch = 0
+
+    for tick in range(p.horizon_ticks):
+        sim.tick = int(tick)
+        acq_open, rep_open, exact = _apply_opportunities(sim, p, tick)
+        schedule_exact &= bool(exact)
+        sim.step()
+        row_after = _row_by_entity_id(sim)
+        intents, resolutions = sim.last_intents, sim.last_resolutions
+        if intents is not None and resolutions is not None:
+            actor_ids = np.asarray(intents.carrier_id, dtype=np.uint64)
+            actions = np.asarray(intents.action, dtype=np.int16)
+            ok = np.asarray(resolutions.success, dtype=bool)
+            for eid, action, success in zip(actor_ids.tolist(), actions.tolist(), ok.tolist(), strict=True):
+                role = roles.get(int(eid))
+                if role not in ("focal", "resident"):
+                    continue
+                if int(action) == int(Action.HARVEST):
+                    attempts["acquisition"][role] += 1
+                    successes["acquisition"][role] += int(bool(success))
+                    off_acquisition_attempts += int(not acq_open)
+                elif int(action) == int(Action.REPRODUCE):
+                    attempts["reproduction"][role] += 1
+                    successes["reproduction"][role] += int(bool(success))
+                    off_reproduction_attempts += int(not rep_open)
+                    row = row_after.get(int(eid))
+                    if row is not None:
+                        post_reproduction_energy_ratio[role].append(float(sim.entities.energy[row]) / float(p.max_energy))
+
+        plan = sim.last_birth_allocation
+        for parent_id, child_id in zip(
+            np.asarray(plan.requests.parent_entity_ids, dtype=np.uint64).tolist(),
+            np.asarray(plan.offspring_entity_ids, dtype=np.uint64).tolist(),
+            strict=True,
+        ):
+            role = roles.get(int(parent_id))
+            child_row = row_after.get(int(child_id))
+            if role not in ("focal", "resident") or child_row is None:
+                continue
+            roles[int(child_id)] = role
+            births[role] += 1
+            expected_mod = 0.0
+            if role == "focal" and not modulation_cut:
+                expected_mod = candidate_modulation_gate
+            if not np.isclose(float(storage.node_modulation_gate[child_row, REP_READOUT_NODE]), expected_mod, atol=EPS):
+                value_inheritance_mismatch += 1
+            if not np.isclose(float(storage.edge_forward_gate[child_row, VALUE_CONTEXT_EDGE]), context_gate, atol=EPS):
+                value_inheritance_mismatch += 1
+            if not np.isclose(float(storage.edge_forward_gate[child_row, VALUE_FACT_EDGE]), fact_gate, atol=EPS):
+                value_inheritance_mismatch += 1
+            if not np.isclose(float(storage.node_modulation_gate[child_row, ACQ_READOUT_NODE]), p.controlled_readout_gate, atol=EPS):
+                acquisition_gate_mismatch += 1
+
+    alive = _alive_rows(sim)
+    final_alive = {"focal": 0, "resident": 0}
+    final_energy: dict[str, list[float]] = {"focal": [], "resident": []}
+    for row in alive.tolist():
+        role = roles.get(int(sim.entities.entity_id[row]))
+        if role in final_alive:
+            final_alive[role] += 1
+            final_energy[role].append(float(sim.entities.energy[row]))
+    final_acq = _role_means(storage, sim, roles, ACQ_EDGE)
+    final_rep = _role_means(storage, sim, roles, REP_EDGE)
+    return {
+        "schema": ARM_SCHEMA,
+        "study_schema": STUDY_SCHEMA,
+        "seed": int(seed),
+        "arm": arm,
+        "candidate": candidate,
+        "modulation_cut": bool(modulation_cut),
+        "parameters": asdict(p),
+        "founders": {"focal": FOCAL_COUNT, "resident": int(p.founders - FOCAL_COUNT)},
+        "focal_founder_entity_ids": sorted(focal_ids),
+        "candidate_contract": {
+            "context_edge_gate": float(context_gate),
+            "fact_edge_gate": float(fact_gate),
+            "intact_modulation_gate": float(candidate_modulation_gate),
+            "crossing_context_center": CROSSING_CONTEXT_CENTER if candidate.startswith("crossing-") else None,
+            "modulation_at_energy_ratio_0p25": _expected_modulation(candidate, 0.25, p),
+            "modulation_at_energy_ratio_0p75": _expected_modulation(candidate, 0.75, p),
+        },
+        "schedule_exact": bool(schedule_exact),
+        "off_acquisition_attempts": int(off_acquisition_attempts),
+        "off_reproduction_attempts": int(off_reproduction_attempts),
+        "value_inheritance_mismatch": int(value_inheritance_mismatch),
+        "acquisition_gate_mismatch": int(acquisition_gate_mismatch),
+        "births": births,
+        "attempts": attempts,
+        "successes": successes,
+        "post_reproduction_energy_ratio": {role: _distribution(values) for role, values in post_reproduction_energy_ratio.items()},
+        "final_alive": final_alive,
+        "final_energy_mean": {role: _mean(values) for role, values in final_energy.items()},
+        "final_edge_delta_mean": {"acquisition": final_acq, "reproduction": final_rep},
+        "final_log_focal_resident_expansion": _safe_log_ratio(final_alive["focal"], final_alive["resident"]),
+        "birth_log_focal_resident_expansion": _safe_log_ratio(
+            births["focal"] + FOCAL_COUNT,
+            births["resident"] + (p.founders - FOCAL_COUNT),
+        ),
+        "correct_sign_used": False,
+        "correct_action_used": False,
+        "observer_output_enters_subject_path": False,
+        "fitness_selector_used": False,
+        "shared_runtime_changed": False,
+    }
+
+
+def _structural_health(arm: dict[str, Any]) -> bool:
+    return bool(
+        arm["schedule_exact"]
+        and int(arm["off_reproduction_attempts"]) == 0
+        and int(arm["value_inheritance_mismatch"]) == 0
+        and int(arm["acquisition_gate_mismatch"]) == 0
+        and not arm["correct_sign_used"]
+        and not arm["correct_action_used"]
+        and not arm["observer_output_enters_subject_path"]
+        and not arm["fitness_selector_used"]
+    )
+
+
+def _worker(job: tuple[int, str]) -> tuple[int, str, dict[str, Any]]:
+    seed, arm = job
+    return int(seed), arm, _run_arm(seed=int(seed), arm=arm)
+
+
+def run_panel(*, seeds: tuple[int, ...], arm_dir: str | Path, max_workers: int) -> dict[str, Any]:
+    root = Path(arm_dir)
+    root.mkdir(parents=True, exist_ok=True)
+    jobs: list[tuple[int, str]] = []
+    completed: list[str] = []
+    for seed in seeds:
+        for arm in ARMS:
+            path = root / f"seed_{seed}__{arm}.json"
+            if path.is_file():
+                try:
+                    payload = json.loads(path.read_text(encoding="utf-8"))
+                    if payload.get("schema") == ARM_SCHEMA and int(payload.get("seed", -1)) == int(seed) and payload.get("arm") == arm:
+                        completed.append(path.name)
+                        continue
+                except Exception:
+                    pass
+            jobs.append((int(seed), arm))
+    if jobs:
+        with ProcessPoolExecutor(max_workers=min(int(max_workers), len(jobs)), mp_context=mp.get_context("spawn")) as pool:
+            futures = {pool.submit(_worker, job): job for job in jobs}
+            for future in as_completed(futures):
+                seed, arm, payload = future.result()
+                path = root / f"seed_{seed}__{arm}.json"
+                tmp = path.with_suffix(".json.tmp")
+                tmp.write_text(json.dumps(payload, ensure_ascii=False, indent=2), encoding="utf-8")
+                tmp.replace(path)
+                completed.append(path.name)
+    return {
+        "schema": STUDY_SCHEMA,
+        "completed": sorted(completed),
+        "pending": [],
+        "max_workers": int(max_workers),
+        "scientific_target_identity_input": False,
+    }
+
+
+def _paired_candidate(seed: int, root: Path, candidate: str) -> dict[str, Any]:
+    intact = json.loads((root / f"seed_{seed}__{candidate}-intact.json").read_text(encoding="utf-8"))
+    cut = json.loads((root / f"seed_{seed}__{candidate}-modulation-cut.json").read_text(encoding="utf-8"))
+    if intact["focal_founder_entity_ids"] != cut["focal_founder_entity_ids"]:
+        raise ValueError("SG-32 matched focal placement mismatch")
+    if intact["candidate_contract"] != cut["candidate_contract"]:
+        raise ValueError("SG-32 matched candidate graph contract mismatch")
+    effect = float(intact["final_log_focal_resident_expansion"] - cut["final_log_focal_resident_expansion"])
+    birth_effect = float(intact["birth_log_focal_resident_expansion"] - cut["birth_log_focal_resident_expansion"])
+    intact_gap = float(intact["final_edge_delta_mean"]["reproduction"]["focal"] - intact["final_edge_delta_mean"]["reproduction"]["resident"])
+    cut_gap = float(cut["final_edge_delta_mean"]["reproduction"]["focal"] - cut["final_edge_delta_mean"]["reproduction"]["resident"])
+    focal_context = intact["post_reproduction_energy_ratio"]["focal"]
+    return {
+        "candidate": candidate,
+        "structural_health": bool(_structural_health(intact) and _structural_health(cut)),
+        "lineage_invasion_effect": effect,
+        "birth_invasion_effect": birth_effect,
+        "reproduction_edge_role_gap_effect": float(intact_gap - cut_gap),
+        "intact_final_alive": intact["final_alive"],
+        "cut_final_alive": cut["final_alive"],
+        "intact_births": intact["births"],
+        "cut_births": cut["births"],
+        "focal_post_reproduction_energy_ratio": focal_context,
+        "crossing_context_exposure_both_sides": bool(
+            int(focal_context["below_center_count"]) > 0 and int(focal_context["above_center_count"]) > 0
+        ) if candidate.startswith("crossing-") else None,
+    }
+
+
+def assemble_development(*, arm_dir: str | Path, output: str | Path) -> dict[str, Any]:
+    root = Path(arm_dir)
+    per_source = []
+    for seed in DEVELOPMENT_SEEDS:
+        candidates = {candidate: _paired_candidate(int(seed), root, candidate) for candidate in CANDIDATES}
+        per_source.append({"seed": int(seed), "candidates": candidates})
+    report = {
+        "schema": DEVELOPMENT_SCHEMA,
+        "formal": False,
+        "seeds": list(DEVELOPMENT_SEEDS),
+        "candidates": list(CANDIDATES),
+        "per_source": per_source,
+        "selection_claim_authorized": False,
+        "evolved_context_value_qualified": False,
+        "interpretation_boundary": "development only; candidate identities are controlled selection probes and no phenotype is predeclared correct",
+        "shared_runtime_changed": False,
+    }
+    Path(output).parent.mkdir(parents=True, exist_ok=True)
+    Path(output).write_text(json.dumps(report, ensure_ascii=False, indent=2), encoding="utf-8")
+    return report
+
+
+def main() -> None:
+    parser = argparse.ArgumentParser()
+    sub = parser.add_subparsers(dest="cmd", required=True)
+    run = sub.add_parser("run-development")
+    run.add_argument("--arm-dir", required=True)
+    run.add_argument("--max-workers", type=int, required=True)
+    run.add_argument("--execution-output")
+    ass = sub.add_parser("assemble-development")
+    ass.add_argument("--arm-dir", required=True)
+    ass.add_argument("--output", required=True)
+    args = parser.parse_args()
+    if args.cmd == "run-development":
+        result = run_panel(seeds=DEVELOPMENT_SEEDS, arm_dir=args.arm_dir, max_workers=int(args.max_workers))
+        if args.execution_output:
+            Path(args.execution_output).write_text(json.dumps(result, ensure_ascii=False, indent=2), encoding="utf-8")
+        print(json.dumps(result, ensure_ascii=False, indent=2))
+    else:
+        print(json.dumps(assemble_development(arm_dir=args.arm_dir, output=args.output), ensure_ascii=False, indent=2))
+
+
+if __name__ == "__main__":
+    main()
