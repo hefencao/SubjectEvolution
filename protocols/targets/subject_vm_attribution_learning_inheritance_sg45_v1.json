@@ -1,0 +1,42 @@
+{
+  "schema": "se-subject-vm-attribution-learning-inheritance-sg45-target-v1",
+  "stage": "SG-45",
+  "formal_seeds": [
+    1393260753,
+    2081461470,
+    1575915232,
+    811925842,
+    1606520738,
+    245087004,
+    902548871,
+    1521507351
+  ],
+  "parameters": {
+    "training_episodes": 48,
+    "probe_draws": 24
+  },
+  "criteria": {
+    "child_causal_edge_floor": 0.25,
+    "child_causal_behavior_floor": 0.2,
+    "required_source_count": 7
+  },
+  "bindings": {
+    "formal_source_sha256": "34ca6a165d0dd42edec32d280510a5d6cc895a352bea5733f9f0cb39d582477a",
+    "development_source_sha256": "b7798297b8c49c273932c01b1bf8da51c7e3c02c2b1f41ab51cac8cab541ad2b",
+    "development_v2_report_sha256": "53d84af94db12ee90592d01d2f6fb99945fae741b9d55c04d12da7523f489eda",
+    "route_audit_sha256": "e7ae07ddf38a942c82fe1fe07be392fd937e3135b1ae1412a4d2d53d4a573be5",
+    "sg44_formal_assessment_sha256": "1d55f1194f4f4b1f2006b57cf504c8ea658e8336ce685b50bfcb8cc8d01daf1b",
+    "sg44_formal_target_sha256": "28b4cafbf82aacb6fda0c7f46eb87934802024ae271cdc72331a1f007053b8d4"
+  },
+  "preregistered_from_commit": "d0a80583aaedacfdb2ac998e27a22174c4245dd7",
+  "expected_record_count": 64,
+  "claim_boundary": {
+    "capability": "non-Lamarckian inheritance of distributed-attribution learning capacity",
+    "ordinary_subject_vm_birth_owner": true,
+    "parent_acquired_causal_content_inherited": false,
+    "child_relearns_in_opposite_causal_world": true,
+    "ecological_or_catalytic_selection_qualified": false,
+    "prediction_generalization_topology_layer_added": false,
+    "legacy_knowledge_residual_used": false
+  }
+}

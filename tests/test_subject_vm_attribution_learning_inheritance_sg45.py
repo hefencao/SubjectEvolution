@@ -49,3 +49,12 @@ def test_sg45_formal_gate_reuses_sg44_causal_floors_without_lamarckian_copy():
     assert c.child_causal_edge_floor == 0.25
     assert c.child_causal_behavior_floor == 0.20
     assert c.required_source_count == 7
+
+
+def test_sg45_frozen_formal_target_verifies():
+    from pathlib import Path
+    from se.experiments.subject_vm_attribution_learning_inheritance_formal_sg45 import verify_target
+    r=verify_target(target_path=Path('protocols/targets/subject_vm_attribution_learning_inheritance_sg45_v1.json'),project_root=Path('.'))
+    assert r['passed'] is True
+    assert r['formal_seed_count'] == 8
+    assert r['expected_record_count'] == 64
