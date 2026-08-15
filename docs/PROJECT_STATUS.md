@@ -1,5 +1,6 @@
 # SubjectEvolution 当前项目状态
 
+- SG-38 fixture correction：nearby attacker context 不再允许 counterparty 的普通 REST/SIGNAL custody action抢先改写 responder custody；非测试实体固定到未映射 custody 的 MOVE_SOCIAL，OI1 TRANSFER attack仍走普通 owner。完整 development 尚未 assessment。
 - SG-38 fixture correction：defense-causal 的 early→late 现在与 exposure-causal 对称保留一 tick contest interval，满足 ThoughtEvent parent<child；不增加第三个 credit-bearing decision，完整 development 尚未 assessment。
 - SG-38 execution：probe clone amortization 已用 prereg 后首个 intact record 做整份 canonical JSON exact 等价验收；仅降低运行成本，不改变 development scientific identity。
 - SG-38 implementation：已建立原始物理归因整合 development fixture：R10 early/late causal world × SG-30 A7-free eligibility/plasticity × R13 custody re-encounter；包含 REST/SIGNAL custody recoding、causal/noncausal recall cut、zero-value、write-cut。formal gate 尚未冻结，必须先看 development 是否真正可识别。

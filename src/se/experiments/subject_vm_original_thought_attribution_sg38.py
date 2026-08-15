@@ -195,6 +195,16 @@ def _configure_graph(sim: Simulation, *, responder: int, arm: str, p: Parameters
     strategy[responder, :, 0] = np.float32(-20.0)
     strategy[responder, int(Action.REST), 0] = np.float32(0.0)
     strategy[responder, int(Action.SIGNAL), 0] = np.float32(0.0)
+    # Counterpart entities are part of the world fixture, not learners under
+    # test. Keep their ordinary policy on an unmapped custody Action so nearby
+    # attacker context cannot accidentally take custody during the responder's
+    # late decision. Their OI1 TRANSFER intent is still staged ordinarily on
+    # the subsequent attack settlement tick.
+    passive_rows = np.asarray([row for row in np.flatnonzero(sim.entities.alive).tolist() if int(row) != int(responder)], dtype=np.int32)
+    if passive_rows.size:
+        strategy[passive_rows, :, :] = np.float32(0.0)
+        strategy[passive_rows, :, 0] = np.float32(-20.0)
+        strategy[passive_rows, int(Action.MOVE_SOCIAL), 0] = np.float32(0.0)
 
 
 def _quiet_intents(sim: Simulation, *, p: Parameters) -> None:

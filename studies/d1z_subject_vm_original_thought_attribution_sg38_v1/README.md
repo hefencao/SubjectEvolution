@@ -55,3 +55,7 @@ Development prereg 后仅将 probe 从“每 draw clone 一次完整 Simulation�
 ## defense causal stage timing correction
 
 Development panel 首次执行前发现 defense world 的 early ThoughtEvent 与 late root 会落在同 tick，违反 ThoughtEvent parent 必须严格早于 child 的 runtime 合同。修正为与 exposure world 对称的固定一 tick contest interval：只推进阶段时钟，不增加第三个 policy/credit-bearing decision，也不产生 feedback。该修正发生在任何完整 development assessment 之前。
+
+## counterparty custody interference correction
+
+Defense regression 进一步发现：late probe/decision 中为提供 nearby attacker context 而把 requester 与 responder 共置时，requester 自己的 ordinary REST/SIGNAL 也会触发全局 custody action map，可能先拿走对象，导致 OI1 resolution 不再对应 responder custody。修正仅固定非测试实体的 ordinary policy 到未映射 custody 的 MOVE_SOCIAL；后续 requester OI1 TRANSFER intent 仍由普通 interaction owner结算。该固定不依赖 causal world、value、正确 responder Action或结果。完整 development 尚未 assessment。
