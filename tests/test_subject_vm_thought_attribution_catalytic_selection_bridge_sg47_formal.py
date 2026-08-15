@@ -18,3 +18,10 @@ def test_sg47_formal_wrapper_equivalence_is_frozen_exact():
     assert d['canonical_json_exact'] is True
     assert d['frozen_development_record_canonical_sha256']==d['formal_wrapper_rerun_canonical_sha256']
     assert d['scientific_identity_changed'] is False
+
+
+def test_sg47_frozen_formal_target_verifies():
+    from se.experiments.subject_vm_thought_attribution_catalytic_selection_bridge_formal_sg47 import verify_target
+    result=verify_target(target_path=Path('protocols/targets/subject_vm_thought_attribution_catalytic_selection_bridge_sg47_v1.json'),project_root=Path('.'))
+    assert result['passed'] is True
+    assert result['formal_seed_count']==8 and result['expected_worlds']==16

@@ -1,0 +1,92 @@
+{
+  "schema": "se-subject-vm-thought-attribution-catalytic-selection-bridge-sg47-formal-target-v1",
+  "stage": "SG-47",
+  "protocol": "thought-attribution-content-shared-world-catalytic-selection-v1",
+  "formal_seeds": [
+    925653737,
+    1419800413,
+    720468500,
+    782296572,
+    1134409684,
+    464387591,
+    1094526043,
+    1628357252
+  ],
+  "scale": {
+    "founders": 512,
+    "max_entities": 1536,
+    "cycles": 1024,
+    "objects_per_cycle": 256,
+    "experience_density_multiplier": 2,
+    "material_per_channel_per_object": 0.0125,
+    "thought_capacity": 16,
+    "thought_retention_ticks": 8,
+    "token_port": 0
+  },
+  "criteria": {
+    "minimum_positive_final_alive_sources": 6,
+    "minimum_positive_cumulative_birth_sources": 6,
+    "minimum_positive_birth_pair_win_sources": 6,
+    "require_positive_final_alive_median": true,
+    "require_positive_cumulative_birth_median": true,
+    "require_positive_birth_pair_win_median": true,
+    "content_uplift_minimum_positive_final_alive_sources": 6,
+    "content_uplift_minimum_positive_cumulative_birth_sources": 6,
+    "content_uplift_minimum_positive_birth_pair_win_sources": 6,
+    "content_uplift_require_positive_final_alive_median": true,
+    "content_uplift_require_positive_cumulative_birth_median": true,
+    "content_uplift_require_positive_birth_pair_win_median": true
+  },
+  "expected_worlds": 16,
+  "seed_derivation": {
+    "schema": "sha256-gate-commit-sg47-formal-v1",
+    "gate_commit": "0c34532e5002be86577ee4ab4f628ee3e20118cb",
+    "development_seeds": [
+      47001,
+      47002
+    ],
+    "f1_v16_historical_formal_seeds": [
+      1947974183,
+      1065547219,
+      442191659,
+      1138538036,
+      1030197546,
+      493537548,
+      2058518923,
+      1470656320
+    ],
+    "overlap": false
+  },
+  "bindings": {
+    "formal_source_sha256": "4f019686d3329d26f73817947a74e93e522434dde5f7e7dfcc1543ed9be59bb0",
+    "sg47_development_source_sha256": "7b5e316750ef06a825eb1ff04c2376a6dea294880cae0d09c06c6a389de74296",
+    "sg47_development_v2_sha256": "3912dd5a1c09f14a7aaefffd4bd440140141890b84236b9ff21e1d9dfad5cc8a",
+    "sg47_route_audit_sha256": "401b1349630a8295714efaccbc386ccc2e4cfb2bfa582605b3573aa5dfc8a4e0",
+    "f1_v16_target_sha256": "a86f94cebc9945f2560d949e6a1c9f81150c160f52dc44094268ffb75cb0730b",
+    "f1_v16_assessment_sha256": "70ca20ff85927d4d412e4dc75a6a2d72c33fa467b2d43ddd113a8fb1032f53f0",
+    "sg44_assessment_sha256": "1d55f1194f4f4b1f2006b57cf504c8ea658e8336ce685b50bfcb8cc8d01daf1b",
+    "sg46_development_sha256": "176f6f8951ca956ac5cc039f55791a92a1da15bf4201996d4d430ce27b83dad4"
+  },
+  "claim_boundary": {
+    "can_qualify": "relative ordinary-lifecycle selection advantage for lifetime plasticity when meaningful recalled Thought content is available, plus content-specific uplift over cost-matched zero-content control",
+    "shared_world_within_mode": true,
+    "selection_uses_only_ordinary_alive_birth_pair_outcomes": true,
+    "prediction_generalization_topology_layer_added": false,
+    "probe_fitness_used": false,
+    "causal_selector_used": false,
+    "lamarckian_acquired_content_inheritance": false,
+    "does_not_qualify": "general intelligence, prediction/generalization/topology, evolved value, Lamarckian knowledge inheritance, arbitrary open-ended causal reasoning"
+  },
+  "forbidden_after_results": [
+    "drop or replace seeds",
+    "extend 1024-cycle horizon",
+    "increase/decrease experience density",
+    "change matched-pair assignment",
+    "retune contest physics/material flux",
+    "retune eligibility/plasticity/Thought carrier",
+    "change 6-of-8 gate",
+    "narrow eight-Action space",
+    "use probe capacity as fitness",
+    "add prediction/generalization/topology layer inside this protocol"
+  ]
+}
