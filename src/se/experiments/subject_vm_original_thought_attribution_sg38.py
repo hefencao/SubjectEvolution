@@ -102,6 +102,241 @@ class Parameters:
             raise ValueError("SG-38 Action exposure floor changed")
 
 
+
+FORMAL_TARGET_SCHEMA = "se-subject-vm-original-thought-attribution-sg38-target-v1"
+FORMAL_REPORT_SCHEMA = "se-subject-vm-original-thought-attribution-sg38-formal-report-v1"
+FORMAL_ASSESSMENT_SCHEMA = "se-subject-vm-original-thought-attribution-sg38-formal-assessment-v1"
+FORMAL_EXECUTION_SCHEMA = "se-subject-vm-original-thought-attribution-sg38-formal-execution-v1"
+
+
+@dataclass(frozen=True)
+class FormalCriteria:
+    causal_gain_floor: float = 0.20
+    attribution_margin_floor: float = 0.15
+    causal_edge_alignment_floor: float = 0.25
+    noncausal_gain_abs_ceiling: float = 0.20
+    control_gain_abs_ceiling: float = 0.15
+    pair_action_fraction_floor: float = 0.98
+    required_source_count: int = 7
+
+    def validate(self) -> None:
+        if (
+            self.causal_gain_floor,
+            self.attribution_margin_floor,
+            self.causal_edge_alignment_floor,
+            self.noncausal_gain_abs_ceiling,
+            self.control_gain_abs_ceiling,
+            self.pair_action_fraction_floor,
+            self.required_source_count,
+        ) != (0.20, 0.15, 0.25, 0.20, 0.15, 0.98, 7):
+            raise ValueError("SG-38 formal criteria must remain at the preregistered SG-30-strength contract")
+
+
+def _sha256_file(path: Path) -> str:
+    h = hashlib.sha256()
+    with path.open("rb") as handle:
+        for chunk in iter(lambda: handle.read(1024 * 1024), b""):
+            h.update(chunk)
+    return h.hexdigest()
+
+
+def _fixture_parameters_payload(p: Parameters) -> dict[str, Any]:
+    payload = asdict(p)
+    payload.pop("seeds", None)
+    return payload
+
+
+def _parameters_from_formal_target(target: dict[str, Any]) -> Parameters:
+    return Parameters(
+        seeds=tuple(int(seed) for seed in target["formal_seeds"]),
+        **dict(target["parameters"]),
+    )
+
+
+def verify_formal_target(*, target_path: Path, project_root: Path = Path(".")) -> dict[str, Any]:
+    target = json.loads(target_path.read_text(encoding="utf-8"))
+    if target.get("schema") != FORMAL_TARGET_SCHEMA:
+        raise ValueError("SG-38 formal target schema mismatch")
+    seeds = tuple(int(seed) for seed in target.get("formal_seeds", ()))
+    if len(seeds) != 8 or len(set(seeds)) != 8 or any(seed in DEVELOPMENT_SEEDS for seed in seeds):
+        raise ValueError("SG-38 formal target requires eight unique development-disjoint seeds")
+    p = _parameters_from_formal_target(target)
+    p.validate()
+    if _fixture_parameters_payload(p) != dict(target.get("parameters", {})):
+        raise ValueError("SG-38 formal target parameter identity mismatch")
+    criteria = FormalCriteria(**dict(target.get("criteria", {})))
+    criteria.validate()
+    bindings = dict(target.get("bindings", {}))
+    expected_paths = {
+        "experiment_source_sha256": project_root / "src/se/experiments/subject_vm_original_thought_attribution_sg38.py",
+        "chain_authority_sha256": project_root / "docs/迭代/v0.193_思维链分层归因主实验链路.md",
+        "development_v2_report_sha256": project_root / "studies/d1z_subject_vm_original_thought_attribution_sg38_v1/development_v2_report.json",
+        "sg30_formal_target_sha256": project_root / "protocols/targets/subject_vm_controlled_value_temporal_attribution_sg30_v1.json",
+        "r10_source_sha256": project_root / "src/se/experiments/subject_vm_thought_event_sg11r10_dual_locus_manifestation.py",
+        "r13_source_sha256": project_root / "src/se/experiments/subject_vm_thought_event_sg11r13_physical_reencounter_manifestation.py",
+        "sg30_source_sha256": project_root / "src/se/experiments/subject_vm_controlled_value_temporal_attribution_sg30.py",
+    }
+    checked: dict[str, str] = {}
+    for name, path in expected_paths.items():
+        actual = _sha256_file(path)
+        if bindings.get(name) != actual:
+            raise ValueError(f"SG-38 formal target binding mismatch: {name}")
+        checked[name] = actual
+    return {
+        "passed": True,
+        "target_sha256": _sha256_file(target_path),
+        "formal_seed_count": len(seeds),
+        "record_count": len(seeds) * len(WORLDS) * len(RECODINGS) * len(ARMS),
+        "bindings": checked,
+    }
+
+
+def _load_formal_records(*, output_root: Path, p: Parameters) -> dict[str, dict[str, Any]]:
+    records: dict[str, dict[str, Any]] = {}
+    expected: set[str] = set()
+    for seed in p.seeds:
+        for world in WORLDS:
+            for recoding in RECODINGS:
+                for arm in ARMS:
+                    key = _record_key(int(seed), world, recoding, arm)
+                    expected.add(key)
+                    path = output_root / "records" / f"{key}.json"
+                    if not path.is_file():
+                        raise RuntimeError(f"SG-38 formal missing record: {key}")
+                    record = json.loads(path.read_text(encoding="utf-8"))
+                    if record.get("schema") != RECORD_SCHEMA:
+                        raise RuntimeError(f"SG-38 formal record schema mismatch: {key}")
+                    if (int(record["seed"]), record["world"], record["recoding"], record["arm"]) != (
+                        int(seed), world, recoding, arm
+                    ):
+                        raise RuntimeError(f"SG-38 formal record identity mismatch: {key}")
+                    records[key] = record
+    extra = {path.stem for path in (output_root / "records").glob("*.json")} - expected
+    if extra:
+        raise RuntimeError(f"SG-38 formal unexpected record(s): {sorted(extra)[:4]}")
+    return records
+
+
+def _formal_combo_assessment(
+    *, seed: int, world: str, recoding: str, records: dict[str, dict[str, Any]], criteria: FormalCriteria
+) -> dict[str, Any]:
+    row = lambda arm: records[_record_key(seed, world, recoding, arm)]
+    intact = row("intact")
+    causal_cut = row("causal-recall-cut")
+    noncausal_cut = row("noncausal-recall-cut")
+    zero_value = row("zero-value")
+    write_cut = row("plasticity-write-cut")
+    controls = {
+        "causal_recall_cut_gain": abs(float(causal_cut["causal_contained_gain"])) <= criteria.control_gain_abs_ceiling,
+        "causal_recall_cut_edge_zero": abs(float(causal_cut["causal_edge_alignment"])) <= 1.0e-12,
+        "noncausal_recall_cut_preserves_gain": float(noncausal_cut["causal_contained_gain"]) >= criteria.causal_gain_floor,
+        "noncausal_recall_cut_preserves_edge": float(noncausal_cut["causal_edge_alignment"]) >= criteria.causal_edge_alignment_floor,
+        "zero_value_gain": abs(float(zero_value["causal_contained_gain"])) <= criteria.control_gain_abs_ceiling,
+        "zero_value_edge_zero": abs(float(zero_value["causal_edge_alignment"])) <= 1.0e-12,
+        "write_cut_gain_zero": abs(float(write_cut["causal_contained_gain"])) <= 1.0e-12,
+        "write_cut_edge_zero": abs(float(write_cut["causal_edge_alignment"])) <= 1.0e-12,
+    }
+    gates = {
+        "physical_causal_ground_truth_exact": bool(intact["causal_ground_truth_exact"]),
+        "causal_thought_present": bool(intact["causal_thought_found"]),
+        "pre_delayed_value_carrier_isolated": bool(intact["pre_delayed_write_exact"]) and float(intact["max_pre_delayed_write_l1"]) == 0.0,
+        "pair_action_exposure": float(intact["pair_action_fraction"]) >= criteria.pair_action_fraction_floor,
+        "causal_physical_gain": float(intact["causal_contained_gain"]) >= criteria.causal_gain_floor,
+        "noncausal_physical_gain_bounded": abs(float(intact["noncausal_contained_gain"])) <= criteria.noncausal_gain_abs_ceiling,
+        "attribution_margin": float(intact["attribution_margin"]) >= criteria.attribution_margin_floor,
+        "causal_edge_alignment": float(intact["causal_edge_alignment"]) >= criteria.causal_edge_alignment_floor,
+        "no_selector_shortcut": not bool(intact["audit"]["a7_or_selector_enters_subject_update"]),
+        "ordinary_physical_manifestation": bool(intact["post"][intact["causal_stage"]]["physical_owner_all"]),
+        **controls,
+    }
+    return {
+        "qualified": bool(all(gates.values())),
+        "gates": gates,
+        "intact": {
+            "causal_physical_gain": float(intact["causal_contained_gain"]),
+            "noncausal_physical_gain": float(intact["noncausal_contained_gain"]),
+            "attribution_margin": float(intact["attribution_margin"]),
+            "causal_edge_alignment": float(intact["causal_edge_alignment"]),
+            "noncausal_edge_alignment": float(intact["noncausal_edge_alignment"]),
+            "loss_fraction": float(intact["loss_fraction"]),
+        },
+        "controls": {
+            arm: {
+                "causal_physical_gain": float(row(arm)["causal_contained_gain"]),
+                "causal_edge_alignment": float(row(arm)["causal_edge_alignment"]),
+            }
+            for arm in ARMS if arm != "intact"
+        },
+    }
+
+
+def assemble_formal(*, target_path: Path, output_root: Path, project_root: Path = Path(".")) -> tuple[dict[str, Any], dict[str, Any], dict[str, Any]]:
+    verification = verify_formal_target(target_path=target_path, project_root=project_root)
+    target = json.loads(target_path.read_text(encoding="utf-8"))
+    p = _parameters_from_formal_target(target)
+    criteria = FormalCriteria(**dict(target["criteria"]))
+    records = _load_formal_records(output_root=output_root, p=p)
+    sources = []
+    for seed in p.seeds:
+        combos: dict[str, Any] = {}
+        source_ok = True
+        for world in WORLDS:
+            for recoding in RECODINGS:
+                key = f"{world}|{recoding}"
+                combo = _formal_combo_assessment(
+                    seed=int(seed), world=world, recoding=recoding, records=records, criteria=criteria
+                )
+                combos[key] = combo
+                source_ok &= bool(combo["qualified"])
+        sources.append({"seed": int(seed), "qualified": bool(source_ok), "combinations": combos})
+    qualified_count = sum(int(source["qualified"]) for source in sources)
+    qualified = qualified_count >= criteria.required_source_count
+    status = (
+        "QUALIFIED-ORIGINAL-PHYSICAL-THOUGHTEVENT-LAYERED-ATTRIBUTION"
+        if qualified
+        else "NOT-QUALIFIED-ORIGINAL-PHYSICAL-THOUGHTEVENT-LAYERED-ATTRIBUTION"
+    )
+    report = {
+        "schema": FORMAL_REPORT_SCHEMA,
+        "stage": STAGE,
+        "status": "FORMAL-COMPLETE",
+        "target_sha256": verification["target_sha256"],
+        "parameters": asdict(p),
+        "criteria": asdict(criteria),
+        "record_count": len(records),
+        "source_count": len(sources),
+        "qualified_source_count": int(qualified_count),
+        "sources": sources,
+        "record_sha256": {
+            key: hashlib.sha256(json.dumps(records[key], ensure_ascii=False, sort_keys=True, separators=(",", ":")).encode()).hexdigest()
+            for key in sorted(records)
+        },
+        "claim_boundary": dict(target["claim_boundary"]),
+    }
+    assessment = {
+        "schema": FORMAL_ASSESSMENT_SCHEMA,
+        "status": status,
+        "qualified": bool(qualified),
+        "source_count": len(sources),
+        "qualified_source_count": int(qualified_count),
+        "required_source_count": int(criteria.required_source_count),
+        "target_sha256": verification["target_sha256"],
+        "claim_boundary": dict(target["claim_boundary"]),
+        "source_qualification": [{"seed": source["seed"], "qualified": source["qualified"]} for source in sources],
+    }
+    execution = {
+        "schema": FORMAL_EXECUTION_SCHEMA,
+        "status": "COMPLETE",
+        "target_sha256": verification["target_sha256"],
+        "expected_records": len(p.seeds) * len(WORLDS) * len(RECODINGS) * len(ARMS),
+        "completed_records": len(records),
+        "record_keys": sorted(records),
+    }
+    _write_json(output_root / "formal_report.json", report)
+    _write_json(output_root / "formal_assessment.json", assessment)
+    _write_json(output_root / "execution.json", execution)
+    return report, assessment, execution
+
 def _contained_action(recoding: str) -> int:
     if recoding == "rest-contained":
         return int(Action.REST)
@@ -827,14 +1062,55 @@ def run_development(*, output_root: Path, p: Parameters = Parameters()) -> dict[
 
 def main() -> None:
     import argparse
+    import os
     parser = argparse.ArgumentParser(description="SG-38 original physical ThoughtEvent attribution integration")
     sub = parser.add_subparsers(dest="command", required=True)
     dev = sub.add_parser("run-development")
     dev.add_argument("--output-root", type=Path, required=True)
+    verify = sub.add_parser("verify-target")
+    verify.add_argument("--target", type=Path, required=True)
+    verify.add_argument("--project", type=Path, default=Path("."))
+    record = sub.add_parser("run-record")
+    record.add_argument("--target", type=Path, required=True)
+    record.add_argument("--output-root", type=Path, required=True)
+    record.add_argument("--project", type=Path, default=Path("."))
+    record.add_argument("--seed", type=int, required=True)
+    record.add_argument("--world", choices=WORLDS, required=True)
+    record.add_argument("--recoding", choices=RECODINGS, required=True)
+    record.add_argument("--arm", choices=ARMS, required=True)
+    assemble = sub.add_parser("assemble-formal")
+    assemble.add_argument("--target", type=Path, required=True)
+    assemble.add_argument("--output-root", type=Path, required=True)
+    assemble.add_argument("--project", type=Path, default=Path("."))
     args = parser.parse_args()
     if args.command == "run-development":
         report = run_development(output_root=args.output_root)
         print(json.dumps(report, ensure_ascii=False, indent=2))
+        return
+    if args.command == "verify-target":
+        print(json.dumps(verify_formal_target(target_path=args.target, project_root=args.project), ensure_ascii=False, indent=2))
+        return
+    if args.command == "run-record":
+        verification = verify_formal_target(target_path=args.target, project_root=args.project)
+        target = json.loads(args.target.read_text(encoding="utf-8"))
+        p = _parameters_from_formal_target(target)
+        if int(args.seed) not in p.seeds:
+            raise ValueError("SG-38 run-record seed is outside frozen formal target")
+        key = _record_key(int(args.seed), args.world, args.recoding, args.arm)
+        path = args.output_root / "records" / f"{key}.json"
+        runtime_dir = args.output_root / "runtime" / key
+        result = _run_record(
+            seed=int(args.seed), world=args.world, recoding=args.recoding, arm=args.arm, runtime_dir=runtime_dir, p=p
+        )
+        _write_json(path, result)
+        print(json.dumps({"key": key, "target_sha256": verification["target_sha256"]}, ensure_ascii=False))
+        return
+    if args.command == "assemble-formal":
+        report, assessment, execution = assemble_formal(
+            target_path=args.target, output_root=args.output_root, project_root=args.project
+        )
+        print(json.dumps({"report": report, "assessment": assessment, "execution": execution}, ensure_ascii=False, indent=2))
+        return
 
 
 if __name__ == "__main__":

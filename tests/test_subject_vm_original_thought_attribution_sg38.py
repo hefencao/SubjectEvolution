@@ -78,3 +78,14 @@ def test_sg38_v2_frozen_development_closes_original_physical_chain():
                 assert recoding["qualified_development"] is True
                 assert recoding["gates"]["pre_delayed_value_carrier_isolated"] is True
                 assert recoding["gates"]["no_selector_shortcut"] is True
+
+
+def test_sg38_formal_strength_reuses_sg30_contract():
+    from se.experiments.subject_vm_original_thought_attribution_sg38 import FormalCriteria
+    criteria = FormalCriteria()
+    criteria.validate()
+    assert criteria.causal_gain_floor == 0.20
+    assert criteria.attribution_margin_floor == 0.15
+    assert criteria.causal_edge_alignment_floor == 0.25
+    assert criteria.noncausal_gain_abs_ceiling == 0.20
+    assert criteria.required_source_count == 7

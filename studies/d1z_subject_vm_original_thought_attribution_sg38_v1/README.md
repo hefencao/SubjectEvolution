@@ -73,3 +73,9 @@ v1 shortcut diagnosis 后，实际 body-state `energy/integrity` 都被发现存
 ## development v2 result
 
 修正 carrier shortcut 后，`2 seed × 2 physical causal world × 2 custody recoding × 5 arm = 40 records` 完整通过 development 可识别性门：2/2 source、8/8 intact world×recoding 的 physical ground truth / Thought ancestry / pre-delayed-write isolation / causal physical gain / causal edge alignment / recall/value/write controls均健康。该结果只授权冻结 formal；不能用2个 development seed资格化主实验。formal 核心阈值复用 SG-30 frozen strength，不按 v2 数值回调。
+
+## formal preregistration contract
+
+Formal 不改变 development 物理链。8 个全新 source，每 source必须同时通过 `2 physical causal world × 2 custody recoding`。核心强度直接复用 SG-30 frozen attribution thresholds，而不是按 SG-38 development 数值调门：causal physical gain `>=0.20`、attribution margin `>=0.15`、causal edge alignment `>=0.25`、`|noncausal physical gain|<=0.20`、pair Action fraction `>=0.98`；最终要求 `7/8` source。
+
+SG-38 额外要求：physical conditioning ground truth exact；causal Thought ancestry存在；pre-delayed write exact0；causal-recall-cut gain<=0.15且retained edge exact0；noncausal-recall-cut仍达到 causal gain/edge正式 floor；zero-value gain<=0.15且edge exact0；plasticity-write-cut gain与edge exact0；ordinary custody owner负责行为显化。positive 只资格 controlled-value 下的原始物理 ThoughtEvent 分层归因闭环，不资格 evolved value 或 arbitrary event-id attribution。
