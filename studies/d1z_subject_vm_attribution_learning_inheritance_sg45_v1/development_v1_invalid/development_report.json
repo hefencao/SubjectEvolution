@@ -1,0 +1,205 @@
+{
+  "schema": "se-subject-vm-attribution-learning-inheritance-sg45-development-v1",
+  "status": "DEVELOPMENT-COMPLETE",
+  "parameters": {
+    "seeds": [
+      45001,
+      45002
+    ],
+    "training_episodes": 48,
+    "probe_draws": 24
+  },
+  "source_count": 2,
+  "qualified_development_sources": 0,
+  "sources": [
+    {
+      "seed": 45001,
+      "qualified_development": false,
+      "combinations": [
+        {
+          "child_world": "exposure-causal",
+          "parent_world": "defense-causal",
+          "recoding": "rest-contained",
+          "qualified_development": false,
+          "gates": {
+            "parent_learned_before_birth": true,
+            "structure_exact_inherited": true,
+            "learned_content_reset": true,
+            "dynamic_eligibility_reset": true,
+            "thought_history_reset": true,
+            "child_physical_ground_truth": true,
+            "child_relearns_causal_edge": true,
+            "child_relearns_causal_behavior": true,
+            "write_cut_retained_edge_zero": true,
+            "write_cut_behavior_zero": false
+          },
+          "intact_child": {
+            "causal_edge_alignment": 0.3976140320301056,
+            "causal_contained_gain": 0.41666666666666663
+          }
+        },
+        {
+          "child_world": "exposure-causal",
+          "parent_world": "defense-causal",
+          "recoding": "signal-contained",
+          "qualified_development": false,
+          "gates": {
+            "parent_learned_before_birth": true,
+            "structure_exact_inherited": true,
+            "learned_content_reset": true,
+            "dynamic_eligibility_reset": true,
+            "thought_history_reset": true,
+            "child_physical_ground_truth": true,
+            "child_relearns_causal_edge": false,
+            "child_relearns_causal_behavior": false,
+            "write_cut_retained_edge_zero": true,
+            "write_cut_behavior_zero": false
+          },
+          "intact_child": {
+            "causal_edge_alignment": 0.2165936827659607,
+            "causal_contained_gain": 0.125
+          }
+        },
+        {
+          "child_world": "defense-causal",
+          "parent_world": "exposure-causal",
+          "recoding": "rest-contained",
+          "qualified_development": false,
+          "gates": {
+            "parent_learned_before_birth": true,
+            "structure_exact_inherited": true,
+            "learned_content_reset": true,
+            "dynamic_eligibility_reset": true,
+            "thought_history_reset": true,
+            "child_physical_ground_truth": true,
+            "child_relearns_causal_edge": true,
+            "child_relearns_causal_behavior": true,
+            "write_cut_retained_edge_zero": true,
+            "write_cut_behavior_zero": false
+          },
+          "intact_child": {
+            "causal_edge_alignment": 0.5093414187431335,
+            "causal_contained_gain": 0.5
+          }
+        },
+        {
+          "child_world": "defense-causal",
+          "parent_world": "exposure-causal",
+          "recoding": "signal-contained",
+          "qualified_development": false,
+          "gates": {
+            "parent_learned_before_birth": true,
+            "structure_exact_inherited": true,
+            "learned_content_reset": true,
+            "dynamic_eligibility_reset": true,
+            "thought_history_reset": true,
+            "child_physical_ground_truth": true,
+            "child_relearns_causal_edge": true,
+            "child_relearns_causal_behavior": true,
+            "write_cut_retained_edge_zero": true,
+            "write_cut_behavior_zero": false
+          },
+          "intact_child": {
+            "causal_edge_alignment": 0.3193456530570984,
+            "causal_contained_gain": 0.29166666666666663
+          }
+        }
+      ]
+    },
+    {
+      "seed": 45002,
+      "qualified_development": false,
+      "combinations": [
+        {
+          "child_world": "exposure-causal",
+          "parent_world": "defense-causal",
+          "recoding": "rest-contained",
+          "qualified_development": false,
+          "gates": {
+            "parent_learned_before_birth": true,
+            "structure_exact_inherited": true,
+            "learned_content_reset": true,
+            "dynamic_eligibility_reset": true,
+            "thought_history_reset": true,
+            "child_physical_ground_truth": true,
+            "child_relearns_causal_edge": true,
+            "child_relearns_causal_behavior": true,
+            "write_cut_retained_edge_zero": true,
+            "write_cut_behavior_zero": false
+          },
+          "intact_child": {
+            "causal_edge_alignment": 0.34036821126937866,
+            "causal_contained_gain": 0.33333333333333326
+          }
+        },
+        {
+          "child_world": "exposure-causal",
+          "parent_world": "defense-causal",
+          "recoding": "signal-contained",
+          "qualified_development": false,
+          "gates": {
+            "parent_learned_before_birth": true,
+            "structure_exact_inherited": true,
+            "learned_content_reset": true,
+            "dynamic_eligibility_reset": true,
+            "thought_history_reset": true,
+            "child_physical_ground_truth": true,
+            "child_relearns_causal_edge": true,
+            "child_relearns_causal_behavior": true,
+            "write_cut_retained_edge_zero": true,
+            "write_cut_behavior_zero": false
+          },
+          "intact_child": {
+            "causal_edge_alignment": 0.42307591438293457,
+            "causal_contained_gain": 0.5
+          }
+        },
+        {
+          "child_world": "defense-causal",
+          "parent_world": "exposure-causal",
+          "recoding": "rest-contained",
+          "qualified_development": true,
+          "gates": {
+            "parent_learned_before_birth": true,
+            "structure_exact_inherited": true,
+            "learned_content_reset": true,
+            "dynamic_eligibility_reset": true,
+            "thought_history_reset": true,
+            "child_physical_ground_truth": true,
+            "child_relearns_causal_edge": true,
+            "child_relearns_causal_behavior": true,
+            "write_cut_retained_edge_zero": true,
+            "write_cut_behavior_zero": true
+          },
+          "intact_child": {
+            "causal_edge_alignment": 0.4748777151107788,
+            "causal_contained_gain": 0.375
+          }
+        },
+        {
+          "child_world": "defense-causal",
+          "parent_world": "exposure-causal",
+          "recoding": "signal-contained",
+          "qualified_development": false,
+          "gates": {
+            "parent_learned_before_birth": true,
+            "structure_exact_inherited": true,
+            "learned_content_reset": true,
+            "dynamic_eligibility_reset": true,
+            "thought_history_reset": true,
+            "child_physical_ground_truth": true,
+            "child_relearns_causal_edge": true,
+            "child_relearns_causal_behavior": true,
+            "write_cut_retained_edge_zero": true,
+            "write_cut_behavior_zero": false
+          },
+          "intact_child": {
+            "causal_edge_alignment": 0.4992600977420807,
+            "causal_contained_gain": 0.5
+          }
+        }
+      ]
+    }
+  ],
+  "claim_boundary": "development only; qualifies at most non-Lamarckian inheritance of attribution-learning capacity, not ecological selection or inherited learned content"
+}

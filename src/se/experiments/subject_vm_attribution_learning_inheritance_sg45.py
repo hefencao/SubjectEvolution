@@ -93,7 +93,7 @@ def _set_pair_policy(sim: Simulation, *, responder: int) -> None:
 
 
 def _train(sim: Simulation, *, responder: int, requester: int, object_index: int, world: str, recoding: str, arm: str, namespace: str, p: SG38Parameters) -> dict[str, Any]:
-    pre={stage:_probe_distribution(sim,responder=responder,requester=requester,object_index=object_index,stage=stage,recoding=recoding,namespace=f"{namespace}|pre|{world}|{recoding}",runtime_dir=Path(sim.output_dir)/f"{namespace}_probe_pre",p=p) for stage in (EARLY_STAGE,LATE_STAGE)}
+    pre={stage:_probe_distribution(sim,responder=responder,requester=requester,object_index=object_index,stage=stage,recoding=recoding,namespace=f"{namespace}|{world}|{recoding}",runtime_dir=Path(sim.output_dir)/f"{namespace}_probe_pre",p=p) for stage in (EARLY_STAGE,LATE_STAGE)}
     ground=True; thought=True; prewrite=True
     for episode in range(p.training_episodes):
         _reset_episode(sim,responder=responder,requester=requester,object_index=object_index,p=p)
@@ -121,7 +121,7 @@ def _train(sim: Simulation, *, responder: int, requester: int, object_index: int
         loss=float(attack["settled_amount"])>0.0
         _commit_existence_feedback(sim,responder=responder,event_id=_event_id(int(sim.cfg.run.seed),recoding,namespace,world,episode,"existence"),loss=loss,settled_amount=float(attack["settled_amount"]),p=p)
         _feedback_step(sim,responder=responder,arm=("plasticity-write-cut" if arm=="child-write-cut" else "intact"),p=p)
-    post={stage:_probe_distribution(sim,responder=responder,requester=requester,object_index=object_index,stage=stage,recoding=recoding,namespace=f"{namespace}|post|{world}|{recoding}",runtime_dir=Path(sim.output_dir)/f"{namespace}_probe_post",p=p) for stage in (EARLY_STAGE,LATE_STAGE)}
+    post={stage:_probe_distribution(sim,responder=responder,requester=requester,object_index=object_index,stage=stage,recoding=recoding,namespace=f"{namespace}|{world}|{recoding}",runtime_dir=Path(sim.output_dir)/f"{namespace}_probe_post",p=p) for stage in (EARLY_STAGE,LATE_STAGE)}
     st=sim.subject_vm.storage; learned=st.edge_learned_forward_gate_delta[responder,:4].astype(np.float64)
     contained_node=ACTION_NODE_A if _contained_action(recoding)==int(Action.REST) else ACTION_NODE_B
     exposed_node=ACTION_NODE_B if contained_node==ACTION_NODE_A else ACTION_NODE_A

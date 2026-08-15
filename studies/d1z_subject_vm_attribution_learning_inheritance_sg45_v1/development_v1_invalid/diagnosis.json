@@ -1,0 +1,60 @@
+{
+  "schema": "se-sg45-development-v1-unpaired-probe-diagnosis-v1",
+  "status": "DEVELOPMENT-INVALIDATED-UNPAIRED-PROBE-SCHEDULE",
+  "write_cut_record_count": 8,
+  "all_write_cut_edges_exact_zero": true,
+  "write_cut_physical_gains": [
+    0.125,
+    -0.25,
+    -0.04166666666666674,
+    -0.20833333333333337,
+    0.0,
+    -0.041666666666666685,
+    -0.08333333333333337,
+    -0.08333333333333331
+  ],
+  "root_cause": "SG-45 helper used different pre/post probe namespaces, unlike frozen SG-38 paired probe schedule; physical gain therefore contains probe sampling drift even when retained learned edge is exact zero",
+  "scientific_negative_allowed": false,
+  "records": [
+    {
+      "record": "45001__defense-causal__rest-contained__child-write-cut.json",
+      "causal_edge_alignment": 0.0,
+      "causal_contained_gain": 0.125
+    },
+    {
+      "record": "45001__defense-causal__signal-contained__child-write-cut.json",
+      "causal_edge_alignment": 0.0,
+      "causal_contained_gain": -0.25
+    },
+    {
+      "record": "45001__exposure-causal__rest-contained__child-write-cut.json",
+      "causal_edge_alignment": 0.0,
+      "causal_contained_gain": -0.04166666666666674
+    },
+    {
+      "record": "45001__exposure-causal__signal-contained__child-write-cut.json",
+      "causal_edge_alignment": 0.0,
+      "causal_contained_gain": -0.20833333333333337
+    },
+    {
+      "record": "45002__defense-causal__rest-contained__child-write-cut.json",
+      "causal_edge_alignment": 0.0,
+      "causal_contained_gain": 0.0
+    },
+    {
+      "record": "45002__defense-causal__signal-contained__child-write-cut.json",
+      "causal_edge_alignment": 0.0,
+      "causal_contained_gain": -0.041666666666666685
+    },
+    {
+      "record": "45002__exposure-causal__rest-contained__child-write-cut.json",
+      "causal_edge_alignment": 0.0,
+      "causal_contained_gain": -0.08333333333333337
+    },
+    {
+      "record": "45002__exposure-causal__signal-contained__child-write-cut.json",
+      "causal_edge_alignment": 0.0,
+      "causal_contained_gain": -0.08333333333333331
+    }
+  ]
+}

@@ -16,3 +16,7 @@ SG-44 已资格 bounded distributed ThoughtEvent attribution。SG-45 不增加 p
 两套 Action recoding均跑；arms为 `intact` 与 `child-write-cut`。intact child必须重新达到 SG-44 基本 causal edge/physical floor；write-cut必须 retained edge/behavior gain归零。
 
 本门若通过，只资格“可遗传学习能力 + 不遗传具体 learned causal content + 子代自行重学”的 non-Lamarckian bridge。它不资格 ecological/catalytic selection，也不授权 learned-content genetic copy。
+
+## development v1 probe correction
+
+首次16-record执行发现 `child-write-cut` retained edge 8/8 exact0，但 physical pre/post gain漂移。根因是SG-45 helper误给pre/post probe使用不同namespace，破坏了SG-38原本的paired随机日程。v1冻结为 `DEVELOPMENT-INVALIDATED-UNPAIRED-PROBE-SCHEDULE`，不得解释为inheritance failure。修正只让同一subject/world/recoding的pre/post probe复用同namespace；不改任何scientific参数或birth/training路径。
