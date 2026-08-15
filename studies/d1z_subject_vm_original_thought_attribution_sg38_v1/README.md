@@ -25,7 +25,7 @@ SG-38 不执行 selected-locus write。`conditioning_custody_event_id` 只作为
 
 ## controlled value
 
-失去材料后，study world 对 responder 的真实 `energy` 扣除 `0.10`；该实际 physical delta 作为 Objective-Fact 进入一个固定 graph-owned modulation readout。没有 loss 时提交同 schedule 的 zero delta。
+失去材料后，study world 对 responder 的真实 `integrity` 扣除 `0.10`，保持“失去→存在性降低”的物理链；controlled-value readout 则只读取这次 ordinary object transfer 的**实际 settled material loss**，并在两个 ThoughtEvent之后延迟写入 `resolution_resource_delta[0]`。没有 loss 时提交同 schedule 的 zero delta。该 carrier 是实际物理转移量，不包含 causal stage、correct Action或write target。
 
 这是 value formation 隔离层：固定的只是 `energy delta → modulation`，不提供 causal stage、ThoughtEvent ID、correct Action 或 write target。positive 结果不能声称 evolved value。
 
@@ -65,3 +65,7 @@ Defense regression 进一步发现：late probe/decision 中为提供 nearby att
 完整 `2 seed × 2 world × 2 recoding × 5 arm = 40 record` 首轮 development **不得作为归因 negative**。`zero-value` 在 8/8 组合把 retained edge 压到0，但 `plasticity-write-cut` 在 0/8 组合归零；直接 trace 又显示，在 SG-38 显式 delayed existence feedback step 之前 edge learned delta 已经非零。根因是 controlled-value node 读取通用 `energy` Objective-Fact，而 ordinary Simulation 的 Action/物理成本也会改变同一坐标，因而产生非预期即时 value-bearing write。
 
 该结果冻结为 `DEVELOPMENT-INVALIDATED-VALUE-CARRIER-SHORTCUT`。下一 revision 只能隔离 Objective-Fact carrier并增加 pre-delayed-write audit；不得把这轮 0/2 qualified source解释成 attribution/network failure，也不得根据 intact effect 调 formal threshold。
+
+## development v2 carrier isolation
+
+v1 shortcut diagnosis 后，实际 body-state `energy/integrity` 都被发现存在 ordinary tick drift，因此不再用自然漂移 body state作为 controlled-value carrier。delayed“存在性降低”仍落实为真实 `integrity` debit，但 controlled-value node只读 actual settled material loss 的延迟 `resolution_resource_delta[0]`。攻击 amount 调整为实质 material loss以符合原始“失去物品”物理语义，而不是微量 trace displacement。每 episode 额外冻结 `pre_delayed_write_l1`：从 episode reset 到显式 delayed consequence 提交前，四条 attribution edge 不得产生任何 learned write；development gate要求 exact 0。

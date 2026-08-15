@@ -8,6 +8,7 @@ from se.experiments.subject_vm_original_thought_attribution_sg38 import (
     _contained_action,
     _exposed_action,
     _run_record,
+    CONTROLLED_LOSS_FEEDBACK_PORT,
 )
 from se.env.object_custody import ObjectCustodyTransition
 from se.policy import Action
@@ -53,3 +54,12 @@ def test_sg38_defense_world_keeps_thought_parent_strictly_earlier(tmp_path):
     assert record["causal_ground_truth_exact"] is True
     assert record["causal_thought_found"] is True
     assert record["causal_stage"] == "stage-b"
+
+
+def test_sg38_v2_isolates_delayed_material_loss_value_coordinate():
+    from se.experiments.subject_vm_unified_graph_delayed_learning_g0 import RESOURCE_DELTA_0_FEEDBACK_PORT
+    assert CONTROLLED_LOSS_FEEDBACK_PORT == RESOURCE_DELTA_0_FEEDBACK_PORT
+    source = Path("src/se/experiments/subject_vm_original_thought_attribution_sg38.py").read_text(encoding="utf-8")
+    assert '"pre_delayed_value_carrier_isolated"' in source
+    assert "existence_integrity_debit" in source
+    assert "actual-settled-material-loss" in source

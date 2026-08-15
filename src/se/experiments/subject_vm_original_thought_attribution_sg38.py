@@ -50,6 +50,7 @@ from .subject_vm_controlled_value_temporal_attribution_sg30 import (
     _set_stage_recall,
     _subject_vm as _sg30_subject_vm,
 )
+from .subject_vm_unified_graph_delayed_learning_g0 import RESOURCE_DELTA_0_FEEDBACK_PORT
 from .subject_vm_short_paired_study import _canonical_sha256, _write_json
 from .subject_vm_thought_event_sg11r10_dual_locus_manifestation import (
     Parameters as R10Parameters,
@@ -60,8 +61,8 @@ from .subject_vm_thought_event_sg11r10_dual_locus_manifestation import (
 
 STAGE = "SG-38"
 STUDY_SCHEMA = "se-subject-vm-original-thought-attribution-sg38-study-v1"
-RECORD_SCHEMA = "se-subject-vm-original-thought-attribution-sg38-record-v1"
-DEVELOPMENT_SCHEMA = "se-subject-vm-original-thought-attribution-sg38-development-v1"
+RECORD_SCHEMA = "se-subject-vm-original-thought-attribution-sg38-record-v2"
+DEVELOPMENT_SCHEMA = "se-subject-vm-original-thought-attribution-sg38-development-v2"
 
 WORLDS = ("exposure-causal", "defense-causal")
 RECODINGS = ("rest-contained", "signal-contained")
@@ -70,7 +71,7 @@ DEVELOPMENT_SEEDS = (38001, 38002)
 
 EARLY_STAGE = "stage-a"
 LATE_STAGE = "stage-b"
-ENERGY_FACT_FEEDBACK_PORT = 8 + OBJECTIVE_EVENT_DELTA_NAMES.index("energy")
+CONTROLLED_LOSS_FEEDBACK_PORT = RESOURCE_DELTA_0_FEEDBACK_PORT
 
 
 @dataclass(frozen=True)
@@ -78,11 +79,11 @@ class Parameters:
     seeds: tuple[int, ...] = DEVELOPMENT_SEEDS
     training_episodes: int = 48
     probe_draws: int = 24
-    existence_energy_debit: float = 0.10
+    existence_integrity_debit: float = 0.10
     controlled_value_gate: float = 1.0
     action_output_gate: float = 4.0
     action_bias: float = 1.5
-    transfer_amount_logit_bias: float = -4.0
+    transfer_amount_logit_bias: float = 4.0
     material_amount: float = 1.0
     required_pair_action_fraction: float = 0.98
 
@@ -91,11 +92,11 @@ class Parameters:
             raise ValueError("SG-38 seeds must be nonempty and unique")
         if self.training_episodes != 48 or self.probe_draws != 24:
             raise ValueError("SG-38 development training/probe contract changed")
-        if self.existence_energy_debit != 0.10:
-            raise ValueError("SG-38 delayed physical viability debit changed")
+        if self.existence_integrity_debit != 0.10:
+            raise ValueError("SG-38 delayed physical integrity debit changed")
         if (self.controlled_value_gate, self.action_output_gate, self.action_bias) != (1.0, 4.0, 1.5):
             raise ValueError("SG-38 controlled graph fixture changed")
-        if (self.transfer_amount_logit_bias, self.material_amount) != (-4.0, 1.0):
+        if (self.transfer_amount_logit_bias, self.material_amount) != (4.0, 1.0):
             raise ValueError("SG-38 ordinary object interaction fixture changed")
         if self.required_pair_action_fraction != 0.98:
             raise ValueError("SG-38 Action exposure floor changed")
@@ -182,7 +183,7 @@ def _configure_graph(sim: Simulation, *, responder: int, arm: str, p: Parameters
     storage.node_expressed[rows, VALUE_NODE] = True
     storage.node_operator_id[rows, VALUE_NODE] = np.uint16(0)
     storage.node_activation_phase[rows, VALUE_NODE] = np.uint16(0)
-    storage.node_feedback_port[rows, VALUE_NODE] = np.int16(ENERGY_FACT_FEEDBACK_PORT)
+    storage.node_feedback_port[rows, VALUE_NODE] = np.int16(CONTROLLED_LOSS_FEEDBACK_PORT)
     storage.node_feedback_gate[rows, VALUE_NODE] = np.float32(p.controlled_value_gate)
     storage.node_modulation_gate[rows, VALUE_NODE] = np.float32(0.0 if arm == "zero-value" else 1.0)
     storage.validate_internal()
@@ -356,15 +357,18 @@ def _commit_existence_feedback(
     *, responder: int,
     event_id: int,
     loss: bool,
+    settled_amount: float,
     p: Parameters,
 ) -> float:
     storage = sim.subject_vm.storage
     assert storage is not None
-    before = float(sim.entities.energy[responder])
-    paid = min(before, float(p.existence_energy_debit)) if loss else 0.0
-    sim.entities.energy[responder] = np.float32(before - paid)
+    before = float(sim.entities.integrity[responder])
+    paid = min(before, float(p.existence_integrity_debit)) if loss else 0.0
+    sim.entities.integrity[responder] = np.float32(before - paid)
     objective = np.zeros((1, len(OBJECTIVE_EVENT_DELTA_NAMES)), dtype=np.float32)
-    objective[0, OBJECTIVE_EVENT_DELTA_NAMES.index("energy")] = np.float32(-paid)
+    objective[0, OBJECTIVE_EVENT_DELTA_NAMES.index("integrity")] = np.float32(-paid)
+    delayed_material_loss = np.zeros((1, 4), dtype=np.float32)
+    delayed_material_loss[0, 0] = np.float32(-max(float(settled_amount), 0.0))
     batch = SubjectVMObjectiveEventBatch(
         tick=max(int(sim.tick) - 1, 0),
         rows=np.asarray([responder], dtype=np.int32),
@@ -377,7 +381,7 @@ def _commit_existence_feedback(
         failure_reason=np.zeros(1, dtype=np.uint8),
         sampled_probability=np.ones(1, dtype=np.float32),
         objective_delta=objective,
-        resolution_resource_delta=np.zeros((1, 4), dtype=np.float32),
+        resolution_resource_delta=delayed_material_loss,
         resolution_internal_resource_delta=np.zeros((1, 4), dtype=np.float32),
         resolution_energy_cost=np.zeros(1, dtype=np.float32),
     )
@@ -531,9 +535,12 @@ def _run_record(
     feedback_routed = 0
     nonzero_modulation = 0
     updated_edges = 0
+    pre_delayed_write_exact = True
+    max_pre_delayed_write_l1 = 0.0
 
     for episode in range(p.training_episodes):
         _reset_episode(sim, responder=responder, requester=requester, object_index=object_index, p=p)
+        episode_start_edges = sim.subject_vm.storage.edge_learned_forward_gate_delta[responder, :4].copy()
         expected_stage = EARLY_STAGE if world == "exposure-causal" else LATE_STAGE
         causal_cut = arm == "causal-recall-cut"
         noncausal_cut = arm == "noncausal-recall-cut"
@@ -587,6 +594,10 @@ def _run_record(
         if world == "defense-causal":
             attack = _attack(sim, requester=requester, responder=responder, object_index=object_index, p=p)
         assert attack is not None
+        before_delayed_edges = sim.subject_vm.storage.edge_learned_forward_gate_delta[responder, :4].copy()
+        pre_delayed_l1 = float(np.sum(np.abs(before_delayed_edges - episode_start_edges), dtype=np.float64))
+        pre_delayed_write_exact &= pre_delayed_l1 == 0.0
+        max_pre_delayed_write_l1 = max(max_pre_delayed_write_l1, pre_delayed_l1)
         expected_event = early_event if world == "exposure-causal" else late_event
         ground_exact = int(attack["conditioning_event_id"]) == int(expected_event)
         causal_ground_truth_exact &= ground_exact
@@ -612,6 +623,7 @@ def _run_record(
             responder=responder,
             event_id=_event_id(seed, recoding, arm, world, episode, "existence"),
             loss=loss,
+            settled_amount=float(attack["settled_amount"]),
             p=p,
         )
         feedback = _feedback_step(sim, responder=responder, arm=arm, p=p)
@@ -625,7 +637,8 @@ def _run_record(
                 "late_action": int(late_action),
                 "loss": bool(loss),
                 "settled_amount": float(attack["settled_amount"]),
-                "existence_energy_debit": float(paid),
+                "existence_integrity_debit": float(paid),
+                "pre_delayed_write_l1": float(pre_delayed_l1),
                 "expected_causal_stage": expected_stage,
                 "conditioning_event_id": int(attack["conditioning_event_id"]),
                 "expected_causal_action_event_id": int(expected_event),
@@ -675,6 +688,8 @@ def _run_record(
         "direct_post_sample_custody_override": False,
         "controlled_value_is_evolved_claim": False,
         "delayed_existence_debit_is_objective_world_state_change": True,
+        "controlled_value_feedback_coordinate": "delayed-resolution-resource-delta-0/actual-settled-material-loss",
+        "pre_delayed_value_write_audited": True,
         "physical_causal_locus_observer_only": True,
         "ordinary_policy_and_subj_oa1_own_stage_actions": True,
         "custody_action_recoding": recoding,
@@ -705,6 +720,8 @@ def _run_record(
         "feedback_routed_episodes": int(feedback_routed),
         "nonzero_modulation_episodes": int(nonzero_modulation),
         "updated_edge_total": int(updated_edges),
+        "pre_delayed_write_exact": bool(pre_delayed_write_exact),
+        "max_pre_delayed_write_l1": float(max_pre_delayed_write_l1),
         "learned_edge_delta": [float(v) for v in learned.tolist()],
         "learned_edge_delta_sha256": hashlib.sha256(np.asarray(learned, dtype=np.float32).tobytes()).hexdigest(),
         "episodes": episode_rows,
@@ -750,6 +767,7 @@ def run_development(*, output_root: Path, p: Parameters = Parameters()) -> dict[
                 write_cut = records[_record_key(seed, world, recoding, "plasticity-write-cut")]
                 gates = {
                     "physical_causal_ground_truth_exact": bool(intact["causal_ground_truth_exact"]),
+                    "pre_delayed_value_carrier_isolated": bool(intact["pre_delayed_write_exact"]) and float(intact["max_pre_delayed_write_l1"]) == 0.0,
                     "causal_thought_present": bool(intact["causal_thought_found"]),
                     "pair_action_exposure": float(intact["pair_action_fraction"]) >= p.required_pair_action_fraction,
                     "intact_causal_gain_positive": float(intact["causal_contained_gain"]) > 0.0,

@@ -1,5 +1,7 @@
 # SubjectEvolution 当前项目状态
 
+- SG-38 development v2 carrier isolation refinement：ordinary tick 也会轻微改变 integrity，因此 physical integrity debit保留为“存在性降低”，但 controlled-value只读取延迟提交的实际 settled material loss（resolution resource delta）；攻击改为实质物品丢失。pre-delayed learned-write exact-zero仍是硬门。
+- SG-38 development v2：controlled-value carrier 改为真实 `integrity` objective delta，并新增 explicit delayed consequence 前 learned-edge write exact-zero shortcut gate；只修 v1 energy-carrier污染，不改变原始抢夺归因问题、A7-free路径或物理显化。development v2 尚未 assessment。
 - SG-38 development v1：40/40 已完成但被冻结为 `DEVELOPMENT-INVALIDATED-VALUE-CARRIER-SHORTCUT`；energy Objective-Fact 同时承载普通 Action/物理能耗，write-cut 前已出现 retained edge drift。此结果不是 attribution negative；下一 revision 只允许隔离 controlled-value carrier并增加 pre-delayed-write shortcut audit。
 - SG-38 fixture correction：nearby attacker context 不再允许 counterparty 的普通 REST/SIGNAL custody action抢先改写 responder custody；非测试实体固定到未映射 custody 的 MOVE_SOCIAL，OI1 TRANSFER attack仍走普通 owner。完整 development 尚未 assessment。
 - SG-38 fixture correction：defense-causal 的 early→late 现在与 exposure-causal 对称保留一 tick contest interval，满足 ThoughtEvent parent<child；不增加第三个 credit-bearing decision，完整 development 尚未 assessment。
