@@ -15,3 +15,9 @@ SG-34 已资格化 controlled `1/48` rare **founder-state** lineage gradient；S
 - 每source 8个独立ordinary-birth placements；development seeds `36001,36002`；每次注入后继续300 tick。
 
 本门不声明static-positive为correct value。static±只复用SG-34已冻结的诊断坐标，问题是SG-34 founder-state rare gradient是否在**自然 newborn lifecycle state**仍可测。development不冻结formal threshold。
+
+## Development result
+
+状态：`DEVELOPMENT-READY-FOR-FORMAL-BIRTH-STATE-BRIDGE`。48/48 arms、16/16 matched birth placements全部通过pre-injection full-state SHA与body-state exact guard；两个source的neutral newborn各有4/8 placements进入ordinary reproduction eligibility，实际attempt placements为4/8与3/8，因此bridge具备可测exposure。
+
+Development方向不稳定：source-level static-positive vs neutral mean final effect约为 `+0.15495 / -0.15035`；不得据此调sign、placement或lifecycle。下一步只允许按预登记formal跨独立source判断，且必须把exposure qualification与lineage ordering分开。
