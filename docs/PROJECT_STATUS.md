@@ -1,5 +1,6 @@
 # SubjectEvolution 当前项目状态
 
+- SG-45 formal gate 已预登记：8个全新source×2 child causal worlds×2 recodings×intact/write-cut=64 records；每source四组合都必须满足 ordinary structure inheritance、learned/eligibility/Thought history birth reset、child causal edge≥0.25、physical gain≥0.20、write-cut exact0，最终7/8 source。gate复用SG-44 floors，不根据development弱组合调阈值；formal seed/target尚未冻结。
 - SG-45 development v2 16/16 已回收并由 frozen authority assembler byte-exact 重组：8/8 birth/reset/structure/write-cut ownership组合健康，child physical causal gain 8/8过 `0.20`，causal edge 7/8过 `0.25`；唯一未过为 seed45001/exposure-causal/signal-contained edge=`0.216594`，其physical gain=`0.25`且其余门全过。状态 `DEVELOPMENT-MIXED-RELEARNING-STRENGTH-BIRTH-SEMANTICS-HEALTHY`；不降floor、不加episode，下一步全新8-source formal决定 non-Lamarckian attribution-learning capacity inheritance 是否稳定。
 - Exact Patch Replay 灾备保护：fresh SG-44 authority 在 replay 时因7755 loose objects触发Git auto-GC，导致旧reflog引用对象被prune、replay后fsck missing-object。Replay runner现对全部Git命令显式使用 `gc.auto=0`；fresh replay验收要求loose历史对象不被自动清理且fsck clean。该改动只影响恢复工具，不改变scientific runtime。
 - SG-45 development-ready：owner audit/prereg与paired-probe修正已冻结。远端v2仅完成3/16后出现执行吞吐失真，partial records明确不作为evidence；scientific contract保持2 seeds×2 child causal worlds×2 recodings×2 arms=16 records、parent/child各48 episodes。已提供fresh-process + /tmp scratch + no-pipe本地整轮operator；development结果回来前不进入catalytic selection。

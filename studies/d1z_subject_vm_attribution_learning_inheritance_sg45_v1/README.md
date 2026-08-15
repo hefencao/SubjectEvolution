@@ -27,3 +27,9 @@ SG-44 已资格 bounded distributed ThoughtEvent attribution。SG-45 不增加 p
 ## development v2 result
 
 用户本地16/16 records已回收，frozen authority assembler独立重组与上传report byte-exact。8/8 birth/reset/structure/write-cut ownership组合健康；child physical relearning 8/8过 `0.20` floor，causal edge 7/8过 `0.25` floor。唯一未过为 `45001 / exposure-causal / signal-contained` edge=`0.216594`，但physical gain=`0.25`且其余ownership gates全过。状态冻结为 `DEVELOPMENT-MIXED-RELEARNING-STRENGTH-BIRTH-SEMANTICS-HEALTHY`：不调floor、不补训练；下一步用全新8-source formal判断跨source稳定性。
+
+## formal preregistration gate
+
+Formal只判断 development 已经暴露的跨source稳定性，不修改birth或learning owner。8个全新source × 2 child causal worlds × 2 recodings × intact/write-cut = 64 records。每source四个 intact combination必须同时满足：parent birth前确有learned content、structure exact inherited、child learned delta / dynamic eligibility / ThoughtEvent history exact reset、child physical causal ground truth健康、child causal edge `>=0.25`、physical gain `>=0.20`；matched child-write-cut retained edge / behavior gain exact0。最终要求 `7/8` source。
+
+该gate复用SG-44 causal floors，不按SG-45 development唯一 `0.216594` 弱组合回调。positive最多资格 non-Lamarckian inheritance of attribution-learning capacity，不资格 ecological/catalytic selection或acquired-content inheritance。

@@ -41,3 +41,11 @@ def test_sg45_frozen_development_v2_preserves_birth_ownership_and_mixed_relearni
         assert g['write_cut_retained_edge_zero']
         assert g['write_cut_behavior_zero']
     assert sum(c['gates']['child_relearns_causal_edge'] for c in combos) == 7
+
+
+def test_sg45_formal_gate_reuses_sg44_causal_floors_without_lamarckian_copy():
+    from se.experiments.subject_vm_attribution_learning_inheritance_formal_sg45 import FormalCriteria
+    c=FormalCriteria(); c.validate()
+    assert c.child_causal_edge_floor == 0.25
+    assert c.child_causal_behavior_floor == 0.20
+    assert c.required_source_count == 7
