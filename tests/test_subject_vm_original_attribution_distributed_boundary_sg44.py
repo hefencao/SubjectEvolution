@@ -37,3 +37,11 @@ def test_sg44_stage_authority_defers_prediction_layer() -> None:
     text=Path('docs/迭代/v0.193_归因能力边界与预测泛化阶段分层.md').read_text(encoding='utf-8')
     assert '显式 prediction layer 暂不进入 ATTR-01' in text
     assert '泛化学习 + 拓扑结构' in text
+
+
+def test_sg44_formal_runner_is_direct_full_rerun_and_no_pipe() -> None:
+    source=Path('studies/d1z_subject_vm_original_attribution_distributed_boundary_sg44_v1/run_formal_fresh_processes.py').read_text(encoding='utf-8')
+    assert 'requires an empty output-root' in source
+    assert 'stderr=logh' in source
+    assert 'stderr=subprocess.PIPE' not in source
+    assert 'tempfile.mkdtemp' in source

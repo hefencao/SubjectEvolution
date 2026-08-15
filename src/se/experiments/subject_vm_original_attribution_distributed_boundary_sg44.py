@@ -228,6 +228,24 @@ def _raw_combo_controls(record: dict[str, Any], controls: dict[str, dict[str, An
     }
 
 
+def _sg38_fixture_parameters() -> dict[str, Any]:
+    payload = asdict(sg38.Parameters(seeds=(1,)))
+    payload.pop("seeds", None)
+    return payload
+
+
+def run_formal_record(*, target_path: Path, project_root: Path, seed: int, world: str, recoding: str, arm: str, runtime_dir: Path) -> dict[str, Any]:
+    target = json.loads(target_path.read_text(encoding="utf-8"))
+    verify_formal_target(target_path=target_path, project_root=project_root)
+    if int(seed) not in tuple(int(v) for v in target["formal_seeds"]):
+        raise ValueError("SG-44 record seed outside frozen target")
+    p = sg38.Parameters(seeds=(int(seed),), **dict(target["sg38_parameters"]))
+    p.validate()
+    return sg38._run_record(
+        seed=int(seed), world=world, recoding=recoding, arm=arm, runtime_dir=runtime_dir, p=p
+    )
+
+
 def verify_formal_target(*, target_path: Path, project_root: Path = Path(".")) -> dict[str, Any]:
     target = json.loads(target_path.read_text(encoding="utf-8"))
     if target.get("schema") != FORMAL_TARGET_SCHEMA:
@@ -236,6 +254,8 @@ def verify_formal_target(*, target_path: Path, project_root: Path = Path(".")) -
     if len(seeds) != 8 or len(set(seeds)) != 8:
         raise ValueError("SG-44 requires eight unique formal seeds")
     criteria = FormalCriteria(**target["criteria"]); criteria.validate()
+    if dict(target.get("sg38_parameters", {})) != _sg38_fixture_parameters():
+        raise ValueError("SG-44 SG-38 fixture parameter identity mismatch")
     bindings = target["bindings"]
     expected = {
         "sg44_source_sha256": project_root / "src/se/experiments/subject_vm_original_attribution_distributed_boundary_sg44.py",
@@ -301,12 +321,18 @@ def main() -> None:
     sub=parser.add_subparsers(dest="cmd",required=True)
     o=sub.add_parser("build-observer"); o.add_argument("--output",type=Path,required=True)
     v=sub.add_parser("verify-target"); v.add_argument("--target",type=Path,required=True); v.add_argument("--project",type=Path,default=Path("."))
+    r=sub.add_parser("run-record"); r.add_argument("--target",type=Path,required=True); r.add_argument("--project",type=Path,default=Path(".")); r.add_argument("--seed",type=int,required=True); r.add_argument("--world",choices=WORLDS,required=True); r.add_argument("--recoding",choices=RECODINGS,required=True); r.add_argument("--arm",choices=ARMS,required=True); r.add_argument("--runtime-dir",type=Path,required=True); r.add_argument("--output",type=Path,required=True)
     a=sub.add_parser("assemble-formal"); a.add_argument("--target",type=Path,required=True); a.add_argument("--record-dir",type=Path,required=True); a.add_argument("--output-root",type=Path,required=True); a.add_argument("--project",type=Path,default=Path("."))
     args=parser.parse_args()
     if args.cmd=="build-observer":
         d=build_observer(); _write_json(args.output,d); print(json.dumps(d,ensure_ascii=False,indent=2)); return
     if args.cmd=="verify-target":
         print(json.dumps(verify_formal_target(target_path=args.target,project_root=args.project),ensure_ascii=False,indent=2)); return
+    if args.cmd=="run-record":
+        d=run_formal_record(target_path=args.target,project_root=args.project,seed=args.seed,world=args.world,recoding=args.recoding,arm=args.arm,runtime_dir=args.runtime_dir)
+        _write_json(args.output,d)
+        print(json.dumps({"seed":args.seed,"world":args.world,"recoding":args.recoding,"arm":args.arm},ensure_ascii=False))
+        return
     report,assessment,execution=assemble_formal(target_path=args.target,record_dir=args.record_dir,output_root=args.output_root,project_root=args.project)
     print(json.dumps({"report":report,"assessment":assessment,"execution":execution},ensure_ascii=False,indent=2))
 
