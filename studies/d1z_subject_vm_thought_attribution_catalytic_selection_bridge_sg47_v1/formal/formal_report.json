@@ -1,0 +1,205 @@
+{
+  "schema": "se-subject-vm-thought-attribution-catalytic-selection-bridge-sg47-formal-report-v1",
+  "status": "FORMAL-COMPLETE",
+  "target_sha256": "f82b95121adf06cd129605b57ee81398de118ab8fafed9f515424dfd5d258bbb",
+  "source_count": 8,
+  "world_count": 16,
+  "mechanism_healthy_sources": 8,
+  "identity_selection_summary": {
+    "positive_final_alive_sources": 3,
+    "positive_cumulative_birth_sources": 3,
+    "positive_birth_pair_win_sources": 2,
+    "final_alive_median": -148.5,
+    "cumulative_birth_median": -1138.5,
+    "birth_pair_win_median": -8.5,
+    "final_alive_sum": 18,
+    "cumulative_birth_sum": -5332,
+    "birth_pair_win_sum": -46
+  },
+  "zero_content_selection_summary": {
+    "positive_final_alive_sources": 4,
+    "positive_cumulative_birth_sources": 3,
+    "positive_birth_pair_win_sources": 3,
+    "final_alive_median": -3.0,
+    "cumulative_birth_median": -38.0,
+    "birth_pair_win_median": -7.0,
+    "final_alive_sum": -35,
+    "cumulative_birth_sum": -155,
+    "birth_pair_win_sum": -26
+  },
+  "content_uplift_summary": {
+    "positive_final_alive_sources": 3,
+    "positive_cumulative_birth_sources": 2,
+    "positive_birth_pair_win_sources": 4,
+    "final_alive_median": -120.5,
+    "cumulative_birth_median": -991.5,
+    "birth_pair_win_median": 0.5,
+    "final_alive_sum": 53,
+    "cumulative_birth_sum": -5177,
+    "birth_pair_win_sum": -20
+  },
+  "sources": [
+    {
+      "seed": 925653737,
+      "mechanism_healthy": true,
+      "identity_selection": {
+        "final_alive": 104,
+        "births": 222,
+        "birth_pair_wins": -18
+      },
+      "zero_content_selection": {
+        "final_alive": 40,
+        "births": 227,
+        "birth_pair_wins": -5
+      },
+      "content_uplift": {
+        "final_alive": 64,
+        "births": -5,
+        "birth_pair_wins": -13
+      }
+    },
+    {
+      "seed": 1419800413,
+      "mechanism_healthy": true,
+      "identity_selection": {
+        "final_alive": -38,
+        "births": -4350,
+        "birth_pair_wins": -21
+      },
+      "zero_content_selection": {
+        "final_alive": 4,
+        "births": -24,
+        "birth_pair_wins": -12
+      },
+      "content_uplift": {
+        "final_alive": -42,
+        "births": -4326,
+        "birth_pair_wins": -9
+      }
+    },
+    {
+      "seed": 720468500,
+      "mechanism_healthy": true,
+      "identity_selection": {
+        "final_alive": -687,
+        "births": -7001,
+        "birth_pair_wins": -7
+      },
+      "zero_content_selection": {
+        "final_alive": 4,
+        "births": 80,
+        "birth_pair_wins": 10
+      },
+      "content_uplift": {
+        "final_alive": -691,
+        "births": -7081,
+        "birth_pair_wins": -17
+      }
+    },
+    {
+      "seed": 782296572,
+      "mechanism_healthy": true,
+      "identity_selection": {
+        "final_alive": 691,
+        "births": 4704,
+        "birth_pair_wins": -16
+      },
+      "zero_content_selection": {
+        "final_alive": 13,
+        "births": 60,
+        "birth_pair_wins": -25
+      },
+      "content_uplift": {
+        "final_alive": 678,
+        "births": 4644,
+        "birth_pair_wins": 9
+      }
+    },
+    {
+      "seed": 1134409684,
+      "mechanism_healthy": true,
+      "identity_selection": {
+        "final_alive": 950,
+        "births": 5568,
+        "birth_pair_wins": -6
+      },
+      "zero_content_selection": {
+        "final_alive": -10,
+        "births": -121,
+        "birth_pair_wins": -9
+      },
+      "content_uplift": {
+        "final_alive": 960,
+        "births": 5689,
+        "birth_pair_wins": 3
+      }
+    },
+    {
+      "seed": 464387591,
+      "mechanism_healthy": true,
+      "identity_selection": {
+        "final_alive": -377,
+        "births": -1433,
+        "birth_pair_wins": 16
+      },
+      "zero_content_selection": {
+        "final_alive": -15,
+        "births": -52,
+        "birth_pair_wins": 14
+      },
+      "content_uplift": {
+        "final_alive": -362,
+        "births": -1381,
+        "birth_pair_wins": 2
+      }
+    },
+    {
+      "seed": 1094526043,
+      "mechanism_healthy": true,
+      "identity_selection": {
+        "final_alive": -259,
+        "births": -844,
+        "birth_pair_wins": 16
+      },
+      "zero_content_selection": {
+        "final_alive": -60,
+        "births": -242,
+        "birth_pair_wins": 10
+      },
+      "content_uplift": {
+        "final_alive": -199,
+        "births": -602,
+        "birth_pair_wins": 6
+      }
+    },
+    {
+      "seed": 1628357252,
+      "mechanism_healthy": true,
+      "identity_selection": {
+        "final_alive": -366,
+        "births": -2198,
+        "birth_pair_wins": -10
+      },
+      "zero_content_selection": {
+        "final_alive": -11,
+        "births": -83,
+        "birth_pair_wins": -9
+      },
+      "content_uplift": {
+        "final_alive": -355,
+        "births": -2115,
+        "birth_pair_wins": -1
+      }
+    }
+  ],
+  "claim_boundary": {
+    "can_qualify": "relative ordinary-lifecycle selection advantage for lifetime plasticity when meaningful recalled Thought content is available, plus content-specific uplift over cost-matched zero-content control",
+    "shared_world_within_mode": true,
+    "selection_uses_only_ordinary_alive_birth_pair_outcomes": true,
+    "prediction_generalization_topology_layer_added": false,
+    "probe_fitness_used": false,
+    "causal_selector_used": false,
+    "lamarckian_acquired_content_inheritance": false,
+    "does_not_qualify": "general intelligence, prediction/generalization/topology, evolved value, Lamarckian knowledge inheritance, arbitrary open-ended causal reasoning"
+  }
+}

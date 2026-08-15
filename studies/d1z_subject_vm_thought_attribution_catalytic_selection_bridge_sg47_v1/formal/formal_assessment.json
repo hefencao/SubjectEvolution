@@ -1,0 +1,19 @@
+{
+  "schema": "se-subject-vm-thought-attribution-catalytic-selection-bridge-sg47-formal-assessment-v1",
+  "status": "NOT-QUALIFIED-THOUGHT-ATTRIBUTION-SHARED-WORLD-SELECTION-DIRECTION",
+  "qualified": false,
+  "mechanism_pass": true,
+  "identity_selection_pass": false,
+  "content_uplift_pass": false,
+  "target_sha256": "f82b95121adf06cd129605b57ee81398de118ab8fafed9f515424dfd5d258bbb",
+  "claim_boundary": {
+    "can_qualify": "relative ordinary-lifecycle selection advantage for lifetime plasticity when meaningful recalled Thought content is available, plus content-specific uplift over cost-matched zero-content control",
+    "shared_world_within_mode": true,
+    "selection_uses_only_ordinary_alive_birth_pair_outcomes": true,
+    "prediction_generalization_topology_layer_added": false,
+    "probe_fitness_used": false,
+    "causal_selector_used": false,
+    "lamarckian_acquired_content_inheritance": false,
+    "does_not_qualify": "general intelligence, prediction/generalization/topology, evolved value, Lamarckian knowledge inheritance, arbitrary open-ended causal reasoning"
+  }
+}

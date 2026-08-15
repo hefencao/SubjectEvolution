@@ -1,0 +1,25 @@
+{
+  "schema": "se-subject-vm-thought-attribution-catalytic-selection-bridge-sg47-formal-execution-v1",
+  "status": "COMPLETE",
+  "target_sha256": "f82b95121adf06cd129605b57ee81398de118ab8fafed9f515424dfd5d258bbb",
+  "expected_worlds": 16,
+  "completed_worlds": 16,
+  "record_keys": [
+    "925653737__identity",
+    "925653737__zero-content-control",
+    "1419800413__identity",
+    "1419800413__zero-content-control",
+    "720468500__identity",
+    "720468500__zero-content-control",
+    "782296572__identity",
+    "782296572__zero-content-control",
+    "1134409684__identity",
+    "1134409684__zero-content-control",
+    "464387591__identity",
+    "464387591__zero-content-control",
+    "1094526043__identity",
+    "1094526043__zero-content-control",
+    "1628357252__identity",
+    "1628357252__zero-content-control"
+  ]
+}
