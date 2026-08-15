@@ -54,3 +54,17 @@ def test_sg40_frozen_raw_wrapper_equivalence_audit():
     assert d["sg38_record_exact"] is True
     assert d["direct_sha256"] == d["wrapped_sha256"]
     assert d["component_wrapper_changes_raw_subject_path"] is False
+
+
+def test_sg40_frozen_development_rejects_centering_as_sufficient_fix():
+    d=json.loads(Path("studies/d1z_subject_vm_original_attribution_feedback_centering_sg40_v1/development_report.json").read_text(encoding="utf-8"))
+    assert d["record_count"] == 48
+    by={r["arm"]:r for r in d["summaries"]}
+    raw=by["raw-loss"]; centered=by["prior-mean-centered-loss"]
+    assert raw["causal_gain_floor_pass_count"] == centered["causal_gain_floor_pass_count"] == 8
+    assert raw["causal_edge_floor_pass_count"] == centered["causal_edge_floor_pass_count"] == 8
+    assert centered["mean_absolute_noncausal_edge_alignment"] > raw["mean_absolute_noncausal_edge_alignment"]
+    assert centered["mean_absolute_noncausal_physical_gain"] > raw["mean_absolute_noncausal_physical_gain"]
+    assert centered["noncausal_gain_bound_pass_count"] < raw["noncausal_gain_bound_pass_count"]
+    assert by["prior-mean-centered-noncausal-recall-cut"]["mean_absolute_noncausal_edge_alignment"] == 0.0
+    assert by["prior-mean-centered-write-cut"]["mean_causal_edge_alignment"] == 0.0

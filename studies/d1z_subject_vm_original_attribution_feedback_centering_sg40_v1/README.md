@@ -26,3 +26,9 @@ Development 固定新 seeds `40001,40002`，每条 record训练 `192` episodes�
 - `prior-mean-centered-write-cut`。
 
 共 `2×2×2×6=48` records。development不设新资格阈值，只复用 SG-38 frozen causal gain/edge、noncausal bound、margin作为描述性 pass-count，并报告 centered-vs-raw paired change。若 centered 抑制 noncausal spillover且保留 causal signal，只说明 feedback baseline **component sufficiency**；production runtime owner仍需独立资格。若不抑制，则不授权把 baseline写进runtime，继续审查 eligibility / update rule。
+
+## development result
+
+48/48 records完成。prior-mean centering确实把 controlled fact 变成双边信号，但**没有**抑制 noncausal spillover：raw→centered 的 mean absolute noncausal edge=`0.1956→0.3634`，physical gain=`0.3229→0.4792`；noncausal bound pass=`3/8→1/8`，attribution margin pass=`5/8→4/8`。同时 causal gain/edge仍为8/8过 SG-38 frozen floor，pre-delayed write仍8/8 exact；centered causal-recall-cut把 causal edge/gain归零，noncausal-recall-cut把 noncausal edge/gain归零，zero-value/write-cut也归零。
+
+因此 `strictly-prior feedback centering` 作为充分修复被 development 否定。它让 no-loss 产生反向信号，却也让 fixed-step plasticity 在更多 episode 上持续积分零均值噪声，随机游走更强。下一 component 才授权测试**feedback-count-only stochastic step normalization**；仍不得加入 causal stage/action selector，也不直接授权 learned-weight decay。

@@ -1,0 +1,207 @@
+{
+  "schema": "se-subject-vm-original-attribution-feedback-centering-sg40-development-v1",
+  "status": "DEVELOPMENT-COMPLETE-NO-FORMAL-CLAIM",
+  "seeds": [
+    40001,
+    40002
+  ],
+  "training_episodes": 192,
+  "worlds": [
+    "exposure-causal",
+    "defense-causal"
+  ],
+  "recodings": [
+    "rest-contained",
+    "signal-contained"
+  ],
+  "arms": [
+    "raw-loss",
+    "prior-mean-centered-loss",
+    "prior-mean-centered-causal-recall-cut",
+    "prior-mean-centered-noncausal-recall-cut",
+    "prior-mean-centered-zero-value",
+    "prior-mean-centered-write-cut"
+  ],
+  "record_count": 48,
+  "summaries": [
+    {
+      "arm": "raw-loss",
+      "combination_count": 8,
+      "mean_absolute_noncausal_edge_alignment": 0.19557164085563272,
+      "mean_absolute_noncausal_physical_gain": 0.3229166666666667,
+      "mean_causal_edge_alignment": 0.6278867051005363,
+      "mean_causal_physical_gain": 0.4166666666666667,
+      "causal_gain_floor_pass_count": 8,
+      "causal_edge_floor_pass_count": 8,
+      "noncausal_gain_bound_pass_count": 3,
+      "attribution_margin_pass_count": 5,
+      "pre_delayed_write_exact_count": 8,
+      "positive_centered_fact_total": 1300,
+      "negative_centered_fact_total": 225
+    },
+    {
+      "arm": "prior-mean-centered-loss",
+      "combination_count": 8,
+      "mean_absolute_noncausal_edge_alignment": 0.3634078335016966,
+      "mean_absolute_noncausal_physical_gain": 0.47916666666666663,
+      "mean_causal_edge_alignment": 0.6480027586221695,
+      "mean_causal_physical_gain": 0.421875,
+      "causal_gain_floor_pass_count": 8,
+      "causal_edge_floor_pass_count": 8,
+      "noncausal_gain_bound_pass_count": 1,
+      "attribution_margin_pass_count": 4,
+      "pre_delayed_write_exact_count": 8,
+      "positive_centered_fact_total": 1314,
+      "negative_centered_fact_total": 211
+    },
+    {
+      "arm": "prior-mean-centered-causal-recall-cut",
+      "combination_count": 8,
+      "mean_absolute_noncausal_edge_alignment": 0.35226363129913807,
+      "mean_absolute_noncausal_physical_gain": 0.45833333333333326,
+      "mean_causal_edge_alignment": 0.0,
+      "mean_causal_physical_gain": 0.0,
+      "causal_gain_floor_pass_count": 0,
+      "causal_edge_floor_pass_count": 0,
+      "noncausal_gain_bound_pass_count": 1,
+      "attribution_margin_pass_count": 5,
+      "pre_delayed_write_exact_count": 8,
+      "positive_centered_fact_total": 715,
+      "negative_centered_fact_total": 799
+    },
+    {
+      "arm": "prior-mean-centered-noncausal-recall-cut",
+      "combination_count": 8,
+      "mean_absolute_noncausal_edge_alignment": 0.0,
+      "mean_absolute_noncausal_physical_gain": 0.0,
+      "mean_causal_edge_alignment": 0.6480027586221695,
+      "mean_causal_physical_gain": 0.421875,
+      "causal_gain_floor_pass_count": 8,
+      "causal_edge_floor_pass_count": 8,
+      "noncausal_gain_bound_pass_count": 8,
+      "attribution_margin_pass_count": 8,
+      "pre_delayed_write_exact_count": 8,
+      "positive_centered_fact_total": 1314,
+      "negative_centered_fact_total": 211
+    },
+    {
+      "arm": "prior-mean-centered-zero-value",
+      "combination_count": 8,
+      "mean_absolute_noncausal_edge_alignment": 0.0,
+      "mean_absolute_noncausal_physical_gain": 0.0,
+      "mean_causal_edge_alignment": 0.0,
+      "mean_causal_physical_gain": 0.0,
+      "causal_gain_floor_pass_count": 0,
+      "causal_edge_floor_pass_count": 0,
+      "noncausal_gain_bound_pass_count": 8,
+      "attribution_margin_pass_count": 0,
+      "pre_delayed_write_exact_count": 8,
+      "positive_centered_fact_total": 715,
+      "negative_centered_fact_total": 799
+    },
+    {
+      "arm": "prior-mean-centered-write-cut",
+      "combination_count": 8,
+      "mean_absolute_noncausal_edge_alignment": 0.0,
+      "mean_absolute_noncausal_physical_gain": 0.0,
+      "mean_causal_edge_alignment": 0.0,
+      "mean_causal_physical_gain": 0.0,
+      "causal_gain_floor_pass_count": 0,
+      "causal_edge_floor_pass_count": 0,
+      "noncausal_gain_bound_pass_count": 8,
+      "attribution_margin_pass_count": 0,
+      "pre_delayed_write_exact_count": 8,
+      "positive_centered_fact_total": 715,
+      "negative_centered_fact_total": 799
+    }
+  ],
+  "paired_centered_minus_raw": [
+    {
+      "seed": 40001,
+      "world": "exposure-causal",
+      "recoding": "rest-contained",
+      "abs_noncausal_edge_change": -0.028575628995895386,
+      "abs_noncausal_gain_change": 0.0,
+      "causal_edge_change": 0.08458000421524048,
+      "causal_gain_change": 0.041666666666666685
+    },
+    {
+      "seed": 40001,
+      "world": "exposure-causal",
+      "recoding": "signal-contained",
+      "abs_noncausal_edge_change": 0.405290924012661,
+      "abs_noncausal_gain_change": 0.25,
+      "causal_edge_change": 0.03311741352081299,
+      "causal_gain_change": 0.0
+    },
+    {
+      "seed": 40001,
+      "world": "defense-causal",
+      "recoding": "rest-contained",
+      "abs_noncausal_edge_change": 0.22591909393668175,
+      "abs_noncausal_gain_change": 0.45833333333333326,
+      "causal_edge_change": 0.034597933292388916,
+      "causal_gain_change": 0.0
+    },
+    {
+      "seed": 40001,
+      "world": "defense-causal",
+      "recoding": "signal-contained",
+      "abs_noncausal_edge_change": 0.11468673218041658,
+      "abs_noncausal_gain_change": 0.16666666666666666,
+      "causal_edge_change": 0.04216945171356201,
+      "causal_gain_change": 0.0
+    },
+    {
+      "seed": 40002,
+      "world": "exposure-causal",
+      "recoding": "rest-contained",
+      "abs_noncausal_edge_change": 0.2698042094707489,
+      "abs_noncausal_gain_change": 0.04166666666666663,
+      "causal_edge_change": -0.015001952648162842,
+      "causal_gain_change": 0.0
+    },
+    {
+      "seed": 40002,
+      "world": "exposure-causal",
+      "recoding": "signal-contained",
+      "abs_noncausal_edge_change": -0.03174886107444763,
+      "abs_noncausal_gain_change": 0.0,
+      "causal_edge_change": -0.008869767189025879,
+      "causal_gain_change": 0.0
+    },
+    {
+      "seed": 40002,
+      "world": "defense-causal",
+      "recoding": "rest-contained",
+      "abs_noncausal_edge_change": 0.32515687122941017,
+      "abs_noncausal_gain_change": 0.2916666666666667,
+      "causal_edge_change": -0.011857807636260986,
+      "causal_gain_change": 0.0
+    },
+    {
+      "seed": 40002,
+      "world": "defense-causal",
+      "recoding": "signal-contained",
+      "abs_noncausal_edge_change": 0.06215620040893555,
+      "abs_noncausal_gain_change": 0.04166666666666674,
+      "causal_edge_change": 0.002193152904510498,
+      "causal_gain_change": 0.0
+    }
+  ],
+  "aggregate_centered_minus_raw": {
+    "mean_abs_noncausal_edge_change": 0.16783619264606386,
+    "mean_abs_noncausal_gain_change": 0.15624999999999994,
+    "causal_edge_mean_change": 0.020116053521633148,
+    "causal_gain_mean_change": 0.005208333333333315,
+    "noncausal_bound_pass_change": -2,
+    "margin_pass_change": -1
+  },
+  "claim_boundary": {
+    "formal_qualification": false,
+    "production_feedback_baseline_qualified": false,
+    "generic_weight_decay_tested": false,
+    "only_scientific_delta": "controlled material-loss feedback transformed by strictly-prior cumulative empirical mean in centered arms"
+  },
+  "study_sha256": "3a6c5a3bd2d49fab58779aefe43ffd5c30b7648f4a3d2b2c11fcd23b170760bd"
+}
