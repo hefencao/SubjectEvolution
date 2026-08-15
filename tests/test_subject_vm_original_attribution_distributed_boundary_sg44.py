@@ -56,3 +56,15 @@ def test_sg44_frozen_formal_target_verifies_and_keeps_network_unchanged() -> Non
     target=json.loads(Path('protocols/targets/subject_vm_original_attribution_distributed_boundary_sg44_v1.json').read_text(encoding='utf-8'))
     assert target['claim_boundary']['prediction_layer_added'] is False
     assert target['claim_boundary']['secondary_credit_required_to_be_zero'] is False
+
+
+def test_sg44_frozen_formal_qualifies_bounded_distributed_attribution():
+    import json
+    from pathlib import Path
+    assessment=json.loads(Path('studies/d1z_subject_vm_original_attribution_distributed_boundary_sg44_v1/formal/formal_assessment.json').read_text(encoding='utf-8'))
+    assert assessment['status']=='QUALIFIED-BOUNDED-DISTRIBUTED-THOUGHTEVENT-ATTRIBUTION'
+    assert assessment['qualified'] is True
+    assert assessment['qualified_source_count']==7
+    assert assessment['required_source_count']==7
+    assert assessment['claim_boundary']['prediction_layer_added'] is False
+    assert assessment['claim_boundary']['secondary_credit_required_to_be_zero'] is False

@@ -1,0 +1,17 @@
+{
+  "schema": "se-subject-vm-original-attribution-distributed-boundary-sg44-formal-assessment-v1",
+  "status": "QUALIFIED-BOUNDED-DISTRIBUTED-THOUGHTEVENT-ATTRIBUTION",
+  "qualified": true,
+  "qualified_source_count": 7,
+  "required_source_count": 7,
+  "claim_boundary": {
+    "capability": "bounded distributed ThoughtEvent attribution under unchanged SG-38 Subject Graph",
+    "network_layer_added": false,
+    "prediction_layer_added": false,
+    "secondary_credit_required_to_be_zero": false,
+    "world_reversal_relative_reweight_required": true,
+    "a7_or_selector_subject_path": false,
+    "evolved_value_qualified": false,
+    "generalization_or_topology_qualified": false
+  }
+}
