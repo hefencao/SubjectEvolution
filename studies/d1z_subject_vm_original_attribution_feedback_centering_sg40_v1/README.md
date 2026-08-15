@@ -11,3 +11,18 @@ SG-38 formal 已证明 causal layer 的 retained edge 与“提前 contained / �
 `centered_fact_t = raw_signed_material_loss_t - mean(raw_signed_material_loss_<t)`
 
 baseline 只读同一实体此前 raw material-loss scalar；不读 stage、Action、ThoughtEvent ID、causal truth，不带 decay/tuning hyperparameter。先计算当前 centered fact，提交 feedback 后才把当前 raw fact加入累计均值。它只作为 controlled-value middleware 诊断，不是 production capability。
+
+## development preregistration
+
+Development 固定新 seeds `40001,40002`，每条 record训练 `192` episodes；复用 SG-38 的 `exposure-causal / defense-causal` × `rest-contained / signal-contained`，不改物理世界、ThoughtEvent、eligibility、plasticity、学习率或 custody mapping。
+
+六臂：
+
+- `raw-loss`：原 SG-38 raw actual material-loss feedback；
+- `prior-mean-centered-loss`：仅把 controlled feedback fact改为 `raw_t - mean(raw_<t)`；
+- `prior-mean-centered-causal-recall-cut`；
+- `prior-mean-centered-noncausal-recall-cut`；
+- `prior-mean-centered-zero-value`；
+- `prior-mean-centered-write-cut`。
+
+共 `2×2×2×6=48` records。development不设新资格阈值，只复用 SG-38 frozen causal gain/edge、noncausal bound、margin作为描述性 pass-count，并报告 centered-vs-raw paired change。若 centered 抑制 noncausal spillover且保留 causal signal，只说明 feedback baseline **component sufficiency**；production runtime owner仍需独立资格。若不抑制，则不授权把 baseline写进runtime，继续审查 eligibility / update rule。

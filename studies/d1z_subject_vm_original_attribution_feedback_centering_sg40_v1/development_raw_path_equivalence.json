@@ -1,0 +1,11 @@
+{
+  "schema": "se-sg40-raw-path-equivalence-v1",
+  "seed": 40001,
+  "world": "exposure-causal",
+  "recoding": "rest-contained",
+  "episodes": 48,
+  "direct_sha256": "1ad916cf8ca2bf4b90646c0cae105c1de395bd7cfb020cbf34511508445d5863",
+  "wrapped_sha256": "1ad916cf8ca2bf4b90646c0cae105c1de395bd7cfb020cbf34511508445d5863",
+  "sg38_record_exact": true,
+  "component_wrapper_changes_raw_subject_path": false
+}

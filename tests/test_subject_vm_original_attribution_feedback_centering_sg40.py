@@ -27,3 +27,30 @@ def test_sg40_diagnosis_preserves_sg39_counterexample():
     assert e["sg39_causal_gain_floor_192"] == 8
     assert e["sg39_causal_edge_floor_192"] == 8
     assert e["sg30_intact_nonzero_outcome_fraction"]["min"] > 0.98
+
+
+def test_sg40_strict_prior_mean_has_no_future_leak():
+    from se.experiments.subject_vm_original_attribution_feedback_centering_sg40 import StrictPriorMeanBaseline
+    b=StrictPriorMeanBaseline(); values=[]; priors=[]
+    for raw in (0.0,-0.3,0.0,-0.3):
+        centered,prior=b.center_then_observe(raw); values.append(round(centered,10)); priors.append(round(prior,10))
+    assert priors == [0.0,0.0,-0.15,-0.1]
+    assert values == [0.0,-0.3,0.15,-0.2]
+    assert round(b.mean,10) == -0.15
+
+
+def test_sg40_development_contract_changes_feedback_centering_only():
+    from se.experiments.subject_vm_original_attribution_feedback_centering_sg40 import ARMS, DEVELOPMENT_SEEDS, TRAINING_EPISODES, ARM_TO_SG38
+    assert DEVELOPMENT_SEEDS == (40001,40002)
+    assert TRAINING_EPISODES == 192
+    assert len(ARMS) == 6
+    assert ARM_TO_SG38["raw-loss"] == "intact"
+    assert ARM_TO_SG38["prior-mean-centered-loss"] == "intact"
+    assert ARM_TO_SG38["prior-mean-centered-write-cut"] == "plasticity-write-cut"
+
+
+def test_sg40_frozen_raw_wrapper_equivalence_audit():
+    d=json.loads(Path("studies/d1z_subject_vm_original_attribution_feedback_centering_sg40_v1/development_raw_path_equivalence.json").read_text(encoding="utf-8"))
+    assert d["sg38_record_exact"] is True
+    assert d["direct_sha256"] == d["wrapped_sha256"]
+    assert d["component_wrapper_changes_raw_subject_path"] is False
