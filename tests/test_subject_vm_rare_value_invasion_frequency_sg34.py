@@ -93,3 +93,22 @@ def test_sg34_gate_reuses_directional_and_mean_strength_for_rare_ordering() -> N
     weak=_gate([0.11]*6+[-0.11]*2,minimum_directional_sources=6,minimum_mean_log_effect=0.10)
     assert weak["positive_source_count"] == 6
     assert weak["passed"] is False
+
+def test_sg34_formal_target_is_frozen_and_reuses_sg32_seeds() -> None:
+    import json
+    from pathlib import Path
+    from se.experiments.subject_vm_rare_value_invasion_frequency_sg34 import _load_formal_target
+    path=Path("protocols/targets/subject_vm_rare_value_invasion_frequency_sg34_v1.json")
+    target=_load_formal_target(path)
+    sg32=json.loads(Path("protocols/targets/subject_vm_context_value_selection_identifiability_sg32_v1.json").read_text(encoding="utf-8"))
+    assert target["formal_seeds"] == sg32["formal_seeds"]
+    assert target["placements"] == list(range(8))
+    assert target["formal_arms"] == list(ARMS)
+    q=target["qualification"]
+    assert q["required_structural_sources"] == 8
+    assert q["required_exposure_sources"] == 8
+    assert q["minimum_exposed_placements_per_source"] == 6
+    assert q["minimum_directional_sources"] == 6
+    assert q["minimum_mean_log_effect"] == 0.10
+    assert target["correct_sign_used"] is False
+    assert target["fitness_selector_used"] is False

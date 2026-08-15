@@ -1,0 +1,73 @@
+{
+  "schema": "se-subject-vm-rare-value-invasion-frequency-sg34-target-v1",
+  "project_version": "0.193.0",
+  "baseline_main_sha": "2245cb60fd5f52b0c0d8a053374c7defd338ee7c",
+  "gate_commit_sha": "46f8fe87b5a67b93c0587d8b617408b9b9e8dc47",
+  "experiment_source_path": "src/se/experiments/subject_vm_rare_value_invasion_frequency_sg34.py",
+  "experiment_source_sha256": "693ad144f6a3083357ad8b07f9cce7027322dc0419e99e4fe55d133a47ea8d66",
+  "config_path": "configs/mvp_short_subject_vm_thought_event_t8_chain_dynamics.json",
+  "config_sha256": "1ff687d96bffedef865e6ab7d7f6ccad82929c20f8d224d8018befac7a21e95b",
+  "sg32_formal_report_path": "studies/d1z_subject_vm_context_value_selection_identifiability_sg32_v1/formal/sg32_formal_report.json",
+  "sg32_formal_report_sha256": "707fc75726233ee6967d14af6d1b7c72e26ca7112724b8d44fa94f8d3db6c5d1",
+  "sg33_audit_path": "studies/d1z_subject_vm_context_value_selection_conversion_sg33_v1/audit/sg33_selection_conversion.json",
+  "sg33_audit_sha256": "71e1e393b89aec8d73b5feb87fa63869f97f10f5caaa71f24b3a855a824c8b06",
+  "placement_development_report_path": "studies/d1z_subject_vm_rare_value_invasion_frequency_sg34_v1/development/sg34_placement_development_report.json",
+  "placement_development_report_sha256": "9fcd4b66f8f20e89def7577529b161b7dba68abc72ea01328f950f344276835f",
+  "formal_seeds": [
+    948602059,
+    851320962,
+    798537574,
+    1441497773,
+    1888786349,
+    1264489382,
+    1670470265,
+    920886312
+  ],
+  "placements": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7
+  ],
+  "formal_arms": [
+    "static-positive-rare",
+    "neutral-rare-sham",
+    "static-negative-rare"
+  ],
+  "parameters": {
+    "founders": 48,
+    "rare_focal_count_per_world": 1,
+    "placements_per_source": 8,
+    "horizon_ticks": 300,
+    "same_sg32_founder_identity_set_required": true,
+    "same_sg32_world_and_lifecycle_parameters_required": true
+  },
+  "qualification": {
+    "required_structural_sources": 8,
+    "required_exposure_sources": 8,
+    "minimum_exposed_placements_per_source": 6,
+    "minimum_directional_sources": 6,
+    "minimum_mean_log_effect": 0.1,
+    "rare_birth_ordering_pairs": [
+      "static-positive>neutral",
+      "neutral>static-negative",
+      "static-positive>static-negative"
+    ],
+    "rare_final_ordering_pairs": [
+      "static-positive>neutral",
+      "neutral>static-negative",
+      "static-positive>static-negative"
+    ],
+    "frequency_attribution_requires_positive_final_gain": true,
+    "frequency_attribution_requires_post_birth_conversion_gain": true
+  },
+  "diagnostic_ordering_source": "frozen SG-33 proximal birth ordering; not designer-defined correct value",
+  "correct_sign_used": false,
+  "correct_action_used": false,
+  "fitness_selector_used": false,
+  "claim_boundary": "rare-invasion lifecycle conversion/frequency component only; no correct value, no mutation+selection integration, no evolved value formation"
+}
