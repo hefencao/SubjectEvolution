@@ -112,3 +112,11 @@ def test_sg34_formal_target_is_frozen_and_reuses_sg32_seeds() -> None:
     assert q["minimum_mean_log_effect"] == 0.10
     assert target["correct_sign_used"] is False
     assert target["fitness_selector_used"] is False
+
+def test_sg34_local_run_contract_requires_frozen_target_and_full_panel() -> None:
+    from pathlib import Path
+    text=Path("studies/d1z_subject_vm_rare_value_invasion_frequency_sg34_v1/LOCAL_RUN_COMMANDS.md").read_text(encoding="utf-8")
+    assert "subject_vm_rare_value_invasion_frequency_sg34_v1.json" in text
+    assert "--max-workers 24" in text
+    assert "192/192" in text
+    assert "不是 evidence" in text

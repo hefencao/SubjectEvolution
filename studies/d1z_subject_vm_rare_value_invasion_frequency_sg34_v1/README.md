@@ -41,3 +41,7 @@ qualification 不从 SG-34 development 调参，继续复用 `6/8 source + mean 
 4. frequency attribution 只看 positive conversion probe：`rare final effect - frozen 8/48 final effect` 与 `(rare final-birth conversion) - (standing final-birth conversion)` 两项都须过 `6/8 + 0.10` 才资格 negative frequency-dependent conversion。
 
 rare final ordering通过只说明 mutation-like rare lineage存在可筛选 gradient；不把 static-positive 晋升为 correct value。frequency attribution通过也只定位 selection conversion owner，不资格 evolved value 或 mutation+selection integration。
+
+## Formal execution handoff
+
+远程 5-core 环境只产生了少量 target-valid partial worlds，未做任何 partial assessment。正式执行由 `LOCAL_RUN_COMMANDS.md` 的 fresh-process resumable operator 完成；`--max-workers` 不进入 scientific identity。只有192/192 worlds配齐后才允许生成 formal assessment。
