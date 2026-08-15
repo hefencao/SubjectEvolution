@@ -43,3 +43,21 @@ def test_sg47_v1_freezes_independent_world_role_schedule_confound():
     assert d['all_non_role_schedule_mechanism_gates_healthy'] is True
     assert d['scientific_interpretation_allowed'] is False
     assert d['f1_seed_density_horizon_threshold_change_allowed'] is False
+
+
+def test_sg47_v2_uses_existing_shared_world_owner_without_ecology_rescue():
+    s=Path('src/se/experiments/subject_vm_thought_attribution_catalytic_selection_bridge_sg47.py').read_text(encoding='utf-8')
+    assert 'catalytic_feedback_network_incubation_f1_within_world_selection' in s
+    assert 'shared_world_matched_lineage_owner' in s
+    assert 'changes_f1_seed_density_horizon_or_threshold' in s
+    readme=Path('studies/d1z_subject_vm_thought_attribution_catalytic_selection_bridge_sg47_v1/README.md').read_text(encoding='utf-8')
+    assert '64 founders / 64 cycles / 16 objects per cycle' in readme
+    assert 'descriptive only' in readme
+
+def test_sg47_shared_world_assembler_does_not_require_cross_world_role_fingerprint_identity():
+    s=Path('src/se/experiments/subject_vm_thought_attribution_catalytic_selection_bridge_sg47.py').read_text(encoding='utf-8')
+    start=s.index('def assemble_shared_world')
+    end=s.index('def assemble(', start)
+    block=s[start:end]
+    assert 'role_schedule_fingerprint' not in block
+    assert 'selection_direction_qualified' in block

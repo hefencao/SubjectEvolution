@@ -17,3 +17,13 @@ Selection readouts remain ordinary F1 alive/birth/resource/lineage consequences.
 完整8/8 records均成功执行，ThoughtEvent/recall/plasticity/write-cut等机制门均健康；唯一失败项是 `same_role_schedule_identity_zero`。该项不能作为独立生态arm的hard gate，因为F1 `role_schedule_fingerprint`包含每cycle当前living entity IDs；一个真实Thought-content干预只要改变出生/死亡，之后role identity自然分叉。故v1冻结为 `DEVELOPMENT-INVALIDATED-INDEPENDENT-WORLD-ROLE-SCHEDULE-CONFOUND`，所有selection差异不解释。
 
 修正不调seed/density/horizon/threshold，而是复用F1-v16已有shared-world matched-lineage owner：每个Thought content mode内部让intact/write-cut matched cohorts共享一个ordinary ecology，cohort identity仍只作为post-step write-clear intervention/observer state。identity与zero-content两个same-seed world只用于描述Thought content对within-world selection contrast的影响。
+
+## v2 shared-world development preregistration
+
+v2 does not delete the v1 result and does not relax an outcome threshold. It replaces only the invalid independent-world role-schedule comparison with the already-frozen F1-v16 shared-world matched-lineage owner. The F1 scale remains 64 founders / 64 cycles / 16 objects per cycle (`experience_density_multiplier=1`); no seed, contest probability, material flux, credit threshold or horizon is changed.
+
+For each new development seed, `identity` and `zero-content-control` are separate same-seed worlds. **Inside each world**, 32 exact matched founder pairs are formed by the F1-v16 owner; one lineage is result-blind assigned ordinary lifetime-plasticity intact and its mate write-cut. Both cohorts inhabit the same ecology, pay the same plasticity cost and receive the same ordinary feedback updates; only acquired learned deltas are cleared for write-cut lineages after each world step.
+
+The SG-44 ThoughtEvent trace/recall path is installed on each donor after outcome-free standing variation and before the frozen structural copy to its matched mate. Hence a pair starts with exact entity phenotype + SubjectVM structure including the Thought path. Cohort identity never chooses the carrier and is not subject-visible.
+
+Development requires the frozen shared-world hard mechanism gates plus actual ThoughtEvent emission/recall for both content modes. All survival/birth/pair-win contrasts, including the identity-minus-zero difference of the within-world intact-vs-cut contrast, are **descriptive only**. No selection threshold is preregistered at development and these two seeds may not be used to retune F1 ecology or credit.

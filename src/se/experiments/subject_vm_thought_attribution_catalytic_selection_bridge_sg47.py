@@ -25,6 +25,7 @@ from ..subject_vm import (
     SubjectVMThoughtEventRecallConfig,
 )
 from . import catalytic_feedback_network_incubation_f1 as f1
+from . import catalytic_feedback_network_incubation_f1_within_world_selection as f1_shared
 
 STAGE="SG-47"
 SCHEMA="se-subject-vm-thought-attribution-catalytic-selection-bridge-sg47-v1"
@@ -132,6 +133,118 @@ def run_arm(*,seed:int,thought_mode:str,plasticity_arm:str,output_root:Path,p:Pa
     return result
 
 
+
+def run_shared_world(*,seed:int,thought_mode:str,output_root:Path,p:Parameters=Parameters())->dict[str,Any]:
+    """Run the F1-v16 matched-lineage owner with one global Thought content mode.
+
+    Intact and write-cut lineages share one ordinary ecology.  The Thought path
+    is installed on each donor after outcome-free standing variation and is
+    then copied by the frozen F1-v16 structural pairing owner to its matched
+    mate before treatment assignment.  Thus cohort identity cannot select a
+    different Thought carrier or learning structure.
+    """
+    p.validate(); fp=p.f1(); fp.validate()
+    original_cfg=f1_shared._formal_cfg
+    original_prime=f1_shared._prime_learning_standing_variation
+    original_snapshot=f1_shared._cohort_snapshot
+    install_audit:dict[str,Any]={}
+    thought_observer:dict[str,Any]={}
+    outer=p
+
+    def cfg_wrapper(*,seed:int,p):
+        sg47_p=replace(outer,founders=p.founders,max_entities=p.max_entities,cycles=p.cycles)
+        return _cfg_from_base(original_cfg,seed=seed,f1_p=p,sg47_p=sg47_p,mode=thought_mode)
+
+    def prime_wrapper(sim,rows,*,seed:int,p):
+        result=original_prime(sim,rows,seed=seed,p=p)
+        install_audit.update(_install_role_free_thought_path(sim,rows,seed=seed,p=outer))
+        return result
+
+    def snapshot_wrapper(sim,lineage_to_cohort):
+        out=original_snapshot(sim,lineage_to_cohort)
+        thought_observer['thought_event_accounting']=asdict(sim.subject_vm.thought_event_accounting)
+        thought_observer['thought_recall_accounting']=asdict(sim.subject_vm.thought_event_recall_accounting)
+        arena=sim.subject_vm.thought_event_arena
+        thought_observer['living_thought_events']=0 if arena is None else int(np.sum(arena.event_count[np.flatnonzero(sim.entities.alive)]))
+        return out
+
+    f1_shared._formal_cfg=cfg_wrapper
+    f1_shared._prime_learning_standing_variation=prime_wrapper
+    f1_shared._cohort_snapshot=snapshot_wrapper
+    try:
+        result=f1_shared._run_world(seed=seed,output_root=output_root,p=fp)
+    finally:
+        f1_shared._formal_cfg=original_cfg
+        f1_shared._prime_learning_standing_variation=original_prime
+        f1_shared._cohort_snapshot=original_snapshot
+
+    result['sg47']={
+        'thought_mode':thought_mode,
+        'thought_path_installation':install_audit,
+        'final_thought_event_accounting':thought_observer.get('thought_event_accounting',{}),
+        'final_thought_recall_accounting':thought_observer.get('thought_recall_accounting',{}),
+        'final_living_thought_events':int(thought_observer.get('living_thought_events',0)),
+        'shared_world_matched_lineage_owner':True,
+        'adds_network_nodes_or_layers':False,
+        'uses_probe_fitness':False,
+        'uses_causal_selector':False,
+        'changes_f1_seed_density_horizon_or_threshold':False,
+    }
+    return result
+
+
+def assemble_shared_world(*,record_dir:Path,output:Path,p:Parameters=Parameters())->dict[str,Any]:
+    p.validate(); sources=[]
+    for seed in p.seeds:
+        records={}
+        for mode in THOUGHT_MODES:
+            path=record_dir/f'{seed}__{mode}.json'
+            d=json.loads(path.read_text(encoding='utf-8'))
+            records[mode]=d
+        identity=records['identity']; zero=records['zero-content-control']
+        def thought_ok(d):
+            return (
+                int(d['sg47']['final_thought_event_accounting'].get('emitted_events',0))>0
+                and int(d['sg47']['final_thought_recall_accounting'].get('selected_events',0))>0
+                and bool(d['sg47']['thought_path_installation'].get('one_path_per_subject'))
+            )
+        mechanism={
+            'identity_shared_world_hard_gate':all(bool(v) for v in identity['hard_mechanism_gate'].values()),
+            'zero_shared_world_hard_gate':all(bool(v) for v in zero['hard_mechanism_gate'].values()),
+            'identity_thought_event_and_recall_active':thought_ok(identity),
+            'zero_thought_event_and_recall_active':thought_ok(zero),
+            'identity_pairing_exact':bool(identity['hard_mechanism_gate']['pairing_exact']),
+            'zero_pairing_exact':bool(zero['hard_mechanism_gate']['pairing_exact']),
+            'identity_cut_state_zero':bool(identity['hard_mechanism_gate']['cut_acquired_state_zero_after_clear']),
+            'zero_cut_state_zero':bool(zero['hard_mechanism_gate']['cut_acquired_state_zero_after_clear']),
+            'all_eight_actions_identity':bool(identity['hard_mechanism_gate']['all_eight_actions_observed']),
+            'all_eight_actions_zero':bool(zero['hard_mechanism_gate']['all_eight_actions_observed']),
+        }
+        ic=identity['selection_contrast']; zc=zero['selection_contrast']
+        descriptive={
+            'identity':dict(ic),
+            'zero_content_control':dict(zc),
+            'identity_minus_zero_intact_cut_final_alive_contrast':int(ic['intact_minus_cut_final_alive'])-int(zc['intact_minus_cut_final_alive']),
+            'identity_minus_zero_intact_cut_birth_contrast':int(ic['intact_minus_cut_cumulative_births'])-int(zc['intact_minus_cut_cumulative_births']),
+            'identity_minus_zero_intact_cut_alive_pair_win_contrast':int(ic['intact_minus_cut_final_alive_pair_wins'])-int(zc['intact_minus_cut_final_alive_pair_wins']),
+            'identity_minus_zero_intact_cut_birth_pair_win_contrast':int(ic['intact_minus_cut_birth_pair_wins'])-int(zc['intact_minus_cut_birth_pair_wins']),
+        }
+        sources.append({'seed':int(seed),'mechanism':mechanism,'mechanism_healthy':all(mechanism.values()),'selection_descriptive_only':descriptive})
+    report={
+        'schema':'se-subject-vm-thought-attribution-catalytic-selection-bridge-sg47-shared-world-development-v2',
+        'status':'DEVELOPMENT-COMPLETE',
+        'parameters':asdict(p),
+        'source_count':len(sources),
+        'mechanism_healthy_sources':sum(int(row['mechanism_healthy']) for row in sources),
+        'sources':sources,
+        'selection_direction_qualified':False,
+        'selection_threshold_preregistered':False,
+        'claim_boundary':'shared-world mechanism/selection-bridge development only; selection contrasts are descriptive and cannot be used to retune F1 seed/density/horizon/threshold. No prediction/generalization/topology layer and no probe fitness.',
+    }
+    output.parent.mkdir(parents=True,exist_ok=True)
+    output.write_text(json.dumps(report,ensure_ascii=False,indent=2)+'\n',encoding='utf-8')
+    return report
+
 def assemble(*,record_dir:Path,output:Path,p:Parameters=Parameters())->dict[str,Any]:
     p.validate();sources=[]
     for seed in p.seeds:
@@ -169,10 +282,17 @@ def main()->None:
     ap=argparse.ArgumentParser();sp=ap.add_subparsers(dest="cmd",required=True)
     r=sp.add_parser("run-arm");r.add_argument("--seed",type=int,required=True);r.add_argument("--thought-mode",choices=THOUGHT_MODES,required=True);r.add_argument("--plasticity-arm",choices=PLASTICITY_ARMS,required=True);r.add_argument("--output",type=Path,required=True);r.add_argument("--runtime-root",type=Path,required=True);r.add_argument("--cycles",type=int,default=64)
     a=sp.add_parser("assemble");a.add_argument("--record-dir",type=Path,required=True);a.add_argument("--output",type=Path,required=True)
+    sw=sp.add_parser("run-shared-world");sw.add_argument("--seed",type=int,required=True);sw.add_argument("--thought-mode",choices=THOUGHT_MODES,required=True);sw.add_argument("--output",type=Path,required=True);sw.add_argument("--runtime-root",type=Path,required=True);sw.add_argument("--cycles",type=int,default=64)
+    swa=sp.add_parser("assemble-shared-world");swa.add_argument("--record-dir",type=Path,required=True);swa.add_argument("--output",type=Path,required=True)
     args=ap.parse_args()
     if args.cmd=="run-arm":
         p=Parameters(cycles=args.cycles)
         d=run_arm(seed=args.seed,thought_mode=args.thought_mode,plasticity_arm=args.plasticity_arm,output_root=args.runtime_root,p=p)
         args.output.parent.mkdir(parents=True,exist_ok=True);args.output.write_text(json.dumps(d,ensure_ascii=False,indent=2)+"\n",encoding="utf-8")
-    else: assemble(record_dir=args.record_dir,output=args.output)
+    elif args.cmd=="assemble": assemble(record_dir=args.record_dir,output=args.output)
+    elif args.cmd=="run-shared-world":
+        p=Parameters(cycles=args.cycles)
+        d=run_shared_world(seed=args.seed,thought_mode=args.thought_mode,output_root=args.runtime_root,p=p)
+        args.output.parent.mkdir(parents=True,exist_ok=True);args.output.write_text(json.dumps(d,ensure_ascii=False,indent=2)+"\n",encoding="utf-8")
+    else: assemble_shared_world(record_dir=args.record_dir,output=args.output)
 if __name__=="__main__":main()
