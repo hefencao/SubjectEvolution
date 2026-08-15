@@ -1,5 +1,6 @@
 # SubjectEvolution 当前项目状态
 
+- SG-43 zero-target eligibility-counterevidence development 已预登记：新 seeds `43101/43102`、192 episodes、原SG-38两物理world×两recoding，同源比较 fixed / `n^-1/2` / 零modulation时 `w←w·(1-ηx²)` 的local counterevidence，共24 records；不新增超参、不读stage/Action/loss/ThoughtEvent/causal truth，不改shared runtime。只有 causal floors 8/8、noncausal bound+margin至少7/8且mean spillover不劣于`n^-1/2`才授权formal。
 - SG-42 development 32/32 已回收并由 frozen authority byte-exact 重组，冻结为 `DEVELOPMENT-NEGATIVE-STOP-STOCHASTIC-EXPONENT-SEARCH`：`n^-3/4` 将 mean |noncausal edge| / physical gain 从 `n^-1/2` 的 `0.0480/0.0938` 进一步降到 `0.0420/0.0833`，但 causal edge mean 同时降到 `0.2029`，正式 floor 0/8；`1/n` 也0/8。故 exponent 搜索到此停止，禁止继续扫0.6/0.7/0.8或回调SG-38门；下一 component转向只读local eligibility + graph modulation + learned delta的 generic predictive-residual/symmetric stabilization。
 - SG-42 execution correction：fresh-process operator 不再使用未持续drain的 child `stderr=PIPE`，改为每record独立stderr日志文件，避免执行层pipe backpressure伪卡死；scientific 32-record/192-episode identity不变。
 - SG-42 development execution：远端不同physical combination出现异常吞吐异质但无record error，因此不缩192 episodes/32-record合同；已冻结fresh-process本地整轮operator，development结果尚未形成，partial远端records不进入evidence。
