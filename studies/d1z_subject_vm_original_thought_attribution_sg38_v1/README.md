@@ -51,3 +51,7 @@ Development 只决定 formal 是否可识别与效应尺度；当前尚未冻结
 ## execution equivalence
 
 Development prereg 后仅将 probe 从“每 draw clone 一次完整 Simulation”收口为“每 stage clone 一次、draw 间走同一 reset contract”。`development_execution_equivalence.json` 对优化前已落盘 record 与优化后重跑结果做 canonical JSON 对照，结果 exact；该改动不改变 scientific identity。
+
+## defense causal stage timing correction
+
+Development panel 首次执行前发现 defense world 的 early ThoughtEvent 与 late root 会落在同 tick，违反 ThoughtEvent parent 必须严格早于 child 的 runtime 合同。修正为与 exposure world 对称的固定一 tick contest interval：只推进阶段时钟，不增加第三个 policy/credit-bearing decision，也不产生 feedback。该修正发生在任何完整 development assessment 之前。

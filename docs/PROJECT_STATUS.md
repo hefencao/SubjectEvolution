@@ -1,5 +1,6 @@
 # SubjectEvolution 当前项目状态
 
+- SG-38 fixture correction：defense-causal 的 early→late 现在与 exposure-causal 对称保留一 tick contest interval，满足 ThoughtEvent parent<child；不增加第三个 credit-bearing decision，完整 development 尚未 assessment。
 - SG-38 execution：probe clone amortization 已用 prereg 后首个 intact record 做整份 canonical JSON exact 等价验收；仅降低运行成本，不改变 development scientific identity。
 - SG-38 implementation：已建立原始物理归因整合 development fixture：R10 early/late causal world × SG-30 A7-free eligibility/plasticity × R13 custody re-encounter；包含 REST/SIGNAL custody recoding、causal/noncausal recall cut、zero-value、write-cut。formal gate 尚未冻结，必须先看 development 是否真正可识别。
 - 实验链路 authority：`docs/迭代/v0.193_思维链分层归因主实验链路.md`。R10=物理 causal ground truth；R13=selected-locus 后的物理显化；SG-30=已经拆掉 A7 的 bounded autonomous temporal credit；当前唯一归因主线是把 SG-30 直接接回 R10/R13 的抢夺/失去/重遇物理链。任何 acquisition/reproduction/value-selection component 只能是前置/故障分流，不得替代主实验。

@@ -1,11 +1,13 @@
 from pathlib import Path
 
+
 from se.experiments.subject_vm_original_thought_attribution_sg38 import (
     ARMS,
     Parameters,
     _action_map,
     _contained_action,
     _exposed_action,
+    _run_record,
 )
 from se.env.object_custody import ObjectCustodyTransition
 from se.policy import Action
@@ -37,3 +39,17 @@ def test_original_attribution_chain_document_is_not_proxy_replaceable():
     assert "SG-30 已经拆掉 A7" in text
     assert "不得替代本主实验" in text
     assert "R10" in text and "R13" in text and "SG-30" in text
+
+
+def test_sg38_defense_world_keeps_thought_parent_strictly_earlier(tmp_path):
+    record = _run_record(
+        seed=38001,
+        world="defense-causal",
+        recoding="rest-contained",
+        arm="zero-value",
+        runtime_dir=tmp_path / "defense",
+        p=Parameters(seeds=(38001,)),
+    )
+    assert record["causal_ground_truth_exact"] is True
+    assert record["causal_thought_found"] is True
+    assert record["causal_stage"] == "stage-b"

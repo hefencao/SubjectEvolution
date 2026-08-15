@@ -553,6 +553,10 @@ def _run_record(
             store.material_state[object_index, :] = np.float32(0.0)
             store.material_state[object_index, 0] = np.float32(p.material_amount)
             _setup_contact(sim, requester=requester, carrier=responder, object_index=object_index)
+            # Match exposure-causal's one-tick contest interval without adding
+            # a third policy/credit-bearing decision.  The attacker contact is
+            # already ordinary world state; only the phase clock advances.
+            sim.tick += 1
 
         late_recall = not ((causal_cut and expected_stage == LATE_STAGE) or (noncausal_cut and expected_stage != LATE_STAGE))
         late_action, late_event, late_thought = _stage_action(
