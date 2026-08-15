@@ -1,5 +1,6 @@
 # SubjectEvolution 当前项目状态
 
+- SG-38 formal target：已冻结8个全新source、160 records（2 physical causal world × 2 custody recoding × 5 arm/source），绑定主链/R10/R13/SG-30/v2 development/source SHA；本地直接整轮重跑，不使用 resume cache。
 - SG-38 formal runner/gate：已冻结与 SG-30 同强度的8-source主实验门（每source同时跨 early/late physical causal world × 两种 custody recoding），并保留 causal/noncausal recall、zero-value、write-cut、pre-delayed-write shortcut controls；formal seed/target尚未生成。
 - SG-38 development v2：isolated delayed material-loss carrier 后 40/40 完成，2/2 source、8/8 world×recoding 通过 development；early causal 学出提前 contained，late causal 学出攻击时 contained response，两种 custody Action recoding都成立，A7/selector仍不入主体。仅授权 formal，尚未资格主实验。
 - SG-38 development v2 carrier isolation refinement：ordinary tick 也会轻微改变 integrity，因此 physical integrity debit保留为“存在性降低”，但 controlled-value只读取延迟提交的实际 settled material loss（resolution resource delta）；攻击改为实质物品丢失。pre-delayed learned-write exact-zero仍是硬门。

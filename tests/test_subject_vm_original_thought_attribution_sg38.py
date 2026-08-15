@@ -89,3 +89,14 @@ def test_sg38_formal_strength_reuses_sg30_contract():
     assert criteria.causal_edge_alignment_floor == 0.25
     assert criteria.noncausal_gain_abs_ceiling == 0.20
     assert criteria.required_source_count == 7
+
+
+def test_sg38_frozen_formal_target_verifies():
+    from se.experiments.subject_vm_original_thought_attribution_sg38 import verify_formal_target
+    result = verify_formal_target(
+        target_path=Path("protocols/targets/subject_vm_original_thought_attribution_sg38_v1.json"),
+        project_root=Path("."),
+    )
+    assert result["passed"] is True
+    assert result["formal_seed_count"] == 8
+    assert result["record_count"] == 160

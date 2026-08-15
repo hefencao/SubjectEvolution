@@ -1,0 +1,53 @@
+{
+  "schema": "se-subject-vm-original-thought-attribution-sg38-target-v1",
+  "stage": "SG-38",
+  "formal_seeds": [
+    98308383,
+    1485449737,
+    1575236958,
+    1892431694,
+    1308849398,
+    750805521,
+    1990256218,
+    1075074664
+  ],
+  "parameters": {
+    "training_episodes": 48,
+    "probe_draws": 24,
+    "existence_integrity_debit": 0.1,
+    "controlled_value_gate": 1.0,
+    "action_output_gate": 4.0,
+    "action_bias": 1.5,
+    "transfer_amount_logit_bias": 4.0,
+    "material_amount": 1.0,
+    "required_pair_action_fraction": 0.98
+  },
+  "criteria": {
+    "causal_gain_floor": 0.2,
+    "attribution_margin_floor": 0.15,
+    "causal_edge_alignment_floor": 0.25,
+    "noncausal_gain_abs_ceiling": 0.2,
+    "control_gain_abs_ceiling": 0.15,
+    "pair_action_fraction_floor": 0.98,
+    "required_source_count": 7
+  },
+  "bindings": {
+    "experiment_source_sha256": "b77df74be4b5871c937d89a14bf9254d2c6f3e06c475b9534959b2ffbddf40d7",
+    "chain_authority_sha256": "b37e4b925848e09088593065533e31c12dc336002e84257fa30c76654a246de7",
+    "development_v2_report_sha256": "ae96a9f8b0ff3808e42735504c4981c8128f56e173c49677f2ed9ad0d5e46f60",
+    "sg30_formal_target_sha256": "a8fb270d6611ce7cfb72a84a89140454f32733e12a1694a135816143a77b2a56",
+    "r10_source_sha256": "ae0b507a7097dac6369a362eb857ff7a699c8800322ef75843a6e0f6560e2b5c",
+    "r13_source_sha256": "04414860e2443dee101548010c576a0699d471edd29c52b23db57307c2cfb6c4",
+    "sg30_source_sha256": "01f4c7f0a3153b5e41f5e556a92ab8646bc8a7f2b439b56162f94b4c99ee7f59"
+  },
+  "preregistered_from_commit": "8e73257ae7bb3ed09a617b3b5168d57a1a45003e",
+  "expected_record_count": 160,
+  "claim_boundary": {
+    "main_experiment": "hold/expose -> contested loss -> delayed existence consequence -> autonomous ThoughtEvent-layer credit -> future contained/protective physical behavior",
+    "controlled_value_only": true,
+    "a7_or_selector_subject_path": false,
+    "evolved_value_qualified": false,
+    "arbitrary_event_id_attribution_qualified": false,
+    "proxy_experiment_substitution_allowed": false
+  }
+}
