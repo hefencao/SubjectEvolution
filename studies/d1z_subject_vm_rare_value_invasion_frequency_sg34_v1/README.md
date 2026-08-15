@@ -45,3 +45,19 @@ rare final ordering通过只说明 mutation-like rare lineage存在可筛选 gra
 ## Formal execution handoff
 
 远程 5-core 环境只产生了少量 target-valid partial worlds，未做任何 partial assessment。正式执行由 `LOCAL_RUN_COMMANDS.md` 的 fresh-process resumable operator 完成；`--max-workers` 不进入 scientific identity。只有192/192 worlds配齐后才允许生成 formal assessment。
+## Formal 冻结结果
+
+用户本地 192/192 worlds 已按冻结 target 完成，并由 authority 内 `assemble-formal` 独立重组；report/assessment 与上传结果 JSON exact。正式状态：
+
+`QUALIFIED-RARE-INVASION-LINEAGE-GRADIENT`
+
+- structural health：8/8 source；
+- neutral rare exposure：8/8 source 满足至少 6/8 placements；
+- rare birth ordering：`static-positive > neutral > static-negative` 三个 pairwise gate 全部通过，且三对均 8/8 source 同向；
+- rare final-lineage ordering：同样三个 pairwise gate 全部通过，三对均 8/8 source 同向；
+- `static-positive > neutral` final mean paired log effect=`+0.128545`；
+- `neutral > static-negative` final mean=`+0.167261`；
+- `static-positive > static-negative` final mean=`+0.295806`；
+- rare 相对 frozen 8/48 standing 的 positive final frequency gain 仅 5/8、mean=`+0.083978`，post-birth conversion gain 仅5/8、mean=`+0.070344`，因此 **negative frequency-dependent conversion 未资格化**。
+
+合法结论仅为：**ordinary-mutation-like 1/48 rare lineage 在当前真实 lifecycle/world physics 下存在可筛选的 long-run lineage gradient**。这里的 static+/static- 仍只是由 frozen SG-33 proximal ordering 得到的诊断 phenotype，不是 designer-declared correct value。该结果允许下一门把 SG-31 已资格化的 ordinary graph mutation candidate generation 与当前 lifecycle selection 第一次接成 neutral-founder integrated formation；它本身仍不资格 `evolved_context_value`。

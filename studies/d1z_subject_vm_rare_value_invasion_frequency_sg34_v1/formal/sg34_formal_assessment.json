@@ -1,0 +1,161 @@
+{
+  "schema": "se-subject-vm-rare-value-invasion-frequency-sg34-formal-assessment-v1",
+  "formal": true,
+  "status": "QUALIFIED-RARE-INVASION-LINEAGE-GRADIENT",
+  "source_count": 8,
+  "structural_health_count": 8,
+  "exposure_qualified_source_count": 8,
+  "birth_ordering_gates": {
+    "positive_vs_neutral": {
+      "effects": [
+        0.03227791866687707,
+        0.06840746254980662,
+        0.18218510458002896,
+        0.21728195926556387,
+        0.1597345255642103,
+        0.0632944606729936,
+        0.07480663466908138,
+        0.12361611816629514
+      ],
+      "positive_source_count": 8,
+      "mean_log_effect": 0.11520052301685713,
+      "passed": true
+    },
+    "neutral_vs_negative": {
+      "effects": [
+        0.18464253131593605,
+        0.2897541580886971,
+        0.04112210372810082,
+        0.03070475638403558,
+        0.3872479481473225,
+        0.3068532524663712,
+        0.1866641427947316,
+        0.16681990624123755
+      ],
+      "positive_source_count": 8,
+      "mean_log_effect": 0.19922609989580406,
+      "passed": true
+    },
+    "positive_vs_negative": {
+      "effects": [
+        0.21692044998281312,
+        0.3581616206385037,
+        0.22330720830812978,
+        0.24798671564959945,
+        0.5469824737115327,
+        0.3701477131393648,
+        0.261470777463813,
+        0.2904360244075327
+      ],
+      "positive_source_count": 8,
+      "mean_log_effect": 0.31442662291266116,
+      "passed": true
+    }
+  },
+  "final_lineage_ordering_gates": {
+    "positive_vs_neutral": {
+      "effects": [
+        0.12775112395844918,
+        0.07674468918332145,
+        0.12484056059391568,
+        0.19462736663785918,
+        0.05411662909387849,
+        0.03425183315516145,
+        0.2362823850999276,
+        0.17974382287233875
+      ],
+      "positive_source_count": 8,
+      "mean_log_effect": 0.12854480132435647,
+      "passed": true
+    },
+    "neutral_vs_negative": {
+      "effects": [
+        0.24194668362851568,
+        0.07870676023745449,
+        0.010077641497966416,
+        0.14944888805044654,
+        0.3507960136474719,
+        0.21701725796043742,
+        0.07233997753606697,
+        0.2177564113183464
+      ],
+      "positive_source_count": 8,
+      "mean_log_effect": 0.16726120423458823,
+      "passed": true
+    },
+    "positive_vs_negative": {
+      "effects": [
+        0.36969780758696486,
+        0.15545144942077593,
+        0.1349182020918821,
+        0.3440762546883057,
+        0.4049126427413504,
+        0.25126909111559886,
+        0.3086223626359946,
+        0.39750023419068514
+      ],
+      "positive_source_count": 8,
+      "mean_log_effect": 0.2958060055589447,
+      "passed": true
+    }
+  },
+  "frequency_conversion_gates": {
+    "positive_final_rare_minus_standing": {
+      "effects": [
+        0.03461334007403355,
+        0.35336483640059035,
+        -0.10551672804398582,
+        0.2675630722125176,
+        0.09755497819136305,
+        -0.0391350402751246,
+        0.06918821625998484,
+        -0.00580875450306223
+      ],
+      "positive_source_count": 5,
+      "mean_log_effect": 0.0839779900395396,
+      "passed": false
+    },
+    "positive_post_birth_conversion_rare_minus_standing": {
+      "effects": [
+        0.046721997054464115,
+        0.2590549414710059,
+        -0.13431209874778033,
+        0.38325071901696467,
+        -0.049223348407634315,
+        -0.04852760992538774,
+        0.06200176926588258,
+        0.04378602443719154
+      ],
+      "positive_source_count": 5,
+      "mean_log_effect": 0.07034404927058831,
+      "passed": false
+    }
+  },
+  "rare_birth_ordering_qualified": true,
+  "rare_lineage_ordering_qualified": true,
+  "negative_frequency_dependent_conversion_qualified": false,
+  "qualification": {
+    "required_structural_sources": 8,
+    "required_exposure_sources": 8,
+    "minimum_exposed_placements_per_source": 6,
+    "minimum_directional_sources": 6,
+    "minimum_mean_log_effect": 0.1,
+    "rare_birth_ordering_pairs": [
+      "static-positive>neutral",
+      "neutral>static-negative",
+      "static-positive>static-negative"
+    ],
+    "rare_final_ordering_pairs": [
+      "static-positive>neutral",
+      "neutral>static-negative",
+      "static-positive>static-negative"
+    ],
+    "frequency_attribution_requires_positive_final_gain": true,
+    "frequency_attribution_requires_post_birth_conversion_gain": true
+  },
+  "evolved_context_value_qualified": false,
+  "correct_sign_used": false,
+  "correct_action_used": false,
+  "fitness_selector_used": false,
+  "claim_scope": "rare static-sign conversion/frequency component only; diagnostic phenotype ordering comes from frozen SG-33 proximal evidence and is not a designer value target"
+}

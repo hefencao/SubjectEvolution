@@ -1,0 +1,884 @@
+{
+  "schema": "se-subject-vm-rare-value-invasion-frequency-sg34-formal-report-v1",
+  "formal": true,
+  "target": {
+    "schema": "se-subject-vm-rare-value-invasion-frequency-sg34-target-v1",
+    "project_version": "0.193.0",
+    "baseline_main_sha": "2245cb60fd5f52b0c0d8a053374c7defd338ee7c",
+    "gate_commit_sha": "46f8fe87b5a67b93c0587d8b617408b9b9e8dc47",
+    "experiment_source_path": "src/se/experiments/subject_vm_rare_value_invasion_frequency_sg34.py",
+    "experiment_source_sha256": "693ad144f6a3083357ad8b07f9cce7027322dc0419e99e4fe55d133a47ea8d66",
+    "config_path": "configs/mvp_short_subject_vm_thought_event_t8_chain_dynamics.json",
+    "config_sha256": "1ff687d96bffedef865e6ab7d7f6ccad82929c20f8d224d8018befac7a21e95b",
+    "sg32_formal_report_path": "studies/d1z_subject_vm_context_value_selection_identifiability_sg32_v1/formal/sg32_formal_report.json",
+    "sg32_formal_report_sha256": "707fc75726233ee6967d14af6d1b7c72e26ca7112724b8d44fa94f8d3db6c5d1",
+    "sg33_audit_path": "studies/d1z_subject_vm_context_value_selection_conversion_sg33_v1/audit/sg33_selection_conversion.json",
+    "sg33_audit_sha256": "71e1e393b89aec8d73b5feb87fa63869f97f10f5caaa71f24b3a855a824c8b06",
+    "placement_development_report_path": "studies/d1z_subject_vm_rare_value_invasion_frequency_sg34_v1/development/sg34_placement_development_report.json",
+    "placement_development_report_sha256": "9fcd4b66f8f20e89def7577529b161b7dba68abc72ea01328f950f344276835f",
+    "formal_seeds": [
+      948602059,
+      851320962,
+      798537574,
+      1441497773,
+      1888786349,
+      1264489382,
+      1670470265,
+      920886312
+    ],
+    "placements": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7
+    ],
+    "formal_arms": [
+      "static-positive-rare",
+      "neutral-rare-sham",
+      "static-negative-rare"
+    ],
+    "parameters": {
+      "founders": 48,
+      "rare_focal_count_per_world": 1,
+      "placements_per_source": 8,
+      "horizon_ticks": 300,
+      "same_sg32_founder_identity_set_required": true,
+      "same_sg32_world_and_lifecycle_parameters_required": true
+    },
+    "qualification": {
+      "required_structural_sources": 8,
+      "required_exposure_sources": 8,
+      "minimum_exposed_placements_per_source": 6,
+      "minimum_directional_sources": 6,
+      "minimum_mean_log_effect": 0.1,
+      "rare_birth_ordering_pairs": [
+        "static-positive>neutral",
+        "neutral>static-negative",
+        "static-positive>static-negative"
+      ],
+      "rare_final_ordering_pairs": [
+        "static-positive>neutral",
+        "neutral>static-negative",
+        "static-positive>static-negative"
+      ],
+      "frequency_attribution_requires_positive_final_gain": true,
+      "frequency_attribution_requires_post_birth_conversion_gain": true
+    },
+    "diagnostic_ordering_source": "frozen SG-33 proximal birth ordering; not designer-defined correct value",
+    "correct_sign_used": false,
+    "correct_action_used": false,
+    "fitness_selector_used": false,
+    "claim_boundary": "rare-invasion lifecycle conversion/frequency component only; no correct value, no mutation+selection integration, no evolved value formation"
+  },
+  "sources": [
+    {
+      "seed": 948602059,
+      "structural_health": true,
+      "founder_union_equals_sg32_focal_set": true,
+      "neutral_exposed_placement_count": 8,
+      "neutral_total_focal_births": 50,
+      "rare_aggregate": {
+        "positive_birth_effect": 0.03227791866687707,
+        "negative_birth_effect": -0.18464253131593605,
+        "positive_vs_negative_birth_effect": 0.21692044998281312,
+        "positive_final_effect": 0.12775112395844918,
+        "negative_final_effect": -0.24194668362851568,
+        "positive_vs_negative_final_effect": 0.36969780758696486,
+        "positive_post_birth_conversion": 0.0954732052915721
+      },
+      "standing_sg32": {
+        "positive_birth_effect": 0.044386575647307636,
+        "positive_final_effect": 0.09313778388441563,
+        "positive_post_birth_conversion": 0.04875120823710799
+      },
+      "frequency_comparison": {
+        "positive_birth_frequency_gain": -0.012108656980430565,
+        "positive_final_frequency_gain": 0.03461334007403355,
+        "positive_post_birth_conversion_frequency_gain": 0.046721997054464115
+      },
+      "placements": [
+        {
+          "placement_index": 0,
+          "focal_founder_entity_id": 4,
+          "neutral_focal_births": 20,
+          "positive_birth_effect": -0.4062418071763365,
+          "negative_birth_effect": -1.0608719606852626,
+          "positive_final_effect": -0.534082485930258,
+          "negative_final_effect": -1.252762968495368
+        },
+        {
+          "placement_index": 1,
+          "focal_founder_entity_id": 24,
+          "neutral_focal_births": 4,
+          "positive_birth_effect": 0.3722484097864971,
+          "negative_birth_effect": 0.2586438243535887,
+          "positive_final_effect": 0.0,
+          "negative_final_effect": 0.00809721023262
+        },
+        {
+          "placement_index": 2,
+          "focal_founder_entity_id": 25,
+          "neutral_focal_births": 5,
+          "positive_birth_effect": 0.16058157015754837,
+          "negative_birth_effect": 0.003210275630248116,
+          "positive_final_effect": 0.06725222700916733,
+          "negative_final_effect": -0.008097210232619112
+        },
+        {
+          "placement_index": 3,
+          "focal_founder_entity_id": 39,
+          "neutral_focal_births": 4,
+          "positive_birth_effect": -0.009539023046758466,
+          "negative_birth_effect": -0.23268257436096818,
+          "positive_final_effect": 0.4217256289799449,
+          "negative_final_effect": -0.6768866596881651
+        },
+        {
+          "placement_index": 4,
+          "focal_founder_entity_id": 10,
+          "neutral_focal_births": 1,
+          "positive_birth_effect": 0.0,
+          "negative_birth_effect": 0.0,
+          "positive_final_effect": 0.0,
+          "negative_final_effect": 0.0
+        },
+        {
+          "placement_index": 5,
+          "focal_founder_entity_id": 27,
+          "neutral_focal_births": 9,
+          "positive_birth_effect": 0.10182486082551856,
+          "negative_birth_effect": -0.1384906659838725,
+          "positive_final_effect": 0.0,
+          "negative_final_effect": 0.01666705248521172
+        },
+        {
+          "placement_index": 6,
+          "focal_founder_entity_id": 19,
+          "neutral_focal_births": 6,
+          "positive_birth_effect": 0.03934933878854752,
+          "negative_birth_effect": -0.30378958919085397,
+          "positive_final_effect": 1.0671136216087391,
+          "negative_final_effect": -0.04688358589884967
+        },
+        {
+          "placement_index": 7,
+          "focal_founder_entity_id": 33,
+          "neutral_focal_births": 1,
+          "positive_birth_effect": 0.0,
+          "negative_birth_effect": -0.003159560290368013,
+          "positive_final_effect": 0.0,
+          "negative_final_effect": 0.02429269256904476
+        }
+      ]
+    },
+    {
+      "seed": 851320962,
+      "structural_health": true,
+      "founder_union_equals_sg32_focal_set": true,
+      "neutral_exposed_placement_count": 8,
+      "neutral_total_focal_births": 50,
+      "rare_aggregate": {
+        "positive_birth_effect": 0.06840746254980662,
+        "negative_birth_effect": -0.2897541580886971,
+        "positive_vs_negative_birth_effect": 0.3581616206385037,
+        "positive_final_effect": 0.07674468918332145,
+        "negative_final_effect": -0.07870676023745449,
+        "positive_vs_negative_final_effect": 0.15545144942077593,
+        "positive_post_birth_conversion": 0.008337226633514827
+      },
+      "standing_sg32": {
+        "positive_birth_effect": -0.02590243237977785,
+        "positive_final_effect": -0.2766201472172689,
+        "positive_post_birth_conversion": -0.25071771483749106
+      },
+      "frequency_comparison": {
+        "positive_birth_frequency_gain": 0.09430989492958447,
+        "positive_final_frequency_gain": 0.35336483640059035,
+        "positive_post_birth_conversion_frequency_gain": 0.2590549414710059
+      },
+      "placements": [
+        {
+          "placement_index": 0,
+          "focal_founder_entity_id": 25,
+          "neutral_focal_births": 6,
+          "positive_birth_effect": -0.003502630551202035,
+          "negative_birth_effect": -0.3223377256863076,
+          "positive_final_effect": -0.07290677080808727,
+          "negative_final_effect": -0.008368249670516192
+        },
+        {
+          "placement_index": 1,
+          "focal_founder_entity_id": 9,
+          "neutral_focal_births": 5,
+          "positive_birth_effect": 0.01763714148610651,
+          "negative_birth_effect": -0.40196247755696257,
+          "positive_final_effect": -0.008298802814695527,
+          "negative_final_effect": -0.008298802814695527
+        },
+        {
+          "placement_index": 2,
+          "focal_founder_entity_id": 17,
+          "neutral_focal_births": 6,
+          "positive_birth_effect": 0.5285252008653916,
+          "negative_birth_effect": -0.8295982832878028,
+          "positive_final_effect": 0.24618234154502838,
+          "negative_final_effect": -0.44696483901491657
+        },
+        {
+          "placement_index": 3,
+          "focal_founder_entity_id": 41,
+          "neutral_focal_births": 7,
+          "positive_birth_effect": -0.010507977598415152,
+          "negative_birth_effect": 0.017762456339840416,
+          "positive_final_effect": -0.0085106896679088,
+          "negative_final_effect": 0.24038535774871583
+        },
+        {
+          "placement_index": 4,
+          "focal_founder_entity_id": 43,
+          "neutral_focal_births": 5,
+          "positive_birth_effect": -0.19275643408653442,
+          "negative_birth_effect": -0.16111934914335224,
+          "positive_final_effect": -0.33769249302644244,
+          "negative_final_effect": -0.32952918238728124
+        },
+        {
+          "placement_index": 5,
+          "focal_founder_entity_id": 21,
+          "neutral_focal_births": 3,
+          "positive_birth_effect": 0.0,
+          "negative_birth_effect": 0.0,
+          "positive_final_effect": -0.016807118316381153,
+          "negative_final_effect": 0.0
+        },
+        {
+          "placement_index": 6,
+          "focal_founder_entity_id": 44,
+          "neutral_focal_births": 13,
+          "positive_birth_effect": 0.014493007302566863,
+          "negative_birth_effect": -0.45965853623163966,
+          "positive_final_effect": -0.31193905009734113,
+          "negative_final_effect": -1.15079804183868
+        },
+        {
+          "placement_index": 7,
+          "focal_founder_entity_id": 7,
+          "neutral_focal_births": 5,
+          "positive_birth_effect": 0.19337139298053962,
+          "negative_birth_effect": -0.16111934914335224,
+          "positive_final_effect": 1.1239300966523995,
+          "negative_final_effect": 1.0739196760777379
+        }
+      ]
+    },
+    {
+      "seed": 798537574,
+      "structural_health": true,
+      "founder_union_equals_sg32_focal_set": true,
+      "neutral_exposed_placement_count": 8,
+      "neutral_total_focal_births": 30,
+      "rare_aggregate": {
+        "positive_birth_effect": 0.18218510458002896,
+        "negative_birth_effect": -0.04112210372810082,
+        "positive_vs_negative_birth_effect": 0.22330720830812978,
+        "positive_final_effect": 0.12484056059391568,
+        "negative_final_effect": -0.010077641497966416,
+        "positive_vs_negative_final_effect": 0.1349182020918821,
+        "positive_post_birth_conversion": -0.05734454398611327
+      },
+      "standing_sg32": {
+        "positive_birth_effect": 0.15338973387623445,
+        "positive_final_effect": 0.2303572886379015,
+        "positive_post_birth_conversion": 0.07696755476166706
+      },
+      "frequency_comparison": {
+        "positive_birth_frequency_gain": 0.02879537070379451,
+        "positive_final_frequency_gain": -0.10551672804398582,
+        "positive_post_birth_conversion_frequency_gain": -0.13431209874778033
+      },
+      "placements": [
+        {
+          "placement_index": 0,
+          "focal_founder_entity_id": 16,
+          "neutral_focal_births": 6,
+          "positive_birth_effect": 0.37802806840930137,
+          "negative_birth_effect": -0.013986241974739855,
+          "positive_final_effect": 0.016949558313773316,
+          "negative_final_effect": -0.3125796240735079
+        },
+        {
+          "placement_index": 1,
+          "focal_founder_entity_id": 26,
+          "neutral_focal_births": 1,
+          "positive_birth_effect": 0.0,
+          "negative_birth_effect": -0.003454234868087269,
+          "positive_final_effect": 0.0,
+          "negative_final_effect": 0.01652930195121094
+        },
+        {
+          "placement_index": 2,
+          "focal_founder_entity_id": 23,
+          "neutral_focal_births": 1,
+          "positive_birth_effect": 0.0,
+          "negative_birth_effect": 0.40201087324007734,
+          "positive_final_effect": 0.0,
+          "negative_final_effect": -0.008163310639160315
+        },
+        {
+          "placement_index": 3,
+          "focal_founder_entity_id": 39,
+          "neutral_focal_births": 7,
+          "positive_birth_effect": 0.3580985624657749,
+          "negative_birth_effect": -0.15796541796180508,
+          "positive_final_effect": 1.4028236630711013,
+          "negative_final_effect": 1.1404593986036105
+        },
+        {
+          "placement_index": 4,
+          "focal_founder_entity_id": 38,
+          "neutral_focal_births": 5,
+          "positive_birth_effect": 0.010582109330536937,
+          "negative_birth_effect": -0.3805970415301507,
+          "positive_final_effect": -0.4301577206985354,
+          "negative_final_effect": -0.44628710262841986
+        },
+        {
+          "placement_index": 5,
+          "focal_founder_entity_id": 20,
+          "neutral_focal_births": 5,
+          "positive_birth_effect": 0.16828519076216297,
+          "negative_birth_effect": -0.16462197969455428,
+          "positive_final_effect": -0.37156355643248284,
+          "negative_final_effect": -0.44628710262841986
+        },
+        {
+          "placement_index": 6,
+          "focal_founder_entity_id": 18,
+          "neutral_focal_births": 3,
+          "positive_birth_effect": 0.24783616390458096,
+          "negative_birth_effect": 0.0,
+          "positive_final_effect": -0.36290549368936853,
+          "negative_final_effect": 0.0
+        },
+        {
+          "placement_index": 7,
+          "focal_founder_entity_id": 19,
+          "neutral_focal_births": 2,
+          "positive_birth_effect": 0.29465074176787454,
+          "negative_birth_effect": -0.010362787035546717,
+          "positive_final_effect": 0.7435780341868377,
+          "negative_final_effect": -0.02429269256904476
+        }
+      ]
+    },
+    {
+      "seed": 1441497773,
+      "structural_health": true,
+      "founder_union_equals_sg32_focal_set": true,
+      "neutral_exposed_placement_count": 8,
+      "neutral_total_focal_births": 31,
+      "rare_aggregate": {
+        "positive_birth_effect": 0.21728195926556387,
+        "negative_birth_effect": -0.03070475638403558,
+        "positive_vs_negative_birth_effect": 0.24798671564959945,
+        "positive_final_effect": 0.19462736663785918,
+        "negative_final_effect": -0.14944888805044654,
+        "positive_vs_negative_final_effect": 0.3440762546883057,
+        "positive_post_birth_conversion": -0.022654592627704695
+      },
+      "standing_sg32": {
+        "positive_birth_effect": 0.3329696060700109,
+        "positive_final_effect": -0.07293570557465845,
+        "positive_post_birth_conversion": -0.40590531164466936
+      },
+      "frequency_comparison": {
+        "positive_birth_frequency_gain": -0.11568764680444704,
+        "positive_final_frequency_gain": 0.2675630722125176,
+        "positive_post_birth_conversion_frequency_gain": 0.38325071901696467
+      },
+      "placements": [
+        {
+          "placement_index": 0,
+          "focal_founder_entity_id": 3,
+          "neutral_focal_births": 3,
+          "positive_birth_effect": 0.7599854146010805,
+          "negative_birth_effect": -0.2876820724517808,
+          "positive_final_effect": 0.5616840409994817,
+          "negative_final_effect": -0.4054651081081646
+        },
+        {
+          "placement_index": 1,
+          "focal_founder_entity_id": 8,
+          "neutral_focal_births": 3,
+          "positive_birth_effect": 0.37458786954372547,
+          "negative_birth_effect": -0.013841051411871419,
+          "positive_final_effect": 1.4277940920266428,
+          "negative_final_effect": -0.016129381929884445
+        },
+        {
+          "placement_index": 2,
+          "focal_founder_entity_id": 19,
+          "neutral_focal_births": 4,
+          "positive_birth_effect": 0.18232155679395445,
+          "negative_birth_effect": -0.006968669316093745,
+          "positive_final_effect": 0.2876820724517808,
+          "negative_final_effect": -0.3971663052934691
+        },
+        {
+          "placement_index": 3,
+          "focal_founder_entity_id": 27,
+          "neutral_focal_births": 6,
+          "positive_birth_effect": 0.1057518285174468,
+          "negative_birth_effect": 0.26549906327286266,
+          "positive_final_effect": 0.0,
+          "negative_final_effect": -0.33647223662121295
+        },
+        {
+          "placement_index": 4,
+          "focal_founder_entity_id": 7,
+          "neutral_focal_births": 2,
+          "positive_birth_effect": 0.0,
+          "negative_birth_effect": 0.0,
+          "positive_final_effect": 0.0,
+          "negative_final_effect": 0.0
+        },
+        {
+          "placement_index": 5,
+          "focal_founder_entity_id": 38,
+          "neutral_focal_births": 3,
+          "positive_birth_effect": 0.2442710977400857,
+          "negative_birth_effect": 0.0,
+          "positive_final_effect": 0.05043085362689226,
+          "negative_final_effect": 0.0
+        },
+        {
+          "placement_index": 6,
+          "focal_founder_entity_id": 48,
+          "neutral_focal_births": 6,
+          "positive_birth_effect": 0.09892586344704712,
+          "negative_birth_effect": -0.1887562090047341,
+          "positive_final_effect": -0.7869659357775998,
+          "negative_final_effect": -0.7094077014317257
+        },
+        {
+          "placement_index": 7,
+          "focal_founder_entity_id": 36,
+          "neutral_focal_births": 4,
+          "positive_birth_effect": -0.02758795651882906,
+          "negative_birth_effect": -0.013889112160667239,
+          "positive_final_effect": 0.016393809775675727,
+          "negative_final_effect": 0.6690496289808845
+        }
+      ]
+    },
+    {
+      "seed": 1888786349,
+      "structural_health": true,
+      "founder_union_equals_sg32_focal_set": true,
+      "neutral_exposed_placement_count": 7,
+      "neutral_total_focal_births": 54,
+      "rare_aggregate": {
+        "positive_birth_effect": 0.1597345255642103,
+        "negative_birth_effect": -0.3872479481473225,
+        "positive_vs_negative_birth_effect": 0.5469824737115327,
+        "positive_final_effect": 0.05411662909387849,
+        "negative_final_effect": -0.3507960136474719,
+        "positive_vs_negative_final_effect": 0.4049126427413504,
+        "positive_post_birth_conversion": -0.10561789647033182
+      },
+      "standing_sg32": {
+        "positive_birth_effect": 0.01295619896521294,
+        "positive_final_effect": -0.04343834909748456,
+        "positive_post_birth_conversion": -0.0563945480626975
+      },
+      "frequency_comparison": {
+        "positive_birth_frequency_gain": 0.14677832659899737,
+        "positive_final_frequency_gain": 0.09755497819136305,
+        "positive_post_birth_conversion_frequency_gain": -0.049223348407634315
+      },
+      "placements": [
+        {
+          "placement_index": 0,
+          "focal_founder_entity_id": 39,
+          "neutral_focal_births": 7,
+          "positive_birth_effect": 0.2066142493629992,
+          "negative_birth_effect": -0.7162124534909418,
+          "positive_final_effect": -1.200394982978052,
+          "negative_final_effect": -1.1841344621062717
+        },
+        {
+          "placement_index": 1,
+          "focal_founder_entity_id": 18,
+          "neutral_focal_births": 0,
+          "positive_birth_effect": 0.0,
+          "negative_birth_effect": 0.0,
+          "positive_final_effect": 0.0,
+          "negative_final_effect": 0.0
+        },
+        {
+          "placement_index": 2,
+          "focal_founder_entity_id": 21,
+          "neutral_focal_births": 6,
+          "positive_birth_effect": 0.1137939097862013,
+          "negative_birth_effect": -0.5955087109960293,
+          "positive_final_effect": -0.1009259185899607,
+          "negative_final_effect": -0.8332938123031868
+        },
+        {
+          "placement_index": 3,
+          "focal_founder_entity_id": 28,
+          "neutral_focal_births": 9,
+          "positive_birth_effect": -0.07814795213294179,
+          "negative_birth_effect": -0.3633639320895292,
+          "positive_final_effect": -0.0779615414697119,
+          "negative_final_effect": -0.30553968985178726
+        },
+        {
+          "placement_index": 4,
+          "focal_founder_entity_id": 31,
+          "neutral_focal_births": 11,
+          "positive_birth_effect": -0.05264373348542195,
+          "negative_birth_effect": -0.42883845929347286,
+          "positive_final_effect": 0.4253034503278288,
+          "negative_final_effect": 0.5994616964826225
+        },
+        {
+          "placement_index": 5,
+          "focal_founder_entity_id": 7,
+          "neutral_focal_births": 6,
+          "positive_birth_effect": 0.6058376965476873,
+          "negative_birth_effect": -0.34967374847974897,
+          "positive_final_effect": -0.04445176257083405,
+          "negative_final_effect": -0.2848371203195499
+        },
+        {
+          "placement_index": 6,
+          "focal_founder_entity_id": 8,
+          "neutral_focal_births": 9,
+          "positive_birth_effect": 0.09196009291904295,
+          "negative_birth_effect": -0.48361306024110595,
+          "positive_final_effect": -0.06224230887722104,
+          "negative_final_effect": -0.7892910411128478
+        },
+        {
+          "placement_index": 7,
+          "focal_founder_entity_id": 30,
+          "neutral_focal_births": 6,
+          "positive_birth_effect": 0.39046194151611546,
+          "negative_birth_effect": -0.1607732205877519,
+          "positive_final_effect": 1.4936060969089788,
+          "negative_final_effect": -0.008733679968754515
+        }
+      ]
+    },
+    {
+      "seed": 1264489382,
+      "structural_health": true,
+      "founder_union_equals_sg32_focal_set": true,
+      "neutral_exposed_placement_count": 8,
+      "neutral_total_focal_births": 38,
+      "rare_aggregate": {
+        "positive_birth_effect": 0.0632944606729936,
+        "negative_birth_effect": -0.3068532524663712,
+        "positive_vs_negative_birth_effect": 0.3701477131393648,
+        "positive_final_effect": 0.03425183315516145,
+        "negative_final_effect": -0.21701725796043742,
+        "positive_vs_negative_final_effect": 0.25126909111559886,
+        "positive_post_birth_conversion": -0.029042627517832154
+      },
+      "standing_sg32": {
+        "positive_birth_effect": 0.053901891022730464,
+        "positive_final_effect": 0.07338687343028605,
+        "positive_post_birth_conversion": 0.019484982407555584
+      },
+      "frequency_comparison": {
+        "positive_birth_frequency_gain": 0.009392569650263138,
+        "positive_final_frequency_gain": -0.0391350402751246,
+        "positive_post_birth_conversion_frequency_gain": -0.04852760992538774
+      },
+      "placements": [
+        {
+          "placement_index": 0,
+          "focal_founder_entity_id": 16,
+          "neutral_focal_births": 5,
+          "positive_birth_effect": 0.1508880341924419,
+          "negative_birth_effect": -0.41845230363497565,
+          "positive_final_effect": -0.33727901359115275,
+          "negative_final_effect": -1.4597968231128169
+        },
+        {
+          "placement_index": 1,
+          "focal_founder_entity_id": 45,
+          "neutral_focal_births": 2,
+          "positive_birth_effect": 0.0,
+          "negative_birth_effect": 0.0,
+          "positive_final_effect": 0.0,
+          "negative_final_effect": 0.0
+        },
+        {
+          "placement_index": 2,
+          "focal_founder_entity_id": 1,
+          "neutral_focal_births": 6,
+          "positive_birth_effect": -0.12419835754390673,
+          "negative_birth_effect": -0.14426592059471632,
+          "positive_final_effect": 0.01666705248521172,
+          "negative_final_effect": 0.6369074622370698
+        },
+        {
+          "placement_index": 3,
+          "focal_founder_entity_id": 4,
+          "neutral_focal_births": 4,
+          "positive_birth_effect": -0.006493529310549029,
+          "negative_birth_effect": 0.009820046180974984,
+          "positive_final_effect": -0.3453111852884172,
+          "negative_final_effect": -0.7666496425528715
+        },
+        {
+          "placement_index": 4,
+          "focal_founder_entity_id": 14,
+          "neutral_focal_births": 2,
+          "positive_birth_effect": 0.0,
+          "negative_birth_effect": -0.40222361418399366,
+          "positive_final_effect": 0.0,
+          "negative_final_effect": 0.008298802814695527
+        },
+        {
+          "placement_index": 5,
+          "focal_founder_entity_id": 26,
+          "neutral_focal_births": 7,
+          "positive_birth_effect": 0.12770047231372939,
+          "negative_birth_effect": -0.9541610059295653,
+          "positive_final_effect": -0.016807118316381153,
+          "negative_final_effect": -0.7346469114666974
+        },
+        {
+          "placement_index": 6,
+          "focal_founder_entity_id": 21,
+          "neutral_focal_births": 7,
+          "positive_birth_effect": 0.3184537311185345,
+          "negative_birth_effect": -0.14335143880549817,
+          "positive_final_effect": 0.23849182826100934,
+          "negative_final_effect": -0.057158413839948796
+        },
+        {
+          "placement_index": 7,
+          "focal_founder_entity_id": 6,
+          "neutral_focal_births": 5,
+          "positive_birth_effect": 0.04000533461369882,
+          "negative_birth_effect": -0.40219178276319534,
+          "positive_final_effect": 0.7182531016910216,
+          "negative_final_effect": 0.6369074622370698
+        }
+      ]
+    },
+    {
+      "seed": 1670470265,
+      "structural_health": true,
+      "founder_union_equals_sg32_focal_set": true,
+      "neutral_exposed_placement_count": 8,
+      "neutral_total_focal_births": 46,
+      "rare_aggregate": {
+        "positive_birth_effect": 0.07480663466908138,
+        "negative_birth_effect": -0.1866641427947316,
+        "positive_vs_negative_birth_effect": 0.261470777463813,
+        "positive_final_effect": 0.2362823850999276,
+        "negative_final_effect": -0.07233997753606697,
+        "positive_vs_negative_final_effect": 0.3086223626359946,
+        "positive_post_birth_conversion": 0.16147575043084622
+      },
+      "standing_sg32": {
+        "positive_birth_effect": 0.06762018767497913,
+        "positive_final_effect": 0.16709416883994277,
+        "positive_post_birth_conversion": 0.09947398116496364
+      },
+      "frequency_comparison": {
+        "positive_birth_frequency_gain": 0.007186446994102258,
+        "positive_final_frequency_gain": 0.06918821625998484,
+        "positive_post_birth_conversion_frequency_gain": 0.06200176926588258
+      },
+      "placements": [
+        {
+          "placement_index": 0,
+          "focal_founder_entity_id": 20,
+          "neutral_focal_births": 3,
+          "positive_birth_effect": 0.22637457189565602,
+          "negative_birth_effect": 0.01954459607297032,
+          "positive_final_effect": 0.6931471805599458,
+          "negative_final_effect": 0.7339691750802007
+        },
+        {
+          "placement_index": 1,
+          "focal_founder_entity_id": 27,
+          "neutral_focal_births": 7,
+          "positive_birth_effect": 0.05370417897186108,
+          "negative_birth_effect": -0.884865264749982,
+          "positive_final_effect": 0.5270861446377708,
+          "negative_final_effect": -1.114612630014551
+        },
+        {
+          "placement_index": 2,
+          "focal_founder_entity_id": 39,
+          "neutral_focal_births": 4,
+          "positive_birth_effect": 0.003241493924170946,
+          "negative_birth_effect": 0.003241493924170946,
+          "positive_final_effect": -0.00796816964917646,
+          "negative_final_effect": 0.4379882998137248
+        },
+        {
+          "placement_index": 3,
+          "focal_founder_entity_id": 14,
+          "neutral_focal_births": 1,
+          "positive_birth_effect": 0.0,
+          "negative_birth_effect": 0.0,
+          "positive_final_effect": 0.0,
+          "negative_final_effect": 0.0
+        },
+        {
+          "placement_index": 4,
+          "focal_founder_entity_id": 38,
+          "neutral_focal_births": 6,
+          "positive_birth_effect": 0.1367940382593389,
+          "negative_birth_effect": -0.35262767684349816,
+          "positive_final_effect": 0.024491020008295727,
+          "negative_final_effect": -0.3892045872363843
+        },
+        {
+          "placement_index": 5,
+          "focal_founder_entity_id": 1,
+          "neutral_focal_births": 10,
+          "positive_birth_effect": 0.11038472817493838,
+          "negative_birth_effect": -0.10516247624733666,
+          "positive_final_effect": 0.07598590697792185,
+          "negative_final_effect": -0.26298945986140954
+        },
+        {
+          "placement_index": 6,
+          "focal_founder_entity_id": 8,
+          "neutral_focal_births": 6,
+          "positive_birth_effect": 0.28780272154404285,
+          "negative_birth_effect": 0.15993556682103316,
+          "positive_final_effect": 0.5775169982646631,
+          "negative_final_effect": 0.008097210232619112
+        },
+        {
+          "placement_index": 7,
+          "focal_founder_entity_id": 36,
+          "neutral_focal_births": 9,
+          "positive_birth_effect": -0.2198486554173571,
+          "negative_birth_effect": -0.3333793813352104,
+          "positive_final_effect": 0.0,
+          "negative_final_effect": 0.008032171697264445
+        }
+      ]
+    },
+    {
+      "seed": 920886312,
+      "structural_health": true,
+      "founder_union_equals_sg32_focal_set": true,
+      "neutral_exposed_placement_count": 8,
+      "neutral_total_focal_births": 49,
+      "rare_aggregate": {
+        "positive_birth_effect": 0.12361611816629514,
+        "negative_birth_effect": -0.16681990624123755,
+        "positive_vs_negative_birth_effect": 0.2904360244075327,
+        "positive_final_effect": 0.17974382287233875,
+        "negative_final_effect": -0.2177564113183464,
+        "positive_vs_negative_final_effect": 0.39750023419068514,
+        "positive_post_birth_conversion": 0.05612770470604361
+      },
+      "standing_sg32": {
+        "positive_birth_effect": 0.1732108971065489,
+        "positive_final_effect": 0.18555257737540098,
+        "positive_post_birth_conversion": 0.012341680268852073
+      },
+      "frequency_comparison": {
+        "positive_birth_frequency_gain": -0.04959477894025377,
+        "positive_final_frequency_gain": -0.00580875450306223,
+        "positive_post_birth_conversion_frequency_gain": 0.04378602443719154
+      },
+      "placements": [
+        {
+          "placement_index": 0,
+          "focal_founder_entity_id": 5,
+          "neutral_focal_births": 11,
+          "positive_birth_effect": -0.03623905161620655,
+          "negative_birth_effect": -0.11307148365949482,
+          "positive_final_effect": 0.01666705248521172,
+          "negative_final_effect": 0.025105921131076236
+        },
+        {
+          "placement_index": 1,
+          "focal_founder_entity_id": 20,
+          "neutral_focal_births": 1,
+          "positive_birth_effect": 0.04242071588395202,
+          "negative_birth_effect": -0.0031897953681001567,
+          "positive_final_effect": -0.016000341346440905,
+          "negative_final_effect": -0.016000341346440905
+        },
+        {
+          "placement_index": 2,
+          "focal_founder_entity_id": 15,
+          "neutral_focal_births": 1,
+          "positive_birth_effect": 0.7422568845946937,
+          "negative_birth_effect": 0.0,
+          "positive_final_effect": 1.043696531071995,
+          "negative_final_effect": -0.6809766449396895
+        },
+        {
+          "placement_index": 3,
+          "focal_founder_entity_id": 8,
+          "neutral_focal_births": 7,
+          "positive_birth_effect": 0.01973748283832144,
+          "negative_birth_effect": -0.303837512674066,
+          "positive_final_effect": -0.32817343380651787,
+          "negative_final_effect": -0.32817343380651787
+        },
+        {
+          "placement_index": 4,
+          "focal_founder_entity_id": 31,
+          "neutral_focal_births": 3,
+          "positive_birth_effect": -0.0032102756302485602,
+          "negative_birth_effect": 0.0,
+          "positive_final_effect": -0.2959125715882962,
+          "negative_final_effect": 0.008298802814695083
+        },
+        {
+          "placement_index": 5,
+          "focal_founder_entity_id": 18,
+          "neutral_focal_births": 11,
+          "positive_birth_effect": 0.18430371799794587,
+          "negative_birth_effect": -0.15216851862326708,
+          "positive_final_effect": 0.4054651081081646,
+          "negative_final_effect": -0.3121730924600765
+        },
+        {
+          "placement_index": 6,
+          "focal_founder_entity_id": 9,
+          "neutral_focal_births": 3,
+          "positive_birth_effect": 0.016207810226853248,
+          "negative_birth_effect": -0.7090964819676238,
+          "positive_final_effect": 1.0668635903535297,
+          "negative_final_effect": 0.024491020008295727
+        },
+        {
+          "placement_index": 7,
+          "focal_founder_entity_id": 34,
+          "neutral_focal_births": 12,
+          "positive_birth_effect": 0.02345166103504992,
+          "negative_birth_effect": -0.053195457637348564,
+          "positive_final_effect": -0.45465535229893606,
+          "negative_final_effect": -0.4626235219481134
+        }
+      ]
+    }
+  ],
+  "shared_runtime_changed": false,
+  "correct_sign_used": false,
+  "correct_action_used": false,
+  "fitness_selector_used": false,
+  "evolved_context_value_qualified": false
+}

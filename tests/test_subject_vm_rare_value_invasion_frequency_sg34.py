@@ -120,3 +120,28 @@ def test_sg34_local_run_contract_requires_frozen_target_and_full_panel() -> None
     assert "--max-workers 24" in text
     assert "192/192" in text
     assert "不是 evidence" in text
+
+def test_sg34_formal_result_is_frozen_as_rare_lineage_gradient_not_evolved_value() -> None:
+    import json
+    from pathlib import Path
+    assessment = json.loads(Path(
+        "studies/d1z_subject_vm_rare_value_invasion_frequency_sg34_v1/formal/sg34_formal_assessment.json"
+    ).read_text(encoding="utf-8"))
+    assert assessment["status"] == "QUALIFIED-RARE-INVASION-LINEAGE-GRADIENT"
+    assert assessment["source_count"] == 8
+    assert assessment["structural_health_count"] == 8
+    assert assessment["exposure_qualified_source_count"] == 8
+    assert assessment["rare_birth_ordering_qualified"] is True
+    assert assessment["rare_lineage_ordering_qualified"] is True
+    assert assessment["negative_frequency_dependent_conversion_qualified"] is False
+    for gate in assessment["birth_ordering_gates"].values():
+        assert gate["positive_source_count"] == 8
+        assert gate["passed"] is True
+    for gate in assessment["final_lineage_ordering_gates"].values():
+        assert gate["positive_source_count"] == 8
+        assert gate["passed"] is True
+    assert assessment["frequency_conversion_gates"]["positive_final_rare_minus_standing"]["passed"] is False
+    assert assessment["frequency_conversion_gates"]["positive_post_birth_conversion_rare_minus_standing"]["passed"] is False
+    assert assessment["evolved_context_value_qualified"] is False
+    assert assessment["correct_sign_used"] is False
+    assert assessment["fitness_selector_used"] is False
