@@ -19,3 +19,7 @@ SG-39～42 已证明：fixed-step 会把零均值非因果 credit 积成 random 
 - 不设新 qualification threshold，继续只读 SG-38 四个 core floor。
 
 只有新 scheme 同时：causal gain/edge 8/8、noncausal bound与margin至少7/8、pre-delayed write 8/8，并且 mean absolute noncausal edge/gain 都不劣于 `n^-1/2`，才授权8-source formal。否则不得调收缩系数，转向更一般的 eligibility competition / predictive-credit substrate。
+
+## local full-run operator
+
+远端容器对部分 SG-41 inverse-sqrt baseline record 存在显著 I/O/吞吐异质；单条 scientific record 在本地临时 runtime 上可正常完成，且同一 SG-43 record 用 `/mnt/data` runtime 与 `/tmp` runtime 重跑为**整份 JSON byte-exact**。因此 development 不缩规模、不复用 partial records，冻结 direct fresh-process 本地整轮 runner：每record runtime使用系统临时目录，stderr直接写文件而不是未drain的PIPE；正式 evidence仍只由24个原子record与 frozen assembler产生。
