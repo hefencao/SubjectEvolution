@@ -16,8 +16,9 @@ def test_sg37_horizon_contract_only_extends_observation() -> None:
 
 def test_sg37_requires_frozen_arm_exactness_before_extension_is_accepted() -> None:
     source = Path("src/se/experiments/subject_vm_birth_state_horizon_audit_sg37.py").read_text(encoding="utf-8")
-    assert 'checkpoints["300"] == frozen["payload"]' in source
+    assert 'checkpoint_300_sha256 == expected_checkpoint_300_payload_sha256' in source
     assert "SG-37 300-tick checkpoint diverged from frozen SG-36 arm" in source
+    assert 'checkpoint_300_payload_sha256' in source
     assert "SG-37 assembled 300 source report diverged from frozen SG-36 report" in source
 
 
@@ -32,3 +33,11 @@ def test_sg37_frozen_development_keeps_300_exact_and_records_survivor_drift() ->
     assert p7["300"]["static_positive_vs_neutral"] > 0.0
     assert p7["600"]["static_positive_vs_neutral"] < -0.20
     assert p7["600"]["neutral_vs_static_negative"] > 0.70
+
+
+def test_sg37_formal_operator_is_fresh_full_rerun_capable() -> None:
+    source=Path("studies/d1z_subject_vm_birth_state_horizon_audit_sg37_v1/run_formal_fresh_processes.py").read_text(encoding="utf-8")
+    assert "--max-workers" in source
+    assert "dest.unlink()" in source
+    assert "expected_worlds" in source
+    assert "assemble" in source

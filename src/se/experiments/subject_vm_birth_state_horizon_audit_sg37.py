@@ -10,6 +10,7 @@ from __future__ import annotations
 
 import argparse
 from dataclasses import asdict
+import hashlib
 import json
 import os
 from pathlib import Path
@@ -41,6 +42,7 @@ from .subject_vm_de_novo_static_value_selection_g3 import _alive_rows, _row_by_e
 STUDY_SCHEMA = "se-subject-vm-birth-state-horizon-audit-sg37-v1"
 ARM_SCHEMA = "se-subject-vm-birth-state-horizon-audit-sg37-arm-v1"
 REPORT_SCHEMA = "se-subject-vm-birth-state-horizon-audit-sg37-report-v1"
+TARGET_SCHEMA = "se-subject-vm-birth-state-horizon-audit-sg37-target-v1"
 CHECKPOINTS = (300, 450, 600)
 MAX_FOLLOWUP_TICKS = 600
 
@@ -87,10 +89,46 @@ def _payload_snapshot(*, sim, p, injection: dict[str, Any], arm: str, focal_ids:
     }
 
 
-def run_extended_arm(*, seed: int, placement_index: int, arm: str, frozen_sg36_arm_path: str | Path, output_dir: str | Path) -> dict[str, Any]:
-    frozen = json.loads(Path(frozen_sg36_arm_path).read_text(encoding="utf-8"))
-    if int(frozen["seed"]) != int(seed) or int(frozen["placement_index"]) != int(placement_index) or frozen["arm"] != arm:
-        raise ValueError("SG-37 frozen SG-36 arm identity mismatch")
+def _canonical_sha256(value: Any) -> str:
+    return hashlib.sha256(json.dumps(value, ensure_ascii=False, sort_keys=True, separators=(",", ":")).encode()).hexdigest()
+
+
+def _sha256_file(path: str | Path) -> str:
+    h=hashlib.sha256()
+    with Path(path).open("rb") as f:
+        for chunk in iter(lambda:f.read(1024*1024), b""):
+            h.update(chunk)
+    return h.hexdigest()
+
+
+def verify_target(target_path: str | Path) -> dict[str, Any]:
+    target=json.loads(Path(target_path).read_text(encoding="utf-8"))
+    if target.get("schema") != TARGET_SCHEMA:
+        raise ValueError("SG-37 target schema mismatch")
+    expected=target.get("target_sha256")
+    unsigned=dict(target); unsigned.pop("target_sha256",None)
+    if expected != _canonical_sha256(unsigned):
+        raise ValueError("SG-37 target self-hash mismatch")
+    if _sha256_file(target["experiment_source_path"]) != target["experiment_source_sha256"]:
+        raise ValueError("SG-37 experiment source SHA mismatch")
+    if _sha256_file(target["sg36_formal_report_path"]) != target["sg36_formal_report_sha256"]:
+        raise ValueError("SG-37 SG-36 report SHA mismatch")
+    if _sha256_file(target["sg36_formal_assessment_path"]) != target["sg36_formal_assessment_sha256"]:
+        raise ValueError("SG-37 SG-36 assessment SHA mismatch")
+    if tuple(int(v) for v in target["formal_seeds"]) != tuple(int(v) for v in json.loads(Path(target["sg36_formal_report_path"]).read_text(encoding="utf-8"))["formal_seeds"]):
+        raise ValueError("SG-37 seed identity changed")
+    if tuple(int(v) for v in target["placements"]) != BIRTH_PLACEMENTS or tuple(target["arms"]) != ARMS:
+        raise ValueError("SG-37 panel identity changed")
+    if tuple(int(v) for v in target["checkpoints"]) != CHECKPOINTS:
+        raise ValueError("SG-37 checkpoints changed")
+    hashes=target["checkpoint_300_payload_sha256"]
+    expected_keys={f"{seed}:{placement}:{arm}" for seed in target["formal_seeds"] for placement in BIRTH_PLACEMENTS for arm in ARMS}
+    if set(hashes) != expected_keys:
+        raise ValueError("SG-37 frozen checkpoint hash manifest incomplete")
+    return target
+
+
+def run_extended_arm(*, seed: int, placement_index: int, arm: str, expected_checkpoint_300_payload_sha256: str, output_dir: str | Path) -> dict[str, Any]:
     base, p, injection = _advance_to_birth(seed=int(seed), placement_index=int(placement_index))
     sim = base.clone(Path(output_dir))
     pre_clone_sha = _state_projection_sha256(sim)
@@ -196,7 +234,8 @@ def run_extended_arm(*, seed: int, placement_index: int, arm: str, frozen_sg36_a
                 pre_clone_sha=pre_clone_sha, before_body=before_body, after_body=after_body, contract=contract,
             )
 
-    checkpoint_300_exact = checkpoints["300"] == frozen["payload"]
+    checkpoint_300_sha256 = _canonical_sha256(checkpoints["300"])
+    checkpoint_300_exact = checkpoint_300_sha256 == expected_checkpoint_300_payload_sha256
     if not checkpoint_300_exact:
         raise AssertionError("SG-37 300-tick checkpoint diverged from frozen SG-36 arm")
     return {
@@ -210,6 +249,7 @@ def run_extended_arm(*, seed: int, placement_index: int, arm: str, frozen_sg36_a
         "injection": injection,
         "checkpoint_payloads": checkpoints,
         "checkpoint_300_exact_frozen_sg36": True,
+        "checkpoint_300_payload_sha256": checkpoint_300_sha256,
         "observer_only": True,
         "shared_runtime_changed": False,
     }
@@ -235,9 +275,10 @@ def _checkpoint_report(*, checkpoint: int, arm_records: dict[tuple[int, int, str
     return {"checkpoint": int(checkpoint), "sources": sources, "sg36_gate_status": assessment["status"], "sg36_gate_assessment": assessment}
 
 
-def assemble_audit(*, arm_dir: str | Path, sg36_report_path: str | Path, output: str | Path) -> dict[str, Any]:
-    frozen_report = json.loads(Path(sg36_report_path).read_text(encoding="utf-8"))
-    seeds = [int(v) for v in frozen_report["formal_seeds"]]
+def assemble_audit(*, target_path: str | Path, arm_dir: str | Path, output: str | Path) -> dict[str, Any]:
+    target=verify_target(target_path)
+    frozen_report = json.loads(Path(target["sg36_formal_report_path"]).read_text(encoding="utf-8"))
+    seeds = [int(v) for v in target["formal_seeds"]]
     root = Path(arm_dir)
     records: dict[tuple[int, int, str], dict[str, Any]] = {}
     for seed in seeds:
@@ -266,6 +307,7 @@ def assemble_audit(*, arm_dir: str | Path, sg36_report_path: str | Path, output:
         "checkpoints": checkpoints,
         "checkpoint_300_exact_arm_count": len(records),
         "checkpoint_300_source_report_exact": True,
+        "target_sha256": target["target_sha256"],
         "claim_boundary": "horizon sufficiency of the frozen SG-36 controlled newborn bridge only; no new capability qualification and no lifecycle/value change",
     }
     out = Path(output)
@@ -281,11 +323,13 @@ def _cli() -> None:
     run.add_argument("--seed", type=int, required=True)
     run.add_argument("--placement", type=int, required=True)
     run.add_argument("--arm", choices=ARMS, required=True)
-    run.add_argument("--frozen-sg36-arm", required=True)
+    run.add_argument("--target", required=True)
     run.add_argument("--output", required=True)
+    verify = sub.add_parser("verify-target")
+    verify.add_argument("--target", required=True)
     assemble = sub.add_parser("assemble")
+    assemble.add_argument("--target", required=True)
     assemble.add_argument("--arm-dir", required=True)
-    assemble.add_argument("--sg36-report", required=True)
     assemble.add_argument("--output", required=True)
     args = parser.parse_args()
     if args.command == "run-arm":
@@ -294,14 +338,20 @@ def _cli() -> None:
         if runtime_dir.exists():
             import shutil
             shutil.rmtree(runtime_dir)
-        payload = run_extended_arm(seed=args.seed, placement_index=args.placement, arm=args.arm, frozen_sg36_arm_path=args.frozen_sg36_arm, output_dir=runtime_dir)
+        target=verify_target(args.target)
+        key=f"{args.seed}:{args.placement}:{args.arm}"
+        payload = run_extended_arm(seed=args.seed, placement_index=args.placement, arm=args.arm, expected_checkpoint_300_payload_sha256=target["checkpoint_300_payload_sha256"][key], output_dir=runtime_dir)
         out.parent.mkdir(parents=True, exist_ok=True)
         tmp = out.with_suffix(out.suffix + ".tmp")
         tmp.write_text(json.dumps(payload, ensure_ascii=False, indent=2), encoding="utf-8")
         tmp.replace(out)
         print(json.dumps({"seed": args.seed, "placement": args.placement, "arm": args.arm, "output": str(out)}, ensure_ascii=False), flush=True)
         os._exit(0)
-    result = assemble_audit(arm_dir=args.arm_dir, sg36_report_path=args.sg36_report, output=args.output)
+    if args.command == "verify-target":
+        target=verify_target(args.target)
+        print(json.dumps({"passed":True,"target_sha256":target["target_sha256"]},ensure_ascii=False))
+        return
+    result = assemble_audit(target_path=args.target, arm_dir=args.arm_dir, output=args.output)
     print(json.dumps({"status": result["status"], "sources": result["source_count"]}, ensure_ascii=False))
 
 
