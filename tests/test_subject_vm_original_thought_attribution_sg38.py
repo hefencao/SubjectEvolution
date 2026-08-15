@@ -1,0 +1,39 @@
+from pathlib import Path
+
+from se.experiments.subject_vm_original_thought_attribution_sg38 import (
+    ARMS,
+    Parameters,
+    _action_map,
+    _contained_action,
+    _exposed_action,
+)
+from se.env.object_custody import ObjectCustodyTransition
+from se.policy import Action
+
+
+def test_sg38_action_recoding_is_symmetric_and_semantic_free():
+    for recoding in ("rest-contained", "signal-contained"):
+        mapping = _action_map(recoding)
+        assert mapping[_contained_action(recoding)] == int(ObjectCustodyTransition.ATTACHED_CONTAINED)
+        assert mapping[_exposed_action(recoding)] == int(ObjectCustodyTransition.ATTACHED_EXPOSED)
+        assert {_contained_action(recoding), _exposed_action(recoding)} == {int(Action.REST), int(Action.SIGNAL)}
+
+
+def test_sg38_contract_keeps_selector_out_of_positive_path():
+    Parameters().validate()
+    assert "intact" in ARMS
+    assert "causal-recall-cut" in ARMS
+    source = Path("src/se/experiments/subject_vm_original_thought_attribution_sg38.py").read_text(encoding="utf-8")
+    assert '"a7_or_selector_enters_subject_update": False' in source
+    assert "SubjectVMInteractionAttributionBinder" not in source
+    assert "commit_exact_historical_write" not in source
+    assert '"correct_action_enters_subject_path": False' in source
+
+
+def test_original_attribution_chain_document_is_not_proxy_replaceable():
+    text = Path("docs/迭代/v0.193_思维链分层归因主实验链路.md").read_text(encoding="utf-8")
+    assert "直接持有物品" in text
+    assert "被攻击 / 发生争夺" in text
+    assert "SG-30 已经拆掉 A7" in text
+    assert "不得替代本主实验" in text
+    assert "R10" in text and "R13" in text and "SG-30" in text

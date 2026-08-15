@@ -1,0 +1,49 @@
+# SG-38 原始 ThoughtEvent 分层归因物理闭环
+
+本 study 直接执行 `docs/迭代/v0.193_思维链分层归因主实验链路.md` 的当前唯一整合门，不再以 acquisition / reproduction / value-selection 代理主实验。
+
+## 问题
+
+物理链保持为：
+
+`直接持有/暴露对象 → 发生争夺 → 对象材料丢失 → 延迟 viability/energy debit → 后续对象重遇行为`
+
+两种 world 只改变真实物理 causal locus：
+
+- `exposure-causal`：争夺在 early custody Action 后立即结算；late “受攻击后” ThoughtEvent 发生在本次损失已经结算之后，因此本次 consequence 的 conditioning event 必须是 early Action；
+- `defense-causal`：early 后做 cue-independent physical release，攻击接触存在但结算延迟到 late response 后；late custody Action 重建 relation 并成为 conditioning event。
+
+两个 stage 后才发生客观 energy debit，因此 feedback 对 early / late 都是 delayed。
+
+## 与历史实验的关系
+
+- R10 提供 ordinary world early/late physical causal ground truth；
+- R13 提供 later FREE / ATTACHED_EXPOSED re-encounter 的 ordinary custody manifestation；
+- SG-30 提供 **已经拆掉 A7** 的 sampled-policy eligibility + graph-owned feedback plasticity。
+
+SG-38 不执行 selected-locus write。`conditioning_custody_event_id` 只作为 observer ground truth，不进入 Subject Graph、feedback carrier 或 update。
+
+## controlled value
+
+失去材料后，study world 对 responder 的真实 `energy` 扣除 `0.10`；该实际 physical delta 作为 Objective-Fact 进入一个固定 graph-owned modulation readout。没有 loss 时提交同 schedule 的 zero delta。
+
+这是 value formation 隔离层：固定的只是 `energy delta → modulation`，不提供 causal stage、ThoughtEvent ID、correct Action 或 write target。positive 结果不能声称 evolved value。
+
+## Action shortcut audit
+
+formal 前必须同时保留两种 custody recoding：
+
+- `rest-contained`：REST→contained，SIGNAL→exposed；
+- `signal-contained`：SIGNAL→contained，REST→exposed。
+
+资格对象是 objective contained/exposed behavior，而不是固定 Action 名称。
+
+## development controls
+
+- `intact`
+- `causal-recall-cut`：observer oracle 只在 negative control 中切真实 causal stage recall；不向 positive path提供答案；
+- `noncausal-recall-cut`：切非 causal stage，检验层位特异性；
+- `zero-value`：保留物理链/feedback schedule，但 modulation gate=0；
+- `plasticity-write-cut`：普通 feedback plasticity照常执行并付成本，随后回滚本 episode retained edge delta。
+
+Development 只决定 formal 是否可识别与效应尺度；当前尚未冻结 formal threshold。
