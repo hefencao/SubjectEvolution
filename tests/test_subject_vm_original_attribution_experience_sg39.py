@@ -14,3 +14,18 @@ def test_sg39_frozen_observer_points_to_experience_component_not_proxy_route() -
     assert d["interpretation_boundary"]["finite_experience_confounding_is_proven_sufficient_cause"] is False
     assert d["interpretation_boundary"]["structural_temporal_credit_defect_is_proven"] is False
     assert d["interpretation_boundary"]["observer_enters_subject_path"] is False
+
+
+def test_sg39_experience_development_changes_only_training_count() -> None:
+    from dataclasses import asdict
+    from se.experiments.subject_vm_original_attribution_experience_sg39 import ExperienceParameters,HORIZONS,DEVELOPMENT_SEEDS
+    from se.experiments.subject_vm_original_thought_attribution_sg38 import Parameters as SG38Parameters
+    assert HORIZONS == (48,96,192)
+    assert DEVELOPMENT_SEEDS == (39001,39002)
+    base=asdict(SG38Parameters(seeds=(39001,)))
+    for horizon in HORIZONS:
+        p=ExperienceParameters(seeds=(39001,),training_episodes=horizon); p.validate()
+        d=asdict(p)
+        assert d.pop("training_episodes") == horizon
+        b=dict(base); b.pop("training_episodes")
+        assert d == b

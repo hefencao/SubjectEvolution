@@ -121,14 +121,68 @@ def diagnose_sg38_formal(*, record_dir: Path) -> dict[str, Any]:
     }
 
 
+
+@dataclass(frozen=True)
+class ExperienceParameters(SG38Parameters):
+    seeds: tuple[int, ...] = DEVELOPMENT_SEEDS
+    training_episodes: int = 48
+    def validate(self) -> None:
+        if self.training_episodes not in HORIZONS:
+            raise ValueError(f"SG-39 training horizon must be one of {HORIZONS}")
+        SG38Parameters.validate(replace(self, training_episodes=48))
+
+
+def _experience_params(seed: int, horizon: int) -> ExperienceParameters:
+    p=ExperienceParameters(seeds=(int(seed),),training_episodes=int(horizon)); p.validate(); return p
+
+
+def run_experience_record(*, seed:int, world:str, recoding:str, horizon:int, runtime_dir:Path) -> dict[str,Any]:
+    p=_experience_params(seed,horizon)
+    record=_sg38_run_record(seed=seed,world=world,recoding=recoding,arm="intact",runtime_dir=runtime_dir,p=p)
+    return {"schema":RECORD_SCHEMA,"seed":seed,"world":world,"recoding":recoding,"horizon":horizon,"sg38_record":record,
+            "metrics":{"noncausal_action_loss_correlation":_noncausal_action_loss_corr(record),"noncausal_edge_alignment":float(record["noncausal_edge_alignment"]),"noncausal_physical_gain":float(record["noncausal_contained_gain"]),"causal_edge_alignment":float(record["causal_edge_alignment"]),"causal_physical_gain":float(record["causal_contained_gain"]),"attribution_margin":float(record["attribution_margin"]),"pre_delayed_write_exact":bool(record["pre_delayed_write_exact"])},
+            "scientific_identity_delta":{"training_episodes_only":True,"observer_feedback":False}}
+
+
+def _experience_key(seed:int,world:str,recoding:str,horizon:int)->str:
+    return f"{seed}__{world}__{recoding}__episodes-{horizon}"
+
+
+def assemble_experience_development(*,record_dir:Path,output:Path)->dict[str,Any]:
+    records={}
+    for seed in DEVELOPMENT_SEEDS:
+      for world in WORLDS:
+       for recoding in RECODINGS:
+        for horizon in HORIZONS:
+         key=_experience_key(seed,world,recoding,horizon); d=json.loads((record_dir/f"{key}.json").read_text())
+         if (d.get("schema"),d.get("seed"),d.get("world"),d.get("recoding"),d.get("horizon")) != (RECORD_SCHEMA,seed,world,recoding,horizon): raise ValueError(key)
+         records[key]=d
+    prefix=True
+    for seed in DEVELOPMENT_SEEDS:
+      for world in WORLDS:
+       for recoding in RECODINGS:
+        base=records[_experience_key(seed,world,recoding,48)]["sg38_record"]["episodes"]
+        for h in (96,192): prefix &= _canonical_sha256(base)==_canonical_sha256(records[_experience_key(seed,world,recoding,h)]["sg38_record"]["episodes"][:48])
+    summaries=[]
+    for h in HORIZONS:
+      ms=[d["metrics"] for d in records.values() if d["horizon"]==h]; x=[m["noncausal_action_loss_correlation"] for m in ms]; e=[m["noncausal_edge_alignment"] for m in ms]; g=[m["noncausal_physical_gain"] for m in ms]
+      summaries.append({"horizon":h,"combination_count":len(ms),"mean_absolute_noncausal_action_loss_correlation":float(np.mean(np.abs(x))),"mean_absolute_noncausal_edge_alignment":float(np.mean(np.abs(e))),"mean_absolute_noncausal_physical_gain":float(np.mean(np.abs(g))),"noncausal_gain_bound_pass_count":int(np.count_nonzero(np.abs(g)<=.2)),"attribution_margin_pass_count":sum(m["attribution_margin"]>=.15 for m in ms),"causal_gain_floor_pass_count":sum(m["causal_physical_gain"]>=.2 for m in ms),"causal_edge_floor_pass_count":sum(m["causal_edge_alignment"]>=.25 for m in ms),"pre_delayed_write_exact_count":sum(m["pre_delayed_write_exact"] for m in ms),"noncausal_correlation_to_edge":_linear_relation(x,e),"noncausal_correlation_to_gain":_linear_relation(x,g)})
+    by={x["horizon"]:x for x in summaries}
+    report={"schema":DEVELOPMENT_SCHEMA,"status":"DEVELOPMENT-COMPLETE-NO-FORMAL-CLAIM","seeds":list(DEVELOPMENT_SEEDS),"horizons":list(HORIZONS),"worlds":list(WORLDS),"recodings":list(RECODINGS),"arm":"intact","record_count":len(records),"first_48_episode_prefix_exact_across_horizons":bool(prefix),"summaries":summaries,"descriptive_change_48_to_192":{"mean_abs_noncausal_action_loss_correlation":by[192]["mean_absolute_noncausal_action_loss_correlation"]-by[48]["mean_absolute_noncausal_action_loss_correlation"],"mean_abs_noncausal_edge_alignment":by[192]["mean_absolute_noncausal_edge_alignment"]-by[48]["mean_absolute_noncausal_edge_alignment"],"mean_abs_noncausal_physical_gain":by[192]["mean_absolute_noncausal_physical_gain"]-by[48]["mean_absolute_noncausal_physical_gain"],"noncausal_gain_bound_pass_count":by[192]["noncausal_gain_bound_pass_count"]-by[48]["noncausal_gain_bound_pass_count"]},"claim_boundary":{"development_only":True,"sg38_formal_gate_reassessed":False,"world_value_eligibility_plasticity_recoding_changed":False,"only_training_experience_changed":True,"structural_credit_substrate_change_authorized":False},"record_digest":_canonical_sha256({k:records[k] for k in sorted(records)})}
+    _write_json(output,report); return report
+
 def main() -> None:
-    parser=argparse.ArgumentParser(description="SG-39 SG-38 formal finite-experience observer")
-    parser.add_argument("--record-dir",type=Path,required=True)
-    parser.add_argument("--output",type=Path,required=True)
+    parser=argparse.ArgumentParser(description="SG-39 finite-experience attribution diagnosis/component")
+    sub=parser.add_subparsers(dest="command",required=True)
+    obs=sub.add_parser("diagnose-formal"); obs.add_argument("--record-dir",type=Path,required=True); obs.add_argument("--output",type=Path,required=True)
+    run=sub.add_parser("run-record"); run.add_argument("--seed",type=int,required=True); run.add_argument("--world",choices=WORLDS,required=True); run.add_argument("--recoding",choices=RECODINGS,required=True); run.add_argument("--horizon",type=int,choices=HORIZONS,required=True); run.add_argument("--output",type=Path,required=True); run.add_argument("--runtime-dir",type=Path,required=True)
+    ass=sub.add_parser("assemble-development"); ass.add_argument("--record-dir",type=Path,required=True); ass.add_argument("--output",type=Path,required=True)
     args=parser.parse_args()
-    result=diagnose_sg38_formal(record_dir=args.record_dir)
-    _write_json(args.output,result)
-    print(json.dumps({"status":result["status"],"record_count":result["record_count"]},ensure_ascii=False))
+    if args.command=="diagnose-formal":
+        result=diagnose_sg38_formal(record_dir=args.record_dir); _write_json(args.output,result); print(json.dumps({"status":result["status"],"record_count":result["record_count"]},ensure_ascii=False)); return
+    if args.command=="run-record":
+        result=run_experience_record(seed=args.seed,world=args.world,recoding=args.recoding,horizon=args.horizon,runtime_dir=args.runtime_dir); _write_json(args.output,result); print(json.dumps({"seed":args.seed,"world":args.world,"recoding":args.recoding,"horizon":args.horizon},ensure_ascii=False)); return
+    report=assemble_experience_development(record_dir=args.record_dir,output=args.output); print(json.dumps(report,ensure_ascii=False,indent=2))
 
 
 if __name__ == "__main__": main()

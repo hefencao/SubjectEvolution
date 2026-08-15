@@ -1,5 +1,6 @@
 # SubjectEvolution 当前项目状态
 
+- SG-39 experience-scale development 已预登记：新 seeds `39001/39002`，同一 SG-38 physical chain / controlled value / eligibility / plasticity / recoding，仅比较单 responder `48/96/192` training episodes，共24 intact records；不设新资格门，先看 noncausal empirical correlation→edge→physical gain 是否随经验收缩，且48-episode prefix必须跨horizon exact。
 - SG-39 observer：SG-38 formal 的32个 intact record 中，noncausal sampled Action 与 actual loss 的经验相关对 noncausal edge alignment 的 Pearson=`-0.9294`（R²=`0.8638`），对 noncausal physical gain Pearson=`-0.9038`（R²=`0.8169`）。SG-30 每record有32×48=1536 subject-episode，而SG-38只有1×48=48；因此有限经验偶然相关是当前首要根因候选，但尚未证明充分。下一component只增加同一responder独立训练经验，不改world/value/eligibility/plasticity。
 - SG-38 formal 160/160 已回收并由 authority byte-exact 重组：`NOT-QUALIFIED-ORIGINAL-PHYSICAL-THOUGHTEVENT-LAYERED-ATTRIBUTION`，0/8 source。32/32 intact combination 的 causal physical gain 与 causal edge alignment 均过正式 floor，所有 physical/Thought/value/write/selector controls健康；唯一失败为 noncausal physical gain bound 17/32 与 attribution margin 7/32。故不是“不会归因 causal layer”，而是 intact 下非因果层串扰。下一步只做 SG-39 有限经验偶然相关 vs 结构性 eligibility 串扰诊断。
 - SG-38 formal target：已冻结8个全新source、160 records（2 physical causal world × 2 custody recoding × 5 arm/source），绑定主链/R10/R13/SG-30/v2 development/source SHA；本地直接整轮重跑，不使用 resume cache。
