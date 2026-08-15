@@ -29,3 +29,15 @@ def test_sg39_experience_development_changes_only_training_count() -> None:
         assert d.pop("training_episodes") == horizon
         b=dict(base); b.pop("training_episodes")
         assert d == b
+
+
+def test_sg39_frozen_development_rejects_more_experience_as_sufficient_fix() -> None:
+    d=json.loads(Path("studies/d1z_subject_vm_original_attribution_experience_sg39_v1/development/development_report.json").read_text(encoding="utf-8"))
+    assert d["record_count"] == 24
+    assert d["first_48_episode_prefix_exact_across_horizons"] is True
+    by={s["horizon"]:s for s in d["summaries"]}
+    assert by[192]["mean_absolute_noncausal_action_loss_correlation"] < by[48]["mean_absolute_noncausal_action_loss_correlation"]
+    assert by[192]["mean_absolute_noncausal_edge_alignment"] > by[48]["mean_absolute_noncausal_edge_alignment"]
+    assert by[192]["mean_absolute_noncausal_physical_gain"] > by[48]["mean_absolute_noncausal_physical_gain"]
+    assert by[192]["noncausal_gain_bound_pass_count"] < by[48]["noncausal_gain_bound_pass_count"]
+    assert all(s["causal_gain_floor_pass_count"] == 8 and s["causal_edge_floor_pass_count"] == 8 and s["pre_delayed_write_exact_count"] == 8 for s in d["summaries"])

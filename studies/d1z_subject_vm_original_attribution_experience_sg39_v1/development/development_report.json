@@ -1,0 +1,112 @@
+{
+  "schema": "se-subject-vm-original-attribution-experience-sg39-development-v1",
+  "status": "DEVELOPMENT-COMPLETE-NO-FORMAL-CLAIM",
+  "seeds": [
+    39001,
+    39002
+  ],
+  "horizons": [
+    48,
+    96,
+    192
+  ],
+  "worlds": [
+    "exposure-causal",
+    "defense-causal"
+  ],
+  "recodings": [
+    "rest-contained",
+    "signal-contained"
+  ],
+  "arm": "intact",
+  "record_count": 24,
+  "first_48_episode_prefix_exact_across_horizons": true,
+  "summaries": [
+    {
+      "horizon": 48,
+      "combination_count": 8,
+      "mean_absolute_noncausal_action_loss_correlation": 0.1250922380247413,
+      "mean_absolute_noncausal_edge_alignment": 0.07083815326768672,
+      "mean_absolute_noncausal_physical_gain": 0.14583333333333334,
+      "noncausal_gain_bound_pass_count": 5,
+      "attribution_margin_pass_count": 7,
+      "causal_gain_floor_pass_count": 8,
+      "causal_edge_floor_pass_count": 8,
+      "pre_delayed_write_exact_count": 8,
+      "noncausal_correlation_to_edge": {
+        "pearson": -0.6552077555478193,
+        "slope": -0.4237716921052057,
+        "intercept": -0.013584089939162523,
+        "r_squared": 0.4292972029300107
+      },
+      "noncausal_correlation_to_gain": {
+        "pearson": -0.6315170956876153,
+        "slope": -0.9091795854186254,
+        "intercept": -0.006290276032520982,
+        "r_squared": 0.3988138421457208
+      }
+    },
+    {
+      "horizon": 96,
+      "combination_count": 8,
+      "mean_absolute_noncausal_action_loss_correlation": 0.08449102629494681,
+      "mean_absolute_noncausal_edge_alignment": 0.16328984522260725,
+      "mean_absolute_noncausal_physical_gain": 0.27604166666666663,
+      "noncausal_gain_bound_pass_count": 2,
+      "attribution_margin_pass_count": 7,
+      "causal_gain_floor_pass_count": 8,
+      "causal_edge_floor_pass_count": 8,
+      "pre_delayed_write_exact_count": 8,
+      "noncausal_correlation_to_edge": {
+        "pearson": -0.8263749330142972,
+        "slope": -1.6376670470897643,
+        "intercept": 0.025893806772851125,
+        "r_squared": 0.6828955299143842
+      },
+      "noncausal_correlation_to_gain": {
+        "pearson": -0.7763233298962019,
+        "slope": -2.3500220900462296,
+        "intercept": 0.005202044929488036,
+        "r_squared": 0.6026779125411271
+      }
+    },
+    {
+      "horizon": 192,
+      "combination_count": 8,
+      "mean_absolute_noncausal_action_loss_correlation": 0.08886874088202207,
+      "mean_absolute_noncausal_edge_alignment": 0.1782171999802813,
+      "mean_absolute_noncausal_physical_gain": 0.3072916666666667,
+      "noncausal_gain_bound_pass_count": 2,
+      "attribution_margin_pass_count": 7,
+      "causal_gain_floor_pass_count": 8,
+      "causal_edge_floor_pass_count": 8,
+      "pre_delayed_write_exact_count": 8,
+      "noncausal_correlation_to_edge": {
+        "pearson": -0.9711916182208173,
+        "slope": -2.0741258179915953,
+        "intercept": 0.02417243001589906,
+        "r_squared": 0.9432131593023696
+      },
+      "noncausal_correlation_to_gain": {
+        "pearson": -0.9349740316332881,
+        "slope": -3.3182155357983247,
+        "intercept": -0.0005175224891516172,
+        "r_squared": 0.8741764398286043
+      }
+    }
+  ],
+  "descriptive_change_48_to_192": {
+    "mean_abs_noncausal_action_loss_correlation": -0.03622349714271922,
+    "mean_abs_noncausal_edge_alignment": 0.10737904671259457,
+    "mean_abs_noncausal_physical_gain": 0.16145833333333334,
+    "noncausal_gain_bound_pass_count": -3
+  },
+  "claim_boundary": {
+    "development_only": true,
+    "sg38_formal_gate_reassessed": false,
+    "world_value_eligibility_plasticity_recoding_changed": false,
+    "only_training_experience_changed": true,
+    "structural_credit_substrate_change_authorized": false
+  },
+  "record_digest": "789da183ba12920a522d0f7a5775006b476def1d22ffa84fe05389f9e6d4ee50"
+}
