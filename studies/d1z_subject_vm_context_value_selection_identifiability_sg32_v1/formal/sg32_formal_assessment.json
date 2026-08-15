@@ -1,0 +1,355 @@
+{
+  "schema": "se-subject-vm-context-value-selection-identifiability-sg32-formal-assessment-v1",
+  "formal": true,
+  "status": "NOT-QUALIFIED-SIGN-AGNOSTIC-CONTEXT-VALUE-SELECTION-IDENTIFIABILITY-COMPONENT",
+  "qualified": false,
+  "source_count": 8,
+  "structural_health_count": 8,
+  "crossing_context_exposure_source_counts": {
+    "crossing-increasing": 8,
+    "crossing-decreasing": 8
+  },
+  "context_identifiable": true,
+  "pairwise_winner_assessment": {
+    "neutral": {
+      "stable_winner": false,
+      "rivals": {
+        "static-positive": {
+          "paired_log_effects": [
+            -0.09313778388441563,
+            0.2766201472172689,
+            -0.2303572886379015,
+            0.07293570557465845,
+            0.04343834909748456,
+            -0.07338687343028605,
+            -0.16709416883994277,
+            -0.18555257737540098
+          ],
+          "positive_source_count": 3,
+          "mean_log_effect": -0.044566811284816876,
+          "passed": false
+        },
+        "static-negative": {
+          "paired_log_effects": [
+            0.4931953923897203,
+            0.43894103730455414,
+            -0.20098521032557115,
+            -0.16583483611976302,
+            0.21779173624226256,
+            0.27099957249184503,
+            0.1204422902151483,
+            0.4533211292857995
+          ],
+          "positive_source_count": 6,
+          "mean_log_effect": 0.20348388893549946,
+          "passed": true
+        },
+        "crossing-increasing": {
+          "paired_log_effects": [
+            -0.15376240570085065,
+            0.2092172416160154,
+            -0.009478743954543845,
+            0.22742010808146995,
+            0.32792553065274643,
+            0.15321653683546144,
+            0.1244480180320755,
+            0.028437935320533514
+          ],
+          "positive_source_count": 6,
+          "mean_log_effect": 0.11342802761036347,
+          "passed": true
+        },
+        "crossing-decreasing": {
+          "paired_log_effects": [
+            0.11020314013361432,
+            0.31545998053353275,
+            -0.09562469466774481,
+            0.0,
+            -0.06989033620951846,
+            -0.08260352853521002,
+            0.17185025692665934,
+            0.18430371799794587
+          ],
+          "positive_source_count": 4,
+          "mean_log_effect": 0.06671231702240987,
+          "passed": false
+        }
+      }
+    },
+    "static-positive": {
+      "stable_winner": false,
+      "rivals": {
+        "neutral": {
+          "paired_log_effects": [
+            0.09313778388441563,
+            -0.2766201472172689,
+            0.2303572886379015,
+            -0.07293570557465845,
+            -0.04343834909748456,
+            0.07338687343028605,
+            0.16709416883994277,
+            0.18555257737540098
+          ],
+          "positive_source_count": 5,
+          "mean_log_effect": 0.044566811284816876,
+          "passed": false
+        },
+        "static-negative": {
+          "paired_log_effects": [
+            0.586333176274136,
+            0.16232089008728523,
+            0.029372078312330352,
+            -0.23877054169442147,
+            0.174353387144778,
+            0.3443864459221311,
+            0.28753645905509106,
+            0.6388737066612005
+          ],
+          "positive_source_count": 7,
+          "mean_log_effect": 0.24805070022031633,
+          "passed": true
+        },
+        "crossing-increasing": {
+          "paired_log_effects": [
+            -0.06062462181643502,
+            -0.0674029056012535,
+            0.22087854468335766,
+            0.1544844025068115,
+            0.28448718155526187,
+            0.22660341026574748,
+            0.29154218687201827,
+            0.2139905126959345
+          ],
+          "positive_source_count": 6,
+          "mean_log_effect": 0.15799483889518035,
+          "passed": true
+        },
+        "crossing-decreasing": {
+          "paired_log_effects": [
+            0.20334092401802994,
+            0.03883983331626384,
+            0.1347325939701567,
+            -0.07293570557465845,
+            -0.11332868530700302,
+            -0.009216655104923976,
+            0.3389444257666021,
+            0.36985629537334686
+          ],
+          "positive_source_count": 5,
+          "mean_log_effect": 0.11127912830722675,
+          "passed": false
+        }
+      }
+    },
+    "static-negative": {
+      "stable_winner": false,
+      "rivals": {
+        "neutral": {
+          "paired_log_effects": [
+            -0.4931953923897203,
+            -0.43894103730455414,
+            0.20098521032557115,
+            0.16583483611976302,
+            -0.21779173624226256,
+            -0.27099957249184503,
+            -0.1204422902151483,
+            -0.4533211292857995
+          ],
+          "positive_source_count": 2,
+          "mean_log_effect": -0.20348388893549946,
+          "passed": false
+        },
+        "static-positive": {
+          "paired_log_effects": [
+            -0.586333176274136,
+            -0.16232089008728523,
+            -0.029372078312330352,
+            0.23877054169442147,
+            -0.174353387144778,
+            -0.3443864459221311,
+            -0.28753645905509106,
+            -0.6388737066612005
+          ],
+          "positive_source_count": 1,
+          "mean_log_effect": -0.24805070022031633,
+          "passed": false
+        },
+        "crossing-increasing": {
+          "paired_log_effects": [
+            -0.646957798090571,
+            -0.22972379568853873,
+            0.1915064663710273,
+            0.39325494420123297,
+            0.11013379441048388,
+            -0.1177830356563836,
+            0.004005727816927207,
+            -0.42488319396526597
+          ],
+          "positive_source_count": 4,
+          "mean_log_effect": -0.09005586132513599,
+          "passed": false
+        },
+        "crossing-decreasing": {
+          "paired_log_effects": [
+            -0.382992252256106,
+            -0.12348105677102139,
+            0.10536051565782634,
+            0.16583483611976302,
+            -0.287682072451781,
+            -0.35360310102705506,
+            0.051407966711511044,
+            -0.2690174112878536
+          ],
+          "positive_source_count": 3,
+          "mean_log_effect": -0.13677157191308958,
+          "passed": false
+        }
+      }
+    },
+    "crossing-increasing": {
+      "stable_winner": false,
+      "rivals": {
+        "neutral": {
+          "paired_log_effects": [
+            0.15376240570085065,
+            -0.2092172416160154,
+            0.009478743954543845,
+            -0.22742010808146995,
+            -0.32792553065274643,
+            -0.15321653683546144,
+            -0.1244480180320755,
+            -0.028437935320533514
+          ],
+          "positive_source_count": 2,
+          "mean_log_effect": -0.11342802761036347,
+          "passed": false
+        },
+        "static-positive": {
+          "paired_log_effects": [
+            0.06062462181643502,
+            0.0674029056012535,
+            -0.22087854468335766,
+            -0.1544844025068115,
+            -0.28448718155526187,
+            -0.22660341026574748,
+            -0.29154218687201827,
+            -0.2139905126959345
+          ],
+          "positive_source_count": 2,
+          "mean_log_effect": -0.15799483889518035,
+          "passed": false
+        },
+        "static-negative": {
+          "paired_log_effects": [
+            0.646957798090571,
+            0.22972379568853873,
+            -0.1915064663710273,
+            -0.39325494420123297,
+            -0.11013379441048388,
+            0.1177830356563836,
+            -0.004005727816927207,
+            0.42488319396526597
+          ],
+          "positive_source_count": 4,
+          "mean_log_effect": 0.09005586132513599,
+          "passed": false
+        },
+        "crossing-decreasing": {
+          "paired_log_effects": [
+            0.26396554583446497,
+            0.10624273891751734,
+            -0.08614595071320097,
+            -0.22742010808146995,
+            -0.3978158668622649,
+            -0.23582006537067146,
+            0.04740223889458384,
+            0.15586578267741236
+          ],
+          "positive_source_count": 4,
+          "mean_log_effect": -0.046715710587953596,
+          "passed": false
+        }
+      }
+    },
+    "crossing-decreasing": {
+      "stable_winner": false,
+      "rivals": {
+        "neutral": {
+          "paired_log_effects": [
+            -0.11020314013361432,
+            -0.31545998053353275,
+            0.09562469466774481,
+            0.0,
+            0.06989033620951846,
+            0.08260352853521002,
+            -0.17185025692665934,
+            -0.18430371799794587
+          ],
+          "positive_source_count": 3,
+          "mean_log_effect": -0.06671231702240987,
+          "passed": false
+        },
+        "static-positive": {
+          "paired_log_effects": [
+            -0.20334092401802994,
+            -0.03883983331626384,
+            -0.1347325939701567,
+            0.07293570557465845,
+            0.11332868530700302,
+            0.009216655104923976,
+            -0.3389444257666021,
+            -0.36985629537334686
+          ],
+          "positive_source_count": 3,
+          "mean_log_effect": -0.11127912830722675,
+          "passed": false
+        },
+        "static-negative": {
+          "paired_log_effects": [
+            0.382992252256106,
+            0.12348105677102139,
+            -0.10536051565782634,
+            -0.16583483611976302,
+            0.287682072451781,
+            0.35360310102705506,
+            -0.051407966711511044,
+            0.2690174112878536
+          ],
+          "positive_source_count": 5,
+          "mean_log_effect": 0.13677157191308958,
+          "passed": false
+        },
+        "crossing-increasing": {
+          "paired_log_effects": [
+            -0.26396554583446497,
+            -0.10624273891751734,
+            0.08614595071320097,
+            0.22742010808146995,
+            0.3978158668622649,
+            0.23582006537067146,
+            -0.04740223889458384,
+            -0.15586578267741236
+          ],
+          "positive_source_count": 4,
+          "mean_log_effect": 0.046715710587953596,
+          "passed": false
+        }
+      }
+    }
+  },
+  "stable_winner_candidates": [],
+  "stable_winner": null,
+  "qualification": {
+    "required_structural_sources": 8,
+    "minimum_crossing_context_exposure_sources": 7,
+    "minimum_directional_sources": 6,
+    "minimum_mean_pairwise_log_effect": 0.1,
+    "unique_stable_winner_required": true
+  },
+  "claim_scope": "controlled standing-phenotype lifecycle-selection/task-identifiability only; no mutation+selection integration and no evolved value formation",
+  "evolved_context_value_qualified": false,
+  "winner_identity_predeclared": false,
+  "correct_sign_used": false,
+  "correct_action_used": false,
+  "fitness_selector_used": false
+}

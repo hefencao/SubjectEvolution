@@ -37,3 +37,18 @@ Formal phenotype panel 为 `neutral / static-positive / static-negative / crossi
 稳定 winner 使用对称 pairwise gate：某 phenotype 对其余四个 rival 均需至少 `6/8` source paired log effect `>0`，且 mean paired log effect `>=0.10`。该强度复用 SG-25 已存在的 cross-source selection gate，不从 SG-32 development 数值回调。另需 `8/8` source structural health；`crossing-increasing/decreasing` 各至少 `7/8` source 的 focal post-reproduction context 同时覆盖 `<0.5` 与 `>0.5`，否则 crossing phenotype comparison 本身不具可识别性。必须且只能有一个 stable winner。
 
 无论 winner 是 neutral/static/crossing 中哪一类，本门都只资格化 controlled standing-phenotype lifecycle selection/task-identifiability；不资格 mutation+selection integration，不资格 de-novo/evolved value。
+
+## Formal 冻结结果
+
+用户本地 frozen target 40/40 worlds 已完整回收，并由 authority 内同一 assembler 重新组装为 JSON exact。状态：
+
+`NOT-QUALIFIED-SIGN-AGNOSTIC-CONTEXT-VALUE-SELECTION-IDENTIFIABILITY-COMPONENT`
+
+- 8/8 source structural health；
+- `crossing-increasing / crossing-decreasing` 均 8/8 source 覆盖 `body-energy-ratio <0.5` 与 `>0.5`，因此 context exposure 本身可识别；
+- 五个对称 phenotype 中无 stable winner；
+- `static-positive` 对 `static-negative` 与 `crossing-increasing` 通过 pairwise gate，但对 neutral 仅 5/8、mean `+0.044567`，对 `crossing-decreasing` 仅 5/8、mean `+0.111279`；
+- 不得删 seed、降低 `6/8 + 0.10` 门或把 development winner 写回 target；
+- 仍保持 `evolved_context_value_qualified=false`。
+
+合法结论仅为：当前 controlled standing-phenotype ecology **未建立 source-independent long-run lineage-fitness winner**。这不反驳 SG-31 candidate-space，也不反驳 SG-29/30 downstream interpretation/attribution substrate。后续必须先做 selection/lifecycle conversion 与 task-identifiability 路线恢复，不得直接进入 mutation+selection integrated claim。

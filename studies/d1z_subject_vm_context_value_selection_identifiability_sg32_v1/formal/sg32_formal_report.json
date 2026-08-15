@@ -1,0 +1,1045 @@
+{
+  "schema": "se-subject-vm-context-value-selection-identifiability-sg32-formal-report-v1",
+  "target": {
+    "schema": "se-subject-vm-context-value-selection-identifiability-sg32-target-v1",
+    "project_version": "0.193.0",
+    "baseline_main_sha": "cbe05891b43fe46dd6274bf4153707e9a3809b21",
+    "gate_commit_sha": "4934b60372295548c5d97c72ce51c2d15874ed92",
+    "experiment_source_path": "src/se/experiments/subject_vm_context_value_selection_identifiability_sg32.py",
+    "experiment_source_sha256": "675951aa400a5ccca29ca0ea10d73d80970af5fe2ba7c88a42ce1b954403e22c",
+    "config_path": "configs/mvp_short_subject_vm_thought_event_t8_chain_dynamics.json",
+    "config_sha256": "1ff687d96bffedef865e6ab7d7f6ccad82929c20f8d224d8018befac7a21e95b",
+    "development_report_path": "studies/d1z_subject_vm_context_value_selection_identifiability_sg32_v1/development/sg32_development_report.json",
+    "development_report_sha256": "0b4103ac51008d09a078fa4b442401964ca16d4750b5cb73cb3a5b9caa2aff3d",
+    "formal_seeds": [
+      948602059,
+      851320962,
+      798537574,
+      1441497773,
+      1888786349,
+      1264489382,
+      1670470265,
+      920886312
+    ],
+    "formal_phenotypes": [
+      "neutral",
+      "static-positive",
+      "static-negative",
+      "crossing-increasing",
+      "crossing-decreasing"
+    ],
+    "formal_arms": [
+      "neutral-sham",
+      "static-positive-intact",
+      "static-negative-intact",
+      "crossing-increasing-intact",
+      "crossing-decreasing-intact"
+    ],
+    "parameters": {
+      "seeds": [
+        948602059,
+        851320962,
+        798537574,
+        1441497773,
+        1888786349,
+        1264489382,
+        1670470265,
+        920886312
+      ],
+      "founders": 48,
+      "max_entities": 384,
+      "horizon_ticks": 300,
+      "grid_x": 2,
+      "grid_y": 2,
+      "energy_budget_per_tick": 5.6,
+      "fertility_budget_per_tick": 2.8,
+      "acquisition_period_ticks": 4,
+      "acquisition_offset_ticks": 2,
+      "acquisition_duration_ticks": 1,
+      "acquisition_window_resource_budget": 22.4,
+      "baseline_harvest_rate": 0.3,
+      "acquisition_window_harvest_rate": 1.2,
+      "reproduction_period_ticks": 4,
+      "reproduction_offset_ticks": 0,
+      "reproduction_duration_ticks": 1,
+      "season_fertility": 0.5,
+      "off_season_fertility": 0.0,
+      "maintenance_cost": 0.04,
+      "initial_energy": 3.2,
+      "max_energy": 5.0,
+      "initial_fertility": 0.0,
+      "reproduction_threshold": 2.8,
+      "reproduction_cost": 1.4,
+      "feedback_signal_gate": 8.0,
+      "controlled_readout_gate": 1.0,
+      "action_output_gate": 4.0,
+      "edge_bandwidth": 4.0,
+      "mutation_gate_std": 12.0,
+      "mutation_gate_min": -12.0,
+      "mutation_gate_max": 12.0
+    },
+    "qualification": {
+      "required_structural_sources": 8,
+      "minimum_crossing_context_exposure_sources": 7,
+      "minimum_directional_sources": 6,
+      "minimum_mean_pairwise_log_effect": 0.1,
+      "unique_stable_winner_required": true
+    },
+    "winner_identity_predeclared": false,
+    "correct_sign_used": false,
+    "correct_action_used": false,
+    "fitness_selector_used": false,
+    "shared_neutral_sham_authorized_by_development_exact_path": true,
+    "claim_boundary": "controlled standing-phenotype lifecycle selection/task-identifiability only; not mutation+selection integration and not evolved value formation",
+    "source_rebind_reason": "pre-formal verifier import correction only; scientific target fields unchanged"
+  },
+  "sources": [
+    {
+      "seed": 948602059,
+      "neutral_structural_health": true,
+      "neutral_final_alive": {
+        "focal": 23,
+        "resident": 103
+      },
+      "neutral_births": {
+        "focal": 50,
+        "resident": 220
+      },
+      "candidates": {
+        "static-positive": {
+          "candidate": "static-positive",
+          "structural_health": true,
+          "lineage_score_vs_neutral": 0.09313778388441563,
+          "birth_score_vs_neutral": 0.044386575647307636,
+          "reproduction_edge_role_gap": 0.3088652912406799,
+          "focal_post_reproduction_energy_ratio": {
+            "count": 51,
+            "min": 0.2739767789840698,
+            "q25": 0.2989067554473877,
+            "median": 0.35009934902191164,
+            "q75": 0.505106258392334,
+            "max": 0.7119999885559082,
+            "below_center_count": 37,
+            "above_center_count": 14
+          },
+          "crossing_context_exposure_both_sides": null,
+          "final_alive": {
+            "focal": 25,
+            "resident": 102
+          },
+          "births": {
+            "focal": 51,
+            "resident": 213
+          }
+        },
+        "static-negative": {
+          "candidate": "static-negative",
+          "structural_health": true,
+          "lineage_score_vs_neutral": -0.4931953923897203,
+          "birth_score_vs_neutral": -0.3846112718249588,
+          "reproduction_edge_role_gap": -0.3443974332707567,
+          "focal_post_reproduction_energy_ratio": {
+            "count": 33,
+            "min": 0.2751844644546509,
+            "q25": 0.3290752649307251,
+            "median": 0.5039752006530762,
+            "q75": 0.6344241142272949,
+            "max": 0.7119999885559082,
+            "below_center_count": 16,
+            "above_center_count": 17
+          },
+          "crossing_context_exposure_both_sides": null,
+          "final_alive": {
+            "focal": 15,
+            "resident": 110
+          },
+          "births": {
+            "focal": 33,
+            "resident": 230
+          }
+        },
+        "crossing-increasing": {
+          "candidate": "crossing-increasing",
+          "structural_health": true,
+          "lineage_score_vs_neutral": 0.15376240570085065,
+          "birth_score_vs_neutral": 0.04162359776959157,
+          "reproduction_edge_role_gap": -0.01973870828650736,
+          "focal_post_reproduction_energy_ratio": {
+            "count": 52,
+            "min": 0.2739767789840698,
+            "q25": 0.31945756673812864,
+            "median": 0.43625364303588865,
+            "q75": 0.5529662370681763,
+            "max": 0.6959953308105469,
+            "below_center_count": 32,
+            "above_center_count": 20
+          },
+          "crossing_context_exposure_both_sides": true,
+          "final_alive": {
+            "focal": 25,
+            "resident": 96
+          },
+          "births": {
+            "focal": 52,
+            "resident": 218
+          }
+        },
+        "crossing-decreasing": {
+          "candidate": "crossing-decreasing",
+          "structural_health": true,
+          "lineage_score_vs_neutral": -0.11020314013361432,
+          "birth_score_vs_neutral": 0.003853569315989791,
+          "reproduction_edge_role_gap": 0.04251678610287074,
+          "focal_post_reproduction_energy_ratio": {
+            "count": 50,
+            "min": 0.2739767789840698,
+            "q25": 0.3128886580467224,
+            "median": 0.3751233100891113,
+            "q75": 0.5487289190292358,
+            "max": 0.6959953308105469,
+            "below_center_count": 33,
+            "above_center_count": 17
+          },
+          "crossing_context_exposure_both_sides": true,
+          "final_alive": {
+            "focal": 21,
+            "resident": 105
+          },
+          "births": {
+            "focal": 50,
+            "resident": 219
+          }
+        }
+      }
+    },
+    {
+      "seed": 851320962,
+      "neutral_structural_health": true,
+      "neutral_final_alive": {
+        "focal": 27,
+        "resident": 94
+      },
+      "neutral_births": {
+        "focal": 50,
+        "resident": 194
+      },
+      "candidates": {
+        "static-positive": {
+          "candidate": "static-positive",
+          "structural_health": true,
+          "lineage_score_vs_neutral": -0.2766201472172689,
+          "birth_score_vs_neutral": -0.02590243237977785,
+          "reproduction_edge_role_gap": 0.2896430704853322,
+          "focal_post_reproduction_energy_ratio": {
+            "count": 49,
+            "min": 0.2799968957901001,
+            "q25": 0.3106143236160278,
+            "median": 0.3692561864852905,
+            "q75": 0.4539691925048828,
+            "max": 0.6962944030761719,
+            "below_center_count": 39,
+            "above_center_count": 10
+          },
+          "crossing_context_exposure_both_sides": null,
+          "final_alive": {
+            "focal": 22,
+            "resident": 101
+          },
+          "births": {
+            "focal": 49,
+            "resident": 196
+          }
+        },
+        "static-negative": {
+          "candidate": "static-negative",
+          "structural_health": true,
+          "lineage_score_vs_neutral": -0.43894103730455414,
+          "birth_score_vs_neutral": -0.2676696329367667,
+          "reproduction_edge_role_gap": -0.39815523675642905,
+          "focal_post_reproduction_energy_ratio": {
+            "count": 36,
+            "min": 0.27803518772125246,
+            "q25": 0.3679512977600098,
+            "median": 0.4137235641479492,
+            "q75": 0.5979755640029908,
+            "max": 0.7119999885559082,
+            "below_center_count": 22,
+            "above_center_count": 14
+          },
+          "crossing_context_exposure_both_sides": null,
+          "final_alive": {
+            "focal": 20,
+            "resident": 108
+          },
+          "births": {
+            "focal": 36,
+            "resident": 192
+          }
+        },
+        "crossing-increasing": {
+          "candidate": "crossing-increasing",
+          "structural_health": true,
+          "lineage_score_vs_neutral": -0.2092172416160154,
+          "birth_score_vs_neutral": 0.008583743691391588,
+          "reproduction_edge_role_gap": 0.008770223844662297,
+          "focal_post_reproduction_energy_ratio": {
+            "count": 49,
+            "min": 0.2739348173141479,
+            "q25": 0.3092529058456421,
+            "median": 0.39997234344482424,
+            "q75": 0.6408002853393555,
+            "max": 0.7119999885559082,
+            "below_center_count": 31,
+            "above_center_count": 18
+          },
+          "crossing_context_exposure_both_sides": true,
+          "final_alive": {
+            "focal": 24,
+            "resident": 103
+          },
+          "births": {
+            "focal": 49,
+            "resident": 188
+          }
+        },
+        "crossing-decreasing": {
+          "candidate": "crossing-decreasing",
+          "structural_health": true,
+          "lineage_score_vs_neutral": -0.31545998053353275,
+          "birth_score_vs_neutral": -0.14135640359952317,
+          "reproduction_edge_role_gap": 0.012936894112020664,
+          "focal_post_reproduction_energy_ratio": {
+            "count": 43,
+            "min": 0.27209999561309817,
+            "q25": 0.3184167861938476,
+            "median": 0.3943675994873047,
+            "q75": 0.5933077335357666,
+            "max": 0.7119999885559082,
+            "below_center_count": 30,
+            "above_center_count": 13
+          },
+          "crossing_context_exposure_both_sides": true,
+          "final_alive": {
+            "focal": 22,
+            "resident": 105
+          },
+          "births": {
+            "focal": 43,
+            "resident": 197
+          }
+        }
+      }
+    },
+    {
+      "seed": 798537574,
+      "neutral_structural_health": true,
+      "neutral_final_alive": {
+        "focal": 17,
+        "resident": 106
+      },
+      "neutral_births": {
+        "focal": 30,
+        "resident": 213
+      },
+      "candidates": {
+        "static-positive": {
+          "candidate": "static-positive",
+          "structural_health": true,
+          "lineage_score_vs_neutral": 0.2303572886379015,
+          "birth_score_vs_neutral": 0.15338973387623445,
+          "reproduction_edge_role_gap": 0.3231177179785889,
+          "focal_post_reproduction_energy_ratio": {
+            "count": 37,
+            "min": 0.27223589420318606,
+            "q25": 0.2981202840805054,
+            "median": 0.32932069301605227,
+            "q75": 0.4624656677246094,
+            "max": 0.6959953308105469,
+            "below_center_count": 28,
+            "above_center_count": 9
+          },
+          "crossing_context_exposure_both_sides": null,
+          "final_alive": {
+            "focal": 21,
+            "resident": 104
+          },
+          "births": {
+            "focal": 37,
+            "resident": 217
+          }
+        },
+        "static-negative": {
+          "candidate": "static-negative",
+          "structural_health": true,
+          "lineage_score_vs_neutral": 0.20098521032557115,
+          "birth_score_vs_neutral": -0.022707845866064336,
+          "reproduction_edge_role_gap": -0.23711806231214866,
+          "focal_post_reproduction_energy_ratio": {
+            "count": 29,
+            "min": 0.2784334421157837,
+            "q25": 0.3346328020095825,
+            "median": 0.4658673286437988,
+            "q75": 0.6239907264709472,
+            "max": 0.7039999961853027,
+            "below_center_count": 16,
+            "above_center_count": 13
+          },
+          "crossing_context_exposure_both_sides": null,
+          "final_alive": {
+            "focal": 20,
+            "resident": 102
+          },
+          "births": {
+            "focal": 29,
+            "resident": 212
+          }
+        },
+        "crossing-increasing": {
+          "candidate": "crossing-increasing",
+          "structural_health": true,
+          "lineage_score_vs_neutral": 0.009478743954543845,
+          "birth_score_vs_neutral": -0.058011999561292216,
+          "reproduction_edge_role_gap": 0.007783163032632749,
+          "focal_post_reproduction_energy_ratio": {
+            "count": 28,
+            "min": 0.2763262510299683,
+            "q25": 0.3345103681087494,
+            "median": 0.415348482131958,
+            "q75": 0.6563570261001587,
+            "max": 0.7039953231811523,
+            "below_center_count": 18,
+            "above_center_count": 10
+          },
+          "crossing_context_exposure_both_sides": true,
+          "final_alive": {
+            "focal": 17,
+            "resident": 105
+          },
+          "births": {
+            "focal": 28,
+            "resident": 214
+          }
+        },
+        "crossing-decreasing": {
+          "candidate": "crossing-decreasing",
+          "structural_health": true,
+          "lineage_score_vs_neutral": 0.09562469466774481,
+          "birth_score_vs_neutral": 0.08392245657365827,
+          "reproduction_edge_role_gap": 0.06667473659321081,
+          "focal_post_reproduction_energy_ratio": {
+            "count": 33,
+            "min": 0.27673342227935793,
+            "q25": 0.32371599674224855,
+            "median": 0.38987843990325927,
+            "q75": 0.5668663024902344,
+            "max": 0.6959953308105469,
+            "below_center_count": 23,
+            "above_center_count": 10
+          },
+          "crossing_context_exposure_both_sides": true,
+          "final_alive": {
+            "focal": 18,
+            "resident": 102
+          },
+          "births": {
+            "focal": 33,
+            "resident": 211
+          }
+        }
+      }
+    },
+    {
+      "seed": 1441497773,
+      "neutral_structural_health": true,
+      "neutral_final_alive": {
+        "focal": 19,
+        "resident": 105
+      },
+      "neutral_births": {
+        "focal": 31,
+        "resident": 212
+      },
+      "candidates": {
+        "static-positive": {
+          "candidate": "static-positive",
+          "structural_health": true,
+          "lineage_score_vs_neutral": -0.07293570557465845,
+          "birth_score_vs_neutral": 0.3329696060700109,
+          "reproduction_edge_role_gap": 0.47672564724435096,
+          "focal_post_reproduction_energy_ratio": {
+            "count": 49,
+            "min": 0.2743942975997925,
+            "q25": 0.3012768983840942,
+            "median": 0.3546483278274536,
+            "q75": 0.46398134231567384,
+            "max": 0.6959953308105469,
+            "below_center_count": 38,
+            "above_center_count": 11
+          },
+          "crossing_context_exposure_both_sides": null,
+          "final_alive": {
+            "focal": 18,
+            "resident": 107
+          },
+          "births": {
+            "focal": 49,
+            "resident": 224
+          }
+        },
+        "static-negative": {
+          "candidate": "static-negative",
+          "structural_health": true,
+          "lineage_score_vs_neutral": 0.16583483611976302,
+          "birth_score_vs_neutral": -0.05030073847479888,
+          "reproduction_edge_role_gap": -0.2559281196108208,
+          "focal_post_reproduction_energy_ratio": {
+            "count": 31,
+            "min": 0.28840811252593995,
+            "q25": 0.32172377109527583,
+            "median": 0.40930843353271484,
+            "q75": 0.5861178874969483,
+            "max": 0.6959953308105469,
+            "below_center_count": 21,
+            "above_center_count": 10
+          },
+          "crossing_context_exposure_both_sides": null,
+          "final_alive": {
+            "focal": 22,
+            "resident": 103
+          },
+          "births": {
+            "focal": 31,
+            "resident": 225
+          }
+        },
+        "crossing-increasing": {
+          "candidate": "crossing-increasing",
+          "structural_health": true,
+          "lineage_score_vs_neutral": -0.22742010808146995,
+          "birth_score_vs_neutral": 0.08580401191691323,
+          "reproduction_edge_role_gap": -0.015155997157709357,
+          "focal_post_reproduction_energy_ratio": {
+            "count": 35,
+            "min": 0.2739797353744507,
+            "q25": 0.30891358852386475,
+            "median": 0.38730809688568113,
+            "q75": 0.48254952430725095,
+            "max": 0.6959953308105469,
+            "below_center_count": 27,
+            "above_center_count": 8
+          },
+          "crossing_context_exposure_both_sides": true,
+          "final_alive": {
+            "focal": 16,
+            "resident": 111
+          },
+          "births": {
+            "focal": 35,
+            "resident": 215
+          }
+        },
+        "crossing-decreasing": {
+          "candidate": "crossing-decreasing",
+          "structural_health": true,
+          "lineage_score_vs_neutral": 0.0,
+          "birth_score_vs_neutral": 0.0,
+          "reproduction_edge_role_gap": -0.040334323547397716,
+          "focal_post_reproduction_energy_ratio": {
+            "count": 31,
+            "min": 0.2737510442733765,
+            "q25": 0.3404811143875122,
+            "median": 0.4192620277404785,
+            "q75": 0.5045404434204102,
+            "max": 0.6959953308105469,
+            "below_center_count": 21,
+            "above_center_count": 10
+          },
+          "crossing_context_exposure_both_sides": true,
+          "final_alive": {
+            "focal": 19,
+            "resident": 105
+          },
+          "births": {
+            "focal": 31,
+            "resident": 212
+          }
+        }
+      }
+    },
+    {
+      "seed": 1888786349,
+      "neutral_structural_health": true,
+      "neutral_final_alive": {
+        "focal": 24,
+        "resident": 91
+      },
+      "neutral_births": {
+        "focal": 54,
+        "resident": 206
+      },
+      "candidates": {
+        "static-positive": {
+          "candidate": "static-positive",
+          "structural_health": true,
+          "lineage_score_vs_neutral": -0.04343834909748456,
+          "birth_score_vs_neutral": 0.01295619896521294,
+          "reproduction_edge_role_gap": 0.32063617704407965,
+          "focal_post_reproduction_energy_ratio": {
+            "count": 52,
+            "min": 0.2754602670669556,
+            "q25": 0.2978543162345886,
+            "median": 0.35117902755737307,
+            "q75": 0.4366261959075928,
+            "max": 0.6959953308105469,
+            "below_center_count": 41,
+            "above_center_count": 11
+          },
+          "crossing_context_exposure_both_sides": null,
+          "final_alive": {
+            "focal": 25,
+            "resident": 99
+          },
+          "births": {
+            "focal": 52,
+            "resident": 195
+          }
+        },
+        "static-negative": {
+          "candidate": "static-negative",
+          "structural_health": true,
+          "lineage_score_vs_neutral": -0.21779173624226256,
+          "birth_score_vs_neutral": -0.2903296779168356,
+          "reproduction_edge_role_gap": -0.336050262625637,
+          "focal_post_reproduction_energy_ratio": {
+            "count": 38,
+            "min": 0.2960001230239868,
+            "q25": 0.38896556496620177,
+            "median": 0.5008618831634521,
+            "q75": 0.6546538829803467,
+            "max": 0.7119999885559082,
+            "below_center_count": 19,
+            "above_center_count": 19
+          },
+          "crossing_context_exposure_both_sides": null,
+          "final_alive": {
+            "focal": 21,
+            "resident": 99
+          },
+          "births": {
+            "focal": 38,
+            "resident": 204
+          }
+        },
+        "crossing-increasing": {
+          "candidate": "crossing-increasing",
+          "structural_health": true,
+          "lineage_score_vs_neutral": -0.32792553065274643,
+          "birth_score_vs_neutral": -0.11390405484228716,
+          "reproduction_edge_role_gap": -0.02507552444616235,
+          "focal_post_reproduction_energy_ratio": {
+            "count": 48,
+            "min": 0.28264038562774657,
+            "q25": 0.33922055959701536,
+            "median": 0.40321874618530273,
+            "q75": 0.6038662433624268,
+            "max": 0.7039953231811523,
+            "below_center_count": 32,
+            "above_center_count": 16
+          },
+          "crossing_context_exposure_both_sides": true,
+          "final_alive": {
+            "focal": 19,
+            "resident": 100
+          },
+          "births": {
+            "focal": 48,
+            "resident": 209
+          }
+        },
+        "crossing-decreasing": {
+          "candidate": "crossing-decreasing",
+          "structural_health": true,
+          "lineage_score_vs_neutral": 0.06989033620951846,
+          "birth_score_vs_neutral": -0.019931667879622195,
+          "reproduction_edge_role_gap": -0.024780307249011525,
+          "focal_post_reproduction_energy_ratio": {
+            "count": 55,
+            "min": 0.27319409847259524,
+            "q25": 0.32353460788726807,
+            "median": 0.3938150405883789,
+            "q75": 0.5052690505981445,
+            "max": 0.7119999885559082,
+            "below_center_count": 40,
+            "above_center_count": 15
+          },
+          "crossing_context_exposure_both_sides": true,
+          "final_alive": {
+            "focal": 28,
+            "resident": 99
+          },
+          "births": {
+            "focal": 55,
+            "resident": 215
+          }
+        }
+      }
+    },
+    {
+      "seed": 1264489382,
+      "neutral_structural_health": true,
+      "neutral_final_alive": {
+        "focal": 20,
+        "resident": 102
+      },
+      "neutral_births": {
+        "focal": 38,
+        "resident": 226
+      },
+      "candidates": {
+        "static-positive": {
+          "candidate": "static-positive",
+          "structural_health": true,
+          "lineage_score_vs_neutral": 0.07338687343028605,
+          "birth_score_vs_neutral": 0.053901891022730464,
+          "reproduction_edge_role_gap": 0.19054563856736795,
+          "focal_post_reproduction_energy_ratio": {
+            "count": 40,
+            "min": 0.27745320796966555,
+            "q25": 0.30349527597427367,
+            "median": 0.3817008852958679,
+            "q75": 0.551482629776001,
+            "max": 0.7039953231811523,
+            "below_center_count": 23,
+            "above_center_count": 17
+          },
+          "crossing_context_exposure_both_sides": null,
+          "final_alive": {
+            "focal": 23,
+            "resident": 109
+          },
+          "births": {
+            "focal": 40,
+            "resident": 223
+          }
+        },
+        "static-negative": {
+          "candidate": "static-negative",
+          "structural_health": true,
+          "lineage_score_vs_neutral": -0.27099957249184503,
+          "birth_score_vs_neutral": -0.20680359373084833,
+          "reproduction_edge_role_gap": -0.37689072247507555,
+          "focal_post_reproduction_energy_ratio": {
+            "count": 28,
+            "min": 0.27734215259552003,
+            "q25": 0.33156850934028625,
+            "median": 0.4139046788215637,
+            "q75": 0.6006301879882813,
+            "max": 0.7119999885559082,
+            "below_center_count": 17,
+            "above_center_count": 11
+          },
+          "crossing_context_exposure_both_sides": null,
+          "final_alive": {
+            "focal": 16,
+            "resident": 107
+          },
+          "births": {
+            "focal": 28,
+            "resident": 216
+          }
+        },
+        "crossing-increasing": {
+          "candidate": "crossing-increasing",
+          "structural_health": true,
+          "lineage_score_vs_neutral": -0.15321653683546144,
+          "birth_score_vs_neutral": 0.0383188643021366,
+          "reproduction_edge_role_gap": -0.021879646119827005,
+          "focal_post_reproduction_energy_ratio": {
+            "count": 38,
+            "min": 0.27974936962127683,
+            "q25": 0.3313831090927124,
+            "median": 0.45819907188415526,
+            "q75": 0.5906056404113769,
+            "max": 0.6959953308105469,
+            "below_center_count": 21,
+            "above_center_count": 17
+          },
+          "crossing_context_exposure_both_sides": true,
+          "final_alive": {
+            "focal": 18,
+            "resident": 107
+          },
+          "births": {
+            "focal": 38,
+            "resident": 216
+          }
+        },
+        "crossing-decreasing": {
+          "candidate": "crossing-decreasing",
+          "structural_health": true,
+          "lineage_score_vs_neutral": 0.08260352853521002,
+          "birth_score_vs_neutral": -0.07042724897409447,
+          "reproduction_edge_role_gap": -0.04387248487507208,
+          "focal_post_reproduction_energy_ratio": {
+            "count": 36,
+            "min": 0.29102137088775637,
+            "q25": 0.34489595890045166,
+            "median": 0.48850474357604984,
+            "q75": 0.6552400827407836,
+            "max": 0.7039953231811523,
+            "below_center_count": 18,
+            "above_center_count": 18
+          },
+          "crossing_context_exposure_both_sides": true,
+          "final_alive": {
+            "focal": 23,
+            "resident": 108
+          },
+          "births": {
+            "focal": 36,
+            "resident": 233
+          }
+        }
+      }
+    },
+    {
+      "seed": 1670470265,
+      "neutral_structural_health": true,
+      "neutral_final_alive": {
+        "focal": 19,
+        "resident": 108
+      },
+      "neutral_births": {
+        "focal": 46,
+        "resident": 220
+      },
+      "candidates": {
+        "static-positive": {
+          "candidate": "static-positive",
+          "structural_health": true,
+          "lineage_score_vs_neutral": 0.16709416883994277,
+          "birth_score_vs_neutral": 0.06762018767497913,
+          "reproduction_edge_role_gap": 0.3267386856434875,
+          "focal_post_reproduction_energy_ratio": {
+            "count": 46,
+            "min": 0.27279565334320066,
+            "q25": 0.3045879423618317,
+            "median": 0.34580140113830565,
+            "q75": 0.42169592380523685,
+            "max": 0.6959907531738281,
+            "below_center_count": 40,
+            "above_center_count": 6
+          },
+          "crossing_context_exposure_both_sides": null,
+          "final_alive": {
+            "focal": 21,
+            "resident": 101
+          },
+          "births": {
+            "focal": 46,
+            "resident": 203
+          }
+        },
+        "static-negative": {
+          "candidate": "static-negative",
+          "structural_health": true,
+          "lineage_score_vs_neutral": -0.1204422902151483,
+          "birth_score_vs_neutral": -0.2528517075997927,
+          "reproduction_edge_role_gap": -0.3480362005105079,
+          "focal_post_reproduction_energy_ratio": {
+            "count": 32,
+            "min": 0.27279565334320066,
+            "q25": 0.3232723593711853,
+            "median": 0.36614189147949217,
+            "q75": 0.5840926170349121,
+            "max": 0.6959953308105469,
+            "below_center_count": 21,
+            "above_center_count": 11
+          },
+          "crossing_context_exposure_both_sides": null,
+          "final_alive": {
+            "focal": 17,
+            "resident": 109
+          },
+          "births": {
+            "focal": 32,
+            "resident": 208
+          }
+        },
+        "crossing-increasing": {
+          "candidate": "crossing-increasing",
+          "structural_health": true,
+          "lineage_score_vs_neutral": -0.1244480180320755,
+          "birth_score_vs_neutral": -0.08843344229836525,
+          "reproduction_edge_role_gap": -0.04534444747124211,
+          "focal_post_reproduction_energy_ratio": {
+            "count": 42,
+            "min": 0.27279565334320066,
+            "q25": 0.31141113042831425,
+            "median": 0.36475564241409303,
+            "q75": 0.4844174385070801,
+            "max": 0.7039953231811523,
+            "below_center_count": 35,
+            "above_center_count": 7
+          },
+          "crossing_context_exposure_both_sides": true,
+          "final_alive": {
+            "focal": 16,
+            "resident": 103
+          },
+          "births": {
+            "focal": 42,
+            "resident": 223
+          }
+        },
+        "crossing-decreasing": {
+          "candidate": "crossing-decreasing",
+          "structural_health": true,
+          "lineage_score_vs_neutral": -0.17185025692665934,
+          "birth_score_vs_neutral": 0.01256041049195189,
+          "reproduction_edge_role_gap": 0.08371795210297461,
+          "focal_post_reproduction_energy_ratio": {
+            "count": 45,
+            "min": 0.27279565334320066,
+            "q25": 0.31997227668762207,
+            "median": 0.3520000219345093,
+            "q75": 0.44918231964111327,
+            "max": 0.7039953231811523,
+            "below_center_count": 37,
+            "above_center_count": 8
+          },
+          "crossing_context_exposure_both_sides": true,
+          "final_alive": {
+            "focal": 16,
+            "resident": 108
+          },
+          "births": {
+            "focal": 45,
+            "resident": 212
+          }
+        }
+      }
+    },
+    {
+      "seed": 920886312,
+      "neutral_structural_health": true,
+      "neutral_final_alive": {
+        "focal": 25,
+        "resident": 100
+      },
+      "neutral_births": {
+        "focal": 49,
+        "resident": 218
+      },
+      "candidates": {
+        "static-positive": {
+          "candidate": "static-positive",
+          "structural_health": true,
+          "lineage_score_vs_neutral": 0.18555257737540098,
+          "birth_score_vs_neutral": 0.1732108971065489,
+          "reproduction_edge_role_gap": 0.2621826710759301,
+          "focal_post_reproduction_energy_ratio": {
+            "count": 54,
+            "min": 0.2723827600479126,
+            "q25": 0.31816135644912724,
+            "median": 0.37231738567352296,
+            "q75": 0.4637218236923218,
+            "max": 0.6933194160461426,
+            "below_center_count": 45,
+            "above_center_count": 9
+          },
+          "crossing_context_exposure_both_sides": null,
+          "final_alive": {
+            "focal": 31,
+            "resident": 103
+          },
+          "births": {
+            "focal": 54,
+            "resident": 196
+          }
+        },
+        "static-negative": {
+          "candidate": "static-negative",
+          "structural_health": true,
+          "lineage_score_vs_neutral": -0.4533211292857995,
+          "birth_score_vs_neutral": -0.31385388322716157,
+          "reproduction_edge_role_gap": -0.36997019115977764,
+          "focal_post_reproduction_energy_ratio": {
+            "count": 33,
+            "min": 0.27278339862823486,
+            "q25": 0.35503947734832764,
+            "median": 0.4739272117614746,
+            "q75": 0.5662997245788575,
+            "max": 0.7119999885559082,
+            "below_center_count": 21,
+            "above_center_count": 12
+          },
+          "crossing_context_exposure_both_sides": null,
+          "final_alive": {
+            "focal": 17,
+            "resident": 107
+          },
+          "births": {
+            "focal": 33,
+            "resident": 214
+          }
+        },
+        "crossing-increasing": {
+          "candidate": "crossing-increasing",
+          "structural_health": true,
+          "lineage_score_vs_neutral": -0.028437935320533514,
+          "birth_score_vs_neutral": 0.013523265933948814,
+          "reproduction_edge_role_gap": -0.03682174533806436,
+          "focal_post_reproduction_energy_ratio": {
+            "count": 50,
+            "min": 0.27334578037261964,
+            "q25": 0.34100483655929564,
+            "median": 0.42488799095153806,
+            "q75": 0.5576959848403931,
+            "max": 0.6959953308105469,
+            "below_center_count": 34,
+            "above_center_count": 16
+          },
+          "crossing_context_exposure_both_sides": true,
+          "final_alive": {
+            "focal": 26,
+            "resident": 107
+          },
+          "births": {
+            "focal": 50,
+            "resident": 219
+          }
+        },
+        "crossing-decreasing": {
+          "candidate": "crossing-decreasing",
+          "structural_health": true,
+          "lineage_score_vs_neutral": -0.18430371799794587,
+          "birth_score_vs_neutral": 0.005830920310793131,
+          "reproduction_edge_role_gap": 0.020253549983750424,
+          "focal_post_reproduction_energy_ratio": {
+            "count": 48,
+            "min": 0.27247984409332277,
+            "q25": 0.33809058666229247,
+            "median": 0.42588343620300295,
+            "q75": 0.5662952184677125,
+            "max": 0.7119999885559082,
+            "below_center_count": 31,
+            "above_center_count": 17
+          },
+          "crossing_context_exposure_both_sides": true,
+          "final_alive": {
+            "focal": 21,
+            "resident": 101
+          },
+          "births": {
+            "focal": 48,
+            "resident": 212
+          }
+        }
+      }
+    }
+  ],
+  "shared_neutral_sham": true,
+  "evolved_context_value_qualified": false,
+  "shared_runtime_changed": false
+}

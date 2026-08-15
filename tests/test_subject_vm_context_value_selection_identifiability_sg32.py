@@ -130,3 +130,28 @@ def test_sg32_formal_winner_rule_rejects_nonunique_or_weak_landscape() -> None:
         minimum_mean_pairwise_log_effect=0.10,
     )
     assert winners == []
+
+def test_sg32_frozen_formal_negative_preserves_no_winner_boundary() -> None:
+    import json
+    from pathlib import Path
+
+    assessment = json.loads(Path(
+        "studies/d1z_subject_vm_context_value_selection_identifiability_sg32_v1/formal/sg32_formal_assessment.json"
+    ).read_text(encoding="utf-8"))
+    assert assessment["status"] == "NOT-QUALIFIED-SIGN-AGNOSTIC-CONTEXT-VALUE-SELECTION-IDENTIFIABILITY-COMPONENT"
+    assert assessment["qualified"] is False
+    assert assessment["source_count"] == 8
+    assert assessment["structural_health_count"] == 8
+    assert assessment["context_identifiable"] is True
+    assert assessment["crossing_context_exposure_source_counts"] == {
+        "crossing-increasing": 8,
+        "crossing-decreasing": 8,
+    }
+    assert assessment["stable_winner_candidates"] == []
+    assert assessment["stable_winner"] is None
+    assert assessment["evolved_context_value_qualified"] is False
+    sp = assessment["pairwise_winner_assessment"]["static-positive"]["rivals"]
+    assert sp["neutral"]["positive_source_count"] == 5
+    assert sp["neutral"]["passed"] is False
+    assert sp["crossing-decreasing"]["positive_source_count"] == 5
+    assert sp["crossing-decreasing"]["passed"] is False
