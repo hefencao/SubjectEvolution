@@ -1,0 +1,34 @@
+{
+  "schema": "se-subject-vm-attribution-learning-inheritance-route-sg45-v1",
+  "status": "ROUTE-AUTHORIZED-NONLAMARCKIAN-ATTRIBUTION-LEARNING-INHERITANCE-BRIDGE",
+  "observer_only": true,
+  "source_sha256": {
+    "studies/d1z_subject_vm_original_attribution_distributed_boundary_sg44_v1/formal/formal_assessment.json": "1d55f1194f4f4b1f2006b57cf504c8ea658e8336ce685b50bfcb8cc8d01daf1b",
+    "studies/d1z_catalytic_feedback_network_incubation_f1_v1/F1_V15_CAUSAL_ANCESTRY_SELECTION_REPLICATION_ASSESSMENT.json": "4fd84982015c20e4d7908e9c062301eac34311f517e5e5e590472106e857b4b9",
+    "studies/d1z_catalytic_feedback_network_incubation_f1_v1/F1_V16_SHARED_WORLD_SELECTION_ASSESSMENT.json": "70ca20ff85927d4d412e4dc75a6a2d72c33fa467b2d43ddd113a8fb1032f53f0",
+    "studies/d1z_catalytic_feedback_network_incubation_f1_v1/F1_V17_CONTEXT_REVERSAL_BOUNDED_ASSESSMENT.json": "180184f3545348c0918db3fd07ab46a42bfaa738e61570a39f68a9b6dcd3ce70",
+    "src/se/subject_vm/storage.py": "695e5e2c59ac0fa923304e7bf6cefacb72a2f0455ad3c3eadf9b29b45796655f",
+    "src/se/subject_vm/runtime.py": "cab80ab31db3abd43092ae9c5a4ea8e148c41e7ecbb7c6760ccc1fc970f06634",
+    "docs/PARTITIONED_SUBJECT_GRAPH_VM.md": "ce61b809c4e6fdd2aafca16f26eee6e32c0f52a7f1cff1c24d4fdb6b02359781"
+  },
+  "frozen_evidence": {
+    "sg44_distributed_attribution_qualified": true,
+    "sg44_qualified_source_count": 7,
+    "lifetime_learned_delta_is_non_lamarckian_phenotype_state": true,
+    "ordinary_subject_vm_birth_inheritance_owner_exists": true,
+    "legacy_knowledge_residual_forbidden_as_parallel_subject_vm_action_owner": true,
+    "f1_lifetime_learning_mechanism_available": true,
+    "f1_v15_selection_direction_qualified": false,
+    "f1_v16_shared_world_selection_qualified": false
+  },
+  "route_decision": {
+    "next_component": "non-Lamarckian attribution-learning birth inheritance bridge",
+    "inherit": "base Subject Graph structure + plasticity participation / learning capacity",
+    "must_reset": "lifetime learned node/edge deltas + dynamic eligibility + ThoughtEvent history",
+    "child_requirement": "relearn distributed attribution from the child's own robbery experience, including parent->child causal-world reversal",
+    "legacy_knowledge_route_reactivation_allowed": false,
+    "learned_content_direct_genetic_copy_allowed": false,
+    "catalytic_selection_authorized_after_this_audit_alone": false
+  },
+  "claim_boundary": "route audit only; no new world, no new network layer, no prediction/generalization/topology qualification"
+}
