@@ -31,6 +31,7 @@
 - SG-37 horizon development 已冻结为 `DEVELOPMENT-HORIZON-SENSITIVITY-OBSERVED`：seed 1762359303 的 placement 0 / 7 共6个extended arms均300 checkpoint exact。placement 0 三臂在300/450/600均已灭绝且paired effect=0；高exposure placement 7 的 static+ vs neutral=`+0.09135→-0.00778→-0.28013`、neutral vs static-=`-0.07411→+0.02317→+0.71545`，说明 survivor-lineage ordering 在300 tick后可大幅重排。该2-placement development不能替代full panel，但已否定“300 tick当然充分”的假设；下一步只允许完整8×8×3 horizon audit，不改world/lifecycle/gate。
 - SG-37 full horizon audit runner 已实现为fresh-process整轮重跑：8×8×3=192 worlds，600 tick，300/450/600 checkpoints；正式target将绑定SG-36 frozen report/assessment与192个300-tick arm payload canonical SHA，使fresh authority无需保存旧arm内容也能逐arm证明300 checkpoint exact。target尚未冻结，extended formal尚未运行。
 - SG-37 reproducibility guard 已补齐：正式target除绑定本experiment source与SG-36 frozen report/assessment、192个300-tick payload SHA外，还绑定并调用SG-36 frozen target verifier，以及SG-37 development report SHA；任何SG-36 source/base-config/target漂移都会在600-tick audit启动前硬失败。
+- SG-37 full audit target 已冻结：8×8×3=192 worlds，checkpoints=300/450/600、max follow-up=600；target内嵌192个SG-36 frozen 300-tick payload canonical SHA并绑定SG-36 target/report/assessment与SG-37 development/source identity。下一步只允许按该target整轮运行；不新增source/placement，不改gate/lifecycle，不提供resume cache。
 
 
 

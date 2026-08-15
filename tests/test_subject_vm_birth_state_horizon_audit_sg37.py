@@ -48,3 +48,11 @@ def test_sg37_target_verifier_binds_sg36_target_and_development_identity() -> No
     assert "verify_sg36_target" in source
     assert 'target["sg36_target_sha256"]' in source
     assert 'target["development_report_sha256"]' in source
+
+
+def test_sg37_frozen_target_binds_full_192_world_panel() -> None:
+    from se.experiments.subject_vm_birth_state_horizon_audit_sg37 import verify_target
+    target=verify_target("protocols/targets/subject_vm_birth_state_horizon_audit_sg37_v1.json")
+    assert target["target_sha256"] == "90a3fa34de4c11f57b2bd96eb563192dba185236a40a82ba548b290618e6a5f6"
+    assert target["checkpoints"] == [300,450,600]
+    assert len(target["checkpoint_300_payload_sha256"]) == 192

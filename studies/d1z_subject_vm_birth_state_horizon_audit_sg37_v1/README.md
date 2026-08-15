@@ -22,3 +22,10 @@
 placement 0 的三条paired effect在300/450/600均为0；placement 7 则显著 horizon-sensitive：`static+ vs neutral`=`+0.09135 → -0.00778 → -0.28013`，`neutral vs static-`=`-0.07411 → +0.02317 → +0.71545`，`static+ vs static-`=`+0.01724 → +0.01538 → +0.43532`。
 
 因此300 tick对早灭绝路径足够，但对已建立后代的survivor lineage **尚未资格为充分endpoint**。development不改变SG-36 formal negative；下一步必须跑完整8-source horizon audit，不能用这一个placement选择更长sign/winner。
+
+
+## Full audit target frozen
+
+正式target：`protocols/targets/subject_vm_birth_state_horizon_audit_sg37_v1.json`。规模固定为8 SG-36 formal seeds ×8 placements×3 arms=192 worlds，checkpoints=`300/450/600`，max follow-up=600。target内嵌192个frozen SG-36 300-tick payload canonical SHA；每个extended arm在300 tick必须逐hash exact，并且assembled 300 source report必须与frozen SG-36 report exact。
+
+运行采用fresh-process整轮重跑；不提供resume cache。SG-37只用SG-36原gate作为horizon stability lens，不改gate也不资格新能力。
