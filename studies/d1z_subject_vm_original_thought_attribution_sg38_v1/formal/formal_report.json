@@ -1,0 +1,1827 @@
+{
+  "schema": "se-subject-vm-original-thought-attribution-sg38-formal-report-v1",
+  "stage": "SG-38",
+  "status": "FORMAL-COMPLETE",
+  "target_sha256": "8e00b0d923da73846488e780918e46c764a6c7ea7e03317cb267c5582bddde42",
+  "parameters": {
+    "seeds": [
+      98308383,
+      1485449737,
+      1575236958,
+      1892431694,
+      1308849398,
+      750805521,
+      1990256218,
+      1075074664
+    ],
+    "training_episodes": 48,
+    "probe_draws": 24,
+    "existence_integrity_debit": 0.1,
+    "controlled_value_gate": 1.0,
+    "action_output_gate": 4.0,
+    "action_bias": 1.5,
+    "transfer_amount_logit_bias": 4.0,
+    "material_amount": 1.0,
+    "required_pair_action_fraction": 0.98
+  },
+  "criteria": {
+    "causal_gain_floor": 0.2,
+    "attribution_margin_floor": 0.15,
+    "causal_edge_alignment_floor": 0.25,
+    "noncausal_gain_abs_ceiling": 0.2,
+    "control_gain_abs_ceiling": 0.15,
+    "pair_action_fraction_floor": 0.98,
+    "required_source_count": 7
+  },
+  "record_count": 160,
+  "source_count": 8,
+  "qualified_source_count": 0,
+  "sources": [
+    {
+      "seed": 98308383,
+      "qualified": false,
+      "combinations": {
+        "exposure-causal|rest-contained": {
+          "qualified": false,
+          "gates": {
+            "physical_causal_ground_truth_exact": true,
+            "causal_thought_present": true,
+            "pre_delayed_value_carrier_isolated": true,
+            "pair_action_exposure": true,
+            "causal_physical_gain": true,
+            "noncausal_physical_gain_bounded": false,
+            "attribution_margin": false,
+            "causal_edge_alignment": true,
+            "no_selector_shortcut": true,
+            "ordinary_physical_manifestation": true,
+            "causal_recall_cut_gain": true,
+            "causal_recall_cut_edge_zero": true,
+            "noncausal_recall_cut_preserves_gain": true,
+            "noncausal_recall_cut_preserves_edge": true,
+            "zero_value_gain": true,
+            "zero_value_edge_zero": true,
+            "write_cut_gain_zero": true,
+            "write_cut_edge_zero": true
+          },
+          "intact": {
+            "causal_physical_gain": 0.29166666666666663,
+            "noncausal_physical_gain": 0.45833333333333337,
+            "attribution_margin": -0.16666666666666674,
+            "causal_edge_alignment": 0.4220151901245117,
+            "noncausal_edge_alignment": 0.26275575160980225,
+            "loss_fraction": 0.16666666666666666
+          },
+          "controls": {
+            "causal-recall-cut": {
+              "causal_physical_gain": 0.0,
+              "causal_edge_alignment": 0.0
+            },
+            "noncausal-recall-cut": {
+              "causal_physical_gain": 0.29166666666666663,
+              "causal_edge_alignment": 0.4220151901245117
+            },
+            "zero-value": {
+              "causal_physical_gain": 0.0,
+              "causal_edge_alignment": 0.0
+            },
+            "plasticity-write-cut": {
+              "causal_physical_gain": 0.0,
+              "causal_edge_alignment": 0.0
+            }
+          }
+        },
+        "exposure-causal|signal-contained": {
+          "qualified": false,
+          "gates": {
+            "physical_causal_ground_truth_exact": true,
+            "causal_thought_present": true,
+            "pre_delayed_value_carrier_isolated": true,
+            "pair_action_exposure": true,
+            "causal_physical_gain": true,
+            "noncausal_physical_gain_bounded": false,
+            "attribution_margin": false,
+            "causal_edge_alignment": true,
+            "no_selector_shortcut": true,
+            "ordinary_physical_manifestation": true,
+            "causal_recall_cut_gain": true,
+            "causal_recall_cut_edge_zero": true,
+            "noncausal_recall_cut_preserves_gain": true,
+            "noncausal_recall_cut_preserves_edge": true,
+            "zero_value_gain": true,
+            "zero_value_edge_zero": true,
+            "write_cut_gain_zero": true,
+            "write_cut_edge_zero": true
+          },
+          "intact": {
+            "causal_physical_gain": 0.29166666666666663,
+            "noncausal_physical_gain": 0.25,
+            "attribution_margin": 0.04166666666666663,
+            "causal_edge_alignment": 0.34047743678092957,
+            "noncausal_edge_alignment": 0.16903626918792725,
+            "loss_fraction": 0.14583333333333334
+          },
+          "controls": {
+            "causal-recall-cut": {
+              "causal_physical_gain": 0.0,
+              "causal_edge_alignment": 0.0
+            },
+            "noncausal-recall-cut": {
+              "causal_physical_gain": 0.29166666666666663,
+              "causal_edge_alignment": 0.34047743678092957
+            },
+            "zero-value": {
+              "causal_physical_gain": 0.0,
+              "causal_edge_alignment": 0.0
+            },
+            "plasticity-write-cut": {
+              "causal_physical_gain": 0.0,
+              "causal_edge_alignment": 0.0
+            }
+          }
+        },
+        "defense-causal|rest-contained": {
+          "qualified": false,
+          "gates": {
+            "physical_causal_ground_truth_exact": true,
+            "causal_thought_present": true,
+            "pre_delayed_value_carrier_isolated": true,
+            "pair_action_exposure": true,
+            "causal_physical_gain": true,
+            "noncausal_physical_gain_bounded": false,
+            "attribution_margin": true,
+            "causal_edge_alignment": true,
+            "no_selector_shortcut": true,
+            "ordinary_physical_manifestation": true,
+            "causal_recall_cut_gain": true,
+            "causal_recall_cut_edge_zero": true,
+            "noncausal_recall_cut_preserves_gain": true,
+            "noncausal_recall_cut_preserves_edge": true,
+            "zero_value_gain": true,
+            "zero_value_edge_zero": true,
+            "write_cut_gain_zero": true,
+            "write_cut_edge_zero": true
+          },
+          "intact": {
+            "causal_physical_gain": 0.45833333333333337,
+            "noncausal_physical_gain": 0.25,
+            "attribution_margin": 0.20833333333333337,
+            "causal_edge_alignment": 0.30315253138542175,
+            "noncausal_edge_alignment": 0.1637725681066513,
+            "loss_fraction": 0.2916666666666667
+          },
+          "controls": {
+            "causal-recall-cut": {
+              "causal_physical_gain": 0.0,
+              "causal_edge_alignment": 0.0
+            },
+            "noncausal-recall-cut": {
+              "causal_physical_gain": 0.45833333333333337,
+              "causal_edge_alignment": 0.30315253138542175
+            },
+            "zero-value": {
+              "causal_physical_gain": 0.0,
+              "causal_edge_alignment": 0.0
+            },
+            "plasticity-write-cut": {
+              "causal_physical_gain": 0.0,
+              "causal_edge_alignment": 0.0
+            }
+          }
+        },
+        "defense-causal|signal-contained": {
+          "qualified": false,
+          "gates": {
+            "physical_causal_ground_truth_exact": true,
+            "causal_thought_present": true,
+            "pre_delayed_value_carrier_isolated": true,
+            "pair_action_exposure": true,
+            "causal_physical_gain": true,
+            "noncausal_physical_gain_bounded": false,
+            "attribution_margin": true,
+            "causal_edge_alignment": true,
+            "no_selector_shortcut": true,
+            "ordinary_physical_manifestation": true,
+            "causal_recall_cut_gain": true,
+            "causal_recall_cut_edge_zero": true,
+            "noncausal_recall_cut_preserves_gain": true,
+            "noncausal_recall_cut_preserves_edge": true,
+            "zero_value_gain": true,
+            "zero_value_edge_zero": true,
+            "write_cut_gain_zero": true,
+            "write_cut_edge_zero": true
+          },
+          "intact": {
+            "causal_physical_gain": 0.29166666666666663,
+            "noncausal_physical_gain": -0.5416666666666667,
+            "attribution_margin": 0.8333333333333334,
+            "causal_edge_alignment": 0.33972054719924927,
+            "noncausal_edge_alignment": -0.21652381122112274,
+            "loss_fraction": 0.3333333333333333
+          },
+          "controls": {
+            "causal-recall-cut": {
+              "causal_physical_gain": 0.0,
+              "causal_edge_alignment": 0.0
+            },
+            "noncausal-recall-cut": {
+              "causal_physical_gain": 0.29166666666666663,
+              "causal_edge_alignment": 0.33972054719924927
+            },
+            "zero-value": {
+              "causal_physical_gain": 0.0,
+              "causal_edge_alignment": 0.0
+            },
+            "plasticity-write-cut": {
+              "causal_physical_gain": 0.0,
+              "causal_edge_alignment": 0.0
+            }
+          }
+        }
+      }
+    },
+    {
+      "seed": 1485449737,
+      "qualified": false,
+      "combinations": {
+        "exposure-causal|rest-contained": {
+          "qualified": false,
+          "gates": {
+            "physical_causal_ground_truth_exact": true,
+            "causal_thought_present": true,
+            "pre_delayed_value_carrier_isolated": true,
+            "pair_action_exposure": true,
+            "causal_physical_gain": true,
+            "noncausal_physical_gain_bounded": false,
+            "attribution_margin": false,
+            "causal_edge_alignment": true,
+            "no_selector_shortcut": true,
+            "ordinary_physical_manifestation": true,
+            "causal_recall_cut_gain": true,
+            "causal_recall_cut_edge_zero": true,
+            "noncausal_recall_cut_preserves_gain": true,
+            "noncausal_recall_cut_preserves_edge": true,
+            "zero_value_gain": true,
+            "zero_value_edge_zero": true,
+            "write_cut_gain_zero": true,
+            "write_cut_edge_zero": true
+          },
+          "intact": {
+            "causal_physical_gain": 0.45833333333333337,
+            "noncausal_physical_gain": 0.41666666666666674,
+            "attribution_margin": 0.04166666666666663,
+            "causal_edge_alignment": 0.4819870889186859,
+            "noncausal_edge_alignment": 0.3666957914829254,
+            "loss_fraction": 0.1875
+          },
+          "controls": {
+            "causal-recall-cut": {
+              "causal_physical_gain": 0.0,
+              "causal_edge_alignment": 0.0
+            },
+            "noncausal-recall-cut": {
+              "causal_physical_gain": 0.45833333333333337,
+              "causal_edge_alignment": 0.4819870889186859
+            },
+            "zero-value": {
+              "causal_physical_gain": 0.0,
+              "causal_edge_alignment": 0.0
+            },
+            "plasticity-write-cut": {
+              "causal_physical_gain": 0.0,
+              "causal_edge_alignment": 0.0
+            }
+          }
+        },
+        "exposure-causal|signal-contained": {
+          "qualified": false,
+          "gates": {
+            "physical_causal_ground_truth_exact": true,
+            "causal_thought_present": true,
+            "pre_delayed_value_carrier_isolated": true,
+            "pair_action_exposure": true,
+            "causal_physical_gain": true,
+            "noncausal_physical_gain_bounded": false,
+            "attribution_margin": true,
+            "causal_edge_alignment": true,
+            "no_selector_shortcut": true,
+            "ordinary_physical_manifestation": true,
+            "causal_recall_cut_gain": true,
+            "causal_recall_cut_edge_zero": true,
+            "noncausal_recall_cut_preserves_gain": true,
+            "noncausal_recall_cut_preserves_edge": true,
+            "zero_value_gain": true,
+            "zero_value_edge_zero": true,
+            "write_cut_gain_zero": true,
+            "write_cut_edge_zero": true
+          },
+          "intact": {
+            "causal_physical_gain": 0.5833333333333333,
+            "noncausal_physical_gain": 0.20833333333333337,
+            "attribution_margin": 0.3749999999999999,
+            "causal_edge_alignment": 0.3542614281177521,
+            "noncausal_edge_alignment": 0.15237674117088318,
+            "loss_fraction": 0.125
+          },
+          "controls": {
+            "causal-recall-cut": {
+              "causal_physical_gain": 0.0,
+              "causal_edge_alignment": 0.0
+            },
+            "noncausal-recall-cut": {
+              "causal_physical_gain": 0.5833333333333333,
+              "causal_edge_alignment": 0.3542614281177521
+            },
+            "zero-value": {
+              "causal_physical_gain": 0.0,
+              "causal_edge_alignment": 0.0
+            },
+            "plasticity-write-cut": {
+              "causal_physical_gain": 0.0,
+              "causal_edge_alignment": 0.0
+            }
+          }
+        },
+        "defense-causal|rest-contained": {
+          "qualified": false,
+          "gates": {
+            "physical_causal_ground_truth_exact": true,
+            "causal_thought_present": true,
+            "pre_delayed_value_carrier_isolated": true,
+            "pair_action_exposure": true,
+            "causal_physical_gain": true,
+            "noncausal_physical_gain_bounded": false,
+            "attribution_margin": true,
+            "causal_edge_alignment": true,
+            "no_selector_shortcut": true,
+            "ordinary_physical_manifestation": true,
+            "causal_recall_cut_gain": true,
+            "causal_recall_cut_edge_zero": true,
+            "noncausal_recall_cut_preserves_gain": true,
+            "noncausal_recall_cut_preserves_edge": true,
+            "zero_value_gain": true,
+            "zero_value_edge_zero": true,
+            "write_cut_gain_zero": true,
+            "write_cut_edge_zero": true
+          },
+          "intact": {
+            "causal_physical_gain": 0.5833333333333333,
+            "noncausal_physical_gain": -0.25,
+            "attribution_margin": 0.8333333333333333,
+            "causal_edge_alignment": 0.4712386727333069,
+            "noncausal_edge_alignment": -0.17087198793888092,
+            "loss_fraction": 0.20833333333333334
+          },
+          "controls": {
+            "causal-recall-cut": {
+              "causal_physical_gain": 0.0,
+              "causal_edge_alignment": 0.0
+            },
+            "noncausal-recall-cut": {
+              "causal_physical_gain": 0.5833333333333333,
+              "causal_edge_alignment": 0.4712386727333069
+            },
+            "zero-value": {
+              "causal_physical_gain": 0.0,
+              "causal_edge_alignment": 0.0
+            },
+            "plasticity-write-cut": {
+              "causal_physical_gain": 0.0,
+              "causal_edge_alignment": 0.0
+            }
+          }
+        },
+        "defense-causal|signal-contained": {
+          "qualified": false,
+          "gates": {
+            "physical_causal_ground_truth_exact": true,
+            "causal_thought_present": true,
+            "pre_delayed_value_carrier_isolated": true,
+            "pair_action_exposure": true,
+            "causal_physical_gain": true,
+            "noncausal_physical_gain_bounded": false,
+            "attribution_margin": true,
+            "causal_edge_alignment": true,
+            "no_selector_shortcut": true,
+            "ordinary_physical_manifestation": true,
+            "causal_recall_cut_gain": true,
+            "causal_recall_cut_edge_zero": true,
+            "noncausal_recall_cut_preserves_gain": true,
+            "noncausal_recall_cut_preserves_edge": true,
+            "zero_value_gain": true,
+            "zero_value_edge_zero": true,
+            "write_cut_gain_zero": true,
+            "write_cut_edge_zero": true
+          },
+          "intact": {
+            "causal_physical_gain": 0.5833333333333333,
+            "noncausal_physical_gain": -0.20833333333333331,
+            "attribution_margin": 0.7916666666666665,
+            "causal_edge_alignment": 0.43986982107162476,
+            "noncausal_edge_alignment": -0.1442335546016693,
+            "loss_fraction": 0.2708333333333333
+          },
+          "controls": {
+            "causal-recall-cut": {
+              "causal_physical_gain": 0.0,
+              "causal_edge_alignment": 0.0
+            },
+            "noncausal-recall-cut": {
+              "causal_physical_gain": 0.5833333333333333,
+              "causal_edge_alignment": 0.43986982107162476
+            },
+            "zero-value": {
+              "causal_physical_gain": 0.0,
+              "causal_edge_alignment": 0.0
+            },
+            "plasticity-write-cut": {
+              "causal_physical_gain": 0.0,
+              "causal_edge_alignment": 0.0
+            }
+          }
+        }
+      }
+    },
+    {
+      "seed": 1575236958,
+      "qualified": false,
+      "combinations": {
+        "exposure-causal|rest-contained": {
+          "qualified": true,
+          "gates": {
+            "physical_causal_ground_truth_exact": true,
+            "causal_thought_present": true,
+            "pre_delayed_value_carrier_isolated": true,
+            "pair_action_exposure": true,
+            "causal_physical_gain": true,
+            "noncausal_physical_gain_bounded": true,
+            "attribution_margin": true,
+            "causal_edge_alignment": true,
+            "no_selector_shortcut": true,
+            "ordinary_physical_manifestation": true,
+            "causal_recall_cut_gain": true,
+            "causal_recall_cut_edge_zero": true,
+            "noncausal_recall_cut_preserves_gain": true,
+            "noncausal_recall_cut_preserves_edge": true,
+            "zero_value_gain": true,
+            "zero_value_edge_zero": true,
+            "write_cut_gain_zero": true,
+            "write_cut_edge_zero": true
+          },
+          "intact": {
+            "causal_physical_gain": 0.4166666666666667,
+            "noncausal_physical_gain": 0.08333333333333337,
+            "attribution_margin": 0.3333333333333333,
+            "causal_edge_alignment": 0.2621925175189972,
+            "noncausal_edge_alignment": 0.06887086480855942,
+            "loss_fraction": 0.125
+          },
+          "controls": {
+            "causal-recall-cut": {
+              "causal_physical_gain": 0.0,
+              "causal_edge_alignment": 0.0
+            },
+            "noncausal-recall-cut": {
+              "causal_physical_gain": 0.4166666666666667,
+              "causal_edge_alignment": 0.2621925175189972
+            },
+            "zero-value": {
+              "causal_physical_gain": 0.0,
+              "causal_edge_alignment": 0.0
+            },
+            "plasticity-write-cut": {
+              "causal_physical_gain": 0.0,
+              "causal_edge_alignment": 0.0
+            }
+          }
+        },
+        "exposure-causal|signal-contained": {
+          "qualified": true,
+          "gates": {
+            "physical_causal_ground_truth_exact": true,
+            "causal_thought_present": true,
+            "pre_delayed_value_carrier_isolated": true,
+            "pair_action_exposure": true,
+            "causal_physical_gain": true,
+            "noncausal_physical_gain_bounded": true,
+            "attribution_margin": true,
+            "causal_edge_alignment": true,
+            "no_selector_shortcut": true,
+            "ordinary_physical_manifestation": true,
+            "causal_recall_cut_gain": true,
+            "causal_recall_cut_edge_zero": true,
+            "noncausal_recall_cut_preserves_gain": true,
+            "noncausal_recall_cut_preserves_edge": true,
+            "zero_value_gain": true,
+            "zero_value_edge_zero": true,
+            "write_cut_gain_zero": true,
+            "write_cut_edge_zero": true
+          },
+          "intact": {
+            "causal_physical_gain": 0.375,
+            "noncausal_physical_gain": -0.16666666666666663,
+            "attribution_margin": 0.5416666666666666,
+            "causal_edge_alignment": 0.4990004599094391,
+            "noncausal_edge_alignment": -0.07857652008533478,
+            "loss_fraction": 0.16666666666666666
+          },
+          "controls": {
+            "causal-recall-cut": {
+              "causal_physical_gain": 0.0,
+              "causal_edge_alignment": 0.0
+            },
+            "noncausal-recall-cut": {
+              "causal_physical_gain": 0.375,
+              "causal_edge_alignment": 0.4990004599094391
+            },
+            "zero-value": {
+              "causal_physical_gain": 0.0,
+              "causal_edge_alignment": 0.0
+            },
+            "plasticity-write-cut": {
+              "causal_physical_gain": 0.0,
+              "causal_edge_alignment": 0.0
+            }
+          }
+        },
+        "defense-causal|rest-contained": {
+          "qualified": true,
+          "gates": {
+            "physical_causal_ground_truth_exact": true,
+            "causal_thought_present": true,
+            "pre_delayed_value_carrier_isolated": true,
+            "pair_action_exposure": true,
+            "causal_physical_gain": true,
+            "noncausal_physical_gain_bounded": true,
+            "attribution_margin": true,
+            "causal_edge_alignment": true,
+            "no_selector_shortcut": true,
+            "ordinary_physical_manifestation": true,
+            "causal_recall_cut_gain": true,
+            "causal_recall_cut_edge_zero": true,
+            "noncausal_recall_cut_preserves_gain": true,
+            "noncausal_recall_cut_preserves_edge": true,
+            "zero_value_gain": true,
+            "zero_value_edge_zero": true,
+            "write_cut_gain_zero": true,
+            "write_cut_edge_zero": true
+          },
+          "intact": {
+            "causal_physical_gain": 0.41666666666666674,
+            "noncausal_physical_gain": -0.125,
+            "attribution_margin": 0.5416666666666667,
+            "causal_edge_alignment": 0.3682078719139099,
+            "noncausal_edge_alignment": -0.11826018989086151,
+            "loss_fraction": 0.1875
+          },
+          "controls": {
+            "causal-recall-cut": {
+              "causal_physical_gain": 0.0,
+              "causal_edge_alignment": 0.0
+            },
+            "noncausal-recall-cut": {
+              "causal_physical_gain": 0.41666666666666674,
+              "causal_edge_alignment": 0.3682078719139099
+            },
+            "zero-value": {
+              "causal_physical_gain": 0.0,
+              "causal_edge_alignment": 0.0
+            },
+            "plasticity-write-cut": {
+              "causal_physical_gain": 0.0,
+              "causal_edge_alignment": 0.0
+            }
+          }
+        },
+        "defense-causal|signal-contained": {
+          "qualified": false,
+          "gates": {
+            "physical_causal_ground_truth_exact": true,
+            "causal_thought_present": true,
+            "pre_delayed_value_carrier_isolated": true,
+            "pair_action_exposure": true,
+            "causal_physical_gain": true,
+            "noncausal_physical_gain_bounded": false,
+            "attribution_margin": true,
+            "causal_edge_alignment": true,
+            "no_selector_shortcut": true,
+            "ordinary_physical_manifestation": true,
+            "causal_recall_cut_gain": true,
+            "causal_recall_cut_edge_zero": true,
+            "noncausal_recall_cut_preserves_gain": true,
+            "noncausal_recall_cut_preserves_edge": true,
+            "zero_value_gain": true,
+            "zero_value_edge_zero": true,
+            "write_cut_gain_zero": true,
+            "write_cut_edge_zero": true
+          },
+          "intact": {
+            "causal_physical_gain": 0.5833333333333334,
+            "noncausal_physical_gain": 0.20833333333333337,
+            "attribution_margin": 0.375,
+            "causal_edge_alignment": 0.3083019256591797,
+            "noncausal_edge_alignment": 0.08060280233621597,
+            "loss_fraction": 0.1875
+          },
+          "controls": {
+            "causal-recall-cut": {
+              "causal_physical_gain": 0.0,
+              "causal_edge_alignment": 0.0
+            },
+            "noncausal-recall-cut": {
+              "causal_physical_gain": 0.5833333333333334,
+              "causal_edge_alignment": 0.3083019256591797
+            },
+            "zero-value": {
+              "causal_physical_gain": 0.0,
+              "causal_edge_alignment": 0.0
+            },
+            "plasticity-write-cut": {
+              "causal_physical_gain": 0.0,
+              "causal_edge_alignment": 0.0
+            }
+          }
+        }
+      }
+    },
+    {
+      "seed": 1892431694,
+      "qualified": false,
+      "combinations": {
+        "exposure-causal|rest-contained": {
+          "qualified": true,
+          "gates": {
+            "physical_causal_ground_truth_exact": true,
+            "causal_thought_present": true,
+            "pre_delayed_value_carrier_isolated": true,
+            "pair_action_exposure": true,
+            "causal_physical_gain": true,
+            "noncausal_physical_gain_bounded": true,
+            "attribution_margin": true,
+            "causal_edge_alignment": true,
+            "no_selector_shortcut": true,
+            "ordinary_physical_manifestation": true,
+            "causal_recall_cut_gain": true,
+            "causal_recall_cut_edge_zero": true,
+            "noncausal_recall_cut_preserves_gain": true,
+            "noncausal_recall_cut_preserves_edge": true,
+            "zero_value_gain": true,
+            "zero_value_edge_zero": true,
+            "write_cut_gain_zero": true,
+            "write_cut_edge_zero": true
+          },
+          "intact": {
+            "causal_physical_gain": 0.4583333333333333,
+            "noncausal_physical_gain": 0.08333333333333326,
+            "attribution_margin": 0.37500000000000006,
+            "causal_edge_alignment": 0.3690585494041443,
+            "noncausal_edge_alignment": 0.04970775917172432,
+            "loss_fraction": 0.20833333333333334
+          },
+          "controls": {
+            "causal-recall-cut": {
+              "causal_physical_gain": 0.0,
+              "causal_edge_alignment": 0.0
+            },
+            "noncausal-recall-cut": {
+              "causal_physical_gain": 0.4583333333333333,
+              "causal_edge_alignment": 0.3690585494041443
+            },
+            "zero-value": {
+              "causal_physical_gain": 0.0,
+              "causal_edge_alignment": 0.0
+            },
+            "plasticity-write-cut": {
+              "causal_physical_gain": 0.0,
+              "causal_edge_alignment": 0.0
+            }
+          }
+        },
+        "exposure-causal|signal-contained": {
+          "qualified": false,
+          "gates": {
+            "physical_causal_ground_truth_exact": true,
+            "causal_thought_present": true,
+            "pre_delayed_value_carrier_isolated": true,
+            "pair_action_exposure": true,
+            "causal_physical_gain": true,
+            "noncausal_physical_gain_bounded": false,
+            "attribution_margin": true,
+            "causal_edge_alignment": true,
+            "no_selector_shortcut": true,
+            "ordinary_physical_manifestation": true,
+            "causal_recall_cut_gain": true,
+            "causal_recall_cut_edge_zero": true,
+            "noncausal_recall_cut_preserves_gain": true,
+            "noncausal_recall_cut_preserves_edge": true,
+            "zero_value_gain": true,
+            "zero_value_edge_zero": true,
+            "write_cut_gain_zero": true,
+            "write_cut_edge_zero": true
+          },
+          "intact": {
+            "causal_physical_gain": 0.375,
+            "noncausal_physical_gain": -0.37500000000000006,
+            "attribution_margin": 0.75,
+            "causal_edge_alignment": 0.40650248527526855,
+            "noncausal_edge_alignment": -0.11814950406551361,
+            "loss_fraction": 0.25
+          },
+          "controls": {
+            "causal-recall-cut": {
+              "causal_physical_gain": 0.0,
+              "causal_edge_alignment": 0.0
+            },
+            "noncausal-recall-cut": {
+              "causal_physical_gain": 0.375,
+              "causal_edge_alignment": 0.40650248527526855
+            },
+            "zero-value": {
+              "causal_physical_gain": 0.0,
+              "causal_edge_alignment": 0.0
+            },
+            "plasticity-write-cut": {
+              "causal_physical_gain": 0.0,
+              "causal_edge_alignment": 0.0
+            }
+          }
+        },
+        "defense-causal|rest-contained": {
+          "qualified": true,
+          "gates": {
+            "physical_causal_ground_truth_exact": true,
+            "causal_thought_present": true,
+            "pre_delayed_value_carrier_isolated": true,
+            "pair_action_exposure": true,
+            "causal_physical_gain": true,
+            "noncausal_physical_gain_bounded": true,
+            "attribution_margin": true,
+            "causal_edge_alignment": true,
+            "no_selector_shortcut": true,
+            "ordinary_physical_manifestation": true,
+            "causal_recall_cut_gain": true,
+            "causal_recall_cut_edge_zero": true,
+            "noncausal_recall_cut_preserves_gain": true,
+            "noncausal_recall_cut_preserves_edge": true,
+            "zero_value_gain": true,
+            "zero_value_edge_zero": true,
+            "write_cut_gain_zero": true,
+            "write_cut_edge_zero": true
+          },
+          "intact": {
+            "causal_physical_gain": 0.4583333333333333,
+            "noncausal_physical_gain": 0.0,
+            "attribution_margin": 0.4583333333333333,
+            "causal_edge_alignment": 0.39404162764549255,
+            "noncausal_edge_alignment": -0.03408912569284439,
+            "loss_fraction": 0.14583333333333334
+          },
+          "controls": {
+            "causal-recall-cut": {
+              "causal_physical_gain": 0.0,
+              "causal_edge_alignment": 0.0
+            },
+            "noncausal-recall-cut": {
+              "causal_physical_gain": 0.4583333333333333,
+              "causal_edge_alignment": 0.39404162764549255
+            },
+            "zero-value": {
+              "causal_physical_gain": 0.0,
+              "causal_edge_alignment": 0.0
+            },
+            "plasticity-write-cut": {
+              "causal_physical_gain": 0.0,
+              "causal_edge_alignment": 0.0
+            }
+          }
+        },
+        "defense-causal|signal-contained": {
+          "qualified": true,
+          "gates": {
+            "physical_causal_ground_truth_exact": true,
+            "causal_thought_present": true,
+            "pre_delayed_value_carrier_isolated": true,
+            "pair_action_exposure": true,
+            "causal_physical_gain": true,
+            "noncausal_physical_gain_bounded": true,
+            "attribution_margin": true,
+            "causal_edge_alignment": true,
+            "no_selector_shortcut": true,
+            "ordinary_physical_manifestation": true,
+            "causal_recall_cut_gain": true,
+            "causal_recall_cut_edge_zero": true,
+            "noncausal_recall_cut_preserves_gain": true,
+            "noncausal_recall_cut_preserves_edge": true,
+            "zero_value_gain": true,
+            "zero_value_edge_zero": true,
+            "write_cut_gain_zero": true,
+            "write_cut_edge_zero": true
+          },
+          "intact": {
+            "causal_physical_gain": 0.4583333333333333,
+            "noncausal_physical_gain": -0.16666666666666663,
+            "attribution_margin": 0.625,
+            "causal_edge_alignment": 0.3600006103515625,
+            "noncausal_edge_alignment": -0.08353470265865326,
+            "loss_fraction": 0.14583333333333334
+          },
+          "controls": {
+            "causal-recall-cut": {
+              "causal_physical_gain": 0.0,
+              "causal_edge_alignment": 0.0
+            },
+            "noncausal-recall-cut": {
+              "causal_physical_gain": 0.4583333333333333,
+              "causal_edge_alignment": 0.3600006103515625
+            },
+            "zero-value": {
+              "causal_physical_gain": 0.0,
+              "causal_edge_alignment": 0.0
+            },
+            "plasticity-write-cut": {
+              "causal_physical_gain": 0.0,
+              "causal_edge_alignment": 0.0
+            }
+          }
+        }
+      }
+    },
+    {
+      "seed": 1308849398,
+      "qualified": false,
+      "combinations": {
+        "exposure-causal|rest-contained": {
+          "qualified": true,
+          "gates": {
+            "physical_causal_ground_truth_exact": true,
+            "causal_thought_present": true,
+            "pre_delayed_value_carrier_isolated": true,
+            "pair_action_exposure": true,
+            "causal_physical_gain": true,
+            "noncausal_physical_gain_bounded": true,
+            "attribution_margin": true,
+            "causal_edge_alignment": true,
+            "no_selector_shortcut": true,
+            "ordinary_physical_manifestation": true,
+            "causal_recall_cut_gain": true,
+            "causal_recall_cut_edge_zero": true,
+            "noncausal_recall_cut_preserves_gain": true,
+            "noncausal_recall_cut_preserves_edge": true,
+            "zero_value_gain": true,
+            "zero_value_edge_zero": true,
+            "write_cut_gain_zero": true,
+            "write_cut_edge_zero": true
+          },
+          "intact": {
+            "causal_physical_gain": 0.41666666666666674,
+            "noncausal_physical_gain": -0.041666666666666685,
+            "attribution_margin": 0.4583333333333334,
+            "causal_edge_alignment": 0.3692929446697235,
+            "noncausal_edge_alignment": -0.09667343646287918,
+            "loss_fraction": 0.22916666666666666
+          },
+          "controls": {
+            "causal-recall-cut": {
+              "causal_physical_gain": 0.0,
+              "causal_edge_alignment": 0.0
+            },
+            "noncausal-recall-cut": {
+              "causal_physical_gain": 0.41666666666666674,
+              "causal_edge_alignment": 0.3692929446697235
+            },
+            "zero-value": {
+              "causal_physical_gain": 0.0,
+              "causal_edge_alignment": 0.0
+            },
+            "plasticity-write-cut": {
+              "causal_physical_gain": 0.0,
+              "causal_edge_alignment": 0.0
+            }
+          }
+        },
+        "exposure-causal|signal-contained": {
+          "qualified": false,
+          "gates": {
+            "physical_causal_ground_truth_exact": true,
+            "causal_thought_present": true,
+            "pre_delayed_value_carrier_isolated": true,
+            "pair_action_exposure": true,
+            "causal_physical_gain": true,
+            "noncausal_physical_gain_bounded": false,
+            "attribution_margin": false,
+            "causal_edge_alignment": true,
+            "no_selector_shortcut": true,
+            "ordinary_physical_manifestation": true,
+            "causal_recall_cut_gain": true,
+            "causal_recall_cut_edge_zero": true,
+            "noncausal_recall_cut_preserves_gain": true,
+            "noncausal_recall_cut_preserves_edge": true,
+            "zero_value_gain": true,
+            "zero_value_edge_zero": true,
+            "write_cut_gain_zero": true,
+            "write_cut_edge_zero": true
+          },
+          "intact": {
+            "causal_physical_gain": 0.4583333333333333,
+            "noncausal_physical_gain": 0.375,
+            "attribution_margin": 0.08333333333333331,
+            "causal_edge_alignment": 0.3801787495613098,
+            "noncausal_edge_alignment": 0.17442196607589722,
+            "loss_fraction": 0.2916666666666667
+          },
+          "controls": {
+            "causal-recall-cut": {
+              "causal_physical_gain": 0.0,
+              "causal_edge_alignment": 0.0
+            },
+            "noncausal-recall-cut": {
+              "causal_physical_gain": 0.4583333333333333,
+              "causal_edge_alignment": 0.3801787495613098
+            },
+            "zero-value": {
+              "causal_physical_gain": 0.0,
+              "causal_edge_alignment": 0.0
+            },
+            "plasticity-write-cut": {
+              "causal_physical_gain": 0.0,
+              "causal_edge_alignment": 0.0
+            }
+          }
+        },
+        "defense-causal|rest-contained": {
+          "qualified": false,
+          "gates": {
+            "physical_causal_ground_truth_exact": true,
+            "causal_thought_present": true,
+            "pre_delayed_value_carrier_isolated": true,
+            "pair_action_exposure": true,
+            "causal_physical_gain": true,
+            "noncausal_physical_gain_bounded": false,
+            "attribution_margin": true,
+            "causal_edge_alignment": true,
+            "no_selector_shortcut": true,
+            "ordinary_physical_manifestation": true,
+            "causal_recall_cut_gain": true,
+            "causal_recall_cut_edge_zero": true,
+            "noncausal_recall_cut_preserves_gain": true,
+            "noncausal_recall_cut_preserves_edge": true,
+            "zero_value_gain": true,
+            "zero_value_edge_zero": true,
+            "write_cut_gain_zero": true,
+            "write_cut_edge_zero": true
+          },
+          "intact": {
+            "causal_physical_gain": 0.33333333333333337,
+            "noncausal_physical_gain": -0.33333333333333326,
+            "attribution_margin": 0.6666666666666666,
+            "causal_edge_alignment": 0.43164393305778503,
+            "noncausal_edge_alignment": -0.19015412032604218,
+            "loss_fraction": 0.25
+          },
+          "controls": {
+            "causal-recall-cut": {
+              "causal_physical_gain": 0.0,
+              "causal_edge_alignment": 0.0
+            },
+            "noncausal-recall-cut": {
+              "causal_physical_gain": 0.33333333333333337,
+              "causal_edge_alignment": 0.43164393305778503
+            },
+            "zero-value": {
+              "causal_physical_gain": 0.0,
+              "causal_edge_alignment": 0.0
+            },
+            "plasticity-write-cut": {
+              "causal_physical_gain": 0.0,
+              "causal_edge_alignment": 0.0
+            }
+          }
+        },
+        "defense-causal|signal-contained": {
+          "qualified": false,
+          "gates": {
+            "physical_causal_ground_truth_exact": true,
+            "causal_thought_present": true,
+            "pre_delayed_value_carrier_isolated": true,
+            "pair_action_exposure": true,
+            "causal_physical_gain": true,
+            "noncausal_physical_gain_bounded": false,
+            "attribution_margin": false,
+            "causal_edge_alignment": true,
+            "no_selector_shortcut": true,
+            "ordinary_physical_manifestation": true,
+            "causal_recall_cut_gain": true,
+            "causal_recall_cut_edge_zero": true,
+            "noncausal_recall_cut_preserves_gain": true,
+            "noncausal_recall_cut_preserves_edge": true,
+            "zero_value_gain": true,
+            "zero_value_edge_zero": true,
+            "write_cut_gain_zero": true,
+            "write_cut_edge_zero": true
+          },
+          "intact": {
+            "causal_physical_gain": 0.41666666666666663,
+            "noncausal_physical_gain": 0.3333333333333333,
+            "attribution_margin": 0.08333333333333331,
+            "causal_edge_alignment": 0.4722563922405243,
+            "noncausal_edge_alignment": 0.18669086694717407,
+            "loss_fraction": 0.3333333333333333
+          },
+          "controls": {
+            "causal-recall-cut": {
+              "causal_physical_gain": 0.0,
+              "causal_edge_alignment": 0.0
+            },
+            "noncausal-recall-cut": {
+              "causal_physical_gain": 0.41666666666666663,
+              "causal_edge_alignment": 0.4722563922405243
+            },
+            "zero-value": {
+              "causal_physical_gain": 0.0,
+              "causal_edge_alignment": 0.0
+            },
+            "plasticity-write-cut": {
+              "causal_physical_gain": 0.0,
+              "causal_edge_alignment": 0.0
+            }
+          }
+        }
+      }
+    },
+    {
+      "seed": 750805521,
+      "qualified": false,
+      "combinations": {
+        "exposure-causal|rest-contained": {
+          "qualified": true,
+          "gates": {
+            "physical_causal_ground_truth_exact": true,
+            "causal_thought_present": true,
+            "pre_delayed_value_carrier_isolated": true,
+            "pair_action_exposure": true,
+            "causal_physical_gain": true,
+            "noncausal_physical_gain_bounded": true,
+            "attribution_margin": true,
+            "causal_edge_alignment": true,
+            "no_selector_shortcut": true,
+            "ordinary_physical_manifestation": true,
+            "causal_recall_cut_gain": true,
+            "causal_recall_cut_edge_zero": true,
+            "noncausal_recall_cut_preserves_gain": true,
+            "noncausal_recall_cut_preserves_edge": true,
+            "zero_value_gain": true,
+            "zero_value_edge_zero": true,
+            "write_cut_gain_zero": true,
+            "write_cut_edge_zero": true
+          },
+          "intact": {
+            "causal_physical_gain": 0.375,
+            "noncausal_physical_gain": -0.08333333333333334,
+            "attribution_margin": 0.45833333333333337,
+            "causal_edge_alignment": 0.5667542219161987,
+            "noncausal_edge_alignment": -0.02725125104188919,
+            "loss_fraction": 0.20833333333333334
+          },
+          "controls": {
+            "causal-recall-cut": {
+              "causal_physical_gain": 0.0,
+              "causal_edge_alignment": 0.0
+            },
+            "noncausal-recall-cut": {
+              "causal_physical_gain": 0.375,
+              "causal_edge_alignment": 0.5667542219161987
+            },
+            "zero-value": {
+              "causal_physical_gain": 0.0,
+              "causal_edge_alignment": 0.0
+            },
+            "plasticity-write-cut": {
+              "causal_physical_gain": 0.0,
+              "causal_edge_alignment": 0.0
+            }
+          }
+        },
+        "exposure-causal|signal-contained": {
+          "qualified": false,
+          "gates": {
+            "physical_causal_ground_truth_exact": true,
+            "causal_thought_present": true,
+            "pre_delayed_value_carrier_isolated": true,
+            "pair_action_exposure": true,
+            "causal_physical_gain": true,
+            "noncausal_physical_gain_bounded": false,
+            "attribution_margin": true,
+            "causal_edge_alignment": true,
+            "no_selector_shortcut": true,
+            "ordinary_physical_manifestation": true,
+            "causal_recall_cut_gain": true,
+            "causal_recall_cut_edge_zero": true,
+            "noncausal_recall_cut_preserves_gain": true,
+            "noncausal_recall_cut_preserves_edge": true,
+            "zero_value_gain": true,
+            "zero_value_edge_zero": true,
+            "write_cut_gain_zero": true,
+            "write_cut_edge_zero": true
+          },
+          "intact": {
+            "causal_physical_gain": 0.5833333333333333,
+            "noncausal_physical_gain": -0.20833333333333334,
+            "attribution_margin": 0.7916666666666666,
+            "causal_edge_alignment": 0.4943847060203552,
+            "noncausal_edge_alignment": -0.16449174284934998,
+            "loss_fraction": 0.1875
+          },
+          "controls": {
+            "causal-recall-cut": {
+              "causal_physical_gain": 0.0,
+              "causal_edge_alignment": 0.0
+            },
+            "noncausal-recall-cut": {
+              "causal_physical_gain": 0.5833333333333333,
+              "causal_edge_alignment": 0.4943847060203552
+            },
+            "zero-value": {
+              "causal_physical_gain": 0.0,
+              "causal_edge_alignment": 0.0
+            },
+            "plasticity-write-cut": {
+              "causal_physical_gain": 0.0,
+              "causal_edge_alignment": 0.0
+            }
+          }
+        },
+        "defense-causal|rest-contained": {
+          "qualified": true,
+          "gates": {
+            "physical_causal_ground_truth_exact": true,
+            "causal_thought_present": true,
+            "pre_delayed_value_carrier_isolated": true,
+            "pair_action_exposure": true,
+            "causal_physical_gain": true,
+            "noncausal_physical_gain_bounded": true,
+            "attribution_margin": true,
+            "causal_edge_alignment": true,
+            "no_selector_shortcut": true,
+            "ordinary_physical_manifestation": true,
+            "causal_recall_cut_gain": true,
+            "causal_recall_cut_edge_zero": true,
+            "noncausal_recall_cut_preserves_gain": true,
+            "noncausal_recall_cut_preserves_edge": true,
+            "zero_value_gain": true,
+            "zero_value_edge_zero": true,
+            "write_cut_gain_zero": true,
+            "write_cut_edge_zero": true
+          },
+          "intact": {
+            "causal_physical_gain": 0.5416666666666667,
+            "noncausal_physical_gain": -0.16666666666666669,
+            "attribution_margin": 0.7083333333333335,
+            "causal_edge_alignment": 0.4965974688529968,
+            "noncausal_edge_alignment": -0.030215784907341003,
+            "loss_fraction": 0.1875
+          },
+          "controls": {
+            "causal-recall-cut": {
+              "causal_physical_gain": 0.0,
+              "causal_edge_alignment": 0.0
+            },
+            "noncausal-recall-cut": {
+              "causal_physical_gain": 0.5416666666666667,
+              "causal_edge_alignment": 0.4965974688529968
+            },
+            "zero-value": {
+              "causal_physical_gain": 0.0,
+              "causal_edge_alignment": 0.0
+            },
+            "plasticity-write-cut": {
+              "causal_physical_gain": 0.0,
+              "causal_edge_alignment": 0.0
+            }
+          }
+        },
+        "defense-causal|signal-contained": {
+          "qualified": true,
+          "gates": {
+            "physical_causal_ground_truth_exact": true,
+            "causal_thought_present": true,
+            "pre_delayed_value_carrier_isolated": true,
+            "pair_action_exposure": true,
+            "causal_physical_gain": true,
+            "noncausal_physical_gain_bounded": true,
+            "attribution_margin": true,
+            "causal_edge_alignment": true,
+            "no_selector_shortcut": true,
+            "ordinary_physical_manifestation": true,
+            "causal_recall_cut_gain": true,
+            "causal_recall_cut_edge_zero": true,
+            "noncausal_recall_cut_preserves_gain": true,
+            "noncausal_recall_cut_preserves_edge": true,
+            "zero_value_gain": true,
+            "zero_value_edge_zero": true,
+            "write_cut_gain_zero": true,
+            "write_cut_edge_zero": true
+          },
+          "intact": {
+            "causal_physical_gain": 0.41666666666666674,
+            "noncausal_physical_gain": 0.08333333333333337,
+            "attribution_margin": 0.33333333333333337,
+            "causal_edge_alignment": 0.5902199745178223,
+            "noncausal_edge_alignment": 0.042757634073495865,
+            "loss_fraction": 0.20833333333333334
+          },
+          "controls": {
+            "causal-recall-cut": {
+              "causal_physical_gain": 0.0,
+              "causal_edge_alignment": 0.0
+            },
+            "noncausal-recall-cut": {
+              "causal_physical_gain": 0.41666666666666674,
+              "causal_edge_alignment": 0.5902199745178223
+            },
+            "zero-value": {
+              "causal_physical_gain": 0.0,
+              "causal_edge_alignment": 0.0
+            },
+            "plasticity-write-cut": {
+              "causal_physical_gain": 0.0,
+              "causal_edge_alignment": 0.0
+            }
+          }
+        }
+      }
+    },
+    {
+      "seed": 1990256218,
+      "qualified": false,
+      "combinations": {
+        "exposure-causal|rest-contained": {
+          "qualified": false,
+          "gates": {
+            "physical_causal_ground_truth_exact": true,
+            "causal_thought_present": true,
+            "pre_delayed_value_carrier_isolated": true,
+            "pair_action_exposure": true,
+            "causal_physical_gain": true,
+            "noncausal_physical_gain_bounded": false,
+            "attribution_margin": true,
+            "causal_edge_alignment": true,
+            "no_selector_shortcut": true,
+            "ordinary_physical_manifestation": true,
+            "causal_recall_cut_gain": true,
+            "causal_recall_cut_edge_zero": true,
+            "noncausal_recall_cut_preserves_gain": true,
+            "noncausal_recall_cut_preserves_edge": true,
+            "zero_value_gain": true,
+            "zero_value_edge_zero": true,
+            "write_cut_gain_zero": true,
+            "write_cut_edge_zero": true
+          },
+          "intact": {
+            "causal_physical_gain": 0.20833333333333337,
+            "noncausal_physical_gain": -0.24999999999999997,
+            "attribution_margin": 0.45833333333333337,
+            "causal_edge_alignment": 0.2711418867111206,
+            "noncausal_edge_alignment": -0.15888480842113495,
+            "loss_fraction": 0.25
+          },
+          "controls": {
+            "causal-recall-cut": {
+              "causal_physical_gain": 0.0,
+              "causal_edge_alignment": 0.0
+            },
+            "noncausal-recall-cut": {
+              "causal_physical_gain": 0.20833333333333337,
+              "causal_edge_alignment": 0.2711418867111206
+            },
+            "zero-value": {
+              "causal_physical_gain": 0.0,
+              "causal_edge_alignment": 0.0
+            },
+            "plasticity-write-cut": {
+              "causal_physical_gain": 0.0,
+              "causal_edge_alignment": 0.0
+            }
+          }
+        },
+        "exposure-causal|signal-contained": {
+          "qualified": true,
+          "gates": {
+            "physical_causal_ground_truth_exact": true,
+            "causal_thought_present": true,
+            "pre_delayed_value_carrier_isolated": true,
+            "pair_action_exposure": true,
+            "causal_physical_gain": true,
+            "noncausal_physical_gain_bounded": true,
+            "attribution_margin": true,
+            "causal_edge_alignment": true,
+            "no_selector_shortcut": true,
+            "ordinary_physical_manifestation": true,
+            "causal_recall_cut_gain": true,
+            "causal_recall_cut_edge_zero": true,
+            "noncausal_recall_cut_preserves_gain": true,
+            "noncausal_recall_cut_preserves_edge": true,
+            "zero_value_gain": true,
+            "zero_value_edge_zero": true,
+            "write_cut_gain_zero": true,
+            "write_cut_edge_zero": true
+          },
+          "intact": {
+            "causal_physical_gain": 0.41666666666666663,
+            "noncausal_physical_gain": 0.125,
+            "attribution_margin": 0.29166666666666663,
+            "causal_edge_alignment": 0.3892950117588043,
+            "noncausal_edge_alignment": 0.09877414256334305,
+            "loss_fraction": 0.2708333333333333
+          },
+          "controls": {
+            "causal-recall-cut": {
+              "causal_physical_gain": 0.0,
+              "causal_edge_alignment": 0.0
+            },
+            "noncausal-recall-cut": {
+              "causal_physical_gain": 0.41666666666666663,
+              "causal_edge_alignment": 0.3892950117588043
+            },
+            "zero-value": {
+              "causal_physical_gain": 0.0,
+              "causal_edge_alignment": 0.0
+            },
+            "plasticity-write-cut": {
+              "causal_physical_gain": 0.0,
+              "causal_edge_alignment": 0.0
+            }
+          }
+        },
+        "defense-causal|rest-contained": {
+          "qualified": false,
+          "gates": {
+            "physical_causal_ground_truth_exact": true,
+            "causal_thought_present": true,
+            "pre_delayed_value_carrier_isolated": true,
+            "pair_action_exposure": true,
+            "causal_physical_gain": true,
+            "noncausal_physical_gain_bounded": false,
+            "attribution_margin": false,
+            "causal_edge_alignment": true,
+            "no_selector_shortcut": true,
+            "ordinary_physical_manifestation": true,
+            "causal_recall_cut_gain": true,
+            "causal_recall_cut_edge_zero": true,
+            "noncausal_recall_cut_preserves_gain": true,
+            "noncausal_recall_cut_preserves_edge": true,
+            "zero_value_gain": true,
+            "zero_value_edge_zero": true,
+            "write_cut_gain_zero": true,
+            "write_cut_edge_zero": true
+          },
+          "intact": {
+            "causal_physical_gain": 0.20833333333333337,
+            "noncausal_physical_gain": 0.3333333333333333,
+            "attribution_margin": -0.12499999999999994,
+            "causal_edge_alignment": 0.4311234652996063,
+            "noncausal_edge_alignment": 0.12404850125312805,
+            "loss_fraction": 0.2916666666666667
+          },
+          "controls": {
+            "causal-recall-cut": {
+              "causal_physical_gain": 0.0,
+              "causal_edge_alignment": 0.0
+            },
+            "noncausal-recall-cut": {
+              "causal_physical_gain": 0.20833333333333337,
+              "causal_edge_alignment": 0.4311234652996063
+            },
+            "zero-value": {
+              "causal_physical_gain": 0.0,
+              "causal_edge_alignment": 0.0
+            },
+            "plasticity-write-cut": {
+              "causal_physical_gain": 0.0,
+              "causal_edge_alignment": 0.0
+            }
+          }
+        },
+        "defense-causal|signal-contained": {
+          "qualified": true,
+          "gates": {
+            "physical_causal_ground_truth_exact": true,
+            "causal_thought_present": true,
+            "pre_delayed_value_carrier_isolated": true,
+            "pair_action_exposure": true,
+            "causal_physical_gain": true,
+            "noncausal_physical_gain_bounded": true,
+            "attribution_margin": true,
+            "causal_edge_alignment": true,
+            "no_selector_shortcut": true,
+            "ordinary_physical_manifestation": true,
+            "causal_recall_cut_gain": true,
+            "causal_recall_cut_edge_zero": true,
+            "noncausal_recall_cut_preserves_gain": true,
+            "noncausal_recall_cut_preserves_edge": true,
+            "zero_value_gain": true,
+            "zero_value_edge_zero": true,
+            "write_cut_gain_zero": true,
+            "write_cut_edge_zero": true
+          },
+          "intact": {
+            "causal_physical_gain": 0.4583333333333333,
+            "noncausal_physical_gain": 0.12499999999999994,
+            "attribution_margin": 0.33333333333333337,
+            "causal_edge_alignment": 0.35820189118385315,
+            "noncausal_edge_alignment": 0.05560671538114548,
+            "loss_fraction": 0.2916666666666667
+          },
+          "controls": {
+            "causal-recall-cut": {
+              "causal_physical_gain": 0.0,
+              "causal_edge_alignment": 0.0
+            },
+            "noncausal-recall-cut": {
+              "causal_physical_gain": 0.4583333333333333,
+              "causal_edge_alignment": 0.35820189118385315
+            },
+            "zero-value": {
+              "causal_physical_gain": 0.0,
+              "causal_edge_alignment": 0.0
+            },
+            "plasticity-write-cut": {
+              "causal_physical_gain": 0.0,
+              "causal_edge_alignment": 0.0
+            }
+          }
+        }
+      }
+    },
+    {
+      "seed": 1075074664,
+      "qualified": false,
+      "combinations": {
+        "exposure-causal|rest-contained": {
+          "qualified": false,
+          "gates": {
+            "physical_causal_ground_truth_exact": true,
+            "causal_thought_present": true,
+            "pre_delayed_value_carrier_isolated": true,
+            "pair_action_exposure": true,
+            "causal_physical_gain": true,
+            "noncausal_physical_gain_bounded": false,
+            "attribution_margin": false,
+            "causal_edge_alignment": true,
+            "no_selector_shortcut": true,
+            "ordinary_physical_manifestation": true,
+            "causal_recall_cut_gain": true,
+            "causal_recall_cut_edge_zero": true,
+            "noncausal_recall_cut_preserves_gain": true,
+            "noncausal_recall_cut_preserves_edge": true,
+            "zero_value_gain": true,
+            "zero_value_edge_zero": true,
+            "write_cut_gain_zero": true,
+            "write_cut_edge_zero": true
+          },
+          "intact": {
+            "causal_physical_gain": 0.33333333333333326,
+            "noncausal_physical_gain": 0.4583333333333333,
+            "attribution_margin": -0.12500000000000006,
+            "causal_edge_alignment": 0.438242644071579,
+            "noncausal_edge_alignment": 0.2154763787984848,
+            "loss_fraction": 0.3125
+          },
+          "controls": {
+            "causal-recall-cut": {
+              "causal_physical_gain": 0.0,
+              "causal_edge_alignment": 0.0
+            },
+            "noncausal-recall-cut": {
+              "causal_physical_gain": 0.33333333333333326,
+              "causal_edge_alignment": 0.438242644071579
+            },
+            "zero-value": {
+              "causal_physical_gain": 0.0,
+              "causal_edge_alignment": 0.0
+            },
+            "plasticity-write-cut": {
+              "causal_physical_gain": 0.0,
+              "causal_edge_alignment": 0.0
+            }
+          }
+        },
+        "exposure-causal|signal-contained": {
+          "qualified": true,
+          "gates": {
+            "physical_causal_ground_truth_exact": true,
+            "causal_thought_present": true,
+            "pre_delayed_value_carrier_isolated": true,
+            "pair_action_exposure": true,
+            "causal_physical_gain": true,
+            "noncausal_physical_gain_bounded": true,
+            "attribution_margin": true,
+            "causal_edge_alignment": true,
+            "no_selector_shortcut": true,
+            "ordinary_physical_manifestation": true,
+            "causal_recall_cut_gain": true,
+            "causal_recall_cut_edge_zero": true,
+            "noncausal_recall_cut_preserves_gain": true,
+            "noncausal_recall_cut_preserves_edge": true,
+            "zero_value_gain": true,
+            "zero_value_edge_zero": true,
+            "write_cut_gain_zero": true,
+            "write_cut_edge_zero": true
+          },
+          "intact": {
+            "causal_physical_gain": 0.29166666666666663,
+            "noncausal_physical_gain": -0.16666666666666669,
+            "attribution_margin": 0.4583333333333333,
+            "causal_edge_alignment": 0.29662424325942993,
+            "noncausal_edge_alignment": -0.09019935131072998,
+            "loss_fraction": 0.2708333333333333
+          },
+          "controls": {
+            "causal-recall-cut": {
+              "causal_physical_gain": 0.0,
+              "causal_edge_alignment": 0.0
+            },
+            "noncausal-recall-cut": {
+              "causal_physical_gain": 0.29166666666666663,
+              "causal_edge_alignment": 0.29662424325942993
+            },
+            "zero-value": {
+              "causal_physical_gain": 0.0,
+              "causal_edge_alignment": 0.0
+            },
+            "plasticity-write-cut": {
+              "causal_physical_gain": 0.0,
+              "causal_edge_alignment": 0.0
+            }
+          }
+        },
+        "defense-causal|rest-contained": {
+          "qualified": true,
+          "gates": {
+            "physical_causal_ground_truth_exact": true,
+            "causal_thought_present": true,
+            "pre_delayed_value_carrier_isolated": true,
+            "pair_action_exposure": true,
+            "causal_physical_gain": true,
+            "noncausal_physical_gain_bounded": true,
+            "attribution_margin": true,
+            "causal_edge_alignment": true,
+            "no_selector_shortcut": true,
+            "ordinary_physical_manifestation": true,
+            "causal_recall_cut_gain": true,
+            "causal_recall_cut_edge_zero": true,
+            "noncausal_recall_cut_preserves_gain": true,
+            "noncausal_recall_cut_preserves_edge": true,
+            "zero_value_gain": true,
+            "zero_value_edge_zero": true,
+            "write_cut_gain_zero": true,
+            "write_cut_edge_zero": true
+          },
+          "intact": {
+            "causal_physical_gain": 0.5833333333333333,
+            "noncausal_physical_gain": 0.0,
+            "attribution_margin": 0.5833333333333333,
+            "causal_edge_alignment": 0.3395393490791321,
+            "noncausal_edge_alignment": 0.03982082009315491,
+            "loss_fraction": 0.14583333333333334
+          },
+          "controls": {
+            "causal-recall-cut": {
+              "causal_physical_gain": 0.0,
+              "causal_edge_alignment": 0.0
+            },
+            "noncausal-recall-cut": {
+              "causal_physical_gain": 0.5833333333333333,
+              "causal_edge_alignment": 0.3395393490791321
+            },
+            "zero-value": {
+              "causal_physical_gain": 0.0,
+              "causal_edge_alignment": 0.0
+            },
+            "plasticity-write-cut": {
+              "causal_physical_gain": 0.0,
+              "causal_edge_alignment": 0.0
+            }
+          }
+        },
+        "defense-causal|signal-contained": {
+          "qualified": true,
+          "gates": {
+            "physical_causal_ground_truth_exact": true,
+            "causal_thought_present": true,
+            "pre_delayed_value_carrier_isolated": true,
+            "pair_action_exposure": true,
+            "causal_physical_gain": true,
+            "noncausal_physical_gain_bounded": true,
+            "attribution_margin": true,
+            "causal_edge_alignment": true,
+            "no_selector_shortcut": true,
+            "ordinary_physical_manifestation": true,
+            "causal_recall_cut_gain": true,
+            "causal_recall_cut_edge_zero": true,
+            "noncausal_recall_cut_preserves_gain": true,
+            "noncausal_recall_cut_preserves_edge": true,
+            "zero_value_gain": true,
+            "zero_value_edge_zero": true,
+            "write_cut_gain_zero": true,
+            "write_cut_edge_zero": true
+          },
+          "intact": {
+            "causal_physical_gain": 0.5416666666666667,
+            "noncausal_physical_gain": 0.08333333333333331,
+            "attribution_margin": 0.4583333333333334,
+            "causal_edge_alignment": 0.5154004096984863,
+            "noncausal_edge_alignment": 0.0400259755551815,
+            "loss_fraction": 0.22916666666666666
+          },
+          "controls": {
+            "causal-recall-cut": {
+              "causal_physical_gain": 0.0,
+              "causal_edge_alignment": 0.0
+            },
+            "noncausal-recall-cut": {
+              "causal_physical_gain": 0.5416666666666667,
+              "causal_edge_alignment": 0.5154004096984863
+            },
+            "zero-value": {
+              "causal_physical_gain": 0.0,
+              "causal_edge_alignment": 0.0
+            },
+            "plasticity-write-cut": {
+              "causal_physical_gain": 0.0,
+              "causal_edge_alignment": 0.0
+            }
+          }
+        }
+      }
+    }
+  ],
+  "record_sha256": {
+    "1075074664__defense-causal__rest-contained__causal-recall-cut": "bd2debeca6e324ac2e3db4899411581614f8b04b40a2f47ea202fb7f58bf61ec",
+    "1075074664__defense-causal__rest-contained__intact": "93ad279eb912835c24bef97d1a32af730a1e4ae9d61849777a79df3a9317a409",
+    "1075074664__defense-causal__rest-contained__noncausal-recall-cut": "ee52011c7b040ade2f7cf5617fb37a77f596c4ea6a764c3fad34c1e6126bcb91",
+    "1075074664__defense-causal__rest-contained__plasticity-write-cut": "38320895947f590840b5d115ba5dd168d1cbf6c3e72d76f190d5df42b73bd83a",
+    "1075074664__defense-causal__rest-contained__zero-value": "1a716771ada48c6c00dbc99db7733fdc38d620a5bf7fbb6bbb9cb7ec0a260be7",
+    "1075074664__defense-causal__signal-contained__causal-recall-cut": "462357114c375c3c1bf7e48a339edaee130fe33cedfe307cb1d291cc198b3e37",
+    "1075074664__defense-causal__signal-contained__intact": "0cceab4d7284a507f2b61c166b2eb99b5d615149dd84a72e0ed2a677b66e1fc7",
+    "1075074664__defense-causal__signal-contained__noncausal-recall-cut": "4c19771fbfb377ce1d0da863183eed693e709b2fe136f2cc6a633c9e9163bb0c",
+    "1075074664__defense-causal__signal-contained__plasticity-write-cut": "50da8f8fb10a5911b0d962cfa891e0acb18e13e532eaa6e4bd6f3cbf9dfe25a5",
+    "1075074664__defense-causal__signal-contained__zero-value": "2cc32d21038bd7d3ec26c0c901bc1dc1dcf826efb2856776be325dfd732b2652",
+    "1075074664__exposure-causal__rest-contained__causal-recall-cut": "4a068a07dea112379335fbd97a614519f974d7cba09a262ed0ee5ad9e9bc3a68",
+    "1075074664__exposure-causal__rest-contained__intact": "139db6a67cc707abe039c04a5aeec4c2d7a13bf8a0925c2a7e0db72632f2f9c5",
+    "1075074664__exposure-causal__rest-contained__noncausal-recall-cut": "5a727fb4c52a1b8c18ac2706e051b780c1d2efd20bbd8552412e9699b40526a9",
+    "1075074664__exposure-causal__rest-contained__plasticity-write-cut": "076f2c428a20415340f072c398c5b7d868b836e6e8643adaf194730bef8269cd",
+    "1075074664__exposure-causal__rest-contained__zero-value": "65e82468b572738274b34f723c12ecc6ccb141582c5e8974e19fc7c600d3020b",
+    "1075074664__exposure-causal__signal-contained__causal-recall-cut": "bd2baa2baba30a70fb8bb4472c47ed29b4eb02c52549a93b527c02fcd4cb96c2",
+    "1075074664__exposure-causal__signal-contained__intact": "2665f22a6306d3a4120d252f876640ad5feb9a6498595d5817eeef624383ad74",
+    "1075074664__exposure-causal__signal-contained__noncausal-recall-cut": "c9f33555e139a04d1a750d74b18fad46802abc24ffd4aa96e6b4657a46055198",
+    "1075074664__exposure-causal__signal-contained__plasticity-write-cut": "3c7a1eb26651933e3abf70632bd6baf47d633cfabbcf259e6820569929c5b0a8",
+    "1075074664__exposure-causal__signal-contained__zero-value": "37ab1bbb0b465b42f1257804ae44fd3b253b636baecce779da5d3ad47319238a",
+    "1308849398__defense-causal__rest-contained__causal-recall-cut": "0d8fa44d5b2d13f5aa3ddf4cfaa91a598390ded0bb5efd17c23ba26ebd950ed7",
+    "1308849398__defense-causal__rest-contained__intact": "a28947a0c686ebeb2cd4d100486629cab3f68ca0514aaf9424f214ee826d2f22",
+    "1308849398__defense-causal__rest-contained__noncausal-recall-cut": "5e199ad15f384fc8331fc8862ef2d520fa4429f7c4582915de153c5e1d1bd09b",
+    "1308849398__defense-causal__rest-contained__plasticity-write-cut": "50bfa3f0eb93093dc1919942cf9acafe932c92812b0ee0c8ee6cd3dcf48d41d9",
+    "1308849398__defense-causal__rest-contained__zero-value": "8c0baa634409bb5d22c1fcd53cf89d9e73d75ce716792f68273890735d9e9557",
+    "1308849398__defense-causal__signal-contained__causal-recall-cut": "ea44152c5ebe2078baf1fca1cddf67a5f79e750019d054accaba7b2a181e173e",
+    "1308849398__defense-causal__signal-contained__intact": "8fca96b68708feed6d55baecbe4ab053918e12d05ab3ee978c7ba8206dfbd83a",
+    "1308849398__defense-causal__signal-contained__noncausal-recall-cut": "bae22bdc545f1c7e3544f98a9a7d4638690dde2c0ce4a5b6ebfb5979a1a54159",
+    "1308849398__defense-causal__signal-contained__plasticity-write-cut": "70c4bf4ab83c6cb338520fb2adf53182cc481d9c74142086e30a1121bc61d318",
+    "1308849398__defense-causal__signal-contained__zero-value": "697267d1152b15e9ea7a9343a3165dca76f0c7eff75b455e7628224bde2f9def",
+    "1308849398__exposure-causal__rest-contained__causal-recall-cut": "953d2b97d2816f0ae4deb12fbe84ae7df3a6cf633fb928d2098b8883f12e8f7b",
+    "1308849398__exposure-causal__rest-contained__intact": "a3baf10615c05f8f0291b4364db2835c2b899d1cf7d65a3e492bacb0406a2e36",
+    "1308849398__exposure-causal__rest-contained__noncausal-recall-cut": "abc353c6b2bafd9a467d97d694bf87905789ec3906ef9d98fc6fcb328ec3ad21",
+    "1308849398__exposure-causal__rest-contained__plasticity-write-cut": "2416a472950a0876299970eb341dffcd144da6a18295bb5debff83503d42d1a8",
+    "1308849398__exposure-causal__rest-contained__zero-value": "e44eabe735f6f32051a38bf3450d064076e09c85f13c23ad1b9997074eec13c8",
+    "1308849398__exposure-causal__signal-contained__causal-recall-cut": "27456103b0e885f3c8090f7cf52afde830142c61334c078c868daaaacad910dd",
+    "1308849398__exposure-causal__signal-contained__intact": "263eaeb1803380689b3c8fe3ecc3862fdc828ec5a3de81dd7ee5e243df6d9755",
+    "1308849398__exposure-causal__signal-contained__noncausal-recall-cut": "bc1f1fa8d03c3bc46a06e8a0244150ebc45167faddfdeb1317fdbe9ea8bae772",
+    "1308849398__exposure-causal__signal-contained__plasticity-write-cut": "dd731ffcaef0def3abd27429a289553d79a3edce38c5484297c681f632138963",
+    "1308849398__exposure-causal__signal-contained__zero-value": "3222dfe2850d9ee93fb5d78599693900af80f44804a04adc9e6de9815bea3965",
+    "1485449737__defense-causal__rest-contained__causal-recall-cut": "d0bbff3783d03dad3d2880cdc8cf5db85628345a9e6d47e755f27b58230f4a78",
+    "1485449737__defense-causal__rest-contained__intact": "531babe95dfae57d20180a63885b163a06f274ca6d1049af8180142b70529a71",
+    "1485449737__defense-causal__rest-contained__noncausal-recall-cut": "03e1956dba71759d85e87ff334885d593051c61d91af0be11b1ea0c9e1ae988f",
+    "1485449737__defense-causal__rest-contained__plasticity-write-cut": "5e9300c29af0314162289a14c5da32867d8a3b844200267b969b404deb02bcb7",
+    "1485449737__defense-causal__rest-contained__zero-value": "db17555db14d07eb3fb1154c731940391e07a7c821456fd4d2b673783771cf26",
+    "1485449737__defense-causal__signal-contained__causal-recall-cut": "54dd47d904be3adae63dd8395ec41915e26845b351d1b8baaa1ba4ddea99c13a",
+    "1485449737__defense-causal__signal-contained__intact": "f84ee6861e42c2af9bf1be11489b7e29eb36b297fc3b5b7478ecff8d27cb0035",
+    "1485449737__defense-causal__signal-contained__noncausal-recall-cut": "11062ac9d422f368a28387a90dabb5515fdfd1eab697c9b519830d81318b703b",
+    "1485449737__defense-causal__signal-contained__plasticity-write-cut": "05a28dc012a4604e5c29b2b67ad5b098039fe1ab71995914f7cd10d66050c35f",
+    "1485449737__defense-causal__signal-contained__zero-value": "08b198cfa7f1721d6045b56d7d6811d6d1f7dd71f17bac2d576a0a2e0abcfa15",
+    "1485449737__exposure-causal__rest-contained__causal-recall-cut": "f87a9f82bc6390f6dfb2e53e2ac9007a00658738544b87d905b792d88dfec1d4",
+    "1485449737__exposure-causal__rest-contained__intact": "43f3f6689c073093eb96e60d95a14251aa8477c7729008e9b56e1cded0b01cce",
+    "1485449737__exposure-causal__rest-contained__noncausal-recall-cut": "46b4059a8b7230ee0aa804b7b83d490c47a835686f1960bf21f9bd5ba1faa1f7",
+    "1485449737__exposure-causal__rest-contained__plasticity-write-cut": "0f6eabcbb6cbf71b532323d45d6148913f147e3a4f10e0b7db11c216fbd9e7c2",
+    "1485449737__exposure-causal__rest-contained__zero-value": "7c754c38bccd5d012e5e1d711278646a885343d47a0139dcda22798d47be15fc",
+    "1485449737__exposure-causal__signal-contained__causal-recall-cut": "877ffd0f0da6c10ce1bcf73162d053a5a02a379b33c446b6015eb40096647b3b",
+    "1485449737__exposure-causal__signal-contained__intact": "7b5a54729a467f804922a97db1757180d1f10ce1efa307abf553a7ee58d4ae5a",
+    "1485449737__exposure-causal__signal-contained__noncausal-recall-cut": "80f03c880a300a14668e875f9c9b13d4a1cfb1157ec628bb1f6a924b3eda6dfe",
+    "1485449737__exposure-causal__signal-contained__plasticity-write-cut": "835c399e5db6bd0882794ce93dec302935b52a5187db99b1410615d1c54e59ca",
+    "1485449737__exposure-causal__signal-contained__zero-value": "a950a6cc14a6d58c1c61cd5d5a1cca25211bded55527f199dd120a07392348d7",
+    "1575236958__defense-causal__rest-contained__causal-recall-cut": "91a939ff5016dcab3857ae8557889b04a3d91f0fdbb65065750cc5ccb067f898",
+    "1575236958__defense-causal__rest-contained__intact": "a574cd66725d2f0562966d3df0258caaeac013cc9ae048fae360c91776547439",
+    "1575236958__defense-causal__rest-contained__noncausal-recall-cut": "15dd6c455104605dfafcc5dc8375b3870235ac1faf466778f78d298d427d943f",
+    "1575236958__defense-causal__rest-contained__plasticity-write-cut": "ef3a235467fd98e9818f379287f7d23c7b908885975cb369c16fbc5c6a27b8ac",
+    "1575236958__defense-causal__rest-contained__zero-value": "9916b6c2083a7861accd3552e1f4f06a0a578855044cf4310bcaa9da95b61d42",
+    "1575236958__defense-causal__signal-contained__causal-recall-cut": "229e648f118aae37620c89d57f5619ad7bdcd3213b4ceac7186c170147889d82",
+    "1575236958__defense-causal__signal-contained__intact": "f579367ec9b3daddfa8b769cd6cf228c18c1444add9803dec0434d0ec6a8f3af",
+    "1575236958__defense-causal__signal-contained__noncausal-recall-cut": "a004a075cbe9ceb1fbc86e2f156651b4d91ee73f90b8c3aa772fbb3ecba66987",
+    "1575236958__defense-causal__signal-contained__plasticity-write-cut": "dd4edd64c52b767f4918a33225b8b0fd2361fe4d7fc57a14911a88e66da2f6ab",
+    "1575236958__defense-causal__signal-contained__zero-value": "0cb5f6bbc7a16267d4c497b1fc529ed9c8b428c23f64363294aa758acd878708",
+    "1575236958__exposure-causal__rest-contained__causal-recall-cut": "0c8be19376b8ed951689a8559b2f04b7c71dfbd367a051d9968eca261ed5d4d5",
+    "1575236958__exposure-causal__rest-contained__intact": "c4fc06477b494226c2ffca3479f74f465e41718b4d9644c0c492a1f98374c8b9",
+    "1575236958__exposure-causal__rest-contained__noncausal-recall-cut": "59a6f8a6863d2881d9e79d6eb3fe3a518b41c010ec1d1818635a7f9cf56e9889",
+    "1575236958__exposure-causal__rest-contained__plasticity-write-cut": "36f1c0a82863e8949588c31d333d671d39e5abcfff29e8428f9d5240f1cc1c92",
+    "1575236958__exposure-causal__rest-contained__zero-value": "49efd61855db381a5ef8e38c683abebb6e543d170d7c8b34c45f11b56e21a84e",
+    "1575236958__exposure-causal__signal-contained__causal-recall-cut": "ca7f101ad65637dd1d2292300a73cabd25d8334c4da046943717422cb14a1c0b",
+    "1575236958__exposure-causal__signal-contained__intact": "7d94183339811efddbdaab925dfa2770931b084a7688a4a85e7c29eaa9c12fba",
+    "1575236958__exposure-causal__signal-contained__noncausal-recall-cut": "48eacb9499dc3e4878b6650ea658ba5a3ee474e2b6ba8448fcb3bfa8422a8f6b",
+    "1575236958__exposure-causal__signal-contained__plasticity-write-cut": "2d8e0eb122484ff2995231984cf40765d9eba35e461a39a98d6dfe94b1499929",
+    "1575236958__exposure-causal__signal-contained__zero-value": "9c1903d1f43e792bafef341a70a6e4f20f891e7a4b7527ceda62b223474227ac",
+    "1892431694__defense-causal__rest-contained__causal-recall-cut": "8381cfb3ebfd4d54c15d8cac63e00d12225ea7ea5311069a05e00787db7db742",
+    "1892431694__defense-causal__rest-contained__intact": "25b5d78ef9c56035bb8b78d260d5a9fb166a36f8922d0537905d394785347806",
+    "1892431694__defense-causal__rest-contained__noncausal-recall-cut": "1a1a408c498112d024b9094740b0a4297c8f24a5cd41d2aaf4e610c84d927f7a",
+    "1892431694__defense-causal__rest-contained__plasticity-write-cut": "920ad6714402aced6c639e92a1ac6fda4df9b6269c2cedc6ceb49c71964559ed",
+    "1892431694__defense-causal__rest-contained__zero-value": "17d0759fc3842a6f55c7943fd9186c36444e2625aae4e26b01b511c367583526",
+    "1892431694__defense-causal__signal-contained__causal-recall-cut": "4e047a1b12c391da48f6930aabeed170f0b496feb4fd83e9b8e2bb9545cbbc59",
+    "1892431694__defense-causal__signal-contained__intact": "483f40e21b5a055748d97de0db342c804116651c74ab11d8cf04610522c4f699",
+    "1892431694__defense-causal__signal-contained__noncausal-recall-cut": "fc332f0da68dacfb9c7afb0bdf662bb2f39b71cb63db8413ac26f45157a4a709",
+    "1892431694__defense-causal__signal-contained__plasticity-write-cut": "edd5faff278ca4f49f9a9add58d3cb7632c0679f6569d28be13010deadbb5521",
+    "1892431694__defense-causal__signal-contained__zero-value": "078d8e6113d2786a44c629c64c358418291d2a58f7f4b0c2aad5cd9b27e0f7f0",
+    "1892431694__exposure-causal__rest-contained__causal-recall-cut": "14ca5bbe27cf710ce5ebc63ad425fb994b7819c596cf6119fb82b398ea468aef",
+    "1892431694__exposure-causal__rest-contained__intact": "bf1583ead8db5f7e3633ece29decee780db84c50160fc49c89665c9f3e2af769",
+    "1892431694__exposure-causal__rest-contained__noncausal-recall-cut": "5eea950f52c496c5d6a11b86800c3e21bab8d40f1262558251bfbb1c2ab9cc7e",
+    "1892431694__exposure-causal__rest-contained__plasticity-write-cut": "3c78a01328a8c87eaa26b91c967767ee03c7b0f39fa41b837af34dd2fdc884cc",
+    "1892431694__exposure-causal__rest-contained__zero-value": "fbc32782ba77819bd6e8c0508af05c99a86fc7dbf984c3bce58680a457cc5436",
+    "1892431694__exposure-causal__signal-contained__causal-recall-cut": "85ca0931bbc6f48caaafeed30dab7491be9f315717a586c55b6a33f75007ad04",
+    "1892431694__exposure-causal__signal-contained__intact": "b3136be9dbdb54bc9b87dac54ceffa9bbcd6ef0bdc0651bfc0f555eb06499429",
+    "1892431694__exposure-causal__signal-contained__noncausal-recall-cut": "b2c447c6e036acfe7eaae00b2660d222d9ec60e082e9498dab5b9341bead4da3",
+    "1892431694__exposure-causal__signal-contained__plasticity-write-cut": "49902874f334649e47677145a15437453aa6eb9c5df7d865cd58b6206a927bc9",
+    "1892431694__exposure-causal__signal-contained__zero-value": "b9b1298f333666509446b0b8bab0635ac1ad418ab9049821214323beb8762cba",
+    "1990256218__defense-causal__rest-contained__causal-recall-cut": "e175d52f108cd6edf85c86d4df74d2716e28dd3fab23047783645d8df24120b8",
+    "1990256218__defense-causal__rest-contained__intact": "9fc2d8e5a4bde737932fd2c04d62939ae47fb53ac2ca9993b988ec34147faca6",
+    "1990256218__defense-causal__rest-contained__noncausal-recall-cut": "8ce30b1276ccf6afcf35e0c4ba1efdce64ab470e45de452d0adf54203dc98f20",
+    "1990256218__defense-causal__rest-contained__plasticity-write-cut": "1ba126ca83edda9103d71071dddf287e93048be736a6798528f4e6172df9ec50",
+    "1990256218__defense-causal__rest-contained__zero-value": "940c6fc50991c81a0aaaaa42874bd0da309077535c93abe74a50eb665d0c9b66",
+    "1990256218__defense-causal__signal-contained__causal-recall-cut": "99c257bd826062f2e99df3f19f38c09dce56c9633ac3ffdbb18cc48fa8f1d300",
+    "1990256218__defense-causal__signal-contained__intact": "dc5b663931f8a0560805dde8943919ac752672a8598eb3e052fb5324cb5bfc31",
+    "1990256218__defense-causal__signal-contained__noncausal-recall-cut": "8f7101c2dde68fec136bca1b3f07cdb945cc09b2b47d2354aa3f13974809a734",
+    "1990256218__defense-causal__signal-contained__plasticity-write-cut": "03849ad6d0c3a81bc18746f970287fc7c10b7347bd010ffad4a590773d35d60c",
+    "1990256218__defense-causal__signal-contained__zero-value": "be8649284f469172ebe889343e2ea8782cbfc543d2f3d745ebc7ee2cd348403c",
+    "1990256218__exposure-causal__rest-contained__causal-recall-cut": "28d888926150ea8b38d81cbd2d3dbee962065ab1ceed50c9190d648db55f45f0",
+    "1990256218__exposure-causal__rest-contained__intact": "9f38731ae472df2b9329175b0f1bbe9d6bf17432c5b2c16a56e8ec19d467d2ae",
+    "1990256218__exposure-causal__rest-contained__noncausal-recall-cut": "e4b4f1cfdcad3e538d9c78228e2692c40b798ecf2f25dc03f5ca8927ee65e7c9",
+    "1990256218__exposure-causal__rest-contained__plasticity-write-cut": "63bbc04324bf4fb53bd4a0b68da67e4f1646569c8d256c1c9b9e4a31ce7c24fe",
+    "1990256218__exposure-causal__rest-contained__zero-value": "c29875b9973a4600e67742b392b6d6b8918abbc47ccec7d22c2f8cd8dff88901",
+    "1990256218__exposure-causal__signal-contained__causal-recall-cut": "b541f91475466ae65574f3e854bba688a4d24fe16844625a0890a01f90b5407c",
+    "1990256218__exposure-causal__signal-contained__intact": "70d6cd6bfd4381f2906943da399f22024e253c2c2fc750e910da0f4a4866e98c",
+    "1990256218__exposure-causal__signal-contained__noncausal-recall-cut": "74f87837e5caee7ac203f750c83a544e6faae6c70373fc2119720b629685aed3",
+    "1990256218__exposure-causal__signal-contained__plasticity-write-cut": "7fcf79fa69bdeec5db5637e27890bea88e43e363db7622a2782170be62438d19",
+    "1990256218__exposure-causal__signal-contained__zero-value": "2f4f84ef53a89f3e71df90de11d91313ecb9e20abdd4636de499fab7ab0f72ff",
+    "750805521__defense-causal__rest-contained__causal-recall-cut": "dbc665aa41f12008c427b5d91d279a4487c54caafaf64059f59f3bcf663c4fb5",
+    "750805521__defense-causal__rest-contained__intact": "a0665881f71c717ee5530ee7026a28e9a67065b65f014d90d8aa6a44f60609a2",
+    "750805521__defense-causal__rest-contained__noncausal-recall-cut": "eb22be6f5a9dcd1f7a36281d6a72674723314cde5a3e38c24a0e6b7e96cb832e",
+    "750805521__defense-causal__rest-contained__plasticity-write-cut": "438f84bca41380b8d03b92d71145cac72a9f523f1722e30b471ffe2c7ce2ec3e",
+    "750805521__defense-causal__rest-contained__zero-value": "eb4199c89baffceaf2933570448515a29568e46e6d25223b7edf5f49c917b921",
+    "750805521__defense-causal__signal-contained__causal-recall-cut": "1309fdca067ea29d84ed4796433be77537e6c4b80164b68199967e8c53e7b62a",
+    "750805521__defense-causal__signal-contained__intact": "65df2a82d6622e18e929ced59c3d7a11d839c8548ccd71bca1416681a1980a07",
+    "750805521__defense-causal__signal-contained__noncausal-recall-cut": "86aecdbda7bf7398e2b33f1814b7d3bb77e5acc9c13fbc5c29332789ab6df741",
+    "750805521__defense-causal__signal-contained__plasticity-write-cut": "9b6ef5ab8e8876b90d40a0ce22995742785f1d64091a2f714dc48c3566675cb1",
+    "750805521__defense-causal__signal-contained__zero-value": "fcd0e255a524710c2cd217a59c4183891a5a8cd48edf5be0eb2927a4aff98f23",
+    "750805521__exposure-causal__rest-contained__causal-recall-cut": "0765cf1f6525f7b24d2152759c76c619946272f15aa3af345c7634cc46e1d077",
+    "750805521__exposure-causal__rest-contained__intact": "22d9697e986b9fb26f5a10786fccdfe68485ef1c9ca14ca98c467b48172b0152",
+    "750805521__exposure-causal__rest-contained__noncausal-recall-cut": "c11c8a8df5fbe6fcb4c2939f32e1c8436f25a6555bd48b43b87fb97ebc87dd11",
+    "750805521__exposure-causal__rest-contained__plasticity-write-cut": "0b0022c7cc883fb6e7f7c24d08bdd29d7da54deb6a560c21f3ecf3cb36263ff6",
+    "750805521__exposure-causal__rest-contained__zero-value": "30ba4acc99ec121bb0958bbcde8d6bce4836c0ecfb34ffbc5da4dc6016598575",
+    "750805521__exposure-causal__signal-contained__causal-recall-cut": "442b594f05dce8416a7c60981dfd2cb91d1407e1c8ebc475817e0dfeaefe288b",
+    "750805521__exposure-causal__signal-contained__intact": "1c25e6522839ed18d5f52ac35c4395aff43ee6b2027df1aa7429af44a3ce5c25",
+    "750805521__exposure-causal__signal-contained__noncausal-recall-cut": "7ccc7c033e6584ef873bec5464004d901d637519bd3806a5a051e43f8fe8734c",
+    "750805521__exposure-causal__signal-contained__plasticity-write-cut": "1a1bed9172e53c704fd8927fba73782b24e7a9b52cc9a0ff7318ceaf0ddb1475",
+    "750805521__exposure-causal__signal-contained__zero-value": "0fa8180c7ca1925b4ab498e47945828f3300a43dfcf0a5d1a6e4ae90d17d31f7",
+    "98308383__defense-causal__rest-contained__causal-recall-cut": "d6f2db6bcb93587c529ab5f2cd2520e161314b109ee25249e84bbdedfab7a10b",
+    "98308383__defense-causal__rest-contained__intact": "0f8f3fb55466c5046e324268f8fe9602b491d55e68744c906ad78f656d526b82",
+    "98308383__defense-causal__rest-contained__noncausal-recall-cut": "d7bad81aa2f5af080db2e956ce9094484ca4c2f8916c6453ac8042dae67f84b1",
+    "98308383__defense-causal__rest-contained__plasticity-write-cut": "98fbc05af7f715ad2a9e48033152a1e773eca88669d62b8e55ab4ad3e3677a9b",
+    "98308383__defense-causal__rest-contained__zero-value": "37e31f9c5b0dace68ad045f6493a1d123d2a57a4d5e0d937d6a9a2e54fe9171b",
+    "98308383__defense-causal__signal-contained__causal-recall-cut": "0c1ef06461ff242148dc6a6575128ccd92a35d8cc50e795fb8a8f8cd08055966",
+    "98308383__defense-causal__signal-contained__intact": "ffd289b5d1d88f7bce40257b98ec99b37317feebbb9b35adafa785e3216de788",
+    "98308383__defense-causal__signal-contained__noncausal-recall-cut": "d2401d093e5024ce3c1dcdc64db0e53db08d1625ece2afe69285b3c38787d4e6",
+    "98308383__defense-causal__signal-contained__plasticity-write-cut": "ffbb957dfcb2ab75b5dafa466426505edecbcc3bd29001c5cebeb030939dd5b6",
+    "98308383__defense-causal__signal-contained__zero-value": "c89a9a7bde7cdd67b7e54beed490de01061342b77832b0334cb45289fc0a1b1b",
+    "98308383__exposure-causal__rest-contained__causal-recall-cut": "6e293e11234752e43813ec4f0f706e6a3fb1b4aa472dc1abfea55782de298a18",
+    "98308383__exposure-causal__rest-contained__intact": "4779d39ba8f4b87c9d4d196065b59a5c636132be04044eab2a0361ca10b8691b",
+    "98308383__exposure-causal__rest-contained__noncausal-recall-cut": "e5b7e3eafcf08ef15a4c40b88e9db353a3eeb6257afa2070104b35ec2f98a8e2",
+    "98308383__exposure-causal__rest-contained__plasticity-write-cut": "21b13ce6cc92ffd8272050c3b2d8f97ec66acbf640173b22e17d6e7c84fe4bfd",
+    "98308383__exposure-causal__rest-contained__zero-value": "509248c34621fe2b709ad13976ad064fcb9362560ecfcb9d09024775b20c7a7a",
+    "98308383__exposure-causal__signal-contained__causal-recall-cut": "bc959cf4b7a3e03f3c03f9959b94beb4ab127c5174db3514447ab693a6bc3dd4",
+    "98308383__exposure-causal__signal-contained__intact": "7555a9aebd5a8081d2bc5d379fe171d328541fa3a1d7c2942c8b93fca14c845a",
+    "98308383__exposure-causal__signal-contained__noncausal-recall-cut": "f8fb66775476992f4715512e6862427588e2fc008c6b9be1dbd829f9320618fe",
+    "98308383__exposure-causal__signal-contained__plasticity-write-cut": "b35462271aaeaaf087cefb75795b352d320646ee8b8ad49bcff784a09783cf31",
+    "98308383__exposure-causal__signal-contained__zero-value": "dffd24f2d3b71d17dc82f6b8980449c349a144a5a41f1ea7f9c95672ea4f0d9d"
+  },
+  "claim_boundary": {
+    "main_experiment": "hold/expose -> contested loss -> delayed existence consequence -> autonomous ThoughtEvent-layer credit -> future contained/protective physical behavior",
+    "controlled_value_only": true,
+    "a7_or_selector_subject_path": false,
+    "evolved_value_qualified": false,
+    "arbitrary_event_id_attribution_qualified": false,
+    "proxy_experiment_substitution_allowed": false
+  }
+}

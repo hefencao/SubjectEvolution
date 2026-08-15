@@ -79,3 +79,6 @@ v1 shortcut diagnosis 后，实际 body-state `energy/integrity` 都被发现存
 Formal 不改变 development 物理链。8 个全新 source，每 source必须同时通过 `2 physical causal world × 2 custody recoding`。核心强度直接复用 SG-30 frozen attribution thresholds，而不是按 SG-38 development 数值调门：causal physical gain `>=0.20`、attribution margin `>=0.15`、causal edge alignment `>=0.25`、`|noncausal physical gain|<=0.20`、pair Action fraction `>=0.98`；最终要求 `7/8` source。
 
 SG-38 额外要求：physical conditioning ground truth exact；causal Thought ancestry存在；pre-delayed write exact0；causal-recall-cut gain<=0.15且retained edge exact0；noncausal-recall-cut仍达到 causal gain/edge正式 floor；zero-value gain<=0.15且edge exact0；plasticity-write-cut gain与edge exact0；ordinary custody owner负责行为显化。positive 只资格 controlled-value 下的原始物理 ThoughtEvent 分层归因闭环，不资格 evolved value 或 arbitrary event-id attribution。
+## formal result
+
+160/160 用户本地 records 已由 frozen authority 独立重组并与上传 report/assessment/execution byte-exact。正式状态 `NOT-QUALIFIED-ORIGINAL-PHYSICAL-THOUGHTEVENT-LAYERED-ATTRIBUTION`，0/8 source。失败并非 causal learning 不存在：32/32 intact combination 的 causal physical gain 与 causal edge alignment 都达到正式 floor，全部结构/value/write controls也健康；失败仅为 `noncausal_physical_gain_bounded` 17/32 与 `attribution_margin` 7/32。下一步只允许诊断有限经验偶然相关 vs 结构性 eligibility 串扰，不放宽 formal gate。详见 `docs/results/SG38_ORIGINAL_PHYSICAL_THOUGHT_ATTRIBUTION_FORMAL.md`。

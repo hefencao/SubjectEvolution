@@ -1,0 +1,51 @@
+{
+  "schema": "se-subject-vm-original-thought-attribution-sg38-formal-assessment-v1",
+  "status": "NOT-QUALIFIED-ORIGINAL-PHYSICAL-THOUGHTEVENT-LAYERED-ATTRIBUTION",
+  "qualified": false,
+  "source_count": 8,
+  "qualified_source_count": 0,
+  "required_source_count": 7,
+  "target_sha256": "8e00b0d923da73846488e780918e46c764a6c7ea7e03317cb267c5582bddde42",
+  "claim_boundary": {
+    "main_experiment": "hold/expose -> contested loss -> delayed existence consequence -> autonomous ThoughtEvent-layer credit -> future contained/protective physical behavior",
+    "controlled_value_only": true,
+    "a7_or_selector_subject_path": false,
+    "evolved_value_qualified": false,
+    "arbitrary_event_id_attribution_qualified": false,
+    "proxy_experiment_substitution_allowed": false
+  },
+  "source_qualification": [
+    {
+      "seed": 98308383,
+      "qualified": false
+    },
+    {
+      "seed": 1485449737,
+      "qualified": false
+    },
+    {
+      "seed": 1575236958,
+      "qualified": false
+    },
+    {
+      "seed": 1892431694,
+      "qualified": false
+    },
+    {
+      "seed": 1308849398,
+      "qualified": false
+    },
+    {
+      "seed": 750805521,
+      "qualified": false
+    },
+    {
+      "seed": 1990256218,
+      "qualified": false
+    },
+    {
+      "seed": 1075074664,
+      "qualified": false
+    }
+  ]
+}

@@ -100,3 +100,22 @@ def test_sg38_frozen_formal_target_verifies():
     assert result["passed"] is True
     assert result["formal_seed_count"] == 8
     assert result["record_count"] == 160
+
+
+def test_sg38_frozen_formal_failure_is_only_layer_specificity() -> None:
+    import json
+    report=json.loads(Path("studies/d1z_subject_vm_original_thought_attribution_sg38_v1/formal/formal_report.json").read_text(encoding="utf-8"))
+    assessment=json.loads(Path("studies/d1z_subject_vm_original_thought_attribution_sg38_v1/formal/formal_assessment.json").read_text(encoding="utf-8"))
+    assert report["record_count"] == 160
+    assert assessment["status"] == "NOT-QUALIFIED-ORIGINAL-PHYSICAL-THOUGHTEVENT-LAYERED-ATTRIBUTION"
+    assert assessment["qualified_source_count"] == 0
+    failed={}
+    combos=0
+    for source in report["sources"]:
+        for combo in source["combinations"].values():
+            combos += 1
+            for gate,ok in combo["gates"].items():
+                if not ok: failed[gate]=failed.get(gate,0)+1
+    assert combos == 32
+    assert failed == {"noncausal_physical_gain_bounded":17,"attribution_margin":7}
+    assert all(c["intact"]["causal_physical_gain"] >= 0.20 and c["intact"]["causal_edge_alignment"] >= 0.25 for s in report["sources"] for c in s["combinations"].values())
