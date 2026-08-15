@@ -281,10 +281,39 @@ def _run_arm(*, seed: int, arm: str) -> dict[str,Any]:
 
     snapshots=[]; birth_counts={name:0 for name in PHENOTYPE_NAMES}; value_mutation_births=0
     schedule_exact=True; action_counts={a.name:0 for a in Action}; successful_reproductions=0
+    feedback_events={name:0 for name in PHENOTYPE_NAMES}
+    modulation_events={name:0 for name in PHENOTYPE_NAMES}
+    update_events={name:0 for name in PHENOTYPE_NAMES}
+    applied_l1={name:0.0 for name in PHENOTYPE_NAMES}
+    feedback_entities={name:set() for name in PHENOTYPE_NAMES}
+    update_entities={name:set() for name in PHENOTYPE_NAMES}
+    first_nonneutral_birth_tick=None
+    neutral_parent_child_phenotypes={name:0 for name in PHENOTYPE_NAMES}
+    phenotype_transitions={parent:{child:0 for child in PHENOTYPE_NAMES} for parent in PHENOTYPE_NAMES}
+    nonneutral_parent_births=0; nonneutral_parent_same_phenotype_births=0
     for tick in range(ecology.horizon_ticks):
         sim.tick=int(tick); _,_,ok=_apply_opportunities(sim,ecology,tick); schedule_exact &= bool(ok)
-        before={int(sim.entities.entity_id[row]):_value_signature(storage,int(row)) for row in _alive_rows(sim).tolist()}
+        pre_rows=_alive_rows(sim)
+        before={int(sim.entities.entity_id[row]):_value_signature(storage,int(row)) for row in pre_rows.tolist()}
+        pre_entity_by_row={int(row):int(sim.entities.entity_id[row]) for row in pre_rows.tolist()}
+        pre_phenotype_by_row={int(row):_phenotype_name(_modulation_curve(storage,int(row),ecology)) for row in pre_rows.tolist()}
+        pre_phenotype_by_entity={pre_entity_by_row[int(row)]:pre_phenotype_by_row[int(row)] for row in pre_rows.tolist()}
         sim.step()
+        plasticity_batch=sim.subject_vm.last_feedback_plasticity_batch
+        if plasticity_batch is not None:
+            for batch_index,row in enumerate(np.asarray(plasticity_batch.rows,dtype=np.int32).tolist()):
+                phenotype=pre_phenotype_by_row.get(int(row))
+                entity_id=pre_entity_by_row.get(int(row))
+                if phenotype is None or entity_id is None:
+                    continue
+                if bool(plasticity_batch.feedback_routed[batch_index]):
+                    feedback_events[phenotype]+=1; feedback_entities[phenotype].add(entity_id)
+                if abs(float(plasticity_batch.modulation[batch_index]))>EPS:
+                    modulation_events[phenotype]+=1
+                updated=int(plasticity_batch.updated_nodes[batch_index])+int(plasticity_batch.updated_edges[batch_index])
+                if updated>0 or float(plasticity_batch.applied_l1_delta[batch_index])>EPS:
+                    update_events[phenotype]+=1; update_entities[phenotype].add(entity_id)
+                    applied_l1[phenotype]+=float(plasticity_batch.applied_l1_delta[batch_index])
         intents,resolutions=sim.last_intents,sim.last_resolutions
         if intents is not None:
             for action in np.asarray(intents.action,dtype=np.int16).tolist(): action_counts[Action(int(action)).name]+=1
@@ -297,7 +326,16 @@ def _run_arm(*, seed: int, arm: str) -> dict[str,Any]:
             if row is None or parent_sig is None: continue
             child_sig=_value_signature(storage,int(row))
             if any(abs(a-b)>EPS for a,b in zip(parent_sig,child_sig,strict=True)): value_mutation_births+=1
-            birth_counts[_phenotype_name(_modulation_curve(storage,int(row),ecology))]+=1
+            phenotype=_phenotype_name(_modulation_curve(storage,int(row),ecology)); birth_counts[phenotype]+=1
+            parent_phenotype=pre_phenotype_by_entity.get(int(parent_id))
+            if parent_phenotype is not None:
+                phenotype_transitions[parent_phenotype][phenotype]+=1
+                if parent_phenotype=='neutral': neutral_parent_child_phenotypes[phenotype]+=1
+                else:
+                    nonneutral_parent_births+=1
+                    if phenotype==parent_phenotype: nonneutral_parent_same_phenotype_births+=1
+            if phenotype!='neutral' and first_nonneutral_birth_tick is None:
+                first_nonneutral_birth_tick=int(tick)
         if write_cut:
             alive=_alive_rows(sim)
             storage.node_learned_bias_delta[alive]=np.float32(0.0)
@@ -324,6 +362,12 @@ def _run_arm(*, seed: int, arm: str) -> dict[str,Any]:
         "schedule_exact":bool(schedule_exact),"final_alive":int(alive.size),"total_births":int(sim.total_births),"total_deaths":int(sim.total_deaths),
         "successful_reproductions":int(successful_reproductions),"action_counts":action_counts,
         "founder_phenotypes":founder_counts,"birth_phenotypes":birth_counts,"final_phenotypes":final_counts,"snapshots":snapshots,
+        "first_nonneutral_birth_tick":first_nonneutral_birth_tick,
+        "phenotype_feedback_audit":{name:{"births":int(birth_counts[name]),"feedback_routed_events":int(feedback_events[name]),"nonzero_modulation_events":int(modulation_events[name]),"plasticity_update_events":int(update_events[name]),"applied_l1_delta":float(applied_l1[name]),"unique_feedback_entities":int(len(feedback_entities[name])),"unique_update_entities":int(len(update_entities[name]))} for name in PHENOTYPE_NAMES},
+        "nonneutral_feedback_exposure":{"births":int(sum(birth_counts[name] for name in PHENOTYPE_NAMES if name!='neutral')),"feedback_routed_events":int(sum(feedback_events[name] for name in PHENOTYPE_NAMES if name!='neutral')),"nonzero_modulation_events":int(sum(modulation_events[name] for name in PHENOTYPE_NAMES if name!='neutral')),"plasticity_update_events":int(sum(update_events[name] for name in PHENOTYPE_NAMES if name!='neutral')),"unique_feedback_entities":int(len(set().union(*(feedback_entities[name] for name in PHENOTYPE_NAMES if name!='neutral')))),"unique_update_entities":int(len(set().union(*(update_entities[name] for name in PHENOTYPE_NAMES if name!='neutral'))))},
+        "neutral_parent_child_phenotypes":neutral_parent_child_phenotypes,
+        "phenotype_transitions":phenotype_transitions,
+        "nonneutral_parent_inheritance":{"births":int(nonneutral_parent_births),"same_phenotype_births":int(nonneutral_parent_same_phenotype_births),"same_phenotype_fraction":float(nonneutral_parent_same_phenotype_births/nonneutral_parent_births) if nonneutral_parent_births else 0.0},
         "value_structure_mutation_births":int(value_mutation_births),"topology_accounting":accounting,
         "forbidden_mutation_fields_zero":bool(all(int(accounting[name])==0 for name in forbidden)),
         "final_action_learned_bias_abs_max":max_abs_learned,

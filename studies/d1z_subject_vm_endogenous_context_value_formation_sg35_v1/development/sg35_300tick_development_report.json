@@ -1,0 +1,2730 @@
+{
+  "schema": "se-subject-vm-endogenous-context-value-formation-sg35-development-v1",
+  "formal": false,
+  "parameters": {
+    "seeds": [
+      35011,
+      35012
+    ],
+    "founders": 48,
+    "max_entities": 384,
+    "horizon_ticks": 300,
+    "mutation_probability": 0.75,
+    "field_mutation_probability": 0.65,
+    "gate_mutation_std": 0.25,
+    "gate_min": -1.5,
+    "gate_max": 1.5,
+    "bandwidth_mutation_std": 0.25,
+    "bandwidth_min": 0.25,
+    "bandwidth_max": 2.0,
+    "action_output_gate": 4.0,
+    "context_grid": [
+      0.1,
+      0.3,
+      0.5,
+      0.7,
+      0.9
+    ]
+  },
+  "sources": [
+    {
+      "seed": 35011,
+      "arms": {
+        "mutation-intact": {
+          "schema": "se-subject-vm-endogenous-context-value-formation-sg35-arm-v1",
+          "seed": 35011,
+          "arm": "mutation-intact",
+          "parameters": {
+            "seeds": [
+              35011
+            ],
+            "founders": 48,
+            "max_entities": 384,
+            "horizon_ticks": 300,
+            "mutation_probability": 0.75,
+            "field_mutation_probability": 0.65,
+            "gate_mutation_std": 0.25,
+            "gate_min": -1.5,
+            "gate_max": 1.5,
+            "bandwidth_mutation_std": 0.25,
+            "bandwidth_min": 0.25,
+            "bandwidth_max": 2.0,
+            "action_output_gate": 4.0,
+            "context_grid": [
+              0.1,
+              0.3,
+              0.5,
+              0.7,
+              0.9
+            ]
+          },
+          "mutation_enabled": true,
+          "write_cut": false,
+          "fact_path_cut": false,
+          "founder_value_ownership_zero": true,
+          "correct_sign_used": false,
+          "correct_action_used": false,
+          "observer_output_enters_subject_path": false,
+          "action_substrate_symmetric": true,
+          "only_value_edges_expressed": true,
+          "schedule_exact": true,
+          "final_alive": 48,
+          "total_births": 121,
+          "total_deaths": 121,
+          "successful_reproductions": 121,
+          "action_counts": {
+            "REST": 2586,
+            "MOVE_RESOURCE": 2660,
+            "MOVE_SOCIAL": 2625,
+            "HARVEST": 2639,
+            "SHARE": 2706,
+            "SIGNAL": 2667,
+            "REPRODUCE": 121,
+            "FLEE": 2596
+          },
+          "founder_phenotypes": {
+            "neutral": 48,
+            "static-positive": 0,
+            "static-negative": 0,
+            "crossing-increasing": 0,
+            "crossing-decreasing": 0,
+            "other": 0
+          },
+          "birth_phenotypes": {
+            "neutral": 111,
+            "static-positive": 5,
+            "static-negative": 5,
+            "crossing-increasing": 0,
+            "crossing-decreasing": 0,
+            "other": 0
+          },
+          "final_phenotypes": {
+            "neutral": 43,
+            "static-positive": 3,
+            "static-negative": 2,
+            "crossing-increasing": 0,
+            "crossing-decreasing": 0,
+            "other": 0
+          },
+          "snapshots": [
+            {
+              "tick": 50,
+              "alive": 76,
+              "phenotypes": {
+                "neutral": 74,
+                "static-positive": 1,
+                "static-negative": 1,
+                "crossing-increasing": 0,
+                "crossing-decreasing": 0,
+                "other": 0
+              }
+            },
+            {
+              "tick": 100,
+              "alive": 63,
+              "phenotypes": {
+                "neutral": 61,
+                "static-positive": 1,
+                "static-negative": 1,
+                "crossing-increasing": 0,
+                "crossing-decreasing": 0,
+                "other": 0
+              }
+            },
+            {
+              "tick": 150,
+              "alive": 60,
+              "phenotypes": {
+                "neutral": 56,
+                "static-positive": 1,
+                "static-negative": 3,
+                "crossing-increasing": 0,
+                "crossing-decreasing": 0,
+                "other": 0
+              }
+            },
+            {
+              "tick": 200,
+              "alive": 63,
+              "phenotypes": {
+                "neutral": 59,
+                "static-positive": 2,
+                "static-negative": 2,
+                "crossing-increasing": 0,
+                "crossing-decreasing": 0,
+                "other": 0
+              }
+            },
+            {
+              "tick": 250,
+              "alive": 51,
+              "phenotypes": {
+                "neutral": 49,
+                "static-positive": 1,
+                "static-negative": 1,
+                "crossing-increasing": 0,
+                "crossing-decreasing": 0,
+                "other": 0
+              }
+            },
+            {
+              "tick": 300,
+              "alive": 48,
+              "phenotypes": {
+                "neutral": 43,
+                "static-positive": 3,
+                "static-negative": 2,
+                "crossing-increasing": 0,
+                "crossing-decreasing": 0,
+                "other": 0
+              }
+            }
+          ],
+          "first_nonneutral_birth_tick": 20,
+          "phenotype_feedback_audit": {
+            "neutral": {
+              "births": 111,
+              "feedback_routed_events": 117,
+              "nonzero_modulation_events": 0,
+              "plasticity_update_events": 0,
+              "applied_l1_delta": 0.0,
+              "unique_feedback_entities": 57,
+              "unique_update_entities": 0
+            },
+            "static-positive": {
+              "births": 5,
+              "feedback_routed_events": 3,
+              "nonzero_modulation_events": 3,
+              "plasticity_update_events": 3,
+              "applied_l1_delta": 1.5,
+              "unique_feedback_entities": 1,
+              "unique_update_entities": 1
+            },
+            "static-negative": {
+              "births": 5,
+              "feedback_routed_events": 1,
+              "nonzero_modulation_events": 1,
+              "plasticity_update_events": 1,
+              "applied_l1_delta": 0.5,
+              "unique_feedback_entities": 1,
+              "unique_update_entities": 1
+            },
+            "crossing-increasing": {
+              "births": 0,
+              "feedback_routed_events": 0,
+              "nonzero_modulation_events": 0,
+              "plasticity_update_events": 0,
+              "applied_l1_delta": 0.0,
+              "unique_feedback_entities": 0,
+              "unique_update_entities": 0
+            },
+            "crossing-decreasing": {
+              "births": 0,
+              "feedback_routed_events": 0,
+              "nonzero_modulation_events": 0,
+              "plasticity_update_events": 0,
+              "applied_l1_delta": 0.0,
+              "unique_feedback_entities": 0,
+              "unique_update_entities": 0
+            },
+            "other": {
+              "births": 0,
+              "feedback_routed_events": 0,
+              "nonzero_modulation_events": 0,
+              "plasticity_update_events": 0,
+              "applied_l1_delta": 0.0,
+              "unique_feedback_entities": 0,
+              "unique_update_entities": 0
+            }
+          },
+          "nonneutral_feedback_exposure": {
+            "births": 10,
+            "feedback_routed_events": 4,
+            "nonzero_modulation_events": 4,
+            "plasticity_update_events": 4,
+            "unique_feedback_entities": 2,
+            "unique_update_entities": 2
+          },
+          "neutral_parent_child_phenotypes": {
+            "neutral": 111,
+            "static-positive": 2,
+            "static-negative": 4,
+            "crossing-increasing": 0,
+            "crossing-decreasing": 0,
+            "other": 0
+          },
+          "phenotype_transitions": {
+            "neutral": {
+              "neutral": 111,
+              "static-positive": 2,
+              "static-negative": 4,
+              "crossing-increasing": 0,
+              "crossing-decreasing": 0,
+              "other": 0
+            },
+            "static-positive": {
+              "neutral": 0,
+              "static-positive": 3,
+              "static-negative": 0,
+              "crossing-increasing": 0,
+              "crossing-decreasing": 0,
+              "other": 0
+            },
+            "static-negative": {
+              "neutral": 0,
+              "static-positive": 0,
+              "static-negative": 1,
+              "crossing-increasing": 0,
+              "crossing-decreasing": 0,
+              "other": 0
+            },
+            "crossing-increasing": {
+              "neutral": 0,
+              "static-positive": 0,
+              "static-negative": 0,
+              "crossing-increasing": 0,
+              "crossing-decreasing": 0,
+              "other": 0
+            },
+            "crossing-decreasing": {
+              "neutral": 0,
+              "static-positive": 0,
+              "static-negative": 0,
+              "crossing-increasing": 0,
+              "crossing-decreasing": 0,
+              "other": 0
+            },
+            "other": {
+              "neutral": 0,
+              "static-positive": 0,
+              "static-negative": 0,
+              "crossing-increasing": 0,
+              "crossing-decreasing": 0,
+              "other": 0
+            }
+          },
+          "nonneutral_parent_inheritance": {
+            "births": 4,
+            "same_phenotype_births": 4,
+            "same_phenotype_fraction": 1.0
+          },
+          "value_structure_mutation_births": 61,
+          "topology_accounting": {
+            "inherited_births": 121,
+            "mutated_births": 82,
+            "node_expression_mutations": 0,
+            "node_operator_mutations": 0,
+            "node_phase_mutations": 0,
+            "node_input_mutations": 0,
+            "node_output_mutations": 0,
+            "node_modulation_mutations": 62,
+            "node_retention_mutations": 0,
+            "edge_expression_mutations": 0,
+            "edge_routing_mutations": 0,
+            "edge_parameter_mutations": 55,
+            "neutralized_nodes": 0,
+            "neutralized_edges": 0,
+            "neutralized_excess_nodes": 0,
+            "neutralized_excess_edges": 0,
+            "birth_mutation_cost_units": 0,
+            "maintenance_batches": 300,
+            "maintenance_rows": 18600,
+            "expressed_node_ticks": 204600,
+            "expressed_edge_ticks": 37200,
+            "maintenance_cost_units": 0,
+            "physical_energy": 0.0
+          },
+          "forbidden_mutation_fields_zero": true,
+          "final_action_learned_bias_abs_max": 0.29634276032447815,
+          "final_action_bias_by_phenotype": {
+            "neutral": {
+              "reproduce": 0.0,
+              "harvest": 0.0
+            },
+            "static-positive": {
+              "reproduce": 0.09878092010815938,
+              "harvest": -0.027198274930318195
+            },
+            "static-negative": {
+              "reproduce": 0.0,
+              "harvest": 0.0
+            },
+            "crossing-increasing": {
+              "reproduce": 0.0,
+              "harvest": 0.0
+            },
+            "crossing-decreasing": {
+              "reproduce": 0.0,
+              "harvest": 0.0
+            },
+            "other": {
+              "reproduce": 0.0,
+              "harvest": 0.0
+            }
+          },
+          "write_cut_retained_learning_zero": true,
+          "fact_cut_modulation_curve_zero": true,
+          "shared_runtime_changed": false
+        },
+        "mutation-write-cut": {
+          "schema": "se-subject-vm-endogenous-context-value-formation-sg35-arm-v1",
+          "seed": 35011,
+          "arm": "mutation-write-cut",
+          "parameters": {
+            "seeds": [
+              35011
+            ],
+            "founders": 48,
+            "max_entities": 384,
+            "horizon_ticks": 300,
+            "mutation_probability": 0.75,
+            "field_mutation_probability": 0.65,
+            "gate_mutation_std": 0.25,
+            "gate_min": -1.5,
+            "gate_max": 1.5,
+            "bandwidth_mutation_std": 0.25,
+            "bandwidth_min": 0.25,
+            "bandwidth_max": 2.0,
+            "action_output_gate": 4.0,
+            "context_grid": [
+              0.1,
+              0.3,
+              0.5,
+              0.7,
+              0.9
+            ]
+          },
+          "mutation_enabled": true,
+          "write_cut": true,
+          "fact_path_cut": false,
+          "founder_value_ownership_zero": true,
+          "correct_sign_used": false,
+          "correct_action_used": false,
+          "observer_output_enters_subject_path": false,
+          "action_substrate_symmetric": true,
+          "only_value_edges_expressed": true,
+          "schedule_exact": true,
+          "final_alive": 45,
+          "total_births": 122,
+          "total_deaths": 125,
+          "successful_reproductions": 122,
+          "action_counts": {
+            "REST": 2622,
+            "MOVE_RESOURCE": 2679,
+            "MOVE_SOCIAL": 2734,
+            "HARVEST": 2685,
+            "SHARE": 2696,
+            "SIGNAL": 2751,
+            "REPRODUCE": 122,
+            "FLEE": 2644
+          },
+          "founder_phenotypes": {
+            "neutral": 48,
+            "static-positive": 0,
+            "static-negative": 0,
+            "crossing-increasing": 0,
+            "crossing-decreasing": 0,
+            "other": 0
+          },
+          "birth_phenotypes": {
+            "neutral": 107,
+            "static-positive": 5,
+            "static-negative": 10,
+            "crossing-increasing": 0,
+            "crossing-decreasing": 0,
+            "other": 0
+          },
+          "final_phenotypes": {
+            "neutral": 41,
+            "static-positive": 2,
+            "static-negative": 2,
+            "crossing-increasing": 0,
+            "crossing-decreasing": 0,
+            "other": 0
+          },
+          "snapshots": [
+            {
+              "tick": 50,
+              "alive": 76,
+              "phenotypes": {
+                "neutral": 74,
+                "static-positive": 1,
+                "static-negative": 1,
+                "crossing-increasing": 0,
+                "crossing-decreasing": 0,
+                "other": 0
+              }
+            },
+            {
+              "tick": 100,
+              "alive": 67,
+              "phenotypes": {
+                "neutral": 63,
+                "static-positive": 1,
+                "static-negative": 3,
+                "crossing-increasing": 0,
+                "crossing-decreasing": 0,
+                "other": 0
+              }
+            },
+            {
+              "tick": 150,
+              "alive": 62,
+              "phenotypes": {
+                "neutral": 58,
+                "static-positive": 1,
+                "static-negative": 3,
+                "crossing-increasing": 0,
+                "crossing-decreasing": 0,
+                "other": 0
+              }
+            },
+            {
+              "tick": 200,
+              "alive": 63,
+              "phenotypes": {
+                "neutral": 54,
+                "static-positive": 3,
+                "static-negative": 6,
+                "crossing-increasing": 0,
+                "crossing-decreasing": 0,
+                "other": 0
+              }
+            },
+            {
+              "tick": 250,
+              "alive": 55,
+              "phenotypes": {
+                "neutral": 49,
+                "static-positive": 2,
+                "static-negative": 4,
+                "crossing-increasing": 0,
+                "crossing-decreasing": 0,
+                "other": 0
+              }
+            },
+            {
+              "tick": 300,
+              "alive": 45,
+              "phenotypes": {
+                "neutral": 41,
+                "static-positive": 2,
+                "static-negative": 2,
+                "crossing-increasing": 0,
+                "crossing-decreasing": 0,
+                "other": 0
+              }
+            }
+          ],
+          "first_nonneutral_birth_tick": 20,
+          "phenotype_feedback_audit": {
+            "neutral": {
+              "births": 107,
+              "feedback_routed_events": 113,
+              "nonzero_modulation_events": 0,
+              "plasticity_update_events": 0,
+              "applied_l1_delta": 0.0,
+              "unique_feedback_entities": 56,
+              "unique_update_entities": 0
+            },
+            "static-positive": {
+              "births": 5,
+              "feedback_routed_events": 2,
+              "nonzero_modulation_events": 2,
+              "plasticity_update_events": 2,
+              "applied_l1_delta": 1.0,
+              "unique_feedback_entities": 1,
+              "unique_update_entities": 1
+            },
+            "static-negative": {
+              "births": 10,
+              "feedback_routed_events": 7,
+              "nonzero_modulation_events": 7,
+              "plasticity_update_events": 7,
+              "applied_l1_delta": 3.5,
+              "unique_feedback_entities": 3,
+              "unique_update_entities": 3
+            },
+            "crossing-increasing": {
+              "births": 0,
+              "feedback_routed_events": 0,
+              "nonzero_modulation_events": 0,
+              "plasticity_update_events": 0,
+              "applied_l1_delta": 0.0,
+              "unique_feedback_entities": 0,
+              "unique_update_entities": 0
+            },
+            "crossing-decreasing": {
+              "births": 0,
+              "feedback_routed_events": 0,
+              "nonzero_modulation_events": 0,
+              "plasticity_update_events": 0,
+              "applied_l1_delta": 0.0,
+              "unique_feedback_entities": 0,
+              "unique_update_entities": 0
+            },
+            "other": {
+              "births": 0,
+              "feedback_routed_events": 0,
+              "nonzero_modulation_events": 0,
+              "plasticity_update_events": 0,
+              "applied_l1_delta": 0.0,
+              "unique_feedback_entities": 0,
+              "unique_update_entities": 0
+            }
+          },
+          "nonneutral_feedback_exposure": {
+            "births": 15,
+            "feedback_routed_events": 9,
+            "nonzero_modulation_events": 9,
+            "plasticity_update_events": 9,
+            "unique_feedback_entities": 4,
+            "unique_update_entities": 4
+          },
+          "neutral_parent_child_phenotypes": {
+            "neutral": 107,
+            "static-positive": 3,
+            "static-negative": 3,
+            "crossing-increasing": 0,
+            "crossing-decreasing": 0,
+            "other": 0
+          },
+          "phenotype_transitions": {
+            "neutral": {
+              "neutral": 107,
+              "static-positive": 3,
+              "static-negative": 3,
+              "crossing-increasing": 0,
+              "crossing-decreasing": 0,
+              "other": 0
+            },
+            "static-positive": {
+              "neutral": 0,
+              "static-positive": 2,
+              "static-negative": 0,
+              "crossing-increasing": 0,
+              "crossing-decreasing": 0,
+              "other": 0
+            },
+            "static-negative": {
+              "neutral": 0,
+              "static-positive": 0,
+              "static-negative": 7,
+              "crossing-increasing": 0,
+              "crossing-decreasing": 0,
+              "other": 0
+            },
+            "crossing-increasing": {
+              "neutral": 0,
+              "static-positive": 0,
+              "static-negative": 0,
+              "crossing-increasing": 0,
+              "crossing-decreasing": 0,
+              "other": 0
+            },
+            "crossing-decreasing": {
+              "neutral": 0,
+              "static-positive": 0,
+              "static-negative": 0,
+              "crossing-increasing": 0,
+              "crossing-decreasing": 0,
+              "other": 0
+            },
+            "other": {
+              "neutral": 0,
+              "static-positive": 0,
+              "static-negative": 0,
+              "crossing-increasing": 0,
+              "crossing-decreasing": 0,
+              "other": 0
+            }
+          },
+          "nonneutral_parent_inheritance": {
+            "births": 9,
+            "same_phenotype_births": 9,
+            "same_phenotype_fraction": 1.0
+          },
+          "value_structure_mutation_births": 62,
+          "topology_accounting": {
+            "inherited_births": 122,
+            "mutated_births": 79,
+            "node_expression_mutations": 0,
+            "node_operator_mutations": 0,
+            "node_phase_mutations": 0,
+            "node_input_mutations": 0,
+            "node_output_mutations": 0,
+            "node_modulation_mutations": 56,
+            "node_retention_mutations": 0,
+            "edge_expression_mutations": 0,
+            "edge_routing_mutations": 0,
+            "edge_parameter_mutations": 57,
+            "neutralized_nodes": 0,
+            "neutralized_edges": 0,
+            "neutralized_excess_nodes": 0,
+            "neutralized_excess_edges": 0,
+            "birth_mutation_cost_units": 0,
+            "maintenance_batches": 300,
+            "maintenance_rows": 18933,
+            "expressed_node_ticks": 208263,
+            "expressed_edge_ticks": 37866,
+            "maintenance_cost_units": 0,
+            "physical_energy": 0.0
+          },
+          "forbidden_mutation_fields_zero": true,
+          "final_action_learned_bias_abs_max": 0.0,
+          "final_action_bias_by_phenotype": {
+            "neutral": {
+              "reproduce": 0.0,
+              "harvest": 0.0
+            },
+            "static-positive": {
+              "reproduce": 0.0,
+              "harvest": 0.0
+            },
+            "static-negative": {
+              "reproduce": 0.0,
+              "harvest": 0.0
+            },
+            "crossing-increasing": {
+              "reproduce": 0.0,
+              "harvest": 0.0
+            },
+            "crossing-decreasing": {
+              "reproduce": 0.0,
+              "harvest": 0.0
+            },
+            "other": {
+              "reproduce": 0.0,
+              "harvest": 0.0
+            }
+          },
+          "write_cut_retained_learning_zero": true,
+          "fact_cut_modulation_curve_zero": true,
+          "shared_runtime_changed": false
+        },
+        "mutation-fact-cut": {
+          "schema": "se-subject-vm-endogenous-context-value-formation-sg35-arm-v1",
+          "seed": 35011,
+          "arm": "mutation-fact-cut",
+          "parameters": {
+            "seeds": [
+              35011
+            ],
+            "founders": 48,
+            "max_entities": 384,
+            "horizon_ticks": 300,
+            "mutation_probability": 0.75,
+            "field_mutation_probability": 0.65,
+            "gate_mutation_std": 0.25,
+            "gate_min": -1.5,
+            "gate_max": 1.5,
+            "bandwidth_mutation_std": 0.25,
+            "bandwidth_min": 0.25,
+            "bandwidth_max": 2.0,
+            "action_output_gate": 4.0,
+            "context_grid": [
+              0.1,
+              0.3,
+              0.5,
+              0.7,
+              0.9
+            ]
+          },
+          "mutation_enabled": true,
+          "write_cut": false,
+          "fact_path_cut": true,
+          "founder_value_ownership_zero": true,
+          "correct_sign_used": false,
+          "correct_action_used": false,
+          "observer_output_enters_subject_path": false,
+          "action_substrate_symmetric": true,
+          "only_value_edges_expressed": true,
+          "schedule_exact": true,
+          "final_alive": 45,
+          "total_births": 122,
+          "total_deaths": 125,
+          "successful_reproductions": 122,
+          "action_counts": {
+            "REST": 2622,
+            "MOVE_RESOURCE": 2679,
+            "MOVE_SOCIAL": 2734,
+            "HARVEST": 2685,
+            "SHARE": 2696,
+            "SIGNAL": 2751,
+            "REPRODUCE": 122,
+            "FLEE": 2644
+          },
+          "founder_phenotypes": {
+            "neutral": 48,
+            "static-positive": 0,
+            "static-negative": 0,
+            "crossing-increasing": 0,
+            "crossing-decreasing": 0,
+            "other": 0
+          },
+          "birth_phenotypes": {
+            "neutral": 107,
+            "static-positive": 5,
+            "static-negative": 10,
+            "crossing-increasing": 0,
+            "crossing-decreasing": 0,
+            "other": 0
+          },
+          "final_phenotypes": {
+            "neutral": 41,
+            "static-positive": 2,
+            "static-negative": 2,
+            "crossing-increasing": 0,
+            "crossing-decreasing": 0,
+            "other": 0
+          },
+          "snapshots": [
+            {
+              "tick": 50,
+              "alive": 76,
+              "phenotypes": {
+                "neutral": 74,
+                "static-positive": 1,
+                "static-negative": 1,
+                "crossing-increasing": 0,
+                "crossing-decreasing": 0,
+                "other": 0
+              }
+            },
+            {
+              "tick": 100,
+              "alive": 67,
+              "phenotypes": {
+                "neutral": 63,
+                "static-positive": 1,
+                "static-negative": 3,
+                "crossing-increasing": 0,
+                "crossing-decreasing": 0,
+                "other": 0
+              }
+            },
+            {
+              "tick": 150,
+              "alive": 62,
+              "phenotypes": {
+                "neutral": 58,
+                "static-positive": 1,
+                "static-negative": 3,
+                "crossing-increasing": 0,
+                "crossing-decreasing": 0,
+                "other": 0
+              }
+            },
+            {
+              "tick": 200,
+              "alive": 63,
+              "phenotypes": {
+                "neutral": 54,
+                "static-positive": 3,
+                "static-negative": 6,
+                "crossing-increasing": 0,
+                "crossing-decreasing": 0,
+                "other": 0
+              }
+            },
+            {
+              "tick": 250,
+              "alive": 55,
+              "phenotypes": {
+                "neutral": 49,
+                "static-positive": 2,
+                "static-negative": 4,
+                "crossing-increasing": 0,
+                "crossing-decreasing": 0,
+                "other": 0
+              }
+            },
+            {
+              "tick": 300,
+              "alive": 45,
+              "phenotypes": {
+                "neutral": 41,
+                "static-positive": 2,
+                "static-negative": 2,
+                "crossing-increasing": 0,
+                "crossing-decreasing": 0,
+                "other": 0
+              }
+            }
+          ],
+          "first_nonneutral_birth_tick": 20,
+          "phenotype_feedback_audit": {
+            "neutral": {
+              "births": 107,
+              "feedback_routed_events": 0,
+              "nonzero_modulation_events": 0,
+              "plasticity_update_events": 0,
+              "applied_l1_delta": 0.0,
+              "unique_feedback_entities": 0,
+              "unique_update_entities": 0
+            },
+            "static-positive": {
+              "births": 5,
+              "feedback_routed_events": 0,
+              "nonzero_modulation_events": 0,
+              "plasticity_update_events": 0,
+              "applied_l1_delta": 0.0,
+              "unique_feedback_entities": 0,
+              "unique_update_entities": 0
+            },
+            "static-negative": {
+              "births": 10,
+              "feedback_routed_events": 0,
+              "nonzero_modulation_events": 0,
+              "plasticity_update_events": 0,
+              "applied_l1_delta": 0.0,
+              "unique_feedback_entities": 0,
+              "unique_update_entities": 0
+            },
+            "crossing-increasing": {
+              "births": 0,
+              "feedback_routed_events": 0,
+              "nonzero_modulation_events": 0,
+              "plasticity_update_events": 0,
+              "applied_l1_delta": 0.0,
+              "unique_feedback_entities": 0,
+              "unique_update_entities": 0
+            },
+            "crossing-decreasing": {
+              "births": 0,
+              "feedback_routed_events": 0,
+              "nonzero_modulation_events": 0,
+              "plasticity_update_events": 0,
+              "applied_l1_delta": 0.0,
+              "unique_feedback_entities": 0,
+              "unique_update_entities": 0
+            },
+            "other": {
+              "births": 0,
+              "feedback_routed_events": 0,
+              "nonzero_modulation_events": 0,
+              "plasticity_update_events": 0,
+              "applied_l1_delta": 0.0,
+              "unique_feedback_entities": 0,
+              "unique_update_entities": 0
+            }
+          },
+          "nonneutral_feedback_exposure": {
+            "births": 15,
+            "feedback_routed_events": 0,
+            "nonzero_modulation_events": 0,
+            "plasticity_update_events": 0,
+            "unique_feedback_entities": 0,
+            "unique_update_entities": 0
+          },
+          "neutral_parent_child_phenotypes": {
+            "neutral": 107,
+            "static-positive": 3,
+            "static-negative": 3,
+            "crossing-increasing": 0,
+            "crossing-decreasing": 0,
+            "other": 0
+          },
+          "phenotype_transitions": {
+            "neutral": {
+              "neutral": 107,
+              "static-positive": 3,
+              "static-negative": 3,
+              "crossing-increasing": 0,
+              "crossing-decreasing": 0,
+              "other": 0
+            },
+            "static-positive": {
+              "neutral": 0,
+              "static-positive": 2,
+              "static-negative": 0,
+              "crossing-increasing": 0,
+              "crossing-decreasing": 0,
+              "other": 0
+            },
+            "static-negative": {
+              "neutral": 0,
+              "static-positive": 0,
+              "static-negative": 7,
+              "crossing-increasing": 0,
+              "crossing-decreasing": 0,
+              "other": 0
+            },
+            "crossing-increasing": {
+              "neutral": 0,
+              "static-positive": 0,
+              "static-negative": 0,
+              "crossing-increasing": 0,
+              "crossing-decreasing": 0,
+              "other": 0
+            },
+            "crossing-decreasing": {
+              "neutral": 0,
+              "static-positive": 0,
+              "static-negative": 0,
+              "crossing-increasing": 0,
+              "crossing-decreasing": 0,
+              "other": 0
+            },
+            "other": {
+              "neutral": 0,
+              "static-positive": 0,
+              "static-negative": 0,
+              "crossing-increasing": 0,
+              "crossing-decreasing": 0,
+              "other": 0
+            }
+          },
+          "nonneutral_parent_inheritance": {
+            "births": 9,
+            "same_phenotype_births": 9,
+            "same_phenotype_fraction": 1.0
+          },
+          "value_structure_mutation_births": 62,
+          "topology_accounting": {
+            "inherited_births": 122,
+            "mutated_births": 79,
+            "node_expression_mutations": 0,
+            "node_operator_mutations": 0,
+            "node_phase_mutations": 0,
+            "node_input_mutations": 0,
+            "node_output_mutations": 0,
+            "node_modulation_mutations": 56,
+            "node_retention_mutations": 0,
+            "edge_expression_mutations": 0,
+            "edge_routing_mutations": 0,
+            "edge_parameter_mutations": 57,
+            "neutralized_nodes": 0,
+            "neutralized_edges": 0,
+            "neutralized_excess_nodes": 0,
+            "neutralized_excess_edges": 0,
+            "birth_mutation_cost_units": 0,
+            "maintenance_batches": 300,
+            "maintenance_rows": 18933,
+            "expressed_node_ticks": 208263,
+            "expressed_edge_ticks": 37866,
+            "maintenance_cost_units": 0,
+            "physical_energy": 0.0
+          },
+          "forbidden_mutation_fields_zero": true,
+          "final_action_learned_bias_abs_max": 0.0,
+          "final_action_bias_by_phenotype": {
+            "neutral": {
+              "reproduce": 0.0,
+              "harvest": 0.0
+            },
+            "static-positive": {
+              "reproduce": 0.0,
+              "harvest": 0.0
+            },
+            "static-negative": {
+              "reproduce": 0.0,
+              "harvest": 0.0
+            },
+            "crossing-increasing": {
+              "reproduce": 0.0,
+              "harvest": 0.0
+            },
+            "crossing-decreasing": {
+              "reproduce": 0.0,
+              "harvest": 0.0
+            },
+            "other": {
+              "reproduce": 0.0,
+              "harvest": 0.0
+            }
+          },
+          "write_cut_retained_learning_zero": true,
+          "fact_cut_modulation_curve_zero": true,
+          "shared_runtime_changed": false
+        },
+        "zero-mutation-intact": {
+          "schema": "se-subject-vm-endogenous-context-value-formation-sg35-arm-v1",
+          "seed": 35011,
+          "arm": "zero-mutation-intact",
+          "parameters": {
+            "seeds": [
+              35011
+            ],
+            "founders": 48,
+            "max_entities": 384,
+            "horizon_ticks": 300,
+            "mutation_probability": 0.75,
+            "field_mutation_probability": 0.65,
+            "gate_mutation_std": 0.25,
+            "gate_min": -1.5,
+            "gate_max": 1.5,
+            "bandwidth_mutation_std": 0.25,
+            "bandwidth_min": 0.25,
+            "bandwidth_max": 2.0,
+            "action_output_gate": 4.0,
+            "context_grid": [
+              0.1,
+              0.3,
+              0.5,
+              0.7,
+              0.9
+            ]
+          },
+          "mutation_enabled": false,
+          "write_cut": false,
+          "fact_path_cut": false,
+          "founder_value_ownership_zero": true,
+          "correct_sign_used": false,
+          "correct_action_used": false,
+          "observer_output_enters_subject_path": false,
+          "action_substrate_symmetric": true,
+          "only_value_edges_expressed": true,
+          "schedule_exact": true,
+          "final_alive": 45,
+          "total_births": 122,
+          "total_deaths": 125,
+          "successful_reproductions": 122,
+          "action_counts": {
+            "REST": 2622,
+            "MOVE_RESOURCE": 2679,
+            "MOVE_SOCIAL": 2734,
+            "HARVEST": 2685,
+            "SHARE": 2696,
+            "SIGNAL": 2751,
+            "REPRODUCE": 122,
+            "FLEE": 2644
+          },
+          "founder_phenotypes": {
+            "neutral": 48,
+            "static-positive": 0,
+            "static-negative": 0,
+            "crossing-increasing": 0,
+            "crossing-decreasing": 0,
+            "other": 0
+          },
+          "birth_phenotypes": {
+            "neutral": 122,
+            "static-positive": 0,
+            "static-negative": 0,
+            "crossing-increasing": 0,
+            "crossing-decreasing": 0,
+            "other": 0
+          },
+          "final_phenotypes": {
+            "neutral": 45,
+            "static-positive": 0,
+            "static-negative": 0,
+            "crossing-increasing": 0,
+            "crossing-decreasing": 0,
+            "other": 0
+          },
+          "snapshots": [
+            {
+              "tick": 50,
+              "alive": 76,
+              "phenotypes": {
+                "neutral": 76,
+                "static-positive": 0,
+                "static-negative": 0,
+                "crossing-increasing": 0,
+                "crossing-decreasing": 0,
+                "other": 0
+              }
+            },
+            {
+              "tick": 100,
+              "alive": 67,
+              "phenotypes": {
+                "neutral": 67,
+                "static-positive": 0,
+                "static-negative": 0,
+                "crossing-increasing": 0,
+                "crossing-decreasing": 0,
+                "other": 0
+              }
+            },
+            {
+              "tick": 150,
+              "alive": 62,
+              "phenotypes": {
+                "neutral": 62,
+                "static-positive": 0,
+                "static-negative": 0,
+                "crossing-increasing": 0,
+                "crossing-decreasing": 0,
+                "other": 0
+              }
+            },
+            {
+              "tick": 200,
+              "alive": 63,
+              "phenotypes": {
+                "neutral": 63,
+                "static-positive": 0,
+                "static-negative": 0,
+                "crossing-increasing": 0,
+                "crossing-decreasing": 0,
+                "other": 0
+              }
+            },
+            {
+              "tick": 250,
+              "alive": 55,
+              "phenotypes": {
+                "neutral": 55,
+                "static-positive": 0,
+                "static-negative": 0,
+                "crossing-increasing": 0,
+                "crossing-decreasing": 0,
+                "other": 0
+              }
+            },
+            {
+              "tick": 300,
+              "alive": 45,
+              "phenotypes": {
+                "neutral": 45,
+                "static-positive": 0,
+                "static-negative": 0,
+                "crossing-increasing": 0,
+                "crossing-decreasing": 0,
+                "other": 0
+              }
+            }
+          ],
+          "first_nonneutral_birth_tick": null,
+          "phenotype_feedback_audit": {
+            "neutral": {
+              "births": 122,
+              "feedback_routed_events": 122,
+              "nonzero_modulation_events": 0,
+              "plasticity_update_events": 0,
+              "applied_l1_delta": 0.0,
+              "unique_feedback_entities": 60,
+              "unique_update_entities": 0
+            },
+            "static-positive": {
+              "births": 0,
+              "feedback_routed_events": 0,
+              "nonzero_modulation_events": 0,
+              "plasticity_update_events": 0,
+              "applied_l1_delta": 0.0,
+              "unique_feedback_entities": 0,
+              "unique_update_entities": 0
+            },
+            "static-negative": {
+              "births": 0,
+              "feedback_routed_events": 0,
+              "nonzero_modulation_events": 0,
+              "plasticity_update_events": 0,
+              "applied_l1_delta": 0.0,
+              "unique_feedback_entities": 0,
+              "unique_update_entities": 0
+            },
+            "crossing-increasing": {
+              "births": 0,
+              "feedback_routed_events": 0,
+              "nonzero_modulation_events": 0,
+              "plasticity_update_events": 0,
+              "applied_l1_delta": 0.0,
+              "unique_feedback_entities": 0,
+              "unique_update_entities": 0
+            },
+            "crossing-decreasing": {
+              "births": 0,
+              "feedback_routed_events": 0,
+              "nonzero_modulation_events": 0,
+              "plasticity_update_events": 0,
+              "applied_l1_delta": 0.0,
+              "unique_feedback_entities": 0,
+              "unique_update_entities": 0
+            },
+            "other": {
+              "births": 0,
+              "feedback_routed_events": 0,
+              "nonzero_modulation_events": 0,
+              "plasticity_update_events": 0,
+              "applied_l1_delta": 0.0,
+              "unique_feedback_entities": 0,
+              "unique_update_entities": 0
+            }
+          },
+          "nonneutral_feedback_exposure": {
+            "births": 0,
+            "feedback_routed_events": 0,
+            "nonzero_modulation_events": 0,
+            "plasticity_update_events": 0,
+            "unique_feedback_entities": 0,
+            "unique_update_entities": 0
+          },
+          "neutral_parent_child_phenotypes": {
+            "neutral": 122,
+            "static-positive": 0,
+            "static-negative": 0,
+            "crossing-increasing": 0,
+            "crossing-decreasing": 0,
+            "other": 0
+          },
+          "phenotype_transitions": {
+            "neutral": {
+              "neutral": 122,
+              "static-positive": 0,
+              "static-negative": 0,
+              "crossing-increasing": 0,
+              "crossing-decreasing": 0,
+              "other": 0
+            },
+            "static-positive": {
+              "neutral": 0,
+              "static-positive": 0,
+              "static-negative": 0,
+              "crossing-increasing": 0,
+              "crossing-decreasing": 0,
+              "other": 0
+            },
+            "static-negative": {
+              "neutral": 0,
+              "static-positive": 0,
+              "static-negative": 0,
+              "crossing-increasing": 0,
+              "crossing-decreasing": 0,
+              "other": 0
+            },
+            "crossing-increasing": {
+              "neutral": 0,
+              "static-positive": 0,
+              "static-negative": 0,
+              "crossing-increasing": 0,
+              "crossing-decreasing": 0,
+              "other": 0
+            },
+            "crossing-decreasing": {
+              "neutral": 0,
+              "static-positive": 0,
+              "static-negative": 0,
+              "crossing-increasing": 0,
+              "crossing-decreasing": 0,
+              "other": 0
+            },
+            "other": {
+              "neutral": 0,
+              "static-positive": 0,
+              "static-negative": 0,
+              "crossing-increasing": 0,
+              "crossing-decreasing": 0,
+              "other": 0
+            }
+          },
+          "nonneutral_parent_inheritance": {
+            "births": 0,
+            "same_phenotype_births": 0,
+            "same_phenotype_fraction": 0.0
+          },
+          "value_structure_mutation_births": 0,
+          "topology_accounting": {
+            "inherited_births": 0,
+            "mutated_births": 0,
+            "node_expression_mutations": 0,
+            "node_operator_mutations": 0,
+            "node_phase_mutations": 0,
+            "node_input_mutations": 0,
+            "node_output_mutations": 0,
+            "node_modulation_mutations": 0,
+            "node_retention_mutations": 0,
+            "edge_expression_mutations": 0,
+            "edge_routing_mutations": 0,
+            "edge_parameter_mutations": 0,
+            "neutralized_nodes": 0,
+            "neutralized_edges": 0,
+            "neutralized_excess_nodes": 0,
+            "neutralized_excess_edges": 0,
+            "birth_mutation_cost_units": 0,
+            "maintenance_batches": 0,
+            "maintenance_rows": 0,
+            "expressed_node_ticks": 0,
+            "expressed_edge_ticks": 0,
+            "maintenance_cost_units": 0,
+            "physical_energy": 0.0
+          },
+          "forbidden_mutation_fields_zero": true,
+          "final_action_learned_bias_abs_max": 0.0,
+          "final_action_bias_by_phenotype": {
+            "neutral": {
+              "reproduce": 0.0,
+              "harvest": 0.0
+            },
+            "static-positive": {
+              "reproduce": 0.0,
+              "harvest": 0.0
+            },
+            "static-negative": {
+              "reproduce": 0.0,
+              "harvest": 0.0
+            },
+            "crossing-increasing": {
+              "reproduce": 0.0,
+              "harvest": 0.0
+            },
+            "crossing-decreasing": {
+              "reproduce": 0.0,
+              "harvest": 0.0
+            },
+            "other": {
+              "reproduce": 0.0,
+              "harvest": 0.0
+            }
+          },
+          "write_cut_retained_learning_zero": true,
+          "fact_cut_modulation_curve_zero": true,
+          "shared_runtime_changed": false
+        }
+      }
+    },
+    {
+      "seed": 35012,
+      "arms": {
+        "mutation-intact": {
+          "schema": "se-subject-vm-endogenous-context-value-formation-sg35-arm-v1",
+          "seed": 35012,
+          "arm": "mutation-intact",
+          "parameters": {
+            "seeds": [
+              35012
+            ],
+            "founders": 48,
+            "max_entities": 384,
+            "horizon_ticks": 300,
+            "mutation_probability": 0.75,
+            "field_mutation_probability": 0.65,
+            "gate_mutation_std": 0.25,
+            "gate_min": -1.5,
+            "gate_max": 1.5,
+            "bandwidth_mutation_std": 0.25,
+            "bandwidth_min": 0.25,
+            "bandwidth_max": 2.0,
+            "action_output_gate": 4.0,
+            "context_grid": [
+              0.1,
+              0.3,
+              0.5,
+              0.7,
+              0.9
+            ]
+          },
+          "mutation_enabled": true,
+          "write_cut": false,
+          "fact_path_cut": false,
+          "founder_value_ownership_zero": true,
+          "correct_sign_used": false,
+          "correct_action_used": false,
+          "observer_output_enters_subject_path": false,
+          "action_substrate_symmetric": true,
+          "only_value_edges_expressed": true,
+          "schedule_exact": true,
+          "final_alive": 40,
+          "total_births": 120,
+          "total_deaths": 128,
+          "successful_reproductions": 120,
+          "action_counts": {
+            "REST": 2457,
+            "MOVE_RESOURCE": 2585,
+            "MOVE_SOCIAL": 2541,
+            "HARVEST": 2512,
+            "SHARE": 2550,
+            "SIGNAL": 2564,
+            "REPRODUCE": 120,
+            "FLEE": 2555
+          },
+          "founder_phenotypes": {
+            "neutral": 48,
+            "static-positive": 0,
+            "static-negative": 0,
+            "crossing-increasing": 0,
+            "crossing-decreasing": 0,
+            "other": 0
+          },
+          "birth_phenotypes": {
+            "neutral": 108,
+            "static-positive": 7,
+            "static-negative": 5,
+            "crossing-increasing": 0,
+            "crossing-decreasing": 0,
+            "other": 0
+          },
+          "final_phenotypes": {
+            "neutral": 38,
+            "static-positive": 1,
+            "static-negative": 1,
+            "crossing-increasing": 0,
+            "crossing-decreasing": 0,
+            "other": 0
+          },
+          "snapshots": [
+            {
+              "tick": 50,
+              "alive": 78,
+              "phenotypes": {
+                "neutral": 75,
+                "static-positive": 1,
+                "static-negative": 2,
+                "crossing-increasing": 0,
+                "crossing-decreasing": 0,
+                "other": 0
+              }
+            },
+            {
+              "tick": 100,
+              "alive": 65,
+              "phenotypes": {
+                "neutral": 62,
+                "static-positive": 0,
+                "static-negative": 3,
+                "crossing-increasing": 0,
+                "crossing-decreasing": 0,
+                "other": 0
+              }
+            },
+            {
+              "tick": 150,
+              "alive": 61,
+              "phenotypes": {
+                "neutral": 59,
+                "static-positive": 1,
+                "static-negative": 1,
+                "crossing-increasing": 0,
+                "crossing-decreasing": 0,
+                "other": 0
+              }
+            },
+            {
+              "tick": 200,
+              "alive": 55,
+              "phenotypes": {
+                "neutral": 53,
+                "static-positive": 2,
+                "static-negative": 0,
+                "crossing-increasing": 0,
+                "crossing-decreasing": 0,
+                "other": 0
+              }
+            },
+            {
+              "tick": 250,
+              "alive": 44,
+              "phenotypes": {
+                "neutral": 42,
+                "static-positive": 2,
+                "static-negative": 0,
+                "crossing-increasing": 0,
+                "crossing-decreasing": 0,
+                "other": 0
+              }
+            },
+            {
+              "tick": 300,
+              "alive": 40,
+              "phenotypes": {
+                "neutral": 38,
+                "static-positive": 1,
+                "static-negative": 1,
+                "crossing-increasing": 0,
+                "crossing-decreasing": 0,
+                "other": 0
+              }
+            }
+          ],
+          "first_nonneutral_birth_tick": 8,
+          "phenotype_feedback_audit": {
+            "neutral": {
+              "births": 108,
+              "feedback_routed_events": 119,
+              "nonzero_modulation_events": 0,
+              "plasticity_update_events": 0,
+              "applied_l1_delta": 0.0,
+              "unique_feedback_entities": 66,
+              "unique_update_entities": 0
+            },
+            "static-positive": {
+              "births": 7,
+              "feedback_routed_events": 0,
+              "nonzero_modulation_events": 0,
+              "plasticity_update_events": 0,
+              "applied_l1_delta": 0.0,
+              "unique_feedback_entities": 0,
+              "unique_update_entities": 0
+            },
+            "static-negative": {
+              "births": 5,
+              "feedback_routed_events": 1,
+              "nonzero_modulation_events": 1,
+              "plasticity_update_events": 1,
+              "applied_l1_delta": 0.5,
+              "unique_feedback_entities": 1,
+              "unique_update_entities": 1
+            },
+            "crossing-increasing": {
+              "births": 0,
+              "feedback_routed_events": 0,
+              "nonzero_modulation_events": 0,
+              "plasticity_update_events": 0,
+              "applied_l1_delta": 0.0,
+              "unique_feedback_entities": 0,
+              "unique_update_entities": 0
+            },
+            "crossing-decreasing": {
+              "births": 0,
+              "feedback_routed_events": 0,
+              "nonzero_modulation_events": 0,
+              "plasticity_update_events": 0,
+              "applied_l1_delta": 0.0,
+              "unique_feedback_entities": 0,
+              "unique_update_entities": 0
+            },
+            "other": {
+              "births": 0,
+              "feedback_routed_events": 0,
+              "nonzero_modulation_events": 0,
+              "plasticity_update_events": 0,
+              "applied_l1_delta": 0.0,
+              "unique_feedback_entities": 0,
+              "unique_update_entities": 0
+            }
+          },
+          "nonneutral_feedback_exposure": {
+            "births": 12,
+            "feedback_routed_events": 1,
+            "nonzero_modulation_events": 1,
+            "plasticity_update_events": 1,
+            "unique_feedback_entities": 1,
+            "unique_update_entities": 1
+          },
+          "neutral_parent_child_phenotypes": {
+            "neutral": 108,
+            "static-positive": 7,
+            "static-negative": 4,
+            "crossing-increasing": 0,
+            "crossing-decreasing": 0,
+            "other": 0
+          },
+          "phenotype_transitions": {
+            "neutral": {
+              "neutral": 108,
+              "static-positive": 7,
+              "static-negative": 4,
+              "crossing-increasing": 0,
+              "crossing-decreasing": 0,
+              "other": 0
+            },
+            "static-positive": {
+              "neutral": 0,
+              "static-positive": 0,
+              "static-negative": 0,
+              "crossing-increasing": 0,
+              "crossing-decreasing": 0,
+              "other": 0
+            },
+            "static-negative": {
+              "neutral": 0,
+              "static-positive": 0,
+              "static-negative": 1,
+              "crossing-increasing": 0,
+              "crossing-decreasing": 0,
+              "other": 0
+            },
+            "crossing-increasing": {
+              "neutral": 0,
+              "static-positive": 0,
+              "static-negative": 0,
+              "crossing-increasing": 0,
+              "crossing-decreasing": 0,
+              "other": 0
+            },
+            "crossing-decreasing": {
+              "neutral": 0,
+              "static-positive": 0,
+              "static-negative": 0,
+              "crossing-increasing": 0,
+              "crossing-decreasing": 0,
+              "other": 0
+            },
+            "other": {
+              "neutral": 0,
+              "static-positive": 0,
+              "static-negative": 0,
+              "crossing-increasing": 0,
+              "crossing-decreasing": 0,
+              "other": 0
+            }
+          },
+          "nonneutral_parent_inheritance": {
+            "births": 1,
+            "same_phenotype_births": 1,
+            "same_phenotype_fraction": 1.0
+          },
+          "value_structure_mutation_births": 61,
+          "topology_accounting": {
+            "inherited_births": 120,
+            "mutated_births": 85,
+            "node_expression_mutations": 0,
+            "node_operator_mutations": 0,
+            "node_phase_mutations": 0,
+            "node_input_mutations": 0,
+            "node_output_mutations": 0,
+            "node_modulation_mutations": 71,
+            "node_retention_mutations": 0,
+            "edge_expression_mutations": 0,
+            "edge_routing_mutations": 0,
+            "edge_parameter_mutations": 55,
+            "neutralized_nodes": 0,
+            "neutralized_edges": 0,
+            "neutralized_excess_nodes": 0,
+            "neutralized_excess_edges": 0,
+            "birth_mutation_cost_units": 0,
+            "maintenance_batches": 300,
+            "maintenance_rows": 17884,
+            "expressed_node_ticks": 196724,
+            "expressed_edge_ticks": 35768,
+            "maintenance_cost_units": 0,
+            "physical_energy": 0.0
+          },
+          "forbidden_mutation_fields_zero": true,
+          "final_action_learned_bias_abs_max": 0.0,
+          "final_action_bias_by_phenotype": {
+            "neutral": {
+              "reproduce": 0.0,
+              "harvest": 0.0
+            },
+            "static-positive": {
+              "reproduce": 0.0,
+              "harvest": 0.0
+            },
+            "static-negative": {
+              "reproduce": 0.0,
+              "harvest": 0.0
+            },
+            "crossing-increasing": {
+              "reproduce": 0.0,
+              "harvest": 0.0
+            },
+            "crossing-decreasing": {
+              "reproduce": 0.0,
+              "harvest": 0.0
+            },
+            "other": {
+              "reproduce": 0.0,
+              "harvest": 0.0
+            }
+          },
+          "write_cut_retained_learning_zero": true,
+          "fact_cut_modulation_curve_zero": true,
+          "shared_runtime_changed": false
+        },
+        "mutation-write-cut": {
+          "schema": "se-subject-vm-endogenous-context-value-formation-sg35-arm-v1",
+          "seed": 35012,
+          "arm": "mutation-write-cut",
+          "parameters": {
+            "seeds": [
+              35012
+            ],
+            "founders": 48,
+            "max_entities": 384,
+            "horizon_ticks": 300,
+            "mutation_probability": 0.75,
+            "field_mutation_probability": 0.65,
+            "gate_mutation_std": 0.25,
+            "gate_min": -1.5,
+            "gate_max": 1.5,
+            "bandwidth_mutation_std": 0.25,
+            "bandwidth_min": 0.25,
+            "bandwidth_max": 2.0,
+            "action_output_gate": 4.0,
+            "context_grid": [
+              0.1,
+              0.3,
+              0.5,
+              0.7,
+              0.9
+            ]
+          },
+          "mutation_enabled": true,
+          "write_cut": true,
+          "fact_path_cut": false,
+          "founder_value_ownership_zero": true,
+          "correct_sign_used": false,
+          "correct_action_used": false,
+          "observer_output_enters_subject_path": false,
+          "action_substrate_symmetric": true,
+          "only_value_edges_expressed": true,
+          "schedule_exact": true,
+          "final_alive": 42,
+          "total_births": 120,
+          "total_deaths": 126,
+          "successful_reproductions": 120,
+          "action_counts": {
+            "REST": 2491,
+            "MOVE_RESOURCE": 2657,
+            "MOVE_SOCIAL": 2541,
+            "HARVEST": 2539,
+            "SHARE": 2590,
+            "SIGNAL": 2596,
+            "REPRODUCE": 120,
+            "FLEE": 2601
+          },
+          "founder_phenotypes": {
+            "neutral": 48,
+            "static-positive": 0,
+            "static-negative": 0,
+            "crossing-increasing": 0,
+            "crossing-decreasing": 0,
+            "other": 0
+          },
+          "birth_phenotypes": {
+            "neutral": 107,
+            "static-positive": 6,
+            "static-negative": 7,
+            "crossing-increasing": 0,
+            "crossing-decreasing": 0,
+            "other": 0
+          },
+          "final_phenotypes": {
+            "neutral": 39,
+            "static-positive": 0,
+            "static-negative": 3,
+            "crossing-increasing": 0,
+            "crossing-decreasing": 0,
+            "other": 0
+          },
+          "snapshots": [
+            {
+              "tick": 50,
+              "alive": 78,
+              "phenotypes": {
+                "neutral": 75,
+                "static-positive": 1,
+                "static-negative": 2,
+                "crossing-increasing": 0,
+                "crossing-decreasing": 0,
+                "other": 0
+              }
+            },
+            {
+              "tick": 100,
+              "alive": 65,
+              "phenotypes": {
+                "neutral": 62,
+                "static-positive": 0,
+                "static-negative": 3,
+                "crossing-increasing": 0,
+                "crossing-decreasing": 0,
+                "other": 0
+              }
+            },
+            {
+              "tick": 150,
+              "alive": 64,
+              "phenotypes": {
+                "neutral": 61,
+                "static-positive": 1,
+                "static-negative": 2,
+                "crossing-increasing": 0,
+                "crossing-decreasing": 0,
+                "other": 0
+              }
+            },
+            {
+              "tick": 200,
+              "alive": 56,
+              "phenotypes": {
+                "neutral": 55,
+                "static-positive": 0,
+                "static-negative": 1,
+                "crossing-increasing": 0,
+                "crossing-decreasing": 0,
+                "other": 0
+              }
+            },
+            {
+              "tick": 250,
+              "alive": 44,
+              "phenotypes": {
+                "neutral": 42,
+                "static-positive": 1,
+                "static-negative": 1,
+                "crossing-increasing": 0,
+                "crossing-decreasing": 0,
+                "other": 0
+              }
+            },
+            {
+              "tick": 300,
+              "alive": 42,
+              "phenotypes": {
+                "neutral": 39,
+                "static-positive": 0,
+                "static-negative": 3,
+                "crossing-increasing": 0,
+                "crossing-decreasing": 0,
+                "other": 0
+              }
+            }
+          ],
+          "first_nonneutral_birth_tick": 8,
+          "phenotype_feedback_audit": {
+            "neutral": {
+              "births": 107,
+              "feedback_routed_events": 118,
+              "nonzero_modulation_events": 0,
+              "plasticity_update_events": 0,
+              "applied_l1_delta": 0.0,
+              "unique_feedback_entities": 65,
+              "unique_update_entities": 0
+            },
+            "static-positive": {
+              "births": 6,
+              "feedback_routed_events": 0,
+              "nonzero_modulation_events": 0,
+              "plasticity_update_events": 0,
+              "applied_l1_delta": 0.0,
+              "unique_feedback_entities": 0,
+              "unique_update_entities": 0
+            },
+            "static-negative": {
+              "births": 7,
+              "feedback_routed_events": 2,
+              "nonzero_modulation_events": 2,
+              "plasticity_update_events": 2,
+              "applied_l1_delta": 0.8355446457862854,
+              "unique_feedback_entities": 2,
+              "unique_update_entities": 2
+            },
+            "crossing-increasing": {
+              "births": 0,
+              "feedback_routed_events": 0,
+              "nonzero_modulation_events": 0,
+              "plasticity_update_events": 0,
+              "applied_l1_delta": 0.0,
+              "unique_feedback_entities": 0,
+              "unique_update_entities": 0
+            },
+            "crossing-decreasing": {
+              "births": 0,
+              "feedback_routed_events": 0,
+              "nonzero_modulation_events": 0,
+              "plasticity_update_events": 0,
+              "applied_l1_delta": 0.0,
+              "unique_feedback_entities": 0,
+              "unique_update_entities": 0
+            },
+            "other": {
+              "births": 0,
+              "feedback_routed_events": 0,
+              "nonzero_modulation_events": 0,
+              "plasticity_update_events": 0,
+              "applied_l1_delta": 0.0,
+              "unique_feedback_entities": 0,
+              "unique_update_entities": 0
+            }
+          },
+          "nonneutral_feedback_exposure": {
+            "births": 13,
+            "feedback_routed_events": 2,
+            "nonzero_modulation_events": 2,
+            "plasticity_update_events": 2,
+            "unique_feedback_entities": 2,
+            "unique_update_entities": 2
+          },
+          "neutral_parent_child_phenotypes": {
+            "neutral": 107,
+            "static-positive": 6,
+            "static-negative": 5,
+            "crossing-increasing": 0,
+            "crossing-decreasing": 0,
+            "other": 0
+          },
+          "phenotype_transitions": {
+            "neutral": {
+              "neutral": 107,
+              "static-positive": 6,
+              "static-negative": 5,
+              "crossing-increasing": 0,
+              "crossing-decreasing": 0,
+              "other": 0
+            },
+            "static-positive": {
+              "neutral": 0,
+              "static-positive": 0,
+              "static-negative": 0,
+              "crossing-increasing": 0,
+              "crossing-decreasing": 0,
+              "other": 0
+            },
+            "static-negative": {
+              "neutral": 0,
+              "static-positive": 0,
+              "static-negative": 2,
+              "crossing-increasing": 0,
+              "crossing-decreasing": 0,
+              "other": 0
+            },
+            "crossing-increasing": {
+              "neutral": 0,
+              "static-positive": 0,
+              "static-negative": 0,
+              "crossing-increasing": 0,
+              "crossing-decreasing": 0,
+              "other": 0
+            },
+            "crossing-decreasing": {
+              "neutral": 0,
+              "static-positive": 0,
+              "static-negative": 0,
+              "crossing-increasing": 0,
+              "crossing-decreasing": 0,
+              "other": 0
+            },
+            "other": {
+              "neutral": 0,
+              "static-positive": 0,
+              "static-negative": 0,
+              "crossing-increasing": 0,
+              "crossing-decreasing": 0,
+              "other": 0
+            }
+          },
+          "nonneutral_parent_inheritance": {
+            "births": 2,
+            "same_phenotype_births": 2,
+            "same_phenotype_fraction": 1.0
+          },
+          "value_structure_mutation_births": 66,
+          "topology_accounting": {
+            "inherited_births": 120,
+            "mutated_births": 83,
+            "node_expression_mutations": 0,
+            "node_operator_mutations": 0,
+            "node_phase_mutations": 0,
+            "node_input_mutations": 0,
+            "node_output_mutations": 0,
+            "node_modulation_mutations": 67,
+            "node_retention_mutations": 0,
+            "edge_expression_mutations": 0,
+            "edge_routing_mutations": 0,
+            "edge_parameter_mutations": 61,
+            "neutralized_nodes": 0,
+            "neutralized_edges": 0,
+            "neutralized_excess_nodes": 0,
+            "neutralized_excess_edges": 0,
+            "birth_mutation_cost_units": 0,
+            "maintenance_batches": 300,
+            "maintenance_rows": 18135,
+            "expressed_node_ticks": 199485,
+            "expressed_edge_ticks": 36270,
+            "maintenance_cost_units": 0,
+            "physical_energy": 0.0
+          },
+          "forbidden_mutation_fields_zero": true,
+          "final_action_learned_bias_abs_max": 0.0,
+          "final_action_bias_by_phenotype": {
+            "neutral": {
+              "reproduce": 0.0,
+              "harvest": 0.0
+            },
+            "static-positive": {
+              "reproduce": 0.0,
+              "harvest": 0.0
+            },
+            "static-negative": {
+              "reproduce": 0.0,
+              "harvest": 0.0
+            },
+            "crossing-increasing": {
+              "reproduce": 0.0,
+              "harvest": 0.0
+            },
+            "crossing-decreasing": {
+              "reproduce": 0.0,
+              "harvest": 0.0
+            },
+            "other": {
+              "reproduce": 0.0,
+              "harvest": 0.0
+            }
+          },
+          "write_cut_retained_learning_zero": true,
+          "fact_cut_modulation_curve_zero": true,
+          "shared_runtime_changed": false
+        },
+        "mutation-fact-cut": {
+          "schema": "se-subject-vm-endogenous-context-value-formation-sg35-arm-v1",
+          "seed": 35012,
+          "arm": "mutation-fact-cut",
+          "parameters": {
+            "seeds": [
+              35012
+            ],
+            "founders": 48,
+            "max_entities": 384,
+            "horizon_ticks": 300,
+            "mutation_probability": 0.75,
+            "field_mutation_probability": 0.65,
+            "gate_mutation_std": 0.25,
+            "gate_min": -1.5,
+            "gate_max": 1.5,
+            "bandwidth_mutation_std": 0.25,
+            "bandwidth_min": 0.25,
+            "bandwidth_max": 2.0,
+            "action_output_gate": 4.0,
+            "context_grid": [
+              0.1,
+              0.3,
+              0.5,
+              0.7,
+              0.9
+            ]
+          },
+          "mutation_enabled": true,
+          "write_cut": false,
+          "fact_path_cut": true,
+          "founder_value_ownership_zero": true,
+          "correct_sign_used": false,
+          "correct_action_used": false,
+          "observer_output_enters_subject_path": false,
+          "action_substrate_symmetric": true,
+          "only_value_edges_expressed": true,
+          "schedule_exact": true,
+          "final_alive": 42,
+          "total_births": 120,
+          "total_deaths": 126,
+          "successful_reproductions": 120,
+          "action_counts": {
+            "REST": 2491,
+            "MOVE_RESOURCE": 2657,
+            "MOVE_SOCIAL": 2541,
+            "HARVEST": 2539,
+            "SHARE": 2590,
+            "SIGNAL": 2596,
+            "REPRODUCE": 120,
+            "FLEE": 2601
+          },
+          "founder_phenotypes": {
+            "neutral": 48,
+            "static-positive": 0,
+            "static-negative": 0,
+            "crossing-increasing": 0,
+            "crossing-decreasing": 0,
+            "other": 0
+          },
+          "birth_phenotypes": {
+            "neutral": 107,
+            "static-positive": 6,
+            "static-negative": 7,
+            "crossing-increasing": 0,
+            "crossing-decreasing": 0,
+            "other": 0
+          },
+          "final_phenotypes": {
+            "neutral": 39,
+            "static-positive": 0,
+            "static-negative": 3,
+            "crossing-increasing": 0,
+            "crossing-decreasing": 0,
+            "other": 0
+          },
+          "snapshots": [
+            {
+              "tick": 50,
+              "alive": 78,
+              "phenotypes": {
+                "neutral": 75,
+                "static-positive": 1,
+                "static-negative": 2,
+                "crossing-increasing": 0,
+                "crossing-decreasing": 0,
+                "other": 0
+              }
+            },
+            {
+              "tick": 100,
+              "alive": 65,
+              "phenotypes": {
+                "neutral": 62,
+                "static-positive": 0,
+                "static-negative": 3,
+                "crossing-increasing": 0,
+                "crossing-decreasing": 0,
+                "other": 0
+              }
+            },
+            {
+              "tick": 150,
+              "alive": 64,
+              "phenotypes": {
+                "neutral": 61,
+                "static-positive": 1,
+                "static-negative": 2,
+                "crossing-increasing": 0,
+                "crossing-decreasing": 0,
+                "other": 0
+              }
+            },
+            {
+              "tick": 200,
+              "alive": 56,
+              "phenotypes": {
+                "neutral": 55,
+                "static-positive": 0,
+                "static-negative": 1,
+                "crossing-increasing": 0,
+                "crossing-decreasing": 0,
+                "other": 0
+              }
+            },
+            {
+              "tick": 250,
+              "alive": 44,
+              "phenotypes": {
+                "neutral": 42,
+                "static-positive": 1,
+                "static-negative": 1,
+                "crossing-increasing": 0,
+                "crossing-decreasing": 0,
+                "other": 0
+              }
+            },
+            {
+              "tick": 300,
+              "alive": 42,
+              "phenotypes": {
+                "neutral": 39,
+                "static-positive": 0,
+                "static-negative": 3,
+                "crossing-increasing": 0,
+                "crossing-decreasing": 0,
+                "other": 0
+              }
+            }
+          ],
+          "first_nonneutral_birth_tick": 8,
+          "phenotype_feedback_audit": {
+            "neutral": {
+              "births": 107,
+              "feedback_routed_events": 0,
+              "nonzero_modulation_events": 0,
+              "plasticity_update_events": 0,
+              "applied_l1_delta": 0.0,
+              "unique_feedback_entities": 0,
+              "unique_update_entities": 0
+            },
+            "static-positive": {
+              "births": 6,
+              "feedback_routed_events": 0,
+              "nonzero_modulation_events": 0,
+              "plasticity_update_events": 0,
+              "applied_l1_delta": 0.0,
+              "unique_feedback_entities": 0,
+              "unique_update_entities": 0
+            },
+            "static-negative": {
+              "births": 7,
+              "feedback_routed_events": 0,
+              "nonzero_modulation_events": 0,
+              "plasticity_update_events": 0,
+              "applied_l1_delta": 0.0,
+              "unique_feedback_entities": 0,
+              "unique_update_entities": 0
+            },
+            "crossing-increasing": {
+              "births": 0,
+              "feedback_routed_events": 0,
+              "nonzero_modulation_events": 0,
+              "plasticity_update_events": 0,
+              "applied_l1_delta": 0.0,
+              "unique_feedback_entities": 0,
+              "unique_update_entities": 0
+            },
+            "crossing-decreasing": {
+              "births": 0,
+              "feedback_routed_events": 0,
+              "nonzero_modulation_events": 0,
+              "plasticity_update_events": 0,
+              "applied_l1_delta": 0.0,
+              "unique_feedback_entities": 0,
+              "unique_update_entities": 0
+            },
+            "other": {
+              "births": 0,
+              "feedback_routed_events": 0,
+              "nonzero_modulation_events": 0,
+              "plasticity_update_events": 0,
+              "applied_l1_delta": 0.0,
+              "unique_feedback_entities": 0,
+              "unique_update_entities": 0
+            }
+          },
+          "nonneutral_feedback_exposure": {
+            "births": 13,
+            "feedback_routed_events": 0,
+            "nonzero_modulation_events": 0,
+            "plasticity_update_events": 0,
+            "unique_feedback_entities": 0,
+            "unique_update_entities": 0
+          },
+          "neutral_parent_child_phenotypes": {
+            "neutral": 107,
+            "static-positive": 6,
+            "static-negative": 5,
+            "crossing-increasing": 0,
+            "crossing-decreasing": 0,
+            "other": 0
+          },
+          "phenotype_transitions": {
+            "neutral": {
+              "neutral": 107,
+              "static-positive": 6,
+              "static-negative": 5,
+              "crossing-increasing": 0,
+              "crossing-decreasing": 0,
+              "other": 0
+            },
+            "static-positive": {
+              "neutral": 0,
+              "static-positive": 0,
+              "static-negative": 0,
+              "crossing-increasing": 0,
+              "crossing-decreasing": 0,
+              "other": 0
+            },
+            "static-negative": {
+              "neutral": 0,
+              "static-positive": 0,
+              "static-negative": 2,
+              "crossing-increasing": 0,
+              "crossing-decreasing": 0,
+              "other": 0
+            },
+            "crossing-increasing": {
+              "neutral": 0,
+              "static-positive": 0,
+              "static-negative": 0,
+              "crossing-increasing": 0,
+              "crossing-decreasing": 0,
+              "other": 0
+            },
+            "crossing-decreasing": {
+              "neutral": 0,
+              "static-positive": 0,
+              "static-negative": 0,
+              "crossing-increasing": 0,
+              "crossing-decreasing": 0,
+              "other": 0
+            },
+            "other": {
+              "neutral": 0,
+              "static-positive": 0,
+              "static-negative": 0,
+              "crossing-increasing": 0,
+              "crossing-decreasing": 0,
+              "other": 0
+            }
+          },
+          "nonneutral_parent_inheritance": {
+            "births": 2,
+            "same_phenotype_births": 2,
+            "same_phenotype_fraction": 1.0
+          },
+          "value_structure_mutation_births": 66,
+          "topology_accounting": {
+            "inherited_births": 120,
+            "mutated_births": 83,
+            "node_expression_mutations": 0,
+            "node_operator_mutations": 0,
+            "node_phase_mutations": 0,
+            "node_input_mutations": 0,
+            "node_output_mutations": 0,
+            "node_modulation_mutations": 67,
+            "node_retention_mutations": 0,
+            "edge_expression_mutations": 0,
+            "edge_routing_mutations": 0,
+            "edge_parameter_mutations": 61,
+            "neutralized_nodes": 0,
+            "neutralized_edges": 0,
+            "neutralized_excess_nodes": 0,
+            "neutralized_excess_edges": 0,
+            "birth_mutation_cost_units": 0,
+            "maintenance_batches": 300,
+            "maintenance_rows": 18135,
+            "expressed_node_ticks": 199485,
+            "expressed_edge_ticks": 36270,
+            "maintenance_cost_units": 0,
+            "physical_energy": 0.0
+          },
+          "forbidden_mutation_fields_zero": true,
+          "final_action_learned_bias_abs_max": 0.0,
+          "final_action_bias_by_phenotype": {
+            "neutral": {
+              "reproduce": 0.0,
+              "harvest": 0.0
+            },
+            "static-positive": {
+              "reproduce": 0.0,
+              "harvest": 0.0
+            },
+            "static-negative": {
+              "reproduce": 0.0,
+              "harvest": 0.0
+            },
+            "crossing-increasing": {
+              "reproduce": 0.0,
+              "harvest": 0.0
+            },
+            "crossing-decreasing": {
+              "reproduce": 0.0,
+              "harvest": 0.0
+            },
+            "other": {
+              "reproduce": 0.0,
+              "harvest": 0.0
+            }
+          },
+          "write_cut_retained_learning_zero": true,
+          "fact_cut_modulation_curve_zero": true,
+          "shared_runtime_changed": false
+        },
+        "zero-mutation-intact": {
+          "schema": "se-subject-vm-endogenous-context-value-formation-sg35-arm-v1",
+          "seed": 35012,
+          "arm": "zero-mutation-intact",
+          "parameters": {
+            "seeds": [
+              35012
+            ],
+            "founders": 48,
+            "max_entities": 384,
+            "horizon_ticks": 300,
+            "mutation_probability": 0.75,
+            "field_mutation_probability": 0.65,
+            "gate_mutation_std": 0.25,
+            "gate_min": -1.5,
+            "gate_max": 1.5,
+            "bandwidth_mutation_std": 0.25,
+            "bandwidth_min": 0.25,
+            "bandwidth_max": 2.0,
+            "action_output_gate": 4.0,
+            "context_grid": [
+              0.1,
+              0.3,
+              0.5,
+              0.7,
+              0.9
+            ]
+          },
+          "mutation_enabled": false,
+          "write_cut": false,
+          "fact_path_cut": false,
+          "founder_value_ownership_zero": true,
+          "correct_sign_used": false,
+          "correct_action_used": false,
+          "observer_output_enters_subject_path": false,
+          "action_substrate_symmetric": true,
+          "only_value_edges_expressed": true,
+          "schedule_exact": true,
+          "final_alive": 42,
+          "total_births": 120,
+          "total_deaths": 126,
+          "successful_reproductions": 120,
+          "action_counts": {
+            "REST": 2491,
+            "MOVE_RESOURCE": 2657,
+            "MOVE_SOCIAL": 2541,
+            "HARVEST": 2539,
+            "SHARE": 2590,
+            "SIGNAL": 2596,
+            "REPRODUCE": 120,
+            "FLEE": 2601
+          },
+          "founder_phenotypes": {
+            "neutral": 48,
+            "static-positive": 0,
+            "static-negative": 0,
+            "crossing-increasing": 0,
+            "crossing-decreasing": 0,
+            "other": 0
+          },
+          "birth_phenotypes": {
+            "neutral": 120,
+            "static-positive": 0,
+            "static-negative": 0,
+            "crossing-increasing": 0,
+            "crossing-decreasing": 0,
+            "other": 0
+          },
+          "final_phenotypes": {
+            "neutral": 42,
+            "static-positive": 0,
+            "static-negative": 0,
+            "crossing-increasing": 0,
+            "crossing-decreasing": 0,
+            "other": 0
+          },
+          "snapshots": [
+            {
+              "tick": 50,
+              "alive": 78,
+              "phenotypes": {
+                "neutral": 78,
+                "static-positive": 0,
+                "static-negative": 0,
+                "crossing-increasing": 0,
+                "crossing-decreasing": 0,
+                "other": 0
+              }
+            },
+            {
+              "tick": 100,
+              "alive": 65,
+              "phenotypes": {
+                "neutral": 65,
+                "static-positive": 0,
+                "static-negative": 0,
+                "crossing-increasing": 0,
+                "crossing-decreasing": 0,
+                "other": 0
+              }
+            },
+            {
+              "tick": 150,
+              "alive": 64,
+              "phenotypes": {
+                "neutral": 64,
+                "static-positive": 0,
+                "static-negative": 0,
+                "crossing-increasing": 0,
+                "crossing-decreasing": 0,
+                "other": 0
+              }
+            },
+            {
+              "tick": 200,
+              "alive": 56,
+              "phenotypes": {
+                "neutral": 56,
+                "static-positive": 0,
+                "static-negative": 0,
+                "crossing-increasing": 0,
+                "crossing-decreasing": 0,
+                "other": 0
+              }
+            },
+            {
+              "tick": 250,
+              "alive": 44,
+              "phenotypes": {
+                "neutral": 44,
+                "static-positive": 0,
+                "static-negative": 0,
+                "crossing-increasing": 0,
+                "crossing-decreasing": 0,
+                "other": 0
+              }
+            },
+            {
+              "tick": 300,
+              "alive": 42,
+              "phenotypes": {
+                "neutral": 42,
+                "static-positive": 0,
+                "static-negative": 0,
+                "crossing-increasing": 0,
+                "crossing-decreasing": 0,
+                "other": 0
+              }
+            }
+          ],
+          "first_nonneutral_birth_tick": null,
+          "phenotype_feedback_audit": {
+            "neutral": {
+              "births": 120,
+              "feedback_routed_events": 120,
+              "nonzero_modulation_events": 0,
+              "plasticity_update_events": 0,
+              "applied_l1_delta": 0.0,
+              "unique_feedback_entities": 67,
+              "unique_update_entities": 0
+            },
+            "static-positive": {
+              "births": 0,
+              "feedback_routed_events": 0,
+              "nonzero_modulation_events": 0,
+              "plasticity_update_events": 0,
+              "applied_l1_delta": 0.0,
+              "unique_feedback_entities": 0,
+              "unique_update_entities": 0
+            },
+            "static-negative": {
+              "births": 0,
+              "feedback_routed_events": 0,
+              "nonzero_modulation_events": 0,
+              "plasticity_update_events": 0,
+              "applied_l1_delta": 0.0,
+              "unique_feedback_entities": 0,
+              "unique_update_entities": 0
+            },
+            "crossing-increasing": {
+              "births": 0,
+              "feedback_routed_events": 0,
+              "nonzero_modulation_events": 0,
+              "plasticity_update_events": 0,
+              "applied_l1_delta": 0.0,
+              "unique_feedback_entities": 0,
+              "unique_update_entities": 0
+            },
+            "crossing-decreasing": {
+              "births": 0,
+              "feedback_routed_events": 0,
+              "nonzero_modulation_events": 0,
+              "plasticity_update_events": 0,
+              "applied_l1_delta": 0.0,
+              "unique_feedback_entities": 0,
+              "unique_update_entities": 0
+            },
+            "other": {
+              "births": 0,
+              "feedback_routed_events": 0,
+              "nonzero_modulation_events": 0,
+              "plasticity_update_events": 0,
+              "applied_l1_delta": 0.0,
+              "unique_feedback_entities": 0,
+              "unique_update_entities": 0
+            }
+          },
+          "nonneutral_feedback_exposure": {
+            "births": 0,
+            "feedback_routed_events": 0,
+            "nonzero_modulation_events": 0,
+            "plasticity_update_events": 0,
+            "unique_feedback_entities": 0,
+            "unique_update_entities": 0
+          },
+          "neutral_parent_child_phenotypes": {
+            "neutral": 120,
+            "static-positive": 0,
+            "static-negative": 0,
+            "crossing-increasing": 0,
+            "crossing-decreasing": 0,
+            "other": 0
+          },
+          "phenotype_transitions": {
+            "neutral": {
+              "neutral": 120,
+              "static-positive": 0,
+              "static-negative": 0,
+              "crossing-increasing": 0,
+              "crossing-decreasing": 0,
+              "other": 0
+            },
+            "static-positive": {
+              "neutral": 0,
+              "static-positive": 0,
+              "static-negative": 0,
+              "crossing-increasing": 0,
+              "crossing-decreasing": 0,
+              "other": 0
+            },
+            "static-negative": {
+              "neutral": 0,
+              "static-positive": 0,
+              "static-negative": 0,
+              "crossing-increasing": 0,
+              "crossing-decreasing": 0,
+              "other": 0
+            },
+            "crossing-increasing": {
+              "neutral": 0,
+              "static-positive": 0,
+              "static-negative": 0,
+              "crossing-increasing": 0,
+              "crossing-decreasing": 0,
+              "other": 0
+            },
+            "crossing-decreasing": {
+              "neutral": 0,
+              "static-positive": 0,
+              "static-negative": 0,
+              "crossing-increasing": 0,
+              "crossing-decreasing": 0,
+              "other": 0
+            },
+            "other": {
+              "neutral": 0,
+              "static-positive": 0,
+              "static-negative": 0,
+              "crossing-increasing": 0,
+              "crossing-decreasing": 0,
+              "other": 0
+            }
+          },
+          "nonneutral_parent_inheritance": {
+            "births": 0,
+            "same_phenotype_births": 0,
+            "same_phenotype_fraction": 0.0
+          },
+          "value_structure_mutation_births": 0,
+          "topology_accounting": {
+            "inherited_births": 0,
+            "mutated_births": 0,
+            "node_expression_mutations": 0,
+            "node_operator_mutations": 0,
+            "node_phase_mutations": 0,
+            "node_input_mutations": 0,
+            "node_output_mutations": 0,
+            "node_modulation_mutations": 0,
+            "node_retention_mutations": 0,
+            "edge_expression_mutations": 0,
+            "edge_routing_mutations": 0,
+            "edge_parameter_mutations": 0,
+            "neutralized_nodes": 0,
+            "neutralized_edges": 0,
+            "neutralized_excess_nodes": 0,
+            "neutralized_excess_edges": 0,
+            "birth_mutation_cost_units": 0,
+            "maintenance_batches": 0,
+            "maintenance_rows": 0,
+            "expressed_node_ticks": 0,
+            "expressed_edge_ticks": 0,
+            "maintenance_cost_units": 0,
+            "physical_energy": 0.0
+          },
+          "forbidden_mutation_fields_zero": true,
+          "final_action_learned_bias_abs_max": 0.0,
+          "final_action_bias_by_phenotype": {
+            "neutral": {
+              "reproduce": 0.0,
+              "harvest": 0.0
+            },
+            "static-positive": {
+              "reproduce": 0.0,
+              "harvest": 0.0
+            },
+            "static-negative": {
+              "reproduce": 0.0,
+              "harvest": 0.0
+            },
+            "crossing-increasing": {
+              "reproduce": 0.0,
+              "harvest": 0.0
+            },
+            "crossing-decreasing": {
+              "reproduce": 0.0,
+              "harvest": 0.0
+            },
+            "other": {
+              "reproduce": 0.0,
+              "harvest": 0.0
+            }
+          },
+          "write_cut_retained_learning_zero": true,
+          "fact_cut_modulation_curve_zero": true,
+          "shared_runtime_changed": false
+        }
+      }
+    }
+  ],
+  "claim_boundary": "development only; neutral founder + ordinary generic value-structure birth mutation + existing lifetime learning + ordinary lifecycle selection; no phenotype is designated correct"
+}

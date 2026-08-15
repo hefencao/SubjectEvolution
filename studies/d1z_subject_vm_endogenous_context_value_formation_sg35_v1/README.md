@@ -23,3 +23,9 @@ Development arms：
 4. `zero-mutation-intact`：无 topology mutation，验证 neutral founder 不会凭空获得 value ownership。
 
 Development 只检查 mutation supply、结构/shortcut control、phenotype exposure、learning mediation 和是否出现可解释的 selection enrichment。**正式 winner/gate 尚未冻结**，不得把 development 中任何 phenotype 的领先写成 correct value。
+
+## 300-tick development result
+
+状态：`DEVELOPMENT-DIAGNOSTIC-SPARSE-EFFECTIVE-MUTANT-EXPERIENCE`，不是 formal negative。两个 intact source 都有 ordinary non-neutral mutation supply，但只有 `2 / 1` 个 unique non-neutral entity 实际得到 reproduction feedback；一旦 routed，`4/4` 与 `1/1` event 均产生 graph-owned modulation + plasticity write。fact-cut 全0，write-cut retained learning全0，zero-mutation保持 neutral。观察到的 non-neutral parent births 对 parent phenotype 保持率为1.0。
+
+因此下一步不调 mutation/value/reward；用新 development seeds 在完全相同 ecology/opportunity 下延长到 **500 tick**，只增加 ordinary mutant 的有效 lifetime experience。正式 winner/gate 仍未冻结。
