@@ -24,3 +24,11 @@ Formal 只测试 development 选出的 `inverse-sqrt-feedback-count` component�
 inverse-sqrt intact直接复用 SG-38 frozen `causal gain>=0.20 / attribution margin>=0.15 / causal edge>=0.25 / |noncausal gain|<=0.20`，并要求原 physical/Thought/shortcut gates；controls也复用SG-38门。每source四种 physical combination全部过才算qualified，最终要求7/8 source。
 
 formal positive只资格 `inverse-sqrt feedback-count step normalization component sufficiency`；shared runtime仍未改变，原 SG-38 main benchmark也仍保持negative。之后必须另行设计 production owner并用原主实验重新资格。
+
+## formal result
+
+用户本地192/192 records已回收，frozen authority独立assemble与上传 `execution/formal_report/formal_assessment` byte-exact。正式状态 `NOT-QUALIFIED-INVERSE-SQRT-FEEDBACK-COUNT-STEP-NORMALIZATION-COMPONENT`，qualified source=`3/8`。
+
+inverse-sqrt并非无效：同源32个physical combination的四项核心门从fixed `7/32`提高到`26/32`，mean absolute noncausal edge约`0.2346→0.0652`、physical gain约`0.3438→0.1224`；但 causal edge也约`0.6096→0.3218`。剩余正式失败集中在 noncausal physical bound `6/32`、margin `4/32`，另各有1个 causal gain / noncausal-recall preservation failure。故不授权 shared-runtime integration，也不按失败组合调门。
+
+下一 component 只测试 stochastic-approximation exponent 的理论内部点 `n^-3/4`；`n^-1/2` 的平方步长和仍为 harmonic divergence，`1/n` endpoint又已在development中过度削弱 causal edge。内部点仍只观察全局 feedback count，不得读取stage/Action/loss/causal identity。

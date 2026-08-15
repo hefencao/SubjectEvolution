@@ -56,3 +56,16 @@ def test_sg41_frozen_formal_target_verifies():
     assert d["passed"] is True
     assert d["formal_seed_count"] == 8
     assert d["record_count"] == 192
+
+
+def test_sg41_frozen_formal_is_negative_but_reduces_same_source_noise():
+    d=json.loads(Path("studies/d1z_subject_vm_original_attribution_step_normalization_sg41_v1/formal/formal_assessment.json").read_text(encoding="utf-8"))
+    assert d["status"] == "NOT-QUALIFIED-INVERSE-SQRT-FEEDBACK-COUNT-STEP-NORMALIZATION-COMPONENT"
+    assert d["qualified_source_count"] == 3
+    diag=json.loads(Path("studies/d1z_subject_vm_original_attribution_step_normalization_sg41_v1/formal/sg41_formal_diagnosis.json").read_text(encoding="utf-8"))
+    s=diag["paired_same_source_summary"]
+    assert s["fixed_core_combination_pass_count"] == 7
+    assert s["inverse_sqrt_core_combination_pass_count"] == 26
+    assert s["inverse_sqrt_mean_abs_noncausal_edge"] < s["fixed_mean_abs_noncausal_edge"]
+    assert s["inverse_sqrt_mean_abs_noncausal_gain"] < s["fixed_mean_abs_noncausal_gain"]
+    assert diag["claim_boundary"]["shared_runtime_change_authorized"] is False

@@ -1,5 +1,6 @@
 # SubjectEvolution 当前项目状态
 
+- SG-41 formal 192/192 已回收并由 frozen authority byte-exact 重组：`NOT-QUALIFIED-INVERSE-SQRT-FEEDBACK-COUNT-STEP-NORMALIZATION-COMPONENT`，3/8 source。inverse-sqrt 把同源核心 combination pass 从 fixed 7/32 提至26/32、|noncausal edge|约0.2346→0.0652、|noncausal gain|约0.3438→0.1224，但 causal edge也约0.6096→0.3218；正式失败集中在 noncausal bound 6/32、margin 4/32。故不授权shared runtime；下一 component只检验理论内部 stochastic-approximation exponent `n^-3/4`，不调SG-38门、不加selector。
 - SG-41 formal target 已冻结：8个全新source、192 records、192 episodes，绑定 SG-38 formal/target、SG-39/40 development、SG-41 source/development与主链 authority SHA；fixed baseline + inverse-sqrt intact/recall/value/write controls，7/8 source。下一步只允许整轮formal，不改shared runtime。
 - SG-41 formal runner/gate 已预登记：8 source × 2 physical world × 2 recoding × 6 arm=192 records；inverse-sqrt intact直接复用 SG-38 强门并重新带 recall/value/write/shortcut controls，7/8 source。positive只资格component sufficiency，不改 shared runtime/SG-38 verdict；formal seeds/target尚未冻结。
 - SG-41 development 24/24：fixed→`1/sqrt(n)` 把 noncausal edge abs `0.1357→0.0431`、physical gain abs `0.2292→0.1094`，bound pass `3/8→7/8`、margin `7/8→8/8`，且 causal gain/edge仍8/8过SG-38 floor；`1/n` causal edge 0/8，过度衰减。故只授权 inverse-sqrt feedback-count step进入8-source component formal，尚不修改 shared runtime。
