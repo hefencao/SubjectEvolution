@@ -1,0 +1,24 @@
+{
+  "schema": "se-subject-vm-heritable-attribution-capacity-variation-sg46-execution-v1",
+  "status": "COMPLETE",
+  "expected_variant_records": 16,
+  "completed_variant_records": 16,
+  "record_keys": [
+    "46001__v0",
+    "46001__v1",
+    "46001__v2",
+    "46001__v3",
+    "46001__v4",
+    "46001__v5",
+    "46001__v6",
+    "46001__v7",
+    "46002__v0",
+    "46002__v1",
+    "46002__v2",
+    "46002__v3",
+    "46002__v4",
+    "46002__v5",
+    "46002__v6",
+    "46002__v7"
+  ]
+}

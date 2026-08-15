@@ -34,3 +34,21 @@ def test_sg46_contract_is_outcome_free_before_variant_evaluation():
     assert "不做 selection" in text
     assert "不启用 topology evolution" in text
     assert "不选择最好 variant" in text
+
+
+def test_sg46_frozen_development_preserves_local_variation_boundary():
+    import json
+    report=json.loads(Path('studies/d1z_subject_vm_heritable_attribution_capacity_variation_sg46_v1/development/development_report.json').read_text(encoding='utf-8'))
+    diagnosis=json.loads(Path('studies/d1z_subject_vm_heritable_attribution_capacity_variation_sg46_v1/development/diagnosis.json').read_text(encoding='utf-8'))
+    assert report['source_count']==2
+    assert diagnosis['status']=='DEVELOPMENT-HERITABLE-LOCAL-ATTRIBUTION-CAPACITY-VARIATION-OBSERVED'
+    assert diagnosis['interpretation']['heritable_learning_structure_variation_exists'] is True
+    assert diagnosis['interpretation']['variation_changes_attribution_learning_capacity'] is True
+    assert diagnosis['interpretation']['generalization_qualified'] is False
+    for source in report['sources']:
+        health=source['source_health']
+        assert health['inheritance_replica_exact_count']==8
+        assert health['dynamic_zero_variant_count']==8
+        assert health['thought_history_zero_variant_count']==8
+        assert health['min_causal_edge_range']>0.05
+        assert health['mean_distributed_reweight_range']>0.10

@@ -1,0 +1,313 @@
+{
+  "schema": "se-subject-vm-heritable-attribution-capacity-variation-sg46-development-v1",
+  "stage": "SG-46",
+  "status": "DEVELOPMENT-COMPLETE",
+  "parameters": {
+    "seeds": [
+      46001,
+      46002
+    ],
+    "variant_count": 8,
+    "standing_variation_generations": 3,
+    "training_episodes": 48,
+    "mutation_probability": 0.75,
+    "node_eligibility_probability": 0.5,
+    "edge_eligibility_probability": 0.5,
+    "disable_probability": 0.05,
+    "gate_mutation_std": 0.25,
+    "gate_min": -1.5,
+    "gate_max": 1.5
+  },
+  "source_count": 2,
+  "sources": [
+    {
+      "seed": 46001,
+      "source_health": {
+        "unique_structure_count": 8,
+        "mutated_from_base_count": 7,
+        "inheritance_replica_exact_count": 8,
+        "dynamic_zero_variant_count": 8,
+        "thought_history_zero_variant_count": 8,
+        "mean_causal_edge_range": 0.03951060026884079,
+        "min_causal_edge_range": 0.10960224270820618,
+        "mean_distributed_reweight_range": 0.12837222474627197,
+        "recoding_capacity_correlation": 0.009670792362857113
+      },
+      "variant_summaries": [
+        {
+          "variant": 0,
+          "kind": "base",
+          "structure_sha256": "22be8ff72a69220de0c3ee53665a60e3a3c64b76d47f9b0fb006711073b2189b",
+          "mean_causal_edge": 0.40877019613981247,
+          "min_causal_edge": 0.27605247497558594,
+          "mean_distributed_reweight": 1.0193049404770136,
+          "min_distributed_reweight": 0.856584906578064,
+          "recoding_mean_causal_edge": {
+            "rest-contained": 0.46639321744441986,
+            "signal-contained": 0.3511471748352051
+          },
+          "all_causal_ground_truth_exact": true,
+          "all_causal_thought_found": true,
+          "all_pre_delayed_write_exact": true
+        },
+        {
+          "variant": 1,
+          "kind": "mutated",
+          "structure_sha256": "38801931770f49223e9410cf00bde7a9564eca826322b74ad4d485fd3b926afb",
+          "mean_causal_edge": 0.4460451081395149,
+          "min_causal_edge": 0.37814760208129883,
+          "mean_distributed_reweight": 1.0913322791457176,
+          "min_distributed_reweight": 0.8966041654348373,
+          "recoding_mean_causal_edge": {
+            "rest-contained": 0.48363178968429565,
+            "signal-contained": 0.4084584265947342
+          },
+          "all_causal_ground_truth_exact": true,
+          "all_causal_thought_found": true,
+          "all_pre_delayed_write_exact": true
+        },
+        {
+          "variant": 2,
+          "kind": "mutated",
+          "structure_sha256": "95578bf885248f25a9b1bf661130204a61bb684e37e2d9e43b49fff7c73f7717",
+          "mean_causal_edge": 0.42672794684767723,
+          "min_causal_edge": 0.29143524169921875,
+          "mean_distributed_reweight": 1.1387483663856983,
+          "min_distributed_reweight": 1.0995214357972145,
+          "recoding_mean_causal_edge": {
+            "rest-contained": 0.4437992200255394,
+            "signal-contained": 0.40965667366981506
+          },
+          "all_causal_ground_truth_exact": true,
+          "all_causal_thought_found": true,
+          "all_pre_delayed_write_exact": true
+        },
+        {
+          "variant": 3,
+          "kind": "mutated",
+          "structure_sha256": "5abdda058a6fb7a6e840332be3142584dae6cd0d9c264707ec54fd6a803605ba",
+          "mean_causal_edge": 0.44582562521100044,
+          "min_causal_edge": 0.3754148483276367,
+          "mean_distributed_reweight": 1.0776760578155518,
+          "min_distributed_reweight": 0.8869777843356133,
+          "recoding_mean_causal_edge": {
+            "rest-contained": 0.48212529718875885,
+            "signal-contained": 0.40952595323324203
+          },
+          "all_causal_ground_truth_exact": true,
+          "all_causal_thought_found": true,
+          "all_pre_delayed_write_exact": true
+        },
+        {
+          "variant": 4,
+          "kind": "mutated",
+          "structure_sha256": "08832a44d07520f71fbd6b0c3aa87508867818f7b57a7ee3ea4be6d1538d7aa9",
+          "mean_causal_edge": 0.4088403806090355,
+          "min_causal_edge": 0.2763822674751282,
+          "mean_distributed_reweight": 1.0203984584659338,
+          "min_distributed_reweight": 0.8585156351327896,
+          "recoding_mean_causal_edge": {
+            "rest-contained": 0.4662434682250023,
+            "signal-contained": 0.3514372929930687
+          },
+          "all_causal_ground_truth_exact": true,
+          "all_causal_thought_found": true,
+          "all_pre_delayed_write_exact": true
+        },
+        {
+          "variant": 5,
+          "kind": "mutated",
+          "structure_sha256": "9622d4e0e41367d96dd1a1409d543eae9fdd06fd2d24046614222773ebfdfa75",
+          "mean_causal_edge": 0.4309004284441471,
+          "min_causal_edge": 0.27566713094711304,
+          "mean_distributed_reweight": 1.1200312124565244,
+          "min_distributed_reweight": 0.9924409929662943,
+          "recoding_mean_causal_edge": {
+            "rest-contained": 0.4654116705060005,
+            "signal-contained": 0.3963891863822937
+          },
+          "all_causal_ground_truth_exact": true,
+          "all_causal_thought_found": true,
+          "all_pre_delayed_write_exact": true
+        },
+        {
+          "variant": 6,
+          "kind": "mutated",
+          "structure_sha256": "e1387c77b1ac78645d2207b4b9ff99aaf5fc2cfd352b7b92829ee040c77b5563",
+          "mean_causal_edge": 0.40653450787067413,
+          "min_causal_edge": 0.26854535937309265,
+          "mean_distributed_reweight": 1.0103761416394264,
+          "min_distributed_reweight": 0.8493154682219028,
+          "recoding_mean_causal_edge": {
+            "rest-contained": 0.46567539870738983,
+            "signal-contained": 0.34739361703395844
+          },
+          "all_causal_ground_truth_exact": true,
+          "all_causal_thought_found": true,
+          "all_pre_delayed_write_exact": true
+        },
+        {
+          "variant": 7,
+          "kind": "mutated",
+          "structure_sha256": "305e49f8be5d438616cfe0d9ac94ec69b018edc6c039768ff2d12ee6235679a0",
+          "mean_causal_edge": 0.4198664389550686,
+          "min_causal_edge": 0.27570386230945587,
+          "mean_distributed_reweight": 1.034790861653164,
+          "min_distributed_reweight": 0.9131016544997692,
+          "recoding_mean_causal_edge": {
+            "rest-contained": 0.4450142830610275,
+            "signal-contained": 0.39471859484910965
+          },
+          "all_causal_ground_truth_exact": true,
+          "all_causal_thought_found": true,
+          "all_pre_delayed_write_exact": true
+        }
+      ]
+    },
+    {
+      "seed": 46002,
+      "source_health": {
+        "unique_structure_count": 7,
+        "mutated_from_base_count": 6,
+        "inheritance_replica_exact_count": 8,
+        "dynamic_zero_variant_count": 8,
+        "thought_history_zero_variant_count": 8,
+        "mean_causal_edge_range": 0.018455948680639267,
+        "min_causal_edge_range": 0.07478392124176025,
+        "mean_distributed_reweight_range": 0.15980246214894578,
+        "recoding_capacity_correlation": 0.06933023195082008
+      },
+      "variant_summaries": [
+        {
+          "variant": 0,
+          "kind": "base",
+          "structure_sha256": "22be8ff72a69220de0c3ee53665a60e3a3c64b76d47f9b0fb006711073b2189b",
+          "mean_causal_edge": 0.42338816821575165,
+          "min_causal_edge": 0.34581467509269714,
+          "mean_distributed_reweight": 0.694243851932697,
+          "min_distributed_reweight": 0.5106578988488764,
+          "recoding_mean_causal_edge": {
+            "rest-contained": 0.4821464270353317,
+            "signal-contained": 0.36462990939617157
+          },
+          "all_causal_ground_truth_exact": true,
+          "all_causal_thought_found": true,
+          "all_pre_delayed_write_exact": true
+        },
+        {
+          "variant": 1,
+          "kind": "mutated",
+          "structure_sha256": "e275aaaa5226c71c0d52777a28910b8c6cf81058a964ca4ed58689e3241d60fb",
+          "mean_causal_edge": 0.42386625334620476,
+          "min_causal_edge": 0.35248735547065735,
+          "mean_distributed_reweight": 0.6127859287662432,
+          "min_distributed_reweight": 0.501805325737223,
+          "recoding_mean_causal_edge": {
+            "rest-contained": 0.47981054335832596,
+            "signal-contained": 0.36792196333408356
+          },
+          "all_causal_ground_truth_exact": true,
+          "all_causal_thought_found": true,
+          "all_pre_delayed_write_exact": true
+        },
+        {
+          "variant": 2,
+          "kind": "mutated",
+          "structure_sha256": "46adbcbd0bf019e18b57a581de386e79323c8c3f6ad99e2557d44d5e2739e138",
+          "mean_causal_edge": 0.4061872027814388,
+          "min_causal_edge": 0.27867087721824646,
+          "mean_distributed_reweight": 0.6653810306452215,
+          "min_distributed_reweight": 0.42058132495731115,
+          "recoding_mean_causal_edge": {
+            "rest-contained": 0.48024680465459824,
+            "signal-contained": 0.3321276009082794
+          },
+          "all_causal_ground_truth_exact": true,
+          "all_causal_thought_found": true,
+          "all_pre_delayed_write_exact": true
+        },
+        {
+          "variant": 3,
+          "kind": "mutated",
+          "structure_sha256": "183c7a06fce70ebb28cc1eb6cf1f487552f90d47a862ac44b72ab8d1da13bddc",
+          "mean_causal_edge": 0.4246431514620781,
+          "min_causal_edge": 0.3534547984600067,
+          "mean_distributed_reweight": 0.642648576584179,
+          "min_distributed_reweight": 0.4138745334930718,
+          "recoding_mean_causal_edge": {
+            "rest-contained": 0.4816952347755432,
+            "signal-contained": 0.367591068148613
+          },
+          "all_causal_ground_truth_exact": true,
+          "all_causal_thought_found": true,
+          "all_pre_delayed_write_exact": true
+        },
+        {
+          "variant": 4,
+          "kind": "mutated",
+          "structure_sha256": "5ed629810bd96d39667c46b0363a5d3e10fe10d85643e9452e13628797163d77",
+          "mean_causal_edge": 0.4232206642627716,
+          "min_causal_edge": 0.345268577337265,
+          "mean_distributed_reweight": 0.6967249616864137,
+          "min_distributed_reweight": 0.5140305742388591,
+          "recoding_mean_causal_edge": {
+            "rest-contained": 0.48209114372730255,
+            "signal-contained": 0.36435018479824066
+          },
+          "all_causal_ground_truth_exact": true,
+          "all_causal_thought_found": true,
+          "all_pre_delayed_write_exact": true
+        },
+        {
+          "variant": 5,
+          "kind": "mutated",
+          "structure_sha256": "c9aa8f027ad0314392d7bbe8e91f101826df7848059fc6beb627dc1611dd80e9",
+          "mean_causal_edge": 0.4187859520316124,
+          "min_causal_edge": 0.3433038890361786,
+          "mean_distributed_reweight": 0.5916251009330153,
+          "min_distributed_reweight": 0.2922772169113159,
+          "recoding_mean_causal_edge": {
+            "rest-contained": 0.4850788414478302,
+            "signal-contained": 0.3524930626153946
+          },
+          "all_causal_ground_truth_exact": true,
+          "all_causal_thought_found": true,
+          "all_pre_delayed_write_exact": true
+        },
+        {
+          "variant": 6,
+          "kind": "mutated",
+          "structure_sha256": "f9e9eab987415dad9e81a365ec94ae98f82f6c41d226369f5e6638cf977f0216",
+          "mean_causal_edge": 0.4186345227062702,
+          "min_causal_edge": 0.3446894884109497,
+          "mean_distributed_reweight": 0.536922499537468,
+          "min_distributed_reweight": 0.3615400493144989,
+          "recoding_mean_causal_edge": {
+            "rest-contained": 0.47981857508420944,
+            "signal-contained": 0.357450470328331
+          },
+          "all_causal_ground_truth_exact": true,
+          "all_causal_thought_found": true,
+          "all_pre_delayed_write_exact": true
+        },
+        {
+          "variant": 7,
+          "kind": "mutated",
+          "structure_sha256": "22be8ff72a69220de0c3ee53665a60e3a3c64b76d47f9b0fb006711073b2189b",
+          "mean_causal_edge": 0.42338816821575165,
+          "min_causal_edge": 0.34581467509269714,
+          "mean_distributed_reweight": 0.694243851932697,
+          "min_distributed_reweight": 0.5106578988488764,
+          "recoding_mean_causal_edge": {
+            "rest-contained": 0.4821464270353317,
+            "signal-contained": 0.36462990939617157
+          },
+          "all_causal_ground_truth_exact": true,
+          "all_causal_thought_found": true,
+          "all_pre_delayed_write_exact": true
+        }
+      ]
+    }
+  ],
+  "claim_boundary": "development describes whether role-neutral inherited plasticity mutation creates structurally heritable attribution-learning-capacity variation before any ecological selection; it does not qualify selection or a new network layer"
+}

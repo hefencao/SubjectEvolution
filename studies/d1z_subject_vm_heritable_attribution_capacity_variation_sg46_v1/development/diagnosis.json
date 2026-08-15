@@ -1,0 +1,71 @@
+{
+  "schema": "se-subject-vm-heritable-attribution-capacity-variation-sg46-diagnosis-v1",
+  "status": "DEVELOPMENT-HERITABLE-LOCAL-ATTRIBUTION-CAPACITY-VARIATION-OBSERVED",
+  "source_count": 2,
+  "source_health": [
+    {
+      "unique_structure_count": 8,
+      "mutated_from_base_count": 7,
+      "inheritance_replica_exact_count": 8,
+      "dynamic_zero_variant_count": 8,
+      "thought_history_zero_variant_count": 8,
+      "mean_causal_edge_range": 0.03951060026884079,
+      "min_causal_edge_range": 0.10960224270820618,
+      "mean_distributed_reweight_range": 0.12837222474627197,
+      "recoding_capacity_correlation": 0.009670792362857113
+    },
+    {
+      "unique_structure_count": 7,
+      "mutated_from_base_count": 6,
+      "inheritance_replica_exact_count": 8,
+      "dynamic_zero_variant_count": 8,
+      "thought_history_zero_variant_count": 8,
+      "mean_causal_edge_range": 0.018455948680639267,
+      "min_causal_edge_range": 0.07478392124176025,
+      "mean_distributed_reweight_range": 0.15980246214894578,
+      "recoding_capacity_correlation": 0.06933023195082008
+    }
+  ],
+  "observed_boundaries": {
+    "source_46001_unique_structures": 8,
+    "source_46002_unique_structures": 7,
+    "full_inheritance_replica_exact": "16/16",
+    "dynamic_zero_variants": "16/16",
+    "thought_history_zero_variants": "16/16",
+    "min_causal_edge_variant_span": [
+      0.10960224270820618,
+      0.07478392124176025
+    ],
+    "mean_distributed_reweight_variant_span": [
+      0.12837222474627197,
+      0.15980246214894578
+    ],
+    "recoding_capacity_correlation": [
+      0.009670792362857113,
+      0.06933023195082008
+    ]
+  },
+  "mutation_role_map": {
+    "nodes": {
+      "8": "stage-a-carrier",
+      "9": "stage-b-carrier",
+      "10": "action-node-a",
+      "11": "action-node-b",
+      "12": "value-node"
+    },
+    "edges": {
+      "0": "stage-a->action-a",
+      "1": "stage-a->action-b",
+      "2": "stage-b->action-a",
+      "3": "stage-b->action-b"
+    }
+  },
+  "interpretation": {
+    "heritable_learning_structure_variation_exists": true,
+    "variation_changes_attribution_learning_capacity": true,
+    "variation_is_local_carrier_specific": true,
+    "generalization_qualified": false,
+    "ecological_selection_qualified": false,
+    "next": "integrate SG-44 distributed ThoughtEvent attribution with the existing F1 heritable-learning-structure/lifetime-plasticity ecological-selection half-bridge; selection must use ordinary lifecycle consequences, never SG-46 probe score"
+  }
+}
