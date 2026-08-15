@@ -1,0 +1,388 @@
+"""SG-35: neutral-founder endogenous context-value formation development.
+
+This is the first integrated value-formation gate after SG-31/34.  Every
+founder starts with exactly neutral reproduction interpretation.  The only
+heritable source of non-zero interpretation is the already-qualified SG-06A
+ordinary topology birth mutation restricted by configuration to generic edge
+parameters and node modulation gates.  Selection is ordinary world/lifecycle
+selection; no candidate label, phenotype score, Action identity, or observer
+output is read by mutation or the world.
+
+The action substrate is deliberately symmetric: eight zero-state Subject Graph
+output nodes map one-to-one to the eight ordinary Actions and all participate in
+the existing sampled-policy eligibility mechanism.  The only expressed edges
+are the two SG-31 value-carrier edges, so edge-parameter mutation cannot directly
+mutate a policy edge.  A reproduction Objective-Fact can affect future action
+biases only through graph-owned value modulation and existing lifetime
+plasticity.
+
+Development compares mutation+learning against mutation+write-cut,
+mutation+fact-path-cut, and zero-mutation controls.  Phenotype labels are
+observer-only descriptions on the preregisterable SG-31 continuous context
+probe and never feed back into the subject path.
+"""
+from __future__ import annotations
+
+import argparse
+from concurrent.futures import ProcessPoolExecutor, as_completed
+from dataclasses import asdict, dataclass, replace
+import json
+import multiprocessing as mp
+from pathlib import Path
+from typing import Any
+
+import numpy as np
+
+from ..cfg import validate_config
+from ..policy import Action
+from ..runtime.sim import Simulation
+from ..subject_vm import OP_LINEAR
+from ..subject_vm.config import SUBJECT_VM_TOPOLOGY_EVOLUTION_SCHEMA, SubjectVMTopologyEvolutionConfig
+from ..subject_vm.storage import ACTIVATION_PHASE_MASK, LOCAL_ELIGIBILITY_FLAG
+from .subject_vm_de_novo_static_value_selection_g3 import _alive_rows, _row_by_entity_id
+from .subject_vm_denovo_context_joint_value_formation_sg19 import Parameters as EcologyParameters, _apply_opportunities, _configured
+from .subject_vm_multiopportunity_value_system_sg15 import REPRODUCTION_PORT
+from .subject_vm_context_value_candidate_space_sg31 import (
+    CONTEXT_EDGE,
+    CONTEXT_NODE,
+    FACT_EDGE,
+    FACT_NODE,
+    READOUT_NODE,
+)
+
+STUDY_SCHEMA = "se-subject-vm-endogenous-context-value-formation-sg35-study-v1"
+ARM_SCHEMA = "se-subject-vm-endogenous-context-value-formation-sg35-arm-v1"
+DEVELOPMENT_SCHEMA = "se-subject-vm-endogenous-context-value-formation-sg35-development-v1"
+DEVELOPMENT_SEEDS = (35011, 35012)
+ARMS = ("mutation-intact", "mutation-write-cut", "mutation-fact-cut", "zero-mutation-intact")
+CONTEXT_GRID = (0.1, 0.3, 0.5, 0.7, 0.9)
+BODY_ENERGY_RATIO_PORT = 1
+EPS = 1.0e-8
+ACTION_NODES = tuple(range(len(Action)))
+PHENOTYPE_NAMES = (
+    "neutral",
+    "static-positive",
+    "static-negative",
+    "crossing-increasing",
+    "crossing-decreasing",
+    "other",
+)
+
+
+@dataclass(frozen=True)
+class DevelopmentParameters:
+    seeds: tuple[int, ...] = DEVELOPMENT_SEEDS
+    founders: int = 48
+    max_entities: int = 384
+    horizon_ticks: int = 300
+    mutation_probability: float = 0.75
+    field_mutation_probability: float = 0.65
+    gate_mutation_std: float = 0.25
+    gate_min: float = -1.5
+    gate_max: float = 1.5
+    bandwidth_mutation_std: float = 0.25
+    bandwidth_min: float = 0.25
+    bandwidth_max: float = 2.0
+    action_output_gate: float = 4.0
+    context_grid: tuple[float, ...] = CONTEXT_GRID
+
+    def validate(self) -> None:
+        if not self.seeds or len(set(self.seeds)) != len(self.seeds):
+            raise ValueError("SG-35 development seeds must be nonempty and unique")
+        if (self.founders, self.max_entities, self.horizon_ticks) != (48, 384, 300):
+            raise ValueError("SG-35 ecology scale changed")
+        if (self.mutation_probability, self.field_mutation_probability) != (0.75, 0.65):
+            raise ValueError("SG-35 must reuse SG-31 ordinary mutation exposure")
+        if (self.gate_mutation_std, self.gate_min, self.gate_max) != (0.25, -1.5, 1.5):
+            raise ValueError("SG-35 must reuse SG-31 gate mutation scale")
+        if (self.bandwidth_mutation_std, self.bandwidth_min, self.bandwidth_max) != (0.25, 0.25, 2.0):
+            raise ValueError("SG-35 must reuse SG-31 bandwidth mutation scale")
+        if self.action_output_gate != 4.0 or self.context_grid != CONTEXT_GRID:
+            raise ValueError("SG-35 action/context observer contract changed")
+
+
+def _topology_evolution(p: DevelopmentParameters, *, enabled: bool) -> SubjectVMTopologyEvolutionConfig:
+    if not enabled:
+        return SubjectVMTopologyEvolutionConfig()
+    return SubjectVMTopologyEvolutionConfig(
+        schema=SUBJECT_VM_TOPOLOGY_EVOLUTION_SCHEMA,
+        enabled=True,
+        mutation_probability=p.mutation_probability,
+        node_modulation_probability=p.field_mutation_probability,
+        edge_parameter_probability=p.field_mutation_probability,
+        gate_mutation_std=p.gate_mutation_std,
+        gate_min=p.gate_min,
+        gate_max=p.gate_max,
+        bandwidth_mutation_std=p.bandwidth_mutation_std,
+        bandwidth_min=p.bandwidth_min,
+        bandwidth_max=p.bandwidth_max,
+        max_activation_phase=1,
+        max_expressed_nodes=len(ACTION_NODES) + 3,
+        max_expressed_edges=2,
+        birth_mutation_base_cost_units=0,
+        birth_mutation_per_field_cost_units=0,
+    )
+
+
+def _configured_integrated(seed: int, p: DevelopmentParameters, *, mutate: bool) -> tuple[Any, EcologyParameters]:
+    ecology = EcologyParameters(seeds=(int(seed),))
+    ecology.validate()
+    cfg = _configured(int(seed), ecology, evolve_readout=False)
+    cfg = replace(
+        cfg,
+        subject_vm=replace(cfg.subject_vm, topology_evolution=_topology_evolution(p, enabled=mutate)),
+    )
+    validate_config(cfg)
+    return cfg, ecology
+
+
+def _configure_neutral_graph(sim: Simulation, rows: np.ndarray, p: DevelopmentParameters, *, fact_cut: bool) -> None:
+    storage = sim.subject_vm.storage
+    if storage is None or storage.node_capacity <= READOUT_NODE or storage.edge_capacity <= FACT_EDGE:
+        raise ValueError("SG-35 requires existing G0 graph capacity")
+    rows = np.asarray(rows, dtype=np.int32)
+    # Clear all inherited/bootstrap graph semantics.  The output substrate is
+    # Action-symmetric and does not privilege a correct response.
+    from .subject_vm_unified_graph_delayed_learning_g0 import _clear_graph
+    _clear_graph(storage, rows)
+
+    for node, action in zip(ACTION_NODES, tuple(Action), strict=True):
+        storage.node_expressed[rows, node] = True
+        storage.node_operator_id[rows, node] = np.uint16(OP_LINEAR)
+        storage.node_activation_phase[rows, node] = np.uint16(1)
+        storage.node_bias[rows, node] = np.float32(0.0)
+        storage.node_output_port[rows, node] = np.int16(int(action))
+        storage.node_output_gate[rows, node] = np.float32(p.action_output_gate)
+        storage.node_eligibility_gate[rows, node] = np.float32(1.0)
+        storage.node_plasticity_flags[rows, node] = np.uint8(LOCAL_ELIGIBILITY_FLAG)
+
+    storage.node_expressed[rows, CONTEXT_NODE] = True
+    storage.node_operator_id[rows, CONTEXT_NODE] = np.uint16(OP_LINEAR)
+    storage.node_activation_phase[rows, CONTEXT_NODE] = np.uint16(0)
+    storage.node_input_port[rows, CONTEXT_NODE] = np.int16(BODY_ENERGY_RATIO_PORT)
+    storage.node_input_gate[rows, CONTEXT_NODE] = np.float32(1.0)
+
+    storage.node_expressed[rows, FACT_NODE] = True
+    storage.node_operator_id[rows, FACT_NODE] = np.uint16(OP_LINEAR)
+    storage.node_activation_phase[rows, FACT_NODE] = np.uint16(0)
+    storage.node_feedback_port[rows, FACT_NODE] = np.int16(REPRODUCTION_PORT)
+    storage.node_feedback_gate[rows, FACT_NODE] = np.float32(0.0 if fact_cut else 1.0)
+
+    storage.node_expressed[rows, READOUT_NODE] = True
+    storage.node_operator_id[rows, READOUT_NODE] = np.uint16(OP_LINEAR)
+    storage.node_activation_phase[rows, READOUT_NODE] = np.uint16(1)
+
+    for edge, source in ((CONTEXT_EDGE, CONTEXT_NODE), (FACT_EDGE, FACT_NODE)):
+        storage.edge_expressed[rows, edge] = True
+        storage.edge_source[rows, edge] = np.int32(source)
+        storage.edge_target[rows, edge] = np.int32(READOUT_NODE)
+        storage.edge_forward_gate[rows, edge] = np.float32(0.0)
+        storage.edge_learned_forward_gate_delta[rows, edge] = np.float32(0.0)
+        storage.edge_delay[rows, edge] = np.uint16(0)
+        storage.edge_bandwidth[rows, edge] = np.float32(1.0)
+        storage.edge_phase_mask[rows, edge] = np.uint8(ACTIVATION_PHASE_MASK)
+        storage.edge_eligibility_gate[rows, edge] = np.float32(0.0)
+        storage.plasticity_flags[rows, edge] = np.uint8(0)
+
+    # Founder value ownership is exact neutral.  Only ordinary birth mutation
+    # may make FACT_NODE / READOUT_NODE graph-owned modulation non-zero.
+    storage.node_modulation_gate[rows, :] = np.float32(0.0)
+    storage.validate_internal()
+
+
+def _value_signature(storage: Any, row: int) -> tuple[float, ...]:
+    return (
+        float(storage.edge_forward_gate[row, CONTEXT_EDGE]),
+        float(storage.edge_bandwidth[row, CONTEXT_EDGE]),
+        float(storage.edge_forward_gate[row, FACT_EDGE]),
+        float(storage.edge_bandwidth[row, FACT_EDGE]),
+        float(storage.node_modulation_gate[row, FACT_NODE]),
+        float(storage.node_modulation_gate[row, READOUT_NODE]),
+    )
+
+
+def _modulation_curve(storage: Any, row: int, ecology: EcologyParameters, *, fact_cut: bool = False) -> np.ndarray:
+    activation_clip = float(storage.cfg.activation.activation_clip)
+    modulation_clip = float(storage.cfg.feedback_plasticity.modulation_clip)
+    fact_value = float(ecology.reproduction_cost)
+    fact_state = np.float32(0.0 if fact_cut else np.clip(fact_value, -activation_clip, activation_clip))
+    context_gate = float(storage.edge_forward_gate[row, CONTEXT_EDGE])
+    fact_gate = float(storage.edge_forward_gate[row, FACT_EDGE])
+    context_bandwidth = float(storage.edge_bandwidth[row, CONTEXT_EDGE])
+    fact_bandwidth = float(storage.edge_bandwidth[row, FACT_EDGE])
+    fact_mod = float(storage.node_modulation_gate[row, FACT_NODE])
+    readout_mod = float(storage.node_modulation_gate[row, READOUT_NODE])
+    include_readout = (not fact_cut) and fact_gate != 0.0
+    out=[]
+    for ratio in CONTEXT_GRID:
+        context_state=np.float32(np.clip(float(ratio),-activation_clip,activation_clip))
+        acc=0.0
+        acc += float(np.clip(float(context_state)*context_gate,-context_bandwidth,context_bandwidth))
+        acc += float(np.clip(float(fact_state)*fact_gate,-fact_bandwidth,fact_bandwidth))
+        readout_state=np.float32(np.clip(acc,-activation_clip,activation_clip))
+        numerator=0.0; denominator=0.0
+        if fact_mod != 0.0:
+            numerator += fact_mod*float(fact_state); denominator += abs(fact_mod)
+        if include_readout and readout_mod != 0.0:
+            numerator += readout_mod*float(readout_state); denominator += abs(readout_mod)
+        out.append(0.0 if denominator <= 0.0 else float(np.clip(numerator/denominator,-modulation_clip,modulation_clip)))
+    return np.asarray(out,dtype=np.float32)
+
+
+def _phenotype_name(curve: np.ndarray) -> str:
+    curve=np.asarray(curve,dtype=np.float64)
+    if np.all(np.abs(curve) <= EPS): return "neutral"
+    if np.all(curve > EPS): return "static-positive"
+    if np.all(curve < -EPS): return "static-negative"
+    if float(np.min(curve)) < -EPS and float(np.max(curve)) > EPS:
+        if float(curve[-1]) > float(curve[0]): return "crossing-increasing"
+        if float(curve[-1]) < float(curve[0]): return "crossing-decreasing"
+    return "other"
+
+
+def _phenotype_counts(storage: Any, rows: np.ndarray, ecology: EcologyParameters) -> dict[str,int]:
+    counts={name:0 for name in PHENOTYPE_NAMES}
+    for row in np.asarray(rows,dtype=np.int32).tolist():
+        counts[_phenotype_name(_modulation_curve(storage,int(row),ecology))]+=1
+    return counts
+
+
+def _mean_action_bias_by_phenotype(storage: Any, rows: np.ndarray, ecology: EcologyParameters) -> dict[str,dict[str,float]]:
+    values={name:{"reproduce":[],"harvest":[]} for name in PHENOTYPE_NAMES}
+    reproduce_node=int(Action.REPRODUCE); harvest_node=int(Action.HARVEST)
+    for row in np.asarray(rows,dtype=np.int32).tolist():
+        name=_phenotype_name(_modulation_curve(storage,int(row),ecology))
+        values[name]["reproduce"].append(float(storage.node_learned_bias_delta[row,reproduce_node]))
+        values[name]["harvest"].append(float(storage.node_learned_bias_delta[row,harvest_node]))
+    out={}
+    for name,pairs in values.items():
+        out[name]={k:(float(np.mean(v)) if v else 0.0) for k,v in pairs.items()}
+    return out
+
+
+def _run_arm(*, seed: int, arm: str) -> dict[str,Any]:
+    if arm not in ARMS: raise ValueError(f"unknown SG-35 arm {arm!r}")
+    mutate=not arm.startswith("zero-mutation")
+    write_cut=arm=="mutation-write-cut"
+    fact_cut=arm=="mutation-fact-cut"
+    p=DevelopmentParameters(seeds=(int(seed),)); p.validate()
+    cfg,ecology=_configured_integrated(int(seed),p,mutate=mutate)
+    sim=Simulation(cfg,Path('/tmp')/f'sg35-{seed}-{arm}',backend='cpu'); sim.freeze_genotype=True
+    initial=_alive_rows(sim)
+    sim.entities.genotype[initial]=np.float32(0.0)
+    sim.entities.energy[initial]=np.float32(ecology.initial_energy)
+    sim.entities.integrity[initial]=np.float32(1.0)
+    sim.entities.fertility[initial]=np.float32(0.0)
+    sim.entities.x[initial]=np.float32(0.5); sim.entities.y[initial]=np.float32(0.5)
+    _configure_neutral_graph(sim,initial,p,fact_cut=fact_cut)
+    storage=sim.subject_vm.storage; assert storage is not None
+    founder_counts=_phenotype_counts(storage,initial,ecology)
+    if founder_counts["neutral"] != int(initial.size): raise AssertionError("SG-35 founders must be value-neutral")
+
+    snapshots=[]; birth_counts={name:0 for name in PHENOTYPE_NAMES}; value_mutation_births=0
+    schedule_exact=True; action_counts={a.name:0 for a in Action}; successful_reproductions=0
+    for tick in range(ecology.horizon_ticks):
+        sim.tick=int(tick); _,_,ok=_apply_opportunities(sim,ecology,tick); schedule_exact &= bool(ok)
+        before={int(sim.entities.entity_id[row]):_value_signature(storage,int(row)) for row in _alive_rows(sim).tolist()}
+        sim.step()
+        intents,resolutions=sim.last_intents,sim.last_resolutions
+        if intents is not None:
+            for action in np.asarray(intents.action,dtype=np.int16).tolist(): action_counts[Action(int(action)).name]+=1
+        if intents is not None and resolutions is not None:
+            actions=np.asarray(intents.action,dtype=np.int16); success=np.asarray(resolutions.success,dtype=bool)
+            successful_reproductions += int(np.count_nonzero((actions==int(Action.REPRODUCE)) & success))
+        after=_row_by_entity_id(sim); plan=sim.last_birth_allocation
+        for parent_id,child_id in zip(np.asarray(plan.requests.parent_entity_ids,dtype=np.uint64).tolist(),np.asarray(plan.offspring_entity_ids,dtype=np.uint64).tolist(),strict=True):
+            row=after.get(int(child_id)); parent_sig=before.get(int(parent_id))
+            if row is None or parent_sig is None: continue
+            child_sig=_value_signature(storage,int(row))
+            if any(abs(a-b)>EPS for a,b in zip(parent_sig,child_sig,strict=True)): value_mutation_births+=1
+            birth_counts[_phenotype_name(_modulation_curve(storage,int(row),ecology))]+=1
+        if write_cut:
+            alive=_alive_rows(sim)
+            storage.node_learned_bias_delta[alive]=np.float32(0.0)
+            storage.edge_learned_forward_gate_delta[alive]=np.float32(0.0)
+        if (tick+1)%50==0:
+            alive=_alive_rows(sim)
+            snapshots.append({"tick":tick+1,"alive":int(alive.size),"phenotypes":_phenotype_counts(storage,alive,ecology)})
+
+    alive=_alive_rows(sim); final_counts=_phenotype_counts(storage,alive,ecology)
+    all_node_learned=storage.node_learned_bias_delta[alive].astype(np.float64)
+    max_abs_learned=float(np.max(np.abs(all_node_learned),initial=0.0))
+    fact_cut_curves_zero=True
+    if fact_cut:
+        for row in alive.tolist():
+            fact_cut_curves_zero &= bool(np.all(np.abs(_modulation_curve(storage,int(row),ecology,fact_cut=True))<=EPS))
+    accounting=asdict(sim.subject_vm.topology_evolution_accounting)
+    forbidden=("node_expression_mutations","node_operator_mutations","node_phase_mutations","node_input_mutations","node_output_mutations","node_retention_mutations","edge_expression_mutations","edge_routing_mutations")
+    return {
+        "schema":ARM_SCHEMA,"seed":int(seed),"arm":arm,"parameters":asdict(p),
+        "mutation_enabled":bool(mutate),"write_cut":bool(write_cut),"fact_path_cut":bool(fact_cut),
+        "founder_value_ownership_zero":founder_counts["neutral"]==int(initial.size),
+        "correct_sign_used":False,"correct_action_used":False,"observer_output_enters_subject_path":False,
+        "action_substrate_symmetric":True,"only_value_edges_expressed":True,
+        "schedule_exact":bool(schedule_exact),"final_alive":int(alive.size),"total_births":int(sim.total_births),"total_deaths":int(sim.total_deaths),
+        "successful_reproductions":int(successful_reproductions),"action_counts":action_counts,
+        "founder_phenotypes":founder_counts,"birth_phenotypes":birth_counts,"final_phenotypes":final_counts,"snapshots":snapshots,
+        "value_structure_mutation_births":int(value_mutation_births),"topology_accounting":accounting,
+        "forbidden_mutation_fields_zero":bool(all(int(accounting[name])==0 for name in forbidden)),
+        "final_action_learned_bias_abs_max":max_abs_learned,
+        "final_action_bias_by_phenotype":_mean_action_bias_by_phenotype(storage,alive,ecology),
+        "write_cut_retained_learning_zero":bool((not write_cut) or max_abs_learned<=1.0e-12),
+        "fact_cut_modulation_curve_zero":bool((not fact_cut) or fact_cut_curves_zero),
+        "shared_runtime_changed":False,
+    }
+
+
+def _worker(job:tuple[int,str])->tuple[int,str,dict[str,Any]]:
+    seed,arm=job; return int(seed),str(arm),_run_arm(seed=int(seed),arm=str(arm))
+
+
+def run_development(*, output_root:str|Path, max_workers:int, overwrite:bool=False)->dict[str,Any]:
+    p=DevelopmentParameters(); p.validate(); root=Path(output_root); arms_dir=root/'arms'; arms_dir.mkdir(parents=True,exist_ok=True)
+    jobs=[]; completed=[]
+    for seed in p.seeds:
+        for arm in ARMS:
+            path=arms_dir/f'seed_{seed}__{arm}.json'
+            if path.is_file() and not overwrite:
+                try:
+                    d=json.loads(path.read_text(encoding='utf-8'))
+                    if d.get('schema')==ARM_SCHEMA and int(d.get('seed',-1))==seed and d.get('arm')==arm:
+                        completed.append(path.name); continue
+                except Exception: pass
+            jobs.append((seed,arm))
+    if jobs:
+        workers=max(1,min(int(max_workers),len(jobs)))
+        with ProcessPoolExecutor(max_workers=workers,mp_context=mp.get_context('spawn')) as pool:
+            futs={pool.submit(_worker,j):j for j in jobs}
+            for fut in as_completed(futs):
+                seed,arm,payload=fut.result(); path=arms_dir/f'seed_{seed}__{arm}.json'; tmp=path.with_suffix('.json.tmp'); tmp.write_text(json.dumps(payload,ensure_ascii=False,indent=2),encoding='utf-8'); tmp.replace(path); completed.append(path.name)
+                print(json.dumps({"seed":seed,"arm":arm,"completed":len(completed),"total":len(p.seeds)*len(ARMS)},ensure_ascii=False),flush=True)
+    return assemble_development(arm_dir=arms_dir,output=root/'sg35_development_report.json')
+
+
+def assemble_development(*, arm_dir:str|Path, output:str|Path)->dict[str,Any]:
+    p=DevelopmentParameters(); root=Path(arm_dir); sources=[]
+    for seed in p.seeds:
+        arms={}
+        for arm in ARMS:
+            d=json.loads((root/f'seed_{seed}__{arm}.json').read_text(encoding='utf-8'))
+            if d.get('schema')!=ARM_SCHEMA or int(d.get('seed',-1))!=seed or d.get('arm')!=arm: raise ValueError('SG-35 arm identity mismatch')
+            arms[arm]=d
+        sources.append({"seed":int(seed),"arms":arms})
+    report={
+        "schema":DEVELOPMENT_SCHEMA,"formal":False,"parameters":asdict(p),"sources":sources,
+        "claim_boundary":"development only; neutral founder + ordinary generic value-structure birth mutation + existing lifetime learning + ordinary lifecycle selection; no phenotype is designated correct",
+    }
+    Path(output).parent.mkdir(parents=True,exist_ok=True); Path(output).write_text(json.dumps(report,ensure_ascii=False,indent=2),encoding='utf-8'); return report
+
+
+def main()->None:
+    ap=argparse.ArgumentParser(); sub=ap.add_subparsers(dest='cmd',required=True)
+    run=sub.add_parser('run-development'); run.add_argument('--output-root',required=True); run.add_argument('--max-workers',type=int,required=True); run.add_argument('--overwrite',action='store_true')
+    ass=sub.add_parser('assemble-development'); ass.add_argument('--arm-dir',required=True); ass.add_argument('--output',required=True)
+    args=ap.parse_args()
+    if args.cmd=='run-development': print(json.dumps(run_development(output_root=args.output_root,max_workers=args.max_workers,overwrite=args.overwrite),ensure_ascii=False,indent=2))
+    else: print(json.dumps(assemble_development(arm_dir=args.arm_dir,output=args.output),ensure_ascii=False,indent=2))
+
+if __name__=='__main__': main()
