@@ -54,6 +54,9 @@ STUDY_SCHEMA = "se-subject-vm-endogenous-context-value-formation-sg35-study-v1"
 ARM_SCHEMA = "se-subject-vm-endogenous-context-value-formation-sg35-arm-v1"
 DEVELOPMENT_SCHEMA = "se-subject-vm-endogenous-context-value-formation-sg35-development-v1"
 DEVELOPMENT_SEEDS = (35011, 35012)
+LONG_HORIZON_DEVELOPMENT_SEEDS = (35111, 35112)
+LONG_HORIZON_TICKS = 500
+LONG_HORIZON_DEVELOPMENT_SCHEMA = "se-subject-vm-endogenous-context-value-formation-sg35-long-development-v1"
 ARMS = ("mutation-intact", "mutation-write-cut", "mutation-fact-cut", "zero-mutation-intact")
 CONTEXT_GRID = (0.1, 0.3, 0.5, 0.7, 0.9)
 BODY_ENERGY_RATIO_PORT = 1
@@ -87,18 +90,28 @@ class DevelopmentParameters:
     context_grid: tuple[float, ...] = CONTEXT_GRID
 
     def validate(self) -> None:
-        if not self.seeds or len(set(self.seeds)) != len(self.seeds):
-            raise ValueError("SG-35 development seeds must be nonempty and unique")
-        if (self.founders, self.max_entities, self.horizon_ticks) != (48, 384, 300):
-            raise ValueError("SG-35 ecology scale changed")
-        if (self.mutation_probability, self.field_mutation_probability) != (0.75, 0.65):
-            raise ValueError("SG-35 must reuse SG-31 ordinary mutation exposure")
-        if (self.gate_mutation_std, self.gate_min, self.gate_max) != (0.25, -1.5, 1.5):
-            raise ValueError("SG-35 must reuse SG-31 gate mutation scale")
-        if (self.bandwidth_mutation_std, self.bandwidth_min, self.bandwidth_max) != (0.25, 0.25, 2.0):
-            raise ValueError("SG-35 must reuse SG-31 bandwidth mutation scale")
-        if self.action_output_gate != 4.0 or self.context_grid != CONTEXT_GRID:
-            raise ValueError("SG-35 action/context observer contract changed")
+        _validate_parameters(self, expected_horizon_ticks=300)
+
+
+def _validate_parameters(p: DevelopmentParameters, *, expected_horizon_ticks: int) -> None:
+    if not p.seeds or len(set(p.seeds)) != len(p.seeds):
+        raise ValueError("SG-35 development seeds must be nonempty and unique")
+    if (p.founders, p.max_entities, p.horizon_ticks) != (48, 384, int(expected_horizon_ticks)):
+        raise ValueError("SG-35 ecology scale/horizon changed")
+    if (p.mutation_probability, p.field_mutation_probability) != (0.75, 0.65):
+        raise ValueError("SG-35 must reuse SG-31 ordinary mutation exposure")
+    if (p.gate_mutation_std, p.gate_min, p.gate_max) != (0.25, -1.5, 1.5):
+        raise ValueError("SG-35 must reuse SG-31 gate mutation scale")
+    if (p.bandwidth_mutation_std, p.bandwidth_min, p.bandwidth_max) != (0.25, 0.25, 2.0):
+        raise ValueError("SG-35 must reuse SG-31 bandwidth mutation scale")
+    if p.action_output_gate != 4.0 or p.context_grid != CONTEXT_GRID:
+        raise ValueError("SG-35 action/context observer contract changed")
+
+
+def _long_horizon_parameters(*, seeds: tuple[int, ...] = LONG_HORIZON_DEVELOPMENT_SEEDS) -> DevelopmentParameters:
+    p=replace(DevelopmentParameters(), seeds=tuple(int(v) for v in seeds), horizon_ticks=LONG_HORIZON_TICKS)
+    _validate_parameters(p, expected_horizon_ticks=LONG_HORIZON_TICKS)
+    return p
 
 
 def _topology_evolution(p: DevelopmentParameters, *, enabled: bool) -> SubjectVMTopologyEvolutionConfig:
@@ -260,12 +273,12 @@ def _mean_action_bias_by_phenotype(storage: Any, rows: np.ndarray, ecology: Ecol
     return out
 
 
-def _run_arm(*, seed: int, arm: str) -> dict[str,Any]:
+def _run_arm_with_parameters(*, seed: int, arm: str, p: DevelopmentParameters, expected_horizon_ticks: int) -> dict[str,Any]:
     if arm not in ARMS: raise ValueError(f"unknown SG-35 arm {arm!r}")
     mutate=not arm.startswith("zero-mutation")
     write_cut=arm=="mutation-write-cut"
     fact_cut=arm=="mutation-fact-cut"
-    p=DevelopmentParameters(seeds=(int(seed),)); p.validate()
+    _validate_parameters(p, expected_horizon_ticks=expected_horizon_ticks)
     cfg,ecology=_configured_integrated(int(seed),p,mutate=mutate)
     sim=Simulation(cfg,Path('/tmp')/f'sg35-{seed}-{arm}',backend='cpu'); sim.freeze_genotype=True
     initial=_alive_rows(sim)
@@ -378,6 +391,16 @@ def _run_arm(*, seed: int, arm: str) -> dict[str,Any]:
     }
 
 
+def _run_arm(*, seed: int, arm: str) -> dict[str,Any]:
+    p=DevelopmentParameters(seeds=(int(seed),)); p.validate()
+    return _run_arm_with_parameters(seed=int(seed),arm=str(arm),p=p,expected_horizon_ticks=300)
+
+
+def _run_long_arm(*, seed: int, arm: str) -> dict[str,Any]:
+    p=_long_horizon_parameters(seeds=(int(seed),))
+    return _run_arm_with_parameters(seed=int(seed),arm=str(arm),p=p,expected_horizon_ticks=LONG_HORIZON_TICKS)
+
+
 def _worker(job:tuple[int,str])->tuple[int,str,dict[str,Any]]:
     seed,arm=job; return int(seed),str(arm),_run_arm(seed=int(seed),arm=str(arm))
 
@@ -421,12 +444,63 @@ def assemble_development(*, arm_dir:str|Path, output:str|Path)->dict[str,Any]:
     Path(output).parent.mkdir(parents=True,exist_ok=True); Path(output).write_text(json.dumps(report,ensure_ascii=False,indent=2),encoding='utf-8'); return report
 
 
+def _long_worker(job:tuple[int,str])->tuple[int,str,dict[str,Any]]:
+    seed,arm=job; return int(seed),str(arm),_run_long_arm(seed=int(seed),arm=str(arm))
+
+
+def run_long_development(*, output_root:str|Path, max_workers:int, overwrite:bool=False)->dict[str,Any]:
+    p=_long_horizon_parameters(); root=Path(output_root); arms_dir=root/'arms'; arms_dir.mkdir(parents=True,exist_ok=True)
+    jobs=[]; completed=[]
+    for seed in p.seeds:
+        for arm in ARMS:
+            path=arms_dir/f'seed_{seed}__{arm}.json'
+            if path.is_file() and not overwrite:
+                try:
+                    d=json.loads(path.read_text(encoding='utf-8'))
+                    if d.get('schema')==ARM_SCHEMA and int(d.get('seed',-1))==seed and d.get('arm')==arm and int(d.get('parameters',{}).get('horizon_ticks',-1))==LONG_HORIZON_TICKS:
+                        completed.append(path.name); continue
+                except Exception: pass
+            jobs.append((seed,arm))
+    if jobs:
+        workers=max(1,min(int(max_workers),len(jobs)))
+        if workers==1:
+            iterator=(_long_worker(j) for j in jobs)
+            for seed,arm,payload in iterator:
+                path=arms_dir/f'seed_{seed}__{arm}.json'; tmp=path.with_suffix('.json.tmp'); tmp.write_text(json.dumps(payload,ensure_ascii=False,indent=2),encoding='utf-8'); tmp.replace(path); completed.append(path.name)
+                print(json.dumps({'seed':seed,'arm':arm,'completed':len(completed),'total':len(p.seeds)*len(ARMS)},ensure_ascii=False),flush=True)
+        else:
+            with ProcessPoolExecutor(max_workers=workers,mp_context=mp.get_context('spawn')) as pool:
+                futs={pool.submit(_long_worker,j):j for j in jobs}
+                for fut in as_completed(futs):
+                    seed,arm,payload=fut.result(); path=arms_dir/f'seed_{seed}__{arm}.json'; tmp=path.with_suffix('.json.tmp'); tmp.write_text(json.dumps(payload,ensure_ascii=False,indent=2),encoding='utf-8'); tmp.replace(path); completed.append(path.name)
+                    print(json.dumps({'seed':seed,'arm':arm,'completed':len(completed),'total':len(p.seeds)*len(ARMS)},ensure_ascii=False),flush=True)
+    return assemble_long_development(arm_dir=arms_dir,output=root/'sg35_long_development_report.json')
+
+
+def assemble_long_development(*, arm_dir:str|Path, output:str|Path)->dict[str,Any]:
+    p=_long_horizon_parameters(); root=Path(arm_dir); sources=[]
+    for seed in p.seeds:
+        arms={}
+        for arm in ARMS:
+            d=json.loads((root/f'seed_{seed}__{arm}.json').read_text(encoding='utf-8'))
+            if d.get('schema')!=ARM_SCHEMA or int(d.get('seed',-1))!=seed or d.get('arm')!=arm or int(d.get('parameters',{}).get('horizon_ticks',-1))!=LONG_HORIZON_TICKS:
+                raise ValueError('SG-35 long-horizon arm identity mismatch')
+            arms[arm]=d
+        sources.append({'seed':int(seed),'arms':arms})
+    report={'schema':LONG_HORIZON_DEVELOPMENT_SCHEMA,'formal':False,'parameters':asdict(p),'sources':sources,'claim_boundary':'long-horizon development only; same neutral founder / mutation / world / learning owners as frozen 300-tick SG-35, horizon increased only to improve ordinary mutant lifetime feedback exposure; no phenotype is designated correct'}
+    Path(output).parent.mkdir(parents=True,exist_ok=True); Path(output).write_text(json.dumps(report,ensure_ascii=False,indent=2),encoding='utf-8'); return report
+
+
 def main()->None:
     ap=argparse.ArgumentParser(); sub=ap.add_subparsers(dest='cmd',required=True)
     run=sub.add_parser('run-development'); run.add_argument('--output-root',required=True); run.add_argument('--max-workers',type=int,required=True); run.add_argument('--overwrite',action='store_true')
     ass=sub.add_parser('assemble-development'); ass.add_argument('--arm-dir',required=True); ass.add_argument('--output',required=True)
+    lrun=sub.add_parser('run-long-development'); lrun.add_argument('--output-root',required=True); lrun.add_argument('--max-workers',type=int,required=True); lrun.add_argument('--overwrite',action='store_true')
+    lass=sub.add_parser('assemble-long-development'); lass.add_argument('--arm-dir',required=True); lass.add_argument('--output',required=True)
     args=ap.parse_args()
     if args.cmd=='run-development': print(json.dumps(run_development(output_root=args.output_root,max_workers=args.max_workers,overwrite=args.overwrite),ensure_ascii=False,indent=2))
-    else: print(json.dumps(assemble_development(arm_dir=args.arm_dir,output=args.output),ensure_ascii=False,indent=2))
+    elif args.cmd=='assemble-development': print(json.dumps(assemble_development(arm_dir=args.arm_dir,output=args.output),ensure_ascii=False,indent=2))
+    elif args.cmd=='run-long-development': print(json.dumps(run_long_development(output_root=args.output_root,max_workers=args.max_workers,overwrite=args.overwrite),ensure_ascii=False,indent=2))
+    else: print(json.dumps(assemble_long_development(arm_dir=args.arm_dir,output=args.output),ensure_ascii=False,indent=2))
 
 if __name__=='__main__': main()

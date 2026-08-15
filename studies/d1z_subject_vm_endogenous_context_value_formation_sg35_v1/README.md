@@ -29,3 +29,17 @@ Development 只检查 mutation supply、结构/shortcut control、phenotype expo
 状态：`DEVELOPMENT-DIAGNOSTIC-SPARSE-EFFECTIVE-MUTANT-EXPERIENCE`，不是 formal negative。两个 intact source 都有 ordinary non-neutral mutation supply，但只有 `2 / 1` 个 unique non-neutral entity 实际得到 reproduction feedback；一旦 routed，`4/4` 与 `1/1` event 均产生 graph-owned modulation + plasticity write。fact-cut 全0，write-cut retained learning全0，zero-mutation保持 neutral。观察到的 non-neutral parent births 对 parent phenotype 保持率为1.0。
 
 因此下一步不调 mutation/value/reward；用新 development seeds 在完全相同 ecology/opportunity 下延长到 **500 tick**，只增加 ordinary mutant 的有效 lifetime experience。正式 winner/gate 仍未冻结。
+
+## 500-tick long-development preregistration
+
+为只增加 ordinary mutant 的实际 lifetime experience，而不改变 selection semantics，第二阶段 development 冻结为：
+
+- independent seeds：`35111, 35112`（不复用已经观察过的 35011/35012）；
+- horizon：`500` tick；
+- founders/max entities：仍为 `48/384`；
+- opportunity schedule、resource budget、maintenance、reproduction threshold/cost 全不变；
+- topology mutation probability / field probability / gate-bandwidth scale 全不变；
+- arms仍为 `mutation-intact / mutation-write-cut / mutation-fact-cut / zero-mutation-intact`；
+- exposure/parent→child transition 全是 observer-only。
+
+选择500 tick的唯一用途是 development exposure：300-tick frozen result只有2/1个 unique non-neutral entity获得feedback；project-external viability smoke显示延长经验可增加 routed/write event，而继续机械延长到800～1000 tick会在部分 neutral-value world引入总体 population decline。因此不以更长 horizon 或某 phenotype领先追门。formal qualification threshold/winner仍未冻结。

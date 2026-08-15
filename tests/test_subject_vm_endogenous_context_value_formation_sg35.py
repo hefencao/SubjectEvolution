@@ -75,3 +75,20 @@ def test_sg35_frozen_300tick_development_is_sparse_exposure_diagnostic() -> None
         assert cut["write_cut_retained_learning_zero"] is True
         assert zero["birth_phenotypes"]["neutral"] == zero["total_births"]
         assert sum(zero["birth_phenotypes"][k] for k in PHENOTYPE_NAMES if k != "neutral") == 0
+
+
+def test_sg35_long_horizon_development_changes_only_seed_and_horizon_contract() -> None:
+    from dataclasses import asdict
+    from se.experiments.subject_vm_endogenous_context_value_formation_sg35 import (
+        LONG_HORIZON_DEVELOPMENT_SEEDS,
+        LONG_HORIZON_TICKS,
+        _long_horizon_parameters,
+    )
+    assert LONG_HORIZON_DEVELOPMENT_SEEDS == (35111,35112)
+    assert LONG_HORIZON_TICKS == 500
+    base=asdict(DevelopmentParameters())
+    long=asdict(_long_horizon_parameters())
+    assert long.pop("seeds") == LONG_HORIZON_DEVELOPMENT_SEEDS
+    assert long.pop("horizon_ticks") == LONG_HORIZON_TICKS
+    base.pop("seeds"); base.pop("horizon_ticks")
+    assert long == base
