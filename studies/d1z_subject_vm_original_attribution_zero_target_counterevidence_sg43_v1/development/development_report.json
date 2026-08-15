@@ -1,0 +1,77 @@
+{
+  "schema": "se-subject-vm-original-attribution-zero-target-counterevidence-sg43-development-v1",
+  "status": "DEVELOPMENT-COMPLETE-NO-FORMAL-CLAIM",
+  "seeds": [
+    43101,
+    43102
+  ],
+  "training_episodes": 192,
+  "worlds": [
+    "exposure-causal",
+    "defense-causal"
+  ],
+  "recodings": [
+    "rest-contained",
+    "signal-contained"
+  ],
+  "schemes": [
+    "fixed-step",
+    "inverse-sqrt-feedback-count",
+    "zero-target-eligibility-counterevidence"
+  ],
+  "record_count": 24,
+  "summaries": [
+    {
+      "scheme": "fixed-step",
+      "combination_count": 8,
+      "mean_absolute_noncausal_edge_alignment": 0.1861119514796883,
+      "mean_absolute_noncausal_physical_gain": 0.26041666666666663,
+      "mean_causal_edge_alignment": 0.6421741954982281,
+      "mean_causal_physical_gain": 0.4635416666666667,
+      "causal_gain_floor_pass_count": 8,
+      "causal_edge_floor_pass_count": 8,
+      "noncausal_gain_bound_pass_count": 2,
+      "attribution_margin_pass_count": 6,
+      "all_four_core_pass_count": 2,
+      "pre_delayed_write_exact_count": 8
+    },
+    {
+      "scheme": "inverse-sqrt-feedback-count",
+      "combination_count": 8,
+      "mean_absolute_noncausal_edge_alignment": 0.04391754593234509,
+      "mean_absolute_noncausal_physical_gain": 0.09895833333333333,
+      "mean_causal_edge_alignment": 0.29317469149827957,
+      "mean_causal_physical_gain": 0.4010416666666667,
+      "causal_gain_floor_pass_count": 8,
+      "causal_edge_floor_pass_count": 7,
+      "noncausal_gain_bound_pass_count": 6,
+      "attribution_margin_pass_count": 8,
+      "all_four_core_pass_count": 5,
+      "pre_delayed_write_exact_count": 8
+    },
+    {
+      "scheme": "zero-target-eligibility-counterevidence",
+      "combination_count": 8,
+      "mean_absolute_noncausal_edge_alignment": 0.01742648213253911,
+      "mean_absolute_noncausal_physical_gain": 0.031249999999999993,
+      "mean_causal_edge_alignment": 0.5886474661529064,
+      "mean_causal_physical_gain": 0.4635416666666667,
+      "causal_gain_floor_pass_count": 8,
+      "causal_edge_floor_pass_count": 8,
+      "noncausal_gain_bound_pass_count": 8,
+      "attribution_margin_pass_count": 8,
+      "all_four_core_pass_count": 8,
+      "pre_delayed_write_exact_count": 8
+    }
+  ],
+  "formal_authorization_preregistered_condition_met": true,
+  "claim_boundary": {
+    "new_hypothesis": "explicit zero-modulation feedback opportunities provide local eligibility-conditioned counterevidence against retained associations",
+    "new_tunable_parameter_added": false,
+    "threshold_tuned_from_prior_formal": false,
+    "shared_runtime_changed": false,
+    "production_rule_qualified": false,
+    "sg38_verdict_changed": false
+  },
+  "study_sha256": "ffe8ae559e49c0393c03ba2e1f316d1f792231d7e9d6d7af731643642bfeef1d"
+}

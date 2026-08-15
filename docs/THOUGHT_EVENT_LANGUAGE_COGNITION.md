@@ -218,6 +218,14 @@ lineage cap、near-duplicate suppression、多 head、temperature、stochastic r
 
 后续是否需要 multi-history、多头、retention promotion 或更复杂 addressing，必须由独立能力边界证据打开，不按 T 编号自动推进。
 
+## 4.0 当前归因阶段与后续预测/泛化阶段的边界
+
+当前阶段先验证**现有 Subject Graph 的 ThoughtEvent 归因能力边界**，不为了归因 benchmark 增加显式预测层或新的拓扑机制。实验中的“归因到哪个 ThoughtEvent/哪一层”是 observer 对分布式内部 credit 的 relative/dominant readout；主体内部允许多个 ThoughtEvent token、retained graph pattern同时拥有不同权重，并共同参与后续 value/context→Action routing。
+
+因此 secondary historical contribution非零不自动等于错误；更关键的是，当 world 的 causal structure改变时，内部相对权重和行为贡献是否相应重排，以及 intervention 是否显示更相关历史表示具有更大的功能贡献。
+
+显式 prediction representation 暂不加入当前 ATTR 阶段。它与跨任务泛化、可复用中间表示以及 topology growth/pruning/rewiring 高度耦合，后续应在“泛化学习 + 拓扑结构”阶段统一设计，而不是为了当前抢夺实验过门提前加入。详细阶段authority见 `docs/迭代/v0.193_归因能力边界与预测泛化阶段分层.md`。
+
 ## 4.1 原始分层归因显化基准
 
 ThoughtEvent 能力研究长期保留一个不可由 surrogate task 替代的物理显化基准：

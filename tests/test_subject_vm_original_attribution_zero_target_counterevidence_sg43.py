@@ -28,3 +28,21 @@ def test_sg43_local_runner_has_no_resume_or_stderr_pipe() -> None:
     assert 'stderr=log_handle' in source
     assert 'stderr=subprocess.PIPE' not in source
     assert 'tempfile.mkdtemp' in source
+
+
+def test_sg43_frozen_development_is_legacy_exclusivity_diagnostic_only() -> None:
+    import json
+    report = json.loads(Path(
+        'studies/d1z_subject_vm_original_attribution_zero_target_counterevidence_sg43_v1/development/development_report.json'
+    ).read_text(encoding='utf-8'))
+    assert report['record_count'] == 24
+    assert report['formal_authorization_preregistered_condition_met'] is True
+    review = Path(
+        'studies/d1z_subject_vm_original_attribution_zero_target_counterevidence_sg43_v1/development/SEMANTIC_REVIEW.md'
+    ).read_text(encoding='utf-8')
+    assert 'authorization **暂停**' in review
+    assert '不授权 SG-43 formal' in review
+    stage = Path('docs/迭代/v0.193_归因能力边界与预测泛化阶段分层.md').read_text(encoding='utf-8')
+    assert '当前 ATTR 阶段的目标不是把网络改成某个 benchmark 的最优形态' in stage
+    assert '显式 prediction layer 暂不进入 ATTR-01' in stage
+    assert 'secondary cause 非零不自动等于串扰' in stage
