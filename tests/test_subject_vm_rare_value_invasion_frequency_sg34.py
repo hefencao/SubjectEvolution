@@ -61,3 +61,35 @@ def test_sg34_replicated_rare_exposure_covers_frozen_eight_founder_set() -> None
     assert by_seed[34001]["total_focal_births"] == 34
     assert by_seed[34002]["exposed_placement_count"] == 8
     assert by_seed[34002]["total_focal_births"] == 67
+
+
+def _synthetic_source(seed: int, pos_birth: float, neg_birth: float, pos_final: float, neg_final: float, freq_final: float, freq_conv: float):
+    return {
+        "seed": seed,
+        "structural_health": True,
+        "founder_union_equals_sg32_focal_set": True,
+        "neutral_exposed_placement_count": 8,
+        "rare_aggregate": {
+            "positive_birth_effect": pos_birth,
+            "negative_birth_effect": neg_birth,
+            "positive_vs_negative_birth_effect": pos_birth-neg_birth,
+            "positive_final_effect": pos_final,
+            "negative_final_effect": neg_final,
+            "positive_vs_negative_final_effect": pos_final-neg_final,
+        },
+        "frequency_comparison": {
+            "positive_final_frequency_gain": freq_final,
+            "positive_post_birth_conversion_frequency_gain": freq_conv,
+        },
+    }
+
+
+def test_sg34_gate_reuses_directional_and_mean_strength_for_rare_ordering() -> None:
+    from se.experiments.subject_vm_rare_value_invasion_frequency_sg34 import _gate
+    values=[0.2]*6+[-0.05]*2
+    g=_gate(values,minimum_directional_sources=6,minimum_mean_log_effect=0.10)
+    assert g["positive_source_count"] == 6
+    assert g["passed"] is True
+    weak=_gate([0.11]*6+[-0.11]*2,minimum_directional_sources=6,minimum_mean_log_effect=0.10)
+    assert weak["positive_source_count"] == 6
+    assert weak["passed"] is False

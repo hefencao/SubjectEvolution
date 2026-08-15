@@ -28,3 +28,16 @@ Development 使用 `static-positive-rare / neutral-rare-sham / static-negative-r
 - seed `34002`: exposed placements `8/8`，total focal births `67`。
 
 因此下一 formal 可在每个 source 对 8 个 founder分别运行 `static-positive / neutral / static-negative` 三臂并先做 placement 内 paired effect，再聚合为 source-level rare invasion score。formal 可与 frozen SG-32 同 seed 的 8/48 standing score直接比较，因为 founder identity set相同、唯一科学差异是同时出现频率。
+
+## Formal gate（结果前冻结）
+
+Formal 复用 SG-32 的 **同一 8 个 source seed** 和同一 8-founder identity set，但每个 source 把 8 founder 分成 `placement=0..7` 八个独立 1/48 worlds。每个 placement 跑 `static-positive / neutral / static-negative` 三臂，先 placement 内配对，再对8 placement取 source-level mean。
+
+qualification 不从 SG-34 development 调参，继续复用 `6/8 source + mean log effect >=0.10`：
+
+1. neutral baseline 每 source 至少 6/8 rare placements 有 focal birth exposure，且 8 个 rare founder union exact 等于 frozen SG-32 focal set；
+2. rare proximal ordering 分别要求 `positive>neutral`、`neutral>negative`、`positive>negative` 都过同一门；
+3. rare final-lineage ordering也要求同样三对都过门；
+4. frequency attribution 只看 positive conversion probe：`rare final effect - frozen 8/48 final effect` 与 `(rare final-birth conversion) - (standing final-birth conversion)` 两项都须过 `6/8 + 0.10` 才资格 negative frequency-dependent conversion。
+
+rare final ordering通过只说明 mutation-like rare lineage存在可筛选 gradient；不把 static-positive 晋升为 correct value。frequency attribution通过也只定位 selection conversion owner，不资格 evolved value 或 mutation+selection integration。
