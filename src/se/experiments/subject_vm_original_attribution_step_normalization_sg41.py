@@ -21,6 +21,7 @@ import numpy as np
 
 from . import subject_vm_original_thought_attribution_sg38 as sg38
 from .subject_vm_original_attribution_experience_sg39 import ExperienceParameters
+from .subject_vm_controlled_value_temporal_attribution_sg30 import Parameters as SG30Parameters
 from .subject_vm_short_paired_study import _canonical_sha256, _write_json
 
 RECORD_SCHEMA="se-subject-vm-original-attribution-step-normalization-sg41-record-v1"
@@ -73,7 +74,7 @@ def run_record(*,seed:int,world:str,recoding:str,scheme:str,runtime_dir:Path,epi
     finally:
         sg38._feedback_step=original
     if scheme == "fixed-step":
-        trace=[{"feedback_count":float(i),"factor":1.0,"base_step_scale":float(p.plasticity_step_scale),"effective_step_scale":float(p.plasticity_step_scale),"modulation":float(ep["feedback"]["modulation"]),"applied_l1_delta":float(ep["feedback"]["applied_l1_delta"])} for i,ep in enumerate(record["episodes"],1)]
+        trace=[{"feedback_count":float(i),"factor":1.0,"base_step_scale":float(SG30Parameters().plasticity_step_scale),"effective_step_scale":float(SG30Parameters().plasticity_step_scale),"modulation":float(ep["feedback"]["modulation"]),"applied_l1_delta":float(ep["feedback"]["applied_l1_delta"])} for i,ep in enumerate(record["episodes"],1)]
     return {
         "schema":RECORD_SCHEMA,"seed":int(seed),"world":world,"recoding":recoding,"scheme":scheme,"training_episodes":int(episodes),
         "sg38_record":record,"step_trace":trace,
