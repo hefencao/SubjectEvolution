@@ -45,14 +45,17 @@ FORMAL_ASSESSMENT_SCHEMA = "se-subject-vm-rare-value-invasion-frequency-sg34-for
 TARGET_SCHEMA = "se-subject-vm-rare-value-invasion-frequency-sg34-target-v1"
 DEVELOPMENT_SEEDS = (34001, 34002)
 RARE_FOCAL_COUNT = 1
+RARE_PLACEMENTS = tuple(range(8))
 ARMS = ("static-positive-rare", "neutral-rare-sham", "static-negative-rare")
 
 
-def _rare_focal_entities(entity_ids: np.ndarray, seed: int) -> set[int]:
+def _rare_focal_entities(entity_ids: np.ndarray, seed: int, placement_index: int = 0) -> set[int]:
+    if int(placement_index) not in RARE_PLACEMENTS:
+        raise ValueError(f"SG-34 placement_index must be one of {RARE_PLACEMENTS}")
     ids = np.asarray(entity_ids, dtype=np.uint64).copy()
     rng = np.random.default_rng(np.uint64(seed) ^ np.uint64(FOCAL_ASSIGNMENT_XOR))
     rng.shuffle(ids)
-    return {int(ids[0])}
+    return {int(ids[int(placement_index)])}
 
 
 def _arm_contract(arm: str) -> tuple[str, bool]:
@@ -80,7 +83,7 @@ def _structural_health(arm: dict[str, Any]) -> bool:
     )
 
 
-def _run_arm(*, seed: int, arm: str) -> dict[str, Any]:
+def _run_arm(*, seed: int, arm: str, placement_index: int = 0) -> dict[str, Any]:
     candidate, modulation_cut = _arm_contract(arm)
     p = Parameters(seeds=(int(seed),))
     p.validate()
@@ -95,7 +98,7 @@ def _run_arm(*, seed: int, arm: str) -> dict[str, Any]:
     sim.entities.x[initial] = np.float32(0.5)
     sim.entities.y[initial] = np.float32(0.5)
     founder_ids = np.asarray(sim.entities.entity_id[initial], dtype=np.uint64)
-    focal_ids = _rare_focal_entities(founder_ids, int(seed))
+    focal_ids = _rare_focal_entities(founder_ids, int(seed), int(placement_index))
     sg32_focal_ids = _focal_entities(founder_ids, int(seed))
     if not focal_ids.issubset(sg32_focal_ids):
         raise RuntimeError("SG-34 rare focal founder must be nested inside frozen SG-32 focal assignment")
@@ -191,6 +194,7 @@ def _run_arm(*, seed: int, arm: str) -> dict[str, Any]:
         "modulation_cut": bool(modulation_cut),
         "parameters": asdict(p),
         "rare_focal_count": RARE_FOCAL_COUNT,
+        "placement_index": int(placement_index),
         "founders": {"focal": RARE_FOCAL_COUNT, "resident": int(p.founders - RARE_FOCAL_COUNT)},
         "focal_founder_entity_ids": sorted(focal_ids),
         "sg32_nested_focal_founder_entity_ids": sorted(sg32_focal_ids),
@@ -273,26 +277,86 @@ def assemble_development(*, arm_dir: str | Path, output: str | Path) -> dict[str
     return payload
 
 
+def assemble_placement_development(*, arm_dir: str | Path, output: str | Path) -> dict[str, Any]:
+    root = Path(arm_dir)
+    sources: list[dict[str, Any]] = []
+    for seed in DEVELOPMENT_SEEDS:
+        placements: list[dict[str, Any]] = []
+        expected_sg32: set[int] | None = None
+        observed: set[int] = set()
+        for placement_index in RARE_PLACEMENTS:
+            path = root / f"seed_{seed}__placement_{placement_index}__neutral-rare-sham.json"
+            arm = json.loads(path.read_text(encoding="utf-8"))
+            if int(arm.get("seed", -1)) != int(seed) or arm.get("arm") != "neutral-rare-sham":
+                raise ValueError("SG-34 placement development arm identity mismatch")
+            if int(arm.get("placement_index", -1)) != int(placement_index):
+                raise ValueError("SG-34 placement index mismatch")
+            if not _structural_health(arm):
+                raise ValueError("SG-34 placement structural health failed")
+            focal = int(arm["focal_founder_entity_ids"][0])
+            observed.add(focal)
+            current_expected = {int(v) for v in arm["sg32_nested_focal_founder_entity_ids"]}
+            expected_sg32 = current_expected if expected_sg32 is None else expected_sg32
+            if current_expected != expected_sg32:
+                raise ValueError("SG-34 frozen SG-32 focal set changed across placements")
+            placements.append({
+                "placement_index": int(placement_index),
+                "focal_founder_entity_id": focal,
+                "focal_births": int(arm["births"]["focal"]),
+                "focal_final_alive": int(arm["final_alive"]["focal"]),
+                "reproduction_attempts": int(arm["attempts"]["reproduction"]["focal"]),
+                "reproduction_successes": int(arm["successes"]["reproduction"]["focal"]),
+            })
+        assert expected_sg32 is not None
+        sources.append({
+            "seed": int(seed),
+            "placements": placements,
+            "unique_rare_founder_count": len(observed),
+            "rare_founder_union_equals_sg32_focal_set": bool(observed == expected_sg32),
+            "exposed_placement_count": int(sum(item["focal_births"] > 0 for item in placements)),
+            "total_focal_births": int(sum(item["focal_births"] for item in placements)),
+            "total_reproduction_attempts": int(sum(item["reproduction_attempts"] for item in placements)),
+        })
+    payload = {
+        "schema": "se-subject-vm-rare-value-invasion-frequency-sg34-placement-development-v1",
+        "formal": False,
+        "rare_frequency_per_world": "1/48",
+        "placement_count_per_source": len(RARE_PLACEMENTS),
+        "sources": sources,
+        "all_founder_unions_exact": bool(all(source["rare_founder_union_equals_sg32_focal_set"] for source in sources)),
+        "interpretation_boundary": "neutral exposure development only; no selection effect is assessed",
+    }
+    Path(output).parent.mkdir(parents=True, exist_ok=True)
+    Path(output).write_text(json.dumps(payload, ensure_ascii=False, indent=2), encoding="utf-8")
+    return payload
+
+
 def main() -> None:
     parser = argparse.ArgumentParser()
     sub = parser.add_subparsers(dest="cmd", required=True)
     one = sub.add_parser("run-arm")
     one.add_argument("--seed", type=int, required=True)
     one.add_argument("--arm", choices=ARMS, required=True)
+    one.add_argument("--placement-index", type=int, default=0)
     one.add_argument("--output", required=True)
     ass = sub.add_parser("assemble-development")
     ass.add_argument("--arm-dir", required=True)
     ass.add_argument("--output", required=True)
+    place = sub.add_parser("assemble-placement-development")
+    place.add_argument("--arm-dir", required=True)
+    place.add_argument("--output", required=True)
     args = parser.parse_args()
     if args.cmd == "run-arm":
-        payload = _run_arm(seed=int(args.seed), arm=str(args.arm))
+        payload = _run_arm(seed=int(args.seed), arm=str(args.arm), placement_index=int(args.placement_index))
         path = Path(args.output); path.parent.mkdir(parents=True, exist_ok=True)
         tmp = path.with_suffix(path.suffix + ".tmp")
         tmp.write_text(json.dumps(payload, ensure_ascii=False, indent=2), encoding="utf-8")
         tmp.replace(path)
-        print(json.dumps({"seed": int(args.seed), "arm": str(args.arm), "output": str(path)}, ensure_ascii=False))
-    else:
+        print(json.dumps({"seed": int(args.seed), "arm": str(args.arm), "placement_index": int(args.placement_index), "output": str(path)}, ensure_ascii=False))
+    elif args.cmd == "assemble-development":
         print(json.dumps(assemble_development(arm_dir=args.arm_dir, output=args.output), ensure_ascii=False, indent=2))
+    else:
+        print(json.dumps(assemble_placement_development(arm_dir=args.arm_dir, output=args.output), ensure_ascii=False, indent=2))
 
 
 if __name__ == "__main__":

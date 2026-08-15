@@ -4,6 +4,7 @@ from se.experiments.subject_vm_rare_reproduction_sign_invasion_sg25 import _foca
 from se.experiments.subject_vm_rare_value_invasion_frequency_sg34 import (
     ARMS,
     RARE_FOCAL_COUNT,
+    RARE_PLACEMENTS,
     _arm_contract,
     _rare_focal_entities,
 )
@@ -12,10 +13,14 @@ from se.experiments.subject_vm_rare_value_invasion_frequency_sg34 import (
 def test_sg34_rare_focal_is_single_nested_sg32_assignment() -> None:
     ids = np.arange(1001, 1049, dtype=np.uint64)
     for seed in (34001, 34002, 948602059):
-        rare = _rare_focal_entities(ids, seed)
         standing = _focal_entities(ids, seed)
-        assert len(rare) == RARE_FOCAL_COUNT == 1
-        assert rare.issubset(standing)
+        rare_union = set()
+        for placement_index in RARE_PLACEMENTS:
+            rare = _rare_focal_entities(ids, seed, placement_index)
+            assert len(rare) == RARE_FOCAL_COUNT == 1
+            assert rare.issubset(standing)
+            rare_union |= rare
+        assert rare_union == standing
 
 
 def test_sg34_arms_preserve_empirical_probe_not_correct_value_label() -> None:
@@ -37,3 +42,6 @@ def test_sg34_single_placement_development_is_frozen_as_exposure_failure_not_sel
     assert all(zero["raw"][arm]["births"]["focal"] == 0 for arm in ARMS)
     assert zero["static_positive"]["final_effect_vs_neutral"] == 0.0
     assert zero["static_negative"]["final_effect_vs_neutral"] == 0.0
+
+def test_sg34_uses_all_eight_frozen_sg32_founders_as_separate_rare_worlds() -> None:
+    assert RARE_PLACEMENTS == tuple(range(8))

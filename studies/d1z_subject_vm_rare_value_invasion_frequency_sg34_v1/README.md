@@ -13,3 +13,9 @@ Development 使用 `static-positive-rare / neutral-rare-sham / static-negative-r
 首版 1/48 rare founder、单 placement development 2/2 structural health，但 **不具 formal 可识别性**：seed `34001` 的 rare founder 在 positive/neutral/negative 三臂均 0 focal births，birth/final effect 全0；seed `34002` 才出现 6–8 focal births，且单 lineage final ordering 受随机周转影响而反转。
 
 因此不得把该 development 写成 rare-invasion negative，也不得通过提高 simultaneous focal count 来救 exposure。下一 development 保持每个 world 始终 1/48，只把 frozen SG-32 同一 8-founder focal set 的 8 个 founder **逐个作为独立 rare placement world**。这提高 mutation-event replication，不提高单 world mutant frequency，并使 rare aggregate 与 SG-32 8/48 standing probe 使用完全相同 founder identity 集合。
+
+## Replicated-rare placement development contract
+
+为解决 single-placement zero-exposure，而不提高任何单 world mutant frequency，SG-34 固定 `placement_index=0..7`：对 SG-32 同一 deterministic 8-founder focal set 的每个 founder 分别建立一个 1/48 rare world。8 个 rare founder identity 的并集必须 exact 等于 frozen SG-32 focal set。
+
+第一步只运行 neutral rare sham 的 2 source × 8 placement exposure panel，不读取 selection effect。只有该 panel 证明同一 8 founder set 在逐个出现时拥有足够 reproduction exposure，才允许冻结 formal aggregation。
