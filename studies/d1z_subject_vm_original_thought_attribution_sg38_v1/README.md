@@ -59,3 +59,9 @@ Development panel 首次执行前发现 defense world 的 early ThoughtEvent 与
 ## counterparty custody interference correction
 
 Defense regression 进一步发现：late probe/decision 中为提供 nearby attacker context 而把 requester 与 responder 共置时，requester 自己的 ordinary REST/SIGNAL 也会触发全局 custody action map，可能先拿走对象，导致 OI1 resolution 不再对应 responder custody。修正仅固定非测试实体的 ordinary policy 到未映射 custody 的 MOVE_SOCIAL；后续 requester OI1 TRANSFER intent 仍由普通 interaction owner结算。该固定不依赖 causal world、value、正确 responder Action或结果。完整 development 尚未 assessment。
+
+## development v1 invalidated before formal
+
+完整 `2 seed × 2 world × 2 recoding × 5 arm = 40 record` 首轮 development **不得作为归因 negative**。`zero-value` 在 8/8 组合把 retained edge 压到0，但 `plasticity-write-cut` 在 0/8 组合归零；直接 trace 又显示，在 SG-38 显式 delayed existence feedback step 之前 edge learned delta 已经非零。根因是 controlled-value node 读取通用 `energy` Objective-Fact，而 ordinary Simulation 的 Action/物理成本也会改变同一坐标，因而产生非预期即时 value-bearing write。
+
+该结果冻结为 `DEVELOPMENT-INVALIDATED-VALUE-CARRIER-SHORTCUT`。下一 revision 只能隔离 Objective-Fact carrier并增加 pre-delayed-write audit；不得把这轮 0/2 qualified source解释成 attribution/network failure，也不得根据 intact effect 调 formal threshold。

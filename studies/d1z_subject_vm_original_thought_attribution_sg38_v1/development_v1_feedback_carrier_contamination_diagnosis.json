@@ -1,0 +1,103 @@
+{
+  "schema": "se-sg38-development-v1-feedback-carrier-contamination-diagnosis-v1",
+  "status": "DEVELOPMENT-INVALIDATED-VALUE-CARRIER-SHORTCUT",
+  "record_count": 40,
+  "qualified_development_sources": 0,
+  "combination_count": 8,
+  "zero_value_edge_collapse_count": 8,
+  "write_cut_edge_collapse_count": 0,
+  "direct_trace_example": {
+    "seed": 38001,
+    "world": "exposure-causal",
+    "recoding": "rest-contained",
+    "arm": "plasticity-write-cut",
+    "edge_delta_before_first_explicit_delayed_feedback_step": [
+      -0.007788528688251972,
+      0.007788528688251972,
+      0.0,
+      0.0
+    ],
+    "observation": "retained edge drift already exists before SG-38 explicit delayed existence-feedback activation"
+  },
+  "root_cause_boundary": {
+    "controlled_value_feedback_port": "objective energy delta",
+    "ordinary_simulation_energy_changes_also_share_this_objective_coordinate": true,
+    "therefore_delayed_loss_value_carrier_is_not_isolated": true,
+    "attribution_capability_negative_claim_allowed": false,
+    "required_correction": "use an objective physical existence coordinate not changed by ordinary custody/action energy costs, and add pre-delayed-write shortcut audit"
+  },
+  "combinations": [
+    {
+      "seed": 38001,
+      "world": "exposure-causal",
+      "recoding": "rest-contained",
+      "write_cut_collapses_retained_edge": false,
+      "zero_value_collapses_retained_edge": true,
+      "intact_causal_edge_alignment": 0.12387611716985703,
+      "write_cut_causal_edge_alignment": 0.12028705328702927
+    },
+    {
+      "seed": 38001,
+      "world": "exposure-causal",
+      "recoding": "signal-contained",
+      "write_cut_collapses_retained_edge": false,
+      "zero_value_collapses_retained_edge": true,
+      "intact_causal_edge_alignment": 0.15845587849617004,
+      "write_cut_causal_edge_alignment": -0.1202874705195427
+    },
+    {
+      "seed": 38001,
+      "world": "defense-causal",
+      "recoding": "rest-contained",
+      "write_cut_collapses_retained_edge": false,
+      "zero_value_collapses_retained_edge": true,
+      "intact_causal_edge_alignment": 0.29468703269958496,
+      "write_cut_causal_edge_alignment": 0.06833292543888092
+    },
+    {
+      "seed": 38001,
+      "world": "defense-causal",
+      "recoding": "signal-contained",
+      "write_cut_collapses_retained_edge": false,
+      "zero_value_collapses_retained_edge": true,
+      "intact_causal_edge_alignment": 0.2382020354270935,
+      "write_cut_causal_edge_alignment": -0.06833292543888092
+    },
+    {
+      "seed": 38002,
+      "world": "exposure-causal",
+      "recoding": "rest-contained",
+      "write_cut_collapses_retained_edge": false,
+      "zero_value_collapses_retained_edge": true,
+      "intact_causal_edge_alignment": 0.22067007422447205,
+      "write_cut_causal_edge_alignment": 0.16763849556446075
+    },
+    {
+      "seed": 38002,
+      "world": "exposure-causal",
+      "recoding": "signal-contained",
+      "write_cut_collapses_retained_edge": false,
+      "zero_value_collapses_retained_edge": true,
+      "intact_causal_edge_alignment": 0.13589876890182495,
+      "write_cut_causal_edge_alignment": -0.16763854026794434
+    },
+    {
+      "seed": 38002,
+      "world": "defense-causal",
+      "recoding": "rest-contained",
+      "write_cut_collapses_retained_edge": false,
+      "zero_value_collapses_retained_edge": true,
+      "intact_causal_edge_alignment": 0.33720049262046814,
+      "write_cut_causal_edge_alignment": 0.09307800233364105
+    },
+    {
+      "seed": 38002,
+      "world": "defense-causal",
+      "recoding": "signal-contained",
+      "write_cut_collapses_retained_edge": false,
+      "zero_value_collapses_retained_edge": true,
+      "intact_causal_edge_alignment": 0.25718194246292114,
+      "write_cut_causal_edge_alignment": -0.09307800233364105
+    }
+  ]
+}
