@@ -1,0 +1,596 @@
+{
+  "schema": "se-subject-vm-context-value-selection-conversion-sg33-audit-v1",
+  "status": "OBSERVER-ROUTE-RECOVERY-PROXIMAL-BIRTH-WINNER-LOST-BEFORE-LINEAGE",
+  "observer_only": true,
+  "world_rerun": false,
+  "subject_writeback": false,
+  "source_count": 8,
+  "reused_sg32_qualification": {
+    "required_structural_sources": 8,
+    "minimum_crossing_context_exposure_sources": 7,
+    "minimum_directional_sources": 6,
+    "minimum_mean_pairwise_log_effect": 0.1,
+    "unique_stable_winner_required": true
+  },
+  "birth_pairwise_winner_assessment": {
+    "neutral": {
+      "stable_winner": false,
+      "rivals": {
+        "static-positive": {
+          "paired_log_effects": [
+            -0.044386575647307636,
+            0.02590243237977785,
+            -0.15338973387623445,
+            -0.3329696060700109,
+            -0.01295619896521294,
+            -0.053901891022730464,
+            -0.06762018767497913,
+            -0.1732108971065489
+          ],
+          "positive_source_count": 1,
+          "mean_log_effect": -0.10156658224790582,
+          "passed": false
+        },
+        "static-negative": {
+          "paired_log_effects": [
+            0.3846112718249588,
+            0.2676696329367667,
+            0.022707845866064336,
+            0.05030073847479888,
+            0.2903296779168356,
+            0.20680359373084833,
+            0.2528517075997927,
+            0.31385388322716157
+          ],
+          "positive_source_count": 8,
+          "mean_log_effect": 0.22364104394715337,
+          "passed": true
+        },
+        "crossing-increasing": {
+          "paired_log_effects": [
+            -0.04162359776959157,
+            -0.008583743691391588,
+            0.058011999561292216,
+            -0.08580401191691323,
+            0.11390405484228716,
+            -0.0383188643021366,
+            0.08843344229836525,
+            -0.013523265933948814
+          ],
+          "positive_source_count": 3,
+          "mean_log_effect": 0.009062001635995354,
+          "passed": false
+        },
+        "crossing-decreasing": {
+          "paired_log_effects": [
+            -0.003853569315989791,
+            0.14135640359952317,
+            -0.08392245657365827,
+            0.0,
+            0.019931667879622195,
+            0.07042724897409447,
+            -0.01256041049195189,
+            -0.005830920310793131
+          ],
+          "positive_source_count": 3,
+          "mean_log_effect": 0.015693495470105845,
+          "passed": false
+        }
+      }
+    },
+    "static-positive": {
+      "stable_winner": true,
+      "rivals": {
+        "neutral": {
+          "paired_log_effects": [
+            0.044386575647307636,
+            -0.02590243237977785,
+            0.15338973387623445,
+            0.3329696060700109,
+            0.01295619896521294,
+            0.053901891022730464,
+            0.06762018767497913,
+            0.1732108971065489
+          ],
+          "positive_source_count": 7,
+          "mean_log_effect": 0.10156658224790582,
+          "passed": true
+        },
+        "static-negative": {
+          "paired_log_effects": [
+            0.42899784747226644,
+            0.24176720055698886,
+            0.17609757974229878,
+            0.3832703445448098,
+            0.30328587688204856,
+            0.2607054847535788,
+            0.3204718952747718,
+            0.4870647803337105
+          ],
+          "positive_source_count": 8,
+          "mean_log_effect": 0.32520762619505916,
+          "passed": true
+        },
+        "crossing-increasing": {
+          "paired_log_effects": [
+            0.0027629778777160663,
+            -0.03448617607116944,
+            0.21140173343752666,
+            0.2471655941530977,
+            0.1268602538075001,
+            0.015583026720593862,
+            0.15605362997334438,
+            0.1596876311726001
+          ],
+          "positive_source_count": 7,
+          "mean_log_effect": 0.11062858388390118,
+          "passed": true
+        },
+        "crossing-decreasing": {
+          "paired_log_effects": [
+            0.040533006331317845,
+            0.11545397121974532,
+            0.06946727730257618,
+            0.3329696060700109,
+            0.032887866844835134,
+            0.12432913999682493,
+            0.055059777183027236,
+            0.16737997679575578
+          ],
+          "positive_source_count": 8,
+          "mean_log_effect": 0.11726007771801167,
+          "passed": true
+        }
+      }
+    },
+    "static-negative": {
+      "stable_winner": false,
+      "rivals": {
+        "neutral": {
+          "paired_log_effects": [
+            -0.3846112718249588,
+            -0.2676696329367667,
+            -0.022707845866064336,
+            -0.05030073847479888,
+            -0.2903296779168356,
+            -0.20680359373084833,
+            -0.2528517075997927,
+            -0.31385388322716157
+          ],
+          "positive_source_count": 0,
+          "mean_log_effect": -0.22364104394715337,
+          "passed": false
+        },
+        "static-positive": {
+          "paired_log_effects": [
+            -0.42899784747226644,
+            -0.24176720055698886,
+            -0.17609757974229878,
+            -0.3832703445448098,
+            -0.30328587688204856,
+            -0.2607054847535788,
+            -0.3204718952747718,
+            -0.4870647803337105
+          ],
+          "positive_source_count": 0,
+          "mean_log_effect": -0.32520762619505916,
+          "passed": false
+        },
+        "crossing-increasing": {
+          "paired_log_effects": [
+            -0.42623486959455037,
+            -0.2762533766281583,
+            0.03530415369522788,
+            -0.1361047503917121,
+            -0.17642562307454845,
+            -0.24512245803298494,
+            -0.16441826530142745,
+            -0.3273771491611104
+          ],
+          "positive_source_count": 1,
+          "mean_log_effect": -0.214579042311158,
+          "passed": false
+        },
+        "crossing-decreasing": {
+          "paired_log_effects": [
+            -0.3884648411409486,
+            -0.12631322933724354,
+            -0.1066303024397226,
+            -0.05030073847479888,
+            -0.2703980100372134,
+            -0.13637634475675386,
+            -0.2654121180917446,
+            -0.3196848035379547
+          ],
+          "positive_source_count": 0,
+          "mean_log_effect": -0.20794754847704752,
+          "passed": false
+        }
+      }
+    },
+    "crossing-increasing": {
+      "stable_winner": false,
+      "rivals": {
+        "neutral": {
+          "paired_log_effects": [
+            0.04162359776959157,
+            0.008583743691391588,
+            -0.058011999561292216,
+            0.08580401191691323,
+            -0.11390405484228716,
+            0.0383188643021366,
+            -0.08843344229836525,
+            0.013523265933948814
+          ],
+          "positive_source_count": 5,
+          "mean_log_effect": -0.009062001635995354,
+          "passed": false
+        },
+        "static-positive": {
+          "paired_log_effects": [
+            -0.0027629778777160663,
+            0.03448617607116944,
+            -0.21140173343752666,
+            -0.2471655941530977,
+            -0.1268602538075001,
+            -0.015583026720593862,
+            -0.15605362997334438,
+            -0.1596876311726001
+          ],
+          "positive_source_count": 1,
+          "mean_log_effect": -0.11062858388390118,
+          "passed": false
+        },
+        "static-negative": {
+          "paired_log_effects": [
+            0.42623486959455037,
+            0.2762533766281583,
+            -0.03530415369522788,
+            0.1361047503917121,
+            0.17642562307454845,
+            0.24512245803298494,
+            0.16441826530142745,
+            0.3273771491611104
+          ],
+          "positive_source_count": 7,
+          "mean_log_effect": 0.214579042311158,
+          "passed": true
+        },
+        "crossing-decreasing": {
+          "paired_log_effects": [
+            0.03777002845360178,
+            0.14994014729091476,
+            -0.14193445613495048,
+            0.08580401191691323,
+            -0.09397238696266497,
+            0.10874611327623107,
+            -0.10099385279031714,
+            0.007692345623155683
+          ],
+          "positive_source_count": 5,
+          "mean_log_effect": 0.006631493834110491,
+          "passed": false
+        }
+      }
+    },
+    "crossing-decreasing": {
+      "stable_winner": false,
+      "rivals": {
+        "neutral": {
+          "paired_log_effects": [
+            0.003853569315989791,
+            -0.14135640359952317,
+            0.08392245657365827,
+            0.0,
+            -0.019931667879622195,
+            -0.07042724897409447,
+            0.01256041049195189,
+            0.005830920310793131
+          ],
+          "positive_source_count": 4,
+          "mean_log_effect": -0.015693495470105845,
+          "passed": false
+        },
+        "static-positive": {
+          "paired_log_effects": [
+            -0.040533006331317845,
+            -0.11545397121974532,
+            -0.06946727730257618,
+            -0.3329696060700109,
+            -0.032887866844835134,
+            -0.12432913999682493,
+            -0.055059777183027236,
+            -0.16737997679575578
+          ],
+          "positive_source_count": 0,
+          "mean_log_effect": -0.11726007771801167,
+          "passed": false
+        },
+        "static-negative": {
+          "paired_log_effects": [
+            0.3884648411409486,
+            0.12631322933724354,
+            0.1066303024397226,
+            0.05030073847479888,
+            0.2703980100372134,
+            0.13637634475675386,
+            0.2654121180917446,
+            0.3196848035379547
+          ],
+          "positive_source_count": 8,
+          "mean_log_effect": 0.20794754847704752,
+          "passed": true
+        },
+        "crossing-increasing": {
+          "paired_log_effects": [
+            -0.03777002845360178,
+            -0.14994014729091476,
+            0.14193445613495048,
+            -0.08580401191691323,
+            0.09397238696266497,
+            -0.10874611327623107,
+            0.10099385279031714,
+            -0.007692345623155683
+          ],
+          "positive_source_count": 3,
+          "mean_log_effect": -0.006631493834110491,
+          "passed": false
+        }
+      }
+    }
+  },
+  "birth_stable_winner_candidates": [
+    "static-positive"
+  ],
+  "frozen_final_stable_winner_candidates": [],
+  "birth_top_source_counts": {
+    "neutral": 0,
+    "static-positive": 7,
+    "static-negative": 0,
+    "crossing-increasing": 1,
+    "crossing-decreasing": 0
+  },
+  "final_top_source_counts": {
+    "neutral": 1,
+    "static-positive": 3,
+    "static-negative": 1,
+    "crossing-increasing": 1,
+    "crossing-decreasing": 2
+  },
+  "top_identity_preserved_source_count": 3,
+  "static_positive_post_birth_conversion_residual": {
+    "count": 8,
+    "positive_count": 5,
+    "negative_count": 3,
+    "zero_count": 0,
+    "mean": -0.05699977096308895,
+    "min": -0.40590531164466936,
+    "max": 0.09947398116496364
+  },
+  "per_source": [
+    {
+      "seed": 948602059,
+      "birth_scores": {
+        "neutral": 0.0,
+        "static-positive": 0.044386575647307636,
+        "static-negative": -0.3846112718249588,
+        "crossing-increasing": 0.04162359776959157,
+        "crossing-decreasing": 0.003853569315989791
+      },
+      "final_lineage_scores": {
+        "neutral": 0.0,
+        "static-positive": 0.09313778388441563,
+        "static-negative": -0.4931953923897203,
+        "crossing-increasing": 0.15376240570085065,
+        "crossing-decreasing": -0.11020314013361432
+      },
+      "birth_top_phenotype": "static-positive",
+      "final_top_phenotype": "crossing-increasing",
+      "top_identity_preserved": false,
+      "post_birth_conversion_residual": {
+        "neutral": 0.0,
+        "static-positive": 0.04875120823710799,
+        "static-negative": -0.10858412056476152,
+        "crossing-increasing": 0.11213880793125908,
+        "crossing-decreasing": -0.11405670944960411
+      }
+    },
+    {
+      "seed": 851320962,
+      "birth_scores": {
+        "neutral": 0.0,
+        "static-positive": -0.02590243237977785,
+        "static-negative": -0.2676696329367667,
+        "crossing-increasing": 0.008583743691391588,
+        "crossing-decreasing": -0.14135640359952317
+      },
+      "final_lineage_scores": {
+        "neutral": 0.0,
+        "static-positive": -0.2766201472172689,
+        "static-negative": -0.43894103730455414,
+        "crossing-increasing": -0.2092172416160154,
+        "crossing-decreasing": -0.31545998053353275
+      },
+      "birth_top_phenotype": "crossing-increasing",
+      "final_top_phenotype": "neutral",
+      "top_identity_preserved": false,
+      "post_birth_conversion_residual": {
+        "neutral": 0.0,
+        "static-positive": -0.25071771483749106,
+        "static-negative": -0.17127140436778743,
+        "crossing-increasing": -0.217800985307407,
+        "crossing-decreasing": -0.17410357693400957
+      }
+    },
+    {
+      "seed": 798537574,
+      "birth_scores": {
+        "neutral": 0.0,
+        "static-positive": 0.15338973387623445,
+        "static-negative": -0.022707845866064336,
+        "crossing-increasing": -0.058011999561292216,
+        "crossing-decreasing": 0.08392245657365827
+      },
+      "final_lineage_scores": {
+        "neutral": 0.0,
+        "static-positive": 0.2303572886379015,
+        "static-negative": 0.20098521032557115,
+        "crossing-increasing": 0.009478743954543845,
+        "crossing-decreasing": 0.09562469466774481
+      },
+      "birth_top_phenotype": "static-positive",
+      "final_top_phenotype": "static-positive",
+      "top_identity_preserved": true,
+      "post_birth_conversion_residual": {
+        "neutral": 0.0,
+        "static-positive": 0.07696755476166706,
+        "static-negative": 0.2236930561916355,
+        "crossing-increasing": 0.06749074351583606,
+        "crossing-decreasing": 0.011702238094086548
+      }
+    },
+    {
+      "seed": 1441497773,
+      "birth_scores": {
+        "neutral": 0.0,
+        "static-positive": 0.3329696060700109,
+        "static-negative": -0.05030073847479888,
+        "crossing-increasing": 0.08580401191691323,
+        "crossing-decreasing": 0.0
+      },
+      "final_lineage_scores": {
+        "neutral": 0.0,
+        "static-positive": -0.07293570557465845,
+        "static-negative": 0.16583483611976302,
+        "crossing-increasing": -0.22742010808146995,
+        "crossing-decreasing": 0.0
+      },
+      "birth_top_phenotype": "static-positive",
+      "final_top_phenotype": "static-negative",
+      "top_identity_preserved": false,
+      "post_birth_conversion_residual": {
+        "neutral": 0.0,
+        "static-positive": -0.40590531164466936,
+        "static-negative": 0.2161355745945619,
+        "crossing-increasing": -0.3132241199983832,
+        "crossing-decreasing": 0.0
+      }
+    },
+    {
+      "seed": 1888786349,
+      "birth_scores": {
+        "neutral": 0.0,
+        "static-positive": 0.01295619896521294,
+        "static-negative": -0.2903296779168356,
+        "crossing-increasing": -0.11390405484228716,
+        "crossing-decreasing": -0.019931667879622195
+      },
+      "final_lineage_scores": {
+        "neutral": 0.0,
+        "static-positive": -0.04343834909748456,
+        "static-negative": -0.21779173624226256,
+        "crossing-increasing": -0.32792553065274643,
+        "crossing-decreasing": 0.06989033620951846
+      },
+      "birth_top_phenotype": "static-positive",
+      "final_top_phenotype": "crossing-decreasing",
+      "top_identity_preserved": false,
+      "post_birth_conversion_residual": {
+        "neutral": 0.0,
+        "static-positive": -0.0563945480626975,
+        "static-negative": 0.07253794167457306,
+        "crossing-increasing": -0.21402147581045927,
+        "crossing-decreasing": 0.08982200408914065
+      }
+    },
+    {
+      "seed": 1264489382,
+      "birth_scores": {
+        "neutral": 0.0,
+        "static-positive": 0.053901891022730464,
+        "static-negative": -0.20680359373084833,
+        "crossing-increasing": 0.0383188643021366,
+        "crossing-decreasing": -0.07042724897409447
+      },
+      "final_lineage_scores": {
+        "neutral": 0.0,
+        "static-positive": 0.07338687343028605,
+        "static-negative": -0.27099957249184503,
+        "crossing-increasing": -0.15321653683546144,
+        "crossing-decreasing": 0.08260352853521002
+      },
+      "birth_top_phenotype": "static-positive",
+      "final_top_phenotype": "crossing-decreasing",
+      "top_identity_preserved": false,
+      "post_birth_conversion_residual": {
+        "neutral": 0.0,
+        "static-positive": 0.019484982407555584,
+        "static-negative": -0.0641959787609967,
+        "crossing-increasing": -0.19153540113759804,
+        "crossing-decreasing": 0.1530307775093045
+      }
+    },
+    {
+      "seed": 1670470265,
+      "birth_scores": {
+        "neutral": 0.0,
+        "static-positive": 0.06762018767497913,
+        "static-negative": -0.2528517075997927,
+        "crossing-increasing": -0.08843344229836525,
+        "crossing-decreasing": 0.01256041049195189
+      },
+      "final_lineage_scores": {
+        "neutral": 0.0,
+        "static-positive": 0.16709416883994277,
+        "static-negative": -0.1204422902151483,
+        "crossing-increasing": -0.1244480180320755,
+        "crossing-decreasing": -0.17185025692665934
+      },
+      "birth_top_phenotype": "static-positive",
+      "final_top_phenotype": "static-positive",
+      "top_identity_preserved": true,
+      "post_birth_conversion_residual": {
+        "neutral": 0.0,
+        "static-positive": 0.09947398116496364,
+        "static-negative": 0.1324094173846444,
+        "crossing-increasing": -0.03601457573371025,
+        "crossing-decreasing": -0.18441066741861123
+      }
+    },
+    {
+      "seed": 920886312,
+      "birth_scores": {
+        "neutral": 0.0,
+        "static-positive": 0.1732108971065489,
+        "static-negative": -0.31385388322716157,
+        "crossing-increasing": 0.013523265933948814,
+        "crossing-decreasing": 0.005830920310793131
+      },
+      "final_lineage_scores": {
+        "neutral": 0.0,
+        "static-positive": 0.18555257737540098,
+        "static-negative": -0.4533211292857995,
+        "crossing-increasing": -0.028437935320533514,
+        "crossing-decreasing": -0.18430371799794587
+      },
+      "birth_top_phenotype": "static-positive",
+      "final_top_phenotype": "static-positive",
+      "top_identity_preserved": true,
+      "post_birth_conversion_residual": {
+        "neutral": 0.0,
+        "static-positive": 0.012341680268852073,
+        "static-negative": -0.13946724605863792,
+        "crossing-increasing": -0.04196120125448233,
+        "crossing-decreasing": -0.190134638308739
+      }
+    }
+  ],
+  "route_recovery": {
+    "proximal_birth_selection_gradient_established": true,
+    "long_run_lineage_winner_established": false,
+    "selection_loss_localized_after_birth_leverage": true,
+    "lifecycle_owner_qualified": false,
+    "frequency_dependence_qualified": false
+  },
+  "interpretation_boundary": "The frozen SG-32 panel contains a source-independent proximal birth-level ordering under the same preregistered gate, but that ordering is not preserved as a unique final-lineage winner. This localizes the missing selection conversion after proximal birth leverage without qualifying a specific lifecycle owner, frequency-dependence mechanism, or evolved value phenotype."
+}
