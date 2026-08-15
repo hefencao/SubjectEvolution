@@ -1,0 +1,107 @@
+{
+  "schema": "se-subject-vm-attribution-learning-inheritance-sg45-formal-diagnosis-v1",
+  "status": "NOT-QUALIFIED-NONLAMARCKIAN-ATTRIBUTION-LEARNING-CAPACITY-INHERITANCE",
+  "qualified_source_count": 5,
+  "required_source_count": 7,
+  "combination_count": 32,
+  "gate_pass_counts": {
+    "parent_learned_before_birth": 32,
+    "structure_exact_inherited": 32,
+    "learned_content_reset": 32,
+    "dynamic_eligibility_reset": 32,
+    "thought_history_reset": 32,
+    "child_physical_ground_truth": 32,
+    "child_relearns_causal_edge": 30,
+    "child_relearns_causal_behavior": 32,
+    "write_cut_retained_edge_zero": 32,
+    "write_cut_behavior_zero": 30
+  },
+  "failed_combinations": [
+    {
+      "seed": 1393260753,
+      "child_world": "exposure-causal",
+      "recoding": "signal-contained",
+      "failed_gates": [
+        "child_relearns_causal_edge"
+      ],
+      "intact_child": {
+        "causal_edge_alignment": 0.24636730551719666,
+        "causal_contained_gain": 0.5833333333333333
+      }
+    },
+    {
+      "seed": 811925842,
+      "child_world": "exposure-causal",
+      "recoding": "rest-contained",
+      "failed_gates": [
+        "child_relearns_causal_edge"
+      ],
+      "intact_child": {
+        "causal_edge_alignment": 0.24011676013469696,
+        "causal_contained_gain": 0.375
+      }
+    },
+    {
+      "seed": 902548871,
+      "child_world": "defense-causal",
+      "recoding": "rest-contained",
+      "failed_gates": [
+        "write_cut_behavior_zero"
+      ],
+      "intact_child": {
+        "causal_edge_alignment": 0.4152233302593231,
+        "causal_contained_gain": 0.7916666666666667
+      }
+    },
+    {
+      "seed": 902548871,
+      "child_world": "defense-causal",
+      "recoding": "signal-contained",
+      "failed_gates": [
+        "write_cut_behavior_zero"
+      ],
+      "intact_child": {
+        "causal_edge_alignment": 0.6756552457809448,
+        "causal_contained_gain": 0.75
+      }
+    }
+  ],
+  "write_cut_sensor_confounded_source": 902548871,
+  "write_cut_sensor_confound": {
+    "retained_edge_zero_both_recodings": true,
+    "paired_action_draws_identical_pre_post": true,
+    "rest_contained_child_defense_action_fraction_pre_post": [
+      0.4166666666666667,
+      0.4166666666666667
+    ],
+    "rest_contained_child_defense_physical_fraction_pre_post": [
+      0.16666666666666666,
+      0.4166666666666667
+    ],
+    "signal_contained_child_defense_action_fraction_pre_post": [
+      0.375,
+      0.375
+    ],
+    "signal_contained_child_defense_physical_fraction_pre_post": [
+      0.25,
+      0.375
+    ],
+    "authority_targeted_replay_information_store_pre_post": [
+      0.0,
+      0.9980010390281677
+    ],
+    "authority_targeted_replay_sensor_quality_pre_post": [
+      0.3111526072025299,
+      1.3836718797683716
+    ],
+    "mechanism": "ENV-D detection of ATTACHED_EXPOSED objects depends on sensor_quality; sensor_quality includes information_store and physiology, so ordinary child phenotype maturation can alter physical actuation opportunity even when SubjectGraph learned delta remains exact zero."
+  },
+  "interpretation": {
+    "formal_gate_failure_is_real": true,
+    "subject_vm_birth_reset_failure": false,
+    "acquired_content_inheritance_detected": false,
+    "fixed_scaffold_relearning_edge_pass_count": "30/32",
+    "fixed_scaffold_behavior_pass_count": "32/32",
+    "next": "do not tune floor or training horizon; establish generic heritable learning-structure variation before ecological selection"
+  }
+}

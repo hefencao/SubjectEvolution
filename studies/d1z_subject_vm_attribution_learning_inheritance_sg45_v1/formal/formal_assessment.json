@@ -1,0 +1,17 @@
+{
+  "schema": "se-subject-vm-attribution-learning-inheritance-sg45-formal-assessment-v1",
+  "status": "NOT-QUALIFIED-NONLAMARCKIAN-ATTRIBUTION-LEARNING-CAPACITY-INHERITANCE",
+  "qualified": false,
+  "qualified_source_count": 5,
+  "required_source_count": 7,
+  "target_sha256": "316d0b8f250eb5248ce257e560343c2c924f9b1d01eee93ed6e567826eecf19b",
+  "claim_boundary": {
+    "capability": "non-Lamarckian inheritance of distributed-attribution learning capacity",
+    "ordinary_subject_vm_birth_owner": true,
+    "parent_acquired_causal_content_inherited": false,
+    "child_relearns_in_opposite_causal_world": true,
+    "ecological_or_catalytic_selection_qualified": false,
+    "prediction_generalization_topology_layer_added": false,
+    "legacy_knowledge_residual_used": false
+  }
+}
