@@ -304,11 +304,22 @@ def _run_arm_with_parameters(*, seed: int, arm: str, p: DevelopmentParameters, e
     neutral_parent_child_phenotypes={name:0 for name in PHENOTYPE_NAMES}
     phenotype_transitions={parent:{child:0 for child in PHENOTYPE_NAMES} for parent in PHENOTYPE_NAMES}
     nonneutral_parent_births=0; nonneutral_parent_same_phenotype_births=0
+    action_exposure={name:{
+        "action_counts":{action.name:0 for action in Action},
+        "reproduce_attempts":0,"reproduce_successes":0,
+        "reproduce_attempts_opportunity_open":0,"reproduce_attempts_opportunity_closed":0,
+        "harvest_attempts":0,"harvest_successes":0,
+        "reproduce_pre_energy":[],
+        "reproduce_policy_eligible_decisions":0,
+        "reproduce_policy_eligible_entities":set(),
+        "reproduce_attempt_entities":set(),"reproduce_success_entities":set(),
+    } for name in PHENOTYPE_NAMES}
     for tick in range(ecology.horizon_ticks):
-        sim.tick=int(tick); _,_,ok=_apply_opportunities(sim,ecology,tick); schedule_exact &= bool(ok)
+        sim.tick=int(tick); _,reproduction_open,ok=_apply_opportunities(sim,ecology,tick); schedule_exact &= bool(ok)
         pre_rows=_alive_rows(sim)
         before={int(sim.entities.entity_id[row]):_value_signature(storage,int(row)) for row in pre_rows.tolist()}
         pre_entity_by_row={int(row):int(sim.entities.entity_id[row]) for row in pre_rows.tolist()}
+        pre_energy_by_row={int(row):float(sim.entities.energy[row]) for row in pre_rows.tolist()}
         pre_phenotype_by_row={int(row):_phenotype_name(_modulation_curve(storage,int(row),ecology)) for row in pre_rows.tolist()}
         pre_phenotype_by_entity={pre_entity_by_row[int(row)]:pre_phenotype_by_row[int(row)] for row in pre_rows.tolist()}
         sim.step()
@@ -327,12 +338,44 @@ def _run_arm_with_parameters(*, seed: int, arm: str, p: DevelopmentParameters, e
                 if updated>0 or float(plasticity_batch.applied_l1_delta[batch_index])>EPS:
                     update_events[phenotype]+=1; update_entities[phenotype].add(entity_id)
                     applied_l1[phenotype]+=float(plasticity_batch.applied_l1_delta[batch_index])
+        decision=sim.last_policy_decision
+        if decision is not None and decision.action_mask is not None:
+            policy_rows=np.asarray(sim.last_active,dtype=np.int32)
+            policy_mask=np.asarray(decision.action_mask,dtype=bool)
+            if policy_mask.shape != (policy_rows.size,len(Action)):
+                raise AssertionError("SG-35 policy mask must align with ordinary active rows")
+            reproduce_eligible=policy_mask[:,int(Action.REPRODUCE)]
+            for batch_index,row in enumerate(policy_rows.tolist()):
+                if not bool(reproduce_eligible[batch_index]): continue
+                phenotype=pre_phenotype_by_row.get(int(row))
+                entity_id=pre_entity_by_row.get(int(row))
+                if phenotype is None or entity_id is None: continue
+                action_exposure[phenotype]["reproduce_policy_eligible_decisions"]+=1
+                action_exposure[phenotype]["reproduce_policy_eligible_entities"].add(entity_id)
         intents,resolutions=sim.last_intents,sim.last_resolutions
         if intents is not None:
             for action in np.asarray(intents.action,dtype=np.int16).tolist(): action_counts[Action(int(action)).name]+=1
         if intents is not None and resolutions is not None:
+            carrier_rows=np.asarray(intents.carrier_index,dtype=np.int32)
             actions=np.asarray(intents.action,dtype=np.int16); success=np.asarray(resolutions.success,dtype=bool)
             successful_reproductions += int(np.count_nonzero((actions==int(Action.REPRODUCE)) & success))
+            for batch_index,row in enumerate(carrier_rows.tolist()):
+                phenotype=pre_phenotype_by_row.get(int(row))
+                entity_id=pre_entity_by_row.get(int(row))
+                if phenotype is None or entity_id is None: continue
+                action=Action(int(actions[batch_index])); audit=action_exposure[phenotype]
+                audit["action_counts"][action.name]+=1
+                if action==Action.REPRODUCE:
+                    audit["reproduce_attempts"]+=1
+                    audit["reproduce_attempts_opportunity_open" if reproduction_open else "reproduce_attempts_opportunity_closed"]+=1
+                    audit["reproduce_attempt_entities"].add(entity_id)
+                    energy=pre_energy_by_row.get(int(row))
+                    if energy is not None: audit["reproduce_pre_energy"].append(float(energy))
+                    if bool(success[batch_index]):
+                        audit["reproduce_successes"]+=1; audit["reproduce_success_entities"].add(entity_id)
+                elif action==Action.HARVEST:
+                    audit["harvest_attempts"]+=1
+                    if bool(success[batch_index]): audit["harvest_successes"]+=1
         after=_row_by_entity_id(sim); plan=sim.last_birth_allocation
         for parent_id,child_id in zip(np.asarray(plan.requests.parent_entity_ids,dtype=np.uint64).tolist(),np.asarray(plan.offspring_entity_ids,dtype=np.uint64).tolist(),strict=True):
             row=after.get(int(child_id)); parent_sig=before.get(int(parent_id))
@@ -381,6 +424,26 @@ def _run_arm_with_parameters(*, seed: int, arm: str, p: DevelopmentParameters, e
         "neutral_parent_child_phenotypes":neutral_parent_child_phenotypes,
         "phenotype_transitions":phenotype_transitions,
         "nonneutral_parent_inheritance":{"births":int(nonneutral_parent_births),"same_phenotype_births":int(nonneutral_parent_same_phenotype_births),"same_phenotype_fraction":float(nonneutral_parent_same_phenotype_births/nonneutral_parent_births) if nonneutral_parent_births else 0.0},
+        "phenotype_action_resolution_audit":{name:{
+            "action_counts":dict(action_exposure[name]["action_counts"]),
+            "reproduce_attempts":int(action_exposure[name]["reproduce_attempts"]),
+            "reproduce_successes":int(action_exposure[name]["reproduce_successes"]),
+            "reproduce_attempts_opportunity_open":int(action_exposure[name]["reproduce_attempts_opportunity_open"]),
+            "reproduce_attempts_opportunity_closed":int(action_exposure[name]["reproduce_attempts_opportunity_closed"]),
+            "reproduce_policy_eligible_decisions":int(action_exposure[name]["reproduce_policy_eligible_decisions"]),
+            "unique_reproduce_policy_eligible_entities":int(len(action_exposure[name]["reproduce_policy_eligible_entities"])),
+            "unique_reproduce_attempt_entities":int(len(action_exposure[name]["reproduce_attempt_entities"])),
+            "unique_reproduce_success_entities":int(len(action_exposure[name]["reproduce_success_entities"])),
+            "harvest_attempts":int(action_exposure[name]["harvest_attempts"]),
+            "harvest_successes":int(action_exposure[name]["harvest_successes"]),
+            "reproduce_pre_energy":{
+                "count":int(len(action_exposure[name]["reproduce_pre_energy"])),
+                "min":float(min(action_exposure[name]["reproduce_pre_energy"])) if action_exposure[name]["reproduce_pre_energy"] else None,
+                "mean":float(np.mean(action_exposure[name]["reproduce_pre_energy"])) if action_exposure[name]["reproduce_pre_energy"] else None,
+                "max":float(max(action_exposure[name]["reproduce_pre_energy"])) if action_exposure[name]["reproduce_pre_energy"] else None,
+                "below_reproduction_threshold":int(sum(float(v)<float(ecology.reproduction_threshold) for v in action_exposure[name]["reproduce_pre_energy"])),
+            },
+        } for name in PHENOTYPE_NAMES},
         "value_structure_mutation_births":int(value_mutation_births),"topology_accounting":accounting,
         "forbidden_mutation_fields_zero":bool(all(int(accounting[name])==0 for name in forbidden)),
         "final_action_learned_bias_abs_max":max_abs_learned,

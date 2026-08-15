@@ -43,3 +43,11 @@ Development 只检查 mutation supply、结构/shortcut control、phenotype expo
 - exposure/parent→child transition 全是 observer-only。
 
 选择500 tick的唯一用途是 development exposure：300-tick frozen result只有2/1个 unique non-neutral entity获得feedback；project-external viability smoke显示延长经验可增加 routed/write event，而继续机械延长到800～1000 tick会在部分 neutral-value world引入总体 population decline。因此不以更长 horizon 或某 phenotype领先追门。formal qualification threshold/winner仍未冻结。
+
+## 500-tick long-development result
+
+状态：`DEVELOPMENT-HOLD-NEWBORN-MUTANT-REPRODUCTION-ELIGIBILITY-SPARSE`，仍不是 formal negative。独立 seeds `35111/35112` 中，mutation supply 与 control 均健康，但17个 non-neutral births合计只有3个 unique mutant entity曾进入 ordinary `REPRODUCE` policy eligibility；35111只有static-negative的2个entity共6次eligible decision并采样2次，2/2 resolver success，35112只有1个static-positive entity有8次eligible decision但0次采样。实际发生的non-neutral REPRODUCE attempt没有resolver failure。
+
+新增 `phenotype_action_resolution_audit` 直接读取同一次 ordinary policy decision 的 authoritative Action mask以及 `last_intents/last_resolutions`；重跑8/8 long-development arms后，移除新增observer字段的旧arm projection整份canonical JSON exact。
+
+因此不再机械延长horizon，也不提高mutation/reward/newborn provision。下一component先验证SG-34 founder-level rare gradient能否跨到**真实 ordinary birth state**：controlled diagnostic phenotype只在真实birth event进入，matched neutral newborn保持同一parent/tick/newborn energy/world state和全部lifecycle physics。正式SG-35 winner/gate仍未冻结。

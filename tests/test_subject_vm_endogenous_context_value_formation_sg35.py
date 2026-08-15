@@ -49,6 +49,7 @@ def test_sg35_feedback_exposure_audit_is_observer_only_contract() -> None:
     source = Path("src/se/experiments/subject_vm_endogenous_context_value_formation_sg35.py").read_text(encoding="utf-8")
     assert '"phenotype_feedback_audit"' in source
     assert '"nonneutral_feedback_exposure"' in source
+    assert '"phenotype_action_resolution_audit"' in source
     assert 'observer_output_enters_subject_path":False' in source
     assert "correct_sign_used\":False" in source
     assert "correct_action_used\":False" in source

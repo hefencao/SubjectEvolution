@@ -1,0 +1,4138 @@
+{
+  "schema": "se-subject-vm-endogenous-context-value-formation-sg35-long-development-v1",
+  "formal": false,
+  "parameters": {
+    "seeds": [
+      35111,
+      35112
+    ],
+    "founders": 48,
+    "max_entities": 384,
+    "horizon_ticks": 500,
+    "mutation_probability": 0.75,
+    "field_mutation_probability": 0.65,
+    "gate_mutation_std": 0.25,
+    "gate_min": -1.5,
+    "gate_max": 1.5,
+    "bandwidth_mutation_std": 0.25,
+    "bandwidth_min": 0.25,
+    "bandwidth_max": 2.0,
+    "action_output_gate": 4.0,
+    "context_grid": [
+      0.1,
+      0.3,
+      0.5,
+      0.7,
+      0.9
+    ]
+  },
+  "sources": [
+    {
+      "seed": 35111,
+      "arms": {
+        "mutation-intact": {
+          "schema": "se-subject-vm-endogenous-context-value-formation-sg35-arm-v1",
+          "seed": 35111,
+          "arm": "mutation-intact",
+          "parameters": {
+            "seeds": [
+              35111
+            ],
+            "founders": 48,
+            "max_entities": 384,
+            "horizon_ticks": 500,
+            "mutation_probability": 0.75,
+            "field_mutation_probability": 0.65,
+            "gate_mutation_std": 0.25,
+            "gate_min": -1.5,
+            "gate_max": 1.5,
+            "bandwidth_mutation_std": 0.25,
+            "bandwidth_min": 0.25,
+            "bandwidth_max": 2.0,
+            "action_output_gate": 4.0,
+            "context_grid": [
+              0.1,
+              0.3,
+              0.5,
+              0.7,
+              0.9
+            ]
+          },
+          "mutation_enabled": true,
+          "write_cut": false,
+          "fact_path_cut": false,
+          "founder_value_ownership_zero": true,
+          "correct_sign_used": false,
+          "correct_action_used": false,
+          "observer_output_enters_subject_path": false,
+          "action_substrate_symmetric": true,
+          "only_value_edges_expressed": true,
+          "schedule_exact": true,
+          "final_alive": 52,
+          "total_births": 125,
+          "total_deaths": 121,
+          "successful_reproductions": 125,
+          "action_counts": {
+            "REST": 2930,
+            "MOVE_RESOURCE": 2906,
+            "MOVE_SOCIAL": 2859,
+            "HARVEST": 2932,
+            "SHARE": 2852,
+            "SIGNAL": 2737,
+            "REPRODUCE": 125,
+            "FLEE": 2792
+          },
+          "founder_phenotypes": {
+            "neutral": 48,
+            "static-positive": 0,
+            "static-negative": 0,
+            "crossing-increasing": 0,
+            "crossing-decreasing": 0,
+            "other": 0
+          },
+          "birth_phenotypes": {
+            "neutral": 116,
+            "static-positive": 3,
+            "static-negative": 6,
+            "crossing-increasing": 0,
+            "crossing-decreasing": 0,
+            "other": 0
+          },
+          "final_phenotypes": {
+            "neutral": 47,
+            "static-positive": 1,
+            "static-negative": 4,
+            "crossing-increasing": 0,
+            "crossing-decreasing": 0,
+            "other": 0
+          },
+          "snapshots": [
+            {
+              "tick": 50,
+              "alive": 74,
+              "phenotypes": {
+                "neutral": 73,
+                "static-positive": 0,
+                "static-negative": 1,
+                "crossing-increasing": 0,
+                "crossing-decreasing": 0,
+                "other": 0
+              }
+            },
+            {
+              "tick": 100,
+              "alive": 65,
+              "phenotypes": {
+                "neutral": 63,
+                "static-positive": 1,
+                "static-negative": 1,
+                "crossing-increasing": 0,
+                "crossing-decreasing": 0,
+                "other": 0
+              }
+            },
+            {
+              "tick": 150,
+              "alive": 67,
+              "phenotypes": {
+                "neutral": 65,
+                "static-positive": 1,
+                "static-negative": 1,
+                "crossing-increasing": 0,
+                "crossing-decreasing": 0,
+                "other": 0
+              }
+            },
+            {
+              "tick": 200,
+              "alive": 64,
+              "phenotypes": {
+                "neutral": 63,
+                "static-positive": 0,
+                "static-negative": 1,
+                "crossing-increasing": 0,
+                "crossing-decreasing": 0,
+                "other": 0
+              }
+            },
+            {
+              "tick": 250,
+              "alive": 63,
+              "phenotypes": {
+                "neutral": 59,
+                "static-positive": 0,
+                "static-negative": 4,
+                "crossing-increasing": 0,
+                "crossing-decreasing": 0,
+                "other": 0
+              }
+            },
+            {
+              "tick": 300,
+              "alive": 52,
+              "phenotypes": {
+                "neutral": 47,
+                "static-positive": 1,
+                "static-negative": 4,
+                "crossing-increasing": 0,
+                "crossing-decreasing": 0,
+                "other": 0
+              }
+            }
+          ],
+          "first_nonneutral_birth_tick": 8,
+          "phenotype_feedback_audit": {
+            "neutral": {
+              "births": 116,
+              "feedback_routed_events": 123,
+              "nonzero_modulation_events": 0,
+              "plasticity_update_events": 0,
+              "applied_l1_delta": 0.0,
+              "unique_feedback_entities": 58,
+              "unique_update_entities": 0
+            },
+            "static-positive": {
+              "births": 3,
+              "feedback_routed_events": 0,
+              "nonzero_modulation_events": 0,
+              "plasticity_update_events": 0,
+              "applied_l1_delta": 0.0,
+              "unique_feedback_entities": 0,
+              "unique_update_entities": 0
+            },
+            "static-negative": {
+              "births": 6,
+              "feedback_routed_events": 2,
+              "nonzero_modulation_events": 2,
+              "plasticity_update_events": 2,
+              "applied_l1_delta": 1.0,
+              "unique_feedback_entities": 2,
+              "unique_update_entities": 2
+            },
+            "crossing-increasing": {
+              "births": 0,
+              "feedback_routed_events": 0,
+              "nonzero_modulation_events": 0,
+              "plasticity_update_events": 0,
+              "applied_l1_delta": 0.0,
+              "unique_feedback_entities": 0,
+              "unique_update_entities": 0
+            },
+            "crossing-decreasing": {
+              "births": 0,
+              "feedback_routed_events": 0,
+              "nonzero_modulation_events": 0,
+              "plasticity_update_events": 0,
+              "applied_l1_delta": 0.0,
+              "unique_feedback_entities": 0,
+              "unique_update_entities": 0
+            },
+            "other": {
+              "births": 0,
+              "feedback_routed_events": 0,
+              "nonzero_modulation_events": 0,
+              "plasticity_update_events": 0,
+              "applied_l1_delta": 0.0,
+              "unique_feedback_entities": 0,
+              "unique_update_entities": 0
+            }
+          },
+          "nonneutral_feedback_exposure": {
+            "births": 9,
+            "feedback_routed_events": 2,
+            "nonzero_modulation_events": 2,
+            "plasticity_update_events": 2,
+            "unique_feedback_entities": 2,
+            "unique_update_entities": 2
+          },
+          "neutral_parent_child_phenotypes": {
+            "neutral": 116,
+            "static-positive": 3,
+            "static-negative": 4,
+            "crossing-increasing": 0,
+            "crossing-decreasing": 0,
+            "other": 0
+          },
+          "phenotype_transitions": {
+            "neutral": {
+              "neutral": 116,
+              "static-positive": 3,
+              "static-negative": 4,
+              "crossing-increasing": 0,
+              "crossing-decreasing": 0,
+              "other": 0
+            },
+            "static-positive": {
+              "neutral": 0,
+              "static-positive": 0,
+              "static-negative": 0,
+              "crossing-increasing": 0,
+              "crossing-decreasing": 0,
+              "other": 0
+            },
+            "static-negative": {
+              "neutral": 0,
+              "static-positive": 0,
+              "static-negative": 2,
+              "crossing-increasing": 0,
+              "crossing-decreasing": 0,
+              "other": 0
+            },
+            "crossing-increasing": {
+              "neutral": 0,
+              "static-positive": 0,
+              "static-negative": 0,
+              "crossing-increasing": 0,
+              "crossing-decreasing": 0,
+              "other": 0
+            },
+            "crossing-decreasing": {
+              "neutral": 0,
+              "static-positive": 0,
+              "static-negative": 0,
+              "crossing-increasing": 0,
+              "crossing-decreasing": 0,
+              "other": 0
+            },
+            "other": {
+              "neutral": 0,
+              "static-positive": 0,
+              "static-negative": 0,
+              "crossing-increasing": 0,
+              "crossing-decreasing": 0,
+              "other": 0
+            }
+          },
+          "nonneutral_parent_inheritance": {
+            "births": 2,
+            "same_phenotype_births": 2,
+            "same_phenotype_fraction": 1.0
+          },
+          "phenotype_action_resolution_audit": {
+            "neutral": {
+              "action_counts": {
+                "REST": 2824,
+                "MOVE_RESOURCE": 2808,
+                "MOVE_SOCIAL": 2777,
+                "HARVEST": 2854,
+                "SHARE": 2769,
+                "SIGNAL": 2639,
+                "REPRODUCE": 123,
+                "FLEE": 2700
+              },
+              "reproduce_attempts": 123,
+              "reproduce_successes": 123,
+              "reproduce_attempts_opportunity_open": 123,
+              "reproduce_attempts_opportunity_closed": 0,
+              "reproduce_policy_eligible_decisions": 940,
+              "unique_reproduce_policy_eligible_entities": 79,
+              "unique_reproduce_attempt_entities": 58,
+              "unique_reproduce_success_entities": 58,
+              "harvest_attempts": 2854,
+              "harvest_successes": 733,
+              "reproduce_pre_energy": {
+                "count": 123,
+                "min": 2.8000054359436035,
+                "mean": 3.5999624496553,
+                "max": 4.920000076293945,
+                "below_reproduction_threshold": 0
+              }
+            },
+            "static-positive": {
+              "action_counts": {
+                "REST": 22,
+                "MOVE_RESOURCE": 21,
+                "MOVE_SOCIAL": 14,
+                "HARVEST": 24,
+                "SHARE": 21,
+                "SIGNAL": 23,
+                "REPRODUCE": 0,
+                "FLEE": 21
+              },
+              "reproduce_attempts": 0,
+              "reproduce_successes": 0,
+              "reproduce_attempts_opportunity_open": 0,
+              "reproduce_attempts_opportunity_closed": 0,
+              "reproduce_policy_eligible_decisions": 0,
+              "unique_reproduce_policy_eligible_entities": 0,
+              "unique_reproduce_attempt_entities": 0,
+              "unique_reproduce_success_entities": 0,
+              "harvest_attempts": 24,
+              "harvest_successes": 6,
+              "reproduce_pre_energy": {
+                "count": 0,
+                "min": null,
+                "mean": null,
+                "max": null,
+                "below_reproduction_threshold": 0
+              }
+            },
+            "static-negative": {
+              "action_counts": {
+                "REST": 84,
+                "MOVE_RESOURCE": 77,
+                "MOVE_SOCIAL": 68,
+                "HARVEST": 54,
+                "SHARE": 62,
+                "SIGNAL": 75,
+                "REPRODUCE": 2,
+                "FLEE": 71
+              },
+              "reproduce_attempts": 2,
+              "reproduce_successes": 2,
+              "reproduce_attempts_opportunity_open": 2,
+              "reproduce_attempts_opportunity_closed": 0,
+              "reproduce_policy_eligible_decisions": 6,
+              "unique_reproduce_policy_eligible_entities": 2,
+              "unique_reproduce_attempt_entities": 2,
+              "unique_reproduce_success_entities": 2,
+              "harvest_attempts": 54,
+              "harvest_successes": 17,
+              "reproduce_pre_energy": {
+                "count": 2,
+                "min": 2.9100003242492676,
+                "mean": 2.9700067043304443,
+                "max": 3.030013084411621,
+                "below_reproduction_threshold": 0
+              }
+            },
+            "crossing-increasing": {
+              "action_counts": {
+                "REST": 0,
+                "MOVE_RESOURCE": 0,
+                "MOVE_SOCIAL": 0,
+                "HARVEST": 0,
+                "SHARE": 0,
+                "SIGNAL": 0,
+                "REPRODUCE": 0,
+                "FLEE": 0
+              },
+              "reproduce_attempts": 0,
+              "reproduce_successes": 0,
+              "reproduce_attempts_opportunity_open": 0,
+              "reproduce_attempts_opportunity_closed": 0,
+              "reproduce_policy_eligible_decisions": 0,
+              "unique_reproduce_policy_eligible_entities": 0,
+              "unique_reproduce_attempt_entities": 0,
+              "unique_reproduce_success_entities": 0,
+              "harvest_attempts": 0,
+              "harvest_successes": 0,
+              "reproduce_pre_energy": {
+                "count": 0,
+                "min": null,
+                "mean": null,
+                "max": null,
+                "below_reproduction_threshold": 0
+              }
+            },
+            "crossing-decreasing": {
+              "action_counts": {
+                "REST": 0,
+                "MOVE_RESOURCE": 0,
+                "MOVE_SOCIAL": 0,
+                "HARVEST": 0,
+                "SHARE": 0,
+                "SIGNAL": 0,
+                "REPRODUCE": 0,
+                "FLEE": 0
+              },
+              "reproduce_attempts": 0,
+              "reproduce_successes": 0,
+              "reproduce_attempts_opportunity_open": 0,
+              "reproduce_attempts_opportunity_closed": 0,
+              "reproduce_policy_eligible_decisions": 0,
+              "unique_reproduce_policy_eligible_entities": 0,
+              "unique_reproduce_attempt_entities": 0,
+              "unique_reproduce_success_entities": 0,
+              "harvest_attempts": 0,
+              "harvest_successes": 0,
+              "reproduce_pre_energy": {
+                "count": 0,
+                "min": null,
+                "mean": null,
+                "max": null,
+                "below_reproduction_threshold": 0
+              }
+            },
+            "other": {
+              "action_counts": {
+                "REST": 0,
+                "MOVE_RESOURCE": 0,
+                "MOVE_SOCIAL": 0,
+                "HARVEST": 0,
+                "SHARE": 0,
+                "SIGNAL": 0,
+                "REPRODUCE": 0,
+                "FLEE": 0
+              },
+              "reproduce_attempts": 0,
+              "reproduce_successes": 0,
+              "reproduce_attempts_opportunity_open": 0,
+              "reproduce_attempts_opportunity_closed": 0,
+              "reproduce_policy_eligible_decisions": 0,
+              "unique_reproduce_policy_eligible_entities": 0,
+              "unique_reproduce_attempt_entities": 0,
+              "unique_reproduce_success_entities": 0,
+              "harvest_attempts": 0,
+              "harvest_successes": 0,
+              "reproduce_pre_energy": {
+                "count": 0,
+                "min": null,
+                "mean": null,
+                "max": null,
+                "below_reproduction_threshold": 0
+              }
+            }
+          },
+          "value_structure_mutation_births": 62,
+          "topology_accounting": {
+            "inherited_births": 125,
+            "mutated_births": 77,
+            "node_expression_mutations": 0,
+            "node_operator_mutations": 0,
+            "node_phase_mutations": 0,
+            "node_input_mutations": 0,
+            "node_output_mutations": 0,
+            "node_modulation_mutations": 57,
+            "node_retention_mutations": 0,
+            "edge_expression_mutations": 0,
+            "edge_routing_mutations": 0,
+            "edge_parameter_mutations": 61,
+            "neutralized_nodes": 0,
+            "neutralized_edges": 0,
+            "neutralized_excess_nodes": 0,
+            "neutralized_excess_edges": 0,
+            "birth_mutation_cost_units": 0,
+            "maintenance_batches": 300,
+            "maintenance_rows": 20133,
+            "expressed_node_ticks": 221463,
+            "expressed_edge_ticks": 40266,
+            "maintenance_cost_units": 0,
+            "physical_energy": 0.0
+          },
+          "forbidden_mutation_fields_zero": true,
+          "final_action_learned_bias_abs_max": 0.0885481908917427,
+          "final_action_bias_by_phenotype": {
+            "neutral": {
+              "reproduce": 0.0,
+              "harvest": 0.0
+            },
+            "static-positive": {
+              "reproduce": 0.0,
+              "harvest": 0.0
+            },
+            "static-negative": {
+              "reproduce": -0.04186401516199112,
+              "harvest": -0.023850361816585064
+            },
+            "crossing-increasing": {
+              "reproduce": 0.0,
+              "harvest": 0.0
+            },
+            "crossing-decreasing": {
+              "reproduce": 0.0,
+              "harvest": 0.0
+            },
+            "other": {
+              "reproduce": 0.0,
+              "harvest": 0.0
+            }
+          },
+          "write_cut_retained_learning_zero": true,
+          "fact_cut_modulation_curve_zero": true,
+          "shared_runtime_changed": false
+        },
+        "mutation-write-cut": {
+          "schema": "se-subject-vm-endogenous-context-value-formation-sg35-arm-v1",
+          "seed": 35111,
+          "arm": "mutation-write-cut",
+          "parameters": {
+            "seeds": [
+              35111
+            ],
+            "founders": 48,
+            "max_entities": 384,
+            "horizon_ticks": 500,
+            "mutation_probability": 0.75,
+            "field_mutation_probability": 0.65,
+            "gate_mutation_std": 0.25,
+            "gate_min": -1.5,
+            "gate_max": 1.5,
+            "bandwidth_mutation_std": 0.25,
+            "bandwidth_min": 0.25,
+            "bandwidth_max": 2.0,
+            "action_output_gate": 4.0,
+            "context_grid": [
+              0.1,
+              0.3,
+              0.5,
+              0.7,
+              0.9
+            ]
+          },
+          "mutation_enabled": true,
+          "write_cut": true,
+          "fact_path_cut": false,
+          "founder_value_ownership_zero": true,
+          "correct_sign_used": false,
+          "correct_action_used": false,
+          "observer_output_enters_subject_path": false,
+          "action_substrate_symmetric": true,
+          "only_value_edges_expressed": true,
+          "schedule_exact": true,
+          "final_alive": 52,
+          "total_births": 127,
+          "total_deaths": 123,
+          "successful_reproductions": 127,
+          "action_counts": {
+            "REST": 2926,
+            "MOVE_RESOURCE": 2918,
+            "MOVE_SOCIAL": 2862,
+            "HARVEST": 2921,
+            "SHARE": 2843,
+            "SIGNAL": 2738,
+            "REPRODUCE": 127,
+            "FLEE": 2792
+          },
+          "founder_phenotypes": {
+            "neutral": 48,
+            "static-positive": 0,
+            "static-negative": 0,
+            "crossing-increasing": 0,
+            "crossing-decreasing": 0,
+            "other": 0
+          },
+          "birth_phenotypes": {
+            "neutral": 118,
+            "static-positive": 2,
+            "static-negative": 7,
+            "crossing-increasing": 0,
+            "crossing-decreasing": 0,
+            "other": 0
+          },
+          "final_phenotypes": {
+            "neutral": 48,
+            "static-positive": 0,
+            "static-negative": 4,
+            "crossing-increasing": 0,
+            "crossing-decreasing": 0,
+            "other": 0
+          },
+          "snapshots": [
+            {
+              "tick": 50,
+              "alive": 74,
+              "phenotypes": {
+                "neutral": 73,
+                "static-positive": 0,
+                "static-negative": 1,
+                "crossing-increasing": 0,
+                "crossing-decreasing": 0,
+                "other": 0
+              }
+            },
+            {
+              "tick": 100,
+              "alive": 65,
+              "phenotypes": {
+                "neutral": 63,
+                "static-positive": 1,
+                "static-negative": 1,
+                "crossing-increasing": 0,
+                "crossing-decreasing": 0,
+                "other": 0
+              }
+            },
+            {
+              "tick": 150,
+              "alive": 67,
+              "phenotypes": {
+                "neutral": 65,
+                "static-positive": 1,
+                "static-negative": 1,
+                "crossing-increasing": 0,
+                "crossing-decreasing": 0,
+                "other": 0
+              }
+            },
+            {
+              "tick": 200,
+              "alive": 64,
+              "phenotypes": {
+                "neutral": 63,
+                "static-positive": 0,
+                "static-negative": 1,
+                "crossing-increasing": 0,
+                "crossing-decreasing": 0,
+                "other": 0
+              }
+            },
+            {
+              "tick": 250,
+              "alive": 61,
+              "phenotypes": {
+                "neutral": 58,
+                "static-positive": 0,
+                "static-negative": 3,
+                "crossing-increasing": 0,
+                "crossing-decreasing": 0,
+                "other": 0
+              }
+            },
+            {
+              "tick": 300,
+              "alive": 52,
+              "phenotypes": {
+                "neutral": 48,
+                "static-positive": 0,
+                "static-negative": 4,
+                "crossing-increasing": 0,
+                "crossing-decreasing": 0,
+                "other": 0
+              }
+            }
+          ],
+          "first_nonneutral_birth_tick": 8,
+          "phenotype_feedback_audit": {
+            "neutral": {
+              "births": 118,
+              "feedback_routed_events": 124,
+              "nonzero_modulation_events": 0,
+              "plasticity_update_events": 0,
+              "applied_l1_delta": 0.0,
+              "unique_feedback_entities": 61,
+              "unique_update_entities": 0
+            },
+            "static-positive": {
+              "births": 2,
+              "feedback_routed_events": 0,
+              "nonzero_modulation_events": 0,
+              "plasticity_update_events": 0,
+              "applied_l1_delta": 0.0,
+              "unique_feedback_entities": 0,
+              "unique_update_entities": 0
+            },
+            "static-negative": {
+              "births": 7,
+              "feedback_routed_events": 3,
+              "nonzero_modulation_events": 3,
+              "plasticity_update_events": 3,
+              "applied_l1_delta": 1.5,
+              "unique_feedback_entities": 2,
+              "unique_update_entities": 2
+            },
+            "crossing-increasing": {
+              "births": 0,
+              "feedback_routed_events": 0,
+              "nonzero_modulation_events": 0,
+              "plasticity_update_events": 0,
+              "applied_l1_delta": 0.0,
+              "unique_feedback_entities": 0,
+              "unique_update_entities": 0
+            },
+            "crossing-decreasing": {
+              "births": 0,
+              "feedback_routed_events": 0,
+              "nonzero_modulation_events": 0,
+              "plasticity_update_events": 0,
+              "applied_l1_delta": 0.0,
+              "unique_feedback_entities": 0,
+              "unique_update_entities": 0
+            },
+            "other": {
+              "births": 0,
+              "feedback_routed_events": 0,
+              "nonzero_modulation_events": 0,
+              "plasticity_update_events": 0,
+              "applied_l1_delta": 0.0,
+              "unique_feedback_entities": 0,
+              "unique_update_entities": 0
+            }
+          },
+          "nonneutral_feedback_exposure": {
+            "births": 9,
+            "feedback_routed_events": 3,
+            "nonzero_modulation_events": 3,
+            "plasticity_update_events": 3,
+            "unique_feedback_entities": 2,
+            "unique_update_entities": 2
+          },
+          "neutral_parent_child_phenotypes": {
+            "neutral": 118,
+            "static-positive": 2,
+            "static-negative": 4,
+            "crossing-increasing": 0,
+            "crossing-decreasing": 0,
+            "other": 0
+          },
+          "phenotype_transitions": {
+            "neutral": {
+              "neutral": 118,
+              "static-positive": 2,
+              "static-negative": 4,
+              "crossing-increasing": 0,
+              "crossing-decreasing": 0,
+              "other": 0
+            },
+            "static-positive": {
+              "neutral": 0,
+              "static-positive": 0,
+              "static-negative": 0,
+              "crossing-increasing": 0,
+              "crossing-decreasing": 0,
+              "other": 0
+            },
+            "static-negative": {
+              "neutral": 0,
+              "static-positive": 0,
+              "static-negative": 3,
+              "crossing-increasing": 0,
+              "crossing-decreasing": 0,
+              "other": 0
+            },
+            "crossing-increasing": {
+              "neutral": 0,
+              "static-positive": 0,
+              "static-negative": 0,
+              "crossing-increasing": 0,
+              "crossing-decreasing": 0,
+              "other": 0
+            },
+            "crossing-decreasing": {
+              "neutral": 0,
+              "static-positive": 0,
+              "static-negative": 0,
+              "crossing-increasing": 0,
+              "crossing-decreasing": 0,
+              "other": 0
+            },
+            "other": {
+              "neutral": 0,
+              "static-positive": 0,
+              "static-negative": 0,
+              "crossing-increasing": 0,
+              "crossing-decreasing": 0,
+              "other": 0
+            }
+          },
+          "nonneutral_parent_inheritance": {
+            "births": 3,
+            "same_phenotype_births": 3,
+            "same_phenotype_fraction": 1.0
+          },
+          "phenotype_action_resolution_audit": {
+            "neutral": {
+              "action_counts": {
+                "REST": 2819,
+                "MOVE_RESOURCE": 2818,
+                "MOVE_SOCIAL": 2784,
+                "HARVEST": 2839,
+                "SHARE": 2771,
+                "SIGNAL": 2638,
+                "REPRODUCE": 124,
+                "FLEE": 2696
+              },
+              "reproduce_attempts": 124,
+              "reproduce_successes": 124,
+              "reproduce_attempts_opportunity_open": 124,
+              "reproduce_attempts_opportunity_closed": 0,
+              "reproduce_policy_eligible_decisions": 945,
+              "unique_reproduce_policy_eligible_entities": 78,
+              "unique_reproduce_attempt_entities": 61,
+              "unique_reproduce_success_entities": 61,
+              "harvest_attempts": 2839,
+              "harvest_successes": 730,
+              "reproduce_pre_energy": {
+                "count": 124,
+                "min": 2.8000054359436035,
+                "mean": 3.581118599061043,
+                "max": 4.920000076293945,
+                "below_reproduction_threshold": 0
+              }
+            },
+            "static-positive": {
+              "action_counts": {
+                "REST": 16,
+                "MOVE_RESOURCE": 18,
+                "MOVE_SOCIAL": 11,
+                "HARVEST": 16,
+                "SHARE": 18,
+                "SIGNAL": 19,
+                "REPRODUCE": 0,
+                "FLEE": 17
+              },
+              "reproduce_attempts": 0,
+              "reproduce_successes": 0,
+              "reproduce_attempts_opportunity_open": 0,
+              "reproduce_attempts_opportunity_closed": 0,
+              "reproduce_policy_eligible_decisions": 0,
+              "unique_reproduce_policy_eligible_entities": 0,
+              "unique_reproduce_attempt_entities": 0,
+              "unique_reproduce_success_entities": 0,
+              "harvest_attempts": 16,
+              "harvest_successes": 4,
+              "reproduce_pre_energy": {
+                "count": 0,
+                "min": null,
+                "mean": null,
+                "max": null,
+                "below_reproduction_threshold": 0
+              }
+            },
+            "static-negative": {
+              "action_counts": {
+                "REST": 91,
+                "MOVE_RESOURCE": 82,
+                "MOVE_SOCIAL": 67,
+                "HARVEST": 66,
+                "SHARE": 54,
+                "SIGNAL": 81,
+                "REPRODUCE": 3,
+                "FLEE": 79
+              },
+              "reproduce_attempts": 3,
+              "reproduce_successes": 3,
+              "reproduce_attempts_opportunity_open": 3,
+              "reproduce_attempts_opportunity_closed": 0,
+              "reproduce_policy_eligible_decisions": 9,
+              "unique_reproduce_policy_eligible_entities": 2,
+              "unique_reproduce_attempt_entities": 2,
+              "unique_reproduce_success_entities": 2,
+              "harvest_attempts": 66,
+              "harvest_successes": 18,
+              "reproduce_pre_energy": {
+                "count": 3,
+                "min": 2.822169780731201,
+                "mean": 2.9207277297973633,
+                "max": 3.030013084411621,
+                "below_reproduction_threshold": 0
+              }
+            },
+            "crossing-increasing": {
+              "action_counts": {
+                "REST": 0,
+                "MOVE_RESOURCE": 0,
+                "MOVE_SOCIAL": 0,
+                "HARVEST": 0,
+                "SHARE": 0,
+                "SIGNAL": 0,
+                "REPRODUCE": 0,
+                "FLEE": 0
+              },
+              "reproduce_attempts": 0,
+              "reproduce_successes": 0,
+              "reproduce_attempts_opportunity_open": 0,
+              "reproduce_attempts_opportunity_closed": 0,
+              "reproduce_policy_eligible_decisions": 0,
+              "unique_reproduce_policy_eligible_entities": 0,
+              "unique_reproduce_attempt_entities": 0,
+              "unique_reproduce_success_entities": 0,
+              "harvest_attempts": 0,
+              "harvest_successes": 0,
+              "reproduce_pre_energy": {
+                "count": 0,
+                "min": null,
+                "mean": null,
+                "max": null,
+                "below_reproduction_threshold": 0
+              }
+            },
+            "crossing-decreasing": {
+              "action_counts": {
+                "REST": 0,
+                "MOVE_RESOURCE": 0,
+                "MOVE_SOCIAL": 0,
+                "HARVEST": 0,
+                "SHARE": 0,
+                "SIGNAL": 0,
+                "REPRODUCE": 0,
+                "FLEE": 0
+              },
+              "reproduce_attempts": 0,
+              "reproduce_successes": 0,
+              "reproduce_attempts_opportunity_open": 0,
+              "reproduce_attempts_opportunity_closed": 0,
+              "reproduce_policy_eligible_decisions": 0,
+              "unique_reproduce_policy_eligible_entities": 0,
+              "unique_reproduce_attempt_entities": 0,
+              "unique_reproduce_success_entities": 0,
+              "harvest_attempts": 0,
+              "harvest_successes": 0,
+              "reproduce_pre_energy": {
+                "count": 0,
+                "min": null,
+                "mean": null,
+                "max": null,
+                "below_reproduction_threshold": 0
+              }
+            },
+            "other": {
+              "action_counts": {
+                "REST": 0,
+                "MOVE_RESOURCE": 0,
+                "MOVE_SOCIAL": 0,
+                "HARVEST": 0,
+                "SHARE": 0,
+                "SIGNAL": 0,
+                "REPRODUCE": 0,
+                "FLEE": 0
+              },
+              "reproduce_attempts": 0,
+              "reproduce_successes": 0,
+              "reproduce_attempts_opportunity_open": 0,
+              "reproduce_attempts_opportunity_closed": 0,
+              "reproduce_policy_eligible_decisions": 0,
+              "unique_reproduce_policy_eligible_entities": 0,
+              "unique_reproduce_attempt_entities": 0,
+              "unique_reproduce_success_entities": 0,
+              "harvest_attempts": 0,
+              "harvest_successes": 0,
+              "reproduce_pre_energy": {
+                "count": 0,
+                "min": null,
+                "mean": null,
+                "max": null,
+                "below_reproduction_threshold": 0
+              }
+            }
+          },
+          "value_structure_mutation_births": 62,
+          "topology_accounting": {
+            "inherited_births": 127,
+            "mutated_births": 77,
+            "node_expression_mutations": 0,
+            "node_operator_mutations": 0,
+            "node_phase_mutations": 0,
+            "node_input_mutations": 0,
+            "node_output_mutations": 0,
+            "node_modulation_mutations": 58,
+            "node_retention_mutations": 0,
+            "edge_expression_mutations": 0,
+            "edge_routing_mutations": 0,
+            "edge_parameter_mutations": 61,
+            "neutralized_nodes": 0,
+            "neutralized_edges": 0,
+            "neutralized_excess_nodes": 0,
+            "neutralized_excess_edges": 0,
+            "birth_mutation_cost_units": 0,
+            "maintenance_batches": 300,
+            "maintenance_rows": 20127,
+            "expressed_node_ticks": 221397,
+            "expressed_edge_ticks": 40254,
+            "maintenance_cost_units": 0,
+            "physical_energy": 0.0
+          },
+          "forbidden_mutation_fields_zero": true,
+          "final_action_learned_bias_abs_max": 0.0,
+          "final_action_bias_by_phenotype": {
+            "neutral": {
+              "reproduce": 0.0,
+              "harvest": 0.0
+            },
+            "static-positive": {
+              "reproduce": 0.0,
+              "harvest": 0.0
+            },
+            "static-negative": {
+              "reproduce": 0.0,
+              "harvest": 0.0
+            },
+            "crossing-increasing": {
+              "reproduce": 0.0,
+              "harvest": 0.0
+            },
+            "crossing-decreasing": {
+              "reproduce": 0.0,
+              "harvest": 0.0
+            },
+            "other": {
+              "reproduce": 0.0,
+              "harvest": 0.0
+            }
+          },
+          "write_cut_retained_learning_zero": true,
+          "fact_cut_modulation_curve_zero": true,
+          "shared_runtime_changed": false
+        },
+        "mutation-fact-cut": {
+          "schema": "se-subject-vm-endogenous-context-value-formation-sg35-arm-v1",
+          "seed": 35111,
+          "arm": "mutation-fact-cut",
+          "parameters": {
+            "seeds": [
+              35111
+            ],
+            "founders": 48,
+            "max_entities": 384,
+            "horizon_ticks": 500,
+            "mutation_probability": 0.75,
+            "field_mutation_probability": 0.65,
+            "gate_mutation_std": 0.25,
+            "gate_min": -1.5,
+            "gate_max": 1.5,
+            "bandwidth_mutation_std": 0.25,
+            "bandwidth_min": 0.25,
+            "bandwidth_max": 2.0,
+            "action_output_gate": 4.0,
+            "context_grid": [
+              0.1,
+              0.3,
+              0.5,
+              0.7,
+              0.9
+            ]
+          },
+          "mutation_enabled": true,
+          "write_cut": false,
+          "fact_path_cut": true,
+          "founder_value_ownership_zero": true,
+          "correct_sign_used": false,
+          "correct_action_used": false,
+          "observer_output_enters_subject_path": false,
+          "action_substrate_symmetric": true,
+          "only_value_edges_expressed": true,
+          "schedule_exact": true,
+          "final_alive": 52,
+          "total_births": 127,
+          "total_deaths": 123,
+          "successful_reproductions": 127,
+          "action_counts": {
+            "REST": 2926,
+            "MOVE_RESOURCE": 2918,
+            "MOVE_SOCIAL": 2862,
+            "HARVEST": 2921,
+            "SHARE": 2843,
+            "SIGNAL": 2738,
+            "REPRODUCE": 127,
+            "FLEE": 2792
+          },
+          "founder_phenotypes": {
+            "neutral": 48,
+            "static-positive": 0,
+            "static-negative": 0,
+            "crossing-increasing": 0,
+            "crossing-decreasing": 0,
+            "other": 0
+          },
+          "birth_phenotypes": {
+            "neutral": 118,
+            "static-positive": 2,
+            "static-negative": 7,
+            "crossing-increasing": 0,
+            "crossing-decreasing": 0,
+            "other": 0
+          },
+          "final_phenotypes": {
+            "neutral": 48,
+            "static-positive": 0,
+            "static-negative": 4,
+            "crossing-increasing": 0,
+            "crossing-decreasing": 0,
+            "other": 0
+          },
+          "snapshots": [
+            {
+              "tick": 50,
+              "alive": 74,
+              "phenotypes": {
+                "neutral": 73,
+                "static-positive": 0,
+                "static-negative": 1,
+                "crossing-increasing": 0,
+                "crossing-decreasing": 0,
+                "other": 0
+              }
+            },
+            {
+              "tick": 100,
+              "alive": 65,
+              "phenotypes": {
+                "neutral": 63,
+                "static-positive": 1,
+                "static-negative": 1,
+                "crossing-increasing": 0,
+                "crossing-decreasing": 0,
+                "other": 0
+              }
+            },
+            {
+              "tick": 150,
+              "alive": 67,
+              "phenotypes": {
+                "neutral": 65,
+                "static-positive": 1,
+                "static-negative": 1,
+                "crossing-increasing": 0,
+                "crossing-decreasing": 0,
+                "other": 0
+              }
+            },
+            {
+              "tick": 200,
+              "alive": 64,
+              "phenotypes": {
+                "neutral": 63,
+                "static-positive": 0,
+                "static-negative": 1,
+                "crossing-increasing": 0,
+                "crossing-decreasing": 0,
+                "other": 0
+              }
+            },
+            {
+              "tick": 250,
+              "alive": 61,
+              "phenotypes": {
+                "neutral": 58,
+                "static-positive": 0,
+                "static-negative": 3,
+                "crossing-increasing": 0,
+                "crossing-decreasing": 0,
+                "other": 0
+              }
+            },
+            {
+              "tick": 300,
+              "alive": 52,
+              "phenotypes": {
+                "neutral": 48,
+                "static-positive": 0,
+                "static-negative": 4,
+                "crossing-increasing": 0,
+                "crossing-decreasing": 0,
+                "other": 0
+              }
+            }
+          ],
+          "first_nonneutral_birth_tick": 8,
+          "phenotype_feedback_audit": {
+            "neutral": {
+              "births": 118,
+              "feedback_routed_events": 0,
+              "nonzero_modulation_events": 0,
+              "plasticity_update_events": 0,
+              "applied_l1_delta": 0.0,
+              "unique_feedback_entities": 0,
+              "unique_update_entities": 0
+            },
+            "static-positive": {
+              "births": 2,
+              "feedback_routed_events": 0,
+              "nonzero_modulation_events": 0,
+              "plasticity_update_events": 0,
+              "applied_l1_delta": 0.0,
+              "unique_feedback_entities": 0,
+              "unique_update_entities": 0
+            },
+            "static-negative": {
+              "births": 7,
+              "feedback_routed_events": 0,
+              "nonzero_modulation_events": 0,
+              "plasticity_update_events": 0,
+              "applied_l1_delta": 0.0,
+              "unique_feedback_entities": 0,
+              "unique_update_entities": 0
+            },
+            "crossing-increasing": {
+              "births": 0,
+              "feedback_routed_events": 0,
+              "nonzero_modulation_events": 0,
+              "plasticity_update_events": 0,
+              "applied_l1_delta": 0.0,
+              "unique_feedback_entities": 0,
+              "unique_update_entities": 0
+            },
+            "crossing-decreasing": {
+              "births": 0,
+              "feedback_routed_events": 0,
+              "nonzero_modulation_events": 0,
+              "plasticity_update_events": 0,
+              "applied_l1_delta": 0.0,
+              "unique_feedback_entities": 0,
+              "unique_update_entities": 0
+            },
+            "other": {
+              "births": 0,
+              "feedback_routed_events": 0,
+              "nonzero_modulation_events": 0,
+              "plasticity_update_events": 0,
+              "applied_l1_delta": 0.0,
+              "unique_feedback_entities": 0,
+              "unique_update_entities": 0
+            }
+          },
+          "nonneutral_feedback_exposure": {
+            "births": 9,
+            "feedback_routed_events": 0,
+            "nonzero_modulation_events": 0,
+            "plasticity_update_events": 0,
+            "unique_feedback_entities": 0,
+            "unique_update_entities": 0
+          },
+          "neutral_parent_child_phenotypes": {
+            "neutral": 118,
+            "static-positive": 2,
+            "static-negative": 4,
+            "crossing-increasing": 0,
+            "crossing-decreasing": 0,
+            "other": 0
+          },
+          "phenotype_transitions": {
+            "neutral": {
+              "neutral": 118,
+              "static-positive": 2,
+              "static-negative": 4,
+              "crossing-increasing": 0,
+              "crossing-decreasing": 0,
+              "other": 0
+            },
+            "static-positive": {
+              "neutral": 0,
+              "static-positive": 0,
+              "static-negative": 0,
+              "crossing-increasing": 0,
+              "crossing-decreasing": 0,
+              "other": 0
+            },
+            "static-negative": {
+              "neutral": 0,
+              "static-positive": 0,
+              "static-negative": 3,
+              "crossing-increasing": 0,
+              "crossing-decreasing": 0,
+              "other": 0
+            },
+            "crossing-increasing": {
+              "neutral": 0,
+              "static-positive": 0,
+              "static-negative": 0,
+              "crossing-increasing": 0,
+              "crossing-decreasing": 0,
+              "other": 0
+            },
+            "crossing-decreasing": {
+              "neutral": 0,
+              "static-positive": 0,
+              "static-negative": 0,
+              "crossing-increasing": 0,
+              "crossing-decreasing": 0,
+              "other": 0
+            },
+            "other": {
+              "neutral": 0,
+              "static-positive": 0,
+              "static-negative": 0,
+              "crossing-increasing": 0,
+              "crossing-decreasing": 0,
+              "other": 0
+            }
+          },
+          "nonneutral_parent_inheritance": {
+            "births": 3,
+            "same_phenotype_births": 3,
+            "same_phenotype_fraction": 1.0
+          },
+          "phenotype_action_resolution_audit": {
+            "neutral": {
+              "action_counts": {
+                "REST": 2819,
+                "MOVE_RESOURCE": 2818,
+                "MOVE_SOCIAL": 2784,
+                "HARVEST": 2839,
+                "SHARE": 2771,
+                "SIGNAL": 2638,
+                "REPRODUCE": 124,
+                "FLEE": 2696
+              },
+              "reproduce_attempts": 124,
+              "reproduce_successes": 124,
+              "reproduce_attempts_opportunity_open": 124,
+              "reproduce_attempts_opportunity_closed": 0,
+              "reproduce_policy_eligible_decisions": 945,
+              "unique_reproduce_policy_eligible_entities": 78,
+              "unique_reproduce_attempt_entities": 61,
+              "unique_reproduce_success_entities": 61,
+              "harvest_attempts": 2839,
+              "harvest_successes": 730,
+              "reproduce_pre_energy": {
+                "count": 124,
+                "min": 2.8000054359436035,
+                "mean": 3.581118599061043,
+                "max": 4.920000076293945,
+                "below_reproduction_threshold": 0
+              }
+            },
+            "static-positive": {
+              "action_counts": {
+                "REST": 16,
+                "MOVE_RESOURCE": 18,
+                "MOVE_SOCIAL": 11,
+                "HARVEST": 16,
+                "SHARE": 18,
+                "SIGNAL": 19,
+                "REPRODUCE": 0,
+                "FLEE": 17
+              },
+              "reproduce_attempts": 0,
+              "reproduce_successes": 0,
+              "reproduce_attempts_opportunity_open": 0,
+              "reproduce_attempts_opportunity_closed": 0,
+              "reproduce_policy_eligible_decisions": 0,
+              "unique_reproduce_policy_eligible_entities": 0,
+              "unique_reproduce_attempt_entities": 0,
+              "unique_reproduce_success_entities": 0,
+              "harvest_attempts": 16,
+              "harvest_successes": 4,
+              "reproduce_pre_energy": {
+                "count": 0,
+                "min": null,
+                "mean": null,
+                "max": null,
+                "below_reproduction_threshold": 0
+              }
+            },
+            "static-negative": {
+              "action_counts": {
+                "REST": 91,
+                "MOVE_RESOURCE": 82,
+                "MOVE_SOCIAL": 67,
+                "HARVEST": 66,
+                "SHARE": 54,
+                "SIGNAL": 81,
+                "REPRODUCE": 3,
+                "FLEE": 79
+              },
+              "reproduce_attempts": 3,
+              "reproduce_successes": 3,
+              "reproduce_attempts_opportunity_open": 3,
+              "reproduce_attempts_opportunity_closed": 0,
+              "reproduce_policy_eligible_decisions": 9,
+              "unique_reproduce_policy_eligible_entities": 2,
+              "unique_reproduce_attempt_entities": 2,
+              "unique_reproduce_success_entities": 2,
+              "harvest_attempts": 66,
+              "harvest_successes": 18,
+              "reproduce_pre_energy": {
+                "count": 3,
+                "min": 2.822239875793457,
+                "mean": 2.9207510948181152,
+                "max": 3.030013084411621,
+                "below_reproduction_threshold": 0
+              }
+            },
+            "crossing-increasing": {
+              "action_counts": {
+                "REST": 0,
+                "MOVE_RESOURCE": 0,
+                "MOVE_SOCIAL": 0,
+                "HARVEST": 0,
+                "SHARE": 0,
+                "SIGNAL": 0,
+                "REPRODUCE": 0,
+                "FLEE": 0
+              },
+              "reproduce_attempts": 0,
+              "reproduce_successes": 0,
+              "reproduce_attempts_opportunity_open": 0,
+              "reproduce_attempts_opportunity_closed": 0,
+              "reproduce_policy_eligible_decisions": 0,
+              "unique_reproduce_policy_eligible_entities": 0,
+              "unique_reproduce_attempt_entities": 0,
+              "unique_reproduce_success_entities": 0,
+              "harvest_attempts": 0,
+              "harvest_successes": 0,
+              "reproduce_pre_energy": {
+                "count": 0,
+                "min": null,
+                "mean": null,
+                "max": null,
+                "below_reproduction_threshold": 0
+              }
+            },
+            "crossing-decreasing": {
+              "action_counts": {
+                "REST": 0,
+                "MOVE_RESOURCE": 0,
+                "MOVE_SOCIAL": 0,
+                "HARVEST": 0,
+                "SHARE": 0,
+                "SIGNAL": 0,
+                "REPRODUCE": 0,
+                "FLEE": 0
+              },
+              "reproduce_attempts": 0,
+              "reproduce_successes": 0,
+              "reproduce_attempts_opportunity_open": 0,
+              "reproduce_attempts_opportunity_closed": 0,
+              "reproduce_policy_eligible_decisions": 0,
+              "unique_reproduce_policy_eligible_entities": 0,
+              "unique_reproduce_attempt_entities": 0,
+              "unique_reproduce_success_entities": 0,
+              "harvest_attempts": 0,
+              "harvest_successes": 0,
+              "reproduce_pre_energy": {
+                "count": 0,
+                "min": null,
+                "mean": null,
+                "max": null,
+                "below_reproduction_threshold": 0
+              }
+            },
+            "other": {
+              "action_counts": {
+                "REST": 0,
+                "MOVE_RESOURCE": 0,
+                "MOVE_SOCIAL": 0,
+                "HARVEST": 0,
+                "SHARE": 0,
+                "SIGNAL": 0,
+                "REPRODUCE": 0,
+                "FLEE": 0
+              },
+              "reproduce_attempts": 0,
+              "reproduce_successes": 0,
+              "reproduce_attempts_opportunity_open": 0,
+              "reproduce_attempts_opportunity_closed": 0,
+              "reproduce_policy_eligible_decisions": 0,
+              "unique_reproduce_policy_eligible_entities": 0,
+              "unique_reproduce_attempt_entities": 0,
+              "unique_reproduce_success_entities": 0,
+              "harvest_attempts": 0,
+              "harvest_successes": 0,
+              "reproduce_pre_energy": {
+                "count": 0,
+                "min": null,
+                "mean": null,
+                "max": null,
+                "below_reproduction_threshold": 0
+              }
+            }
+          },
+          "value_structure_mutation_births": 62,
+          "topology_accounting": {
+            "inherited_births": 127,
+            "mutated_births": 77,
+            "node_expression_mutations": 0,
+            "node_operator_mutations": 0,
+            "node_phase_mutations": 0,
+            "node_input_mutations": 0,
+            "node_output_mutations": 0,
+            "node_modulation_mutations": 58,
+            "node_retention_mutations": 0,
+            "edge_expression_mutations": 0,
+            "edge_routing_mutations": 0,
+            "edge_parameter_mutations": 61,
+            "neutralized_nodes": 0,
+            "neutralized_edges": 0,
+            "neutralized_excess_nodes": 0,
+            "neutralized_excess_edges": 0,
+            "birth_mutation_cost_units": 0,
+            "maintenance_batches": 300,
+            "maintenance_rows": 20127,
+            "expressed_node_ticks": 221397,
+            "expressed_edge_ticks": 40254,
+            "maintenance_cost_units": 0,
+            "physical_energy": 0.0
+          },
+          "forbidden_mutation_fields_zero": true,
+          "final_action_learned_bias_abs_max": 0.0,
+          "final_action_bias_by_phenotype": {
+            "neutral": {
+              "reproduce": 0.0,
+              "harvest": 0.0
+            },
+            "static-positive": {
+              "reproduce": 0.0,
+              "harvest": 0.0
+            },
+            "static-negative": {
+              "reproduce": 0.0,
+              "harvest": 0.0
+            },
+            "crossing-increasing": {
+              "reproduce": 0.0,
+              "harvest": 0.0
+            },
+            "crossing-decreasing": {
+              "reproduce": 0.0,
+              "harvest": 0.0
+            },
+            "other": {
+              "reproduce": 0.0,
+              "harvest": 0.0
+            }
+          },
+          "write_cut_retained_learning_zero": true,
+          "fact_cut_modulation_curve_zero": true,
+          "shared_runtime_changed": false
+        },
+        "zero-mutation-intact": {
+          "schema": "se-subject-vm-endogenous-context-value-formation-sg35-arm-v1",
+          "seed": 35111,
+          "arm": "zero-mutation-intact",
+          "parameters": {
+            "seeds": [
+              35111
+            ],
+            "founders": 48,
+            "max_entities": 384,
+            "horizon_ticks": 500,
+            "mutation_probability": 0.75,
+            "field_mutation_probability": 0.65,
+            "gate_mutation_std": 0.25,
+            "gate_min": -1.5,
+            "gate_max": 1.5,
+            "bandwidth_mutation_std": 0.25,
+            "bandwidth_min": 0.25,
+            "bandwidth_max": 2.0,
+            "action_output_gate": 4.0,
+            "context_grid": [
+              0.1,
+              0.3,
+              0.5,
+              0.7,
+              0.9
+            ]
+          },
+          "mutation_enabled": false,
+          "write_cut": false,
+          "fact_path_cut": false,
+          "founder_value_ownership_zero": true,
+          "correct_sign_used": false,
+          "correct_action_used": false,
+          "observer_output_enters_subject_path": false,
+          "action_substrate_symmetric": true,
+          "only_value_edges_expressed": true,
+          "schedule_exact": true,
+          "final_alive": 52,
+          "total_births": 127,
+          "total_deaths": 123,
+          "successful_reproductions": 127,
+          "action_counts": {
+            "REST": 2926,
+            "MOVE_RESOURCE": 2918,
+            "MOVE_SOCIAL": 2862,
+            "HARVEST": 2921,
+            "SHARE": 2843,
+            "SIGNAL": 2738,
+            "REPRODUCE": 127,
+            "FLEE": 2792
+          },
+          "founder_phenotypes": {
+            "neutral": 48,
+            "static-positive": 0,
+            "static-negative": 0,
+            "crossing-increasing": 0,
+            "crossing-decreasing": 0,
+            "other": 0
+          },
+          "birth_phenotypes": {
+            "neutral": 127,
+            "static-positive": 0,
+            "static-negative": 0,
+            "crossing-increasing": 0,
+            "crossing-decreasing": 0,
+            "other": 0
+          },
+          "final_phenotypes": {
+            "neutral": 52,
+            "static-positive": 0,
+            "static-negative": 0,
+            "crossing-increasing": 0,
+            "crossing-decreasing": 0,
+            "other": 0
+          },
+          "snapshots": [
+            {
+              "tick": 50,
+              "alive": 74,
+              "phenotypes": {
+                "neutral": 74,
+                "static-positive": 0,
+                "static-negative": 0,
+                "crossing-increasing": 0,
+                "crossing-decreasing": 0,
+                "other": 0
+              }
+            },
+            {
+              "tick": 100,
+              "alive": 65,
+              "phenotypes": {
+                "neutral": 65,
+                "static-positive": 0,
+                "static-negative": 0,
+                "crossing-increasing": 0,
+                "crossing-decreasing": 0,
+                "other": 0
+              }
+            },
+            {
+              "tick": 150,
+              "alive": 67,
+              "phenotypes": {
+                "neutral": 67,
+                "static-positive": 0,
+                "static-negative": 0,
+                "crossing-increasing": 0,
+                "crossing-decreasing": 0,
+                "other": 0
+              }
+            },
+            {
+              "tick": 200,
+              "alive": 64,
+              "phenotypes": {
+                "neutral": 64,
+                "static-positive": 0,
+                "static-negative": 0,
+                "crossing-increasing": 0,
+                "crossing-decreasing": 0,
+                "other": 0
+              }
+            },
+            {
+              "tick": 250,
+              "alive": 61,
+              "phenotypes": {
+                "neutral": 61,
+                "static-positive": 0,
+                "static-negative": 0,
+                "crossing-increasing": 0,
+                "crossing-decreasing": 0,
+                "other": 0
+              }
+            },
+            {
+              "tick": 300,
+              "alive": 52,
+              "phenotypes": {
+                "neutral": 52,
+                "static-positive": 0,
+                "static-negative": 0,
+                "crossing-increasing": 0,
+                "crossing-decreasing": 0,
+                "other": 0
+              }
+            }
+          ],
+          "first_nonneutral_birth_tick": null,
+          "phenotype_feedback_audit": {
+            "neutral": {
+              "births": 127,
+              "feedback_routed_events": 127,
+              "nonzero_modulation_events": 0,
+              "plasticity_update_events": 0,
+              "applied_l1_delta": 0.0,
+              "unique_feedback_entities": 63,
+              "unique_update_entities": 0
+            },
+            "static-positive": {
+              "births": 0,
+              "feedback_routed_events": 0,
+              "nonzero_modulation_events": 0,
+              "plasticity_update_events": 0,
+              "applied_l1_delta": 0.0,
+              "unique_feedback_entities": 0,
+              "unique_update_entities": 0
+            },
+            "static-negative": {
+              "births": 0,
+              "feedback_routed_events": 0,
+              "nonzero_modulation_events": 0,
+              "plasticity_update_events": 0,
+              "applied_l1_delta": 0.0,
+              "unique_feedback_entities": 0,
+              "unique_update_entities": 0
+            },
+            "crossing-increasing": {
+              "births": 0,
+              "feedback_routed_events": 0,
+              "nonzero_modulation_events": 0,
+              "plasticity_update_events": 0,
+              "applied_l1_delta": 0.0,
+              "unique_feedback_entities": 0,
+              "unique_update_entities": 0
+            },
+            "crossing-decreasing": {
+              "births": 0,
+              "feedback_routed_events": 0,
+              "nonzero_modulation_events": 0,
+              "plasticity_update_events": 0,
+              "applied_l1_delta": 0.0,
+              "unique_feedback_entities": 0,
+              "unique_update_entities": 0
+            },
+            "other": {
+              "births": 0,
+              "feedback_routed_events": 0,
+              "nonzero_modulation_events": 0,
+              "plasticity_update_events": 0,
+              "applied_l1_delta": 0.0,
+              "unique_feedback_entities": 0,
+              "unique_update_entities": 0
+            }
+          },
+          "nonneutral_feedback_exposure": {
+            "births": 0,
+            "feedback_routed_events": 0,
+            "nonzero_modulation_events": 0,
+            "plasticity_update_events": 0,
+            "unique_feedback_entities": 0,
+            "unique_update_entities": 0
+          },
+          "neutral_parent_child_phenotypes": {
+            "neutral": 127,
+            "static-positive": 0,
+            "static-negative": 0,
+            "crossing-increasing": 0,
+            "crossing-decreasing": 0,
+            "other": 0
+          },
+          "phenotype_transitions": {
+            "neutral": {
+              "neutral": 127,
+              "static-positive": 0,
+              "static-negative": 0,
+              "crossing-increasing": 0,
+              "crossing-decreasing": 0,
+              "other": 0
+            },
+            "static-positive": {
+              "neutral": 0,
+              "static-positive": 0,
+              "static-negative": 0,
+              "crossing-increasing": 0,
+              "crossing-decreasing": 0,
+              "other": 0
+            },
+            "static-negative": {
+              "neutral": 0,
+              "static-positive": 0,
+              "static-negative": 0,
+              "crossing-increasing": 0,
+              "crossing-decreasing": 0,
+              "other": 0
+            },
+            "crossing-increasing": {
+              "neutral": 0,
+              "static-positive": 0,
+              "static-negative": 0,
+              "crossing-increasing": 0,
+              "crossing-decreasing": 0,
+              "other": 0
+            },
+            "crossing-decreasing": {
+              "neutral": 0,
+              "static-positive": 0,
+              "static-negative": 0,
+              "crossing-increasing": 0,
+              "crossing-decreasing": 0,
+              "other": 0
+            },
+            "other": {
+              "neutral": 0,
+              "static-positive": 0,
+              "static-negative": 0,
+              "crossing-increasing": 0,
+              "crossing-decreasing": 0,
+              "other": 0
+            }
+          },
+          "nonneutral_parent_inheritance": {
+            "births": 0,
+            "same_phenotype_births": 0,
+            "same_phenotype_fraction": 0.0
+          },
+          "phenotype_action_resolution_audit": {
+            "neutral": {
+              "action_counts": {
+                "REST": 2926,
+                "MOVE_RESOURCE": 2918,
+                "MOVE_SOCIAL": 2862,
+                "HARVEST": 2921,
+                "SHARE": 2843,
+                "SIGNAL": 2738,
+                "REPRODUCE": 127,
+                "FLEE": 2792
+              },
+              "reproduce_attempts": 127,
+              "reproduce_successes": 127,
+              "reproduce_attempts_opportunity_open": 127,
+              "reproduce_attempts_opportunity_closed": 0,
+              "reproduce_policy_eligible_decisions": 954,
+              "unique_reproduce_policy_eligible_entities": 80,
+              "unique_reproduce_attempt_entities": 63,
+              "unique_reproduce_success_entities": 63,
+              "harvest_attempts": 2921,
+              "harvest_successes": 752,
+              "reproduce_pre_energy": {
+                "count": 127,
+                "min": 2.8000054359436035,
+                "mean": 3.5655193666773517,
+                "max": 4.920000076293945,
+                "below_reproduction_threshold": 0
+              }
+            },
+            "static-positive": {
+              "action_counts": {
+                "REST": 0,
+                "MOVE_RESOURCE": 0,
+                "MOVE_SOCIAL": 0,
+                "HARVEST": 0,
+                "SHARE": 0,
+                "SIGNAL": 0,
+                "REPRODUCE": 0,
+                "FLEE": 0
+              },
+              "reproduce_attempts": 0,
+              "reproduce_successes": 0,
+              "reproduce_attempts_opportunity_open": 0,
+              "reproduce_attempts_opportunity_closed": 0,
+              "reproduce_policy_eligible_decisions": 0,
+              "unique_reproduce_policy_eligible_entities": 0,
+              "unique_reproduce_attempt_entities": 0,
+              "unique_reproduce_success_entities": 0,
+              "harvest_attempts": 0,
+              "harvest_successes": 0,
+              "reproduce_pre_energy": {
+                "count": 0,
+                "min": null,
+                "mean": null,
+                "max": null,
+                "below_reproduction_threshold": 0
+              }
+            },
+            "static-negative": {
+              "action_counts": {
+                "REST": 0,
+                "MOVE_RESOURCE": 0,
+                "MOVE_SOCIAL": 0,
+                "HARVEST": 0,
+                "SHARE": 0,
+                "SIGNAL": 0,
+                "REPRODUCE": 0,
+                "FLEE": 0
+              },
+              "reproduce_attempts": 0,
+              "reproduce_successes": 0,
+              "reproduce_attempts_opportunity_open": 0,
+              "reproduce_attempts_opportunity_closed": 0,
+              "reproduce_policy_eligible_decisions": 0,
+              "unique_reproduce_policy_eligible_entities": 0,
+              "unique_reproduce_attempt_entities": 0,
+              "unique_reproduce_success_entities": 0,
+              "harvest_attempts": 0,
+              "harvest_successes": 0,
+              "reproduce_pre_energy": {
+                "count": 0,
+                "min": null,
+                "mean": null,
+                "max": null,
+                "below_reproduction_threshold": 0
+              }
+            },
+            "crossing-increasing": {
+              "action_counts": {
+                "REST": 0,
+                "MOVE_RESOURCE": 0,
+                "MOVE_SOCIAL": 0,
+                "HARVEST": 0,
+                "SHARE": 0,
+                "SIGNAL": 0,
+                "REPRODUCE": 0,
+                "FLEE": 0
+              },
+              "reproduce_attempts": 0,
+              "reproduce_successes": 0,
+              "reproduce_attempts_opportunity_open": 0,
+              "reproduce_attempts_opportunity_closed": 0,
+              "reproduce_policy_eligible_decisions": 0,
+              "unique_reproduce_policy_eligible_entities": 0,
+              "unique_reproduce_attempt_entities": 0,
+              "unique_reproduce_success_entities": 0,
+              "harvest_attempts": 0,
+              "harvest_successes": 0,
+              "reproduce_pre_energy": {
+                "count": 0,
+                "min": null,
+                "mean": null,
+                "max": null,
+                "below_reproduction_threshold": 0
+              }
+            },
+            "crossing-decreasing": {
+              "action_counts": {
+                "REST": 0,
+                "MOVE_RESOURCE": 0,
+                "MOVE_SOCIAL": 0,
+                "HARVEST": 0,
+                "SHARE": 0,
+                "SIGNAL": 0,
+                "REPRODUCE": 0,
+                "FLEE": 0
+              },
+              "reproduce_attempts": 0,
+              "reproduce_successes": 0,
+              "reproduce_attempts_opportunity_open": 0,
+              "reproduce_attempts_opportunity_closed": 0,
+              "reproduce_policy_eligible_decisions": 0,
+              "unique_reproduce_policy_eligible_entities": 0,
+              "unique_reproduce_attempt_entities": 0,
+              "unique_reproduce_success_entities": 0,
+              "harvest_attempts": 0,
+              "harvest_successes": 0,
+              "reproduce_pre_energy": {
+                "count": 0,
+                "min": null,
+                "mean": null,
+                "max": null,
+                "below_reproduction_threshold": 0
+              }
+            },
+            "other": {
+              "action_counts": {
+                "REST": 0,
+                "MOVE_RESOURCE": 0,
+                "MOVE_SOCIAL": 0,
+                "HARVEST": 0,
+                "SHARE": 0,
+                "SIGNAL": 0,
+                "REPRODUCE": 0,
+                "FLEE": 0
+              },
+              "reproduce_attempts": 0,
+              "reproduce_successes": 0,
+              "reproduce_attempts_opportunity_open": 0,
+              "reproduce_attempts_opportunity_closed": 0,
+              "reproduce_policy_eligible_decisions": 0,
+              "unique_reproduce_policy_eligible_entities": 0,
+              "unique_reproduce_attempt_entities": 0,
+              "unique_reproduce_success_entities": 0,
+              "harvest_attempts": 0,
+              "harvest_successes": 0,
+              "reproduce_pre_energy": {
+                "count": 0,
+                "min": null,
+                "mean": null,
+                "max": null,
+                "below_reproduction_threshold": 0
+              }
+            }
+          },
+          "value_structure_mutation_births": 0,
+          "topology_accounting": {
+            "inherited_births": 0,
+            "mutated_births": 0,
+            "node_expression_mutations": 0,
+            "node_operator_mutations": 0,
+            "node_phase_mutations": 0,
+            "node_input_mutations": 0,
+            "node_output_mutations": 0,
+            "node_modulation_mutations": 0,
+            "node_retention_mutations": 0,
+            "edge_expression_mutations": 0,
+            "edge_routing_mutations": 0,
+            "edge_parameter_mutations": 0,
+            "neutralized_nodes": 0,
+            "neutralized_edges": 0,
+            "neutralized_excess_nodes": 0,
+            "neutralized_excess_edges": 0,
+            "birth_mutation_cost_units": 0,
+            "maintenance_batches": 0,
+            "maintenance_rows": 0,
+            "expressed_node_ticks": 0,
+            "expressed_edge_ticks": 0,
+            "maintenance_cost_units": 0,
+            "physical_energy": 0.0
+          },
+          "forbidden_mutation_fields_zero": true,
+          "final_action_learned_bias_abs_max": 0.0,
+          "final_action_bias_by_phenotype": {
+            "neutral": {
+              "reproduce": 0.0,
+              "harvest": 0.0
+            },
+            "static-positive": {
+              "reproduce": 0.0,
+              "harvest": 0.0
+            },
+            "static-negative": {
+              "reproduce": 0.0,
+              "harvest": 0.0
+            },
+            "crossing-increasing": {
+              "reproduce": 0.0,
+              "harvest": 0.0
+            },
+            "crossing-decreasing": {
+              "reproduce": 0.0,
+              "harvest": 0.0
+            },
+            "other": {
+              "reproduce": 0.0,
+              "harvest": 0.0
+            }
+          },
+          "write_cut_retained_learning_zero": true,
+          "fact_cut_modulation_curve_zero": true,
+          "shared_runtime_changed": false
+        }
+      }
+    },
+    {
+      "seed": 35112,
+      "arms": {
+        "mutation-intact": {
+          "schema": "se-subject-vm-endogenous-context-value-formation-sg35-arm-v1",
+          "seed": 35112,
+          "arm": "mutation-intact",
+          "parameters": {
+            "seeds": [
+              35112
+            ],
+            "founders": 48,
+            "max_entities": 384,
+            "horizon_ticks": 500,
+            "mutation_probability": 0.75,
+            "field_mutation_probability": 0.65,
+            "gate_mutation_std": 0.25,
+            "gate_min": -1.5,
+            "gate_max": 1.5,
+            "bandwidth_mutation_std": 0.25,
+            "bandwidth_min": 0.25,
+            "bandwidth_max": 2.0,
+            "action_output_gate": 4.0,
+            "context_grid": [
+              0.1,
+              0.3,
+              0.5,
+              0.7,
+              0.9
+            ]
+          },
+          "mutation_enabled": true,
+          "write_cut": false,
+          "fact_path_cut": false,
+          "founder_value_ownership_zero": true,
+          "correct_sign_used": false,
+          "correct_action_used": false,
+          "observer_output_enters_subject_path": false,
+          "action_substrate_symmetric": true,
+          "only_value_edges_expressed": true,
+          "schedule_exact": true,
+          "final_alive": 48,
+          "total_births": 109,
+          "total_deaths": 109,
+          "successful_reproductions": 109,
+          "action_counts": {
+            "REST": 2581,
+            "MOVE_RESOURCE": 2600,
+            "MOVE_SOCIAL": 2562,
+            "HARVEST": 2599,
+            "SHARE": 2551,
+            "SIGNAL": 2628,
+            "REPRODUCE": 109,
+            "FLEE": 2688
+          },
+          "founder_phenotypes": {
+            "neutral": 48,
+            "static-positive": 0,
+            "static-negative": 0,
+            "crossing-increasing": 0,
+            "crossing-decreasing": 0,
+            "other": 0
+          },
+          "birth_phenotypes": {
+            "neutral": 101,
+            "static-positive": 5,
+            "static-negative": 3,
+            "crossing-increasing": 0,
+            "crossing-decreasing": 0,
+            "other": 0
+          },
+          "final_phenotypes": {
+            "neutral": 44,
+            "static-positive": 4,
+            "static-negative": 0,
+            "crossing-increasing": 0,
+            "crossing-decreasing": 0,
+            "other": 0
+          },
+          "snapshots": [
+            {
+              "tick": 50,
+              "alive": 71,
+              "phenotypes": {
+                "neutral": 69,
+                "static-positive": 1,
+                "static-negative": 1,
+                "crossing-increasing": 0,
+                "crossing-decreasing": 0,
+                "other": 0
+              }
+            },
+            {
+              "tick": 100,
+              "alive": 69,
+              "phenotypes": {
+                "neutral": 66,
+                "static-positive": 1,
+                "static-negative": 2,
+                "crossing-increasing": 0,
+                "crossing-decreasing": 0,
+                "other": 0
+              }
+            },
+            {
+              "tick": 150,
+              "alive": 60,
+              "phenotypes": {
+                "neutral": 59,
+                "static-positive": 0,
+                "static-negative": 1,
+                "crossing-increasing": 0,
+                "crossing-decreasing": 0,
+                "other": 0
+              }
+            },
+            {
+              "tick": 200,
+              "alive": 58,
+              "phenotypes": {
+                "neutral": 56,
+                "static-positive": 1,
+                "static-negative": 1,
+                "crossing-increasing": 0,
+                "crossing-decreasing": 0,
+                "other": 0
+              }
+            },
+            {
+              "tick": 250,
+              "alive": 56,
+              "phenotypes": {
+                "neutral": 53,
+                "static-positive": 3,
+                "static-negative": 0,
+                "crossing-increasing": 0,
+                "crossing-decreasing": 0,
+                "other": 0
+              }
+            },
+            {
+              "tick": 300,
+              "alive": 48,
+              "phenotypes": {
+                "neutral": 44,
+                "static-positive": 4,
+                "static-negative": 0,
+                "crossing-increasing": 0,
+                "crossing-decreasing": 0,
+                "other": 0
+              }
+            }
+          ],
+          "first_nonneutral_birth_tick": 4,
+          "phenotype_feedback_audit": {
+            "neutral": {
+              "births": 101,
+              "feedback_routed_events": 109,
+              "nonzero_modulation_events": 0,
+              "plasticity_update_events": 0,
+              "applied_l1_delta": 0.0,
+              "unique_feedback_entities": 55,
+              "unique_update_entities": 0
+            },
+            "static-positive": {
+              "births": 5,
+              "feedback_routed_events": 0,
+              "nonzero_modulation_events": 0,
+              "plasticity_update_events": 0,
+              "applied_l1_delta": 0.0,
+              "unique_feedback_entities": 0,
+              "unique_update_entities": 0
+            },
+            "static-negative": {
+              "births": 3,
+              "feedback_routed_events": 0,
+              "nonzero_modulation_events": 0,
+              "plasticity_update_events": 0,
+              "applied_l1_delta": 0.0,
+              "unique_feedback_entities": 0,
+              "unique_update_entities": 0
+            },
+            "crossing-increasing": {
+              "births": 0,
+              "feedback_routed_events": 0,
+              "nonzero_modulation_events": 0,
+              "plasticity_update_events": 0,
+              "applied_l1_delta": 0.0,
+              "unique_feedback_entities": 0,
+              "unique_update_entities": 0
+            },
+            "crossing-decreasing": {
+              "births": 0,
+              "feedback_routed_events": 0,
+              "nonzero_modulation_events": 0,
+              "plasticity_update_events": 0,
+              "applied_l1_delta": 0.0,
+              "unique_feedback_entities": 0,
+              "unique_update_entities": 0
+            },
+            "other": {
+              "births": 0,
+              "feedback_routed_events": 0,
+              "nonzero_modulation_events": 0,
+              "plasticity_update_events": 0,
+              "applied_l1_delta": 0.0,
+              "unique_feedback_entities": 0,
+              "unique_update_entities": 0
+            }
+          },
+          "nonneutral_feedback_exposure": {
+            "births": 8,
+            "feedback_routed_events": 0,
+            "nonzero_modulation_events": 0,
+            "plasticity_update_events": 0,
+            "unique_feedback_entities": 0,
+            "unique_update_entities": 0
+          },
+          "neutral_parent_child_phenotypes": {
+            "neutral": 101,
+            "static-positive": 5,
+            "static-negative": 3,
+            "crossing-increasing": 0,
+            "crossing-decreasing": 0,
+            "other": 0
+          },
+          "phenotype_transitions": {
+            "neutral": {
+              "neutral": 101,
+              "static-positive": 5,
+              "static-negative": 3,
+              "crossing-increasing": 0,
+              "crossing-decreasing": 0,
+              "other": 0
+            },
+            "static-positive": {
+              "neutral": 0,
+              "static-positive": 0,
+              "static-negative": 0,
+              "crossing-increasing": 0,
+              "crossing-decreasing": 0,
+              "other": 0
+            },
+            "static-negative": {
+              "neutral": 0,
+              "static-positive": 0,
+              "static-negative": 0,
+              "crossing-increasing": 0,
+              "crossing-decreasing": 0,
+              "other": 0
+            },
+            "crossing-increasing": {
+              "neutral": 0,
+              "static-positive": 0,
+              "static-negative": 0,
+              "crossing-increasing": 0,
+              "crossing-decreasing": 0,
+              "other": 0
+            },
+            "crossing-decreasing": {
+              "neutral": 0,
+              "static-positive": 0,
+              "static-negative": 0,
+              "crossing-increasing": 0,
+              "crossing-decreasing": 0,
+              "other": 0
+            },
+            "other": {
+              "neutral": 0,
+              "static-positive": 0,
+              "static-negative": 0,
+              "crossing-increasing": 0,
+              "crossing-decreasing": 0,
+              "other": 0
+            }
+          },
+          "nonneutral_parent_inheritance": {
+            "births": 0,
+            "same_phenotype_births": 0,
+            "same_phenotype_fraction": 0.0
+          },
+          "phenotype_action_resolution_audit": {
+            "neutral": {
+              "action_counts": {
+                "REST": 2498,
+                "MOVE_RESOURCE": 2499,
+                "MOVE_SOCIAL": 2467,
+                "HARVEST": 2513,
+                "SHARE": 2463,
+                "SIGNAL": 2526,
+                "REPRODUCE": 109,
+                "FLEE": 2592
+              },
+              "reproduce_attempts": 109,
+              "reproduce_successes": 109,
+              "reproduce_attempts_opportunity_open": 109,
+              "reproduce_attempts_opportunity_closed": 0,
+              "reproduce_policy_eligible_decisions": 904,
+              "unique_reproduce_policy_eligible_entities": 72,
+              "unique_reproduce_attempt_entities": 55,
+              "unique_reproduce_success_entities": 55,
+              "harvest_attempts": 2513,
+              "harvest_successes": 645,
+              "reproduce_pre_energy": {
+                "count": 109,
+                "min": 2.800001382827759,
+                "mean": 3.5555789667531985,
+                "max": 4.920000076293945,
+                "below_reproduction_threshold": 0
+              }
+            },
+            "static-positive": {
+              "action_counts": {
+                "REST": 56,
+                "MOVE_RESOURCE": 61,
+                "MOVE_SOCIAL": 53,
+                "HARVEST": 56,
+                "SHARE": 52,
+                "SIGNAL": 66,
+                "REPRODUCE": 0,
+                "FLEE": 58
+              },
+              "reproduce_attempts": 0,
+              "reproduce_successes": 0,
+              "reproduce_attempts_opportunity_open": 0,
+              "reproduce_attempts_opportunity_closed": 0,
+              "reproduce_policy_eligible_decisions": 8,
+              "unique_reproduce_policy_eligible_entities": 1,
+              "unique_reproduce_attempt_entities": 0,
+              "unique_reproduce_success_entities": 0,
+              "harvest_attempts": 56,
+              "harvest_successes": 13,
+              "reproduce_pre_energy": {
+                "count": 0,
+                "min": null,
+                "mean": null,
+                "max": null,
+                "below_reproduction_threshold": 0
+              }
+            },
+            "static-negative": {
+              "action_counts": {
+                "REST": 27,
+                "MOVE_RESOURCE": 40,
+                "MOVE_SOCIAL": 42,
+                "HARVEST": 30,
+                "SHARE": 36,
+                "SIGNAL": 36,
+                "REPRODUCE": 0,
+                "FLEE": 38
+              },
+              "reproduce_attempts": 0,
+              "reproduce_successes": 0,
+              "reproduce_attempts_opportunity_open": 0,
+              "reproduce_attempts_opportunity_closed": 0,
+              "reproduce_policy_eligible_decisions": 0,
+              "unique_reproduce_policy_eligible_entities": 0,
+              "unique_reproduce_attempt_entities": 0,
+              "unique_reproduce_success_entities": 0,
+              "harvest_attempts": 30,
+              "harvest_successes": 7,
+              "reproduce_pre_energy": {
+                "count": 0,
+                "min": null,
+                "mean": null,
+                "max": null,
+                "below_reproduction_threshold": 0
+              }
+            },
+            "crossing-increasing": {
+              "action_counts": {
+                "REST": 0,
+                "MOVE_RESOURCE": 0,
+                "MOVE_SOCIAL": 0,
+                "HARVEST": 0,
+                "SHARE": 0,
+                "SIGNAL": 0,
+                "REPRODUCE": 0,
+                "FLEE": 0
+              },
+              "reproduce_attempts": 0,
+              "reproduce_successes": 0,
+              "reproduce_attempts_opportunity_open": 0,
+              "reproduce_attempts_opportunity_closed": 0,
+              "reproduce_policy_eligible_decisions": 0,
+              "unique_reproduce_policy_eligible_entities": 0,
+              "unique_reproduce_attempt_entities": 0,
+              "unique_reproduce_success_entities": 0,
+              "harvest_attempts": 0,
+              "harvest_successes": 0,
+              "reproduce_pre_energy": {
+                "count": 0,
+                "min": null,
+                "mean": null,
+                "max": null,
+                "below_reproduction_threshold": 0
+              }
+            },
+            "crossing-decreasing": {
+              "action_counts": {
+                "REST": 0,
+                "MOVE_RESOURCE": 0,
+                "MOVE_SOCIAL": 0,
+                "HARVEST": 0,
+                "SHARE": 0,
+                "SIGNAL": 0,
+                "REPRODUCE": 0,
+                "FLEE": 0
+              },
+              "reproduce_attempts": 0,
+              "reproduce_successes": 0,
+              "reproduce_attempts_opportunity_open": 0,
+              "reproduce_attempts_opportunity_closed": 0,
+              "reproduce_policy_eligible_decisions": 0,
+              "unique_reproduce_policy_eligible_entities": 0,
+              "unique_reproduce_attempt_entities": 0,
+              "unique_reproduce_success_entities": 0,
+              "harvest_attempts": 0,
+              "harvest_successes": 0,
+              "reproduce_pre_energy": {
+                "count": 0,
+                "min": null,
+                "mean": null,
+                "max": null,
+                "below_reproduction_threshold": 0
+              }
+            },
+            "other": {
+              "action_counts": {
+                "REST": 0,
+                "MOVE_RESOURCE": 0,
+                "MOVE_SOCIAL": 0,
+                "HARVEST": 0,
+                "SHARE": 0,
+                "SIGNAL": 0,
+                "REPRODUCE": 0,
+                "FLEE": 0
+              },
+              "reproduce_attempts": 0,
+              "reproduce_successes": 0,
+              "reproduce_attempts_opportunity_open": 0,
+              "reproduce_attempts_opportunity_closed": 0,
+              "reproduce_policy_eligible_decisions": 0,
+              "unique_reproduce_policy_eligible_entities": 0,
+              "unique_reproduce_attempt_entities": 0,
+              "unique_reproduce_success_entities": 0,
+              "harvest_attempts": 0,
+              "harvest_successes": 0,
+              "reproduce_pre_energy": {
+                "count": 0,
+                "min": null,
+                "mean": null,
+                "max": null,
+                "below_reproduction_threshold": 0
+              }
+            }
+          },
+          "value_structure_mutation_births": 56,
+          "topology_accounting": {
+            "inherited_births": 109,
+            "mutated_births": 72,
+            "node_expression_mutations": 0,
+            "node_operator_mutations": 0,
+            "node_phase_mutations": 0,
+            "node_input_mutations": 0,
+            "node_output_mutations": 0,
+            "node_modulation_mutations": 59,
+            "node_retention_mutations": 0,
+            "edge_expression_mutations": 0,
+            "edge_routing_mutations": 0,
+            "edge_parameter_mutations": 54,
+            "neutralized_nodes": 0,
+            "neutralized_edges": 0,
+            "neutralized_excess_nodes": 0,
+            "neutralized_excess_edges": 0,
+            "birth_mutation_cost_units": 0,
+            "maintenance_batches": 300,
+            "maintenance_rows": 18318,
+            "expressed_node_ticks": 201498,
+            "expressed_edge_ticks": 36636,
+            "maintenance_cost_units": 0,
+            "physical_energy": 0.0
+          },
+          "forbidden_mutation_fields_zero": true,
+          "final_action_learned_bias_abs_max": 0.0,
+          "final_action_bias_by_phenotype": {
+            "neutral": {
+              "reproduce": 0.0,
+              "harvest": 0.0
+            },
+            "static-positive": {
+              "reproduce": 0.0,
+              "harvest": 0.0
+            },
+            "static-negative": {
+              "reproduce": 0.0,
+              "harvest": 0.0
+            },
+            "crossing-increasing": {
+              "reproduce": 0.0,
+              "harvest": 0.0
+            },
+            "crossing-decreasing": {
+              "reproduce": 0.0,
+              "harvest": 0.0
+            },
+            "other": {
+              "reproduce": 0.0,
+              "harvest": 0.0
+            }
+          },
+          "write_cut_retained_learning_zero": true,
+          "fact_cut_modulation_curve_zero": true,
+          "shared_runtime_changed": false
+        },
+        "mutation-write-cut": {
+          "schema": "se-subject-vm-endogenous-context-value-formation-sg35-arm-v1",
+          "seed": 35112,
+          "arm": "mutation-write-cut",
+          "parameters": {
+            "seeds": [
+              35112
+            ],
+            "founders": 48,
+            "max_entities": 384,
+            "horizon_ticks": 500,
+            "mutation_probability": 0.75,
+            "field_mutation_probability": 0.65,
+            "gate_mutation_std": 0.25,
+            "gate_min": -1.5,
+            "gate_max": 1.5,
+            "bandwidth_mutation_std": 0.25,
+            "bandwidth_min": 0.25,
+            "bandwidth_max": 2.0,
+            "action_output_gate": 4.0,
+            "context_grid": [
+              0.1,
+              0.3,
+              0.5,
+              0.7,
+              0.9
+            ]
+          },
+          "mutation_enabled": true,
+          "write_cut": true,
+          "fact_path_cut": false,
+          "founder_value_ownership_zero": true,
+          "correct_sign_used": false,
+          "correct_action_used": false,
+          "observer_output_enters_subject_path": false,
+          "action_substrate_symmetric": true,
+          "only_value_edges_expressed": true,
+          "schedule_exact": true,
+          "final_alive": 48,
+          "total_births": 109,
+          "total_deaths": 109,
+          "successful_reproductions": 109,
+          "action_counts": {
+            "REST": 2581,
+            "MOVE_RESOURCE": 2600,
+            "MOVE_SOCIAL": 2562,
+            "HARVEST": 2599,
+            "SHARE": 2551,
+            "SIGNAL": 2628,
+            "REPRODUCE": 109,
+            "FLEE": 2688
+          },
+          "founder_phenotypes": {
+            "neutral": 48,
+            "static-positive": 0,
+            "static-negative": 0,
+            "crossing-increasing": 0,
+            "crossing-decreasing": 0,
+            "other": 0
+          },
+          "birth_phenotypes": {
+            "neutral": 101,
+            "static-positive": 5,
+            "static-negative": 3,
+            "crossing-increasing": 0,
+            "crossing-decreasing": 0,
+            "other": 0
+          },
+          "final_phenotypes": {
+            "neutral": 44,
+            "static-positive": 4,
+            "static-negative": 0,
+            "crossing-increasing": 0,
+            "crossing-decreasing": 0,
+            "other": 0
+          },
+          "snapshots": [
+            {
+              "tick": 50,
+              "alive": 71,
+              "phenotypes": {
+                "neutral": 69,
+                "static-positive": 1,
+                "static-negative": 1,
+                "crossing-increasing": 0,
+                "crossing-decreasing": 0,
+                "other": 0
+              }
+            },
+            {
+              "tick": 100,
+              "alive": 69,
+              "phenotypes": {
+                "neutral": 66,
+                "static-positive": 1,
+                "static-negative": 2,
+                "crossing-increasing": 0,
+                "crossing-decreasing": 0,
+                "other": 0
+              }
+            },
+            {
+              "tick": 150,
+              "alive": 60,
+              "phenotypes": {
+                "neutral": 59,
+                "static-positive": 0,
+                "static-negative": 1,
+                "crossing-increasing": 0,
+                "crossing-decreasing": 0,
+                "other": 0
+              }
+            },
+            {
+              "tick": 200,
+              "alive": 58,
+              "phenotypes": {
+                "neutral": 56,
+                "static-positive": 1,
+                "static-negative": 1,
+                "crossing-increasing": 0,
+                "crossing-decreasing": 0,
+                "other": 0
+              }
+            },
+            {
+              "tick": 250,
+              "alive": 56,
+              "phenotypes": {
+                "neutral": 53,
+                "static-positive": 3,
+                "static-negative": 0,
+                "crossing-increasing": 0,
+                "crossing-decreasing": 0,
+                "other": 0
+              }
+            },
+            {
+              "tick": 300,
+              "alive": 48,
+              "phenotypes": {
+                "neutral": 44,
+                "static-positive": 4,
+                "static-negative": 0,
+                "crossing-increasing": 0,
+                "crossing-decreasing": 0,
+                "other": 0
+              }
+            }
+          ],
+          "first_nonneutral_birth_tick": 4,
+          "phenotype_feedback_audit": {
+            "neutral": {
+              "births": 101,
+              "feedback_routed_events": 109,
+              "nonzero_modulation_events": 0,
+              "plasticity_update_events": 0,
+              "applied_l1_delta": 0.0,
+              "unique_feedback_entities": 55,
+              "unique_update_entities": 0
+            },
+            "static-positive": {
+              "births": 5,
+              "feedback_routed_events": 0,
+              "nonzero_modulation_events": 0,
+              "plasticity_update_events": 0,
+              "applied_l1_delta": 0.0,
+              "unique_feedback_entities": 0,
+              "unique_update_entities": 0
+            },
+            "static-negative": {
+              "births": 3,
+              "feedback_routed_events": 0,
+              "nonzero_modulation_events": 0,
+              "plasticity_update_events": 0,
+              "applied_l1_delta": 0.0,
+              "unique_feedback_entities": 0,
+              "unique_update_entities": 0
+            },
+            "crossing-increasing": {
+              "births": 0,
+              "feedback_routed_events": 0,
+              "nonzero_modulation_events": 0,
+              "plasticity_update_events": 0,
+              "applied_l1_delta": 0.0,
+              "unique_feedback_entities": 0,
+              "unique_update_entities": 0
+            },
+            "crossing-decreasing": {
+              "births": 0,
+              "feedback_routed_events": 0,
+              "nonzero_modulation_events": 0,
+              "plasticity_update_events": 0,
+              "applied_l1_delta": 0.0,
+              "unique_feedback_entities": 0,
+              "unique_update_entities": 0
+            },
+            "other": {
+              "births": 0,
+              "feedback_routed_events": 0,
+              "nonzero_modulation_events": 0,
+              "plasticity_update_events": 0,
+              "applied_l1_delta": 0.0,
+              "unique_feedback_entities": 0,
+              "unique_update_entities": 0
+            }
+          },
+          "nonneutral_feedback_exposure": {
+            "births": 8,
+            "feedback_routed_events": 0,
+            "nonzero_modulation_events": 0,
+            "plasticity_update_events": 0,
+            "unique_feedback_entities": 0,
+            "unique_update_entities": 0
+          },
+          "neutral_parent_child_phenotypes": {
+            "neutral": 101,
+            "static-positive": 5,
+            "static-negative": 3,
+            "crossing-increasing": 0,
+            "crossing-decreasing": 0,
+            "other": 0
+          },
+          "phenotype_transitions": {
+            "neutral": {
+              "neutral": 101,
+              "static-positive": 5,
+              "static-negative": 3,
+              "crossing-increasing": 0,
+              "crossing-decreasing": 0,
+              "other": 0
+            },
+            "static-positive": {
+              "neutral": 0,
+              "static-positive": 0,
+              "static-negative": 0,
+              "crossing-increasing": 0,
+              "crossing-decreasing": 0,
+              "other": 0
+            },
+            "static-negative": {
+              "neutral": 0,
+              "static-positive": 0,
+              "static-negative": 0,
+              "crossing-increasing": 0,
+              "crossing-decreasing": 0,
+              "other": 0
+            },
+            "crossing-increasing": {
+              "neutral": 0,
+              "static-positive": 0,
+              "static-negative": 0,
+              "crossing-increasing": 0,
+              "crossing-decreasing": 0,
+              "other": 0
+            },
+            "crossing-decreasing": {
+              "neutral": 0,
+              "static-positive": 0,
+              "static-negative": 0,
+              "crossing-increasing": 0,
+              "crossing-decreasing": 0,
+              "other": 0
+            },
+            "other": {
+              "neutral": 0,
+              "static-positive": 0,
+              "static-negative": 0,
+              "crossing-increasing": 0,
+              "crossing-decreasing": 0,
+              "other": 0
+            }
+          },
+          "nonneutral_parent_inheritance": {
+            "births": 0,
+            "same_phenotype_births": 0,
+            "same_phenotype_fraction": 0.0
+          },
+          "phenotype_action_resolution_audit": {
+            "neutral": {
+              "action_counts": {
+                "REST": 2498,
+                "MOVE_RESOURCE": 2499,
+                "MOVE_SOCIAL": 2467,
+                "HARVEST": 2513,
+                "SHARE": 2463,
+                "SIGNAL": 2526,
+                "REPRODUCE": 109,
+                "FLEE": 2592
+              },
+              "reproduce_attempts": 109,
+              "reproduce_successes": 109,
+              "reproduce_attempts_opportunity_open": 109,
+              "reproduce_attempts_opportunity_closed": 0,
+              "reproduce_policy_eligible_decisions": 904,
+              "unique_reproduce_policy_eligible_entities": 72,
+              "unique_reproduce_attempt_entities": 55,
+              "unique_reproduce_success_entities": 55,
+              "harvest_attempts": 2513,
+              "harvest_successes": 645,
+              "reproduce_pre_energy": {
+                "count": 109,
+                "min": 2.800001382827759,
+                "mean": 3.5555789667531985,
+                "max": 4.920000076293945,
+                "below_reproduction_threshold": 0
+              }
+            },
+            "static-positive": {
+              "action_counts": {
+                "REST": 56,
+                "MOVE_RESOURCE": 61,
+                "MOVE_SOCIAL": 53,
+                "HARVEST": 56,
+                "SHARE": 52,
+                "SIGNAL": 66,
+                "REPRODUCE": 0,
+                "FLEE": 58
+              },
+              "reproduce_attempts": 0,
+              "reproduce_successes": 0,
+              "reproduce_attempts_opportunity_open": 0,
+              "reproduce_attempts_opportunity_closed": 0,
+              "reproduce_policy_eligible_decisions": 8,
+              "unique_reproduce_policy_eligible_entities": 1,
+              "unique_reproduce_attempt_entities": 0,
+              "unique_reproduce_success_entities": 0,
+              "harvest_attempts": 56,
+              "harvest_successes": 13,
+              "reproduce_pre_energy": {
+                "count": 0,
+                "min": null,
+                "mean": null,
+                "max": null,
+                "below_reproduction_threshold": 0
+              }
+            },
+            "static-negative": {
+              "action_counts": {
+                "REST": 27,
+                "MOVE_RESOURCE": 40,
+                "MOVE_SOCIAL": 42,
+                "HARVEST": 30,
+                "SHARE": 36,
+                "SIGNAL": 36,
+                "REPRODUCE": 0,
+                "FLEE": 38
+              },
+              "reproduce_attempts": 0,
+              "reproduce_successes": 0,
+              "reproduce_attempts_opportunity_open": 0,
+              "reproduce_attempts_opportunity_closed": 0,
+              "reproduce_policy_eligible_decisions": 0,
+              "unique_reproduce_policy_eligible_entities": 0,
+              "unique_reproduce_attempt_entities": 0,
+              "unique_reproduce_success_entities": 0,
+              "harvest_attempts": 30,
+              "harvest_successes": 7,
+              "reproduce_pre_energy": {
+                "count": 0,
+                "min": null,
+                "mean": null,
+                "max": null,
+                "below_reproduction_threshold": 0
+              }
+            },
+            "crossing-increasing": {
+              "action_counts": {
+                "REST": 0,
+                "MOVE_RESOURCE": 0,
+                "MOVE_SOCIAL": 0,
+                "HARVEST": 0,
+                "SHARE": 0,
+                "SIGNAL": 0,
+                "REPRODUCE": 0,
+                "FLEE": 0
+              },
+              "reproduce_attempts": 0,
+              "reproduce_successes": 0,
+              "reproduce_attempts_opportunity_open": 0,
+              "reproduce_attempts_opportunity_closed": 0,
+              "reproduce_policy_eligible_decisions": 0,
+              "unique_reproduce_policy_eligible_entities": 0,
+              "unique_reproduce_attempt_entities": 0,
+              "unique_reproduce_success_entities": 0,
+              "harvest_attempts": 0,
+              "harvest_successes": 0,
+              "reproduce_pre_energy": {
+                "count": 0,
+                "min": null,
+                "mean": null,
+                "max": null,
+                "below_reproduction_threshold": 0
+              }
+            },
+            "crossing-decreasing": {
+              "action_counts": {
+                "REST": 0,
+                "MOVE_RESOURCE": 0,
+                "MOVE_SOCIAL": 0,
+                "HARVEST": 0,
+                "SHARE": 0,
+                "SIGNAL": 0,
+                "REPRODUCE": 0,
+                "FLEE": 0
+              },
+              "reproduce_attempts": 0,
+              "reproduce_successes": 0,
+              "reproduce_attempts_opportunity_open": 0,
+              "reproduce_attempts_opportunity_closed": 0,
+              "reproduce_policy_eligible_decisions": 0,
+              "unique_reproduce_policy_eligible_entities": 0,
+              "unique_reproduce_attempt_entities": 0,
+              "unique_reproduce_success_entities": 0,
+              "harvest_attempts": 0,
+              "harvest_successes": 0,
+              "reproduce_pre_energy": {
+                "count": 0,
+                "min": null,
+                "mean": null,
+                "max": null,
+                "below_reproduction_threshold": 0
+              }
+            },
+            "other": {
+              "action_counts": {
+                "REST": 0,
+                "MOVE_RESOURCE": 0,
+                "MOVE_SOCIAL": 0,
+                "HARVEST": 0,
+                "SHARE": 0,
+                "SIGNAL": 0,
+                "REPRODUCE": 0,
+                "FLEE": 0
+              },
+              "reproduce_attempts": 0,
+              "reproduce_successes": 0,
+              "reproduce_attempts_opportunity_open": 0,
+              "reproduce_attempts_opportunity_closed": 0,
+              "reproduce_policy_eligible_decisions": 0,
+              "unique_reproduce_policy_eligible_entities": 0,
+              "unique_reproduce_attempt_entities": 0,
+              "unique_reproduce_success_entities": 0,
+              "harvest_attempts": 0,
+              "harvest_successes": 0,
+              "reproduce_pre_energy": {
+                "count": 0,
+                "min": null,
+                "mean": null,
+                "max": null,
+                "below_reproduction_threshold": 0
+              }
+            }
+          },
+          "value_structure_mutation_births": 56,
+          "topology_accounting": {
+            "inherited_births": 109,
+            "mutated_births": 72,
+            "node_expression_mutations": 0,
+            "node_operator_mutations": 0,
+            "node_phase_mutations": 0,
+            "node_input_mutations": 0,
+            "node_output_mutations": 0,
+            "node_modulation_mutations": 59,
+            "node_retention_mutations": 0,
+            "edge_expression_mutations": 0,
+            "edge_routing_mutations": 0,
+            "edge_parameter_mutations": 54,
+            "neutralized_nodes": 0,
+            "neutralized_edges": 0,
+            "neutralized_excess_nodes": 0,
+            "neutralized_excess_edges": 0,
+            "birth_mutation_cost_units": 0,
+            "maintenance_batches": 300,
+            "maintenance_rows": 18318,
+            "expressed_node_ticks": 201498,
+            "expressed_edge_ticks": 36636,
+            "maintenance_cost_units": 0,
+            "physical_energy": 0.0
+          },
+          "forbidden_mutation_fields_zero": true,
+          "final_action_learned_bias_abs_max": 0.0,
+          "final_action_bias_by_phenotype": {
+            "neutral": {
+              "reproduce": 0.0,
+              "harvest": 0.0
+            },
+            "static-positive": {
+              "reproduce": 0.0,
+              "harvest": 0.0
+            },
+            "static-negative": {
+              "reproduce": 0.0,
+              "harvest": 0.0
+            },
+            "crossing-increasing": {
+              "reproduce": 0.0,
+              "harvest": 0.0
+            },
+            "crossing-decreasing": {
+              "reproduce": 0.0,
+              "harvest": 0.0
+            },
+            "other": {
+              "reproduce": 0.0,
+              "harvest": 0.0
+            }
+          },
+          "write_cut_retained_learning_zero": true,
+          "fact_cut_modulation_curve_zero": true,
+          "shared_runtime_changed": false
+        },
+        "mutation-fact-cut": {
+          "schema": "se-subject-vm-endogenous-context-value-formation-sg35-arm-v1",
+          "seed": 35112,
+          "arm": "mutation-fact-cut",
+          "parameters": {
+            "seeds": [
+              35112
+            ],
+            "founders": 48,
+            "max_entities": 384,
+            "horizon_ticks": 500,
+            "mutation_probability": 0.75,
+            "field_mutation_probability": 0.65,
+            "gate_mutation_std": 0.25,
+            "gate_min": -1.5,
+            "gate_max": 1.5,
+            "bandwidth_mutation_std": 0.25,
+            "bandwidth_min": 0.25,
+            "bandwidth_max": 2.0,
+            "action_output_gate": 4.0,
+            "context_grid": [
+              0.1,
+              0.3,
+              0.5,
+              0.7,
+              0.9
+            ]
+          },
+          "mutation_enabled": true,
+          "write_cut": false,
+          "fact_path_cut": true,
+          "founder_value_ownership_zero": true,
+          "correct_sign_used": false,
+          "correct_action_used": false,
+          "observer_output_enters_subject_path": false,
+          "action_substrate_symmetric": true,
+          "only_value_edges_expressed": true,
+          "schedule_exact": true,
+          "final_alive": 48,
+          "total_births": 109,
+          "total_deaths": 109,
+          "successful_reproductions": 109,
+          "action_counts": {
+            "REST": 2581,
+            "MOVE_RESOURCE": 2600,
+            "MOVE_SOCIAL": 2562,
+            "HARVEST": 2599,
+            "SHARE": 2551,
+            "SIGNAL": 2628,
+            "REPRODUCE": 109,
+            "FLEE": 2688
+          },
+          "founder_phenotypes": {
+            "neutral": 48,
+            "static-positive": 0,
+            "static-negative": 0,
+            "crossing-increasing": 0,
+            "crossing-decreasing": 0,
+            "other": 0
+          },
+          "birth_phenotypes": {
+            "neutral": 101,
+            "static-positive": 5,
+            "static-negative": 3,
+            "crossing-increasing": 0,
+            "crossing-decreasing": 0,
+            "other": 0
+          },
+          "final_phenotypes": {
+            "neutral": 44,
+            "static-positive": 4,
+            "static-negative": 0,
+            "crossing-increasing": 0,
+            "crossing-decreasing": 0,
+            "other": 0
+          },
+          "snapshots": [
+            {
+              "tick": 50,
+              "alive": 71,
+              "phenotypes": {
+                "neutral": 69,
+                "static-positive": 1,
+                "static-negative": 1,
+                "crossing-increasing": 0,
+                "crossing-decreasing": 0,
+                "other": 0
+              }
+            },
+            {
+              "tick": 100,
+              "alive": 69,
+              "phenotypes": {
+                "neutral": 66,
+                "static-positive": 1,
+                "static-negative": 2,
+                "crossing-increasing": 0,
+                "crossing-decreasing": 0,
+                "other": 0
+              }
+            },
+            {
+              "tick": 150,
+              "alive": 60,
+              "phenotypes": {
+                "neutral": 59,
+                "static-positive": 0,
+                "static-negative": 1,
+                "crossing-increasing": 0,
+                "crossing-decreasing": 0,
+                "other": 0
+              }
+            },
+            {
+              "tick": 200,
+              "alive": 58,
+              "phenotypes": {
+                "neutral": 56,
+                "static-positive": 1,
+                "static-negative": 1,
+                "crossing-increasing": 0,
+                "crossing-decreasing": 0,
+                "other": 0
+              }
+            },
+            {
+              "tick": 250,
+              "alive": 56,
+              "phenotypes": {
+                "neutral": 53,
+                "static-positive": 3,
+                "static-negative": 0,
+                "crossing-increasing": 0,
+                "crossing-decreasing": 0,
+                "other": 0
+              }
+            },
+            {
+              "tick": 300,
+              "alive": 48,
+              "phenotypes": {
+                "neutral": 44,
+                "static-positive": 4,
+                "static-negative": 0,
+                "crossing-increasing": 0,
+                "crossing-decreasing": 0,
+                "other": 0
+              }
+            }
+          ],
+          "first_nonneutral_birth_tick": 4,
+          "phenotype_feedback_audit": {
+            "neutral": {
+              "births": 101,
+              "feedback_routed_events": 0,
+              "nonzero_modulation_events": 0,
+              "plasticity_update_events": 0,
+              "applied_l1_delta": 0.0,
+              "unique_feedback_entities": 0,
+              "unique_update_entities": 0
+            },
+            "static-positive": {
+              "births": 5,
+              "feedback_routed_events": 0,
+              "nonzero_modulation_events": 0,
+              "plasticity_update_events": 0,
+              "applied_l1_delta": 0.0,
+              "unique_feedback_entities": 0,
+              "unique_update_entities": 0
+            },
+            "static-negative": {
+              "births": 3,
+              "feedback_routed_events": 0,
+              "nonzero_modulation_events": 0,
+              "plasticity_update_events": 0,
+              "applied_l1_delta": 0.0,
+              "unique_feedback_entities": 0,
+              "unique_update_entities": 0
+            },
+            "crossing-increasing": {
+              "births": 0,
+              "feedback_routed_events": 0,
+              "nonzero_modulation_events": 0,
+              "plasticity_update_events": 0,
+              "applied_l1_delta": 0.0,
+              "unique_feedback_entities": 0,
+              "unique_update_entities": 0
+            },
+            "crossing-decreasing": {
+              "births": 0,
+              "feedback_routed_events": 0,
+              "nonzero_modulation_events": 0,
+              "plasticity_update_events": 0,
+              "applied_l1_delta": 0.0,
+              "unique_feedback_entities": 0,
+              "unique_update_entities": 0
+            },
+            "other": {
+              "births": 0,
+              "feedback_routed_events": 0,
+              "nonzero_modulation_events": 0,
+              "plasticity_update_events": 0,
+              "applied_l1_delta": 0.0,
+              "unique_feedback_entities": 0,
+              "unique_update_entities": 0
+            }
+          },
+          "nonneutral_feedback_exposure": {
+            "births": 8,
+            "feedback_routed_events": 0,
+            "nonzero_modulation_events": 0,
+            "plasticity_update_events": 0,
+            "unique_feedback_entities": 0,
+            "unique_update_entities": 0
+          },
+          "neutral_parent_child_phenotypes": {
+            "neutral": 101,
+            "static-positive": 5,
+            "static-negative": 3,
+            "crossing-increasing": 0,
+            "crossing-decreasing": 0,
+            "other": 0
+          },
+          "phenotype_transitions": {
+            "neutral": {
+              "neutral": 101,
+              "static-positive": 5,
+              "static-negative": 3,
+              "crossing-increasing": 0,
+              "crossing-decreasing": 0,
+              "other": 0
+            },
+            "static-positive": {
+              "neutral": 0,
+              "static-positive": 0,
+              "static-negative": 0,
+              "crossing-increasing": 0,
+              "crossing-decreasing": 0,
+              "other": 0
+            },
+            "static-negative": {
+              "neutral": 0,
+              "static-positive": 0,
+              "static-negative": 0,
+              "crossing-increasing": 0,
+              "crossing-decreasing": 0,
+              "other": 0
+            },
+            "crossing-increasing": {
+              "neutral": 0,
+              "static-positive": 0,
+              "static-negative": 0,
+              "crossing-increasing": 0,
+              "crossing-decreasing": 0,
+              "other": 0
+            },
+            "crossing-decreasing": {
+              "neutral": 0,
+              "static-positive": 0,
+              "static-negative": 0,
+              "crossing-increasing": 0,
+              "crossing-decreasing": 0,
+              "other": 0
+            },
+            "other": {
+              "neutral": 0,
+              "static-positive": 0,
+              "static-negative": 0,
+              "crossing-increasing": 0,
+              "crossing-decreasing": 0,
+              "other": 0
+            }
+          },
+          "nonneutral_parent_inheritance": {
+            "births": 0,
+            "same_phenotype_births": 0,
+            "same_phenotype_fraction": 0.0
+          },
+          "phenotype_action_resolution_audit": {
+            "neutral": {
+              "action_counts": {
+                "REST": 2498,
+                "MOVE_RESOURCE": 2499,
+                "MOVE_SOCIAL": 2467,
+                "HARVEST": 2513,
+                "SHARE": 2463,
+                "SIGNAL": 2526,
+                "REPRODUCE": 109,
+                "FLEE": 2592
+              },
+              "reproduce_attempts": 109,
+              "reproduce_successes": 109,
+              "reproduce_attempts_opportunity_open": 109,
+              "reproduce_attempts_opportunity_closed": 0,
+              "reproduce_policy_eligible_decisions": 904,
+              "unique_reproduce_policy_eligible_entities": 72,
+              "unique_reproduce_attempt_entities": 55,
+              "unique_reproduce_success_entities": 55,
+              "harvest_attempts": 2513,
+              "harvest_successes": 645,
+              "reproduce_pre_energy": {
+                "count": 109,
+                "min": 2.800001382827759,
+                "mean": 3.5555789667531985,
+                "max": 4.920000076293945,
+                "below_reproduction_threshold": 0
+              }
+            },
+            "static-positive": {
+              "action_counts": {
+                "REST": 56,
+                "MOVE_RESOURCE": 61,
+                "MOVE_SOCIAL": 53,
+                "HARVEST": 56,
+                "SHARE": 52,
+                "SIGNAL": 66,
+                "REPRODUCE": 0,
+                "FLEE": 58
+              },
+              "reproduce_attempts": 0,
+              "reproduce_successes": 0,
+              "reproduce_attempts_opportunity_open": 0,
+              "reproduce_attempts_opportunity_closed": 0,
+              "reproduce_policy_eligible_decisions": 8,
+              "unique_reproduce_policy_eligible_entities": 1,
+              "unique_reproduce_attempt_entities": 0,
+              "unique_reproduce_success_entities": 0,
+              "harvest_attempts": 56,
+              "harvest_successes": 13,
+              "reproduce_pre_energy": {
+                "count": 0,
+                "min": null,
+                "mean": null,
+                "max": null,
+                "below_reproduction_threshold": 0
+              }
+            },
+            "static-negative": {
+              "action_counts": {
+                "REST": 27,
+                "MOVE_RESOURCE": 40,
+                "MOVE_SOCIAL": 42,
+                "HARVEST": 30,
+                "SHARE": 36,
+                "SIGNAL": 36,
+                "REPRODUCE": 0,
+                "FLEE": 38
+              },
+              "reproduce_attempts": 0,
+              "reproduce_successes": 0,
+              "reproduce_attempts_opportunity_open": 0,
+              "reproduce_attempts_opportunity_closed": 0,
+              "reproduce_policy_eligible_decisions": 0,
+              "unique_reproduce_policy_eligible_entities": 0,
+              "unique_reproduce_attempt_entities": 0,
+              "unique_reproduce_success_entities": 0,
+              "harvest_attempts": 30,
+              "harvest_successes": 7,
+              "reproduce_pre_energy": {
+                "count": 0,
+                "min": null,
+                "mean": null,
+                "max": null,
+                "below_reproduction_threshold": 0
+              }
+            },
+            "crossing-increasing": {
+              "action_counts": {
+                "REST": 0,
+                "MOVE_RESOURCE": 0,
+                "MOVE_SOCIAL": 0,
+                "HARVEST": 0,
+                "SHARE": 0,
+                "SIGNAL": 0,
+                "REPRODUCE": 0,
+                "FLEE": 0
+              },
+              "reproduce_attempts": 0,
+              "reproduce_successes": 0,
+              "reproduce_attempts_opportunity_open": 0,
+              "reproduce_attempts_opportunity_closed": 0,
+              "reproduce_policy_eligible_decisions": 0,
+              "unique_reproduce_policy_eligible_entities": 0,
+              "unique_reproduce_attempt_entities": 0,
+              "unique_reproduce_success_entities": 0,
+              "harvest_attempts": 0,
+              "harvest_successes": 0,
+              "reproduce_pre_energy": {
+                "count": 0,
+                "min": null,
+                "mean": null,
+                "max": null,
+                "below_reproduction_threshold": 0
+              }
+            },
+            "crossing-decreasing": {
+              "action_counts": {
+                "REST": 0,
+                "MOVE_RESOURCE": 0,
+                "MOVE_SOCIAL": 0,
+                "HARVEST": 0,
+                "SHARE": 0,
+                "SIGNAL": 0,
+                "REPRODUCE": 0,
+                "FLEE": 0
+              },
+              "reproduce_attempts": 0,
+              "reproduce_successes": 0,
+              "reproduce_attempts_opportunity_open": 0,
+              "reproduce_attempts_opportunity_closed": 0,
+              "reproduce_policy_eligible_decisions": 0,
+              "unique_reproduce_policy_eligible_entities": 0,
+              "unique_reproduce_attempt_entities": 0,
+              "unique_reproduce_success_entities": 0,
+              "harvest_attempts": 0,
+              "harvest_successes": 0,
+              "reproduce_pre_energy": {
+                "count": 0,
+                "min": null,
+                "mean": null,
+                "max": null,
+                "below_reproduction_threshold": 0
+              }
+            },
+            "other": {
+              "action_counts": {
+                "REST": 0,
+                "MOVE_RESOURCE": 0,
+                "MOVE_SOCIAL": 0,
+                "HARVEST": 0,
+                "SHARE": 0,
+                "SIGNAL": 0,
+                "REPRODUCE": 0,
+                "FLEE": 0
+              },
+              "reproduce_attempts": 0,
+              "reproduce_successes": 0,
+              "reproduce_attempts_opportunity_open": 0,
+              "reproduce_attempts_opportunity_closed": 0,
+              "reproduce_policy_eligible_decisions": 0,
+              "unique_reproduce_policy_eligible_entities": 0,
+              "unique_reproduce_attempt_entities": 0,
+              "unique_reproduce_success_entities": 0,
+              "harvest_attempts": 0,
+              "harvest_successes": 0,
+              "reproduce_pre_energy": {
+                "count": 0,
+                "min": null,
+                "mean": null,
+                "max": null,
+                "below_reproduction_threshold": 0
+              }
+            }
+          },
+          "value_structure_mutation_births": 56,
+          "topology_accounting": {
+            "inherited_births": 109,
+            "mutated_births": 72,
+            "node_expression_mutations": 0,
+            "node_operator_mutations": 0,
+            "node_phase_mutations": 0,
+            "node_input_mutations": 0,
+            "node_output_mutations": 0,
+            "node_modulation_mutations": 59,
+            "node_retention_mutations": 0,
+            "edge_expression_mutations": 0,
+            "edge_routing_mutations": 0,
+            "edge_parameter_mutations": 54,
+            "neutralized_nodes": 0,
+            "neutralized_edges": 0,
+            "neutralized_excess_nodes": 0,
+            "neutralized_excess_edges": 0,
+            "birth_mutation_cost_units": 0,
+            "maintenance_batches": 300,
+            "maintenance_rows": 18318,
+            "expressed_node_ticks": 201498,
+            "expressed_edge_ticks": 36636,
+            "maintenance_cost_units": 0,
+            "physical_energy": 0.0
+          },
+          "forbidden_mutation_fields_zero": true,
+          "final_action_learned_bias_abs_max": 0.0,
+          "final_action_bias_by_phenotype": {
+            "neutral": {
+              "reproduce": 0.0,
+              "harvest": 0.0
+            },
+            "static-positive": {
+              "reproduce": 0.0,
+              "harvest": 0.0
+            },
+            "static-negative": {
+              "reproduce": 0.0,
+              "harvest": 0.0
+            },
+            "crossing-increasing": {
+              "reproduce": 0.0,
+              "harvest": 0.0
+            },
+            "crossing-decreasing": {
+              "reproduce": 0.0,
+              "harvest": 0.0
+            },
+            "other": {
+              "reproduce": 0.0,
+              "harvest": 0.0
+            }
+          },
+          "write_cut_retained_learning_zero": true,
+          "fact_cut_modulation_curve_zero": true,
+          "shared_runtime_changed": false
+        },
+        "zero-mutation-intact": {
+          "schema": "se-subject-vm-endogenous-context-value-formation-sg35-arm-v1",
+          "seed": 35112,
+          "arm": "zero-mutation-intact",
+          "parameters": {
+            "seeds": [
+              35112
+            ],
+            "founders": 48,
+            "max_entities": 384,
+            "horizon_ticks": 500,
+            "mutation_probability": 0.75,
+            "field_mutation_probability": 0.65,
+            "gate_mutation_std": 0.25,
+            "gate_min": -1.5,
+            "gate_max": 1.5,
+            "bandwidth_mutation_std": 0.25,
+            "bandwidth_min": 0.25,
+            "bandwidth_max": 2.0,
+            "action_output_gate": 4.0,
+            "context_grid": [
+              0.1,
+              0.3,
+              0.5,
+              0.7,
+              0.9
+            ]
+          },
+          "mutation_enabled": false,
+          "write_cut": false,
+          "fact_path_cut": false,
+          "founder_value_ownership_zero": true,
+          "correct_sign_used": false,
+          "correct_action_used": false,
+          "observer_output_enters_subject_path": false,
+          "action_substrate_symmetric": true,
+          "only_value_edges_expressed": true,
+          "schedule_exact": true,
+          "final_alive": 48,
+          "total_births": 109,
+          "total_deaths": 109,
+          "successful_reproductions": 109,
+          "action_counts": {
+            "REST": 2581,
+            "MOVE_RESOURCE": 2600,
+            "MOVE_SOCIAL": 2562,
+            "HARVEST": 2599,
+            "SHARE": 2551,
+            "SIGNAL": 2628,
+            "REPRODUCE": 109,
+            "FLEE": 2688
+          },
+          "founder_phenotypes": {
+            "neutral": 48,
+            "static-positive": 0,
+            "static-negative": 0,
+            "crossing-increasing": 0,
+            "crossing-decreasing": 0,
+            "other": 0
+          },
+          "birth_phenotypes": {
+            "neutral": 109,
+            "static-positive": 0,
+            "static-negative": 0,
+            "crossing-increasing": 0,
+            "crossing-decreasing": 0,
+            "other": 0
+          },
+          "final_phenotypes": {
+            "neutral": 48,
+            "static-positive": 0,
+            "static-negative": 0,
+            "crossing-increasing": 0,
+            "crossing-decreasing": 0,
+            "other": 0
+          },
+          "snapshots": [
+            {
+              "tick": 50,
+              "alive": 71,
+              "phenotypes": {
+                "neutral": 71,
+                "static-positive": 0,
+                "static-negative": 0,
+                "crossing-increasing": 0,
+                "crossing-decreasing": 0,
+                "other": 0
+              }
+            },
+            {
+              "tick": 100,
+              "alive": 69,
+              "phenotypes": {
+                "neutral": 69,
+                "static-positive": 0,
+                "static-negative": 0,
+                "crossing-increasing": 0,
+                "crossing-decreasing": 0,
+                "other": 0
+              }
+            },
+            {
+              "tick": 150,
+              "alive": 60,
+              "phenotypes": {
+                "neutral": 60,
+                "static-positive": 0,
+                "static-negative": 0,
+                "crossing-increasing": 0,
+                "crossing-decreasing": 0,
+                "other": 0
+              }
+            },
+            {
+              "tick": 200,
+              "alive": 58,
+              "phenotypes": {
+                "neutral": 58,
+                "static-positive": 0,
+                "static-negative": 0,
+                "crossing-increasing": 0,
+                "crossing-decreasing": 0,
+                "other": 0
+              }
+            },
+            {
+              "tick": 250,
+              "alive": 56,
+              "phenotypes": {
+                "neutral": 56,
+                "static-positive": 0,
+                "static-negative": 0,
+                "crossing-increasing": 0,
+                "crossing-decreasing": 0,
+                "other": 0
+              }
+            },
+            {
+              "tick": 300,
+              "alive": 48,
+              "phenotypes": {
+                "neutral": 48,
+                "static-positive": 0,
+                "static-negative": 0,
+                "crossing-increasing": 0,
+                "crossing-decreasing": 0,
+                "other": 0
+              }
+            }
+          ],
+          "first_nonneutral_birth_tick": null,
+          "phenotype_feedback_audit": {
+            "neutral": {
+              "births": 109,
+              "feedback_routed_events": 109,
+              "nonzero_modulation_events": 0,
+              "plasticity_update_events": 0,
+              "applied_l1_delta": 0.0,
+              "unique_feedback_entities": 55,
+              "unique_update_entities": 0
+            },
+            "static-positive": {
+              "births": 0,
+              "feedback_routed_events": 0,
+              "nonzero_modulation_events": 0,
+              "plasticity_update_events": 0,
+              "applied_l1_delta": 0.0,
+              "unique_feedback_entities": 0,
+              "unique_update_entities": 0
+            },
+            "static-negative": {
+              "births": 0,
+              "feedback_routed_events": 0,
+              "nonzero_modulation_events": 0,
+              "plasticity_update_events": 0,
+              "applied_l1_delta": 0.0,
+              "unique_feedback_entities": 0,
+              "unique_update_entities": 0
+            },
+            "crossing-increasing": {
+              "births": 0,
+              "feedback_routed_events": 0,
+              "nonzero_modulation_events": 0,
+              "plasticity_update_events": 0,
+              "applied_l1_delta": 0.0,
+              "unique_feedback_entities": 0,
+              "unique_update_entities": 0
+            },
+            "crossing-decreasing": {
+              "births": 0,
+              "feedback_routed_events": 0,
+              "nonzero_modulation_events": 0,
+              "plasticity_update_events": 0,
+              "applied_l1_delta": 0.0,
+              "unique_feedback_entities": 0,
+              "unique_update_entities": 0
+            },
+            "other": {
+              "births": 0,
+              "feedback_routed_events": 0,
+              "nonzero_modulation_events": 0,
+              "plasticity_update_events": 0,
+              "applied_l1_delta": 0.0,
+              "unique_feedback_entities": 0,
+              "unique_update_entities": 0
+            }
+          },
+          "nonneutral_feedback_exposure": {
+            "births": 0,
+            "feedback_routed_events": 0,
+            "nonzero_modulation_events": 0,
+            "plasticity_update_events": 0,
+            "unique_feedback_entities": 0,
+            "unique_update_entities": 0
+          },
+          "neutral_parent_child_phenotypes": {
+            "neutral": 109,
+            "static-positive": 0,
+            "static-negative": 0,
+            "crossing-increasing": 0,
+            "crossing-decreasing": 0,
+            "other": 0
+          },
+          "phenotype_transitions": {
+            "neutral": {
+              "neutral": 109,
+              "static-positive": 0,
+              "static-negative": 0,
+              "crossing-increasing": 0,
+              "crossing-decreasing": 0,
+              "other": 0
+            },
+            "static-positive": {
+              "neutral": 0,
+              "static-positive": 0,
+              "static-negative": 0,
+              "crossing-increasing": 0,
+              "crossing-decreasing": 0,
+              "other": 0
+            },
+            "static-negative": {
+              "neutral": 0,
+              "static-positive": 0,
+              "static-negative": 0,
+              "crossing-increasing": 0,
+              "crossing-decreasing": 0,
+              "other": 0
+            },
+            "crossing-increasing": {
+              "neutral": 0,
+              "static-positive": 0,
+              "static-negative": 0,
+              "crossing-increasing": 0,
+              "crossing-decreasing": 0,
+              "other": 0
+            },
+            "crossing-decreasing": {
+              "neutral": 0,
+              "static-positive": 0,
+              "static-negative": 0,
+              "crossing-increasing": 0,
+              "crossing-decreasing": 0,
+              "other": 0
+            },
+            "other": {
+              "neutral": 0,
+              "static-positive": 0,
+              "static-negative": 0,
+              "crossing-increasing": 0,
+              "crossing-decreasing": 0,
+              "other": 0
+            }
+          },
+          "nonneutral_parent_inheritance": {
+            "births": 0,
+            "same_phenotype_births": 0,
+            "same_phenotype_fraction": 0.0
+          },
+          "phenotype_action_resolution_audit": {
+            "neutral": {
+              "action_counts": {
+                "REST": 2581,
+                "MOVE_RESOURCE": 2600,
+                "MOVE_SOCIAL": 2562,
+                "HARVEST": 2599,
+                "SHARE": 2551,
+                "SIGNAL": 2628,
+                "REPRODUCE": 109,
+                "FLEE": 2688
+              },
+              "reproduce_attempts": 109,
+              "reproduce_successes": 109,
+              "reproduce_attempts_opportunity_open": 109,
+              "reproduce_attempts_opportunity_closed": 0,
+              "reproduce_policy_eligible_decisions": 912,
+              "unique_reproduce_policy_eligible_entities": 73,
+              "unique_reproduce_attempt_entities": 55,
+              "unique_reproduce_success_entities": 55,
+              "harvest_attempts": 2599,
+              "harvest_successes": 665,
+              "reproduce_pre_energy": {
+                "count": 109,
+                "min": 2.800001382827759,
+                "mean": 3.5555789667531985,
+                "max": 4.920000076293945,
+                "below_reproduction_threshold": 0
+              }
+            },
+            "static-positive": {
+              "action_counts": {
+                "REST": 0,
+                "MOVE_RESOURCE": 0,
+                "MOVE_SOCIAL": 0,
+                "HARVEST": 0,
+                "SHARE": 0,
+                "SIGNAL": 0,
+                "REPRODUCE": 0,
+                "FLEE": 0
+              },
+              "reproduce_attempts": 0,
+              "reproduce_successes": 0,
+              "reproduce_attempts_opportunity_open": 0,
+              "reproduce_attempts_opportunity_closed": 0,
+              "reproduce_policy_eligible_decisions": 0,
+              "unique_reproduce_policy_eligible_entities": 0,
+              "unique_reproduce_attempt_entities": 0,
+              "unique_reproduce_success_entities": 0,
+              "harvest_attempts": 0,
+              "harvest_successes": 0,
+              "reproduce_pre_energy": {
+                "count": 0,
+                "min": null,
+                "mean": null,
+                "max": null,
+                "below_reproduction_threshold": 0
+              }
+            },
+            "static-negative": {
+              "action_counts": {
+                "REST": 0,
+                "MOVE_RESOURCE": 0,
+                "MOVE_SOCIAL": 0,
+                "HARVEST": 0,
+                "SHARE": 0,
+                "SIGNAL": 0,
+                "REPRODUCE": 0,
+                "FLEE": 0
+              },
+              "reproduce_attempts": 0,
+              "reproduce_successes": 0,
+              "reproduce_attempts_opportunity_open": 0,
+              "reproduce_attempts_opportunity_closed": 0,
+              "reproduce_policy_eligible_decisions": 0,
+              "unique_reproduce_policy_eligible_entities": 0,
+              "unique_reproduce_attempt_entities": 0,
+              "unique_reproduce_success_entities": 0,
+              "harvest_attempts": 0,
+              "harvest_successes": 0,
+              "reproduce_pre_energy": {
+                "count": 0,
+                "min": null,
+                "mean": null,
+                "max": null,
+                "below_reproduction_threshold": 0
+              }
+            },
+            "crossing-increasing": {
+              "action_counts": {
+                "REST": 0,
+                "MOVE_RESOURCE": 0,
+                "MOVE_SOCIAL": 0,
+                "HARVEST": 0,
+                "SHARE": 0,
+                "SIGNAL": 0,
+                "REPRODUCE": 0,
+                "FLEE": 0
+              },
+              "reproduce_attempts": 0,
+              "reproduce_successes": 0,
+              "reproduce_attempts_opportunity_open": 0,
+              "reproduce_attempts_opportunity_closed": 0,
+              "reproduce_policy_eligible_decisions": 0,
+              "unique_reproduce_policy_eligible_entities": 0,
+              "unique_reproduce_attempt_entities": 0,
+              "unique_reproduce_success_entities": 0,
+              "harvest_attempts": 0,
+              "harvest_successes": 0,
+              "reproduce_pre_energy": {
+                "count": 0,
+                "min": null,
+                "mean": null,
+                "max": null,
+                "below_reproduction_threshold": 0
+              }
+            },
+            "crossing-decreasing": {
+              "action_counts": {
+                "REST": 0,
+                "MOVE_RESOURCE": 0,
+                "MOVE_SOCIAL": 0,
+                "HARVEST": 0,
+                "SHARE": 0,
+                "SIGNAL": 0,
+                "REPRODUCE": 0,
+                "FLEE": 0
+              },
+              "reproduce_attempts": 0,
+              "reproduce_successes": 0,
+              "reproduce_attempts_opportunity_open": 0,
+              "reproduce_attempts_opportunity_closed": 0,
+              "reproduce_policy_eligible_decisions": 0,
+              "unique_reproduce_policy_eligible_entities": 0,
+              "unique_reproduce_attempt_entities": 0,
+              "unique_reproduce_success_entities": 0,
+              "harvest_attempts": 0,
+              "harvest_successes": 0,
+              "reproduce_pre_energy": {
+                "count": 0,
+                "min": null,
+                "mean": null,
+                "max": null,
+                "below_reproduction_threshold": 0
+              }
+            },
+            "other": {
+              "action_counts": {
+                "REST": 0,
+                "MOVE_RESOURCE": 0,
+                "MOVE_SOCIAL": 0,
+                "HARVEST": 0,
+                "SHARE": 0,
+                "SIGNAL": 0,
+                "REPRODUCE": 0,
+                "FLEE": 0
+              },
+              "reproduce_attempts": 0,
+              "reproduce_successes": 0,
+              "reproduce_attempts_opportunity_open": 0,
+              "reproduce_attempts_opportunity_closed": 0,
+              "reproduce_policy_eligible_decisions": 0,
+              "unique_reproduce_policy_eligible_entities": 0,
+              "unique_reproduce_attempt_entities": 0,
+              "unique_reproduce_success_entities": 0,
+              "harvest_attempts": 0,
+              "harvest_successes": 0,
+              "reproduce_pre_energy": {
+                "count": 0,
+                "min": null,
+                "mean": null,
+                "max": null,
+                "below_reproduction_threshold": 0
+              }
+            }
+          },
+          "value_structure_mutation_births": 0,
+          "topology_accounting": {
+            "inherited_births": 0,
+            "mutated_births": 0,
+            "node_expression_mutations": 0,
+            "node_operator_mutations": 0,
+            "node_phase_mutations": 0,
+            "node_input_mutations": 0,
+            "node_output_mutations": 0,
+            "node_modulation_mutations": 0,
+            "node_retention_mutations": 0,
+            "edge_expression_mutations": 0,
+            "edge_routing_mutations": 0,
+            "edge_parameter_mutations": 0,
+            "neutralized_nodes": 0,
+            "neutralized_edges": 0,
+            "neutralized_excess_nodes": 0,
+            "neutralized_excess_edges": 0,
+            "birth_mutation_cost_units": 0,
+            "maintenance_batches": 0,
+            "maintenance_rows": 0,
+            "expressed_node_ticks": 0,
+            "expressed_edge_ticks": 0,
+            "maintenance_cost_units": 0,
+            "physical_energy": 0.0
+          },
+          "forbidden_mutation_fields_zero": true,
+          "final_action_learned_bias_abs_max": 0.0,
+          "final_action_bias_by_phenotype": {
+            "neutral": {
+              "reproduce": 0.0,
+              "harvest": 0.0
+            },
+            "static-positive": {
+              "reproduce": 0.0,
+              "harvest": 0.0
+            },
+            "static-negative": {
+              "reproduce": 0.0,
+              "harvest": 0.0
+            },
+            "crossing-increasing": {
+              "reproduce": 0.0,
+              "harvest": 0.0
+            },
+            "crossing-decreasing": {
+              "reproduce": 0.0,
+              "harvest": 0.0
+            },
+            "other": {
+              "reproduce": 0.0,
+              "harvest": 0.0
+            }
+          },
+          "write_cut_retained_learning_zero": true,
+          "fact_cut_modulation_curve_zero": true,
+          "shared_runtime_changed": false
+        }
+      }
+    }
+  ],
+  "claim_boundary": "long-horizon development only; same neutral founder / mutation / world / learning owners as frozen 300-tick SG-35, horizon increased only to improve ordinary mutant lifetime feedback exposure; no phenotype is designated correct"
+}
