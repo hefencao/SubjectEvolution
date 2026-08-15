@@ -27,3 +27,9 @@ For each new development seed, `identity` and `zero-content-control` are separat
 The SG-44 ThoughtEvent trace/recall path is installed on each donor after outcome-free standing variation and before the frozen structural copy to its matched mate. Hence a pair starts with exact entity phenotype + SubjectVM structure including the Thought path. Cohort identity never chooses the carrier and is not subject-visible.
 
 Development requires the frozen shared-world hard mechanism gates plus actual ThoughtEvent emission/recall for both content modes. All survival/birth/pair-win contrasts, including the identity-minus-zero difference of the within-world intact-vs-cut contrast, are **descriptive only**. No selection threshold is preregistered at development and these two seeds may not be used to retune F1 ecology or credit.
+
+## v2 shared-world development result
+
+4/4 shared worlds completed. Both development sources pass every frozen F1-v16 shared-world mechanism gate in both Thought content modes, with ThoughtEvent emission/recall active and all eight Actions represented. Thus SG-44 attribution is mechanically integrated into the F1 shared-world selection half-bridge.
+
+The two development seeds do **not** establish a stable selection direction: identity and zero-content intact-vs-cut contrasts are mixed. These contrasts remain descriptive exactly as preregistered; no F1 ecology, credit, seed, density, horizon or threshold is changed. The next legitimate selection test is a new 8-source formal using the already-frozen F1-v16 selection-identifiability scale/gate rather than tuning from this development.

@@ -1,0 +1,64 @@
+{
+  "schema": "se-subject-vm-thought-attribution-catalytic-selection-bridge-sg47-v2-diagnosis-v1",
+  "status": "DEVELOPMENT-SHARED-WORLD-MECHANISM-IDENTIFIABLE-SELECTION-DIRECTION-UNRESOLVED",
+  "source_count": 2,
+  "mechanism_healthy_sources": 2,
+  "all_mechanism_sources_healthy": true,
+  "selection_direction_qualified": false,
+  "selection_threshold_preregistered_in_development": false,
+  "descriptive_by_seed": [
+    {
+      "seed": 47001,
+      "identity": {
+        "intact_minus_cut_final_alive": 0,
+        "intact_minus_cut_living_lineages": -2,
+        "intact_minus_cut_cumulative_births": 4,
+        "intact_minus_cut_cumulative_deaths": 4,
+        "intact_minus_cut_final_alive_pair_wins": -2,
+        "intact_minus_cut_birth_pair_wins": 4
+      },
+      "zero_content_control": {
+        "intact_minus_cut_final_alive": 5,
+        "intact_minus_cut_living_lineages": 3,
+        "intact_minus_cut_cumulative_births": 3,
+        "intact_minus_cut_cumulative_deaths": -2,
+        "intact_minus_cut_final_alive_pair_wins": 4,
+        "intact_minus_cut_birth_pair_wins": 3
+      },
+      "identity_minus_zero_intact_cut_final_alive_contrast": -5,
+      "identity_minus_zero_intact_cut_birth_contrast": 1,
+      "identity_minus_zero_intact_cut_alive_pair_win_contrast": -6,
+      "identity_minus_zero_intact_cut_birth_pair_win_contrast": 1
+    },
+    {
+      "seed": 47002,
+      "identity": {
+        "intact_minus_cut_final_alive": -1,
+        "intact_minus_cut_living_lineages": -2,
+        "intact_minus_cut_cumulative_births": 0,
+        "intact_minus_cut_cumulative_deaths": 1,
+        "intact_minus_cut_final_alive_pair_wins": -2,
+        "intact_minus_cut_birth_pair_wins": 0
+      },
+      "zero_content_control": {
+        "intact_minus_cut_final_alive": -4,
+        "intact_minus_cut_living_lineages": -3,
+        "intact_minus_cut_cumulative_births": 2,
+        "intact_minus_cut_cumulative_deaths": 6,
+        "intact_minus_cut_final_alive_pair_wins": -4,
+        "intact_minus_cut_birth_pair_wins": 2
+      },
+      "identity_minus_zero_intact_cut_final_alive_contrast": 3,
+      "identity_minus_zero_intact_cut_birth_contrast": -2,
+      "identity_minus_zero_intact_cut_alive_pair_win_contrast": 2,
+      "identity_minus_zero_intact_cut_birth_pair_win_contrast": -2
+    }
+  ],
+  "interpretation": {
+    "thought_attribution_is_active_inside_f1_shared_world": true,
+    "intact_write_cut_selection_is_measured_with_common_ecological_noise": true,
+    "two_development_seeds_do_not_establish_selection_direction": true,
+    "f1_ecology_or_credit_retuning_authorized": false,
+    "formal_should_reuse_frozen_f1_v16_selection_identifiability_scale_and_gate": true
+  }
+}

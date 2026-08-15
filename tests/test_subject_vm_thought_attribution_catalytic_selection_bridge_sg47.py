@@ -61,3 +61,13 @@ def test_sg47_shared_world_assembler_does_not_require_cross_world_role_fingerpri
     block=s[start:end]
     assert 'role_schedule_fingerprint' not in block
     assert 'selection_direction_qualified' in block
+
+
+def test_sg47_v2_frozen_development_is_mechanically_healthy_but_selection_unresolved():
+    import json
+    d=json.loads(Path('studies/d1z_subject_vm_thought_attribution_catalytic_selection_bridge_sg47_v1/development_v2_shared_world_report.json').read_text(encoding='utf-8'))
+    assert d['source_count']==2 and d['mechanism_healthy_sources']==2
+    assert d['selection_direction_qualified'] is False
+    assert d['selection_threshold_preregistered'] is False
+    for source in d['sources']:
+        assert source['mechanism_healthy'] is True

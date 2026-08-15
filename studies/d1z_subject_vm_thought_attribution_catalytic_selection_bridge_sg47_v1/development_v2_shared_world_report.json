@@ -1,0 +1,99 @@
+{
+  "schema": "se-subject-vm-thought-attribution-catalytic-selection-bridge-sg47-shared-world-development-v2",
+  "status": "DEVELOPMENT-COMPLETE",
+  "parameters": {
+    "seeds": [
+      47001,
+      47002
+    ],
+    "founders": 64,
+    "max_entities": 192,
+    "cycles": 64,
+    "thought_capacity": 16,
+    "thought_retention_ticks": 8,
+    "token_port": 0
+  },
+  "source_count": 2,
+  "mechanism_healthy_sources": 2,
+  "sources": [
+    {
+      "seed": 47001,
+      "mechanism": {
+        "identity_shared_world_hard_gate": true,
+        "zero_shared_world_hard_gate": true,
+        "identity_thought_event_and_recall_active": true,
+        "zero_thought_event_and_recall_active": true,
+        "identity_pairing_exact": true,
+        "zero_pairing_exact": true,
+        "identity_cut_state_zero": true,
+        "zero_cut_state_zero": true,
+        "all_eight_actions_identity": true,
+        "all_eight_actions_zero": true
+      },
+      "mechanism_healthy": true,
+      "selection_descriptive_only": {
+        "identity": {
+          "intact_minus_cut_final_alive": 0,
+          "intact_minus_cut_living_lineages": -2,
+          "intact_minus_cut_cumulative_births": 4,
+          "intact_minus_cut_cumulative_deaths": 4,
+          "intact_minus_cut_final_alive_pair_wins": -2,
+          "intact_minus_cut_birth_pair_wins": 4
+        },
+        "zero_content_control": {
+          "intact_minus_cut_final_alive": 5,
+          "intact_minus_cut_living_lineages": 3,
+          "intact_minus_cut_cumulative_births": 3,
+          "intact_minus_cut_cumulative_deaths": -2,
+          "intact_minus_cut_final_alive_pair_wins": 4,
+          "intact_minus_cut_birth_pair_wins": 3
+        },
+        "identity_minus_zero_intact_cut_final_alive_contrast": -5,
+        "identity_minus_zero_intact_cut_birth_contrast": 1,
+        "identity_minus_zero_intact_cut_alive_pair_win_contrast": -6,
+        "identity_minus_zero_intact_cut_birth_pair_win_contrast": 1
+      }
+    },
+    {
+      "seed": 47002,
+      "mechanism": {
+        "identity_shared_world_hard_gate": true,
+        "zero_shared_world_hard_gate": true,
+        "identity_thought_event_and_recall_active": true,
+        "zero_thought_event_and_recall_active": true,
+        "identity_pairing_exact": true,
+        "zero_pairing_exact": true,
+        "identity_cut_state_zero": true,
+        "zero_cut_state_zero": true,
+        "all_eight_actions_identity": true,
+        "all_eight_actions_zero": true
+      },
+      "mechanism_healthy": true,
+      "selection_descriptive_only": {
+        "identity": {
+          "intact_minus_cut_final_alive": -1,
+          "intact_minus_cut_living_lineages": -2,
+          "intact_minus_cut_cumulative_births": 0,
+          "intact_minus_cut_cumulative_deaths": 1,
+          "intact_minus_cut_final_alive_pair_wins": -2,
+          "intact_minus_cut_birth_pair_wins": 0
+        },
+        "zero_content_control": {
+          "intact_minus_cut_final_alive": -4,
+          "intact_minus_cut_living_lineages": -3,
+          "intact_minus_cut_cumulative_births": 2,
+          "intact_minus_cut_cumulative_deaths": 6,
+          "intact_minus_cut_final_alive_pair_wins": -4,
+          "intact_minus_cut_birth_pair_wins": 2
+        },
+        "identity_minus_zero_intact_cut_final_alive_contrast": 3,
+        "identity_minus_zero_intact_cut_birth_contrast": -2,
+        "identity_minus_zero_intact_cut_alive_pair_win_contrast": 2,
+        "identity_minus_zero_intact_cut_birth_pair_win_contrast": -2
+      }
+    }
+  ],
+  "selection_direction_qualified": false,
+  "selection_threshold_preregistered": false,
+  "claim_boundary": "shared-world mechanism/selection-bridge development only; selection contrasts are descriptive and cannot be used to retune F1 seed/density/horizon/threshold. No prediction/generalization/topology layer and no probe fitness."
+}
