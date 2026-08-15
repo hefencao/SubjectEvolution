@@ -1,5 +1,6 @@
 # SubjectEvolution 当前项目状态
 
+- 主线纠偏：恢复原始 ThoughtEvent 分层归因显化实验为不可被代理任务替代的能力锚点。下一门直接把 R10/R13 的对象 custody/抢夺/重遇物理链与 SG-30 的无-selector graph-native eligibility/feedback plasticity闭合；controlled-value middleware只固定客观损失解释，不提供 causal locus/正确 ThoughtEvent/Action/write target。SG-38～后续 acquisition/reproduction 代理路线不再作为当前主线。
 版本：**0.193.0**
 
 ## 当前迭代身份

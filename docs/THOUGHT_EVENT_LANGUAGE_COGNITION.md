@@ -218,6 +218,20 @@ lineage cap、near-duplicate suppression、多 head、temperature、stochastic r
 
 后续是否需要 multi-history、多头、retention promotion 或更复杂 addressing，必须由独立能力边界证据打开，不按 T 编号自动推进。
 
+## 4.1 原始分层归因显化基准
+
+ThoughtEvent 能力研究长期保留一个不可由 surrogate task 替代的物理显化基准：
+
+```text
+直接持有物品 → 被攻击 → 失去物品 → 存在性降低
+```
+
+核心观测不是“是否找到一个正确 Action”，而是延迟后果最终改变哪一层历史 ThoughtEvent 所对应的未来行为：较早层位对应后续提前改变持有/contained 行为，较晚层位对应遭遇攻击时改变 exposed→contained 响应。contained / exposed、口袋、保护均不是 Subject Graph 内置语义。
+
+该基准允许 controlled-value middleware 作为**价值已给定后的归因诊断**，但禁止 middleware/A7/binder/observer 把 causal locus 或 write target送回主体。R10/R13 与 SG-30 分别只资格了“物理显化后半链”和“无 selector 的 bounded temporal credit”两个半边；后续必须把二者闭合后，才可以根据结果讨论是否需要 multi-history/read-head 等通用 substrate。
+
+只要这个闭环尚未直接检验，任何 acquisition/reproduction/value-selection component 都只能回答其自身前置问题，不能被写成“ThoughtEvent 分层归因已经验证”或替代本基准成为归因主线。
+
 ## 5. 通信、信号与语言
 
 ### 5.1 统一图上的 communication interface
