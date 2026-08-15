@@ -1,0 +1,53 @@
+{
+  "schema": "se-subject-vm-original-attribution-step-normalization-sg41-target-v1",
+  "stage": "SG-41",
+  "formal_seeds": [
+    1524289383,
+    454479206,
+    1992962979,
+    1085435904,
+    1221895912,
+    43058811,
+    1438857228,
+    1147973269
+  ],
+  "training_episodes": 192,
+  "formal_arms": [
+    "fixed-step-intact",
+    "inverse-sqrt-intact",
+    "inverse-sqrt-causal-recall-cut",
+    "inverse-sqrt-noncausal-recall-cut",
+    "inverse-sqrt-zero-value",
+    "inverse-sqrt-write-cut"
+  ],
+  "criteria": {
+    "causal_gain_floor": 0.2,
+    "attribution_margin_floor": 0.15,
+    "causal_edge_alignment_floor": 0.25,
+    "noncausal_gain_abs_ceiling": 0.2,
+    "control_gain_abs_ceiling": 0.15,
+    "pair_action_fraction_floor": 0.98,
+    "required_source_count": 7
+  },
+  "bindings": {
+    "sg41_source_sha256": "f301218dd614fb7b2dec5b5cfad78c42608ac081072b20da434ae581a45fa53e",
+    "sg41_development_sha256": "028e3715b06a221e2bba14e75ce76326fb3267ef1861c6c7f0a3a0f4cb35af14",
+    "sg38_target_sha256": "8e00b0d923da73846488e780918e46c764a6c7ea7e03317cb267c5582bddde42",
+    "sg38_formal_report_sha256": "465eb143238d9f3113eacfc57f52bd9ed8d789264f64e53ee6906d6ad38fa6aa",
+    "sg38_formal_assessment_sha256": "a62eb8d1ad69119865c3d11bcef6de2333c27b11be8732e14a8556a7ed714b48",
+    "sg39_development_sha256": "ade263dcc04c4e35e5c1a1eede2704dd5524a16df5ce9cbcb8aa3a5717bd2e8d",
+    "sg40_development_sha256": "2fb7b6b22efae5a458364ee915b7866220fe306ac52a08f93ab20ce75cc73aac",
+    "chain_authority_sha256": "b37e4b925848e09088593065533e31c12dc336002e84257fa30c76654a246de7"
+  },
+  "preregistered_from_commit": "1200796fe7fe69437002abffd98bc833a80ce19a",
+  "expected_record_count": 192,
+  "claim_boundary": {
+    "component": "inverse-sqrt feedback-count step normalization sufficiency under original physical ThoughtEvent attribution benchmark",
+    "shared_runtime_changed": false,
+    "production_step_normalization_qualified": false,
+    "sg38_main_benchmark_verdict_changed": false,
+    "evolved_value_qualified": false,
+    "causal_selector_used": false,
+    "next_if_qualified": "Only then may a separate shared-runtime owner be designed; the original SG-38 benchmark must be rerun after production integration."
+  }
+}

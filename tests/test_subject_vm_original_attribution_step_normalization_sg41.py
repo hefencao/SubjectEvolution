@@ -48,3 +48,11 @@ def test_sg41_formal_contract_reuses_sg38_strength_and_controls():
     assert c.causal_gain_floor == 0.20 and c.attribution_margin_floor == 0.15 and c.causal_edge_alignment_floor == 0.25
     assert c.noncausal_gain_abs_ceiling == 0.20 and c.required_source_count == 7
     assert FORMAL_ARMS == ("fixed-step-intact","inverse-sqrt-intact","inverse-sqrt-causal-recall-cut","inverse-sqrt-noncausal-recall-cut","inverse-sqrt-zero-value","inverse-sqrt-write-cut")
+
+
+def test_sg41_frozen_formal_target_verifies():
+    from se.experiments.subject_vm_original_attribution_step_normalization_sg41 import verify_formal_target
+    d=verify_formal_target(target_path=Path("protocols/targets/subject_vm_original_attribution_step_normalization_sg41_v1.json"),project_root=Path("."))
+    assert d["passed"] is True
+    assert d["formal_seed_count"] == 8
+    assert d["record_count"] == 192
