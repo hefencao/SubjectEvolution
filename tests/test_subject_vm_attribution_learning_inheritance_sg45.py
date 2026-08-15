@@ -19,3 +19,25 @@ def test_sg45_local_operator_keeps_full_frozen_panel():
     assert 'WORLDS=("exposure-causal","defense-causal")' in text
     assert 'ARMS=("intact","child-write-cut")' in text
     assert 'stderr=log' in text
+
+
+def test_sg45_frozen_development_v2_preserves_birth_ownership_and_mixed_relearning_strength():
+    import json
+    from pathlib import Path
+    report=json.loads(Path('studies/d1z_subject_vm_attribution_learning_inheritance_sg45_v1/development_v2/development_report.json').read_text(encoding='utf-8'))
+    assert report['source_count'] == 2
+    assert report['qualified_development_sources'] == 1
+    combos=[c for s in report['sources'] for c in s['combinations']]
+    assert len(combos) == 8
+    for c in combos:
+        g=c['gates']
+        assert g['parent_learned_before_birth']
+        assert g['structure_exact_inherited']
+        assert g['learned_content_reset']
+        assert g['dynamic_eligibility_reset']
+        assert g['thought_history_reset']
+        assert g['child_physical_ground_truth']
+        assert g['child_relearns_causal_behavior']
+        assert g['write_cut_retained_edge_zero']
+        assert g['write_cut_behavior_zero']
+    assert sum(c['gates']['child_relearns_causal_edge'] for c in combos) == 7

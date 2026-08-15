@@ -24,3 +24,6 @@ SG-44 已资格 bounded distributed ThoughtEvent attribution。SG-45 不增加 p
 ## development-ready execution
 
 远端v2只原子完成3/16后出现runtime吞吐失真，partial records不进入evidence。scientific contract不缩减；本地operator使用fresh subprocess、`/tmp` scratch和独立stderr日志，16/16后才assemble。
+## development v2 result
+
+用户本地16/16 records已回收，frozen authority assembler独立重组与上传report byte-exact。8/8 birth/reset/structure/write-cut ownership组合健康；child physical relearning 8/8过 `0.20` floor，causal edge 7/8过 `0.25` floor。唯一未过为 `45001 / exposure-causal / signal-contained` edge=`0.216594`，但physical gain=`0.25`且其余ownership gates全过。状态冻结为 `DEVELOPMENT-MIXED-RELEARNING-STRENGTH-BIRTH-SEMANTICS-HEALTHY`：不调floor、不补训练；下一步用全新8-source formal判断跨source稳定性。
