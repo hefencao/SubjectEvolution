@@ -17,3 +17,11 @@ def test_sg42_step_schedule_observes_feedback_count_only():
     assert '"loss_sign_observed":False' in src
     assert '"only_feedback_count_observed":True' in src
     assert '"threshold_tuned_from_sg41_formal":False' in src
+
+
+def test_sg42_local_operator_keeps_full_32_record_contract():
+    source=Path("studies/d1z_subject_vm_original_attribution_stochastic_exponent_sg42_v1/run_development_fresh_processes.py").read_text(encoding="utf-8")
+    assert 'SEEDS=(42001,42002)' in source
+    assert 'WORLDS=("exposure-causal","defense-causal")' in source
+    assert 'RECODINGS=("rest-contained","signal-contained")' in source
+    assert len(__import__("se.experiments.subject_vm_original_attribution_stochastic_exponent_sg42",fromlist=["SCHEMES"]).SCHEMES) == 4

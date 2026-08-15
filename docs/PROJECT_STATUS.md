@@ -1,5 +1,6 @@
 # SubjectEvolution 当前项目状态
 
+- SG-42 development execution：远端不同physical combination出现异常吞吐异质但无record error，因此不缩192 episodes/32-record合同；已冻结fresh-process本地整轮operator，development结果尚未形成，partial远端records不进入evidence。
 - SG-42 stochastic-exponent development 已预登记：新 seeds `42001/42002`、192 episodes、原SG-38物理链不变，同源比较 fixed / `n^-1/2` / 理论内部点 `n^-3/4` / `n^-1` 共32 intact records；唯一新假设是 `3/4`，不按SG-41 formal失败组合调阈值，不读stage/Action/loss/causal truth。development positive前不授权formal或shared runtime。
 - SG-41 formal 192/192 已回收并由 frozen authority byte-exact 重组：`NOT-QUALIFIED-INVERSE-SQRT-FEEDBACK-COUNT-STEP-NORMALIZATION-COMPONENT`，3/8 source。inverse-sqrt 把同源核心 combination pass 从 fixed 7/32 提至26/32、|noncausal edge|约0.2346→0.0652、|noncausal gain|约0.3438→0.1224，但 causal edge也约0.6096→0.3218；正式失败集中在 noncausal bound 6/32、margin 4/32。故不授权shared runtime；下一 component只检验理论内部 stochastic-approximation exponent `n^-3/4`，不调SG-38门、不加selector。
 - SG-41 formal target 已冻结：8个全新source、192 records、192 episodes，绑定 SG-38 formal/target、SG-39/40 development、SG-41 source/development与主链 authority SHA；fixed baseline + inverse-sqrt intact/recall/value/write controls，7/8 source。下一步只允许整轮formal，不改shared runtime。
