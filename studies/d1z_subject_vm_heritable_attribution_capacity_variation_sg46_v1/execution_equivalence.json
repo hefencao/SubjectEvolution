@@ -1,0 +1,9 @@
+{
+  "schema": "se-sg46-fresh-process-operator-equivalence-v1",
+  "seed": 46001,
+  "variant": 0,
+  "canonical_exact": true,
+  "old_sha256": "c5fc3f4e232f6ee527c5f9b179051cfe8e581cbaae9e6e6be20a21bf760f3cf9",
+  "fresh_process_sha256": "c5fc3f4e232f6ee527c5f9b179051cfe8e581cbaae9e6e6be20a21bf760f3cf9",
+  "scientific_identity_changed": false
+}
