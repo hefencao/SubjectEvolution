@@ -1,5 +1,6 @@
 # SubjectEvolution 当前项目状态
 
+- SG-41 development 24/24：fixed→`1/sqrt(n)` 把 noncausal edge abs `0.1357→0.0431`、physical gain abs `0.2292→0.1094`，bound pass `3/8→7/8`、margin `7/8→8/8`，且 causal gain/edge仍8/8过SG-38 floor；`1/n` causal edge 0/8，过度衰减。故只授权 inverse-sqrt feedback-count step进入8-source component formal，尚不修改 shared runtime。
 - SG-41 prereg implementation trace fix：首个 prereg commit 的 fixed-step observer trace误读不存在的 ExperienceParameters.plasticity_step_scale，主体模拟路径未受影响但验证未通过；失败提交保留。现改为读取 SG-30 frozen base step，重新要求 direct SG-38 vs fixed wrapper整份record exact。
 - SG-41 step-normalization development 已预登记：新 seeds `41001/41002`、192 episodes，同一 SG-38 raw material-loss/physical chain/eligibility；只比较 fixed `0.05`、`0.05/sqrt(feedback_count)`、`0.05/feedback_count` 三种全局step schedule，共24 intact records。count不读stage/Action/loss sign/causal truth，无decay超参；development不设新资格门。
 - SG-40 centering development 48/48：strict-prior centering 产生双边 feedback，但 raw→centered 的 noncausal edge abs `0.1956→0.3634`、physical gain abs `0.3229→0.4792`，bound pass `3/8→1/8`；causal gain/edge仍8/8健康，recall/value/write controls均按预期切断。故 centering sufficiency 被否定；问题进一步收敛为 fixed-step retained update 对零均值噪声持续积分。下一 component 只测试 feedback-count-only stochastic step normalization (`1/sqrt(n)`, `1/n`)。

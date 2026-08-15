@@ -26,3 +26,17 @@ def test_sg41_fixed_wrapper_equivalence_audit():
     d=json.loads(Path("studies/d1z_subject_vm_original_attribution_step_normalization_sg41_v1/development_fixed_path_equivalence.json").read_text(encoding="utf-8"))
     assert d["sg38_record_exact"] is True
     assert d["direct_sha256"] == d["wrapped_sha256"]
+
+
+def test_sg41_frozen_development_selects_inverse_sqrt_without_qualifying_runtime():
+    d=json.loads(Path("studies/d1z_subject_vm_original_attribution_step_normalization_sg41_v1/development_report.json").read_text(encoding="utf-8"))
+    assert d["record_count"] == 24
+    by={r["scheme"]:r for r in d["summaries"]}
+    fixed=by["fixed-step"]; sqrt=by["inverse-sqrt-feedback-count"]; inv=by["inverse-feedback-count"]
+    assert sqrt["causal_gain_floor_pass_count"] == 8
+    assert sqrt["causal_edge_floor_pass_count"] == 8
+    assert sqrt["noncausal_gain_bound_pass_count"] > fixed["noncausal_gain_bound_pass_count"]
+    assert sqrt["mean_absolute_noncausal_edge_alignment"] < fixed["mean_absolute_noncausal_edge_alignment"]
+    assert sqrt["mean_absolute_noncausal_physical_gain"] < fixed["mean_absolute_noncausal_physical_gain"]
+    assert inv["causal_edge_floor_pass_count"] == 0
+    assert d["claim_boundary"]["production_step_normalization_qualified"] is False

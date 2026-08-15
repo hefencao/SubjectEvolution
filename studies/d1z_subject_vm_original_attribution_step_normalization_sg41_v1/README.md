@@ -10,3 +10,9 @@ SG-41 是 `ATTR-01` 下由 SG-39/40 直接授权的 stochastic-approximation com
 `n` 仅是该 responder 到当前为止已经发生的 delayed feedback 次数；不读 loss/no-loss、stage、Action、ThoughtEvent、causal truth。没有 decay rate或额外可调常数。
 
 Development 固定 seeds `41001,41002`、192 episodes、early/late physical causal world × 两种 custody recoding，共24 intact records。没有新资格门；只复用 SG-38 frozen floors做描述性 pass-count，比较 noncausal spillover是否收缩以及 causal signal是否保留。positive 只能说明 count-normalized step 是充分 component，不能直接写入 production runtime。
+
+## development result
+
+24/24 records完成。`inverse-sqrt-feedback-count` 在192 episodes下把 mean absolute noncausal edge 从 fixed `0.1357` 压到 `0.0431`、physical gain从 `0.2292` 压到 `0.1094`，noncausal bound pass从 `3/8` 提升到 `7/8`、margin从 `7/8` 到 `8/8`；同时 causal gain / causal edge仍 `8/8` 达 SG-38 frozen floor。`inverse-feedback-count` 虽也降噪，但 causal edge `0/8` 过 `0.25`，属于过强步长衰减。
+
+因此只授权 `base_step/sqrt(feedback_count)` 进入独立8-source component formal；不授权 `1/n`，也不直接修改 shared runtime。formal 必须重新带 causal/noncausal recall、zero-value、write-cut controls，并用 SG-38 原强度判据；positive 只资格 generic step-normalization component sufficiency，之后才允许设计 production owner并重新跑原主实验。

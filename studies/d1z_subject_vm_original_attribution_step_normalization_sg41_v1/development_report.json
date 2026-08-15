@@ -1,0 +1,97 @@
+{
+  "schema": "se-subject-vm-original-attribution-step-normalization-sg41-development-v1",
+  "status": "DEVELOPMENT-COMPLETE-NO-FORMAL-CLAIM",
+  "seeds": [
+    41001,
+    41002
+  ],
+  "training_episodes": 192,
+  "worlds": [
+    "exposure-causal",
+    "defense-causal"
+  ],
+  "recodings": [
+    "rest-contained",
+    "signal-contained"
+  ],
+  "schemes": [
+    "fixed-step",
+    "inverse-sqrt-feedback-count",
+    "inverse-feedback-count"
+  ],
+  "record_count": 24,
+  "summaries": [
+    {
+      "scheme": "fixed-step",
+      "combination_count": 8,
+      "mean_absolute_noncausal_edge_alignment": 0.13573192665353417,
+      "mean_absolute_noncausal_physical_gain": 0.22916666666666669,
+      "mean_causal_edge_alignment": 0.5428613089025021,
+      "mean_causal_physical_gain": 0.4322916666666667,
+      "causal_gain_floor_pass_count": 8,
+      "causal_edge_floor_pass_count": 8,
+      "noncausal_gain_bound_pass_count": 3,
+      "attribution_margin_pass_count": 7,
+      "pre_delayed_write_exact_count": 8,
+      "final_step_factor": 1.0,
+      "sum_step_factors": 192.0,
+      "sum_squared_step_factors": 192.0
+    },
+    {
+      "scheme": "inverse-sqrt-feedback-count",
+      "combination_count": 8,
+      "mean_absolute_noncausal_edge_alignment": 0.04308209987357259,
+      "mean_absolute_noncausal_physical_gain": 0.109375,
+      "mean_causal_edge_alignment": 0.2992677427828312,
+      "mean_causal_physical_gain": 0.34895833333333337,
+      "causal_gain_floor_pass_count": 8,
+      "causal_edge_floor_pass_count": 8,
+      "noncausal_gain_bound_pass_count": 7,
+      "attribution_margin_pass_count": 8,
+      "pre_delayed_write_exact_count": 8,
+      "final_step_factor": 0.07216878364870323,
+      "sum_step_factors": 26.28852714251496,
+      "sum_squared_step_factors": 5.837312943040771
+    },
+    {
+      "scheme": "inverse-feedback-count",
+      "combination_count": 8,
+      "mean_absolute_noncausal_edge_alignment": 0.06978827994316816,
+      "mean_absolute_noncausal_physical_gain": 0.13541666666666669,
+      "mean_causal_edge_alignment": 0.1416647732257843,
+      "mean_causal_physical_gain": 0.22916666666666669,
+      "causal_gain_floor_pass_count": 4,
+      "causal_edge_floor_pass_count": 0,
+      "noncausal_gain_bound_pass_count": 6,
+      "attribution_margin_pass_count": 4,
+      "pre_delayed_write_exact_count": 8,
+      "final_step_factor": 0.005208333333333333,
+      "sum_step_factors": 5.837312943040771,
+      "sum_squared_step_factors": 1.6397392733355625
+    }
+  ],
+  "normalized_minus_fixed": {
+    "inverse-sqrt-feedback-count": {
+      "mean_abs_noncausal_edge_change": -0.09264982677996159,
+      "mean_abs_noncausal_gain_change": -0.11979166666666669,
+      "mean_causal_edge_change": -0.24359356611967087,
+      "mean_causal_gain_change": -0.08333333333333331,
+      "noncausal_bound_pass_change": 4,
+      "margin_pass_change": 1
+    },
+    "inverse-feedback-count": {
+      "mean_abs_noncausal_edge_change": -0.06594364671036601,
+      "mean_abs_noncausal_gain_change": -0.09375,
+      "mean_causal_edge_change": -0.40119653567671776,
+      "mean_causal_gain_change": -0.203125,
+      "noncausal_bound_pass_change": 3,
+      "margin_pass_change": -3
+    }
+  },
+  "claim_boundary": {
+    "formal_qualification": false,
+    "production_step_normalization_qualified": false,
+    "only_scientific_delta": "feedback plasticity step scale multiplied by a function of feedback count only"
+  },
+  "study_sha256": "e80f291d2e1f887603cd88c21c6463d97bff9f012425407885db1f1ac003c189"
+}
