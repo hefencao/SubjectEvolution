@@ -45,3 +45,19 @@ def test_sg34_single_placement_development_is_frozen_as_exposure_failure_not_sel
 
 def test_sg34_uses_all_eight_frozen_sg32_founders_as_separate_rare_worlds() -> None:
     assert RARE_PLACEMENTS == tuple(range(8))
+
+def test_sg34_replicated_rare_exposure_covers_frozen_eight_founder_set() -> None:
+    import json
+    from pathlib import Path
+    d = json.loads(Path(
+        "studies/d1z_subject_vm_rare_value_invasion_frequency_sg34_v1/development/sg34_placement_development_report.json"
+    ).read_text(encoding="utf-8"))
+    assert d["formal"] is False
+    assert d["rare_frequency_per_world"] == "1/48"
+    assert d["placement_count_per_source"] == 8
+    assert d["all_founder_unions_exact"] is True
+    by_seed = {source["seed"]: source for source in d["sources"]}
+    assert by_seed[34001]["exposed_placement_count"] == 7
+    assert by_seed[34001]["total_focal_births"] == 34
+    assert by_seed[34002]["exposed_placement_count"] == 8
+    assert by_seed[34002]["total_focal_births"] == 67

@@ -19,3 +19,12 @@ Development 使用 `static-positive-rare / neutral-rare-sham / static-negative-r
 为解决 single-placement zero-exposure，而不提高任何单 world mutant frequency，SG-34 固定 `placement_index=0..7`：对 SG-32 同一 deterministic 8-founder focal set 的每个 founder 分别建立一个 1/48 rare world。8 个 rare founder identity 的并集必须 exact 等于 frozen SG-32 focal set。
 
 第一步只运行 neutral rare sham 的 2 source × 8 placement exposure panel，不读取 selection effect。只有该 panel 证明同一 8 founder set 在逐个出现时拥有足够 reproduction exposure，才允许冻结 formal aggregation。
+
+## Replicated-rare exposure development 冻结结果
+
+2 source × 8 neutral placement 全部 structural health。两 source 的 8 rare founder identity 并集都 exact 等于 frozen SG-32 8-founder focal set。neutral rare exposure：
+
+- seed `34001`: exposed placements `7/8`，total focal births `34`；
+- seed `34002`: exposed placements `8/8`，total focal births `67`。
+
+因此下一 formal 可在每个 source 对 8 个 founder分别运行 `static-positive / neutral / static-negative` 三臂并先做 placement 内 paired effect，再聚合为 source-level rare invasion score。formal 可与 frozen SG-32 同 seed 的 8/48 standing score直接比较，因为 founder identity set相同、唯一科学差异是同时出现频率。
