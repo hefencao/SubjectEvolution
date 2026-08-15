@@ -36,6 +36,7 @@ from .subject_vm_birth_state_value_bridge_sg36 import (
     _source_summary,
     _state_projection_sha256,
     assess_formal_report,
+    verify_target as verify_sg36_target,
 )
 from .subject_vm_de_novo_static_value_selection_g3 import _alive_rows, _row_by_entity_id
 
@@ -115,6 +116,13 @@ def verify_target(target_path: str | Path) -> dict[str, Any]:
         raise ValueError("SG-37 SG-36 report SHA mismatch")
     if _sha256_file(target["sg36_formal_assessment_path"]) != target["sg36_formal_assessment_sha256"]:
         raise ValueError("SG-37 SG-36 assessment SHA mismatch")
+    if _sha256_file(target["sg36_target_path"]) != target["sg36_target_sha256"]:
+        raise ValueError("SG-37 SG-36 target SHA mismatch")
+    sg36_target=verify_sg36_target(target["sg36_target_path"])
+    if sg36_target["target_sha256"] != target["sg36_target_identity"]:
+        raise ValueError("SG-37 SG-36 target identity mismatch")
+    if _sha256_file(target["development_report_path"]) != target["development_report_sha256"]:
+        raise ValueError("SG-37 development report SHA mismatch")
     if tuple(int(v) for v in target["formal_seeds"]) != tuple(int(v) for v in json.loads(Path(target["sg36_formal_report_path"]).read_text(encoding="utf-8"))["formal_seeds"]):
         raise ValueError("SG-37 seed identity changed")
     if tuple(int(v) for v in target["placements"]) != BIRTH_PLACEMENTS or tuple(target["arms"]) != ARMS:

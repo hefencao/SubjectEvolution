@@ -41,3 +41,10 @@ def test_sg37_formal_operator_is_fresh_full_rerun_capable() -> None:
     assert "dest.unlink()" in source
     assert "expected_worlds" in source
     assert "assemble" in source
+
+
+def test_sg37_target_verifier_binds_sg36_target_and_development_identity() -> None:
+    source=Path("src/se/experiments/subject_vm_birth_state_horizon_audit_sg37.py").read_text(encoding="utf-8")
+    assert "verify_sg36_target" in source
+    assert 'target["sg36_target_sha256"]' in source
+    assert 'target["development_report_sha256"]' in source
