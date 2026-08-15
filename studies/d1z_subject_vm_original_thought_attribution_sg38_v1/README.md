@@ -69,3 +69,7 @@ Defense regression 进一步发现：late probe/decision 中为提供 nearby att
 ## development v2 carrier isolation
 
 v1 shortcut diagnosis 后，实际 body-state `energy/integrity` 都被发现存在 ordinary tick drift，因此不再用自然漂移 body state作为 controlled-value carrier。delayed“存在性降低”仍落实为真实 `integrity` debit，但 controlled-value node只读 actual settled material loss 的延迟 `resolution_resource_delta[0]`。攻击 amount 调整为实质 material loss以符合原始“失去物品”物理语义，而不是微量 trace displacement。每 episode 额外冻结 `pre_delayed_write_l1`：从 episode reset 到显式 delayed consequence 提交前，四条 attribution edge 不得产生任何 learned write；development gate要求 exact 0。
+
+## development v2 result
+
+修正 carrier shortcut 后，`2 seed × 2 physical causal world × 2 custody recoding × 5 arm = 40 records` 完整通过 development 可识别性门：2/2 source、8/8 intact world×recoding 的 physical ground truth / Thought ancestry / pre-delayed-write isolation / causal physical gain / causal edge alignment / recall/value/write controls均健康。该结果只授权冻结 formal；不能用2个 development seed资格化主实验。formal 核心阈值复用 SG-30 frozen strength，不按 v2 数值回调。

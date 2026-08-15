@@ -1,5 +1,6 @@
 # SubjectEvolution 当前项目状态
 
+- SG-38 development v2：isolated delayed material-loss carrier 后 40/40 完成，2/2 source、8/8 world×recoding 通过 development；early causal 学出提前 contained，late causal 学出攻击时 contained response，两种 custody Action recoding都成立，A7/selector仍不入主体。仅授权 formal，尚未资格主实验。
 - SG-38 development v2 carrier isolation refinement：ordinary tick 也会轻微改变 integrity，因此 physical integrity debit保留为“存在性降低”，但 controlled-value只读取延迟提交的实际 settled material loss（resolution resource delta）；攻击改为实质物品丢失。pre-delayed learned-write exact-zero仍是硬门。
 - SG-38 development v2：controlled-value carrier 改为真实 `integrity` objective delta，并新增 explicit delayed consequence 前 learned-edge write exact-zero shortcut gate；只修 v1 energy-carrier污染，不改变原始抢夺归因问题、A7-free路径或物理显化。development v2 尚未 assessment。
 - SG-38 development v1：40/40 已完成但被冻结为 `DEVELOPMENT-INVALIDATED-VALUE-CARRIER-SHORTCUT`；energy Objective-Fact 同时承载普通 Action/物理能耗，write-cut 前已出现 retained edge drift。此结果不是 attribution negative；下一 revision 只允许隔离 controlled-value carrier并增加 pre-delayed-write shortcut audit。

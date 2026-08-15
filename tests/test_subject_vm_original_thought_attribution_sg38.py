@@ -63,3 +63,18 @@ def test_sg38_v2_isolates_delayed_material_loss_value_coordinate():
     assert '"pre_delayed_value_carrier_isolated"' in source
     assert "existence_integrity_debit" in source
     assert "actual-settled-material-loss" in source
+
+
+def test_sg38_v2_frozen_development_closes_original_physical_chain():
+    import json
+    report = json.loads(Path("studies/d1z_subject_vm_original_thought_attribution_sg38_v1/development_v2_report.json").read_text(encoding="utf-8"))
+    assert report["schema"] == "se-subject-vm-original-thought-attribution-sg38-development-v2"
+    assert report["record_count"] == 40
+    assert report["qualified_development_sources"] == 2
+    for source in report["sources"]:
+        assert source["qualified_development"] is True
+        for world in source["worlds"].values():
+            for recoding in world.values():
+                assert recoding["qualified_development"] is True
+                assert recoding["gates"]["pre_delayed_value_carrier_isolated"] is True
+                assert recoding["gates"]["no_selector_shortcut"] is True

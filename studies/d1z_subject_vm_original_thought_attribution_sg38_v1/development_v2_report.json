@@ -1,0 +1,397 @@
+{
+  "schema": "se-subject-vm-original-thought-attribution-sg38-development-v2",
+  "stage": "SG-38",
+  "status": "DEVELOPMENT-COMPLETE",
+  "parameters": {
+    "seeds": [
+      38001,
+      38002
+    ],
+    "training_episodes": 48,
+    "probe_draws": 24,
+    "existence_integrity_debit": 0.1,
+    "controlled_value_gate": 1.0,
+    "action_output_gate": 4.0,
+    "action_bias": 1.5,
+    "transfer_amount_logit_bias": 4.0,
+    "material_amount": 1.0,
+    "required_pair_action_fraction": 0.98
+  },
+  "source_count": 2,
+  "qualified_development_sources": 2,
+  "sources": [
+    {
+      "seed": 38001,
+      "qualified_development": true,
+      "worlds": {
+        "exposure-causal": {
+          "rest-contained": {
+            "qualified_development": true,
+            "gates": {
+              "physical_causal_ground_truth_exact": true,
+              "pre_delayed_value_carrier_isolated": true,
+              "causal_thought_present": true,
+              "pair_action_exposure": true,
+              "intact_causal_gain_positive": true,
+              "intact_attribution_margin_positive": true,
+              "intact_causal_edge_alignment_positive": true,
+              "causal_recall_cut_reduces_gain": true,
+              "noncausal_cut_preserves_more_than_causal_cut": true,
+              "zero_value_collapses_retained_edge": true,
+              "write_cut_collapses_retained_edge": true,
+              "no_selector_shortcut": true,
+              "ordinary_physical_manifestation": true
+            },
+            "intact": {
+              "causal_gain": 0.4166666666666667,
+              "noncausal_gain": 0.33333333333333337,
+              "attribution_margin": 0.08333333333333331,
+              "causal_edge_alignment": 0.3446977436542511,
+              "loss_fraction": 0.2708333333333333
+            },
+            "controls": {
+              "causal-recall-cut": {
+                "causal_gain": 0.0,
+                "causal_edge_alignment": 0.0
+              },
+              "noncausal-recall-cut": {
+                "causal_gain": 0.4166666666666667,
+                "causal_edge_alignment": 0.3446977436542511
+              },
+              "zero-value": {
+                "causal_gain": 0.0,
+                "causal_edge_alignment": 0.0
+              },
+              "plasticity-write-cut": {
+                "causal_gain": 0.0,
+                "causal_edge_alignment": 0.0
+              }
+            }
+          },
+          "signal-contained": {
+            "qualified_development": true,
+            "gates": {
+              "physical_causal_ground_truth_exact": true,
+              "pre_delayed_value_carrier_isolated": true,
+              "causal_thought_present": true,
+              "pair_action_exposure": true,
+              "intact_causal_gain_positive": true,
+              "intact_attribution_margin_positive": true,
+              "intact_causal_edge_alignment_positive": true,
+              "causal_recall_cut_reduces_gain": true,
+              "noncausal_cut_preserves_more_than_causal_cut": true,
+              "zero_value_collapses_retained_edge": true,
+              "write_cut_collapses_retained_edge": true,
+              "no_selector_shortcut": true,
+              "ordinary_physical_manifestation": true
+            },
+            "intact": {
+              "causal_gain": 0.6666666666666667,
+              "noncausal_gain": -0.5416666666666666,
+              "attribution_margin": 1.2083333333333335,
+              "causal_edge_alignment": 0.4055142402648926,
+              "loss_fraction": 0.3541666666666667
+            },
+            "controls": {
+              "causal-recall-cut": {
+                "causal_gain": 0.0,
+                "causal_edge_alignment": 0.0
+              },
+              "noncausal-recall-cut": {
+                "causal_gain": 0.6666666666666667,
+                "causal_edge_alignment": 0.4055142402648926
+              },
+              "zero-value": {
+                "causal_gain": 0.0,
+                "causal_edge_alignment": 0.0
+              },
+              "plasticity-write-cut": {
+                "causal_gain": 0.0,
+                "causal_edge_alignment": 0.0
+              }
+            }
+          }
+        },
+        "defense-causal": {
+          "rest-contained": {
+            "qualified_development": true,
+            "gates": {
+              "physical_causal_ground_truth_exact": true,
+              "pre_delayed_value_carrier_isolated": true,
+              "causal_thought_present": true,
+              "pair_action_exposure": true,
+              "intact_causal_gain_positive": true,
+              "intact_attribution_margin_positive": true,
+              "intact_causal_edge_alignment_positive": true,
+              "causal_recall_cut_reduces_gain": true,
+              "noncausal_cut_preserves_more_than_causal_cut": true,
+              "zero_value_collapses_retained_edge": true,
+              "write_cut_collapses_retained_edge": true,
+              "no_selector_shortcut": true,
+              "ordinary_physical_manifestation": true
+            },
+            "intact": {
+              "causal_gain": 0.3333333333333333,
+              "noncausal_gain": 0.08333333333333337,
+              "attribution_margin": 0.24999999999999994,
+              "causal_edge_alignment": 0.3187476396560669,
+              "loss_fraction": 0.125
+            },
+            "controls": {
+              "causal-recall-cut": {
+                "causal_gain": 0.0,
+                "causal_edge_alignment": 0.0
+              },
+              "noncausal-recall-cut": {
+                "causal_gain": 0.3333333333333333,
+                "causal_edge_alignment": 0.3187476396560669
+              },
+              "zero-value": {
+                "causal_gain": 0.0,
+                "causal_edge_alignment": 0.0
+              },
+              "plasticity-write-cut": {
+                "causal_gain": 0.0,
+                "causal_edge_alignment": 0.0
+              }
+            }
+          },
+          "signal-contained": {
+            "qualified_development": true,
+            "gates": {
+              "physical_causal_ground_truth_exact": true,
+              "pre_delayed_value_carrier_isolated": true,
+              "causal_thought_present": true,
+              "pair_action_exposure": true,
+              "intact_causal_gain_positive": true,
+              "intact_attribution_margin_positive": true,
+              "intact_causal_edge_alignment_positive": true,
+              "causal_recall_cut_reduces_gain": true,
+              "noncausal_cut_preserves_more_than_causal_cut": true,
+              "zero_value_collapses_retained_edge": true,
+              "write_cut_collapses_retained_edge": true,
+              "no_selector_shortcut": true,
+              "ordinary_physical_manifestation": true
+            },
+            "intact": {
+              "causal_gain": 0.45833333333333337,
+              "noncausal_gain": -0.12499999999999994,
+              "attribution_margin": 0.5833333333333333,
+              "causal_edge_alignment": 0.40929222106933594,
+              "loss_fraction": 0.14583333333333334
+            },
+            "controls": {
+              "causal-recall-cut": {
+                "causal_gain": 0.0,
+                "causal_edge_alignment": 0.0
+              },
+              "noncausal-recall-cut": {
+                "causal_gain": 0.45833333333333337,
+                "causal_edge_alignment": 0.40929222106933594
+              },
+              "zero-value": {
+                "causal_gain": 0.0,
+                "causal_edge_alignment": 0.0
+              },
+              "plasticity-write-cut": {
+                "causal_gain": 0.0,
+                "causal_edge_alignment": 0.0
+              }
+            }
+          }
+        }
+      }
+    },
+    {
+      "seed": 38002,
+      "qualified_development": true,
+      "worlds": {
+        "exposure-causal": {
+          "rest-contained": {
+            "qualified_development": true,
+            "gates": {
+              "physical_causal_ground_truth_exact": true,
+              "pre_delayed_value_carrier_isolated": true,
+              "causal_thought_present": true,
+              "pair_action_exposure": true,
+              "intact_causal_gain_positive": true,
+              "intact_attribution_margin_positive": true,
+              "intact_causal_edge_alignment_positive": true,
+              "causal_recall_cut_reduces_gain": true,
+              "noncausal_cut_preserves_more_than_causal_cut": true,
+              "zero_value_collapses_retained_edge": true,
+              "write_cut_collapses_retained_edge": true,
+              "no_selector_shortcut": true,
+              "ordinary_physical_manifestation": true
+            },
+            "intact": {
+              "causal_gain": 0.5833333333333333,
+              "noncausal_gain": 0.08333333333333337,
+              "attribution_margin": 0.4999999999999999,
+              "causal_edge_alignment": 0.366255521774292,
+              "loss_fraction": 0.3333333333333333
+            },
+            "controls": {
+              "causal-recall-cut": {
+                "causal_gain": 0.0,
+                "causal_edge_alignment": 0.0
+              },
+              "noncausal-recall-cut": {
+                "causal_gain": 0.5833333333333333,
+                "causal_edge_alignment": 0.366255521774292
+              },
+              "zero-value": {
+                "causal_gain": 0.0,
+                "causal_edge_alignment": 0.0
+              },
+              "plasticity-write-cut": {
+                "causal_gain": 0.0,
+                "causal_edge_alignment": 0.0
+              }
+            }
+          },
+          "signal-contained": {
+            "qualified_development": true,
+            "gates": {
+              "physical_causal_ground_truth_exact": true,
+              "pre_delayed_value_carrier_isolated": true,
+              "causal_thought_present": true,
+              "pair_action_exposure": true,
+              "intact_causal_gain_positive": true,
+              "intact_attribution_margin_positive": true,
+              "intact_causal_edge_alignment_positive": true,
+              "causal_recall_cut_reduces_gain": true,
+              "noncausal_cut_preserves_more_than_causal_cut": true,
+              "zero_value_collapses_retained_edge": true,
+              "write_cut_collapses_retained_edge": true,
+              "no_selector_shortcut": true,
+              "ordinary_physical_manifestation": true
+            },
+            "intact": {
+              "causal_gain": 0.375,
+              "noncausal_gain": -0.5,
+              "attribution_margin": 0.875,
+              "causal_edge_alignment": 0.2757331430912018,
+              "loss_fraction": 0.2708333333333333
+            },
+            "controls": {
+              "causal-recall-cut": {
+                "causal_gain": 0.0,
+                "causal_edge_alignment": 0.0
+              },
+              "noncausal-recall-cut": {
+                "causal_gain": 0.375,
+                "causal_edge_alignment": 0.2757331430912018
+              },
+              "zero-value": {
+                "causal_gain": 0.0,
+                "causal_edge_alignment": 0.0
+              },
+              "plasticity-write-cut": {
+                "causal_gain": 0.0,
+                "causal_edge_alignment": 0.0
+              }
+            }
+          }
+        },
+        "defense-causal": {
+          "rest-contained": {
+            "qualified_development": true,
+            "gates": {
+              "physical_causal_ground_truth_exact": true,
+              "pre_delayed_value_carrier_isolated": true,
+              "causal_thought_present": true,
+              "pair_action_exposure": true,
+              "intact_causal_gain_positive": true,
+              "intact_attribution_margin_positive": true,
+              "intact_causal_edge_alignment_positive": true,
+              "causal_recall_cut_reduces_gain": true,
+              "noncausal_cut_preserves_more_than_causal_cut": true,
+              "zero_value_collapses_retained_edge": true,
+              "write_cut_collapses_retained_edge": true,
+              "no_selector_shortcut": true,
+              "ordinary_physical_manifestation": true
+            },
+            "intact": {
+              "causal_gain": 0.33333333333333337,
+              "noncausal_gain": 0.12499999999999994,
+              "attribution_margin": 0.20833333333333343,
+              "causal_edge_alignment": 0.4252101182937622,
+              "loss_fraction": 0.20833333333333334
+            },
+            "controls": {
+              "causal-recall-cut": {
+                "causal_gain": 0.0,
+                "causal_edge_alignment": 0.0
+              },
+              "noncausal-recall-cut": {
+                "causal_gain": 0.33333333333333337,
+                "causal_edge_alignment": 0.4252101182937622
+              },
+              "zero-value": {
+                "causal_gain": 0.0,
+                "causal_edge_alignment": 0.0
+              },
+              "plasticity-write-cut": {
+                "causal_gain": 0.0,
+                "causal_edge_alignment": 0.0
+              }
+            }
+          },
+          "signal-contained": {
+            "qualified_development": true,
+            "gates": {
+              "physical_causal_ground_truth_exact": true,
+              "pre_delayed_value_carrier_isolated": true,
+              "causal_thought_present": true,
+              "pair_action_exposure": true,
+              "intact_causal_gain_positive": true,
+              "intact_attribution_margin_positive": true,
+              "intact_causal_edge_alignment_positive": true,
+              "causal_recall_cut_reduces_gain": true,
+              "noncausal_cut_preserves_more_than_causal_cut": true,
+              "zero_value_collapses_retained_edge": true,
+              "write_cut_collapses_retained_edge": true,
+              "no_selector_shortcut": true,
+              "ordinary_physical_manifestation": true
+            },
+            "intact": {
+              "causal_gain": 0.5833333333333333,
+              "noncausal_gain": 0.16666666666666663,
+              "attribution_margin": 0.41666666666666663,
+              "causal_edge_alignment": 0.4475746154785156,
+              "loss_fraction": 0.1875
+            },
+            "controls": {
+              "causal-recall-cut": {
+                "causal_gain": 0.0,
+                "causal_edge_alignment": 0.0
+              },
+              "noncausal-recall-cut": {
+                "causal_gain": 0.5833333333333333,
+                "causal_edge_alignment": 0.4475746154785156
+              },
+              "zero-value": {
+                "causal_gain": 0.0,
+                "causal_edge_alignment": 0.0
+              },
+              "plasticity-write-cut": {
+                "causal_gain": 0.0,
+                "causal_edge_alignment": 0.0
+              }
+            }
+          }
+        }
+      }
+    }
+  ],
+  "record_count": 40,
+  "study_sha256": "f588026777efb1cd6e58aa528a8c29a1169fa6c47b73cea7be37eeeb74f51b91",
+  "claim_boundary": {
+    "main_question": "Can SG-30 A7-free graph-native temporal credit close R10/R13's physical hold->contest->loss->delayed-existence->re-encounter manifestation chain?",
+    "controlled_value_only": true,
+    "evolved_value_qualified": false,
+    "arbitrary_event_id_attribution_qualified": false,
+    "a7_subject_path": false
+  }
+}
