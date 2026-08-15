@@ -1,5 +1,6 @@
 # SubjectEvolution 当前项目状态
 
+- SG-42 stochastic-exponent development 已预登记：新 seeds `42001/42002`、192 episodes、原SG-38物理链不变，同源比较 fixed / `n^-1/2` / 理论内部点 `n^-3/4` / `n^-1` 共32 intact records；唯一新假设是 `3/4`，不按SG-41 formal失败组合调阈值，不读stage/Action/loss/causal truth。development positive前不授权formal或shared runtime。
 - SG-41 formal 192/192 已回收并由 frozen authority byte-exact 重组：`NOT-QUALIFIED-INVERSE-SQRT-FEEDBACK-COUNT-STEP-NORMALIZATION-COMPONENT`，3/8 source。inverse-sqrt 把同源核心 combination pass 从 fixed 7/32 提至26/32、|noncausal edge|约0.2346→0.0652、|noncausal gain|约0.3438→0.1224，但 causal edge也约0.6096→0.3218；正式失败集中在 noncausal bound 6/32、margin 4/32。故不授权shared runtime；下一 component只检验理论内部 stochastic-approximation exponent `n^-3/4`，不调SG-38门、不加selector。
 - SG-41 formal target 已冻结：8个全新source、192 records、192 episodes，绑定 SG-38 formal/target、SG-39/40 development、SG-41 source/development与主链 authority SHA；fixed baseline + inverse-sqrt intact/recall/value/write controls，7/8 source。下一步只允许整轮formal，不改shared runtime。
 - SG-41 formal runner/gate 已预登记：8 source × 2 physical world × 2 recoding × 6 arm=192 records；inverse-sqrt intact直接复用 SG-38 强门并重新带 recall/value/write/shortcut controls，7/8 source。positive只资格component sufficiency，不改 shared runtime/SG-38 verdict；formal seeds/target尚未冻结。
