@@ -20,3 +20,7 @@ SG-44 已资格 bounded distributed ThoughtEvent attribution。SG-45 不增加 p
 ## development v1 probe correction
 
 首次16-record执行发现 `child-write-cut` retained edge 8/8 exact0，但 physical pre/post gain漂移。根因是SG-45 helper误给pre/post probe使用不同namespace，破坏了SG-38原本的paired随机日程。v1冻结为 `DEVELOPMENT-INVALIDATED-UNPAIRED-PROBE-SCHEDULE`，不得解释为inheritance failure。修正只让同一subject/world/recoding的pre/post probe复用同namespace；不改任何scientific参数或birth/training路径。
+
+## development-ready execution
+
+远端v2只原子完成3/16后出现runtime吞吐失真，partial records不进入evidence。scientific contract不缩减；本地operator使用fresh subprocess、`/tmp` scratch和独立stderr日志，16/16后才assemble。

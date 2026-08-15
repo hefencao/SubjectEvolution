@@ -12,3 +12,10 @@ def test_sg45_development_contract_is_reversal_and_birth_reset_focused():
     Parameters().validate(); assert _opposite('exposure-causal')=='defense-causal'; assert _opposite('defense-causal')=='exposure-causal'
     text=Path('src/se/experiments/subject_vm_attribution_learning_inheritance_sg45.py').read_text()
     assert 'inherit_births' in text and 'child_edge_learned_zero' in text and 'child_thought_event_count_after_birth' in text
+
+def test_sg45_local_operator_keeps_full_frozen_panel():
+    text=Path('studies/d1z_subject_vm_attribution_learning_inheritance_sg45_v1/run_development_fresh_processes.py').read_text()
+    assert 'SEEDS=(45001,45002)' in text
+    assert 'WORLDS=("exposure-causal","defense-causal")' in text
+    assert 'ARMS=("intact","child-write-cut")' in text
+    assert 'stderr=log' in text
