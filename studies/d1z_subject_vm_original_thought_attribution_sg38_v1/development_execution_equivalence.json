@@ -1,0 +1,11 @@
+{
+  "schema": "se-sg38-development-execution-equivalence-v1",
+  "record_key": "38001__exposure-causal__rest-contained__intact",
+  "old_probe_strategy": "clone-per-draw",
+  "new_probe_strategy": "one-clone-per-stage-reset-per-draw",
+  "old_json_sha256": "b3bbb2132292e3544af82999bc4d28b6e86e7427d670ab35794dd5a80f7678fa",
+  "new_json_sha256": "b3bbb2132292e3544af82999bc4d28b6e86e7427d670ab35794dd5a80f7678fa",
+  "json_exact": true,
+  "scientific_identity_changed": false,
+  "note": "Execution-only probe clone amortization; same probe ticks, resets, policy, custody owner, training path and output."
+}

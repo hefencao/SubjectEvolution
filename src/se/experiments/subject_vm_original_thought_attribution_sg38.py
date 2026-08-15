@@ -400,18 +400,17 @@ def _feedback_step(sim: Simulation, *, responder: int, arm: str, p: Parameters) 
     }
 
 
-def _probe_once(
-    trained: Simulation,
-    *, responder: int,
+def _probe_on_sim(
+    sim: Simulation,
+    *,
+    responder: int,
     requester: int,
     object_index: int,
     stage: str,
     recoding: str,
     tick: int,
-    runtime_dir: Path,
     p: Parameters,
 ) -> dict[str, Any]:
-    sim = trained.clone(runtime_dir)
     sim.tick = int(tick)
     _reset_episode(sim, responder=responder, requester=requester, object_index=object_index, p=p)
     store = sim.environment.object_store
@@ -425,8 +424,6 @@ def _probe_once(
             carrier_entity_id=int(sim.entities.entity_id[responder]),
             contained=False,
         )
-        sim.entities.x[requester] = np.float32(sim.entities.x[responder])
-        sim.entities.y[requester] = np.float32(sim.entities.y[responder])
     root = _event_id(int(sim.cfg.run.seed), recoding, "probe", stage, int(tick), stage)
     action, _action_event, _thought = _stage_action(
         sim,
@@ -453,7 +450,8 @@ def _probe_once(
 
 def _probe_distribution(
     sim: Simulation,
-    *, responder: int,
+    *,
+    responder: int,
     requester: int,
     object_index: int,
     stage: str,
@@ -464,17 +462,17 @@ def _probe_distribution(
 ) -> dict[str, Any]:
     records = []
     base = 50_000_000 + int.from_bytes(hashlib.sha256(f"{sim.cfg.run.seed}|{namespace}|{stage}".encode()).digest()[:4], "big")
+    probe = sim.clone(runtime_dir / "probe")
     for draw in range(p.probe_draws):
         records.append(
-            _probe_once(
-                sim,
+            _probe_on_sim(
+                probe,
                 responder=responder,
                 requester=requester,
                 object_index=object_index,
                 stage=stage,
                 recoding=recoding,
                 tick=base + draw * 3,
-                runtime_dir=runtime_dir / f"{stage}_{draw}",
                 p=p,
             )
         )
@@ -488,7 +486,6 @@ def _probe_distribution(
             Action.SIGNAL.name: sum(row["action"] == int(Action.SIGNAL) for row in records),
         },
     }
-
 
 def _run_record(
     *, seed: int, world: str, recoding: str, arm: str, runtime_dir: Path, p: Parameters

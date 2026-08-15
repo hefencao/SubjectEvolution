@@ -47,3 +47,7 @@ formal 前必须同时保留两种 custody recoding：
 - `plasticity-write-cut`：普通 feedback plasticity照常执行并付成本，随后回滚本 episode retained edge delta。
 
 Development 只决定 formal 是否可识别与效应尺度；当前尚未冻结 formal threshold。
+
+## execution equivalence
+
+Development prereg 后仅将 probe 从“每 draw clone 一次完整 Simulation”收口为“每 stage clone 一次、draw 间走同一 reset contract”。`development_execution_equivalence.json` 对优化前已落盘 record 与优化后重跑结果做 canonical JSON 对照，结果 exact；该改动不改变 scientific identity。
