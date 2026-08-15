@@ -1,5 +1,6 @@
 # SubjectEvolution 当前项目状态
 
+- 实验链路 authority：`docs/迭代/v0.193_思维链分层归因主实验链路.md`。R10=物理 causal ground truth；R13=selected-locus 后的物理显化；SG-30=已经拆掉 A7 的 bounded autonomous temporal credit；当前唯一归因主线是把 SG-30 直接接回 R10/R13 的抢夺/失去/重遇物理链。任何 acquisition/reproduction/value-selection component 只能是前置/故障分流，不得替代主实验。
 - 主线纠偏：恢复原始 ThoughtEvent 分层归因显化实验为不可被代理任务替代的能力锚点。下一门直接把 R10/R13 的对象 custody/抢夺/重遇物理链与 SG-30 的无-selector graph-native eligibility/feedback plasticity闭合；controlled-value middleware只固定客观损失解释，不提供 causal locus/正确 ThoughtEvent/Action/write target。SG-38～后续 acquisition/reproduction 代理路线不再作为当前主线。
 版本：**0.193.0**
 
