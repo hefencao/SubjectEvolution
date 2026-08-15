@@ -28,6 +28,7 @@
 
 - SG-36 formal 192/192 已回收并由authority内assembler JSON-exact重组，状态 `NOT-QUALIFIED-NEWBORN-STATE-SELECTION-GRADIENT`。8/8 structural health，7/8 source满足 newborn exposure 门；`static-positive > neutral`=5/8、mean `-0.014779`，`neutral > static-negative`=4/8、mean `-0.006808`，`static-positive > static-negative`=4/8、mean `-0.021587`，均未过冻结 `6/8 + mean>=0.10`。规模解释需有界：neutral newborn 38/64 placements进入eligibility、36/64 attempt；300 tick 已让26个从未eligible placement中的25个灭绝，因此early exposure并非简单等待不足，但 surviving lineage 的300→更长endpoint是否收敛尚无证据。下一步不增加source/placement救门、不改lifecycle，只做observer-only horizon sufficiency audit；在该审计前不得把SG-36外推为long-horizon newborn selection substrate failure。
 - SG-37 horizon sufficiency observer 已预登记：完全复用SG-36 frozen 8 source×8 placements×3 arms，不增加样本追门；每个world只把follow-up从300延长到600，并在300/450/600记录同一lineage endpoint。300 checkpoint arm payload必须与SG-36用户本地frozen arm逐JSON exact，300 source report也必须exact；三个checkpoint只复用SG-36原gate作为stability lens。该observer不改world/lifecycle/value，不资格新能力。
+- SG-37 horizon development 已冻结为 `DEVELOPMENT-HORIZON-SENSITIVITY-OBSERVED`：seed 1762359303 的 placement 0 / 7 共6个extended arms均300 checkpoint exact。placement 0 三臂在300/450/600均已灭绝且paired effect=0；高exposure placement 7 的 static+ vs neutral=`+0.09135→-0.00778→-0.28013`、neutral vs static-=`-0.07411→+0.02317→+0.71545`，说明 survivor-lineage ordering 在300 tick后可大幅重排。该2-placement development不能替代full panel，但已否定“300 tick当然充分”的假设；下一步只允许完整8×8×3 horizon audit，不改world/lifecycle/gate。
 
 
 

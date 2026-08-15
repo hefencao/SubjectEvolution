@@ -19,3 +19,16 @@ def test_sg37_requires_frozen_arm_exactness_before_extension_is_accepted() -> No
     assert 'checkpoints["300"] == frozen["payload"]' in source
     assert "SG-37 300-tick checkpoint diverged from frozen SG-36 arm" in source
     assert "SG-37 assembled 300 source report diverged from frozen SG-36 report" in source
+
+
+def test_sg37_frozen_development_keeps_300_exact_and_records_survivor_drift() -> None:
+    import json
+    report=json.loads(Path("studies/d1z_subject_vm_birth_state_horizon_audit_sg37_v1/development/sg37_horizon_development_report.json").read_text(encoding="utf-8"))
+    assert report["status"] == "DEVELOPMENT-HORIZON-SENSITIVITY-OBSERVED"
+    assert report["checkpoint_300_exact_arm_count"] == 6
+    by_placement={r["placement"]:r for r in report["records"]}
+    assert all(abs(by_placement[0]["checkpoints"][cp]["static_positive_vs_neutral"]) < 1e-12 for cp in ("300","450","600"))
+    p7=by_placement[7]["checkpoints"]
+    assert p7["300"]["static_positive_vs_neutral"] > 0.0
+    assert p7["600"]["static_positive_vs_neutral"] < -0.20
+    assert p7["600"]["neutral_vs_static_negative"] > 0.70

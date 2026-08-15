@@ -1,0 +1,121 @@
+{
+  "schema": "se-subject-vm-birth-state-horizon-audit-sg37-development-v1",
+  "status": "DEVELOPMENT-HORIZON-SENSITIVITY-OBSERVED",
+  "observer_only": true,
+  "seed": 1762359303,
+  "placements": [
+    0,
+    7
+  ],
+  "checkpoint_300_exact_arm_count": 6,
+  "records": [
+    {
+      "seed": 1762359303,
+      "placement": 0,
+      "checkpoints": {
+        "300": {
+          "arm_expansion": {
+            "static-positive-newborn": -1.6462518855568162,
+            "neutral-newborn-sham": -1.6462518855568162,
+            "static-negative-newborn": -1.6462518855568162
+          },
+          "static_positive_vs_neutral": 0.0,
+          "neutral_vs_static_negative": 0.0,
+          "static_positive_vs_static_negative": 0.0,
+          "final_focal": {
+            "static-positive-newborn": 0,
+            "neutral-newborn-sham": 0,
+            "static-negative-newborn": 0
+          }
+        },
+        "450": {
+          "arm_expansion": {
+            "static-positive-newborn": -1.7009530212698736,
+            "neutral-newborn-sham": -1.7009530212698736,
+            "static-negative-newborn": -1.7009530212698736
+          },
+          "static_positive_vs_neutral": 0.0,
+          "neutral_vs_static_negative": 0.0,
+          "static_positive_vs_static_negative": 0.0,
+          "final_focal": {
+            "static-positive-newborn": 0,
+            "neutral-newborn-sham": 0,
+            "static-negative-newborn": 0
+          }
+        },
+        "600": {
+          "arm_expansion": {
+            "static-positive-newborn": -1.7309178099718099,
+            "neutral-newborn-sham": -1.7309178099718099,
+            "static-negative-newborn": -1.7309178099718099
+          },
+          "static_positive_vs_neutral": 0.0,
+          "neutral_vs_static_negative": 0.0,
+          "static_positive_vs_static_negative": 0.0,
+          "final_focal": {
+            "static-positive-newborn": 0,
+            "neutral-newborn-sham": 0,
+            "static-negative-newborn": 0
+          }
+        }
+      }
+    },
+    {
+      "seed": 1762359303,
+      "placement": 7,
+      "checkpoints": {
+        "300": {
+          "arm_expansion": {
+            "static-positive-newborn": 0.39673142813940965,
+            "neutral-newborn-sham": 0.30538164955118186,
+            "static-negative-newborn": 0.37948962170490397
+          },
+          "static_positive_vs_neutral": 0.09134977858822779,
+          "neutral_vs_static_negative": -0.07410797215372211,
+          "static_positive_vs_static_negative": 0.01724180643450568,
+          "final_focal": {
+            "static-positive-newborn": 3,
+            "neutral-newborn-sham": 3,
+            "static-negative-newborn": 3
+          }
+        },
+        "450": {
+          "arm_expansion": {
+            "static-positive-newborn": 0.2818511521409879,
+            "neutral-newborn-sham": 0.28963329258304293,
+            "static-negative-newborn": 0.2664662333015082
+          },
+          "static_positive_vs_neutral": -0.007782140442055052,
+          "neutral_vs_static_negative": 0.02316705928153473,
+          "static_positive_vs_static_negative": 0.015384918839479678,
+          "final_focal": {
+            "static-positive-newborn": 3,
+            "neutral-newborn-sham": 3,
+            "static-negative-newborn": 3
+          }
+        },
+        "600": {
+          "arm_expansion": {
+            "static-positive-newborn": 0.25886163391628925,
+            "neutral-newborn-sham": 0.5389965007326869,
+            "static-negative-newborn": -0.1764564373415567
+          },
+          "static_positive_vs_neutral": -0.28013486681639765,
+          "neutral_vs_static_negative": 0.7154529380742436,
+          "static_positive_vs_static_negative": 0.43531807125784594,
+          "final_focal": {
+            "static-positive-newborn": 3,
+            "neutral-newborn-sham": 4,
+            "static-negative-newborn": 2
+          }
+        }
+      }
+    }
+  ],
+  "interpretation": {
+    "placement_0": "early-extinction path remains effect-zero through 600 ticks",
+    "placement_7": "high-exposure survivor path changes pairwise ordering materially after 300 ticks",
+    "formal_conclusion": "development only; requires full frozen 8-source x 8-placement x 3-arm audit before deciding SG-36 horizon sufficiency"
+  },
+  "claim_boundary": "observer-only horizon diagnostic; does not alter SG-36 formal result or qualify a value bridge"
+}
