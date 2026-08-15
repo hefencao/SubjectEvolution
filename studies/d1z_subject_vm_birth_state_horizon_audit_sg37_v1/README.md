@@ -29,3 +29,9 @@ placement 0 的三条paired effect在300/450/600均为0；placement 7 则显著 
 正式target：`protocols/targets/subject_vm_birth_state_horizon_audit_sg37_v1.json`。规模固定为8 SG-36 formal seeds ×8 placements×3 arms=192 worlds，checkpoints=`300/450/600`，max follow-up=600。target内嵌192个frozen SG-36 300-tick payload canonical SHA；每个extended arm在300 tick必须逐hash exact，并且assembled 300 source report必须与frozen SG-36 report exact。
 
 运行采用fresh-process整轮重跑；不提供resume cache。SG-37只用SG-36原gate作为horizon stability lens，不改gate也不资格新能力。
+
+## Formal result frozen
+
+用户本地 192/192 extended worlds 已回收，authority assembler 独立重组与上传 report byte-exact。正式状态 `OBSERVER-HORIZON-STABLE-SG36-BOUNDARY`。300/450/600 三个 checkpoint 的 frozen SG-36 gate status 都为 `NOT-QUALIFIED-NEWBORN-STATE-SELECTION-GRADIENT`；600 tick 三条 contrast 分别为 3/8 mean `-0.007776`、6/8 mean `+0.072493`、5/8 mean `+0.064717`，无一通过完整 `6/8 + mean>=0.10` 门。
+
+该 stable 只指 formal gate boundary，不表示局部 lineage effect 完全不漂移；full panel 的 drift 未形成新的 source-independent ordering。neutral exposure 从300 tick 38/64仅增至600 tick 39/64，因此不再授权继续延长 horizon rescue 该 reproduction-value newborn task。详见 `docs/results/SG37_NEWBORN_STATE_HORIZON_FORMAL.md`。

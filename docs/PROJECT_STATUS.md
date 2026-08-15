@@ -32,6 +32,7 @@
 - SG-37 full horizon audit runner 已实现为fresh-process整轮重跑：8×8×3=192 worlds，600 tick，300/450/600 checkpoints；正式target将绑定SG-36 frozen report/assessment与192个300-tick arm payload canonical SHA，使fresh authority无需保存旧arm内容也能逐arm证明300 checkpoint exact。target尚未冻结，extended formal尚未运行。
 - SG-37 reproducibility guard 已补齐：正式target除绑定本experiment source与SG-36 frozen report/assessment、192个300-tick payload SHA外，还绑定并调用SG-36 frozen target verifier，以及SG-37 development report SHA；任何SG-36 source/base-config/target漂移都会在600-tick audit启动前硬失败。
 - SG-37 full audit target 已冻结：8×8×3=192 worlds，checkpoints=300/450/600、max follow-up=600；target内嵌192个SG-36 frozen 300-tick payload canonical SHA并绑定SG-36 target/report/assessment与SG-37 development/source identity。下一步只允许按该target整轮运行；不新增source/placement，不改gate/lifecycle，不提供resume cache。
+- SG-37 full horizon formal 192/192 已回收并由 authority assembler byte-exact 重组，正式 observer 状态 `OBSERVER-HORIZON-STABLE-SG36-BOUNDARY`。300/450/600 三个 checkpoint 均保持 frozen SG-36 `NOT-QUALIFIED-NEWBORN-STATE-SELECTION-GRADIENT`：600 tick 时 static+>neutral=3/8 mean `-0.007776`、neutral>static-=6/8 mean `+0.072493`、static+>static-=5/8 mean `+0.064717`，仍无一通过 `6/8 + mean>=0.10`；exposure-qualified source 始终7/8，neutral exposed placements仅38/64→39/64。局部 survivor effect 可随 horizon 换符号，但 full-panel strong-gate boundary 未改变。故不再通过900/1200 tick rescue reproduction-value newborn task；下一步按重新对齐文档回审 integrated value formation 是否应改用早期高-exposure Objective-Fact，而非继续把晚生命周期 reproduction cost 当代理。
 
 
 

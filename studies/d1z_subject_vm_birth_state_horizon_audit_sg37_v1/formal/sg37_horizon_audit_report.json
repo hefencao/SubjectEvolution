@@ -1,0 +1,1319 @@
+{
+  "schema": "se-subject-vm-birth-state-horizon-audit-sg37-report-v1",
+  "status": "OBSERVER-HORIZON-STABLE-SG36-BOUNDARY",
+  "observer_only": true,
+  "source_count": 8,
+  "placements_per_source": 8,
+  "arms_per_placement": 3,
+  "checkpoints": [
+    {
+      "checkpoint": 300,
+      "sources": [
+        {
+          "seed": 1762359303,
+          "structural_health": true,
+          "neutral_exposed_placement_count": 2,
+          "neutral_attempted_placement_count": 2,
+          "neutral_eligible_decisions_total": 69,
+          "neutral_reproduction_attempts_total": 8,
+          "exposure_qualified": false,
+          "placement_effects": {
+            "static_positive_vs_neutral": [
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.09134977858822779
+            ],
+            "neutral_vs_static_negative": [
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              -0.016393809775675727,
+              0.0,
+              0.0,
+              -0.07410797215372211
+            ],
+            "static_positive_vs_static_negative": [
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              -0.016393809775675727,
+              0.0,
+              0.0,
+              0.01724180643450568
+            ]
+          },
+          "mean_effects": {
+            "static_positive_vs_neutral": 0.011418722323528474,
+            "neutral_vs_static_negative": -0.01131272274117473,
+            "static_positive_vs_static_negative": 0.00010599958235374407
+          }
+        },
+        {
+          "seed": 1676924958,
+          "structural_health": true,
+          "neutral_exposed_placement_count": 5,
+          "neutral_attempted_placement_count": 5,
+          "neutral_eligible_decisions_total": 210,
+          "neutral_reproduction_attempts_total": 22,
+          "exposure_qualified": true,
+          "placement_effects": {
+            "static_positive_vs_neutral": [
+              -0.6772738314036557,
+              0.02371652661731538,
+              0.0,
+              0.7498425242364903,
+              0.0,
+              0.0,
+              -0.6772738314036557,
+              0.0735024619929261
+            ],
+            "neutral_vs_static_negative": [
+              -0.056695343676545384,
+              -0.01574835696813892,
+              0.0,
+              0.6364518368834,
+              0.0,
+              0.0,
+              0.0,
+              -0.0735024619929261
+            ],
+            "static_positive_vs_static_negative": [
+              -0.7339691750802011,
+              0.00796816964917646,
+              0.0,
+              1.3862943611198904,
+              0.0,
+              0.0,
+              -0.6772738314036557,
+              0.0
+            ]
+          },
+          "mean_effects": {
+            "static_positive_vs_neutral": -0.06343576874507245,
+            "neutral_vs_static_negative": 0.0613132092807237,
+            "static_positive_vs_static_negative": -0.00212255946434875
+          }
+        },
+        {
+          "seed": 1612342747,
+          "structural_health": true,
+          "neutral_exposed_placement_count": 5,
+          "neutral_attempted_placement_count": 5,
+          "neutral_eligible_decisions_total": 124,
+          "neutral_reproduction_attempts_total": 16,
+          "exposure_qualified": true,
+          "placement_effects": {
+            "static_positive_vs_neutral": [
+              0.0,
+              0.7587444630457583,
+              -0.024097551579060905,
+              0.0,
+              0.0,
+              -0.6688544879909006,
+              0.0,
+              0.0
+            ],
+            "neutral_vs_static_negative": [
+              0.0,
+              -1.181304004513223,
+              0.0,
+              0.0,
+              0.00796816964917646,
+              1.3822863397223513,
+              0.0,
+              0.0
+            ],
+            "static_positive_vs_static_negative": [
+              0.0,
+              -0.42255954146746477,
+              -0.024097551579060905,
+              0.0,
+              0.00796816964917646,
+              0.7134318517314506,
+              0.0,
+              0.0
+            ]
+          },
+          "mean_effects": {
+            "static_positive_vs_neutral": 0.00822405293447459,
+            "neutral_vs_static_negative": 0.026118813107288086,
+            "static_positive_vs_static_negative": 0.034342866041762676
+          }
+        },
+        {
+          "seed": 1811334263,
+          "structural_health": true,
+          "neutral_exposed_placement_count": 4,
+          "neutral_attempted_placement_count": 4,
+          "neutral_eligible_decisions_total": 220,
+          "neutral_reproduction_attempts_total": 14,
+          "exposure_qualified": true,
+          "placement_effects": {
+            "static_positive_vs_neutral": [
+              0.03101023674256087,
+              0.0,
+              0.0,
+              1.4569119283338439,
+              0.0,
+              0.7163142398414801,
+              0.038915416249674095,
+              0.0
+            ],
+            "neutral_vs_static_negative": [
+              -0.038915416249674095,
+              0.0,
+              0.0,
+              -0.7556675375412789,
+              0.0,
+              -0.4931706885272704,
+              0.007604599385218513,
+              0.0
+            ],
+            "static_positive_vs_static_negative": [
+              -0.007905179507113225,
+              0.0,
+              0.0,
+              0.701244390792565,
+              0.0,
+              0.2231435513142097,
+              0.04652001563489261,
+              0.0
+            ]
+          },
+          "mean_effects": {
+            "static_positive_vs_neutral": 0.28039397764594487,
+            "neutral_vs_static_negative": -0.1600186303666256,
+            "static_positive_vs_static_negative": 0.12037534727931926
+          }
+        },
+        {
+          "seed": 768457219,
+          "structural_health": true,
+          "neutral_exposed_placement_count": 5,
+          "neutral_attempted_placement_count": 4,
+          "neutral_eligible_decisions_total": 116,
+          "neutral_reproduction_attempts_total": 16,
+          "exposure_qualified": true,
+          "placement_effects": {
+            "static_positive_vs_neutral": [
+              0.0,
+              0.02371652661731538,
+              0.0,
+              0.4133702876152774,
+              0.0,
+              0.0,
+              0.039220713153280684,
+              0.0
+            ],
+            "neutral_vs_static_negative": [
+              -0.040166041725334445,
+              -0.7088955375280843,
+              0.0,
+              -0.040166041725334445,
+              0.0,
+              0.0,
+              -0.04725288485054513,
+              0.0
+            ],
+            "static_positive_vs_static_negative": [
+              -0.040166041725334445,
+              -0.6851790109107689,
+              0.0,
+              0.37320424588994294,
+              0.0,
+              0.0,
+              -0.008032171697264445,
+              0.0
+            ]
+          },
+          "mean_effects": {
+            "static_positive_vs_neutral": 0.05953844092323418,
+            "neutral_vs_static_negative": -0.10456006322866229,
+            "static_positive_vs_static_negative": -0.04502162230542811
+          }
+        },
+        {
+          "seed": 1648437470,
+          "structural_health": true,
+          "neutral_exposed_placement_count": 5,
+          "neutral_attempted_placement_count": 5,
+          "neutral_eligible_decisions_total": 107,
+          "neutral_reproduction_attempts_total": 16,
+          "exposure_qualified": true,
+          "placement_effects": {
+            "static_positive_vs_neutral": [
+              0.0,
+              0.0,
+              0.0,
+              0.3108491317333155,
+              0.04652001563489261,
+              -0.25642952894767657,
+              0.0,
+              0.0
+            ],
+            "neutral_vs_static_negative": [
+              0.0,
+              0.0,
+              0.0,
+              0.4054651081081646,
+              0.007547205635383136,
+              0.27996002635787054,
+              0.0,
+              -0.01562531790308075
+            ],
+            "static_positive_vs_static_negative": [
+              0.0,
+              0.0,
+              0.0,
+              0.7163142398414801,
+              0.054067221270275745,
+              0.023530497410193973,
+              0.0,
+              -0.01562531790308075
+            ]
+          },
+          "mean_effects": {
+            "static_positive_vs_neutral": 0.012617452302566445,
+            "neutral_vs_static_negative": 0.08466837777479219,
+            "static_positive_vs_static_negative": 0.09728583007735864
+          }
+        },
+        {
+          "seed": 823801896,
+          "structural_health": true,
+          "neutral_exposed_placement_count": 7,
+          "neutral_attempted_placement_count": 7,
+          "neutral_eligible_decisions_total": 278,
+          "neutral_reproduction_attempts_total": 27,
+          "exposure_qualified": true,
+          "placement_effects": {
+            "static_positive_vs_neutral": [
+              0.0,
+              -1.4284947156102672,
+              -0.0517356743991888,
+              0.3879207984572548,
+              0.0,
+              -0.10008345855698231,
+              -0.09211528890780585,
+              -1.1759039629697563
+            ],
+            "neutral_vs_static_negative": [
+              0.0,
+              0.2525907526405109,
+              0.06840272688440052,
+              0.0,
+              0.0,
+              0.0,
+              0.0759859069779214,
+              0.45765086127873467
+            ],
+            "static_positive_vs_static_negative": [
+              0.0,
+              -1.1759039629697563,
+              0.01666705248521172,
+              0.3879207984572548,
+              0.0,
+              -0.10008345855698231,
+              -0.016129381929884445,
+              -0.7182531016910216
+            ]
+          },
+          "mean_effects": {
+            "static_positive_vs_neutral": -0.3075515377483432,
+            "neutral_vs_static_negative": 0.10682878097269594,
+            "static_positive_vs_static_negative": -0.20072275677564727
+          }
+        },
+        {
+          "seed": 1397128875,
+          "structural_health": true,
+          "neutral_exposed_placement_count": 5,
+          "neutral_attempted_placement_count": 4,
+          "neutral_eligible_decisions_total": 209,
+          "neutral_reproduction_attempts_total": 16,
+          "exposure_qualified": true,
+          "placement_effects": {
+            "static_positive_vs_neutral": [
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              -0.9555114450274362
+            ],
+            "neutral_vs_static_negative": [
+              0.0,
+              -1.1291490125281913,
+              0.0,
+              0.0,
+              0.0,
+              0.20751823341112896,
+              0.0,
+              0.46163537957521905
+            ],
+            "static_positive_vs_static_negative": [
+              0.0,
+              -1.1291490125281913,
+              0.0,
+              0.0,
+              0.0,
+              0.20751823341112896,
+              0.0,
+              -0.4938760654522172
+            ]
+          },
+          "mean_effects": {
+            "static_positive_vs_neutral": -0.11943893062842953,
+            "neutral_vs_static_negative": -0.057499424942730415,
+            "static_positive_vs_static_negative": -0.17693835557115994
+          }
+        }
+      ],
+      "sg36_gate_status": "NOT-QUALIFIED-NEWBORN-STATE-SELECTION-GRADIENT",
+      "sg36_gate_assessment": {
+        "schema": "se-subject-vm-birth-state-value-bridge-sg36-formal-assessment-v1",
+        "status": "NOT-QUALIFIED-NEWBORN-STATE-SELECTION-GRADIENT",
+        "source_count": 8,
+        "structural_health_count": 8,
+        "exposure_qualified_source_count": 7,
+        "required_exposure_sources": 7,
+        "minimum_exposed_placements_per_source": 3,
+        "minimum_attempted_placements_per_source": 2,
+        "directional_source_requirement": 6,
+        "mean_effect_requirement": 0.1,
+        "contrasts": {
+          "static_positive_vs_neutral": {
+            "source_effects": [
+              0.011418722323528474,
+              -0.06343576874507245,
+              0.00822405293447459,
+              0.28039397764594487,
+              0.05953844092323418,
+              0.012617452302566445,
+              -0.3075515377483432,
+              -0.11943893062842953
+            ],
+            "positive_source_count": 5,
+            "mean_effect": -0.014779198874012078,
+            "passes": false
+          },
+          "neutral_vs_static_negative": {
+            "source_effects": [
+              -0.01131272274117473,
+              0.0613132092807237,
+              0.026118813107288086,
+              -0.1600186303666256,
+              -0.10456006322866229,
+              0.08466837777479219,
+              0.10682878097269594,
+              -0.057499424942730415
+            ],
+            "positive_source_count": 4,
+            "mean_effect": -0.006807707517961642,
+            "passes": false
+          },
+          "static_positive_vs_static_negative": {
+            "source_effects": [
+              0.00010599958235374407,
+              -0.00212255946434875,
+              0.034342866041762676,
+              0.12037534727931926,
+              -0.04502162230542811,
+              0.09728583007735864,
+              -0.20072275677564727,
+              -0.17693835557115994
+            ],
+            "positive_source_count": 4,
+            "mean_effect": -0.02158690639197372,
+            "passes": false
+          }
+        },
+        "claim_boundary": "controlled diagnostic founder-state to newborn-state bridge only; does not qualify evolved value formation or declare a world-correct sign",
+        "evolved_context_value_qualified": false
+      }
+    },
+    {
+      "checkpoint": 450,
+      "sources": [
+        {
+          "seed": 1762359303,
+          "structural_health": true,
+          "neutral_exposed_placement_count": 2,
+          "neutral_attempted_placement_count": 2,
+          "neutral_eligible_decisions_total": 87,
+          "neutral_reproduction_attempts_total": 11,
+          "exposure_qualified": false,
+          "placement_effects": {
+            "static_positive_vs_neutral": [
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.01574835696813892,
+              0.0,
+              0.0,
+              -0.007782140442055052
+            ],
+            "neutral_vs_static_negative": [
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              -0.039845908547199826,
+              0.0,
+              0.0,
+              0.02316705928153473
+            ],
+            "static_positive_vs_static_negative": [
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              -0.024097551579060905,
+              0.0,
+              0.0,
+              0.015384918839479678
+            ]
+          },
+          "mean_effects": {
+            "static_positive_vs_neutral": 0.0009957770657604836,
+            "neutral_vs_static_negative": -0.002084856158208137,
+            "static_positive_vs_static_negative": -0.0010890790924476534
+          }
+        },
+        {
+          "seed": 1676924958,
+          "structural_health": true,
+          "neutral_exposed_placement_count": 5,
+          "neutral_attempted_placement_count": 5,
+          "neutral_eligible_decisions_total": 282,
+          "neutral_reproduction_attempts_total": 29,
+          "exposure_qualified": true,
+          "placement_effects": {
+            "static_positive_vs_neutral": [
+              -0.762140052046897,
+              0.007905179507113225,
+              0.0,
+              -0.05448818528406951,
+              0.0,
+              0.0,
+              -0.007905179507113225,
+              0.6394944670676255
+            ],
+            "neutral_vs_static_negative": [
+              0.06155789299943315,
+              0.023347363996991,
+              0.0,
+              1.1378330018213907,
+              0.0,
+              0.0,
+              0.0,
+              -0.007905179507113225
+            ],
+            "static_positive_vs_static_negative": [
+              -0.7005821590474639,
+              0.031252543504104224,
+              0.0,
+              1.0833448165373212,
+              0.0,
+              0.0,
+              -0.007905179507113225,
+              0.6315892875605122
+            ]
+          },
+          "mean_effects": {
+            "static_positive_vs_neutral": -0.022141721282917637,
+            "neutral_vs_static_negative": 0.1518541349138377,
+            "static_positive_vs_static_negative": 0.12971241363092006
+          }
+        },
+        {
+          "seed": 1612342747,
+          "structural_health": true,
+          "neutral_exposed_placement_count": 6,
+          "neutral_attempted_placement_count": 6,
+          "neutral_eligible_decisions_total": 215,
+          "neutral_reproduction_attempts_total": 24,
+          "exposure_qualified": true,
+          "placement_effects": {
+            "static_positive_vs_neutral": [
+              0.0,
+              0.023167059281534286,
+              -0.023167059281534286,
+              0.0,
+              0.0,
+              -0.7084146526907338,
+              0.0,
+              0.0
+            ],
+            "neutral_vs_static_negative": [
+              0.0,
+              -0.6779953755393429,
+              0.7239188392266986,
+              0.0,
+              0.007604599385219402,
+              1.4128613885046128,
+              0.0,
+              0.0
+            ],
+            "static_positive_vs_static_negative": [
+              0.0,
+              -0.6548283162578086,
+              0.7007517799451644,
+              0.0,
+              0.007604599385219402,
+              0.7044467358138791,
+              0.0,
+              0.0
+            ]
+          },
+          "mean_effects": {
+            "static_positive_vs_neutral": -0.08855183158634172,
+            "neutral_vs_static_negative": 0.1832986814471485,
+            "static_positive_vs_static_negative": 0.09474684986080678
+          }
+        },
+        {
+          "seed": 1811334263,
+          "structural_health": true,
+          "neutral_exposed_placement_count": 4,
+          "neutral_attempted_placement_count": 4,
+          "neutral_eligible_decisions_total": 279,
+          "neutral_reproduction_attempts_total": 17,
+          "exposure_qualified": true,
+          "placement_effects": {
+            "static_positive_vs_neutral": [
+              0.0,
+              0.0,
+              0.0,
+              1.1440746627448672,
+              0.0,
+              0.7157896573097049,
+              1.106047267155628,
+              0.0
+            ],
+            "neutral_vs_static_negative": [
+              0.022141125877213952,
+              0.0,
+              0.0,
+              -1.4163718163571688,
+              0.0,
+              -0.44349250369740334,
+              -0.7005821590474639,
+              0.0
+            ],
+            "static_positive_vs_static_negative": [
+              0.022141125877213952,
+              0.0,
+              0.0,
+              -0.27229715361230156,
+              0.0,
+              0.27229715361230156,
+              0.40546510810816416,
+              0.0
+            ]
+          },
+          "mean_effects": {
+            "static_positive_vs_neutral": 0.370738948401275,
+            "neutral_vs_static_negative": -0.31728816915310276,
+            "static_positive_vs_static_negative": 0.053450779248172264
+          }
+        },
+        {
+          "seed": 768457219,
+          "structural_health": true,
+          "neutral_exposed_placement_count": 5,
+          "neutral_attempted_placement_count": 5,
+          "neutral_eligible_decisions_total": 174,
+          "neutral_reproduction_attempts_total": 20,
+          "exposure_qualified": true,
+          "placement_effects": {
+            "static_positive_vs_neutral": [
+              0.0,
+              1.0602934243659727,
+              -0.030771658666753687,
+              0.7168637071772608,
+              0.0,
+              0.0,
+              -0.04616204176316252,
+              0.0
+            ],
+            "neutral_vs_static_negative": [
+              -0.7168637071772608,
+              -0.6623755218931917,
+              -0.01574835696813892,
+              -0.6931471805599454,
+              0.0,
+              0.0,
+              1.0907071091609963,
+              0.0
+            ],
+            "static_positive_vs_static_negative": [
+              -0.7168637071772608,
+              0.397917902472781,
+              -0.04652001563489261,
+              0.02371652661731538,
+              0.0,
+              0.0,
+              1.0445450673978338,
+              0.0
+            ]
+          },
+          "mean_effects": {
+            "static_positive_vs_neutral": 0.21252792888916466,
+            "neutral_vs_static_negative": -0.12467845717969256,
+            "static_positive_vs_static_negative": 0.0878494717094721
+          }
+        },
+        {
+          "seed": 1648437470,
+          "structural_health": true,
+          "neutral_exposed_placement_count": 5,
+          "neutral_attempted_placement_count": 5,
+          "neutral_eligible_decisions_total": 178,
+          "neutral_reproduction_attempts_total": 21,
+          "exposure_qualified": true,
+          "placement_effects": {
+            "static_positive_vs_neutral": [
+              0.0,
+              0.0,
+              0.0,
+              0.32659748870145444,
+              0.0,
+              -0.0076045993852189575,
+              0.0,
+              0.0
+            ],
+            "neutral_vs_static_negative": [
+              0.0,
+              0.0,
+              0.0,
+              0.38229804882662943,
+              -0.015267472130788384,
+              -0.015384918839479678,
+              0.0,
+              0.6931471805599454
+            ],
+            "static_positive_vs_static_negative": [
+              0.0,
+              0.0,
+              0.0,
+              0.7088955375280839,
+              -0.015267472130788384,
+              -0.022989518224698635,
+              0.0,
+              0.6931471805599454
+            ]
+          },
+          "mean_effects": {
+            "static_positive_vs_neutral": 0.039874111164529435,
+            "neutral_vs_static_negative": 0.13059910480203835,
+            "static_positive_vs_static_negative": 0.17047321596656778
+          }
+        },
+        {
+          "seed": 823801896,
+          "structural_health": true,
+          "neutral_exposed_placement_count": 7,
+          "neutral_attempted_placement_count": 7,
+          "neutral_eligible_decisions_total": 375,
+          "neutral_reproduction_attempts_total": 39,
+          "exposure_qualified": true,
+          "placement_effects": {
+            "static_positive_vs_neutral": [
+              0.0,
+              -1.0683069391727806,
+              0.04546237407675768,
+              0.007490671729157405,
+              0.0,
+              -0.655406852577098,
+              -0.6706743247078863,
+              -0.6857122020724269
+            ],
+            "neutral_vs_static_negative": [
+              0.0,
+              0.35181239461584424,
+              -0.4279379639602232,
+              0.0,
+              0.0,
+              0.6476848064831877,
+              0.6857122020724269,
+              0.7005272878575681
+            ],
+            "static_positive_vs_static_negative": [
+              0.0,
+              -0.7164945445569364,
+              -0.3824755898834655,
+              0.007490671729157405,
+              0.0,
+              -0.007722046093910251,
+              0.015037877364540542,
+              0.014815085785141235
+            ]
+          },
+          "mean_effects": {
+            "static_positive_vs_neutral": -0.3783934090905346,
+            "neutral_vs_static_negative": 0.24472484088360047,
+            "static_positive_vs_static_negative": -0.13366856820693412
+          }
+        },
+        {
+          "seed": 1397128875,
+          "structural_health": true,
+          "neutral_exposed_placement_count": 5,
+          "neutral_attempted_placement_count": 5,
+          "neutral_eligible_decisions_total": 237,
+          "neutral_reproduction_attempts_total": 21,
+          "exposure_qualified": true,
+          "placement_effects": {
+            "static_positive_vs_neutral": [
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              -0.008032171697264001,
+              0.0,
+              -0.9564567735994896
+            ],
+            "neutral_vs_static_negative": [
+              0.0,
+              0.06108769197983843,
+              0.0,
+              0.0,
+              0.0,
+              -0.38155958725461003,
+              0.0,
+              0.9642999510605152
+            ],
+            "static_positive_vs_static_negative": [
+              0.0,
+              0.06108769197983843,
+              0.0,
+              0.0,
+              0.0,
+              -0.38959175895187403,
+              0.0,
+              0.007843177461025697
+            ]
+          },
+          "mean_effects": {
+            "static_positive_vs_neutral": -0.1205611181620942,
+            "neutral_vs_static_negative": 0.08047850697321796,
+            "static_positive_vs_static_negative": -0.04008261118887624
+          }
+        }
+      ],
+      "sg36_gate_status": "NOT-QUALIFIED-NEWBORN-STATE-SELECTION-GRADIENT",
+      "sg36_gate_assessment": {
+        "schema": "se-subject-vm-birth-state-value-bridge-sg36-formal-assessment-v1",
+        "status": "NOT-QUALIFIED-NEWBORN-STATE-SELECTION-GRADIENT",
+        "source_count": 8,
+        "structural_health_count": 8,
+        "exposure_qualified_source_count": 7,
+        "required_exposure_sources": 7,
+        "minimum_exposed_placements_per_source": 3,
+        "minimum_attempted_placements_per_source": 2,
+        "directional_source_requirement": 6,
+        "mean_effect_requirement": 0.1,
+        "contrasts": {
+          "static_positive_vs_neutral": {
+            "source_effects": [
+              0.0009957770657604836,
+              -0.022141721282917637,
+              -0.08855183158634172,
+              0.370738948401275,
+              0.21252792888916466,
+              0.039874111164529435,
+              -0.3783934090905346,
+              -0.1205611181620942
+            ],
+            "positive_source_count": 4,
+            "mean_effect": 0.0018110856748551826,
+            "passes": false
+          },
+          "neutral_vs_static_negative": {
+            "source_effects": [
+              -0.002084856158208137,
+              0.1518541349138377,
+              0.1832986814471485,
+              -0.31728816915310276,
+              -0.12467845717969256,
+              0.13059910480203835,
+              0.24472484088360047,
+              0.08047850697321796
+            ],
+            "positive_source_count": 5,
+            "mean_effect": 0.04336297331610494,
+            "passes": false
+          },
+          "static_positive_vs_static_negative": {
+            "source_effects": [
+              -0.0010890790924476534,
+              0.12971241363092006,
+              0.09474684986080678,
+              0.053450779248172264,
+              0.0878494717094721,
+              0.17047321596656778,
+              -0.13366856820693412,
+              -0.04008261118887624
+            ],
+            "positive_source_count": 5,
+            "mean_effect": 0.04517405899096012,
+            "passes": false
+          }
+        },
+        "claim_boundary": "controlled diagnostic founder-state to newborn-state bridge only; does not qualify evolved value formation or declare a world-correct sign",
+        "evolved_context_value_qualified": false
+      }
+    },
+    {
+      "checkpoint": 600,
+      "sources": [
+        {
+          "seed": 1762359303,
+          "structural_health": true,
+          "neutral_exposed_placement_count": 2,
+          "neutral_attempted_placement_count": 2,
+          "neutral_eligible_decisions_total": 121,
+          "neutral_reproduction_attempts_total": 13,
+          "exposure_qualified": false,
+          "placement_effects": {
+            "static_positive_vs_neutral": [
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0074349784875185065,
+              0.0,
+              0.0,
+              -0.28013486681639765
+            ],
+            "neutral_vs_static_negative": [
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              -0.03007745523727756,
+              0.0,
+              0.0,
+              0.7154529380742436
+            ],
+            "static_positive_vs_static_negative": [
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              -0.022642476749759055,
+              0.0,
+              0.0,
+              0.43531807125784594
+            ]
+          },
+          "mean_effects": {
+            "static_positive_vs_neutral": -0.03408748604110989,
+            "neutral_vs_static_negative": 0.08567193535462075,
+            "static_positive_vs_static_negative": 0.05158444931351086
+          }
+        },
+        {
+          "seed": 1676924958,
+          "structural_health": true,
+          "neutral_exposed_placement_count": 5,
+          "neutral_attempted_placement_count": 5,
+          "neutral_eligible_decisions_total": 328,
+          "neutral_reproduction_attempts_total": 33,
+          "exposure_qualified": true,
+          "placement_effects": {
+            "static_positive_vs_neutral": [
+              -1.1798377285906958,
+              -0.007547205635383136,
+              0.0,
+              0.3903133030875625,
+              0.0,
+              0.0,
+              0.007604599385219402,
+              0.6706743247078863
+            ],
+            "neutral_vs_static_negative": [
+              0.4282797858743357,
+              0.029852963149681777,
+              0.0,
+              0.7379307831869184,
+              0.0,
+              0.0,
+              0.015037877364540542,
+              0.037179003241754494
+            ],
+            "static_positive_vs_static_negative": [
+              -0.7515579427163601,
+              0.02230575751429864,
+              0.0,
+              1.128244086274481,
+              0.0,
+              0.0,
+              0.022642476749759943,
+              0.7078533279496408
+            ]
+          },
+          "mean_effects": {
+            "static_positive_vs_neutral": -0.014849088380676334,
+            "neutral_vs_static_negative": 0.15603505160215386,
+            "static_positive_vs_static_negative": 0.14118596322147753
+          }
+        },
+        {
+          "seed": 1612342747,
+          "structural_health": true,
+          "neutral_exposed_placement_count": 6,
+          "neutral_attempted_placement_count": 6,
+          "neutral_eligible_decisions_total": 269,
+          "neutral_reproduction_attempts_total": 29,
+          "exposure_qualified": true,
+          "placement_effects": {
+            "static_positive_vs_neutral": [
+              0.0,
+              0.03774032798284743,
+              0.007604599385219402,
+              0.0,
+              0.0,
+              -0.685656508830788,
+              0.0,
+              0.007490671729157405
+            ],
+            "neutral_vs_static_negative": [
+              0.0,
+              -1.106047267155628,
+              0.30271994981632133,
+              0.0,
+              -0.04546237407675768,
+              1.404779175793994,
+              -0.7308875085427928,
+              0.6781093031954049
+            ],
+            "static_positive_vs_static_negative": [
+              0.0,
+              -1.0683069391727806,
+              0.31032454920154073,
+              0.0,
+              -0.04546237407675768,
+              0.719122666963206,
+              -0.7308875085427928,
+              0.6855999749245623
+            ]
+          },
+          "mean_effects": {
+            "static_positive_vs_neutral": -0.07910261371669547,
+            "neutral_vs_static_negative": 0.0629014098788177,
+            "static_positive_vs_static_negative": -0.016201203837877765
+          }
+        },
+        {
+          "seed": 1811334263,
+          "structural_health": true,
+          "neutral_exposed_placement_count": 4,
+          "neutral_attempted_placement_count": 4,
+          "neutral_eligible_decisions_total": 327,
+          "neutral_reproduction_attempts_total": 21,
+          "exposure_qualified": true,
+          "placement_effects": {
+            "static_positive_vs_neutral": [
+              0.0,
+              0.0,
+              0.0,
+              0.4277708656224628,
+              0.0,
+              0.7079622663450862,
+              1.09133952933903,
+              0.0
+            ],
+            "neutral_vs_static_negative": [
+              0.0,
+              0.0,
+              0.0,
+              -0.7459896619343254,
+              0.0,
+              -0.9537482944090558,
+              -0.6931471805599454,
+              0.0
+            ],
+            "static_positive_vs_static_negative": [
+              0.0,
+              0.0,
+              0.0,
+              -0.31821879631186256,
+              0.0,
+              -0.24578602806396965,
+              0.3981923487790846,
+              0.0
+            ]
+          },
+          "mean_effects": {
+            "static_positive_vs_neutral": 0.2783840826633224,
+            "neutral_vs_static_negative": -0.2991106421129158,
+            "static_positive_vs_static_negative": -0.02072655944959345
+          }
+        },
+        {
+          "seed": 768457219,
+          "structural_health": true,
+          "neutral_exposed_placement_count": 5,
+          "neutral_attempted_placement_count": 5,
+          "neutral_eligible_decisions_total": 193,
+          "neutral_reproduction_attempts_total": 25,
+          "exposure_qualified": true,
+          "placement_effects": {
+            "static_positive_vs_neutral": [
+              0.0,
+              1.0685348334308316,
+              -0.015151805020602538,
+              -0.02281467776617152,
+              0.0,
+              0.0,
+              -0.022989518224698635,
+              0.0
+            ],
+            "neutral_vs_static_negative": [
+              -0.6338705706304051,
+              -0.6705047038101855,
+              0.044783602626973895,
+              0.015267472130788384,
+              0.0,
+              0.0,
+              1.1587808101345627,
+              0.0
+            ],
+            "static_positive_vs_static_negative": [
+              -0.6338705706304051,
+              0.3980301296206461,
+              0.029631797606371357,
+              -0.007547205635383136,
+              0.0,
+              0.0,
+              1.135791291909864,
+              0.0
+            ]
+          },
+          "mean_effects": {
+            "static_positive_vs_neutral": 0.12594735405241986,
+            "neutral_vs_static_negative": -0.010692923693533196,
+            "static_positive_vs_static_negative": 0.11525443035888666
+          }
+        },
+        {
+          "seed": 1648437470,
+          "structural_health": true,
+          "neutral_exposed_placement_count": 5,
+          "neutral_attempted_placement_count": 5,
+          "neutral_eligible_decisions_total": 236,
+          "neutral_reproduction_attempts_total": 26,
+          "exposure_qualified": true,
+          "placement_effects": {
+            "static_positive_vs_neutral": [
+              0.0,
+              0.0,
+              0.0,
+              0.5482831863008912,
+              0.0,
+              0.007380107297622729,
+              0.0,
+              0.0
+            ],
+            "neutral_vs_static_negative": [
+              0.0,
+              0.0,
+              0.0,
+              0.4054651081081646,
+              -0.4127911482002373,
+              0.0,
+              0.0,
+              0.7003674285334318
+            ],
+            "static_positive_vs_static_negative": [
+              0.0,
+              0.0,
+              0.0,
+              0.9537482944090558,
+              -0.4127911482002373,
+              0.007380107297622729,
+              0.0,
+              0.7003674285334318
+            ]
+          },
+          "mean_effects": {
+            "static_positive_vs_neutral": 0.06945791169981425,
+            "neutral_vs_static_negative": 0.08663017355516989,
+            "static_positive_vs_static_negative": 0.15608808525498413
+          }
+        },
+        {
+          "seed": 823801896,
+          "structural_health": true,
+          "neutral_exposed_placement_count": 7,
+          "neutral_attempted_placement_count": 7,
+          "neutral_eligible_decisions_total": 438,
+          "neutral_reproduction_attempts_total": 48,
+          "exposure_qualified": true,
+          "placement_effects": {
+            "static_positive_vs_neutral": [
+              0.0,
+              -1.4772661393256175,
+              0.3375144461996564,
+              0.6699801212784107,
+              0.0,
+              0.6257058997644123,
+              -0.7827593392496333,
+              -1.1888991353402099
+            ],
+            "neutral_vs_static_negative": [
+              0.0,
+              0.7396671961948376,
+              0.053244514518812736,
+              0.053244514518812736,
+              0.0,
+              0.03802739558923918,
+              0.77559084977102,
+              1.1744061280376434
+            ],
+            "static_positive_vs_static_negative": [
+              0.0,
+              -0.7375989431307799,
+              0.39075896071846916,
+              0.7232246357972234,
+              0.0,
+              0.6637332953536514,
+              -0.00716848947861326,
+              -0.014493007302566419
+            ]
+          },
+          "mean_effects": {
+            "static_positive_vs_neutral": -0.22696551833412265,
+            "neutral_vs_static_negative": 0.3542725748287957,
+            "static_positive_vs_static_negative": 0.12730705649467305
+          }
+        },
+        {
+          "seed": 1397128875,
+          "structural_health": true,
+          "neutral_exposed_placement_count": 5,
+          "neutral_attempted_placement_count": 5,
+          "neutral_eligible_decisions_total": 334,
+          "neutral_reproduction_attempts_total": 28,
+          "exposure_qualified": true,
+          "placement_effects": {
+            "static_positive_vs_neutral": [
+              -0.37561214495848283,
+              0.0444517625708345,
+              0.0,
+              0.0,
+              0.0,
+              -0.20050107456444977,
+              0.0,
+              -0.9162907318741547
+            ],
+            "neutral_vs_static_negative": [
+              -0.007380107297622729,
+              0.014388737452099676,
+              0.0,
+              0.0,
+              0.0,
+              0.20810567394966917,
+              0.0,
+              0.9387635877262137
+            ],
+            "static_positive_vs_static_negative": [
+              -0.38299225225610556,
+              0.05884050002293417,
+              0.0,
+              0.0,
+              0.0,
+              0.007604599385219402,
+              0.0,
+              0.022472855852059048
+            ]
+          },
+          "mean_effects": {
+            "static_positive_vs_neutral": -0.1809940236032816,
+            "neutral_vs_static_negative": 0.14423473647879498,
+            "static_positive_vs_static_negative": -0.03675928712448662
+          }
+        }
+      ],
+      "sg36_gate_status": "NOT-QUALIFIED-NEWBORN-STATE-SELECTION-GRADIENT",
+      "sg36_gate_assessment": {
+        "schema": "se-subject-vm-birth-state-value-bridge-sg36-formal-assessment-v1",
+        "status": "NOT-QUALIFIED-NEWBORN-STATE-SELECTION-GRADIENT",
+        "source_count": 8,
+        "structural_health_count": 8,
+        "exposure_qualified_source_count": 7,
+        "required_exposure_sources": 7,
+        "minimum_exposed_placements_per_source": 3,
+        "minimum_attempted_placements_per_source": 2,
+        "directional_source_requirement": 6,
+        "mean_effect_requirement": 0.1,
+        "contrasts": {
+          "static_positive_vs_neutral": {
+            "source_effects": [
+              -0.03408748604110989,
+              -0.014849088380676334,
+              -0.07910261371669547,
+              0.2783840826633224,
+              0.12594735405241986,
+              0.06945791169981425,
+              -0.22696551833412265,
+              -0.1809940236032816
+            ],
+            "positive_source_count": 3,
+            "mean_effect": -0.007776172707541183,
+            "passes": false
+          },
+          "neutral_vs_static_negative": {
+            "source_effects": [
+              0.08567193535462075,
+              0.15603505160215386,
+              0.0629014098788177,
+              -0.2991106421129158,
+              -0.010692923693533196,
+              0.08663017355516989,
+              0.3542725748287957,
+              0.14423473647879498
+            ],
+            "positive_source_count": 6,
+            "mean_effect": 0.07249278948648799,
+            "passes": false
+          },
+          "static_positive_vs_static_negative": {
+            "source_effects": [
+              0.05158444931351086,
+              0.14118596322147753,
+              -0.016201203837877765,
+              -0.02072655944959345,
+              0.11525443035888666,
+              0.15608808525498413,
+              0.12730705649467305,
+              -0.03675928712448662
+            ],
+            "positive_source_count": 5,
+            "mean_effect": 0.0647166167789468,
+            "passes": false
+          }
+        },
+        "claim_boundary": "controlled diagnostic founder-state to newborn-state bridge only; does not qualify evolved value formation or declare a world-correct sign",
+        "evolved_context_value_qualified": false
+      }
+    }
+  ],
+  "checkpoint_300_exact_arm_count": 192,
+  "checkpoint_300_source_report_exact": true,
+  "target_sha256": "90a3fa34de4c11f57b2bd96eb563192dba185236a40a82ba548b290618e6a5f6",
+  "claim_boundary": "horizon sufficiency of the frozen SG-36 controlled newborn bridge only; no new capability qualification and no lifecycle/value change"
+}
