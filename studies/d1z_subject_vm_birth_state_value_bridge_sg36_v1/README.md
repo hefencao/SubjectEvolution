@@ -47,3 +47,10 @@ Formal target 已在独立 commit 冻结为：
 - formal gate 与上一节预登记完全一致，不根据 development 方向回调。
 
 本地请直接整轮重跑，不需要 resume cache。唯一允许调整的是 `--max-workers` 执行并发。
+
+
+## Formal result frozen
+
+用户本地192/192 formal已由authority内assembler独立重组并JSON exact。状态：`NOT-QUALIFIED-NEWBORN-STATE-SELECTION-GRADIENT`。structural health=8/8，exposure-qualified=7/8；三条lineage ordering分别为5/8 mean `-0.014779`、4/8 `-0.006808`、4/8 `-0.021587`，均未通过。
+
+该negative只对冻结的300-tick endpoint成立。neutral arm 64 placements中38个进入eligibility、36个attempt；26个从未eligible的placement中25个在终点已灭绝，说明early exposure并非普遍因horizon太短而等待中。但当前arm没有longer-horizon convergence证据，所以下一步只做observer-only horizon sufficiency audit，不改SG-36 formal target/lifecycle，也不增加source追门。

@@ -1,0 +1,61 @@
+{
+  "schema": "se-subject-vm-birth-state-value-bridge-sg36-formal-assessment-v1",
+  "status": "NOT-QUALIFIED-NEWBORN-STATE-SELECTION-GRADIENT",
+  "source_count": 8,
+  "structural_health_count": 8,
+  "exposure_qualified_source_count": 7,
+  "required_exposure_sources": 7,
+  "minimum_exposed_placements_per_source": 3,
+  "minimum_attempted_placements_per_source": 2,
+  "directional_source_requirement": 6,
+  "mean_effect_requirement": 0.1,
+  "contrasts": {
+    "static_positive_vs_neutral": {
+      "source_effects": [
+        0.011418722323528474,
+        -0.06343576874507245,
+        0.00822405293447459,
+        0.28039397764594487,
+        0.05953844092323418,
+        0.012617452302566445,
+        -0.3075515377483432,
+        -0.11943893062842953
+      ],
+      "positive_source_count": 5,
+      "mean_effect": -0.014779198874012078,
+      "passes": false
+    },
+    "neutral_vs_static_negative": {
+      "source_effects": [
+        -0.01131272274117473,
+        0.0613132092807237,
+        0.026118813107288086,
+        -0.1600186303666256,
+        -0.10456006322866229,
+        0.08466837777479219,
+        0.10682878097269594,
+        -0.057499424942730415
+      ],
+      "positive_source_count": 4,
+      "mean_effect": -0.006807707517961642,
+      "passes": false
+    },
+    "static_positive_vs_static_negative": {
+      "source_effects": [
+        0.00010599958235374407,
+        -0.00212255946434875,
+        0.034342866041762676,
+        0.12037534727931926,
+        -0.04502162230542811,
+        0.09728583007735864,
+        -0.20072275677564727,
+        -0.17693835557115994
+      ],
+      "positive_source_count": 4,
+      "mean_effect": -0.02158690639197372,
+      "passes": false
+    }
+  },
+  "claim_boundary": "controlled diagnostic founder-state to newborn-state bridge only; does not qualify evolved value formation or declare a world-correct sign",
+  "evolved_context_value_qualified": false
+}

@@ -71,3 +71,17 @@ def test_sg36_target_verifier_binds_base_config_identity() -> None:
     source=Path("src/se/experiments/subject_vm_birth_state_value_bridge_sg36.py").read_text(encoding="utf-8")
     assert 'target["base_config_path"]' in source
     assert 'target["base_config_sha256"]' in source
+
+
+def test_sg36_frozen_formal_negative_is_not_rewritten_as_exposure_failure() -> None:
+    import json
+    assessment=json.loads(Path("studies/d1z_subject_vm_birth_state_value_bridge_sg36_v1/formal/sg36_formal_assessment.json").read_text(encoding="utf-8"))
+    report=json.loads(Path("studies/d1z_subject_vm_birth_state_value_bridge_sg36_v1/formal/sg36_formal_report.json").read_text(encoding="utf-8"))
+    assert assessment["status"] == "NOT-QUALIFIED-NEWBORN-STATE-SELECTION-GRADIENT"
+    assert assessment["structural_health_count"] == 8
+    assert assessment["exposure_qualified_source_count"] == 7
+    assert [assessment["contrasts"][k]["positive_source_count"] for k in ("static_positive_vs_neutral","neutral_vs_static_negative","static_positive_vs_static_negative")] == [5,4,4]
+    neutral_exposed=sum(s["neutral_exposed_placement_count"] for s in report["sources"])
+    neutral_attempted=sum(s["neutral_attempted_placement_count"] for s in report["sources"])
+    assert (neutral_exposed,neutral_attempted) == (38,36)
+    assert assessment["evolved_context_value_qualified"] is False
