@@ -48,3 +48,21 @@ def test_sg36_frozen_development_has_matched_state_and_measurable_exposure() -> 
         assert sum(a["focal_reproduction_eligible_decisions"] > 0 for a in neutral) == eligible_placements
         assert sum(a["focal_reproduction_attempts"] > 0 for a in neutral) == attempt_placements
         assert all(a["value_inheritance_mismatch"] == 0 and a["acquisition_gate_mismatch"] == 0 for b in source["bundles"] for a in b["arms"].values())
+
+def test_sg36_formal_gate_separates_exposure_from_lineage_ordering() -> None:
+    from se.experiments.subject_vm_birth_state_value_bridge_sg36 import (
+        FORMAL_DIRECTIONAL_SOURCE_COUNT, FORMAL_MEAN_EFFECT_MIN,
+        FORMAL_MIN_ATTEMPTED_PLACEMENTS, FORMAL_MIN_EXPOSED_PLACEMENTS,
+        FORMAL_REQUIRED_EXPOSURE_SOURCES, assess_formal_report,
+    )
+    assert (FORMAL_MIN_EXPOSED_PLACEMENTS,FORMAL_MIN_ATTEMPTED_PLACEMENTS,FORMAL_REQUIRED_EXPOSURE_SOURCES)==(3,2,7)
+    assert (FORMAL_DIRECTIONAL_SOURCE_COUNT,FORMAL_MEAN_EFFECT_MIN)==(6,0.10)
+    good=[]
+    for seed in range(8):
+        good.append({
+            "seed":seed,"structural_health":True,"exposure_qualified":True,
+            "mean_effects":{"static_positive_vs_neutral":0.2,"neutral_vs_static_negative":0.2,"static_positive_vs_static_negative":0.4}
+        })
+    assert assess_formal_report({"sources":good})["status"] == "QUALIFIED-FOUNDER-TO-NEWBORN-RARE-LINEAGE-GRADIENT-BRIDGE"
+    sparse=[dict(v) for v in good]; sparse[0]=dict(sparse[0],exposure_qualified=False); sparse[1]=dict(sparse[1],exposure_qualified=False)
+    assert assess_formal_report({"sources":sparse})["status"] == "NOT-QUALIFIED-NEWBORN-STATE-EXPOSURE"

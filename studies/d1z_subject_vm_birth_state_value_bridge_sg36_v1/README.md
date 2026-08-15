@@ -21,3 +21,15 @@ SG-34 已资格化 controlled `1/48` rare **founder-state** lineage gradient；S
 状态：`DEVELOPMENT-READY-FOR-FORMAL-BIRTH-STATE-BRIDGE`。48/48 arms、16/16 matched birth placements全部通过pre-injection full-state SHA与body-state exact guard；两个source的neutral newborn各有4/8 placements进入ordinary reproduction eligibility，实际attempt placements为4/8与3/8，因此bridge具备可测exposure。
 
 Development方向不稳定：source-level static-positive vs neutral mean final effect约为 `+0.15495 / -0.15035`；不得据此调sign、placement或lifecycle。下一步只允许按预登记formal跨独立source判断，且必须把exposure qualification与lineage ordering分开。
+
+## Formal gate preregistration
+
+Formal继续每source 8个ordinary-birth placements与三臂matched-newborn contract。qualification先判exposure，再判SG-34 frozen founder-state diagnostic ordering：
+
+- 每source neutral newborn至少3/8 placements进入REPRODUCE mask、至少2/8 placements实际attempt；至少7/8 sources满足；
+- source-level effect先对8个matched placements取mean；
+- `static-positive > neutral`、`neutral > static-negative`、`static-positive > static-negative`分别要求至少6/8 source方向为正且跨source mean effect `>=0.10`；
+- 三项全过才资格 `QUALIFIED-FOUNDER-TO-NEWBORN-RARE-LINEAGE-GRADIENT-BRIDGE`；
+- exposure不足与exposure健康但ordering失败分别冻结不同negative。
+
+这只资格founder-state→newborn-state bridge，不资格evolved value，也不把static-positive定义为世界正确价值。formal target/seeds在下一独立commit冻结。

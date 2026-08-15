@@ -16,9 +16,12 @@ selection score.  Lineage identity is observer-only parent->child accounting.
 from __future__ import annotations
 
 from dataclasses import asdict, dataclass
+import argparse
 import hashlib
 import json
+import os
 from pathlib import Path
+import shutil
 from typing import Any
 
 import numpy as np
@@ -49,6 +52,14 @@ STUDY_SCHEMA = "se-subject-vm-birth-state-value-bridge-sg36-study-v1"
 ARM_SCHEMA = "se-subject-vm-birth-state-value-bridge-sg36-arm-v1"
 BUNDLE_SCHEMA = "se-subject-vm-birth-state-value-bridge-sg36-bundle-v1"
 DEVELOPMENT_SCHEMA = "se-subject-vm-birth-state-value-bridge-sg36-development-v1"
+TARGET_SCHEMA = "se-subject-vm-birth-state-value-bridge-sg36-target-v1"
+FORMAL_REPORT_SCHEMA = "se-subject-vm-birth-state-value-bridge-sg36-formal-report-v1"
+FORMAL_ASSESSMENT_SCHEMA = "se-subject-vm-birth-state-value-bridge-sg36-formal-assessment-v1"
+FORMAL_MIN_EXPOSED_PLACEMENTS = 3
+FORMAL_MIN_ATTEMPTED_PLACEMENTS = 2
+FORMAL_REQUIRED_EXPOSURE_SOURCES = 7
+FORMAL_DIRECTIONAL_SOURCE_COUNT = 6
+FORMAL_MEAN_EFFECT_MIN = 0.10
 DEVELOPMENT_SEEDS = (36001, 36002)
 BIRTH_PLACEMENTS = tuple(range(8))
 ARMS = ("static-positive-newborn", "neutral-newborn-sham", "static-negative-newborn")
@@ -392,3 +403,177 @@ def assemble_development(*, arm_dir: str | Path, output: str | Path) -> dict[str
         "claim_boundary":"development only; controlled diagnostic phenotype introduced only after a real ordinary birth; tests founder-state to newborn-state lifecycle bridge without changing newborn body/lifecycle physics",
     }
     out=Path(output); out.parent.mkdir(parents=True,exist_ok=True); out.write_text(json.dumps(report,ensure_ascii=False,indent=2),encoding="utf-8"); return report
+
+
+def _sha256_file(path: str | Path) -> str:
+    h=hashlib.sha256()
+    with Path(path).open("rb") as fh:
+        for chunk in iter(lambda:fh.read(1024*1024),b""): h.update(chunk)
+    return h.hexdigest()
+
+
+def _source_summary(*, seed: int, bundles: list[dict[str, Any]]) -> dict[str, Any]:
+    if len(bundles) != len(BIRTH_PLACEMENTS): raise ValueError("SG-36 formal source requires eight placements")
+    pos_neutral=[]; neutral_neg=[]; pos_neg=[]
+    neutral_eligible=[]; neutral_attempted=[]
+    structural=True
+    for bundle in bundles:
+        if not bundle["pre_injection_exact_across_arms"] or not bundle["newborn_state_matched_across_arms"]:
+            structural=False
+        arms=bundle["arms"]
+        for payload in arms.values():
+            structural &= bool(
+                payload["newborn_body_state_unchanged"]
+                and payload["schedule_exact_followup"]
+                and int(payload["value_inheritance_mismatch"])==0
+                and int(payload["acquisition_gate_mismatch"])==0
+                and not payload["correct_sign_used"]
+                and not payload["correct_action_used"]
+                and not payload["observer_output_enters_subject_path"]
+                and not payload["fitness_selector_used"]
+            )
+        positive=float(arms["static-positive-newborn"]["final_log_expansion_from_injection"])
+        neutral=float(arms["neutral-newborn-sham"]["final_log_expansion_from_injection"])
+        negative=float(arms["static-negative-newborn"]["final_log_expansion_from_injection"])
+        pos_neutral.append(positive-neutral)
+        neutral_neg.append(neutral-negative)
+        pos_neg.append(positive-negative)
+        neutral_eligible.append(int(arms["neutral-newborn-sham"]["focal_reproduction_eligible_decisions"]))
+        neutral_attempted.append(int(arms["neutral-newborn-sham"]["focal_reproduction_attempts"]))
+    exposed_count=sum(v>0 for v in neutral_eligible)
+    attempted_count=sum(v>0 for v in neutral_attempted)
+    return {
+        "seed":int(seed),"structural_health":bool(structural),
+        "neutral_exposed_placement_count":int(exposed_count),
+        "neutral_attempted_placement_count":int(attempted_count),
+        "neutral_eligible_decisions_total":int(sum(neutral_eligible)),
+        "neutral_reproduction_attempts_total":int(sum(neutral_attempted)),
+        "exposure_qualified":bool(exposed_count>=FORMAL_MIN_EXPOSED_PLACEMENTS and attempted_count>=FORMAL_MIN_ATTEMPTED_PLACEMENTS),
+        "placement_effects":{
+            "static_positive_vs_neutral":[float(v) for v in pos_neutral],
+            "neutral_vs_static_negative":[float(v) for v in neutral_neg],
+            "static_positive_vs_static_negative":[float(v) for v in pos_neg],
+        },
+        "mean_effects":{
+            "static_positive_vs_neutral":float(np.mean(pos_neutral)),
+            "neutral_vs_static_negative":float(np.mean(neutral_neg)),
+            "static_positive_vs_static_negative":float(np.mean(pos_neg)),
+        },
+    }
+
+
+def _contrast_gate(sources: list[dict[str, Any]], name: str) -> dict[str, Any]:
+    vals=[float(s["mean_effects"][name]) for s in sources]
+    positive=sum(v>0.0 for v in vals)
+    mean=float(np.mean(vals)) if vals else 0.0
+    return {
+        "source_effects":vals,"positive_source_count":int(positive),"mean_effect":mean,
+        "passes":bool(positive>=FORMAL_DIRECTIONAL_SOURCE_COUNT and mean>=FORMAL_MEAN_EFFECT_MIN),
+    }
+
+
+def assess_formal_report(report: dict[str, Any]) -> dict[str, Any]:
+    sources=list(report["sources"])
+    structural_count=sum(bool(s["structural_health"]) for s in sources)
+    exposure_count=sum(bool(s["exposure_qualified"]) for s in sources)
+    contrasts={name:_contrast_gate(sources,name) for name in (
+        "static_positive_vs_neutral","neutral_vs_static_negative","static_positive_vs_static_negative"
+    )}
+    if structural_count != len(sources):
+        status="NOT-QUALIFIED-NEWBORN-STATE-STRUCTURAL-HEALTH"
+    elif exposure_count < FORMAL_REQUIRED_EXPOSURE_SOURCES:
+        status="NOT-QUALIFIED-NEWBORN-STATE-EXPOSURE"
+    elif all(v["passes"] for v in contrasts.values()):
+        status="QUALIFIED-FOUNDER-TO-NEWBORN-RARE-LINEAGE-GRADIENT-BRIDGE"
+    else:
+        status="NOT-QUALIFIED-NEWBORN-STATE-SELECTION-GRADIENT"
+    return {
+        "schema":FORMAL_ASSESSMENT_SCHEMA,"status":status,
+        "source_count":len(sources),"structural_health_count":int(structural_count),
+        "exposure_qualified_source_count":int(exposure_count),
+        "required_exposure_sources":FORMAL_REQUIRED_EXPOSURE_SOURCES,
+        "minimum_exposed_placements_per_source":FORMAL_MIN_EXPOSED_PLACEMENTS,
+        "minimum_attempted_placements_per_source":FORMAL_MIN_ATTEMPTED_PLACEMENTS,
+        "directional_source_requirement":FORMAL_DIRECTIONAL_SOURCE_COUNT,
+        "mean_effect_requirement":FORMAL_MEAN_EFFECT_MIN,
+        "contrasts":contrasts,
+        "claim_boundary":"controlled diagnostic founder-state to newborn-state bridge only; does not qualify evolved value formation or declare a world-correct sign",
+        "evolved_context_value_qualified":False,
+    }
+
+
+def verify_target(target_path: str | Path) -> dict[str, Any]:
+    path=Path(target_path); target=json.loads(path.read_text(encoding="utf-8"))
+    if target.get("schema") != TARGET_SCHEMA: raise ValueError("SG-36 target schema mismatch")
+    expected_sha=target.get("target_sha256")
+    unsigned=dict(target); unsigned.pop("target_sha256",None)
+    calculated=hashlib.sha256(json.dumps(unsigned,ensure_ascii=False,sort_keys=True,separators=(",",":")).encode()).hexdigest()
+    if expected_sha != calculated: raise ValueError("SG-36 target self-hash mismatch")
+    source_path=Path(target["experiment_source_path"])
+    if _sha256_file(source_path) != target["experiment_source_sha256"]: raise ValueError("SG-36 experiment source SHA mismatch")
+    if _sha256_file(target["development_report_path"]) != target["development_report_sha256"]: raise ValueError("SG-36 development report SHA mismatch")
+    if _sha256_file(target["sg34_formal_assessment_path"]) != target["sg34_formal_assessment_sha256"]: raise ValueError("SG-36 SG-34 assessment SHA mismatch")
+    formal_seeds=tuple(int(v) for v in target["formal_seeds"])
+    if len(formal_seeds)!=8 or len(set(formal_seeds))!=8 or set(formal_seeds)&set(DEVELOPMENT_SEEDS): raise ValueError("SG-36 formal seed contract invalid")
+    if tuple(int(v) for v in target["placements"]) != BIRTH_PLACEMENTS: raise ValueError("SG-36 target placements changed")
+    if tuple(target["arms"]) != ARMS: raise ValueError("SG-36 target arms changed")
+    q=target["qualification"]
+    expected_q={
+        "minimum_exposed_placements_per_source":FORMAL_MIN_EXPOSED_PLACEMENTS,
+        "minimum_attempted_placements_per_source":FORMAL_MIN_ATTEMPTED_PLACEMENTS,
+        "required_exposure_sources":FORMAL_REQUIRED_EXPOSURE_SOURCES,
+        "directional_source_requirement":FORMAL_DIRECTIONAL_SOURCE_COUNT,
+        "mean_effect_requirement":FORMAL_MEAN_EFFECT_MIN,
+    }
+    if q != expected_q: raise ValueError("SG-36 target qualification changed")
+    return target
+
+
+def assemble_formal(*, target_path: str | Path, arm_dir: str | Path, report_output: str | Path, assessment_output: str | Path) -> tuple[dict[str, Any],dict[str, Any]]:
+    target=verify_target(target_path); root=Path(arm_dir); sources=[]
+    for seed in [int(v) for v in target["formal_seeds"]]:
+        bundles=[]
+        for placement in BIRTH_PLACEMENTS:
+            arms={}
+            for arm in ARMS:
+                path=root/f"seed_{seed}__placement_{placement}__{arm}.json"
+                d=json.loads(path.read_text(encoding="utf-8"))
+                if d.get("schema")!=ARM_SCHEMA or int(d.get("seed",-1))!=seed or int(d.get("placement_index",-1))!=placement or d.get("arm")!=arm:
+                    raise ValueError("SG-36 formal arm identity mismatch")
+                arms[arm]=d
+            bundles.append(_bundle_from_arms(seed=seed,placement_index=placement,arms=arms))
+        sources.append(_source_summary(seed=seed,bundles=bundles))
+    report={
+        "schema":FORMAL_REPORT_SCHEMA,"formal":True,
+        "target_sha256":target["target_sha256"],"formal_seeds":[int(v) for v in target["formal_seeds"]],
+        "parameters":{"placements":list(BIRTH_PLACEMENTS),"arms":list(ARMS),"followup_ticks":FOLLOWUP_TICKS},
+        "sources":sources,
+        "claim_boundary":"controlled matched newborn-state bridge; static+/neutral/static- ordering is inherited from frozen SG-34 founder-state diagnostic evidence, not a designer reward",
+    }
+    assessment=assess_formal_report(report)
+    ro=Path(report_output); ao=Path(assessment_output); ro.parent.mkdir(parents=True,exist_ok=True); ao.parent.mkdir(parents=True,exist_ok=True)
+    ro.write_text(json.dumps(report,ensure_ascii=False,indent=2),encoding="utf-8")
+    ao.write_text(json.dumps(assessment,ensure_ascii=False,indent=2),encoding="utf-8")
+    return report,assessment
+
+
+def _cli() -> None:
+    parser=argparse.ArgumentParser(description="SG-36 birth-state value bridge")
+    sub=parser.add_subparsers(dest="command",required=True)
+    run=sub.add_parser("run-arm"); run.add_argument("--seed",type=int,required=True); run.add_argument("--placement",type=int,required=True); run.add_argument("--arm",choices=ARMS,required=True); run.add_argument("--output",required=True)
+    verify=sub.add_parser("verify-target"); verify.add_argument("--target",required=True)
+    assemble=sub.add_parser("assemble-formal"); assemble.add_argument("--target",required=True); assemble.add_argument("--arm-dir",required=True); assemble.add_argument("--report",required=True); assemble.add_argument("--assessment",required=True)
+    args=parser.parse_args()
+    if args.command=="run-arm":
+        out=Path(args.output); runtime_dir=out.parent/f".runtime_{args.seed}_{args.placement}_{args.arm}"
+        if runtime_dir.exists(): shutil.rmtree(runtime_dir)
+        payload=run_arm(seed=args.seed,placement_index=args.placement,arm=args.arm,output_dir=runtime_dir)
+        out.parent.mkdir(parents=True,exist_ok=True); tmp=out.with_suffix(out.suffix+".tmp"); tmp.write_text(json.dumps(payload,ensure_ascii=False,indent=2),encoding="utf-8"); tmp.replace(out)
+        print(json.dumps({"seed":args.seed,"placement":args.placement,"arm":args.arm,"output":str(out)},ensure_ascii=False),flush=True); os._exit(0)
+    if args.command=="verify-target":
+        target=verify_target(args.target); print(json.dumps({"passed":True,"target_sha256":target["target_sha256"]},ensure_ascii=False)); return
+    report,assessment=assemble_formal(target_path=args.target,arm_dir=args.arm_dir,report_output=args.report,assessment_output=args.assessment)
+    print(json.dumps({"sources":len(report["sources"]),"status":assessment["status"]},ensure_ascii=False))
+
+
+if __name__ == "__main__": _cli()
