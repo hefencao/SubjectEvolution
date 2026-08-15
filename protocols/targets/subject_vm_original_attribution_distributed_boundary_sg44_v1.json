@@ -1,0 +1,51 @@
+{
+  "schema": "se-subject-vm-original-attribution-distributed-boundary-sg44-target-v1",
+  "stage": "SG-44",
+  "formal_seeds": [
+    442549958,
+    916815652,
+    1928668025,
+    448060215,
+    1229198670,
+    656887936,
+    2067587555,
+    1721436047
+  ],
+  "sg38_parameters": {
+    "training_episodes": 48,
+    "probe_draws": 24,
+    "existence_integrity_debit": 0.1,
+    "controlled_value_gate": 1.0,
+    "action_output_gate": 4.0,
+    "action_bias": 1.5,
+    "transfer_amount_logit_bias": 4.0,
+    "material_amount": 1.0,
+    "required_pair_action_fraction": 0.98
+  },
+  "criteria": {
+    "causal_physical_gain_floor": 0.2,
+    "causal_edge_alignment_floor": 0.25,
+    "pair_action_fraction_floor": 0.98,
+    "control_gain_abs_ceiling": 0.15,
+    "required_source_count": 7
+  },
+  "bindings": {
+    "sg44_source_sha256": "270f837661d10fd9275c1657f7dac4cd35de228bb5aad528f5f23394f1843b99",
+    "sg38_source_sha256": "b77df74be4b5871c937d89a14bf9254d2c6f3e06c475b9534959b2ffbddf40d7",
+    "sg38_formal_report_sha256": "465eb143238d9f3113eacfc57f52bd9ed8d789264f64e53ee6906d6ad38fa6aa",
+    "stage_authority_sha256": "c5c6dfdcc3bd90be3b3fb4e6ec0e353fb2557ce312d25b8a3b65dd303cd9845e",
+    "sg43_semantic_review_sha256": "cfb7c5fc1f9403779ed95d68c725dce054c3993e759460b4d476ea6faf0bb24f"
+  },
+  "preregistered_from_commit": "232ed86170c768fd454fbf2429f41119dc5a01d2",
+  "expected_record_count": 160,
+  "claim_boundary": {
+    "capability": "bounded distributed ThoughtEvent attribution under unchanged SG-38 Subject Graph",
+    "network_layer_added": false,
+    "prediction_layer_added": false,
+    "secondary_credit_required_to_be_zero": false,
+    "world_reversal_relative_reweight_required": true,
+    "a7_or_selector_subject_path": false,
+    "evolved_value_qualified": false,
+    "generalization_or_topology_qualified": false
+  }
+}

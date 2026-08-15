@@ -45,3 +45,14 @@ def test_sg44_formal_runner_is_direct_full_rerun_and_no_pipe() -> None:
     assert 'stderr=logh' in source
     assert 'stderr=subprocess.PIPE' not in source
     assert 'tempfile.mkdtemp' in source
+
+
+def test_sg44_frozen_formal_target_verifies_and_keeps_network_unchanged() -> None:
+    from se.experiments.subject_vm_original_attribution_distributed_boundary_sg44 import verify_formal_target
+    result=verify_formal_target(target_path=Path('protocols/targets/subject_vm_original_attribution_distributed_boundary_sg44_v1.json'),project_root=Path('.'))
+    assert result['passed'] is True
+    assert result['formal_seed_count']==8
+    assert result['expected_record_count']==160
+    target=json.loads(Path('protocols/targets/subject_vm_original_attribution_distributed_boundary_sg44_v1.json').read_text(encoding='utf-8'))
+    assert target['claim_boundary']['prediction_layer_added'] is False
+    assert target['claim_boundary']['secondary_credit_required_to_be_zero'] is False
