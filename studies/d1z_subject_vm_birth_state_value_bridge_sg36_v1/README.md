@@ -33,3 +33,17 @@ Formal继续每source 8个ordinary-birth placements与三臂matched-newborn cont
 - exposure不足与exposure健康但ordering失败分别冻结不同negative。
 
 这只资格founder-state→newborn-state bridge，不资格evolved value，也不把static-positive定义为世界正确价值。formal target/seeds在下一独立commit冻结。
+
+## Formal target frozen
+
+Formal target 已在独立 commit 冻结为：
+
+`protocols/targets/subject_vm_birth_state_value_bridge_sg36_v1.json`
+
+- 8 个全新 formal seeds，与 development seeds `36001/36002` 不重合；
+- 每 source 8 个 ordinary-birth placements × 3 matched newborn arms，共 192 worlds；
+- 300-tick followup；
+- target 同时绑定 experiment source、development report、SG-34 frozen formal assessment 与 base config SHA；
+- formal gate 与上一节预登记完全一致，不根据 development 方向回调。
+
+本地请直接整轮重跑，不需要 resume cache。唯一允许调整的是 `--max-workers` 执行并发。

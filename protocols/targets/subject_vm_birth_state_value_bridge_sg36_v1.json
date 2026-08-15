@@ -1,0 +1,47 @@
+{
+  "schema": "se-subject-vm-birth-state-value-bridge-sg36-target-v1",
+  "source_commit": "deec85c5d76efc6520c6561f7bf1693fadb866fb",
+  "formal_seeds": [
+    1762359303,
+    1676924958,
+    1612342747,
+    1811334263,
+    768457219,
+    1648437470,
+    823801896,
+    1397128875
+  ],
+  "placements": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7
+  ],
+  "arms": [
+    "static-positive-newborn",
+    "neutral-newborn-sham",
+    "static-negative-newborn"
+  ],
+  "followup_ticks": 300,
+  "experiment_source_path": "src/se/experiments/subject_vm_birth_state_value_bridge_sg36.py",
+  "experiment_source_sha256": "4ce8fbe3bf69d88d0427436eb55df4e40641fe3b2558182ed9d2619a8e6e8c03",
+  "development_report_path": "studies/d1z_subject_vm_birth_state_value_bridge_sg36_v1/development/sg36_development_report.json",
+  "development_report_sha256": "1d04caaf87a3eb7dca32a02fd1513f609f95a265d5e69810e0e4b652121c695f",
+  "sg34_formal_assessment_path": "studies/d1z_subject_vm_rare_value_invasion_frequency_sg34_v1/formal/sg34_formal_assessment.json",
+  "sg34_formal_assessment_sha256": "a3e6d82a7545a2151e1a9be2328c0751f759ccc592c24dbbec15123932f53f4f",
+  "base_config_path": "configs/mvp_short_subject_vm_thought_event_t8_chain_dynamics.json",
+  "base_config_sha256": "1ff687d96bffedef865e6ab7d7f6ccad82929c20f8d224d8018befac7a21e95b",
+  "qualification": {
+    "minimum_exposed_placements_per_source": 3,
+    "minimum_attempted_placements_per_source": 2,
+    "required_exposure_sources": 7,
+    "directional_source_requirement": 6,
+    "mean_effect_requirement": 0.1
+  },
+  "claim_boundary": "controlled diagnostic founder-state to newborn-state bridge only; static+/neutral/static- ordering is inherited from frozen SG-34 founder-state diagnostic evidence, not a designer reward; does not qualify evolved value formation or declare a world-correct sign",
+  "target_sha256": "5103e1dfd8ee116d0e627d98c20fb8845676e4b6b94661b441faced538bd7e52"
+}
