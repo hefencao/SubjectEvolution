@@ -513,6 +513,7 @@ def verify_target(target_path: str | Path) -> dict[str, Any]:
     if _sha256_file(source_path) != target["experiment_source_sha256"]: raise ValueError("SG-36 experiment source SHA mismatch")
     if _sha256_file(target["development_report_path"]) != target["development_report_sha256"]: raise ValueError("SG-36 development report SHA mismatch")
     if _sha256_file(target["sg34_formal_assessment_path"]) != target["sg34_formal_assessment_sha256"]: raise ValueError("SG-36 SG-34 assessment SHA mismatch")
+    if _sha256_file(target["base_config_path"]) != target["base_config_sha256"]: raise ValueError("SG-36 base config SHA mismatch")
     formal_seeds=tuple(int(v) for v in target["formal_seeds"])
     if len(formal_seeds)!=8 or len(set(formal_seeds))!=8 or set(formal_seeds)&set(DEVELOPMENT_SEEDS): raise ValueError("SG-36 formal seed contract invalid")
     if tuple(int(v) for v in target["placements"]) != BIRTH_PLACEMENTS: raise ValueError("SG-36 target placements changed")

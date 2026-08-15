@@ -66,3 +66,8 @@ def test_sg36_formal_gate_separates_exposure_from_lineage_ordering() -> None:
     assert assess_formal_report({"sources":good})["status"] == "QUALIFIED-FOUNDER-TO-NEWBORN-RARE-LINEAGE-GRADIENT-BRIDGE"
     sparse=[dict(v) for v in good]; sparse[0]=dict(sparse[0],exposure_qualified=False); sparse[1]=dict(sparse[1],exposure_qualified=False)
     assert assess_formal_report({"sources":sparse})["status"] == "NOT-QUALIFIED-NEWBORN-STATE-EXPOSURE"
+
+def test_sg36_target_verifier_binds_base_config_identity() -> None:
+    source=Path("src/se/experiments/subject_vm_birth_state_value_bridge_sg36.py").read_text(encoding="utf-8")
+    assert 'target["base_config_path"]' in source
+    assert 'target["base_config_sha256"]' in source
