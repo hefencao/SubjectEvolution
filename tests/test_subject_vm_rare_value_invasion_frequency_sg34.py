@@ -23,3 +23,17 @@ def test_sg34_arms_preserve_empirical_probe_not_correct_value_label() -> None:
     assert _arm_contract("static-positive-rare") == ("static-positive", False)
     assert _arm_contract("static-negative-rare") == ("static-negative", False)
     assert _arm_contract("neutral-rare-sham") == ("static-positive", True)
+
+def test_sg34_single_placement_development_is_frozen_as_exposure_failure_not_selection_negative() -> None:
+    import json
+    from pathlib import Path
+    d = json.loads(Path(
+        "studies/d1z_subject_vm_rare_value_invasion_frequency_sg34_v1/development/sg34_single_placement_development_report.json"
+    ).read_text(encoding="utf-8"))
+    assert d["formal"] is False
+    assert d["all_structural_health"] is True
+    assert d["all_rare_focal_nested_in_sg32"] is True
+    zero = next(source for source in d["sources"] if source["seed"] == 34001)
+    assert all(zero["raw"][arm]["births"]["focal"] == 0 for arm in ARMS)
+    assert zero["static_positive"]["final_effect_vs_neutral"] == 0.0
+    assert zero["static_negative"]["final_effect_vs_neutral"] == 0.0

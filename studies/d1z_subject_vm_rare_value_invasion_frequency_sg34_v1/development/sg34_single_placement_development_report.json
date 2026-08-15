@@ -1,0 +1,114 @@
+{
+  "schema": "se-subject-vm-rare-value-invasion-frequency-sg34-development-v1",
+  "formal": false,
+  "seeds": [
+    34001,
+    34002
+  ],
+  "rare_focal_count": 1,
+  "sources": [
+    {
+      "seed": 34001,
+      "structural_health": true,
+      "rare_focal_founder_entity_id": 40,
+      "rare_focal_nested_in_sg32": true,
+      "static_positive": {
+        "birth_effect_vs_neutral": 0.0,
+        "final_effect_vs_neutral": 0.0
+      },
+      "static_negative": {
+        "birth_effect_vs_neutral": 0.0,
+        "final_effect_vs_neutral": 0.0
+      },
+      "positive_vs_negative": {
+        "birth_effect": 0.0,
+        "final_effect": 0.0
+      },
+      "raw": {
+        "static-positive-rare": {
+          "births": {
+            "focal": 0,
+            "resident": 248
+          },
+          "final_alive": {
+            "focal": 1,
+            "resident": 120
+          }
+        },
+        "neutral-rare-sham": {
+          "births": {
+            "focal": 0,
+            "resident": 248
+          },
+          "final_alive": {
+            "focal": 1,
+            "resident": 120
+          }
+        },
+        "static-negative-rare": {
+          "births": {
+            "focal": 0,
+            "resident": 248
+          },
+          "final_alive": {
+            "focal": 1,
+            "resident": 120
+          }
+        }
+      }
+    },
+    {
+      "seed": 34002,
+      "structural_health": true,
+      "rare_focal_founder_entity_id": 35,
+      "rare_focal_nested_in_sg32": true,
+      "static_positive": {
+        "birth_effect_vs_neutral": 0.1517999209346379,
+        "final_effect_vs_neutral": 0.032002731086173686
+      },
+      "static_negative": {
+        "birth_effect_vs_neutral": -0.13687029389003724,
+        "final_effect_vs_neutral": 0.2876820724517808
+      },
+      "positive_vs_negative": {
+        "birth_effect": 0.28867021482467514,
+        "final_effect": -0.2556793413656071
+      },
+      "raw": {
+        "static-positive-rare": {
+          "births": {
+            "focal": 8,
+            "resident": 242
+          },
+          "final_alive": {
+            "focal": 3,
+            "resident": 123
+          }
+        },
+        "neutral-rare-sham": {
+          "births": {
+            "focal": 7,
+            "resident": 252
+          },
+          "final_alive": {
+            "focal": 3,
+            "resident": 127
+          }
+        },
+        "static-negative-rare": {
+          "births": {
+            "focal": 6,
+            "resident": 253
+          },
+          "final_alive": {
+            "focal": 4,
+            "resident": 127
+          }
+        }
+      }
+    }
+  ],
+  "all_structural_health": true,
+  "all_rare_focal_nested_in_sg32": true,
+  "interpretation_boundary": "development only; static +/- are diagnostics chosen from frozen SG-33 proximal ordering, not designer-declared correct values"
+}
