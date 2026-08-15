@@ -1,0 +1,11 @@
+{
+  "schema": "se-subject-vm-thought-attribution-catalytic-selection-bridge-sg47-formal-wrapper-equivalence-v1",
+  "seed": 47001,
+  "thought_mode": "identity",
+  "scale": "development-64-founder-64-cycle-16-object",
+  "frozen_development_record_canonical_sha256": "59e63c110df8e31112bf9d35bc6cd76854a61b60cec974dfab806a4971b19414",
+  "formal_wrapper_rerun_canonical_sha256": "59e63c110df8e31112bf9d35bc6cd76854a61b60cec974dfab806a4971b19414",
+  "canonical_json_exact": true,
+  "scientific_identity_changed": false,
+  "note": "Formal wrapper was executed with the frozen development F1 parameters and produced canonical-exact output; only the later frozen formal scale changes to the pre-existing F1-v16 formal scale."
+}

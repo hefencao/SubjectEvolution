@@ -33,3 +33,13 @@ Development requires the frozen shared-world hard mechanism gates plus actual Th
 4/4 shared worlds completed. Both development sources pass every frozen F1-v16 shared-world mechanism gate in both Thought content modes, with ThoughtEvent emission/recall active and all eight Actions represented. Thus SG-44 attribution is mechanically integrated into the F1 shared-world selection half-bridge.
 
 The two development seeds do **not** establish a stable selection direction: identity and zero-content intact-vs-cut contrasts are mixed. These contrasts remain descriptive exactly as preregistered; no F1 ecology, credit, seed, density, horizon or threshold is changed. The next legitimate selection test is a new 8-source formal using the already-frozen F1-v16 selection-identifiability scale/gate rather than tuning from this development.
+
+## formal selection-identifiability preregistration gate
+
+Formal reuses the already-frozen F1-v16 selection-identifiability scale rather than extrapolating from 64-cycle development: 512 founders, 256 exact matched founder pairs, 1024 cycles, 256 object opportunities per cycle, experience density 2, and the original ordinary F1 material flux. Eight new sources are used; each source runs one `identity` and one cost-matched `zero-content-control` shared world (16 worlds total).
+
+The **identity world** must first pass the unchanged F1-v16 selection gate: at least 6/8 sources positive for intact-minus-write-cut final alive, cumulative births, and birth pair wins, with all three medians >0. To attribute any new selection gradient specifically to recalled Thought content rather than the common Thought substrate/cost, the paired source-level `identity contrast - zero-content contrast` must independently pass the same 6/8 + positive-median directional rule on those three outcomes. Every identity/zero world must also pass all frozen F1-v16 mechanism hard gates and have active ThoughtEvent emission/recall.
+
+No development contrast is used as a numeric threshold. A formal negative may not be rescued by dropping seeds, extending 1024 cycles, changing experience density, pair assignment, contest physics, temporal credit, Thought carrier assignment, or the eight-Action space.
+
+Formal wrapper equivalence: `formal_wrapper_equivalence.json` records a canonical-exact rerun of frozen development `47001/identity` under the formal wrapper at the development scale. Thus the wrapper does not change the subject path; formal later changes only to the already-preregistered F1-v16 scale.
