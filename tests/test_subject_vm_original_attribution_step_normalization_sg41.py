@@ -40,3 +40,11 @@ def test_sg41_frozen_development_selects_inverse_sqrt_without_qualifying_runtime
     assert sqrt["mean_absolute_noncausal_physical_gain"] < fixed["mean_absolute_noncausal_physical_gain"]
     assert inv["causal_edge_floor_pass_count"] == 0
     assert d["claim_boundary"]["production_step_normalization_qualified"] is False
+
+
+def test_sg41_formal_contract_reuses_sg38_strength_and_controls():
+    from se.experiments.subject_vm_original_attribution_step_normalization_sg41 import FORMAL_ARMS,SG38FormalCriteria
+    c=SG38FormalCriteria();c.validate()
+    assert c.causal_gain_floor == 0.20 and c.attribution_margin_floor == 0.15 and c.causal_edge_alignment_floor == 0.25
+    assert c.noncausal_gain_abs_ceiling == 0.20 and c.required_source_count == 7
+    assert FORMAL_ARMS == ("fixed-step-intact","inverse-sqrt-intact","inverse-sqrt-causal-recall-cut","inverse-sqrt-noncausal-recall-cut","inverse-sqrt-zero-value","inverse-sqrt-write-cut")

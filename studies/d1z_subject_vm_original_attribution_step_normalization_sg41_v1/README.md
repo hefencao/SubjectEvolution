@@ -16,3 +16,11 @@ Development 固定 seeds `41001,41002`、192 episodes、early/late physical caus
 24/24 records完成。`inverse-sqrt-feedback-count` 在192 episodes下把 mean absolute noncausal edge 从 fixed `0.1357` 压到 `0.0431`、physical gain从 `0.2292` 压到 `0.1094`，noncausal bound pass从 `3/8` 提升到 `7/8`、margin从 `7/8` 到 `8/8`；同时 causal gain / causal edge仍 `8/8` 达 SG-38 frozen floor。`inverse-feedback-count` 虽也降噪，但 causal edge `0/8` 过 `0.25`，属于过强步长衰减。
 
 因此只授权 `base_step/sqrt(feedback_count)` 进入独立8-source component formal；不授权 `1/n`，也不直接修改 shared runtime。formal 必须重新带 causal/noncausal recall、zero-value、write-cut controls，并用 SG-38 原强度判据；positive 只资格 generic step-normalization component sufficiency，之后才允许设计 production owner并重新跑原主实验。
+
+## formal preregistration boundary
+
+Formal 只测试 development 选出的 `inverse-sqrt-feedback-count` component，不再比较 `1/n`。8个全新source，每source `2 physical worlds × 2 custody recodings × 6 arms`：fixed-step intact baseline、inverse-sqrt intact、inverse-sqrt causal-recall-cut、noncausal-recall-cut、zero-value、write-cut，共192 records。
+
+inverse-sqrt intact直接复用 SG-38 frozen `causal gain>=0.20 / attribution margin>=0.15 / causal edge>=0.25 / |noncausal gain|<=0.20`，并要求原 physical/Thought/shortcut gates；controls也复用SG-38门。每source四种 physical combination全部过才算qualified，最终要求7/8 source。
+
+formal positive只资格 `inverse-sqrt feedback-count step normalization component sufficiency`；shared runtime仍未改变，原 SG-38 main benchmark也仍保持negative。之后必须另行设计 production owner并用原主实验重新资格。
