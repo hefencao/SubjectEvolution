@@ -1,0 +1,36 @@
+from pathlib import Path
+from se.experiments.subject_vm_thought_attribution_catalytic_selection_bridge_sg47 import Parameters,THOUGHT_MODES
+
+def test_sg47_is_existing_thought_substrate_on_existing_f1_nodes():
+    p=Parameters();p.validate();assert p.founders==64 and p.cycles==64
+    assert THOUGHT_MODES==('identity','zero-content-control')
+    s=Path('src/se/experiments/subject_vm_thought_attribution_catalytic_selection_bridge_sg47.py').read_text(encoding='utf-8')
+    assert 'adds_network_nodes_or_layers' in s
+    assert 'uses_probe_fitness' in s
+    assert '_h64(STAGE,"thought-carrier"' in s
+
+def test_sg47_docs_forbid_f1_parameter_rescue():
+    s=Path('studies/d1z_subject_vm_thought_attribution_catalytic_selection_bridge_sg47_v1/README.md').read_text(encoding='utf-8')
+    assert 'not an F1 seed/horizon/threshold rescue' in s
+    assert 'does **not** add nodes' in s
+    assert 'probe-based selection' in s
+
+
+def test_sg47_route_audit_integrates_new_capability_without_f1_rescue():
+    import json
+    d=json.loads(Path('studies/d1z_subject_vm_thought_attribution_catalytic_selection_bridge_sg47_v1/route_audit.json').read_text(encoding='utf-8'))
+    assert d['status']=='ROUTE-AUTHORIZED-INTEGRATE-QUALIFIED-ATTRIBUTION-INTO-F1-HALF-BRIDGE'
+    assert d['evidence']['sg44']['qualified'] is True
+    assert d['evidence']['f1_v15']['qualified'] is False
+    assert d['evidence']['f1_v16']['qualified'] is False
+    assert d['authorized_change']['changes_f1_seed_density_horizon_or_selection_threshold'] is False
+    assert d['authorized_change']['uses_probe_capacity_as_fitness'] is False
+
+def test_sg47_smoke_freezes_mechanism_only_not_selection_direction():
+    import json
+    d=json.loads(Path('studies/d1z_subject_vm_thought_attribution_catalytic_selection_bridge_sg47_v1/mechanism_smoke.json').read_text(encoding='utf-8'))
+    assert d['status']=='SMOKE-MECHANISM-IDENTIFIABLE'
+    assert d['thought_events_emitted']>0 and d['thought_events_recalled']>0
+    assert d['plasticity_updated_nodes']+d['plasticity_updated_edges']>0
+    assert d['actions_observed']==8
+    assert d['selection_direction_interpreted'] is False

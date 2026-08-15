@@ -1,0 +1,34 @@
+{
+  "schema": "se-subject-vm-thought-attribution-catalytic-selection-bridge-sg47-mechanism-smoke-v1",
+  "status": "SMOKE-MECHANISM-IDENTIFIABLE",
+  "seed": 47001,
+  "thought_mode": "identity",
+  "plasticity_arm": "intact-lifetime-plasticity",
+  "cycles": 64,
+  "thought_events_emitted": 10938,
+  "thought_events_recalled": 10851,
+  "living_thought_events_final": 198,
+  "plasticity_updated_nodes": 3324,
+  "plasticity_updated_edges": 2052,
+  "actions_observed": 8,
+  "thought_path_installation": {
+    "carrier_histogram": [
+      9,
+      10,
+      6,
+      6,
+      10,
+      10,
+      3,
+      10
+    ],
+    "uses_world_or_outcome": false,
+    "uses_action_role": false,
+    "one_path_per_subject": true
+  },
+  "selection_direction_interpreted": false,
+  "selection_readouts_recorded_but_not_used_for_preregistration": true,
+  "adds_network_nodes_or_layers": false,
+  "uses_probe_fitness": false,
+  "uses_causal_selector": false
+}

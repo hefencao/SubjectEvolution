@@ -1,0 +1,55 @@
+{
+  "schema": "se-subject-vm-thought-attribution-catalytic-selection-route-audit-sg47-v1",
+  "status": "ROUTE-AUTHORIZED-INTEGRATE-QUALIFIED-ATTRIBUTION-INTO-F1-HALF-BRIDGE",
+  "observer_only": true,
+  "new_runtime_layer_added": false,
+  "evidence": {
+    "sg44": {
+      "status": "QUALIFIED-BOUNDED-DISTRIBUTED-THOUGHTEVENT-ATTRIBUTION",
+      "qualified": true,
+      "qualified_source_count": 7,
+      "sha256": "1d55f1194f4f4b1f2006b57cf504c8ea658e8336ce685b50bfcb8cc8d01daf1b"
+    },
+    "sg46": {
+      "status": "DEVELOPMENT-HERITABLE-LOCAL-ATTRIBUTION-CAPACITY-VARIATION-OBSERVED",
+      "source_count": 2,
+      "sha256": "176f6f8951ca956ac5cc039f55791a92a1da15bf4201996d4d430ce27b83dad4"
+    },
+    "f1_v15": {
+      "status": "MEDIATION-REPLICATED-SELECTION-DIRECTION-NOT-QUALIFIED",
+      "qualified": false,
+      "all_hard_mechanism_gates": true,
+      "sha256": "4fd84982015c20e4d7908e9c062301eac34311f517e5e5e590472106e857b4b9"
+    },
+    "f1_v16": {
+      "status": "SHARED-WORLD-SELECTION-DIRECTION-NOT-QUALIFIED",
+      "qualified": false,
+      "all_hard_mechanism_gates": true,
+      "sha256": "70ca20ff85927d4d412e4dc75a6a2d72c33fa467b2d43ddd113a8fb1032f53f0"
+    },
+    "f1_v17": {
+      "status": "CONTEXT-REVERSAL-MECHANISM-QUALIFIED-FORMAL-SELECTION-PENDING",
+      "formal_evidence": false,
+      "sha256": "180184f3545348c0918db3fd07ab46a42bfaa738e61570a39f68a9b6dcd3ce70"
+    }
+  },
+  "architecture_gap": {
+    "f1_source_sha256": "09d52c9a7011f42824e752cfe90a623bb3d6ff2da134fe232e28fbe98f9450e4",
+    "f1_explicitly_stops_before_thought_event_attribution": true,
+    "newly_qualified_missing_capability": "SG-44 bounded distributed ThoughtEvent attribution",
+    "heritable_local_learning_structure_variation_exists": "SG-46"
+  },
+  "authorized_change": {
+    "description": "install existing ThoughtEvent trace/recall substrate on one already-expressed role-free F1 node per lineage; preserve F1 ecology, learning structure, plasticity, births/deaths and ordinary selection readouts",
+    "adds_nodes": false,
+    "adds_prediction_or_generalization_layer": false,
+    "changes_f1_seed_density_horizon_or_selection_threshold": false,
+    "uses_probe_capacity_as_fitness": false,
+    "uses_causal_selector": false,
+    "copies_lifetime_learned_content_to_genotype": false
+  },
+  "development_boundary": "mechanism identifiability first; 2 new seeds x identity/zero-content x intact/write-cut at the frozen 64-founder/64-cycle scale. Selection direction remains descriptive in development and cannot authorize parameter rescue.",
+  "source_bindings": {
+    "sg47_source_sha256": "4d3845c0f4ab3a8d5206df538fc77b77a18b0c9e7506fece8bc7e22d07d7db9f"
+  }
+}
