@@ -1,0 +1,62 @@
+{
+  "schema": "se-subject-vm-thought-attribution-catalytic-selection-bridge-sg47-v1",
+  "status": "DEVELOPMENT-COMPLETE",
+  "parameters": {
+    "seeds": [
+      47001,
+      47002
+    ],
+    "founders": 64,
+    "max_entities": 192,
+    "cycles": 64,
+    "thought_capacity": 16,
+    "thought_retention_ticks": 8,
+    "token_port": 0
+  },
+  "sources": [
+    {
+      "seed": 47001,
+      "mechanism": {
+        "identity_thought_events_present": true,
+        "identity_recall_reads_present": true,
+        "zero_control_thought_events_present": true,
+        "same_role_schedule_identity_zero": false,
+        "all_eight_actions_identity": true,
+        "identity_has_lifetime_updates": true,
+        "write_cut_reverts_identity": true,
+        "write_cut_reverts_zero": true
+      },
+      "mechanism_healthy": false,
+      "comparison": {
+        "identity_minus_zero_final_alive": 2,
+        "identity_minus_zero_births": 2,
+        "identity_minus_zero_resource_gain": -1.999763522297144,
+        "identity_intact_minus_cut_births": 0,
+        "zero_intact_minus_cut_births": 0
+      }
+    },
+    {
+      "seed": 47002,
+      "mechanism": {
+        "identity_thought_events_present": true,
+        "identity_recall_reads_present": true,
+        "zero_control_thought_events_present": true,
+        "same_role_schedule_identity_zero": false,
+        "all_eight_actions_identity": true,
+        "identity_has_lifetime_updates": true,
+        "write_cut_reverts_identity": true,
+        "write_cut_reverts_zero": true
+      },
+      "mechanism_healthy": false,
+      "comparison": {
+        "identity_minus_zero_final_alive": -1,
+        "identity_minus_zero_births": 2,
+        "identity_minus_zero_resource_gain": -0.8430422991514206,
+        "identity_intact_minus_cut_births": 1,
+        "zero_intact_minus_cut_births": 0
+      }
+    }
+  ],
+  "mechanism_healthy_sources": 0,
+  "claim_boundary": "mechanism/selection-bridge development only; no formal selection qualification, no prediction/generalization/topology layer, no probe fitness"
+}

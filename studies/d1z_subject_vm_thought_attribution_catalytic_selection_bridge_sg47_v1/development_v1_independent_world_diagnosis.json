@@ -1,0 +1,31 @@
+{
+  "schema": "se-subject-vm-thought-attribution-catalytic-selection-bridge-sg47-v1-independent-world-diagnosis-v1",
+  "status": "DEVELOPMENT-INVALIDATED-INDEPENDENT-WORLD-ROLE-SCHEDULE-CONFOUND",
+  "record_count": 8,
+  "mechanism_healthy_sources_under_v1_gate": 0,
+  "failed_by_source": [
+    {
+      "seed": 47001,
+      "failed_mechanism_gates": [
+        "same_role_schedule_identity_zero"
+      ]
+    },
+    {
+      "seed": 47002,
+      "failed_mechanism_gates": [
+        "same_role_schedule_identity_zero"
+      ]
+    }
+  ],
+  "all_non_role_schedule_mechanism_gates_healthy": true,
+  "root_cause": {
+    "role_schedule_fingerprint_includes_current_living_entity_ids": true,
+    "identity_vs_zero_content_run_in_independent_ecologies": true,
+    "a_real_intervention_can_change_births_deaths_and_therefore_later_role_ids": true,
+    "therefore_final_role_schedule_fingerprint_equality_is_not_a_valid_hard_gate": true
+  },
+  "scientific_interpretation_allowed": false,
+  "selection_direction_interpretation_allowed": false,
+  "required_correction": "reuse frozen F1-v16 shared-world matched-lineage owner so intact/write-cut cohorts experience one ecology; keep identity vs zero-content as separate same-seed content worlds and compare only within-world ordinary selection contrasts descriptively in development",
+  "f1_seed_density_horizon_threshold_change_allowed": false
+}

@@ -34,3 +34,12 @@ def test_sg47_smoke_freezes_mechanism_only_not_selection_direction():
     assert d['plasticity_updated_nodes']+d['plasticity_updated_edges']>0
     assert d['actions_observed']==8
     assert d['selection_direction_interpreted'] is False
+
+
+def test_sg47_v1_freezes_independent_world_role_schedule_confound():
+    import json
+    d=json.loads(Path('studies/d1z_subject_vm_thought_attribution_catalytic_selection_bridge_sg47_v1/development_v1_independent_world_diagnosis.json').read_text(encoding='utf-8'))
+    assert d['status']=='DEVELOPMENT-INVALIDATED-INDEPENDENT-WORLD-ROLE-SCHEDULE-CONFOUND'
+    assert d['all_non_role_schedule_mechanism_gates_healthy'] is True
+    assert d['scientific_interpretation_allowed'] is False
+    assert d['f1_seed_density_horizon_threshold_change_allowed'] is False
