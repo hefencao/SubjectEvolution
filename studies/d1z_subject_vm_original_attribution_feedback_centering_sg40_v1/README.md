@@ -1,0 +1,13 @@
+# SG-40 original-attribution feedback centering component
+
+SG-40 仍属于 `ATTR-01` 原始抢夺归因主实验的**直接失败分流**，不是新主线。
+
+SG-38 formal 已证明 causal layer 的 retained edge 与“提前 contained / 攻击时 contained”物理显化都健康；失败集中在 noncausal spillover。SG-39 又证明把同一 responder 的经验从48增加到192时，noncausal Action-loss 经验相关虽然下降，但 retained noncausal edge / physical gain反而继续增大。
+
+`observer/sg40_feedback_centering_diagnosis.json` 冻结更具体的机制边界：当前 lifetime plasticity 是 fixed-step additive update，没有 generic feedback baseline/centering；SG-38 的 actual material-loss fact 是**loss非零、no-loss为0**的单边稀疏 carrier，而 SG-30 的 controlled outcome 几乎每个 subject-episode 都是 signed nonzero。故“直接加 learned-weight decay”尚未获得授权；先测试更小、更无语义的 strictly-prior empirical feedback centering 是否足以给 no-loss 提供相对于历史期望的反向证据。
+
+候选 component 公式固定为：
+
+`centered_fact_t = raw_signed_material_loss_t - mean(raw_signed_material_loss_<t)`
+
+baseline 只读同一实体此前 raw material-loss scalar；不读 stage、Action、ThoughtEvent ID、causal truth，不带 decay/tuning hyperparameter。先计算当前 centered fact，提交 feedback 后才把当前 raw fact加入累计均值。它只作为 controlled-value middleware 诊断，不是 production capability。
