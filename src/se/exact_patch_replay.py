@@ -146,6 +146,13 @@ from pathlib import Path
 def run(cwd: Path, *args: str, check: bool = True, env=None):
     merged = os.environ.copy()
     if env: merged.update(env)
+    # Disaster-recovery archives deliberately preserve old reflog objects.
+    # A repository with many loose objects can make ordinary `git am` trigger
+    # auto-GC, which may prune those historical objects while reflog text still
+    # references them.  Disable auto-GC for every replay Git command; explicit
+    # repository maintenance remains an operator decision after recovery.
+    if args and args[0] == "git":
+        args = ("git", "-c", "gc.auto=0", *args[1:])
     r = subprocess.run(args, cwd=cwd, text=True, capture_output=True, check=False, env=merged)
     if check and r.returncode != 0:
         raise RuntimeError(r.stderr.strip() or r.stdout.strip() or "command failed: " + " ".join(args))
@@ -443,6 +450,7 @@ def package_exact_patch_replay(
                 "ref_only_exact_branch_preserved_by_rename_before_replay": True,
                 "branch_deletion_policy": "only-single-commit-and-already-ancestor-of-main; replay performs no automatic deletion",
                 "canonical_tracked_text_worktree_after_replay": True,
+                "git_auto_gc_disabled_during_replay": True,
             },
         }
         manifest["manifest_sha256"] = _canonical_sha256(manifest)

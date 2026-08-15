@@ -1,5 +1,6 @@
 # SubjectEvolution 当前项目状态
 
+- Exact Patch Replay 灾备保护：fresh SG-44 authority 在 replay 时因7755 loose objects触发Git auto-GC，导致旧reflog引用对象被prune、replay后fsck missing-object。Replay runner现对全部Git命令显式使用 `gc.auto=0`；fresh replay验收要求loose历史对象不被自动清理且fsck clean。该改动只影响恢复工具，不改变scientific runtime。
 - SG-45 development-ready：owner audit/prereg与paired-probe修正已冻结。远端v2仅完成3/16后出现执行吞吐失真，partial records明确不作为evidence；scientific contract保持2 seeds×2 child causal worlds×2 recodings×2 arms=16 records、parent/child各48 episodes。已提供fresh-process + /tmp scratch + no-pipe本地整轮operator；development结果回来前不进入catalytic selection。
 - SG-45 development v1：16/16已完成但因helper给pre/post probe使用不同namespace而冻结为 `DEVELOPMENT-INVALIDATED-UNPAIRED-PROBE-SCHEDULE`。8/8 child-write-cut retained edge均exact0而physical gain漂移，证明是probe采样日程污染，不是inheritance/learning negative；v2只恢复SG-38同namespace paired probe，不改scientific contract。
 - SG-45 owner inventory：`ROUTE-AUTHORIZED-NONLAMARCKIAN-ATTRIBUTION-LEARNING-INHERITANCE-BRIDGE`。SG-44 attribution已资格；SubjectVM learned delta/eligibility/ThoughtEvent history出生reset，graph/plasticity structure可遗传；legacy knowledge residual不能与SubjectVM并行；F1 mechanism存在但selection direction未资格。下一development先做parent learned content reset + child reversed-world relearning，不直接进入催化选择。
