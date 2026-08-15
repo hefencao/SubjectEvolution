@@ -25,3 +25,10 @@ def test_sg42_local_operator_keeps_full_32_record_contract():
     assert 'WORLDS=("exposure-causal","defense-causal")' in source
     assert 'RECODINGS=("rest-contained","signal-contained")' in source
     assert len(__import__("se.experiments.subject_vm_original_attribution_stochastic_exponent_sg42",fromlist=["SCHEMES"]).SCHEMES) == 4
+
+
+def test_sg42_local_operator_avoids_child_stderr_pipe_deadlock():
+    source=Path("studies/d1z_subject_vm_original_attribution_stochastic_exponent_sg42_v1/run_development_fresh_processes.py").read_text(encoding="utf-8")
+    assert "stderr=subprocess.PIPE" not in source
+    assert "stderr=log_handle" in source
+    assert 'logs=out/"logs"' in source
