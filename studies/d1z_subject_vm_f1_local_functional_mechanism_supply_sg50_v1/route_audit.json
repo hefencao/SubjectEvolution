@@ -1,0 +1,13 @@
+{
+  "schema": "se-subject-vm-f1-local-functional-mechanism-supply-route-audit-sg50-v1",
+  "status": "ROUTE-AUTHORIZED-DECOMPOSE-FUNCTIONAL-SUPPLY-FROM-CONDITIONAL-SORTING",
+  "formal_trigger": "SG-49 formal 2/8; 4/8 sources had zero mechanism-capable variants in the preregistered four-variant panel",
+  "observer_panel_variant_count": 8,
+  "variant_selection": "first eight stable entity identities after frozen outcome-free F1 standing mutation; no trait/outcome filtering",
+  "trait_fitness_consumer": false,
+  "trait_mutation_consumer": false,
+  "structural_mutation_during_conditional_sorting": false,
+  "development_selection_qualification": false,
+  "mutation_selection_integration_qualified": false,
+  "prediction_generalization_topology_layer_added": false
+}
