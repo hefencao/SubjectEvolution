@@ -13,6 +13,8 @@
 - **SG-53 direct integration 已完成并冻结为 value-carrier-null boundary。** 4/4 selection + 96/96 physical records byte-exact；4 个 identity-only donor 在预先固定的 `resolution_resource_delta.0` hereditary gate 全为 0，因此 evolved physical treatment 实际退化为 zero-value，不能解释为 ThoughtEvent attribution negative。SG-52 final populations存在该 coordinate 的 ordinary mutation supply，但 prevalence/sign 不稳定。
 - **SG-54 direct integration development 已完成并通过严谨性复审。** 2/2 fresh SG-14 source 的 resource0 neutral-parent mutation supply 均正负混合，final nonzero resource0 survivors 均只剩正号；blind 16-donor panel 为3 positive / 0 negative / 13 zero，positive carrier 在两种 recoding 下均闭合 SG-44 distributed attribution controls，且全8-donor source aggregate 两 recoding均为正。边界：donor不是独立replicate；SG-38单value-node归一化使positive gate幅度等价于+1；仅转移resource0 hereditary scalar，不是完整evolved graph迁移；SG-14 exact-resource0 尚缺fresh write-cut formal。
 - **SG-55 source-level formal 已完整回收并冻结为 NOT-QUALIFIED（5/8；要求7/8）。** 8/8 fresh source 的 frozen SG-14 multi-fact gate 与 exact-resource0 intact/write-cut direction gate 全通过，SG-44 carrier/zero/injection controls 也健康；失败只出现在3个 source 的固定8-donor blind panel恰好8/8为resource0=0，故 signed physical aggregate精确为0。Formal negative原样保留，不扩大panel或降门。posthoc observer-only generation诊断进一步显示失败source即便只看`generation>0` descendants，carrier prevalence也仅约9.5%～18.8%，因此不能只归因于neutral founder未周转；当前缺口重新定位为 **resource0正号carrier的population penetrance / cross-generation expansion不稳定**。
+- **SG-56 carrier penetrance development 已冻结。** 4/4 fresh source 在960 tick的intact positive/descendant-positive prevalence与resource0 sign balance均高于write-cut；3/4 intact source出现positive-parent ordinary births，另1 source主要靠negative-carrier淘汰。该development不设资格门，但排除了“只是240-tick founder dilution”的粗解释。
+- **SG-57 whole-population source-level formal：RESULT-BEFORE FROZEN。** 不再使用固定小donor panel；8个fresh long-horizon source的全部final-alive intact entities逐实体携带自身resource0 hereditary scalar进入SG-44 fixture，source aggregate仅observer-side计算，zero/negative均保留。唯一replication unit为fresh source，7/8门。
 - **PRED / GEN / TOPO：PARKED。** SG-51 的 direct Action-binding boundary 保留为未来设计约束；在 evolved-value integration 关闭且原始物理 ThoughtEvent attribution chain 无 controlled value 重跑前，不启动 prediction/generalization/topology 新层。
 - 主实验 authority：`docs/迭代/v0.193_思维链分层归因主实验链路.md`；统一能力重新对齐：`docs/迭代/v0.193_主体图统一能力实验重新对齐.md`。
 
@@ -52,8 +54,9 @@
 2. **停止继续 SG-52 hidden-proxy rescue。** 不调 context gate、hidden dwell、contest/cost/horizon、learning rate，不再加 candidate/garden/coordinate 筛选。
 3. **SG-53 已冻结为 value-carrier-null integration boundary。** 不改变 SG-38/44 attribution owner：4 个 result-blind identity donor 的固定 `resolution_resource_delta.0` gate 恰好全为0，所以96条 physical treatment没有携带 evolved value；该结果不作为 ThoughtEvent attribution negative。
 4. **SG-55 formal negative 原样冻结。** 不把5/8改写成population-mean replacement formal，不扩大固定8-donor panel，也不挑nonzero/positive donor。8/8 exact-resource0 selection与健康carrier→SG-44 interface说明当前失败owner不是sign selection或ThoughtEvent attribution，而是carrier penetrance不足。
-5. **SG-56 development 已冻结为 cross-generation sign-composition support。** 4/4 fresh source 的960-tick intact positive/descendant-positive prevalence与sign-balance均优于write-cut；总nonzero carrier prevalence不是合法主指标，因为write-cut会累积错误符号carrier。下一步不得继续加horizon或扩大SG-55 donor panel，而应以fresh source为replication unit、全最终population为observer aggregate重新接回SG-44 physical interface。
-6. evolved-value physical integration 关闭前，PRED / GEN / TOPO 继续 PARKED。
+5. **SG-56 development 已冻结为 cross-generation sign-composition support。** 4/4 fresh source 的960-tick intact positive/descendant-positive prevalence与sign-balance均优于write-cut；禁止继续加horizon或扩大SG-55 donor panel。
+6. **下一唯一实验是 SG-57 whole-population source-level formal。** 8个fresh selection source × intact/write-cut先复制SG-56 960-tick合同；随后全final-alive intact population逐实体接回SG-44 physical fixture。不得把population mean写入runtime，不得按sign/fitness筛primary donor；formal只在source observer侧做全population signed aggregate。
+7. evolved-value physical integration 关闭前，PRED / GEN / TOPO 继续 PARKED。
 
 ## 6. 类型化任务进度树
 
@@ -73,7 +76,8 @@ SubjectEvolution
 │       ├── [FROZEN-BOUNDARY] SG-53 direct integration (4/4 selection + 96/96 physical; all fixed-owner donors zero)
 │       ├── [FROZEN-DEVELOPMENT] SG-54 SG-14-owned resource0 → original physical ThoughtEvent integration（source-level bounded positive）
 │       ├── [FROZEN-NEGATIVE] SG-55 source-level formal（5/8；8/8 exact-resource0 selection healthy；3 source blind panel all-zero）
-│       └── [DEVELOPMENT-READY] SG-56 resource0 carrier penetrance / cross-generation expansion（target `3428e680…`；不替代SG-55 formal）
+│       ├── [FROZEN-DEVELOPMENT] SG-56 resource0 carrier penetrance / cross-generation expansion（4/4 source positive sign composition > write-cut；无qualification gate）
+│       └── [FORMAL-READY] SG-57 whole-population resource0 → original physical ThoughtEvent integration（fresh source为唯一replication unit；无固定donor panel）
 ├── [BRANCH-EXP]
 │   └── historical branch experiments frozen in result/history ledgers；不得替代当前主线
 ├── [PARAM-EXP]

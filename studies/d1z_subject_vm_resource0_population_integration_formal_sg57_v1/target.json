@@ -1,0 +1,188 @@
+{
+  "schema": "se-sg57-population-resource0-physical-formal-target-v1",
+  "stage": "SG-57",
+  "parent_authority": "c480551981d4f12b1d600f10525b1328e00c2d5a",
+  "formal_seeds": [
+    1402708038,
+    1295433292,
+    483316320,
+    1895041237,
+    768908770,
+    86853763,
+    1235022386,
+    575428160
+  ],
+  "physical_seed_map": [
+    {
+      "selection_seed": 1402708038,
+      "physical_seed": 1777734549
+    },
+    {
+      "selection_seed": 1295433292,
+      "physical_seed": 308830309
+    },
+    {
+      "selection_seed": 483316320,
+      "physical_seed": 175900567
+    },
+    {
+      "selection_seed": 1895041237,
+      "physical_seed": 1428694842
+    },
+    {
+      "selection_seed": 768908770,
+      "physical_seed": 979827024
+    },
+    {
+      "selection_seed": 86853763,
+      "physical_seed": 1138375991
+    },
+    {
+      "selection_seed": 1235022386,
+      "physical_seed": 1981104224
+    },
+    {
+      "selection_seed": 575428160,
+      "physical_seed": 1009994493
+    }
+  ],
+  "selection_arms": [
+    "intact",
+    "write-cut"
+  ],
+  "horizon_ticks": 960,
+  "checkpoint_ticks": [
+    240,
+    480,
+    720,
+    960
+  ],
+  "criteria": {
+    "required_source_count": 7
+  },
+  "sg14_parameters_except_horizon": {
+    "founders": 48,
+    "max_entities": 384,
+    "grid_x": 2,
+    "grid_y": 2,
+    "energy_budget_per_tick": 4.8,
+    "fertility_budget_per_tick": 2.4,
+    "feedback_signal_gate": 8.0,
+    "controlled_readout_gate": 1.0,
+    "mutation_gate_std": 12.0,
+    "mutation_gate_min": -12.0,
+    "mutation_gate_max": 12.0
+  },
+  "sg44_frozen_criteria": {
+    "causal_physical_gain_floor": 0.2,
+    "causal_edge_alignment_floor": 0.25,
+    "pair_action_fraction_floor": 0.98,
+    "control_gain_abs_ceiling": 0.15,
+    "required_source_count": 7
+  },
+  "physical_worlds": [
+    "exposure-causal",
+    "defense-causal"
+  ],
+  "physical_recodings": [
+    "rest-contained",
+    "signal-contained"
+  ],
+  "primary_physical_arm": "evolved-intact",
+  "positive_carrier_control_arms": [
+    "evolved-causal-recall-cut",
+    "evolved-noncausal-recall-cut",
+    "evolved-plasticity-write-cut"
+  ],
+  "control_arms": [
+    "zero-value",
+    "controlled-intact"
+  ],
+  "expected_selection_records": 16,
+  "physical_record_count_is_selection_derived": true,
+  "physical_record_contract": "all final-alive intact entities x worlds x recodings x evolved-intact; every positive carrier additionally x three causal/write cuts; shared zero/controlled fixtures per source/world/recoding",
+  "physical_record_count_is_selection-derived": true,
+  "qualification": "at least 7/8 fresh sources pass population-sign selection, whole-population signed physical aggregate, injection/null/sign/causal controls, and controlled fixture health",
+  "route_audit": {
+    "schema": "se-sg57-population-resource0-route-audit-v1",
+    "status": "FORMAL-FROZEN-WHOLE-POPULATION-SOURCE-LEVEL-INTEGRATION",
+    "replication_unit": "fresh long-horizon selection source",
+    "all_final_alive_intact_entities_enter_primary_physical_aggregate": true,
+    "fixed_donor_panel_present": false,
+    "population_mean_written_to_runtime": false,
+    "gate_sign_or_magnitude_used_to_select_primary_donors": false,
+    "zero_or_negative_primary_donor_removed": false,
+    "positive_only_subset_used_only_for_causal_control_audit": true,
+    "selection_world_mutation_learning_changed_from_sg56": false,
+    "physical_fixture_changed_from_sg44": false,
+    "transferred_state": "each entity's hereditary resource0 node_modulation_gate scalar only",
+    "full_evolved_graph_transferred": false,
+    "claim_scope": "source-level whole-population resource0 sign-carrier compositional integration; not graded value magnitude, natural ecology, or full evolved-graph transplantation",
+    "sg55_formal_replaced": false,
+    "sg56_development_promoted_as_formal": false
+  },
+  "formal_evidence": true,
+  "source_identity": [
+    {
+      "path": "src/se/experiments/subject_vm_resource0_population_integration_formal_sg57.py",
+      "sha256": "9a69f9ecc8ea867e31f9cada934f4f40031e58529ba4ab524240f26a7d1e8292"
+    },
+    {
+      "path": "src/se/experiments/subject_vm_resource0_carrier_penetrance_sg56.py",
+      "sha256": "21ea78afd189995d5e2b9afbf3896b80c2dac720244447791b74ad3da6f2264b"
+    },
+    {
+      "path": "src/se/experiments/subject_vm_sg14_evolved_value_physical_integration_formal_sg55.py",
+      "sha256": "e0c1c19f5e0d24b0c6f3abab83132f4efe0915bfc68a4f81d4aeb31b949b8e52"
+    },
+    {
+      "path": "src/se/experiments/subject_vm_sg14_evolved_value_physical_integration_sg54.py",
+      "sha256": "f4a26cfaaba45ce25b02b51d134a5023488eb67a282cb86269432031407eb266"
+    },
+    {
+      "path": "src/se/experiments/subject_vm_multifact_value_readout_selection_sg14.py",
+      "sha256": "e1836c8f39584c79258257217f5da2620bdb83a3c0642d31f75dcfd7f699b0ef"
+    },
+    {
+      "path": "src/se/experiments/subject_vm_original_thought_attribution_sg38.py",
+      "sha256": "b77df74be4b5871c937d89a14bf9254d2c6f3e06c475b9534959b2ffbddf40d7"
+    },
+    {
+      "path": "src/se/experiments/subject_vm_original_attribution_distributed_boundary_sg44.py",
+      "sha256": "270f837661d10fd9275c1657f7dac4cd35de228bb5aad528f5f23394f1843b99"
+    },
+    {
+      "path": "configs/mvp_short_subject_vm_thought_event_t8_chain_dynamics.json",
+      "sha256": "1ff687d96bffedef865e6ab7d7f6ccad82929c20f8d224d8018befac7a21e95b"
+    },
+    {
+      "path": "protocols/targets/subject_vm_multifact_value_readout_selection_sg14_v1.json",
+      "sha256": "917d45db28dc7b615fbee1ff83e8165d1f7bec03ecab640c575c783c1f5af97e"
+    },
+    {
+      "path": "protocols/targets/subject_vm_original_attribution_distributed_boundary_sg44_v1.json",
+      "sha256": "28b4cafbf82aacb6fda0c7f46eb87934802024ae271cdc72331a1f007053b8d4"
+    },
+    {
+      "path": "studies/d1z_subject_vm_resource0_carrier_penetrance_sg56_v1/final/sg56_diagnosis.json",
+      "sha256": "98371eac524f03daf9eee812d2870c5f19199b6a1d3555a2ac794fe412f1aba7"
+    },
+    {
+      "path": "studies/d1z_sg14_evolved_value_physical_attribution_integration_formal_sg55_v1/final/sg55_formal_assessment.json",
+      "sha256": "d7aa36d1e9916144f5cb98c9a975e33d5e0eff2c8a88124ed53fcf7aa4da191c"
+    },
+    {
+      "path": "studies/d1z_subject_vm_resource0_population_integration_formal_sg57_v1/run_formal_resumable_processes.py",
+      "sha256": "8baef38923ae26775d3de6cfee5bb85a49cda017a7437490190ed244f760d6fe"
+    },
+    {
+      "path": "docs/results/SG56_RESOURCE0_CARRIER_PENETRANCE.md",
+      "sha256": "d4cfac37cfcc82dbc89284cc88e728d3859e87e7d0c26af99a6e664cadb63f23"
+    },
+    {
+      "path": "docs/迭代/v0.193_SG57_全最终群体价值载体接回物理归因正式复现.md",
+      "sha256": "c4c62c5cbb02710cc07b70f62e8589237b258362e4cf716c783eb60ad6484d32"
+    }
+  ],
+  "canonical_sha256": "38ed841b3f5a9b993ba8fe3b7295b127a178dc49bf72c0328b479591c4f2c725"
+}
