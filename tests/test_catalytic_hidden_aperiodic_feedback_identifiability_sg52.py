@@ -54,3 +54,20 @@ def test_parameters_reject_result_rescue_changes() -> None:
 def test_formal_seed_panel_is_frozen_and_disjoint() -> None:
     assert sg52.FORMAL_SEEDS == sg52._derived_formal_seeds()
     assert not (set(sg52.FORMAL_SEEDS) & set(sg52.DEVELOPMENT_SEEDS))
+
+
+def test_formal_record_summary_identity_guard() -> None:
+    p = sg52.Parameters(episodes=sg52.FORMAL_EPISODES)
+    source = {"seed": sg52.FORMAL_SEEDS[0], "gates": {"x": True}}
+    try:
+        sg52.summarize_sources(
+            sources=[source],
+            seeds=sg52.FORMAL_SEEDS,
+            output_root=__import__("pathlib").Path("/tmp/never"),
+            p=p,
+            formal=True,
+        )
+    except ValueError:
+        pass
+    else:
+        raise AssertionError("incomplete SG-52A formal records must be rejected")

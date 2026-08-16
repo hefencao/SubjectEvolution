@@ -511,9 +511,13 @@ def run_source(*, seed: int, output_root: Path, p: Parameters) -> dict[str, Any]
     return {"seed": int(seed), "schedule": schedule, "arms": arms, "gates": gates}
 
 
-def assemble(*, seeds: tuple[int, ...], output_root: Path, p: Parameters, formal: bool) -> dict[str, Any]:
+def summarize_sources(*, sources: list[dict[str, Any]], seeds: tuple[int, ...], output_root: Path, p: Parameters, formal: bool) -> dict[str, Any]:
     p.validate()
-    sources = [run_source(seed=int(seed), output_root=output_root / "runtime", p=p) for seed in seeds]
+    expected = tuple(int(seed) for seed in seeds)
+    actual = tuple(sorted(int(source["seed"]) for source in sources))
+    if actual != tuple(sorted(expected)) or len(sources) != len(expected):
+        raise ValueError("SG-52A source-record identity mismatch")
+    sources = sorted(sources, key=lambda source: int(source["seed"]))
     gate_names = tuple(sources[0]["gates"].keys()) if sources else ()
     gate_counts = {name: int(sum(bool(source["gates"][name]) for source in sources)) for name in gate_names}
     all_hard = (
@@ -572,6 +576,43 @@ def assemble(*, seeds: tuple[int, ...], output_root: Path, p: Parameters, formal
     return result
 
 
+
+def assemble(*, seeds: tuple[int, ...], output_root: Path, p: Parameters, formal: bool) -> dict[str, Any]:
+    sources = [run_source(seed=int(seed), output_root=output_root / "runtime", p=p) for seed in seeds]
+    return summarize_sources(sources=sources, seeds=seeds, output_root=output_root, p=p, formal=formal)
+
+
+def run_formal_record(*, seed: int, output: Path, runtime_root: Path, target_path: Path) -> dict[str, Any]:
+    verification = verify_target(target_path)
+    if not verification["valid"]:
+        raise ValueError("SG-52A formal target verification failed")
+    if int(seed) not in FORMAL_SEEDS:
+        raise ValueError("SG-52A formal record seed is not preregistered")
+    p = Parameters(episodes=FORMAL_EPISODES)
+    record = run_source(seed=int(seed), output_root=runtime_root, p=p)
+    output.parent.mkdir(parents=True, exist_ok=True)
+    tmp = output.with_suffix(output.suffix + ".tmp")
+    _write_json(tmp, record)
+    tmp.replace(output)
+    return record
+
+
+def assemble_formal_records(*, record_dir: Path, output_root: Path, target_path: Path) -> dict[str, Any]:
+    verification = verify_target(target_path)
+    if not verification["valid"]:
+        raise ValueError("SG-52A formal target verification failed")
+    paths = sorted(record_dir.glob("*.json"))
+    if len(paths) != len(FORMAL_SEEDS):
+        raise ValueError(f"SG-52A formal requires {len(FORMAL_SEEDS)} records, found {len(paths)}")
+    sources = [json.loads(path.read_text(encoding="utf-8")) for path in paths]
+    return summarize_sources(
+        sources=sources,
+        seeds=FORMAL_SEEDS,
+        output_root=output_root,
+        p=Parameters(episodes=FORMAL_EPISODES),
+        formal=True,
+    )
+
 def verify_target(path: Path) -> dict[str, Any]:
     payload = json.loads(path.read_text(encoding="utf-8"))
     p = Parameters(episodes=FORMAL_EPISODES)
@@ -602,6 +643,15 @@ def main(argv: list[str] | None = None) -> None:
     formal = sub.add_parser("formal")
     formal.add_argument("--target", type=Path, required=True)
     formal.add_argument("--output-root", type=Path, required=True)
+    record = sub.add_parser("formal-record")
+    record.add_argument("--target", type=Path, required=True)
+    record.add_argument("--seed", type=int, required=True)
+    record.add_argument("--output", type=Path, required=True)
+    record.add_argument("--runtime-root", type=Path, required=True)
+    assemble_cmd = sub.add_parser("assemble-formal")
+    assemble_cmd.add_argument("--target", type=Path, required=True)
+    assemble_cmd.add_argument("--record-dir", type=Path, required=True)
+    assemble_cmd.add_argument("--output-root", type=Path, required=True)
     args = parser.parse_args(argv)
     if args.command == "development":
         report = assemble(
@@ -617,6 +667,23 @@ def main(argv: list[str] | None = None) -> None:
         print(json.dumps(report, sort_keys=True, indent=2))
         if not report["valid"]:
             raise SystemExit(2)
+        return
+    if args.command == "formal-record":
+        record_payload = run_formal_record(
+            seed=int(args.seed),
+            output=args.output.resolve(),
+            runtime_root=args.runtime_root.resolve(),
+            target_path=args.target.resolve(),
+        )
+        print(json.dumps({"seed": record_payload["seed"], "gates": record_payload["gates"]}, sort_keys=True, indent=2))
+        return
+    if args.command == "assemble-formal":
+        report = assemble_formal_records(
+            record_dir=args.record_dir.resolve(),
+            output_root=args.output_root.resolve(),
+            target_path=args.target.resolve(),
+        )
+        print(json.dumps({"status": report["status"], "gate_counts": report["gate_counts"]}, sort_keys=True, indent=2))
         return
     target = json.loads(args.target.read_text(encoding="utf-8"))
     report = assemble(

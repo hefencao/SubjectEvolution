@@ -24,6 +24,8 @@
   ],
   "formal_development_overlap": false,
   "formal_parent_authority": "fa21de78143966140171b7f609ae0794d6bb0edf",
+  "fresh_process_runner": "studies/d1z_catalytic_hidden_aperiodic_feedback_identifiability_sg52_v1/run_formal_fresh_processes.py",
+  "fresh_process_runner_sha256": "61662159f50a6c7def6994d1a7807e0e5ca44e8f47974d61156ebe57399b5d67",
   "parameters": {
     "contained_maintenance_energy_cost": 0.02,
     "contested_failure_integrity_cost": 0.03,
@@ -71,7 +73,7 @@
     "clock-64",
     "REST/SIGNAL recoding"
   ],
-  "source_sha256": "6d33dbc4869fb2fbe73c1f802bf6da5b30c62860b575247dbdd9ef6836201041",
+  "source_sha256": "868d002e77286e2dd8a093e316eb12a83c93b593400560649bfad71e858150d4",
   "stage": "SG-52A",
   "status": "PREREGISTERED-HIDDEN-APERIODIC-FEEDBACK-IDENTIFIABILITY-FORMAL",
   "v1_invalid_report_sha256": "adae2c8692140c98d71f9b05bf8c6ed2f565c38550065bc34d7fb65336d227aa"
