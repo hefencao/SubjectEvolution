@@ -1,0 +1,50 @@
+{
+  "development_report_sha256": "003f75627417e603230c563039b223b00df7c5a1701e87ba02cf50a6765a76df",
+  "formal_evidence": false,
+  "gate_counts": {
+    "aperiodic_dwell_lengths": 2,
+    "balanced_hidden_regime": 2,
+    "feedback_beats_clock_regime_accuracy": 2,
+    "feedback_helper_does_not_read_current_hidden_or_current_draw": 2,
+    "feedback_history_regime_accuracy": 2,
+    "feedback_loses_less_material_than_always_exposed": 2,
+    "feedback_loses_less_material_than_random": 2,
+    "feedback_not_more_containment_costly_than_always_contained": 2,
+    "frozen_tick_clock_below_feedback_floor": 2,
+    "oracle_confirms_tradeoff": 2,
+    "rest_signal_recoding_invariant": 2
+  },
+  "interpretation": "Development only. The hidden aperiodic ordinary-physics task is feedback-history identifiable and rejects preregistered static/random/absolute-tick clock shortcuts under both REST/SIGNAL recodings. It does not qualify Subject Graph learning, endogenous value, or evolution.",
+  "next": "Freeze an independent 8-source SG-52A formal panel before connecting the same schedule to F1 intact/write-cut.",
+  "schema": "se-sg52a-hidden-aperiodic-feedback-identifiability-development-assessment-v1",
+  "source_count": 2,
+  "sources": [
+    {
+      "always_contained_energy_burden": 51.2001953125,
+      "clock64_regime_match": 0.453125,
+      "exposed_material_loss": 26.499999999999936,
+      "feedback_energy_burden": 30.72021484375,
+      "feedback_material_loss": 9.699999999999998,
+      "feedback_regime_match": 0.91015625,
+      "posthoc_best_tick_period": 92,
+      "posthoc_best_tick_periodic_accuracy": 0.7578125,
+      "random_material_loss": 15.799999999999976,
+      "schedule_fingerprint": "f37dffab435aac04a1b0651cf9735d81fae055adf397e90936000218f4c3611c",
+      "seed": 52001
+    },
+    {
+      "always_contained_energy_burden": 51.2001953125,
+      "clock64_regime_match": 0.453125,
+      "exposed_material_loss": 25.99999999999994,
+      "feedback_energy_burden": 30.960214614868164,
+      "feedback_material_loss": 8.300000000000002,
+      "feedback_regime_match": 0.927734375,
+      "posthoc_best_tick_period": 94,
+      "posthoc_best_tick_periodic_accuracy": 0.83984375,
+      "random_material_loss": 16.199999999999974,
+      "schedule_fingerprint": "8547c30fad993b0662ceec5dc683bec7f272db9bd6a6e54703fe1b99f1751153",
+      "seed": 52002
+    }
+  ],
+  "status": "QUALIFIED-DEVELOPMENT-HIDDEN-APERIODIC-FEEDBACK-IDENTIFIABILITY"
+}

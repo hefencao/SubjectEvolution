@@ -258,3 +258,11 @@ SG-16 不直接重跑 de-novo value selection，而先关闭 SG-15 暴露的 opp
 随后冻结 8 个全新 formal seeds 与 `>=1.25×` birth/season-REPRODUCE leverage、intact reproduction learned bias `>0`、write-cut=`0`、required=`7/8` 的资格门。formal 最终 `8/8` source 通过：accepted births 与 season-REPRODUCE attempts intact/cut 比=`1.3472～2.3286×`；intact reproduction learned bias=`0.1196～0.1665`，write-cut 全为 `0`。正式状态：`QUALIFIED-SEASONAL-REPRODUCTION-OPPORTUNITY-SELECTION-LEVERAGE`。
 
 合法结论仅为：**不改 feedback/plasticity 学习规则时，只要普通 reproduction eligibility 变成真正会错过的短生态机会，REPRODUCE preference 就可以对 accepted offspring 产生实质因果杠杆。** 这把 SG-15 的 reproduction 失败类定位到 opportunity identifiability，而不是 feedback learner。它仍不资格 de-novo reproduction value、joint acquisition+reproduction value system、context-general value 或 designer reward。下一门应复用同一冻结 opportunity fixture，让 readout ownership/sign 再次从 neutral founder + ordinary mutation + lifecycle selection 形成。
+
+### 2026-08-16：恢复 evolved-value 主线；SG-52 hidden-aperiodic catalytic identifiability
+
+- 科学状态纠正：SG-44 只关闭 **controlled-value attribution component**，完整原始分层归因显化实验仍缺 long-run evolved-value integration。`VAL-01` 重新 ACTIVE；SG-51/PRED-GEN-TOPO 表示边界证据保留但阶段重新 PARKED。
+- 旧催化证据重新审计：CAT-S1/W0R 已证明 ordinary custody/material/lifecycle 的客观 tradeoff；CAT-W1A 证明 same-tick observable cue 可被 inherited memoryless classifier shortcut；F1-v17 固定64-cycle latent epoch已正式 negative且不得通过 epoch/contest/density/horizon rescue。
+- SG-52A 新 identifiability owner：source-specific hidden aperiodic persistent regime，high/low总暴露50/50；hidden seed/hash/current draw不进入主体，过去 ordinary contest consequence可用于推断；quiet段 ordinary contained maintenance惩罚 always-contained，high-contest段 ordinary loss惩罚 always-exposed；REST/SIGNAL recoding交叉。
+- SG-52A v1 development 原样冻结为 `INVALIDATED-OVERSTRONG-POSTHOC-CLOCK-FIT-GATE`：observer 事后对完整512-episode未来序列拟合任意 `tick mod p<=96` lookup，在seed52002达到0.8398，超出0.80门；该权限并非主体拥有。physical/feedback结果不被重解释。
+- SG-52A v2 只修 shortcut-control 权限：post-hoc best-period fit降为描述，hard control改为结果前固定 `clock-64` absolute-tick policy。2/2 development source全部方向门通过；feedback-history regime match≈0.91/0.93，明显高于clock≈0.453，并同时减少random/exposed材料损失与always-contained维护成本；两种REST/SIGNAL recoding exact一致。下一步冻结独立8-source SG-52A formal，不先进入F1慢长程。
