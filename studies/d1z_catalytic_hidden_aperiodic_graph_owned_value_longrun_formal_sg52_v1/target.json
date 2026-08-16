@@ -1,0 +1,334 @@
+{
+  "birth_pair_wins_required": false,
+  "canonical_sha256": "fcc650487055e3b1631f2251158a63a3eef343c4dc04fffe27785fdc699ebc1a",
+  "checkpoint_interval_cycles": 128,
+  "contexts": {
+    "1093318494": {
+      "balanced_high_low": true,
+      "best_tick_periodic_accuracy_max_p96": 0.6328125,
+      "dwell_palette": [
+        32,
+        40,
+        48,
+        56,
+        72,
+        80,
+        88,
+        96
+      ],
+      "fingerprint": "e3b483d8d8315f7859c6460cad501875bcb2c03350451c85f366e786c0eb5f3e"
+    },
+    "1214636792": {
+      "balanced_high_low": true,
+      "best_tick_periodic_accuracy_max_p96": 0.6328125,
+      "dwell_palette": [
+        32,
+        40,
+        48,
+        56,
+        72,
+        80,
+        88,
+        96
+      ],
+      "fingerprint": "6161c50d85529143bde87829e094a2eb0b71a550dff924bbb0114b4eb6a5e7e4"
+    },
+    "1550105067": {
+      "balanced_high_low": true,
+      "best_tick_periodic_accuracy_max_p96": 0.6015625,
+      "dwell_palette": [
+        32,
+        40,
+        48,
+        56,
+        72,
+        80,
+        88,
+        96
+      ],
+      "fingerprint": "9ba5fc1df73f93d3337f55aa852da6c76ce1a6709e9a8ccaa9609379854e4cab"
+    },
+    "1620372511": {
+      "balanced_high_low": true,
+      "best_tick_periodic_accuracy_max_p96": 0.625,
+      "dwell_palette": [
+        32,
+        40,
+        48,
+        56,
+        72,
+        80,
+        88,
+        96
+      ],
+      "fingerprint": "04ea2d31aa2bc0fd7dbb88ae68126b3235d2fd1d45d01490cb617ca307c72568"
+    },
+    "1644652191": {
+      "balanced_high_low": true,
+      "best_tick_periodic_accuracy_max_p96": 0.625,
+      "dwell_palette": [
+        32,
+        40,
+        48,
+        56,
+        72,
+        80,
+        88,
+        96
+      ],
+      "fingerprint": "90858540c7e8c458c690ba3085a4f1725dd422fc3df91f0d9550c24a01620120"
+    },
+    "1906691164": {
+      "balanced_high_low": true,
+      "best_tick_periodic_accuracy_max_p96": 0.626953125,
+      "dwell_palette": [
+        32,
+        40,
+        48,
+        56,
+        72,
+        80,
+        88,
+        96
+      ],
+      "fingerprint": "2896d1c45b057363eb9ced76008d470fbe7dc14552bd3555fbad86716ba358f9"
+    },
+    "2142225185": {
+      "balanced_high_low": true,
+      "best_tick_periodic_accuracy_max_p96": 0.603515625,
+      "dwell_palette": [
+        32,
+        40,
+        48,
+        56,
+        72,
+        80,
+        88,
+        96
+      ],
+      "fingerprint": "4ab241be0357e5f92c375c9981f6a4e5d524c2a34be9f3ff2527dc3f0f681371"
+    },
+    "980968233": {
+      "balanced_high_low": true,
+      "best_tick_periodic_accuracy_max_p96": 0.6103515625,
+      "dwell_palette": [
+        32,
+        40,
+        48,
+        56,
+        72,
+        80,
+        88,
+        96
+      ],
+      "fingerprint": "74f7753127b979c3cd56a6af4a201b7f61fbdc9f188de3a3d8f119683c80ba84"
+    }
+  },
+  "criteria": {
+    "require_both_cohorts_ever_nonzero_value_locus": true,
+    "require_both_recodings_primary_lifecycle_positive": true,
+    "require_final_intact_nonzero_value_lineage": true,
+    "require_source_mean_context_adaptation_positive": true,
+    "required_source_count": 7
+  },
+  "expected_records": [
+    {
+      "recoding": "rest-contained",
+      "seed": 980968233
+    },
+    {
+      "recoding": "signal-contained",
+      "seed": 980968233
+    },
+    {
+      "recoding": "rest-contained",
+      "seed": 1644652191
+    },
+    {
+      "recoding": "signal-contained",
+      "seed": 1644652191
+    },
+    {
+      "recoding": "rest-contained",
+      "seed": 1620372511
+    },
+    {
+      "recoding": "signal-contained",
+      "seed": 1620372511
+    },
+    {
+      "recoding": "rest-contained",
+      "seed": 1550105067
+    },
+    {
+      "recoding": "signal-contained",
+      "seed": 1550105067
+    },
+    {
+      "recoding": "rest-contained",
+      "seed": 1906691164
+    },
+    {
+      "recoding": "signal-contained",
+      "seed": 1906691164
+    },
+    {
+      "recoding": "rest-contained",
+      "seed": 1093318494
+    },
+    {
+      "recoding": "signal-contained",
+      "seed": 1093318494
+    },
+    {
+      "recoding": "rest-contained",
+      "seed": 2142225185
+    },
+    {
+      "recoding": "signal-contained",
+      "seed": 2142225185
+    },
+    {
+      "recoding": "rest-contained",
+      "seed": 1214636792
+    },
+    {
+      "recoding": "signal-contained",
+      "seed": 1214636792
+    }
+  ],
+  "formal_evidence": true,
+  "parameters": {
+    "cycles": 1024,
+    "experience_density": 2,
+    "gate_max": 1.5,
+    "gate_min": -1.5,
+    "gate_mutation_std": 0.25,
+    "mutation_probability": 0.75,
+    "node_modulation_probability": 0.65,
+    "population_scale": 8,
+    "recodings": [
+      "rest-contained",
+      "signal-contained"
+    ],
+    "seeds": [
+      980968233,
+      1644652191,
+      1620372511,
+      1550105067,
+      1906691164,
+      1093318494,
+      2142225185,
+      1214636792
+    ]
+  },
+  "parent_authority": "737219d4e2a4d2574b4e31021ed1e9062a9a85dd",
+  "primary_lifecycle_fields": [
+    "intact_minus_cut_final_alive",
+    "intact_minus_cut_living_lineages",
+    "intact_minus_cut_cumulative_births",
+    "intact_minus_cut_final_alive_pair_wins"
+  ],
+  "result_baked_candidates": [],
+  "result_baked_coordinate_filter": [],
+  "result_baked_sign_or_effect_threshold": null,
+  "route_audit": {
+    "claim_boundary": "Independent formal replication of the SG-52H long-run endogenous graph-owned value-selection component only. Qualification requires new sources to reproduce mechanism health, ordinary hereditary value supply, positive intact-vs-write-cut primary lifecycle direction across both Action recodings, and positive source-mean hidden-context adaptation. It does not select any value coordinate/sign, does not require write-cut extinction, and does not close the original ThoughtEvent layered-attribution experiment until qualified evolved hereditary interpretation is reconnected to the SG-38/44 physical robbery chain with controlled value removed.",
+    "correct_action_enters_subject_path": false,
+    "designer_good_bad_fact_signs": false,
+    "feedback_ingress_structure_mutation": false,
+    "feedback_plasticity_structure_mutation": false,
+    "fixed_candidate_assay_continues": false,
+    "founder_value_locus": "all-zero-node-modulation-gates",
+    "generic_topology_mutation_families": [
+      "node_modulation_gate"
+    ],
+    "hidden_regime_enters_subject_path": false,
+    "hidden_world_owner": "SG-52A qualified balanced aperiodic persistent regime",
+    "main_experiment_gap": "evolved-value-integration-before-uncontrolled-physical-thought-attribution-rerun",
+    "objective_fact_coordinate_count": 21,
+    "objective_fact_coordinates": [
+      "objective_delta.energy",
+      "objective_delta.integrity",
+      "objective_delta.fertility",
+      "objective_delta.position_x",
+      "objective_delta.position_y",
+      "objective_delta.velocity_x",
+      "objective_delta.velocity_y",
+      "objective_delta.information_store",
+      "objective_delta.resource_store_0",
+      "objective_delta.resource_store_1",
+      "objective_delta.resource_store_2",
+      "objective_delta.resource_store_3",
+      "resolution_resource_delta.0",
+      "resolution_resource_delta.1",
+      "resolution_resource_delta.2",
+      "resolution_resource_delta.3",
+      "resolution_internal_resource_delta.0",
+      "resolution_internal_resource_delta.1",
+      "resolution_internal_resource_delta.2",
+      "resolution_internal_resource_delta.3",
+      "resolution_energy_cost"
+    ],
+    "observer_context_adaptation_enters_fitness": false,
+    "observer_value_locus_distribution_enters_fitness": false,
+    "ordinary_birth_inheritance": true,
+    "ordinary_lifecycle_selection": true,
+    "ordinary_lifetime_feedback_plasticity": true,
+    "ordinary_ongoing_birth_mutation": true,
+    "policy_genotype_mutation": false,
+    "schema": "se-sg52i-hidden-aperiodic-graph-owned-value-longrun-route-audit-v1",
+    "sg52g_candidate_identity_enters_fitness": false,
+    "sg52g_candidate_identity_enters_founder": false,
+    "sg52g_candidate_identity_enters_mutation": false,
+    "sg52g_candidate_space_absence_rejected": true,
+    "status": "ROUTE-FROZEN-INDEPENDENT-LONGRUN-ENDOGENOUS-VALUE-SELECTION-FORMAL",
+    "task_exposure_filter_applied": false,
+    "write_cut_control": "post-world-step acquired node/edge delta clear only"
+  },
+  "schema": "se-sg52i-hidden-aperiodic-graph-owned-value-longrun-target-v1",
+  "source_identity": [
+    {
+      "path": "src/se/experiments/catalytic_hidden_aperiodic_graph_owned_value_longrun_formal_sg52.py",
+      "sha256": "c41898c5db66654a737493628e37e38cfebf468264cd77fd31cb08226db0fb3e"
+    },
+    {
+      "path": "studies/d1z_catalytic_hidden_aperiodic_graph_owned_value_longrun_formal_sg52_v1/run_formal_resumable_processes.py",
+      "sha256": "54611a604de037c19cf453abbbd8e41140b3995c42bf436c52a6dbe19ce39165"
+    },
+    {
+      "path": "studies/d1z_catalytic_hidden_aperiodic_graph_owned_value_longrun_sg52_v1/target.json",
+      "sha256": "c71f1c9d18ac22f0582a67746519874cbb73cf7f7fe9c1096326e726b58b0542"
+    },
+    {
+      "path": "docs/results/SG52H_LONGRUN_ENDOGENOUS_VALUE_SELECTION_DEVELOPMENT.md",
+      "sha256": "b2c01554c6a0855e54e10e19bd469a780c5f284ab91c21ee7ecc04569bb1130c"
+    },
+    {
+      "path": "src/se/experiments/catalytic_hidden_aperiodic_graph_owned_value_longrun_sg52.py",
+      "sha256": "cede20466c99497d6db764f1efd821efa1e201a3450d51c9764e028762368208"
+    },
+    {
+      "path": "src/se/experiments/catalytic_hidden_aperiodic_graph_owned_value_locus_sg52.py",
+      "sha256": "bb857ace321a981ce2f99e0fc88c2c12897f424be65b7265e9c31f6e6e7a56d2"
+    },
+    {
+      "path": "src/se/experiments/catalytic_endogenous_value_hidden_aperiodic_sg52.py",
+      "sha256": "032d5b819b64478496dbbdd7bbd85e7674ee51b46e4c422856d1023d0ce194b8"
+    },
+    {
+      "path": "src/se/experiments/catalytic_feedback_network_incubation_f1_within_world_selection.py",
+      "sha256": "df9aeb37cb121c1ae9b50449473140f2356def8d67f2d1c297e956f6f8121518"
+    },
+    {
+      "path": "src/se/experiments/catalytic_feedback_network_incubation_f1_context_reversal.py",
+      "sha256": "4676d3f71e0c04a716ed0cbad2e33f85ec07f0c6e91283407afc6ec1315155d4"
+    },
+    {
+      "path": "src/se/subject_vm/lifecycle.py",
+      "sha256": "f30d5f19ad6be20d297675ac3b372dbd2c459cba64bb82f58afaee323a63c398"
+    }
+  ],
+  "stage": "SG-52I",
+  "write_cut_extinction_required": false
+}

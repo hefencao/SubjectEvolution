@@ -9,7 +9,7 @@
 - **VAL-01 / evolved-value integration：ACTIVE。** 原始 ThoughtEvent 分层归因物理主实验仍未关闭；SG-44 已资格 controlled-value distributed attribution，但 controlled value 尚未被演化形成的 value interpretation 替换。
 - **SG-52F graph-owned value-locus bridge 已冻结为 mixed integrated development。** 4/4 mechanism/mutation/living-locus 健康，但 integrated direction 仅 1/4 正；其职责已收口为 owner reachability，不再作为 selection 结果。
 - **SG-52G standing value-locus efficacy 已完成。** 28/28 records byte-exact 回收；24/28 hard-mechanism healthy，candidate 4 因 `resolution_internal_resource_delta.0` 在 frozen hidden world 无实际 plasticity exposure 而 4/4 mechanism fail，负结果保留。其余 panel 已出现多个 result-blind ordinary-mutation value genotypes 的跨 condition retained-learning lifecycle advantage；因此 graph-owned value-locus candidate-space absence 已被排除。
-- **SG-52H long-run endogenous value selection development 已完成并冻结为 positive replication-ready evidence。** 4/4 mechanism healthy；final alive / living lineages / cumulative births / final-alive pair-win direction 均为 4/4 `intact > write-cut`，context adaptation 3/4 positive、按 source 跨 recoding 均值 2/2 positive；write-cut 4/4 最终灭绝只作描述，不升格为 formal gate。下一阶段只允许 independent formal replication。
+- **SG-52H long-run endogenous value selection development 已完成并冻结为 positive replication-ready evidence。** 4/4 mechanism healthy；final alive / living lineages / cumulative births / final-alive pair-win direction 均为 4/4 `intact > write-cut`，context adaptation 3/4 positive、按 source 跨 recoding 均值 2/2 positive；write-cut 4/4 最终灭绝只作描述，不升格为 formal gate。下一阶段 SG-52I independent formal replication 已结果前冻结为 FORMAL-READY。
 - **PRED / GEN / TOPO：PARKED。** SG-51 的 direct Action-binding boundary 保留为未来设计约束；在 evolved-value integration 关闭且原始物理 ThoughtEvent attribution chain 无 controlled value 重跑前，不启动 prediction/generalization/topology 新层。
 - 主实验 authority：`docs/迭代/v0.193_思维链分层归因主实验链路.md`；统一能力重新对齐：`docs/迭代/v0.193_主体图统一能力实验重新对齐.md`。
 
@@ -44,7 +44,7 @@
 ## 5. 下一允许动作
 
 1. SG-52G candidate-space diagnostic 与 SG-52H development 均已冻结；不得继续 fixed-candidate/garden/coordinate 筛选。
-2. **结果前预注册并运行 SG-52I independent long-run formal replication。** formal 必须复用 SG-52H 的 512 founders、1024 cycles、21 Objective-Fact value locus、hidden-aperiodic physics、mutation incidence/scale、intact/write-cut treatment；只换全新 formal source seeds。
+2. **运行已结果前冻结的 SG-52I independent long-run formal replication。** formal 复用 SG-52H 的 512 founders、1024 cycles、21 Objective-Fact value locus、hidden-aperiodic physics、mutation incidence/scale、intact/write-cut treatment；只换 8 个全新 formal source seeds，并跨两种 Action recoding 共形成 16 records。
 3. formal gate 不使用 SG-52H 的具体 effect size，也不要求 write-cut 灭绝；只资格 mechanism、ordinary hereditary value supply、跨 recoding primary lifecycle direction 与 source-level hidden-context adaptation direction。
 4. 只有 independent formal 真正资格化 endogenous value selection 后，才把 evolved hereditary interpretation 接回 SG-38/44 同一抢夺—失去—重遇物理链，并在 **无 controlled value** 条件下重跑原始 ThoughtEvent 分层归因主实验。
 5. 第 4 步关闭前，PRED / GEN / TOPO 继续 PARKED。
@@ -63,7 +63,7 @@ SubjectEvolution
 │       ├── [FROZEN-MIXED] SG-52F graph-owned value-locus integrated bridge
 │       ├── [FROZEN-DIAGNOSTIC] SG-52G standing value-locus efficacy (candidate-space absence rejected)
 │       ├── [DONE-DEVELOPMENT] SG-52H long-run endogenous graph-owned value selection (4/4 primary lifecycle direction positive)
-│       └── [NEXT] SG-52I independent long-run formal replication
+│       └── [FORMAL-READY] SG-52I independent long-run formal replication (8 fresh sources × 2 recodings = 16 records)
 ├── [BRANCH-EXP]
 │   └── historical branch experiments frozen in result/history ledgers；不得替代当前主线
 ├── [PARAM-EXP]
@@ -74,7 +74,7 @@ SubjectEvolution
 │   ├── graph-owned value locus / feedback plasticity / ThoughtEvent assets retained
 │   └── PRED / GEN / TOPO PARKED until evolved-value integration closes
 ├── [ENGINEERING]
-│   └── SG-52H long-run resumable/checkpoint owner retained；SG-52I formal runner pending；shared runtime unchanged
+│   └── SG-52H long-run resumable/checkpoint owner retained；SG-52I 16-record formal resumable runner / SHA-bound target ready；shared runtime unchanged
 └── [DOC-GOV]
     └── PROJECT_STATUS 从历史结果账本收口为 current-state owner；旧全文归档到 history/v0.193
 ```
