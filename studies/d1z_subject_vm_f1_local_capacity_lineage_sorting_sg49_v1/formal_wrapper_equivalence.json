@@ -1,0 +1,8 @@
+{
+  "schema": "se-sg49-formal-wrapper-equivalence-v1",
+  "trait_record_exact": true,
+  "ecology_world_projection_exact": true,
+  "trait_key": "48001/v0/identity/48101",
+  "ecology_key": "48001/identity/49301",
+  "note": "Formal wrapper reuses frozen SG-48 trait world exactly and frozen SG-49 ecology world exactly after excluding observer-only trait payload/formal binding fields."
+}
