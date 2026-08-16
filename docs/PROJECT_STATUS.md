@@ -50,7 +50,7 @@
 1. SG-52I 原 formal verdict 以 `INVALID-ASSESSOR-RECODING-BUG` 冻结；posthoc corrected 1/8 只作诊断，不修改 frozen target/source，也不重新定义 formal 成功。
 2. **停止继续 SG-52 hidden-proxy rescue。** 不调 context gate、hidden dwell、contest/cost/horizon、learning rate，不再加 candidate/garden/coordinate 筛选。
 3. **SG-53 已冻结为 value-carrier-null integration boundary。** 不改变 SG-38/44 attribution owner：4 个 result-blind identity donor 的固定 `resolution_resource_delta.0` gate 恰好全为0，所以96条 physical treatment没有携带 evolved value；该结果不作为 ThoughtEvent attribution negative。
-4. **下一步改为复用 SG-14 已资格的 aligned value-selection owner。** SG-14 的 preregistered useful readout本就包含 `resolution_resource_delta[0]`；fresh selection 后必须按 identity hash 固定抽样 final living donor panel，禁止按 gate sign/magnitude、fitness、useful-score或 physical outcome筛 donor，抽到 zero gate 也保留。随后仍只把固定 resource0 hereditary scalar 接到原 SG-38/44 physical chain。
+4. **SG-54 已 result-before 冻结为 DEVELOPMENT-READY。** target `391b440be46f8c1efb14915f8e3ed576785192b231de5ca4abc2e7fbd243772c`；fresh SG-14 source `54001/54002`，每 source 按 `sha256(SG54-DONOR|seed|entity_id)` 对 final alive 做 identity-only 排序取8 donor；zero gate不替换。每 donor 只映射固定 resource0 hereditary scalar，跑4个 evolved arms×2 worlds×2 physical recodings；zero/controlled fixture按 source/world/recoding共享，共272条 physical records。development无 positive threshold。
 5. evolved-value physical integration 关闭前，PRED / GEN / TOPO 继续 PARKED。
 
 ## 6. 类型化任务进度树
@@ -69,7 +69,7 @@ SubjectEvolution
 │       ├── [FROZEN-DEVELOPMENT] SG-52H long-run lifecycle component (4/4 primary positive; context observer erratum)
 │       ├── [FROZEN-INVALID-FORMAL] SG-52I (16/16 records; legacy recoding observer invalid; corrected diagnostic 1/8)
 │       ├── [FROZEN-BOUNDARY] SG-53 direct integration (4/4 selection + 96/96 physical; all fixed-owner donors zero)
-│       └── [NEXT] SG-54 SG-14-owned resource0 → original physical ThoughtEvent integration
+│       └── [DEVELOPMENT-READY] SG-54 SG-14-owned resource0 → original physical ThoughtEvent integration (2 selection + 272 physical)
 ├── [BRANCH-EXP]
 │   └── historical branch experiments frozen in result/history ledgers；不得替代当前主线
 ├── [PARAM-EXP]
