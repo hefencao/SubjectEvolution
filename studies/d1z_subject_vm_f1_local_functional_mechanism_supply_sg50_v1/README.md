@@ -22,4 +22,3 @@ Formal keeps the exact SG-50 subject paths and uses eight independent source/tra
 ## Formal target frozen
 
 Eight new independent source/trait/ecology triplets are frozen in `protocols/targets/subject_vm_f1_local_functional_mechanism_supply_sg50_v1.json`, for 144 records.  The target binds the formal/development sources, frozen SG-50 development report and diagnosis, route audit, SG-49 assessment, and wrapper-equivalence evidence.  Formal is the only next scientific action; ordinary structural mutation remains disabled.
-
