@@ -7,7 +7,8 @@
 ## 1. 当前科学主线
 
 - **VAL-01 / evolved-value integration：ACTIVE。** 原始 ThoughtEvent 分层归因物理主实验仍未关闭；SG-44 已资格 controlled-value distributed attribution，但 controlled value 尚未被演化形成的 value interpretation 替换。
-- **当前阶段门：SG-52F graph-owned value-locus bridge，DEVELOPMENT-READY。** 目标不是再寻找“更好的 broad F1 structure”，而是把已资格的 graph-owned Objective-Fact value-readout owner 接入 SG-52A hidden-aperiodic catalytic world。
+- **SG-52F graph-owned value-locus bridge 已冻结为 mixed integrated development。** 4/4 mechanism/mutation/living-locus 健康，但 intact-minus-write-cut context adaptation 与 lifecycle direction 仅 1/4 正；ongoing mutation 使固定 value genotype efficacy 与 mutation/drift 混合，故不得直接升 formal 或判 candidate-space absence。
+- **当前阶段门：SG-52G standing value-locus matched-pair efficacy，DESIGNING。** 下一步先固定 outcome-free standing value panel、pair 内复制同 genotype、evaluation 关闭后续 structural mutation，再跨 hidden schedule / REST-SIGNAL recoding 判断 fixed hereditary value interpretation 的 retained-learning efficacy。
 - **PRED / GEN / TOPO：PARKED。** SG-51 的 direct Action-binding boundary 保留为未来设计约束；在 evolved-value integration 关闭且原始物理 ThoughtEvent attribution chain 无 controlled value 重跑前，不启动 prediction/generalization/topology 新层。
 - 主实验 authority：`docs/迭代/v0.193_思维链分层归因主实验链路.md`；统一能力重新对齐：`docs/迭代/v0.193_主体图统一能力实验重新对齐.md`。
 
@@ -30,22 +31,21 @@
 - SG-52D/E 的 **broad F1 structure + `mean-expressed-v1`** 不是 SG-30/38/44 controlled-value 使用的 graph-owned `node_modulation_gate` owner。继续围绕 broad F1 structure 加 garden / 扩 panel 会偏离 evolved-value integration，因此该路线在 SG-52E 后停止。
 - 所有 negative formal/development boundary 保留；不得调 gate、source、hidden dwell、contest/cost/horizon、learning rate、Action surface 或 candidate panel 去“救”既有结果。
 
-## 4. SG-52F 冻结 development target
+## 4. SG-52F 冻结结果与 SG-52G 设计边界
 
-- **world：** 复用 SG-52A hidden-aperiodic ordinary physical schedule 与 SG-52B/F1 shared-world intact/write-cut causal control；2 个 source seed × REST/SIGNAL 两种物理 recoding，共 4 个 512-cycle records。
-- **founder：** 8 个 Action output nodes 对称；全部 21 个非 Action Objective-Fact 坐标按位置一对一进入 feedback nodes；founder `node_modulation_gate` 全为 0。Objective-Fact 只是客观事实，不被实验者赋 good/bad sign。
-- **ordinary hereditary variation：** 只允许既有 graph-owned `node_modulation_gate` locus 做 birth mutation；policy genotype、feedback-ingress/plasticity structure、routing/operator/phase/edge 等结构变异关闭。mutation incidence/scale 复用既有已资格 owner，不用 SG-52E outcome 反调。
-- **learning：** 使用与 physical attribution 同 owner 的 `fact-causal-node-gated-readout-v1`；ordinary sampled-policy causal **node** eligibility 驱动 lifetime learned delta。SG-52F 刻意无 expressed edges，因此本 study 的 causal health gate 检查 causal node marks，而不是继承 F1 的 causal-edge raw gate。
-- **selection / observer 边界：** 不把 observer trait、garden identity、hidden regime、正确 Action、正确 fact 或人工 value 写入 policy/feedback/mutation/birth/death/fitness。development 本身不设置 selection-positive 资格门；4/4 冻结后才诊断 mutation supply、living value-locus、context adaptation 与 lifecycle sorting。
-- 一条 512-cycle 远端 preflight 在执行窗内未形成原子 record，**不构成科学证据且不得 partial resume**。短 ordinary-runtime / controlled-path smoke 只确认 32-node、21-fact ingress 与 graph-owned node-local plasticity 执行路径可运行。
+- SG-52F user-local 4/4 已由 frozen assembler 独立重组 byte-exact，canonical identity 正确；4/4 mechanism healthy、4/4 ordinary modulation mutation supply、4/4 至少一 treatment cohort 有 living nonzero value locus。
+- integrated direction 不稳定：intact-minus-cut context adaptation / final alive / living lineages / cumulative births 均仅 **1/4** 为正；因此不能升 formal。
+- 该结果也不是 candidate-space negative：SG-52F 在 evaluation 内持续 ordinary value-locus birth mutation，故 cohort outcome 同时混合 fixed genotype efficacy、后续 mutation/drift 与 retained-learning treatment。
+- SG-52G 只允许做 owner-aligned isolation：同一 result-blind standing `node_modulation_gate` panel 在 world outcome 前生成；每个 genotype 复制到 exact intact/write-cut pair；evaluation structural mutation 全关；同一 panel 跨两个新 hidden schedules 与 REST/SIGNAL recoding；pair-local observer 不进入 fitness。
+- 不改 SG-52A hidden schedule family、contest/maintenance physics、21 Objective-Fact coverage、8-Action surface、mutation incidence/scale 或 feedback-plasticity learning rates；不得根据 SG-52F sign 调参。
 
 ## 5. 下一允许动作
 
-1. 用户本地从**空 output root**完成 SG-52F 4/4 fresh-process development；partial 目录不得 resume 成 evidence。
-2. 回收后先由冻结 assembler 独立重组并做 byte/canonical identity 检查，再冻结 development negative/positive/boundary；不得先改 gate。
-3. 若 ordinary neutral-founder value locus 根本没有 mutation/living supply，先定位 mutation/exposure owner；若 supply 存在但 adaptation/lifecycle sorting 不稳定，再区分 training distribution、selection pressure、environment interaction 与 identifiability，不机械加 selector/threshold。
-4. 只有独立 replicated formal 关闭 evolved-value bridge 后，才把演化形成的 value interpretation 接回 SG-38/44 同一抢夺—失去—重遇物理链，并在 **无 controlled value** 条件下重跑原始 ThoughtEvent 分层归因主实验。
-5. 在第 4 步关闭前，PRED/GEN/TOPO 继续 PARKED。
+1. 冻结 SG-52F evidence / diagnosis；不得把 3/4 negative 解释成 value candidate-space absence。
+2. 结果前实现并冻结 SG-52G standing-value matched-pair development；evaluation 内关闭 structural mutation，并保留 pair-local exposure/adaptation/lifecycle observer。
+3. SG-52G 回收后先独立 assemble；若 outcome-free standing panel 中存在跨 recoding / hidden schedule 保持方向的 mechanism-evaluable beneficial value genotypes，再进入 ordinary lifecycle selection leverage；若没有，先定位 value interpretation candidate efficacy，而不是扩大环境或加 selector。
+4. 只有独立 replicated evolved-value bridge 关闭后，才把演化形成的 value interpretation 接回 SG-38/44 同一抢夺—失去—重遇物理链，并在 **无 controlled value** 条件下重跑原始 ThoughtEvent 分层归因主实验。
+5. 第 4 步关闭前，PRED / GEN / TOPO 继续 PARKED。
 
 ## 6. 类型化任务进度树
 
@@ -58,7 +58,8 @@ SubjectEvolution
 │       ├── [DONE-DIAGNOSTIC] SG-52C feedback-ingress causal contribution
 │       ├── [FROZEN-NEGATIVE] SG-52D per-source candidate reachability
 │       ├── [FROZEN-BOUNDARY] SG-52E stable broad-structure trait not identified
-│       └── [DEVELOPMENT-READY] SG-52F graph-owned value-locus bridge
+│       ├── [FROZEN-MIXED] SG-52F graph-owned value-locus integrated bridge
+│       └── [DESIGNING] SG-52G standing value-locus matched-pair efficacy
 ├── [BRANCH-EXP]
 │   └── historical branch experiments frozen in result/history ledgers；不得替代当前主线
 ├── [PARAM-EXP]
@@ -69,7 +70,7 @@ SubjectEvolution
 │   ├── graph-owned value locus / feedback plasticity / ThoughtEvent assets retained
 │   └── PRED / GEN / TOPO PARKED until evolved-value integration closes
 ├── [ENGINEERING]
-│   └── SG-52F fresh-process runner + study-local causal-node health gate；shared runtime unchanged
+│   └── SG-52G standing-value pair observer / fresh-process runner pending；shared runtime unchanged
 └── [DOC-GOV]
     └── PROJECT_STATUS 从历史结果账本收口为 current-state owner；旧全文归档到 history/v0.193
 ```

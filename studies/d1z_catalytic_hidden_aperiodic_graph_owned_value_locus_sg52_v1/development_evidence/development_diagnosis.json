@@ -1,0 +1,85 @@
+{
+  "canonical_sha256": "619d0f3d3bcdd1e1d3232c9a045d444e46e64d4cb098144e678e68d56e719120",
+  "forbidden": [
+    "promote SG-52F directly to formal",
+    "tune hidden schedule, contest cost, Action recoding, fact coordinates, learning rate, mutation rate or gate scale from this result",
+    "interpret cohort-level negative direction as candidate-space absence",
+    "add a selector or observer-derived fitness label"
+  ],
+  "independent_reassembly_byte_exact": true,
+  "living_value_locus_records": 4,
+  "mechanism_healthy_records": 4,
+  "mutation_supply_records": 4,
+  "next_legal_action": "Freeze an outcome-free graph-owned value-locus standing panel before world exposure, copy each standing genotype to exact intact/write-cut matched pairs, disable further structural mutation during evaluation, and cross the same panel over independent hidden schedules and REST/SIGNAL recodings. Record pair-local learning exposure, context adaptation, births and survival observer-only.",
+  "positive_context_adaptation_records": 1,
+  "positive_cumulative_birth_records": 1,
+  "positive_final_alive_records": 1,
+  "positive_living_lineage_records": 1,
+  "record_count": 4,
+  "records": [
+    {
+      "intact_final_alive": 38,
+      "intact_living_value_subjects": 38,
+      "intact_minus_cut_context_adaptation": 0.011806307547162498,
+      "intact_minus_cut_cumulative_births": 83,
+      "intact_minus_cut_final_alive": 38,
+      "intact_minus_cut_living_lineages": 1,
+      "mechanism_healthy": true,
+      "node_modulation_mutations": 61,
+      "recoding": "rest-contained",
+      "seed": 52401,
+      "write_cut_final_alive": 0,
+      "write_cut_living_value_subjects": 0
+    },
+    {
+      "intact_final_alive": 0,
+      "intact_living_value_subjects": 0,
+      "intact_minus_cut_context_adaptation": -0.03442327882268692,
+      "intact_minus_cut_cumulative_births": -20,
+      "intact_minus_cut_final_alive": -10,
+      "intact_minus_cut_living_lineages": -1,
+      "mechanism_healthy": true,
+      "node_modulation_mutations": 23,
+      "recoding": "signal-contained",
+      "seed": 52401,
+      "write_cut_final_alive": 10,
+      "write_cut_living_value_subjects": 9
+    },
+    {
+      "intact_final_alive": 0,
+      "intact_living_value_subjects": 0,
+      "intact_minus_cut_context_adaptation": -0.04936110219655088,
+      "intact_minus_cut_cumulative_births": -13,
+      "intact_minus_cut_final_alive": -7,
+      "intact_minus_cut_living_lineages": -1,
+      "mechanism_healthy": true,
+      "node_modulation_mutations": 29,
+      "recoding": "rest-contained",
+      "seed": 52402,
+      "write_cut_final_alive": 7,
+      "write_cut_living_value_subjects": 6
+    },
+    {
+      "intact_final_alive": 0,
+      "intact_living_value_subjects": 0,
+      "intact_minus_cut_context_adaptation": -0.006226202115277357,
+      "intact_minus_cut_cumulative_births": -17,
+      "intact_minus_cut_final_alive": -6,
+      "intact_minus_cut_living_lineages": -1,
+      "mechanism_healthy": true,
+      "node_modulation_mutations": 35,
+      "recoding": "signal-contained",
+      "seed": 52402,
+      "write_cut_final_alive": 6,
+      "write_cut_living_value_subjects": 5
+    }
+  ],
+  "root_cause_boundary": [
+    "mutation supply absence is rejected for this panel",
+    "living graph-owned value-locus absence is rejected for this panel",
+    "retained lifetime learning does not show a stable positive integrated direction: intact-minus-cut context adaptation and lifecycle direction are positive in only one of four records",
+    "because value-locus mutation continues during ecological evaluation, cohort-level intact/write-cut outcomes do not identify whether a fixed hereditary value interpretation is beneficial; genotype efficacy, ongoing mutation/drift, and treatment are mixed"
+  ],
+  "schema": "se-sg52f-graph-owned-value-locus-development-diagnosis-v1",
+  "status": "DEVELOPMENT-INTEGRATED-VALUE-LOCUS-DIRECTION-MIXED-STANDING-EFFICACY-UNRESOLVED"
+}
