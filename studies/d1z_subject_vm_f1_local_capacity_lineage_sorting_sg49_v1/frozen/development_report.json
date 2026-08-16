@@ -1,0 +1,158 @@
+{
+  "schema": "se-subject-vm-f1-local-capacity-lineage-sorting-sg49-development-v1",
+  "stage": "SG-49",
+  "status": "DEVELOPMENT-COMPLETE-NO-SELECTION-QUALIFICATION",
+  "parameters": {
+    "sources": [
+      [
+        48001,
+        49301
+      ],
+      [
+        48002,
+        49302
+      ]
+    ],
+    "founders": 64,
+    "max_entities": 192,
+    "cycles": 128,
+    "variant_count": 4,
+    "experience_density": 2,
+    "thought_capacity": 16,
+    "thought_retention_ticks": 8,
+    "token_port": 0
+  },
+  "route_audit": {
+    "schema": "se-subject-vm-f1-local-capacity-lineage-sorting-route-audit-sg49-v1",
+    "status": "ROUTE-AUTHORIZED-F1-LOCAL-STANDING-TRAIT-LINEAGE-SORTING-DEVELOPMENT",
+    "trait_source": "SG-48 frozen same-scaffold common-garden observer",
+    "all_standing_variants_enter_ecology": true,
+    "filters_unhealthy_variants": false,
+    "trait_subject_visible": false,
+    "trait_policy_consumer": false,
+    "trait_feedback_consumer": false,
+    "trait_birth_death_consumer": false,
+    "trait_mutation_consumer": false,
+    "trait_fitness_consumer": false,
+    "continuous_uplift_interpreted_only_when_common_garden_mechanism_healthy": true,
+    "new_structural_mutation_during_sorting": false,
+    "lifetime_plasticity_enabled": true,
+    "prediction_generalization_topology_layer_added": false,
+    "selection_qualification_authorized": false
+  },
+  "source_count": 2,
+  "record_count": 4,
+  "sources": [
+    {
+      "source_seed": 48001,
+      "ecology_seed": 49301,
+      "mechanism_capable_variants": [
+        0,
+        1
+      ],
+      "mechanism_incapable_variants": [
+        2,
+        3
+      ],
+      "identity_final_alive_by_variant": [
+        4,
+        10,
+        2,
+        0
+      ],
+      "zero_final_alive_by_variant": [
+        2,
+        3,
+        3,
+        2
+      ],
+      "identity_alive_change_by_variant": [
+        -12.0,
+        -6.0,
+        -14.0,
+        -16.0
+      ],
+      "zero_alive_change_by_variant": [
+        -14.0,
+        -13.0,
+        -13.0,
+        -14.0
+      ],
+      "identity_minus_zero_alive_change_by_variant": [
+        2.0,
+        7.0,
+        -1.0,
+        -2.0
+      ],
+      "mechanism_capability_sorting": {
+        "identity_mean_change_capable_minus_incapable": 6.0,
+        "zero_mean_change_capable_minus_incapable": 0.0,
+        "thought_specific_capable_sorting_uplift": 6.0
+      },
+      "healthy_variant_uplift_order": {
+        "concordant_pairs": 1,
+        "discordant_pairs": 0,
+        "tied_or_uninformative_pairs": 0,
+        "signed_pair_concordance": 1.0
+      },
+      "mechanism_healthy_worlds": true
+    },
+    {
+      "source_seed": 48002,
+      "ecology_seed": 49302,
+      "mechanism_capable_variants": [
+        0,
+        1
+      ],
+      "mechanism_incapable_variants": [
+        2,
+        3
+      ],
+      "identity_final_alive_by_variant": [
+        2,
+        4,
+        5,
+        0
+      ],
+      "zero_final_alive_by_variant": [
+        4,
+        1,
+        6,
+        2
+      ],
+      "identity_alive_change_by_variant": [
+        -14.0,
+        -12.0,
+        -11.0,
+        -16.0
+      ],
+      "zero_alive_change_by_variant": [
+        -12.0,
+        -15.0,
+        -10.0,
+        -14.0
+      ],
+      "identity_minus_zero_alive_change_by_variant": [
+        -2.0,
+        3.0,
+        -1.0,
+        -2.0
+      ],
+      "mechanism_capability_sorting": {
+        "identity_mean_change_capable_minus_incapable": 0.5,
+        "zero_mean_change_capable_minus_incapable": -1.5,
+        "thought_specific_capable_sorting_uplift": 2.0
+      },
+      "healthy_variant_uplift_order": {
+        "concordant_pairs": 0,
+        "discordant_pairs": 1,
+        "tied_or_uninformative_pairs": 0,
+        "signed_pair_concordance": -1.0
+      },
+      "mechanism_healthy_worlds": true
+    }
+  ],
+  "selection_qualification": false,
+  "claim_boundary": "observer-only F1-local standing-trait lineage-sorting development; no trait enters fitness and no formal ecological selection qualification",
+  "record_digest": "c9b36c531fe474e2e427e4d9d9cbf81b3ceb67b6ec9e609ee58b57bb93d11554"
+}

@@ -34,3 +34,13 @@ def test_sg49_reuses_frozen_f1_density_material_flux_owner():
     fp=Parameters().f1(); fp.validate()
     assert fp.founders == 64 and fp.max_entities == 192 and fp.cycles == 128
     assert fp.experience_density_multiplier == 2
+
+
+def test_sg49_frozen_development_keeps_continuous_rank_descriptive():
+    report=json.loads(Path("studies/d1z_subject_vm_f1_local_capacity_lineage_sorting_sg49_v1/frozen/development_report.json").read_text(encoding="utf-8"))
+    assert report["record_count"] == 4
+    assert report["selection_qualification"] is False
+    uplifts=[row["mechanism_capability_sorting"]["thought_specific_capable_sorting_uplift"] for row in report["sources"]]
+    assert all(value > 0 for value in uplifts)
+    fine=[row["healthy_variant_uplift_order"]["signed_pair_concordance"] for row in report["sources"]]
+    assert fine == [1.0,-1.0]

@@ -11,3 +11,7 @@ Development is descriptive only.  It asks whether standing-trait lineage sorting
 ## prereg fixture correction before any world result
 
 The first smoke attempt was rejected by frozen F1 parameter validation before Simulation construction because a study-local parameter helper increased object density without applying F1-v17's coupled material-flux formula.  No world result was produced.  SG-49 now calls the exact SG-48/F1-v17 `_parameters()` scale owner; no seed, cycle, density or ecological budget is newly chosen.
+
+## development result
+
+Both development sources show positive Thought-specific lineage sorting of the preregistered binary `mechanism_capable` trait (`+6.0`, `+2.0` alive-change contrast relative to zero-content).  Fine-grained uplift ordering among the two healthy variants per source is mixed (`+1`, `-1`) and is not promoted to a selection target.  Formal, if run, may test only replicated sorting of the binary mechanism-capability trait; the continuous common-garden value remains descriptive.
