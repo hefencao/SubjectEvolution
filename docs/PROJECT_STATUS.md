@@ -8,7 +8,7 @@
 
 - **VAL-01 / evolved-value integration：ACTIVE。** 原始 ThoughtEvent 分层归因物理主实验仍未关闭；SG-44 已资格 controlled-value distributed attribution，但 controlled value 尚未被演化形成的 value interpretation 替换。
 - **SG-52F graph-owned value-locus bridge 已冻结为 mixed integrated development。** 4/4 mechanism/mutation/living-locus 健康，但 intact-minus-write-cut context adaptation 与 lifecycle direction 仅 1/4 正；ongoing mutation 使固定 value genotype efficacy 与 mutation/drift 混合，故不得直接升 formal 或判 candidate-space absence。
-- **当前阶段门：SG-52G standing value-locus matched-pair efficacy，DESIGNING。** 下一步先固定 outcome-free standing value panel、pair 内复制同 genotype、evaluation 关闭后续 structural mutation，再跨 hidden schedule / REST-SIGNAL recoding 判断 fixed hereditary value interpretation 的 retained-learning efficacy。
+- **当前阶段门：SG-52G standing value-locus matched-pair efficacy，DEVELOPMENT-READY。** 已冻结 32-proposal result-blind panel（SHA `2aeb8b8b…ceff9`）；其中 7 个 proposal 仅按 pre-world fact-causal owner 资格进入 efficacy assay。每个 active genotype 独立占一个 shared world 并复制到 32 个 exact intact/write-cut pairs，跨 2 个新 hidden schedules × REST/SIGNAL recoding，共 28 records；evaluation structural mutation 全关。
 - **PRED / GEN / TOPO：PARKED。** SG-51 的 direct Action-binding boundary 保留为未来设计约束；在 evolved-value integration 关闭且原始物理 ThoughtEvent attribution chain 无 controlled value 重跑前，不启动 prediction/generalization/topology 新层。
 - 主实验 authority：`docs/迭代/v0.193_思维链分层归因主实验链路.md`；统一能力重新对齐：`docs/迭代/v0.193_主体图统一能力实验重新对齐.md`。
 
@@ -36,13 +36,13 @@
 - SG-52F user-local 4/4 已由 frozen assembler 独立重组 byte-exact，canonical identity 正确；4/4 mechanism healthy、4/4 ordinary modulation mutation supply、4/4 至少一 treatment cohort 有 living nonzero value locus。
 - integrated direction 不稳定：intact-minus-cut context adaptation / final alive / living lineages / cumulative births 均仅 **1/4** 为正；因此不能升 formal。
 - 该结果也不是 candidate-space negative：SG-52F 在 evaluation 内持续 ordinary value-locus birth mutation，故 cohort outcome 同时混合 fixed genotype efficacy、后续 mutation/drift 与 retained-learning treatment。
-- SG-52G 只允许做 owner-aligned isolation：同一 result-blind standing `node_modulation_gate` panel 在 world outcome 前生成；每个 genotype 复制到 exact intact/write-cut pair；evaluation structural mutation 全关；同一 panel 跨两个新 hidden schedules 与 REST/SIGNAL recoding；pair-local observer 不进入 fitness。
+- SG-52G 只允许做 owner-aligned isolation：完整 32-proposal panel 在 world outcome 前由 generic birth-mutation kernel 的 experiment initializer 生成并 SHA 冻结；helper 不是 ordinary lifecycle birth、也不施加 mutation cost。仅 pre-world fact-causal readout 可参与的 7 个 genotype 进入 efficacy assay，其余 25 个保留在 supply audit；每个 active genotype 独立 shared world、复制到 32 个 exact intact/write-cut pairs；evaluation structural mutation 全关；跨两个新 hidden schedules 与 REST/SIGNAL recoding；pair-local observer 不进入 fitness。
 - 不改 SG-52A hidden schedule family、contest/maintenance physics、21 Objective-Fact coverage、8-Action surface、mutation incidence/scale 或 feedback-plasticity learning rates；不得根据 SG-52F sign 调参。
 
 ## 5. 下一允许动作
 
 1. 冻结 SG-52F evidence / diagnosis；不得把 3/4 negative 解释成 value candidate-space absence。
-2. 结果前实现并冻结 SG-52G standing-value matched-pair development；evaluation 内关闭 structural mutation，并保留 pair-local exposure/adaptation/lifecycle observer。
+2. **已完成结果前冻结：** SG-52G standing-value matched-pair development target/runner/candidate-panel audit 已实现；下一步只允许 fresh-process 跑完整 28/28，本地 output 不得 partial resume。
 3. SG-52G 回收后先独立 assemble；若 outcome-free standing panel 中存在跨 recoding / hidden schedule 保持方向的 mechanism-evaluable beneficial value genotypes，再进入 ordinary lifecycle selection leverage；若没有，先定位 value interpretation candidate efficacy，而不是扩大环境或加 selector。
 4. 只有独立 replicated evolved-value bridge 关闭后，才把演化形成的 value interpretation 接回 SG-38/44 同一抢夺—失去—重遇物理链，并在 **无 controlled value** 条件下重跑原始 ThoughtEvent 分层归因主实验。
 5. 第 4 步关闭前，PRED / GEN / TOPO 继续 PARKED。
@@ -59,7 +59,7 @@ SubjectEvolution
 │       ├── [FROZEN-NEGATIVE] SG-52D per-source candidate reachability
 │       ├── [FROZEN-BOUNDARY] SG-52E stable broad-structure trait not identified
 │       ├── [FROZEN-MIXED] SG-52F graph-owned value-locus integrated bridge
-│       └── [DESIGNING] SG-52G standing value-locus matched-pair efficacy
+│       └── [DEVELOPMENT-READY] SG-52G standing value-locus matched-pair efficacy (7 genotypes × 4 conditions)
 ├── [BRANCH-EXP]
 │   └── historical branch experiments frozen in result/history ledgers；不得替代当前主线
 ├── [PARAM-EXP]
@@ -70,7 +70,7 @@ SubjectEvolution
 │   ├── graph-owned value locus / feedback plasticity / ThoughtEvent assets retained
 │   └── PRED / GEN / TOPO PARKED until evolved-value integration closes
 ├── [ENGINEERING]
-│   └── SG-52G standing-value pair observer / fresh-process runner pending；shared runtime unchanged
+│   └── SG-52G standing-value pair observer / 28-record fresh-process runner ready；shared runtime unchanged
 └── [DOC-GOV]
     └── PROJECT_STATUS 从历史结果账本收口为 current-state owner；旧全文归档到 history/v0.193
 ```
