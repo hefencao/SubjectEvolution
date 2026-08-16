@@ -7,8 +7,9 @@
 ## 1. 当前科学主线
 
 - **VAL-01 / evolved-value integration：ACTIVE。** 原始 ThoughtEvent 分层归因物理主实验仍未关闭；SG-44 已资格 controlled-value distributed attribution，但 controlled value 尚未被演化形成的 value interpretation 替换。
-- **SG-52F graph-owned value-locus bridge 已冻结为 mixed integrated development。** 4/4 mechanism/mutation/living-locus 健康，但 intact-minus-write-cut context adaptation 与 lifecycle direction 仅 1/4 正；ongoing mutation 使固定 value genotype efficacy 与 mutation/drift 混合，故不得直接升 formal 或判 candidate-space absence。
-- **当前阶段门：SG-52G standing value-locus matched-pair efficacy，DEVELOPMENT-READY。** 已冻结 32-proposal result-blind panel（SHA `2aeb8b8b…ceff9`）；其中 7 个 proposal 仅按 pre-world fact-causal owner 资格进入 efficacy assay。每个 active genotype 独立占一个 shared world 并复制到 32 个 exact intact/write-cut pairs，跨 2 个新 hidden schedules × REST/SIGNAL recoding，共 28 records；evaluation structural mutation 全关。
+- **SG-52F graph-owned value-locus bridge 已冻结为 mixed integrated development。** 4/4 mechanism/mutation/living-locus 健康，但 integrated direction 仅 1/4 正；其职责已收口为 owner reachability，不再作为 selection 结果。
+- **SG-52G standing value-locus efficacy 已完成。** 28/28 records byte-exact 回收；24/28 hard-mechanism healthy，candidate 4 因 `resolution_internal_resource_delta.0` 在 frozen hidden world 无实际 plasticity exposure 而 4/4 mechanism fail，负结果保留。其余 panel 已出现多个 result-blind ordinary-mutation value genotypes 的跨 condition retained-learning lifecycle advantage；因此 graph-owned value-locus candidate-space absence 已被排除。
+- **当前阶段门：恢复长程 endogenous value selection。** 不再增加 fixed-candidate assay；下一实验从 all-zero value founder 出发，使用 ordinary ongoing value-locus birth mutation + lifetime plasticity + SG-52A hidden-aperiodic lifecycle selection，并以 intact/write-cut 隔离 retained feedback learning。
 - **PRED / GEN / TOPO：PARKED。** SG-51 的 direct Action-binding boundary 保留为未来设计约束；在 evolved-value integration 关闭且原始物理 ThoughtEvent attribution chain 无 controlled value 重跑前，不启动 prediction/generalization/topology 新层。
 - 主实验 authority：`docs/迭代/v0.193_思维链分层归因主实验链路.md`；统一能力重新对齐：`docs/迭代/v0.193_主体图统一能力实验重新对齐.md`。
 
@@ -31,7 +32,7 @@
 - SG-52D/E 的 **broad F1 structure + `mean-expressed-v1`** 不是 SG-30/38/44 controlled-value 使用的 graph-owned `node_modulation_gate` owner。继续围绕 broad F1 structure 加 garden / 扩 panel 会偏离 evolved-value integration，因此该路线在 SG-52E 后停止。
 - 所有 negative formal/development boundary 保留；不得调 gate、source、hidden dwell、contest/cost/horizon、learning rate、Action surface 或 candidate panel 去“救”既有结果。
 
-## 4. SG-52F 冻结结果与 SG-52G 设计边界
+## 4. SG-52F/G 冻结结果与长程选择边界
 
 - SG-52F user-local 4/4 已由 frozen assembler 独立重组 byte-exact，canonical identity 正确；4/4 mechanism healthy、4/4 ordinary modulation mutation supply、4/4 至少一 treatment cohort 有 living nonzero value locus。
 - integrated direction 不稳定：intact-minus-cut context adaptation / final alive / living lineages / cumulative births 均仅 **1/4** 为正；因此不能升 formal。
@@ -41,10 +42,10 @@
 
 ## 5. 下一允许动作
 
-1. 冻结 SG-52F evidence / diagnosis；不得把 3/4 negative 解释成 value candidate-space absence。
-2. **已完成结果前冻结：** SG-52G standing-value matched-pair development target/runner/candidate-panel audit 已实现；下一步只允许 fresh-process 跑完整 28/28，本地 output 不得 partial resume。
-3. SG-52G 回收后先独立 assemble；若 outcome-free standing panel 中存在跨 recoding / hidden schedule 保持方向的 mechanism-evaluable beneficial value genotypes，再进入 ordinary lifecycle selection leverage；若没有，先定位 value interpretation candidate efficacy，而不是扩大环境或加 selector。
-4. 只有独立 replicated evolved-value bridge 关闭后，才把演化形成的 value interpretation 接回 SG-38/44 同一抢夺—失去—重遇物理链，并在 **无 controlled value** 条件下重跑原始 ThoughtEvent 分层归因主实验。
+1. 冻结 SG-52G 结果：4/28 candidate-4 mechanism failure 原样保留，不事后删 panel；candidate-space absence 已被其余 mechanism-healthy records 否定。
+2. **直接恢复 SG-52 长程催化选择。** all-zero graph-owned value founder → ordinary ongoing `node_modulation_gate` mutation → ordinary lifetime feedback plasticity → hidden-aperiodic lifecycle selection；不得把 SG-52G candidate 3/9/21 选入初始化或 fitness。
+3. 长程 development 只比较 result-blind value-locus distribution/lineage enrichment、intact/write-cut lifecycle direction 与 hidden-context behavior；不使用 observer trait 调 mutation、birth、death、policy 或 environment。
+4. 只有长程 selection 形成独立 replicated endogenous value interpretation 后，才把 evolved hereditary interpretation 接回 SG-38/44 同一抢夺—失去—重遇物理链，并在 **无 controlled value** 条件下重跑原始 ThoughtEvent 分层归因主实验。
 5. 第 4 步关闭前，PRED / GEN / TOPO 继续 PARKED。
 
 ## 6. 类型化任务进度树
@@ -59,7 +60,8 @@ SubjectEvolution
 │       ├── [FROZEN-NEGATIVE] SG-52D per-source candidate reachability
 │       ├── [FROZEN-BOUNDARY] SG-52E stable broad-structure trait not identified
 │       ├── [FROZEN-MIXED] SG-52F graph-owned value-locus integrated bridge
-│       └── [DEVELOPMENT-READY] SG-52G standing value-locus matched-pair efficacy (7 genotypes × 4 conditions)
+│       ├── [FROZEN-DIAGNOSTIC] SG-52G standing value-locus efficacy (candidate-space absence rejected)
+│       └── [ACTIVE] SG-52H long-run endogenous graph-owned value selection
 ├── [BRANCH-EXP]
 │   └── historical branch experiments frozen in result/history ledgers；不得替代当前主线
 ├── [PARAM-EXP]
