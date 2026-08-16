@@ -80,14 +80,19 @@
     },
     {
       "id": "CAP-KNOWLEDGE-PROPAGATION-CONTROL",
-      "status": "NOT_IMPLEMENTED",
-      "claim": "Knowledge propagation as an explicit comparison/control against the current feedback-plasticity attribution path.",
+      "status": "EXISTING_LEGACY_BASELINE_PREREGISTERING_CONTROL",
+      "claim": "An existing legacy KnowledgeSystem already owns transferable knowledge copies, local verification and a mutually-exclusive knowledge-policy residual; KNOW-CONTROL-01 reuses it as a comparison control rather than adding a new runtime owner.",
       "source_docs": [
-        "docs/KNOWLEDGE_ARCHITECTURE.md"
+        "docs/ARCHITECTURE.md",
+        "docs/KNOWLEDGE_ARCHITECTURE.md",
+        "docs/迭代/v0.193_KNOW_CONTROL_01_知识传播对照.md"
       ],
-      "evidence_ids": [],
+      "evidence_ids": [
+        "EVID-KNOW-OWNER-AUDIT"
+      ],
       "limits": [
-        "Future control only; design and mechanism admission are not yet frozen"
+        "Legacy comparison baseline only; it cannot simultaneously own optional Action residuals with SubjectVM",
+        "Propagation control is not knowledge acquisition, generalization, selection, or production-architecture qualification"
       ]
     },
     {

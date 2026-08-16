@@ -56,6 +56,17 @@
         "studies/d1z_subject_vm_prediction_generalization_topology_p0_v1/storage_contract.json"
       ],
       "result": "Existing retained node_state and learned deltas can be reused; explicit prediction readout/commitment/error owners are absent. P0 design is closed but runtime P1 is not implemented."
+    },
+    {
+      "id": "EVID-KNOW-OWNER-AUDIT",
+      "experiment_id": "KNOW-CONTROL-01",
+      "class": "CONTRACT_AUDIT",
+      "implementation_commit": "preexisting-legacy-route",
+      "artifacts": [
+        "studies/d1z_knowledge_propagation_control_kc01_v1/owner_audit.json",
+        "docs/ARCHITECTURE.md"
+      ],
+      "result": "Existing KnowledgeSystem transfer/outcome/publish owners and K3 knowledge-policy builder are present; policy explicitly rejects simultaneous legacy-knowledge and SubjectVM optional Action residual owners. No new runtime owner is required for the comparison control."
     }
   ]
 }

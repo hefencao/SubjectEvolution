@@ -1,6 +1,6 @@
 {
   "format_version": 1,
-  "active_experiment_id": null,
+  "active_experiment_id": "KNOW-CONTROL-01",
   "next_experiment_ids": [
     "KNOW-CONTROL-01"
   ],
@@ -107,22 +107,39 @@
     },
     {
       "id": "KNOW-CONTROL-01",
-      "status": "BACKLOG_HYPOTHESIS_ONLY",
-      "evidence_class": "PLANNED",
-      "source_doc": "docs/KNOWLEDGE_ARCHITECTURE.md",
-      "purpose": "Implement knowledge propagation as a later comparison/control against the current graph-native feedback-plasticity attribution path.",
-      "discriminates_explanations": [],
+      "status": "DEVELOPMENT_READY",
+      "evidence_class": "DEVELOPMENT",
+      "source_doc": "docs/迭代/v0.193_KNOW_CONTROL_01_知识传播对照.md",
+      "target_path": "studies/d1z_knowledge_propagation_control_kc01_v1/target.json",
+      "target_identity": "b00312453c00b00f204d45069fac3d049e10a6dabc35ba4b0dd68c19345164da",
+      "purpose": "Test whether the existing legacy KnowledgeSystem can propagate action-relevant local consequence information to a recipient with zero direct outcome exposure, as a mutually-exclusive comparison/control against graph-native feedback plasticity.",
+      "stop_conditions": [
+        "Stop new knowledge-route invention if the existing legacy route transfers a copy and changes recipient Action without direct recipient feedback.",
+        "Stop/hold if transfer-cut or context-mismatch is non-null, because propagation-specific identifiability is absent.",
+        "Stop/hold any record where recipient direct outcome sample_count is nonzero before probe."
+      ],
+      "support_conditions": [
+        "8/8 seeds commit exactly one intact transfer with positive sender/receiver cost and zero recipient direct samples.",
+        "Positive transfer produces positive HARVEST residual and paired Action gain over cut.",
+        "Negative transfer produces negative HARVEST residual and paired Action loss versus cut.",
+        "Transfer-cut and context-mismatch are exact-null; mismatch paired actions equal cut."
+      ],
+      "discriminates_explanations": [
+        "HYP-NEXT-A-EXPOSURE",
+        "HYP-NEXT-B-OWNER",
+        "HYP-NEXT-E-IDENTIFIABILITY"
+      ],
+      "new_mechanism": false,
+      "existing_route_reused": "legacy KnowledgeSystem + K3 knowledge-policy residual",
       "resource_policy": {
         "parallel_workers_required": false
       },
-      "blocked_by": [],
-      "design_required_before_preregistration": [
-        "stop_conditions",
-        "support_conditions",
-        "competing_explanations",
-        "mechanism_admission_if_new_runtime_owner"
+      "runbook": "studies/d1z_knowledge_propagation_control_kc01_v1/LOCAL_RUN_COMMANDS.md",
+      "evidence_ids": [
+        "EVID-KNOW-OWNER-AUDIT"
       ],
-      "note": "User-authorized next research direction after governance; not yet a preregistered experiment and must not be implemented from this registry entry alone."
+      "stop_first_enforced": true,
+      "formal_evidence": false
     },
     {
       "id": "GEN-CONTROL-01",

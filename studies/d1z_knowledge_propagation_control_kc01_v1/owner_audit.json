@@ -1,0 +1,14 @@
+{
+  "control_mode": "reuse-existing-legacy-knowledge-route-mutually-exclusive-v1",
+  "knowledge_policy_builder_present": true,
+  "local_outcome_commit_owner_present": true,
+  "new_runtime_owner_required": false,
+  "policy_influence_config_present": true,
+  "published_observation_owner_present": true,
+  "schema": "se-knowledge-control-owner-audit-v1",
+  "subject_vm_and_legacy_knowledge_residual_mutually_exclusive": true,
+  "transfer_commit_owner_present": true,
+  "transfer_cost_config_present": true,
+  "transfer_plan_owner_present": true,
+  "transfer_probability_config_present": true
+}

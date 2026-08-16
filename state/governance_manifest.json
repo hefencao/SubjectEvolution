@@ -28,12 +28,12 @@
   ],
   "active_research_line": "ATTR-CAPABILITY-BOUNDARY-CONTROLS",
   "active_task": {
-    "id": "GOV-STATE-01",
-    "type": "ENGINEERING",
-    "status": "COMPLETE",
-    "purpose": "Replace prose-first context reconstruction with a machine-readable first-read state plane and automated governance checks."
+    "id": "KNOW-CONTROL-01",
+    "type": "SCIENTIFIC_COMPONENT_CONTROL",
+    "status": "PREREGISTERING",
+    "purpose": "Reuse the existing legacy knowledge route to test propagation-specific Action influence without recipient direct feedback."
   },
-  "active_experiment_id": null,
+  "active_experiment_id": "KNOW-CONTROL-01",
   "next_experiment_ids": [
     "KNOW-CONTROL-01"
   ],

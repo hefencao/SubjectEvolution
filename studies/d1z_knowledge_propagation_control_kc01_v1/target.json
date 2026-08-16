@@ -1,0 +1,120 @@
+{
+  "schema": "se-knowledge-propagation-control-kc01-target-v1",
+  "stage": "KNOW-CONTROL-01",
+  "parent_authority": "200042b55f39d63b9fba86e1bae9e083faa9195f",
+  "evidence_class": "DEVELOPMENT",
+  "development_seeds": [
+    61101,
+    61102,
+    61103,
+    61104,
+    61105,
+    61106,
+    61107,
+    61108
+  ],
+  "arms": [
+    "transfer-intact",
+    "transfer-cut",
+    "context-mismatch",
+    "negative-transfer"
+  ],
+  "parameters": {
+    "holder_capacity_bytes": 256,
+    "encoded_bytes_per_copy": 64,
+    "donor_confidence": 0.8,
+    "donor_sample_count": 3,
+    "policy_unverified_transfer_weight": 0.25,
+    "transfer_base_energy_cost": 0.002,
+    "transfer_energy_per_byte": 1e-05,
+    "receive_energy_per_byte": 5e-06,
+    "policy_max_abs_logit_residual": 1.0,
+    "probe_draws": 512
+  },
+  "stop_conditions": [
+    "Stop new knowledge-route invention if the existing legacy route can commit a transferred copy and causally alter recipient Action without recipient direct outcome exposure.",
+    "Stop/hold the propagation-control route if transfer-cut or context-mismatch produces the same nonzero residual as intact transfer, because transfer-specific identifiability would be absent.",
+    "Stop/hold if the recipient has any direct outcome sample before the probe; that would confound propagation with private feedback learning."
+  ],
+  "support_conditions": [
+    "All 8 fresh identity/draw seeds commit exactly one intact transfer with positive sender and receiver energy cost.",
+    "All intact recipients remain sample_count=0 before probe yet publish one unverified transferred support copy.",
+    "Positive transferred content yields positive HARVEST residual and higher paired HARVEST selections than transfer-cut.",
+    "Negative transferred content yields negative HARVEST residual and lower paired HARVEST selections than transfer-cut.",
+    "Transfer-cut and context-mismatch remain exact-null and context-mismatch paired actions equal transfer-cut."
+  ],
+  "discriminates_explanations": [
+    "HYP-NEXT-A-EXPOSURE",
+    "HYP-NEXT-B-OWNER",
+    "HYP-NEXT-E-IDENTIFIABILITY"
+  ],
+  "neutralized_explanations": {
+    "HYP-NEXT-C-VALUE": "controlled one-coordinate recipient preference fixture; no general value-system claim",
+    "HYP-NEXT-D-SELECTION": "no evolution/selection is used in this component propagation assay"
+  },
+  "development_success_threshold": "all 8 seeds satisfy all exact/directional checks; no minimum effect-size threshold",
+  "route_audit": {
+    "schema": "se-knowledge-propagation-control-kc01-route-audit-v1",
+    "new_runtime_owner_added": false,
+    "new_middleware_added": false,
+    "existing_legacy_knowledge_route_reused": true,
+    "subject_vm_enabled_in_control": false,
+    "simultaneous_optional_action_residual_owners": false,
+    "recipient_direct_feedback_before_probe": false,
+    "controlled_donor_knowledge_fixture": true,
+    "knowledge_acquisition_claim": false,
+    "knowledge_propagation_claim_scope": "exact-context transferred-copy -> legacy knowledge-policy residual -> ordinary Action comparison",
+    "generalization_claim": false,
+    "selection_claim": false,
+    "owner_audit": {
+      "schema": "se-knowledge-control-owner-audit-v1",
+      "transfer_plan_owner_present": true,
+      "transfer_commit_owner_present": true,
+      "local_outcome_commit_owner_present": true,
+      "published_observation_owner_present": true,
+      "knowledge_policy_builder_present": true,
+      "policy_influence_config_present": true,
+      "transfer_probability_config_present": true,
+      "transfer_cost_config_present": true,
+      "subject_vm_and_legacy_knowledge_residual_mutually_exclusive": true,
+      "new_runtime_owner_required": false,
+      "control_mode": "reuse-existing-legacy-knowledge-route-mutually-exclusive-v1"
+    }
+  },
+  "formal_evidence": false,
+  "source_identity": [
+    {
+      "path": "src/se/experiments/knowledge_propagation_control_kc01.py",
+      "sha256": "0e960c27f5e672c9c088b7507ae053892a02e554c3179ab1098ab546e84e38c5"
+    },
+    {
+      "path": "src/se/analysis/knowledge_control_owner_audit.py",
+      "sha256": "4e59380233720e0b148820b756c54975087cb356e082a371e78d5ecca53daa49"
+    },
+    {
+      "path": "src/se/knowledge/system.py",
+      "sha256": "df5470e137d750cc78211827ee4f526c3128f63c3a39f2a21a05828d84e858a3"
+    },
+    {
+      "path": "src/se/knowledge/policy.py",
+      "sha256": "ce446f9a3c5a53a58ab8a428c6594ef6669f45c941f8cfb798cbb2336424a9b1"
+    },
+    {
+      "path": "src/se/policy.py",
+      "sha256": "42e73bb3dac8117e56158ef82534cd66e42c279c33137298413eeced0cd157c9"
+    },
+    {
+      "path": "configs/mvp_small.json",
+      "sha256": "89bba7e45ab9d33390aa5e38f795282b2fcce60ec06c7d3b157b10b606e236a0"
+    },
+    {
+      "path": "studies/d1z_knowledge_propagation_control_kc01_v1/run_development.py",
+      "sha256": "f516d675ada4ea375da7c51f8ded3ee0e48163130f0b345cde7d82fe0d0f34b2"
+    },
+    {
+      "path": "docs/迭代/v0.193_KNOW_CONTROL_01_知识传播对照.md",
+      "sha256": "812a4dd6363c847f9d9016a36836fd23bcf8dfd98ba3b62489a78301a8aa1226"
+    }
+  ],
+  "canonical_sha256": "b00312453c00b00f204d45069fac3d049e10a6dabc35ba4b0dd68c19345164da"
+}
