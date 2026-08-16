@@ -1,0 +1,12 @@
+{
+  "schema": "se-subject-vm-original-attribution-cross-recoding-generalization-route-audit-sg51-v1",
+  "status": "ROUTE-AUTHORIZED-EXISTING-NETWORK-CROSS-RECODING-GENERALIZATION-BOUNDARY",
+  "parent_capability": "SG-44 QUALIFIED-BOUNDED-DISTRIBUTED-THOUGHTEVENT-ATTRIBUTION",
+  "new_prediction_layer": false,
+  "new_generalization_layer": false,
+  "new_topology_layer": false,
+  "learning_rule_changed": false,
+  "selection_claim": false,
+  "state_transplant_subject_visible": false,
+  "state_transplant_is_inheritance": false
+}
