@@ -1,0 +1,341 @@
+{
+  "schema": "se-subject-vm-f1-local-thought-learning-capacity-sg48-development-v1",
+  "stage": "SG-48",
+  "status": "DEVELOPMENT-COMPLETE-NO-SELECTION-CLAIM",
+  "parameters": {
+    "sources": [
+      [
+        48001,
+        48101
+      ],
+      [
+        48002,
+        48102
+      ]
+    ],
+    "variant_count": 4,
+    "cycles": 128,
+    "population_scale": 1,
+    "experience_density": 2,
+    "thought_capacity": 16,
+    "thought_retention_ticks": 8,
+    "token_port": 0
+  },
+  "route_audit": {
+    "schema": "se-subject-vm-f1-local-thought-learning-capacity-route-audit-sg48-v1",
+    "status": "ROUTE-AUTHORIZED-F1-LOCAL-COMMON-GARDEN-CAPACITY-BRIDGE",
+    "observer_only": true,
+    "sg47_formal_status": "NOT-QUALIFIED-THOUGHT-ATTRIBUTION-SHARED-WORLD-SELECTION-DIRECTION",
+    "gap": {
+      "sg46_scaffold": "SG-38/44 13-node/4-edge attribution scaffold",
+      "sg47_f1_scaffold": "F1 8-node recurrent role-free scaffold",
+      "same_scaffold_capacity_not_yet_established": true
+    },
+    "authorized_next": "measure outcome-free F1-local standing structures in a common-garden Thought-dependent adaptation assay before any lineage-sorting claim",
+    "selection_claim_authorized": false,
+    "probe_fitness_used": false,
+    "prediction_generalization_topology_layer_added": false
+  },
+  "source_count": 2,
+  "record_count": 16,
+  "sources": [
+    {
+      "source_seed": 48001,
+      "evaluation_seed": 48101,
+      "variant_generation": {
+        "standing_audit": {
+          "schema": "selector-free-feedback-learning-standing-variation-v1",
+          "bootstrap_schema": "role-free-behavior-neutral-eight-node-mixing-cycle-v1",
+          "topology_accounting": {
+            "inherited_births": 192,
+            "mutated_births": 150,
+            "node_expression_mutations": 0,
+            "node_operator_mutations": 100,
+            "node_phase_mutations": 99,
+            "node_input_mutations": 0,
+            "node_output_mutations": 0,
+            "node_modulation_mutations": 0,
+            "node_retention_mutations": 0,
+            "edge_expression_mutations": 0,
+            "edge_routing_mutations": 98,
+            "edge_parameter_mutations": 96,
+            "neutralized_nodes": 0,
+            "neutralized_edges": 1,
+            "neutralized_excess_nodes": 0,
+            "neutralized_excess_edges": 0,
+            "birth_mutation_cost_units": 789,
+            "maintenance_batches": 0,
+            "maintenance_rows": 0,
+            "expressed_node_ticks": 0,
+            "expressed_edge_ticks": 0,
+            "maintenance_cost_units": 0,
+            "physical_energy": 0.0
+          },
+          "generations": 3,
+          "uses_world_state": false,
+          "uses_outcome": false,
+          "uses_reward_or_value": false,
+          "uses_attribution_selector": false,
+          "all_action_outputs_once": true,
+          "generation_records": [
+            {
+              "generation": 1,
+              "subjects_with_feedback_path": 32,
+              "subjects_with_local_plasticity": 31,
+              "subjects_with_both": 14
+            },
+            {
+              "generation": 2,
+              "subjects_with_feedback_path": 44,
+              "subjects_with_local_plasticity": 45,
+              "subjects_with_both": 29
+            },
+            {
+              "generation": 3,
+              "subjects_with_feedback_path": 57,
+              "subjects_with_local_plasticity": 54,
+              "subjects_with_both": 47
+            }
+          ]
+        },
+        "authoritative_structural_arrays": [
+          "node_expressed",
+          "node_region",
+          "node_operator_id",
+          "node_activation_period",
+          "node_activation_phase",
+          "node_bias",
+          "node_retention",
+          "node_input_port",
+          "node_input_gate",
+          "node_output_port",
+          "node_output_gate",
+          "node_modulation_gate",
+          "node_trace_port",
+          "node_trace_gate",
+          "node_signal_port",
+          "node_signal_gate",
+          "node_target_port",
+          "node_target_gate",
+          "node_recall_port",
+          "node_recall_gate",
+          "node_feedback_port",
+          "node_feedback_gate",
+          "node_eligibility_gate",
+          "node_eligibility_temporal_mix",
+          "node_plasticity_flags",
+          "edge_expressed",
+          "edge_region",
+          "edge_source",
+          "edge_target",
+          "edge_forward_gate",
+          "edge_delay",
+          "edge_bandwidth",
+          "edge_phase_mask",
+          "edge_eligibility_gate",
+          "edge_eligibility_temporal_mix",
+          "plasticity_flags"
+        ],
+        "selected_variant_count": 4,
+        "unique_selected_structure_count": 4,
+        "dynamic_zero": true
+      },
+      "variants": [
+        {
+          "variant": 0,
+          "structure_sha256": "d34cb07fad6b4cbe4b29e63eeb25f1bd1fa43059c5916d9897ee95a5c22c0b48",
+          "identity_context_adaptation": 0.07355520126421305,
+          "zero_content_context_adaptation": 0.0660949495070221,
+          "thought_content_uplift": 0.00746025175719095,
+          "identity_mechanism_healthy": true,
+          "zero_mechanism_healthy": true,
+          "thought_identity_active": true
+        },
+        {
+          "variant": 1,
+          "structure_sha256": "c2881972b1afbed4895280b06f6ea3d8f8f4aa7e61bbc9e7f6771e48d13aa96b",
+          "identity_context_adaptation": 0.12668884047743245,
+          "zero_content_context_adaptation": 0.10512971883697542,
+          "thought_content_uplift": 0.021559121640457035,
+          "identity_mechanism_healthy": true,
+          "zero_mechanism_healthy": true,
+          "thought_identity_active": true
+        },
+        {
+          "variant": 2,
+          "structure_sha256": "6bb65f13ca59798c205e97ea4db5b1fccb1d1af6baa4b5e82af903baab37631f",
+          "identity_context_adaptation": 0.02380166272741696,
+          "zero_content_context_adaptation": 0.12143587964780928,
+          "thought_content_uplift": -0.09763421692039231,
+          "identity_mechanism_healthy": false,
+          "zero_mechanism_healthy": false,
+          "thought_identity_active": true
+        },
+        {
+          "variant": 3,
+          "structure_sha256": "d5c0fd4fa74c604452b2fc39f310a8172722ddcd719fbc59f1b211a5e3efd014",
+          "identity_context_adaptation": 0.04504733665947247,
+          "zero_content_context_adaptation": 0.04504733665947247,
+          "thought_content_uplift": 0.0,
+          "identity_mechanism_healthy": false,
+          "zero_mechanism_healthy": false,
+          "thought_identity_active": true
+        }
+      ],
+      "identity_capacity_span": 0.10288717775001549,
+      "zero_content_capacity_span": 0.0763885429883368,
+      "content_uplift_span": 0.11919333856084935,
+      "mechanism_healthy": false
+    },
+    {
+      "source_seed": 48002,
+      "evaluation_seed": 48102,
+      "variant_generation": {
+        "standing_audit": {
+          "schema": "selector-free-feedback-learning-standing-variation-v1",
+          "bootstrap_schema": "role-free-behavior-neutral-eight-node-mixing-cycle-v1",
+          "topology_accounting": {
+            "inherited_births": 192,
+            "mutated_births": 149,
+            "node_expression_mutations": 0,
+            "node_operator_mutations": 101,
+            "node_phase_mutations": 100,
+            "node_input_mutations": 0,
+            "node_output_mutations": 0,
+            "node_modulation_mutations": 0,
+            "node_retention_mutations": 0,
+            "edge_expression_mutations": 0,
+            "edge_routing_mutations": 95,
+            "edge_parameter_mutations": 96,
+            "neutralized_nodes": 0,
+            "neutralized_edges": 0,
+            "neutralized_excess_nodes": 0,
+            "neutralized_excess_edges": 0,
+            "birth_mutation_cost_units": 786,
+            "maintenance_batches": 0,
+            "maintenance_rows": 0,
+            "expressed_node_ticks": 0,
+            "expressed_edge_ticks": 0,
+            "maintenance_cost_units": 0,
+            "physical_energy": 0.0
+          },
+          "generations": 3,
+          "uses_world_state": false,
+          "uses_outcome": false,
+          "uses_reward_or_value": false,
+          "uses_attribution_selector": false,
+          "all_action_outputs_once": true,
+          "generation_records": [
+            {
+              "generation": 1,
+              "subjects_with_feedback_path": 26,
+              "subjects_with_local_plasticity": 40,
+              "subjects_with_both": 18
+            },
+            {
+              "generation": 2,
+              "subjects_with_feedback_path": 44,
+              "subjects_with_local_plasticity": 55,
+              "subjects_with_both": 38
+            },
+            {
+              "generation": 3,
+              "subjects_with_feedback_path": 55,
+              "subjects_with_local_plasticity": 61,
+              "subjects_with_both": 52
+            }
+          ]
+        },
+        "authoritative_structural_arrays": [
+          "node_expressed",
+          "node_region",
+          "node_operator_id",
+          "node_activation_period",
+          "node_activation_phase",
+          "node_bias",
+          "node_retention",
+          "node_input_port",
+          "node_input_gate",
+          "node_output_port",
+          "node_output_gate",
+          "node_modulation_gate",
+          "node_trace_port",
+          "node_trace_gate",
+          "node_signal_port",
+          "node_signal_gate",
+          "node_target_port",
+          "node_target_gate",
+          "node_recall_port",
+          "node_recall_gate",
+          "node_feedback_port",
+          "node_feedback_gate",
+          "node_eligibility_gate",
+          "node_eligibility_temporal_mix",
+          "node_plasticity_flags",
+          "edge_expressed",
+          "edge_region",
+          "edge_source",
+          "edge_target",
+          "edge_forward_gate",
+          "edge_delay",
+          "edge_bandwidth",
+          "edge_phase_mask",
+          "edge_eligibility_gate",
+          "edge_eligibility_temporal_mix",
+          "plasticity_flags"
+        ],
+        "selected_variant_count": 4,
+        "unique_selected_structure_count": 4,
+        "dynamic_zero": true
+      },
+      "variants": [
+        {
+          "variant": 0,
+          "structure_sha256": "04204d34df296b02d8c3d1124cf16f0880f635a40fb3cb2bcc11b50fe72b384a",
+          "identity_context_adaptation": 0.12573072707343802,
+          "zero_content_context_adaptation": 0.0831768148090069,
+          "thought_content_uplift": 0.042553912264431115,
+          "identity_mechanism_healthy": true,
+          "zero_mechanism_healthy": true,
+          "thought_identity_active": true
+        },
+        {
+          "variant": 1,
+          "structure_sha256": "016b834a67f1f6f09666b41ffd02e7a1e370d81b859799cadb4aedd32e7ef553",
+          "identity_context_adaptation": 0.06080154344349531,
+          "zero_content_context_adaptation": 0.12487249855248872,
+          "thought_content_uplift": -0.06407095510899341,
+          "identity_mechanism_healthy": true,
+          "zero_mechanism_healthy": true,
+          "thought_identity_active": true
+        },
+        {
+          "variant": 2,
+          "structure_sha256": "bc201071e6958cfceb297e3767c29e9027e9d523e10817bab766fa36ebe15d33",
+          "identity_context_adaptation": 0.11773065535122046,
+          "zero_content_context_adaptation": 0.11773065535122046,
+          "thought_content_uplift": 0.0,
+          "identity_mechanism_healthy": false,
+          "zero_mechanism_healthy": false,
+          "thought_identity_active": true
+        },
+        {
+          "variant": 3,
+          "structure_sha256": "ca50185ef377ca139e715fffb13ac632a639423765d6b7cddb60bf8a976f4673",
+          "identity_context_adaptation": 0.11773065535122046,
+          "zero_content_context_adaptation": 0.11773065535122046,
+          "thought_content_uplift": 0.0,
+          "identity_mechanism_healthy": false,
+          "zero_mechanism_healthy": false,
+          "thought_identity_active": true
+        }
+      ],
+      "identity_capacity_span": 0.06492918362994271,
+      "zero_content_capacity_span": 0.041695683743481815,
+      "content_uplift_span": 0.10662486737342453,
+      "mechanism_healthy": false
+    }
+  ],
+  "claim_boundary": "F1-local common-garden Thought-dependent adaptation-capacity variation only; no lineage-selection qualification, no probe fitness, no prediction/generalization/topology layer, and no rescue of SG-47 or F1-v17 selection direction.",
+  "record_digest": "95ea7639292f5c23971c6e7b004f9e38fc1d478f1b855c26b18737be1e03fbf6"
+}
