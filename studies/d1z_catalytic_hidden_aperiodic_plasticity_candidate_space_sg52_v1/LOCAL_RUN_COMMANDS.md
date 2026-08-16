@@ -4,9 +4,10 @@
 OUT="$(se-workspace path result)/catalytic_hidden_aperiodic_plasticity_candidate_space_sg52_development"
 rm -rf "$OUT"
 
-PYTHONPATH=src python -m se.experiments.catalytic_hidden_aperiodic_plasticity_candidate_space_sg52 \
-  run-development \
-  --output-root "$OUT"
+python studies/d1z_catalytic_hidden_aperiodic_plasticity_candidate_space_sg52_v1/run_development_fresh_processes.py \
+  --project . \
+  --output-root "$OUT" \
+  --max-workers 24
 ```
 
-The frozen development is 16 heavy F1 common-garden worlds.  A fresh-process operator may be added for local parallel execution after byte-equivalence verification; partial records are not scientific evidence until all 16 frozen identities assemble successfully.
+Execution metadata (`--max-workers`) does not change scientific identity.  The operator requires an empty output directory and runs all 16 frozen records as fresh processes; partial directories are not resumed as evidence.

@@ -46,3 +46,11 @@ def test_sg52d_assembler_requires_unfiltered_complete_panel(tmp_path: Path):
     assert report["authorization_gate"]["standing_panel_contains_nonbeneficial_or_inactive_comparison_in_each_source"] is True
     assert report["authorization_gate"]["panel_average_positive_not_required"] is True
     assert report["status"].startswith("DEVELOPMENT-BENEFICIAL")
+
+
+def test_sg52d_fresh_operator_requires_full_panel_and_no_resume_contract():
+    script = Path("studies/d1z_catalytic_hidden_aperiodic_plasticity_candidate_space_sg52_v1/run_development_fresh_processes.py").read_text()
+    assert "range(8)" in script
+    assert "expected 16 completed records" in script
+    assert "output-root must be empty" in script
+    assert "assemble-development" in script
