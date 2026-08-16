@@ -52,7 +52,7 @@
 2. **停止继续 SG-52 hidden-proxy rescue。** 不调 context gate、hidden dwell、contest/cost/horizon、learning rate，不再加 candidate/garden/coordinate 筛选。
 3. **SG-53 已冻结为 value-carrier-null integration boundary。** 不改变 SG-38/44 attribution owner：4 个 result-blind identity donor 的固定 `resolution_resource_delta.0` gate 恰好全为0，所以96条 physical treatment没有携带 evolved value；该结果不作为 ThoughtEvent attribution negative。
 4. **SG-55 formal negative 原样冻结。** 不把5/8改写成population-mean replacement formal，不扩大固定8-donor panel，也不挑nonzero/positive donor。8/8 exact-resource0 selection与健康carrier→SG-44 interface说明当前失败owner不是sign selection或ThoughtEvent attribution，而是carrier penetrance不足。
-5. **下一动作只允许做SG-56 carrier-penetrance mechanistic development。** 保持SG-14 world/mutation/learning/selection参数不变，将连续观察窗口扩展为预注册多checkpoint long-horizon，独立比较intact/write-cut的founder turnover、generation-conditioned resource0 prevalence、sign、birth/death exposure和cross-generation expansion；该实验不是SG-55 replacement formal，也不能因单纯延长horizon而自动资格。
+5. **SG-56 carrier-penetrance mechanistic development 已结果前冻结。** target `3428e680ccb3f9e62fe0a4682261f6b3aa4dd231755da7fb055bc95260583778`；4 fresh sources × intact/write-cut = 8 records，continuous checkpoints固定为240/480/720/960。保持SG-14 world/mutation/learning/selection参数不变，只延长观察窗口；不得把单个checkpoint或partial panel解释为科学结果。
 6. evolved-value physical integration 关闭前，PRED / GEN / TOPO 继续 PARKED。
 
 ## 6. 类型化任务进度树
@@ -73,7 +73,7 @@ SubjectEvolution
 │       ├── [FROZEN-BOUNDARY] SG-53 direct integration (4/4 selection + 96/96 physical; all fixed-owner donors zero)
 │       ├── [FROZEN-DEVELOPMENT] SG-54 SG-14-owned resource0 → original physical ThoughtEvent integration（source-level bounded positive）
 │       ├── [FROZEN-NEGATIVE] SG-55 source-level formal（5/8；8/8 exact-resource0 selection healthy；3 source blind panel all-zero）
-│       └── [NEXT-MECHANISTIC] SG-56 resource0 carrier penetrance / cross-generation expansion（不替代SG-55 formal）
+│       └── [DEVELOPMENT-READY] SG-56 resource0 carrier penetrance / cross-generation expansion（target `3428e680…`；不替代SG-55 formal）
 ├── [BRANCH-EXP]
 │   └── historical branch experiments frozen in result/history ledgers；不得替代当前主线
 ├── [PARAM-EXP]

@@ -1,0 +1,108 @@
+{
+  "schema": "se-sg56-resource0-carrier-penetrance-target-v1",
+  "stage": "SG-56",
+  "parent_authority": "4babb0dc8fbb916fcb145d0579baa5e032a393c8",
+  "development_seeds": [
+    2014963162,
+    501501621,
+    740840817,
+    1914527503
+  ],
+  "arms": [
+    "intact",
+    "write-cut"
+  ],
+  "base_sg14_horizon_ticks": 240,
+  "horizon_ticks": 960,
+  "checkpoint_ticks": [
+    240,
+    480,
+    720,
+    960
+  ],
+  "sg14_parameters_except_horizon": {
+    "founders": 48,
+    "max_entities": 384,
+    "grid_x": 2,
+    "grid_y": 2,
+    "energy_budget_per_tick": 4.8,
+    "fertility_budget_per_tick": 2.4,
+    "feedback_signal_gate": 8.0,
+    "controlled_readout_gate": 1.0,
+    "mutation_gate_std": 12.0,
+    "mutation_gate_min": -12.0,
+    "mutation_gate_max": 12.0
+  },
+  "expected_records": 8,
+  "development_success_threshold": null,
+  "observer_metrics": [
+    "generation0_fraction",
+    "mean_generation",
+    "resource0_positive_negative_zero_prevalence",
+    "descendant_resource0_prevalence",
+    "cumulative_neutral_parent_resource0_mutation_supply",
+    "parent-sign birth rate per entity-tick exposure",
+    "sign-specific death rate per entity-tick exposure",
+    "intact-minus-write-cut checkpoint contrasts"
+  ],
+  "route_audit": {
+    "schema": "se-sg56-resource0-carrier-penetrance-route-audit-v1",
+    "status": "DEVELOPMENT-FROZEN-MECHANISTIC-DIAGNOSIS",
+    "sg55_formal_replaced": false,
+    "sg55_formal_gate_changed": false,
+    "donor_panel_present": false,
+    "physical_attribution_fixture_present": false,
+    "designer_reward_present": false,
+    "outcome_dependent_stop_present": false,
+    "sg14_world_changed": false,
+    "sg14_mutation_changed": false,
+    "sg14_learning_changed": false,
+    "sg14_selection_changed": false,
+    "only_scientific_change": "continuous observation horizon 240 -> 960 with frozen checkpoints",
+    "claim_scope": "resource0 carrier population penetrance / cross-generation expansion mechanism; not evolved-value physical integration qualification"
+  },
+  "formal_evidence": false,
+  "source_identity": [
+    {
+      "path": "src/se/experiments/subject_vm_resource0_carrier_penetrance_sg56.py",
+      "sha256": "21ea78afd189995d5e2b9afbf3896b80c2dac720244447791b74ad3da6f2264b"
+    },
+    {
+      "path": "src/se/experiments/subject_vm_multifact_value_readout_selection_sg14.py",
+      "sha256": "e1836c8f39584c79258257217f5da2620bdb83a3c0642d31f75dcfd7f699b0ef"
+    },
+    {
+      "path": "src/se/experiments/subject_vm_sg14_evolved_value_physical_integration_formal_sg55.py",
+      "sha256": "e0c1c19f5e0d24b0c6f3abab83132f4efe0915bfc68a4f81d4aeb31b949b8e52"
+    },
+    {
+      "path": "configs/mvp_short_subject_vm_thought_event_t8_chain_dynamics.json",
+      "sha256": "1ff687d96bffedef865e6ab7d7f6ccad82929c20f8d224d8018befac7a21e95b"
+    },
+    {
+      "path": "protocols/targets/subject_vm_multifact_value_readout_selection_sg14_v1.json",
+      "sha256": "917d45db28dc7b615fbee1ff83e8165d1f7bec03ecab640c575c783c1f5af97e"
+    },
+    {
+      "path": "studies/d1z_sg14_evolved_value_physical_attribution_integration_formal_sg55_v1/final/sg55_formal_assessment.json",
+      "sha256": "d7aa36d1e9916144f5cb98c9a975e33d5e0eff2c8a88124ed53fcf7aa4da191c"
+    },
+    {
+      "path": "studies/d1z_sg14_evolved_value_physical_attribution_integration_formal_sg55_v1/final/sg55_carrier_penetrance_posthoc.json",
+      "sha256": "9599e1cf7c61182e42a1404552d68d97ccc2e4f241a93711270085856bf93945"
+    },
+    {
+      "path": "docs/results/SG55_SOURCE_LEVEL_RESOURCE0_PHYSICAL_FORMAL.md",
+      "sha256": "b3c3e0031844dbac764739ecf1af2b321ec14c7669ab01732281e01e5989dc2a"
+    },
+    {
+      "path": "studies/d1z_subject_vm_resource0_carrier_penetrance_sg56_v1/run_development_resumable_processes.py",
+      "sha256": "70c6b6da4a41993d35f166f57576c9eaba8858538fb500eadd2c91a3225b3635"
+    },
+    {
+      "path": "docs/迭代/v0.193_SG56_resource0价值载体跨代渗透诊断.md",
+      "sha256": "9e7ebb44aaceac0f01cf91bbfd7f44ddc3bf454c51cab588a4ae3439177eb2e6"
+    }
+  ],
+  "canonical_sha256": "3428e680ccb3f9e62fe0a4682261f6b3aa4dd231755da7fb055bc95260583778"
+}
