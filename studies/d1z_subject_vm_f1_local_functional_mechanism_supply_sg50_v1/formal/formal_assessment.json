@@ -1,0 +1,22 @@
+{
+  "schema": "se-subject-vm-f1-local-functional-mechanism-supply-formal-assessment-sg50-v1",
+  "status": "NOT-QUALIFIED-F1-LOCAL-FUNCTIONAL-MECHANISM-SUPPLY-CONDITIONAL-SORTING",
+  "qualified": false,
+  "supply_interpretable_source_count": 8,
+  "required_supply_interpretable_sources": 6,
+  "sorting_qualified_source_count": 4,
+  "required_sorting_qualified_sources": 6,
+  "median_identity_capable_minus_incapable_alive_change": 0.06666666666666643,
+  "median_thought_specific_sorting_uplift": -0.08095238095238111,
+  "target_sha256": "cf4f9d5fd0608944074d6d6cc10126c42a1079607e38a828d27a593dbe43e958",
+  "claim_boundary": {
+    "qualifies_only": "replicated functional F1-local Thought-learning mechanism supply identifiability plus conditional mutation-frozen standing-variation lineage sorting under meaningful Thought content relative to zero-content control",
+    "development_prevalence_threshold_used": false,
+    "development_effect_size_threshold_used": false,
+    "continuous_capacity_rank_qualified": false,
+    "probe_fitness_used": false,
+    "mutation_selection_integration_qualified": false,
+    "prediction_generalization_topology_layer_added": false,
+    "lamarckian_acquired_content_inheritance": false
+  }
+}
