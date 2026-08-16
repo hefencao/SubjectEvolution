@@ -1,0 +1,399 @@
+{
+  "schema": "se-sg52i-hidden-aperiodic-graph-owned-value-longrun-formal-report-v1",
+  "stage": "SG-52I",
+  "status": "FORMAL-COMPLETE",
+  "formal_status": "NOT-QUALIFIED-LONGRUN-ENDOGENOUS-GRAPH-OWNED-VALUE-SELECTION",
+  "formal_evidence": true,
+  "target_sha256": "fcc650487055e3b1631f2251158a63a3eef343c4dc04fffe27785fdc699ebc1a",
+  "criteria": {
+    "required_source_count": 7,
+    "require_both_recodings_primary_lifecycle_positive": true,
+    "require_source_mean_context_adaptation_positive": true,
+    "require_both_cohorts_ever_nonzero_value_locus": true,
+    "require_final_intact_nonzero_value_lineage": true
+  },
+  "primary_lifecycle_fields": [
+    "intact_minus_cut_final_alive",
+    "intact_minus_cut_living_lineages",
+    "intact_minus_cut_cumulative_births",
+    "intact_minus_cut_final_alive_pair_wins"
+  ],
+  "write_cut_extinction_required": false,
+  "birth_pair_wins_required": false,
+  "source_count": 8,
+  "record_count": 16,
+  "qualified_source_count": 2,
+  "sources": [
+    {
+      "seed": 980968233,
+      "recodings": {
+        "rest-contained": {
+          "qualified_before_source_context_gate": true,
+          "gates": {
+            "hard_mechanism_healthy": true,
+            "both_cohorts_ever_nonzero_value_locus": true,
+            "final_intact_nonzero_value_lineage": true,
+            "primary_lifecycle_direction_positive": true
+          },
+          "primary_lifecycle_contrasts": {
+            "intact_minus_cut_final_alive": 86.0,
+            "intact_minus_cut_living_lineages": 1.0,
+            "intact_minus_cut_cumulative_births": 319.0,
+            "intact_minus_cut_final_alive_pair_wins": 1.0
+          },
+          "secondary_birth_pair_wins_not_a_gate": 1.0,
+          "context_adaptation_contrast": -0.023573755023072684,
+          "final_intact_nonzero_value_lineages": 1,
+          "final_write_cut_alive_descriptive_only": 0
+        },
+        "signal-contained": {
+          "qualified_before_source_context_gate": true,
+          "gates": {
+            "hard_mechanism_healthy": true,
+            "both_cohorts_ever_nonzero_value_locus": true,
+            "final_intact_nonzero_value_lineage": true,
+            "primary_lifecycle_direction_positive": true
+          },
+          "primary_lifecycle_contrasts": {
+            "intact_minus_cut_final_alive": 612.0,
+            "intact_minus_cut_living_lineages": 2.0,
+            "intact_minus_cut_cumulative_births": 2435.0,
+            "intact_minus_cut_final_alive_pair_wins": 2.0
+          },
+          "secondary_birth_pair_wins_not_a_gate": 0.0,
+          "context_adaptation_contrast": -0.0033143987780921425,
+          "final_intact_nonzero_value_lineages": 2,
+          "final_write_cut_alive_descriptive_only": 0
+        }
+      },
+      "source_mean_context_adaptation": -0.013444076900582413,
+      "source_mean_context_adaptation_positive": false,
+      "qualified": false
+    },
+    {
+      "seed": 1644652191,
+      "recodings": {
+        "rest-contained": {
+          "qualified_before_source_context_gate": true,
+          "gates": {
+            "hard_mechanism_healthy": true,
+            "both_cohorts_ever_nonzero_value_locus": true,
+            "final_intact_nonzero_value_lineage": true,
+            "primary_lifecycle_direction_positive": true
+          },
+          "primary_lifecycle_contrasts": {
+            "intact_minus_cut_final_alive": 67.0,
+            "intact_minus_cut_living_lineages": 2.0,
+            "intact_minus_cut_cumulative_births": 350.0,
+            "intact_minus_cut_final_alive_pair_wins": 2.0
+          },
+          "secondary_birth_pair_wins_not_a_gate": -1.0,
+          "context_adaptation_contrast": -0.0061254170667212615,
+          "final_intact_nonzero_value_lineages": 2,
+          "final_write_cut_alive_descriptive_only": 0
+        },
+        "signal-contained": {
+          "qualified_before_source_context_gate": false,
+          "gates": {
+            "hard_mechanism_healthy": true,
+            "both_cohorts_ever_nonzero_value_locus": true,
+            "final_intact_nonzero_value_lineage": false,
+            "primary_lifecycle_direction_positive": false
+          },
+          "primary_lifecycle_contrasts": {
+            "intact_minus_cut_final_alive": -23.0,
+            "intact_minus_cut_living_lineages": -1.0,
+            "intact_minus_cut_cumulative_births": -187.0,
+            "intact_minus_cut_final_alive_pair_wins": -1.0
+          },
+          "secondary_birth_pair_wins_not_a_gate": -1.0,
+          "context_adaptation_contrast": -0.028868736947821938,
+          "final_intact_nonzero_value_lineages": 0,
+          "final_write_cut_alive_descriptive_only": 23
+        }
+      },
+      "source_mean_context_adaptation": -0.0174970770072716,
+      "source_mean_context_adaptation_positive": false,
+      "qualified": false
+    },
+    {
+      "seed": 1620372511,
+      "recodings": {
+        "rest-contained": {
+          "qualified_before_source_context_gate": true,
+          "gates": {
+            "hard_mechanism_healthy": true,
+            "both_cohorts_ever_nonzero_value_locus": true,
+            "final_intact_nonzero_value_lineage": true,
+            "primary_lifecycle_direction_positive": true
+          },
+          "primary_lifecycle_contrasts": {
+            "intact_minus_cut_final_alive": 9.0,
+            "intact_minus_cut_living_lineages": 1.0,
+            "intact_minus_cut_cumulative_births": 83.0,
+            "intact_minus_cut_final_alive_pair_wins": 1.0
+          },
+          "secondary_birth_pair_wins_not_a_gate": 2.0,
+          "context_adaptation_contrast": -0.06656816108637664,
+          "final_intact_nonzero_value_lineages": 1,
+          "final_write_cut_alive_descriptive_only": 0
+        },
+        "signal-contained": {
+          "qualified_before_source_context_gate": true,
+          "gates": {
+            "hard_mechanism_healthy": true,
+            "both_cohorts_ever_nonzero_value_locus": true,
+            "final_intact_nonzero_value_lineage": true,
+            "primary_lifecycle_direction_positive": true
+          },
+          "primary_lifecycle_contrasts": {
+            "intact_minus_cut_final_alive": 649.0,
+            "intact_minus_cut_living_lineages": 3.0,
+            "intact_minus_cut_cumulative_births": 4927.0,
+            "intact_minus_cut_final_alive_pair_wins": 3.0
+          },
+          "secondary_birth_pair_wins_not_a_gate": 7.0,
+          "context_adaptation_contrast": -0.04555058027095543,
+          "final_intact_nonzero_value_lineages": 3,
+          "final_write_cut_alive_descriptive_only": 0
+        }
+      },
+      "source_mean_context_adaptation": -0.05605937067866604,
+      "source_mean_context_adaptation_positive": false,
+      "qualified": false
+    },
+    {
+      "seed": 1550105067,
+      "recodings": {
+        "rest-contained": {
+          "qualified_before_source_context_gate": true,
+          "gates": {
+            "hard_mechanism_healthy": true,
+            "both_cohorts_ever_nonzero_value_locus": true,
+            "final_intact_nonzero_value_lineage": true,
+            "primary_lifecycle_direction_positive": true
+          },
+          "primary_lifecycle_contrasts": {
+            "intact_minus_cut_final_alive": 4.0,
+            "intact_minus_cut_living_lineages": 2.0,
+            "intact_minus_cut_cumulative_births": 4.0,
+            "intact_minus_cut_final_alive_pair_wins": 2.0
+          },
+          "secondary_birth_pair_wins_not_a_gate": -12.0,
+          "context_adaptation_contrast": 0.013565030244012566,
+          "final_intact_nonzero_value_lineages": 2,
+          "final_write_cut_alive_descriptive_only": 0
+        },
+        "signal-contained": {
+          "qualified_before_source_context_gate": true,
+          "gates": {
+            "hard_mechanism_healthy": true,
+            "both_cohorts_ever_nonzero_value_locus": true,
+            "final_intact_nonzero_value_lineage": true,
+            "primary_lifecycle_direction_positive": true
+          },
+          "primary_lifecycle_contrasts": {
+            "intact_minus_cut_final_alive": 83.0,
+            "intact_minus_cut_living_lineages": 4.0,
+            "intact_minus_cut_cumulative_births": 377.0,
+            "intact_minus_cut_final_alive_pair_wins": 4.0
+          },
+          "secondary_birth_pair_wins_not_a_gate": -16.0,
+          "context_adaptation_contrast": 0.035418407379909866,
+          "final_intact_nonzero_value_lineages": 4,
+          "final_write_cut_alive_descriptive_only": 0
+        }
+      },
+      "source_mean_context_adaptation": 0.024491718811961216,
+      "source_mean_context_adaptation_positive": true,
+      "qualified": true
+    },
+    {
+      "seed": 1906691164,
+      "recodings": {
+        "rest-contained": {
+          "qualified_before_source_context_gate": true,
+          "gates": {
+            "hard_mechanism_healthy": true,
+            "both_cohorts_ever_nonzero_value_locus": true,
+            "final_intact_nonzero_value_lineage": true,
+            "primary_lifecycle_direction_positive": true
+          },
+          "primary_lifecycle_contrasts": {
+            "intact_minus_cut_final_alive": 92.0,
+            "intact_minus_cut_living_lineages": 4.0,
+            "intact_minus_cut_cumulative_births": 337.0,
+            "intact_minus_cut_final_alive_pair_wins": 4.0
+          },
+          "secondary_birth_pair_wins_not_a_gate": 2.0,
+          "context_adaptation_contrast": 0.003987586599588477,
+          "final_intact_nonzero_value_lineages": 4,
+          "final_write_cut_alive_descriptive_only": 0
+        },
+        "signal-contained": {
+          "qualified_before_source_context_gate": true,
+          "gates": {
+            "hard_mechanism_healthy": true,
+            "both_cohorts_ever_nonzero_value_locus": true,
+            "final_intact_nonzero_value_lineage": true,
+            "primary_lifecycle_direction_positive": true
+          },
+          "primary_lifecycle_contrasts": {
+            "intact_minus_cut_final_alive": 841.0,
+            "intact_minus_cut_living_lineages": 6.0,
+            "intact_minus_cut_cumulative_births": 2721.0,
+            "intact_minus_cut_final_alive_pair_wins": 6.0
+          },
+          "secondary_birth_pair_wins_not_a_gate": 15.0,
+          "context_adaptation_contrast": 0.05195924070113489,
+          "final_intact_nonzero_value_lineages": 6,
+          "final_write_cut_alive_descriptive_only": 0
+        }
+      },
+      "source_mean_context_adaptation": 0.027973413650361684,
+      "source_mean_context_adaptation_positive": true,
+      "qualified": true
+    },
+    {
+      "seed": 1093318494,
+      "recodings": {
+        "rest-contained": {
+          "qualified_before_source_context_gate": true,
+          "gates": {
+            "hard_mechanism_healthy": true,
+            "both_cohorts_ever_nonzero_value_locus": true,
+            "final_intact_nonzero_value_lineage": true,
+            "primary_lifecycle_direction_positive": true
+          },
+          "primary_lifecycle_contrasts": {
+            "intact_minus_cut_final_alive": 110.0,
+            "intact_minus_cut_living_lineages": 6.0,
+            "intact_minus_cut_cumulative_births": 436.0,
+            "intact_minus_cut_final_alive_pair_wins": 6.0
+          },
+          "secondary_birth_pair_wins_not_a_gate": 3.0,
+          "context_adaptation_contrast": -0.02394037751281819,
+          "final_intact_nonzero_value_lineages": 6,
+          "final_write_cut_alive_descriptive_only": 0
+        },
+        "signal-contained": {
+          "qualified_before_source_context_gate": true,
+          "gates": {
+            "hard_mechanism_healthy": true,
+            "both_cohorts_ever_nonzero_value_locus": true,
+            "final_intact_nonzero_value_lineage": true,
+            "primary_lifecycle_direction_positive": true
+          },
+          "primary_lifecycle_contrasts": {
+            "intact_minus_cut_final_alive": 605.0,
+            "intact_minus_cut_living_lineages": 2.0,
+            "intact_minus_cut_cumulative_births": 2181.0,
+            "intact_minus_cut_final_alive_pair_wins": 2.0
+          },
+          "secondary_birth_pair_wins_not_a_gate": -2.0,
+          "context_adaptation_contrast": -0.012554630366767627,
+          "final_intact_nonzero_value_lineages": 2,
+          "final_write_cut_alive_descriptive_only": 0
+        }
+      },
+      "source_mean_context_adaptation": -0.01824750393979291,
+      "source_mean_context_adaptation_positive": false,
+      "qualified": false
+    },
+    {
+      "seed": 2142225185,
+      "recodings": {
+        "rest-contained": {
+          "qualified_before_source_context_gate": true,
+          "gates": {
+            "hard_mechanism_healthy": true,
+            "both_cohorts_ever_nonzero_value_locus": true,
+            "final_intact_nonzero_value_lineage": true,
+            "primary_lifecycle_direction_positive": true
+          },
+          "primary_lifecycle_contrasts": {
+            "intact_minus_cut_final_alive": 389.0,
+            "intact_minus_cut_living_lineages": 6.0,
+            "intact_minus_cut_cumulative_births": 1425.0,
+            "intact_minus_cut_final_alive_pair_wins": 6.0
+          },
+          "secondary_birth_pair_wins_not_a_gate": 17.0,
+          "context_adaptation_contrast": -0.016604444336422552,
+          "final_intact_nonzero_value_lineages": 6,
+          "final_write_cut_alive_descriptive_only": 0
+        },
+        "signal-contained": {
+          "qualified_before_source_context_gate": true,
+          "gates": {
+            "hard_mechanism_healthy": true,
+            "both_cohorts_ever_nonzero_value_locus": true,
+            "final_intact_nonzero_value_lineage": true,
+            "primary_lifecycle_direction_positive": true
+          },
+          "primary_lifecycle_contrasts": {
+            "intact_minus_cut_final_alive": 698.0,
+            "intact_minus_cut_living_lineages": 4.0,
+            "intact_minus_cut_cumulative_births": 3081.0,
+            "intact_minus_cut_final_alive_pair_wins": 4.0
+          },
+          "secondary_birth_pair_wins_not_a_gate": 4.0,
+          "context_adaptation_contrast": -0.010514925068873138,
+          "final_intact_nonzero_value_lineages": 4,
+          "final_write_cut_alive_descriptive_only": 0
+        }
+      },
+      "source_mean_context_adaptation": -0.013559684702647845,
+      "source_mean_context_adaptation_positive": false,
+      "qualified": false
+    },
+    {
+      "seed": 1214636792,
+      "recodings": {
+        "rest-contained": {
+          "qualified_before_source_context_gate": true,
+          "gates": {
+            "hard_mechanism_healthy": true,
+            "both_cohorts_ever_nonzero_value_locus": true,
+            "final_intact_nonzero_value_lineage": true,
+            "primary_lifecycle_direction_positive": true
+          },
+          "primary_lifecycle_contrasts": {
+            "intact_minus_cut_final_alive": 652.0,
+            "intact_minus_cut_living_lineages": 1.0,
+            "intact_minus_cut_cumulative_births": 4662.0,
+            "intact_minus_cut_final_alive_pair_wins": 1.0
+          },
+          "secondary_birth_pair_wins_not_a_gate": -14.0,
+          "context_adaptation_contrast": -0.01058949028072187,
+          "final_intact_nonzero_value_lineages": 1,
+          "final_write_cut_alive_descriptive_only": 0
+        },
+        "signal-contained": {
+          "qualified_before_source_context_gate": true,
+          "gates": {
+            "hard_mechanism_healthy": true,
+            "both_cohorts_ever_nonzero_value_locus": true,
+            "final_intact_nonzero_value_lineage": true,
+            "primary_lifecycle_direction_positive": true
+          },
+          "primary_lifecycle_contrasts": {
+            "intact_minus_cut_final_alive": 729.0,
+            "intact_minus_cut_living_lineages": 5.0,
+            "intact_minus_cut_cumulative_births": 3224.0,
+            "intact_minus_cut_final_alive_pair_wins": 5.0
+          },
+          "secondary_birth_pair_wins_not_a_gate": -6.0,
+          "context_adaptation_contrast": -0.046854200023634274,
+          "final_intact_nonzero_value_lineages": 5,
+          "final_write_cut_alive_descriptive_only": 0
+        }
+      },
+      "source_mean_context_adaptation": -0.02872184515217807,
+      "source_mean_context_adaptation_positive": false,
+      "qualified": false
+    }
+  ],
+  "winner_or_topk_selector": null,
+  "coordinate_or_sign_selector": null,
+  "claim_boundary": "Independent formal replication of the SG-52H long-run endogenous graph-owned value-selection component only. Qualification requires new sources to reproduce mechanism health, ordinary hereditary value supply, positive intact-vs-write-cut primary lifecycle direction across both Action recodings, and positive source-mean hidden-context adaptation. It does not select any value coordinate/sign, does not require write-cut extinction, and does not close the original ThoughtEvent layered-attribution experiment until qualified evolved hereditary interpretation is reconnected to the SG-38/44 physical robbery chain with controlled value removed."
+}

@@ -72,3 +72,15 @@ formal 不得：
 - 改 hidden dwell、contest/maintenance physics、Action surface、21-coordinate coverage、mutation incidence/scale、learning rate、population/horizon 来救方向。
 
 下一步只允许结果前冻结全新 source 的 independent formal replication。formal 只有在 replicated endogenous value-selection gate 通过后，才允许把 evolved hereditary interpretation 接回 SG-38/44 原始物理抢夺链并移除 controlled-value middleware。
+
+## 6. Erratum：Action-recoding context observer（SG-52I 回收后发现）
+
+SG-52H 的 `context_adaptation_audit` 复用了 legacy `_attached_action_contrast()`，该 helper 固定把 `REST` 当作 contained Action，因此在 `signal-contained` recoding 下语义反转。原始 raw records、lifecycle/机制结果保持冻结，但原文第 3 节的 `signal-contained` context 数值不能继续作为 contained-behavior evidence。
+
+按 frozen action map 机械重解释后：
+
+- seed 52721：`rest=+0.075303`、`signal=-0.082796`、source mean=`-0.003746`；
+- seed 52722：`rest=+0.042732`、`signal=+0.026702`、source mean=`+0.034717`；
+- corrected source-mean context direction=`1/2` positive。
+
+因此 SG-52H 的 **4/4 primary lifecycle positive** 与 mechanism/value-mutation evidence继续成立，但“2/2 source context adaptation positive → formal readiness”的开发期授权不成立。SG-52I 已实际运行，结果按 `docs/results/SG52I_LONGRUN_ENDOGENOUS_VALUE_SELECTION_FORMAL.md` 冻结；不得删除或回写历史 formal target 来掩盖该 observer bug。

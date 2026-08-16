@@ -9,7 +9,7 @@
 - **VAL-01 / evolved-value integration：ACTIVE。** 原始 ThoughtEvent 分层归因物理主实验仍未关闭；SG-44 已资格 controlled-value distributed attribution，但 controlled value 尚未被演化形成的 value interpretation 替换。
 - **SG-52F graph-owned value-locus bridge 已冻结为 mixed integrated development。** 4/4 mechanism/mutation/living-locus 健康，但 integrated direction 仅 1/4 正；其职责已收口为 owner reachability，不再作为 selection 结果。
 - **SG-52G standing value-locus efficacy 已完成。** 28/28 records byte-exact 回收；24/28 hard-mechanism healthy，candidate 4 因 `resolution_internal_resource_delta.0` 在 frozen hidden world 无实际 plasticity exposure 而 4/4 mechanism fail，负结果保留。其余 panel 已出现多个 result-blind ordinary-mutation value genotypes 的跨 condition retained-learning lifecycle advantage；因此 graph-owned value-locus candidate-space absence 已被排除。
-- **SG-52H long-run endogenous value selection development 已完成并冻结为 positive replication-ready evidence。** 4/4 mechanism healthy；final alive / living lineages / cumulative births / final-alive pair-win direction 均为 4/4 `intact > write-cut`，context adaptation 3/4 positive、按 source 跨 recoding 均值 2/2 positive；write-cut 4/4 最终灭绝只作描述，不升格为 formal gate。下一阶段 SG-52I independent formal replication 已结果前冻结为 FORMAL-READY。
+- **SG-52H long-run endogenous value selection development 的 lifecycle component 保留，context readiness 撤销。** 4/4 mechanism healthy 且四项 primary lifecycle direction 均 4/4 `intact > write-cut`；但 SG-52I 回收后发现 legacy context observer 在 `signal-contained` 下仍把 `REST` 当 contained。机械纠错后 SG-52H source-mean context direction 仅 1/2 positive，因此原“2/2 context positive → formal readiness”授权无效。
 - **PRED / GEN / TOPO：PARKED。** SG-51 的 direct Action-binding boundary 保留为未来设计约束；在 evolved-value integration 关闭且原始物理 ThoughtEvent attribution chain 无 controlled value 重跑前，不启动 prediction/generalization/topology 新层。
 - 主实验 authority：`docs/迭代/v0.193_思维链分层归因主实验链路.md`；统一能力重新对齐：`docs/迭代/v0.193_主体图统一能力实验重新对齐.md`。
 
@@ -30,7 +30,8 @@
 - **SG-52D：原 per-source candidate reachability gate 未过。** 一个 source 无 beneficial candidate，另一个 source 已存在 ordinary outcome-free mutation-derived beneficial candidates；因此“candidate-space absence”不成立，也禁止扩大 panel 事后找正例。
 - **SG-52E：stable structure-only beneficial trait 未识别。** 双 garden mechanism-healthy 的 8 个结构中 persistent beneficial 为 0；存在 persistent harmful 与多次 sign flip。由于 garden main effect 同样兼容结果，禁止把 sign flip 直接升级为“已识别具体 G×E 机制”。
 - SG-52D/E 的 **broad F1 structure + `mean-expressed-v1`** 不是 SG-30/38/44 controlled-value 使用的 graph-owned `node_modulation_gate` owner。继续围绕 broad F1 structure 加 garden / 扩 panel 会偏离 evolved-value integration，因此该路线在 SG-52E 后停止。
-- 所有 negative formal/development boundary 保留；不得调 gate、source、hidden dwell、contest/cost/horizon、learning rate、Action surface 或 candidate panel 去“救”既有结果。
+- **SG-52I formal 已完成但 assessor 无效。** 16/16 raw records 与 frozen assembler byte-exact；原 assessor 输出 2/8，但 `_attached_action_contrast()` 在 `signal-contained` 下错误地把 `REST` 解释为 contained。按 frozen action map posthoc 机械纠错后：16/16 mechanism healthy、15/16 primary lifecycle positive、最终只有 1/8 source 同时满足 corrected context + lifecycle gate；该 reanalysis 不是 replacement formal，也不资格 hidden-context value selection。
+- 所有 negative/invalid formal 与 development boundary 保留；不得调 gate、source、hidden dwell、contest/cost/horizon、learning rate、Action surface 或 candidate panel 去“救”既有结果。
 
 ## 4. SG-52F/G/H 冻结结果与长程选择边界
 
@@ -39,15 +40,16 @@
 - 该结果也不是 candidate-space negative：SG-52F 在 evaluation 内持续 ordinary value-locus birth mutation，故 cohort outcome 同时混合 fixed genotype efficacy、后续 mutation/drift 与 retained-learning treatment。
 - SG-52G 只允许做 owner-aligned isolation：完整 32-proposal panel 在 world outcome 前由 generic birth-mutation kernel 的 experiment initializer 生成并 SHA 冻结；helper 不是 ordinary lifecycle birth、也不施加 mutation cost。仅 pre-world fact-causal readout 可参与的 7 个 genotype 进入 efficacy assay，其余 25 个保留在 supply audit；每个 active genotype 独立 shared world、复制到 32 个 exact intact/write-cut pairs；evaluation structural mutation 全关；跨两个新 hidden schedules 与 REST/SIGNAL recoding；pair-local observer 不进入 fitness。
 - 不改 SG-52A hidden schedule family、contest/maintenance physics、21 Objective-Fact coverage、8-Action surface、mutation incidence/scale 或 feedback-plasticity learning rates；不得根据 SG-52F/G/H 结果调参。
-- SG-52H user-local 4/4 已由 frozen assembler 独立重组 byte-exact：4/4 hard-mechanism healthy；四项 primary lifecycle direction（final alive、living lineages、cumulative births、final-alive pair wins）均 4/4 positive；context-adaptation 3/4 positive，两个 source 的跨 recoding mean 均 positive。两 treatment 在早期 trajectory 都实际出现 ordinary nonzero value mutation supply，最终 intact 4/4 保留 living nonzero hereditary value locus。该结果授权 independent formal preregistration，不授权直接接回 SG-44。
+- SG-52H user-local 4/4 的 mechanism、mutation supply 与四项 primary lifecycle 4/4 positive 继续冻结；context observer erratum 后 corrected source mean 为 1/2 positive，因此不再声称其独立资格化 context readiness。
+- SG-52I fresh formal panel 中四项 primary lifecycle direction 15/16 positive；原 SG-38/44 固定 delayed physical loss coordinate `resolution_resource_delta.0` 的 final-intact population mean hereditary gate 为 14/16 positive、2/16 zero、0/16 negative。该 coordinate 身份先于 SG-52 outcome 固定，因此可作为 direct integration 的 observer-side owner alignment 证据；population mean/winner/sign 均不得写回主体。
 
 ## 5. 下一允许动作
 
-1. SG-52G candidate-space diagnostic 与 SG-52H development 均已冻结；不得继续 fixed-candidate/garden/coordinate 筛选。
-2. **运行已结果前冻结的 SG-52I independent long-run formal replication。** formal 复用 SG-52H 的 512 founders、1024 cycles、21 Objective-Fact value locus、hidden-aperiodic physics、mutation incidence/scale、intact/write-cut treatment；只换 8 个全新 formal source seeds，并跨两种 Action recoding 共形成 16 records。
-3. formal gate 不使用 SG-52H 的具体 effect size，也不要求 write-cut 灭绝；只资格 mechanism、ordinary hereditary value supply、跨 recoding primary lifecycle direction 与 source-level hidden-context adaptation direction。
-4. 只有 independent formal 真正资格化 endogenous value selection 后，才把 evolved hereditary interpretation 接回 SG-38/44 同一抢夺—失去—重遇物理链，并在 **无 controlled value** 条件下重跑原始 ThoughtEvent 分层归因主实验。
-5. 第 4 步关闭前，PRED / GEN / TOPO 继续 PARKED。
+1. SG-52I 原 formal verdict 以 `INVALID-ASSESSOR-RECODING-BUG` 冻结；posthoc corrected 1/8 只作诊断，不修改 frozen target/source，也不重新定义 formal 成功。
+2. **停止继续 SG-52 hidden-proxy rescue。** 不调 context gate、hidden dwell、contest/cost/horizon、learning rate，不再加 candidate/garden/coordinate 筛选。
+3. 回到原始 ThoughtEvent 主实验，结果前冻结 SG-53 evolved-value physical integration development：全新 long-run selection source 从 zero founder 演化；final donor 只按 living lineage identity 取 representative，不按 gate sign / lifecycle outcome / context score 选 winner；清空 lifetime acquired state后，把 donor 在 SG-38 从一开始就固定的 `resolution_resource_delta.0` hereditary gate 接回 SG-44 robbery early/late causal chain。
+4. SG-53 必须保留 controlled `+1` 仅作 fixture-health 对照、zero-value / recall-cut / write-cut controls；treatment 的 value authority 只能来自 donor hereditary gate。若 direct integration 失败，按主实验第 7 节 owner 分流，而不是先救 SG-52 proxy。
+5. evolved-value physical integration 关闭前，PRED / GEN / TOPO 继续 PARKED。
 
 ## 6. 类型化任务进度树
 
@@ -62,8 +64,9 @@ SubjectEvolution
 │       ├── [FROZEN-BOUNDARY] SG-52E stable broad-structure trait not identified
 │       ├── [FROZEN-MIXED] SG-52F graph-owned value-locus integrated bridge
 │       ├── [FROZEN-DIAGNOSTIC] SG-52G standing value-locus efficacy (candidate-space absence rejected)
-│       ├── [DONE-DEVELOPMENT] SG-52H long-run endogenous graph-owned value selection (4/4 primary lifecycle direction positive)
-│       └── [FORMAL-READY] SG-52I independent long-run formal replication (8 fresh sources × 2 recodings = 16 records)
+│       ├── [FROZEN-DEVELOPMENT] SG-52H long-run lifecycle component (4/4 primary positive; context observer erratum)
+│       ├── [FROZEN-INVALID-FORMAL] SG-52I (16/16 records; legacy recoding observer invalid; corrected diagnostic 1/8)
+│       └── [NEXT-MAIN-EXP] SG-53 evolved-value → original physical ThoughtEvent integration
 ├── [BRANCH-EXP]
 │   └── historical branch experiments frozen in result/history ledgers；不得替代当前主线
 ├── [PARAM-EXP]
@@ -81,7 +84,7 @@ SubjectEvolution
 
 ## 7. 当前交付与验证边界
 
-- SG-52H result freeze 与后续 SG-52I formal preregistration / runner 都必须保持 `PROJECT_STATUS.md` 同提交同步；不得产生普通 status-only progress commit。
+- SG-52I invalid-formal freeze 与 SG-53 direct-integration preregistration 必须分别保持 `PROJECT_STATUS.md` 同提交同步；不得产生普通 status-only progress commit。
 - 本轮源码只新增/修改 study-specific experiment、tests 与研究文档，未改 shared runtime/config/checkpoint；validation impact guard 若仍判定无需 FULL，则按 INTEGRATION 收口；若 guard 判定共享影响，立即升级 FULL。
 - Git promotion 仍执行 exploration atomic commits → `git format-patch -k` → promotion `git am -k --3way` → main `git merge --ff-only`；失败 promotion branch 保留，多提交且已 merge 的 exploration/promotion branch 也不删除。
 - 灾难恢复交付必须保留真实 `.git` / refs / reflogs；增量升级只走 `se-workspace patch replay` 的 Exact Patch Replay 包。

@@ -1,0 +1,372 @@
+{
+  "schema": "se-sg52i-posthoc-recoding-observer-diagnosis-v1",
+  "status": "POSTHOC-DIAGNOSIS-ORIGINAL-FORMAL-INVALID-RECODING-OBSERVER",
+  "formal_target_sha256": "fcc650487055e3b1631f2251158a63a3eef343c4dc04fffe27785fdc699ebc1a",
+  "original_formal_status": "NOT-QUALIFIED-LONGRUN-ENDOGENOUS-GRAPH-OWNED-VALUE-SELECTION",
+  "original_formal_qualified": false,
+  "original_qualified_source_count": 2,
+  "original_required_source_count": 7,
+  "bug": {
+    "observer": "_attached_action_contrast",
+    "fault": "hard-coded REST as contained under signal-contained recoding",
+    "rest_action": 0,
+    "signal_action": 5,
+    "rest_contained_action": 0,
+    "signal_contained_action": 5,
+    "formal_scientific_verdict_valid": false
+  },
+  "posthoc_corrected_gate_is_not_a_replacement_formal": true,
+  "posthoc_corrected_source_count": 1,
+  "posthoc_corrected_gate_would_qualify": false,
+  "record_count": 16,
+  "mechanism_healthy_records": 16,
+  "primary_lifecycle_positive_records": 15,
+  "resource0_coordinate_identity": "resolution_resource_delta.0",
+  "resource0_final_intact_population_mean_signs": {
+    "positive": 14,
+    "zero": 2,
+    "negative": 0
+  },
+  "sources": [
+    {
+      "seed": 980968233,
+      "recodings": {
+        "rest-contained": {
+          "primary_lifecycle_direction_positive": true,
+          "hard_mechanism_healthy": true,
+          "original_context_adaptation_contrast": -0.023573755023072684,
+          "corrected_context_adaptation_contrast": -0.023573755023072684,
+          "resource0_final_intact_population_mean_gate": 0.08668028563261032
+        },
+        "signal-contained": {
+          "primary_lifecycle_direction_positive": true,
+          "hard_mechanism_healthy": true,
+          "original_context_adaptation_contrast": -0.0033143987780921425,
+          "corrected_context_adaptation_contrast": 0.003314398778091976,
+          "resource0_final_intact_population_mean_gate": 0.02566093131838963
+        }
+      },
+      "all_recodings_primary_lifecycle_positive": true,
+      "all_recodings_hard_mechanism_healthy": true,
+      "corrected_source_mean_context_adaptation": -0.010129678122490354,
+      "corrected_source_mean_context_adaptation_positive": false,
+      "posthoc_corrected_gate_would_qualify_source": false
+    },
+    {
+      "seed": 1644652191,
+      "recodings": {
+        "rest-contained": {
+          "primary_lifecycle_direction_positive": true,
+          "hard_mechanism_healthy": true,
+          "original_context_adaptation_contrast": -0.0061254170667212615,
+          "corrected_context_adaptation_contrast": -0.0061254170667212615,
+          "resource0_final_intact_population_mean_gate": 0.020381971971312567
+        },
+        "signal-contained": {
+          "primary_lifecycle_direction_positive": false,
+          "hard_mechanism_healthy": true,
+          "original_context_adaptation_contrast": -0.028868736947821938,
+          "corrected_context_adaptation_contrast": 0.028868736947821938,
+          "resource0_final_intact_population_mean_gate": 0.0
+        }
+      },
+      "all_recodings_primary_lifecycle_positive": false,
+      "all_recodings_hard_mechanism_healthy": true,
+      "corrected_source_mean_context_adaptation": 0.011371659940550338,
+      "corrected_source_mean_context_adaptation_positive": true,
+      "posthoc_corrected_gate_would_qualify_source": false
+    },
+    {
+      "seed": 1620372511,
+      "recodings": {
+        "rest-contained": {
+          "primary_lifecycle_direction_positive": true,
+          "hard_mechanism_healthy": true,
+          "original_context_adaptation_contrast": -0.06656816108637664,
+          "corrected_context_adaptation_contrast": -0.06656816108637664,
+          "resource0_final_intact_population_mean_gate": 0.011810727417469025
+        },
+        "signal-contained": {
+          "primary_lifecycle_direction_positive": true,
+          "hard_mechanism_healthy": true,
+          "original_context_adaptation_contrast": -0.04555058027095543,
+          "corrected_context_adaptation_contrast": 0.045550580270955376,
+          "resource0_final_intact_population_mean_gate": 0.003133296850316789
+        }
+      },
+      "all_recodings_primary_lifecycle_positive": true,
+      "all_recodings_hard_mechanism_healthy": true,
+      "corrected_source_mean_context_adaptation": -0.010508790407710633,
+      "corrected_source_mean_context_adaptation_positive": false,
+      "posthoc_corrected_gate_would_qualify_source": false
+    },
+    {
+      "seed": 1550105067,
+      "recodings": {
+        "rest-contained": {
+          "primary_lifecycle_direction_positive": true,
+          "hard_mechanism_healthy": true,
+          "original_context_adaptation_contrast": 0.013565030244012566,
+          "corrected_context_adaptation_contrast": 0.013565030244012566,
+          "resource0_final_intact_population_mean_gate": 0.0
+        },
+        "signal-contained": {
+          "primary_lifecycle_direction_positive": true,
+          "hard_mechanism_healthy": true,
+          "original_context_adaptation_contrast": 0.035418407379909866,
+          "corrected_context_adaptation_contrast": -0.035418407379909866,
+          "resource0_final_intact_population_mean_gate": 0.025374197367444097
+        }
+      },
+      "all_recodings_primary_lifecycle_positive": true,
+      "all_recodings_hard_mechanism_healthy": true,
+      "corrected_source_mean_context_adaptation": -0.01092668856794865,
+      "corrected_source_mean_context_adaptation_positive": false,
+      "posthoc_corrected_gate_would_qualify_source": false
+    },
+    {
+      "seed": 1906691164,
+      "recodings": {
+        "rest-contained": {
+          "primary_lifecycle_direction_positive": true,
+          "hard_mechanism_healthy": true,
+          "original_context_adaptation_contrast": 0.003987586599588477,
+          "corrected_context_adaptation_contrast": 0.003987586599588477,
+          "resource0_final_intact_population_mean_gate": 0.0370167910080889
+        },
+        "signal-contained": {
+          "primary_lifecycle_direction_positive": true,
+          "hard_mechanism_healthy": true,
+          "original_context_adaptation_contrast": 0.05195924070113489,
+          "corrected_context_adaptation_contrast": -0.05195924070113489,
+          "resource0_final_intact_population_mean_gate": 0.029080264154582435
+        }
+      },
+      "all_recodings_primary_lifecycle_positive": true,
+      "all_recodings_hard_mechanism_healthy": true,
+      "corrected_source_mean_context_adaptation": -0.023985827050773206,
+      "corrected_source_mean_context_adaptation_positive": false,
+      "posthoc_corrected_gate_would_qualify_source": false
+    },
+    {
+      "seed": 1093318494,
+      "recodings": {
+        "rest-contained": {
+          "primary_lifecycle_direction_positive": true,
+          "hard_mechanism_healthy": true,
+          "original_context_adaptation_contrast": -0.02394037751281819,
+          "corrected_context_adaptation_contrast": -0.02394037751281819,
+          "resource0_final_intact_population_mean_gate": 0.005812476389110088
+        },
+        "signal-contained": {
+          "primary_lifecycle_direction_positive": true,
+          "hard_mechanism_healthy": true,
+          "original_context_adaptation_contrast": -0.012554630366767627,
+          "corrected_context_adaptation_contrast": 0.012554630366767572,
+          "resource0_final_intact_population_mean_gate": 0.0037784740082488573
+        }
+      },
+      "all_recodings_primary_lifecycle_positive": true,
+      "all_recodings_hard_mechanism_healthy": true,
+      "corrected_source_mean_context_adaptation": -0.005692873573025309,
+      "corrected_source_mean_context_adaptation_positive": false,
+      "posthoc_corrected_gate_would_qualify_source": false
+    },
+    {
+      "seed": 2142225185,
+      "recodings": {
+        "rest-contained": {
+          "primary_lifecycle_direction_positive": true,
+          "hard_mechanism_healthy": true,
+          "original_context_adaptation_contrast": -0.016604444336422552,
+          "corrected_context_adaptation_contrast": -0.016604444336422552,
+          "resource0_final_intact_population_mean_gate": 0.018814449303886423
+        },
+        "signal-contained": {
+          "primary_lifecycle_direction_positive": true,
+          "hard_mechanism_healthy": true,
+          "original_context_adaptation_contrast": -0.010514925068873138,
+          "corrected_context_adaptation_contrast": 0.010514925068873138,
+          "resource0_final_intact_population_mean_gate": 0.011124783593168572
+        }
+      },
+      "all_recodings_primary_lifecycle_positive": true,
+      "all_recodings_hard_mechanism_healthy": true,
+      "corrected_source_mean_context_adaptation": -0.0030447596337747074,
+      "corrected_source_mean_context_adaptation_positive": false,
+      "posthoc_corrected_gate_would_qualify_source": false
+    },
+    {
+      "seed": 1214636792,
+      "recodings": {
+        "rest-contained": {
+          "primary_lifecycle_direction_positive": true,
+          "hard_mechanism_healthy": true,
+          "original_context_adaptation_contrast": -0.01058949028072187,
+          "corrected_context_adaptation_contrast": -0.01058949028072187,
+          "resource0_final_intact_population_mean_gate": 0.26523253041679506
+        },
+        "signal-contained": {
+          "primary_lifecycle_direction_positive": true,
+          "hard_mechanism_healthy": true,
+          "original_context_adaptation_contrast": -0.046854200023634274,
+          "corrected_context_adaptation_contrast": 0.04685420002363422,
+          "resource0_final_intact_population_mean_gate": 0.009743695925353976
+        }
+      },
+      "all_recodings_primary_lifecycle_positive": true,
+      "all_recodings_hard_mechanism_healthy": true,
+      "corrected_source_mean_context_adaptation": 0.018132354871456174,
+      "corrected_source_mean_context_adaptation_positive": true,
+      "posthoc_corrected_gate_would_qualify_source": true
+    }
+  ],
+  "records": [
+    {
+      "seed": 980968233,
+      "recoding": "rest-contained",
+      "original_context_adaptation_contrast": -0.023573755023072684,
+      "corrected_context_adaptation_contrast": -0.023573755023072684,
+      "primary_lifecycle_direction_positive": true,
+      "hard_mechanism_healthy": true,
+      "resource0_final_intact_population_mean_gate": 0.08668028563261032
+    },
+    {
+      "seed": 980968233,
+      "recoding": "signal-contained",
+      "original_context_adaptation_contrast": -0.0033143987780921425,
+      "corrected_context_adaptation_contrast": 0.003314398778091976,
+      "primary_lifecycle_direction_positive": true,
+      "hard_mechanism_healthy": true,
+      "resource0_final_intact_population_mean_gate": 0.02566093131838963
+    },
+    {
+      "seed": 1644652191,
+      "recoding": "rest-contained",
+      "original_context_adaptation_contrast": -0.0061254170667212615,
+      "corrected_context_adaptation_contrast": -0.0061254170667212615,
+      "primary_lifecycle_direction_positive": true,
+      "hard_mechanism_healthy": true,
+      "resource0_final_intact_population_mean_gate": 0.020381971971312567
+    },
+    {
+      "seed": 1644652191,
+      "recoding": "signal-contained",
+      "original_context_adaptation_contrast": -0.028868736947821938,
+      "corrected_context_adaptation_contrast": 0.028868736947821938,
+      "primary_lifecycle_direction_positive": false,
+      "hard_mechanism_healthy": true,
+      "resource0_final_intact_population_mean_gate": 0.0
+    },
+    {
+      "seed": 1620372511,
+      "recoding": "rest-contained",
+      "original_context_adaptation_contrast": -0.06656816108637664,
+      "corrected_context_adaptation_contrast": -0.06656816108637664,
+      "primary_lifecycle_direction_positive": true,
+      "hard_mechanism_healthy": true,
+      "resource0_final_intact_population_mean_gate": 0.011810727417469025
+    },
+    {
+      "seed": 1620372511,
+      "recoding": "signal-contained",
+      "original_context_adaptation_contrast": -0.04555058027095543,
+      "corrected_context_adaptation_contrast": 0.045550580270955376,
+      "primary_lifecycle_direction_positive": true,
+      "hard_mechanism_healthy": true,
+      "resource0_final_intact_population_mean_gate": 0.003133296850316789
+    },
+    {
+      "seed": 1550105067,
+      "recoding": "rest-contained",
+      "original_context_adaptation_contrast": 0.013565030244012566,
+      "corrected_context_adaptation_contrast": 0.013565030244012566,
+      "primary_lifecycle_direction_positive": true,
+      "hard_mechanism_healthy": true,
+      "resource0_final_intact_population_mean_gate": 0.0
+    },
+    {
+      "seed": 1550105067,
+      "recoding": "signal-contained",
+      "original_context_adaptation_contrast": 0.035418407379909866,
+      "corrected_context_adaptation_contrast": -0.035418407379909866,
+      "primary_lifecycle_direction_positive": true,
+      "hard_mechanism_healthy": true,
+      "resource0_final_intact_population_mean_gate": 0.025374197367444097
+    },
+    {
+      "seed": 1906691164,
+      "recoding": "rest-contained",
+      "original_context_adaptation_contrast": 0.003987586599588477,
+      "corrected_context_adaptation_contrast": 0.003987586599588477,
+      "primary_lifecycle_direction_positive": true,
+      "hard_mechanism_healthy": true,
+      "resource0_final_intact_population_mean_gate": 0.0370167910080889
+    },
+    {
+      "seed": 1906691164,
+      "recoding": "signal-contained",
+      "original_context_adaptation_contrast": 0.05195924070113489,
+      "corrected_context_adaptation_contrast": -0.05195924070113489,
+      "primary_lifecycle_direction_positive": true,
+      "hard_mechanism_healthy": true,
+      "resource0_final_intact_population_mean_gate": 0.029080264154582435
+    },
+    {
+      "seed": 1093318494,
+      "recoding": "rest-contained",
+      "original_context_adaptation_contrast": -0.02394037751281819,
+      "corrected_context_adaptation_contrast": -0.02394037751281819,
+      "primary_lifecycle_direction_positive": true,
+      "hard_mechanism_healthy": true,
+      "resource0_final_intact_population_mean_gate": 0.005812476389110088
+    },
+    {
+      "seed": 1093318494,
+      "recoding": "signal-contained",
+      "original_context_adaptation_contrast": -0.012554630366767627,
+      "corrected_context_adaptation_contrast": 0.012554630366767572,
+      "primary_lifecycle_direction_positive": true,
+      "hard_mechanism_healthy": true,
+      "resource0_final_intact_population_mean_gate": 0.0037784740082488573
+    },
+    {
+      "seed": 2142225185,
+      "recoding": "rest-contained",
+      "original_context_adaptation_contrast": -0.016604444336422552,
+      "corrected_context_adaptation_contrast": -0.016604444336422552,
+      "primary_lifecycle_direction_positive": true,
+      "hard_mechanism_healthy": true,
+      "resource0_final_intact_population_mean_gate": 0.018814449303886423
+    },
+    {
+      "seed": 2142225185,
+      "recoding": "signal-contained",
+      "original_context_adaptation_contrast": -0.010514925068873138,
+      "corrected_context_adaptation_contrast": 0.010514925068873138,
+      "primary_lifecycle_direction_positive": true,
+      "hard_mechanism_healthy": true,
+      "resource0_final_intact_population_mean_gate": 0.011124783593168572
+    },
+    {
+      "seed": 1214636792,
+      "recoding": "rest-contained",
+      "original_context_adaptation_contrast": -0.01058949028072187,
+      "corrected_context_adaptation_contrast": -0.01058949028072187,
+      "primary_lifecycle_direction_positive": true,
+      "hard_mechanism_healthy": true,
+      "resource0_final_intact_population_mean_gate": 0.26523253041679506
+    },
+    {
+      "seed": 1214636792,
+      "recoding": "signal-contained",
+      "original_context_adaptation_contrast": -0.046854200023634274,
+      "corrected_context_adaptation_contrast": 0.04685420002363422,
+      "primary_lifecycle_direction_positive": true,
+      "hard_mechanism_healthy": true,
+      "resource0_final_intact_population_mean_gate": 0.009743695925353976
+    }
+  ],
+  "claim_boundary": "The frozen SG-52I formal assessor is invalid because its context observer does not follow the frozen Action recoding. A mechanical recoding-aware posthoc diagnosis still fails the preregistered 7/8 source requirement, so the bug does not rescue the route. This diagnosis is not a replacement formal and does not qualify long-run hidden-context value selection. Primary lifecycle and hereditary-value observations remain component evidence only.",
+  "canonical_sha256": "230d8b249c766e8e79abc791ab9d4cfcd40247b397be1195254980a844fd548c"
+}
