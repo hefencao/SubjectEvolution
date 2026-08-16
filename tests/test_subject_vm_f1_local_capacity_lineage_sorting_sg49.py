@@ -28,3 +28,9 @@ def test_sg49_frozen_trait_stratification_preserves_unhealthy_variants():
     for source in traits.values():
         for row in source.values():
             assert (row["thought_content_uplift"] is not None) == row["mechanism_capable"]
+
+
+def test_sg49_reuses_frozen_f1_density_material_flux_owner():
+    fp=Parameters().f1(); fp.validate()
+    assert fp.founders == 64 and fp.max_entities == 192 and fp.cycles == 128
+    assert fp.experience_density_multiplier == 2

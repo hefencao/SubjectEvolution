@@ -7,3 +7,7 @@ For each frozen SG-48 source, the exact four structure identities are regenerate
 Two same-seed ecologies are run: `identity` Thought content and equal-cost `zero-content-control`.  Capacity labels are observer-only.  `mechanism_capable` is defined for every variant from the frozen SG-48 common-garden hard gates; continuous Thought-content uplift is interpreted only inside that capable stratum.  Final descendant abundance by founder structure is the ecological readout.  No capacity label enters policy, feedback, birth, death, mutation or fitness.
 
 Development is descriptive only.  It asks whether standing-trait lineage sorting is identifiable and whether any sorting is specifically associated with Thought content.  It does not preregister a positive selection threshold and cannot qualify ecological selection.  No prediction/generalization/topology layer is added.
+
+## prereg fixture correction before any world result
+
+The first smoke attempt was rejected by frozen F1 parameter validation before Simulation construction because a study-local parameter helper increased object density without applying F1-v17's coupled material-flux formula.  No world result was produced.  SG-49 now calls the exact SG-48/F1-v17 `_parameters()` scale owner; no seed, cycle, density or ecological budget is newly chosen.

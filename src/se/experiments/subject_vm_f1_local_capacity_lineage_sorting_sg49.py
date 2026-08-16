@@ -55,16 +55,16 @@ class Parameters:
             raise ValueError("SG-49 Thought contract changed")
 
     def f1(self):
-        # Reuse the same F1 scale owner used by SG-48's common garden; this is
-        # development-only sorting, not the SG-47 512-founder formal scale.
-        return replace(
-            f1.Parameters(),
-            founders=self.founders,
-            max_entities=self.max_entities,
+        # Reuse the exact SG-48/F1-v17 scale owner so experience density and
+        # total material flux remain coupled by the already-frozen formula.
+        fp = sg48.f1cr._parameters(
             cycles=self.cycles,
-            objects_per_cycle=(self.founders // 4) * self.experience_density,
-            experience_density_multiplier=self.experience_density,
+            population_scale=1,
+            experience_density=self.experience_density,
         )
+        if (fp.founders, fp.max_entities) != (self.founders, self.max_entities):
+            raise RuntimeError("SG-49 F1 scale owner drifted")
+        return fp
 
 
 def route_audit() -> dict[str, Any]:
