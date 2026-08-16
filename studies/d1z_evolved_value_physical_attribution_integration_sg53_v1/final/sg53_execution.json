@@ -1,0 +1,9 @@
+{
+  "schema": "se-sg53-evolved-value-physical-attribution-execution-v1",
+  "status": "COMPLETE",
+  "target_sha256": "b3dd1f48662cce14d7688a0d3fc93b22051172618de185f3e270c1bc2512cdc9",
+  "selection_records": 4,
+  "expected_selection_records": 4,
+  "physical_records": 96,
+  "expected_physical_records": 96
+}

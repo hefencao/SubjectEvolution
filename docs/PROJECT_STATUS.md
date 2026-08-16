@@ -10,6 +10,8 @@
 - **SG-52F graph-owned value-locus bridge 已冻结为 mixed integrated development。** 4/4 mechanism/mutation/living-locus 健康，但 integrated direction 仅 1/4 正；其职责已收口为 owner reachability，不再作为 selection 结果。
 - **SG-52G standing value-locus efficacy 已完成。** 28/28 records byte-exact 回收；24/28 hard-mechanism healthy，candidate 4 因 `resolution_internal_resource_delta.0` 在 frozen hidden world 无实际 plasticity exposure 而 4/4 mechanism fail，负结果保留。其余 panel 已出现多个 result-blind ordinary-mutation value genotypes 的跨 condition retained-learning lifecycle advantage；因此 graph-owned value-locus candidate-space absence 已被排除。
 - **SG-52H long-run endogenous value selection development 的 lifecycle component 保留，context readiness 撤销。** 4/4 mechanism healthy 且四项 primary lifecycle direction 均 4/4 `intact > write-cut`；但 SG-52I 回收后发现 legacy context observer 在 `signal-contained` 下仍把 `REST` 当 contained。机械纠错后 SG-52H source-mean context direction 仅 1/2 positive，因此原“2/2 context positive → formal readiness”授权无效。
+- **SG-53 direct integration 已完成并冻结为 value-carrier-null boundary。** 4/4 selection + 96/96 physical records byte-exact；4 个 identity-only donor 在预先固定的 `resolution_resource_delta.0` hereditary gate 全为 0，因此 evolved physical treatment 实际退化为 zero-value，不能解释为 ThoughtEvent attribution negative。SG-52 final populations存在该 coordinate 的 ordinary mutation supply，但 prevalence/sign 不稳定。
+- **SG-14 aligned owner 重新提升为当前直接复用资产。** SG-14 已 formal 8/8 资格 neutral graph-owned multi-fact value readout selection，其中 useful fact 明确包含 `resolution_resource_delta[0]`；posthoc observer-only exact-coordinate rerun只作 route support，不替代 SG-14 formal，也不得用于挑正 donor。
 - **PRED / GEN / TOPO：PARKED。** SG-51 的 direct Action-binding boundary 保留为未来设计约束；在 evolved-value integration 关闭且原始物理 ThoughtEvent attribution chain 无 controlled value 重跑前，不启动 prediction/generalization/topology 新层。
 - 主实验 authority：`docs/迭代/v0.193_思维链分层归因主实验链路.md`；统一能力重新对齐：`docs/迭代/v0.193_主体图统一能力实验重新对齐.md`。
 
@@ -47,8 +49,8 @@
 
 1. SG-52I 原 formal verdict 以 `INVALID-ASSESSOR-RECODING-BUG` 冻结；posthoc corrected 1/8 只作诊断，不修改 frozen target/source，也不重新定义 formal 成功。
 2. **停止继续 SG-52 hidden-proxy rescue。** 不调 context gate、hidden dwell、contest/cost/horizon、learning rate，不再加 candidate/garden/coordinate 筛选。
-3. **SG-53 已 result-before 实现并等待本地 development。** 两个全新 long-run selection source `53001/53002` × 两种 hidden-world Action recoding，共4条512-founder/1024-cycle selection record；final donor 固定按“最小 living intact lineage ID → lineage 内最小 entity ID”取 representative，不读取 gate sign / lifecycle outcome / context score / survivor rank。
-4. 每个 donor 只把 SG-38 从一开始就固定的 `resolution_resource_delta.0` hereditary modulation scalar 原样映射到同一 physical-loss feedback owner；fresh SG-38 simulation 不转移 lifetime acquired state。随后运行 exposure/defense causal world × 两种 physical Action recoding × `evolved-intact / causal-recall-cut / noncausal-recall-cut / write-cut / zero-value / controlled-intact`，共96条短 physical record。controlled `+1` 仅作 fixture-health；development 无新增 positive threshold。失败按主实验第7节 owner 分流，不回头救 SG-52 proxy。
+3. **SG-53 已冻结为 value-carrier-null integration boundary。** 不改变 SG-38/44 attribution owner：4 个 result-blind identity donor 的固定 `resolution_resource_delta.0` gate 恰好全为0，所以96条 physical treatment没有携带 evolved value；该结果不作为 ThoughtEvent attribution negative。
+4. **下一步改为复用 SG-14 已资格的 aligned value-selection owner。** SG-14 的 preregistered useful readout本就包含 `resolution_resource_delta[0]`；fresh selection 后必须按 identity hash 固定抽样 final living donor panel，禁止按 gate sign/magnitude、fitness、useful-score或 physical outcome筛 donor，抽到 zero gate 也保留。随后仍只把固定 resource0 hereditary scalar 接到原 SG-38/44 physical chain。
 5. evolved-value physical integration 关闭前，PRED / GEN / TOPO 继续 PARKED。
 
 ## 6. 类型化任务进度树
@@ -66,7 +68,8 @@ SubjectEvolution
 │       ├── [FROZEN-DIAGNOSTIC] SG-52G standing value-locus efficacy (candidate-space absence rejected)
 │       ├── [FROZEN-DEVELOPMENT] SG-52H long-run lifecycle component (4/4 primary positive; context observer erratum)
 │       ├── [FROZEN-INVALID-FORMAL] SG-52I (16/16 records; legacy recoding observer invalid; corrected diagnostic 1/8)
-│       └── [DEVELOPMENT-READY] SG-53 evolved-value → original physical ThoughtEvent integration (4 long-run selection + 96 physical records)
+│       ├── [FROZEN-BOUNDARY] SG-53 direct integration (4/4 selection + 96/96 physical; all fixed-owner donors zero)
+│       └── [NEXT] SG-54 SG-14-owned resource0 → original physical ThoughtEvent integration
 ├── [BRANCH-EXP]
 │   └── historical branch experiments frozen in result/history ledgers；不得替代当前主线
 ├── [PARAM-EXP]
@@ -84,7 +87,7 @@ SubjectEvolution
 
 ## 7. 当前交付与验证边界
 
-- SG-52I invalid-formal freeze 与 SG-53 direct-integration preregistration 必须分别保持 `PROJECT_STATUS.md` 同提交同步；不得产生普通 status-only progress commit。
+- SG-53 result freeze 与后续 SG-14-aligned direct-integration preregistration 必须分别保持 `PROJECT_STATUS.md` 同提交同步；不得产生普通 status-only progress commit。
 - 本轮源码只新增/修改 study-specific experiment、tests 与研究文档，未改 shared runtime/config/checkpoint；validation impact guard 若仍判定无需 FULL，则按 INTEGRATION 收口；若 guard 判定共享影响，立即升级 FULL。
 - Git promotion 仍执行 exploration atomic commits → `git format-patch -k` → promotion `git am -k --3way` → main `git merge --ff-only`；失败 promotion branch 保留，多提交且已 merge 的 exploration/promotion branch 也不删除。
 - 灾难恢复交付必须保留真实 `.git` / refs / reflogs；增量升级只走 `se-workspace patch replay` 的 Exact Patch Replay 包。

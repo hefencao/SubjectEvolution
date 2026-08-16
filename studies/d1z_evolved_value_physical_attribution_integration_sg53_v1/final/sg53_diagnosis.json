@@ -1,0 +1,83 @@
+{
+  "schema": "se-sg53-direct-integration-diagnosis-v1",
+  "status": "DEVELOPMENT-NOT-READY-VALUE-CARRIER-ZERO-AT-FIXED-PHYSICAL-OWNER",
+  "target_sha256": "b3dd1f48662cce14d7688a0d3fc93b22051172618de185f3e270c1bc2512cdc9",
+  "development_report_sha256": "1b7ef042b4a5ce6cf44d82217909b27814b7d5bd36cd999984ef2d064bc638bd",
+  "independent_reassembly_byte_exact": true,
+  "selection_records": 4,
+  "physical_records": 96,
+  "all_identity_donor_resource0_gates_zero": true,
+  "donor_rows": [
+    {
+      "selection_seed": 53001,
+      "selection_recoding": "rest-contained",
+      "intact_final_alive": 214,
+      "intact_living_lineages": 2,
+      "identity_donor_gate": 0.0,
+      "identity_donor_nonzero_coordinate_indices": [
+        14
+      ],
+      "resource0_population_nonzero_subjects": 2,
+      "resource0_population_positive_subjects": 2,
+      "resource0_population_negative_subjects": 0,
+      "resource0_population_mean_gate": 0.0024081603667446385,
+      "resource0_population_max_abs_gate": 0.33601289987564087
+    },
+    {
+      "selection_seed": 53001,
+      "selection_recoding": "signal-contained",
+      "intact_final_alive": 644,
+      "intact_living_lineages": 3,
+      "identity_donor_gate": 0.0,
+      "identity_donor_nonzero_coordinate_indices": [
+        8
+      ],
+      "resource0_population_nonzero_subjects": 49,
+      "resource0_population_positive_subjects": 4,
+      "resource0_population_negative_subjects": 45,
+      "resource0_population_mean_gate": -0.008644145722529903,
+      "resource0_population_max_abs_gate": 0.4822889268398285
+    },
+    {
+      "selection_seed": 53002,
+      "selection_recoding": "rest-contained",
+      "intact_final_alive": 788,
+      "intact_living_lineages": 6,
+      "identity_donor_gate": 0.0,
+      "identity_donor_nonzero_coordinate_indices": [
+        10,
+        11
+      ],
+      "resource0_population_nonzero_subjects": 79,
+      "resource0_population_positive_subjects": 74,
+      "resource0_population_negative_subjects": 5,
+      "resource0_population_mean_gate": 0.014216048388888463,
+      "resource0_population_max_abs_gate": 0.4551585912704468
+    },
+    {
+      "selection_seed": 53002,
+      "selection_recoding": "signal-contained",
+      "intact_final_alive": 86,
+      "intact_living_lineages": 7,
+      "identity_donor_gate": 0.0,
+      "identity_donor_nonzero_coordinate_indices": [
+        11
+      ],
+      "resource0_population_nonzero_subjects": 1,
+      "resource0_population_positive_subjects": 1,
+      "resource0_population_negative_subjects": 0,
+      "resource0_population_mean_gate": 0.0016520066663276317,
+      "resource0_population_max_abs_gate": 0.14207257330417633
+    }
+  ],
+  "evolved_physical_combos": 8,
+  "evolved_zero_reweight_combos": 8,
+  "controlled_direction_combos": 8,
+  "controlled_causal_floor_combos": 7,
+  "interpretation": [
+    "SG-53 does not test a nonzero evolved value carrier at the fixed SG-38 material-loss owner because all four result-blind identity donors have exactly zero hereditary modulation at resolution_resource_delta.0.",
+    "The final SG-52-selected populations do contain some nonzero resolution_resource_delta.0 variants, but prevalence and sign vary strongly across source/recoding; therefore the zero donors are not evidence that mutation supply is absent.",
+    "Because evolved physical arms are value-carrier-null, their zero attribution/physical reweight cannot be attributed to ThoughtEvent recall, eligibility, plasticity, or custody manifestation failure.",
+    "The next route must reuse an already-qualified value-selection owner aligned to the fixed physical fact or otherwise test final-population donor prevalence without gate/outcome selection; it must not tune SG-52 hidden-world parameters or select a positive SG-53 survivor post hoc."
+  ]
+}

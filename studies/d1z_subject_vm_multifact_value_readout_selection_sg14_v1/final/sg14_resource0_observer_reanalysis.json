@@ -1,0 +1,369 @@
+{
+  "schema": "se-sg14-resource0-observer-reanalysis-v1",
+  "status": "POSTHOC-OBSERVER-ONLY-EXACT-COORDINATE-SUPPORT",
+  "formal_replacement": false,
+  "target_sha256": "917d45db28dc7b615fbee1ff83e8165d1f7bec03ecab640c575c783c1f5af97e",
+  "frozen_formal_report_sha256": "a2c72f44b775d673162467cc04ac88761b22fbbc51f7fa242c2df7bb40d205c0",
+  "coordinate": "resolution_resource_delta.0",
+  "coordinate_role_preexisting": true,
+  "simulation_or_selection_changed": false,
+  "all_action_trajectory_fingerprints_match_frozen_formal": true,
+  "sources": [
+    {
+      "seed": 760048475,
+      "action_trajectory_fingerprint_match": {
+        "controlled-value-intact": true,
+        "controlled-value-write-cut": true,
+        "de-novo-intact": true,
+        "de-novo-write-cut": true
+      },
+      "intact_resource0_mutation_supply": {
+        "count": 27,
+        "positive": 9,
+        "negative": 18,
+        "zero": 0,
+        "positive_fraction_nonzero": 0.3333333333333333,
+        "mean": -2.6751144285555237
+      },
+      "cut_resource0_mutation_supply": {
+        "count": 28,
+        "positive": 9,
+        "negative": 19,
+        "zero": 0,
+        "positive_fraction_nonzero": 0.32142857142857145,
+        "mean": -3.1900172041995183
+      },
+      "intact_final_resource0_readout": {
+        "count": 31,
+        "positive": 8,
+        "negative": 0,
+        "zero": 23,
+        "positive_fraction_nonzero": 1.0,
+        "mean": 1.9946370201726114
+      },
+      "cut_final_resource0_readout": {
+        "count": 68,
+        "positive": 3,
+        "negative": 3,
+        "zero": 62,
+        "positive_fraction_nonzero": 0.5,
+        "mean": -0.033847153186798096
+      },
+      "intact_positive_resource0_mean_harvest_learned_bias": 2.1804109811782837,
+      "intact_final_alive": 31,
+      "cut_final_alive": 68
+    },
+    {
+      "seed": 874722272,
+      "action_trajectory_fingerprint_match": {
+        "controlled-value-intact": true,
+        "controlled-value-write-cut": true,
+        "de-novo-intact": true,
+        "de-novo-write-cut": true
+      },
+      "intact_resource0_mutation_supply": {
+        "count": 20,
+        "positive": 11,
+        "negative": 9,
+        "zero": 0,
+        "positive_fraction_nonzero": 0.55,
+        "mean": 1.0054007023572922
+      },
+      "cut_resource0_mutation_supply": {
+        "count": 31,
+        "positive": 18,
+        "negative": 13,
+        "zero": 0,
+        "positive_fraction_nonzero": 0.5806451612903226,
+        "mean": 2.5284669764580263
+      },
+      "intact_final_resource0_readout": {
+        "count": 36,
+        "positive": 5,
+        "negative": 0,
+        "zero": 31,
+        "positive_fraction_nonzero": 1.0,
+        "mean": 1.2356895671950445
+      },
+      "cut_final_resource0_readout": {
+        "count": 74,
+        "positive": 8,
+        "negative": 6,
+        "zero": 60,
+        "positive_fraction_nonzero": 0.5714285714285714,
+        "mean": 0.4398447460419423
+      },
+      "intact_positive_resource0_mean_harvest_learned_bias": 2.372440004348755,
+      "intact_final_alive": 36,
+      "cut_final_alive": 74
+    },
+    {
+      "seed": 1312015894,
+      "action_trajectory_fingerprint_match": {
+        "controlled-value-intact": true,
+        "controlled-value-write-cut": true,
+        "de-novo-intact": true,
+        "de-novo-write-cut": true
+      },
+      "intact_resource0_mutation_supply": {
+        "count": 22,
+        "positive": 10,
+        "negative": 12,
+        "zero": 0,
+        "positive_fraction_nonzero": 0.45454545454545453,
+        "mean": -1.9275872328064658
+      },
+      "cut_resource0_mutation_supply": {
+        "count": 23,
+        "positive": 12,
+        "negative": 11,
+        "zero": 0,
+        "positive_fraction_nonzero": 0.5217391304347826,
+        "mean": -1.5390954121299412
+      },
+      "intact_final_resource0_readout": {
+        "count": 28,
+        "positive": 7,
+        "negative": 1,
+        "zero": 20,
+        "positive_fraction_nonzero": 0.875,
+        "mean": 1.6208787432738714
+      },
+      "cut_final_resource0_readout": {
+        "count": 62,
+        "positive": 1,
+        "negative": 5,
+        "zero": 56,
+        "positive_fraction_nonzero": 0.16666666666666666,
+        "mean": -0.48061052829988543
+      },
+      "intact_positive_resource0_mean_harvest_learned_bias": 2.362757819039481,
+      "intact_final_alive": 28,
+      "cut_final_alive": 62
+    },
+    {
+      "seed": 1560488283,
+      "action_trajectory_fingerprint_match": {
+        "controlled-value-intact": true,
+        "controlled-value-write-cut": true,
+        "de-novo-intact": true,
+        "de-novo-write-cut": true
+      },
+      "intact_resource0_mutation_supply": {
+        "count": 23,
+        "positive": 10,
+        "negative": 13,
+        "zero": 0,
+        "positive_fraction_nonzero": 0.43478260869565216,
+        "mean": -0.7604554528775422
+      },
+      "cut_resource0_mutation_supply": {
+        "count": 29,
+        "positive": 12,
+        "negative": 17,
+        "zero": 0,
+        "positive_fraction_nonzero": 0.41379310344827586,
+        "mean": -1.1142209973828545
+      },
+      "intact_final_resource0_readout": {
+        "count": 28,
+        "positive": 9,
+        "negative": 0,
+        "zero": 19,
+        "positive_fraction_nonzero": 1.0,
+        "mean": 2.4104615535054887
+      },
+      "cut_final_resource0_readout": {
+        "count": 70,
+        "positive": 4,
+        "negative": 4,
+        "zero": 62,
+        "positive_fraction_nonzero": 0.5,
+        "mean": -0.06259238379342215
+      },
+      "intact_positive_resource0_mean_harvest_learned_bias": 2.3396403789520264,
+      "intact_final_alive": 28,
+      "cut_final_alive": 70
+    },
+    {
+      "seed": 1588825786,
+      "action_trajectory_fingerprint_match": {
+        "controlled-value-intact": true,
+        "controlled-value-write-cut": true,
+        "de-novo-intact": true,
+        "de-novo-write-cut": true
+      },
+      "intact_resource0_mutation_supply": {
+        "count": 23,
+        "positive": 12,
+        "negative": 11,
+        "zero": 0,
+        "positive_fraction_nonzero": 0.5217391304347826,
+        "mean": -0.14263282133185345
+      },
+      "cut_resource0_mutation_supply": {
+        "count": 26,
+        "positive": 11,
+        "negative": 15,
+        "zero": 0,
+        "positive_fraction_nonzero": 0.4230769230769231,
+        "mean": -0.9760531072433178
+      },
+      "intact_final_resource0_readout": {
+        "count": 30,
+        "positive": 10,
+        "negative": 0,
+        "zero": 20,
+        "positive_fraction_nonzero": 1.0,
+        "mean": 2.1792627414067587
+      },
+      "cut_final_resource0_readout": {
+        "count": 73,
+        "positive": 2,
+        "negative": 11,
+        "zero": 60,
+        "positive_fraction_nonzero": 0.15384615384615385,
+        "mean": -0.8675598306198643
+      },
+      "intact_positive_resource0_mean_harvest_learned_bias": 2.488859701156616,
+      "intact_final_alive": 30,
+      "cut_final_alive": 73
+    },
+    {
+      "seed": 1723328168,
+      "action_trajectory_fingerprint_match": {
+        "controlled-value-intact": true,
+        "controlled-value-write-cut": true,
+        "de-novo-intact": true,
+        "de-novo-write-cut": true
+      },
+      "intact_resource0_mutation_supply": {
+        "count": 24,
+        "positive": 12,
+        "negative": 12,
+        "zero": 0,
+        "positive_fraction_nonzero": 0.5,
+        "mean": 0.30036862194538116
+      },
+      "cut_resource0_mutation_supply": {
+        "count": 28,
+        "positive": 15,
+        "negative": 13,
+        "zero": 0,
+        "positive_fraction_nonzero": 0.5357142857142857,
+        "mean": -0.1166576040642602
+      },
+      "intact_final_resource0_readout": {
+        "count": 33,
+        "positive": 6,
+        "negative": 0,
+        "zero": 27,
+        "positive_fraction_nonzero": 1.0,
+        "mean": 1.3975187865170566
+      },
+      "cut_final_resource0_readout": {
+        "count": 68,
+        "positive": 5,
+        "negative": 4,
+        "zero": 59,
+        "positive_fraction_nonzero": 0.5555555555555556,
+        "mean": 0.03207329792134902
+      },
+      "intact_positive_resource0_mean_harvest_learned_bias": 2.3707619110743203,
+      "intact_final_alive": 33,
+      "cut_final_alive": 68
+    },
+    {
+      "seed": 1739532333,
+      "action_trajectory_fingerprint_match": {
+        "controlled-value-intact": true,
+        "controlled-value-write-cut": true,
+        "de-novo-intact": true,
+        "de-novo-write-cut": true
+      },
+      "intact_resource0_mutation_supply": {
+        "count": 21,
+        "positive": 10,
+        "negative": 11,
+        "zero": 0,
+        "positive_fraction_nonzero": 0.47619047619047616,
+        "mean": 0.8155553028697059
+      },
+      "cut_resource0_mutation_supply": {
+        "count": 31,
+        "positive": 10,
+        "negative": 21,
+        "zero": 0,
+        "positive_fraction_nonzero": 0.3225806451612903,
+        "mean": -1.666162183688533
+      },
+      "intact_final_resource0_readout": {
+        "count": 32,
+        "positive": 5,
+        "negative": 1,
+        "zero": 26,
+        "positive_fraction_nonzero": 0.8333333333333334,
+        "mean": 1.51146399974823
+      },
+      "cut_final_resource0_readout": {
+        "count": 60,
+        "positive": 3,
+        "negative": 6,
+        "zero": 51,
+        "positive_fraction_nonzero": 0.3333333333333333,
+        "mean": -0.173266597588857
+      },
+      "intact_positive_resource0_mean_harvest_learned_bias": 2.4102002143859864,
+      "intact_final_alive": 32,
+      "cut_final_alive": 60
+    },
+    {
+      "seed": 1806592930,
+      "action_trajectory_fingerprint_match": {
+        "controlled-value-intact": true,
+        "controlled-value-write-cut": true,
+        "de-novo-intact": true,
+        "de-novo-write-cut": true
+      },
+      "intact_resource0_mutation_supply": {
+        "count": 26,
+        "positive": 14,
+        "negative": 12,
+        "zero": 0,
+        "positive_fraction_nonzero": 0.5384615384615384,
+        "mean": 0.6105711706555806
+      },
+      "cut_resource0_mutation_supply": {
+        "count": 31,
+        "positive": 18,
+        "negative": 13,
+        "zero": 0,
+        "positive_fraction_nonzero": 0.5806451612903226,
+        "mean": 1.4798862681754175
+      },
+      "intact_final_resource0_readout": {
+        "count": 28,
+        "positive": 10,
+        "negative": 0,
+        "zero": 18,
+        "positive_fraction_nonzero": 1.0,
+        "mean": 2.681942982333047
+      },
+      "cut_final_resource0_readout": {
+        "count": 74,
+        "positive": 4,
+        "negative": 3,
+        "zero": 67,
+        "positive_fraction_nonzero": 0.5714285714285714,
+        "mean": 0.2072618780909358
+      },
+      "intact_positive_resource0_mean_harvest_learned_bias": 2.269755703210831,
+      "intact_final_alive": 28,
+      "cut_final_alive": 74
+    }
+  ],
+  "source_count": 8,
+  "sources_with_intact_nonzero_resource0_positive_fraction_at_least_0_8": 8,
+  "sources_with_intact_resource0_nonzero_and_no_negative": 6,
+  "claim_boundary": "Posthoc observer-only rerun of the already-qualified SG-14 formal source panel. It shows exact resource0 survivor-sign direction under unchanged trajectories, but does not replace the frozen SG-14 formal assessment."
+}
