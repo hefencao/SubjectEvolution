@@ -1,0 +1,140 @@
+{
+  "schema": "se-sg54-development-scientific-diagnosis-v1",
+  "stage": "SG-54",
+  "status": "DEVELOPMENT-SUPPORTS-SOURCE-LEVEL-FORMAL-WITH-CLAIM-BOUNDARY",
+  "independent_reassembly_byte_exact": true,
+  "selection_record_count": 2,
+  "physical_record_count": 272,
+  "source_count": 2,
+  "blind_donor_count": 16,
+  "blind_donor_resource0_counts": {
+    "positive": 3,
+    "negative": 0,
+    "zero": 13
+  },
+  "positive_carrier_all_frozen_sg44_controls_healthy": true,
+  "sources": [
+    {
+      "selection_seed": 54001,
+      "selection_mechanism_healthy": true,
+      "neutral_parent_resource0_mutation_supply": {
+        "count": 11,
+        "positive": 4,
+        "negative": 7,
+        "zero": 0,
+        "positive_fraction_nonzero": 0.36363636363636365,
+        "mean": -3.8413904417644846
+      },
+      "final_population_resource0": {
+        "count": 31,
+        "positive": 9,
+        "negative": 0,
+        "zero": 22,
+        "positive_fraction_nonzero": 1.0,
+        "mean": 1.9212825259854716
+      },
+      "blind_donor_panel_resource0": {
+        "count": 8,
+        "positive": 2,
+        "negative": 0,
+        "zero": 6,
+        "positive_fraction_nonzero": 1.0,
+        "mean": 2.3689290285110474
+      },
+      "resource0_positive_fraction_enrichment_vs_neutral_supply": 0.6363636363636364,
+      "donor_counts": {
+        "positive": 2,
+        "negative": 0,
+        "zero": 6
+      },
+      "blind_panel_aggregate_physical": {
+        "rest-contained": {
+          "blind_panel_mean_edge_reweight": 0.21087339147925377,
+          "blind_panel_mean_physical_reweight": 0.3020833333333333,
+          "positive_mean_direction": true
+        },
+        "signal-contained": {
+          "blind_panel_mean_edge_reweight": 0.09127699211239815,
+          "blind_panel_mean_physical_reweight": 0.04166666666666666,
+          "positive_mean_direction": true
+        }
+      },
+      "positive_carrier_all_frozen_sg44_controls_healthy": true,
+      "controlled_fixture_both_recodings_distributed_direction": true
+    },
+    {
+      "selection_seed": 54002,
+      "selection_mechanism_healthy": true,
+      "neutral_parent_resource0_mutation_supply": {
+        "count": 13,
+        "positive": 8,
+        "negative": 5,
+        "zero": 0,
+        "positive_fraction_nonzero": 0.6153846153846154,
+        "mean": -0.3635340745632465
+      },
+      "final_population_resource0": {
+        "count": 54,
+        "positive": 8,
+        "negative": 0,
+        "zero": 46,
+        "positive_fraction_nonzero": 1.0,
+        "mean": 0.8102123141288757
+      },
+      "blind_donor_panel_resource0": {
+        "count": 8,
+        "positive": 1,
+        "negative": 0,
+        "zero": 7,
+        "positive_fraction_nonzero": 1.0,
+        "mean": 1.5
+      },
+      "resource0_positive_fraction_enrichment_vs_neutral_supply": 0.3846153846153846,
+      "donor_counts": {
+        "positive": 1,
+        "negative": 0,
+        "zero": 7
+      },
+      "blind_panel_aggregate_physical": {
+        "rest-contained": {
+          "blind_panel_mean_edge_reweight": 0.12188519071787596,
+          "blind_panel_mean_physical_reweight": 0.17708333333333334,
+          "positive_mean_direction": true
+        },
+        "signal-contained": {
+          "blind_panel_mean_edge_reweight": 0.050321306101977825,
+          "blind_panel_mean_physical_reweight": 0.057291666666666644,
+          "positive_mean_direction": true
+        }
+      },
+      "positive_carrier_all_frozen_sg44_controls_healthy": true,
+      "controlled_fixture_both_recodings_distributed_direction": true
+    }
+  ],
+  "rigor_audit": {
+    "main_experiment_directly_reentered": true,
+    "causal_locus_or_correct_action_selected_for_subject": false,
+    "donor_sampling_reads_value_or_outcome": false,
+    "zero_donors_retained": true,
+    "preexisting_resource0_coordinate_only": true,
+    "lifetime_acquired_state_transferred": false,
+    "donor_is_independent_replication_unit": false,
+    "formal_replication_unit_must_be_fresh_selection_source": true,
+    "sg38_single_value_node_normalizes_modulation_gate_magnitude": true,
+    "positive_donor_physical_behavior_is_equivalent_to_controlled_plus_one_given_same_physical_seed": true,
+    "full_evolved_subject_graph_transferred": false,
+    "transferred_state_is_resource0_sign_carrier_parameter_only": true,
+    "sg14_original_formal_exact_resource0_selection_preregistered": false,
+    "sg14_original_formal_claim_is_multifact_resource0_plus_resource3": true,
+    "fresh_sg54_exact_resource0_learning_specific_write_cut_control_present": false
+  },
+  "interpretation": [
+    "SG-54 is a valid direct compositional integration development, not a donor-level replication formal.",
+    "Both fresh selection sources started with mixed-sign neutral-parent resource0 mutation supply and ended with only positive nonzero resource0 survivors.",
+    "The blind 16-donor panel retained 13 zero carriers and contained 3 positive carriers; no negative carrier was sampled.",
+    "All three positive carriers reproduced the frozen SG-44 distributed physical attribution geometry under both action recodings and all donor-specific recall/write controls remained healthy.",
+    "Because SG-38 graph-owned modulation has a single active value readout node, positive gate magnitude cancels under normalization; 6.95, 12, and controlled +1 are functionally identical in the physical fixture. The nontrivial evidence is evolved sign-carrier prevalence plus interface closure, not graded value magnitude.",
+    "A formal follow-up must use fresh selection source as the unit of replication and preregister an exact-resource0 learning-specific selection gate rather than count donors as independent positives."
+  ],
+  "next_legal_action": "Freeze SG-54 as positive bounded development and preregister SG-55 source-level formal with paired SG-14 intact/write-cut exact-resource0 selection assessment plus blind-panel aggregate SG-44 physical integration. Do not change SG-14/SG-38 runtime parameters or select nonzero/positive donors."
+}

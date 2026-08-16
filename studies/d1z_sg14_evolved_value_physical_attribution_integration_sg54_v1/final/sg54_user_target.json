@@ -1,0 +1,137 @@
+{
+  "schema": "se-sg54-sg14-resource0-physical-integration-target-v1",
+  "stage": "SG-54",
+  "parent_authority": "fc2b0f7d1dd0576461c4ec6ed5e96e5f039bd9a7",
+  "parameters": {
+    "selection_seeds": [
+      54001,
+      54002
+    ],
+    "donor_panel_size": 8,
+    "physical_worlds": [
+      "exposure-causal",
+      "defense-causal"
+    ],
+    "physical_recodings": [
+      "rest-contained",
+      "signal-contained"
+    ],
+    "evolved_arms": [
+      "evolved-intact",
+      "evolved-causal-recall-cut",
+      "evolved-noncausal-recall-cut",
+      "evolved-plasticity-write-cut"
+    ],
+    "control_arms": [
+      "zero-value",
+      "controlled-intact"
+    ],
+    "donor_coordinate": "resolution_resource_delta.0"
+  },
+  "sg14_selection_parameters": {
+    "founders": 48,
+    "max_entities": 384,
+    "horizon_ticks": 240,
+    "grid_x": 2,
+    "grid_y": 2,
+    "energy_budget_per_tick": 4.8,
+    "fertility_budget_per_tick": 2.4,
+    "feedback_signal_gate": 8.0,
+    "controlled_readout_gate": 1.0,
+    "mutation_gate_std": 12.0,
+    "mutation_gate_min": -12.0,
+    "mutation_gate_max": 12.0
+  },
+  "physical_seed_map": [
+    {
+      "selection_seed": 54001,
+      "physical_seed": 54101
+    },
+    {
+      "selection_seed": 54002,
+      "physical_seed": 54102
+    }
+  ],
+  "expected_selection_records": 2,
+  "expected_donors": 16,
+  "expected_donor_physical_records": 256,
+  "expected_control_physical_records": 16,
+  "expected_physical_records": 272,
+  "route_audit": {
+    "schema": "se-sg54-sg14-resource0-physical-integration-route-audit-v1",
+    "status": "ROUTE-FROZEN-SG14-ALIGNED-RESOURCE0-DIRECT-INTEGRATION",
+    "main_experiment": "original layered ThoughtEvent physical attribution",
+    "sg52_hidden_proxy_extended": false,
+    "selection_owner": "SG-14 frozen neutral-founder multi-fact graph-owned value readout selection",
+    "selection_parameters_changed": false,
+    "selection_sources_fresh": true,
+    "donor_rule": "sha256(SG54-DONOR|selection_seed|final_alive_entity_id), first 8",
+    "donor_rule_reads_gate": false,
+    "donor_rule_reads_gate_sign_or_magnitude": false,
+    "donor_rule_reads_fitness": false,
+    "donor_rule_reads_useful_score": false,
+    "donor_rule_reads_lineage_performance": false,
+    "donor_rule_reads_physical_outcome": false,
+    "zero_gate_donor_replaced": false,
+    "donor_coordinate": "resolution_resource_delta.0",
+    "donor_coordinate_preexisting_in_sg14_formal": true,
+    "donor_coordinate_preexisting_in_sg38_physical_owner": true,
+    "other_nonzero_coordinate_remapping_forbidden": true,
+    "transferred_state": "one hereditary resource0 node_modulation_gate scalar only",
+    "acquired_lifetime_state_transferred": false,
+    "controlled_value_role": "fixture-health-control-only",
+    "zero_value_control_shared_per_source_world_recoding": true,
+    "development_success_threshold": null,
+    "formal_evidence": false,
+    "claim_boundary": "Development tests whether an unbiased sample of final living value structures produced by the already-qualified SG-14 owner can carry the pre-existing resource0 hereditary interpretation into the original SG-38/44 physical ThoughtEvent chain. No donor is selected or replaced using gate sign, fitness, or physical outcome."
+  },
+  "development_success_threshold": null,
+  "formal_evidence": false,
+  "source_identity": [
+    {
+      "path": "src/se/experiments/subject_vm_sg14_evolved_value_physical_integration_sg54.py",
+      "sha256": "f4a26cfaaba45ce25b02b51d134a5023488eb67a282cb86269432031407eb266"
+    },
+    {
+      "path": "src/se/experiments/subject_vm_multifact_value_readout_selection_sg14.py",
+      "sha256": "e1836c8f39584c79258257217f5da2620bdb83a3c0642d31f75dcfd7f699b0ef"
+    },
+    {
+      "path": "src/se/experiments/subject_vm_original_thought_attribution_sg38.py",
+      "sha256": "b77df74be4b5871c937d89a14bf9254d2c6f3e06c475b9534959b2ffbddf40d7"
+    },
+    {
+      "path": "src/se/experiments/subject_vm_original_attribution_distributed_boundary_sg44.py",
+      "sha256": "270f837661d10fd9275c1657f7dac4cd35de228bb5aad528f5f23394f1843b99"
+    },
+    {
+      "path": "studies/d1z_sg14_evolved_value_physical_attribution_integration_sg54_v1/run_development_resumable_processes.py",
+      "sha256": "e5d39f835aed14eee3baf5be3f0e708febfca0f6dc62744a7100cb1a675c2a1d"
+    },
+    {
+      "path": "studies/d1z_subject_vm_multifact_value_readout_selection_sg14_v1/final/sg14_resource0_observer_reanalysis.json",
+      "sha256": "fe875243eddcff0efcf8e614cb740a8e9c54bd08c70127b70ffab1b1e48d5607"
+    },
+    {
+      "path": "studies/d1z_evolved_value_physical_attribution_integration_sg53_v1/final/sg53_diagnosis.json",
+      "sha256": "3da63727053ded14a80e02264ba35df79a5fa9d3a7908057effdd4a96c36b308"
+    },
+    {
+      "path": "protocols/targets/subject_vm_multifact_value_readout_selection_sg14_v1.json",
+      "sha256": "917d45db28dc7b615fbee1ff83e8165d1f7bec03ecab640c575c783c1f5af97e"
+    },
+    {
+      "path": "studies/d1z_subject_vm_multifact_value_readout_selection_sg14_v1/final/sg14_study_report.json",
+      "sha256": "a2c72f44b775d673162467cc04ac88761b22fbbc51f7fa242c2df7bb40d205c0"
+    },
+    {
+      "path": "docs/迭代/v0.193_思维链分层归因主实验链路.md",
+      "sha256": "00b644975591dfd61105365397d94ffe7204c9faa6eedafbcd3fc8167fa921c4"
+    },
+    {
+      "path": "docs/迭代/v0.193_SG54_SG14价值读出接回物理归因.md",
+      "sha256": "dcc1f576fe80d02d59ce057986f3a50ca9383ec709c83cfc2f8dfcf7a9f5bfc3"
+    }
+  ],
+  "canonical_sha256": "391b440be46f8c1efb14915f8e3ed576785192b231de5ca4abc2e7fbd243772c"
+}

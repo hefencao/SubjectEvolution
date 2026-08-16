@@ -1,0 +1,9 @@
+{
+  "schema": "se-sg54-sg14-resource0-physical-integration-execution-v1",
+  "status": "COMPLETE",
+  "target_sha256": "391b440be46f8c1efb14915f8e3ed576785192b231de5ca4abc2e7fbd243772c",
+  "selection_records": 2,
+  "expected_selection_records": 2,
+  "physical_records": 272,
+  "expected_physical_records": 272
+}
