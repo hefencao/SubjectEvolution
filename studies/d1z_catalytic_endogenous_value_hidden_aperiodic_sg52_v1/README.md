@@ -20,3 +20,13 @@ new sources.  Long-run formal is authorized only if both sources pass all hard
 context/shared-world/cut gates **and** both show positive intact-minus-cut
 context adaptation.  Selection direction is descriptive in development and is
 not used to tune the schedule or formal gate.
+
+## SG-52C direct feedback-ingress cut diagnostic
+
+Because SG-52B write-cut still leaves one-step feedback ingress and recurrent
+Subject-Graph state available, SG-52C adds a narrower causal diagnostic on the
+same 52101/52102 worlds.  The matched cut cohort clears the settled feedback
+carrier (`feedback_valid/event/action/fact`) after every ordinary step before it
+can enter the next Subject-Graph activation, in addition to the existing learned-
+delta write cut.  Physiology/stress/ordinary observations and inherited Action
+routes remain.  The diagnostic does not use lifecycle selection as a gate.
