@@ -1,0 +1,16 @@
+{
+  "action_output_port_must_not_be_reused": true,
+  "communication_target_port_must_not_be_reused": true,
+  "explicit_prediction_commitment_present": false,
+  "explicit_prediction_error_owner_present": false,
+  "explicit_prediction_port_present": false,
+  "learned_edge_delta_checkpointed": true,
+  "learned_edge_delta_inherited_at_birth": false,
+  "learned_node_delta_checkpointed": true,
+  "learned_node_delta_inherited_at_birth": false,
+  "node_state_checkpointed": true,
+  "node_state_inherited_at_birth": false,
+  "p1_shared_runtime_substrate_required": true,
+  "realized_feedback_fact_must_not_be_prediction_buffer": true,
+  "schema": "se-subject-vm-prediction-p0-storage-audit-v1"
+}
