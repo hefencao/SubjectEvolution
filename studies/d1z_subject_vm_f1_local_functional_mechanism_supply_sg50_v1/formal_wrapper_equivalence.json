@@ -1,0 +1,19 @@
+{
+  "schema": "se-subject-vm-f1-local-functional-mechanism-supply-formal-wrapper-equivalence-sg50-v1",
+  "status": "FORMAL-WRAPPER-EQUIVALENT-TO-FROZEN-DEVELOPMENT-PATH",
+  "trait_runtime_equivalence": {
+    "source_record": "50001__trait__v0__identity.json",
+    "source_sha256": "47b2fc61677f7889b94e3eb6b017198225378c55a3fe0527975622eb90eba6ee",
+    "formal_wrapper_sha256": "47b2fc61677f7889b94e3eb6b017198225378c55a3fe0527975622eb90eba6ee",
+    "byte_exact": true
+  },
+  "ecology_wrapper_equivalence": {
+    "direct_delegate_to_frozen_sg50_run_ecology_record": true,
+    "remote_full_world_rerun_completed": false,
+    "remote_rerun_limitation": "current container execution window expired before the frozen 128-cycle ecology world completed; no partial ecology record was produced or used",
+    "delegation_contract_test": "tests/test_subject_vm_f1_local_functional_mechanism_supply_formal_sg50.py::test_sg50_formal_wrapper_delegates_frozen_subject_paths"
+  },
+  "formal_source_sha256": "1dec6d838293c8bef5d096800862af2adb0dec2d94ec50ffebaa1108c28dafef",
+  "development_source_sha256": "aa158e2fa9bbed044c123ec98dc36f84fc045049411a077028a379eca092e821",
+  "claim": "Formal changes only preregistered seed panel and observer-side replicated gate. Trait runtime is byte-exact; ecology formal wrapper is a source-level direct delegate to the frozen SG-50 ecology function and is target-bound by source SHA."
+}
