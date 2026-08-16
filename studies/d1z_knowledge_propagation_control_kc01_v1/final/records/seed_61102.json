@@ -1,0 +1,115 @@
+{
+  "schema": "se-knowledge-propagation-control-kc01-record-v1",
+  "stage": "KNOW-CONTROL-01",
+  "target_sha256": "b00312453c00b00f204d45069fac3d049e10a6dabc35ba4b0dd68c19345164da",
+  "seed": 61102,
+  "arms": {
+    "transfer-intact": {
+      "sender_subject_id": 1061102,
+      "receiver_subject_id": 2061102,
+      "sender_entity_id": 3061102,
+      "receiver_entity_id": 4061102,
+      "donor_outcome_sign": 1.0,
+      "probe_context": 7,
+      "transfer_committed": 1,
+      "receiver_copy_count": 1,
+      "receiver_direct_sample_count": 0,
+      "sender_energy_cost": 0.0026400089263916016,
+      "receiver_energy_cost": 0.0003199577331542969,
+      "plan_size": 1,
+      "harvest_residual": 0.20000000298023224,
+      "transfer_support_count": 1,
+      "unverified_transfer_support_count": 1,
+      "probe": {
+        "draws": 512,
+        "harvest_count": 130,
+        "harvest_fraction": 0.25390625,
+        "paired_action_changes_vs_cut": 36
+      }
+    },
+    "transfer-cut": {
+      "sender_subject_id": 1061102,
+      "receiver_subject_id": 2061102,
+      "sender_entity_id": 3061102,
+      "receiver_entity_id": 4061102,
+      "donor_outcome_sign": 1.0,
+      "probe_context": 7,
+      "transfer_committed": 0,
+      "receiver_copy_count": 0,
+      "receiver_direct_sample_count": 0,
+      "sender_energy_cost": 0.0,
+      "receiver_energy_cost": 0.0,
+      "plan_size": 0,
+      "harvest_residual": 0.0,
+      "transfer_support_count": 0,
+      "unverified_transfer_support_count": 0,
+      "probe": {
+        "draws": 512,
+        "harvest_count": 104,
+        "harvest_fraction": 0.203125
+      }
+    },
+    "context-mismatch": {
+      "sender_subject_id": 1061102,
+      "receiver_subject_id": 2061102,
+      "sender_entity_id": 3061102,
+      "receiver_entity_id": 4061102,
+      "donor_outcome_sign": 1.0,
+      "probe_context": 8,
+      "transfer_committed": 1,
+      "receiver_copy_count": 1,
+      "receiver_direct_sample_count": 0,
+      "sender_energy_cost": 0.0026400089263916016,
+      "receiver_energy_cost": 0.0003199577331542969,
+      "plan_size": 0,
+      "harvest_residual": 0.0,
+      "transfer_support_count": 0,
+      "unverified_transfer_support_count": 0,
+      "probe": {
+        "draws": 512,
+        "harvest_count": 104,
+        "harvest_fraction": 0.203125,
+        "paired_action_changes_vs_cut": 0
+      }
+    },
+    "negative-transfer": {
+      "sender_subject_id": 1061102,
+      "receiver_subject_id": 2061102,
+      "sender_entity_id": 3061102,
+      "receiver_entity_id": 4061102,
+      "donor_outcome_sign": -1.0,
+      "probe_context": 7,
+      "transfer_committed": 1,
+      "receiver_copy_count": 1,
+      "receiver_direct_sample_count": 0,
+      "sender_energy_cost": 0.0026400089263916016,
+      "receiver_energy_cost": 0.0003199577331542969,
+      "plan_size": 1,
+      "harvest_residual": -0.20000000298023224,
+      "transfer_support_count": 1,
+      "unverified_transfer_support_count": 1,
+      "probe": {
+        "draws": 512,
+        "harvest_count": 83,
+        "harvest_fraction": 0.162109375,
+        "paired_action_changes_vs_cut": 34
+      }
+    }
+  },
+  "checks": {
+    "intact_transfer_committed": true,
+    "intact_transfer_cost_positive": true,
+    "intact_recipient_has_no_direct_feedback": true,
+    "intact_transferred_support_present": true,
+    "intact_positive_residual": true,
+    "transfer_cut_exact_null": true,
+    "context_mismatch_exact_null": true,
+    "context_mismatch_actions_equal_cut": true,
+    "negative_transfer_negative_residual": true,
+    "intact_action_direction": true,
+    "negative_action_direction": true,
+    "intact_changes_actual_actions": true,
+    "negative_changes_actual_actions": true
+  },
+  "qualified": true
+}

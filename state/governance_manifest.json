@@ -30,15 +30,14 @@
   "active_task": {
     "id": "KNOW-CONTROL-01",
     "type": "SCIENTIFIC_COMPONENT_CONTROL",
-    "status": "PREREGISTERING",
-    "purpose": "Reuse the existing legacy knowledge route to test propagation-specific Action influence without recipient direct feedback."
+    "status": "COMPLETE_DEVELOPMENT_SUPPORTED",
+    "purpose": "Existing legacy knowledge propagation route frozen as a mutually-exclusive comparison control."
   },
-  "active_experiment_id": "KNOW-CONTROL-01",
+  "active_experiment_id": null,
   "next_experiment_ids": [
-    "KNOW-CONTROL-01"
+    "GEN-CONTROL-01"
   ],
   "hard_blocks": [
-    "GEN-CONTROL-01",
     "PRED-P1",
     "TOPO-T0"
   ],

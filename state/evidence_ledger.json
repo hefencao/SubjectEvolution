@@ -67,6 +67,17 @@
         "docs/ARCHITECTURE.md"
       ],
       "result": "Existing KnowledgeSystem transfer/outcome/publish owners and K3 knowledge-policy builder are present; policy explicitly rejects simultaneous legacy-knowledge and SubjectVM optional Action residual owners. No new runtime owner is required for the comparison control."
+    },
+    {
+      "id": "EVID-KNOW-CONTROL-01-DEVELOPMENT",
+      "experiment_id": "KNOW-CONTROL-01",
+      "class": "DEVELOPMENT",
+      "preregistration_commit": "759503b1cea34efdfec5e89864885f1ca29372b1",
+      "artifacts": [
+        "docs/results/KNOW_CONTROL_01_KNOWLEDGE_PROPAGATION.md",
+        "studies/d1z_knowledge_propagation_control_kc01_v1/final/development_report.json"
+      ],
+      "result": "8/8 frozen seeds supported existing-route exact-context knowledge propagation: recipient direct sample_count remained zero; transfer-intact residual/action direction was positive, negative-transfer was negative, and transfer-cut/context-mismatch were exact-null."
     }
   ]
 }
