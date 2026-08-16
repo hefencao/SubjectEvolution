@@ -15,7 +15,7 @@
 - **SG-55 source-level formal 已完整回收并冻结为 NOT-QUALIFIED（5/8；要求7/8）。** 8/8 fresh source 的 frozen SG-14 multi-fact gate 与 exact-resource0 intact/write-cut direction gate 全通过，SG-44 carrier/zero/injection controls 也健康；失败只出现在3个 source 的固定8-donor blind panel恰好8/8为resource0=0，故 signed physical aggregate精确为0。Formal negative原样保留，不扩大panel或降门。posthoc observer-only generation诊断进一步显示失败source即便只看`generation>0` descendants，carrier prevalence也仅约9.5%～18.8%，因此不能只归因于neutral founder未周转；当前缺口重新定位为 **resource0正号carrier的population penetrance / cross-generation expansion不稳定**。
 - **SG-56 carrier penetrance development 已冻结。** 4/4 fresh source 在960 tick的intact positive/descendant-positive prevalence与resource0 sign balance均高于write-cut；3/4 intact source出现positive-parent ordinary births，另1 source主要靠negative-carrier淘汰。该development不设资格门，但排除了“只是240-tick founder dilution”的粗解释。
 - **SG-57 whole-population source-level formal：FORMAL-QUALIFIED。** user-local 16/16 selection、1540 selection-derived physical records完整；frozen assembler三份核心输出byte-exact；`7/8` fresh source达到预注册门。8/8 population-selection与whole-pop aggregate为正；唯一失败source保留为SG-44 physical fixture edge-floor health failure。
-- **阶段能力边界确认：不追论文级补实验。** SG-57 保持 bounded stage qualification；当前不为 arbitrary tick-level attribution、crossed physical-seed 或 independent-assessor 再开补充 formal。后续比较顺序改为 **KNOW-CONTROL-01 知识传播对照 → GEN-CONTROL-01 泛化学习对照**；P0 已关闭但 P1 prediction implementation 按当前用户顺序 PARK，除非以后明确重新启用。
+- **阶段能力边界确认：不追论文级补实验。** SG-57 保持 bounded stage qualification；当前不为 arbitrary tick-level attribution、crossed physical-seed 或 independent-assessor 再开补充 formal。下一比较已进入 **KNOW-CONTROL-01 DEVELOPMENT-READY**：owner audit确认现有 legacy `KnowledgeSystem` 已具备 transfer/outcome/policy owner，因此不新增 knowledge middleware，只做互斥 comparison/control；`GEN-CONTROL-01` 继续 BLOCKED，P1/T0 继续 PARK。
 - 主实验 authority：`docs/迭代/v0.193_思维链分层归因主实验链路.md`；统一能力重新对齐：`docs/迭代/v0.193_主体图统一能力实验重新对齐.md`。
 
 ## 2. 当前可复用的已资格能力资产
@@ -52,7 +52,7 @@
 
 1. **每轮先读机器状态。** `state/governance_manifest.json` → capability / experiment / hypothesis / decision / evidence registry，再展开 Markdown；禁止只按 handoff 或局部任务树继续。
 2. **SG-57 只作阶段性能力边界确认。** frozen `7/8` 保留，不扩张成 arbitrary tick-level attribution、一般价值体系或论文级稳健性结论；当前不补论文级重复。
-3. **下一科学候选是 `KNOW-CONTROL-01`，但尚未 preregister。** 先在 hypothesis ledger 中明确它区分 A～E 哪些解释、写 stop-first、再回答是否真的需要新增 knowledge route/owner；没有 unexplained observation + existing-mechanism inadequacy 时只能留 `HYPOTHESIS_ONLY`。
+3. **`KNOW-CONTROL-01` 已结果前冻结为 DEVELOPMENT-READY。** owner audit表明不需要新 route/owner；复用现有 legacy `KnowledgeSystem`，用 transfer-intact / transfer-cut / context-mismatch / negative-transfer 检验 recipient 在0 direct-feedback sample下是否出现 transfer-specific Action 改变。
 4. **`GEN-CONTROL-01` 必须在知识传播对照之后。** 不允许为了“顺手”同时启动。
 5. **P1 / T0 当前 PARK。** P0 storage/ownership audit 证据保留，但当前用户序列优先知识传播对照，再泛化学习对照；只有新的决策 ledger 明确重开后才能继续 prediction/topology。
 6. negative/invalid formal 原样保留；不得用新机制、延长 horizon、换 panel 或改 gate 重新解释既有失败。
@@ -86,7 +86,7 @@ SubjectEvolution
 ├── [EVOLVE-SUBJECT]
 │   ├── graph-owned value locus / feedback plasticity / ThoughtEvent assets retained
 │   ├── [DONE-DESIGN] P0 prediction ownership/storage lifecycle contract
-│   ├── [NEXT-CANDIDATE] KNOW-CONTROL-01 knowledge propagation comparison/control（not preregistered）
+│   ├── [DEVELOPMENT-READY] KNOW-CONTROL-01 existing legacy knowledge propagation comparison/control
 │   ├── [BLOCKED] GEN-CONTROL-01 generalization-learning comparison/control
 │   └── [PARKED] P1 prediction runtime / T0 topology until explicit reactivation
 ├── [ENGINEERING]

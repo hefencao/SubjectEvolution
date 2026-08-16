@@ -89,9 +89,11 @@
         {
           "id": "HYP-NEXT-A-EXPOSURE",
           "class": "A_signal_exposure_insufficient",
-          "status": "UNASSESSED",
-          "statement": "Any apparent knowledge/generalization failure may be caused by insufficient exposure/support rather than missing capability.",
-          "evidence_ids": [],
+          "status": "CONTROLLED_BY_KNOW_COMPONENT_ASSAY",
+          "statement": "Knowledge-control failure could be exposure-related; KNOW-CONTROL-01 fixes one committed transferred copy with known confidence/cost and zero recipient direct feedback before probe.",
+          "evidence_ids": [
+            "EVID-KNOW-OWNER-AUDIT"
+          ],
           "next_experiment_ids": [
             "KNOW-CONTROL-01"
           ]
@@ -99,10 +101,10 @@
         {
           "id": "HYP-NEXT-B-OWNER",
           "class": "B_owner_missing",
-          "status": "ACTIVE",
-          "statement": "A distinct knowledge-propagation owner/route may be missing from the current comparison even though graph-native feedback plasticity is qualified.",
+          "status": "DISFAVORED_EXISTING_OWNER_PRESENT",
+          "statement": "A distinct new knowledge-propagation owner is not currently missing: the legacy KnowledgeSystem already owns transfer/outcome/policy publication for a mutually-exclusive comparison baseline.",
           "evidence_ids": [
-            "EVID-SG57-FORMAL"
+            "EVID-KNOW-OWNER-AUDIT"
           ],
           "next_experiment_ids": [
             "KNOW-CONTROL-01"
@@ -111,8 +113,8 @@
         {
           "id": "HYP-NEXT-C-VALUE",
           "class": "C_value_system_absent",
-          "status": "DISFAVORED_FOR_BOUNDED_RESOURCE0",
-          "statement": "The next-control gap is primarily caused by absence of any value carrier.",
+          "status": "NEUTRALIZED_IN_KNOW_COMPONENT_ASSAY",
+          "statement": "KNOW-CONTROL-01 uses a controlled one-coordinate recipient preference only to isolate propagation; it makes no general value-system claim.",
           "evidence_ids": [
             "EVID-SG57-FORMAL"
           ]
@@ -120,8 +122,8 @@
         {
           "id": "HYP-NEXT-D-SELECTION",
           "class": "D_selection_pressure_insufficient",
-          "status": "UNASSESSED",
-          "statement": "Any later comparison difference may reflect selection leverage rather than knowledge/generalization capability.",
+          "status": "NOT_APPLICABLE_TO_KNOW_COMPONENT_ASSAY",
+          "statement": "KNOW-CONTROL-01 is a non-evolutionary component comparison, so selection pressure cannot explain its propagation result.",
           "evidence_ids": [],
           "next_experiment_ids": [
             "KNOW-CONTROL-01"
@@ -130,8 +132,8 @@
         {
           "id": "HYP-NEXT-E-IDENTIFIABILITY",
           "class": "E_task_not_identifiable",
-          "status": "ACTIVE",
-          "statement": "A knowledge-vs-feedback control can be uninterpretable if the task does not causally separate knowledge propagation from feedback plasticity.",
+          "status": "ACTIVE_CONTROLLED_BY_CUT_MISMATCH_SIGN",
+          "statement": "Transfer-cut, exact context-mismatch and sign-inverted transferred content are preregistered to distinguish propagation-specific effects from generic policy drift.",
           "evidence_ids": [],
           "next_experiment_ids": [
             "KNOW-CONTROL-01"
@@ -143,13 +145,16 @@
   "mechanism_proposals": [
     {
       "id": "MECH-KNOWLEDGE-PROPAGATION-CONTROL",
-      "status": "HYPOTHESIS_ONLY",
+      "status": "REUSE_EXISTING_BASELINE_NO_NEW_OWNER",
       "mechanism_kind": "route",
-      "statement": "Potential knowledge-propagation route/control to compare against graph-native feedback plasticity.",
-      "unexplained_observation_evidence_ids": [],
-      "existing_mechanisms_inadequate_reason": "",
+      "statement": "Reuse the existing legacy KnowledgeSystem transfer + K3 policy route as a mutually-exclusive comparison/control; do not add a new knowledge route.",
+      "unexplained_observation_evidence_ids": [
+        "EVID-SG57-FORMAL",
+        "EVID-KNOW-OWNER-AUDIT"
+      ],
+      "existing_mechanisms_inadequate_reason": "Not applicable for new-mechanism admission: owner audit shows the existing legacy route already supplies the required propagation/control surface.",
       "next_experiment_id": "KNOW-CONTROL-01",
-      "note": "Do not implement until a concrete unexplained observation and inadequacy of existing mechanisms are recorded."
+      "note": "Existing-route reuse. New runtime mechanism admission is not authorized or required."
     },
     {
       "id": "MECH-GENERALIZATION-CONTROL",

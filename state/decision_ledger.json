@@ -35,6 +35,16 @@
         "EVID-SG55-FORMAL"
       ],
       "source_doc": "docs/PROJECT_GOVERNANCE.md"
+    },
+    {
+      "id": "DEC-KNOW-REUSE-EXISTING-BASELINE",
+      "status": "ACTIVE",
+      "decision": "KNOW-CONTROL-01 must reuse the already implemented legacy KnowledgeSystem as a mutually-exclusive comparison baseline. Do not add a knowledge middleware, second SubjectVM network, or simultaneous competing Action-residual owner merely to create this control.",
+      "evidence_ids": [
+        "EVID-KNOW-OWNER-AUDIT",
+        "EVID-SG57-FORMAL"
+      ],
+      "source_doc": "docs/迭代/v0.193_KNOW_CONTROL_01_知识传播对照.md"
     }
   ]
 }
