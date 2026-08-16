@@ -1,6 +1,6 @@
 {
   "schema": "se-subject-vm-prediction-generalization-topology-p0-route-audit-v1",
-  "status": "ROUTE-AUTHORIZED-PREDGEN-TOPOLOGY-OWNERSHIP-DESIGN",
+  "status": "P0-OWNERSHIP-STORAGE-CONTRACT-CLOSED",
   "trigger_evidence": "SG-51 direct Action-binding representation boundary",
   "unified_subject_graph_only": true,
   "second_prediction_network_allowed": false,
@@ -11,5 +11,16 @@
   "fixed_topology_before_topology_evolution": true,
   "arbitrary_hidden_actuator_remap_zero_shot_required": false,
   "target_binding_calibration_uses_only_ordinary_physical_consequence": true,
-  "prediction_generalization_topology_qualified": false
+  "prediction_generalization_topology_qualified": false,
+  "storage_lifecycle_contract_frozen": true,
+  "reuses_node_state": true,
+  "reuses_lifetime_learned_parameter_deltas": true,
+  "acquired_prediction_content_inherited_at_birth": false,
+  "explicit_prediction_readout_owner_present": false,
+  "explicit_prediction_commitment_owner_present": false,
+  "explicit_prediction_error_settlement_owner_present": false,
+  "legacy_knowledge_prediction_error_promoted_to_subject_vm": false,
+  "p1_shared_runtime_authorized": true,
+  "p1_fixed_topology_only": true,
+  "p1_action_effect_binding_in_scope": false
 }

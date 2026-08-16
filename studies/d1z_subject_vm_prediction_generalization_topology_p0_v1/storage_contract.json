@@ -1,0 +1,43 @@
+{
+  "schema": "se-subject-vm-prediction-p0-storage-contract-v1",
+  "status": "P0-OWNERSHIP-STORAGE-CONTRACT-FROZEN",
+  "unified_subject_graph_only": true,
+  "prediction_owns_action_residual": false,
+  "objective_fact_is_reward": false,
+  "prediction_error_scalarized_reward": false,
+  "reused_existing_state": {
+    "retained_prediction_representation": "node_state on ordinary Subject Graph nodes",
+    "lifetime_learned_parameters": [
+      "node_learned_bias_delta",
+      "edge_learned_forward_gate_delta"
+    ],
+    "birth_inheritance": "structural base only; node_state and lifetime learned deltas reset",
+    "checkpoint_clone": "dynamic node_state and learned deltas are checkpointed and cloned exactly"
+  },
+  "missing_runtime_owners_for_p1": {
+    "neutral_prediction_readout_identity": "versioned node_prediction_port/node_prediction_gate or an equivalently explicit graph-owned projection; existing Action/signal-target ports are forbidden substitutes",
+    "prediction_commitment": "bounded per-entity pre-consequence prediction snapshot with target coordinate identity and settlement tick/event identity",
+    "prediction_error_settlement": "coordinate-preserving realized-minus-predicted residual after ordinary Objective-Fact settlement",
+    "prediction_plasticity_accounting": "separate owner/accounting/cut semantics even when learned deltas reuse ordinary Subject Graph parameter storage"
+  },
+  "forbidden_reuse": [
+    "node_output_port as prediction readout",
+    "node_target_port / signal_target_projection as prediction readout",
+    "feedback_fact as prediction buffer",
+    "SG-11R5 attribution DAG scorer as live prediction owner",
+    "legacy knowledge/latent action residual as a second prediction network",
+    "designer good/bad or reward labels"
+  ],
+  "p1_fixed_topology_boundary": {
+    "topology_evolution_enabled": false,
+    "prediction_target": "versioned Objective-Fact coordinate(s), preserving coordinate identity",
+    "prediction_commit_time": "before the predicted ordinary consequence is settled",
+    "error_time": "after matching ordinary consequence settlement",
+    "action_conditioning": "P1 does not add direct Action ownership; action-effect binding remains the separate BIND/G0 owner",
+    "write_target": "ordinary Subject Graph lifetime phenotype deltas only",
+    "birth_rule": "acquired prediction state/content resets; only pre-existing structural graph fields may inherit",
+    "checkpoint_rule": "any pending commitment that can affect future learning is checkpoint/clone identity",
+    "cut_rule": "prediction commitment/error/write can be cut without changing Objective-Fact, value modulation, world settlement or Action sampler"
+  },
+  "next_stage": "P1 shared-runtime implementation of the minimal fixed-topology prediction projection/commitment/error owner followed by independent component qualification"
+}
