@@ -1,0 +1,18 @@
+{
+  "schema": "se-subject-vm-f1-local-capacity-lineage-sorting-formal-assessment-sg49-v1",
+  "status": "NOT-QUALIFIED-F1-LOCAL-THOUGHT-MECHANISM-CAPABILITY-LINEAGE-SORTING",
+  "qualified": false,
+  "qualified_source_count": 2,
+  "required_source_count": 6,
+  "median_identity_capable_minus_incapable_alive_change": 1.666666666666667,
+  "median_thought_specific_sorting_uplift": 1.0,
+  "target_sha256": "7aaaa6848175f99d5a353ea1f29fce3ee799ca0f047f6b77595c324a69f8e02e",
+  "claim_boundary": {
+    "qualifies_only": "replicated ordinary lineage sorting of the observer-only F1-local binary mechanism-capable trait under meaningful Thought content relative to zero-content control",
+    "continuous_capacity_rank_qualified": false,
+    "probe_fitness_used": false,
+    "mutation_selection_integration_qualified": false,
+    "prediction_generalization_topology_layer_added": false,
+    "lamarckian_acquired_content_inheritance": false
+  }
+}

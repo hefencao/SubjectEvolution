@@ -1,0 +1,278 @@
+{
+  "schema": "se-subject-vm-f1-local-capacity-lineage-sorting-formal-diagnosis-sg49-v1",
+  "status": "FORMAL-NEGATIVE-DECOMPOSED-SUPPLY-AND-CONDITIONAL-SORTING",
+  "formal_status": "NOT-QUALIFIED-F1-LOCAL-THOUGHT-MECHANISM-CAPABILITY-LINEAGE-SORTING",
+  "qualified_source_count": 2,
+  "required_source_count": 6,
+  "functional_variant_supply": {
+    "mechanism_capable_variants": 5,
+    "mechanism_incapable_variants": 27,
+    "total_variants": 32,
+    "mechanism_capable_fraction": 0.15625,
+    "sources_with_both_classes": 4,
+    "sources_without_capable_variant": 4,
+    "sources_without_incapable_variant": 0
+  },
+  "conditional_sorting": [
+    {
+      "source_seed": 150098546,
+      "capable_count": 2,
+      "incapable_count": 2,
+      "identity_capable_minus_incapable_alive_change": 1.0,
+      "zero_capable_minus_incapable_alive_change": 1.0,
+      "thought_specific_sorting_uplift": 0.0,
+      "qualified": false
+    },
+    {
+      "source_seed": 1753251676,
+      "capable_count": 1,
+      "incapable_count": 3,
+      "identity_capable_minus_incapable_alive_change": 2.333333333333334,
+      "zero_capable_minus_incapable_alive_change": 0.3333333333333339,
+      "thought_specific_sorting_uplift": 2.0,
+      "qualified": true
+    },
+    {
+      "source_seed": 1573811467,
+      "capable_count": 1,
+      "incapable_count": 3,
+      "identity_capable_minus_incapable_alive_change": -2.0,
+      "zero_capable_minus_incapable_alive_change": -0.6666666666666661,
+      "thought_specific_sorting_uplift": -1.333333333333334,
+      "qualified": false
+    },
+    {
+      "source_seed": 764900723,
+      "capable_count": 1,
+      "incapable_count": 3,
+      "identity_capable_minus_incapable_alive_change": 13.0,
+      "zero_capable_minus_incapable_alive_change": 2.666666666666666,
+      "thought_specific_sorting_uplift": 10.333333333333334,
+      "qualified": true
+    }
+  ],
+  "outcome_free_structural_supply_audit": {
+    "owner": "F1 standing mutation generation_records; no world/outcome/reward/fitness input",
+    "generation3_subjects_with_feedback_and_local_plasticity_by_source": [
+      52,
+      45,
+      50,
+      47,
+      51,
+      45,
+      51,
+      51
+    ],
+    "minimum_generation3_subjects_with_both": 45,
+    "maximum_generation3_subjects_with_both": 52,
+    "sources": [
+      {
+        "source_seed": 1619391139,
+        "generation_records": [
+          {
+            "generation": 1,
+            "subjects_with_feedback_path": 31,
+            "subjects_with_local_plasticity": 35,
+            "subjects_with_both": 17
+          },
+          {
+            "generation": 2,
+            "subjects_with_feedback_path": 45,
+            "subjects_with_local_plasticity": 50,
+            "subjects_with_both": 38
+          },
+          {
+            "generation": 3,
+            "subjects_with_feedback_path": 53,
+            "subjects_with_local_plasticity": 60,
+            "subjects_with_both": 52
+          }
+        ],
+        "generation3_subjects_with_both": 52
+      },
+      {
+        "source_seed": 150098546,
+        "generation_records": [
+          {
+            "generation": 1,
+            "subjects_with_feedback_path": 31,
+            "subjects_with_local_plasticity": 41,
+            "subjects_with_both": 17
+          },
+          {
+            "generation": 2,
+            "subjects_with_feedback_path": 41,
+            "subjects_with_local_plasticity": 50,
+            "subjects_with_both": 32
+          },
+          {
+            "generation": 3,
+            "subjects_with_feedback_path": 50,
+            "subjects_with_local_plasticity": 58,
+            "subjects_with_both": 45
+          }
+        ],
+        "generation3_subjects_with_both": 45
+      },
+      {
+        "source_seed": 1287127029,
+        "generation_records": [
+          {
+            "generation": 1,
+            "subjects_with_feedback_path": 29,
+            "subjects_with_local_plasticity": 33,
+            "subjects_with_both": 16
+          },
+          {
+            "generation": 2,
+            "subjects_with_feedback_path": 45,
+            "subjects_with_local_plasticity": 52,
+            "subjects_with_both": 35
+          },
+          {
+            "generation": 3,
+            "subjects_with_feedback_path": 53,
+            "subjects_with_local_plasticity": 61,
+            "subjects_with_both": 50
+          }
+        ],
+        "generation3_subjects_with_both": 50
+      },
+      {
+        "source_seed": 1654868366,
+        "generation_records": [
+          {
+            "generation": 1,
+            "subjects_with_feedback_path": 32,
+            "subjects_with_local_plasticity": 33,
+            "subjects_with_both": 17
+          },
+          {
+            "generation": 2,
+            "subjects_with_feedback_path": 44,
+            "subjects_with_local_plasticity": 48,
+            "subjects_with_both": 32
+          },
+          {
+            "generation": 3,
+            "subjects_with_feedback_path": 55,
+            "subjects_with_local_plasticity": 55,
+            "subjects_with_both": 47
+          }
+        ],
+        "generation3_subjects_with_both": 47
+      },
+      {
+        "source_seed": 1753251676,
+        "generation_records": [
+          {
+            "generation": 1,
+            "subjects_with_feedback_path": 26,
+            "subjects_with_local_plasticity": 38,
+            "subjects_with_both": 14
+          },
+          {
+            "generation": 2,
+            "subjects_with_feedback_path": 41,
+            "subjects_with_local_plasticity": 52,
+            "subjects_with_both": 35
+          },
+          {
+            "generation": 3,
+            "subjects_with_feedback_path": 54,
+            "subjects_with_local_plasticity": 61,
+            "subjects_with_both": 51
+          }
+        ],
+        "generation3_subjects_with_both": 51
+      },
+      {
+        "source_seed": 1373859467,
+        "generation_records": [
+          {
+            "generation": 1,
+            "subjects_with_feedback_path": 29,
+            "subjects_with_local_plasticity": 36,
+            "subjects_with_both": 18
+          },
+          {
+            "generation": 2,
+            "subjects_with_feedback_path": 45,
+            "subjects_with_local_plasticity": 51,
+            "subjects_with_both": 37
+          },
+          {
+            "generation": 3,
+            "subjects_with_feedback_path": 50,
+            "subjects_with_local_plasticity": 57,
+            "subjects_with_both": 45
+          }
+        ],
+        "generation3_subjects_with_both": 45
+      },
+      {
+        "source_seed": 1573811467,
+        "generation_records": [
+          {
+            "generation": 1,
+            "subjects_with_feedback_path": 35,
+            "subjects_with_local_plasticity": 27,
+            "subjects_with_both": 13
+          },
+          {
+            "generation": 2,
+            "subjects_with_feedback_path": 51,
+            "subjects_with_local_plasticity": 47,
+            "subjects_with_both": 36
+          },
+          {
+            "generation": 3,
+            "subjects_with_feedback_path": 56,
+            "subjects_with_local_plasticity": 58,
+            "subjects_with_both": 51
+          }
+        ],
+        "generation3_subjects_with_both": 51
+      },
+      {
+        "source_seed": 764900723,
+        "generation_records": [
+          {
+            "generation": 1,
+            "subjects_with_feedback_path": 35,
+            "subjects_with_local_plasticity": 37,
+            "subjects_with_both": 18
+          },
+          {
+            "generation": 2,
+            "subjects_with_feedback_path": 52,
+            "subjects_with_local_plasticity": 53,
+            "subjects_with_both": 41
+          },
+          {
+            "generation": 3,
+            "subjects_with_feedback_path": 58,
+            "subjects_with_local_plasticity": 57,
+            "subjects_with_both": 51
+          }
+        ],
+        "generation3_subjects_with_both": 51
+      }
+    ]
+  },
+  "interpretation": {
+    "formal_negative_preserved": true,
+    "selection_failure_alone_not_established": true,
+    "primary_identifiability_boundary": "four-variant standing panel often contains no functional mechanism-capable structure",
+    "basic_feedback_plus_plasticity_supply_is_not_sparse": true,
+    "functional_thought_feedback_plasticity_coupling_is_sparse_in_the_common_garden_assay": true,
+    "authorized_next": "separate functional mutation-supply prevalence from conditional ecological sorting without filtering variants or changing fitness",
+    "forbidden_rescue": [
+      "lower 6/8 gate",
+      "replace failed formal seeds",
+      "filter formal variants post hoc",
+      "write common-garden trait into fitness",
+      "add prediction/generalization/topology layer"
+    ]
+  }
+}

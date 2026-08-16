@@ -1,0 +1,7 @@
+{
+  "schema": "se-subject-vm-f1-local-capacity-lineage-sorting-formal-execution-sg49-v1",
+  "status": "COMPLETE",
+  "target_sha256": "7aaaa6848175f99d5a353ea1f29fce3ee799ca0f047f6b77595c324a69f8e02e",
+  "expected_records": 80,
+  "completed_records": 80
+}

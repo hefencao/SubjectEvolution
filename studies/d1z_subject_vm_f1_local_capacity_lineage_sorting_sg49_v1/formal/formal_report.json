@@ -1,0 +1,779 @@
+{
+  "schema": "se-subject-vm-f1-local-capacity-lineage-sorting-formal-report-sg49-v1",
+  "status": "FORMAL-COMPLETE",
+  "target_sha256": "7aaaa6848175f99d5a353ea1f29fce3ee799ca0f047f6b77595c324a69f8e02e",
+  "criteria": {
+    "required_source_count": 6,
+    "require_positive_median": true
+  },
+  "source_count": 8,
+  "qualified_source_count": 2,
+  "median_identity_capable_minus_incapable_alive_change": 1.666666666666667,
+  "median_thought_specific_sorting_uplift": 1.0,
+  "sources": [
+    {
+      "source_seed": 1619391139,
+      "trait_seed": 1620850140,
+      "ecology_seed": 1363260968,
+      "trait_panel": {
+        "variants": [
+          {
+            "variant": 0,
+            "structure_sha256": "e2c595a032dfbc4d238d901b9ea9e93b1212dd3c2b7366703f3cb25213b75547",
+            "mechanism_capable": false,
+            "identity_context_adaptation": -0.04899818252650545,
+            "zero_context_adaptation": -0.011282416906701509,
+            "thought_content_uplift": null,
+            "thought_identity_active": true
+          },
+          {
+            "variant": 1,
+            "structure_sha256": "4a1ea23c7e9ec125f0370883b8e25444e4b39a40632d8b8fe8f26f4b074174c4",
+            "mechanism_capable": false,
+            "identity_context_adaptation": 0.061921444082553734,
+            "zero_context_adaptation": 0.05155651042747822,
+            "thought_content_uplift": null,
+            "thought_identity_active": true
+          },
+          {
+            "variant": 2,
+            "structure_sha256": "b2b4961d522a0a75ed6337f56d92c3b3034ea6d0bbd686fe2f54098bbe17c65d",
+            "mechanism_capable": false,
+            "identity_context_adaptation": 0.12772630916195277,
+            "zero_context_adaptation": 0.07381356841811515,
+            "thought_content_uplift": null,
+            "thought_identity_active": true
+          },
+          {
+            "variant": 3,
+            "structure_sha256": "b7e8a2578279ebcafaefb83b27802a61f0cd234222c0119a4ba3f4dd826ee916",
+            "mechanism_capable": false,
+            "identity_context_adaptation": -0.03238734277224653,
+            "zero_context_adaptation": -0.03238734277224653,
+            "thought_content_uplift": null,
+            "thought_identity_active": true
+          }
+        ],
+        "unique_structure_count": 4,
+        "mechanism_capable_count": 0,
+        "mechanism_incapable_count": 4,
+        "all_identity_thought_paths_active": true
+      },
+      "ecology": {
+        "mechanism_healthy": false,
+        "health": {
+          "trait_panel_has_both_capable_and_incapable": false,
+          "trait_panel_four_unique_structures": true,
+          "trait_identity_thought_paths_active": true,
+          "identity_initial_balance_exact": true,
+          "zero_initial_balance_exact": true,
+          "identity_assignment_balanced": true,
+          "zero_assignment_balanced": true,
+          "identity_thought_active": true,
+          "zero_thought_active": true,
+          "identity_all_actions": true,
+          "zero_all_actions": true,
+          "identity_lifetime_learning_present": true,
+          "zero_lifetime_learning_present": true,
+          "structural_mutation_disabled_identity": true,
+          "structural_mutation_disabled_zero": true,
+          "trait_not_world_consumer": true
+        },
+        "capable_variants": [],
+        "incapable_variants": [
+          0,
+          1,
+          2,
+          3
+        ],
+        "identity_capable_minus_incapable_alive_change": null,
+        "zero_capable_minus_incapable_alive_change": null,
+        "thought_specific_sorting_uplift": null,
+        "identity_final_alive_by_variant": [
+          5,
+          5,
+          3,
+          2
+        ],
+        "zero_final_alive_by_variant": [
+          0,
+          6,
+          4,
+          0
+        ],
+        "continuous_uplift_rank_is_formal_gate": false
+      },
+      "qualified": false
+    },
+    {
+      "source_seed": 150098546,
+      "trait_seed": 1674761154,
+      "ecology_seed": 1194075693,
+      "trait_panel": {
+        "variants": [
+          {
+            "variant": 0,
+            "structure_sha256": "4d84b3d2dd031103b632880c6763c22c576928d373101786e27b8182617cef18",
+            "mechanism_capable": true,
+            "identity_context_adaptation": -0.04033059702194963,
+            "zero_context_adaptation": -0.03344444306932398,
+            "thought_content_uplift": -0.006886153952625651,
+            "thought_identity_active": true
+          },
+          {
+            "variant": 1,
+            "structure_sha256": "3371f896bc6f5678f0875a5c5aa92a78e4644e3ee4c213c423e3b670a79eb2e9",
+            "mechanism_capable": true,
+            "identity_context_adaptation": -0.08265729695390389,
+            "zero_context_adaptation": 0.05996503824795191,
+            "thought_content_uplift": -0.1426223352018558,
+            "thought_identity_active": true
+          },
+          {
+            "variant": 2,
+            "structure_sha256": "344620d18e683235fb3cfc81367dc607f359126b8e20eae254fff6f4029710df",
+            "mechanism_capable": false,
+            "identity_context_adaptation": 0.024743048696537095,
+            "zero_context_adaptation": 0.03278215636167947,
+            "thought_content_uplift": null,
+            "thought_identity_active": true
+          },
+          {
+            "variant": 3,
+            "structure_sha256": "21b66ce75265b4ccd5d348bf6885c6f1b31408811e8c3cbc678d57da88cc2a08",
+            "mechanism_capable": false,
+            "identity_context_adaptation": -0.002807371148862703,
+            "zero_context_adaptation": -0.04628488319200669,
+            "thought_content_uplift": null,
+            "thought_identity_active": true
+          }
+        ],
+        "unique_structure_count": 4,
+        "mechanism_capable_count": 2,
+        "mechanism_incapable_count": 2,
+        "all_identity_thought_paths_active": true
+      },
+      "ecology": {
+        "mechanism_healthy": true,
+        "health": {
+          "trait_panel_has_both_capable_and_incapable": true,
+          "trait_panel_four_unique_structures": true,
+          "trait_identity_thought_paths_active": true,
+          "identity_initial_balance_exact": true,
+          "zero_initial_balance_exact": true,
+          "identity_assignment_balanced": true,
+          "zero_assignment_balanced": true,
+          "identity_thought_active": true,
+          "zero_thought_active": true,
+          "identity_all_actions": true,
+          "zero_all_actions": true,
+          "identity_lifetime_learning_present": true,
+          "zero_lifetime_learning_present": true,
+          "structural_mutation_disabled_identity": true,
+          "structural_mutation_disabled_zero": true,
+          "trait_not_world_consumer": true
+        },
+        "capable_variants": [
+          0,
+          1
+        ],
+        "incapable_variants": [
+          2,
+          3
+        ],
+        "identity_capable_minus_incapable_alive_change": 1.0,
+        "zero_capable_minus_incapable_alive_change": 1.0,
+        "thought_specific_sorting_uplift": 0.0,
+        "identity_final_alive_by_variant": [
+          3,
+          3,
+          0,
+          4
+        ],
+        "zero_final_alive_by_variant": [
+          0,
+          4,
+          0,
+          2
+        ],
+        "continuous_uplift_rank_is_formal_gate": false
+      },
+      "qualified": false
+    },
+    {
+      "source_seed": 1287127029,
+      "trait_seed": 1646037697,
+      "ecology_seed": 819752634,
+      "trait_panel": {
+        "variants": [
+          {
+            "variant": 0,
+            "structure_sha256": "26cc9878b03f8c5ce223e44a99896d3a68d048bedede79ddc52b554863823fcd",
+            "mechanism_capable": false,
+            "identity_context_adaptation": 0.018890500798256993,
+            "zero_context_adaptation": -0.02259906378861698,
+            "thought_content_uplift": null,
+            "thought_identity_active": true
+          },
+          {
+            "variant": 1,
+            "structure_sha256": "ff2218885eea5ba83107fce5c5f0c580209dfd9be0afcd74ccc41583b725ff95",
+            "mechanism_capable": false,
+            "identity_context_adaptation": 0.010808330450557124,
+            "zero_context_adaptation": -0.049763860772384316,
+            "thought_content_uplift": null,
+            "thought_identity_active": true
+          },
+          {
+            "variant": 2,
+            "structure_sha256": "2f6610cb8a2e911811b6bd17550ffc07584d8c29e01e6b5b28a9cdfbbfdeecc0",
+            "mechanism_capable": false,
+            "identity_context_adaptation": -0.07868251299215123,
+            "zero_context_adaptation": -0.07868251299215123,
+            "thought_content_uplift": null,
+            "thought_identity_active": true
+          },
+          {
+            "variant": 3,
+            "structure_sha256": "e03fc91d3cf56df798ace0f2308c13bccef345dc11533b557e303e74473ba734",
+            "mechanism_capable": false,
+            "identity_context_adaptation": -0.05446057326036802,
+            "zero_context_adaptation": -0.05446057326036802,
+            "thought_content_uplift": null,
+            "thought_identity_active": true
+          }
+        ],
+        "unique_structure_count": 4,
+        "mechanism_capable_count": 0,
+        "mechanism_incapable_count": 4,
+        "all_identity_thought_paths_active": true
+      },
+      "ecology": {
+        "mechanism_healthy": false,
+        "health": {
+          "trait_panel_has_both_capable_and_incapable": false,
+          "trait_panel_four_unique_structures": true,
+          "trait_identity_thought_paths_active": true,
+          "identity_initial_balance_exact": true,
+          "zero_initial_balance_exact": true,
+          "identity_assignment_balanced": true,
+          "zero_assignment_balanced": true,
+          "identity_thought_active": true,
+          "zero_thought_active": true,
+          "identity_all_actions": true,
+          "zero_all_actions": true,
+          "identity_lifetime_learning_present": true,
+          "zero_lifetime_learning_present": true,
+          "structural_mutation_disabled_identity": true,
+          "structural_mutation_disabled_zero": true,
+          "trait_not_world_consumer": true
+        },
+        "capable_variants": [],
+        "incapable_variants": [
+          0,
+          1,
+          2,
+          3
+        ],
+        "identity_capable_minus_incapable_alive_change": null,
+        "zero_capable_minus_incapable_alive_change": null,
+        "thought_specific_sorting_uplift": null,
+        "identity_final_alive_by_variant": [
+          0,
+          3,
+          4,
+          3
+        ],
+        "zero_final_alive_by_variant": [
+          0,
+          1,
+          4,
+          3
+        ],
+        "continuous_uplift_rank_is_formal_gate": false
+      },
+      "qualified": false
+    },
+    {
+      "source_seed": 1654868366,
+      "trait_seed": 1771132771,
+      "ecology_seed": 710160467,
+      "trait_panel": {
+        "variants": [
+          {
+            "variant": 0,
+            "structure_sha256": "08209abc1832c9ea94e4161cdee758dac6d1efc5b9f49d970d38c3c91d042ce8",
+            "mechanism_capable": false,
+            "identity_context_adaptation": 0.07281255239063056,
+            "zero_context_adaptation": 0.07281255239063056,
+            "thought_content_uplift": null,
+            "thought_identity_active": true
+          },
+          {
+            "variant": 1,
+            "structure_sha256": "ccee4180d59f47c0d0c051196750df06d8e4e8b8b69cf5a06eea8fc7b13b04dd",
+            "mechanism_capable": false,
+            "identity_context_adaptation": 0.15172776312841463,
+            "zero_context_adaptation": 0.15172776312841463,
+            "thought_content_uplift": null,
+            "thought_identity_active": true
+          },
+          {
+            "variant": 2,
+            "structure_sha256": "d0f800dfdb399cb90651b1e100712e0f3d68b885c3dc2833eef744d5ab1b3d74",
+            "mechanism_capable": false,
+            "identity_context_adaptation": -0.07221748332451677,
+            "zero_context_adaptation": -0.0037400072321059352,
+            "thought_content_uplift": null,
+            "thought_identity_active": true
+          },
+          {
+            "variant": 3,
+            "structure_sha256": "dbb81ca62ea6bb9a05091fa657aedb57a377259c7312a659b095d2ced6cd3d18",
+            "mechanism_capable": false,
+            "identity_context_adaptation": 0.10624231224442748,
+            "zero_context_adaptation": 0.12028712028712035,
+            "thought_content_uplift": null,
+            "thought_identity_active": true
+          }
+        ],
+        "unique_structure_count": 4,
+        "mechanism_capable_count": 0,
+        "mechanism_incapable_count": 4,
+        "all_identity_thought_paths_active": true
+      },
+      "ecology": {
+        "mechanism_healthy": false,
+        "health": {
+          "trait_panel_has_both_capable_and_incapable": false,
+          "trait_panel_four_unique_structures": true,
+          "trait_identity_thought_paths_active": true,
+          "identity_initial_balance_exact": true,
+          "zero_initial_balance_exact": true,
+          "identity_assignment_balanced": true,
+          "zero_assignment_balanced": true,
+          "identity_thought_active": true,
+          "zero_thought_active": true,
+          "identity_all_actions": true,
+          "zero_all_actions": true,
+          "identity_lifetime_learning_present": true,
+          "zero_lifetime_learning_present": true,
+          "structural_mutation_disabled_identity": true,
+          "structural_mutation_disabled_zero": true,
+          "trait_not_world_consumer": true
+        },
+        "capable_variants": [],
+        "incapable_variants": [
+          0,
+          1,
+          2,
+          3
+        ],
+        "identity_capable_minus_incapable_alive_change": null,
+        "zero_capable_minus_incapable_alive_change": null,
+        "thought_specific_sorting_uplift": null,
+        "identity_final_alive_by_variant": [
+          2,
+          6,
+          3,
+          3
+        ],
+        "zero_final_alive_by_variant": [
+          2,
+          4,
+          3,
+          2
+        ],
+        "continuous_uplift_rank_is_formal_gate": false
+      },
+      "qualified": false
+    },
+    {
+      "source_seed": 1753251676,
+      "trait_seed": 2124362824,
+      "ecology_seed": 1682492985,
+      "trait_panel": {
+        "variants": [
+          {
+            "variant": 0,
+            "structure_sha256": "93ec544381581ff6876364539b75cd9daf9f7a5643c33b11967ad0e99d2edb0d",
+            "mechanism_capable": false,
+            "identity_context_adaptation": -0.01830366529372951,
+            "zero_context_adaptation": -0.03503764380780511,
+            "thought_content_uplift": null,
+            "thought_identity_active": true
+          },
+          {
+            "variant": 1,
+            "structure_sha256": "7e9ac2aa2c3f048bd0de6472282bffbb41853196a86dfcfe05102a36dc813e9d",
+            "mechanism_capable": true,
+            "identity_context_adaptation": 0.13899106234764042,
+            "zero_context_adaptation": 0.10034553675392044,
+            "thought_content_uplift": 0.038645525593719976,
+            "thought_identity_active": true
+          },
+          {
+            "variant": 2,
+            "structure_sha256": "6134c71a6f847311f893cd92134cce620eaa67875e077b08d1156d0a82e0123a",
+            "mechanism_capable": false,
+            "identity_context_adaptation": -0.07974044544165615,
+            "zero_context_adaptation": -0.059044900938632794,
+            "thought_content_uplift": null,
+            "thought_identity_active": true
+          },
+          {
+            "variant": 3,
+            "structure_sha256": "b5b57804f04c802f440bd98f3ac4edbef5acc7216c3ce9478de2ac2b3694042e",
+            "mechanism_capable": false,
+            "identity_context_adaptation": -0.060082801912446804,
+            "zero_context_adaptation": -0.03503764380780511,
+            "thought_content_uplift": null,
+            "thought_identity_active": true
+          }
+        ],
+        "unique_structure_count": 4,
+        "mechanism_capable_count": 1,
+        "mechanism_incapable_count": 3,
+        "all_identity_thought_paths_active": true
+      },
+      "ecology": {
+        "mechanism_healthy": true,
+        "health": {
+          "trait_panel_has_both_capable_and_incapable": true,
+          "trait_panel_four_unique_structures": true,
+          "trait_identity_thought_paths_active": true,
+          "identity_initial_balance_exact": true,
+          "zero_initial_balance_exact": true,
+          "identity_assignment_balanced": true,
+          "zero_assignment_balanced": true,
+          "identity_thought_active": true,
+          "zero_thought_active": true,
+          "identity_all_actions": true,
+          "zero_all_actions": true,
+          "identity_lifetime_learning_present": true,
+          "zero_lifetime_learning_present": true,
+          "structural_mutation_disabled_identity": true,
+          "structural_mutation_disabled_zero": true,
+          "trait_not_world_consumer": true
+        },
+        "capable_variants": [
+          1
+        ],
+        "incapable_variants": [
+          0,
+          2,
+          3
+        ],
+        "identity_capable_minus_incapable_alive_change": 2.333333333333334,
+        "zero_capable_minus_incapable_alive_change": 0.3333333333333339,
+        "thought_specific_sorting_uplift": 2.0,
+        "identity_final_alive_by_variant": [
+          0,
+          4,
+          3,
+          2
+        ],
+        "zero_final_alive_by_variant": [
+          0,
+          2,
+          2,
+          3
+        ],
+        "continuous_uplift_rank_is_formal_gate": false
+      },
+      "qualified": true
+    },
+    {
+      "source_seed": 1373859467,
+      "trait_seed": 139065696,
+      "ecology_seed": 1446672780,
+      "trait_panel": {
+        "variants": [
+          {
+            "variant": 0,
+            "structure_sha256": "1d0061ec0866a8aa7293314cf4f61a3e0a51a15d88f2d3bc07541cf68c93e642",
+            "mechanism_capable": false,
+            "identity_context_adaptation": -0.1761556028033704,
+            "zero_context_adaptation": -0.1761556028033704,
+            "thought_content_uplift": null,
+            "thought_identity_active": true
+          },
+          {
+            "variant": 1,
+            "structure_sha256": "978d83d1358db25e7a035e37e3139ffe74a1dfc9a035764c19355a1d1790986d",
+            "mechanism_capable": false,
+            "identity_context_adaptation": -0.13721375595722912,
+            "zero_context_adaptation": -0.13721375595722912,
+            "thought_content_uplift": null,
+            "thought_identity_active": true
+          },
+          {
+            "variant": 2,
+            "structure_sha256": "38ae616b960e86c760b099a09559ecb52fc30da1b0be61c29d943dc278eb6498",
+            "mechanism_capable": false,
+            "identity_context_adaptation": -0.006562957469869957,
+            "zero_context_adaptation": -0.0709093331519618,
+            "thought_content_uplift": null,
+            "thought_identity_active": true
+          },
+          {
+            "variant": 3,
+            "structure_sha256": "ed14ce66b10240929f869618822ce4366308ae2b2bb461c938bf9cdd2b78ff81",
+            "mechanism_capable": false,
+            "identity_context_adaptation": -0.07157080302001606,
+            "zero_context_adaptation": -0.1761556028033704,
+            "thought_content_uplift": null,
+            "thought_identity_active": true
+          }
+        ],
+        "unique_structure_count": 4,
+        "mechanism_capable_count": 0,
+        "mechanism_incapable_count": 4,
+        "all_identity_thought_paths_active": true
+      },
+      "ecology": {
+        "mechanism_healthy": false,
+        "health": {
+          "trait_panel_has_both_capable_and_incapable": false,
+          "trait_panel_four_unique_structures": true,
+          "trait_identity_thought_paths_active": true,
+          "identity_initial_balance_exact": true,
+          "zero_initial_balance_exact": true,
+          "identity_assignment_balanced": true,
+          "zero_assignment_balanced": true,
+          "identity_thought_active": true,
+          "zero_thought_active": true,
+          "identity_all_actions": true,
+          "zero_all_actions": true,
+          "identity_lifetime_learning_present": false,
+          "zero_lifetime_learning_present": false,
+          "structural_mutation_disabled_identity": true,
+          "structural_mutation_disabled_zero": true,
+          "trait_not_world_consumer": true
+        },
+        "capable_variants": [],
+        "incapable_variants": [
+          0,
+          1,
+          2,
+          3
+        ],
+        "identity_capable_minus_incapable_alive_change": null,
+        "zero_capable_minus_incapable_alive_change": null,
+        "thought_specific_sorting_uplift": null,
+        "identity_final_alive_by_variant": [
+          1,
+          1,
+          6,
+          0
+        ],
+        "zero_final_alive_by_variant": [
+          1,
+          2,
+          3,
+          1
+        ],
+        "continuous_uplift_rank_is_formal_gate": false
+      },
+      "qualified": false
+    },
+    {
+      "source_seed": 1573811467,
+      "trait_seed": 146657887,
+      "ecology_seed": 1950329257,
+      "trait_panel": {
+        "variants": [
+          {
+            "variant": 0,
+            "structure_sha256": "45a675daac42cdc9ba3a384280c3064538b66fc770dc144cfe437177ff505d1f",
+            "mechanism_capable": true,
+            "identity_context_adaptation": 0.07983979313234041,
+            "zero_context_adaptation": 0.02783126112189982,
+            "thought_content_uplift": 0.05200853201044059,
+            "thought_identity_active": true
+          },
+          {
+            "variant": 1,
+            "structure_sha256": "fe7155c587700f2d1294371152b213daa57b43dd253bdb5cecd3762856476673",
+            "mechanism_capable": false,
+            "identity_context_adaptation": 0.04906763590391916,
+            "zero_context_adaptation": 0.04906763590391916,
+            "thought_content_uplift": null,
+            "thought_identity_active": true
+          },
+          {
+            "variant": 2,
+            "structure_sha256": "f2de4722523e583640991acbd8d22ac0a385a833027a723921692c752aadc8fd",
+            "mechanism_capable": false,
+            "identity_context_adaptation": 0.04906763590391916,
+            "zero_context_adaptation": 0.04906763590391916,
+            "thought_content_uplift": null,
+            "thought_identity_active": true
+          },
+          {
+            "variant": 3,
+            "structure_sha256": "d465d65d9d00d69dcc26f537a7d465b2867759d3b8b9e0e37a0e66962353205e",
+            "mechanism_capable": false,
+            "identity_context_adaptation": -0.013620427576738259,
+            "zero_context_adaptation": -0.017359403695897557,
+            "thought_content_uplift": null,
+            "thought_identity_active": true
+          }
+        ],
+        "unique_structure_count": 4,
+        "mechanism_capable_count": 1,
+        "mechanism_incapable_count": 3,
+        "all_identity_thought_paths_active": true
+      },
+      "ecology": {
+        "mechanism_healthy": true,
+        "health": {
+          "trait_panel_has_both_capable_and_incapable": true,
+          "trait_panel_four_unique_structures": true,
+          "trait_identity_thought_paths_active": true,
+          "identity_initial_balance_exact": true,
+          "zero_initial_balance_exact": true,
+          "identity_assignment_balanced": true,
+          "zero_assignment_balanced": true,
+          "identity_thought_active": true,
+          "zero_thought_active": true,
+          "identity_all_actions": true,
+          "zero_all_actions": true,
+          "identity_lifetime_learning_present": true,
+          "zero_lifetime_learning_present": true,
+          "structural_mutation_disabled_identity": true,
+          "structural_mutation_disabled_zero": true,
+          "trait_not_world_consumer": true
+        },
+        "capable_variants": [
+          0
+        ],
+        "incapable_variants": [
+          1,
+          2,
+          3
+        ],
+        "identity_capable_minus_incapable_alive_change": -2.0,
+        "zero_capable_minus_incapable_alive_change": -0.6666666666666661,
+        "thought_specific_sorting_uplift": -1.333333333333334,
+        "identity_final_alive_by_variant": [
+          0,
+          1,
+          3,
+          2
+        ],
+        "zero_final_alive_by_variant": [
+          2,
+          0,
+          5,
+          3
+        ],
+        "continuous_uplift_rank_is_formal_gate": false
+      },
+      "qualified": false
+    },
+    {
+      "source_seed": 764900723,
+      "trait_seed": 1378798082,
+      "ecology_seed": 2054704363,
+      "trait_panel": {
+        "variants": [
+          {
+            "variant": 0,
+            "structure_sha256": "fc2e531b9548f9789739b35845e991ea9efcb4c8b11d92b3e3154d31d274f66f",
+            "mechanism_capable": false,
+            "identity_context_adaptation": -0.046856806397539086,
+            "zero_context_adaptation": -0.018189695274998863,
+            "thought_content_uplift": null,
+            "thought_identity_active": true
+          },
+          {
+            "variant": 1,
+            "structure_sha256": "e74996055967957ddc6ac182d7cfae14115d0e50642f70b803920e3a4c06c16e",
+            "mechanism_capable": false,
+            "identity_context_adaptation": -0.08295139121689565,
+            "zero_context_adaptation": -0.08787860286303228,
+            "thought_content_uplift": null,
+            "thought_identity_active": true
+          },
+          {
+            "variant": 2,
+            "structure_sha256": "e57ef7d68b7e9c281e5961a3d87b7148223a411a6cc63fa009c917bdd0d6f741",
+            "mechanism_capable": true,
+            "identity_context_adaptation": -0.09210608066192916,
+            "zero_context_adaptation": -0.02980922179309692,
+            "thought_content_uplift": -0.06229685886883224,
+            "thought_identity_active": true
+          },
+          {
+            "variant": 3,
+            "structure_sha256": "93db888516688c982d64adda2724aeb35d1851b4c3d73ae7826932607dc626c4",
+            "mechanism_capable": false,
+            "identity_context_adaptation": 0.029850706786781533,
+            "zero_context_adaptation": -0.07237482209413199,
+            "thought_content_uplift": null,
+            "thought_identity_active": true
+          }
+        ],
+        "unique_structure_count": 4,
+        "mechanism_capable_count": 1,
+        "mechanism_incapable_count": 3,
+        "all_identity_thought_paths_active": true
+      },
+      "ecology": {
+        "mechanism_healthy": true,
+        "health": {
+          "trait_panel_has_both_capable_and_incapable": true,
+          "trait_panel_four_unique_structures": true,
+          "trait_identity_thought_paths_active": true,
+          "identity_initial_balance_exact": true,
+          "zero_initial_balance_exact": true,
+          "identity_assignment_balanced": true,
+          "zero_assignment_balanced": true,
+          "identity_thought_active": true,
+          "zero_thought_active": true,
+          "identity_all_actions": true,
+          "zero_all_actions": true,
+          "identity_lifetime_learning_present": true,
+          "zero_lifetime_learning_present": true,
+          "structural_mutation_disabled_identity": true,
+          "structural_mutation_disabled_zero": true,
+          "trait_not_world_consumer": true
+        },
+        "capable_variants": [
+          2
+        ],
+        "incapable_variants": [
+          0,
+          1,
+          3
+        ],
+        "identity_capable_minus_incapable_alive_change": 13.0,
+        "zero_capable_minus_incapable_alive_change": 2.666666666666666,
+        "thought_specific_sorting_uplift": 10.333333333333334,
+        "identity_final_alive_by_variant": [
+          2,
+          1,
+          14,
+          0
+        ],
+        "zero_final_alive_by_variant": [
+          4,
+          0,
+          5,
+          3
+        ],
+        "continuous_uplift_rank_is_formal_gate": false
+      },
+      "qualified": true
+    }
+  ],
+  "claim_boundary": {
+    "qualifies_only": "replicated ordinary lineage sorting of the observer-only F1-local binary mechanism-capable trait under meaningful Thought content relative to zero-content control",
+    "continuous_capacity_rank_qualified": false,
+    "probe_fitness_used": false,
+    "mutation_selection_integration_qualified": false,
+    "prediction_generalization_topology_layer_added": false,
+    "lamarckian_acquired_content_inheritance": false
+  }
+}
