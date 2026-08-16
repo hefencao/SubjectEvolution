@@ -1,0 +1,83 @@
+{
+  "schema": "se-subject-vm-f1-local-capacity-lineage-sorting-target-sg49-v1",
+  "stage": "SG-49",
+  "sources": [
+    {
+      "source_seed": 1619391139,
+      "trait_seed": 1620850140,
+      "ecology_seed": 1363260968
+    },
+    {
+      "source_seed": 150098546,
+      "trait_seed": 1674761154,
+      "ecology_seed": 1194075693
+    },
+    {
+      "source_seed": 1287127029,
+      "trait_seed": 1646037697,
+      "ecology_seed": 819752634
+    },
+    {
+      "source_seed": 1654868366,
+      "trait_seed": 1771132771,
+      "ecology_seed": 710160467
+    },
+    {
+      "source_seed": 1753251676,
+      "trait_seed": 2124362824,
+      "ecology_seed": 1682492985
+    },
+    {
+      "source_seed": 1373859467,
+      "trait_seed": 139065696,
+      "ecology_seed": 1446672780
+    },
+    {
+      "source_seed": 1573811467,
+      "trait_seed": 146657887,
+      "ecology_seed": 1950329257
+    },
+    {
+      "source_seed": 764900723,
+      "trait_seed": 1378798082,
+      "ecology_seed": 2054704363
+    }
+  ],
+  "criteria": {
+    "required_source_count": 6,
+    "require_positive_median": true
+  },
+  "parameters": {
+    "variant_count": 4,
+    "trait_cycles": 128,
+    "ecology_cycles": 128,
+    "founders": 64,
+    "max_entities": 192,
+    "experience_density": 2,
+    "thought_modes": [
+      "identity",
+      "zero-content-control"
+    ],
+    "initial_founders_per_variant": 16,
+    "structural_mutation_during_sorting": false
+  },
+  "expected_record_count": 80,
+  "bindings": {
+    "formal_source_sha256": "e800c432203a39cc360ccbda36e4861168722a3c0720a0cf8b12191d9129bad7",
+    "development_source_sha256": "09c3788992ea3197fe2815d1fad2489c42c602cf7cced93254ddc4f450df6cd8",
+    "trait_source_sha256": "8d1249a00bca5d66a711450d62b39cbe934ca64f537321a972c4d5bffb009924",
+    "sg48_frozen_report_sha256": "7036ac0bf5fc50415bc0fd92b6150b7f9e7343a16506ff1775a0a142f9a168e9",
+    "sg49_frozen_report_sha256": "fd4c61562d587ddbbbd0b33d119469e821de9ce831779fdc8640818cad815348",
+    "sg49_route_audit_sha256": "ae21809064a2e2f4192ec17c8e56caf86acf424c601edeee2bc9a240d58abb83",
+    "formal_wrapper_equivalence_sha256": "ee3772fbef011da5eb76d1316e51f6dfde1f0a2c472202b9857528c91a171ffc"
+  },
+  "preregistered_from_commit": "924b1ca0cf788ae2db6e68e012614a5062d282da",
+  "claim_boundary": {
+    "qualifies_only": "replicated ordinary lineage sorting of the observer-only F1-local binary mechanism-capable trait under meaningful Thought content relative to zero-content control",
+    "continuous_capacity_rank_qualified": false,
+    "probe_fitness_used": false,
+    "mutation_selection_integration_qualified": false,
+    "prediction_generalization_topology_layer_added": false,
+    "lamarckian_acquired_content_inheritance": false
+  }
+}

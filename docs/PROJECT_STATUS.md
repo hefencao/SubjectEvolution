@@ -1,5 +1,6 @@
 # SubjectEvolution 当前项目状态
 
+- SG-49 formal target：8个全新 source/trait/ecology seed triplets、80 records已在gate后冻结；每source4个 outcome-free F1-local structures先做identity/zero common-garden mechanism-capable classification，再以16/variant等频进入独立identity/zero ecology。formal要求identity capable>incapable alive-change与identity-minus-zero sorting uplift均>0，>=6/8 source且两项median>0；continuous capacity rank不进gate。
 - SG-49 formal identity binding：target verifier除source/SG48/SG49 frozen evidence外，额外绑定formal wrapper equivalence SHA；不改变6/8 directional gate、生态参数或subject path。
 - SG-49 formal wrapper equivalence：frozen development `48001/v0/identity` common-garden trait record在formal wrapper下整份exact；`48001/identity/49301` ecology world在仅排除observer-only trait payload/formal-binding字段后canonical exact。formal不会更换trait/world subject path，只更换预注册新seed panel。
 - SG-49 formal gate（seed前冻结）：8个全新 source/trait/ecology seed triplets；每source对4个 outcome-free F1-local structures先做identity/zero common-garden classification，再以16/variant等频进入独立identity/zero ordinary ecology。formal只看binary `mechanism_capable`：identity capable-minus-incapable alive-change >0 且相对zero-content uplift >0；要求>=6/8 source且两项median>0。无development effect-size floor；连续capacity rank仅描述，不进formal/fitness。
