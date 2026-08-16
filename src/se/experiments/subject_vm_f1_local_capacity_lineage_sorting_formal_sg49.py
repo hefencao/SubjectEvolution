@@ -63,6 +63,7 @@ def verify_target(*, target_path: Path, project_root: Path=Path(".")) -> dict[st
         "sg48_frozen_report_sha256": project_root/"studies/d1z_subject_vm_f1_local_thought_learning_capacity_sg48_v1/frozen/development_report.json",
         "sg49_frozen_report_sha256": project_root/"studies/d1z_subject_vm_f1_local_capacity_lineage_sorting_sg49_v1/frozen/development_report.json",
         "sg49_route_audit_sha256": project_root/"studies/d1z_subject_vm_f1_local_capacity_lineage_sorting_sg49_v1/route_audit.json",
+        "formal_wrapper_equivalence_sha256": project_root/"studies/d1z_subject_vm_f1_local_capacity_lineage_sorting_sg49_v1/formal_wrapper_equivalence.json",
     }
     checked={}
     for key,path in expected.items():
