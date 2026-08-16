@@ -1,0 +1,102 @@
+{
+  "format_version": 1,
+  "policy": "second occurrence requires automation assessment; third manual recurrence is a governance failure unless automation is infeasible and reasoned",
+  "incidents": [
+    {
+      "id": "ERR-WRONG-BASELINE",
+      "occurrences_at_least": 2,
+      "automation": {
+        "status": "IMPLEMENTED",
+        "check_ids": [
+          "G001"
+        ],
+        "note": "state epoch ancestry plus Exact Patch Replay baseline guards reject unrelated/wrong bases"
+      },
+      "error_class": "wrong-baseline"
+    },
+    {
+      "id": "ERR-PACKAGE-NAMING",
+      "occurrences_at_least": 2,
+      "automation": {
+        "status": "IMPLEMENTED",
+        "check_ids": [
+          "G010"
+        ],
+        "note": "governance delivery-name validation rejects duplicate suffixes such as (1) and non-canonical authoritative names"
+      },
+      "error_class": "package-naming"
+    },
+    {
+      "id": "ERR-PATCH-REPLAY",
+      "occurrences_at_least": 2,
+      "automation": {
+        "status": "IMPLEMENTED",
+        "check_ids": [
+          "G011"
+        ],
+        "note": "one canonical se-workspace replay entry plus concise summary output and detailed --report payload"
+      },
+      "error_class": "patch-replay"
+    },
+    {
+      "id": "ERR-STALE-TARGET",
+      "occurrences_at_least": 2,
+      "automation": {
+        "status": "IMPLEMENTED",
+        "check_ids": [
+          "G006"
+        ],
+        "note": "registered target canonical identity must match the committed target JSON"
+      },
+      "error_class": "stale-target"
+    },
+    {
+      "id": "ERR-MISSING-MAX-WORKERS",
+      "occurrences_at_least": 2,
+      "automation": {
+        "status": "IMPLEMENTED",
+        "check_ids": [
+          "G007"
+        ],
+        "note": "registered parallel runbooks declare and are checked for required worker flags"
+      },
+      "error_class": "missing-max-workers"
+    },
+    {
+      "id": "ERR-RESULT-IN-REPO",
+      "occurrences_at_least": 2,
+      "automation": {
+        "status": "IMPLEMENTED",
+        "check_ids": [
+          "G008"
+        ],
+        "note": "uncommitted generated output under repo runs/results is rejected by governance check"
+      },
+      "error_class": "result-in-repo"
+    },
+    {
+      "id": "ERR-FORMAL-DEVELOPMENT-CONFUSION",
+      "occurrences_at_least": 2,
+      "automation": {
+        "status": "IMPLEMENTED",
+        "check_ids": [
+          "G006"
+        ],
+        "note": "formal evidence requires preregistration identity and experiment/evidence class cross-links"
+      },
+      "error_class": "formal-development-confusion"
+    },
+    {
+      "id": "ERR-HANDOFF-PURPOSE-LOSS",
+      "occurrences_at_least": 2,
+      "automation": {
+        "status": "IMPLEMENTED",
+        "check_ids": [
+          "G010"
+        ],
+        "note": "--handoff-path validation requires state-first registries plus SG-57 stage boundary and knowledge->generalization next-control tokens"
+      },
+      "error_class": "handoff-purpose-loss"
+    }
+  ]
+}

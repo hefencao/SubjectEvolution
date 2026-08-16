@@ -2,7 +2,7 @@
 
 版本：**0.193.0**
 
-> 本页只维护当前状态、当前能力边界与下一允许动作；完整历史数值与逐轮叙事进入 `docs/results/` 或 `docs/history/`。SG-52F 收口前的旧状态台账完整保存在 `docs/history/v0.193/PROJECT_STATUS_PRE_SG52F_LEDGER.md`，该快照为 **non-normative**。
+> 当前状态的机器入口是 `state/governance_manifest.json` 与其五个 registry；本页只保留人类可读的当前能力边界与下一允许动作。完整历史数值与逐轮叙事进入 `docs/results/` 或 `docs/history/`。SG-52F 收口前的旧状态台账保存在 `docs/history/v0.193/PROJECT_STATUS_PRE_SG52F_LEDGER.md`，该快照为 **non-normative**。
 
 ## 1. 当前科学主线
 
@@ -15,7 +15,7 @@
 - **SG-55 source-level formal 已完整回收并冻结为 NOT-QUALIFIED（5/8；要求7/8）。** 8/8 fresh source 的 frozen SG-14 multi-fact gate 与 exact-resource0 intact/write-cut direction gate 全通过，SG-44 carrier/zero/injection controls 也健康；失败只出现在3个 source 的固定8-donor blind panel恰好8/8为resource0=0，故 signed physical aggregate精确为0。Formal negative原样保留，不扩大panel或降门。posthoc observer-only generation诊断进一步显示失败source即便只看`generation>0` descendants，carrier prevalence也仅约9.5%～18.8%，因此不能只归因于neutral founder未周转；当前缺口重新定位为 **resource0正号carrier的population penetrance / cross-generation expansion不稳定**。
 - **SG-56 carrier penetrance development 已冻结。** 4/4 fresh source 在960 tick的intact positive/descendant-positive prevalence与resource0 sign balance均高于write-cut；3/4 intact source出现positive-parent ordinary births，另1 source主要靠negative-carrier淘汰。该development不设资格门，但排除了“只是240-tick founder dilution”的粗解释。
 - **SG-57 whole-population source-level formal：FORMAL-QUALIFIED。** user-local 16/16 selection、1540 selection-derived physical records完整；frozen assembler三份核心输出byte-exact；`7/8` fresh source达到预注册门。8/8 population-selection与whole-pop aggregate为正；唯一失败source保留为SG-44 physical fixture edge-floor health failure。
-- **PRED / GEN / TOPO：UNPARKED-SEQUENTIALLY。** SG-57 已关闭 bounded evolved-value integration；P0 ownership/storage contract 已按实际 SubjectVM storage/lifecycle 源码审计收口。现有 `node_state` 与 lifetime learned deltas 可复用且 acquired content birth reset；真正缺失的是 explicit prediction readout、pre-consequence commitment、coordinate-preserving prediction-error owner。当前只授权 P1 fixed-topology、default-disabled、value-free prediction component；G0/T0 继续禁止提前启动。
+- **阶段能力边界确认：不追论文级补实验。** SG-57 保持 bounded stage qualification；当前不为 arbitrary tick-level attribution、crossed physical-seed 或 independent-assessor 再开补充 formal。后续比较顺序改为 **KNOW-CONTROL-01 知识传播对照 → GEN-CONTROL-01 泛化学习对照**；P0 已关闭但 P1 prediction implementation 按当前用户顺序 PARK，除非以后明确重新启用。
 - 主实验 authority：`docs/迭代/v0.193_思维链分层归因主实验链路.md`；统一能力重新对齐：`docs/迭代/v0.193_主体图统一能力实验重新对齐.md`。
 
 ## 2. 当前可复用的已资格能力资产
@@ -50,13 +50,12 @@
 
 ## 5. 下一允许动作
 
-1. SG-52I 原 formal verdict 以 `INVALID-ASSESSOR-RECODING-BUG` 冻结；posthoc corrected 1/8 只作诊断，不修改 frozen target/source，也不重新定义 formal 成功。
-2. **停止继续 SG-52 hidden-proxy rescue。** 不调 context gate、hidden dwell、contest/cost/horizon、learning rate，不再加 candidate/garden/coordinate 筛选。
-3. **SG-53 已冻结为 value-carrier-null integration boundary。** 不改变 SG-38/44 attribution owner：4 个 result-blind identity donor 的固定 `resolution_resource_delta.0` gate 恰好全为0，所以96条 physical treatment没有携带 evolved value；该结果不作为 ThoughtEvent attribution negative。
-4. **SG-55 formal negative 原样冻结。** 不把5/8改写成population-mean replacement formal，不扩大固定8-donor panel，也不挑nonzero/positive donor。8/8 exact-resource0 selection与健康carrier→SG-44 interface说明当前失败owner不是sign selection或ThoughtEvent attribution，而是carrier penetrance不足。
-5. **SG-56 development 已冻结为 cross-generation sign-composition support。** 4/4 fresh source 的960-tick intact positive/descendant-positive prevalence与sign-balance均优于write-cut；禁止继续加horizon或扩大SG-55 donor panel。
-6. **SG-57 formal 已关闭 bounded evolved-value physical integration。** frozen `7/8` 原样保留；不得把该结果扩张成完整 evolved-graph、graded value 或一般价值体系 claim。
-7. **P0 ownership/storage contract 已关闭。** 不新增第二套 prediction storage：复用 SubjectVM retained `node_state` 与 ordinary lifetime learned deltas；禁止 Action/communication/feedback/legacy knowledge owner偷接。下一唯一主动作是 P1 fixed-topology prediction projection + commitment/error lifecycle implementation；G0/T0 继续 parked。
+1. **每轮先读机器状态。** `state/governance_manifest.json` → capability / experiment / hypothesis / decision / evidence registry，再展开 Markdown；禁止只按 handoff 或局部任务树继续。
+2. **SG-57 只作阶段性能力边界确认。** frozen `7/8` 保留，不扩张成 arbitrary tick-level attribution、一般价值体系或论文级稳健性结论；当前不补论文级重复。
+3. **下一科学候选是 `KNOW-CONTROL-01`，但尚未 preregister。** 先在 hypothesis ledger 中明确它区分 A～E 哪些解释、写 stop-first、再回答是否真的需要新增 knowledge route/owner；没有 unexplained observation + existing-mechanism inadequacy 时只能留 `HYPOTHESIS_ONLY`。
+4. **`GEN-CONTROL-01` 必须在知识传播对照之后。** 不允许为了“顺手”同时启动。
+5. **P1 / T0 当前 PARK。** P0 storage/ownership audit 证据保留，但当前用户序列优先知识传播对照，再泛化学习对照；只有新的决策 ledger 明确重开后才能继续 prediction/topology。
+6. negative/invalid formal 原样保留；不得用新机制、延长 horizon、换 panel 或改 gate 重新解释既有失败。
 
 ## 6. 类型化任务进度树
 
@@ -87,16 +86,19 @@ SubjectEvolution
 ├── [EVOLVE-SUBJECT]
 │   ├── graph-owned value locus / feedback plasticity / ThoughtEvent assets retained
 │   ├── [DONE-DESIGN] P0 prediction ownership/storage lifecycle contract
-│   └── [NEXT] P1 fixed-topology value-free prediction component; G0/T0 remain parked
+│   ├── [NEXT-CANDIDATE] KNOW-CONTROL-01 knowledge propagation comparison/control（not preregistered）
+│   ├── [BLOCKED] GEN-CONTROL-01 generalization-learning comparison/control
+│   └── [PARKED] P1 prediction runtime / T0 topology until explicit reactivation
 ├── [ENGINEERING]
-│   └── SG-52H long-run resumable/checkpoint owner retained；SG-55 formal uses study-local record-level resumable runner；shared runtime unchanged
+│   ├── [DONE] state-first machine governance + `se-workspace governance` checks
+│   └── [DONE] concise `se-workspace patch replay` operator output; detailed payload remains in `--report`
 └── [DOC-GOV]
-    └── PROJECT_STATUS 从历史结果账本收口为 current-state owner；旧全文归档到 history/v0.193
+    └── machine state owns current cross-links; Markdown keeps detailed long-form authority
 ```
 
 ## 7. 当前交付与验证边界
 
-- SG-53 result freeze 与后续 SG-14-aligned direct-integration preregistration 必须分别保持 `PROJECT_STATUS.md` 同提交同步；不得产生普通 status-only progress commit。
-- 本轮源码只新增/修改 study-specific experiment、tests 与研究文档，未改 shared runtime/config/checkpoint；validation impact guard 若仍判定无需 FULL，则按 INTEGRATION 收口；若 guard 判定共享影响，立即升级 FULL。
-- Git promotion 仍执行 exploration atomic commits → `git format-patch -k` → promotion `git am -k --3way` → main `git merge --ff-only`；失败 promotion branch 保留，多提交且已 merge 的 exploration/promotion branch 也不删除。
-- 灾难恢复交付必须保留真实 `.git` / refs / reflogs；增量升级只走 `se-workspace patch replay` 的 Exact Patch Replay 包。
+- 任何实质进度提交继续与 `PROJECT_STATUS.md` 同 commit；机器 registry 的 active/next/decision/evidence cross-link 也必须在同一进度提交保持一致。
+- 本轮治理改动属于公共 CLI / governance schema，按 INTEGRATION 验证；若 impact guard 判定共享 runtime/config/checkpoint 受影响则立即升级 FULL。
+- Git promotion 继续执行 exploration atomic commits → `git format-patch -k` → promotion `git am -k --3way` → main `git merge --ff-only`。
+- 灾难恢复交付必须保留真实 `.git` / refs / reflogs；增量升级只走 `se-workspace patch replay`，默认终端输出简洁，详细报告写外部 result workspace。

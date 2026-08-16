@@ -1,0 +1,158 @@
+from __future__ import annotations
+
+import json
+from pathlib import Path
+
+import pytest
+
+from se.cmd import workspace as workspace_cmd
+from se.state_governance import (
+    CANONICAL_FAILURE_CLASSES,
+    REQUIRED_REGISTRIES,
+    delivery_name_error,
+    governance_check,
+    load_state,
+    validate_handoff_text,
+)
+
+
+ROOT = Path(__file__).resolve().parents[1]
+
+
+def _json(relative: str) -> dict:
+    return json.loads((ROOT / relative).read_text(encoding="utf-8"))
+
+
+def test_machine_state_has_exact_canonical_first_read_plane() -> None:
+    manifest = _json("state/governance_manifest.json")
+    assert tuple(manifest["required_machine_state"]) == REQUIRED_REGISTRIES
+    assert manifest["authority_order"][:6] == [
+        "state/governance_manifest.json",
+        *REQUIRED_REGISTRIES,
+    ]
+    for relative in ("state/governance_manifest.json", *REQUIRED_REGISTRIES, "state/governance_incidents.json"):
+        assert (ROOT / relative).is_file()
+
+
+def test_current_sequence_is_knowledge_then_generalization_with_p1_parked() -> None:
+    manifest = _json("state/governance_manifest.json")
+    experiments = _json("state/experiment_registry.json")
+    assert manifest["active_experiment_id"] is None
+    assert manifest["next_experiment_ids"] == ["KNOW-CONTROL-01"]
+    assert experiments["next_experiment_ids"] == ["KNOW-CONTROL-01"]
+    assert {"GEN-CONTROL-01", "PRED-P1", "TOPO-T0"}.issubset(set(manifest["hard_blocks"]))
+    by_id = {item["id"]: item for item in experiments["experiments"]}
+    assert by_id["KNOW-CONTROL-01"]["status"] == "BACKLOG_HYPOTHESIS_ONLY"
+    assert by_id["GEN-CONTROL-01"]["status"] == "BLOCKED_BACKLOG"
+
+
+def test_active_issue_carries_all_five_competing_explanation_classes() -> None:
+    ledger = _json("state/hypothesis_ledger.json")
+    active = [item for item in ledger["issues"] if item["status"] == "ACTIVE"]
+    assert active
+    for issue in active:
+        classes = {item["class"] for item in issue["competing_explanations"]}
+        assert classes == set(CANONICAL_FAILURE_CLASSES)
+
+
+def test_new_mechanisms_remain_hypothesis_only_or_parked_before_admission() -> None:
+    ledger = _json("state/hypothesis_ledger.json")
+    proposals = {item["id"]: item for item in ledger["mechanism_proposals"]}
+    assert proposals["MECH-KNOWLEDGE-PROPAGATION-CONTROL"]["status"] == "HYPOTHESIS_ONLY"
+    assert proposals["MECH-GENERALIZATION-CONTROL"]["status"] == "PARKED"
+    assert proposals["MECH-PRED-P1"]["status"] == "PARKED"
+
+
+def test_second_occurrence_incidents_have_machine_automation_assessment() -> None:
+    incidents = _json("state/governance_incidents.json")["incidents"]
+    expected = {
+        "wrong-baseline",
+        "package-naming",
+        "patch-replay",
+        "stale-target",
+        "missing-max-workers",
+        "result-in-repo",
+        "formal-development-confusion",
+        "handoff-purpose-loss",
+    }
+    assert expected.issubset({item["error_class"] for item in incidents})
+    for item in incidents:
+        if item["occurrences_at_least"] >= 2:
+            assert item["automation"]["status"] in {"IMPLEMENTED", "EVALUATED_INFEASIBLE"}
+
+
+def test_delivery_name_rejects_duplicate_style_suffix() -> None:
+    assert delivery_name_error(Path("SubjectEvolution_v0193_full(1).zip")) is not None
+    assert delivery_name_error(Path("SubjectEvolution_v0193_full.zip")) is None
+
+
+def test_handoff_validator_requires_state_and_stage_purpose(tmp_path: Path) -> None:
+    state = load_state(ROOT)
+    bad = tmp_path / "bad.md"
+    bad.write_text("# handoff\nSG-57\n", encoding="utf-8")
+    assert validate_handoff_text(ROOT, bad, state)
+
+    good = tmp_path / "good.md"
+    good.write_text(
+        "\n".join(
+            [
+                "# handoff",
+                "state/governance_manifest.json",
+                "state/capability_registry.json",
+                "state/experiment_registry.json",
+                "state/hypothesis_ledger.json",
+                "state/decision_ledger.json",
+                "state/evidence_ledger.json",
+                "SG-57",
+                "知识传播",
+                "泛化学习",
+            ]
+        ),
+        encoding="utf-8",
+    )
+    assert validate_handoff_text(ROOT, good, state) == []
+
+
+def test_governance_check_passes_on_repository_authority() -> None:
+    report = governance_check(ROOT)
+    assert report["status"] == "ok", report["errors"]
+    assert set(report["checks"]) == {f"G{index:03d}" for index in range(1, 12)}
+
+
+def test_replay_summary_is_concise_and_json_remains_available(
+    monkeypatch: pytest.MonkeyPatch, capsys: pytest.CaptureFixture[str]
+) -> None:
+    dry_payload = {
+        "dry_run": True,
+        "current_main_head": "14dd8e3123456789",
+        "planned_final_head": "1e0556aabcdef012",
+        "steps": [
+            {
+                "archive": "/tmp/SubjectEvolution_14dd8e3_to_1e0556a_exact_patch_replay_v1.zip",
+                "baseline": "14dd8e3123456789",
+                "promotion_head": "1e0556aabcdef012",
+            }
+        ],
+    }
+    monkeypatch.setattr(workspace_cmd, "find_project_root", lambda _: ROOT)
+    monkeypatch.setattr(workspace_cmd, "replay_patch_chain", lambda *args, **kwargs: dry_payload)
+    workspace_cmd.main(["patch", "replay", "--project", ".", "--dry-run"])
+    assert capsys.readouterr().out == (
+        "DRY-RUN OK: 14dd8e3 -> 1e0556a via 1 package(s)\n"
+        "  14dd8e3 -> 1e0556a  SubjectEvolution_14dd8e3_to_1e0556a_exact_patch_replay_v1.zip\n"
+    )
+
+    actual_payload = {
+        "dry_run": False,
+        "initial_main_head": "14dd8e3123456789",
+        "final_main_head": "1e0556aabcdef012",
+        "steps": [{}],
+        "passed": True,
+    }
+    monkeypatch.setattr(workspace_cmd, "replay_patch_chain", lambda *args, **kwargs: actual_payload)
+    workspace_cmd.main(["patch", "replay", "--project", "."])
+    assert capsys.readouterr().out == "OK: exact replay 14dd8e3 -> 1e0556a via 1 package(s)\n"
+
+    workspace_cmd.main(["patch", "replay", "--project", ".", "--json"])
+    parsed = json.loads(capsys.readouterr().out)
+    assert parsed == actual_payload

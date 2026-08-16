@@ -102,6 +102,14 @@ se-workspace patch replay \
   --report "$(se-workspace path result)/subject_evolution_patch_replay_report.json"
 ```
 
+默认终端输出保持简明；详细 manifest/checksum/reflog 结构只写入 `--report`（或显式 `--json`），正常形态类似：
+
+```text
+DRY-RUN OK: 14dd8e3 -> 1e0556a via 1 package(s)
+  14dd8e3 -> 1e0556a  SubjectEvolution_14dd8e3_to_1e0556a_exact_patch_replay_v1.zip
+OK: exact replay 14dd8e3 -> 1e0556a via 1 package(s)
+```
+
 重复正式命令直到兼容 chain 全部应用。不得在聊天中另造 `PATCH_DIR`、手工解压 replay 包后逐个调用 `replay.py`，也不得要求删除现有项目再解压完整包完成日常升级。
 
 `se-workspace patch replay` 必须从已配置 patch 目录自动发现唯一兼容 chain；如果存在多条歧义链，应拒绝而不是猜测。

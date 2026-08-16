@@ -1,0 +1,143 @@
+{
+  "format_version": 1,
+  "active_experiment_id": null,
+  "next_experiment_ids": [
+    "KNOW-CONTROL-01"
+  ],
+  "experiments": [
+    {
+      "id": "SG-55",
+      "status": "FORMAL_NEGATIVE",
+      "evidence_class": "FORMAL",
+      "source_doc": "docs/迭代/v0.193_SG55_资源价值接回物理归因正式复现.md",
+      "target_path": "studies/d1z_sg14_evolved_value_physical_attribution_integration_formal_sg55_v1/target.json",
+      "target_identity": "bf0748d71034c497d1149f67c0782daf369154550932848992ecad219ce5f86f",
+      "purpose": "Test source-level resource0 selection plus blind fixed-panel physical integration without outcome-based donor selection.",
+      "stop_conditions": [
+        "Stop/retain formal negative if fewer than 7/8 fresh sources pass the frozen source-level gate; do not enlarge the donor panel or lower the gate."
+      ],
+      "support_conditions": [
+        "At least 7/8 fresh sources pass frozen selection and physical integration gates."
+      ],
+      "discriminates_explanations": [
+        "HYP-VAL-D-SELECTION-PRESSURE",
+        "HYP-VAL-E-PANEL-IDENTIFIABILITY"
+      ],
+      "new_mechanism": false,
+      "resource_policy": {
+        "parallel_workers_required": true,
+        "required_worker_flags": [
+          "--selection-max-workers",
+          "--physical-max-workers"
+        ]
+      },
+      "runbook": "studies/d1z_sg14_evolved_value_physical_attribution_integration_formal_sg55_v1/LOCAL_RUN_COMMANDS.md",
+      "evidence_ids": [
+        "EVID-SG55-FORMAL"
+      ],
+      "stop_first_enforced": false,
+      "migration_note": "Historical formal migrated after execution; stop-first source ordering is enforced only for newly preregistered experiments."
+    },
+    {
+      "id": "SG-56",
+      "status": "COMPLETE",
+      "evidence_class": "DEVELOPMENT",
+      "source_doc": "docs/迭代/v0.193_SG56_resource0价值载体跨代渗透诊断.md",
+      "target_path": "studies/d1z_subject_vm_resource0_carrier_penetrance_sg56_v1/target.json",
+      "target_identity": "3428e680ccb3f9e62fe0a4682261f6b3aa4dd231755da7fb055bc95260583778",
+      "purpose": "Distinguish founder dilution, mutation supply and carrier lineage expansion under unchanged SG-14 selection by extending observation to 960 ticks.",
+      "stop_conditions": [
+        "Stop the simple horizon-rescue explanation if descendant-only carrier penetrance remains low or fails to improve relative to write-cut."
+      ],
+      "support_conditions": [
+        "Cross-generation positive/descendant-positive prevalence and sign balance improve relative to write-cut without changing world/mutation/learning/selection."
+      ],
+      "discriminates_explanations": [
+        "HYP-VAL-A-EXPOSURE",
+        "HYP-VAL-D-SELECTION-PRESSURE",
+        "HYP-VAL-E-PANEL-IDENTIFIABILITY"
+      ],
+      "new_mechanism": false,
+      "resource_policy": {
+        "parallel_workers_required": true,
+        "required_worker_flags": [
+          "--max-workers"
+        ]
+      },
+      "runbook": "studies/d1z_subject_vm_resource0_carrier_penetrance_sg56_v1/LOCAL_RUN_COMMANDS.md",
+      "evidence_ids": [
+        "EVID-SG56-DEVELOPMENT"
+      ],
+      "stop_first_enforced": false,
+      "migration_note": "Historical development migrated after execution."
+    },
+    {
+      "id": "SG-57",
+      "status": "FORMAL_QUALIFIED",
+      "evidence_class": "FORMAL",
+      "source_doc": "docs/迭代/v0.193_SG57_全最终群体价值载体接回物理归因正式复现.md",
+      "target_path": "studies/d1z_subject_vm_resource0_population_integration_formal_sg57_v1/target.json",
+      "target_identity": "38ed841b3f5a9b993ba8fe3b7295b127a178dc49bf72c0328b479591c4f2c725",
+      "purpose": "Use fresh selection source as the replication unit and every final-alive intact entity in the primary physical aggregate, eliminating fixed-donor sampling as the integration gate.",
+      "stop_conditions": [
+        "Retain a formal negative and stop this bounded integration route if fewer than 7/8 fresh sources pass the frozen source-level population-selection, signed physical aggregate and fixture-health gate."
+      ],
+      "support_conditions": [
+        "At least 7/8 fresh sources pass the frozen whole-population source-level gate."
+      ],
+      "discriminates_explanations": [
+        "HYP-VAL-C-VALUE-ABSENT",
+        "HYP-VAL-D-SELECTION-PRESSURE",
+        "HYP-VAL-E-PANEL-IDENTIFIABILITY"
+      ],
+      "new_mechanism": false,
+      "resource_policy": {
+        "parallel_workers_required": true,
+        "required_worker_flags": [
+          "--selection-max-workers",
+          "--physical-max-workers"
+        ]
+      },
+      "runbook": "studies/d1z_subject_vm_resource0_population_integration_formal_sg57_v1/LOCAL_RUN_COMMANDS.md",
+      "evidence_ids": [
+        "EVID-SG57-FORMAL"
+      ],
+      "stop_first_enforced": false,
+      "migration_note": "Historical formal migrated after execution; its frozen target remains authoritative."
+    },
+    {
+      "id": "KNOW-CONTROL-01",
+      "status": "BACKLOG_HYPOTHESIS_ONLY",
+      "evidence_class": "PLANNED",
+      "source_doc": "docs/KNOWLEDGE_ARCHITECTURE.md",
+      "purpose": "Implement knowledge propagation as a later comparison/control against the current graph-native feedback-plasticity attribution path.",
+      "discriminates_explanations": [],
+      "resource_policy": {
+        "parallel_workers_required": false
+      },
+      "blocked_by": [],
+      "design_required_before_preregistration": [
+        "stop_conditions",
+        "support_conditions",
+        "competing_explanations",
+        "mechanism_admission_if_new_runtime_owner"
+      ],
+      "note": "User-authorized next research direction after governance; not yet a preregistered experiment and must not be implemented from this registry entry alone."
+    },
+    {
+      "id": "GEN-CONTROL-01",
+      "status": "BLOCKED_BACKLOG",
+      "evidence_class": "PLANNED",
+      "source_doc": "docs/迭代/v0.193_归因能力边界与预测泛化阶段分层.md",
+      "purpose": "Add generalization learning as a comparison/control after knowledge propagation.",
+      "discriminates_explanations": [],
+      "resource_policy": {
+        "parallel_workers_required": false
+      },
+      "blocked_by": [
+        "KNOW-CONTROL-01"
+      ],
+      "note": "Sequence is fixed by current user decision: knowledge propagation control first, generalization control second."
+    }
+  ]
+}

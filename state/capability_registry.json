@@ -1,0 +1,106 @@
+{
+  "format_version": 1,
+  "migration_scope": "Coarse current promoted capability surface and the SG-57/P0 boundary. Detailed SG/T history remains authoritative in docs/results and protocols/decisions and is migrated incrementally rather than fabricated retroactively.",
+  "capabilities": [
+    {
+      "id": "CAP-SUBJECT-GRAPH-VM",
+      "status": "PROMOTED",
+      "claim": "A single Subject Graph VM owns retained state, Thought recall, ordinary feedback plasticity, Action sampling and graph-owned value modulation without a second cognitive network.",
+      "source_docs": [
+        "docs/PARTITIONED_SUBJECT_GRAPH_VM.md",
+        "docs/ARCHITECTURE.md"
+      ],
+      "evidence_ids": [],
+      "limits": [
+        "Named regions remain engineering priors, not semantic proof",
+        "General prediction/generalization/topology capability is not implied"
+      ]
+    },
+    {
+      "id": "CAP-SG44-BOUNDED-DISTRIBUTED-ATTRIBUTION",
+      "status": "FORMAL_QUALIFIED",
+      "claim": "Under controlled value, the original physical robbery chain supports bounded early/late distributed ThoughtEvent attribution with causal-world reversal and physical Action manifestation.",
+      "source_docs": [
+        "docs/results/SG44_DISTRIBUTED_THOUGHTEVENT_ATTRIBUTION_FORMAL.md"
+      ],
+      "evidence_ids": [
+        "EVID-SG44-FORMAL"
+      ],
+      "limits": [
+        "Two-locus early/late attribution only",
+        "No arbitrary ThoughtEvent tick-level credit distribution claim"
+      ]
+    },
+    {
+      "id": "CAP-RESOURCE0-CROSS-GENERATION-SIGN-COMPOSITION",
+      "status": "DEVELOPMENT_SUPPORTED",
+      "claim": "Ordinary lifecycle selection can enrich positive hereditary resolution_resource_delta[0] sign composition across generations relative to write-cut under the frozen SG-14 substrate.",
+      "source_docs": [
+        "docs/results/SG56_RESOURCE0_CARRIER_PENETRANCE.md"
+      ],
+      "evidence_ids": [
+        "EVID-SG56-DEVELOPMENT"
+      ],
+      "limits": [
+        "Development evidence; not a standalone general value-system qualification"
+      ]
+    },
+    {
+      "id": "CAP-SG57-EVOLVED-VALUE-ATTRIBUTION-INTEGRATION",
+      "status": "FORMAL_QUALIFIED_BOUNDED",
+      "claim": "Whole-population hereditary resource0 sign composition produced by ordinary lifecycle selection compositionally closes the SG-44 physical ThoughtEvent attribution interface without controlled-value treatment, donor cherry-pick, or fixed donor-panel hit-rate dependence.",
+      "source_docs": [
+        "docs/results/SG57_WHOLE_POPULATION_INTEGRATION.md"
+      ],
+      "evidence_ids": [
+        "EVID-SG57-FORMAL"
+      ],
+      "limits": [
+        "Stage capability boundary only",
+        "Not paper-level proof of arbitrary temporal attribution",
+        "Not graded value magnitude",
+        "Not full evolved Subject Graph transplantation",
+        "Not a general value system"
+      ]
+    },
+    {
+      "id": "CAP-PRED-P0-OWNERSHIP-CONTRACT",
+      "status": "DESIGN_CLOSED_RUNTIME_NOT_IMPLEMENTED",
+      "claim": "Prediction storage/ownership audit identified reusable retained state and learned-delta storage plus missing prediction readout/commitment/error owners.",
+      "source_docs": [
+        "docs/迭代/v0.193_P0_预测所有权与存储生命周期合同.md"
+      ],
+      "evidence_ids": [
+        "EVID-P0-STORAGE-AUDIT"
+      ],
+      "limits": [
+        "P1 runtime is not implemented",
+        "User sequence currently parks P1 behind knowledge/generalization controls"
+      ]
+    },
+    {
+      "id": "CAP-KNOWLEDGE-PROPAGATION-CONTROL",
+      "status": "NOT_IMPLEMENTED",
+      "claim": "Knowledge propagation as an explicit comparison/control against the current feedback-plasticity attribution path.",
+      "source_docs": [
+        "docs/KNOWLEDGE_ARCHITECTURE.md"
+      ],
+      "evidence_ids": [],
+      "limits": [
+        "Future control only; design and mechanism admission are not yet frozen"
+      ]
+    },
+    {
+      "id": "CAP-GENERALIZATION-LEARNING-CONTROL",
+      "status": "BLOCKED",
+      "claim": "Generalization learning as a later comparison/control after knowledge propagation.",
+      "source_docs": [
+        "docs/迭代/v0.193_归因能力边界与预测泛化阶段分层.md"
+      ],
+      "evidence_ids": [],
+      "limits": [
+        "Blocked until KNOW-CONTROL-01 is designed/completed and its evidence is frozen"
+      ]
+    }
+  ]
+}

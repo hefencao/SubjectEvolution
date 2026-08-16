@@ -1,0 +1,40 @@
+{
+  "format_version": 1,
+  "decisions": [
+    {
+      "id": "DEC-SG57-STAGE-BOUNDARY",
+      "status": "ACTIVE",
+      "decision": "Treat SG-57 as a stage-level neural capability-boundary qualification: bounded whole-population resource0 sign-carrier compositional integration is qualified, but paper-level arbitrary tick attribution, full evolved-graph transfer, knowledge decomposition and general value-system claims remain outside scope.",
+      "evidence_ids": [
+        "EVID-SG57-FORMAL"
+      ],
+      "source_doc": "docs/results/SG57_WHOLE_POPULATION_INTEGRATION.md"
+    },
+    {
+      "id": "DEC-NEXT-CONTROL-ORDER",
+      "status": "ACTIVE",
+      "decision": "After state-governance migration, consider knowledge propagation as the next comparison/control; only afterward consider generalization learning as a comparison/control. P1 prediction implementation is parked until explicitly reactivated.",
+      "evidence_ids": [
+        "EVID-SG57-FORMAL",
+        "EVID-P0-STORAGE-AUDIT"
+      ],
+      "source_doc": "docs/迭代/v0.193_状态治理与阶段能力边界.md"
+    },
+    {
+      "id": "DEC-STATE-FIRST-GOVERNANCE",
+      "status": "ACTIVE",
+      "decision": "New AI/work sessions read governance_manifest and the five machine registries before long-form Markdown; Markdown remains authoritative for detailed mechanisms/results while machine state owns current cross-links and active/next status.",
+      "evidence_ids": [],
+      "source_doc": "docs/PROJECT_GOVERNANCE.md"
+    },
+    {
+      "id": "DEC-FAILURE-COMPETITION",
+      "status": "ACTIVE",
+      "decision": "Negative results are diagnosed by competing explanations A-E before another experiment is added; experiments are designed to distinguish explanations rather than merely test a candidate mechanism.",
+      "evidence_ids": [
+        "EVID-SG55-FORMAL"
+      ],
+      "source_doc": "docs/PROJECT_GOVERNANCE.md"
+    }
+  ]
+}

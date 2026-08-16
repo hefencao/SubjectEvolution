@@ -1,0 +1,61 @@
+{
+  "format_version": 1,
+  "evidence": [
+    {
+      "id": "EVID-SG44-FORMAL",
+      "experiment_id": null,
+      "class": "FORMAL",
+      "preregistration_commit": "232ed86170c768fd454fbf2429f41119dc5a01d2",
+      "artifacts": [
+        "docs/results/SG44_DISTRIBUTED_THOUGHTEVENT_ATTRIBUTION_FORMAL.md"
+      ],
+      "result": "7/8 bounded controlled-value distributed early/late ThoughtEvent attribution qualified; secondary credit need not be zero."
+    },
+    {
+      "id": "EVID-SG55-FORMAL",
+      "experiment_id": "SG-55",
+      "class": "FORMAL",
+      "preregistration_commit": "4babb0dc8fbb916fcb145d0579baa5e032a393c8",
+      "artifacts": [
+        "docs/results/SG55_SOURCE_LEVEL_RESOURCE0_PHYSICAL_FORMAL.md",
+        "studies/d1z_sg14_evolved_value_physical_attribution_integration_formal_sg55_v1/final/sg55_formal_assessment.json"
+      ],
+      "result": "5/8 source-level formal negative; exact-resource0 selection and carrier->SG44 controls were healthy, while three fixed blind donor panels sampled only zero carriers."
+    },
+    {
+      "id": "EVID-SG56-DEVELOPMENT",
+      "experiment_id": "SG-56",
+      "class": "DEVELOPMENT",
+      "preregistration_commit": "c480551981d4f12b1d600f10525b1328e00c2d5a",
+      "artifacts": [
+        "docs/results/SG56_RESOURCE0_CARRIER_PENETRANCE.md",
+        "studies/d1z_subject_vm_resource0_carrier_penetrance_sg56_v1/final/sg56_diagnosis.json"
+      ],
+      "result": "4/4 fresh sources at 960 ticks showed intact positive/descendant-positive resource0 prevalence and sign balance above write-cut; mechanism of expansion varied by source."
+    },
+    {
+      "id": "EVID-SG57-FORMAL",
+      "experiment_id": "SG-57",
+      "class": "FORMAL",
+      "preregistration_commit": "6d3eec8906cce4d232cc686e25f692fd19759c76",
+      "artifacts": [
+        "docs/results/SG57_WHOLE_POPULATION_INTEGRATION.md",
+        "studies/d1z_subject_vm_resource0_population_integration_formal_sg57_v1/final/sg57_formal_assessment.json",
+        "studies/d1z_subject_vm_resource0_population_integration_formal_sg57_v1/final/sg57_formal_report.json"
+      ],
+      "result": "7/8 fresh selection sources qualified; 8/8 population-selection gates and whole-population signed physical aggregates were positive. Claim is bounded compositional integration only."
+    },
+    {
+      "id": "EVID-P0-STORAGE-AUDIT",
+      "experiment_id": null,
+      "class": "CONTRACT_AUDIT",
+      "implementation_commit": "d4f34839feae1fcd4b80155b73487a859f109394",
+      "artifacts": [
+        "docs/迭代/v0.193_P0_预测所有权与存储生命周期合同.md",
+        "studies/d1z_subject_vm_prediction_generalization_topology_p0_v1/storage_audit.json",
+        "studies/d1z_subject_vm_prediction_generalization_topology_p0_v1/storage_contract.json"
+      ],
+      "result": "Existing retained node_state and learned deltas can be reused; explicit prediction readout/commitment/error owners are absent. P0 design is closed but runtime P1 is not implemented."
+    }
+  ]
+}

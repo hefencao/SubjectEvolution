@@ -3,8 +3,10 @@ from __future__ import annotations
 
 import argparse
 import json
+from pathlib import Path
 
 from se.patch_replay import replay_patch_chain
+from se.state_governance import governance_check, governance_status, write_report
 from se.workspace import (
     configure_patch_dir,
     configure_result_bundle_dir,
@@ -23,6 +25,61 @@ def _print_settings(data: dict[str, object]) -> None:
     print(f"result bundle directory: {result}")
     print(f"patch directory: {patch}")
     print(f"settings file: {data['config_path']}")
+
+
+def _short(commit: object) -> str:
+    return str(commit)[:7]
+
+
+def _print_patch_replay_summary(payload: dict[str, object]) -> None:
+    dry_run = bool(payload.get("dry_run"))
+    if dry_run:
+        initial = str(payload["current_main_head"])
+        final = str(payload["planned_final_head"])
+        steps = list(payload.get("steps", []))
+        print(f"DRY-RUN OK: {_short(initial)} -> {_short(final)} via {len(steps)} package(s)")
+        for step in steps:
+            item = dict(step)
+            archive = Path(str(item["archive"])).name
+            print(
+                f"  {_short(item['baseline'])} -> {_short(item['promotion_head'])}  {archive}"
+            )
+        return
+
+    initial = str(payload["initial_main_head"])
+    final = str(payload["final_main_head"])
+    steps = list(payload.get("steps", []))
+    print(f"OK: exact replay {_short(initial)} -> {_short(final)} via {len(steps)} package(s)")
+
+
+
+
+def _print_governance_status(payload: dict[str, object]) -> None:
+    task = payload.get("active_task") or {}
+    next_experiments = list(payload.get("next_experiments", []))
+    next_ids = ", ".join(str(dict(item).get("id")) for item in next_experiments) or "<none>"
+    task_text = f"{dict(task).get('id', '<none>')}:{dict(task).get('status', 'unknown')}" if isinstance(task, dict) else str(task)
+    print(f"STATE: {payload.get('active_research_line')} | task {task_text} | next {next_ids}")
+    issues = list(payload.get("unresolved_issues", []))
+    for issue in issues:
+        item = dict(issue)
+        print(f"  {item.get('issue_id')}: {item.get('question')}")
+        for hyp in item.get("competing_explanations", []):
+            h = dict(hyp)
+            print(f"    {h.get('class')}  {h.get('status')}  {h.get('id')}")
+
+
+def _print_governance_check(payload: dict[str, object]) -> None:
+    errors = list(payload.get("errors", []))
+    if not errors:
+        print(
+            f"STATE CHECK OK: {len(dict(payload.get('checks', {})))} checks | "
+            f"head {_short(payload.get('head'))}"
+        )
+        return
+    print(f"STATE CHECK ERROR: {len(errors)} issue(s)")
+    for error in errors:
+        print(f"  {error}")
 
 
 def main(argv: list[str] | None = None) -> None:
@@ -48,6 +105,31 @@ def main(argv: list[str] | None = None) -> None:
     replay.add_argument("--project", default=".")
     replay.add_argument("--dry-run", action="store_true")
     replay.add_argument("--report")
+    replay.add_argument(
+        "--json",
+        action="store_true",
+        help="print the detailed machine payload instead of the concise operator summary",
+    )
+
+    governance = subparsers.add_parser(
+        "governance", help="inspect or validate machine-readable project state governance"
+    )
+    governance_subparsers = governance.add_subparsers(
+        dest="governance_action", required=True
+    )
+    governance_status_parser = governance_subparsers.add_parser(
+        "status", help="show current state, next experiments, and explanation competition"
+    )
+    governance_status_parser.add_argument("--project", default=".")
+    governance_status_parser.add_argument("--json", action="store_true")
+    governance_check_parser = governance_subparsers.add_parser(
+        "check", help="validate registries, cross-links, stop-first rules, and repeated-error automation"
+    )
+    governance_check_parser.add_argument("--project", default=".")
+    governance_check_parser.add_argument("--delivery-path", action="append", default=[])
+    governance_check_parser.add_argument("--handoff-path")
+    governance_check_parser.add_argument("--report")
+    governance_check_parser.add_argument("--json", action="store_true")
 
     record = subparsers.add_parser(
         "exploration-record",
@@ -91,12 +173,37 @@ def main(argv: list[str] | None = None) -> None:
 
     args = parser.parse_args(argv)
     try:
+        if args.action == "governance":
+            root = find_project_root(args.project)
+            if args.governance_action == "status":
+                payload = governance_status(root)
+                if args.json:
+                    print(json.dumps(payload, ensure_ascii=False, indent=2))
+                else:
+                    _print_governance_status(payload)
+                return
+            payload = governance_check(
+                root,
+                delivery_paths=args.delivery_path,
+                handoff_path=args.handoff_path,
+            )
+            write_report(args.report, payload)
+            if args.json:
+                print(json.dumps(payload, ensure_ascii=False, indent=2))
+            else:
+                _print_governance_check(payload)
+            if payload["status"] != "ok":
+                raise SystemExit(2)
+            return
         if args.action == "patch":
             root = find_project_root(args.project)
             payload = replay_patch_chain(
                 root, dry_run=args.dry_run, report_path=args.report
             )
-            print(json.dumps(payload, ensure_ascii=False, indent=2))
+            if args.json:
+                print(json.dumps(payload, ensure_ascii=False, indent=2))
+            else:
+                _print_patch_replay_summary(payload)
             return
         root = find_project_root()
         if args.action == "path":
