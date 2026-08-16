@@ -1,0 +1,45 @@
+{
+  "development_status": "DEVELOPMENT-BENEFICIAL-RETAINED-PLASTICITY-CANDIDATE-SPACE-NOT-REACHABLE",
+  "facts": {
+    "beneficial_exists_somewhere_in_outcome_free_candidate_space": true,
+    "beneficial_reachable_in_each_frozen_source": false,
+    "source_52201_healthy_beneficial": "0/4",
+    "source_52202_healthy_beneficial": "3/5"
+  },
+  "forbidden": [
+    "expand the result-blind panel post hoc to find a positive candidate",
+    "lower the >0 beneficial sign gate",
+    "change hidden dwell/contest/cost/horizon",
+    "enter long-run selection before trait identifiability is resolved"
+  ],
+  "interpretation": [
+    "SG-52D does not authorize long-run selection under its frozen per-source reachability gate.",
+    "The result also does not establish candidate-space absence: source 52202 contains three result-blind mechanism-healthy beneficial structures.",
+    "The unresolved variable is whether retained-plasticity benefit is persistent to hereditary structure or strongly interacts with the common-garden hidden-schedule realization."
+  ],
+  "next_legal_action": "Cross-evaluate the same frozen 16 hereditary structures on the opposite frozen evaluation schedule without generating or filtering any new variant. Do not change the hidden world, learner, horizon, or effect threshold.",
+  "record_count": 16,
+  "schema": "se-sg52d-hidden-aperiodic-retained-plasticity-candidate-diagnosis-v1",
+  "source_count": 2,
+  "source_summary": [
+    {
+      "beneficial_retained_plasticity_count": 0,
+      "evaluation_seed": 52301,
+      "healthy_contrast_max": -0.02803739365853891,
+      "healthy_contrast_min": -0.07964125079415008,
+      "mechanism_healthy_count": 4,
+      "nonbeneficial_or_mechanism_inactive_count": 8,
+      "source_seed": 52201
+    },
+    {
+      "beneficial_retained_plasticity_count": 3,
+      "evaluation_seed": 52302,
+      "healthy_contrast_max": 0.06456275584292215,
+      "healthy_contrast_min": -0.04658190852873639,
+      "mechanism_healthy_count": 5,
+      "nonbeneficial_or_mechanism_inactive_count": 5,
+      "source_seed": 52202
+    }
+  ],
+  "status": "DEVELOPMENT-CROSS-COMMON-GARDEN-IDENTIFIABILITY-REQUIRED"
+}

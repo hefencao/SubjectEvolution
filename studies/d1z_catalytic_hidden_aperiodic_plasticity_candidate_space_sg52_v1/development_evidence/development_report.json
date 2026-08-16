@@ -1,0 +1,212 @@
+{
+  "schema": "se-sg52d-hidden-aperiodic-retained-plasticity-candidate-development-v1",
+  "stage": "SG-52D",
+  "status": "DEVELOPMENT-BENEFICIAL-RETAINED-PLASTICITY-CANDIDATE-SPACE-NOT-REACHABLE",
+  "formal_evidence": false,
+  "parameters": {
+    "sources": [
+      [
+        52201,
+        52301
+      ],
+      [
+        52202,
+        52302
+      ]
+    ],
+    "variant_count": 8,
+    "cycles": 512,
+    "population_scale": 1,
+    "experience_density": 2
+  },
+  "route_audit": {
+    "schema": "se-sg52d-hidden-aperiodic-retained-plasticity-candidate-route-audit-v1",
+    "status": "ROUTE-AUTHORIZED-OUTCOME-FREE-RETAINED-PLASTICITY-CANDIDATE-SPACE",
+    "sg52a_task_qualified": true,
+    "sg52b_retained_delta_cross_source_positive": false,
+    "sg52c_feedback_ingress_cross_source_causal": true,
+    "question": "Does ordinary outcome-free F1 hereditary mutation naturally reach structures whose retained lifetime plasticity improves hidden-regime adaptation?",
+    "variant_selection": "first-N-by-stable-entity-identity",
+    "variant_selection_reads_outcome": false,
+    "common_garden_trait_is_fitness": false,
+    "structural_mutation_during_assay": false,
+    "designer_reward_or_value_added": false,
+    "correct_action_or_hidden_regime_enters_subject_path": false,
+    "claim_boundary": "Candidate-space reachability/variation only. A positive result authorizes a long-run selection development that may sort hereditary value/plasticity structures; it does not itself qualify evolved value, selection, or final ThoughtEvent attribution integration."
+  },
+  "record_count": 16,
+  "source_count": 2,
+  "authorization_gate": {
+    "result_blind_outcome_free_variant_generation_healthy": true,
+    "beneficial_mechanism_healthy_candidate_reachable_in_each_source": false,
+    "standing_panel_contains_nonbeneficial_or_inactive_comparison_in_each_source": true,
+    "no_effect_size_floor": true,
+    "panel_average_positive_not_required": true,
+    "selection_direction_not_tested": true
+  },
+  "sources": [
+    {
+      "source_seed": 52201,
+      "evaluation_seed": 52301,
+      "variant_count": 8,
+      "unique_structure_count": 8,
+      "mechanism_healthy_count": 4,
+      "beneficial_retained_plasticity_count": 0,
+      "nonbeneficial_or_mechanism_inactive_count": 8,
+      "beneficial_candidate_reachable": false,
+      "variation_contains_nonbeneficial_or_inactive": true,
+      "healthy_contrast_min": -0.07964125079415008,
+      "healthy_contrast_max": -0.02803739365853891,
+      "healthy_contrast_span": 0.051603857135611164,
+      "records": [
+        {
+          "variant": 0,
+          "source_entity_id": 1,
+          "structure_sha256": "c165b53e47dda1545f9eff8fc3342cb8d2245d15dc8da248b6da179cafe8b044",
+          "mechanism_healthy": true,
+          "beneficial_retained_plasticity": false,
+          "contrast": -0.02803739365853891
+        },
+        {
+          "variant": 1,
+          "source_entity_id": 2,
+          "structure_sha256": "6cdff8af178b83b67e1c11bf9f0054f2f2e10136cac97f59d4e2f1ab0f8a734c",
+          "mechanism_healthy": false,
+          "beneficial_retained_plasticity": false,
+          "contrast": -0.08359961030215607
+        },
+        {
+          "variant": 2,
+          "source_entity_id": 3,
+          "structure_sha256": "3c06129329633b52cdb3ff88e46762228767ecd415d21078cef77e63dfc3e3d6",
+          "mechanism_healthy": true,
+          "beneficial_retained_plasticity": false,
+          "contrast": -0.07964125079415008
+        },
+        {
+          "variant": 3,
+          "source_entity_id": 4,
+          "structure_sha256": "68f00fb504b73fd35467e6546321d82cadd2e348aa7d54255b67884eccd6212a",
+          "mechanism_healthy": true,
+          "beneficial_retained_plasticity": false,
+          "contrast": -0.05192557860232144
+        },
+        {
+          "variant": 4,
+          "source_entity_id": 5,
+          "structure_sha256": "4f2f00f67d5937da211fbff8c9a8b64ef316f7081b440895d6cacf5585276c38",
+          "mechanism_healthy": true,
+          "beneficial_retained_plasticity": false,
+          "contrast": -0.04795253915663106
+        },
+        {
+          "variant": 5,
+          "source_entity_id": 6,
+          "structure_sha256": "27b3b766e83b15faf59074d8879b3b4e2abaac5d8264309b8980c6aa64bce9fe",
+          "mechanism_healthy": false,
+          "beneficial_retained_plasticity": false,
+          "contrast": -0.008373764034639797
+        },
+        {
+          "variant": 6,
+          "source_entity_id": 7,
+          "structure_sha256": "657ba60b53df13e6cff631c90101fe237c091dfe4041075c5590f05a15c7fef3",
+          "mechanism_healthy": false,
+          "beneficial_retained_plasticity": false,
+          "contrast": -0.05764558009573584
+        },
+        {
+          "variant": 7,
+          "source_entity_id": 8,
+          "structure_sha256": "fbaaae830895d812bfb9de1482fb44bbccbb7f5eeead798e424e3f32103bd21a",
+          "mechanism_healthy": false,
+          "beneficial_retained_plasticity": false,
+          "contrast": -0.05764558009573584
+        }
+      ]
+    },
+    {
+      "source_seed": 52202,
+      "evaluation_seed": 52302,
+      "variant_count": 8,
+      "unique_structure_count": 8,
+      "mechanism_healthy_count": 5,
+      "beneficial_retained_plasticity_count": 3,
+      "nonbeneficial_or_mechanism_inactive_count": 5,
+      "beneficial_candidate_reachable": true,
+      "variation_contains_nonbeneficial_or_inactive": true,
+      "healthy_contrast_min": -0.04658190852873639,
+      "healthy_contrast_max": 0.06456275584292215,
+      "healthy_contrast_span": 0.11114466437165854,
+      "records": [
+        {
+          "variant": 0,
+          "source_entity_id": 1,
+          "structure_sha256": "62c7e2acaab45f396e84b822a0dfd782dfb0b89a6c7029a6a85467e8b4016dd2",
+          "mechanism_healthy": true,
+          "beneficial_retained_plasticity": true,
+          "contrast": 0.052464157842177395
+        },
+        {
+          "variant": 1,
+          "source_entity_id": 2,
+          "structure_sha256": "00d9f2ea6558ff2455e085a8d2cfe50062e916ae9d918ed3a132d3f60b2a78d5",
+          "mechanism_healthy": false,
+          "beneficial_retained_plasticity": false,
+          "contrast": -0.03901069149164904
+        },
+        {
+          "variant": 2,
+          "source_entity_id": 3,
+          "structure_sha256": "834c02496aac424d3f1d75101060f478778cd7071bb440e7d551caa53188a39d",
+          "mechanism_healthy": true,
+          "beneficial_retained_plasticity": false,
+          "contrast": -0.0052242429585637185
+        },
+        {
+          "variant": 3,
+          "source_entity_id": 4,
+          "structure_sha256": "28c5e861984cb3dacd09b08483234ad3e17e49a904d6123deab0980623e6d73c",
+          "mechanism_healthy": true,
+          "beneficial_retained_plasticity": true,
+          "contrast": 0.04021724547025385
+        },
+        {
+          "variant": 4,
+          "source_entity_id": 5,
+          "structure_sha256": "72a7bf11f9a16120d586ae308725e1b1002de33af9179320e93e296a539120aa",
+          "mechanism_healthy": false,
+          "beneficial_retained_plasticity": false,
+          "contrast": -0.06066003325336433
+        },
+        {
+          "variant": 5,
+          "source_entity_id": 6,
+          "structure_sha256": "6618971e876a53c0f622678c6924379e98a127706055534879b8ae1df232ef40",
+          "mechanism_healthy": false,
+          "beneficial_retained_plasticity": false,
+          "contrast": -0.05912284336700191
+        },
+        {
+          "variant": 6,
+          "source_entity_id": 7,
+          "structure_sha256": "217afdcdec82ddebcf71e339b56d5e72f30f0827b8b34bf509370826e1c6d8d9",
+          "mechanism_healthy": true,
+          "beneficial_retained_plasticity": false,
+          "contrast": -0.04658190852873639
+        },
+        {
+          "variant": 7,
+          "source_entity_id": 8,
+          "structure_sha256": "9dbb15c8f1495986cb1306c8753ac5ec00f308c89f5aaa4bff6ae849d1337d45",
+          "mechanism_healthy": true,
+          "beneficial_retained_plasticity": true,
+          "contrast": 0.06456275584292215
+        }
+      ]
+    }
+  ],
+  "record_digest": "febfe6e28ae2c01a7ac34a2353073cb8c6909387d8b324b2adabf29f3628492a",
+  "claim_boundary": "Candidate-space reachability/variation only. A positive result authorizes a long-run selection development that may sort hereditary value/plasticity structures; it does not itself qualify evolved value, selection, or final ThoughtEvent attribution integration.",
+  "canonical_sha256": "671f78b88c20e39bef19d3f2788fb01f637bfd82f13a322cc8eafa0f5e69e5d8"
+}
