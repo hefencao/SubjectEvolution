@@ -1,0 +1,69 @@
+{
+  "authorization_gate": {
+    "all_sources_context_and_shared_world_mechanism_healthy": true,
+    "all_sources_intact_minus_write_cut_context_adaptation_positive": false,
+    "selection_direction_is_not_a_development_gate": true
+  },
+  "development_report_sha256": "a5782b403769e767b3d2abfacd7aeebac7d6dbaaa69bcfcaddaf9f5ce825e1c4",
+  "formal_evidence": false,
+  "interpretation": "The hidden-aperiodic task and F1 shared-world/write-cut mechanisms are healthy, but retained learned-delta contribution to context adaptation is not cross-source stable (one positive, one negative). Do not preregister the long-run selection formal or tune the hidden schedule/cost/credit/horizon.",
+  "next": "Use a narrower network-internal feedback-ingress cut under the same frozen world to determine whether context-conditioned behavior is driven by Subject Graph feedback state versus non-graph physiological/stress pathways. This is a diagnostic, not a selection rescue.",
+  "schema": "se-sg52b-hidden-aperiodic-f1-feedback-causal-development-assessment-v1",
+  "sources": [
+    {
+      "context_adaptation_contrast": 0.06402448085131385,
+      "cut_clear_reverted_l1": 0.09873635172432674,
+      "cut_final_acquired_l1": 0.0,
+      "hard_gate": {
+        "aperiodic_nonconstant_dwell": true,
+        "balanced_high_low": true,
+        "both_cohorts_pay_plasticity_cost": true,
+        "hidden_from_subject": true,
+        "shared_world_hard_mechanism": true,
+        "static_inherited_policy_shortcut_absent": true,
+        "write_cut_final_acquired_zero": true,
+        "write_cut_is_real": true
+      },
+      "intact_final_acquired_l1": 0.0,
+      "intact_high_minus_low": 0.01798982350812206,
+      "seed": 52101,
+      "selection_contrast": {
+        "intact_minus_cut_birth_pair_wins": 0,
+        "intact_minus_cut_cumulative_births": -22,
+        "intact_minus_cut_cumulative_deaths": -16,
+        "intact_minus_cut_final_alive": -6,
+        "intact_minus_cut_final_alive_pair_wins": -1,
+        "intact_minus_cut_living_lineages": -1
+      },
+      "write_cut_high_minus_low": -0.04603465734319179
+    },
+    {
+      "context_adaptation_contrast": -0.017024109924616504,
+      "cut_clear_reverted_l1": 0.021393183965542795,
+      "cut_final_acquired_l1": 0.0,
+      "hard_gate": {
+        "aperiodic_nonconstant_dwell": true,
+        "balanced_high_low": true,
+        "both_cohorts_pay_plasticity_cost": true,
+        "hidden_from_subject": true,
+        "shared_world_hard_mechanism": true,
+        "static_inherited_policy_shortcut_absent": true,
+        "write_cut_final_acquired_zero": true,
+        "write_cut_is_real": true
+      },
+      "intact_final_acquired_l1": 0.002028888076893054,
+      "intact_high_minus_low": 0.002308251118974536,
+      "seed": 52102,
+      "selection_contrast": {
+        "intact_minus_cut_birth_pair_wins": 1,
+        "intact_minus_cut_cumulative_births": -2,
+        "intact_minus_cut_cumulative_deaths": -2,
+        "intact_minus_cut_final_alive": 0,
+        "intact_minus_cut_final_alive_pair_wins": 0,
+        "intact_minus_cut_living_lineages": 0
+      },
+      "write_cut_high_minus_low": 0.01933236104359104
+    }
+  ],
+  "status": "DEVELOPMENT-NOT-QUALIFIED-FOR-LONGRUN-PREREG"
+}

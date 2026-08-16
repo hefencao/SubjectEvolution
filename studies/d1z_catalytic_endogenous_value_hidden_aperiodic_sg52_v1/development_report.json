@@ -1,0 +1,923 @@
+{
+  "schema": "se-sg52b-hidden-aperiodic-f1-feedback-causal-development-v1",
+  "stage": "SG-52B",
+  "status": "DEVELOPMENT-NOT-QUALIFIED-FOR-LONGRUN-PREREG",
+  "formal_evidence": false,
+  "seeds": [
+    52101,
+    52102
+  ],
+  "parameters": {
+    "founders": 64,
+    "max_entities": 192,
+    "cycles": 512,
+    "objects_per_cycle": 32,
+    "material_per_channel_per_object": 0.0125,
+    "experience_density_multiplier": 2,
+    "response_ticks": 1,
+    "contest_ticks": 1,
+    "access_ticks": 1,
+    "contest_regime_block_cycles": 8,
+    "high_contest_probability": 0.9,
+    "low_contest_probability": 0.1,
+    "initial_energy": 2.5,
+    "max_energy": 5.0,
+    "base_maintenance_cost": 0.012,
+    "exposed_access_base_probability": 0.95,
+    "contained_access_base_probability": 0.12,
+    "transition_energy_cost": 0.005,
+    "contained_maintenance_energy_cost": 0.02,
+    "contested_failure_integrity_cost": 0.03,
+    "standing_variation_generations": 3,
+    "reception_capacity_per_subject": 4,
+    "reception_retention_ticks": 2,
+    "feedback_max_paths": 4,
+    "standing_feedback_mutation_probability": 0.75,
+    "standing_feedback_field_mutation_probability": 0.65,
+    "standing_plasticity_mutation_probability": 0.75,
+    "standing_topology_mutation_probability": 0.75,
+    "standing_topology_field_mutation_probability": 0.65,
+    "ecological_feedback_mutation_probability": 0.01,
+    "ecological_feedback_field_mutation_probability": 0.65,
+    "ecological_plasticity_mutation_probability": 0.01,
+    "ecological_topology_mutation_probability": 0.01,
+    "ecological_topology_field_mutation_probability": 0.65,
+    "node_eligibility_probability": 0.5,
+    "edge_eligibility_probability": 0.5,
+    "eligibility_disable_probability": 0.05,
+    "gate_mutation_std": 0.25,
+    "gate_min": -1.5,
+    "gate_max": 1.5,
+    "topology_bandwidth_mutation_std": 0.25,
+    "topology_bandwidth_min": 0.25,
+    "topology_bandwidth_max": 2.0,
+    "topology_max_activation_phase": 3,
+    "eligibility_decay": 0.75,
+    "eligibility_clip": 4.0,
+    "eligibility_max_age_ticks": 4,
+    "modulation_clip": 4.0,
+    "plasticity_step_scale": 0.1,
+    "node_bias_delta_clip": 0.2,
+    "edge_gate_delta_clip": 0.2,
+    "node_bias_bound": 4.0,
+    "edge_gate_bound": 4.0,
+    "max_l1_delta_per_tick": 0.5,
+    "plasticity_update_base_cost_units": 1,
+    "plasticity_per_target_cost_units": 1,
+    "energy_per_cost_unit": 7.8125e-06,
+    "diagnostic_interval_cycles": 8
+  },
+  "authorization_gate": {
+    "all_sources_context_and_shared_world_mechanism_healthy": true,
+    "all_sources_intact_minus_write_cut_context_adaptation_positive": false,
+    "selection_direction_is_not_a_development_gate": true
+  },
+  "records": [
+    {
+      "schema": "se-sg52b-hidden-aperiodic-f1-feedback-causal-development-v1",
+      "stage": "SG-52B",
+      "status": "DEVELOPMENT-NOT-FORMAL",
+      "seed": 52101,
+      "parameters": {
+        "founders": 64,
+        "max_entities": 192,
+        "cycles": 512,
+        "objects_per_cycle": 32,
+        "material_per_channel_per_object": 0.0125,
+        "experience_density_multiplier": 2,
+        "response_ticks": 1,
+        "contest_ticks": 1,
+        "access_ticks": 1,
+        "contest_regime_block_cycles": 8,
+        "high_contest_probability": 0.9,
+        "low_contest_probability": 0.1,
+        "initial_energy": 2.5,
+        "max_energy": 5.0,
+        "base_maintenance_cost": 0.012,
+        "exposed_access_base_probability": 0.95,
+        "contained_access_base_probability": 0.12,
+        "transition_energy_cost": 0.005,
+        "contained_maintenance_energy_cost": 0.02,
+        "contested_failure_integrity_cost": 0.03,
+        "standing_variation_generations": 3,
+        "reception_capacity_per_subject": 4,
+        "reception_retention_ticks": 2,
+        "feedback_max_paths": 4,
+        "standing_feedback_mutation_probability": 0.75,
+        "standing_feedback_field_mutation_probability": 0.65,
+        "standing_plasticity_mutation_probability": 0.75,
+        "standing_topology_mutation_probability": 0.75,
+        "standing_topology_field_mutation_probability": 0.65,
+        "ecological_feedback_mutation_probability": 0.01,
+        "ecological_feedback_field_mutation_probability": 0.65,
+        "ecological_plasticity_mutation_probability": 0.01,
+        "ecological_topology_mutation_probability": 0.01,
+        "ecological_topology_field_mutation_probability": 0.65,
+        "node_eligibility_probability": 0.5,
+        "edge_eligibility_probability": 0.5,
+        "eligibility_disable_probability": 0.05,
+        "gate_mutation_std": 0.25,
+        "gate_min": -1.5,
+        "gate_max": 1.5,
+        "topology_bandwidth_mutation_std": 0.25,
+        "topology_bandwidth_min": 0.25,
+        "topology_bandwidth_max": 2.0,
+        "topology_max_activation_phase": 3,
+        "eligibility_decay": 0.75,
+        "eligibility_clip": 4.0,
+        "eligibility_max_age_ticks": 4,
+        "modulation_clip": 4.0,
+        "plasticity_step_scale": 0.1,
+        "node_bias_delta_clip": 0.2,
+        "edge_gate_delta_clip": 0.2,
+        "node_bias_bound": 4.0,
+        "edge_gate_bound": 4.0,
+        "max_l1_delta_per_tick": 0.5,
+        "plasticity_update_base_cost_units": 1,
+        "plasticity_per_target_cost_units": 1,
+        "energy_per_cost_unit": 7.8125e-06,
+        "diagnostic_interval_cycles": 8
+      },
+      "context_schedule": {
+        "schema": "balanced-aperiodic-hidden-paired-dwell-v1",
+        "episodes": 512,
+        "dwell_palette": [
+          16,
+          20,
+          24,
+          28,
+          32,
+          36,
+          44,
+          56
+        ],
+        "segments": [
+          {
+            "pair_index": 0,
+            "half_index": 0,
+            "start_episode": 0,
+            "stop_episode_exclusive": 56,
+            "dwell": 56,
+            "regime": "low"
+          },
+          {
+            "pair_index": 0,
+            "half_index": 1,
+            "start_episode": 56,
+            "stop_episode_exclusive": 112,
+            "dwell": 56,
+            "regime": "high"
+          },
+          {
+            "pair_index": 1,
+            "half_index": 0,
+            "start_episode": 112,
+            "stop_episode_exclusive": 136,
+            "dwell": 24,
+            "regime": "low"
+          },
+          {
+            "pair_index": 1,
+            "half_index": 1,
+            "start_episode": 136,
+            "stop_episode_exclusive": 160,
+            "dwell": 24,
+            "regime": "high"
+          },
+          {
+            "pair_index": 2,
+            "half_index": 0,
+            "start_episode": 160,
+            "stop_episode_exclusive": 180,
+            "dwell": 20,
+            "regime": "high"
+          },
+          {
+            "pair_index": 2,
+            "half_index": 1,
+            "start_episode": 180,
+            "stop_episode_exclusive": 200,
+            "dwell": 20,
+            "regime": "low"
+          },
+          {
+            "pair_index": 3,
+            "half_index": 0,
+            "start_episode": 200,
+            "stop_episode_exclusive": 236,
+            "dwell": 36,
+            "regime": "high"
+          },
+          {
+            "pair_index": 3,
+            "half_index": 1,
+            "start_episode": 236,
+            "stop_episode_exclusive": 272,
+            "dwell": 36,
+            "regime": "low"
+          },
+          {
+            "pair_index": 4,
+            "half_index": 0,
+            "start_episode": 272,
+            "stop_episode_exclusive": 300,
+            "dwell": 28,
+            "regime": "low"
+          },
+          {
+            "pair_index": 4,
+            "half_index": 1,
+            "start_episode": 300,
+            "stop_episode_exclusive": 328,
+            "dwell": 28,
+            "regime": "high"
+          },
+          {
+            "pair_index": 5,
+            "half_index": 0,
+            "start_episode": 328,
+            "stop_episode_exclusive": 372,
+            "dwell": 44,
+            "regime": "low"
+          },
+          {
+            "pair_index": 5,
+            "half_index": 1,
+            "start_episode": 372,
+            "stop_episode_exclusive": 416,
+            "dwell": 44,
+            "regime": "high"
+          },
+          {
+            "pair_index": 6,
+            "half_index": 0,
+            "start_episode": 416,
+            "stop_episode_exclusive": 448,
+            "dwell": 32,
+            "regime": "low"
+          },
+          {
+            "pair_index": 6,
+            "half_index": 1,
+            "start_episode": 448,
+            "stop_episode_exclusive": 480,
+            "dwell": 32,
+            "regime": "high"
+          },
+          {
+            "pair_index": 7,
+            "half_index": 0,
+            "start_episode": 480,
+            "stop_episode_exclusive": 496,
+            "dwell": 16,
+            "regime": "low"
+          },
+          {
+            "pair_index": 7,
+            "half_index": 1,
+            "start_episode": 496,
+            "stop_episode_exclusive": 512,
+            "dwell": 16,
+            "regime": "high"
+          }
+        ],
+        "high_episodes": 256,
+        "low_episodes": 256,
+        "balanced_high_low": true,
+        "all_adjacent_pair_halves_reverse": true,
+        "dwell_lengths_nonconstant": true,
+        "best_tick_periodic_accuracy_max_p96": 0.78125,
+        "best_tick_period": 78,
+        "fingerprint": "0c84ee7d3aacfafd48914d09be39f46c46b01c4d57950e802983b964675237bc",
+        "subject_visible": false,
+        "policy_consumer": false,
+        "subject_graph_consumer": false,
+        "feedback_consumer": false,
+        "reward_or_value_semantics": false,
+        "absolute_tick_alone_reconstructs_schedule": false,
+        "current_hidden_regime_enters_feedback_history_helper": false,
+        "f1_cycle_consumer": true,
+        "random_stream_consumer": false,
+        "context_is_inferred_only_from_ordinary_world_consequences": true,
+        "sg52a_formal_schema": "se-sg52a-hidden-aperiodic-feedback-identifiability-formal-v2"
+      },
+      "context_hard_gate": {
+        "balanced_high_low": true,
+        "aperiodic_nonconstant_dwell": true,
+        "hidden_from_subject": true,
+        "shared_world_hard_mechanism": true,
+        "write_cut_is_real": true,
+        "write_cut_final_acquired_zero": true,
+        "both_cohorts_pay_plasticity_cost": true,
+        "static_inherited_policy_shortcut_absent": true
+      },
+      "context_adaptation_audit": {
+        "intact": {
+          "high_attached_actions": 153,
+          "low_attached_actions": 307,
+          "high_contained_share_given_attached": 0.5228758169934641,
+          "low_contained_share_given_attached": 0.504885993485342,
+          "high_minus_low_contained_share": 0.01798982350812206
+        },
+        "write-cut": {
+          "high_attached_actions": 219,
+          "low_attached_actions": 478,
+          "high_contained_share_given_attached": 0.4748858447488584,
+          "low_contained_share_given_attached": 0.5209205020920502,
+          "high_minus_low_contained_share": -0.04603465734319179
+        },
+        "intact_minus_cut_context_adaptation_contrast": 0.06402448085131385
+      },
+      "selection_contrast": {
+        "intact_minus_cut_final_alive": -6,
+        "intact_minus_cut_living_lineages": -1,
+        "intact_minus_cut_cumulative_births": -22,
+        "intact_minus_cut_cumulative_deaths": -16,
+        "intact_minus_cut_final_alive_pair_wins": -1,
+        "intact_minus_cut_birth_pair_wins": 0
+      },
+      "pair_outcomes": {
+        "final_alive_pair_wins": {
+          "intact": 0,
+          "write-cut": 1,
+          "ties": 31
+        },
+        "cumulative_birth_pair_wins": {
+          "intact": 7,
+          "write-cut": 7,
+          "ties": 18
+        },
+        "intact_minus_cut_final_alive_pair_wins": -1,
+        "intact_minus_cut_birth_pair_wins": 0,
+        "pair_outcome_fingerprint": "110e0af24fd6ff8d137a9fa47a267861c16a93a1f78a9111440c95d073dd1756"
+      },
+      "final_cohorts": {
+        "intact": {
+          "alive": 0,
+          "living_lineages": 0,
+          "energy_sum": 0.0,
+          "resource_store_sum": 0.0
+        },
+        "write-cut": {
+          "alive": 6,
+          "living_lineages": 1,
+          "energy_sum": 5.733085587620735,
+          "resource_store_sum": 2.1673393547534943
+        }
+      },
+      "cohort_accounting": {
+        "intact": {
+          "births": 21,
+          "deaths": 53,
+          "feedback_plasticity_rows": 8976,
+          "feedback_plasticity_updated_nodes": 3927,
+          "feedback_plasticity_updated_edges": 1800,
+          "feedback_plasticity_cost_units": 8201,
+          "feedback_plasticity_applied_l1": 0.19177312820955805,
+          "policy_decision_rows": 8976,
+          "policy_marked_causal_nodes": 9724,
+          "policy_marked_causal_edges": 2481,
+          "response_slots_high": 401,
+          "response_slots_low": 966,
+          "response_action_counts_high": [
+            80,
+            64,
+            64,
+            58,
+            0,
+            73,
+            0,
+            62
+          ],
+          "response_action_counts_low": [
+            155,
+            164,
+            153,
+            184,
+            0,
+            152,
+            3,
+            155
+          ],
+          "response_custody_modes_high": [
+            249,
+            79,
+            73
+          ],
+          "response_custody_modes_low": [
+            659,
+            155,
+            152
+          ]
+        },
+        "write-cut": {
+          "births": 43,
+          "deaths": 69,
+          "feedback_plasticity_rows": 13376,
+          "feedback_plasticity_updated_nodes": 1717,
+          "feedback_plasticity_updated_edges": 571,
+          "feedback_plasticity_cost_units": 3892,
+          "feedback_plasticity_applied_l1": 0.09900393258676041,
+          "policy_decision_rows": 13376,
+          "policy_marked_causal_nodes": 12301,
+          "policy_marked_causal_edges": 683,
+          "response_slots_high": 634,
+          "response_slots_low": 1427,
+          "response_action_counts_high": [
+            104,
+            102,
+            100,
+            106,
+            0,
+            115,
+            3,
+            104
+          ],
+          "response_action_counts_low": [
+            249,
+            246,
+            224,
+            240,
+            0,
+            229,
+            9,
+            230
+          ],
+          "response_custody_modes_high": [
+            415,
+            104,
+            115
+          ],
+          "response_custody_modes_low": [
+            949,
+            249,
+            229
+          ]
+        }
+      },
+      "treatment_audit": {
+        "schema": "f1-within-world-lineage-write-treatment-v1",
+        "shared_world": true,
+        "initial_intact_alive": 32,
+        "initial_write_cut_alive": 32,
+        "cut_clear_reverted_l1": 0.09873635172432674,
+        "cut_post_clear_max_abs": 0.0,
+        "cut_final_acquired_l1": 0.0,
+        "intact_final_acquired_l1": 0.0,
+        "intact_plasticity_cost_units": 8201,
+        "write_cut_plasticity_cost_units": 3892,
+        "intact_plasticity_updated_targets": 5727,
+        "write_cut_plasticity_updated_targets": 2288,
+        "intact_policy_marked_causal_edges": 2481,
+        "write_cut_policy_marked_causal_edges": 683,
+        "only_intervention_is_post_step_acquired_delta_clear": true,
+        "cohort_identity_subject_visible": false,
+        "cohort_identity_policy_consumer": false,
+        "cohort_identity_subject_graph_consumer": false,
+        "cohort_identity_environment_consumer": false,
+        "cohort_identity_random_stream_consumer": false,
+        "reward_or_value_semantics": false
+      },
+      "hard_mechanism_gate": {
+        "pairing_exact": true,
+        "initial_cohort_balance_exact": true,
+        "cut_acquired_state_zero_after_clear": true,
+        "both_cohorts_pay_plasticity_cost": true,
+        "both_cohorts_receive_plasticity_updates": true,
+        "both_cohorts_have_causal_edge_marks": true,
+        "all_eight_actions_observed": true,
+        "staging_contact_clear": true,
+        "material_budget_identity": true,
+        "static_policy_shortcut_absent": true
+      },
+      "requested_backend": "cpu",
+      "execution_backend": "cpu",
+      "role_schedule_fingerprint": "eab9bbf7cd3b54a55afe9b541c9d8d343eb5213eba18064c549441ca0b6b9e97",
+      "claim_boundary": "SG-52B bounded development only. The hidden aperiodic schedule is the already-qualified SG-52A task owner. Intact/write-cut cohorts share inherited/static/stress/recurrent Action routes and ordinary learning cost; the cut only removes retained acquired deltas. This can qualify feedback-causal retained-learning mechanism/adaptation readiness, but not long-run endogenous value selection or the final evolved-value ThoughtEvent attribution integration."
+    },
+    {
+      "schema": "se-sg52b-hidden-aperiodic-f1-feedback-causal-development-v1",
+      "stage": "SG-52B",
+      "status": "DEVELOPMENT-NOT-FORMAL",
+      "seed": 52102,
+      "parameters": {
+        "founders": 64,
+        "max_entities": 192,
+        "cycles": 512,
+        "objects_per_cycle": 32,
+        "material_per_channel_per_object": 0.0125,
+        "experience_density_multiplier": 2,
+        "response_ticks": 1,
+        "contest_ticks": 1,
+        "access_ticks": 1,
+        "contest_regime_block_cycles": 8,
+        "high_contest_probability": 0.9,
+        "low_contest_probability": 0.1,
+        "initial_energy": 2.5,
+        "max_energy": 5.0,
+        "base_maintenance_cost": 0.012,
+        "exposed_access_base_probability": 0.95,
+        "contained_access_base_probability": 0.12,
+        "transition_energy_cost": 0.005,
+        "contained_maintenance_energy_cost": 0.02,
+        "contested_failure_integrity_cost": 0.03,
+        "standing_variation_generations": 3,
+        "reception_capacity_per_subject": 4,
+        "reception_retention_ticks": 2,
+        "feedback_max_paths": 4,
+        "standing_feedback_mutation_probability": 0.75,
+        "standing_feedback_field_mutation_probability": 0.65,
+        "standing_plasticity_mutation_probability": 0.75,
+        "standing_topology_mutation_probability": 0.75,
+        "standing_topology_field_mutation_probability": 0.65,
+        "ecological_feedback_mutation_probability": 0.01,
+        "ecological_feedback_field_mutation_probability": 0.65,
+        "ecological_plasticity_mutation_probability": 0.01,
+        "ecological_topology_mutation_probability": 0.01,
+        "ecological_topology_field_mutation_probability": 0.65,
+        "node_eligibility_probability": 0.5,
+        "edge_eligibility_probability": 0.5,
+        "eligibility_disable_probability": 0.05,
+        "gate_mutation_std": 0.25,
+        "gate_min": -1.5,
+        "gate_max": 1.5,
+        "topology_bandwidth_mutation_std": 0.25,
+        "topology_bandwidth_min": 0.25,
+        "topology_bandwidth_max": 2.0,
+        "topology_max_activation_phase": 3,
+        "eligibility_decay": 0.75,
+        "eligibility_clip": 4.0,
+        "eligibility_max_age_ticks": 4,
+        "modulation_clip": 4.0,
+        "plasticity_step_scale": 0.1,
+        "node_bias_delta_clip": 0.2,
+        "edge_gate_delta_clip": 0.2,
+        "node_bias_bound": 4.0,
+        "edge_gate_bound": 4.0,
+        "max_l1_delta_per_tick": 0.5,
+        "plasticity_update_base_cost_units": 1,
+        "plasticity_per_target_cost_units": 1,
+        "energy_per_cost_unit": 7.8125e-06,
+        "diagnostic_interval_cycles": 8
+      },
+      "context_schedule": {
+        "schema": "balanced-aperiodic-hidden-paired-dwell-v1",
+        "episodes": 512,
+        "dwell_palette": [
+          16,
+          20,
+          24,
+          28,
+          32,
+          36,
+          44,
+          56
+        ],
+        "segments": [
+          {
+            "pair_index": 0,
+            "half_index": 0,
+            "start_episode": 0,
+            "stop_episode_exclusive": 28,
+            "dwell": 28,
+            "regime": "low"
+          },
+          {
+            "pair_index": 0,
+            "half_index": 1,
+            "start_episode": 28,
+            "stop_episode_exclusive": 56,
+            "dwell": 28,
+            "regime": "high"
+          },
+          {
+            "pair_index": 1,
+            "half_index": 0,
+            "start_episode": 56,
+            "stop_episode_exclusive": 88,
+            "dwell": 32,
+            "regime": "high"
+          },
+          {
+            "pair_index": 1,
+            "half_index": 1,
+            "start_episode": 88,
+            "stop_episode_exclusive": 120,
+            "dwell": 32,
+            "regime": "low"
+          },
+          {
+            "pair_index": 2,
+            "half_index": 0,
+            "start_episode": 120,
+            "stop_episode_exclusive": 176,
+            "dwell": 56,
+            "regime": "high"
+          },
+          {
+            "pair_index": 2,
+            "half_index": 1,
+            "start_episode": 176,
+            "stop_episode_exclusive": 232,
+            "dwell": 56,
+            "regime": "low"
+          },
+          {
+            "pair_index": 3,
+            "half_index": 0,
+            "start_episode": 232,
+            "stop_episode_exclusive": 268,
+            "dwell": 36,
+            "regime": "low"
+          },
+          {
+            "pair_index": 3,
+            "half_index": 1,
+            "start_episode": 268,
+            "stop_episode_exclusive": 304,
+            "dwell": 36,
+            "regime": "high"
+          },
+          {
+            "pair_index": 4,
+            "half_index": 0,
+            "start_episode": 304,
+            "stop_episode_exclusive": 320,
+            "dwell": 16,
+            "regime": "high"
+          },
+          {
+            "pair_index": 4,
+            "half_index": 1,
+            "start_episode": 320,
+            "stop_episode_exclusive": 336,
+            "dwell": 16,
+            "regime": "low"
+          },
+          {
+            "pair_index": 5,
+            "half_index": 0,
+            "start_episode": 336,
+            "stop_episode_exclusive": 360,
+            "dwell": 24,
+            "regime": "low"
+          },
+          {
+            "pair_index": 5,
+            "half_index": 1,
+            "start_episode": 360,
+            "stop_episode_exclusive": 384,
+            "dwell": 24,
+            "regime": "high"
+          },
+          {
+            "pair_index": 6,
+            "half_index": 0,
+            "start_episode": 384,
+            "stop_episode_exclusive": 404,
+            "dwell": 20,
+            "regime": "low"
+          },
+          {
+            "pair_index": 6,
+            "half_index": 1,
+            "start_episode": 404,
+            "stop_episode_exclusive": 424,
+            "dwell": 20,
+            "regime": "high"
+          },
+          {
+            "pair_index": 7,
+            "half_index": 0,
+            "start_episode": 424,
+            "stop_episode_exclusive": 468,
+            "dwell": 44,
+            "regime": "low"
+          },
+          {
+            "pair_index": 7,
+            "half_index": 1,
+            "start_episode": 468,
+            "stop_episode_exclusive": 512,
+            "dwell": 44,
+            "regime": "high"
+          }
+        ],
+        "high_episodes": 256,
+        "low_episodes": 256,
+        "balanced_high_low": true,
+        "all_adjacent_pair_halves_reverse": true,
+        "dwell_lengths_nonconstant": true,
+        "best_tick_periodic_accuracy_max_p96": 0.69921875,
+        "best_tick_period": 85,
+        "fingerprint": "d29241db774813696f3e3e9e328bb82f2e4e82a0a8f809f92accd72201272ca5",
+        "subject_visible": false,
+        "policy_consumer": false,
+        "subject_graph_consumer": false,
+        "feedback_consumer": false,
+        "reward_or_value_semantics": false,
+        "absolute_tick_alone_reconstructs_schedule": false,
+        "current_hidden_regime_enters_feedback_history_helper": false,
+        "f1_cycle_consumer": true,
+        "random_stream_consumer": false,
+        "context_is_inferred_only_from_ordinary_world_consequences": true,
+        "sg52a_formal_schema": "se-sg52a-hidden-aperiodic-feedback-identifiability-formal-v2"
+      },
+      "context_hard_gate": {
+        "balanced_high_low": true,
+        "aperiodic_nonconstant_dwell": true,
+        "hidden_from_subject": true,
+        "shared_world_hard_mechanism": true,
+        "write_cut_is_real": true,
+        "write_cut_final_acquired_zero": true,
+        "both_cohorts_pay_plasticity_cost": true,
+        "static_inherited_policy_shortcut_absent": true
+      },
+      "context_adaptation_audit": {
+        "intact": {
+          "high_attached_actions": 307,
+          "low_attached_actions": 278,
+          "high_contained_share_given_attached": 0.495114006514658,
+          "low_contained_share_given_attached": 0.49280575539568344,
+          "high_minus_low_contained_share": 0.002308251118974536
+        },
+        "write-cut": {
+          "high_attached_actions": 242,
+          "low_attached_actions": 255,
+          "high_contained_share_given_attached": 0.5330578512396694,
+          "low_contained_share_given_attached": 0.5137254901960784,
+          "high_minus_low_contained_share": 0.01933236104359104
+        },
+        "intact_minus_cut_context_adaptation_contrast": -0.017024109924616504
+      },
+      "selection_contrast": {
+        "intact_minus_cut_final_alive": 0,
+        "intact_minus_cut_living_lineages": 0,
+        "intact_minus_cut_cumulative_births": -2,
+        "intact_minus_cut_cumulative_deaths": -2,
+        "intact_minus_cut_final_alive_pair_wins": 0,
+        "intact_minus_cut_birth_pair_wins": 1
+      },
+      "pair_outcomes": {
+        "final_alive_pair_wins": {
+          "intact": 1,
+          "write-cut": 1,
+          "ties": 30
+        },
+        "cumulative_birth_pair_wins": {
+          "intact": 9,
+          "write-cut": 8,
+          "ties": 15
+        },
+        "intact_minus_cut_final_alive_pair_wins": 0,
+        "intact_minus_cut_birth_pair_wins": 1,
+        "pair_outcome_fingerprint": "b2429237d4b1db9c249df64bdf993a610da3e739ca341cbfb1fd3708455f113d"
+      },
+      "final_cohorts": {
+        "intact": {
+          "alive": 2,
+          "living_lineages": 1,
+          "energy_sum": 1.2255378067493439,
+          "resource_store_sum": 3.445494394749403
+        },
+        "write-cut": {
+          "alive": 2,
+          "living_lineages": 1,
+          "energy_sum": 2.756134271621704,
+          "resource_store_sum": 4.107966423034668
+        }
+      },
+      "cohort_accounting": {
+        "intact": {
+          "births": 20,
+          "deaths": 50,
+          "feedback_plasticity_rows": 10728,
+          "feedback_plasticity_updated_nodes": 2352,
+          "feedback_plasticity_updated_edges": 1016,
+          "feedback_plasticity_cost_units": 5370,
+          "feedback_plasticity_applied_l1": 0.018661445761383566,
+          "policy_decision_rows": 10728,
+          "policy_marked_causal_nodes": 8515,
+          "policy_marked_causal_edges": 1682,
+          "response_slots_high": 895,
+          "response_slots_low": 802,
+          "response_action_counts_high": [
+            152,
+            149,
+            150,
+            146,
+            0,
+            155,
+            2,
+            141
+          ],
+          "response_action_counts_low": [
+            137,
+            117,
+            137,
+            122,
+            0,
+            141,
+            3,
+            145
+          ],
+          "response_custody_modes_high": [
+            589,
+            151,
+            155
+          ],
+          "response_custody_modes_low": [
+            524,
+            137,
+            141
+          ]
+        },
+        "write-cut": {
+          "births": 22,
+          "deaths": 52,
+          "feedback_plasticity_rows": 10096,
+          "feedback_plasticity_updated_nodes": 4251,
+          "feedback_plasticity_updated_edges": 5901,
+          "feedback_plasticity_cost_units": 14125,
+          "feedback_plasticity_applied_l1": 0.021434592933114102,
+          "policy_decision_rows": 10096,
+          "policy_marked_causal_nodes": 9148,
+          "policy_marked_causal_edges": 5996,
+          "response_slots_high": 741,
+          "response_slots_low": 775,
+          "response_action_counts_high": [
+            129,
+            120,
+            145,
+            106,
+            0,
+            113,
+            1,
+            127
+          ],
+          "response_action_counts_low": [
+            131,
+            128,
+            133,
+            135,
+            0,
+            124,
+            2,
+            122
+          ],
+          "response_custody_modes_high": [
+            499,
+            129,
+            113
+          ],
+          "response_custody_modes_low": [
+            520,
+            131,
+            124
+          ]
+        }
+      },
+      "treatment_audit": {
+        "schema": "f1-within-world-lineage-write-treatment-v1",
+        "shared_world": true,
+        "initial_intact_alive": 32,
+        "initial_write_cut_alive": 32,
+        "cut_clear_reverted_l1": 0.021393183965542795,
+        "cut_post_clear_max_abs": 0.0,
+        "cut_final_acquired_l1": 0.0,
+        "intact_final_acquired_l1": 0.002028888076893054,
+        "intact_plasticity_cost_units": 5370,
+        "write_cut_plasticity_cost_units": 14125,
+        "intact_plasticity_updated_targets": 3368,
+        "write_cut_plasticity_updated_targets": 10152,
+        "intact_policy_marked_causal_edges": 1682,
+        "write_cut_policy_marked_causal_edges": 5996,
+        "only_intervention_is_post_step_acquired_delta_clear": true,
+        "cohort_identity_subject_visible": false,
+        "cohort_identity_policy_consumer": false,
+        "cohort_identity_subject_graph_consumer": false,
+        "cohort_identity_environment_consumer": false,
+        "cohort_identity_random_stream_consumer": false,
+        "reward_or_value_semantics": false
+      },
+      "hard_mechanism_gate": {
+        "pairing_exact": true,
+        "initial_cohort_balance_exact": true,
+        "cut_acquired_state_zero_after_clear": true,
+        "both_cohorts_pay_plasticity_cost": true,
+        "both_cohorts_receive_plasticity_updates": true,
+        "both_cohorts_have_causal_edge_marks": true,
+        "all_eight_actions_observed": true,
+        "staging_contact_clear": true,
+        "material_budget_identity": true,
+        "static_policy_shortcut_absent": true
+      },
+      "requested_backend": "cpu",
+      "execution_backend": "cpu",
+      "role_schedule_fingerprint": "62918491adc5ada10c0230abf5d470ae7bc3e4c0b3a4780fa633e0ee5b831e05",
+      "claim_boundary": "SG-52B bounded development only. The hidden aperiodic schedule is the already-qualified SG-52A task owner. Intact/write-cut cohorts share inherited/static/stress/recurrent Action routes and ordinary learning cost; the cut only removes retained acquired deltas. This can qualify feedback-causal retained-learning mechanism/adaptation readiness, but not long-run endogenous value selection or the final evolved-value ThoughtEvent attribution integration."
+    }
+  ],
+  "claim_boundary": "SG-52B bounded development only. The hidden aperiodic schedule is the already-qualified SG-52A task owner. Intact/write-cut cohorts share inherited/static/stress/recurrent Action routes and ordinary learning cost; the cut only removes retained acquired deltas. This can qualify feedback-causal retained-learning mechanism/adaptation readiness, but not long-run endogenous value selection or the final evolved-value ThoughtEvent attribution integration.",
+  "canonical_sha256": "c8e970ee8b6bb2682bae04791fff4e49cb0246eacafa7427a4edc5f05a9f712e"
+}
