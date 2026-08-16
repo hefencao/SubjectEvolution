@@ -10,3 +10,9 @@ SG-50 therefore separates two questions without changing the Subject Graph or ec
 No variant is resampled or filtered after common-garden classification.  The trait never enters policy, feedback, birth, death, mutation or fitness.  Structural mutation remains disabled during the bounded conditional-sorting ecology so founder structure identity stays observable; ordinary lifetime plasticity and lifecycle physics remain active.
 
 Development uses two new independent source/trait/ecology seed triplets: `(50001,50101,50201)` and `(50002,50102,50202)`.  Each source contributes 16 trait records plus two ecology records, for 36 records total.  Development is descriptive: it may establish supply prevalence and conditional sorting identifiability, but cannot qualify natural mutation-selection integration.  No effect-size or prevalence threshold is tuned from SG-49 formal.
+## Frozen development result
+
+The user-local 36/36 development panel was independently reassembled with the frozen SG-50 authority and the resulting `development_report.json` was byte-exact.  The widened result-blind first-eight panel supplied both mechanism-capable and mechanism-incapable structures in both sources.  Across 16 structures, 5 were mechanism-capable (`31.25%`).
+
+Conditional sorting remained mixed in absolute direction: source `50001` had identity capable-minus-incapable `+0.733333`, zero-content `-1.066667`, Thought-specific uplift `+1.800000`; source `50002` had identity `-0.333333`, zero-content `-0.500000`, uplift `+0.166667`.  Therefore development establishes supply identifiability, not selection qualification.  Formal may not use the observed `31.25%`, `+1.8`, or `+0.1667` as tuned thresholds.  A formal source must have both classes naturally present, positive absolute identity sorting, and positive identity-minus-zero Thought-specific uplift.
+

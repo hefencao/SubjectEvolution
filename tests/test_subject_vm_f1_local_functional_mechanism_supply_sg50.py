@@ -66,3 +66,16 @@ def test_sg50_route_audit_file_matches_code_boundary():
         "prediction_generalization_topology_layer_added",
     ):
         assert frozen[key] == live[key]
+
+
+def test_sg50_frozen_development_evidence_and_formal_boundary():
+    report=json.loads(Path("studies/d1z_subject_vm_f1_local_functional_mechanism_supply_sg50_v1/frozen/development_report.json").read_text(encoding="utf-8"))
+    diagnosis=json.loads(Path("studies/d1z_subject_vm_f1_local_functional_mechanism_supply_sg50_v1/frozen/development_diagnosis.json").read_text(encoding="utf-8"))
+    assert report["record_count"] == 36
+    assert report["functional_supply"]["mechanism_capable_variants"] == 5
+    assert report["functional_supply"]["total_variants"] == 16
+    assert report["functional_supply"]["sources_with_both_classes"] == 2
+    assert diagnosis["status"] == "DEVELOPMENT-SUPPLY-IDENTIFIABLE-CONDITIONAL-SORTING-MIXED-ABSOLUTE-DIRECTION"
+    assert sum(int(s["absolute_identity_direction_positive"]) for s in diagnosis["sources"]) == 1
+    assert all(s["thought_specific_uplift_positive"] for s in diagnosis["sources"])
+    assert diagnosis["interpretation"]["mutation_selection_integration_qualified"] is False
