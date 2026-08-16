@@ -6,7 +6,7 @@
 
 ## 1. 当前科学主线
 
-- **VAL-01 / evolved-value integration：ACTIVE。** 原始 ThoughtEvent 分层归因物理主实验仍未关闭；SG-44 已资格 controlled-value distributed attribution，但 controlled value 尚未被演化形成的 value interpretation 替换。
+- **VAL-01 / evolved-value integration：CLOSED-BOUNDED。** SG-57 formal `7/8`（预注册门 `7/8`）已资格：8/8 fresh source 的 population resource0 selection gate 与 whole-population signed physical aggregate均成立；唯一失败source是 frozen SG-44 fixture edge-floor health failure。原主实验的“evolved hereditary resource0 sign composition → SG-44 physical ThoughtEvent attribution”组合整合缺口已关闭；不外推为graded value、一般价值体系或完整evolved graph迁移。
 - **SG-52F graph-owned value-locus bridge 已冻结为 mixed integrated development。** 4/4 mechanism/mutation/living-locus 健康，但 integrated direction 仅 1/4 正；其职责已收口为 owner reachability，不再作为 selection 结果。
 - **SG-52G standing value-locus efficacy 已完成。** 28/28 records byte-exact 回收；24/28 hard-mechanism healthy，candidate 4 因 `resolution_internal_resource_delta.0` 在 frozen hidden world 无实际 plasticity exposure 而 4/4 mechanism fail，负结果保留。其余 panel 已出现多个 result-blind ordinary-mutation value genotypes 的跨 condition retained-learning lifecycle advantage；因此 graph-owned value-locus candidate-space absence 已被排除。
 - **SG-52H long-run endogenous value selection development 的 lifecycle component 保留，context readiness 撤销。** 4/4 mechanism healthy 且四项 primary lifecycle direction 均 4/4 `intact > write-cut`；但 SG-52I 回收后发现 legacy context observer 在 `signal-contained` 下仍把 `REST` 当 contained。机械纠错后 SG-52H source-mean context direction 仅 1/2 positive，因此原“2/2 context positive → formal readiness”授权无效。
@@ -14,8 +14,8 @@
 - **SG-54 direct integration development 已完成并通过严谨性复审。** 2/2 fresh SG-14 source 的 resource0 neutral-parent mutation supply 均正负混合，final nonzero resource0 survivors 均只剩正号；blind 16-donor panel 为3 positive / 0 negative / 13 zero，positive carrier 在两种 recoding 下均闭合 SG-44 distributed attribution controls，且全8-donor source aggregate 两 recoding均为正。边界：donor不是独立replicate；SG-38单value-node归一化使positive gate幅度等价于+1；仅转移resource0 hereditary scalar，不是完整evolved graph迁移；SG-14 exact-resource0 尚缺fresh write-cut formal。
 - **SG-55 source-level formal 已完整回收并冻结为 NOT-QUALIFIED（5/8；要求7/8）。** 8/8 fresh source 的 frozen SG-14 multi-fact gate 与 exact-resource0 intact/write-cut direction gate 全通过，SG-44 carrier/zero/injection controls 也健康；失败只出现在3个 source 的固定8-donor blind panel恰好8/8为resource0=0，故 signed physical aggregate精确为0。Formal negative原样保留，不扩大panel或降门。posthoc observer-only generation诊断进一步显示失败source即便只看`generation>0` descendants，carrier prevalence也仅约9.5%～18.8%，因此不能只归因于neutral founder未周转；当前缺口重新定位为 **resource0正号carrier的population penetrance / cross-generation expansion不稳定**。
 - **SG-56 carrier penetrance development 已冻结。** 4/4 fresh source 在960 tick的intact positive/descendant-positive prevalence与resource0 sign balance均高于write-cut；3/4 intact source出现positive-parent ordinary births，另1 source主要靠negative-carrier淘汰。该development不设资格门，但排除了“只是240-tick founder dilution”的粗解释。
-- **SG-57 whole-population source-level formal：RESULT-BEFORE FROZEN。** 不再使用固定小donor panel；8个fresh long-horizon source的全部final-alive intact entities逐实体携带自身resource0 hereditary scalar进入SG-44 fixture，source aggregate仅observer-side计算，zero/negative均保留。唯一replication unit为fresh source，7/8门。
-- **PRED / GEN / TOPO：PARKED。** SG-51 的 direct Action-binding boundary 保留为未来设计约束；在 evolved-value integration 关闭且原始物理 ThoughtEvent attribution chain 无 controlled value 重跑前，不启动 prediction/generalization/topology 新层。
+- **SG-57 whole-population source-level formal：FORMAL-QUALIFIED。** user-local 16/16 selection、1540 selection-derived physical records完整；frozen assembler三份核心输出byte-exact；`7/8` fresh source达到预注册门。8/8 population-selection与whole-pop aggregate为正；唯一失败source保留为SG-44 physical fixture edge-floor health failure。
+- **PRED / GEN / TOPO：UNPARKED-SEQUENTIALLY。** SG-57 已关闭 bounded evolved-value integration，因此恢复 `P0 → P1 → G0 → T0` 顺序；当前只授权 P0 ownership/storage contract。SG-51 direct Action-binding boundary 是启动依据，禁止直接跳到 topology evolution。
 - 主实验 authority：`docs/迭代/v0.193_思维链分层归因主实验链路.md`；统一能力重新对齐：`docs/迭代/v0.193_主体图统一能力实验重新对齐.md`。
 
 ## 2. 当前可复用的已资格能力资产
@@ -56,7 +56,7 @@
 4. **SG-55 formal negative 原样冻结。** 不把5/8改写成population-mean replacement formal，不扩大固定8-donor panel，也不挑nonzero/positive donor。8/8 exact-resource0 selection与健康carrier→SG-44 interface说明当前失败owner不是sign selection或ThoughtEvent attribution，而是carrier penetrance不足。
 5. **SG-56 development 已冻结为 cross-generation sign-composition support。** 4/4 fresh source 的960-tick intact positive/descendant-positive prevalence与sign-balance均优于write-cut；禁止继续加horizon或扩大SG-55 donor panel。
 6. **下一唯一实验是 SG-57 whole-population source-level formal。** 8个fresh selection source × intact/write-cut先复制SG-56 960-tick合同；随后全final-alive intact population逐实体接回SG-44 physical fixture。不得把population mean写入runtime，不得按sign/fitness筛primary donor；formal只在source observer侧做全population signed aggregate。
-7. evolved-value physical integration 关闭前，PRED / GEN / TOPO 继续 PARKED。
+7. **SG-57 formal 已关闭 bounded evolved-value physical integration。** 下一唯一主动作切换为 P0 prediction ownership/storage contract；不得把 SG-57 扩张成完整 evolved-graph 或一般价值体系 claim。
 
 ## 6. 类型化任务进度树
 
@@ -77,7 +77,7 @@ SubjectEvolution
 │       ├── [FROZEN-DEVELOPMENT] SG-54 SG-14-owned resource0 → original physical ThoughtEvent integration（source-level bounded positive）
 │       ├── [FROZEN-NEGATIVE] SG-55 source-level formal（5/8；8/8 exact-resource0 selection healthy；3 source blind panel all-zero）
 │       ├── [FROZEN-DEVELOPMENT] SG-56 resource0 carrier penetrance / cross-generation expansion（4/4 source positive sign composition > write-cut；无qualification gate）
-│       └── [FORMAL-READY] SG-57 whole-population resource0 → original physical ThoughtEvent integration（fresh source为唯一replication unit；无固定donor panel）
+│       └── [FORMAL-QUALIFIED] SG-57 whole-population resource0 → original physical ThoughtEvent integration（7/8；bounded compositional integration closed）
 ├── [BRANCH-EXP]
 │   └── historical branch experiments frozen in result/history ledgers；不得替代当前主线
 ├── [PARAM-EXP]
@@ -86,7 +86,7 @@ SubjectEvolution
 │   └── multi-axis environment substrate retained；当前不以扩环境复杂度替代主体能力门
 ├── [EVOLVE-SUBJECT]
 │   ├── graph-owned value locus / feedback plasticity / ThoughtEvent assets retained
-│   └── PRED / GEN / TOPO PARKED until evolved-value integration closes
+│   └── PRED / GEN / TOPO sequentially unparked; P0 ownership/storage contract is current
 ├── [ENGINEERING]
 │   └── SG-52H long-run resumable/checkpoint owner retained；SG-55 formal uses study-local record-level resumable runner；shared runtime unchanged
 └── [DOC-GOV]

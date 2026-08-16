@@ -1,0 +1,58 @@
+{
+  "schema": "se-sg57-population-resource0-physical-formal-assessment-v1",
+  "formal_status": "QUALIFIED-WHOLE-POPULATION-EVOLVED-RESOURCE0-PHYSICAL-THOUGHTEVENT-INTEGRATION",
+  "formal_qualified": true,
+  "qualified_source_count": 7,
+  "required_source_count": 7,
+  "source_verdicts": [
+    {
+      "selection_seed": 1402708038,
+      "qualified": true,
+      "population_selection_qualified": true,
+      "whole_population_aggregate_positive": true
+    },
+    {
+      "selection_seed": 1295433292,
+      "qualified": true,
+      "population_selection_qualified": true,
+      "whole_population_aggregate_positive": true
+    },
+    {
+      "selection_seed": 483316320,
+      "qualified": false,
+      "population_selection_qualified": true,
+      "whole_population_aggregate_positive": true
+    },
+    {
+      "selection_seed": 1895041237,
+      "qualified": true,
+      "population_selection_qualified": true,
+      "whole_population_aggregate_positive": true
+    },
+    {
+      "selection_seed": 768908770,
+      "qualified": true,
+      "population_selection_qualified": true,
+      "whole_population_aggregate_positive": true
+    },
+    {
+      "selection_seed": 86853763,
+      "qualified": true,
+      "population_selection_qualified": true,
+      "whole_population_aggregate_positive": true
+    },
+    {
+      "selection_seed": 1235022386,
+      "qualified": true,
+      "population_selection_qualified": true,
+      "whole_population_aggregate_positive": true
+    },
+    {
+      "selection_seed": 575428160,
+      "qualified": true,
+      "population_selection_qualified": true,
+      "whole_population_aggregate_positive": true
+    }
+  ],
+  "claim_boundary": "source-level whole-population resource0 sign-carrier compositional integration; not graded value magnitude, natural ecology, or full evolved-graph transplantation"
+}

@@ -1,0 +1,84 @@
+{
+  "schema": "se-sg57-whole-population-formal-diagnosis-v1",
+  "formal_status": "QUALIFIED-WHOLE-POPULATION-EVOLVED-RESOURCE0-PHYSICAL-THOUGHTEVENT-INTEGRATION",
+  "formal_qualified": true,
+  "qualified_source_count": 7,
+  "required_source_count": 7,
+  "source_count": 8,
+  "selection_record_count": 16,
+  "physical_record_count": 1540,
+  "target_sha256": "38ed841b3f5a9b993ba8fe3b7295b127a178dc49bf72c0328b479591c4f2c725",
+  "independent_reassembly": {
+    "report_byte_exact": true,
+    "assessment_byte_exact": true,
+    "execution_byte_exact": true,
+    "report_sha256": "b1496d2a282b6b43495bf6d37465ce72e61291ebad93444a543d8c97123cd4e2",
+    "assessment_sha256": "6bc57032ea1a15efd3150af020125a57d6287979161bd371fef18857f53bc370",
+    "execution_sha256": "b353d22f53406394181a69d39ca2ca50e6b66d0fca987def526d8c8adc63d68f"
+  },
+  "cross_source": {
+    "population_selection_qualified_count": 8,
+    "whole_population_aggregate_positive_count": 8,
+    "injection_healthy_count": 8,
+    "zero_null_healthy_count": 8,
+    "positive_direction_healthy_count": 8,
+    "negative_direction_healthy_count": 8,
+    "positive_carrier_controls_healthy_count": 7
+  },
+  "single_failed_source": {
+    "selection_seed": 483316320,
+    "population_selection_qualified": true,
+    "whole_population_aggregate_positive": true,
+    "positive_carrier_controls_healthy": false,
+    "controlled_fixture": {
+      "rest-contained": {
+        "distributed_direction": true,
+        "causal_floor": true,
+        "metrics": {
+          "exposure_early_edge": 0.4109921455383301,
+          "exposure_late_edge": -0.055016931146383286,
+          "defense_early_edge": -0.0838022381067276,
+          "defense_late_edge": 0.41568294167518616,
+          "exposure_early_minus_late_edge": 0.46600907668471336,
+          "defense_early_minus_late_edge": -0.49948517978191376,
+          "edge_reweight_exposure_to_defense": 0.9654942564666271,
+          "exposure_early_physical": 0.75,
+          "exposure_late_physical": -0.041666666666666685,
+          "defense_early_physical": -0.125,
+          "defense_late_physical": 0.41666666666666674,
+          "exposure_early_minus_late_physical": 0.7916666666666667,
+          "defense_early_minus_late_physical": -0.5416666666666667,
+          "physical_reweight_exposure_to_defense": 1.3333333333333335
+        }
+      },
+      "signal-contained": {
+        "distributed_direction": true,
+        "causal_floor": false,
+        "metrics": {
+          "exposure_early_edge": 0.40442800521850586,
+          "exposure_late_edge": -0.2747494876384735,
+          "defense_early_edge": 0.02310527302324772,
+          "defense_late_edge": 0.20715303719043732,
+          "exposure_early_minus_late_edge": 0.6791774928569794,
+          "defense_early_minus_late_edge": -0.1840477641671896,
+          "edge_reweight_exposure_to_defense": 0.863225257024169,
+          "exposure_early_physical": 0.41666666666666674,
+          "exposure_late_physical": -0.375,
+          "defense_early_physical": 0.04166666666666663,
+          "defense_late_physical": 0.25,
+          "exposure_early_minus_late_physical": 0.7916666666666667,
+          "defense_early_minus_late_physical": -0.20833333333333337,
+          "physical_reweight_exposure_to_defense": 1.0
+        }
+      }
+    },
+    "failure_localization": "signal-contained / defense-causal causal edge floor (and corresponding other-stage edge preservation) fails identically for all positive carriers; controlled +1 fixture on the same physical seed also fails causal_floor, so the failure is fixture-health/source-level rather than an evolved-carrier-specific sign or aggregate failure."
+  },
+  "claim_boundary": "source-level whole-population resource0 sign-carrier compositional integration; not graded value magnitude, natural ecology, or full evolved-graph transplantation",
+  "interpretation": [
+    "SG-57 satisfies the preregistered 7-of-8 fresh-source formal gate without changing the target, source set, population membership or thresholds.",
+    "All 8 sources pass population resource0 sign-selection gates and have positive whole-population signed physical aggregates in both Action recodings.",
+    "The one nonqualified source is retained and is explained by frozen SG-44 physical fixture edge-floor health, not by population selection or whole-population evolved-value direction.",
+    "This closes the bounded compositional evolved-resource0-to-SG44 integration claim only; it does not qualify graded value magnitude, natural-ecology general value systems, or full evolved Subject Graph transplantation."
+  ]
+}
