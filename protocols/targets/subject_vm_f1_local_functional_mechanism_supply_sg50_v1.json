@@ -1,0 +1,86 @@
+{
+  "schema": "se-subject-vm-f1-local-functional-mechanism-supply-target-sg50-v1",
+  "stage": "SG-50",
+  "sources": [
+    {
+      "source_seed": 296832431,
+      "trait_seed": 1098838525,
+      "ecology_seed": 2037678656
+    },
+    {
+      "source_seed": 207953084,
+      "trait_seed": 2022184841,
+      "ecology_seed": 1897821960
+    },
+    {
+      "source_seed": 794546660,
+      "trait_seed": 2059901834,
+      "ecology_seed": 504639543
+    },
+    {
+      "source_seed": 1811496706,
+      "trait_seed": 254762409,
+      "ecology_seed": 1556897713
+    },
+    {
+      "source_seed": 73053504,
+      "trait_seed": 1130217806,
+      "ecology_seed": 728243918
+    },
+    {
+      "source_seed": 1322737994,
+      "trait_seed": 201896837,
+      "ecology_seed": 1179337862
+    },
+    {
+      "source_seed": 419571131,
+      "trait_seed": 1399772607,
+      "ecology_seed": 667755201
+    },
+    {
+      "source_seed": 1085205996,
+      "trait_seed": 720188231,
+      "ecology_seed": 104974443
+    }
+  ],
+  "criteria": {
+    "required_supply_interpretable_sources": 6,
+    "required_sorting_qualified_sources": 6,
+    "require_positive_median": true
+  },
+  "parameters": {
+    "variant_count": 8,
+    "trait_cycles": 128,
+    "ecology_cycles": 128,
+    "founders": 64,
+    "max_entities": 192,
+    "experience_density": 2,
+    "thought_modes": [
+      "identity",
+      "zero-content-control"
+    ],
+    "initial_founders_per_variant": 8,
+    "structural_mutation_during_sorting": false
+  },
+  "expected_record_count": 144,
+  "bindings": {
+    "formal_source_sha256": "1dec6d838293c8bef5d096800862af2adb0dec2d94ec50ffebaa1108c28dafef",
+    "development_source_sha256": "aa158e2fa9bbed044c123ec98dc36f84fc045049411a077028a379eca092e821",
+    "sg50_frozen_report_sha256": "dcf34bb170bf79a34baa7f2cece474ea65551e79124d15c722e64a25f664d5fa",
+    "sg50_frozen_diagnosis_sha256": "0c08199a3da9d038bf74aa622caa26ef6dbe92d6ec8fed4209294bd93dd3036a",
+    "sg50_route_audit_sha256": "49b139fd416d35bca880241b93d909b55be51579673b13741296b869d4175dec",
+    "sg49_formal_assessment_sha256": "6990439756812ca98b6a9c5fc118cea57754b717f160d8ed6b73caad2957e136",
+    "formal_wrapper_equivalence_sha256": "9d17b523f9d2a604491662019f70e178f734933fde854354f0527cf551e09a51"
+  },
+  "preregistered_from_commit": "8bd42d3379f851f5d4b1412f7264525a2d96e123",
+  "claim_boundary": {
+    "qualifies_only": "replicated functional F1-local Thought-learning mechanism supply identifiability plus conditional mutation-frozen standing-variation lineage sorting under meaningful Thought content relative to zero-content control",
+    "development_prevalence_threshold_used": false,
+    "development_effect_size_threshold_used": false,
+    "continuous_capacity_rank_qualified": false,
+    "probe_fitness_used": false,
+    "mutation_selection_integration_qualified": false,
+    "prediction_generalization_topology_layer_added": false,
+    "lamarckian_acquired_content_inheritance": false
+  }
+}

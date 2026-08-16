@@ -45,3 +45,19 @@ def test_sg50_formal_claim_boundary_requires_no_mutation_selection_prequalificat
     source=Path('src/se/experiments/subject_vm_f1_local_functional_mechanism_supply_formal_sg50.py').read_text(encoding='utf-8')
     assert 'mutation-selection integration' in source
     assert 'probe fitness' in source
+
+
+def test_sg50_formal_target_is_frozen_and_disjoint_from_development():
+    target_path=Path('protocols/targets/subject_vm_f1_local_functional_mechanism_supply_sg50_v1.json')
+    target=json.loads(target_path.read_text(encoding='utf-8'))
+    checked=formal.verify_target(target_path=target_path,project_root=Path('.'))
+    assert checked['passed'] is True
+    assert checked['source_count'] == 8
+    assert checked['expected_record_count'] == 144
+    flat=[int(row[k]) for row in target['sources'] for k in ('source_seed','trait_seed','ecology_seed')]
+    assert len(flat) == len(set(flat)) == 24
+    development={x for triple in sg50.DEVELOPMENT_SOURCES for x in triple}
+    assert not (set(flat) & development)
+    assert target['claim_boundary']['development_prevalence_threshold_used'] is False
+    assert target['claim_boundary']['development_effect_size_threshold_used'] is False
+    assert target['claim_boundary']['mutation_selection_integration_qualified'] is False

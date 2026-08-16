@@ -19,3 +19,7 @@ Conditional sorting remained mixed in absolute direction: source `50001` had ide
 
 Formal keeps the exact SG-50 subject paths and uses eight independent source/trait/ecology triplets.  Each source contributes 16 common-garden trait records plus two mutation-frozen ecology records (144 total).  Supply identifiability requires natural coexistence of capable and incapable structures; conditional sorting requires both positive absolute capable-minus-incapable change in meaningful identity ecology and positive identity-minus-zero Thought-specific uplift.  Both replicated source-count gates are `6/8`, with positive medians for the two sorting quantities.  No development prevalence or effect-size value is promoted to a threshold.
 
+## Formal target frozen
+
+Eight new independent source/trait/ecology triplets are frozen in `protocols/targets/subject_vm_f1_local_functional_mechanism_supply_sg50_v1.json`, for 144 records.  The target binds the formal/development sources, frozen SG-50 development report and diagnosis, route audit, SG-49 assessment, and wrapper-equivalence evidence.  Formal is the only next scientific action; ordinary structural mutation remains disabled.
+
