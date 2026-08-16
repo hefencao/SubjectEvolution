@@ -1,0 +1,9 @@
+{
+  "schema": "se-sg57-population-resource0-physical-formal-execution-v1",
+  "status": "COMPLETE",
+  "target_sha256": "38ed841b3f5a9b993ba8fe3b7295b127a178dc49bf72c0328b479591c4f2c725",
+  "selection_records": 16,
+  "expected_selection_records": 16,
+  "physical_records": 1540,
+  "physical_record_count_is_selection_derived": true
+}
