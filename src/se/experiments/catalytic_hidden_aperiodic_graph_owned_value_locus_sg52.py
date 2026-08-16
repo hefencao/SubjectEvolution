@@ -336,6 +336,14 @@ def run_record(
         "cut_acquired_state_zero_after_clear": bool(shared_hard["cut_acquired_state_zero_after_clear"]),
         "both_cohorts_pay_plasticity_cost": bool(shared_hard["both_cohorts_pay_plasticity_cost"]),
         "both_cohorts_receive_plasticity_updates": bool(shared_hard["both_cohorts_receive_plasticity_updates"]),
+        # SG-52F intentionally uses the already-qualified node-local policy
+        # eligibility substrate (as SG-14/35), with zero expressed edges.
+        # The inherited F1 edge-mark gate is therefore inapplicable; require
+        # sampled-policy causal *node* marks in both cohorts instead.
+        "both_cohorts_have_causal_node_marks": bool(
+            int(world["cohort_accounting"][shared.COHORTS[0]]["policy_marked_causal_nodes"]) > 0
+            and int(world["cohort_accounting"][shared.COHORTS[1]]["policy_marked_causal_nodes"]) > 0
+        ),
         "all_eight_actions_observed": bool(shared_hard["all_eight_actions_observed"]),
         "staging_contact_clear": bool(shared_hard["staging_contact_clear"]),
         "material_budget_identity": bool(shared_hard["material_budget_identity"]),

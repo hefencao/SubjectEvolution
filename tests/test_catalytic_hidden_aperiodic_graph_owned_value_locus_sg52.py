@@ -31,6 +31,7 @@ def test_sg52f_config_mutates_only_modulation_and_covers_all_objective_facts(tmp
     assert cfg.subject_vm.feedback_plasticity.evolution.enabled is False
     assert cfg.subject_vm.feedback_ingress.max_ingress_paths == 21
     assert cfg.subject_vm.total_node_capacity == 32
+    assert cfg.subject_vm.topology_evolution.max_expressed_edges == 0
 
     sim=Simulation(cfg,tmp_path/'runtime',backend='cpu')
     rows=np.flatnonzero(sim.entities.alive).astype(np.int32)[:2]
