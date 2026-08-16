@@ -1,0 +1,53 @@
+{
+  "claim_boundary": "Bounded causal diagnostic only; not endogenous-value selection, not long-run evolution, and not final evolved-value ThoughtEvent attribution integration.",
+  "diagnostic_report_sha256": "bb0eb5491847b05f29fcbbcfea16c75371afff63c5d91da06925e00e3c3a26ba",
+  "formal_evidence": false,
+  "hard_gate_all_sources": true,
+  "interpretation": "Under the same hidden-aperiodic world, clearing settled Action/Objective-Fact feedback before the next Subject-Graph activation makes regime-conditioned behavior worse in both development sources while ordinary physiology/stress/observations/inherited Action routes remain. This localizes a cross-source causal contribution to Subject-Graph feedback ingress. SG-52B remains a valid negative for cross-source retained learned-delta benefit; the remaining bottleneck is the mapping from feedback into beneficial retained lifetime plasticity/value interpretation, not the static/stress-Action shortcut.",
+  "next": "Do not tune SG-52B learning/world parameters. Test outcome-free ordinary F1 hereditary mutation candidate-space reachability: whether result-blind structures naturally include both beneficial and non-beneficial retained-plasticity responses in the qualified hidden-aperiodic common garden. Only if beneficial variants are reachable should long-run lifecycle selection be preregistered to enrich them.",
+  "positive_all_sources": true,
+  "schema": "se-sg52c-direct-feedback-ingress-cut-diagnostic-assessment-v1",
+  "sources": [
+    {
+      "feedback_fact_l1_cleared": 6901.28199365537,
+      "feedback_ingress_cut_high_minus_low": -0.027382810116209133,
+      "feedback_valid_cleared": 13259,
+      "hard_gate": {
+        "all_eight_actions_observed": true,
+        "cut_acquired_state_zero": true,
+        "cut_final_feedback_carrier_zero": true,
+        "feedback_carrier_cut_exercised": true,
+        "hidden_schedule_not_subject_visible": true,
+        "initial_cohort_balance_exact": true,
+        "material_budget_identity": true,
+        "pairing_exact": true,
+        "staging_contact_clear": true,
+        "static_policy_shortcut_absent": true
+      },
+      "intact_high_minus_low": 0.010579461928209577,
+      "intact_minus_feedback_ingress_cut": 0.03796227204441871,
+      "seed": 52101
+    },
+    {
+      "feedback_fact_l1_cleared": 5290.975264542863,
+      "feedback_ingress_cut_high_minus_low": -0.008657047724750289,
+      "feedback_valid_cleared": 10216,
+      "hard_gate": {
+        "all_eight_actions_observed": true,
+        "cut_acquired_state_zero": true,
+        "cut_final_feedback_carrier_zero": true,
+        "feedback_carrier_cut_exercised": true,
+        "hidden_schedule_not_subject_visible": true,
+        "initial_cohort_balance_exact": true,
+        "material_budget_identity": true,
+        "pairing_exact": true,
+        "staging_contact_clear": true,
+        "static_policy_shortcut_absent": true
+      },
+      "intact_high_minus_low": 0.03577003263728945,
+      "intact_minus_feedback_ingress_cut": 0.04442708036203974,
+      "seed": 52102
+    }
+  ],
+  "status": "DIAGNOSTIC-FEEDBACK-INGRESS-CAUSAL-CONTRIBUTION-OBSERVED"
+}
