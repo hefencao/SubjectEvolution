@@ -1,0 +1,9 @@
+{
+  "schema": "se-sg55-source-level-evolved-resource0-physical-formal-execution-v1",
+  "status": "COMPLETE",
+  "target_sha256": "bf0748d71034c497d1149f67c0782daf369154550932848992ecad219ce5f86f",
+  "selection_records": 8,
+  "expected_selection_records": 8,
+  "physical_records": 1088,
+  "expected_physical_records": 1088
+}

@@ -1,0 +1,204 @@
+{
+  "schema": "se-sg55-source-level-evolved-resource0-physical-formal-target-v1",
+  "stage": "SG-55",
+  "parent_authority": "7f3d1c59edbc27b0f3bb6496a494473a1616b62f",
+  "formal_seeds": [
+    2145268118,
+    2105488623,
+    1180448631,
+    1435578092,
+    1172167352,
+    1471551968,
+    1884132892,
+    182351660
+  ],
+  "physical_seed_map": [
+    {
+      "selection_seed": 2145268118,
+      "physical_seed": 712270908
+    },
+    {
+      "selection_seed": 2105488623,
+      "physical_seed": 685072709
+    },
+    {
+      "selection_seed": 1180448631,
+      "physical_seed": 334914269
+    },
+    {
+      "selection_seed": 1435578092,
+      "physical_seed": 3898182
+    },
+    {
+      "selection_seed": 1172167352,
+      "physical_seed": 276270866
+    },
+    {
+      "selection_seed": 1471551968,
+      "physical_seed": 35408970
+    },
+    {
+      "selection_seed": 1884132892,
+      "physical_seed": 635945910
+    },
+    {
+      "selection_seed": 182351660,
+      "physical_seed": 1601446534
+    }
+  ],
+  "donor_panel_size": 8,
+  "criteria": {
+    "required_source_count": 7
+  },
+  "sg14_parameters": {
+    "founders": 48,
+    "max_entities": 384,
+    "horizon_ticks": 240,
+    "grid_x": 2,
+    "grid_y": 2,
+    "energy_budget_per_tick": 4.8,
+    "fertility_budget_per_tick": 2.4,
+    "feedback_signal_gate": 8.0,
+    "controlled_readout_gate": 1.0,
+    "mutation_gate_std": 12.0,
+    "mutation_gate_min": -12.0,
+    "mutation_gate_max": 12.0
+  },
+  "sg14_frozen_qualification": {
+    "required_qualified_sources": 7,
+    "minimum_controlled_learned_bias": 1.0,
+    "write_cut_learned_bias_abs_max": 1e-12,
+    "minimum_controlled_harvest_ratio_over_cut": 3.0,
+    "minimum_useful_mutation_supply": 16,
+    "minimum_each_useful_sign": 5,
+    "minimum_final_useful_positive_fraction": 0.85,
+    "minimum_useful_positive_enrichment": 0.25,
+    "minimum_learning_specific_enrichment_gap": 0.2,
+    "minimum_positive_useful_learned_bias": 0.5
+  },
+  "sg44_frozen_criteria": {
+    "causal_physical_gain_floor": 0.2,
+    "causal_edge_alignment_floor": 0.25,
+    "pair_action_fraction_floor": 0.98,
+    "control_gain_abs_ceiling": 0.15,
+    "required_source_count": 7
+  },
+  "physical_worlds": [
+    "exposure-causal",
+    "defense-causal"
+  ],
+  "physical_recodings": [
+    "rest-contained",
+    "signal-contained"
+  ],
+  "evolved_arms": [
+    "evolved-intact",
+    "evolved-causal-recall-cut",
+    "evolved-noncausal-recall-cut",
+    "evolved-plasticity-write-cut"
+  ],
+  "control_arms": [
+    "zero-value",
+    "controlled-intact"
+  ],
+  "expected_selection_records": 8,
+  "expected_donor_physical_records": 1024,
+  "expected_control_physical_records": 64,
+  "expected_physical_records": 1088,
+  "resource0_exact_selection_gate": {
+    "intact_neutral_parent_supply_requires_both_signs": true,
+    "write_cut_neutral_parent_supply_requires_both_signs": true,
+    "intact_final_resource0_mean_gt_zero": true,
+    "intact_final_resource0_mean_gt_write_cut": true,
+    "intact_positive_fraction_enrichment_gt_zero": true,
+    "intact_enrichment_gt_write_cut_enrichment": true,
+    "numeric_effect_size_floor": null
+  },
+  "physical_source_gate": {
+    "blind_panel_mean_edge_reweight_gt_zero_in_each_recoding": true,
+    "blind_panel_mean_physical_reweight_gt_zero_in_each_recoding": true,
+    "zero_donors_included_in_mean": true,
+    "negative_donors_included_with_signed_effect": true,
+    "donor_level_votes_for_qualification": false,
+    "positive_carrier_controls_reuse_sg44_frozen_floors": true,
+    "zero_carrier_requires_null_evolved_intact": true,
+    "controlled_fixture_direction_required": true
+  },
+  "route_audit": {
+    "schema": "se-sg55-source-level-formal-route-audit-v1",
+    "status": "FORMAL-FROZEN-SOURCE-LEVEL-RESOURCE0-INTEGRATION",
+    "main_experiment": "original layered ThoughtEvent physical attribution with evolved value carrier",
+    "replication_unit": "fresh SG-14 selection source",
+    "donor_is_independent_replication_unit": false,
+    "donor_panel_size": 8,
+    "donor_rule": "sha256(SG54-DONOR|selection_seed|final_alive_entity_id), first 8",
+    "donor_rule_reads_gate_or_outcome": false,
+    "zero_or_negative_donor_removed": false,
+    "physical_source_aggregate_includes_all_donors": true,
+    "physical_source_aggregate_is_signed": true,
+    "donor_level_votes_for_formal_qualification": false,
+    "sg14_parameters_changed": false,
+    "sg38_parameters_changed": false,
+    "resource0_coordinate_preexisting": true,
+    "transferred_state": "resource0 hereditary node_modulation_gate scalar only",
+    "full_evolved_graph_transferred": false,
+    "claim_scope": "source-level resource0 sign-carrier compositional integration; not graded value magnitude or full evolved-graph transplantation",
+    "development_effect_size_threshold_reused": false
+  },
+  "formal_evidence": true,
+  "source_identity": [
+    {
+      "path": "src/se/experiments/subject_vm_sg14_evolved_value_physical_integration_formal_sg55.py",
+      "sha256": "e0c1c19f5e0d24b0c6f3abab83132f4efe0915bfc68a4f81d4aeb31b949b8e52"
+    },
+    {
+      "path": "src/se/experiments/subject_vm_sg14_evolved_value_physical_integration_sg54.py",
+      "sha256": "f4a26cfaaba45ce25b02b51d134a5023488eb67a282cb86269432031407eb266"
+    },
+    {
+      "path": "src/se/experiments/subject_vm_multifact_value_readout_selection_sg14.py",
+      "sha256": "e1836c8f39584c79258257217f5da2620bdb83a3c0642d31f75dcfd7f699b0ef"
+    },
+    {
+      "path": "src/se/experiments/subject_vm_original_thought_attribution_sg38.py",
+      "sha256": "b77df74be4b5871c937d89a14bf9254d2c6f3e06c475b9534959b2ffbddf40d7"
+    },
+    {
+      "path": "src/se/experiments/subject_vm_original_attribution_distributed_boundary_sg44.py",
+      "sha256": "270f837661d10fd9275c1657f7dac4cd35de228bb5aad528f5f23394f1843b99"
+    },
+    {
+      "path": "configs/mvp_short_subject_vm_thought_event_t8_chain_dynamics.json",
+      "sha256": "1ff687d96bffedef865e6ab7d7f6ccad82929c20f8d224d8018befac7a21e95b"
+    },
+    {
+      "path": "studies/d1z_sg14_evolved_value_physical_attribution_integration_formal_sg55_v1/run_formal_resumable_processes.py",
+      "sha256": "918507cdf764d9cfe704385e85a3bb11dff6e53b90c406a3e3bc1e19de064555"
+    },
+    {
+      "path": "studies/d1z_sg14_evolved_value_physical_attribution_integration_sg54_v1/final/sg54_diagnosis.json",
+      "sha256": "406248e6ae2e5b5c207bc0bc84dc583344cead4ee5bfc8b504cf3570db89cf12"
+    },
+    {
+      "path": "studies/d1z_subject_vm_multifact_value_readout_selection_sg14_v1/final/sg14_assessment.json",
+      "sha256": "af2c9c74d459c4e66ac2bc3ea9aebcd0fe48a771a3118cad2fea997539513c05"
+    },
+    {
+      "path": "protocols/targets/subject_vm_multifact_value_readout_selection_sg14_v1.json",
+      "sha256": "917d45db28dc7b615fbee1ff83e8165d1f7bec03ecab640c575c783c1f5af97e"
+    },
+    {
+      "path": "protocols/targets/subject_vm_original_attribution_distributed_boundary_sg44_v1.json",
+      "sha256": "28b4cafbf82aacb6fda0c7f46eb87934802024ae271cdc72331a1f007053b8d4"
+    },
+    {
+      "path": "docs/results/SG54_SG14_RESOURCE0_PHYSICAL_INTEGRATION_DEVELOPMENT.md",
+      "sha256": "804fa401b772285cb9443ddbf691c0122eac42de86446473f5264335d195f81c"
+    },
+    {
+      "path": "docs/迭代/v0.193_SG55_资源价值接回物理归因正式复现.md",
+      "sha256": "e95078c62ab3a091e34b84013021db43da4b31a4ac07ca3321e9e6e5a72bf758"
+    }
+  ],
+  "canonical_sha256": "bf0748d71034c497d1149f67c0782daf369154550932848992ecad219ce5f86f"
+}
