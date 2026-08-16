@@ -52,7 +52,7 @@
 2. **停止继续 SG-52 hidden-proxy rescue。** 不调 context gate、hidden dwell、contest/cost/horizon、learning rate，不再加 candidate/garden/coordinate 筛选。
 3. **SG-53 已冻结为 value-carrier-null integration boundary。** 不改变 SG-38/44 attribution owner：4 个 result-blind identity donor 的固定 `resolution_resource_delta.0` gate 恰好全为0，所以96条 physical treatment没有携带 evolved value；该结果不作为 ThoughtEvent attribution negative。
 4. **SG-55 formal negative 原样冻结。** 不把5/8改写成population-mean replacement formal，不扩大固定8-donor panel，也不挑nonzero/positive donor。8/8 exact-resource0 selection与健康carrier→SG-44 interface说明当前失败owner不是sign selection或ThoughtEvent attribution，而是carrier penetrance不足。
-5. **SG-56 carrier-penetrance mechanistic development 已结果前冻结。** target `3428e680ccb3f9e62fe0a4682261f6b3aa4dd231755da7fb055bc95260583778`；4 fresh sources × intact/write-cut = 8 records，continuous checkpoints固定为240/480/720/960。保持SG-14 world/mutation/learning/selection参数不变，只延长观察窗口；不得把单个checkpoint或partial panel解释为科学结果。
+5. **SG-56 development 已冻结为 cross-generation sign-composition support。** 4/4 fresh source 的960-tick intact positive/descendant-positive prevalence与sign-balance均优于write-cut；总nonzero carrier prevalence不是合法主指标，因为write-cut会累积错误符号carrier。下一步不得继续加horizon或扩大SG-55 donor panel，而应以fresh source为replication unit、全最终population为observer aggregate重新接回SG-44 physical interface。
 6. evolved-value physical integration 关闭前，PRED / GEN / TOPO 继续 PARKED。
 
 ## 6. 类型化任务进度树

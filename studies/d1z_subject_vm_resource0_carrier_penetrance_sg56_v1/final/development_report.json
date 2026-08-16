@@ -1,0 +1,3444 @@
+{
+  "schema": "se-sg56-resource0-carrier-penetrance-development-report-v1",
+  "stage": "SG-56",
+  "status": "DEVELOPMENT-COMPLETE-NO-QUALIFICATION-GATE",
+  "formal_evidence": false,
+  "target_sha256": "3428e680ccb3f9e62fe0a4682261f6b3aa4dd231755da7fb055bc95260583778",
+  "source_count": 4,
+  "record_count": 8,
+  "sources": [
+    {
+      "selection_seed": 2014963162,
+      "mechanism_healthy": true,
+      "intact": {
+        "schema": "se-sg56-resource0-carrier-penetrance-record-v1",
+        "stage": "SG-56",
+        "status": "DEVELOPMENT-RECORD",
+        "formal_evidence": false,
+        "target_sha256": "3428e680ccb3f9e62fe0a4682261f6b3aa4dd231755da7fb055bc95260583778",
+        "selection_seed": 2014963162,
+        "arm": "intact",
+        "resource_budget_exact_every_tick": true,
+        "checkpoints": [
+          {
+            "alive": 42,
+            "generation0_count": 27,
+            "generation0_fraction": 0.6428571428571429,
+            "mean_generation": 0.40476190476190477,
+            "max_generation": 2,
+            "resource0_all": {
+              "count": 42,
+              "positive": 4,
+              "negative": 0,
+              "zero": 38,
+              "positive_fraction_nonzero": 1.0,
+              "mean": 0.49514964648655485,
+              "carrier_prevalence": 0.09523809523809523,
+              "positive_prevalence": 0.09523809523809523,
+              "negative_prevalence": 0.0
+            },
+            "resource0_generation0": {
+              "count": 27,
+              "positive": 0,
+              "negative": 0,
+              "zero": 27,
+              "positive_fraction_nonzero": 0.0,
+              "mean": 0.0,
+              "carrier_prevalence": 0.0,
+              "positive_prevalence": 0.0,
+              "negative_prevalence": 0.0
+            },
+            "resource0_descendants": {
+              "count": 15,
+              "positive": 4,
+              "negative": 0,
+              "zero": 11,
+              "positive_fraction_nonzero": 1.0,
+              "mean": 1.3864190101623535,
+              "carrier_prevalence": 0.26666666666666666,
+              "positive_prevalence": 0.26666666666666666,
+              "negative_prevalence": 0.0
+            },
+            "tick": 240,
+            "neutral_parent_resource0_mutation_supply": {
+              "count": 17,
+              "positive": 4,
+              "negative": 13,
+              "zero": 0,
+              "positive_fraction_nonzero": 0.23529411764705882,
+              "mean": -4.552091535399942,
+              "carrier_prevalence": 1.0,
+              "positive_prevalence": 0.23529411764705882,
+              "negative_prevalence": 0.7647058823529411
+            },
+            "interval_parent_sign_births": {
+              "positive": 0,
+              "negative": 0,
+              "zero": 58
+            },
+            "interval_sign_deaths": {
+              "positive": 0,
+              "negative": 13,
+              "zero": 51
+            },
+            "interval_entity_tick_exposure": {
+              "positive": 878,
+              "negative": 684,
+              "zero": 13570
+            },
+            "interval_parent_sign_birth_rate": {
+              "positive": 0.0,
+              "negative": 0.0,
+              "zero": 0.0042741341193809875
+            },
+            "interval_sign_death_rate": {
+              "positive": 0.0,
+              "negative": 0.019005847953216373,
+              "zero": 0.0037582903463522477
+            },
+            "cumulative_parent_sign_births": {
+              "positive": 0,
+              "negative": 0,
+              "zero": 58
+            },
+            "cumulative_sign_deaths": {
+              "positive": 0,
+              "negative": 13,
+              "zero": 51
+            },
+            "cumulative_entity_tick_exposure": {
+              "positive": 878,
+              "negative": 684,
+              "zero": 13570
+            },
+            "total_births": 58,
+            "total_deaths": 64
+          },
+          {
+            "alive": 31,
+            "generation0_count": 14,
+            "generation0_fraction": 0.45161290322580644,
+            "mean_generation": 0.6451612903225806,
+            "max_generation": 2,
+            "resource0_all": {
+              "count": 31,
+              "positive": 5,
+              "negative": 0,
+              "zero": 26,
+              "positive_fraction_nonzero": 1.0,
+              "mean": 1.0579446823366228,
+              "carrier_prevalence": 0.16129032258064516,
+              "positive_prevalence": 0.16129032258064516,
+              "negative_prevalence": 0.0
+            },
+            "resource0_generation0": {
+              "count": 14,
+              "positive": 0,
+              "negative": 0,
+              "zero": 14,
+              "positive_fraction_nonzero": 0.0,
+              "mean": 0.0,
+              "carrier_prevalence": 0.0,
+              "positive_prevalence": 0.0,
+              "negative_prevalence": 0.0
+            },
+            "resource0_descendants": {
+              "count": 17,
+              "positive": 5,
+              "negative": 0,
+              "zero": 12,
+              "positive_fraction_nonzero": 1.0,
+              "mean": 1.9291932442609,
+              "carrier_prevalence": 0.29411764705882354,
+              "positive_prevalence": 0.29411764705882354,
+              "negative_prevalence": 0.0
+            },
+            "tick": 480,
+            "neutral_parent_resource0_mutation_supply": {
+              "count": 19,
+              "positive": 4,
+              "negative": 15,
+              "zero": 0,
+              "positive_fraction_nonzero": 0.21052631578947367,
+              "mean": -4.602438468682139,
+              "carrier_prevalence": 1.0,
+              "positive_prevalence": 0.21052631578947367,
+              "negative_prevalence": 0.7894736842105263
+            },
+            "interval_parent_sign_births": {
+              "positive": 0,
+              "negative": 0,
+              "zero": 12
+            },
+            "interval_sign_deaths": {
+              "positive": 0,
+              "negative": 2,
+              "zero": 21
+            },
+            "interval_entity_tick_exposure": {
+              "positive": 1010,
+              "negative": 82,
+              "zero": 7249
+            },
+            "interval_parent_sign_birth_rate": {
+              "positive": 0.0,
+              "negative": 0.0,
+              "zero": 0.0016554007449303353
+            },
+            "interval_sign_death_rate": {
+              "positive": 0.0,
+              "negative": 0.024390243902439025,
+              "zero": 0.0028969513036280867
+            },
+            "cumulative_parent_sign_births": {
+              "positive": 0,
+              "negative": 0,
+              "zero": 70
+            },
+            "cumulative_sign_deaths": {
+              "positive": 0,
+              "negative": 15,
+              "zero": 72
+            },
+            "cumulative_entity_tick_exposure": {
+              "positive": 1888,
+              "negative": 766,
+              "zero": 20819
+            },
+            "total_births": 70,
+            "total_deaths": 87
+          },
+          {
+            "alive": 24,
+            "generation0_count": 8,
+            "generation0_fraction": 0.3333333333333333,
+            "mean_generation": 0.7916666666666666,
+            "max_generation": 2,
+            "resource0_all": {
+              "count": 24,
+              "positive": 5,
+              "negative": 0,
+              "zero": 19,
+              "positive_fraction_nonzero": 1.0,
+              "mean": 1.366511881351471,
+              "carrier_prevalence": 0.20833333333333334,
+              "positive_prevalence": 0.20833333333333334,
+              "negative_prevalence": 0.0
+            },
+            "resource0_generation0": {
+              "count": 8,
+              "positive": 0,
+              "negative": 0,
+              "zero": 8,
+              "positive_fraction_nonzero": 0.0,
+              "mean": 0.0,
+              "carrier_prevalence": 0.0,
+              "positive_prevalence": 0.0,
+              "negative_prevalence": 0.0
+            },
+            "resource0_descendants": {
+              "count": 16,
+              "positive": 5,
+              "negative": 0,
+              "zero": 11,
+              "positive_fraction_nonzero": 1.0,
+              "mean": 2.0497678220272064,
+              "carrier_prevalence": 0.3125,
+              "positive_prevalence": 0.3125,
+              "negative_prevalence": 0.0
+            },
+            "tick": 720,
+            "neutral_parent_resource0_mutation_supply": {
+              "count": 19,
+              "positive": 4,
+              "negative": 15,
+              "zero": 0,
+              "positive_fraction_nonzero": 0.21052631578947367,
+              "mean": -4.602438468682139,
+              "carrier_prevalence": 1.0,
+              "positive_prevalence": 0.21052631578947367,
+              "negative_prevalence": 0.7894736842105263
+            },
+            "interval_parent_sign_births": {
+              "positive": 0,
+              "negative": 0,
+              "zero": 3
+            },
+            "interval_sign_deaths": {
+              "positive": 0,
+              "negative": 0,
+              "zero": 10
+            },
+            "interval_entity_tick_exposure": {
+              "positive": 1200,
+              "negative": 0,
+              "zero": 5440
+            },
+            "interval_parent_sign_birth_rate": {
+              "positive": 0.0,
+              "negative": 0.0,
+              "zero": 0.0005514705882352941
+            },
+            "interval_sign_death_rate": {
+              "positive": 0.0,
+              "negative": 0.0,
+              "zero": 0.001838235294117647
+            },
+            "cumulative_parent_sign_births": {
+              "positive": 0,
+              "negative": 0,
+              "zero": 73
+            },
+            "cumulative_sign_deaths": {
+              "positive": 0,
+              "negative": 15,
+              "zero": 82
+            },
+            "cumulative_entity_tick_exposure": {
+              "positive": 3088,
+              "negative": 766,
+              "zero": 26259
+            },
+            "total_births": 73,
+            "total_deaths": 97
+          },
+          {
+            "alive": 19,
+            "generation0_count": 4,
+            "generation0_fraction": 0.21052631578947367,
+            "mean_generation": 1.4210526315789473,
+            "max_generation": 4,
+            "resource0_all": {
+              "count": 19,
+              "positive": 5,
+              "negative": 0,
+              "zero": 14,
+              "positive_fraction_nonzero": 1.0,
+              "mean": 1.7261202711808055,
+              "carrier_prevalence": 0.2631578947368421,
+              "positive_prevalence": 0.2631578947368421,
+              "negative_prevalence": 0.0
+            },
+            "resource0_generation0": {
+              "count": 4,
+              "positive": 0,
+              "negative": 0,
+              "zero": 4,
+              "positive_fraction_nonzero": 0.0,
+              "mean": 0.0,
+              "carrier_prevalence": 0.0,
+              "positive_prevalence": 0.0,
+              "negative_prevalence": 0.0
+            },
+            "resource0_descendants": {
+              "count": 15,
+              "positive": 5,
+              "negative": 0,
+              "zero": 10,
+              "positive_fraction_nonzero": 1.0,
+              "mean": 2.1864190101623535,
+              "carrier_prevalence": 0.3333333333333333,
+              "positive_prevalence": 0.3333333333333333,
+              "negative_prevalence": 0.0
+            },
+            "tick": 960,
+            "neutral_parent_resource0_mutation_supply": {
+              "count": 20,
+              "positive": 4,
+              "negative": 16,
+              "zero": 0,
+              "positive_fraction_nonzero": 0.2,
+              "mean": -4.972316545248032,
+              "carrier_prevalence": 1.0,
+              "positive_prevalence": 0.2,
+              "negative_prevalence": 0.8
+            },
+            "interval_parent_sign_births": {
+              "positive": 0,
+              "negative": 0,
+              "zero": 7
+            },
+            "interval_sign_deaths": {
+              "positive": 0,
+              "negative": 2,
+              "zero": 10
+            },
+            "interval_entity_tick_exposure": {
+              "positive": 1200,
+              "negative": 83,
+              "zero": 4456
+            },
+            "interval_parent_sign_birth_rate": {
+              "positive": 0.0,
+              "negative": 0.0,
+              "zero": 0.0015709156193895871
+            },
+            "interval_sign_death_rate": {
+              "positive": 0.0,
+              "negative": 0.024096385542168676,
+              "zero": 0.002244165170556553
+            },
+            "cumulative_parent_sign_births": {
+              "positive": 0,
+              "negative": 0,
+              "zero": 80
+            },
+            "cumulative_sign_deaths": {
+              "positive": 0,
+              "negative": 17,
+              "zero": 92
+            },
+            "cumulative_entity_tick_exposure": {
+              "positive": 4288,
+              "negative": 849,
+              "zero": 30715
+            },
+            "total_births": 80,
+            "total_deaths": 109
+          }
+        ],
+        "route_audit": {
+          "schema": "se-sg56-resource0-carrier-penetrance-route-audit-v1",
+          "status": "DEVELOPMENT-FROZEN-MECHANISTIC-DIAGNOSIS",
+          "sg55_formal_replaced": false,
+          "sg55_formal_gate_changed": false,
+          "donor_panel_present": false,
+          "physical_attribution_fixture_present": false,
+          "designer_reward_present": false,
+          "outcome_dependent_stop_present": false,
+          "sg14_world_changed": false,
+          "sg14_mutation_changed": false,
+          "sg14_learning_changed": false,
+          "sg14_selection_changed": false,
+          "only_scientific_change": "continuous observation horizon 240 -> 960 with frozen checkpoints",
+          "claim_scope": "resource0 carrier population penetrance / cross-generation expansion mechanism; not evolved-value physical integration qualification"
+        }
+      },
+      "write_cut": {
+        "schema": "se-sg56-resource0-carrier-penetrance-record-v1",
+        "stage": "SG-56",
+        "status": "DEVELOPMENT-RECORD",
+        "formal_evidence": false,
+        "target_sha256": "3428e680ccb3f9e62fe0a4682261f6b3aa4dd231755da7fb055bc95260583778",
+        "selection_seed": 2014963162,
+        "arm": "write-cut",
+        "resource_budget_exact_every_tick": true,
+        "checkpoints": [
+          {
+            "alive": 66,
+            "generation0_count": 32,
+            "generation0_fraction": 0.48484848484848486,
+            "mean_generation": 0.6212121212121212,
+            "max_generation": 3,
+            "resource0_all": {
+              "count": 66,
+              "positive": 9,
+              "negative": 5,
+              "zero": 52,
+              "positive_fraction_nonzero": 0.6428571428571429,
+              "mean": 0.8646773172147346,
+              "carrier_prevalence": 0.21212121212121213,
+              "positive_prevalence": 0.13636363636363635,
+              "negative_prevalence": 0.07575757575757576
+            },
+            "resource0_generation0": {
+              "count": 32,
+              "positive": 0,
+              "negative": 0,
+              "zero": 32,
+              "positive_fraction_nonzero": 0.0,
+              "mean": 0.0,
+              "carrier_prevalence": 0.0,
+              "positive_prevalence": 0.0,
+              "negative_prevalence": 0.0
+            },
+            "resource0_descendants": {
+              "count": 34,
+              "positive": 9,
+              "negative": 5,
+              "zero": 20,
+              "positive_fraction_nonzero": 0.6428571428571429,
+              "mean": 1.6784912628286026,
+              "carrier_prevalence": 0.4117647058823529,
+              "positive_prevalence": 0.2647058823529412,
+              "negative_prevalence": 0.14705882352941177
+            },
+            "tick": 240,
+            "neutral_parent_resource0_mutation_supply": {
+              "count": 19,
+              "positive": 11,
+              "negative": 8,
+              "zero": 0,
+              "positive_fraction_nonzero": 0.5789473684210527,
+              "mean": 1.8962955788562172,
+              "carrier_prevalence": 1.0,
+              "positive_prevalence": 0.5789473684210527,
+              "negative_prevalence": 0.42105263157894735
+            },
+            "interval_parent_sign_births": {
+              "positive": 2,
+              "negative": 1,
+              "zero": 71
+            },
+            "interval_sign_deaths": {
+              "positive": 5,
+              "negative": 6,
+              "zero": 45
+            },
+            "interval_entity_tick_exposure": {
+              "positive": 1699,
+              "negative": 1642,
+              "zero": 15435
+            },
+            "interval_parent_sign_birth_rate": {
+              "positive": 0.0011771630370806356,
+              "negative": 0.0006090133982947625,
+              "zero": 0.00459993521218011
+            },
+            "interval_sign_death_rate": {
+              "positive": 0.002942907592701589,
+              "negative": 0.0036540803897685747,
+              "zero": 0.0029154518950437317
+            },
+            "cumulative_parent_sign_births": {
+              "positive": 2,
+              "negative": 1,
+              "zero": 71
+            },
+            "cumulative_sign_deaths": {
+              "positive": 5,
+              "negative": 6,
+              "zero": 45
+            },
+            "cumulative_entity_tick_exposure": {
+              "positive": 1699,
+              "negative": 1642,
+              "zero": 15435
+            },
+            "total_births": 74,
+            "total_deaths": 56
+          },
+          {
+            "alive": 56,
+            "generation0_count": 13,
+            "generation0_fraction": 0.23214285714285715,
+            "mean_generation": 1.2857142857142858,
+            "max_generation": 4,
+            "resource0_all": {
+              "count": 56,
+              "positive": 9,
+              "negative": 13,
+              "zero": 34,
+              "positive_fraction_nonzero": 0.4090909090909091,
+              "mean": 0.5366340670069414,
+              "carrier_prevalence": 0.39285714285714285,
+              "positive_prevalence": 0.16071428571428573,
+              "negative_prevalence": 0.23214285714285715
+            },
+            "resource0_generation0": {
+              "count": 13,
+              "positive": 0,
+              "negative": 0,
+              "zero": 13,
+              "positive_fraction_nonzero": 0.0,
+              "mean": 0.0,
+              "carrier_prevalence": 0.0,
+              "positive_prevalence": 0.0,
+              "negative_prevalence": 0.0
+            },
+            "resource0_descendants": {
+              "count": 43,
+              "positive": 9,
+              "negative": 13,
+              "zero": 21,
+              "positive_fraction_nonzero": 0.4090909090909091,
+              "mean": 0.6988722733113655,
+              "carrier_prevalence": 0.5116279069767442,
+              "positive_prevalence": 0.20930232558139536,
+              "negative_prevalence": 0.3023255813953488
+            },
+            "tick": 480,
+            "neutral_parent_resource0_mutation_supply": {
+              "count": 27,
+              "positive": 13,
+              "negative": 14,
+              "zero": 0,
+              "positive_fraction_nonzero": 0.48148148148148145,
+              "mean": 0.7618673260289209,
+              "carrier_prevalence": 1.0,
+              "positive_prevalence": 0.48148148148148145,
+              "negative_prevalence": 0.5185185185185185
+            },
+            "interval_parent_sign_births": {
+              "positive": 3,
+              "negative": 4,
+              "zero": 30
+            },
+            "interval_sign_deaths": {
+              "positive": 6,
+              "negative": 3,
+              "zero": 38
+            },
+            "interval_entity_tick_exposure": {
+              "positive": 1813,
+              "negative": 1628,
+              "zero": 10449
+            },
+            "interval_parent_sign_birth_rate": {
+              "positive": 0.001654715940430226,
+              "negative": 0.002457002457002457,
+              "zero": 0.002871088142405972
+            },
+            "interval_sign_death_rate": {
+              "positive": 0.003309431880860452,
+              "negative": 0.0018427518427518428,
+              "zero": 0.0036367116470475643
+            },
+            "cumulative_parent_sign_births": {
+              "positive": 5,
+              "negative": 5,
+              "zero": 101
+            },
+            "cumulative_sign_deaths": {
+              "positive": 11,
+              "negative": 9,
+              "zero": 83
+            },
+            "cumulative_entity_tick_exposure": {
+              "positive": 3512,
+              "negative": 3270,
+              "zero": 25884
+            },
+            "total_births": 111,
+            "total_deaths": 103
+          },
+          {
+            "alive": 44,
+            "generation0_count": 11,
+            "generation0_fraction": 0.25,
+            "mean_generation": 1.4318181818181819,
+            "max_generation": 4,
+            "resource0_all": {
+              "count": 44,
+              "positive": 5,
+              "negative": 15,
+              "zero": 24,
+              "positive_fraction_nonzero": 0.25,
+              "mean": -1.0296021518720821,
+              "carrier_prevalence": 0.45454545454545453,
+              "positive_prevalence": 0.11363636363636363,
+              "negative_prevalence": 0.3409090909090909
+            },
+            "resource0_generation0": {
+              "count": 11,
+              "positive": 0,
+              "negative": 0,
+              "zero": 11,
+              "positive_fraction_nonzero": 0.0,
+              "mean": 0.0,
+              "carrier_prevalence": 0.0,
+              "positive_prevalence": 0.0,
+              "negative_prevalence": 0.0
+            },
+            "resource0_descendants": {
+              "count": 33,
+              "positive": 5,
+              "negative": 15,
+              "zero": 13,
+              "positive_fraction_nonzero": 0.25,
+              "mean": -1.3728028691627763,
+              "carrier_prevalence": 0.6060606060606061,
+              "positive_prevalence": 0.15151515151515152,
+              "negative_prevalence": 0.45454545454545453
+            },
+            "tick": 720,
+            "neutral_parent_resource0_mutation_supply": {
+              "count": 31,
+              "positive": 17,
+              "negative": 14,
+              "zero": 0,
+              "positive_fraction_nonzero": 0.5483870967741935,
+              "mean": 1.6425168066015166,
+              "carrier_prevalence": 1.0,
+              "positive_prevalence": 0.5483870967741935,
+              "negative_prevalence": 0.45161290322580644
+            },
+            "interval_parent_sign_births": {
+              "positive": 2,
+              "negative": 9,
+              "zero": 11
+            },
+            "interval_sign_deaths": {
+              "positive": 9,
+              "negative": 8,
+              "zero": 17
+            },
+            "interval_entity_tick_exposure": {
+              "positive": 1804,
+              "negative": 2916,
+              "zero": 7088
+            },
+            "interval_parent_sign_birth_rate": {
+              "positive": 0.0011086474501108647,
+              "negative": 0.0030864197530864196,
+              "zero": 0.0015519187358916478
+            },
+            "interval_sign_death_rate": {
+              "positive": 0.004988913525498891,
+              "negative": 0.0027434842249657062,
+              "zero": 0.0023984198645598193
+            },
+            "cumulative_parent_sign_births": {
+              "positive": 7,
+              "negative": 14,
+              "zero": 112
+            },
+            "cumulative_sign_deaths": {
+              "positive": 20,
+              "negative": 17,
+              "zero": 100
+            },
+            "cumulative_entity_tick_exposure": {
+              "positive": 5316,
+              "negative": 6186,
+              "zero": 32972
+            },
+            "total_births": 133,
+            "total_deaths": 137
+          },
+          {
+            "alive": 43,
+            "generation0_count": 8,
+            "generation0_fraction": 0.18604651162790697,
+            "mean_generation": 1.6046511627906976,
+            "max_generation": 4,
+            "resource0_all": {
+              "count": 43,
+              "positive": 7,
+              "negative": 13,
+              "zero": 23,
+              "positive_fraction_nonzero": 0.35,
+              "mean": -0.33274680506004845,
+              "carrier_prevalence": 0.46511627906976744,
+              "positive_prevalence": 0.16279069767441862,
+              "negative_prevalence": 0.3023255813953488
+            },
+            "resource0_generation0": {
+              "count": 8,
+              "positive": 0,
+              "negative": 0,
+              "zero": 8,
+              "positive_fraction_nonzero": 0.0,
+              "mean": 0.0,
+              "carrier_prevalence": 0.0,
+              "positive_prevalence": 0.0,
+              "negative_prevalence": 0.0
+            },
+            "resource0_descendants": {
+              "count": 35,
+              "positive": 7,
+              "negative": 13,
+              "zero": 15,
+              "positive_fraction_nonzero": 0.35,
+              "mean": -0.4088032176452024,
+              "carrier_prevalence": 0.5714285714285714,
+              "positive_prevalence": 0.2,
+              "negative_prevalence": 0.37142857142857144
+            },
+            "tick": 960,
+            "neutral_parent_resource0_mutation_supply": {
+              "count": 34,
+              "positive": 19,
+              "negative": 15,
+              "zero": 0,
+              "positive_fraction_nonzero": 0.5588235294117647,
+              "mean": 1.817491371294155,
+              "carrier_prevalence": 1.0,
+              "positive_prevalence": 0.5588235294117647,
+              "negative_prevalence": 0.4411764705882353
+            },
+            "interval_parent_sign_births": {
+              "positive": 2,
+              "negative": 6,
+              "zero": 16
+            },
+            "interval_sign_deaths": {
+              "positive": 3,
+              "negative": 8,
+              "zero": 14
+            },
+            "interval_entity_tick_exposure": {
+              "positive": 1597,
+              "negative": 3453,
+              "zero": 6713
+            },
+            "interval_parent_sign_birth_rate": {
+              "positive": 0.0012523481527864746,
+              "negative": 0.0017376194613379669,
+              "zero": 0.0023834351258751676
+            },
+            "interval_sign_death_rate": {
+              "positive": 0.001878522229179712,
+              "negative": 0.0023168259484506225,
+              "zero": 0.0020855057351407717
+            },
+            "cumulative_parent_sign_births": {
+              "positive": 9,
+              "negative": 20,
+              "zero": 128
+            },
+            "cumulative_sign_deaths": {
+              "positive": 23,
+              "negative": 25,
+              "zero": 114
+            },
+            "cumulative_entity_tick_exposure": {
+              "positive": 6913,
+              "negative": 9639,
+              "zero": 39685
+            },
+            "total_births": 157,
+            "total_deaths": 162
+          }
+        ],
+        "route_audit": {
+          "schema": "se-sg56-resource0-carrier-penetrance-route-audit-v1",
+          "status": "DEVELOPMENT-FROZEN-MECHANISTIC-DIAGNOSIS",
+          "sg55_formal_replaced": false,
+          "sg55_formal_gate_changed": false,
+          "donor_panel_present": false,
+          "physical_attribution_fixture_present": false,
+          "designer_reward_present": false,
+          "outcome_dependent_stop_present": false,
+          "sg14_world_changed": false,
+          "sg14_mutation_changed": false,
+          "sg14_learning_changed": false,
+          "sg14_selection_changed": false,
+          "only_scientific_change": "continuous observation horizon 240 -> 960 with frozen checkpoints",
+          "claim_scope": "resource0 carrier population penetrance / cross-generation expansion mechanism; not evolved-value physical integration qualification"
+        }
+      },
+      "checkpoint_contrasts": [
+        {
+          "tick": 240,
+          "generation0_fraction_intact_minus_cut": 0.15800865800865804,
+          "resource0_positive_prevalence_intact_minus_cut": -0.04112554112554112,
+          "resource0_carrier_prevalence_intact_minus_cut": -0.1168831168831169,
+          "descendant_positive_prevalence_intact_minus_cut": 0.0019607843137254832,
+          "resource0_mean_intact_minus_cut": -0.36952767072817977,
+          "positive_parent_birth_rate_intact_minus_cut": -0.0011771630370806356,
+          "zero_parent_birth_rate_intact_minus_cut": -0.00032580109279912225
+        },
+        {
+          "tick": 480,
+          "generation0_fraction_intact_minus_cut": 0.2194700460829493,
+          "resource0_positive_prevalence_intact_minus_cut": 0.0005760368663594306,
+          "resource0_carrier_prevalence_intact_minus_cut": -0.2315668202764977,
+          "descendant_positive_prevalence_intact_minus_cut": 0.08481532147742818,
+          "resource0_mean_intact_minus_cut": 0.5213106153296814,
+          "positive_parent_birth_rate_intact_minus_cut": -0.001654715940430226,
+          "zero_parent_birth_rate_intact_minus_cut": -0.0012156873974756366
+        },
+        {
+          "tick": 720,
+          "generation0_fraction_intact_minus_cut": 0.08333333333333331,
+          "resource0_positive_prevalence_intact_minus_cut": 0.09469696969696971,
+          "resource0_carrier_prevalence_intact_minus_cut": -0.2462121212121212,
+          "descendant_positive_prevalence_intact_minus_cut": 0.16098484848484848,
+          "resource0_mean_intact_minus_cut": 2.396114033223553,
+          "positive_parent_birth_rate_intact_minus_cut": -0.0011086474501108647,
+          "zero_parent_birth_rate_intact_minus_cut": -0.0010004481476563536
+        },
+        {
+          "tick": 960,
+          "generation0_fraction_intact_minus_cut": 0.0244798041615667,
+          "resource0_positive_prevalence_intact_minus_cut": 0.10036719706242347,
+          "resource0_carrier_prevalence_intact_minus_cut": -0.20195838433292534,
+          "descendant_positive_prevalence_intact_minus_cut": 0.1333333333333333,
+          "resource0_mean_intact_minus_cut": 2.058867076240854,
+          "positive_parent_birth_rate_intact_minus_cut": -0.0012523481527864746,
+          "zero_parent_birth_rate_intact_minus_cut": -0.0008125195064855805
+        }
+      ]
+    },
+    {
+      "selection_seed": 501501621,
+      "mechanism_healthy": true,
+      "intact": {
+        "schema": "se-sg56-resource0-carrier-penetrance-record-v1",
+        "stage": "SG-56",
+        "status": "DEVELOPMENT-RECORD",
+        "formal_evidence": false,
+        "target_sha256": "3428e680ccb3f9e62fe0a4682261f6b3aa4dd231755da7fb055bc95260583778",
+        "selection_seed": 501501621,
+        "arm": "intact",
+        "resource_budget_exact_every_tick": true,
+        "checkpoints": [
+          {
+            "alive": 32,
+            "generation0_count": 7,
+            "generation0_fraction": 0.21875,
+            "mean_generation": 1.21875,
+            "max_generation": 3,
+            "resource0_all": {
+              "count": 32,
+              "positive": 12,
+              "negative": 0,
+              "zero": 20,
+              "positive_fraction_nonzero": 1.0,
+              "mean": 3.573615998029709,
+              "carrier_prevalence": 0.375,
+              "positive_prevalence": 0.375,
+              "negative_prevalence": 0.0
+            },
+            "resource0_generation0": {
+              "count": 7,
+              "positive": 0,
+              "negative": 0,
+              "zero": 7,
+              "positive_fraction_nonzero": 0.0,
+              "mean": 0.0,
+              "carrier_prevalence": 0.0,
+              "positive_prevalence": 0.0,
+              "negative_prevalence": 0.0
+            },
+            "resource0_descendants": {
+              "count": 25,
+              "positive": 12,
+              "negative": 0,
+              "zero": 13,
+              "positive_fraction_nonzero": 1.0,
+              "mean": 4.5742284774780275,
+              "carrier_prevalence": 0.48,
+              "positive_prevalence": 0.48,
+              "negative_prevalence": 0.0
+            },
+            "tick": 240,
+            "neutral_parent_resource0_mutation_supply": {
+              "count": 9,
+              "positive": 6,
+              "negative": 3,
+              "zero": 0,
+              "positive_fraction_nonzero": 0.6666666666666666,
+              "mean": 3.6953243414560952,
+              "carrier_prevalence": 1.0,
+              "positive_prevalence": 0.6666666666666666,
+              "negative_prevalence": 0.3333333333333333
+            },
+            "interval_parent_sign_births": {
+              "positive": 4,
+              "negative": 0,
+              "zero": 54
+            },
+            "interval_sign_deaths": {
+              "positive": 0,
+              "negative": 4,
+              "zero": 70
+            },
+            "interval_entity_tick_exposure": {
+              "positive": 1940,
+              "negative": 177,
+              "zero": 11638
+            },
+            "interval_parent_sign_birth_rate": {
+              "positive": 0.002061855670103093,
+              "negative": 0.0,
+              "zero": 0.004639972503866644
+            },
+            "interval_sign_death_rate": {
+              "positive": 0.0,
+              "negative": 0.022598870056497175,
+              "zero": 0.006014779171678982
+            },
+            "cumulative_parent_sign_births": {
+              "positive": 4,
+              "negative": 0,
+              "zero": 54
+            },
+            "cumulative_sign_deaths": {
+              "positive": 0,
+              "negative": 4,
+              "zero": 70
+            },
+            "cumulative_entity_tick_exposure": {
+              "positive": 1940,
+              "negative": 177,
+              "zero": 11638
+            },
+            "total_births": 58,
+            "total_deaths": 74
+          },
+          {
+            "alive": 25,
+            "generation0_count": 0,
+            "generation0_fraction": 0.0,
+            "mean_generation": 1.84,
+            "max_generation": 4,
+            "resource0_all": {
+              "count": 25,
+              "positive": 14,
+              "negative": 0,
+              "zero": 11,
+              "positive_fraction_nonzero": 1.0,
+              "mean": 5.5342284774780275,
+              "carrier_prevalence": 0.56,
+              "positive_prevalence": 0.56,
+              "negative_prevalence": 0.0
+            },
+            "resource0_generation0": {
+              "count": 0,
+              "positive": 0,
+              "negative": 0,
+              "zero": 0,
+              "positive_fraction_nonzero": 0.0,
+              "mean": 0.0,
+              "carrier_prevalence": 0.0,
+              "positive_prevalence": 0.0,
+              "negative_prevalence": 0.0
+            },
+            "resource0_descendants": {
+              "count": 25,
+              "positive": 14,
+              "negative": 0,
+              "zero": 11,
+              "positive_fraction_nonzero": 1.0,
+              "mean": 5.5342284774780275,
+              "carrier_prevalence": 0.56,
+              "positive_prevalence": 0.56,
+              "negative_prevalence": 0.0
+            },
+            "tick": 480,
+            "neutral_parent_resource0_mutation_supply": {
+              "count": 9,
+              "positive": 6,
+              "negative": 3,
+              "zero": 0,
+              "positive_fraction_nonzero": 0.6666666666666666,
+              "mean": 3.6953243414560952,
+              "carrier_prevalence": 1.0,
+              "positive_prevalence": 0.6666666666666666,
+              "negative_prevalence": 0.3333333333333333
+            },
+            "interval_parent_sign_births": {
+              "positive": 2,
+              "negative": 0,
+              "zero": 2
+            },
+            "interval_sign_deaths": {
+              "positive": 0,
+              "negative": 0,
+              "zero": 11
+            },
+            "interval_entity_tick_exposure": {
+              "positive": 3087,
+              "negative": 0,
+              "zero": 3315
+            },
+            "interval_parent_sign_birth_rate": {
+              "positive": 0.0006478781988986071,
+              "negative": 0.0,
+              "zero": 0.0006033182503770739
+            },
+            "interval_sign_death_rate": {
+              "positive": 0.0,
+              "negative": 0.0,
+              "zero": 0.0033182503770739064
+            },
+            "cumulative_parent_sign_births": {
+              "positive": 6,
+              "negative": 0,
+              "zero": 56
+            },
+            "cumulative_sign_deaths": {
+              "positive": 0,
+              "negative": 4,
+              "zero": 81
+            },
+            "cumulative_entity_tick_exposure": {
+              "positive": 5027,
+              "negative": 177,
+              "zero": 14953
+            },
+            "total_births": 62,
+            "total_deaths": 85
+          },
+          {
+            "alive": 28,
+            "generation0_count": 0,
+            "generation0_fraction": 0.0,
+            "mean_generation": 2.0,
+            "max_generation": 4,
+            "resource0_all": {
+              "count": 28,
+              "positive": 16,
+              "negative": 0,
+              "zero": 12,
+              "positive_fraction_nonzero": 1.0,
+              "mean": 5.476675748825073,
+              "carrier_prevalence": 0.5714285714285714,
+              "positive_prevalence": 0.5714285714285714,
+              "negative_prevalence": 0.0
+            },
+            "resource0_generation0": {
+              "count": 0,
+              "positive": 0,
+              "negative": 0,
+              "zero": 0,
+              "positive_fraction_nonzero": 0.0,
+              "mean": 0.0,
+              "carrier_prevalence": 0.0,
+              "positive_prevalence": 0.0,
+              "negative_prevalence": 0.0
+            },
+            "resource0_descendants": {
+              "count": 28,
+              "positive": 16,
+              "negative": 0,
+              "zero": 12,
+              "positive_fraction_nonzero": 1.0,
+              "mean": 5.476675748825073,
+              "carrier_prevalence": 0.5714285714285714,
+              "positive_prevalence": 0.5714285714285714,
+              "negative_prevalence": 0.0
+            },
+            "tick": 720,
+            "neutral_parent_resource0_mutation_supply": {
+              "count": 9,
+              "positive": 6,
+              "negative": 3,
+              "zero": 0,
+              "positive_fraction_nonzero": 0.6666666666666666,
+              "mean": 3.6953243414560952,
+              "carrier_prevalence": 1.0,
+              "positive_prevalence": 0.6666666666666666,
+              "negative_prevalence": 0.3333333333333333
+            },
+            "interval_parent_sign_births": {
+              "positive": 3,
+              "negative": 0,
+              "zero": 1
+            },
+            "interval_sign_deaths": {
+              "positive": 1,
+              "negative": 0,
+              "zero": 0
+            },
+            "interval_entity_tick_exposure": {
+              "positive": 3774,
+              "negative": 0,
+              "zero": 2871
+            },
+            "interval_parent_sign_birth_rate": {
+              "positive": 0.000794912559618442,
+              "negative": 0.0,
+              "zero": 0.00034831069313827936
+            },
+            "interval_sign_death_rate": {
+              "positive": 0.00026497085320614734,
+              "negative": 0.0,
+              "zero": 0.0
+            },
+            "cumulative_parent_sign_births": {
+              "positive": 9,
+              "negative": 0,
+              "zero": 57
+            },
+            "cumulative_sign_deaths": {
+              "positive": 1,
+              "negative": 4,
+              "zero": 81
+            },
+            "cumulative_entity_tick_exposure": {
+              "positive": 8801,
+              "negative": 177,
+              "zero": 17824
+            },
+            "total_births": 66,
+            "total_deaths": 86
+          },
+          {
+            "alive": 31,
+            "generation0_count": 0,
+            "generation0_fraction": 0.0,
+            "mean_generation": 2.064516129032258,
+            "max_generation": 4,
+            "resource0_all": {
+              "count": 31,
+              "positive": 18,
+              "negative": 0,
+              "zero": 13,
+              "positive_fraction_nonzero": 1.0,
+              "mean": 5.697590089613391,
+              "carrier_prevalence": 0.5806451612903226,
+              "positive_prevalence": 0.5806451612903226,
+              "negative_prevalence": 0.0
+            },
+            "resource0_generation0": {
+              "count": 0,
+              "positive": 0,
+              "negative": 0,
+              "zero": 0,
+              "positive_fraction_nonzero": 0.0,
+              "mean": 0.0,
+              "carrier_prevalence": 0.0,
+              "positive_prevalence": 0.0,
+              "negative_prevalence": 0.0
+            },
+            "resource0_descendants": {
+              "count": 31,
+              "positive": 18,
+              "negative": 0,
+              "zero": 13,
+              "positive_fraction_nonzero": 1.0,
+              "mean": 5.697590089613391,
+              "carrier_prevalence": 0.5806451612903226,
+              "positive_prevalence": 0.5806451612903226,
+              "negative_prevalence": 0.0
+            },
+            "tick": 960,
+            "neutral_parent_resource0_mutation_supply": {
+              "count": 9,
+              "positive": 6,
+              "negative": 3,
+              "zero": 0,
+              "positive_fraction_nonzero": 0.6666666666666666,
+              "mean": 3.6953243414560952,
+              "carrier_prevalence": 1.0,
+              "positive_prevalence": 0.6666666666666666,
+              "negative_prevalence": 0.3333333333333333
+            },
+            "interval_parent_sign_births": {
+              "positive": 2,
+              "negative": 0,
+              "zero": 2
+            },
+            "interval_sign_deaths": {
+              "positive": 0,
+              "negative": 1,
+              "zero": 0
+            },
+            "interval_entity_tick_exposure": {
+              "positive": 4158,
+              "negative": 30,
+              "zero": 2886
+            },
+            "interval_parent_sign_birth_rate": {
+              "positive": 0.000481000481000481,
+              "negative": 0.0,
+              "zero": 0.000693000693000693
+            },
+            "interval_sign_death_rate": {
+              "positive": 0.0,
+              "negative": 0.03333333333333333,
+              "zero": 0.0
+            },
+            "cumulative_parent_sign_births": {
+              "positive": 11,
+              "negative": 0,
+              "zero": 59
+            },
+            "cumulative_sign_deaths": {
+              "positive": 1,
+              "negative": 5,
+              "zero": 81
+            },
+            "cumulative_entity_tick_exposure": {
+              "positive": 12959,
+              "negative": 207,
+              "zero": 20710
+            },
+            "total_births": 70,
+            "total_deaths": 87
+          }
+        ],
+        "route_audit": {
+          "schema": "se-sg56-resource0-carrier-penetrance-route-audit-v1",
+          "status": "DEVELOPMENT-FROZEN-MECHANISTIC-DIAGNOSIS",
+          "sg55_formal_replaced": false,
+          "sg55_formal_gate_changed": false,
+          "donor_panel_present": false,
+          "physical_attribution_fixture_present": false,
+          "designer_reward_present": false,
+          "outcome_dependent_stop_present": false,
+          "sg14_world_changed": false,
+          "sg14_mutation_changed": false,
+          "sg14_learning_changed": false,
+          "sg14_selection_changed": false,
+          "only_scientific_change": "continuous observation horizon 240 -> 960 with frozen checkpoints",
+          "claim_scope": "resource0 carrier population penetrance / cross-generation expansion mechanism; not evolved-value physical integration qualification"
+        }
+      },
+      "write_cut": {
+        "schema": "se-sg56-resource0-carrier-penetrance-record-v1",
+        "stage": "SG-56",
+        "status": "DEVELOPMENT-RECORD",
+        "formal_evidence": false,
+        "target_sha256": "3428e680ccb3f9e62fe0a4682261f6b3aa4dd231755da7fb055bc95260583778",
+        "selection_seed": 501501621,
+        "arm": "write-cut",
+        "resource_budget_exact_every_tick": true,
+        "checkpoints": [
+          {
+            "alive": 68,
+            "generation0_count": 32,
+            "generation0_fraction": 0.47058823529411764,
+            "mean_generation": 0.6176470588235294,
+            "max_generation": 2,
+            "resource0_all": {
+              "count": 68,
+              "positive": 7,
+              "negative": 2,
+              "zero": 59,
+              "positive_fraction_nonzero": 0.7777777777777778,
+              "mean": 0.6269320565111497,
+              "carrier_prevalence": 0.1323529411764706,
+              "positive_prevalence": 0.10294117647058823,
+              "negative_prevalence": 0.029411764705882353
+            },
+            "resource0_generation0": {
+              "count": 32,
+              "positive": 0,
+              "negative": 0,
+              "zero": 32,
+              "positive_fraction_nonzero": 0.0,
+              "mean": 0.0,
+              "carrier_prevalence": 0.0,
+              "positive_prevalence": 0.0,
+              "negative_prevalence": 0.0
+            },
+            "resource0_descendants": {
+              "count": 36,
+              "positive": 7,
+              "negative": 2,
+              "zero": 27,
+              "positive_fraction_nonzero": 0.7777777777777778,
+              "mean": 1.1842049956321716,
+              "carrier_prevalence": 0.25,
+              "positive_prevalence": 0.19444444444444445,
+              "negative_prevalence": 0.05555555555555555
+            },
+            "tick": 240,
+            "neutral_parent_resource0_mutation_supply": {
+              "count": 16,
+              "positive": 9,
+              "negative": 7,
+              "zero": 0,
+              "positive_fraction_nonzero": 0.5625,
+              "mean": 1.6980408588424325,
+              "carrier_prevalence": 1.0,
+              "positive_prevalence": 0.5625,
+              "negative_prevalence": 0.4375
+            },
+            "interval_parent_sign_births": {
+              "positive": 0,
+              "negative": 0,
+              "zero": 66
+            },
+            "interval_sign_deaths": {
+              "positive": 3,
+              "negative": 5,
+              "zero": 38
+            },
+            "interval_entity_tick_exposure": {
+              "positive": 1217,
+              "negative": 774,
+              "zero": 17175
+            },
+            "interval_parent_sign_birth_rate": {
+              "positive": 0.0,
+              "negative": 0.0,
+              "zero": 0.0038427947598253277
+            },
+            "interval_sign_death_rate": {
+              "positive": 0.0024650780608052587,
+              "negative": 0.006459948320413436,
+              "zero": 0.002212518195050946
+            },
+            "cumulative_parent_sign_births": {
+              "positive": 0,
+              "negative": 0,
+              "zero": 66
+            },
+            "cumulative_sign_deaths": {
+              "positive": 3,
+              "negative": 5,
+              "zero": 38
+            },
+            "cumulative_entity_tick_exposure": {
+              "positive": 1217,
+              "negative": 774,
+              "zero": 17175
+            },
+            "total_births": 66,
+            "total_deaths": 46
+          },
+          {
+            "alive": 57,
+            "generation0_count": 16,
+            "generation0_fraction": 0.2807017543859649,
+            "mean_generation": 0.9649122807017544,
+            "max_generation": 2,
+            "resource0_all": {
+              "count": 57,
+              "positive": 9,
+              "negative": 1,
+              "zero": 47,
+              "positive_fraction_nonzero": 0.9,
+              "mean": 1.0107914178648538,
+              "carrier_prevalence": 0.17543859649122806,
+              "positive_prevalence": 0.15789473684210525,
+              "negative_prevalence": 0.017543859649122806
+            },
+            "resource0_generation0": {
+              "count": 16,
+              "positive": 0,
+              "negative": 0,
+              "zero": 16,
+              "positive_fraction_nonzero": 0.0,
+              "mean": 0.0,
+              "carrier_prevalence": 0.0,
+              "positive_prevalence": 0.0,
+              "negative_prevalence": 0.0
+            },
+            "resource0_descendants": {
+              "count": 41,
+              "positive": 9,
+              "negative": 1,
+              "zero": 31,
+              "positive_fraction_nonzero": 0.9,
+              "mean": 1.4052466053243091,
+              "carrier_prevalence": 0.24390243902439024,
+              "positive_prevalence": 0.21951219512195122,
+              "negative_prevalence": 0.024390243902439025
+            },
+            "tick": 480,
+            "neutral_parent_resource0_mutation_supply": {
+              "count": 22,
+              "positive": 15,
+              "negative": 7,
+              "zero": 0,
+              "positive_fraction_nonzero": 0.6818181818181818,
+              "mean": 3.9384351325306026,
+              "carrier_prevalence": 1.0,
+              "positive_prevalence": 0.6818181818181818,
+              "negative_prevalence": 0.3181818181818182
+            },
+            "interval_parent_sign_births": {
+              "positive": 2,
+              "negative": 1,
+              "zero": 28
+            },
+            "interval_sign_deaths": {
+              "positive": 7,
+              "negative": 1,
+              "zero": 34
+            },
+            "interval_entity_tick_exposure": {
+              "positive": 1806,
+              "negative": 426,
+              "zero": 12067
+            },
+            "interval_parent_sign_birth_rate": {
+              "positive": 0.0011074197120708748,
+              "negative": 0.002347417840375587,
+              "zero": 0.0023203778901135326
+            },
+            "interval_sign_death_rate": {
+              "positive": 0.003875968992248062,
+              "negative": 0.002347417840375587,
+              "zero": 0.00281760172370929
+            },
+            "cumulative_parent_sign_births": {
+              "positive": 2,
+              "negative": 1,
+              "zero": 94
+            },
+            "cumulative_sign_deaths": {
+              "positive": 10,
+              "negative": 6,
+              "zero": 72
+            },
+            "cumulative_entity_tick_exposure": {
+              "positive": 3023,
+              "negative": 1200,
+              "zero": 29242
+            },
+            "total_births": 97,
+            "total_deaths": 88
+          },
+          {
+            "alive": 39,
+            "generation0_count": 8,
+            "generation0_fraction": 0.20512820512820512,
+            "mean_generation": 1.1025641025641026,
+            "max_generation": 3,
+            "resource0_all": {
+              "count": 39,
+              "positive": 10,
+              "negative": 2,
+              "zero": 27,
+              "positive_fraction_nonzero": 0.8333333333333334,
+              "mean": 1.689741597821315,
+              "carrier_prevalence": 0.3076923076923077,
+              "positive_prevalence": 0.2564102564102564,
+              "negative_prevalence": 0.05128205128205128
+            },
+            "resource0_generation0": {
+              "count": 8,
+              "positive": 0,
+              "negative": 0,
+              "zero": 8,
+              "positive_fraction_nonzero": 0.0,
+              "mean": 0.0,
+              "carrier_prevalence": 0.0,
+              "positive_prevalence": 0.0,
+              "negative_prevalence": 0.0
+            },
+            "resource0_descendants": {
+              "count": 31,
+              "positive": 10,
+              "negative": 2,
+              "zero": 19,
+              "positive_fraction_nonzero": 0.8333333333333334,
+              "mean": 2.1258039456461706,
+              "carrier_prevalence": 0.3870967741935484,
+              "positive_prevalence": 0.3225806451612903,
+              "negative_prevalence": 0.06451612903225806
+            },
+            "tick": 720,
+            "neutral_parent_resource0_mutation_supply": {
+              "count": 28,
+              "positive": 18,
+              "negative": 10,
+              "zero": 0,
+              "positive_fraction_nonzero": 0.6428571428571429,
+              "mean": 3.15578047771539,
+              "carrier_prevalence": 1.0,
+              "positive_prevalence": 0.6428571428571429,
+              "negative_prevalence": 0.35714285714285715
+            },
+            "interval_parent_sign_births": {
+              "positive": 1,
+              "negative": 0,
+              "zero": 14
+            },
+            "interval_sign_deaths": {
+              "positive": 4,
+              "negative": 2,
+              "zero": 27
+            },
+            "interval_entity_tick_exposure": {
+              "positive": 2024,
+              "negative": 622,
+              "zero": 8408
+            },
+            "interval_parent_sign_birth_rate": {
+              "positive": 0.0004940711462450593,
+              "negative": 0.0,
+              "zero": 0.001665080875356803
+            },
+            "interval_sign_death_rate": {
+              "positive": 0.001976284584980237,
+              "negative": 0.003215434083601286,
+              "zero": 0.0032112274024738343
+            },
+            "cumulative_parent_sign_births": {
+              "positive": 3,
+              "negative": 1,
+              "zero": 108
+            },
+            "cumulative_sign_deaths": {
+              "positive": 14,
+              "negative": 8,
+              "zero": 99
+            },
+            "cumulative_entity_tick_exposure": {
+              "positive": 5047,
+              "negative": 1822,
+              "zero": 37650
+            },
+            "total_births": 112,
+            "total_deaths": 121
+          },
+          {
+            "alive": 42,
+            "generation0_count": 7,
+            "generation0_fraction": 0.16666666666666666,
+            "mean_generation": 1.2857142857142858,
+            "max_generation": 3,
+            "resource0_all": {
+              "count": 42,
+              "positive": 12,
+              "negative": 6,
+              "zero": 24,
+              "positive_fraction_nonzero": 0.6666666666666666,
+              "mean": 1.9453308014642625,
+              "carrier_prevalence": 0.42857142857142855,
+              "positive_prevalence": 0.2857142857142857,
+              "negative_prevalence": 0.14285714285714285
+            },
+            "resource0_generation0": {
+              "count": 7,
+              "positive": 0,
+              "negative": 0,
+              "zero": 7,
+              "positive_fraction_nonzero": 0.0,
+              "mean": 0.0,
+              "carrier_prevalence": 0.0,
+              "positive_prevalence": 0.0,
+              "negative_prevalence": 0.0
+            },
+            "resource0_descendants": {
+              "count": 35,
+              "positive": 12,
+              "negative": 6,
+              "zero": 17,
+              "positive_fraction_nonzero": 0.6666666666666666,
+              "mean": 2.3343969617571148,
+              "carrier_prevalence": 0.5142857142857142,
+              "positive_prevalence": 0.34285714285714286,
+              "negative_prevalence": 0.17142857142857143
+            },
+            "tick": 960,
+            "neutral_parent_resource0_mutation_supply": {
+              "count": 30,
+              "positive": 18,
+              "negative": 12,
+              "zero": 0,
+              "positive_fraction_nonzero": 0.6,
+              "mean": 2.6458402956525484,
+              "carrier_prevalence": 1.0,
+              "positive_prevalence": 0.6,
+              "negative_prevalence": 0.4
+            },
+            "interval_parent_sign_births": {
+              "positive": 3,
+              "negative": 3,
+              "zero": 10
+            },
+            "interval_sign_deaths": {
+              "positive": 3,
+              "negative": 1,
+              "zero": 9
+            },
+            "interval_entity_tick_exposure": {
+              "positive": 2475,
+              "negative": 1272,
+              "zero": 6240
+            },
+            "interval_parent_sign_birth_rate": {
+              "positive": 0.0012121212121212121,
+              "negative": 0.0023584905660377358,
+              "zero": 0.0016025641025641025
+            },
+            "interval_sign_death_rate": {
+              "positive": 0.0012121212121212121,
+              "negative": 0.0007861635220125787,
+              "zero": 0.0014423076923076924
+            },
+            "cumulative_parent_sign_births": {
+              "positive": 6,
+              "negative": 4,
+              "zero": 118
+            },
+            "cumulative_sign_deaths": {
+              "positive": 17,
+              "negative": 9,
+              "zero": 108
+            },
+            "cumulative_entity_tick_exposure": {
+              "positive": 7522,
+              "negative": 3094,
+              "zero": 43890
+            },
+            "total_births": 128,
+            "total_deaths": 134
+          }
+        ],
+        "route_audit": {
+          "schema": "se-sg56-resource0-carrier-penetrance-route-audit-v1",
+          "status": "DEVELOPMENT-FROZEN-MECHANISTIC-DIAGNOSIS",
+          "sg55_formal_replaced": false,
+          "sg55_formal_gate_changed": false,
+          "donor_panel_present": false,
+          "physical_attribution_fixture_present": false,
+          "designer_reward_present": false,
+          "outcome_dependent_stop_present": false,
+          "sg14_world_changed": false,
+          "sg14_mutation_changed": false,
+          "sg14_learning_changed": false,
+          "sg14_selection_changed": false,
+          "only_scientific_change": "continuous observation horizon 240 -> 960 with frozen checkpoints",
+          "claim_scope": "resource0 carrier population penetrance / cross-generation expansion mechanism; not evolved-value physical integration qualification"
+        }
+      },
+      "checkpoint_contrasts": [
+        {
+          "tick": 240,
+          "generation0_fraction_intact_minus_cut": -0.25183823529411764,
+          "resource0_positive_prevalence_intact_minus_cut": 0.2720588235294118,
+          "resource0_carrier_prevalence_intact_minus_cut": 0.2426470588235294,
+          "descendant_positive_prevalence_intact_minus_cut": 0.28555555555555556,
+          "resource0_mean_intact_minus_cut": 2.9466839415185593,
+          "positive_parent_birth_rate_intact_minus_cut": 0.002061855670103093,
+          "zero_parent_birth_rate_intact_minus_cut": 0.000797177744041316
+        },
+        {
+          "tick": 480,
+          "generation0_fraction_intact_minus_cut": -0.2807017543859649,
+          "resource0_positive_prevalence_intact_minus_cut": 0.4021052631578948,
+          "resource0_carrier_prevalence_intact_minus_cut": 0.384561403508772,
+          "descendant_positive_prevalence_intact_minus_cut": 0.34048780487804886,
+          "resource0_mean_intact_minus_cut": 4.523437059613173,
+          "positive_parent_birth_rate_intact_minus_cut": -0.00045954151317226775,
+          "zero_parent_birth_rate_intact_minus_cut": -0.0017170596397364586
+        },
+        {
+          "tick": 720,
+          "generation0_fraction_intact_minus_cut": -0.20512820512820512,
+          "resource0_positive_prevalence_intact_minus_cut": 0.315018315018315,
+          "resource0_carrier_prevalence_intact_minus_cut": 0.2637362637362637,
+          "descendant_positive_prevalence_intact_minus_cut": 0.24884792626728108,
+          "resource0_mean_intact_minus_cut": 3.7869341510037584,
+          "positive_parent_birth_rate_intact_minus_cut": 0.00030084141337338277,
+          "zero_parent_birth_rate_intact_minus_cut": -0.0013167701822185238
+        },
+        {
+          "tick": 960,
+          "generation0_fraction_intact_minus_cut": -0.16666666666666666,
+          "resource0_positive_prevalence_intact_minus_cut": 0.2949308755760369,
+          "resource0_carrier_prevalence_intact_minus_cut": 0.15207373271889407,
+          "descendant_positive_prevalence_intact_minus_cut": 0.23778801843317976,
+          "resource0_mean_intact_minus_cut": 3.752259288149129,
+          "positive_parent_birth_rate_intact_minus_cut": -0.000731120731120731,
+          "zero_parent_birth_rate_intact_minus_cut": -0.0009095634095634095
+        }
+      ]
+    },
+    {
+      "selection_seed": 740840817,
+      "mechanism_healthy": true,
+      "intact": {
+        "schema": "se-sg56-resource0-carrier-penetrance-record-v1",
+        "stage": "SG-56",
+        "status": "DEVELOPMENT-RECORD",
+        "formal_evidence": false,
+        "target_sha256": "3428e680ccb3f9e62fe0a4682261f6b3aa4dd231755da7fb055bc95260583778",
+        "selection_seed": 740840817,
+        "arm": "intact",
+        "resource_budget_exact_every_tick": true,
+        "checkpoints": [
+          {
+            "alive": 25,
+            "generation0_count": 10,
+            "generation0_fraction": 0.4,
+            "mean_generation": 0.64,
+            "max_generation": 2,
+            "resource0_all": {
+              "count": 25,
+              "positive": 7,
+              "negative": 0,
+              "zero": 18,
+              "positive_fraction_nonzero": 1.0,
+              "mean": 1.0236110818386077,
+              "carrier_prevalence": 0.28,
+              "positive_prevalence": 0.28,
+              "negative_prevalence": 0.0
+            },
+            "resource0_generation0": {
+              "count": 10,
+              "positive": 0,
+              "negative": 0,
+              "zero": 10,
+              "positive_fraction_nonzero": 0.0,
+              "mean": 0.0,
+              "carrier_prevalence": 0.0,
+              "positive_prevalence": 0.0,
+              "negative_prevalence": 0.0
+            },
+            "resource0_descendants": {
+              "count": 15,
+              "positive": 7,
+              "negative": 0,
+              "zero": 8,
+              "positive_fraction_nonzero": 1.0,
+              "mean": 1.706018469731013,
+              "carrier_prevalence": 0.4666666666666667,
+              "positive_prevalence": 0.4666666666666667,
+              "negative_prevalence": 0.0
+            },
+            "tick": 240,
+            "neutral_parent_resource0_mutation_supply": {
+              "count": 14,
+              "positive": 7,
+              "negative": 7,
+              "zero": 0,
+              "positive_fraction_nonzero": 0.5,
+              "mean": -2.5388358597244536,
+              "carrier_prevalence": 1.0,
+              "positive_prevalence": 0.5,
+              "negative_prevalence": 0.5
+            },
+            "interval_parent_sign_births": {
+              "positive": 0,
+              "negative": 0,
+              "zero": 54
+            },
+            "interval_sign_deaths": {
+              "positive": 0,
+              "negative": 7,
+              "zero": 70
+            },
+            "interval_entity_tick_exposure": {
+              "positive": 1339,
+              "negative": 258,
+              "zero": 12683
+            },
+            "interval_parent_sign_birth_rate": {
+              "positive": 0.0,
+              "negative": 0.0,
+              "zero": 0.004257667744224552
+            },
+            "interval_sign_death_rate": {
+              "positive": 0.0,
+              "negative": 0.027131782945736434,
+              "zero": 0.005519198927698494
+            },
+            "cumulative_parent_sign_births": {
+              "positive": 0,
+              "negative": 0,
+              "zero": 54
+            },
+            "cumulative_sign_deaths": {
+              "positive": 0,
+              "negative": 7,
+              "zero": 70
+            },
+            "cumulative_entity_tick_exposure": {
+              "positive": 1339,
+              "negative": 258,
+              "zero": 12683
+            },
+            "total_births": 54,
+            "total_deaths": 77
+          },
+          {
+            "alive": 18,
+            "generation0_count": 3,
+            "generation0_fraction": 0.16666666666666666,
+            "mean_generation": 0.9444444444444444,
+            "max_generation": 2,
+            "resource0_all": {
+              "count": 18,
+              "positive": 7,
+              "negative": 0,
+              "zero": 11,
+              "positive_fraction_nonzero": 1.0,
+              "mean": 1.4216820581091776,
+              "carrier_prevalence": 0.3888888888888889,
+              "positive_prevalence": 0.3888888888888889,
+              "negative_prevalence": 0.0
+            },
+            "resource0_generation0": {
+              "count": 3,
+              "positive": 0,
+              "negative": 0,
+              "zero": 3,
+              "positive_fraction_nonzero": 0.0,
+              "mean": 0.0,
+              "carrier_prevalence": 0.0,
+              "positive_prevalence": 0.0,
+              "negative_prevalence": 0.0
+            },
+            "resource0_descendants": {
+              "count": 15,
+              "positive": 7,
+              "negative": 0,
+              "zero": 8,
+              "positive_fraction_nonzero": 1.0,
+              "mean": 1.706018469731013,
+              "carrier_prevalence": 0.4666666666666667,
+              "positive_prevalence": 0.4666666666666667,
+              "negative_prevalence": 0.0
+            },
+            "tick": 480,
+            "neutral_parent_resource0_mutation_supply": {
+              "count": 14,
+              "positive": 7,
+              "negative": 7,
+              "zero": 0,
+              "positive_fraction_nonzero": 0.5,
+              "mean": -2.5388358597244536,
+              "carrier_prevalence": 1.0,
+              "positive_prevalence": 0.5,
+              "negative_prevalence": 0.5
+            },
+            "interval_parent_sign_births": {
+              "positive": 0,
+              "negative": 0,
+              "zero": 2
+            },
+            "interval_sign_deaths": {
+              "positive": 0,
+              "negative": 0,
+              "zero": 9
+            },
+            "interval_entity_tick_exposure": {
+              "positive": 1680,
+              "negative": 0,
+              "zero": 2849
+            },
+            "interval_parent_sign_birth_rate": {
+              "positive": 0.0,
+              "negative": 0.0,
+              "zero": 0.000702000702000702
+            },
+            "interval_sign_death_rate": {
+              "positive": 0.0,
+              "negative": 0.0,
+              "zero": 0.003159003159003159
+            },
+            "cumulative_parent_sign_births": {
+              "positive": 0,
+              "negative": 0,
+              "zero": 56
+            },
+            "cumulative_sign_deaths": {
+              "positive": 0,
+              "negative": 7,
+              "zero": 79
+            },
+            "cumulative_entity_tick_exposure": {
+              "positive": 3019,
+              "negative": 258,
+              "zero": 15532
+            },
+            "total_births": 56,
+            "total_deaths": 86
+          },
+          {
+            "alive": 16,
+            "generation0_count": 0,
+            "generation0_fraction": 0.0,
+            "mean_generation": 1.25,
+            "max_generation": 3,
+            "resource0_all": {
+              "count": 16,
+              "positive": 7,
+              "negative": 1,
+              "zero": 8,
+              "positive_fraction_nonzero": 0.875,
+              "mean": 1.5078789424151182,
+              "carrier_prevalence": 0.5,
+              "positive_prevalence": 0.4375,
+              "negative_prevalence": 0.0625
+            },
+            "resource0_generation0": {
+              "count": 0,
+              "positive": 0,
+              "negative": 0,
+              "zero": 0,
+              "positive_fraction_nonzero": 0.0,
+              "mean": 0.0,
+              "carrier_prevalence": 0.0,
+              "positive_prevalence": 0.0,
+              "negative_prevalence": 0.0
+            },
+            "resource0_descendants": {
+              "count": 16,
+              "positive": 7,
+              "negative": 1,
+              "zero": 8,
+              "positive_fraction_nonzero": 0.875,
+              "mean": 1.5078789424151182,
+              "carrier_prevalence": 0.5,
+              "positive_prevalence": 0.4375,
+              "negative_prevalence": 0.0625
+            },
+            "tick": 720,
+            "neutral_parent_resource0_mutation_supply": {
+              "count": 14,
+              "positive": 7,
+              "negative": 7,
+              "zero": 0,
+              "positive_fraction_nonzero": 0.5,
+              "mean": -2.5388358597244536,
+              "carrier_prevalence": 1.0,
+              "positive_prevalence": 0.5,
+              "negative_prevalence": 0.5
+            },
+            "interval_parent_sign_births": {
+              "positive": 0,
+              "negative": 0,
+              "zero": 1
+            },
+            "interval_sign_deaths": {
+              "positive": 0,
+              "negative": 0,
+              "zero": 3
+            },
+            "interval_entity_tick_exposure": {
+              "positive": 1680,
+              "negative": 45,
+              "zero": 2242
+            },
+            "interval_parent_sign_birth_rate": {
+              "positive": 0.0,
+              "negative": 0.0,
+              "zero": 0.00044603033006244426
+            },
+            "interval_sign_death_rate": {
+              "positive": 0.0,
+              "negative": 0.0,
+              "zero": 0.0013380909901873326
+            },
+            "cumulative_parent_sign_births": {
+              "positive": 0,
+              "negative": 0,
+              "zero": 57
+            },
+            "cumulative_sign_deaths": {
+              "positive": 0,
+              "negative": 7,
+              "zero": 82
+            },
+            "cumulative_entity_tick_exposure": {
+              "positive": 4699,
+              "negative": 303,
+              "zero": 17774
+            },
+            "total_births": 57,
+            "total_deaths": 89
+          },
+          {
+            "alive": 20,
+            "generation0_count": 0,
+            "generation0_fraction": 0.0,
+            "mean_generation": 1.75,
+            "max_generation": 4,
+            "resource0_all": {
+              "count": 20,
+              "positive": 10,
+              "negative": 2,
+              "zero": 8,
+              "positive_fraction_nonzero": 0.8333333333333334,
+              "mean": 2.7965704783797265,
+              "carrier_prevalence": 0.6,
+              "positive_prevalence": 0.5,
+              "negative_prevalence": 0.1
+            },
+            "resource0_generation0": {
+              "count": 0,
+              "positive": 0,
+              "negative": 0,
+              "zero": 0,
+              "positive_fraction_nonzero": 0.0,
+              "mean": 0.0,
+              "carrier_prevalence": 0.0,
+              "positive_prevalence": 0.0,
+              "negative_prevalence": 0.0
+            },
+            "resource0_descendants": {
+              "count": 20,
+              "positive": 10,
+              "negative": 2,
+              "zero": 8,
+              "positive_fraction_nonzero": 0.8333333333333334,
+              "mean": 2.7965704783797265,
+              "carrier_prevalence": 0.6,
+              "positive_prevalence": 0.5,
+              "negative_prevalence": 0.1
+            },
+            "tick": 960,
+            "neutral_parent_resource0_mutation_supply": {
+              "count": 14,
+              "positive": 7,
+              "negative": 7,
+              "zero": 0,
+              "positive_fraction_nonzero": 0.5,
+              "mean": -2.5388358597244536,
+              "carrier_prevalence": 1.0,
+              "positive_prevalence": 0.5,
+              "negative_prevalence": 0.5
+            },
+            "interval_parent_sign_births": {
+              "positive": 3,
+              "negative": 0,
+              "zero": 1
+            },
+            "interval_sign_deaths": {
+              "positive": 0,
+              "negative": 0,
+              "zero": 0
+            },
+            "interval_entity_tick_exposure": {
+              "positive": 1815,
+              "negative": 266,
+              "zero": 1920
+            },
+            "interval_parent_sign_birth_rate": {
+              "positive": 0.001652892561983471,
+              "negative": 0.0,
+              "zero": 0.0005208333333333333
+            },
+            "interval_sign_death_rate": {
+              "positive": 0.0,
+              "negative": 0.0,
+              "zero": 0.0
+            },
+            "cumulative_parent_sign_births": {
+              "positive": 3,
+              "negative": 0,
+              "zero": 58
+            },
+            "cumulative_sign_deaths": {
+              "positive": 0,
+              "negative": 7,
+              "zero": 82
+            },
+            "cumulative_entity_tick_exposure": {
+              "positive": 6514,
+              "negative": 569,
+              "zero": 19694
+            },
+            "total_births": 61,
+            "total_deaths": 89
+          }
+        ],
+        "route_audit": {
+          "schema": "se-sg56-resource0-carrier-penetrance-route-audit-v1",
+          "status": "DEVELOPMENT-FROZEN-MECHANISTIC-DIAGNOSIS",
+          "sg55_formal_replaced": false,
+          "sg55_formal_gate_changed": false,
+          "donor_panel_present": false,
+          "physical_attribution_fixture_present": false,
+          "designer_reward_present": false,
+          "outcome_dependent_stop_present": false,
+          "sg14_world_changed": false,
+          "sg14_mutation_changed": false,
+          "sg14_learning_changed": false,
+          "sg14_selection_changed": false,
+          "only_scientific_change": "continuous observation horizon 240 -> 960 with frozen checkpoints",
+          "claim_scope": "resource0 carrier population penetrance / cross-generation expansion mechanism; not evolved-value physical integration qualification"
+        }
+      },
+      "write_cut": {
+        "schema": "se-sg56-resource0-carrier-penetrance-record-v1",
+        "stage": "SG-56",
+        "status": "DEVELOPMENT-RECORD",
+        "formal_evidence": false,
+        "target_sha256": "3428e680ccb3f9e62fe0a4682261f6b3aa4dd231755da7fb055bc95260583778",
+        "selection_seed": 740840817,
+        "arm": "write-cut",
+        "resource_budget_exact_every_tick": true,
+        "checkpoints": [
+          {
+            "alive": 63,
+            "generation0_count": 28,
+            "generation0_fraction": 0.4444444444444444,
+            "mean_generation": 0.6507936507936508,
+            "max_generation": 3,
+            "resource0_all": {
+              "count": 63,
+              "positive": 6,
+              "negative": 4,
+              "zero": 53,
+              "positive_fraction_nonzero": 0.6,
+              "mean": 0.17010224515956546,
+              "carrier_prevalence": 0.15873015873015872,
+              "positive_prevalence": 0.09523809523809523,
+              "negative_prevalence": 0.06349206349206349
+            },
+            "resource0_generation0": {
+              "count": 28,
+              "positive": 0,
+              "negative": 0,
+              "zero": 28,
+              "positive_fraction_nonzero": 0.0,
+              "mean": 0.0,
+              "carrier_prevalence": 0.0,
+              "positive_prevalence": 0.0,
+              "negative_prevalence": 0.0
+            },
+            "resource0_descendants": {
+              "count": 35,
+              "positive": 6,
+              "negative": 4,
+              "zero": 25,
+              "positive_fraction_nonzero": 0.6,
+              "mean": 0.3061840412872178,
+              "carrier_prevalence": 0.2857142857142857,
+              "positive_prevalence": 0.17142857142857143,
+              "negative_prevalence": 0.11428571428571428
+            },
+            "tick": 240,
+            "neutral_parent_resource0_mutation_supply": {
+              "count": 16,
+              "positive": 7,
+              "negative": 9,
+              "zero": 0,
+              "positive_fraction_nonzero": 0.4375,
+              "mean": -2.208833743352443,
+              "carrier_prevalence": 1.0,
+              "positive_prevalence": 0.4375,
+              "negative_prevalence": 0.5625
+            },
+            "interval_parent_sign_births": {
+              "positive": 2,
+              "negative": 0,
+              "zero": 64
+            },
+            "interval_sign_deaths": {
+              "positive": 3,
+              "negative": 6,
+              "zero": 42
+            },
+            "interval_entity_tick_exposure": {
+              "positive": 1018,
+              "negative": 1183,
+              "zero": 16442
+            },
+            "interval_parent_sign_birth_rate": {
+              "positive": 0.0019646365422396855,
+              "negative": 0.0,
+              "zero": 0.003892470502371974
+            },
+            "interval_sign_death_rate": {
+              "positive": 0.0029469548133595285,
+              "negative": 0.00507185122569738,
+              "zero": 0.0025544337671816082
+            },
+            "cumulative_parent_sign_births": {
+              "positive": 2,
+              "negative": 0,
+              "zero": 64
+            },
+            "cumulative_sign_deaths": {
+              "positive": 3,
+              "negative": 6,
+              "zero": 42
+            },
+            "cumulative_entity_tick_exposure": {
+              "positive": 1018,
+              "negative": 1183,
+              "zero": 16442
+            },
+            "total_births": 66,
+            "total_deaths": 51
+          },
+          {
+            "alive": 64,
+            "generation0_count": 19,
+            "generation0_fraction": 0.296875,
+            "mean_generation": 1.09375,
+            "max_generation": 4,
+            "resource0_all": {
+              "count": 64,
+              "positive": 9,
+              "negative": 11,
+              "zero": 44,
+              "positive_fraction_nonzero": 0.45,
+              "mean": 0.3898366206558421,
+              "carrier_prevalence": 0.3125,
+              "positive_prevalence": 0.140625,
+              "negative_prevalence": 0.171875
+            },
+            "resource0_generation0": {
+              "count": 19,
+              "positive": 0,
+              "negative": 0,
+              "zero": 19,
+              "positive_fraction_nonzero": 0.0,
+              "mean": 0.0,
+              "carrier_prevalence": 0.0,
+              "positive_prevalence": 0.0,
+              "negative_prevalence": 0.0
+            },
+            "resource0_descendants": {
+              "count": 45,
+              "positive": 9,
+              "negative": 11,
+              "zero": 25,
+              "positive_fraction_nonzero": 0.45,
+              "mean": 0.5544343049327533,
+              "carrier_prevalence": 0.4444444444444444,
+              "positive_prevalence": 0.2,
+              "negative_prevalence": 0.24444444444444444
+            },
+            "tick": 480,
+            "neutral_parent_resource0_mutation_supply": {
+              "count": 18,
+              "positive": 7,
+              "negative": 11,
+              "zero": 0,
+              "positive_fraction_nonzero": 0.3888888888888889,
+              "mean": -2.7955800861948066,
+              "carrier_prevalence": 1.0,
+              "positive_prevalence": 0.3888888888888889,
+              "negative_prevalence": 0.6111111111111112
+            },
+            "interval_parent_sign_births": {
+              "positive": 8,
+              "negative": 2,
+              "zero": 19
+            },
+            "interval_sign_deaths": {
+              "positive": 5,
+              "negative": 0,
+              "zero": 23
+            },
+            "interval_entity_tick_exposure": {
+              "positive": 1670,
+              "negative": 1339,
+              "zero": 11632
+            },
+            "interval_parent_sign_birth_rate": {
+              "positive": 0.004790419161676647,
+              "negative": 0.0014936519790888724,
+              "zero": 0.0016334250343878955
+            },
+            "interval_sign_death_rate": {
+              "positive": 0.0029940119760479044,
+              "negative": 0.0,
+              "zero": 0.0019773039889958736
+            },
+            "cumulative_parent_sign_births": {
+              "positive": 10,
+              "negative": 2,
+              "zero": 83
+            },
+            "cumulative_sign_deaths": {
+              "positive": 8,
+              "negative": 6,
+              "zero": 65
+            },
+            "cumulative_entity_tick_exposure": {
+              "positive": 2688,
+              "negative": 2522,
+              "zero": 28074
+            },
+            "total_births": 95,
+            "total_deaths": 79
+          },
+          {
+            "alive": 58,
+            "generation0_count": 11,
+            "generation0_fraction": 0.1896551724137931,
+            "mean_generation": 1.6551724137931034,
+            "max_generation": 5,
+            "resource0_all": {
+              "count": 58,
+              "positive": 14,
+              "negative": 11,
+              "zero": 33,
+              "positive_fraction_nonzero": 0.56,
+              "mean": 1.1333464233782784,
+              "carrier_prevalence": 0.43103448275862066,
+              "positive_prevalence": 0.2413793103448276,
+              "negative_prevalence": 0.1896551724137931
+            },
+            "resource0_generation0": {
+              "count": 11,
+              "positive": 0,
+              "negative": 0,
+              "zero": 11,
+              "positive_fraction_nonzero": 0.0,
+              "mean": 0.0,
+              "carrier_prevalence": 0.0,
+              "positive_prevalence": 0.0,
+              "negative_prevalence": 0.0
+            },
+            "resource0_descendants": {
+              "count": 47,
+              "positive": 14,
+              "negative": 11,
+              "zero": 22,
+              "positive_fraction_nonzero": 0.56,
+              "mean": 1.3985977139561734,
+              "carrier_prevalence": 0.5319148936170213,
+              "positive_prevalence": 0.2978723404255319,
+              "negative_prevalence": 0.23404255319148937
+            },
+            "tick": 720,
+            "neutral_parent_resource0_mutation_supply": {
+              "count": 19,
+              "positive": 8,
+              "negative": 11,
+              "zero": 0,
+              "positive_fraction_nonzero": 0.42105263157894735,
+              "mean": -2.0168653448161327,
+              "carrier_prevalence": 1.0,
+              "positive_prevalence": 0.42105263157894735,
+              "negative_prevalence": 0.5789473684210527
+            },
+            "interval_parent_sign_births": {
+              "positive": 5,
+              "negative": 8,
+              "zero": 17
+            },
+            "interval_sign_deaths": {
+              "positive": 3,
+              "negative": 9,
+              "zero": 24
+            },
+            "interval_entity_tick_exposure": {
+              "positive": 2727,
+              "negative": 2579,
+              "zero": 8847
+            },
+            "interval_parent_sign_birth_rate": {
+              "positive": 0.0018335166850018336,
+              "negative": 0.0031019775106630476,
+              "zero": 0.0019215553294902226
+            },
+            "interval_sign_death_rate": {
+              "positive": 0.0011001100110011,
+              "negative": 0.0034897246994959287,
+              "zero": 0.0027127839945744322
+            },
+            "cumulative_parent_sign_births": {
+              "positive": 15,
+              "negative": 10,
+              "zero": 100
+            },
+            "cumulative_sign_deaths": {
+              "positive": 11,
+              "negative": 15,
+              "zero": 89
+            },
+            "cumulative_entity_tick_exposure": {
+              "positive": 5415,
+              "negative": 5101,
+              "zero": 36921
+            },
+            "total_births": 125,
+            "total_deaths": 115
+          },
+          {
+            "alive": 51,
+            "generation0_count": 5,
+            "generation0_fraction": 0.09803921568627451,
+            "mean_generation": 2.1176470588235294,
+            "max_generation": 5,
+            "resource0_all": {
+              "count": 51,
+              "positive": 15,
+              "negative": 12,
+              "zero": 24,
+              "positive_fraction_nonzero": 0.5555555555555556,
+              "mean": 1.382378472270919,
+              "carrier_prevalence": 0.5294117647058824,
+              "positive_prevalence": 0.29411764705882354,
+              "negative_prevalence": 0.23529411764705882
+            },
+            "resource0_generation0": {
+              "count": 5,
+              "positive": 0,
+              "negative": 0,
+              "zero": 5,
+              "positive_fraction_nonzero": 0.0,
+              "mean": 0.0,
+              "carrier_prevalence": 0.0,
+              "positive_prevalence": 0.0,
+              "negative_prevalence": 0.0
+            },
+            "resource0_descendants": {
+              "count": 46,
+              "positive": 15,
+              "negative": 12,
+              "zero": 19,
+              "positive_fraction_nonzero": 0.5555555555555556,
+              "mean": 1.532637001865584,
+              "carrier_prevalence": 0.5869565217391305,
+              "positive_prevalence": 0.32608695652173914,
+              "negative_prevalence": 0.2608695652173913
+            },
+            "tick": 960,
+            "neutral_parent_resource0_mutation_supply": {
+              "count": 20,
+              "positive": 9,
+              "negative": 11,
+              "zero": 0,
+              "positive_fraction_nonzero": 0.45,
+              "mean": -1.6020032797008752,
+              "carrier_prevalence": 1.0,
+              "positive_prevalence": 0.45,
+              "negative_prevalence": 0.55
+            },
+            "interval_parent_sign_births": {
+              "positive": 6,
+              "negative": 7,
+              "zero": 11
+            },
+            "interval_sign_deaths": {
+              "positive": 7,
+              "negative": 5,
+              "zero": 19
+            },
+            "interval_entity_tick_exposure": {
+              "positive": 3656,
+              "negative": 2586,
+              "zero": 6104
+            },
+            "interval_parent_sign_birth_rate": {
+              "positive": 0.0016411378555798686,
+              "negative": 0.0027068832173240526,
+              "zero": 0.0018020969855832242
+            },
+            "interval_sign_death_rate": {
+              "positive": 0.0019146608315098468,
+              "negative": 0.0019334880123743233,
+              "zero": 0.003112712975098296
+            },
+            "cumulative_parent_sign_births": {
+              "positive": 21,
+              "negative": 17,
+              "zero": 111
+            },
+            "cumulative_sign_deaths": {
+              "positive": 18,
+              "negative": 20,
+              "zero": 108
+            },
+            "cumulative_entity_tick_exposure": {
+              "positive": 9071,
+              "negative": 7687,
+              "zero": 43025
+            },
+            "total_births": 149,
+            "total_deaths": 146
+          }
+        ],
+        "route_audit": {
+          "schema": "se-sg56-resource0-carrier-penetrance-route-audit-v1",
+          "status": "DEVELOPMENT-FROZEN-MECHANISTIC-DIAGNOSIS",
+          "sg55_formal_replaced": false,
+          "sg55_formal_gate_changed": false,
+          "donor_panel_present": false,
+          "physical_attribution_fixture_present": false,
+          "designer_reward_present": false,
+          "outcome_dependent_stop_present": false,
+          "sg14_world_changed": false,
+          "sg14_mutation_changed": false,
+          "sg14_learning_changed": false,
+          "sg14_selection_changed": false,
+          "only_scientific_change": "continuous observation horizon 240 -> 960 with frozen checkpoints",
+          "claim_scope": "resource0 carrier population penetrance / cross-generation expansion mechanism; not evolved-value physical integration qualification"
+        }
+      },
+      "checkpoint_contrasts": [
+        {
+          "tick": 240,
+          "generation0_fraction_intact_minus_cut": -0.0444444444444444,
+          "resource0_positive_prevalence_intact_minus_cut": 0.1847619047619048,
+          "resource0_carrier_prevalence_intact_minus_cut": 0.1212698412698413,
+          "descendant_positive_prevalence_intact_minus_cut": 0.29523809523809524,
+          "resource0_mean_intact_minus_cut": 0.8535088366790422,
+          "positive_parent_birth_rate_intact_minus_cut": -0.0019646365422396855,
+          "zero_parent_birth_rate_intact_minus_cut": 0.00036519724185257816
+        },
+        {
+          "tick": 480,
+          "generation0_fraction_intact_minus_cut": -0.13020833333333334,
+          "resource0_positive_prevalence_intact_minus_cut": 0.2482638888888889,
+          "resource0_carrier_prevalence_intact_minus_cut": 0.0763888888888889,
+          "descendant_positive_prevalence_intact_minus_cut": 0.26666666666666666,
+          "resource0_mean_intact_minus_cut": 1.0318454374533355,
+          "positive_parent_birth_rate_intact_minus_cut": -0.004790419161676647,
+          "zero_parent_birth_rate_intact_minus_cut": -0.0009314243323871935
+        },
+        {
+          "tick": 720,
+          "generation0_fraction_intact_minus_cut": -0.1896551724137931,
+          "resource0_positive_prevalence_intact_minus_cut": 0.1961206896551724,
+          "resource0_carrier_prevalence_intact_minus_cut": 0.06896551724137934,
+          "descendant_positive_prevalence_intact_minus_cut": 0.1396276595744681,
+          "resource0_mean_intact_minus_cut": 0.3745325190368398,
+          "positive_parent_birth_rate_intact_minus_cut": -0.0018335166850018336,
+          "zero_parent_birth_rate_intact_minus_cut": -0.0014755249994277784
+        },
+        {
+          "tick": 960,
+          "generation0_fraction_intact_minus_cut": -0.09803921568627451,
+          "resource0_positive_prevalence_intact_minus_cut": 0.20588235294117646,
+          "resource0_carrier_prevalence_intact_minus_cut": 0.07058823529411762,
+          "descendant_positive_prevalence_intact_minus_cut": 0.17391304347826086,
+          "resource0_mean_intact_minus_cut": 1.4141920061088076,
+          "positive_parent_birth_rate_intact_minus_cut": 1.1754706403602384e-05,
+          "zero_parent_birth_rate_intact_minus_cut": -0.0012812636522498907
+        }
+      ]
+    },
+    {
+      "selection_seed": 1914527503,
+      "mechanism_healthy": true,
+      "intact": {
+        "schema": "se-sg56-resource0-carrier-penetrance-record-v1",
+        "stage": "SG-56",
+        "status": "DEVELOPMENT-RECORD",
+        "formal_evidence": false,
+        "target_sha256": "3428e680ccb3f9e62fe0a4682261f6b3aa4dd231755da7fb055bc95260583778",
+        "selection_seed": 1914527503,
+        "arm": "intact",
+        "resource_budget_exact_every_tick": true,
+        "checkpoints": [
+          {
+            "alive": 27,
+            "generation0_count": 2,
+            "generation0_fraction": 0.07407407407407407,
+            "mean_generation": 2.074074074074074,
+            "max_generation": 6,
+            "resource0_all": {
+              "count": 27,
+              "positive": 18,
+              "negative": 0,
+              "zero": 9,
+              "positive_fraction_nonzero": 1.0,
+              "mean": 2.965770509507921,
+              "carrier_prevalence": 0.6666666666666666,
+              "positive_prevalence": 0.6666666666666666,
+              "negative_prevalence": 0.0
+            },
+            "resource0_generation0": {
+              "count": 2,
+              "positive": 0,
+              "negative": 0,
+              "zero": 2,
+              "positive_fraction_nonzero": 0.0,
+              "mean": 0.0,
+              "carrier_prevalence": 0.0,
+              "positive_prevalence": 0.0,
+              "negative_prevalence": 0.0
+            },
+            "resource0_descendants": {
+              "count": 25,
+              "positive": 18,
+              "negative": 0,
+              "zero": 7,
+              "positive_fraction_nonzero": 1.0,
+              "mean": 3.203032150268555,
+              "carrier_prevalence": 0.72,
+              "positive_prevalence": 0.72,
+              "negative_prevalence": 0.0
+            },
+            "tick": 240,
+            "neutral_parent_resource0_mutation_supply": {
+              "count": 9,
+              "positive": 5,
+              "negative": 4,
+              "zero": 0,
+              "positive_fraction_nonzero": 0.5555555555555556,
+              "mean": -1.180659744474623,
+              "carrier_prevalence": 1.0,
+              "positive_prevalence": 0.5555555555555556,
+              "negative_prevalence": 0.4444444444444444
+            },
+            "interval_parent_sign_births": {
+              "positive": 11,
+              "negative": 0,
+              "zero": 52
+            },
+            "interval_sign_deaths": {
+              "positive": 0,
+              "negative": 4,
+              "zero": 80
+            },
+            "interval_entity_tick_exposure": {
+              "positive": 2839,
+              "negative": 162,
+              "zero": 10844
+            },
+            "interval_parent_sign_birth_rate": {
+              "positive": 0.0038746037337090526,
+              "negative": 0.0,
+              "zero": 0.004795278495020288
+            },
+            "interval_sign_death_rate": {
+              "positive": 0.0,
+              "negative": 0.024691358024691357,
+              "zero": 0.0073773515308004425
+            },
+            "cumulative_parent_sign_births": {
+              "positive": 11,
+              "negative": 0,
+              "zero": 52
+            },
+            "cumulative_sign_deaths": {
+              "positive": 0,
+              "negative": 4,
+              "zero": 80
+            },
+            "cumulative_entity_tick_exposure": {
+              "positive": 2839,
+              "negative": 162,
+              "zero": 10844
+            },
+            "total_births": 63,
+            "total_deaths": 84
+          },
+          {
+            "alive": 31,
+            "generation0_count": 0,
+            "generation0_fraction": 0.0,
+            "mean_generation": 2.838709677419355,
+            "max_generation": 7,
+            "resource0_all": {
+              "count": 31,
+              "positive": 25,
+              "negative": 0,
+              "zero": 6,
+              "positive_fraction_nonzero": 1.0,
+              "mean": 3.2602695034396265,
+              "carrier_prevalence": 0.8064516129032258,
+              "positive_prevalence": 0.8064516129032258,
+              "negative_prevalence": 0.0
+            },
+            "resource0_generation0": {
+              "count": 0,
+              "positive": 0,
+              "negative": 0,
+              "zero": 0,
+              "positive_fraction_nonzero": 0.0,
+              "mean": 0.0,
+              "carrier_prevalence": 0.0,
+              "positive_prevalence": 0.0,
+              "negative_prevalence": 0.0
+            },
+            "resource0_descendants": {
+              "count": 31,
+              "positive": 25,
+              "negative": 0,
+              "zero": 6,
+              "positive_fraction_nonzero": 1.0,
+              "mean": 3.2602695034396265,
+              "carrier_prevalence": 0.8064516129032258,
+              "positive_prevalence": 0.8064516129032258,
+              "negative_prevalence": 0.0
+            },
+            "tick": 480,
+            "neutral_parent_resource0_mutation_supply": {
+              "count": 9,
+              "positive": 5,
+              "negative": 4,
+              "zero": 0,
+              "positive_fraction_nonzero": 0.5555555555555556,
+              "mean": -1.180659744474623,
+              "carrier_prevalence": 1.0,
+              "positive_prevalence": 0.5555555555555556,
+              "negative_prevalence": 0.4444444444444444
+            },
+            "interval_parent_sign_births": {
+              "positive": 9,
+              "negative": 0,
+              "zero": 0
+            },
+            "interval_sign_deaths": {
+              "positive": 2,
+              "negative": 0,
+              "zero": 3
+            },
+            "interval_entity_tick_exposure": {
+              "positive": 5422,
+              "negative": 0,
+              "zero": 1496
+            },
+            "interval_parent_sign_birth_rate": {
+              "positive": 0.0016599040944300996,
+              "negative": 0.0,
+              "zero": 0.0
+            },
+            "interval_sign_death_rate": {
+              "positive": 0.00036886757654002215,
+              "negative": 0.0,
+              "zero": 0.002005347593582888
+            },
+            "cumulative_parent_sign_births": {
+              "positive": 20,
+              "negative": 0,
+              "zero": 52
+            },
+            "cumulative_sign_deaths": {
+              "positive": 2,
+              "negative": 4,
+              "zero": 83
+            },
+            "cumulative_entity_tick_exposure": {
+              "positive": 8261,
+              "negative": 162,
+              "zero": 12340
+            },
+            "total_births": 72,
+            "total_deaths": 89
+          },
+          {
+            "alive": 31,
+            "generation0_count": 0,
+            "generation0_fraction": 0.0,
+            "mean_generation": 2.806451612903226,
+            "max_generation": 7,
+            "resource0_all": {
+              "count": 31,
+              "positive": 25,
+              "negative": 0,
+              "zero": 6,
+              "positive_fraction_nonzero": 1.0,
+              "mean": 3.263623191464332,
+              "carrier_prevalence": 0.8064516129032258,
+              "positive_prevalence": 0.8064516129032258,
+              "negative_prevalence": 0.0
+            },
+            "resource0_generation0": {
+              "count": 0,
+              "positive": 0,
+              "negative": 0,
+              "zero": 0,
+              "positive_fraction_nonzero": 0.0,
+              "mean": 0.0,
+              "carrier_prevalence": 0.0,
+              "positive_prevalence": 0.0,
+              "negative_prevalence": 0.0
+            },
+            "resource0_descendants": {
+              "count": 31,
+              "positive": 25,
+              "negative": 0,
+              "zero": 6,
+              "positive_fraction_nonzero": 1.0,
+              "mean": 3.263623191464332,
+              "carrier_prevalence": 0.8064516129032258,
+              "positive_prevalence": 0.8064516129032258,
+              "negative_prevalence": 0.0
+            },
+            "tick": 720,
+            "neutral_parent_resource0_mutation_supply": {
+              "count": 9,
+              "positive": 5,
+              "negative": 4,
+              "zero": 0,
+              "positive_fraction_nonzero": 0.5555555555555556,
+              "mean": -1.180659744474623,
+              "carrier_prevalence": 1.0,
+              "positive_prevalence": 0.5555555555555556,
+              "negative_prevalence": 0.4444444444444444
+            },
+            "interval_parent_sign_births": {
+              "positive": 2,
+              "negative": 0,
+              "zero": 0
+            },
+            "interval_sign_deaths": {
+              "positive": 2,
+              "negative": 0,
+              "zero": 0
+            },
+            "interval_entity_tick_exposure": {
+              "positive": 5983,
+              "negative": 0,
+              "zero": 1440
+            },
+            "interval_parent_sign_birth_rate": {
+              "positive": 0.00033428046130703663,
+              "negative": 0.0,
+              "zero": 0.0
+            },
+            "interval_sign_death_rate": {
+              "positive": 0.00033428046130703663,
+              "negative": 0.0,
+              "zero": 0.0
+            },
+            "cumulative_parent_sign_births": {
+              "positive": 22,
+              "negative": 0,
+              "zero": 52
+            },
+            "cumulative_sign_deaths": {
+              "positive": 4,
+              "negative": 4,
+              "zero": 83
+            },
+            "cumulative_entity_tick_exposure": {
+              "positive": 14244,
+              "negative": 162,
+              "zero": 13780
+            },
+            "total_births": 74,
+            "total_deaths": 91
+          },
+          {
+            "alive": 35,
+            "generation0_count": 0,
+            "generation0_fraction": 0.0,
+            "mean_generation": 3.057142857142857,
+            "max_generation": 8,
+            "resource0_all": {
+              "count": 35,
+              "positive": 29,
+              "negative": 0,
+              "zero": 6,
+              "positive_fraction_nonzero": 1.0,
+              "mean": 3.4914776120867046,
+              "carrier_prevalence": 0.8285714285714286,
+              "positive_prevalence": 0.8285714285714286,
+              "negative_prevalence": 0.0
+            },
+            "resource0_generation0": {
+              "count": 0,
+              "positive": 0,
+              "negative": 0,
+              "zero": 0,
+              "positive_fraction_nonzero": 0.0,
+              "mean": 0.0,
+              "carrier_prevalence": 0.0,
+              "positive_prevalence": 0.0,
+              "negative_prevalence": 0.0
+            },
+            "resource0_descendants": {
+              "count": 35,
+              "positive": 29,
+              "negative": 0,
+              "zero": 6,
+              "positive_fraction_nonzero": 1.0,
+              "mean": 3.4914776120867046,
+              "carrier_prevalence": 0.8285714285714286,
+              "positive_prevalence": 0.8285714285714286,
+              "negative_prevalence": 0.0
+            },
+            "tick": 960,
+            "neutral_parent_resource0_mutation_supply": {
+              "count": 9,
+              "positive": 5,
+              "negative": 4,
+              "zero": 0,
+              "positive_fraction_nonzero": 0.5555555555555556,
+              "mean": -1.180659744474623,
+              "carrier_prevalence": 1.0,
+              "positive_prevalence": 0.5555555555555556,
+              "negative_prevalence": 0.4444444444444444
+            },
+            "interval_parent_sign_births": {
+              "positive": 5,
+              "negative": 0,
+              "zero": 0
+            },
+            "interval_sign_deaths": {
+              "positive": 1,
+              "negative": 0,
+              "zero": 0
+            },
+            "interval_entity_tick_exposure": {
+              "positive": 6371,
+              "negative": 0,
+              "zero": 1440
+            },
+            "interval_parent_sign_birth_rate": {
+              "positive": 0.0007848061528802386,
+              "negative": 0.0,
+              "zero": 0.0
+            },
+            "interval_sign_death_rate": {
+              "positive": 0.0001569612305760477,
+              "negative": 0.0,
+              "zero": 0.0
+            },
+            "cumulative_parent_sign_births": {
+              "positive": 27,
+              "negative": 0,
+              "zero": 52
+            },
+            "cumulative_sign_deaths": {
+              "positive": 5,
+              "negative": 4,
+              "zero": 83
+            },
+            "cumulative_entity_tick_exposure": {
+              "positive": 20615,
+              "negative": 162,
+              "zero": 15220
+            },
+            "total_births": 79,
+            "total_deaths": 92
+          }
+        ],
+        "route_audit": {
+          "schema": "se-sg56-resource0-carrier-penetrance-route-audit-v1",
+          "status": "DEVELOPMENT-FROZEN-MECHANISTIC-DIAGNOSIS",
+          "sg55_formal_replaced": false,
+          "sg55_formal_gate_changed": false,
+          "donor_panel_present": false,
+          "physical_attribution_fixture_present": false,
+          "designer_reward_present": false,
+          "outcome_dependent_stop_present": false,
+          "sg14_world_changed": false,
+          "sg14_mutation_changed": false,
+          "sg14_learning_changed": false,
+          "sg14_selection_changed": false,
+          "only_scientific_change": "continuous observation horizon 240 -> 960 with frozen checkpoints",
+          "claim_scope": "resource0 carrier population penetrance / cross-generation expansion mechanism; not evolved-value physical integration qualification"
+        }
+      },
+      "write_cut": {
+        "schema": "se-sg56-resource0-carrier-penetrance-record-v1",
+        "stage": "SG-56",
+        "status": "DEVELOPMENT-RECORD",
+        "formal_evidence": false,
+        "target_sha256": "3428e680ccb3f9e62fe0a4682261f6b3aa4dd231755da7fb055bc95260583778",
+        "selection_seed": 1914527503,
+        "arm": "write-cut",
+        "resource_budget_exact_every_tick": true,
+        "checkpoints": [
+          {
+            "alive": 74,
+            "generation0_count": 32,
+            "generation0_fraction": 0.43243243243243246,
+            "mean_generation": 0.6621621621621622,
+            "max_generation": 3,
+            "resource0_all": {
+              "count": 74,
+              "positive": 3,
+              "negative": 5,
+              "zero": 66,
+              "positive_fraction_nonzero": 0.375,
+              "mean": -0.29778395472346125,
+              "carrier_prevalence": 0.10810810810810811,
+              "positive_prevalence": 0.04054054054054054,
+              "negative_prevalence": 0.06756756756756757
+            },
+            "resource0_generation0": {
+              "count": 32,
+              "positive": 0,
+              "negative": 0,
+              "zero": 32,
+              "positive_fraction_nonzero": 0.0,
+              "mean": 0.0,
+              "carrier_prevalence": 0.0,
+              "positive_prevalence": 0.0,
+              "negative_prevalence": 0.0
+            },
+            "resource0_descendants": {
+              "count": 42,
+              "positive": 3,
+              "negative": 5,
+              "zero": 34,
+              "positive_fraction_nonzero": 0.375,
+              "mean": -0.5246669678460985,
+              "carrier_prevalence": 0.19047619047619047,
+              "positive_prevalence": 0.07142857142857142,
+              "negative_prevalence": 0.11904761904761904
+            },
+            "tick": 240,
+            "neutral_parent_resource0_mutation_supply": {
+              "count": 12,
+              "positive": 6,
+              "negative": 6,
+              "zero": 0,
+              "positive_fraction_nonzero": 0.5,
+              "mean": -0.4954568048318227,
+              "carrier_prevalence": 1.0,
+              "positive_prevalence": 0.5,
+              "negative_prevalence": 0.5
+            },
+            "interval_parent_sign_births": {
+              "positive": 0,
+              "negative": 0,
+              "zero": 70
+            },
+            "interval_sign_deaths": {
+              "positive": 3,
+              "negative": 2,
+              "zero": 39
+            },
+            "interval_entity_tick_exposure": {
+              "positive": 400,
+              "negative": 1126,
+              "zero": 18479
+            },
+            "interval_parent_sign_birth_rate": {
+              "positive": 0.0,
+              "negative": 0.0,
+              "zero": 0.0037880837707668165
+            },
+            "interval_sign_death_rate": {
+              "positive": 0.0075,
+              "negative": 0.0017761989342806395,
+              "zero": 0.002110503815141512
+            },
+            "cumulative_parent_sign_births": {
+              "positive": 0,
+              "negative": 0,
+              "zero": 70
+            },
+            "cumulative_sign_deaths": {
+              "positive": 3,
+              "negative": 2,
+              "zero": 39
+            },
+            "cumulative_entity_tick_exposure": {
+              "positive": 400,
+              "negative": 1126,
+              "zero": 18479
+            },
+            "total_births": 70,
+            "total_deaths": 44
+          },
+          {
+            "alive": 56,
+            "generation0_count": 15,
+            "generation0_fraction": 0.26785714285714285,
+            "mean_generation": 1.0892857142857142,
+            "max_generation": 3,
+            "resource0_all": {
+              "count": 56,
+              "positive": 3,
+              "negative": 3,
+              "zero": 50,
+              "positive_fraction_nonzero": 0.5,
+              "mean": 0.1126849183014461,
+              "carrier_prevalence": 0.10714285714285714,
+              "positive_prevalence": 0.05357142857142857,
+              "negative_prevalence": 0.05357142857142857
+            },
+            "resource0_generation0": {
+              "count": 15,
+              "positive": 0,
+              "negative": 0,
+              "zero": 15,
+              "positive_fraction_nonzero": 0.0,
+              "mean": 0.0,
+              "carrier_prevalence": 0.0,
+              "positive_prevalence": 0.0,
+              "negative_prevalence": 0.0
+            },
+            "resource0_descendants": {
+              "count": 41,
+              "positive": 3,
+              "negative": 3,
+              "zero": 35,
+              "positive_fraction_nonzero": 0.5,
+              "mean": 0.15391110792392637,
+              "carrier_prevalence": 0.14634146341463414,
+              "positive_prevalence": 0.07317073170731707,
+              "negative_prevalence": 0.07317073170731707
+            },
+            "tick": 480,
+            "neutral_parent_resource0_mutation_supply": {
+              "count": 17,
+              "positive": 8,
+              "negative": 9,
+              "zero": 0,
+              "positive_fraction_nonzero": 0.47058823529411764,
+              "mean": -0.5163516787921681,
+              "carrier_prevalence": 1.0,
+              "positive_prevalence": 0.47058823529411764,
+              "negative_prevalence": 0.5294117647058824
+            },
+            "interval_parent_sign_births": {
+              "positive": 0,
+              "negative": 0,
+              "zero": 26
+            },
+            "interval_sign_deaths": {
+              "positive": 2,
+              "negative": 5,
+              "zero": 37
+            },
+            "interval_entity_tick_exposure": {
+              "positive": 752,
+              "negative": 879,
+              "zero": 14183
+            },
+            "interval_parent_sign_birth_rate": {
+              "positive": 0.0,
+              "negative": 0.0,
+              "zero": 0.0018331805682859762
+            },
+            "interval_sign_death_rate": {
+              "positive": 0.0026595744680851063,
+              "negative": 0.005688282138794084,
+              "zero": 0.002608756962560812
+            },
+            "cumulative_parent_sign_births": {
+              "positive": 0,
+              "negative": 0,
+              "zero": 96
+            },
+            "cumulative_sign_deaths": {
+              "positive": 5,
+              "negative": 7,
+              "zero": 76
+            },
+            "cumulative_entity_tick_exposure": {
+              "positive": 1152,
+              "negative": 2005,
+              "zero": 32662
+            },
+            "total_births": 96,
+            "total_deaths": 88
+          },
+          {
+            "alive": 59,
+            "generation0_count": 12,
+            "generation0_fraction": 0.2033898305084746,
+            "mean_generation": 1.5084745762711864,
+            "max_generation": 4,
+            "resource0_all": {
+              "count": 59,
+              "positive": 6,
+              "negative": 7,
+              "zero": 46,
+              "positive_fraction_nonzero": 0.46153846153846156,
+              "mean": 0.07182831279302047,
+              "carrier_prevalence": 0.22033898305084745,
+              "positive_prevalence": 0.1016949152542373,
+              "negative_prevalence": 0.11864406779661017
+            },
+            "resource0_generation0": {
+              "count": 12,
+              "positive": 0,
+              "negative": 0,
+              "zero": 12,
+              "positive_fraction_nonzero": 0.0,
+              "mean": 0.0,
+              "carrier_prevalence": 0.0,
+              "positive_prevalence": 0.0,
+              "negative_prevalence": 0.0
+            },
+            "resource0_descendants": {
+              "count": 47,
+              "positive": 6,
+              "negative": 7,
+              "zero": 34,
+              "positive_fraction_nonzero": 0.46153846153846156,
+              "mean": 0.0901674564848555,
+              "carrier_prevalence": 0.2765957446808511,
+              "positive_prevalence": 0.1276595744680851,
+              "negative_prevalence": 0.14893617021276595
+            },
+            "tick": 720,
+            "neutral_parent_resource0_mutation_supply": {
+              "count": 21,
+              "positive": 9,
+              "negative": 12,
+              "zero": 0,
+              "positive_fraction_nonzero": 0.42857142857142855,
+              "mean": -0.7550975311370123,
+              "carrier_prevalence": 1.0,
+              "positive_prevalence": 0.42857142857142855,
+              "negative_prevalence": 0.5714285714285714
+            },
+            "interval_parent_sign_births": {
+              "positive": 1,
+              "negative": 0,
+              "zero": 24
+            },
+            "interval_sign_deaths": {
+              "positive": 1,
+              "negative": 1,
+              "zero": 20
+            },
+            "interval_entity_tick_exposure": {
+              "positive": 1035,
+              "negative": 910,
+              "zero": 11261
+            },
+            "interval_parent_sign_birth_rate": {
+              "positive": 0.000966183574879227,
+              "negative": 0.0,
+              "zero": 0.0021312494449871235
+            },
+            "interval_sign_death_rate": {
+              "positive": 0.000966183574879227,
+              "negative": 0.001098901098901099,
+              "zero": 0.0017760412041559364
+            },
+            "cumulative_parent_sign_births": {
+              "positive": 1,
+              "negative": 0,
+              "zero": 120
+            },
+            "cumulative_sign_deaths": {
+              "positive": 6,
+              "negative": 8,
+              "zero": 96
+            },
+            "cumulative_entity_tick_exposure": {
+              "positive": 2187,
+              "negative": 2915,
+              "zero": 43923
+            },
+            "total_births": 121,
+            "total_deaths": 110
+          },
+          {
+            "alive": 56,
+            "generation0_count": 6,
+            "generation0_fraction": 0.10714285714285714,
+            "mean_generation": 1.8392857142857142,
+            "max_generation": 4,
+            "resource0_all": {
+              "count": 56,
+              "positive": 7,
+              "negative": 14,
+              "zero": 35,
+              "positive_fraction_nonzero": 0.3333333333333333,
+              "mean": -0.5175657990787711,
+              "carrier_prevalence": 0.375,
+              "positive_prevalence": 0.125,
+              "negative_prevalence": 0.25
+            },
+            "resource0_generation0": {
+              "count": 6,
+              "positive": 0,
+              "negative": 0,
+              "zero": 6,
+              "positive_fraction_nonzero": 0.0,
+              "mean": 0.0,
+              "carrier_prevalence": 0.0,
+              "positive_prevalence": 0.0,
+              "negative_prevalence": 0.0
+            },
+            "resource0_descendants": {
+              "count": 50,
+              "positive": 7,
+              "negative": 14,
+              "zero": 29,
+              "positive_fraction_nonzero": 0.3333333333333333,
+              "mean": -0.5796736949682235,
+              "carrier_prevalence": 0.42,
+              "positive_prevalence": 0.14,
+              "negative_prevalence": 0.28
+            },
+            "tick": 960,
+            "neutral_parent_resource0_mutation_supply": {
+              "count": 22,
+              "positive": 10,
+              "negative": 12,
+              "zero": 0,
+              "positive_fraction_nonzero": 0.45454545454545453,
+              "mean": -0.20179705728184094,
+              "carrier_prevalence": 1.0,
+              "positive_prevalence": 0.45454545454545453,
+              "negative_prevalence": 0.5454545454545454
+            },
+            "interval_parent_sign_births": {
+              "positive": 3,
+              "negative": 8,
+              "zero": 11
+            },
+            "interval_sign_deaths": {
+              "positive": 3,
+              "negative": 2,
+              "zero": 20
+            },
+            "interval_entity_tick_exposure": {
+              "positive": 1612,
+              "negative": 2485,
+              "zero": 9647
+            },
+            "interval_parent_sign_birth_rate": {
+              "positive": 0.0018610421836228288,
+              "negative": 0.0032193158953722333,
+              "zero": 0.0011402508551881414
+            },
+            "interval_sign_death_rate": {
+              "positive": 0.0018610421836228288,
+              "negative": 0.0008048289738430583,
+              "zero": 0.002073183373069348
+            },
+            "cumulative_parent_sign_births": {
+              "positive": 4,
+              "negative": 8,
+              "zero": 131
+            },
+            "cumulative_sign_deaths": {
+              "positive": 9,
+              "negative": 10,
+              "zero": 116
+            },
+            "cumulative_entity_tick_exposure": {
+              "positive": 3799,
+              "negative": 5400,
+              "zero": 53570
+            },
+            "total_births": 143,
+            "total_deaths": 135
+          }
+        ],
+        "route_audit": {
+          "schema": "se-sg56-resource0-carrier-penetrance-route-audit-v1",
+          "status": "DEVELOPMENT-FROZEN-MECHANISTIC-DIAGNOSIS",
+          "sg55_formal_replaced": false,
+          "sg55_formal_gate_changed": false,
+          "donor_panel_present": false,
+          "physical_attribution_fixture_present": false,
+          "designer_reward_present": false,
+          "outcome_dependent_stop_present": false,
+          "sg14_world_changed": false,
+          "sg14_mutation_changed": false,
+          "sg14_learning_changed": false,
+          "sg14_selection_changed": false,
+          "only_scientific_change": "continuous observation horizon 240 -> 960 with frozen checkpoints",
+          "claim_scope": "resource0 carrier population penetrance / cross-generation expansion mechanism; not evolved-value physical integration qualification"
+        }
+      },
+      "checkpoint_contrasts": [
+        {
+          "tick": 240,
+          "generation0_fraction_intact_minus_cut": -0.3583583583583584,
+          "resource0_positive_prevalence_intact_minus_cut": 0.6261261261261261,
+          "resource0_carrier_prevalence_intact_minus_cut": 0.5585585585585585,
+          "descendant_positive_prevalence_intact_minus_cut": 0.6485714285714286,
+          "resource0_mean_intact_minus_cut": 3.2635544642313823,
+          "positive_parent_birth_rate_intact_minus_cut": 0.0038746037337090526,
+          "zero_parent_birth_rate_intact_minus_cut": 0.0010071947242534713
+        },
+        {
+          "tick": 480,
+          "generation0_fraction_intact_minus_cut": -0.26785714285714285,
+          "resource0_positive_prevalence_intact_minus_cut": 0.7528801843317972,
+          "resource0_carrier_prevalence_intact_minus_cut": 0.6993087557603687,
+          "descendant_positive_prevalence_intact_minus_cut": 0.7332808811959087,
+          "resource0_mean_intact_minus_cut": 3.1475845851381803,
+          "positive_parent_birth_rate_intact_minus_cut": 0.0016599040944300996,
+          "zero_parent_birth_rate_intact_minus_cut": -0.0018331805682859762
+        },
+        {
+          "tick": 720,
+          "generation0_fraction_intact_minus_cut": -0.2033898305084746,
+          "resource0_positive_prevalence_intact_minus_cut": 0.7047566976489885,
+          "resource0_carrier_prevalence_intact_minus_cut": 0.5861126298523783,
+          "descendant_positive_prevalence_intact_minus_cut": 0.6787920384351407,
+          "resource0_mean_intact_minus_cut": 3.1917948786713115,
+          "positive_parent_birth_rate_intact_minus_cut": -0.0006319031135721903,
+          "zero_parent_birth_rate_intact_minus_cut": -0.0021312494449871235
+        },
+        {
+          "tick": 960,
+          "generation0_fraction_intact_minus_cut": -0.10714285714285714,
+          "resource0_positive_prevalence_intact_minus_cut": 0.7035714285714286,
+          "resource0_carrier_prevalence_intact_minus_cut": 0.4535714285714286,
+          "descendant_positive_prevalence_intact_minus_cut": 0.6885714285714286,
+          "resource0_mean_intact_minus_cut": 4.009043411165476,
+          "positive_parent_birth_rate_intact_minus_cut": -0.0010762360307425903,
+          "zero_parent_birth_rate_intact_minus_cut": -0.0011402508551881414
+        }
+      ]
+    }
+  ],
+  "route_audit": {
+    "schema": "se-sg56-resource0-carrier-penetrance-route-audit-v1",
+    "status": "DEVELOPMENT-FROZEN-MECHANISTIC-DIAGNOSIS",
+    "sg55_formal_replaced": false,
+    "sg55_formal_gate_changed": false,
+    "donor_panel_present": false,
+    "physical_attribution_fixture_present": false,
+    "designer_reward_present": false,
+    "outcome_dependent_stop_present": false,
+    "sg14_world_changed": false,
+    "sg14_mutation_changed": false,
+    "sg14_learning_changed": false,
+    "sg14_selection_changed": false,
+    "only_scientific_change": "continuous observation horizon 240 -> 960 with frozen checkpoints",
+    "claim_scope": "resource0 carrier population penetrance / cross-generation expansion mechanism; not evolved-value physical integration qualification"
+  },
+  "claim_boundary": "resource0 carrier population penetrance / cross-generation expansion mechanism; not evolved-value physical integration qualification"
+}
