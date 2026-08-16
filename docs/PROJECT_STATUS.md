@@ -9,7 +9,7 @@
 - **VAL-01 / evolved-value integration：ACTIVE。** 原始 ThoughtEvent 分层归因物理主实验仍未关闭；SG-44 已资格 controlled-value distributed attribution，但 controlled value 尚未被演化形成的 value interpretation 替换。
 - **SG-52F graph-owned value-locus bridge 已冻结为 mixed integrated development。** 4/4 mechanism/mutation/living-locus 健康，但 integrated direction 仅 1/4 正；其职责已收口为 owner reachability，不再作为 selection 结果。
 - **SG-52G standing value-locus efficacy 已完成。** 28/28 records byte-exact 回收；24/28 hard-mechanism healthy，candidate 4 因 `resolution_internal_resource_delta.0` 在 frozen hidden world 无实际 plasticity exposure 而 4/4 mechanism fail，负结果保留。其余 panel 已出现多个 result-blind ordinary-mutation value genotypes 的跨 condition retained-learning lifecycle advantage；因此 graph-owned value-locus candidate-space absence 已被排除。
-- **当前阶段门：恢复长程 endogenous value selection。** 不再增加 fixed-candidate assay；下一实验从 all-zero value founder 出发，使用 ordinary ongoing value-locus birth mutation + lifetime plasticity + SG-52A hidden-aperiodic lifecycle selection，并以 intact/write-cut 隔离 retained feedback learning。
+- **当前阶段门：SG-52H long-run endogenous value selection 已冻结为 DEVELOPMENT-READY。** 不再增加 fixed-candidate assay；从 all-zero value founder 出发，ordinary ongoing value-locus birth mutation + lifetime plasticity + SG-52A hidden-aperiodic lifecycle selection，以 intact/write-cut 隔离 retained feedback learning；2 新 schedule × 2 Action recoding，共 4 个 512-founder × 1024-cycle 本地长跑 record。
 - **PRED / GEN / TOPO：PARKED。** SG-51 的 direct Action-binding boundary 保留为未来设计约束；在 evolved-value integration 关闭且原始物理 ThoughtEvent attribution chain 无 controlled value 重跑前，不启动 prediction/generalization/topology 新层。
 - 主实验 authority：`docs/迭代/v0.193_思维链分层归因主实验链路.md`；统一能力重新对齐：`docs/迭代/v0.193_主体图统一能力实验重新对齐.md`。
 
@@ -43,7 +43,7 @@
 ## 5. 下一允许动作
 
 1. 冻结 SG-52G 结果：4/28 candidate-4 mechanism failure 原样保留，不事后删 panel；candidate-space absence 已被其余 mechanism-healthy records 否定。
-2. **直接恢复 SG-52 长程催化选择。** all-zero graph-owned value founder → ordinary ongoing `node_modulation_gate` mutation → ordinary lifetime feedback plasticity → hidden-aperiodic lifecycle selection；不得把 SG-52G candidate 3/9/21 选入初始化或 fitness。
+2. **运行已冻结 SG-52H 长程催化选择 development。** all-zero graph-owned value founder → ordinary ongoing `node_modulation_gate` mutation → ordinary lifetime feedback plasticity → hidden-aperiodic lifecycle selection；不得把 SG-52G candidate 3/9/21 选入初始化或 fitness；必须 4/4 完整 assemble 后再解释。
 3. 长程 development 只比较 result-blind value-locus distribution/lineage enrichment、intact/write-cut lifecycle direction 与 hidden-context behavior；不使用 observer trait 调 mutation、birth、death、policy 或 environment。
 4. 只有长程 selection 形成独立 replicated endogenous value interpretation 后，才把 evolved hereditary interpretation 接回 SG-38/44 同一抢夺—失去—重遇物理链，并在 **无 controlled value** 条件下重跑原始 ThoughtEvent 分层归因主实验。
 5. 第 4 步关闭前，PRED / GEN / TOPO 继续 PARKED。
@@ -61,7 +61,7 @@ SubjectEvolution
 │       ├── [FROZEN-BOUNDARY] SG-52E stable broad-structure trait not identified
 │       ├── [FROZEN-MIXED] SG-52F graph-owned value-locus integrated bridge
 │       ├── [FROZEN-DIAGNOSTIC] SG-52G standing value-locus efficacy (candidate-space absence rejected)
-│       └── [ACTIVE] SG-52H long-run endogenous graph-owned value selection
+│       └── [DEVELOPMENT-READY] SG-52H long-run endogenous graph-owned value selection (512 founders × 1024 cycles × 4 records)
 ├── [BRANCH-EXP]
 │   └── historical branch experiments frozen in result/history ledgers；不得替代当前主线
 ├── [PARAM-EXP]
@@ -72,14 +72,14 @@ SubjectEvolution
 │   ├── graph-owned value locus / feedback plasticity / ThoughtEvent assets retained
 │   └── PRED / GEN / TOPO PARKED until evolved-value integration closes
 ├── [ENGINEERING]
-│   └── SG-52G standing-value pair observer / 28-record fresh-process runner ready；shared runtime unchanged
+│   └── SG-52H 4-record long-run resumable runner / SHA-bound 128-cycle checkpoint ready；shared runtime unchanged
 └── [DOC-GOV]
     └── PROJECT_STATUS 从历史结果账本收口为 current-state owner；旧全文归档到 history/v0.193
 ```
 
 ## 7. 当前交付与验证边界
 
-- 本轮 SG-52E evidence freeze、SG-52F preregistration 与 study-local engineering 都必须保持 `PROJECT_STATUS.md` 同提交同步；不得产生普通 status-only progress commit。
+- 本轮 SG-52G evidence freeze、SG-52H preregistration 与 study-local engineering 都必须保持 `PROJECT_STATUS.md` 同提交同步；不得产生普通 status-only progress commit。
 - 本轮源码只新增/修改 study-specific experiment、tests 与研究文档，未改 shared runtime/config/checkpoint；validation impact guard 若仍判定无需 FULL，则按 INTEGRATION 收口；若 guard 判定共享影响，立即升级 FULL。
 - Git promotion 仍执行 exploration atomic commits → `git format-patch -k` → promotion `git am -k --3way` → main `git merge --ff-only`；失败 promotion branch 保留，多提交且已 merge 的 exploration/promotion branch 也不删除。
 - 灾难恢复交付必须保留真实 `.git` / refs / reflogs；增量升级只走 `se-workspace patch replay` 的 Exact Patch Replay 包。

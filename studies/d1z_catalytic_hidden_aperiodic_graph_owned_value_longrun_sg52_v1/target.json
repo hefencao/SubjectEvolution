@@ -1,0 +1,167 @@
+{
+  "canonical_sha256": "06a5bbeeea286f8ef435ed2174bc2fc529cefc23ea1f16e3e0ebf313e973d5af",
+  "checkpoint_interval_cycles": 128,
+  "contexts": {
+    "52721": {
+      "balanced_high_low": true,
+      "best_tick_periodic_accuracy_max_p96": 0.587890625,
+      "dwell_palette": [
+        32,
+        40,
+        48,
+        56,
+        72,
+        80,
+        88,
+        96
+      ],
+      "fingerprint": "179c919ffcaeddf2ccd97f177e7a53d696b30fdde21dcd52fdfd1c03b82ee149"
+    },
+    "52722": {
+      "balanced_high_low": true,
+      "best_tick_periodic_accuracy_max_p96": 0.6484375,
+      "dwell_palette": [
+        32,
+        40,
+        48,
+        56,
+        72,
+        80,
+        88,
+        96
+      ],
+      "fingerprint": "109bae1ce7bb10a4d277099259cb44a152d0b5d877383f3f0a16829cbf09c03a"
+    }
+  },
+  "expected_records": [
+    {
+      "recoding": "rest-contained",
+      "seed": 52721
+    },
+    {
+      "recoding": "signal-contained",
+      "seed": 52721
+    },
+    {
+      "recoding": "rest-contained",
+      "seed": 52722
+    },
+    {
+      "recoding": "signal-contained",
+      "seed": 52722
+    }
+  ],
+  "formal_evidence": false,
+  "parameters": {
+    "cycles": 1024,
+    "experience_density": 2,
+    "gate_max": 1.5,
+    "gate_min": -1.5,
+    "gate_mutation_std": 0.25,
+    "mutation_probability": 0.75,
+    "node_modulation_probability": 0.65,
+    "population_scale": 8,
+    "recodings": [
+      "rest-contained",
+      "signal-contained"
+    ],
+    "seeds": [
+      52721,
+      52722
+    ]
+  },
+  "parent_authority": "8f0886a609d34a0ad89ad4c977f46f7e6313a805",
+  "result_baked_candidates": [],
+  "result_baked_coordinate_filter": [],
+  "result_baked_sign_or_effect_threshold": null,
+  "route_audit": {
+    "claim_boundary": "Development long-run selection only. A completed panel can diagnose whether an all-zero graph-owned Objective-Fact value locus, supplied only by ordinary ongoing birth mutation and ordinary lifetime feedback plasticity, obtains coherent lifecycle selection under the qualified hidden-aperiodic world. It does not by itself qualify evolved value, and it cannot close the original ThoughtEvent layered-attribution experiment until the evolved hereditary interpretation is reconnected to the SG-38/44 physical robbery chain with controlled value removed.",
+    "correct_action_enters_subject_path": false,
+    "designer_good_bad_fact_signs": false,
+    "feedback_ingress_structure_mutation": false,
+    "feedback_plasticity_structure_mutation": false,
+    "fixed_candidate_assay_continues": false,
+    "founder_value_locus": "all-zero-node-modulation-gates",
+    "generic_topology_mutation_families": [
+      "node_modulation_gate"
+    ],
+    "hidden_regime_enters_subject_path": false,
+    "hidden_world_owner": "SG-52A qualified balanced aperiodic persistent regime",
+    "main_experiment_gap": "evolved-value-integration-before-uncontrolled-physical-thought-attribution-rerun",
+    "objective_fact_coordinate_count": 21,
+    "objective_fact_coordinates": [
+      "objective_delta.energy",
+      "objective_delta.integrity",
+      "objective_delta.fertility",
+      "objective_delta.position_x",
+      "objective_delta.position_y",
+      "objective_delta.velocity_x",
+      "objective_delta.velocity_y",
+      "objective_delta.information_store",
+      "objective_delta.resource_store_0",
+      "objective_delta.resource_store_1",
+      "objective_delta.resource_store_2",
+      "objective_delta.resource_store_3",
+      "resolution_resource_delta.0",
+      "resolution_resource_delta.1",
+      "resolution_resource_delta.2",
+      "resolution_resource_delta.3",
+      "resolution_internal_resource_delta.0",
+      "resolution_internal_resource_delta.1",
+      "resolution_internal_resource_delta.2",
+      "resolution_internal_resource_delta.3",
+      "resolution_energy_cost"
+    ],
+    "observer_context_adaptation_enters_fitness": false,
+    "observer_value_locus_distribution_enters_fitness": false,
+    "ordinary_birth_inheritance": true,
+    "ordinary_lifecycle_selection": true,
+    "ordinary_lifetime_feedback_plasticity": true,
+    "ordinary_ongoing_birth_mutation": true,
+    "policy_genotype_mutation": false,
+    "schema": "se-sg52h-hidden-aperiodic-graph-owned-value-longrun-route-audit-v1",
+    "sg52g_candidate_identity_enters_fitness": false,
+    "sg52g_candidate_identity_enters_founder": false,
+    "sg52g_candidate_identity_enters_mutation": false,
+    "sg52g_candidate_space_absence_rejected": true,
+    "status": "ROUTE-RESTORED-LONGRUN-ENDOGENOUS-VALUE-SELECTION",
+    "task_exposure_filter_applied": false,
+    "write_cut_control": "post-world-step acquired node/edge delta clear only"
+  },
+  "schema": "se-sg52h-hidden-aperiodic-graph-owned-value-longrun-target-v1",
+  "source_identity": [
+    {
+      "path": "src/se/experiments/catalytic_hidden_aperiodic_graph_owned_value_longrun_sg52.py",
+      "sha256": "cede20466c99497d6db764f1efd821efa1e201a3450d51c9764e028762368208"
+    },
+    {
+      "path": "studies/d1z_catalytic_hidden_aperiodic_graph_owned_value_longrun_sg52_v1/run_development_resumable_processes.py",
+      "sha256": "b32abdfdd034b5983f83bdc672f0d62dad0c6c2f6cfa2089df044d84c39ec5e0"
+    },
+    {
+      "path": "src/se/experiments/catalytic_hidden_aperiodic_graph_owned_value_locus_sg52.py",
+      "sha256": "bb857ace321a981ce2f99e0fc88c2c12897f424be65b7265e9c31f6e6e7a56d2"
+    },
+    {
+      "path": "src/se/experiments/catalytic_endogenous_value_hidden_aperiodic_sg52.py",
+      "sha256": "032d5b819b64478496dbbdd7bbd85e7674ee51b46e4c422856d1023d0ce194b8"
+    },
+    {
+      "path": "src/se/experiments/catalytic_hidden_aperiodic_feedback_identifiability_sg52.py",
+      "sha256": "868d002e77286e2dd8a093e316eb12a83c93b593400560649bfad71e858150d4"
+    },
+    {
+      "path": "src/se/experiments/catalytic_feedback_network_incubation_f1_within_world_selection.py",
+      "sha256": "df9aeb37cb121c1ae9b50449473140f2356def8d67f2d1c297e956f6f8121518"
+    },
+    {
+      "path": "src/se/experiments/catalytic_feedback_network_incubation_f1_context_reversal.py",
+      "sha256": "4676d3f71e0c04a716ed0cbad2e33f85ec07f0c6e91283407afc6ec1315155d4"
+    },
+    {
+      "path": "src/se/subject_vm/lifecycle.py",
+      "sha256": "f30d5f19ad6be20d297675ac3b372dbd2c459cba64bb82f58afaee323a63c398"
+    }
+  ],
+  "stage": "SG-52H"
+}
