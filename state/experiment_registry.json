@@ -1,8 +1,8 @@
 {
   "format_version": 1,
-  "active_experiment_id": "KNOW-CONTROL-01",
+  "active_experiment_id": null,
   "next_experiment_ids": [
-    "KNOW-CONTROL-01"
+    "GEN-CONTROL-01"
   ],
   "experiments": [
     {
@@ -107,7 +107,7 @@
     },
     {
       "id": "KNOW-CONTROL-01",
-      "status": "DEVELOPMENT_READY",
+      "status": "COMPLETE_DEVELOPMENT_SUPPORTED",
       "evidence_class": "DEVELOPMENT",
       "source_doc": "docs/迭代/v0.193_KNOW_CONTROL_01_知识传播对照.md",
       "target_path": "studies/d1z_knowledge_propagation_control_kc01_v1/target.json",
@@ -136,14 +136,16 @@
       },
       "runbook": "studies/d1z_knowledge_propagation_control_kc01_v1/LOCAL_RUN_COMMANDS.md",
       "evidence_ids": [
-        "EVID-KNOW-OWNER-AUDIT"
+        "EVID-KNOW-OWNER-AUDIT",
+        "EVID-KNOW-CONTROL-01-DEVELOPMENT"
       ],
       "stop_first_enforced": true,
-      "formal_evidence": false
+      "formal_evidence": false,
+      "result_summary": "8/8 seeds: committed transfer with zero recipient direct samples; positive/negative residual and paired Action directions correct; cut/mismatch exact-null."
     },
     {
       "id": "GEN-CONTROL-01",
-      "status": "BLOCKED_BACKLOG",
+      "status": "BACKLOG_HYPOTHESIS_ONLY",
       "evidence_class": "PLANNED",
       "source_doc": "docs/迭代/v0.193_归因能力边界与预测泛化阶段分层.md",
       "purpose": "Add generalization learning as a comparison/control after knowledge propagation.",
@@ -151,10 +153,8 @@
       "resource_policy": {
         "parallel_workers_required": false
       },
-      "blocked_by": [
-        "KNOW-CONTROL-01"
-      ],
-      "note": "Sequence is fixed by current user decision: knowledge propagation control first, generalization control second."
+      "blocked_by": [],
+      "note": "Knowledge propagation control is frozen supported. Generalization is now the next candidate, but must define stop-first, A-E competition and mechanism admission before preregistration."
     }
   ]
 }

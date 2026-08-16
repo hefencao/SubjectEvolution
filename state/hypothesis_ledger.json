@@ -83,60 +83,112 @@
     },
     {
       "issue_id": "ISSUE-ATTR-NEXT-CONTROLS",
-      "status": "ACTIVE",
-      "question": "What additional capability explains behavior beyond the current feedback-plasticity attribution path when knowledge propagation and later generalization are introduced as controls?",
+      "status": "RESOLVED_KNOWLEDGE_CONTROL",
+      "question": "Does the existing knowledge-propagation comparison route add an independently auditable causal path beyond direct recipient feedback?",
       "competing_explanations": [
         {
           "id": "HYP-NEXT-A-EXPOSURE",
           "class": "A_signal_exposure_insufficient",
-          "status": "CONTROLLED_BY_KNOW_COMPONENT_ASSAY",
+          "status": "DISFAVORED_CONTROLLED_TRANSFER_EXPOSURE_SUFFICIENT",
           "statement": "Knowledge-control failure could be exposure-related; KNOW-CONTROL-01 fixes one committed transferred copy with known confidence/cost and zero recipient direct feedback before probe.",
           "evidence_ids": [
-            "EVID-KNOW-OWNER-AUDIT"
-          ],
-          "next_experiment_ids": [
-            "KNOW-CONTROL-01"
+            "EVID-KNOW-CONTROL-01-DEVELOPMENT"
           ]
         },
         {
           "id": "HYP-NEXT-B-OWNER",
           "class": "B_owner_missing",
-          "status": "DISFAVORED_EXISTING_OWNER_PRESENT",
+          "status": "REJECTED_FOR_KNOW_CONTROL_EXISTING_OWNER_WORKS",
           "statement": "A distinct new knowledge-propagation owner is not currently missing: the legacy KnowledgeSystem already owns transfer/outcome/policy publication for a mutually-exclusive comparison baseline.",
           "evidence_ids": [
-            "EVID-KNOW-OWNER-AUDIT"
-          ],
-          "next_experiment_ids": [
-            "KNOW-CONTROL-01"
+            "EVID-KNOW-OWNER-AUDIT",
+            "EVID-KNOW-CONTROL-01-DEVELOPMENT"
           ]
         },
         {
           "id": "HYP-NEXT-C-VALUE",
           "class": "C_value_system_absent",
-          "status": "NEUTRALIZED_IN_KNOW_COMPONENT_ASSAY",
+          "status": "NEUTRALIZED_NOT_TESTED",
           "statement": "KNOW-CONTROL-01 uses a controlled one-coordinate recipient preference only to isolate propagation; it makes no general value-system claim.",
           "evidence_ids": [
-            "EVID-SG57-FORMAL"
+            "EVID-KNOW-CONTROL-01-DEVELOPMENT"
           ]
         },
         {
           "id": "HYP-NEXT-D-SELECTION",
           "class": "D_selection_pressure_insufficient",
-          "status": "NOT_APPLICABLE_TO_KNOW_COMPONENT_ASSAY",
+          "status": "NOT_APPLICABLE",
           "statement": "KNOW-CONTROL-01 is a non-evolutionary component comparison, so selection pressure cannot explain its propagation result.",
-          "evidence_ids": [],
-          "next_experiment_ids": [
-            "KNOW-CONTROL-01"
-          ]
+          "evidence_ids": []
         },
         {
           "id": "HYP-NEXT-E-IDENTIFIABILITY",
           "class": "E_task_not_identifiable",
-          "status": "ACTIVE_CONTROLLED_BY_CUT_MISMATCH_SIGN",
+          "status": "DISFAVORED_CUT_MISMATCH_SIGN_CONTROLS_PASS",
           "statement": "Transfer-cut, exact context-mismatch and sign-inverted transferred content are preregistered to distinguish propagation-specific effects from generic policy drift.",
+          "evidence_ids": [
+            "EVID-KNOW-CONTROL-01-DEVELOPMENT"
+          ]
+        }
+      ]
+    },
+    {
+      "issue_id": "ISSUE-GEN-CONTROL",
+      "status": "ACTIVE",
+      "question": "What does a genuine generalization-learning control add beyond exact-context graph feedback and exact-context transferred knowledge?",
+      "competing_explanations": [
+        {
+          "id": "HYP-GEN-A-EXPOSURE",
+          "class": "A_signal_exposure_insufficient",
+          "status": "UNASSESSED",
+          "statement": "Apparent failure to generalize may reflect insufficient coverage of source contexts or transfer support rather than missing reusable representation.",
           "evidence_ids": [],
           "next_experiment_ids": [
-            "KNOW-CONTROL-01"
+            "GEN-CONTROL-01"
+          ]
+        },
+        {
+          "id": "HYP-GEN-B-OWNER",
+          "class": "B_owner_missing",
+          "status": "ACTIVE",
+          "statement": "No current qualified owner may represent reusable cross-context consequence structure independently of concrete Action/context bindings.",
+          "evidence_ids": [
+            "EVID-SG57-FORMAL",
+            "EVID-KNOW-CONTROL-01-DEVELOPMENT"
+          ],
+          "next_experiment_ids": [
+            "GEN-CONTROL-01"
+          ]
+        },
+        {
+          "id": "HYP-GEN-C-VALUE",
+          "class": "C_value_system_absent",
+          "status": "DISFAVORED_FOR_BOUNDED_RESOURCE0",
+          "statement": "A total absence of value interpretation is the primary reason unseen-context reuse would fail.",
+          "evidence_ids": [
+            "EVID-SG57-FORMAL"
+          ]
+        },
+        {
+          "id": "HYP-GEN-D-SELECTION",
+          "class": "D_selection_pressure_insufficient",
+          "status": "UNASSESSED",
+          "statement": "Any later evolutionary generalization effect may fail because reusable structure is not selected strongly enough, even if a component exists.",
+          "evidence_ids": [],
+          "next_experiment_ids": [
+            "GEN-CONTROL-01"
+          ]
+        },
+        {
+          "id": "HYP-GEN-E-IDENTIFIABILITY",
+          "class": "E_task_not_identifiable",
+          "status": "ACTIVE",
+          "statement": "A proposed generalization task may be solvable by exact-context lookup, Action-index bias, or observer mapping rather than reusable cross-context structure.",
+          "evidence_ids": [
+            "EVID-KNOW-CONTROL-01-DEVELOPMENT"
+          ],
+          "next_experiment_ids": [
+            "GEN-CONTROL-01"
           ]
         }
       ]
@@ -145,24 +197,26 @@
   "mechanism_proposals": [
     {
       "id": "MECH-KNOWLEDGE-PROPAGATION-CONTROL",
-      "status": "REUSE_EXISTING_BASELINE_NO_NEW_OWNER",
+      "status": "EXISTING_BASELINE_CONFIRMED_NO_NEW_OWNER",
       "mechanism_kind": "route",
       "statement": "Reuse the existing legacy KnowledgeSystem transfer + K3 policy route as a mutually-exclusive comparison/control; do not add a new knowledge route.",
       "unexplained_observation_evidence_ids": [
-        "EVID-SG57-FORMAL",
-        "EVID-KNOW-OWNER-AUDIT"
+        "EVID-KNOW-CONTROL-01-DEVELOPMENT"
       ],
-      "existing_mechanisms_inadequate_reason": "Not applicable for new-mechanism admission: owner audit shows the existing legacy route already supplies the required propagation/control surface.",
+      "existing_mechanisms_inadequate_reason": "No inadequacy remains for the comparison role: the existing route passed the frozen propagation control.",
       "next_experiment_id": "KNOW-CONTROL-01",
       "note": "Existing-route reuse. New runtime mechanism admission is not authorized or required."
     },
     {
       "id": "MECH-GENERALIZATION-CONTROL",
-      "status": "PARKED",
+      "status": "HYPOTHESIS_ONLY",
       "mechanism_kind": "route",
       "statement": "Generalization-learning control after knowledge propagation.",
-      "unexplained_observation_evidence_ids": [],
-      "existing_mechanisms_inadequate_reason": "",
+      "unexplained_observation_evidence_ids": [
+        "EVID-SG57-FORMAL",
+        "EVID-KNOW-CONTROL-01-DEVELOPMENT"
+      ],
+      "existing_mechanisms_inadequate_reason": "Current qualified feedback attribution and transferred knowledge are exact-context/concrete-binding mechanisms; neither yet qualifies reuse in an unseen but structurally related context.",
       "next_experiment_id": "GEN-CONTROL-01"
     },
     {

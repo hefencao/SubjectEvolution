@@ -80,31 +80,32 @@
     },
     {
       "id": "CAP-KNOWLEDGE-PROPAGATION-CONTROL",
-      "status": "EXISTING_LEGACY_BASELINE_PREREGISTERING_CONTROL",
-      "claim": "An existing legacy KnowledgeSystem already owns transferable knowledge copies, local verification and a mutually-exclusive knowledge-policy residual; KNOW-CONTROL-01 reuses it as a comparison control rather than adding a new runtime owner.",
+      "status": "DEVELOPMENT_SUPPORTED_EXISTING_LEGACY_BASELINE",
+      "claim": "The existing legacy KnowledgeSystem can propagate exact-context local consequence content to a recipient with zero direct outcome samples and causally shift ordinary Action through the existing K3 knowledge-policy residual.",
       "source_docs": [
+        "docs/results/KNOW_CONTROL_01_KNOWLEDGE_PROPAGATION.md",
         "docs/ARCHITECTURE.md",
-        "docs/KNOWLEDGE_ARCHITECTURE.md",
-        "docs/迭代/v0.193_KNOW_CONTROL_01_知识传播对照.md"
+        "docs/KNOWLEDGE_ARCHITECTURE.md"
       ],
       "evidence_ids": [
-        "EVID-KNOW-OWNER-AUDIT"
+        "EVID-KNOW-OWNER-AUDIT",
+        "EVID-KNOW-CONTROL-01-DEVELOPMENT"
       ],
       "limits": [
-        "Legacy comparison baseline only; it cannot simultaneously own optional Action residuals with SubjectVM",
-        "Propagation control is not knowledge acquisition, generalization, selection, or production-architecture qualification"
+        "Legacy mutually-exclusive comparison baseline only; not simultaneous with SubjectVM optional Action residual",
+        "Exact-context propagation only; not knowledge acquisition, generalization, selection, or production architecture qualification"
       ]
     },
     {
       "id": "CAP-GENERALIZATION-LEARNING-CONTROL",
-      "status": "BLOCKED",
+      "status": "NOT_IMPLEMENTED_NEXT_CANDIDATE",
       "claim": "Generalization learning as a later comparison/control after knowledge propagation.",
       "source_docs": [
         "docs/迭代/v0.193_归因能力边界与预测泛化阶段分层.md"
       ],
       "evidence_ids": [],
       "limits": [
-        "Blocked until KNOW-CONTROL-01 is designed/completed and its evidence is frozen"
+        "Next candidate after knowledge propagation control; mechanism/design not yet admitted or preregistered"
       ]
     }
   ]

@@ -38,13 +38,23 @@
     },
     {
       "id": "DEC-KNOW-REUSE-EXISTING-BASELINE",
-      "status": "ACTIVE",
-      "decision": "KNOW-CONTROL-01 must reuse the already implemented legacy KnowledgeSystem as a mutually-exclusive comparison baseline. Do not add a knowledge middleware, second SubjectVM network, or simultaneous competing Action-residual owner merely to create this control.",
+      "status": "CONFIRMED",
+      "decision": "KNOW-CONTROL-01 confirms the already implemented legacy KnowledgeSystem is sufficient as a mutually-exclusive knowledge-propagation comparison baseline. Stop inventing a new knowledge middleware/second SubjectVM route for this control.",
       "evidence_ids": [
         "EVID-KNOW-OWNER-AUDIT",
+        "EVID-KNOW-CONTROL-01-DEVELOPMENT",
         "EVID-SG57-FORMAL"
       ],
       "source_doc": "docs/迭代/v0.193_KNOW_CONTROL_01_知识传播对照.md"
+    },
+    {
+      "id": "DEC-KNOW-TO-GEN-SEQUENCE",
+      "status": "ACTIVE",
+      "decision": "Knowledge propagation control is frozen supported; the next candidate is GEN-CONTROL-01. Do not preregister it until its own stop-first design, A-E explanation competition, and mechanism-admission question are resolved.",
+      "evidence_ids": [
+        "EVID-KNOW-CONTROL-01-DEVELOPMENT"
+      ],
+      "source_doc": "docs/results/KNOW_CONTROL_01_KNOWLEDGE_PROPAGATION.md"
     }
   ]
 }
