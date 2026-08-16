@@ -18,6 +18,13 @@ analyses/*
 !analyses/README.md
 state/*
 !state/README.md
+!state/governance_manifest.json
+!state/capability_registry.json
+!state/experiment_registry.json
+!state/hypothesis_ledger.json
+!state/decision_ledger.json
+!state/evidence_ledger.json
+!state/governance_incidents.json
 
 # Formal experiment runtime scratch is reproducible and not frozen evidence.
 studies/**/final/*_runtime/

@@ -12,6 +12,43 @@
 4. 是否已经出现第二次同类 negative；若是，必须先做路线恢复审查，禁止机械调 seed、threshold、density、horizon 或 selector；
 5. 当前是否仍应“先构建、后资格”。能力/环境机制尚未完成时，审计不能替代实现。
 
+
+### 1.0 状态治理优先于文档重建
+
+Markdown 继续拥有机制、长期规则和完整结果叙事；`state/` 只拥有**当前 cross-link 与机器可检查状态**。每轮必须先读 `state/governance_manifest.json` 与五个 registry，再按 manifest 指向的 Markdown owner 展开。禁止从最近 handoff、最近实验文档或 `PROJECT_STATUS` 单独反推完整项目状态。
+
+五个 canonical registry 固定为：
+
+- `capability_registry.json`：当前已资格/未资格能力与 claim boundary；
+- `experiment_registry.json`：实验身份、状态、停止/支持条件、要区分的解释；
+- `hypothesis_ledger.json`：失败结果的竞争解释与 mechanism proposal；
+- `decision_ledger.json`：已做决定、证据和下一顺序；
+- `evidence_ledger.json`：formal/development/contract evidence 的身份与 artifact。
+
+`governance_incidents.json` 单独维护“同类错误第二次出现 → 自动化评估”，不算第六个科学 registry。
+
+### 1.0.1 解释竞争优先
+
+失败后默认先维护以下五类竞争解释，不直接把局部 task queue 当答案：
+
+- A `signal exposure insufficient`；
+- B `owner missing`；
+- C `value system absent`；
+- D `selection pressure insufficient`；
+- E `task not identifiable`。
+
+允许增加更细子类，但不得跳过 A～E。下一实验首先声明“它区分哪几个解释”，而不是只写“看看这个方案行不行”。
+
+### 1.0.2 新机制进入门槛
+
+新增 substrate / middleware / route / owner / selector 前，必须回答：**它解决哪一个当前无法由已有机制解释的观察？** 至少绑定已有 evidence，并说明为何现有机制不足；否则 proposal 只能留在 `hypothesis_ledger` 的 `HYPOTHESIS_ONLY`，不得直接实现。
+
+### 1.0.3 Stop-first 与重复错误自动化
+
+新实验先写停止条件，再写支持条件、协议与解释。停止条件回答“哪种观察足以让我们停止这条路线”，不能在结果后补。
+
+同类操作/治理错误第二次出现时必须评估机器检查；若可自动化则加入 `se-workspace governance check` 或同等级 gate。第三次仍由用户手工纠正，视为治理失败，除非已明确记录自动化不可行的理由。
+
 ### 1.1 路线阻塞恢复审查
 
 连续负结果或第二次校准同一失败模式后，必须重新读取项目 capability/ownership architecture，盘点已实现能力和冻结证据，并至少比较：
@@ -134,6 +171,7 @@ bootstrap 只用于让通用架构可执行和可审计。任何 fixed mean、si
 | 知识层长期专项设计评估 | `docs/KNOWLEDGE_ARCHITECTURE.md` | 当前 runtime 状态、正式结果 |
 | 分化/功能张量长期专项设计评估 | `docs/DIFFERENTIATION_ARCHITECTURE_ASSESSMENT.md` | 当前 runtime 状态、正式结果 |
 | intervention taxonomy 与 entertainment 专项边界 | `docs/INTERVENTION_PROTOCOL.md` | 通用科学治理、当前实验状态 |
+| 当前机器状态 cross-link、active/next、registry identity | `state/governance_manifest.json` + 五个 canonical registry | 完整机制叙事、历史结果全文 |
 | 当前任务树、当前 authority、下一实现边界 | `docs/PROJECT_STATUS.md` | 历史结果正文、长期治理规则 |
 | 当前尚未解决的科学问题 | `docs/SCIENTIFIC_ISSUES.md` | 已关闭问题、冻结结果日志 |
 | 已冻结且验证的科学结果 | `docs/results/` | 下一轮计划、活动治理 |

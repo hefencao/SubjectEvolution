@@ -1,0 +1,182 @@
+{
+  "format_version": 1,
+  "canonical_failure_classes": [
+    {
+      "code": "A_signal_exposure_insufficient",
+      "label": "signal exposure insufficient"
+    },
+    {
+      "code": "B_owner_missing",
+      "label": "owner missing"
+    },
+    {
+      "code": "C_value_system_absent",
+      "label": "value system absent"
+    },
+    {
+      "code": "D_selection_pressure_insufficient",
+      "label": "selection pressure insufficient"
+    },
+    {
+      "code": "E_task_not_identifiable",
+      "label": "task not identifiable"
+    }
+  ],
+  "issues": [
+    {
+      "issue_id": "ISSUE-VAL-INTEGRATION-FAILURE-CHAIN",
+      "status": "RESOLVED_BOUNDED",
+      "question": "Why did earlier evolved-value integration attempts fail before SG-57?",
+      "competing_explanations": [
+        {
+          "id": "HYP-VAL-A-EXPOSURE",
+          "class": "A_signal_exposure_insufficient",
+          "status": "DISFAVORED_AS_PRIMARY",
+          "statement": "Useful value/feedback signal exposure is too sparse to reach the population or physical attribution interface.",
+          "evidence_ids": [
+            "EVID-SG56-DEVELOPMENT",
+            "EVID-SG57-FORMAL"
+          ]
+        },
+        {
+          "id": "HYP-VAL-B-OWNER",
+          "class": "B_owner_missing",
+          "status": "DISFAVORED_BOUNDED",
+          "statement": "The graph-owned value/feedback/ThoughtEvent owners needed by the bounded integration are absent or mismatched.",
+          "evidence_ids": [
+            "EVID-SG44-FORMAL",
+            "EVID-SG57-FORMAL"
+          ]
+        },
+        {
+          "id": "HYP-VAL-C-VALUE-ABSENT",
+          "class": "C_value_system_absent",
+          "status": "DISFAVORED_BOUNDED",
+          "statement": "Ordinary lifecycle selection cannot form a usable hereditary resource0 value sign carrier.",
+          "evidence_ids": [
+            "EVID-SG56-DEVELOPMENT",
+            "EVID-SG57-FORMAL"
+          ]
+        },
+        {
+          "id": "HYP-VAL-D-SELECTION-PRESSURE",
+          "class": "D_selection_pressure_insufficient",
+          "status": "PARTIAL_NOT_PRIMARY",
+          "statement": "Selection leverage is too weak to enrich useful carrier sign/prevalence.",
+          "evidence_ids": [
+            "EVID-SG55-FORMAL",
+            "EVID-SG56-DEVELOPMENT",
+            "EVID-SG57-FORMAL"
+          ]
+        },
+        {
+          "id": "HYP-VAL-E-PANEL-IDENTIFIABILITY",
+          "class": "E_task_not_identifiable",
+          "status": "SUPPORTED_FOR_SG55_RESOLVED_BY_SG57",
+          "statement": "A finite blind donor panel confounds carrier prevalence/sampling variance with physical integration, making SG-55 an overly strong assay of the main question.",
+          "evidence_ids": [
+            "EVID-SG55-FORMAL",
+            "EVID-SG57-FORMAL"
+          ]
+        }
+      ]
+    },
+    {
+      "issue_id": "ISSUE-ATTR-NEXT-CONTROLS",
+      "status": "ACTIVE",
+      "question": "What additional capability explains behavior beyond the current feedback-plasticity attribution path when knowledge propagation and later generalization are introduced as controls?",
+      "competing_explanations": [
+        {
+          "id": "HYP-NEXT-A-EXPOSURE",
+          "class": "A_signal_exposure_insufficient",
+          "status": "UNASSESSED",
+          "statement": "Any apparent knowledge/generalization failure may be caused by insufficient exposure/support rather than missing capability.",
+          "evidence_ids": [],
+          "next_experiment_ids": [
+            "KNOW-CONTROL-01"
+          ]
+        },
+        {
+          "id": "HYP-NEXT-B-OWNER",
+          "class": "B_owner_missing",
+          "status": "ACTIVE",
+          "statement": "A distinct knowledge-propagation owner/route may be missing from the current comparison even though graph-native feedback plasticity is qualified.",
+          "evidence_ids": [
+            "EVID-SG57-FORMAL"
+          ],
+          "next_experiment_ids": [
+            "KNOW-CONTROL-01"
+          ]
+        },
+        {
+          "id": "HYP-NEXT-C-VALUE",
+          "class": "C_value_system_absent",
+          "status": "DISFAVORED_FOR_BOUNDED_RESOURCE0",
+          "statement": "The next-control gap is primarily caused by absence of any value carrier.",
+          "evidence_ids": [
+            "EVID-SG57-FORMAL"
+          ]
+        },
+        {
+          "id": "HYP-NEXT-D-SELECTION",
+          "class": "D_selection_pressure_insufficient",
+          "status": "UNASSESSED",
+          "statement": "Any later comparison difference may reflect selection leverage rather than knowledge/generalization capability.",
+          "evidence_ids": [],
+          "next_experiment_ids": [
+            "KNOW-CONTROL-01"
+          ]
+        },
+        {
+          "id": "HYP-NEXT-E-IDENTIFIABILITY",
+          "class": "E_task_not_identifiable",
+          "status": "ACTIVE",
+          "statement": "A knowledge-vs-feedback control can be uninterpretable if the task does not causally separate knowledge propagation from feedback plasticity.",
+          "evidence_ids": [],
+          "next_experiment_ids": [
+            "KNOW-CONTROL-01"
+          ]
+        }
+      ]
+    }
+  ],
+  "mechanism_proposals": [
+    {
+      "id": "MECH-KNOWLEDGE-PROPAGATION-CONTROL",
+      "status": "HYPOTHESIS_ONLY",
+      "mechanism_kind": "route",
+      "statement": "Potential knowledge-propagation route/control to compare against graph-native feedback plasticity.",
+      "unexplained_observation_evidence_ids": [],
+      "existing_mechanisms_inadequate_reason": "",
+      "next_experiment_id": "KNOW-CONTROL-01",
+      "note": "Do not implement until a concrete unexplained observation and inadequacy of existing mechanisms are recorded."
+    },
+    {
+      "id": "MECH-GENERALIZATION-CONTROL",
+      "status": "PARKED",
+      "mechanism_kind": "route",
+      "statement": "Generalization-learning control after knowledge propagation.",
+      "unexplained_observation_evidence_ids": [],
+      "existing_mechanisms_inadequate_reason": "",
+      "next_experiment_id": "GEN-CONTROL-01"
+    },
+    {
+      "id": "MECH-PRED-P1",
+      "status": "PARKED",
+      "mechanism_kind": "prediction_owner",
+      "statement": "P0-authorized fixed-topology prediction projection + commitment/error lifecycle.",
+      "unexplained_observation_evidence_ids": [
+        "EVID-P0-STORAGE-AUDIT"
+      ],
+      "existing_mechanisms_inadequate_reason": "P0 found no explicit SubjectVM prediction readout/commitment/error owner, but the current user sequence parks implementation behind knowledge/generalization controls."
+    }
+  ],
+  "mechanism_admission_rule": {
+    "required_fields_before_implementation": [
+      "mechanism_kind",
+      "unexplained_observation_evidence_ids",
+      "existing_mechanisms_inadequate_reason"
+    ],
+    "otherwise_status": "HYPOTHESIS_ONLY"
+  }
+}

@@ -1,0 +1,85 @@
+{
+  "format_version": 1,
+  "project": "SubjectEvolution",
+  "state_epoch_source_head": "d4f34839feae1fcd4b80155b73487a859f109394",
+  "authority_order": [
+    "state/governance_manifest.json",
+    "state/capability_registry.json",
+    "state/experiment_registry.json",
+    "state/hypothesis_ledger.json",
+    "state/decision_ledger.json",
+    "state/evidence_ledger.json",
+    "docs/PROJECT_CHARTER.md",
+    "docs/PROJECT_GOVERNANCE.md",
+    "docs/ARCHITECTURE.md",
+    "docs/PARTITIONED_SUBJECT_GRAPH_VM.md",
+    "docs/PROJECT_STATUS.md",
+    "docs/SCIENTIFIC_ISSUES.md",
+    "docs/THOUGHT_EVENT_LANGUAGE_COGNITION.md",
+    "active experiment/design documents",
+    "handoff/navigation"
+  ],
+  "required_machine_state": [
+    "state/capability_registry.json",
+    "state/experiment_registry.json",
+    "state/hypothesis_ledger.json",
+    "state/decision_ledger.json",
+    "state/evidence_ledger.json"
+  ],
+  "active_research_line": "ATTR-CAPABILITY-BOUNDARY-CONTROLS",
+  "active_task": {
+    "id": "GOV-STATE-01",
+    "type": "ENGINEERING",
+    "status": "COMPLETE",
+    "purpose": "Replace prose-first context reconstruction with a machine-readable first-read state plane and automated governance checks."
+  },
+  "active_experiment_id": null,
+  "next_experiment_ids": [
+    "KNOW-CONTROL-01"
+  ],
+  "hard_blocks": [
+    "GEN-CONTROL-01",
+    "PRED-P1",
+    "TOPO-T0"
+  ],
+  "handoff_required_tokens": [
+    "SG-57",
+    "知识传播",
+    "泛化学习"
+  ],
+  "new_mechanism_gate": {
+    "mechanism_kinds": [
+      "substrate",
+      "middleware",
+      "route",
+      "owner",
+      "selector",
+      "prediction_owner",
+      "knowledge_route",
+      "generalization_route",
+      "topology_mutation"
+    ],
+    "required_question": "它解决哪一个当前无法由已有机制解释的观察？",
+    "required_fields": [
+      "mechanism_kind",
+      "unexplained_observation_evidence_ids",
+      "existing_mechanisms_inadequate_reason"
+    ],
+    "default_without_answer": "HYPOTHESIS_ONLY"
+  },
+  "experiment_design_order": [
+    "stop_conditions",
+    "support_conditions",
+    "protocol",
+    "interpretation"
+  ],
+  "failure_policy": "competing_explanations_first",
+  "canonical_failure_classes": [
+    "A_signal_exposure_insufficient",
+    "B_owner_missing",
+    "C_value_system_absent",
+    "D_selection_pressure_insufficient",
+    "E_task_not_identifiable"
+  ],
+  "repeated_error_policy": "On the second occurrence of the same error class, record an automation assessment. A third manual recurrence is a governance failure unless automation is infeasible and reasoned."
+}

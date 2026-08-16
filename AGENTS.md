@@ -17,17 +17,19 @@
 
 ## 2. 开始工作前的权威读取顺序
 
-按任务相关性读取，但不得跳过对应 owner：
+每轮先恢复**机器状态**，再读长文档；不得只凭最近 handoff/聊天/单份 Markdown 重建项目状态：
 
-1. `docs/PROJECT_CHARTER.md`：项目使命与解释边界；
-2. `docs/PROJECT_GOVERNANCE.md`：长期科学/推断/探针/文档治理；
-3. `docs/ARCHITECTURE.md`：当前系统依赖结构；
-4. `docs/PARTITIONED_SUBJECT_GRAPH_VM.md`：当前 Subject Graph VM 机制合同；
-5. `docs/PROJECT_STATUS.md`：当前任务树、当前 authority 和下一边界；
-6. `docs/SCIENTIFIC_ISSUES.md`：当前尚未解决的科学问题；
-7. 具体领域研究合同，如 `docs/THOUGHT_EVENT_LANGUAGE_COGNITION.md`；
+1. `state/governance_manifest.json`；
+2. `state/capability_registry.json`；
+3. `state/experiment_registry.json`；
+4. `state/hypothesis_ledger.json`；
+5. `state/decision_ledger.json`；
+6. `state/evidence_ledger.json`；
+7. 再按 manifest 的 `authority_order` 读取 `PROJECT_CHARTER / PROJECT_GOVERNANCE / ARCHITECTURE / PARTITIONED_SUBJECT_GRAPH_VM / PROJECT_STATUS / SCIENTIFIC_ISSUES` 与具体领域合同；
 8. 执行相关任务再读 `docs/WORKFLOW_PROFILES.md` 与 `docs/TESTING.md`；
 9. 已冻结数值/结论只查 `docs/results/`，不要从活动文档反推历史结果。
+
+可先运行 `se-workspace governance status --project .` 快速查看当前/下一状态；正式修改前必须确保 `se-workspace governance check --project .` 能解释当前机器状态，不能用 CLI 摘要代替读取 registry 本体。
 
 文档职责的唯一权威矩阵见 `docs/PROJECT_GOVERNANCE.md` 的“文档权威”章节。
 
