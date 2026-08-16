@@ -47,8 +47,8 @@
 
 1. SG-52I 原 formal verdict 以 `INVALID-ASSESSOR-RECODING-BUG` 冻结；posthoc corrected 1/8 只作诊断，不修改 frozen target/source，也不重新定义 formal 成功。
 2. **停止继续 SG-52 hidden-proxy rescue。** 不调 context gate、hidden dwell、contest/cost/horizon、learning rate，不再加 candidate/garden/coordinate 筛选。
-3. 回到原始 ThoughtEvent 主实验，结果前冻结 SG-53 evolved-value physical integration development：全新 long-run selection source 从 zero founder 演化；final donor 只按 living lineage identity 取 representative，不按 gate sign / lifecycle outcome / context score 选 winner；清空 lifetime acquired state后，把 donor 在 SG-38 从一开始就固定的 `resolution_resource_delta.0` hereditary gate 接回 SG-44 robbery early/late causal chain。
-4. SG-53 必须保留 controlled `+1` 仅作 fixture-health 对照、zero-value / recall-cut / write-cut controls；treatment 的 value authority 只能来自 donor hereditary gate。若 direct integration 失败，按主实验第 7 节 owner 分流，而不是先救 SG-52 proxy。
+3. **SG-53 已 result-before 实现并等待本地 development。** 两个全新 long-run selection source `53001/53002` × 两种 hidden-world Action recoding，共4条512-founder/1024-cycle selection record；final donor 固定按“最小 living intact lineage ID → lineage 内最小 entity ID”取 representative，不读取 gate sign / lifecycle outcome / context score / survivor rank。
+4. 每个 donor 只把 SG-38 从一开始就固定的 `resolution_resource_delta.0` hereditary modulation scalar 原样映射到同一 physical-loss feedback owner；fresh SG-38 simulation 不转移 lifetime acquired state。随后运行 exposure/defense causal world × 两种 physical Action recoding × `evolved-intact / causal-recall-cut / noncausal-recall-cut / write-cut / zero-value / controlled-intact`，共96条短 physical record。controlled `+1` 仅作 fixture-health；development 无新增 positive threshold。失败按主实验第7节 owner 分流，不回头救 SG-52 proxy。
 5. evolved-value physical integration 关闭前，PRED / GEN / TOPO 继续 PARKED。
 
 ## 6. 类型化任务进度树
@@ -66,7 +66,7 @@ SubjectEvolution
 │       ├── [FROZEN-DIAGNOSTIC] SG-52G standing value-locus efficacy (candidate-space absence rejected)
 │       ├── [FROZEN-DEVELOPMENT] SG-52H long-run lifecycle component (4/4 primary positive; context observer erratum)
 │       ├── [FROZEN-INVALID-FORMAL] SG-52I (16/16 records; legacy recoding observer invalid; corrected diagnostic 1/8)
-│       └── [NEXT-MAIN-EXP] SG-53 evolved-value → original physical ThoughtEvent integration
+│       └── [DEVELOPMENT-READY] SG-53 evolved-value → original physical ThoughtEvent integration (4 long-run selection + 96 physical records)
 ├── [BRANCH-EXP]
 │   └── historical branch experiments frozen in result/history ledgers；不得替代当前主线
 ├── [PARAM-EXP]

@@ -1,0 +1,142 @@
+{
+  "schema": "se-sg53-evolved-value-physical-attribution-integration-target-v1",
+  "stage": "SG-53",
+  "parent_authority": "fdf973f91afd2bbe96c8d153e6789f374e591ee3",
+  "parameters": {
+    "selection_seeds": [
+      53001,
+      53002
+    ],
+    "selection_recodings": [
+      "rest-contained",
+      "signal-contained"
+    ],
+    "physical_worlds": [
+      "exposure-causal",
+      "defense-causal"
+    ],
+    "physical_recodings": [
+      "rest-contained",
+      "signal-contained"
+    ],
+    "integration_arms": [
+      "evolved-intact",
+      "evolved-causal-recall-cut",
+      "evolved-noncausal-recall-cut",
+      "evolved-plasticity-write-cut",
+      "zero-value",
+      "controlled-intact"
+    ],
+    "donor_coordinate": "resolution_resource_delta.0"
+  },
+  "selection_parameters": {
+    "seeds": [
+      53001,
+      53002
+    ],
+    "recodings": [
+      "rest-contained",
+      "signal-contained"
+    ],
+    "cycles": 1024,
+    "population_scale": 8,
+    "experience_density": 2,
+    "mutation_probability": 0.75,
+    "node_modulation_probability": 0.65,
+    "gate_mutation_std": 0.25,
+    "gate_min": -1.5,
+    "gate_max": 1.5
+  },
+  "physical_seed_map": [
+    {
+      "selection_seed": 53001,
+      "selection_recoding": "rest-contained",
+      "physical_seed": 53101
+    },
+    {
+      "selection_seed": 53001,
+      "selection_recoding": "signal-contained",
+      "physical_seed": 53102
+    },
+    {
+      "selection_seed": 53002,
+      "selection_recoding": "rest-contained",
+      "physical_seed": 53103
+    },
+    {
+      "selection_seed": 53002,
+      "selection_recoding": "signal-contained",
+      "physical_seed": 53104
+    }
+  ],
+  "selection_checkpoint_interval_cycles": 128,
+  "expected_selection_records": 4,
+  "expected_physical_records": 96,
+  "route_audit": {
+    "schema": "se-sg53-evolved-value-physical-attribution-route-audit-v1",
+    "status": "ROUTE-FROZEN-DIRECT-EVOLVED-VALUE-PHYSICAL-INTEGRATION",
+    "main_experiment": "original layered ThoughtEvent physical attribution",
+    "sg52_hidden_proxy_extended": false,
+    "sg52i_valid_formal_claim": false,
+    "selection_founder_value_locus": "all-zero-node-modulation-gates",
+    "selection_parameters_reused_from_sg52i": true,
+    "selection_result_enters_fitness": false,
+    "donor_rule": "minimum-living-intact-lineage-id then minimum-entity-id within lineage",
+    "donor_rule_reads_gate": false,
+    "donor_rule_reads_fitness": false,
+    "donor_rule_reads_context_observer": false,
+    "donor_rule_reads_survivor_rank": false,
+    "donor_coordinate": "resolution_resource_delta.0",
+    "donor_coordinate_preexisting_physical_owner": true,
+    "donor_coordinate_selected_from_sg52_result": false,
+    "population_mean_synthesizes_donor": false,
+    "top_k_or_winner_synthesizes_donor": false,
+    "transferred_state": "one hereditary node_modulation_gate scalar only",
+    "acquired_lifetime_state_transferred": false,
+    "physical_value_feedback_port": 20,
+    "controlled_value_role": "fixture-health-control-only",
+    "zero_value_control": true,
+    "causal_recall_cut_control": true,
+    "noncausal_recall_cut_control": true,
+    "plasticity_write_cut_control": true,
+    "formal_evidence": false,
+    "claim_boundary": "Development directly tests whether ordinary long-run selected hereditary interpretation of the already-fixed SG-38 material-loss Objective-Fact coordinate can replace the controlled modulation scalar and support the original physical ThoughtEvent attribution chain. Donor identity is chosen without reading value or outcome metrics. No development result is a formal qualification."
+  },
+  "development_success_threshold": null,
+  "formal_evidence": false,
+  "source_identity": [
+    {
+      "path": "src/se/experiments/subject_vm_evolved_value_physical_attribution_integration_sg53.py",
+      "sha256": "c3718b37e35253ffd4e47392d79f42db416231ddb0f4dde0bb6c009aa8a66338"
+    },
+    {
+      "path": "src/se/experiments/catalytic_hidden_aperiodic_graph_owned_value_longrun_formal_sg52.py",
+      "sha256": "c41898c5db66654a737493628e37e38cfebf468264cd77fd31cb08226db0fb3e"
+    },
+    {
+      "path": "src/se/experiments/catalytic_hidden_aperiodic_graph_owned_value_locus_sg52.py",
+      "sha256": "bb857ace321a981ce2f99e0fc88c2c12897f424be65b7265e9c31f6e6e7a56d2"
+    },
+    {
+      "path": "src/se/experiments/subject_vm_original_thought_attribution_sg38.py",
+      "sha256": "b77df74be4b5871c937d89a14bf9254d2c6f3e06c475b9534959b2ffbddf40d7"
+    },
+    {
+      "path": "src/se/experiments/subject_vm_original_attribution_distributed_boundary_sg44.py",
+      "sha256": "270f837661d10fd9275c1657f7dac4cd35de228bb5aad528f5f23394f1843b99"
+    },
+    {
+      "path": "studies/d1z_evolved_value_physical_attribution_integration_sg53_v1/run_development_resumable_processes.py",
+      "sha256": "0664c2c2839dc0d320b684a7bd5267794fe90874030bd0687d8455e2b98e6c31"
+    },
+    {
+      "path": "docs/迭代/v0.193_思维链分层归因主实验链路.md",
+      "sha256": "5914f746f7d1b545ec18c7fddf5f45bb5a4754a921d4eaba9ebadbaece83b317"
+    },
+    {
+      "path": "docs/results/SG52I_LONGRUN_ENDOGENOUS_VALUE_SELECTION_FORMAL.md",
+      "sha256": "2cbe261899c73c7635d3f6771d277a31c174ddcc0e12be38ccd150233c3afd90"
+    }
+  ],
+  "canonical_sha256": "b3dd1f48662cce14d7688a0d3fc93b22051172618de185f3e270c1bc2512cdc9"
+}
