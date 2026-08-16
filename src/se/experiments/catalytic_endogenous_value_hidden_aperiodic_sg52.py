@@ -105,8 +105,8 @@ def run_source(*, seed: int, output_root: Path, p: Parameters) -> dict[str, Any]
             and not context["feedback_consumer"]
         ),
         "shared_world_hard_mechanism": bool(all(bool(value) for value in hard.values())),
-        "write_cut_is_real": bool(float(record["treatment_audit"]["write_cut_reverted_l1"]) > 0.0),
-        "write_cut_final_acquired_zero": bool(float(record["treatment_audit"]["write_cut_final_acquired_l1"]) == 0.0),
+        "write_cut_is_real": bool(float(record["treatment_audit"]["cut_clear_reverted_l1"]) > 0.0),
+        "write_cut_final_acquired_zero": bool(float(record["treatment_audit"]["cut_final_acquired_l1"]) == 0.0),
         "both_cohorts_pay_plasticity_cost": bool(hard["both_cohorts_pay_plasticity_cost"]),
         "static_inherited_policy_shortcut_absent": bool(hard["static_policy_shortcut_absent"]),
     }
