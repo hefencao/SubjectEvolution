@@ -1,0 +1,51 @@
+{
+  "facts": {
+    "comparable_structure_count": 8,
+    "garden_52301_positive_comparable_count": 0,
+    "garden_52302_positive_comparable_count": 5,
+    "persistent_beneficial_structure_count": 0,
+    "persistent_harmful_structure_count": 3,
+    "record_count": 16,
+    "sign_flip_structure_count": 5
+  },
+  "forbidden_next_steps": [
+    "expand the frozen candidate panel post hoc",
+    "add more gardens merely to rescue a persistent positive broad-F1 structure",
+    "label sign flips as proven genotype-by-environment mechanism",
+    "use the observer common-garden trait as fitness",
+    "claim SG-52D/E closes evolved-value integration"
+  ],
+  "interpretation": [
+    "No mechanism-healthy structure is beneficial in both frozen gardens; stable structure-only beneficial trait identity is not supported by this panel.",
+    "Five of eight comparable structures flip sign, but this alone does not identify genotype-by-environment interaction because garden 52301 has no positive comparable contrasts while 52302 carries the positive contrasts; a garden main effect is also compatible with the data.",
+    "Within-source cross-garden relative ranking is not stable, so the result also does not support selecting a fixed broad F1 structure by a garden-independent rank.",
+    "SG-52D/E mutate broad F1 feedback/topology/plasticity structure under mean-expressed modulation. That owner is not isomorphic to the graph-owned node_modulation_gate value-readout owner used by SG-30/38/44 and already evolved in SG-14/35."
+  ],
+  "next_legal_action": "Realign the catalytic hidden-aperiodic world to the already-qualified graph-owned Objective-Fact value-readout locus. Start neutral, allow ordinary birth mutation of value interpretation only, preserve ordinary lifetime plasticity and lifecycle selection, and keep hidden regime / observer traits out of the subject and fitness paths.",
+  "schema": "se-sg52e-cross-common-garden-development-diagnosis-v1",
+  "sources": [
+    {
+      "comparable_count": 3,
+      "cross_beneficial_count": 2,
+      "diagonal_beneficial_count": 0,
+      "pearson_diagonal_cross": -0.7715474881916954,
+      "persistent_beneficial_count": 0,
+      "persistent_harmful_count": 1,
+      "rank_correlation_diagonal_cross": -0.5,
+      "sign_flip_count": 2,
+      "source_seed": 52201
+    },
+    {
+      "comparable_count": 5,
+      "cross_beneficial_count": 0,
+      "diagonal_beneficial_count": 3,
+      "pearson_diagonal_cross": -0.1713963212543294,
+      "persistent_beneficial_count": 0,
+      "persistent_harmful_count": 2,
+      "rank_correlation_diagonal_cross": -0.3,
+      "sign_flip_count": 3,
+      "source_seed": 52202
+    }
+  ],
+  "status": "DEVELOPMENT-STABLE-STRUCTURE-TRAIT-NOT-IDENTIFIED"
+}

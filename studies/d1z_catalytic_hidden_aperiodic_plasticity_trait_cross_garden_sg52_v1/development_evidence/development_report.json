@@ -1,0 +1,254 @@
+{
+  "schema": "se-sg52e-hidden-aperiodic-retained-plasticity-cross-garden-development-v1",
+  "stage": "SG-52E",
+  "status": "DEVELOPMENT-CROSS-COMMON-GARDEN-TRAIT-DIAGNOSTIC-COMPLETE",
+  "formal_evidence": false,
+  "parameters": {
+    "sources": [
+      [
+        52201,
+        52302
+      ],
+      [
+        52202,
+        52301
+      ]
+    ],
+    "variant_count": 8,
+    "cycles": 512,
+    "population_scale": 1,
+    "experience_density": 2
+  },
+  "route_audit": {
+    "schema": "se-sg52e-hidden-aperiodic-retained-plasticity-cross-garden-route-audit-v1",
+    "status": "ROUTE-CROSS-COMMON-GARDEN-TRAIT-IDENTIFIABILITY",
+    "question": "Is retained-plasticity benefit persistent to hereditary structure across independent hidden-aperiodic schedule realizations, or dominated by structure x schedule interaction?",
+    "new_mutation_generated": false,
+    "variant_filtering": false,
+    "world_or_learner_tuning": false,
+    "selection_or_fitness_tested": false,
+    "diagonal_evidence_read_only": true,
+    "cross_garden_uses_same_sg52d_subject_path": true,
+    "common_garden_trait_is_fitness": false,
+    "claim_boundary": "Diagnostic trait identifiability only. It does not qualify long-run selection or evolved value. Any later selection design must be based on the observed persistence/interaction structure rather than treating a single-garden positive sign as a hereditary value gene."
+  },
+  "frozen_diagonal_report_sha256": "e2f3e16d06af9071432fe7f51ade9655e668a316112df04b7d06b922da17d26a",
+  "record_count": 16,
+  "source_count": 2,
+  "comparable_structure_count": 8,
+  "persistent_beneficial_structure_count": 0,
+  "sign_flip_structure_count": 5,
+  "sources": [
+    {
+      "source_seed": 52201,
+      "diagonal_evaluation_seed": 52301,
+      "cross_evaluation_seed": 52302,
+      "variant_count": 8,
+      "unique_structure_count": 8,
+      "comparable_count": 3,
+      "persistent_beneficial_count": 0,
+      "persistent_harmful_count": 1,
+      "sign_flip_count": 2,
+      "diagonal_beneficial_count": 0,
+      "cross_beneficial_count": 2,
+      "records": [
+        {
+          "variant": 0,
+          "structure_sha256": "c165b53e47dda1545f9eff8fc3342cb8d2245d15dc8da248b6da179cafe8b044",
+          "diagonal_healthy": true,
+          "cross_healthy": true,
+          "diagonal_contrast": -0.02803739365853891,
+          "cross_contrast": -0.037391668493909014,
+          "persistent_beneficial": false,
+          "persistent_harmful": true,
+          "sign_flip": false
+        },
+        {
+          "variant": 1,
+          "structure_sha256": "6cdff8af178b83b67e1c11bf9f0054f2f2e10136cac97f59d4e2f1ab0f8a734c",
+          "diagonal_healthy": false,
+          "cross_healthy": false,
+          "diagonal_contrast": -0.08359961030215607,
+          "cross_contrast": -0.06066003325336433,
+          "persistent_beneficial": false,
+          "persistent_harmful": false,
+          "sign_flip": false
+        },
+        {
+          "variant": 2,
+          "structure_sha256": "3c06129329633b52cdb3ff88e46762228767ecd415d21078cef77e63dfc3e3d6",
+          "diagonal_healthy": true,
+          "cross_healthy": false,
+          "diagonal_contrast": -0.07964125079415008,
+          "cross_contrast": -0.05275789783549001,
+          "persistent_beneficial": false,
+          "persistent_harmful": false,
+          "sign_flip": false
+        },
+        {
+          "variant": 3,
+          "structure_sha256": "68f00fb504b73fd35467e6546321d82cadd2e348aa7d54255b67884eccd6212a",
+          "diagonal_healthy": true,
+          "cross_healthy": true,
+          "diagonal_contrast": -0.05192557860232144,
+          "cross_contrast": 0.011844805555170979,
+          "persistent_beneficial": false,
+          "persistent_harmful": false,
+          "sign_flip": true
+        },
+        {
+          "variant": 4,
+          "structure_sha256": "4f2f00f67d5937da211fbff8c9a8b64ef316f7081b440895d6cacf5585276c38",
+          "diagonal_healthy": true,
+          "cross_healthy": true,
+          "diagonal_contrast": -0.04795253915663106,
+          "cross_contrast": 0.0628348522404692,
+          "persistent_beneficial": false,
+          "persistent_harmful": false,
+          "sign_flip": true
+        },
+        {
+          "variant": 5,
+          "structure_sha256": "27b3b766e83b15faf59074d8879b3b4e2abaac5d8264309b8980c6aa64bce9fe",
+          "diagonal_healthy": false,
+          "cross_healthy": false,
+          "diagonal_contrast": -0.008373764034639797,
+          "cross_contrast": 0.026279298845913845,
+          "persistent_beneficial": false,
+          "persistent_harmful": false,
+          "sign_flip": false
+        },
+        {
+          "variant": 6,
+          "structure_sha256": "657ba60b53df13e6cff631c90101fe237c091dfe4041075c5590f05a15c7fef3",
+          "diagonal_healthy": false,
+          "cross_healthy": false,
+          "diagonal_contrast": -0.05764558009573584,
+          "cross_contrast": -0.03901069149164904,
+          "persistent_beneficial": false,
+          "persistent_harmful": false,
+          "sign_flip": false
+        },
+        {
+          "variant": 7,
+          "structure_sha256": "fbaaae830895d812bfb9de1482fb44bbccbb7f5eeead798e424e3f32103bd21a",
+          "diagonal_healthy": false,
+          "cross_healthy": false,
+          "diagonal_contrast": -0.05764558009573584,
+          "cross_contrast": -0.03901069149164904,
+          "persistent_beneficial": false,
+          "persistent_harmful": false,
+          "sign_flip": false
+        }
+      ]
+    },
+    {
+      "source_seed": 52202,
+      "diagonal_evaluation_seed": 52302,
+      "cross_evaluation_seed": 52301,
+      "variant_count": 8,
+      "unique_structure_count": 8,
+      "comparable_count": 5,
+      "persistent_beneficial_count": 0,
+      "persistent_harmful_count": 2,
+      "sign_flip_count": 3,
+      "diagonal_beneficial_count": 3,
+      "cross_beneficial_count": 0,
+      "records": [
+        {
+          "variant": 0,
+          "structure_sha256": "62c7e2acaab45f396e84b822a0dfd782dfb0b89a6c7029a6a85467e8b4016dd2",
+          "diagonal_healthy": true,
+          "cross_healthy": true,
+          "diagonal_contrast": 0.052464157842177395,
+          "cross_contrast": -0.011457008870154772,
+          "persistent_beneficial": false,
+          "persistent_harmful": false,
+          "sign_flip": true
+        },
+        {
+          "variant": 1,
+          "structure_sha256": "00d9f2ea6558ff2455e085a8d2cfe50062e916ae9d918ed3a132d3f60b2a78d5",
+          "diagonal_healthy": false,
+          "cross_healthy": false,
+          "diagonal_contrast": -0.03901069149164904,
+          "cross_contrast": -0.05764558009573584,
+          "persistent_beneficial": false,
+          "persistent_harmful": false,
+          "sign_flip": false
+        },
+        {
+          "variant": 2,
+          "structure_sha256": "834c02496aac424d3f1d75101060f478778cd7071bb440e7d551caa53188a39d",
+          "diagonal_healthy": true,
+          "cross_healthy": true,
+          "diagonal_contrast": -0.0052242429585637185,
+          "cross_contrast": -0.07612227585374293,
+          "persistent_beneficial": false,
+          "persistent_harmful": true,
+          "sign_flip": false
+        },
+        {
+          "variant": 3,
+          "structure_sha256": "28c5e861984cb3dacd09b08483234ad3e17e49a904d6123deab0980623e6d73c",
+          "diagonal_healthy": true,
+          "cross_healthy": true,
+          "diagonal_contrast": 0.04021724547025385,
+          "cross_contrast": -0.07086977656480176,
+          "persistent_beneficial": false,
+          "persistent_harmful": false,
+          "sign_flip": true
+        },
+        {
+          "variant": 4,
+          "structure_sha256": "72a7bf11f9a16120d586ae308725e1b1002de33af9179320e93e296a539120aa",
+          "diagonal_healthy": false,
+          "cross_healthy": false,
+          "diagonal_contrast": -0.06066003325336433,
+          "cross_contrast": -0.08359961030215607,
+          "persistent_beneficial": false,
+          "persistent_harmful": false,
+          "sign_flip": false
+        },
+        {
+          "variant": 5,
+          "structure_sha256": "6618971e876a53c0f622678c6924379e98a127706055534879b8ae1df232ef40",
+          "diagonal_healthy": false,
+          "cross_healthy": false,
+          "diagonal_contrast": -0.05912284336700191,
+          "cross_contrast": -0.08001228483735212,
+          "persistent_beneficial": false,
+          "persistent_harmful": false,
+          "sign_flip": false
+        },
+        {
+          "variant": 6,
+          "structure_sha256": "217afdcdec82ddebcf71e339b56d5e72f30f0827b8b34bf509370826e1c6d8d9",
+          "diagonal_healthy": true,
+          "cross_healthy": true,
+          "diagonal_contrast": -0.04658190852873639,
+          "cross_contrast": -0.040010238408993704,
+          "persistent_beneficial": false,
+          "persistent_harmful": true,
+          "sign_flip": false
+        },
+        {
+          "variant": 7,
+          "structure_sha256": "9dbb15c8f1495986cb1306c8753ac5ec00f308c89f5aaa4bff6ae849d1337d45",
+          "diagonal_healthy": true,
+          "cross_healthy": true,
+          "diagonal_contrast": 0.06456275584292215,
+          "cross_contrast": -0.09236812035588277,
+          "persistent_beneficial": false,
+          "persistent_harmful": false,
+          "sign_flip": true
+        }
+      ]
+    }
+  ],
+  "diagnostic_only": true,
+  "selection_authorized_by_this_report": false,
+  "record_digest": "04943c242311211aca3e4960613d00f56e3acae8b383395ac38737ab9cbdfbac",
+  "claim_boundary": "Diagnostic trait identifiability only. It does not qualify long-run selection or evolved value. Any later selection design must be based on the observed persistence/interaction structure rather than treating a single-garden positive sign as a hereditary value gene.",
+  "canonical_sha256": "2c341dd2ed142f025caba1310e4f37ae121d482d2ce919afdc171220d9e957b6"
+}
