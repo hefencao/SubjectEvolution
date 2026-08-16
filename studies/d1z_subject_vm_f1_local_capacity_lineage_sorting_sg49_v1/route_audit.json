@@ -1,0 +1,11 @@
+{
+  "schema": "se-subject-vm-f1-local-capacity-lineage-sorting-route-audit-sg49-v1",
+  "status": "ROUTE-AUTHORIZED-F1-LOCAL-STANDING-TRAIT-LINEAGE-SORTING-DEVELOPMENT",
+  "trait_source": "SG-48 frozen same-scaffold common-garden observer",
+  "all_standing_variants_enter_ecology": true,
+  "filters_unhealthy_variants": false,
+  "trait_fitness_consumer": false,
+  "new_structural_mutation_during_sorting": false,
+  "selection_qualification_authorized": false,
+  "prediction_generalization_topology_layer_added": false
+}
