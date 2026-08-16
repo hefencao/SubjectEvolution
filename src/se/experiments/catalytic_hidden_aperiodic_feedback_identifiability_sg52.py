@@ -62,6 +62,36 @@ POLICIES = (
 DEVELOPMENT_EPISODES = 512
 FORMAL_EPISODES = 1024
 DEVELOPMENT_SEEDS = (52001, 52002)
+FORMAL_PARENT_AUTHORITY = "fa21de78143966140171b7f609ae0794d6bb0edf"
+FORMAL_SEEDS = (
+    1350332336,
+    1726982566,
+    857938960,
+    142382983,
+    550425096,
+    1363351324,
+    70730664,
+    731865610,
+)
+
+
+def _derived_formal_seeds() -> tuple[int, ...]:
+    return tuple(
+        int.from_bytes(
+            hashlib.sha256(
+                f"{FORMAL_PARENT_AUTHORITY}|{STAGE}|formal-source|{index}".encode("ascii")
+            ).digest()[:4],
+            "big",
+        )
+        & 0x7FFFFFFF
+        for index in range(8)
+    )
+
+
+if FORMAL_SEEDS != _derived_formal_seeds():
+    raise RuntimeError("SG-52A formal seed derivation changed")
+if set(FORMAL_SEEDS) & set(DEVELOPMENT_SEEDS):
+    raise RuntimeError("SG-52A formal/development seed overlap")
 
 
 @dataclass(frozen=True)
@@ -555,7 +585,8 @@ def verify_target(path: Path) -> dict[str, Any]:
         "source_sha256": payload.get("source_sha256") == _sha256_file(Path(__file__)),
         "no_reward_or_value": payload.get("reward_or_value_semantics") is False,
         "feedback_claim_authorized": payload.get("feedback_learning_claim_authorized") is False,
-        "seeds": len(tuple(payload.get("seeds", ()))) == 8,
+        "seeds": tuple(int(seed) for seed in payload.get("seeds", ())) == FORMAL_SEEDS,
+        "formal_parent_authority": payload.get("formal_parent_authority") == FORMAL_PARENT_AUTHORITY,
     }
     return {"valid": bool(all(checks.values())), "checks": checks, "target_sha256": _sha256_file(path)}
 

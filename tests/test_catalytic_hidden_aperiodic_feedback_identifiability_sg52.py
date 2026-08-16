@@ -49,3 +49,8 @@ def test_parameters_reject_result_rescue_changes() -> None:
         pass
     else:
         raise AssertionError("SG-52A must reject post-hoc contest-probability changes")
+
+
+def test_formal_seed_panel_is_frozen_and_disjoint() -> None:
+    assert sg52.FORMAL_SEEDS == sg52._derived_formal_seeds()
+    assert not (set(sg52.FORMAL_SEEDS) & set(sg52.DEVELOPMENT_SEEDS))

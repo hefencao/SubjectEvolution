@@ -1,0 +1,78 @@
+{
+  "base_config": "configs/mvp_short_object_custody_contested_access_v1.json",
+  "base_config_sha256": "6d962047daa3df3a19c6c47ce3149627f804db8bc9cf0fa116e2563f98e559e1",
+  "decision_rule": {
+    "if_not_qualified": "Freeze negative. Do not connect the task to chronic F1 selection; localize static/clock/feedback-history identifiability without changing this target.",
+    "if_qualified": "Authorize SG-52B bounded F1 shared-world intact/write-cut development under the same hidden aperiodic schedule. Do not claim Subject Graph learning or evolved value from SG-52A alone."
+  },
+  "development_report_sha256": "003f75627417e603230c563039b223b00df7c5a1701e87ba02cf50a6765a76df",
+  "development_seeds": [
+    52001,
+    52002
+  ],
+  "feedback_learning_claim_authorized": false,
+  "forbidden_after_results": [
+    "replace seeds",
+    "change dwell schedule",
+    "change contest probabilities",
+    "change custody costs",
+    "change history window/threshold",
+    "change clock baseline",
+    "change 7/8 gate",
+    "add subject-visible hidden context",
+    "add scalar reward/value"
+  ],
+  "formal_development_overlap": false,
+  "formal_parent_authority": "fa21de78143966140171b7f609ae0794d6bb0edf",
+  "parameters": {
+    "contained_maintenance_energy_cost": 0.02,
+    "contested_failure_integrity_cost": 0.03,
+    "episode_material": 0.05,
+    "episodes": 1024,
+    "high_contest_probability": 0.9,
+    "history_threshold": 3,
+    "history_window": 5,
+    "low_contest_probability": 0.1,
+    "max_clock_period_audit": 96,
+    "max_tick_periodic_accuracy": 0.8,
+    "minimum_feedback_regime_accuracy": 0.7,
+    "required_sources": 7,
+    "transfer_request_amount": 0.05,
+    "transition_energy_cost": 0.005
+  },
+  "parent_authority": "5da49d45ccf45d56498d165af60054a141c418d1",
+  "reward_or_value_semantics": false,
+  "schedule_contract": {
+    "aperiodic_nonconstant_dwell": true,
+    "balanced_high_low": true,
+    "current_contest_draw_subject_visible_to_helper": false,
+    "hidden_regime_subject_visible": false,
+    "hidden_seed_hash_subject_visible": false,
+    "posthoc_best_periodic_fit_is_descriptive_only": true,
+    "preregistered_tick_only_control": "clock-64",
+    "schema": "balanced-aperiodic-hidden-paired-dwell-v1",
+    "source_specific_hidden_seed_hash": true
+  },
+  "schema": "se-sg52a-hidden-aperiodic-feedback-identifiability-target-v2",
+  "seeds": [
+    1350332336,
+    1726982566,
+    857938960,
+    142382983,
+    550425096,
+    1363351324,
+    70730664,
+    731865610
+  ],
+  "shortcut_controls": [
+    "always-contained",
+    "always-exposed",
+    "frozen-random",
+    "clock-64",
+    "REST/SIGNAL recoding"
+  ],
+  "source_sha256": "6d33dbc4869fb2fbe73c1f802bf6da5b30c62860b575247dbdd9ef6836201041",
+  "stage": "SG-52A",
+  "status": "PREREGISTERED-HIDDEN-APERIODIC-FEEDBACK-IDENTIFIABILITY-FORMAL",
+  "v1_invalid_report_sha256": "adae2c8692140c98d71f9b05bf8c6ed2f565c38550065bc34d7fb65336d227aa"
+}
