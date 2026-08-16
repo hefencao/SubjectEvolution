@@ -15,3 +15,11 @@ The first smoke attempt was rejected by frozen F1 parameter validation before Si
 ## development result
 
 Both development sources show positive Thought-specific lineage sorting of the preregistered binary `mechanism_capable` trait (`+6.0`, `+2.0` alive-change contrast relative to zero-content).  Fine-grained uplift ordering among the two healthy variants per source is mixed (`+1`, `-1`) and is not promoted to a selection target.  Formal, if run, may test only replicated sorting of the binary mechanism-capability trait; the continuous common-garden value remains descriptive.
+
+## formal preregistration boundary
+
+Formal uses eight new source/trait/ecology seed triplets.  Each source first generates four outcome-free F1-local structures and measures all four in independent identity/zero-content common gardens.  No variant is filtered before ecology.  A source is interpretable only if the frozen common-garden gates classify at least one structure mechanism-capable and at least one incapable; otherwise that source fails mechanism health rather than being re-sampled.
+
+The same four structures then enter an independent 64-founder/128-cycle F1 sorting ecology at exact 16/variant frequency, once with identity Thought content and once with equal-cost zero-content.  Structural mutation remains off during this bounded standing-variation sorting test; ordinary lifetime plasticity and lifecycle physics remain on.
+
+The only formal selection trait is the preregistered binary `mechanism_capable` label.  A source passes selection direction only when (1) capable-minus-incapable final-alive change is positive in the identity ecology and (2) that contrast minus the zero-content contrast is also positive.  Qualification requires at least 6/8 sources and positive medians for both source-level quantities.  No effect-size floor is tuned from development.  Fine-grained continuous common-garden uplift is descriptive only and is never a formal gate or fitness input.
