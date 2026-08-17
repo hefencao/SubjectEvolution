@@ -26,12 +26,12 @@
     "state/decision_ledger.json",
     "state/evidence_ledger.json"
   ],
-  "active_research_line": "GENERALIZATION-CONTROL",
+  "active_research_line": "CONTROL-COMPARISON-SEQUENCE-COMPLETE",
   "active_task": {
     "id": "GEN-CONTROL-01",
-    "type": "DEVELOPMENT_CONTROL",
-    "status": "PREREGISTERED",
-    "purpose": "Run frozen feature-factorized unseen-context generalization comparison; do not expand shared runtime."
+    "type": "DEVELOPMENT_CONTROL_COMPLETE",
+    "status": "COMPLETE_DEVELOPMENT_SUPPORTED",
+    "purpose": "Knowledge-propagation and factorized-generalization controls are complete; perform state-first review before unblocking P1/T0."
   },
   "active_experiment_id": "GEN-CONTROL-01",
   "next_experiment_ids": [],

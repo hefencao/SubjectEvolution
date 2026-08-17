@@ -103,19 +103,21 @@
     },
     {
       "id": "CAP-GENERALIZATION-LEARNING-CONTROL",
-      "status": "DEVELOPMENT_READY_EXPERIMENT_ONLY",
-      "claim": "A result-before bounded feature-factorized unseen-context generalization comparison is preregistered; no capability result yet.",
+      "status": "DEVELOPMENT_SUPPORTED_EXPERIMENT_ONLY",
+      "claim": "A study-local feature-factorized learner reuses objective consequence structure in a held-out visible feature combination, with exact-context/feature-cut/global-bias controls all separating the effect.",
       "source_docs": [
+        "docs/results/GEN_CONTROL_01_FEATURE_FACTORIZED_GENERALIZATION.md",
         "docs/迭代/v0.193_GEN_CONTROL_01_泛化学习对照.md"
       ],
       "evidence_ids": [
-        "EVID-GEN-OWNER-AUDIT"
+        "EVID-GEN-OWNER-AUDIT",
+        "EVID-GEN-CONTROL-01-DEVELOPMENT"
       ],
       "limits": [
-        "Study-local comparison only",
-        "No result yet",
+        "Linear two-feature controlled relation only",
+        "Study-local comparison route",
         "No SubjectVM/shared-runtime generalization owner",
-        "No prediction/topology/selection claim"
+        "No prediction/topology/selection/general-value claim"
       ]
     }
   ]

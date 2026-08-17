@@ -39,7 +39,7 @@ def test_current_sequence_is_sg57_closure_audits_then_generalization_with_p1_par
     experiments = _json("state/experiment_registry.json")
     assert manifest["active_experiment_id"] == "GEN-CONTROL-01"
     assert manifest["active_task"]["id"] == "GEN-CONTROL-01"
-    assert manifest["active_task"]["status"] == "PREREGISTERED"
+    assert manifest["active_task"]["status"] == "COMPLETE_DEVELOPMENT_SUPPORTED"
     assert manifest["next_experiment_ids"] == []
     assert experiments["active_experiment_id"] == "GEN-CONTROL-01"
     assert experiments["next_experiment_ids"] == []
@@ -50,16 +50,18 @@ def test_current_sequence_is_sg57_closure_audits_then_generalization_with_p1_par
     assert by_id["KNOW-CONTROL-01"]["new_mechanism"] is False
     assert by_id["ATTR-TRACE-01"]["status"] == "COMPLETE_AUDIT_SUPPORTED"
     assert by_id["SG57-PSR-01C"]["status"] == "COMPLETE_AUDIT_SUPPORTED"
-    assert by_id["GEN-CONTROL-01"]["status"] == "PREREGISTERED"
+    assert by_id["GEN-CONTROL-01"]["status"] == "COMPLETE_DEVELOPMENT_SUPPORTED"
 
 
 def test_active_issue_carries_all_five_competing_explanation_classes() -> None:
     ledger = _json("state/hypothesis_ledger.json")
     active = [item for item in ledger["issues"] if item["status"] == "ACTIVE"]
-    assert active
     for issue in active:
         classes = {item["class"] for item in issue["competing_explanations"]}
         assert classes == set(CANONICAL_FAILURE_CLASSES)
+    if not active:
+        decisions = {item["id"]: item for item in _json("state/decision_ledger.json")["decisions"]}
+        assert decisions["DEC-CONTROL-SEQUENCE-COMPLETE"]["status"] == "ACTIVE"
 
 
 def test_new_mechanisms_remain_gated_while_existing_knowledge_route_is_reused() -> None:
@@ -67,7 +69,7 @@ def test_new_mechanisms_remain_gated_while_existing_knowledge_route_is_reused() 
     proposals = {item["id"]: item for item in ledger["mechanism_proposals"]}
     assert proposals["MECH-KNOWLEDGE-PROPAGATION-CONTROL"]["status"] == "EXISTING_BASELINE_CONFIRMED_NO_NEW_OWNER"
     assert proposals["MECH-KNOWLEDGE-PROPAGATION-CONTROL"]["unexplained_observation_evidence_ids"]
-    assert proposals["MECH-GENERALIZATION-CONTROL"]["status"] == "ADMITTED_EXPERIMENT_ONLY"
+    assert proposals["MECH-GENERALIZATION-CONTROL"]["status"] == "DEVELOPMENT_SUPPORTED_EXPERIMENT_ONLY_NO_PRODUCTION_PROMOTION"
     assert proposals["MECH-PRED-P1"]["status"] == "PARKED"
 
 

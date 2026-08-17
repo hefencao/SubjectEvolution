@@ -1,0 +1,638 @@
+{
+  "schema": "se-generalization-learning-control-gc01-development-report-v1",
+  "stage": "GEN-CONTROL-01",
+  "target_sha256": "684c6360999aeb5d28230af70f1462d92c69384fd09e5984868153111137731f",
+  "record_count": 64,
+  "qualified_case_count": 64,
+  "required_case_count": 64,
+  "development_supported": true,
+  "status": "DEVELOPMENT-SUPPORTED-FEATURE-FACTORIZED-UNSEEN-CONTEXT-GENERALIZATION-CONTROL",
+  "route_audit": {
+    "schema": "se-generalization-learning-control-gc01-route-audit-v1",
+    "new_subject_vm_owner_added": false,
+    "shared_runtime_changed": false,
+    "experiment_only_generalization_route": true,
+    "existing_exact_context_k3_used_as_control": true,
+    "target_direct_outcome_samples_before_probe": 0,
+    "target_outcome_enters_generalizer": false,
+    "target_feature_vector_enters_generalizer": true,
+    "correct_action_enters_generalizer": false,
+    "all_eight_actions_remain_available": true,
+    "selection_or_evolution_claim": false,
+    "prediction_owner_claim": false,
+    "production_generalization_claim": false,
+    "owner_audit": {
+      "schema": "se-generalization-control-owner-audit-v1",
+      "existing_exact_context_k3_requires_identity": true,
+      "existing_latent_route_requires_context_identity": true,
+      "g4_status": "QUALIFIED-STATIC-ACTION-RECODING-GENERALIZATION-REVERSAL-ADAPTATION-NOT-QUALIFIED",
+      "g4_source_count": 8,
+      "g4_forward_qualified_source_count": 7,
+      "g4_reversal_qualified_source_count": 0,
+      "sg51_status": "DEVELOPMENT-COMPLETE-EXISTING-NETWORK-CROSS-RECODING-BOUNDARY",
+      "sg51_source_count": 2,
+      "sg51_cross_recoding_generalization_supported_source_count": 0,
+      "unseen_structurally_related_context_reuse_already_qualified": false,
+      "new_subject_vm_owner_required_for_control": false,
+      "shared_runtime_change_required_for_control": false,
+      "comparison_side_mechanism_admission": "ADMITTED-EXPERIMENT-ONLY",
+      "mechanism_kind": "generalization_route",
+      "existing_mechanisms_inadequate_reason": "Both existing legacy knowledge policy builders filter by exact context-key identity; G4 qualifies learning under separate concrete recodings but not unseen-combination reuse, and SG-51 shows concrete learned edge state does not zero-shot cross-recoding transfer.",
+      "claim_boundary": "Owner audit only. It authorizes a bounded experiment-side factorized generalization comparison, not a production route, SubjectVM prediction owner, or topology mechanism."
+    }
+  },
+  "mean_factorized_correct_action_gain_vs_exact": 179.703125,
+  "min_factorized_correct_action_gain_vs_exact": 98,
+  "factorized_exact_prediction_case_count": 64,
+  "exact_context_null_case_count": 64,
+  "feature_cut_null_case_count": 64,
+  "context_independent_wrong_direction_case_count": 64,
+  "claim_boundary": {
+    "experiment_only_comparison": true,
+    "unseen_combinatorial_context_reuse": true,
+    "linear_visible_feature_relation_only": true,
+    "target_direct_outcome_exposure": false,
+    "existing_exact_context_lookup_generalization": false,
+    "subject_vm_generalization_qualified": false,
+    "prediction_generalization_topology_runtime_qualified": false,
+    "selection_or_evolution_qualified": false
+  },
+  "cases": [
+    {
+      "seed": 62101,
+      "target_context_index": 0,
+      "recoding": "harvest-rest",
+      "qualified": true,
+      "factorized_correct_action_gain_vs_exact": 250,
+      "factorized_margin": 3.200000047683716,
+      "context_independent_margin": -1.0666667222976685
+    },
+    {
+      "seed": 62101,
+      "target_context_index": 0,
+      "recoding": "move-resource-signal",
+      "qualified": true,
+      "factorized_correct_action_gain_vs_exact": 243,
+      "factorized_margin": 3.200000047683716,
+      "context_independent_margin": -1.0666667222976685
+    },
+    {
+      "seed": 62101,
+      "target_context_index": 1,
+      "recoding": "harvest-rest",
+      "qualified": true,
+      "factorized_correct_action_gain_vs_exact": 119,
+      "factorized_margin": 1.600000023841858,
+      "context_independent_margin": -0.5333333611488342
+    },
+    {
+      "seed": 62101,
+      "target_context_index": 1,
+      "recoding": "move-resource-signal",
+      "qualified": true,
+      "factorized_correct_action_gain_vs_exact": 107,
+      "factorized_margin": 1.600000023841858,
+      "context_independent_margin": -0.5333333611488342
+    },
+    {
+      "seed": 62101,
+      "target_context_index": 2,
+      "recoding": "harvest-rest",
+      "qualified": true,
+      "factorized_correct_action_gain_vs_exact": 119,
+      "factorized_margin": 1.600000023841858,
+      "context_independent_margin": -0.5333333611488342
+    },
+    {
+      "seed": 62101,
+      "target_context_index": 2,
+      "recoding": "move-resource-signal",
+      "qualified": true,
+      "factorized_correct_action_gain_vs_exact": 116,
+      "factorized_margin": 1.600000023841858,
+      "context_independent_margin": -0.5333333611488342
+    },
+    {
+      "seed": 62101,
+      "target_context_index": 3,
+      "recoding": "harvest-rest",
+      "qualified": true,
+      "factorized_correct_action_gain_vs_exact": 256,
+      "factorized_margin": 3.200000047683716,
+      "context_independent_margin": -1.0666667222976685
+    },
+    {
+      "seed": 62101,
+      "target_context_index": 3,
+      "recoding": "move-resource-signal",
+      "qualified": true,
+      "factorized_correct_action_gain_vs_exact": 241,
+      "factorized_margin": 3.200000047683716,
+      "context_independent_margin": -1.0666667222976685
+    },
+    {
+      "seed": 62102,
+      "target_context_index": 0,
+      "recoding": "harvest-rest",
+      "qualified": true,
+      "factorized_correct_action_gain_vs_exact": 229,
+      "factorized_margin": 3.200000047683716,
+      "context_independent_margin": -1.0666667222976685
+    },
+    {
+      "seed": 62102,
+      "target_context_index": 0,
+      "recoding": "move-resource-signal",
+      "qualified": true,
+      "factorized_correct_action_gain_vs_exact": 231,
+      "factorized_margin": 3.200000047683716,
+      "context_independent_margin": -1.0666667222976685
+    },
+    {
+      "seed": 62102,
+      "target_context_index": 1,
+      "recoding": "harvest-rest",
+      "qualified": true,
+      "factorized_correct_action_gain_vs_exact": 116,
+      "factorized_margin": 1.600000023841858,
+      "context_independent_margin": -0.5333333611488342
+    },
+    {
+      "seed": 62102,
+      "target_context_index": 1,
+      "recoding": "move-resource-signal",
+      "qualified": true,
+      "factorized_correct_action_gain_vs_exact": 105,
+      "factorized_margin": 1.600000023841858,
+      "context_independent_margin": -0.5333333611488342
+    },
+    {
+      "seed": 62102,
+      "target_context_index": 2,
+      "recoding": "harvest-rest",
+      "qualified": true,
+      "factorized_correct_action_gain_vs_exact": 98,
+      "factorized_margin": 1.600000023841858,
+      "context_independent_margin": -0.5333333611488342
+    },
+    {
+      "seed": 62102,
+      "target_context_index": 2,
+      "recoding": "move-resource-signal",
+      "qualified": true,
+      "factorized_correct_action_gain_vs_exact": 98,
+      "factorized_margin": 1.600000023841858,
+      "context_independent_margin": -0.5333333611488342
+    },
+    {
+      "seed": 62102,
+      "target_context_index": 3,
+      "recoding": "harvest-rest",
+      "qualified": true,
+      "factorized_correct_action_gain_vs_exact": 235,
+      "factorized_margin": 3.200000047683716,
+      "context_independent_margin": -1.0666667222976685
+    },
+    {
+      "seed": 62102,
+      "target_context_index": 3,
+      "recoding": "move-resource-signal",
+      "qualified": true,
+      "factorized_correct_action_gain_vs_exact": 225,
+      "factorized_margin": 3.200000047683716,
+      "context_independent_margin": -1.0666667222976685
+    },
+    {
+      "seed": 62103,
+      "target_context_index": 0,
+      "recoding": "harvest-rest",
+      "qualified": true,
+      "factorized_correct_action_gain_vs_exact": 263,
+      "factorized_margin": 3.200000047683716,
+      "context_independent_margin": -1.0666667222976685
+    },
+    {
+      "seed": 62103,
+      "target_context_index": 0,
+      "recoding": "move-resource-signal",
+      "qualified": true,
+      "factorized_correct_action_gain_vs_exact": 239,
+      "factorized_margin": 3.200000047683716,
+      "context_independent_margin": -1.0666667222976685
+    },
+    {
+      "seed": 62103,
+      "target_context_index": 1,
+      "recoding": "harvest-rest",
+      "qualified": true,
+      "factorized_correct_action_gain_vs_exact": 123,
+      "factorized_margin": 1.600000023841858,
+      "context_independent_margin": -0.5333333611488342
+    },
+    {
+      "seed": 62103,
+      "target_context_index": 1,
+      "recoding": "move-resource-signal",
+      "qualified": true,
+      "factorized_correct_action_gain_vs_exact": 98,
+      "factorized_margin": 1.600000023841858,
+      "context_independent_margin": -0.5333333611488342
+    },
+    {
+      "seed": 62103,
+      "target_context_index": 2,
+      "recoding": "harvest-rest",
+      "qualified": true,
+      "factorized_correct_action_gain_vs_exact": 133,
+      "factorized_margin": 1.600000023841858,
+      "context_independent_margin": -0.5333333611488342
+    },
+    {
+      "seed": 62103,
+      "target_context_index": 2,
+      "recoding": "move-resource-signal",
+      "qualified": true,
+      "factorized_correct_action_gain_vs_exact": 127,
+      "factorized_margin": 1.600000023841858,
+      "context_independent_margin": -0.5333333611488342
+    },
+    {
+      "seed": 62103,
+      "target_context_index": 3,
+      "recoding": "harvest-rest",
+      "qualified": true,
+      "factorized_correct_action_gain_vs_exact": 272,
+      "factorized_margin": 3.200000047683716,
+      "context_independent_margin": -1.0666667222976685
+    },
+    {
+      "seed": 62103,
+      "target_context_index": 3,
+      "recoding": "move-resource-signal",
+      "qualified": true,
+      "factorized_correct_action_gain_vs_exact": 254,
+      "factorized_margin": 3.200000047683716,
+      "context_independent_margin": -1.0666667222976685
+    },
+    {
+      "seed": 62104,
+      "target_context_index": 0,
+      "recoding": "harvest-rest",
+      "qualified": true,
+      "factorized_correct_action_gain_vs_exact": 235,
+      "factorized_margin": 3.200000047683716,
+      "context_independent_margin": -1.0666667222976685
+    },
+    {
+      "seed": 62104,
+      "target_context_index": 0,
+      "recoding": "move-resource-signal",
+      "qualified": true,
+      "factorized_correct_action_gain_vs_exact": 226,
+      "factorized_margin": 3.200000047683716,
+      "context_independent_margin": -1.0666667222976685
+    },
+    {
+      "seed": 62104,
+      "target_context_index": 1,
+      "recoding": "harvest-rest",
+      "qualified": true,
+      "factorized_correct_action_gain_vs_exact": 108,
+      "factorized_margin": 1.600000023841858,
+      "context_independent_margin": -0.5333333611488342
+    },
+    {
+      "seed": 62104,
+      "target_context_index": 1,
+      "recoding": "move-resource-signal",
+      "qualified": true,
+      "factorized_correct_action_gain_vs_exact": 101,
+      "factorized_margin": 1.600000023841858,
+      "context_independent_margin": -0.5333333611488342
+    },
+    {
+      "seed": 62104,
+      "target_context_index": 2,
+      "recoding": "harvest-rest",
+      "qualified": true,
+      "factorized_correct_action_gain_vs_exact": 108,
+      "factorized_margin": 1.600000023841858,
+      "context_independent_margin": -0.5333333611488342
+    },
+    {
+      "seed": 62104,
+      "target_context_index": 2,
+      "recoding": "move-resource-signal",
+      "qualified": true,
+      "factorized_correct_action_gain_vs_exact": 107,
+      "factorized_margin": 1.600000023841858,
+      "context_independent_margin": -0.5333333611488342
+    },
+    {
+      "seed": 62104,
+      "target_context_index": 3,
+      "recoding": "harvest-rest",
+      "qualified": true,
+      "factorized_correct_action_gain_vs_exact": 237,
+      "factorized_margin": 3.200000047683716,
+      "context_independent_margin": -1.0666667222976685
+    },
+    {
+      "seed": 62104,
+      "target_context_index": 3,
+      "recoding": "move-resource-signal",
+      "qualified": true,
+      "factorized_correct_action_gain_vs_exact": 238,
+      "factorized_margin": 3.200000047683716,
+      "context_independent_margin": -1.0666667222976685
+    },
+    {
+      "seed": 62105,
+      "target_context_index": 0,
+      "recoding": "harvest-rest",
+      "qualified": true,
+      "factorized_correct_action_gain_vs_exact": 253,
+      "factorized_margin": 3.200000047683716,
+      "context_independent_margin": -1.0666667222976685
+    },
+    {
+      "seed": 62105,
+      "target_context_index": 0,
+      "recoding": "move-resource-signal",
+      "qualified": true,
+      "factorized_correct_action_gain_vs_exact": 260,
+      "factorized_margin": 3.200000047683716,
+      "context_independent_margin": -1.0666667222976685
+    },
+    {
+      "seed": 62105,
+      "target_context_index": 1,
+      "recoding": "harvest-rest",
+      "qualified": true,
+      "factorized_correct_action_gain_vs_exact": 107,
+      "factorized_margin": 1.600000023841858,
+      "context_independent_margin": -0.5333333611488342
+    },
+    {
+      "seed": 62105,
+      "target_context_index": 1,
+      "recoding": "move-resource-signal",
+      "qualified": true,
+      "factorized_correct_action_gain_vs_exact": 120,
+      "factorized_margin": 1.600000023841858,
+      "context_independent_margin": -0.5333333611488342
+    },
+    {
+      "seed": 62105,
+      "target_context_index": 2,
+      "recoding": "harvest-rest",
+      "qualified": true,
+      "factorized_correct_action_gain_vs_exact": 132,
+      "factorized_margin": 1.600000023841858,
+      "context_independent_margin": -0.5333333611488342
+    },
+    {
+      "seed": 62105,
+      "target_context_index": 2,
+      "recoding": "move-resource-signal",
+      "qualified": true,
+      "factorized_correct_action_gain_vs_exact": 129,
+      "factorized_margin": 1.600000023841858,
+      "context_independent_margin": -0.5333333611488342
+    },
+    {
+      "seed": 62105,
+      "target_context_index": 3,
+      "recoding": "harvest-rest",
+      "qualified": true,
+      "factorized_correct_action_gain_vs_exact": 249,
+      "factorized_margin": 3.200000047683716,
+      "context_independent_margin": -1.0666667222976685
+    },
+    {
+      "seed": 62105,
+      "target_context_index": 3,
+      "recoding": "move-resource-signal",
+      "qualified": true,
+      "factorized_correct_action_gain_vs_exact": 259,
+      "factorized_margin": 3.200000047683716,
+      "context_independent_margin": -1.0666667222976685
+    },
+    {
+      "seed": 62106,
+      "target_context_index": 0,
+      "recoding": "harvest-rest",
+      "qualified": true,
+      "factorized_correct_action_gain_vs_exact": 239,
+      "factorized_margin": 3.200000047683716,
+      "context_independent_margin": -1.0666667222976685
+    },
+    {
+      "seed": 62106,
+      "target_context_index": 0,
+      "recoding": "move-resource-signal",
+      "qualified": true,
+      "factorized_correct_action_gain_vs_exact": 244,
+      "factorized_margin": 3.200000047683716,
+      "context_independent_margin": -1.0666667222976685
+    },
+    {
+      "seed": 62106,
+      "target_context_index": 1,
+      "recoding": "harvest-rest",
+      "qualified": true,
+      "factorized_correct_action_gain_vs_exact": 103,
+      "factorized_margin": 1.600000023841858,
+      "context_independent_margin": -0.5333333611488342
+    },
+    {
+      "seed": 62106,
+      "target_context_index": 1,
+      "recoding": "move-resource-signal",
+      "qualified": true,
+      "factorized_correct_action_gain_vs_exact": 108,
+      "factorized_margin": 1.600000023841858,
+      "context_independent_margin": -0.5333333611488342
+    },
+    {
+      "seed": 62106,
+      "target_context_index": 2,
+      "recoding": "harvest-rest",
+      "qualified": true,
+      "factorized_correct_action_gain_vs_exact": 118,
+      "factorized_margin": 1.600000023841858,
+      "context_independent_margin": -0.5333333611488342
+    },
+    {
+      "seed": 62106,
+      "target_context_index": 2,
+      "recoding": "move-resource-signal",
+      "qualified": true,
+      "factorized_correct_action_gain_vs_exact": 135,
+      "factorized_margin": 1.600000023841858,
+      "context_independent_margin": -0.5333333611488342
+    },
+    {
+      "seed": 62106,
+      "target_context_index": 3,
+      "recoding": "harvest-rest",
+      "qualified": true,
+      "factorized_correct_action_gain_vs_exact": 237,
+      "factorized_margin": 3.200000047683716,
+      "context_independent_margin": -1.0666667222976685
+    },
+    {
+      "seed": 62106,
+      "target_context_index": 3,
+      "recoding": "move-resource-signal",
+      "qualified": true,
+      "factorized_correct_action_gain_vs_exact": 260,
+      "factorized_margin": 3.200000047683716,
+      "context_independent_margin": -1.0666667222976685
+    },
+    {
+      "seed": 62107,
+      "target_context_index": 0,
+      "recoding": "harvest-rest",
+      "qualified": true,
+      "factorized_correct_action_gain_vs_exact": 251,
+      "factorized_margin": 3.200000047683716,
+      "context_independent_margin": -1.0666667222976685
+    },
+    {
+      "seed": 62107,
+      "target_context_index": 0,
+      "recoding": "move-resource-signal",
+      "qualified": true,
+      "factorized_correct_action_gain_vs_exact": 234,
+      "factorized_margin": 3.200000047683716,
+      "context_independent_margin": -1.0666667222976685
+    },
+    {
+      "seed": 62107,
+      "target_context_index": 1,
+      "recoding": "harvest-rest",
+      "qualified": true,
+      "factorized_correct_action_gain_vs_exact": 125,
+      "factorized_margin": 1.600000023841858,
+      "context_independent_margin": -0.5333333611488342
+    },
+    {
+      "seed": 62107,
+      "target_context_index": 1,
+      "recoding": "move-resource-signal",
+      "qualified": true,
+      "factorized_correct_action_gain_vs_exact": 107,
+      "factorized_margin": 1.600000023841858,
+      "context_independent_margin": -0.5333333611488342
+    },
+    {
+      "seed": 62107,
+      "target_context_index": 2,
+      "recoding": "harvest-rest",
+      "qualified": true,
+      "factorized_correct_action_gain_vs_exact": 110,
+      "factorized_margin": 1.600000023841858,
+      "context_independent_margin": -0.5333333611488342
+    },
+    {
+      "seed": 62107,
+      "target_context_index": 2,
+      "recoding": "move-resource-signal",
+      "qualified": true,
+      "factorized_correct_action_gain_vs_exact": 110,
+      "factorized_margin": 1.600000023841858,
+      "context_independent_margin": -0.5333333611488342
+    },
+    {
+      "seed": 62107,
+      "target_context_index": 3,
+      "recoding": "harvest-rest",
+      "qualified": true,
+      "factorized_correct_action_gain_vs_exact": 247,
+      "factorized_margin": 3.200000047683716,
+      "context_independent_margin": -1.0666667222976685
+    },
+    {
+      "seed": 62107,
+      "target_context_index": 3,
+      "recoding": "move-resource-signal",
+      "qualified": true,
+      "factorized_correct_action_gain_vs_exact": 232,
+      "factorized_margin": 3.200000047683716,
+      "context_independent_margin": -1.0666667222976685
+    },
+    {
+      "seed": 62108,
+      "target_context_index": 0,
+      "recoding": "harvest-rest",
+      "qualified": true,
+      "factorized_correct_action_gain_vs_exact": 259,
+      "factorized_margin": 3.200000047683716,
+      "context_independent_margin": -1.0666667222976685
+    },
+    {
+      "seed": 62108,
+      "target_context_index": 0,
+      "recoding": "move-resource-signal",
+      "qualified": true,
+      "factorized_correct_action_gain_vs_exact": 262,
+      "factorized_margin": 3.200000047683716,
+      "context_independent_margin": -1.0666667222976685
+    },
+    {
+      "seed": 62108,
+      "target_context_index": 1,
+      "recoding": "harvest-rest",
+      "qualified": true,
+      "factorized_correct_action_gain_vs_exact": 130,
+      "factorized_margin": 1.600000023841858,
+      "context_independent_margin": -0.5333333611488342
+    },
+    {
+      "seed": 62108,
+      "target_context_index": 1,
+      "recoding": "move-resource-signal",
+      "qualified": true,
+      "factorized_correct_action_gain_vs_exact": 123,
+      "factorized_margin": 1.600000023841858,
+      "context_independent_margin": -0.5333333611488342
+    },
+    {
+      "seed": 62108,
+      "target_context_index": 2,
+      "recoding": "harvest-rest",
+      "qualified": true,
+      "factorized_correct_action_gain_vs_exact": 103,
+      "factorized_margin": 1.600000023841858,
+      "context_independent_margin": -0.5333333611488342
+    },
+    {
+      "seed": 62108,
+      "target_context_index": 2,
+      "recoding": "move-resource-signal",
+      "qualified": true,
+      "factorized_correct_action_gain_vs_exact": 109,
+      "factorized_margin": 1.600000023841858,
+      "context_independent_margin": -0.5333333611488342
+    },
+    {
+      "seed": 62108,
+      "target_context_index": 3,
+      "recoding": "harvest-rest",
+      "qualified": true,
+      "factorized_correct_action_gain_vs_exact": 241,
+      "factorized_margin": 3.200000047683716,
+      "context_independent_margin": -1.0666667222976685
+    },
+    {
+      "seed": 62108,
+      "target_context_index": 3,
+      "recoding": "move-resource-signal",
+      "qualified": true,
+      "factorized_correct_action_gain_vs_exact": 248,
+      "factorized_margin": 3.200000047683716,
+      "context_independent_margin": -1.0666667222976685
+    }
+  ]
+}

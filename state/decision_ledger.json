@@ -102,14 +102,25 @@
     },
     {
       "id": "DEC-GEN-CONTROL-ADMISSION",
-      "status": "ACTIVE",
-      "decision": "Admit only a study-local feature-factorized generalization comparison for GEN-CONTROL-01. Existing exact-context K3/latent routes are insufficient for the unseen-combination question; no SubjectVM/shared-runtime generalization owner is authorized.",
+      "status": "CONFIRMED",
+      "decision": "GEN-CONTROL-01 supports only a study-local factorized unseen-context comparison (64/64). Do not promote the linear learner into SubjectVM/shared runtime. Knowledge-propagation and generalization controls are now both stage-supported; any P1/T0 restart requires a new explicit decision.",
       "evidence_ids": [
         "EVID-G4-STATIC-RECODING-BOUNDARY",
         "EVID-SG51-CROSS-RECODING-BOUNDARY",
-        "EVID-GEN-OWNER-AUDIT"
+        "EVID-GEN-OWNER-AUDIT",
+        "EVID-GEN-CONTROL-01-DEVELOPMENT"
       ],
       "source_doc": "docs/迭代/v0.193_GEN_CONTROL_01_泛化学习对照.md"
+    },
+    {
+      "id": "DEC-CONTROL-SEQUENCE-COMPLETE",
+      "status": "ACTIVE",
+      "decision": "The requested stage controls are complete: KNOW-CONTROL-01 exact-context propagation 8/8 and GEN-CONTROL-01 factorized held-out-context reuse 64/64. Keep P1/T0 parked until a separate state-first review explicitly reactivates one.",
+      "evidence_ids": [
+        "EVID-KNOW-CONTROL-01-DEVELOPMENT",
+        "EVID-GEN-CONTROL-01-DEVELOPMENT"
+      ],
+      "source_doc": "docs/results/GEN_CONTROL_01_FEATURE_FACTORIZED_GENERALIZATION.md"
     }
   ]
 }
