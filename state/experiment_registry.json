@@ -405,7 +405,7 @@
     },
     {
       "id": "BIND-G0",
-      "status": "IMPLEMENTED_NOT_PREREGISTERED",
+      "status": "PREREG_MACHINERY_READY_NOT_FROZEN",
       "evidence_class": "DEVELOPMENT",
       "source_doc": "docs/迭代/v0.193_BIND_G0_ActionEffectBindingTransfer.md",
       "target_path": null,
@@ -472,7 +472,10 @@
           "src/se/subject_vm/prediction.py",
           "src/se/subject_vm/runtime.py",
           "tests/test_subject_vm_prediction_bind_g0.py"
-        ]
+        ],
+        "experiment_module": "src/se/experiments/subject_vm_prediction_bind_g0_action_effect_transfer.py",
+        "runner": "studies/d1z_subject_vm_prediction_bind_g0_action_effect_transfer_v1/run_development.py",
+        "independent_assessor": "studies/d1z_subject_vm_prediction_bind_g0_action_effect_transfer_v1/independent_assessment.py"
       }
     }
   ]
