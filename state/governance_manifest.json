@@ -30,8 +30,8 @@
   "active_task": {
     "id": "PRED-CR0",
     "type": "DEVELOPMENT_COMPONENT",
-    "status": "REPLACEMENT_PREREGISTERED_NOT_RUN",
-    "purpose": "Run only PRED-CR0 replacement target 4392c65e... on fresh seeds 68501..68508. Same-input graph-sign intervention fixes first-target identifiability; no runtime/comparator/Action/topology delta."
+    "status": "COMPLETE_DEVELOPMENT_SUPPORTED",
+    "purpose": "PRED-CR0 bounded study-only candidate-relative relation is frozen DEVELOPMENT-SUPPORTED on replacement target 4392c65e; no comparator/winner/Action routing/topology admitted. State-first review required before any next experiment."
   },
   "active_experiment_id": "PRED-CR0",
   "next_experiment_ids": [],

@@ -269,6 +269,16 @@
       ],
       "supports": "bounded pre-sample per-candidate Objective-Fact -> graph-owned context interpretation without live writes",
       "does_not_support": "candidate comparison/ranking, utility/reward, winner selection, Action routing/control, planning, topology evolution, general evolved value system"
+    },
+    {
+      "id": "CAP-PRED-CR0-CANDIDATE-RELATIVE-RELATION",
+      "status": "DEVELOPMENT_SUPPORTED_STUDY_ONLY_EXISTING_GRAPH",
+      "owner": "Ordinary existing fixed-topology Subject Graph activation over two already graph-interpreted candidate signals on isolated clones",
+      "evidence_ids": [
+        "EVID-PRED-CR0-DEVELOPMENT"
+      ],
+      "supports": "bounded read-only signed ordered-pair candidate-relative relation expressibility without a new comparator owner",
+      "does_not_support": "ranking/winner/preference/utility/Q, Action routing/control, planning, general evolved value, topology learning/evolution"
     }
   ]
 }
