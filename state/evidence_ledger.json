@@ -206,6 +206,27 @@
         "docs/迭代/v0.193_PRED_ERR_I0_预测误差图内消费桥.md"
       ],
       "result": "Default-disabled matching prediction-error feedback segment implemented by reusing existing node_feedback_port/gate, graph-owned modulation and prior sampled-policy eligibility. Five mechanism tests pass: width/config identity, exact event matching/stale rejection, same-outcome opposite-error opposite policy update, feedback-port cut exact-null, and existing mutable feedback-port width ownership."
+    },
+    {
+      "id": "EVID-PRED-ERR-I0-DEVELOPMENT",
+      "experiment_id": "PRED-ERR-I0",
+      "class": "DEVELOPMENT",
+      "preregistration_commit": "da918daee6978a4018bd56eb0054aa45836a145b",
+      "artifacts": [
+        "docs/results/PRED_ERR_I0_NEUTRAL_ERROR_CONSUMPTION_DEVELOPMENT.md",
+        "studies/d1z_subject_vm_prediction_error_ingress_pei0_v1/target.json",
+        "studies/d1z_subject_vm_prediction_error_ingress_pei0_v1/frozen/development_report.json",
+        "studies/d1z_subject_vm_prediction_error_ingress_pei0_v1/frozen/independent_assessment.json",
+        "studies/d1z_subject_vm_prediction_error_ingress_pei0_v1/frozen/raw/seed_67101.json",
+        "studies/d1z_subject_vm_prediction_error_ingress_pei0_v1/frozen/raw/seed_67102.json",
+        "studies/d1z_subject_vm_prediction_error_ingress_pei0_v1/frozen/raw/seed_67103.json",
+        "studies/d1z_subject_vm_prediction_error_ingress_pei0_v1/frozen/raw/seed_67104.json",
+        "studies/d1z_subject_vm_prediction_error_ingress_pei0_v1/frozen/raw/seed_67105.json",
+        "studies/d1z_subject_vm_prediction_error_ingress_pei0_v1/frozen/raw/seed_67106.json",
+        "studies/d1z_subject_vm_prediction_error_ingress_pei0_v1/frozen/raw/seed_67107.json",
+        "studies/d1z_subject_vm_prediction_error_ingress_pei0_v1/frozen/raw/seed_67108.json"
+      ],
+      "result": "Frozen target 69e90472...: 8/8 development seeds supported and raw-only independent assessor all_gates=true. Same realized resource0=+1 with +/-/0 committed prediction produced +/-/0 matching error; sampled-policy learned-bias updates reversed sign at magnitude 0.03125 for +/- and were exact-zero for zero/error-ingress-cut/feedback-port-cut/stale controls. No raw fact feedback path, no stale error mispair, prediction Action isolation and nonpolicy acquired-write exact-zero all passed."
     }
   ]
 }

@@ -182,6 +182,28 @@
         "No topology variation/selection/evolution or planning claim",
         "TOPO-T0 remains blocked pending separate mechanism-admission review"
       ]
+    },
+    {
+      "id": "CAP-PRED-ERR-I0-NEUTRAL-CONSUMPTION",
+      "status": "DEVELOPMENT_SUPPORTED_FIXED_TOPOLOGY_BRIDGE",
+      "claim": "The unified Subject Graph can consume a runtime-owned, event-matched neutral Objective-Fact prediction-error vector through the existing feedback ingress and existing graph-owned sampled-policy plasticity, producing later policy-parameter updates without prediction owner directly owning Action control.",
+      "source_docs": [
+        "docs/results/PRED_ERR_I0_NEUTRAL_ERROR_CONSUMPTION_DEVELOPMENT.md",
+        "docs/迭代/v0.193_PRED_ERR_I0_预测误差图内消费桥.md"
+      ],
+      "evidence_ids": [
+        "EVID-PRED-ERR-OWNER-AUDIT",
+        "EVID-PRED-ERR-I0-IMPLEMENTATION",
+        "EVID-PRED-ERR-I0-DEVELOPMENT"
+      ],
+      "limits": [
+        "Controlled same-outcome single-coordinate fixed-topology component only",
+        "Controlled graph-owned sign interpretation; not general value formation",
+        "Prediction error is not qualified as reward/utility/value",
+        "No candidate-future Action scoring or prediction-driven Action selection",
+        "No planning, topology, selection/evolution, or open-ended generalization claim",
+        "TOPO-T0 remains blocked pending a separate fixed-topology insufficiency observation"
+      ]
     }
   ]
 }

@@ -1,0 +1,139 @@
+{
+  "schema": "se-subject-vm-pred-error-i0-independent-assessment-v1",
+  "target_sha256": "69e90472f53a86d27e9bc72b8817d8b1d6743d0558b2023e398443951d34edb8",
+  "record_count": 8,
+  "supported_seeds": 8,
+  "all_gates": true,
+  "failed_seeds": [],
+  "assessed": [
+    {
+      "seed": 67101,
+      "sampled_action": 0,
+      "gates": {
+        "positive_direction": true,
+        "negative_direction": true,
+        "opposite_updates": true,
+        "null_controls_exact_zero": true,
+        "error_identity_and_selection": true,
+        "no_raw_fact_feedback_path": true,
+        "prediction_owner_action_isolated": true,
+        "nonpolicy_acquired_writes_zero": true,
+        "decision_action_potentials_identical": true
+      },
+      "supported": true
+    },
+    {
+      "seed": 67102,
+      "sampled_action": 1,
+      "gates": {
+        "positive_direction": true,
+        "negative_direction": true,
+        "opposite_updates": true,
+        "null_controls_exact_zero": true,
+        "error_identity_and_selection": true,
+        "no_raw_fact_feedback_path": true,
+        "prediction_owner_action_isolated": true,
+        "nonpolicy_acquired_writes_zero": true,
+        "decision_action_potentials_identical": true
+      },
+      "supported": true
+    },
+    {
+      "seed": 67103,
+      "sampled_action": 1,
+      "gates": {
+        "positive_direction": true,
+        "negative_direction": true,
+        "opposite_updates": true,
+        "null_controls_exact_zero": true,
+        "error_identity_and_selection": true,
+        "no_raw_fact_feedback_path": true,
+        "prediction_owner_action_isolated": true,
+        "nonpolicy_acquired_writes_zero": true,
+        "decision_action_potentials_identical": true
+      },
+      "supported": true
+    },
+    {
+      "seed": 67104,
+      "sampled_action": 0,
+      "gates": {
+        "positive_direction": true,
+        "negative_direction": true,
+        "opposite_updates": true,
+        "null_controls_exact_zero": true,
+        "error_identity_and_selection": true,
+        "no_raw_fact_feedback_path": true,
+        "prediction_owner_action_isolated": true,
+        "nonpolicy_acquired_writes_zero": true,
+        "decision_action_potentials_identical": true
+      },
+      "supported": true
+    },
+    {
+      "seed": 67105,
+      "sampled_action": 0,
+      "gates": {
+        "positive_direction": true,
+        "negative_direction": true,
+        "opposite_updates": true,
+        "null_controls_exact_zero": true,
+        "error_identity_and_selection": true,
+        "no_raw_fact_feedback_path": true,
+        "prediction_owner_action_isolated": true,
+        "nonpolicy_acquired_writes_zero": true,
+        "decision_action_potentials_identical": true
+      },
+      "supported": true
+    },
+    {
+      "seed": 67106,
+      "sampled_action": 1,
+      "gates": {
+        "positive_direction": true,
+        "negative_direction": true,
+        "opposite_updates": true,
+        "null_controls_exact_zero": true,
+        "error_identity_and_selection": true,
+        "no_raw_fact_feedback_path": true,
+        "prediction_owner_action_isolated": true,
+        "nonpolicy_acquired_writes_zero": true,
+        "decision_action_potentials_identical": true
+      },
+      "supported": true
+    },
+    {
+      "seed": 67107,
+      "sampled_action": 0,
+      "gates": {
+        "positive_direction": true,
+        "negative_direction": true,
+        "opposite_updates": true,
+        "null_controls_exact_zero": true,
+        "error_identity_and_selection": true,
+        "no_raw_fact_feedback_path": true,
+        "prediction_owner_action_isolated": true,
+        "nonpolicy_acquired_writes_zero": true,
+        "decision_action_potentials_identical": true
+      },
+      "supported": true
+    },
+    {
+      "seed": 67108,
+      "sampled_action": 0,
+      "gates": {
+        "positive_direction": true,
+        "negative_direction": true,
+        "opposite_updates": true,
+        "null_controls_exact_zero": true,
+        "error_identity_and_selection": true,
+        "no_raw_fact_feedback_path": true,
+        "prediction_owner_action_isolated": true,
+        "nonpolicy_acquired_writes_zero": true,
+        "decision_action_potentials_identical": true
+      },
+      "supported": true
+    }
+  ],
+  "assessment_sha256": "4d9fb0f8f45b5063889b0bad83c168e1b5e6cf058735badf0b6b749a59c35bfb"
+}
