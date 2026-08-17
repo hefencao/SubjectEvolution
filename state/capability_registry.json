@@ -279,6 +279,16 @@
       ],
       "supports": "bounded read-only signed ordered-pair candidate-relative relation expressibility without a new comparator owner",
       "does_not_support": "ranking/winner/preference/utility/Q, Action routing/control, planning, general evolved value, topology learning/evolution"
+    },
+    {
+      "id": "CAP-PRED-AR0-RELATION-ACTION-ROUTING",
+      "status": "DEVELOPMENT_SUPPORTED_STUDY_ONLY_EXISTING_ROUTE",
+      "owner": "Ordinary existing fixed-topology Subject Graph relation node output_port/gate plus existing SubjectVM action potentials and ParametricPolicy residual/sampler",
+      "evidence_ids": [
+        "EVID-PRED-AR0-DEVELOPMENT"
+      ],
+      "supports": "bounded causal reachability from an existing candidate-relative ordinary graph signal into existing SubjectVM Action residual, ordinary policy distribution and canonical sampler",
+      "does_not_support": "winner/ranking/preference/value correctness/reward/utility/Q, autonomous Action selection correctness, planning, evolved routing, topology learning/evolution"
     }
   ]
 }

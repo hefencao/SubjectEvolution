@@ -673,7 +673,7 @@
     },
     {
       "issue_id": "ISSUE-PRED-AR0",
-      "status": "ACTIVE_REPLACEMENT_PREREGISTERED_NOT_RUN",
+      "status": "CLOSED_BOUNDED_DEVELOPMENT_SUPPORTED",
       "question": "Can the already-qualified ordinary graph candidate-relative relation causally enter the existing SubjectVM Action residual / policy distribution without adding a comparator, value/Q or new Action-routing owner?",
       "competing_explanations": [
         {
@@ -684,9 +684,7 @@
           "evidence_ids": [
             "EVID-PRED-CR0-DEVELOPMENT"
           ],
-          "next_experiment_ids": [
-            "PRED-AR0"
-          ]
+          "next_experiment_ids": []
         },
         {
           "id": "HYP-PREDAR-B-OWNER",
@@ -696,9 +694,7 @@
           "evidence_ids": [
             "EVID-PRED-CR0-DEVELOPMENT"
           ],
-          "next_experiment_ids": [
-            "PRED-AR0"
-          ]
+          "next_experiment_ids": []
         },
         {
           "id": "HYP-PREDAR-C-VALUE",
@@ -709,9 +705,7 @@
             "EVID-PRED-CR0-DEVELOPMENT",
             "EVID-SG14-GRAPH-OWNED-VALUE-READOUT"
           ],
-          "next_experiment_ids": [
-            "PRED-AR0"
-          ]
+          "next_experiment_ids": []
         },
         {
           "id": "HYP-PREDAR-D-SELECTION",
@@ -719,9 +713,7 @@
           "status": "NOT_APPLICABLE_COMPONENT",
           "statement": "No evolution/fitness selection is part of the routing reachability component.",
           "evidence_ids": [],
-          "next_experiment_ids": [
-            "PRED-AR0"
-          ]
+          "next_experiment_ids": []
         },
         {
           "id": "HYP-PREDAR-E-IDENTIFIABILITY",
@@ -731,9 +723,7 @@
           "evidence_ids": [
             "EVID-PRED-CR0-DEVELOPMENT"
           ],
-          "next_experiment_ids": [
-            "PRED-AR0"
-          ]
+          "next_experiment_ids": []
         }
       ]
     }

@@ -1,0 +1,76 @@
+{
+  "schema": "se-subject-vm-pred-ar0-development-report-v1",
+  "target_sha256": "f7452fa0b8243760c709972b9b4c0450103de37a959621097eb53bf54019b636",
+  "record_count": 8,
+  "mechanism_supported_seeds": 8,
+  "manifestation_seeds": 8,
+  "manifestation_required": 7,
+  "all_supported": true,
+  "records": [
+    {
+      "seed": 68801,
+      "record_sha256": "29823f9f1f24243da8f826b1690e6926c9312cca33f31d1513e0d0cfbc6a0d9a",
+      "mechanism_supported": true,
+      "sample_manifestation": true,
+      "intact_action": 6,
+      "relation_flip_action": 0
+    },
+    {
+      "seed": 68802,
+      "record_sha256": "35f31e113b4f6eca4a64beb51553a56742376cadfd3489e255ebf7d9cfcd86ce",
+      "mechanism_supported": true,
+      "sample_manifestation": true,
+      "intact_action": 4,
+      "relation_flip_action": 0
+    },
+    {
+      "seed": 68803,
+      "record_sha256": "14e720bb4cece8bcbd3d2e1cb0e5348d1d6d2a83b72b62744668f08f0c976901",
+      "mechanism_supported": true,
+      "sample_manifestation": true,
+      "intact_action": 3,
+      "relation_flip_action": 0
+    },
+    {
+      "seed": 68804,
+      "record_sha256": "b0ca242dfae40d35dc8110274a9832122151ad276f38ceb38f9d39ebf248d0fe",
+      "mechanism_supported": true,
+      "sample_manifestation": true,
+      "intact_action": 7,
+      "relation_flip_action": 0
+    },
+    {
+      "seed": 68805,
+      "record_sha256": "69625cd66bc96bb774f3743f05d2066388dc5c6522c50e7281ede84073a62dc3",
+      "mechanism_supported": true,
+      "sample_manifestation": true,
+      "intact_action": 3,
+      "relation_flip_action": 0
+    },
+    {
+      "seed": 68806,
+      "record_sha256": "e54235e17475603ab1e4f21ca6183a768be83852ee7d61a05162d1207c2aaa81",
+      "mechanism_supported": true,
+      "sample_manifestation": true,
+      "intact_action": 6,
+      "relation_flip_action": 0
+    },
+    {
+      "seed": 68807,
+      "record_sha256": "0bf234ea32f269eff6da8c531845bebeadaa4b94a2768f8d326b377bc93988bf",
+      "mechanism_supported": true,
+      "sample_manifestation": true,
+      "intact_action": 5,
+      "relation_flip_action": 0
+    },
+    {
+      "seed": 68808,
+      "record_sha256": "da14c65274ba15d8624c2b3432130622ebc17b0f2a11c5b36c73af91ce0957a7",
+      "mechanism_supported": true,
+      "sample_manifestation": true,
+      "intact_action": 6,
+      "relation_flip_action": 0
+    }
+  ],
+  "report_sha256": "b9cc5bbc431b576ca7fe14c3290ab67f10b130a174c87815f9b18ea67e3c910d"
+}
