@@ -789,6 +789,77 @@
           "next_experiment_ids": []
         }
       ]
+    },
+    {
+      "issue_id": "ISSUE-PRED-SV1",
+      "status": "ACTIVE_DESIGN_ADMITTED",
+      "question": "Can ordinarily learned pre-sample candidate resource0 consequences, rather than hand-supplied facts, compose with frozen SG-57 value semantics and candidate-own routing to produce reciprocal selection-consistent behavior?",
+      "competing_explanations": [
+        {
+          "id": "HYP-PREDSV1-A-EXPOSURE",
+          "class": "A_signal_exposure_insufficient",
+          "status": "ACTIVE_CONTROLLED_BY_ORDINARY_TRAINING",
+          "statement": "Candidate consequences must be learned from ordinary sampled-Action outcomes; formal held-out zero-context receives no direct outcome sample.",
+          "evidence_ids": [
+            "EVID-PRED-CF0-DEVELOPMENT"
+          ],
+          "next_experiment_ids": [
+            "PRED-SV1"
+          ]
+        },
+        {
+          "id": "HYP-PREDSV1-B-OWNER",
+          "class": "B_owner_missing",
+          "status": "DISFAVORED_EXISTING_OWNERS_COMPOSE",
+          "statement": "Prediction/binding, candidate projection, selection-derived resource0 semantics, interpretation and candidate-own routing all already exist; test composition before adding any owner.",
+          "evidence_ids": [
+            "EVID-BIND-G0-DEVELOPMENT",
+            "EVID-PRED-CF0-DEVELOPMENT",
+            "EVID-PRED-SV0-DEVELOPMENT"
+          ],
+          "next_experiment_ids": [
+            "PRED-SV1"
+          ]
+        },
+        {
+          "id": "HYP-PREDSV1-C-VALUE",
+          "class": "C_value_system_absent",
+          "status": "BOUNDED_SG57_RESOURCE0_ONLY",
+          "statement": "General value remains unqualified; only frozen SG-57 resource0 hereditary sign may supply value direction.",
+          "evidence_ids": [
+            "EVID-SG57-FORMAL",
+            "EVID-PRED-SV0-DEVELOPMENT"
+          ],
+          "next_experiment_ids": [
+            "PRED-SV1"
+          ]
+        },
+        {
+          "id": "HYP-PREDSV1-D-SELECTION",
+          "class": "D_selection_pressure_insufficient",
+          "status": "NO_NEW_SELECTION_USE_FROZEN_WHOLE_POPULATION",
+          "statement": "No new selection is run; every frozen final carrier is retained equal-weighted and behavior cannot feed back into carrier selection.",
+          "evidence_ids": [
+            "EVID-SG57-FORMAL"
+          ],
+          "next_experiment_ids": [
+            "PRED-SV1"
+          ]
+        },
+        {
+          "id": "HYP-PREDSV1-E-IDENTIFIABILITY",
+          "class": "E_task_not_identifiable",
+          "status": "ACTIVE_CONTROLLED_BY_RECIPROCAL_LEARNING_AND_CUTS",
+          "statement": "Separate learned prediction from value and route using reciprocal Action-effect training, prediction-binding cut, carrier sign/zero controls, output cut/port swap and raw live-state audit.",
+          "evidence_ids": [
+            "EVID-PRED-CF0-DEVELOPMENT",
+            "EVID-PRED-SV0-DEVELOPMENT"
+          ],
+          "next_experiment_ids": [
+            "PRED-SV1"
+          ]
+        }
+      ]
     }
   ],
   "mechanism_proposals": [

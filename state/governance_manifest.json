@@ -26,14 +26,14 @@
     "state/decision_ledger.json",
     "state/evidence_ledger.json"
   ],
-  "active_research_line": "PRED-SV0-SELECTION-DERIVED-VALUE-COMPOSITION",
+  "active_research_line": "PRED-SV1-LEARNED-CONSEQUENCE-VALUE-COMPOSITION",
   "active_task": {
-    "id": "PRED-SV0",
+    "id": "PRED-SV1",
     "type": "DEVELOPMENT_COMPONENT",
-    "status": "COMPLETE_DEVELOPMENT_SUPPORTED",
-    "purpose": "Test bounded composition from frozen SG-57 selection-derived resource0 value carriers through existing candidate interpretation into each candidate own existing Action route, without sign-to-Action lookup or a new owner."
+    "status": "DESIGN_ADMITTED_IMPLEMENTATION_PENDING",
+    "purpose": "Test study-only composition from ordinarily learned pre-sample candidate resource0 consequences through frozen SG-57 selection-derived value semantics and candidate-own existing Action routing, without hand-supplied candidate facts or a new owner."
   },
-  "active_experiment_id": "PRED-SV0",
+  "active_experiment_id": "PRED-SV1",
   "next_experiment_ids": [],
   "hard_blocks": [
     "TOPO-T0"
