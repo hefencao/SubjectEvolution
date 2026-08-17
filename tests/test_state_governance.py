@@ -34,17 +34,15 @@ def test_machine_state_has_exact_canonical_first_read_plane() -> None:
         assert (ROOT / relative).is_file()
 
 
-def test_current_sequence_reactivates_only_pred_p1_after_control_sequence() -> None:
+def test_current_sequence_matches_completed_prediction_progression() -> None:
     manifest = _json("state/governance_manifest.json")
     experiments = _json("state/experiment_registry.json")
-    assert manifest["active_experiment_id"] == "PRED-P1"
-    assert manifest["active_task"]["id"] == "PRED-P1"
+    assert manifest["active_experiment_id"] == experiments["active_experiment_id"] == "PRED-G0"
+    assert manifest["active_task"]["id"] == "PRED-G0"
     assert manifest["active_task"]["status"] == "COMPLETE_DEVELOPMENT_SUPPORTED"
-    assert manifest["next_experiment_ids"] == []
-    assert experiments["active_experiment_id"] == "PRED-P1"
-    assert experiments["next_experiment_ids"] == []
-    assert {"PRED-G0", "TOPO-T0"}.issubset(set(manifest["hard_blocks"]))
-    assert "PRED-P1" not in set(manifest["hard_blocks"])
+    assert manifest["next_experiment_ids"] == experiments["next_experiment_ids"] == []
+    assert "TOPO-T0" in set(manifest["hard_blocks"])
+    assert {"PRED-P1", "PRED-G0"}.isdisjoint(set(manifest["hard_blocks"]))
     by_id = {item["id"]: item for item in experiments["experiments"]}
     assert by_id["KNOW-CONTROL-01"]["status"] == "COMPLETE_DEVELOPMENT_SUPPORTED"
     assert by_id["KNOW-CONTROL-01"]["new_mechanism"] is False
@@ -53,6 +51,8 @@ def test_current_sequence_reactivates_only_pred_p1_after_control_sequence() -> N
     assert by_id["GEN-CONTROL-01"]["status"] == "COMPLETE_DEVELOPMENT_SUPPORTED"
     assert by_id["PRED-P1"]["status"] == "COMPLETE_DEVELOPMENT_SUPPORTED"
     assert by_id["PRED-P1"]["new_mechanism"] is True
+    assert by_id["PRED-G0"]["status"] == "COMPLETE_DEVELOPMENT_SUPPORTED"
+    assert by_id["PRED-G0"]["new_mechanism"] is False
 
 
 def test_active_issue_carries_all_five_competing_explanation_classes() -> None:
@@ -65,7 +65,7 @@ def test_active_issue_carries_all_five_competing_explanation_classes() -> None:
         manifest = _json("state/governance_manifest.json")
         assert str(manifest["active_task"]["status"]).startswith("COMPLETE_")
         decisions = {item["id"]: item for item in _json("state/decision_ledger.json")["decisions"]}
-        assert decisions["DEC-PRED-P1-DEVELOPMENT"]["status"] == "CONFIRMED"
+        assert decisions["DEC-PRED-G0-DEVELOPMENT"]["status"] == "CONFIRMED"
 
 
 def test_new_mechanisms_remain_gated_while_existing_knowledge_route_is_reused() -> None:
