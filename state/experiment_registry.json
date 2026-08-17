@@ -631,7 +631,7 @@
     },
     {
       "id": "PRED-CI0",
-      "status": "PREREGISTRATION_SOURCE_READY_TARGET_PENDING",
+      "status": "PREREGISTERED_NOT_RUN",
       "evidence_class": "DEVELOPMENT",
       "source_doc": "docs/迭代/v0.193_PRED_CI0_候选后果图内解释桥.md",
       "purpose": "Test whether the existing graph-owned value/context substrate can read-only interpret PRED-CF0 candidate Objective-Fact vectors before sampling, without ranking or Action routing.",
@@ -688,7 +688,8 @@
         "EVID-SG14-GRAPH-OWNED-VALUE-READOUT",
         "EVID-SG31-CONTEXT-VALUE-CANDIDATE-SPACE",
         "EVID-PRED-CI0-OWNER-AUDIT",
-        "EVID-PRED-CI0-IMPLEMENTATION"
+        "EVID-PRED-CI0-IMPLEMENTATION",
+        "EVID-PRED-CI0-PREREGISTRATION"
       ],
       "stop_first_enforced": true,
       "formal_evidence": false,
@@ -713,7 +714,9 @@
         68307,
         68308
       ],
-      "preregistration_protocol": "8 frozen seeds; heldout fold by seed index; no candidate projection/interpretation during training; complete raw live-state arrays; independent assessor; explicit --max-workers"
+      "preregistration_protocol": "8 frozen seeds; heldout fold by seed index; no candidate projection/interpretation during training; complete raw live-state arrays; independent assessor; explicit --max-workers",
+      "target_path": "studies/d1z_subject_vm_prediction_candidate_interpretation_pci0_v1/target.json",
+      "target_identity": "af05be0908d7d2f17c63393a071dd8f5fbe6ca149f29ec03b8900ccf61609190"
     }
   ]
 }

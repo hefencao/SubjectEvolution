@@ -330,6 +330,17 @@
         "docs/迭代/v0.193_PRED_CI0_候选后果图内解释桥.md"
       ],
       "result": "Default-disabled composition of existing candidate projection + feedback ingress + graph-owned modulation now evaluates each feasible candidate on an isolated storage clone. Action-one-hot coordinates stay zero; live storage/prediction snapshots are byte-exact; fact-route and modulation-gate cuts collapse interpretation; no config/storage/checkpoint/parameter owner was added. Focused compatibility 67/67 passed. This is implementation evidence only, not development support."
+    },
+    {
+      "id": "EVID-PRED-CI0-PREREGISTRATION",
+      "experiment_id": "PRED-CI0",
+      "class": "PREREGISTRATION",
+      "preregistration_commit": "e1f70dccf090f0485d2cf72a0b059e26d6990aa3",
+      "artifacts": [
+        "studies/d1z_subject_vm_prediction_candidate_interpretation_pci0_v1/target.json",
+        "studies/d1z_subject_vm_prediction_candidate_interpretation_pci0_v1/LOCAL_RUN_COMMANDS.md"
+      ],
+      "result": "PRED-CI0 target af05be0908d7d2f17c63393a071dd8f5fbe6ca149f29ec03b8900ccf61609190 freezes 8 seeds (68301..68308), 13 source identities, stop/support conditions, controlled graph interpretation relation, causal cuts, raw-array live-state audit and independent assessor before any development seed execution."
     }
   ]
 }

@@ -30,8 +30,8 @@
   "active_task": {
     "id": "PRED-CI0",
     "type": "DEVELOPMENT_COMPONENT",
-    "status": "PREREGISTRATION_SOURCE_READY_TARGET_PENDING",
-    "purpose": "PRED-CI0 implementation and stop-first 8-seed development protocol are source-ready. Do not execute 68301..68308 until target.json is generated from a committed source tree, verified, and recorded in machine state; next=[] and TOPO-T0 blocked."
+    "status": "PREREGISTERED_NOT_RUN",
+    "purpose": "PRED-CI0 target af05be0908d7d2f17c63393a071dd8f5fbe6ca149f29ec03b8900ccf61609190 is frozen and source-verified on 13 preregistration files. Development seeds 68301..68308 may now run exactly under the frozen protocol with --max-workers; no threshold/source edits; next=[] and TOPO-T0 blocked."
   },
   "active_experiment_id": "PRED-CI0",
   "next_experiment_ids": [],
