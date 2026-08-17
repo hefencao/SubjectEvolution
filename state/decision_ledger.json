@@ -698,6 +698,11 @@
       "id": "DEC-PRED-SV3-PREREG-SOURCE",
       "status": "FROZEN_PROTOCOL_PENDING_TARGET",
       "decision": "Freeze PRED-SV3 sampler protocol before formal execution: fresh seeds 69201..69208; frozen PRED-SV2 raw source identity; all 165 carriers retained; exactly 4 paired ordinary categorical draws per carrier; source sampled A0-A1 direction follows heldout context and reciprocal/mirror reversals with normalized margin >=0.10; cut arms exact-equal zero reference; 8/8 support. Formal execution forbidden until target freeze."
+    },
+    {
+      "id": "DEC-PRED-SV3-TARGET-FREEZE",
+      "status": "FROZEN_TARGET_NOT_RUN",
+      "decision": "Freeze canonical PRED-SV3 target 8d977ef321d51cea31861d17b6c3bf880926a28cfbc0e7cebf1cbd81c2e15cd1 from preregistration source commit fbcea43bbd35ec0f50e0f6dc4ca446919a7ccbd4. Formal seeds 69201..69208 are authorized only after this target/pointer commit; protocol, upstream raw identities and 11 source identities are immutable."
     }
   ]
 }

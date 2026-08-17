@@ -1,0 +1,168 @@
+{
+  "schema": "se-subject-vm-pred-sv3-target-v1",
+  "stage": "PRED-SV3",
+  "evidence_class": "DEVELOPMENT",
+  "development_seeds": [
+    69201,
+    69202,
+    69203,
+    69204,
+    69205,
+    69206,
+    69207,
+    69208
+  ],
+  "upstream_sv2_target": "studies/d1z_subject_vm_prediction_context_generalized_value_action_psv2_v1/target.json",
+  "upstream_sv2_target_identity": "d2e4473fbd0bd193bebb0bf4859ce049647233f173ce35158f4e31ab8935c502",
+  "upstream_sv2_raw_manifest": [
+    {
+      "source_index": 0,
+      "seed": 69101,
+      "path": "studies/d1z_subject_vm_prediction_context_generalized_value_action_psv2_v1/frozen/raw/seed_69101.json",
+      "sha256": "ab53dfd19c8b24c3a01ab2d98002fd9da19d14d53f35f5cc7db159bc9d64af2d"
+    },
+    {
+      "source_index": 1,
+      "seed": 69102,
+      "path": "studies/d1z_subject_vm_prediction_context_generalized_value_action_psv2_v1/frozen/raw/seed_69102.json",
+      "sha256": "d0ed5ce09dd7a9f0e08e510b74a53d8573607109110ecf99d0b6e11099a24507"
+    },
+    {
+      "source_index": 2,
+      "seed": 69103,
+      "path": "studies/d1z_subject_vm_prediction_context_generalized_value_action_psv2_v1/frozen/raw/seed_69103.json",
+      "sha256": "6fced9a6a6f7719d05bd00b8c49c253ec952df049e610bc84627ad60a7840e52"
+    },
+    {
+      "source_index": 3,
+      "seed": 69104,
+      "path": "studies/d1z_subject_vm_prediction_context_generalized_value_action_psv2_v1/frozen/raw/seed_69104.json",
+      "sha256": "06a4f6f7b09cd835882db7b410ae5f961e33d46742d8ef7d554b241cbecc39d1"
+    },
+    {
+      "source_index": 4,
+      "seed": 69105,
+      "path": "studies/d1z_subject_vm_prediction_context_generalized_value_action_psv2_v1/frozen/raw/seed_69105.json",
+      "sha256": "ce64ea553fc4386d84af6142896d55ae7dd35fcb689b78eacdc305a50db8864d"
+    },
+    {
+      "source_index": 5,
+      "seed": 69106,
+      "path": "studies/d1z_subject_vm_prediction_context_generalized_value_action_psv2_v1/frozen/raw/seed_69106.json",
+      "sha256": "95b8de46be913cfbe25685e008eb01d2bbd8998faede6f79bc8f88b91530344e"
+    },
+    {
+      "source_index": 6,
+      "seed": 69107,
+      "path": "studies/d1z_subject_vm_prediction_context_generalized_value_action_psv2_v1/frozen/raw/seed_69107.json",
+      "sha256": "aa6404d15c6a583dc4257f2766514d350eb6f74f33d8b7506bbc9caa84f3aeb4"
+    },
+    {
+      "source_index": 7,
+      "seed": 69108,
+      "path": "studies/d1z_subject_vm_prediction_context_generalized_value_action_psv2_v1/frozen/raw/seed_69108.json",
+      "sha256": "22c3fbf2d1d68a4c1668f61871cee99b4022ed899317b00b899a0b1f8c5d2b40"
+    }
+  ],
+  "parameters": {
+    "draws_per_carrier": 4,
+    "sampled_pair_margin_min": 0.1,
+    "supported_source_min": 8
+  },
+  "actions": {
+    "candidate_a": 0,
+    "candidate_b": 1
+  },
+  "protocol": {
+    "upstream": "tracked frozen PRED-SV2 raw Action potentials only; no retraining/reinterpretation",
+    "sampler": "existing ParametricPolicy ordinary eight-Action categorical kernel",
+    "paired_randomness": "same formal run_seed, original carrier entity_id and draw tick across all causal arms",
+    "draw_budget": "exactly 4 fresh categorical draws per frozen carrier",
+    "arms": [
+      "a0_basis intact",
+      "a1_basis intact",
+      "both mirror-context arms",
+      "both action-feature-edge-cut arms",
+      "both output-cut arms",
+      "zero-potential reference"
+    ],
+    "primary_manifestation": "source-level A0_count-A1_count sign and normalized count margin",
+    "cuts": "action-feature-edge-cut and output-cut sampled actions must equal zero-potential reference action-by-action under paired random keys",
+    "selection": "all upstream frozen carriers retained; no carrier/sample selection",
+    "physical_outcome": "not evaluated in PRED-SV3"
+  },
+  "stop_conditions": [
+    "Stop if any shared SubjectVM/runtime/config/storage/checkpoint/policy mechanism must change.",
+    "Stop if frozen PRED-SV2 Action potentials must be altered/retrained or the ordinary eight-Action mask narrowed.",
+    "Stop if paired arms do not preserve exact random keys and uniform draws.",
+    "Stop if reciprocal or mirror-context sampled source count direction fails to follow the frozen PRED-SV2 probability direction.",
+    "Stop if action-feature-edge-cut/output-cut sampled actions differ from zero-potential reference under paired keys.",
+    "Stop if any frozen carrier is selected/dropped by sign, magnitude, fitness, lineage or sampled result.",
+    "Even if positive, do not infer physical outcome correctness, general value, optimal control, planning, nonlinear generalization or TOPO-T0."
+  ],
+  "support_conditions": [
+    "All 8 frozen PRED-SV2 raw records are byte-identity bound and all 165 carriers retained.",
+    "Exactly 4 fresh paired categorical draws per carrier use the ordinary eight-Action policy mask.",
+    "Under a0_basis, sampled A0-A1 source count sign follows heldout base sign with normalized absolute margin >=0.10; a1_basis reverses it.",
+    "Mirror-context sampled source count sign reverses each intact recoding with normalized absolute margin >=0.10.",
+    "All comparison arms have exact-equal random keys/uniform draws.",
+    "Action-feature-edge-cut and output-cut sampled actions equal zero-potential reference exactly under paired keys.",
+    "All 8/8 sources satisfy the gates."
+  ],
+  "a_e_competing_explanations": {
+    "A_signal_exposure_insufficient": "upstream PRED-SV2 potentials are frozen; only fresh categorical draws are added",
+    "B_owner_missing": "existing ParametricPolicy categorical sampler already consumes SubjectVM residual",
+    "C_value_system_absent": "only bounded frozen SG-57 resource0 semantics already embedded upstream are used",
+    "D_selection_pressure_insufficient": "no new selection; every frozen carrier retained",
+    "E_task_not_identifiable": "paired random keys, reciprocal recoding, mirror context and exact zero-potential cut references isolate sampler manifestation"
+  },
+  "claim_boundary": "bounded frozen PRED-SV2 learned-context/value Action potentials -> existing ordinary categorical sampled-Action manifestation only; no physical outcome correctness, general value, optimal control, planning, nonlinear/open-ended generalization or topology",
+  "formal_evidence": false,
+  "source_identity": [
+    {
+      "path": "src/se/policy.py",
+      "sha256": "42e73bb3dac8117e56158ef82534cd66e42c279c33137298413eeced0cd157c9"
+    },
+    {
+      "path": "src/se/random_api.py",
+      "sha256": "e62525a7a2201707bd30a6edc6e8aa7c0a37aba269c8520e81a32521eef391ba"
+    },
+    {
+      "path": "src/se/experiments/subject_vm_prediction_relation_action_routing_par0.py",
+      "sha256": "4efb15c8eb236d1d0529fe079014d110f2d8fc3e84e79c1c7752dfbc808b0bb3"
+    },
+    {
+      "path": "src/se/experiments/subject_vm_prediction_context_generalized_value_action_psv2.py",
+      "sha256": "0a7eda612cf78d9d5baff9658ddae195e0848da8fb5ebcf78ad5d2a940699c11"
+    },
+    {
+      "path": "src/se/experiments/subject_vm_prediction_context_sampler_manifestation_psv3.py",
+      "sha256": "041c4698271d3809dade6d382309f68d92d3c44a31bb616769be6c0ea949ac1a"
+    },
+    {
+      "path": "tests/test_subject_vm_prediction_context_sampler_manifestation_experiment.py",
+      "sha256": "3a52336b239c0a69bac3484b19aa283eef8e11d65a38d5369c68654774cd50fe"
+    },
+    {
+      "path": "studies/d1z_subject_vm_prediction_context_sampler_manifestation_psv3_v1/run_development.py",
+      "sha256": "b6a0b68c817957f17692d9476f403306b1f82e5d5be7ceba1a6b5319eff21210"
+    },
+    {
+      "path": "studies/d1z_subject_vm_prediction_context_sampler_manifestation_psv3_v1/independent_assessment.py",
+      "sha256": "69da07e99b8bf7d703c151ce0038f8553202b9bc68380cec84132a6307a2701e"
+    },
+    {
+      "path": "studies/d1z_subject_vm_prediction_context_sampler_manifestation_psv3_v1/owner_audit.json",
+      "sha256": "98265c4055d727f4a28e226cd90cd9e3089b6cc688556171dbef6214ba5b2883"
+    },
+    {
+      "path": "studies/d1z_subject_vm_prediction_context_sampler_manifestation_psv3_v1/LOCAL_RUN_COMMANDS.md",
+      "sha256": "b6e7693c4dde7d4978c1419d5e983bedaeacd1876b394aff95f14e898f4aa394"
+    },
+    {
+      "path": "docs/迭代/v0.193_PRED_SV3_非零上下文学习价值链到采样Action显化.md",
+      "sha256": "1577c9196f1c52bf559f8625ddd99b01272b21d6dfabd695d4dd192aeedebc04"
+    }
+  ],
+  "canonical_sha256": "8d977ef321d51cea31861d17b6c3bf880926a28cfbc0e7cebf1cbd81c2e15cd1"
+}
