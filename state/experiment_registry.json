@@ -722,7 +722,7 @@
     },
     {
       "id": "PRED-CR0",
-      "status": "HOLD_REPLACEMENT_REQUIRED_IDENTIFIABILITY",
+      "status": "REPLACEMENT_IMPLEMENTED_NOT_PREREGISTERED",
       "evidence_class": "DEVELOPMENT",
       "source_doc": "docs/迭代/v0.193_PRED_CR0_候选解释相对关系显化.md",
       "purpose": "Test whether ordinary existing Subject Graph dynamics can express a signed ordered-pair relation over two already interpreted candidate signals on isolated clones, without adding a comparator, winner, utility scalar, Action routing or topology change.",
@@ -771,7 +771,8 @@
         "EVID-PRED-CR0-OWNER-AUDIT",
         "EVID-PRED-CR0-IMPLEMENTATION",
         "EVID-PRED-CR0-PREREGISTRATION",
-        "EVID-PRED-CR0-T8DE6-NOT-QUALIFIED"
+        "EVID-PRED-CR0-T8DE6-NOT-QUALIFIED",
+        "EVID-PRED-CR0-REPLACEMENT-IDENTIFIABILITY"
       ],
       "stop_first_enforced": true,
       "formal_evidence": false,
@@ -787,19 +788,8 @@
         "output": "raw relation-node state only; no node_output_port, Action potentials, comparator/winner or sampler"
       },
       "preregistration_protocol": "8 frozen seeds 68401..68408; heldout fold by seed index; PRED-CI0 upstream heldout candidates; pair/fact swaps, common-mode, signed-edge/readout cuts, two slot permutations, full live-state arrays, independent raw-only assessor; explicit --max-workers",
-      "target_path": "studies/d1z_subject_vm_prediction_candidate_relation_pcr0_v1/attempt_8de6_not_qualified/target.json",
-      "target_identity": "8de6aaea6507ba211479438ffb0aafc4ace66175e55fe9d792bc4b244edcb668",
-      "development_seeds": [
-        68401,
-        68402,
-        68403,
-        68404,
-        68405,
-        68406,
-        68407,
-        68408
-      ],
-      "result_summary": "First frozen target 8de6aaea produced 8/8 numerical/gate passes, but post-panel identifiability audit found CR0 graph_sign reused the same seed parity as upstream PRED-CI0 interpretation sign, making all intact relation outputs -1.0. The protocol therefore did not independently isolate relation-polarity ownership. This attempt is NOT-QUALIFIED; replacement may add only a same-input relation-edge sign-flip control with fresh seeds, without changing runtime or prior numeric thresholds."
+      "result_summary": "First frozen target 8de6aaea produced 8/8 numerical/gate passes, but post-panel identifiability audit found CR0 graph_sign reused the same seed parity as upstream PRED-CI0 interpretation sign, making all intact relation outputs -1.0. The protocol therefore did not independently isolate relation-polarity ownership. This attempt is NOT-QUALIFIED; replacement may add only a same-input relation-edge sign-flip control with fresh seeds, without changing runtime or prior numeric thresholds.",
+      "replacement_constraint": "Only add same-input relation-edge sign-flip identifiability control and fresh seeds 68501..68508; no shared runtime or prior numerical-threshold change."
     }
   ]
 }

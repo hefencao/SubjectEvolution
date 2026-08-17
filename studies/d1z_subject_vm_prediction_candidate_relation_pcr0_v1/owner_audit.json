@@ -13,6 +13,7 @@
   "admission": "Study-only reachability probe using existing graph activation; no comparator/winner/utility/Q/Action route or shared runtime change.",
   "identifiability_controls": [
     "pair-order swap",
+    "same-input CR0 relation-edge sign-flip intervention independent of upstream candidate values",
     "upstream candidate-fact swap",
     "common-mode shift",
     "odd/even graph-sign parameter",
@@ -23,5 +24,6 @@
     "raw live-state equality",
     "Action-potential exact-zero"
   ],
-  "claim_boundary": "Only bounded existing-graph relative-relation expressibility; no ranking/winner/preference/control/planning/topology claim."
+  "claim_boundary": "Only bounded existing-graph relative-relation expressibility; no ranking/winner/preference/control/planning/topology claim.",
+  "supersedes_first_target": "8de6aaea... first panel NOT-QUALIFIED because upstream CI0 seed sign and CR0 graph sign shared parity; replacement changes only observer/intervention identifiability and fresh seeds."
 }

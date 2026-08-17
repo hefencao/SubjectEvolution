@@ -28,6 +28,7 @@ def main()->None:
           'upstream_interpretation_supported':max(abs(left-expected_up[0]),abs(right-expected_up[1]))<=float(prm['upstream_interpretation_abs_error_max']),
           'relation_matches_graph':abs(intact-sign*(left-right))<=float(prm['relation_abs_error_max']),
           'pair_order_antisymmetry':abs(float(rel['pair_swapped']['relation'])+intact)<=float(prm['antisymmetry_abs_error_max']),
+          'graph_sign_intervention':abs(float(rel['graph_sign_flipped']['relation'])+intact)<=float(prm['antisymmetry_abs_error_max']),
           'fact_swap_antisymmetry':abs(float(rel['fact_swapped']['relation'])+intact)<=float(prm['antisymmetry_abs_error_max']),
           'common_mode_invariance':abs(float(rel['common_shift']['relation'])-intact)<=float(prm['common_mode_abs_diff_max']),
           'left_edge_cut':abs(float(rel['left_cut']['relation'])-sign*(0.0-right))<=float(prm['cut_abs_error_max']),
