@@ -30,8 +30,8 @@
   "active_task": {
     "id": "PRED-CI0",
     "type": "DEVELOPMENT_COMPONENT",
-    "status": "IMPLEMENTED_NOT_PREREGISTERED",
-    "purpose": "PRED-CI0 implementation now provides a read-only candidate Objective-Fact -> isolated existing graph-owned modulation route with no new config/storage owner, comparison, Action routing or topology. Freeze a separate preregistration before any development result; next=[]."
+    "status": "PREREGISTRATION_SOURCE_READY_TARGET_PENDING",
+    "purpose": "PRED-CI0 implementation and stop-first 8-seed development protocol are source-ready. Do not execute 68301..68308 until target.json is generated from a committed source tree, verified, and recorded in machine state; next=[] and TOPO-T0 blocked."
   },
   "active_experiment_id": "PRED-CI0",
   "next_experiment_ids": [],
