@@ -1,0 +1,136 @@
+{
+  "schema": "se-subject-vm-pred-error-i0-target-v1",
+  "stage": "PRED-ERR-I0",
+  "parent_authority": "c5a53aff545610ecbd136c686b6ffc0057508014",
+  "evidence_class": "DEVELOPMENT",
+  "development_seeds": [
+    67101,
+    67102,
+    67103,
+    67104,
+    67105,
+    67106,
+    67107,
+    67108
+  ],
+  "arms": [
+    "positive-error",
+    "negative-error",
+    "zero-error",
+    "error-ingress-cut",
+    "feedback-port-cut",
+    "stale-error"
+  ],
+  "realized_objective_fact": {
+    "coordinate": "resolution_resource_delta.0",
+    "fact_index": 12,
+    "value": 1.0
+  },
+  "prediction_values": {
+    "positive-error": 0.0,
+    "negative-error": 2.0,
+    "zero-error": 1.0,
+    "error-ingress-cut": 0.0,
+    "feedback-port-cut": 0.0,
+    "stale-error": 0.0
+  },
+  "action_sampling": {
+    "eligible_actions": [
+      0,
+      1
+    ],
+    "logits": [
+      0.0,
+      0.0
+    ],
+    "sampled_from_seed_before_arm_execution": true,
+    "same_sampled_action_all_arms_per_seed": true,
+    "outcome_independent": true
+  },
+  "parameters": {
+    "fact_clip": 8.0,
+    "prediction_error_clip": 8.0,
+    "prediction_clip": 8.0,
+    "error_clip": 8.0,
+    "eligibility_decay": 0.5,
+    "eligibility_max_age": 8,
+    "feedback_step_scale": 0.25,
+    "minimum_abs_sampled_update": 0.03,
+    "sign_tolerance": 1e-07,
+    "exact_zero_tolerance": 0.0
+  },
+  "stop_conditions": [
+    "Stop if a reward/value scalar, correct-Action label, second policy network, direct prediction-to-Action write, or topology mutation is required.",
+    "Stop if any arm changes realized Objective-Fact, sampled Action, policy exposure, or graph topology based on result direction.",
+    "Stop if a stale retained prediction error is matched to a newer ObjectiveEvent.",
+    "Stop if zero-error, error-ingress-cut, feedback-port-cut, or stale-error produces a prediction-error-specific policy learned update.",
+    "Stop if positive/negative error do not produce opposite future updates under the same realized Objective-Fact; return to A-E without changing the frozen gate.",
+    "Keep TOPO-T0 blocked regardless of a positive fixed-topology result."
+  ],
+  "support_conditions": [
+    "All six arms in a seed use one seed-sampled Action from a symmetric two-Action mask and the same realized resource0=+1 consequence.",
+    "Positive error is +1, negative error is -1, and zero error is exactly 0 at the same Objective-Fact coordinate.",
+    "Positive/negative matching error is selected through existing feedback ingress and produces opposite sampled-policy learned-bias updates with sampled-action absolute magnitude >=0.03.",
+    "Zero-error is identity-matched/selected but produces exact-zero modulation/update.",
+    "Error-ingress-cut and feedback-port-cut produce exact-zero policy updates; feedback-port-cut still retains a matching prediction error in the prediction owner.",
+    "Stale-error retains the old error in prediction owner but a newer ObjectiveEvent is not matched, producing exact-zero policy update.",
+    "No node reads the raw Objective-Fact feedback coordinates in the assay; prediction readout remains terminal-neutral and all non-policy acquired writes remain exact-zero.",
+    "All 8 frozen seeds satisfy all gates; otherwise DEVELOPMENT is not supported."
+  ],
+  "a_e_competing_explanations": {
+    "A_signal_exposure": "matching error is exposed exactly once at the next activation; no horizon extension or repeated feedback rescue",
+    "B_owner_missing": "only the admitted optional error segment connects prediction-owner settlement to existing graph ingress",
+    "C_value_system_absent": "controlled graph-owned gate isolates route sufficiency without defining error as reward/value",
+    "D_selection_pressure": "not applicable; fixed-topology non-evolutionary component",
+    "E_identifiability": "same realized consequence with +/-/0 committed prediction plus ingress/port/stale cuts separates error consumption from raw outcome and drift"
+  },
+  "claim_boundary": "neutral prediction-error graph consumption through existing feedback/policy learning only; no reward-prediction-error, correct Action, direct prediction-driven control, planning, topology, selection/evolution, or general value claim",
+  "formal_evidence": false,
+  "source_identity": [
+    {
+      "path": "src/se/subject_vm/config.py",
+      "sha256": "b9353ae60c97306d9cf244c327aecf3d825b0fc7cd39729472c6b397d4437bcd"
+    },
+    {
+      "path": "src/se/subject_vm/feedback_ingress.py",
+      "sha256": "9a44bf06ac4e569899928f2890c2b19699c999f344155d651fc8385918a0d283"
+    },
+    {
+      "path": "src/se/subject_vm/feedback_plasticity.py",
+      "sha256": "9fdf30d8530f5c36be3f9c116b6b87563ed00f7b4bd863d3a4e1d078f9adcff6"
+    },
+    {
+      "path": "src/se/subject_vm/prediction.py",
+      "sha256": "50663569fed41e9390f70b526e43f4b63c621728cff63877fa7cb4806d395f23"
+    },
+    {
+      "path": "src/se/subject_vm/runtime.py",
+      "sha256": "03c42e5ca9d647556c0218357ca1e29782c0ac3615a0c03289322a2f46177c46"
+    },
+    {
+      "path": "src/se/subject_vm/storage.py",
+      "sha256": "989b8bfe4223679447dad3c6d343dda348390a569b4cd8a002511728dcade092"
+    },
+    {
+      "path": "src/se/experiments/subject_vm_prediction_error_ingress_pei0.py",
+      "sha256": "1353bb85ad5fc0810bacb6a27b537467488350ed54a5bb972e2275d8ddccc495"
+    },
+    {
+      "path": "tests/test_subject_vm_prediction_error_ingress.py",
+      "sha256": "a78f87d64255447736f10613179797abf8db6dcaf11647cb183cac932901058a"
+    },
+    {
+      "path": "studies/d1z_subject_vm_prediction_error_ingress_pei0_v1/run_development.py",
+      "sha256": "4884eb3d9fa742a5d123bed365295311bb8d9155c624a68f99f9c5266baec5e0"
+    },
+    {
+      "path": "studies/d1z_subject_vm_prediction_error_ingress_pei0_v1/independent_assessment.py",
+      "sha256": "793c393b5953e27c95f540f64ca1a7e4ce0b5a962709948f0f8ea41cc9952665"
+    },
+    {
+      "path": "docs/迭代/v0.193_PRED_ERR_I0_预测误差图内消费桥.md",
+      "sha256": "72f78c56845680ca57001213b6a3cf99ff82cdbd5e9dad9e7fb6a36b01fc9403"
+    }
+  ],
+  "canonical_sha256": "69e90472f53a86d27e9bc72b8817d8b1d6743d0558b2023e398443951d34edb8"
+}
