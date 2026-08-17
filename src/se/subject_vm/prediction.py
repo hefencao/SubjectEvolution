@@ -407,6 +407,8 @@ def commit_predictions(
                     if actions is not None:
                         if source_action >= 0 and source_action != int(actions[index]):
                             continue
+                        if source_action < 0 and not cfg.action_conditioned_shared_write_enabled:
+                            continue
                         if source_action >= 0 and not cfg.action_binding_write_enabled:
                             continue
                         assert conditioned_derivatives is not None

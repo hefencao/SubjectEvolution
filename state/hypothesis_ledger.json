@@ -468,7 +468,7 @@
       ],
       "existing_mechanisms_inadequate_reason": "Existing prediction commitment is Action-neutral and cannot know the actual sampled Action before consequence; realized action_ids arrive too late and sampled-policy eligibility has a different feedback-plasticity owner.",
       "next_experiment_id": "BIND-G0",
-      "note": "Default-disabled action conditioning is implemented with v1/v2 snapshot compatibility, sampled-Action settlement identity checks, terminal-neutral readout isolation, binding-write cut, and birth reset. Development target remains unfrozen; TOPO-T0 stays blocked."
+      "note": "Default-disabled action conditioning is implemented with independently gateable shared-vs-binding writes, v1/v2 snapshot compatibility, sampled-Action settlement identity checks, terminal-neutral readout isolation, binding-write cut, and birth reset. Development target remains unfrozen; TOPO-T0 stays blocked."
     }
   ],
   "mechanism_admission_rule": {
