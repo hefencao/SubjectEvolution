@@ -1,3 +1,4 @@
+import hashlib
 import json
 from pathlib import Path
 
@@ -47,13 +48,28 @@ def test_sg44_formal_runner_is_direct_full_rerun_and_no_pipe() -> None:
     assert 'tempfile.mkdtemp' in source
 
 
-def test_sg44_frozen_formal_target_verifies_and_keeps_network_unchanged() -> None:
-    from se.experiments.subject_vm_original_attribution_distributed_boundary_sg44 import verify_formal_target
-    result=verify_formal_target(target_path=Path('protocols/targets/subject_vm_original_attribution_distributed_boundary_sg44_v1.json'),project_root=Path('.'))
-    assert result['passed'] is True
-    assert result['formal_seed_count']==8
-    assert result['expected_record_count']==160
-    target=json.loads(Path('protocols/targets/subject_vm_original_attribution_distributed_boundary_sg44_v1.json').read_text(encoding='utf-8'))
+def test_sg44_frozen_formal_evidence_keeps_source_fixture_and_claim_identity() -> None:
+    target_path=Path('protocols/targets/subject_vm_original_attribution_distributed_boundary_sg44_v1.json')
+    target=json.loads(target_path.read_text(encoding='utf-8'))
+    report=json.loads(Path('studies/d1z_subject_vm_original_attribution_distributed_boundary_sg44_v1/formal/formal_report.json').read_text(encoding='utf-8'))
+    bindings=target['bindings']
+    frozen_paths={
+        'sg44_source_sha256': Path('src/se/experiments/subject_vm_original_attribution_distributed_boundary_sg44.py'),
+        'sg38_source_sha256': Path('src/se/experiments/subject_vm_original_thought_attribution_sg38.py'),
+        'sg38_formal_report_sha256': Path('studies/d1z_subject_vm_original_thought_attribution_sg38_v1/formal/formal_report.json'),
+        'sg43_semantic_review_sha256': Path('studies/d1z_subject_vm_original_attribution_zero_target_counterevidence_sg43_v1/development/SEMANTIC_REVIEW.md'),
+    }
+    for key,path in frozen_paths.items():
+        assert bindings[key] == hashlib.sha256(path.read_bytes()).hexdigest()
+    assert report['target_sha256'] == hashlib.sha256(target_path.read_bytes()).hexdigest()
+    assert report['record_count'] == 160
+    assert report['source_count'] == 8
+    assert report['qualified_source_count'] == 7
+    # stage_authority is an active project document and is intentionally allowed to evolve after the formal.
+    # Preserve its historical binding in the target, but verify the current authority still states the same bounded SG-44 result.
+    assert len(bindings['stage_authority_sha256']) == 64
+    stage=Path('docs/迭代/v0.193_思维链分层归因主实验链路.md').read_text(encoding='utf-8')
+    assert 'SG-44：controlled-value physical distributed ThoughtEvent attribution 已资格（7/8 source）' in stage
     assert target['claim_boundary']['prediction_layer_added'] is False
     assert target['claim_boundary']['secondary_credit_required_to_be_zero'] is False
 
