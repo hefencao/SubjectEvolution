@@ -298,6 +298,15 @@
         "EVID-PRED-G0-DEVELOPMENT"
       ],
       "source_doc": "studies/d1z_subject_vm_prediction_candidate_projection_pcf0_v1/target.json"
+    },
+    {
+      "id": "DEC-PRED-CF0-FIRST-RUN-INVALID-SERIALIZATION",
+      "status": "CONFIRMED",
+      "decision": "Do not qualify or interpret the first PRED-CF0 formal invocation under target a00292c3... because no valid raw record was written: NumPy boolean gate serialization failed before record hashing/writing. Repair only JSON-native gate serialization; keep every scientific parameter, threshold, seed, context, Action, training exposure and heldout exposure unchanged, then freeze a replacement source identity/target before rerun.",
+      "evidence_ids": [
+        "EVID-PRED-CF0-FIRST-RUN-INVALID-SERIALIZATION"
+      ],
+      "source_doc": "docs/results/PRED_CF0_CANDIDATE_PROJECTION_INVALID_SERIALIZATION_RUN.md"
     }
   ]
 }
