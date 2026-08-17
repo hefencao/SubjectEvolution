@@ -474,6 +474,17 @@
       "next_experiment_ids": [
         "PRED-AR0"
       ]
+    },
+    {
+      "id": "DEC-PRED-AR0-AUDIT-INVALID-REPLACEMENT",
+      "status": "ACTIVE",
+      "decision": "Do not promote PRED-AR0 target 3652bdc1 despite assembler 8/8. Independent assessor failed before producing an artifact due numpy.bool_ JSON serialization. Preserve first target/raw/report as AUDIT-INVALID; admit only an observer-only serialization repair plus fresh replacement seeds, with all scientific arms/thresholds/output gate/manifestation gate unchanged.",
+      "evidence_ids": [
+        "EVID-PRED-AR0-T3652-AUDIT-INVALID"
+      ],
+      "next_experiment_ids": [
+        "PRED-AR0"
+      ]
     }
   ]
 }

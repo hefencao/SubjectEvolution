@@ -807,7 +807,7 @@
     },
     {
       "id": "PRED-AR0",
-      "status": "PREREGISTERED_NOT_RUN",
+      "status": "FIRST_TARGET_AUDIT_INVALID_REPLACEMENT_PENDING",
       "evidence_class": "DEVELOPMENT",
       "source_doc": "docs/迭代/v0.193_PRED_AR0_候选相对关系到既有Action路由.md",
       "purpose": "Test whether an existing PRED-CR0 relation-node state can use ordinary node_output_port/gate and the already-existing SubjectVM policy residual to causally alter ordinary Action logits/distribution, without assigning preference/value semantics or adding a new routing owner.",
@@ -855,7 +855,8 @@
         "EVID-PRED-CR0-DEVELOPMENT",
         "EVID-PRED-AR0-OWNER-AUDIT",
         "EVID-PRED-AR0-IMPLEMENTATION",
-        "EVID-PRED-AR0-PREREGISTRATION"
+        "EVID-PRED-AR0-PREREGISTRATION",
+        "EVID-PRED-AR0-T3652-AUDIT-INVALID"
       ],
       "stop_first_enforced": true,
       "formal_evidence": false,
