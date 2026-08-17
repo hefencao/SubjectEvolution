@@ -405,11 +405,11 @@
     },
     {
       "id": "BIND-G0",
-      "status": "AUDIT_REPAIR_IMPLEMENTED_REPREREG_REQUIRED",
+      "status": "REPLACEMENT_PREREGISTERED_DEVELOPMENT_NOT_RUN",
       "evidence_class": "DEVELOPMENT",
       "source_doc": "docs/迭代/v0.193_BIND_G0_ActionEffectBindingTransfer.md",
       "target_path": "studies/d1z_subject_vm_prediction_bind_g0_action_effect_transfer_v1/target.json",
-      "target_identity": "60f7432cf42e7a9847ac827eb35c096fe3c415f4ecb2ee000923561a73566458",
+      "target_identity": "0399f46af2dfe9fb4585640707f00c9124ecd950e1e00979421e12af14d17946",
       "purpose": "Restore the original informed cross-binding transfer stage: reuse a source consequence representation while recalibrating sampled-Action effect binding from ordinary immediate Objective-Fact outcomes, then compare target sample efficiency with scratch.",
       "stop_conditions": [
         "Stop if BIND-G0 requires a second Action-effect table/network, context lookup, designer correct Action, or topology mutation.",
@@ -478,8 +478,9 @@
         "runner": "studies/d1z_subject_vm_prediction_bind_g0_action_effect_transfer_v1/run_development.py",
         "independent_assessor": "studies/d1z_subject_vm_prediction_bind_g0_action_effect_transfer_v1/independent_assessment.py"
       },
-      "replacement_target_required": true,
-      "invalid_target_identity": "60f7432cf42e7a9847ac827eb35c096fe3c415f4ecb2ee000923561a73566458"
+      "replacement_target_required": false,
+      "invalid_target_identity": "60f7432cf42e7a9847ac827eb35c096fe3c415f4ecb2ee000923561a73566458",
+      "supersedes_target_identity": "60f7432cf42e7a9847ac827eb35c096fe3c415f4ecb2ee000923561a73566458"
     }
   ]
 }

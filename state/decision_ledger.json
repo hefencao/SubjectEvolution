@@ -202,6 +202,15 @@
         "EVID-BIND-G0-DEVELOPMENT-INVALID-AUDIT"
       ],
       "source_doc": "docs/results/BIND_G0_ACTION_EFFECT_TRANSFER_INVALID_AUDIT_RUN.md"
+    },
+    {
+      "id": "DEC-BIND-G0-REPLACEMENT-PREREGISTRATION",
+      "status": "CONFIRMED",
+      "decision": "Freeze replacement BIND-G0 target 0399f46af2dfe9fb4585640707f00c9124ecd950e1e00979421e12af14d17946 after observer-only raw-state audit repair. It supersedes target 60f7432c... with identical scientific parameters, thresholds, arms, seeds, and exposure; only source identity/audit instrumentation changed.",
+      "evidence_ids": [
+        "EVID-BIND-G0-DEVELOPMENT-INVALID-AUDIT"
+      ],
+      "source_doc": "studies/d1z_subject_vm_prediction_bind_g0_action_effect_transfer_v1/target.json"
     }
   ]
 }
