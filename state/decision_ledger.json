@@ -637,6 +637,18 @@
       "next_experiment_ids": [
         "PRED-SV2"
       ]
+    },
+    {
+      "id": "DEC-PRED-SV2-IMPLEMENTATION",
+      "status": "CONFIRMED_IMPLEMENTATION_BOUNDARY",
+      "decision": "Implement PRED-SV2 only as study-side fixed-topology composition. Existing node_output_port Action identity filters action-tagged x1/x2 direct prediction edges; each Action learns its own linear feature weights with ordinary prediction settlement, then existing candidate projection/value/routing are reused. No shared runtime delta. Formal execution remains blocked until target freeze.",
+      "basis": [
+        "EVID-PRED-SV2-OWNER-AUDIT",
+        "EVID-PRED-SV2-IMPLEMENTATION"
+      ],
+      "next_experiment_ids": [
+        "PRED-SV2"
+      ]
     }
   ]
 }

@@ -682,6 +682,20 @@
         "docs/迭代/v0.193_PRED_SV2_非零上下文泛化候选到选择来源价值行为.md"
       ],
       "result": "Post-SV1 audit finds no missing shared owner. Existing fixed learned edge deltas plus Action-conditioned source filtering can represent separate A0/A1 linear feature relations; admit only study-side four-fold nonzero held-out composition with frozen SG-57 resource0 value semantics and candidate-own routing."
+    },
+    {
+      "id": "EVID-PRED-SV2-IMPLEMENTATION",
+      "experiment_id": "PRED-SV2",
+      "class": "IMPLEMENTATION_AUDIT",
+      "artifacts": [
+        "src/se/experiments/subject_vm_prediction_context_generalized_value_action_psv2.py",
+        "tests/test_subject_vm_prediction_context_generalized_value_action_experiment.py",
+        "studies/d1z_subject_vm_prediction_context_generalized_value_action_psv2_v1/run_development.py",
+        "studies/d1z_subject_vm_prediction_context_generalized_value_action_psv2_v1/independent_assessment.py",
+        "studies/d1z_subject_vm_prediction_context_generalized_value_action_psv2_v1/owner_audit.json",
+        "docs/迭代/v0.193_PRED_SV2_非零上下文泛化候选到选择来源价值行为.md"
+      ],
+      "result": "Study-only fixed-topology implementation reuses existing Action-conditioned direct-edge filtering by tagging duplicated x1/x2 feature source nodes to A0/A1. Nonformal folds show learned candidate consequences and whole-population preference change with nonzero held-out context sign and reciprocal recoding; mirror-context, edge-cut, carrier sign/zero/output controls pass. No shared runtime/policy owner changed; formal 691xx seeds not run."
     }
   ]
 }

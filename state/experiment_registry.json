@@ -1003,7 +1003,7 @@
     },
     {
       "id": "PRED-SV2",
-      "status": "DESIGN_ADMITTED_IMPLEMENTATION_PENDING",
+      "status": "IMPLEMENTED_NOT_PREREGISTERED",
       "evidence_class": "DEVELOPMENT",
       "source_doc": "docs/迭代/v0.193_PRED_SV2_非零上下文泛化候选到选择来源价值行为.md",
       "purpose": "Test whether existing Action-conditioned direct-edge prediction can learn two reciprocal Action-specific linear feature relations and generalize them to a zero-sample nonzero held-out corner, then compose the learned candidate consequences with frozen SG-57 value semantics and candidate-own Action routing.",
@@ -1061,7 +1061,16 @@
       "stop_first_enforced": true,
       "formal_evidence": false,
       "runbook": "studies/d1z_subject_vm_prediction_context_generalized_value_action_psv2_v1/LOCAL_RUN_COMMANDS.md",
-      "implementation_note": "Design admitted only; no formal target exists and no 691xx formal seed is authorized."
+      "implementation_note": "Study-only implementation smoke passed; shared SubjectVM/runtime/config/storage/checkpoint/policy owners unchanged. Formal 691xx seeds remain forbidden until target freeze.",
+      "implementation": {
+        "experiment_module": "src/se/experiments/subject_vm_prediction_context_generalized_value_action_psv2.py",
+        "tests": [
+          "tests/test_subject_vm_prediction_context_generalized_value_action_experiment.py"
+        ],
+        "runner": "studies/d1z_subject_vm_prediction_context_generalized_value_action_psv2_v1/run_development.py",
+        "independent_assessor": "studies/d1z_subject_vm_prediction_context_generalized_value_action_psv2_v1/independent_assessment.py",
+        "shared_runtime_delta": false
+      }
     }
   ]
 }
