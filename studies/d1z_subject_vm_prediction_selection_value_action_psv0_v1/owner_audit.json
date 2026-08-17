@@ -1,7 +1,7 @@
 {
   "schema": "se-pred-sv0-owner-audit-v1",
   "stage": "PRED-SV0",
-  "status": "DESIGN-ADMITTED-EXISTING-MECHANISM-COMPOSITION",
+  "status": "IMPLEMENTED-PREREG-SOURCE-PENDING-TARGET",
   "question": "Can frozen SG-57 selection-derived hereditary resource0 value carriers make candidate-local existing Action routing selection-consistent without any study-side sign-to-Action lookup?",
   "existing_owners": {
     "selection_derived_value_semantics": {
@@ -16,11 +16,15 @@
     },
     "candidate_interpretation": {
       "owner": "existing graph-owned modulation readout on isolated candidate clones",
-      "evidence": ["EVID-PRED-CI0-DEVELOPMENT"]
+      "evidence": [
+        "EVID-PRED-CI0-DEVELOPMENT"
+      ]
     },
     "action_route": {
       "owner": "existing node_output_port/gate -> SubjectVM action_potentials -> ParametricPolicy residual/sampler",
-      "evidence": ["EVID-PRED-AR0-DEVELOPMENT"]
+      "evidence": [
+        "EVID-PRED-AR0-DEVELOPMENT"
+      ]
     }
   },
   "known_absences_and_limits": [
@@ -45,5 +49,32 @@
     "drop zero or negative carriers from the frozen whole population",
     "reinterpret Objective-Fact resource0 as intrinsically good/bad",
     "add comparator/winner/Q/utility/new policy/topology owner"
-  ]
+  ],
+  "preregistration": {
+    "formal_probe_seeds": [
+      68901,
+      68902,
+      68903,
+      68904,
+      68905,
+      68906,
+      68907,
+      68908
+    ],
+    "source_assignment": "one frozen SG-57 source per seed in fixture order; every final_population carrier retained equal-weighted",
+    "recodings": [
+      "a0_plus",
+      "a1_plus"
+    ],
+    "controls": [
+      "carrier-sign-flip",
+      "all-zero-carrier",
+      "output-cut",
+      "candidate-port-swap"
+    ],
+    "output_gate": 6.0,
+    "source_preference_margin_min": 0.1,
+    "required_sources": 8,
+    "formal_execution_authorized": false
+  }
 }
