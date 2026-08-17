@@ -631,7 +631,7 @@
     },
     {
       "id": "PRED-CI0",
-      "status": "DESIGN_ADMITTED_IMPLEMENTATION_PENDING",
+      "status": "IMPLEMENTED_NOT_PREREGISTERED",
       "evidence_class": "DEVELOPMENT",
       "source_doc": "docs/迭代/v0.193_PRED_CI0_候选后果图内解释桥.md",
       "purpose": "Test whether the existing graph-owned value/context substrate can read-only interpret PRED-CF0 candidate Objective-Fact vectors before sampling, without ranking or Action routing.",
@@ -687,11 +687,22 @@
         "EVID-PRED-ERR-I0-DEVELOPMENT",
         "EVID-SG14-GRAPH-OWNED-VALUE-READOUT",
         "EVID-SG31-CONTEXT-VALUE-CANDIDATE-SPACE",
-        "EVID-PRED-CI0-OWNER-AUDIT"
+        "EVID-PRED-CI0-OWNER-AUDIT",
+        "EVID-PRED-CI0-IMPLEMENTATION"
       ],
       "stop_first_enforced": true,
       "formal_evidence": false,
-      "runbook": "studies/d1z_subject_vm_prediction_candidate_interpretation_pci0_v1/LOCAL_RUN_COMMANDS.md"
+      "runbook": "studies/d1z_subject_vm_prediction_candidate_interpretation_pci0_v1/LOCAL_RUN_COMMANDS.md",
+      "implementation_contract": {
+        "module": "src/se/subject_vm/candidate_interpretation.py",
+        "runtime_api": "SubjectVMRuntime.interpret_prediction_candidates",
+        "config_delta": false,
+        "storage_schema_delta": false,
+        "checkpoint_array_delta": false,
+        "parameter_owner_delta": false,
+        "sandbox_execution": "one fresh SubjectVMStorage clone per canonical Action slice; Action one-hot feedback coordinates remain exact-zero; sandbox writes discarded",
+        "output": "per-candidate graph-owned modulation only; no rank/winner/Action route"
+      }
     }
   ]
 }

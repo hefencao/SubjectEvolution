@@ -697,7 +697,7 @@
     },
     {
       "id": "MECH-PRED-CI0",
-      "status": "ADMITTED_READ_ONLY_GRAPH_INTERPRETATION_ROUTE_ONLY",
+      "status": "IMPLEMENTED_NOT_PREREGISTERED",
       "mechanism_kind": "route",
       "statement": "Evaluate each feasible PRED-CF0 candidate Objective-Fact vector through an isolated clone of the existing Subject Graph and existing graph-owned modulation readout; return only per-candidate interpretation signals.",
       "unexplained_observation_evidence_ids": [

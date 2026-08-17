@@ -7,6 +7,10 @@ from typing import Any
 import numpy as np
 
 from .binding import SubjectVMTargetCandidateBatch
+from .candidate_interpretation import (
+    SubjectVMCandidateInterpretationBatch,
+    interpret_candidate_consequences,
+)
 from .association_cost import SubjectVMAssociationPhysicalCostBatch
 from .activation import SubjectVMActivationResult, SubjectVMPolicyCausalTraceBatch, execute_activation
 from .activation_contribution import snapshot_temporary_write_lineage
@@ -600,6 +604,29 @@ class SubjectVMRuntime:
             rows=np.asarray(rows, dtype=np.int32),
             tick=int(tick),
             action_mask=np.asarray(action_mask, dtype=bool),
+        )
+
+    def interpret_prediction_candidates(
+        self,
+        rows: np.ndarray,
+        *,
+        input_values: np.ndarray,
+        tick: int,
+        candidates: SubjectVMPredictionCandidateProjectionBatch,
+    ) -> SubjectVMCandidateInterpretationBatch:
+        """Read candidate facts through existing graph-owned interpretation.
+
+        This is a read-only counterfactual bridge.  It does not compare/rank
+        candidates, sample an Action, or mutate live runtime state.
+        """
+        if self.storage is None:
+            raise RuntimeError("subject_vm candidate interpretation requires storage")
+        return interpret_candidate_consequences(
+            self.storage,
+            rows=np.asarray(rows, dtype=np.int32),
+            input_values=np.asarray(input_values, dtype=np.float32),
+            tick=int(tick),
+            candidates=candidates,
         )
 
     def commit_prediction(

@@ -30,8 +30,8 @@
   "active_task": {
     "id": "PRED-CI0",
     "type": "DEVELOPMENT_COMPONENT",
-    "status": "DESIGN_ADMITTED_IMPLEMENTATION_PENDING",
-    "purpose": "Test only whether PRED-CF0 candidate Objective-Fact vectors can be interpreted read-only by the already-qualified graph-owned value/context substrate through an isolated counterfactual route. No ranking/Action control/topology; next=[]."
+    "status": "IMPLEMENTED_NOT_PREREGISTERED",
+    "purpose": "PRED-CI0 implementation now provides a read-only candidate Objective-Fact -> isolated existing graph-owned modulation route with no new config/storage owner, comparison, Action routing or topology. Freeze a separate preregistration before any development result; next=[]."
   },
   "active_experiment_id": "PRED-CI0",
   "next_experiment_ids": [],
