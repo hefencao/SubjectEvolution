@@ -438,6 +438,23 @@
         "EVID-PRED-CR0-REPLACEMENT-PREREGISTRATION"
       ],
       "next_experiment_ids": []
+    },
+    {
+      "id": "DEC-PRED-CR0-DEVELOPMENT",
+      "status": "CONFIRMED_COMPLETE_BOUNDED",
+      "decision": "Freeze PRED-CR0 replacement as DEVELOPMENT-SUPPORTED evidence that existing ordinary fixed-topology graph activation can express a bounded read-only signed ordered-pair relation over candidate interpretations. Do not admit a comparator/winner/utility/Q/Action route or topology change; require a new state-first review for any next step.",
+      "basis": [
+        "EVID-PRED-CR0-T8DE6-NOT-QUALIFIED",
+        "EVID-PRED-CR0-DEVELOPMENT"
+      ],
+      "rejected_alternatives": [
+        "Promote first confounded 8de6aaea result",
+        "Add comparator/winner owner",
+        "Add utility/Q scalar",
+        "Wire relation directly to Action sampler",
+        "Open TOPO-T0"
+      ],
+      "next_experiment_ids": []
     }
   ]
 }

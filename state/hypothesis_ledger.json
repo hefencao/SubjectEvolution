@@ -606,7 +606,7 @@
     },
     {
       "issue_id": "ISSUE-PRED-CR0",
-      "status": "OPEN_REPLACEMENT_PREREGISTERED_NOT_RUN",
+      "status": "RESOLVED_BOUNDED_DEVELOPMENT_SUPPORTED",
       "question": "Can existing ordinary Subject Graph activation express a read-only signed relative relation between multiple already interpreted candidate signals without adding a comparator/winner/utility/Q/Action route?",
       "competing_explanations": [
         {
@@ -624,7 +624,7 @@
         {
           "id": "HYP-PREDCR-B-OWNER",
           "class": "B_owner_missing",
-          "status": "UNRESOLVED_EXISTING_GRAPH_FIRST",
+          "status": "DISFAVORED_NEW_COMPARATOR_OWNER_NOT_REQUIRED_BOUNDED",
           "statement": "A distinct comparison owner may be unnecessary because ordinary graph activation already combines multiple signed inputs; test existing graph reachability before admitting any comparator.",
           "evidence_ids": [
             "EVID-PRED-CI0-DEVELOPMENT",
@@ -660,7 +660,7 @@
         {
           "id": "HYP-PREDCR-E-IDENTIFIABILITY",
           "class": "E_task_not_identifiable",
-          "status": "CONFIRMED_FIRST_TARGET_CONFOUNDED",
+          "status": "RESOLVED_BY_REPLACEMENT_SAME_INPUT_GRAPH_SIGN_INTERVENTION",
           "statement": "First target 8de6aaea passed its frozen numerical gates but reused seed parity for both upstream CI0 interpretation sign and CR0 relation graph_sign; all intact relations were -1.0, so graph-polarity ownership was not independently intervened. Replacement must add same-input CR0 edge-sign flip and fresh seeds only.",
           "evidence_ids": [
             "EVID-PRED-CI0-DEVELOPMENT"

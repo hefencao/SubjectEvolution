@@ -1,0 +1,187 @@
+{
+  "schema": "se-subject-vm-pred-cr0-independent-assessment-v1",
+  "target_sha256": "4392c65eb51a2229e9c2bd0fd8b4172cc69c983c7c183664430b7da13f476e47",
+  "record_count": 8,
+  "supported_seeds": 8,
+  "all_gates": true,
+  "failed_seeds": [],
+  "assessed": [
+    {
+      "seed": 68501,
+      "gates": {
+        "upstream_interpretation_supported": true,
+        "relation_matches_graph": true,
+        "pair_order_antisymmetry": true,
+        "graph_sign_intervention": true,
+        "fact_swap_antisymmetry": true,
+        "common_mode_invariance": true,
+        "left_edge_cut": true,
+        "right_edge_cut": true,
+        "relation_readout_cut": true,
+        "carrier_node_slot_invariance": true,
+        "physical_action_slot_invariance": true,
+        "live_state_exact": true,
+        "action_isolated": true,
+        "heldout_zero_direct_samples": true
+      },
+      "supported": true,
+      "relation": -1.0,
+      "expected_relation": -1.0
+    },
+    {
+      "seed": 68502,
+      "gates": {
+        "upstream_interpretation_supported": true,
+        "relation_matches_graph": true,
+        "pair_order_antisymmetry": true,
+        "graph_sign_intervention": true,
+        "fact_swap_antisymmetry": true,
+        "common_mode_invariance": true,
+        "left_edge_cut": true,
+        "right_edge_cut": true,
+        "relation_readout_cut": true,
+        "carrier_node_slot_invariance": true,
+        "physical_action_slot_invariance": true,
+        "live_state_exact": true,
+        "action_isolated": true,
+        "heldout_zero_direct_samples": true
+      },
+      "supported": true,
+      "relation": -1.0,
+      "expected_relation": -1.0
+    },
+    {
+      "seed": 68503,
+      "gates": {
+        "upstream_interpretation_supported": true,
+        "relation_matches_graph": true,
+        "pair_order_antisymmetry": true,
+        "graph_sign_intervention": true,
+        "fact_swap_antisymmetry": true,
+        "common_mode_invariance": true,
+        "left_edge_cut": true,
+        "right_edge_cut": true,
+        "relation_readout_cut": true,
+        "carrier_node_slot_invariance": true,
+        "physical_action_slot_invariance": true,
+        "live_state_exact": true,
+        "action_isolated": true,
+        "heldout_zero_direct_samples": true
+      },
+      "supported": true,
+      "relation": -0.9999999403953552,
+      "expected_relation": -0.9999999403953552
+    },
+    {
+      "seed": 68504,
+      "gates": {
+        "upstream_interpretation_supported": true,
+        "relation_matches_graph": true,
+        "pair_order_antisymmetry": true,
+        "graph_sign_intervention": true,
+        "fact_swap_antisymmetry": true,
+        "common_mode_invariance": true,
+        "left_edge_cut": true,
+        "right_edge_cut": true,
+        "relation_readout_cut": true,
+        "carrier_node_slot_invariance": true,
+        "physical_action_slot_invariance": true,
+        "live_state_exact": true,
+        "action_isolated": true,
+        "heldout_zero_direct_samples": true
+      },
+      "supported": true,
+      "relation": -1.0,
+      "expected_relation": -1.0
+    },
+    {
+      "seed": 68505,
+      "gates": {
+        "upstream_interpretation_supported": true,
+        "relation_matches_graph": true,
+        "pair_order_antisymmetry": true,
+        "graph_sign_intervention": true,
+        "fact_swap_antisymmetry": true,
+        "common_mode_invariance": true,
+        "left_edge_cut": true,
+        "right_edge_cut": true,
+        "relation_readout_cut": true,
+        "carrier_node_slot_invariance": true,
+        "physical_action_slot_invariance": true,
+        "live_state_exact": true,
+        "action_isolated": true,
+        "heldout_zero_direct_samples": true
+      },
+      "supported": true,
+      "relation": -0.9999999403953552,
+      "expected_relation": -0.9999999403953552
+    },
+    {
+      "seed": 68506,
+      "gates": {
+        "upstream_interpretation_supported": true,
+        "relation_matches_graph": true,
+        "pair_order_antisymmetry": true,
+        "graph_sign_intervention": true,
+        "fact_swap_antisymmetry": true,
+        "common_mode_invariance": true,
+        "left_edge_cut": true,
+        "right_edge_cut": true,
+        "relation_readout_cut": true,
+        "carrier_node_slot_invariance": true,
+        "physical_action_slot_invariance": true,
+        "live_state_exact": true,
+        "action_isolated": true,
+        "heldout_zero_direct_samples": true
+      },
+      "supported": true,
+      "relation": -0.9999999403953552,
+      "expected_relation": -0.9999999403953552
+    },
+    {
+      "seed": 68507,
+      "gates": {
+        "upstream_interpretation_supported": true,
+        "relation_matches_graph": true,
+        "pair_order_antisymmetry": true,
+        "graph_sign_intervention": true,
+        "fact_swap_antisymmetry": true,
+        "common_mode_invariance": true,
+        "left_edge_cut": true,
+        "right_edge_cut": true,
+        "relation_readout_cut": true,
+        "carrier_node_slot_invariance": true,
+        "physical_action_slot_invariance": true,
+        "live_state_exact": true,
+        "action_isolated": true,
+        "heldout_zero_direct_samples": true
+      },
+      "supported": true,
+      "relation": -1.0,
+      "expected_relation": -1.0
+    },
+    {
+      "seed": 68508,
+      "gates": {
+        "upstream_interpretation_supported": true,
+        "relation_matches_graph": true,
+        "pair_order_antisymmetry": true,
+        "graph_sign_intervention": true,
+        "fact_swap_antisymmetry": true,
+        "common_mode_invariance": true,
+        "left_edge_cut": true,
+        "right_edge_cut": true,
+        "relation_readout_cut": true,
+        "carrier_node_slot_invariance": true,
+        "physical_action_slot_invariance": true,
+        "live_state_exact": true,
+        "action_isolated": true,
+        "heldout_zero_direct_samples": true
+      },
+      "supported": true,
+      "relation": -0.9999999403953552,
+      "expected_relation": -0.9999999403953552
+    }
+  ],
+  "assessment_sha256": "b1f5af4e9fb3c423cb79891c3f238ee325ca8a0a7ad62b38864d761a11817e80"
+}

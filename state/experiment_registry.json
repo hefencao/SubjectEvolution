@@ -722,7 +722,7 @@
     },
     {
       "id": "PRED-CR0",
-      "status": "REPLACEMENT_PREREGISTERED_NOT_RUN",
+      "status": "COMPLETE_DEVELOPMENT_SUPPORTED",
       "evidence_class": "DEVELOPMENT",
       "source_doc": "docs/迭代/v0.193_PRED_CR0_候选解释相对关系显化.md",
       "purpose": "Test whether ordinary existing Subject Graph dynamics can express a signed ordered-pair relation over two already interpreted candidate signals on isolated clones, without adding a comparator, winner, utility scalar, Action routing or topology change.",
@@ -773,7 +773,8 @@
         "EVID-PRED-CR0-PREREGISTRATION",
         "EVID-PRED-CR0-T8DE6-NOT-QUALIFIED",
         "EVID-PRED-CR0-REPLACEMENT-IDENTIFIABILITY",
-        "EVID-PRED-CR0-REPLACEMENT-PREREGISTRATION"
+        "EVID-PRED-CR0-REPLACEMENT-PREREGISTRATION",
+        "EVID-PRED-CR0-DEVELOPMENT"
       ],
       "stop_first_enforced": true,
       "formal_evidence": false,
@@ -789,7 +790,7 @@
         "output": "raw relation-node state only; no node_output_port, Action potentials, comparator/winner or sampler"
       },
       "preregistration_protocol": "8 frozen seeds 68401..68408; heldout fold by seed index; PRED-CI0 upstream heldout candidates; pair/fact swaps, common-mode, signed-edge/readout cuts, two slot permutations, full live-state arrays, independent raw-only assessor; explicit --max-workers",
-      "result_summary": "First frozen target 8de6aaea produced 8/8 numerical/gate passes, but post-panel identifiability audit found CR0 graph_sign reused the same seed parity as upstream PRED-CI0 interpretation sign, making all intact relation outputs -1.0. The protocol therefore did not independently isolate relation-polarity ownership. This attempt is NOT-QUALIFIED; replacement may add only a same-input relation-edge sign-flip control with fresh seeds, without changing runtime or prior numeric thresholds.",
+      "result_summary": "Replacement target 4392c65e: 8/8 frozen fresh seeds and independent raw-only assessor all-gates. Max relation, pair antisymmetry and common-mode errors 0.0. Same-input relation-edge sign flip negated relation on all seeds, independently identifying graph-owned polarity. All causal cuts, slot controls, live-state equality, Action isolation and heldout-zero-direct-sample gates passed. First target 8de6aaea remains frozen NOT-QUALIFIED for seed-sign confounding. Claim remains relation substrate only; no ranking/winner/Action control.",
       "replacement_constraint": "Only add same-input relation-edge sign-flip identifiability control and fresh seeds 68501..68508; no shared runtime or prior numerical-threshold change.",
       "target_path": "studies/d1z_subject_vm_prediction_candidate_relation_pcr0_v1/target.json",
       "target_identity": "4392c65eb51a2229e9c2bd0fd8b4172cc69c983c7c183664430b7da13f476e47",
