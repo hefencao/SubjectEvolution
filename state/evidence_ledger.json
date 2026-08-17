@@ -176,6 +176,16 @@
         "docs/results/BIND_G0_ACTION_EFFECT_TRANSFER_INVALID_AUDIT_RUN.md"
       ],
       "result": "First 8-seed run numerically passed frozen gates, but raw records hard-coded node_learned_delta_zero_all_arms=true instead of observing runtime state. Run is invalid for qualification; thresholds/protocol frozen unchanged for replacement."
+    },
+    {
+      "id": "EVID-BIND-G0-DEVELOPMENT",
+      "experiment_id": "BIND-G0",
+      "class": "DEVELOPMENT",
+      "preregistration_commit": "c6c4afac5b832fba925068b5db036b2011ad1d42",
+      "artifacts": [
+        "docs/results/BIND_G0_ACTION_EFFECT_TRANSFER_DEVELOPMENT.md"
+      ],
+      "result": "Replacement frozen target 0399f46af2dfe9fb4585640707f00c9124ecd950e1e00979421e12af14d17946: 8/8 seeds supported. max transfer MAE 0.1582031287, scratch MAE 0.75, min advantage 0.5917968713, binding-cut 0.5, source-copy ~1.0, representation-cut/scratch gap 0; independent raw-state assessor all_gates=true."
     }
   ]
 }
