@@ -486,7 +486,7 @@
     },
     {
       "id": "PRED-ERR-I0",
-      "status": "IMPLEMENTED_NOT_PREREGISTERED",
+      "status": "PREREGISTRATION_READY_NOT_RUN",
       "evidence_class": "DEVELOPMENT",
       "source_doc": "docs/迭代/v0.193_PRED_ERR_I0_预测误差图内消费桥.md",
       "purpose": "Test whether existing graph-owned feedback/policy machinery can consume neutral prediction error through the existing feedback ingress while prediction ownership remains Action-isolated.",
@@ -523,7 +523,10 @@
         "existing_mechanisms_inadequate_reason": "PRED/BIND retain settled prediction error only inside SubjectVMPredictionOwner. Existing feedback ingress and policy plasticity can consume graph-visible carriers but have no route from prediction_owner.error_values; prediction terminal-neutral constraints correctly prevent Action leakage."
       },
       "resource_policy": {
-        "parallel_workers_required": false
+        "parallel_workers_required": true,
+        "required_worker_flags": [
+          "--max-workers"
+        ]
       },
       "evidence_ids": [
         "EVID-PRED-ERR-OWNER-AUDIT",
@@ -533,7 +536,8 @@
       "formal_evidence": false,
       "implementation_tests": [
         "tests/test_subject_vm_prediction_error_ingress.py"
-      ]
+      ],
+      "runbook": "studies/d1z_subject_vm_prediction_error_ingress_pei0_v1/LOCAL_RUN_COMMANDS.md"
     }
   ]
 }
