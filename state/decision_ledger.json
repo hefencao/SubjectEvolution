@@ -316,6 +316,15 @@
         "EVID-PRED-CF0-FIRST-RUN-INVALID-SERIALIZATION"
       ],
       "source_doc": "studies/d1z_subject_vm_prediction_candidate_projection_pcf0_v1/target.json"
+    },
+    {
+      "id": "DEC-PRED-CF0-T22A9-NOT-QUALIFIED",
+      "status": "CONFIRMED",
+      "decision": "Freeze PRED-CF0 target 22a9cf7c... as 0/8 NOT-QUALIFIED under its preregistered executable gates. Do not posthoc relabel the observed 8 seeds as positive. The sole failure is an identifiability/gate-semantic mismatch: ordinary settled error lifecycle intentionally retains error_valid=true, while byte-exact before/after snapshots show candidate projection created no state. Return to A-E; any replacement must use fresh seeds and may only repair the no-new-state observer while preserving relation, exposure, thresholds and controls.",
+      "evidence_ids": [
+        "EVID-PRED-CF0-T22A9-NOT-QUALIFIED"
+      ],
+      "source_doc": "docs/results/PRED_CF0_CANDIDATE_PROJECTION_TARGET_22A9_NOT_QUALIFIED.md"
     }
   ]
 }
