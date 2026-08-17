@@ -14,11 +14,4 @@
 
 `state/governance_incidents.json` 独立实现“同类错误第二次出现 → 自动化评估”的规则，不属于五个科学 registry。
 
-操作入口：
-
-```bash
-se-workspace governance status --project .
-se-workspace governance check --project .
-```
-
-`governance status` 用于快速恢复当前/下一状态；`governance check` 验证 registry cross-link、stop-first、解释竞争、新机制进入门槛、target/正式证据、worker flag、重复错误自动化与可选 handoff/delivery naming。
+操作入口的唯一命令权威保留在 `docs/WORKFLOW_PROFILES.md`；本 README 只说明 `governance status` 用于快速恢复当前/下一状态，`governance check` 用于验证 registry cross-link、stop-first、解释竞争、新机制进入门槛、target/正式证据、worker flag、重复错误自动化与可选 handoff/delivery naming，不复制可执行命令块。
