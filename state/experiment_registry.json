@@ -297,7 +297,7 @@
     },
     {
       "id": "PRED-P1",
-      "status": "PREREGISTERED",
+      "status": "COMPLETE_DEVELOPMENT_SUPPORTED",
       "evidence_class": "DEVELOPMENT",
       "source_doc": "docs/迭代/v0.193_P1_固定拓扑客观后果预测组件.md",
       "target_path": "studies/d1z_subject_vm_prediction_p1_v1/target.json",
@@ -341,7 +341,8 @@
       },
       "runbook": "studies/d1z_subject_vm_prediction_p1_v1/LOCAL_RUN_COMMANDS.md",
       "evidence_ids": [
-        "EVID-P0-STORAGE-AUDIT"
+        "EVID-P0-STORAGE-AUDIT",
+        "EVID-PRED-P1-DEVELOPMENT"
       ],
       "stop_first_enforced": true,
       "formal_evidence": false

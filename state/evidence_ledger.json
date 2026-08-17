@@ -142,6 +142,18 @@
         "studies/d1z_generalization_learning_control_gc01_v1/final/development_report.json"
       ],
       "result": "64/64 frozen seed/fold/recoding cases supported experiment-side factorized unseen-context reuse; exact-context and feature-cut were exact-null, context-independent direction was wrong, and factorized paired correct-Action gain was positive in every case."
+    },
+    {
+      "id": "EVID-PRED-P1-DEVELOPMENT",
+      "experiment_id": "PRED-P1",
+      "class": "DEVELOPMENT",
+      "preregistration_commit": "3855b579555f499569b69060ff50e6c218414be0",
+      "artifacts": [
+        "docs/results/PRED_P1_FIXED_TOPOLOGY_PREDICTION_DEVELOPMENT.md",
+        "studies/d1z_subject_vm_prediction_p1_v1/frozen/development_report.json",
+        "studies/d1z_subject_vm_prediction_p1_v1/frozen/independent_summary.json"
+      ],
+      "result": "24/24 frozen records complete; 8/8 seeds satisfy all support conditions. Intact mapped-coordinate error converges below 0.01 ratio, write-cut/port-cut remain exact-null, all Action potentials remain exact-zero, and coordinate identity is preserved."
     }
   ]
 }

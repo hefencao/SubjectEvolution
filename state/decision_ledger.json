@@ -124,7 +124,7 @@
     },
     {
       "id": "DEC-PRED-P1-REACTIVATION",
-      "status": "ACTIVE_PREREGISTERED",
+      "status": "CONFIRMED_BY_DEVELOPMENT",
       "decision": "A separate state-first review after KNOW 8/8 and GEN 64/64 confirms the P0 production-owner gap remains. Reactivate only PRED-P1 as a default-disabled, value-free, fixed-topology component; keep PRED-G0 and TOPO-T0 blocked.",
       "evidence_ids": [
         "EVID-P0-STORAGE-AUDIT",
@@ -133,6 +133,15 @@
         "EVID-GEN-CONTROL-01-DEVELOPMENT"
       ],
       "source_doc": "docs/迭代/v0.193_P1_固定拓扑客观后果预测组件.md"
+    },
+    {
+      "id": "DEC-PRED-P1-DEVELOPMENT",
+      "status": "CONFIRMED",
+      "decision": "Freeze PRED-P1 as development-supported fixed-topology, value-free Objective-Fact prediction ownership/lifecycle. Keep PRED-G0 and TOPO-T0 blocked; do not infer generalization, Action control, topology learning, value/reward semantics, or evolutionary prediction from this component result.",
+      "evidence_ids": [
+        "EVID-PRED-P1-DEVELOPMENT"
+      ],
+      "source_doc": "docs/results/PRED_P1_FIXED_TOPOLOGY_PREDICTION_DEVELOPMENT.md"
     }
   ]
 }

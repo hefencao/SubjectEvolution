@@ -70,7 +70,7 @@
     },
     {
       "id": "CAP-PRED-P0-OWNERSHIP-CONTRACT",
-      "status": "DESIGN_CLOSED_P1_PREREGISTERED",
+      "status": "DESIGN_CLOSED_P1_DEVELOPMENT_SUPPORTED",
       "claim": "Prediction storage/ownership audit identified reusable retained state and learned-delta storage plus missing prediction readout/commitment/error owners.",
       "source_docs": [
         "docs/迭代/v0.193_P0_预测所有权与存储生命周期合同.md"
@@ -79,8 +79,8 @@
         "EVID-P0-STORAGE-AUDIT"
       ],
       "limits": [
-        "P1 component is preregistered but has no development result yet",
-        "G0/T0 remain blocked behind P1"
+        "P1 fixed-topology component is development-supported; no G0/T0 implication",
+        "G0/T0 remain blocked pending a separate post-P1 state-first review"
       ]
     },
     {
@@ -122,19 +122,21 @@
     },
     {
       "id": "CAP-PRED-P1-FIXED-TOPOLOGY",
-      "status": "DEVELOPMENT_READY_NO_RESULT",
-      "claim": "P0-authorized explicit, default-disabled and value-free Objective-Fact prediction readout/commitment/error owner is implemented in the unified Subject Graph and preregistered for component development.",
+      "status": "DEVELOPMENT_SUPPORTED_FIXED_TOPOLOGY",
+      "claim": "The unified Subject Graph now has a development-supported default-disabled, value-free, fixed-topology Objective-Fact prediction readout/commitment/error lifecycle with Action isolation and non-Lamarckian acquired prediction state.",
       "source_docs": [
         "docs/迭代/v0.193_P1_固定拓扑客观后果预测组件.md",
         "docs/迭代/v0.193_P0_预测所有权与存储生命周期合同.md"
       ],
       "evidence_ids": [
-        "EVID-P0-STORAGE-AUDIT"
+        "EVID-P0-STORAGE-AUDIT",
+        "EVID-PRED-P1-DEVELOPMENT"
       ],
       "limits": [
-        "No development result yet",
-        "No Action ownership",
-        "No generalization/topology/selection claim"
+        "No unseen-context generalization claim",
+        "No Action/value ownership",
+        "No topology/selection/evolution claim",
+        "PRED-G0 and TOPO-T0 remain blocked pending separate review"
       ]
     }
   ]

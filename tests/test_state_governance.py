@@ -39,7 +39,7 @@ def test_current_sequence_reactivates_only_pred_p1_after_control_sequence() -> N
     experiments = _json("state/experiment_registry.json")
     assert manifest["active_experiment_id"] == "PRED-P1"
     assert manifest["active_task"]["id"] == "PRED-P1"
-    assert manifest["active_task"]["status"] == "PREREGISTERED"
+    assert manifest["active_task"]["status"] == "COMPLETE_DEVELOPMENT_SUPPORTED"
     assert manifest["next_experiment_ids"] == []
     assert experiments["active_experiment_id"] == "PRED-P1"
     assert experiments["next_experiment_ids"] == []
@@ -51,7 +51,7 @@ def test_current_sequence_reactivates_only_pred_p1_after_control_sequence() -> N
     assert by_id["ATTR-TRACE-01"]["status"] == "COMPLETE_AUDIT_SUPPORTED"
     assert by_id["SG57-PSR-01C"]["status"] == "COMPLETE_AUDIT_SUPPORTED"
     assert by_id["GEN-CONTROL-01"]["status"] == "COMPLETE_DEVELOPMENT_SUPPORTED"
-    assert by_id["PRED-P1"]["status"] == "PREREGISTERED"
+    assert by_id["PRED-P1"]["status"] == "COMPLETE_DEVELOPMENT_SUPPORTED"
     assert by_id["PRED-P1"]["new_mechanism"] is True
 
 
@@ -62,8 +62,10 @@ def test_active_issue_carries_all_five_competing_explanation_classes() -> None:
         classes = {item["class"] for item in issue["competing_explanations"]}
         assert classes == set(CANONICAL_FAILURE_CLASSES)
     if not active:
+        manifest = _json("state/governance_manifest.json")
+        assert str(manifest["active_task"]["status"]).startswith("COMPLETE_")
         decisions = {item["id"]: item for item in _json("state/decision_ledger.json")["decisions"]}
-        assert decisions["DEC-CONTROL-SEQUENCE-COMPLETE"]["status"] == "ACTIVE"
+        assert decisions["DEC-PRED-P1-DEVELOPMENT"]["status"] == "CONFIRMED"
 
 
 def test_new_mechanisms_remain_gated_while_existing_knowledge_route_is_reused() -> None:
@@ -72,7 +74,7 @@ def test_new_mechanisms_remain_gated_while_existing_knowledge_route_is_reused() 
     assert proposals["MECH-KNOWLEDGE-PROPAGATION-CONTROL"]["status"] == "EXISTING_BASELINE_CONFIRMED_NO_NEW_OWNER"
     assert proposals["MECH-KNOWLEDGE-PROPAGATION-CONTROL"]["unexplained_observation_evidence_ids"]
     assert proposals["MECH-GENERALIZATION-CONTROL"]["status"] == "DEVELOPMENT_SUPPORTED_EXPERIMENT_ONLY_NO_PRODUCTION_PROMOTION"
-    assert proposals["MECH-PRED-P1"]["status"] == "ADMITTED_FIXED_TOPOLOGY_P1_ONLY"
+    assert proposals["MECH-PRED-P1"]["status"] == "DEVELOPMENT_SUPPORTED_FIXED_TOPOLOGY_ONLY"
     assert proposals["MECH-PRED-P1"]["unexplained_observation_evidence_ids"]
 
 
