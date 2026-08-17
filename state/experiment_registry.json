@@ -1,6 +1,6 @@
 {
   "format_version": 1,
-  "active_experiment_id": "PRED-CR0",
+  "active_experiment_id": "PRED-AR0",
   "next_experiment_ids": [],
   "experiments": [
     {
@@ -804,6 +804,60 @@
         68507,
         68508
       ]
+    },
+    {
+      "id": "PRED-AR0",
+      "status": "DESIGN_ADMITTED_IMPLEMENTATION_PENDING",
+      "evidence_class": "DEVELOPMENT",
+      "source_doc": "docs/迭代/v0.193_PRED_AR0_候选相对关系到既有Action路由.md",
+      "purpose": "Test whether an existing PRED-CR0 relation-node state can use ordinary node_output_port/gate and the already-existing SubjectVM policy residual to causally alter ordinary Action logits/distribution, without assigning preference/value semantics or adding a new routing owner.",
+      "stop_conditions": [
+        "Stop if shared SubjectVM runtime/config/storage/checkpoint or a new comparator/policy owner is required.",
+        "Stop if same-input relation-edge sign flip does not reverse the routed SubjectVM residual under the same output route.",
+        "Stop if output-gate sign flip does not reverse the residual while relation is fixed.",
+        "Stop if output-gate cut or disabled output port leaves a nonzero SubjectVM residual or policy-logit delta.",
+        "Stop if output-port A0/A1 swap fails to move only the routed Action coordinate.",
+        "Stop if paired arms change genetic/knowledge logits, enable legacy knowledge simultaneously, or mutate source live state.",
+        "Even if positive, do not infer winner/preference/utility/Q/planning or open TOPO-T0."
+      ],
+      "support_conditions": [
+        "Routed Action residual equals relation*output_gate within frozen tolerance using only existing output machinery.",
+        "Relation-edge sign flip and output-gate sign flip independently negate the routed residual.",
+        "Output-gate cut and output-port disabled cut are exact-null.",
+        "Output-port A0/A1 swap moves the residual coordinate while preserving the underlying relation.",
+        "ParametricPolicy subject_vm_logits exactly equal the routed potentials and paired genetic logits remain exact-equal.",
+        "Paired ordinary categorical sampling shows preregistered panel-level Action manifestation under the same random key.",
+        "Source live SubjectVM/prediction state remains byte-exact and no shared owner is added."
+      ],
+      "discriminates_explanations": [
+        "HYP-PREDAR-A-EXPOSURE",
+        "HYP-PREDAR-B-OWNER",
+        "HYP-PREDAR-C-VALUE",
+        "HYP-PREDAR-D-SELECTION",
+        "HYP-PREDAR-E-IDENTIFIABILITY"
+      ],
+      "new_mechanism": false,
+      "mechanism_admission": {
+        "mechanism_kind": "none-study-probe",
+        "status": "REUSE-EXISTING-SUBJECT-GRAPH-OUTPUT-POLICY-ROUTE",
+        "unexplained_observation_evidence_ids": [
+          "EVID-PRED-CR0-DEVELOPMENT"
+        ],
+        "existing_mechanisms_inadequate_reason": "No inadequacy is assumed. Generic node_output_port/gate, SubjectVM action potentials, policy residual merge and canonical sampler already exist; PRED-AR0 tests only composition with the CR0 relation state."
+      },
+      "resource_policy": {
+        "parallel_workers_required": true,
+        "required_worker_flags": [
+          "--max-workers"
+        ]
+      },
+      "evidence_ids": [
+        "EVID-PRED-CR0-DEVELOPMENT",
+        "EVID-PRED-AR0-OWNER-AUDIT"
+      ],
+      "stop_first_enforced": true,
+      "formal_evidence": false,
+      "runbook": "studies/d1z_subject_vm_prediction_relation_action_routing_par0_v1/LOCAL_RUN_COMMANDS.md"
     }
   ]
 }

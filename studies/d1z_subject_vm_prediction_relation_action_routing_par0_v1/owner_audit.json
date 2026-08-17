@@ -1,0 +1,26 @@
+{
+  "schema": "se-subject-vm-pred-ar0-owner-audit-v1",
+  "stage": "PRED-AR0",
+  "observation": "PRED-CR0 replacement qualifies a bounded graph-owned signed candidate-relative relation, while the generic Subject Graph and ParametricPolicy already expose ordinary node_output_port/node_output_gate -> SubjectVM Action potentials -> policy logits -> categorical Action sampling. The missing evidence is only the composition of the CR0 relation state with that existing route.",
+  "existing_mechanisms": [
+    "ordinary node_output_port / node_output_gate Action residual routing",
+    "ordinary SubjectVM activation action_potentials",
+    "ParametricPolicy subject_vm_potentials additive logit merge",
+    "canonical counter-based categorical Action sampler",
+    "PRED-CR0 read-only candidate-relative relation",
+    "SG-11R12 prior graph->policy-distribution->sampled-Action manifestation evidence"
+  ],
+  "owner_gap_assumed": false,
+  "admission": "Study-only fixed-topology relation-to-existing-Action-route reachability probe. No new comparator/winner/value/Q/policy owner or shared runtime mechanism is admitted.",
+  "identifiability_controls": [
+    "same-input CR0 relation-edge sign flip",
+    "same-relation output-gate sign flip",
+    "output-gate cut",
+    "output-port disabled cut",
+    "output-port A0/A1 swap",
+    "paired ordinary policy draw using the exact same run_seed/tick/stable id",
+    "genetic/knowledge logits held identical and knowledge route absent",
+    "raw live-state equality on the source runtime"
+  ],
+  "claim_boundary": "Only bounded causal reachability from an existing ordinary graph relation state into the already-existing SubjectVM Action-residual/policy route; relation polarity is not preference/value/correctness and no autonomous winner/ranking/planning is qualified."
+}

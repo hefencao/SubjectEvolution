@@ -26,14 +26,14 @@
     "state/decision_ledger.json",
     "state/evidence_ledger.json"
   ],
-  "active_research_line": "PRED-CR0-READ-ONLY-GRAPH-CANDIDATE-RELATION",
+  "active_research_line": "PRED-AR0-RELATION-TO-EXISTING-ACTION-ROUTING",
   "active_task": {
-    "id": "PRED-CR0",
+    "id": "PRED-AR0",
     "type": "DEVELOPMENT_COMPONENT",
-    "status": "COMPLETE_DEVELOPMENT_SUPPORTED",
-    "purpose": "PRED-CR0 bounded study-only candidate-relative relation is frozen DEVELOPMENT-SUPPORTED on replacement target 4392c65e; no comparator/winner/Action routing/topology admitted. State-first review required before any next experiment."
+    "status": "DESIGN_ADMITTED_IMPLEMENTATION_PENDING",
+    "purpose": "Test only whether the already-qualified PRED-CR0 relation state can causally enter the existing generic SubjectVM output/policy route. No winner/preference/value/Q/new Action owner/topology is admitted."
   },
-  "active_experiment_id": "PRED-CR0",
+  "active_experiment_id": "PRED-AR0",
   "next_experiment_ids": [],
   "hard_blocks": [
     "TOPO-T0"
