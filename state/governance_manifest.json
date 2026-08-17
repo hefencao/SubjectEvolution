@@ -30,7 +30,7 @@
   "active_task": {
     "id": "PRED-SV0",
     "type": "DEVELOPMENT_COMPONENT",
-    "status": "DESIGN_ADMITTED_IMPLEMENTATION_PENDING",
+    "status": "IMPLEMENTED_NOT_PREREGISTERED",
     "purpose": "Test bounded composition from frozen SG-57 selection-derived resource0 value carriers through existing candidate interpretation into each candidate own existing Action route, without sign-to-Action lookup or a new owner."
   },
   "active_experiment_id": "PRED-SV0",

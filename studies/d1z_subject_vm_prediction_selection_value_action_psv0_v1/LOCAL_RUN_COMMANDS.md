@@ -2,9 +2,9 @@
 
 **Formal execution is not authorized until a canonical committed target exists and machine state is `PREREGISTERED_NOT_RUN`.**
 
-The eventual parallel development entry must include `--max-workers` and write to the configured external result root. Do not run any formal seed before target freeze.
+Before target freeze, only non-formal smoke/regression runs such as seed `999` are allowed. The formal panel uses the frozen eight SG-57 sources one-to-one with fresh probe seeds `68901..68908` and must retain every frozen final-alive carrier in each source.
 
-Expected shape after preregistration:
+After target freeze:
 
 ```bash
 PYTHONPATH=src python studies/d1z_subject_vm_prediction_selection_value_action_psv0_v1/run_development.py \
@@ -14,4 +14,12 @@ PYTHONPATH=src python studies/d1z_subject_vm_prediction_selection_value_action_p
   --max-workers 4
 ```
 
-Assessment remains offline and must consume frozen raw records; assembler output alone is not qualification evidence.
+Independent assessment is mandatory and assembler output alone is not qualification evidence:
+
+```bash
+PYTHONPATH=src python studies/d1z_subject_vm_prediction_selection_value_action_psv0_v1/independent_assessment.py \
+  --project . \
+  --target studies/d1z_subject_vm_prediction_selection_value_action_psv0_v1/target.json \
+  --input-root "$(python -m se.cmd.workspace path result)/pred_sv0" \
+  --output "$(python -m se.cmd.workspace path result)/pred_sv0/independent_assessment.json"
+```

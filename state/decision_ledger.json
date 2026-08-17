@@ -517,6 +517,18 @@
       "next_experiment_ids": [
         "PRED-SV0"
       ]
+    },
+    {
+      "id": "DEC-PRED-SV0-IMPLEMENTATION",
+      "status": "CONFIRMED_IMPLEMENTATION_BOUNDARY",
+      "decision": "Implement PRED-SV0 only as study-side composition: every frozen SG-57 final carrier feeds existing candidate interpretation; A0/A1 candidate interpretations route only to their own canonical Action coordinates through ordinary output nodes and ParametricPolicy. No sign-to-Action lookup, comparator, shared owner or new selection is introduced. Formal execution remains blocked until preregistration target freeze.",
+      "basis": [
+        "EVID-PRED-SV0-OWNER-AUDIT",
+        "EVID-PRED-SV0-IMPLEMENTATION"
+      ],
+      "next_experiment_ids": [
+        "PRED-SV0"
+      ]
     }
   ]
 }
