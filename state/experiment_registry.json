@@ -545,7 +545,7 @@
     },
     {
       "id": "PRED-CF0",
-      "status": "DESIGN_ADMITTED_IMPLEMENTATION_PENDING",
+      "status": "IMPLEMENTED_NOT_PREREGISTERED",
       "evidence_class": "DEVELOPMENT",
       "source_doc": "docs/迭代/v0.193_PRED_CF0_采样前中性候选后果投影.md",
       "purpose": "Qualify only pre-sample read-only multi-candidate neutral Objective-Fact projection from the existing fixed-topology P1/PRED-G0/BIND prediction representation; do not add candidate value/comparison or Action routing.",
@@ -588,10 +588,26 @@
         "EVID-PRED-G0-DEVELOPMENT",
         "EVID-BIND-G0-DEVELOPMENT",
         "EVID-PRED-ERR-I0-DEVELOPMENT",
-        "EVID-PRED-CF0-OWNER-AUDIT"
+        "EVID-PRED-CF0-OWNER-AUDIT",
+        "EVID-PRED-CF0-IMPLEMENTATION"
       ],
       "stop_first_enforced": true,
-      "formal_evidence": false
+      "formal_evidence": false,
+      "implementation": {
+        "route": "existing P1/PRED-G0/BIND prediction representation + canonical feasible Action mask -> read-only SubjectVMPredictionCandidateProjectionBatch",
+        "default_disabled": true,
+        "new_storage_arrays": false,
+        "new_parameter_owner": false,
+        "policy_integration": false,
+        "focused_validation": "78 passed across candidate/P1/PRED-G0/BIND/PRED-ERR/feedback/policy/checkpoint; Stage-2 + candidate 13 passed",
+        "files": [
+          "src/se/subject_vm/config.py",
+          "src/se/subject_vm/prediction.py",
+          "src/se/subject_vm/runtime.py",
+          "src/se/subject_vm/__init__.py",
+          "tests/test_subject_vm_prediction_candidate_projection.py"
+        ]
+      }
     }
   ]
 }

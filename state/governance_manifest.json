@@ -30,8 +30,8 @@
   "active_task": {
     "id": "PRED-CF0",
     "type": "DEVELOPMENT_COMPONENT",
-    "status": "DESIGN_ADMITTED_IMPLEMENTATION_PENDING",
-    "purpose": "Qualify only read-only pre-sample multi-candidate neutral consequence projection from existing fixed-topology prediction representation; comparison/control and TOPO-T0 remain blocked."
+    "status": "IMPLEMENTED_NOT_PREREGISTERED",
+    "purpose": "PRED-CF0 read-only pre-sample candidate consequence projection is implemented and compatibility-tested; freeze stop-first development target before any formal seed run. Comparison/control and TOPO-T0 remain blocked."
   },
   "active_experiment_id": "PRED-CF0",
   "next_experiment_ids": [],

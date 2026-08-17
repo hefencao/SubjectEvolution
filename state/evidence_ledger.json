@@ -237,6 +237,16 @@
         "docs/迭代/v0.193_PRED_CF0_采样前中性候选后果投影.md"
       ],
       "result": "Post-PRED-ERR source audit: existing Action-conditioned prediction computation is already Action-parameterized and fixed-topology, but the public projection contract accepts only already sampled Actions and exposes one consequence vector per entity. Admit only a read-only pre-sample feasible-Action x Objective-Fact projection; no new learned storage, value/selector, Action routing, or topology owner."
+    },
+    {
+      "id": "EVID-PRED-CF0-IMPLEMENTATION",
+      "experiment_id": "PRED-CF0",
+      "class": "IMPLEMENTATION_TEST",
+      "artifacts": [
+        "tests/test_subject_vm_prediction_candidate_projection.py",
+        "docs/迭代/v0.193_PRED_CF0_采样前中性候选后果投影.md"
+      ],
+      "result": "Default-disabled read-only feasible-Action x Objective-Fact candidate projection implemented using the existing Action-conditioned prediction signal. No storage/checkpoint arrays or writes were added; exact snapshot no-write tests pass. Scoped compatibility: 78 passed across PRED-CF0/P1/PRED-G0/BIND-G0/PRED-ERR/feedback/policy/checkpoint plus Stage-2 compatibility."
     }
   ]
 }
