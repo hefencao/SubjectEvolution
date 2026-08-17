@@ -29,7 +29,28 @@ def main() -> None:
         transfer = mae("transfer"); scratch = mae("scratch"); bind_cut = mae("binding-write-cut"); rep_cut = mae("shared-representation-cut"); source_copy = mae("source-binding-copy")
         source_expected = [0.75, 0.25, 0.5, -0.5]
         source_error = max(abs(float(a) - b) for a, b in zip(record["source"]["weights"], source_expected, strict=True))
-        exact = record["exact_zero_checks"]
+        audits = [record["source"]["state_audit"], *[arms[name]["state_audit"] for name in target["arms"]]]
+        exact = {
+            "all_action_potentials_zero": int(record["source"]["action_nonzero_total"]) == 0 and all(int(arms[name]["action_nonzero_total"]) == 0 for name in target["arms"]),
+            "node_learned_delta_zero_all_arms": all(all(float(v) == 0.0 for v in audit["node_learned_bias_delta"]) for audit in audits),
+            "nondeclared_edge_delta_zero_all_arms": all(all(float(v) == 0.0 for v in audit["edge_learned_forward_gate_delta"][4:]) for audit in audits),
+            "no_pending_commitment_after_calibration": all(not bool(arms[name]["state_audit"]["pending_commitment_valid"]) for name in target["arms"]),
+            "prediction_readout_terminal_neutral": all(
+                int(arms[name]["state_audit"]["prediction_readout_output_port"]) == -1
+                and float(arms[name]["state_audit"]["prediction_readout_modulation_gate"]) == 0.0
+                and int(arms[name]["state_audit"]["prediction_readout_trace_port"]) == -1
+                and int(arms[name]["state_audit"]["prediction_readout_signal_port"]) == -1
+                and int(arms[name]["state_audit"]["prediction_readout_target_port"]) == -1
+                for name in target["arms"]
+            ),
+            "transfer_source_binding_reset": arms["transfer"]["initial_weights"][2:] == [0.0, 0.0],
+            "transfer_shared_unchanged": arms["transfer"]["final_weights"][:2] == record["source"]["weights"][:2],
+            "scratch_shared_remains_zero": arms["scratch"]["final_weights"][:2] == [0.0, 0.0],
+            "binding_cut_binding_zero": arms["binding-write-cut"]["final_weights"][2:] == [0.0, 0.0],
+            "heldout_target_direct_samples_zero": all(tuple(row["context"]) == tuple(target["calibration_context"]) for name in target["arms"] for row in arms[name]["calibration"]),
+            "identical_calibration_actions": all([row["action"] for row in arms[name]["calibration"]] == record["calibration_actions"] for name in target["arms"]),
+            "identical_calibration_outcomes": all([row["outcome"] for row in arms[name]["calibration"]] == [row["outcome"] for row in arms["transfer"]["calibration"]] for name in target["arms"]),
+        }
         gates = {
             "source_weights": source_error <= float(p["source_weight_abs_error_max"]),
             "transfer_mae": transfer <= float(p["transfer_probe_mae_max"]),

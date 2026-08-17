@@ -26,11 +26,11 @@
     "state/decision_ledger.json",
     "state/evidence_ledger.json"
   ],
-  "active_research_line": "BIND-G0-AUDIT-REPAIR",
+  "active_research_line": "BIND-G0-AUDIT-REPAIR-IMPLEMENTED",
   "active_task": {
     "id": "BIND-G0",
     "type": "DEVELOPMENT_COMPONENT",
-    "status": "INVALID_DEVELOPMENT_OBSERVER_AUDIT_REPAIR_REQUIRED",
+    "status": "AUDIT_REPAIR_IMPLEMENTED_REPREREG_REQUIRED",
     "purpose": "Restore original informed Action-effect binding transfer with a fixed-topology post-sample/pre-consequence prediction route; runtime mechanism implemented and focused-qualified, formal development target not yet frozen."
   },
   "active_experiment_id": "BIND-G0",
