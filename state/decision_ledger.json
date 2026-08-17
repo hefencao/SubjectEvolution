@@ -76,6 +76,16 @@
         "EVID-SG57-FORMAL"
       ],
       "source_doc": "docs/results/SG57_THOUGHTEVENT_ATTRIBUTION_TRACE_AUDIT.md"
+    },
+    {
+      "id": "DEC-PSR01C-EXACT-COMPRESSION",
+      "status": "ACTIVE",
+      "decision": "Abort the uninterpreted 1448-record exhaustive PSR-01 execution and replace it with PSR-01C exact sign-class execution. The frozen populations and two fresh physical seeds per source are unchanged; the single-active-value-node normalized readout makes within-sign magnitude exactly redundant. No partial PSR-01 outcome was read before this decision.",
+      "evidence_ids": [
+        "EVID-SG57-FORMAL",
+        "EVID-ATTR-TRACE-01"
+      ],
+      "source_doc": "docs/迭代/v0.193_SG57_PSR01C_符号类等价物理种子复现.md"
     }
   ]
 }
