@@ -729,7 +729,7 @@
     },
     {
       "issue_id": "ISSUE-PRED-SV0",
-      "status": "ACTIVE_DESIGN_ADMITTED",
+      "status": "ACTIVE_IMPLEMENTED_NOT_PREREGISTERED",
       "question": "Can frozen SG-57 selection-derived resource0 value semantics make existing candidate-local Action routing selection-consistent without a study-side sign-to-Action mapping?",
       "competing_explanations": [
         {
