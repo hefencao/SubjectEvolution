@@ -30,10 +30,12 @@ from .policy_decision_eligibility import (
 )
 from .prediction import (
     SubjectVMPredictionAccounting,
+    SubjectVMPredictionCandidateProjectionBatch,
     SubjectVMPredictionOwner,
     SubjectVMPredictionProjectionBatch,
     SubjectVMPredictionSettlementBatch,
     commit_predictions,
+    project_candidate_predictions,
     settle_predictions,
 )
 from .feedback_ingress import (
@@ -582,6 +584,23 @@ class SubjectVMRuntime:
     @property
     def prediction_enabled(self) -> bool:
         return self.cfg.prediction_enabled
+
+    def project_prediction_candidates(
+        self,
+        rows: np.ndarray,
+        *,
+        tick: int,
+        action_mask: np.ndarray,
+    ) -> SubjectVMPredictionCandidateProjectionBatch:
+        """Return a read-only feasible-Action neutral consequence surface."""
+        if not self.prediction_enabled or self.storage is None:
+            raise RuntimeError("subject_vm prediction is not enabled")
+        return project_candidate_predictions(
+            self.storage,
+            rows=np.asarray(rows, dtype=np.int32),
+            tick=int(tick),
+            action_mask=np.asarray(action_mask, dtype=bool),
+        )
 
     def commit_prediction(
         self,

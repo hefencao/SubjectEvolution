@@ -713,6 +713,7 @@ class SubjectVMPredictionConfig:
     edge_learned_delta_clip: float = 0.0
     max_edge_write_paths: int = 0
     action_conditioning_enabled: bool = False
+    candidate_projection_enabled: bool = False
     action_conditioned_shared_write_enabled: bool = False
     action_binding_write_enabled: bool = False
 
@@ -1763,7 +1764,7 @@ def _load_prediction_config(raw: Any) -> SubjectVMPredictionConfig:
         "schema", "enabled", "max_active_paths", "prediction_clip",
         "error_clip", "learning_rate", "learned_delta_clip", "write_enabled",
         "edge_write_enabled", "edge_learning_rate", "edge_learned_delta_clip", "max_edge_write_paths",
-        "action_conditioning_enabled", "action_conditioned_shared_write_enabled", "action_binding_write_enabled",
+        "action_conditioning_enabled", "candidate_projection_enabled", "action_conditioned_shared_write_enabled", "action_binding_write_enabled",
     }
     unknown = sorted(set(raw) - allowed)
     if unknown:
@@ -1782,6 +1783,7 @@ def _load_prediction_config(raw: Any) -> SubjectVMPredictionConfig:
         edge_learned_delta_clip=float(raw.get("edge_learned_delta_clip", 0.0)),
         max_edge_write_paths=int(raw.get("max_edge_write_paths", 0)),
         action_conditioning_enabled=bool(raw.get("action_conditioning_enabled", False)),
+        candidate_projection_enabled=bool(raw.get("candidate_projection_enabled", False)),
         action_conditioned_shared_write_enabled=bool(raw.get("action_conditioned_shared_write_enabled", False)),
         action_binding_write_enabled=bool(raw.get("action_binding_write_enabled", False)),
     )
@@ -2746,6 +2748,8 @@ def _validate_prediction(cfg: SubjectVMPredictionConfig) -> None:
             raise ValueError("subject_vm prediction max_edge_write_paths must be positive when edge writes are enabled")
     elif (float(cfg.edge_learning_rate) != 0.0 or float(cfg.edge_learned_delta_clip) != 0.0 or int(cfg.max_edge_write_paths) != 0):
         raise ValueError("disabled subject_vm prediction edge writes require zero edge-learning parameters")
+    if cfg.candidate_projection_enabled and not cfg.action_conditioning_enabled:
+        raise ValueError("subject_vm prediction candidate projection requires Action conditioning")
     if cfg.action_conditioned_shared_write_enabled and not cfg.action_conditioning_enabled:
         raise ValueError("subject_vm prediction Action-conditioned shared writes require Action conditioning")
     if cfg.action_conditioned_shared_write_enabled and not cfg.edge_write_enabled:
@@ -3547,6 +3551,7 @@ def _disabled_prediction_payload(value: Any) -> bool:
         and float(value.get("edge_learned_delta_clip", 0.0)) == 0.0
         and int(value.get("max_edge_write_paths", 0)) == 0
         and value.get("action_conditioning_enabled", False) is False
+        and value.get("candidate_projection_enabled", False) is False
         and value.get("action_conditioned_shared_write_enabled", False) is False
         and value.get("action_binding_write_enabled", False) is False
     )

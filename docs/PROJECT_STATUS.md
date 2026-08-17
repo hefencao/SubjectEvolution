@@ -118,3 +118,5 @@ SubjectEvolution
 - PRED-G0 FULL 首轮在 core batch 15 暴露 `test_state_governance` 仍硬编码 PRED-P1 active state；该历史治理断言已改为跨 manifest/experiment registry 一致性 + PRED-G0 completion/TOPO block 断言。此测试不属于 G0 frozen target source identity；机制源码与 target 不变，修正后 FULL 从新 source fingerprint 全量重跑。
 - Git promotion 继续执行 exploration atomic commits → `git format-patch -k` → promotion `git am -k --3way` → main `git merge --ff-only`。
 - 灾难恢复交付必须保留真实 `.git` / refs / reflogs；增量升级只走 `se-workspace patch replay`，默认终端输出简洁，详细报告写外部 result workspace。
+
+<!-- progress-cohesion: PRED-CF0 implementation -->

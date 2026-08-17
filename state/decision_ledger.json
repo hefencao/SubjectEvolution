@@ -276,6 +276,16 @@
         "EVID-PRED-ERR-I0-DEVELOPMENT"
       ],
       "source_doc": "docs/迭代/v0.193_PRED_CF0_采样前中性候选后果投影.md"
+    },
+    {
+      "id": "DEC-PRED-CF0-IMPLEMENTATION",
+      "status": "CONFIRMED_IMPLEMENTATION_NOT_PREREGISTERED",
+      "decision": "Implement PRED-CF0 only as a default-disabled read-only canonical feasible-Action x Objective-Fact projection using existing Action-conditioned prediction computation. No prediction commitment/accounting/write, value/ranking, policy integration, storage arrays, new parameter owner, or topology change is allowed.",
+      "evidence_ids": [
+        "EVID-PRED-CF0-OWNER-AUDIT",
+        "EVID-PRED-CF0-IMPLEMENTATION"
+      ],
+      "source_doc": "docs/迭代/v0.193_PRED_CF0_采样前中性候选后果投影.md"
     }
   ]
 }

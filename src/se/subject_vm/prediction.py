@@ -17,7 +17,7 @@ from .config import SUBJECT_VM_MODULATION_FACT_WIDTH, SubjectVMPredictionConfig
 from .activation import OP_LINEAR
 from .modulation import objective_fact_vector
 from .storage import ACTIVATION_PHASE_MASK
-from .trace import SubjectVMObjectiveEventBatch
+from .trace import ACTION_PORT_WIDTH, SubjectVMObjectiveEventBatch
 
 PREDICTION_OWNER_SCHEMA_V1 = "se-subject-vm-prediction-owner-v1"
 PREDICTION_OWNER_SCHEMA_V2 = "se-subject-vm-prediction-owner-v2"
@@ -28,6 +28,18 @@ PREDICTION_OWNER_SCHEMA = "se-subject-vm-prediction-owner-v3"
 class SubjectVMPredictionProjectionBatch:
     tick: int
     rows: np.ndarray
+    active_path_count: np.ndarray
+    values: np.ndarray
+
+
+@dataclass(frozen=True)
+class SubjectVMPredictionCandidateProjectionBatch:
+    """Read-only pre-sample neutral consequence surface on the canonical Action axis."""
+
+    tick: int
+    rows: np.ndarray
+    action_ids: np.ndarray
+    feasible: np.ndarray
     active_path_count: np.ndarray
     values: np.ndarray
 
@@ -308,6 +320,63 @@ def _conditioned_linear_signal(
         signal += float(np.clip(raw, -bandwidth, bandwidth))
         derivatives[int(edge)] = source_value * (1.0 if abs(raw) < bandwidth else 0.0)
     return signal, derivatives
+
+
+def project_candidate_predictions(
+    storage: object, *, rows: np.ndarray, tick: int, action_mask: np.ndarray
+) -> SubjectVMPredictionCandidateProjectionBatch:
+    """Project every feasible canonical Action without committing or writing state.
+
+    PRED-CF0 deliberately stops at a neutral Objective-Fact surface.  The
+    caller supplies only the ordinary feasibility mask; this function does not
+    inspect logits, sampled Actions, value/reward, future events, or policy
+    state and has no write/accounting side effect.
+    """
+    normalized = storage._rows(rows)
+    cfg: SubjectVMPredictionConfig = storage.cfg.prediction
+    if not cfg.enabled or not cfg.candidate_projection_enabled:
+        raise RuntimeError("subject_vm prediction candidate projection is not enabled")
+    if not cfg.action_conditioning_enabled:
+        raise RuntimeError("subject_vm prediction candidate projection requires Action conditioning")
+    mask = np.asarray(action_mask, dtype=bool)
+    expected_shape = (int(normalized.size), int(ACTION_PORT_WIDTH))
+    if mask.shape != expected_shape:
+        raise ValueError("subject_vm prediction candidate Action mask shape mismatch")
+    count = int(normalized.size)
+    values = np.zeros(
+        (count, int(ACTION_PORT_WIDTH), SUBJECT_VM_MODULATION_FACT_WIDTH),
+        dtype=np.float32,
+    )
+    path_count = np.zeros((count, int(ACTION_PORT_WIDTH)), dtype=np.uint16)
+    for index, row in enumerate(normalized.tolist()):
+        active = np.flatnonzero(
+            storage.node_expressed[row]
+            & (storage.node_prediction_port[row] >= 0)
+            & (storage.node_prediction_gate[row] != 0.0)
+        )
+        if active.size > int(cfg.max_active_paths):
+            raise ValueError("subject_vm prediction path count exceeds config")
+        for action in np.flatnonzero(mask[index]).tolist():
+            path_count[index, action] = np.uint16(active.size)
+            for node in active.tolist():
+                port = int(storage.node_prediction_port[row, node])
+                if not 0 <= port < SUBJECT_VM_MODULATION_FACT_WIDTH:
+                    raise ValueError("subject_vm prediction port is outside Objective-Fact width")
+                signal, _ = _conditioned_linear_signal(
+                    storage, row=row, node=node, sampled_action=int(action)
+                )
+                values[index, action, port] += np.float32(
+                    float(storage.node_prediction_gate[row, node]) * signal
+                )
+    np.clip(values, -float(cfg.prediction_clip), float(cfg.prediction_clip), out=values)
+    return SubjectVMPredictionCandidateProjectionBatch(
+        tick=int(tick),
+        rows=normalized.copy(),
+        action_ids=np.arange(ACTION_PORT_WIDTH, dtype=np.int16),
+        feasible=mask.copy(),
+        active_path_count=path_count,
+        values=values,
+    )
 
 
 def project_predictions(
