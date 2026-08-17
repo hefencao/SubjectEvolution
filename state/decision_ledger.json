@@ -114,13 +114,25 @@
     },
     {
       "id": "DEC-CONTROL-SEQUENCE-COMPLETE",
-      "status": "ACTIVE",
+      "status": "CONFIRMED_SUPERSEDED_BY_P1_REVIEW",
       "decision": "The requested stage controls are complete: KNOW-CONTROL-01 exact-context propagation 8/8 and GEN-CONTROL-01 factorized held-out-context reuse 64/64. Keep P1/T0 parked until a separate state-first review explicitly reactivates one.",
       "evidence_ids": [
         "EVID-KNOW-CONTROL-01-DEVELOPMENT",
         "EVID-GEN-CONTROL-01-DEVELOPMENT"
       ],
       "source_doc": "docs/results/GEN_CONTROL_01_FEATURE_FACTORIZED_GENERALIZATION.md"
+    },
+    {
+      "id": "DEC-PRED-P1-REACTIVATION",
+      "status": "ACTIVE_PREREGISTERED",
+      "decision": "A separate state-first review after KNOW 8/8 and GEN 64/64 confirms the P0 production-owner gap remains. Reactivate only PRED-P1 as a default-disabled, value-free, fixed-topology component; keep PRED-G0 and TOPO-T0 blocked.",
+      "evidence_ids": [
+        "EVID-P0-STORAGE-AUDIT",
+        "EVID-SG51-CROSS-RECODING-BOUNDARY",
+        "EVID-KNOW-CONTROL-01-DEVELOPMENT",
+        "EVID-GEN-CONTROL-01-DEVELOPMENT"
+      ],
+      "source_doc": "docs/迭代/v0.193_P1_固定拓扑客观后果预测组件.md"
     }
   ]
 }

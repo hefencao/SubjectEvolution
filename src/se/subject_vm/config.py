@@ -98,6 +98,8 @@ SUBJECT_VM_SIGNAL_TARGET_PROJECTION_EVOLUTION_DISABLED_SCHEMA = "disabled"
 SUBJECT_VM_SIGNAL_TARGET_PROJECTION_EVOLUTION_SCHEMA = "bounded-heritable-signal-target-projection-v1"
 SUBJECT_VM_SIGNAL_TARGET_PROJECTION_PHYSICAL_COST_DISABLED_SCHEMA = "disabled"
 SUBJECT_VM_SIGNAL_TARGET_PROJECTION_PHYSICAL_COST_SCHEMA = "signal-target-projection-physical-energy-v1"
+SUBJECT_VM_PREDICTION_DISABLED_SCHEMA = "disabled"
+SUBJECT_VM_PREDICTION_SCHEMA = "objective-fact-fixed-topology-prediction-v1"
 SUBJECT_VM_TOPOLOGY_EVOLUTION_DISABLED_SCHEMA = "disabled"
 SUBJECT_VM_TOPOLOGY_EVOLUTION_SCHEMA = "bounded-heritable-graph-structure-v1"
 SUBJECT_VM_TOPOLOGY_PHYSICAL_COST_DISABLED_SCHEMA = "disabled"
@@ -677,6 +679,20 @@ class SubjectVMSignalTargetProjectionConfig:
 
 
 @dataclass(frozen=True)
+class SubjectVMPredictionConfig:
+    """P1 value-free fixed-topology Objective-Fact prediction contract."""
+
+    schema: str = SUBJECT_VM_PREDICTION_DISABLED_SCHEMA
+    enabled: bool = False
+    max_active_paths: int = 0
+    prediction_clip: float = 0.0
+    error_clip: float = 0.0
+    learning_rate: float = 0.0
+    learned_delta_clip: float = 0.0
+    write_enabled: bool = False
+
+
+@dataclass(frozen=True)
 class SubjectVMTopologyPhysicalCostConfig:
     """Content-independent maintenance debit for expressed graph structure."""
 
@@ -753,6 +769,7 @@ class SubjectVMConfig:
     interaction_event_reception: SubjectVMInteractionEventReceptionConfig = SubjectVMInteractionEventReceptionConfig()
     signal_projection: SubjectVMSignalProjectionConfig = SubjectVMSignalProjectionConfig()
     signal_target_projection: SubjectVMSignalTargetProjectionConfig = SubjectVMSignalTargetProjectionConfig()
+    prediction: SubjectVMPredictionConfig = SubjectVMPredictionConfig()
 
     @property
     def total_node_capacity(self) -> int:
@@ -872,6 +889,10 @@ class SubjectVMConfig:
     @property
     def signal_target_projection_enabled(self) -> bool:
         return bool(self.signal_target_projection.enabled)
+
+    @property
+    def prediction_enabled(self) -> bool:
+        return bool(self.prediction.enabled)
 
 
 def _scan_forbidden_keys(value: Any, path: str = "subject_vm") -> None:
@@ -1706,6 +1727,30 @@ def _load_topology_evolution_config(raw: Any) -> SubjectVMTopologyEvolutionConfi
     )
 
 
+def _load_prediction_config(raw: Any) -> SubjectVMPredictionConfig:
+    if raw is None:
+        return SubjectVMPredictionConfig()
+    if not isinstance(raw, Mapping):
+        raise ValueError("subject_vm.prediction must be an object")
+    allowed = {
+        "schema", "enabled", "max_active_paths", "prediction_clip",
+        "error_clip", "learning_rate", "learned_delta_clip", "write_enabled",
+    }
+    unknown = sorted(set(raw) - allowed)
+    if unknown:
+        raise ValueError(f"unknown subject_vm.prediction fields: {unknown}")
+    return SubjectVMPredictionConfig(
+        schema=str(raw.get("schema", SUBJECT_VM_PREDICTION_DISABLED_SCHEMA)),
+        enabled=bool(raw.get("enabled", False)),
+        max_active_paths=int(raw.get("max_active_paths", 0)),
+        prediction_clip=float(raw.get("prediction_clip", 0.0)),
+        error_clip=float(raw.get("error_clip", 0.0)),
+        learning_rate=float(raw.get("learning_rate", 0.0)),
+        learned_delta_clip=float(raw.get("learned_delta_clip", 0.0)),
+        write_enabled=bool(raw.get("write_enabled", False)),
+    )
+
+
 def load_subject_vm_config(raw: Mapping[str, Any] | None) -> SubjectVMConfig:
     """Parse an optional Subject VM section without inventing legacy fields."""
     if raw is None:
@@ -1734,6 +1779,7 @@ def load_subject_vm_config(raw: Mapping[str, Any] | None) -> SubjectVMConfig:
         "interaction_event_reception",
         "signal_projection",
         "signal_target_projection",
+        "prediction",
     }
     unknown = sorted(set(raw) - allowed)
     if unknown:
@@ -1787,6 +1833,7 @@ def load_subject_vm_config(raw: Mapping[str, Any] | None) -> SubjectVMConfig:
         interaction_event_reception=_load_interaction_event_reception_config(raw.get("interaction_event_reception")),
         signal_projection=_load_signal_projection_config(raw.get("signal_projection")),
         signal_target_projection=_load_signal_target_projection_config(raw.get("signal_target_projection")),
+        prediction=_load_prediction_config(raw.get("prediction")),
     )
     validate_subject_vm_config(cfg)
     return cfg
@@ -2636,6 +2683,23 @@ def _validate_disabled_signal_target_projection(cfg: SubjectVMSignalTargetProjec
         raise ValueError("disabled subject_vm signal target projection requires exact defaults")
 
 
+def _validate_prediction(cfg: SubjectVMPredictionConfig) -> None:
+    if cfg.schema != SUBJECT_VM_PREDICTION_SCHEMA or not cfg.enabled:
+        raise ValueError("enabled subject_vm prediction requires the P1 prediction schema")
+    if cfg.max_active_paths <= 0:
+        raise ValueError("subject_vm prediction max_active_paths must be positive")
+    for name, value in (("prediction_clip", cfg.prediction_clip), ("error_clip", cfg.error_clip), ("learned_delta_clip", cfg.learned_delta_clip)):
+        if not np.isfinite(value) or float(value) <= 0.0:
+            raise ValueError(f"subject_vm prediction {name} must be positive and finite")
+    if not np.isfinite(cfg.learning_rate) or not 0.0 < float(cfg.learning_rate) <= 1.0:
+        raise ValueError("subject_vm prediction learning_rate must be in (0, 1]")
+
+
+def _validate_disabled_prediction(cfg: SubjectVMPredictionConfig) -> None:
+    if cfg != SubjectVMPredictionConfig():
+        raise ValueError("disabled subject_vm prediction requires exact disabled defaults")
+
+
 def validate_subject_vm_config(cfg: SubjectVMConfig) -> None:
     """Validate the frozen Stage-1 through Stage-3C-5 contracts."""
     if cfg.enabled:
@@ -2697,6 +2761,12 @@ def validate_subject_vm_config(cfg: SubjectVMConfig) -> None:
                 raise ValueError("signal target projection requires active Subject VM graph execution")
         else:
             _validate_disabled_signal_target_projection(cfg.signal_target_projection)
+        if cfg.prediction.enabled:
+            _validate_prediction(cfg.prediction)
+            if not cfg.activation_enabled:
+                raise ValueError("prediction requires active Subject VM graph execution")
+        else:
+            _validate_disabled_prediction(cfg.prediction)
         if cfg.schema not in {
             SUBJECT_VM_STAGE1_SCHEMA,
             SUBJECT_VM_STAGE2_SCHEMA,
@@ -2872,6 +2942,8 @@ def validate_subject_vm_config(cfg: SubjectVMConfig) -> None:
     _validate_disabled_feedback_plasticity(cfg.feedback_plasticity)
     _validate_disabled_interaction_event_reception(cfg.interaction_event_reception)
     _validate_disabled_signal_projection(cfg.signal_projection)
+    _validate_disabled_signal_target_projection(cfg.signal_target_projection)
+    _validate_disabled_prediction(cfg.prediction)
 
 
 def _disabled_activation_payload(value: Any) -> bool:
@@ -3392,6 +3464,22 @@ def _disabled_signal_target_projection_payload(value: Any) -> bool:
     )
 
 
+def _disabled_prediction_payload(value: Any) -> bool:
+    if value is None:
+        return True
+    return (
+        isinstance(value, Mapping)
+        and value.get("schema") == SUBJECT_VM_PREDICTION_DISABLED_SCHEMA
+        and value.get("enabled") is False
+        and int(value.get("max_active_paths", 0)) == 0
+        and float(value.get("prediction_clip", 0.0)) == 0.0
+        and float(value.get("error_clip", 0.0)) == 0.0
+        and float(value.get("learning_rate", 0.0)) == 0.0
+        and float(value.get("learned_delta_clip", 0.0)) == 0.0
+        and value.get("write_enabled") is False
+    )
+
+
 def strip_disabled_subject_vm_section(payload: dict[str, Any]) -> dict[str, Any]:
     """Remove exact inert extensions without changing frozen identities."""
     section = payload.get("subject_vm")
@@ -3539,6 +3627,8 @@ def strip_disabled_subject_vm_section(payload: dict[str, Any]) -> dict[str, Any]
         section.get("signal_target_projection")
     ):
         section.pop("signal_target_projection", None)
+    if isinstance(section, dict) and _disabled_prediction_payload(section.get("prediction")):
+        section.pop("prediction", None)
     if (
         section.get("enabled") is False
         and section.get("schema") == SUBJECT_VM_DISABLED_SCHEMA
@@ -3648,11 +3738,14 @@ __all__ = [
     "SUBJECT_VM_SIGNAL_TARGET_PROJECTION_EVOLUTION_SCHEMA",
     "SUBJECT_VM_SIGNAL_TARGET_PROJECTION_PHYSICAL_COST_DISABLED_SCHEMA",
     "SUBJECT_VM_SIGNAL_TARGET_PROJECTION_PHYSICAL_COST_SCHEMA",
+    "SUBJECT_VM_PREDICTION_DISABLED_SCHEMA",
+    "SUBJECT_VM_PREDICTION_SCHEMA",
     "SUBJECT_VM_THOUGHT_EVENT_RECALL_CONTENT_MODES",
     "SubjectVMActivationConfig",
     "SubjectVMAssociationConfig",
     "SubjectVMAssociationFactReadPhysicalCostConfig",
     "SubjectVMConfig",
+    "SubjectVMPredictionConfig",
     "SubjectVMModulationConfig",
     "SubjectVMEligibilityConfig",
     "SubjectVMRegionConfig",

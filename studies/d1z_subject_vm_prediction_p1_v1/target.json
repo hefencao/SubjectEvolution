@@ -1,0 +1,170 @@
+{
+  "schema": "se-subject-vm-prediction-p1-target-v1",
+  "stage": "PRED-P1",
+  "parent_authority": "d30aea489f2c9d7fe7cdbb01a5a50b1f26500023",
+  "evidence_class": "DEVELOPMENT",
+  "development_seeds": [
+    63101,
+    63102,
+    63103,
+    63104,
+    63105,
+    63106,
+    63107,
+    63108
+  ],
+  "arms": [
+    "prediction-intact",
+    "prediction-write-cut",
+    "prediction-port-cut"
+  ],
+  "consequences": {
+    "63101": [
+      0.5,
+      -0.4,
+      0.2
+    ],
+    "63102": [
+      1.0,
+      0.7,
+      0.15
+    ],
+    "63103": [
+      -0.75,
+      1.1,
+      0.25
+    ],
+    "63104": [
+      1.5,
+      -0.9,
+      0.1
+    ],
+    "63105": [
+      -1.25,
+      0.5,
+      0.3
+    ],
+    "63106": [
+      0.8,
+      -1.3,
+      0.18
+    ],
+    "63107": [
+      -0.6,
+      0.9,
+      0.22
+    ],
+    "63108": [
+      1.2,
+      0.3,
+      0.12
+    ]
+  },
+  "target_fact_indices": [
+    12,
+    18
+  ],
+  "distractor_fact_index": 20,
+  "parameters": {
+    "learning_rate": 0.5,
+    "prediction_clip": 8.0,
+    "error_clip": 8.0,
+    "learned_delta_clip": 8.0,
+    "max_active_paths": 4,
+    "training_episodes": 16,
+    "required_error_ratio": 0.01
+  },
+  "stop_conditions": [
+    "Stop P1 if enabling the prediction readout changes Action potentials in the isolated fixture or allows a prediction node to own Action/value output.",
+    "Stop P1 if realized-minus-predicted error loses Objective-Fact coordinate identity or a mapped-node update depends on an unrelated coordinate.",
+    "Stop P1 if write-cut changes learned prediction state or if birth inherits acquired prediction content/pending commitment/error.",
+    "Stop P1 if intact repeated settlement does not reduce both mapped-coordinate absolute errors below 1% of their pre-training values in all frozen seeds."
+  ],
+  "support_conditions": [
+    "All 8 seeds preserve exact-zero Action potentials before and after training in all arms.",
+    "All intact records reduce resource0 and internal2 prediction absolute error to <1% of pre-training error after 16 settlements.",
+    "All write-cut records keep learned prediction deltas exact zero and retain pre-training target error.",
+    "All port-cut records keep prediction projection and learned deltas exact zero.",
+    "Coordinate audit preserves resource0/internal2/energy-cost residual identity with no cross-coordinate write.",
+    "Unit/lifecycle gates verify structural birth inheritance, acquired-content reset, and pending commitment/error checkpoint+clone identity."
+  ],
+  "discriminates_explanations": [
+    "HYP-P1-A-EXPOSURE",
+    "HYP-P1-B-OWNER",
+    "HYP-P1-E-IDENTIFIABILITY"
+  ],
+  "neutralized_explanations": {
+    "HYP-P1-C-VALUE": "prediction is value-free and consumes Objective-Fact coordinates without reward/value scalarization",
+    "HYP-P1-D-SELECTION": "component development is non-evolutionary; selection pressure is not part of P1"
+  },
+  "mechanism_admission": {
+    "mechanism_kind": "prediction_owner",
+    "status": "ADMITTED-FIXED-TOPOLOGY-P1-ONLY",
+    "unexplained_observation_evidence_ids": [
+      "EVID-P0-STORAGE-AUDIT",
+      "EVID-SG51-CROSS-RECODING-BOUNDARY",
+      "EVID-GEN-CONTROL-01-DEVELOPMENT"
+    ],
+    "existing_mechanisms_inadequate_reason": "After KNOW/GEN controls, SubjectVM still lacks an explicit neutral prediction readout, a pre-consequence commitment owner, and coordinate-preserving prediction-error settlement. Exact-context knowledge and study-local factorization do not own this production lifecycle."
+  },
+  "development_success_threshold": "all 8 frozen seeds satisfy all support conditions; any stop condition holds the P1 route",
+  "route_audit": {
+    "schema": "se-subject-vm-prediction-p1-route-audit-v1",
+    "unified_subject_graph_only": true,
+    "prediction_target": "Objective-Fact coordinate vector",
+    "objective_fact_scalarized_to_reward": false,
+    "prediction_owns_action_output": false,
+    "prediction_node_may_own_value_modulation": false,
+    "prediction_topology_evolution_enabled": false,
+    "prediction_structure_inherited_at_birth": true,
+    "prediction_acquired_content_inherited_at_birth": false,
+    "pending_commitment_checkpoint_clone_identity": true,
+    "prediction_error_checkpoint_clone_identity": true,
+    "generalization_claim": false,
+    "topology_claim": false
+  },
+  "formal_evidence": false,
+  "source_identity": [
+    {
+      "path": "src/se/subject_vm/prediction.py",
+      "sha256": "f4da2392a3f2749ad50896caa5d4a11aa5719beea059ae7f050e2f8341edce5a"
+    },
+    {
+      "path": "src/se/subject_vm/config.py",
+      "sha256": "20ecc6ee98970b9d959ccb08d425f127bdd188e2707d02abd5b3ab2aa52296c2"
+    },
+    {
+      "path": "src/se/subject_vm/storage.py",
+      "sha256": "2c0acb5f92298ce924be63d1cf23fe045cb2b1f7aea291b8b781246c1b967c50"
+    },
+    {
+      "path": "src/se/subject_vm/runtime.py",
+      "sha256": "2d2dcc805e7e881c2cce45fd659a22e2a57743885c53161c5265a95b8f9e9045"
+    },
+    {
+      "path": "src/se/subject_vm/__init__.py",
+      "sha256": "fdfb830e7517bec0f166007eb04a1149f90d3a2a9cae5a15bfb05c32d07a9c66"
+    },
+    {
+      "path": "src/se/experiments/subject_vm_prediction_p1.py",
+      "sha256": "1a81b249b0a63564a922e5700561c998d7476a7a4ed3b6b2c9ebb5548f4fad9a"
+    },
+    {
+      "path": "tests/test_subject_vm_prediction_p1.py",
+      "sha256": "14b7bde6185b6276a66cd998fae1d77e903322e983574c406babba06209519fc"
+    },
+    {
+      "path": "studies/d1z_subject_vm_prediction_p1_v1/run_development.py",
+      "sha256": "8e48d5e11e0b530bd2465cef263a524d1c2c55a684c061e9c2f1e9c4c360a50d"
+    },
+    {
+      "path": "docs/迭代/v0.193_P1_固定拓扑客观后果预测组件.md",
+      "sha256": "a75db648421a23c95cf1e83a653bdb8b742ad409e99c5dd5b9814660d930ebdf"
+    },
+    {
+      "path": "studies/d1z_subject_vm_prediction_generalization_topology_p0_v1/storage_contract.json",
+      "sha256": "784af641d8d51d7ce4c925e3dc08a9cec781e7ef86353870140769f52e8e8a77"
+    }
+  ],
+  "canonical_sha256": "963bd29d2013d1eb6b16dd7fa77264d744b6dca1e78d0e964d74881129047599"
+}

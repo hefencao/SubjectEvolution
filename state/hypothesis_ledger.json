@@ -254,6 +254,66 @@
           ]
         }
       ]
+    },
+    {
+      "issue_id": "ISSUE-PRED-P1",
+      "status": "ACTIVE",
+      "question": "After KNOW/GEN controls, does the unified Subject Graph still require and support an explicit value-free prediction readout/commitment/error owner before G0/T0?",
+      "competing_explanations": [
+        {
+          "id": "HYP-P1-A-EXPOSURE",
+          "class": "A_signal_exposure_insufficient",
+          "status": "TEST_BY_REPEATED_SETTLEMENT",
+          "statement": "Prediction learning may fail only because consequences are not repeatedly exposed; P1 freezes 16 ordinary settlements per source.",
+          "evidence_ids": [
+            "EVID-P0-STORAGE-AUDIT"
+          ],
+          "next_experiment_ids": [
+            "PRED-P1"
+          ]
+        },
+        {
+          "id": "HYP-P1-B-OWNER",
+          "class": "B_owner_missing",
+          "status": "SUPPORTED_BY_P0_AFTER_CONTROLS",
+          "statement": "The production SubjectVM lacks explicit neutral prediction readout, pre-consequence commitment and coordinate-preserving error owners; KNOW/GEN comparison routes do not own this lifecycle.",
+          "evidence_ids": [
+            "EVID-P0-STORAGE-AUDIT",
+            "EVID-GEN-CONTROL-01-DEVELOPMENT"
+          ],
+          "next_experiment_ids": [
+            "PRED-P1"
+          ]
+        },
+        {
+          "id": "HYP-P1-C-VALUE",
+          "class": "C_value_system_absent",
+          "status": "NEUTRALIZED_VALUE_FREE_COMPONENT",
+          "statement": "P1 consumes neutral Objective-Fact coordinates and does not scalarize them to reward/value; value absence is not required to explain component behavior.",
+          "evidence_ids": [
+            "EVID-P0-STORAGE-AUDIT"
+          ]
+        },
+        {
+          "id": "HYP-P1-D-SELECTION",
+          "class": "D_selection_pressure_insufficient",
+          "status": "NOT_APPLICABLE_COMPONENT",
+          "statement": "P1 is a non-evolutionary component development; selection pressure is intentionally outside this stage.",
+          "evidence_ids": []
+        },
+        {
+          "id": "HYP-P1-E-IDENTIFIABILITY",
+          "class": "E_task_not_identifiable",
+          "status": "TEST_BY_MIXED_SIGN_WRITE_PORT_ACTION_CUTS",
+          "statement": "Mixed-sign two-coordinate targets, an unmapped distractor, write-cut, port-cut and exact Action-neutrality distinguish prediction learning from constant bias, cross-coordinate leakage or Action shortcuts.",
+          "evidence_ids": [
+            "EVID-GEN-CONTROL-01-DEVELOPMENT"
+          ],
+          "next_experiment_ids": [
+            "PRED-P1"
+          ]
+        }
+      ]
     }
   ],
   "mechanism_proposals": [
@@ -283,13 +343,17 @@
     },
     {
       "id": "MECH-PRED-P1",
-      "status": "PARKED",
+      "status": "ADMITTED_FIXED_TOPOLOGY_P1_ONLY",
       "mechanism_kind": "prediction_owner",
-      "statement": "P0-authorized fixed-topology prediction projection + commitment/error lifecycle.",
+      "statement": "Implement the P0-authorized fixed-topology prediction projection + pre-consequence commitment + coordinate-preserving error lifecycle inside the unified Subject Graph; no Action/value ownership.",
       "unexplained_observation_evidence_ids": [
-        "EVID-P0-STORAGE-AUDIT"
+        "EVID-P0-STORAGE-AUDIT",
+        "EVID-SG51-CROSS-RECODING-BOUNDARY",
+        "EVID-GEN-CONTROL-01-DEVELOPMENT"
       ],
-      "existing_mechanisms_inadequate_reason": "P0 found no explicit SubjectVM prediction readout/commitment/error owner, but the current user sequence parks implementation behind knowledge/generalization controls."
+      "existing_mechanisms_inadequate_reason": "KNOW/GEN controls are comparison routes; SubjectVM still has no production prediction readout/commitment/error owner after P0. P1 is limited to that missing owner.",
+      "next_experiment_id": "PRED-P1",
+      "note": "G0 and T0 remain blocked until P1 is independently evaluated."
     }
   ],
   "mechanism_admission_rule": {

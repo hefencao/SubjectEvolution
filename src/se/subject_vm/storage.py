@@ -38,7 +38,8 @@ STORAGE_SCHEMA_V9 = "se-subject-vm-storage-v9"
 STORAGE_SCHEMA_V10 = "se-subject-vm-storage-v10"
 STORAGE_SCHEMA_V11 = "se-subject-vm-storage-v11"
 STORAGE_SCHEMA_V12 = "se-subject-vm-storage-v12"
-STORAGE_SCHEMA = "se-subject-vm-storage-v13"
+STORAGE_SCHEMA_V13 = "se-subject-vm-storage-v13"
+STORAGE_SCHEMA = "se-subject-vm-storage-v14"
 ACTIVATION_PHASE_MASK = np.uint8(1)
 LOCAL_ELIGIBILITY_FLAG = np.uint8(1)
 SUPPORTED_PLASTICITY_FLAGS = np.uint8(LOCAL_ELIGIBILITY_FLAG)
@@ -108,6 +109,9 @@ class SubjectVMStorage:
         self.node_signal_gate = np.zeros((e, n), dtype=np.float32)
         self.node_target_port = np.full((e, n), -1, dtype=np.int16)
         self.node_target_gate = np.zeros((e, n), dtype=np.float32)
+        # P1 explicit neutral Objective-Fact prediction readout identity.
+        self.node_prediction_port = np.full((e, n), -1, dtype=np.int16)
+        self.node_prediction_gate = np.zeros((e, n), dtype=np.float32)
         self.node_recall_port = np.full((e, n), -1, dtype=np.int16)
         self.node_recall_gate = np.zeros((e, n), dtype=np.float32)
         self.node_feedback_port = np.full((e, n), -1, dtype=np.int16)
@@ -239,6 +243,8 @@ class SubjectVMStorage:
         self.node_signal_gate[rows] = 0.0
         self.node_target_port[rows] = -1
         self.node_target_gate[rows] = 0.0
+        self.node_prediction_port[rows] = -1
+        self.node_prediction_gate[rows] = 0.0
         self.node_recall_port[rows] = -1
         self.node_recall_gate[rows] = 0.0
         self.node_feedback_port[rows] = -1
@@ -339,6 +345,8 @@ class SubjectVMStorage:
             "node_signal_gate",
             "node_target_port",
             "node_target_gate",
+            "node_prediction_port",
+            "node_prediction_gate",
             "node_recall_port",
             "node_recall_gate",
             "node_feedback_port",
@@ -453,6 +461,8 @@ class SubjectVMStorage:
         insertion = names.index("node_recall_port")
         return names[:insertion] + (
             "node_modulation_gate",
+            "node_prediction_port",
+            "node_prediction_gate",
             "node_learned_bias_delta",
             "node_feedback_port",
             "node_feedback_gate",
@@ -496,7 +506,7 @@ class SubjectVMStorage:
     ) -> "SubjectVMStorage":
         schema = payload.get("schema")
         if schema not in {
-            STORAGE_SCHEMA, STORAGE_SCHEMA_V12, STORAGE_SCHEMA_V11, STORAGE_SCHEMA_V10, STORAGE_SCHEMA_V9, STORAGE_SCHEMA_V8, STORAGE_SCHEMA_V7, STORAGE_SCHEMA_V6, STORAGE_SCHEMA_V5, STORAGE_SCHEMA_V4, STORAGE_SCHEMA_V3, STORAGE_SCHEMA_V2, STORAGE_SCHEMA_V1
+            STORAGE_SCHEMA, STORAGE_SCHEMA_V13, STORAGE_SCHEMA_V12, STORAGE_SCHEMA_V11, STORAGE_SCHEMA_V10, STORAGE_SCHEMA_V9, STORAGE_SCHEMA_V8, STORAGE_SCHEMA_V7, STORAGE_SCHEMA_V6, STORAGE_SCHEMA_V5, STORAGE_SCHEMA_V4, STORAGE_SCHEMA_V3, STORAGE_SCHEMA_V2, STORAGE_SCHEMA_V1
         }:
             raise ValueError("unsupported subject_vm storage snapshot schema")
         if schema == STORAGE_SCHEMA_V1 and cfg.activation_enabled:
@@ -562,10 +572,16 @@ class SubjectVMStorage:
                 "edge_policy_eligibility_value", "edge_policy_eligibility_fast_value",
                 "edge_policy_eligibility_age",
             })
+        elif schema == STORAGE_SCHEMA_V13:
+            names = tuple(name for name in result.snapshot_array_names() if name not in {
+                "node_prediction_port", "node_prediction_gate",
+            })
         else:
             names = result.snapshot_array_names()
-        if schema != STORAGE_SCHEMA:
+        if schema not in {STORAGE_SCHEMA, STORAGE_SCHEMA_V13}:
             names = tuple(name for name in names if name != "node_modulation_gate")
+        if schema != STORAGE_SCHEMA:
+            names = tuple(name for name in names if name not in {"node_prediction_port", "node_prediction_gate"})
         for name in names:
             if name not in arrays:
                 raise ValueError(f"subject_vm checkpoint is missing array {name}")
@@ -749,21 +765,39 @@ class SubjectVMStorage:
             raise ValueError("subject_vm cannot contain feedback ingress while feedback is disabled")
 
     def _validate_feedback_learned_deltas(self) -> None:
-        if not self.cfg.feedback_plasticity.enabled:
-            if np.any(self.node_learned_bias_delta != 0.0) or np.any(
-                self.edge_learned_forward_gate_delta != 0.0
+        node_delta = np.asarray(self.node_learned_bias_delta, dtype=np.float32)
+        edge_delta = np.asarray(self.edge_learned_forward_gate_delta, dtype=np.float32)
+        if np.any(~np.isfinite(node_delta)) or np.any(~np.isfinite(edge_delta)):
+            raise ValueError("subject_vm learned deltas must be finite")
+
+        prediction_active = (
+            self.node_expressed
+            & (self.node_prediction_port >= 0)
+            & (self.node_prediction_gate != 0.0)
+        )
+        if self.cfg.prediction.enabled:
+            if np.any(
+                np.abs(node_delta[prediction_active])
+                > float(self.cfg.prediction.learned_delta_clip) + 1e-6
             ):
+                raise ValueError("subject_vm prediction learned node delta exceeds prediction bound")
+        elif np.any(prediction_active):
+            raise ValueError("disabled subject_vm prediction cannot own learned prediction state")
+
+        if not self.cfg.feedback_plasticity.enabled:
+            if np.any(edge_delta != 0.0):
                 raise ValueError(
-                    "disabled subject_vm feedback plasticity requires zero learned deltas"
+                    "disabled subject_vm feedback plasticity requires zero learned edge deltas"
+                )
+            if np.any(node_delta[~prediction_active] != 0.0):
+                raise ValueError(
+                    "learned node deltas without feedback plasticity must belong to active prediction readouts"
                 )
             return
+
         cfg = self.cfg.feedback_plasticity
-        if np.any(~np.isfinite(self.node_learned_bias_delta)) or np.any(
-            ~np.isfinite(self.edge_learned_forward_gate_delta)
-        ):
-            raise ValueError("subject_vm learned feedback deltas must be finite")
-        effective_bias = self.node_bias + self.node_learned_bias_delta
-        effective_gate = self.edge_forward_gate + self.edge_learned_forward_gate_delta
+        effective_bias = self.node_bias + node_delta
+        effective_gate = self.edge_forward_gate + edge_delta
         if np.any(
             np.abs(effective_bias[self.node_expressed])
             > float(cfg.node_bias_bound) + 1e-6
@@ -944,6 +978,29 @@ class SubjectVMStorage:
         if np.any(occupied_ticks < -1) or np.any(empty_ticks != -1):
             raise ValueError("subject_vm local eligibility tick ownership is invalid")
 
+    def _validate_prediction_projection(self) -> None:
+        ports = np.asarray(self.node_prediction_port, dtype=np.int16)
+        gates = np.asarray(self.node_prediction_gate, dtype=np.float32)
+        if np.any(~np.isfinite(gates)):
+            raise ValueError("subject_vm prediction gates must be finite")
+        active = self.node_expressed & (ports >= 0)
+        if self.cfg.prediction.enabled:
+            if np.any((ports < 0) & (gates != 0.0)):
+                raise ValueError("disabled subject_vm prediction path requires zero gate")
+            if np.any(active & (ports >= SUBJECT_VM_MODULATION_FACT_WIDTH)):
+                raise ValueError("subject_vm prediction port is outside Objective-Fact width")
+            if np.any((ports >= 0) & ~self.node_expressed):
+                raise ValueError("unexpressed subject_vm node cannot own prediction port")
+            if np.any(active & (self.node_output_port >= 0)):
+                raise ValueError("P1 prediction readout node cannot directly own Action output")
+            if np.any(active & (self.node_modulation_gate != 0.0)):
+                raise ValueError("P1 prediction readout node cannot also own value modulation")
+            counts = np.sum(active & (gates != 0.0), axis=1)
+            if np.any(counts > int(self.cfg.prediction.max_active_paths)):
+                raise ValueError("subject_vm prediction active path count exceeds config")
+        elif np.any(ports != -1) or np.any(gates != 0.0):
+            raise ValueError("disabled subject_vm prediction cannot retain prediction readout structure")
+
     def validate_internal(self) -> None:
         occupied = self.occupied
         if np.any(self.owner_entity_id[occupied] == 0) or np.any(
@@ -1034,6 +1091,7 @@ class SubjectVMStorage:
         if not self.cfg.feedback_ingress.enabled and np.any(valid_feedback):
             raise ValueError("disabled subject_vm feedback ingress cannot retain feedback state")
         self._validate_signal_projection()
+        self._validate_prediction_projection()
         self._validate_feedback_learned_deltas()
         if self.cfg.activation_enabled:
             self._validate_stage2_nodes()

@@ -28,6 +28,14 @@ from .policy_decision_eligibility import (
     SubjectVMPolicyDecisionEligibilityBatch,
     commit_sampled_policy_eligibility,
 )
+from .prediction import (
+    SubjectVMPredictionAccounting,
+    SubjectVMPredictionOwner,
+    SubjectVMPredictionProjectionBatch,
+    SubjectVMPredictionSettlementBatch,
+    commit_predictions,
+    settle_predictions,
+)
 from .feedback_ingress import (
     SubjectVMFeedbackIngressAccounting,
     SubjectVMFeedbackPhysicalCostBatch,
@@ -92,7 +100,8 @@ RUNTIME_SCHEMA_V16 = "se-subject-vm-runtime-v16"
 RUNTIME_SCHEMA_V17 = "se-subject-vm-runtime-v17"
 RUNTIME_SCHEMA_V18 = "se-subject-vm-runtime-v18"
 RUNTIME_SCHEMA_V19 = "se-subject-vm-runtime-v19"
-RUNTIME_SCHEMA = "se-subject-vm-runtime-v20"
+RUNTIME_SCHEMA_V20 = "se-subject-vm-runtime-v20"
+RUNTIME_SCHEMA = "se-subject-vm-runtime-v21"
 
 
 @dataclass(frozen=True)
@@ -307,6 +316,7 @@ class SubjectVMRuntime:
         live_write_ledger: SubjectVMLiveWriteLedger | None = None,
         evaluation_ledger: SubjectVMEvaluationLedger | None = None,
         interaction_event_reception_owner: SubjectVMInteractionEventReceptionOwner | None = None,
+        prediction_owner: SubjectVMPredictionOwner | None = None,
         restore_mode: str = "initialized",
         activation_accounting: SubjectVMActivationAccounting | None = None,
         trace_accounting: SubjectVMTraceAccounting | None = None,
@@ -318,6 +328,7 @@ class SubjectVMRuntime:
         feedback_plasticity_accounting: SubjectVMFeedbackPlasticityAccounting | None = None,
         signal_projection_accounting: SubjectVMSignalProjectionAccounting | None = None,
         signal_target_projection_accounting: SubjectVMSignalTargetProjectionAccounting | None = None,
+        prediction_accounting: SubjectVMPredictionAccounting | None = None,
     ) -> None:
         self.cfg = cfg
         self.entity_capacity = int(entity_capacity)
@@ -327,6 +338,7 @@ class SubjectVMRuntime:
         self.live_write_ledger = live_write_ledger
         self.evaluation_ledger = evaluation_ledger
         self.interaction_event_reception_owner = interaction_event_reception_owner
+        self.prediction_owner = prediction_owner
         self.restore_mode = str(restore_mode)
         self.activation_accounting = (
             activation_accounting or SubjectVMActivationAccounting()
@@ -357,7 +369,9 @@ class SubjectVMRuntime:
         self.signal_target_projection_accounting = (
             signal_target_projection_accounting or SubjectVMSignalTargetProjectionAccounting()
         )
+        self.prediction_accounting = prediction_accounting or SubjectVMPredictionAccounting()
         self.last_signal_target_projection_batch: SubjectVMSignalTargetProjectionBatch | None = None
+        self.last_prediction_settlement_batch: SubjectVMPredictionSettlementBatch | None = None
         self._pending_thought_tokens: SubjectVMThoughtTokenBatch | None = None
         self._pending_target_candidates: SubjectVMTargetCandidateBatch | None = None
         self._pending_thought_event_recall: tuple[
@@ -388,6 +402,8 @@ class SubjectVMRuntime:
             raise ValueError("subject_vm runtime evaluation configuration/ledger disagrees")
         if cfg.interaction_event_reception.enabled != (interaction_event_reception_owner is not None):
             raise ValueError("subject_vm interaction-event reception configuration/owner disagrees")
+        if cfg.prediction.enabled != (prediction_owner is not None):
+            raise ValueError("subject_vm prediction configuration/owner disagrees")
 
     @classmethod
     def initialize(
@@ -436,6 +452,9 @@ class SubjectVMRuntime:
             if cfg.interaction_event_reception.enabled
             else None
         )
+        prediction_owner = SubjectVMPredictionOwner(entity_capacity) if cfg.prediction.enabled else None
+        if prediction_owner is not None:
+            prediction_owner.initialize_rows(rows, entity_ids[rows], subject_ids[rows])
         mode = (
             "initialized-stage3c5-empty"
             if cfg.evaluation_enabled
@@ -466,6 +485,7 @@ class SubjectVMRuntime:
             live_write_ledger=live_write_ledger,
             evaluation_ledger=evaluation_ledger,
             interaction_event_reception_owner=interaction_event_reception_owner,
+            prediction_owner=prediction_owner,
             restore_mode=mode,
         )
 
@@ -557,6 +577,19 @@ class SubjectVMRuntime:
         batch = project_signal_target_slots(self.storage, rows, candidate_targets)
         self.signal_target_projection_accounting.record(batch)
         self.last_signal_target_projection_batch = batch
+        return batch
+
+    @property
+    def prediction_enabled(self) -> bool:
+        return self.cfg.prediction_enabled
+
+    def commit_prediction(self, rows: np.ndarray, *, tick: int) -> SubjectVMPredictionProjectionBatch:
+        if not self.prediction_enabled or self.storage is None or self.prediction_owner is None:
+            raise RuntimeError("subject_vm prediction is not enabled")
+        batch = commit_predictions(
+            self.storage, self.prediction_owner, rows=np.asarray(rows, dtype=np.int32), tick=int(tick)
+        )
+        self.prediction_accounting.record_commitment(batch)
         return batch
 
     @property
@@ -1088,6 +1121,14 @@ class SubjectVMRuntime:
         if self.storage is None:
             raise RuntimeError("subject_vm objective event requires enabled storage")
         self.last_association_physical_cost_batch = None
+        self.last_prediction_settlement_batch = None
+        if self.prediction_enabled:
+            if self.prediction_owner is None:
+                raise RuntimeError("subject_vm prediction owner is missing")
+            self.last_prediction_settlement_batch = settle_predictions(
+                self.storage, self.prediction_owner, batch
+            )
+            self.prediction_accounting.record_settlement(self.last_prediction_settlement_batch)
         if self.cfg.feedback_ingress.enabled:
             selected_feedback_batch = batch if feedback_batch is None else feedback_batch
             if int(selected_feedback_batch.tick) != int(batch.tick):
@@ -1099,7 +1140,11 @@ class SubjectVMRuntime:
             self.evaluation_ledger.observe(batch)
         if self._pending_thought_tokens is None:
             self._pending_thought_event_recall = None
-            if self.evaluation_ledger is None and not self.cfg.feedback_ingress.enabled:
+            if (
+                self.evaluation_ledger is None
+                and not self.cfg.feedback_ingress.enabled
+                and not self.prediction_enabled
+            ):
                 raise RuntimeError("subject_vm objective event has no pending thought token")
             return None
         if not self.trace_enabled or self.trace_storage is None:
@@ -1219,6 +1264,9 @@ class SubjectVMRuntime:
             self.live_write_ledger.initialize_rows(np.asarray(child_rows, dtype=np.int32))
         if self.evaluation_ledger is not None:
             self.evaluation_ledger.initialize_rows(np.asarray(child_rows, dtype=np.int32))
+        if self.prediction_owner is not None:
+            children = np.asarray(child_rows, dtype=np.int32)
+            self.prediction_owner.initialize_rows(children, entity_ids[children], subject_ids[children])
 
     def release_deaths(
         self,
@@ -1237,6 +1285,8 @@ class SubjectVMRuntime:
             self.live_write_ledger.clear_rows(normalized)
         if self.evaluation_ledger is not None:
             self.evaluation_ledger.clear_rows(normalized)
+        if self.prediction_owner is not None:
+            self.prediction_owner.clear_rows(normalized)
         if self.interaction_event_reception_owner is not None:
             self.interaction_event_reception_owner.release_subjects(subject_ids[normalized])
         release_dead_rows(
@@ -1260,6 +1310,8 @@ class SubjectVMRuntime:
             self.live_write_ledger.move_rows(source_rows, destination_rows)
         if self.evaluation_ledger is not None:
             self.evaluation_ledger.move_rows(source_rows, destination_rows)
+        if self.prediction_owner is not None:
+            self.prediction_owner.move_rows(source_rows, destination_rows)
 
     def validate_owners(
         self,
@@ -1271,6 +1323,8 @@ class SubjectVMRuntime:
             self.storage.validate_owners(alive, entity_ids, subject_ids)
         if self.thought_event_arena is not None:
             self.thought_event_arena.validate_owners(alive, entity_ids, subject_ids)
+        if self.prediction_owner is not None:
+            self.prediction_owner.validate_owners(alive, entity_ids, subject_ids)
 
     def snapshot_state(self) -> dict[str, Any] | None:
         if self.storage is None:
@@ -1292,8 +1346,11 @@ class SubjectVMRuntime:
             "feedback_plasticity_accounting": asdict(self.feedback_plasticity_accounting),
             "signal_projection_accounting": asdict(self.signal_projection_accounting),
             "signal_target_projection_accounting": asdict(self.signal_target_projection_accounting),
+            "prediction_accounting": asdict(self.prediction_accounting),
             "storage": self.storage.snapshot_state(),
         }
+        if self.prediction_owner is not None:
+            payload["prediction_owner"] = self.prediction_owner.snapshot_state()
         if self.interaction_event_reception_owner is not None:
             payload["interaction_event_reception"] = self.interaction_event_reception_owner.snapshot_state()
         if self.trace_enabled:
@@ -1350,6 +1407,7 @@ class SubjectVMRuntime:
         schema = payload.get("schema")
         if schema not in {
             RUNTIME_SCHEMA,
+            RUNTIME_SCHEMA_V20,
             RUNTIME_SCHEMA_V19,
             RUNTIME_SCHEMA_V18,
             RUNTIME_SCHEMA_V17,
@@ -1401,8 +1459,9 @@ class SubjectVMRuntime:
         )
         compatibility_empty_thought_event = (
             cfg.thought_event_enabled
-            and schema not in {RUNTIME_SCHEMA, RUNTIME_SCHEMA_V17, RUNTIME_SCHEMA_V16, RUNTIME_SCHEMA_V12}
+            and schema not in {RUNTIME_SCHEMA, RUNTIME_SCHEMA_V20, RUNTIME_SCHEMA_V17, RUNTIME_SCHEMA_V16, RUNTIME_SCHEMA_V12}
         )
+        compatibility_empty_prediction = cfg.prediction.enabled and schema != RUNTIME_SCHEMA
         if schema == RUNTIME_SCHEMA_V1:
             expected_contract = STAGE1_DEVICE_CONTRACT.schema
         elif schema == RUNTIME_SCHEMA_V2:
@@ -1519,6 +1578,17 @@ class SubjectVMRuntime:
                 for key, default in asdict(SubjectVMSignalTargetProjectionAccounting()).items()
             }
         )
+        prediction_raw = payload.get("prediction_accounting", {})
+        prediction_accounting = SubjectVMPredictionAccounting(
+            **{
+                key: (
+                    float(prediction_raw.get(key, default))
+                    if isinstance(default, float)
+                    else int(prediction_raw.get(key, default))
+                )
+                for key, default in asdict(SubjectVMPredictionAccounting()).items()
+            }
+        )
         trace_storage = None
         trace_accounting = SubjectVMTraceAccounting()
         eligibility_accounting = SubjectVMEligibilityAccounting()
@@ -1620,6 +1690,17 @@ class SubjectVMRuntime:
                 evaluation_ledger = SubjectVMEvaluationLedger.from_snapshot(
                     cfg.evaluation, entity_capacity, payload["evaluation_ledger"]
                 )
+        prediction_owner = None
+        if cfg.prediction.enabled:
+            if compatibility_empty_prediction or payload.get("prediction_owner") is None:
+                prediction_owner = SubjectVMPredictionOwner(entity_capacity)
+                prediction_owner.initialize_rows(rows, entity_ids[rows], subject_ids[rows])
+                restore_mode = "compatibility-empty-prediction-owner-rebuild"
+            else:
+                prediction_owner = SubjectVMPredictionOwner.from_snapshot(
+                    entity_capacity, payload["prediction_owner"]
+                )
+                prediction_owner.validate_owners(alive, entity_ids, subject_ids)
         interaction_event_reception_owner = None
         if cfg.interaction_event_reception.enabled:
             reception_payload = payload.get("interaction_event_reception")
@@ -1640,6 +1721,7 @@ class SubjectVMRuntime:
             live_write_ledger=live_write_ledger,
             evaluation_ledger=evaluation_ledger,
             interaction_event_reception_owner=interaction_event_reception_owner,
+            prediction_owner=prediction_owner,
             restore_mode=restore_mode,
             activation_accounting=activation_accounting,
             trace_accounting=trace_accounting,
@@ -1651,6 +1733,7 @@ class SubjectVMRuntime:
             feedback_plasticity_accounting=feedback_plasticity_accounting,
             signal_projection_accounting=signal_projection_accounting,
             signal_target_projection_accounting=signal_target_projection_accounting,
+            prediction_accounting=prediction_accounting,
         )
 
     def region_usage(self) -> tuple[SubjectVMRegionUsage, ...]:
@@ -1663,6 +1746,8 @@ class SubjectVMRuntime:
             "trace_enabled": self.trace_enabled,
             "thought_event_enabled": self.thought_event_enabled,
             "thought_event_recall_enabled": self.thought_event_recall_enabled,
+            "prediction_enabled": self.prediction_enabled,
+            "prediction_accounting": asdict(self.prediction_accounting),
             "signal_projection_enabled": self.signal_projection_enabled,
             "signal_target_projection_enabled": self.signal_target_projection_enabled,
             "eligibility_enabled": self.eligibility_enabled,
@@ -1736,6 +1821,7 @@ class SubjectVMRuntime:
             interaction_event_reception_owner=(
                 None if self.interaction_event_reception_owner is None else self.interaction_event_reception_owner.clone()
             ),
+            prediction_owner=(None if self.prediction_owner is None else self.prediction_owner.clone()),
             restore_mode=self.restore_mode,
             activation_accounting=SubjectVMActivationAccounting(
                 **asdict(self.activation_accounting)
@@ -1764,6 +1850,9 @@ class SubjectVMRuntime:
             ),
             signal_target_projection_accounting=SubjectVMSignalTargetProjectionAccounting(
                 **asdict(self.signal_target_projection_accounting)
+            ),
+            prediction_accounting=SubjectVMPredictionAccounting(
+                **asdict(self.prediction_accounting)
             ),
         )
 
