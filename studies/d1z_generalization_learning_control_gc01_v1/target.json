@@ -1,0 +1,171 @@
+{
+  "schema": "se-generalization-learning-control-gc01-target-v1",
+  "stage": "GEN-CONTROL-01",
+  "parent_authority": "8302b3dca2353ef6b85d44671a9b40f4d8914415",
+  "evidence_class": "DEVELOPMENT",
+  "development_seeds": [
+    62101,
+    62102,
+    62103,
+    62104,
+    62105,
+    62106,
+    62107,
+    62108
+  ],
+  "context_keys": [
+    7101,
+    7102,
+    7103,
+    7104
+  ],
+  "context_features": [
+    [
+      -1.0,
+      -1.0
+    ],
+    [
+      -1.0,
+      1.0
+    ],
+    [
+      1.0,
+      -1.0
+    ],
+    [
+      1.0,
+      1.0
+    ]
+  ],
+  "consequence_weights": [
+    0.75,
+    0.25
+  ],
+  "recodings": {
+    "harvest-rest": [
+      3,
+      0
+    ],
+    "move-resource-signal": [
+      1,
+      5
+    ]
+  },
+  "arms": [
+    "factorized-intact",
+    "exact-context",
+    "feature-cut",
+    "context-independent"
+  ],
+  "parameters": {
+    "holder_capacity_bytes": 1024,
+    "encoded_bytes_per_copy": 64,
+    "sample_count": 3,
+    "confidence": 1.0,
+    "policy_max_abs_logit_residual": 8.0,
+    "probe_draws": 512
+  },
+  "stop_conditions": [
+    "Stop/hold if the existing exact-context K3 policy emits any target-context residual before target outcome exposure; the unseen-context assay would be contaminated.",
+    "Stop/hold if target-feature-cut emits a nonzero residual; target structure would not be necessary for the generalization effect.",
+    "Stop/hold if a context-independent source mean has the same correct target direction across all leave-one-out folds; Action bias would make the task non-identifiable.",
+    "Stop/hold implementation expansion if the experiment-only factorized learner does not improve paired target Action over exact-context lookup across the frozen panel."
+  ],
+  "support_conditions": [
+    "All 8 seeds x 4 held-out contexts x 2 disjoint Action recodings keep target direct sample count at zero.",
+    "Exact-context K3 and target-feature-cut are exact-null on every held-out target case.",
+    "Context-independent source means have target-relative residual margin < 0 in every held-out fold.",
+    "Factorized predicted target consequence has correct sign for both actions and target-relative residual margin > 0 in every case.",
+    "Factorized paired correct-Action count is greater than exact-context lookup in every seed/fold/recoding case."
+  ],
+  "discriminates_explanations": [
+    "HYP-GEN-A-EXPOSURE",
+    "HYP-GEN-B-OWNER",
+    "HYP-GEN-E-IDENTIFIABILITY"
+  ],
+  "neutralized_explanations": {
+    "HYP-GEN-C-VALUE": "controlled one-coordinate outcome preference only; no value-system claim",
+    "HYP-GEN-D-SELECTION": "non-evolutionary component comparison; no selection claim"
+  },
+  "mechanism_admission": {
+    "mechanism_kind": "generalization_route",
+    "status": "ADMITTED-EXPERIMENT-ONLY",
+    "unexplained_observation_evidence_ids": [
+      "EVID-G4-STATIC-RECODING-BOUNDARY",
+      "EVID-SG51-CROSS-RECODING-BOUNDARY",
+      "EVID-KNOW-CONTROL-01-DEVELOPMENT"
+    ],
+    "existing_mechanisms_inadequate_reason": "Current K3 and latent knowledge routes require exact context-key identity; G4 and SG-51 do not qualify unseen structurally-related context reuse."
+  },
+  "development_success_threshold": "all 64 seed/fold/recoding cases satisfy all frozen exact/directional checks",
+  "route_audit": {
+    "schema": "se-generalization-learning-control-gc01-route-audit-v1",
+    "new_subject_vm_owner_added": false,
+    "shared_runtime_changed": false,
+    "experiment_only_generalization_route": true,
+    "existing_exact_context_k3_used_as_control": true,
+    "target_direct_outcome_samples_before_probe": 0,
+    "target_outcome_enters_generalizer": false,
+    "target_feature_vector_enters_generalizer": true,
+    "correct_action_enters_generalizer": false,
+    "all_eight_actions_remain_available": true,
+    "selection_or_evolution_claim": false,
+    "prediction_owner_claim": false,
+    "production_generalization_claim": false,
+    "owner_audit": {
+      "schema": "se-generalization-control-owner-audit-v1",
+      "existing_exact_context_k3_requires_identity": true,
+      "existing_latent_route_requires_context_identity": true,
+      "g4_status": "QUALIFIED-STATIC-ACTION-RECODING-GENERALIZATION-REVERSAL-ADAPTATION-NOT-QUALIFIED",
+      "g4_source_count": 8,
+      "g4_forward_qualified_source_count": 7,
+      "g4_reversal_qualified_source_count": 0,
+      "sg51_status": "DEVELOPMENT-COMPLETE-EXISTING-NETWORK-CROSS-RECODING-BOUNDARY",
+      "sg51_source_count": 2,
+      "sg51_cross_recoding_generalization_supported_source_count": 0,
+      "unseen_structurally_related_context_reuse_already_qualified": false,
+      "new_subject_vm_owner_required_for_control": false,
+      "shared_runtime_change_required_for_control": false,
+      "comparison_side_mechanism_admission": "ADMITTED-EXPERIMENT-ONLY",
+      "mechanism_kind": "generalization_route",
+      "existing_mechanisms_inadequate_reason": "Both existing legacy knowledge policy builders filter by exact context-key identity; G4 qualifies learning under separate concrete recodings but not unseen-combination reuse, and SG-51 shows concrete learned edge state does not zero-shot cross-recoding transfer.",
+      "claim_boundary": "Owner audit only. It authorizes a bounded experiment-side factorized generalization comparison, not a production route, SubjectVM prediction owner, or topology mechanism."
+    }
+  },
+  "formal_evidence": false,
+  "source_identity": [
+    {
+      "path": "src/se/experiments/generalization_learning_control_gc01.py",
+      "sha256": "95597b3744c1fad65d9d70200153d16d6b7288b3e03d894437452f6bbc11a4c1"
+    },
+    {
+      "path": "src/se/analysis/generalization_control_owner_audit.py",
+      "sha256": "3f3ff5d8dd0f88c71e16c321dc8a7d4506e5ced7a842c4fae95d3bf593f7858e"
+    },
+    {
+      "path": "src/se/knowledge/policy.py",
+      "sha256": "ce446f9a3c5a53a58ab8a428c6594ef6669f45c941f8cfb798cbb2336424a9b1"
+    },
+    {
+      "path": "src/se/knowledge/latent.py",
+      "sha256": "ca4ee44171e3b3088ad6162e557664c8ef5de44c011bf4a371e377174e038733"
+    },
+    {
+      "path": "src/se/policy.py",
+      "sha256": "42e73bb3dac8117e56158ef82534cd66e42c279c33137298413eeced0cd157c9"
+    },
+    {
+      "path": "configs/mvp_small.json",
+      "sha256": "89bba7e45ab9d33390aa5e38f795282b2fcce60ec06c7d3b157b10b606e236a0"
+    },
+    {
+      "path": "studies/d1z_generalization_learning_control_gc01_v1/run_development.py",
+      "sha256": "e9bbbea50ca9738feed6fa27d3da0540ca12d8af92008c3121be26d5c37a4e6b"
+    },
+    {
+      "path": "docs/迭代/v0.193_GEN_CONTROL_01_泛化学习对照.md",
+      "sha256": "ded87f1cfecabe6bbcda07b80c7a2dee69f51bb37deaaf68df7ec4a0ad44f61e"
+    }
+  ],
+  "canonical_sha256": "684c6360999aeb5d28230af70f1462d92c69384fd09e5984868153111137731f"
+}

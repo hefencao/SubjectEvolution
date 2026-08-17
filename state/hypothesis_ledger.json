@@ -140,9 +140,11 @@
         {
           "id": "HYP-GEN-A-EXPOSURE",
           "class": "A_signal_exposure_insufficient",
-          "status": "UNASSESSED",
+          "status": "CONTROLLED_BY_THREE_SOURCE_CONTEXTS_TARGET_ZERO_SAMPLE",
           "statement": "Apparent failure to generalize may reflect insufficient coverage of source contexts or transfer support rather than missing reusable representation.",
-          "evidence_ids": [],
+          "evidence_ids": [
+            "EVID-GEN-OWNER-AUDIT"
+          ],
           "next_experiment_ids": [
             "GEN-CONTROL-01"
           ]
@@ -150,11 +152,13 @@
         {
           "id": "HYP-GEN-B-OWNER",
           "class": "B_owner_missing",
-          "status": "ACTIVE",
+          "status": "SUPPORTED_COMPARISON_GAP_EXACT_CONTEXT_ONLY",
           "statement": "No current qualified owner may represent reusable cross-context consequence structure independently of concrete Action/context bindings.",
           "evidence_ids": [
-            "EVID-SG57-FORMAL",
-            "EVID-KNOW-CONTROL-01-DEVELOPMENT"
+            "EVID-G4-STATIC-RECODING-BOUNDARY",
+            "EVID-SG51-CROSS-RECODING-BOUNDARY",
+            "EVID-KNOW-CONTROL-01-DEVELOPMENT",
+            "EVID-GEN-OWNER-AUDIT"
           ],
           "next_experiment_ids": [
             "GEN-CONTROL-01"
@@ -182,7 +186,7 @@
         {
           "id": "HYP-GEN-E-IDENTIFIABILITY",
           "class": "E_task_not_identifiable",
-          "status": "ACTIVE",
+          "status": "ACTIVE_WITH_EXACT_FEATURE_CUT_GLOBAL_BIAS_CONTROLS",
           "statement": "A proposed generalization task may be solvable by exact-context lookup, Action-index bias, or observer mapping rather than reusable cross-context structure.",
           "evidence_ids": [
             "EVID-KNOW-CONTROL-01-DEVELOPMENT"
@@ -269,15 +273,17 @@
     },
     {
       "id": "MECH-GENERALIZATION-CONTROL",
-      "status": "HYPOTHESIS_ONLY",
-      "mechanism_kind": "route",
-      "statement": "Generalization-learning control after knowledge propagation.",
+      "status": "ADMITTED_EXPERIMENT_ONLY",
+      "mechanism_kind": "generalization_route",
+      "statement": "Use a bounded experiment-side feature-factorized consequence learner as a comparison control; do not add a production or SubjectVM generalization owner.",
       "unexplained_observation_evidence_ids": [
-        "EVID-SG57-FORMAL",
+        "EVID-G4-STATIC-RECODING-BOUNDARY",
+        "EVID-SG51-CROSS-RECODING-BOUNDARY",
         "EVID-KNOW-CONTROL-01-DEVELOPMENT"
       ],
-      "existing_mechanisms_inadequate_reason": "Current qualified feedback attribution and transferred knowledge are exact-context/concrete-binding mechanisms; neither yet qualifies reuse in an unseen but structurally related context.",
-      "next_experiment_id": "GEN-CONTROL-01"
+      "existing_mechanisms_inadequate_reason": "Existing K3 and latent knowledge policy routes require exact context-key identity; G4/SG-51 do not qualify held-out structurally related context reuse.",
+      "next_experiment_id": "GEN-CONTROL-01",
+      "note": "Admission is comparison-only and study-local; shared runtime remains unchanged."
     },
     {
       "id": "MECH-PRED-P1",

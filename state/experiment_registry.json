@@ -143,16 +143,52 @@
     },
     {
       "id": "GEN-CONTROL-01",
-      "status": "HYPOTHESIS_ONLY_NEXT",
-      "evidence_class": "PLANNED",
-      "source_doc": "docs/迭代/v0.193_归因能力边界与预测泛化阶段分层.md",
-      "purpose": "Add generalization learning as a comparison/control after knowledge propagation.",
-      "discriminates_explanations": [],
+      "status": "PREREGISTERED",
+      "evidence_class": "DEVELOPMENT",
+      "source_doc": "docs/迭代/v0.193_GEN_CONTROL_01_泛化学习对照.md",
+      "target_path": "studies/d1z_generalization_learning_control_gc01_v1/target.json",
+      "purpose": "Test experiment-side feature-factorized consequence reuse in held-out but structurally related visible contexts, against exact-context lookup, feature-cut, and context-independent controls.",
+      "stop_conditions": [
+        "Stop/hold if exact-context K3 emits any held-out target residual before target outcome exposure.",
+        "Stop/hold if target-feature-cut is non-null.",
+        "Stop/hold if context-independent source means have correct target direction across the leave-one-out panel.",
+        "Stop expansion if factorized learning does not improve paired target Action over exact lookup across the frozen panel."
+      ],
+      "support_conditions": [
+        "64/64 seed/fold/recoding cases preserve zero target direct samples.",
+        "Exact-context and feature-cut are exact-null.",
+        "Context-independent target-relative margin is negative in every fold.",
+        "Factorized target-relative margin is positive and paired correct-Action count exceeds exact lookup in every case."
+      ],
+      "discriminates_explanations": [
+        "HYP-GEN-A-EXPOSURE",
+        "HYP-GEN-B-OWNER",
+        "HYP-GEN-E-IDENTIFIABILITY"
+      ],
+      "new_mechanism": true,
+      "mechanism_scope": "experiment-only comparison route; no shared runtime/SubjectVM owner",
       "resource_policy": {
         "parallel_workers_required": false
       },
-      "blocked_by": [],
-      "note": "SG-57 minimal closure audits are complete. GEN-CONTROL-01 is the next candidate only; it still requires its own stop-first design, A-E competition and mechanism-admission before preregistration."
+      "runbook": "studies/d1z_generalization_learning_control_gc01_v1/LOCAL_RUN_COMMANDS.md",
+      "evidence_ids": [
+        "EVID-G4-STATIC-RECODING-BOUNDARY",
+        "EVID-SG51-CROSS-RECODING-BOUNDARY",
+        "EVID-GEN-OWNER-AUDIT"
+      ],
+      "stop_first_enforced": true,
+      "formal_evidence": false,
+      "mechanism_admission": {
+        "mechanism_kind": "generalization_route",
+        "unexplained_observation_evidence_ids": [
+          "EVID-G4-STATIC-RECODING-BOUNDARY",
+          "EVID-SG51-CROSS-RECODING-BOUNDARY",
+          "EVID-KNOW-CONTROL-01-DEVELOPMENT"
+        ],
+        "existing_mechanisms_inadequate_reason": "Existing K3 and latent knowledge routes require exact context-key identity; G4/SG-51 do not qualify held-out structurally related context reuse.",
+        "scope": "experiment-only comparison; no shared runtime/SubjectVM owner"
+      },
+      "target_identity": "684c6360999aeb5d28230af70f1462d92c69384fd09e5984868153111137731f"
     },
     {
       "id": "ATTR-TRACE-01",
