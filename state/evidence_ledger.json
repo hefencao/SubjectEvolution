@@ -782,6 +782,17 @@
         "docs/迭代/v0.193_PRED_SV3_非零上下文学习价值链到采样Action显化.md"
       ],
       "result": "Protocol frozen before target generation: fresh 69201..69208, all eight frozen SV2 source raws/all carriers, four paired draws per carrier, reciprocal/mirror sampled count direction, 0.10 normalized margin, exact random pairing, cut==zero-reference sample equality, 8/8 support. Formal execution remains forbidden until target freeze."
+    },
+    {
+      "id": "EVID-PRED-SV3-PREREGISTRATION",
+      "experiment_id": "PRED-SV3",
+      "class": "PREREGISTRATION",
+      "preregistration_commit": "fbcea43bbd35ec0f50e0f6dc4ca446919a7ccbd4",
+      "artifacts": [
+        "studies/d1z_subject_vm_prediction_context_sampler_manifestation_psv3_v1/target.json",
+        "studies/d1z_subject_vm_prediction_context_sampler_manifestation_psv3_v1/LOCAL_RUN_COMMANDS.md"
+      ],
+      "result": "Canonical target 8d977ef321d51cea31861d17b6c3bf880926a28cfbc0e7cebf1cbd81c2e15cd1 freezes 11 source identities, 8 frozen PRED-SV2 raw file identities, fresh seeds 69201..69208, 4 paired draws/carrier, 0.10 source sampled-margin gate, reciprocal/mirror directions and exact cut==zero-reference sample controls before formal execution."
     }
   ]
 }

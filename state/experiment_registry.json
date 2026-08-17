@@ -1079,7 +1079,7 @@
     },
     {
       "id": "PRED-SV3",
-      "status": "IMPLEMENTED_NOT_PREREGISTERED",
+      "status": "PREREGISTERED_NOT_RUN",
       "evidence_class": "DEVELOPMENT",
       "source_doc": "docs/迭代/v0.193_PRED_SV3_非零上下文学习价值链到采样Action显化.md",
       "purpose": "Compose frozen PRED-SV2 Action potentials with the existing ordinary ParametricPolicy categorical sampler using fresh paired draws; qualify sampled manifestation only, not physical outcome correctness.",
@@ -1127,7 +1127,8 @@
         "EVID-PRED-AR0-DEVELOPMENT",
         "EVID-PRED-SV3-OWNER-AUDIT",
         "EVID-PRED-SV3-IMPLEMENTATION",
-        "EVID-PRED-SV3-PREREG-SOURCE"
+        "EVID-PRED-SV3-PREREG-SOURCE",
+        "EVID-PRED-SV3-PREREGISTRATION"
       ],
       "stop_first_enforced": true,
       "formal_evidence": false,
@@ -1142,7 +1143,19 @@
         "execution": "load tracked frozen PRED-SV2 raw potentials and resample via existing ParametricPolicy categorical kernel with fresh paired keys",
         "output": "sampled Action arrays/counts/random-key audit only; no physical outcome execution"
       },
-      "preregistration_protocol": "fresh sampler seeds 69201..69208 mapped one-to-one to frozen PRED-SV2 source indices; exactly 4 paired categorical draws per carrier; ordinary eight-Action mask; a0/a1 reciprocal + mirror source count direction; normalized |A0-A1|/total >=0.10; action-feature-edge-cut/output-cut sampled actions exact-equal zero-potential reference; 8/8 sources required; explicit --max-workers"
+      "preregistration_protocol": "fresh sampler seeds 69201..69208 mapped one-to-one to frozen PRED-SV2 source indices; exactly 4 paired categorical draws per carrier; ordinary eight-Action mask; a0/a1 reciprocal + mirror source count direction; normalized |A0-A1|/total >=0.10; action-feature-edge-cut/output-cut sampled actions exact-equal zero-potential reference; 8/8 sources required; explicit --max-workers",
+      "target_path": "studies/d1z_subject_vm_prediction_context_sampler_manifestation_psv3_v1/target.json",
+      "target_identity": "8d977ef321d51cea31861d17b6c3bf880926a28cfbc0e7cebf1cbd81c2e15cd1",
+      "development_seeds": [
+        69201,
+        69202,
+        69203,
+        69204,
+        69205,
+        69206,
+        69207,
+        69208
+      ]
     }
   ]
 }
