@@ -1,0 +1,5 @@
+Independent assessment did not produce an assessment artifact.
+Failure class: observer/audit execution invalid.
+Cause: numpy.bool_ values in independently recomputed gate payload were passed to json.dumps, raising TypeError: Object of type bool is not JSON serializable.
+The frozen assembler report is 8/8 mechanism-supported and 8/8 sampled-manifestation, but this attempt is NOT-QUALIFIED because the independent audit chain did not close.
+No scientific threshold, arm, output gate, manifestation gate, or owner boundary may be changed to repair this attempt.

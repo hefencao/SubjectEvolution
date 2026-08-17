@@ -1,0 +1,121 @@
+{
+  "schema": "se-subject-vm-pred-ar0-target-v1",
+  "stage": "PRED-AR0",
+  "evidence_class": "DEVELOPMENT",
+  "development_seeds": [
+    68701,
+    68702,
+    68703,
+    68704,
+    68705,
+    68706,
+    68707,
+    68708
+  ],
+  "parameters": {
+    "output_gate": 6.0,
+    "residual_abs_error_max": 1e-06,
+    "relation_abs_error_max": 1e-06,
+    "logit_abs_error_max": 1e-06,
+    "cut_abs_error_max": 1e-07,
+    "manifestation_min_seeds": 7
+  },
+  "actions": {
+    "route_a": 0,
+    "route_b": 1
+  },
+  "protocol": {
+    "upstream": "fresh PRED-CI0 training and heldout interpretation; ordinary PRED-CR0 relation scaffold reused without shared runtime change",
+    "route": "relation node uses existing node_output_port/gate; execute_activation yields ordinary SubjectVM action potentials",
+    "policy": "zero inherited strategy, no knowledge plan, ordinary ParametricPolicy residual merge and canonical categorical sampler",
+    "paired_randomness": "all arms within a seed use identical run_seed/tick/stable_id so categorical random_key/uniform_draw are exact-equal",
+    "arms": [
+      "intact",
+      "relation-sign-flip",
+      "output-gate-sign-flip",
+      "output-gate-cut",
+      "output-port-disabled",
+      "output-port-swapped"
+    ],
+    "formal_manifestation": "relation-sign-flip versus intact sampled Action must differ in at least 7/8 frozen independent seeds; this is secondary to residual/logit causal gates",
+    "read_only": "all graph execution occurs on discarded clones; source storage/prediction owner arrays must remain exact-equal"
+  },
+  "stop_conditions": [
+    "Stop if shared SubjectVM runtime/config/storage/checkpoint or a new comparator/policy owner is required.",
+    "Stop if same-input relation-edge sign flip does not reverse the routed SubjectVM residual under the same output route.",
+    "Stop if output-gate sign flip does not reverse the residual while relation is fixed.",
+    "Stop if output-gate cut or disabled output port leaves a nonzero SubjectVM residual or policy-logit delta.",
+    "Stop if output-port A0/A1 swap fails to move only the routed Action coordinate.",
+    "Stop if paired arms change genetic/knowledge logits, random key/draw, enable legacy knowledge simultaneously, or mutate source live state.",
+    "Even if positive, do not infer winner/preference/utility/Q/planning or open TOPO-T0."
+  ],
+  "support_conditions": [
+    "Routed Action residual equals relation*output_gate within 1e-6 using only existing output machinery.",
+    "Relation-edge sign flip and output-gate sign flip independently negate the routed residual.",
+    "Output-gate cut and output-port disabled cut are exact-null within 1e-7.",
+    "Output-port A0/A1 swap moves the residual coordinate while preserving relation within 1e-6.",
+    "ParametricPolicy subject_vm_logits exactly equal routed potentials; paired genetic and knowledge logits remain exact-equal.",
+    "At least 7/8 frozen seeds show sampled-Action divergence between intact and relation-sign-flip under the exact same categorical random key/draw.",
+    "Source live SubjectVM/prediction state remains exact-equal and no shared owner is added."
+  ],
+  "a_e_competing_explanations": {
+    "A_signal_exposure_insufficient": "reuse frozen zero-heldout-outcome candidate relation chain; no new outcome exposure",
+    "B_owner_missing": "generic output port/gate, SubjectVM potentials, policy residual merge and sampler already exist; no new owner admitted",
+    "C_value_system_absent": "relation polarity is semantically neutral; routing reachability only",
+    "D_selection_pressure_insufficient": "not applicable to read-only composition probe",
+    "E_task_not_identifiable": "relation-sign flip, output-gate sign flip, two cuts, port swap, paired random key and raw live-state equality separate relation, route polarity, route identity, policy merge and sampler luck"
+  },
+  "claim_boundary": "bounded study-only reachability: an existing ordinary candidate-relative graph signal can causally enter existing SubjectVM action potentials and ordinary policy distribution/sampler; no winner, preference/value semantics, utility/Q, planning, evolved routing or topology learning",
+  "formal_evidence": false,
+  "source_identity": [
+    {
+      "path": "src/se/subject_vm/activation.py",
+      "sha256": "88bc0d9639a1bf99511d138f5578a47ba81691d30802cb3a6f54cefccaa4d190"
+    },
+    {
+      "path": "src/se/policy.py",
+      "sha256": "42e73bb3dac8117e56158ef82534cd66e42c279c33137298413eeced0cd157c9"
+    },
+    {
+      "path": "src/se/experiments/subject_vm_prediction_candidate_interpretation_pci0.py",
+      "sha256": "e30f17010a0e82360a22f993bc34ef8f2c7827ec31d7dfb2afc2878db47b6979"
+    },
+    {
+      "path": "src/se/experiments/subject_vm_prediction_candidate_relation_pcr0.py",
+      "sha256": "42a743e9d3be2fa74919c54b5570d33a44c0fe28f9600a615b9692f33ff453f0"
+    },
+    {
+      "path": "src/se/experiments/subject_vm_prediction_relation_action_routing_par0.py",
+      "sha256": "beee29cf169f38d0a2bf02ec35a1ba5201e1f55d0fea929bad4d50e82851fb54"
+    },
+    {
+      "path": "tests/test_subject_vm_prediction_relation_action_routing_experiment.py",
+      "sha256": "96b422f9ba5f68d442eab95883b8d4cf229782282e9ca1c2a3d1dde144b7d2b6"
+    },
+    {
+      "path": "studies/d1z_subject_vm_prediction_relation_action_routing_par0_v1/LOCAL_RUN_COMMANDS.md",
+      "sha256": "ff4a1a3bd0c5fdfb1e35dab051acce1586e1f7fcbb05e2d0fb2d1a74684b0acd"
+    },
+    {
+      "path": "studies/d1z_subject_vm_prediction_relation_action_routing_par0_v1/run_development.py",
+      "sha256": "d30c1dde6fde68474ca6c763e83d2d1d2d03475e0246f7dc0bd6693feca652b9"
+    },
+    {
+      "path": "studies/d1z_subject_vm_prediction_relation_action_routing_par0_v1/independent_assessment.py",
+      "sha256": "7510786471fbcc726125efae6d6f45a83f9eacdbb74b29677a144e750ebac0f2"
+    },
+    {
+      "path": "studies/d1z_subject_vm_prediction_relation_action_routing_par0_v1/owner_audit.json",
+      "sha256": "5487c8df546923a46b117d538bb56d00a48da4c5d731f47f701ff4efca945ec0"
+    },
+    {
+      "path": "docs/迭代/v0.193_PRED_AR0_候选相对关系到既有Action路由.md",
+      "sha256": "4c7142a68287fb8f10aa089e593dfd371b9f69be269a1a9c788a2d2480cbcd53"
+    },
+    {
+      "path": "configs/mvp_short_subject_vm_thought_event_t8_chain_dynamics.json",
+      "sha256": "1ff687d96bffedef865e6ab7d7f6ccad82929c20f8d224d8018befac7a21e95b"
+    }
+  ],
+  "canonical_sha256": "3652bdc1bd33c2823a215cdaca9946f83559206fdd905cd2150e360bcd53a4c1"
+}
