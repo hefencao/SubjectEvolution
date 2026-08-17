@@ -1,6 +1,6 @@
 {
   "format_version": 1,
-  "active_experiment_id": "PRED-G0",
+  "active_experiment_id": "BIND-G0",
   "next_experiment_ids": [],
   "experiments": [
     {
@@ -398,6 +398,66 @@
       "evidence_ids": [
         "EVID-PRED-P1-DEVELOPMENT",
         "EVID-GEN-CONTROL-01-DEVELOPMENT",
+        "EVID-PRED-G0-DEVELOPMENT"
+      ],
+      "stop_first_enforced": true,
+      "formal_evidence": false
+    },
+    {
+      "id": "BIND-G0",
+      "status": "DESIGN_ADMITTED_NOT_PREREGISTERED",
+      "evidence_class": "DEVELOPMENT",
+      "source_doc": "docs/迭代/v0.193_BIND_G0_ActionEffectBindingTransfer.md",
+      "target_path": null,
+      "target_identity": null,
+      "purpose": "Restore the original informed cross-binding transfer stage: reuse a source consequence representation while recalibrating sampled-Action effect binding from ordinary immediate Objective-Fact outcomes, then compare target sample efficiency with scratch.",
+      "stop_conditions": [
+        "Stop if BIND-G0 requires a second Action-effect table/network, context lookup, designer correct Action, or topology mutation.",
+        "Stop if Action identity is read before ordinary sampling or appended only after consequence while claimed as a pre-consequence commitment.",
+        "Stop if source acquired Action-binding deltas are copied into the target transfer arm.",
+        "Stop if target calibration reads recoding truth, scalar reward/value, A7, or observer correct-action labels.",
+        "Stop if binding-write-cut still recalibrates the target mapping or representation-cut preserves the transfer advantage.",
+        "Stop if prediction binding directly changes the Action sampler/output owner or writes outside declared prediction incoming edges.",
+        "Stop if checkpoint/clone loses pending sampled-Action identity or birth inherits acquired binding content.",
+        "Stop if transfer does not beat scratch under the frozen equal-exposure target budget; return to A-E rather than opening TOPO-T0."
+      ],
+      "support_conditions": [
+        "Transfer and scratch receive identical target calibration Action IDs, Objective-Fact outcomes and sample budgets.",
+        "Transfer resets source Action-bound acquired deltas while retaining only shared prediction representation; scratch resets all acquired prediction edge deltas.",
+        "Transfer has lower held-out target prediction error than scratch at the frozen low-sample budget in every supported seed.",
+        "Binding-write-cut cannot adapt to the target recoding and shared-representation-cut removes the transfer advantage.",
+        "A source-binding-copy control is wrong under reversed target recoding.",
+        "No scalar reward, correct-action label, topology mutation or prediction-readout Action ownership enters the subject path.",
+        "Lifecycle tests cover pending sampled-Action checkpoint/clone identity and acquired binding reset at birth."
+      ],
+      "discriminates_explanations": [
+        "HYP-BINDG0-A-EXPOSURE",
+        "HYP-BINDG0-B-OWNER",
+        "HYP-BINDG0-C-VALUE",
+        "HYP-BINDG0-D-SELECTION",
+        "HYP-BINDG0-E-IDENTIFIABILITY"
+      ],
+      "new_mechanism": true,
+      "mechanism_admission": {
+        "mechanism_kind": "route",
+        "status": "ADMITTED-FIXED-TOPOLOGY-ACTION-BINDING-ONLY",
+        "unexplained_observation_evidence_ids": [
+          "EVID-SG51-CROSS-RECODING-BOUNDARY",
+          "EVID-PRED-P1-DEVELOPMENT",
+          "EVID-PRED-G0-DEVELOPMENT"
+        ],
+        "existing_mechanisms_inadequate_reason": "P1/PRED-G0 can commit neutral consequence prediction before settlement but commit_prediction has no actual sampled-Action-conditioned route. action_ids arrive only with the realized ObjectiveEvent; sampled-policy eligibility is feedback-plasticity-owned and does not form a neutral pre-consequence Action-effect prediction binding."
+      },
+      "resource_policy": {
+        "parallel_workers_required": true,
+        "required_worker_flags": [
+          "--max-workers"
+        ]
+      },
+      "runbook": "studies/d1z_subject_vm_prediction_bind_g0_action_effect_transfer_v1/LOCAL_RUN_COMMANDS.md",
+      "evidence_ids": [
+        "EVID-SG51-CROSS-RECODING-BOUNDARY",
+        "EVID-PRED-P1-DEVELOPMENT",
         "EVID-PRED-G0-DEVELOPMENT"
       ],
       "stop_first_enforced": true,
