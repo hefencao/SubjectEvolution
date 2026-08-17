@@ -542,6 +542,18 @@
       "next_experiment_ids": [
         "PRED-SV0"
       ]
+    },
+    {
+      "id": "DEC-PRED-SV0-TARGET-FREEZE",
+      "status": "FROZEN_TARGET_NOT_RUN",
+      "decision": "Freeze canonical PRED-SV0 target 8b4396200c9fa245bee8fbd86fc4702ddad31fd7a629d663c4351dab91c06c64 from preregistration source commit 631a4940723ca799bd37efb61b6568033086d9aa. Formal seeds 68901..68908 are authorized only after this target/pointer commit; protocol and 14 source identities are immutable for the formal run.",
+      "basis": [
+        "EVID-PRED-SV0-PREREG-SOURCE",
+        "EVID-PRED-SV0-PREREGISTRATION"
+      ],
+      "next_experiment_ids": [
+        "PRED-SV0"
+      ]
     }
   ]
 }

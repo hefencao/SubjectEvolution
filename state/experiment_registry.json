@@ -870,7 +870,7 @@
     },
     {
       "id": "PRED-SV0",
-      "status": "IMPLEMENTED_NOT_PREREGISTERED_TARGET_PENDING",
+      "status": "PREREGISTERED_NOT_RUN",
       "evidence_class": "DEVELOPMENT",
       "source_doc": "docs/迭代/v0.193_PRED_SV0_选择来源价值到候选Action偏好.md",
       "purpose": "Test whether frozen SG-57 whole-population hereditary resource0 value carriers can make existing candidate-local graph interpretation/output routing produce selection-consistent Action probability preference under reciprocal Action recoding, without any sign-to-Action lookup.",
@@ -923,13 +923,16 @@
         "EVID-PRED-AR0-DEVELOPMENT",
         "EVID-PRED-SV0-OWNER-AUDIT",
         "EVID-PRED-SV0-IMPLEMENTATION",
-        "EVID-PRED-SV0-PREREG-SOURCE"
+        "EVID-PRED-SV0-PREREG-SOURCE",
+        "EVID-PRED-SV0-PREREGISTRATION"
       ],
       "stop_first_enforced": true,
       "formal_evidence": false,
       "runbook": "studies/d1z_subject_vm_prediction_selection_value_action_psv0_v1/LOCAL_RUN_COMMANDS.md",
       "implementation_note": "Study-only composition implemented with frozen SG-57 whole-population carriers, existing PRED-CI0 graph-owned interpretation and two candidate-local ordinary output nodes; no shared runtime/config/storage/checkpoint/policy delta. Formal seeds 68901..68908 remain unauthorized until target freeze.",
-      "preregistration_protocol": "Fresh probe seeds 68901..68908 map one-to-one to the 8 frozen SG-57 sources. Every final carrier is retained equal-weighted. Reciprocal recodings a0_plus/a1_plus, output gate 6.0, sign-flip/zero/output-cut/port-swap controls, per-carrier owner gates and source-level probability margin >=0.1 are frozen. 8/8 sources required. Formal execution forbidden until canonical target freeze."
+      "preregistration_protocol": "Fresh probe seeds 68901..68908 map one-to-one to the 8 frozen SG-57 sources. Every final carrier is retained equal-weighted. Reciprocal recodings a0_plus/a1_plus, output gate 6.0, sign-flip/zero/output-cut/port-swap controls, per-carrier owner gates and source-level probability margin >=0.1 are frozen. 8/8 sources required. Formal execution forbidden until canonical target freeze.",
+      "target_path": "studies/d1z_subject_vm_prediction_selection_value_action_psv0_v1/target.json",
+      "target_identity": "8b4396200c9fa245bee8fbd86fc4702ddad31fd7a629d663c4351dab91c06c64"
     }
   ]
 }

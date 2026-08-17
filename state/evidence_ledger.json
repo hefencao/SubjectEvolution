@@ -570,6 +570,17 @@
         "docs/迭代/v0.193_PRED_SV0_选择来源价值到候选Action偏好.md"
       ],
       "result": "Formal protocol frozen before target generation: fresh seeds 68901..68908, all 8 SG-57 sources and all final carriers equal-weighted, reciprocal candidate recoding, sign-flip/zero/cut/port controls, output gate 6.0, source preference margin 0.1, 8/8 support. Formal execution remains forbidden until target freeze."
+    },
+    {
+      "id": "EVID-PRED-SV0-PREREGISTRATION",
+      "experiment_id": "PRED-SV0",
+      "class": "PREREGISTRATION",
+      "preregistration_commit": "631a4940723ca799bd37efb61b6568033086d9aa",
+      "artifacts": [
+        "studies/d1z_subject_vm_prediction_selection_value_action_psv0_v1/target.json",
+        "studies/d1z_subject_vm_prediction_selection_value_action_psv0_v1/LOCAL_RUN_COMMANDS.md"
+      ],
+      "result": "Canonical target 8b4396200c9fa245bee8fbd86fc4702ddad31fd7a629d663c4351dab91c06c64 freezes 14 source identities, fresh seeds 68901..68908, all eight SG-57 whole-population manifests, reciprocal candidate recodings, output gate 6.0, all-carrier equal weighting, sign-flip/zero/cut/port controls, source probability margin 0.1 and 8/8 required source support before formal execution."
     }
   ]
 }
