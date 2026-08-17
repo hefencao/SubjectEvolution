@@ -211,6 +211,16 @@
         "EVID-BIND-G0-DEVELOPMENT-INVALID-AUDIT"
       ],
       "source_doc": "studies/d1z_subject_vm_prediction_bind_g0_action_effect_transfer_v1/target.json"
+    },
+    {
+      "id": "DEC-BIND-G0-DEVELOPMENT",
+      "status": "CONFIRMED",
+      "decision": "Qualify BIND-G0 only as a fixed-topology linear Objective-Fact representation/binding transfer development result under replacement target 0399f46af2dfe9fb4585640707f00c9124ecd950e1e00979421e12af14d17946. Preserve first run as invalid observer audit. Do not open TOPO-T0 automatically; require a new state-first A-E + mechanism-admission review with an observation fixed topology cannot explain.",
+      "evidence_ids": [
+        "EVID-BIND-G0-DEVELOPMENT",
+        "EVID-BIND-G0-DEVELOPMENT-INVALID-AUDIT"
+      ],
+      "source_doc": "docs/results/BIND_G0_ACTION_EFFECT_TRANSFER_DEVELOPMENT.md"
     }
   ]
 }

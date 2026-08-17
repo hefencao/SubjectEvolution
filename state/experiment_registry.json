@@ -405,7 +405,7 @@
     },
     {
       "id": "BIND-G0",
-      "status": "REPLACEMENT_PREREGISTERED_DEVELOPMENT_NOT_RUN",
+      "status": "COMPLETE_DEVELOPMENT_SUPPORTED",
       "evidence_class": "DEVELOPMENT",
       "source_doc": "docs/迭代/v0.193_BIND_G0_ActionEffectBindingTransfer.md",
       "target_path": "studies/d1z_subject_vm_prediction_bind_g0_action_effect_transfer_v1/target.json",
@@ -459,7 +459,8 @@
         "EVID-SG51-CROSS-RECODING-BOUNDARY",
         "EVID-PRED-P1-DEVELOPMENT",
         "EVID-PRED-G0-DEVELOPMENT",
-        "EVID-BIND-G0-DEVELOPMENT-INVALID-AUDIT"
+        "EVID-BIND-G0-DEVELOPMENT-INVALID-AUDIT",
+        "EVID-BIND-G0-DEVELOPMENT"
       ],
       "stop_first_enforced": true,
       "formal_evidence": false,
@@ -480,7 +481,8 @@
       },
       "replacement_target_required": false,
       "invalid_target_identity": "60f7432cf42e7a9847ac827eb35c096fe3c415f4ecb2ee000923561a73566458",
-      "supersedes_target_identity": "60f7432cf42e7a9847ac827eb35c096fe3c415f4ecb2ee000923561a73566458"
+      "supersedes_target_identity": "60f7432cf42e7a9847ac827eb35c096fe3c415f4ecb2ee000923561a73566458",
+      "result_summary": "Replacement target 0399f46af2dfe9fb4585640707f00c9124ecd950e1e00979421e12af14d17946 supported 8/8; transfer MAE <=0.158204 vs scratch 0.75, binding-cut 0.5, source-copy ~1.0, representation-cut=scratch; independent raw-state assessor all_gates=true."
     }
   ]
 }

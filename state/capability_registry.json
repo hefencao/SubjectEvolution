@@ -160,6 +160,28 @@
         "No topology/selection/evolution or multistep planning claim",
         "Does not close the original stage-authority G0 Action-effect / affordance binding transfer question; BIND-G0 remains separate."
       ]
+    },
+    {
+      "id": "CAP-BIND-G0-FIXED-TOPOLOGY-ACTION-EFFECT-TRANSFER",
+      "status": "DEVELOPMENT_SUPPORTED_FIXED_TOPOLOGY_LINEAR",
+      "claim": "The unified Subject Graph can retain a source-learned neutral linear consequence representation while resetting and recalibrating sampled-Action effect binding from ordinary immediate Objective-Fact outcomes, with lower frozen target calibration error than scratch under reversed Action recoding.",
+      "source_docs": [
+        "docs/results/BIND_G0_ACTION_EFFECT_TRANSFER_DEVELOPMENT.md",
+        "docs/迭代/v0.193_BIND_G0_ActionEffectBindingTransfer.md"
+      ],
+      "evidence_ids": [
+        "EVID-SG51-CROSS-RECODING-BOUNDARY",
+        "EVID-PRED-P1-DEVELOPMENT",
+        "EVID-PRED-G0-DEVELOPMENT",
+        "EVID-BIND-G0-DEVELOPMENT"
+      ],
+      "limits": [
+        "Controlled two-feature linear fixed-topology assay only",
+        "No prediction-driven Action control or scalar value/reward",
+        "No arbitrary actuator zero-shot remap or open-ended affordance learning",
+        "No topology variation/selection/evolution or planning claim",
+        "TOPO-T0 remains blocked pending separate mechanism-admission review"
+      ]
     }
   ]
 }

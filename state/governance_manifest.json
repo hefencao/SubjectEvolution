@@ -26,12 +26,12 @@
     "state/decision_ledger.json",
     "state/evidence_ledger.json"
   ],
-  "active_research_line": "BIND-G0-REPLACEMENT-PREREGISTERED",
+  "active_research_line": "BIND-G0-COMPLETE-NEXT-REVIEW",
   "active_task": {
     "id": "BIND-G0",
     "type": "DEVELOPMENT_COMPONENT",
-    "status": "REPLACEMENT_PREREGISTERED_DEVELOPMENT_NOT_RUN",
-    "purpose": "Restore original informed Action-effect binding transfer with a fixed-topology post-sample/pre-consequence prediction route; runtime mechanism implemented and focused-qualified, formal development target not yet frozen."
+    "status": "COMPLETE_DEVELOPMENT_SUPPORTED",
+    "purpose": "BIND-G0 fixed-topology sampled-Action consequence binding transfer is development-supported under replacement raw-state-audited target; next action requires separate state-first review."
   },
   "active_experiment_id": "BIND-G0",
   "next_experiment_ids": [],

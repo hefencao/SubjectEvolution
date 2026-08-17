@@ -367,36 +367,39 @@
     },
     {
       "issue_id": "ISSUE-BIND-G0",
-      "status": "REPLACEMENT_PREREGISTERED_DEVELOPMENT_NOT_RUN",
+      "status": "COMPLETE_DEVELOPMENT_SUPPORTED",
       "question": "Can the fixed-topology unified Subject Graph separate reusable neutral consequence representation from sampled-Action effect binding so target recoding can be recalibrated from ordinary immediate Objective-Fact outcomes with lower sample cost than scratch?",
       "competing_explanations": [
         {
           "id": "HYP-BINDG0-A-EXPOSURE",
           "class": "A_signal_exposure_insufficient",
-          "status": "OPEN_CONTROLLED_EQUAL_EXPOSURE",
+          "status": "DISFAVORED_BY_EQUAL_EXPOSURE",
           "statement": "Any transfer advantage must survive identical frozen target calibration exposure for transfer and scratch.",
           "evidence_ids": [
-            "EVID-SG51-CROSS-RECODING-BOUNDARY"
+            "EVID-SG51-CROSS-RECODING-BOUNDARY",
+            "EVID-BIND-G0-DEVELOPMENT"
           ]
         },
         {
           "id": "HYP-BINDG0-B-OWNER",
           "class": "B_owner_missing",
-          "status": "OWNER_ROUTE_IMPLEMENTED_FOCUSED_QUALIFIED",
+          "status": "SUPPORTED_ROUTE_NOW_DEVELOPMENT_SUPPORTED",
           "statement": "Neutral prediction exists but no post-sample/pre-consequence sampled-Action-conditioned prediction route exists; SG-51 shows the need to separate reusable consequence content from concrete Action binding.",
           "evidence_ids": [
             "EVID-SG51-CROSS-RECODING-BOUNDARY",
             "EVID-PRED-P1-DEVELOPMENT",
-            "EVID-PRED-G0-DEVELOPMENT"
+            "EVID-PRED-G0-DEVELOPMENT",
+            "EVID-BIND-G0-DEVELOPMENT"
           ]
         },
         {
           "id": "HYP-BINDG0-C-VALUE",
           "class": "C_value_system_absent",
-          "status": "NEUTRALIZED_VALUE_FREE_OBJECTIVE_FACT",
+          "status": "DISFAVORED_VALUE_FREE_OBJECTIVE_FACT",
           "statement": "The component predicts Objective-Fact and must not require preference/reward semantics.",
           "evidence_ids": [
-            "EVID-PRED-P1-DEVELOPMENT"
+            "EVID-PRED-P1-DEVELOPMENT",
+            "EVID-BIND-G0-DEVELOPMENT"
           ]
         },
         {
@@ -404,15 +407,18 @@
           "class": "D_selection_pressure_insufficient",
           "status": "NOT_APPLICABLE_COMPONENT",
           "statement": "BIND-G0 is a fixed-topology non-evolutionary development; selection/topology rescue is forbidden.",
-          "evidence_ids": []
+          "evidence_ids": [
+            "EVID-BIND-G0-DEVELOPMENT"
+          ]
         },
         {
           "id": "HYP-BINDG0-E-IDENTIFIABILITY",
           "class": "E_task_not_identifiable",
-          "status": "OPEN_WITH_RECODING_AND_CUT_CONTROLS",
+          "status": "DISFAVORED_BY_RECODING_AND_FIVE_ARM_CUTS",
           "statement": "Reversed Action recoding, source-binding-copy negative, binding-write-cut, representation-cut and equal-exposure transfer-vs-scratch are required to distinguish representation reuse from target leakage or old mapping copy.",
           "evidence_ids": [
-            "EVID-SG51-CROSS-RECODING-BOUNDARY"
+            "EVID-SG51-CROSS-RECODING-BOUNDARY",
+            "EVID-BIND-G0-DEVELOPMENT"
           ]
         }
       ]
@@ -458,7 +464,7 @@
     },
     {
       "id": "MECH-BIND-G0",
-      "status": "IMPLEMENTED_FIXED_TOPOLOGY_ROUTE_FOCUSED_QUALIFIED",
+      "status": "DEVELOPMENT_SUPPORTED_FIXED_TOPOLOGY_ROUTE_ONLY",
       "mechanism_kind": "route",
       "statement": "Extend the existing P1 prediction commitment with an optional post-sample/pre-consequence Action-conditioned direct-edge route, reusing node_output_port as Action identity and ordinary edge learned deltas as binding parameters; do not create a second binding network/table.",
       "unexplained_observation_evidence_ids": [
@@ -468,7 +474,7 @@
       ],
       "existing_mechanisms_inadequate_reason": "Existing prediction commitment is Action-neutral and cannot know the actual sampled Action before consequence; realized action_ids arrive too late and sampled-policy eligibility has a different feedback-plasticity owner.",
       "next_experiment_id": "BIND-G0",
-      "note": "Default-disabled action conditioning is implemented with independently gateable shared-vs-binding writes, v1/v2 snapshot compatibility, sampled-Action settlement identity checks, terminal-neutral readout isolation, binding-write cut, and birth reset. Development target remains unfrozen; TOPO-T0 stays blocked."
+      "note": "BIND-G0 replacement target supported 8/8 with independent raw-state audit. No topology mechanism is admitted by this positive fixed-topology result."
     }
   ],
   "mechanism_admission_rule": {
