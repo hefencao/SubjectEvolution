@@ -623,6 +623,20 @@
         "EVID-PRED-SV1-DEVELOPMENT"
       ],
       "next_experiment_ids": []
+    },
+    {
+      "id": "DEC-PRED-SV2-ADMISSION",
+      "status": "DESIGN_ADMITTED",
+      "decision": "Post-PRED-SV1 state-first review admits no new shared mechanism. Admit only PRED-SV2 study-side composition: use existing Action-conditioned source filtering to learn two reciprocal action-specific linear feature relations on 3/4 nonzero corners, project the zero-sample held-out corner pre-sample, then compose frozen SG-57 resource0 value semantics and candidate-own Action routing.",
+      "basis": [
+        "EVID-PRED-G0-DEVELOPMENT",
+        "EVID-BIND-G0-DEVELOPMENT",
+        "EVID-PRED-SV1-DEVELOPMENT",
+        "EVID-PRED-SV2-OWNER-AUDIT"
+      ],
+      "next_experiment_ids": [
+        "PRED-SV2"
+      ]
     }
   ]
 }

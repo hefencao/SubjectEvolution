@@ -672,6 +672,16 @@
         "docs/results/PRED_SV1_LEARNED_CONSEQUENCE_VALUE_ACTION_DEVELOPMENT.md"
       ],
       "result": "Target acf55380 / seeds 69001..69008: assembler 8/8 and independent raw assessor all_gates=true across all 165 frozen SG-57 carriers. Ordinary sampled-Action prediction learns reciprocal Action effects and held-out zero-context candidate resource0 +/-1; prediction-binding cut collapses candidate surface/preference; reciprocal learned recoding swaps selection-consistent preference; carrier sign/zero, output cut/port swap, policy-owner and live-state controls pass. Supports bounded learned-consequence -> frozen-resource0-value -> Action preference composition only."
+    },
+    {
+      "id": "EVID-PRED-SV2-OWNER-AUDIT",
+      "experiment_id": "PRED-SV2",
+      "class": "OWNER_AUDIT",
+      "artifacts": [
+        "studies/d1z_subject_vm_prediction_context_generalized_value_action_psv2_v1/owner_audit.json",
+        "docs/迭代/v0.193_PRED_SV2_非零上下文泛化候选到选择来源价值行为.md"
+      ],
+      "result": "Post-SV1 audit finds no missing shared owner. Existing fixed learned edge deltas plus Action-conditioned source filtering can represent separate A0/A1 linear feature relations; admit only study-side four-fold nonzero held-out composition with frozen SG-57 resource0 value semantics and candidate-own routing."
     }
   ]
 }

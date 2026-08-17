@@ -26,14 +26,14 @@
     "state/decision_ledger.json",
     "state/evidence_ledger.json"
   ],
-  "active_research_line": "PRED-SV1-LEARNED-CONSEQUENCE-VALUE-COMPOSITION",
+  "active_research_line": "PRED-SV2-NONZERO-CONTEXT-GENERALIZED-VALUE-COMPOSITION",
   "active_task": {
-    "id": "PRED-SV1",
+    "id": "PRED-SV2",
     "type": "DEVELOPMENT_COMPONENT",
-    "status": "COMPLETE_DEVELOPMENT_SUPPORTED",
-    "purpose": "Test study-only composition from ordinarily learned pre-sample candidate resource0 consequences through frozen SG-57 selection-derived value semantics and candidate-own existing Action routing, without hand-supplied candidate facts or a new owner."
+    "status": "DESIGN_ADMITTED_IMPLEMENTATION_PENDING",
+    "purpose": "Test study-only fixed-topology Action-specific feature generalization at a zero-sample nonzero held-out context, then compose learned candidate resource0 with frozen SG-57 value semantics and candidate-own existing Action routing."
   },
-  "active_experiment_id": "PRED-SV1",
+  "active_experiment_id": "PRED-SV2",
   "next_experiment_ids": [],
   "hard_blocks": [
     "TOPO-T0"

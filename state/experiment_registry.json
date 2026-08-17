@@ -1,6 +1,6 @@
 {
   "format_version": 1,
-  "active_experiment_id": "PRED-SV1",
+  "active_experiment_id": "PRED-SV2",
   "next_experiment_ids": [],
   "experiments": [
     {
@@ -1000,6 +1000,68 @@
       "preregistration_protocol": "Fresh formal seeds 69001..69008 map one-to-one to all eight frozen SG-57 sources. Ordinary prediction training uses four nonzero contexts and reciprocal Action effects; held-out probe context is exactly zero with zero direct outcome samples. Every final carrier is retained equal-weighted. Frozen gates cover learned semantic weights/candidate error, prediction-binding cut, carrier sign/zero, output cut/port swap, policy-owner/live-state isolation, source preference margin >=0.1 and 8/8 source support. Formal execution is forbidden until canonical target freeze.",
       "target_path": "studies/d1z_subject_vm_prediction_learned_value_action_psv1_v1/target.json",
       "target_identity": "acf553805b83bb7df631be2e352979906c0702b6898e05d745df03912b072e99"
+    },
+    {
+      "id": "PRED-SV2",
+      "status": "DESIGN_ADMITTED_IMPLEMENTATION_PENDING",
+      "evidence_class": "DEVELOPMENT",
+      "source_doc": "docs/迭代/v0.193_PRED_SV2_非零上下文泛化候选到选择来源价值行为.md",
+      "purpose": "Test whether existing Action-conditioned direct-edge prediction can learn two reciprocal Action-specific linear feature relations and generalize them to a zero-sample nonzero held-out corner, then compose the learned candidate consequences with frozen SG-57 value semantics and candidate-own Action routing.",
+      "stop_conditions": [
+        "Stop if any shared SubjectVM/runtime/config/storage/checkpoint/policy/prediction mechanism must change.",
+        "Stop if the held-out corner receives any direct outcome sample for either Action.",
+        "Stop if action-specific feature generalization requires a lookup table, correct-Action label, winner/Q/utility scalar or topology mutation.",
+        "Stop if action-feature learned-edge cut fails to collapse held-out candidate difference and downstream preference.",
+        "Stop if preferred Action does not change with held-out context sign under a fixed recoding or fails to swap under reciprocal recoding.",
+        "Stop if any frozen SG-57 carrier is selected/dropped by sign, magnitude, fitness, lineage or outcome.",
+        "Stop if carrier-sign-flip/all-zero/output-cut/port-swap controls fail or genetic/knowledge owners change.",
+        "Even if positive, do not infer nonlinear/open-ended generalization, general value, optimal control, planning or TOPO-T0."
+      ],
+      "support_conditions": [
+        "Ordinary training on 3/4 nonzero corners for both Actions recovers four action-specific feature weights (+/-0.75,+/-0.25) within tolerance.",
+        "At the held-out nonzero corner, pre-sample candidate resource0 values match the reciprocal action-specific linear relation with zero direct held-out samples.",
+        "Across four folds, intact whole-population preferred Action follows held-out learned candidate difference and changes across context sign; reciprocal recoding swaps that identity.",
+        "Action-feature learned-edge cut collapses candidate difference and downstream whole-population preference.",
+        "All SG-57 final carriers are retained equal-weighted; nonzero carrier preference follows carrier sign times learned candidate difference and zero carriers tie.",
+        "Carrier-sign-flip reverses source aggregate; all-zero/output-cut neutral; candidate-port-swap exchanges only Action coordinates.",
+        "SubjectVM logits equal routed potentials; genetic/knowledge logits remain paired/zero; probe state remains read-only.",
+        "All 8/8 frozen SG-57 sources satisfy the gates."
+      ],
+      "discriminates_explanations": [
+        "HYP-PREDSV2-A-EXPOSURE",
+        "HYP-PREDSV2-B-OWNER",
+        "HYP-PREDSV2-C-VALUE",
+        "HYP-PREDSV2-D-SELECTION",
+        "HYP-PREDSV2-E-IDENTIFIABILITY"
+      ],
+      "new_mechanism": false,
+      "mechanism_admission": {
+        "mechanism_kind": "none-study-composition",
+        "status": "REUSE-ACTION-CONDITIONED-FEATURE-GENERALIZATION-SELECTION-VALUE-ROUTE",
+        "unexplained_observation_evidence_ids": [
+          "EVID-PRED-G0-DEVELOPMENT",
+          "EVID-PRED-SV1-DEVELOPMENT"
+        ],
+        "existing_mechanisms_inadequate_reason": "No inadequacy is assumed. Test existing Action-conditioned direct-edge filtering plus learned edge deltas as two action-specific fixed-topology feature relations before admitting any new owner."
+      },
+      "resource_policy": {
+        "parallel_workers_required": true,
+        "required_worker_flags": [
+          "--max-workers"
+        ]
+      },
+      "evidence_ids": [
+        "EVID-PRED-G0-DEVELOPMENT",
+        "EVID-BIND-G0-DEVELOPMENT",
+        "EVID-PRED-CF0-DEVELOPMENT",
+        "EVID-SG57-FORMAL",
+        "EVID-PRED-SV1-DEVELOPMENT",
+        "EVID-PRED-SV2-OWNER-AUDIT"
+      ],
+      "stop_first_enforced": true,
+      "formal_evidence": false,
+      "runbook": "studies/d1z_subject_vm_prediction_context_generalized_value_action_psv2_v1/LOCAL_RUN_COMMANDS.md",
+      "implementation_note": "Design admitted only; no formal target exists and no 691xx formal seed is authorized."
     }
   ]
 }

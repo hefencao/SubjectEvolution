@@ -1,0 +1,35 @@
+{
+  "schema": "se-pred-sv2-owner-audit-v1",
+  "stage": "PRED-SV2",
+  "status": "DESIGN-ADMITTED-EXISTING-MECHANISM-COMPOSITION",
+  "question": "Can fixed-topology Action-conditioned feature learning generalize candidate resource0 consequences to a zero-sample nonzero held-out context and then compose with frozen SG-57 value semantics plus candidate-own Action routing?",
+  "existing_owners": {
+    "feature_generalization": {"owner": "existing prediction edge_learned_forward_gate_delta on fixed direct feature edges", "evidence": ["EVID-PRED-G0-DEVELOPMENT"]},
+    "action_conditioning": {"owner": "existing prediction direct-edge source node_output_port filtering and PRED-CF0 candidate projection", "evidence": ["EVID-BIND-G0-DEVELOPMENT", "EVID-PRED-CF0-DEVELOPMENT"]},
+    "selection_derived_value": {"owner": "frozen SG-57 whole-population hereditary resource0 sign", "evidence": ["EVID-SG57-FORMAL", "EVID-PRED-SV1-DEVELOPMENT"]},
+    "candidate_action_route": {"owner": "existing graph-owned interpretation + candidate-own output ports + ParametricPolicy residual", "evidence": ["EVID-PRED-CI0-DEVELOPMENT", "EVID-PRED-SV1-DEVELOPMENT"]}
+  },
+  "admission": {
+    "new_mechanism": false,
+    "mechanism_kind": "none-study-composition",
+    "unexplained_observation_evidence_ids": ["EVID-PRED-G0-DEVELOPMENT", "EVID-PRED-SV1-DEVELOPMENT"],
+    "existing_mechanisms_inadequate_reason": "No inadequacy is assumed. The unresolved observation is whether already-qualified fixed-topology feature generalization can be made Action-specific through the existing Action-conditioned direct-edge filter and still compose with frozen bounded value semantics and ordinary Action routing at a nonzero held-out context."
+  },
+  "identifiability_controls": {
+    "contexts": [[-1.0,-1.0],[-1.0,1.0],[1.0,-1.0],[1.0,1.0]],
+    "heldout_rule": "source index modulo 4; both Actions receive zero direct samples at that corner",
+    "reciprocal_relations": {
+      "a0_basis": {"A0": [0.75,0.25], "A1": [-0.75,-0.25]},
+      "a1_basis": {"A0": [-0.75,-0.25], "A1": [0.75,0.25]}
+    },
+    "cuts": ["action-feature-learned-edge-cut", "carrier-sign-flip", "all-zero-carrier", "output-cut", "candidate-port-swap"],
+    "anti_shortcut": "preferred Action must vary with held-out context sign and reciprocal recoding; no fixed Action label can explain all folds"
+  },
+  "forbidden_shortcuts": [
+    "supply held-out candidate resource0 directly",
+    "train on held-out corner for either Action",
+    "select SG-57 donor/carrier by outcome/sign/fitness/lineage",
+    "hard-code context sign or relation sign to Action identity",
+    "add comparator, utility/Q, new policy/prediction owner or topology mutation"
+  ]
+}
