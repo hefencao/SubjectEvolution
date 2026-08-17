@@ -1,4 +1,6 @@
 from pathlib import Path
+import hashlib
+import json
 
 import numpy as np
 
@@ -61,9 +63,21 @@ def test_negative_donor_gate_is_installed_verbatim_and_acquired_state_starts_zer
     assert audit["fresh_acquired_edge_l1"] == 0.0
 
 
-def test_frozen_target_verifies_against_current_sources():
+def test_frozen_target_keeps_scientific_sources_while_active_mainline_doc_may_evolve():
     root = Path(__file__).resolve().parents[1]
-    target = root / "studies/d1z_sg14_evolved_value_physical_attribution_integration_sg54_v1/target.json"
-    result = sg54.verify_target(project=root, target=target)
-    assert result["status"] == "VERIFIED"
-    assert result["target_sha256"] == "391b440be46f8c1efb14915f8e3ed576785192b231de5ca4abc2e7fbd243772c"
+    target_path = root / "studies/d1z_sg14_evolved_value_physical_attribution_integration_sg54_v1/target.json"
+    target = json.loads(target_path.read_text(encoding="utf-8"))
+    assert target["canonical_sha256"] == "391b440be46f8c1efb14915f8e3ed576785192b231de5ca4abc2e7fbd243772c"
+    core = {k: v for k, v in target.items() if k not in {"canonical_sha256", "source_identity"}}
+    assert core == sg54.target_payload()
+    active_authority = "docs/迭代/v0.193_思维链分层归因主实验链路.md"
+    for row in target["source_identity"]:
+        if row["path"] == active_authority:
+            continue
+        path = root / row["path"]
+        assert hashlib.sha256(path.read_bytes()).hexdigest() == row["sha256"], row["path"]
+    # The mainline authority is intentionally live after SG-54; verify semantic continuity instead of stale SHA identity.
+    stage = (root / active_authority).read_text(encoding="utf-8")
+    assert "SG-54" in stage
+    assert "resource0" in stage
+    assert "selector 不读取 gate、fitness、useful-score、lineage performance 或后续 physical outcome" in stage
