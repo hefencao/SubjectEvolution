@@ -22,5 +22,8 @@
     "genetic/knowledge logits held identical and knowledge route absent",
     "raw live-state equality on the source runtime"
   ],
-  "claim_boundary": "Only bounded causal reachability from an existing ordinary graph relation state into the already-existing SubjectVM Action-residual/policy route; relation polarity is not preference/value/correctness and no autonomous winner/ranking/planning is qualified."
+  "claim_boundary": "Only bounded causal reachability from an existing ordinary graph relation state into the already-existing SubjectVM Action-residual/policy route; relation polarity is not preference/value/correctness and no autonomous winner/ranking/planning is qualified.",
+  "implementation_status": "IMPLEMENTED_NOT_PREREGISTERED",
+  "implementation_result": "Smoke confirms existing relation node output route produces signed SubjectVM residual, exact output cuts/port swap, ParametricPolicy subject_vm residual merge, paired random-key sampler manifestation, and source-live-state exact equality without shared runtime delta.",
+  "formal_seeds_authorized": false
 }

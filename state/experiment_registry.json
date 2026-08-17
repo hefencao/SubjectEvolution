@@ -807,7 +807,7 @@
     },
     {
       "id": "PRED-AR0",
-      "status": "DESIGN_ADMITTED_IMPLEMENTATION_PENDING",
+      "status": "IMPLEMENTED_NOT_PREREGISTERED",
       "evidence_class": "DEVELOPMENT",
       "source_doc": "docs/迭代/v0.193_PRED_AR0_候选相对关系到既有Action路由.md",
       "purpose": "Test whether an existing PRED-CR0 relation-node state can use ordinary node_output_port/gate and the already-existing SubjectVM policy residual to causally alter ordinary Action logits/distribution, without assigning preference/value semantics or adding a new routing owner.",
@@ -857,7 +857,8 @@
       ],
       "stop_first_enforced": true,
       "formal_evidence": false,
-      "runbook": "studies/d1z_subject_vm_prediction_relation_action_routing_par0_v1/LOCAL_RUN_COMMANDS.md"
+      "runbook": "studies/d1z_subject_vm_prediction_relation_action_routing_par0_v1/LOCAL_RUN_COMMANDS.md",
+      "implementation_note": "Study-only implementation reuses PRED-CR0 relation scaffold + existing node_output_port/gate + ParametricPolicy residual/sampler. No shared SubjectVM runtime/config/storage/checkpoint delta. Formal seeds 68701..68708 remain unauthorized until target freeze."
     }
   ]
 }
