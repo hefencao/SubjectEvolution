@@ -452,7 +452,7 @@ class SubjectVMRuntime:
             if cfg.interaction_event_reception.enabled
             else None
         )
-        prediction_owner = SubjectVMPredictionOwner(entity_capacity) if cfg.prediction.enabled else None
+        prediction_owner = SubjectVMPredictionOwner(entity_capacity, storage.edge_capacity) if cfg.prediction.enabled else None
         if prediction_owner is not None:
             prediction_owner.initialize_rows(rows, entity_ids[rows], subject_ids[rows])
         mode = (
@@ -1693,12 +1693,12 @@ class SubjectVMRuntime:
         prediction_owner = None
         if cfg.prediction.enabled:
             if compatibility_empty_prediction or payload.get("prediction_owner") is None:
-                prediction_owner = SubjectVMPredictionOwner(entity_capacity)
+                prediction_owner = SubjectVMPredictionOwner(entity_capacity, storage.edge_capacity)
                 prediction_owner.initialize_rows(rows, entity_ids[rows], subject_ids[rows])
                 restore_mode = "compatibility-empty-prediction-owner-rebuild"
             else:
                 prediction_owner = SubjectVMPredictionOwner.from_snapshot(
-                    entity_capacity, payload["prediction_owner"]
+                    entity_capacity, payload["prediction_owner"], edge_capacity=storage.edge_capacity
                 )
                 prediction_owner.validate_owners(alive, entity_ids, subject_ids)
         interaction_event_reception_owner = None

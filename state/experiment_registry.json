@@ -351,25 +351,29 @@
     },
     {
       "id": "PRED-G0",
-      "status": "DESIGN_ADMITTED",
+      "status": "PREREGISTERED_DEVELOPMENT",
       "evidence_class": "DEVELOPMENT",
       "source_doc": "docs/迭代/v0.193_PRED_G0_固定拓扑特征条件客观后果泛化.md",
       "target_path": "studies/d1z_subject_vm_prediction_g0_feature_generalization_v1/target.json",
-      "target_identity": null,
+      "target_identity": "c30b6c215d7b4c6d3800ac13f9447a04ad2764074524298ebfec1dba62fd0ade",
       "purpose": "Test whether existing P1 prediction ownership plus existing graph edge learned-delta storage can learn a shared visible-feature to Objective-Fact relation and predict a zero-sample held-out feature combination under fixed topology.",
       "stop_conditions": [
-        "No second generalization/prediction network, context lookup, correct Action or value label may enter the subject path.",
-        "Prediction edge writes must use commitment-time eligibility and remain confined to direct incoming prediction edges.",
-        "Held-out target must have zero direct outcome samples; edge-write-cut must keep learned edge deltas exact-zero; feature-cut must remain null.",
-        "Any Action/value coupling, birth inheritance of acquired edge state, or failure of checkpoint/clone eligibility identity holds the route.",
-        "All 32 frozen seed/fold intact cells must predict the held-out target Objective-Fact direction correctly."
+        "Stop if PRED-G0 requires a second generalization network, context lookup, Action/value owner, or topology evolution.",
+        "Stop if prediction-error edge credit reads post-consequence graph state instead of commitment-time frozen eligibility.",
+        "Stop if any Action potential becomes non-zero or any learned node delta/non-prediction edge delta changes.",
+        "Stop if the held-out context receives any direct outcome sample before its probe.",
+        "Stop if edge-write-cut learns or predicts the held-out target, or feature-cut produces a non-zero held-out prediction.",
+        "Stop if checkpoint/clone loses pending edge eligibility or birth inherits acquired edge delta/pending eligibility.",
+        "Stop if any of the 8 seeds x 4 leave-one-out folds misses the frozen held-out accuracy/direction gates."
       ],
       "support_conditions": [
-        "8 frozen seeds x 4 leave-one-out contexts all pass intact held-out direction.",
-        "Edge-write-cut exact-zero learned edge delta and fails target direction.",
-        "Feature-cut exact-null.",
-        "Writes remain within direct incoming prediction edges; Action potentials exact-zero.",
-        "Pending edge eligibility is checkpoint/clone identity and acquired edge delta/eligibility reset at birth."
+        "All 32 zero-sample held-out probes have absolute error <=0.005 and correct non-zero direction.",
+        "The two learned production edge deltas recover 0.75 and 0.25 within absolute error <=0.005 in every cell.",
+        "Edge-write-cut learned edges and held-out prediction remain exact-zero in every cell.",
+        "Feature-cut held-out projection is exact-zero in every cell.",
+        "Context-independent source mean has opposite sign from every held-out target.",
+        "Action potentials, node learned deltas, and non-prediction edge learned deltas remain exact-zero.",
+        "Lifecycle tests verify commitment-time eligibility, checkpoint/clone identity, legacy P1 snapshot compatibility, and birth reset."
       ],
       "discriminates_explanations": [
         "HYP-PREDG0-A-EXPOSURE",

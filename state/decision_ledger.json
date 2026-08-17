@@ -152,6 +152,16 @@
         "EVID-GEN-CONTROL-01-DEVELOPMENT"
       ],
       "source_doc": "docs/迭代/v0.193_PRED_G0_固定拓扑特征条件客观后果泛化.md"
+    },
+    {
+      "id": "DEC-PRED-G0-PREREGISTRATION",
+      "status": "CONFIRMED",
+      "decision": "Freeze PRED-G0 development target c30b6c215d7b4c6d3800ac13f9447a04ad2764074524298ebfec1dba62fd0ade: 8 seeds x 4 leave-one-out contexts, zero held-out outcome samples, fixed relation y=0.75*x1+0.25*x2, edge-write-cut/feature-cut/Action-neutral/lifecycle gates. No result-driven threshold or source change is permitted.",
+      "evidence_ids": [
+        "EVID-PRED-P1-DEVELOPMENT",
+        "EVID-GEN-CONTROL-01-DEVELOPMENT"
+      ],
+      "source_doc": "studies/d1z_subject_vm_prediction_g0_feature_generalization_v1/target.json"
     }
   ]
 }

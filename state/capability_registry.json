@@ -133,10 +133,10 @@
         "EVID-PRED-P1-DEVELOPMENT"
       ],
       "limits": [
-        "No unseen-context generalization claim",
+        "PRED-P1 alone does not establish unseen-context generalization",
         "No Action/value ownership",
         "No topology/selection/evolution claim",
-        "PRED-G0 and TOPO-T0 remain blocked pending separate review"
+        "PRED-G0 is separately preregistered development using the same owner plus existing edge learned delta; TOPO-T0 remains blocked"
       ]
     }
   ]

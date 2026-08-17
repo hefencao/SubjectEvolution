@@ -1,0 +1,159 @@
+{
+  "schema": "se-subject-vm-prediction-g0-target-v1",
+  "stage": "PRED-G0",
+  "parent_authority": "63aca003d3cbc2c24cac1fc61ecd1f369c5756c2",
+  "evidence_class": "DEVELOPMENT",
+  "development_seeds": [
+    64101,
+    64102,
+    64103,
+    64104,
+    64105,
+    64106,
+    64107,
+    64108
+  ],
+  "folds": [
+    0,
+    1,
+    2,
+    3
+  ],
+  "contexts": [
+    [
+      -1.0,
+      -1.0
+    ],
+    [
+      -1.0,
+      1.0
+    ],
+    [
+      1.0,
+      -1.0
+    ],
+    [
+      1.0,
+      1.0
+    ]
+  ],
+  "target_relation": "y = 0.75*x1 + 0.25*x2",
+  "target_values": [
+    -1.0,
+    -0.5,
+    0.5,
+    1.0
+  ],
+  "context_independent_source_means": [
+    0.3333333333333333,
+    0.16666666666666666,
+    -0.16666666666666666,
+    -0.3333333333333333
+  ],
+  "target_fact_index": 12,
+  "parameters": {
+    "edge_learning_rate": 0.25,
+    "edge_learned_delta_clip": 2.0,
+    "max_edge_write_paths": 2,
+    "training_epochs": 48,
+    "prediction_clip": 8.0,
+    "error_clip": 8.0,
+    "heldout_abs_error_max": 0.005,
+    "learned_weight_abs_error_max": 0.005
+  },
+  "stop_conditions": [
+    "Stop if PRED-G0 requires a second generalization network, context lookup, Action/value owner, or topology evolution.",
+    "Stop if prediction-error edge credit reads post-consequence graph state instead of commitment-time frozen eligibility.",
+    "Stop if any Action potential becomes non-zero or any learned node delta/non-prediction edge delta changes.",
+    "Stop if the held-out context receives any direct outcome sample before its probe.",
+    "Stop if edge-write-cut learns or predicts the held-out target, or feature-cut produces a non-zero held-out prediction.",
+    "Stop if checkpoint/clone loses pending edge eligibility or birth inherits acquired edge delta/pending eligibility.",
+    "Stop if any of the 8 seeds x 4 leave-one-out folds misses the frozen held-out accuracy/direction gates."
+  ],
+  "support_conditions": [
+    "All 32 zero-sample held-out probes have absolute error <=0.005 and correct non-zero direction.",
+    "The two learned production edge deltas recover 0.75 and 0.25 within absolute error <=0.005 in every cell.",
+    "Edge-write-cut remains exact-zero for learned edges and held-out prediction in every cell.",
+    "Feature-cut held-out projection is exact-zero in every cell.",
+    "The context-independent source mean has the opposite sign from every held-out target and cannot explain success.",
+    "Action potentials, node learned deltas, and non-prediction edge learned deltas remain exact-zero.",
+    "Focused lifecycle tests establish commitment-time eligibility, checkpoint/clone identity, and birth reset."
+  ],
+  "a_e_competing_explanations": {
+    "A_signal_exposure": "held-out context receives no direct outcome; visible features remain available at probe",
+    "B_owner_or_credit": "P1 owner plus ordinary graph edges may be sufficient if commitment-time edge credit is added",
+    "C_competition_or_noise": "isolated fixed graph removes unrelated competing Action/value writes",
+    "D_training_distribution": "all three source contexts are observed repeatedly while the fourth context is strictly withheld",
+    "E_identifiability": "three source contexts identify the frozen two-feature linear relation; source-mean direction is adversarial"
+  },
+  "mechanism_admission": {
+    "status": "REUSE-EXISTING-MECHANISMS-NO-SECOND-OWNER",
+    "new_mechanism": false,
+    "reused_mechanisms": [
+      "PRED-P1 Objective-Fact projection/commitment/error lifecycle",
+      "ordinary Subject Graph zero-delay linear edges",
+      "edge_learned_forward_gate_delta lifetime phenotype"
+    ],
+    "minimal_missing_operation": "snapshot direct-edge prediction derivative at commitment and apply coordinate-matched prediction error to the existing learned edge delta"
+  },
+  "route_audit": {
+    "schema": "se-subject-vm-prediction-g0-route-audit-v1",
+    "production_owner": "PRED-P1 Objective-Fact prediction owner",
+    "feature_carrier": "ordinary unified Subject Graph node_state",
+    "learned_relation_carrier": "existing edge_learned_forward_gate_delta",
+    "second_generalization_network_added": false,
+    "lookup_table_added": false,
+    "action_or_value_owner_added": false,
+    "topology_mutation_enabled": false,
+    "online_topology_edit_enabled": false,
+    "edge_credit_uses_commitment_time_snapshot": true,
+    "edge_credit_scope": "zero-delay direct incoming edges into linear prediction nodes only",
+    "acquired_edge_delta_inherited_at_birth": false,
+    "pending_edge_eligibility_checkpoint_clone_identity": true
+  },
+  "claim_boundary": "visible two-feature linear Objective-Fact relation generalization under fixed topology only; no Action/value control, nonlinear/open-ended generalization, topology evolution, selection/evolution, or multistep planning claim",
+  "formal_evidence": false,
+  "source_identity": [
+    {
+      "path": "src/se/subject_vm/prediction.py",
+      "sha256": "9dbd3ec40ca59a3c1cb8690de79b0dea6d9ba7d885fee260157229ece72fff42"
+    },
+    {
+      "path": "src/se/subject_vm/config.py",
+      "sha256": "971bb22f472c315a31a060f22a59917d5b8d0ef84b9814d2d0baf670e3486fce"
+    },
+    {
+      "path": "src/se/subject_vm/storage.py",
+      "sha256": "989b8bfe4223679447dad3c6d343dda348390a569b4cd8a002511728dcade092"
+    },
+    {
+      "path": "src/se/subject_vm/runtime.py",
+      "sha256": "2494a69ed95c04a0b63198f12a95afd3d07387f3d18460a25037d6e143e8ccfa"
+    },
+    {
+      "path": "src/se/experiments/subject_vm_prediction_g0_feature_generalization.py",
+      "sha256": "f155366f9176026d822bb886b9b176f1858ad6705e3c652c79f4ed74dcaa2837"
+    },
+    {
+      "path": "tests/test_subject_vm_prediction_p1.py",
+      "sha256": "14b7bde6185b6276a66cd998fae1d77e903322e983574c406babba06209519fc"
+    },
+    {
+      "path": "tests/test_subject_vm_prediction_g0.py",
+      "sha256": "ef3f7cb6fb705b281d07d9d85cc78a1175e8386ddbad7984fb717c6c93526f41"
+    },
+    {
+      "path": "studies/d1z_subject_vm_prediction_g0_feature_generalization_v1/run_development.py",
+      "sha256": "30501982cd4e1dd73e08bb7277623ab1c29531a5736d861f337bd7595b0bfc25"
+    },
+    {
+      "path": "studies/d1z_subject_vm_prediction_g0_feature_generalization_v1/independent_assessment.py",
+      "sha256": "6e499302bc6e67b47d951226337262dcc59b3a0835a1bf4e1e9dbdd1dcb36584"
+    },
+    {
+      "path": "docs/迭代/v0.193_PRED_G0_固定拓扑特征条件客观后果泛化.md",
+      "sha256": "19b81f967325abf8258386a29e0b3eb719866d33e73d68ec171068025492c443"
+    }
+  ],
+  "canonical_sha256": "c30b6c215d7b4c6d3800ac13f9447a04ad2764074524298ebfec1dba62fd0ade"
+}

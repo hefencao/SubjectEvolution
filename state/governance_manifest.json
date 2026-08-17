@@ -30,8 +30,8 @@
   "active_task": {
     "id": "PRED-G0",
     "type": "DEVELOPMENT_COMPONENT",
-    "status": "DESIGN_ADMITTED",
-    "purpose": "Test fixed-topology feature-conditioned Objective-Fact prediction generalization by reusing P1 prediction ownership and existing graph edge learned-delta storage; keep TOPO-T0 blocked."
+    "status": "PREREGISTERED_DEVELOPMENT",
+    "purpose": "Run the frozen 8-seed x 4-fold zero-sample fixed-topology feature-conditioned Objective-Fact prediction development assay using only P1 ownership plus existing graph edge learned deltas; keep TOPO-T0 blocked."
   },
   "active_experiment_id": "PRED-G0",
   "next_experiment_ids": [
