@@ -85,6 +85,17 @@
     "E_task_not_identifiable": "heldout two-Action consequences, feasible-mask cuts, physical node-slot permutation, disabled cut, and exact no-write audit separate candidate identity from copy/order leakage"
   },
   "claim_boundary": "read-only fixed-topology pre-sample neutral feasible-Action consequence surface only; no Action value/comparison, prediction-driven control, planning, topology, selection/evolution, or open-ended generalization",
+  "replacement_audit": {
+    "supersedes_target": "a00292c3f8ded39d49d3436481e58f29c7c7dde3738be509e64d3e173f73b336",
+    "reason": "execution-only serialization repair: first formal invocation produced no valid raw record because one NumPy boolean gate was not JSON serializable",
+    "scientific_parameters_changed": false,
+    "thresholds_changed": false,
+    "contexts_changed": false,
+    "actions_changed": false,
+    "seeds_changed": false,
+    "training_exposure_changed": false,
+    "heldout_exposure_changed": false
+  },
   "formal_evidence": false,
   "source_identity": [
     {
@@ -105,7 +116,7 @@
     },
     {
       "path": "src/se/experiments/subject_vm_prediction_candidate_projection_pcf0.py",
-      "sha256": "28f19501e3f66b0358b0a15e1be9d84d498a67408b59a3ba64f9e4c6bc7b3a93"
+      "sha256": "074ab32156bc259d6c5d0fe97153bac56f004d94f9d276d3675c7807d4813e3a"
     },
     {
       "path": "tests/test_subject_vm_prediction_candidate_projection.py",
@@ -121,8 +132,8 @@
     },
     {
       "path": "docs/迭代/v0.193_PRED_CF0_采样前中性候选后果投影.md",
-      "sha256": "675941970b3e1342a6f7446274aef417c957fd6e86f32163544a9d1fc1077aa4"
+      "sha256": "afad30d1a4f43584f7d112e3603cb05c723214e23f88fb90b93d2647de71a4d5"
     }
   ],
-  "canonical_sha256": "a00292c3f8ded39d49d3436481e58f29c7c7dde3738be509e64d3e173f73b336"
+  "canonical_sha256": "22a9cf7c01aaa4f4230bb9fc42fbc3bc75e6835c9937dfbd5a1306fafea8321e"
 }

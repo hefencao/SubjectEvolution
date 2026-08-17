@@ -30,8 +30,8 @@
   "active_task": {
     "id": "PRED-CF0",
     "type": "DEVELOPMENT_COMPONENT",
-    "status": "REPLACEMENT_TARGET_REQUIRED_EXECUTION_SERIALIZATION",
-    "purpose": "PRED-CF0 first formal invocation under target a00292c3... is invalid before any raw seed record due execution-only JSON serialization. Freeze a replacement target after serialization-only repair with all scientific parameters/thresholds/seeds/exposure unchanged. Comparison/control and TOPO-T0 remain blocked."
+    "status": "PREREGISTERED_NOT_RUN",
+    "purpose": "PRED-CF0 replacement target 22a9cf7c... supersedes invalid a00292c3... after execution-only JSON serialization repair. Scientific parameters/thresholds/seeds/exposure are unchanged. Development may now rerun; comparison/control and TOPO-T0 remain blocked."
   },
   "active_experiment_id": "PRED-CF0",
   "next_experiment_ids": [],
