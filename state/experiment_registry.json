@@ -1126,7 +1126,8 @@
         "EVID-PRED-SV2-DEVELOPMENT",
         "EVID-PRED-AR0-DEVELOPMENT",
         "EVID-PRED-SV3-OWNER-AUDIT",
-        "EVID-PRED-SV3-IMPLEMENTATION"
+        "EVID-PRED-SV3-IMPLEMENTATION",
+        "EVID-PRED-SV3-PREREG-SOURCE"
       ],
       "stop_first_enforced": true,
       "formal_evidence": false,
@@ -1140,7 +1141,8 @@
         "study_module": "src/se/experiments/subject_vm_prediction_context_sampler_manifestation_psv3.py",
         "execution": "load tracked frozen PRED-SV2 raw potentials and resample via existing ParametricPolicy categorical kernel with fresh paired keys",
         "output": "sampled Action arrays/counts/random-key audit only; no physical outcome execution"
-      }
+      },
+      "preregistration_protocol": "fresh sampler seeds 69201..69208 mapped one-to-one to frozen PRED-SV2 source indices; exactly 4 paired categorical draws per carrier; ordinary eight-Action mask; a0/a1 reciprocal + mirror source count direction; normalized |A0-A1|/total >=0.10; action-feature-edge-cut/output-cut sampled actions exact-equal zero-potential reference; 8/8 sources required; explicit --max-workers"
     }
   ]
 }
