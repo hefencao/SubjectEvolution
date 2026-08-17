@@ -335,6 +335,16 @@
         "EVID-PRED-CF0-GATE-SEMANTIC-REVIEW"
       ],
       "source_doc": "docs/迭代/v0.193_PRED_CF0_采样前中性候选后果投影.md"
+    },
+    {
+      "id": "DEC-PRED-CF0-FRESH-REPLACEMENT-PREREGISTRATION",
+      "status": "CONFIRMED",
+      "decision": "Freeze fresh-seed PRED-CF0 replacement target 8ad34bc6e612578bd37e7e17a2b2da29ac20ccb48f675011b442b14aa537bf87. It supersedes frozen 0/8 target 22a9cf7c01aaa4f4230bb9fc42fbc3bc75e6835c9937dfbd5a1306fafea8321e after E-identifiability observer repair. The only protocol changes are: gate observes before/after no-new commitment/error lifecycle semantics, and fresh seeds 68201..68208 replace already-observed 68101..68108. Relation, contexts/fold mapping, Actions, 64-epoch ordinary BIND training, heldout zero outcome exposure, numeric thresholds, feasible-mask, slot-permutation and candidate-disabled controls remain unchanged.",
+      "evidence_ids": [
+        "EVID-PRED-CF0-T22A9-NOT-QUALIFIED",
+        "EVID-PRED-CF0-GATE-SEMANTIC-REVIEW"
+      ],
+      "source_doc": "studies/d1z_subject_vm_prediction_candidate_projection_pcf0_v1/target.json"
     }
   ]
 }
