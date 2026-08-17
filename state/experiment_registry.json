@@ -486,7 +486,7 @@
     },
     {
       "id": "PRED-ERR-I0",
-      "status": "DESIGN_ADMITTED_NOT_PREREGISTERED",
+      "status": "IMPLEMENTED_NOT_PREREGISTERED",
       "evidence_class": "DEVELOPMENT",
       "source_doc": "docs/迭代/v0.193_PRED_ERR_I0_预测误差图内消费桥.md",
       "purpose": "Test whether existing graph-owned feedback/policy machinery can consume neutral prediction error through the existing feedback ingress while prediction ownership remains Action-isolated.",
@@ -526,10 +526,14 @@
         "parallel_workers_required": false
       },
       "evidence_ids": [
-        "EVID-PRED-ERR-OWNER-AUDIT"
+        "EVID-PRED-ERR-OWNER-AUDIT",
+        "EVID-PRED-ERR-I0-IMPLEMENTATION"
       ],
       "stop_first_enforced": true,
-      "formal_evidence": false
+      "formal_evidence": false,
+      "implementation_tests": [
+        "tests/test_subject_vm_prediction_error_ingress.py"
+      ]
     }
   ]
 }

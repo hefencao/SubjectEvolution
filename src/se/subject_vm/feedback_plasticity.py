@@ -24,6 +24,9 @@ from .config import (
     SUBJECT_VM_FEEDBACK_PLASTICITY_MODULATION_FACT_CAUSAL_SCHEMA,
     SUBJECT_VM_FEEDBACK_PLASTICITY_MODULATION_GRAPH_OWNED_SCHEMA,
     SUBJECT_VM_FEEDBACK_PLASTICITY_MODULATION_MEAN_EXPRESSED_SCHEMA,
+    SUBJECT_VM_MODULATION_FACT_WIDTH,
+    subject_vm_prediction_error_feedback_start,
+    subject_vm_prediction_error_ingress_enabled,
 )
 from .storage import LOCAL_ELIGIBILITY_FLAG, SubjectVMStorage
 
@@ -106,11 +109,17 @@ def _fact_causal_modulation_nodes(
     expressed = storage.node_expressed[row]
     causal = np.zeros(storage.node_capacity, dtype=bool)
     feedback_ports = storage.node_feedback_port[row]
-    seeds = np.flatnonzero(
-        expressed
-        & (feedback_ports >= SUBJECT_VM_FEEDBACK_ACTION_WIDTH)
+    neutral_ports = (
+        (feedback_ports >= SUBJECT_VM_FEEDBACK_ACTION_WIDTH)
         & (feedback_ports < SUBJECT_VM_FEEDBACK_EVENT_WIDTH)
     )
+    if subject_vm_prediction_error_ingress_enabled(storage.cfg.feedback_ingress):
+        error_start = subject_vm_prediction_error_feedback_start(storage.cfg.feedback_ingress)
+        neutral_ports |= (
+            (feedback_ports >= error_start)
+            & (feedback_ports < error_start + SUBJECT_VM_MODULATION_FACT_WIDTH)
+        )
+    seeds = np.flatnonzero(expressed & neutral_ports)
     for node in seeds.tolist():
         port = int(feedback_ports[node])
         if port >= int(feedback_row.size):
@@ -162,6 +171,9 @@ def _feedback_modulation_value(
     graph_state = storage.node_state[row, readout_nodes, 0].astype(np.float64)
     if schema in {
         SUBJECT_VM_FEEDBACK_PLASTICITY_MODULATION_MEAN_EXPRESSED_SCHEMA,
+    SUBJECT_VM_MODULATION_FACT_WIDTH,
+    subject_vm_prediction_error_feedback_start,
+    subject_vm_prediction_error_ingress_enabled,
         SUBJECT_VM_FEEDBACK_PLASTICITY_MODULATION_FACT_CAUSAL_SCHEMA,
     }:
         return float(np.mean(graph_state, dtype=np.float64))

@@ -30,7 +30,7 @@
   "active_task": {
     "id": "PRED-ERR-I0",
     "type": "DEVELOPMENT_COMPONENT",
-    "status": "DESIGN_ADMITTED_NOT_PREREGISTERED",
+    "status": "IMPLEMENTED_NOT_PREREGISTERED",
     "purpose": "Test whether existing graph-owned feedback/policy machinery can consume runtime-owned neutral prediction error through existing feedback ingress without giving prediction owner direct Action control."
   },
   "active_experiment_id": "PRED-ERR-I0",
