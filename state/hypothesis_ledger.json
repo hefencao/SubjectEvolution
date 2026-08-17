@@ -367,7 +367,7 @@
     },
     {
       "issue_id": "ISSUE-BIND-G0",
-      "status": "IMPLEMENTED_NOT_PREREGISTERED",
+      "status": "PREREG_MACHINERY_READY_NOT_FROZEN",
       "question": "Can the fixed-topology unified Subject Graph separate reusable neutral consequence representation from sampled-Action effect binding so target recoding can be recalibrated from ordinary immediate Objective-Fact outcomes with lower sample cost than scratch?",
       "competing_explanations": [
         {
