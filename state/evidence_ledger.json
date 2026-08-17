@@ -555,6 +555,21 @@
         "docs/迭代/v0.193_PRED_SV0_选择来源价值到候选Action偏好.md"
       ],
       "result": "Study-only implementation consumes every frozen SG-57 final-population carrier equal-weighted, interprets reciprocal resource0 candidate facts through existing graph-owned modulation, and routes each candidate score only to its own existing Action coordinate. Non-formal smoke covers a source with positive/zero carriers and the only source containing a negative carrier; reciprocal recoding, zero, sign-flip, output-cut, port-swap and source-live-state gates pass. No shared runtime/config/storage/checkpoint/policy owner changed; formal 689xx seeds not run."
+    },
+    {
+      "id": "EVID-PRED-SV0-PREREG-SOURCE",
+      "experiment_id": "PRED-SV0",
+      "class": "PREREGISTRATION_SOURCE",
+      "artifacts": [
+        "src/se/experiments/subject_vm_prediction_selection_value_action_psv0.py",
+        "tests/test_subject_vm_prediction_selection_value_action_experiment.py",
+        "studies/d1z_subject_vm_prediction_selection_value_action_psv0_v1/LOCAL_RUN_COMMANDS.md",
+        "studies/d1z_subject_vm_prediction_selection_value_action_psv0_v1/run_development.py",
+        "studies/d1z_subject_vm_prediction_selection_value_action_psv0_v1/independent_assessment.py",
+        "studies/d1z_subject_vm_prediction_selection_value_action_psv0_v1/owner_audit.json",
+        "docs/迭代/v0.193_PRED_SV0_选择来源价值到候选Action偏好.md"
+      ],
+      "result": "Formal protocol frozen before target generation: fresh seeds 68901..68908, all 8 SG-57 sources and all final carriers equal-weighted, reciprocal candidate recoding, sign-flip/zero/cut/port controls, output gate 6.0, source preference margin 0.1, 8/8 support. Formal execution remains forbidden until target freeze."
     }
   ]
 }

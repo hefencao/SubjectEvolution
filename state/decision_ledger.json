@@ -529,6 +529,19 @@
       "next_experiment_ids": [
         "PRED-SV0"
       ]
+    },
+    {
+      "id": "DEC-PRED-SV0-PREREG-SOURCE",
+      "status": "FROZEN_PROTOCOL_PENDING_TARGET",
+      "decision": "Freeze PRED-SV0 development protocol before formal execution: eight frozen SG-57 sources mapped to fresh seeds 68901..68908, every final carrier retained equal-weighted, reciprocal Action recoding, carrier sign-flip/all-zero/output-cut/port-swap controls, output gate 6.0, source margin >=0.1 and 8/8 source support. No formal seed may run before canonical target freeze.",
+      "basis": [
+        "EVID-PRED-SV0-OWNER-AUDIT",
+        "EVID-PRED-SV0-IMPLEMENTATION",
+        "EVID-PRED-SV0-PREREG-SOURCE"
+      ],
+      "next_experiment_ids": [
+        "PRED-SV0"
+      ]
     }
   ]
 }
