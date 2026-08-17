@@ -485,6 +485,16 @@
       "next_experiment_ids": [
         "PRED-AR0"
       ]
+    },
+    {
+      "id": "DEC-PRED-AR0-CLOSE-BOUNDED",
+      "status": "FROZEN",
+      "decision": "Close PRED-AR0 as bounded DEVELOPMENT-SUPPORTED on replacement target f7452fa0. Existing ordinary relation signal can enter existing SubjectVM Action residual/policy/sampler route; no new comparator or Action-routing owner is justified. Do not interpret relation polarity as preference/value/correctness and do not preauthorize winner, utility/Q, planning or TOPO-T0.",
+      "evidence_ids": [
+        "EVID-PRED-AR0-DEVELOPMENT",
+        "EVID-PRED-AR0-T3652-AUDIT-INVALID"
+      ],
+      "next_experiment_ids": []
     }
   ]
 }

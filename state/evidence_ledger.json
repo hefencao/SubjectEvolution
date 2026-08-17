@@ -512,6 +512,25 @@
         "studies/d1z_subject_vm_prediction_relation_action_routing_par0_v1/LOCAL_RUN_COMMANDS.md"
       ],
       "result": "Replacement source commit 701acad9 repairs only independent assessor numpy.bool_ serialization and freezes target f7452fa0b8243760c709972b9b4c0450103de37a959621097eb53bf54019b636 on fresh seeds 68801..68808. Output gate 6.0, six route arms, scientific thresholds, >=7/8 manifestation gate and claim boundary are unchanged from first target 3652bdc1, which remains AUDIT-INVALID."
+    },
+    {
+      "id": "EVID-PRED-AR0-DEVELOPMENT",
+      "experiment_id": "PRED-AR0",
+      "class": "DEVELOPMENT_SUPPORTED",
+      "artifacts": [
+        "studies/d1z_subject_vm_prediction_relation_action_routing_par0_v1/target.json",
+        "studies/d1z_subject_vm_prediction_relation_action_routing_par0_v1/frozen/development_report.json",
+        "studies/d1z_subject_vm_prediction_relation_action_routing_par0_v1/frozen/independent_assessment.json",
+        "studies/d1z_subject_vm_prediction_relation_action_routing_par0_v1/frozen/raw/seed_68801.json",
+        "studies/d1z_subject_vm_prediction_relation_action_routing_par0_v1/frozen/raw/seed_68802.json",
+        "studies/d1z_subject_vm_prediction_relation_action_routing_par0_v1/frozen/raw/seed_68803.json",
+        "studies/d1z_subject_vm_prediction_relation_action_routing_par0_v1/frozen/raw/seed_68804.json",
+        "studies/d1z_subject_vm_prediction_relation_action_routing_par0_v1/frozen/raw/seed_68805.json",
+        "studies/d1z_subject_vm_prediction_relation_action_routing_par0_v1/frozen/raw/seed_68806.json",
+        "studies/d1z_subject_vm_prediction_relation_action_routing_par0_v1/frozen/raw/seed_68807.json",
+        "studies/d1z_subject_vm_prediction_relation_action_routing_par0_v1/frozen/raw/seed_68808.json"
+      ],
+      "result": "Replacement target f7452fa0 on fresh seeds 68801..68808: assembler 8/8 mechanism-supported, sampled manifestation 8/8 (gate >=7/8), independent raw assessor all_gates=true. Same-input relation-edge sign flip and output-gate sign flip independently reverse routed residual; output-gate/port cuts exact-null; port swap moves only route coordinate; ParametricPolicy subject_vm logits equal routed potentials; genetic/knowledge logits and categorical random key/draw are paired exact; source live state exact. First target 3652bdc1 remains AUDIT-INVALID."
     }
   ]
 }

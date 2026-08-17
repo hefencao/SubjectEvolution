@@ -1,0 +1,172 @@
+{
+  "schema": "se-subject-vm-pred-ar0-independent-assessment-v1",
+  "target_sha256": "f7452fa0b8243760c709972b9b4c0450103de37a959621097eb53bf54019b636",
+  "record_count": 8,
+  "failed_seeds": [],
+  "manifestation_seeds": 8,
+  "manifestation_required": 7,
+  "all_gates": true,
+  "records": [
+    {
+      "seed": 68801,
+      "gates": {
+        "relation_sign_flip": true,
+        "residual_matches": true,
+        "relation_flip_reverses": true,
+        "gate_flip_reverses": true,
+        "gate_cut_null": true,
+        "port_disabled_null": true,
+        "port_swap": true,
+        "subject_vm_logits": true,
+        "genetic_exact": true,
+        "knowledge_exact_zero": true,
+        "random_exact": true,
+        "source_exact": true,
+        "heldout_zero": true
+      },
+      "mechanism_supported": true,
+      "sample_manifestation": true
+    },
+    {
+      "seed": 68802,
+      "gates": {
+        "relation_sign_flip": true,
+        "residual_matches": true,
+        "relation_flip_reverses": true,
+        "gate_flip_reverses": true,
+        "gate_cut_null": true,
+        "port_disabled_null": true,
+        "port_swap": true,
+        "subject_vm_logits": true,
+        "genetic_exact": true,
+        "knowledge_exact_zero": true,
+        "random_exact": true,
+        "source_exact": true,
+        "heldout_zero": true
+      },
+      "mechanism_supported": true,
+      "sample_manifestation": true
+    },
+    {
+      "seed": 68803,
+      "gates": {
+        "relation_sign_flip": true,
+        "residual_matches": true,
+        "relation_flip_reverses": true,
+        "gate_flip_reverses": true,
+        "gate_cut_null": true,
+        "port_disabled_null": true,
+        "port_swap": true,
+        "subject_vm_logits": true,
+        "genetic_exact": true,
+        "knowledge_exact_zero": true,
+        "random_exact": true,
+        "source_exact": true,
+        "heldout_zero": true
+      },
+      "mechanism_supported": true,
+      "sample_manifestation": true
+    },
+    {
+      "seed": 68804,
+      "gates": {
+        "relation_sign_flip": true,
+        "residual_matches": true,
+        "relation_flip_reverses": true,
+        "gate_flip_reverses": true,
+        "gate_cut_null": true,
+        "port_disabled_null": true,
+        "port_swap": true,
+        "subject_vm_logits": true,
+        "genetic_exact": true,
+        "knowledge_exact_zero": true,
+        "random_exact": true,
+        "source_exact": true,
+        "heldout_zero": true
+      },
+      "mechanism_supported": true,
+      "sample_manifestation": true
+    },
+    {
+      "seed": 68805,
+      "gates": {
+        "relation_sign_flip": true,
+        "residual_matches": true,
+        "relation_flip_reverses": true,
+        "gate_flip_reverses": true,
+        "gate_cut_null": true,
+        "port_disabled_null": true,
+        "port_swap": true,
+        "subject_vm_logits": true,
+        "genetic_exact": true,
+        "knowledge_exact_zero": true,
+        "random_exact": true,
+        "source_exact": true,
+        "heldout_zero": true
+      },
+      "mechanism_supported": true,
+      "sample_manifestation": true
+    },
+    {
+      "seed": 68806,
+      "gates": {
+        "relation_sign_flip": true,
+        "residual_matches": true,
+        "relation_flip_reverses": true,
+        "gate_flip_reverses": true,
+        "gate_cut_null": true,
+        "port_disabled_null": true,
+        "port_swap": true,
+        "subject_vm_logits": true,
+        "genetic_exact": true,
+        "knowledge_exact_zero": true,
+        "random_exact": true,
+        "source_exact": true,
+        "heldout_zero": true
+      },
+      "mechanism_supported": true,
+      "sample_manifestation": true
+    },
+    {
+      "seed": 68807,
+      "gates": {
+        "relation_sign_flip": true,
+        "residual_matches": true,
+        "relation_flip_reverses": true,
+        "gate_flip_reverses": true,
+        "gate_cut_null": true,
+        "port_disabled_null": true,
+        "port_swap": true,
+        "subject_vm_logits": true,
+        "genetic_exact": true,
+        "knowledge_exact_zero": true,
+        "random_exact": true,
+        "source_exact": true,
+        "heldout_zero": true
+      },
+      "mechanism_supported": true,
+      "sample_manifestation": true
+    },
+    {
+      "seed": 68808,
+      "gates": {
+        "relation_sign_flip": true,
+        "residual_matches": true,
+        "relation_flip_reverses": true,
+        "gate_flip_reverses": true,
+        "gate_cut_null": true,
+        "port_disabled_null": true,
+        "port_swap": true,
+        "subject_vm_logits": true,
+        "genetic_exact": true,
+        "knowledge_exact_zero": true,
+        "random_exact": true,
+        "source_exact": true,
+        "heldout_zero": true
+      },
+      "mechanism_supported": true,
+      "sample_manifestation": true
+    }
+  ],
+  "assessment_sha256": "73557709ad2fd89fb1298e9f6bb5abb398621a18bf558f46ef4cdabafcead8e6"
+}

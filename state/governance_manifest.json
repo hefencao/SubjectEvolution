@@ -26,12 +26,12 @@
     "state/decision_ledger.json",
     "state/evidence_ledger.json"
   ],
-  "active_research_line": "PRED-AR0-RELATION-TO-EXISTING-ACTION-ROUTING",
+  "active_research_line": "POST-PRED-AR0-STATE-FIRST-REVIEW",
   "active_task": {
     "id": "PRED-AR0",
     "type": "DEVELOPMENT_COMPONENT",
-    "status": "PREREGISTERED_NOT_RUN",
-    "purpose": "Test only whether the already-qualified PRED-CR0 relation state can causally enter the existing generic SubjectVM output/policy route. No winner/preference/value/Q/new Action owner/topology is admitted."
+    "status": "COMPLETE_DEVELOPMENT_SUPPORTED",
+    "purpose": "PRED-AR0 is closed bounded development. No next experiment is preauthorized; state-first review is required before any new work."
   },
   "active_experiment_id": "PRED-AR0",
   "next_experiment_ids": [],
