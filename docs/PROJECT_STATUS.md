@@ -106,5 +106,6 @@ SubjectEvolution
 
 - 任何实质进度提交继续与 `PROJECT_STATUS.md` 同 commit；机器 registry 的 active/next/decision/evidence cross-link 也必须在同一进度提交保持一致。
 - 本轮治理改动属于公共 CLI / governance schema，按 INTEGRATION 验证；若 impact guard 判定共享 runtime/config/checkpoint 受影响则立即升级 FULL。
+- PRED-G0 FULL 首轮在 core batch 15 暴露 `test_state_governance` 仍硬编码 PRED-P1 active state；该历史治理断言已改为跨 manifest/experiment registry 一致性 + PRED-G0 completion/TOPO block 断言。此测试不属于 G0 frozen target source identity；机制源码与 target 不变，修正后 FULL 从新 source fingerprint 全量重跑。
 - Git promotion 继续执行 exploration atomic commits → `git format-patch -k` → promotion `git am -k --3way` → main `git merge --ff-only`。
 - 灾难恢复交付必须保留真实 `.git` / refs / reflogs；增量升级只走 `se-workspace patch replay`，默认终端输出简洁，详细报告写外部 result workspace。
