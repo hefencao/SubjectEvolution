@@ -1,0 +1,179 @@
+{
+  "schema": "se-subject-vm-pred-cr0-independent-assessment-v1",
+  "target_sha256": "8de6aaea6507ba211479438ffb0aafc4ace66175e55fe9d792bc4b244edcb668",
+  "record_count": 8,
+  "supported_seeds": 8,
+  "all_gates": true,
+  "failed_seeds": [],
+  "assessed": [
+    {
+      "seed": 68401,
+      "gates": {
+        "upstream_interpretation_supported": true,
+        "relation_matches_graph": true,
+        "pair_order_antisymmetry": true,
+        "fact_swap_antisymmetry": true,
+        "common_mode_invariance": true,
+        "left_edge_cut": true,
+        "right_edge_cut": true,
+        "relation_readout_cut": true,
+        "carrier_node_slot_invariance": true,
+        "physical_action_slot_invariance": true,
+        "live_state_exact": true,
+        "action_isolated": true,
+        "heldout_zero_direct_samples": true
+      },
+      "supported": true,
+      "relation": -1.0,
+      "expected_relation": -1.0
+    },
+    {
+      "seed": 68402,
+      "gates": {
+        "upstream_interpretation_supported": true,
+        "relation_matches_graph": true,
+        "pair_order_antisymmetry": true,
+        "fact_swap_antisymmetry": true,
+        "common_mode_invariance": true,
+        "left_edge_cut": true,
+        "right_edge_cut": true,
+        "relation_readout_cut": true,
+        "carrier_node_slot_invariance": true,
+        "physical_action_slot_invariance": true,
+        "live_state_exact": true,
+        "action_isolated": true,
+        "heldout_zero_direct_samples": true
+      },
+      "supported": true,
+      "relation": -1.0,
+      "expected_relation": -1.0
+    },
+    {
+      "seed": 68403,
+      "gates": {
+        "upstream_interpretation_supported": true,
+        "relation_matches_graph": true,
+        "pair_order_antisymmetry": true,
+        "fact_swap_antisymmetry": true,
+        "common_mode_invariance": true,
+        "left_edge_cut": true,
+        "right_edge_cut": true,
+        "relation_readout_cut": true,
+        "carrier_node_slot_invariance": true,
+        "physical_action_slot_invariance": true,
+        "live_state_exact": true,
+        "action_isolated": true,
+        "heldout_zero_direct_samples": true
+      },
+      "supported": true,
+      "relation": -1.0,
+      "expected_relation": -1.0
+    },
+    {
+      "seed": 68404,
+      "gates": {
+        "upstream_interpretation_supported": true,
+        "relation_matches_graph": true,
+        "pair_order_antisymmetry": true,
+        "fact_swap_antisymmetry": true,
+        "common_mode_invariance": true,
+        "left_edge_cut": true,
+        "right_edge_cut": true,
+        "relation_readout_cut": true,
+        "carrier_node_slot_invariance": true,
+        "physical_action_slot_invariance": true,
+        "live_state_exact": true,
+        "action_isolated": true,
+        "heldout_zero_direct_samples": true
+      },
+      "supported": true,
+      "relation": -1.0,
+      "expected_relation": -1.0
+    },
+    {
+      "seed": 68405,
+      "gates": {
+        "upstream_interpretation_supported": true,
+        "relation_matches_graph": true,
+        "pair_order_antisymmetry": true,
+        "fact_swap_antisymmetry": true,
+        "common_mode_invariance": true,
+        "left_edge_cut": true,
+        "right_edge_cut": true,
+        "relation_readout_cut": true,
+        "carrier_node_slot_invariance": true,
+        "physical_action_slot_invariance": true,
+        "live_state_exact": true,
+        "action_isolated": true,
+        "heldout_zero_direct_samples": true
+      },
+      "supported": true,
+      "relation": -1.0,
+      "expected_relation": -1.0
+    },
+    {
+      "seed": 68406,
+      "gates": {
+        "upstream_interpretation_supported": true,
+        "relation_matches_graph": true,
+        "pair_order_antisymmetry": true,
+        "fact_swap_antisymmetry": true,
+        "common_mode_invariance": true,
+        "left_edge_cut": true,
+        "right_edge_cut": true,
+        "relation_readout_cut": true,
+        "carrier_node_slot_invariance": true,
+        "physical_action_slot_invariance": true,
+        "live_state_exact": true,
+        "action_isolated": true,
+        "heldout_zero_direct_samples": true
+      },
+      "supported": true,
+      "relation": -1.0,
+      "expected_relation": -1.0
+    },
+    {
+      "seed": 68407,
+      "gates": {
+        "upstream_interpretation_supported": true,
+        "relation_matches_graph": true,
+        "pair_order_antisymmetry": true,
+        "fact_swap_antisymmetry": true,
+        "common_mode_invariance": true,
+        "left_edge_cut": true,
+        "right_edge_cut": true,
+        "relation_readout_cut": true,
+        "carrier_node_slot_invariance": true,
+        "physical_action_slot_invariance": true,
+        "live_state_exact": true,
+        "action_isolated": true,
+        "heldout_zero_direct_samples": true
+      },
+      "supported": true,
+      "relation": -1.0,
+      "expected_relation": -1.0
+    },
+    {
+      "seed": 68408,
+      "gates": {
+        "upstream_interpretation_supported": true,
+        "relation_matches_graph": true,
+        "pair_order_antisymmetry": true,
+        "fact_swap_antisymmetry": true,
+        "common_mode_invariance": true,
+        "left_edge_cut": true,
+        "right_edge_cut": true,
+        "relation_readout_cut": true,
+        "carrier_node_slot_invariance": true,
+        "physical_action_slot_invariance": true,
+        "live_state_exact": true,
+        "action_isolated": true,
+        "heldout_zero_direct_samples": true
+      },
+      "supported": true,
+      "relation": -1.0,
+      "expected_relation": -1.0
+    }
+  ],
+  "assessment_sha256": "7a0abb4ded201dad206ddab518643cfaa8ac5b1616981554c7e3977b5e267ea7"
+}

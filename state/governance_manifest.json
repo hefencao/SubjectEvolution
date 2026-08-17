@@ -30,8 +30,8 @@
   "active_task": {
     "id": "PRED-CR0",
     "type": "DEVELOPMENT_COMPONENT",
-    "status": "PREREGISTERED_NOT_RUN",
-    "purpose": "Run only frozen PRED-CR0 target 8de6aaea... on seeds 68401..68408 after this target-freeze commit; study-only existing-graph relation, no comparator/winner/Action route; TOPO-T0 blocked."
+    "status": "HOLD_REPLACEMENT_REQUIRED_IDENTIFIABILITY",
+    "purpose": "PRED-CR0 first frozen panel 8de6aaea is NOT-QUALIFIED because CR0 graph-sign seed parity is confounded with upstream PRED-CI0 sign. Admit only an identifiability repair adding a same-input relation-edge sign flip, fresh seeds and replacement target; no runtime/comparator/Action/topology delta."
   },
   "active_experiment_id": "PRED-CR0",
   "next_experiment_ids": [],
