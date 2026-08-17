@@ -601,6 +601,16 @@
         "docs/results/PRED_SV0_SELECTION_DERIVED_VALUE_ACTION_DEVELOPMENT.md"
       ],
       "result": "Target 8b439620 / seeds 68901..68908: assembler 8/8 sources and independent raw assessor all_gates=true. Every frozen SG-57 final carrier retained equal-weighted; reciprocal candidate recoding swaps preference identity; carrier-sign-flip reverses source aggregate; all-zero neutral, output-cut null, port-swap coordinate-only; SubjectVM logits equal routed potentials; genetic/knowledge zero/paired; source live state exact. Supports bounded frozen-resource0 selection-consistent Action probability preference only."
+    },
+    {
+      "id": "EVID-PRED-SV1-OWNER-AUDIT",
+      "experiment_id": "PRED-SV1",
+      "class": "OWNER_AUDIT",
+      "artifacts": [
+        "studies/d1z_subject_vm_prediction_learned_value_action_psv1_v1/owner_audit.json",
+        "docs/迭代/v0.193_PRED_SV1_学习候选后果到选择来源价值行为闭环.md"
+      ],
+      "result": "Post-SV0 audit finds no missing shared owner. PRED-SV1 may only replace SV0 hand-supplied candidate resource0 facts with ordinary learned Action-effect candidate projection, while freezing value semantics to the full SG-57 resource0 populations and reusing candidate-own existing routing. Held-out zero context isolates learned Action-effect composition; no general context-value claim."
     }
   ]
 }

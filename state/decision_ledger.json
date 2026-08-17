@@ -564,6 +564,19 @@
         "EVID-PRED-SV0-DEVELOPMENT"
       ],
       "next_experiment_ids": []
+    },
+    {
+      "id": "DEC-PRED-SV1-ADMISSION",
+      "status": "DESIGN_ADMITTED",
+      "decision": "Post-PRED-SV0 state-first review admits no new prediction/value/comparator/policy/topology mechanism. Admit only PRED-SV1 as a study-only composition: ordinarily learn reciprocal Action-effect resource0 consequences, project them pre-sample with the existing candidate projection owner, then feed them through frozen SG-57 whole-population resource0 semantics and each candidate own existing Action route. Formal probe may not hand-supply candidate facts.",
+      "basis": [
+        "EVID-PRED-CF0-DEVELOPMENT",
+        "EVID-PRED-SV0-DEVELOPMENT",
+        "EVID-PRED-SV1-OWNER-AUDIT"
+      ],
+      "next_experiment_ids": [
+        "PRED-SV1"
+      ]
     }
   ]
 }

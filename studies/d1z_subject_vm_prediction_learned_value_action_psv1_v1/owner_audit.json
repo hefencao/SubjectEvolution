@@ -1,0 +1,45 @@
+{
+  "schema": "se-pred-sv1-owner-audit-v1",
+  "stage": "PRED-SV1",
+  "status": "DESIGN-ADMITTED-EXISTING-MECHANISM-COMPOSITION",
+  "question": "Can an ordinarily learned pre-sample candidate resource0 consequence surface feed frozen SG-57 selection-derived resource0 semantics and each candidate own existing Action route, so reciprocal learned Action-effect recoding reverses behavior without hand-supplied candidate facts?",
+  "existing_owners": {
+    "learned_candidate_consequence": {
+      "owner": "existing action-conditioned fixed-topology prediction edge learned deltas plus PRED-CF0 read-only candidate projection",
+      "evidence": ["EVID-BIND-G0-DEVELOPMENT", "EVID-PRED-CF0-DEVELOPMENT"]
+    },
+    "selection_derived_value_semantics": {
+      "owner": "frozen SG-57 whole-population hereditary resource0 modulation-gate sign",
+      "evidence": ["EVID-SG57-FORMAL", "EVID-PRED-SV0-DEVELOPMENT"],
+      "fixture": "studies/d1z_subject_vm_sg57_physical_seed_replication_psr01_v1/frozen/sg57_final_population_carriers.json",
+      "anti_cherrypick": "every final-alive carrier from the assigned frozen SG-57 source is retained equal-weighted"
+    },
+    "candidate_interpretation_and_action_route": {
+      "owner": "existing PRED-CI0 graph-owned candidate interpretation plus candidate-own ordinary output ports and ParametricPolicy residual",
+      "evidence": ["EVID-PRED-CI0-DEVELOPMENT", "EVID-PRED-SV0-DEVELOPMENT"]
+    }
+  },
+  "admission": {
+    "new_mechanism": false,
+    "mechanism_kind": "none-study-composition",
+    "unexplained_observation_evidence_ids": ["EVID-PRED-CF0-DEVELOPMENT", "EVID-PRED-SV0-DEVELOPMENT"],
+    "existing_mechanisms_inadequate_reason": "No inadequacy is assumed. PRED-CF0 supplies a learned read-only candidate consequence surface and PRED-SV0 supplies bounded selection-derived resource0 semantics plus candidate-local routing. The unresolved observation is whether these already-qualified owners compose when the probe receives no hand-supplied candidate facts."
+  },
+  "identifiability_controls": {
+    "probe_context": "held-out zero context; no direct outcome sample at probe",
+    "training_contexts": [[-1.0, 0.0], [1.0, 0.0], [0.0, -1.0], [0.0, 1.0]],
+    "reciprocal_action_effects": {
+      "a0_plus": {"0": 1.0, "1": -1.0},
+      "a1_plus": {"0": -1.0, "1": 1.0}
+    },
+    "cuts": ["prediction-action-binding-cut", "carrier-sign-flip", "all-zero-carrier", "output-cut", "candidate-port-swap"],
+    "reason": "zero held-out context isolates learned Action-effect consequences so source-level preference is not attenuated by a common context baseline; this qualifies only bounded action-effect composition, not context-general behavioral correctness"
+  },
+  "forbidden_shortcuts": [
+    "hand-supply candidate resource0 facts at the formal probe",
+    "select SG-57 donor by sign, magnitude, fitness, lineage or outcome",
+    "hard-code predicted sign or value sign to Action 0/1",
+    "read correct-Action/winner/fitness labels inside runtime",
+    "add comparator, Q/action-value, reward, new policy, new prediction owner or topology mechanism"
+  ]
+}

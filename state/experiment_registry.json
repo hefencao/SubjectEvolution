@@ -1,6 +1,6 @@
 {
   "format_version": 1,
-  "active_experiment_id": "PRED-SV0",
+  "active_experiment_id": "PRED-SV1",
   "next_experiment_ids": [],
   "experiments": [
     {
@@ -934,6 +934,65 @@
       "preregistration_protocol": "Fresh probe seeds 68901..68908 map one-to-one to the 8 frozen SG-57 sources. Every final carrier is retained equal-weighted. Reciprocal recodings a0_plus/a1_plus, output gate 6.0, sign-flip/zero/output-cut/port-swap controls, per-carrier owner gates and source-level probability margin >=0.1 are frozen. 8/8 sources required. Formal execution forbidden until canonical target freeze.",
       "target_path": "studies/d1z_subject_vm_prediction_selection_value_action_psv0_v1/target.json",
       "target_identity": "8b4396200c9fa245bee8fbd86fc4702ddad31fd7a629d663c4351dab91c06c64"
+    },
+    {
+      "id": "PRED-SV1",
+      "status": "DESIGN_ADMITTED_IMPLEMENTATION_PENDING",
+      "evidence_class": "DEVELOPMENT",
+      "source_doc": "docs/迭代/v0.193_PRED_SV1_学习候选后果到选择来源价值行为闭环.md",
+      "purpose": "Test whether an ordinarily learned pre-sample candidate resource0 consequence surface can feed frozen SG-57 selection-derived resource0 semantics and candidate-own existing Action routing under reciprocal learned Action-effect recoding, without hand-supplied candidate facts.",
+      "stop_conditions": [
+        "Stop if a shared runtime/config/storage/checkpoint/policy/prediction owner or comparator/winner/Q/utility mechanism is required.",
+        "Stop if formal probe candidate resource0 facts are hand-supplied rather than produced by existing learned candidate projection.",
+        "Stop if prediction action-binding learned-edge cut fails to collapse candidate difference and downstream preference.",
+        "Stop if any SG-57 final carrier is selected/dropped by sign, magnitude, fitness, lineage or outcome.",
+        "Stop if reciprocal learned Action-effect recoding fails to exchange preferred Action identity.",
+        "Stop if carrier-sign-flip/all-zero/output-cut/port-swap controls fail or genetic/knowledge owners change.",
+        "Even if positive, do not infer general value, context-general correctness, winner/Q/planning or TOPO-T0."
+      ],
+      "support_conditions": [
+        "Ordinary sampled-Action prediction training learns reciprocal Action effects from four nonzero contexts; held-out zero-context direct outcome samples are 0.",
+        "Pre-sample candidate projection predicts A0/A1 resource0 near reciprocal (+1,-1) or (-1,+1) at held-out zero context without writing source state.",
+        "Prediction action-binding learned-edge cut collapses candidate difference and whole-pop downstream preference.",
+        "Every assigned SG-57 source retains every final carrier equal-weighted; nonzero carrier preference follows carrier sign times learned candidate difference and zero carrier ties.",
+        "Reciprocal recoding exchanges source-level preferred Action; carrier sign flip reverses; all-zero/output-cut neutral; port-swap coordinate-only.",
+        "ParametricPolicy SubjectVM logits equal routed potentials; genetic/knowledge logits remain paired/zero and live state exact.",
+        "All 8/8 frozen SG-57 sources satisfy the gates."
+      ],
+      "discriminates_explanations": [
+        "HYP-PREDSV1-A-EXPOSURE",
+        "HYP-PREDSV1-B-OWNER",
+        "HYP-PREDSV1-C-VALUE",
+        "HYP-PREDSV1-D-SELECTION",
+        "HYP-PREDSV1-E-IDENTIFIABILITY"
+      ],
+      "new_mechanism": false,
+      "mechanism_admission": {
+        "mechanism_kind": "none-study-composition",
+        "status": "REUSE-LEARNED-PREDICTION-SELECTION-DERIVED-VALUE-ACTION-ROUTE",
+        "unexplained_observation_evidence_ids": [
+          "EVID-PRED-CF0-DEVELOPMENT",
+          "EVID-PRED-SV0-DEVELOPMENT"
+        ],
+        "existing_mechanisms_inadequate_reason": "No inadequacy is assumed. The unresolved observation is whether already-qualified learned candidate consequence projection composes with already-qualified bounded selection-derived value semantics and candidate-local routing when formal probe facts are not hand supplied."
+      },
+      "resource_policy": {
+        "parallel_workers_required": true,
+        "required_worker_flags": [
+          "--max-workers"
+        ]
+      },
+      "evidence_ids": [
+        "EVID-BIND-G0-DEVELOPMENT",
+        "EVID-PRED-CF0-DEVELOPMENT",
+        "EVID-SG57-FORMAL",
+        "EVID-PRED-SV0-DEVELOPMENT",
+        "EVID-PRED-SV1-OWNER-AUDIT"
+      ],
+      "stop_first_enforced": true,
+      "formal_evidence": false,
+      "runbook": "studies/d1z_subject_vm_prediction_learned_value_action_psv1_v1/LOCAL_RUN_COMMANDS.md",
+      "implementation_note": "Design admitted only; no formal target exists and no 690xx formal seed is authorized."
     }
   ]
 }
