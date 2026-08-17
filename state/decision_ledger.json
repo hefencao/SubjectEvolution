@@ -99,6 +99,17 @@
         "EVID-SG57-PSR-01C"
       ],
       "source_doc": "docs/results/SG57_PHYSICAL_SEED_REPLICATION_AUDIT.md"
+    },
+    {
+      "id": "DEC-GEN-CONTROL-ADMISSION",
+      "status": "ACTIVE",
+      "decision": "Admit only a study-local feature-factorized generalization comparison for GEN-CONTROL-01. Existing exact-context K3/latent routes are insufficient for the unseen-combination question; no SubjectVM/shared-runtime generalization owner is authorized.",
+      "evidence_ids": [
+        "EVID-G4-STATIC-RECODING-BOUNDARY",
+        "EVID-SG51-CROSS-RECODING-BOUNDARY",
+        "EVID-GEN-OWNER-AUDIT"
+      ],
+      "source_doc": "docs/迭代/v0.193_GEN_CONTROL_01_泛化学习对照.md"
     }
   ]
 }

@@ -103,14 +103,19 @@
     },
     {
       "id": "CAP-GENERALIZATION-LEARNING-CONTROL",
-      "status": "NOT_IMPLEMENTED_NEXT_CANDIDATE",
-      "claim": "Generalization learning as a later comparison/control after knowledge propagation.",
+      "status": "DEVELOPMENT_READY_EXPERIMENT_ONLY",
+      "claim": "A result-before bounded feature-factorized unseen-context generalization comparison is preregistered; no capability result yet.",
       "source_docs": [
-        "docs/迭代/v0.193_归因能力边界与预测泛化阶段分层.md"
+        "docs/迭代/v0.193_GEN_CONTROL_01_泛化学习对照.md"
       ],
-      "evidence_ids": [],
+      "evidence_ids": [
+        "EVID-GEN-OWNER-AUDIT"
+      ],
       "limits": [
-        "Next candidate after knowledge propagation control; mechanism/design not yet admitted or preregistered"
+        "Study-local comparison only",
+        "No result yet",
+        "No SubjectVM/shared-runtime generalization owner",
+        "No prediction/topology/selection claim"
       ]
     }
   ]

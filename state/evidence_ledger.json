@@ -102,6 +102,35 @@
         "studies/d1z_subject_vm_sg57_physical_seed_replication_psr01c_v1/final/execution.json"
       ],
       "result": "8/8 sources supported; 29/32 fresh-seed recoding cells fixture-healthy and 29/29 healthy cells retained positive exact weighted whole-pop edge/physical reweight. No fixture-healthy negative aggregate."
+    },
+    {
+      "id": "EVID-G4-STATIC-RECODING-BOUNDARY",
+      "experiment_id": null,
+      "class": "FORMAL_BOUNDARY",
+      "artifacts": [
+        "studies/d1z_subject_vm_value_action_context_generalization_g4_v1/final/sg11g4_assessment.json",
+        "docs/results/THOUGHT_EVENT_RESULTS.md"
+      ],
+      "result": "G4: 7/8 source forward/static Action-recoding learning qualified; mapping reversal adaptation 0/8."
+    },
+    {
+      "id": "EVID-SG51-CROSS-RECODING-BOUNDARY",
+      "experiment_id": null,
+      "class": "DEVELOPMENT_BOUNDARY",
+      "artifacts": [
+        "studies/d1z_subject_vm_original_attribution_cross_recoding_generalization_sg51_v1/frozen/development_report.json"
+      ],
+      "result": "SG-51: existing SG-38/44 learned edge state retained source effect but 0/2 development sources supported zero-shot cross-Action-recoding generalization."
+    },
+    {
+      "id": "EVID-GEN-OWNER-AUDIT",
+      "experiment_id": "GEN-CONTROL-01",
+      "class": "CONTRACT_AUDIT",
+      "artifacts": [
+        "studies/d1z_generalization_learning_control_gc01_v1/owner_audit.json",
+        "src/se/analysis/generalization_control_owner_audit.py"
+      ],
+      "result": "Existing K3 and latent knowledge policy routes both require exact context-key identity; experiment-only factorized comparison admitted without shared runtime/SubjectVM owner."
     }
   ]
 }

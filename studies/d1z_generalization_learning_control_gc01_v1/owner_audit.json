@@ -1,0 +1,19 @@
+{
+  "claim_boundary": "Owner audit only. It authorizes a bounded experiment-side factorized generalization comparison, not a production route, SubjectVM prediction owner, or topology mechanism.",
+  "comparison_side_mechanism_admission": "ADMITTED-EXPERIMENT-ONLY",
+  "existing_exact_context_k3_requires_identity": true,
+  "existing_latent_route_requires_context_identity": true,
+  "existing_mechanisms_inadequate_reason": "Both existing legacy knowledge policy builders filter by exact context-key identity; G4 qualifies learning under separate concrete recodings but not unseen-combination reuse, and SG-51 shows concrete learned edge state does not zero-shot cross-recoding transfer.",
+  "g4_forward_qualified_source_count": 7,
+  "g4_reversal_qualified_source_count": 0,
+  "g4_source_count": 8,
+  "g4_status": "QUALIFIED-STATIC-ACTION-RECODING-GENERALIZATION-REVERSAL-ADAPTATION-NOT-QUALIFIED",
+  "mechanism_kind": "generalization_route",
+  "new_subject_vm_owner_required_for_control": false,
+  "schema": "se-generalization-control-owner-audit-v1",
+  "sg51_cross_recoding_generalization_supported_source_count": 0,
+  "sg51_source_count": 2,
+  "sg51_status": "DEVELOPMENT-COMPLETE-EXISTING-NETWORK-CROSS-RECODING-BOUNDARY",
+  "shared_runtime_change_required_for_control": false,
+  "unseen_structurally_related_context_reuse_already_qualified": false
+}

@@ -26,12 +26,12 @@
     "state/decision_ledger.json",
     "state/evidence_ledger.json"
   ],
-  "active_research_line": "GENERALIZATION-CONTROL-CANDIDATE",
+  "active_research_line": "GENERALIZATION-CONTROL",
   "active_task": {
     "id": "GEN-CONTROL-01",
-    "type": "HYPOTHESIS_ONLY_CONTROL_DESIGN",
-    "status": "HYPOTHESIS_ONLY_NEXT",
-    "purpose": "Define stop-first, A-E explanation competition and mechanism admission for a generalization-learning comparison/control; do not implement a new route before admission."
+    "type": "DEVELOPMENT_CONTROL",
+    "status": "PREREGISTERED",
+    "purpose": "Run frozen feature-factorized unseen-context generalization comparison; do not expand shared runtime."
   },
   "active_experiment_id": "GEN-CONTROL-01",
   "next_experiment_ids": [],
