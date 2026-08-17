@@ -252,7 +252,7 @@
       "id": "EVID-PRED-CF0-FIRST-RUN-INVALID-SERIALIZATION",
       "experiment_id": "PRED-CF0",
       "class": "INVALID_DEVELOPMENT_EXECUTION_SERIALIZATION",
-      "preregistration_commit": "73501927c10698e01f7f76ca55e837f9aa72093e",
+      "preregistration_commit": "4d66190bf069c692330fcad9ee52818071c3c2e3",
       "artifacts": [
         "docs/results/PRED_CF0_CANDIDATE_PROJECTION_INVALID_SERIALIZATION_RUN.md"
       ],
@@ -262,7 +262,7 @@
       "id": "EVID-PRED-CF0-T22A9-NOT-QUALIFIED",
       "experiment_id": "PRED-CF0",
       "class": "DEVELOPMENT_NOT_QUALIFIED_GATE_SEMANTIC_MISMATCH",
-      "preregistration_commit": "c1e11c01aff58d1cbc03bf2dc0992b4c0dad358e",
+      "preregistration_commit": "31bf8eebac67cee297e19609567d6a85b72bcd15",
       "artifacts": [
         "docs/results/PRED_CF0_CANDIDATE_PROJECTION_TARGET_22A9_NOT_QUALIFIED.md",
         "studies/d1z_subject_vm_prediction_candidate_projection_pcf0_v1/frozen_not_qualified_target_22a9cf7c/development_report.json",
@@ -279,6 +279,18 @@
         "docs/迭代/v0.193_PRED_CF0_采样前中性候选后果投影.md"
       ],
       "result": "A-E review localizes target 22a9cf7c 0/8 to E-identifiability: retained settled error_valid lifecycle was mistaken for projection-created state. All candidate numeric/mask/permutation/no-write/Action-isolation/cut controls passed. Admit observer-only replacement with fresh seeds; no runtime mechanism change."
+    },
+    {
+      "id": "EVID-PRED-CF0-DEVELOPMENT",
+      "experiment_id": "PRED-CF0",
+      "class": "DEVELOPMENT",
+      "preregistration_commit": "a8e66eea71459b472fe56cdf568b956a32172bef",
+      "artifacts": [
+        "docs/results/PRED_CF0_PRE_SAMPLE_CANDIDATE_PROJECTION_DEVELOPMENT.md",
+        "studies/d1z_subject_vm_prediction_candidate_projection_pcf0_v1/frozen/development_report.json",
+        "studies/d1z_subject_vm_prediction_candidate_projection_pcf0_v1/frozen/independent_assessment.json"
+      ],
+      "result": "Fresh replacement target 8ad34bc6e612578bd37e7e17a2b2da29ac20ccb48f675011b442b14aa537bf87 supported 8/8; independent assessor all_gates=true. max trained-weight error 5.960464477539063e-08, max heldout candidate error 1.7881393432617188e-07, slot permutation diff 0; mask/read-only/no-new-lifecycle/Action-isolation/candidate-disabled/heldout-zero-sample gates all pass."
     }
   ]
 }

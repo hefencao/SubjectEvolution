@@ -545,7 +545,7 @@
     },
     {
       "id": "PRED-CF0",
-      "status": "PREREGISTERED_FRESH_SEEDS_NOT_RUN",
+      "status": "COMPLETE_DEVELOPMENT_SUPPORTED",
       "evidence_class": "DEVELOPMENT",
       "source_doc": "docs/迭代/v0.193_PRED_CF0_采样前中性候选后果投影.md",
       "purpose": "Qualify only pre-sample read-only multi-candidate neutral Objective-Fact projection from the existing fixed-topology P1/PRED-G0/BIND prediction representation; do not add candidate value/comparison or Action routing.",
@@ -592,7 +592,8 @@
         "EVID-PRED-CF0-IMPLEMENTATION",
         "EVID-PRED-CF0-FIRST-RUN-INVALID-SERIALIZATION",
         "EVID-PRED-CF0-T22A9-NOT-QUALIFIED",
-        "EVID-PRED-CF0-GATE-SEMANTIC-REVIEW"
+        "EVID-PRED-CF0-GATE-SEMANTIC-REVIEW",
+        "EVID-PRED-CF0-DEVELOPMENT"
       ],
       "stop_first_enforced": true,
       "formal_evidence": false,
@@ -625,7 +626,7 @@
       "target_identity": "8ad34bc6e612578bd37e7e17a2b2da29ac20ccb48f675011b442b14aa537bf87",
       "replacement_target_required": false,
       "invalid_target_identity": "22a9cf7c01aaa4f4230bb9fc42fbc3bc75e6835c9937dfbd5a1306fafea8321e",
-      "result_summary": "Fresh-seed observer replacement target 8ad34bc6e612578bd37e7e17a2b2da29ac20ccb48f675011b442b14aa537bf87 frozen after target 22a9cf7c... 0/8 gate-semantic nonqualification. Uses 68201..68208; relation, training budget, heldout zero-exposure, numeric thresholds and all non-observer controls unchanged. No fresh replacement seed has run yet.",
+      "result_summary": "Fresh target 8ad34bc6e612578bd37e7e17a2b2da29ac20ccb48f675011b442b14aa537bf87 supported 8/8; independent assessor all_gates=true. max learned-weight error 5.960e-08, heldout candidate error 1.788e-07, slot diff 0; mask/read-only/no-new-lifecycle/Action-isolation/cut/zero-heldout gates all pass. 22a9cf7c remains 0/8 NOT-QUALIFIED; a00292c3 remains execution-invalid.",
       "supersedes_target_identity": "22a9cf7c01aaa4f4230bb9fc42fbc3bc75e6835c9937dfbd5a1306fafea8321e"
     }
   ]

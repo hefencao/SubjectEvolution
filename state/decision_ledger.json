@@ -345,6 +345,17 @@
         "EVID-PRED-CF0-GATE-SEMANTIC-REVIEW"
       ],
       "source_doc": "studies/d1z_subject_vm_prediction_candidate_projection_pcf0_v1/target.json"
+    },
+    {
+      "id": "DEC-PRED-CF0-DEVELOPMENT",
+      "status": "CONFIRMED",
+      "decision": "Qualify fresh replacement PRED-CF0 target 8ad34bc6e612578bd37e7e17a2b2da29ac20ccb48f675011b442b14aa537bf87 only as a fixed-topology read-only pre-sample feasible-Action x neutral Objective-Fact consequence projection over existing learned prediction representation. Preserve target 22a9cf7c as 0/8 NOT-QUALIFIED and a00292c3 as execution-invalid. Do not infer candidate value/ranking, prediction-driven control, planning, topology, selection/evolution, or open-ended generalization; next=[] and TOPO-T0 remains blocked pending a new state-first review.",
+      "evidence_ids": [
+        "EVID-PRED-CF0-DEVELOPMENT",
+        "EVID-PRED-CF0-T22A9-NOT-QUALIFIED",
+        "EVID-PRED-CF0-FIRST-RUN-INVALID-SERIALIZATION"
+      ],
+      "source_doc": "docs/results/PRED_CF0_PRE_SAMPLE_CANDIDATE_PROJECTION_DEVELOPMENT.md"
     }
   ]
 }

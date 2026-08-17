@@ -30,8 +30,8 @@
   "active_task": {
     "id": "PRED-CF0",
     "type": "DEVELOPMENT_COMPONENT",
-    "status": "PREREGISTERED_FRESH_SEEDS_NOT_RUN",
-    "purpose": "PRED-CF0 fresh-seed replacement target 8ad34bc6... supersedes frozen nonqualified 22a9cf7c... after E-identifiability observer repair. Use 68201..68208; relation/training/heldout zero-exposure/thresholds/controls unchanged. Comparison/control and TOPO-T0 remain blocked."
+    "status": "COMPLETE_DEVELOPMENT_SUPPORTED",
+    "purpose": "PRED-CF0 fresh replacement target 8ad34bc6... is DEVELOPMENT-SUPPORTED 8/8 for read-only pre-sample neutral candidate consequence projection. No value/ranking/Action control/planning/topology claim. next=[]; TOPO-T0 remains blocked pending a new state-first review."
   },
   "active_experiment_id": "PRED-CF0",
   "next_experiment_ids": [],

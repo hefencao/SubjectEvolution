@@ -204,6 +204,27 @@
         "No planning, topology, selection/evolution, or open-ended generalization claim",
         "TOPO-T0 remains blocked pending a separate fixed-topology insufficiency observation"
       ]
+    },
+    {
+      "id": "CAP-PRED-CF0-PRE-SAMPLE-CANDIDATE-PROJECTION",
+      "status": "DEVELOPMENT_SUPPORTED_FIXED_TOPOLOGY_READ_ONLY",
+      "claim": "The unified Subject Graph can project a canonical feasible-Action x neutral Objective-Fact candidate consequence surface before ordinary Action sampling by reusing existing fixed-topology Action-conditioned prediction representation, without commitment, learning write, value interpretation, ranking, or Action control.",
+      "source_docs": [
+        "docs/results/PRED_CF0_PRE_SAMPLE_CANDIDATE_PROJECTION_DEVELOPMENT.md",
+        "docs/迭代/v0.193_PRED_CF0_采样前中性候选后果投影.md"
+      ],
+      "evidence_ids": [
+        "EVID-PRED-CF0-DEVELOPMENT",
+        "EVID-PRED-CF0-T22A9-NOT-QUALIFIED"
+      ],
+      "limits": [
+        "Read-only fixed-topology two-feature/two-Action controlled assay only",
+        "No Action value/reward/preference or candidate ranking",
+        "No prediction-driven Action logits/sampler/control",
+        "No planning/multistep rollout",
+        "No topology/selection/evolution or nonlinear/open-ended generalization claim",
+        "TOPO-T0 remains blocked pending separate fixed-topology insufficiency observation"
+      ]
     }
   ]
 }
