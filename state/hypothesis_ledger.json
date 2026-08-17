@@ -364,6 +364,58 @@
           ]
         }
       ]
+    },
+    {
+      "issue_id": "ISSUE-BIND-G0",
+      "status": "DESIGN_ADMITTED",
+      "question": "Can the fixed-topology unified Subject Graph separate reusable neutral consequence representation from sampled-Action effect binding so target recoding can be recalibrated from ordinary immediate Objective-Fact outcomes with lower sample cost than scratch?",
+      "competing_explanations": [
+        {
+          "id": "HYP-BINDG0-A-EXPOSURE",
+          "class": "A_signal_exposure_insufficient",
+          "status": "OPEN_CONTROLLED_EQUAL_EXPOSURE",
+          "statement": "Any transfer advantage must survive identical frozen target calibration exposure for transfer and scratch.",
+          "evidence_ids": [
+            "EVID-SG51-CROSS-RECODING-BOUNDARY"
+          ]
+        },
+        {
+          "id": "HYP-BINDG0-B-OWNER",
+          "class": "B_owner_missing",
+          "status": "SUPPORTED_BY_RUNTIME_AUDIT",
+          "statement": "Neutral prediction exists but no post-sample/pre-consequence sampled-Action-conditioned prediction route exists; SG-51 shows the need to separate reusable consequence content from concrete Action binding.",
+          "evidence_ids": [
+            "EVID-SG51-CROSS-RECODING-BOUNDARY",
+            "EVID-PRED-P1-DEVELOPMENT",
+            "EVID-PRED-G0-DEVELOPMENT"
+          ]
+        },
+        {
+          "id": "HYP-BINDG0-C-VALUE",
+          "class": "C_value_system_absent",
+          "status": "NEUTRALIZED_VALUE_FREE_OBJECTIVE_FACT",
+          "statement": "The component predicts Objective-Fact and must not require preference/reward semantics.",
+          "evidence_ids": [
+            "EVID-PRED-P1-DEVELOPMENT"
+          ]
+        },
+        {
+          "id": "HYP-BINDG0-D-SELECTION",
+          "class": "D_selection_pressure_insufficient",
+          "status": "NOT_APPLICABLE_COMPONENT",
+          "statement": "BIND-G0 is a fixed-topology non-evolutionary development; selection/topology rescue is forbidden.",
+          "evidence_ids": []
+        },
+        {
+          "id": "HYP-BINDG0-E-IDENTIFIABILITY",
+          "class": "E_task_not_identifiable",
+          "status": "OPEN_WITH_RECODING_AND_CUT_CONTROLS",
+          "statement": "Reversed Action recoding, source-binding-copy negative, binding-write-cut, representation-cut and equal-exposure transfer-vs-scratch are required to distinguish representation reuse from target leakage or old mapping copy.",
+          "evidence_ids": [
+            "EVID-SG51-CROSS-RECODING-BOUNDARY"
+          ]
+        }
+      ]
     }
   ],
   "mechanism_proposals": [
@@ -403,6 +455,20 @@
       ],
       "existing_mechanisms_inadequate_reason": "KNOW/GEN controls are comparison routes; SubjectVM still has no production prediction readout/commitment/error owner after P0. P1 is limited to that missing owner.",
       "note": "P1 owner/lifecycle is development-supported. This does not authorize PRED-G0 or TOPO-T0; next mechanism admission requires a separate state-first review."
+    },
+    {
+      "id": "MECH-BIND-G0",
+      "status": "ADMITTED_FIXED_TOPOLOGY_ROUTE_ONLY",
+      "mechanism_kind": "route",
+      "statement": "Extend the existing P1 prediction commitment with an optional post-sample/pre-consequence Action-conditioned direct-edge route, reusing node_output_port as Action identity and ordinary edge learned deltas as binding parameters; do not create a second binding network/table.",
+      "unexplained_observation_evidence_ids": [
+        "EVID-SG51-CROSS-RECODING-BOUNDARY",
+        "EVID-PRED-P1-DEVELOPMENT",
+        "EVID-PRED-G0-DEVELOPMENT"
+      ],
+      "existing_mechanisms_inadequate_reason": "Existing prediction commitment is Action-neutral and cannot know the actual sampled Action before consequence; realized action_ids arrive too late and sampled-policy eligibility has a different feedback-plasticity owner.",
+      "next_experiment_id": "BIND-G0",
+      "note": "TOPO-T0 remains blocked. First qualify fixed-topology informed binding transfer."
     }
   ],
   "mechanism_admission_rule": {

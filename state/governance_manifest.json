@@ -26,14 +26,14 @@
     "state/decision_ledger.json",
     "state/evidence_ledger.json"
   ],
-  "active_research_line": "PREDICTION-G0-COMPLETE-NEXT-REVIEW",
+  "active_research_line": "BIND-G0-ACTION-EFFECT-TRANSFER-DESIGN",
   "active_task": {
-    "id": "PRED-G0",
+    "id": "BIND-G0",
     "type": "DEVELOPMENT_COMPONENT",
-    "status": "COMPLETE_DEVELOPMENT_SUPPORTED",
-    "purpose": "Freeze controlled fixed-topology production feature-conditioned Objective-Fact generalization; require a separate state-first review before any topology experiment."
+    "status": "DESIGN_ADMITTED",
+    "purpose": "Restore the original informed Action-effect binding transfer stage after recognizing that frozen PRED-G0 is an auxiliary fixed-topology feature-generalization component rather than closure of the original G0 authority."
   },
-  "active_experiment_id": "PRED-G0",
+  "active_experiment_id": "BIND-G0",
   "next_experiment_ids": [],
   "hard_blocks": [
     "TOPO-T0"

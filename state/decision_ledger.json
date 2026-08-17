@@ -171,6 +171,17 @@
         "EVID-PRED-G0-DEVELOPMENT"
       ],
       "source_doc": "docs/results/PRED_G0_FIXED_TOPOLOGY_FEATURE_GENERALIZATION_DEVELOPMENT.md"
+    },
+    {
+      "id": "DEC-POST-PREDG0-STAGE-REALIGNMENT",
+      "status": "CONFIRMED_DESIGN_ADMISSION",
+      "decision": "Retain frozen PRED-G0 as an auxiliary fixed-topology two-feature feature-generalization result, but do not treat it as closure of the original G0 authority. Restore the original informed Action-effect binding transfer question under new ID BIND-G0; admit only a fixed-topology sampled-Action-conditioned prediction route and keep TOPO-T0 blocked.",
+      "evidence_ids": [
+        "EVID-SG51-CROSS-RECODING-BOUNDARY",
+        "EVID-PRED-P1-DEVELOPMENT",
+        "EVID-PRED-G0-DEVELOPMENT"
+      ],
+      "source_doc": "docs/迭代/v0.193_BIND_G0_ActionEffectBindingTransfer.md"
     }
   ]
 }
