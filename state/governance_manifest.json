@@ -26,17 +26,17 @@
     "state/decision_ledger.json",
     "state/evidence_ledger.json"
   ],
-  "active_research_line": "CONTROL-COMPARISON-SEQUENCE-COMPLETE",
+  "active_research_line": "PREDICTION-P1-FIXED-TOPOLOGY",
   "active_task": {
-    "id": "GEN-CONTROL-01",
-    "type": "DEVELOPMENT_CONTROL_COMPLETE",
-    "status": "COMPLETE_DEVELOPMENT_SUPPORTED",
-    "purpose": "Knowledge-propagation and factorized-generalization controls are complete; perform state-first review before unblocking P1/T0."
+    "id": "PRED-P1",
+    "type": "DEVELOPMENT_COMPONENT",
+    "status": "PREREGISTERED",
+    "purpose": "Implement and test the P0-authorized default-disabled, value-free fixed-topology Objective-Fact prediction readout/commitment/error owner; do not start G0/T0."
   },
-  "active_experiment_id": "GEN-CONTROL-01",
+  "active_experiment_id": "PRED-P1",
   "next_experiment_ids": [],
   "hard_blocks": [
-    "PRED-P1",
+    "PRED-G0",
     "TOPO-T0"
   ],
   "handoff_required_tokens": [

@@ -14,9 +14,11 @@ def test_p0_storage_audit_reuses_dynamic_state_without_inheriting_acquired_conte
     assert audit["learned_edge_delta_inherited_at_birth"] is False
 
 
-def test_p0_storage_audit_identifies_missing_prediction_owner_instead_of_reusing_other_ports():
+def test_p0_storage_audit_detects_p1_prediction_port_without_reusing_other_ports():
     audit = audit_prediction_p0_storage()
-    assert audit["explicit_prediction_port_present"] is False
+    # P0 is a historical frozen contract; the live storage audit now observes
+    # the explicit P1 structural readout while commitment/error remain dynamic sidecar owners.
+    assert audit["explicit_prediction_port_present"] is True
     assert audit["explicit_prediction_commitment_present"] is False
     assert audit["explicit_prediction_error_owner_present"] is False
     assert audit["action_output_port_must_not_be_reused"] is True

@@ -1,6 +1,6 @@
 {
   "format_version": 1,
-  "active_experiment_id": "GEN-CONTROL-01",
+  "active_experiment_id": "PRED-P1",
   "next_experiment_ids": [],
   "experiments": [
     {
@@ -294,6 +294,57 @@
       "formal_evidence": false,
       "supersedes_experiment_id": "SG57-PSR-01",
       "result_summary": "8/8 sources supported across two fresh physical seeds/source; 29/32 recoding cells fixture-healthy and all 29 healthy cells retained positive exact weighted whole-pop edge/physical aggregate; no healthy negative cell."
+    },
+    {
+      "id": "PRED-P1",
+      "status": "PREREGISTERED",
+      "evidence_class": "DEVELOPMENT",
+      "source_doc": "docs/迭代/v0.193_P1_固定拓扑客观后果预测组件.md",
+      "target_path": "studies/d1z_subject_vm_prediction_p1_v1/target.json",
+      "target_identity": "963bd29d2013d1eb6b16dd7fa77264d744b6dca1e78d0e964d74881129047599",
+      "purpose": "Qualify the minimal fixed-topology, value-free Objective-Fact prediction projection/commitment/error lifecycle in the unified Subject Graph without Action ownership.",
+      "stop_conditions": [
+        "Stop P1 if enabling the prediction readout changes Action potentials in the isolated fixture or allows a prediction node to own Action/value output.",
+        "Stop P1 if realized-minus-predicted error loses Objective-Fact coordinate identity or a mapped-node update depends on an unrelated coordinate.",
+        "Stop P1 if write-cut changes learned prediction state or if birth inherits acquired prediction content/pending commitment/error.",
+        "Stop P1 if intact repeated settlement does not reduce both mapped-coordinate absolute errors below 1% of their pre-training values in all frozen seeds."
+      ],
+      "support_conditions": [
+        "All 8 seeds preserve exact-zero Action potentials before and after training in all arms.",
+        "All intact records reduce resource0 and internal2 prediction absolute error to <1% of pre-training error after 16 settlements.",
+        "All write-cut records keep learned prediction deltas exact zero and retain pre-training target error.",
+        "All port-cut records keep prediction projection and learned deltas exact zero.",
+        "Coordinate audit preserves resource0/internal2/energy-cost residual identity with no cross-coordinate write.",
+        "Unit/lifecycle gates verify structural birth inheritance, acquired-content reset, and pending commitment/error checkpoint+clone identity."
+      ],
+      "discriminates_explanations": [
+        "HYP-P1-A-EXPOSURE",
+        "HYP-P1-B-OWNER",
+        "HYP-P1-E-IDENTIFIABILITY"
+      ],
+      "new_mechanism": true,
+      "mechanism_admission": {
+        "mechanism_kind": "prediction_owner",
+        "status": "ADMITTED-FIXED-TOPOLOGY-P1-ONLY",
+        "unexplained_observation_evidence_ids": [
+          "EVID-P0-STORAGE-AUDIT",
+          "EVID-SG51-CROSS-RECODING-BOUNDARY",
+          "EVID-GEN-CONTROL-01-DEVELOPMENT"
+        ],
+        "existing_mechanisms_inadequate_reason": "After KNOW/GEN controls, SubjectVM still lacks an explicit neutral prediction readout, a pre-consequence commitment owner, and coordinate-preserving prediction-error settlement. Exact-context knowledge and study-local factorization do not own this production lifecycle."
+      },
+      "resource_policy": {
+        "parallel_workers_required": true,
+        "required_worker_flags": [
+          "--max-workers"
+        ]
+      },
+      "runbook": "studies/d1z_subject_vm_prediction_p1_v1/LOCAL_RUN_COMMANDS.md",
+      "evidence_ids": [
+        "EVID-P0-STORAGE-AUDIT"
+      ],
+      "stop_first_enforced": true,
+      "formal_evidence": false
     }
   ]
 }
