@@ -318,6 +318,18 @@
         "docs/迭代/v0.193_PRED_CI0_候选后果图内解释桥.md"
       ],
       "result": "Post-PRED-CF0 audit finds graph-owned value/context computation already exists (SG-14/SG-31), but no legal pre-sample route evaluates candidate Objective-Facts without mislabeling them as realized feedback. Admit only an isolated read-only route; no comparator/value table/Action selector/topology."
+    },
+    {
+      "id": "EVID-PRED-CI0-IMPLEMENTATION",
+      "experiment_id": "PRED-CI0",
+      "class": "IMPLEMENTATION_AUDIT",
+      "artifacts": [
+        "src/se/subject_vm/candidate_interpretation.py",
+        "src/se/subject_vm/runtime.py",
+        "tests/test_subject_vm_prediction_candidate_interpretation.py",
+        "docs/迭代/v0.193_PRED_CI0_候选后果图内解释桥.md"
+      ],
+      "result": "Default-disabled composition of existing candidate projection + feedback ingress + graph-owned modulation now evaluates each feasible candidate on an isolated storage clone. Action-one-hot coordinates stay zero; live storage/prediction snapshots are byte-exact; fact-route and modulation-gate cuts collapse interpretation; no config/storage/checkpoint/parameter owner was added. Focused compatibility 67/67 passed. This is implementation evidence only, not development support."
     }
   ]
 }

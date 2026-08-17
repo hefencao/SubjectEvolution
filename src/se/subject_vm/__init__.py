@@ -45,6 +45,10 @@ from .binding import (
     bind_modulation_targets,
     snapshot_pre_activation_target_candidates,
 )
+from .candidate_interpretation import (
+    SubjectVMCandidateInterpretationBatch,
+    interpret_candidate_consequences,
+)
 from .association import (
     SubjectVMDelayedAssociationCandidate,
     select_delayed_association_candidate,
@@ -552,6 +556,8 @@ __all__ = [
     "SubjectVMUpdateSafetyProposal",
     "SubjectVMTargetBindingProposal",
     "SubjectVMTargetCandidateBatch",
+    "SubjectVMCandidateInterpretationBatch",
+    "interpret_candidate_consequences",
     "SubjectVMTraceConfig",
     "SubjectVMTraceStorage",
     "THOUGHT_EVENT_ARENA_SCHEMA",
