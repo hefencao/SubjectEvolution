@@ -1,0 +1,49 @@
+{
+  "schema": "se-pred-sv0-owner-audit-v1",
+  "stage": "PRED-SV0",
+  "status": "DESIGN-ADMITTED-EXISTING-MECHANISM-COMPOSITION",
+  "question": "Can frozen SG-57 selection-derived hereditary resource0 value carriers make candidate-local existing Action routing selection-consistent without any study-side sign-to-Action lookup?",
+  "existing_owners": {
+    "selection_derived_value_semantics": {
+      "owner": "ordinary lifecycle selection over graph-owned resource0 node_modulation_gate",
+      "evidence": [
+        "EVID-SG14-GRAPH-OWNED-VALUE-READOUT",
+        "EVID-SG57-FORMAL",
+        "EVID-SG57-PSR-01C"
+      ],
+      "fixture": "studies/d1z_subject_vm_sg57_physical_seed_replication_psr01_v1/frozen/sg57_final_population_carriers.json",
+      "anti_cherrypick": "every final-alive carrier from every frozen SG-57 source is retained; no sign/magnitude/fitness/lineage selection"
+    },
+    "candidate_interpretation": {
+      "owner": "existing graph-owned modulation readout on isolated candidate clones",
+      "evidence": ["EVID-PRED-CI0-DEVELOPMENT"]
+    },
+    "action_route": {
+      "owner": "existing node_output_port/gate -> SubjectVM action_potentials -> ParametricPolicy residual/sampler",
+      "evidence": ["EVID-PRED-AR0-DEVELOPMENT"]
+    }
+  },
+  "known_absences_and_limits": [
+    "SG-31 qualifies only context-value candidate-space reachability, not evolved context-value semantics.",
+    "SG-32 is NOT-QUALIFIED for context-value selection identifiability and SG-35 remains HOLD; PRED-SV0 therefore uses only the bounded SG-57 resource0 semantic carrier.",
+    "No full evolved Subject Graph donor snapshot is available from SG-14/57; only the already-qualified hereditary resource0 modulation scalar is authorized for composition.",
+    "No comparator, winner, utility/Q, reward scalar, new policy owner or topology mechanism is admitted."
+  ],
+  "admission": {
+    "new_mechanism": false,
+    "mechanism_kind": "none-study-composition",
+    "unexplained_observation_evidence_ids": [
+      "EVID-PRED-AR0-DEVELOPMENT",
+      "EVID-SG57-FORMAL"
+    ],
+    "existing_mechanisms_inadequate_reason": "No missing mechanism is assumed. The unresolved observation is semantic composition: AR0 reaches Action but has no qualified value meaning, while SG-57 supplies bounded selection-derived resource0 value sign. PRED-SV0 tests whether these already-qualified owners compose without a hard-coded sign-to-Action mapping."
+  },
+  "forbidden_shortcuts": [
+    "select a donor by sign, magnitude, fitness, lineage or physical outcome",
+    "hard-code positive relation/value sign to Action 0 or Action 1",
+    "send a correct-Action label, winner label or observer preference into runtime",
+    "drop zero or negative carriers from the frozen whole population",
+    "reinterpret Objective-Fact resource0 as intrinsically good/bad",
+    "add comparator/winner/Q/utility/new policy/topology owner"
+  ]
+}

@@ -531,6 +531,16 @@
         "studies/d1z_subject_vm_prediction_relation_action_routing_par0_v1/frozen/raw/seed_68808.json"
       ],
       "result": "Replacement target f7452fa0 on fresh seeds 68801..68808: assembler 8/8 mechanism-supported, sampled manifestation 8/8 (gate >=7/8), independent raw assessor all_gates=true. Same-input relation-edge sign flip and output-gate sign flip independently reverse routed residual; output-gate/port cuts exact-null; port swap moves only route coordinate; ParametricPolicy subject_vm logits equal routed potentials; genetic/knowledge logits and categorical random key/draw are paired exact; source live state exact. First target 3652bdc1 remains AUDIT-INVALID."
+    },
+    {
+      "id": "EVID-PRED-SV0-OWNER-AUDIT",
+      "experiment_id": "PRED-SV0",
+      "class": "OWNER_AUDIT",
+      "artifacts": [
+        "studies/d1z_subject_vm_prediction_selection_value_action_psv0_v1/owner_audit.json",
+        "docs/迭代/v0.193_PRED_SV0_选择来源价值到候选Action偏好.md"
+      ],
+      "result": "Post-AR0 audit: no new comparator/value/action owner is admitted. SG-31/32/35 do not qualify general evolved context-value, but SG-57 formally supplies bounded whole-population selection-derived hereditary resource0 sign carriers. PRED-SV0 may only compose every frozen carrier with existing candidate interpretation and candidate-local Action routing under reciprocal recoding; no sign-to-Action lookup or donor cherry-pick."
     }
   ]
 }

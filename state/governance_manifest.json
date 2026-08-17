@@ -26,14 +26,14 @@
     "state/decision_ledger.json",
     "state/evidence_ledger.json"
   ],
-  "active_research_line": "POST-PRED-AR0-STATE-FIRST-REVIEW",
+  "active_research_line": "PRED-SV0-SELECTION-DERIVED-VALUE-COMPOSITION",
   "active_task": {
-    "id": "PRED-AR0",
+    "id": "PRED-SV0",
     "type": "DEVELOPMENT_COMPONENT",
-    "status": "COMPLETE_DEVELOPMENT_SUPPORTED",
-    "purpose": "PRED-AR0 is closed bounded development. No next experiment is preauthorized; state-first review is required before any new work."
+    "status": "DESIGN_ADMITTED_IMPLEMENTATION_PENDING",
+    "purpose": "Test bounded composition from frozen SG-57 selection-derived resource0 value carriers through existing candidate interpretation into each candidate own existing Action route, without sign-to-Action lookup or a new owner."
   },
-  "active_experiment_id": "PRED-AR0",
+  "active_experiment_id": "PRED-SV0",
   "next_experiment_ids": [],
   "hard_blocks": [
     "TOPO-T0"

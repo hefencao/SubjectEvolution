@@ -1,6 +1,6 @@
 {
   "format_version": 1,
-  "active_experiment_id": "PRED-AR0",
+  "active_experiment_id": "PRED-SV0",
   "next_experiment_ids": [],
   "experiments": [
     {
@@ -867,6 +867,65 @@
       "preregistration_protocol": "Replacement: 8 frozen fresh seeds 68801..68808; same six route arms, output gate 6.0, exact residual/logit/cut/port-swap/random-key/live-state gates and >=7/8 secondary sampled manifestation; only assessor serialization repaired from audit-invalid first attempt.",
       "target_path": "studies/d1z_subject_vm_prediction_relation_action_routing_par0_v1/target.json",
       "target_identity": "f7452fa0b8243760c709972b9b4c0450103de37a959621097eb53bf54019b636"
+    },
+    {
+      "id": "PRED-SV0",
+      "status": "DESIGN_ADMITTED_IMPLEMENTATION_PENDING",
+      "evidence_class": "DEVELOPMENT",
+      "source_doc": "docs/迭代/v0.193_PRED_SV0_选择来源价值到候选Action偏好.md",
+      "purpose": "Test whether frozen SG-57 whole-population hereditary resource0 value carriers can make existing candidate-local graph interpretation/output routing produce selection-consistent Action probability preference under reciprocal Action recoding, without any sign-to-Action lookup.",
+      "stop_conditions": [
+        "Stop if a shared runtime/config/storage/checkpoint/policy owner or comparator/winner/Q/utility mechanism is required.",
+        "Stop if any SG-57 carrier is selected or dropped by sign, magnitude, fitness, lineage or physical outcome; every frozen final-population carrier is required.",
+        "Stop if correct-Action/winner/fitness/observer answer enters runtime or probe.",
+        "Stop if reciprocal Action recoding fails to exchange preference identity.",
+        "Stop if zero carrier is not exact-neutral or carrier-sign-flip fails to reverse source-level preference.",
+        "Stop if candidate-local port cut is non-null or port identity control does not move only the candidate residual coordinate.",
+        "Stop if paired genetic/knowledge logits differ or source/live state changes.",
+        "Even if positive, do not infer general value, winner/Q/planning or open TOPO-T0."
+      ],
+      "support_conditions": [
+        "Every frozen SG-57 source uses every final-alive carrier with manifest counts unchanged.",
+        "Per nonzero carrier Action-logit ordering follows carrier_gate times the reciprocal candidate resource0 consequence difference; zero carrier is exact tie.",
+        "Reciprocal Action recoding swaps the preferred Action identity rather than preserving an Action label.",
+        "Whole-population source aggregate follows the frozen SG-57 resource0 sign composition; all-carrier sign flip reverses it and all-zero control is exact-neutral.",
+        "Candidate-local port cut is exact-null and port identity swap moves only the candidate residual coordinate.",
+        "ParametricPolicy SubjectVM logits equal routed potentials; genetic/knowledge logits are paired exact and policy probability ordering matches residual ordering.",
+        "Source fixture/live state remains exact and no shared owner is added."
+      ],
+      "discriminates_explanations": [
+        "HYP-PREDSV-A-EXPOSURE",
+        "HYP-PREDSV-B-OWNER",
+        "HYP-PREDSV-C-VALUE",
+        "HYP-PREDSV-D-SELECTION",
+        "HYP-PREDSV-E-IDENTIFIABILITY"
+      ],
+      "new_mechanism": false,
+      "mechanism_admission": {
+        "mechanism_kind": "none-study-composition",
+        "status": "REUSE-EXISTING-SELECTION-DERIVED-VALUE-AND-ACTION-ROUTE",
+        "unexplained_observation_evidence_ids": [
+          "EVID-PRED-AR0-DEVELOPMENT",
+          "EVID-SG57-FORMAL"
+        ],
+        "existing_mechanisms_inadequate_reason": "No inadequacy is assumed. AR0 has causal reach but no value meaning; SG-57 supplies bounded selection-derived resource0 value sign. PRED-SV0 tests only whether already-qualified owners compose without a hard-coded sign-to-Action mapping."
+      },
+      "resource_policy": {
+        "parallel_workers_required": true,
+        "required_worker_flags": [
+          "--max-workers"
+        ]
+      },
+      "evidence_ids": [
+        "EVID-SG14-GRAPH-OWNED-VALUE-READOUT",
+        "EVID-SG57-FORMAL",
+        "EVID-PRED-CI0-DEVELOPMENT",
+        "EVID-PRED-AR0-DEVELOPMENT",
+        "EVID-PRED-SV0-OWNER-AUDIT"
+      ],
+      "stop_first_enforced": true,
+      "formal_evidence": false,
+      "runbook": "studies/d1z_subject_vm_prediction_selection_value_action_psv0_v1/LOCAL_RUN_COMMANDS.md"
     }
   ]
 }
