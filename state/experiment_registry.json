@@ -545,7 +545,7 @@
     },
     {
       "id": "PRED-CF0",
-      "status": "REPLACEMENT_OBSERVER_ADMITTED_NOT_PREREGISTERED",
+      "status": "PREREGISTERED_FRESH_SEEDS_NOT_RUN",
       "evidence_class": "DEVELOPMENT",
       "source_doc": "docs/迭代/v0.193_PRED_CF0_采样前中性候选后果投影.md",
       "purpose": "Qualify only pre-sample read-only multi-candidate neutral Objective-Fact projection from the existing fixed-topology P1/PRED-G0/BIND prediction representation; do not add candidate value/comparison or Action routing.",
@@ -622,11 +622,11 @@
       },
       "runbook": "studies/d1z_subject_vm_prediction_candidate_projection_pcf0_v1/LOCAL_RUN_COMMANDS.md",
       "target_path": "studies/d1z_subject_vm_prediction_candidate_projection_pcf0_v1/target.json",
-      "target_identity": "22a9cf7c01aaa4f4230bb9fc42fbc3bc75e6835c9937dfbd5a1306fafea8321e",
-      "replacement_target_required": true,
+      "target_identity": "8ad34bc6e612578bd37e7e17a2b2da29ac20ccb48f675011b442b14aa537bf87",
+      "replacement_target_required": false,
       "invalid_target_identity": "22a9cf7c01aaa4f4230bb9fc42fbc3bc75e6835c9937dfbd5a1306fafea8321e",
-      "result_summary": "22a9cf7c frozen 0/8 NOT-QUALIFIED due E-identifiability gate semantic mismatch. Observer-only replacement admitted: before/after lifecycle equality + existing snapshot equality; fresh seeds required, all scientific relation/exposure/thresholds/controls unchanged.",
-      "supersedes_target_identity": "a00292c3f8ded39d49d3436481e58f29c7c7dde3738be509e64d3e173f73b336"
+      "result_summary": "Fresh-seed observer replacement target 8ad34bc6e612578bd37e7e17a2b2da29ac20ccb48f675011b442b14aa537bf87 frozen after target 22a9cf7c... 0/8 gate-semantic nonqualification. Uses 68201..68208; relation, training budget, heldout zero-exposure, numeric thresholds and all non-observer controls unchanged. No fresh replacement seed has run yet.",
+      "supersedes_target_identity": "22a9cf7c01aaa4f4230bb9fc42fbc3bc75e6835c9937dfbd5a1306fafea8321e"
     }
   ]
 }

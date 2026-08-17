@@ -30,8 +30,8 @@
   "active_task": {
     "id": "PRED-CF0",
     "type": "DEVELOPMENT_COMPONENT",
-    "status": "REPLACEMENT_OBSERVER_ADMITTED_NOT_PREREGISTERED",
-    "purpose": "PRED-CF0 target 22a9cf7c remains frozen 0/8 NOT-QUALIFIED. E-identifiability review admits observer-only replacement measuring before/after no-new commitment/error state; use fresh 68201..68208, preserve relation/training/heldout zero-exposure/thresholds/controls. Comparison/control and TOPO-T0 remain blocked."
+    "status": "PREREGISTERED_FRESH_SEEDS_NOT_RUN",
+    "purpose": "PRED-CF0 fresh-seed replacement target 8ad34bc6... supersedes frozen nonqualified 22a9cf7c... after E-identifiability observer repair. Use 68201..68208; relation/training/heldout zero-exposure/thresholds/controls unchanged. Comparison/control and TOPO-T0 remain blocked."
   },
   "active_experiment_id": "PRED-CF0",
   "next_experiment_ids": [],
