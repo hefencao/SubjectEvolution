@@ -227,6 +227,16 @@
         "studies/d1z_subject_vm_prediction_error_ingress_pei0_v1/frozen/raw/seed_67108.json"
       ],
       "result": "Frozen target 69e90472...: 8/8 development seeds supported and raw-only independent assessor all_gates=true. Same realized resource0=+1 with +/-/0 committed prediction produced +/-/0 matching error; sampled-policy learned-bias updates reversed sign at magnitude 0.03125 for +/- and were exact-zero for zero/error-ingress-cut/feedback-port-cut/stale controls. No raw fact feedback path, no stale error mispair, prediction Action isolation and nonpolicy acquired-write exact-zero all passed."
+    },
+    {
+      "id": "EVID-PRED-CF0-OWNER-AUDIT",
+      "experiment_id": "PRED-CF0",
+      "class": "CONTRACT_AUDIT",
+      "artifacts": [
+        "studies/d1z_subject_vm_prediction_candidate_projection_pcf0_v1/owner_audit.json",
+        "docs/迭代/v0.193_PRED_CF0_采样前中性候选后果投影.md"
+      ],
+      "result": "Post-PRED-ERR source audit: existing Action-conditioned prediction computation is already Action-parameterized and fixed-topology, but the public projection contract accepts only already sampled Actions and exposes one consequence vector per entity. Admit only a read-only pre-sample feasible-Action x Objective-Fact projection; no new learned storage, value/selector, Action routing, or topology owner."
     }
   ]
 }

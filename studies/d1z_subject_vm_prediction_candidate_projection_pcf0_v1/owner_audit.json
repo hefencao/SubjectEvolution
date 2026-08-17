@@ -1,0 +1,30 @@
+{
+  "schema": "se-subject-vm-pred-cf0-owner-audit-v1",
+  "status": "FIXED_TOPOLOGY_READ_ONLY_CANDIDATE_PROJECTION_GAP_CONFIRMED",
+  "trigger_evidence": [
+    "EVID-PRED-P1-DEVELOPMENT",
+    "EVID-PRED-G0-DEVELOPMENT",
+    "EVID-BIND-G0-DEVELOPMENT",
+    "EVID-PRED-ERR-I0-DEVELOPMENT"
+  ],
+  "existing_mechanisms": {
+    "neutral_prediction_owner": "P1 prediction owner/readout is available",
+    "feature_reuse": "PRED-G0 ordinary graph learned edges can represent fixed-topology linear consequence structure",
+    "sampled_action_binding": "BIND-G0 can condition neutral consequence prediction on an already sampled Action via node_output_port identity",
+    "error_consumer": "PRED-ERR-I0 can expose settled prediction error to existing graph-owned feedback/policy learning",
+    "legacy_knowledge_comparison": "knowledge policy has comparison_action_ids, but it is a separate legacy knowledge owner and is not authorized as SubjectVM prediction/action-comparison ownership"
+  },
+  "source_observation": {
+    "conditioned_signal_is_action_parameterized": "src/se/subject_vm/prediction.py::_conditioned_linear_signal accepts an Action identity and filters Action-bound source nodes before any consequence is read",
+    "public_projection_contract_is_sampled_only": "project_predictions/commit_predictions normalize through _normalize_sampled_actions and reject Action-conditioned prediction unless sampled_actions is supplied",
+    "no_multi_candidate_batch_contract": "SubjectVMPredictionProjectionBatch carries one Objective-Fact vector per entity, not a feasible-Action x Objective-Fact candidate surface",
+    "no_policy_integration_claim": "Simulation/policy currently has no authorized pre-sample SubjectVM candidate consequence consumer; this audit does not admit one"
+  },
+  "missing_operation": "A default-disabled read-only pre-sample candidate consequence projection that evaluates the existing Action-conditioned prediction graph for each feasible Action without commitment, learning, value interpretation, ranking, or Action-logit writes.",
+  "new_storage_required": false,
+  "new_parameter_owner_required": false,
+  "new_topology_owner_required": false,
+  "second_prediction_network_allowed": false,
+  "direct_prediction_to_action_allowed": false,
+  "topology_t0_admitted": false
+}
