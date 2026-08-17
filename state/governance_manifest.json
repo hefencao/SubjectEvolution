@@ -30,7 +30,7 @@
   "active_task": {
     "id": "PRED-AR0",
     "type": "DEVELOPMENT_COMPONENT",
-    "status": "IMPLEMENTED_NOT_PREREGISTERED",
+    "status": "PREREGISTERED_NOT_RUN",
     "purpose": "Test only whether the already-qualified PRED-CR0 relation state can causally enter the existing generic SubjectVM output/policy route. No winner/preference/value/Q/new Action owner/topology is admitted."
   },
   "active_experiment_id": "PRED-AR0",

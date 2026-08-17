@@ -807,7 +807,7 @@
     },
     {
       "id": "PRED-AR0",
-      "status": "IMPLEMENTED_NOT_PREREGISTERED",
+      "status": "PREREGISTERED_NOT_RUN",
       "evidence_class": "DEVELOPMENT",
       "source_doc": "docs/迭代/v0.193_PRED_AR0_候选相对关系到既有Action路由.md",
       "purpose": "Test whether an existing PRED-CR0 relation-node state can use ordinary node_output_port/gate and the already-existing SubjectVM policy residual to causally alter ordinary Action logits/distribution, without assigning preference/value semantics or adding a new routing owner.",
@@ -853,12 +853,17 @@
       },
       "evidence_ids": [
         "EVID-PRED-CR0-DEVELOPMENT",
-        "EVID-PRED-AR0-OWNER-AUDIT"
+        "EVID-PRED-AR0-OWNER-AUDIT",
+        "EVID-PRED-AR0-IMPLEMENTATION",
+        "EVID-PRED-AR0-PREREGISTRATION"
       ],
       "stop_first_enforced": true,
       "formal_evidence": false,
       "runbook": "studies/d1z_subject_vm_prediction_relation_action_routing_par0_v1/LOCAL_RUN_COMMANDS.md",
-      "implementation_note": "Study-only implementation reuses PRED-CR0 relation scaffold + existing node_output_port/gate + ParametricPolicy residual/sampler. No shared SubjectVM runtime/config/storage/checkpoint delta. Formal seeds 68701..68708 remain unauthorized until target freeze."
+      "implementation_note": "Study-only implementation reuses PRED-CR0 relation scaffold + existing node_output_port/gate + ParametricPolicy residual/sampler. No shared SubjectVM runtime/config/storage/checkpoint delta. Formal seeds 68701..68708 remain unauthorized until target freeze.",
+      "target_path": "studies/d1z_subject_vm_prediction_relation_action_routing_par0_v1/target.json",
+      "target_identity": "3652bdc1bd33c2823a215cdaca9946f83559206fdd905cd2150e360bcd53a4c1",
+      "preregistration_protocol": "8 frozen fresh seeds 68701..68708; PRED-CI0/CR0 heldout relation upstream; six paired route arms; output gate 6.0; >=7/8 sampled manifestation secondary gate; exact residual/logit/cut/port-swap/random-key/live-state controls; explicit --max-workers 4"
     }
   ]
 }

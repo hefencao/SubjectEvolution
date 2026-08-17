@@ -467,6 +467,29 @@
         "docs/迭代/v0.193_PRED_AR0_候选相对关系到既有Action路由.md"
       ],
       "result": "Post-CR0 audit finds no missing Action-routing owner: generic graph node_output_port/gate, SubjectVM action_potentials, ParametricPolicy additive residual and canonical sampler already exist. PRED-AR0 is admitted only as study-level composition reachability; relation polarity remains semantically neutral."
+    },
+    {
+      "id": "EVID-PRED-AR0-IMPLEMENTATION",
+      "experiment_id": "PRED-AR0",
+      "class": "IMPLEMENTATION_AUDIT",
+      "artifacts": [
+        "src/se/experiments/subject_vm_prediction_relation_action_routing_par0.py",
+        "tests/test_subject_vm_prediction_relation_action_routing_experiment.py",
+        "studies/d1z_subject_vm_prediction_relation_action_routing_par0_v1/owner_audit.json",
+        "docs/迭代/v0.193_PRED_AR0_候选相对关系到既有Action路由.md"
+      ],
+      "result": "Study-only implementation reuses PRED-CR0 relation state plus existing node_output_port/gate and ParametricPolicy SubjectVM residual/sampler; relation/output sign interventions, two route cuts, port swap, paired random key and source live-state audit are explicit. No shared runtime/config/storage/checkpoint/policy-owner delta; smoke and upstream/state regressions 22/22 passed before formal target execution."
+    },
+    {
+      "id": "EVID-PRED-AR0-PREREGISTRATION",
+      "experiment_id": "PRED-AR0",
+      "class": "PREREGISTRATION",
+      "preregistration_commit": "dc1f5c0a872c3922995a7858298f71060b5b0db8",
+      "artifacts": [
+        "studies/d1z_subject_vm_prediction_relation_action_routing_par0_v1/target.json",
+        "studies/d1z_subject_vm_prediction_relation_action_routing_par0_v1/LOCAL_RUN_COMMANDS.md"
+      ],
+      "result": "PRED-AR0 preregistration source commit dc1f5c0a froze target 3652bdc1bd33c2823a215cdaca9946f83559206fdd905cd2150e360bcd53a4c1 and fresh seeds 68701..68708 before any formal execution; output gate 6.0, six paired route arms, exact owner-isolation gates and >=7/8 secondary sampled-manifestation gate are fixed."
     }
   ]
 }
