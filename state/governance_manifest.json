@@ -30,8 +30,8 @@
   "active_task": {
     "id": "PRED-ERR-I0",
     "type": "DEVELOPMENT_COMPONENT",
-    "status": "PREREGISTERED_NOT_RUN",
-    "purpose": "Test whether existing graph-owned feedback/policy machinery can consume runtime-owned neutral prediction error through existing feedback ingress without giving prediction owner direct Action control."
+    "status": "COMPLETE_DEVELOPMENT_SUPPORTED",
+    "purpose": "PRED-ERR-I0 bounded neutral prediction-error graph-consumption component is development-supported; next step is a fresh state-first capability review, not TOPO-T0 by default."
   },
   "active_experiment_id": "PRED-ERR-I0",
   "next_experiment_ids": [],

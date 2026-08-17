@@ -1,0 +1,25 @@
+{
+  "schema": "se-subject-vm-pred-error-i0-development-report-v1",
+  "stage": "PRED-ERR-I0",
+  "target_sha256": "69e90472f53a86d27e9bc72b8817d8b1d6743d0558b2023e398443951d34edb8",
+  "record_count": 8,
+  "supported_seeds": 8,
+  "development_supported": true,
+  "sampled_action_counts": {
+    "0": 5,
+    "1": 3
+  },
+  "min_positive_sampled_update": 0.03125,
+  "max_negative_sampled_update": -0.03125,
+  "record_sha256": {
+    "67101": "d736cf4e8a0e555a507f9cdc29d74965806d3bff8d5ad9afe416ef82476fccea",
+    "67102": "78a7d57ac9f718bd3d3cf23e9574491e44b33fb5c2638c535b0e901a49e4f03d",
+    "67103": "d39ceee62d022eb3df16a698624a6b4e5269a580130f5454c1cb82b6a0732266",
+    "67104": "b3dbbfbfd4a0944819bbfcb054c14e11303087cfd7c397cacbbb4950738a40b6",
+    "67105": "a1cde117007142a3d62b76409d5438ac291c1a77037f9dc8e00d249ac27d3c32",
+    "67106": "4cd2495f2b85fd3970f2d5fefa18d95d73333c5cfde80454034ea87b26c8b89c",
+    "67107": "4272cff9487eafc62f57a501a8fbe91174dac3c2acbc7542f9ccdd0f15325165",
+    "67108": "4c12e6270b47b60d1388ef13c8e41241ef23aedd8b830f88b9aae4681733e957"
+  },
+  "report_sha256": "f552e0f05dcd07dd4ad2785ee59f5ac10bab6c6ca1b0173d41511ebb28a1b25e"
+}

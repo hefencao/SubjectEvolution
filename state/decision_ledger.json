@@ -252,6 +252,17 @@
         "EVID-PRED-ERR-I0-IMPLEMENTATION"
       ],
       "source_doc": "studies/d1z_subject_vm_prediction_error_ingress_pei0_v1/target.json"
+    },
+    {
+      "id": "DEC-PRED-ERR-I0-DEVELOPMENT",
+      "status": "CONFIRMED_BOUNDED_DEVELOPMENT",
+      "decision": "Qualify PRED-ERR-I0 only as a fixed-topology neutral prediction-error consumption bridge: existing feedback ingress + graph-owned modulation + prior sampled-policy eligibility can consume matching prediction error and update later policy parameters while prediction owner remains Action-isolated. Do not relabel the carrier as reward/value and do not infer candidate-action evaluation, planning, topology learning, or open TOPO-T0.",
+      "evidence_ids": [
+        "EVID-PRED-ERR-OWNER-AUDIT",
+        "EVID-PRED-ERR-I0-IMPLEMENTATION",
+        "EVID-PRED-ERR-I0-DEVELOPMENT"
+      ],
+      "source_doc": "docs/results/PRED_ERR_I0_NEUTRAL_ERROR_CONSUMPTION_DEVELOPMENT.md"
     }
   ]
 }
