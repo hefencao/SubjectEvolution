@@ -30,8 +30,8 @@
   "active_task": {
     "id": "PRED-CR0",
     "type": "DEVELOPMENT_COMPONENT",
-    "status": "REPLACEMENT_IMPLEMENTED_NOT_PREREGISTERED",
-    "purpose": "Freeze PRED-CR0 identifiability replacement source: same-input relation-edge sign flip + fresh 68501..68508 only; old 8de6aaea attempt remains NOT-QUALIFIED; no shared runtime/comparator/Action/topology delta."
+    "status": "REPLACEMENT_PREREGISTERED_NOT_RUN",
+    "purpose": "Run only PRED-CR0 replacement target 4392c65e... on fresh seeds 68501..68508. Same-input graph-sign intervention fixes first-target identifiability; no runtime/comparator/Action/topology delta."
   },
   "active_experiment_id": "PRED-CR0",
   "next_experiment_ids": [],

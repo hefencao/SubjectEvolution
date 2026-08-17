@@ -426,6 +426,17 @@
         "docs/迭代/v0.193_PRED_CR0_候选解释相对关系显化.md"
       ],
       "result": "Replacement preserves existing relation formula/runtime/numeric thresholds and adds only a within-record same-input CR0 relation-edge sign-flip intervention plus fresh seeds 68501..68508, breaking the first target upstream/CR0 shared seed-sign confound. Smoke/upstream/state regressions 18/18 passed; no formal replacement seed run yet."
+    },
+    {
+      "id": "EVID-PRED-CR0-REPLACEMENT-PREREGISTRATION",
+      "experiment_id": "PRED-CR0",
+      "class": "PREREGISTRATION_REPLACEMENT",
+      "preregistration_commit": "1b6bae9da635cb848618b6c70b83645ef452c769",
+      "artifacts": [
+        "studies/d1z_subject_vm_prediction_candidate_relation_pcr0_v1/target.json",
+        "studies/d1z_subject_vm_prediction_candidate_relation_pcr0_v1/LOCAL_RUN_COMMANDS.md"
+      ],
+      "result": "Replacement target 4392c65eb51a2229e9c2bd0fd8b4172cc69c983c7c183664430b7da13f476e47 freezes fresh seeds 68501..68508 and the same 10 source identities after adding only a same-input CR0 relation-edge sign-flip identifiability intervention. Relation formula, runtime and previous numerical thresholds are unchanged; first target 8de6aaea remains NOT-QUALIFIED and preserved separately."
     }
   ]
 }

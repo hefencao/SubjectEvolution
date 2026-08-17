@@ -427,6 +427,17 @@
         "EVID-PRED-CR0-REPLACEMENT-IDENTIFIABILITY"
       ],
       "next_experiment_ids": []
+    },
+    {
+      "id": "DEC-PRED-CR0-REPLACEMENT-PREREGISTRATION",
+      "status": "CONFIRMED_TARGET_FROZEN_NOT_RUN",
+      "decision": "Freeze replacement PRED-CR0 target 4392c65eb51a2229e9c2bd0fd8b4172cc69c983c7c183664430b7da13f476e47 from source commit 1b6bae9da635cb848618b6c70b83645ef452c769; run only fresh seeds 68501..68508 after this pointer commit.",
+      "basis": [
+        "EVID-PRED-CR0-T8DE6-NOT-QUALIFIED",
+        "EVID-PRED-CR0-REPLACEMENT-IDENTIFIABILITY",
+        "EVID-PRED-CR0-REPLACEMENT-PREREGISTRATION"
+      ],
+      "next_experiment_ids": []
     }
   ]
 }

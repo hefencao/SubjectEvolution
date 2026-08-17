@@ -606,7 +606,7 @@
     },
     {
       "issue_id": "ISSUE-PRED-CR0",
-      "status": "OPEN_REPLACEMENT_IMPLEMENTED_NOT_PREREGISTERED",
+      "status": "OPEN_REPLACEMENT_PREREGISTERED_NOT_RUN",
       "question": "Can existing ordinary Subject Graph activation express a read-only signed relative relation between multiple already interpreted candidate signals without adding a comparator/winner/utility/Q/Action route?",
       "competing_explanations": [
         {
