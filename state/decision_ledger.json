@@ -58,11 +58,13 @@
     },
     {
       "id": "DEC-SG57-MINIMAL-CLOSURE-AUDITS",
-      "status": "ACTIVE",
+      "status": "CONFIRMED_COMPLETE",
       "decision": "Before resuming GEN-CONTROL-01, run only two bounded SG-57 closure checks: an observer-only ThoughtEvent tick/eligibility trace audit and a two-fresh-physical-seed whole-population replication with a JSON-only independent assessor. Do not add paper-level replication, arbitrary-history attribution, or a new runtime mechanism.",
       "evidence_ids": [
         "EVID-SG57-FORMAL",
-        "EVID-KNOW-CONTROL-01-DEVELOPMENT"
+        "EVID-KNOW-CONTROL-01-DEVELOPMENT",
+        "EVID-ATTR-TRACE-01",
+        "EVID-SG57-PSR-01C"
       ],
       "source_doc": "docs/迭代/v0.193_SG57_关闭前最小归因审计与物理种子复现.md"
     },
@@ -86,6 +88,17 @@
         "EVID-ATTR-TRACE-01"
       ],
       "source_doc": "docs/迭代/v0.193_SG57_PSR01C_符号类等价物理种子复现.md"
+    },
+    {
+      "id": "DEC-SG57-STAGE-CLOSURE-AUDITED",
+      "status": "CONFIRMED",
+      "decision": "Treat SG-57 as sufficient for the requested stage-level neural capability boundary after TA-01 and PSR-01C. Trace shows fixed early/late causal-biased distributed credit; fresh physical-seed replication supports whole-pop direction in every fixture-healthy cell. Do not expand this into arbitrary-history or paper-level claims; resume the separate generalization-control candidate next.",
+      "evidence_ids": [
+        "EVID-SG57-FORMAL",
+        "EVID-ATTR-TRACE-01",
+        "EVID-SG57-PSR-01C"
+      ],
+      "source_doc": "docs/results/SG57_PHYSICAL_SEED_REPLICATION_AUDIT.md"
     }
   ]
 }

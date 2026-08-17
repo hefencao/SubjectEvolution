@@ -37,9 +37,9 @@ def test_machine_state_has_exact_canonical_first_read_plane() -> None:
 def test_current_sequence_is_sg57_closure_audits_then_generalization_with_p1_parked() -> None:
     manifest = _json("state/governance_manifest.json")
     experiments = _json("state/experiment_registry.json")
-    assert manifest["active_experiment_id"] == "SG57-PSR-01C"
+    assert manifest["active_experiment_id"] == "GEN-CONTROL-01"
     assert manifest["next_experiment_ids"] == []
-    assert experiments["active_experiment_id"] == "SG57-PSR-01C"
+    assert experiments["active_experiment_id"] == "GEN-CONTROL-01"
     assert experiments["next_experiment_ids"] == []
     assert {"PRED-P1", "TOPO-T0"}.issubset(set(manifest["hard_blocks"]))
     assert "GEN-CONTROL-01" not in set(manifest["hard_blocks"])
@@ -47,8 +47,8 @@ def test_current_sequence_is_sg57_closure_audits_then_generalization_with_p1_par
     assert by_id["KNOW-CONTROL-01"]["status"] == "COMPLETE_DEVELOPMENT_SUPPORTED"
     assert by_id["KNOW-CONTROL-01"]["new_mechanism"] is False
     assert by_id["ATTR-TRACE-01"]["status"] == "COMPLETE_AUDIT_SUPPORTED"
-    assert by_id["SG57-PSR-01C"]["status"] == "PREREGISTERED"
-    assert by_id["GEN-CONTROL-01"]["status"] == "BACKLOG_HYPOTHESIS_ONLY"
+    assert by_id["SG57-PSR-01C"]["status"] == "COMPLETE_AUDIT_SUPPORTED"
+    assert by_id["GEN-CONTROL-01"]["status"] == "HYPOTHESIS_ONLY_NEXT"
 
 
 def test_active_issue_carries_all_five_competing_explanation_classes() -> None:

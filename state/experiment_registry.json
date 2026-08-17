@@ -1,6 +1,6 @@
 {
   "format_version": 1,
-  "active_experiment_id": "SG57-PSR-01C",
+  "active_experiment_id": "GEN-CONTROL-01",
   "next_experiment_ids": [],
   "experiments": [
     {
@@ -143,7 +143,7 @@
     },
     {
       "id": "GEN-CONTROL-01",
-      "status": "BACKLOG_HYPOTHESIS_ONLY",
+      "status": "HYPOTHESIS_ONLY_NEXT",
       "evidence_class": "PLANNED",
       "source_doc": "docs/迭代/v0.193_归因能力边界与预测泛化阶段分层.md",
       "purpose": "Add generalization learning as a comparison/control after knowledge propagation.",
@@ -152,7 +152,7 @@
         "parallel_workers_required": false
       },
       "blocked_by": [],
-      "note": "Knowledge propagation control is frozen supported. Generalization is now the next candidate, but must define stop-first, A-E competition and mechanism admission before preregistration."
+      "note": "SG-57 minimal closure audits are complete. GEN-CONTROL-01 is the next candidate only; it still requires its own stop-first design, A-E competition and mechanism-admission before preregistration."
     },
     {
       "id": "ATTR-TRACE-01",
@@ -222,7 +222,7 @@
     },
     {
       "id": "SG57-PSR-01C",
-      "status": "PREREGISTERED",
+      "status": "COMPLETE_AUDIT_SUPPORTED",
       "evidence_class": "DEVELOPMENT_REPLICATION_AUDIT",
       "source_doc": "docs/迭代/v0.193_SG57_PSR01C_符号类等价物理种子复现.md",
       "target_path": "studies/d1z_subject_vm_sg57_physical_seed_replication_psr01c_v1/target.json",
@@ -249,10 +249,13 @@
         ]
       },
       "runbook": "studies/d1z_subject_vm_sg57_physical_seed_replication_psr01c_v1/LOCAL_RUN_COMMANDS.md",
-      "evidence_ids": [],
+      "evidence_ids": [
+        "EVID-SG57-PSR-01C"
+      ],
       "stop_first_enforced": true,
       "formal_evidence": false,
-      "supersedes_experiment_id": "SG57-PSR-01"
+      "supersedes_experiment_id": "SG57-PSR-01",
+      "result_summary": "8/8 sources supported across two fresh physical seeds/source; 29/32 recoding cells fixture-healthy and all 29 healthy cells retained positive exact weighted whole-pop edge/physical aggregate; no healthy negative cell."
     }
   ]
 }

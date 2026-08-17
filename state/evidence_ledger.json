@@ -90,6 +90,18 @@
         "studies/d1z_subject_vm_thought_attribution_trace_audit_ta01_v1/final/independent_raw_only_summary.json"
       ],
       "result": "32/32 records, 1536 episodes. Action-ThoughtEvent causal lags are fixed at 1/2 ticks versus noncausal 0/3; 381 routed feedback episodes yield causal signed alignment sum 12.9449 vs noncausal 1.3000, while causal absolute-change share is 46.3%, confirming causal-biased distributed rather than one-hot credit."
+    },
+    {
+      "id": "EVID-SG57-PSR-01C",
+      "experiment_id": "SG57-PSR-01C",
+      "class": "POST_FORMAL_REPLICATION_AUDIT",
+      "preregistration_commit": "7a0ace6670626f3e85367ede1ef9e1adbe44ccf7",
+      "artifacts": [
+        "docs/results/SG57_PHYSICAL_SEED_REPLICATION_AUDIT.md",
+        "studies/d1z_subject_vm_sg57_physical_seed_replication_psr01c_v1/final/independent_assessment.json",
+        "studies/d1z_subject_vm_sg57_physical_seed_replication_psr01c_v1/final/execution.json"
+      ],
+      "result": "8/8 sources supported; 29/32 fresh-seed recoding cells fixture-healthy and 29/29 healthy cells retained positive exact weighted whole-pop edge/physical reweight. No fixture-healthy negative aggregate."
     }
   ]
 }
