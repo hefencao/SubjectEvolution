@@ -20,7 +20,8 @@ from .storage import ACTIVATION_PHASE_MASK
 from .trace import SubjectVMObjectiveEventBatch
 
 PREDICTION_OWNER_SCHEMA_V1 = "se-subject-vm-prediction-owner-v1"
-PREDICTION_OWNER_SCHEMA = "se-subject-vm-prediction-owner-v2"
+PREDICTION_OWNER_SCHEMA_V2 = "se-subject-vm-prediction-owner-v2"
+PREDICTION_OWNER_SCHEMA = "se-subject-vm-prediction-owner-v3"
 
 
 @dataclass(frozen=True)
@@ -37,6 +38,7 @@ class SubjectVMPredictionSettlementBatch:
     rows: np.ndarray
     settled: np.ndarray
     commitment_serial: np.ndarray
+    commitment_action_ids: np.ndarray
     event_ids: np.ndarray
     prediction_values: np.ndarray
     realized_values: np.ndarray
@@ -90,6 +92,7 @@ class SubjectVMPredictionOwner:
         self.commitment_serial = np.zeros(e, dtype=np.uint64)
         self.commitment_valid = np.zeros(e, dtype=bool)
         self.commitment_tick = np.full(e, -1, dtype=np.int64)
+        self.commitment_action_id = np.full(e, -1, dtype=np.int16)
         self.commitment_values = np.zeros(
             (e, SUBJECT_VM_MODULATION_FACT_WIDTH), dtype=np.float32
         )
@@ -110,6 +113,7 @@ class SubjectVMPredictionOwner:
             "commitment_serial",
             "commitment_valid",
             "commitment_tick",
+            "commitment_action_id",
             "commitment_values",
             "commitment_edge_fact_port",
             "commitment_edge_derivative",
@@ -152,7 +156,7 @@ class SubjectVMPredictionOwner:
             if array.dtype == bool:
                 array[normalized] = False
             elif np.issubdtype(array.dtype, np.signedinteger):
-                array[normalized] = -1 if (name.endswith("_tick") or name == "commitment_edge_fact_port") else 0
+                array[normalized] = -1 if (name.endswith("_tick") or name in {"commitment_action_id", "commitment_edge_fact_port"}) else 0
             else:
                 array[normalized] = 0
 
@@ -203,7 +207,7 @@ class SubjectVMPredictionOwner:
         cls, entity_capacity: int, payload: dict[str, Any], *, edge_capacity: int | None = None
     ) -> "SubjectVMPredictionOwner":
         schema = payload.get("schema")
-        if schema not in {PREDICTION_OWNER_SCHEMA_V1, PREDICTION_OWNER_SCHEMA}:
+        if schema not in {PREDICTION_OWNER_SCHEMA_V1, PREDICTION_OWNER_SCHEMA_V2, PREDICTION_OWNER_SCHEMA}:
             raise ValueError("unsupported prediction owner snapshot schema")
         if int(payload.get("entity_capacity", -1)) != int(entity_capacity):
             raise ValueError("prediction owner checkpoint capacity mismatch")
@@ -216,9 +220,12 @@ class SubjectVMPredictionOwner:
             raise ValueError("prediction owner checkpoint arrays missing")
         result = cls(entity_capacity, resolved_edge_capacity)
         legacy_optional = {"commitment_edge_fact_port", "commitment_edge_derivative"}
+        v3_optional = {"commitment_action_id"}
         for name in result.snapshot_array_names():
             if name not in arrays:
                 if schema == PREDICTION_OWNER_SCHEMA_V1 and name in legacy_optional:
+                    continue
+                if schema in {PREDICTION_OWNER_SCHEMA_V1, PREDICTION_OWNER_SCHEMA_V2} and name in v3_optional:
                     continue
                 raise ValueError(f"prediction owner checkpoint missing array {name}")
             expected = getattr(result, name)
@@ -232,11 +239,83 @@ class SubjectVMPredictionOwner:
         return type(self).from_snapshot(self.entity_capacity, self.snapshot_state(), edge_capacity=self.edge_capacity)
 
 
+def _normalize_sampled_actions(
+    storage: object, rows: np.ndarray, sampled_actions: np.ndarray | None
+) -> np.ndarray | None:
+    cfg: SubjectVMPredictionConfig = storage.cfg.prediction
+    if not cfg.action_conditioning_enabled:
+        if sampled_actions is not None:
+            raise ValueError("subject_vm prediction received sampled Actions while Action conditioning is disabled")
+        return None
+    if sampled_actions is None:
+        raise ValueError("subject_vm Action-conditioned prediction requires sampled Actions")
+    actions = np.asarray(sampled_actions, dtype=np.int16)
+    if actions.shape != rows.shape:
+        raise ValueError("subject_vm prediction sampled Actions must align with rows")
+    if np.any(actions < 0) or np.any(actions >= 8):
+        raise ValueError("subject_vm prediction sampled Action is outside the approved Action width")
+    return actions
+
+
+def _prediction_direct_edges(storage: object, row: int, node: int) -> np.ndarray:
+    return np.flatnonzero(
+        storage.edge_expressed[row]
+        & (storage.edge_target[row] == node)
+        & ((storage.edge_phase_mask[row] & ACTIVATION_PHASE_MASK) != 0)
+    )
+
+
+def _conditioned_linear_signal(
+    storage: object, *, row: int, node: int, sampled_action: int
+) -> tuple[float, dict[int, float]]:
+    if int(storage.node_operator_id[row, node]) != OP_LINEAR:
+        raise ValueError("Action-conditioned prediction requires linear prediction readout nodes")
+    for port_name in ("node_input_port", "node_recall_port", "node_feedback_port"):
+        array = getattr(storage, port_name, None)
+        if array is not None and int(array[row, node]) >= 0:
+            raise ValueError("Action-conditioned prediction readout must use direct graph-edge ingress only")
+    for port_name in ("node_trace_port", "node_signal_port", "node_target_port"):
+        array = getattr(storage, port_name, None)
+        if array is not None and int(array[row, node]) >= 0:
+            raise ValueError("Action-conditioned prediction readout must remain a terminal neutral readout")
+    for gate_name in ("node_trace_gate", "node_signal_gate", "node_target_gate", "node_eligibility_gate"):
+        array = getattr(storage, gate_name, None)
+        if array is not None and float(array[row, node]) != 0.0:
+            raise ValueError("Action-conditioned prediction readout must remain a terminal neutral readout")
+    outgoing = np.flatnonzero(
+        storage.edge_expressed[row]
+        & (storage.edge_source[row] == node)
+        & ((storage.edge_phase_mask[row] & ACTIVATION_PHASE_MASK) != 0)
+    )
+    if outgoing.size:
+        raise ValueError("Action-conditioned prediction readout cannot drive downstream activation edges")
+    signal = float(storage.node_bias[row, node] + storage.node_learned_bias_delta[row, node])
+    derivatives: dict[int, float] = {}
+    for edge in _prediction_direct_edges(storage, row, node).tolist():
+        if int(storage.edge_delay[row, edge]) != 0:
+            raise ValueError("Action-conditioned prediction requires zero-delay direct incoming edges")
+        source = int(storage.edge_source[row, edge])
+        source_action = int(storage.node_output_port[row, source])
+        if source_action >= 0 and source_action != int(sampled_action):
+            continue
+        source_value = float(storage.node_state[row, source, 0])
+        effective_gate = float(
+            storage.edge_forward_gate[row, edge]
+            + storage.edge_learned_forward_gate_delta[row, edge]
+        )
+        bandwidth = float(storage.edge_bandwidth[row, edge])
+        raw = source_value * effective_gate
+        signal += float(np.clip(raw, -bandwidth, bandwidth))
+        derivatives[int(edge)] = source_value * (1.0 if abs(raw) < bandwidth else 0.0)
+    return signal, derivatives
+
+
 def project_predictions(
-    storage: object, *, rows: np.ndarray, tick: int
+    storage: object, *, rows: np.ndarray, tick: int, sampled_actions: np.ndarray | None = None
 ) -> SubjectVMPredictionProjectionBatch:
     normalized = storage._rows(rows)
     cfg: SubjectVMPredictionConfig = storage.cfg.prediction
+    actions = _normalize_sampled_actions(storage, normalized, sampled_actions)
     count = int(normalized.size)
     values = np.zeros((count, SUBJECT_VM_MODULATION_FACT_WIDTH), dtype=np.float32)
     path_count = np.zeros(count, dtype=np.uint16)
@@ -254,11 +333,16 @@ def project_predictions(
             if not 0 <= port < SUBJECT_VM_MODULATION_FACT_WIDTH:
                 raise ValueError("subject_vm prediction port is outside Objective-Fact width")
             gate = float(storage.node_prediction_gate[row, node])
-            signal = (
-                float(storage.node_state[row, node, 0])
-                + float(storage.node_bias[row, node])
-                + float(storage.node_learned_bias_delta[row, node])
-            )
+            if actions is None:
+                signal = (
+                    float(storage.node_state[row, node, 0])
+                    + float(storage.node_bias[row, node])
+                    + float(storage.node_learned_bias_delta[row, node])
+                )
+            else:
+                signal, _ = _conditioned_linear_signal(
+                    storage, row=row, node=node, sampled_action=int(actions[index])
+                )
             values[index, port] += np.float32(gate * signal)
     np.clip(values, -float(cfg.prediction_clip), float(cfg.prediction_clip), out=values)
     return SubjectVMPredictionProjectionBatch(
@@ -275,9 +359,14 @@ def commit_predictions(
     *,
     rows: np.ndarray,
     tick: int,
+    sampled_actions: np.ndarray | None = None,
 ) -> SubjectVMPredictionProjectionBatch:
     cfg: SubjectVMPredictionConfig = storage.cfg.prediction
-    batch = project_predictions(storage, rows=rows, tick=tick)
+    normalized = storage._rows(rows)
+    actions = _normalize_sampled_actions(storage, normalized, sampled_actions)
+    batch = project_predictions(
+        storage, rows=normalized, tick=tick, sampled_actions=None if actions is None else actions
+    )
     for index, row in enumerate(batch.rows.tolist()):
         if bool(owner.commitment_valid[row]):
             raise RuntimeError("subject_vm prediction already has a pending commitment")
@@ -288,6 +377,7 @@ def commit_predictions(
         owner.commitment_serial[row] = np.uint64(int(owner.commitment_serial[row]) + 1)
         owner.commitment_valid[row] = True
         owner.commitment_tick[row] = np.int64(tick)
+        owner.commitment_action_id[row] = np.int16(-1 if actions is None else int(actions[index]))
         owner.commitment_values[row] = batch.values[index]
         if owner.edge_capacity:
             owner.commitment_edge_fact_port[row] = np.int16(-1)
@@ -306,24 +396,33 @@ def commit_predictions(
                     raise ValueError("prediction edge learning currently requires linear prediction readout nodes")
                 port = int(storage.node_prediction_port[row, node])
                 pred_gate = float(storage.node_prediction_gate[row, node])
-                incoming = np.flatnonzero(
-                    storage.edge_expressed[row]
-                    & (storage.edge_target[row] == node)
-                    & ((storage.edge_phase_mask[row] & ACTIVATION_PHASE_MASK) != 0)
-                )
-                for edge in incoming.tolist():
-                    if int(storage.edge_delay[row, edge]) != 0:
-                        raise ValueError("prediction edge learning requires zero-delay direct incoming edges")
-                    source = int(storage.edge_source[row, edge])
-                    source_value = float(storage.node_state[row, source, 0])
-                    effective_gate = float(
-                        storage.edge_forward_gate[row, edge]
-                        + storage.edge_learned_forward_gate_delta[row, edge]
+                conditioned_derivatives: dict[int, float] | None = None
+                if actions is not None:
+                    _, conditioned_derivatives = _conditioned_linear_signal(
+                        storage, row=row, node=node, sampled_action=int(actions[index])
                     )
-                    bandwidth = float(storage.edge_bandwidth[row, edge])
-                    raw = source_value * effective_gate
-                    clip_derivative = 1.0 if abs(raw) < bandwidth else 0.0
-                    derivative = pred_gate * source_value * clip_derivative
+                for edge in _prediction_direct_edges(storage, row, node).tolist():
+                    source = int(storage.edge_source[row, edge])
+                    source_action = int(storage.node_output_port[row, source])
+                    if actions is not None:
+                        if source_action >= 0 and source_action != int(actions[index]):
+                            continue
+                        if source_action >= 0 and not cfg.action_binding_write_enabled:
+                            continue
+                        assert conditioned_derivatives is not None
+                        derivative = pred_gate * float(conditioned_derivatives.get(int(edge), 0.0))
+                    else:
+                        if int(storage.edge_delay[row, edge]) != 0:
+                            raise ValueError("prediction edge learning requires zero-delay direct incoming edges")
+                        source_value = float(storage.node_state[row, source, 0])
+                        effective_gate = float(
+                            storage.edge_forward_gate[row, edge]
+                            + storage.edge_learned_forward_gate_delta[row, edge]
+                        )
+                        bandwidth = float(storage.edge_bandwidth[row, edge])
+                        raw = source_value * effective_gate
+                        clip_derivative = 1.0 if abs(raw) < bandwidth else 0.0
+                        derivative = pred_gate * source_value * clip_derivative
                     if abs(float(batch.values[index, port])) >= float(cfg.prediction_clip):
                         derivative = 0.0
                     owner.commitment_edge_fact_port[row, edge] = np.int16(port)
@@ -332,7 +431,6 @@ def commit_predictions(
             if edge_paths > int(cfg.max_edge_write_paths):
                 raise ValueError("subject_vm prediction edge write path count exceeds config")
     return batch
-
 
 def _objective_facts_for_batch(batch: SubjectVMObjectiveEventBatch) -> np.ndarray:
     count = int(np.asarray(batch.rows).size)
@@ -365,6 +463,10 @@ def settle_predictions(
     realized = _objective_facts_for_batch(batch)
     settled = np.zeros(count, dtype=bool)
     serials = np.zeros(count, dtype=np.uint64)
+    commitment_actions = np.full(count, -1, dtype=np.int16)
+    event_actions = np.asarray(batch.action_ids, dtype=np.int16)
+    if event_actions.shape != (count,):
+        raise ValueError("prediction settlement Action batch shape mismatch")
     predictions = np.zeros_like(realized)
     errors = np.zeros_like(realized)
     write_applied = np.zeros(count, dtype=bool)
@@ -387,6 +489,9 @@ def settle_predictions(
         ).astype(np.float32)
         settled[index] = True
         serials[index] = owner.commitment_serial[row]
+        commitment_actions[index] = owner.commitment_action_id[row]
+        if cfg.action_conditioning_enabled and int(commitment_actions[index]) != int(event_actions[index]):
+            raise ValueError("prediction settlement Action differs from committed sampled Action")
         predictions[index] = predicted
         errors[index] = error
         owner.error_valid[row] = True
@@ -395,6 +500,7 @@ def settle_predictions(
         owner.error_values[row] = error
         owner.commitment_valid[row] = False
         owner.commitment_tick[row] = np.int64(-1)
+        owner.commitment_action_id[row] = np.int16(-1)
         owner.commitment_values[row] = np.float32(0.0)
 
         edge_ports = (
@@ -470,6 +576,7 @@ def settle_predictions(
         rows=rows.copy(),
         settled=settled,
         commitment_serial=serials,
+        commitment_action_ids=commitment_actions,
         event_ids=event_ids.copy(),
         prediction_values=predictions,
         realized_values=realized,
@@ -483,6 +590,7 @@ def settle_predictions(
 __all__ = [
     "PREDICTION_OWNER_SCHEMA",
     "PREDICTION_OWNER_SCHEMA_V1",
+    "PREDICTION_OWNER_SCHEMA_V2",
     "SubjectVMPredictionAccounting",
     "SubjectVMPredictionOwner",
     "SubjectVMPredictionProjectionBatch",

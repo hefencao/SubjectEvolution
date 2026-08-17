@@ -26,12 +26,12 @@
     "state/decision_ledger.json",
     "state/evidence_ledger.json"
   ],
-  "active_research_line": "BIND-G0-ACTION-EFFECT-TRANSFER-DESIGN",
+  "active_research_line": "BIND-G0-ACTION-EFFECT-TRANSFER-IMPLEMENTED",
   "active_task": {
     "id": "BIND-G0",
     "type": "DEVELOPMENT_COMPONENT",
-    "status": "DESIGN_ADMITTED",
-    "purpose": "Restore the original informed Action-effect binding transfer stage after recognizing that frozen PRED-G0 is an auxiliary fixed-topology feature-generalization component rather than closure of the original G0 authority."
+    "status": "IMPLEMENTED_NOT_PREREGISTERED",
+    "purpose": "Restore original informed Action-effect binding transfer with a fixed-topology post-sample/pre-consequence prediction route; runtime mechanism implemented and focused-qualified, formal development target not yet frozen."
   },
   "active_experiment_id": "BIND-G0",
   "next_experiment_ids": [],

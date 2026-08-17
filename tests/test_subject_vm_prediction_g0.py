@@ -252,6 +252,7 @@ def test_legacy_p1_prediction_owner_snapshot_restores_with_inert_g0_edge_eligibi
     payload.pop("edge_capacity")
     payload["arrays"].pop("commitment_edge_fact_port")
     payload["arrays"].pop("commitment_edge_derivative")
+    payload["arrays"].pop("commitment_action_id")
     restored = SubjectVMPredictionOwner.from_snapshot(
         1,
         payload,
@@ -259,10 +260,11 @@ def test_legacy_p1_prediction_owner_snapshot_restores_with_inert_g0_edge_eligibi
     )
     assert np.all(restored.commitment_edge_fact_port == -1)
     assert np.count_nonzero(restored.commitment_edge_derivative) == 0
+    assert np.all(restored.commitment_action_id == -1)
     # Historical P1 commitment/error data still round-trips unchanged.
     legacy_names = tuple(
         name for name in runtime.prediction_owner.snapshot_array_names()
-        if name not in {"commitment_edge_fact_port", "commitment_edge_derivative"}
+        if name not in {"commitment_edge_fact_port", "commitment_edge_derivative", "commitment_action_id"}
     )
     for name in legacy_names:
         np.testing.assert_array_equal(getattr(restored, name), getattr(runtime.prediction_owner, name))
