@@ -1003,7 +1003,7 @@
     },
     {
       "id": "PRED-SV2",
-      "status": "IMPLEMENTED_NOT_PREREGISTERED",
+      "status": "PREREGISTERED_NOT_RUN",
       "evidence_class": "DEVELOPMENT",
       "source_doc": "docs/迭代/v0.193_PRED_SV2_非零上下文泛化候选到选择来源价值行为.md",
       "purpose": "Test whether existing Action-conditioned direct-edge prediction can learn two reciprocal Action-specific linear feature relations and generalize them to a zero-sample nonzero held-out corner, then compose the learned candidate consequences with frozen SG-57 value semantics and candidate-own Action routing.",
@@ -1071,7 +1071,10 @@
         "independent_assessor": "studies/d1z_subject_vm_prediction_context_generalized_value_action_psv2_v1/independent_assessment.py",
         "shared_runtime_delta": false
       },
-      "preregistration_protocol": "Fresh seeds 69101..69108 map one-to-one to the 8 frozen SG-57 sources; heldout_fold=source_index mod 4 so each nonzero corner is represented twice. For each recoding, both Actions train only on the other 3 corners. Reciprocal action-specific coefficients are +/-[0.75,0.25]; mirror context, all learned action-feature edge cut, carrier sign/zero, output cut/port swap controls are frozen. Every final carrier equal-weighted; source margin >=0.1; 8/8 required. Formal execution forbidden until canonical target freeze."
+      "preregistration_protocol": "Fresh seeds 69101..69108 map one-to-one to the 8 frozen SG-57 sources; heldout_fold=source_index mod 4 so each nonzero corner is represented twice. For each recoding, both Actions train only on the other 3 corners. Reciprocal action-specific coefficients are +/-[0.75,0.25]; mirror context, all learned action-feature edge cut, carrier sign/zero, output cut/port swap controls are frozen. Every final carrier equal-weighted; source margin >=0.1; 8/8 required. Formal execution forbidden until canonical target freeze.",
+      "target_path": "studies/d1z_subject_vm_prediction_context_generalized_value_action_psv2_v1/target.json",
+      "target_identity": "d2e4473fbd0bd193bebb0bf4859ce049647233f173ce35158f4e31ab8935c502",
+      "preregistration_commit": "0be78795b00595a87bbc726ddf588118bd920a6a"
     }
   ]
 }

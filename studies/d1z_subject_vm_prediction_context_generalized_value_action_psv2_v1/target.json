@@ -1,0 +1,278 @@
+{
+  "schema": "se-subject-vm-pred-sv2-target-v1",
+  "stage": "PRED-SV2",
+  "evidence_class": "DEVELOPMENT",
+  "development_seeds": [
+    69101,
+    69102,
+    69103,
+    69104,
+    69105,
+    69106,
+    69107,
+    69108
+  ],
+  "source_assignment": "development seed index maps one-to-one to frozen SG-57 source index 0..7; heldout_fold=source_index modulo 4",
+  "carrier_fixture": "studies/d1z_subject_vm_sg57_physical_seed_replication_psr01_v1/frozen/sg57_final_population_carriers.json",
+  "carrier_fixture_sha256": "1d8f7f379f20af029e04304b7fbbf3827867e04489420c8306fcb316327daf1e",
+  "source_manifest": [
+    {
+      "source_index": 0,
+      "selection_seed": 1402708038,
+      "original_physical_seed": 1777734549,
+      "population_count": 17,
+      "positive_count": 5,
+      "negative_count": 0,
+      "zero_count": 12,
+      "gate_sum": 35.57393002510071,
+      "sign_sum": 5
+    },
+    {
+      "source_index": 1,
+      "selection_seed": 1295433292,
+      "original_physical_seed": 308830309,
+      "population_count": 14,
+      "positive_count": 9,
+      "negative_count": 0,
+      "zero_count": 5,
+      "gate_sum": 82.80051636695862,
+      "sign_sum": 9
+    },
+    {
+      "source_index": 2,
+      "selection_seed": 483316320,
+      "original_physical_seed": 175900567,
+      "population_count": 19,
+      "positive_count": 6,
+      "negative_count": 0,
+      "zero_count": 13,
+      "gate_sum": 40.46522057056427,
+      "sign_sum": 6
+    },
+    {
+      "source_index": 3,
+      "selection_seed": 1895041237,
+      "original_physical_seed": 1428694842,
+      "population_count": 19,
+      "positive_count": 6,
+      "negative_count": 0,
+      "zero_count": 13,
+      "gate_sum": 57.66377401351929,
+      "sign_sum": 6
+    },
+    {
+      "source_index": 4,
+      "selection_seed": 768908770,
+      "original_physical_seed": 979827024,
+      "population_count": 19,
+      "positive_count": 14,
+      "negative_count": 0,
+      "zero_count": 5,
+      "gate_sum": 135.8708257675171,
+      "sign_sum": 14
+    },
+    {
+      "source_index": 5,
+      "selection_seed": 86853763,
+      "original_physical_seed": 1138375991,
+      "population_count": 34,
+      "positive_count": 13,
+      "negative_count": 0,
+      "zero_count": 21,
+      "gate_sum": 63.99637347459793,
+      "sign_sum": 13
+    },
+    {
+      "source_index": 6,
+      "selection_seed": 1235022386,
+      "original_physical_seed": 1981104224,
+      "population_count": 29,
+      "positive_count": 10,
+      "negative_count": 1,
+      "zero_count": 18,
+      "gate_sum": 79.63774085044861,
+      "sign_sum": 9
+    },
+    {
+      "source_index": 7,
+      "selection_seed": 575428160,
+      "original_physical_seed": 1009994493,
+      "population_count": 14,
+      "positive_count": 5,
+      "negative_count": 0,
+      "zero_count": 9,
+      "gate_sum": 51.056910037994385,
+      "sign_sum": 5
+    }
+  ],
+  "contexts": [
+    [
+      -1.0,
+      -1.0
+    ],
+    [
+      -1.0,
+      1.0
+    ],
+    [
+      1.0,
+      -1.0
+    ],
+    [
+      1.0,
+      1.0
+    ]
+  ],
+  "heldout_rule": "source_index modulo 4",
+  "heldout_direct_outcome_samples_per_action": 0,
+  "mirror_context_rule": "negative of heldout context; used only as an in-model context-causality control and may be training-exposed",
+  "actions": {
+    "candidate_a": 0,
+    "candidate_b": 1
+  },
+  "recodings": {
+    "a0_basis": {
+      "0": [
+        0.75,
+        0.25
+      ],
+      "1": [
+        -0.75,
+        -0.25
+      ]
+    },
+    "a1_basis": {
+      "0": [
+        -0.75,
+        -0.25
+      ],
+      "1": [
+        0.75,
+        0.25
+      ]
+    }
+  },
+  "parameters": {
+    "training_epochs": 64,
+    "feature_w0": 0.75,
+    "feature_w1": 0.25,
+    "output_gate": 6.0,
+    "learned_weight_abs_error_max": 0.01,
+    "candidate_abs_error_max": 0.02,
+    "cut_abs_max": 1e-07,
+    "logit_abs_error_max": 1e-06,
+    "source_preference_margin_min": 0.1,
+    "supported_source_min": 8
+  },
+  "protocol": {
+    "prediction_topology": "four ordinary feature source nodes: x1/x2 tagged A0 and x1/x2 tagged A1 by existing node_output_port identity; output gates zero; one terminal prediction node",
+    "prediction_training": "for each recoding, ordinary sampled-Action activation -> commit_prediction -> ObjectiveEvent settlement on 3/4 corners for both Actions; candidate projection never used in training",
+    "probe": "the assigned nonzero heldout corner receives zero direct outcome samples for both Actions; existing project_prediction_candidates only",
+    "context_causality_control": "the same trained model is also probed at -heldout_context; candidate difference and source preference must reverse sign",
+    "population_rule": "every final_population carrier from the assigned frozen SG-57 source exactly once and equal-weighted",
+    "value_owner": "frozen hereditary resource0 modulation-gate sign only; magnitude not utility",
+    "routing": "each learned candidate interpretation routes only to its own canonical Action coordinate",
+    "controls": [
+      "reciprocal action-specific feature recoding",
+      "all learned action-feature edge cut",
+      "carrier-sign-flip",
+      "all-zero-carrier",
+      "output-cut",
+      "candidate-port-swap"
+    ],
+    "policy": "existing ParametricPolicy with zero genetic strategy and no knowledge plan; SubjectVM residual only",
+    "read_only": "heldout/mirror/cut candidate projection leaves trained prediction source exact-equal"
+  },
+  "stop_conditions": [
+    "Stop if any shared SubjectVM/runtime/config/storage/checkpoint/policy/prediction mechanism must change.",
+    "Stop if the held-out corner receives a direct outcome sample for either Action.",
+    "Stop if action-specific feature generalization requires a lookup table, correct-Action label, winner/Q/utility scalar or topology mutation.",
+    "Stop if learned action-feature edge cut fails to collapse held-out candidate difference and downstream preference.",
+    "Stop if preferred Action does not change with held-out context sign under a fixed recoding or fails to swap under reciprocal recoding.",
+    "Stop if any frozen SG-57 carrier is selected/dropped by sign, magnitude, fitness, lineage or outcome.",
+    "Stop if carrier-sign-flip/all-zero/output-cut/port-swap controls fail or genetic/knowledge owners change.",
+    "Even if positive, do not infer nonlinear/open-ended generalization, general value, optimal control, planning or TOPO-T0."
+  ],
+  "support_conditions": [
+    "Ordinary training on 3/4 corners for both Actions recovers four action-specific feature weights (+/-0.75,+/-0.25) within 0.01.",
+    "At the held-out nonzero corner, pre-sample candidate resource0 values match the reciprocal action-specific linear relation within 0.02 with zero direct held-out samples for both Actions.",
+    "For the same trained model, probing -heldout_context reverses candidate difference and whole-population preference sign.",
+    "Across the four folds, source preference follows held-out learned candidate difference and reciprocal recoding swaps that identity.",
+    "All learned action-feature edge cut collapses candidate difference and whole-population preference to <=1e-7.",
+    "Every SG-57 final carrier is retained equal-weighted; nonzero carrier preference follows carrier sign times learned candidate difference; zero carrier ties.",
+    "Carrier-sign-flip reverses source aggregate; all-zero/output-cut neutral; port-swap coordinate-only; policy owner isolation/live-state audit pass.",
+    "All 8/8 frozen SG-57 sources satisfy the gates."
+  ],
+  "a_e_competing_explanations": {
+    "A_signal_exposure_insufficient": "three nonzero source corners observed for both Actions; heldout corner has zero direct outcomes for both Actions",
+    "B_owner_missing": "fixed learned edges, Action-conditioned direct-edge filtering, candidate projection, frozen value semantics and candidate-own routing already exist",
+    "C_value_system_absent": "only bounded frozen SG-57 resource0 sign is used; general value remains unqualified",
+    "D_selection_pressure_insufficient": "no new selection; all frozen final carriers retained equal-weighted",
+    "E_task_not_identifiable": "four folds, reciprocal action-specific relations, mirror context, learned-edge cut, carrier sign/zero, output cut/port swap and live-state audit separate generalization/value/route"
+  },
+  "claim_boundary": "bounded fixed-topology action-specific linear feature generalization -> frozen SG-57 resource0 selection-derived value -> context-dependent candidate-local Action preference only; no general value/context-general correctness, nonlinear/open-ended generalization, Q/planning, new selection or topology",
+  "formal_evidence": false,
+  "source_identity": [
+    {
+      "path": "src/se/subject_vm/prediction.py",
+      "sha256": "66099367f9cfadd36ac326e58775bbc0a231290d7004d44a567e500e4907c9a9"
+    },
+    {
+      "path": "src/se/subject_vm/runtime.py",
+      "sha256": "34f8eb3ecb426769164d22cd9cfb77bd0083ea20d9e4ccf04750f6d38e351657"
+    },
+    {
+      "path": "src/se/policy.py",
+      "sha256": "42e73bb3dac8117e56158ef82534cd66e42c279c33137298413eeced0cd157c9"
+    },
+    {
+      "path": "src/se/experiments/subject_vm_prediction_candidate_interpretation_pci0.py",
+      "sha256": "e30f17010a0e82360a22f993bc34ef8f2c7827ec31d7dfb2afc2878db47b6979"
+    },
+    {
+      "path": "src/se/experiments/subject_vm_prediction_selection_value_action_psv0.py",
+      "sha256": "0d8cf7fad1534ab6dc39037b03be6316ba6681fac821c7f017d4ba73907e9173"
+    },
+    {
+      "path": "src/se/experiments/subject_vm_prediction_learned_value_action_psv1.py",
+      "sha256": "572d059841f152fb9a9c812e34518ff9a3a20a302514818bdfe9c7aca9093016"
+    },
+    {
+      "path": "src/se/experiments/subject_vm_prediction_context_generalized_value_action_psv2.py",
+      "sha256": "0a7eda612cf78d9d5baff9658ddae195e0848da8fb5ebcf78ad5d2a940699c11"
+    },
+    {
+      "path": "tests/test_subject_vm_prediction_context_generalized_value_action_experiment.py",
+      "sha256": "a6ea1743aae9c5a166ffa7d142d588ec071c5b76d187430e8c040ba4cac448a4"
+    },
+    {
+      "path": "studies/d1z_subject_vm_prediction_context_generalized_value_action_psv2_v1/LOCAL_RUN_COMMANDS.md",
+      "sha256": "8b7a2bd120c06cf70129fcc609ced5c28db75df8eb97824c3eef1e63e0406072"
+    },
+    {
+      "path": "studies/d1z_subject_vm_prediction_context_generalized_value_action_psv2_v1/run_development.py",
+      "sha256": "9ee9b395e7367b1bd288eff95db45e1018f8eec6628336539e5b42ec045feeaf"
+    },
+    {
+      "path": "studies/d1z_subject_vm_prediction_context_generalized_value_action_psv2_v1/independent_assessment.py",
+      "sha256": "2e851cfbd7972729125e3b2a63dc34163c313c68275adea4ae79b9a0272e233e"
+    },
+    {
+      "path": "studies/d1z_subject_vm_prediction_context_generalized_value_action_psv2_v1/owner_audit.json",
+      "sha256": "cfe40fe8594083b195cdc0654abd05a65498ee04d2f22db1c6cc4c7c59656836"
+    },
+    {
+      "path": "docs/迭代/v0.193_PRED_SV2_非零上下文泛化候选到选择来源价值行为.md",
+      "sha256": "4287227c23f71eb7d6d313e47c783c6dc1af24ddd716717a0e5c74f6d2d62279"
+    },
+    {
+      "path": "studies/d1z_subject_vm_sg57_physical_seed_replication_psr01_v1/frozen/sg57_final_population_carriers.json",
+      "sha256": "1d8f7f379f20af029e04304b7fbbf3827867e04489420c8306fcb316327daf1e"
+    },
+    {
+      "path": "configs/mvp_short_subject_vm_thought_event_t8_chain_dynamics.json",
+      "sha256": "1ff687d96bffedef865e6ab7d7f6ccad82929c20f8d224d8018befac7a21e95b"
+    }
+  ],
+  "canonical_sha256": "d2e4473fbd0bd193bebb0bf4859ce049647233f173ce35158f4e31ab8935c502"
+}
