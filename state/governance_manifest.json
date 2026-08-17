@@ -30,8 +30,8 @@
   "active_task": {
     "id": "PRED-CF0",
     "type": "DEVELOPMENT_COMPONENT",
-    "status": "IMPLEMENTED_NOT_PREREGISTERED",
-    "purpose": "PRED-CF0 read-only pre-sample candidate consequence projection is implemented and compatibility-tested; freeze stop-first development target before any formal seed run. Comparison/control and TOPO-T0 remain blocked."
+    "status": "PREREGISTRATION_SOURCE_READY_NOT_FROZEN",
+    "purpose": "PRED-CF0 implementation and stop-first development machinery are ready; commit source identity, then freeze target before running seeds 68101..68108. No candidate comparison/control or TOPO-T0."
   },
   "active_experiment_id": "PRED-CF0",
   "next_experiment_ids": [],
