@@ -589,6 +589,19 @@
       "next_experiment_ids": [
         "PRED-SV1"
       ]
+    },
+    {
+      "id": "DEC-PRED-SV1-PREREG-SOURCE",
+      "status": "FROZEN_PROTOCOL_PENDING_TARGET",
+      "decision": "Freeze PRED-SV1 development protocol before formal execution: fresh seeds 69001..69008; ordinary reciprocal Action-effect prediction training over four nonzero contexts; held-out zero-context learned candidate projection with zero direct outcome samples; all eight SG-57 frozen source populations and every final carrier equal-weighted; prediction-binding cut, carrier sign/all-zero, output cut/port swap controls; source preference margin >=0.1 and 8/8 support. No formal seed may run before canonical target freeze.",
+      "basis": [
+        "EVID-PRED-SV1-OWNER-AUDIT",
+        "EVID-PRED-SV1-IMPLEMENTATION",
+        "EVID-PRED-SV1-PREREG-SOURCE"
+      ],
+      "next_experiment_ids": [
+        "PRED-SV1"
+      ]
     }
   ]
 }

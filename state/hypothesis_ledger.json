@@ -792,7 +792,7 @@
     },
     {
       "issue_id": "ISSUE-PRED-SV1",
-      "status": "ACTIVE_DESIGN_ADMITTED",
+      "status": "ACTIVE_PREREG_SOURCE_FROZEN_TARGET_PENDING",
       "question": "Can ordinarily learned pre-sample candidate resource0 consequences, rather than hand-supplied facts, compose with frozen SG-57 value semantics and candidate-own routing to produce reciprocal selection-consistent behavior?",
       "competing_explanations": [
         {
