@@ -1,6 +1,6 @@
 {
   "format_version": 1,
-  "active_experiment_id": "SG57-PSR-01",
+  "active_experiment_id": "SG57-PSR-01C",
   "next_experiment_ids": [],
   "experiments": [
     {
@@ -190,7 +190,7 @@
     },
     {
       "id": "SG57-PSR-01",
-      "status": "PREREGISTERED",
+      "status": "ABORTED_BEFORE_INTERPRETATION_RESOURCE_REDUNDANCY",
       "evidence_class": "DEVELOPMENT_REPLICATION",
       "source_doc": "docs/迭代/v0.193_SG57_关闭前最小归因审计与物理种子复现.md",
       "target_path": "studies/d1z_subject_vm_sg57_physical_seed_replication_psr01_v1/target.json",
@@ -218,7 +218,41 @@
       "evidence_ids": [],
       "stop_first_enforced": true,
       "formal_evidence": false,
-      "note": "TA-01 complete; run the already-frozen two-fresh-physical-seed replication next."
+      "note": "Execution stopped after 48/1448 raw records solely because source-level code audit showed exact sign-class redundancy on the 5-core environment. No partial effect/outcome was read or interpreted. Superseded by PSR-01C."
+    },
+    {
+      "id": "SG57-PSR-01C",
+      "status": "PREREGISTERED",
+      "evidence_class": "DEVELOPMENT_REPLICATION_AUDIT",
+      "source_doc": "docs/迭代/v0.193_SG57_PSR01C_符号类等价物理种子复现.md",
+      "target_path": "studies/d1z_subject_vm_sg57_physical_seed_replication_psr01c_v1/target.json",
+      "target_identity": "1daa5fd0d352f4c76ca91318ba9defa2b50cc723ddb60017a6127eb843c8b0ec",
+      "purpose": "Use exact positive/zero/negative sign classes and frozen class counts to reproduce the full SG-57 population aggregate under the same two fresh physical seeds per source, with a JSON-only independent assessor.",
+      "stop_conditions": [
+        "Stop stage closure if any fixture-healthy fresh-seed recoding cell has non-positive exact weighted whole-population edge or physical reweight.",
+        "Stop if both fresh seeds for any source are fixture-unhealthy.",
+        "Stop compressed execution if single-active-node sign equivalence is not exact."
+      ],
+      "support_conditions": [
+        "Every source has at least one healthy fresh physical seed and no healthy cell has non-positive weighted aggregate.",
+        "Positive class passes fixture floors/direction, zero class is exact-null, and negative class is negative when present."
+      ],
+      "discriminates_explanations": [
+        "HYP-CLOSE-A-EXPOSURE",
+        "HYP-CLOSE-E-IDENTIFIABILITY"
+      ],
+      "new_mechanism": false,
+      "resource_policy": {
+        "parallel_workers_required": true,
+        "required_worker_flags": [
+          "--max-workers"
+        ]
+      },
+      "runbook": "studies/d1z_subject_vm_sg57_physical_seed_replication_psr01c_v1/LOCAL_RUN_COMMANDS.md",
+      "evidence_ids": [],
+      "stop_first_enforced": true,
+      "formal_evidence": false,
+      "supersedes_experiment_id": "SG57-PSR-01"
     }
   ]
 }
