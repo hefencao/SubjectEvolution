@@ -221,6 +221,17 @@
         "EVID-BIND-G0-DEVELOPMENT-INVALID-AUDIT"
       ],
       "source_doc": "docs/results/BIND_G0_ACTION_EFFECT_TRANSFER_DEVELOPMENT.md"
+    },
+    {
+      "id": "DEC-PRED-ERR-I0-ADMISSION",
+      "status": "CONFIRMED_DESIGN_ADMISSION",
+      "decision": "Post-BIND-G0 state-first review does not open TOPO-T0. Admit only PRED-ERR-I0: a default-disabled neutral prediction-error extension of existing feedback ingress so ordinary graph-owned interpretation and existing sampled-policy feedback plasticity can consume prediction error while prediction owner remains Action-isolated.",
+      "evidence_ids": [
+        "EVID-PRED-ERR-OWNER-AUDIT",
+        "EVID-PRED-P1-DEVELOPMENT",
+        "EVID-BIND-G0-DEVELOPMENT"
+      ],
+      "source_doc": "docs/迭代/v0.193_PRED_ERR_I0_预测误差图内消费桥.md"
     }
   ]
 }

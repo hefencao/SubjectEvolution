@@ -1,6 +1,6 @@
 {
   "format_version": 1,
-  "active_experiment_id": "BIND-G0",
+  "active_experiment_id": "PRED-ERR-I0",
   "next_experiment_ids": [],
   "experiments": [
     {
@@ -483,6 +483,53 @@
       "invalid_target_identity": "60f7432cf42e7a9847ac827eb35c096fe3c415f4ecb2ee000923561a73566458",
       "supersedes_target_identity": "60f7432cf42e7a9847ac827eb35c096fe3c415f4ecb2ee000923561a73566458",
       "result_summary": "Replacement target 0399f46af2dfe9fb4585640707f00c9124ecd950e1e00979421e12af14d17946 supported 8/8; transfer MAE <=0.158204 vs scratch 0.75, binding-cut 0.5, source-copy ~1.0, representation-cut=scratch; independent raw-state assessor all_gates=true."
+    },
+    {
+      "id": "PRED-ERR-I0",
+      "status": "DESIGN_ADMITTED_NOT_PREREGISTERED",
+      "evidence_class": "DEVELOPMENT",
+      "source_doc": "docs/迭代/v0.193_PRED_ERR_I0_预测误差图内消费桥.md",
+      "purpose": "Test whether existing graph-owned feedback/policy machinery can consume neutral prediction error through the existing feedback ingress while prediction ownership remains Action-isolated.",
+      "stop_conditions": [
+        "Stop if a second policy/value network, Action selector, reward scalar, correct-Action label, or topology mutation is required.",
+        "Stop if prediction owner directly writes Action potentials, policy learned deltas, output ownership, or sampled-policy eligibility.",
+        "Stop if settled prediction error cannot be identity/tick/event matched to the latest ObjectiveEvent without observer injection.",
+        "Stop if error-ingress cut or zero-error controls produce a prediction-error-specific policy update.",
+        "Keep TOPO-T0 blocked even if this fixed-topology component succeeds."
+      ],
+      "support_conditions": [
+        "Prediction error is an optional default-disabled extension of existing feedback ingress and is read only through node_feedback_port/gate.",
+        "Only matching settled error for the latest ObjectiveEvent is exposed; stale/nonmatching error is not selected.",
+        "Positive and negative error produce opposite future sampled-policy learned updates under controlled graph-owned interpretation with the same realized Objective-Fact.",
+        "Prediction-error-ingress cut, feedback-port cut, and zero-error are exact-null.",
+        "Prediction owner remains Action/policy isolated and lifecycle contracts remain intact."
+      ],
+      "discriminates_explanations": [
+        "HYP-PREDERR-A-EXPOSURE",
+        "HYP-PREDERR-B-OWNER",
+        "HYP-PREDERR-C-VALUE",
+        "HYP-PREDERR-D-SELECTION",
+        "HYP-PREDERR-E-IDENTIFIABILITY"
+      ],
+      "new_mechanism": true,
+      "mechanism_admission": {
+        "mechanism_kind": "route",
+        "status": "ADMITTED-FIXED-TOPOLOGY-NEUTRAL-ERROR-INGRESS-ONLY",
+        "unexplained_observation_evidence_ids": [
+          "EVID-PRED-ERR-OWNER-AUDIT",
+          "EVID-PRED-P1-DEVELOPMENT",
+          "EVID-BIND-G0-DEVELOPMENT"
+        ],
+        "existing_mechanisms_inadequate_reason": "PRED/BIND retain settled prediction error only inside SubjectVMPredictionOwner. Existing feedback ingress and policy plasticity can consume graph-visible carriers but have no route from prediction_owner.error_values; prediction terminal-neutral constraints correctly prevent Action leakage."
+      },
+      "resource_policy": {
+        "parallel_workers_required": false
+      },
+      "evidence_ids": [
+        "EVID-PRED-ERR-OWNER-AUDIT"
+      ],
+      "stop_first_enforced": true,
+      "formal_evidence": false
     }
   ]
 }
