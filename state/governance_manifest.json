@@ -30,8 +30,8 @@
   "active_task": {
     "id": "PRED-CI0",
     "type": "DEVELOPMENT_COMPONENT",
-    "status": "PREREGISTERED_NOT_RUN",
-    "purpose": "PRED-CI0 target af05be0908d7d2f17c63393a071dd8f5fbe6ca149f29ec03b8900ccf61609190 is frozen and source-verified on 13 preregistration files. Development seeds 68301..68308 may now run exactly under the frozen protocol with --max-workers; no threshold/source edits; next=[] and TOPO-T0 blocked."
+    "status": "COMPLETE_DEVELOPMENT_SUPPORTED",
+    "purpose": "PRED-CI0 is bounded DEVELOPMENT-SUPPORTED 8/8: existing graph-owned value/context interpretation can read pre-sample candidate Objective-Facts read-only on isolated clones. No comparator/ranking/Action routing/topology is qualified; next=[] and TOPO-T0 remains blocked."
   },
   "active_experiment_id": "PRED-CI0",
   "next_experiment_ids": [],

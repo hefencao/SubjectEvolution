@@ -259,6 +259,16 @@
         "No fitness selection or evolved context-value qualification",
         "No pre-sample candidate Action comparison or routing"
       ]
+    },
+    {
+      "id": "CAP-PRED-CI0-CANDIDATE-GRAPH-INTERPRETATION",
+      "status": "DEVELOPMENT_SUPPORTED_READ_ONLY",
+      "owner": "Subject Graph graph-owned modulation readout consuming PRED-CF0 candidate Objective-Facts only on isolated counterfactual clones",
+      "evidence_ids": [
+        "EVID-PRED-CI0-DEVELOPMENT"
+      ],
+      "supports": "bounded pre-sample per-candidate Objective-Fact -> graph-owned context interpretation without live writes",
+      "does_not_support": "candidate comparison/ranking, utility/reward, winner selection, Action routing/control, planning, topology evolution, general evolved value system"
     }
   ]
 }

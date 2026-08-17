@@ -631,7 +631,7 @@
     },
     {
       "id": "PRED-CI0",
-      "status": "PREREGISTERED_NOT_RUN",
+      "status": "COMPLETE_DEVELOPMENT_SUPPORTED",
       "evidence_class": "DEVELOPMENT",
       "source_doc": "docs/迭代/v0.193_PRED_CI0_候选后果图内解释桥.md",
       "purpose": "Test whether the existing graph-owned value/context substrate can read-only interpret PRED-CF0 candidate Objective-Fact vectors before sampling, without ranking or Action routing.",
@@ -689,7 +689,8 @@
         "EVID-SG31-CONTEXT-VALUE-CANDIDATE-SPACE",
         "EVID-PRED-CI0-OWNER-AUDIT",
         "EVID-PRED-CI0-IMPLEMENTATION",
-        "EVID-PRED-CI0-PREREGISTRATION"
+        "EVID-PRED-CI0-PREREGISTRATION",
+        "EVID-PRED-CI0-DEVELOPMENT"
       ],
       "stop_first_enforced": true,
       "formal_evidence": false,
@@ -716,7 +717,8 @@
       ],
       "preregistration_protocol": "8 frozen seeds; heldout fold by seed index; no candidate projection/interpretation during training; complete raw live-state arrays; independent assessor; explicit --max-workers",
       "target_path": "studies/d1z_subject_vm_prediction_candidate_interpretation_pci0_v1/target.json",
-      "target_identity": "af05be0908d7d2f17c63393a071dd8f5fbe6ca149f29ec03b8900ccf61609190"
+      "target_identity": "af05be0908d7d2f17c63393a071dd8f5fbe6ca149f29ec03b8900ccf61609190",
+      "result_summary": "8/8 frozen seeds and independent raw-state assessor all-gates. Max candidate error 1.788e-07; max interpretation error 2.980e-08; context effect ~1.0; causal cuts and raw live-state equality passed. Claim remains read-only per-candidate graph interpretation only."
     }
   ]
 }
