@@ -711,6 +711,17 @@
         "docs/迭代/v0.193_PRED_SV2_非零上下文泛化候选到选择来源价值行为.md"
       ],
       "result": "Formal protocol frozen before target generation: fresh seeds 69101..69108, 8 frozen SG-57 sources with fold=source_index mod4, both Actions trained on 3/4 nonzero corners, reciprocal action-specific feature weights +/-[0.75,0.25], zero heldout samples, mirror-context and learned-edge cut plus carrier sign/zero/output/port controls, all final carriers equal-weighted, source margin >=0.1 and 8/8 required. Formal execution remains forbidden until target freeze."
+    },
+    {
+      "id": "EVID-PRED-SV2-PREREGISTRATION",
+      "experiment_id": "PRED-SV2",
+      "class": "PREREGISTRATION",
+      "preregistration_commit": "0be78795b00595a87bbc726ddf588118bd920a6a",
+      "artifacts": [
+        "studies/d1z_subject_vm_prediction_context_generalized_value_action_psv2_v1/target.json",
+        "studies/d1z_subject_vm_prediction_context_generalized_value_action_psv2_v1/LOCAL_RUN_COMMANDS.md"
+      ],
+      "result": "Canonical target d2e4473fbd0bd193bebb0bf4859ce049647233f173ce35158f4e31ab8935c502 freezes 15 source identities, fresh seeds 69101..69108, 8 SG-57 source populations, fold=source_index mod4 nonzero heldout corners with zero direct samples for both Actions, reciprocal action-specific feature weights +/-[0.75,0.25], mirror-context and all learned action-feature edge cut, carrier sign/zero/output/port controls, source margin 0.1 and 8/8 support before formal execution."
     }
   ]
 }
