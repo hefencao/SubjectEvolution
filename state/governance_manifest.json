@@ -26,17 +26,18 @@
     "state/decision_ledger.json",
     "state/evidence_ledger.json"
   ],
-  "active_research_line": "PREDICTION-P1-FIXED-TOPOLOGY-COMPLETE",
+  "active_research_line": "PREDICTION-G0-FIXED-TOPOLOGY-GENERALIZATION",
   "active_task": {
-    "id": "PRED-P1",
+    "id": "PRED-G0",
     "type": "DEVELOPMENT_COMPONENT",
-    "status": "COMPLETE_DEVELOPMENT_SUPPORTED",
-    "purpose": "Freeze P1 fixed-topology Objective-Fact prediction component result; keep PRED-G0/TOPO-T0 blocked pending separate state-first review."
+    "status": "DESIGN_ADMITTED",
+    "purpose": "Test fixed-topology feature-conditioned Objective-Fact prediction generalization by reusing P1 prediction ownership and existing graph edge learned-delta storage; keep TOPO-T0 blocked."
   },
-  "active_experiment_id": "PRED-P1",
-  "next_experiment_ids": [],
+  "active_experiment_id": "PRED-G0",
+  "next_experiment_ids": [
+    "PRED-G0"
+  ],
   "hard_blocks": [
-    "PRED-G0",
     "TOPO-T0"
   ],
   "handoff_required_tokens": [
