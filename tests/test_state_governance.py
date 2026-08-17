@@ -34,16 +34,17 @@ def test_machine_state_has_exact_canonical_first_read_plane() -> None:
         assert (ROOT / relative).is_file()
 
 
-def test_current_sequence_matches_completed_prediction_progression() -> None:
+def test_current_sequence_matches_registry_and_preserves_frozen_prediction_progression() -> None:
     manifest = _json("state/governance_manifest.json")
     experiments = _json("state/experiment_registry.json")
-    assert manifest["active_experiment_id"] == experiments["active_experiment_id"] == "PRED-G0"
-    assert manifest["active_task"]["id"] == "PRED-G0"
-    assert manifest["active_task"]["status"] == "COMPLETE_DEVELOPMENT_SUPPORTED"
-    assert manifest["next_experiment_ids"] == experiments["next_experiment_ids"] == []
+    active_id = manifest["active_experiment_id"]
+    assert active_id == experiments["active_experiment_id"]
+    assert manifest["active_task"]["id"] == active_id
+    assert manifest["next_experiment_ids"] == experiments["next_experiment_ids"]
     assert "TOPO-T0" in set(manifest["hard_blocks"])
     assert {"PRED-P1", "PRED-G0"}.isdisjoint(set(manifest["hard_blocks"]))
     by_id = {item["id"]: item for item in experiments["experiments"]}
+    assert by_id[active_id]["status"] == manifest["active_task"]["status"]
     assert by_id["KNOW-CONTROL-01"]["status"] == "COMPLETE_DEVELOPMENT_SUPPORTED"
     assert by_id["KNOW-CONTROL-01"]["new_mechanism"] is False
     assert by_id["ATTR-TRACE-01"]["status"] == "COMPLETE_AUDIT_SUPPORTED"
@@ -55,17 +56,25 @@ def test_current_sequence_matches_completed_prediction_progression() -> None:
     assert by_id["PRED-G0"]["new_mechanism"] is False
 
 
-def test_active_issue_carries_all_five_competing_explanation_classes() -> None:
+def test_active_or_incomplete_issue_carries_all_five_competing_explanation_classes() -> None:
     ledger = _json("state/hypothesis_ledger.json")
-    active = [item for item in ledger["issues"] if item["status"] == "ACTIVE"]
-    for issue in active:
-        classes = {item["class"] for item in issue["competing_explanations"]}
+    manifest = _json("state/governance_manifest.json")
+    experiments = _json("state/experiment_registry.json")
+    active_id = manifest["active_experiment_id"]
+    active_experiment = next(item for item in experiments["experiments"] if item["id"] == active_id)
+    active_hypotheses = set(active_experiment.get("discriminates_explanations", []))
+    matching = [
+        issue for issue in ledger["issues"]
+        if active_hypotheses & {item["id"] for item in issue["competing_explanations"]}
+    ]
+    if not str(manifest["active_task"]["status"]).startswith("COMPLETE_"):
+        assert len(matching) == 1
+        classes = {item["class"] for item in matching[0]["competing_explanations"]}
         assert classes == set(CANONICAL_FAILURE_CLASSES)
-    if not active:
-        manifest = _json("state/governance_manifest.json")
-        assert str(manifest["active_task"]["status"]).startswith("COMPLETE_")
-        decisions = {item["id"]: item for item in _json("state/decision_ledger.json")["decisions"]}
-        assert decisions["DEC-PRED-G0-DEVELOPMENT"]["status"] == "CONFIRMED"
+    else:
+        for issue in matching:
+            classes = {item["class"] for item in issue["competing_explanations"]}
+            assert classes == set(CANONICAL_FAILURE_CLASSES)
 
 
 def test_new_mechanisms_remain_gated_while_existing_knowledge_route_is_reused() -> None:
@@ -76,6 +85,11 @@ def test_new_mechanisms_remain_gated_while_existing_knowledge_route_is_reused() 
     assert proposals["MECH-GENERALIZATION-CONTROL"]["status"] == "DEVELOPMENT_SUPPORTED_EXPERIMENT_ONLY_NO_PRODUCTION_PROMOTION"
     assert proposals["MECH-PRED-P1"]["status"] == "DEVELOPMENT_SUPPORTED_FIXED_TOPOLOGY_ONLY"
     assert proposals["MECH-PRED-P1"]["unexplained_observation_evidence_ids"]
+    bind = proposals.get("MECH-BIND-G0")
+    if bind is not None:
+        assert bind["mechanism_kind"] == "route"
+        assert bind["unexplained_observation_evidence_ids"]
+        assert "TOPO" not in bind["statement"].upper()
 
 
 def test_second_occurrence_incidents_have_machine_automation_assessment() -> None:

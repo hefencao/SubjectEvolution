@@ -583,11 +583,21 @@ class SubjectVMRuntime:
     def prediction_enabled(self) -> bool:
         return self.cfg.prediction_enabled
 
-    def commit_prediction(self, rows: np.ndarray, *, tick: int) -> SubjectVMPredictionProjectionBatch:
+    def commit_prediction(
+        self,
+        rows: np.ndarray,
+        *,
+        tick: int,
+        sampled_actions: np.ndarray | None = None,
+    ) -> SubjectVMPredictionProjectionBatch:
         if not self.prediction_enabled or self.storage is None or self.prediction_owner is None:
             raise RuntimeError("subject_vm prediction is not enabled")
         batch = commit_predictions(
-            self.storage, self.prediction_owner, rows=np.asarray(rows, dtype=np.int32), tick=int(tick)
+            self.storage,
+            self.prediction_owner,
+            rows=np.asarray(rows, dtype=np.int32),
+            tick=int(tick),
+            sampled_actions=None if sampled_actions is None else np.asarray(sampled_actions, dtype=np.int16),
         )
         self.prediction_accounting.record_commitment(batch)
         return batch

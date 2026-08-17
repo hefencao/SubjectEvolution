@@ -405,7 +405,7 @@
     },
     {
       "id": "BIND-G0",
-      "status": "DESIGN_ADMITTED_NOT_PREREGISTERED",
+      "status": "IMPLEMENTED_NOT_PREREGISTERED",
       "evidence_class": "DEVELOPMENT",
       "source_doc": "docs/迭代/v0.193_BIND_G0_ActionEffectBindingTransfer.md",
       "target_path": null,
@@ -461,7 +461,19 @@
         "EVID-PRED-G0-DEVELOPMENT"
       ],
       "stop_first_enforced": true,
-      "formal_evidence": false
+      "formal_evidence": false,
+      "implementation": {
+        "route": "P1 prediction owner + sampled Action identity via node_output_port + ordinary edge_learned_forward_gate_delta",
+        "owner_schema": "se-subject-vm-prediction-owner-v3",
+        "default_disabled": true,
+        "focused_validation": "43 passed across P0/P1/PRED-G0/BIND-G0/stage2/policy-decision eligibility",
+        "files": [
+          "src/se/subject_vm/config.py",
+          "src/se/subject_vm/prediction.py",
+          "src/se/subject_vm/runtime.py",
+          "tests/test_subject_vm_prediction_bind_g0.py"
+        ]
+      }
     }
   ]
 }
