@@ -26,14 +26,14 @@
     "state/decision_ledger.json",
     "state/evidence_ledger.json"
   ],
-  "active_research_line": "BIND-G0-COMPLETE-NEXT-REVIEW",
+  "active_research_line": "PRED-ERR-I0-NEUTRAL-ERROR-CONSUMPTION",
   "active_task": {
-    "id": "BIND-G0",
+    "id": "PRED-ERR-I0",
     "type": "DEVELOPMENT_COMPONENT",
-    "status": "COMPLETE_DEVELOPMENT_SUPPORTED",
-    "purpose": "BIND-G0 fixed-topology sampled-Action consequence binding transfer is development-supported under replacement raw-state-audited target; next action requires separate state-first review."
+    "status": "DESIGN_ADMITTED_NOT_PREREGISTERED",
+    "purpose": "Test whether existing graph-owned feedback/policy machinery can consume runtime-owned neutral prediction error through existing feedback ingress without giving prediction owner direct Action control."
   },
-  "active_experiment_id": "BIND-G0",
+  "active_experiment_id": "PRED-ERR-I0",
   "next_experiment_ids": [],
   "hard_blocks": [
     "TOPO-T0"

@@ -422,6 +422,73 @@
           ]
         }
       ]
+    },
+    {
+      "issue_id": "ISSUE-PRED-ERROR-CONSUMPTION",
+      "status": "ACTIVE",
+      "question": "Can existing graph-owned feedback/policy machinery consume neutral prediction error without giving the prediction owner direct Action control?",
+      "competing_explanations": [
+        {
+          "id": "HYP-PREDERR-A-EXPOSURE",
+          "class": "A_signal_exposure_insufficient",
+          "status": "CONTROLLED_BY_NEXT_ACTIVATION_EXPOSURE",
+          "statement": "A missing effect could reflect error timing/exposure rather than missing downstream machinery; expose only the matching settled error at the immediately following activation.",
+          "evidence_ids": [
+            "EVID-PRED-ERR-OWNER-AUDIT"
+          ],
+          "next_experiment_ids": [
+            "PRED-ERR-I0"
+          ]
+        },
+        {
+          "id": "HYP-PREDERR-B-OWNER",
+          "class": "B_owner_missing",
+          "status": "SUPPORTED_ROUTE_GAP",
+          "statement": "Prediction error is runtime-owned but has no ordinary graph ingress, while existing feedback/policy owners cannot read prediction-owner dynamic state.",
+          "evidence_ids": [
+            "EVID-PRED-ERR-OWNER-AUDIT",
+            "EVID-PRED-P1-DEVELOPMENT",
+            "EVID-BIND-G0-DEVELOPMENT"
+          ],
+          "next_experiment_ids": [
+            "PRED-ERR-I0"
+          ]
+        },
+        {
+          "id": "HYP-PREDERR-C-VALUE",
+          "class": "C_value_system_absent",
+          "status": "NEUTRALIZED_BY_CONTROLLED_GRAPH_INTERPRETATION",
+          "statement": "A general value system is not required to test the wiring; controlled graph-owned sign interpretation localizes route sufficiency without qualifying value formation.",
+          "evidence_ids": [
+            "EVID-SG57-FORMAL"
+          ],
+          "next_experiment_ids": [
+            "PRED-ERR-I0"
+          ]
+        },
+        {
+          "id": "HYP-PREDERR-D-SELECTION",
+          "class": "D_selection_pressure_insufficient",
+          "status": "NOT_APPLICABLE",
+          "statement": "This is a fixed-topology non-evolutionary component assay; selection pressure is not a rescue explanation.",
+          "evidence_ids": [],
+          "next_experiment_ids": [
+            "PRED-ERR-I0"
+          ]
+        },
+        {
+          "id": "HYP-PREDERR-E-IDENTIFIABILITY",
+          "class": "E_task_not_identifiable",
+          "status": "CONTROLLED_BY_SAME_OUTCOME_ERROR_SIGN_AND_CUTS",
+          "statement": "Use the same realized Objective-Fact with positive/negative/zero prediction error plus ingress/port cuts to separate prediction-error consumption from raw outcome or generic policy drift.",
+          "evidence_ids": [
+            "EVID-PRED-ERR-OWNER-AUDIT"
+          ],
+          "next_experiment_ids": [
+            "PRED-ERR-I0"
+          ]
+        }
+      ]
     }
   ],
   "mechanism_proposals": [
@@ -475,6 +542,20 @@
       "existing_mechanisms_inadequate_reason": "Existing prediction commitment is Action-neutral and cannot know the actual sampled Action before consequence; realized action_ids arrive too late and sampled-policy eligibility has a different feedback-plasticity owner.",
       "next_experiment_id": "BIND-G0",
       "note": "BIND-G0 replacement target supported 8/8 with independent raw-state audit. No topology mechanism is admitted by this positive fixed-topology result."
+    },
+    {
+      "id": "MECH-PRED-ERR-I0",
+      "status": "ADMITTED_FIXED_TOPOLOGY_NEUTRAL_ROUTE_ONLY",
+      "mechanism_kind": "route",
+      "statement": "Append the latest matching settled Objective-Fact prediction-error vector to the existing feedback ingress and reuse node_feedback_port/gate, graph-owned modulation, sampled-policy eligibility and feedback plasticity; do not add a second policy/value network or direct prediction-to-Action path.",
+      "unexplained_observation_evidence_ids": [
+        "EVID-PRED-ERR-OWNER-AUDIT",
+        "EVID-PRED-P1-DEVELOPMENT",
+        "EVID-BIND-G0-DEVELOPMENT"
+      ],
+      "existing_mechanisms_inadequate_reason": "The prediction owner retains error state but current feedback ingress has no access to it; terminal-neutral prediction isolation prevents accidental graph/Action leakage. Existing downstream graph/policy owners are otherwise present and reusable.",
+      "next_experiment_id": "PRED-ERR-I0",
+      "note": "Topology remains hard-blocked. This admission is only an ingress/consumption bridge."
     }
   ],
   "mechanism_admission_rule": {

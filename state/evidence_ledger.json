@@ -186,6 +186,16 @@
         "docs/results/BIND_G0_ACTION_EFFECT_TRANSFER_DEVELOPMENT.md"
       ],
       "result": "Replacement frozen target 0399f46af2dfe9fb4585640707f00c9124ecd950e1e00979421e12af14d17946: 8/8 seeds supported. max transfer MAE 0.1582031287, scratch MAE 0.75, min advantage 0.5917968713, binding-cut 0.5, source-copy ~1.0, representation-cut/scratch gap 0; independent raw-state assessor all_gates=true."
+    },
+    {
+      "id": "EVID-PRED-ERR-OWNER-AUDIT",
+      "experiment_id": "PRED-ERR-I0",
+      "class": "CONTRACT_AUDIT",
+      "artifacts": [
+        "studies/d1z_subject_vm_prediction_error_ingress_pei0_v1/owner_audit.json",
+        "docs/迭代/v0.193_PRED_ERR_I0_预测误差图内消费桥.md"
+      ],
+      "result": "Source audit: PRED/BIND own settled neutral prediction error but no ordinary Subject Graph ingress can read it. Existing feedback-port mutation, graph-owned modulation, sampled-policy eligibility and feedback plasticity are reusable; only a default-disabled neutral error-ingress route is admitted."
     }
   ]
 }

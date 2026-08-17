@@ -1,0 +1,19 @@
+{
+  "schema": "se-subject-vm-prediction-error-ingress-owner-audit-v1",
+  "observation": "PRED-P1/PRED-G0/BIND-G0 own neutral Objective-Fact prediction commitments and settled error, but the settled prediction error is retained only inside SubjectVMPredictionOwner and is not graph-visible through ordinary input/feedback/recall/signal owners.",
+  "prediction_owner_error_state_present": true,
+  "prediction_owner_direct_action_control_present": false,
+  "action_conditioned_prediction_readout_terminal_neutral": true,
+  "feedback_ingress_reads_realized_objective_event": true,
+  "feedback_plasticity_reads_graph_visible_feedback_and_prior_policy_eligibility": true,
+  "prediction_error_to_feedback_ingress_route_present": false,
+  "prediction_error_to_ordinary_graph_route_present": false,
+  "existing_feedback_port_owner_reusable": true,
+  "existing_feedback_port_birth_mutation_reusable": true,
+  "existing_policy_decision_eligibility_reusable": true,
+  "existing_graph_owned_modulation_reusable": true,
+  "minimal_missing_route": "Append the latest settled coordinate-preserving prediction-error vector as an optional neutral segment of the existing feedback ingress; keep node_feedback_port/gate as the only graph ingress owner and keep prediction owner unable to write Action potentials or policy parameters directly.",
+  "topology_change_required": false,
+  "new_parameter_table_required": false,
+  "claim_boundary": "Owner audit only. It admits a bounded prediction-error ingress/consumption component, not prediction-driven Action selection, reward prediction error semantics, planning, or topology mutation."
+}
