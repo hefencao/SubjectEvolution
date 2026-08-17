@@ -577,6 +577,18 @@
       "next_experiment_ids": [
         "PRED-SV1"
       ]
+    },
+    {
+      "id": "DEC-PRED-SV1-IMPLEMENTATION",
+      "status": "CONFIRMED_IMPLEMENTATION_BOUNDARY",
+      "decision": "Implement PRED-SV1 only as study-side composition. Reciprocal Action-effect outcomes are learned through ordinary sampled-Action prediction settlement; held-out zero-context candidate facts come only from existing candidate projection; every assigned SG-57 final carrier is retained equal-weighted and each interpreted candidate routes only to its own Action coordinate. No shared owner or hand-supplied formal candidate fact is introduced. Formal execution remains blocked until target freeze.",
+      "basis": [
+        "EVID-PRED-SV1-OWNER-AUDIT",
+        "EVID-PRED-SV1-IMPLEMENTATION"
+      ],
+      "next_experiment_ids": [
+        "PRED-SV1"
+      ]
     }
   ]
 }

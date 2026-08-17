@@ -937,7 +937,7 @@
     },
     {
       "id": "PRED-SV1",
-      "status": "DESIGN_ADMITTED_IMPLEMENTATION_PENDING",
+      "status": "IMPLEMENTED_NOT_PREREGISTERED",
       "evidence_class": "DEVELOPMENT",
       "source_doc": "docs/迭代/v0.193_PRED_SV1_学习候选后果到选择来源价值行为闭环.md",
       "purpose": "Test whether an ordinarily learned pre-sample candidate resource0 consequence surface can feed frozen SG-57 selection-derived resource0 semantics and candidate-own existing Action routing under reciprocal learned Action-effect recoding, without hand-supplied candidate facts.",
@@ -987,12 +987,13 @@
         "EVID-PRED-CF0-DEVELOPMENT",
         "EVID-SG57-FORMAL",
         "EVID-PRED-SV0-DEVELOPMENT",
-        "EVID-PRED-SV1-OWNER-AUDIT"
+        "EVID-PRED-SV1-OWNER-AUDIT",
+        "EVID-PRED-SV1-IMPLEMENTATION"
       ],
       "stop_first_enforced": true,
       "formal_evidence": false,
       "runbook": "studies/d1z_subject_vm_prediction_learned_value_action_psv1_v1/LOCAL_RUN_COMMANDS.md",
-      "implementation_note": "Design admitted only; no formal target exists and no 690xx formal seed is authorized."
+      "implementation_note": "Study-only implementation complete: ordinary reciprocal Action-effect prediction learning -> existing pre-sample candidate projection -> frozen SG-57 whole-population resource0 interpretation -> candidate-own Action route. Nonformal smoke covers source 0 and the unique negative-carrier source; prediction-binding cut collapses candidate difference/preference. No shared runtime/config/storage/checkpoint/policy delta; formal 690xx remains unauthorized until target freeze."
     }
   ]
 }
