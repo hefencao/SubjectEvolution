@@ -1,7 +1,9 @@
 {
   "format_version": 1,
-  "active_experiment_id": "PRED-P1",
-  "next_experiment_ids": [],
+  "active_experiment_id": "PRED-G0",
+  "next_experiment_ids": [
+    "PRED-G0"
+  ],
   "experiments": [
     {
       "id": "SG-55",
@@ -343,6 +345,57 @@
       "evidence_ids": [
         "EVID-P0-STORAGE-AUDIT",
         "EVID-PRED-P1-DEVELOPMENT"
+      ],
+      "stop_first_enforced": true,
+      "formal_evidence": false
+    },
+    {
+      "id": "PRED-G0",
+      "status": "DESIGN_ADMITTED",
+      "evidence_class": "DEVELOPMENT",
+      "source_doc": "docs/迭代/v0.193_PRED_G0_固定拓扑特征条件客观后果泛化.md",
+      "target_path": "studies/d1z_subject_vm_prediction_g0_feature_generalization_v1/target.json",
+      "target_identity": null,
+      "purpose": "Test whether existing P1 prediction ownership plus existing graph edge learned-delta storage can learn a shared visible-feature to Objective-Fact relation and predict a zero-sample held-out feature combination under fixed topology.",
+      "stop_conditions": [
+        "No second generalization/prediction network, context lookup, correct Action or value label may enter the subject path.",
+        "Prediction edge writes must use commitment-time eligibility and remain confined to direct incoming prediction edges.",
+        "Held-out target must have zero direct outcome samples; edge-write-cut must keep learned edge deltas exact-zero; feature-cut must remain null.",
+        "Any Action/value coupling, birth inheritance of acquired edge state, or failure of checkpoint/clone eligibility identity holds the route.",
+        "All 32 frozen seed/fold intact cells must predict the held-out target Objective-Fact direction correctly."
+      ],
+      "support_conditions": [
+        "8 frozen seeds x 4 leave-one-out contexts all pass intact held-out direction.",
+        "Edge-write-cut exact-zero learned edge delta and fails target direction.",
+        "Feature-cut exact-null.",
+        "Writes remain within direct incoming prediction edges; Action potentials exact-zero.",
+        "Pending edge eligibility is checkpoint/clone identity and acquired edge delta/eligibility reset at birth."
+      ],
+      "discriminates_explanations": [
+        "HYP-PREDG0-A-EXPOSURE",
+        "HYP-PREDG0-B-OWNER",
+        "HYP-PREDG0-E-IDENTIFIABILITY"
+      ],
+      "new_mechanism": false,
+      "mechanism_admission": {
+        "mechanism_kind": "route",
+        "status": "REUSE-EXISTING-PREDICTION-OWNER-AND-EDGE-DELTA",
+        "unexplained_observation_evidence_ids": [
+          "EVID-PRED-P1-DEVELOPMENT",
+          "EVID-GEN-CONTROL-01-DEVELOPMENT"
+        ],
+        "existing_mechanisms_inadequate_reason": "P1 owns neutral prediction commitment/error but only writes node prediction bias; existing graph edge learned-delta storage is present but prediction settlement does not snapshot/write feature-conditioned edge contributions. No new generalization owner is admitted."
+      },
+      "resource_policy": {
+        "parallel_workers_required": true,
+        "required_worker_flags": [
+          "--max-workers"
+        ]
+      },
+      "runbook": "studies/d1z_subject_vm_prediction_g0_feature_generalization_v1/LOCAL_RUN_COMMANDS.md",
+      "evidence_ids": [
+        "EVID-PRED-P1-DEVELOPMENT",
+        "EVID-GEN-CONTROL-01-DEVELOPMENT"
       ],
       "stop_first_enforced": true,
       "formal_evidence": false

@@ -308,6 +308,65 @@
           ]
         }
       ]
+    },
+    {
+      "issue_id": "ISSUE-PRED-G0",
+      "status": "ACTIVE_DESIGN_ADMITTED",
+      "question": "Can the production Subject Graph reuse P1 prediction ownership and existing learned edge deltas to learn a fixed-topology visible-feature consequence relation that predicts a zero-sample held-out feature combination?",
+      "competing_explanations": [
+        {
+          "id": "HYP-PREDG0-A-EXPOSURE",
+          "class": "A_signal_exposure_insufficient",
+          "status": "ACTIVE_CONTROLLED",
+          "statement": "Failure may be insufficient source-context exposure rather than missing reusable relation learning.",
+          "evidence_ids": [
+            "EVID-GEN-CONTROL-01-DEVELOPMENT"
+          ],
+          "next_experiment_ids": [
+            "PRED-G0"
+          ]
+        },
+        {
+          "id": "HYP-PREDG0-B-OWNER",
+          "class": "B_owner_missing",
+          "status": "ACTIVE_REUSE_TEST",
+          "statement": "P1 prediction owner exists; the remaining missing capability may be only commit-time edge eligibility/write into existing learned edge deltas, not a new generalization owner.",
+          "evidence_ids": [
+            "EVID-PRED-P1-DEVELOPMENT"
+          ],
+          "next_experiment_ids": [
+            "PRED-G0"
+          ]
+        },
+        {
+          "id": "HYP-PREDG0-C-VALUE",
+          "class": "C_value_system_absent",
+          "status": "NEUTRALIZED_NOT_TESTED",
+          "statement": "Value absence is not required because the task predicts Objective-Fact directly.",
+          "evidence_ids": [
+            "EVID-PRED-P1-DEVELOPMENT"
+          ]
+        },
+        {
+          "id": "HYP-PREDG0-D-SELECTION",
+          "class": "D_selection_pressure_insufficient",
+          "status": "NOT_APPLICABLE",
+          "statement": "PRED-G0 is a non-evolutionary component development.",
+          "evidence_ids": []
+        },
+        {
+          "id": "HYP-PREDG0-E-IDENTIFIABILITY",
+          "class": "E_task_not_identifiable",
+          "status": "ACTIVE_CONTROLLED",
+          "statement": "A held-out result could be caused by constant bias, target leakage, or exact lookup unless leave-one-out relation, feature-cut and edge-write-cut controls separate them.",
+          "evidence_ids": [
+            "EVID-GEN-CONTROL-01-DEVELOPMENT"
+          ],
+          "next_experiment_ids": [
+            "PRED-G0"
+          ]
+        }
+      ]
     }
   ],
   "mechanism_proposals": [

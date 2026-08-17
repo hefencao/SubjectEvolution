@@ -142,6 +142,16 @@
         "EVID-PRED-P1-DEVELOPMENT"
       ],
       "source_doc": "docs/results/PRED_P1_FIXED_TOPOLOGY_PREDICTION_DEVELOPMENT.md"
+    },
+    {
+      "id": "DEC-PRED-G0-REACTIVATION",
+      "status": "CONFIRMED_DESIGN_ADMISSION",
+      "decision": "Post-P1 state-first review reactivates only PRED-G0. Reuse the existing P1 prediction owner, ordinary graph computation and existing edge learned-delta phenotype storage; admit only bounded commitment-time prediction-edge eligibility/write. Do not add a second generalization route/owner. Keep TOPO-T0 blocked.",
+      "evidence_ids": [
+        "EVID-PRED-P1-DEVELOPMENT",
+        "EVID-GEN-CONTROL-01-DEVELOPMENT"
+      ],
+      "source_doc": "docs/迭代/v0.193_PRED_G0_固定拓扑特征条件客观后果泛化.md"
     }
   ]
 }
