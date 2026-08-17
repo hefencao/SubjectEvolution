@@ -78,6 +78,18 @@
         "studies/d1z_knowledge_propagation_control_kc01_v1/final/development_report.json"
       ],
       "result": "8/8 frozen seeds supported existing-route exact-context knowledge propagation: recipient direct sample_count remained zero; transfer-intact residual/action direction was positive, negative-transfer was negative, and transfer-cut/context-mismatch were exact-null."
+    },
+    {
+      "id": "EVID-ATTR-TRACE-01",
+      "experiment_id": "ATTR-TRACE-01",
+      "class": "POST_FORMAL_OBSERVER_AUDIT",
+      "preregistration_commit": "7b82f8998b7265b40206f81c8a27e954552de113",
+      "artifacts": [
+        "docs/results/SG57_THOUGHTEVENT_ATTRIBUTION_TRACE_AUDIT.md",
+        "studies/d1z_subject_vm_thought_attribution_trace_audit_ta01_v1/final/trace_audit_report.json",
+        "studies/d1z_subject_vm_thought_attribution_trace_audit_ta01_v1/final/independent_raw_only_summary.json"
+      ],
+      "result": "32/32 records, 1536 episodes. Action-ThoughtEvent causal lags are fixed at 1/2 ticks versus noncausal 0/3; 381 routed feedback episodes yield causal signed alignment sum 12.9449 vs noncausal 1.3000, while causal absolute-change share is 46.3%, confirming causal-biased distributed rather than one-hot credit."
     }
   ]
 }

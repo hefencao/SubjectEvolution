@@ -65,6 +65,17 @@
         "EVID-KNOW-CONTROL-01-DEVELOPMENT"
       ],
       "source_doc": "docs/迭代/v0.193_SG57_关闭前最小归因审计与物理种子复现.md"
+    },
+    {
+      "id": "DEC-TA01-TRACE-BOUNDARY",
+      "status": "CONFIRMED",
+      "decision": "TA-01 directly audits the existing SG-44 path as fixed two-locus early/late distributed attribution. Net signed credit is strongly causal-biased but secondary loci carry substantial positive/negative absolute reweighting; do not reinterpret this as arbitrary-history or one-hot attribution accuracy. Proceed only to the already-frozen independent physical-seed replication before resuming GEN-CONTROL-01.",
+      "evidence_ids": [
+        "EVID-ATTR-TRACE-01",
+        "EVID-SG44-FORMAL",
+        "EVID-SG57-FORMAL"
+      ],
+      "source_doc": "docs/results/SG57_THOUGHTEVENT_ATTRIBUTION_TRACE_AUDIT.md"
     }
   ]
 }

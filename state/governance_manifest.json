@@ -33,10 +33,8 @@
     "status": "PREREGISTERED",
     "purpose": "Observer-only ThoughtEvent tick/eligibility credit trace before bounded SG-57 stage closure."
   },
-  "active_experiment_id": "ATTR-TRACE-01",
-  "next_experiment_ids": [
-    "SG57-PSR-01"
-  ],
+  "active_experiment_id": "SG57-PSR-01",
+  "next_experiment_ids": [],
   "hard_blocks": [
     "PRED-P1",
     "TOPO-T0"
