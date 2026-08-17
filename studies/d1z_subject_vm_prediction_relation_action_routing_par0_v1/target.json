@@ -3,14 +3,14 @@
   "stage": "PRED-AR0",
   "evidence_class": "DEVELOPMENT",
   "development_seeds": [
-    68701,
-    68702,
-    68703,
-    68704,
-    68705,
-    68706,
-    68707,
-    68708
+    68801,
+    68802,
+    68803,
+    68804,
+    68805,
+    68806,
+    68807,
+    68808
   ],
   "parameters": {
     "output_gate": 6.0,
@@ -86,7 +86,7 @@
     },
     {
       "path": "src/se/experiments/subject_vm_prediction_relation_action_routing_par0.py",
-      "sha256": "beee29cf169f38d0a2bf02ec35a1ba5201e1f55d0fea929bad4d50e82851fb54"
+      "sha256": "4efb15c8eb236d1d0529fe079014d110f2d8fc3e84e79c1c7752dfbc808b0bb3"
     },
     {
       "path": "tests/test_subject_vm_prediction_relation_action_routing_experiment.py",
@@ -94,7 +94,7 @@
     },
     {
       "path": "studies/d1z_subject_vm_prediction_relation_action_routing_par0_v1/LOCAL_RUN_COMMANDS.md",
-      "sha256": "ff4a1a3bd0c5fdfb1e35dab051acce1586e1f7fcbb05e2d0fb2d1a74684b0acd"
+      "sha256": "3d8579eed00dccc6bf490f72347819cd4a808769b8bc615b364e3373291431a7"
     },
     {
       "path": "studies/d1z_subject_vm_prediction_relation_action_routing_par0_v1/run_development.py",
@@ -102,20 +102,20 @@
     },
     {
       "path": "studies/d1z_subject_vm_prediction_relation_action_routing_par0_v1/independent_assessment.py",
-      "sha256": "7510786471fbcc726125efae6d6f45a83f9eacdbb74b29677a144e750ebac0f2"
+      "sha256": "c5eba94ebdff11818095aae5c58db152689373487cff7a27d2dcaad1c4a6dfa5"
     },
     {
       "path": "studies/d1z_subject_vm_prediction_relation_action_routing_par0_v1/owner_audit.json",
-      "sha256": "5487c8df546923a46b117d538bb56d00a48da4c5d731f47f701ff4efca945ec0"
+      "sha256": "32108cdb372e9eb6f15d692afe4af1ba30c66d150c789ccd17f3c0d7177e51bb"
     },
     {
       "path": "docs/迭代/v0.193_PRED_AR0_候选相对关系到既有Action路由.md",
-      "sha256": "4c7142a68287fb8f10aa089e593dfd371b9f69be269a1a9c788a2d2480cbcd53"
+      "sha256": "6335202214863a096910cc300afe92f25b77e8fd1dd35e2e5e83fcb1cbf87d0c"
     },
     {
       "path": "configs/mvp_short_subject_vm_thought_event_t8_chain_dynamics.json",
       "sha256": "1ff687d96bffedef865e6ab7d7f6ccad82929c20f8d224d8018befac7a21e95b"
     }
   ],
-  "canonical_sha256": "3652bdc1bd33c2823a215cdaca9946f83559206fdd905cd2150e360bcd53a4c1"
+  "canonical_sha256": "f7452fa0b8243760c709972b9b4c0450103de37a959621097eb53bf54019b636"
 }
