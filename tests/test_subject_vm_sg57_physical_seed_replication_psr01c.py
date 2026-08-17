@@ -1,13 +1,16 @@
 import json
 from pathlib import Path
 from se.experiments import subject_vm_sg57_physical_seed_replication_psr01c as psr
+from se.historical_target_provenance import verify_historical_target_source_identity
 
 ROOT=Path(__file__).resolve().parents[1]
 TARGET=ROOT/'studies/d1z_subject_vm_sg57_physical_seed_replication_psr01c_v1/target.json'
 
-def test_target_verifies_and_preserves_population_exactly():
-    out=psr.verify_target(project=ROOT,target=TARGET)
-    assert out['status']=='VERIFIED'
+def test_frozen_target_historical_provenance_preserves_population_exactly():
+    out=verify_historical_target_source_identity(project=ROOT,target=TARGET)
+    assert out['status']=='VERIFIED_HISTORICAL'
+    assert out['source_count']==9
+    assert out['live_source_identity_required_for_rerun'] is True
     t=json.loads(TARGET.read_text())
     assert len(t['sources'])==8
     assert sum(s['population_size'] for s in t['sources'])==165
