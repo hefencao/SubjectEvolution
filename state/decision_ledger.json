@@ -649,6 +649,19 @@
       "next_experiment_ids": [
         "PRED-SV2"
       ]
+    },
+    {
+      "id": "DEC-PRED-SV2-PREREG-SOURCE",
+      "status": "FROZEN_PROTOCOL_PENDING_TARGET",
+      "decision": "Freeze PRED-SV2 protocol before formal execution: fresh seeds 69101..69108; source index mod4 determines the zero-sample nonzero heldout corner; both Actions learn reciprocal action-specific linear feature relations from the other three corners; mirror-context, learned-edge cut, carrier sign/zero, output cut/port swap controls; every frozen SG-57 final carrier equal-weighted; source margin >=0.1 and 8/8 support. No formal seed may run before canonical target freeze.",
+      "basis": [
+        "EVID-PRED-SV2-OWNER-AUDIT",
+        "EVID-PRED-SV2-IMPLEMENTATION",
+        "EVID-PRED-SV2-PREREG-SOURCE"
+      ],
+      "next_experiment_ids": [
+        "PRED-SV2"
+      ]
     }
   ]
 }
