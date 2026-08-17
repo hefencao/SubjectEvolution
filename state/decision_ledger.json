@@ -55,6 +55,16 @@
         "EVID-KNOW-CONTROL-01-DEVELOPMENT"
       ],
       "source_doc": "docs/results/KNOW_CONTROL_01_KNOWLEDGE_PROPAGATION.md"
+    },
+    {
+      "id": "DEC-SG57-MINIMAL-CLOSURE-AUDITS",
+      "status": "ACTIVE",
+      "decision": "Before resuming GEN-CONTROL-01, run only two bounded SG-57 closure checks: an observer-only ThoughtEvent tick/eligibility trace audit and a two-fresh-physical-seed whole-population replication with a JSON-only independent assessor. Do not add paper-level replication, arbitrary-history attribution, or a new runtime mechanism.",
+      "evidence_ids": [
+        "EVID-SG57-FORMAL",
+        "EVID-KNOW-CONTROL-01-DEVELOPMENT"
+      ],
+      "source_doc": "docs/迭代/v0.193_SG57_关闭前最小归因审计与物理种子复现.md"
     }
   ]
 }

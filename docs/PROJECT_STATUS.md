@@ -15,7 +15,7 @@
 - **SG-55 source-level formal 已完整回收并冻结为 NOT-QUALIFIED（5/8；要求7/8）。** 8/8 fresh source 的 frozen SG-14 multi-fact gate 与 exact-resource0 intact/write-cut direction gate 全通过，SG-44 carrier/zero/injection controls 也健康；失败只出现在3个 source 的固定8-donor blind panel恰好8/8为resource0=0，故 signed physical aggregate精确为0。Formal negative原样保留，不扩大panel或降门。posthoc observer-only generation诊断进一步显示失败source即便只看`generation>0` descendants，carrier prevalence也仅约9.5%～18.8%，因此不能只归因于neutral founder未周转；当前缺口重新定位为 **resource0正号carrier的population penetrance / cross-generation expansion不稳定**。
 - **SG-56 carrier penetrance development 已冻结。** 4/4 fresh source 在960 tick的intact positive/descendant-positive prevalence与resource0 sign balance均高于write-cut；3/4 intact source出现positive-parent ordinary births，另1 source主要靠negative-carrier淘汰。该development不设资格门，但排除了“只是240-tick founder dilution”的粗解释。
 - **SG-57 whole-population source-level formal：FORMAL-QUALIFIED。** user-local 16/16 selection、1540 selection-derived physical records完整；frozen assembler三份核心输出byte-exact；`7/8` fresh source达到预注册门。8/8 population-selection与whole-pop aggregate为正；唯一失败source保留为SG-44 physical fixture edge-floor health failure。
-- **阶段能力边界确认：不追论文级补实验。** SG-57 保持 bounded stage qualification；当前不为 arbitrary tick-level attribution、crossed physical-seed 或 independent-assessor 再开补充 formal。**KNOW-CONTROL-01 已完成 DEVELOPMENT-SUPPORTED（8/8）**：现有 legacy `KnowledgeSystem` 在 recipient 0 direct-feedback sample 下可通过 exact-context transferred copy 产生符号一致的普通 Action 改变；transfer-cut / context-mismatch exact-null，negative-transfer 方向相反。因此新 knowledge middleware 的机制提案停止。下一候选转为 `GEN-CONTROL-01`，但仍是 hypothesis-only，必须先完成自己的 stop-first / A-E / mechanism-admission；P1/T0 继续 PARK。
+- **阶段能力边界确认：只补两项最小关闭审计，不追论文级补实验。** SG-57 frozen formal `7/8` 不改；关闭前仅执行 `ATTR-TRACE-01`（observer-only ThoughtEvent tick/eligibility credit trace）与 `SG57-PSR-01`（每 source 两个 fresh physical seeds + JSON-only independent assessor）。不扩展为 arbitrary-history formal、更多 source panel 或新 runtime 机制。**KNOW-CONTROL-01 已完成 DEVELOPMENT-SUPPORTED（8/8）**：现有 legacy `KnowledgeSystem` 在 recipient 0 direct-feedback sample 下可通过 exact-context transferred copy 产生符号一致的普通 Action 改变；transfer-cut / context-mismatch exact-null，negative-transfer 方向相反。因此新 knowledge middleware 的机制提案停止。下一候选转为 `GEN-CONTROL-01`，但仍是 hypothesis-only，必须先完成自己的 stop-first / A-E / mechanism-admission；P1/T0 继续 PARK。
 - 主实验 authority：`docs/迭代/v0.193_思维链分层归因主实验链路.md`；统一能力重新对齐：`docs/迭代/v0.193_主体图统一能力实验重新对齐.md`。
 
 ## 2. 当前可复用的已资格能力资产
@@ -51,9 +51,9 @@
 ## 5. 下一允许动作
 
 1. **每轮先读机器状态。** `state/governance_manifest.json` → capability / experiment / hypothesis / decision / evidence registry，再展开 Markdown；禁止只按 handoff 或局部任务树继续。
-2. **SG-57 只作阶段性能力边界确认。** frozen `7/8` 保留，不扩张成 arbitrary tick-level attribution、一般价值体系或论文级稳健性结论；当前不补论文级重复。
+2. **SG-57 只作阶段性能力边界确认。** frozen `7/8` 保留；当前只补 `ATTR-TRACE-01` 与 `SG57-PSR-01` 两项最小关闭审计。前者描述真实 tick/lag/eligibility credit，后者用两个 fresh physical seeds/source 和独立 data-only assessor 检查单一 physical-seed 混杂；不升级为论文级 formal。
 3. **`KNOW-CONTROL-01` 已冻结为 DEVELOPMENT-SUPPORTED（8/8）。** recipient 在 0 direct-feedback sample 下，现有 legacy `KnowledgeSystem` 的 transfer-intact 产生正向 residual / paired Action gain，negative-transfer 产生反向变化，transfer-cut 与 context-mismatch exact-null；该结果只资格 exact-context 传播对照，不资格 acquisition/generalization/selection，也不允许新增第二 SubjectVM knowledge owner。
-4. **`GEN-CONTROL-01` 是下一候选但尚未 preregister。** 必须先建立自己的 stop-first、A-E 解释竞争和 mechanism-admission；不得把 KNOW 的 exact-context transfer 结果直接外推为 generalization。
+4. **`GEN-CONTROL-01` 仍是关闭审计之后的下一候选，尚未 preregister。** 必须先建立自己的 stop-first、A-E 解释竞争和 mechanism-admission；不得把 KNOW 的 exact-context transfer 结果直接外推为 generalization。
 5. **P1 / T0 当前 PARK。** P0 storage/ownership audit 证据保留，但当前用户序列优先知识传播对照，再泛化学习对照；只有新的决策 ledger 明确重开后才能继续 prediction/topology。
 6. negative/invalid formal 原样保留；不得用新机制、延长 horizon、换 panel 或改 gate 重新解释既有失败。
 

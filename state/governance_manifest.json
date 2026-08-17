@@ -26,16 +26,16 @@
     "state/decision_ledger.json",
     "state/evidence_ledger.json"
   ],
-  "active_research_line": "ATTR-CAPABILITY-BOUNDARY-CONTROLS",
+  "active_research_line": "ATTR-CAPABILITY-BOUNDARY-CLOSURE-AUDITS",
   "active_task": {
-    "id": "KNOW-CONTROL-01",
-    "type": "SCIENTIFIC_COMPONENT_CONTROL",
-    "status": "COMPLETE_DEVELOPMENT_SUPPORTED",
-    "purpose": "Existing legacy knowledge propagation route frozen as a mutually-exclusive comparison control."
+    "id": "ATTR-TRACE-01",
+    "type": "POST_FORMAL_CAPABILITY_AUDIT",
+    "status": "PREREGISTERED",
+    "purpose": "Observer-only ThoughtEvent tick/eligibility credit trace before bounded SG-57 stage closure."
   },
-  "active_experiment_id": null,
+  "active_experiment_id": "ATTR-TRACE-01",
   "next_experiment_ids": [
-    "GEN-CONTROL-01"
+    "SG57-PSR-01"
   ],
   "hard_blocks": [
     "PRED-P1",

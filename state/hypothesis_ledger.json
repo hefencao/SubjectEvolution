@@ -192,6 +192,69 @@
           ]
         }
       ]
+    },
+    {
+      "issue_id": "ISSUE-SG57-CLOSURE-AUDITS",
+      "status": "ACTIVE",
+      "question": "Before treating SG-57 as a sufficient stage-level network boundary, are the existing two-locus credit trace and physical realization robustness directly auditable without adding a new mechanism?",
+      "competing_explanations": [
+        {
+          "id": "HYP-CLOSE-A-EXPOSURE",
+          "class": "A_signal_exposure_insufficient",
+          "status": "ACTIVE",
+          "statement": "Final SG-44/57 aggregate may hide weak or inconsistent historical eligibility exposure; TA-01 directly records the runtime eligibility and per-feedback credit trace.",
+          "evidence_ids": [
+            "EVID-SG57-FORMAL"
+          ],
+          "next_experiment_ids": [
+            "ATTR-TRACE-01",
+            "SG57-PSR-01"
+          ]
+        },
+        {
+          "id": "HYP-CLOSE-B-OWNER",
+          "class": "B_owner_missing",
+          "status": "ACTIVE",
+          "statement": "If ThoughtEvent tick, ancestry, eligibility and learned-edge contribution cannot be aligned through existing runtime owners, the current attribution ownership claim is incomplete.",
+          "evidence_ids": [
+            "EVID-SG44-FORMAL"
+          ],
+          "next_experiment_ids": [
+            "ATTR-TRACE-01"
+          ]
+        },
+        {
+          "id": "HYP-CLOSE-C-VALUE",
+          "class": "C_value_system_absent",
+          "status": "DISFAVORED_BOUNDED",
+          "statement": "SG-57 already qualifies bounded resource0 sign composition; these closure audits do not reopen a general value-system claim.",
+          "evidence_ids": [
+            "EVID-SG57-FORMAL"
+          ]
+        },
+        {
+          "id": "HYP-CLOSE-D-SELECTION",
+          "class": "D_selection_pressure_insufficient",
+          "status": "NOT_TESTED_FROZEN_POPULATION",
+          "statement": "Selection populations are frozen inputs in PSR-01; no horizon or selection-pressure rescue is allowed.",
+          "evidence_ids": [
+            "EVID-SG57-FORMAL"
+          ]
+        },
+        {
+          "id": "HYP-CLOSE-E-IDENTIFIABILITY",
+          "class": "E_task_not_identifiable",
+          "status": "ACTIVE",
+          "statement": "The current stage claim may be confounded by only early/late aggregate labels or by one physical seed per source; TA-01 and PSR-01 directly separate those two identifiability questions.",
+          "evidence_ids": [
+            "EVID-SG57-FORMAL"
+          ],
+          "next_experiment_ids": [
+            "ATTR-TRACE-01",
+            "SG57-PSR-01"
+          ]
+        }
+      ]
     }
   ],
   "mechanism_proposals": [
