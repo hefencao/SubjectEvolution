@@ -307,6 +307,15 @@
         "EVID-PRED-CF0-FIRST-RUN-INVALID-SERIALIZATION"
       ],
       "source_doc": "docs/results/PRED_CF0_CANDIDATE_PROJECTION_INVALID_SERIALIZATION_RUN.md"
+    },
+    {
+      "id": "DEC-PRED-CF0-REPLACEMENT-PREREGISTRATION",
+      "status": "CONFIRMED",
+      "decision": "Freeze replacement PRED-CF0 target 22a9cf7c01aaa4f4230bb9fc42fbc3bc75e6835c9937dfbd5a1306fafea8321e after execution-only JSON-native gate serialization repair. It supersedes target a00292c3f8ded39d49d3436481e58f29c7c7dde3738be509e64d3e173f73b336 with identical scientific parameters, thresholds, contexts, Actions, seeds, training exposure and heldout zero-exposure; only source identity/audit metadata changed.",
+      "evidence_ids": [
+        "EVID-PRED-CF0-FIRST-RUN-INVALID-SERIALIZATION"
+      ],
+      "source_doc": "studies/d1z_subject_vm_prediction_candidate_projection_pcf0_v1/target.json"
     }
   ]
 }
