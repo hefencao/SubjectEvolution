@@ -501,6 +501,17 @@
         "studies/d1z_subject_vm_prediction_relation_action_routing_par0_v1/attempt_3652_audit_invalid/ASSESSOR_FAILURE.txt"
       ],
       "result": "Frozen target 3652bdc1 produced complete 8/8 mechanism-supported and 8/8 sampled-manifestation raw/assembler records, but independent assessor failed before artifact emission because recomputed numpy.bool_ gate values were not JSON serializable. Attempt is permanently NOT-QUALIFIED/AUDIT-INVALID; positive assembler output is not promoted. Replacement may only repair observer serialization and use fresh seeds; scientific route/threshold/arm gates remain unchanged."
+    },
+    {
+      "id": "EVID-PRED-AR0-REPLACEMENT-PREREGISTRATION",
+      "experiment_id": "PRED-AR0",
+      "class": "PREREGISTRATION_REPLACEMENT",
+      "preregistration_commit": "701acad98f1d2959bdaa0d10e7ef0275df1b4c00",
+      "artifacts": [
+        "studies/d1z_subject_vm_prediction_relation_action_routing_par0_v1/target.json",
+        "studies/d1z_subject_vm_prediction_relation_action_routing_par0_v1/LOCAL_RUN_COMMANDS.md"
+      ],
+      "result": "Replacement source commit 701acad9 repairs only independent assessor numpy.bool_ serialization and freezes target f7452fa0b8243760c709972b9b4c0450103de37a959621097eb53bf54019b636 on fresh seeds 68801..68808. Output gate 6.0, six route arms, scientific thresholds, >=7/8 manifestation gate and claim boundary are unchanged from first target 3652bdc1, which remains AUDIT-INVALID."
     }
   ]
 }
