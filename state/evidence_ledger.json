@@ -625,6 +625,21 @@
         "docs/迭代/v0.193_PRED_SV1_学习候选后果到选择来源价值行为闭环.md"
       ],
       "result": "Study-only implementation learns reciprocal Action effects from ordinary sampled-Action outcomes, projects learned candidate resource0 at held-out zero context, then composes frozen SG-57 value carriers and candidate-own routing. Nonformal source0 and unique-negative-carrier source smoke pass; prediction action-binding cut collapses learned candidate difference and downstream preference. No shared runtime/policy owner changed; formal seeds not run."
+    },
+    {
+      "id": "EVID-PRED-SV1-PREREG-SOURCE",
+      "experiment_id": "PRED-SV1",
+      "class": "PREREGISTRATION_SOURCE",
+      "artifacts": [
+        "src/se/experiments/subject_vm_prediction_learned_value_action_psv1.py",
+        "tests/test_subject_vm_prediction_learned_value_action_experiment.py",
+        "studies/d1z_subject_vm_prediction_learned_value_action_psv1_v1/LOCAL_RUN_COMMANDS.md",
+        "studies/d1z_subject_vm_prediction_learned_value_action_psv1_v1/run_development.py",
+        "studies/d1z_subject_vm_prediction_learned_value_action_psv1_v1/independent_assessment.py",
+        "studies/d1z_subject_vm_prediction_learned_value_action_psv1_v1/owner_audit.json",
+        "docs/迭代/v0.193_PRED_SV1_学习候选后果到选择来源价值行为闭环.md"
+      ],
+      "result": "Formal protocol frozen before target generation: fresh seeds 69001..69008, all eight SG-57 sources and all final carriers equal-weighted, ordinary reciprocal Action-effect learning over four nonzero contexts, zero-direct-sample held-out zero-context candidate projection, prediction-binding cut, carrier sign/zero, output-cut/port-swap controls, source probability margin 0.1 and 8/8 required support. Formal execution remains forbidden until target freeze."
     }
   ]
 }

@@ -937,7 +937,7 @@
     },
     {
       "id": "PRED-SV1",
-      "status": "IMPLEMENTED_NOT_PREREGISTERED",
+      "status": "PREREG_SOURCE_FROZEN_TARGET_PENDING",
       "evidence_class": "DEVELOPMENT",
       "source_doc": "docs/迭代/v0.193_PRED_SV1_学习候选后果到选择来源价值行为闭环.md",
       "purpose": "Test whether an ordinarily learned pre-sample candidate resource0 consequence surface can feed frozen SG-57 selection-derived resource0 semantics and candidate-own existing Action routing under reciprocal learned Action-effect recoding, without hand-supplied candidate facts.",
@@ -988,12 +988,14 @@
         "EVID-SG57-FORMAL",
         "EVID-PRED-SV0-DEVELOPMENT",
         "EVID-PRED-SV1-OWNER-AUDIT",
-        "EVID-PRED-SV1-IMPLEMENTATION"
+        "EVID-PRED-SV1-IMPLEMENTATION",
+        "EVID-PRED-SV1-PREREG-SOURCE"
       ],
       "stop_first_enforced": true,
       "formal_evidence": false,
       "runbook": "studies/d1z_subject_vm_prediction_learned_value_action_psv1_v1/LOCAL_RUN_COMMANDS.md",
-      "implementation_note": "Study-only implementation complete: ordinary reciprocal Action-effect prediction learning -> existing pre-sample candidate projection -> frozen SG-57 whole-population resource0 interpretation -> candidate-own Action route. Nonformal smoke covers source 0 and the unique negative-carrier source; prediction-binding cut collapses candidate difference/preference. No shared runtime/config/storage/checkpoint/policy delta; formal 690xx remains unauthorized until target freeze."
+      "implementation_note": "Study-only implementation complete: ordinary reciprocal Action-effect prediction learning -> existing pre-sample candidate projection -> frozen SG-57 whole-population resource0 interpretation -> candidate-own Action route. Nonformal smoke covers source 0 and the unique negative-carrier source; prediction-binding cut collapses candidate difference/preference. No shared runtime/config/storage/checkpoint/policy delta; formal 690xx remains unauthorized until target freeze.",
+      "preregistration_protocol": "Fresh formal seeds 69001..69008 map one-to-one to all eight frozen SG-57 sources. Ordinary prediction training uses four nonzero contexts and reciprocal Action effects; held-out probe context is exactly zero with zero direct outcome samples. Every final carrier is retained equal-weighted. Frozen gates cover learned semantic weights/candidate error, prediction-binding cut, carrier sign/zero, output cut/port swap, policy-owner/live-state isolation, source preference margin >=0.1 and 8/8 source support. Formal execution is forbidden until canonical target freeze."
     }
   ]
 }
