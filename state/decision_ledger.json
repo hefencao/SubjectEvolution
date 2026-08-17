@@ -693,6 +693,11 @@
       "id": "DEC-PRED-SV3-IMPLEMENTATION",
       "status": "CONFIRMED_IMPLEMENTATION_BOUNDARY",
       "decision": "Implement PRED-SV3 only as study-side resampling of frozen PRED-SV2 Action potentials through existing ParametricPolicy categorical sampling. Exactly four fresh paired draws per carrier; no upstream retraining, physical outcome execution, mask narrowing or shared owner delta. Formal seeds remain blocked until target freeze."
+    },
+    {
+      "id": "DEC-PRED-SV3-PREREG-SOURCE",
+      "status": "FROZEN_PROTOCOL_PENDING_TARGET",
+      "decision": "Freeze PRED-SV3 sampler protocol before formal execution: fresh seeds 69201..69208; frozen PRED-SV2 raw source identity; all 165 carriers retained; exactly 4 paired ordinary categorical draws per carrier; source sampled A0-A1 direction follows heldout context and reciprocal/mirror reversals with normalized margin >=0.10; cut arms exact-equal zero reference; 8/8 support. Formal execution forbidden until target freeze."
     }
   ]
 }
