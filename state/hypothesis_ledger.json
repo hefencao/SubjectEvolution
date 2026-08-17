@@ -485,6 +485,74 @@
           "next_experiment_ids": []
         }
       ]
+    },
+    {
+      "issue_id": "ISSUE-PRED-CF0",
+      "status": "ACTIVE",
+      "question": "Can the already learned fixed-topology SubjectVM prediction representation be projected read-only across multiple feasible Action identities before ordinary Action sampling, without commitment, learning, value interpretation, ranking, or Action control?",
+      "competing_explanations": [
+        {
+          "id": "HYP-PREDCF-A-EXPOSURE",
+          "class": "A_signal_exposure_insufficient",
+          "status": "CONTROLLED_NO_NEW_TRAINING",
+          "statement": "Use already qualified BIND learned representation; candidate projection must not require additional outcome exposure.",
+          "evidence_ids": [
+            "EVID-BIND-G0-DEVELOPMENT",
+            "EVID-PRED-CF0-OWNER-AUDIT"
+          ],
+          "next_experiment_ids": [
+            "PRED-CF0"
+          ]
+        },
+        {
+          "id": "HYP-PREDCF-B-OWNER",
+          "class": "B_owner_missing",
+          "status": "SUPPORTED_BY_SOURCE_AUDIT",
+          "statement": "Action-parameterized conditioned prediction computation exists, but no public pre-sample multi-candidate projection owner/API exists.",
+          "evidence_ids": [
+            "EVID-PRED-CF0-OWNER-AUDIT"
+          ],
+          "next_experiment_ids": [
+            "PRED-CF0"
+          ]
+        },
+        {
+          "id": "HYP-PREDCF-C-VALUE",
+          "class": "C_value_system_absent",
+          "status": "ISOLATED_FROM_REPRESENTATION_ASSAY",
+          "statement": "Candidate projection preserves Objective-Fact coordinates and performs no good/bad interpretation; value absence is isolated from representational sufficiency.",
+          "evidence_ids": [
+            "EVID-PRED-CF0-OWNER-AUDIT"
+          ],
+          "next_experiment_ids": [
+            "PRED-CF0"
+          ]
+        },
+        {
+          "id": "HYP-PREDCF-D-SELECTION",
+          "class": "D_selection_pressure_insufficient",
+          "status": "NOT_APPLICABLE_FIXED_TOPOLOGY_READ_ONLY",
+          "statement": "This component has no evolution/policy selection; selection pressure cannot be used as rescue.",
+          "evidence_ids": [
+            "EVID-PRED-CF0-OWNER-AUDIT"
+          ],
+          "next_experiment_ids": [
+            "PRED-CF0"
+          ]
+        },
+        {
+          "id": "HYP-PREDCF-E-IDENTIFIABILITY",
+          "class": "E_task_not_identifiable",
+          "status": "CONTROL_WITH_MASK_ORDER_AND_NO_WRITE_AUDIT",
+          "statement": "Feasible-mask cuts, candidate enumeration-order permutation, distinct per-Action consequences, and exact state no-write audit distinguish Action-identity projection from single-Action copy/order leakage.",
+          "evidence_ids": [
+            "EVID-PRED-CF0-OWNER-AUDIT"
+          ],
+          "next_experiment_ids": [
+            "PRED-CF0"
+          ]
+        }
+      ]
     }
   ],
   "mechanism_proposals": [
@@ -552,6 +620,20 @@
       "existing_mechanisms_inadequate_reason": "The prediction owner retains error state but current feedback ingress has no access to it; terminal-neutral prediction isolation prevents accidental graph/Action leakage. Existing downstream graph/policy owners are otherwise present and reusable.",
       "next_experiment_id": null,
       "note": "8/8 frozen development seeds and raw-only assessor support only the neutral error-consumption bridge. Prediction remains Action-isolated; TOPO-T0 remains hard-blocked."
+    },
+    {
+      "id": "MECH-PRED-CF0",
+      "status": "ADMITTED_FIXED_TOPOLOGY_READ_ONLY_PROJECTION_ONLY",
+      "mechanism_kind": "route",
+      "statement": "Expose the existing Action-conditioned neutral prediction computation as a default-disabled read-only feasible-Action x Objective-Fact candidate projection before sampling; reuse the same graph learned parameters and add no commitment/write/value/selector/Action-routing owner.",
+      "unexplained_observation_evidence_ids": [
+        "EVID-PRED-CF0-OWNER-AUDIT",
+        "EVID-BIND-G0-DEVELOPMENT",
+        "EVID-PRED-ERR-I0-DEVELOPMENT"
+      ],
+      "existing_mechanisms_inadequate_reason": "The existing conditioned prediction signal can evaluate an Action identity, but project_predictions/commit_predictions legally accept only already sampled Actions and return one consequence vector per entity. No current SubjectVM owner exposes multiple feasible candidate consequences before sampling; legacy knowledge comparison is a separate prohibited owner.",
+      "next_experiment_id": "PRED-CF0",
+      "note": "Admission stops at neutral read-only projection. Candidate value/comparison, Action routing, planning and TOPO-T0 remain unadmitted."
     }
   ],
   "mechanism_admission_rule": {

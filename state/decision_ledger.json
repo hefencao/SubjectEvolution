@@ -263,6 +263,19 @@
         "EVID-PRED-ERR-I0-DEVELOPMENT"
       ],
       "source_doc": "docs/results/PRED_ERR_I0_NEUTRAL_ERROR_CONSUMPTION_DEVELOPMENT.md"
+    },
+    {
+      "id": "DEC-PRED-CF0-ADMISSION",
+      "status": "CONFIRMED_DESIGN_ADMISSION",
+      "decision": "Post-PRED-ERR state-first review does not open TOPO-T0 or prediction-driven control. Admit only PRED-CF0: a default-disabled read-only pre-sample feasible-Action x Objective-Fact candidate projection that reuses the existing fixed-topology P1/PRED-G0/BIND prediction representation. No commitment/write/value/ranking/Action-routing owner is admitted.",
+      "evidence_ids": [
+        "EVID-PRED-CF0-OWNER-AUDIT",
+        "EVID-PRED-P1-DEVELOPMENT",
+        "EVID-PRED-G0-DEVELOPMENT",
+        "EVID-BIND-G0-DEVELOPMENT",
+        "EVID-PRED-ERR-I0-DEVELOPMENT"
+      ],
+      "source_doc": "docs/迭代/v0.193_PRED_CF0_采样前中性候选后果投影.md"
     }
   ]
 }

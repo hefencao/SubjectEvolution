@@ -1,6 +1,6 @@
 {
   "format_version": 1,
-  "active_experiment_id": "PRED-ERR-I0",
+  "active_experiment_id": "PRED-CF0",
   "next_experiment_ids": [],
   "experiments": [
     {
@@ -542,6 +542,56 @@
       "target_path": "studies/d1z_subject_vm_prediction_error_ingress_pei0_v1/target.json",
       "target_identity": "69e90472f53a86d27e9bc72b8817d8b1d6743d0558b2023e398443951d34edb8",
       "preregistration_commit": "da918daee6978a4018bd56eb0054aa45836a145b"
+    },
+    {
+      "id": "PRED-CF0",
+      "status": "DESIGN_ADMITTED_IMPLEMENTATION_PENDING",
+      "evidence_class": "DEVELOPMENT",
+      "source_doc": "docs/迭代/v0.193_PRED_CF0_采样前中性候选后果投影.md",
+      "purpose": "Qualify only pre-sample read-only multi-candidate neutral Objective-Fact projection from the existing fixed-topology P1/PRED-G0/BIND prediction representation; do not add candidate value/comparison or Action routing.",
+      "stop_conditions": [
+        "Stop if a second prediction/action-value network, Q table, reward/value scalar, correct-Action label or topology mutation is required.",
+        "Stop if candidate projection commits prediction state or writes learned deltas/policy eligibility.",
+        "Stop if already sampled Action, realized/future consequence, fitness or observer target is read.",
+        "Stop if candidate projection changes Action potentials/logits/sampler or ranks good/bad Actions.",
+        "Stop if infeasible Actions remain active or candidate enumeration order changes Action-aligned results.",
+        "Stop if a fixed-topology failure is rescued directly with topology mutation rather than returning to A-E."
+      ],
+      "support_conditions": [
+        "One read-only batch returns coordinate-preserving Objective-Fact predictions for every feasible canonical Action before sampling.",
+        "Existing P1/PRED-G0/BIND graph learned parameters and node_output_port Action identity are reused; no learned/checkpoint storage owner is added.",
+        "Distinct feasible Actions recover their distinct BIND relation consequences rather than copying one sampled Action.",
+        "Infeasible candidates are masked and exact-zero; enumeration-order permutation is Action-aligned invariant.",
+        "Pending commitment/error, learned deltas, node state and Action potentials are exact unchanged by projection.",
+        "Old prediction config remains default-disabled and legacy P1/PRED-G0/BIND behavior remains compatible."
+      ],
+      "discriminates_explanations": [
+        "HYP-PREDCF-A-EXPOSURE",
+        "HYP-PREDCF-B-OWNER",
+        "HYP-PREDCF-C-VALUE",
+        "HYP-PREDCF-D-SELECTION",
+        "HYP-PREDCF-E-IDENTIFIABILITY"
+      ],
+      "new_mechanism": true,
+      "mechanism_admission": {
+        "mechanism_kind": "route",
+        "status": "ADMITTED-FIXED-TOPOLOGY-READ-ONLY-CANDIDATE-PROJECTION-ONLY",
+        "unexplained_observation_evidence_ids": [
+          "EVID-PRED-CF0-OWNER-AUDIT",
+          "EVID-BIND-G0-DEVELOPMENT",
+          "EVID-PRED-ERR-I0-DEVELOPMENT"
+        ],
+        "existing_mechanisms_inadequate_reason": "Existing Action-conditioned prediction computation is parameterized by Action identity but legal public projection requires already sampled Actions and has no feasible-Action x Objective-Fact batch. No pre-sample SubjectVM candidate representation owner exists."
+      },
+      "evidence_ids": [
+        "EVID-PRED-P1-DEVELOPMENT",
+        "EVID-PRED-G0-DEVELOPMENT",
+        "EVID-BIND-G0-DEVELOPMENT",
+        "EVID-PRED-ERR-I0-DEVELOPMENT",
+        "EVID-PRED-CF0-OWNER-AUDIT"
+      ],
+      "stop_first_enforced": true,
+      "formal_evidence": false
     }
   ]
 }
