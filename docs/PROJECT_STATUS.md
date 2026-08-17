@@ -20,7 +20,7 @@
 - **PRED-G0 fixed-topology feature generalization：DEVELOPMENT-SUPPORTED（32/32）。** target `c30b6c215d7b4c6d3800ac13f9447a04ad2764074524298ebfec1dba62fd0ade` 下 8 seeds × 4 leave-one-out cells 全部通过；held-out direct outcome 32/32 为 0，最大 held-out / learned-weight absolute error 均 `5.960e-08`；edge-write-cut、feature-cut、Action、node-write、cross-ancestry edge-write 全部 exact-null。production 路径仅复用 P1 prediction owner + ordinary graph + existing `edge_learned_forward_gate_delta`；资格边界仅两可见特征线性 fixed-topology generalization。`TOPO-T0` 继续 blocked，须 post-G0 独立 review。
 - **BIND-G0 Action-effect binding transfer：DEVELOPMENT-SUPPORTED（8/8 replacement seeds）。** replacement target `0399f46af2dfe9fb4585640707f00c9124ecd950e1e00979421e12af14d17946` 在不改五臂、阈值、seed/exposure 的前提下通过 independent raw-state audit；首个 numerical 8/8 因 observer hard-code 保留为 audit-invalid。该结果只资格 fixed-topology linear Objective-Fact representation/binding separation，不授权 prediction-driven Action control 或 topology。
 
-- **PRED-ERR-I0 neutral prediction-error consumption：IMPLEMENTED，尚未预注册。** post-BIND owner gap 已用最小 shared-runtime route 闭合：existing feedback vector opt-in 追加 21-coordinate matching prediction-error segment，复用 `node_feedback_port/gate`、feedback-port mutation、graph-owned modulation、prior sampled-policy eligibility 与 feedback plasticity；不增加 storage arrays/第二 policy/value network/direct prediction→Action。新增机制测试 5/5、相关回归 67/67。下一步必须先冻结 stop-first development target，正式 result 尚未生成；`TOPO-T0`继续 hard-blocked。
+- **PRED-ERR-I0 neutral prediction-error consumption：PREREGISTRATION-READY，尚未运行。** shared-runtime route 已实现且机制测试闭合；8 seeds × 6 arms 的 same-outcome ±/0 error + ingress/port/stale controls 与 raw-only independent assessor 已写入 study。target 尚未生成，正式 development result 仍为零；下一步只允许写/冻结 `target.json` canonical identity，再按 runbook `--max-workers` 执行。`TOPO-T0`继续 hard-blocked。
 - **状态治理操作命令保持单一 authority。** `state/README.md` 只解释 machine-state first-read 与治理入口职责，不复制 bash 操作块；实际命令继续只由 `docs/WORKFLOW_PROFILES.md` / runbook 拥有，避免 README 与 workspace contract 漂移。
 - **FULL 历史证据回归改为 tracked frozen evidence ownership。** SG-14 core test 不再依赖 Git 外 `analyses/` 结果目录；SG-38/SG-41/SG-44/SG-52I/SG-54 core tests继续锁定 frozen scientific source/fixture/report/target identity，但活动主实验文档只做 bounded semantic assertion，不再要求 post-formal Markdown SHA 永久不变。
 - 主实验 authority：`docs/迭代/v0.193_思维链分层归因主实验链路.md`；统一能力重新对齐：`docs/迭代/v0.193_主体图统一能力实验重新对齐.md`。
@@ -62,7 +62,7 @@
 3. **`KNOW-CONTROL-01` 已冻结为 DEVELOPMENT-SUPPORTED（8/8）。** recipient 在 0 direct-feedback sample 下，现有 legacy `KnowledgeSystem` 的 transfer-intact 产生正向 residual / paired Action gain，negative-transfer 产生反向变化，transfer-cut 与 context-mismatch exact-null；该结果只资格 exact-context 传播对照，不资格 acquisition/generalization/selection，也不允许新增第二 SubjectVM knowledge owner。
 4. **`GEN-CONTROL-01` 已冻结为 DEVELOPMENT-SUPPORTED（64/64）。** Owner audit 的 exact-context gap 被一个 experiment-only factorized comparison显化：三已见 visible-feature contexts → 一未见 feature 组合，existing exact-context 与 feature-cut 64/64 exact-null，context-independent direction 64/64错误，factorized target direction与paired Action gain 64/64正确。该结果不等于 SubjectVM 已有 production generalization，也不授权 prediction/topology/general-value claim。
 5. **KNOW + GEN comparison sequence 已完成；`PRED-P1` 也已 DEVELOPMENT-SUPPORTED。** shared-runtime prediction owner/lifecycle 的最小缺口已闭合。post-P1 state-first review 已只恢复 `PRED-G0`：复用 existing prediction owner + ordinary graph edge learned-delta，不新增 generalization owner；`TOPO-T0` 继续 blocked。
-6. **PRED-ERR-I0 已通过 post-BIND state-first mechanism admission 并完成 runtime implementation，但尚未预注册。** 下一动作只允许冻结 fixed-topology same-outcome error-sign/cut development target；target freeze 前不得运行正式 panel。prediction owner仍不得直接控制 Action。
+6. **PRED-ERR-I0 已通过 mechanism admission、runtime implementation，并完成 preregistration machinery；target 尚未生成。** 下一动作只允许写入并 verify frozen target canonical identity；target freeze 前不得运行 8-seed panel。prediction owner仍不得直接控制 Action。
 7. **TOPO-T0 继续 hard-blocked。** BIND-G0/PRED-ERR-I0 的 fixed-topology进展都不构成 topology insufficiency observation；必须另有现有 routing/learned-delta 无法解释的证据后再审查。
 8. negative/invalid formal 原样保留；不得用新机制、延长 horizon、换 panel 或改 gate 重新解释既有失败。
 
@@ -100,7 +100,7 @@ SubjectEvolution
 │   ├── [DEVELOPMENT-SUPPORTED] P1 fixed-topology Objective-Fact prediction owner/lifecycle
 │   ├── [DEVELOPMENT-SUPPORTED] PRED-G0 fixed-topology two-feature linear prediction generalization
 │   ├── [DEVELOPMENT-SUPPORTED] BIND-G0 fixed-topology sampled-Action consequence binding transfer route
-│   ├── [IMPLEMENTED-NOT-PREREGISTERED] PRED-ERR-I0 neutral prediction-error → existing graph feedback/policy consumer route
+│   ├── [PREREGISTRATION-READY-NOT-RUN] PRED-ERR-I0 neutral prediction-error → existing graph feedback/policy consumer route
 │   └── [BLOCKED] TOPO-T0 topology evolution pending separate state-first review
 ├── [ENGINEERING]
 │   ├── [DONE] state-first machine governance + `se-workspace governance` checks
