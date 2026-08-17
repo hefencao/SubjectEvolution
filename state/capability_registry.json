@@ -299,6 +299,16 @@
       ],
       "supports": "bounded frozen-resource0 selection-consistent ordinary Action probability preference under reciprocal candidate recoding without study-side sign-to-Action lookup",
       "does_not_support": "general/context-general value system, intrinsic reward, winner/ranking/Q, autonomous optimal Action correctness, new selection result, planning or topology learning/evolution"
+    },
+    {
+      "id": "CAP-PRED-SV1-LEARNED-CONSEQUENCE-SELECTION-VALUE-ACTION",
+      "status": "DEVELOPMENT_SUPPORTED_STUDY_ONLY_EXISTING_MECHANISMS",
+      "owner": "Existing ordinary Action-effect prediction/BIND + PRED-CF0 candidate projection composed with frozen SG-57 whole-population hereditary resource0 sign, existing graph-owned candidate interpretation, candidate-own ordinary output nodes and ParametricPolicy SubjectVM residual",
+      "evidence_ids": [
+        "EVID-PRED-SV1-DEVELOPMENT"
+      ],
+      "supports": "bounded learned reciprocal Action-effect consequence prediction -> frozen resource0 selection-derived value -> candidate-local ordinary Action probability preference at a zero-direct-sample held-out zero context",
+      "does_not_support": "general/context-general behavioral correctness, general value/intrinsic reward, winner/ranking/Q, new selection/evolution, planning or topology learning/evolution"
     }
   ]
 }

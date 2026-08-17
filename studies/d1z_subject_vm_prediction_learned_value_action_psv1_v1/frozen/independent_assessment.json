@@ -1,0 +1,163 @@
+{
+  "schema": "se-subject-vm-pred-sv1-independent-assessment-v1",
+  "target_sha256": "acf553805b83bb7df631be2e352979906c0702b6898e05d745df03912b072e99",
+  "source_count": 8,
+  "carrier_count": 165,
+  "failed_sources": [],
+  "all_gates": true,
+  "sources": [
+    {
+      "seed": 69001,
+      "source_index": 0,
+      "population_count": 17,
+      "fixture_exact": true,
+      "gates": {
+        "learned_prediction_weights": true,
+        "heldout_candidate_accuracy": true,
+        "prediction_binding_cut": true,
+        "whole_population_exact": true,
+        "per_carrier_value_from_learned_prediction": true,
+        "reciprocal_source_preference": true,
+        "controls": true,
+        "policy_owner_isolation": true,
+        "prediction_live_state_exact": true,
+        "heldout_zero_direct_samples": true
+      },
+      "all_gates": true
+    },
+    {
+      "seed": 69002,
+      "source_index": 1,
+      "population_count": 14,
+      "fixture_exact": true,
+      "gates": {
+        "learned_prediction_weights": true,
+        "heldout_candidate_accuracy": true,
+        "prediction_binding_cut": true,
+        "whole_population_exact": true,
+        "per_carrier_value_from_learned_prediction": true,
+        "reciprocal_source_preference": true,
+        "controls": true,
+        "policy_owner_isolation": true,
+        "prediction_live_state_exact": true,
+        "heldout_zero_direct_samples": true
+      },
+      "all_gates": true
+    },
+    {
+      "seed": 69003,
+      "source_index": 2,
+      "population_count": 19,
+      "fixture_exact": true,
+      "gates": {
+        "learned_prediction_weights": true,
+        "heldout_candidate_accuracy": true,
+        "prediction_binding_cut": true,
+        "whole_population_exact": true,
+        "per_carrier_value_from_learned_prediction": true,
+        "reciprocal_source_preference": true,
+        "controls": true,
+        "policy_owner_isolation": true,
+        "prediction_live_state_exact": true,
+        "heldout_zero_direct_samples": true
+      },
+      "all_gates": true
+    },
+    {
+      "seed": 69004,
+      "source_index": 3,
+      "population_count": 19,
+      "fixture_exact": true,
+      "gates": {
+        "learned_prediction_weights": true,
+        "heldout_candidate_accuracy": true,
+        "prediction_binding_cut": true,
+        "whole_population_exact": true,
+        "per_carrier_value_from_learned_prediction": true,
+        "reciprocal_source_preference": true,
+        "controls": true,
+        "policy_owner_isolation": true,
+        "prediction_live_state_exact": true,
+        "heldout_zero_direct_samples": true
+      },
+      "all_gates": true
+    },
+    {
+      "seed": 69005,
+      "source_index": 4,
+      "population_count": 19,
+      "fixture_exact": true,
+      "gates": {
+        "learned_prediction_weights": true,
+        "heldout_candidate_accuracy": true,
+        "prediction_binding_cut": true,
+        "whole_population_exact": true,
+        "per_carrier_value_from_learned_prediction": true,
+        "reciprocal_source_preference": true,
+        "controls": true,
+        "policy_owner_isolation": true,
+        "prediction_live_state_exact": true,
+        "heldout_zero_direct_samples": true
+      },
+      "all_gates": true
+    },
+    {
+      "seed": 69006,
+      "source_index": 5,
+      "population_count": 34,
+      "fixture_exact": true,
+      "gates": {
+        "learned_prediction_weights": true,
+        "heldout_candidate_accuracy": true,
+        "prediction_binding_cut": true,
+        "whole_population_exact": true,
+        "per_carrier_value_from_learned_prediction": true,
+        "reciprocal_source_preference": true,
+        "controls": true,
+        "policy_owner_isolation": true,
+        "prediction_live_state_exact": true,
+        "heldout_zero_direct_samples": true
+      },
+      "all_gates": true
+    },
+    {
+      "seed": 69007,
+      "source_index": 6,
+      "population_count": 29,
+      "fixture_exact": true,
+      "gates": {
+        "learned_prediction_weights": true,
+        "heldout_candidate_accuracy": true,
+        "prediction_binding_cut": true,
+        "whole_population_exact": true,
+        "per_carrier_value_from_learned_prediction": true,
+        "reciprocal_source_preference": true,
+        "controls": true,
+        "policy_owner_isolation": true,
+        "prediction_live_state_exact": true,
+        "heldout_zero_direct_samples": true
+      },
+      "all_gates": true
+    },
+    {
+      "seed": 69008,
+      "source_index": 7,
+      "population_count": 14,
+      "fixture_exact": true,
+      "gates": {
+        "learned_prediction_weights": true,
+        "heldout_candidate_accuracy": true,
+        "prediction_binding_cut": true,
+        "whole_population_exact": true,
+        "per_carrier_value_from_learned_prediction": true,
+        "reciprocal_source_preference": true,
+        "controls": true,
+        "policy_owner_isolation": true,
+        "prediction_live_state_exact": true,
+        "heldout_zero_direct_samples": true
+      },
+      "all_gates": true
+    }
+  ],
+  "assessment_sha256": "d326765c541555545a301e3666693b860638665af36252eb1ca49e01b40df6ba"
+}

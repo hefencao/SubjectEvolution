@@ -1,0 +1,67 @@
+{
+  "schema": "se-subject-vm-pred-sv1-development-report-v1",
+  "target_sha256": "acf553805b83bb7df631be2e352979906c0702b6898e05d745df03912b072e99",
+  "record_count": 8,
+  "supported_sources": 8,
+  "required_sources": 8,
+  "all_supported": true,
+  "sources": [
+    {
+      "seed": 69001,
+      "source_index": 0,
+      "population_count": 17,
+      "supported": true,
+      "record_sha256": "706b4805c90a37d6b88374f3609d8220fc1c2fe40a287fe940f20b9c7f5d0c18"
+    },
+    {
+      "seed": 69002,
+      "source_index": 1,
+      "population_count": 14,
+      "supported": true,
+      "record_sha256": "368129ad6e2e5798e44337743721038651cf557f3dc1229e7db9d06ba1adf9bc"
+    },
+    {
+      "seed": 69003,
+      "source_index": 2,
+      "population_count": 19,
+      "supported": true,
+      "record_sha256": "d20ff716e2624bb804d357d64304d35f90c51ee752cd385f8630eb9e8839572a"
+    },
+    {
+      "seed": 69004,
+      "source_index": 3,
+      "population_count": 19,
+      "supported": true,
+      "record_sha256": "fe0f7db760f047c352c666f7713dfb7f50ec2bda4d25fad283a7f25847ba832b"
+    },
+    {
+      "seed": 69005,
+      "source_index": 4,
+      "population_count": 19,
+      "supported": true,
+      "record_sha256": "5fbc310884a60bbc76a9b29354003adb8c001da68bb8d37eceb23a62a7168f4a"
+    },
+    {
+      "seed": 69006,
+      "source_index": 5,
+      "population_count": 34,
+      "supported": true,
+      "record_sha256": "ddc871d3cf426b044724a349a7f896f88d5cf464283869332c01f1046533e794"
+    },
+    {
+      "seed": 69007,
+      "source_index": 6,
+      "population_count": 29,
+      "supported": true,
+      "record_sha256": "d44e651a44d8c24c33fc1e2e28749b1c969a8b3ee0174abc0d8edbd466a377a7"
+    },
+    {
+      "seed": 69008,
+      "source_index": 7,
+      "population_count": 14,
+      "supported": true,
+      "record_sha256": "d9883896dd0b56ad80cd3761096c5a2cc5047fbeda1b3fde58696ecf3d065894"
+    }
+  ],
+  "report_sha256": "849c6f6f8d9f51d34e09a85be0f00eda43682e176595671eb34c82dc287d4d55"
+}

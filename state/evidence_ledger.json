@@ -651,6 +651,27 @@
         "studies/d1z_subject_vm_prediction_learned_value_action_psv1_v1/LOCAL_RUN_COMMANDS.md"
       ],
       "result": "Canonical target acf553805b83bb7df631be2e352979906c0702b6898e05d745df03912b072e99 freezes 14 source identities, fresh seeds 69001..69008, all eight SG-57 whole-population manifests, ordinary reciprocal Action-effect learning over four nonzero contexts, held-out zero-context learned candidate projection with zero direct outcome samples, prediction-binding cut, carrier sign/zero/output-cut/port-swap controls, source probability margin 0.1 and 8/8 required support before formal execution."
+    },
+    {
+      "id": "EVID-PRED-SV1-DEVELOPMENT",
+      "experiment_id": "PRED-SV1",
+      "class": "DEVELOPMENT_SUPPORTED",
+      "preregistration_commit": "d28ac78e0b24759dd703c2d4515ccf0d51b596c6",
+      "artifacts": [
+        "studies/d1z_subject_vm_prediction_learned_value_action_psv1_v1/target.json",
+        "studies/d1z_subject_vm_prediction_learned_value_action_psv1_v1/frozen/development_report.json",
+        "studies/d1z_subject_vm_prediction_learned_value_action_psv1_v1/frozen/independent_assessment.json",
+        "studies/d1z_subject_vm_prediction_learned_value_action_psv1_v1/frozen/raw/seed_69001.json",
+        "studies/d1z_subject_vm_prediction_learned_value_action_psv1_v1/frozen/raw/seed_69002.json",
+        "studies/d1z_subject_vm_prediction_learned_value_action_psv1_v1/frozen/raw/seed_69003.json",
+        "studies/d1z_subject_vm_prediction_learned_value_action_psv1_v1/frozen/raw/seed_69004.json",
+        "studies/d1z_subject_vm_prediction_learned_value_action_psv1_v1/frozen/raw/seed_69005.json",
+        "studies/d1z_subject_vm_prediction_learned_value_action_psv1_v1/frozen/raw/seed_69006.json",
+        "studies/d1z_subject_vm_prediction_learned_value_action_psv1_v1/frozen/raw/seed_69007.json",
+        "studies/d1z_subject_vm_prediction_learned_value_action_psv1_v1/frozen/raw/seed_69008.json",
+        "docs/results/PRED_SV1_LEARNED_CONSEQUENCE_VALUE_ACTION_DEVELOPMENT.md"
+      ],
+      "result": "Target acf55380 / seeds 69001..69008: assembler 8/8 and independent raw assessor all_gates=true across all 165 frozen SG-57 carriers. Ordinary sampled-Action prediction learns reciprocal Action effects and held-out zero-context candidate resource0 +/-1; prediction-binding cut collapses candidate surface/preference; reciprocal learned recoding swaps selection-consistent preference; carrier sign/zero, output cut/port swap, policy-owner and live-state controls pass. Supports bounded learned-consequence -> frozen-resource0-value -> Action preference composition only."
     }
   ]
 }

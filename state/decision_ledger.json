@@ -614,6 +614,15 @@
       "next_experiment_ids": [
         "PRED-SV1"
       ]
+    },
+    {
+      "id": "DEC-PRED-SV1-CLOSE-BOUNDED",
+      "status": "FROZEN",
+      "decision": "Close PRED-SV1 as bounded DEVELOPMENT-SUPPORTED on target acf553805b83bb7df631be2e352979906c0702b6898e05d745df03912b072e99. Ordinary sampled-Action prediction learning produces reciprocal held-out candidate resource0 consequences which compose with frozen SG-57 whole-population value sign and candidate-own routing across all 8 sources / 165 carriers. This is not general context-general correctness, general value, winner/Q, new selection, planning or topology.",
+      "evidence_ids": [
+        "EVID-PRED-SV1-DEVELOPMENT"
+      ],
+      "next_experiment_ids": []
     }
   ]
 }
