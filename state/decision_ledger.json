@@ -387,6 +387,16 @@
         "EVID-SG14-GRAPH-OWNED-VALUE-READOUT"
       ],
       "source_doc": "docs/迭代/v0.193_PRED_CR0_候选解释相对关系显化.md"
+    },
+    {
+      "id": "DEC-PRED-CR0-IMPLEMENTATION",
+      "status": "CONFIRMED_IMPLEMENTATION_NOT_PREREGISTERED",
+      "decision": "Freeze PRED-CR0 as a study-only composition of existing PRED-CI0 candidate interpretation plus ordinary signed-edge activation. Do not add a comparator/winner/utility/Q/Action route or shared runtime owner; formal development remains blocked until target identity is committed.",
+      "basis": [
+        "EVID-PRED-CR0-OWNER-AUDIT",
+        "EVID-PRED-CR0-IMPLEMENTATION"
+      ],
+      "next_experiment_ids": []
     }
   ]
 }
