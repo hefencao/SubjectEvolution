@@ -30,8 +30,8 @@
   "active_task": {
     "id": "PRED-CF0",
     "type": "DEVELOPMENT_COMPONENT",
-    "status": "PREREGISTRATION_SOURCE_READY_NOT_FROZEN",
-    "purpose": "PRED-CF0 implementation and stop-first development machinery are ready; commit source identity, then freeze target before running seeds 68101..68108. No candidate comparison/control or TOPO-T0."
+    "status": "PREREGISTERED_NOT_RUN",
+    "purpose": "PRED-CF0 target a00292c3... is frozen in the worktree but development seeds remain forbidden until the target/state commit completes. Comparison/control and TOPO-T0 remain blocked."
   },
   "active_experiment_id": "PRED-CF0",
   "next_experiment_ids": [],

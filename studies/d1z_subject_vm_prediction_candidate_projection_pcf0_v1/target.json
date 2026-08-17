@@ -1,0 +1,128 @@
+{
+  "schema": "se-subject-vm-pred-cf0-target-v1",
+  "stage": "PRED-CF0",
+  "evidence_class": "DEVELOPMENT",
+  "development_seeds": [
+    68101,
+    68102,
+    68103,
+    68104,
+    68105,
+    68106,
+    68107,
+    68108
+  ],
+  "contexts": [
+    [
+      -1.0,
+      -1.0
+    ],
+    [
+      -1.0,
+      1.0
+    ],
+    [
+      1.0,
+      -1.0
+    ],
+    [
+      1.0,
+      1.0
+    ]
+  ],
+  "actions": [
+    0,
+    1
+  ],
+  "target_fact_index": 12,
+  "relation": "y = 0.75*x1 + 0.25*x2 + {A0:-0.5,A1:+0.5}",
+  "parameters": {
+    "training_epochs": 64,
+    "edge_learning_rate": 0.25,
+    "edge_learned_delta_clip": 2.0,
+    "max_edge_write_paths": 4,
+    "prediction_clip": 8.0,
+    "error_clip": 8.0,
+    "trained_weight_abs_error_max": 0.01,
+    "heldout_candidate_mae_max": 0.02,
+    "heldout_candidate_max_abs_error": 0.02,
+    "slot_permutation_abs_diff_max": 1e-06,
+    "active_mask_abs_diff_max": 1e-07
+  },
+  "protocol": {
+    "heldout_fold": "seed modulo 4",
+    "heldout_direct_outcome_samples": 0,
+    "training_context_count": 3,
+    "training_actions_per_context": 2,
+    "candidate_projection_before_any_probe_sampling_or_commit": true,
+    "candidate_axis": "canonical Action 0..7",
+    "candidate_feasibility": "ordinary boolean Action mask only",
+    "slot_permutation_control": "swap physical node slots for A0/A1 identity while preserving output-port identity",
+    "candidate_disabled_cut": true,
+    "read_only_snapshot_audit": true
+  },
+  "stop_conditions": [
+    "Stop if a second prediction/action-value network, Q table, reward/value scalar, correct-Action label, or topology mutation enters the route.",
+    "Stop if candidate projection commits prediction state or writes learned deltas/policy eligibility.",
+    "Stop if already sampled Action, realized probe consequence, future event, fitness, or observer target is read by candidate projection.",
+    "Stop if candidate projection changes Action potentials/logits/sampler or performs ranking/value interpretation.",
+    "Stop if infeasible Actions are active or physical action-node slot permutation changes Action-aligned candidate values beyond the frozen tolerance.",
+    "Stop if any seed misses the frozen fixed-topology support gates; return to A-E and keep TOPO-T0 blocked."
+  ],
+  "support_conditions": [
+    "Training on three contexts recovers the four ordinary learned edge weights within 0.01 without using candidate projection.",
+    "The held-out context receives zero direct outcome samples and one pre-sample read-only batch predicts both feasible A0/A1 neutral resource0 consequences with MAE <=0.02 and max error <=0.02.",
+    "A0-only and A1-only feasible masks preserve the active candidate value and make all infeasible candidate values/path counts exact-zero.",
+    "Swapping the physical node slots that carry A0/A1 while preserving output-port Action identity changes Action-aligned candidate values by at most 1e-6.",
+    "Projection leaves SubjectVMStorage and SubjectVMPredictionOwner snapshot arrays byte-equivalent, creates no pending commitment/error, and leaves pre-existing Action potentials unchanged.",
+    "Candidate-disabled config rejects the new read-only API while legacy single sampled-Action prediction remains available under its own existing contract."
+  ],
+  "a_e_competing_explanations": {
+    "A_signal_exposure_insufficient": "candidate projection receives no new outcome exposure; training budget and heldout zero-sample context are frozen",
+    "B_owner_missing": "the admitted delta is only a multi-candidate read-only projection owner/API over existing conditioned prediction computation",
+    "C_value_system_absent": "Objective-Fact coordinates remain neutral and no candidate is interpreted as good/bad",
+    "D_selection_pressure_insufficient": "not applicable to this fixed-topology read-only component",
+    "E_task_not_identifiable": "heldout two-Action consequences, feasible-mask cuts, physical node-slot permutation, disabled cut, and exact no-write audit separate candidate identity from copy/order leakage"
+  },
+  "claim_boundary": "read-only fixed-topology pre-sample neutral feasible-Action consequence surface only; no Action value/comparison, prediction-driven control, planning, topology, selection/evolution, or open-ended generalization",
+  "formal_evidence": false,
+  "source_identity": [
+    {
+      "path": "src/se/subject_vm/config.py",
+      "sha256": "5fc7ea682ef9959fd98ad914bff09de0d6f9b26a3d4319b4a992f2fd956495a9"
+    },
+    {
+      "path": "src/se/subject_vm/prediction.py",
+      "sha256": "66099367f9cfadd36ac326e58775bbc0a231290d7004d44a567e500e4907c9a9"
+    },
+    {
+      "path": "src/se/subject_vm/runtime.py",
+      "sha256": "52cb0955e51bbc950fd31603322fc1ff48c70a70204ddd903d6b2c0dc0ec343d"
+    },
+    {
+      "path": "src/se/subject_vm/__init__.py",
+      "sha256": "ad48f7c5dbb75223f2a69437a906aa1539bc041a7892b6a49c1382b2b1641094"
+    },
+    {
+      "path": "src/se/experiments/subject_vm_prediction_candidate_projection_pcf0.py",
+      "sha256": "28f19501e3f66b0358b0a15e1be9d84d498a67408b59a3ba64f9e4c6bc7b3a93"
+    },
+    {
+      "path": "tests/test_subject_vm_prediction_candidate_projection.py",
+      "sha256": "653ef0fb63b8b81de82dd72ff7b83dab29f4d0517d3bdabd8da7cdac87591c92"
+    },
+    {
+      "path": "studies/d1z_subject_vm_prediction_candidate_projection_pcf0_v1/run_development.py",
+      "sha256": "18e9a35cf677871051d56155e28b547b69eb25d5efddb48b83517d10a97e945b"
+    },
+    {
+      "path": "studies/d1z_subject_vm_prediction_candidate_projection_pcf0_v1/independent_assessment.py",
+      "sha256": "2422c4444ee4780a1efe819f34190dcfe2821c00bbd53433111403d255fbcddd"
+    },
+    {
+      "path": "docs/迭代/v0.193_PRED_CF0_采样前中性候选后果投影.md",
+      "sha256": "675941970b3e1342a6f7446274aef417c957fd6e86f32163544a9d1fc1077aa4"
+    }
+  ],
+  "canonical_sha256": "a00292c3f8ded39d49d3436481e58f29c7c7dde3738be509e64d3e173f73b336"
+}
