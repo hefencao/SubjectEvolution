@@ -674,6 +674,15 @@
       "next_experiment_ids": [
         "PRED-SV2"
       ]
+    },
+    {
+      "id": "DEC-PRED-SV2-CLOSE-BOUNDED",
+      "status": "FROZEN",
+      "decision": "Close PRED-SV2 as bounded DEVELOPMENT-SUPPORTED on target d2e4473fbd0bd193bebb0bf4859ce049647233f173ce35158f4e31ab8935c502. Existing fixed-topology Action-conditioned feature edges learn reciprocal A0/A1 linear relations and generalize to zero-sample nonzero held-out corners; frozen SG-57 whole-population resource0 value semantics plus candidate-own routing produce context-dependent Action preference across all 8 sources / 165 carriers. This is not nonlinear/general context correctness, general value, Q/planning, new selection or topology.",
+      "evidence_ids": [
+        "EVID-PRED-SV2-DEVELOPMENT"
+      ],
+      "next_experiment_ids": []
     }
   ]
 }

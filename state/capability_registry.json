@@ -309,6 +309,16 @@
       ],
       "supports": "bounded learned reciprocal Action-effect consequence prediction -> frozen resource0 selection-derived value -> candidate-local ordinary Action probability preference at a zero-direct-sample held-out zero context",
       "does_not_support": "general/context-general behavioral correctness, general value/intrinsic reward, winner/ranking/Q, new selection/evolution, planning or topology learning/evolution"
+    },
+    {
+      "id": "CAP-PRED-SV2-NONZERO-CONTEXT-GENERALIZED-VALUE-ACTION",
+      "status": "DEVELOPMENT_SUPPORTED_STUDY_ONLY_EXISTING_MECHANISMS",
+      "owner": "Existing fixed-topology prediction edge learned deltas with Action-conditioned source filtering composed with PRED-CF0 projection, frozen SG-57 whole-population hereditary resource0 sign, graph-owned candidate interpretation and candidate-own Action routing",
+      "evidence_ids": [
+        "EVID-PRED-SV2-DEVELOPMENT"
+      ],
+      "supports": "bounded action-specific linear feature generalization at zero-sample nonzero held-out contexts -> frozen resource0 selection-derived value -> context-dependent ordinary Action probability preference",
+      "does_not_support": "nonlinear/open-ended generalization, general context-value semantics or behavioral correctness, intrinsic reward, winner/ranking/Q, new selection/evolution, planning or topology learning/evolution"
     }
   ]
 }
