@@ -670,6 +670,72 @@
           ]
         }
       ]
+    },
+    {
+      "issue_id": "ISSUE-PRED-AR0",
+      "status": "ACTIVE_DESIGN_ADMITTED",
+      "question": "Can the already-qualified ordinary graph candidate-relative relation causally enter the existing SubjectVM Action residual / policy distribution without adding a comparator, value/Q or new Action-routing owner?",
+      "competing_explanations": [
+        {
+          "id": "HYP-PREDAR-A-EXPOSURE",
+          "class": "A_signal_exposure_insufficient",
+          "status": "DISFAVORED_BY_PRED_CR0",
+          "statement": "Relation input may be unreliable; reuse frozen PRED-CR0/PRED-CI0 heldout relation chain and add no outcome exposure.",
+          "evidence_ids": [
+            "EVID-PRED-CR0-DEVELOPMENT"
+          ],
+          "next_experiment_ids": [
+            "PRED-AR0"
+          ]
+        },
+        {
+          "id": "HYP-PREDAR-B-OWNER",
+          "class": "B_owner_missing",
+          "status": "DISFAVORED_NEW_OWNER_NOT_YET_JUSTIFIED",
+          "statement": "A new routing owner may be unnecessary because generic node_output_port/gate and SubjectVM policy residual already exist; test composition first.",
+          "evidence_ids": [
+            "EVID-PRED-CR0-DEVELOPMENT"
+          ],
+          "next_experiment_ids": [
+            "PRED-AR0"
+          ]
+        },
+        {
+          "id": "HYP-PREDAR-C-VALUE",
+          "class": "C_value_system_absent",
+          "status": "CONTROLLED_RELATION_ONLY",
+          "statement": "CR0 relation polarity is not preference/value; AR0 must qualify routing only and cannot infer behavioral correctness.",
+          "evidence_ids": [
+            "EVID-PRED-CR0-DEVELOPMENT",
+            "EVID-SG14-GRAPH-OWNED-VALUE-READOUT"
+          ],
+          "next_experiment_ids": [
+            "PRED-AR0"
+          ]
+        },
+        {
+          "id": "HYP-PREDAR-D-SELECTION",
+          "class": "D_selection_pressure_insufficient",
+          "status": "NOT_APPLICABLE_COMPONENT",
+          "statement": "No evolution/fitness selection is part of the routing reachability component.",
+          "evidence_ids": [],
+          "next_experiment_ids": [
+            "PRED-AR0"
+          ]
+        },
+        {
+          "id": "HYP-PREDAR-E-IDENTIFIABILITY",
+          "class": "E_task_not_identifiable",
+          "status": "ACTIVE_CONTROLLED_BY_ROUTE_INTERVENTIONS",
+          "statement": "Route polarity/identity can be confused with Action labels or sampler luck; isolate relation sign, output-gate sign, output cut, output-port swap, paired policy random key and raw source-state equality.",
+          "evidence_ids": [
+            "EVID-PRED-CR0-DEVELOPMENT"
+          ],
+          "next_experiment_ids": [
+            "PRED-AR0"
+          ]
+        }
+      ]
     }
   ],
   "mechanism_proposals": [

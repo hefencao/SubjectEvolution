@@ -457,6 +457,16 @@
         "studies/d1z_subject_vm_prediction_candidate_relation_pcr0_v1/frozen/raw/seed_68508.json"
       ],
       "result": "Replacement target 4392c65e: 8/8 fresh frozen seeds and independent raw-only assessor all-gates. Same-input graph-sign intervention independently negated relation on all seeds; max relation/pair/common-mode errors 0.0; causal cuts, slot permutations, live-state exact equality, Action isolation and zero direct heldout samples all passed. Supports bounded ordinary-graph candidate-relative relation only."
+    },
+    {
+      "id": "EVID-PRED-AR0-OWNER-AUDIT",
+      "experiment_id": "PRED-AR0",
+      "class": "OWNER_AUDIT",
+      "artifacts": [
+        "studies/d1z_subject_vm_prediction_relation_action_routing_par0_v1/owner_audit.json",
+        "docs/迭代/v0.193_PRED_AR0_候选相对关系到既有Action路由.md"
+      ],
+      "result": "Post-CR0 audit finds no missing Action-routing owner: generic graph node_output_port/gate, SubjectVM action_potentials, ParametricPolicy additive residual and canonical sampler already exist. PRED-AR0 is admitted only as study-level composition reachability; relation polarity remains semantically neutral."
     }
   ]
 }

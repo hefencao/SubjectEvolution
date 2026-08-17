@@ -455,6 +455,25 @@
         "Open TOPO-T0"
       ],
       "next_experiment_ids": []
+    },
+    {
+      "id": "DEC-PRED-AR0-ADMISSION",
+      "status": "CONFIRMED_DESIGN_ADMISSION",
+      "decision": "Post-PRED-CR0 state-first review does not admit a new comparator/winner/value/Q/Action owner. Admit only PRED-AR0 as a study-level composition probe from the existing CR0 relation state through ordinary node_output_port/gate into the already-existing SubjectVM policy residual and canonical Action sampler.",
+      "basis": [
+        "EVID-PRED-CR0-DEVELOPMENT",
+        "EVID-PRED-AR0-OWNER-AUDIT"
+      ],
+      "rejected_alternatives": [
+        "Add comparator/winner owner",
+        "Define relation sign as preference/value",
+        "Add Q/action-value scalar",
+        "Add second policy residual",
+        "Open TOPO-T0"
+      ],
+      "next_experiment_ids": [
+        "PRED-AR0"
+      ]
     }
   ]
 }
