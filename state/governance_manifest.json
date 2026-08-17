@@ -30,7 +30,7 @@
   "active_task": {
     "id": "PRED-SV3",
     "type": "DEVELOPMENT_COMPONENT",
-    "status": "DESIGN_ADMITTED_IMPLEMENTATION_PENDING",
+    "status": "IMPLEMENTED_NOT_PREREGISTERED",
     "purpose": "Test whether frozen PRED-SV2 context-dependent learned-value Action potentials manifest through the existing ordinary categorical sampler under fresh paired draws, without a new owner or physical-outcome claim."
   },
   "active_experiment_id": "PRED-SV3",

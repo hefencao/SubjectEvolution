@@ -127,4 +127,4 @@ SubjectEvolution
 - 灾难恢复交付必须保留真实 `.git` / refs / reflogs；增量升级只走 `se-workspace patch replay`，默认终端输出简洁，详细报告写外部 result workspace。
 
 
-- **PRED-SV3 sampled-Action manifestation：DESIGN-ADMITTED / implementation pending。** post-SV2 state-first review 将下一最小缺口收缩为 probability preference → ordinary categorical sample；复用 frozen PRED-SV2 Action potentials 与 PRED-AR0 已资格 sampler，不重训、不改 value、不新增 shared owner。formal target/seed 尚未授权；physical outcome correctness 继续独立。`TOPO-T0` blocked。
+- **PRED-SV3 sampled-Action manifestation：IMPLEMENTED_NOT_PREREGISTERED。** study-only resampler 已复用 frozen PRED-SV2 Action potentials + existing ParametricPolicy categorical kernel；4 fresh paired draws/carrier 的非正式 smoke 通过 context/reciprocal direction 与 cut==zero-reference exact sample。无 shared runtime delta；formal `69201..69208` 仍未授权。physical outcome correctness 独立，`TOPO-T0` blocked。
