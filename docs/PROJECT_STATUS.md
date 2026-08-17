@@ -126,3 +126,5 @@ SubjectEvolution
 - Git promotion 继续执行 exploration atomic commits → `git format-patch -k` → promotion `git am -k --3way` → main `git merge --ff-only`。
 - 灾难恢复交付必须保留真实 `.git` / refs / reflogs；增量升级只走 `se-workspace patch replay`，默认终端输出简洁，详细报告写外部 result workspace。
 
+
+- **PRED-SV3 sampled-Action manifestation：DESIGN-ADMITTED / implementation pending。** post-SV2 state-first review 将下一最小缺口收缩为 probability preference → ordinary categorical sample；复用 frozen PRED-SV2 Action potentials 与 PRED-AR0 已资格 sampler，不重训、不改 value、不新增 shared owner。formal target/seed 尚未授权；physical outcome correctness 继续独立。`TOPO-T0` blocked。

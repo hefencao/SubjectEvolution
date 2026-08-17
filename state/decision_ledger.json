@@ -683,6 +683,11 @@
         "EVID-PRED-SV2-DEVELOPMENT"
       ],
       "next_experiment_ids": []
+    },
+    {
+      "id": "DEC-PRED-SV3-ADMISSION",
+      "status": "DESIGN_ADMITTED",
+      "decision": "Post-PRED-SV2 state-first review admits no new shared mechanism. Admit only PRED-SV3 study-side composition: replay frozen PRED-SV2 Action potentials through existing ParametricPolicy categorical sampling with fresh paired keys and all carriers retained. Physical outcome correctness remains a separate unqualified boundary."
     }
   ]
 }

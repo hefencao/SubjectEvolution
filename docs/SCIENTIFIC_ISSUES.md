@@ -79,3 +79,7 @@ Objective-Fact 只描述客观发生了什么。价值解释必须来自 Subject
 - 机制实现：`PARTITIONED_SUBJECT_GRAPH_VM.md`；
 - Thought/语言长期研究设计：`THOUGHT_EVENT_LANGUAGE_COGNITION.md`；
 - workflow/test/replay 命令：`WORKFLOW_PROFILES.md`、`TESTING.md`。
+
+## PRED-SV3：完整 learned-context/value 链的 sampled-Action manifestation
+
+PRED-SV2 已支持 context-dependent policy probability preference，但完整链尚未在同一冻结 panel 中资格化 ordinary categorical sample。PRED-AR0 已独立证明 sampler owner 存在，因此当前不准入新 policy/comparator/value 机制。PRED-SV3 只允许从 frozen SV2 potentials 用 fresh paired counter-based draws 做 manifestation；physical outcome correctness、一般行为正确性与 topology 继续独立。

@@ -743,6 +743,16 @@
         "docs/results/PRED_SV2_NONZERO_CONTEXT_GENERALIZED_VALUE_ACTION_DEVELOPMENT.md"
       ],
       "result": "Target d2e4473f / seeds 69101..69108: assembler 8/8 and independent raw assessor all_gates=true across all 165 frozen SG-57 carriers. Existing Action-conditioned source filtering learns separate A0/A1 feature relations +/-[0.75,0.25] from 3/4 nonzero corners and predicts the zero-sample held-out corner exactly; whole-pop Action preference changes with held-out context sign and reciprocal recoding. Mirror-context, learned-edge cut, carrier sign/zero, output cut/port swap, policy-owner and read-only controls pass."
+    },
+    {
+      "id": "EVID-PRED-SV3-OWNER-AUDIT",
+      "experiment_id": "PRED-SV3",
+      "class": "OWNER_AUDIT",
+      "artifacts": [
+        "studies/d1z_subject_vm_prediction_context_sampler_manifestation_psv3_v1/owner_audit.json",
+        "docs/迭代/v0.193_PRED_SV3_非零上下文学习价值链到采样Action显化.md"
+      ],
+      "result": "Post-SV2 audit finds no missing sampler owner. Existing ParametricPolicy categorical kernel can consume frozen SV2 SubjectVM potentials; admit only fresh paired sampler manifestation study with 4 draws/carrier, no physical-outcome claim and no shared-runtime delta."
     }
   ]
 }

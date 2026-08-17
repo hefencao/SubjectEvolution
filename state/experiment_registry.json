@@ -1,6 +1,6 @@
 {
   "format_version": 1,
-  "active_experiment_id": "PRED-SV2",
+  "active_experiment_id": "PRED-SV3",
   "next_experiment_ids": [],
   "experiments": [
     {
@@ -1076,6 +1076,60 @@
       "target_path": "studies/d1z_subject_vm_prediction_context_generalized_value_action_psv2_v1/target.json",
       "target_identity": "d2e4473fbd0bd193bebb0bf4859ce049647233f173ce35158f4e31ab8935c502",
       "preregistration_commit": "0be78795b00595a87bbc726ddf588118bd920a6a"
+    },
+    {
+      "id": "PRED-SV3",
+      "status": "DESIGN_ADMITTED_IMPLEMENTATION_PENDING",
+      "evidence_class": "DEVELOPMENT",
+      "source_doc": "docs/迭代/v0.193_PRED_SV3_非零上下文学习价值链到采样Action显化.md",
+      "purpose": "Compose frozen PRED-SV2 Action potentials with the existing ordinary ParametricPolicy categorical sampler using fresh paired draws; qualify sampled manifestation only, not physical outcome correctness.",
+      "stop_conditions": [
+        "Stop if any shared runtime/config/storage/checkpoint/policy mechanism must change.",
+        "Stop if PRED-SV2 frozen potentials must be altered/retrained or the ordinary eight-Action mask narrowed.",
+        "Stop if paired sampler keys/uniform draws differ across causal comparison arms.",
+        "Stop if reciprocal/mirror sampled A0-vs-A1 source direction fails to follow frozen PRED-SV2 probability direction.",
+        "Stop if prediction-edge-cut/output-cut are not exact-equal to zero-potential reference under paired keys.",
+        "Even if positive, do not infer physical outcome correctness, general value, planning or TOPO-T0."
+      ],
+      "support_conditions": [
+        "All 8 frozen PRED-SV2 source raw identities and all 165 carriers are retained.",
+        "Exactly 4 fresh paired categorical draws per carrier use the ordinary eight-Action surface.",
+        "a0_basis sampled A0-A1 source count sign follows heldout base sign; a1_basis reverses it.",
+        "Mirror-context sampled source count sign reverses each recoding under paired randomness.",
+        "Prediction-edge-cut/output-cut sampled actions equal zero-potential reference exactly under paired keys.",
+        "All 8/8 sources satisfy gates."
+      ],
+      "discriminates_explanations": [
+        "HYP-PREDSV3-A-EXPOSURE",
+        "HYP-PREDSV3-B-OWNER",
+        "HYP-PREDSV3-C-VALUE",
+        "HYP-PREDSV3-D-SELECTION",
+        "HYP-PREDSV3-E-IDENTIFIABILITY"
+      ],
+      "new_mechanism": false,
+      "mechanism_admission": {
+        "mechanism_kind": "none-study-probe",
+        "status": "REUSE-EXISTING-POLICY-CATEGORICAL-SAMPLER",
+        "unexplained_observation_evidence_ids": [
+          "EVID-PRED-SV2-DEVELOPMENT",
+          "EVID-PRED-AR0-DEVELOPMENT"
+        ],
+        "existing_mechanisms_inadequate_reason": "No inadequacy is assumed. PRED-SV2 already supplies bounded context-dependent SubjectVM Action potentials and PRED-AR0 already qualifies categorical reachability; PRED-SV3 first tests direct composition."
+      },
+      "resource_policy": {
+        "parallel_workers_required": true,
+        "required_worker_flags": [
+          "--max-workers"
+        ]
+      },
+      "evidence_ids": [
+        "EVID-PRED-SV2-DEVELOPMENT",
+        "EVID-PRED-AR0-DEVELOPMENT",
+        "EVID-PRED-SV3-OWNER-AUDIT"
+      ],
+      "stop_first_enforced": true,
+      "formal_evidence": false,
+      "runbook": "studies/d1z_subject_vm_prediction_context_sampler_manifestation_psv3_v1/LOCAL_RUN_COMMANDS.md"
     }
   ]
 }
