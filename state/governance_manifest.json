@@ -26,14 +26,14 @@
     "state/decision_ledger.json",
     "state/evidence_ledger.json"
   ],
-  "active_research_line": "PRED-CI0-READ-ONLY-GRAPH-CANDIDATE-INTERPRETATION",
+  "active_research_line": "PRED-CR0-READ-ONLY-GRAPH-CANDIDATE-RELATION",
   "active_task": {
-    "id": "PRED-CI0",
+    "id": "PRED-CR0",
     "type": "DEVELOPMENT_COMPONENT",
-    "status": "COMPLETE_DEVELOPMENT_SUPPORTED",
-    "purpose": "PRED-CI0 is bounded DEVELOPMENT-SUPPORTED 8/8: existing graph-owned value/context interpretation can read pre-sample candidate Objective-Facts read-only on isolated clones. No comparator/ranking/Action routing/topology is qualified; next=[] and TOPO-T0 remains blocked."
+    "status": "DESIGN_ADMITTED_STUDY_ONLY",
+    "purpose": "Test whether existing ordinary Subject Graph activation can express a read-only signed relative relation between already graph-interpreted candidate signals without a comparator/winner/Action route; TOPO-T0 remains blocked."
   },
-  "active_experiment_id": "PRED-CI0",
+  "active_experiment_id": "PRED-CR0",
   "next_experiment_ids": [],
   "hard_blocks": [
     "TOPO-T0"

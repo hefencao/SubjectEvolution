@@ -603,6 +603,73 @@
           "next_experiment_ids": []
         }
       ]
+    },
+    {
+      "issue_id": "ISSUE-PRED-CR0",
+      "status": "OPEN_DESIGN_ADMITTED",
+      "question": "Can existing ordinary Subject Graph activation express a read-only signed relative relation between multiple already interpreted candidate signals without adding a comparator/winner/utility/Q/Action route?",
+      "competing_explanations": [
+        {
+          "id": "HYP-PREDCR-A-EXPOSURE",
+          "class": "A_signal_exposure_insufficient",
+          "status": "DISFAVORED_BY_PRED_CI0",
+          "statement": "Candidate interpretation signals may be inaccurate/sparse; reuse frozen PRED-CI0 signals and add no new outcome exposure.",
+          "evidence_ids": [
+            "EVID-PRED-CI0-DEVELOPMENT"
+          ],
+          "next_experiment_ids": [
+            "PRED-CR0"
+          ]
+        },
+        {
+          "id": "HYP-PREDCR-B-OWNER",
+          "class": "B_owner_missing",
+          "status": "UNRESOLVED_EXISTING_GRAPH_FIRST",
+          "statement": "A distinct comparison owner may be unnecessary because ordinary graph activation already combines multiple signed inputs; test existing graph reachability before admitting any comparator.",
+          "evidence_ids": [
+            "EVID-PRED-CI0-DEVELOPMENT",
+            "EVID-SG31-CONTEXT-VALUE-CANDIDATE-SPACE"
+          ],
+          "next_experiment_ids": [
+            "PRED-CR0"
+          ]
+        },
+        {
+          "id": "HYP-PREDCR-C-VALUE",
+          "class": "C_value_system_absent",
+          "status": "CONTROLLED_INTERPRETATION_ONLY",
+          "statement": "PRED-CI0 supplies controlled graph-owned interpretation signals but does not qualify a general evolved value system; PRED-CR0 tests relation machinery only and must not infer general value.",
+          "evidence_ids": [
+            "EVID-PRED-CI0-DEVELOPMENT",
+            "EVID-SG14-GRAPH-OWNED-VALUE-READOUT"
+          ],
+          "next_experiment_ids": [
+            "PRED-CR0"
+          ]
+        },
+        {
+          "id": "HYP-PREDCR-D-SELECTION",
+          "class": "D_selection_pressure_insufficient",
+          "status": "NOT_APPLICABLE_READ_ONLY_COMPONENT",
+          "statement": "No Action selection or evolution occurs in PRED-CR0; selection pressure is outside this component.",
+          "evidence_ids": [],
+          "next_experiment_ids": [
+            "PRED-CR0"
+          ]
+        },
+        {
+          "id": "HYP-PREDCR-E-IDENTIFIABILITY",
+          "class": "E_task_not_identifiable",
+          "status": "PRIMARY_CONTROL_RISK",
+          "statement": "Pair order/value swaps, common-mode shift, edge/readout cuts, physical Action/node-slot permutation, read-only audit and Action isolation must distinguish ordinary graph relation from study-side subtraction, Action-label lookup or hidden routing.",
+          "evidence_ids": [
+            "EVID-PRED-CI0-DEVELOPMENT"
+          ],
+          "next_experiment_ids": [
+            "PRED-CR0"
+          ]
+        }
+      ]
     }
   ],
   "mechanism_proposals": [

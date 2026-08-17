@@ -376,6 +376,17 @@
         "Open TOPO-T0"
       ],
       "next_experiment_ids": []
+    },
+    {
+      "id": "DEC-PRED-CR0-ADMISSION",
+      "status": "CONFIRMED_DESIGN_ADMISSION",
+      "decision": "Post-PRED-CI0 state-first review does not admit a comparator, winner, Action routing or TOPO-T0. Admit only PRED-CR0 as a study-level read-only probe of whether existing ordinary Subject Graph multi-input/signed-edge activation can express an ordered-pair relative relation over candidate interpretation signals. No shared runtime/config/storage/checkpoint/parameter owner change is authorized.",
+      "evidence_ids": [
+        "EVID-PRED-CI0-DEVELOPMENT",
+        "EVID-SG31-CONTEXT-VALUE-CANDIDATE-SPACE",
+        "EVID-SG14-GRAPH-OWNED-VALUE-READOUT"
+      ],
+      "source_doc": "docs/迭代/v0.193_PRED_CR0_候选解释相对关系显化.md"
     }
   ]
 }

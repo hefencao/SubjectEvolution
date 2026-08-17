@@ -1,6 +1,6 @@
 {
   "format_version": 1,
-  "active_experiment_id": "PRED-CI0",
+  "active_experiment_id": "PRED-CR0",
   "next_experiment_ids": [],
   "experiments": [
     {
@@ -719,6 +719,59 @@
       "target_path": "studies/d1z_subject_vm_prediction_candidate_interpretation_pci0_v1/target.json",
       "target_identity": "af05be0908d7d2f17c63393a071dd8f5fbe6ca149f29ec03b8900ccf61609190",
       "result_summary": "8/8 frozen seeds and independent raw-state assessor all-gates. Max candidate error 1.788e-07; max interpretation error 2.980e-08; context effect ~1.0; causal cuts and raw live-state equality passed. Claim remains read-only per-candidate graph interpretation only."
+    },
+    {
+      "id": "PRED-CR0",
+      "status": "DESIGN_ADMITTED_STUDY_ONLY",
+      "evidence_class": "DEVELOPMENT",
+      "source_doc": "docs/迭代/v0.193_PRED_CR0_候选解释相对关系显化.md",
+      "purpose": "Test whether ordinary existing Subject Graph dynamics can express a signed ordered-pair relation over two already interpreted candidate signals on isolated clones, without adding a comparator, winner, utility scalar, Action routing or topology change.",
+      "stop_conditions": [
+        "Stop if the assay requires a hard-coded subtraction/comparator/winner, Action output ports, policy logits/sampler, utility/Q scalar, or topology mutation.",
+        "Stop if relation sign is fixed by Action identity or study-side winner labels instead of ordinary graph parameters plus the two candidate interpretation values.",
+        "Stop if common-mode shift changes a difference-style controlled relation beyond numerical tolerance, or pair-order/value swap fails the frozen antisymmetry controls.",
+        "Stop if left/right causal edge cuts do not change the relation as predicted by the ordinary graph scaffold.",
+        "Stop if read-only evaluation mutates live SubjectVM storage/prediction-owner state or produces nonzero Action potentials.",
+        "Even if positive, do not add winner selection or Action routing in PRED-CR0."
+      ],
+      "support_conditions": [
+        "A controlled ordinary graph scaffold using only existing input ports, node operators and signed edges expresses a signed ordered-pair relation from two candidate interpretation scalars.",
+        "Pair-order/value swap reverses the relation; adding the same common offset to both values preserves the difference-style relation within tolerance.",
+        "Relation follows candidate values rather than physical Action labels or graph node slot identities.",
+        "Left/right edge cuts causally remove their corresponding contribution and a relation-readout cut makes the signal exact-zero.",
+        "Evaluation occurs on isolated clones; live storage and prediction-owner state remain byte-exact and Action potentials stay exact-zero.",
+        "No shared runtime/config/storage/checkpoint/parameter owner is added."
+      ],
+      "discriminates_explanations": [
+        "HYP-PREDCR-A-EXPOSURE",
+        "HYP-PREDCR-B-OWNER",
+        "HYP-PREDCR-C-VALUE",
+        "HYP-PREDCR-D-SELECTION",
+        "HYP-PREDCR-E-IDENTIFIABILITY"
+      ],
+      "new_mechanism": false,
+      "mechanism_admission": {
+        "mechanism_kind": "none-study-probe",
+        "status": "REUSE-EXISTING-ORDINARY-GRAPH-ACTIVATION",
+        "unexplained_observation_evidence_ids": [
+          "EVID-PRED-CI0-DEVELOPMENT",
+          "EVID-SG31-CONTEXT-VALUE-CANDIDATE-SPACE"
+        ],
+        "existing_mechanisms_inadequate_reason": "No inadequacy is assumed. Ordinary Subject Graph already provides multi-input activation, signed graph edges and nonlinear/linear operators. PRED-CR0 first tests whether those existing mechanisms are sufficient; no production comparator owner is admitted."
+      },
+      "resource_policy": {
+        "parallel_workers_required": true,
+        "required_worker_flags": [
+          "--max-workers"
+        ]
+      },
+      "evidence_ids": [
+        "EVID-PRED-CI0-DEVELOPMENT",
+        "EVID-SG31-CONTEXT-VALUE-CANDIDATE-SPACE"
+      ],
+      "stop_first_enforced": true,
+      "formal_evidence": false,
+      "runbook": "studies/d1z_subject_vm_prediction_candidate_relation_pcr0_v1/LOCAL_RUN_COMMANDS.md"
     }
   ]
 }
