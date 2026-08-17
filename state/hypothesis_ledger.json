@@ -853,35 +853,31 @@
     },
     {
       "issue_id": "ISSUE-PRED-SV2",
-      "status": "ACTIVE_DESIGN_ADMITTED",
+      "status": "CLOSED_BOUNDED_DEVELOPMENT_SUPPORTED",
       "question": "Can existing fixed-topology Action-conditioned feature learning generalize reciprocal candidate consequences to a zero-sample nonzero held-out context and compose with frozen SG-57 value semantics plus candidate-own Action routing?",
       "competing_explanations": [
         {
           "id": "HYP-PREDSV2-A-EXPOSURE",
           "class": "A_signal_exposure_insufficient",
-          "status": "ACTIVE_ZERO_HELDOUT_CONTROL",
+          "status": "CONTROLLED_ZERO_HELDOUT_SUPPORTED",
           "statement": "Both Actions receive ordinary outcome exposure on three corners; the held-out corner receives zero direct outcome samples for both Actions.",
           "evidence_ids": [
             "EVID-PRED-G0-DEVELOPMENT",
             "EVID-PRED-SV1-DEVELOPMENT"
           ],
-          "next_experiment_ids": [
-            "PRED-SV2"
-          ]
+          "next_experiment_ids": []
         },
         {
           "id": "HYP-PREDSV2-B-OWNER",
           "class": "B_owner_missing",
-          "status": "DISFAVORED_EXISTING_OWNERS_COMPOSE",
+          "status": "DISFAVORED_EXISTING_OWNERS_COMPOSE_SUPPORTED",
           "statement": "Fixed learned edge deltas, Action-conditioned direct-edge filtering, candidate projection, SG-57 value semantics and Action routing already exist; test composition before adding any owner.",
           "evidence_ids": [
             "EVID-PRED-G0-DEVELOPMENT",
             "EVID-BIND-G0-DEVELOPMENT",
             "EVID-PRED-SV1-DEVELOPMENT"
           ],
-          "next_experiment_ids": [
-            "PRED-SV2"
-          ]
+          "next_experiment_ids": []
         },
         {
           "id": "HYP-PREDSV2-C-VALUE",
@@ -892,9 +888,7 @@
             "EVID-SG57-FORMAL",
             "EVID-PRED-SV1-DEVELOPMENT"
           ],
-          "next_experiment_ids": [
-            "PRED-SV2"
-          ]
+          "next_experiment_ids": []
         },
         {
           "id": "HYP-PREDSV2-D-SELECTION",
@@ -904,22 +898,18 @@
           "evidence_ids": [
             "EVID-SG57-FORMAL"
           ],
-          "next_experiment_ids": [
-            "PRED-SV2"
-          ]
+          "next_experiment_ids": []
         },
         {
           "id": "HYP-PREDSV2-E-IDENTIFIABILITY",
           "class": "E_task_not_identifiable",
-          "status": "ACTIVE_FOUR_FOLDS_RECIPROCAL_AND_CUTS",
+          "status": "CONTROLLED_FOUR_FOLDS_RECIPROCAL_CUTS_SUPPORTED",
           "statement": "Four held-out nonzero corners, reciprocal action-specific feature relations, learned-edge cut, carrier sign/zero, output cut/port swap and whole-population audit separate context generalization, value direction and route identity.",
           "evidence_ids": [
             "EVID-PRED-G0-DEVELOPMENT",
             "EVID-PRED-SV1-DEVELOPMENT"
           ],
-          "next_experiment_ids": [
-            "PRED-SV2"
-          ]
+          "next_experiment_ids": []
         }
       ]
     }

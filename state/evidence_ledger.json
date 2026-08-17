@@ -722,6 +722,27 @@
         "studies/d1z_subject_vm_prediction_context_generalized_value_action_psv2_v1/LOCAL_RUN_COMMANDS.md"
       ],
       "result": "Canonical target d2e4473fbd0bd193bebb0bf4859ce049647233f173ce35158f4e31ab8935c502 freezes 15 source identities, fresh seeds 69101..69108, 8 SG-57 source populations, fold=source_index mod4 nonzero heldout corners with zero direct samples for both Actions, reciprocal action-specific feature weights +/-[0.75,0.25], mirror-context and all learned action-feature edge cut, carrier sign/zero/output/port controls, source margin 0.1 and 8/8 support before formal execution."
+    },
+    {
+      "id": "EVID-PRED-SV2-DEVELOPMENT",
+      "experiment_id": "PRED-SV2",
+      "class": "DEVELOPMENT_SUPPORTED",
+      "preregistration_commit": "3be459eecc7f5f7e7f32012ed4c052e2f98aee0c",
+      "artifacts": [
+        "studies/d1z_subject_vm_prediction_context_generalized_value_action_psv2_v1/target.json",
+        "studies/d1z_subject_vm_prediction_context_generalized_value_action_psv2_v1/frozen/development_report.json",
+        "studies/d1z_subject_vm_prediction_context_generalized_value_action_psv2_v1/frozen/independent_assessment.json",
+        "studies/d1z_subject_vm_prediction_context_generalized_value_action_psv2_v1/frozen/raw/seed_69101.json",
+        "studies/d1z_subject_vm_prediction_context_generalized_value_action_psv2_v1/frozen/raw/seed_69102.json",
+        "studies/d1z_subject_vm_prediction_context_generalized_value_action_psv2_v1/frozen/raw/seed_69103.json",
+        "studies/d1z_subject_vm_prediction_context_generalized_value_action_psv2_v1/frozen/raw/seed_69104.json",
+        "studies/d1z_subject_vm_prediction_context_generalized_value_action_psv2_v1/frozen/raw/seed_69105.json",
+        "studies/d1z_subject_vm_prediction_context_generalized_value_action_psv2_v1/frozen/raw/seed_69106.json",
+        "studies/d1z_subject_vm_prediction_context_generalized_value_action_psv2_v1/frozen/raw/seed_69107.json",
+        "studies/d1z_subject_vm_prediction_context_generalized_value_action_psv2_v1/frozen/raw/seed_69108.json",
+        "docs/results/PRED_SV2_NONZERO_CONTEXT_GENERALIZED_VALUE_ACTION_DEVELOPMENT.md"
+      ],
+      "result": "Target d2e4473f / seeds 69101..69108: assembler 8/8 and independent raw assessor all_gates=true across all 165 frozen SG-57 carriers. Existing Action-conditioned source filtering learns separate A0/A1 feature relations +/-[0.75,0.25] from 3/4 nonzero corners and predicts the zero-sample held-out corner exactly; whole-pop Action preference changes with held-out context sign and reciprocal recoding. Mirror-context, learned-edge cut, carrier sign/zero, output cut/port swap, policy-owner and read-only controls pass."
     }
   ]
 }
