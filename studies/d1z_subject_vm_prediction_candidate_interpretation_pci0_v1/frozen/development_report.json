@@ -1,0 +1,53 @@
+{
+  "schema": "se-subject-vm-pred-ci0-development-report-v1",
+  "target_sha256": "af05be0908d7d2f17c63393a071dd8f5fbe6ca149f29ec03b8900ccf61609190",
+  "record_count": 8,
+  "supported_seeds": 8,
+  "all_supported": true,
+  "max_prediction_weight_abs_error": 5.960464477539063e-08,
+  "max_candidate_abs_error": 1.7881393432617188e-07,
+  "max_interpretation_abs_error": 2.9802322387695312e-08,
+  "records": [
+    {
+      "seed": 68301,
+      "record_sha256": "2431168490f78359bef9bdfb8ae594137742408c792f6c85c58cc5562abc33f4",
+      "supported": true
+    },
+    {
+      "seed": 68302,
+      "record_sha256": "81bb00335cf34cb96b721b4c706a133429a679ebf3aed8f62e580ad2890c4185",
+      "supported": true
+    },
+    {
+      "seed": 68303,
+      "record_sha256": "5a056329b7a7199bb37c7ae39687207388c56b618596bf8513a041267d1b1ea5",
+      "supported": true
+    },
+    {
+      "seed": 68304,
+      "record_sha256": "9d74bc429ecd4b7720c58a18ec78a4f8e81ec3b3410a822a470ed9ea1c09e851",
+      "supported": true
+    },
+    {
+      "seed": 68305,
+      "record_sha256": "2ce7b97f4bc775b801fe83face69e0db462985d035305d601ece34a9a13e8f87",
+      "supported": true
+    },
+    {
+      "seed": 68306,
+      "record_sha256": "fe8c3410e4eabfe9d8d032b193d63a6eb846d0c78209950299e05c349ff16f92",
+      "supported": true
+    },
+    {
+      "seed": 68307,
+      "record_sha256": "590ce8956e6427bbd97d8b8cefaf17d2007824291a324a517bc103903a21788b",
+      "supported": true
+    },
+    {
+      "seed": 68308,
+      "record_sha256": "a2af802e7c02f9c71698a9f248bdcd846ddc64d21886ed2420793fe3f58e4a62",
+      "supported": true
+    }
+  ],
+  "report_sha256": "e6473b529bd090b6f43511e1f9168531ef0193fcb3c9cd9557512f1b3c9e7829"
+}

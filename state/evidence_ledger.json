@@ -341,6 +341,26 @@
         "studies/d1z_subject_vm_prediction_candidate_interpretation_pci0_v1/LOCAL_RUN_COMMANDS.md"
       ],
       "result": "PRED-CI0 target af05be0908d7d2f17c63393a071dd8f5fbe6ca149f29ec03b8900ccf61609190 freezes 8 seeds (68301..68308), 13 source identities, stop/support conditions, controlled graph interpretation relation, causal cuts, raw-array live-state audit and independent assessor before any development seed execution."
+    },
+    {
+      "id": "EVID-PRED-CI0-DEVELOPMENT",
+      "experiment_id": "PRED-CI0",
+      "class": "DEVELOPMENT",
+      "preregistration_commit": "390f99d29f44f2a0cf5ec5ea886210b4b48cac07",
+      "artifacts": [
+        "docs/results/PRED_CI0_CANDIDATE_GRAPH_INTERPRETATION_DEVELOPMENT.md",
+        "studies/d1z_subject_vm_prediction_candidate_interpretation_pci0_v1/frozen/development_report.json",
+        "studies/d1z_subject_vm_prediction_candidate_interpretation_pci0_v1/frozen/independent_assessment.json",
+        "studies/d1z_subject_vm_prediction_candidate_interpretation_pci0_v1/frozen/raw/seed_68301.json",
+        "studies/d1z_subject_vm_prediction_candidate_interpretation_pci0_v1/frozen/raw/seed_68302.json",
+        "studies/d1z_subject_vm_prediction_candidate_interpretation_pci0_v1/frozen/raw/seed_68303.json",
+        "studies/d1z_subject_vm_prediction_candidate_interpretation_pci0_v1/frozen/raw/seed_68304.json",
+        "studies/d1z_subject_vm_prediction_candidate_interpretation_pci0_v1/frozen/raw/seed_68305.json",
+        "studies/d1z_subject_vm_prediction_candidate_interpretation_pci0_v1/frozen/raw/seed_68306.json",
+        "studies/d1z_subject_vm_prediction_candidate_interpretation_pci0_v1/frozen/raw/seed_68307.json",
+        "studies/d1z_subject_vm_prediction_candidate_interpretation_pci0_v1/frozen/raw/seed_68308.json"
+      ],
+      "result": "8/8 frozen seeds supported. Independent assessor recomputed candidate accuracy, graph interpretation, context-held-fact effect, fact swap, candidate-set/slot controls, causal cuts, exact raw live-state equality and Action isolation from raw records; all gates passed. Max interpretation error 2.980e-08."
     }
   ]
 }
