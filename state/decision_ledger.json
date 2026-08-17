@@ -286,6 +286,18 @@
         "EVID-PRED-CF0-IMPLEMENTATION"
       ],
       "source_doc": "docs/迭代/v0.193_PRED_CF0_采样前中性候选后果投影.md"
+    },
+    {
+      "id": "DEC-PRED-CF0-PREREGISTRATION",
+      "status": "FROZEN_NOT_RUN",
+      "decision": "Freeze PRED-CF0 DEVELOPMENT target a00292c3f8ded39d49d3436481e58f29c7c7dde3738be509e64d3e173f73b336: 8 seeds, four leave-one-context-out folds, ordinary BIND training on the other three contexts, zero heldout outcome samples, one read-only A0/A1 candidate projection, feasible-mask cuts, action-node-slot permutation, candidate-disabled cut, and exact snapshot no-write gates. No development seed may run before this target identity is committed.",
+      "evidence_ids": [
+        "EVID-PRED-CF0-OWNER-AUDIT",
+        "EVID-PRED-CF0-IMPLEMENTATION",
+        "EVID-BIND-G0-DEVELOPMENT",
+        "EVID-PRED-G0-DEVELOPMENT"
+      ],
+      "source_doc": "studies/d1z_subject_vm_prediction_candidate_projection_pcf0_v1/target.json"
     }
   ]
 }

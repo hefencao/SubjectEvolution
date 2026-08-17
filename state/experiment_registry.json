@@ -545,7 +545,7 @@
     },
     {
       "id": "PRED-CF0",
-      "status": "PREREGISTRATION_SOURCE_READY_NOT_FROZEN",
+      "status": "PREREGISTERED",
       "evidence_class": "DEVELOPMENT",
       "source_doc": "docs/迭代/v0.193_PRED_CF0_采样前中性候选后果投影.md",
       "purpose": "Qualify only pre-sample read-only multi-candidate neutral Objective-Fact projection from the existing fixed-topology P1/PRED-G0/BIND prediction representation; do not add candidate value/comparison or Action routing.",
@@ -617,7 +617,9 @@
           "--max-workers"
         ]
       },
-      "runbook": "studies/d1z_subject_vm_prediction_candidate_projection_pcf0_v1/LOCAL_RUN_COMMANDS.md"
+      "runbook": "studies/d1z_subject_vm_prediction_candidate_projection_pcf0_v1/LOCAL_RUN_COMMANDS.md",
+      "target_path": "studies/d1z_subject_vm_prediction_candidate_projection_pcf0_v1/target.json",
+      "target_identity": "a00292c3f8ded39d49d3436481e58f29c7c7dde3738be509e64d3e173f73b336"
     }
   ]
 }

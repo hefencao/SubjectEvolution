@@ -119,4 +119,4 @@ SubjectEvolution
 - Git promotion 继续执行 exploration atomic commits → `git format-patch -k` → promotion `git am -k --3way` → main `git merge --ff-only`。
 - 灾难恢复交付必须保留真实 `.git` / refs / reflogs；增量升级只走 `se-workspace patch replay`，默认终端输出简洁，详细报告写外部 result workspace。
 
-<!-- progress-cohesion: PRED-CF0 preregistration source -->
+<!-- progress-cohesion: PRED-CF0 initial target -->
