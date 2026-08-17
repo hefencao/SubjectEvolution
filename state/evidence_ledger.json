@@ -581,6 +581,26 @@
         "studies/d1z_subject_vm_prediction_selection_value_action_psv0_v1/LOCAL_RUN_COMMANDS.md"
       ],
       "result": "Canonical target 8b4396200c9fa245bee8fbd86fc4702ddad31fd7a629d663c4351dab91c06c64 freezes 14 source identities, fresh seeds 68901..68908, all eight SG-57 whole-population manifests, reciprocal candidate recodings, output gate 6.0, all-carrier equal weighting, sign-flip/zero/cut/port controls, source probability margin 0.1 and 8/8 required source support before formal execution."
+    },
+    {
+      "id": "EVID-PRED-SV0-DEVELOPMENT",
+      "experiment_id": "PRED-SV0",
+      "class": "DEVELOPMENT_SUPPORTED",
+      "artifacts": [
+        "studies/d1z_subject_vm_prediction_selection_value_action_psv0_v1/target.json",
+        "studies/d1z_subject_vm_prediction_selection_value_action_psv0_v1/frozen/development_report.json",
+        "studies/d1z_subject_vm_prediction_selection_value_action_psv0_v1/frozen/independent_assessment.json",
+        "studies/d1z_subject_vm_prediction_selection_value_action_psv0_v1/frozen/raw/seed_68901.json",
+        "studies/d1z_subject_vm_prediction_selection_value_action_psv0_v1/frozen/raw/seed_68902.json",
+        "studies/d1z_subject_vm_prediction_selection_value_action_psv0_v1/frozen/raw/seed_68903.json",
+        "studies/d1z_subject_vm_prediction_selection_value_action_psv0_v1/frozen/raw/seed_68904.json",
+        "studies/d1z_subject_vm_prediction_selection_value_action_psv0_v1/frozen/raw/seed_68905.json",
+        "studies/d1z_subject_vm_prediction_selection_value_action_psv0_v1/frozen/raw/seed_68906.json",
+        "studies/d1z_subject_vm_prediction_selection_value_action_psv0_v1/frozen/raw/seed_68907.json",
+        "studies/d1z_subject_vm_prediction_selection_value_action_psv0_v1/frozen/raw/seed_68908.json",
+        "docs/results/PRED_SV0_SELECTION_DERIVED_VALUE_ACTION_DEVELOPMENT.md"
+      ],
+      "result": "Target 8b439620 / seeds 68901..68908: assembler 8/8 sources and independent raw assessor all_gates=true. Every frozen SG-57 final carrier retained equal-weighted; reciprocal candidate recoding swaps preference identity; carrier-sign-flip reverses source aggregate; all-zero neutral, output-cut null, port-swap coordinate-only; SubjectVM logits equal routed potentials; genetic/knowledge zero/paired; source live state exact. Supports bounded frozen-resource0 selection-consistent Action probability preference only."
     }
   ]
 }
