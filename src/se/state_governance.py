@@ -191,6 +191,9 @@ def governance_check(
     active = manifest.get("active_experiment_id")
     if active != experiments_doc.get("active_experiment_id"):
         errors.append("G003 active_experiment_id differs between manifest and experiment registry")
+    active_task = manifest.get("active_task")
+    if active is not None and isinstance(active_task, dict) and active_task.get("id") != active:
+        errors.append("G003 active_task.id differs from active_experiment_id")
     next_ids = list(manifest.get("next_experiment_ids", []))
     if next_ids != list(experiments_doc.get("next_experiment_ids", [])):
         errors.append("G003 next_experiment_ids differ between manifest and experiment registry")

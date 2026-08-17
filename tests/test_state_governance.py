@@ -38,6 +38,8 @@ def test_current_sequence_is_sg57_closure_audits_then_generalization_with_p1_par
     manifest = _json("state/governance_manifest.json")
     experiments = _json("state/experiment_registry.json")
     assert manifest["active_experiment_id"] == "GEN-CONTROL-01"
+    assert manifest["active_task"]["id"] == "GEN-CONTROL-01"
+    assert manifest["active_task"]["status"] == "HYPOTHESIS_ONLY_NEXT"
     assert manifest["next_experiment_ids"] == []
     assert experiments["active_experiment_id"] == "GEN-CONTROL-01"
     assert experiments["next_experiment_ids"] == []

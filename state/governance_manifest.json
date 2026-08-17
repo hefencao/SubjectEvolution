@@ -26,12 +26,12 @@
     "state/decision_ledger.json",
     "state/evidence_ledger.json"
   ],
-  "active_research_line": "ATTR-CAPABILITY-BOUNDARY-CLOSURE-AUDITS",
+  "active_research_line": "GENERALIZATION-CONTROL-CANDIDATE",
   "active_task": {
-    "id": "ATTR-TRACE-01",
-    "type": "POST_FORMAL_CAPABILITY_AUDIT",
-    "status": "PREREGISTERED",
-    "purpose": "Observer-only ThoughtEvent tick/eligibility credit trace before bounded SG-57 stage closure."
+    "id": "GEN-CONTROL-01",
+    "type": "HYPOTHESIS_ONLY_CONTROL_DESIGN",
+    "status": "HYPOTHESIS_ONLY_NEXT",
+    "purpose": "Define stop-first, A-E explanation competition and mechanism admission for a generalization-learning comparison/control; do not implement a new route before admission."
   },
   "active_experiment_id": "GEN-CONTROL-01",
   "next_experiment_ids": [],
