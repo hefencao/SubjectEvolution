@@ -611,6 +611,20 @@
         "docs/迭代/v0.193_PRED_SV1_学习候选后果到选择来源价值行为闭环.md"
       ],
       "result": "Post-SV0 audit finds no missing shared owner. PRED-SV1 may only replace SV0 hand-supplied candidate resource0 facts with ordinary learned Action-effect candidate projection, while freezing value semantics to the full SG-57 resource0 populations and reusing candidate-own existing routing. Held-out zero context isolates learned Action-effect composition; no general context-value claim."
+    },
+    {
+      "id": "EVID-PRED-SV1-IMPLEMENTATION",
+      "experiment_id": "PRED-SV1",
+      "class": "IMPLEMENTATION_AUDIT",
+      "artifacts": [
+        "src/se/experiments/subject_vm_prediction_learned_value_action_psv1.py",
+        "tests/test_subject_vm_prediction_learned_value_action_experiment.py",
+        "studies/d1z_subject_vm_prediction_learned_value_action_psv1_v1/run_development.py",
+        "studies/d1z_subject_vm_prediction_learned_value_action_psv1_v1/independent_assessment.py",
+        "studies/d1z_subject_vm_prediction_learned_value_action_psv1_v1/owner_audit.json",
+        "docs/迭代/v0.193_PRED_SV1_学习候选后果到选择来源价值行为闭环.md"
+      ],
+      "result": "Study-only implementation learns reciprocal Action effects from ordinary sampled-Action outcomes, projects learned candidate resource0 at held-out zero context, then composes frozen SG-57 value carriers and candidate-own routing. Nonformal source0 and unique-negative-carrier source smoke pass; prediction action-binding cut collapses learned candidate difference and downstream preference. No shared runtime/policy owner changed; formal seeds not run."
     }
   ]
 }
