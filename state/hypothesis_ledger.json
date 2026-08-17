@@ -134,16 +134,16 @@
     },
     {
       "issue_id": "ISSUE-GEN-CONTROL",
-      "status": "ACTIVE",
+      "status": "RESOLVED_BOUNDED_CONTROL",
       "question": "What does a genuine generalization-learning control add beyond exact-context graph feedback and exact-context transferred knowledge?",
       "competing_explanations": [
         {
           "id": "HYP-GEN-A-EXPOSURE",
           "class": "A_signal_exposure_insufficient",
-          "status": "CONTROLLED_BY_THREE_SOURCE_CONTEXTS_TARGET_ZERO_SAMPLE",
+          "status": "DISFAVORED_SOURCE_EXPOSURE_SUFFICIENT_TARGET_ZERO_SAMPLE",
           "statement": "Apparent failure to generalize may reflect insufficient coverage of source contexts or transfer support rather than missing reusable representation.",
           "evidence_ids": [
-            "EVID-GEN-OWNER-AUDIT"
+            "EVID-GEN-CONTROL-01-DEVELOPMENT"
           ],
           "next_experiment_ids": [
             "GEN-CONTROL-01"
@@ -152,13 +152,11 @@
         {
           "id": "HYP-GEN-B-OWNER",
           "class": "B_owner_missing",
-          "status": "SUPPORTED_COMPARISON_GAP_EXACT_CONTEXT_ONLY",
+          "status": "SUPPORTED_BOUNDED_COMPARISON_OWNER_GAP",
           "statement": "No current qualified owner may represent reusable cross-context consequence structure independently of concrete Action/context bindings.",
           "evidence_ids": [
-            "EVID-G4-STATIC-RECODING-BOUNDARY",
-            "EVID-SG51-CROSS-RECODING-BOUNDARY",
-            "EVID-KNOW-CONTROL-01-DEVELOPMENT",
-            "EVID-GEN-OWNER-AUDIT"
+            "EVID-GEN-OWNER-AUDIT",
+            "EVID-GEN-CONTROL-01-DEVELOPMENT"
           ],
           "next_experiment_ids": [
             "GEN-CONTROL-01"
@@ -167,16 +165,16 @@
         {
           "id": "HYP-GEN-C-VALUE",
           "class": "C_value_system_absent",
-          "status": "DISFAVORED_FOR_BOUNDED_RESOURCE0",
+          "status": "NEUTRALIZED_NOT_TESTED",
           "statement": "A total absence of value interpretation is the primary reason unseen-context reuse would fail.",
           "evidence_ids": [
-            "EVID-SG57-FORMAL"
+            "EVID-GEN-CONTROL-01-DEVELOPMENT"
           ]
         },
         {
           "id": "HYP-GEN-D-SELECTION",
           "class": "D_selection_pressure_insufficient",
-          "status": "UNASSESSED",
+          "status": "NOT_APPLICABLE",
           "statement": "Any later evolutionary generalization effect may fail because reusable structure is not selected strongly enough, even if a component exists.",
           "evidence_ids": [],
           "next_experiment_ids": [
@@ -186,10 +184,10 @@
         {
           "id": "HYP-GEN-E-IDENTIFIABILITY",
           "class": "E_task_not_identifiable",
-          "status": "ACTIVE_WITH_EXACT_FEATURE_CUT_GLOBAL_BIAS_CONTROLS",
+          "status": "DISFAVORED_BY_EXACT_FEATURE_CUT_GLOBAL_BIAS_CONTROLS",
           "statement": "A proposed generalization task may be solvable by exact-context lookup, Action-index bias, or observer mapping rather than reusable cross-context structure.",
           "evidence_ids": [
-            "EVID-KNOW-CONTROL-01-DEVELOPMENT"
+            "EVID-GEN-CONTROL-01-DEVELOPMENT"
           ],
           "next_experiment_ids": [
             "GEN-CONTROL-01"
@@ -273,15 +271,13 @@
     },
     {
       "id": "MECH-GENERALIZATION-CONTROL",
-      "status": "ADMITTED_EXPERIMENT_ONLY",
+      "status": "DEVELOPMENT_SUPPORTED_EXPERIMENT_ONLY_NO_PRODUCTION_PROMOTION",
       "mechanism_kind": "generalization_route",
       "statement": "Use a bounded experiment-side feature-factorized consequence learner as a comparison control; do not add a production or SubjectVM generalization owner.",
       "unexplained_observation_evidence_ids": [
-        "EVID-G4-STATIC-RECODING-BOUNDARY",
-        "EVID-SG51-CROSS-RECODING-BOUNDARY",
-        "EVID-KNOW-CONTROL-01-DEVELOPMENT"
+        "EVID-GEN-CONTROL-01-DEVELOPMENT"
       ],
-      "existing_mechanisms_inadequate_reason": "Existing K3 and latent knowledge policy routes require exact context-key identity; G4/SG-51 do not qualify held-out structurally related context reuse.",
+      "existing_mechanisms_inadequate_reason": "The bounded comparison confirms exact-context mechanisms do not emit in held-out contexts while a factorized visible-feature learner can; this supports the comparison gap but does not by itself justify production runtime promotion.",
       "next_experiment_id": "GEN-CONTROL-01",
       "note": "Admission is comparison-only and study-local; shared runtime remains unchanged."
     },

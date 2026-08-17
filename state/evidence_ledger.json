@@ -131,6 +131,17 @@
         "src/se/analysis/generalization_control_owner_audit.py"
       ],
       "result": "Existing K3 and latent knowledge policy routes both require exact context-key identity; experiment-only factorized comparison admitted without shared runtime/SubjectVM owner."
+    },
+    {
+      "id": "EVID-GEN-CONTROL-01-DEVELOPMENT",
+      "experiment_id": "GEN-CONTROL-01",
+      "class": "DEVELOPMENT",
+      "preregistration_commit": "f06ddeff1d0196984c28a6d90f92e70dde66d557",
+      "artifacts": [
+        "docs/results/GEN_CONTROL_01_FEATURE_FACTORIZED_GENERALIZATION.md",
+        "studies/d1z_generalization_learning_control_gc01_v1/final/development_report.json"
+      ],
+      "result": "64/64 frozen seed/fold/recoding cases supported experiment-side factorized unseen-context reuse; exact-context and feature-cut were exact-null, context-independent direction was wrong, and factorized paired correct-Action gain was positive in every case."
     }
   ]
 }

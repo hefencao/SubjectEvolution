@@ -1,0 +1,94 @@
+{
+  "schema": "se-generalization-learning-control-gc01-record-v1",
+  "stage": "GEN-CONTROL-01",
+  "target_sha256": "684c6360999aeb5d28230af70f1462d92c69384fd09e5984868153111137731f",
+  "seed": 62101,
+  "target_context_index": 3,
+  "target_context_key": 7104,
+  "target_features": [
+    1.0,
+    1.0
+  ],
+  "recoding": "move-resource-signal",
+  "actions": [
+    1,
+    5
+  ],
+  "target_objective_consequence": {
+    "action_a": 1.0,
+    "action_b": -1.0
+  },
+  "correct_action": 1,
+  "wrong_action": 5,
+  "source_context_keys": [
+    7101,
+    7102,
+    7103
+  ],
+  "source_copy_count": 6,
+  "factorized": {
+    "predicted_values": [
+      1.0000000000000002,
+      -1.0000000000000002
+    ],
+    "coefficients": {
+      "1": [
+        0.7500000000000002,
+        0.25000000000000006
+      ],
+      "5": [
+        -0.7500000000000002,
+        -0.25000000000000006
+      ]
+    },
+    "target_relative_residual_margin": 3.200000047683716
+  },
+  "context_independent": {
+    "predicted_values": [
+      -0.3333333333333333,
+      0.3333333333333333
+    ],
+    "target_relative_residual_margin": -1.0666667222976685
+  },
+  "exact_context_plan_size": 0,
+  "feature_cut_residual_abs_sum": 0.0,
+  "probes": {
+    "factorized-intact": {
+      "draws": 512,
+      "correct_action_count": 329,
+      "correct_action_fraction": 0.642578125,
+      "paired_action_changes_vs_exact": 335
+    },
+    "exact-context": {
+      "draws": 512,
+      "correct_action_count": 88,
+      "correct_action_fraction": 0.171875,
+      "paired_action_changes_vs_exact": 0
+    },
+    "feature-cut": {
+      "draws": 512,
+      "correct_action_count": 88,
+      "correct_action_fraction": 0.171875,
+      "paired_action_changes_vs_exact": 0
+    },
+    "context-independent": {
+      "draws": 512,
+      "correct_action_count": 39,
+      "correct_action_fraction": 0.076171875,
+      "paired_action_changes_vs_exact": 185
+    }
+  },
+  "checks": {
+    "target_absent_from_source_contexts": true,
+    "target_direct_sample_count_zero": true,
+    "exact_context_exact_null": true,
+    "feature_cut_exact_null": true,
+    "factorized_predictions_exact": true,
+    "factorized_target_margin_positive": true,
+    "context_independent_target_margin_negative": true,
+    "factorized_action_direction": true,
+    "factorized_changes_actual_actions": true,
+    "feature_cut_actions_equal_exact": true
+  },
+  "qualified": true
+}
