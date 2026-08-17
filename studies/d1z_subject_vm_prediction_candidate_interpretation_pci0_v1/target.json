@@ -1,0 +1,173 @@
+{
+  "schema": "se-subject-vm-pred-ci0-target-v1",
+  "stage": "PRED-CI0",
+  "evidence_class": "DEVELOPMENT",
+  "development_seeds": [
+    68301,
+    68302,
+    68303,
+    68304,
+    68305,
+    68306,
+    68307,
+    68308
+  ],
+  "contexts": [
+    [
+      -1.0,
+      -1.0
+    ],
+    [
+      -1.0,
+      1.0
+    ],
+    [
+      1.0,
+      -1.0
+    ],
+    [
+      1.0,
+      1.0
+    ]
+  ],
+  "actions": [
+    0,
+    1
+  ],
+  "target_fact_index": 12,
+  "prediction_relation": "y = 0.5*x1 + 0.25*x2 + {A0:-0.5,A1:+0.5}",
+  "prediction_relation_structured": {
+    "context_weights": [
+      0.5,
+      0.25
+    ],
+    "action_offsets": {
+      "0": -0.5,
+      "1": 0.5
+    }
+  },
+  "interpretation_relation": "m = controlled_graph_sign * (0.5*x2 + candidate_resource0); controlled sign isolates existing graph-owned readout only",
+  "interpretation_relation_structured": {
+    "context_coordinate": 1,
+    "context_gate": 0.5,
+    "candidate_fact_gate": 1.0,
+    "graph_sign": "odd seed:+1, even seed:-1"
+  },
+  "parameters": {
+    "training_epochs": 64,
+    "edge_learning_rate": 0.25,
+    "edge_learned_delta_clip": 2.0,
+    "max_edge_write_paths": 4,
+    "prediction_clip": 8.0,
+    "error_clip": 8.0,
+    "interpretation_context_gate": 0.5,
+    "interpretation_fact_gate": 1.0,
+    "trained_weight_abs_error_max": 0.01,
+    "candidate_max_abs_error": 0.02,
+    "interpretation_max_abs_error": 0.02,
+    "context_counterfactual_effect_min": 0.9,
+    "permutation_abs_diff_max": 1e-06,
+    "cut_abs_max": 1e-07
+  },
+  "protocol": {
+    "heldout_fold": "seed index modulo 4",
+    "heldout_direct_outcome_samples": 0,
+    "training_context_count": 3,
+    "training_actions_per_context": 2,
+    "candidate_projection_used_during_training": false,
+    "candidate_interpretation_used_during_training": false,
+    "candidate_interpretation_before_any_probe_sampling_or_commit": true,
+    "candidate_axis": "canonical Action 0..7",
+    "sandbox_contract": "one fresh SubjectVMStorage clone per canonical Action slice from the same live snapshot; Action one-hot feedback coordinates exact-zero",
+    "controlled_graph_parameter": "node_modulation_gate sign alternates by frozen seed only to identify graph-owned interpretation; no evolution/value claim",
+    "context_counterfactual_control": "hold candidate facts fixed and flip ordinary x2 context input",
+    "fact_identity_control": "swap A0/A1 candidate fact vectors while keeping Action labels fixed; interpretation must swap with facts",
+    "candidate_set_control": "A0-only/A1-only masks must preserve aligned interpretation and leave infeasible exact-zero",
+    "causal_cuts": [
+      "candidate fact feedback gate=0",
+      "graph-owned node_modulation_gate=0"
+    ],
+    "slot_permutation_control": "swap physical A0/A1 source-node slots while preserving output-port Action identity",
+    "raw_live_state_audit": "store complete storage/prediction snapshot arrays before/after candidate interpretation for independent equality recomputation"
+  },
+  "stop_conditions": [
+    "Stop if a second value/comparator/Q network, designer utility scalar, correct Action label, winner/ranker, topology mutation, or Action sampler integration enters PRED-CI0.",
+    "Stop if candidate facts must be committed into the live settled-event feedback lifecycle or if live storage/prediction/eligibility/learned arrays change.",
+    "Stop if Action one-hot feedback coordinates are required by the interpretation route or interpretation follows Action labels after candidate-fact swap.",
+    "Stop if fact-route or node_modulation_gate cuts preserve candidate interpretation.",
+    "Stop if candidate-set or physical Action-node slot permutation changes Action-aligned interpretation beyond the frozen tolerance.",
+    "Stop if any seed misses the frozen support gates; return to A-E and keep comparison/Action routing/TOPO-T0 blocked."
+  ],
+  "support_conditions": [
+    "Prediction training without candidate projection/interpretation recovers four ordinary learned edge weights within 0.01 and heldout candidate facts within 0.02 with zero heldout direct outcome samples.",
+    "Every feasible candidate is interpreted from the same live snapshot through the existing graph-owned modulation readout with absolute error <=0.02 versus the frozen controlled graph relation; infeasible candidates remain exact-zero.",
+    "Holding candidate facts fixed while flipping x2 changes interpretation magnitude by at least 0.9, proving ordinary context consumption.",
+    "Swapping A0/A1 candidate fact vectors swaps aligned interpretation; changing feasible-set size or physical Action-node slots does not change the same Action/fact interpretation beyond 1e-6.",
+    "Fact feedback-route cut and node_modulation_gate cut each collapse interpretation to <=1e-7.",
+    "Complete raw live storage/prediction arrays before/after are exact-equal and pre-existing live Action potentials are unchanged; no new config/storage/checkpoint/parameter owner exists."
+  ],
+  "a_e_competing_explanations": {
+    "A_signal_exposure_insufficient": "reuse fixed prediction training/heldout zero-sample surface; no extra outcome exposure is introduced by interpretation",
+    "B_owner_missing": "the only admitted delta is the legal read-only bridge; SG-14/SG-31 graph-owned interpretation owner already exists",
+    "C_value_system_absent": "controlled graph sign/context parameters isolate route health only; general evolved value formation is explicitly not claimed",
+    "D_selection_pressure_insufficient": "not applicable to this read-only non-evolutionary component",
+    "E_task_not_identifiable": "context-held-fact control, fact swap, feasible-set control, physical slot permutation, two causal cuts and raw live-array audit separate route health from Action-label lookup or live-feedback side effects"
+  },
+  "claim_boundary": "read-only fixed-topology candidate Objective-Fact -> existing graph-owned per-candidate interpretation only; no candidate comparison/ranking, utility/reward definition, prediction-driven Action control, planning, topology, selection/evolution, or general value-system qualification",
+  "formal_evidence": false,
+  "source_identity": [
+    {
+      "path": "src/se/subject_vm/candidate_interpretation.py",
+      "sha256": "63c554f32e34d0687bc642f321f29f2ae14d10136eb386751646f82dbdfb2ab9"
+    },
+    {
+      "path": "src/se/subject_vm/runtime.py",
+      "sha256": "34f8eb3ecb426769164d22cd9cfb77bd0083ea20d9e4ccf04750f6d38e351657"
+    },
+    {
+      "path": "src/se/subject_vm/prediction.py",
+      "sha256": "66099367f9cfadd36ac326e58775bbc0a231290d7004d44a567e500e4907c9a9"
+    },
+    {
+      "path": "src/se/subject_vm/feedback_plasticity.py",
+      "sha256": "9fdf30d8530f5c36be3f9c116b6b87563ed00f7b4bd863d3a4e1d078f9adcff6"
+    },
+    {
+      "path": "src/se/subject_vm/activation.py",
+      "sha256": "88bc0d9639a1bf99511d138f5578a47ba81691d30802cb3a6f54cefccaa4d190"
+    },
+    {
+      "path": "src/se/subject_vm/__init__.py",
+      "sha256": "554d169e5d07a8536fb222856cb1e907b6a93645ca1f77501bdd281282911cc4"
+    },
+    {
+      "path": "src/se/experiments/subject_vm_prediction_candidate_interpretation_pci0.py",
+      "sha256": "e30f17010a0e82360a22f993bc34ef8f2c7827ec31d7dfb2afc2878db47b6979"
+    },
+    {
+      "path": "tests/test_subject_vm_prediction_candidate_interpretation.py",
+      "sha256": "6856b80f4565d21266fe1b4c61d771a3497460a3b7aad313da7cc5e77c8470dd"
+    },
+    {
+      "path": "tests/test_subject_vm_prediction_candidate_interpretation_experiment.py",
+      "sha256": "5b2f5a7ea3aeffe9cb88a9d069b9a66d793f59b38e520328bec0cea55f30c70c"
+    },
+    {
+      "path": "studies/d1z_subject_vm_prediction_candidate_interpretation_pci0_v1/LOCAL_RUN_COMMANDS.md",
+      "sha256": "dde2a68b837129ed610ab664693ccf3cff191d5579e224b35015654ce75c5d8c"
+    },
+    {
+      "path": "studies/d1z_subject_vm_prediction_candidate_interpretation_pci0_v1/run_development.py",
+      "sha256": "e7e912cdaed8981c0c7fc639d2c2d2e7af75a7a9abe3185c073c02e9e6dc6fad"
+    },
+    {
+      "path": "studies/d1z_subject_vm_prediction_candidate_interpretation_pci0_v1/independent_assessment.py",
+      "sha256": "4a272d8a754ea1c5fbea282940c22d56d4b033fb9ab4b58693d9213b35652842"
+    },
+    {
+      "path": "docs/迭代/v0.193_PRED_CI0_候选后果图内解释桥.md",
+      "sha256": "3eff48f650afd10b90dd2246c377c8c5eebce17f0cc2a5311a745897ee0881cc"
+    }
+  ],
+  "canonical_sha256": "af05be0908d7d2f17c63393a071dd8f5fbe6ca149f29ec03b8900ccf61609190"
+}
