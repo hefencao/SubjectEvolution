@@ -25,7 +25,7 @@ from se.experiments.subject_vm_multifact_value_readout_selection_sg14 import (
 
 ROOT = Path(__file__).resolve().parents[1]
 TARGET = ROOT / "protocols/targets/subject_vm_multifact_value_readout_selection_sg14_v1.json"
-FINAL = ROOT / "analyses/d1z_subject_vm_multifact_value_readout_selection_sg14_v1/final"
+FINAL = ROOT / "studies/d1z_subject_vm_multifact_value_readout_selection_sg14_v1/final"
 SOURCE = ROOT / "src/se/experiments/subject_vm_multifact_value_readout_selection_sg14.py"
 
 
