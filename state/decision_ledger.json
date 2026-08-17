@@ -495,6 +495,28 @@
         "EVID-PRED-AR0-T3652-AUDIT-INVALID"
       ],
       "next_experiment_ids": []
+    },
+    {
+      "id": "DEC-PRED-SV0-ADMISSION",
+      "status": "CONFIRMED_DESIGN_ADMISSION",
+      "decision": "Post-PRED-AR0 state-first review admits no new comparator/winner/Q/policy/topology mechanism. Admit only PRED-SV0 as a study-only composition of frozen SG-57 whole-population resource0 hereditary value carriers, existing graph-owned candidate interpretation and each candidate own existing Action port under reciprocal Action recoding.",
+      "basis": [
+        "EVID-SG14-GRAPH-OWNED-VALUE-READOUT",
+        "EVID-SG57-FORMAL",
+        "EVID-PRED-CI0-DEVELOPMENT",
+        "EVID-PRED-AR0-DEVELOPMENT",
+        "EVID-PRED-SV0-OWNER-AUDIT"
+      ],
+      "rejected_alternatives": [
+        "Hard-code relation/value sign to Action A0/A1",
+        "Select positive donor carriers only",
+        "Treat SG-31/35 as qualified general evolved context-value",
+        "Add comparator/winner/Q/utility owner",
+        "Open TOPO-T0"
+      ],
+      "next_experiment_ids": [
+        "PRED-SV0"
+      ]
     }
   ]
 }

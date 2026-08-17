@@ -726,6 +726,79 @@
           "next_experiment_ids": []
         }
       ]
+    },
+    {
+      "issue_id": "ISSUE-PRED-SV0",
+      "status": "ACTIVE_DESIGN_ADMITTED",
+      "question": "Can frozen SG-57 selection-derived resource0 value semantics make existing candidate-local Action routing selection-consistent without a study-side sign-to-Action mapping?",
+      "competing_explanations": [
+        {
+          "id": "HYP-PREDSV-A-EXPOSURE",
+          "class": "A_signal_exposure_insufficient",
+          "status": "DISFAVORED_BY_FROZEN_INPUTS",
+          "statement": "No new outcome exposure is required for this composition probe; use frozen SG-57 carriers and neutral candidate facts only.",
+          "evidence_ids": [
+            "EVID-SG57-FORMAL",
+            "EVID-PRED-CI0-DEVELOPMENT"
+          ],
+          "next_experiment_ids": [
+            "PRED-SV0"
+          ]
+        },
+        {
+          "id": "HYP-PREDSV-B-OWNER",
+          "class": "B_owner_missing",
+          "status": "DISFAVORED_NEW_OWNER_NOT_JUSTIFIED",
+          "statement": "Selection-derived resource0 modulation, candidate interpretation and Action output route already exist; test study-only composition before any new owner.",
+          "evidence_ids": [
+            "EVID-SG57-FORMAL",
+            "EVID-PRED-CI0-DEVELOPMENT",
+            "EVID-PRED-AR0-DEVELOPMENT"
+          ],
+          "next_experiment_ids": [
+            "PRED-SV0"
+          ]
+        },
+        {
+          "id": "HYP-PREDSV-C-VALUE",
+          "class": "C_value_system_absent",
+          "status": "BOUNDED_RESOURCE0_SEMANTICS_ONLY",
+          "statement": "A general context-value system is not qualified, but SG-57 formally qualifies bounded whole-population hereditary resource0 sign composition. Restrict the claim to that coordinate.",
+          "evidence_ids": [
+            "EVID-SG57-FORMAL",
+            "EVID-SG14-GRAPH-OWNED-VALUE-READOUT",
+            "EVID-SG31-CONTEXT-VALUE-CANDIDATE-SPACE"
+          ],
+          "next_experiment_ids": [
+            "PRED-SV0"
+          ]
+        },
+        {
+          "id": "HYP-PREDSV-D-SELECTION",
+          "class": "D_selection_pressure_insufficient",
+          "status": "NO_NEW_SELECTION_USE_FROZEN_WHOLE_POPULATION",
+          "statement": "Do not reselect or evolve in this component. Preserve every carrier from each frozen SG-57 final population so semantic direction comes only from prior ordinary lifecycle selection evidence.",
+          "evidence_ids": [
+            "EVID-SG57-FORMAL",
+            "EVID-SG57-PSR-01C"
+          ],
+          "next_experiment_ids": [
+            "PRED-SV0"
+          ]
+        },
+        {
+          "id": "HYP-PREDSV-E-IDENTIFIABILITY",
+          "class": "E_task_not_identifiable",
+          "status": "ACTIVE_RECIPROCAL_RECODING_CONTROLS",
+          "statement": "Hard-coded Action identity can mimic correctness; reciprocal Action recoding, all-carrier aggregation, zero/sign-flip controls, candidate-local ports and paired policy state must isolate value semantics from Action labels.",
+          "evidence_ids": [
+            "EVID-PRED-AR0-DEVELOPMENT"
+          ],
+          "next_experiment_ids": [
+            "PRED-SV0"
+          ]
+        }
+      ]
     }
   ],
   "mechanism_proposals": [
