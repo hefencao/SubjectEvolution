@@ -1,10 +1,10 @@
-"""P1 neutral Objective-Fact prediction owner for the unified Subject Graph.
+"""Neutral Objective-Fact prediction owner for the unified Subject Graph.
 
-This component is deliberately value-free and Action-neutral.  Graph nodes may
-opt into one Objective-Fact coordinate through explicit prediction ports.  A
-bounded commitment is made before an ordinary objective settlement; the next
-settlement for the same subject produces a coordinate-preserving residual and,
-when enabled, a local lifetime update to the existing node learned-bias delta.
+PRED-P1 owns the value-free, Action-neutral projection/commitment/error
+lifecycle. PRED-G0 may additionally snapshot bounded commitment-time
+derivatives for already-existing direct linear graph edges and write the same
+coordinate-preserving prediction error into their lifetime learned deltas. No
+second generalization network or topology owner is introduced here.
 """
 from __future__ import annotations
 
@@ -14,10 +14,13 @@ from typing import Any
 import numpy as np
 
 from .config import SUBJECT_VM_MODULATION_FACT_WIDTH, SubjectVMPredictionConfig
+from .activation import OP_LINEAR
 from .modulation import objective_fact_vector
+from .storage import ACTIVATION_PHASE_MASK
 from .trace import SubjectVMObjectiveEventBatch
 
-PREDICTION_OWNER_SCHEMA = "se-subject-vm-prediction-owner-v1"
+PREDICTION_OWNER_SCHEMA_V1 = "se-subject-vm-prediction-owner-v1"
+PREDICTION_OWNER_SCHEMA = "se-subject-vm-prediction-owner-v2"
 
 
 @dataclass(frozen=True)
@@ -40,6 +43,7 @@ class SubjectVMPredictionSettlementBatch:
     error_values: np.ndarray
     write_applied: np.ndarray
     updated_node_count: np.ndarray
+    updated_edge_count: np.ndarray
 
 
 @dataclass
@@ -49,6 +53,7 @@ class SubjectVMPredictionAccounting:
     settled_rows: int = 0
     write_rows: int = 0
     updated_nodes: int = 0
+    updated_edges: int = 0
     absolute_error_sum: float = 0.0
     squared_error_sum: float = 0.0
 
@@ -61,6 +66,7 @@ class SubjectVMPredictionAccounting:
         self.settled_rows += int(np.count_nonzero(selected))
         self.write_rows += int(np.count_nonzero(batch.write_applied))
         self.updated_nodes += int(np.sum(batch.updated_node_count, dtype=np.int64))
+        self.updated_edges += int(np.sum(batch.updated_edge_count, dtype=np.int64))
         if np.any(selected):
             errors = np.asarray(batch.error_values[selected], dtype=np.float64)
             self.absolute_error_sum += float(np.sum(np.abs(errors), dtype=np.float64))
@@ -75,8 +81,9 @@ class SubjectVMPredictionOwner:
     state.  It is checkpoint/clone identity and resets on birth.
     """
 
-    def __init__(self, entity_capacity: int) -> None:
+    def __init__(self, entity_capacity: int, edge_capacity: int = 0) -> None:
         self.entity_capacity = int(entity_capacity)
+        self.edge_capacity = int(edge_capacity)
         e = self.entity_capacity
         self.owner_entity_id = np.zeros(e, dtype=np.uint64)
         self.owner_subject_id = np.zeros(e, dtype=np.uint64)
@@ -86,6 +93,8 @@ class SubjectVMPredictionOwner:
         self.commitment_values = np.zeros(
             (e, SUBJECT_VM_MODULATION_FACT_WIDTH), dtype=np.float32
         )
+        self.commitment_edge_fact_port = np.full((e, self.edge_capacity), -1, dtype=np.int16)
+        self.commitment_edge_derivative = np.zeros((e, self.edge_capacity), dtype=np.float32)
         self.error_valid = np.zeros(e, dtype=bool)
         self.error_event_id = np.zeros(e, dtype=np.uint64)
         self.error_tick = np.full(e, -1, dtype=np.int64)
@@ -102,6 +111,8 @@ class SubjectVMPredictionOwner:
             "commitment_valid",
             "commitment_tick",
             "commitment_values",
+            "commitment_edge_fact_port",
+            "commitment_edge_derivative",
             "error_valid",
             "error_event_id",
             "error_tick",
@@ -141,7 +152,7 @@ class SubjectVMPredictionOwner:
             if array.dtype == bool:
                 array[normalized] = False
             elif np.issubdtype(array.dtype, np.signedinteger):
-                array[normalized] = -1 if name.endswith("_tick") else 0
+                array[normalized] = -1 if (name.endswith("_tick") or name == "commitment_edge_fact_port") else 0
             else:
                 array[normalized] = 0
 
@@ -181,6 +192,7 @@ class SubjectVMPredictionOwner:
         return {
             "schema": PREDICTION_OWNER_SCHEMA,
             "entity_capacity": self.entity_capacity,
+            "edge_capacity": self.edge_capacity,
             "arrays": {
                 name: getattr(self, name).copy() for name in self.snapshot_array_names()
             },
@@ -188,18 +200,26 @@ class SubjectVMPredictionOwner:
 
     @classmethod
     def from_snapshot(
-        cls, entity_capacity: int, payload: dict[str, Any]
+        cls, entity_capacity: int, payload: dict[str, Any], *, edge_capacity: int | None = None
     ) -> "SubjectVMPredictionOwner":
-        if payload.get("schema") != PREDICTION_OWNER_SCHEMA:
+        schema = payload.get("schema")
+        if schema not in {PREDICTION_OWNER_SCHEMA_V1, PREDICTION_OWNER_SCHEMA}:
             raise ValueError("unsupported prediction owner snapshot schema")
         if int(payload.get("entity_capacity", -1)) != int(entity_capacity):
             raise ValueError("prediction owner checkpoint capacity mismatch")
+        stored_edge_capacity = int(payload.get("edge_capacity", 0))
+        resolved_edge_capacity = stored_edge_capacity if edge_capacity is None else int(edge_capacity)
+        if stored_edge_capacity not in {0, resolved_edge_capacity}:
+            raise ValueError("prediction owner checkpoint edge capacity mismatch")
         arrays = payload.get("arrays")
         if not isinstance(arrays, dict):
             raise ValueError("prediction owner checkpoint arrays missing")
-        result = cls(entity_capacity)
+        result = cls(entity_capacity, resolved_edge_capacity)
+        legacy_optional = {"commitment_edge_fact_port", "commitment_edge_derivative"}
         for name in result.snapshot_array_names():
             if name not in arrays:
+                if schema == PREDICTION_OWNER_SCHEMA_V1 and name in legacy_optional:
+                    continue
                 raise ValueError(f"prediction owner checkpoint missing array {name}")
             expected = getattr(result, name)
             restored = np.asarray(arrays[name], dtype=expected.dtype)
@@ -209,7 +229,7 @@ class SubjectVMPredictionOwner:
         return result
 
     def clone(self) -> "SubjectVMPredictionOwner":
-        return type(self).from_snapshot(self.entity_capacity, self.snapshot_state())
+        return type(self).from_snapshot(self.entity_capacity, self.snapshot_state(), edge_capacity=self.edge_capacity)
 
 
 def project_predictions(
@@ -256,6 +276,7 @@ def commit_predictions(
     rows: np.ndarray,
     tick: int,
 ) -> SubjectVMPredictionProjectionBatch:
+    cfg: SubjectVMPredictionConfig = storage.cfg.prediction
     batch = project_predictions(storage, rows=rows, tick=tick)
     for index, row in enumerate(batch.rows.tolist()):
         if bool(owner.commitment_valid[row]):
@@ -268,6 +289,48 @@ def commit_predictions(
         owner.commitment_valid[row] = True
         owner.commitment_tick[row] = np.int64(tick)
         owner.commitment_values[row] = batch.values[index]
+        if owner.edge_capacity:
+            owner.commitment_edge_fact_port[row] = np.int16(-1)
+            owner.commitment_edge_derivative[row] = np.float32(0.0)
+        if cfg.edge_write_enabled:
+            if owner.edge_capacity != int(storage.edge_capacity):
+                raise ValueError("prediction owner edge capacity differs from graph storage")
+            active_prediction_nodes = np.flatnonzero(
+                storage.node_expressed[row]
+                & (storage.node_prediction_port[row] >= 0)
+                & (storage.node_prediction_gate[row] != 0.0)
+            )
+            edge_paths = 0
+            for node in active_prediction_nodes.tolist():
+                if int(storage.node_operator_id[row, node]) != OP_LINEAR:
+                    raise ValueError("prediction edge learning currently requires linear prediction readout nodes")
+                port = int(storage.node_prediction_port[row, node])
+                pred_gate = float(storage.node_prediction_gate[row, node])
+                incoming = np.flatnonzero(
+                    storage.edge_expressed[row]
+                    & (storage.edge_target[row] == node)
+                    & ((storage.edge_phase_mask[row] & ACTIVATION_PHASE_MASK) != 0)
+                )
+                for edge in incoming.tolist():
+                    if int(storage.edge_delay[row, edge]) != 0:
+                        raise ValueError("prediction edge learning requires zero-delay direct incoming edges")
+                    source = int(storage.edge_source[row, edge])
+                    source_value = float(storage.node_state[row, source, 0])
+                    effective_gate = float(
+                        storage.edge_forward_gate[row, edge]
+                        + storage.edge_learned_forward_gate_delta[row, edge]
+                    )
+                    bandwidth = float(storage.edge_bandwidth[row, edge])
+                    raw = source_value * effective_gate
+                    clip_derivative = 1.0 if abs(raw) < bandwidth else 0.0
+                    derivative = pred_gate * source_value * clip_derivative
+                    if abs(float(batch.values[index, port])) >= float(cfg.prediction_clip):
+                        derivative = 0.0
+                    owner.commitment_edge_fact_port[row, edge] = np.int16(port)
+                    owner.commitment_edge_derivative[row, edge] = np.float32(derivative)
+                    edge_paths += 1
+            if edge_paths > int(cfg.max_edge_write_paths):
+                raise ValueError("subject_vm prediction edge write path count exceeds config")
     return batch
 
 
@@ -306,6 +369,7 @@ def settle_predictions(
     errors = np.zeros_like(realized)
     write_applied = np.zeros(count, dtype=bool)
     updated_node_count = np.zeros(count, dtype=np.uint16)
+    updated_edge_count = np.zeros(count, dtype=np.uint16)
     for index, row in enumerate(rows.tolist()):
         if not bool(owner.commitment_valid[row]):
             continue
@@ -332,6 +396,40 @@ def settle_predictions(
         owner.commitment_valid[row] = False
         owner.commitment_tick[row] = np.int64(-1)
         owner.commitment_values[row] = np.float32(0.0)
+
+        edge_ports = (
+            owner.commitment_edge_fact_port[row].copy()
+            if owner.edge_capacity
+            else np.empty(0, dtype=np.int16)
+        )
+        edge_derivatives = (
+            owner.commitment_edge_derivative[row].copy()
+            if owner.edge_capacity
+            else np.empty(0, dtype=np.float32)
+        )
+        if owner.edge_capacity:
+            owner.commitment_edge_fact_port[row] = np.int16(-1)
+            owner.commitment_edge_derivative[row] = np.float32(0.0)
+
+        if bool(cfg.edge_write_enabled):
+            updated_edges = 0
+            for edge in np.flatnonzero(edge_ports >= 0).tolist():
+                port = int(edge_ports[edge])
+                derivative = float(edge_derivatives[edge])
+                if derivative == 0.0:
+                    continue
+                step = float(cfg.edge_learning_rate) * float(error[port]) * derivative
+                current = float(storage.edge_learned_forward_gate_delta[row, edge])
+                updated_value = float(np.clip(
+                    current + step,
+                    -float(cfg.edge_learned_delta_clip),
+                    float(cfg.edge_learned_delta_clip),
+                ))
+                storage.edge_learned_forward_gate_delta[row, edge] = np.float32(updated_value)
+                updated_edges += 1
+            if updated_edges:
+                write_applied[index] = True
+                updated_edge_count[index] = np.uint16(updated_edges)
 
         if not bool(cfg.write_enabled):
             continue
@@ -378,11 +476,13 @@ def settle_predictions(
         error_values=errors,
         write_applied=write_applied,
         updated_node_count=updated_node_count,
+        updated_edge_count=updated_edge_count,
     )
 
 
 __all__ = [
     "PREDICTION_OWNER_SCHEMA",
+    "PREDICTION_OWNER_SCHEMA_V1",
     "SubjectVMPredictionAccounting",
     "SubjectVMPredictionOwner",
     "SubjectVMPredictionProjectionBatch",

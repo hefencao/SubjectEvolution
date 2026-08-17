@@ -784,10 +784,30 @@ class SubjectVMStorage:
         elif np.any(prediction_active):
             raise ValueError("disabled subject_vm prediction cannot own learned prediction state")
 
+        prediction_edge_active = np.zeros_like(edge_delta, dtype=bool)
+        if self.cfg.prediction.enabled and self.cfg.prediction.edge_write_enabled:
+            for row in np.flatnonzero(self.occupied).tolist():
+                for edge in np.flatnonzero(self.edge_expressed[row]).tolist():
+                    target = int(self.edge_target[row, edge])
+                    if (
+                        0 <= target < self.node_capacity
+                        and bool(prediction_active[row, target])
+                        # OP_LINEAR == 0; storage cannot import activation without a cycle.
+                        and int(self.node_operator_id[row, target]) == 0
+                        and int(self.edge_delay[row, edge]) == 0
+                        and int(self.edge_phase_mask[row, edge] & ACTIVATION_PHASE_MASK) != 0
+                    ):
+                        prediction_edge_active[row, edge] = True
+            if np.any(
+                np.abs(edge_delta[prediction_edge_active])
+                > float(self.cfg.prediction.edge_learned_delta_clip) + 1e-6
+            ):
+                raise ValueError("subject_vm prediction learned edge delta exceeds prediction bound")
+
         if not self.cfg.feedback_plasticity.enabled:
-            if np.any(edge_delta != 0.0):
+            if np.any(edge_delta[~prediction_edge_active] != 0.0):
                 raise ValueError(
-                    "disabled subject_vm feedback plasticity requires zero learned edge deltas"
+                    "learned edge deltas without feedback plasticity must belong to active prediction ancestry"
                 )
             if np.any(node_delta[~prediction_active] != 0.0):
                 raise ValueError(

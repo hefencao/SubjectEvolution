@@ -680,7 +680,7 @@ class SubjectVMSignalTargetProjectionConfig:
 
 @dataclass(frozen=True)
 class SubjectVMPredictionConfig:
-    """P1 value-free fixed-topology Objective-Fact prediction contract."""
+    """P1/G0 value-free fixed-topology Objective-Fact prediction contract."""
 
     schema: str = SUBJECT_VM_PREDICTION_DISABLED_SCHEMA
     enabled: bool = False
@@ -690,6 +690,10 @@ class SubjectVMPredictionConfig:
     learning_rate: float = 0.0
     learned_delta_clip: float = 0.0
     write_enabled: bool = False
+    edge_write_enabled: bool = False
+    edge_learning_rate: float = 0.0
+    edge_learned_delta_clip: float = 0.0
+    max_edge_write_paths: int = 0
 
 
 @dataclass(frozen=True)
@@ -1735,6 +1739,7 @@ def _load_prediction_config(raw: Any) -> SubjectVMPredictionConfig:
     allowed = {
         "schema", "enabled", "max_active_paths", "prediction_clip",
         "error_clip", "learning_rate", "learned_delta_clip", "write_enabled",
+        "edge_write_enabled", "edge_learning_rate", "edge_learned_delta_clip", "max_edge_write_paths",
     }
     unknown = sorted(set(raw) - allowed)
     if unknown:
@@ -1748,6 +1753,10 @@ def _load_prediction_config(raw: Any) -> SubjectVMPredictionConfig:
         learning_rate=float(raw.get("learning_rate", 0.0)),
         learned_delta_clip=float(raw.get("learned_delta_clip", 0.0)),
         write_enabled=bool(raw.get("write_enabled", False)),
+        edge_write_enabled=bool(raw.get("edge_write_enabled", False)),
+        edge_learning_rate=float(raw.get("edge_learning_rate", 0.0)),
+        edge_learned_delta_clip=float(raw.get("edge_learned_delta_clip", 0.0)),
+        max_edge_write_paths=int(raw.get("max_edge_write_paths", 0)),
     )
 
 
@@ -2693,6 +2702,15 @@ def _validate_prediction(cfg: SubjectVMPredictionConfig) -> None:
             raise ValueError(f"subject_vm prediction {name} must be positive and finite")
     if not np.isfinite(cfg.learning_rate) or not 0.0 < float(cfg.learning_rate) <= 1.0:
         raise ValueError("subject_vm prediction learning_rate must be in (0, 1]")
+    if cfg.edge_write_enabled:
+        if not np.isfinite(cfg.edge_learning_rate) or not 0.0 < float(cfg.edge_learning_rate) <= 1.0:
+            raise ValueError("subject_vm prediction edge_learning_rate must be in (0, 1]")
+        if not np.isfinite(cfg.edge_learned_delta_clip) or float(cfg.edge_learned_delta_clip) <= 0.0:
+            raise ValueError("subject_vm prediction edge_learned_delta_clip must be positive and finite")
+        if int(cfg.max_edge_write_paths) <= 0:
+            raise ValueError("subject_vm prediction max_edge_write_paths must be positive when edge writes are enabled")
+    elif (float(cfg.edge_learning_rate) != 0.0 or float(cfg.edge_learned_delta_clip) != 0.0 or int(cfg.max_edge_write_paths) != 0):
+        raise ValueError("disabled subject_vm prediction edge writes require zero edge-learning parameters")
 
 
 def _validate_disabled_prediction(cfg: SubjectVMPredictionConfig) -> None:
@@ -3477,6 +3495,10 @@ def _disabled_prediction_payload(value: Any) -> bool:
         and float(value.get("learning_rate", 0.0)) == 0.0
         and float(value.get("learned_delta_clip", 0.0)) == 0.0
         and value.get("write_enabled") is False
+        and value.get("edge_write_enabled", False) is False
+        and float(value.get("edge_learning_rate", 0.0)) == 0.0
+        and float(value.get("edge_learned_delta_clip", 0.0)) == 0.0
+        and int(value.get("max_edge_write_paths", 0)) == 0
     )
 
 
