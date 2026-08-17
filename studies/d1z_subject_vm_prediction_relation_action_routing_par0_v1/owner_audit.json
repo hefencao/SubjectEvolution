@@ -23,7 +23,8 @@
     "raw live-state equality on the source runtime"
   ],
   "claim_boundary": "Only bounded causal reachability from an existing ordinary graph relation state into the already-existing SubjectVM Action-residual/policy route; relation polarity is not preference/value/correctness and no autonomous winner/ranking/planning is qualified.",
-  "implementation_status": "IMPLEMENTED_NOT_PREREGISTERED",
+  "implementation_status": "REPLACEMENT_IMPLEMENTED_NOT_PREREGISTERED",
   "implementation_result": "Smoke confirms existing relation node output route produces signed SubjectVM residual, exact output cuts/port swap, ParametricPolicy subject_vm residual merge, paired random-key sampler manifestation, and source-live-state exact equality without shared runtime delta.",
-  "formal_seeds_authorized": false
+  "formal_seeds_authorized": false,
+  "replacement_note": "First target 3652bdc1 is permanently AUDIT-INVALID because independent assessor could not serialize numpy.bool_ recomputed gates. Replacement changes only observer serialization to Python bool and uses fresh seeds 68801..68808; scientific route, output gate, arms, thresholds, manifestation gate and claim boundary are unchanged."
 }

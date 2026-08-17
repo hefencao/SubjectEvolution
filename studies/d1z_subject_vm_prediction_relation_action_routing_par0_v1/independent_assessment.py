@@ -27,7 +27,8 @@ def main():
    'source_exact':r['source_before']==r['source_after'] and all(x['route']['live_before']==x['route']['live_after'] for x in arms.values()),
    'heldout_zero':int(r['heldout_direct_outcome_samples'])==0,
   }
-  m=int(i['policy']['action'])!=int(rf['policy']['action']);manifest+=m;ok=all(gates.values());
+  gates={name:bool(value) for name,value in gates.items()}
+  m=int(i['policy']['action'])!=int(rf['policy']['action']);manifest+=int(m);ok=all(gates.values());
   if not ok: failed.append(int(seed));records.append({'seed':int(seed),'gates':gates,'mechanism_supported':ok,'sample_manifestation':m})
   else: records.append({'seed':int(seed),'gates':gates,'mechanism_supported':ok,'sample_manifestation':m})
  out={'schema':'se-subject-vm-pred-ar0-independent-assessment-v1','target_sha256':t['canonical_sha256'],'record_count':len(records),'failed_seeds':failed,'manifestation_seeds':manifest,'manifestation_required':par['manifestation_min_seeds'],'all_gates':not failed and manifest>=par['manifestation_min_seeds'],'records':records};out['assessment_sha256']=sha(out);Path(a.output).write_text(json.dumps(out,indent=2,ensure_ascii=False)+'\n');print(json.dumps(out,ensure_ascii=False))

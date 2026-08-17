@@ -1,6 +1,6 @@
 # PRED-AR0 local development commands
 
-Current state: **IMPLEMENTED_NOT_PREREGISTERED / TARGET_PENDING**. Formal development seeds `68701..68708` are not authorized until the preregistration source is committed, canonical `target.json` is generated, verified, and machine state is committed as `PREREGISTERED_NOT_RUN`.
+Current state: **REPLACEMENT_IMPLEMENTED_NOT_PREREGISTERED / TARGET_PENDING**. Formal development seeds `68801..68808` are not authorized until the preregistration source is committed, canonical `target.json` is generated, verified, and machine state is committed as `PREREGISTERED_NOT_RUN`.
 
 ```bash
 PYTHONPATH=src python -m se.experiments.subject_vm_prediction_relation_action_routing_par0 write-target \
