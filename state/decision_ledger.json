@@ -688,6 +688,11 @@
       "id": "DEC-PRED-SV3-ADMISSION",
       "status": "DESIGN_ADMITTED",
       "decision": "Post-PRED-SV2 state-first review admits no new shared mechanism. Admit only PRED-SV3 study-side composition: replay frozen PRED-SV2 Action potentials through existing ParametricPolicy categorical sampling with fresh paired keys and all carriers retained. Physical outcome correctness remains a separate unqualified boundary."
+    },
+    {
+      "id": "DEC-PRED-SV3-IMPLEMENTATION",
+      "status": "CONFIRMED_IMPLEMENTATION_BOUNDARY",
+      "decision": "Implement PRED-SV3 only as study-side resampling of frozen PRED-SV2 Action potentials through existing ParametricPolicy categorical sampling. Exactly four fresh paired draws per carrier; no upstream retraining, physical outcome execution, mask narrowing or shared owner delta. Formal seeds remain blocked until target freeze."
     }
   ]
 }
