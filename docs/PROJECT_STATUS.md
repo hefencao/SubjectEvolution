@@ -127,4 +127,6 @@ SubjectEvolution
 - 灾难恢复交付必须保留真实 `.git` / refs / reflogs；增量升级只走 `se-workspace patch replay`，默认终端输出简洁，详细报告写外部 result workspace。
 
 
-- **PRED-SV3 sampled-Action manifestation：PREREGISTERED_NOT_RUN。** study-only resampler 已复用 frozen PRED-SV2 Action potentials + existing ParametricPolicy categorical kernel；4 fresh paired draws/carrier 的非正式 smoke 通过 context/reciprocal direction 与 cut==zero-reference exact sample。无 shared runtime delta；formal `69201..69208` 仍未授权。physical outcome correctness 独立，`TOPO-T0` blocked。
+- **PRED-SV3 sampled-Action manifestation：DEVELOPMENT-SUPPORTED 8/8。** study-only resampler 已复用 frozen PRED-SV2 Action potentials + existing ParametricPolicy categorical kernel；4 fresh paired draws/carrier 的非正式 smoke 通过 context/reciprocal direction 与 cut==zero-reference exact sample。无 shared runtime delta；formal `69201..69208` 仍未授权。physical outcome correctness 独立，`TOPO-T0` blocked。
+
+- **PRED-SV3 完整 learned-context/value 链 sampled Action显化：DEVELOPMENT-SUPPORTED 8/8。** target `8d977ef3...` / `69201..69208`：frozen SV2 potentials经 existing ParametricPolicy做4 fresh paired draws/carrier，165 carriers全保留；a0/a1 reciprocal、mirror context sampled count direction 8/8，cut sampled arrays与zero reference逐Action exact；independent重采样all-gates。仅资格 sampler manifestation，不资格physical outcome correctness；`next=[]`，`TOPO-T0` blocked。

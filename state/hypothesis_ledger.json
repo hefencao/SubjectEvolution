@@ -915,33 +915,29 @@
     },
     {
       "issue_id": "ISSUE-PRED-SV3",
-      "status": "OPEN_DESIGN_ADMITTED",
+      "status": "CLOSED_BOUNDED_DEVELOPMENT_SUPPORTED",
       "question": "Can the frozen PRED-SV2 learned-context/value Action-potential chain manifest as context-dependent ordinary categorical sampled Action without a new owner?",
       "competing_explanations": [
         {
           "id": "HYP-PREDSV3-A-EXPOSURE",
           "class": "A_signal_exposure_insufficient",
-          "status": "CONTROLLED_FROZEN_UPSTREAM_FRESH_SAMPLER_DRAWS",
+          "status": "CONTROLLED_FROZEN_UPSTREAM_FRESH_SAMPLER_SUPPORTED",
           "statement": "Upstream potentials are frozen SV2 outputs; only fresh categorical draws are added, so no extra outcome exposure is required.",
           "evidence_ids": [
             "EVID-PRED-SV2-DEVELOPMENT"
           ],
-          "next_experiment_ids": [
-            "PRED-SV3"
-          ]
+          "next_experiment_ids": []
         },
         {
           "id": "HYP-PREDSV3-B-OWNER",
           "class": "B_owner_missing",
-          "status": "DISFAVORED_EXISTING_SAMPLER_OWNER",
+          "status": "DISFAVORED_EXISTING_SAMPLER_COMPOSITION_SUPPORTED",
           "statement": "Existing ParametricPolicy categorical sampler already consumes SubjectVM residual; test composition before any owner change.",
           "evidence_ids": [
             "EVID-PRED-AR0-DEVELOPMENT",
             "EVID-PRED-SV2-DEVELOPMENT"
           ],
-          "next_experiment_ids": [
-            "PRED-SV3"
-          ]
+          "next_experiment_ids": []
         },
         {
           "id": "HYP-PREDSV3-C-VALUE",
@@ -951,9 +947,7 @@
           "evidence_ids": [
             "EVID-PRED-SV2-DEVELOPMENT"
           ],
-          "next_experiment_ids": [
-            "PRED-SV3"
-          ]
+          "next_experiment_ids": []
         },
         {
           "id": "HYP-PREDSV3-D-SELECTION",
@@ -964,22 +958,18 @@
             "EVID-SG57-FORMAL",
             "EVID-PRED-SV2-DEVELOPMENT"
           ],
-          "next_experiment_ids": [
-            "PRED-SV3"
-          ]
+          "next_experiment_ids": []
         },
         {
           "id": "HYP-PREDSV3-E-IDENTIFIABILITY",
           "class": "E_task_not_identifiable",
-          "status": "PAIRED_KEYS_RECIPROCAL_MIRROR_CUTS",
+          "status": "PAIRED_KEYS_RECIPROCAL_MIRROR_CUTS_SUPPORTED",
           "statement": "Fresh paired random keys, reciprocal recoding, mirror context, and exact zero-potential cut references isolate categorical manifestation from upstream probability/value construction.",
           "evidence_ids": [
             "EVID-PRED-SV2-DEVELOPMENT",
             "EVID-PRED-AR0-DEVELOPMENT"
           ],
-          "next_experiment_ids": [
-            "PRED-SV3"
-          ]
+          "next_experiment_ids": []
         }
       ]
     }

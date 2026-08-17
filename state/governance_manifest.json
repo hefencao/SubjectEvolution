@@ -26,11 +26,11 @@
     "state/decision_ledger.json",
     "state/evidence_ledger.json"
   ],
-  "active_research_line": "PRED-SV3-SAMPLER-MANIFESTATION",
+  "active_research_line": "PRED-SV3-SAMPLER-MANIFESTATION-COMPLETE",
   "active_task": {
     "id": "PRED-SV3",
     "type": "DEVELOPMENT_COMPONENT",
-    "status": "PREREGISTERED_NOT_RUN",
+    "status": "COMPLETE_DEVELOPMENT_SUPPORTED",
     "purpose": "Test whether frozen PRED-SV2 context-dependent learned-value Action potentials manifest through the existing ordinary categorical sampler under fresh paired draws, without a new owner or physical-outcome claim."
   },
   "active_experiment_id": "PRED-SV3",

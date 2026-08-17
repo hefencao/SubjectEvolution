@@ -703,6 +703,11 @@
       "id": "DEC-PRED-SV3-TARGET-FREEZE",
       "status": "FROZEN_TARGET_NOT_RUN",
       "decision": "Freeze canonical PRED-SV3 target 8d977ef321d51cea31861d17b6c3bf880926a28cfbc0e7cebf1cbd81c2e15cd1 from preregistration source commit fbcea43bbd35ec0f50e0f6dc4ca446919a7ccbd4. Formal seeds 69201..69208 are authorized only after this target/pointer commit; protocol, upstream raw identities and 11 source identities are immutable."
+    },
+    {
+      "id": "DEC-PRED-SV3-CLOSE-BOUNDED",
+      "status": "FROZEN",
+      "decision": "Close PRED-SV3 as bounded DEVELOPMENT-SUPPORTED on target 8d977ef321d51cea31861d17b6c3bf880926a28cfbc0e7cebf1cbd81c2e15cd1. Frozen PRED-SV2 context-dependent learned-value Action potentials manifest through the existing ordinary categorical sampler across all 8 sources / 165 carriers under fresh paired draws. This does not qualify physical outcome correctness, general value/correctness, Q/planning or topology."
     }
   ]
 }

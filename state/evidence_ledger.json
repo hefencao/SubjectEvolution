@@ -793,6 +793,27 @@
         "studies/d1z_subject_vm_prediction_context_sampler_manifestation_psv3_v1/LOCAL_RUN_COMMANDS.md"
       ],
       "result": "Canonical target 8d977ef321d51cea31861d17b6c3bf880926a28cfbc0e7cebf1cbd81c2e15cd1 freezes 11 source identities, 8 frozen PRED-SV2 raw file identities, fresh seeds 69201..69208, 4 paired draws/carrier, 0.10 source sampled-margin gate, reciprocal/mirror directions and exact cut==zero-reference sample controls before formal execution."
+    },
+    {
+      "id": "EVID-PRED-SV3-DEVELOPMENT",
+      "experiment_id": "PRED-SV3",
+      "class": "DEVELOPMENT_SUPPORTED",
+      "preregistration_commit": "c0daa6f3612c453c5a3eec96d7c4882d0f34f4bd",
+      "artifacts": [
+        "studies/d1z_subject_vm_prediction_context_sampler_manifestation_psv3_v1/target.json",
+        "studies/d1z_subject_vm_prediction_context_sampler_manifestation_psv3_v1/frozen/development_report.json",
+        "studies/d1z_subject_vm_prediction_context_sampler_manifestation_psv3_v1/frozen/independent_assessment.json",
+        "studies/d1z_subject_vm_prediction_context_sampler_manifestation_psv3_v1/frozen/raw/seed_69201.json",
+        "studies/d1z_subject_vm_prediction_context_sampler_manifestation_psv3_v1/frozen/raw/seed_69202.json",
+        "studies/d1z_subject_vm_prediction_context_sampler_manifestation_psv3_v1/frozen/raw/seed_69203.json",
+        "studies/d1z_subject_vm_prediction_context_sampler_manifestation_psv3_v1/frozen/raw/seed_69204.json",
+        "studies/d1z_subject_vm_prediction_context_sampler_manifestation_psv3_v1/frozen/raw/seed_69205.json",
+        "studies/d1z_subject_vm_prediction_context_sampler_manifestation_psv3_v1/frozen/raw/seed_69206.json",
+        "studies/d1z_subject_vm_prediction_context_sampler_manifestation_psv3_v1/frozen/raw/seed_69207.json",
+        "studies/d1z_subject_vm_prediction_context_sampler_manifestation_psv3_v1/frozen/raw/seed_69208.json",
+        "docs/results/PRED_SV3_CONTEXT_SAMPLER_MANIFESTATION_DEVELOPMENT.md"
+      ],
+      "result": "Target 8d977ef3 / seeds 69201..69208: assembler 8/8 and independent exact re-sampling assessor all_gates=true. All 165 carriers retained; four fresh paired draws/carrier; reciprocal/mirror sampled count directions pass; cut sampled Actions exact-equal zero reference. Sampled manifestation only."
     }
   ]
 }
