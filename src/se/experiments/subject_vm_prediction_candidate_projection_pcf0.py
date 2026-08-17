@@ -37,7 +37,7 @@ STAGE = "PRED-CF0"
 TARGET_SCHEMA = "se-subject-vm-pred-cf0-target-v1"
 RECORD_SCHEMA = "se-subject-vm-pred-cf0-record-v1"
 REPORT_SCHEMA = "se-subject-vm-pred-cf0-development-report-v1"
-DEVELOPMENT_SEEDS = (68101, 68102, 68103, 68104, 68105, 68106, 68107, 68108)
+DEVELOPMENT_SEEDS = (68201, 68202, 68203, 68204, 68205, 68206, 68207, 68208)
 CONTEXTS = ((-1.0, -1.0), (-1.0, 1.0), (1.0, -1.0), (1.0, 1.0))
 ACTIONS = (0, 1)
 RESOURCE0_FACT = len(OBJECTIVE_EVENT_DELTA_NAMES)
@@ -126,7 +126,7 @@ def target_payload() -> dict[str, Any]:
             "The held-out context receives zero direct outcome samples and one pre-sample read-only batch predicts both feasible A0/A1 neutral resource0 consequences with MAE <=0.02 and max error <=0.02.",
             "A0-only and A1-only feasible masks preserve the active candidate value and make all infeasible candidate values/path counts exact-zero.",
             "Swapping the physical node slots that carry A0/A1 while preserving output-port Action identity changes Action-aligned candidate values by at most 1e-6.",
-            "Projection leaves SubjectVMStorage and SubjectVMPredictionOwner snapshot arrays byte-equivalent, creates no pending commitment/error, and leaves pre-existing Action potentials unchanged.",
+            "Projection leaves SubjectVMStorage and SubjectVMPredictionOwner snapshot arrays byte-equivalent; commitment/error validity is exactly unchanged before/after projection (a retained settled error may remain valid), and pre-existing Action potentials remain unchanged.",
             "Candidate-disabled config rejects the new read-only API while legacy single sampled-Action prediction remains available under its own existing contract.",
         ],
         "a_e_competing_explanations": {
@@ -138,13 +138,15 @@ def target_payload() -> dict[str, Any]:
         },
         "claim_boundary": "read-only fixed-topology pre-sample neutral feasible-Action consequence surface only; no Action value/comparison, prediction-driven control, planning, topology, selection/evolution, or open-ended generalization",
         "replacement_audit": {
-            "supersedes_target": "a00292c3f8ded39d49d3436481e58f29c7c7dde3738be509e64d3e173f73b336",
-            "reason": "execution-only serialization repair: first formal invocation produced no valid raw record because one NumPy boolean gate was not JSON serializable",
+            "supersedes_target": "22a9cf7c01aaa4f4230bb9fc42fbc3bc75e6835c9937dfbd5a1306fafea8321e",
+            "earlier_invalid_serialization_target": "a00292c3f8ded39d49d3436481e58f29c7c7dde3738be509e64d3e173f73b336",
+            "reason": "identifiability observer repair: target 22a9cf7c froze 0/8 because its no_commit_or_error gate required retained settled error_valid=false instead of measuring no-new projection state; fresh seeds avoid posthoc reuse",
             "scientific_parameters_changed": False,
             "thresholds_changed": False,
             "contexts_changed": False,
             "actions_changed": False,
-            "seeds_changed": False,
+            "seeds_changed": True,
+            "seed_change_reason": "68101..68108 were observed under the frozen nonqualified target; replacement uses fresh 68201..68208 with the same fold mapping",
             "training_exposure_changed": False,
             "heldout_exposure_changed": False
         },
@@ -355,6 +357,8 @@ def _snapshot_digest(runtime: SubjectVMRuntime) -> str:
 def _probe(runtime: SubjectVMRuntime, context: tuple[float, float], *, tick: int) -> dict[str, Any]:
     assert runtime.prediction_owner is not None
     action_potentials = _activate(runtime, context, tick=tick)
+    commitment_valid_before = bool(runtime.prediction_owner.commitment_valid[0])
+    error_valid_before = bool(runtime.prediction_owner.error_valid[0])
     before = _snapshot_digest(runtime)
     mask = np.zeros((1, 8), dtype=bool); mask[0, :2] = True
     intact = runtime.project_prediction_candidates(np.array([0], dtype=np.int32), tick=tick, action_mask=mask)
@@ -375,7 +379,9 @@ def _probe(runtime: SubjectVMRuntime, context: tuple[float, float], *, tick: int
         "a1_only_path_count": [int(x) for x in only1.active_path_count[0]],
         "snapshot_before": before,
         "snapshot_after": after,
+        "commitment_valid_before": commitment_valid_before,
         "commitment_valid_after": bool(runtime.prediction_owner.commitment_valid[0]),
+        "error_valid_before": error_valid_before,
         "error_valid_after": bool(runtime.prediction_owner.error_valid[0]),
     }
 
@@ -427,7 +433,12 @@ def run_record(*, seed: int, target: dict[str, Any]) -> dict[str, Any]:
         )),
         "slot_permutation_invariant": bool(max(abs(actual[i] - permuted_actual[i]) for i in range(2)) <= p.slot_permutation_abs_diff_max),
         "read_only": bool(probe["snapshot_before"] == probe["snapshot_after"] and permuted_probe["snapshot_before"] == permuted_probe["snapshot_after"]),
-        "no_commit_or_error": bool(not probe["commitment_valid_after"] and not probe["error_valid_after"] and not permuted_probe["commitment_valid_after"] and not permuted_probe["error_valid_after"]),
+        "no_new_commitment_or_error": bool(
+            probe["commitment_valid_before"] == probe["commitment_valid_after"]
+            and probe["error_valid_before"] == probe["error_valid_after"]
+            and permuted_probe["commitment_valid_before"] == permuted_probe["commitment_valid_after"]
+            and permuted_probe["error_valid_before"] == permuted_probe["error_valid_after"]
+        ),
         "action_isolated": bool(all(x == 0.0 for x in probe["action_potentials"]) and all(x == 0.0 for x in permuted_probe["action_potentials"])),
         "candidate_disabled_cut": bool(cut_raised),
     }

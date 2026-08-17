@@ -269,6 +269,16 @@
         "studies/d1z_subject_vm_prediction_candidate_projection_pcf0_v1/frozen_not_qualified_target_22a9cf7c/independent_assessment.json"
       ],
       "result": "Target 22a9cf7c... complete 8/8 records but 0/8 qualified because only no_commit_or_error failed in every seed. Numeric candidate/weight/permutation/mask/read-only/action-isolation/cut gates passed. Diagnosis: gate demanded retained historical error_valid=false rather than measuring no-new projection state; frozen result remains NOT-QUALIFIED."
+    },
+    {
+      "id": "EVID-PRED-CF0-GATE-SEMANTIC-REVIEW",
+      "experiment_id": "PRED-CF0",
+      "class": "MECHANISM_ADMISSION_REVIEW",
+      "artifacts": [
+        "docs/results/PRED_CF0_CANDIDATE_PROJECTION_TARGET_22A9_NOT_QUALIFIED.md",
+        "docs/迭代/v0.193_PRED_CF0_采样前中性候选后果投影.md"
+      ],
+      "result": "A-E review localizes target 22a9cf7c 0/8 to E-identifiability: retained settled error_valid lifecycle was mistaken for projection-created state. All candidate numeric/mask/permutation/no-write/Action-isolation/cut controls passed. Admit observer-only replacement with fresh seeds; no runtime mechanism change."
     }
   ]
 }

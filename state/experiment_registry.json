@@ -545,7 +545,7 @@
     },
     {
       "id": "PRED-CF0",
-      "status": "NOT_QUALIFIED_GATE_SEMANTIC_MISMATCH_REVIEW_REQUIRED",
+      "status": "REPLACEMENT_OBSERVER_ADMITTED_NOT_PREREGISTERED",
       "evidence_class": "DEVELOPMENT",
       "source_doc": "docs/迭代/v0.193_PRED_CF0_采样前中性候选后果投影.md",
       "purpose": "Qualify only pre-sample read-only multi-candidate neutral Objective-Fact projection from the existing fixed-topology P1/PRED-G0/BIND prediction representation; do not add candidate value/comparison or Action routing.",
@@ -591,7 +591,8 @@
         "EVID-PRED-CF0-OWNER-AUDIT",
         "EVID-PRED-CF0-IMPLEMENTATION",
         "EVID-PRED-CF0-FIRST-RUN-INVALID-SERIALIZATION",
-        "EVID-PRED-CF0-T22A9-NOT-QUALIFIED"
+        "EVID-PRED-CF0-T22A9-NOT-QUALIFIED",
+        "EVID-PRED-CF0-GATE-SEMANTIC-REVIEW"
       ],
       "stop_first_enforced": true,
       "formal_evidence": false,
@@ -622,9 +623,9 @@
       "runbook": "studies/d1z_subject_vm_prediction_candidate_projection_pcf0_v1/LOCAL_RUN_COMMANDS.md",
       "target_path": "studies/d1z_subject_vm_prediction_candidate_projection_pcf0_v1/target.json",
       "target_identity": "22a9cf7c01aaa4f4230bb9fc42fbc3bc75e6835c9937dfbd5a1306fafea8321e",
-      "replacement_target_required": false,
-      "invalid_target_identity": "a00292c3f8ded39d49d3436481e58f29c7c7dde3738be509e64d3e173f73b336",
-      "result_summary": "Target 22a9cf7c... completed 8/8 records but 0/8 qualified. Sole failing gate no_commit_or_error incorrectly required retained historical error_valid=false; all numeric candidate, mask, permutation, snapshot-read-only, Action isolation and disabled-cut gates passed. Frozen NOT-QUALIFIED; fresh A-E review required.",
+      "replacement_target_required": true,
+      "invalid_target_identity": "22a9cf7c01aaa4f4230bb9fc42fbc3bc75e6835c9937dfbd5a1306fafea8321e",
+      "result_summary": "22a9cf7c frozen 0/8 NOT-QUALIFIED due E-identifiability gate semantic mismatch. Observer-only replacement admitted: before/after lifecycle equality + existing snapshot equality; fresh seeds required, all scientific relation/exposure/thresholds/controls unchanged.",
       "supersedes_target_identity": "a00292c3f8ded39d49d3436481e58f29c7c7dde3738be509e64d3e173f73b336"
     }
   ]
