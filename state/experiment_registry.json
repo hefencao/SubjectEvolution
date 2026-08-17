@@ -463,7 +463,7 @@
       "stop_first_enforced": true,
       "formal_evidence": false,
       "implementation": {
-        "route": "P1 prediction owner + sampled Action identity via node_output_port + ordinary edge_learned_forward_gate_delta",
+        "route": "P1 prediction owner + sampled Action identity via node_output_port + ordinary edge_learned_forward_gate_delta; action-conditioned shared writes are independently gateable so transfer can freeze reusable representation while recalibrating binding.",
         "owner_schema": "se-subject-vm-prediction-owner-v3",
         "default_disabled": true,
         "focused_validation": "43 passed across P0/P1/PRED-G0/BIND-G0/stage2/policy-decision eligibility",

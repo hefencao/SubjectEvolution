@@ -59,6 +59,7 @@ def _cfg(*, action_binding_write_enabled: bool = True) -> SubjectVMConfig:
             edge_learned_delta_clip=2.0,
             max_edge_write_paths=4,
             action_conditioning_enabled=True,
+            action_conditioned_shared_write_enabled=True,
             action_binding_write_enabled=action_binding_write_enabled,
         ),
     )
@@ -187,6 +188,24 @@ def test_prediction_error_updates_only_shared_and_committed_action_binding_edges
     assert runtime.last_prediction_settlement_batch is not None
     assert int(runtime.last_prediction_settlement_batch.commitment_action_ids[0]) == 0
 
+
+
+def test_action_conditioned_shared_write_can_be_frozen_while_binding_recalibrates() -> None:
+    from dataclasses import replace
+
+    runtime = _runtime()
+    runtime.cfg = replace(
+        runtime.cfg,
+        prediction=replace(runtime.cfg.prediction, action_conditioned_shared_write_enabled=False),
+    )
+    assert runtime.storage is not None
+    runtime.storage.cfg = runtime.cfg
+    runtime.storage.edge_learned_forward_gate_delta[0, :2] = np.array([0.75, 0.25], dtype=np.float32)
+    _activate(runtime, (1.0, -1.0), 0, tick=0)
+    runtime.commit_objective_events(_event(runtime, 1.0, 0, tick=1))
+    np.testing.assert_allclose(runtime.storage.edge_learned_forward_gate_delta[0, :2], [0.75, 0.25])
+    assert runtime.storage.edge_learned_forward_gate_delta[0, 2] == pytest.approx(0.125)
+    assert runtime.storage.edge_learned_forward_gate_delta[0, 3] == pytest.approx(0.0)
 
 def test_action_binding_write_cut_preserves_shared_prediction_learning_but_cuts_binding_delta() -> None:
     runtime = _runtime(action_binding_write_enabled=False)
