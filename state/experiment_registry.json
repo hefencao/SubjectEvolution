@@ -722,7 +722,7 @@
     },
     {
       "id": "PRED-CR0",
-      "status": "DESIGN_ADMITTED_STUDY_ONLY",
+      "status": "IMPLEMENTED_NOT_PREREGISTERED",
       "evidence_class": "DEVELOPMENT",
       "source_doc": "docs/迭代/v0.193_PRED_CR0_候选解释相对关系显化.md",
       "purpose": "Test whether ordinary existing Subject Graph dynamics can express a signed ordered-pair relation over two already interpreted candidate signals on isolated clones, without adding a comparator, winner, utility scalar, Action routing or topology change.",
@@ -767,11 +767,24 @@
       },
       "evidence_ids": [
         "EVID-PRED-CI0-DEVELOPMENT",
-        "EVID-SG31-CONTEXT-VALUE-CANDIDATE-SPACE"
+        "EVID-SG31-CONTEXT-VALUE-CANDIDATE-SPACE",
+        "EVID-PRED-CR0-OWNER-AUDIT",
+        "EVID-PRED-CR0-IMPLEMENTATION"
       ],
       "stop_first_enforced": true,
       "formal_evidence": false,
-      "runbook": "studies/d1z_subject_vm_prediction_candidate_relation_pcr0_v1/LOCAL_RUN_COMMANDS.md"
+      "runbook": "studies/d1z_subject_vm_prediction_candidate_relation_pcr0_v1/LOCAL_RUN_COMMANDS.md",
+      "implementation_contract": {
+        "shared_runtime_delta": false,
+        "shared_config_delta": false,
+        "storage_schema_delta": false,
+        "checkpoint_array_delta": false,
+        "parameter_owner_delta": false,
+        "study_module": "src/se/experiments/subject_vm_prediction_candidate_relation_pcr0.py",
+        "execution": "PRED-CI0 upstream training/probe plus isolated-clone ordinary activation over two input carriers and one relation node",
+        "output": "raw relation-node state only; no node_output_port, Action potentials, comparator/winner or sampler"
+      },
+      "preregistration_protocol": "8 frozen seeds 68401..68408; heldout fold by seed index; PRED-CI0 upstream heldout candidates; pair/fact swaps, common-mode, signed-edge/readout cuts, two slot permutations, full live-state arrays, independent raw-only assessor; explicit --max-workers"
     }
   ]
 }

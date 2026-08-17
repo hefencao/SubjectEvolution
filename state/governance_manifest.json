@@ -30,8 +30,8 @@
   "active_task": {
     "id": "PRED-CR0",
     "type": "DEVELOPMENT_COMPONENT",
-    "status": "DESIGN_ADMITTED_STUDY_ONLY",
-    "purpose": "Test whether existing ordinary Subject Graph activation can express a read-only signed relative relation between already graph-interpreted candidate signals without a comparator/winner/Action route; TOPO-T0 remains blocked."
+    "status": "IMPLEMENTED_NOT_PREREGISTERED",
+    "purpose": "Freeze study-only PRED-CR0 existing-graph relative-relation implementation and preregistration source before any formal seed execution; no comparator/winner/Action route; TOPO-T0 remains blocked."
   },
   "active_experiment_id": "PRED-CR0",
   "next_experiment_ids": [],

@@ -1,14 +1,28 @@
-# PRED-CR0 local run commands
+# PRED-CR0 local development commands
 
-PRED-CR0 is currently design-admitted only. Formal development must not run until a committed target is generated and verified.
-
-When preregistration is frozen, the canonical runner will require an explicit worker bound, for example:
+Do **not** run development seeds until `target.json` exists, verifies against the committed preregistration source tree, and its canonical SHA is recorded in machine state.
 
 ```bash
-PYTHONPATH=src python -m se.experiments.subject_vm_prediction_candidate_relation_pcr0 formal \
-  --target studies/d1z_subject_vm_prediction_candidate_relation_pcr0_v1/target.json \
-  --output-root "$(PYTHONPATH=src python -m se.cmd.workspace path result)/pred_cr0" \
-  --max-workers 4
+PYTHONPATH=src python -m se.experiments.subject_vm_prediction_candidate_relation_pcr0 write-target \
+  --project . \
+  --output studies/d1z_subject_vm_prediction_candidate_relation_pcr0_v1/target.json
+
+PYTHONPATH=src python -m se.experiments.subject_vm_prediction_candidate_relation_pcr0 verify-target \
+  --project . \
+  --target studies/d1z_subject_vm_prediction_candidate_relation_pcr0_v1/target.json
 ```
 
-Do not treat this placeholder command as authorization to run before `target.json` is committed and machine state is `PREREGISTERED_NOT_RUN`.
+After preregistration is committed:
+
+```bash
+PYTHONPATH=src python studies/d1z_subject_vm_prediction_candidate_relation_pcr0_v1/run_development.py \
+  --project . \
+  --target studies/d1z_subject_vm_prediction_candidate_relation_pcr0_v1/target.json \
+  --output "$(PYTHONPATH=src python -m se.cmd.workspace path result)/pred_cr0_development" \
+  --max-workers 4
+
+PYTHONPATH=src python studies/d1z_subject_vm_prediction_candidate_relation_pcr0_v1/independent_assessment.py \
+  --target studies/d1z_subject_vm_prediction_candidate_relation_pcr0_v1/target.json \
+  --input-root "$(PYTHONPATH=src python -m se.cmd.workspace path result)/pred_cr0_development/raw" \
+  --output "$(PYTHONPATH=src python -m se.cmd.workspace path result)/pred_cr0_development/independent_assessment.json"
+```

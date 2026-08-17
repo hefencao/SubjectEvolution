@@ -361,6 +361,28 @@
         "studies/d1z_subject_vm_prediction_candidate_interpretation_pci0_v1/frozen/raw/seed_68308.json"
       ],
       "result": "8/8 frozen seeds supported. Independent assessor recomputed candidate accuracy, graph interpretation, context-held-fact effect, fact swap, candidate-set/slot controls, causal cuts, exact raw live-state equality and Action isolation from raw records; all gates passed. Max interpretation error 2.980e-08."
+    },
+    {
+      "id": "EVID-PRED-CR0-OWNER-AUDIT",
+      "experiment_id": "PRED-CR0",
+      "class": "CONTRACT_AUDIT",
+      "artifacts": [
+        "studies/d1z_subject_vm_prediction_candidate_relation_pcr0_v1/owner_audit.json",
+        "docs/迭代/v0.193_PRED_CR0_候选解释相对关系显化.md"
+      ],
+      "result": "Post-PRED-CI0 audit finds no evidence that a new comparator owner is required: ordinary graph activation already has multi-input carriers, signed edges and generic operators. PRED-CR0 is admitted only as study-level existing-mechanism reachability; winner/utility/Q/Action routing/topology remain excluded."
+    },
+    {
+      "id": "EVID-PRED-CR0-IMPLEMENTATION",
+      "experiment_id": "PRED-CR0",
+      "class": "IMPLEMENTATION_AUDIT",
+      "artifacts": [
+        "src/se/experiments/subject_vm_prediction_candidate_relation_pcr0.py",
+        "tests/test_subject_vm_prediction_candidate_relation_experiment.py",
+        "studies/d1z_subject_vm_prediction_candidate_relation_pcr0_v1/owner_audit.json",
+        "docs/迭代/v0.193_PRED_CR0_候选解释相对关系显化.md"
+      ],
+      "result": "Study-only implementation reuses PRED-CI0 upstream signals and ordinary OP_LINEAR activation on isolated clones. Relation polarity is owned by signed graph edges; cuts, pair/fact swaps, common-mode, slot permutations, live-state equality and Action isolation are explicit. No shared SubjectVM runtime/config/storage/checkpoint/parameter owner delta. Non-development smoke and upstream regressions 9/9 passed."
     }
   ]
 }
