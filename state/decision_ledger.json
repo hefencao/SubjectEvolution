@@ -193,6 +193,15 @@
         "EVID-PRED-G0-DEVELOPMENT"
       ],
       "source_doc": "studies/d1z_subject_vm_prediction_bind_g0_action_effect_transfer_v1/target.json"
+    },
+    {
+      "id": "DEC-BIND-G0-FIRST-RUN-INVALID-AUDIT",
+      "status": "CONFIRMED",
+      "decision": "Do not qualify the first frozen BIND-G0 8-seed run despite positive numerical gates because node learned-delta exact-zero was hard-coded in raw records. Repair only observer state capture; keep every scientific parameter/threshold/arm/seed unchanged and rerun under a new source identity.",
+      "evidence_ids": [
+        "EVID-BIND-G0-DEVELOPMENT-INVALID-AUDIT"
+      ],
+      "source_doc": "docs/results/BIND_G0_ACTION_EFFECT_TRANSFER_INVALID_AUDIT_RUN.md"
     }
   ]
 }
