@@ -26,11 +26,11 @@
     "state/decision_ledger.json",
     "state/evidence_ledger.json"
   ],
-  "active_research_line": "BIND-G0-ACTION-EFFECT-TRANSFER-PREREG-MACHINERY",
+  "active_research_line": "BIND-G0-ACTION-EFFECT-TRANSFER-PREREGISTERED",
   "active_task": {
     "id": "BIND-G0",
     "type": "DEVELOPMENT_COMPONENT",
-    "status": "PREREG_MACHINERY_READY_NOT_FROZEN",
+    "status": "PREREGISTERED_DEVELOPMENT_NOT_RUN",
     "purpose": "Restore original informed Action-effect binding transfer with a fixed-topology post-sample/pre-consequence prediction route; runtime mechanism implemented and focused-qualified, formal development target not yet frozen."
   },
   "active_experiment_id": "BIND-G0",
