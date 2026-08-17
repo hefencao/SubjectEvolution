@@ -1,8 +1,8 @@
 {
   "format_version": 1,
-  "active_experiment_id": null,
+  "active_experiment_id": "ATTR-TRACE-01",
   "next_experiment_ids": [
-    "GEN-CONTROL-01"
+    "SG57-PSR-01"
   ],
   "experiments": [
     {
@@ -155,6 +155,68 @@
       },
       "blocked_by": [],
       "note": "Knowledge propagation control is frozen supported. Generalization is now the next candidate, but must define stop-first, A-E competition and mechanism admission before preregistration."
+    },
+    {
+      "id": "ATTR-TRACE-01",
+      "status": "PREREGISTERED",
+      "evidence_class": "DEVELOPMENT_AUDIT",
+      "source_doc": "docs/迭代/v0.193_SG57_关闭前最小归因审计与物理种子复现.md",
+      "target_path": "studies/d1z_subject_vm_thought_attribution_trace_audit_ta01_v1/target.json",
+      "target_identity": "e9434bce0d958181c86a95d160b981e6887fdad98e8f5eefd2934394451336d9",
+      "purpose": "Observer-only audit of exact early/late Action-ThoughtEvent ticks, feedback lag, eligibility state and per-feedback learned-edge credit under the unchanged frozen SG-44 fixture.",
+      "stop_conditions": [
+        "Stop interpretation if instrumentation changes SG-38 behavior/learned outcome, ThoughtEvent identity cannot be recovered from runtime-owned arena, or per-feedback eligibility/learned delta cannot be aligned."
+      ],
+      "support_conditions": [
+        "All 32 frozen SG-44 seed/world/recoding records produce complete runtime-owned tick/eligibility traces while preserving the unchanged SG-38 subject path."
+      ],
+      "discriminates_explanations": [
+        "HYP-CLOSE-A-EXPOSURE",
+        "HYP-CLOSE-B-OWNER",
+        "HYP-CLOSE-E-IDENTIFIABILITY"
+      ],
+      "new_mechanism": false,
+      "resource_policy": {
+        "parallel_workers_required": true,
+        "required_worker_flags": [
+          "--max-workers"
+        ]
+      },
+      "runbook": "studies/d1z_subject_vm_thought_attribution_trace_audit_ta01_v1/LOCAL_RUN_COMMANDS.md",
+      "evidence_ids": [],
+      "stop_first_enforced": true,
+      "formal_evidence": false
+    },
+    {
+      "id": "SG57-PSR-01",
+      "status": "PREREGISTERED_WAITING_TRACE",
+      "evidence_class": "DEVELOPMENT_REPLICATION",
+      "source_doc": "docs/迭代/v0.193_SG57_关闭前最小归因审计与物理种子复现.md",
+      "target_path": "studies/d1z_subject_vm_sg57_physical_seed_replication_psr01_v1/target.json",
+      "target_identity": "9ac56ca60544ee7cb636c6fe1ad208eaa30c806f16630c17969feba04e5feb77",
+      "purpose": "Rerun every frozen SG-57 final-alive carrier under two fresh physical seeds per selection source and assess the raw JSON with an experiment-independent data-only assessor.",
+      "stop_conditions": [
+        "Stop bounded stage closure if any controlled-fixture-healthy fresh physical-seed cell has non-positive whole-population edge or physical reweight; mark a source insufficient if both fresh seeds are fixture-unhealthy."
+      ],
+      "support_conditions": [
+        "Every source has at least one healthy fresh physical seed and every healthy fresh-seed recoding cell retains positive whole-population signed edge and physical reweight."
+      ],
+      "discriminates_explanations": [
+        "HYP-CLOSE-A-EXPOSURE",
+        "HYP-CLOSE-B-OWNER",
+        "HYP-CLOSE-E-IDENTIFIABILITY"
+      ],
+      "new_mechanism": false,
+      "resource_policy": {
+        "parallel_workers_required": true,
+        "required_worker_flags": [
+          "--max-workers"
+        ]
+      },
+      "runbook": "studies/d1z_subject_vm_sg57_physical_seed_replication_psr01_v1/LOCAL_RUN_COMMANDS.md",
+      "evidence_ids": [],
+      "stop_first_enforced": true,
+      "formal_evidence": false
     }
   ]
 }

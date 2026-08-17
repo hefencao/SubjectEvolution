@@ -1,0 +1,137 @@
+{
+  "schema": "se-sg57-independent-physical-seed-replication-target-v1",
+  "stage": "SG57-PSR-01",
+  "source_sg57_target_sha256": "38ed841b3f5a9b993ba8fe3b7295b127a178dc49bf72c0328b479591c4f2c725",
+  "source_population_manifest_sha256": "1d8f7f379f20af029e04304b7fbbf3827867e04489420c8306fcb316327daf1e",
+  "sources": [
+    {
+      "selection_seed": 1402708038,
+      "original_physical_seed": 1777734549,
+      "fresh_physical_seeds": [
+        1440777529,
+        1136374572
+      ],
+      "population_size": 17
+    },
+    {
+      "selection_seed": 1295433292,
+      "original_physical_seed": 308830309,
+      "fresh_physical_seeds": [
+        604675192,
+        1842259768
+      ],
+      "population_size": 14
+    },
+    {
+      "selection_seed": 483316320,
+      "original_physical_seed": 175900567,
+      "fresh_physical_seeds": [
+        1942978544,
+        206533471
+      ],
+      "population_size": 19
+    },
+    {
+      "selection_seed": 1895041237,
+      "original_physical_seed": 1428694842,
+      "fresh_physical_seeds": [
+        621819337,
+        1641077045
+      ],
+      "population_size": 19
+    },
+    {
+      "selection_seed": 768908770,
+      "original_physical_seed": 979827024,
+      "fresh_physical_seeds": [
+        1172874876,
+        1901382006
+      ],
+      "population_size": 19
+    },
+    {
+      "selection_seed": 86853763,
+      "original_physical_seed": 1138375991,
+      "fresh_physical_seeds": [
+        619288258,
+        1748945354
+      ],
+      "population_size": 34
+    },
+    {
+      "selection_seed": 1235022386,
+      "original_physical_seed": 1981104224,
+      "fresh_physical_seeds": [
+        441518383,
+        217337868
+      ],
+      "population_size": 29
+    },
+    {
+      "selection_seed": 575428160,
+      "original_physical_seed": 1009994493,
+      "fresh_physical_seeds": [
+        1399909802,
+        1882258165
+      ],
+      "population_size": 14
+    }
+  ],
+  "replicates_per_selection_source": 2,
+  "worlds": [
+    "exposure-causal",
+    "defense-causal"
+  ],
+  "recodings": [
+    "rest-contained",
+    "signal-contained"
+  ],
+  "primary_arm": "evolved-intact",
+  "control_arms": [
+    "zero-value",
+    "controlled-intact"
+  ],
+  "physical_fixture": "unchanged SG-38/SG-44 physical attribution fixture",
+  "population_contract": "every frozen SG-57 final-alive entity enters primary aggregate for every fresh physical seed; no sign/magnitude/fitness selection",
+  "assessment_contract": {
+    "data_only_independent_assessor": true,
+    "healthy_cell_negative_aggregate_stops_stage_closure": true,
+    "at_least_one_healthy_fresh_seed_per_source_required_for_support": true
+  },
+  "evidence_class": "POST_FORMAL_REPLICATION_AUDIT",
+  "source_identity": [
+    {
+      "path": "src/se/experiments/subject_vm_sg57_physical_seed_replication_psr01.py",
+      "sha256": "c5e5636f128c45f920c5c2b0606ccf4ad2d3da8cf8846614c7e697dd0bd99e00"
+    },
+    {
+      "path": "src/se/experiments/subject_vm_sg14_evolved_value_physical_integration_sg54.py",
+      "sha256": "f4a26cfaaba45ce25b02b51d134a5023488eb67a282cb86269432031407eb266"
+    },
+    {
+      "path": "src/se/experiments/subject_vm_original_thought_attribution_sg38.py",
+      "sha256": "b77df74be4b5871c937d89a14bf9254d2c6f3e06c475b9534959b2ffbddf40d7"
+    },
+    {
+      "path": "src/se/analysis/subject_vm_sg57_physical_seed_replication_assessor.py",
+      "sha256": "974e82a75c1a9ec15e0da555d3a1228d3f2345abdf444b363b788bbda101d5f8"
+    },
+    {
+      "path": "studies/d1z_subject_vm_sg57_physical_seed_replication_psr01_v1/frozen/sg57_final_population_carriers.json",
+      "sha256": "1d8f7f379f20af029e04304b7fbbf3827867e04489420c8306fcb316327daf1e"
+    },
+    {
+      "path": "protocols/targets/subject_vm_original_attribution_distributed_boundary_sg44_v1.json",
+      "sha256": "28b4cafbf82aacb6fda0c7f46eb87934802024ae271cdc72331a1f007053b8d4"
+    },
+    {
+      "path": "studies/d1z_subject_vm_sg57_physical_seed_replication_psr01_v1/run_replication_processes.py",
+      "sha256": "54271f13e26a56c93cb0491a0833a41b7a27dd213d71ea4585ef4228496646be"
+    },
+    {
+      "path": "docs/迭代/v0.193_SG57_关闭前最小归因审计与物理种子复现.md",
+      "sha256": "0efd75be939a0427a7fab7b85988b8f7cbc2680b0accae0dbd014207ede1b14e"
+    }
+  ],
+  "canonical_sha256": "9ac56ca60544ee7cb636c6fe1ad208eaa30c806f16630c17969feba04e5feb77"
+}

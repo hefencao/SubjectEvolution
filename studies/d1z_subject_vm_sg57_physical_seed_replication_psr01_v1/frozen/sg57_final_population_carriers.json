@@ -1,0 +1,1380 @@
+{
+  "purpose": "Post-formal robustness fixture only: preserve every SG-57 final-alive intact entity resource0 hereditary scalar without selection by sign, magnitude, fitness, lineage, or physical outcome.",
+  "schema": "se-sg57-frozen-final-population-carriers-v1",
+  "source_archive_sha256": "7197cd0ff91782fa5efd2753ff9cfcf2df61de923fdcb245a3d6deb0e00d3e4d",
+  "source_formal_report_sha256": "b1496d2a282b6b43495bf6d37465ce72e61291ebad93444a543d8c97123cd4e2",
+  "source_sg57_formal_qualified": true,
+  "source_sg57_formal_status": "QUALIFIED-WHOLE-POPULATION-EVOLVED-RESOURCE0-PHYSICAL-THOUGHTEVENT-INTEGRATION",
+  "source_sg57_qualified_source_count": 7,
+  "source_sg57_target_sha256": "38ed841b3f5a9b993ba8fe3b7295b127a178dc49bf72c0328b479591c4f2c725",
+  "sources": [
+    {
+      "final_population": [
+        {
+          "entity_id": 52,
+          "generation": 1,
+          "hereditary_readout_vector_sha256": "1382667e9c1234f95328aef8f39ae7d3933126ebafd3d7b5fca600777da98360",
+          "lineage_subject_id": 1000000033,
+          "population_index": 0,
+          "resource0_hereditary_modulation_gate": 0.0
+        },
+        {
+          "entity_id": 57,
+          "generation": 1,
+          "hereditary_readout_vector_sha256": "15ec7bf0b50732b49f8228e07d24365338f9e3ab994b00af08e5a3bffe55fd8b",
+          "lineage_subject_id": 1000000063,
+          "population_index": 1,
+          "resource0_hereditary_modulation_gate": 0.0
+        },
+        {
+          "entity_id": 61,
+          "generation": 1,
+          "hereditary_readout_vector_sha256": "9ccbd81a5a9af5b5de9dd33f2899fa98f8ed474eb69549ea91f5a69c55a34434",
+          "lineage_subject_id": 1000000009,
+          "population_index": 2,
+          "resource0_hereditary_modulation_gate": 3.538362741470337
+        },
+        {
+          "entity_id": 65,
+          "generation": 1,
+          "hereditary_readout_vector_sha256": "3b7c9c7bd6f839398bbe0020f3bd2b9ee3246e939a95b741f7936666ae1fa6bf",
+          "lineage_subject_id": 1000000043,
+          "population_index": 3,
+          "resource0_hereditary_modulation_gate": 0.0
+        },
+        {
+          "entity_id": 71,
+          "generation": 1,
+          "hereditary_readout_vector_sha256": "bd89a58de50a5e37b4e750c17ecc828644126cbb168bee24c0094d5fd8022dff",
+          "lineage_subject_id": 1000000035,
+          "population_index": 4,
+          "resource0_hereditary_modulation_gate": 0.0
+        },
+        {
+          "entity_id": 73,
+          "generation": 1,
+          "hereditary_readout_vector_sha256": "7cb6f430fc12d736fbb83d826c9e3899c9c5ff746fa61f48225f82443d2032ba",
+          "lineage_subject_id": 1000000081,
+          "population_index": 5,
+          "resource0_hereditary_modulation_gate": 2.991209030151367
+        },
+        {
+          "entity_id": 82,
+          "generation": 1,
+          "hereditary_readout_vector_sha256": "b43bf49dbfff1e46a675057fb532218e4d5cfa14a53b3c94aefb75983fd956ad",
+          "lineage_subject_id": 1000000059,
+          "population_index": 6,
+          "resource0_hereditary_modulation_gate": 12.0
+        },
+        {
+          "entity_id": 83,
+          "generation": 1,
+          "hereditary_readout_vector_sha256": "bd89a58de50a5e37b4e750c17ecc828644126cbb168bee24c0094d5fd8022dff",
+          "lineage_subject_id": 1000000087,
+          "population_index": 7,
+          "resource0_hereditary_modulation_gate": 0.0
+        },
+        {
+          "entity_id": 90,
+          "generation": 2,
+          "hereditary_readout_vector_sha256": "a31969232f4059252d4fe7223761ee03543e6251b6b354a4121be5e353697de9",
+          "lineage_subject_id": 1000000035,
+          "population_index": 8,
+          "resource0_hereditary_modulation_gate": 0.0
+        },
+        {
+          "entity_id": 94,
+          "generation": 2,
+          "hereditary_readout_vector_sha256": "bd89a58de50a5e37b4e750c17ecc828644126cbb168bee24c0094d5fd8022dff",
+          "lineage_subject_id": 1000000043,
+          "population_index": 9,
+          "resource0_hereditary_modulation_gate": 0.0
+        },
+        {
+          "entity_id": 99,
+          "generation": 1,
+          "hereditary_readout_vector_sha256": "16c5bc953ceadf1f790498163ffe2b9c12cca96324180018d0211b3d6326509f",
+          "lineage_subject_id": 1000000075,
+          "population_index": 10,
+          "resource0_hereditary_modulation_gate": 0.0
+        },
+        {
+          "entity_id": 102,
+          "generation": 2,
+          "hereditary_readout_vector_sha256": "bd89a58de50a5e37b4e750c17ecc828644126cbb168bee24c0094d5fd8022dff",
+          "lineage_subject_id": 1000000035,
+          "population_index": 11,
+          "resource0_hereditary_modulation_gate": 0.0
+        },
+        {
+          "entity_id": 105,
+          "generation": 3,
+          "hereditary_readout_vector_sha256": "e53415a7819ca30867173c3b87e6cf9e5ac2ab637a856443af62eaff61ab480b",
+          "lineage_subject_id": 1000000035,
+          "population_index": 12,
+          "resource0_hereditary_modulation_gate": 5.044358253479004
+        },
+        {
+          "entity_id": 106,
+          "generation": 2,
+          "hereditary_readout_vector_sha256": "1f469983c80754bc818df613c25c3c089d41a1592ad1709e51b6f5c27db3d66e",
+          "lineage_subject_id": 1000000043,
+          "population_index": 13,
+          "resource0_hereditary_modulation_gate": 0.0
+        },
+        {
+          "entity_id": 107,
+          "generation": 2,
+          "hereditary_readout_vector_sha256": "1014d579938713a7e899fae9999793c8f8e151ed82311b6ed63ca0dfd2d7a8af",
+          "lineage_subject_id": 1000000033,
+          "population_index": 14,
+          "resource0_hereditary_modulation_gate": 0.0
+        },
+        {
+          "entity_id": 115,
+          "generation": 2,
+          "hereditary_readout_vector_sha256": "39f2712057c22d58dfff9bcd78eb8b3add2f54d163f992514fe6aab207741fda",
+          "lineage_subject_id": 1000000059,
+          "population_index": 15,
+          "resource0_hereditary_modulation_gate": 12.0
+        },
+        {
+          "entity_id": 116,
+          "generation": 3,
+          "hereditary_readout_vector_sha256": "bd89a58de50a5e37b4e750c17ecc828644126cbb168bee24c0094d5fd8022dff",
+          "lineage_subject_id": 1000000035,
+          "population_index": 16,
+          "resource0_hereditary_modulation_gate": 0.0
+        }
+      ],
+      "original_physical_seed": 1777734549,
+      "selection_seed": 1402708038
+    },
+    {
+      "final_population": [
+        {
+          "entity_id": 46,
+          "generation": 0,
+          "hereditary_readout_vector_sha256": "15ec7bf0b50732b49f8228e07d24365338f9e3ab994b00af08e5a3bffe55fd8b",
+          "lineage_subject_id": 1000000091,
+          "population_index": 0,
+          "resource0_hereditary_modulation_gate": 0.0
+        },
+        {
+          "entity_id": 52,
+          "generation": 1,
+          "hereditary_readout_vector_sha256": "bd89a58de50a5e37b4e750c17ecc828644126cbb168bee24c0094d5fd8022dff",
+          "lineage_subject_id": 1000000093,
+          "population_index": 1,
+          "resource0_hereditary_modulation_gate": 0.0
+        },
+        {
+          "entity_id": 56,
+          "generation": 1,
+          "hereditary_readout_vector_sha256": "62ff1c8369ac0ca15476e02847399a9cde208a677711044b4d4f9946222e3ccb",
+          "lineage_subject_id": 1000000069,
+          "population_index": 2,
+          "resource0_hereditary_modulation_gate": 1.459436058998108
+        },
+        {
+          "entity_id": 62,
+          "generation": 1,
+          "hereditary_readout_vector_sha256": "6d6868b9f7f746be3540e797539abd177d50ed6383de920e3374bc2ab01fd132",
+          "lineage_subject_id": 1000000041,
+          "population_index": 3,
+          "resource0_hereditary_modulation_gate": 9.732440948486328
+        },
+        {
+          "entity_id": 63,
+          "generation": 1,
+          "hereditary_readout_vector_sha256": "bd89a58de50a5e37b4e750c17ecc828644126cbb168bee24c0094d5fd8022dff",
+          "lineage_subject_id": 1000000047,
+          "population_index": 4,
+          "resource0_hereditary_modulation_gate": 0.0
+        },
+        {
+          "entity_id": 64,
+          "generation": 1,
+          "hereditary_readout_vector_sha256": "b43bf49dbfff1e46a675057fb532218e4d5cfa14a53b3c94aefb75983fd956ad",
+          "lineage_subject_id": 1000000095,
+          "population_index": 5,
+          "resource0_hereditary_modulation_gate": 12.0
+        },
+        {
+          "entity_id": 65,
+          "generation": 1,
+          "hereditary_readout_vector_sha256": "3b7c9c7bd6f839398bbe0020f3bd2b9ee3246e939a95b741f7936666ae1fa6bf",
+          "lineage_subject_id": 1000000043,
+          "population_index": 6,
+          "resource0_hereditary_modulation_gate": 0.0
+        },
+        {
+          "entity_id": 77,
+          "generation": 1,
+          "hereditary_readout_vector_sha256": "90f15b5210db4fc0cfcdc01dea01a23e334125da18fce603c276d3a33ddf27d6",
+          "lineage_subject_id": 1000000059,
+          "population_index": 7,
+          "resource0_hereditary_modulation_gate": 0.0
+        },
+        {
+          "entity_id": 79,
+          "generation": 1,
+          "hereditary_readout_vector_sha256": "577e2d9e252dcb3110f27b5ca460af4a05d824c6a09c8df974581661ba765e3a",
+          "lineage_subject_id": 1000000085,
+          "population_index": 8,
+          "resource0_hereditary_modulation_gate": 10.149203300476074
+        },
+        {
+          "entity_id": 83,
+          "generation": 1,
+          "hereditary_readout_vector_sha256": "b43bf49dbfff1e46a675057fb532218e4d5cfa14a53b3c94aefb75983fd956ad",
+          "lineage_subject_id": 1000000075,
+          "population_index": 9,
+          "resource0_hereditary_modulation_gate": 12.0
+        },
+        {
+          "entity_id": 88,
+          "generation": 1,
+          "hereditary_readout_vector_sha256": "b43bf49dbfff1e46a675057fb532218e4d5cfa14a53b3c94aefb75983fd956ad",
+          "lineage_subject_id": 1000000011,
+          "population_index": 10,
+          "resource0_hereditary_modulation_gate": 12.0
+        },
+        {
+          "entity_id": 95,
+          "generation": 1,
+          "hereditary_readout_vector_sha256": "b43bf49dbfff1e46a675057fb532218e4d5cfa14a53b3c94aefb75983fd956ad",
+          "lineage_subject_id": 1000000033,
+          "population_index": 11,
+          "resource0_hereditary_modulation_gate": 12.0
+        },
+        {
+          "entity_id": 98,
+          "generation": 2,
+          "hereditary_readout_vector_sha256": "c90a356d97bb78687b820ffda33e9d94c67a7b3c34c6594e8bfe5bfc4c82c5ff",
+          "lineage_subject_id": 1000000059,
+          "population_index": 12,
+          "resource0_hereditary_modulation_gate": 12.0
+        },
+        {
+          "entity_id": 99,
+          "generation": 2,
+          "hereditary_readout_vector_sha256": "62ff1c8369ac0ca15476e02847399a9cde208a677711044b4d4f9946222e3ccb",
+          "lineage_subject_id": 1000000069,
+          "population_index": 13,
+          "resource0_hereditary_modulation_gate": 1.459436058998108
+        }
+      ],
+      "original_physical_seed": 308830309,
+      "selection_seed": 1295433292
+    },
+    {
+      "final_population": [
+        {
+          "entity_id": 59,
+          "generation": 1,
+          "hereditary_readout_vector_sha256": "cc4782b79ad304216eac8af4683b55d4cb69609c7e75af9ed19e476cd03cbe19",
+          "lineage_subject_id": 1000000077,
+          "population_index": 0,
+          "resource0_hereditary_modulation_gate": 0.6497357487678528
+        },
+        {
+          "entity_id": 64,
+          "generation": 1,
+          "hereditary_readout_vector_sha256": "bd89a58de50a5e37b4e750c17ecc828644126cbb168bee24c0094d5fd8022dff",
+          "lineage_subject_id": 1000000017,
+          "population_index": 1,
+          "resource0_hereditary_modulation_gate": 0.0
+        },
+        {
+          "entity_id": 75,
+          "generation": 1,
+          "hereditary_readout_vector_sha256": "bd89a58de50a5e37b4e750c17ecc828644126cbb168bee24c0094d5fd8022dff",
+          "lineage_subject_id": 1000000013,
+          "population_index": 2,
+          "resource0_hereditary_modulation_gate": 0.0
+        },
+        {
+          "entity_id": 77,
+          "generation": 1,
+          "hereditary_readout_vector_sha256": "f5b62b441cc5ed95aa8ea1dd7937e886507d6fd4e0bcd72a43969e4f9cfe9314",
+          "lineage_subject_id": 1000000093,
+          "population_index": 3,
+          "resource0_hereditary_modulation_gate": 0.0
+        },
+        {
+          "entity_id": 81,
+          "generation": 1,
+          "hereditary_readout_vector_sha256": "11cbeea7480d6bbc2e4d7993a55d97b4073015916d1c7b3880178d4dafbbf06f",
+          "lineage_subject_id": 1000000045,
+          "population_index": 4,
+          "resource0_hereditary_modulation_gate": 0.0
+        },
+        {
+          "entity_id": 83,
+          "generation": 1,
+          "hereditary_readout_vector_sha256": "b43bf49dbfff1e46a675057fb532218e4d5cfa14a53b3c94aefb75983fd956ad",
+          "lineage_subject_id": 1000000067,
+          "population_index": 5,
+          "resource0_hereditary_modulation_gate": 12.0
+        },
+        {
+          "entity_id": 87,
+          "generation": 1,
+          "hereditary_readout_vector_sha256": "d87407c82c4520129f6e311f1c5fe843a44d6f44c9c7c13ae8fe91991fc6f567",
+          "lineage_subject_id": 1000000087,
+          "population_index": 6,
+          "resource0_hereditary_modulation_gate": 0.0
+        },
+        {
+          "entity_id": 89,
+          "generation": 1,
+          "hereditary_readout_vector_sha256": "aba13791307419d9964b86b2869b87b7b1e71fc1109442c32c3cc8f9ac3ff980",
+          "lineage_subject_id": 1000000069,
+          "population_index": 7,
+          "resource0_hereditary_modulation_gate": 0.0
+        },
+        {
+          "entity_id": 90,
+          "generation": 1,
+          "hereditary_readout_vector_sha256": "bd89a58de50a5e37b4e750c17ecc828644126cbb168bee24c0094d5fd8022dff",
+          "lineage_subject_id": 1000000071,
+          "population_index": 8,
+          "resource0_hereditary_modulation_gate": 0.0
+        },
+        {
+          "entity_id": 92,
+          "generation": 1,
+          "hereditary_readout_vector_sha256": "bd89a58de50a5e37b4e750c17ecc828644126cbb168bee24c0094d5fd8022dff",
+          "lineage_subject_id": 1000000083,
+          "population_index": 9,
+          "resource0_hereditary_modulation_gate": 0.0
+        },
+        {
+          "entity_id": 98,
+          "generation": 2,
+          "hereditary_readout_vector_sha256": "bd89a58de50a5e37b4e750c17ecc828644126cbb168bee24c0094d5fd8022dff",
+          "lineage_subject_id": 1000000051,
+          "population_index": 10,
+          "resource0_hereditary_modulation_gate": 0.0
+        },
+        {
+          "entity_id": 101,
+          "generation": 1,
+          "hereditary_readout_vector_sha256": "15ec7bf0b50732b49f8228e07d24365338f9e3ab994b00af08e5a3bffe55fd8b",
+          "lineage_subject_id": 1000000011,
+          "population_index": 11,
+          "resource0_hereditary_modulation_gate": 0.0
+        },
+        {
+          "entity_id": 102,
+          "generation": 2,
+          "hereditary_readout_vector_sha256": "071cc2da31bde1de37582fed20361191794af21447cc345a7ac3ba55e03f2c5a",
+          "lineage_subject_id": 1000000041,
+          "population_index": 12,
+          "resource0_hereditary_modulation_gate": 0.0
+        },
+        {
+          "entity_id": 103,
+          "generation": 2,
+          "hereditary_readout_vector_sha256": "95de7344e8c63bf8b1b92fcdf761476be9281f5fe9369ed052757dd230237ae0",
+          "lineage_subject_id": 1000000069,
+          "population_index": 13,
+          "resource0_hereditary_modulation_gate": 3.1657490730285645
+        },
+        {
+          "entity_id": 106,
+          "generation": 1,
+          "hereditary_readout_vector_sha256": "15ec7bf0b50732b49f8228e07d24365338f9e3ab994b00af08e5a3bffe55fd8b",
+          "lineage_subject_id": 1000000019,
+          "population_index": 14,
+          "resource0_hereditary_modulation_gate": 0.0
+        },
+        {
+          "entity_id": 107,
+          "generation": 2,
+          "hereditary_readout_vector_sha256": "b43bf49dbfff1e46a675057fb532218e4d5cfa14a53b3c94aefb75983fd956ad",
+          "lineage_subject_id": 1000000067,
+          "population_index": 15,
+          "resource0_hereditary_modulation_gate": 12.0
+        },
+        {
+          "entity_id": 108,
+          "generation": 2,
+          "hereditary_readout_vector_sha256": "7ac225339c4ad519a7e764b6652a301f1ac4a38763be24db65e5f2bfa866d075",
+          "lineage_subject_id": 1000000077,
+          "population_index": 16,
+          "resource0_hereditary_modulation_gate": 0.6497357487678528
+        },
+        {
+          "entity_id": 109,
+          "generation": 3,
+          "hereditary_readout_vector_sha256": "b43bf49dbfff1e46a675057fb532218e4d5cfa14a53b3c94aefb75983fd956ad",
+          "lineage_subject_id": 1000000067,
+          "population_index": 17,
+          "resource0_hereditary_modulation_gate": 12.0
+        },
+        {
+          "entity_id": 111,
+          "generation": 2,
+          "hereditary_readout_vector_sha256": "bd89a58de50a5e37b4e750c17ecc828644126cbb168bee24c0094d5fd8022dff",
+          "lineage_subject_id": 1000000083,
+          "population_index": 18,
+          "resource0_hereditary_modulation_gate": 0.0
+        }
+      ],
+      "original_physical_seed": 175900567,
+      "selection_seed": 483316320
+    },
+    {
+      "final_population": [
+        {
+          "entity_id": 49,
+          "generation": 1,
+          "hereditary_readout_vector_sha256": "c946033b07eeb50b9941c9c7357925bd8fae6923228a57a0ea0322abad20320e",
+          "lineage_subject_id": 1000000057,
+          "population_index": 0,
+          "resource0_hereditary_modulation_gate": 0.0
+        },
+        {
+          "entity_id": 52,
+          "generation": 1,
+          "hereditary_readout_vector_sha256": "bd89a58de50a5e37b4e750c17ecc828644126cbb168bee24c0094d5fd8022dff",
+          "lineage_subject_id": 1000000067,
+          "population_index": 1,
+          "resource0_hereditary_modulation_gate": 0.0
+        },
+        {
+          "entity_id": 63,
+          "generation": 1,
+          "hereditary_readout_vector_sha256": "b43bf49dbfff1e46a675057fb532218e4d5cfa14a53b3c94aefb75983fd956ad",
+          "lineage_subject_id": 1000000019,
+          "population_index": 2,
+          "resource0_hereditary_modulation_gate": 12.0
+        },
+        {
+          "entity_id": 68,
+          "generation": 1,
+          "hereditary_readout_vector_sha256": "5295a07bd70e993e96c9961fb6ab51cf17f71e6763744bcbc81eaf297acec39a",
+          "lineage_subject_id": 1000000065,
+          "population_index": 3,
+          "resource0_hereditary_modulation_gate": 0.0
+        },
+        {
+          "entity_id": 73,
+          "generation": 1,
+          "hereditary_readout_vector_sha256": "064aa81ae7fd4ef4412befaee5dbe837af67c04ecbaa30f33e595711fd5eea83",
+          "lineage_subject_id": 1000000087,
+          "population_index": 4,
+          "resource0_hereditary_modulation_gate": 4.475713729858398
+        },
+        {
+          "entity_id": 79,
+          "generation": 1,
+          "hereditary_readout_vector_sha256": "3423c55cecab295e58fdc61e2086acdea96dc14bf7f3057562fb4bd9ebbafd57",
+          "lineage_subject_id": 1000000017,
+          "population_index": 5,
+          "resource0_hereditary_modulation_gate": 0.0
+        },
+        {
+          "entity_id": 81,
+          "generation": 1,
+          "hereditary_readout_vector_sha256": "cbb8f1b197aa51e4c94656522b8c9dfe314e2ced2cb743206365e3375757533e",
+          "lineage_subject_id": 1000000073,
+          "population_index": 6,
+          "resource0_hereditary_modulation_gate": 0.0
+        },
+        {
+          "entity_id": 83,
+          "generation": 1,
+          "hereditary_readout_vector_sha256": "a4f56ca6a453c3cce0ca604864b5415466e96417e0a158064bc40146106d033c",
+          "lineage_subject_id": 1000000033,
+          "population_index": 7,
+          "resource0_hereditary_modulation_gate": 0.0
+        },
+        {
+          "entity_id": 84,
+          "generation": 1,
+          "hereditary_readout_vector_sha256": "bd89a58de50a5e37b4e750c17ecc828644126cbb168bee24c0094d5fd8022dff",
+          "lineage_subject_id": 1000000053,
+          "population_index": 8,
+          "resource0_hereditary_modulation_gate": 0.0
+        },
+        {
+          "entity_id": 87,
+          "generation": 2,
+          "hereditary_readout_vector_sha256": "c946033b07eeb50b9941c9c7357925bd8fae6923228a57a0ea0322abad20320e",
+          "lineage_subject_id": 1000000057,
+          "population_index": 9,
+          "resource0_hereditary_modulation_gate": 0.0
+        },
+        {
+          "entity_id": 88,
+          "generation": 2,
+          "hereditary_readout_vector_sha256": "a1df1e58bb548c52c5215a37519ad28a491fa938e561d0ced1c5a2ef904a7053",
+          "lineage_subject_id": 1000000019,
+          "population_index": 10,
+          "resource0_hereditary_modulation_gate": 12.0
+        },
+        {
+          "entity_id": 89,
+          "generation": 1,
+          "hereditary_readout_vector_sha256": "b43bf49dbfff1e46a675057fb532218e4d5cfa14a53b3c94aefb75983fd956ad",
+          "lineage_subject_id": 1000000089,
+          "population_index": 11,
+          "resource0_hereditary_modulation_gate": 12.0
+        },
+        {
+          "entity_id": 95,
+          "generation": 2,
+          "hereditary_readout_vector_sha256": "bd89a58de50a5e37b4e750c17ecc828644126cbb168bee24c0094d5fd8022dff",
+          "lineage_subject_id": 1000000053,
+          "population_index": 12,
+          "resource0_hereditary_modulation_gate": 0.0
+        },
+        {
+          "entity_id": 96,
+          "generation": 2,
+          "hereditary_readout_vector_sha256": "cbb8f1b197aa51e4c94656522b8c9dfe314e2ced2cb743206365e3375757533e",
+          "lineage_subject_id": 1000000073,
+          "population_index": 13,
+          "resource0_hereditary_modulation_gate": 0.0
+        },
+        {
+          "entity_id": 98,
+          "generation": 2,
+          "hereditary_readout_vector_sha256": "f44dfd660ceef2b620ca8000f934479c100143c0e9448b5feeb7831004fb2d52",
+          "lineage_subject_id": 1000000053,
+          "population_index": 14,
+          "resource0_hereditary_modulation_gate": 0.0
+        },
+        {
+          "entity_id": 99,
+          "generation": 3,
+          "hereditary_readout_vector_sha256": "25fd83016530c32d2d100cb0d1aaf95e569a04e8bcf1993e1555c00958b10690",
+          "lineage_subject_id": 1000000057,
+          "population_index": 15,
+          "resource0_hereditary_modulation_gate": 5.188060283660889
+        },
+        {
+          "entity_id": 101,
+          "generation": 2,
+          "hereditary_readout_vector_sha256": "4a601cfd5e66d5fe2da7f2fe2abf2c16435f875aa7197288b529c3c079392df1",
+          "lineage_subject_id": 1000000065,
+          "population_index": 16,
+          "resource0_hereditary_modulation_gate": 0.0
+        },
+        {
+          "entity_id": 102,
+          "generation": 3,
+          "hereditary_readout_vector_sha256": "e699367074f13c2a12f3e1d49b329c2cdc91807e050b24a049e6c68f70dc7c6d",
+          "lineage_subject_id": 1000000065,
+          "population_index": 17,
+          "resource0_hereditary_modulation_gate": 0.0
+        },
+        {
+          "entity_id": 105,
+          "generation": 2,
+          "hereditary_readout_vector_sha256": "80e21632a271cf745eaf331a088b7c70ca067643b8e8b7b7013fcf004dba0611",
+          "lineage_subject_id": 1000000089,
+          "population_index": 18,
+          "resource0_hereditary_modulation_gate": 12.0
+        }
+      ],
+      "original_physical_seed": 1428694842,
+      "selection_seed": 1895041237
+    },
+    {
+      "final_population": [
+        {
+          "entity_id": 56,
+          "generation": 1,
+          "hereditary_readout_vector_sha256": "98ab4052976d2fb5834553d6c1fa16ac77d2c5993cca7cd66625fcc1766424d5",
+          "lineage_subject_id": 1000000021,
+          "population_index": 0,
+          "resource0_hereditary_modulation_gate": 9.52685832977295
+        },
+        {
+          "entity_id": 62,
+          "generation": 1,
+          "hereditary_readout_vector_sha256": "bd89a58de50a5e37b4e750c17ecc828644126cbb168bee24c0094d5fd8022dff",
+          "lineage_subject_id": 1000000081,
+          "population_index": 1,
+          "resource0_hereditary_modulation_gate": 0.0
+        },
+        {
+          "entity_id": 63,
+          "generation": 1,
+          "hereditary_readout_vector_sha256": "b43bf49dbfff1e46a675057fb532218e4d5cfa14a53b3c94aefb75983fd956ad",
+          "lineage_subject_id": 1000000019,
+          "population_index": 2,
+          "resource0_hereditary_modulation_gate": 12.0
+        },
+        {
+          "entity_id": 64,
+          "generation": 1,
+          "hereditary_readout_vector_sha256": "b43bf49dbfff1e46a675057fb532218e4d5cfa14a53b3c94aefb75983fd956ad",
+          "lineage_subject_id": 1000000067,
+          "population_index": 3,
+          "resource0_hereditary_modulation_gate": 12.0
+        },
+        {
+          "entity_id": 72,
+          "generation": 1,
+          "hereditary_readout_vector_sha256": "07ec91d96952957e8958177b72107284e88ed0cfb429cb85fec2be74742c4948",
+          "lineage_subject_id": 1000000037,
+          "population_index": 4,
+          "resource0_hereditary_modulation_gate": 0.0
+        },
+        {
+          "entity_id": 73,
+          "generation": 1,
+          "hereditary_readout_vector_sha256": "bd89a58de50a5e37b4e750c17ecc828644126cbb168bee24c0094d5fd8022dff",
+          "lineage_subject_id": 1000000069,
+          "population_index": 5,
+          "resource0_hereditary_modulation_gate": 0.0
+        },
+        {
+          "entity_id": 75,
+          "generation": 1,
+          "hereditary_readout_vector_sha256": "6f77ac43bcf03b878537e06c1d3c96eca70d0b7af9f643f9c49f00a0163eb93a",
+          "lineage_subject_id": 1000000093,
+          "population_index": 6,
+          "resource0_hereditary_modulation_gate": 5.896738529205322
+        },
+        {
+          "entity_id": 77,
+          "generation": 1,
+          "hereditary_readout_vector_sha256": "8749272494f7f4d910c3e929104f3032346fa7b8dff525956765b184fb4522fe",
+          "lineage_subject_id": 1000000043,
+          "population_index": 7,
+          "resource0_hereditary_modulation_gate": 10.630645751953125
+        },
+        {
+          "entity_id": 78,
+          "generation": 1,
+          "hereditary_readout_vector_sha256": "6ba25b74a8e1102aeb58e98056139cdf843cae62370a0f69218dc5502069e67c",
+          "lineage_subject_id": 1000000029,
+          "population_index": 8,
+          "resource0_hereditary_modulation_gate": 0.0
+        },
+        {
+          "entity_id": 79,
+          "generation": 1,
+          "hereditary_readout_vector_sha256": "b43bf49dbfff1e46a675057fb532218e4d5cfa14a53b3c94aefb75983fd956ad",
+          "lineage_subject_id": 1000000011,
+          "population_index": 9,
+          "resource0_hereditary_modulation_gate": 12.0
+        },
+        {
+          "entity_id": 83,
+          "generation": 1,
+          "hereditary_readout_vector_sha256": "b43bf49dbfff1e46a675057fb532218e4d5cfa14a53b3c94aefb75983fd956ad",
+          "lineage_subject_id": 1000000075,
+          "population_index": 10,
+          "resource0_hereditary_modulation_gate": 12.0
+        },
+        {
+          "entity_id": 88,
+          "generation": 2,
+          "hereditary_readout_vector_sha256": "bd89a58de50a5e37b4e750c17ecc828644126cbb168bee24c0094d5fd8022dff",
+          "lineage_subject_id": 1000000081,
+          "population_index": 11,
+          "resource0_hereditary_modulation_gate": 0.0
+        },
+        {
+          "entity_id": 90,
+          "generation": 1,
+          "hereditary_readout_vector_sha256": "a7c50123df6d8c304b9d9b2d5f17501b73e26682e8cd1fb55b35bb8c80d6ffb6",
+          "lineage_subject_id": 1000000091,
+          "population_index": 12,
+          "resource0_hereditary_modulation_gate": 2.748094081878662
+        },
+        {
+          "entity_id": 93,
+          "generation": 2,
+          "hereditary_readout_vector_sha256": "174374e81ed810eb4c19e30b7688edc8245031d293aec94897bd470433874e14",
+          "lineage_subject_id": 1000000095,
+          "population_index": 13,
+          "resource0_hereditary_modulation_gate": 6.541104793548584
+        },
+        {
+          "entity_id": 97,
+          "generation": 2,
+          "hereditary_readout_vector_sha256": "b43bf49dbfff1e46a675057fb532218e4d5cfa14a53b3c94aefb75983fd956ad",
+          "lineage_subject_id": 1000000067,
+          "population_index": 14,
+          "resource0_hereditary_modulation_gate": 12.0
+        },
+        {
+          "entity_id": 100,
+          "generation": 2,
+          "hereditary_readout_vector_sha256": "a028f52ff3b1234d02e7ddfb030e80c46182f2b38340c0d56eb98733a37d6fd2",
+          "lineage_subject_id": 1000000019,
+          "population_index": 15,
+          "resource0_hereditary_modulation_gate": 12.0
+        },
+        {
+          "entity_id": 101,
+          "generation": 2,
+          "hereditary_readout_vector_sha256": "6f77ac43bcf03b878537e06c1d3c96eca70d0b7af9f643f9c49f00a0163eb93a",
+          "lineage_subject_id": 1000000093,
+          "population_index": 16,
+          "resource0_hereditary_modulation_gate": 5.896738529205322
+        },
+        {
+          "entity_id": 102,
+          "generation": 2,
+          "hereditary_readout_vector_sha256": "b43bf49dbfff1e46a675057fb532218e4d5cfa14a53b3c94aefb75983fd956ad",
+          "lineage_subject_id": 1000000043,
+          "population_index": 17,
+          "resource0_hereditary_modulation_gate": 12.0
+        },
+        {
+          "entity_id": 103,
+          "generation": 2,
+          "hereditary_readout_vector_sha256": "f0f9fd66f7454101c83f284d439cfb6f05e4b24c0b30e3aab7ec3a3398946447",
+          "lineage_subject_id": 1000000043,
+          "population_index": 18,
+          "resource0_hereditary_modulation_gate": 10.630645751953125
+        }
+      ],
+      "original_physical_seed": 979827024,
+      "selection_seed": 768908770
+    },
+    {
+      "final_population": [
+        {
+          "entity_id": 50,
+          "generation": 1,
+          "hereditary_readout_vector_sha256": "b43bf49dbfff1e46a675057fb532218e4d5cfa14a53b3c94aefb75983fd956ad",
+          "lineage_subject_id": 1000000027,
+          "population_index": 0,
+          "resource0_hereditary_modulation_gate": 12.0
+        },
+        {
+          "entity_id": 56,
+          "generation": 1,
+          "hereditary_readout_vector_sha256": "e901fabc6bb1994653dff15f78913a8d4aaeab786167133745117e0117f9b655",
+          "lineage_subject_id": 1000000009,
+          "population_index": 1,
+          "resource0_hereditary_modulation_gate": 0.0
+        },
+        {
+          "entity_id": 58,
+          "generation": 1,
+          "hereditary_readout_vector_sha256": "bc25ebe7d37efa614792b3d9038c993b57b1426b784f851f2fe88317b01d44b2",
+          "lineage_subject_id": 1000000011,
+          "population_index": 2,
+          "resource0_hereditary_modulation_gate": 6.571986675262451
+        },
+        {
+          "entity_id": 62,
+          "generation": 1,
+          "hereditary_readout_vector_sha256": "c37ad2831ba8a42c56b9a3794c68e7eb7e928c94a28f1b1f79354237561a0ca6",
+          "lineage_subject_id": 1000000031,
+          "population_index": 3,
+          "resource0_hereditary_modulation_gate": 0.43399617075920105
+        },
+        {
+          "entity_id": 63,
+          "generation": 1,
+          "hereditary_readout_vector_sha256": "3a30b139c2e5e68445ddd33555d337d5c6584683bd8b44d667c4743004d0e3e5",
+          "lineage_subject_id": 1000000071,
+          "population_index": 4,
+          "resource0_hereditary_modulation_gate": 0.0
+        },
+        {
+          "entity_id": 64,
+          "generation": 1,
+          "hereditary_readout_vector_sha256": "b43bf49dbfff1e46a675057fb532218e4d5cfa14a53b3c94aefb75983fd956ad",
+          "lineage_subject_id": 1000000007,
+          "population_index": 5,
+          "resource0_hereditary_modulation_gate": 12.0
+        },
+        {
+          "entity_id": 72,
+          "generation": 1,
+          "hereditary_readout_vector_sha256": "7032882a041edd9ccd3e6dccc307b157f097f5947f4de4f18ce2d97ec8d4a83d",
+          "lineage_subject_id": 1000000055,
+          "population_index": 6,
+          "resource0_hereditary_modulation_gate": 2.2517778873443604
+        },
+        {
+          "entity_id": 81,
+          "generation": 1,
+          "hereditary_readout_vector_sha256": "cbb8f1b197aa51e4c94656522b8c9dfe314e2ced2cb743206365e3375757533e",
+          "lineage_subject_id": 1000000073,
+          "population_index": 7,
+          "resource0_hereditary_modulation_gate": 0.0
+        },
+        {
+          "entity_id": 85,
+          "generation": 1,
+          "hereditary_readout_vector_sha256": "f1654ea83b06e5f0f679dcee4b1819f1549a97ee872884a44623e879b3be5e3c",
+          "lineage_subject_id": 1000000059,
+          "population_index": 8,
+          "resource0_hereditary_modulation_gate": 5.431468963623047
+        },
+        {
+          "entity_id": 90,
+          "generation": 2,
+          "hereditary_readout_vector_sha256": "23efacca98080b00cc8bff839bd2e36d908a643f3e89f8c1d73ef958e2ecfe8f",
+          "lineage_subject_id": 1000000065,
+          "population_index": 9,
+          "resource0_hereditary_modulation_gate": 0.0
+        },
+        {
+          "entity_id": 91,
+          "generation": 2,
+          "hereditary_readout_vector_sha256": "bd89a58de50a5e37b4e750c17ecc828644126cbb168bee24c0094d5fd8022dff",
+          "lineage_subject_id": 1000000073,
+          "population_index": 10,
+          "resource0_hereditary_modulation_gate": 0.0
+        },
+        {
+          "entity_id": 93,
+          "generation": 2,
+          "hereditary_readout_vector_sha256": "3a30b139c2e5e68445ddd33555d337d5c6584683bd8b44d667c4743004d0e3e5",
+          "lineage_subject_id": 1000000071,
+          "population_index": 11,
+          "resource0_hereditary_modulation_gate": 0.0
+        },
+        {
+          "entity_id": 95,
+          "generation": 2,
+          "hereditary_readout_vector_sha256": "6c1689aee0c802de4050c2301406a15ec173c8166d36142bafcc7ef3e2bfaa29",
+          "lineage_subject_id": 1000000071,
+          "population_index": 12,
+          "resource0_hereditary_modulation_gate": 0.0
+        },
+        {
+          "entity_id": 99,
+          "generation": 3,
+          "hereditary_readout_vector_sha256": "0872eae3c094b6ececdaf95ed71c684dc77cc6d41dbcec0ea29bb843e2147a43",
+          "lineage_subject_id": 1000000073,
+          "population_index": 13,
+          "resource0_hereditary_modulation_gate": 0.0
+        },
+        {
+          "entity_id": 100,
+          "generation": 2,
+          "hereditary_readout_vector_sha256": "563bf29ef8a1af7ac54068f6d27101c876a1e7168f5f8c4029804b315c775186",
+          "lineage_subject_id": 1000000009,
+          "population_index": 14,
+          "resource0_hereditary_modulation_gate": 0.0
+        },
+        {
+          "entity_id": 101,
+          "generation": 2,
+          "hereditary_readout_vector_sha256": "e901fabc6bb1994653dff15f78913a8d4aaeab786167133745117e0117f9b655",
+          "lineage_subject_id": 1000000009,
+          "population_index": 15,
+          "resource0_hereditary_modulation_gate": 0.0
+        },
+        {
+          "entity_id": 102,
+          "generation": 3,
+          "hereditary_readout_vector_sha256": "563bf29ef8a1af7ac54068f6d27101c876a1e7168f5f8c4029804b315c775186",
+          "lineage_subject_id": 1000000009,
+          "population_index": 16,
+          "resource0_hereditary_modulation_gate": 0.0
+        },
+        {
+          "entity_id": 104,
+          "generation": 4,
+          "hereditary_readout_vector_sha256": "0872eae3c094b6ececdaf95ed71c684dc77cc6d41dbcec0ea29bb843e2147a43",
+          "lineage_subject_id": 1000000073,
+          "population_index": 17,
+          "resource0_hereditary_modulation_gate": 0.0
+        },
+        {
+          "entity_id": 105,
+          "generation": 3,
+          "hereditary_readout_vector_sha256": "5c50835e302ec8123909b4e0df58b99fae67435a4c98a5b7251f25433fa1eea1",
+          "lineage_subject_id": 1000000009,
+          "population_index": 18,
+          "resource0_hereditary_modulation_gate": 12.0
+        },
+        {
+          "entity_id": 106,
+          "generation": 3,
+          "hereditary_readout_vector_sha256": "2658c88974a233799181b8f5b77900fff99e6a61bf04b0e1d32cc92788d0bc22",
+          "lineage_subject_id": 1000000009,
+          "population_index": 19,
+          "resource0_hereditary_modulation_gate": 0.0
+        },
+        {
+          "entity_id": 108,
+          "generation": 4,
+          "hereditary_readout_vector_sha256": "8e9b052a35a7138ae07bccf72ca8660768f6ce1fe77b49b4d928f18ce9496b6d",
+          "lineage_subject_id": 1000000009,
+          "population_index": 20,
+          "resource0_hereditary_modulation_gate": 0.0
+        },
+        {
+          "entity_id": 109,
+          "generation": 2,
+          "hereditary_readout_vector_sha256": "2ad243551ad348b1aae9d5e7b6b368e6f7f16677263281a9a7d9c0aae57a9009",
+          "lineage_subject_id": 1000000031,
+          "population_index": 21,
+          "resource0_hereditary_modulation_gate": 0.43399617075920105
+        },
+        {
+          "entity_id": 110,
+          "generation": 4,
+          "hereditary_readout_vector_sha256": "735de4a577464888309acb0fe19e9b9bf44ff60d8075c4ea3d93e34427e14935",
+          "lineage_subject_id": 1000000073,
+          "population_index": 22,
+          "resource0_hereditary_modulation_gate": 0.0
+        },
+        {
+          "entity_id": 111,
+          "generation": 5,
+          "hereditary_readout_vector_sha256": "68e8123d8e59f029a700419b575196d27d27562ef9f18ace741255a0ca4b5a8d",
+          "lineage_subject_id": 1000000009,
+          "population_index": 23,
+          "resource0_hereditary_modulation_gate": 0.0
+        },
+        {
+          "entity_id": 112,
+          "generation": 4,
+          "hereditary_readout_vector_sha256": "563bf29ef8a1af7ac54068f6d27101c876a1e7168f5f8c4029804b315c775186",
+          "lineage_subject_id": 1000000009,
+          "population_index": 24,
+          "resource0_hereditary_modulation_gate": 0.0
+        },
+        {
+          "entity_id": 113,
+          "generation": 4,
+          "hereditary_readout_vector_sha256": "a5f19551112bd290757cab64b2288be301faef89822832eab95a1aa3d03afaa9",
+          "lineage_subject_id": 1000000009,
+          "population_index": 25,
+          "resource0_hereditary_modulation_gate": 1.4604310989379883
+        },
+        {
+          "entity_id": 114,
+          "generation": 2,
+          "hereditary_readout_vector_sha256": "910df9ac40dba22aa5110b34929e0b68dae94469cf0a3ffc3592cff72a7e6e4a",
+          "lineage_subject_id": 1000000007,
+          "population_index": 26,
+          "resource0_hereditary_modulation_gate": 1.6087464094161987
+        },
+        {
+          "entity_id": 115,
+          "generation": 4,
+          "hereditary_readout_vector_sha256": "b239f35e66f63ad6259be820e422e105c4d459bf2637462a0c19dc528dffb8ca",
+          "lineage_subject_id": 1000000009,
+          "population_index": 27,
+          "resource0_hereditary_modulation_gate": 4.4426093101501465
+        },
+        {
+          "entity_id": 116,
+          "generation": 4,
+          "hereditary_readout_vector_sha256": "eb7c010850edcf20c878d0fdd1806466c9c34abd6d6d06643b4e48c421c030d7",
+          "lineage_subject_id": 1000000009,
+          "population_index": 28,
+          "resource0_hereditary_modulation_gate": 0.0
+        },
+        {
+          "entity_id": 119,
+          "generation": 6,
+          "hereditary_readout_vector_sha256": "cef061e3b616dad8fb47e4c5e841095e7a68dfeeb24a1ffc2b310e16b44643c9",
+          "lineage_subject_id": 1000000009,
+          "population_index": 29,
+          "resource0_hereditary_modulation_gate": 0.0
+        },
+        {
+          "entity_id": 120,
+          "generation": 5,
+          "hereditary_readout_vector_sha256": "b256883e8012c1c531d50f576a48ce0d7041bc05418814556477799cb89c44c8",
+          "lineage_subject_id": 1000000009,
+          "population_index": 30,
+          "resource0_hereditary_modulation_gate": 3.9009296894073486
+        },
+        {
+          "entity_id": 121,
+          "generation": 5,
+          "hereditary_readout_vector_sha256": "53b5e02ed1ac726cae57a04b8e6274d56324ae689ba60dc5f2d30ff04c51078d",
+          "lineage_subject_id": 1000000009,
+          "population_index": 31,
+          "resource0_hereditary_modulation_gate": 1.4604310989379883
+        },
+        {
+          "entity_id": 123,
+          "generation": 4,
+          "hereditary_readout_vector_sha256": "2658c88974a233799181b8f5b77900fff99e6a61bf04b0e1d32cc92788d0bc22",
+          "lineage_subject_id": 1000000009,
+          "population_index": 32,
+          "resource0_hereditary_modulation_gate": 0.0
+        },
+        {
+          "entity_id": 126,
+          "generation": 2,
+          "hereditary_readout_vector_sha256": "e901fabc6bb1994653dff15f78913a8d4aaeab786167133745117e0117f9b655",
+          "lineage_subject_id": 1000000009,
+          "population_index": 33,
+          "resource0_hereditary_modulation_gate": 0.0
+        }
+      ],
+      "original_physical_seed": 1138375991,
+      "selection_seed": 86853763
+    },
+    {
+      "final_population": [
+        {
+          "entity_id": 56,
+          "generation": 1,
+          "hereditary_readout_vector_sha256": "e901fabc6bb1994653dff15f78913a8d4aaeab786167133745117e0117f9b655",
+          "lineage_subject_id": 1000000009,
+          "population_index": 0,
+          "resource0_hereditary_modulation_gate": 0.0
+        },
+        {
+          "entity_id": 61,
+          "generation": 1,
+          "hereditary_readout_vector_sha256": "b43bf49dbfff1e46a675057fb532218e4d5cfa14a53b3c94aefb75983fd956ad",
+          "lineage_subject_id": 1000000017,
+          "population_index": 1,
+          "resource0_hereditary_modulation_gate": 12.0
+        },
+        {
+          "entity_id": 63,
+          "generation": 1,
+          "hereditary_readout_vector_sha256": "ad68a1c36f23ca8646fafff98c35bf270515d87399e71380c1c867a6e9435a7e",
+          "lineage_subject_id": 1000000035,
+          "population_index": 2,
+          "resource0_hereditary_modulation_gate": 1.0913715362548828
+        },
+        {
+          "entity_id": 69,
+          "generation": 1,
+          "hereditary_readout_vector_sha256": "bd89a58de50a5e37b4e750c17ecc828644126cbb168bee24c0094d5fd8022dff",
+          "lineage_subject_id": 1000000045,
+          "population_index": 3,
+          "resource0_hereditary_modulation_gate": 0.0
+        },
+        {
+          "entity_id": 70,
+          "generation": 1,
+          "hereditary_readout_vector_sha256": "5f1db88a6fef30b132e68bab6e0c4955a50e257532777b2e34e942a410e1eff8",
+          "lineage_subject_id": 1000000059,
+          "population_index": 4,
+          "resource0_hereditary_modulation_gate": 0.0
+        },
+        {
+          "entity_id": 78,
+          "generation": 1,
+          "hereditary_readout_vector_sha256": "b43bf49dbfff1e46a675057fb532218e4d5cfa14a53b3c94aefb75983fd956ad",
+          "lineage_subject_id": 1000000001,
+          "population_index": 5,
+          "resource0_hereditary_modulation_gate": 12.0
+        },
+        {
+          "entity_id": 82,
+          "generation": 1,
+          "hereditary_readout_vector_sha256": "bd89a58de50a5e37b4e750c17ecc828644126cbb168bee24c0094d5fd8022dff",
+          "lineage_subject_id": 1000000023,
+          "population_index": 6,
+          "resource0_hereditary_modulation_gate": 0.0
+        },
+        {
+          "entity_id": 83,
+          "generation": 1,
+          "hereditary_readout_vector_sha256": "b43bf49dbfff1e46a675057fb532218e4d5cfa14a53b3c94aefb75983fd956ad",
+          "lineage_subject_id": 1000000075,
+          "population_index": 7,
+          "resource0_hereditary_modulation_gate": 12.0
+        },
+        {
+          "entity_id": 85,
+          "generation": 2,
+          "hereditary_readout_vector_sha256": "5f1db88a6fef30b132e68bab6e0c4955a50e257532777b2e34e942a410e1eff8",
+          "lineage_subject_id": 1000000059,
+          "population_index": 8,
+          "resource0_hereditary_modulation_gate": 0.0
+        },
+        {
+          "entity_id": 86,
+          "generation": 1,
+          "hereditary_readout_vector_sha256": "b43bf49dbfff1e46a675057fb532218e4d5cfa14a53b3c94aefb75983fd956ad",
+          "lineage_subject_id": 1000000013,
+          "population_index": 9,
+          "resource0_hereditary_modulation_gate": 12.0
+        },
+        {
+          "entity_id": 87,
+          "generation": 1,
+          "hereditary_readout_vector_sha256": "a38a992f44425f47412d726e7966fc964b7d1d877bc27020407096508cb75c08",
+          "lineage_subject_id": 1000000049,
+          "population_index": 10,
+          "resource0_hereditary_modulation_gate": 2.697146415710449
+        },
+        {
+          "entity_id": 89,
+          "generation": 2,
+          "hereditary_readout_vector_sha256": "b43bf49dbfff1e46a675057fb532218e4d5cfa14a53b3c94aefb75983fd956ad",
+          "lineage_subject_id": 1000000075,
+          "population_index": 11,
+          "resource0_hereditary_modulation_gate": 12.0
+        },
+        {
+          "entity_id": 90,
+          "generation": 1,
+          "hereditary_readout_vector_sha256": "417e49e1c1f9d980306a95d2638679e719992bb29db1621e6675aa1331b24640",
+          "lineage_subject_id": 1000000029,
+          "population_index": 12,
+          "resource0_hereditary_modulation_gate": 0.0
+        },
+        {
+          "entity_id": 91,
+          "generation": 2,
+          "hereditary_readout_vector_sha256": "07ac1850afc0a286aacc960e51d691af8697918a7659de49d0dcca80422843f7",
+          "lineage_subject_id": 1000000017,
+          "population_index": 13,
+          "resource0_hereditary_modulation_gate": 12.0
+        },
+        {
+          "entity_id": 92,
+          "generation": 2,
+          "hereditary_readout_vector_sha256": "5f1db88a6fef30b132e68bab6e0c4955a50e257532777b2e34e942a410e1eff8",
+          "lineage_subject_id": 1000000059,
+          "population_index": 14,
+          "resource0_hereditary_modulation_gate": 0.0
+        },
+        {
+          "entity_id": 93,
+          "generation": 3,
+          "hereditary_readout_vector_sha256": "2353c2022c7e3356687766e3f35063240b610c60d95703adb2912b8a8b7ece60",
+          "lineage_subject_id": 1000000059,
+          "population_index": 15,
+          "resource0_hereditary_modulation_gate": 3.8492228984832764
+        },
+        {
+          "entity_id": 94,
+          "generation": 3,
+          "hereditary_readout_vector_sha256": "bd89a58de50a5e37b4e750c17ecc828644126cbb168bee24c0094d5fd8022dff",
+          "lineage_subject_id": 1000000059,
+          "population_index": 16,
+          "resource0_hereditary_modulation_gate": 0.0
+        },
+        {
+          "entity_id": 98,
+          "generation": 2,
+          "hereditary_readout_vector_sha256": "5f1db88a6fef30b132e68bab6e0c4955a50e257532777b2e34e942a410e1eff8",
+          "lineage_subject_id": 1000000059,
+          "population_index": 17,
+          "resource0_hereditary_modulation_gate": 0.0
+        },
+        {
+          "entity_id": 99,
+          "generation": 2,
+          "hereditary_readout_vector_sha256": "5f1db88a6fef30b132e68bab6e0c4955a50e257532777b2e34e942a410e1eff8",
+          "lineage_subject_id": 1000000059,
+          "population_index": 18,
+          "resource0_hereditary_modulation_gate": 0.0
+        },
+        {
+          "entity_id": 101,
+          "generation": 2,
+          "hereditary_readout_vector_sha256": "fe6162acb02fdb880a6940df7b4f1415afbd8dffa3e7a4c6f7b12974079b06d1",
+          "lineage_subject_id": 1000000059,
+          "population_index": 19,
+          "resource0_hereditary_modulation_gate": 0.0
+        },
+        {
+          "entity_id": 104,
+          "generation": 2,
+          "hereditary_readout_vector_sha256": "d5be4ce19b194ea45865d2c083e07fe4ca73402f2e2da5eeec83c26679e10767",
+          "lineage_subject_id": 1000000001,
+          "population_index": 20,
+          "resource0_hereditary_modulation_gate": 12.0
+        },
+        {
+          "entity_id": 105,
+          "generation": 2,
+          "hereditary_readout_vector_sha256": "bc79205bfaf499746da6235de234b75184542ff60b87953e1b0ea7572c4e3c34",
+          "lineage_subject_id": 1000000045,
+          "population_index": 21,
+          "resource0_hereditary_modulation_gate": 0.0
+        },
+        {
+          "entity_id": 106,
+          "generation": 4,
+          "hereditary_readout_vector_sha256": "bd89a58de50a5e37b4e750c17ecc828644126cbb168bee24c0094d5fd8022dff",
+          "lineage_subject_id": 1000000059,
+          "population_index": 22,
+          "resource0_hereditary_modulation_gate": 0.0
+        },
+        {
+          "entity_id": 108,
+          "generation": 2,
+          "hereditary_readout_vector_sha256": "c9fe86764bf169edb7436b9597937c1234c68f1b824d47d568a31e7485720c4f",
+          "lineage_subject_id": 1000000045,
+          "population_index": 23,
+          "resource0_hereditary_modulation_gate": 0.0
+        },
+        {
+          "entity_id": 109,
+          "generation": 2,
+          "hereditary_readout_vector_sha256": "13632b8959a810d2b34254ed6f1a12c0f1a3460e42db33a22fb719c56d7b47b4",
+          "lineage_subject_id": 1000000045,
+          "population_index": 24,
+          "resource0_hereditary_modulation_gate": 0.0
+        },
+        {
+          "entity_id": 110,
+          "generation": 3,
+          "hereditary_readout_vector_sha256": "86f3780ce28c42abcab34d15d594331cb1d1ef097b9f006842609fd599af4394",
+          "lineage_subject_id": 1000000059,
+          "population_index": 25,
+          "resource0_hereditary_modulation_gate": 0.0
+        },
+        {
+          "entity_id": 111,
+          "generation": 4,
+          "hereditary_readout_vector_sha256": "9713b3a4c3100ce98fc2b30d4d5e6f9a1e24d96aba44a9b5eff4ea53cd569e10",
+          "lineage_subject_id": 1000000059,
+          "population_index": 26,
+          "resource0_hereditary_modulation_gate": 0.0
+        },
+        {
+          "entity_id": 114,
+          "generation": 5,
+          "hereditary_readout_vector_sha256": "02c0f8270e1ca21b2b0a6d984358f91d03e51311493e96d5d59820bccbb77492",
+          "lineage_subject_id": 1000000059,
+          "population_index": 27,
+          "resource0_hereditary_modulation_gate": 0.0
+        },
+        {
+          "entity_id": 115,
+          "generation": 5,
+          "hereditary_readout_vector_sha256": "e7c4bf71dafd91fe46f673c2c4983f104fad262f71eaef0ab645569872cd6952",
+          "lineage_subject_id": 1000000059,
+          "population_index": 28,
+          "resource0_hereditary_modulation_gate": -12.0
+        }
+      ],
+      "original_physical_seed": 1981104224,
+      "selection_seed": 1235022386
+    },
+    {
+      "final_population": [
+        {
+          "entity_id": 54,
+          "generation": 1,
+          "hereditary_readout_vector_sha256": "58dcfa8ea68ebee253f043ff06492cfe5d089c6bd11f7a78805142ccbe11c57d",
+          "lineage_subject_id": 1000000065,
+          "population_index": 0,
+          "resource0_hereditary_modulation_gate": 0.0
+        },
+        {
+          "entity_id": 61,
+          "generation": 1,
+          "hereditary_readout_vector_sha256": "b43bf49dbfff1e46a675057fb532218e4d5cfa14a53b3c94aefb75983fd956ad",
+          "lineage_subject_id": 1000000003,
+          "population_index": 1,
+          "resource0_hereditary_modulation_gate": 12.0
+        },
+        {
+          "entity_id": 62,
+          "generation": 1,
+          "hereditary_readout_vector_sha256": "bd89a58de50a5e37b4e750c17ecc828644126cbb168bee24c0094d5fd8022dff",
+          "lineage_subject_id": 1000000019,
+          "population_index": 2,
+          "resource0_hereditary_modulation_gate": 0.0
+        },
+        {
+          "entity_id": 64,
+          "generation": 1,
+          "hereditary_readout_vector_sha256": "bd89a58de50a5e37b4e750c17ecc828644126cbb168bee24c0094d5fd8022dff",
+          "lineage_subject_id": 1000000017,
+          "population_index": 3,
+          "resource0_hereditary_modulation_gate": 0.0
+        },
+        {
+          "entity_id": 70,
+          "generation": 1,
+          "hereditary_readout_vector_sha256": "15726dc5016a9d9584c62511b23a264c4246532bed2a246ddc3386be7318a0f9",
+          "lineage_subject_id": 1000000049,
+          "population_index": 4,
+          "resource0_hereditary_modulation_gate": 0.0
+        },
+        {
+          "entity_id": 78,
+          "generation": 1,
+          "hereditary_readout_vector_sha256": "bd89a58de50a5e37b4e750c17ecc828644126cbb168bee24c0094d5fd8022dff",
+          "lineage_subject_id": 1000000025,
+          "population_index": 5,
+          "resource0_hereditary_modulation_gate": 0.0
+        },
+        {
+          "entity_id": 79,
+          "generation": 1,
+          "hereditary_readout_vector_sha256": "72741b81c28a63ab75be1fa4bdef1792bec9468cbc869f42410c0ec2f11b9512",
+          "lineage_subject_id": 1000000035,
+          "population_index": 6,
+          "resource0_hereditary_modulation_gate": 0.0
+        },
+        {
+          "entity_id": 84,
+          "generation": 1,
+          "hereditary_readout_vector_sha256": "b43bf49dbfff1e46a675057fb532218e4d5cfa14a53b3c94aefb75983fd956ad",
+          "lineage_subject_id": 1000000063,
+          "population_index": 7,
+          "resource0_hereditary_modulation_gate": 12.0
+        },
+        {
+          "entity_id": 86,
+          "generation": 1,
+          "hereditary_readout_vector_sha256": "681015addd70f06cfd1289776815f482c665ac3c5cbbc4af86417605f9189501",
+          "lineage_subject_id": 1000000037,
+          "population_index": 8,
+          "resource0_hereditary_modulation_gate": 3.7471108436584473
+        },
+        {
+          "entity_id": 92,
+          "generation": 2,
+          "hereditary_readout_vector_sha256": "bd89a58de50a5e37b4e750c17ecc828644126cbb168bee24c0094d5fd8022dff",
+          "lineage_subject_id": 1000000017,
+          "population_index": 9,
+          "resource0_hereditary_modulation_gate": 0.0
+        },
+        {
+          "entity_id": 98,
+          "generation": 3,
+          "hereditary_readout_vector_sha256": "17d0ccc2e9bbabe184c0876391acf1b755ed75f258dc500ff48c299180771937",
+          "lineage_subject_id": 1000000017,
+          "population_index": 10,
+          "resource0_hereditary_modulation_gate": 0.0
+        },
+        {
+          "entity_id": 99,
+          "generation": 2,
+          "hereditary_readout_vector_sha256": "2ae3841fdf4297949d96ecfc80ba5f31c75ab7c34db5dd9daf9368be1cd63ff1",
+          "lineage_subject_id": 1000000041,
+          "population_index": 11,
+          "resource0_hereditary_modulation_gate": 11.309799194335938
+        },
+        {
+          "entity_id": 103,
+          "generation": 2,
+          "hereditary_readout_vector_sha256": "bd89a58de50a5e37b4e750c17ecc828644126cbb168bee24c0094d5fd8022dff",
+          "lineage_subject_id": 1000000035,
+          "population_index": 12,
+          "resource0_hereditary_modulation_gate": 0.0
+        },
+        {
+          "entity_id": 104,
+          "generation": 2,
+          "hereditary_readout_vector_sha256": "b43bf49dbfff1e46a675057fb532218e4d5cfa14a53b3c94aefb75983fd956ad",
+          "lineage_subject_id": 1000000063,
+          "population_index": 13,
+          "resource0_hereditary_modulation_gate": 12.0
+        }
+      ],
+      "original_physical_seed": 1009994493,
+      "selection_seed": 575428160
+    }
+  ]
+}

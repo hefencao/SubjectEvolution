@@ -1,0 +1,71 @@
+{
+  "schema": "se-subject-vm-thought-attribution-trace-audit-target-v1",
+  "stage": "ATTR-TRACE-01",
+  "source_capability": "SG-44 bounded controlled-value distributed early/late ThoughtEvent attribution",
+  "seeds": [
+    442549958,
+    916815652,
+    1928668025,
+    448060215,
+    1229198670,
+    656887936,
+    2067587555,
+    1721436047
+  ],
+  "worlds": [
+    "exposure-causal",
+    "defense-causal"
+  ],
+  "recodings": [
+    "rest-contained",
+    "signal-contained"
+  ],
+  "arm": "intact",
+  "training_episodes": 48,
+  "trace_contract": {
+    "subject_path_changed": false,
+    "selector_added": false,
+    "records_action_thought_tick": true,
+    "records_parent_root_tick": true,
+    "records_feedback_event_tick": true,
+    "records_edge_eligibility_before_feedback": true,
+    "records_per_feedback_stage_alignment_delta": true,
+    "arbitrary_history_claim": false
+  },
+  "evidence_class": "POST_FORMAL_OBSERVER_AUDIT",
+  "source_identity": [
+    {
+      "path": "src/se/experiments/subject_vm_thought_attribution_trace_audit_ta01.py",
+      "sha256": "d5ec57ae88e1a22b463e82a6108a2b9a5b1925905fd6b59df81b60b1a98db12b"
+    },
+    {
+      "path": "src/se/experiments/subject_vm_original_thought_attribution_sg38.py",
+      "sha256": "b77df74be4b5871c937d89a14bf9254d2c6f3e06c475b9534959b2ffbddf40d7"
+    },
+    {
+      "path": "src/se/experiments/subject_vm_original_attribution_distributed_boundary_sg44.py",
+      "sha256": "270f837661d10fd9275c1657f7dac4cd35de228bb5aad528f5f23394f1843b99"
+    },
+    {
+      "path": "src/se/subject_vm/thought_event_causal_ancestry.py",
+      "sha256": "0027b6eb2afdb7cfa933823af240ce07ed362aec4a104b12ab1f0c6ffdd2f7b3"
+    },
+    {
+      "path": "protocols/targets/subject_vm_original_attribution_distributed_boundary_sg44_v1.json",
+      "sha256": "28b4cafbf82aacb6fda0c7f46eb87934802024ae271cdc72331a1f007053b8d4"
+    },
+    {
+      "path": "docs/迭代/v0.193_思维链分层归因主实验链路.md",
+      "sha256": "79d71cea0bc61974ffbc736e70d48e4ec283a674ee07e7c1d0d4c0a894059846"
+    },
+    {
+      "path": "studies/d1z_subject_vm_thought_attribution_trace_audit_ta01_v1/run_audit_processes.py",
+      "sha256": "791637065a0625f155c83e162a413f47437b5c685a19c4772ad484d3878357e3"
+    },
+    {
+      "path": "docs/迭代/v0.193_SG57_关闭前最小归因审计与物理种子复现.md",
+      "sha256": "0efd75be939a0427a7fab7b85988b8f7cbc2680b0accae0dbd014207ede1b14e"
+    }
+  ],
+  "canonical_sha256": "e9434bce0d958181c86a95d160b981e6887fdad98e8f5eefd2934394451336d9"
+}
