@@ -26,17 +26,15 @@
     "state/decision_ledger.json",
     "state/evidence_ledger.json"
   ],
-  "active_research_line": "PREDICTION-G0-FIXED-TOPOLOGY-GENERALIZATION",
+  "active_research_line": "PREDICTION-G0-COMPLETE-NEXT-REVIEW",
   "active_task": {
     "id": "PRED-G0",
     "type": "DEVELOPMENT_COMPONENT",
-    "status": "PREREGISTERED_DEVELOPMENT",
-    "purpose": "Run the frozen 8-seed x 4-fold zero-sample fixed-topology feature-conditioned Objective-Fact prediction development assay using only P1 ownership plus existing graph edge learned deltas; keep TOPO-T0 blocked."
+    "status": "COMPLETE_DEVELOPMENT_SUPPORTED",
+    "purpose": "Freeze controlled fixed-topology production feature-conditioned Objective-Fact generalization; require a separate state-first review before any topology experiment."
   },
   "active_experiment_id": "PRED-G0",
-  "next_experiment_ids": [
-    "PRED-G0"
-  ],
+  "next_experiment_ids": [],
   "hard_blocks": [
     "TOPO-T0"
   ],

@@ -154,6 +154,18 @@
         "studies/d1z_subject_vm_prediction_p1_v1/frozen/independent_summary.json"
       ],
       "result": "24/24 frozen records complete; 8/8 seeds satisfy all support conditions. Intact mapped-coordinate error converges below 0.01 ratio, write-cut/port-cut remain exact-null, all Action potentials remain exact-zero, and coordinate identity is preserved."
+    },
+    {
+      "id": "EVID-PRED-G0-DEVELOPMENT",
+      "experiment_id": "PRED-G0",
+      "class": "DEVELOPMENT",
+      "preregistration_commit": "fd2d47097de54a4d09bd7fafd26e96b9e9153859",
+      "artifacts": [
+        "docs/results/PRED_G0_FIXED_TOPOLOGY_FEATURE_GENERALIZATION_DEVELOPMENT.md",
+        "studies/d1z_subject_vm_prediction_g0_feature_generalization_v1/frozen/development_report.json",
+        "studies/d1z_subject_vm_prediction_g0_feature_generalization_v1/frozen/independent_summary.json"
+      ],
+      "result": "32/32 frozen seed/fold cells supported fixed-topology production feature-conditioned Objective-Fact prediction; held-out direct samples were zero, max held-out/weight error was 5.960464477539063e-08, edge-write-cut and feature-cut were exact-null, Action/node/cross-ancestry writes remained exact-zero, and the independent raw-only assessor reported all_gates=true."
     }
   ]
 }
