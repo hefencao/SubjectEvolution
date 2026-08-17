@@ -137,6 +137,17 @@ def target_payload() -> dict[str, Any]:
             "E_task_not_identifiable": "heldout two-Action consequences, feasible-mask cuts, physical node-slot permutation, disabled cut, and exact no-write audit separate candidate identity from copy/order leakage",
         },
         "claim_boundary": "read-only fixed-topology pre-sample neutral feasible-Action consequence surface only; no Action value/comparison, prediction-driven control, planning, topology, selection/evolution, or open-ended generalization",
+        "replacement_audit": {
+            "supersedes_target": "a00292c3f8ded39d49d3436481e58f29c7c7dde3738be509e64d3e173f73b336",
+            "reason": "execution-only serialization repair: first formal invocation produced no valid raw record because one NumPy boolean gate was not JSON serializable",
+            "scientific_parameters_changed": False,
+            "thresholds_changed": False,
+            "contexts_changed": False,
+            "actions_changed": False,
+            "seeds_changed": False,
+            "training_exposure_changed": False,
+            "heldout_exposure_changed": False
+        },
         "formal_evidence": False,
     }
 
@@ -400,9 +411,9 @@ def run_record(*, seed: int, target: dict[str, Any]) -> dict[str, Any]:
     errors = [float(actual[i] - expected[i]) for i in range(2)]
     permuted_actual = permuted_probe["intact_values"][:2]
     gates = {
-        "trained_weights": max(abs(intact_weights[i] - EXPECTED_WEIGHTS[i]) for i in range(4)) <= p.trained_weight_abs_error_max,
-        "heldout_candidate_accuracy": float(np.mean(np.abs(errors))) <= p.heldout_candidate_mae_max and max(abs(x) for x in errors) <= p.heldout_candidate_max_abs_error,
-        "mask_exactness": (
+        "trained_weights": bool(max(abs(intact_weights[i] - EXPECTED_WEIGHTS[i]) for i in range(4)) <= p.trained_weight_abs_error_max),
+        "heldout_candidate_accuracy": bool(float(np.mean(np.abs(errors))) <= p.heldout_candidate_mae_max and max(abs(x) for x in errors) <= p.heldout_candidate_max_abs_error),
+        "mask_exactness": bool((
             abs(probe["a0_only_values"][0] - actual[0]) <= p.active_mask_abs_diff_max
             and abs(probe["a1_only_values"][1] - actual[1]) <= p.active_mask_abs_diff_max
             and all(x == 0.0 for x in probe["a0_only_values"][1:])
@@ -413,12 +424,12 @@ def run_record(*, seed: int, target: dict[str, Any]) -> dict[str, Any]:
             and sum(probe["a0_only_path_count"][1:]) == 0
             and probe["a1_only_path_count"][0] == 0
             and sum(probe["a1_only_path_count"][2:]) == 0
-        ),
-        "slot_permutation_invariant": max(abs(actual[i] - permuted_actual[i]) for i in range(2)) <= p.slot_permutation_abs_diff_max,
-        "read_only": probe["snapshot_before"] == probe["snapshot_after"] and permuted_probe["snapshot_before"] == permuted_probe["snapshot_after"],
-        "no_commit_or_error": not probe["commitment_valid_after"] and not probe["error_valid_after"] and not permuted_probe["commitment_valid_after"] and not permuted_probe["error_valid_after"],
-        "action_isolated": all(x == 0.0 for x in probe["action_potentials"]) and all(x == 0.0 for x in permuted_probe["action_potentials"]),
-        "candidate_disabled_cut": cut_raised,
+        )),
+        "slot_permutation_invariant": bool(max(abs(actual[i] - permuted_actual[i]) for i in range(2)) <= p.slot_permutation_abs_diff_max),
+        "read_only": bool(probe["snapshot_before"] == probe["snapshot_after"] and permuted_probe["snapshot_before"] == permuted_probe["snapshot_after"]),
+        "no_commit_or_error": bool(not probe["commitment_valid_after"] and not probe["error_valid_after"] and not permuted_probe["commitment_valid_after"] and not permuted_probe["error_valid_after"]),
+        "action_isolated": bool(all(x == 0.0 for x in probe["action_potentials"]) and all(x == 0.0 for x in permuted_probe["action_potentials"])),
+        "candidate_disabled_cut": bool(cut_raised),
     }
     record = {
         "schema": RECORD_SCHEMA,

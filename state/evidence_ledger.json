@@ -247,6 +247,16 @@
         "docs/迭代/v0.193_PRED_CF0_采样前中性候选后果投影.md"
       ],
       "result": "Default-disabled read-only feasible-Action x Objective-Fact candidate projection implemented using the existing Action-conditioned prediction signal. No storage/checkpoint arrays or writes were added; exact snapshot no-write tests pass. Scoped compatibility: 78 passed across PRED-CF0/P1/PRED-G0/BIND-G0/PRED-ERR/feedback/policy/checkpoint plus Stage-2 compatibility."
+    },
+    {
+      "id": "EVID-PRED-CF0-FIRST-RUN-INVALID-SERIALIZATION",
+      "experiment_id": "PRED-CF0",
+      "class": "INVALID_DEVELOPMENT_EXECUTION_SERIALIZATION",
+      "preregistration_commit": "73501927c10698e01f7f76ca55e837f9aa72093e",
+      "artifacts": [
+        "docs/results/PRED_CF0_CANDIDATE_PROJECTION_INVALID_SERIALIZATION_RUN.md"
+      ],
+      "result": "First formal invocation under target a00292c3... wrote no valid seed record: record hashing failed because a NumPy boolean gate was not JSON serializable. Run is invalid for qualification; scientific protocol/thresholds/seeds/exposure remain frozen unchanged for replacement."
     }
   ]
 }

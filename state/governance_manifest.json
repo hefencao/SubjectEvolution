@@ -30,8 +30,8 @@
   "active_task": {
     "id": "PRED-CF0",
     "type": "DEVELOPMENT_COMPONENT",
-    "status": "PREREGISTERED_NOT_RUN",
-    "purpose": "PRED-CF0 target a00292c3... is frozen in the worktree but development seeds remain forbidden until the target/state commit completes. Comparison/control and TOPO-T0 remain blocked."
+    "status": "REPLACEMENT_TARGET_REQUIRED_EXECUTION_SERIALIZATION",
+    "purpose": "PRED-CF0 first formal invocation under target a00292c3... is invalid before any raw seed record due execution-only JSON serialization. Freeze a replacement target after serialization-only repair with all scientific parameters/thresholds/seeds/exposure unchanged. Comparison/control and TOPO-T0 remain blocked."
   },
   "active_experiment_id": "PRED-CF0",
   "next_experiment_ids": [],
