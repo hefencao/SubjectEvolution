@@ -225,6 +225,40 @@
         "No topology/selection/evolution or nonlinear/open-ended generalization claim",
         "TOPO-T0 remains blocked pending separate fixed-topology insufficiency observation"
       ]
+    },
+    {
+      "id": "CAP-SG14-GRAPH-OWNED-MULTIFACT-VALUE-READOUT",
+      "status": "FORMAL_QUALIFIED_BOUNDED",
+      "claim": "Neutral-founder graph-owned Objective-Fact readout ownership can be enriched in useful multi-fact directions by ordinary birth mutation + lifetime learning + lifecycle selection in the frozen SG-14 environment.",
+      "source_docs": [
+        "studies/d1z_subject_vm_multifact_value_readout_selection_sg14_v1/final/sg14_assessment.json",
+        "docs/results/THOUGHT_EVENT_RESULTS.md"
+      ],
+      "evidence_ids": [
+        "EVID-SG14-GRAPH-OWNED-VALUE-READOUT"
+      ],
+      "limits": [
+        "Frozen SG-14 environment only",
+        "Controlled-value arms are diagnostic only",
+        "Not a general/context-general value system",
+        "Does not provide candidate counterfactual ingress or Action comparison"
+      ]
+    },
+    {
+      "id": "CAP-SG31-CONTEXT-VALUE-CANDIDATE-SPACE",
+      "status": "FORMAL_QUALIFIED_CANDIDATE_SPACE",
+      "claim": "Ordinary generic Subject Graph edge parameters plus node_modulation_gate can express context-conditioned sign-crossing interpretation of the same Objective-Fact under the frozen SG-31 source-health audit.",
+      "source_docs": [
+        "studies/d1z_subject_vm_context_value_candidate_space_sg31_v1/formal/sg31_formal_assessment.json"
+      ],
+      "evidence_ids": [
+        "EVID-SG31-CONTEXT-VALUE-CANDIDATE-SPACE"
+      ],
+      "limits": [
+        "Candidate-space/evolvability reachability only",
+        "No fitness selection or evolved context-value qualification",
+        "No pre-sample candidate Action comparison or routing"
+      ]
     }
   ]
 }

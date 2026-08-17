@@ -1,0 +1,64 @@
+{
+  "schema": "se-subject-vm-pred-ci0-owner-audit-v1",
+  "stage": "PRED-CI0",
+  "baseline_main": "d4322e71edade82a7a7723e3a0af5f1fd0c52823",
+  "question": "Can the already-qualified graph-owned value/context interpretation substrate consume PRED-CF0 pre-sample candidate Objective-Fact vectors read-only, before any candidate ranking or Action sampling?",
+  "existing_assets": [
+    {
+      "asset": "PRED-CF0 candidate surface",
+      "evidence": "EVID-PRED-CF0-DEVELOPMENT",
+      "owner": "prediction",
+      "supports": "read-only feasible Action x Objective-Fact vectors before sampling",
+      "does_not_support": "graph interpretation, ranking, Action routing"
+    },
+    {
+      "asset": "SG-14 graph-owned multi-fact value readout selection",
+      "artifact": "studies/d1z_subject_vm_multifact_value_readout_selection_sg14_v1/final/sg14_assessment.json",
+      "owner": "Subject Graph node_modulation_gate + ordinary feedback activation",
+      "supports": "graph-owned Objective-Fact sign/dimension interpretation can be formed by ordinary mutation/lifetime learning/lifecycle selection",
+      "does_not_support": "counterfactual candidate ingress or general value system"
+    },
+    {
+      "asset": "SG-31 ordinary context-value candidate-space reachability",
+      "artifact": "studies/d1z_subject_vm_context_value_candidate_space_sg31_v1/formal/sg31_formal_assessment.json",
+      "owner": "ordinary Subject Graph edges + node_modulation_gate",
+      "supports": "same Objective-Fact can receive context-dependent graph-owned interpretation; 8/8 formal candidate-space sources",
+      "does_not_support": "fitness-selected evolved context value or candidate Action comparison"
+    },
+    {
+      "asset": "PRED-ERR-I0 graph feedback/policy consumer",
+      "evidence": "EVID-PRED-ERR-I0-DEVELOPMENT",
+      "owner": "feedback ingress + graph-owned modulation + sampled-policy plasticity",
+      "supports": "settled neutral prediction error can affect later policy through existing owners",
+      "does_not_support": "pre-sample candidate interpretation"
+    }
+  ],
+  "source_findings": {
+    "prediction_candidate_surface_has_graph_ingress": false,
+    "feedback_ingress_semantics_are_settled_event": true,
+    "direct_live_feedback_reuse_for_counterfactual_candidate_is_allowed": false,
+    "signal_projection_is_graph_to_carrier_output_not_ingress": true,
+    "target_projection_is_partner_slot_output_not_candidate_fact_ingress": true,
+    "ordinary_activation_can_compute_graph_owned_modulation_from_objective_fact_coordinates": true,
+    "runtime_clone_can_isolate_candidate_evaluation_state": true,
+    "public_read_only_counterfactual_fact_interpretation_route_exists": false
+  },
+  "mechanism_admission": {
+    "mechanism_kind": "route",
+    "status": "ADMITTED-READ-ONLY-GRAPH-INTERPRETATION-BRIDGE-ONLY",
+    "unexplained_observation_evidence_ids": [
+      "EVID-PRED-CF0-DEVELOPMENT",
+      "EVID-PRED-ERR-I0-DEVELOPMENT",
+      "EVID-SG14-GRAPH-OWNED-VALUE-READOUT",
+      "EVID-SG31-CONTEXT-VALUE-CANDIDATE-SPACE"
+    ],
+    "existing_mechanisms_inadequate_reason": "PRED-CF0 exposes neutral candidate facts and SG-14/SG-31 prove an existing graph-owned interpretation substrate, but no legal route evaluates hypothetical candidate facts through that substrate before sampling. Feeding candidate facts into live settled-event feedback would conflate counterfactuals with realized feedback and can trigger state/plasticity writes. The admitted delta is only an isolated read-only adapter over existing graph computation.",
+    "new_parameter_owner": false,
+    "new_value_scalar": false,
+    "new_comparator": false,
+    "new_action_selector": false,
+    "new_storage_arrays": false,
+    "topology_mutation": false
+  },
+  "conclusion": "Existing value/context computation is not missing. The missing piece is a legal read-only counterfactual Objective-Fact -> graph interpretation route. Admit PRED-CI0 only to return per-candidate graph-owned interpretation signals; do not rank, scalarize Objective-Fact in prediction owner, or route Action."
+}

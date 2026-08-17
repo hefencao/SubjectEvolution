@@ -1,6 +1,6 @@
 {
   "format_version": 1,
-  "active_experiment_id": "PRED-CF0",
+  "active_experiment_id": "PRED-CI0",
   "next_experiment_ids": [],
   "experiments": [
     {
@@ -628,6 +628,70 @@
       "invalid_target_identity": "22a9cf7c01aaa4f4230bb9fc42fbc3bc75e6835c9937dfbd5a1306fafea8321e",
       "result_summary": "Fresh target 8ad34bc6e612578bd37e7e17a2b2da29ac20ccb48f675011b442b14aa537bf87 supported 8/8; independent assessor all_gates=true. max learned-weight error 5.960e-08, heldout candidate error 1.788e-07, slot diff 0; mask/read-only/no-new-lifecycle/Action-isolation/cut/zero-heldout gates all pass. 22a9cf7c remains 0/8 NOT-QUALIFIED; a00292c3 remains execution-invalid.",
       "supersedes_target_identity": "22a9cf7c01aaa4f4230bb9fc42fbc3bc75e6835c9937dfbd5a1306fafea8321e"
+    },
+    {
+      "id": "PRED-CI0",
+      "status": "DESIGN_ADMITTED_IMPLEMENTATION_PENDING",
+      "evidence_class": "DEVELOPMENT",
+      "source_doc": "docs/迭代/v0.193_PRED_CI0_候选后果图内解释桥.md",
+      "purpose": "Test whether the existing graph-owned value/context substrate can read-only interpret PRED-CF0 candidate Objective-Fact vectors before sampling, without ranking or Action routing.",
+      "stop_conditions": [
+        "Stop if a second value/comparator/Q network, designer utility scalar, correct Action label or topology mutation is required.",
+        "Stop if candidate facts must be committed into live settled-event feedback and cause live state/plasticity/eligibility writes.",
+        "Stop if interpretation depends on Action ID rather than candidate facts plus ordinary graph/context parameters.",
+        "Stop if candidate evaluation order changes Action-aligned interpretation.",
+        "Stop if fact-route or graph-owned modulation cuts preserve candidate-specific interpretation.",
+        "Keep ranking/comparison winner and Action routing outside PRED-CI0 even if positive."
+      ],
+      "support_conditions": [
+        "Every feasible candidate is interpreted from the same live snapshot through an isolated graph computation; infeasible candidates are inactive/exact-zero.",
+        "Interpretation responds to candidate Objective-Fact and ordinary context, not Action label.",
+        "Fact-route and node_modulation_gate cuts causally collapse the interpretation signal.",
+        "Action-aligned results are invariant to action-node slot permutation.",
+        "Live storage/prediction/eligibility/learned state remains byte-exact and Action potentials/sampler are untouched.",
+        "No new learned storage/checkpoint arrays or parameter owner are added."
+      ],
+      "discriminates_explanations": [
+        "HYP-PREDCI-A-EXPOSURE",
+        "HYP-PREDCI-B-ROUTE",
+        "HYP-PREDCI-C-VALUE",
+        "HYP-PREDCI-D-SELECTION",
+        "HYP-PREDCI-E-IDENTIFIABILITY"
+      ],
+      "new_mechanism": true,
+      "mechanism_admission": {
+        "mechanism_kind": "route",
+        "status": "ADMITTED-READ-ONLY-GRAPH-INTERPRETATION-BRIDGE-ONLY",
+        "unexplained_observation_evidence_ids": [
+          "EVID-PRED-CF0-DEVELOPMENT",
+          "EVID-PRED-ERR-I0-DEVELOPMENT",
+          "EVID-SG14-GRAPH-OWNED-VALUE-READOUT",
+          "EVID-SG31-CONTEXT-VALUE-CANDIDATE-SPACE"
+        ],
+        "existing_mechanisms_inadequate_reason": "PRED-CF0 exposes neutral candidate facts and SG-14/SG-31 prove an existing graph-owned interpretation substrate, but no legal route evaluates hypothetical candidate facts through that substrate before sampling. Feeding candidate facts into live settled-event feedback would conflate counterfactuals with realized feedback and can trigger state/plasticity writes. The admitted delta is only an isolated read-only adapter over existing graph computation.",
+        "new_parameter_owner": false,
+        "new_value_scalar": false,
+        "new_comparator": false,
+        "new_action_selector": false,
+        "new_storage_arrays": false,
+        "topology_mutation": false
+      },
+      "resource_policy": {
+        "parallel_workers_required": true,
+        "required_worker_flags": [
+          "--max-workers"
+        ]
+      },
+      "evidence_ids": [
+        "EVID-PRED-CF0-DEVELOPMENT",
+        "EVID-PRED-ERR-I0-DEVELOPMENT",
+        "EVID-SG14-GRAPH-OWNED-VALUE-READOUT",
+        "EVID-SG31-CONTEXT-VALUE-CANDIDATE-SPACE",
+        "EVID-PRED-CI0-OWNER-AUDIT"
+      ],
+      "stop_first_enforced": true,
+      "formal_evidence": false,
+      "runbook": "studies/d1z_subject_vm_prediction_candidate_interpretation_pci0_v1/LOCAL_RUN_COMMANDS.md"
     }
   ]
 }
