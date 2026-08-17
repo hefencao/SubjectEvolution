@@ -554,6 +554,16 @@
       "next_experiment_ids": [
         "PRED-SV0"
       ]
+    },
+    {
+      "id": "DEC-PRED-SV0-CLOSE-BOUNDED",
+      "status": "FROZEN",
+      "decision": "Close PRED-SV0 as bounded DEVELOPMENT-SUPPORTED on target 8b4396200c9fa245bee8fbd86fc4702ddad31fd7a629d663c4351dab91c06c64. All eight frozen SG-57 source populations and every final carrier were retained equal-weighted; independent raw assessment supports reciprocal candidate-local selection-consistent Action probability preference without sign-to-Action lookup. This is not a general value system, winner/Q, new selection result, planning or topology claim.",
+      "evidence_ids": [
+        "EVID-SG57-FORMAL",
+        "EVID-PRED-SV0-DEVELOPMENT"
+      ],
+      "next_experiment_ids": []
     }
   ]
 }

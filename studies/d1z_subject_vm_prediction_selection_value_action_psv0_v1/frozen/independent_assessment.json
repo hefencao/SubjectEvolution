@@ -1,0 +1,164 @@
+{
+  "schema": "se-subject-vm-pred-sv0-independent-assessment-v1",
+  "target_sha256": "8b4396200c9fa245bee8fbd86fc4702ddad31fd7a629d663c4351dab91c06c64",
+  "record_count": 8,
+  "failed_seeds": [],
+  "supported_sources": 8,
+  "required_sources": 8,
+  "all_gates": true,
+  "records": [
+    {
+      "seed": 68901,
+      "source_index": 0,
+      "selection_seed": 1402708038,
+      "population_count": 17,
+      "gates": {
+        "fixture_identity_whole_population": true,
+        "per_carrier_selection_sign_interpretation_route": true,
+        "reciprocal_action_recoding": true,
+        "carrier_sign_flip": true,
+        "zero_cut_port_controls": true,
+        "existing_policy_owner_only": true,
+        "source_live_state_exact": true,
+        "source_equal_weight_preference": true
+      },
+      "supported": true,
+      "a0_plus_margin": 0.2931446650194327,
+      "a1_plus_margin": -0.2931446650194327
+    },
+    {
+      "seed": 68902,
+      "source_index": 1,
+      "selection_seed": 1295433292,
+      "population_count": 14,
+      "gates": {
+        "fixture_identity_whole_population": true,
+        "per_carrier_selection_sign_interpretation_route": true,
+        "reciprocal_action_recoding": true,
+        "carrier_sign_flip": true,
+        "zero_cut_port_controls": true,
+        "existing_policy_owner_only": true,
+        "source_live_state_exact": true,
+        "source_equal_weight_preference": true
+      },
+      "supported": true,
+      "a0_plus_margin": 0.6407304821139029,
+      "a1_plus_margin": -0.6407304821139029
+    },
+    {
+      "seed": 68903,
+      "source_index": 2,
+      "selection_seed": 483316320,
+      "population_count": 19,
+      "gates": {
+        "fixture_identity_whole_population": true,
+        "per_carrier_selection_sign_interpretation_route": true,
+        "reciprocal_action_recoding": true,
+        "carrier_sign_flip": true,
+        "zero_cut_port_controls": true,
+        "existing_policy_owner_only": true,
+        "source_live_state_exact": true,
+        "source_equal_weight_preference": true
+      },
+      "supported": true,
+      "a0_plus_margin": 0.3147447982313909,
+      "a1_plus_margin": -0.3147447982313909
+    },
+    {
+      "seed": 68904,
+      "source_index": 3,
+      "selection_seed": 1895041237,
+      "population_count": 19,
+      "gates": {
+        "fixture_identity_whole_population": true,
+        "per_carrier_selection_sign_interpretation_route": true,
+        "reciprocal_action_recoding": true,
+        "carrier_sign_flip": true,
+        "zero_cut_port_controls": true,
+        "existing_policy_owner_only": true,
+        "source_live_state_exact": true,
+        "source_equal_weight_preference": true
+      },
+      "supported": true,
+      "a0_plus_margin": 0.3147447982313909,
+      "a1_plus_margin": -0.3147447982313909
+    },
+    {
+      "seed": 68905,
+      "source_index": 4,
+      "selection_seed": 768908770,
+      "population_count": 19,
+      "gates": {
+        "fixture_identity_whole_population": true,
+        "per_carrier_selection_sign_interpretation_route": true,
+        "reciprocal_action_recoding": true,
+        "carrier_sign_flip": true,
+        "zero_cut_port_controls": true,
+        "existing_policy_owner_only": true,
+        "source_live_state_exact": true,
+        "source_equal_weight_preference": true
+      },
+      "supported": true,
+      "a0_plus_margin": 0.7344045292065788,
+      "a1_plus_margin": -0.7344045292065788
+    },
+    {
+      "seed": 68906,
+      "source_index": 5,
+      "selection_seed": 86853763,
+      "population_count": 34,
+      "gates": {
+        "fixture_identity_whole_population": true,
+        "per_carrier_selection_sign_interpretation_route": true,
+        "reciprocal_action_recoding": true,
+        "carrier_sign_flip": true,
+        "zero_cut_port_controls": true,
+        "existing_policy_owner_only": true,
+        "source_live_state_exact": true,
+        "source_equal_weight_preference": true
+      },
+      "supported": true,
+      "a0_plus_margin": 0.3810880645252625,
+      "a1_plus_margin": -0.3810880645252625
+    },
+    {
+      "seed": 68907,
+      "source_index": 6,
+      "selection_seed": 1235022386,
+      "population_count": 29,
+      "gates": {
+        "fixture_identity_whole_population": true,
+        "per_carrier_selection_sign_interpretation_route": true,
+        "reciprocal_action_recoding": true,
+        "carrier_sign_flip": true,
+        "zero_cut_port_controls": true,
+        "existing_policy_owner_only": true,
+        "source_live_state_exact": true,
+        "source_equal_weight_preference": true
+      },
+      "supported": true,
+      "a0_plus_margin": 0.3093181637791255,
+      "a1_plus_margin": -0.3093181637791255
+    },
+    {
+      "seed": 68908,
+      "source_index": 7,
+      "selection_seed": 575428160,
+      "population_count": 14,
+      "gates": {
+        "fixture_identity_whole_population": true,
+        "per_carrier_selection_sign_interpretation_route": true,
+        "reciprocal_action_recoding": true,
+        "carrier_sign_flip": true,
+        "zero_cut_port_controls": true,
+        "existing_policy_owner_only": true,
+        "source_live_state_exact": true,
+        "source_equal_weight_preference": true
+      },
+      "supported": true,
+      "a0_plus_margin": 0.35596137895216823,
+      "a1_plus_margin": -0.35596137895216823
+    }
+  ],
+  "assessment_sha256": "edac39faeb377225e351f810a8f3421c82626eff1f364819e901fd10f09415fd"
+}

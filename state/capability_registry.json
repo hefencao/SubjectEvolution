@@ -289,6 +289,16 @@
       ],
       "supports": "bounded causal reachability from an existing candidate-relative ordinary graph signal into existing SubjectVM Action residual, ordinary policy distribution and canonical sampler",
       "does_not_support": "winner/ranking/preference/value correctness/reward/utility/Q, autonomous Action selection correctness, planning, evolved routing, topology learning/evolution"
+    },
+    {
+      "id": "CAP-PRED-SV0-SELECTION-DERIVED-VALUE-ACTION-PREFERENCE",
+      "status": "DEVELOPMENT_SUPPORTED_STUDY_ONLY_EXISTING_MECHANISMS",
+      "owner": "Frozen SG-57 whole-population hereditary resource0 modulation-gate sign composed through existing PRED-CI0 graph-owned candidate interpretation, candidate-local ordinary output nodes and ParametricPolicy SubjectVM residual",
+      "evidence_ids": [
+        "EVID-PRED-SV0-DEVELOPMENT"
+      ],
+      "supports": "bounded frozen-resource0 selection-consistent ordinary Action probability preference under reciprocal candidate recoding without study-side sign-to-Action lookup",
+      "does_not_support": "general/context-general value system, intrinsic reward, winner/ranking/Q, autonomous optimal Action correctness, new selection result, planning or topology learning/evolution"
     }
   ]
 }

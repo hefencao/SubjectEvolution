@@ -729,7 +729,7 @@
     },
     {
       "issue_id": "ISSUE-PRED-SV0",
-      "status": "ACTIVE_PREREGISTERED_NOT_RUN",
+      "status": "CLOSED_DEVELOPMENT_SUPPORTED_BOUNDED_RESOURCE0",
       "question": "Can frozen SG-57 selection-derived resource0 value semantics make existing candidate-local Action routing selection-consistent without a study-side sign-to-Action mapping?",
       "competing_explanations": [
         {
@@ -741,37 +741,31 @@
             "EVID-SG57-FORMAL",
             "EVID-PRED-CI0-DEVELOPMENT"
           ],
-          "next_experiment_ids": [
-            "PRED-SV0"
-          ]
+          "next_experiment_ids": []
         },
         {
           "id": "HYP-PREDSV-B-OWNER",
           "class": "B_owner_missing",
-          "status": "DISFAVORED_NEW_OWNER_NOT_JUSTIFIED",
+          "status": "DISFAVORED_EXISTING_OWNERS_COMPOSE",
           "statement": "Selection-derived resource0 modulation, candidate interpretation and Action output route already exist; test study-only composition before any new owner.",
           "evidence_ids": [
             "EVID-SG57-FORMAL",
             "EVID-PRED-CI0-DEVELOPMENT",
             "EVID-PRED-AR0-DEVELOPMENT"
           ],
-          "next_experiment_ids": [
-            "PRED-SV0"
-          ]
+          "next_experiment_ids": []
         },
         {
           "id": "HYP-PREDSV-C-VALUE",
           "class": "C_value_system_absent",
-          "status": "BOUNDED_RESOURCE0_SEMANTICS_ONLY",
+          "status": "BOUNDED_SG57_RESOURCE0_SUPPORTED_ONLY",
           "statement": "A general context-value system is not qualified, but SG-57 formally qualifies bounded whole-population hereditary resource0 sign composition. Restrict the claim to that coordinate.",
           "evidence_ids": [
             "EVID-SG57-FORMAL",
             "EVID-SG14-GRAPH-OWNED-VALUE-READOUT",
             "EVID-SG31-CONTEXT-VALUE-CANDIDATE-SPACE"
           ],
-          "next_experiment_ids": [
-            "PRED-SV0"
-          ]
+          "next_experiment_ids": []
         },
         {
           "id": "HYP-PREDSV-D-SELECTION",
@@ -782,21 +776,17 @@
             "EVID-SG57-FORMAL",
             "EVID-SG57-PSR-01C"
           ],
-          "next_experiment_ids": [
-            "PRED-SV0"
-          ]
+          "next_experiment_ids": []
         },
         {
           "id": "HYP-PREDSV-E-IDENTIFIABILITY",
           "class": "E_task_not_identifiable",
-          "status": "ACTIVE_RECIPROCAL_RECODING_CONTROLS",
+          "status": "CONTROLLED_BY_RECIPROCAL_RECODING_WHOLE_POPULATION",
           "statement": "Hard-coded Action identity can mimic correctness; reciprocal Action recoding, all-carrier aggregation, zero/sign-flip controls, candidate-local ports and paired policy state must isolate value semantics from Action labels.",
           "evidence_ids": [
             "EVID-PRED-AR0-DEVELOPMENT"
           ],
-          "next_experiment_ids": [
-            "PRED-SV0"
-          ]
+          "next_experiment_ids": []
         }
       ]
     }
