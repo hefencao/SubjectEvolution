@@ -1,0 +1,107 @@
+{
+  "schema": "se-subject-vm-pred-sv3-development-report-v1",
+  "target_sha256": "8d977ef321d51cea31861d17b6c3bf880926a28cfbc0e7cebf1cbd81c2e15cd1",
+  "record_count": 8,
+  "supported_sources": 8,
+  "required_sources": 8,
+  "all_supported": true,
+  "sources": [
+    {
+      "seed": 69201,
+      "source_index": 0,
+      "heldout_context": [
+        -1.0,
+        -1.0
+      ],
+      "heldout_base_value": -1.0,
+      "population_count": 17,
+      "supported": true,
+      "record_sha256": "4d1380c7a8be4af2c50a8e2e3b9a15cc7849b6dfd6a48d5dfbd5deef72f8e43b"
+    },
+    {
+      "seed": 69202,
+      "source_index": 1,
+      "heldout_context": [
+        -1.0,
+        1.0
+      ],
+      "heldout_base_value": -0.5,
+      "population_count": 14,
+      "supported": true,
+      "record_sha256": "ac203b5c57479d60653690055f52dbfcf34ab76928054eeef5e68ee7176bc98c"
+    },
+    {
+      "seed": 69203,
+      "source_index": 2,
+      "heldout_context": [
+        1.0,
+        -1.0
+      ],
+      "heldout_base_value": 0.5,
+      "population_count": 19,
+      "supported": true,
+      "record_sha256": "19d7280c3a2ec9d95008a7f1e17c66bb2188acd4ed92d246417a1289d443b383"
+    },
+    {
+      "seed": 69204,
+      "source_index": 3,
+      "heldout_context": [
+        1.0,
+        1.0
+      ],
+      "heldout_base_value": 1.0,
+      "population_count": 19,
+      "supported": true,
+      "record_sha256": "57d18b22f6284f0ca001d6a9de2782abde35b68e060a1f63c734757ab16844b2"
+    },
+    {
+      "seed": 69205,
+      "source_index": 4,
+      "heldout_context": [
+        -1.0,
+        -1.0
+      ],
+      "heldout_base_value": -1.0,
+      "population_count": 19,
+      "supported": true,
+      "record_sha256": "082b2cca79cb8e317d5c9c2ac626ebd9af4342f04bb9d6c9aef4902fb044a046"
+    },
+    {
+      "seed": 69206,
+      "source_index": 5,
+      "heldout_context": [
+        -1.0,
+        1.0
+      ],
+      "heldout_base_value": -0.5,
+      "population_count": 34,
+      "supported": true,
+      "record_sha256": "9bd1c166553ced2ef34299019a19a0ce08543b782bc3cde378c346ca0b01c07e"
+    },
+    {
+      "seed": 69207,
+      "source_index": 6,
+      "heldout_context": [
+        1.0,
+        -1.0
+      ],
+      "heldout_base_value": 0.5,
+      "population_count": 29,
+      "supported": true,
+      "record_sha256": "f5f759da005b3cacfadb02f9f61e06626cebbfd8f4f496cc343c3d10df250444"
+    },
+    {
+      "seed": 69208,
+      "source_index": 7,
+      "heldout_context": [
+        1.0,
+        1.0
+      ],
+      "heldout_base_value": 1.0,
+      "population_count": 14,
+      "supported": true,
+      "record_sha256": "f1fea6c507145673108ce10140ac3272b28f1a21429fd97700843cb7f124c9e0"
+    }
+  ],
+  "report_sha256": "3fd6862606549d6748279c1ce3cf28edb2b4b80c970e68a5119d6076c76d17ed"
+}

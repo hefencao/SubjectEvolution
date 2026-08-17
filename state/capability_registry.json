@@ -319,6 +319,16 @@
       ],
       "supports": "bounded action-specific linear feature generalization at zero-sample nonzero held-out contexts -> frozen resource0 selection-derived value -> context-dependent ordinary Action probability preference",
       "does_not_support": "nonlinear/open-ended generalization, general context-value semantics or behavioral correctness, intrinsic reward, winner/ranking/Q, new selection/evolution, planning or topology learning/evolution"
+    },
+    {
+      "id": "CAP-PRED-SV3-CONTEXT-SAMPLER-MANIFESTATION",
+      "status": "DEVELOPMENT_SUPPORTED_STUDY_ONLY_EXISTING_SAMPLER",
+      "owner": "Frozen PRED-SV2 SubjectVM Action potentials consumed by existing ParametricPolicy counter-based categorical sampler",
+      "evidence_ids": [
+        "EVID-PRED-SV3-DEVELOPMENT"
+      ],
+      "supports": "bounded context-dependent learned-value Action-potential -> ordinary eight-Action categorical sampled manifestation under fresh paired draws",
+      "does_not_support": "physical outcome correctness, general behavioral correctness/value, winner/Q, new selection/evolution, planning, nonlinear/open-ended generalization or topology"
     }
   ]
 }
