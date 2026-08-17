@@ -1,0 +1,53 @@
+{
+  "schema": "se-ta01-independent-raw-only-summary-v1",
+  "record_count": 32,
+  "episode_count": 1536,
+  "routed_episode_count": 381,
+  "causal_action_thought_lag_histogram": {
+    "1": 768,
+    "2": 768
+  },
+  "noncausal_action_thought_lag_histogram": {
+    "0": 768,
+    "3": 768
+  },
+  "causal_root_thought_lag_histogram": {
+    "2": 768,
+    "3": 768
+  },
+  "noncausal_root_thought_lag_histogram": {
+    "1": 768,
+    "4": 768
+  },
+  "incremental_signed": {
+    "causal_sum": 12.94493180513382,
+    "noncausal_sum": 1.3000153554603457,
+    "causal_signed_share_of_net_positive": 0.9087384922664661
+  },
+  "incremental_absolute": {
+    "causal_abs_sum": 19.262517757131718,
+    "noncausal_abs_sum": 22.32582044659648,
+    "causal_abs_share": 0.46317113376280383
+  },
+  "episode_direction": {
+    "causal_gt_noncausal": 251,
+    "nonzero_routed": 381,
+    "fraction": 0.6587926509186351
+  },
+  "record_level": {
+    "causal_physical_gt_noncausal": 32,
+    "records": 32,
+    "mean_causal_physical_gain": 0.46875,
+    "mean_noncausal_physical_gain": 0.061197916666666685,
+    "causal_edge_gt_noncausal": 32,
+    "mean_causal_edge_alignment": 0.40452911891043186,
+    "mean_noncausal_edge_alignment": 0.040625479858135805
+  },
+  "claim_boundary": {
+    "observer_only": true,
+    "two_locus_only": true,
+    "not_accuracy_percentage": true,
+    "arbitrary_history_not_measured": true,
+    "knowledge_vs_feedback_not_measured": true
+  }
+}

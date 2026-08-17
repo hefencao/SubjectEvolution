@@ -24,11 +24,13 @@
         "docs/results/SG44_DISTRIBUTED_THOUGHTEVENT_ATTRIBUTION_FORMAL.md"
       ],
       "evidence_ids": [
-        "EVID-SG44-FORMAL"
+        "EVID-SG44-FORMAL",
+        "EVID-ATTR-TRACE-01"
       ],
       "limits": [
         "Two-locus early/late attribution only",
-        "No arbitrary ThoughtEvent tick-level credit distribution claim"
+        "No arbitrary ThoughtEvent tick-level credit distribution claim",
+        "TA-01 directly audits fixed early/late tick/eligibility credit; secondary loci carry substantial distributed reweighting"
       ]
     },
     {

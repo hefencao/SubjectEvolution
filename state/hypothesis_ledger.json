@@ -201,26 +201,24 @@
         {
           "id": "HYP-CLOSE-A-EXPOSURE",
           "class": "A_signal_exposure_insufficient",
-          "status": "ACTIVE",
+          "status": "DISFAVORED_TRACE_COMPLETE",
           "statement": "Final SG-44/57 aggregate may hide weak or inconsistent historical eligibility exposure; TA-01 directly records the runtime eligibility and per-feedback credit trace.",
           "evidence_ids": [
-            "EVID-SG57-FORMAL"
+            "EVID-SG57-FORMAL",
+            "EVID-ATTR-TRACE-01"
           ],
           "next_experiment_ids": [
-            "ATTR-TRACE-01",
             "SG57-PSR-01"
           ]
         },
         {
           "id": "HYP-CLOSE-B-OWNER",
           "class": "B_owner_missing",
-          "status": "ACTIVE",
+          "status": "DISFAVORED_TRACE_OWNER_PRESENT",
           "statement": "If ThoughtEvent tick, ancestry, eligibility and learned-edge contribution cannot be aligned through existing runtime owners, the current attribution ownership claim is incomplete.",
           "evidence_ids": [
-            "EVID-SG44-FORMAL"
-          ],
-          "next_experiment_ids": [
-            "ATTR-TRACE-01"
+            "EVID-SG44-FORMAL",
+            "EVID-ATTR-TRACE-01"
           ]
         },
         {
@@ -244,13 +242,13 @@
         {
           "id": "HYP-CLOSE-E-IDENTIFIABILITY",
           "class": "E_task_not_identifiable",
-          "status": "ACTIVE",
+          "status": "ACTIVE_PHYSICAL_SEED_ONLY",
           "statement": "The current stage claim may be confounded by only early/late aggregate labels or by one physical seed per source; TA-01 and PSR-01 directly separate those two identifiability questions.",
           "evidence_ids": [
-            "EVID-SG57-FORMAL"
+            "EVID-SG57-FORMAL",
+            "EVID-ATTR-TRACE-01"
           ],
           "next_experiment_ids": [
-            "ATTR-TRACE-01",
             "SG57-PSR-01"
           ]
         }

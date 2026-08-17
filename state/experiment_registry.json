@@ -1,9 +1,7 @@
 {
   "format_version": 1,
-  "active_experiment_id": "ATTR-TRACE-01",
-  "next_experiment_ids": [
-    "SG57-PSR-01"
-  ],
+  "active_experiment_id": "SG57-PSR-01",
+  "next_experiment_ids": [],
   "experiments": [
     {
       "id": "SG-55",
@@ -158,7 +156,7 @@
     },
     {
       "id": "ATTR-TRACE-01",
-      "status": "PREREGISTERED",
+      "status": "COMPLETE_AUDIT_SUPPORTED",
       "evidence_class": "DEVELOPMENT_AUDIT",
       "source_doc": "docs/迭代/v0.193_SG57_关闭前最小归因审计与物理种子复现.md",
       "target_path": "studies/d1z_subject_vm_thought_attribution_trace_audit_ta01_v1/target.json",
@@ -183,13 +181,16 @@
         ]
       },
       "runbook": "studies/d1z_subject_vm_thought_attribution_trace_audit_ta01_v1/LOCAL_RUN_COMMANDS.md",
-      "evidence_ids": [],
+      "evidence_ids": [
+        "EVID-ATTR-TRACE-01"
+      ],
       "stop_first_enforced": true,
-      "formal_evidence": false
+      "formal_evidence": false,
+      "result_summary": "32/32 records and 1536 episodes traced without subject-path change; routed feedback shows fixed two-locus lags and causal-biased signed credit with distributed secondary reweighting."
     },
     {
       "id": "SG57-PSR-01",
-      "status": "PREREGISTERED_WAITING_TRACE",
+      "status": "PREREGISTERED",
       "evidence_class": "DEVELOPMENT_REPLICATION",
       "source_doc": "docs/迭代/v0.193_SG57_关闭前最小归因审计与物理种子复现.md",
       "target_path": "studies/d1z_subject_vm_sg57_physical_seed_replication_psr01_v1/target.json",
@@ -216,7 +217,8 @@
       "runbook": "studies/d1z_subject_vm_sg57_physical_seed_replication_psr01_v1/LOCAL_RUN_COMMANDS.md",
       "evidence_ids": [],
       "stop_first_enforced": true,
-      "formal_evidence": false
+      "formal_evidence": false,
+      "note": "TA-01 complete; run the already-frozen two-fresh-physical-seed replication next."
     }
   ]
 }
