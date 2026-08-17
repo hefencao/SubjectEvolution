@@ -30,8 +30,8 @@
   "active_task": {
     "id": "PRED-CR0",
     "type": "DEVELOPMENT_COMPONENT",
-    "status": "IMPLEMENTED_NOT_PREREGISTERED",
-    "purpose": "Freeze study-only PRED-CR0 existing-graph relative-relation implementation and preregistration source before any formal seed execution; no comparator/winner/Action route; TOPO-T0 remains blocked."
+    "status": "PREREGISTERED_NOT_RUN",
+    "purpose": "Run only frozen PRED-CR0 target 8de6aaea... on seeds 68401..68408 after this target-freeze commit; study-only existing-graph relation, no comparator/winner/Action route; TOPO-T0 blocked."
   },
   "active_experiment_id": "PRED-CR0",
   "next_experiment_ids": [],

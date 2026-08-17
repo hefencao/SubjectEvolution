@@ -383,6 +383,17 @@
         "docs/迭代/v0.193_PRED_CR0_候选解释相对关系显化.md"
       ],
       "result": "Study-only implementation reuses PRED-CI0 upstream signals and ordinary OP_LINEAR activation on isolated clones. Relation polarity is owned by signed graph edges; cuts, pair/fact swaps, common-mode, slot permutations, live-state equality and Action isolation are explicit. No shared SubjectVM runtime/config/storage/checkpoint/parameter owner delta. Non-development smoke and upstream regressions 9/9 passed."
+    },
+    {
+      "id": "EVID-PRED-CR0-PREREGISTRATION",
+      "experiment_id": "PRED-CR0",
+      "class": "PREREGISTRATION",
+      "preregistration_commit": "af59f36eb1005f5ef832c7f6f919f583a8b49a8f",
+      "artifacts": [
+        "studies/d1z_subject_vm_prediction_candidate_relation_pcr0_v1/target.json",
+        "studies/d1z_subject_vm_prediction_candidate_relation_pcr0_v1/LOCAL_RUN_COMMANDS.md"
+      ],
+      "result": "PRED-CR0 target 8de6aaea6507ba211479438ffb0aafc4ace66175e55fe9d792bc4b244edcb668 freezes seeds 68401..68408, 10 source identities, ordinary signed-edge relation scaffold, pair/fact swaps, common-mode, edge/readout cuts, carrier/Action-slot permutations, complete raw live-state audit and independent assessor before any formal development execution."
     }
   ]
 }

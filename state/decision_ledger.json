@@ -397,6 +397,17 @@
         "EVID-PRED-CR0-IMPLEMENTATION"
       ],
       "next_experiment_ids": []
+    },
+    {
+      "id": "DEC-PRED-CR0-PREREGISTRATION",
+      "status": "CONFIRMED_TARGET_FROZEN_NOT_RUN",
+      "decision": "Freeze PRED-CR0 canonical target 8de6aaea6507ba211479438ffb0aafc4ace66175e55fe9d792bc4b244edcb668 from preregistration source commit af59f36eb1005f5ef832c7f6f919f583a8b49a8f; formal seeds may run only after this pointer/status commit.",
+      "basis": [
+        "EVID-PRED-CR0-OWNER-AUDIT",
+        "EVID-PRED-CR0-IMPLEMENTATION",
+        "EVID-PRED-CR0-PREREGISTRATION"
+      ],
+      "next_experiment_ids": []
     }
   ]
 }

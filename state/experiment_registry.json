@@ -722,7 +722,7 @@
     },
     {
       "id": "PRED-CR0",
-      "status": "IMPLEMENTED_NOT_PREREGISTERED",
+      "status": "PREREGISTERED_NOT_RUN",
       "evidence_class": "DEVELOPMENT",
       "source_doc": "docs/迭代/v0.193_PRED_CR0_候选解释相对关系显化.md",
       "purpose": "Test whether ordinary existing Subject Graph dynamics can express a signed ordered-pair relation over two already interpreted candidate signals on isolated clones, without adding a comparator, winner, utility scalar, Action routing or topology change.",
@@ -769,7 +769,8 @@
         "EVID-PRED-CI0-DEVELOPMENT",
         "EVID-SG31-CONTEXT-VALUE-CANDIDATE-SPACE",
         "EVID-PRED-CR0-OWNER-AUDIT",
-        "EVID-PRED-CR0-IMPLEMENTATION"
+        "EVID-PRED-CR0-IMPLEMENTATION",
+        "EVID-PRED-CR0-PREREGISTRATION"
       ],
       "stop_first_enforced": true,
       "formal_evidence": false,
@@ -784,7 +785,19 @@
         "execution": "PRED-CI0 upstream training/probe plus isolated-clone ordinary activation over two input carriers and one relation node",
         "output": "raw relation-node state only; no node_output_port, Action potentials, comparator/winner or sampler"
       },
-      "preregistration_protocol": "8 frozen seeds 68401..68408; heldout fold by seed index; PRED-CI0 upstream heldout candidates; pair/fact swaps, common-mode, signed-edge/readout cuts, two slot permutations, full live-state arrays, independent raw-only assessor; explicit --max-workers"
+      "preregistration_protocol": "8 frozen seeds 68401..68408; heldout fold by seed index; PRED-CI0 upstream heldout candidates; pair/fact swaps, common-mode, signed-edge/readout cuts, two slot permutations, full live-state arrays, independent raw-only assessor; explicit --max-workers",
+      "target_path": "studies/d1z_subject_vm_prediction_candidate_relation_pcr0_v1/target.json",
+      "target_identity": "8de6aaea6507ba211479438ffb0aafc4ace66175e55fe9d792bc4b244edcb668",
+      "development_seeds": [
+        68401,
+        68402,
+        68403,
+        68404,
+        68405,
+        68406,
+        68407,
+        68408
+      ]
     }
   ]
 }
