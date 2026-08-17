@@ -242,6 +242,16 @@
         "EVID-PRED-ERR-I0-IMPLEMENTATION"
       ],
       "source_doc": "docs/迭代/v0.193_PRED_ERR_I0_预测误差图内消费桥.md"
+    },
+    {
+      "id": "DEC-PRED-ERR-I0-PREREGISTRATION",
+      "status": "FROZEN_NOT_RUN",
+      "decision": "Freeze PRED-ERR-I0 DEVELOPMENT target 69e90472f53a86d27e9bc72b8817d8b1d6743d0558b2023e398443951d34edb8: 8 seeds x 6 same-outcome error-sign/cut arms, symmetric seed-sampled A0/A1 Action, resource0=+1, minimum sampled-policy update magnitude 0.03 for +/- arms, exact-null zero/ingress-cut/port-cut/stale controls, raw-only independent assessment. No development seed may run before this target identity is committed.",
+      "evidence_ids": [
+        "EVID-PRED-ERR-OWNER-AUDIT",
+        "EVID-PRED-ERR-I0-IMPLEMENTATION"
+      ],
+      "source_doc": "studies/d1z_subject_vm_prediction_error_ingress_pei0_v1/target.json"
     }
   ]
 }
