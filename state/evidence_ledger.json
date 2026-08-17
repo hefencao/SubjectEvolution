@@ -640,6 +640,17 @@
         "docs/迭代/v0.193_PRED_SV1_学习候选后果到选择来源价值行为闭环.md"
       ],
       "result": "Formal protocol frozen before target generation: fresh seeds 69001..69008, all eight SG-57 sources and all final carriers equal-weighted, ordinary reciprocal Action-effect learning over four nonzero contexts, zero-direct-sample held-out zero-context candidate projection, prediction-binding cut, carrier sign/zero, output-cut/port-swap controls, source probability margin 0.1 and 8/8 required support. Formal execution remains forbidden until target freeze."
+    },
+    {
+      "id": "EVID-PRED-SV1-PREREGISTRATION",
+      "experiment_id": "PRED-SV1",
+      "class": "PREREGISTRATION",
+      "preregistration_commit": "4ec360f2134da4cd3e549f819ff5f22f97be01a2",
+      "artifacts": [
+        "studies/d1z_subject_vm_prediction_learned_value_action_psv1_v1/target.json",
+        "studies/d1z_subject_vm_prediction_learned_value_action_psv1_v1/LOCAL_RUN_COMMANDS.md"
+      ],
+      "result": "Canonical target acf553805b83bb7df631be2e352979906c0702b6898e05d745df03912b072e99 freezes 14 source identities, fresh seeds 69001..69008, all eight SG-57 whole-population manifests, ordinary reciprocal Action-effect learning over four nonzero contexts, held-out zero-context learned candidate projection with zero direct outcome samples, prediction-binding cut, carrier sign/zero/output-cut/port-swap controls, source probability margin 0.1 and 8/8 required support before formal execution."
     }
   ]
 }
