@@ -26,12 +26,12 @@
     "state/decision_ledger.json",
     "state/evidence_ledger.json"
   ],
-  "active_research_line": "PREDICTION-P1-FIXED-TOPOLOGY",
+  "active_research_line": "PREDICTION-P1-FIXED-TOPOLOGY-COMPLETE",
   "active_task": {
     "id": "PRED-P1",
     "type": "DEVELOPMENT_COMPONENT",
-    "status": "PREREGISTERED",
-    "purpose": "Implement and test the P0-authorized default-disabled, value-free fixed-topology Objective-Fact prediction readout/commitment/error owner; do not start G0/T0."
+    "status": "COMPLETE_DEVELOPMENT_SUPPORTED",
+    "purpose": "Freeze P1 fixed-topology Objective-Fact prediction component result; keep PRED-G0/TOPO-T0 blocked pending separate state-first review."
   },
   "active_experiment_id": "PRED-P1",
   "next_experiment_ids": [],

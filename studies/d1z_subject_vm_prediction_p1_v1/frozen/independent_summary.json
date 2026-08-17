@@ -1,0 +1,8 @@
+{
+  "record_count": 24,
+  "seed_count": 8,
+  "all_independent_gates": true,
+  "max_intact_error_ratio": 1.5258789062580743e-05,
+  "mean_intact_error_ratio": 1.5258789062506302e-05,
+  "max_intact_post_abs_error": 2.288818359375e-05
+}

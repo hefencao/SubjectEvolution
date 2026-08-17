@@ -1,0 +1,101 @@
+{
+  "schema": "se-subject-vm-prediction-p1-development-report-v1",
+  "stage": "PRED-P1",
+  "target_sha256": "963bd29d2013d1eb6b16dd7fa77264d744b6dca1e78d0e964d74881129047599",
+  "record_count": 24,
+  "seed_count": 8,
+  "supported_seed_count": 8,
+  "development_supported": true,
+  "per_seed": [
+    {
+      "seed": 63101,
+      "qualified": true,
+      "gate": {
+        "intact_error_ratio_below_threshold": true,
+        "write_cut_no_learning": true,
+        "port_cut_exact_zero": true,
+        "action_neutral": true,
+        "coordinate_identity": true
+      }
+    },
+    {
+      "seed": 63102,
+      "qualified": true,
+      "gate": {
+        "intact_error_ratio_below_threshold": true,
+        "write_cut_no_learning": true,
+        "port_cut_exact_zero": true,
+        "action_neutral": true,
+        "coordinate_identity": true
+      }
+    },
+    {
+      "seed": 63103,
+      "qualified": true,
+      "gate": {
+        "intact_error_ratio_below_threshold": true,
+        "write_cut_no_learning": true,
+        "port_cut_exact_zero": true,
+        "action_neutral": true,
+        "coordinate_identity": true
+      }
+    },
+    {
+      "seed": 63104,
+      "qualified": true,
+      "gate": {
+        "intact_error_ratio_below_threshold": true,
+        "write_cut_no_learning": true,
+        "port_cut_exact_zero": true,
+        "action_neutral": true,
+        "coordinate_identity": true
+      }
+    },
+    {
+      "seed": 63105,
+      "qualified": true,
+      "gate": {
+        "intact_error_ratio_below_threshold": true,
+        "write_cut_no_learning": true,
+        "port_cut_exact_zero": true,
+        "action_neutral": true,
+        "coordinate_identity": true
+      }
+    },
+    {
+      "seed": 63106,
+      "qualified": true,
+      "gate": {
+        "intact_error_ratio_below_threshold": true,
+        "write_cut_no_learning": true,
+        "port_cut_exact_zero": true,
+        "action_neutral": true,
+        "coordinate_identity": true
+      }
+    },
+    {
+      "seed": 63107,
+      "qualified": true,
+      "gate": {
+        "intact_error_ratio_below_threshold": true,
+        "write_cut_no_learning": true,
+        "port_cut_exact_zero": true,
+        "action_neutral": true,
+        "coordinate_identity": true
+      }
+    },
+    {
+      "seed": 63108,
+      "qualified": true,
+      "gate": {
+        "intact_error_ratio_below_threshold": true,
+        "write_cut_no_learning": true,
+        "port_cut_exact_zero": true,
+        "action_neutral": true,
+        "coordinate_identity": true
+      }
+    }
+  ],
+  "claim_boundary": "fixed-topology, value-free Objective-Fact prediction projection/commitment/error component only; no Action ownership, no generalization, no topology evolution, no selection/evolution claim",
+  "report_sha256": "f50b8a33b3bdbd2773c6b0b45d2f22330a417a74e01d395535cbfd38f342456e"
+}
