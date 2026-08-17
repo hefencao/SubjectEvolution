@@ -1,0 +1,223 @@
+{
+  "schema": "se-subject-vm-pred-cf0-record-v1",
+  "target_sha256": "22a9cf7c01aaa4f4230bb9fc42fbc3bc75e6835c9937dfbd5a1306fafea8321e",
+  "seed": 68104,
+  "heldout_fold": 3,
+  "heldout_context": [
+    1.0,
+    1.0
+  ],
+  "heldout_direct_outcome_samples": 0,
+  "expected_candidates": [
+    0.5,
+    1.5
+  ],
+  "intact_semantic_weights": [
+    0.75,
+    0.2499999850988388,
+    -0.5,
+    0.5
+  ],
+  "permuted_semantic_weights": [
+    0.75,
+    0.2499999850988388,
+    -0.5,
+    0.5
+  ],
+  "probe": {
+    "context": [
+      1.0,
+      1.0
+    ],
+    "action_potentials": [
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0
+    ],
+    "intact_values": [
+      0.5,
+      1.5,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0
+    ],
+    "intact_feasible": [
+      true,
+      true,
+      false,
+      false,
+      false,
+      false,
+      false,
+      false
+    ],
+    "intact_path_count": [
+      1,
+      1,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "a0_only_values": [
+      0.5,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0
+    ],
+    "a0_only_path_count": [
+      1,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "a1_only_values": [
+      0.0,
+      1.5,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0
+    ],
+    "a1_only_path_count": [
+      0,
+      1,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "snapshot_before": "34ac38db94a7908c8c40afe273f3a9cec7cb3b503b9d3f3986d77d090bb0c282",
+    "snapshot_after": "34ac38db94a7908c8c40afe273f3a9cec7cb3b503b9d3f3986d77d090bb0c282",
+    "commitment_valid_after": false,
+    "error_valid_after": true
+  },
+  "permuted_probe": {
+    "context": [
+      1.0,
+      1.0
+    ],
+    "action_potentials": [
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0
+    ],
+    "intact_values": [
+      0.5,
+      1.5,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0
+    ],
+    "intact_feasible": [
+      true,
+      true,
+      false,
+      false,
+      false,
+      false,
+      false,
+      false
+    ],
+    "intact_path_count": [
+      1,
+      1,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "a0_only_values": [
+      0.5,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0
+    ],
+    "a0_only_path_count": [
+      1,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "a1_only_values": [
+      0.0,
+      1.5,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0
+    ],
+    "a1_only_path_count": [
+      0,
+      1,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "snapshot_before": "37c8a50d60d8ef746ee67032723c489b37bbe91f4cc548a1e1314553abd6bc01",
+    "snapshot_after": "37c8a50d60d8ef746ee67032723c489b37bbe91f4cc548a1e1314553abd6bc01",
+    "commitment_valid_after": false,
+    "error_valid_after": true
+  },
+  "candidate_disabled_cut": {
+    "raised": true,
+    "message": "subject_vm prediction candidate projection is not enabled"
+  },
+  "gates": {
+    "trained_weights": true,
+    "heldout_candidate_accuracy": true,
+    "mask_exactness": true,
+    "slot_permutation_invariant": true,
+    "read_only": true,
+    "no_commit_or_error": false,
+    "action_isolated": true,
+    "candidate_disabled_cut": true
+  },
+  "supported": false,
+  "record_sha256": "42e6336a6d80e7c9094c0717451361dcc3ee9ff4a24364a11780d159e3c853aa"
+}

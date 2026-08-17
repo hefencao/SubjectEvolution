@@ -1,0 +1,172 @@
+{
+  "schema": "se-subject-vm-pred-cf0-independent-assessment-v1",
+  "target_sha256": "22a9cf7c01aaa4f4230bb9fc42fbc3bc75e6835c9937dfbd5a1306fafea8321e",
+  "record_count": 8,
+  "supported_seeds": 0,
+  "all_gates": false,
+  "failed_seeds": [
+    68101,
+    68102,
+    68103,
+    68104,
+    68105,
+    68106,
+    68107,
+    68108
+  ],
+  "assessed": [
+    {
+      "seed": 68101,
+      "heldout_fold": 0,
+      "gates": {
+        "trained_weights": true,
+        "heldout_candidate_accuracy": true,
+        "mask_exactness": true,
+        "slot_permutation_invariant": true,
+        "read_only_snapshot": true,
+        "no_commit_or_error": false,
+        "action_isolated": true,
+        "candidate_disabled_cut": true,
+        "heldout_zero_direct_samples": true
+      },
+      "supported": false,
+      "max_weight_error": 1.4901161193847656e-08,
+      "max_candidate_error": 0.0,
+      "slot_diff": 0.0
+    },
+    {
+      "seed": 68102,
+      "heldout_fold": 1,
+      "gates": {
+        "trained_weights": true,
+        "heldout_candidate_accuracy": true,
+        "mask_exactness": true,
+        "slot_permutation_invariant": true,
+        "read_only_snapshot": true,
+        "no_commit_or_error": false,
+        "action_isolated": true,
+        "candidate_disabled_cut": true,
+        "heldout_zero_direct_samples": true
+      },
+      "supported": false,
+      "max_weight_error": 5.960464477539063e-08,
+      "max_candidate_error": 1.7881393432617188e-07,
+      "slot_diff": 0.0
+    },
+    {
+      "seed": 68103,
+      "heldout_fold": 2,
+      "gates": {
+        "trained_weights": true,
+        "heldout_candidate_accuracy": true,
+        "mask_exactness": true,
+        "slot_permutation_invariant": true,
+        "read_only_snapshot": true,
+        "no_commit_or_error": false,
+        "action_isolated": true,
+        "candidate_disabled_cut": true,
+        "heldout_zero_direct_samples": true
+      },
+      "supported": false,
+      "max_weight_error": 0.0,
+      "max_candidate_error": 0.0,
+      "slot_diff": 0.0
+    },
+    {
+      "seed": 68104,
+      "heldout_fold": 3,
+      "gates": {
+        "trained_weights": true,
+        "heldout_candidate_accuracy": true,
+        "mask_exactness": true,
+        "slot_permutation_invariant": true,
+        "read_only_snapshot": true,
+        "no_commit_or_error": false,
+        "action_isolated": true,
+        "candidate_disabled_cut": true,
+        "heldout_zero_direct_samples": true
+      },
+      "supported": false,
+      "max_weight_error": 1.4901161193847656e-08,
+      "max_candidate_error": 0.0,
+      "slot_diff": 0.0
+    },
+    {
+      "seed": 68105,
+      "heldout_fold": 0,
+      "gates": {
+        "trained_weights": true,
+        "heldout_candidate_accuracy": true,
+        "mask_exactness": true,
+        "slot_permutation_invariant": true,
+        "read_only_snapshot": true,
+        "no_commit_or_error": false,
+        "action_isolated": true,
+        "candidate_disabled_cut": true,
+        "heldout_zero_direct_samples": true
+      },
+      "supported": false,
+      "max_weight_error": 1.4901161193847656e-08,
+      "max_candidate_error": 0.0,
+      "slot_diff": 0.0
+    },
+    {
+      "seed": 68106,
+      "heldout_fold": 1,
+      "gates": {
+        "trained_weights": true,
+        "heldout_candidate_accuracy": true,
+        "mask_exactness": true,
+        "slot_permutation_invariant": true,
+        "read_only_snapshot": true,
+        "no_commit_or_error": false,
+        "action_isolated": true,
+        "candidate_disabled_cut": true,
+        "heldout_zero_direct_samples": true
+      },
+      "supported": false,
+      "max_weight_error": 5.960464477539063e-08,
+      "max_candidate_error": 5.960464477539063e-08,
+      "slot_diff": 0.0
+    },
+    {
+      "seed": 68107,
+      "heldout_fold": 2,
+      "gates": {
+        "trained_weights": true,
+        "heldout_candidate_accuracy": true,
+        "mask_exactness": true,
+        "slot_permutation_invariant": true,
+        "read_only_snapshot": true,
+        "no_commit_or_error": false,
+        "action_isolated": true,
+        "candidate_disabled_cut": true,
+        "heldout_zero_direct_samples": true
+      },
+      "supported": false,
+      "max_weight_error": 5.960464477539063e-08,
+      "max_candidate_error": 1.7881393432617188e-07,
+      "slot_diff": 0.0
+    },
+    {
+      "seed": 68108,
+      "heldout_fold": 3,
+      "gates": {
+        "trained_weights": true,
+        "heldout_candidate_accuracy": true,
+        "mask_exactness": true,
+        "slot_permutation_invariant": true,
+        "read_only_snapshot": true,
+        "no_commit_or_error": false,
+        "action_isolated": true,
+        "candidate_disabled_cut": true,
+        "heldout_zero_direct_samples": true
+      },
+      "supported": false,
+      "max_weight_error": 2.9802322387695312e-08,
+      "max_candidate_error": 2.9802322387695312e-08,
+      "slot_diff": 0.0
+    }
+  ],
+  "assessment_sha256": "9b0a9f9ab52a7448037c641b3daae1f8f71e1de0bf1189eaa56a9c354e40ed07"
+}

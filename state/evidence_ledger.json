@@ -257,6 +257,18 @@
         "docs/results/PRED_CF0_CANDIDATE_PROJECTION_INVALID_SERIALIZATION_RUN.md"
       ],
       "result": "First formal invocation under target a00292c3... wrote no valid seed record: record hashing failed because a NumPy boolean gate was not JSON serializable. Run is invalid for qualification; scientific protocol/thresholds/seeds/exposure remain frozen unchanged for replacement."
+    },
+    {
+      "id": "EVID-PRED-CF0-T22A9-NOT-QUALIFIED",
+      "experiment_id": "PRED-CF0",
+      "class": "DEVELOPMENT_NOT_QUALIFIED_GATE_SEMANTIC_MISMATCH",
+      "preregistration_commit": "c1e11c01aff58d1cbc03bf2dc0992b4c0dad358e",
+      "artifacts": [
+        "docs/results/PRED_CF0_CANDIDATE_PROJECTION_TARGET_22A9_NOT_QUALIFIED.md",
+        "studies/d1z_subject_vm_prediction_candidate_projection_pcf0_v1/frozen_not_qualified_target_22a9cf7c/development_report.json",
+        "studies/d1z_subject_vm_prediction_candidate_projection_pcf0_v1/frozen_not_qualified_target_22a9cf7c/independent_assessment.json"
+      ],
+      "result": "Target 22a9cf7c... complete 8/8 records but 0/8 qualified because only no_commit_or_error failed in every seed. Numeric candidate/weight/permutation/mask/read-only/action-isolation/cut gates passed. Diagnosis: gate demanded retained historical error_valid=false rather than measuring no-new projection state; frozen result remains NOT-QUALIFIED."
     }
   ]
 }

@@ -1,0 +1,53 @@
+{
+  "schema": "se-subject-vm-pred-cf0-development-report-v1",
+  "target_sha256": "22a9cf7c01aaa4f4230bb9fc42fbc3bc75e6835c9937dfbd5a1306fafea8321e",
+  "record_count": 8,
+  "supported_seeds": 0,
+  "all_supported": false,
+  "max_trained_weight_abs_error": 5.960464477539063e-08,
+  "max_heldout_candidate_abs_error": 1.7881393432617188e-07,
+  "max_slot_permutation_abs_diff": 0.0,
+  "records": [
+    {
+      "seed": 68101,
+      "record_sha256": "d5e73675e184de0956b44d2761e3cd27d6685efe2fd74594ef782bb39ed89545",
+      "supported": false
+    },
+    {
+      "seed": 68102,
+      "record_sha256": "bb92efdc96bdeedea8ba92c02027f804e7624685df0f4619249366882a994f87",
+      "supported": false
+    },
+    {
+      "seed": 68103,
+      "record_sha256": "480c51f90f0e3be9147436a1928375553417e929f8819147129df341f4502dca",
+      "supported": false
+    },
+    {
+      "seed": 68104,
+      "record_sha256": "42e6336a6d80e7c9094c0717451361dcc3ee9ff4a24364a11780d159e3c853aa",
+      "supported": false
+    },
+    {
+      "seed": 68105,
+      "record_sha256": "ef3888db3339c0a0899c40f39ed6f1328eceeb137ace5977322748d47b6b844e",
+      "supported": false
+    },
+    {
+      "seed": 68106,
+      "record_sha256": "775d5c5ff7aa59233b5f5d0679b228e0a86ee2687d07b57387786f0b6661f2c7",
+      "supported": false
+    },
+    {
+      "seed": 68107,
+      "record_sha256": "ae15b5c78bbc6013ecd1ba8ca506d52f20a4e4b026c2d943f1ef0d2f77f61815",
+      "supported": false
+    },
+    {
+      "seed": 68108,
+      "record_sha256": "3069ba1863f3aa0432870f6c10d34a7a8499d521f5376d17dc1746e7c0331441",
+      "supported": false
+    }
+  ],
+  "report_sha256": "0cd3f7129908b0be3cbe4df39d914fb8f23256ade876fcd6bf6130a909eafe9a"
+}
