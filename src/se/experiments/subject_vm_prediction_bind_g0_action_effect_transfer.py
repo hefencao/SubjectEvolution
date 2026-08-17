@@ -39,10 +39,10 @@ from ..subject_vm import (
 from .subject_vm_short_paired_study import _canonical_sha256, _write_json
 
 STAGE = "BIND-G0"
-TARGET_SCHEMA = "se-subject-vm-bind-g0-target-v1"
+TARGET_SCHEMA = "se-subject-vm-bind-g0-target-v2"
 RECORD_SCHEMA = "se-subject-vm-bind-g0-record-v1"
 REPORT_SCHEMA = "se-subject-vm-bind-g0-development-report-v1"
-PARENT_AUTHORITY = "8c7bb6e3be1498f0c81ba87bd9f668560aa24ffe"
+PARENT_AUTHORITY = "9f88d6eb58f8e9af23769881428f56e904ecf337"
 DEVELOPMENT_SEEDS = (65201, 65202, 65203, 65204, 65205, 65206, 65207, 65208)
 PROBE_CONTEXTS = ((-1.0, -1.0), (-1.0, 1.0), (1.0, -1.0), (1.0, 1.0))
 CALIBRATION_CONTEXT = (0.0, 0.0)
@@ -153,6 +153,15 @@ def target_payload() -> dict[str, Any]:
             "E_identifiability": "reversed recoding plus binding-cut, representation-cut, source-copy, and equal-exposure scratch separate reusable representation from binding copy/leakage",
         },
         "claim_boundary": "fixed-topology linear visible-feature Objective-Fact representation reuse with recalibratable sampled-Action binding only; no Action control, value/reward, arbitrary remap, nonlinear/open-ended generalization, topology evolution, selection/evolution, or planning claim",
+        "replacement_audit": {
+            "supersedes_target": "60f7432cf42e7a9847ac827eb35c096fe3c415f4ecb2ee000923561a73566458",
+            "reason": "observer-only repair: first run hard-coded node learned-delta exact-zero instead of recording runtime state",
+            "scientific_parameters_changed": False,
+            "thresholds_changed": False,
+            "arms_changed": False,
+            "seeds_changed": False,
+            "exposure_changed": False
+        },
         "formal_evidence": False,
     }
 
@@ -306,6 +315,22 @@ def _weights(runtime: SubjectVMRuntime) -> list[float]:
     return [float(x) for x in runtime.storage.edge_learned_forward_gate_delta[0, :4]]
 
 
+def _state_audit(runtime: SubjectVMRuntime) -> dict[str, Any]:
+    assert runtime.storage is not None and runtime.prediction_owner is not None
+    s = runtime.storage
+    return {
+        "node_learned_bias_delta": [float(x) for x in s.node_learned_bias_delta[0]],
+        "edge_learned_forward_gate_delta": [float(x) for x in s.edge_learned_forward_gate_delta[0]],
+        "pending_commitment_valid": bool(runtime.prediction_owner.commitment_valid[0]),
+        "pending_commitment_action_id": int(runtime.prediction_owner.commitment_action_id[0]),
+        "prediction_readout_output_port": int(s.node_output_port[0, 4]),
+        "prediction_readout_modulation_gate": float(s.node_modulation_gate[0, 4]),
+        "prediction_readout_trace_port": int(s.node_trace_port[0, 4]),
+        "prediction_readout_signal_port": int(s.node_signal_port[0, 4]),
+        "prediction_readout_target_port": int(s.node_target_port[0, 4]),
+    }
+
+
 def _train_source(seed: int) -> tuple[SubjectVMRuntime, dict[str, Any]]:
     p = Parameters(); p.validate(); rng = np.random.default_rng(seed)
     runtime = _runtime(shared_write=True, binding_write=True)
@@ -319,7 +344,7 @@ def _train_source(seed: int) -> tuple[SubjectVMRuntime, dict[str, Any]]:
             tick += 2; event_id += 1
     expected = np.array([0.75, 0.25, 0.5, -0.5], dtype=np.float64)
     actual = np.array(_weights(runtime), dtype=np.float64)
-    return runtime, {"weights": actual.tolist(), "max_abs_weight_error": float(np.max(np.abs(actual - expected))), "action_nonzero_total": nonzero, "next_tick": tick, "next_event_id": event_id}
+    return runtime, {"weights": actual.tolist(), "max_abs_weight_error": float(np.max(np.abs(actual - expected))), "action_nonzero_total": nonzero, "next_tick": tick, "next_event_id": event_id, "state_audit": _state_audit(runtime)}
 
 
 def _arm_from_source(source: SubjectVMRuntime, arm: str) -> SubjectVMRuntime:
@@ -376,6 +401,7 @@ def _arm_summary(runtime: SubjectVMRuntime, calibration: list[dict[str, Any]], p
         "probe_mae": float(np.mean(errors)),
         "probe_max_abs_error": float(np.max(errors)),
         "action_nonzero_total": int(sum(row["action_nonzero"] for row in calibration) + sum(row["action_nonzero"] for row in probes)),
+        "state_audit": _state_audit(runtime),
     }
 
 
@@ -401,7 +427,25 @@ def run_record(*, seed: int, target: dict[str, Any]) -> dict[str, Any]:
         "transfer_shared_unchanged": bool(np.array_equal(transfer_final[:2].astype(np.float32), source_w[:2].astype(np.float32))),
         "scratch_shared_remains_zero": arms["scratch"]["final_weights"][:2] == [0.0, 0.0],
         "binding_cut_binding_zero": arms["binding-write-cut"]["final_weights"][2:] == [0.0, 0.0],
-        "node_learned_delta_zero_all_arms": True,
+        "node_learned_delta_zero_all_arms": all(
+            all(float(v) == 0.0 for v in audit["node_learned_bias_delta"])
+            for audit in [source_summary["state_audit"], *[arms[a]["state_audit"] for a in ARMS]]
+        ),
+        "nondeclared_edge_delta_zero_all_arms": all(
+            all(float(v) == 0.0 for v in audit["edge_learned_forward_gate_delta"][4:])
+            for audit in [source_summary["state_audit"], *[arms[a]["state_audit"] for a in ARMS]]
+        ),
+        "no_pending_commitment_after_calibration": all(
+            not bool(arms[a]["state_audit"]["pending_commitment_valid"]) for a in ARMS
+        ),
+        "prediction_readout_terminal_neutral": all(
+            int(arms[a]["state_audit"]["prediction_readout_output_port"]) == -1
+            and float(arms[a]["state_audit"]["prediction_readout_modulation_gate"]) == 0.0
+            and int(arms[a]["state_audit"]["prediction_readout_trace_port"]) == -1
+            and int(arms[a]["state_audit"]["prediction_readout_signal_port"]) == -1
+            and int(arms[a]["state_audit"]["prediction_readout_target_port"]) == -1
+            for a in ARMS
+        ),
         "heldout_target_direct_samples_zero": all(tuple(row["context"]) == CALIBRATION_CONTEXT for a in ARMS for row in arms[a]["calibration"]),
         "identical_calibration_actions": all([row["action"] for row in arms[a]["calibration"]] == actions for a in ARMS),
         "identical_calibration_outcomes": all([row["outcome"] for row in arms[a]["calibration"]] == [row["outcome"] for row in arms["transfer"]["calibration"]] for a in ARMS),
