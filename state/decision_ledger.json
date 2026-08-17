@@ -162,6 +162,15 @@
         "EVID-GEN-CONTROL-01-DEVELOPMENT"
       ],
       "source_doc": "studies/d1z_subject_vm_prediction_g0_feature_generalization_v1/target.json"
+    },
+    {
+      "id": "DEC-PRED-G0-DEVELOPMENT",
+      "status": "CONFIRMED",
+      "decision": "Freeze PRED-G0 as development-supported controlled fixed-topology two-feature linear Objective-Fact generalization. Do not infer nonlinear/open-ended generalization, Action/value control, topology learning, selection/evolution, or multistep planning. Keep TOPO-T0 blocked pending a separate post-G0 state-first A–E + mechanism-admission review.",
+      "evidence_ids": [
+        "EVID-PRED-G0-DEVELOPMENT"
+      ],
+      "source_doc": "docs/results/PRED_G0_FIXED_TOPOLOGY_FEATURE_GENERALIZATION_DEVELOPMENT.md"
     }
   ]
 }

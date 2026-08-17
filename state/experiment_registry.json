@@ -1,9 +1,7 @@
 {
   "format_version": 1,
   "active_experiment_id": "PRED-G0",
-  "next_experiment_ids": [
-    "PRED-G0"
-  ],
+  "next_experiment_ids": [],
   "experiments": [
     {
       "id": "SG-55",
@@ -351,7 +349,7 @@
     },
     {
       "id": "PRED-G0",
-      "status": "PREREGISTERED_DEVELOPMENT",
+      "status": "COMPLETE_DEVELOPMENT_SUPPORTED",
       "evidence_class": "DEVELOPMENT",
       "source_doc": "docs/迭代/v0.193_PRED_G0_固定拓扑特征条件客观后果泛化.md",
       "target_path": "studies/d1z_subject_vm_prediction_g0_feature_generalization_v1/target.json",
@@ -399,7 +397,8 @@
       "runbook": "studies/d1z_subject_vm_prediction_g0_feature_generalization_v1/LOCAL_RUN_COMMANDS.md",
       "evidence_ids": [
         "EVID-PRED-P1-DEVELOPMENT",
-        "EVID-GEN-CONTROL-01-DEVELOPMENT"
+        "EVID-GEN-CONTROL-01-DEVELOPMENT",
+        "EVID-PRED-G0-DEVELOPMENT"
       ],
       "stop_first_enforced": true,
       "formal_evidence": false
