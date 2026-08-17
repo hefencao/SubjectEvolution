@@ -26,14 +26,14 @@
     "state/decision_ledger.json",
     "state/evidence_ledger.json"
   ],
-  "active_research_line": "PRED-SV2-NONZERO-CONTEXT-GENERALIZED-VALUE-COMPOSITION",
+  "active_research_line": "PRED-SV3-SAMPLER-MANIFESTATION",
   "active_task": {
-    "id": "PRED-SV2",
+    "id": "PRED-SV3",
     "type": "DEVELOPMENT_COMPONENT",
-    "status": "COMPLETE_DEVELOPMENT_SUPPORTED",
-    "purpose": "Test study-only fixed-topology Action-specific feature generalization at a zero-sample nonzero held-out context, then compose learned candidate resource0 with frozen SG-57 value semantics and candidate-own existing Action routing."
+    "status": "DESIGN_ADMITTED_IMPLEMENTATION_PENDING",
+    "purpose": "Test whether frozen PRED-SV2 context-dependent learned-value Action potentials manifest through the existing ordinary categorical sampler under fresh paired draws, without a new owner or physical-outcome claim."
   },
-  "active_experiment_id": "PRED-SV2",
+  "active_experiment_id": "PRED-SV3",
   "next_experiment_ids": [],
   "hard_blocks": [
     "TOPO-T0"

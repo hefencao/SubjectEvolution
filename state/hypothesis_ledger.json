@@ -912,6 +912,76 @@
           "next_experiment_ids": []
         }
       ]
+    },
+    {
+      "issue_id": "ISSUE-PRED-SV3",
+      "status": "OPEN_DESIGN_ADMITTED",
+      "question": "Can the frozen PRED-SV2 learned-context/value Action-potential chain manifest as context-dependent ordinary categorical sampled Action without a new owner?",
+      "competing_explanations": [
+        {
+          "id": "HYP-PREDSV3-A-EXPOSURE",
+          "class": "A_signal_exposure_insufficient",
+          "status": "CONTROLLED_FROZEN_UPSTREAM_FRESH_SAMPLER_DRAWS",
+          "statement": "Upstream potentials are frozen SV2 outputs; only fresh categorical draws are added, so no extra outcome exposure is required.",
+          "evidence_ids": [
+            "EVID-PRED-SV2-DEVELOPMENT"
+          ],
+          "next_experiment_ids": [
+            "PRED-SV3"
+          ]
+        },
+        {
+          "id": "HYP-PREDSV3-B-OWNER",
+          "class": "B_owner_missing",
+          "status": "DISFAVORED_EXISTING_SAMPLER_OWNER",
+          "statement": "Existing ParametricPolicy categorical sampler already consumes SubjectVM residual; test composition before any owner change.",
+          "evidence_ids": [
+            "EVID-PRED-AR0-DEVELOPMENT",
+            "EVID-PRED-SV2-DEVELOPMENT"
+          ],
+          "next_experiment_ids": [
+            "PRED-SV3"
+          ]
+        },
+        {
+          "id": "HYP-PREDSV3-C-VALUE",
+          "class": "C_value_system_absent",
+          "status": "BOUNDED_SG57_RESOURCE0_ONLY",
+          "statement": "No general value claim; value remains frozen SG-57 resource0 sign embedded upstream in SV2 potentials.",
+          "evidence_ids": [
+            "EVID-PRED-SV2-DEVELOPMENT"
+          ],
+          "next_experiment_ids": [
+            "PRED-SV3"
+          ]
+        },
+        {
+          "id": "HYP-PREDSV3-D-SELECTION",
+          "class": "D_selection_pressure_insufficient",
+          "status": "NO_NEW_SELECTION_FROZEN_POPULATION",
+          "statement": "No new selection; all SV2 frozen carriers are retained and sampler outcomes may not select carriers.",
+          "evidence_ids": [
+            "EVID-SG57-FORMAL",
+            "EVID-PRED-SV2-DEVELOPMENT"
+          ],
+          "next_experiment_ids": [
+            "PRED-SV3"
+          ]
+        },
+        {
+          "id": "HYP-PREDSV3-E-IDENTIFIABILITY",
+          "class": "E_task_not_identifiable",
+          "status": "PAIRED_KEYS_RECIPROCAL_MIRROR_CUTS",
+          "statement": "Fresh paired random keys, reciprocal recoding, mirror context, and exact zero-potential cut references isolate categorical manifestation from upstream probability/value construction.",
+          "evidence_ids": [
+            "EVID-PRED-SV2-DEVELOPMENT",
+            "EVID-PRED-AR0-DEVELOPMENT"
+          ],
+          "next_experiment_ids": [
+            "PRED-SV3"
+          ]
+        }
+      ]
     }
   ],
   "mechanism_proposals": [
