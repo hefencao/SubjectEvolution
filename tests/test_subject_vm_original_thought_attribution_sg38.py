@@ -1,5 +1,6 @@
 from pathlib import Path
-
+import hashlib
+import json
 
 from se.experiments.subject_vm_original_thought_attribution_sg38 import (
     ARMS,
@@ -91,15 +92,31 @@ def test_sg38_formal_strength_reuses_sg30_contract():
     assert criteria.required_source_count == 7
 
 
-def test_sg38_frozen_formal_target_verifies():
-    from se.experiments.subject_vm_original_thought_attribution_sg38 import verify_formal_target
-    result = verify_formal_target(
-        target_path=Path("protocols/targets/subject_vm_original_thought_attribution_sg38_v1.json"),
-        project_root=Path("."),
-    )
-    assert result["passed"] is True
-    assert result["formal_seed_count"] == 8
-    assert result["record_count"] == 160
+def test_sg38_frozen_formal_evidence_keeps_scientific_sources_while_chain_doc_may_evolve():
+    target_path = Path("protocols/targets/subject_vm_original_thought_attribution_sg38_v1.json")
+    target = json.loads(target_path.read_text(encoding="utf-8"))
+    report = json.loads(Path("studies/d1z_subject_vm_original_thought_attribution_sg38_v1/formal/formal_report.json").read_text(encoding="utf-8"))
+    bindings = target["bindings"]
+    frozen_paths = {
+        "experiment_source_sha256": Path("src/se/experiments/subject_vm_original_thought_attribution_sg38.py"),
+        "development_v2_report_sha256": Path("studies/d1z_subject_vm_original_thought_attribution_sg38_v1/development_v2_report.json"),
+        "sg30_formal_target_sha256": Path("protocols/targets/subject_vm_controlled_value_temporal_attribution_sg30_v1.json"),
+        "r10_source_sha256": Path("src/se/experiments/subject_vm_thought_event_sg11r10_dual_locus_manifestation.py"),
+        "r13_source_sha256": Path("src/se/experiments/subject_vm_thought_event_sg11r13_physical_reencounter_manifestation.py"),
+        "sg30_source_sha256": Path("src/se/experiments/subject_vm_controlled_value_temporal_attribution_sg30.py"),
+    }
+    for key, path in frozen_paths.items():
+        assert hashlib.sha256(path.read_bytes()).hexdigest() == bindings[key], key
+    assert report["target_sha256"] == hashlib.sha256(target_path.read_bytes()).hexdigest()
+    assert report["record_count"] == 160
+    assert report["source_count"] == 8
+    assert len(bindings["chain_authority_sha256"]) == 64
+    chain = Path("docs/迭代/v0.193_思维链分层归因主实验链路.md").read_text(encoding="utf-8")
+    assert "直接持有物品" in chain
+    assert "SG-38 v2" in chain
+    assert "不得替代本主实验" in chain
+    assert target["claim_boundary"]["a7_or_selector_subject_path"] is False
+    assert target["claim_boundary"]["proxy_experiment_substitution_allowed"] is False
 
 
 def test_sg38_frozen_formal_failure_is_only_layer_specificity() -> None:

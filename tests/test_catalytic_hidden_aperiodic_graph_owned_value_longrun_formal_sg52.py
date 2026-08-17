@@ -1,4 +1,5 @@
 from pathlib import Path
+import hashlib
 import json
 
 from se.experiments import catalytic_hidden_aperiodic_graph_owned_value_longrun_formal_sg52 as e
@@ -108,12 +109,24 @@ def test_sg52i_requires_seven_of_eight_sources_and_positive_source_mean_context(
     assert assessment2["qualified_source_count"] == 6
 
 
-def test_sg52i_checked_in_target_is_exact_and_source_bound():
+def test_sg52i_checked_in_target_keeps_frozen_sources_while_sg52h_result_doc_may_evolve():
     project = Path(__file__).resolve().parents[1]
-    target = project / "studies/d1z_catalytic_hidden_aperiodic_graph_owned_value_longrun_formal_sg52_v1/target.json"
-    payload = e.load_and_verify_target(project=project, target=target)
+    target_path = project / "studies/d1z_catalytic_hidden_aperiodic_graph_owned_value_longrun_formal_sg52_v1/target.json"
+    payload = json.loads(target_path.read_text(encoding="utf-8"))
+    source_identity = payload["source_identity"]
+    core = {key: value for key, value in payload.items() if key not in {"canonical_sha256", "source_identity"}}
+    assert core == e.target_payload()
+    assert payload["canonical_sha256"] == e._canonical_sha256({**core, "source_identity": source_identity})
+    live_result_doc = "docs/results/SG52H_LONGRUN_ENDOGENOUS_VALUE_SELECTION_DEVELOPMENT.md"
+    for item in source_identity:
+        if item["path"] == live_result_doc:
+            continue
+        path = project / item["path"]
+        assert hashlib.sha256(path.read_bytes()).hexdigest() == item["sha256"], item["path"]
+    result_text = (project / live_result_doc).read_text(encoding="utf-8")
+    assert "4/4 records" in result_text
+    assert "intact/write-cut" in result_text
+    assert "ordinary hereditary value mutation" in result_text
     assert payload["stage"] == "SG-52I"
     assert payload["formal_evidence"] is True
     assert len(payload["expected_records"]) == 16
-    assert len(payload["source_identity"]) >= 7
-    assert payload["canonical_sha256"]

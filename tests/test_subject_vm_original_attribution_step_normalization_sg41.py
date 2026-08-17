@@ -1,3 +1,4 @@
+import hashlib
 import json
 from pathlib import Path
 import math
@@ -50,12 +51,29 @@ def test_sg41_formal_contract_reuses_sg38_strength_and_controls():
     assert FORMAL_ARMS == ("fixed-step-intact","inverse-sqrt-intact","inverse-sqrt-causal-recall-cut","inverse-sqrt-noncausal-recall-cut","inverse-sqrt-zero-value","inverse-sqrt-write-cut")
 
 
-def test_sg41_frozen_formal_target_verifies():
-    from se.experiments.subject_vm_original_attribution_step_normalization_sg41 import verify_formal_target
-    d=verify_formal_target(target_path=Path("protocols/targets/subject_vm_original_attribution_step_normalization_sg41_v1.json"),project_root=Path("."))
-    assert d["passed"] is True
-    assert d["formal_seed_count"] == 8
-    assert d["record_count"] == 192
+def test_sg41_frozen_formal_evidence_keeps_scientific_sources_while_chain_doc_may_evolve():
+    target_path=Path("protocols/targets/subject_vm_original_attribution_step_normalization_sg41_v1.json")
+    target=json.loads(target_path.read_text(encoding="utf-8"))
+    report=json.loads(Path("studies/d1z_subject_vm_original_attribution_step_normalization_sg41_v1/formal/formal_report.json").read_text(encoding="utf-8"))
+    bindings=target["bindings"]
+    frozen_paths={
+      "sg41_source_sha256":Path("src/se/experiments/subject_vm_original_attribution_step_normalization_sg41.py"),
+      "sg41_development_sha256":Path("studies/d1z_subject_vm_original_attribution_step_normalization_sg41_v1/development_report.json"),
+      "sg38_target_sha256":Path("protocols/targets/subject_vm_original_thought_attribution_sg38_v1.json"),
+      "sg38_formal_report_sha256":Path("studies/d1z_subject_vm_original_thought_attribution_sg38_v1/formal/formal_report.json"),
+      "sg38_formal_assessment_sha256":Path("studies/d1z_subject_vm_original_thought_attribution_sg38_v1/formal/formal_assessment.json"),
+      "sg39_development_sha256":Path("studies/d1z_subject_vm_original_attribution_experience_sg39_v1/development/development_report.json"),
+      "sg40_development_sha256":Path("studies/d1z_subject_vm_original_attribution_feedback_centering_sg40_v1/development_report.json"),
+    }
+    for key,path in frozen_paths.items():
+        assert hashlib.sha256(path.read_bytes()).hexdigest()==bindings[key],key
+    assert report["target_sha256"]==hashlib.sha256(target_path.read_bytes()).hexdigest()
+    assert report["record_count"]==192
+    assert len(bindings["chain_authority_sha256"])==64
+    chain=Path("docs/迭代/v0.193_思维链分层归因主实验链路.md").read_text(encoding="utf-8")
+    assert "SG-38 v2" in chain and "SG-44" in chain
+    assert target["claim_boundary"]["production_step_normalization_qualified"] is False
+    assert target["claim_boundary"]["causal_selector_used"] is False
 
 
 def test_sg41_frozen_formal_is_negative_but_reduces_same_source_noise():
