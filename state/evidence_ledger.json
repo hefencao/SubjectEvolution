@@ -394,6 +394,26 @@
         "studies/d1z_subject_vm_prediction_candidate_relation_pcr0_v1/LOCAL_RUN_COMMANDS.md"
       ],
       "result": "PRED-CR0 target 8de6aaea6507ba211479438ffb0aafc4ace66175e55fe9d792bc4b244edcb668 freezes seeds 68401..68408, 10 source identities, ordinary signed-edge relation scaffold, pair/fact swaps, common-mode, edge/readout cuts, carrier/Action-slot permutations, complete raw live-state audit and independent assessor before any formal development execution."
+    },
+    {
+      "id": "EVID-PRED-CR0-T8DE6-NOT-QUALIFIED",
+      "experiment_id": "PRED-CR0",
+      "class": "DEVELOPMENT_NOT_QUALIFIED_IDENTIFIABILITY",
+      "preregistration_commit": "6e393bb7bf264bd343eb7e91b2afbd6f9a4d171c",
+      "artifacts": [
+        "studies/d1z_subject_vm_prediction_candidate_relation_pcr0_v1/attempt_8de6_not_qualified/target.json",
+        "studies/d1z_subject_vm_prediction_candidate_relation_pcr0_v1/attempt_8de6_not_qualified/development_report.json",
+        "studies/d1z_subject_vm_prediction_candidate_relation_pcr0_v1/attempt_8de6_not_qualified/independent_assessment.json",
+        "studies/d1z_subject_vm_prediction_candidate_relation_pcr0_v1/attempt_8de6_not_qualified/raw/seed_68401.json",
+        "studies/d1z_subject_vm_prediction_candidate_relation_pcr0_v1/attempt_8de6_not_qualified/raw/seed_68402.json",
+        "studies/d1z_subject_vm_prediction_candidate_relation_pcr0_v1/attempt_8de6_not_qualified/raw/seed_68403.json",
+        "studies/d1z_subject_vm_prediction_candidate_relation_pcr0_v1/attempt_8de6_not_qualified/raw/seed_68404.json",
+        "studies/d1z_subject_vm_prediction_candidate_relation_pcr0_v1/attempt_8de6_not_qualified/raw/seed_68405.json",
+        "studies/d1z_subject_vm_prediction_candidate_relation_pcr0_v1/attempt_8de6_not_qualified/raw/seed_68406.json",
+        "studies/d1z_subject_vm_prediction_candidate_relation_pcr0_v1/attempt_8de6_not_qualified/raw/seed_68407.json",
+        "studies/d1z_subject_vm_prediction_candidate_relation_pcr0_v1/attempt_8de6_not_qualified/raw/seed_68408.json"
+      ],
+      "result": "Target 8de6aaea: 8/8 frozen records and independent numerical gates passed, but all intact relation outputs were -1.0 because CR0 graph_sign and upstream PRED-CI0 interpretation sign shared seed parity. The experiment therefore failed to independently identify relation-polarity ownership and is frozen NOT-QUALIFIED. No threshold/runtime change is authorized; replacement adds a same-input CR0 graph-sign intervention and fresh seeds."
     }
   ]
 }

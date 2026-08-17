@@ -606,7 +606,7 @@
     },
     {
       "issue_id": "ISSUE-PRED-CR0",
-      "status": "OPEN_PREREGISTERED_NOT_RUN",
+      "status": "OPEN_IDENTIFIABILITY_REPLACEMENT_REQUIRED",
       "question": "Can existing ordinary Subject Graph activation express a read-only signed relative relation between multiple already interpreted candidate signals without adding a comparator/winner/utility/Q/Action route?",
       "competing_explanations": [
         {
@@ -660,8 +660,8 @@
         {
           "id": "HYP-PREDCR-E-IDENTIFIABILITY",
           "class": "E_task_not_identifiable",
-          "status": "PRIMARY_CONTROL_RISK",
-          "statement": "Pair order/value swaps, common-mode shift, edge/readout cuts, physical Action/node-slot permutation, read-only audit and Action isolation must distinguish ordinary graph relation from study-side subtraction, Action-label lookup or hidden routing.",
+          "status": "CONFIRMED_FIRST_TARGET_CONFOUNDED",
+          "statement": "First target 8de6aaea passed its frozen numerical gates but reused seed parity for both upstream CI0 interpretation sign and CR0 relation graph_sign; all intact relations were -1.0, so graph-polarity ownership was not independently intervened. Replacement must add same-input CR0 edge-sign flip and fresh seeds only.",
           "evidence_ids": [
             "EVID-PRED-CI0-DEVELOPMENT"
           ],

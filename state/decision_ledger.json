@@ -408,6 +408,15 @@
         "EVID-PRED-CR0-PREREGISTRATION"
       ],
       "next_experiment_ids": []
+    },
+    {
+      "id": "DEC-PRED-CR0-T8DE6-NOT-QUALIFIED",
+      "status": "CONFIRMED_REPLACEMENT_REQUIRED",
+      "decision": "Do not promote the 8/8 target 8de6aaea result. Its CR0 graph-sign control is confounded with upstream PRED-CI0 seed-sign, so graph-owned polarity is not independently identified. Freeze the attempt as NOT-QUALIFIED; replacement may only add a same-input graph-sign flip control and fresh seeds, preserving runtime and numeric thresholds.",
+      "basis": [
+        "EVID-PRED-CR0-T8DE6-NOT-QUALIFIED"
+      ],
+      "next_experiment_ids": []
     }
   ]
 }
