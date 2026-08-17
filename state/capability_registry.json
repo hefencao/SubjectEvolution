@@ -55,14 +55,17 @@
         "docs/results/SG57_WHOLE_POPULATION_INTEGRATION.md"
       ],
       "evidence_ids": [
-        "EVID-SG57-FORMAL"
+        "EVID-SG57-FORMAL",
+        "EVID-ATTR-TRACE-01",
+        "EVID-SG57-PSR-01C"
       ],
       "limits": [
         "Stage capability boundary only",
         "Not paper-level proof of arbitrary temporal attribution",
         "Not graded value magnitude",
         "Not full evolved Subject Graph transplantation",
-        "Not a general value system"
+        "Not a general value system",
+        "Post-formal TA-01/PSR-01C stage audits support runtime-owned traceability and fresh physical-realization robustness"
       ]
     },
     {

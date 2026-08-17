@@ -1,0 +1,1040 @@
+{
+  "all_sources_supported": true,
+  "assessor_independence": {
+    "imports_experiment_modules": false,
+    "reads_json_only": true
+  },
+  "claim_boundary": "post-formal stage audit only; does not replace SG-57 formal",
+  "closure_support": true,
+  "compression_contract": "weighted sign-class result is exact-equivalent to every-entity aggregate under frozen single-active-value-node normalized readout",
+  "healthy_recoding_cells": 29,
+  "negative_healthy_recoding_cells": 0,
+  "schema": "se-sg57-psr01c-data-only-independent-assessment-v1",
+  "source_count": 8,
+  "sources": [
+    {
+      "healthy_negative_replicate_count": 0,
+      "healthy_replicate_count": 2,
+      "population_size": 17,
+      "replicates": [
+        {
+          "aggregate_positive": true,
+          "healthy": true,
+          "physical_seed": 1440777529,
+          "recodings": {
+            "rest-contained": {
+              "aggregate_positive": true,
+              "class_counts": {
+                "positive": 5,
+                "zero": 12
+              },
+              "class_metrics": {
+                "positive": {
+                  "edge": 1.1076010316610336,
+                  "physical": 1.7083333333333335
+                },
+                "zero": {
+                  "edge": 0.0,
+                  "physical": 0.0
+                }
+              },
+              "fixture_healthy": true,
+              "injection_healthy": true,
+              "negative_direction": true,
+              "positive_direction": true,
+              "positive_floor": true,
+              "whole_population_mean_edge_reweight": 0.3257650093120687,
+              "whole_population_mean_physical_reweight": 0.502450980392157,
+              "zero_null": true
+            },
+            "signal-contained": {
+              "aggregate_positive": true,
+              "class_counts": {
+                "positive": 5,
+                "zero": 12
+              },
+              "class_metrics": {
+                "positive": {
+                  "edge": 0.30469124764204025,
+                  "physical": 0.375
+                },
+                "zero": {
+                  "edge": 0.0,
+                  "physical": 0.0
+                }
+              },
+              "fixture_healthy": true,
+              "injection_healthy": true,
+              "negative_direction": true,
+              "positive_direction": true,
+              "positive_floor": true,
+              "whole_population_mean_edge_reweight": 0.08961507283589419,
+              "whole_population_mean_physical_reweight": 0.11029411764705882,
+              "zero_null": true
+            }
+          },
+          "replicate": 0
+        },
+        {
+          "aggregate_positive": true,
+          "healthy": true,
+          "physical_seed": 1136374572,
+          "recodings": {
+            "rest-contained": {
+              "aggregate_positive": true,
+              "class_counts": {
+                "positive": 5,
+                "zero": 12
+              },
+              "class_metrics": {
+                "positive": {
+                  "edge": 0.4263925999403,
+                  "physical": 0.3749999999999999
+                },
+                "zero": {
+                  "edge": 0.0,
+                  "physical": 0.0
+                }
+              },
+              "fixture_healthy": true,
+              "injection_healthy": true,
+              "negative_direction": true,
+              "positive_direction": true,
+              "positive_floor": true,
+              "whole_population_mean_edge_reweight": 0.1254095882177353,
+              "whole_population_mean_physical_reweight": 0.11029411764705879,
+              "zero_null": true
+            },
+            "signal-contained": {
+              "aggregate_positive": true,
+              "class_counts": {
+                "positive": 5,
+                "zero": 12
+              },
+              "class_metrics": {
+                "positive": {
+                  "edge": 0.9055830091238022,
+                  "physical": 1.1666666666666665
+                },
+                "zero": {
+                  "edge": 0.0,
+                  "physical": 0.0
+                }
+              },
+              "fixture_healthy": true,
+              "injection_healthy": true,
+              "negative_direction": true,
+              "positive_direction": true,
+              "positive_floor": true,
+              "whole_population_mean_edge_reweight": 0.2663479438599418,
+              "whole_population_mean_physical_reweight": 0.34313725490196073,
+              "zero_null": true
+            }
+          },
+          "replicate": 1
+        }
+      ],
+      "selection_seed": 1402708038,
+      "support": true
+    },
+    {
+      "healthy_negative_replicate_count": 0,
+      "healthy_replicate_count": 2,
+      "population_size": 14,
+      "replicates": [
+        {
+          "aggregate_positive": true,
+          "healthy": true,
+          "physical_seed": 604675192,
+          "recodings": {
+            "rest-contained": {
+              "aggregate_positive": true,
+              "class_counts": {
+                "positive": 9,
+                "zero": 5
+              },
+              "class_metrics": {
+                "positive": {
+                  "edge": 0.6021430939435959,
+                  "physical": 0.5
+                },
+                "zero": {
+                  "edge": 0.0,
+                  "physical": 0.0
+                }
+              },
+              "fixture_healthy": true,
+              "injection_healthy": true,
+              "negative_direction": true,
+              "positive_direction": true,
+              "positive_floor": true,
+              "whole_population_mean_edge_reweight": 0.3870919889637402,
+              "whole_population_mean_physical_reweight": 0.32142857142857145,
+              "zero_null": true
+            },
+            "signal-contained": {
+              "aggregate_positive": true,
+              "class_counts": {
+                "positive": 9,
+                "zero": 5
+              },
+              "class_metrics": {
+                "positive": {
+                  "edge": 0.7207066565752029,
+                  "physical": 0.9166666666666666
+                },
+                "zero": {
+                  "edge": 0.0,
+                  "physical": 0.0
+                }
+              },
+              "fixture_healthy": true,
+              "injection_healthy": true,
+              "negative_direction": true,
+              "positive_direction": true,
+              "positive_floor": true,
+              "whole_population_mean_edge_reweight": 0.463311422084059,
+              "whole_population_mean_physical_reweight": 0.5892857142857143,
+              "zero_null": true
+            }
+          },
+          "replicate": 0
+        },
+        {
+          "aggregate_positive": true,
+          "healthy": true,
+          "physical_seed": 1842259768,
+          "recodings": {
+            "rest-contained": {
+              "aggregate_positive": true,
+              "class_counts": {
+                "positive": 9,
+                "zero": 5
+              },
+              "class_metrics": {
+                "positive": {
+                  "edge": 0.4136224240064621,
+                  "physical": 0.33333333333333337
+                },
+                "zero": {
+                  "edge": 0.0,
+                  "physical": 0.0
+                }
+              },
+              "fixture_healthy": true,
+              "injection_healthy": true,
+              "negative_direction": true,
+              "positive_direction": true,
+              "positive_floor": true,
+              "whole_population_mean_edge_reweight": 0.2659001297184399,
+              "whole_population_mean_physical_reweight": 0.21428571428571433,
+              "zero_null": true
+            },
+            "signal-contained": {
+              "aggregate_positive": true,
+              "class_counts": {
+                "positive": 9,
+                "zero": 5
+              },
+              "class_metrics": {
+                "positive": {
+                  "edge": 1.0211627073585987,
+                  "physical": 1.125
+                },
+                "zero": {
+                  "edge": 0.0,
+                  "physical": 0.0
+                }
+              },
+              "fixture_healthy": true,
+              "injection_healthy": true,
+              "negative_direction": true,
+              "positive_direction": true,
+              "positive_floor": true,
+              "whole_population_mean_edge_reweight": 0.6564617404448134,
+              "whole_population_mean_physical_reweight": 0.7232142857142857,
+              "zero_null": true
+            }
+          },
+          "replicate": 1
+        }
+      ],
+      "selection_seed": 1295433292,
+      "support": true
+    },
+    {
+      "healthy_negative_replicate_count": 0,
+      "healthy_replicate_count": 2,
+      "population_size": 19,
+      "replicates": [
+        {
+          "aggregate_positive": true,
+          "healthy": true,
+          "physical_seed": 1942978544,
+          "recodings": {
+            "rest-contained": {
+              "aggregate_positive": true,
+              "class_counts": {
+                "positive": 6,
+                "zero": 13
+              },
+              "class_metrics": {
+                "positive": {
+                  "edge": 0.7568849585950375,
+                  "physical": 0.5833333333333333
+                },
+                "zero": {
+                  "edge": 0.0,
+                  "physical": 0.0
+                }
+              },
+              "fixture_healthy": true,
+              "injection_healthy": true,
+              "negative_direction": true,
+              "positive_direction": true,
+              "positive_floor": true,
+              "whole_population_mean_edge_reweight": 0.23901630271422236,
+              "whole_population_mean_physical_reweight": 0.18421052631578946,
+              "zero_null": true
+            },
+            "signal-contained": {
+              "aggregate_positive": true,
+              "class_counts": {
+                "positive": 6,
+                "zero": 13
+              },
+              "class_metrics": {
+                "positive": {
+                  "edge": 0.6808331231586635,
+                  "physical": 0.5416666666666665
+                },
+                "zero": {
+                  "edge": 0.0,
+                  "physical": 0.0
+                }
+              },
+              "fixture_healthy": true,
+              "injection_healthy": true,
+              "negative_direction": true,
+              "positive_direction": true,
+              "positive_floor": true,
+              "whole_population_mean_edge_reweight": 0.21499993362905165,
+              "whole_population_mean_physical_reweight": 0.17105263157894732,
+              "zero_null": true
+            }
+          },
+          "replicate": 0
+        },
+        {
+          "aggregate_positive": true,
+          "healthy": true,
+          "physical_seed": 206533471,
+          "recodings": {
+            "rest-contained": {
+              "aggregate_positive": true,
+              "class_counts": {
+                "positive": 6,
+                "zero": 13
+              },
+              "class_metrics": {
+                "positive": {
+                  "edge": 1.305329262278974,
+                  "physical": 1.3333333333333335
+                },
+                "zero": {
+                  "edge": 0.0,
+                  "physical": 0.0
+                }
+              },
+              "fixture_healthy": true,
+              "injection_healthy": true,
+              "negative_direction": true,
+              "positive_direction": true,
+              "positive_floor": true,
+              "whole_population_mean_edge_reweight": 0.412209240719676,
+              "whole_population_mean_physical_reweight": 0.42105263157894735,
+              "zero_null": true
+            },
+            "signal-contained": {
+              "aggregate_positive": true,
+              "class_counts": {
+                "positive": 6,
+                "zero": 13
+              },
+              "class_metrics": {
+                "positive": {
+                  "edge": 0.5640720631927252,
+                  "physical": 0.5833333333333335
+                },
+                "zero": {
+                  "edge": 0.0,
+                  "physical": 0.0
+                }
+              },
+              "fixture_healthy": true,
+              "injection_healthy": true,
+              "negative_direction": true,
+              "positive_direction": true,
+              "positive_floor": true,
+              "whole_population_mean_edge_reweight": 0.17812801995559743,
+              "whole_population_mean_physical_reweight": 0.18421052631578952,
+              "zero_null": true
+            }
+          },
+          "replicate": 1
+        }
+      ],
+      "selection_seed": 483316320,
+      "support": true
+    },
+    {
+      "healthy_negative_replicate_count": 0,
+      "healthy_replicate_count": 2,
+      "population_size": 19,
+      "replicates": [
+        {
+          "aggregate_positive": true,
+          "healthy": true,
+          "physical_seed": 621819337,
+          "recodings": {
+            "rest-contained": {
+              "aggregate_positive": true,
+              "class_counts": {
+                "positive": 6,
+                "zero": 13
+              },
+              "class_metrics": {
+                "positive": {
+                  "edge": 1.1703753918409348,
+                  "physical": 1.625
+                },
+                "zero": {
+                  "edge": 0.0,
+                  "physical": 0.0
+                }
+              },
+              "fixture_healthy": true,
+              "injection_healthy": true,
+              "negative_direction": true,
+              "positive_direction": true,
+              "positive_floor": true,
+              "whole_population_mean_edge_reweight": 0.36959222900240046,
+              "whole_population_mean_physical_reweight": 0.5131578947368421,
+              "zero_null": true
+            },
+            "signal-contained": {
+              "aggregate_positive": true,
+              "class_counts": {
+                "positive": 6,
+                "zero": 13
+              },
+              "class_metrics": {
+                "positive": {
+                  "edge": 0.4246767833828926,
+                  "physical": 0.4166666666666666
+                },
+                "zero": {
+                  "edge": 0.0,
+                  "physical": 0.0
+                }
+              },
+              "fixture_healthy": true,
+              "injection_healthy": true,
+              "negative_direction": true,
+              "positive_direction": true,
+              "positive_floor": true,
+              "whole_population_mean_edge_reweight": 0.13410845791038714,
+              "whole_population_mean_physical_reweight": 0.13157894736842102,
+              "zero_null": true
+            }
+          },
+          "replicate": 0
+        },
+        {
+          "aggregate_positive": true,
+          "healthy": true,
+          "physical_seed": 1641077045,
+          "recodings": {
+            "rest-contained": {
+              "aggregate_positive": true,
+              "class_counts": {
+                "positive": 6,
+                "zero": 13
+              },
+              "class_metrics": {
+                "positive": {
+                  "edge": 1.2528964802622795,
+                  "physical": 1.375
+                },
+                "zero": {
+                  "edge": 0.0,
+                  "physical": 0.0
+                }
+              },
+              "fixture_healthy": true,
+              "injection_healthy": true,
+              "negative_direction": true,
+              "positive_direction": true,
+              "positive_floor": true,
+              "whole_population_mean_edge_reweight": 0.3956515200828251,
+              "whole_population_mean_physical_reweight": 0.4342105263157895,
+              "zero_null": true
+            },
+            "signal-contained": {
+              "aggregate_positive": true,
+              "class_counts": {
+                "positive": 6,
+                "zero": 13
+              },
+              "class_metrics": {
+                "positive": {
+                  "edge": 0.8281338214874268,
+                  "physical": 1.2083333333333335
+                },
+                "zero": {
+                  "edge": 0.0,
+                  "physical": 0.0
+                }
+              },
+              "fixture_healthy": true,
+              "injection_healthy": true,
+              "negative_direction": true,
+              "positive_direction": true,
+              "positive_floor": true,
+              "whole_population_mean_edge_reweight": 0.26151594362760844,
+              "whole_population_mean_physical_reweight": 0.3815789473684211,
+              "zero_null": true
+            }
+          },
+          "replicate": 1
+        }
+      ],
+      "selection_seed": 1895041237,
+      "support": true
+    },
+    {
+      "healthy_negative_replicate_count": 0,
+      "healthy_replicate_count": 2,
+      "population_size": 19,
+      "replicates": [
+        {
+          "aggregate_positive": true,
+          "healthy": true,
+          "physical_seed": 1172874876,
+          "recodings": {
+            "rest-contained": {
+              "aggregate_positive": true,
+              "class_counts": {
+                "positive": 14,
+                "zero": 5
+              },
+              "class_metrics": {
+                "positive": {
+                  "edge": 0.7887384667992592,
+                  "physical": 1.1666666666666665
+                },
+                "zero": {
+                  "edge": 0.0,
+                  "physical": 0.0
+                }
+              },
+              "fixture_healthy": true,
+              "injection_healthy": true,
+              "negative_direction": true,
+              "positive_direction": true,
+              "positive_floor": true,
+              "whole_population_mean_edge_reweight": 0.5811757123784015,
+              "whole_population_mean_physical_reweight": 0.8596491228070174,
+              "zero_null": true
+            },
+            "signal-contained": {
+              "aggregate_positive": true,
+              "class_counts": {
+                "positive": 14,
+                "zero": 5
+              },
+              "class_metrics": {
+                "positive": {
+                  "edge": 0.5562135055661201,
+                  "physical": 0.45833333333333337
+                },
+                "zero": {
+                  "edge": 0.0,
+                  "physical": 0.0
+                }
+              },
+              "fixture_healthy": true,
+              "injection_healthy": true,
+              "negative_direction": true,
+              "positive_direction": true,
+              "positive_floor": true,
+              "whole_population_mean_edge_reweight": 0.40984153041714116,
+              "whole_population_mean_physical_reweight": 0.33771929824561403,
+              "zero_null": true
+            }
+          },
+          "replicate": 0
+        },
+        {
+          "aggregate_positive": true,
+          "healthy": true,
+          "physical_seed": 1901382006,
+          "recodings": {
+            "rest-contained": {
+              "aggregate_positive": true,
+              "class_counts": {
+                "positive": 14,
+                "zero": 5
+              },
+              "class_metrics": {
+                "positive": {
+                  "edge": 0.4485284239053726,
+                  "physical": 0.7916666666666667
+                },
+                "zero": {
+                  "edge": 0.0,
+                  "physical": 0.0
+                }
+              },
+              "fixture_healthy": true,
+              "injection_healthy": true,
+              "negative_direction": true,
+              "positive_direction": true,
+              "positive_floor": true,
+              "whole_population_mean_edge_reweight": 0.3304946281408009,
+              "whole_population_mean_physical_reweight": 0.5833333333333334,
+              "zero_null": true
+            },
+            "signal-contained": {
+              "aggregate_positive": true,
+              "class_counts": {
+                "positive": 14,
+                "zero": 5
+              },
+              "class_metrics": {
+                "positive": {
+                  "edge": 1.0668650716543198,
+                  "physical": 1.0416666666666665
+                },
+                "zero": {
+                  "edge": 0.0,
+                  "physical": 0.0
+                }
+              },
+              "fixture_healthy": true,
+              "injection_healthy": true,
+              "negative_direction": true,
+              "positive_direction": true,
+              "positive_floor": true,
+              "whole_population_mean_edge_reweight": 0.7861111054294988,
+              "whole_population_mean_physical_reweight": 0.7675438596491228,
+              "zero_null": true
+            }
+          },
+          "replicate": 1
+        }
+      ],
+      "selection_seed": 768908770,
+      "support": true
+    },
+    {
+      "healthy_negative_replicate_count": 0,
+      "healthy_replicate_count": 1,
+      "population_size": 34,
+      "replicates": [
+        {
+          "aggregate_positive": true,
+          "healthy": false,
+          "physical_seed": 619288258,
+          "recodings": {
+            "rest-contained": {
+              "aggregate_positive": true,
+              "class_counts": {
+                "positive": 13,
+                "zero": 21
+              },
+              "class_metrics": {
+                "positive": {
+                  "edge": 0.31919082067906857,
+                  "physical": 0.5416666666666666
+                },
+                "zero": {
+                  "edge": 0.0,
+                  "physical": 0.0
+                }
+              },
+              "fixture_healthy": false,
+              "injection_healthy": true,
+              "negative_direction": true,
+              "positive_direction": true,
+              "positive_floor": false,
+              "whole_population_mean_edge_reweight": 0.12204354908317327,
+              "whole_population_mean_physical_reweight": 0.2071078431372549,
+              "zero_null": true
+            },
+            "signal-contained": {
+              "aggregate_positive": true,
+              "class_counts": {
+                "positive": 13,
+                "zero": 21
+              },
+              "class_metrics": {
+                "positive": {
+                  "edge": 0.8203380405902863,
+                  "physical": 0.875
+                },
+                "zero": {
+                  "edge": 0.0,
+                  "physical": 0.0
+                }
+              },
+              "fixture_healthy": true,
+              "injection_healthy": true,
+              "negative_direction": true,
+              "positive_direction": true,
+              "positive_floor": true,
+              "whole_population_mean_edge_reweight": 0.31365866257863884,
+              "whole_population_mean_physical_reweight": 0.33455882352941174,
+              "zero_null": true
+            }
+          },
+          "replicate": 0
+        },
+        {
+          "aggregate_positive": true,
+          "healthy": true,
+          "physical_seed": 1748945354,
+          "recodings": {
+            "rest-contained": {
+              "aggregate_positive": true,
+              "class_counts": {
+                "positive": 13,
+                "zero": 21
+              },
+              "class_metrics": {
+                "positive": {
+                  "edge": 1.0016122236847878,
+                  "physical": 1.4583333333333335
+                },
+                "zero": {
+                  "edge": 0.0,
+                  "physical": 0.0
+                }
+              },
+              "fixture_healthy": true,
+              "injection_healthy": true,
+              "negative_direction": true,
+              "positive_direction": true,
+              "positive_floor": true,
+              "whole_population_mean_edge_reweight": 0.38296937964418354,
+              "whole_population_mean_physical_reweight": 0.5575980392156863,
+              "zero_null": true
+            },
+            "signal-contained": {
+              "aggregate_positive": true,
+              "class_counts": {
+                "positive": 13,
+                "zero": 21
+              },
+              "class_metrics": {
+                "positive": {
+                  "edge": 0.5793121475726366,
+                  "physical": 0.5833333333333333
+                },
+                "zero": {
+                  "edge": 0.0,
+                  "physical": 0.0
+                }
+              },
+              "fixture_healthy": true,
+              "injection_healthy": true,
+              "negative_direction": true,
+              "positive_direction": true,
+              "positive_floor": true,
+              "whole_population_mean_edge_reweight": 0.22150170348365517,
+              "whole_population_mean_physical_reweight": 0.22303921568627447,
+              "zero_null": true
+            }
+          },
+          "replicate": 1
+        }
+      ],
+      "selection_seed": 86853763,
+      "support": true
+    },
+    {
+      "healthy_negative_replicate_count": 0,
+      "healthy_replicate_count": 1,
+      "population_size": 29,
+      "replicates": [
+        {
+          "aggregate_positive": true,
+          "healthy": true,
+          "physical_seed": 441518383,
+          "recodings": {
+            "rest-contained": {
+              "aggregate_positive": true,
+              "class_counts": {
+                "negative": 1,
+                "positive": 10,
+                "zero": 18
+              },
+              "class_metrics": {
+                "negative": {
+                  "edge": -1.662474662065506,
+                  "physical": -1.875
+                },
+                "positive": {
+                  "edge": 0.9100394546985626,
+                  "physical": 1.0
+                },
+                "zero": {
+                  "edge": 0.0,
+                  "physical": 0.0
+                }
+              },
+              "fixture_healthy": true,
+              "injection_healthy": true,
+              "negative_direction": true,
+              "positive_direction": true,
+              "positive_floor": true,
+              "whole_population_mean_edge_reweight": 0.2564799960317283,
+              "whole_population_mean_physical_reweight": 0.2801724137931034,
+              "zero_null": true
+            },
+            "signal-contained": {
+              "aggregate_positive": true,
+              "class_counts": {
+                "negative": 1,
+                "positive": 10,
+                "zero": 18
+              },
+              "class_metrics": {
+                "negative": {
+                  "edge": -1.5580755472183228,
+                  "physical": -1.958333333333333
+                },
+                "positive": {
+                  "edge": 0.9325671084225178,
+                  "physical": 1.125
+                },
+                "zero": {
+                  "edge": 0.0,
+                  "physical": 0.0
+                }
+              },
+              "fixture_healthy": true,
+              "injection_healthy": true,
+              "negative_direction": true,
+              "positive_direction": true,
+              "positive_floor": true,
+              "whole_population_mean_edge_reweight": 0.26784812196575364,
+              "whole_population_mean_physical_reweight": 0.32040229885057475,
+              "zero_null": true
+            }
+          },
+          "replicate": 0
+        },
+        {
+          "aggregate_positive": false,
+          "healthy": false,
+          "physical_seed": 217337868,
+          "recodings": {
+            "rest-contained": {
+              "aggregate_positive": false,
+              "class_counts": {
+                "negative": 1,
+                "positive": 10,
+                "zero": 18
+              },
+              "class_metrics": {
+                "negative": {
+                  "edge": -0.819445788860321,
+                  "physical": -1.1666666666666665
+                },
+                "positive": {
+                  "edge": 0.5683712810277939,
+                  "physical": 0.0
+                },
+                "zero": {
+                  "edge": 0.0,
+                  "physical": 0.0
+                }
+              },
+              "fixture_healthy": false,
+              "injection_healthy": true,
+              "negative_direction": true,
+              "positive_direction": false,
+              "positive_floor": true,
+              "whole_population_mean_edge_reweight": 0.16773334556612476,
+              "whole_population_mean_physical_reweight": -0.04022988505747126,
+              "zero_null": true
+            },
+            "signal-contained": {
+              "aggregate_positive": true,
+              "class_counts": {
+                "negative": 1,
+                "positive": 10,
+                "zero": 18
+              },
+              "class_metrics": {
+                "negative": {
+                  "edge": -1.0301558077335358,
+                  "physical": -1.0833333333333335
+                },
+                "positive": {
+                  "edge": 0.46874117851257324,
+                  "physical": 0.41666666666666663
+                },
+                "zero": {
+                  "edge": 0.0,
+                  "physical": 0.0
+                }
+              },
+              "fixture_healthy": true,
+              "injection_healthy": true,
+              "negative_direction": true,
+              "positive_direction": true,
+              "positive_floor": true,
+              "whole_population_mean_edge_reweight": 0.12611227508248954,
+              "whole_population_mean_physical_reweight": 0.10632183908045975,
+              "zero_null": true
+            }
+          },
+          "replicate": 1
+        }
+      ],
+      "selection_seed": 1235022386,
+      "support": true
+    },
+    {
+      "healthy_negative_replicate_count": 0,
+      "healthy_replicate_count": 1,
+      "population_size": 14,
+      "replicates": [
+        {
+          "aggregate_positive": true,
+          "healthy": false,
+          "physical_seed": 1399909802,
+          "recodings": {
+            "rest-contained": {
+              "aggregate_positive": true,
+              "class_counts": {
+                "positive": 5,
+                "zero": 9
+              },
+              "class_metrics": {
+                "positive": {
+                  "edge": 0.46329355239868164,
+                  "physical": 0.20833333333333337
+                },
+                "zero": {
+                  "edge": 0.0,
+                  "physical": 0.0
+                }
+              },
+              "fixture_healthy": true,
+              "injection_healthy": true,
+              "negative_direction": true,
+              "positive_direction": true,
+              "positive_floor": true,
+              "whole_population_mean_edge_reweight": 0.16546198299952916,
+              "whole_population_mean_physical_reweight": 0.07440476190476193,
+              "zero_null": true
+            },
+            "signal-contained": {
+              "aggregate_positive": true,
+              "class_counts": {
+                "positive": 5,
+                "zero": 9
+              },
+              "class_metrics": {
+                "positive": {
+                  "edge": 0.7706659892573953,
+                  "physical": 1.0
+                },
+                "zero": {
+                  "edge": 0.0,
+                  "physical": 0.0
+                }
+              },
+              "fixture_healthy": false,
+              "injection_healthy": true,
+              "negative_direction": true,
+              "positive_direction": true,
+              "positive_floor": false,
+              "whole_population_mean_edge_reweight": 0.2752378533062126,
+              "whole_population_mean_physical_reweight": 0.35714285714285715,
+              "zero_null": true
+            }
+          },
+          "replicate": 0
+        },
+        {
+          "aggregate_positive": true,
+          "healthy": true,
+          "physical_seed": 1882258165,
+          "recodings": {
+            "rest-contained": {
+              "aggregate_positive": true,
+              "class_counts": {
+                "positive": 5,
+                "zero": 9
+              },
+              "class_metrics": {
+                "positive": {
+                  "edge": 0.9343832414597273,
+                  "physical": 1.2083333333333333
+                },
+                "zero": {
+                  "edge": 0.0,
+                  "physical": 0.0
+                }
+              },
+              "fixture_healthy": true,
+              "injection_healthy": true,
+              "negative_direction": true,
+              "positive_direction": true,
+              "positive_floor": true,
+              "whole_population_mean_edge_reweight": 0.33370830052133116,
+              "whole_population_mean_physical_reweight": 0.431547619047619,
+              "zero_null": true
+            },
+            "signal-contained": {
+              "aggregate_positive": true,
+              "class_counts": {
+                "positive": 5,
+                "zero": 9
+              },
+              "class_metrics": {
+                "positive": {
+                  "edge": 0.5530123114585876,
+                  "physical": 0.5416666666666667
+                },
+                "zero": {
+                  "edge": 0.0,
+                  "physical": 0.0
+                }
+              },
+              "fixture_healthy": true,
+              "injection_healthy": true,
+              "negative_direction": true,
+              "positive_direction": true,
+              "positive_floor": true,
+              "whole_population_mean_edge_reweight": 0.1975043969494956,
+              "whole_population_mean_physical_reweight": 0.193452380952381,
+              "zero_null": true
+            }
+          },
+          "replicate": 1
+        }
+      ],
+      "selection_seed": 575428160,
+      "support": true
+    }
+  ],
+  "status": "COMPLETE-DATA-ONLY-INDEPENDENT-ASSESSMENT",
+  "supported_source_count": 8,
+  "target_sha256": "1daa5fd0d352f4c76ca91318ba9defa2b50cc723ddb60017a6127eb843c8b0ec",
+  "total_recoding_cells": 32
+}
