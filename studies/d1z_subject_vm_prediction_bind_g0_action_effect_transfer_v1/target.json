@@ -1,7 +1,7 @@
 {
-  "schema": "se-subject-vm-bind-g0-target-v1",
+  "schema": "se-subject-vm-bind-g0-target-v2",
   "stage": "BIND-G0",
-  "parent_authority": "8c7bb6e3be1498f0c81ba87bd9f668560aa24ffe",
+  "parent_authority": "9f88d6eb58f8e9af23769881428f56e904ecf337",
   "evidence_class": "DEVELOPMENT",
   "development_seeds": [
     65201,
@@ -104,6 +104,15 @@
     "E_identifiability": "reversed recoding plus binding-cut, representation-cut, source-copy, and equal-exposure scratch separate reusable representation from binding copy/leakage"
   },
   "claim_boundary": "fixed-topology linear visible-feature Objective-Fact representation reuse with recalibratable sampled-Action binding only; no Action control, value/reward, arbitrary remap, nonlinear/open-ended generalization, topology evolution, selection/evolution, or planning claim",
+  "replacement_audit": {
+    "supersedes_target": "60f7432cf42e7a9847ac827eb35c096fe3c415f4ecb2ee000923561a73566458",
+    "reason": "observer-only repair: first run hard-coded node learned-delta exact-zero instead of recording runtime state",
+    "scientific_parameters_changed": false,
+    "thresholds_changed": false,
+    "arms_changed": false,
+    "seeds_changed": false,
+    "exposure_changed": false
+  },
   "formal_evidence": false,
   "source_identity": [
     {
@@ -124,7 +133,7 @@
     },
     {
       "path": "src/se/experiments/subject_vm_prediction_bind_g0_action_effect_transfer.py",
-      "sha256": "1f1bd8a51639cb1e356db45c4fc763f81b287fc4510be2ab705292ec4873e41a"
+      "sha256": "e43803cca6756c381c63c61d8b519b57bd50eac249f0f5bb030d239bdd9de7a4"
     },
     {
       "path": "tests/test_subject_vm_prediction_p1.py",
@@ -144,12 +153,12 @@
     },
     {
       "path": "studies/d1z_subject_vm_prediction_bind_g0_action_effect_transfer_v1/independent_assessment.py",
-      "sha256": "704e32c3830e1b47f2640b78acf6639f08658ad7d6e9ad6b0890b697305ff227"
+      "sha256": "17ea1e100279a88914fde16a66425bb068bd2a6cb8f522b5a11fbfe588abc2de"
     },
     {
       "path": "docs/迭代/v0.193_BIND_G0_ActionEffectBindingTransfer.md",
       "sha256": "5dd98736d7b10fce16c1868b4bae5849f517b5b3ebe1568578e19ab511bf4ec3"
     }
   ],
-  "canonical_sha256": "60f7432cf42e7a9847ac827eb35c096fe3c415f4ecb2ee000923561a73566458"
+  "canonical_sha256": "0399f46af2dfe9fb4585640707f00c9124ecd950e1e00979421e12af14d17946"
 }
