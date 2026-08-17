@@ -390,10 +390,10 @@
       "class": "PREREGISTRATION",
       "preregistration_commit": "af59f36eb1005f5ef832c7f6f919f583a8b49a8f",
       "artifacts": [
-        "studies/d1z_subject_vm_prediction_candidate_relation_pcr0_v1/target.json",
+        "studies/d1z_subject_vm_prediction_candidate_relation_pcr0_v1/attempt_8de6_not_qualified/target.json",
         "studies/d1z_subject_vm_prediction_candidate_relation_pcr0_v1/LOCAL_RUN_COMMANDS.md"
       ],
-      "result": "PRED-CR0 target 8de6aaea6507ba211479438ffb0aafc4ace66175e55fe9d792bc4b244edcb668 freezes seeds 68401..68408, 10 source identities, ordinary signed-edge relation scaffold, pair/fact swaps, common-mode, edge/readout cuts, carrier/Action-slot permutations, complete raw live-state audit and independent assessor before any formal development execution."
+      "result": "First PRED-CR0 preregistration source commit af59f36e froze target 8de6aaea and seeds 68401..68408 before execution. That target is preserved under attempt_8de6_not_qualified/ and later frozen NOT-QUALIFIED for graph-sign/upstream seed-parity confounding; it is not the replacement target."
     },
     {
       "id": "EVID-PRED-CR0-T8DE6-NOT-QUALIFIED",
@@ -414,6 +414,18 @@
         "studies/d1z_subject_vm_prediction_candidate_relation_pcr0_v1/attempt_8de6_not_qualified/raw/seed_68408.json"
       ],
       "result": "Target 8de6aaea: 8/8 frozen records and independent numerical gates passed, but all intact relation outputs were -1.0 because CR0 graph_sign and upstream PRED-CI0 interpretation sign shared seed parity. The experiment therefore failed to independently identify relation-polarity ownership and is frozen NOT-QUALIFIED. No threshold/runtime change is authorized; replacement adds a same-input CR0 graph-sign intervention and fresh seeds."
+    },
+    {
+      "id": "EVID-PRED-CR0-REPLACEMENT-IDENTIFIABILITY",
+      "experiment_id": "PRED-CR0",
+      "class": "IDENTIFIABILITY_REPAIR",
+      "artifacts": [
+        "src/se/experiments/subject_vm_prediction_candidate_relation_pcr0.py",
+        "studies/d1z_subject_vm_prediction_candidate_relation_pcr0_v1/independent_assessment.py",
+        "studies/d1z_subject_vm_prediction_candidate_relation_pcr0_v1/owner_audit.json",
+        "docs/迭代/v0.193_PRED_CR0_候选解释相对关系显化.md"
+      ],
+      "result": "Replacement preserves existing relation formula/runtime/numeric thresholds and adds only a within-record same-input CR0 relation-edge sign-flip intervention plus fresh seeds 68501..68508, breaking the first target upstream/CR0 shared seed-sign confound. Smoke/upstream/state regressions 18/18 passed; no formal replacement seed run yet."
     }
   ]
 }

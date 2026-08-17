@@ -25,7 +25,7 @@ STAGE = "PRED-CR0"
 TARGET_SCHEMA = "se-subject-vm-pred-cr0-target-v1"
 RECORD_SCHEMA = "se-subject-vm-pred-cr0-record-v1"
 REPORT_SCHEMA = "se-subject-vm-pred-cr0-development-report-v1"
-DEVELOPMENT_SEEDS = (68401, 68402, 68403, 68404, 68405, 68406, 68407, 68408)
+DEVELOPMENT_SEEDS = (68501, 68502, 68503, 68504, 68505, 68506, 68507, 68508)
 
 LEFT_INPUT_PORT = 14
 RIGHT_INPUT_PORT = 15
@@ -107,10 +107,11 @@ def target_payload() -> dict[str, Any]:
             "upstream_candidate_interpretation": "train PRED-CI0 style on three contexts, obtain A0/A1 heldout interpretations before any probe Action sampling/commit",
             "relation_execution": "for each probe create a fresh clone of the same live runtime, configure only ordinary input carriers and signed graph edges, execute ordinary activation with candidate interpretations in ports 14/15, read relation-node state, discard clone",
             "pair_order_control": "feed (right,left) through the same ordered-pair ports; relation must negate",
+            "graph_sign_intervention": "holding the exact same left/right candidate interpretation values fixed, invert only the two CR0 relation-edge signs; relation must negate",
             "candidate_fact_swap_control": "reuse PRED-CI0 swapped-fact interpretations; relation must negate relative to intact",
             "common_mode_control": f"add +{p.common_shift} to both left/right signals; relation must remain unchanged",
             "causal_cuts": ["left edge=0", "right edge=0", "relation node unexpressed"],
-            "graph_sign_control": "odd/even frozen seed alternation owns relation polarity",
+            "graph_sign_control": "odd/even seed parameterization remains, but ownership is identified only by the within-record same-input relation-edge sign-flip intervention",
             "relation_node_slot_control": "swap physical left/right carrier node slots while preserving ordered-pair roles",
             "physical_action_slot_control": "reuse PRED-CI0 action-source-node permutation and compare Action-aligned interpretations/relation",
             "raw_live_state_audit": "store full live storage/prediction-owner arrays before/after every relation probe; relation execution only touches discarded clones",
@@ -137,7 +138,7 @@ def target_payload() -> dict[str, Any]:
             "B_owner_missing": "ordinary multi-input signed-edge activation is tested first; no comparator owner is admitted",
             "C_value_system_absent": "controlled CI0 interpretation signals isolate relation reachability only; general evolved value is not claimed",
             "D_selection_pressure_insufficient": "not applicable to a read-only non-selection component",
-            "E_task_not_identifiable": "pair/fact swaps, common-mode, graph-sign alternation, two edge cuts, relation-node cut, two slot permutations, raw state and Action isolation distinguish graph relation from study-side winner/comparator",
+            "E_task_not_identifiable": "same-input graph-sign intervention plus pair/fact swaps, common-mode, two edge cuts, relation-node cut, two slot permutations, raw state and Action isolation distinguish graph relation from upstream seed-sign confounding or study-side winner/comparator",
         },
         "claim_boundary": "bounded study-only reachability: existing ordinary fixed-topology Subject Graph can express a read-only ordered-pair signed relative relation over already interpreted candidate signals; no ranking, winner, preference, utility/Q, Action routing/control, planning, evolved general value, or topology learning",
         "formal_evidence": False,
@@ -201,7 +202,7 @@ def _raw_live_snapshot(runtime) -> dict[str, Any]:
     }
 
 
-def _configure_relation_scaffold(sandbox, *, seed: int, swap_carrier_slots: bool = False, left_cut: bool = False, right_cut: bool = False, readout_cut: bool = False) -> None:
+def _configure_relation_scaffold(sandbox, *, seed: int, swap_carrier_slots: bool = False, left_cut: bool = False, right_cut: bool = False, readout_cut: bool = False, flip_graph_sign: bool = False) -> None:
     assert sandbox.storage is not None
     s = sandbox.storage
     left_node, right_node = ((RIGHT_NODE, LEFT_NODE) if swap_carrier_slots else (LEFT_NODE, RIGHT_NODE))
@@ -224,7 +225,7 @@ def _configure_relation_scaffold(sandbox, *, seed: int, swap_carrier_slots: bool
     s.node_input_gate[0, right_node] = np.float32(1.0)
     if readout_cut:
         s.node_expressed[0, RELATION_NODE] = False
-    sign = _graph_sign(seed)
+    sign = -_graph_sign(seed) if flip_graph_sign else _graph_sign(seed)
     for edge in (LEFT_EDGE, RIGHT_EDGE):
         # If the relation node is cut, its inbound edges must also be unexpressed so
         # the ordinary Stage-2 endpoint invariant remains valid.  This is still a
@@ -242,12 +243,12 @@ def _configure_relation_scaffold(sandbox, *, seed: int, swap_carrier_slots: bool
     s.validate_internal()
 
 
-def _evaluate_relation(runtime, *, seed: int, left: float, right: float, tick: int, swap_carrier_slots: bool = False, left_cut: bool = False, right_cut: bool = False, readout_cut: bool = False) -> dict[str, Any]:
+def _evaluate_relation(runtime, *, seed: int, left: float, right: float, tick: int, swap_carrier_slots: bool = False, left_cut: bool = False, right_cut: bool = False, readout_cut: bool = False, flip_graph_sign: bool = False) -> dict[str, Any]:
     before = _raw_live_snapshot(runtime)
     sandbox = runtime.clone()
     _configure_relation_scaffold(
         sandbox, seed=seed, swap_carrier_slots=swap_carrier_slots,
-        left_cut=left_cut, right_cut=right_cut, readout_cut=readout_cut,
+        left_cut=left_cut, right_cut=right_cut, readout_cut=readout_cut, flip_graph_sign=flip_graph_sign,
     )
     assert sandbox.storage is not None
     inputs = np.zeros((1, 16), dtype=np.float32)
@@ -268,7 +269,7 @@ def _evaluate_relation(runtime, *, seed: int, left: float, right: float, tick: i
         "action_potentials": [float(x) for x in result.action_potentials[0]],
         "live_before": before, "live_after": after,
         "swap_carrier_slots": bool(swap_carrier_slots),
-        "left_cut": bool(left_cut), "right_cut": bool(right_cut), "readout_cut": bool(readout_cut),
+        "left_cut": bool(left_cut), "right_cut": bool(right_cut), "readout_cut": bool(readout_cut), "flip_graph_sign": bool(flip_graph_sign),
     }
 
 
@@ -286,6 +287,7 @@ def _build_record(*, seed: int, heldout_fold: int, target_sha256: str = "SMOKE")
     relation = {
         "intact": _evaluate_relation(intact, seed=seed, left=left, right=right, tick=base_tick),
         "pair_swapped": _evaluate_relation(intact, seed=seed, left=right, right=left, tick=base_tick + 1),
+        "graph_sign_flipped": _evaluate_relation(intact, seed=seed, left=left, right=right, tick=base_tick + 9, flip_graph_sign=True),
         "fact_swapped": _evaluate_relation(intact, seed=seed, left=swapped_left, right=swapped_right, tick=base_tick + 2),
         "common_shift": _evaluate_relation(intact, seed=seed, left=left + p.common_shift, right=right + p.common_shift, tick=base_tick + 3),
         "left_cut": _evaluate_relation(intact, seed=seed, left=left, right=right, tick=base_tick + 4, left_cut=True),
@@ -331,6 +333,7 @@ def _gates_from_record(record: dict[str, Any], p: Parameters) -> dict[str, bool]
     intact = float(rel["intact"]["relation"])
     expected = _expected_relation(seed=seed, left=left, right=right)
     pair_swapped = float(rel["pair_swapped"]["relation"])
+    graph_sign_flipped = float(rel["graph_sign_flipped"]["relation"])
     fact_swapped = float(rel["fact_swapped"]["relation"])
     shifted = float(rel["common_shift"]["relation"])
     left_cut = float(rel["left_cut"]["relation"])
@@ -349,6 +352,7 @@ def _gates_from_record(record: dict[str, Any], p: Parameters) -> dict[str, bool]
         "upstream_interpretation_supported": max(abs(left - expected_upstream[0]), abs(right - expected_upstream[1])) <= p.upstream_interpretation_abs_error_max,
         "relation_matches_graph": abs(intact - expected) <= p.relation_abs_error_max,
         "pair_order_antisymmetry": abs(pair_swapped + intact) <= p.antisymmetry_abs_error_max,
+        "graph_sign_intervention": abs(graph_sign_flipped + intact) <= p.antisymmetry_abs_error_max,
         "fact_swap_antisymmetry": abs(fact_swapped + intact) <= p.antisymmetry_abs_error_max,
         "common_mode_invariance": abs(shifted - intact) <= p.common_mode_abs_diff_max,
         "left_edge_cut": abs(left_cut - expected_left_cut) <= p.cut_abs_error_max,

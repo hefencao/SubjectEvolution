@@ -417,6 +417,16 @@
         "EVID-PRED-CR0-T8DE6-NOT-QUALIFIED"
       ],
       "next_experiment_ids": []
+    },
+    {
+      "id": "DEC-PRED-CR0-REPLACEMENT-IDENTIFIABILITY",
+      "status": "CONFIRMED_IMPLEMENTED_NOT_PREREGISTERED",
+      "decision": "Repair only PRED-CR0 identifiability by adding a same-input CR0 relation-edge sign-flip intervention and fresh seeds 68501..68508. Preserve the relation formula, existing runtime, prior numerical thresholds and all no-comparator/no-Action/no-topology boundaries.",
+      "basis": [
+        "EVID-PRED-CR0-T8DE6-NOT-QUALIFIED",
+        "EVID-PRED-CR0-REPLACEMENT-IDENTIFIABILITY"
+      ],
+      "next_experiment_ids": []
     }
   ]
 }

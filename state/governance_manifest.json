@@ -30,8 +30,8 @@
   "active_task": {
     "id": "PRED-CR0",
     "type": "DEVELOPMENT_COMPONENT",
-    "status": "HOLD_REPLACEMENT_REQUIRED_IDENTIFIABILITY",
-    "purpose": "PRED-CR0 first frozen panel 8de6aaea is NOT-QUALIFIED because CR0 graph-sign seed parity is confounded with upstream PRED-CI0 sign. Admit only an identifiability repair adding a same-input relation-edge sign flip, fresh seeds and replacement target; no runtime/comparator/Action/topology delta."
+    "status": "REPLACEMENT_IMPLEMENTED_NOT_PREREGISTERED",
+    "purpose": "Freeze PRED-CR0 identifiability replacement source: same-input relation-edge sign flip + fresh 68501..68508 only; old 8de6aaea attempt remains NOT-QUALIFIED; no shared runtime/comparator/Action/topology delta."
   },
   "active_experiment_id": "PRED-CR0",
   "next_experiment_ids": [],
