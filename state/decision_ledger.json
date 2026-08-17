@@ -325,6 +325,16 @@
         "EVID-PRED-CF0-T22A9-NOT-QUALIFIED"
       ],
       "source_doc": "docs/results/PRED_CF0_CANDIDATE_PROJECTION_TARGET_22A9_NOT_QUALIFIED.md"
+    },
+    {
+      "id": "DEC-PRED-CF0-GATE-SEMANTIC-REPLACEMENT-ADMISSION",
+      "status": "CONFIRMED",
+      "decision": "After freezing target 22a9cf7c as 0/8 NOT-QUALIFIED, admit only an E-identifiability observer replacement: measure exact before/after commitment/error lifecycle preservation instead of demanding historical error_valid=false. Keep the byte-exact snapshot gate and all scientific relation/exposure/numeric thresholds/controls unchanged. Use fresh seeds 68201..68208 because 68101..68108 are already observed. No runtime mechanism, value/comparison, Action routing, or topology mechanism is admitted.",
+      "evidence_ids": [
+        "EVID-PRED-CF0-T22A9-NOT-QUALIFIED",
+        "EVID-PRED-CF0-GATE-SEMANTIC-REVIEW"
+      ],
+      "source_doc": "docs/迭代/v0.193_PRED_CF0_采样前中性候选后果投影.md"
     }
   ]
 }

@@ -220,3 +220,27 @@ def test_candidate_projection_rejects_noncanonical_mask_shape() -> None:
             tick=10,
             action_mask=np.ones((1, 2), dtype=bool),
         )
+
+
+def test_candidate_projection_preserves_preexisting_settled_error_lifecycle() -> None:
+    """Read-only candidate projection must not require historical error state to be absent."""
+    from se.experiments.subject_vm_prediction_candidate_projection_pcf0 import _activate, _event, _runtime
+
+    runtime = _runtime(candidate_enabled=True)
+    _activate(runtime, (-1.0, -1.0), tick=10)
+    runtime.commit_prediction(
+        np.array([0], dtype=np.int32),
+        tick=10,
+        sampled_actions=np.array([0], dtype=np.int16),
+    )
+    runtime.commit_objective_events(_event(runtime, y=-1.5, action=0, tick=11, event_id=91))
+    assert runtime.prediction_owner is not None
+    assert not bool(runtime.prediction_owner.commitment_valid[0])
+    assert bool(runtime.prediction_owner.error_valid[0])
+    before_error = runtime.prediction_owner.error_values[0].copy()
+    mask = np.zeros((1, 8), dtype=bool)
+    mask[0, :2] = True
+    runtime.project_prediction_candidates(np.array([0], dtype=np.int32), tick=12, action_mask=mask)
+    assert not bool(runtime.prediction_owner.commitment_valid[0])
+    assert bool(runtime.prediction_owner.error_valid[0])
+    np.testing.assert_array_equal(runtime.prediction_owner.error_values[0], before_error)

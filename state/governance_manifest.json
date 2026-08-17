@@ -30,8 +30,8 @@
   "active_task": {
     "id": "PRED-CF0",
     "type": "DEVELOPMENT_COMPONENT",
-    "status": "NOT_QUALIFIED_GATE_SEMANTIC_MISMATCH_REVIEW_REQUIRED",
-    "purpose": "PRED-CF0 target 22a9cf7c... is frozen 0/8 NOT-QUALIFIED: sole gate no_commit_or_error conflated retained settled error lifecycle with projection-created state. Return to A-E/identifiability review; no posthoc qualification. Any replacement must use fresh seeds and preserve relation/exposure/thresholds/controls. Comparison/control and TOPO-T0 remain blocked."
+    "status": "REPLACEMENT_OBSERVER_ADMITTED_NOT_PREREGISTERED",
+    "purpose": "PRED-CF0 target 22a9cf7c remains frozen 0/8 NOT-QUALIFIED. E-identifiability review admits observer-only replacement measuring before/after no-new commitment/error state; use fresh 68201..68208, preserve relation/training/heldout zero-exposure/thresholds/controls. Comparison/control and TOPO-T0 remain blocked."
   },
   "active_experiment_id": "PRED-CF0",
   "next_experiment_ids": [],

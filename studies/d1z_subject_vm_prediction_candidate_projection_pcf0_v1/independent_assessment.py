@@ -33,7 +33,7 @@ def main() -> None:
             'mask_exactness': abs(a0[0]-actual[0]) <= float(par['active_mask_abs_diff_max']) and abs(a1[1]-actual[1]) <= float(par['active_mask_abs_diff_max']) and all(x==0.0 for x in a0[1:]) and a1[0]==0.0 and all(x==0.0 for x in a1[2:]) and p0[0]==1 and p1[1]==1 and sum(p0[1:])==0 and p1[0]==0 and sum(p1[2:])==0,
             'slot_permutation_invariant': max(abs(actual[i]-perm[i]) for i in range(2)) <= float(par['slot_permutation_abs_diff_max']),
             'read_only_snapshot': r['probe']['snapshot_before']==r['probe']['snapshot_after'] and r['permuted_probe']['snapshot_before']==r['permuted_probe']['snapshot_after'],
-            'no_commit_or_error': not bool(r['probe']['commitment_valid_after']) and not bool(r['probe']['error_valid_after']) and not bool(r['permuted_probe']['commitment_valid_after']) and not bool(r['permuted_probe']['error_valid_after']),
+            'no_new_commitment_or_error': bool(r['probe']['commitment_valid_before']) == bool(r['probe']['commitment_valid_after']) and bool(r['probe']['error_valid_before']) == bool(r['probe']['error_valid_after']) and bool(r['permuted_probe']['commitment_valid_before']) == bool(r['permuted_probe']['commitment_valid_after']) and bool(r['permuted_probe']['error_valid_before']) == bool(r['permuted_probe']['error_valid_after']),
             'action_isolated': all(float(x)==0.0 for x in r['probe']['action_potentials']) and all(float(x)==0.0 for x in r['permuted_probe']['action_potentials']),
             'candidate_disabled_cut': bool(r['candidate_disabled_cut']['raised']) and 'not enabled' in str(r['candidate_disabled_cut']['message']),
             'heldout_zero_direct_samples': int(r['heldout_direct_outcome_samples'])==0,
