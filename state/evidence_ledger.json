@@ -196,6 +196,16 @@
         "docs/迭代/v0.193_PRED_ERR_I0_预测误差图内消费桥.md"
       ],
       "result": "Source audit: PRED/BIND own settled neutral prediction error but no ordinary Subject Graph ingress can read it. Existing feedback-port mutation, graph-owned modulation, sampled-policy eligibility and feedback plasticity are reusable; only a default-disabled neutral error-ingress route is admitted."
+    },
+    {
+      "id": "EVID-PRED-ERR-I0-IMPLEMENTATION",
+      "experiment_id": "PRED-ERR-I0",
+      "class": "IMPLEMENTATION_TEST",
+      "artifacts": [
+        "tests/test_subject_vm_prediction_error_ingress.py",
+        "docs/迭代/v0.193_PRED_ERR_I0_预测误差图内消费桥.md"
+      ],
+      "result": "Default-disabled matching prediction-error feedback segment implemented by reusing existing node_feedback_port/gate, graph-owned modulation and prior sampled-policy eligibility. Five mechanism tests pass: width/config identity, exact event matching/stale rejection, same-outcome opposite-error opposite policy update, feedback-port cut exact-null, and existing mutable feedback-port width ownership."
     }
   ]
 }

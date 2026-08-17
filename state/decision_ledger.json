@@ -232,6 +232,16 @@
         "EVID-BIND-G0-DEVELOPMENT"
       ],
       "source_doc": "docs/迭代/v0.193_PRED_ERR_I0_预测误差图内消费桥.md"
+    },
+    {
+      "id": "DEC-PRED-ERR-I0-IMPLEMENTATION",
+      "status": "CONFIRMED_IMPLEMENTATION_NOT_PREREGISTERED",
+      "decision": "Implement PRED-ERR-I0 only as an optional 21-coordinate neutral segment appended to existing feedback ingress. Match entity/subject/event/tick against SubjectVMPredictionOwner; reuse existing feedback-port mutation and graph-owned sampled-policy plasticity; do not add storage arrays, a policy/value network, direct prediction-to-Action writes, or topology changes.",
+      "evidence_ids": [
+        "EVID-PRED-ERR-OWNER-AUDIT",
+        "EVID-PRED-ERR-I0-IMPLEMENTATION"
+      ],
+      "source_doc": "docs/迭代/v0.193_PRED_ERR_I0_预测误差图内消费桥.md"
     }
   ]
 }

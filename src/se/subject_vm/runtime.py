@@ -1022,6 +1022,7 @@ class SubjectVMRuntime:
                     if int(self.cfg.feedback_ingress.knowledge_response_slots) > 0
                     else None
                 ),
+                prediction_error=self.prediction_owner,
             )
             self.last_feedback_physical_cost_batch = build_feedback_physical_cost_batch(
                 self.storage, rows=normalized_feedback_rows, tick=int(tick)

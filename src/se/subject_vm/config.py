@@ -65,6 +65,8 @@ SUBJECT_VM_RECALL_PHYSICAL_COST_DISABLED_SCHEMA = "disabled"
 SUBJECT_VM_RECALL_PHYSICAL_COST_SCHEMA = "recall-structure-physical-energy-coupling-v1"
 SUBJECT_VM_FEEDBACK_INGRESS_DISABLED_SCHEMA = "disabled"
 SUBJECT_VM_FEEDBACK_INGRESS_SCHEMA = "latest-prior-action-objective-fact-ingress-v1"
+SUBJECT_VM_PREDICTION_ERROR_INGRESS_DISABLED_SCHEMA = "disabled"
+SUBJECT_VM_PREDICTION_ERROR_INGRESS_SCHEMA = "latest-settled-objective-fact-prediction-error-v1"
 SUBJECT_VM_FEEDBACK_INGRESS_EVOLUTION_DISABLED_SCHEMA = "disabled"
 SUBJECT_VM_FEEDBACK_INGRESS_EVOLUTION_SCHEMA = "bounded-heritable-feedback-ingress-v1"
 SUBJECT_VM_FEEDBACK_INGRESS_PHYSICAL_COST_DISABLED_SCHEMA = "disabled"
@@ -518,16 +520,30 @@ class SubjectVMFeedbackIngressConfig:
     knowledge_response_schema: str = SUBJECT_VM_KNOWLEDGE_RESPONSE_INGRESS_DISABLED_SCHEMA
     knowledge_response_slots: int = 0
     knowledge_outcome_clip: float = 0.0
+    prediction_error_schema: str = SUBJECT_VM_PREDICTION_ERROR_INGRESS_DISABLED_SCHEMA
+    prediction_error_clip: float = 0.0
     evolution: SubjectVMFeedbackIngressEvolutionConfig = SubjectVMFeedbackIngressEvolutionConfig()
     physical_cost: SubjectVMFeedbackIngressPhysicalCostConfig = SubjectVMFeedbackIngressPhysicalCostConfig()
 
-def subject_vm_feedback_event_width(cfg: SubjectVMFeedbackIngressConfig) -> int:
-    """Return the graph-visible feedback width without selecting any event."""
+def subject_vm_prediction_error_feedback_start(cfg: SubjectVMFeedbackIngressConfig) -> int:
+    """Return the first graph-visible coordinate reserved for prediction error."""
     return (
         int(SUBJECT_VM_FEEDBACK_EVENT_WIDTH)
         + int(cfg.interaction_event_slots) * int(SUBJECT_VM_INTERACTION_EVENT_CARRIER_WIDTH)
         + int(cfg.knowledge_response_slots) * int(SUBJECT_VM_KNOWLEDGE_RESPONSE_CARRIER_WIDTH)
     )
+
+
+def subject_vm_prediction_error_ingress_enabled(cfg: SubjectVMFeedbackIngressConfig) -> bool:
+    return cfg.prediction_error_schema == SUBJECT_VM_PREDICTION_ERROR_INGRESS_SCHEMA
+
+
+def subject_vm_feedback_event_width(cfg: SubjectVMFeedbackIngressConfig) -> int:
+    """Return the graph-visible feedback width without selecting any event."""
+    width = subject_vm_prediction_error_feedback_start(cfg)
+    if subject_vm_prediction_error_ingress_enabled(cfg):
+        width += int(SUBJECT_VM_MODULATION_FACT_WIDTH)
+    return width
 
 
 @dataclass(frozen=True)
@@ -1433,7 +1449,7 @@ def _load_feedback_ingress_config(raw: Any) -> SubjectVMFeedbackIngressConfig:
         return SubjectVMFeedbackIngressConfig()
     if not isinstance(raw, Mapping):
         raise ValueError("subject_vm.feedback_ingress must be an object")
-    allowed = {"schema", "enabled", "fact_clip", "max_ingress_paths", "interaction_event_slots", "interaction_event_routing_schema", "knowledge_response_schema", "knowledge_response_slots", "knowledge_outcome_clip", "evolution", "physical_cost"}
+    allowed = {"schema", "enabled", "fact_clip", "max_ingress_paths", "interaction_event_slots", "interaction_event_routing_schema", "knowledge_response_schema", "knowledge_response_slots", "knowledge_outcome_clip", "prediction_error_schema", "prediction_error_clip", "evolution", "physical_cost"}
     unknown = sorted(set(raw) - allowed)
     if unknown:
         raise ValueError(f"unknown subject_vm.feedback_ingress fields: {unknown}")
@@ -1447,6 +1463,8 @@ def _load_feedback_ingress_config(raw: Any) -> SubjectVMFeedbackIngressConfig:
         knowledge_response_schema=str(raw.get("knowledge_response_schema", SUBJECT_VM_KNOWLEDGE_RESPONSE_INGRESS_DISABLED_SCHEMA)),
         knowledge_response_slots=int(raw.get("knowledge_response_slots", 0)),
         knowledge_outcome_clip=float(raw.get("knowledge_outcome_clip", 0.0)),
+        prediction_error_schema=str(raw.get("prediction_error_schema", SUBJECT_VM_PREDICTION_ERROR_INGRESS_DISABLED_SCHEMA)),
+        prediction_error_clip=float(raw.get("prediction_error_clip", 0.0)),
         evolution=_load_feedback_ingress_evolution_config(raw.get("evolution")),
         physical_cost=_load_feedback_ingress_physical_cost_config(raw.get("physical_cost")),
     )
@@ -2512,6 +2530,14 @@ def _validate_feedback_ingress(cfg: SubjectVMFeedbackIngressConfig) -> None:
         or float(cfg.knowledge_outcome_clip) != 0.0
     ):
         raise ValueError("disabled knowledge response ingress requires exact defaults")
+    if subject_vm_prediction_error_ingress_enabled(cfg):
+        if not 0.0 < float(cfg.prediction_error_clip) <= 1_000_000.0:
+            raise ValueError("prediction error ingress clip must be in (0, 1000000]")
+    elif (
+        cfg.prediction_error_schema != SUBJECT_VM_PREDICTION_ERROR_INGRESS_DISABLED_SCHEMA
+        or float(cfg.prediction_error_clip) != 0.0
+    ):
+        raise ValueError("disabled prediction error ingress requires exact defaults")
     evolution = cfg.evolution
     if evolution.enabled:
         if evolution.schema != SUBJECT_VM_FEEDBACK_INGRESS_EVOLUTION_SCHEMA:
@@ -2748,6 +2774,8 @@ def validate_subject_vm_config(cfg: SubjectVMConfig) -> None:
             _validate_feedback_ingress(cfg.feedback_ingress)
             if not cfg.activation_enabled:
                 raise ValueError("subject_vm feedback ingress requires active graph execution")
+            if subject_vm_prediction_error_ingress_enabled(cfg.feedback_ingress) and not cfg.prediction.enabled:
+                raise ValueError("prediction error ingress requires enabled neutral prediction owner")
         else:
             _validate_disabled_feedback_ingress(cfg.feedback_ingress)
         if cfg.feedback_plasticity.enabled:
@@ -3364,6 +3392,8 @@ def _disabled_feedback_ingress_payload(value: Any) -> bool:
         and value.get("knowledge_response_schema", SUBJECT_VM_KNOWLEDGE_RESPONSE_INGRESS_DISABLED_SCHEMA) == SUBJECT_VM_KNOWLEDGE_RESPONSE_INGRESS_DISABLED_SCHEMA
         and int(value.get("knowledge_response_slots", 0)) == 0
         and float(value.get("knowledge_outcome_clip", 0.0)) == 0.0
+        and value.get("prediction_error_schema", SUBJECT_VM_PREDICTION_ERROR_INGRESS_DISABLED_SCHEMA) == SUBJECT_VM_PREDICTION_ERROR_INGRESS_DISABLED_SCHEMA
+        and float(value.get("prediction_error_clip", 0.0)) == 0.0
         and evolution_disabled
         and physical_disabled
     )
@@ -3627,6 +3657,9 @@ def strip_disabled_subject_vm_section(payload: dict[str, Any]) -> dict[str, Any]
                 feedback_section.pop("knowledge_response_slots", None)
                 feedback_section.pop("knowledge_response_schema", None)
                 feedback_section.pop("knowledge_outcome_clip", None)
+            if feedback_section.get("prediction_error_schema", SUBJECT_VM_PREDICTION_ERROR_INGRESS_DISABLED_SCHEMA) == SUBJECT_VM_PREDICTION_ERROR_INGRESS_DISABLED_SCHEMA:
+                feedback_section.pop("prediction_error_schema", None)
+                feedback_section.pop("prediction_error_clip", None)
             if _disabled_feedback_ingress_evolution_payload(feedback_section.get("evolution")):
                 feedback_section.pop("evolution", None)
             if _disabled_feedback_ingress_physical_cost_payload(feedback_section.get("physical_cost")):
@@ -3712,6 +3745,8 @@ __all__ = [
     "SubjectVMTopologyPhysicalCostConfig",
     "SUBJECT_VM_FEEDBACK_INGRESS_DISABLED_SCHEMA",
     "SUBJECT_VM_FEEDBACK_INGRESS_SCHEMA",
+    "SUBJECT_VM_PREDICTION_ERROR_INGRESS_DISABLED_SCHEMA",
+    "SUBJECT_VM_PREDICTION_ERROR_INGRESS_SCHEMA",
     "SUBJECT_VM_FEEDBACK_INGRESS_EVOLUTION_DISABLED_SCHEMA",
     "SUBJECT_VM_FEEDBACK_INGRESS_EVOLUTION_SCHEMA",
     "SUBJECT_VM_FEEDBACK_INGRESS_PHYSICAL_COST_DISABLED_SCHEMA",
@@ -3798,6 +3833,8 @@ __all__ = [
     "SubjectVMEvaluationConfig",
     "SubjectVMFeedbackIngressConfig",
     "subject_vm_feedback_event_width",
+    "subject_vm_prediction_error_feedback_start",
+    "subject_vm_prediction_error_ingress_enabled",
     "SubjectVMFeedbackIngressEvolutionConfig",
     "SubjectVMFeedbackIngressPhysicalCostConfig",
     "SubjectVMTraceConfig",

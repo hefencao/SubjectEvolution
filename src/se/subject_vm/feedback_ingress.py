@@ -23,6 +23,8 @@ from .config import (
     SUBJECT_VM_KNOWLEDGE_RESPONSE_OUTCOME_WIDTH,
     SUBJECT_VM_MODULATION_FACT_WIDTH,
     subject_vm_feedback_event_width,
+    subject_vm_prediction_error_feedback_start,
+    subject_vm_prediction_error_ingress_enabled,
 )
 from .modulation import objective_fact_vector
 from .trace import SubjectVMObjectiveEventBatch
@@ -50,6 +52,15 @@ class _InteractionReceptionBatch(Protocol):
     def size(self) -> int: ...
 
 
+class _PredictionErrorObservation(Protocol):
+    owner_entity_id: np.ndarray
+    owner_subject_id: np.ndarray
+    error_valid: np.ndarray
+    error_event_id: np.ndarray
+    error_tick: np.ndarray
+    error_values: np.ndarray
+
+
 @dataclass(frozen=True)
 class SubjectVMFeedbackIngressBatch:
     """One-step feedback values aligned to an activation row batch."""
@@ -60,6 +71,7 @@ class SubjectVMFeedbackIngressBatch:
     event_ids: np.ndarray
     event_ticks: np.ndarray
     action_ids: np.ndarray
+    prediction_error_selected: np.ndarray
     values: np.ndarray
 
 
@@ -91,6 +103,7 @@ class SubjectVMFeedbackIngressAccounting:
     activation_batches: int = 0
     activated_rows: int = 0
     selected_feedback_rows: int = 0
+    selected_prediction_error_rows: int = 0
     active_path_units: int = 0
     counted_cost_units: int = 0
     physical_energy: float = 0.0
@@ -108,6 +121,7 @@ class SubjectVMFeedbackIngressAccounting:
         self.activation_batches += 1
         self.activated_rows += int(feedback.rows.size)
         self.selected_feedback_rows += int(np.count_nonzero(feedback.selected))
+        self.selected_prediction_error_rows += int(np.count_nonzero(feedback.prediction_error_selected))
         self.active_path_units += cost.total_active_paths
         self.counted_cost_units += cost.total_counted_cost_units
         self.physical_energy += cost.total_physical_energy
@@ -200,6 +214,7 @@ def read_latest_objective_feedback(
     fact_clip: float,
     interaction_reception: _InteractionReceptionBatch | None = None,
     knowledge_response: _KnowledgeResponseObservation | None = None,
+    prediction_error: _PredictionErrorObservation | None = None,
 ) -> SubjectVMFeedbackIngressBatch:
     """Read the latest settled event only when it strictly predates activation."""
     normalized = storage._rows(rows)
@@ -211,6 +226,7 @@ def read_latest_objective_feedback(
     event_ids = np.zeros(count, dtype=np.uint64)
     event_ticks = np.full(count, -1, dtype=np.int64)
     action_ids = np.full(count, -1, dtype=np.int16)
+    prediction_error_selected = np.zeros(count, dtype=bool)
     feedback_width = subject_vm_feedback_event_width(storage.cfg.feedback_ingress)
     values = np.zeros((count, feedback_width), dtype=np.float32)
 
@@ -356,6 +372,52 @@ def read_latest_objective_feedback(
             if count:
                 selected[row_index] = True
 
+    if subject_vm_prediction_error_ingress_enabled(storage.cfg.feedback_ingress):
+        if prediction_error is None:
+            raise ValueError("prediction error ingress requires current prediction owner state")
+        owner_entities = np.asarray(prediction_error.owner_entity_id, dtype=np.uint64)
+        owner_subjects = np.asarray(prediction_error.owner_subject_id, dtype=np.uint64)
+        error_valid = np.asarray(prediction_error.error_valid, dtype=bool)
+        error_event_ids = np.asarray(prediction_error.error_event_id, dtype=np.uint64)
+        error_ticks = np.asarray(prediction_error.error_tick, dtype=np.int64)
+        error_values = np.asarray(prediction_error.error_values, dtype=np.float32)
+        capacity = int(storage.entity_capacity)
+        if (
+            owner_entities.shape != (capacity,)
+            or owner_subjects.shape != (capacity,)
+            or error_valid.shape != (capacity,)
+            or error_event_ids.shape != (capacity,)
+            or error_ticks.shape != (capacity,)
+            or error_values.shape != (capacity, SUBJECT_VM_MODULATION_FACT_WIDTH)
+        ):
+            raise ValueError("prediction error owner state shape mismatch")
+        if np.any(~np.isfinite(error_values)):
+            raise ValueError("prediction error owner values must be finite")
+        error_start = subject_vm_prediction_error_feedback_start(storage.cfg.feedback_ingress)
+        error_stop = error_start + SUBJECT_VM_MODULATION_FACT_WIDTH
+        error_clip = float(storage.cfg.feedback_ingress.prediction_error_clip)
+        for index, row in enumerate(normalized.tolist()):
+            if not bool(storage.feedback_valid[row]):
+                continue
+            if int(owner_entities[row]) != int(storage.owner_entity_id[row]):
+                raise ValueError("prediction error entity ownership is stale")
+            if int(owner_subjects[row]) != int(storage.owner_subject_id[row]):
+                raise ValueError("prediction error subject ownership is stale")
+            if not bool(error_valid[row]):
+                continue
+            if (
+                int(error_event_ids[row]) != int(event_ids[index])
+                or int(error_ticks[row]) != int(event_ticks[index])
+            ):
+                # The prediction owner intentionally retains the last settled error.
+                # A newer ObjectiveEvent without a matching prediction settlement must
+                # not accidentally consume that stale error.
+                continue
+            values[index, error_start:error_stop] = np.clip(
+                error_values[row], -error_clip, error_clip
+            ).astype(np.float32)
+            prediction_error_selected[index] = True
+
     return SubjectVMFeedbackIngressBatch(
         tick=int(tick),
         rows=normalized.copy(),
@@ -363,6 +425,7 @@ def read_latest_objective_feedback(
         event_ids=event_ids,
         event_ticks=event_ticks,
         action_ids=action_ids,
+        prediction_error_selected=prediction_error_selected,
         values=values,
     )
 
