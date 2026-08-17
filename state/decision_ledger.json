@@ -182,6 +182,17 @@
         "EVID-PRED-G0-DEVELOPMENT"
       ],
       "source_doc": "docs/迭代/v0.193_BIND_G0_ActionEffectBindingTransfer.md"
+    },
+    {
+      "id": "DEC-BIND-G0-PREREGISTRATION",
+      "status": "CONFIRMED",
+      "decision": "Freeze BIND-G0 development before any panel result: 8 seeds; source 64 epochs; target recoding calibration uses four A0 plus four A1 ordinary immediate Objective-Fact samples at visible context (0,0) for every arm; transfer freezes shared representation and relearns only Action binding; five-arm cuts and numeric gates are immutable under target identity 60f7432cf42e7a9847ac827eb35c096fe3c415f4ecb2ee000923561a73566458.",
+      "evidence_ids": [
+        "EVID-SG51-CROSS-RECODING-BOUNDARY",
+        "EVID-PRED-P1-DEVELOPMENT",
+        "EVID-PRED-G0-DEVELOPMENT"
+      ],
+      "source_doc": "studies/d1z_subject_vm_prediction_bind_g0_action_effect_transfer_v1/target.json"
     }
   ]
 }

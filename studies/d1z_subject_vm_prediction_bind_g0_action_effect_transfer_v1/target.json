@@ -1,0 +1,155 @@
+{
+  "schema": "se-subject-vm-bind-g0-target-v1",
+  "stage": "BIND-G0",
+  "parent_authority": "8c7bb6e3be1498f0c81ba87bd9f668560aa24ffe",
+  "evidence_class": "DEVELOPMENT",
+  "development_seeds": [
+    65201,
+    65202,
+    65203,
+    65204,
+    65205,
+    65206,
+    65207,
+    65208
+  ],
+  "probe_contexts": [
+    [
+      -1.0,
+      -1.0
+    ],
+    [
+      -1.0,
+      1.0
+    ],
+    [
+      1.0,
+      -1.0
+    ],
+    [
+      1.0,
+      1.0
+    ]
+  ],
+  "calibration_context": [
+    0.0,
+    0.0
+  ],
+  "actions": [
+    0,
+    1
+  ],
+  "source_relation": "y = 0.75*x1 + 0.25*x2 + {A0:+0.5,A1:-0.5}",
+  "target_relation": "y = 0.75*x1 + 0.25*x2 + {A0:-0.5,A1:+0.5}",
+  "target_fact_index": 12,
+  "arms": [
+    "transfer",
+    "scratch",
+    "binding-write-cut",
+    "shared-representation-cut",
+    "source-binding-copy"
+  ],
+  "parameters": {
+    "edge_learning_rate": 0.25,
+    "edge_learned_delta_clip": 2.0,
+    "max_edge_write_paths": 4,
+    "source_training_epochs": 64,
+    "target_samples_per_action": 4,
+    "prediction_clip": 8.0,
+    "error_clip": 8.0,
+    "source_weight_abs_error_max": 0.01,
+    "transfer_probe_mae_max": 0.18,
+    "transfer_probe_max_abs_error": 0.2,
+    "transfer_advantage_over_scratch_min": 0.55,
+    "binding_cut_mae_min": 0.49,
+    "source_copy_mae_min": 0.98,
+    "representation_cut_scratch_mae_gap_max": 1e-06
+  },
+  "target_exposure_contract": {
+    "samples_per_action": 4,
+    "context": [
+      0.0,
+      0.0
+    ],
+    "same_action_multiset_all_arms": true,
+    "same_outcomes_all_arms": true,
+    "heldout_probe_context_direct_samples": 0,
+    "transfer_shared_write_frozen": true,
+    "scratch_shared_write_enabled": true
+  },
+  "stop_conditions": [
+    "Stop if a second Action-effect table/network, context lookup, designer correct Action, scalar value/reward, or topology mutation enters the route.",
+    "Stop if sampled Action identity is read before ordinary sampling or only appended after consequence while claimed as pre-consequence commitment.",
+    "Stop if target transfer retains source acquired Action-bound deltas.",
+    "Stop if any arm receives a different target calibration Action/outcome sequence or any heldout probe context receives a target outcome sample.",
+    "Stop if prediction binding changes Action potentials/sampler or writes outside direct incoming prediction edges.",
+    "Stop if binding-write-cut changes Action-bound deltas, shared-representation-cut preserves the transfer advantage, or source-binding-copy is not wrong under reversed recoding.",
+    "Stop if any seed misses the frozen transfer-vs-scratch sample-efficiency gates; return to A-E and keep TOPO-T0 blocked."
+  ],
+  "support_conditions": [
+    "Source phase recovers shared feature weights 0.75/0.25 and source Action offsets +0.5/-0.5 within frozen tolerance.",
+    "Transfer retains only source shared acquired deltas and resets both Action-bound deltas before target calibration.",
+    "All five arms receive the identical 8 target immediate Objective-Fact samples: four A0 and four A1 at neutral visible context (0,0).",
+    "Transfer probe MAE <=0.18 and max absolute error <=0.20 on all 8 unseen target context×Action probes.",
+    "Scratch MAE minus transfer MAE >=0.55 in every seed.",
+    "Binding-write-cut MAE >=0.49; source-binding-copy MAE >=0.98.",
+    "Shared-representation-cut and scratch probe MAE differ by at most 1e-6, eliminating the source-representation advantage when shared deltas are removed.",
+    "Action potentials, learned node deltas, nondeclared edge writes, target shared-edge writes in transfer, and heldout target direct samples remain exact-zero."
+  ],
+  "a_e_competing_explanations": {
+    "A_signal_exposure": "all arms receive byte-identical target calibration Action/outcome sequences",
+    "B_owner_missing": "post-sample/pre-consequence Action-conditioned prediction route is the only admitted runtime addition",
+    "C_value_system_absent": "all learning targets are Objective-Fact; no reward/value/A7/correct-action label",
+    "D_selection_pressure": "not applicable; fixed-topology non-evolutionary component",
+    "E_identifiability": "reversed recoding plus binding-cut, representation-cut, source-copy, and equal-exposure scratch separate reusable representation from binding copy/leakage"
+  },
+  "claim_boundary": "fixed-topology linear visible-feature Objective-Fact representation reuse with recalibratable sampled-Action binding only; no Action control, value/reward, arbitrary remap, nonlinear/open-ended generalization, topology evolution, selection/evolution, or planning claim",
+  "formal_evidence": false,
+  "source_identity": [
+    {
+      "path": "src/se/subject_vm/config.py",
+      "sha256": "1b7b7ecd215f0040bf2cc35dd6cd0b63d6cee927a9cde64ec9c9e25a67136bed"
+    },
+    {
+      "path": "src/se/subject_vm/prediction.py",
+      "sha256": "50663569fed41e9390f70b526e43f4b63c621728cff63877fa7cb4806d395f23"
+    },
+    {
+      "path": "src/se/subject_vm/runtime.py",
+      "sha256": "c12c572ec8d3253dc5a095eaf4346b458b7214602b74ff26e1751e56c2d69160"
+    },
+    {
+      "path": "src/se/subject_vm/storage.py",
+      "sha256": "989b8bfe4223679447dad3c6d343dda348390a569b4cd8a002511728dcade092"
+    },
+    {
+      "path": "src/se/experiments/subject_vm_prediction_bind_g0_action_effect_transfer.py",
+      "sha256": "1f1bd8a51639cb1e356db45c4fc763f81b287fc4510be2ab705292ec4873e41a"
+    },
+    {
+      "path": "tests/test_subject_vm_prediction_p1.py",
+      "sha256": "14b7bde6185b6276a66cd998fae1d77e903322e983574c406babba06209519fc"
+    },
+    {
+      "path": "tests/test_subject_vm_prediction_g0.py",
+      "sha256": "0ab244055f2bccb6c5856755c76f06e69c2f19d34997458aa40f21cbfcffe9d8"
+    },
+    {
+      "path": "tests/test_subject_vm_prediction_bind_g0.py",
+      "sha256": "00816f967fcd78c69b290f911b4bd21424d990b91a394ba014278f954a391b64"
+    },
+    {
+      "path": "studies/d1z_subject_vm_prediction_bind_g0_action_effect_transfer_v1/run_development.py",
+      "sha256": "7f41b46c076d969c0f19325674187e5079fecfa31d531e8c6773b2a9df5db0d7"
+    },
+    {
+      "path": "studies/d1z_subject_vm_prediction_bind_g0_action_effect_transfer_v1/independent_assessment.py",
+      "sha256": "704e32c3830e1b47f2640b78acf6639f08658ad7d6e9ad6b0890b697305ff227"
+    },
+    {
+      "path": "docs/迭代/v0.193_BIND_G0_ActionEffectBindingTransfer.md",
+      "sha256": "5dd98736d7b10fce16c1868b4bae5849f517b5b3ebe1568578e19ab511bf4ec3"
+    }
+  ],
+  "canonical_sha256": "60f7432cf42e7a9847ac827eb35c096fe3c415f4ecb2ee000923561a73566458"
+}
