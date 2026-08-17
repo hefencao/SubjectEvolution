@@ -53,7 +53,7 @@
 1. **每轮先读机器状态。** `state/governance_manifest.json` → capability / experiment / hypothesis / decision / evidence registry，再展开 Markdown；禁止只按 handoff 或局部任务树继续。
 2. **SG-57 阶段性能力边界关闭审计已完成。** frozen `7/8` 保留；TA-01 明确 fixed early/late two-locus distributed credit，PSR-01C 在两个 fresh physical seeds/source 下得到 8/8 source support、29/29 fixture-healthy cells whole-pop aggregate positive。到此停止 SG-57 补实验，不升级为论文级 formal。
 3. **`KNOW-CONTROL-01` 已冻结为 DEVELOPMENT-SUPPORTED（8/8）。** recipient 在 0 direct-feedback sample 下，现有 legacy `KnowledgeSystem` 的 transfer-intact 产生正向 residual / paired Action gain，negative-transfer 产生反向变化，transfer-cut 与 context-mismatch exact-null；该结果只资格 exact-context 传播对照，不资格 acquisition/generalization/selection，也不允许新增第二 SubjectVM knowledge owner。
-4. **`GEN-CONTROL-01` 现在是下一候选，尚未 preregister。** 必须先建立自己的 stop-first、A-E 解释竞争和 mechanism-admission；不得把 KNOW 的 exact-context transfer 结果直接外推为 generalization。
+4. **`GEN-CONTROL-01` 现在是下一候选，尚未 preregister。** 必须先建立自己的 stop-first、A-E 解释竞争和 mechanism-admission；不得把 KNOW 的 exact-context transfer 结果直接外推为 generalization。 machine-state active pointer 已与 experiment registry 对齐到 `GEN-CONTROL-01 / HYPOTHESIS_ONLY_NEXT`；若两者再次不一致，G003 必须拒绝。
 5. **P1 / T0 当前 PARK。** P0 storage/ownership audit 证据保留，但当前用户序列优先知识传播对照，再泛化学习对照；只有新的决策 ledger 明确重开后才能继续 prediction/topology。
 6. negative/invalid formal 原样保留；不得用新机制、延长 horizon、换 panel 或改 gate 重新解释既有失败。
 
