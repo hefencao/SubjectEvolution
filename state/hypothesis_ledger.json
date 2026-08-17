@@ -488,7 +488,7 @@
     },
     {
       "issue_id": "ISSUE-PRED-CF0",
-      "status": "ACTIVE",
+      "status": "RESOLVED_BOUNDED_DEVELOPMENT",
       "question": "Can the already learned fixed-topology SubjectVM prediction representation be projected read-only across multiple feasible Action identities before ordinary Action sampling, without commitment, learning, value interpretation, ranking, or Action control?",
       "competing_explanations": [
         {
@@ -500,9 +500,7 @@
             "EVID-BIND-G0-DEVELOPMENT",
             "EVID-PRED-CF0-OWNER-AUDIT"
           ],
-          "next_experiment_ids": [
-            "PRED-CF0"
-          ]
+          "next_experiment_ids": []
         },
         {
           "id": "HYP-PREDCF-B-OWNER",
@@ -512,9 +510,7 @@
           "evidence_ids": [
             "EVID-PRED-CF0-OWNER-AUDIT"
           ],
-          "next_experiment_ids": [
-            "PRED-CF0"
-          ]
+          "next_experiment_ids": []
         },
         {
           "id": "HYP-PREDCF-C-VALUE",
@@ -524,9 +520,7 @@
           "evidence_ids": [
             "EVID-PRED-CF0-OWNER-AUDIT"
           ],
-          "next_experiment_ids": [
-            "PRED-CF0"
-          ]
+          "next_experiment_ids": []
         },
         {
           "id": "HYP-PREDCF-D-SELECTION",
@@ -536,9 +530,7 @@
           "evidence_ids": [
             "EVID-PRED-CF0-OWNER-AUDIT"
           ],
-          "next_experiment_ids": [
-            "PRED-CF0"
-          ]
+          "next_experiment_ids": []
         },
         {
           "id": "HYP-PREDCF-E-IDENTIFIABILITY",
@@ -548,8 +540,76 @@
           "evidence_ids": [
             "EVID-PRED-CF0-OWNER-AUDIT"
           ],
+          "next_experiment_ids": []
+        }
+      ]
+    },
+    {
+      "issue_id": "ISSUE-PRED-CI0",
+      "status": "ACTIVE",
+      "question": "Can the existing graph-owned value/context substrate read-only interpret pre-sample PRED-CF0 candidate Objective-Facts without creating a comparator, utility scalar, or Action route?",
+      "competing_explanations": [
+        {
+          "id": "HYP-PREDCI-A-EXPOSURE",
+          "class": "A_signal_exposure_insufficient",
+          "status": "DISFAVORED_BY_PRED_CF0_SURFACE",
+          "statement": "Candidate facts may be too inaccurate/sparse to interpret; reuse the already-supported PRED-CF0 surface with no additional outcome exposure.",
+          "evidence_ids": [
+            "EVID-PRED-CF0-DEVELOPMENT"
+          ],
           "next_experiment_ids": [
-            "PRED-CF0"
+            "PRED-CI0"
+          ]
+        },
+        {
+          "id": "HYP-PREDCI-B-ROUTE",
+          "class": "B_owner_missing",
+          "status": "SUPPORTED_ROUTE_GAP_ONLY",
+          "statement": "Value/context computation exists, but no legal pre-sample counterfactual fact route connects candidate facts to it.",
+          "evidence_ids": [
+            "EVID-PRED-CI0-OWNER-AUDIT",
+            "EVID-SG14-GRAPH-OWNED-VALUE-READOUT",
+            "EVID-SG31-CONTEXT-VALUE-CANDIDATE-SPACE"
+          ],
+          "next_experiment_ids": [
+            "PRED-CI0"
+          ]
+        },
+        {
+          "id": "HYP-PREDCI-C-VALUE",
+          "class": "C_value_system_absent",
+          "status": "SUBSTRATE_EXISTS_GENERAL_VALUE_NOT_ASSUMED",
+          "statement": "SG-14/SG-31 establish bounded graph-owned interpretation substrate/candidate space; controlled graph parameters may isolate route health but cannot qualify a general evolved value system.",
+          "evidence_ids": [
+            "EVID-SG14-GRAPH-OWNED-VALUE-READOUT",
+            "EVID-SG31-CONTEXT-VALUE-CANDIDATE-SPACE"
+          ],
+          "next_experiment_ids": [
+            "PRED-CI0"
+          ]
+        },
+        {
+          "id": "HYP-PREDCI-D-SELECTION",
+          "class": "D_selection_pressure_insufficient",
+          "status": "NOT_APPLICABLE_READ_ONLY_COMPONENT",
+          "statement": "PRED-CI0 does not select Actions or evolve interpretation; selection pressure is outside the component.",
+          "evidence_ids": [
+            "EVID-PRED-CI0-OWNER-AUDIT"
+          ],
+          "next_experiment_ids": [
+            "PRED-CI0"
+          ]
+        },
+        {
+          "id": "HYP-PREDCI-E-IDENTIFIABILITY",
+          "class": "E_task_not_identifiable",
+          "status": "CONTROL_WITH_CONTEXT_FACT_AND_OWNER_CUTS",
+          "statement": "Context variation, candidate fact variation, action/node-slot permutation, fact-route cut, modulation-gate cut and byte-exact live-state audit must distinguish graph interpretation from Action-label lookup, hidden comparator, or live-feedback side effects.",
+          "evidence_ids": [
+            "EVID-PRED-CI0-OWNER-AUDIT"
+          ],
+          "next_experiment_ids": [
+            "PRED-CI0"
           ]
         }
       ]
@@ -634,6 +694,21 @@
       "existing_mechanisms_inadequate_reason": "The existing conditioned prediction signal can evaluate an Action identity, but project_predictions/commit_predictions legally accept only already sampled Actions and return one consequence vector per entity. No current SubjectVM owner exposes multiple feasible candidate consequences before sampling; legacy knowledge comparison is a separate prohibited owner.",
       "next_experiment_id": "PRED-CF0",
       "note": "Admission stops at neutral read-only projection. Candidate value/comparison, Action routing, planning and TOPO-T0 remain unadmitted."
+    },
+    {
+      "id": "MECH-PRED-CI0",
+      "status": "ADMITTED_READ_ONLY_GRAPH_INTERPRETATION_ROUTE_ONLY",
+      "mechanism_kind": "route",
+      "statement": "Evaluate each feasible PRED-CF0 candidate Objective-Fact vector through an isolated clone of the existing Subject Graph and existing graph-owned modulation readout; return only per-candidate interpretation signals.",
+      "unexplained_observation_evidence_ids": [
+        "EVID-PRED-CF0-DEVELOPMENT",
+        "EVID-PRED-ERR-I0-DEVELOPMENT",
+        "EVID-SG14-GRAPH-OWNED-VALUE-READOUT",
+        "EVID-SG31-CONTEXT-VALUE-CANDIDATE-SPACE"
+      ],
+      "existing_mechanisms_inadequate_reason": "PRED-CF0 exposes neutral candidate facts and SG-14/SG-31 prove an existing graph-owned interpretation substrate, but no legal route evaluates hypothetical candidate facts through that substrate before sampling. Feeding candidate facts into live settled-event feedback would conflate counterfactuals with realized feedback and can trigger state/plasticity writes. The admitted delta is only an isolated read-only adapter over existing graph computation.",
+      "next_experiment_id": "PRED-CI0",
+      "note": "No new value/comparison parameter owner, no winner/ranking, no Action sampler integration, no topology. Controlled graph parameters may be used only to isolate route health."
     }
   ],
   "mechanism_admission_rule": {

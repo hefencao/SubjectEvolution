@@ -26,14 +26,14 @@
     "state/decision_ledger.json",
     "state/evidence_ledger.json"
   ],
-  "active_research_line": "PRED-CF0-PRE-SAMPLE-NEUTRAL-CANDIDATE-PROJECTION",
+  "active_research_line": "PRED-CI0-READ-ONLY-GRAPH-CANDIDATE-INTERPRETATION",
   "active_task": {
-    "id": "PRED-CF0",
+    "id": "PRED-CI0",
     "type": "DEVELOPMENT_COMPONENT",
-    "status": "COMPLETE_DEVELOPMENT_SUPPORTED",
-    "purpose": "PRED-CF0 fresh replacement target 8ad34bc6... is DEVELOPMENT-SUPPORTED 8/8 for read-only pre-sample neutral candidate consequence projection. No value/ranking/Action control/planning/topology claim. next=[]; TOPO-T0 remains blocked pending a new state-first review."
+    "status": "DESIGN_ADMITTED_IMPLEMENTATION_PENDING",
+    "purpose": "Test only whether PRED-CF0 candidate Objective-Fact vectors can be interpreted read-only by the already-qualified graph-owned value/context substrate through an isolated counterfactual route. No ranking/Action control/topology; next=[]."
   },
-  "active_experiment_id": "PRED-CF0",
+  "active_experiment_id": "PRED-CI0",
   "next_experiment_ids": [],
   "hard_blocks": [
     "TOPO-T0"

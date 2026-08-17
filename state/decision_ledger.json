@@ -356,6 +356,27 @@
         "EVID-PRED-CF0-FIRST-RUN-INVALID-SERIALIZATION"
       ],
       "source_doc": "docs/results/PRED_CF0_PRE_SAMPLE_CANDIDATE_PROJECTION_DEVELOPMENT.md"
+    },
+    {
+      "id": "DEC-PRED-CI0-ADMISSION",
+      "status": "ACTIVE",
+      "decision": "Admit PRED-CI0 as a read-only candidate Objective-Fact -> existing graph-owned interpretation route only; do not admit comparator/ranking/Action routing.",
+      "basis": [
+        "EVID-PRED-CF0-DEVELOPMENT",
+        "EVID-PRED-ERR-I0-DEVELOPMENT",
+        "EVID-SG14-GRAPH-OWNED-VALUE-READOUT",
+        "EVID-SG31-CONTEXT-VALUE-CANDIDATE-SPACE",
+        "EVID-PRED-CI0-OWNER-AUDIT"
+      ],
+      "rejected_alternatives": [
+        "Treat candidate facts as live realized feedback",
+        "Add Q/action-value table",
+        "Add hard-coded utility/comparator",
+        "Open TOPO-T0"
+      ],
+      "next_experiment_ids": [
+        "PRED-CI0"
+      ]
     }
   ]
 }

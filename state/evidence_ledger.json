@@ -291,6 +291,33 @@
         "studies/d1z_subject_vm_prediction_candidate_projection_pcf0_v1/frozen/independent_assessment.json"
       ],
       "result": "Fresh replacement target 8ad34bc6e612578bd37e7e17a2b2da29ac20ccb48f675011b442b14aa537bf87 supported 8/8; independent assessor all_gates=true. max trained-weight error 5.960464477539063e-08, max heldout candidate error 1.7881393432617188e-07, slot permutation diff 0; mask/read-only/no-new-lifecycle/Action-isolation/candidate-disabled/heldout-zero-sample gates all pass."
+    },
+    {
+      "id": "EVID-SG14-GRAPH-OWNED-VALUE-READOUT",
+      "class": "MIGRATED_FROZEN_FORMAL",
+      "artifacts": [
+        "studies/d1z_subject_vm_multifact_value_readout_selection_sg14_v1/final/sg14_assessment.json",
+        "protocols/targets/subject_vm_multifact_value_readout_selection_sg14_v1.json"
+      ],
+      "result": "Frozen SG-14 assessment qualified=true; controlled-value health 8/8 and qualified selection source count 8/8 for bounded multi-fact graph-owned value-readout selection. Controlled middleware remains diagnostic only."
+    },
+    {
+      "id": "EVID-SG31-CONTEXT-VALUE-CANDIDATE-SPACE",
+      "class": "MIGRATED_FROZEN_FORMAL",
+      "artifacts": [
+        "studies/d1z_subject_vm_context_value_candidate_space_sg31_v1/formal/sg31_formal_assessment.json"
+      ],
+      "result": "Frozen SG-31 formal assessment qualified 8/8 for ordinary generic graph-mutation context-value candidate-space reachability; evolved context value and selection claim remain false."
+    },
+    {
+      "id": "EVID-PRED-CI0-OWNER-AUDIT",
+      "experiment_id": "PRED-CI0",
+      "class": "CONTRACT_AUDIT",
+      "artifacts": [
+        "studies/d1z_subject_vm_prediction_candidate_interpretation_pci0_v1/owner_audit.json",
+        "docs/迭代/v0.193_PRED_CI0_候选后果图内解释桥.md"
+      ],
+      "result": "Post-PRED-CF0 audit finds graph-owned value/context computation already exists (SG-14/SG-31), but no legal pre-sample route evaluates candidate Objective-Facts without mislabeling them as realized feedback. Admit only an isolated read-only route; no comparator/value table/Action selector/topology."
     }
   ]
 }
