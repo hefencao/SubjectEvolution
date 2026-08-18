@@ -147,3 +147,5 @@ SubjectEvolution
 - **PRED-CTX0 prereg source governance correction。** target freeze 前 G004 stop-first gate 拒绝了未提交 target，因为 target payload 的 JSON 字段顺序曾把 `protocol` 放在 stop/support 前；fresh `704xx` 尚未执行。仅重排 prereg target 的 stop/support/protocol 字段顺序，机制、diagnostic、参数、support/stop 文字与阈值均不变；原未提交 target 已废弃，需从新的 source commit 重新生成。
 
 - **PRED-CTX0 prereg source stop-first 文档合同修正。** target freeze 的第二次 G004 自动检查进一步发现独立 source doc 使用三级 Support/Stop 标题且顺序不是 stop-first；fresh `704xx` 仍未执行，第二个未提交 target 同样废弃。设计文档已一次性改为机器可识别的 `## Stop conditions -> ## Support conditions -> ## Protocol`；机制、参数、diagnostic、门槛文字均不变。现有 G004 自动 gate 已覆盖该错误类，无需另造手工检查。
+
+- **PRED-CTX0 prereg source canonical heading correction。** G004 自动 gate 进一步表明 stop-first source-doc marker 是精确字面合同：只识别 `## Stop conditions / ## Support conditions / ## Protocol`，不识别带章节编号的近似标题。fresh `704xx` 仍未执行，未提交 target 再次废弃。本次仅把三个标题改为 canonical marker；机制、参数、门槛内容、diagnostic 均不变。现有 G004 自动化持续在 target execution 前阻断该错误类。
