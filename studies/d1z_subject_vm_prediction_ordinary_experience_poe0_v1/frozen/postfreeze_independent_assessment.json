@@ -1,0 +1,171 @@
+{
+  "schema": "se-subject-vm-pred-oe0-postfreeze-independent-raw-assessment-v1",
+  "stage": "PRED-OE0",
+  "target_sha256": "d9e7c71a54d69f37c5bde4e2c73b6cca3e977efef4b22bb662078ee6f9f65753",
+  "source_count": 4,
+  "supported_source_count": 4,
+  "all_gates": true,
+  "rows": [
+    {
+      "seed": 70101,
+      "gates": {
+        "record_sha_ok": true,
+        "target_identity_ok": true,
+        "target_sha_ok": true,
+        "schedule_exact": true,
+        "all_eight_actions_compete": true,
+        "all_founders_survive": true,
+        "target_effective_exposure": true,
+        "target_late_mse_improves_vs_write_cut": true,
+        "learned_surface_target_signs": true,
+        "write_cut_projection_exact_zero": true,
+        "paired_action_stream_exact": true,
+        "paired_realized_fact_stream_exact": true,
+        "paired_world_tick_stream_exact": true,
+        "paired_final_world_exact": true
+      },
+      "exposure_by_target": {
+        "harvest_resource0": true,
+        "share_resource0": true,
+        "reproduce_energy_cost": true
+      },
+      "mse_improved_by_target": {
+        "harvest_resource0": true,
+        "share_resource0": true,
+        "reproduce_energy_cost": true
+      },
+      "late_mse_ratio_intact_over_cut": {
+        "harvest_resource0": 0.8616866902099469,
+        "share_resource0": 0.32740772366943904,
+        "reproduce_energy_cost": 0.7539077875835868
+      },
+      "projection_sign_by_target": {
+        "harvest_resource0": true,
+        "share_resource0": true,
+        "reproduce_energy_cost": true
+      },
+      "supported": true
+    },
+    {
+      "seed": 70102,
+      "gates": {
+        "record_sha_ok": true,
+        "target_identity_ok": true,
+        "target_sha_ok": true,
+        "schedule_exact": true,
+        "all_eight_actions_compete": true,
+        "all_founders_survive": true,
+        "target_effective_exposure": true,
+        "target_late_mse_improves_vs_write_cut": true,
+        "learned_surface_target_signs": true,
+        "write_cut_projection_exact_zero": true,
+        "paired_action_stream_exact": true,
+        "paired_realized_fact_stream_exact": true,
+        "paired_world_tick_stream_exact": true,
+        "paired_final_world_exact": true
+      },
+      "exposure_by_target": {
+        "harvest_resource0": true,
+        "share_resource0": true,
+        "reproduce_energy_cost": true
+      },
+      "mse_improved_by_target": {
+        "harvest_resource0": true,
+        "share_resource0": true,
+        "reproduce_energy_cost": true
+      },
+      "late_mse_ratio_intact_over_cut": {
+        "harvest_resource0": 0.8534038996782073,
+        "share_resource0": 0.32505405594664155,
+        "reproduce_energy_cost": 0.7620549635494637
+      },
+      "projection_sign_by_target": {
+        "harvest_resource0": true,
+        "share_resource0": true,
+        "reproduce_energy_cost": true
+      },
+      "supported": true
+    },
+    {
+      "seed": 70103,
+      "gates": {
+        "record_sha_ok": true,
+        "target_identity_ok": true,
+        "target_sha_ok": true,
+        "schedule_exact": true,
+        "all_eight_actions_compete": true,
+        "all_founders_survive": true,
+        "target_effective_exposure": true,
+        "target_late_mse_improves_vs_write_cut": true,
+        "learned_surface_target_signs": true,
+        "write_cut_projection_exact_zero": true,
+        "paired_action_stream_exact": true,
+        "paired_realized_fact_stream_exact": true,
+        "paired_world_tick_stream_exact": true,
+        "paired_final_world_exact": true
+      },
+      "exposure_by_target": {
+        "harvest_resource0": true,
+        "share_resource0": true,
+        "reproduce_energy_cost": true
+      },
+      "mse_improved_by_target": {
+        "harvest_resource0": true,
+        "share_resource0": true,
+        "reproduce_energy_cost": true
+      },
+      "late_mse_ratio_intact_over_cut": {
+        "harvest_resource0": 0.8740565074710694,
+        "share_resource0": 0.3085332854991601,
+        "reproduce_energy_cost": 0.8046503390112588
+      },
+      "projection_sign_by_target": {
+        "harvest_resource0": true,
+        "share_resource0": true,
+        "reproduce_energy_cost": true
+      },
+      "supported": true
+    },
+    {
+      "seed": 70104,
+      "gates": {
+        "record_sha_ok": true,
+        "target_identity_ok": true,
+        "target_sha_ok": true,
+        "schedule_exact": true,
+        "all_eight_actions_compete": true,
+        "all_founders_survive": true,
+        "target_effective_exposure": true,
+        "target_late_mse_improves_vs_write_cut": true,
+        "learned_surface_target_signs": true,
+        "write_cut_projection_exact_zero": true,
+        "paired_action_stream_exact": true,
+        "paired_realized_fact_stream_exact": true,
+        "paired_world_tick_stream_exact": true,
+        "paired_final_world_exact": true
+      },
+      "exposure_by_target": {
+        "harvest_resource0": true,
+        "share_resource0": true,
+        "reproduce_energy_cost": true
+      },
+      "mse_improved_by_target": {
+        "harvest_resource0": true,
+        "share_resource0": true,
+        "reproduce_energy_cost": true
+      },
+      "late_mse_ratio_intact_over_cut": {
+        "harvest_resource0": 0.8146547449982326,
+        "share_resource0": 0.31600510620690353,
+        "reproduce_energy_cost": 0.7648172090342599
+      },
+      "projection_sign_by_target": {
+        "harvest_resource0": true,
+        "share_resource0": true,
+        "reproduce_energy_cost": true
+      },
+      "supported": true
+    }
+  ],
+  "independence_note": "Does not import PRED-OE0 experiment or target-bound assessor; recomputes gates from frozen target/raw fields only."
+}

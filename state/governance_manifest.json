@@ -30,8 +30,8 @@
   "active_task": {
     "id": "PRED-OE0",
     "type": "DEVELOPMENT_COMPONENT",
-    "status": "PREREGISTERED_NOT_RUN",
-    "purpose": "PRED-OE0 target frozen; fresh 70101..70104 authorized only after this preregistration commit to test repeated ordinary production prediction learning."
+    "status": "COMPLETE_DEVELOPMENT_SUPPORTED",
+    "purpose": "PRED-OE0 bounded repeated ordinary prediction learning supported; next state-first review must separate direct one-step consequence learning from delayed/social/lifecycle value interpretation and selection pressure before any new owner."
   },
   "active_experiment_id": "PRED-OE0",
   "next_experiment_ids": [],

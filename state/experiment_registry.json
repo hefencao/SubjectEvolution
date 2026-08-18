@@ -1282,7 +1282,7 @@
     },
     {
       "id": "PRED-OE0",
-      "status": "PREREGISTERED_NOT_RUN",
+      "status": "COMPLETE_DEVELOPMENT_SUPPORTED",
       "evidence_class": "DEVELOPMENT",
       "source_doc": "docs/迭代/v0.193_PRED_OE0_普通连续经验预测学习.md",
       "purpose": "Test whether repeated continuous ordinary production experience can train the existing Action-conditioned prediction/binding owner into a causally isolated consequence surface without prediction controlling policy.",
@@ -1317,7 +1317,8 @@
         "EVID-PRED-OE0-STATE-FIRST-AUDIT",
         "EVID-PRED-OE0-IMPLEMENTATION",
         "EVID-PRED-OE0-PREREG-SOURCE",
-        "EVID-PRED-OE0-PREREGISTRATION"
+        "EVID-PRED-OE0-PREREGISTRATION",
+        "EVID-PRED-OE0-DEVELOPMENT"
       ],
       "stop_first_enforced": false,
       "formal_evidence": false,
@@ -1333,7 +1334,8 @@
       ],
       "diagnostic_seed_family_excluded": "699xx",
       "next_experiment_ids": [],
-      "preregistration_source_commit": "4ea4f9cc51100de9a5438f3d97e5dbaab5f2f5ae"
+      "preregistration_source_commit": "4ea4f9cc51100de9a5438f3d97e5dbaab5f2f5ae",
+      "result_summary": "4/4 fresh seeds and both target-bound and stricter post-freeze raw assessors all-gates. Repeated ordinary production experience lowers paired-cut MSE and learns correct signed consequence surface for HARVEST +resource0, SHARE -resource0 and REPRODUCE +energy-cost while Action/fact/per-tick-world/final-world streams remain exact."
     }
   ]
 }

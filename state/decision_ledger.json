@@ -783,6 +783,14 @@
       "id": "DEC-PRED-OE0-TARGET-FREEZE",
       "status": "FROZEN_TARGET_NOT_RUN",
       "decision": "Freeze PRED-OE0 canonical target d9e7c71a54d69f37c5bde4e2c73b6cca3e977efef4b22bb662078ee6f9f65753 from preregistration source commit 4ea4f9cc51100de9a5438f3d97e5dbaab5f2f5ae. Fresh development seeds 70101..70104 are authorized only after this commit; entire 699xx family remains diagnostic-only."
+    },
+    {
+      "id": "DEC-PRED-OE0-CLOSE-BOUNDED",
+      "status": "FROZEN",
+      "decision": "Close PRED-OE0 as bounded DEVELOPMENT-SUPPORTED on target d9e7c71a54d69f37c5bde4e2c73b6cca3e977efef4b22bb662078ee6f9f65753. Fresh 70101..70104 are 4/4 supported: target exposure sufficient, intact late MSE strictly improves over paired write-cut for HARVEST resource0 / SHARE resource0 / REPRODUCE energy-cost, learned signs are correct, and paired Action/fact/per-tick-world/final-world streams are exact. No general value, delayed multi-step consequence, whole-policy, planning or topology claim.",
+      "evidence_ids": [
+        "EVID-PRED-OE0-DEVELOPMENT"
+      ]
     }
   ]
 }

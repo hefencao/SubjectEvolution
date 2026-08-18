@@ -991,6 +991,24 @@
         "studies/d1z_subject_vm_prediction_ordinary_experience_poe0_v1/LOCAL_RUN_COMMANDS.md"
       ],
       "result": "Canonical target d9e7c71a54d69f37c5bde4e2c73b6cca3e977efef4b22bb662078ee6f9f65753 freezes 14 source identities, 32 founders/128 cap/80 ticks, burn-in 24, three preregistered consequence targets, paired binding-write cut, strict exposure/learning/sign/isolation gates and fresh seeds 70101..70104 before development."
+    },
+    {
+      "id": "EVID-PRED-OE0-DEVELOPMENT",
+      "experiment_id": "PRED-OE0",
+      "class": "DEVELOPMENT_SUPPORTED",
+      "preregistration_commit": "3b30bbd382da1e96350e48e77f966e18164f9df5",
+      "artifacts": [
+        "studies/d1z_subject_vm_prediction_ordinary_experience_poe0_v1/target.json",
+        "studies/d1z_subject_vm_prediction_ordinary_experience_poe0_v1/frozen/development_report.json",
+        "studies/d1z_subject_vm_prediction_ordinary_experience_poe0_v1/frozen/target_bound_assessment.json",
+        "studies/d1z_subject_vm_prediction_ordinary_experience_poe0_v1/frozen/postfreeze_independent_assessment.json",
+        "studies/d1z_subject_vm_prediction_ordinary_experience_poe0_v1/frozen/raw/seed_70101.json",
+        "studies/d1z_subject_vm_prediction_ordinary_experience_poe0_v1/frozen/raw/seed_70102.json",
+        "studies/d1z_subject_vm_prediction_ordinary_experience_poe0_v1/frozen/raw/seed_70103.json",
+        "studies/d1z_subject_vm_prediction_ordinary_experience_poe0_v1/frozen/raw/seed_70104.json",
+        "docs/results/PRED_OE0_ORDINARY_EXPERIENCE_PREDICTION_LEARNING_DEVELOPMENT.md"
+      ],
+      "result": "Target d9e7c71a / fresh 70101..70104: 4/4 supported. Target nonzero founder exposure H=85..106, SHARE=308..363, REPRO=59..82. Late MSE ratios intact/cut H=0.815..0.874, SHARE=0.309..0.327, REPRO=0.754..0.805. Learned founder projection H resource0 positive, SHARE resource0 negative, REPRO energy-cost positive; write-cut zero; complete paired Action/fact/per-tick-world/final-world exact. Post-freeze logically independent raw assessor also 4/4 all-gates."
     }
   ]
 }
