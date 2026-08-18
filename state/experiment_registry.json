@@ -1282,7 +1282,7 @@
     },
     {
       "id": "PRED-OE0",
-      "status": "DESIGN_IMPLEMENTED_NOT_RUN",
+      "status": "PREREGISTERED_NOT_RUN",
       "evidence_class": "DEVELOPMENT",
       "source_doc": "docs/迭代/v0.193_PRED_OE0_普通连续经验预测学习.md",
       "purpose": "Test whether repeated continuous ordinary production experience can train the existing Action-conditioned prediction/binding owner into a causally isolated consequence surface without prediction controlling policy.",
@@ -1315,14 +1315,16 @@
       },
       "evidence_ids": [
         "EVID-PRED-OE0-STATE-FIRST-AUDIT",
-        "EVID-PRED-OE0-IMPLEMENTATION"
+        "EVID-PRED-OE0-IMPLEMENTATION",
+        "EVID-PRED-OE0-PREREG-SOURCE",
+        "EVID-PRED-OE0-PREREGISTRATION"
       ],
       "stop_first_enforced": false,
       "formal_evidence": false,
       "runbook": "studies/d1z_subject_vm_prediction_ordinary_experience_poe0_v1/LOCAL_RUN_COMMANDS.md",
       "implementation_note": "Study-only composition of existing PRED-OW0 production commitment, ordinary ObjectiveEvent settlement and existing Action-conditioned binding learning; no shared runtime change.",
-      "target_path": null,
-      "target_identity": null,
+      "target_path": "studies/d1z_subject_vm_prediction_ordinary_experience_poe0_v1/target.json",
+      "target_identity": "d9e7c71a54d69f37c5bde4e2c73b6cca3e977efef4b22bb662078ee6f9f65753",
       "development_seeds": [
         70101,
         70102,
@@ -1330,7 +1332,8 @@
         70104
       ],
       "diagnostic_seed_family_excluded": "699xx",
-      "next_experiment_ids": []
+      "next_experiment_ids": [],
+      "preregistration_source_commit": "4ea4f9cc51100de9a5438f3d97e5dbaab5f2f5ae"
     }
   ]
 }

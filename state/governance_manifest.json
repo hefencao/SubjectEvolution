@@ -30,8 +30,8 @@
   "active_task": {
     "id": "PRED-OE0",
     "type": "DEVELOPMENT_COMPONENT",
-    "status": "DESIGN_IMPLEMENTED_NOT_RUN",
-    "purpose": "Test the nonredundant integration gap: whether repeated continuous ordinary Simulation experience trains the already-existing Action-conditioned predictor through the PRED-OW0 production route, before any broader value/selection owner is considered."
+    "status": "PREREGISTERED_NOT_RUN",
+    "purpose": "PRED-OE0 target frozen; fresh 70101..70104 authorized only after this preregistration commit to test repeated ordinary production prediction learning."
   },
   "active_experiment_id": "PRED-OE0",
   "next_experiment_ids": [],
