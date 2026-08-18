@@ -835,8 +835,8 @@
     },
     {
       "id": "DEC-PRED-RBW0-IMPLEMENTATION",
-      "status": "ACTIVE_NOT_QUALIFIED",
-      "decision": "Accept the default-off multi-coordinate recall implementation as a mechanism-assay source candidate. Do not yet admit branch-conditioned token query, predictor failure recursion or cognitive microsteps.",
+      "status": "PREREGISTRATION_SOURCE_READY",
+      "decision": "Accept the default-off multi-coordinate recall implementation and fixed mechanism assay as preregistration source candidate. Diagnostic 70501..70504 is 4/4 supported but whole 705xx is diagnostic-only; fresh 70601..70604 are not authorized until canonical target freeze. Do not yet admit branch-conditioned token query, predictor failure recursion, cognitive microsteps, Goal owner, planner/Q or TOPO-T0.",
       "evidence_ids": [
         "EVID-PRED-RBW0-IMPLEMENTATION"
       ]

@@ -1091,14 +1091,19 @@
     {
       "id": "EVID-PRED-RBW0-IMPLEMENTATION",
       "experiment_id": "PRED-RBW0",
-      "class": "IMPLEMENTATION_NOT_QUALIFIED",
+      "class": "PREREGISTRATION_SOURCE_CANDIDATE",
       "artifacts": [
         "src/se/subject_vm/config.py",
         "src/se/subject_vm/runtime.py",
-        "tests/test_subject_vm_pred_rbw0_multi_coordinate_recall.py"
+        "tests/test_subject_vm_pred_rbw0_multi_coordinate_recall.py",
+        "src/se/experiments/subject_vm_prediction_recall_read_bandwidth.py",
+        "tests/test_subject_vm_pred_rbw0_recall_read_bandwidth.py",
+        "studies/d1z_subject_vm_prediction_recall_read_bandwidth_prbw0_v1/run_development.py",
+        "studies/d1z_subject_vm_prediction_recall_read_bandwidth_prbw0_v1/independent_assessment.py",
+        "studies/d1z_subject_vm_prediction_recall_read_bandwidth_prbw0_v1/LOCAL_RUN_COMMANDS.md"
       ],
-      "result": "Default-off bounded multi-coordinate fact-addressed recall schema implemented. Unit mechanism checks show one selected event can drive four distinct token coordinates in the same activation while legacy schema rejects multiple paths; per-path ingress cost scales by actual active paths and multi-path DAG weight is a lineage sentinel rather than a fabricated signed aggregate.",
-      "claim_boundary": "Implementation/focused tests only; target not frozen and no development evidence."
+      "result": "Default-off bounded multi-coordinate fact-addressed recall schema plus fixed PRED-RBW0 mechanism assay implemented. Diagnostic 70501..70504 are 4/4 supported without parameter retuning: multi/single/cut select the same strict-prior event; multi reconstructs four token coordinates and downstream weighted integration, single exposes only coordinate 0, cut has zero active ingress while structure/selection remain present. Independent gate logic matches experiment assessment. Entire 705xx family is diagnostic-only; formal 70601..70604 remain unauthorized before target freeze.",
+      "claim_boundary": "Diagnostic/preregistration-source evidence only; no formal development claim, branch-conditioned token query, deep solver, goal semantics or long-horizon prediction."
     }
   ]
 }
