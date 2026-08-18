@@ -30,8 +30,8 @@
   "active_task": {
     "id": "PRED-FEI0",
     "type": "DEVELOPMENT_COMPONENT",
-    "status": "PREREGISTERED_NOT_RUN",
-    "purpose": "PRED-FEI0 tests only historical recalled prediction-error ingress into existing graph feedback ports; no automatic next-query or deep solver claim."
+    "status": "COMPLETE_DEVELOPMENT_SUPPORTED",
+    "purpose": "PRED-FEI0 closes only historical recalled prediction-error ingress into the current graph; next work requires state-first review of one-activation failure-conditioned query transformation, not automatic microstep admission."
   },
   "active_experiment_id": "PRED-FEI0",
   "next_experiment_ids": [],
