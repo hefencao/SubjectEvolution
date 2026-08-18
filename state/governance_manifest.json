@@ -30,13 +30,11 @@
   "active_task": {
     "id": "PRED-LRQ0",
     "type": "DEVELOPMENT_COMPONENT",
-    "status": "PREREGISTERED_NOT_RUN",
-    "purpose": "Execute only fresh 70801..70804 against the frozen PRED-LRQ0 branch-neutral partial latent-token Shared Recall target; no source/gate changes after freeze."
+    "status": "COMPLETE_DEVELOPMENT_SUPPORTED",
+    "purpose": "PRED-LRQ0 bounded shared latent-token query route is development-supported; next work requires a new state-first review of historical prediction-failure evidence ownership, not an automatic solver/planner experiment."
   },
   "active_experiment_id": "PRED-LRQ0",
-  "next_experiment_ids": [
-    "PRED-LRQ0"
-  ],
+  "next_experiment_ids": [],
   "hard_blocks": [
     "TOPO-T0"
   ],

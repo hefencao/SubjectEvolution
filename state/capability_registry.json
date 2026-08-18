@@ -379,6 +379,16 @@
       ],
       "supports": "bounded multiple independent coordinates from one selected strict-prior ThoughtEvent entering the same single live Subject Graph activation with exact per-path contribution observability",
       "does_not_support": "fixed goal/desire semantics, branch-conditioned token query, multi-history merge, prediction-failure recursion, cognitive microsteps, long-horizon prediction, general value/Q/planning or topology"
+    },
+    {
+      "id": "CAP-PRED-LRQ0-SHARED-LATENT-TOKEN-RECALL-QUERY",
+      "status": "DEVELOPMENT_SUPPORTED_SHARED_RUNTIME_ROUTE",
+      "owner": "Existing Shared ThoughtEvent arena + shared token-similarity primitive + branch-neutral Recall Request ABI + PRED-RBW0 multi-coordinate ingress; request_source is provenance-only",
+      "evidence_ids": [
+        "EVID-PRED-LRQ0-DEVELOPMENT"
+      ],
+      "supports": "bounded partial latent-token query from different branch provenance selecting the same strict-prior ThoughtEvent and reading disjoint token coordinates in the same live activation",
+      "does_not_support": "learned query generation, fixed goal/desire semantics, prediction-failure recursive recall, cognitive microsteps/deep solver, long-horizon prediction, value/Q/planning, relation network or topology"
     }
   ]
 }

@@ -1,0 +1,85 @@
+{
+  "schema": "se-subject-vm-pred-lrq0-independent-assessment-v1",
+  "target_sha256": "3522cc152b2bd16f3a17e4e1fd7295dd0d94eee69bf1089c47eb0d6955d5fcb0",
+  "source_count": 4,
+  "supported_source_count": 4,
+  "all_gates": true,
+  "sources": [
+    {
+      "seed": 70801,
+      "gates": {
+        "all_active_select_expected_older_match": true,
+        "all_active_strict_prior": true,
+        "branch_source_selection_exact": true,
+        "masked_garbage_selection_exact": true,
+        "active_similarity_exact_one": true,
+        "active_recall_read_exact": true,
+        "active_downstream_integrator_exact": true,
+        "request_cut_zero_selection": true,
+        "request_cut_zero_ingress_and_state": true,
+        "active_ingress_exact": true,
+        "single_live_activation_every_arm": true,
+        "request_source_is_provenance_only": true,
+        "request_cut_structure_preserved": true
+      },
+      "supported": true
+    },
+    {
+      "seed": 70802,
+      "gates": {
+        "all_active_select_expected_older_match": true,
+        "all_active_strict_prior": true,
+        "branch_source_selection_exact": true,
+        "masked_garbage_selection_exact": true,
+        "active_similarity_exact_one": true,
+        "active_recall_read_exact": true,
+        "active_downstream_integrator_exact": true,
+        "request_cut_zero_selection": true,
+        "request_cut_zero_ingress_and_state": true,
+        "active_ingress_exact": true,
+        "single_live_activation_every_arm": true,
+        "request_source_is_provenance_only": true,
+        "request_cut_structure_preserved": true
+      },
+      "supported": true
+    },
+    {
+      "seed": 70803,
+      "gates": {
+        "all_active_select_expected_older_match": true,
+        "all_active_strict_prior": true,
+        "branch_source_selection_exact": true,
+        "masked_garbage_selection_exact": true,
+        "active_similarity_exact_one": true,
+        "active_recall_read_exact": true,
+        "active_downstream_integrator_exact": true,
+        "request_cut_zero_selection": true,
+        "request_cut_zero_ingress_and_state": true,
+        "active_ingress_exact": true,
+        "single_live_activation_every_arm": true,
+        "request_source_is_provenance_only": true,
+        "request_cut_structure_preserved": true
+      },
+      "supported": true
+    },
+    {
+      "seed": 70804,
+      "gates": {
+        "all_active_select_expected_older_match": true,
+        "all_active_strict_prior": true,
+        "branch_source_selection_exact": true,
+        "masked_garbage_selection_exact": true,
+        "active_similarity_exact_one": true,
+        "active_recall_read_exact": true,
+        "active_downstream_integrator_exact": true,
+        "request_cut_zero_selection": true,
+        "request_cut_zero_ingress_and_state": true,
+        "active_ingress_exact": true,
+        "single_live_activation_every_arm": true,
+        "request_source_is_provenance_only": true,
+        "request_cut_structure_preserved": true
+      },
+      "supported": true
+    }
+  ]
+}

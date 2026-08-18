@@ -889,6 +889,15 @@
       "evidence_ids": [
         "EVID-PRED-LRQ0-TARGET-FREEZE"
       ]
+    },
+    {
+      "id": "DEC-PRED-LRQ0-DEVELOPMENT",
+      "status": "ACCEPTED_BOUNDED",
+      "decision": "Accept PRED-LRQ0 as DEVELOPMENT_SUPPORTED only for branch-neutral partial latent-token query into the existing Shared ThoughtEvent Recall owner. Do not infer learned query generation, semantic goal ports, recursive prediction failure recall, cognitive microsteps, long-horizon prediction or planner/value/Q ownership. No next experiment is pre-authorized.",
+      "evidence_ids": [
+        "EVID-PRED-LRQ0-DEVELOPMENT",
+        "EVID-PRED-LRQ0-INDEPENDENT-ASSESSMENT"
+      ]
     }
   ]
 }
