@@ -980,6 +980,22 @@
         "EVID-PRED-FEI0-DEVELOPMENT",
         "EVID-PRED-FEI0-INDEPENDENT-ASSESSMENT"
       ]
+    },
+    {
+      "id": "DEC-PRED-QE0-ADMISSION",
+      "status": "ACTIVE",
+      "decision": "Admit only a default-off ephemeral graph-token -> Shared Recall Request emission route after FEI0; do not consume the request, add a second activation, cognitive scheduler, Goal/failure ontology, branch memory, Q/value/planner or topology.",
+      "evidence_ids": [
+        "EVID-PRED-QE0-OWNER-AUDIT"
+      ]
+    },
+    {
+      "id": "DEC-PRED-QE0-IMPLEMENTATION",
+      "status": "DIAGNOSTIC_READY",
+      "decision": "Accept implementation readiness only: activation-end ThoughtEvent token may emit a normal LRQ0 request through declared control/query ports. The request is ephemeral and future-consumable; current memory-selection accounting must not increase.",
+      "evidence_ids": [
+        "EVID-PRED-QE0-IMPLEMENTATION"
+      ]
     }
   ]
 }

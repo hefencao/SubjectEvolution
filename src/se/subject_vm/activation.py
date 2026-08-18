@@ -37,6 +37,10 @@ from .eligibility import (
     mark_edge_eligibility,
     mark_node_eligibility,
 )
+from .recall_request import (
+    SubjectVMThoughtEventRecallRequest,
+    emit_graph_token_recall_request,
+)
 from .storage import ACTIVATION_PHASE_MASK, SubjectVMStorage
 from .trace import SubjectVMThoughtTokenBatch
 
@@ -86,6 +90,7 @@ class SubjectVMActivationResult:
     action_potentials: np.ndarray
     usage: SubjectVMActivationUsage
     thought_tokens: SubjectVMThoughtTokenBatch | None = None
+    emitted_recall_request: SubjectVMThoughtEventRecallRequest | None = None
     eligibility_usage: SubjectVMLocalEligibilityUsage | None = None
     target_candidates: SubjectVMTargetCandidateBatch | None = None
     contribution_trace: SubjectVMActivationContributionBatch | None = None
@@ -770,6 +775,10 @@ def execute_activation(
             tokens=tokens,
             action_potentials=potentials.copy(),
         )
+    emitted_recall_request = emit_graph_token_recall_request(
+        thought_tokens,
+        cfg=storage.cfg.thought_event.recall.request_emission,
+    ) if storage.cfg.thought_event_recall_enabled else None
     policy_causal_trace = None
     if capture_policy_causal_trace:
         assert policy_node_rank is not None
@@ -800,6 +809,7 @@ def execute_activation(
         action_potentials=potentials,
         usage=usage,
         thought_tokens=thought_tokens,
+        emitted_recall_request=emitted_recall_request,
         eligibility_usage=eligibility_usage,
         target_candidates=target_candidates,
         contribution_trace=contribution_trace,

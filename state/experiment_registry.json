@@ -1,7 +1,9 @@
 {
   "format_version": 1,
-  "active_experiment_id": "PRED-FEI0",
-  "next_experiment_ids": [],
+  "active_experiment_id": "PRED-QE0",
+  "next_experiment_ids": [
+    "PRED-QE0"
+  ],
   "experiments": [
     {
       "id": "SG-55",
@@ -1626,6 +1628,51 @@
       "target_path": "studies/d1z_subject_vm_prediction_failure_evidence_ingress_pfei0_v1/target.json",
       "target_identity": "5849a55b76588570b4c6a3b9b0b71aed656e8dea416a4bbf7fffc90351802388",
       "result_summary": "Fresh 71201..71204 4/4 supported; independent raw-only 4/4 all-gates; historical selected-event clipped prediction error enters same current graph through existing feedback ingress while request/evidence cuts isolate route and latest-error semantics remain unchanged."
+    },
+    {
+      "id": "PRED-QE0",
+      "status": "DESIGN_IMPLEMENTED_NOT_RUN",
+      "evidence_class": "NONE",
+      "source_doc": "docs/迭代/v0.193_PRED_QE0_graph_token召回查询发射.md",
+      "purpose": "Qualify only graph-produced latent ThoughtEvent token -> ephemeral branch-neutral Shared Recall Request emission after FEI0 historical-error graph transformation, without consuming the request or adding a second activation.",
+      "stop_conditions": [
+        "Stop if the route requires branch-local memory/query network, semantic goal/failure ontology, Q/value/planner/rollout, topology or cognitive microsteps.",
+        "Stop if request emission itself performs memory selection or a second graph activation.",
+        "Stop if request_source, masked-out token coordinates or request-control coordinate alter Shared Recall query semantics.",
+        "Stop if default-off emission changes legacy CTX0/RBW0/LRQ0/Stage-3B-2 behavior or config/checkpoint compatibility.",
+        "Do not infer autonomous query learning, recursive reasoning, long-horizon planning/value or whole-policy optimization even if supported."
+      ],
+      "support_conditions": [
+        "FEI0 historical-error evidence is transformed by the existing same activation into graph-produced request-control and disjoint latent-query token state.",
+        "Activation end emits a normal LRQ0 Shared Recall Request while current memory-selection accounting remains unchanged.",
+        "Evidence-cut preserves initial historical selection but suppresses failure-driven request emission.",
+        "Emission-cut preserves graph latent transformation but emits no request.",
+        "Predictor/solver upstream provenance does not change emitted request under identical initial query/arena state.",
+        "Request-control and query coordinates remain disjoint and value-neutral."
+      ],
+      "discriminates_explanations": [
+        "HYP-PREDQE0-A-EXPOSURE",
+        "HYP-PREDQE0-B-OWNER",
+        "HYP-PREDQE0-C-VALUE",
+        "HYP-PREDQE0-D-SELECTION",
+        "HYP-PREDQE0-E-IDENTIFIABILITY"
+      ],
+      "new_mechanism": true,
+      "mechanism_scope": "existing-owner graph-token -> ephemeral Shared Recall Request emission route; no memory selection/second activation",
+      "mechanism_admission": {
+        "mechanism_kind": "route",
+        "unexplained_observation_evidence_ids": [
+          "EVID-PRED-FEI0-DEVELOPMENT",
+          "EVID-PRED-QE0-OWNER-AUDIT"
+        ],
+        "existing_mechanisms_inadequate_reason": "FEI0 places historical error in the current graph and LRQ0 can consume a Shared Recall Request, but ordinary runtime has no graph-produced token -> request emitter. Stage-3B-2 has graph-token request control only for post-world delayed association, not pre-action Shared Recall."
+      },
+      "evidence_ids": [
+        "EVID-PRED-QE0-OWNER-AUDIT",
+        "EVID-PRED-QE0-IMPLEMENTATION"
+      ],
+      "stop_first_enforced": true,
+      "formal_evidence": false
     }
   ]
 }

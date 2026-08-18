@@ -64,6 +64,10 @@ SUBJECT_VM_THOUGHT_EVENT_RECALL_FACT_ADDRESSED_MULTI_INGRESS_SCHEMA = (
 SUBJECT_VM_THOUGHT_EVENT_RECALL_LATENT_TOKEN_QUERY_MULTI_INGRESS_SCHEMA = (
     "bounded-multi-coordinate-latent-token-query-prior-thought-event-recall-v1"
 )
+SUBJECT_VM_RECALL_REQUEST_EMISSION_DISABLED_SCHEMA = "disabled"
+SUBJECT_VM_RECALL_REQUEST_EMISSION_GRAPH_TOKEN_SCHEMA = (
+    "graph-token-shared-recall-request-emission-v1"
+)
 SUBJECT_VM_RECALL_STRUCTURE_EVOLUTION_DISABLED_SCHEMA = "disabled"
 SUBJECT_VM_RECALL_STRUCTURE_EVOLUTION_SCHEMA = "bounded-heritable-recall-structure-v1"
 SUBJECT_VM_RECALL_STRUCTURE_COST_DISABLED_SCHEMA = "disabled"
@@ -438,6 +442,22 @@ class SubjectVMRecallStructureEvolutionConfig:
 
 
 @dataclass(frozen=True)
+class SubjectVMRecallRequestEmissionConfig:
+    """Default-off graph-token emission of a later Shared Recall request.
+
+    The request control coordinate and query coordinate set are structural ports,
+    not semantic goal/failure/value labels.  Emission is ephemeral: it does not
+    select memory, execute another activation, or create a second memory owner.
+    """
+
+    schema: str = SUBJECT_VM_RECALL_REQUEST_EMISSION_DISABLED_SCHEMA
+    enabled: bool = False
+    request_token_port: int = -1
+    request_threshold: float = 0.0
+    query_token_ports: tuple[int, ...] = ()
+
+
+@dataclass(frozen=True)
 class SubjectVMThoughtEventRecallConfig:
     """T3 single-path read of one already-committed prior ThoughtEvent.
 
@@ -457,6 +477,7 @@ class SubjectVMThoughtEventRecallConfig:
     read_base_cost_units: int = 0
     read_per_coordinate_cost_units: int = 0
     ingress_per_path_cost_units: int = 0
+    request_emission: SubjectVMRecallRequestEmissionConfig = SubjectVMRecallRequestEmissionConfig()
     structure_evolution: SubjectVMRecallStructureEvolutionConfig = SubjectVMRecallStructureEvolutionConfig()
 
 
@@ -1362,6 +1383,32 @@ def _load_recall_structure_evolution_config(raw: Any) -> SubjectVMRecallStructur
     )
 
 
+def _load_recall_request_emission_config(raw: Any) -> SubjectVMRecallRequestEmissionConfig:
+    if raw is None:
+        return SubjectVMRecallRequestEmissionConfig()
+    if not isinstance(raw, Mapping):
+        raise ValueError("subject_vm.thought_event.recall.request_emission must be an object")
+    allowed = {
+        "schema", "enabled", "request_token_port", "request_threshold",
+        "query_token_ports",
+    }
+    unknown = sorted(set(raw) - allowed)
+    if unknown:
+        raise ValueError(
+            f"unknown subject_vm.thought_event.recall.request_emission fields: {unknown}"
+        )
+    ports_raw = raw.get("query_token_ports", ())
+    if not isinstance(ports_raw, (list, tuple)):
+        raise ValueError("subject_vm recall request_emission query_token_ports must be a list")
+    return SubjectVMRecallRequestEmissionConfig(
+        schema=str(raw.get("schema", SUBJECT_VM_RECALL_REQUEST_EMISSION_DISABLED_SCHEMA)),
+        enabled=bool(raw.get("enabled", False)),
+        request_token_port=int(raw.get("request_token_port", -1)),
+        request_threshold=float(raw.get("request_threshold", 0.0)),
+        query_token_ports=tuple(int(value) for value in ports_raw),
+    )
+
+
 def _load_thought_event_recall_config(raw: Any) -> SubjectVMThoughtEventRecallConfig:
     if raw is None:
         return SubjectVMThoughtEventRecallConfig()
@@ -1378,6 +1425,7 @@ def _load_thought_event_recall_config(raw: Any) -> SubjectVMThoughtEventRecallCo
         "read_base_cost_units",
         "read_per_coordinate_cost_units",
         "ingress_per_path_cost_units",
+        "request_emission",
         "structure_evolution",
     }
     unknown = sorted(set(raw) - allowed)
@@ -1394,6 +1442,7 @@ def _load_thought_event_recall_config(raw: Any) -> SubjectVMThoughtEventRecallCo
         read_base_cost_units=int(raw.get("read_base_cost_units", 0)),
         read_per_coordinate_cost_units=int(raw.get("read_per_coordinate_cost_units", 0)),
         ingress_per_path_cost_units=int(raw.get("ingress_per_path_cost_units", 0)),
+        request_emission=_load_recall_request_emission_config(raw.get("request_emission")),
         structure_evolution=_load_recall_structure_evolution_config(raw.get("structure_evolution")),
     )
 
@@ -2104,6 +2153,52 @@ def _validate_disabled_thought_event_recall(
         )
 
 
+def _validate_disabled_recall_request_emission(
+    cfg: SubjectVMRecallRequestEmissionConfig,
+) -> None:
+    if cfg != SubjectVMRecallRequestEmissionConfig():
+        raise ValueError(
+            "inactive subject_vm recall request emission requires exact disabled defaults"
+        )
+
+
+def _validate_recall_request_emission(
+    cfg: SubjectVMRecallRequestEmissionConfig,
+    *,
+    recall: SubjectVMThoughtEventRecallConfig,
+    trace: SubjectVMTraceConfig,
+) -> None:
+    if (
+        cfg.schema != SUBJECT_VM_RECALL_REQUEST_EMISSION_GRAPH_TOKEN_SCHEMA
+        or not cfg.enabled
+    ):
+        raise ValueError(
+            "enabled subject_vm recall request emission requires approved graph-token schema"
+        )
+    if recall.schema != SUBJECT_VM_THOUGHT_EVENT_RECALL_LATENT_TOKEN_QUERY_MULTI_INGRESS_SCHEMA:
+        raise ValueError(
+            "graph-token recall request emission requires latent-token Shared Recall schema"
+        )
+    request_port = int(cfg.request_token_port)
+    if not 0 <= request_port < int(trace.token_width):
+        raise ValueError("subject_vm recall request emission request_token_port is outside token width")
+    if not 0.0 < float(cfg.request_threshold) <= float(trace.token_clip):
+        raise ValueError(
+            "subject_vm recall request emission request_threshold must be in (0, token_clip]"
+        )
+    ports = tuple(int(value) for value in cfg.query_token_ports)
+    if not ports:
+        raise ValueError("subject_vm recall request emission requires at least one query token port")
+    if len(ports) > min(16, int(trace.token_width) - 1):
+        raise ValueError("subject_vm recall request emission query token ports exceed bounded width")
+    if len(set(ports)) != len(ports):
+        raise ValueError("subject_vm recall request emission query token ports must be unique")
+    if request_port in ports:
+        raise ValueError("subject_vm recall request control port must be excluded from query coordinates")
+    if any(port < 0 or port >= int(trace.token_width) for port in ports):
+        raise ValueError("subject_vm recall request emission query token port is outside token width")
+
+
 def _validate_thought_event_recall(
     cfg: SubjectVMThoughtEventRecallConfig,
     *,
@@ -2148,6 +2243,12 @@ def _validate_thought_event_recall(
             and not 0.0 <= float(cfg.query_similarity_threshold) <= 1.0
         ):
             raise ValueError("latent-token recall query similarity threshold must be in [0, 1]")
+    if cfg.request_emission.enabled:
+        _validate_recall_request_emission(
+            cfg.request_emission, recall=cfg, trace=trace
+        )
+    else:
+        _validate_disabled_recall_request_emission(cfg.request_emission)
     if thought_event.max_parent_count < 1:
         raise ValueError("thought_event recall requires parent DAG capacity")
     if trace.token_width <= 0:
@@ -3319,6 +3420,20 @@ def _disabled_recall_structure_evolution_payload(value: Any) -> bool:
     )
 
 
+def _disabled_recall_request_emission_payload(value: Any) -> bool:
+    if value is None:
+        return True
+    if not isinstance(value, Mapping):
+        return False
+    return (
+        value.get("schema") == SUBJECT_VM_RECALL_REQUEST_EMISSION_DISABLED_SCHEMA
+        and value.get("enabled") is False
+        and int(value.get("request_token_port", -1)) == -1
+        and float(value.get("request_threshold", 0.0)) == 0.0
+        and tuple(value.get("query_token_ports", ())) == ()
+    )
+
+
 def _disabled_thought_event_recall_payload(value: Any) -> bool:
     if value is None:
         return True
@@ -3335,6 +3450,7 @@ def _disabled_thought_event_recall_payload(value: Any) -> bool:
         and int(value.get("read_base_cost_units", 0)) == 0
         and int(value.get("read_per_coordinate_cost_units", 0)) == 0
         and int(value.get("ingress_per_path_cost_units", 0)) == 0
+        and _disabled_recall_request_emission_payload(value.get("request_emission"))
         and _disabled_recall_structure_evolution_payload(value.get("structure_evolution"))
     )
 
@@ -3699,6 +3815,10 @@ def strip_disabled_subject_vm_section(payload: dict[str, Any]) -> dict[str, Any]
                 recall_section.get("structure_evolution")
             ):
                 recall_section.pop("structure_evolution", None)
+            if isinstance(recall_section, dict) and _disabled_recall_request_emission_payload(
+                recall_section.get("request_emission")
+            ):
+                recall_section.pop("request_emission", None)
             if _disabled_thought_event_recall_payload(recall_section):
                 thought_event_section.pop("recall", None)
     if isinstance(section, dict) and _disabled_thought_event_payload(
@@ -3886,6 +4006,8 @@ __all__ = [
     "SUBJECT_VM_THOUGHT_EVENT_RECALL_FACT_ADDRESSED_SCHEMA",
     "SUBJECT_VM_THOUGHT_EVENT_RECALL_FACT_ADDRESSED_MULTI_INGRESS_SCHEMA",
     "SUBJECT_VM_THOUGHT_EVENT_RECALL_LATENT_TOKEN_QUERY_MULTI_INGRESS_SCHEMA",
+    "SUBJECT_VM_RECALL_REQUEST_EMISSION_DISABLED_SCHEMA",
+    "SUBJECT_VM_RECALL_REQUEST_EMISSION_GRAPH_TOKEN_SCHEMA",
     "SUBJECT_VM_RECALL_STRUCTURE_EVOLUTION_DISABLED_SCHEMA",
     "SUBJECT_VM_RECALL_STRUCTURE_EVOLUTION_SCHEMA",
     "SUBJECT_VM_RECALL_STRUCTURE_COST_DISABLED_SCHEMA",
@@ -3931,6 +4053,7 @@ __all__ = [
     "SubjectVMTraceConfig",
     "SubjectVMThoughtEventConfig",
     "SubjectVMThoughtEventRecallConfig",
+    "SubjectVMRecallRequestEmissionConfig",
     "SubjectVMRecallStructureEvolutionConfig",
     "SubjectVMRecallStructureCostConfig",
     "SubjectVMRecallPhysicalCostConfig",

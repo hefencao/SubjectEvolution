@@ -1372,6 +1372,34 @@
       ],
       "result": "Independent raw-only assessor recomputes all formal FEI0 gates for 71201..71204 and reports 4/4 all-gates.",
       "claim_boundary": "Assessment of frozen FEI0 route gates only."
+    },
+    {
+      "id": "EVID-PRED-QE0-OWNER-AUDIT",
+      "experiment_id": "PRED-QE0",
+      "class": "OWNER_SOURCE_AUDIT",
+      "artifacts": [
+        "docs/results/PRED_QE0_GRAPH_TOKEN_RECALL_REQUEST_OWNER_AUDIT.md",
+        "src/se/subject_vm/runtime.py",
+        "src/se/subject_vm/activation.py",
+        "src/se/subject_vm/association.py",
+        "src/se/subject_vm/recall_request.py"
+      ],
+      "result": "FEI0 historical error can be transformed within one activation, but LRQ0 request is a pre-activation caller input. Stage-3B-2 graph-token request control is post-world association; the bounded missing route is graph-token -> ephemeral Shared Recall Request emission.",
+      "claim_boundary": "Owner/source/timing audit only; no request consumption or microstep claim."
+    },
+    {
+      "id": "EVID-PRED-QE0-IMPLEMENTATION",
+      "experiment_id": "PRED-QE0",
+      "class": "IMPLEMENTATION_DIAGNOSTIC_READY",
+      "artifacts": [
+        "src/se/subject_vm/config.py",
+        "src/se/subject_vm/recall_request.py",
+        "src/se/subject_vm/activation.py",
+        "src/se/subject_vm/runtime.py",
+        "tests/test_subject_vm_pred_qe0_graph_token_query_emission.py"
+      ],
+      "result": "Default-off graph-token request emission adapter is implemented; six direct tests show historical-error -> graph token -> request emission, evidence/emission cuts, branch provenance invariance, no second selection, and config constraints.",
+      "claim_boundary": "Implementation readiness only; no formal QE0 mechanism evidence."
     }
   ]
 }

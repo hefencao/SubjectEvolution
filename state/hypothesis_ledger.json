@@ -1462,6 +1462,69 @@
           "next_experiment_ids": []
         }
       ]
+    },
+    {
+      "issue_id": "ISSUE-PRED-QE0",
+      "status": "ACTIVE",
+      "question": "After FEI0 places historical error in the current graph, is the missing next-query behavior due to absent graph-token request-emission wiring, insufficient graph connectivity/training/exposure, value semantics, selection pressure, or task identifiability?",
+      "competing_explanations": [
+        {
+          "id": "HYP-PREDQE0-A-EXPOSURE",
+          "class": "A_signal_exposure_insufficient",
+          "status": "OPEN_NOT_TESTED",
+          "statement": "Historical error may reach the graph but not reach/tokenize a request-control/query-producing path often or strongly enough.",
+          "evidence_ids": [
+            "EVID-PRED-FEI0-DEVELOPMENT"
+          ],
+          "next_experiment_ids": [
+            "PRED-QE0"
+          ]
+        },
+        {
+          "id": "HYP-PREDQE0-B-OWNER",
+          "class": "B_owner_missing",
+          "status": "ADMITTED_WIRING_GAP",
+          "statement": "Existing graph token and LRQ0 request owners exist but no live graph-token -> Shared Recall Request emission route composes them.",
+          "evidence_ids": [
+            "EVID-PRED-QE0-OWNER-AUDIT"
+          ],
+          "next_experiment_ids": [
+            "PRED-QE0"
+          ]
+        },
+        {
+          "id": "HYP-PREDQE0-C-VALUE",
+          "class": "C_value_system_absent",
+          "status": "OPEN_NOT_TESTED",
+          "statement": "Query emission is value-neutral; QE0 does not test whether failure evidence is useful under any goal/value system.",
+          "evidence_ids": [
+            "EVID-PRED-QE0-OWNER-AUDIT"
+          ],
+          "next_experiment_ids": []
+        },
+        {
+          "id": "HYP-PREDQE0-D-SELECTION",
+          "class": "D_selection_pressure_insufficient",
+          "status": "OPEN_NOT_TESTED",
+          "statement": "QE0 mechanism qualification does not test long-tick learning/selection or whether query-emission connectivity can emerge.",
+          "evidence_ids": [
+            "EVID-PRED-QE0-OWNER-AUDIT"
+          ],
+          "next_experiment_ids": []
+        },
+        {
+          "id": "HYP-PREDQE0-E-IDENTIFIABILITY",
+          "class": "E_task_not_identifiable",
+          "status": "SUPPORTED_DESIGN_PAIRED_CUTS",
+          "statement": "Evidence-cut and emission-cut can separately isolate historical-error-driven graph transformation from request emission while preserving initial memory selection.",
+          "evidence_ids": [
+            "EVID-PRED-QE0-IMPLEMENTATION"
+          ],
+          "next_experiment_ids": [
+            "PRED-QE0"
+          ]
+        }
+      ]
     }
   ],
   "mechanism_proposals": [
@@ -1620,6 +1683,19 @@
       "existing_mechanisms_inadequate_reason": "Latest-error ingress intentionally requires current event identity/tick and cannot consume stale historical errors; selected historical PFE0 sidecar exists but is observer-only.",
       "next_experiment_id": null,
       "note": "Fresh 71201..71204 support historical selected-event prediction-error ingress. Automatic failure-conditioned next-query generation remains unqualified."
+    },
+    {
+      "id": "MECH-PRED-QE0",
+      "status": "ADMITTED_IMPLEMENTED_NOT_RUN",
+      "mechanism_kind": "route",
+      "statement": "Emit an ephemeral LRQ0 Shared Recall Request from activation-end graph-produced ThoughtEvent token using a declared request-control port and disjoint partial latent query ports; do not select memory or run another activation.",
+      "unexplained_observation_evidence_ids": [
+        "EVID-PRED-FEI0-DEVELOPMENT",
+        "EVID-PRED-QE0-OWNER-AUDIT"
+      ],
+      "existing_mechanisms_inadequate_reason": "LRQ0 consumes externally supplied requests and FEI0 provides historical-error graph evidence, but no ordinary route turns the resulting graph token into a next request. Stage-3B-2 graph-token request control is tied to post-world delayed association.",
+      "next_experiment_id": "PRED-QE0",
+      "note": "Microstep/request consumption remains blocked until request emission itself is qualified."
     }
   ],
   "mechanism_admission_rule": {
