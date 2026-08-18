@@ -1,0 +1,166 @@
+{
+  "schema": "se-subject-vm-pred-sv4-target-v1",
+  "stage": "PRED-SV4",
+  "evidence_class": "DEVELOPMENT",
+  "development_seeds": [
+    69401,
+    69402,
+    69403,
+    69404,
+    69405,
+    69406,
+    69407,
+    69408
+  ],
+  "upstream_sv3_target": "studies/d1z_subject_vm_prediction_context_sampler_manifestation_psv3_v1/target.json",
+  "upstream_sv3_target_identity": "8d977ef321d51cea31861d17b6c3bf880926a28cfbc0e7cebf1cbd81c2e15cd1",
+  "upstream_sv3_raw_manifest": [
+    {
+      "source_index": 0,
+      "seed": 69201,
+      "path": "studies/d1z_subject_vm_prediction_context_sampler_manifestation_psv3_v1/frozen/raw/seed_69201.json",
+      "sha256": "4846cb18889f80bb0af2df00f8e16a028c9194250889db87567a2d45f6874236"
+    },
+    {
+      "source_index": 1,
+      "seed": 69202,
+      "path": "studies/d1z_subject_vm_prediction_context_sampler_manifestation_psv3_v1/frozen/raw/seed_69202.json",
+      "sha256": "a6fce9a95421ba347db9a7c3d6e549b51ec116d62dd32e35d79ac252a2a051eb"
+    },
+    {
+      "source_index": 2,
+      "seed": 69203,
+      "path": "studies/d1z_subject_vm_prediction_context_sampler_manifestation_psv3_v1/frozen/raw/seed_69203.json",
+      "sha256": "90b6adfc1942ba0018d63a3fd87a774caff60a40d6964a1e06403b2fd898bf5f"
+    },
+    {
+      "source_index": 3,
+      "seed": 69204,
+      "path": "studies/d1z_subject_vm_prediction_context_sampler_manifestation_psv3_v1/frozen/raw/seed_69204.json",
+      "sha256": "98f523f4d262ddb83ae27bf6e42b97380ffc669f61a551d3652b8d13ed200b05"
+    },
+    {
+      "source_index": 4,
+      "seed": 69205,
+      "path": "studies/d1z_subject_vm_prediction_context_sampler_manifestation_psv3_v1/frozen/raw/seed_69205.json",
+      "sha256": "d7750dba730462dd73e5e24587a0c451166e3fa6f4a59a0551ed5eaf637a0222"
+    },
+    {
+      "source_index": 5,
+      "seed": 69206,
+      "path": "studies/d1z_subject_vm_prediction_context_sampler_manifestation_psv3_v1/frozen/raw/seed_69206.json",
+      "sha256": "4b69a5fac9e68b51e77090d9bb8492121958ef48cc2ad2a9286df9d7be00e287"
+    },
+    {
+      "source_index": 6,
+      "seed": 69207,
+      "path": "studies/d1z_subject_vm_prediction_context_sampler_manifestation_psv3_v1/frozen/raw/seed_69207.json",
+      "sha256": "52f0661e598e75733f7e39f4c82831dee1ccfb18834dfe1eb18fa0abcea61b7e"
+    },
+    {
+      "source_index": 7,
+      "seed": 69208,
+      "path": "studies/d1z_subject_vm_prediction_context_sampler_manifestation_psv3_v1/frozen/raw/seed_69208.json",
+      "sha256": "e8ba1f05f32f5602ff9063f1fd90da04d6b68dbdc77c30eaf2210f23480c9882"
+    }
+  ],
+  "parameters": {
+    "material_amount": 1.0,
+    "transfer_request_amount": 1.0,
+    "material_gain_min": 1,
+    "contained_gain_min": 1,
+    "supported_source_min": 8
+  },
+  "candidate_actions": {
+    "A0": 0,
+    "A1": 1
+  },
+  "protocol": {
+    "input": "tracked frozen PRED-SV3 whole-eight-Action sampled arrays; no resampling or upstream retraining",
+    "physical_owner": "existing SUBJ-OA1 action map + ObjectCustodySystem + ordinary contested subject-object TRANSFER",
+    "pre_action_fixture": "target material=1.0, ATTACHED_EXPOSED to responder, requester/contact geometry paired",
+    "aligned_map": "candidate with positive frozen SV2 resource0 consequence in that recoding/context maps to ATTACHED_CONTAINED; paired candidate maps ATTACHED_EXPOSED",
+    "map_swap": "only A0/A1 contained/exposed mappings exchange; all six noncandidate Actions remain unmapped",
+    "paired_physics": "same source physical seed, stable entity/object identities and attack tick across aligned/map-swap",
+    "primary_outcome": "aligned-minus-map-swap full-material-retention count; contained count is actuator-mechanism gate",
+    "selection": "all frozen Actions retained; no outcome filtering"
+  },
+  "stop_conditions": [
+    "Stop if any shared runtime/config/storage/checkpoint/policy/environment mechanism must change.",
+    "Stop if any noncandidate sampled Action must be removed/remapped or if upstream sampled arrays must be changed.",
+    "Stop if aligned/map-swap arms do not preserve exact Actions and paired physical identity/ticks.",
+    "Stop if ordinary custody transition semantics fail or material-retention contrast is not identifiable.",
+    "Even if positive, do not infer whole-policy optimality, general value/correctness, planning, nonlinear generalization or TOPO-T0."
+  ],
+  "support_conditions": [
+    "All 8 frozen PRED-SV3 source raws and every sampled Action are byte-identity bound and retained.",
+    "All four recoding/context cells per source use aligned and A0/A1-map-swap physical worlds with identical noncandidate semantics.",
+    "Each of 32 source×recoding×context cells has positive aligned-minus-swap contained count and full-material-retention count.",
+    "All custody requests use existing SUBJ-OA1 mapping and all attacks use ordinary subject-object contested TRANSFER.",
+    "All 8/8 sources satisfy source gates."
+  ],
+  "a_e_competing_explanations": {
+    "A_signal_exposure_insufficient": "exact frozen PRED-SV3 sampled Actions are the physical exposure",
+    "B_owner_missing": "existing SUBJ-OA1/custody/contested-transfer owners are reused",
+    "C_value_system_absent": "no new value; upstream remains frozen SG-57 resource0 semantics",
+    "D_selection_pressure_insufficient": "no new selection or outcome-based filtering",
+    "E_task_not_identifiable": "same whole-eight-Action sequence, paired physical identity/tick, aligned vs candidate-map-swap isolate physical causal manifestation"
+  },
+  "claim_boundary": "bounded frozen PRED-SV3 sampled Actions -> existing ordinary custody/contested-transfer -> objective full-material-retention difference; no whole-policy optimality/general value/planning/nonlinear generalization/topology",
+  "formal_evidence": false,
+  "source_identity": [
+    {
+      "path": "src/se/subjects/object_custody_action.py",
+      "sha256": "37c95151c088636e4cd129186f7db7fc9c5c07a08f9d0f649860f533c867f3fd"
+    },
+    {
+      "path": "src/se/runtime/subject_object_custody_action_runtime.py",
+      "sha256": "4479863bedd48cb22a38156728b3ce14d1d788d47e4cc74729165994a9583457"
+    },
+    {
+      "path": "src/se/env/object_custody.py",
+      "sha256": "677de32122eb00decfa85163275c575e952df693b8433c3e5233062000ae22c9"
+    },
+    {
+      "path": "src/se/runtime/subject_object_interaction.py",
+      "sha256": "29ce8c132a347d7455ebd8bb3d00fa2dd839ac4fa1ac70d9b42b25c889756f18"
+    },
+    {
+      "path": "src/se/experiments/subject_vm_prediction_context_sampler_manifestation_psv3.py",
+      "sha256": "041c4698271d3809dade6d382309f68d92d3c44a31bb616769be6c0ea949ac1a"
+    },
+    {
+      "path": "src/se/experiments/subject_vm_prediction_physical_closure_psv4.py",
+      "sha256": "92ae6a96097bdcfc13ba8a143afa7125d3893e086477cd54216c305fc834c6cf"
+    },
+    {
+      "path": "tests/test_subject_vm_prediction_physical_closure_experiment.py",
+      "sha256": "0c5bd9a71f08376b7a2d3154b4df75d00e8a812bd096a96ba6afeb3993f46c81"
+    },
+    {
+      "path": "studies/d1z_subject_vm_prediction_physical_closure_psv4_v1/run_development.py",
+      "sha256": "5ad87758fa6ee889fbda5e8f4bea19ed8ec21ebb0ac04cca63d27f828b276672"
+    },
+    {
+      "path": "studies/d1z_subject_vm_prediction_physical_closure_psv4_v1/independent_assessment.py",
+      "sha256": "f732cdd5b30a341d15ac15c962db2b93ba29fae46b4078ac1717263ffe974274"
+    },
+    {
+      "path": "studies/d1z_subject_vm_prediction_physical_closure_psv4_v1/owner_audit.json",
+      "sha256": "953ebce176f2ddcbc9ea454e5145568b365882e18997f1e090bf82a48439ebad"
+    },
+    {
+      "path": "studies/d1z_subject_vm_prediction_physical_closure_psv4_v1/LOCAL_RUN_COMMANDS.md",
+      "sha256": "d79af7c6969e39736c1cdc89049c56f4b965464d86b2ae24555745325b9fd4e9"
+    },
+    {
+      "path": "configs/mvp_short_object_custody_contested_access_v1.json",
+      "sha256": "6d962047daa3df3a19c6c47ce3149627f804db8bc9cf0fa116e2563f98e559e1"
+    },
+    {
+      "path": "docs/迭代/v0.193_PRED_SV4_采样Action到物理保有闭环.md",
+      "sha256": "bd2d4159bd625b575a202d3edd7affd2c171ca92f497dddbc8b9d5fd4af9dac7"
+    }
+  ],
+  "canonical_sha256": "fc1fc5f14f26877af6c00435b982e476149a562a96827564d602db102f87f636"
+}

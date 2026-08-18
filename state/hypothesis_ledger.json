@@ -975,7 +975,7 @@
     },
     {
       "issue_id": "ISSUE-PRED-SV4",
-      "status": "OPEN_PREREGISTRATION_SOURCE_FROZEN_TARGET_PENDING",
+      "status": "OPEN_PREREGISTERED_NOT_RUN",
       "question": "Can the complete frozen PRED-SV3 sampled-Action chain produce objective physical custody/material-retention differences through existing SUBJ-OA1 and contested-transfer owners without filtering unrelated Actions or adding a new mechanism?",
       "competing_explanations": [
         {

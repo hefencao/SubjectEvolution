@@ -854,6 +854,17 @@
         "docs/迭代/v0.193_PRED_SV4_采样Action到物理保有闭环.md"
       ],
       "result": "Protocol frozen before target generation. Fresh formal seeds 69401..69408 exclude 693xx after nonformal smoke exposure; all frozen SV3 sampled Actions retained; 32 aligned-vs-A0/A1-map-swap physical cells require positive contained and full-material-retention gain; 8/8 sources required. Formal execution remains forbidden until target freeze."
+    },
+    {
+      "id": "EVID-PRED-SV4-PREREGISTRATION",
+      "experiment_id": "PRED-SV4",
+      "class": "PREREGISTRATION",
+      "preregistration_commit": "9d1b5acb5216593767814fea5f5be17c054b6193",
+      "artifacts": [
+        "studies/d1z_subject_vm_prediction_physical_closure_psv4_v1/target.json",
+        "studies/d1z_subject_vm_prediction_physical_closure_psv4_v1/LOCAL_RUN_COMMANDS.md"
+      ],
+      "result": "Canonical target fc1fc5f14f26877af6c00435b982e476149a562a96827564d602db102f87f636 freezes 13 source identities, frozen PRED-SV3 raw identities, fresh seeds 69401..69408, whole-eight-Action physical replay, paired aligned-vs-only-A0/A1-map-swap worlds, contained/full-material-retention gains >=1 in all 32 cells and 8/8 source support before formal execution."
     }
   ]
 }
