@@ -881,6 +881,14 @@
       "evidence_ids": [
         "EVID-PRED-LRQ0-DIAGNOSTIC"
       ]
+    },
+    {
+      "id": "DEC-PRED-LRQ0-TARGET-FREEZE",
+      "status": "ACTIVE",
+      "decision": "Freeze canonical PRED-LRQ0 target 3522cc152b2bd16f3a17e4e1fd7295dd0d94eee69bf1089c47eb0d6955d5fcb0 from authoritative preregistration source 3a3401f19b72c193d9d7d59fcc7cd33472e3e959. Formal evidence is restricted to fresh 70801..70804; 707xx remains diagnostic-only and no target-bound source/gate may change after this commit.",
+      "evidence_ids": [
+        "EVID-PRED-LRQ0-TARGET-FREEZE"
+      ]
     }
   ]
 }

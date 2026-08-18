@@ -1288,7 +1288,7 @@
     },
     {
       "issue_id": "ISSUE-PRED-LRQ0",
-      "status": "PREREGISTRATION_SOURCE_READY",
+      "status": "PREREGISTERED_NOT_RUN",
       "question": "After PRED-RBW0 restores multiple coordinates from one selected memory, is deep-branch recall limited by query exposure/geometry, a missing live shared route, value semantics, selection pressure, or assay identifiability?",
       "competing_explanations": [
         {
