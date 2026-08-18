@@ -26,15 +26,17 @@
     "state/decision_ledger.json",
     "state/evidence_ledger.json"
   ],
-  "active_research_line": "PRED-PFE0-HISTORICAL-PREDICTION-FAILURE-EVIDENCE",
+  "active_research_line": "PRED-FEI0-HISTORICAL-FAILURE-EVIDENCE-INGRESS",
   "active_task": {
-    "id": "PRED-PFE0",
+    "id": "PRED-FEI0",
     "type": "DEVELOPMENT_COMPONENT",
-    "status": "COMPLETE_DEVELOPMENT_SUPPORTED",
-    "purpose": "PRED-PFE0 closes only historical prediction-failure evidence ownership/read route; next work requires state-first review of how branch latent state learns to request/use failure evidence, not automatic solver admission."
+    "status": "DESIGN_IMPLEMENTED_NOT_PREREGISTERED",
+    "purpose": "PRED-FEI0 tests only historical recalled prediction-error ingress into existing graph feedback ports; no automatic next-query or deep solver claim."
   },
-  "active_experiment_id": "PRED-PFE0",
-  "next_experiment_ids": [],
+  "active_experiment_id": "PRED-FEI0",
+  "next_experiment_ids": [
+    "PRED-FEI0"
+  ],
   "hard_blocks": [
     "TOPO-T0"
   ],

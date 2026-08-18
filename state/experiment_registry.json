@@ -1,7 +1,9 @@
 {
   "format_version": 1,
-  "active_experiment_id": "PRED-PFE0",
-  "next_experiment_ids": [],
+  "active_experiment_id": "PRED-FEI0",
+  "next_experiment_ids": [
+    "PRED-FEI0"
+  ],
   "experiments": [
     {
       "id": "SG-55",
@@ -1571,6 +1573,54 @@
       "target_path": "studies/d1z_subject_vm_prediction_failure_evidence_ppfe0_v1/target.json",
       "target_identity": "72a41c54d0e7ebaa446ef7bca283b11b67e32fafbaa5d18e2ef48ad1de9bbcf7",
       "result_summary": "Fresh 71001..71004 4/4 supported; independent raw-only 4/4 all-gates; selected historical event exposes exact predicted/realized/error/physical-failure evidence, while evidence-cut preserves selection and physical trace but removes prediction/error sidecar."
+    },
+    {
+      "id": "PRED-FEI0",
+      "status": "DESIGN_IMPLEMENTED_NOT_PREREGISTERED",
+      "evidence_class": "DEVELOPMENT",
+      "source_doc": "docs/迭代/v0.193_PRED_FEI0_历史预测失败证据反馈接入.md",
+      "purpose": "Test whether a PRED-LRQ0/PFE0-selected historical prediction error can enter the same current Subject Graph activation through the existing feedback-ingress owner without changing latest-error semantics or adding a new memory/failure ontology.",
+      "stop_conditions": [
+        "Stop if historical evidence requires overwriting/loosening latest prediction-error freshness semantics; it must use an independent extension segment.",
+        "Stop if qualification requires prediction-specific memory, semantic failure ontology, fixed goal/desire ports, Q/value/planner/rollout or cognitive microsteps.",
+        "Stop if request/evidence cuts change Shared Recall selection, current latest-error segment or ordinary physical trace.",
+        "Do not infer learned next-query generation, recursive deep reasoning, long-horizon planning/value or whole-policy optimization."
+      ],
+      "support_conditions": [
+        "Selected historical clipped prediction-error coordinates enter existing node_feedback_port paths in the same current live activation.",
+        "Historical and latest current prediction-error segments are address-disjoint and may coexist without overwrite.",
+        "Contribution trace preserves selected historical error event id/tick separately from current feedback identity.",
+        "Request-cut and evidence-cut isolate historical ingress while preserving the unrelated existing routes; legacy/default-off regressions remain compatible."
+      ],
+      "discriminates_explanations": [
+        "HYP-PREDFEI0-A-EXPOSURE",
+        "HYP-PREDFEI0-B-OWNER",
+        "HYP-PREDFEI0-C-VALUE",
+        "HYP-PREDFEI0-D-SELECTION",
+        "HYP-PREDFEI0-E-IDENTIFIABILITY"
+      ],
+      "new_mechanism": true,
+      "mechanism_scope": "existing-owner historical prediction-error feedback-ingress route; no new memory/failure ontology",
+      "resource_policy": {
+        "parallel_workers_required": true,
+        "required_worker_flags": [
+          "--max-workers"
+        ]
+      },
+      "runbook": "studies/d1z_subject_vm_prediction_failure_evidence_ingress_pfei0_v1/LOCAL_RUN_COMMANDS.md",
+      "evidence_ids": [
+        "EVID-PRED-FEI0-OWNER-AUDIT",
+        "EVID-PRED-FEI0-IMPLEMENTATION"
+      ],
+      "stop_first_enforced": true,
+      "formal_evidence": false,
+      "mechanism_admission": {
+        "unexplained_observation_evidence_ids": [
+          "EVID-PRED-PFE0-DEVELOPMENT",
+          "EVID-PRED-FEI0-OWNER-AUDIT"
+        ],
+        "existing_mechanisms_inadequate_reason": "Existing latest-settled prediction-error ingress correctly rejects stale historical events; PFE0 makes historical error readable after recall but there is no current graph ingress for that selected historical residual."
+      }
     }
   ]
 }

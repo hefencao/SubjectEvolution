@@ -939,6 +939,22 @@
         "EVID-PRED-PFE0-DEVELOPMENT",
         "EVID-PRED-PFE0-INDEPENDENT-ASSESSMENT"
       ]
+    },
+    {
+      "id": "DEC-PRED-FEI0-ADMISSION",
+      "status": "ACTIVE",
+      "decision": "Admit only the minimal existing-owner route from LRQ0-selected historical trace-event prediction error into an independent existing feedback-ingress segment. Do not overwrite latest-error semantics or add semantic failure labels, Goal owner, branch-local memory, Q/value/planner or cognitive microsteps.",
+      "evidence_ids": [
+        "EVID-PRED-FEI0-OWNER-AUDIT"
+      ]
+    },
+    {
+      "id": "DEC-PRED-FEI0-IMPLEMENTATION",
+      "status": "DIAGNOSTIC_READY",
+      "decision": "Accept default-off historical recalled prediction-error feedback segment with separate event identity in contribution trace; request/evidence cuts must isolate data flow while preserving Shared Recall/current latest-error semantics.",
+      "evidence_ids": [
+        "EVID-PRED-FEI0-IMPLEMENTATION"
+      ]
     }
   ]
 }

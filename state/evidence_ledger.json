@@ -1296,6 +1296,34 @@
       ],
       "result": "Independent raw-only assessor recomputes all formal gates for 71001..71004 and reports 4/4 all-gates.",
       "claim_boundary": "Assessment of frozen PFE0 gates only."
+    },
+    {
+      "id": "EVID-PRED-FEI0-OWNER-AUDIT",
+      "experiment_id": "PRED-FEI0",
+      "class": "OWNER_SOURCE_AUDIT",
+      "artifacts": [
+        "docs/results/PRED_FEI0_HISTORICAL_FAILURE_EVIDENCE_INGRESS_OWNER_AUDIT.md",
+        "src/se/subject_vm/feedback_ingress.py",
+        "src/se/subject_vm/runtime.py",
+        "src/se/subject_vm/feedback_plasticity.py"
+      ],
+      "result": "Existing latest prediction-error feedback ingress already owns value-neutral graph consumption, but deliberately rejects stale historical errors. PFE0 trace sidecar + LRQ0 selection provide the missing historical event/error source; only an independent opt-in historical segment is missing.",
+      "claim_boundary": "Owner/source audit only."
+    },
+    {
+      "id": "EVID-PRED-FEI0-IMPLEMENTATION",
+      "experiment_id": "PRED-FEI0",
+      "class": "IMPLEMENTATION_DIAGNOSTIC_READY",
+      "artifacts": [
+        "src/se/subject_vm/config.py",
+        "src/se/subject_vm/feedback_ingress.py",
+        "src/se/subject_vm/runtime.py",
+        "src/se/subject_vm/activation.py",
+        "src/se/subject_vm/feedback_plasticity.py",
+        "tests/test_subject_vm_pred_fei0_historical_failure_evidence_ingress.py"
+      ],
+      "result": "Default-off independent historical prediction-error segment reuses existing feedback ports after Shared Recall selection; current latest-error semantics remain unchanged. Focused legacy/new regression passes.",
+      "claim_boundary": "Implementation readiness only; no autonomous failure-conditioned query or solver claim."
     }
   ]
 }

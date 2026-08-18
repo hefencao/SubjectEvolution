@@ -21,6 +21,7 @@ from .config import (
     SUBJECT_VM_POLICY_DECISION_ELIGIBILITY_SCHEMA,
     SUBJECT_VM_POLICY_DECISION_ELIGIBILITY_ANCESTRY_SCHEMA,
     SubjectVMConfig,
+    subject_vm_recalled_prediction_error_ingress_enabled,
 )
 from .eligibility import SubjectVMLocalEligibilityUsage
 from .interaction_event_reception import (
@@ -1157,6 +1158,23 @@ class SubjectVMRuntime:
         feedback_selection = None
         if self.cfg.feedback_ingress.enabled:
             normalized_feedback_rows = np.asarray(rows, dtype=np.int32)
+            recalled_prediction_evidence = None
+            if subject_vm_recalled_prediction_error_ingress_enabled(
+                self.cfg.feedback_ingress
+            ):
+                if self.trace_storage is None:
+                    raise RuntimeError(
+                        "recalled prediction error ingress requires trace storage"
+                    )
+                recalled_event_ids_for_evidence = (
+                    np.zeros(normalized_feedback_rows.size, dtype=np.uint64)
+                    if recall_selection is None
+                    else np.asarray(recall_selection.event_ids, dtype=np.uint64)
+                )
+                recalled_prediction_evidence = self.trace_storage.read_prediction_evidence(
+                    rows=normalized_feedback_rows,
+                    event_ids=recalled_event_ids_for_evidence,
+                )
             feedback_selection = read_latest_objective_feedback(
                 self.storage,
                 rows=normalized_feedback_rows,
@@ -1173,6 +1191,7 @@ class SubjectVMRuntime:
                     else None
                 ),
                 prediction_error=self.prediction_owner,
+                recalled_prediction_evidence=recalled_prediction_evidence,
             )
             self.last_feedback_physical_cost_batch = build_feedback_physical_cost_batch(
                 self.storage, rows=normalized_feedback_rows, tick=int(tick)
@@ -1209,6 +1228,16 @@ class SubjectVMRuntime:
             ),
             feedback_event_ticks=(
                 None if feedback_selection is None else feedback_selection.event_ticks
+            ),
+            recalled_prediction_error_event_ids=(
+                None
+                if feedback_selection is None
+                else feedback_selection.recalled_prediction_error_event_ids
+            ),
+            recalled_prediction_error_event_ticks=(
+                None
+                if feedback_selection is None
+                else feedback_selection.recalled_prediction_error_event_ticks
             ),
         )
         self.activation_accounting.record(result)

@@ -1403,6 +1403,70 @@
           "next_experiment_ids": []
         }
       ]
+    },
+    {
+      "issue_id": "ISSUE-PRED-FEI0",
+      "status": "ACTIVE_OWNER_ROUTE_IMPLEMENTED_NOT_PREREGISTERED",
+      "question": "After PFE0 exposes historical prediction-failure evidence, is deep prediction limited because selected historical residual cannot enter the current graph, or by exposure, value semantics, selection pressure or task identifiability?",
+      "competing_explanations": [
+        {
+          "id": "HYP-PREDFEI0-A-EXPOSURE",
+          "class": "A_signal_exposure_insufficient",
+          "status": "OPEN_NOT_FORMAL",
+          "statement": "Historical error may be available only for too few recalled events/coordinates to matter in real deep reasoning.",
+          "evidence_ids": [
+            "EVID-PRED-FEI0-OWNER-AUDIT"
+          ],
+          "next_experiment_ids": [
+            "PRED-FEI0"
+          ]
+        },
+        {
+          "id": "HYP-PREDFEI0-B-OWNER",
+          "class": "B_owner_missing",
+          "status": "EXISTING_OWNER_ROUTE_IMPLEMENTED_NOT_QUALIFIED",
+          "statement": "No new error owner appears necessary; the bounded missing route is historical selected-event error into existing feedback ingress.",
+          "evidence_ids": [
+            "EVID-PRED-FEI0-OWNER-AUDIT",
+            "EVID-PRED-FEI0-IMPLEMENTATION"
+          ],
+          "next_experiment_ids": [
+            "PRED-FEI0"
+          ]
+        },
+        {
+          "id": "HYP-PREDFEI0-C-VALUE",
+          "class": "C_value_system_absent",
+          "status": "OPEN_NOT_TESTED",
+          "statement": "Raw prediction residual remains value-neutral; FEI0 does not test goal/value interpretation.",
+          "evidence_ids": [
+            "EVID-PRED-FEI0-OWNER-AUDIT"
+          ],
+          "next_experiment_ids": []
+        },
+        {
+          "id": "HYP-PREDFEI0-D-SELECTION",
+          "class": "D_selection_pressure_insufficient",
+          "status": "OPEN_NOT_TESTED",
+          "statement": "FEI0 does not test long-tick training, knowledge propagation or selection pressure.",
+          "evidence_ids": [
+            "EVID-PRED-FEI0-OWNER-AUDIT"
+          ],
+          "next_experiment_ids": []
+        },
+        {
+          "id": "HYP-PREDFEI0-E-IDENTIFIABILITY",
+          "class": "E_task_not_identifiable",
+          "status": "SUPPORTED_BY_PROPOSED_REQUEST_EVIDENCE_CUTS",
+          "statement": "Independent request/evidence cuts can isolate historical graph ingress from memory selection and current latest-error semantics.",
+          "evidence_ids": [
+            "EVID-PRED-FEI0-IMPLEMENTATION"
+          ],
+          "next_experiment_ids": [
+            "PRED-FEI0"
+          ]
+        }
+      ]
     }
   ],
   "mechanism_proposals": [
@@ -1548,6 +1612,19 @@
       "existing_mechanisms_inadequate_reason": "Prediction settlement already generates exact evidence but only latest error survives in PredictionOwner; trace/ThoughtEvent already own historical event identity and physical outcomes but lack prediction/error sidecar.",
       "next_experiment_id": null,
       "note": "Fresh 71001..71004 support event-identity historical prediction-failure evidence retrieval. Automatic failure-query generation and deep solver remain unqualified."
+    },
+    {
+      "id": "MECH-PRED-FEI0",
+      "status": "IMPLEMENTED_NOT_QUALIFIED",
+      "mechanism_kind": "route",
+      "statement": "Append a default-off historical selected-event prediction-error segment to the existing SubjectVM feedback-ingress coordinate space after LRQ0/PFE0 event selection; reuse node_feedback_port and feedback plasticity.",
+      "unexplained_observation_evidence_ids": [
+        "EVID-PRED-PFE0-DEVELOPMENT",
+        "EVID-PRED-FEI0-OWNER-AUDIT"
+      ],
+      "existing_mechanisms_inadequate_reason": "Latest-error ingress intentionally requires current event identity/tick and cannot consume stale historical errors; selected historical PFE0 sidecar exists but is observer-only.",
+      "next_experiment_id": "PRED-FEI0",
+      "note": "Do not add semantic failure ontology or automatic next-query/deep-solver behavior."
     }
   ],
   "mechanism_admission_rule": {
