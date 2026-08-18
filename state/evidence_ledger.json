@@ -1336,6 +1336,16 @@
       ],
       "result": "Diagnostic-only 71101..71104 are 4/4 supported, each 13/13 gates: same-event historical error enters current graph; predictor/solver are exact; request/evidence cuts isolate ingress; latest/historical segments are address-disjoint.",
       "claim_boundary": "Diagnostic only; entire 711xx family excluded from formal development evidence."
+    },
+    {
+      "id": "EVID-PRED-FEI0-TARGET-FREEZE",
+      "experiment_id": "PRED-FEI0",
+      "class": "PREREGISTRATION_TARGET",
+      "artifacts": [
+        "studies/d1z_subject_vm_prediction_failure_evidence_ingress_pfei0_v1/target.json"
+      ],
+      "result": "Canonical target 5849a55b76588570b4c6a3b9b0b71aed656e8dea416a4bbf7fffc90351802388 frozen from authoritative preregistration source ca4075b6184b01d6dbfdc2043d8eaeb5e7a911f7; source identity verifies 15/15 before formal execution.",
+      "claim_boundary": "Preregistration identity only; no 712xx execution yet."
     }
   ]
 }

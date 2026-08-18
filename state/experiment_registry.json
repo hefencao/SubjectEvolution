@@ -1,9 +1,7 @@
 {
   "format_version": 1,
   "active_experiment_id": "PRED-FEI0",
-  "next_experiment_ids": [
-    "PRED-FEI0"
-  ],
+  "next_experiment_ids": [],
   "experiments": [
     {
       "id": "SG-55",
@@ -1576,7 +1574,7 @@
     },
     {
       "id": "PRED-FEI0",
-      "status": "PREREGISTRATION_CANDIDATE",
+      "status": "PREREGISTERED_NOT_RUN",
       "evidence_class": "DEVELOPMENT",
       "source_doc": "docs/迭代/v0.193_PRED_FEI0_历史预测失败证据反馈接入.md",
       "purpose": "Test whether a PRED-LRQ0/PFE0-selected historical prediction error can enter the same current Subject Graph activation through the existing feedback-ingress owner without changing latest-error semantics or adding a new memory/failure ontology.",
@@ -1611,7 +1609,8 @@
       "evidence_ids": [
         "EVID-PRED-FEI0-OWNER-AUDIT",
         "EVID-PRED-FEI0-IMPLEMENTATION",
-        "EVID-PRED-FEI0-DIAGNOSTIC"
+        "EVID-PRED-FEI0-DIAGNOSTIC",
+        "EVID-PRED-FEI0-TARGET-FREEZE"
       ],
       "stop_first_enforced": true,
       "formal_evidence": false,
@@ -1621,7 +1620,9 @@
           "EVID-PRED-FEI0-OWNER-AUDIT"
         ],
         "existing_mechanisms_inadequate_reason": "Existing latest-settled prediction-error ingress correctly rejects stale historical events; PFE0 makes historical error readable after recall but there is no current graph ingress for that selected historical residual."
-      }
+      },
+      "target_path": "studies/d1z_subject_vm_prediction_failure_evidence_ingress_pfei0_v1/target.json",
+      "target_identity": "5849a55b76588570b4c6a3b9b0b71aed656e8dea416a4bbf7fffc90351802388"
     }
   ]
 }

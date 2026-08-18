@@ -1,0 +1,116 @@
+{
+  "schema": "se-subject-vm-pred-fei0-target-v1",
+  "stage": "PRED-FEI0",
+  "evidence_class": "DEVELOPMENT",
+  "development_seeds": [
+    71201,
+    71202,
+    71203,
+    71204
+  ],
+  "diagnostic_seed_family_excluded": "711xx",
+  "parameters": {
+    "subjects": 16,
+    "token_width": 8,
+    "query_coordinates": [
+      1,
+      3,
+      5,
+      7
+    ],
+    "recall_coordinates": [
+      0,
+      2,
+      4,
+      6
+    ],
+    "activation_tick": 12,
+    "matching_event_tick": 10,
+    "distractor_event_tick": 11,
+    "query_similarity_threshold": 0.8,
+    "historical_error_gate": 2.0
+  },
+  "stop_conditions": [
+    "Stop if historical evidence requires overwriting or loosening existing latest prediction-error event/tick freshness semantics; historical error must use an independent extension segment.",
+    "Stop if qualification requires prediction-specific memory, semantic failure ontology, fixed goal/desire ports, Q/value/planner/rollout or cognitive microsteps.",
+    "Stop if request/evidence cuts change Shared Recall selection, current latest-error segment or ordinary physical trace.",
+    "Do not infer learned next-query generation, recursive deep reasoning, long-horizon planning/value or whole-policy optimization from historical error ingress availability."
+  ],
+  "support_conditions": [
+    "All 16 rows per fresh seed select the frozen older matching historical event and expose its primary clipped prediction-error coordinate through existing node_feedback_port in the same live activation.",
+    "Neutral-predictor and general-solver request_source provenance produce branch-exact selection and historical-error graph effect for identical query/arena.",
+    "Request-cut yields zero historical selection/ingress; evidence-cut preserves the same historical memory selection but yields zero historical-error ingress/output.",
+    "Historical and latest current prediction-error coordinate segments remain address-disjoint; independent raw-only assessor reproduces all gates."
+  ],
+  "protocol": {
+    "selection": "reuse PRED-LRQ0 partial latent-token Shared Recall over one older matching event and one newer query-opposed distractor",
+    "ingress": "selected trace-event clipped error[21] enters a default-off independent existing-feedback segment; one ordinary graph node reads the per-row primary historical error coordinate",
+    "controls": "predictor vs solver request_source provenance, request-cut, evidence-cut, and latest-vs-historical segment address audit",
+    "forbidden": "no failure_reason one-hot, no duplicate predicted/realized ingress, no automatic next-query/deep-solver mechanism"
+  },
+  "claim_boundary": "bounded historical selected-event prediction-error ingress into the same current Subject Graph activation through the existing feedback owner; not automatic failure-conditioned query generation, cognitive microsteps, value or planning",
+  "formal_evidence": false,
+  "source_identity": [
+    {
+      "path": "src/se/subject_vm/config.py",
+      "sha256": "3a415d263e538baf05ea67e6d8115a4c4b0397cac5fa88034c7e6daae5b6571d"
+    },
+    {
+      "path": "src/se/subject_vm/feedback_ingress.py",
+      "sha256": "f7c3f9208a39f8577a26a98f17a950de207c375efcc05f373a99ad84b8570fd2"
+    },
+    {
+      "path": "src/se/subject_vm/feedback_plasticity.py",
+      "sha256": "98440a67c389a7d2e89d5cba9a6dbb5bdbf4b30a86376e74b7359daf5ee476b6"
+    },
+    {
+      "path": "src/se/subject_vm/runtime.py",
+      "sha256": "4d41234e54063dc19b71afe7bf2904110cc8418f2e8e428baf61911f894ff9d5"
+    },
+    {
+      "path": "src/se/subject_vm/activation.py",
+      "sha256": "c4369581256886c177e590fcdb35e0f517691e0f615d7969ab098eaddd1ca0ca"
+    },
+    {
+      "path": "src/se/subject_vm/trace.py",
+      "sha256": "e87a8a1b588f5d05fc397c8e4a17421a6d4b55f0088db072fe7ea719d5682c69"
+    },
+    {
+      "path": "src/se/experiments/subject_vm_prediction_failure_evidence.py",
+      "sha256": "acd3d11a8b603d52a44dda9cd6c56989921a2fb6cabcd33fb25805749d984dfd"
+    },
+    {
+      "path": "src/se/experiments/subject_vm_prediction_failure_evidence_ingress.py",
+      "sha256": "3f2b4d377e342c35c4e0c5e5649d8e2f5fd1b22f5e687fb850952bc0b099b463"
+    },
+    {
+      "path": "tests/test_subject_vm_pred_fei0_historical_failure_evidence_ingress.py",
+      "sha256": "41f1ce769f403484063fb667de48e19119cb55ae92d8630165e4b1d002045d52"
+    },
+    {
+      "path": "tests/test_subject_vm_pred_fei0_historical_failure_evidence_ingress_experiment.py",
+      "sha256": "9739e619881fac6f4afec2fe42ab73f00bbf901c7f30832e59fa951559470fb8"
+    },
+    {
+      "path": "studies/d1z_subject_vm_prediction_failure_evidence_ingress_pfei0_v1/run_development.py",
+      "sha256": "e04cec321c81585237695bc8753913954aacc6e764c56166b0e3937c81a429cc"
+    },
+    {
+      "path": "studies/d1z_subject_vm_prediction_failure_evidence_ingress_pfei0_v1/independent_assessment.py",
+      "sha256": "1b3529ffda92ccb627e136eed143d22e2ab94fb9008dc6500d03471bc72a17de"
+    },
+    {
+      "path": "studies/d1z_subject_vm_prediction_failure_evidence_ingress_pfei0_v1/LOCAL_RUN_COMMANDS.md",
+      "sha256": "cce8d0afbaa6e43631e6919351dcde0099877322ab15a2171ee18a2823f38831"
+    },
+    {
+      "path": "docs/results/PRED_FEI0_HISTORICAL_FAILURE_EVIDENCE_INGRESS_OWNER_AUDIT.md",
+      "sha256": "0bcd149cfbcca6c5131ce514a61bfaf99a19496f7ce33eb2fbcde4a764811f50"
+    },
+    {
+      "path": "docs/迭代/v0.193_PRED_FEI0_历史预测失败证据反馈接入.md",
+      "sha256": "ad7882b08dc159845a801c39397121d39d8921662b7c6b2d5f380b52ad31f19c"
+    }
+  ],
+  "canonical_sha256": "5849a55b76588570b4c6a3b9b0b71aed656e8dea416a4bbf7fffc90351802388"
+}

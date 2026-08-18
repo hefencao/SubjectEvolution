@@ -963,6 +963,14 @@
       "evidence_ids": [
         "EVID-PRED-FEI0-DIAGNOSTIC"
       ]
+    },
+    {
+      "id": "DEC-PRED-FEI0-TARGET-FREEZE",
+      "status": "ACTIVE",
+      "decision": "Freeze canonical PRED-FEI0 target 5849a55b76588570b4c6a3b9b0b71aed656e8dea416a4bbf7fffc90351802388 from authoritative preregistration source ca4075b6184b01d6dbfdc2043d8eaeb5e7a911f7. Formal development is restricted to fresh 71201..71204; 711xx remains diagnostic-only and target-bound source/gates may not change.",
+      "evidence_ids": [
+        "EVID-PRED-FEI0-TARGET-FREEZE"
+      ]
     }
   ]
 }
