@@ -1,0 +1,83 @@
+{
+  "schema": "se-subject-vm-pred-ow0-independent-assessment-v1",
+  "stage": "PRED-OW0",
+  "target_sha256": "2796918534206215f656fc9fba899c061594d078ace9db40615f44b96c654c09",
+  "source_count": 4,
+  "supported_source_count": 4,
+  "all_gates": true,
+  "rows": [
+    {
+      "seed": 69801,
+      "gates": {
+        "record_sha_ok": true,
+        "target_sha_ok": true,
+        "all_eight_actions_sampled": true,
+        "all_rows_settled": true,
+        "commitment_matches_final_action": true,
+        "no_pending_commitments": true,
+        "all_actions_have_nonzero_objective_fact": true,
+        "all_actions_update_only_matching_binding_edge": true,
+        "binding_write_cut_exact_zero": true,
+        "intact_cut_actions_exact": true,
+        "intact_cut_realized_facts_exact": true,
+        "intact_cut_world_state_exact": true
+      },
+      "supported": true
+    },
+    {
+      "seed": 69802,
+      "gates": {
+        "record_sha_ok": true,
+        "target_sha_ok": true,
+        "all_eight_actions_sampled": true,
+        "all_rows_settled": true,
+        "commitment_matches_final_action": true,
+        "no_pending_commitments": true,
+        "all_actions_have_nonzero_objective_fact": true,
+        "all_actions_update_only_matching_binding_edge": true,
+        "binding_write_cut_exact_zero": true,
+        "intact_cut_actions_exact": true,
+        "intact_cut_realized_facts_exact": true,
+        "intact_cut_world_state_exact": true
+      },
+      "supported": true
+    },
+    {
+      "seed": 69803,
+      "gates": {
+        "record_sha_ok": true,
+        "target_sha_ok": true,
+        "all_eight_actions_sampled": true,
+        "all_rows_settled": true,
+        "commitment_matches_final_action": true,
+        "no_pending_commitments": true,
+        "all_actions_have_nonzero_objective_fact": true,
+        "all_actions_update_only_matching_binding_edge": true,
+        "binding_write_cut_exact_zero": true,
+        "intact_cut_actions_exact": true,
+        "intact_cut_realized_facts_exact": true,
+        "intact_cut_world_state_exact": true
+      },
+      "supported": true
+    },
+    {
+      "seed": 69804,
+      "gates": {
+        "record_sha_ok": true,
+        "target_sha_ok": true,
+        "all_eight_actions_sampled": true,
+        "all_rows_settled": true,
+        "commitment_matches_final_action": true,
+        "no_pending_commitments": true,
+        "all_actions_have_nonzero_objective_fact": true,
+        "all_actions_update_only_matching_binding_edge": true,
+        "binding_write_cut_exact_zero": true,
+        "intact_cut_actions_exact": true,
+        "intact_cut_realized_facts_exact": true,
+        "intact_cut_world_state_exact": true
+      },
+      "supported": true
+    }
+  ],
+  "claim_boundary": "bounded ordinary final Action -> existing prediction commitment -> ordinary one-step Objective-Fact settlement -> existing Action-conditioned binding write; no general value, delayed consequence sufficiency, whole-policy optimization, planning or topology"
+}

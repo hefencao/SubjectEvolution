@@ -929,6 +929,24 @@
         "studies/d1z_subject_vm_prediction_ordinary_world_wiring_pow0_v1/LOCAL_RUN_COMMANDS.md"
       ],
       "result": "Canonical target 2796918534206215f656fc9fba899c061594d078ace9db40615f44b96c654c09 freezes 15 source identities, fresh seeds 69801..69804, 512 ordinary entities/seed, ordinary policy sampler, binding-write paired cut and all route/identity/fact/world-state gates before development execution."
+    },
+    {
+      "id": "EVID-PRED-OW0-DEVELOPMENT",
+      "experiment_id": "PRED-OW0",
+      "class": "DEVELOPMENT_SUPPORTED",
+      "preregistration_commit": "310d5ec14f492931fbd1429c70986055e82d9310",
+      "artifacts": [
+        "studies/d1z_subject_vm_prediction_ordinary_world_wiring_pow0_v1/target.json",
+        "studies/d1z_subject_vm_prediction_ordinary_world_wiring_pow0_v1/frozen/development_report.json",
+        "studies/d1z_subject_vm_prediction_ordinary_world_wiring_pow0_v1/frozen/independent_assessment.json",
+        "studies/d1z_subject_vm_prediction_ordinary_world_wiring_pow0_v1/frozen/objective_fact_coverage_audit.json",
+        "studies/d1z_subject_vm_prediction_ordinary_world_wiring_pow0_v1/frozen/raw/seed_69801.json",
+        "studies/d1z_subject_vm_prediction_ordinary_world_wiring_pow0_v1/frozen/raw/seed_69802.json",
+        "studies/d1z_subject_vm_prediction_ordinary_world_wiring_pow0_v1/frozen/raw/seed_69803.json",
+        "studies/d1z_subject_vm_prediction_ordinary_world_wiring_pow0_v1/frozen/raw/seed_69804.json",
+        "docs/results/PRED_OW0_ORDINARY_WORLD_PREDICTION_WIRING_DEVELOPMENT.md"
+      ],
+      "result": "Target 27969185 / fresh seeds 69801..69804: 4/4 development records and 4/4 raw-only independent assessment all-gates. 2048 rows; all eight ordinary Actions sampled in every seed, commitment Action exact, settlement complete, own-Action-only binding writes, binding-cut exact-zero, paired Actions/facts/world exact. Immediate resource0 appears only on HARVEST (299 rows)."
     }
   ]
 }

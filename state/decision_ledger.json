@@ -754,6 +754,14 @@
       "id": "DEC-PRED-OW0-TARGET-FREEZE",
       "status": "FROZEN_TARGET_NOT_RUN",
       "decision": "Freeze PRED-OW0 canonical target 2796918534206215f656fc9fba899c061594d078ace9db40615f44b96c654c09 from preregistration source commit 578d25bdc616a6d14c798f4f63bed8bf0a8a0235. Formal-development seeds 69801..69804 are authorized only after this commit; entire 697xx family remains diagnostic-only."
+    },
+    {
+      "id": "DEC-PRED-OW0-CLOSE-BOUNDED",
+      "status": "FROZEN",
+      "decision": "Close PRED-OW0 as bounded DEVELOPMENT-SUPPORTED on target 2796918534206215f656fc9fba899c061594d078ace9db40615f44b96c654c09. 4/4 fresh seeds and independent raw assessor support the ordinary final-Action -> existing prediction commitment -> ordinary ObjectiveEvent -> Action-conditioned binding route. Do not infer general value or whole-policy optimization; immediate resource0 is HARVEST-only in this one-tick panel, leaving horizon/value/selection explanations open.",
+      "evidence_ids": [
+        "EVID-PRED-OW0-DEVELOPMENT"
+      ]
     }
   ]
 }

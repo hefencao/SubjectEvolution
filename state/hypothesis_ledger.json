@@ -1040,40 +1040,39 @@
     },
     {
       "issue_id": "ISSUE-PRED-OW0",
-      "status": "ACTIVE",
+      "status": "CLOSED_BOUNDED_DEVELOPMENT_SUPPORTED",
       "question": "What explains remaining whole-policy dilution after PRED-SV4: absent ordinary Action consequence exposure, a production owner/wiring gap, bounded value semantics, insufficient selection pressure, or identifiability?",
       "competing_explanations": [
         {
           "id": "HYP-PREDOW0-A-EXPOSURE",
           "class": "A_signal_exposure_insufficient",
-          "status": "ACTIVE",
-          "statement": "Other ordinary Actions may not reach usable prediction/Objective-Fact exposure, especially at effective delayed horizons.",
+          "status": "PARTIALLY_DISFAVORED_ROUTE_EXPOSURE_SUPPORTED_LONG_HORIZON_OPEN",
+          "statement": "All eight ordinary Actions have one-step Objective-Fact exposure and enter the route; effective/delayed exposure remains open.",
           "evidence_ids": [
-            "EVID-PRED-OW0-OWNER-AUDIT"
+            "EVID-PRED-OW0-OWNER-AUDIT",
+            "EVID-PRED-OW0-DEVELOPMENT"
           ],
-          "next_experiment_ids": [
-            "PRED-OW0"
-          ]
+          "next_experiment_ids": []
         },
         {
           "id": "HYP-PREDOW0-B-OWNER",
           "class": "B_owner_missing",
-          "status": "ACTIVE_EXISTING_OWNER_WIRING_GAP",
-          "statement": "Prediction owner exists, but production lacked the final-Action pre-world commitment route needed for ordinary settlement/binding learning.",
+          "status": "CLOSED_EXISTING_OWNER_WIRING_SUPPORTED",
+          "statement": "The missing production commitment seam was the bounded owner/wiring gap; existing prediction/settlement/binding owners suffice for the tested route.",
           "evidence_ids": [
-            "EVID-PRED-OW0-OWNER-AUDIT"
+            "EVID-PRED-OW0-OWNER-AUDIT",
+            "EVID-PRED-OW0-DEVELOPMENT"
           ],
-          "next_experiment_ids": [
-            "PRED-OW0"
-          ]
+          "next_experiment_ids": []
         },
         {
           "id": "HYP-PREDOW0-C-VALUE",
           "class": "C_value_system_absent",
           "status": "OPEN_BOUNDED_RESOURCE0_ONLY",
-          "statement": "Frozen SG-57 value semantics are resource0-bounded and may not interpret multi-coordinate or delayed consequences.",
+          "statement": "Immediate resource0 is HARVEST-only; SG-57 resource0 semantics do not automatically value other-coordinate or delayed consequences.",
           "evidence_ids": [
-            "EVID-PRED-SV4-DEVELOPMENT"
+            "EVID-PRED-SV4-DEVELOPMENT",
+            "EVID-PRED-OW0-DEVELOPMENT"
           ],
           "next_experiment_ids": []
         },
@@ -1081,23 +1080,23 @@
           "id": "HYP-PREDOW0-D-SELECTION",
           "class": "D_selection_pressure_insufficient",
           "status": "OPEN_NOT_TESTED",
-          "statement": "Even with a legal learning route, effective experience/selection pressure may be insufficient to shape whole-policy behavior.",
+          "statement": "No new training or selection pressure was tested.",
           "evidence_ids": [
-            "EVID-PRED-SV4-DEVELOPMENT"
+            "EVID-PRED-SV4-DEVELOPMENT",
+            "EVID-PRED-OW0-DEVELOPMENT"
           ],
           "next_experiment_ids": []
         },
         {
           "id": "HYP-PREDOW0-E-IDENTIFIABILITY",
           "class": "E_task_not_identifiable",
-          "status": "ACTIVE_PAIRED_CUT_DESIGN",
-          "statement": "A same-seed binding-write cut with exact paired Actions/facts/world state can isolate the route without rewarding a preferred Action.",
+          "status": "SUPPORTED_PAIRED_CUT",
+          "statement": "Same-seed binding-write cut preserves Actions, realized facts and ordinary world state exactly while removing binding writes.",
           "evidence_ids": [
-            "EVID-PRED-OW0-IMPLEMENTATION"
+            "EVID-PRED-OW0-IMPLEMENTATION",
+            "EVID-PRED-OW0-DEVELOPMENT"
           ],
-          "next_experiment_ids": [
-            "PRED-OW0"
-          ]
+          "next_experiment_ids": []
         }
       ]
     }

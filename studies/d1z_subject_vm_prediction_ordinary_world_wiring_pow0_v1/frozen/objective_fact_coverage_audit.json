@@ -1,0 +1,180 @@
+{
+  "schema": "se-subject-vm-pred-ow0-objective-fact-coverage-audit-v1",
+  "stage": "PRED-OW0",
+  "target_sha256": "2796918534206215f656fc9fba899c061594d078ace9db40615f44b96c654c09",
+  "fact_coordinate_names": [
+    "energy",
+    "integrity",
+    "fertility",
+    "position_x",
+    "position_y",
+    "velocity_x",
+    "velocity_y",
+    "information_store",
+    "resource_store_0",
+    "resource_store_1",
+    "resource_store_2",
+    "resource_store_3",
+    "resolution_resource_delta_0",
+    "resolution_resource_delta_1",
+    "resolution_resource_delta_2",
+    "resolution_resource_delta_3",
+    "resolution_internal_resource_delta_0",
+    "resolution_internal_resource_delta_1",
+    "resolution_internal_resource_delta_2",
+    "resolution_internal_resource_delta_3",
+    "resolution_energy_cost"
+  ],
+  "resource0_fact_coordinate": 12,
+  "per_action": {
+    "0": {
+      "row_count": 290,
+      "nonzero_fact_coordinates": [
+        "energy",
+        "integrity",
+        "fertility"
+      ],
+      "nonzero_row_count_by_coordinate": {
+        "energy": 290,
+        "integrity": 290,
+        "fertility": 290
+      },
+      "resource0_nonzero_rows": 0
+    },
+    "1": {
+      "row_count": 281,
+      "nonzero_fact_coordinates": [
+        "energy",
+        "integrity",
+        "fertility",
+        "position_x",
+        "position_y",
+        "velocity_x",
+        "velocity_y"
+      ],
+      "nonzero_row_count_by_coordinate": {
+        "energy": 281,
+        "integrity": 281,
+        "fertility": 281,
+        "position_x": 281,
+        "position_y": 281,
+        "velocity_x": 281,
+        "velocity_y": 281
+      },
+      "resource0_nonzero_rows": 0
+    },
+    "2": {
+      "row_count": 285,
+      "nonzero_fact_coordinates": [
+        "energy",
+        "integrity",
+        "fertility",
+        "position_x",
+        "position_y",
+        "velocity_x",
+        "velocity_y"
+      ],
+      "nonzero_row_count_by_coordinate": {
+        "energy": 285,
+        "integrity": 285,
+        "fertility": 285,
+        "position_x": 285,
+        "position_y": 285,
+        "velocity_x": 285,
+        "velocity_y": 285
+      },
+      "resource0_nonzero_rows": 0
+    },
+    "3": {
+      "row_count": 299,
+      "nonzero_fact_coordinates": [
+        "energy",
+        "integrity",
+        "fertility",
+        "information_store",
+        "resolution_resource_delta_0",
+        "resolution_resource_delta_1",
+        "resolution_resource_delta_2",
+        "resolution_resource_delta_3"
+      ],
+      "nonzero_row_count_by_coordinate": {
+        "energy": 299,
+        "integrity": 299,
+        "fertility": 299,
+        "information_store": 299,
+        "resolution_resource_delta_0": 299,
+        "resolution_resource_delta_1": 299,
+        "resolution_resource_delta_2": 299,
+        "resolution_resource_delta_3": 299
+      },
+      "resource0_nonzero_rows": 299
+    },
+    "4": {
+      "row_count": 75,
+      "nonzero_fact_coordinates": [
+        "energy",
+        "integrity",
+        "fertility"
+      ],
+      "nonzero_row_count_by_coordinate": {
+        "energy": 75,
+        "integrity": 75,
+        "fertility": 75
+      },
+      "resource0_nonzero_rows": 0
+    },
+    "5": {
+      "row_count": 298,
+      "nonzero_fact_coordinates": [
+        "energy",
+        "integrity",
+        "fertility",
+        "resolution_energy_cost"
+      ],
+      "nonzero_row_count_by_coordinate": {
+        "energy": 298,
+        "integrity": 298,
+        "fertility": 298,
+        "resolution_energy_cost": 298
+      },
+      "resource0_nonzero_rows": 0
+    },
+    "6": {
+      "row_count": 255,
+      "nonzero_fact_coordinates": [
+        "energy",
+        "integrity",
+        "fertility"
+      ],
+      "nonzero_row_count_by_coordinate": {
+        "energy": 255,
+        "integrity": 255,
+        "fertility": 255
+      },
+      "resource0_nonzero_rows": 0
+    },
+    "7": {
+      "row_count": 265,
+      "nonzero_fact_coordinates": [
+        "energy",
+        "integrity",
+        "fertility",
+        "position_x",
+        "position_y",
+        "velocity_x",
+        "velocity_y"
+      ],
+      "nonzero_row_count_by_coordinate": {
+        "energy": 265,
+        "integrity": 265,
+        "fertility": 265,
+        "position_x": 265,
+        "position_y": 265,
+        "velocity_x": 265,
+        "velocity_y": 265
+      },
+      "resource0_nonzero_rows": 0
+    }
+  },
+  "interpretation_boundary": "one ordinary tick only; zero immediate resource0 does not imply zero delayed consequence or zero value"
+}
