@@ -26,11 +26,11 @@
     "state/decision_ledger.json",
     "state/evidence_ledger.json"
   ],
-  "active_research_line": "PRED-SV4-PHYSICAL-CLOSURE-PREREGISTERED",
+  "active_research_line": "PRED-SV4-PHYSICAL-CLOSURE",
   "active_task": {
     "id": "PRED-SV4",
     "type": "DEVELOPMENT_COMPONENT",
-    "status": "PREREGISTERED_NOT_RUN",
+    "status": "COMPLETE_DEVELOPMENT_SUPPORTED",
     "purpose": "Test whether frozen PRED-SV3 sampled Actions causally produce ordinary custody/material-retention differences through existing SUBJ-OA1 physical transitions and contested transfer under aligned versus A0/A1-swapped physical recoding, without a new owner."
   },
   "active_experiment_id": "PRED-SV4",

@@ -865,6 +865,27 @@
         "studies/d1z_subject_vm_prediction_physical_closure_psv4_v1/LOCAL_RUN_COMMANDS.md"
       ],
       "result": "Canonical target fc1fc5f14f26877af6c00435b982e476149a562a96827564d602db102f87f636 freezes 13 source identities, frozen PRED-SV3 raw identities, fresh seeds 69401..69408, whole-eight-Action physical replay, paired aligned-vs-only-A0/A1-map-swap worlds, contained/full-material-retention gains >=1 in all 32 cells and 8/8 source support before formal execution."
+    },
+    {
+      "id": "EVID-PRED-SV4-DEVELOPMENT",
+      "experiment_id": "PRED-SV4",
+      "class": "DEVELOPMENT_SUPPORTED",
+      "preregistration_commit": "2d899a5b25ef8eab21719abcab861e8713a366cf",
+      "artifacts": [
+        "studies/d1z_subject_vm_prediction_physical_closure_psv4_v1/target.json",
+        "studies/d1z_subject_vm_prediction_physical_closure_psv4_v1/frozen/development_report.json",
+        "studies/d1z_subject_vm_prediction_physical_closure_psv4_v1/frozen/independent_assessment.json",
+        "studies/d1z_subject_vm_prediction_physical_closure_psv4_v1/frozen/raw/seed_69401.json",
+        "studies/d1z_subject_vm_prediction_physical_closure_psv4_v1/frozen/raw/seed_69402.json",
+        "studies/d1z_subject_vm_prediction_physical_closure_psv4_v1/frozen/raw/seed_69403.json",
+        "studies/d1z_subject_vm_prediction_physical_closure_psv4_v1/frozen/raw/seed_69404.json",
+        "studies/d1z_subject_vm_prediction_physical_closure_psv4_v1/frozen/raw/seed_69405.json",
+        "studies/d1z_subject_vm_prediction_physical_closure_psv4_v1/frozen/raw/seed_69406.json",
+        "studies/d1z_subject_vm_prediction_physical_closure_psv4_v1/frozen/raw/seed_69407.json",
+        "studies/d1z_subject_vm_prediction_physical_closure_psv4_v1/frozen/raw/seed_69408.json",
+        "docs/results/PRED_SV4_PHYSICAL_CLOSURE_DEVELOPMENT.md"
+      ],
+      "result": "Target fc1fc5f / seeds 69401..69408: assembler 8/8; 32/32 aligned-vs-A0/A1-map-swap cells have positive full-material-retention and contained gains; minimum gains +2/+18; aggregate aligned retention 1824 vs swap 1432; independent physical rerun all_gates=true. All whole-eight-Action sequences retained; no whole-policy-optimality claim."
     }
   ]
 }

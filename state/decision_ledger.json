@@ -728,6 +728,11 @@
       "id": "DEC-PRED-SV4-TARGET-FREEZE",
       "status": "FROZEN_TARGET_NOT_RUN",
       "decision": "Freeze canonical PRED-SV4 target fc1fc5f14f26877af6c00435b982e476149a562a96827564d602db102f87f636 from preregistration source commit 9d1b5acb5216593767814fea5f5be17c054b6193. Formal seeds 69401..69408 are authorized only after this target/pointer commit; 13 source identities, upstream SV3 raw identities, physical fixture and 32-cell gain gates are immutable."
+    },
+    {
+      "id": "DEC-PRED-SV4-CLOSE-BOUNDED",
+      "status": "FROZEN",
+      "decision": "Close PRED-SV4 as bounded DEVELOPMENT-SUPPORTED on target fc1fc5f14f26877af6c00435b982e476149a562a96827564d602db102f87f636. Fresh seeds 69401..69408 support 8/8 sources and all 32 aligned-vs-A0/A1-map-swap physical cells; minimum full-material-retention gain +2 and contained gain +18; independent physical rerun all_gates=true. Qualify existing sampled-Action→ordinary custody/contested-transfer physical closure only; do not infer whole-policy optimality, general correctness/value, planning, nonlinear generalization or topology."
     }
   ]
 }
