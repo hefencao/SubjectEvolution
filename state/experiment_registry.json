@@ -1402,7 +1402,7 @@
     },
     {
       "id": "PRED-RBW0",
-      "status": "DESIGN_IMPLEMENTED_NOT_RUN",
+      "status": "PREREGISTRATION_SOURCE_READY",
       "evidence_class": "IMPLEMENTATION",
       "source_doc": "docs/迭代/v0.193_PRED_RBW0_ThoughtEvent多坐标召回读取带宽.md",
       "purpose": "Qualify only the missing bounded multi-coordinate live ingress from one already-selected strict-prior ThoughtEvent token. Preserve old single-path schemas and one shared ThoughtEvent memory owner.",
@@ -1446,7 +1446,7 @@
       ],
       "stop_first_enforced": true,
       "formal_evidence": false,
-      "implementation_note": "Default-off bounded multi-coordinate fact-addressed recall schema implemented; legacy schemas remain single-path. Target not frozen and no development seed authorized yet.",
+      "implementation_note": "Default-off bounded multi-coordinate fact-addressed recall schema implemented; legacy schemas remain single-path. Diagnostic 70501..70504 are 4/4 supported and entire 705xx family is excluded from formal evidence. Fixed mechanism assay + raw-only independent assessor are ready as preregistration source; target is not frozen and 70601..70604 remain unauthorized.",
       "next_experiment_ids": [
         "PRED-RBW0"
       ],
