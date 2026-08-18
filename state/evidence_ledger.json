@@ -1324,6 +1324,18 @@
       ],
       "result": "Default-off independent historical prediction-error segment reuses existing feedback ports after Shared Recall selection; current latest-error semantics remain unchanged. Focused legacy/new regression passes.",
       "claim_boundary": "Implementation readiness only; no autonomous failure-conditioned query or solver claim."
+    },
+    {
+      "id": "EVID-PRED-FEI0-DIAGNOSTIC",
+      "experiment_id": "PRED-FEI0",
+      "class": "DIAGNOSTIC_IDENTIFIABILITY",
+      "artifacts": [
+        "src/se/experiments/subject_vm_prediction_failure_evidence_ingress.py",
+        "tests/test_subject_vm_pred_fei0_historical_failure_evidence_ingress_experiment.py",
+        "studies/d1z_subject_vm_prediction_failure_evidence_ingress_pfei0_v1/independent_assessment.py"
+      ],
+      "result": "Diagnostic-only 71101..71104 are 4/4 supported, each 13/13 gates: same-event historical error enters current graph; predictor/solver are exact; request/evidence cuts isolate ingress; latest/historical segments are address-disjoint.",
+      "claim_boundary": "Diagnostic only; entire 711xx family excluded from formal development evidence."
     }
   ]
 }

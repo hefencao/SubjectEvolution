@@ -30,7 +30,7 @@
   "active_task": {
     "id": "PRED-FEI0",
     "type": "DEVELOPMENT_COMPONENT",
-    "status": "DESIGN_IMPLEMENTED_NOT_PREREGISTERED",
+    "status": "PREREGISTRATION_CANDIDATE",
     "purpose": "PRED-FEI0 tests only historical recalled prediction-error ingress into existing graph feedback ports; no automatic next-query or deep solver claim."
   },
   "active_experiment_id": "PRED-FEI0",
