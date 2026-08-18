@@ -1,0 +1,103 @@
+{
+  "schema": "se-subject-vm-pred-pfe0-target-v1",
+  "stage": "PRED-PFE0",
+  "evidence_class": "DEVELOPMENT",
+  "development_seeds": [
+    71001,
+    71002,
+    71003,
+    71004
+  ],
+  "diagnostic_seed_family_excluded": "709xx",
+  "parameters": {
+    "subjects": 16,
+    "token_width": 8,
+    "query_coordinates": [
+      1,
+      3,
+      5,
+      7
+    ],
+    "recall_coordinates": [
+      0,
+      2,
+      4,
+      6
+    ],
+    "activation_tick": 12,
+    "matching_event_tick": 10,
+    "distractor_event_tick": 11,
+    "query_similarity_threshold": 0.8
+  },
+  "stop_conditions": [
+    "Stop if qualification requires a prediction-specific memory owner, semantic failure ontology, Goal/Q/value/planner/rollout or branch-specific recall selector.",
+    "Stop if prediction evidence cannot be joined by the already-selected Shared ThoughtEvent event identity or if branch request_source changes selected evidence.",
+    "Stop if evidence-cut changes Shared Recall selection or existing physical trace facts; the cut may remove only prediction settlement sidecar history.",
+    "Do not infer learned query generation, recursive deep reasoning, long-horizon prediction or utility from historical error/failure evidence availability."
+  ],
+  "support_conditions": [
+    "All 16 rows per fresh seed select the frozen older matching historical event for predictor and solver with branch-exact selection.",
+    "For the selected event, historical exact prediction, reconstructed realized Objective-Fact, clipped prediction error, physical success/failure reason and aggregate failure distributions match the frozen fixture.",
+    "Predictor and solver with identical query/arena retrieve byte-equivalent prediction-failure evidence despite different request_source provenance.",
+    "Evidence-cut preserves the same selected event and existing realized/failure trace facts while prediction/error sidecar is unavailable/zero; independent raw-only assessor reproduces all gates."
+  ],
+  "protocol": {
+    "selection": "reuse PRED-LRQ0 partial latent-token Shared Recall; one older matching event and one newer query-opposed distractor",
+    "event_join": "ThoughtEvent and trace share the same existing event_id; no prediction-memory owner",
+    "sidecar": "trace stores settlement commitment identity + exact predicted 21D + clipped error 21D only; realized facts reconstruct from existing trace raw physical fields; success/failure_reason already exist",
+    "controls": "predictor vs solver request_source provenance; evidence-cut removes only prediction settlement sidecar after identical fixture preparation"
+  },
+  "claim_boundary": "bounded historical prediction-failure evidence join on an already-selected Shared ThoughtEvent/trace event identity; not automatic query generation, recursive solver, value or long-horizon qualification",
+  "formal_evidence": false,
+  "source_identity": [
+    {
+      "path": "src/se/subject_vm/trace.py",
+      "sha256": "e87a8a1b588f5d05fc397c8e4a17421a6d4b55f0088db072fe7ea719d5682c69"
+    },
+    {
+      "path": "src/se/subject_vm/runtime.py",
+      "sha256": "ed43995a8422c24b5818a365450025a278a8e08104921a9e0e094705e74151f8"
+    },
+    {
+      "path": "src/se/subject_vm/__init__.py",
+      "sha256": "d39c03e1d90ff76f9d2dc5c657a8240ce35f5b09c7d54b4caf68c2febdecd3c5"
+    },
+    {
+      "path": "src/se/experiments/subject_vm_prediction_failure_evidence.py",
+      "sha256": "acd3d11a8b603d52a44dda9cd6c56989921a2fb6cabcd33fb25805749d984dfd"
+    },
+    {
+      "path": "tests/test_subject_vm_pred_pfe0_prediction_evidence.py",
+      "sha256": "c050b6c332d8be68b4a3dab6f3782a07cdf7965298521a47a0ab57d3082421da"
+    },
+    {
+      "path": "tests/test_subject_vm_pred_pfe0_prediction_failure_evidence_experiment.py",
+      "sha256": "6d2ef473677c7576fad6e4e951d2f3ee749aa7cfd6a1abd0dc87935fa42daae4"
+    },
+    {
+      "path": "studies/d1z_subject_vm_prediction_failure_evidence_ppfe0_v1/run_development.py",
+      "sha256": "8a05bd4733f4eee5cd58e07c8abaf67072ba4c610f615d8e16d6b9a10b062d56"
+    },
+    {
+      "path": "studies/d1z_subject_vm_prediction_failure_evidence_ppfe0_v1/independent_assessment.py",
+      "sha256": "75c8e7fa40eb8bf277a893de9065156bb6ba9c2842d364f1a55b77fd02b61f26"
+    },
+    {
+      "path": "studies/d1z_subject_vm_prediction_failure_evidence_ppfe0_v1/LOCAL_RUN_COMMANDS.md",
+      "sha256": "7e09593ab852852223a2fd4c0e552e575fc50d23854e56908c25be85724ab71b"
+    },
+    {
+      "path": "docs/results/PRED_PFE0_HISTORICAL_PREDICTION_EVIDENCE_OWNER_AUDIT.md",
+      "sha256": "51f489e1a40fd16bca40de25ae9323e7bfe9a834da1290735f7a64128eb15816"
+    },
+    {
+      "path": "docs/迭代/v0.193_深度预测共享召回与latent思维状态对齐.md",
+      "sha256": "2295a02c679e98fb2072242cc29e7855e9999ae33aca5bfb3190ede9da2895fc"
+    },
+    {
+      "path": "docs/迭代/v0.193_PRED_PFE0_历史预测失败证据回挂.md",
+      "sha256": "3d4769a66e2e334d1df7851289c566e05eb6ce07eb54fc6cbef69d4d3c11adc5"
+    }
+  ],
+  "canonical_sha256": "72a41c54d0e7ebaa446ef7bca283b11b67e32fafbaa5d18e2ef48ad1de9bbcf7"
+}

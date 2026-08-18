@@ -1260,6 +1260,16 @@
       ],
       "result": "Diagnostic-only 70901..70904 are 4/4 supported with branch-exact event/evidence retrieval and evidence-cut preserving physical trace while removing prediction/error sidecar.",
       "claim_boundary": "Diagnostic only; 709xx excluded from formal development evidence."
+    },
+    {
+      "id": "EVID-PRED-PFE0-TARGET-FREEZE",
+      "experiment_id": "PRED-PFE0",
+      "class": "PREREGISTRATION_TARGET",
+      "artifacts": [
+        "studies/d1z_subject_vm_prediction_failure_evidence_ppfe0_v1/target.json"
+      ],
+      "result": "Canonical target 72a41c54d0e7ebaa446ef7bca283b11b67e32fafbaa5d18e2ef48ad1de9bbcf7 frozen from source c8b6cbd6466649c9c12ea55e98b8c8a083900d7a; source identity verifies 12/12 before formal execution.",
+      "claim_boundary": "Preregistration identity only; no 710xx execution yet."
     }
   ]
 }
