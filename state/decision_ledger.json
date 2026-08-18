@@ -922,6 +922,14 @@
       "evidence_ids": [
         "EVID-PRED-PFE0-DIAGNOSTIC"
       ]
+    },
+    {
+      "id": "DEC-PRED-PFE0-TARGET-FREEZE",
+      "status": "ACTIVE",
+      "decision": "Freeze canonical PRED-PFE0 target 72a41c54d0e7ebaa446ef7bca283b11b67e32fafbaa5d18e2ef48ad1de9bbcf7 from authoritative preregistration source c8b6cbd6466649c9c12ea55e98b8c8a083900d7a. Formal development is restricted to fresh 71001..71004; 709xx remains diagnostic-only and target-bound source/gates may not change.",
+      "evidence_ids": [
+        "EVID-PRED-PFE0-TARGET-FREEZE"
+      ]
     }
   ]
 }

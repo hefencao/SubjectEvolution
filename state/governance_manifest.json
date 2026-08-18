@@ -30,8 +30,8 @@
   "active_task": {
     "id": "PRED-PFE0",
     "type": "DEVELOPMENT_COMPONENT",
-    "status": "DESIGN_IMPLEMENTED_NOT_PREREGISTERED",
-    "purpose": "Qualify only historical prediction-failure evidence joined to an already-selected Shared ThoughtEvent/trace event identity; no new prediction memory or solver."
+    "status": "PREREGISTERED_NOT_RUN",
+    "purpose": "PRED-PFE0 target is frozen; only fresh 71001..71004 may execute. Qualify historical prediction-failure evidence on existing event identity only."
   },
   "active_experiment_id": "PRED-PFE0",
   "next_experiment_ids": [

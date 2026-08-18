@@ -1521,7 +1521,7 @@
     },
     {
       "id": "PRED-PFE0",
-      "status": "DESIGN_IMPLEMENTED_NOT_PREREGISTERED",
+      "status": "PREREGISTERED_NOT_RUN",
       "evidence_class": "DEVELOPMENT",
       "source_doc": "docs/迭代/v0.193_PRED_PFE0_历史预测失败证据回挂.md",
       "purpose": "Test whether a PRED-LRQ0-selected historical ThoughtEvent can expose existing trace-aligned prediction/realized/error/physical-failure evidence without a prediction-specific memory owner.",
@@ -1556,7 +1556,8 @@
       "evidence_ids": [
         "EVID-PRED-PFE0-OWNER-AUDIT",
         "EVID-PRED-PFE0-IMPLEMENTATION",
-        "EVID-PRED-PFE0-DIAGNOSTIC"
+        "EVID-PRED-PFE0-DIAGNOSTIC",
+        "EVID-PRED-PFE0-TARGET-FREEZE"
       ],
       "stop_first_enforced": true,
       "formal_evidence": false,
@@ -1566,7 +1567,9 @@
           "EVID-PRED-PFE0-OWNER-AUDIT"
         ],
         "existing_mechanisms_inadequate_reason": "Prediction settlement evidence exists only as transient/latest dynamic state; existing historical trace event lacks prediction/error sidecar although it already owns the same event identity and physical outcomes."
-      }
+      },
+      "target_path": "studies/d1z_subject_vm_prediction_failure_evidence_ppfe0_v1/target.json",
+      "target_identity": "72a41c54d0e7ebaa446ef7bca283b11b67e32fafbaa5d18e2ef48ad1de9bbcf7"
     }
   ]
 }
