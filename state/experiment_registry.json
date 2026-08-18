@@ -1341,9 +1341,9 @@
     },
     {
       "id": "PRED-CTX0",
-      "status": "DESIGN_IMPLEMENTED_NOT_RUN",
+      "status": "PREREGISTRATION_SOURCE_READY",
       "evidence_class": "DEVELOPMENT",
-      "source_doc": "docs/迭代/v0.193_预测上下文广度长度与关系事实对齐.md",
+      "source_doc": "docs/迭代/v0.193_PRED_CTX0_当前事实寻址同tick记忆召回.md",
       "purpose": "Add only the missing current-fact-addressed strict-prior ThoughtEvent recall route before live graph activation, reusing existing current-input adapter, ThoughtEvent memory and recall ingress without a second cognitive network or raw-tick history buffer.",
       "stop_conditions": [
         "Stop if current-fact addressing requires a new memory owner, value/reward/Q selector, relation ontology, second cognitive network, planner, topology owner, or post-outcome information.",
@@ -1382,7 +1382,15 @@
       ],
       "stop_first_enforced": false,
       "formal_evidence": false,
-      "implementation_note": "Opt-in fact-addressed schema stores normalized pre-action input only as sparse ThoughtEvent address metadata, selects strict-prior memory by cosine before live activation, and reuses existing token recall ingress; legacy latest-prior is unchanged. Arena v2 retains v1 restore compatibility."
+      "implementation_note": "Default-disabled current-fact-addressed strict-prior ThoughtEvent route implemented and mechanism-diagnostic 70301..70304 is 4/4 supported. Diagnostic family 703xx is excluded; fresh 70401..70404 remain unauthorized until target freeze.",
+      "runbook": "studies/d1z_subject_vm_prediction_context_fact_addressed_recall_pctx0_v1/LOCAL_RUN_COMMANDS.md",
+      "development_seeds": [
+        70401,
+        70402,
+        70403,
+        70404
+      ],
+      "diagnostic_seed_family_excluded": "703xx"
     }
   ]
 }
