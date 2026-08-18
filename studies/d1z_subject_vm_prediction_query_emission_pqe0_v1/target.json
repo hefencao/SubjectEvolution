@@ -1,0 +1,126 @@
+{
+  "schema": "se-subject-vm-pred-qe0-target-v1",
+  "stage": "PRED-QE0",
+  "evidence_class": "DEVELOPMENT",
+  "development_seeds": [
+    71401,
+    71402,
+    71403,
+    71404
+  ],
+  "diagnostic_seed_family_excluded": "713xx",
+  "parameters": {
+    "subjects": 16,
+    "token_width": 8,
+    "initial_query_coordinates": [
+      0,
+      2,
+      4,
+      6
+    ],
+    "emitted_query_coordinates": [
+      1,
+      3,
+      5
+    ],
+    "request_control_coordinate": 7,
+    "target_event_tick": 9,
+    "matching_event_tick": 10,
+    "distractor_event_tick": 11,
+    "activation_tick": 12,
+    "query_similarity_threshold": 0.8,
+    "request_threshold": 0.5,
+    "historical_error_value": 0.75,
+    "query_edge_gates": [
+      1.0,
+      2.0,
+      3.0
+    ]
+  },
+  "stop_conditions": [
+    "Stop if request emission requires branch-local memory/query network, semantic goal/failure ontology, Q/value/planner/rollout, topology or cognitive microsteps.",
+    "Stop if emission itself performs memory selection or a second graph activation.",
+    "Stop if request_source provenance, masked coordinates or request-control coordinate changes Shared Recall query semantics.",
+    "Stop if default-off emission changes legacy CTX0/RBW0/LRQ0/Stage-3B-2 behavior or config/checkpoint compatibility.",
+    "Do not infer autonomous query learning, recursive reasoning, long-horizon planning/value or whole-policy optimization."
+  ],
+  "support_conditions": [
+    "All 16 rows per fresh seed select the frozen matching historical failure event and transform its historical error into the frozen graph-produced request-control/query token in one activation.",
+    "Neutral-predictor and general-solver provenance produce exact initial selection and emitted request under identical query/arena.",
+    "Emission creates a normal LRQ0 request without increasing current runtime memory-selection accounting; observer-only application of the emitted request selects the frozen target memory.",
+    "Evidence-cut preserves initial selection but suppresses failure-driven request; emission-cut preserves graph transformation but emits no request; request-cut removes initial selection/emission.",
+    "Independent raw-only assessor reproduces every gate."
+  ],
+  "protocol": {
+    "initial_selection": "LRQ0 partial latent query selects one matching historical failure event over target/distractor memories",
+    "transformation": "FEI0 historical error coordinate enters phase-0 graph node; zero-delay phase-later edges produce request-control and disjoint latent query token coordinates",
+    "emission": "activation-end adapter emits an ephemeral LRQ0 request only; it does not select memory or execute another activation",
+    "observer_only": "separate read-only selector application checks emitted request addressability and is not counted as current cognition",
+    "controls": "predictor/solver provenance, evidence-cut, emission-cut, request-cut"
+  },
+  "claim_boundary": "bounded one-activation graph-produced Shared Recall request emission after historical failure-evidence ingress; not request consumption, cognitive microsteps, autonomous query learning, value or planning",
+  "formal_evidence": false,
+  "source_identity": [
+    {
+      "path": "src/se/subject_vm/config.py",
+      "sha256": "a82e3e61825b7ab1ccc431118ccc80be1e0d01267df44273fdf92a020d1a4ab8"
+    },
+    {
+      "path": "src/se/subject_vm/recall_request.py",
+      "sha256": "295dccac07cba19449fa1c76c68f99351b4d1d1f80e1404493df35cabb700e06"
+    },
+    {
+      "path": "src/se/subject_vm/activation.py",
+      "sha256": "cf8b1a036213bbea5bc5ad337fbf2f211dcb194f031f28e58e585f3c7b9ecc94"
+    },
+    {
+      "path": "src/se/subject_vm/runtime.py",
+      "sha256": "96dde0feab75a7e22963b66a4c0d0b1174d2c58845eab7aa0ac61172c01c1620"
+    },
+    {
+      "path": "src/se/subject_vm/thought_event.py",
+      "sha256": "47f9ee1948776c39156f6a6eab7a315f9de6f06ba868d15c723c64c18472015b"
+    },
+    {
+      "path": "src/se/subject_vm/association.py",
+      "sha256": "d76a07548954bc31476dfc0f3e5f26f6bad40f9a7ff04d691a37cfc64a6c3e02"
+    },
+    {
+      "path": "src/se/subject_vm/__init__.py",
+      "sha256": "35ff7e3629bc80c07a6cb9862801d34834c49bd263ee697764ca2e4838df6690"
+    },
+    {
+      "path": "src/se/experiments/subject_vm_prediction_query_emission.py",
+      "sha256": "9f37ebaf4298978f8a99da7d703da15363cdd5f28809944223300b49ec83711c"
+    },
+    {
+      "path": "tests/test_subject_vm_pred_qe0_graph_token_query_emission.py",
+      "sha256": "b29e8121f4690b6674ca290d7e3a0c9ab0b7edd37cbea17a8034b17ff11ecf62"
+    },
+    {
+      "path": "tests/test_subject_vm_pred_qe0_graph_token_query_emission_experiment.py",
+      "sha256": "3ddef68eb84c371175158c480707c48711c6905a8b257f093afc0a7a39c5ee00"
+    },
+    {
+      "path": "studies/d1z_subject_vm_prediction_query_emission_pqe0_v1/run_development.py",
+      "sha256": "19688b90e8c5867b2d4c65c95aa7120796b8bb3b1dfbc5b18a450d69820958a1"
+    },
+    {
+      "path": "studies/d1z_subject_vm_prediction_query_emission_pqe0_v1/independent_assessment.py",
+      "sha256": "cd3b90babb4270203aa91bec2f962da24c21df2401a2cac8398cea6eed6d7647"
+    },
+    {
+      "path": "studies/d1z_subject_vm_prediction_query_emission_pqe0_v1/LOCAL_RUN_COMMANDS.md",
+      "sha256": "ed9ec0e87945d3105706ce9bf3d010bd75d6452c290a91232d92829e39cdde71"
+    },
+    {
+      "path": "docs/results/PRED_QE0_GRAPH_TOKEN_RECALL_REQUEST_OWNER_AUDIT.md",
+      "sha256": "2f45eb69d66e4fd909f9625c843ab0e19fd3df5b909067ddd32a52f37921d56a"
+    },
+    {
+      "path": "docs/迭代/v0.193_PRED_QE0_graph_token召回查询发射.md",
+      "sha256": "54c64be61e0233d2a216bbf28e94ca487cebdf4f194849a9628a68649862ad9d"
+    }
+  ],
+  "canonical_sha256": "98d87618f7cb4364cdaa05aa3a1b4f834ad4c50f2e30fca51e430bff42da1431"
+}

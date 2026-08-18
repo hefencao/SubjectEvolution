@@ -30,13 +30,11 @@
   "active_task": {
     "id": "PRED-QE0",
     "type": "DEVELOPMENT_COMPONENT",
-    "status": "PREREGISTRATION_SOURCE_READY_NOT_RUN",
-    "purpose": "PRED-QE0 diagnostic 713xx supports graph-token -> ephemeral Shared Recall Request emission without request consumption; freeze source/target before any fresh 714xx formal development."
+    "status": "PREREGISTERED_NOT_RUN",
+    "purpose": "PRED-QE0 canonical target 98d87618f7cb frozen from source 32cf4578181f; fresh 71401..71404 are now the only authorized development seeds. 713xx remains diagnostic-only."
   },
   "active_experiment_id": "PRED-QE0",
-  "next_experiment_ids": [
-    "PRED-QE0"
-  ],
+  "next_experiment_ids": [],
   "hard_blocks": [
     "TOPO-T0"
   ],

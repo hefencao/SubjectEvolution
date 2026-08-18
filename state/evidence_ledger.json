@@ -1412,6 +1412,16 @@
       ],
       "result": "Diagnostic-only 71301..71304 are 4/4 supported, each 14/14 gates: initial LRQ0 selects historical failure event; FEI0 error transforms into graph-token request; emission does not self-consume; observer-only emitted request selects target memory; evidence/emission/request cuts isolate route.",
       "claim_boundary": "Diagnostic only; entire 713xx family excluded from formal development evidence."
+    },
+    {
+      "id": "EVID-PRED-QE0-TARGET-FREEZE",
+      "experiment_id": "PRED-QE0",
+      "class": "PREREGISTRATION_TARGET",
+      "artifacts": [
+        "studies/d1z_subject_vm_prediction_query_emission_pqe0_v1/target.json"
+      ],
+      "result": "Canonical target 98d87618f7cb4364cdaa05aa3a1b4f834ad4c50f2e30fca51e430bff42da1431 frozen from authoritative preregistration source 32cf4578181f01052741b972a18dfa252e34081e; source identity verifies 15/15 before formal execution.",
+      "claim_boundary": "Preregistration identity only; no 714xx execution yet."
     }
   ]
 }

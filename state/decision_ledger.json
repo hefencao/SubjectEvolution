@@ -1004,6 +1004,14 @@
       "evidence_ids": [
         "EVID-PRED-QE0-DIAGNOSTIC"
       ]
+    },
+    {
+      "id": "DEC-PRED-QE0-TARGET-FREEZE",
+      "status": "ACTIVE",
+      "decision": "Freeze canonical PRED-QE0 target 98d87618f7cb4364cdaa05aa3a1b4f834ad4c50f2e30fca51e430bff42da1431 from authoritative preregistration source 32cf4578181f01052741b972a18dfa252e34081e. Formal development is restricted to fresh 71401..71404; 713xx remains diagnostic-only and target-bound source/gates may not change.",
+      "evidence_ids": [
+        "EVID-PRED-QE0-TARGET-FREEZE"
+      ]
     }
   ]
 }
