@@ -31,7 +31,7 @@
 - batch 串行执行，避免进程级状态跨 batch 累积；
 - core batch hard deadline=`90s`；
 - 每个 batch 使用独立 process group/session，timeout 或 parent 退出后清理 descendants；
-- `test_exact_patch_replay.py` 保持 core，但强制单文件独立 process；
+- exact-patch replay 回归保持 core；为满足 90s 单 batch deadline，多个 replay 场景按文件拆分且每个 replay test file 强制单文件独立 process；不得删减场景或提高 timeout 代替拆分；
 - report 在新执行 batch 后原子 checkpoint；
 - `--resume` 只有在 source fingerprint、suite、shards、batch size、timeout 一致时复用。
 

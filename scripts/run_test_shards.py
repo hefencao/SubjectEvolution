@@ -36,6 +36,9 @@ _ISOLATED_TEST_FILES = frozenset({
     # scripts. Keeping the whole file in one fresh pytest process avoids coupling
     # its subprocess lifetime to unrelated core regression files.
     "test_exact_patch_replay.py",
+    "test_exact_patch_replay_guards.py",
+    "test_exact_patch_replay_recovery.py",
+    "test_exact_patch_replay_contract.py",
 })
 
 
