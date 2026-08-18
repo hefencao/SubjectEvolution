@@ -128,6 +128,8 @@ world history、graph token history、local eligibility、subject-owned memory �
 
 当前机制只提供 single-history/single-ingress bootstrap；graph retained node state 仍可承载额外时间信息。multi-history/multi-head 尚未成为通用能力。历史 T3～T8 的资格与数值不在本文维护，见 `docs/results/THOUGHT_EVENT_RESULTS.md` 及对应专门 result ledger。
 
+下一 prediction-context 审查需进一步区分“same-tick ingress 已存在”和“current fact 能否生成本 tick recall query”两件事。目标 causality 是 `current ordinary fact -> bounded read request over strict-prior ThoughtEvent -> recalled vector + current fact -> full activation`。如果 runtime 目前仅无条件 latest-prior read，则它虽是 same-tick ingress，也不能被解释为 current-fact-addressed recall。不得用读取本 tick 新 ThoughtEvent 或延后一 tick 的方式填补 query。
+
 ## 5. 所有权与依赖方向
 
 现有 action strategy 仍是最小可遗传感觉—运动基线。feasibility mask、categorical sampling、intent 与 world settlement 仍由物理 action 系统权威拥有。
@@ -166,6 +168,8 @@ knowledge provenance 仍是客观外部 store。functional module 仍是具身�
 - 由物理过程定义的 parent/source event reference。
 
 trace 不保存完整 graph 执行路径。
+
+Objective trace 允许记录 value-neutral 的 source/target/participant-addressed interaction facts（例如 transfer、signal、attack、offspring emergence 的客观身份与 delta），只要这些字段由普通物理 owner 产生且不编码 friend/enemy/trust/utility。若这些 facts 进入 Subject Graph，数值尺度与 entity addressing 必须经中立 adapter；adapter 负责 transduction/normalization，不拥有关系意义或价值。
 
 ### 6.3 局部资格痕迹（Local eligibility）
 

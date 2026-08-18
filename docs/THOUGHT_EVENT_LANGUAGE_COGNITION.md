@@ -130,18 +130,19 @@ confidence < threshold
 为避免“本轮节点激活决定 recall、recall 又反向决定同一激活”的循环依赖，首个候选实现应保持确定性阶段：
 
 ```text
-阶段 A：当前 observation + 先前 retained state
-→ query/read request
+阶段 A：当前 observation / Objective Fact + 先前 retained state
+→ **同 tick** query/read request
 
-有界 ThoughtEvent candidate selection
+严格 prior 的有界 ThoughtEvent candidate selection
 → 少量 recalled vectors
 
-阶段 B：recalled vectors 经获准 ingress 进入统一图
-→ 完整 activation
-→ 新 ThoughtEvent 与 action potentials
+阶段 B：**当前事实 + recalled vectors + retained state** 经获准 ingress 进入统一图
+→ 完整 activation / prediction / ThoughtEvent / action potentials
 ```
 
 第一版不允许读取本 tick 尚未提交的新 ThoughtEvent。
+
+同时不允许把 Phase-A query 延后到完整 ThoughtEvent activation 之后再供下一 tick 使用，从而人为制造一 tick prediction lag。是否需要多历史、多 read-head 仍由能力边界打开；首先要保证**当前事实驱动的 strict-prior recall 与当前事实能在同一 tick 共同进入 prediction/cognition**。
 
 ### 3.3 防止 echo chamber
 

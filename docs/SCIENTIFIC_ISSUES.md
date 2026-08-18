@@ -103,3 +103,18 @@ frozen target `27969185…` 的 fresh `69801..69804` 为 4/4，raw-only independ
 state-first cross-evidence audit 表明 delayed credit substrate、bounded multi-fact readout、controlled context-conditioned ordinary learning 均已有历史资格；继续新增这些 owner 会重复实验。真正未闭合的是 PRED-SV1 的 synthetic ObjectiveEvent prediction learning 与 PRED-OW0 production commitment/settlement wiring 之间的连续 ordinary-world integration。PRED-OE0 因此保持 prediction 对 policy 只读，使用 paired binding-write cut 隔离学习本身；若 fresh seeds 的 target consequence exposure 不足则判 `INCONCLUSIVE_EFFECTIVE_EXPOSURE`，不能通过新增 mask/selector 或调门槛补救。阳性也不资格 general value、delayed multi-step value 或 whole-policy optimization。
 
 PRED-OE0 fresh `70101..70104` 已 4/4 DEVELOPMENT-SUPPORTED：现有 predictor 在 ordinary continuous Simulation 中对 HARVEST `+resource0`、SHARE `-resource0`、REPRODUCE `+energy-cost` 三个预注册坐标均出现严格 intact<cut late-MSE 与正确 signed candidate surface，且 paired Action/fact/world exact。由此 existing-loop-unexercised 解释在该 bounded route 上关闭；但结果同时说明 immediate actor-local fact 不能自动等同于 long-horizon value——例如 SHARE 的本地 resource debit 与 REPRODUCE 的本地 energy cost 可能和社会/后代 lifecycle value 不同号或不同 owner。下一审查必须先区分 delayed/external consequence representation、existing eligibility/value composition 和 selection pressure，不能直接新增 general value/Q/planner。
+
+
+## Post-PRED-OE0：prediction context 的状态充分性审查
+
+PRED-OE0 已证明三个 direct actor-local consequence coordinates 可由 production prediction loop 在重复 ordinary experience 中学习；当前不再把主要未知量粗略写成“预测只能一步”。更精确的假设是 **prediction context 的时空可见范围可能不足**：长期信息需要 current fact 在同 tick 触发 strict-prior ThoughtEvent recall，广度需要 value-neutral actor-external / entity-addressed Objective-Fact 与关系局部状态，而不是把更多 raw tick facts 堆入固定窗口。
+
+当前优先 root-cause 顺序：
+
+1. **A / state exposure**：current fact 是否能在本 tick 生成 recall query，并让 recall + current fact 一起参与 prediction；如果仅有 latest-prior 无 query bootstrap，长 tick 可能因 state aliasing 收敛到平均后果。
+2. **B / relation & adapter ownership**：actor-external interaction facts、entity address、fact normalization 是否已有普通 owner/adapter 但未接 prediction；先复用后新增。
+3. **C / value boundary**：加入 source/target Objective-Fact 不等于加入 friend/enemy/trust 或 value；关系语义继续由 Subject Graph / lifecycle learning 形成。
+4. **D / selection pressure**：即使 context 足够，长 tick 是否能把局部 consequence learning 筛选成长期有效行为仍需独立证据。
+5. **E / identifiability**：下一实验必须能区分 current-fact-addressed recall、actor-external fact ingress、relation-local state 与 selection pressure，不得一次把四项揉在一起。
+
+关系表示的长期候选是 shared relational computation + addressable edge-local state，而不是每条关系一套独立网络；但在现有 relationship source audit 前保持 `HYPOTHESIS_ONLY`。不同 fact coordinate 的数值尺度问题优先归属 neutral Fact Adapter：raw physical facts 保留审计单位，adapter 只做 coordinate-local 单调/有界归一化，不做跨坐标 utility mixing。详见 `docs/迭代/v0.193_预测上下文广度长度与关系事实对齐.md`。
