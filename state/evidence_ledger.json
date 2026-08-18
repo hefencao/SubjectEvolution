@@ -838,6 +838,22 @@
         "docs/迭代/v0.193_PRED_SV4_采样Action到物理保有闭环.md"
       ],
       "result": "Study-only physical composition implemented. Smoke tests replay frozen whole-eight-Action SV3 sequences through existing SUBJ-OA1 and ordinary contested-transfer physics; aligned-vs-A0/A1-map-swap contained/material-retention gains are positive while all six unrelated Actions remain ordinary unmapped/released. No shared owner delta; formal execution not yet authorized."
+    },
+    {
+      "id": "EVID-PRED-SV4-PREREG-SOURCE",
+      "experiment_id": "PRED-SV4",
+      "class": "PREREGISTRATION_SOURCE",
+      "artifacts": [
+        "src/se/experiments/subject_vm_prediction_physical_closure_psv4.py",
+        "tests/test_subject_vm_prediction_physical_closure_experiment.py",
+        "studies/d1z_subject_vm_prediction_physical_closure_psv4_v1/LOCAL_RUN_COMMANDS.md",
+        "studies/d1z_subject_vm_prediction_physical_closure_psv4_v1/run_development.py",
+        "studies/d1z_subject_vm_prediction_physical_closure_psv4_v1/independent_assessment.py",
+        "studies/d1z_subject_vm_prediction_physical_closure_psv4_v1/owner_audit.json",
+        "configs/mvp_short_object_custody_contested_access_v1.json",
+        "docs/迭代/v0.193_PRED_SV4_采样Action到物理保有闭环.md"
+      ],
+      "result": "Protocol frozen before target generation. Fresh formal seeds 69401..69408 exclude 693xx after nonformal smoke exposure; all frozen SV3 sampled Actions retained; 32 aligned-vs-A0/A1-map-swap physical cells require positive contained and full-material-retention gain; 8/8 sources required. Formal execution remains forbidden until target freeze."
     }
   ]
 }

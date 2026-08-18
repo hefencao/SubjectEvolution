@@ -1,6 +1,6 @@
 # PRED-SV4 local run commands
 
-Current phase: **IMPLEMENTED_NOT_PREREGISTERED / TARGET_PENDING**. Formal seeds `69301..69308` MUST NOT run until canonical target freeze.
+Current phase: **PREREGISTRATION_SOURCE_FROZEN / TARGET_PENDING**. Formal seeds `69401..69408` MUST NOT run until canonical target freeze. Seeds `693xx` are excluded because `69301` was used by a nonformal physical smoke before preregistration.
 
 Smoke / regression only:
 
