@@ -975,71 +975,66 @@
     },
     {
       "issue_id": "ISSUE-PRED-SV4",
-      "status": "OPEN_PREREGISTERED_NOT_RUN",
+      "status": "CLOSED_BOUNDED_DEVELOPMENT_SUPPORTED",
       "question": "Can the complete frozen PRED-SV3 sampled-Action chain produce objective physical custody/material-retention differences through existing SUBJ-OA1 and contested-transfer owners without filtering unrelated Actions or adding a new mechanism?",
       "competing_explanations": [
         {
           "id": "HYP-PREDSV4-A-EXPOSURE",
           "class": "A_signal_exposure_insufficient",
-          "status": "CONTROLLED_FROZEN_SAMPLED_ACTIONS",
+          "status": "CONTROLLED_FROZEN_SAMPLED_ACTIONS_SUPPORTED",
           "statement": "Physical exposure is supplied by the exact frozen PRED-SV3 sampled Action arrays; no extra policy/outcome learning is introduced.",
           "evidence_ids": [
-            "EVID-PRED-SV3-DEVELOPMENT"
+            "EVID-PRED-SV3-DEVELOPMENT",
+            "EVID-PRED-SV4-DEVELOPMENT"
           ],
-          "next_experiment_ids": [
-            "PRED-SV4"
-          ]
+          "next_experiment_ids": []
         },
         {
           "id": "HYP-PREDSV4-B-OWNER",
           "class": "B_owner_missing",
-          "status": "DISFAVORED_EXISTING_PHYSICAL_OWNERS_FOUND",
+          "status": "DISFAVORED_EXISTING_PHYSICAL_OWNERS_SUPPORTED",
           "statement": "SUBJ-OA1 canonical Action→custody transition plus ordinary object-custody/contested-transfer owners already exist and were used in SG-44/SG-57 physical assays; test composition before any owner change.",
           "evidence_ids": [
             "EVID-SG44-FORMAL",
-            "EVID-SG57-FORMAL"
+            "EVID-SG57-FORMAL",
+            "EVID-PRED-SV4-DEVELOPMENT"
           ],
-          "next_experiment_ids": [
-            "PRED-SV4"
-          ]
+          "next_experiment_ids": []
         },
         {
           "id": "HYP-PREDSV4-C-VALUE",
           "class": "C_value_system_absent",
-          "status": "BOUNDED_SG57_RESOURCE0_ONLY",
+          "status": "BOUNDED_SG57_RESOURCE0_ONLY_SUPPORTED",
           "statement": "No new value is introduced; the upstream sampled sequence inherits only the frozen SG-57 resource0 sign semantics already qualified through SV0–SV3.",
           "evidence_ids": [
             "EVID-SG57-FORMAL",
-            "EVID-PRED-SV3-DEVELOPMENT"
+            "EVID-PRED-SV3-DEVELOPMENT",
+            "EVID-PRED-SV4-DEVELOPMENT"
           ],
-          "next_experiment_ids": [
-            "PRED-SV4"
-          ]
+          "next_experiment_ids": []
         },
         {
           "id": "HYP-PREDSV4-D-SELECTION",
           "class": "D_selection_pressure_insufficient",
-          "status": "NO_NEW_SELECTION_FROZEN_ACTIONS",
+          "status": "NO_NEW_SELECTION_FROZEN_ACTIONS_SUPPORTED",
           "statement": "No new selection occurs; physical outcomes cannot select carriers or sampled Actions.",
           "evidence_ids": [
             "EVID-SG57-FORMAL",
-            "EVID-PRED-SV3-DEVELOPMENT"
+            "EVID-PRED-SV3-DEVELOPMENT",
+            "EVID-PRED-SV4-DEVELOPMENT"
           ],
-          "next_experiment_ids": [
-            "PRED-SV4"
-          ]
+          "next_experiment_ids": []
         },
         {
           "id": "HYP-PREDSV4-E-IDENTIFIABILITY",
           "class": "E_task_not_identifiable",
-          "status": "ALIGNED_VS_MAP_SWAP_WHOLE_EIGHT_ACTION_CONTROL",
+          "status": "CONTROLLED_ALIGNED_VS_MAP_SWAP_SUPPORTED",
           "statement": "Use the same whole eight-Action sampled arrays in aligned and A0/A1-map-swap physical mappings, keep all six unrelated Actions unchanged, and compare objective contained/material-retention counts under paired physical randomness.",
           "evidence_ids": [
-            "EVID-PRED-SV3-DEVELOPMENT"
+            "EVID-PRED-SV3-DEVELOPMENT",
+            "EVID-PRED-SV4-DEVELOPMENT"
           ],
-          "next_experiment_ids": [
-            "PRED-SV4"
-          ]
+          "next_experiment_ids": []
         }
       ]
     }

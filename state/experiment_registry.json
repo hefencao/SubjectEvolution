@@ -1162,7 +1162,7 @@
     },
     {
       "id": "PRED-SV4",
-      "status": "PREREGISTERED_NOT_RUN",
+      "status": "COMPLETE_DEVELOPMENT_SUPPORTED",
       "evidence_class": "DEVELOPMENT",
       "source_doc": "docs/迭代/v0.193_PRED_SV4_采样Action到物理保有闭环.md",
       "purpose": "Compose frozen PRED-SV3 whole eight-Action sampled sequences with the existing SUBJ-OA1 object-custody actuator and ordinary contested-transfer physics; qualify aligned-vs-A0/A1-map-swap physical retention gain only, not whole-policy optimality.",
@@ -1213,12 +1213,13 @@
         "EVID-PRED-SV4-OWNER-AUDIT",
         "EVID-PRED-SV4-IMPLEMENTATION",
         "EVID-PRED-SV4-PREREG-SOURCE",
-        "EVID-PRED-SV4-PREREGISTRATION"
+        "EVID-PRED-SV4-PREREGISTRATION",
+        "EVID-PRED-SV4-DEVELOPMENT"
       ],
       "stop_first_enforced": true,
-      "formal_evidence": false,
+      "formal_evidence": true,
       "runbook": "studies/d1z_subject_vm_prediction_physical_closure_psv4_v1/LOCAL_RUN_COMMANDS.md",
-      "implementation_note": "Study-only physical closure implemented with exact frozen PRED-SV3 whole-eight-Action arrays, existing SUBJ-OA1 custody transitions and ordinary contested-transfer physics. Smoke used nonformal seed 69301; therefore all 693xx are excluded from formal use. No shared owner delta.",
+      "implementation_note": "Study-only physical closure reuses frozen PRED-SV3 whole-eight-Action arrays plus existing SUBJ-OA1/ObjectCustodySystem/ordinary contested TRANSFER. Target fc1fc5f / fresh seeds 69401..69408: assembler 8/8, 32/32 cells positive physical gain; independent physical rerun all_gates=true. No shared owner delta.",
       "preregistration_protocol": "Fresh formal seeds 69401..69408 map one-to-one to the 8 frozen PRED-SV3 sources. Every upstream sampled Action is retained. Four cells/source (a0_basis/a1_basis × heldout/mirror) each compare aligned versus only-A0/A1 custody-map swap under paired physical seed/IDs/ticks. All 32 cells require contained gain >=1 and full-material-retention gain >=1; 8/8 sources required. Formal execution forbidden until canonical target freeze.",
       "target_path": "studies/d1z_subject_vm_prediction_physical_closure_psv4_v1/target.json",
       "target_identity": "fc1fc5f14f26877af6c00435b982e476149a562a96827564d602db102f87f636"

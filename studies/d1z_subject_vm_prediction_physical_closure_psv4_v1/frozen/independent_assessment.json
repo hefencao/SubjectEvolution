@@ -1,0 +1,74 @@
+{
+  "schema": "se-subject-vm-pred-sv4-independent-assessment-v1",
+  "target_sha256": "fc1fc5f14f26877af6c00435b982e476149a562a96827564d602db102f87f636",
+  "source_count": 8,
+  "failed_seeds": [],
+  "all_gates": true,
+  "sources": [
+    {
+      "seed": 69401,
+      "source_index": 0,
+      "raw_vs_rerun_exact": true,
+      "supported": true,
+      "minimum_material_gain": 3,
+      "minimum_contained_gain": 20
+    },
+    {
+      "seed": 69402,
+      "source_index": 1,
+      "raw_vs_rerun_exact": true,
+      "supported": true,
+      "minimum_material_gain": 11,
+      "minimum_contained_gain": 31
+    },
+    {
+      "seed": 69403,
+      "source_index": 2,
+      "raw_vs_rerun_exact": true,
+      "supported": true,
+      "minimum_material_gain": 5,
+      "minimum_contained_gain": 21
+    },
+    {
+      "seed": 69404,
+      "source_index": 3,
+      "raw_vs_rerun_exact": true,
+      "supported": true,
+      "minimum_material_gain": 4,
+      "minimum_contained_gain": 23
+    },
+    {
+      "seed": 69405,
+      "source_index": 4,
+      "raw_vs_rerun_exact": true,
+      "supported": true,
+      "minimum_material_gain": 18,
+      "minimum_contained_gain": 54
+    },
+    {
+      "seed": 69406,
+      "source_index": 5,
+      "raw_vs_rerun_exact": true,
+      "supported": true,
+      "minimum_material_gain": 14,
+      "minimum_contained_gain": 42
+    },
+    {
+      "seed": 69407,
+      "source_index": 6,
+      "raw_vs_rerun_exact": true,
+      "supported": true,
+      "minimum_material_gain": 7,
+      "minimum_contained_gain": 29
+    },
+    {
+      "seed": 69408,
+      "source_index": 7,
+      "raw_vs_rerun_exact": true,
+      "supported": true,
+      "minimum_material_gain": 2,
+      "minimum_contained_gain": 18
+    }
+  ],
+  "claim_boundary": "bounded frozen PRED-SV3 sampled Actions -> existing ordinary custody/contested-transfer -> objective full-material-retention difference; no whole-policy optimality/general value/planning/nonlinear generalization/topology"
+}

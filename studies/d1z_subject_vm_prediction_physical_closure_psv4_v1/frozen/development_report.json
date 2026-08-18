@@ -1,0 +1,23 @@
+{
+  "schema": "se-subject-vm-pred-sv4-development-report-v1",
+  "stage": "PRED-SV4",
+  "target_sha256": "fc1fc5f14f26877af6c00435b982e476149a562a96827564d602db102f87f636",
+  "source_count": 8,
+  "supported_source_count": 8,
+  "all_supported": true,
+  "cell_count": 32,
+  "positive_material_gain_cells": 32,
+  "minimum_material_retention_gain": 2,
+  "minimum_contained_gain": 18,
+  "record_sha256": {
+    "69401": "2f9ffcc9bea9ad0e7fe1bc4712abb9ece947d9d87ca5b8e8b24986a830d2eeb0",
+    "69402": "88035b8bfc108156fad02b76de13ae374bfb5f674fffc83188ecb645c14a78be",
+    "69403": "3048c278e3b9130fa2d8a5ef323a9165dbd5597e7861f94699f71fc2c7e8aaa1",
+    "69404": "1c75d4348a251d6d036bce42b0541d3649983de4f78d68d84f0b7d4c1fa81a93",
+    "69405": "203fa9fb39e28bcebf52929328bbc295876707b579a40ab3a6fd7717dbde5f0d",
+    "69406": "f79fb8deb55ea8dd0c46e4cfad2fe63fab291bb3cbb2456913e9a34ea0891a4c",
+    "69407": "94b9880bdde0b9240024a45f5fff855b6b97102d81bafd779d20bba16140762c",
+    "69408": "7796bde1142bb6be3f982a170d86ee7f293e3a10946c6215f162d244551b1541"
+  },
+  "claim_boundary": "bounded frozen PRED-SV3 sampled Actions -> existing ordinary custody/contested-transfer -> objective full-material-retention difference; no whole-policy optimality/general value/planning/nonlinear generalization/topology"
+}
