@@ -1466,7 +1466,7 @@
     },
     {
       "id": "PRED-LRQ0",
-      "status": "PREREGISTRATION_SOURCE_READY",
+      "status": "PREREGISTERED_NOT_RUN",
       "purpose": "Test only whether predictor/solver/future branches can submit the same value-neutral partial latent-token query to the existing Shared ThoughtEvent Recall owner and receive source-neutral strict-prior selection plus existing multi-coordinate ingress.",
       "stop_conditions": [
         "Stop if qualification requires branch-local memory/similarity owners, semantic goal/desire ports, multi-history merge, reward/value/Q/planner/rollout or topology owner.",
@@ -1509,11 +1509,14 @@
       ],
       "stop_first_enforced": true,
       "formal_evidence": false,
-      "implementation_note": "Shared query ABI, fixed mechanism assay, independent assessor and 707xx diagnostic identifiability are frozen for preregistration source; target not yet frozen and 708xx not run.",
+      "implementation_note": "Canonical target frozen from authoritative preregistration source. 707xx remains diagnostic-only; formal fresh 70801..70804 not yet run.",
       "next_experiment_ids": [
         "PRED-LRQ0"
       ],
-      "runbook": "studies/d1z_subject_vm_prediction_shared_latent_recall_query_plrq0_v1/LOCAL_RUN_COMMANDS.md"
+      "runbook": "studies/d1z_subject_vm_prediction_shared_latent_recall_query_plrq0_v1/LOCAL_RUN_COMMANDS.md",
+      "authoritative_preregistration_source": "3a3401f19b72c193d9d7d59fcc7cd33472e3e959",
+      "target_sha256": "3522cc152b2bd16f3a17e4e1fd7295dd0d94eee69bf1089c47eb0d6955d5fcb0",
+      "target_path": "studies/d1z_subject_vm_prediction_shared_latent_recall_query_plrq0_v1/target.json"
     }
   ]
 }

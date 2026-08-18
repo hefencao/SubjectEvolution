@@ -166,3 +166,10 @@ SubjectEvolution
 - 固定 diagnostic `70701..70704` 4/4 supported：query coordinates `(1,3,5,7)` 与 read coordinates `(0,2,4,6)` 分离；predictor/solver source exact-neutral；masked garbage exact-null；request-cut selection/ingress exact-zero；selected historical token 仍通过 RBW0 multi-coordinate ingress 进入同一 live activation。
 - `707xx` 全族 diagnostic-only。formal development 预留 fresh `70801..70804`，当前仅处于 **PREREGISTRATION_SOURCE_READY / target not frozen / formal not run**。
 - 本门不资格化 predictor 自动生成 query、prediction-failure recursive recall、cognitive microsteps/deep solver、long-horizon prediction、candidate target arguments、relation/value/Q/planner 或 `TOPO-T0`。
+
+
+### PRED-LRQ0 target freeze
+
+- authoritative preregistration source: `3a3401f19b72c193d9d7d59fcc7cd33472e3e959`; canonical target: `3522cc152b2bd16f3a17e4e1fd7295dd0d94eee69bf1089c47eb0d6955d5fcb0`.
+- target source identity 15/15 exact；`707xx` 继续 diagnostic-only；fresh formal `70801..70804` 在 target-freeze commit 前未运行。
+- 当前状态：**PREREGISTERED_NOT_RUN**。从 target freeze 起禁止修改 target-bound runtime/assay/assessor/runbook/design source；若必须修改则废弃 target 并重新 preregister。

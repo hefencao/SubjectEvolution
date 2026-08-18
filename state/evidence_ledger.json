@@ -1185,6 +1185,16 @@
       ],
       "result": "Diagnostic-only 70701..70704 are 4/4 supported: predictor/solver source-neutral, masked query coordinates exact-null, request-cut zero, and disjoint selected-token coordinates read through the same live activation.",
       "claim_boundary": "Diagnostic identifiability only; 707xx excluded from formal evidence and target not yet frozen."
+    },
+    {
+      "id": "EVID-PRED-LRQ0-TARGET-FREEZE",
+      "experiment_id": "PRED-LRQ0",
+      "class": "PREREGISTRATION_TARGET",
+      "artifacts": [
+        "studies/d1z_subject_vm_prediction_shared_latent_recall_query_plrq0_v1/target.json"
+      ],
+      "result": "Canonical target 3522cc152b2bd16f3a17e4e1fd7295dd0d94eee69bf1089c47eb0d6955d5fcb0 frozen from source 3a3401f19b72c193d9d7d59fcc7cd33472e3e959; source identity verifies 15/15 before formal execution.",
+      "claim_boundary": "Preregistration identity only; no 708xx execution yet."
     }
   ]
 }

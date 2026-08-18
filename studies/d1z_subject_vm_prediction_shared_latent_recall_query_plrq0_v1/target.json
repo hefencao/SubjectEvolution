@@ -1,0 +1,119 @@
+{
+  "schema": "se-subject-vm-pred-lrq0-target-v1",
+  "stage": "PRED-LRQ0",
+  "evidence_class": "DEVELOPMENT",
+  "development_seeds": [
+    70801,
+    70802,
+    70803,
+    70804
+  ],
+  "diagnostic_seed_family_excluded": "707xx",
+  "parameters": {
+    "subjects": 16,
+    "token_width": 8,
+    "query_coordinates": [
+      1,
+      3,
+      5,
+      7
+    ],
+    "recall_coordinates": [
+      0,
+      2,
+      4,
+      6
+    ],
+    "integrator_node": 4,
+    "activation_tick": 12,
+    "matching_event_tick": 10,
+    "distractor_event_tick": 11,
+    "query_similarity_threshold": 0.8
+  },
+  "stop_conditions": [
+    "Stop if qualification requires a branch-local memory/similarity network, Goal semantic port, multi-history merge, planner/Q/value/rollout or topology owner.",
+    "Stop if request_source, masked-out query coordinates or branch-specific threshold changes memory selection semantics.",
+    "Stop if the same partial latent-token query and arena do not select the same strict-prior ThoughtEvent across predictor and solver request provenance.",
+    "Do not infer learned query generation, recursive prediction failure recall, cognitive microsteps, long-horizon prediction or whole-policy optimization from this route assay."
+  ],
+  "support_conditions": [
+    "All 16 rows per fresh seed select the frozen older matching ThoughtEvent for predictor, solver and masked-garbage-control arms, with strict-prior identity and similarity 1.0.",
+    "Predictor and solver requests with identical query/mask are event/tick/similarity/recalled-state exact despite different request_source provenance.",
+    "Changing all masked-out query coordinates leaves event/tick/similarity/recalled-state exact.",
+    "The selected historical token exposes the disjoint frozen read coordinates (0,2,4,6) and downstream integrator exactly in the same single live activation.",
+    "Request-cut preserves configured recall structure but produces zero selected event and zero active ingress; independent raw-only assessor reproduces all gates for every fresh seed."
+  ],
+  "protocol": {
+    "memory": "one older latent-query-matching ThoughtEvent and one newer distractor per subject; same prepared arena cloned to all arms",
+    "query": "partial token query on coordinates [1,3,5,7]; masked/read coordinates [0,2,4,6] contain deliberate garbage and do not participate in similarity",
+    "read": "PRED-RBW0 multi-coordinate ingress reads disjoint token coordinates [0,2,4,6] through four recall nodes into one fixed audit-only integrator",
+    "branch_sources": "neutral-predictor and general-solver differ only in request_source provenance; memory owner threshold/tie-break are fixed",
+    "controls": "masked-garbage-control changes only excluded query coordinates; request-cut sets requested=false while keeping recall structure",
+    "selection": "shared value-neutral token cosine primitive plus strict-prior ThoughtEvent arena; no current-fact address, value/action/world oracle"
+  },
+  "claim_boundary": "bounded branch-neutral partial latent-token query into one shared ThoughtEvent owner plus disjoint multi-coordinate read in one live activation; not learned query generation, recursive prediction, deep solver, value or long-horizon qualification",
+  "formal_evidence": false,
+  "source_identity": [
+    {
+      "path": "src/se/subject_vm/association.py",
+      "sha256": "d76a07548954bc31476dfc0f3e5f26f6bad40f9a7ff04d691a37cfc64a6c3e02"
+    },
+    {
+      "path": "src/se/subject_vm/config.py",
+      "sha256": "266030978dbe74f430d2fc64453503a8aa01f49b656da3d6733fda98ddd7f85a"
+    },
+    {
+      "path": "src/se/subject_vm/recall_request.py",
+      "sha256": "0f4c61d6b68caf49be934774678d4edf7165d3d084471fe84caca4e19b70b292"
+    },
+    {
+      "path": "src/se/subject_vm/thought_event.py",
+      "sha256": "47f9ee1948776c39156f6a6eab7a315f9de6f06ba868d15c723c64c18472015b"
+    },
+    {
+      "path": "src/se/subject_vm/runtime.py",
+      "sha256": "eaab861fdad51f6b411301969185a28b678dbcc5faa1b9eb52fd9402ebf1d7c7"
+    },
+    {
+      "path": "src/se/subject_vm/__init__.py",
+      "sha256": "31c500b626bdf440dc1dd5b4c9a28ae8afaf423ec52971c7c697842c4e0f8ed1"
+    },
+    {
+      "path": "src/se/experiments/subject_vm_prediction_shared_latent_recall_query.py",
+      "sha256": "4ce716f23ea3e0bcff75b743cdf6035fb3c7f6c4df44615e9ab2cff56c2ff27d"
+    },
+    {
+      "path": "tests/test_subject_vm_pred_lrq0_shared_latent_query.py",
+      "sha256": "c6f9d8c061156d883ab64b5fba4cea52a5e132ab2070c8f1bfd67bf1b0c1299c"
+    },
+    {
+      "path": "tests/test_subject_vm_pred_lrq0_shared_latent_query_experiment.py",
+      "sha256": "bdc2fe3d1a5648f552dfc35efd1a5fc5d33c5a2f726ff7a23a08456791b86fc4"
+    },
+    {
+      "path": "studies/d1z_subject_vm_prediction_shared_latent_recall_query_plrq0_v1/run_development.py",
+      "sha256": "bcb15e36ed79d5aaeb59fce2a58cfe1e1de8429184e7ba720834af969d78b8d5"
+    },
+    {
+      "path": "studies/d1z_subject_vm_prediction_shared_latent_recall_query_plrq0_v1/independent_assessment.py",
+      "sha256": "4c36275f03060b20a5a2eb1d9443bf2e73058d708a4e21a07e952d591b2b5d65"
+    },
+    {
+      "path": "studies/d1z_subject_vm_prediction_shared_latent_recall_query_plrq0_v1/LOCAL_RUN_COMMANDS.md",
+      "sha256": "cf3756cf439891fe30399cc19936a13c20f64f79c0ece79d1c3f6163e6f3734d"
+    },
+    {
+      "path": "docs/results/PRED_LRQ0_SHARED_LATENT_TOKEN_RECALL_OWNER_AUDIT.md",
+      "sha256": "3cc64b53777c53469783dd663c7b8cc6b78dcb412613c766e1daf04e6f56d4ab"
+    },
+    {
+      "path": "docs/迭代/v0.193_深度预测共享召回与latent思维状态对齐.md",
+      "sha256": "70a0465a56b3f61b392d7882471432cb98999958f57a9f2deb061a61cc9fb38f"
+    },
+    {
+      "path": "docs/迭代/v0.193_PRED_LRQ0_共享latent_token召回查询.md",
+      "sha256": "2de760b05fa008a7bc823d0d2cae6729dbc8bafead7bf7aa326dc66540c86c78"
+    }
+  ],
+  "canonical_sha256": "3522cc152b2bd16f3a17e4e1fd7295dd0d94eee69bf1089c47eb0d6955d5fcb0"
+}
