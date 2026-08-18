@@ -42,6 +42,9 @@ _ISOLATED_TEST_FILES = frozenset({
     # Git bundle/restore scenarios are bounded alone so they do not inherit
     # time already spent by an unrelated mixed core batch.
     "test_promotion_handoff.py",
+    # This prediction experiment leaves process-global/subprocess state that is
+    # harmless alone but prevents a mixed pytest process from exiting cleanly.
+    "test_subject_vm_prediction_learned_value_action_experiment.py",
     # Test-runner self-tests spawn nested pytest/subprocess scenarios; keep each
     # semantic group in its own core process under the same 90s deadline.
     "test_test_runner_timeout.py",
