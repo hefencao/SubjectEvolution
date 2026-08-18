@@ -1,6 +1,6 @@
 {
   "format_version": 1,
-  "active_experiment_id": "PRED-SV3",
+  "active_experiment_id": "PRED-SV4",
   "next_experiment_ids": [],
   "experiments": [
     {
@@ -1159,6 +1159,62 @@
       ],
       "result_summary": "Target 8d977ef3 / fresh seeds 69201..69208: 8/8 sources supported and independent re-sampling assessor all_gates=true. All 165 frozen carriers retained; 4 paired ordinary categorical draws/carrier. Sampled A0-A1 source count sign follows held-out context under a0_basis, reverses under a1_basis and mirror context; cut sampled arrays equal zero-potential reference exactly. Supports sampled manifestation only, not physical outcome correctness.",
       "next_experiment_ids": []
+    },
+    {
+      "id": "PRED-SV4",
+      "status": "DESIGN_ADMITTED_IMPLEMENTATION_PENDING",
+      "evidence_class": "DEVELOPMENT",
+      "source_doc": "docs/迭代/v0.193_PRED_SV4_采样Action到物理保有闭环.md",
+      "purpose": "Compose frozen PRED-SV3 whole eight-Action sampled sequences with the existing SUBJ-OA1 object-custody actuator and ordinary contested-transfer physics; qualify aligned-vs-A0/A1-map-swap physical retention gain only, not whole-policy optimality.",
+      "stop_conditions": [
+        "Stop if any shared runtime/config/storage/checkpoint/policy/environment mechanism must change.",
+        "Stop if the assay must drop or remap any of the six non-candidate sampled Actions; they must retain ordinary unmapped/released semantics in both physical arms.",
+        "Stop if aligned and map-swap arms do not consume the exact same frozen PRED-SV3 sampled Action sequence and paired physical randomness.",
+        "Stop if A0/A1 ordinary custody transitions fail to produce the intended reciprocal ATTACHED_CONTAINED versus ATTACHED_EXPOSED physical states.",
+        "Stop if ordinary contested transfer does not preserve a measurable aligned-vs-map-swap material-retention contrast across frozen sources/cells.",
+        "Even if positive, do not infer whole-policy optimality, general value/correctness, planning, nonlinear generalization or TOPO-T0."
+      ],
+      "support_conditions": [
+        "All 8 frozen PRED-SV3 source identities and all sampled Actions are retained; no Action-result filtering is allowed.",
+        "For each source, both reciprocal recodings and heldout/mirror contexts use aligned and A0/A1-map-swap physical mappings with the same sampled Action arrays.",
+        "Only A0=REST and A1=MOVE_RESOURCE exchange ATTACHED_CONTAINED/ATTACHED_EXPOSED roles in map-swap; the other six Actions remain ordinary unmapped/released in both arms.",
+        "Ordinary SUBJ-OA1 transition and contested-transfer owners produce auditable custody mode and material-retention outcomes.",
+        "Aligned minus map-swap physical-contained and material-retention counts are positive in every frozen source×recoding×context cell under the preregistered fixture.",
+        "All 8/8 frozen sources satisfy aggregate physical-closure gates."
+      ],
+      "discriminates_explanations": [
+        "HYP-PREDSV4-A-EXPOSURE",
+        "HYP-PREDSV4-B-OWNER",
+        "HYP-PREDSV4-C-VALUE",
+        "HYP-PREDSV4-D-SELECTION",
+        "HYP-PREDSV4-E-IDENTIFIABILITY"
+      ],
+      "new_mechanism": false,
+      "mechanism_admission": {
+        "mechanism_kind": "none-study-probe",
+        "status": "REUSE-EXISTING-SUBJ-OA1-AND-CONTESTED-TRANSFER",
+        "unexplained_observation_evidence_ids": [
+          "EVID-PRED-SV3-DEVELOPMENT",
+          "EVID-SG44-FORMAL",
+          "EVID-SG57-FORMAL"
+        ],
+        "existing_mechanisms_inadequate_reason": "No inadequacy is assumed. PRED-SV3 already supplies ordinary sampled Actions; SUBJ-OA1 and object-custody/contested-transfer physics already map canonical Actions to objective custody/material consequences. Test composition before any environment or policy owner change."
+      },
+      "resource_policy": {
+        "parallel_workers_required": true,
+        "required_worker_flags": [
+          "--max-workers"
+        ]
+      },
+      "evidence_ids": [
+        "EVID-PRED-SV3-DEVELOPMENT",
+        "EVID-SG44-FORMAL",
+        "EVID-SG57-FORMAL",
+        "EVID-PRED-SV4-OWNER-AUDIT"
+      ],
+      "stop_first_enforced": true,
+      "formal_evidence": false,
+      "runbook": "studies/d1z_subject_vm_prediction_physical_closure_psv4_v1/LOCAL_RUN_COMMANDS.md"
     }
   ]
 }

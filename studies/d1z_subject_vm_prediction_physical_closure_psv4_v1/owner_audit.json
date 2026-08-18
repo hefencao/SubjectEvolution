@@ -1,0 +1,27 @@
+{
+  "schema": "se-pred-sv4-physical-owner-audit-v1",
+  "stage": "PRED-SV4",
+  "new_shared_owner_required": false,
+  "upstream_sampler_owner": "PRED-SV3 frozen ordinary ParametricPolicy categorical sampled Action arrays",
+  "physical_action_owner": "SUBJ-OA1 policy.subject_object_custody_action_map canonical Action -> ObjectCustodyTransition",
+  "physical_state_owner": "ObjectCustodySystem ordinary FREE / ATTACHED_EXPOSED / ATTACHED_CONTAINED state transitions",
+  "contest_owner": "ObjectCustodySystem ordinary contested access / transfer physics",
+  "candidate_actions": {"A0": "REST", "A1": "MOVE_RESOURCE"},
+  "aligned_vs_swap_contract": "Only REST and MOVE_RESOURCE exchange ATTACHED_CONTAINED / ATTACHED_EXPOSED in the physical-map-swap control; all six other canonical Actions remain unmapped/released identically.",
+  "nonformal_power_audit": {
+    "cells": 32,
+    "positive_material_retention_gain_cells": 32,
+    "minimum_material_retention_gain_draws": 6,
+    "positive_contained_gain_cells": 32,
+    "minimum_contained_gain_draws": 18,
+    "note": "Power audit is design-only and is not formal evidence."
+  },
+  "forbidden_inference": [
+    "whole-policy optimality",
+    "general value or correctness",
+    "new reward/Q/winner owner",
+    "new selection result",
+    "planning",
+    "topology learning"
+  ]
+}
