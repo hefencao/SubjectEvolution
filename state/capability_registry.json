@@ -339,6 +339,16 @@
       ],
       "supports": "bounded whole-eight-Action sampled manifestation -> objective custody/material-retention causal effect under aligned versus only-A0/A1 physical-map-swap control",
       "does_not_support": "whole-policy optimality, general behavioral correctness/value, intrinsic reward, winner/Q, new selection/evolution, planning, nonlinear/open-ended generalization or topology"
+    },
+    {
+      "id": "CAP-PRED-OW0-ORDINARY-WORLD-PREDICTION-WIRING",
+      "status": "DEVELOPMENT_SUPPORTED_SHARED_RUNTIME_ROUTE",
+      "owner": "Final ordinary canonical Action consumed by existing SubjectVM prediction commitment; ordinary ObjectiveEvent consumed by existing prediction settlement/Action-conditioned binding owner",
+      "evidence_ids": [
+        "EVID-PRED-OW0-DEVELOPMENT"
+      ],
+      "supports": "bounded production final Action -> existing prediction commitment -> ordinary one-step Objective-Fact -> existing Action-conditioned binding write without same-tick policy/world effect",
+      "does_not_support": "general/all-Action value semantics, delayed consequence sufficiency, whole-policy optimality, reward/Q, new feasibility ownership, planning, nonlinear/open-ended generalization or topology"
     }
   ]
 }

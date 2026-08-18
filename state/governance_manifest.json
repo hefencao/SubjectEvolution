@@ -30,8 +30,8 @@
   "active_task": {
     "id": "PRED-OW0",
     "type": "DEVELOPMENT_COMPONENT",
-    "status": "PREREGISTERED_NOT_RUN",
-    "purpose": "Close or preserve the production wiring/exposure explanations for remaining whole-policy dilution using existing prediction owners before any new selector/value mechanism."
+    "status": "COMPLETE_DEVELOPMENT_SUPPORTED",
+    "purpose": "PRED-OW0 bounded production route closed; next state-first review must distinguish delayed/effective exposure, bounded resource0 value semantics and selection pressure before any new owner."
   },
   "active_experiment_id": "PRED-OW0",
   "next_experiment_ids": [],

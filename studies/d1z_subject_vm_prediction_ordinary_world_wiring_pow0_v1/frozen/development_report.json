@@ -1,0 +1,36 @@
+{
+  "schema": "se-subject-vm-pred-ow0-development-report-v1",
+  "stage": "PRED-OW0",
+  "target_sha256": "2796918534206215f656fc9fba899c061594d078ace9db40615f44b96c654c09",
+  "source_count": 4,
+  "supported_source_count": 4,
+  "all_supported": true,
+  "aggregate_action_counts": [
+    290,
+    281,
+    285,
+    299,
+    75,
+    298,
+    255,
+    265
+  ],
+  "minimum_seed_action_count": 17,
+  "aggregate_resource0_nonzero_rows_by_action": [
+    0,
+    0,
+    0,
+    299,
+    0,
+    0,
+    0,
+    0
+  ],
+  "record_sha256": {
+    "69801": "416bd87fb1faa23c91bf0c3bd44e39c1dd67620049f64ec041d5ac7b552bca6e",
+    "69802": "0477b568261d20c9a1625831bf52d047848a9b55baa68fc5d554b579b50df739",
+    "69803": "c74bc19fd3baab44d7e5460d75c9c069dc1d2df0daf59b47bf882a677e7cb57b",
+    "69804": "68f7aeba61a2dd5369e88f492ed38fa1d3bef217d035f5dd456d2fae29090ad3"
+  },
+  "claim_boundary": "bounded ordinary final Action -> existing prediction commitment -> ordinary one-step Objective-Fact settlement -> existing Action-conditioned binding write; no general value, delayed consequence sufficiency, whole-policy optimization, planning or topology"
+}
