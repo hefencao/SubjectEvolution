@@ -840,6 +840,15 @@
       "evidence_ids": [
         "EVID-PRED-RBW0-IMPLEMENTATION"
       ]
+    },
+    {
+      "id": "DEC-PRED-RBW0-TARGET-FREEZE",
+      "status": "FROZEN_TARGET_NOT_RUN",
+      "decision": "Freeze PRED-RBW0 canonical target 67f329ebb53c2aeca51ad90b412d0c82756cc4f5fb751898b64cc7b9712a8384 from authoritative preregistration source d7d594f3251ce4d8c99134478fee5c9fabd931de. Fresh 70601..70604 are authorized only after this target-freeze commit; entire 705xx family remains diagnostic-only. Do not alter read bandwidth, assay gates, branch-query scope or claim boundary after freeze.",
+      "evidence_ids": [
+        "EVID-PRED-RBW0-PREREG-SOURCE",
+        "EVID-PRED-RBW0-PREREGISTRATION"
+      ]
     }
   ]
 }

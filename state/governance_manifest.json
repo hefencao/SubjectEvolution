@@ -30,7 +30,7 @@
   "active_task": {
     "id": "PRED-RBW0",
     "type": "DEVELOPMENT_COMPONENT",
-    "status": "PREREGISTRATION_SOURCE_READY",
+    "status": "PREREGISTERED_NOT_RUN",
     "purpose": "Qualify only bounded multi-coordinate read bandwidth from one already-selected strict-prior ThoughtEvent into one live Subject Graph activation; keep Goal/desire latent in existing ThoughtEvent state and preserve one shared memory owner."
   },
   "active_experiment_id": "PRED-RBW0",
