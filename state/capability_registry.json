@@ -359,6 +359,16 @@
       ],
       "supports": "bounded repeated ordinary continuous Simulation experience trains Action-conditioned consequence predictions for preregistered HARVEST resource0, SHARE resource0 and REPRODUCE energy-cost without prediction affecting policy/world",
       "does_not_support": "delayed/multistep prediction, social/offspring externality value, general all-Action value semantics, whole-policy optimality, new selection, planning or topology"
+    },
+    {
+      "id": "CAP-PRED-CTX0-FACT-ADDRESSED-SAME-TICK-RECALL",
+      "status": "DEVELOPMENT_SUPPORTED_SHARED_RUNTIME_ROUTE",
+      "owner": "Existing SubjectVM current-input adapter + sparse ThoughtEvent arena + existing same-tick recall ingress; current normalized input is address metadata only and selected content remains historical graph-produced token",
+      "evidence_ids": [
+        "EVID-PRED-CTX0-DEVELOPMENT"
+      ],
+      "supports": "bounded current-fact-addressed strict-prior ThoughtEvent selection before and ingress within the same single live Subject Graph activation, while legacy latest-prior remains unchanged",
+      "does_not_support": "long-horizon prediction sufficiency, relational/entity-addressed fact semantics, learned relationship representation, general value, whole-policy optimization, planning or topology"
     }
   ]
 }
