@@ -27,7 +27,7 @@
 当前合同：
 
 - suite=`core`；
-- shard 内再切为最多 12 files/process 的 pytest batch；
+- shard 内再切为最多 6 files/process 的 pytest batch；
 - batch 串行执行，避免进程级状态跨 batch 累积；
 - core batch hard deadline=`90s`；
 - 每个 batch 使用独立 process group/session，timeout 或 parent 退出后清理 descendants；

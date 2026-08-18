@@ -42,6 +42,11 @@ _ISOLATED_TEST_FILES = frozenset({
     # Git bundle/restore scenarios are bounded alone so they do not inherit
     # time already spent by an unrelated mixed core batch.
     "test_promotion_handoff.py",
+    # Test-runner self-tests spawn nested pytest/subprocess scenarios; keep each
+    # semantic group in its own core process under the same 90s deadline.
+    "test_test_runner_timeout.py",
+    "test_test_runner_resume.py",
+    "test_test_runner_bounded.py",
 })
 
 
@@ -156,7 +161,7 @@ def run(
     report: Path | None,
     *,
     suite: str = "core",
-    files_per_process: int = 12,
+    files_per_process: int = 6,
     batch_timeout_seconds: float | None = None,
     resume: bool = False,
     max_new_batches: int | None = None,
@@ -364,7 +369,7 @@ def main() -> None:
     parser.add_argument("--shards", type=int, default=3)
     parser.add_argument("--report")
     parser.add_argument("--suite", choices=TEST_SUITES, default="core")
-    parser.add_argument("--files-per-process", type=int, default=12)
+    parser.add_argument("--files-per-process", type=int, default=6)
     parser.add_argument(
         "--batch-timeout-seconds",
         type=float,
