@@ -799,6 +799,14 @@
       "evidence_ids": [
         "EVID-PRED-CTX0-OWNER-AUDIT"
       ]
+    },
+    {
+      "id": "DEC-PRED-CTX0-IMPLEMENTATION",
+      "status": "IMPLEMENTED_NOT_RUN",
+      "decision": "Accept the bounded default-disabled PRED-CTX0 implementation for preregistration design: sparse ThoughtEvent address keys + pre-activation fact-addressed strict-prior selection + existing same-tick recall ingress. Focused regression 22/22; do not infer long-horizon prediction or relational/value capability before a frozen assay.",
+      "evidence_ids": [
+        "EVID-PRED-CTX0-IMPLEMENTATION"
+      ]
     }
   ]
 }

@@ -1024,6 +1024,19 @@
         "src/se/subject_vm/interaction_event_reception.py"
       ],
       "result": "Source audit: recall ingress is already same-tick before live graph activation, but T3 select_latest_prior explicitly has no current-fact query. Existing cosine association is content-addressed but consumes a post-activation graph token, so it cannot satisfy pre-activation same-tick recall. Current 16D input is already coordinate-scaled; 21D consequence feedback remains raw/global-clipped. Social relation ownership remains hardcoded low-dimensional while interaction identity is retained observer-side but hidden from Subject Graph. Admit only the current-fact-addressed ThoughtEvent route first."
+    },
+    {
+      "id": "EVID-PRED-CTX0-IMPLEMENTATION",
+      "experiment_id": "PRED-CTX0",
+      "class": "IMPLEMENTATION_READY",
+      "artifacts": [
+        "src/se/subject_vm/config.py",
+        "src/se/subject_vm/thought_event.py",
+        "src/se/subject_vm/runtime.py",
+        "tests/test_subject_vm_pred_ctx0_fact_addressed_recall.py",
+        "docs/results/PRED_CTX0_FACT_ADDRESSED_RECALL_IMPLEMENTATION.md"
+      ],
+      "result": "Opt-in current-fact-addressed strict-prior ThoughtEvent recall implemented without a second graph pass. Retained ThoughtEvents carry optional 16D normalized pre-action address keys; current input selects by bounded cosine before the same live activation. Legacy latest-prior remains unchanged; arena v2 restores legacy v1 with zero address keys. Focused T1/T3/T9/T12 + PRED-CTX0 regression 22/22 passed."
     }
   ]
 }

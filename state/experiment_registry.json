@@ -1341,7 +1341,7 @@
     },
     {
       "id": "PRED-CTX0",
-      "status": "DESIGN_ADMITTED_NOT_RUN",
+      "status": "DESIGN_IMPLEMENTED_NOT_RUN",
       "evidence_class": "DEVELOPMENT",
       "source_doc": "docs/迭代/v0.193_预测上下文广度长度与关系事实对齐.md",
       "purpose": "Add only the missing current-fact-addressed strict-prior ThoughtEvent recall route before live graph activation, reusing existing current-input adapter, ThoughtEvent memory and recall ingress without a second cognitive network or raw-tick history buffer.",
@@ -1377,11 +1377,12 @@
         "required_worker_flags": []
       },
       "evidence_ids": [
-        "EVID-PRED-CTX0-OWNER-AUDIT"
+        "EVID-PRED-CTX0-OWNER-AUDIT",
+        "EVID-PRED-CTX0-IMPLEMENTATION"
       ],
       "stop_first_enforced": false,
       "formal_evidence": false,
-      "implementation_note": "Admitted delta is an opt-in addressing route on the existing ThoughtEvent arena: current normalized pre-action input addresses sparse strict-prior ThoughtEvent keys, then the selected historical graph token uses the existing same-tick recall ingress. No second graph pass or new memory/value owner."
+      "implementation_note": "Opt-in fact-addressed schema stores normalized pre-action input only as sparse ThoughtEvent address metadata, selects strict-prior memory by cosine before live activation, and reuses existing token recall ingress; legacy latest-prior is unchanged. Arena v2 retains v1 restore compatibility."
     }
   ]
 }
