@@ -26,17 +26,15 @@
     "state/decision_ledger.json",
     "state/evidence_ledger.json"
   ],
-  "active_research_line": "PRED-OE0-ORDINARY-EXPERIENCE-PREDICTION-LEARNING",
+  "active_research_line": "PRED-CTX0-PREDICTION-CONTEXT-INGRESS",
   "active_task": {
-    "id": "PRED-OE0",
+    "id": "PRED-CTX0",
     "type": "DEVELOPMENT_COMPONENT",
-    "status": "COMPLETE_DEVELOPMENT_SUPPORTED",
-    "purpose": "PRED-OE0 remains frozen supported. State-first source audit admits PRED-CTX0 next: current normalized fact may address sparse strict-prior ThoughtEvent memory before the same live graph activation using existing owners; no value/relation/topology owner is admitted."
+    "status": "PREREGISTERED_NOT_RUN",
+    "purpose": "Freeze and test only current-fact-addressed strict-prior ThoughtEvent recall before the same live graph activation, reusing existing memory/recall owners. No long-horizon prediction, relational/value, Fact Adapter, planner or topology claim."
   },
-  "active_experiment_id": "PRED-OE0",
-  "next_experiment_ids": [
-    "PRED-CTX0"
-  ],
+  "active_experiment_id": "PRED-CTX0",
+  "next_experiment_ids": [],
   "hard_blocks": [
     "TOPO-T0"
   ],
