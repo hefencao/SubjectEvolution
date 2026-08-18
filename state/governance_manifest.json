@@ -31,10 +31,12 @@
     "id": "PRED-OE0",
     "type": "DEVELOPMENT_COMPONENT",
     "status": "COMPLETE_DEVELOPMENT_SUPPORTED",
-    "purpose": "PRED-OE0 bounded repeated ordinary prediction learning supported; next state-first review must separate direct one-step consequence learning from delayed/social/lifecycle value interpretation and selection pressure before any new owner."
+    "purpose": "PRED-OE0 remains frozen supported. State-first source audit admits PRED-CTX0 next: current normalized fact may address sparse strict-prior ThoughtEvent memory before the same live graph activation using existing owners; no value/relation/topology owner is admitted."
   },
   "active_experiment_id": "PRED-OE0",
-  "next_experiment_ids": [],
+  "next_experiment_ids": [
+    "PRED-CTX0"
+  ],
   "hard_blocks": [
     "TOPO-T0"
   ],
