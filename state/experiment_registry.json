@@ -1339,7 +1339,7 @@
     },
     {
       "id": "PRED-CTX0",
-      "status": "PREREGISTERED_NOT_RUN",
+      "status": "COMPLETE_DEVELOPMENT_SUPPORTED",
       "evidence_class": "DEVELOPMENT",
       "source_doc": "docs/迭代/v0.193_PRED_CTX0_当前事实寻址同tick记忆召回.md",
       "purpose": "Add only the missing current-fact-addressed strict-prior ThoughtEvent recall route before live graph activation, reusing existing current-input adapter, ThoughtEvent memory and recall ingress without a second cognitive network or raw-tick history buffer.",
@@ -1378,7 +1378,8 @@
       },
       "evidence_ids": [
         "EVID-PRED-CTX0-OWNER-AUDIT",
-        "EVID-PRED-CTX0-IMPLEMENTATION"
+        "EVID-PRED-CTX0-IMPLEMENTATION",
+        "EVID-PRED-CTX0-DEVELOPMENT"
       ],
       "stop_first_enforced": true,
       "formal_evidence": false,
@@ -1394,7 +1395,8 @@
       "target_path": "studies/d1z_subject_vm_prediction_context_fact_addressed_recall_pctx0_v1/target.json",
       "target_identity": "d274f4765ee6e0fe36abdfe8dfbca2f2745b953e92b713a3a9472bab1503f802",
       "preregistration_source_commit": "54295925b01c3c1aefcaf30ae84cb2c0e58e8b69",
-      "next_experiment_ids": []
+      "next_experiment_ids": [],
+      "result_summary": "Fresh 70401..70404 are 4/4 supported: 64/64 rows current-fact-address older matching strict-prior ThoughtEvent over newer distractor; exact current input + selected memory appear in one live activation; intact active ingress 64, address-cut selection/active ingress 0 while route structure remains configured; legacy latest-prior still picks distractor; independent raw-only assessor all-gates."
     }
   ]
 }

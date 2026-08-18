@@ -1,0 +1,21 @@
+{
+  "schema": "se-subject-vm-pred-ctx0-development-report-v1",
+  "stage": "PRED-CTX0",
+  "target_sha256": "d274f4765ee6e0fe36abdfe8dfbca2f2745b953e92b713a3a9472bab1503f802",
+  "source_count": 4,
+  "supported_source_count": 4,
+  "all_supported": true,
+  "statuses": {
+    "70401": "SUPPORTED",
+    "70402": "SUPPORTED",
+    "70403": "SUPPORTED",
+    "70404": "SUPPORTED"
+  },
+  "record_sha256": {
+    "70401": "192550a26c3ab223c1f924655ff603677fe04fd2da95bc31ffb812b2852a228f",
+    "70402": "c0f10be85bcb3e852c3cef4b5c48dde87490cc615f88bb30f75acda1ae8da199",
+    "70403": "207ae3998fc0ef380e80e0501e97192f9c940c96c3b7680907cef40e80e0d186",
+    "70404": "5c0fa94baa139ffbd46e47230650f9d9bae09a724b6b4af4863eb3f4b0301b6d"
+  },
+  "claim_boundary": "bounded current-fact-addressed strict-prior ThoughtEvent selection and same-live-activation recall ingress; not long-horizon prediction/value/policy qualification"
+}

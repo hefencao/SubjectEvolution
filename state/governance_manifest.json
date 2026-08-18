@@ -30,8 +30,8 @@
   "active_task": {
     "id": "PRED-CTX0",
     "type": "DEVELOPMENT_COMPONENT",
-    "status": "PREREGISTERED_NOT_RUN",
-    "purpose": "Freeze and test only current-fact-addressed strict-prior ThoughtEvent recall before the same live graph activation, reusing existing memory/recall owners. No long-horizon prediction, relational/value, Fact Adapter, planner or topology claim."
+    "status": "COMPLETE_DEVELOPMENT_SUPPORTED",
+    "purpose": "PRED-CTX0 bounded same-tick current-fact-addressed strict-prior ThoughtEvent recall is development-supported; next is state-first review of related-entity fact exposure and consequence Fact Adapter before any long-tick prediction or relation-substrate mechanism."
   },
   "active_experiment_id": "PRED-CTX0",
   "next_experiment_ids": [],

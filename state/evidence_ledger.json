@@ -1059,6 +1059,23 @@
         "studies/d1z_subject_vm_prediction_context_fact_addressed_recall_pctx0_v1/LOCAL_RUN_COMMANDS.md"
       ],
       "result": "Canonical target d274f4765ee6e0fe36abdfe8dfbca2f2745b953e92b713a3a9472bab1503f802 freezes 14 source identities, diagnostic exclusion 703xx, fresh seeds 70401..70404, 16-row older-match/newer-distractor mechanism fixture, strict-prior/same-live-activation/address-cut/legacy observer gates before development."
+    },
+    {
+      "id": "EVID-PRED-CTX0-DEVELOPMENT",
+      "experiment_id": "PRED-CTX0",
+      "class": "DEVELOPMENT_SUPPORTED",
+      "preregistration_commit": "021af8a731d1f3930623048034a5c3980a6fcc7f",
+      "artifacts": [
+        "studies/d1z_subject_vm_prediction_context_fact_addressed_recall_pctx0_v1/target.json",
+        "studies/d1z_subject_vm_prediction_context_fact_addressed_recall_pctx0_v1/frozen/development_report.json",
+        "studies/d1z_subject_vm_prediction_context_fact_addressed_recall_pctx0_v1/frozen/independent_assessment.json",
+        "studies/d1z_subject_vm_prediction_context_fact_addressed_recall_pctx0_v1/frozen/raw/seed_70401.json",
+        "studies/d1z_subject_vm_prediction_context_fact_addressed_recall_pctx0_v1/frozen/raw/seed_70402.json",
+        "studies/d1z_subject_vm_prediction_context_fact_addressed_recall_pctx0_v1/frozen/raw/seed_70403.json",
+        "studies/d1z_subject_vm_prediction_context_fact_addressed_recall_pctx0_v1/frozen/raw/seed_70404.json",
+        "docs/results/PRED_CTX0_FACT_ADDRESSED_RECALL_DEVELOPMENT.md"
+      ],
+      "result": "Target d274f476 / fresh 70401..70404: 4/4 supported and independent raw-only all-gates. 64/64 rows select older fact-matching strict-prior memory over newer distractor, trace exact current input + memory in same activation, intact active ingress 64, address-cut selection/active ingress 0 while configured recall path executions remain 64 in both arms, and both arms use one live graph activation."
     }
   ]
 }

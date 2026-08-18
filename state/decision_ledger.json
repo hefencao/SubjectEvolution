@@ -816,6 +816,14 @@
         "EVID-PRED-CTX0-PREREG-SOURCE",
         "EVID-PRED-CTX0-PREREGISTRATION"
       ]
+    },
+    {
+      "id": "DEC-PRED-CTX0-CLOSE-BOUNDED",
+      "status": "FROZEN",
+      "decision": "Close PRED-CTX0 as bounded DEVELOPMENT-SUPPORTED on target d274f4765ee6e0fe36abdfe8dfbca2f2745b953e92b713a3a9472bab1503f802. Current fact can address an older relevant strict-prior ThoughtEvent before the same single live Subject Graph activation without a second graph pass; legacy latest-prior remains unchanged and address-cut removes actual ingress. Do not infer long-horizon prediction, relational/value semantics or topology.",
+      "evidence_ids": [
+        "EVID-PRED-CTX0-DEVELOPMENT"
+      ]
     }
   ]
 }

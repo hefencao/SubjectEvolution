@@ -1167,37 +1167,35 @@
     },
     {
       "issue_id": "ISSUE-PRED-CTX0",
-      "status": "ACTIVE",
+      "status": "CLOSED_BOUNDED_DEVELOPMENT_SUPPORTED",
       "question": "After PRED-OE0, is long-context prediction limited by missing memory exposure/addressing, a missing owner/route, value semantics, selection pressure, or an unidentifiable assay?",
       "competing_explanations": [
         {
           "id": "HYP-PREDCTX0-A-ADDRESS-EXPOSURE",
           "class": "A_signal_exposure_insufficient",
-          "status": "OPEN_CURRENT_FACT_NOT_EXPOSED_TO_RECALL_SELECTOR",
-          "statement": "Strict-prior memories exist and same-tick ingress exists, but current fact is not exposed to T3 selection; sparse ThoughtEvent address keys may close this exposure gap.",
+          "status": "CLOSED_CURRENT_FACT_ADDRESS_EXPOSURE_SUPPORTED",
+          "statement": "Fresh PRED-CTX0 shows current normalized fact can address sparse strict-prior ThoughtEvent keys before live activation; 64/64 rows select older matching memory and exact current input co-occurs in the same activation.",
           "evidence_ids": [
-            "EVID-PRED-CTX0-OWNER-AUDIT"
+            "EVID-PRED-CTX0-OWNER-AUDIT",
+            "EVID-PRED-CTX0-DEVELOPMENT"
           ],
-          "next_experiment_ids": [
-            "PRED-CTX0"
-          ]
+          "next_experiment_ids": []
         },
         {
           "id": "HYP-PREDCTX0-B-ROUTE",
           "class": "B_owner_missing",
-          "status": "ROUTE_GAP_EXISTING_OWNERS_SUFFICIENT",
-          "statement": "No new memory owner is identified: current-input adapter, ThoughtEvent arena, recall ingress and bounded content-address computation already exist, but are not composed at the required pre-activation timing.",
+          "status": "CLOSED_EXISTING_OWNER_ROUTE_SUPPORTED",
+          "statement": "Existing current-input adapter, ThoughtEvent arena and recall ingress are sufficient for the bounded pre-activation address route; no second memory/network/full-graph pass is required.",
           "evidence_ids": [
-            "EVID-PRED-CTX0-OWNER-AUDIT"
+            "EVID-PRED-CTX0-OWNER-AUDIT",
+            "EVID-PRED-CTX0-DEVELOPMENT"
           ],
-          "next_experiment_ids": [
-            "PRED-CTX0"
-          ]
+          "next_experiment_ids": []
         },
         {
           "id": "HYP-PREDCTX0-C-VALUE",
           "class": "C_value_system_absent",
-          "status": "OPEN_NOT_REQUIRED_FOR_ADDRESS_ROUTE",
+          "status": "OPEN_NOT_TESTED_BY_ADDRESS_ROUTE",
           "statement": "Fact-addressed recall must remain value-neutral; PRED-CTX0 does not test whether recalled history has correct long-horizon value semantics.",
           "evidence_ids": [
             "EVID-PRED-OE0-DEVELOPMENT",
@@ -1208,7 +1206,7 @@
         {
           "id": "HYP-PREDCTX0-D-SELECTION",
           "class": "D_selection_pressure_insufficient",
-          "status": "OPEN_NOT_TESTED",
+          "status": "OPEN_NOT_TESTED_BY_ADDRESS_ROUTE",
           "statement": "Long-tick selection/training pressure may still be insufficient after addressing is available; PRED-CTX0 does not change selection pressure.",
           "evidence_ids": [
             "EVID-PRED-OE0-DEVELOPMENT"
@@ -1218,14 +1216,13 @@
         {
           "id": "HYP-PREDCTX0-E-IDENTIFIABILITY",
           "class": "E_task_not_identifiable",
-          "status": "OPEN_DIRECT_DISTRACTOR_ASSAY_AVAILABLE",
-          "statement": "A controlled older-match versus newer-distractor memory panel can directly distinguish content addressing from legacy recency while checking same-tick and no-future-leak invariants.",
+          "status": "SUPPORTED_DIRECT_DISTRACTOR_AND_ADDRESS_CUT_ASSAY",
+          "statement": "Fresh older-match/newer-distractor plus address-cut cleanly distinguishes content addressing from recency and structural-path execution from actual recall data ingress.",
           "evidence_ids": [
-            "EVID-PRED-CTX0-OWNER-AUDIT"
+            "EVID-PRED-CTX0-OWNER-AUDIT",
+            "EVID-PRED-CTX0-DEVELOPMENT"
           ],
-          "next_experiment_ids": [
-            "PRED-CTX0"
-          ]
+          "next_experiment_ids": []
         }
       ]
     }
@@ -1327,7 +1324,7 @@
     },
     {
       "id": "MECH-PRED-CTX0",
-      "status": "ADMITTED_EXISTING_OWNER_FACT_ADDRESSED_RECALL_ROUTE",
+      "status": "DEVELOPMENT_SUPPORTED_EXISTING_OWNER_ROUTE",
       "mechanism_kind": "route",
       "statement": "Before the live Subject Graph activation, use the current normalized pre-action input as a value-neutral address key over sparse strict-prior ThoughtEvents; return the selected historical graph-produced token through the existing same-tick recall ingress.",
       "unexplained_observation_evidence_ids": [
@@ -1335,7 +1332,7 @@
       ],
       "existing_mechanisms_inadequate_reason": "Existing T3 selection is latest-prior and explicitly has no query; existing cosine association consumes the current graph token after activation. Neither existing call route can let current fact address strict-prior memory before that same live activation, although the underlying memory and content-address primitives already exist.",
       "next_experiment_id": "PRED-CTX0",
-      "note": "No new memory/value/reward/Q/relationship/topology owner. Address keys are attached only to retained ThoughtEvents; legacy latest-prior mode remains authoritative unless the new schema is explicitly enabled."
+      "note": "Fresh 70401..70404 support the bounded route. This does not admit a relation/value/topology owner or qualify long-horizon prediction."
     }
   ],
   "mechanism_admission_rule": {
