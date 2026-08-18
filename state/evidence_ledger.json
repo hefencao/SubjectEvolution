@@ -1104,6 +1104,30 @@
       ],
       "result": "Default-off bounded multi-coordinate fact-addressed recall schema plus fixed PRED-RBW0 mechanism assay implemented. Diagnostic 70501..70504 are 4/4 supported without parameter retuning: multi/single/cut select the same strict-prior event; multi reconstructs four token coordinates and downstream weighted integration, single exposes only coordinate 0, cut has zero active ingress while structure/selection remain present. Independent gate logic matches experiment assessment. Entire 705xx family is diagnostic-only; formal 70601..70604 remain unauthorized before target freeze.",
       "claim_boundary": "Diagnostic/preregistration-source evidence only; no formal development claim, branch-conditioned token query, deep solver, goal semantics or long-horizon prediction."
+    },
+    {
+      "id": "EVID-PRED-RBW0-PREREG-SOURCE",
+      "experiment_id": "PRED-RBW0",
+      "class": "PREREGISTRATION_SOURCE",
+      "artifacts": [
+        "src/se/experiments/subject_vm_prediction_recall_read_bandwidth.py",
+        "tests/test_subject_vm_pred_rbw0_recall_read_bandwidth.py",
+        "studies/d1z_subject_vm_prediction_recall_read_bandwidth_prbw0_v1/run_development.py",
+        "studies/d1z_subject_vm_prediction_recall_read_bandwidth_prbw0_v1/independent_assessment.py",
+        "docs/迭代/v0.193_PRED_RBW0_ThoughtEvent多坐标召回读取带宽.md"
+      ],
+      "result": "Authoritative preregistration source d7d594f3251ce4d8c99134478fee5c9fabd931de. Fixed parameters/gates unchanged from diagnostic 70501..70504. The earlier uncommitted target e4938f... was rejected by self-verification before any formal seed because tuple recall_coordinates serialized to JSON list; canonicalization was corrected without mechanism/gate retuning.",
+      "claim_boundary": "Source freeze only; no 706xx execution or development claim."
+    },
+    {
+      "id": "EVID-PRED-RBW0-PREREGISTRATION",
+      "experiment_id": "PRED-RBW0",
+      "class": "PREREGISTRATION",
+      "artifacts": [
+        "studies/d1z_subject_vm_prediction_recall_read_bandwidth_prbw0_v1/target.json",
+        "studies/d1z_subject_vm_prediction_recall_read_bandwidth_prbw0_v1/LOCAL_RUN_COMMANDS.md"
+      ],
+      "result": "Canonical target 67f329ebb53c2aeca51ad90b412d0c82756cc4f5fb751898b64cc7b9712a8384 freezes 13 source identities, diagnostic exclusion 705xx, fresh seeds 70601..70604, one-history multi/single/cut read-bandwidth fixture, strict-prior/same-event/downstream-integrator/cut-structure gates and bounded claim before development."
     }
   ]
 }

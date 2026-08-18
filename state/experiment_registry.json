@@ -1402,8 +1402,8 @@
     },
     {
       "id": "PRED-RBW0",
-      "status": "PREREGISTRATION_SOURCE_READY",
-      "evidence_class": "IMPLEMENTATION",
+      "status": "PREREGISTERED_NOT_RUN",
+      "evidence_class": "PREREGISTRATION",
       "source_doc": "docs/迭代/v0.193_PRED_RBW0_ThoughtEvent多坐标召回读取带宽.md",
       "purpose": "Qualify only the missing bounded multi-coordinate live ingress from one already-selected strict-prior ThoughtEvent token. Preserve old single-path schemas and one shared ThoughtEvent memory owner.",
       "stop_conditions": [
@@ -1446,7 +1446,7 @@
       ],
       "stop_first_enforced": true,
       "formal_evidence": false,
-      "implementation_note": "Default-off bounded multi-coordinate fact-addressed recall schema implemented; legacy schemas remain single-path. Diagnostic 70501..70504 are 4/4 supported and entire 705xx family is excluded from formal evidence. Fixed mechanism assay + raw-only independent assessor are ready as preregistration source; target is not frozen and 70601..70604 remain unauthorized.",
+      "implementation_note": "Authoritative preregistration source d7d594f3251ce4d8c99134478fee5c9fabd931de freezes the fixed mechanism assay. First uncommitted target e4938f... was rejected before execution for tuple/JSON-list canonicalization drift. Canonical target 67f329ebb53c2aeca51ad90b412d0c82756cc4f5fb751898b64cc7b9712a8384 now verifies 13/13 source identities. Entire 705xx remains diagnostic-only; fresh 70601..70604 are authorized only after this target-freeze commit.",
       "next_experiment_ids": [
         "PRED-RBW0"
       ],
@@ -1457,7 +1457,10 @@
         70602,
         70603,
         70604
-      ]
+      ],
+      "target_path": "studies/d1z_subject_vm_prediction_recall_read_bandwidth_prbw0_v1/target.json",
+      "target_identity": "67f329ebb53c2aeca51ad90b412d0c82756cc4f5fb751898b64cc7b9712a8384",
+      "preregistration_source_commit": "d7d594f3251ce4d8c99134478fee5c9fabd931de"
     }
   ]
 }

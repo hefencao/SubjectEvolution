@@ -1,0 +1,102 @@
+{
+  "schema": "se-subject-vm-pred-rbw0-target-v1",
+  "stage": "PRED-RBW0",
+  "evidence_class": "DEVELOPMENT",
+  "development_seeds": [
+    70601,
+    70602,
+    70603,
+    70604
+  ],
+  "diagnostic_seed_family_excluded": "705xx",
+  "parameters": {
+    "subjects": 16,
+    "token_width": 8,
+    "recall_coordinates": [
+      0,
+      1,
+      2,
+      3
+    ],
+    "integrator_node": 4,
+    "activation_tick": 12,
+    "matching_event_tick": 10,
+    "distractor_event_tick": 11
+  },
+  "stop_conditions": [
+    "Stop if multi-coordinate recall requires a second memory owner, branch-local recall network, semantic goal/desire ports, reward/value/Q/planner or topology owner.",
+    "Stop if legacy single-path recall semantics/config validity change or if the assay requires multi-history selection.",
+    "Stop if one selected token cannot expose four independent coordinates in the same live activation while paired single/cut controls keep selection identity exact.",
+    "Do not infer deep/long-horizon prediction, goal/value semantics, branch query competence or whole-policy optimization from read bandwidth."
+  ],
+  "support_conditions": [
+    "All 16 rows per fresh seed select the same expected strict-prior ThoughtEvent in multi/single/cut arms.",
+    "Multi arm reconstructs all four token coordinates and their downstream weighted integrator exactly; single arm exposes only coordinate 0; cut arm has zero active ingress while configured paths still execute.",
+    "Active ingress counts are exactly 64 multi, 16 single and 0 cut, with one live activation per arm.",
+    "Independent raw-only assessor reproduces all gates for every fresh seed."
+  ],
+  "protocol": {
+    "memory": "one older current-fact-matching ThoughtEvent plus one newer distractor per subject; same prepared arena cloned to all arms",
+    "bandwidth": "multi reads token ports 0..3 through four node_recall paths; single keeps only port 0; cut keeps four ports with zero gates",
+    "downstream": "four phase-0 recall nodes feed one phase-1 linear integrator with fixed audit-only weights [1,2,4,8]",
+    "selection": "existing fact-addressed strict-prior selector; no value/action/world oracle",
+    "lineage": "one historical event identity; multi-path scalar parent weight is lineage sentinel only, not a cognitive aggregate"
+  },
+  "claim_boundary": "bounded one-history multi-coordinate ThoughtEvent read bandwidth in one live activation; not branch query/deep solver/value qualification",
+  "formal_evidence": false,
+  "source_identity": [
+    {
+      "path": "src/se/subject_vm/config.py",
+      "sha256": "760dfd0c70e935ad488357412187114cf25dc7f48f4e6b880b68285e5c19a5ed"
+    },
+    {
+      "path": "src/se/subject_vm/runtime.py",
+      "sha256": "3e28494f984c99586deb4bc1bb0ead9e4867364ab26285f061eecc196a1bfcf1"
+    },
+    {
+      "path": "src/se/subject_vm/activation.py",
+      "sha256": "88bc0d9639a1bf99511d138f5578a47ba81691d30802cb3a6f54cefccaa4d190"
+    },
+    {
+      "path": "src/se/subject_vm/thought_event.py",
+      "sha256": "292d3ed8c34ef084f7fb501776a99770c5d4b52d406a85400e03300230914910"
+    },
+    {
+      "path": "src/se/experiments/subject_vm_prediction_recall_read_bandwidth.py",
+      "sha256": "a2f0450c313fad246cf07db96400ba773e99d97f20dbe2f7146621d23bee7ecf"
+    },
+    {
+      "path": "tests/test_subject_vm_pred_rbw0_multi_coordinate_recall.py",
+      "sha256": "514fe59063fa2610028ee6acd12f9517028504e6498259682158b55c75076788"
+    },
+    {
+      "path": "tests/test_subject_vm_pred_rbw0_recall_read_bandwidth.py",
+      "sha256": "d137e9d9b2e7e7eef0bbe5f262f32ef2bcf70488a6222a52ad5148e56e418e67"
+    },
+    {
+      "path": "studies/d1z_subject_vm_prediction_recall_read_bandwidth_prbw0_v1/run_development.py",
+      "sha256": "1f4e3c2d2e71ddfc24e8b76aaa5360303aa0a2fffa4923b37b2da3c5f4314d3b"
+    },
+    {
+      "path": "studies/d1z_subject_vm_prediction_recall_read_bandwidth_prbw0_v1/independent_assessment.py",
+      "sha256": "7dcdb01d87eb4131257f851997d4cec62d5a7ce61b042d2a2d589adc8d4de283"
+    },
+    {
+      "path": "studies/d1z_subject_vm_prediction_recall_read_bandwidth_prbw0_v1/LOCAL_RUN_COMMANDS.md",
+      "sha256": "c79438802f1a734e4645e363a9eccd0536a913c5edbeba8bf27ccd3d5117d803"
+    },
+    {
+      "path": "docs/results/PRED_RBW0_RECALL_READ_BANDWIDTH_OWNER_AUDIT.md",
+      "sha256": "b9b2a03f527396b728f6f040215e0d80dcffe046ae1c924b9191db75548c8d94"
+    },
+    {
+      "path": "docs/迭代/v0.193_深度预测共享召回与latent思维状态对齐.md",
+      "sha256": "2986dd602bc8578d6d1999d081943b65c43a1e3f30cba141e600a25c4a92a6f0"
+    },
+    {
+      "path": "docs/迭代/v0.193_PRED_RBW0_ThoughtEvent多坐标召回读取带宽.md",
+      "sha256": "6333dea601503728a6b4f47ac225a10d3bc5cf453fda564516cafda838d8f921"
+    }
+  ],
+  "canonical_sha256": "67f329ebb53c2aeca51ad90b412d0c82756cc4f5fb751898b64cc7b9712a8384"
+}
