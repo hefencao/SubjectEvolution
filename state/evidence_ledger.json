@@ -1270,6 +1270,32 @@
       ],
       "result": "Canonical target 72a41c54d0e7ebaa446ef7bca283b11b67e32fafbaa5d18e2ef48ad1de9bbcf7 frozen from source c8b6cbd6466649c9c12ea55e98b8c8a083900d7a; source identity verifies 12/12 before formal execution.",
       "claim_boundary": "Preregistration identity only; no 710xx execution yet."
+    },
+    {
+      "id": "EVID-PRED-PFE0-DEVELOPMENT",
+      "experiment_id": "PRED-PFE0",
+      "class": "DEVELOPMENT_SUPPORTED",
+      "preregistration_commit": "a2214a42d73c3e8ba032badc6e48eb8f73fcb8d1",
+      "artifacts": [
+        "studies/d1z_subject_vm_prediction_failure_evidence_ppfe0_v1/target.json",
+        "studies/d1z_subject_vm_prediction_failure_evidence_ppfe0_v1/frozen/development_report.json",
+        "studies/d1z_subject_vm_prediction_failure_evidence_ppfe0_v1/frozen/failure_evidence_audit.json",
+        "docs/results/PRED_PFE0_HISTORICAL_PREDICTION_EVIDENCE_DEVELOPMENT.md"
+      ],
+      "result": "Fresh 71001..71004 4/4 supported: predictor/solver branch-neutral selected-event evidence exact; evidence-cut preserves selection and physical trace while removing prediction/error sidecar.",
+      "claim_boundary": "Bounded historical prediction-failure evidence join only."
+    },
+    {
+      "id": "EVID-PRED-PFE0-INDEPENDENT-ASSESSMENT",
+      "experiment_id": "PRED-PFE0",
+      "class": "INDEPENDENT_RAW_ONLY_ASSESSMENT",
+      "preregistration_commit": "a2214a42d73c3e8ba032badc6e48eb8f73fcb8d1",
+      "artifacts": [
+        "studies/d1z_subject_vm_prediction_failure_evidence_ppfe0_v1/frozen/independent_assessment.json",
+        "studies/d1z_subject_vm_prediction_failure_evidence_ppfe0_v1/independent_assessment.py"
+      ],
+      "result": "Independent raw-only assessor recomputes all formal gates for 71001..71004 and reports 4/4 all-gates.",
+      "claim_boundary": "Assessment of frozen PFE0 gates only."
     }
   ]
 }

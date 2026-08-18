@@ -1,0 +1,85 @@
+{
+  "schema": "se-subject-vm-pred-pfe0-independent-assessment-v1",
+  "target_sha256": "72a41c54d0e7ebaa446ef7bca283b11b67e32fafbaa5d18e2ef48ad1de9bbcf7",
+  "source_count": 4,
+  "supported_source_count": 4,
+  "all_gates": true,
+  "results": {
+    "71001": {
+      "supported": true,
+      "record_sha256_valid": true,
+      "target_identity_valid": true,
+      "gates": {
+        "predictor_selects_expected_event": true,
+        "solver_selects_expected_event": true,
+        "branch_selection_exact": true,
+        "branch_evidence_exact": true,
+        "historical_prediction_exact": true,
+        "historical_realized_exact": true,
+        "historical_error_exact": true,
+        "historical_physical_outcome_exact": true,
+        "failure_distribution_exact": true,
+        "evidence_cut_selection_exact": true,
+        "evidence_cut_prediction_unavailable": true,
+        "evidence_cut_physical_trace_preserved": true
+      }
+    },
+    "71002": {
+      "supported": true,
+      "record_sha256_valid": true,
+      "target_identity_valid": true,
+      "gates": {
+        "predictor_selects_expected_event": true,
+        "solver_selects_expected_event": true,
+        "branch_selection_exact": true,
+        "branch_evidence_exact": true,
+        "historical_prediction_exact": true,
+        "historical_realized_exact": true,
+        "historical_error_exact": true,
+        "historical_physical_outcome_exact": true,
+        "failure_distribution_exact": true,
+        "evidence_cut_selection_exact": true,
+        "evidence_cut_prediction_unavailable": true,
+        "evidence_cut_physical_trace_preserved": true
+      }
+    },
+    "71003": {
+      "supported": true,
+      "record_sha256_valid": true,
+      "target_identity_valid": true,
+      "gates": {
+        "predictor_selects_expected_event": true,
+        "solver_selects_expected_event": true,
+        "branch_selection_exact": true,
+        "branch_evidence_exact": true,
+        "historical_prediction_exact": true,
+        "historical_realized_exact": true,
+        "historical_error_exact": true,
+        "historical_physical_outcome_exact": true,
+        "failure_distribution_exact": true,
+        "evidence_cut_selection_exact": true,
+        "evidence_cut_prediction_unavailable": true,
+        "evidence_cut_physical_trace_preserved": true
+      }
+    },
+    "71004": {
+      "supported": true,
+      "record_sha256_valid": true,
+      "target_identity_valid": true,
+      "gates": {
+        "predictor_selects_expected_event": true,
+        "solver_selects_expected_event": true,
+        "branch_selection_exact": true,
+        "branch_evidence_exact": true,
+        "historical_prediction_exact": true,
+        "historical_realized_exact": true,
+        "historical_error_exact": true,
+        "historical_physical_outcome_exact": true,
+        "failure_distribution_exact": true,
+        "evidence_cut_selection_exact": true,
+        "evidence_cut_prediction_unavailable": true,
+        "evidence_cut_physical_trace_preserved": true
+      }
+    }
+  }
+}

@@ -1347,33 +1347,29 @@
     },
     {
       "issue_id": "ISSUE-PRED-PFE0",
-      "status": "ACTIVE",
+      "status": "COMPLETE_BOUNDED_HISTORICAL_EVIDENCE_SUPPORTED",
       "question": "After PRED-LRQ0 can select a historical ThoughtEvent, is deep prediction limited by unavailable historical prediction-failure evidence, a missing owner/route, value semantics, selection pressure, or assay identifiability?",
       "competing_explanations": [
         {
           "id": "HYP-PREDPFE0-A-EXPOSURE",
           "class": "A_signal_exposure_insufficient",
-          "status": "OPEN_NOT_TESTED",
+          "status": "SUPPORTED_BOUNDED_RECALLED_EVIDENCE_EXPOSURE",
           "statement": "Historical prediction errors may exist but retained trace/event exposure could be too sparse for later deep reasoning.",
           "evidence_ids": [
-            "EVID-PRED-PFE0-OWNER-AUDIT"
+            "EVID-PRED-PFE0-DEVELOPMENT"
           ],
-          "next_experiment_ids": [
-            "PRED-PFE0"
-          ]
+          "next_experiment_ids": []
         },
         {
           "id": "HYP-PREDPFE0-B-OWNER",
           "class": "B_owner_missing",
-          "status": "BOUNDED_ROUTE_GAP_IDENTIFIED",
+          "status": "EXISTING_OWNER_ROUTE_CLOSED_BOUNDED",
           "statement": "No new memory owner is missing; the bounded gap is absent historical prediction/error sidecar on the existing trace event identity.",
           "evidence_ids": [
             "EVID-PRED-PFE0-OWNER-AUDIT",
-            "EVID-PRED-PFE0-IMPLEMENTATION"
+            "EVID-PRED-PFE0-DEVELOPMENT"
           ],
-          "next_experiment_ids": [
-            "PRED-PFE0"
-          ]
+          "next_experiment_ids": []
         },
         {
           "id": "HYP-PREDPFE0-C-VALUE",
@@ -1398,14 +1394,13 @@
         {
           "id": "HYP-PREDPFE0-E-IDENTIFIABILITY",
           "class": "E_task_not_identifiable",
-          "status": "DIAGNOSTIC_IDENTIFIABLE",
+          "status": "SUPPORTED_PAIRED_EVIDENCE_CUT_ASSAY",
           "statement": "Same-event branch equivalence plus evidence-cut can isolate prediction-evidence history from Shared Recall selection and physical trace facts.",
           "evidence_ids": [
-            "EVID-PRED-PFE0-DIAGNOSTIC"
+            "EVID-PRED-PFE0-DEVELOPMENT",
+            "EVID-PRED-PFE0-INDEPENDENT-ASSESSMENT"
           ],
-          "next_experiment_ids": [
-            "PRED-PFE0"
-          ]
+          "next_experiment_ids": []
         }
       ]
     }
@@ -1543,7 +1538,7 @@
     },
     {
       "id": "MECH-PRED-PFE0",
-      "status": "ADMITTED_EXISTING_OWNER_ROUTE_DIAGNOSTIC_SUPPORTED",
+      "status": "DEVELOPMENT_SUPPORTED_EXISTING_OWNER_ROUTE",
       "mechanism_kind": "route",
       "statement": "Attach historical prediction settlement identity/predicted/error fields to the existing SubjectVM trace event and read them by an already-selected Shared ThoughtEvent event id; reuse existing physical trace facts for realized/failure evidence.",
       "unexplained_observation_evidence_ids": [
@@ -1551,8 +1546,8 @@
         "EVID-PRED-PFE0-OWNER-AUDIT"
       ],
       "existing_mechanisms_inadequate_reason": "Prediction settlement already generates exact evidence but only latest error survives in PredictionOwner; trace/ThoughtEvent already own historical event identity and physical outcomes but lack prediction/error sidecar.",
-      "next_experiment_id": "PRED-PFE0",
-      "note": "No prediction-specific memory, failure ontology, Goal/value/Q/planner or cognitive scheduler admitted."
+      "next_experiment_id": null,
+      "note": "Fresh 71001..71004 support event-identity historical prediction-failure evidence retrieval. Automatic failure-query generation and deep solver remain unqualified."
     }
   ],
   "mechanism_admission_rule": {

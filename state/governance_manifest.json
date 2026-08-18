@@ -30,13 +30,11 @@
   "active_task": {
     "id": "PRED-PFE0",
     "type": "DEVELOPMENT_COMPONENT",
-    "status": "PREREGISTERED_NOT_RUN",
-    "purpose": "PRED-PFE0 target is frozen; only fresh 71001..71004 may execute. Qualify historical prediction-failure evidence on existing event identity only."
+    "status": "COMPLETE_DEVELOPMENT_SUPPORTED",
+    "purpose": "PRED-PFE0 closes only historical prediction-failure evidence ownership/read route; next work requires state-first review of how branch latent state learns to request/use failure evidence, not automatic solver admission."
   },
   "active_experiment_id": "PRED-PFE0",
-  "next_experiment_ids": [
-    "PRED-PFE0"
-  ],
+  "next_experiment_ids": [],
   "hard_blocks": [
     "TOPO-T0"
   ],

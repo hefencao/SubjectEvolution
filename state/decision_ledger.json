@@ -930,6 +930,15 @@
       "evidence_ids": [
         "EVID-PRED-PFE0-TARGET-FREEZE"
       ]
+    },
+    {
+      "id": "DEC-PRED-PFE0-DEVELOPMENT",
+      "status": "ACCEPTED_BOUNDED",
+      "decision": "Accept PRED-PFE0 only as historical value-neutral prediction-failure evidence joined to an already-selected Shared ThoughtEvent/trace event. No prediction memory, semantic failure ontology, automatic query generation, deep solver, value/Q/planner or long-horizon claim. No next experiment pre-authorized.",
+      "evidence_ids": [
+        "EVID-PRED-PFE0-DEVELOPMENT",
+        "EVID-PRED-PFE0-INDEPENDENT-ASSESSMENT"
+      ]
     }
   ]
 }

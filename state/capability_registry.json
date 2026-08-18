@@ -392,12 +392,11 @@
     },
     {
       "id": "CAP-PRED-PFE0-HISTORICAL-PREDICTION-EVIDENCE",
-      "status": "IMPLEMENTED_DIAGNOSTIC_SUPPORTED_NOT_PREREGISTERED",
+      "status": "DEVELOPMENT_SUPPORTED_EXISTING_OWNER_ROUTE",
       "owner": "Existing SubjectVMTraceStorage event identity + prediction settlement sidecar + Shared ThoughtEvent Recall selected event join",
       "evidence_ids": [
-        "EVID-PRED-PFE0-OWNER-AUDIT",
-        "EVID-PRED-PFE0-IMPLEMENTATION",
-        "EVID-PRED-PFE0-DIAGNOSTIC"
+        "EVID-PRED-PFE0-DEVELOPMENT",
+        "EVID-PRED-PFE0-INDEPENDENT-ASSESSMENT"
       ],
       "supports": "value-neutral historical predicted/error evidence joined to existing trace event; realized/failure facts reused from existing trace",
       "does_not_support": "automatic recall query generation, semantic failure ontology, recursive solver, long-horizon prediction, value/Q/planning or topology"

@@ -1,0 +1,39 @@
+{
+  "schema": "se-subject-vm-pred-pfe0-failure-evidence-audit-v1",
+  "target_sha256": "72a41c54d0e7ebaa446ef7bca283b11b67e32fafbaa5d18e2ef48ad1de9bbcf7",
+  "formal_source_count": 4,
+  "row_count": 64,
+  "predictor_solver_evidence_mismatch_count": 0,
+  "evidence_cut_selection_mismatch_count": 0,
+  "aggregate_error_nonzero_coordinate_counts": [
+    8,
+    8,
+    4,
+    4,
+    4,
+    4,
+    4,
+    8,
+    8,
+    8,
+    8,
+    8,
+    8,
+    8,
+    8,
+    8,
+    4,
+    4,
+    4,
+    4,
+    4
+  ],
+  "aggregate_failure_reason_histogram": {
+    "0": 16,
+    "1": 16,
+    "2": 16,
+    "3": 16,
+    "4": 0
+  },
+  "claim_boundary": "read-only distribution over recalled neutral prediction residual coordinates and ordinary physical failure-reason codes; not utility/failure ontology"
+}
