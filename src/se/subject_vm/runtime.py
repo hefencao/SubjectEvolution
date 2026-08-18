@@ -15,6 +15,7 @@ from .association_cost import SubjectVMAssociationPhysicalCostBatch
 from .activation import SubjectVMActivationResult, SubjectVMPolicyCausalTraceBatch, execute_activation
 from .activation_contribution import snapshot_temporary_write_lineage
 from .config import (
+    SUBJECT_VM_THOUGHT_EVENT_RECALL_FACT_ADDRESSED_SCHEMA,
     SUBJECT_VM_POLICY_DECISION_ELIGIBILITY_SCHEMA,
     SUBJECT_VM_POLICY_DECISION_ELIGIBILITY_ANCESTRY_SCHEMA,
     SubjectVMConfig,
@@ -379,6 +380,7 @@ class SubjectVMRuntime:
         self.last_signal_target_projection_batch: SubjectVMSignalTargetProjectionBatch | None = None
         self.last_prediction_settlement_batch: SubjectVMPredictionSettlementBatch | None = None
         self._pending_thought_tokens: SubjectVMThoughtTokenBatch | None = None
+        self._pending_thought_event_address_keys: np.ndarray | None = None
         self._pending_target_candidates: SubjectVMTargetCandidateBatch | None = None
         self._pending_thought_event_recall: tuple[
             SubjectVMThoughtEventRecallSelectionBatch, np.ndarray
@@ -894,6 +896,7 @@ class SubjectVMRuntime:
         self.last_feedback_physical_cost_batch = None
         if (
             self._pending_thought_tokens is not None
+            or self._pending_thought_event_address_keys is not None
             or self._pending_target_candidates is not None
             or self._pending_thought_event_recall is not None
             or self._pending_policy_causal_trace is not None
@@ -949,12 +952,24 @@ class SubjectVMRuntime:
                 if phenotype_cost_cfg.enabled
                 else None
             )
-            recall_selection = self.thought_event_arena.select_latest_prior(
-                normalized_recall_rows,
-                tick=int(tick),
-                accounting=self.thought_event_recall_accounting,
-                eligible=eligible,
-            )
+            if (
+                self.cfg.thought_event.recall.schema
+                == SUBJECT_VM_THOUGHT_EVENT_RECALL_FACT_ADDRESSED_SCHEMA
+            ):
+                recall_selection = self.thought_event_arena.select_fact_addressed_prior(
+                    normalized_recall_rows,
+                    tick=int(tick),
+                    current_address_keys=np.asarray(input_values, dtype=np.float32),
+                    accounting=self.thought_event_recall_accounting,
+                    eligible=eligible,
+                )
+            else:
+                recall_selection = self.thought_event_arena.select_latest_prior(
+                    normalized_recall_rows,
+                    tick=int(tick),
+                    accounting=self.thought_event_recall_accounting,
+                    eligible=eligible,
+                )
             eligible_rows = (
                 np.ones(normalized_recall_rows.size, dtype=bool)
                 if eligible is None else np.asarray(eligible, dtype=bool)
@@ -1120,6 +1135,11 @@ class SubjectVMRuntime:
             and bool(np.any(result.thought_tokens.emitted))
             else None
         )
+        self._pending_thought_event_address_keys = (
+            np.asarray(input_values, dtype=np.float32).copy()
+            if self._pending_thought_tokens is not None
+            else None
+        )
         self._pending_target_candidates = (
             result.target_candidates if self._pending_thought_tokens is not None else None
         )
@@ -1196,6 +1216,7 @@ class SubjectVMRuntime:
         if self.evaluation_ledger is not None:
             self.evaluation_ledger.observe(batch)
         if self._pending_thought_tokens is None:
+            self._pending_thought_event_address_keys = None
             self._pending_thought_event_recall = None
             if (
                 self.evaluation_ledger is None
@@ -1255,18 +1276,27 @@ class SubjectVMRuntime:
                     parent_count=parent_count,
                     parent_event_ids=parent_event_ids,
                     parent_weights=parent_weights,
+                    address_keys=(
+                        None
+                        if self._pending_thought_event_address_keys is None
+                        else np.asarray(
+                            self._pending_thought_event_address_keys, dtype=np.float32
+                        )
+                    ),
                 ),
                 owner_entity_ids=self.storage.owner_entity_id,
                 owner_subject_ids=self.storage.owner_subject_id,
                 accounting=self.thought_event_accounting,
             )
         self._pending_thought_tokens = None
+        self._pending_thought_event_address_keys = None
         self._pending_target_candidates = None
         self._pending_thought_event_recall = None
         return self.last_association_physical_cost_batch
 
     def discard_pending_thought_tokens(self) -> None:
         self._pending_thought_tokens = None
+        self._pending_thought_event_address_keys = None
         self._pending_target_candidates = None
         self._pending_thought_event_recall = None
 
@@ -1388,6 +1418,7 @@ class SubjectVMRuntime:
             return None
         if (
             self._pending_thought_tokens is not None
+            or self._pending_thought_event_address_keys is not None
             or self._pending_target_candidates is not None
             or self._pending_thought_event_recall is not None
             or self._pending_policy_causal_trace is not None
@@ -1852,6 +1883,7 @@ class SubjectVMRuntime:
     def clone(self) -> "SubjectVMRuntime":
         if (
             self._pending_thought_tokens is not None
+            or self._pending_thought_event_address_keys is not None
             or self._pending_target_candidates is not None
             or self._pending_thought_event_recall is not None
             or self._pending_policy_causal_trace is not None

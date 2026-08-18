@@ -57,6 +57,7 @@ SUBJECT_VM_THOUGHT_EVENT_DISABLED_SCHEMA = "disabled"
 SUBJECT_VM_THOUGHT_EVENT_SCHEMA = "unified-thought-event-arena-t1-v1"
 SUBJECT_VM_THOUGHT_EVENT_RECALL_DISABLED_SCHEMA = "disabled"
 SUBJECT_VM_THOUGHT_EVENT_RECALL_SCHEMA = "single-latest-prior-thought-event-recall-v1"
+SUBJECT_VM_THOUGHT_EVENT_RECALL_FACT_ADDRESSED_SCHEMA = "single-fact-addressed-prior-thought-event-recall-v1"
 SUBJECT_VM_RECALL_STRUCTURE_EVOLUTION_DISABLED_SCHEMA = "disabled"
 SUBJECT_VM_RECALL_STRUCTURE_EVOLUTION_SCHEMA = "bounded-heritable-recall-structure-v1"
 SUBJECT_VM_RECALL_STRUCTURE_COST_DISABLED_SCHEMA = "disabled"
@@ -2079,9 +2080,12 @@ def _validate_thought_event_recall(
     thought_event: SubjectVMThoughtEventConfig,
     trace: SubjectVMTraceConfig,
 ) -> None:
-    if cfg.schema != SUBJECT_VM_THOUGHT_EVENT_RECALL_SCHEMA or not cfg.enabled:
+    if cfg.schema not in {
+        SUBJECT_VM_THOUGHT_EVENT_RECALL_SCHEMA,
+        SUBJECT_VM_THOUGHT_EVENT_RECALL_FACT_ADDRESSED_SCHEMA,
+    } or not cfg.enabled:
         raise ValueError(
-            "enabled subject_vm thought_event recall requires the approved T3 schema"
+            "enabled subject_vm thought_event recall requires an approved T3 schema"
         )
     if cfg.content_mode not in SUBJECT_VM_THOUGHT_EVENT_RECALL_CONTENT_MODES:
         raise ValueError("subject_vm thought_event recall content_mode is unsupported")
@@ -3802,6 +3806,7 @@ __all__ = [
     "SUBJECT_VM_THOUGHT_EVENT_SCHEMA",
     "SUBJECT_VM_THOUGHT_EVENT_RECALL_DISABLED_SCHEMA",
     "SUBJECT_VM_THOUGHT_EVENT_RECALL_SCHEMA",
+    "SUBJECT_VM_THOUGHT_EVENT_RECALL_FACT_ADDRESSED_SCHEMA",
     "SUBJECT_VM_RECALL_STRUCTURE_EVOLUTION_DISABLED_SCHEMA",
     "SUBJECT_VM_RECALL_STRUCTURE_EVOLUTION_SCHEMA",
     "SUBJECT_VM_RECALL_STRUCTURE_COST_DISABLED_SCHEMA",

@@ -14,8 +14,10 @@ from typing import Any
 import numpy as np
 
 from .config import SubjectVMConfig
+from .ports import SUBJECT_VM_INPUT_PORTS
 
-THOUGHT_EVENT_ARENA_SCHEMA = "se-subject-vm-thought-event-arena-t1-v1"
+THOUGHT_EVENT_ARENA_SCHEMA_V1 = "se-subject-vm-thought-event-arena-t1-v1"
+THOUGHT_EVENT_ARENA_SCHEMA = "se-subject-vm-thought-event-arena-t1-v2"
 
 
 @dataclass(frozen=True)
@@ -38,6 +40,7 @@ class SubjectVMThoughtEventAppendBatch:
     parent_count: np.ndarray
     parent_event_ids: np.ndarray
     parent_weights: np.ndarray
+    address_keys: np.ndarray | None = None
 
 
 @dataclass(frozen=True)
@@ -117,6 +120,7 @@ class SubjectVMThoughtEventArena:
         self.entity_capacity = int(entity_capacity)
         self.capacity = int(cfg.thought_event.capacity_per_subject)
         self.token_width = int(cfg.trace.token_width)
+        self.address_width = len(SUBJECT_VM_INPUT_PORTS)
         self.max_parent_count = int(cfg.thought_event.max_parent_count)
         self.retention_ticks = int(cfg.thought_event.retention_ticks)
         e, c, w, p = (
@@ -136,6 +140,7 @@ class SubjectVMThoughtEventArena:
         self.entity_id = np.zeros((e, c), dtype=np.uint64)
         self.subject_id = np.zeros((e, c), dtype=np.uint64)
         self.token = np.zeros((e, c, w), dtype=np.float32)
+        self.address_key = np.zeros((e, c, self.address_width), dtype=np.float32)
         self.parent_count = np.zeros((e, c), dtype=np.uint8)
         self.parent_event_id = np.zeros((e, c, p), dtype=np.uint64)
         self.parent_weight = np.zeros((e, c, p), dtype=np.float32)
@@ -156,6 +161,7 @@ class SubjectVMThoughtEventArena:
             "entity_id",
             "subject_id",
             "token",
+            "address_key",
             "parent_count",
             "parent_event_id",
             "parent_weight",
@@ -221,6 +227,7 @@ class SubjectVMThoughtEventArena:
         self.entity_id[row, slot] = 0
         self.subject_id[row, slot] = 0
         self.token[row, slot] = 0.0
+        self.address_key[row, slot] = 0.0
         self.parent_count[row, slot] = 0
         self.parent_event_id[row, slot] = 0
         self.parent_weight[row, slot] = 0.0
@@ -300,6 +307,12 @@ class SubjectVMThoughtEventArena:
             raise ValueError("subject_vm ThoughtEvent parent weight width mismatch")
         if np.any(~np.isfinite(np.asarray(batch.tokens, dtype=np.float64))):
             raise ValueError("subject_vm ThoughtEvent tokens must be finite")
+        if batch.address_keys is not None:
+            address_keys = np.asarray(batch.address_keys, dtype=np.float32)
+            if address_keys.shape != (count, self.address_width):
+                raise ValueError("subject_vm ThoughtEvent address key width mismatch")
+            if np.any(~np.isfinite(address_keys)):
+                raise ValueError("subject_vm ThoughtEvent address keys must be finite")
         if np.any(
             np.abs(np.asarray(batch.tokens, dtype=np.float64))
             > float(self.cfg.trace.token_clip) + 1e-6
@@ -328,6 +341,11 @@ class SubjectVMThoughtEventArena:
         entity_ids = np.asarray(batch.entity_ids, dtype=np.uint64)
         subject_ids = np.asarray(batch.subject_ids, dtype=np.uint64)
         tokens = np.asarray(batch.tokens, dtype=np.float32)
+        address_keys = (
+            np.zeros((count, self.address_width), dtype=np.float32)
+            if batch.address_keys is None
+            else np.asarray(batch.address_keys, dtype=np.float32)
+        )
         parent_counts = np.asarray(batch.parent_count, dtype=np.int64)
         parent_ids = np.asarray(batch.parent_event_ids, dtype=np.uint64)
         parent_weights = np.asarray(batch.parent_weights, dtype=np.float32)
@@ -410,6 +428,7 @@ class SubjectVMThoughtEventArena:
             self.entity_id[row, slot] = entity_ids[index]
             self.subject_id[row, slot] = subject_ids[index]
             self.token[row, slot] = tokens[index]
+            self.address_key[row, slot] = address_keys[index]
             self.parent_count[row, slot] = np.uint8(parent_count)
             if parent_count:
                 self.parent_event_id[row, slot, :parent_count] = active_parent_ids
@@ -537,6 +556,115 @@ class SubjectVMThoughtEventArena:
             content_mode=mode,
         )
 
+    def select_fact_addressed_prior(
+        self,
+        rows: np.ndarray,
+        *,
+        tick: int,
+        current_address_keys: np.ndarray,
+        accounting: SubjectVMThoughtEventRecallAccounting,
+        eligible: np.ndarray | None = None,
+    ) -> SubjectVMThoughtEventRecallSelectionBatch:
+        """Select one strict-prior memory by current pre-action fact similarity.
+
+        Address keys are value-neutral memory lookup metadata.  Coordinate zero
+        is the constant-one input and is excluded from cosine similarity.
+        Similarity never becomes value, reward, confidence, or Action strength.
+        """
+        recall_cfg = self.cfg.thought_event.recall
+        normalized = self._rows(rows)
+        keys = np.asarray(current_address_keys, dtype=np.float32)
+        if keys.shape != (normalized.size, self.address_width):
+            raise ValueError("subject_vm current recall address key shape mismatch")
+        if np.any(~np.isfinite(keys)):
+            raise ValueError("subject_vm current recall address key must be finite")
+        now = int(tick)
+        count = int(normalized.size)
+        selected = np.zeros(count, dtype=bool)
+        eligible_mask = np.ones(count, dtype=bool) if eligible is None else np.asarray(eligible, dtype=bool)
+        if eligible_mask.shape != (count,):
+            raise ValueError("subject_vm ThoughtEvent recall eligible mask must align with rows")
+        event_ids = np.zeros(count, dtype=np.uint64)
+        event_ticks = np.full(count, -1, dtype=np.int64)
+        raw_tokens = np.zeros((count, self.token_width), dtype=np.float32)
+        latest_allowed_tick = now - int(recall_cfg.min_age_ticks)
+        for index, row in enumerate(normalized.tolist()):
+            if not eligible_mask[index]:
+                continue
+            query = keys[index].astype(np.float64, copy=True)
+            query[0] = 0.0
+            query_norm = float(np.linalg.norm(query))
+            if query_norm == 0.0:
+                continue
+            candidates = np.flatnonzero(
+                self.event_valid[row]
+                & (self.event_tick[row] <= np.int64(latest_allowed_tick))
+            )
+            if candidates.size == 0:
+                continue
+            candidate_keys = self.address_key[row, candidates].astype(
+                np.float64, copy=True
+            )
+            candidate_keys[:, 0] = 0.0
+            candidate_norms = np.linalg.norm(candidate_keys, axis=1)
+            nonzero = candidate_norms > 0.0
+            if not np.any(nonzero):
+                continue
+            candidates = candidates[nonzero]
+            candidate_keys = candidate_keys[nonzero]
+            candidate_norms = candidate_norms[nonzero]
+            scores = (candidate_keys @ query) / (candidate_norms * query_norm)
+            best_score = float(np.max(scores))
+            score_ties = np.isclose(scores, best_score, rtol=0.0, atol=1e-12)
+            tied = candidates[score_ties]
+            tied_ticks = self.event_tick[row, tied]
+            newest_tick = np.max(tied_ticks)
+            newest = tied[tied_ticks == newest_tick]
+            newest_ids = self.event_id[row, newest]
+            slot = int(newest[int(np.argmax(newest_ids))])
+            selected[index] = True
+            event_ids[index] = self.event_id[row, slot]
+            event_ticks[index] = self.event_tick[row, slot]
+            raw_tokens[index] = self.token[row, slot]
+        mode = str(recall_cfg.content_mode)
+        if mode == "identity":
+            recalled = raw_tokens.copy()
+        elif mode == "rotate-one-coordinate-control":
+            recalled = np.roll(raw_tokens, shift=1, axis=1)
+        elif mode == "zero-content-control":
+            recalled = np.zeros_like(raw_tokens)
+        elif mode == "deterministic-cross-subject-shuffle-control":
+            recalled = raw_tokens.copy()
+            indices = np.flatnonzero(selected)
+            if indices.size > 1:
+                keys2 = event_ids[indices].astype(np.uint64, copy=True)
+                with np.errstate(over="ignore"):
+                    keys2 ^= np.uint64(now) * np.uint64(0x9E3779B97F4A7C15)
+                    keys2 ^= keys2 >> np.uint64(30)
+                    keys2 *= np.uint64(0xBF58476D1CE4E5B9)
+                    keys2 ^= keys2 >> np.uint64(27)
+                order = indices[np.argsort(keys2, kind="stable")]
+                sources = np.roll(order, 1)
+                recalled[order] = raw_tokens[sources]
+            elif indices.size == 1:
+                recalled[indices] = 0.0
+        else:
+            raise ValueError("unsupported subject_vm ThoughtEvent recall content mode")
+        recalled[~selected] = 0.0
+        accounting.recall_calls += 1
+        accounting.requested_rows += count
+        eligible_count = int(np.count_nonzero(eligible_mask))
+        accounting.candidate_slots_scanned += eligible_count * self.capacity
+        accounting.selected_events += int(np.count_nonzero(selected))
+        accounting.read_coordinates += int(np.count_nonzero(selected)) * self.token_width
+        accounting.counted_search_cost_units += eligible_count * self.capacity * int(recall_cfg.search_per_slot_cost_units)
+        accounting.counted_read_cost_units += int(np.count_nonzero(selected)) * (int(recall_cfg.read_base_cost_units) + self.token_width * int(recall_cfg.read_per_coordinate_cost_units))
+        accounting.last_recall_tick = now
+        return SubjectVMThoughtEventRecallSelectionBatch(
+            tick=now, rows=normalized.copy(), selected=selected, event_ids=event_ids,
+            event_ticks=event_ticks, raw_tokens=raw_tokens, recalled_tokens=recalled, content_mode=mode
+        )
+
     def latest_slot(self, row: int) -> int | None:
         normalized = self._rows(np.asarray([row], dtype=np.int32))
         valid = np.flatnonzero(self.event_valid[int(normalized[0])])
@@ -590,7 +718,11 @@ class SubjectVMThoughtEventArena:
                 raise ValueError("subject_vm ThoughtEvent weight padding is non-zero")
             if np.any(~np.isfinite(self.parent_weight[row, slot, :count])):
                 raise ValueError("subject_vm ThoughtEvent parent weight is non-finite")
+        if np.any(~np.isfinite(self.address_key)):
+            raise ValueError("subject_vm ThoughtEvent address key is non-finite")
         invalid = ~valid
+        if np.any(self.address_key[invalid] != 0.0):
+            raise ValueError("invalid subject_vm ThoughtEvent retained address key")
         if np.any(self.event_id[invalid] != 0):
             raise ValueError("invalid subject_vm ThoughtEvent retained identity")
         expected_counts = valid.sum(axis=1, dtype=np.uint32)
@@ -604,6 +736,7 @@ class SubjectVMThoughtEventArena:
             "entity_capacity": self.entity_capacity,
             "capacity_per_subject": self.capacity,
             "token_width": self.token_width,
+            "address_width": self.address_width,
             "max_parent_count": self.max_parent_count,
             "retention_ticks": self.retention_ticks,
             "arrays": {
@@ -618,7 +751,8 @@ class SubjectVMThoughtEventArena:
         entity_capacity: int,
         payload: dict[str, Any],
     ) -> "SubjectVMThoughtEventArena":
-        if payload.get("schema") != THOUGHT_EVENT_ARENA_SCHEMA:
+        schema = payload.get("schema")
+        if schema not in {THOUGHT_EVENT_ARENA_SCHEMA, THOUGHT_EVENT_ARENA_SCHEMA_V1}:
             raise ValueError("unsupported subject_vm ThoughtEvent arena schema")
         result = cls(cfg, entity_capacity)
         expected = (
@@ -637,11 +771,17 @@ class SubjectVMThoughtEventArena:
         )
         if actual != expected:
             raise ValueError("subject_vm ThoughtEvent checkpoint capacity mismatch")
+        if schema == THOUGHT_EVENT_ARENA_SCHEMA and int(
+            payload.get("address_width", -1)
+        ) != result.address_width:
+            raise ValueError("subject_vm ThoughtEvent checkpoint address width mismatch")
         arrays = payload.get("arrays")
         if not isinstance(arrays, dict):
             raise ValueError("subject_vm ThoughtEvent checkpoint arrays are missing")
         for name in result.snapshot_array_names():
             if name not in arrays:
+                if name == "address_key" and schema == THOUGHT_EVENT_ARENA_SCHEMA_V1:
+                    continue
                 raise ValueError(
                     f"subject_vm ThoughtEvent checkpoint is missing array {name}"
                 )
@@ -665,6 +805,7 @@ class SubjectVMThoughtEventArena:
             "schema": THOUGHT_EVENT_ARENA_SCHEMA,
             "capacity_per_subject": self.capacity,
             "token_width": self.token_width,
+            "address_width": self.address_width,
             "max_parent_count": self.max_parent_count,
             "retention_ticks": self.retention_ticks,
             "allocated_nbytes": self.allocated_nbytes(),
@@ -682,6 +823,7 @@ class SubjectVMThoughtEventArena:
 
 __all__ = [
     "THOUGHT_EVENT_ARENA_SCHEMA",
+    "THOUGHT_EVENT_ARENA_SCHEMA_V1",
     "SubjectVMThoughtEventAccounting",
     "SubjectVMThoughtEventAppendBatch",
     "SubjectVMThoughtEventArena",
