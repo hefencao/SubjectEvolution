@@ -179,6 +179,8 @@ def execute_activation(
     feedback_values: np.ndarray | None = None,
     feedback_event_ids: np.ndarray | None = None,
     feedback_event_ticks: np.ndarray | None = None,
+    recalled_prediction_error_event_ids: np.ndarray | None = None,
+    recalled_prediction_error_event_ticks: np.ndarray | None = None,
 ) -> SubjectVMActivationResult:
     """Execute bounded activation and optional graph-defined token readout."""
     normalized_rows = storage._rows(rows)
@@ -242,6 +244,33 @@ def execute_activation(
         ):
             raise ValueError(
                 "subject_vm missing objective feedback event requires zero objective content"
+            )
+
+    if recalled_prediction_error_event_ids is None:
+        recalled_error_ids = np.zeros(normalized_rows.size, dtype=np.uint64)
+        recalled_error_ticks = np.full(normalized_rows.size, -1, dtype=np.int64)
+    else:
+        recalled_error_ids = np.asarray(
+            recalled_prediction_error_event_ids, dtype=np.uint64
+        )
+        recalled_error_ticks = np.asarray(
+            recalled_prediction_error_event_ticks, dtype=np.int64
+        )
+        if (
+            recalled_error_ids.shape != (normalized_rows.size,)
+            or recalled_error_ticks.shape != (normalized_rows.size,)
+        ):
+            raise ValueError(
+                "recalled prediction error event identity batch shape mismatch"
+            )
+        selected_recalled_error = recalled_error_ids != 0
+        if np.any(recalled_error_ticks[selected_recalled_error] >= int(tick)):
+            raise ValueError(
+                "recalled prediction error event must predate activation tick"
+            )
+        if np.any(recalled_error_ticks[~selected_recalled_error] != -1):
+            raise ValueError(
+                "missing recalled prediction error requires tick=-1"
             )
 
     if normalized_rows.size and np.any(~storage.occupied[normalized_rows]):
@@ -390,6 +419,8 @@ def execute_activation(
                         "recall_content_mode": recall_mode,
                         "feedback_event_id": int(feedback_ids[batch_index]),
                         "feedback_event_tick": int(feedback_ticks[batch_index]),
+                        "recalled_prediction_error_event_id": int(recalled_error_ids[batch_index]),
+                        "recalled_prediction_error_event_tick": int(recalled_error_ticks[batch_index]),
                         "temporary_write_lineage": list(lineage_by_row.get(int(row), [])),
                         "node_activations": [],
                         "edge_transmissions": [],
@@ -681,6 +712,8 @@ def execute_activation(
                     "recall_content_mode": recall_mode,
                     "feedback_event_id": int(feedback_ids[batch_index]),
                     "feedback_event_tick": int(feedback_ticks[batch_index]),
+                    "recalled_prediction_error_event_id": int(recalled_error_ids[batch_index]),
+                    "recalled_prediction_error_event_tick": int(recalled_error_ticks[batch_index]),
                     "temporary_write_lineage": list(lineage_by_row.get(int(row), [])),
                     "node_activations": node_records,
                     "edge_transmissions": edge_records,

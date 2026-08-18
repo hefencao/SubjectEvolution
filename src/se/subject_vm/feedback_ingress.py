@@ -25,6 +25,8 @@ from .config import (
     subject_vm_feedback_event_width,
     subject_vm_prediction_error_feedback_start,
     subject_vm_prediction_error_ingress_enabled,
+    subject_vm_recalled_prediction_error_feedback_start,
+    subject_vm_recalled_prediction_error_ingress_enabled,
 )
 from .modulation import objective_fact_vector
 from .trace import SubjectVMObjectiveEventBatch
@@ -61,6 +63,14 @@ class _PredictionErrorObservation(Protocol):
     error_values: np.ndarray
 
 
+class _RecalledPredictionEvidenceObservation(Protocol):
+    rows: np.ndarray
+    requested_event_ids: np.ndarray
+    available: np.ndarray
+    event_ticks: np.ndarray
+    error_values: np.ndarray
+
+
 @dataclass(frozen=True)
 class SubjectVMFeedbackIngressBatch:
     """One-step feedback values aligned to an activation row batch."""
@@ -72,6 +82,9 @@ class SubjectVMFeedbackIngressBatch:
     event_ticks: np.ndarray
     action_ids: np.ndarray
     prediction_error_selected: np.ndarray
+    recalled_prediction_error_selected: np.ndarray
+    recalled_prediction_error_event_ids: np.ndarray
+    recalled_prediction_error_event_ticks: np.ndarray
     values: np.ndarray
 
 
@@ -104,6 +117,7 @@ class SubjectVMFeedbackIngressAccounting:
     activated_rows: int = 0
     selected_feedback_rows: int = 0
     selected_prediction_error_rows: int = 0
+    selected_recalled_prediction_error_rows: int = 0
     active_path_units: int = 0
     counted_cost_units: int = 0
     physical_energy: float = 0.0
@@ -122,6 +136,9 @@ class SubjectVMFeedbackIngressAccounting:
         self.activated_rows += int(feedback.rows.size)
         self.selected_feedback_rows += int(np.count_nonzero(feedback.selected))
         self.selected_prediction_error_rows += int(np.count_nonzero(feedback.prediction_error_selected))
+        self.selected_recalled_prediction_error_rows += int(
+            np.count_nonzero(feedback.recalled_prediction_error_selected)
+        )
         self.active_path_units += cost.total_active_paths
         self.counted_cost_units += cost.total_counted_cost_units
         self.physical_energy += cost.total_physical_energy
@@ -215,6 +232,7 @@ def read_latest_objective_feedback(
     interaction_reception: _InteractionReceptionBatch | None = None,
     knowledge_response: _KnowledgeResponseObservation | None = None,
     prediction_error: _PredictionErrorObservation | None = None,
+    recalled_prediction_evidence: _RecalledPredictionEvidenceObservation | None = None,
 ) -> SubjectVMFeedbackIngressBatch:
     """Read the latest settled event only when it strictly predates activation."""
     normalized = storage._rows(rows)
@@ -227,6 +245,9 @@ def read_latest_objective_feedback(
     event_ticks = np.full(count, -1, dtype=np.int64)
     action_ids = np.full(count, -1, dtype=np.int16)
     prediction_error_selected = np.zeros(count, dtype=bool)
+    recalled_prediction_error_selected = np.zeros(count, dtype=bool)
+    recalled_prediction_error_event_ids = np.zeros(count, dtype=np.uint64)
+    recalled_prediction_error_event_ticks = np.full(count, -1, dtype=np.int64)
     feedback_width = subject_vm_feedback_event_width(storage.cfg.feedback_ingress)
     values = np.zeros((count, feedback_width), dtype=np.float32)
 
@@ -418,6 +439,49 @@ def read_latest_objective_feedback(
             ).astype(np.float32)
             prediction_error_selected[index] = True
 
+    if subject_vm_recalled_prediction_error_ingress_enabled(storage.cfg.feedback_ingress):
+        if recalled_prediction_evidence is None:
+            raise ValueError(
+                "recalled prediction error ingress requires Shared Recall prediction evidence"
+            )
+        evidence_rows = np.asarray(recalled_prediction_evidence.rows, dtype=np.int32)
+        requested_event_ids = np.asarray(
+            recalled_prediction_evidence.requested_event_ids, dtype=np.uint64
+        )
+        evidence_available = np.asarray(recalled_prediction_evidence.available, dtype=bool)
+        evidence_ticks = np.asarray(recalled_prediction_evidence.event_ticks, dtype=np.int64)
+        evidence_errors = np.asarray(recalled_prediction_evidence.error_values, dtype=np.float32)
+        if (
+            evidence_rows.shape != normalized.shape
+            or not np.array_equal(evidence_rows, normalized)
+            or requested_event_ids.shape != (count,)
+            or evidence_available.shape != (count,)
+            or evidence_ticks.shape != (count,)
+            or evidence_errors.shape != (count, SUBJECT_VM_MODULATION_FACT_WIDTH)
+        ):
+            raise ValueError("recalled prediction error evidence shape/row mismatch")
+        if np.any(~np.isfinite(evidence_errors)):
+            raise ValueError("recalled prediction error values must be finite")
+        if np.any(evidence_available & (requested_event_ids == 0)):
+            raise ValueError("available recalled prediction error requires event identity")
+        if np.any(evidence_available & (evidence_ticks < 0)):
+            raise ValueError("available recalled prediction error requires event tick")
+        if np.any(evidence_available & (evidence_ticks >= int(tick))):
+            raise ValueError("recalled prediction error event must predate activation tick")
+        error_start = subject_vm_recalled_prediction_error_feedback_start(
+            storage.cfg.feedback_ingress
+        )
+        error_stop = error_start + SUBJECT_VM_MODULATION_FACT_WIDTH
+        error_clip = float(storage.cfg.feedback_ingress.recalled_prediction_error_clip)
+        for index in np.flatnonzero(evidence_available).tolist():
+            values[index, error_start:error_stop] = np.clip(
+                evidence_errors[index], -error_clip, error_clip
+            ).astype(np.float32)
+            selected[index] = True
+            recalled_prediction_error_selected[index] = True
+            recalled_prediction_error_event_ids[index] = requested_event_ids[index]
+            recalled_prediction_error_event_ticks[index] = evidence_ticks[index]
+
     return SubjectVMFeedbackIngressBatch(
         tick=int(tick),
         rows=normalized.copy(),
@@ -426,6 +490,9 @@ def read_latest_objective_feedback(
         event_ticks=event_ticks,
         action_ids=action_ids,
         prediction_error_selected=prediction_error_selected,
+        recalled_prediction_error_selected=recalled_prediction_error_selected,
+        recalled_prediction_error_event_ids=recalled_prediction_error_event_ids,
+        recalled_prediction_error_event_ticks=recalled_prediction_error_event_ticks,
         values=values,
     )
 

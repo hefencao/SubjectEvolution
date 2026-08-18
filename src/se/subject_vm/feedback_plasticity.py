@@ -27,6 +27,8 @@ from .config import (
     SUBJECT_VM_MODULATION_FACT_WIDTH,
     subject_vm_prediction_error_feedback_start,
     subject_vm_prediction_error_ingress_enabled,
+    subject_vm_recalled_prediction_error_feedback_start,
+    subject_vm_recalled_prediction_error_ingress_enabled,
 )
 from .storage import LOCAL_ELIGIBILITY_FLAG, SubjectVMStorage
 
@@ -118,6 +120,17 @@ def _fact_causal_modulation_nodes(
         neutral_ports |= (
             (feedback_ports >= error_start)
             & (feedback_ports < error_start + SUBJECT_VM_MODULATION_FACT_WIDTH)
+        )
+    if subject_vm_recalled_prediction_error_ingress_enabled(storage.cfg.feedback_ingress):
+        recalled_error_start = subject_vm_recalled_prediction_error_feedback_start(
+            storage.cfg.feedback_ingress
+        )
+        neutral_ports |= (
+            (feedback_ports >= recalled_error_start)
+            & (
+                feedback_ports
+                < recalled_error_start + SUBJECT_VM_MODULATION_FACT_WIDTH
+            )
         )
     seeds = np.flatnonzero(expressed & neutral_ports)
     for node in seeds.tolist():
