@@ -39,6 +39,9 @@ _ISOLATED_TEST_FILES = frozenset({
     "test_exact_patch_replay_guards.py",
     "test_exact_patch_replay_recovery.py",
     "test_exact_patch_replay_contract.py",
+    # Git bundle/restore scenarios are bounded alone so they do not inherit
+    # time already spent by an unrelated mixed core batch.
+    "test_promotion_handoff.py",
 })
 
 
