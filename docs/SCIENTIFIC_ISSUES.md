@@ -97,3 +97,7 @@ Diagnostic 512-entity ordinary-tick smoke 在保持 ordinary sampler 的情况�
 ### PRED-OW0 development 结论
 
 frozen target `27969185…` 的 fresh `69801..69804` 为 4/4，raw-only independent assessor 同样 4/4。由此，**B_owner_missing 可在“production commitment wiring”这一有界层级关闭**：existing owner 足以让 final ordinary Action 与 ordinary one-step Objective-Fact 进入 Action-conditioned binding 学习；paired write-cut 对 same-tick Action/fact/world 无影响。A_signal_exposure 只能部分关闭——所有 Actions 都有一跳 fact 暴露，但 movement 等 Action 的有效资源后果可能是 delayed。C_value 与 D_selection 继续开放：本 panel immediate resource0 仅 HARVEST 非零，因此不能把冻结 SG-57 resource0 sign 自动外推为其他坐标/延迟 consequences 的 general value，也没有测试增加有效经验或 selection pressure。下一步必须 state-first 比较“延长有效经验/复用既有 prediction-value-policy loops”与“真正缺失 substrate”，不得因 dilution 直接新建 selector/Q/threshold/network。
+
+## PRED-OE0：existing predictor 是否只是“接通但未被普通经验真正训练”
+
+state-first cross-evidence audit 表明 delayed credit substrate、bounded multi-fact readout、controlled context-conditioned ordinary learning 均已有历史资格；继续新增这些 owner 会重复实验。真正未闭合的是 PRED-SV1 的 synthetic ObjectiveEvent prediction learning 与 PRED-OW0 production commitment/settlement wiring 之间的连续 ordinary-world integration。PRED-OE0 因此保持 prediction 对 policy 只读，使用 paired binding-write cut 隔离学习本身；若 fresh seeds 的 target consequence exposure 不足则判 `INCONCLUSIVE_EFFECTIVE_EXPOSURE`，不能通过新增 mask/selector 或调门槛补救。阳性也不资格 general value、delayed multi-step value 或 whole-policy optimization。

@@ -1,7 +1,7 @@
 {
   "format_version": 1,
   "project": "SubjectEvolution",
-  "state_epoch_source_head": "f96d400cc7c2bcd6080efa203d0750090a5769f7",
+  "state_epoch_source_head": "b584aad22d0c0a45e45daba629f518c7c5cf4dcd",
   "authority_order": [
     "state/governance_manifest.json",
     "state/capability_registry.json",
@@ -26,14 +26,14 @@
     "state/decision_ledger.json",
     "state/evidence_ledger.json"
   ],
-  "active_research_line": "PRED-OW0-ORDINARY-WORLD-PREDICTION-WIRING",
+  "active_research_line": "PRED-OE0-ORDINARY-EXPERIENCE-PREDICTION-LEARNING",
   "active_task": {
-    "id": "PRED-OW0",
+    "id": "PRED-OE0",
     "type": "DEVELOPMENT_COMPONENT",
-    "status": "COMPLETE_DEVELOPMENT_SUPPORTED",
-    "purpose": "PRED-OW0 bounded production route closed; next state-first review must distinguish delayed/effective exposure, bounded resource0 value semantics and selection pressure before any new owner."
+    "status": "DESIGN_IMPLEMENTED_NOT_RUN",
+    "purpose": "Test the nonredundant integration gap: whether repeated continuous ordinary Simulation experience trains the already-existing Action-conditioned predictor through the PRED-OW0 production route, before any broader value/selection owner is considered."
   },
-  "active_experiment_id": "PRED-OW0",
+  "active_experiment_id": "PRED-OE0",
   "next_experiment_ids": [],
   "hard_blocks": [
     "TOPO-T0"

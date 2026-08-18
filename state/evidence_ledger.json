@@ -947,6 +947,28 @@
         "docs/results/PRED_OW0_ORDINARY_WORLD_PREDICTION_WIRING_DEVELOPMENT.md"
       ],
       "result": "Target 27969185 / fresh seeds 69801..69804: 4/4 development records and 4/4 raw-only independent assessment all-gates. 2048 rows; all eight ordinary Actions sampled in every seed, commitment Action exact, settlement complete, own-Action-only binding writes, binding-cut exact-zero, paired Actions/facts/world exact. Immediate resource0 appears only on HARVEST (299 rows)."
+    },
+    {
+      "id": "EVID-PRED-OE0-STATE-FIRST-AUDIT",
+      "experiment_id": "PRED-OE0",
+      "class": "DESIGN_AUDIT",
+      "artifacts": [
+        "studies/d1z_subject_vm_prediction_ordinary_experience_poe0_v1/owner_audit.json",
+        "docs/迭代/v0.193_PRED_OE0_普通连续经验预测学习.md"
+      ],
+      "result": "Cross-evidence audit: SG-11G0/SG-30 already qualify controlled delayed credit; SG-14 bounded multi-fact interpretation; SG-18 controlled context-conditioned ordinary HARVEST/REPRODUCE learning; PRED-SV1 synthetic Action-effect prediction learning; PRED-OW0 production wiring. Remaining nonredundant gap is repeated ordinary production prediction learning, not a new owner."
+    },
+    {
+      "id": "EVID-PRED-OE0-IMPLEMENTATION",
+      "experiment_id": "PRED-OE0",
+      "class": "IMPLEMENTATION",
+      "artifacts": [
+        "src/se/experiments/subject_vm_prediction_ordinary_experience_poe0.py",
+        "tests/test_subject_vm_prediction_ordinary_experience.py",
+        "studies/d1z_subject_vm_prediction_ordinary_experience_poe0_v1/run_development.py",
+        "studies/d1z_subject_vm_prediction_ordinary_experience_poe0_v1/independent_assessment.py"
+      ],
+      "result": "Study-only repeated ordinary-experience composition implemented; focused prediction suite 20/20. Diagnostic 69901..69904 supports all frozen gates; 699xx excluded from formal evidence. No shared runtime/config/storage/checkpoint/policy/environment owner changed."
     }
   ]
 }
