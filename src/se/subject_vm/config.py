@@ -58,6 +58,9 @@ SUBJECT_VM_THOUGHT_EVENT_SCHEMA = "unified-thought-event-arena-t1-v1"
 SUBJECT_VM_THOUGHT_EVENT_RECALL_DISABLED_SCHEMA = "disabled"
 SUBJECT_VM_THOUGHT_EVENT_RECALL_SCHEMA = "single-latest-prior-thought-event-recall-v1"
 SUBJECT_VM_THOUGHT_EVENT_RECALL_FACT_ADDRESSED_SCHEMA = "single-fact-addressed-prior-thought-event-recall-v1"
+SUBJECT_VM_THOUGHT_EVENT_RECALL_FACT_ADDRESSED_MULTI_INGRESS_SCHEMA = (
+    "bounded-multi-coordinate-fact-addressed-prior-thought-event-recall-v1"
+)
 SUBJECT_VM_RECALL_STRUCTURE_EVOLUTION_DISABLED_SCHEMA = "disabled"
 SUBJECT_VM_RECALL_STRUCTURE_EVOLUTION_SCHEMA = "bounded-heritable-recall-structure-v1"
 SUBJECT_VM_RECALL_STRUCTURE_COST_DISABLED_SCHEMA = "disabled"
@@ -2083,16 +2086,28 @@ def _validate_thought_event_recall(
     if cfg.schema not in {
         SUBJECT_VM_THOUGHT_EVENT_RECALL_SCHEMA,
         SUBJECT_VM_THOUGHT_EVENT_RECALL_FACT_ADDRESSED_SCHEMA,
+        SUBJECT_VM_THOUGHT_EVENT_RECALL_FACT_ADDRESSED_MULTI_INGRESS_SCHEMA,
     } or not cfg.enabled:
         raise ValueError(
-            "enabled subject_vm thought_event recall requires an approved T3 schema"
+            "enabled subject_vm thought_event recall requires an approved recall schema"
         )
     if cfg.content_mode not in SUBJECT_VM_THOUGHT_EVENT_RECALL_CONTENT_MODES:
         raise ValueError("subject_vm thought_event recall content_mode is unsupported")
     if cfg.min_age_ticks != 1:
-        raise ValueError("T3 thought_event recall min_age_ticks is frozen at 1")
-    if cfg.max_ingress_paths != 1:
-        raise ValueError("T3 thought_event recall supports exactly one ingress path")
+        raise ValueError("subject_vm thought_event recall min_age_ticks is frozen at 1")
+    if cfg.schema in {
+        SUBJECT_VM_THOUGHT_EVENT_RECALL_SCHEMA,
+        SUBJECT_VM_THOUGHT_EVENT_RECALL_FACT_ADDRESSED_SCHEMA,
+    }:
+        if cfg.max_ingress_paths != 1:
+            raise ValueError("legacy T3/PRED-CTX0 recall supports exactly one ingress path")
+    else:
+        maximum = min(16, int(trace.token_width))
+        if not 2 <= int(cfg.max_ingress_paths) <= maximum:
+            raise ValueError(
+                "bounded multi-coordinate recall max_ingress_paths must be in "
+                f"[2, {maximum}]"
+            )
     if thought_event.max_parent_count < 1:
         raise ValueError("thought_event recall requires parent DAG capacity")
     if trace.token_width <= 0:
@@ -3807,6 +3822,7 @@ __all__ = [
     "SUBJECT_VM_THOUGHT_EVENT_RECALL_DISABLED_SCHEMA",
     "SUBJECT_VM_THOUGHT_EVENT_RECALL_SCHEMA",
     "SUBJECT_VM_THOUGHT_EVENT_RECALL_FACT_ADDRESSED_SCHEMA",
+    "SUBJECT_VM_THOUGHT_EVENT_RECALL_FACT_ADDRESSED_MULTI_INGRESS_SCHEMA",
     "SUBJECT_VM_RECALL_STRUCTURE_EVOLUTION_DISABLED_SCHEMA",
     "SUBJECT_VM_RECALL_STRUCTURE_EVOLUTION_SCHEMA",
     "SUBJECT_VM_RECALL_STRUCTURE_COST_DISABLED_SCHEMA",

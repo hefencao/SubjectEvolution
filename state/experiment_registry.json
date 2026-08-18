@@ -1,7 +1,9 @@
 {
   "format_version": 1,
-  "active_experiment_id": "PRED-CTX0",
-  "next_experiment_ids": [],
+  "active_experiment_id": "PRED-RBW0",
+  "next_experiment_ids": [
+    "PRED-RBW0"
+  ],
   "experiments": [
     {
       "id": "SG-55",
@@ -1397,6 +1399,65 @@
       "preregistration_source_commit": "54295925b01c3c1aefcaf30ae84cb2c0e58e8b69",
       "next_experiment_ids": [],
       "result_summary": "Fresh 70401..70404 are 4/4 supported: 64/64 rows current-fact-address older matching strict-prior ThoughtEvent over newer distractor; exact current input + selected memory appear in one live activation; intact active ingress 64, address-cut selection/active ingress 0 while route structure remains configured; legacy latest-prior still picks distractor; independent raw-only assessor all-gates."
+    },
+    {
+      "id": "PRED-RBW0",
+      "status": "DESIGN_IMPLEMENTED_NOT_RUN",
+      "evidence_class": "IMPLEMENTATION",
+      "source_doc": "docs/迭代/v0.193_PRED_RBW0_ThoughtEvent多坐标召回读取带宽.md",
+      "purpose": "Qualify only the missing bounded multi-coordinate live ingress from one already-selected strict-prior ThoughtEvent token. Preserve old single-path schemas and one shared ThoughtEvent memory owner.",
+      "stop_conditions": [
+        "Stop if multi-coordinate recall requires a second memory owner, branch-local recall network, semantic goal/desire ports, reward/value/Q/planner or topology owner.",
+        "Stop if the route changes legacy single-latest-prior or single-fact-addressed schema behavior/config validity.",
+        "Stop if the route requires selecting or merging multiple historical ThoughtEvents; PRED-RBW0 is one-history/multi-coordinate only.",
+        "Stop if preserving lineage requires fabricating a scalar cognitive aggregate from multiple signed recall gates.",
+        "Do not infer long-horizon prediction, deep solver, relation/value semantics, whole-policy optimization or TOPO-T0."
+      ],
+      "support_conditions": [
+        "One selected strict-prior ThoughtEvent with at least four independent token coordinates drives four distinct declared recall ingress paths in one live activation.",
+        "A one-coordinate read control exposes only its declared coordinate from the exact same selected event/token.",
+        "A multi-ingress cut preserves selection/event identity while actual recall ingress is zero.",
+        "Contribution trace reconstructs per-path port/value/gate/contribution and legacy single-path regressions remain exact."
+      ],
+      "discriminates_explanations": [
+        "HYP-PREDRBW0-A-READ-EXPOSURE",
+        "HYP-PREDRBW0-B-ROUTE",
+        "HYP-PREDRBW0-C-VALUE",
+        "HYP-PREDRBW0-D-SELECTION",
+        "HYP-PREDRBW0-E-IDENTIFIABILITY"
+      ],
+      "new_mechanism": true,
+      "mechanism_admission": {
+        "mechanism_kind": "route",
+        "unexplained_observation_evidence_ids": [
+          "EVID-PRED-RBW0-OWNER-AUDIT"
+        ],
+        "existing_mechanisms_inadequate_reason": "PRED-CTX0 can select a relevant strict-prior ThoughtEvent before live activation, but legacy config/storage/runtime contracts cap forward recall at one ingress path. ThoughtEvent already stores the full token and activation already supports per-node recall ports; the missing capability is bounded read bandwidth from the selected token, not a new memory owner."
+      },
+      "resource_policy": {
+        "parallel_workers_required": true,
+        "required_worker_flags": [
+          "--max-workers"
+        ]
+      },
+      "evidence_ids": [
+        "EVID-PRED-RBW0-OWNER-AUDIT",
+        "EVID-PRED-RBW0-IMPLEMENTATION"
+      ],
+      "stop_first_enforced": true,
+      "formal_evidence": false,
+      "implementation_note": "Default-off bounded multi-coordinate fact-addressed recall schema implemented; legacy schemas remain single-path. Target not frozen and no development seed authorized yet.",
+      "next_experiment_ids": [
+        "PRED-RBW0"
+      ],
+      "runbook": "studies/d1z_subject_vm_prediction_recall_read_bandwidth_prbw0_v1/LOCAL_RUN_COMMANDS.md",
+      "diagnostic_seed_family_excluded": "705xx",
+      "development_seeds": [
+        70601,
+        70602,
+        70603,
+        70604
+      ]
     }
   ]
 }

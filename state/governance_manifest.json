@@ -26,15 +26,17 @@
     "state/decision_ledger.json",
     "state/evidence_ledger.json"
   ],
-  "active_research_line": "PRED-CTX0-PREDICTION-CONTEXT-INGRESS",
+  "active_research_line": "PRED-RBW0-DEEP-PREDICTION-RECALL-READ-BANDWIDTH",
   "active_task": {
-    "id": "PRED-CTX0",
+    "id": "PRED-RBW0",
     "type": "DEVELOPMENT_COMPONENT",
-    "status": "COMPLETE_DEVELOPMENT_SUPPORTED",
-    "purpose": "PRED-CTX0 bounded same-tick current-fact-addressed strict-prior ThoughtEvent recall is development-supported; next is state-first review of related-entity fact exposure and consequence Fact Adapter before any long-tick prediction or relation-substrate mechanism."
+    "status": "DESIGN_IMPLEMENTED_NOT_RUN",
+    "purpose": "Qualify only bounded multi-coordinate read bandwidth from one already-selected strict-prior ThoughtEvent into one live Subject Graph activation; keep Goal/desire latent in existing ThoughtEvent state and preserve one shared memory owner."
   },
-  "active_experiment_id": "PRED-CTX0",
-  "next_experiment_ids": [],
+  "active_experiment_id": "PRED-RBW0",
+  "next_experiment_ids": [
+    "PRED-RBW0"
+  ],
   "hard_blocks": [
     "TOPO-T0"
   ],
