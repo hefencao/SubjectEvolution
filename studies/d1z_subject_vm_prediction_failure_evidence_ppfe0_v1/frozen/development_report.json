@@ -1,0 +1,21 @@
+{
+  "schema": "se-subject-vm-pred-pfe0-development-report-v1",
+  "stage": "PRED-PFE0",
+  "target_sha256": "72a41c54d0e7ebaa446ef7bca283b11b67e32fafbaa5d18e2ef48ad1de9bbcf7",
+  "source_count": 4,
+  "supported_source_count": 4,
+  "all_supported": true,
+  "statuses": {
+    "71001": "SUPPORTED",
+    "71002": "SUPPORTED",
+    "71003": "SUPPORTED",
+    "71004": "SUPPORTED"
+  },
+  "record_sha256": {
+    "71001": "f897a11e086dcfcaa45d2900929787c4dec13c0db97293803f5e30d4695abdba",
+    "71002": "438ec9bb56c1df239c5ab8dcadb71e0e583a789807fc1487e1f81fd0d7a39edb",
+    "71003": "b55f472e35a765fb5e4c67b28b8c2a5dda1a7edb19a54f17ceb29586d35d7fa3",
+    "71004": "de3166929cd33ba8ea83cd1f36379db4281bd94d8ac09772dc1b9e4542491c4d"
+  },
+  "claim_boundary": "bounded historical prediction-failure evidence join on an already-selected Shared ThoughtEvent/trace event identity; not automatic query generation, recursive solver, value or long-horizon qualification"
+}
