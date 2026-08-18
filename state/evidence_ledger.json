@@ -1037,6 +1037,28 @@
         "docs/results/PRED_CTX0_FACT_ADDRESSED_RECALL_IMPLEMENTATION.md"
       ],
       "result": "Opt-in current-fact-addressed strict-prior ThoughtEvent recall implemented without a second graph pass. Retained ThoughtEvents carry optional 16D normalized pre-action address keys; current input selects by bounded cosine before the same live activation. Legacy latest-prior remains unchanged; arena v2 restores legacy v1 with zero address keys. Focused T1/T3/T9/T12 + PRED-CTX0 regression 22/22 passed."
+    },
+    {
+      "id": "EVID-PRED-CTX0-PREREG-SOURCE",
+      "experiment_id": "PRED-CTX0",
+      "class": "PREREGISTRATION_SOURCE",
+      "artifacts": [
+        "src/se/experiments/subject_vm_prediction_context_fact_addressed_recall.py",
+        "studies/d1z_subject_vm_prediction_context_fact_addressed_recall_pctx0_v1/run_development.py",
+        "studies/d1z_subject_vm_prediction_context_fact_addressed_recall_pctx0_v1/independent_assessment.py",
+        "docs/迭代/v0.193_PRED_CTX0_当前事实寻址同tick记忆召回.md"
+      ],
+      "result": "Authoritative preregistration source 54295925b01c3c1aefcaf30ae84cb2c0e58e8b69; target payload and source doc satisfy exact G004 canonical stop-first order. Diagnostic 703xx excluded."
+    },
+    {
+      "id": "EVID-PRED-CTX0-PREREGISTRATION",
+      "experiment_id": "PRED-CTX0",
+      "class": "PREREGISTRATION",
+      "artifacts": [
+        "studies/d1z_subject_vm_prediction_context_fact_addressed_recall_pctx0_v1/target.json",
+        "studies/d1z_subject_vm_prediction_context_fact_addressed_recall_pctx0_v1/LOCAL_RUN_COMMANDS.md"
+      ],
+      "result": "Canonical target d274f4765ee6e0fe36abdfe8dfbca2f2745b953e92b713a3a9472bab1503f802 freezes 14 source identities, diagnostic exclusion 703xx, fresh seeds 70401..70404, 16-row older-match/newer-distractor mechanism fixture, strict-prior/same-live-activation/address-cut/legacy observer gates before development."
     }
   ]
 }

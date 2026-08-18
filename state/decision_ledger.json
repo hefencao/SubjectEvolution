@@ -807,6 +807,15 @@
       "evidence_ids": [
         "EVID-PRED-CTX0-IMPLEMENTATION"
       ]
+    },
+    {
+      "id": "DEC-PRED-CTX0-TARGET-FREEZE",
+      "status": "FROZEN_TARGET_NOT_RUN",
+      "decision": "Freeze PRED-CTX0 canonical target d274f4765ee6e0fe36abdfe8dfbca2f2745b953e92b713a3a9472bab1503f802 from authoritative preregistration source commit 54295925b01c3c1aefcaf30ae84cb2c0e58e8b69. Fresh development seeds 70401..70404 are authorized only after this target-freeze commit; entire 703xx family remains diagnostic-only.",
+      "evidence_ids": [
+        "EVID-PRED-CTX0-PREREG-SOURCE",
+        "EVID-PRED-CTX0-PREREGISTRATION"
+      ]
     }
   ]
 }

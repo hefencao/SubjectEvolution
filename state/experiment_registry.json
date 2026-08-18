@@ -1,9 +1,7 @@
 {
   "format_version": 1,
-  "active_experiment_id": "PRED-OE0",
-  "next_experiment_ids": [
-    "PRED-CTX0"
-  ],
+  "active_experiment_id": "PRED-CTX0",
+  "next_experiment_ids": [],
   "experiments": [
     {
       "id": "SG-55",
@@ -1341,7 +1339,7 @@
     },
     {
       "id": "PRED-CTX0",
-      "status": "PREREGISTRATION_SOURCE_READY",
+      "status": "PREREGISTERED_NOT_RUN",
       "evidence_class": "DEVELOPMENT",
       "source_doc": "docs/迭代/v0.193_PRED_CTX0_当前事实寻址同tick记忆召回.md",
       "purpose": "Add only the missing current-fact-addressed strict-prior ThoughtEvent recall route before live graph activation, reusing existing current-input adapter, ThoughtEvent memory and recall ingress without a second cognitive network or raw-tick history buffer.",
@@ -1373,16 +1371,18 @@
         "existing_mechanisms_inadequate_reason": "T3 live recall is already same-tick but select_latest_prior() explicitly has no current-fact query; the existing cosine association primitive consumes a graph-produced current token only after activation, so existing call routes cannot perform current-fact-addressed strict-prior recall before the same live graph activation."
       },
       "resource_policy": {
-        "parallel_workers_required": false,
-        "required_worker_flags": []
+        "parallel_workers_required": true,
+        "required_worker_flags": [
+          "--max-workers"
+        ]
       },
       "evidence_ids": [
         "EVID-PRED-CTX0-OWNER-AUDIT",
         "EVID-PRED-CTX0-IMPLEMENTATION"
       ],
-      "stop_first_enforced": false,
+      "stop_first_enforced": true,
       "formal_evidence": false,
-      "implementation_note": "Default-disabled current-fact-addressed strict-prior ThoughtEvent route implemented and mechanism-diagnostic 70301..70304 is 4/4 supported. Diagnostic family 703xx is excluded; fresh 70401..70404 remain unauthorized until target freeze.",
+      "implementation_note": "Target frozen after canonical G004 stop-first source headings. Diagnostic 703xx excluded. Fresh 70401..70404 authorized only after target-freeze commit; route remains default-disabled and claim is same-tick memory addressing only.",
       "runbook": "studies/d1z_subject_vm_prediction_context_fact_addressed_recall_pctx0_v1/LOCAL_RUN_COMMANDS.md",
       "development_seeds": [
         70401,
@@ -1390,7 +1390,11 @@
         70403,
         70404
       ],
-      "diagnostic_seed_family_excluded": "703xx"
+      "diagnostic_seed_family_excluded": "703xx",
+      "target_path": "studies/d1z_subject_vm_prediction_context_fact_addressed_recall_pctx0_v1/target.json",
+      "target_identity": "d274f4765ee6e0fe36abdfe8dfbca2f2745b953e92b713a3a9472bab1503f802",
+      "preregistration_source_commit": "54295925b01c3c1aefcaf30ae84cb2c0e58e8b69",
+      "next_experiment_ids": []
     }
   ]
 }
