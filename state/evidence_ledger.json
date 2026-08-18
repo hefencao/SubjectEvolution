@@ -1009,6 +1009,21 @@
         "docs/results/PRED_OE0_ORDINARY_EXPERIENCE_PREDICTION_LEARNING_DEVELOPMENT.md"
       ],
       "result": "Target d9e7c71a / fresh 70101..70104: 4/4 supported. Target nonzero founder exposure H=85..106, SHARE=308..363, REPRO=59..82. Late MSE ratios intact/cut H=0.815..0.874, SHARE=0.309..0.327, REPRO=0.754..0.805. Learned founder projection H resource0 positive, SHARE resource0 negative, REPRO energy-cost positive; write-cut zero; complete paired Action/fact/per-tick-world/final-world exact. Post-freeze logically independent raw assessor also 4/4 all-gates."
+    },
+    {
+      "id": "EVID-PRED-CTX0-OWNER-AUDIT",
+      "experiment_id": "PRED-CTX0",
+      "class": "OWNER_SOURCE_AUDIT",
+      "artifacts": [
+        "docs/results/PRED_CTX0_SAME_TICK_FACT_ADDRESSED_RECALL_OWNER_AUDIT.md",
+        "src/se/subject_vm/thought_event.py",
+        "src/se/subject_vm/runtime.py",
+        "src/se/subject_vm/association.py",
+        "src/se/subject_vm/ports.py",
+        "src/se/subjects/social.py",
+        "src/se/subject_vm/interaction_event_reception.py"
+      ],
+      "result": "Source audit: recall ingress is already same-tick before live graph activation, but T3 select_latest_prior explicitly has no current-fact query. Existing cosine association is content-addressed but consumes a post-activation graph token, so it cannot satisfy pre-activation same-tick recall. Current 16D input is already coordinate-scaled; 21D consequence feedback remains raw/global-clipped. Social relation ownership remains hardcoded low-dimensional while interaction identity is retained observer-side but hidden from Subject Graph. Admit only the current-fact-addressed ThoughtEvent route first."
     }
   ]
 }

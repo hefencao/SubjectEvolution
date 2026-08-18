@@ -791,6 +791,14 @@
       "evidence_ids": [
         "EVID-PRED-OE0-DEVELOPMENT"
       ]
+    },
+    {
+      "id": "DEC-PRED-CTX0-ADMISSION",
+      "status": "ADMITTED_IMPLEMENTATION_NOT_RUN",
+      "decision": "Admit PRED-CTX0 as an opt-in existing-owner same-tick fact-addressed ThoughtEvent recall route. Preserve legacy latest-prior recall, use current normalized pre-action fact only as a memory address, return historical graph-produced token through existing live recall ingress, and do not add a second cognitive network, raw-tick fact queue, value/reward/Q/relationship/topology owner, or full-graph prepass.",
+      "evidence_ids": [
+        "EVID-PRED-CTX0-OWNER-AUDIT"
+      ]
     }
   ]
 }

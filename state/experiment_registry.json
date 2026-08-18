@@ -1,7 +1,9 @@
 {
   "format_version": 1,
   "active_experiment_id": "PRED-OE0",
-  "next_experiment_ids": [],
+  "next_experiment_ids": [
+    "PRED-CTX0"
+  ],
   "experiments": [
     {
       "id": "SG-55",
@@ -1336,6 +1338,50 @@
       "next_experiment_ids": [],
       "preregistration_source_commit": "4ea4f9cc51100de9a5438f3d97e5dbaab5f2f5ae",
       "result_summary": "4/4 fresh seeds and both target-bound and stricter post-freeze raw assessors all-gates. Repeated ordinary production experience lowers paired-cut MSE and learns correct signed consequence surface for HARVEST +resource0, SHARE -resource0 and REPRODUCE +energy-cost while Action/fact/per-tick-world/final-world streams remain exact."
+    },
+    {
+      "id": "PRED-CTX0",
+      "status": "DESIGN_ADMITTED_NOT_RUN",
+      "evidence_class": "DEVELOPMENT",
+      "source_doc": "docs/迭代/v0.193_预测上下文广度长度与关系事实对齐.md",
+      "purpose": "Add only the missing current-fact-addressed strict-prior ThoughtEvent recall route before live graph activation, reusing existing current-input adapter, ThoughtEvent memory and recall ingress without a second cognitive network or raw-tick history buffer.",
+      "stop_conditions": [
+        "Stop if current-fact addressing requires a new memory owner, value/reward/Q selector, relation ontology, second cognitive network, planner, topology owner, or post-outcome information.",
+        "Stop if the route cannot guarantee strict-prior-only selection before live graph activation or if it changes legacy latest-prior recall semantics when the new schema is disabled.",
+        "Stop if the only practical implementation requires cloning/rerunning the full SubjectVM graph per tick rather than a bounded memory-address operation.",
+        "Do not infer delayed-value learning, relational value, general memory sufficiency, whole-policy optimization or TOPO-T0 from a routing result."
+      ],
+      "support_conditions": [
+        "A current normalized fact selects a matching older strict-prior ThoughtEvent over a newer content distractor in the opt-in address mode.",
+        "The selected historical graph token and the same current fact enter the same live activation tick; no current/future ThoughtEvent can be selected.",
+        "Legacy single-latest-prior recall remains unchanged under the existing schema.",
+        "Addressing is value-neutral and does not itself write prediction/value/policy/world state."
+      ],
+      "discriminates_explanations": [
+        "HYP-PREDCTX0-A-ADDRESS-EXPOSURE",
+        "HYP-PREDCTX0-B-ROUTE",
+        "HYP-PREDCTX0-C-VALUE",
+        "HYP-PREDCTX0-D-SELECTION",
+        "HYP-PREDCTX0-E-IDENTIFIABILITY"
+      ],
+      "new_mechanism": true,
+      "mechanism_admission": {
+        "mechanism_kind": "route",
+        "unexplained_observation_evidence_ids": [
+          "EVID-PRED-CTX0-OWNER-AUDIT"
+        ],
+        "existing_mechanisms_inadequate_reason": "T3 live recall is already same-tick but select_latest_prior() explicitly has no current-fact query; the existing cosine association primitive consumes a graph-produced current token only after activation, so existing call routes cannot perform current-fact-addressed strict-prior recall before the same live graph activation."
+      },
+      "resource_policy": {
+        "parallel_workers_required": false,
+        "required_worker_flags": []
+      },
+      "evidence_ids": [
+        "EVID-PRED-CTX0-OWNER-AUDIT"
+      ],
+      "stop_first_enforced": false,
+      "formal_evidence": false,
+      "implementation_note": "Admitted delta is an opt-in addressing route on the existing ThoughtEvent arena: current normalized pre-action input addresses sparse strict-prior ThoughtEvent keys, then the selected historical graph token uses the existing same-tick recall ingress. No second graph pass or new memory/value owner."
     }
   ]
 }
