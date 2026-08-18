@@ -1,0 +1,93 @@
+{
+  "schema": "se-subject-vm-pred-qe0-independent-assessment-v1",
+  "target_sha256": "98d87618f7cb4364cdaa05aa3a1b4f834ad4c50f2e30fca51e430bff42da1431",
+  "source_count": 4,
+  "supported_source_count": 4,
+  "all_gates": true,
+  "results": {
+    "71401": {
+      "supported": true,
+      "record_sha256_valid": true,
+      "target_identity_valid": true,
+      "gates": {
+        "intact_initial_selects_matching": true,
+        "solver_initial_selects_matching": true,
+        "branch_initial_selection_exact": true,
+        "one_activation_graph_token_exact": true,
+        "emitted_request_present_all_rows": true,
+        "emitted_query_exact": true,
+        "branch_emitted_request_exact": true,
+        "emission_does_not_consume_request": true,
+        "observer_next_request_selects_target": true,
+        "evidence_cut_preserves_initial_selection": true,
+        "evidence_cut_suppresses_request": true,
+        "emission_cut_preserves_graph_but_no_request": true,
+        "request_cut_zero_initial_and_emission": true,
+        "control_query_coordinates_disjoint": true
+      }
+    },
+    "71402": {
+      "supported": true,
+      "record_sha256_valid": true,
+      "target_identity_valid": true,
+      "gates": {
+        "intact_initial_selects_matching": true,
+        "solver_initial_selects_matching": true,
+        "branch_initial_selection_exact": true,
+        "one_activation_graph_token_exact": true,
+        "emitted_request_present_all_rows": true,
+        "emitted_query_exact": true,
+        "branch_emitted_request_exact": true,
+        "emission_does_not_consume_request": true,
+        "observer_next_request_selects_target": true,
+        "evidence_cut_preserves_initial_selection": true,
+        "evidence_cut_suppresses_request": true,
+        "emission_cut_preserves_graph_but_no_request": true,
+        "request_cut_zero_initial_and_emission": true,
+        "control_query_coordinates_disjoint": true
+      }
+    },
+    "71403": {
+      "supported": true,
+      "record_sha256_valid": true,
+      "target_identity_valid": true,
+      "gates": {
+        "intact_initial_selects_matching": true,
+        "solver_initial_selects_matching": true,
+        "branch_initial_selection_exact": true,
+        "one_activation_graph_token_exact": true,
+        "emitted_request_present_all_rows": true,
+        "emitted_query_exact": true,
+        "branch_emitted_request_exact": true,
+        "emission_does_not_consume_request": true,
+        "observer_next_request_selects_target": true,
+        "evidence_cut_preserves_initial_selection": true,
+        "evidence_cut_suppresses_request": true,
+        "emission_cut_preserves_graph_but_no_request": true,
+        "request_cut_zero_initial_and_emission": true,
+        "control_query_coordinates_disjoint": true
+      }
+    },
+    "71404": {
+      "supported": true,
+      "record_sha256_valid": true,
+      "target_identity_valid": true,
+      "gates": {
+        "intact_initial_selects_matching": true,
+        "solver_initial_selects_matching": true,
+        "branch_initial_selection_exact": true,
+        "one_activation_graph_token_exact": true,
+        "emitted_request_present_all_rows": true,
+        "emitted_query_exact": true,
+        "branch_emitted_request_exact": true,
+        "emission_does_not_consume_request": true,
+        "observer_next_request_selects_target": true,
+        "evidence_cut_preserves_initial_selection": true,
+        "evidence_cut_suppresses_request": true,
+        "emission_cut_preserves_graph_but_no_request": true,
+        "request_cut_zero_initial_and_emission": true,
+        "control_query_coordinates_disjoint": true
+      }
+    }
+  }
+}

@@ -1,0 +1,21 @@
+{
+  "schema": "se-subject-vm-pred-qe0-development-report-v1",
+  "stage": "PRED-QE0",
+  "target_sha256": "98d87618f7cb4364cdaa05aa3a1b4f834ad4c50f2e30fca51e430bff42da1431",
+  "source_count": 4,
+  "supported_source_count": 4,
+  "all_supported": true,
+  "statuses": {
+    "71401": "SUPPORTED",
+    "71402": "SUPPORTED",
+    "71403": "SUPPORTED",
+    "71404": "SUPPORTED"
+  },
+  "record_sha256": {
+    "71401": "4b1734b012c8db2965796a3a43d56de71689571074bb829051b3c8e8be57d3d3",
+    "71402": "02794fd8a7388edffcbb81d8d1da77d21fd87af052c8cd8eddf7cf5fbbb45957",
+    "71403": "aefe5e222ebaf31d62a31354f9d1b4efc134c7fb5c838cb95ac92f60cec0a114",
+    "71404": "e4f6b831dc290fb24f0156785b0e052684d8fcd6e32344469cf2c65e03be68f8"
+  },
+  "claim_boundary": "bounded one-activation graph-produced Shared Recall request emission after historical failure-evidence ingress; not request consumption, cognitive microsteps, autonomous query learning, value or planning"
+}

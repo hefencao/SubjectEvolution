@@ -1,0 +1,14 @@
+{
+  "schema": "se-subject-vm-pred-qe0-query-emission-audit-v1",
+  "target_sha256": "98d87618f7cb4364cdaa05aa3a1b4f834ad4c50f2e30fca51e430bff42da1431",
+  "source_count": 4,
+  "row_count": 64,
+  "all_supported": true,
+  "all_14_gates": true,
+  "runtime_selected_events": 64,
+  "observer_next_target_matches": 64,
+  "emitted_requested_rows": 64,
+  "evidence_cut_requested_rows": 0,
+  "request_cut_initial_selected_rows": 0,
+  "claim_boundary": "One current graph activation can emit a later-consumable Shared Recall Request from historical-error-conditioned graph token state. No request consumption, second activation, microstep, value or planning claim."
+}
