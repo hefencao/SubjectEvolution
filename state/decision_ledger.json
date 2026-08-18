@@ -996,6 +996,14 @@
       "evidence_ids": [
         "EVID-PRED-QE0-IMPLEMENTATION"
       ]
+    },
+    {
+      "id": "DEC-PRED-QE0-DIAGNOSTIC",
+      "status": "PREREGISTRATION_CANDIDATE",
+      "decision": "Diagnostic-only 71301..71304 are 4/4 supported with all 14 route gates under unchanged request geometry/threshold/edge gates/controls. Freeze current source before any 714xx execution; entire 713xx family remains diagnostic-only.",
+      "evidence_ids": [
+        "EVID-PRED-QE0-DIAGNOSTIC"
+      ]
     }
   ]
 }

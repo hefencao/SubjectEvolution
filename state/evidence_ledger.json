@@ -1400,6 +1400,18 @@
       ],
       "result": "Default-off graph-token request emission adapter is implemented; six direct tests show historical-error -> graph token -> request emission, evidence/emission cuts, branch provenance invariance, no second selection, and config constraints.",
       "claim_boundary": "Implementation readiness only; no formal QE0 mechanism evidence."
+    },
+    {
+      "id": "EVID-PRED-QE0-DIAGNOSTIC",
+      "experiment_id": "PRED-QE0",
+      "class": "DIAGNOSTIC_IDENTIFIABILITY",
+      "artifacts": [
+        "src/se/experiments/subject_vm_prediction_query_emission.py",
+        "tests/test_subject_vm_pred_qe0_graph_token_query_emission_experiment.py",
+        "studies/d1z_subject_vm_prediction_query_emission_pqe0_v1/independent_assessment.py"
+      ],
+      "result": "Diagnostic-only 71301..71304 are 4/4 supported, each 14/14 gates: initial LRQ0 selects historical failure event; FEI0 error transforms into graph-token request; emission does not self-consume; observer-only emitted request selects target memory; evidence/emission/request cuts isolate route.",
+      "claim_boundary": "Diagnostic only; entire 713xx family excluded from formal development evidence."
     }
   ]
 }

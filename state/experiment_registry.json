@@ -1631,8 +1631,8 @@
     },
     {
       "id": "PRED-QE0",
-      "status": "DESIGN_IMPLEMENTED_NOT_RUN",
-      "evidence_class": "NONE",
+      "status": "PREREGISTRATION_SOURCE_READY_NOT_RUN",
+      "evidence_class": "DEVELOPMENT",
       "source_doc": "docs/迭代/v0.193_PRED_QE0_graph_token召回查询发射.md",
       "purpose": "Qualify only graph-produced latent ThoughtEvent token -> ephemeral branch-neutral Shared Recall Request emission after FEI0 historical-error graph transformation, without consuming the request or adding a second activation.",
       "stop_conditions": [
@@ -1669,10 +1669,19 @@
       },
       "evidence_ids": [
         "EVID-PRED-QE0-OWNER-AUDIT",
-        "EVID-PRED-QE0-IMPLEMENTATION"
+        "EVID-PRED-QE0-IMPLEMENTATION",
+        "EVID-PRED-QE0-DIAGNOSTIC"
       ],
       "stop_first_enforced": true,
-      "formal_evidence": false
+      "formal_evidence": false,
+      "resource_policy": {
+        "parallel_workers_required": true,
+        "required_worker_flags": [
+          "--max-workers"
+        ]
+      },
+      "runbook": "studies/d1z_subject_vm_prediction_query_emission_pqe0_v1/LOCAL_RUN_COMMANDS.md",
+      "diagnostic_note": "71301..71304 diagnostic-only 4/4, each 14/14 gates; no threshold/query/edge/control retuning. Formal 71401..71404 remain unauthorized until target freeze."
     }
   ]
 }
