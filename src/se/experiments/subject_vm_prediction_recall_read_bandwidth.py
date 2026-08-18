@@ -344,7 +344,7 @@ def run_record(*, project: Path, seed: int, target_sha256: str, output_root: Pat
         "stage": STAGE,
         "target_sha256": str(target_sha256),
         "seed": int(seed),
-        "parameters": asdict(p),
+        "parameters": {**asdict(p), "recall_coordinates": list(p.recall_coordinates)},
         "activation_tick": p.activation_tick,
         "row_count": int(p.subjects),
         "expected_event_ids": fixture["expected_ids"].astype(int).tolist(),
@@ -390,7 +390,7 @@ def target_payload() -> dict[str, Any]:
         "evidence_class": "DEVELOPMENT",
         "development_seeds": list(DEVELOPMENT_SEEDS),
         "diagnostic_seed_family_excluded": DIAGNOSTIC_SEED_FAMILY,
-        "parameters": asdict(p),
+        "parameters": {**asdict(p), "recall_coordinates": list(p.recall_coordinates)},
         "stop_conditions": [
             "Stop if multi-coordinate recall requires a second memory owner, branch-local recall network, semantic goal/desire ports, reward/value/Q/planner or topology owner.",
             "Stop if legacy single-path recall semantics/config validity change or if the assay requires multi-history selection.",
