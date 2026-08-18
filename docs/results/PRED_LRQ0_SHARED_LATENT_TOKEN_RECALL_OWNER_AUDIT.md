@@ -1,6 +1,6 @@
 # PRED-LRQ0 Shared latent-token Recall owner / source audit
 
-状态：**IMPLEMENTATION-SOURCE AUDIT / NOT YET PREREGISTERED**。
+状态：**OWNER/SOURCE AUDIT COMPLETE / PREREGISTRATION SOURCE READY**。
 
 ## 1. 观察
 
@@ -65,3 +65,10 @@ Shared Recall owner 持有统一 similarity threshold；branch 不能每次请�
 - `mechanism_kind`: `route`
 - `unexplained_observation_evidence_ids`: `EVID-PRED-LRQ0-OWNER-AUDIT`
 - `existing_mechanisms_inadequate_reason`: PRED-CTX0/RBW0 own current-fact addressing and selected-token read bandwidth, while Stage-3B-2 owns token-similarity mathematics only in post-activation association. No existing live route accepts a branch-produced partial latent-token query before the same activation through the shared ThoughtEvent owner.
+
+
+## 7. Diagnostic closure before preregistration
+
+Diagnostic-only `70701..70704` 在固定 query/read geometry 上均支持：`neutral-predictor` 与 `general-solver` 只改变 provenance 而 event/tick/similarity/read state exact；masked-out query coordinates 的大幅改写不改变 selection；request-cut 产生 zero selection / zero active ingress；selected token 的 disjoint read coordinates `(0,2,4,6)` 仍在同一次 live activation 中进入 downstream graph。
+
+该 diagnostic 只证明 assay 可识别，不是 formal evidence。正式 source freeze 后仅允许 fresh `70801..70804`。

@@ -1172,6 +1172,19 @@
       ],
       "result": "Default-off branch-neutral request ABI and latent-token live recall schema implemented; direct tests show partial-query selection, request-source neutrality, request-cut null and legacy schema isolation. Formal mechanism assay/target not yet frozen.",
       "claim_boundary": "Implementation readiness only; no formal branch-query competence claim."
+    },
+    {
+      "id": "EVID-PRED-LRQ0-DIAGNOSTIC",
+      "experiment_id": "PRED-LRQ0",
+      "class": "DIAGNOSTIC_IDENTIFIABILITY",
+      "artifacts": [
+        "src/se/experiments/subject_vm_prediction_shared_latent_recall_query.py",
+        "tests/test_subject_vm_pred_lrq0_shared_latent_query_experiment.py",
+        "studies/d1z_subject_vm_prediction_shared_latent_recall_query_plrq0_v1/independent_assessment.py",
+        "docs/迭代/v0.193_PRED_LRQ0_共享latent_token召回查询.md"
+      ],
+      "result": "Diagnostic-only 70701..70704 are 4/4 supported: predictor/solver source-neutral, masked query coordinates exact-null, request-cut zero, and disjoint selected-token coordinates read through the same live activation.",
+      "claim_boundary": "Diagnostic identifiability only; 707xx excluded from formal evidence and target not yet frozen."
     }
   ]
 }
