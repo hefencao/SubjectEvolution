@@ -1,6 +1,6 @@
 {
   "format_version": 1,
-  "active_experiment_id": "PRED-SV4",
+  "active_experiment_id": "PRED-OW0",
   "next_experiment_ids": [],
   "experiments": [
     {
@@ -1223,6 +1223,50 @@
       "preregistration_protocol": "Fresh formal seeds 69401..69408 map one-to-one to the 8 frozen PRED-SV3 sources. Every upstream sampled Action is retained. Four cells/source (a0_basis/a1_basis × heldout/mirror) each compare aligned versus only-A0/A1 custody-map swap under paired physical seed/IDs/ticks. All 32 cells require contained gain >=1 and full-material-retention gain >=1; 8/8 sources required. Formal execution forbidden until canonical target freeze.",
       "target_path": "studies/d1z_subject_vm_prediction_physical_closure_psv4_v1/target.json",
       "target_identity": "fc1fc5f14f26877af6c00435b982e476149a562a96827564d602db102f87f636"
+    },
+    {
+      "id": "PRED-OW0",
+      "status": "DESIGN_IMPLEMENTED_NOT_RUN",
+      "evidence_class": "DEVELOPMENT",
+      "source_doc": "docs/迭代/v0.193_PRED_OW0_普通世界预测接线.md",
+      "purpose": "Test whether final ordinary canonical Actions and their ordinary one-step Objective-Facts can traverse the existing prediction commitment/settlement/Action-binding lifecycle in production without a new selector/value/feasibility owner.",
+      "stop_conditions": [
+        "Stop if a new selector, reward/value/Q owner, feasibility rule, Action map, planner, topology mechanism, or environment owner is required.",
+        "Stop if final ordinary Action identity cannot be committed after arbitration and before world mutation without same-tick influence.",
+        "Stop if Action-neutral PRED-P1 semantics must change when action conditioning is disabled.",
+        "Stop if paired binding-write cut changes sampled Actions, realized Objective-Facts or ordinary world state."
+      ],
+      "support_conditions": [
+        "All eight canonical Actions are naturally sampled in every fresh seed.",
+        "All rows settle and committed Action identity equals final ordinary Action.",
+        "Each Action has nonzero ordinary Objective-Fact exposure and only its matching binding edge can update.",
+        "Binding-write cut is exact-zero while paired Actions, facts and ordinary world state remain exact-identical.",
+        "Independent raw-only assessor reproduces all gates in 4/4 fresh seeds."
+      ],
+      "discriminates_explanations": [
+        "HYP-PREDOW0-A-EXPOSURE",
+        "HYP-PREDOW0-B-OWNER",
+        "HYP-PREDOW0-C-VALUE",
+        "HYP-PREDOW0-D-SELECTION",
+        "HYP-PREDOW0-E-IDENTIFIABILITY"
+      ],
+      "new_mechanism": false,
+      "resource_policy": {
+        "parallel_workers_required": true,
+        "required_worker_flags": [
+          "--max-workers"
+        ]
+      },
+      "evidence_ids": [
+        "EVID-PRED-OW0-OWNER-AUDIT",
+        "EVID-PRED-OW0-IMPLEMENTATION"
+      ],
+      "stop_first_enforced": false,
+      "formal_evidence": false,
+      "runbook": "studies/d1z_subject_vm_prediction_ordinary_world_wiring_pow0_v1/LOCAL_RUN_COMMANDS.md",
+      "implementation_note": "Shared-runtime delta is only post-arbitration pre-world commitment to the existing prediction owner; neutral predictor remains action-neutral.",
+      "target_path": null,
+      "target_identity": null
     }
   ]
 }

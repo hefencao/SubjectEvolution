@@ -1,0 +1,22 @@
+{
+  "schema": "se-subject-vm-pred-ow0-owner-audit-v1",
+  "stage": "PRED-OW0",
+  "finding": "existing_owner_missing_production_commitment_wiring",
+  "existing_owners": {
+    "final_action": "ordinary ParametricPolicy + final ControlArbiter decision",
+    "feasibility": "ordinary ParametricPolicy physical action_mask",
+    "prediction_commitment": "SubjectVMRuntime.commit_prediction / prediction owner",
+    "objective_settlement": "ordinary SubjectVM ObjectiveEvent -> settle_predictions",
+    "binding_write": "existing Action-conditioned prediction edge write"
+  },
+  "pre_change_gap": "production Simulation settled prediction-enabled ObjectiveEvents but did not create a pre-world prediction commitment from the final ordinary Action",
+  "admitted_delta": "wire the already-final final ordinary Action into the existing prediction commitment after arbitration and before world mutation; neutral predictors commit without Action identity",
+  "forbidden_new_owners": [
+    "selector",
+    "reward_or_general_value",
+    "Q_or_action_value",
+    "new_feasibility_mask",
+    "planner",
+    "topology"
+  ]
+}

@@ -144,6 +144,7 @@ from .reporting import SimulationReportingMixin
 from .run_orchestration import SimulationRunOrchestrationMixin
 from .state import EntityState, StepStats, _wrap_periodic_float32
 from .subject_vm_activation import (
+    commit_subject_vm_prediction,
     commit_subject_vm_policy_decision_eligibility,
     initialize_subject_vm_runtime,
     subject_vm_action_potentials,
@@ -1326,6 +1327,9 @@ class Simulation(SubjectObjectCustodyActionMixin, SubjectObjectMovementMixin, Su
             neutralize_store_allocation=self.resource_store_allocation_ablation_enabled,
         )
         load_fraction_full[active] = active_load_fraction
+        # Prediction commitment is a post-sample, pre-world causal seam.  It
+        # cannot influence the already-finalized Action in this tick.
+        commit_subject_vm_prediction(self, active, decision)
         # ----- Intent and conflict phases: no world state is changed here. -----
         phase_started = time.perf_counter()
         intents = build_intents(

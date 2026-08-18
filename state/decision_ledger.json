@@ -733,6 +733,22 @@
       "id": "DEC-PRED-SV4-CLOSE-BOUNDED",
       "status": "FROZEN",
       "decision": "Close PRED-SV4 as bounded DEVELOPMENT-SUPPORTED on target fc1fc5f14f26877af6c00435b982e476149a562a96827564d602db102f87f636. Fresh seeds 69401..69408 support 8/8 sources and all 32 aligned-vs-A0/A1-map-swap physical cells; minimum full-material-retention gain +2 and contained gain +18; independent physical rerun all_gates=true. Qualify existing sampled-Action→ordinary custody/contested-transfer physical closure only; do not infer whole-policy optimality, general correctness/value, planning, nonlinear generalization or topology."
+    },
+    {
+      "id": "DEC-PRED-OW0-ADMISSION",
+      "status": "FROZEN",
+      "decision": "Admit PRED-OW0 as an existing-owner production wiring test after PRED-SV4. Do not create selector, value/Q, feasibility, planning or topology owner; first connect final ordinary Action to existing prediction commitment before world mutation.",
+      "evidence_ids": [
+        "EVID-PRED-OW0-OWNER-AUDIT"
+      ]
+    },
+    {
+      "id": "DEC-PRED-OW0-IMPLEMENTATION",
+      "status": "IMPLEMENTED_NOT_RUN",
+      "decision": "Implement only the post-arbitration pre-world prediction commitment seam, preserving neutral PRED-P1 semantics when action conditioning is disabled. Exclude diagnostic 697xx from later development evidence.",
+      "evidence_ids": [
+        "EVID-PRED-OW0-IMPLEMENTATION"
+      ]
     }
   ]
 }

@@ -351,3 +351,7 @@ VM 自身不得把 assessment、source-count、result label 或 observer utility
 - 当前任务与下一边界：`docs/PROJECT_STATUS.md`；
 - 当前未解决科学问题：`docs/SCIENTIFIC_ISSUES.md`；
 - ThoughtEvent/语言未来研究设计：`docs/THOUGHT_EVENT_LANGUAGE_COGNITION.md`。
+
+## Ordinary prediction lifecycle timing
+
+The existing prediction owner is now reachable from the normal world loop. After the ordinary policy/control stack has produced its final canonical Action, `Simulation` commits the current SubjectVM prediction before intent/world mutation. The already-existing ObjectiveEvent path settles that commitment after the world transition. `action_conditioning_enabled=false` preserves PRED-P1 neutral commitment semantics; Action identity is supplied only to an already Action-conditioned predictor. This wiring is deliberately downstream of Action selection and does not create a candidate selector, value/Q owner, feasibility mask, or same-tick control path.

@@ -87,3 +87,9 @@ PRED-SV2 已支持 context-dependent policy probability preference，但完整�
 ## PRED-SV4：完整 learned-context/value sampled Action 的 physical closure
 
 PRED-SV4 已在 frozen target `fc1fc5f…` / fresh seeds `69401..69408` 上 bounded development-supported：existing SUBJ-OA1 `subject_object_custody_action_map` + `ObjectCustodySystem` + ordinary contested `TRANSFER` 直接消费 PRED-SV3 whole-eight-Action sampled arrays；8/8 source、32/32 aligned-vs仅交换A0/A1 contained/exposed的physical map cells均产生正 full-material-retention gain（最小+2）与contained gain（最小+18），independent physical rerun exact。其余6个Actions未筛除，因此该结果关闭的是 sampled Action→objective physical retention 的 bounded causal closure，不是 absolute/whole-policy optimality、一般行为正确性或新 value/environment owner；`TOPO-T0`继续 blocked。
+
+## PRED-OW0：whole-policy dilution 的 owner/exposure 分解
+
+PRED-SV4 已关闭 sampled Action→ordinary physical retention 的 bounded causal closure，但没有关闭 whole-policy dilution。post-SV4 state-first audit 发现 ordinary `ParametricPolicy` 已拥有物理 feasibility mask，ObjectiveEvent 也已经覆盖能量/完整度/生育度、运动、信息、resource/internal-resource 与 energy-cost；真正缺口是 production world loop 没有在 final Action 后建立 existing prediction commitment。PRED-OW0 因此只补 existing-owner wiring，不新增 selector/value/Q/feasibility owner。
+
+Diagnostic 512-entity ordinary-tick smoke 在保持 ordinary sampler 的情况下自然出现 8/8 Actions，所有 Action 都有某种 Objective-Fact，且 binding-write cut 不改变 Action/fact/world state；同时 immediate resource0 只在 HARVEST 出现。若 fresh panel 复现，这将把“六个 Action 完全没有 prediction/binding 暴露”关闭到 production route 层，但 **effective horizon/exposure、SG-57 resource0-only value semantics、selection pressure** 仍保持开放，不能把多坐标或延迟 consequences 自动解释成 general value。`TOPO-T0`继续 blocked。
