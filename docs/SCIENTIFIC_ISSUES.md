@@ -118,3 +118,5 @@ PRED-OE0 已证明三个 direct actor-local consequence coordinates 可由 produ
 5. **E / identifiability**：下一实验必须能区分 current-fact-addressed recall、actor-external fact ingress、relation-local state 与 selection pressure，不得一次把四项揉在一起。
 
 关系表示的长期候选是 shared relational computation + addressable edge-local state，而不是每条关系一套独立网络；但在现有 relationship source audit 前保持 `HYPOTHESIS_ONLY`。不同 fact coordinate 的数值尺度问题优先归属 neutral Fact Adapter：raw physical facts 保留审计单位，adapter 只做 coordinate-local 单调/有界归一化，不做跨坐标 utility mixing。详见 `docs/迭代/v0.193_预测上下文广度长度与关系事实对齐.md`。
+
+PRED-CTX0 后的深度预测边界再次收窄：goal/desire 不再假定需要独立 owner；若其已经作为 graph-produced latent thought dimensions 存在，可随 ThoughtEvent token 保存与 recall。当前 source audit 指向两个更具体的问题：① forward recall 仍是 single-ingress，完整 token 的多维 latent state 读取带宽不足；② predictor/solver 需要通过同一 ThoughtEvent owner 发 branch-conditioned token query，而不是各自维护 recall network。先资格化 bounded multi-coordinate ingress，再复用现有 token-similarity query primitive；不得因此外推为 long-horizon planning 或 general value。详见 `docs/迭代/v0.193_深度预测共享召回与latent思维状态对齐.md`。
