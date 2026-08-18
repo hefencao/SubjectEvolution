@@ -824,6 +824,20 @@
         "docs/迭代/v0.193_PRED_SV4_采样Action到物理保有闭环.md"
       ],
       "result": "Post-SV3 audit finds no missing physical owner. Existing SUBJ-OA1 subject_object_custody_action_map and ordinary object-custody/contested-transfer physics can consume canonical sampled Actions. Nonformal whole-eight-Action power audit retains all unrelated Actions and finds 32/32 source×recoding×context cells with positive aligned-vs-A0/A1-map-swap material-retention gain (minimum +6 draws) and contained gain (minimum +18 draws). Admit study-only physical closure; do not claim absolute policy optimality."
+    },
+    {
+      "id": "EVID-PRED-SV4-IMPLEMENTATION",
+      "experiment_id": "PRED-SV4",
+      "class": "IMPLEMENTATION_AUDIT",
+      "artifacts": [
+        "src/se/experiments/subject_vm_prediction_physical_closure_psv4.py",
+        "tests/test_subject_vm_prediction_physical_closure_experiment.py",
+        "studies/d1z_subject_vm_prediction_physical_closure_psv4_v1/run_development.py",
+        "studies/d1z_subject_vm_prediction_physical_closure_psv4_v1/independent_assessment.py",
+        "studies/d1z_subject_vm_prediction_physical_closure_psv4_v1/owner_audit.json",
+        "docs/迭代/v0.193_PRED_SV4_采样Action到物理保有闭环.md"
+      ],
+      "result": "Study-only physical composition implemented. Smoke tests replay frozen whole-eight-Action SV3 sequences through existing SUBJ-OA1 and ordinary contested-transfer physics; aligned-vs-A0/A1-map-swap contained/material-retention gains are positive while all six unrelated Actions remain ordinary unmapped/released. No shared owner delta; formal execution not yet authorized."
     }
   ]
 }

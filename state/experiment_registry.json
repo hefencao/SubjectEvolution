@@ -1162,7 +1162,7 @@
     },
     {
       "id": "PRED-SV4",
-      "status": "DESIGN_ADMITTED_IMPLEMENTATION_PENDING",
+      "status": "IMPLEMENTED_NOT_PREREGISTERED",
       "evidence_class": "DEVELOPMENT",
       "source_doc": "docs/迭代/v0.193_PRED_SV4_采样Action到物理保有闭环.md",
       "purpose": "Compose frozen PRED-SV3 whole eight-Action sampled sequences with the existing SUBJ-OA1 object-custody actuator and ordinary contested-transfer physics; qualify aligned-vs-A0/A1-map-swap physical retention gain only, not whole-policy optimality.",
@@ -1210,11 +1210,13 @@
         "EVID-PRED-SV3-DEVELOPMENT",
         "EVID-SG44-FORMAL",
         "EVID-SG57-FORMAL",
-        "EVID-PRED-SV4-OWNER-AUDIT"
+        "EVID-PRED-SV4-OWNER-AUDIT",
+        "EVID-PRED-SV4-IMPLEMENTATION"
       ],
       "stop_first_enforced": true,
       "formal_evidence": false,
-      "runbook": "studies/d1z_subject_vm_prediction_physical_closure_psv4_v1/LOCAL_RUN_COMMANDS.md"
+      "runbook": "studies/d1z_subject_vm_prediction_physical_closure_psv4_v1/LOCAL_RUN_COMMANDS.md",
+      "implementation_note": "Study-only physical runner replays exact frozen PRED-SV3 whole-eight-Action arrays through existing SUBJ-OA1 custody transitions and ordinary contested-transfer physics. Smoke tests cover negative/positive folds and all four recoding/context cells; aligned-vs-map-swap contained/material-retention gains are positive without filtering unrelated Actions. No shared runtime/config/storage/checkpoint/policy/environment delta. Formal seeds remain unauthorized pending fresh preregistration/target freeze."
     }
   ]
 }

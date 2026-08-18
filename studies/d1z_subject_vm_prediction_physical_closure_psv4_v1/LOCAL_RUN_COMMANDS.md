@@ -1,5 +1,21 @@
 # PRED-SV4 local run commands
 
-Current phase: **DESIGN_ADMITTED_IMPLEMENTATION_PENDING / TARGET_PENDING**. Formal seeds are not authorized. Do not run a development panel before implementation and canonical target freeze.
+Current phase: **IMPLEMENTED_NOT_PREREGISTERED / TARGET_PENDING**. Formal seeds `69301..69308` MUST NOT run until canonical target freeze.
 
-After implementation, smoke/regression only will be documented here. A future formal command must use explicit `--max-workers` and repository-external output.
+Smoke / regression only:
+
+```bash
+PYTHONPATH=src pytest -q tests/test_subject_vm_prediction_physical_closure_experiment.py
+```
+
+After a future target freeze, the authorized development form will be:
+
+```bash
+PYTHONPATH=src python studies/d1z_subject_vm_prediction_physical_closure_psv4_v1/run_development.py \
+  --project . \
+  --target studies/d1z_subject_vm_prediction_physical_closure_psv4_v1/target.json \
+  --output-root "$(se-workspace path result)/pred_sv4_development" \
+  --max-workers 4
+```
+
+Independent assessment consumes the frozen `raw/` directory. Do not omit `--max-workers` for formal parallel execution.
