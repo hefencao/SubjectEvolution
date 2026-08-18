@@ -394,6 +394,7 @@ class SubjectVMRuntime:
         ] | None = None
         self.last_recall_physical_cost_batch: SubjectVMRecallPhysicalCostBatch | None = None
         self.last_thought_event_recall_selection: SubjectVMThoughtEventRecallSelectionBatch | None = None
+        self.last_emitted_thought_event_recall_request: SubjectVMThoughtEventRecallRequest | None = None
         self.last_topology_physical_cost_batch: SubjectVMTopologyPhysicalCostBatch | None = None
         self.last_feedback_physical_cost_batch: SubjectVMFeedbackPhysicalCostBatch | None = None
         self.last_feedback_plasticity_batch: SubjectVMFeedbackPlasticityBatch | None = None
@@ -919,6 +920,7 @@ class SubjectVMRuntime:
             raise RuntimeError("subject_vm activation is not enabled")
         self.last_recall_physical_cost_batch = None
         self.last_thought_event_recall_selection = None
+        self.last_emitted_thought_event_recall_request = None
         self.last_topology_physical_cost_batch = None
         self.last_feedback_physical_cost_batch = None
         if (
@@ -1241,6 +1243,7 @@ class SubjectVMRuntime:
             ),
         )
         self.activation_accounting.record(result)
+        self.last_emitted_thought_event_recall_request = result.emitted_recall_request
         self._pending_policy_causal_trace = result.policy_causal_trace
         if result.eligibility_usage is not None:
             self.eligibility_accounting.record(result.eligibility_usage)

@@ -170,6 +170,8 @@ from .config import (
     SUBJECT_VM_THOUGHT_EVENT_RECALL_FACT_ADDRESSED_SCHEMA,
     SUBJECT_VM_THOUGHT_EVENT_RECALL_FACT_ADDRESSED_MULTI_INGRESS_SCHEMA,
     SUBJECT_VM_THOUGHT_EVENT_RECALL_LATENT_TOKEN_QUERY_MULTI_INGRESS_SCHEMA,
+    SUBJECT_VM_RECALL_REQUEST_EMISSION_DISABLED_SCHEMA,
+    SUBJECT_VM_RECALL_REQUEST_EMISSION_GRAPH_TOKEN_SCHEMA,
     SUBJECT_VM_RECALL_STRUCTURE_EVOLUTION_DISABLED_SCHEMA,
     SUBJECT_VM_RECALL_STRUCTURE_EVOLUTION_SCHEMA,
     SUBJECT_VM_RECALL_STRUCTURE_COST_DISABLED_SCHEMA,
@@ -215,6 +217,7 @@ from .config import (
     SubjectVMTraceConfig,
     SubjectVMThoughtEventConfig,
     SubjectVMThoughtEventRecallConfig,
+    SubjectVMRecallRequestEmissionConfig,
     SubjectVMRecallStructureEvolutionConfig,
     SubjectVMRecallStructureCostConfig,
     SubjectVMRecallPhysicalCostConfig,
@@ -340,6 +343,7 @@ from .ownership import (
 from .recall_request import (
     SUBJECT_VM_RECALL_REQUEST_LATENT_TOKEN_QUERY_SCHEMA,
     SubjectVMThoughtEventRecallRequest,
+    emit_graph_token_recall_request,
 )
 from .recall_cost import (
     SubjectVMRecallPhysicalCostBatch,
@@ -587,6 +591,8 @@ __all__ = [
     "SUBJECT_VM_THOUGHT_EVENT_RECALL_FACT_ADDRESSED_SCHEMA",
     "SUBJECT_VM_THOUGHT_EVENT_RECALL_FACT_ADDRESSED_MULTI_INGRESS_SCHEMA",
     "SUBJECT_VM_THOUGHT_EVENT_RECALL_LATENT_TOKEN_QUERY_MULTI_INGRESS_SCHEMA",
+    "SUBJECT_VM_RECALL_REQUEST_EMISSION_DISABLED_SCHEMA",
+    "SUBJECT_VM_RECALL_REQUEST_EMISSION_GRAPH_TOKEN_SCHEMA",
     "SUBJECT_VM_RECALL_STRUCTURE_EVOLUTION_DISABLED_SCHEMA",
     "SUBJECT_VM_RECALL_STRUCTURE_EVOLUTION_SCHEMA",
     "SUBJECT_VM_RECALL_STRUCTURE_COST_DISABLED_SCHEMA",
@@ -596,7 +602,9 @@ __all__ = [
     "SUBJECT_VM_THOUGHT_EVENT_RECALL_CONTENT_MODES",
     "SubjectVMThoughtEventConfig",
     "SubjectVMThoughtEventRecallConfig",
+    "SubjectVMRecallRequestEmissionConfig",
     "SubjectVMThoughtEventRecallRequest",
+    "emit_graph_token_recall_request",
     "SUBJECT_VM_RECALL_REQUEST_LATENT_TOKEN_QUERY_SCHEMA",
     "SubjectVMRecallStructureEvolutionConfig",
     "SubjectVMRecallStructureCostConfig",

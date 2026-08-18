@@ -26,15 +26,17 @@
     "state/decision_ledger.json",
     "state/evidence_ledger.json"
   ],
-  "active_research_line": "PRED-FEI0-HISTORICAL-FAILURE-EVIDENCE-INGRESS",
+  "active_research_line": "PRED-QE0-GRAPH-TOKEN-SHARED-RECALL-QUERY-EMISSION",
   "active_task": {
-    "id": "PRED-FEI0",
+    "id": "PRED-QE0",
     "type": "DEVELOPMENT_COMPONENT",
-    "status": "COMPLETE_DEVELOPMENT_SUPPORTED",
-    "purpose": "PRED-FEI0 closes only historical recalled prediction-error ingress into the current graph; next work requires state-first review of one-activation failure-conditioned query transformation, not automatic microstep admission."
+    "status": "DESIGN_IMPLEMENTED_NOT_RUN",
+    "purpose": "PRED-QE0 tests only whether one current graph activation can emit a later-consumable Shared Recall request from graph-produced latent token state after FEI0 historical-error ingress; it does not consume the request or admit cognitive microsteps."
   },
-  "active_experiment_id": "PRED-FEI0",
-  "next_experiment_ids": [],
+  "active_experiment_id": "PRED-QE0",
+  "next_experiment_ids": [
+    "PRED-QE0"
+  ],
   "hard_blocks": [
     "TOPO-T0"
   ],
