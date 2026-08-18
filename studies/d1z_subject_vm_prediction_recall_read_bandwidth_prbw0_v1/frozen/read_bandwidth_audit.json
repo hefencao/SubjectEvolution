@@ -1,0 +1,64 @@
+{
+  "schema": "se-subject-vm-pred-rbw0-read-bandwidth-audit-v1",
+  "target_sha256": "67f329ebb53c2aeca51ad90b412d0c82756cc4f5fb751898b64cc7b9712a8384",
+  "source_count": 4,
+  "formal_rows": 64,
+  "aggregate_active_ingress": {
+    "multi": 256,
+    "single": 64,
+    "cut": 0
+  },
+  "aggregate_configured_cut_recall_node_executions": 256,
+  "all_sources_all_gates": true,
+  "sources": [
+    {
+      "seed": 70601,
+      "record_sha256": "7d68f59f53672ab353413d172011b4fbdc8d2033810b820b66073a0090097d8e",
+      "multi_active_ingress": 64,
+      "single_active_ingress": 16,
+      "cut_active_ingress": 0,
+      "multi_activation_calls": 1,
+      "single_activation_calls": 1,
+      "cut_activation_calls": 1,
+      "cut_configured_recall_node_executions": 64,
+      "all_gates": true
+    },
+    {
+      "seed": 70602,
+      "record_sha256": "a870a7cfa26deb55d909ea32aee96f2704fbdd565bc8a01d4f00ca8bd9b5bcc6",
+      "multi_active_ingress": 64,
+      "single_active_ingress": 16,
+      "cut_active_ingress": 0,
+      "multi_activation_calls": 1,
+      "single_activation_calls": 1,
+      "cut_activation_calls": 1,
+      "cut_configured_recall_node_executions": 64,
+      "all_gates": true
+    },
+    {
+      "seed": 70603,
+      "record_sha256": "0f5359c6b14bb1d8019b2b942508c87b141023cd53323ad999c870fbaf9d28b7",
+      "multi_active_ingress": 64,
+      "single_active_ingress": 16,
+      "cut_active_ingress": 0,
+      "multi_activation_calls": 1,
+      "single_activation_calls": 1,
+      "cut_activation_calls": 1,
+      "cut_configured_recall_node_executions": 64,
+      "all_gates": true
+    },
+    {
+      "seed": 70604,
+      "record_sha256": "6b7c0821d513d8ca0a10bfc547708296c8260292b4f3ad262fc100ed4265e075",
+      "multi_active_ingress": 64,
+      "single_active_ingress": 16,
+      "cut_active_ingress": 0,
+      "multi_activation_calls": 1,
+      "single_activation_calls": 1,
+      "cut_activation_calls": 1,
+      "cut_configured_recall_node_executions": 64,
+      "all_gates": true
+    }
+  ],
+  "claim_boundary": "one selected strict-prior ThoughtEvent can expose bounded multiple independent token coordinates into one live graph activation; no branch-query, goal-semantic, deep-solver or long-horizon claim"
+}

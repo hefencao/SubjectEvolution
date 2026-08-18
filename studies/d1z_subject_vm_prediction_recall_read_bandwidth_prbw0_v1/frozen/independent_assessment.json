@@ -1,0 +1,77 @@
+{
+  "schema": "se-subject-vm-pred-rbw0-independent-assessment-v1",
+  "target_sha256": "67f329ebb53c2aeca51ad90b412d0c82756cc4f5fb751898b64cc7b9712a8384",
+  "source_count": 4,
+  "supported_source_count": 4,
+  "all_gates": true,
+  "sources": [
+    {
+      "seed": 70601,
+      "gates": {
+        "same_selected_event_all_arms": true,
+        "strict_prior_all_arms": true,
+        "multi_four_coordinate_exact": true,
+        "single_only_first_coordinate": true,
+        "cut_zero_recall_state": true,
+        "multi_downstream_integrator_exact": true,
+        "single_downstream_integrator_exact": true,
+        "cut_downstream_integrator_zero": true,
+        "active_ingress_counts": true,
+        "single_live_activation_each": true,
+        "cut_structure_still_executes": true
+      },
+      "supported": true
+    },
+    {
+      "seed": 70602,
+      "gates": {
+        "same_selected_event_all_arms": true,
+        "strict_prior_all_arms": true,
+        "multi_four_coordinate_exact": true,
+        "single_only_first_coordinate": true,
+        "cut_zero_recall_state": true,
+        "multi_downstream_integrator_exact": true,
+        "single_downstream_integrator_exact": true,
+        "cut_downstream_integrator_zero": true,
+        "active_ingress_counts": true,
+        "single_live_activation_each": true,
+        "cut_structure_still_executes": true
+      },
+      "supported": true
+    },
+    {
+      "seed": 70603,
+      "gates": {
+        "same_selected_event_all_arms": true,
+        "strict_prior_all_arms": true,
+        "multi_four_coordinate_exact": true,
+        "single_only_first_coordinate": true,
+        "cut_zero_recall_state": true,
+        "multi_downstream_integrator_exact": true,
+        "single_downstream_integrator_exact": true,
+        "cut_downstream_integrator_zero": true,
+        "active_ingress_counts": true,
+        "single_live_activation_each": true,
+        "cut_structure_still_executes": true
+      },
+      "supported": true
+    },
+    {
+      "seed": 70604,
+      "gates": {
+        "same_selected_event_all_arms": true,
+        "strict_prior_all_arms": true,
+        "multi_four_coordinate_exact": true,
+        "single_only_first_coordinate": true,
+        "cut_zero_recall_state": true,
+        "multi_downstream_integrator_exact": true,
+        "single_downstream_integrator_exact": true,
+        "cut_downstream_integrator_zero": true,
+        "active_ingress_counts": true,
+        "single_live_activation_each": true,
+        "cut_structure_still_executes": true
+      },
+      "supported": true
+    }
+  ]
+}

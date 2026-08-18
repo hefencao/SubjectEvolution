@@ -1,0 +1,2492 @@
+{
+  "schema": "se-subject-vm-pred-rbw0-record-v1",
+  "stage": "PRED-RBW0",
+  "target_sha256": "67f329ebb53c2aeca51ad90b412d0c82756cc4f5fb751898b64cc7b9712a8384",
+  "seed": 70604,
+  "parameters": {
+    "subjects": 16,
+    "token_width": 8,
+    "recall_coordinates": [
+      0,
+      1,
+      2,
+      3
+    ],
+    "integrator_node": 4,
+    "activation_tick": 12,
+    "matching_event_tick": 10,
+    "distractor_event_tick": 11
+  },
+  "activation_tick": 12,
+  "row_count": 16,
+  "expected_event_ids": [
+    706040001,
+    706040003,
+    706040005,
+    706040007,
+    706040009,
+    706040011,
+    706040013,
+    706040015,
+    706040017,
+    706040019,
+    706040021,
+    706040023,
+    706040025,
+    706040027,
+    706040029,
+    706040031
+  ],
+  "distractor_event_ids": [
+    706040002,
+    706040004,
+    706040006,
+    706040008,
+    706040010,
+    706040012,
+    706040014,
+    706040016,
+    706040018,
+    706040020,
+    706040022,
+    706040024,
+    706040026,
+    706040028,
+    706040030,
+    706040032
+  ],
+  "matching_token_coordinates": [
+    [
+      -0.25,
+      0.5,
+      -0.75,
+      -1.0
+    ],
+    [
+      0.25,
+      -0.5,
+      -0.75,
+      1.0
+    ],
+    [
+      -0.25,
+      0.5,
+      -0.75,
+      -1.0
+    ],
+    [
+      -0.25,
+      0.5,
+      -0.75,
+      1.0
+    ],
+    [
+      0.25,
+      0.5,
+      -0.75,
+      -1.0
+    ],
+    [
+      0.25,
+      -0.5,
+      -0.75,
+      -1.0
+    ],
+    [
+      0.25,
+      -0.5,
+      0.75,
+      -1.0
+    ],
+    [
+      -0.25,
+      0.5,
+      0.75,
+      -1.0
+    ],
+    [
+      0.25,
+      0.5,
+      0.75,
+      1.0
+    ],
+    [
+      -0.25,
+      0.5,
+      -0.75,
+      1.0
+    ],
+    [
+      -0.25,
+      0.5,
+      -0.75,
+      -1.0
+    ],
+    [
+      -0.25,
+      0.5,
+      0.75,
+      1.0
+    ],
+    [
+      -0.25,
+      -0.5,
+      0.75,
+      1.0
+    ],
+    [
+      -0.25,
+      0.5,
+      0.75,
+      -1.0
+    ],
+    [
+      0.25,
+      -0.5,
+      -0.75,
+      -1.0
+    ],
+    [
+      0.25,
+      -0.5,
+      0.75,
+      1.0
+    ]
+  ],
+  "current_address": [
+    [
+      1.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      1.0
+    ],
+    [
+      1.0,
+      1.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0
+    ],
+    [
+      1.0,
+      0.0,
+      1.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0
+    ],
+    [
+      1.0,
+      0.0,
+      0.0,
+      1.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0
+    ],
+    [
+      1.0,
+      0.0,
+      0.0,
+      0.0,
+      1.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0
+    ],
+    [
+      1.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      1.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0
+    ],
+    [
+      1.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      1.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0
+    ],
+    [
+      1.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      1.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0
+    ],
+    [
+      1.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      1.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0
+    ],
+    [
+      1.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      1.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0
+    ],
+    [
+      1.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      1.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0
+    ],
+    [
+      1.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      1.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0
+    ],
+    [
+      1.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      1.0,
+      0.0,
+      0.0,
+      0.0
+    ],
+    [
+      1.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      1.0,
+      0.0,
+      0.0
+    ],
+    [
+      1.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      1.0,
+      0.0
+    ],
+    [
+      1.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      1.0
+    ]
+  ],
+  "multi": {
+    "mode": "multi",
+    "selected": [
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true
+    ],
+    "event_ids": [
+      706040001,
+      706040003,
+      706040005,
+      706040007,
+      706040009,
+      706040011,
+      706040013,
+      706040015,
+      706040017,
+      706040019,
+      706040021,
+      706040023,
+      706040025,
+      706040027,
+      706040029,
+      706040031
+    ],
+    "event_ticks": [
+      10,
+      10,
+      10,
+      10,
+      10,
+      10,
+      10,
+      10,
+      10,
+      10,
+      10,
+      10,
+      10,
+      10,
+      10,
+      10
+    ],
+    "active_ingress_paths": 64,
+    "activation_calls": 1,
+    "configured_recall_node_executions": 64,
+    "recall_node_state": [
+      [
+        -0.25,
+        0.5,
+        -0.75,
+        -1.0
+      ],
+      [
+        0.25,
+        -0.5,
+        -0.75,
+        1.0
+      ],
+      [
+        -0.25,
+        0.5,
+        -0.75,
+        -1.0
+      ],
+      [
+        -0.25,
+        0.5,
+        -0.75,
+        1.0
+      ],
+      [
+        0.25,
+        0.5,
+        -0.75,
+        -1.0
+      ],
+      [
+        0.25,
+        -0.5,
+        -0.75,
+        -1.0
+      ],
+      [
+        0.25,
+        -0.5,
+        0.75,
+        -1.0
+      ],
+      [
+        -0.25,
+        0.5,
+        0.75,
+        -1.0
+      ],
+      [
+        0.25,
+        0.5,
+        0.75,
+        1.0
+      ],
+      [
+        -0.25,
+        0.5,
+        -0.75,
+        1.0
+      ],
+      [
+        -0.25,
+        0.5,
+        -0.75,
+        -1.0
+      ],
+      [
+        -0.25,
+        0.5,
+        0.75,
+        1.0
+      ],
+      [
+        -0.25,
+        -0.5,
+        0.75,
+        1.0
+      ],
+      [
+        -0.25,
+        0.5,
+        0.75,
+        -1.0
+      ],
+      [
+        0.25,
+        -0.5,
+        -0.75,
+        -1.0
+      ],
+      [
+        0.25,
+        -0.5,
+        0.75,
+        1.0
+      ]
+    ],
+    "integrator_state": [
+      -10.25,
+      4.25,
+      -10.25,
+      5.75,
+      -9.75,
+      -11.75,
+      -5.75,
+      -4.25,
+      12.25,
+      5.75,
+      -10.25,
+      11.75,
+      9.75,
+      -4.25,
+      -11.75,
+      10.25
+    ],
+    "rest_action_potential": [
+      -10.25,
+      4.25,
+      -10.25,
+      5.75,
+      -9.75,
+      -11.75,
+      -5.75,
+      -4.25,
+      12.25,
+      5.75,
+      -10.25,
+      11.75,
+      9.75,
+      -4.25,
+      -11.75,
+      10.25
+    ],
+    "recall_trace": [
+      [
+        {
+          "node_index": 0,
+          "port": 0,
+          "value": -0.25,
+          "gate": 1.0,
+          "contribution": -0.25
+        },
+        {
+          "node_index": 1,
+          "port": 1,
+          "value": 0.5,
+          "gate": 1.0,
+          "contribution": 0.5
+        },
+        {
+          "node_index": 2,
+          "port": 2,
+          "value": -0.75,
+          "gate": 1.0,
+          "contribution": -0.75
+        },
+        {
+          "node_index": 3,
+          "port": 3,
+          "value": -1.0,
+          "gate": 1.0,
+          "contribution": -1.0
+        }
+      ],
+      [
+        {
+          "node_index": 0,
+          "port": 0,
+          "value": 0.25,
+          "gate": 1.0,
+          "contribution": 0.25
+        },
+        {
+          "node_index": 1,
+          "port": 1,
+          "value": -0.5,
+          "gate": 1.0,
+          "contribution": -0.5
+        },
+        {
+          "node_index": 2,
+          "port": 2,
+          "value": -0.75,
+          "gate": 1.0,
+          "contribution": -0.75
+        },
+        {
+          "node_index": 3,
+          "port": 3,
+          "value": 1.0,
+          "gate": 1.0,
+          "contribution": 1.0
+        }
+      ],
+      [
+        {
+          "node_index": 0,
+          "port": 0,
+          "value": -0.25,
+          "gate": 1.0,
+          "contribution": -0.25
+        },
+        {
+          "node_index": 1,
+          "port": 1,
+          "value": 0.5,
+          "gate": 1.0,
+          "contribution": 0.5
+        },
+        {
+          "node_index": 2,
+          "port": 2,
+          "value": -0.75,
+          "gate": 1.0,
+          "contribution": -0.75
+        },
+        {
+          "node_index": 3,
+          "port": 3,
+          "value": -1.0,
+          "gate": 1.0,
+          "contribution": -1.0
+        }
+      ],
+      [
+        {
+          "node_index": 0,
+          "port": 0,
+          "value": -0.25,
+          "gate": 1.0,
+          "contribution": -0.25
+        },
+        {
+          "node_index": 1,
+          "port": 1,
+          "value": 0.5,
+          "gate": 1.0,
+          "contribution": 0.5
+        },
+        {
+          "node_index": 2,
+          "port": 2,
+          "value": -0.75,
+          "gate": 1.0,
+          "contribution": -0.75
+        },
+        {
+          "node_index": 3,
+          "port": 3,
+          "value": 1.0,
+          "gate": 1.0,
+          "contribution": 1.0
+        }
+      ],
+      [
+        {
+          "node_index": 0,
+          "port": 0,
+          "value": 0.25,
+          "gate": 1.0,
+          "contribution": 0.25
+        },
+        {
+          "node_index": 1,
+          "port": 1,
+          "value": 0.5,
+          "gate": 1.0,
+          "contribution": 0.5
+        },
+        {
+          "node_index": 2,
+          "port": 2,
+          "value": -0.75,
+          "gate": 1.0,
+          "contribution": -0.75
+        },
+        {
+          "node_index": 3,
+          "port": 3,
+          "value": -1.0,
+          "gate": 1.0,
+          "contribution": -1.0
+        }
+      ],
+      [
+        {
+          "node_index": 0,
+          "port": 0,
+          "value": 0.25,
+          "gate": 1.0,
+          "contribution": 0.25
+        },
+        {
+          "node_index": 1,
+          "port": 1,
+          "value": -0.5,
+          "gate": 1.0,
+          "contribution": -0.5
+        },
+        {
+          "node_index": 2,
+          "port": 2,
+          "value": -0.75,
+          "gate": 1.0,
+          "contribution": -0.75
+        },
+        {
+          "node_index": 3,
+          "port": 3,
+          "value": -1.0,
+          "gate": 1.0,
+          "contribution": -1.0
+        }
+      ],
+      [
+        {
+          "node_index": 0,
+          "port": 0,
+          "value": 0.25,
+          "gate": 1.0,
+          "contribution": 0.25
+        },
+        {
+          "node_index": 1,
+          "port": 1,
+          "value": -0.5,
+          "gate": 1.0,
+          "contribution": -0.5
+        },
+        {
+          "node_index": 2,
+          "port": 2,
+          "value": 0.75,
+          "gate": 1.0,
+          "contribution": 0.75
+        },
+        {
+          "node_index": 3,
+          "port": 3,
+          "value": -1.0,
+          "gate": 1.0,
+          "contribution": -1.0
+        }
+      ],
+      [
+        {
+          "node_index": 0,
+          "port": 0,
+          "value": -0.25,
+          "gate": 1.0,
+          "contribution": -0.25
+        },
+        {
+          "node_index": 1,
+          "port": 1,
+          "value": 0.5,
+          "gate": 1.0,
+          "contribution": 0.5
+        },
+        {
+          "node_index": 2,
+          "port": 2,
+          "value": 0.75,
+          "gate": 1.0,
+          "contribution": 0.75
+        },
+        {
+          "node_index": 3,
+          "port": 3,
+          "value": -1.0,
+          "gate": 1.0,
+          "contribution": -1.0
+        }
+      ],
+      [
+        {
+          "node_index": 0,
+          "port": 0,
+          "value": 0.25,
+          "gate": 1.0,
+          "contribution": 0.25
+        },
+        {
+          "node_index": 1,
+          "port": 1,
+          "value": 0.5,
+          "gate": 1.0,
+          "contribution": 0.5
+        },
+        {
+          "node_index": 2,
+          "port": 2,
+          "value": 0.75,
+          "gate": 1.0,
+          "contribution": 0.75
+        },
+        {
+          "node_index": 3,
+          "port": 3,
+          "value": 1.0,
+          "gate": 1.0,
+          "contribution": 1.0
+        }
+      ],
+      [
+        {
+          "node_index": 0,
+          "port": 0,
+          "value": -0.25,
+          "gate": 1.0,
+          "contribution": -0.25
+        },
+        {
+          "node_index": 1,
+          "port": 1,
+          "value": 0.5,
+          "gate": 1.0,
+          "contribution": 0.5
+        },
+        {
+          "node_index": 2,
+          "port": 2,
+          "value": -0.75,
+          "gate": 1.0,
+          "contribution": -0.75
+        },
+        {
+          "node_index": 3,
+          "port": 3,
+          "value": 1.0,
+          "gate": 1.0,
+          "contribution": 1.0
+        }
+      ],
+      [
+        {
+          "node_index": 0,
+          "port": 0,
+          "value": -0.25,
+          "gate": 1.0,
+          "contribution": -0.25
+        },
+        {
+          "node_index": 1,
+          "port": 1,
+          "value": 0.5,
+          "gate": 1.0,
+          "contribution": 0.5
+        },
+        {
+          "node_index": 2,
+          "port": 2,
+          "value": -0.75,
+          "gate": 1.0,
+          "contribution": -0.75
+        },
+        {
+          "node_index": 3,
+          "port": 3,
+          "value": -1.0,
+          "gate": 1.0,
+          "contribution": -1.0
+        }
+      ],
+      [
+        {
+          "node_index": 0,
+          "port": 0,
+          "value": -0.25,
+          "gate": 1.0,
+          "contribution": -0.25
+        },
+        {
+          "node_index": 1,
+          "port": 1,
+          "value": 0.5,
+          "gate": 1.0,
+          "contribution": 0.5
+        },
+        {
+          "node_index": 2,
+          "port": 2,
+          "value": 0.75,
+          "gate": 1.0,
+          "contribution": 0.75
+        },
+        {
+          "node_index": 3,
+          "port": 3,
+          "value": 1.0,
+          "gate": 1.0,
+          "contribution": 1.0
+        }
+      ],
+      [
+        {
+          "node_index": 0,
+          "port": 0,
+          "value": -0.25,
+          "gate": 1.0,
+          "contribution": -0.25
+        },
+        {
+          "node_index": 1,
+          "port": 1,
+          "value": -0.5,
+          "gate": 1.0,
+          "contribution": -0.5
+        },
+        {
+          "node_index": 2,
+          "port": 2,
+          "value": 0.75,
+          "gate": 1.0,
+          "contribution": 0.75
+        },
+        {
+          "node_index": 3,
+          "port": 3,
+          "value": 1.0,
+          "gate": 1.0,
+          "contribution": 1.0
+        }
+      ],
+      [
+        {
+          "node_index": 0,
+          "port": 0,
+          "value": -0.25,
+          "gate": 1.0,
+          "contribution": -0.25
+        },
+        {
+          "node_index": 1,
+          "port": 1,
+          "value": 0.5,
+          "gate": 1.0,
+          "contribution": 0.5
+        },
+        {
+          "node_index": 2,
+          "port": 2,
+          "value": 0.75,
+          "gate": 1.0,
+          "contribution": 0.75
+        },
+        {
+          "node_index": 3,
+          "port": 3,
+          "value": -1.0,
+          "gate": 1.0,
+          "contribution": -1.0
+        }
+      ],
+      [
+        {
+          "node_index": 0,
+          "port": 0,
+          "value": 0.25,
+          "gate": 1.0,
+          "contribution": 0.25
+        },
+        {
+          "node_index": 1,
+          "port": 1,
+          "value": -0.5,
+          "gate": 1.0,
+          "contribution": -0.5
+        },
+        {
+          "node_index": 2,
+          "port": 2,
+          "value": -0.75,
+          "gate": 1.0,
+          "contribution": -0.75
+        },
+        {
+          "node_index": 3,
+          "port": 3,
+          "value": -1.0,
+          "gate": 1.0,
+          "contribution": -1.0
+        }
+      ],
+      [
+        {
+          "node_index": 0,
+          "port": 0,
+          "value": 0.25,
+          "gate": 1.0,
+          "contribution": 0.25
+        },
+        {
+          "node_index": 1,
+          "port": 1,
+          "value": -0.5,
+          "gate": 1.0,
+          "contribution": -0.5
+        },
+        {
+          "node_index": 2,
+          "port": 2,
+          "value": 0.75,
+          "gate": 1.0,
+          "contribution": 0.75
+        },
+        {
+          "node_index": 3,
+          "port": 3,
+          "value": 1.0,
+          "gate": 1.0,
+          "contribution": 1.0
+        }
+      ]
+    ]
+  },
+  "single": {
+    "mode": "single",
+    "selected": [
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true
+    ],
+    "event_ids": [
+      706040001,
+      706040003,
+      706040005,
+      706040007,
+      706040009,
+      706040011,
+      706040013,
+      706040015,
+      706040017,
+      706040019,
+      706040021,
+      706040023,
+      706040025,
+      706040027,
+      706040029,
+      706040031
+    ],
+    "event_ticks": [
+      10,
+      10,
+      10,
+      10,
+      10,
+      10,
+      10,
+      10,
+      10,
+      10,
+      10,
+      10,
+      10,
+      10,
+      10,
+      10
+    ],
+    "active_ingress_paths": 16,
+    "activation_calls": 1,
+    "configured_recall_node_executions": 16,
+    "recall_node_state": [
+      [
+        -0.25,
+        0.0,
+        0.0,
+        0.0
+      ],
+      [
+        0.25,
+        0.0,
+        0.0,
+        0.0
+      ],
+      [
+        -0.25,
+        0.0,
+        0.0,
+        0.0
+      ],
+      [
+        -0.25,
+        0.0,
+        0.0,
+        0.0
+      ],
+      [
+        0.25,
+        0.0,
+        0.0,
+        0.0
+      ],
+      [
+        0.25,
+        0.0,
+        0.0,
+        0.0
+      ],
+      [
+        0.25,
+        0.0,
+        0.0,
+        0.0
+      ],
+      [
+        -0.25,
+        0.0,
+        0.0,
+        0.0
+      ],
+      [
+        0.25,
+        0.0,
+        0.0,
+        0.0
+      ],
+      [
+        -0.25,
+        0.0,
+        0.0,
+        0.0
+      ],
+      [
+        -0.25,
+        0.0,
+        0.0,
+        0.0
+      ],
+      [
+        -0.25,
+        0.0,
+        0.0,
+        0.0
+      ],
+      [
+        -0.25,
+        0.0,
+        0.0,
+        0.0
+      ],
+      [
+        -0.25,
+        0.0,
+        0.0,
+        0.0
+      ],
+      [
+        0.25,
+        0.0,
+        0.0,
+        0.0
+      ],
+      [
+        0.25,
+        0.0,
+        0.0,
+        0.0
+      ]
+    ],
+    "integrator_state": [
+      -0.25,
+      0.25,
+      -0.25,
+      -0.25,
+      0.25,
+      0.25,
+      0.25,
+      -0.25,
+      0.25,
+      -0.25,
+      -0.25,
+      -0.25,
+      -0.25,
+      -0.25,
+      0.25,
+      0.25
+    ],
+    "rest_action_potential": [
+      -0.25,
+      0.25,
+      -0.25,
+      -0.25,
+      0.25,
+      0.25,
+      0.25,
+      -0.25,
+      0.25,
+      -0.25,
+      -0.25,
+      -0.25,
+      -0.25,
+      -0.25,
+      0.25,
+      0.25
+    ],
+    "recall_trace": [
+      [
+        {
+          "node_index": 0,
+          "port": 0,
+          "value": -0.25,
+          "gate": 1.0,
+          "contribution": -0.25
+        },
+        {
+          "node_index": 1,
+          "port": -1,
+          "value": null,
+          "gate": 0.0,
+          "contribution": 0.0
+        },
+        {
+          "node_index": 2,
+          "port": -1,
+          "value": null,
+          "gate": 0.0,
+          "contribution": 0.0
+        },
+        {
+          "node_index": 3,
+          "port": -1,
+          "value": null,
+          "gate": 0.0,
+          "contribution": 0.0
+        }
+      ],
+      [
+        {
+          "node_index": 0,
+          "port": 0,
+          "value": 0.25,
+          "gate": 1.0,
+          "contribution": 0.25
+        },
+        {
+          "node_index": 1,
+          "port": -1,
+          "value": null,
+          "gate": 0.0,
+          "contribution": 0.0
+        },
+        {
+          "node_index": 2,
+          "port": -1,
+          "value": null,
+          "gate": 0.0,
+          "contribution": 0.0
+        },
+        {
+          "node_index": 3,
+          "port": -1,
+          "value": null,
+          "gate": 0.0,
+          "contribution": 0.0
+        }
+      ],
+      [
+        {
+          "node_index": 0,
+          "port": 0,
+          "value": -0.25,
+          "gate": 1.0,
+          "contribution": -0.25
+        },
+        {
+          "node_index": 1,
+          "port": -1,
+          "value": null,
+          "gate": 0.0,
+          "contribution": 0.0
+        },
+        {
+          "node_index": 2,
+          "port": -1,
+          "value": null,
+          "gate": 0.0,
+          "contribution": 0.0
+        },
+        {
+          "node_index": 3,
+          "port": -1,
+          "value": null,
+          "gate": 0.0,
+          "contribution": 0.0
+        }
+      ],
+      [
+        {
+          "node_index": 0,
+          "port": 0,
+          "value": -0.25,
+          "gate": 1.0,
+          "contribution": -0.25
+        },
+        {
+          "node_index": 1,
+          "port": -1,
+          "value": null,
+          "gate": 0.0,
+          "contribution": 0.0
+        },
+        {
+          "node_index": 2,
+          "port": -1,
+          "value": null,
+          "gate": 0.0,
+          "contribution": 0.0
+        },
+        {
+          "node_index": 3,
+          "port": -1,
+          "value": null,
+          "gate": 0.0,
+          "contribution": 0.0
+        }
+      ],
+      [
+        {
+          "node_index": 0,
+          "port": 0,
+          "value": 0.25,
+          "gate": 1.0,
+          "contribution": 0.25
+        },
+        {
+          "node_index": 1,
+          "port": -1,
+          "value": null,
+          "gate": 0.0,
+          "contribution": 0.0
+        },
+        {
+          "node_index": 2,
+          "port": -1,
+          "value": null,
+          "gate": 0.0,
+          "contribution": 0.0
+        },
+        {
+          "node_index": 3,
+          "port": -1,
+          "value": null,
+          "gate": 0.0,
+          "contribution": 0.0
+        }
+      ],
+      [
+        {
+          "node_index": 0,
+          "port": 0,
+          "value": 0.25,
+          "gate": 1.0,
+          "contribution": 0.25
+        },
+        {
+          "node_index": 1,
+          "port": -1,
+          "value": null,
+          "gate": 0.0,
+          "contribution": 0.0
+        },
+        {
+          "node_index": 2,
+          "port": -1,
+          "value": null,
+          "gate": 0.0,
+          "contribution": 0.0
+        },
+        {
+          "node_index": 3,
+          "port": -1,
+          "value": null,
+          "gate": 0.0,
+          "contribution": 0.0
+        }
+      ],
+      [
+        {
+          "node_index": 0,
+          "port": 0,
+          "value": 0.25,
+          "gate": 1.0,
+          "contribution": 0.25
+        },
+        {
+          "node_index": 1,
+          "port": -1,
+          "value": null,
+          "gate": 0.0,
+          "contribution": 0.0
+        },
+        {
+          "node_index": 2,
+          "port": -1,
+          "value": null,
+          "gate": 0.0,
+          "contribution": 0.0
+        },
+        {
+          "node_index": 3,
+          "port": -1,
+          "value": null,
+          "gate": 0.0,
+          "contribution": 0.0
+        }
+      ],
+      [
+        {
+          "node_index": 0,
+          "port": 0,
+          "value": -0.25,
+          "gate": 1.0,
+          "contribution": -0.25
+        },
+        {
+          "node_index": 1,
+          "port": -1,
+          "value": null,
+          "gate": 0.0,
+          "contribution": 0.0
+        },
+        {
+          "node_index": 2,
+          "port": -1,
+          "value": null,
+          "gate": 0.0,
+          "contribution": 0.0
+        },
+        {
+          "node_index": 3,
+          "port": -1,
+          "value": null,
+          "gate": 0.0,
+          "contribution": 0.0
+        }
+      ],
+      [
+        {
+          "node_index": 0,
+          "port": 0,
+          "value": 0.25,
+          "gate": 1.0,
+          "contribution": 0.25
+        },
+        {
+          "node_index": 1,
+          "port": -1,
+          "value": null,
+          "gate": 0.0,
+          "contribution": 0.0
+        },
+        {
+          "node_index": 2,
+          "port": -1,
+          "value": null,
+          "gate": 0.0,
+          "contribution": 0.0
+        },
+        {
+          "node_index": 3,
+          "port": -1,
+          "value": null,
+          "gate": 0.0,
+          "contribution": 0.0
+        }
+      ],
+      [
+        {
+          "node_index": 0,
+          "port": 0,
+          "value": -0.25,
+          "gate": 1.0,
+          "contribution": -0.25
+        },
+        {
+          "node_index": 1,
+          "port": -1,
+          "value": null,
+          "gate": 0.0,
+          "contribution": 0.0
+        },
+        {
+          "node_index": 2,
+          "port": -1,
+          "value": null,
+          "gate": 0.0,
+          "contribution": 0.0
+        },
+        {
+          "node_index": 3,
+          "port": -1,
+          "value": null,
+          "gate": 0.0,
+          "contribution": 0.0
+        }
+      ],
+      [
+        {
+          "node_index": 0,
+          "port": 0,
+          "value": -0.25,
+          "gate": 1.0,
+          "contribution": -0.25
+        },
+        {
+          "node_index": 1,
+          "port": -1,
+          "value": null,
+          "gate": 0.0,
+          "contribution": 0.0
+        },
+        {
+          "node_index": 2,
+          "port": -1,
+          "value": null,
+          "gate": 0.0,
+          "contribution": 0.0
+        },
+        {
+          "node_index": 3,
+          "port": -1,
+          "value": null,
+          "gate": 0.0,
+          "contribution": 0.0
+        }
+      ],
+      [
+        {
+          "node_index": 0,
+          "port": 0,
+          "value": -0.25,
+          "gate": 1.0,
+          "contribution": -0.25
+        },
+        {
+          "node_index": 1,
+          "port": -1,
+          "value": null,
+          "gate": 0.0,
+          "contribution": 0.0
+        },
+        {
+          "node_index": 2,
+          "port": -1,
+          "value": null,
+          "gate": 0.0,
+          "contribution": 0.0
+        },
+        {
+          "node_index": 3,
+          "port": -1,
+          "value": null,
+          "gate": 0.0,
+          "contribution": 0.0
+        }
+      ],
+      [
+        {
+          "node_index": 0,
+          "port": 0,
+          "value": -0.25,
+          "gate": 1.0,
+          "contribution": -0.25
+        },
+        {
+          "node_index": 1,
+          "port": -1,
+          "value": null,
+          "gate": 0.0,
+          "contribution": 0.0
+        },
+        {
+          "node_index": 2,
+          "port": -1,
+          "value": null,
+          "gate": 0.0,
+          "contribution": 0.0
+        },
+        {
+          "node_index": 3,
+          "port": -1,
+          "value": null,
+          "gate": 0.0,
+          "contribution": 0.0
+        }
+      ],
+      [
+        {
+          "node_index": 0,
+          "port": 0,
+          "value": -0.25,
+          "gate": 1.0,
+          "contribution": -0.25
+        },
+        {
+          "node_index": 1,
+          "port": -1,
+          "value": null,
+          "gate": 0.0,
+          "contribution": 0.0
+        },
+        {
+          "node_index": 2,
+          "port": -1,
+          "value": null,
+          "gate": 0.0,
+          "contribution": 0.0
+        },
+        {
+          "node_index": 3,
+          "port": -1,
+          "value": null,
+          "gate": 0.0,
+          "contribution": 0.0
+        }
+      ],
+      [
+        {
+          "node_index": 0,
+          "port": 0,
+          "value": 0.25,
+          "gate": 1.0,
+          "contribution": 0.25
+        },
+        {
+          "node_index": 1,
+          "port": -1,
+          "value": null,
+          "gate": 0.0,
+          "contribution": 0.0
+        },
+        {
+          "node_index": 2,
+          "port": -1,
+          "value": null,
+          "gate": 0.0,
+          "contribution": 0.0
+        },
+        {
+          "node_index": 3,
+          "port": -1,
+          "value": null,
+          "gate": 0.0,
+          "contribution": 0.0
+        }
+      ],
+      [
+        {
+          "node_index": 0,
+          "port": 0,
+          "value": 0.25,
+          "gate": 1.0,
+          "contribution": 0.25
+        },
+        {
+          "node_index": 1,
+          "port": -1,
+          "value": null,
+          "gate": 0.0,
+          "contribution": 0.0
+        },
+        {
+          "node_index": 2,
+          "port": -1,
+          "value": null,
+          "gate": 0.0,
+          "contribution": 0.0
+        },
+        {
+          "node_index": 3,
+          "port": -1,
+          "value": null,
+          "gate": 0.0,
+          "contribution": 0.0
+        }
+      ]
+    ]
+  },
+  "cut": {
+    "mode": "cut",
+    "selected": [
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true
+    ],
+    "event_ids": [
+      706040001,
+      706040003,
+      706040005,
+      706040007,
+      706040009,
+      706040011,
+      706040013,
+      706040015,
+      706040017,
+      706040019,
+      706040021,
+      706040023,
+      706040025,
+      706040027,
+      706040029,
+      706040031
+    ],
+    "event_ticks": [
+      10,
+      10,
+      10,
+      10,
+      10,
+      10,
+      10,
+      10,
+      10,
+      10,
+      10,
+      10,
+      10,
+      10,
+      10,
+      10
+    ],
+    "active_ingress_paths": 0,
+    "activation_calls": 1,
+    "configured_recall_node_executions": 64,
+    "recall_node_state": [
+      [
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      [
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      [
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      [
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      [
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      [
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      [
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      [
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      [
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      [
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      [
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      [
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      [
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      [
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      [
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      [
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ]
+    ],
+    "integrator_state": [
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0
+    ],
+    "rest_action_potential": [
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0
+    ],
+    "recall_trace": [
+      [
+        {
+          "node_index": 0,
+          "port": 0,
+          "value": -0.25,
+          "gate": 0.0,
+          "contribution": -0.0
+        },
+        {
+          "node_index": 1,
+          "port": 1,
+          "value": 0.5,
+          "gate": 0.0,
+          "contribution": 0.0
+        },
+        {
+          "node_index": 2,
+          "port": 2,
+          "value": -0.75,
+          "gate": 0.0,
+          "contribution": -0.0
+        },
+        {
+          "node_index": 3,
+          "port": 3,
+          "value": -1.0,
+          "gate": 0.0,
+          "contribution": -0.0
+        }
+      ],
+      [
+        {
+          "node_index": 0,
+          "port": 0,
+          "value": 0.25,
+          "gate": 0.0,
+          "contribution": 0.0
+        },
+        {
+          "node_index": 1,
+          "port": 1,
+          "value": -0.5,
+          "gate": 0.0,
+          "contribution": -0.0
+        },
+        {
+          "node_index": 2,
+          "port": 2,
+          "value": -0.75,
+          "gate": 0.0,
+          "contribution": -0.0
+        },
+        {
+          "node_index": 3,
+          "port": 3,
+          "value": 1.0,
+          "gate": 0.0,
+          "contribution": 0.0
+        }
+      ],
+      [
+        {
+          "node_index": 0,
+          "port": 0,
+          "value": -0.25,
+          "gate": 0.0,
+          "contribution": -0.0
+        },
+        {
+          "node_index": 1,
+          "port": 1,
+          "value": 0.5,
+          "gate": 0.0,
+          "contribution": 0.0
+        },
+        {
+          "node_index": 2,
+          "port": 2,
+          "value": -0.75,
+          "gate": 0.0,
+          "contribution": -0.0
+        },
+        {
+          "node_index": 3,
+          "port": 3,
+          "value": -1.0,
+          "gate": 0.0,
+          "contribution": -0.0
+        }
+      ],
+      [
+        {
+          "node_index": 0,
+          "port": 0,
+          "value": -0.25,
+          "gate": 0.0,
+          "contribution": -0.0
+        },
+        {
+          "node_index": 1,
+          "port": 1,
+          "value": 0.5,
+          "gate": 0.0,
+          "contribution": 0.0
+        },
+        {
+          "node_index": 2,
+          "port": 2,
+          "value": -0.75,
+          "gate": 0.0,
+          "contribution": -0.0
+        },
+        {
+          "node_index": 3,
+          "port": 3,
+          "value": 1.0,
+          "gate": 0.0,
+          "contribution": 0.0
+        }
+      ],
+      [
+        {
+          "node_index": 0,
+          "port": 0,
+          "value": 0.25,
+          "gate": 0.0,
+          "contribution": 0.0
+        },
+        {
+          "node_index": 1,
+          "port": 1,
+          "value": 0.5,
+          "gate": 0.0,
+          "contribution": 0.0
+        },
+        {
+          "node_index": 2,
+          "port": 2,
+          "value": -0.75,
+          "gate": 0.0,
+          "contribution": -0.0
+        },
+        {
+          "node_index": 3,
+          "port": 3,
+          "value": -1.0,
+          "gate": 0.0,
+          "contribution": -0.0
+        }
+      ],
+      [
+        {
+          "node_index": 0,
+          "port": 0,
+          "value": 0.25,
+          "gate": 0.0,
+          "contribution": 0.0
+        },
+        {
+          "node_index": 1,
+          "port": 1,
+          "value": -0.5,
+          "gate": 0.0,
+          "contribution": -0.0
+        },
+        {
+          "node_index": 2,
+          "port": 2,
+          "value": -0.75,
+          "gate": 0.0,
+          "contribution": -0.0
+        },
+        {
+          "node_index": 3,
+          "port": 3,
+          "value": -1.0,
+          "gate": 0.0,
+          "contribution": -0.0
+        }
+      ],
+      [
+        {
+          "node_index": 0,
+          "port": 0,
+          "value": 0.25,
+          "gate": 0.0,
+          "contribution": 0.0
+        },
+        {
+          "node_index": 1,
+          "port": 1,
+          "value": -0.5,
+          "gate": 0.0,
+          "contribution": -0.0
+        },
+        {
+          "node_index": 2,
+          "port": 2,
+          "value": 0.75,
+          "gate": 0.0,
+          "contribution": 0.0
+        },
+        {
+          "node_index": 3,
+          "port": 3,
+          "value": -1.0,
+          "gate": 0.0,
+          "contribution": -0.0
+        }
+      ],
+      [
+        {
+          "node_index": 0,
+          "port": 0,
+          "value": -0.25,
+          "gate": 0.0,
+          "contribution": -0.0
+        },
+        {
+          "node_index": 1,
+          "port": 1,
+          "value": 0.5,
+          "gate": 0.0,
+          "contribution": 0.0
+        },
+        {
+          "node_index": 2,
+          "port": 2,
+          "value": 0.75,
+          "gate": 0.0,
+          "contribution": 0.0
+        },
+        {
+          "node_index": 3,
+          "port": 3,
+          "value": -1.0,
+          "gate": 0.0,
+          "contribution": -0.0
+        }
+      ],
+      [
+        {
+          "node_index": 0,
+          "port": 0,
+          "value": 0.25,
+          "gate": 0.0,
+          "contribution": 0.0
+        },
+        {
+          "node_index": 1,
+          "port": 1,
+          "value": 0.5,
+          "gate": 0.0,
+          "contribution": 0.0
+        },
+        {
+          "node_index": 2,
+          "port": 2,
+          "value": 0.75,
+          "gate": 0.0,
+          "contribution": 0.0
+        },
+        {
+          "node_index": 3,
+          "port": 3,
+          "value": 1.0,
+          "gate": 0.0,
+          "contribution": 0.0
+        }
+      ],
+      [
+        {
+          "node_index": 0,
+          "port": 0,
+          "value": -0.25,
+          "gate": 0.0,
+          "contribution": -0.0
+        },
+        {
+          "node_index": 1,
+          "port": 1,
+          "value": 0.5,
+          "gate": 0.0,
+          "contribution": 0.0
+        },
+        {
+          "node_index": 2,
+          "port": 2,
+          "value": -0.75,
+          "gate": 0.0,
+          "contribution": -0.0
+        },
+        {
+          "node_index": 3,
+          "port": 3,
+          "value": 1.0,
+          "gate": 0.0,
+          "contribution": 0.0
+        }
+      ],
+      [
+        {
+          "node_index": 0,
+          "port": 0,
+          "value": -0.25,
+          "gate": 0.0,
+          "contribution": -0.0
+        },
+        {
+          "node_index": 1,
+          "port": 1,
+          "value": 0.5,
+          "gate": 0.0,
+          "contribution": 0.0
+        },
+        {
+          "node_index": 2,
+          "port": 2,
+          "value": -0.75,
+          "gate": 0.0,
+          "contribution": -0.0
+        },
+        {
+          "node_index": 3,
+          "port": 3,
+          "value": -1.0,
+          "gate": 0.0,
+          "contribution": -0.0
+        }
+      ],
+      [
+        {
+          "node_index": 0,
+          "port": 0,
+          "value": -0.25,
+          "gate": 0.0,
+          "contribution": -0.0
+        },
+        {
+          "node_index": 1,
+          "port": 1,
+          "value": 0.5,
+          "gate": 0.0,
+          "contribution": 0.0
+        },
+        {
+          "node_index": 2,
+          "port": 2,
+          "value": 0.75,
+          "gate": 0.0,
+          "contribution": 0.0
+        },
+        {
+          "node_index": 3,
+          "port": 3,
+          "value": 1.0,
+          "gate": 0.0,
+          "contribution": 0.0
+        }
+      ],
+      [
+        {
+          "node_index": 0,
+          "port": 0,
+          "value": -0.25,
+          "gate": 0.0,
+          "contribution": -0.0
+        },
+        {
+          "node_index": 1,
+          "port": 1,
+          "value": -0.5,
+          "gate": 0.0,
+          "contribution": -0.0
+        },
+        {
+          "node_index": 2,
+          "port": 2,
+          "value": 0.75,
+          "gate": 0.0,
+          "contribution": 0.0
+        },
+        {
+          "node_index": 3,
+          "port": 3,
+          "value": 1.0,
+          "gate": 0.0,
+          "contribution": 0.0
+        }
+      ],
+      [
+        {
+          "node_index": 0,
+          "port": 0,
+          "value": -0.25,
+          "gate": 0.0,
+          "contribution": -0.0
+        },
+        {
+          "node_index": 1,
+          "port": 1,
+          "value": 0.5,
+          "gate": 0.0,
+          "contribution": 0.0
+        },
+        {
+          "node_index": 2,
+          "port": 2,
+          "value": 0.75,
+          "gate": 0.0,
+          "contribution": 0.0
+        },
+        {
+          "node_index": 3,
+          "port": 3,
+          "value": -1.0,
+          "gate": 0.0,
+          "contribution": -0.0
+        }
+      ],
+      [
+        {
+          "node_index": 0,
+          "port": 0,
+          "value": 0.25,
+          "gate": 0.0,
+          "contribution": 0.0
+        },
+        {
+          "node_index": 1,
+          "port": 1,
+          "value": -0.5,
+          "gate": 0.0,
+          "contribution": -0.0
+        },
+        {
+          "node_index": 2,
+          "port": 2,
+          "value": -0.75,
+          "gate": 0.0,
+          "contribution": -0.0
+        },
+        {
+          "node_index": 3,
+          "port": 3,
+          "value": -1.0,
+          "gate": 0.0,
+          "contribution": -0.0
+        }
+      ],
+      [
+        {
+          "node_index": 0,
+          "port": 0,
+          "value": 0.25,
+          "gate": 0.0,
+          "contribution": 0.0
+        },
+        {
+          "node_index": 1,
+          "port": 1,
+          "value": -0.5,
+          "gate": 0.0,
+          "contribution": -0.0
+        },
+        {
+          "node_index": 2,
+          "port": 2,
+          "value": 0.75,
+          "gate": 0.0,
+          "contribution": 0.0
+        },
+        {
+          "node_index": 3,
+          "port": 3,
+          "value": 1.0,
+          "gate": 0.0,
+          "contribution": 0.0
+        }
+      ]
+    ]
+  },
+  "assessment": {
+    "gates": {
+      "same_selected_event_all_arms": true,
+      "strict_prior_all_arms": true,
+      "multi_four_coordinate_exact": true,
+      "single_only_first_coordinate": true,
+      "cut_zero_recall_state": true,
+      "multi_downstream_integrator_exact": true,
+      "single_downstream_integrator_exact": true,
+      "cut_downstream_integrator_zero": true,
+      "active_ingress_counts": true,
+      "single_live_activation_each": true,
+      "cut_structure_still_executes": true
+    },
+    "supported": true,
+    "status": "SUPPORTED"
+  },
+  "record_sha256": "6b7c0821d513d8ca0a10bfc547708296c8260292b4f3ad262fc100ed4265e075"
+}
