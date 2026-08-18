@@ -144,6 +144,10 @@ Subject VM 是一个由稳定主体拥有的、内部带分区的统一 node/edg
 
 Subject Graph activation 只消费获准的普通输入：objective/body-state ports、retained node state、bounded ThoughtEvent recall、ordinary feedback ingress 和 graph edges。它们汇入同一 node accumulator；Thought token 与 Action potentials 只是同一图的不同 readout。
 
+对于 prediction/context，长期方向不是把 raw Objective-Fact 历史窗口直接堆入 prediction head，而是让 current fact、strict-prior ThoughtEvent recall、retained graph state 与可寻址关系状态在**同一 tick 的因果前置阶段**汇入统一图。current fact 若用于 recall query，必须先于本 tick 新 ThoughtEvent/Action/world result；不得通过等待下一 tick 的新 token 才让本 tick observation 的 recall 参与 prediction。该合同只规定时序与 owner 边界，具体 addressing 能力是否已实现由 `PARTITIONED_SUBJECT_GRAPH_VM.md` 和活动迭代文档说明。
+
+Objective-Fact 可以包含 source/target/entity-addressed 的客观 interaction facts，但不得因此预设 friend/enemy/trust 或固定价值。raw physical fact 继续作为审计权威；进入 graph/prediction 的数值尺度转换应由中立、coordinate-local、单调/有界的 fact adapter 负责，不得在 adapter 内混合坐标形成 utility。
+
 action system 继续拥有 feasibility mask、categorical sampling、intent 与 world settlement。Subject Graph 不重采样 Action，也不能用未来 consequence 回流当前 sample。
 
 反馈学习的当前结构是：
@@ -200,6 +204,8 @@ trace runtime 为 subject-time alignment 研究提供明确的 experiment-only a
 统一 ThoughtEvent arena 复用同一次 Subject Graph activation 产生的 continuous token，并保存稳定 event identity、parent DAG、bounded retention、checkpoint/clone/lifecycle 与独立计数成本。当前 forward recall 只提供 latest strict-prior / single-ingress bootstrap；它进入普通 graph accumulator，不直接拥有 Objective-Fact、value 或 Action outcome。
 
 极短暂 thought 与较长期 memory 必须共享同一种 ThoughtEvent 表示和 identity；未来 multi-history/read-head 只能扩展寻址/容量，不得引入第二套“短思维 token”。
+
+面向 prediction 的 recall 仍复用这一个 memory owner。目标时序是 `current fact -> bounded strict-prior recall -> current fact + recalled state -> same-tick graph/prediction`；不得为 prediction 另建专用 memory，也不得读取同 tick 尚未提交的新 ThoughtEvent。关系历史可通过 entity-addressed memory/局部关系状态参与 recall，但关系意义必须由图学习而非 adapter 预设。
 
 communication 只通过物理 SignalEvent channel 与中立 adapter 接入统一 graph。当前兼容 receiver seam 是 `physical direct message → ReceivedSignalEventBatch → legacy 3-channel adapter`；sender/target projection 从普通 graph state 产生无预设语义 carrier/score。adapter 可以独立演化/计费，但不拥有对象词义、价值、语法或社会角色；candidate discovery 和 world transport 仍由各自普通 owner 负责。
 
