@@ -1195,6 +1195,34 @@
       ],
       "result": "Canonical target 3522cc152b2bd16f3a17e4e1fd7295dd0d94eee69bf1089c47eb0d6955d5fcb0 frozen from source 3a3401f19b72c193d9d7d59fcc7cd33472e3e959; source identity verifies 15/15 before formal execution.",
       "claim_boundary": "Preregistration identity only; no 708xx execution yet."
+    },
+    {
+      "id": "EVID-PRED-LRQ0-DEVELOPMENT",
+      "experiment_id": "PRED-LRQ0",
+      "class": "DEVELOPMENT_SUPPORTED",
+      "artifacts": [
+        "studies/d1z_subject_vm_prediction_shared_latent_recall_query_plrq0_v1/target.json",
+        "studies/d1z_subject_vm_prediction_shared_latent_recall_query_plrq0_v1/frozen/development_report.json",
+        "studies/d1z_subject_vm_prediction_shared_latent_recall_query_plrq0_v1/frozen/raw/seed_70801.json",
+        "studies/d1z_subject_vm_prediction_shared_latent_recall_query_plrq0_v1/frozen/raw/seed_70802.json",
+        "studies/d1z_subject_vm_prediction_shared_latent_recall_query_plrq0_v1/frozen/raw/seed_70803.json",
+        "studies/d1z_subject_vm_prediction_shared_latent_recall_query_plrq0_v1/frozen/raw/seed_70804.json",
+        "studies/d1z_subject_vm_prediction_shared_latent_recall_query_plrq0_v1/frozen/query_route_audit.json",
+        "docs/results/PRED_LRQ0_SHARED_LATENT_TOKEN_RECALL_DEVELOPMENT.md"
+      ],
+      "result": "Fresh 70801..70804 are 4/4 supported. Predictor/solver request-source selection is exact-neutral; masked query coordinates are exact-null; request-cut is zero; disjoint selected-token coordinates enter the same live activation.",
+      "claim_boundary": "Bounded Shared ThoughtEvent latent-token query/access route only."
+    },
+    {
+      "id": "EVID-PRED-LRQ0-INDEPENDENT-ASSESSMENT",
+      "experiment_id": "PRED-LRQ0",
+      "class": "INDEPENDENT_RAW_ONLY_ASSESSMENT",
+      "artifacts": [
+        "studies/d1z_subject_vm_prediction_shared_latent_recall_query_plrq0_v1/frozen/independent_assessment.json",
+        "studies/d1z_subject_vm_prediction_shared_latent_recall_query_plrq0_v1/independent_assessment.py"
+      ],
+      "result": "Independent raw-only assessor recomputes all gates for 70801..70804 and reports 4/4 all-gates.",
+      "claim_boundary": "Assessment of frozen LRQ0 gates only."
     }
   ]
 }

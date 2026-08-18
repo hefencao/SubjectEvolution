@@ -1,9 +1,7 @@
 {
   "format_version": 1,
   "active_experiment_id": "PRED-LRQ0",
-  "next_experiment_ids": [
-    "PRED-LRQ0"
-  ],
+  "next_experiment_ids": [],
   "experiments": [
     {
       "id": "SG-55",
@@ -1466,7 +1464,7 @@
     },
     {
       "id": "PRED-LRQ0",
-      "status": "PREREGISTERED_NOT_RUN",
+      "status": "COMPLETE_DEVELOPMENT_SUPPORTED",
       "purpose": "Test only whether predictor/solver/future branches can submit the same value-neutral partial latent-token query to the existing Shared ThoughtEvent Recall owner and receive source-neutral strict-prior selection plus existing multi-coordinate ingress.",
       "stop_conditions": [
         "Stop if qualification requires branch-local memory/similarity owners, semantic goal/desire ports, multi-history merge, reward/value/Q/planner/rollout or topology owner.",
@@ -1505,14 +1503,15 @@
       "evidence_ids": [
         "EVID-PRED-LRQ0-OWNER-AUDIT",
         "EVID-PRED-LRQ0-IMPLEMENTATION",
-        "EVID-PRED-LRQ0-DIAGNOSTIC"
+        "EVID-PRED-LRQ0-DIAGNOSTIC",
+        "EVID-PRED-LRQ0-TARGET-FREEZE",
+        "EVID-PRED-LRQ0-DEVELOPMENT",
+        "EVID-PRED-LRQ0-INDEPENDENT-ASSESSMENT"
       ],
       "stop_first_enforced": true,
-      "formal_evidence": false,
-      "implementation_note": "Canonical target frozen from authoritative preregistration source. 707xx remains diagnostic-only; formal fresh 70801..70804 not yet run.",
-      "next_experiment_ids": [
-        "PRED-LRQ0"
-      ],
+      "formal_evidence": true,
+      "implementation_note": "Fresh 70801..70804 are 4/4 supported against frozen target; independent raw-only assessor 4/4 all-gates. Query/source/mask route closed bounded; learned query generation and recursive prediction remain open.",
+      "next_experiment_ids": [],
       "runbook": "studies/d1z_subject_vm_prediction_shared_latent_recall_query_plrq0_v1/LOCAL_RUN_COMMANDS.md",
       "authoritative_preregistration_source": "3a3401f19b72c193d9d7d59fcc7cd33472e3e959",
       "target_sha256": "3522cc152b2bd16f3a17e4e1fd7295dd0d94eee69bf1089c47eb0d6955d5fcb0",
