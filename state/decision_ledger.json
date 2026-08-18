@@ -718,6 +718,11 @@
       "id": "DEC-PRED-SV4-IMPLEMENTATION",
       "status": "CONFIRMED_IMPLEMENTATION_BOUNDARY",
       "decision": "Implement PRED-SV4 only as a study-side composition of frozen PRED-SV3 sampled Action arrays with existing SUBJ-OA1 custody transitions and ordinary contested-transfer physics. Retain all eight canonical Actions; compare aligned versus only-A0/A1 custody-map swap using objective contained/material-retention outcomes. No shared owner delta and no absolute-retention/whole-policy-optimality claim. Formal execution remains blocked until fresh preregistration/target freeze."
+    },
+    {
+      "id": "DEC-PRED-SV4-PREREG-SOURCE",
+      "status": "FROZEN_PROTOCOL_PENDING_TARGET",
+      "decision": "Freeze PRED-SV4 study-only physical-closure protocol before target generation: fresh formal seeds 69401..69408 (693xx excluded after nonformal smoke exposure); exact frozen PRED-SV3 whole-eight-Action arrays; four recoding/context cells per source; aligned versus only-A0/A1 contained/exposed map swap with paired physical seed/identity/tick; other six Actions retained ordinary unmapped/released; contained and full-material-retention gains >=1 in all 32 cells; 8/8 sources required. Formal execution forbidden until target freeze."
     }
   ]
 }

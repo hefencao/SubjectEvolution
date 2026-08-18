@@ -1162,7 +1162,7 @@
     },
     {
       "id": "PRED-SV4",
-      "status": "IMPLEMENTED_NOT_PREREGISTERED",
+      "status": "PREREGISTRATION_SOURCE_FROZEN_TARGET_PENDING",
       "evidence_class": "DEVELOPMENT",
       "source_doc": "docs/迭代/v0.193_PRED_SV4_采样Action到物理保有闭环.md",
       "purpose": "Compose frozen PRED-SV3 whole eight-Action sampled sequences with the existing SUBJ-OA1 object-custody actuator and ordinary contested-transfer physics; qualify aligned-vs-A0/A1-map-swap physical retention gain only, not whole-policy optimality.",
@@ -1211,12 +1211,14 @@
         "EVID-SG44-FORMAL",
         "EVID-SG57-FORMAL",
         "EVID-PRED-SV4-OWNER-AUDIT",
-        "EVID-PRED-SV4-IMPLEMENTATION"
+        "EVID-PRED-SV4-IMPLEMENTATION",
+        "EVID-PRED-SV4-PREREG-SOURCE"
       ],
       "stop_first_enforced": true,
       "formal_evidence": false,
       "runbook": "studies/d1z_subject_vm_prediction_physical_closure_psv4_v1/LOCAL_RUN_COMMANDS.md",
-      "implementation_note": "Study-only physical runner replays exact frozen PRED-SV3 whole-eight-Action arrays through existing SUBJ-OA1 custody transitions and ordinary contested-transfer physics. Smoke tests cover negative/positive folds and all four recoding/context cells; aligned-vs-map-swap contained/material-retention gains are positive without filtering unrelated Actions. No shared runtime/config/storage/checkpoint/policy/environment delta. Formal seeds remain unauthorized pending fresh preregistration/target freeze."
+      "implementation_note": "Study-only physical closure implemented with exact frozen PRED-SV3 whole-eight-Action arrays, existing SUBJ-OA1 custody transitions and ordinary contested-transfer physics. Smoke used nonformal seed 69301; therefore all 693xx are excluded from formal use. No shared owner delta.",
+      "preregistration_protocol": "Fresh formal seeds 69401..69408 map one-to-one to the 8 frozen PRED-SV3 sources. Every upstream sampled Action is retained. Four cells/source (a0_basis/a1_basis × heldout/mirror) each compare aligned versus only-A0/A1 custody-map swap under paired physical seed/IDs/ticks. All 32 cells require contained gain >=1 and full-material-retention gain >=1; 8/8 sources required. Formal execution forbidden until canonical target freeze."
     }
   ]
 }
