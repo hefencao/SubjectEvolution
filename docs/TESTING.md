@@ -32,6 +32,7 @@
 - core batch hard deadline=`90s`；
 - 每个 batch 使用独立 process group/session，timeout 或 parent 退出后清理 descendants；
 - exact-patch replay 回归保持 core；为满足 90s 单 batch deadline，多个 replay 场景按文件拆分且每个 replay test file 强制单文件独立 process；不得删减场景或提高 timeout 代替拆分；
+- Git-heavy promotion handoff 回归同样保持 core，并以单文件 isolated process 运行，避免与前置混合 batch 累计占用同一个 90s deadline；
 - report 在新执行 batch 后原子 checkpoint；
 - `--resume` 只有在 source fingerprint、suite、shards、batch size、timeout 一致时复用。
 
