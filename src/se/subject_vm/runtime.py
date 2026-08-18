@@ -17,6 +17,7 @@ from .activation_contribution import snapshot_temporary_write_lineage
 from .config import (
     SUBJECT_VM_THOUGHT_EVENT_RECALL_FACT_ADDRESSED_SCHEMA,
     SUBJECT_VM_THOUGHT_EVENT_RECALL_FACT_ADDRESSED_MULTI_INGRESS_SCHEMA,
+    SUBJECT_VM_THOUGHT_EVENT_RECALL_LATENT_TOKEN_QUERY_MULTI_INGRESS_SCHEMA,
     SUBJECT_VM_POLICY_DECISION_ELIGIBILITY_SCHEMA,
     SUBJECT_VM_POLICY_DECISION_ELIGIBILITY_ANCESTRY_SCHEMA,
     SubjectVMConfig,
@@ -59,6 +60,10 @@ from .topology_evolution import (
 from .evaluation import SubjectVMEvaluationLedger
 from .lifecycle import inherit_birth_rows, release_dead_rows
 from .live_write import SubjectVMLiveWriteLedger
+from .recall_request import (
+    SUBJECT_VM_RECALL_REQUEST_LATENT_TOKEN_QUERY_SCHEMA,
+    SubjectVMThoughtEventRecallRequest,
+)
 from .recall_cost import (
     SubjectVMRecallPhysicalCostBatch,
     build_recall_physical_cost_batch,
@@ -387,6 +392,7 @@ class SubjectVMRuntime:
             SubjectVMThoughtEventRecallSelectionBatch, np.ndarray
         ] | None = None
         self.last_recall_physical_cost_batch: SubjectVMRecallPhysicalCostBatch | None = None
+        self.last_thought_event_recall_selection: SubjectVMThoughtEventRecallSelectionBatch | None = None
         self.last_topology_physical_cost_batch: SubjectVMTopologyPhysicalCostBatch | None = None
         self.last_feedback_physical_cost_batch: SubjectVMFeedbackPhysicalCostBatch | None = None
         self.last_feedback_plasticity_batch: SubjectVMFeedbackPlasticityBatch | None = None
@@ -889,10 +895,12 @@ class SubjectVMRuntime:
         output_width: int,
         contribution_trace_rows: np.ndarray | None = None,
         knowledge_response_observation: object | None = None,
+        thought_event_recall_request: SubjectVMThoughtEventRecallRequest | None = None,
     ) -> SubjectVMActivationResult:
         if not self.activation_enabled or self.storage is None:
             raise RuntimeError("subject_vm activation is not enabled")
         self.last_recall_physical_cost_batch = None
+        self.last_thought_event_recall_selection = None
         self.last_topology_physical_cost_batch = None
         self.last_feedback_physical_cost_batch = None
         if (
@@ -934,10 +942,10 @@ class SubjectVMRuntime:
             recall_parent_weights = np.zeros(normalized_recall_rows.size, dtype=np.float32)
             configured_path_mask = np.zeros(normalized_recall_rows.size, dtype=bool)
             active_path_counts = np.zeros(normalized_recall_rows.size, dtype=np.int32)
-            multi_ingress = (
-                self.cfg.thought_event.recall.schema
-                == SUBJECT_VM_THOUGHT_EVENT_RECALL_FACT_ADDRESSED_MULTI_INGRESS_SCHEMA
-            )
+            multi_ingress = self.cfg.thought_event.recall.schema in {
+                SUBJECT_VM_THOUGHT_EVENT_RECALL_FACT_ADDRESSED_MULTI_INGRESS_SCHEMA,
+                SUBJECT_VM_THOUGHT_EVENT_RECALL_LATENT_TOKEN_QUERY_MULTI_INGRESS_SCHEMA,
+            }
             for index, row in enumerate(normalized_recall_rows.tolist()):
                 paths = np.flatnonzero(
                     self.storage.node_expressed[row]
@@ -971,10 +979,13 @@ class SubjectVMRuntime:
                 if phenotype_cost_cfg.enabled
                 else None
             )
+            query_requested_mask = None
             if self.cfg.thought_event.recall.schema in {
                 SUBJECT_VM_THOUGHT_EVENT_RECALL_FACT_ADDRESSED_SCHEMA,
                 SUBJECT_VM_THOUGHT_EVENT_RECALL_FACT_ADDRESSED_MULTI_INGRESS_SCHEMA,
             }:
+                if thought_event_recall_request is not None:
+                    raise ValueError("fact-addressed recall does not accept a branch latent-token request")
                 recall_selection = self.thought_event_arena.select_fact_addressed_prior(
                     normalized_recall_rows,
                     tick=int(tick),
@@ -982,17 +993,54 @@ class SubjectVMRuntime:
                     accounting=self.thought_event_recall_accounting,
                     eligible=eligible,
                 )
+            elif (
+                self.cfg.thought_event.recall.schema
+                == SUBJECT_VM_THOUGHT_EVENT_RECALL_LATENT_TOKEN_QUERY_MULTI_INGRESS_SCHEMA
+            ):
+                if thought_event_recall_request is None:
+                    query_requested_mask = np.zeros(normalized_recall_rows.size, dtype=bool)
+                    normalized_request = SubjectVMThoughtEventRecallRequest(
+                        query_schema=SUBJECT_VM_RECALL_REQUEST_LATENT_TOKEN_QUERY_SCHEMA,
+                        request_source="no-request",
+                        requested=query_requested_mask,
+                        query_tokens=np.zeros(
+                            (normalized_recall_rows.size, self.thought_event_arena.token_width),
+                            dtype=np.float32,
+                        ),
+                        query_coordinate_mask=np.zeros(
+                            (normalized_recall_rows.size, self.thought_event_arena.token_width),
+                            dtype=bool,
+                        ),
+                    )
+                else:
+                    normalized_request = thought_event_recall_request.normalized(
+                        row_count=int(normalized_recall_rows.size),
+                        token_width=int(self.thought_event_arena.token_width),
+                    )
+                    query_requested_mask = np.asarray(normalized_request.requested, dtype=bool)
+                recall_selection = self.thought_event_arena.select_latent_token_query_prior(
+                    normalized_recall_rows,
+                    tick=int(tick),
+                    request=normalized_request,
+                    accounting=self.thought_event_recall_accounting,
+                    eligible=eligible,
+                )
             else:
+                if thought_event_recall_request is not None:
+                    raise ValueError("legacy latest-prior recall does not accept a branch latent-token request")
                 recall_selection = self.thought_event_arena.select_latest_prior(
                     normalized_recall_rows,
                     tick=int(tick),
                     accounting=self.thought_event_recall_accounting,
                     eligible=eligible,
                 )
+            self.last_thought_event_recall_selection = recall_selection
             eligible_rows = (
                 np.ones(normalized_recall_rows.size, dtype=bool)
                 if eligible is None else np.asarray(eligible, dtype=bool)
             )
+            if query_requested_mask is not None:
+                eligible_rows &= query_requested_mask
             recall_search_units = eligible_rows.astype(np.int64) * int(self.thought_event_arena.capacity) * int(self.cfg.thought_event.recall.search_per_slot_cost_units)
             recall_read_units = recall_selection.selected.astype(np.int64) * (
                 int(self.cfg.thought_event.recall.read_base_cost_units)

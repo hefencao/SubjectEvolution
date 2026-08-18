@@ -1147,6 +1147,31 @@
       ],
       "result": "Target 67f329ebb53c2aeca51ad90b412d0c82756cc4f5fb751898b64cc7b9712a8384 / fresh 70601..70604: development 4/4 supported and independent raw-only 4/4 all-gates. 64/64 rows preserve exact selected strict-prior event across multi/single/cut; multi reconstructs four independent coordinates and downstream integration, single exposes only coordinate 0, cut has zero active ingress while selection/configured paths remain. Aggregate active ingress multi/single/cut = 256/64/0; all arms one live activation.",
       "claim_boundary": "Bounded one-history multi-coordinate ThoughtEvent read bandwidth only; no fixed goal/desire coordinate, branch-conditioned query, prediction-failure recursion, deep solver, long-horizon prediction, value/Q/planner or topology claim."
+    },
+    {
+      "id": "EVID-PRED-LRQ0-OWNER-AUDIT",
+      "experiment_id": "PRED-LRQ0",
+      "class": "OWNER_SOURCE_AUDIT",
+      "artifacts": [
+        "docs/results/PRED_LRQ0_SHARED_LATENT_TOKEN_RECALL_OWNER_AUDIT.md",
+        "src/se/subject_vm/association.py",
+        "src/se/subject_vm/thought_event.py",
+        "src/se/subject_vm/runtime.py"
+      ],
+      "result": "Existing token-similarity math and ThoughtEvent memory/read owners suffice; missing capability is a live branch-neutral latent-token query route. No new memory/Goal/value/planner owner admitted.",
+      "claim_boundary": "Source/owner audit only."
+    },
+    {
+      "id": "EVID-PRED-LRQ0-IMPLEMENTATION",
+      "experiment_id": "PRED-LRQ0",
+      "class": "IMPLEMENTATION_DIAGNOSTIC_READY",
+      "artifacts": [
+        "src/se/subject_vm/recall_request.py",
+        "tests/test_subject_vm_pred_lrq0_shared_latent_query.py",
+        "docs/迭代/v0.193_PRED_LRQ0_共享latent_token召回查询.md"
+      ],
+      "result": "Default-off branch-neutral request ABI and latent-token live recall schema implemented; direct tests show partial-query selection, request-source neutrality, request-cut null and legacy schema isolation. Formal mechanism assay/target not yet frozen.",
+      "claim_boundary": "Implementation readiness only; no formal branch-query competence claim."
     }
   ]
 }

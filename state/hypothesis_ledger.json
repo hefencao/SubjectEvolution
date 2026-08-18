@@ -1285,6 +1285,70 @@
           "next_experiment_ids": []
         }
       ]
+    },
+    {
+      "issue_id": "ISSUE-PRED-LRQ0",
+      "status": "ACTIVE_IMPLEMENTED_NOT_PREREGISTERED",
+      "question": "After PRED-RBW0 restores multiple coordinates from one selected memory, is deep-branch recall limited by query exposure/geometry, a missing live shared route, value semantics, selection pressure, or assay identifiability?",
+      "competing_explanations": [
+        {
+          "id": "HYP-PREDLRQ0-A-QUERY-EXPOSURE",
+          "class": "A_signal_exposure_insufficient",
+          "status": "IMPLEMENTED_DIAGNOSTIC_PENDING",
+          "statement": "A branch may already produce enough latent token coordinates for content addressing; test partial-query geometry before adding semantic ports or another memory owner.",
+          "evidence_ids": [
+            "EVID-PRED-LRQ0-OWNER-AUDIT"
+          ],
+          "next_experiment_ids": [
+            "PRED-LRQ0"
+          ]
+        },
+        {
+          "id": "HYP-PREDLRQ0-B-ROUTE",
+          "class": "B_owner_missing",
+          "status": "ROUTE_GAP_IMPLEMENTED_NOT_QUALIFIED",
+          "statement": "Existing token cosine and ThoughtEvent owner are present but no live pre-activation ABI accepts branch-produced latent queries. The admitted change is only that route.",
+          "evidence_ids": [
+            "EVID-PRED-LRQ0-OWNER-AUDIT",
+            "EVID-PRED-LRQ0-IMPLEMENTATION"
+          ],
+          "next_experiment_ids": [
+            "PRED-LRQ0"
+          ]
+        },
+        {
+          "id": "HYP-PREDLRQ0-C-VALUE",
+          "class": "C_value_system_absent",
+          "status": "OPEN_NOT_TESTED",
+          "statement": "Latent-token similarity and recalled coordinates remain value-neutral; LRQ0 does not test whether any recalled state has correct goal/desire/value semantics.",
+          "evidence_ids": [
+            "EVID-PRED-LRQ0-OWNER-AUDIT"
+          ],
+          "next_experiment_ids": []
+        },
+        {
+          "id": "HYP-PREDLRQ0-D-SELECTION",
+          "class": "D_selection_pressure_insufficient",
+          "status": "OPEN_NOT_TESTED",
+          "statement": "LRQ0 does not change long-tick training, knowledge propagation or selection pressure.",
+          "evidence_ids": [
+            "EVID-PRED-LRQ0-OWNER-AUDIT"
+          ],
+          "next_experiment_ids": []
+        },
+        {
+          "id": "HYP-PREDLRQ0-E-IDENTIFIABILITY",
+          "class": "E_task_not_identifiable",
+          "status": "DIRECT_SOURCE_NEUTRAL_ASSAY_IMPLEMENTED",
+          "statement": "Older-match/newer-distractor partial query plus request-cut and cross-request_source equivalence can isolate query geometry and owner routing from recency, branch identity and read bandwidth.",
+          "evidence_ids": [
+            "EVID-PRED-LRQ0-IMPLEMENTATION"
+          ],
+          "next_experiment_ids": [
+            "PRED-LRQ0"
+          ]
+        }
+      ]
     }
   ],
   "mechanism_proposals": [
@@ -1405,6 +1469,18 @@
       "existing_mechanisms_inadequate_reason": "Legacy T3/PRED-CTX0 schemas hard-freeze one ingress path despite full-token storage and per-node recall plumbing. Existing association/query mechanisms do not increase live selected-token read bandwidth.",
       "next_experiment_id": null,
       "note": "Fresh 70601..70604 support one-history multi-coordinate read bandwidth. Goal/desire remains latent ThoughtEvent state; branch-conditioned token query and deep solver remain unqualified."
+    },
+    {
+      "id": "MECH-PRED-LRQ0",
+      "status": "IMPLEMENTED_NOT_QUALIFIED",
+      "mechanism_kind": "route",
+      "statement": "Allow a branch to submit a role-neutral partial/full latent-token query and coordinate mask to the existing ThoughtEvent arena, reusing existing token cosine/tie-break mathematics and PRED-RBW0 multi-coordinate ingress.",
+      "unexplained_observation_evidence_ids": [
+        "EVID-PRED-LRQ0-OWNER-AUDIT"
+      ],
+      "existing_mechanisms_inadequate_reason": "Existing current-fact recall cannot be driven by predictor/solver latent state, while existing token-similarity association occurs only after activation. The missing piece is a live shared query route, not another memory owner.",
+      "next_experiment_id": "PRED-LRQ0",
+      "note": "Goal/desire remains latent ThoughtEvent state; request_source is provenance only. Automatic query generation/deep solver remain unqualified."
     }
   ],
   "mechanism_admission_rule": {

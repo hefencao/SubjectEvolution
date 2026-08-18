@@ -61,6 +61,9 @@ SUBJECT_VM_THOUGHT_EVENT_RECALL_FACT_ADDRESSED_SCHEMA = "single-fact-addressed-p
 SUBJECT_VM_THOUGHT_EVENT_RECALL_FACT_ADDRESSED_MULTI_INGRESS_SCHEMA = (
     "bounded-multi-coordinate-fact-addressed-prior-thought-event-recall-v1"
 )
+SUBJECT_VM_THOUGHT_EVENT_RECALL_LATENT_TOKEN_QUERY_MULTI_INGRESS_SCHEMA = (
+    "bounded-multi-coordinate-latent-token-query-prior-thought-event-recall-v1"
+)
 SUBJECT_VM_RECALL_STRUCTURE_EVOLUTION_DISABLED_SCHEMA = "disabled"
 SUBJECT_VM_RECALL_STRUCTURE_EVOLUTION_SCHEMA = "bounded-heritable-recall-structure-v1"
 SUBJECT_VM_RECALL_STRUCTURE_COST_DISABLED_SCHEMA = "disabled"
@@ -447,6 +450,7 @@ class SubjectVMThoughtEventRecallConfig:
     content_mode: str = "identity"
     min_age_ticks: int = 0
     max_ingress_paths: int = 0
+    query_similarity_threshold: float = 0.0
     search_per_slot_cost_units: int = 0
     read_base_cost_units: int = 0
     read_per_coordinate_cost_units: int = 0
@@ -1350,6 +1354,7 @@ def _load_thought_event_recall_config(raw: Any) -> SubjectVMThoughtEventRecallCo
         "content_mode",
         "min_age_ticks",
         "max_ingress_paths",
+        "query_similarity_threshold",
         "search_per_slot_cost_units",
         "read_base_cost_units",
         "read_per_coordinate_cost_units",
@@ -1365,6 +1370,7 @@ def _load_thought_event_recall_config(raw: Any) -> SubjectVMThoughtEventRecallCo
         content_mode=str(raw.get("content_mode", "identity")),
         min_age_ticks=int(raw.get("min_age_ticks", 0)),
         max_ingress_paths=int(raw.get("max_ingress_paths", 0)),
+        query_similarity_threshold=float(raw.get("query_similarity_threshold", 0.0)),
         search_per_slot_cost_units=int(raw.get("search_per_slot_cost_units", 0)),
         read_base_cost_units=int(raw.get("read_base_cost_units", 0)),
         read_per_coordinate_cost_units=int(raw.get("read_per_coordinate_cost_units", 0)),
@@ -2087,6 +2093,7 @@ def _validate_thought_event_recall(
         SUBJECT_VM_THOUGHT_EVENT_RECALL_SCHEMA,
         SUBJECT_VM_THOUGHT_EVENT_RECALL_FACT_ADDRESSED_SCHEMA,
         SUBJECT_VM_THOUGHT_EVENT_RECALL_FACT_ADDRESSED_MULTI_INGRESS_SCHEMA,
+        SUBJECT_VM_THOUGHT_EVENT_RECALL_LATENT_TOKEN_QUERY_MULTI_INGRESS_SCHEMA,
     } or not cfg.enabled:
         raise ValueError(
             "enabled subject_vm thought_event recall requires an approved recall schema"
@@ -2101,6 +2108,8 @@ def _validate_thought_event_recall(
     }:
         if cfg.max_ingress_paths != 1:
             raise ValueError("legacy T3/PRED-CTX0 recall supports exactly one ingress path")
+        if float(cfg.query_similarity_threshold) != 0.0:
+            raise ValueError("legacy recall requires zero latent-token query threshold")
     else:
         maximum = min(16, int(trace.token_width))
         if not 2 <= int(cfg.max_ingress_paths) <= maximum:
@@ -2108,6 +2117,16 @@ def _validate_thought_event_recall(
                 "bounded multi-coordinate recall max_ingress_paths must be in "
                 f"[2, {maximum}]"
             )
+        if (
+            cfg.schema != SUBJECT_VM_THOUGHT_EVENT_RECALL_LATENT_TOKEN_QUERY_MULTI_INGRESS_SCHEMA
+            and float(cfg.query_similarity_threshold) != 0.0
+        ):
+            raise ValueError("fact-addressed multi-coordinate recall requires zero latent-token query threshold")
+        if (
+            cfg.schema == SUBJECT_VM_THOUGHT_EVENT_RECALL_LATENT_TOKEN_QUERY_MULTI_INGRESS_SCHEMA
+            and not 0.0 <= float(cfg.query_similarity_threshold) <= 1.0
+        ):
+            raise ValueError("latent-token recall query similarity threshold must be in [0, 1]")
     if thought_event.max_parent_count < 1:
         raise ValueError("thought_event recall requires parent DAG capacity")
     if trace.token_width <= 0:
@@ -3276,6 +3295,7 @@ def _disabled_thought_event_recall_payload(value: Any) -> bool:
         and value.get("content_mode", "identity") == "identity"
         and int(value.get("min_age_ticks", 0)) == 0
         and int(value.get("max_ingress_paths", 0)) == 0
+        and float(value.get("query_similarity_threshold", 0.0)) == 0.0
         and int(value.get("search_per_slot_cost_units", 0)) == 0
         and int(value.get("read_base_cost_units", 0)) == 0
         and int(value.get("read_per_coordinate_cost_units", 0)) == 0
@@ -3823,6 +3843,7 @@ __all__ = [
     "SUBJECT_VM_THOUGHT_EVENT_RECALL_SCHEMA",
     "SUBJECT_VM_THOUGHT_EVENT_RECALL_FACT_ADDRESSED_SCHEMA",
     "SUBJECT_VM_THOUGHT_EVENT_RECALL_FACT_ADDRESSED_MULTI_INGRESS_SCHEMA",
+    "SUBJECT_VM_THOUGHT_EVENT_RECALL_LATENT_TOKEN_QUERY_MULTI_INGRESS_SCHEMA",
     "SUBJECT_VM_RECALL_STRUCTURE_EVOLUTION_DISABLED_SCHEMA",
     "SUBJECT_VM_RECALL_STRUCTURE_EVOLUTION_SCHEMA",
     "SUBJECT_VM_RECALL_STRUCTURE_COST_DISABLED_SCHEMA",

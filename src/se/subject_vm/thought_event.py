@@ -13,7 +13,9 @@ from typing import Any
 
 import numpy as np
 
+from .association import rank_token_similarity_candidates
 from .config import SubjectVMConfig
+from .recall_request import SubjectVMThoughtEventRecallRequest
 from .ports import SUBJECT_VM_INPUT_PORTS
 
 THOUGHT_EVENT_ARENA_SCHEMA_V1 = "se-subject-vm-thought-event-arena-t1-v1"
@@ -55,6 +57,9 @@ class SubjectVMThoughtEventRecallSelectionBatch:
     raw_tokens: np.ndarray
     recalled_tokens: np.ndarray
     content_mode: str
+    similarities: np.ndarray | None = None
+    request_source: str = ""
+    query_schema: str = ""
 
 
 @dataclass
@@ -663,6 +668,125 @@ class SubjectVMThoughtEventArena:
         return SubjectVMThoughtEventRecallSelectionBatch(
             tick=now, rows=normalized.copy(), selected=selected, event_ids=event_ids,
             event_ticks=event_ticks, raw_tokens=raw_tokens, recalled_tokens=recalled, content_mode=mode
+        )
+
+    def select_latent_token_query_prior(
+        self,
+        rows: np.ndarray,
+        *,
+        tick: int,
+        request: SubjectVMThoughtEventRecallRequest,
+        accounting: SubjectVMThoughtEventRecallAccounting,
+        eligible: np.ndarray | None = None,
+    ) -> SubjectVMThoughtEventRecallSelectionBatch:
+        """Select one strict-prior ThoughtEvent from a partial latent-token query.
+
+        The query is branch-produced, but selection remains owned here.
+        ``request_source`` is carried only as provenance and never enters the
+        cosine score or deterministic tie-break.  The coordinate mask is
+        value-neutral address structure; no coordinate is named goal/desire.
+        """
+        recall_cfg = self.cfg.thought_event.recall
+        normalized = self._rows(rows)
+        normalized_request = request.normalized(
+            row_count=int(normalized.size), token_width=int(self.token_width)
+        )
+        now = int(tick)
+        count = int(normalized.size)
+        selected = np.zeros(count, dtype=bool)
+        event_ids = np.zeros(count, dtype=np.uint64)
+        event_ticks = np.full(count, -1, dtype=np.int64)
+        raw_tokens = np.zeros((count, self.token_width), dtype=np.float32)
+        similarities = np.zeros(count, dtype=np.float32)
+        eligible_mask = (
+            np.ones(count, dtype=bool)
+            if eligible is None
+            else np.asarray(eligible, dtype=bool)
+        )
+        if eligible_mask.shape != (count,):
+            raise ValueError("subject_vm ThoughtEvent recall eligible mask must align with rows")
+        requested = np.asarray(normalized_request.requested, dtype=bool) & eligible_mask
+        latest_allowed_tick = now - int(recall_cfg.min_age_ticks)
+        for index, row in enumerate(normalized.tolist()):
+            if not requested[index]:
+                continue
+            valid = self.event_valid[row].copy()
+            valid &= self.event_tick[row] <= np.int64(latest_allowed_tick)
+            if not np.any(valid):
+                continue
+            ranked = rank_token_similarity_candidates(
+                query_token=normalized_request.query_tokens[index],
+                historical_tokens=self.token[row],
+                event_valid=valid,
+                event_ticks=self.event_tick[row],
+                event_ids=self.event_id[row],
+                coordinate_mask=normalized_request.query_coordinate_mask[index],
+                tie_break="latest",
+            )
+            if not ranked:
+                continue
+            best = ranked[0]
+            if float(best.similarity) < float(recall_cfg.query_similarity_threshold):
+                continue
+            slot = int(best.slot)
+            selected[index] = True
+            event_ids[index] = self.event_id[row, slot]
+            event_ticks[index] = self.event_tick[row, slot]
+            raw_tokens[index] = self.token[row, slot]
+            similarities[index] = np.float32(best.similarity)
+
+        mode = str(recall_cfg.content_mode)
+        if mode == "identity":
+            recalled = raw_tokens.copy()
+        elif mode == "rotate-one-coordinate-control":
+            recalled = np.roll(raw_tokens, shift=1, axis=1)
+        elif mode == "zero-content-control":
+            recalled = np.zeros_like(raw_tokens)
+        elif mode == "deterministic-cross-subject-shuffle-control":
+            recalled = raw_tokens.copy()
+            indices = np.flatnonzero(selected)
+            if indices.size > 1:
+                keys2 = event_ids[indices].astype(np.uint64, copy=True)
+                with np.errstate(over="ignore"):
+                    keys2 ^= np.uint64(now) * np.uint64(0x9E3779B97F4A7C15)
+                    keys2 ^= keys2 >> np.uint64(30)
+                    keys2 *= np.uint64(0xBF58476D1CE4E5B9)
+                    keys2 ^= keys2 >> np.uint64(27)
+                order = indices[np.argsort(keys2, kind="stable")]
+                sources = np.roll(order, 1)
+                recalled[order] = raw_tokens[sources]
+            elif indices.size == 1:
+                recalled[indices] = 0.0
+        else:
+            raise ValueError("unsupported subject_vm ThoughtEvent recall content mode")
+        recalled[~selected] = 0.0
+
+        requested_count = int(np.count_nonzero(requested))
+        accounting.recall_calls += 1
+        accounting.requested_rows += requested_count
+        accounting.candidate_slots_scanned += requested_count * self.capacity
+        accounting.selected_events += int(np.count_nonzero(selected))
+        accounting.read_coordinates += int(np.count_nonzero(selected)) * self.token_width
+        accounting.counted_search_cost_units += (
+            requested_count * self.capacity * int(recall_cfg.search_per_slot_cost_units)
+        )
+        accounting.counted_read_cost_units += int(np.count_nonzero(selected)) * (
+            int(recall_cfg.read_base_cost_units)
+            + self.token_width * int(recall_cfg.read_per_coordinate_cost_units)
+        )
+        accounting.last_recall_tick = now
+        return SubjectVMThoughtEventRecallSelectionBatch(
+            tick=now,
+            rows=normalized.copy(),
+            selected=selected,
+            event_ids=event_ids,
+            event_ticks=event_ticks,
+            raw_tokens=raw_tokens,
+            recalled_tokens=recalled,
+            content_mode=mode,
+            similarities=similarities,
+            request_source=normalized_request.request_source,
+            query_schema=normalized_request.query_schema,
         )
 
     def latest_slot(self, row: int) -> int | None:
