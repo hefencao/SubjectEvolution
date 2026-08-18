@@ -713,6 +713,11 @@
       "id": "DEC-PRED-SV4-ADMISSION",
       "status": "DESIGN_ADMITTED",
       "decision": "Post-PRED-SV3 state-first review finds no missing sampler or physical owner. Admit only PRED-SV4 study-side composition: replay frozen PRED-SV3 whole eight-Action sampled sequences through existing SUBJ-OA1 custody transitions and ordinary contested-transfer physics, comparing aligned versus A0/A1 physical-map-swap while retaining all other Actions unchanged. Physical closure only; no whole-policy optimality, new value, planning or topology claim."
+    },
+    {
+      "id": "DEC-PRED-SV4-IMPLEMENTATION",
+      "status": "CONFIRMED_IMPLEMENTATION_BOUNDARY",
+      "decision": "Implement PRED-SV4 only as a study-side composition of frozen PRED-SV3 sampled Action arrays with existing SUBJ-OA1 custody transitions and ordinary contested-transfer physics. Retain all eight canonical Actions; compare aligned versus only-A0/A1 custody-map swap using objective contained/material-retention outcomes. No shared owner delta and no absolute-retention/whole-policy-optimality claim. Formal execution remains blocked until fresh preregistration/target freeze."
     }
   ]
 }
