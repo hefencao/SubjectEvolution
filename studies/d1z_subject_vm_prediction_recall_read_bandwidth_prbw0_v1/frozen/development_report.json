@@ -1,0 +1,21 @@
+{
+  "schema": "se-subject-vm-pred-rbw0-development-report-v1",
+  "stage": "PRED-RBW0",
+  "target_sha256": "67f329ebb53c2aeca51ad90b412d0c82756cc4f5fb751898b64cc7b9712a8384",
+  "source_count": 4,
+  "supported_source_count": 4,
+  "all_supported": true,
+  "statuses": {
+    "70601": "SUPPORTED",
+    "70602": "SUPPORTED",
+    "70603": "SUPPORTED",
+    "70604": "SUPPORTED"
+  },
+  "record_sha256": {
+    "70601": "7d68f59f53672ab353413d172011b4fbdc8d2033810b820b66073a0090097d8e",
+    "70602": "a870a7cfa26deb55d909ea32aee96f2704fbdd565bc8a01d4f00ca8bd9b5bcc6",
+    "70603": "0f5359c6b14bb1d8019b2b942508c87b141023cd53323ad999c870fbaf9d28b7",
+    "70604": "6b7c0821d513d8ca0a10bfc547708296c8260292b4f3ad262fc100ed4265e075"
+  },
+  "claim_boundary": "bounded one-history multi-coordinate ThoughtEvent read bandwidth in one live activation; not branch query/deep solver/value qualification"
+}

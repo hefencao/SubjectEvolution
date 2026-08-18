@@ -369,6 +369,16 @@
       ],
       "supports": "bounded current-fact-addressed strict-prior ThoughtEvent selection before and ingress within the same single live Subject Graph activation, while legacy latest-prior remains unchanged",
       "does_not_support": "long-horizon prediction sufficiency, relational/entity-addressed fact semantics, learned relationship representation, general value, whole-policy optimization, planning or topology"
+    },
+    {
+      "id": "PRED-RBW0-BOUNDED-MULTI-COORDINATE-RECALL",
+      "status": "DEVELOPMENT_SUPPORTED_SHARED_RUNTIME_ROUTE",
+      "owner": "Existing ThoughtEvent arena + existing fact-addressed selector + declared node_recall_port/node_recall_gate ingress; new opt-in schema widens read bandwidth from one selected token without new memory owner",
+      "evidence_ids": [
+        "EVID-PRED-RBW0-DEVELOPMENT"
+      ],
+      "supports": "bounded multiple independent coordinates from one selected strict-prior ThoughtEvent entering the same single live Subject Graph activation with exact per-path contribution observability",
+      "does_not_support": "fixed goal/desire semantics, branch-conditioned token query, multi-history merge, prediction-failure recursion, cognitive microsteps, long-horizon prediction, general value/Q/planning or topology"
     }
   ]
 }

@@ -849,6 +849,14 @@
         "EVID-PRED-RBW0-PREREG-SOURCE",
         "EVID-PRED-RBW0-PREREGISTRATION"
       ]
+    },
+    {
+      "id": "DEC-PRED-RBW0-CLOSE-BOUNDED",
+      "status": "FROZEN",
+      "decision": "Close PRED-RBW0 as bounded DEVELOPMENT_SUPPORTED on target 67f329ebb53c2aeca51ad90b412d0c82756cc4f5fb751898b64cc7b9712a8384. One already-selected strict-prior ThoughtEvent can expose bounded multiple independent token coordinates into one live graph activation while legacy single-path schemas remain frozen. Do not infer semantic goal coordinates, branch query competence, deep solver, long-horizon prediction, value/Q/planner or TOPO-T0. No next experiment is pre-authorized; next state-first review must inventory reuse of existing token-similarity query into the shared recall owner.",
+      "evidence_ids": [
+        "EVID-PRED-RBW0-DEVELOPMENT"
+      ]
     }
   ]
 }

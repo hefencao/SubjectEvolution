@@ -1128,6 +1128,25 @@
         "studies/d1z_subject_vm_prediction_recall_read_bandwidth_prbw0_v1/LOCAL_RUN_COMMANDS.md"
       ],
       "result": "Canonical target 67f329ebb53c2aeca51ad90b412d0c82756cc4f5fb751898b64cc7b9712a8384 freezes 13 source identities, diagnostic exclusion 705xx, fresh seeds 70601..70604, one-history multi/single/cut read-bandwidth fixture, strict-prior/same-event/downstream-integrator/cut-structure gates and bounded claim before development."
+    },
+    {
+      "id": "EVID-PRED-RBW0-DEVELOPMENT",
+      "experiment_id": "PRED-RBW0",
+      "class": "DEVELOPMENT_SUPPORTED",
+      "preregistration_commit": "237b45b93e2f37a72da2886e4338de6eb98791fd",
+      "artifacts": [
+        "studies/d1z_subject_vm_prediction_recall_read_bandwidth_prbw0_v1/target.json",
+        "studies/d1z_subject_vm_prediction_recall_read_bandwidth_prbw0_v1/frozen/development_report.json",
+        "studies/d1z_subject_vm_prediction_recall_read_bandwidth_prbw0_v1/frozen/independent_assessment.json",
+        "studies/d1z_subject_vm_prediction_recall_read_bandwidth_prbw0_v1/frozen/read_bandwidth_audit.json",
+        "studies/d1z_subject_vm_prediction_recall_read_bandwidth_prbw0_v1/frozen/raw/seed_70601.json",
+        "studies/d1z_subject_vm_prediction_recall_read_bandwidth_prbw0_v1/frozen/raw/seed_70602.json",
+        "studies/d1z_subject_vm_prediction_recall_read_bandwidth_prbw0_v1/frozen/raw/seed_70603.json",
+        "studies/d1z_subject_vm_prediction_recall_read_bandwidth_prbw0_v1/frozen/raw/seed_70604.json",
+        "docs/results/PRED_RBW0_RECALL_READ_BANDWIDTH_DEVELOPMENT.md"
+      ],
+      "result": "Target 67f329ebb53c2aeca51ad90b412d0c82756cc4f5fb751898b64cc7b9712a8384 / fresh 70601..70604: development 4/4 supported and independent raw-only 4/4 all-gates. 64/64 rows preserve exact selected strict-prior event across multi/single/cut; multi reconstructs four independent coordinates and downstream integration, single exposes only coordinate 0, cut has zero active ingress while selection/configured paths remain. Aggregate active ingress multi/single/cut = 256/64/0; all arms one live activation.",
+      "claim_boundary": "Bounded one-history multi-coordinate ThoughtEvent read bandwidth only; no fixed goal/desire coordinate, branch-conditioned query, prediction-failure recursion, deep solver, long-horizon prediction, value/Q/planner or topology claim."
     }
   ]
 }
