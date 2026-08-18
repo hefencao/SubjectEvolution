@@ -1,7 +1,9 @@
 {
   "format_version": 1,
-  "active_experiment_id": "PRED-LRQ0",
-  "next_experiment_ids": [],
+  "active_experiment_id": "PRED-PFE0",
+  "next_experiment_ids": [
+    "PRED-PFE0"
+  ],
   "experiments": [
     {
       "id": "SG-55",
@@ -1516,6 +1518,55 @@
       "authoritative_preregistration_source": "3a3401f19b72c193d9d7d59fcc7cd33472e3e959",
       "target_sha256": "3522cc152b2bd16f3a17e4e1fd7295dd0d94eee69bf1089c47eb0d6955d5fcb0",
       "target_path": "studies/d1z_subject_vm_prediction_shared_latent_recall_query_plrq0_v1/target.json"
+    },
+    {
+      "id": "PRED-PFE0",
+      "status": "DESIGN_IMPLEMENTED_NOT_PREREGISTERED",
+      "evidence_class": "DEVELOPMENT",
+      "source_doc": "docs/迭代/v0.193_PRED_PFE0_历史预测失败证据回挂.md",
+      "purpose": "Test whether a PRED-LRQ0-selected historical ThoughtEvent can expose existing trace-aligned prediction/realized/error/physical-failure evidence without a prediction-specific memory owner.",
+      "stop_conditions": [
+        "Stop if qualification requires a prediction-specific memory owner, semantic failure ontology, Goal/Q/value/planner/rollout or branch-specific recall selector.",
+        "Stop if prediction evidence cannot be joined by the already-selected Shared ThoughtEvent event identity or if branch request_source changes selected evidence.",
+        "Stop if evidence-cut changes Shared Recall selection or existing physical trace facts; the cut may remove only prediction settlement sidecar history.",
+        "Do not infer learned query generation, recursive deep reasoning, long-horizon prediction or utility from historical error/failure evidence availability."
+      ],
+      "support_conditions": [
+        "All 16 rows per fresh seed select the frozen older matching historical event for predictor and solver with branch-exact selection.",
+        "For the selected event, historical exact prediction, reconstructed realized Objective-Fact, clipped prediction error, physical success/failure reason and aggregate failure distributions match the frozen fixture.",
+        "Predictor and solver with identical query/arena retrieve byte-equivalent prediction-failure evidence despite different request_source provenance.",
+        "Evidence-cut preserves the same selected event and existing realized/failure trace facts while prediction/error sidecar is unavailable/zero; independent raw-only assessor reproduces all gates."
+      ],
+      "discriminates_explanations": [
+        "HYP-PREDPFE0-A-EXPOSURE",
+        "HYP-PREDPFE0-B-OWNER",
+        "HYP-PREDPFE0-C-VALUE",
+        "HYP-PREDPFE0-D-SELECTION",
+        "HYP-PREDPFE0-E-IDENTIFIABILITY"
+      ],
+      "new_mechanism": true,
+      "mechanism_scope": "existing-owner trace-event sidecar/read-only route; no new memory owner",
+      "resource_policy": {
+        "parallel_workers_required": true,
+        "required_worker_flags": [
+          "--max-workers"
+        ]
+      },
+      "runbook": "studies/d1z_subject_vm_prediction_failure_evidence_ppfe0_v1/LOCAL_RUN_COMMANDS.md",
+      "evidence_ids": [
+        "EVID-PRED-PFE0-OWNER-AUDIT",
+        "EVID-PRED-PFE0-IMPLEMENTATION",
+        "EVID-PRED-PFE0-DIAGNOSTIC"
+      ],
+      "stop_first_enforced": true,
+      "formal_evidence": false,
+      "mechanism_admission": {
+        "unexplained_observation_evidence_ids": [
+          "EVID-PRED-LRQ0-DEVELOPMENT",
+          "EVID-PRED-PFE0-OWNER-AUDIT"
+        ],
+        "existing_mechanisms_inadequate_reason": "Prediction settlement evidence exists only as transient/latest dynamic state; existing historical trace event lacks prediction/error sidecar although it already owns the same event identity and physical outcomes."
+      }
     }
   ]
 }

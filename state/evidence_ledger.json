@@ -1223,6 +1223,43 @@
       ],
       "result": "Independent raw-only assessor recomputes all gates for 70801..70804 and reports 4/4 all-gates.",
       "claim_boundary": "Assessment of frozen LRQ0 gates only."
+    },
+    {
+      "id": "EVID-PRED-PFE0-OWNER-AUDIT",
+      "experiment_id": "PRED-PFE0",
+      "class": "OWNER_SOURCE_AUDIT",
+      "artifacts": [
+        "docs/results/PRED_PFE0_HISTORICAL_PREDICTION_EVIDENCE_OWNER_AUDIT.md",
+        "src/se/subject_vm/prediction.py",
+        "src/se/subject_vm/trace.py",
+        "src/se/subject_vm/runtime.py"
+      ],
+      "result": "Settlement and trace already share event identity; only historical prediction/error retention is missing. Existing trace physical fields already own realized/failure evidence.",
+      "claim_boundary": "Owner/source audit only."
+    },
+    {
+      "id": "EVID-PRED-PFE0-IMPLEMENTATION",
+      "experiment_id": "PRED-PFE0",
+      "class": "IMPLEMENTATION_DIAGNOSTIC_READY",
+      "artifacts": [
+        "src/se/subject_vm/trace.py",
+        "src/se/subject_vm/runtime.py",
+        "tests/test_subject_vm_pred_pfe0_prediction_evidence.py"
+      ],
+      "result": "Trace schema v11 adds optional prediction evidence sidecar when prediction is enabled; ordinary runtime auto-attaches settlement to same trace event; v10 restore yields invalid/zero sidecar; last Shared Recall selection can read joined evidence.",
+      "claim_boundary": "Implementation readiness only."
+    },
+    {
+      "id": "EVID-PRED-PFE0-DIAGNOSTIC",
+      "experiment_id": "PRED-PFE0",
+      "class": "DIAGNOSTIC_IDENTIFIABILITY",
+      "artifacts": [
+        "src/se/experiments/subject_vm_prediction_failure_evidence.py",
+        "tests/test_subject_vm_pred_pfe0_prediction_failure_evidence_experiment.py",
+        "studies/d1z_subject_vm_prediction_failure_evidence_ppfe0_v1/independent_assessment.py"
+      ],
+      "result": "Diagnostic-only 70901..70904 are 4/4 supported with branch-exact event/evidence retrieval and evidence-cut preserving physical trace while removing prediction/error sidecar.",
+      "claim_boundary": "Diagnostic only; 709xx excluded from formal development evidence."
     }
   ]
 }

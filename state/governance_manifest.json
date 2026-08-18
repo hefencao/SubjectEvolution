@@ -26,15 +26,17 @@
     "state/decision_ledger.json",
     "state/evidence_ledger.json"
   ],
-  "active_research_line": "PRED-LRQ0-DEEP-PREDICTION-SHARED-LATENT-RECALL-QUERY",
+  "active_research_line": "PRED-PFE0-HISTORICAL-PREDICTION-FAILURE-EVIDENCE",
   "active_task": {
-    "id": "PRED-LRQ0",
+    "id": "PRED-PFE0",
     "type": "DEVELOPMENT_COMPONENT",
-    "status": "COMPLETE_DEVELOPMENT_SUPPORTED",
-    "purpose": "PRED-LRQ0 bounded shared latent-token query route is development-supported; next work requires a new state-first review of historical prediction-failure evidence ownership, not an automatic solver/planner experiment."
+    "status": "DESIGN_IMPLEMENTED_NOT_PREREGISTERED",
+    "purpose": "Qualify only historical prediction-failure evidence joined to an already-selected Shared ThoughtEvent/trace event identity; no new prediction memory or solver."
   },
-  "active_experiment_id": "PRED-LRQ0",
-  "next_experiment_ids": [],
+  "active_experiment_id": "PRED-PFE0",
+  "next_experiment_ids": [
+    "PRED-PFE0"
+  ],
   "hard_blocks": [
     "TOPO-T0"
   ],
