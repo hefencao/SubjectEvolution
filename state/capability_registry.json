@@ -349,6 +349,16 @@
       ],
       "supports": "bounded production final Action -> existing prediction commitment -> ordinary one-step Objective-Fact -> existing Action-conditioned binding write without same-tick policy/world effect",
       "does_not_support": "general/all-Action value semantics, delayed consequence sufficiency, whole-policy optimality, reward/Q, new feasibility ownership, planning, nonlinear/open-ended generalization or topology"
+    },
+    {
+      "id": "CAP-PRED-OE0-ORDINARY-EXPERIENCE-PREDICTION-LEARNING",
+      "status": "DEVELOPMENT_SUPPORTED_STUDY_COMPOSITION",
+      "owner": "Existing PRED-OW0 production commitment/settlement plus existing Action-conditioned prediction binding edges; study only supplies ordinary opportunity exposure and read-only assessment",
+      "evidence_ids": [
+        "EVID-PRED-OE0-DEVELOPMENT"
+      ],
+      "supports": "bounded repeated ordinary continuous Simulation experience trains Action-conditioned consequence predictions for preregistered HARVEST resource0, SHARE resource0 and REPRODUCE energy-cost without prediction affecting policy/world",
+      "does_not_support": "delayed/multistep prediction, social/offspring externality value, general all-Action value semantics, whole-policy optimality, new selection, planning or topology"
     }
   ]
 }

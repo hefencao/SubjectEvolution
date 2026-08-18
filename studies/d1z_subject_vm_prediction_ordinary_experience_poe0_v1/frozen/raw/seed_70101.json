@@ -1,0 +1,203 @@
+{
+  "schema": "se-subject-vm-pred-oe0-record-v1",
+  "stage": "PRED-OE0",
+  "target_sha256": "d9e7c71a54d69f37c5bde4e2c73b6cca3e977efef4b22bb662078ee6f9f65753",
+  "seed": 70101,
+  "parameters": {
+    "founders": 32,
+    "max_entities": 128,
+    "horizon_ticks": 80,
+    "burnin_ticks": 24,
+    "grid_x": 2,
+    "grid_y": 2,
+    "initial_energy": 10.0,
+    "max_energy": 10.0,
+    "maintenance_cost": 0.04,
+    "acquisition_period_ticks": 4,
+    "acquisition_offset_ticks": 2,
+    "acquisition_duration_ticks": 1,
+    "acquisition_window_resource_budget": 22.4,
+    "baseline_harvest_rate": 0.3,
+    "acquisition_window_harvest_rate": 1.2,
+    "reproduction_period_ticks": 4,
+    "reproduction_offset_ticks": 0,
+    "reproduction_duration_ticks": 1,
+    "season_fertility": 0.5,
+    "off_season_fertility": 0.0,
+    "reproduction_threshold": 2.8,
+    "reproduction_cost": 1.4,
+    "edge_learning_rate": 0.1
+  },
+  "intact": {
+    "binding_write_enabled": true,
+    "action_counts": [
+      725,
+      643,
+      723,
+      744,
+      667,
+      684,
+      82,
+      662
+    ],
+    "founder_action_counts": [
+      375,
+      338,
+      391,
+      388,
+      310,
+      349,
+      82,
+      327
+    ],
+    "target_nonzero_founder_rows": {
+      "harvest_resource0": 94,
+      "share_resource0": 308,
+      "reproduce_energy_cost": 82
+    },
+    "late_mse_sum": {
+      "harvest_resource0": 5.583730196315436,
+      "share_resource0": 2.7764172789306616,
+      "reproduce_energy_cost": 82.74891594676313
+    },
+    "late_mse_count": {
+      "harvest_resource0": 279,
+      "share_resource0": 212,
+      "reproduce_energy_cost": 56
+    },
+    "late_mse": {
+      "harvest_resource0": 0.020013369879266794,
+      "share_resource0": 0.013096307919484252,
+      "reproduce_energy_cost": 1.477659213335056
+    },
+    "projection_means": {
+      "harvest_resource0": 0.05283346649957821,
+      "share_resource0": -0.12280314764939249,
+      "reproduce_energy_cost": 0.3222935530357063
+    },
+    "founder_survivors": 32,
+    "final_alive": 64,
+    "total_births": 82,
+    "total_deaths": 50,
+    "resource_schedule_exact_every_tick": true,
+    "action_stream_sha256": "b868537dd556414e5644c11b6afc7a654292b1872bf5ff000c68be3449f449f8",
+    "realized_fact_stream_sha256": "236813bee38cff5a43e16f07ce6c00ffc32fac7934667336620ba2e808b990e2",
+    "ordinary_world_tick_stream_sha256": "85bfb7d63f391094af425bf00f0a3413f9e6ff797165e52c49a518d77d1a2624",
+    "final_world_state_sha256": "765b4a7a7fe0338a105df7e791f1a91e56a3918632db706e88d943516afa9359",
+    "prediction_accounting": {
+      "commitment_batches": 80,
+      "committed_rows": 4930,
+      "settled_rows": 4930,
+      "write_rows": 4930,
+      "updated_nodes": 0,
+      "updated_edges": 9860,
+      "absolute_error_sum": 3167.0628644319368,
+      "squared_error_sum": 1131.2588106605724
+    }
+  },
+  "binding_write_cut": {
+    "binding_write_enabled": false,
+    "action_counts": [
+      725,
+      643,
+      723,
+      744,
+      667,
+      684,
+      82,
+      662
+    ],
+    "founder_action_counts": [
+      375,
+      338,
+      391,
+      388,
+      310,
+      349,
+      82,
+      327
+    ],
+    "target_nonzero_founder_rows": {
+      "harvest_resource0": 94,
+      "share_resource0": 308,
+      "reproduce_energy_cost": 82
+    },
+    "late_mse_sum": {
+      "harvest_resource0": 6.480000514984141,
+      "share_resource0": 8.479999334816604,
+      "reproduce_energy_cost": 109.75999626159671
+    },
+    "late_mse_count": {
+      "harvest_resource0": 279,
+      "share_resource0": 212,
+      "reproduce_energy_cost": 56
+    },
+    "late_mse": {
+      "harvest_resource0": 0.023225808297434196,
+      "share_resource0": 0.03999999686234247,
+      "reproduce_energy_cost": 1.9599999332427984
+    },
+    "projection_means": {
+      "harvest_resource0": 0.0,
+      "share_resource0": 0.0,
+      "reproduce_energy_cost": 0.0
+    },
+    "founder_survivors": 32,
+    "final_alive": 64,
+    "total_births": 82,
+    "total_deaths": 50,
+    "resource_schedule_exact_every_tick": true,
+    "action_stream_sha256": "b868537dd556414e5644c11b6afc7a654292b1872bf5ff000c68be3449f449f8",
+    "realized_fact_stream_sha256": "236813bee38cff5a43e16f07ce6c00ffc32fac7934667336620ba2e808b990e2",
+    "ordinary_world_tick_stream_sha256": "85bfb7d63f391094af425bf00f0a3413f9e6ff797165e52c49a518d77d1a2624",
+    "final_world_state_sha256": "765b4a7a7fe0338a105df7e791f1a91e56a3918632db706e88d943516afa9359",
+    "prediction_accounting": {
+      "commitment_batches": 80,
+      "committed_rows": 4930,
+      "settled_rows": 4930,
+      "write_rows": 0,
+      "updated_nodes": 0,
+      "updated_edges": 0,
+      "absolute_error_sum": 3186.783594296372,
+      "squared_error_sum": 1169.2383398211182
+    }
+  },
+  "assessment": {
+    "gates": {
+      "schedule_exact": true,
+      "all_eight_actions_compete": true,
+      "all_founders_survive": true,
+      "target_effective_exposure": true,
+      "target_late_mse_improves_vs_write_cut": true,
+      "learned_surface_target_signs": true,
+      "write_cut_projection_exact_zero": true,
+      "paired_action_stream_exact": true,
+      "paired_realized_fact_stream_exact": true,
+      "paired_world_tick_stream_exact": true,
+      "paired_final_world_exact": true
+    },
+    "exposure_by_target": {
+      "harvest_resource0": true,
+      "share_resource0": true,
+      "reproduce_energy_cost": true
+    },
+    "mse_improved_by_target": {
+      "harvest_resource0": true,
+      "share_resource0": true,
+      "reproduce_energy_cost": true
+    },
+    "late_mse_ratio_intact_over_cut": {
+      "harvest_resource0": 0.8616866902099469,
+      "share_resource0": 0.32740772366943904,
+      "reproduce_energy_cost": 0.7539077875835868
+    },
+    "projection_sign_by_target": {
+      "harvest_resource0": true,
+      "share_resource0": true,
+      "reproduce_energy_cost": true
+    },
+    "supported": true,
+    "status": "SUPPORTED"
+  },
+  "record_sha256": "5e354183f0799aa0ec6577f06733ff375ce977197e00dd1b1a67373098b6be5e"
+}

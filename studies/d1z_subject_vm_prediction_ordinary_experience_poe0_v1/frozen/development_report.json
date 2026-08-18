@@ -1,0 +1,87 @@
+{
+  "schema": "se-subject-vm-pred-oe0-development-report-v1",
+  "stage": "PRED-OE0",
+  "target_sha256": "d9e7c71a54d69f37c5bde4e2c73b6cca3e977efef4b22bb662078ee6f9f65753",
+  "source_count": 4,
+  "supported_source_count": 4,
+  "all_supported": true,
+  "statuses": {
+    "70101": "SUPPORTED",
+    "70102": "SUPPORTED",
+    "70103": "SUPPORTED",
+    "70104": "SUPPORTED"
+  },
+  "late_mse_ratio_intact_over_cut": {
+    "70101": {
+      "harvest_resource0": 0.8616866902099469,
+      "share_resource0": 0.32740772366943904,
+      "reproduce_energy_cost": 0.7539077875835868
+    },
+    "70102": {
+      "harvest_resource0": 0.8534038996782073,
+      "share_resource0": 0.32505405594664155,
+      "reproduce_energy_cost": 0.7620549635494637
+    },
+    "70103": {
+      "harvest_resource0": 0.8740565074710694,
+      "share_resource0": 0.3085332854991601,
+      "reproduce_energy_cost": 0.8046503390112588
+    },
+    "70104": {
+      "harvest_resource0": 0.8146547449982326,
+      "share_resource0": 0.31600510620690353,
+      "reproduce_energy_cost": 0.7648172090342599
+    }
+  },
+  "projection_means": {
+    "70101": {
+      "harvest_resource0": 0.05283346649957821,
+      "share_resource0": -0.12280314764939249,
+      "reproduce_energy_cost": 0.3222935530357063
+    },
+    "70102": {
+      "harvest_resource0": 0.05265768029494211,
+      "share_resource0": -0.12621128908358514,
+      "reproduce_energy_cost": 0.3150879265740514
+    },
+    "70103": {
+      "harvest_resource0": 0.05135299195535481,
+      "share_resource0": -0.13370563904754817,
+      "reproduce_energy_cost": 0.2380262454971671
+    },
+    "70104": {
+      "harvest_resource0": 0.05660497993812896,
+      "share_resource0": -0.12674884917214513,
+      "reproduce_energy_cost": 0.32169194566085935
+    }
+  },
+  "target_nonzero_founder_rows": {
+    "70101": {
+      "harvest_resource0": 94,
+      "share_resource0": 308,
+      "reproduce_energy_cost": 82
+    },
+    "70102": {
+      "harvest_resource0": 87,
+      "share_resource0": 327,
+      "reproduce_energy_cost": 80
+    },
+    "70103": {
+      "harvest_resource0": 85,
+      "share_resource0": 363,
+      "reproduce_energy_cost": 59
+    },
+    "70104": {
+      "harvest_resource0": 106,
+      "share_resource0": 332,
+      "reproduce_energy_cost": 82
+    }
+  },
+  "record_sha256": {
+    "70101": "5e354183f0799aa0ec6577f06733ff375ce977197e00dd1b1a67373098b6be5e",
+    "70102": "e214da552709909652c86f92daa76004251af8c611485c31e5d02f9d4814100b",
+    "70103": "98c1508c633eb275c5ab22cf9874968d811239cb68524250d4b8afb5d959b609",
+    "70104": "eb1c35b3b551a865762474f0c2dfccb6ff0f51f70a00ee293f7a1165a2598776"
+  },
+  "claim_boundary": "bounded repeated ordinary production experience can train the already-existing Action-conditioned predictor on preregistered ordinary consequence coordinates without affecting policy/world; not general value or delayed consequence propagation"
+}
