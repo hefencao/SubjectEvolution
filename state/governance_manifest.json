@@ -26,14 +26,14 @@
     "state/decision_ledger.json",
     "state/evidence_ledger.json"
   ],
-  "active_research_line": "PRED-SV3-SAMPLER-MANIFESTATION-COMPLETE",
+  "active_research_line": "PRED-SV4-PHYSICAL-CLOSURE-DESIGN",
   "active_task": {
-    "id": "PRED-SV3",
+    "id": "PRED-SV4",
     "type": "DEVELOPMENT_COMPONENT",
-    "status": "COMPLETE_DEVELOPMENT_SUPPORTED",
-    "purpose": "Test whether frozen PRED-SV2 context-dependent learned-value Action potentials manifest through the existing ordinary categorical sampler under fresh paired draws, without a new owner or physical-outcome claim."
+    "status": "DESIGN_ADMITTED_IMPLEMENTATION_PENDING",
+    "purpose": "Test whether frozen PRED-SV3 sampled Actions causally produce ordinary custody/material-retention differences through existing SUBJ-OA1 physical transitions and contested transfer under aligned versus A0/A1-swapped physical recoding, without a new owner."
   },
-  "active_experiment_id": "PRED-SV3",
+  "active_experiment_id": "PRED-SV4",
   "next_experiment_ids": [],
   "hard_blocks": [
     "TOPO-T0"

@@ -83,3 +83,7 @@ Objective-Fact 只描述客观发生了什么。价值解释必须来自 Subject
 ## PRED-SV3：完整 learned-context/value 链的 sampled-Action manifestation
 
 PRED-SV2 已支持 context-dependent policy probability preference，但完整链尚未在同一冻结 panel 中资格化 ordinary categorical sample。PRED-AR0 已独立证明 sampler owner 存在，因此当前不准入新 policy/comparator/value 机制。PRED-SV3 只允许从 frozen SV2 potentials 用 fresh paired counter-based draws 做 manifestation；physical outcome correctness、一般行为正确性与 topology 继续独立。
+
+## PRED-SV4：完整 learned-context/value sampled Action 的 physical closure
+
+PRED-SV3 已资格 sampled Action manifestation，但 complete chain 尚无 ordinary physical outcome qualification。state-first owner audit确认 SUBJ-OA1 `subject_object_custody_action_map` 与 `ObjectCustodySystem` contested-transfer 已是现成 physical owner；因此当前不准入新 environment/value/policy 机制。PRED-SV4 只比较 exact frozen whole-eight-Action sequence 在 aligned 与仅交换 A0/A1 contained/exposed 的 physical map 下的 objective custody/material retention。其余 6 Actions不得筛除。主门是 aligned-minus-map-swap 因果 gain，不是绝对 retention 或 whole-policy optimality；`TOPO-T0`继续 blocked。

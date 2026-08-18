@@ -708,6 +708,11 @@
       "id": "DEC-PRED-SV3-CLOSE-BOUNDED",
       "status": "FROZEN",
       "decision": "Close PRED-SV3 as bounded DEVELOPMENT-SUPPORTED on target 8d977ef321d51cea31861d17b6c3bf880926a28cfbc0e7cebf1cbd81c2e15cd1. Frozen PRED-SV2 context-dependent learned-value Action potentials manifest through the existing ordinary categorical sampler across all 8 sources / 165 carriers under fresh paired draws. This does not qualify physical outcome correctness, general value/correctness, Q/planning or topology."
+    },
+    {
+      "id": "DEC-PRED-SV4-ADMISSION",
+      "status": "DESIGN_ADMITTED",
+      "decision": "Post-PRED-SV3 state-first review finds no missing sampler or physical owner. Admit only PRED-SV4 study-side composition: replay frozen PRED-SV3 whole eight-Action sampled sequences through existing SUBJ-OA1 custody transitions and ordinary contested-transfer physics, comparing aligned versus A0/A1 physical-map-swap while retaining all other Actions unchanged. Physical closure only; no whole-policy optimality, new value, planning or topology claim."
     }
   ]
 }
