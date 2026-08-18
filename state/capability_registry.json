@@ -414,16 +414,18 @@
     },
     {
       "id": "CAP-PRED-QE0-GRAPH-TOKEN-RECALL-REQUEST-EMISSION",
-      "status": "PREREGISTERED_NOT_RUN",
+      "status": "DEVELOPMENT_SUPPORTED_SHARED_RUNTIME_ROUTE",
       "owner": "Existing activation-end graph-produced ThoughtEvent token + LRQ0 Shared Recall Request contract; default-off ephemeral adapter only",
       "evidence_ids": [
         "EVID-PRED-QE0-OWNER-AUDIT",
         "EVID-PRED-QE0-IMPLEMENTATION",
         "EVID-PRED-QE0-DIAGNOSTIC",
-        "EVID-PRED-QE0-TARGET-FREEZE"
+        "EVID-PRED-QE0-TARGET-FREEZE",
+        "EVID-PRED-QE0-DEVELOPMENT",
+        "EVID-PRED-QE0-INDEPENDENT-ASSESSMENT"
       ],
-      "supports": "implementation readiness for graph-token request-control/query coordinates to emit a later-consumable Shared Recall Request without selecting memory or executing a second activation",
-      "does_not_support": "formal mechanism qualification, autonomous query learning, request consumption, cognitive microsteps/deep solver, value/Q/planning, relation semantics or topology"
+      "supports": "bounded historical-error-conditioned current graph -> graph-produced latent token -> later-consumable LRQ0 Shared Recall Request emission in one activation without self-consumption",
+      "does_not_support": "same-world-tick request consumption, cognitive microsteps, autonomous query learning, value/Q/planning, candidate target/arguments, relation semantics or topology"
     }
   ]
 }

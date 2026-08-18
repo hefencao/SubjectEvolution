@@ -30,8 +30,8 @@
   "active_task": {
     "id": "PRED-QE0",
     "type": "DEVELOPMENT_COMPONENT",
-    "status": "PREREGISTERED_NOT_RUN",
-    "purpose": "PRED-QE0 canonical target 98d87618f7cb frozen from source 32cf4578181f; fresh 71401..71404 are now the only authorized development seeds. 713xx remains diagnostic-only."
+    "status": "COMPLETE_DEVELOPMENT_SUPPORTED",
+    "purpose": "PRED-QE0 fresh 71401..71404 4/4 supports one-activation graph-token -> ephemeral Shared Recall Request emission without request consumption; next review must decide whether same-world-tick consumption is actually required before admitting microsteps."
   },
   "active_experiment_id": "PRED-QE0",
   "next_experiment_ids": [],

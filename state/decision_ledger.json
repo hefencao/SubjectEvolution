@@ -1012,6 +1012,15 @@
       "evidence_ids": [
         "EVID-PRED-QE0-TARGET-FREEZE"
       ]
+    },
+    {
+      "id": "DEC-PRED-QE0-DEVELOPMENT",
+      "status": "ACCEPTED_BOUNDED",
+      "decision": "Accept PRED-QE0 only as one-activation graph-produced ephemeral Shared Recall Request emission after historical failure-evidence ingress. Emission does not consume the request. Do not infer autonomous query learning or admit cognitive microsteps/planner/rollout without a separate same-world-tick necessity review. No next experiment pre-authorized.",
+      "evidence_ids": [
+        "EVID-PRED-QE0-DEVELOPMENT",
+        "EVID-PRED-QE0-INDEPENDENT-ASSESSMENT"
+      ]
     }
   ]
 }
