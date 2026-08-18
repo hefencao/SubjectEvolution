@@ -1,0 +1,109 @@
+{
+  "schema": "se-subject-vm-pred-ow0-target-v1",
+  "stage": "PRED-OW0",
+  "evidence_class": "DEVELOPMENT",
+  "development_seeds": [
+    69801,
+    69802,
+    69803,
+    69804
+  ],
+  "diagnostic_seed_family_excluded": "697xx",
+  "entity_count": 512,
+  "prediction_fact_port": 0,
+  "protocol": {
+    "route": "final ordinary canonical Action -> existing prediction commitment -> ordinary one-step ObjectiveEvent -> existing Action-conditioned binding write",
+    "policy": "unchanged ordinary ParametricPolicy feasibility mask/logits/categorical sampler; no study-side Action override",
+    "fixture": "set ordinary energy/fertility preconditions before the tick so REPRODUCE can be genuinely feasible; no mask/logit/value override",
+    "graph": "eight zero-Action-output structural Action identity carriers -> one existing prediction readout; no Action control",
+    "paired_cut": "only prediction.action_binding_write_enabled=false; same seed/world/policy",
+    "fact_port": "ordinary objective energy delta is the binding-write probe; all realized Objective-Fact coordinates are retained for coverage audit"
+  },
+  "support_conditions": [
+    "All 8 canonical Actions are sampled naturally in every fresh seed.",
+    "Every row settles and committed Action identity exactly matches the final ordinary Action.",
+    "Every canonical Action has at least one row with a nonzero ordinary Objective-Fact and at least one matching binding-edge write.",
+    "No intact row writes a binding edge belonging to another Action.",
+    "Binding-write cut is exact-zero while paired Actions, realized Objective-Facts, and ordinary entity world state are exact-identical.",
+    "Independent raw-only assessor reproduces all gates for all 4/4 fresh seeds."
+  ],
+  "stop_conditions": [
+    "Stop if a new selector, reward/value/Q owner, feasibility rule, Action map, planner, topology mechanism, or environment owner is required.",
+    "Stop if final ordinary Action identity cannot be committed after arbitration and before world mutation without same-tick influence.",
+    "Stop if Action-neutral PRED-P1 semantics must be changed when action_conditioning_enabled=false.",
+    "Stop if paired write-cut changes sampled Actions, realized Objective-Facts, or ordinary world state.",
+    "Even if positive, do not infer all-Action value correctness, long-horizon consequence coverage, whole-policy optimality, planning, or TOPO-T0."
+  ],
+  "a_e_competing_explanations": {
+    "A_signal_exposure_insufficient": "test whether ordinary Actions and one-step Objective-Facts actually reach the existing prediction/binding lifecycle; long-horizon effective exposure remains separate",
+    "B_owner_missing": "existing prediction commitment/settlement/binding owners exist; source audit identified a production wiring gap to test before any new owner",
+    "C_value_system_absent": "no value claim; frozen upstream SG-57 value remains bounded to resource0 semantics",
+    "D_selection_pressure_insufficient": "not tested here; no new selection/training pressure",
+    "E_task_not_identifiable": "paired binding-write cut with exact same Actions/facts/world isolates the production learning route"
+  },
+  "claim_boundary": "bounded ordinary final Action -> existing prediction commitment -> ordinary one-step Objective-Fact settlement -> existing Action-conditioned binding write; no general value, delayed consequence sufficiency, whole-policy optimization, planning or topology",
+  "formal_evidence": false,
+  "source_identity": [
+    {
+      "path": "src/se/runtime/sim.py",
+      "sha256": "1f252d27c67ff70f6b38b051231be4aa8b1517197cee950a565005fa2e6dc507"
+    },
+    {
+      "path": "src/se/runtime/subject_vm_activation.py",
+      "sha256": "8385c85342413575ca86812c3be006f414708b2630ea9ce140900c0a29ee0d23"
+    },
+    {
+      "path": "src/se/runtime/subject_vm_trace.py",
+      "sha256": "36c8f0a5c0c4ed06f5a429e9f0a304e1703fef9cca1214f0e80995f00aca4939"
+    },
+    {
+      "path": "src/se/subject_vm/prediction.py",
+      "sha256": "66099367f9cfadd36ac326e58775bbc0a231290d7004d44a567e500e4907c9a9"
+    },
+    {
+      "path": "src/se/policy.py",
+      "sha256": "42e73bb3dac8117e56158ef82534cd66e42c279c33137298413eeced0cd157c9"
+    },
+    {
+      "path": "src/se/experiments/subject_vm_prediction_ordinary_world_wiring_pow0.py",
+      "sha256": "2dfc9ed0a4d2dcede8dc8a1ab103437f7849fae282deac8861fe9b3a9c5731fb"
+    },
+    {
+      "path": "tests/test_subject_vm_prediction_ordinary_world_wiring.py",
+      "sha256": "d09bb3154a4a14319f73e4eade4213ef5ea572539662dd4f0e9018636c2ddd6d"
+    },
+    {
+      "path": "tests/test_subject_vm_prediction_p1.py",
+      "sha256": "14b7bde6185b6276a66cd998fae1d77e903322e983574c406babba06209519fc"
+    },
+    {
+      "path": "tests/test_subject_vm_prediction_bind_g0.py",
+      "sha256": "00816f967fcd78c69b290f911b4bd21424d990b91a394ba014278f954a391b64"
+    },
+    {
+      "path": "studies/d1z_subject_vm_prediction_ordinary_world_wiring_pow0_v1/run_development.py",
+      "sha256": "1e8ace10b13dd8d03d7e6201469606c6c4166902d900d1a1ede265000ba46b1d"
+    },
+    {
+      "path": "studies/d1z_subject_vm_prediction_ordinary_world_wiring_pow0_v1/independent_assessment.py",
+      "sha256": "d44d7443fc7bd222daf19c45f3c5deb1454062a5d6f8c99b6cb5db23f729b5f6"
+    },
+    {
+      "path": "studies/d1z_subject_vm_prediction_ordinary_world_wiring_pow0_v1/owner_audit.json",
+      "sha256": "478734663b8fc77eb16db45550a41ce7f735bf4ab969a1ffeda95dc2efefc34b"
+    },
+    {
+      "path": "studies/d1z_subject_vm_prediction_ordinary_world_wiring_pow0_v1/LOCAL_RUN_COMMANDS.md",
+      "sha256": "81becad8947d863d29987b8bd76cc06532585f2e715c4d99eb49e4d619c6e8e0"
+    },
+    {
+      "path": "configs/mvp_short_subject_vm_stage1_smoke.json",
+      "sha256": "f6a81ecf1a28454ae11ddb4832d1a9513632777801ef9d1635ee6d0da699dcd3"
+    },
+    {
+      "path": "docs/迭代/v0.193_PRED_OW0_普通世界预测接线.md",
+      "sha256": "38ebedf1ab143d66c8dbd739e866ecf51005dc36e9105f21272bc9fad0703c69"
+    }
+  ],
+  "canonical_sha256": "2796918534206215f656fc9fba899c061594d078ace9db40615f44b96c654c09"
+}

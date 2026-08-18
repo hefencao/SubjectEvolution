@@ -30,7 +30,7 @@
   "active_task": {
     "id": "PRED-OW0",
     "type": "DEVELOPMENT_COMPONENT",
-    "status": "DESIGN_IMPLEMENTED_NOT_RUN",
+    "status": "PREREGISTERED_NOT_RUN",
     "purpose": "Close or preserve the production wiring/exposure explanations for remaining whole-policy dilution using existing prediction owners before any new selector/value mechanism."
   },
   "active_experiment_id": "PRED-OW0",
