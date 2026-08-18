@@ -762,6 +762,22 @@
       "evidence_ids": [
         "EVID-PRED-OW0-DEVELOPMENT"
       ]
+    },
+    {
+      "id": "DEC-PRED-OE0-STATE-FIRST-ADMISSION",
+      "status": "FROZEN",
+      "decision": "After PRED-OW0, do not repeat SG-11G0/SG-30 delayed-credit, SG-14 multi-fact value, or SG-18 controlled context-learning tests. Admit only the nonredundant integration gate: repeated ordinary Simulation experience through the existing PRED-OW0 prediction route; keep TOPO-T0 blocked.",
+      "evidence_ids": [
+        "EVID-PRED-OE0-STATE-FIRST-AUDIT"
+      ]
+    },
+    {
+      "id": "DEC-PRED-OE0-DIAGNOSTIC-DESIGN",
+      "status": "IMPLEMENTED_NOT_RUN",
+      "decision": "Freeze the diagnostic-supported 32-founder/128-cap/80-tick exposure design and strict paired write-cut gates without further tuning. Entire 699xx family is diagnostic-only; fresh development seeds 70101..70104 require target freeze before execution.",
+      "evidence_ids": [
+        "EVID-PRED-OE0-IMPLEMENTATION"
+      ]
     }
   ]
 }

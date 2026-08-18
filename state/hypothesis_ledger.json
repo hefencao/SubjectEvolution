@@ -1099,6 +1099,72 @@
           "next_experiment_ids": []
         }
       ]
+    },
+    {
+      "issue_id": "ISSUE-PRED-OE0",
+      "status": "ACTIVE",
+      "question": "After PRED-OW0, is remaining prediction/value dilution due to insufficient effective ordinary experience, an unexercised existing prediction loop, broader value semantics, selection pressure, or task identifiability?",
+      "competing_explanations": [
+        {
+          "id": "HYP-PREDOE0-A-EXPOSURE",
+          "class": "A_signal_exposure_insufficient",
+          "status": "ACTIVE",
+          "statement": "Ordinary production route exists, but behaviorally meaningful repeated exposure may still be too sparse; frozen target must classify insufficient target exposure as inconclusive rather than retune.",
+          "evidence_ids": [
+            "EVID-PRED-OW0-DEVELOPMENT",
+            "EVID-PRED-OE0-STATE-FIRST-AUDIT"
+          ],
+          "next_experiment_ids": [
+            "PRED-OE0"
+          ]
+        },
+        {
+          "id": "HYP-PREDOE0-B-EXISTING-LOOP",
+          "class": "B_owner_missing",
+          "status": "ACTIVE_EXISTING_LOOP_UNEXERCISED",
+          "statement": "No new owner may be missing: PRED-SV1 synthetic learning plus PRED-OW0 production wiring may already compose into repeated ordinary prediction learning, but that composition has not been directly tested.",
+          "evidence_ids": [
+            "EVID-PRED-OW0-DEVELOPMENT",
+            "EVID-PRED-OE0-STATE-FIRST-AUDIT"
+          ],
+          "next_experiment_ids": [
+            "PRED-OE0"
+          ]
+        },
+        {
+          "id": "HYP-PREDOE0-C-VALUE",
+          "class": "C_value_system_absent",
+          "status": "OPEN_NOT_TESTED_BY_PRED_OE0",
+          "statement": "Broader value semantics may still be needed later, but PRED-OE0 deliberately tests neutral consequence learning before value interpretation.",
+          "evidence_ids": [
+            "EVID-PRED-OW0-DEVELOPMENT",
+            "EVID-PRED-OE0-STATE-FIRST-AUDIT"
+          ],
+          "next_experiment_ids": []
+        },
+        {
+          "id": "HYP-PREDOE0-D-SELECTION",
+          "class": "D_selection_pressure_insufficient",
+          "status": "OPEN_NOT_TESTED_BY_PRED_OE0",
+          "statement": "Selection/training pressure may be insufficient for whole-policy shaping; PRED-OE0 only increases ordinary exposure enough to test prediction learning and does not add selection.",
+          "evidence_ids": [
+            "EVID-PRED-OE0-STATE-FIRST-AUDIT"
+          ],
+          "next_experiment_ids": []
+        },
+        {
+          "id": "HYP-PREDOE0-E-IDENTIFIABILITY",
+          "class": "E_task_not_identifiable",
+          "status": "ACTIVE_PAIRED_WRITE_CUT",
+          "statement": "Prediction is not consumed by policy, so same-seed binding-write cut should preserve Action/fact/world streams exactly while removing learned consequence surface.",
+          "evidence_ids": [
+            "EVID-PRED-OE0-IMPLEMENTATION"
+          ],
+          "next_experiment_ids": [
+            "PRED-OE0"
+          ]
+        }
+      ]
     }
   ],
   "mechanism_proposals": [

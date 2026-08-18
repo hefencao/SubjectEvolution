@@ -1,6 +1,6 @@
 {
   "format_version": 1,
-  "active_experiment_id": "PRED-OW0",
+  "active_experiment_id": "PRED-OE0",
   "next_experiment_ids": [],
   "experiments": [
     {
@@ -1278,6 +1278,58 @@
         69804
       ],
       "result_summary": "4/4 fresh seeds and raw-only independent assessor all-gates; all eight ordinary Actions reach existing commitment/settlement/binding route; binding-write cut preserves paired Action/fact/world exactly; one-step resource0 appears only for HARVEST.",
+      "next_experiment_ids": []
+    },
+    {
+      "id": "PRED-OE0",
+      "status": "DESIGN_IMPLEMENTED_NOT_RUN",
+      "evidence_class": "DEVELOPMENT",
+      "source_doc": "docs/迭代/v0.193_PRED_OE0_普通连续经验预测学习.md",
+      "purpose": "Test whether repeated continuous ordinary production experience can train the existing Action-conditioned prediction/binding owner into a causally isolated consequence surface without prediction controlling policy.",
+      "stop_conditions": [
+        "Stop rather than retune if frozen fresh seeds do not provide sufficient effective target exposure.",
+        "Stop if a new selector, reward/value/Q owner, Action mask, planner, topology owner, or policy-facing prediction consumer is required.",
+        "Stop if prediction learning changes same-seed ordinary Actions, Objective-Facts or world trajectory in this isolation assay.",
+        "Do not infer delayed multi-step value, general all-Action value semantics, whole-policy optimization, planning, or TOPO-T0."
+      ],
+      "support_conditions": [
+        "All eight ordinary Actions remain real competition and all founders survive the exposure horizon.",
+        "Each preregistered target has at least 32 founder rows with a nonzero realized target fact; otherwise classify INCONCLUSIVE_EFFECTIVE_EXPOSURE.",
+        "After burn-in, intact target MSE is strictly lower than paired binding-write cut for HARVEST resource0, SHARE resource0 and REPRODUCE energy-cost.",
+        "Read-only candidate projection has HARVEST resource0 > 0, SHARE resource0 < 0, REPRODUCE energy-cost > 0; cut is exact zero.",
+        "Paired Action/fact/per-tick-world/final-world streams are exact-identical and independent raw-only assessment reproduces all gates in 4/4 fresh seeds."
+      ],
+      "discriminates_explanations": [
+        "HYP-PREDOE0-A-EXPOSURE",
+        "HYP-PREDOE0-B-EXISTING-LOOP",
+        "HYP-PREDOE0-C-VALUE",
+        "HYP-PREDOE0-D-SELECTION",
+        "HYP-PREDOE0-E-IDENTIFIABILITY"
+      ],
+      "new_mechanism": false,
+      "resource_policy": {
+        "parallel_workers_required": true,
+        "required_worker_flags": [
+          "--max-workers"
+        ]
+      },
+      "evidence_ids": [
+        "EVID-PRED-OE0-STATE-FIRST-AUDIT",
+        "EVID-PRED-OE0-IMPLEMENTATION"
+      ],
+      "stop_first_enforced": false,
+      "formal_evidence": false,
+      "runbook": "studies/d1z_subject_vm_prediction_ordinary_experience_poe0_v1/LOCAL_RUN_COMMANDS.md",
+      "implementation_note": "Study-only composition of existing PRED-OW0 production commitment, ordinary ObjectiveEvent settlement and existing Action-conditioned binding learning; no shared runtime change.",
+      "target_path": null,
+      "target_identity": null,
+      "development_seeds": [
+        70101,
+        70102,
+        70103,
+        70104
+      ],
+      "diagnostic_seed_family_excluded": "699xx",
       "next_experiment_ids": []
     }
   ]
