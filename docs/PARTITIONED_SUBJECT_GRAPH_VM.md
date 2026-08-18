@@ -128,6 +128,8 @@ world history、graph token history、local eligibility、subject-owned memory �
 
 当前机制只提供 single-history/single-ingress bootstrap；graph retained node state 仍可承载额外时间信息。multi-history/multi-head 尚未成为通用能力。历史 T3～T8 的资格与数值不在本文维护，见 `docs/results/THOUGHT_EVENT_RESULTS.md` 及对应专门 result ledger。
 
+PRED-CTX0 之后需进一步区分 **memory selection bandwidth** 与 **token read bandwidth**。ThoughtEvent token 已可保存多个 graph-produced latent coordinates；若 goal/desire/intermediate solution 已形成于该 latent state，不应复制成新的 Goal owner。当前 T3/PRED-CTX0 的主要结构限制之一是 single ingress path：一个 selected ThoughtEvent 即使含多个相关 latent coordinates，也只能通过一个固定 `node_recall_port/node_recall_gate` 回到 live graph。后续扩展必须新增 opt-in bounded schema，保留旧 single-path schema 的冻结语义；branch-specific predictor/solver 只可产生共享 recall request/query，不得各自拥有 memory selector。
+
 下一 prediction-context 审查需进一步区分“same-tick ingress 已存在”和“current fact 能否生成本 tick recall query”两件事。目标 causality 是 `current ordinary fact -> bounded read request over strict-prior ThoughtEvent -> recalled vector + current fact -> full activation`。如果 runtime 目前仅无条件 latest-prior read，则它虽是 same-tick ingress，也不能被解释为 current-fact-addressed recall。不得用读取本 tick 新 ThoughtEvent 或延后一 tick 的方式填补 query。
 
 ## 5. 所有权与依赖方向
