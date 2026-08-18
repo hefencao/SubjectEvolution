@@ -1406,33 +1406,29 @@
     },
     {
       "issue_id": "ISSUE-PRED-FEI0",
-      "status": "PREREGISTERED_NOT_RUN",
+      "status": "COMPLETE_BOUNDED_HISTORICAL_ERROR_INGRESS_SUPPORTED",
       "question": "After PFE0 exposes historical prediction-failure evidence, is deep prediction limited because selected historical residual cannot enter the current graph, or by exposure, value semantics, selection pressure or task identifiability?",
       "competing_explanations": [
         {
           "id": "HYP-PREDFEI0-A-EXPOSURE",
           "class": "A_signal_exposure_insufficient",
-          "status": "OPEN_NOT_FORMAL",
+          "status": "SUPPORTED_BOUNDED_FORMAL_INGRESS_EXPOSURE",
           "statement": "Historical error may be available only for too few recalled events/coordinates to matter in real deep reasoning.",
           "evidence_ids": [
-            "EVID-PRED-FEI0-OWNER-AUDIT"
+            "EVID-PRED-FEI0-DEVELOPMENT"
           ],
-          "next_experiment_ids": [
-            "PRED-FEI0"
-          ]
+          "next_experiment_ids": []
         },
         {
           "id": "HYP-PREDFEI0-B-OWNER",
           "class": "B_owner_missing",
-          "status": "EXISTING_OWNER_ROUTE_IMPLEMENTED_NOT_QUALIFIED",
+          "status": "EXISTING_OWNER_ROUTE_CLOSED_BOUNDED",
           "statement": "No new error owner appears necessary; the bounded missing route is historical selected-event error into existing feedback ingress.",
           "evidence_ids": [
             "EVID-PRED-FEI0-OWNER-AUDIT",
-            "EVID-PRED-FEI0-IMPLEMENTATION"
+            "EVID-PRED-FEI0-DEVELOPMENT"
           ],
-          "next_experiment_ids": [
-            "PRED-FEI0"
-          ]
+          "next_experiment_ids": []
         },
         {
           "id": "HYP-PREDFEI0-C-VALUE",
@@ -1457,14 +1453,13 @@
         {
           "id": "HYP-PREDFEI0-E-IDENTIFIABILITY",
           "class": "E_task_not_identifiable",
-          "status": "SUPPORTED_BY_PROPOSED_REQUEST_EVIDENCE_CUTS",
+          "status": "SUPPORTED_PAIRED_REQUEST_EVIDENCE_CUT_ASSAY",
           "statement": "Independent request/evidence cuts can isolate historical graph ingress from memory selection and current latest-error semantics.",
           "evidence_ids": [
-            "EVID-PRED-FEI0-IMPLEMENTATION"
+            "EVID-PRED-FEI0-DEVELOPMENT",
+            "EVID-PRED-FEI0-INDEPENDENT-ASSESSMENT"
           ],
-          "next_experiment_ids": [
-            "PRED-FEI0"
-          ]
+          "next_experiment_ids": []
         }
       ]
     }
@@ -1615,7 +1610,7 @@
     },
     {
       "id": "MECH-PRED-FEI0",
-      "status": "PREREGISTERED_NOT_RUN",
+      "status": "DEVELOPMENT_SUPPORTED_EXISTING_OWNER_ROUTE",
       "mechanism_kind": "route",
       "statement": "Append a default-off historical selected-event prediction-error segment to the existing SubjectVM feedback-ingress coordinate space after LRQ0/PFE0 event selection; reuse node_feedback_port and feedback plasticity.",
       "unexplained_observation_evidence_ids": [
@@ -1624,7 +1619,7 @@
       ],
       "existing_mechanisms_inadequate_reason": "Latest-error ingress intentionally requires current event identity/tick and cannot consume stale historical errors; selected historical PFE0 sidecar exists but is observer-only.",
       "next_experiment_id": null,
-      "note": "Diagnostic-only 71101..71104 are 4/4 supported with no retuning; formal 712xx remains unauthorized until target freeze."
+      "note": "Fresh 71201..71204 support historical selected-event prediction-error ingress. Automatic failure-conditioned next-query generation remains unqualified."
     }
   ],
   "mechanism_admission_rule": {

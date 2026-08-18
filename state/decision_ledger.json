@@ -971,6 +971,15 @@
       "evidence_ids": [
         "EVID-PRED-FEI0-TARGET-FREEZE"
       ]
+    },
+    {
+      "id": "DEC-PRED-FEI0-DEVELOPMENT",
+      "status": "ACCEPTED_BOUNDED",
+      "decision": "Accept PRED-FEI0 only as historical selected-event clipped prediction-error ingress through the existing feedback owner in the same current graph activation. Do not infer learned next-query generation, semantic failure ontology, cognitive microsteps, deep solver, value/Q/planner or long-horizon sufficiency. No next experiment pre-authorized.",
+      "evidence_ids": [
+        "EVID-PRED-FEI0-DEVELOPMENT",
+        "EVID-PRED-FEI0-INDEPENDENT-ASSESSMENT"
+      ]
     }
   ]
 }

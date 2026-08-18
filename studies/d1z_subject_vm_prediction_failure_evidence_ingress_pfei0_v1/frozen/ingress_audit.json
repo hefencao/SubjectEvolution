@@ -1,0 +1,18 @@
+{
+  "schema": "se-subject-vm-pred-fei0-ingress-audit-v1",
+  "target_sha256": "5849a55b76588570b4c6a3b9b0b71aed656e8dea416a4bbf7fffc90351802388",
+  "source_count": 4,
+  "row_count": 64,
+  "intact_selected_historical_error_rows": 64,
+  "solver_selected_historical_error_rows": 64,
+  "request_cut_selected_historical_error_rows": 0,
+  "evidence_cut_selected_historical_error_rows": 0,
+  "all_branch_selection_exact": true,
+  "all_historical_feedback_exact": true,
+  "all_same_activation_output_exact": true,
+  "all_request_cut_zero": true,
+  "all_evidence_cut_selection_preserved": true,
+  "all_evidence_cut_zero": true,
+  "all_latest_historical_segments_disjoint": true,
+  "claim_boundary": "Historical selected-event clipped prediction error can enter the same current Subject Graph activation through the existing feedback-ingress owner. This does not establish learned next-query generation, cognitive microsteps, value or planning."
+}

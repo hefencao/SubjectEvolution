@@ -1,0 +1,21 @@
+{
+  "schema": "se-subject-vm-pred-fei0-development-report-v1",
+  "stage": "PRED-FEI0",
+  "target_sha256": "5849a55b76588570b4c6a3b9b0b71aed656e8dea416a4bbf7fffc90351802388",
+  "source_count": 4,
+  "supported_source_count": 4,
+  "all_supported": true,
+  "statuses": {
+    "71201": "SUPPORTED",
+    "71202": "SUPPORTED",
+    "71203": "SUPPORTED",
+    "71204": "SUPPORTED"
+  },
+  "record_sha256": {
+    "71201": "61c4429f1e75b5473e7cfc30d10aeabf53bd1cdc19a6bee573675b82703a27e2",
+    "71202": "e7df5b56621bd54f1bb7054e55b27f78a3b462aa952880c36040342cb518cefc",
+    "71203": "a1e6533fd34049262b48c19ef8b72b7c37866a0ffc10016a45cd15f344f073b5",
+    "71204": "2e0396d1f28efb729fcf247ceab34155d6196c5477f4d5cf580692a36643e675"
+  },
+  "claim_boundary": "bounded historical selected-event prediction-error ingress into the same current Subject Graph activation through the existing feedback owner; not automatic failure-conditioned query generation, cognitive microsteps, value or planning"
+}

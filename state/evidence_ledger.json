@@ -1346,6 +1346,32 @@
       ],
       "result": "Canonical target 5849a55b76588570b4c6a3b9b0b71aed656e8dea416a4bbf7fffc90351802388 frozen from authoritative preregistration source ca4075b6184b01d6dbfdc2043d8eaeb5e7a911f7; source identity verifies 15/15 before formal execution.",
       "claim_boundary": "Preregistration identity only; no 712xx execution yet."
+    },
+    {
+      "id": "EVID-PRED-FEI0-DEVELOPMENT",
+      "experiment_id": "PRED-FEI0",
+      "class": "DEVELOPMENT_SUPPORTED",
+      "preregistration_commit": "a1763dd61f23087ac89394db9948f2fd211e8e84",
+      "artifacts": [
+        "studies/d1z_subject_vm_prediction_failure_evidence_ingress_pfei0_v1/target.json",
+        "studies/d1z_subject_vm_prediction_failure_evidence_ingress_pfei0_v1/frozen/development_report.json",
+        "studies/d1z_subject_vm_prediction_failure_evidence_ingress_pfei0_v1/frozen/ingress_audit.json",
+        "docs/results/PRED_FEI0_HISTORICAL_FAILURE_EVIDENCE_INGRESS_DEVELOPMENT.md"
+      ],
+      "result": "Fresh 71201..71204 4/4 supported: selected historical clipped prediction error enters same current graph through existing feedback ingress; request/evidence cuts isolate route; latest historical segments remain address-disjoint.",
+      "claim_boundary": "Bounded historical failure-evidence graph ingress only."
+    },
+    {
+      "id": "EVID-PRED-FEI0-INDEPENDENT-ASSESSMENT",
+      "experiment_id": "PRED-FEI0",
+      "class": "INDEPENDENT_RAW_ONLY_ASSESSMENT",
+      "preregistration_commit": "a1763dd61f23087ac89394db9948f2fd211e8e84",
+      "artifacts": [
+        "studies/d1z_subject_vm_prediction_failure_evidence_ingress_pfei0_v1/frozen/independent_assessment.json",
+        "studies/d1z_subject_vm_prediction_failure_evidence_ingress_pfei0_v1/independent_assessment.py"
+      ],
+      "result": "Independent raw-only assessor recomputes all formal FEI0 gates for 71201..71204 and reports 4/4 all-gates.",
+      "claim_boundary": "Assessment of frozen FEI0 route gates only."
     }
   ]
 }
