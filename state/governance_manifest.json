@@ -26,15 +26,17 @@
     "state/decision_ledger.json",
     "state/evidence_ledger.json"
   ],
-  "active_research_line": "PRED-RBW0-DEEP-PREDICTION-RECALL-READ-BANDWIDTH",
+  "active_research_line": "PRED-LRQ0-DEEP-PREDICTION-SHARED-LATENT-RECALL-QUERY",
   "active_task": {
-    "id": "PRED-RBW0",
+    "id": "PRED-LRQ0",
     "type": "DEVELOPMENT_COMPONENT",
-    "status": "COMPLETE_DEVELOPMENT_SUPPORTED",
-    "purpose": "Qualify only bounded multi-coordinate read bandwidth from one already-selected strict-prior ThoughtEvent into one live Subject Graph activation; keep Goal/desire latent in existing ThoughtEvent state and preserve one shared memory owner."
+    "status": "IMPLEMENTED_NOT_PREREGISTERED",
+    "purpose": "Qualify only a branch-neutral partial/full latent-token query route into the existing shared strict-prior ThoughtEvent recall owner; preserve R0 fact recall, latent goal/desire semantics, and one-history multi-coordinate read bandwidth."
   },
-  "active_experiment_id": "PRED-RBW0",
-  "next_experiment_ids": [],
+  "active_experiment_id": "PRED-LRQ0",
+  "next_experiment_ids": [
+    "PRED-LRQ0"
+  ],
   "hard_blocks": [
     "TOPO-T0"
   ],

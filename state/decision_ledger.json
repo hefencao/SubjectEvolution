@@ -857,6 +857,22 @@
       "evidence_ids": [
         "EVID-PRED-RBW0-DEVELOPMENT"
       ]
+    },
+    {
+      "id": "DEC-PRED-LRQ0-ADMISSION",
+      "status": "ACTIVE",
+      "decision": "Admit PRED-LRQ0 only as the minimal existing-owner live latent-token query route. Reuse Stage-3B-2 token similarity and existing ThoughtEvent memory/RBW0 ingress; do not add Goal owner, branch-local memory, planner/Q/value, multi-history merge or cognitive microsteps.",
+      "evidence_ids": [
+        "EVID-PRED-LRQ0-OWNER-AUDIT"
+      ]
+    },
+    {
+      "id": "DEC-PRED-LRQ0-IMPLEMENTATION",
+      "status": "DIAGNOSTIC_READY",
+      "decision": "Accept the default-off Shared Recall Request implementation for diagnostic mechanism assay. request_source is provenance-only; partial coordinate mask carries address geometry without semantic goal labels. Formal target/seeds are not yet authorized.",
+      "evidence_ids": [
+        "EVID-PRED-LRQ0-IMPLEMENTATION"
+      ]
     }
   ]
 }

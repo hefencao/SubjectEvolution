@@ -1,7 +1,9 @@
 {
   "format_version": 1,
-  "active_experiment_id": "PRED-RBW0",
-  "next_experiment_ids": [],
+  "active_experiment_id": "PRED-LRQ0",
+  "next_experiment_ids": [
+    "PRED-LRQ0"
+  ],
   "experiments": [
     {
       "id": "SG-55",
@@ -1461,6 +1463,56 @@
       "target_identity": "67f329ebb53c2aeca51ad90b412d0c82756cc4f5fb751898b64cc7b9712a8384",
       "preregistration_source_commit": "d7d594f3251ce4d8c99134478fee5c9fabd931de",
       "result_summary": "Target 67f329ebb53c / fresh 70601..70604: 4/4 supported and independent raw-only assessor all-gates. Across 64 rows, multi/single/cut select the same strict-prior event; multi exposes four token coordinates with aggregate active ingress 256 and exact downstream integration, single exposes only coordinate 0 with aggregate ingress 64, cut active ingress is zero while configured recall structure/selection remain present. One live activation per arm. Claim is bounded read bandwidth only."
+    },
+    {
+      "id": "PRED-LRQ0",
+      "status": "IMPLEMENTED_NOT_PREREGISTERED",
+      "purpose": "Test only whether predictor/solver/future branches can submit the same value-neutral partial latent-token query to the existing Shared ThoughtEvent Recall owner and receive source-neutral strict-prior selection plus existing multi-coordinate ingress.",
+      "stop_conditions": [
+        "Stop if branch-local memory/similarity owners, semantic goal/desire ports, multi-history merge, reward/value/Q/planner/rollout or topology owner are required.",
+        "Stop if request_source changes similarity, threshold, tie-break, recall strength or selected event.",
+        "Stop if legacy latest-prior/current-fact recall frozen semantics must change.",
+        "Do not infer automatic query generation, prediction-failure recursion, cognitive microsteps, long-horizon prediction or TOPO-T0."
+      ],
+      "support_conditions": [
+        "A partial token query selects the expected older strict-prior match despite a newer distractor that matches masked-out coordinates.",
+        "Identical query/arena selects identical event/tick/similarity/recalled token under neutral-predictor and general-solver request_source values.",
+        "requested=false produces no selection or active ingress while recall structure remains configured.",
+        "Selected token traverses existing PRED-RBW0 multi-coordinate ingress in one live activation.",
+        "Legacy association/PRED-CTX0/PRED-RBW0 regressions remain exact."
+      ],
+      "discriminates_explanations": [
+        "HYP-PREDLRQ0-A-QUERY-EXPOSURE",
+        "HYP-PREDLRQ0-B-ROUTE",
+        "HYP-PREDLRQ0-C-VALUE",
+        "HYP-PREDLRQ0-D-SELECTION",
+        "HYP-PREDLRQ0-E-IDENTIFIABILITY"
+      ],
+      "new_mechanism": true,
+      "mechanism_admission": {
+        "mechanism_kind": "route",
+        "unexplained_observation_evidence_ids": [
+          "EVID-PRED-LRQ0-OWNER-AUDIT"
+        ],
+        "existing_mechanisms_inadequate_reason": "PRED-CTX0/RBW0 own current-fact addressing and selected-token read bandwidth, while Stage-3B-2 token similarity is post-activation association only. No existing live route accepts a branch-produced partial latent-token query before the same activation through the shared ThoughtEvent owner."
+      },
+      "resource_policy": {
+        "parallel_workers_required": true,
+        "required_worker_flags": [
+          "--max-workers"
+        ]
+      },
+      "evidence_ids": [
+        "EVID-PRED-LRQ0-OWNER-AUDIT",
+        "EVID-PRED-LRQ0-IMPLEMENTATION"
+      ],
+      "stop_first_enforced": true,
+      "formal_evidence": false,
+      "implementation_note": "Shared query ABI and live opt-in route implemented; fixed mechanism assay/preregistration target not yet frozen.",
+      "next_experiment_ids": [
+        "PRED-LRQ0"
+      ],
+      "runbook": "studies/d1z_subject_vm_prediction_shared_latent_recall_query_plrq0_v1/LOCAL_RUN_COMMANDS.md"
     }
   ]
 }
