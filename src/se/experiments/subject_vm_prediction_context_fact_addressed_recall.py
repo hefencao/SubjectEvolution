@@ -316,13 +316,6 @@ def target_payload() -> dict[str, Any]:
         "development_seeds": list(DEVELOPMENT_SEEDS),
         "diagnostic_seed_family_excluded": DIAGNOSTIC_SEED_FAMILY,
         "parameters": asdict(p),
-        "protocol": {
-            "memory": "existing bounded ThoughtEvent arena; controlled older matching memory plus newer content distractor",
-            "query": "current normalized pre-action 16D SubjectVM input used only as address key; constant-one excluded from cosine",
-            "runtime": "one ordinary SubjectVMRuntime.activate call with selected historical token and current input in the same live activation",
-            "cut": "address keys exact-zero; no selector/value/policy/world override",
-            "legacy_control": "observer-only existing select_latest_prior must choose the newer distractor on the same prepared arena",
-        },
         "stop_conditions": [
             "Stop if current fact cannot select an older matching strict-prior memory over the newer distractor without a second graph pass.",
             "Stop if same-tick/current-or-future ThoughtEvent can be selected or if contribution trace does not align selected memory and current input in one live activation.",
@@ -335,6 +328,13 @@ def target_payload() -> dict[str, Any]:
             "Intact and address-cut each execute exactly one live graph activation; intact has recall ingress and cut has zero selection/ingress.",
             "Independent raw-only assessor reproduces all gates for every fresh seed.",
         ],
+        "protocol": {
+            "memory": "existing bounded ThoughtEvent arena; controlled older matching memory plus newer content distractor",
+            "query": "current normalized pre-action 16D SubjectVM input used only as address key; constant-one excluded from cosine",
+            "runtime": "one ordinary SubjectVMRuntime.activate call with selected historical token and current input in the same live activation",
+            "cut": "address keys exact-zero; no selector/value/policy/world override",
+            "legacy_control": "observer-only existing select_latest_prior must choose the newer distractor on the same prepared arena",
+        },
         "claim_boundary": "bounded current-fact-addressed strict-prior ThoughtEvent selection and same-live-activation recall ingress; not long-horizon prediction/value/policy qualification",
         "formal_evidence": False,
     }
