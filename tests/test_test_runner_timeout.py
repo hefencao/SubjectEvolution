@@ -67,3 +67,33 @@ def test_suite_defaults_keep_core_deadline_shorter_than_research() -> None:
     assert module._resolved_batch_timeout_seconds("hardware", None) == pytest.approx(900.0)
     with pytest.raises(ValueError, match="must be positive"):
         module._resolved_batch_timeout_seconds("core", 0.0)
+
+
+def test_successful_batch_bypasses_interpreter_shutdown_wait(tmp_path: Path) -> None:
+    module = _module()
+    project = _write_test_project(
+        tmp_path,
+        "shutdown-wait-project",
+        """import threading
+import time
+
+def test_non_daemon_state_after_success():
+    thread = threading.Thread(target=lambda: time.sleep(30.0), daemon=False)
+    thread.start()
+    assert True
+""",
+    )
+    # The pytest result is already final before Python would normally wait for
+    # the non-daemon thread during interpreter shutdown.  The batch wrapper
+    # exits with pytest's real return code and the outer runner owns cleanup.
+    started = time.monotonic()
+    rc = module.run(
+        project,
+        1,
+        None,
+        suite="all",
+        files_per_process=1,
+        batch_timeout_seconds=5.0,
+    )
+    assert rc == 0
+    assert time.monotonic() - started < 5.0

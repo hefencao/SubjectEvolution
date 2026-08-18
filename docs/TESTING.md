@@ -29,6 +29,7 @@
 - suite=`core`；
 - shard 内再切为最多 6 files/process 的 pytest batch；
 - batch 串行执行，避免进程级状态跨 batch 累积；
+- 每个 batch 由薄 pytest wrapper 取得真实 `pytest.main()` return code 后 flush 并立即退出，避免已完成测试被历史 non-daemon interpreter-shutdown state 拖到 hard deadline；outer runner 仍负责 process-group descendants 清理；
 - core batch hard deadline=`90s`；
 - 每个 batch 使用独立 process group/session，timeout 或 parent 退出后清理 descendants；
 - exact-patch replay 回归保持 core；为满足 90s 单 batch deadline，多个 replay 场景按文件拆分且每个 replay test file 强制单文件独立 process；不得删减场景或提高 timeout 代替拆分；

@@ -270,7 +270,7 @@ def run(
                     # with historical progress and can itself dominate short shell
                     # execution windows. Persist only after newly executed work.
                     continue
-                command = [sys.executable, "-m", "pytest", "-q", *map(str, batch)]
+                command = [sys.executable, str(Path(__file__).resolve().parent / "run_pytest_batch.py"), "-q", *map(str, batch)]
                 log_path = log_dir / f"shard-{index + 1}-batch-{batch_index}.log"
                 batch_started = time.perf_counter()
                 timed_out = False
