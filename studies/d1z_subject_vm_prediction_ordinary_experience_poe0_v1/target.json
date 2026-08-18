@@ -1,0 +1,120 @@
+{
+  "schema": "se-subject-vm-pred-oe0-target-v1",
+  "stage": "PRED-OE0",
+  "evidence_class": "DEVELOPMENT",
+  "development_seeds": [
+    70101,
+    70102,
+    70103,
+    70104
+  ],
+  "diagnostic_seed_family_excluded": "699xx",
+  "parameters": {
+    "founders": 32,
+    "max_entities": 128,
+    "horizon_ticks": 80,
+    "burnin_ticks": 24,
+    "grid_x": 2,
+    "grid_y": 2,
+    "initial_energy": 10.0,
+    "max_energy": 10.0,
+    "maintenance_cost": 0.04,
+    "acquisition_period_ticks": 4,
+    "acquisition_offset_ticks": 2,
+    "acquisition_duration_ticks": 1,
+    "acquisition_window_resource_budget": 22.4,
+    "baseline_harvest_rate": 0.3,
+    "acquisition_window_harvest_rate": 1.2,
+    "reproduction_period_ticks": 4,
+    "reproduction_offset_ticks": 0,
+    "reproduction_duration_ticks": 1,
+    "season_fertility": 0.5,
+    "off_season_fertility": 0.0,
+    "reproduction_threshold": 2.8,
+    "reproduction_cost": 1.4,
+    "edge_learning_rate": 0.1
+  },
+  "protocol": {
+    "world": "ordinary continuous Simulation using reduced SG-18-style periodic acquisition/fertility opportunity schedule; no Action mask/logit override",
+    "policy": "ordinary ParametricPolicy with all canonical Actions retained as real competition subject only to production feasibility",
+    "prediction": "PRED-OW0 final-Action production commitment + ordinary ObjectiveEvent settlement + existing Action-conditioned binding edge learning",
+    "targets": "HARVEST resource0 acquisition, SHARE resource0 debit, REPRODUCE ordinary resolution energy cost",
+    "paired_cut": "only action_binding_write_enabled=false; prediction is not consumed by policy in either arm",
+    "projection": "post-training read-only candidate projection on surviving founders with an all-canonical diagnostic mask; projection never controls world Action"
+  },
+  "support_conditions": [
+    "Ordinary run samples all eight Actions and all 32 founders survive the exposure horizon.",
+    "Each preregistered target has at least 32 founder rows with a nonzero realized target fact; otherwise classify INCONCLUSIVE_EFFECTIVE_EXPOSURE.",
+    "After burn-in, intact MSE is strictly lower than paired write-cut for each preregistered target.",
+    "Intact read-only learned surface has HARVEST resource0 > 0, SHARE resource0 < 0, and REPRODUCE energy-cost > 0; write-cut is exact zero.",
+    "Paired Action stream, realized Objective-Fact stream, per-tick ordinary world state and final ordinary world state are exact-identical.",
+    "Independent raw-only assessor reproduces all gates in 4/4 fresh seeds."
+  ],
+  "stop_conditions": [
+    "Stop rather than retune if effective target exposure is insufficient on frozen fresh seeds.",
+    "Stop if a new selector, reward/value/Q owner, Action mask, planner, topology owner, or policy-facing prediction consumer is required.",
+    "Stop if prediction learning changes same-seed ordinary Actions, facts, or world trajectory in this isolation assay.",
+    "Do not infer delayed multi-step value, general all-Action value semantics, whole-policy optimization, planning, or TOPO-T0 from a positive result."
+  ],
+  "claim_boundary": "bounded repeated ordinary production experience can train the already-existing Action-conditioned predictor on preregistered ordinary consequence coordinates without affecting policy/world; not general value or delayed consequence propagation",
+  "formal_evidence": false,
+  "source_identity": [
+    {
+      "path": "src/se/runtime/sim.py",
+      "sha256": "1f252d27c67ff70f6b38b051231be4aa8b1517197cee950a565005fa2e6dc507"
+    },
+    {
+      "path": "src/se/runtime/subject_vm_activation.py",
+      "sha256": "8385c85342413575ca86812c3be006f414708b2630ea9ce140900c0a29ee0d23"
+    },
+    {
+      "path": "src/se/subject_vm/prediction.py",
+      "sha256": "66099367f9cfadd36ac326e58775bbc0a231290d7004d44a567e500e4907c9a9"
+    },
+    {
+      "path": "src/se/experiments/subject_vm_prediction_ordinary_experience_poe0.py",
+      "sha256": "7a2536e707850bca483ba55c25a09cb5338c60f9b5f626e5fc50e0ac9544a9cf"
+    },
+    {
+      "path": "src/se/experiments/subject_vm_prediction_ordinary_world_wiring_pow0.py",
+      "sha256": "2dfc9ed0a4d2dcede8dc8a1ab103437f7849fae282deac8861fe9b3a9c5731fb"
+    },
+    {
+      "path": "src/se/experiments/subject_vm_context_conditioned_joint_opportunity_sg18.py",
+      "sha256": "0c92da5c443546218db71a057468eaae55e30964792e055b3598dbbfd7b23035"
+    },
+    {
+      "path": "src/se/experiments/subject_vm_multiopportunity_value_system_sg15.py",
+      "sha256": "1e1cb15d06e7502b4766fe4d3631a1269e2ba52807ae88a3b1969b9e0bc95206"
+    },
+    {
+      "path": "tests/test_subject_vm_prediction_ordinary_experience.py",
+      "sha256": "2aa441201ae365068dc750b6c999c243939d68438326ebd08d67f2559bbe3981"
+    },
+    {
+      "path": "studies/d1z_subject_vm_prediction_ordinary_experience_poe0_v1/run_development.py",
+      "sha256": "7caa377c7ee1933d84a5672fd8c5d333d60dfbe325e3d286ca210e573e24e4ec"
+    },
+    {
+      "path": "studies/d1z_subject_vm_prediction_ordinary_experience_poe0_v1/independent_assessment.py",
+      "sha256": "60394d5d0f2fc7e8acb116cccdc7bb07fd6702e8bccdcf0667fb85e5ba41a197"
+    },
+    {
+      "path": "studies/d1z_subject_vm_prediction_ordinary_experience_poe0_v1/owner_audit.json",
+      "sha256": "37cc90aa29f2f2f3ae16ff04ff96a6c5a1d81bb8d1abe109bcf047d37960ca89"
+    },
+    {
+      "path": "studies/d1z_subject_vm_prediction_ordinary_experience_poe0_v1/LOCAL_RUN_COMMANDS.md",
+      "sha256": "df2ba1c9de42c19b4e58ac14be119093e579ca8f7ef20e780f1637ebe013e5c3"
+    },
+    {
+      "path": "configs/mvp_short_subject_vm_thought_event_t8_chain_dynamics.json",
+      "sha256": "1ff687d96bffedef865e6ab7d7f6ccad82929c20f8d224d8018befac7a21e95b"
+    },
+    {
+      "path": "docs/迭代/v0.193_PRED_OE0_普通连续经验预测学习.md",
+      "sha256": "4e41ec1efda19c47ba05f87cc9405bf6e40f1a4a32bad9e1e0eb4bcb72707324"
+    }
+  ],
+  "canonical_sha256": "d9e7c71a54d69f37c5bde4e2c73b6cca3e977efef4b22bb662078ee6f9f65753"
+}

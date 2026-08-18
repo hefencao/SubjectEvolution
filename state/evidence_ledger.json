@@ -969,6 +969,28 @@
         "studies/d1z_subject_vm_prediction_ordinary_experience_poe0_v1/independent_assessment.py"
       ],
       "result": "Study-only repeated ordinary-experience composition implemented; focused prediction suite 20/20. Diagnostic 69901..69904 supports all frozen gates; 699xx excluded from formal evidence. No shared runtime/config/storage/checkpoint/policy/environment owner changed."
+    },
+    {
+      "id": "EVID-PRED-OE0-PREREG-SOURCE",
+      "experiment_id": "PRED-OE0",
+      "class": "PREREGISTRATION_SOURCE",
+      "artifacts": [
+        "src/se/experiments/subject_vm_prediction_ordinary_experience_poe0.py",
+        "studies/d1z_subject_vm_prediction_ordinary_experience_poe0_v1/run_development.py",
+        "studies/d1z_subject_vm_prediction_ordinary_experience_poe0_v1/independent_assessment.py",
+        "docs/迭代/v0.193_PRED_OE0_普通连续经验预测学习.md"
+      ],
+      "result": "Committed preregistration source 4ea4f9cc51100de9a5438f3d97e5dbaab5f2f5ae; diagnostic 699xx excluded before target generation."
+    },
+    {
+      "id": "EVID-PRED-OE0-PREREGISTRATION",
+      "experiment_id": "PRED-OE0",
+      "class": "PREREGISTRATION",
+      "artifacts": [
+        "studies/d1z_subject_vm_prediction_ordinary_experience_poe0_v1/target.json",
+        "studies/d1z_subject_vm_prediction_ordinary_experience_poe0_v1/LOCAL_RUN_COMMANDS.md"
+      ],
+      "result": "Canonical target d9e7c71a54d69f37c5bde4e2c73b6cca3e977efef4b22bb662078ee6f9f65753 freezes 14 source identities, 32 founders/128 cap/80 ticks, burn-in 24, three preregistered consequence targets, paired binding-write cut, strict exposure/learning/sign/isolation gates and fresh seeds 70101..70104 before development."
     }
   ]
 }
