@@ -1576,7 +1576,7 @@
     },
     {
       "id": "PRED-FEI0",
-      "status": "DESIGN_IMPLEMENTED_NOT_PREREGISTERED",
+      "status": "PREREGISTRATION_CANDIDATE",
       "evidence_class": "DEVELOPMENT",
       "source_doc": "docs/迭代/v0.193_PRED_FEI0_历史预测失败证据反馈接入.md",
       "purpose": "Test whether a PRED-LRQ0/PFE0-selected historical prediction error can enter the same current Subject Graph activation through the existing feedback-ingress owner without changing latest-error semantics or adding a new memory/failure ontology.",
@@ -1610,7 +1610,8 @@
       "runbook": "studies/d1z_subject_vm_prediction_failure_evidence_ingress_pfei0_v1/LOCAL_RUN_COMMANDS.md",
       "evidence_ids": [
         "EVID-PRED-FEI0-OWNER-AUDIT",
-        "EVID-PRED-FEI0-IMPLEMENTATION"
+        "EVID-PRED-FEI0-IMPLEMENTATION",
+        "EVID-PRED-FEI0-DIAGNOSTIC"
       ],
       "stop_first_enforced": true,
       "formal_evidence": false,

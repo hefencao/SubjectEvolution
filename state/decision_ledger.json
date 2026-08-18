@@ -955,6 +955,14 @@
       "evidence_ids": [
         "EVID-PRED-FEI0-IMPLEMENTATION"
       ]
+    },
+    {
+      "id": "DEC-PRED-FEI0-DIAGNOSTIC",
+      "status": "PREREGISTRATION_CANDIDATE",
+      "decision": "Diagnostic-only 71101..71104 support all frozen FEI0 route gates without parameter retuning. Freeze current route/query/feedback-gate/control semantics before any fresh 712xx execution.",
+      "evidence_ids": [
+        "EVID-PRED-FEI0-DIAGNOSTIC"
+      ]
     }
   ]
 }

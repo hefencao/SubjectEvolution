@@ -1406,7 +1406,7 @@
     },
     {
       "issue_id": "ISSUE-PRED-FEI0",
-      "status": "ACTIVE_OWNER_ROUTE_IMPLEMENTED_NOT_PREREGISTERED",
+      "status": "PREREGISTRATION_CANDIDATE",
       "question": "After PFE0 exposes historical prediction-failure evidence, is deep prediction limited because selected historical residual cannot enter the current graph, or by exposure, value semantics, selection pressure or task identifiability?",
       "competing_explanations": [
         {
@@ -1615,7 +1615,7 @@
     },
     {
       "id": "MECH-PRED-FEI0",
-      "status": "IMPLEMENTED_NOT_QUALIFIED",
+      "status": "PREREGISTRATION_CANDIDATE",
       "mechanism_kind": "route",
       "statement": "Append a default-off historical selected-event prediction-error segment to the existing SubjectVM feedback-ingress coordinate space after LRQ0/PFE0 event selection; reuse node_feedback_port and feedback plasticity.",
       "unexplained_observation_evidence_ids": [
@@ -1624,7 +1624,7 @@
       ],
       "existing_mechanisms_inadequate_reason": "Latest-error ingress intentionally requires current event identity/tick and cannot consume stale historical errors; selected historical PFE0 sidecar exists but is observer-only.",
       "next_experiment_id": "PRED-FEI0",
-      "note": "Do not add semantic failure ontology or automatic next-query/deep-solver behavior."
+      "note": "Diagnostic-only 71101..71104 are 4/4 supported with no retuning; formal 712xx remains unauthorized until target freeze."
     }
   ],
   "mechanism_admission_rule": {
