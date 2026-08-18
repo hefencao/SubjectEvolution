@@ -1515,10 +1515,10 @@
         {
           "id": "HYP-PREDQE0-E-IDENTIFIABILITY",
           "class": "E_task_not_identifiable",
-          "status": "SUPPORTED_DESIGN_PAIRED_CUTS",
+          "status": "SUPPORTED_DIAGNOSTIC_PAIRED_CUT_ASSAY",
           "statement": "Evidence-cut and emission-cut can separately isolate historical-error-driven graph transformation from request emission while preserving initial memory selection.",
           "evidence_ids": [
-            "EVID-PRED-QE0-IMPLEMENTATION"
+            "EVID-PRED-QE0-DIAGNOSTIC"
           ],
           "next_experiment_ids": [
             "PRED-QE0"
@@ -1686,7 +1686,7 @@
     },
     {
       "id": "MECH-PRED-QE0",
-      "status": "ADMITTED_IMPLEMENTED_NOT_RUN",
+      "status": "PREREGISTRATION_CANDIDATE_DIAGNOSTIC_SUPPORTED",
       "mechanism_kind": "route",
       "statement": "Emit an ephemeral LRQ0 Shared Recall Request from activation-end graph-produced ThoughtEvent token using a declared request-control port and disjoint partial latent query ports; do not select memory or run another activation.",
       "unexplained_observation_evidence_ids": [
@@ -1695,7 +1695,7 @@
       ],
       "existing_mechanisms_inadequate_reason": "LRQ0 consumes externally supplied requests and FEI0 provides historical-error graph evidence, but no ordinary route turns the resulting graph token into a next request. Stage-3B-2 graph-token request control is tied to post-world delayed association.",
       "next_experiment_id": "PRED-QE0",
-      "note": "Microstep/request consumption remains blocked until request emission itself is qualified."
+      "note": "71301..71304 diagnostic-only 4/4 x 14/14 gates. Formal 714xx blocked until target freeze."
     }
   ],
   "mechanism_admission_rule": {
