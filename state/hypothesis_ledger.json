@@ -1225,6 +1225,69 @@
           "next_experiment_ids": []
         }
       ]
+    },
+    {
+      "issue_id": "ISSUE-PRED-RBW0",
+      "status": "ACTIVE_IMPLEMENTATION_NOT_QUALIFIED",
+      "question": "After PRED-CTX0 can select a relevant memory, is deep prediction context limited by inadequate token read bandwidth, a missing owner/route, value semantics, selection pressure, or an unidentifiable assay?",
+      "competing_explanations": [
+        {
+          "id": "HYP-PREDRBW0-A-READ-EXPOSURE",
+          "class": "A_signal_exposure_insufficient",
+          "status": "SUPPORTED_SOURCE_GAP",
+          "statement": "ThoughtEvent stores a full continuous token, but legacy forward recall exposes at most one declared coordinate/path to the live graph. Multi-coordinate latent state can therefore be present in memory yet unavailable to the current activation.",
+          "evidence_ids": [
+            "EVID-PRED-RBW0-OWNER-AUDIT"
+          ],
+          "next_experiment_ids": [
+            "PRED-RBW0"
+          ]
+        },
+        {
+          "id": "HYP-PREDRBW0-B-ROUTE",
+          "class": "B_owner_missing",
+          "status": "EXISTING_OWNERS_PRESENT_ROUTE_LIMIT",
+          "statement": "ThoughtEvent arena, recall ports/gates and activation executor already exist; no second memory owner is missing. The bounded path-count contract is the concrete route limitation.",
+          "evidence_ids": [
+            "EVID-PRED-RBW0-OWNER-AUDIT"
+          ],
+          "next_experiment_ids": [
+            "PRED-RBW0"
+          ]
+        },
+        {
+          "id": "HYP-PREDRBW0-C-VALUE",
+          "class": "C_value_system_absent",
+          "status": "OPEN_NOT_TESTED",
+          "statement": "Reading more latent coordinates is value-neutral and does not establish whether any coordinate carries correct goal/desire/value semantics.",
+          "evidence_ids": [
+            "EVID-PRED-RBW0-OWNER-AUDIT"
+          ],
+          "next_experiment_ids": []
+        },
+        {
+          "id": "HYP-PREDRBW0-D-SELECTION",
+          "class": "D_selection_pressure_insufficient",
+          "status": "OPEN_NOT_TESTED",
+          "statement": "PRED-RBW0 does not change long-tick training or selection pressure.",
+          "evidence_ids": [
+            "EVID-PRED-RBW0-OWNER-AUDIT"
+          ],
+          "next_experiment_ids": []
+        },
+        {
+          "id": "HYP-PREDRBW0-E-IDENTIFIABILITY",
+          "class": "E_task_not_identifiable",
+          "status": "ASSAY_DESIGN_IDENTIFIABLE",
+          "statement": "A paired one-history assay can hold selected event/token/current input exact while varying four-coordinate vs one-coordinate vs ingress-cut read bandwidth, directly isolating the route.",
+          "evidence_ids": [
+            "EVID-PRED-RBW0-OWNER-AUDIT"
+          ],
+          "next_experiment_ids": [
+            "PRED-RBW0"
+          ]
+        }
+      ]
     }
   ],
   "mechanism_proposals": [
@@ -1333,6 +1396,18 @@
       "existing_mechanisms_inadequate_reason": "Existing T3 selection is latest-prior and explicitly has no query; existing cosine association consumes the current graph token after activation. Neither existing call route can let current fact address strict-prior memory before that same live activation, although the underlying memory and content-address primitives already exist.",
       "next_experiment_id": "PRED-CTX0",
       "note": "Fresh 70401..70404 support the bounded route. This does not admit a relation/value/topology owner or qualify long-horizon prediction."
+    },
+    {
+      "id": "MECH-PRED-RBW0",
+      "status": "IMPLEMENTED_NOT_QUALIFIED",
+      "mechanism_kind": "route",
+      "statement": "Add a default-off bounded multi-coordinate fact-addressed ThoughtEvent recall schema that keeps one selected historical event but allows multiple declared node_recall_port/node_recall_gate paths into the same live activation.",
+      "unexplained_observation_evidence_ids": [
+        "EVID-PRED-RBW0-OWNER-AUDIT"
+      ],
+      "existing_mechanisms_inadequate_reason": "Legacy T3/PRED-CTX0 schemas hard-freeze one ingress path despite full-token storage and per-node recall plumbing. Existing association/query mechanisms do not increase live selected-token read bandwidth.",
+      "next_experiment_id": "PRED-RBW0",
+      "note": "Goal/desire remains latent ThoughtEvent state; this route adds no semantic ports, multi-history merge, branch-local memory or planner."
     }
   ],
   "mechanism_admission_rule": {

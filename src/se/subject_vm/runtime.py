@@ -16,6 +16,7 @@ from .activation import SubjectVMActivationResult, SubjectVMPolicyCausalTraceBat
 from .activation_contribution import snapshot_temporary_write_lineage
 from .config import (
     SUBJECT_VM_THOUGHT_EVENT_RECALL_FACT_ADDRESSED_SCHEMA,
+    SUBJECT_VM_THOUGHT_EVENT_RECALL_FACT_ADDRESSED_MULTI_INGRESS_SCHEMA,
     SUBJECT_VM_POLICY_DECISION_ELIGIBILITY_SCHEMA,
     SUBJECT_VM_POLICY_DECISION_ELIGIBILITY_ANCESTRY_SCHEMA,
     SubjectVMConfig,
@@ -932,18 +933,36 @@ class SubjectVMRuntime:
             normalized_recall_rows = np.asarray(rows, dtype=np.int32)
             recall_parent_weights = np.zeros(normalized_recall_rows.size, dtype=np.float32)
             configured_path_mask = np.zeros(normalized_recall_rows.size, dtype=bool)
+            active_path_counts = np.zeros(normalized_recall_rows.size, dtype=np.int32)
+            multi_ingress = (
+                self.cfg.thought_event.recall.schema
+                == SUBJECT_VM_THOUGHT_EVENT_RECALL_FACT_ADDRESSED_MULTI_INGRESS_SCHEMA
+            )
             for index, row in enumerate(normalized_recall_rows.tolist()):
                 paths = np.flatnonzero(
                     self.storage.node_expressed[row]
                     & (self.storage.node_recall_port[row] >= 0)
                 )
-                if paths.size > 1:
-                    raise ValueError("T3 supports at most one recall ingress path")
-                if paths.size == 1:
+                if paths.size > int(self.cfg.thought_event.recall.max_ingress_paths):
+                    raise ValueError("subject_vm recall ingress path count exceeds config")
+                if not multi_ingress and paths.size > 1:
+                    raise ValueError("legacy T3/PRED-CTX0 supports at most one recall ingress path")
+                if paths.size:
                     configured_path_mask[index] = True
-                    recall_parent_weights[index] = self.storage.node_recall_gate[
-                        row, int(paths[0])
-                    ]
+                    gates = np.asarray(
+                        self.storage.node_recall_gate[row, paths], dtype=np.float32
+                    )
+                    active_path_counts[index] = int(np.count_nonzero(gates != 0.0))
+                    if multi_ingress:
+                        # One historical ThoughtEvent remains one DAG parent.  The
+                        # scalar parent weight is only a non-zero lineage sentinel
+                        # for this schema; per-path signed gates remain in graph
+                        # storage/contribution trace and are not collapsed into a
+                        # fabricated semantic aggregate.
+                        if active_path_counts[index] > 0:
+                            recall_parent_weights[index] = np.float32(1.0)
+                    elif paths.size == 1:
+                        recall_parent_weights[index] = gates[0]
             phenotype_cost_cfg = (
                 self.cfg.thought_event.recall.structure_evolution.phenotype_cost
             )
@@ -952,10 +971,10 @@ class SubjectVMRuntime:
                 if phenotype_cost_cfg.enabled
                 else None
             )
-            if (
-                self.cfg.thought_event.recall.schema
-                == SUBJECT_VM_THOUGHT_EVENT_RECALL_FACT_ADDRESSED_SCHEMA
-            ):
+            if self.cfg.thought_event.recall.schema in {
+                SUBJECT_VM_THOUGHT_EVENT_RECALL_FACT_ADDRESSED_SCHEMA,
+                SUBJECT_VM_THOUGHT_EVENT_RECALL_FACT_ADDRESSED_MULTI_INGRESS_SCHEMA,
+            }:
                 recall_selection = self.thought_event_arena.select_fact_addressed_prior(
                     normalized_recall_rows,
                     tick=int(tick),
@@ -979,9 +998,14 @@ class SubjectVMRuntime:
                 int(self.cfg.thought_event.recall.read_base_cost_units)
                 + int(self.thought_event_arena.token_width) * int(self.cfg.thought_event.recall.read_per_coordinate_cost_units)
             )
-            active_ingress = recall_selection.selected & (recall_parent_weights != 0.0)
-            recall_ingress_units = active_ingress.astype(np.int64) * int(self.cfg.thought_event.recall.ingress_per_path_cost_units)
-            ingress_count = int(np.count_nonzero(active_ingress))
+            active_ingress_paths = (
+                recall_selection.selected.astype(np.int64)
+                * active_path_counts.astype(np.int64)
+            )
+            recall_ingress_units = active_ingress_paths * int(
+                self.cfg.thought_event.recall.ingress_per_path_cost_units
+            )
+            ingress_count = int(np.sum(active_ingress_paths))
             self.thought_event_recall_accounting.ingress_paths += ingress_count
             self.thought_event_recall_accounting.counted_ingress_cost_units += (
                 ingress_count

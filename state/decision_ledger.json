@@ -824,6 +824,22 @@
       "evidence_ids": [
         "EVID-PRED-CTX0-DEVELOPMENT"
       ]
+    },
+    {
+      "id": "DEC-PRED-RBW0-ADMISSION",
+      "status": "ACTIVE",
+      "decision": "Admit PRED-RBW0 as the minimal existing-owner recall read-bandwidth route. Preserve all legacy single-path schemas; add only a default-off bounded multi-coordinate schema over one selected ThoughtEvent. Goal/desire stays latent in ThoughtEvent/graph state and is not a new owner.",
+      "evidence_ids": [
+        "EVID-PRED-RBW0-OWNER-AUDIT"
+      ]
+    },
+    {
+      "id": "DEC-PRED-RBW0-IMPLEMENTATION",
+      "status": "ACTIVE_NOT_QUALIFIED",
+      "decision": "Accept the default-off multi-coordinate recall implementation as a mechanism-assay source candidate. Do not yet admit branch-conditioned token query, predictor failure recursion or cognitive microsteps.",
+      "evidence_ids": [
+        "EVID-PRED-RBW0-IMPLEMENTATION"
+      ]
     }
   ]
 }

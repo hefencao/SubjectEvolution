@@ -1076,6 +1076,29 @@
         "docs/results/PRED_CTX0_FACT_ADDRESSED_RECALL_DEVELOPMENT.md"
       ],
       "result": "Target d274f476 / fresh 70401..70404: 4/4 supported and independent raw-only all-gates. 64/64 rows select older fact-matching strict-prior memory over newer distractor, trace exact current input + memory in same activation, intact active ingress 64, address-cut selection/active ingress 0 while configured recall path executions remain 64 in both arms, and both arms use one live graph activation."
+    },
+    {
+      "id": "EVID-PRED-RBW0-OWNER-AUDIT",
+      "experiment_id": "PRED-RBW0",
+      "class": "OWNER_SOURCE_AUDIT",
+      "artifacts": [
+        "docs/results/PRED_RBW0_RECALL_READ_BANDWIDTH_OWNER_AUDIT.md",
+        "docs/迭代/v0.193_深度预测共享召回与latent思维状态对齐.md"
+      ],
+      "result": "Source audit found that full graph-produced ThoughtEvent tokens already exist and PRED-CTX0 can select them same-tick, but legacy config/storage/runtime contracts hard-cap live recall to one ingress path. Existing owners are sufficient; bounded read-bandwidth route is the missing mechanism.",
+      "claim_boundary": "Does not establish that latent goal/desire coordinates exist, that branches can query them, or that deep/long-horizon prediction works."
+    },
+    {
+      "id": "EVID-PRED-RBW0-IMPLEMENTATION",
+      "experiment_id": "PRED-RBW0",
+      "class": "IMPLEMENTATION_NOT_QUALIFIED",
+      "artifacts": [
+        "src/se/subject_vm/config.py",
+        "src/se/subject_vm/runtime.py",
+        "tests/test_subject_vm_pred_rbw0_multi_coordinate_recall.py"
+      ],
+      "result": "Default-off bounded multi-coordinate fact-addressed recall schema implemented. Unit mechanism checks show one selected event can drive four distinct token coordinates in the same activation while legacy schema rejects multiple paths; per-path ingress cost scales by actual active paths and multi-path DAG weight is a lineage sentinel rather than a fabricated signed aggregate.",
+      "claim_boundary": "Implementation/focused tests only; target not frozen and no development evidence."
     }
   ]
 }
