@@ -886,6 +886,28 @@
         "docs/results/PRED_SV4_PHYSICAL_CLOSURE_DEVELOPMENT.md"
       ],
       "result": "Target fc1fc5f / seeds 69401..69408: assembler 8/8; 32/32 aligned-vs-A0/A1-map-swap cells have positive full-material-retention and contained gains; minimum gains +2/+18; aggregate aligned retention 1824 vs swap 1432; independent physical rerun all_gates=true. All whole-eight-Action sequences retained; no whole-policy-optimality claim."
+    },
+    {
+      "id": "EVID-PRED-OW0-OWNER-AUDIT",
+      "experiment_id": "PRED-OW0",
+      "class": "OWNER_AUDIT",
+      "artifacts": [
+        "studies/d1z_subject_vm_prediction_ordinary_world_wiring_pow0_v1/owner_audit.json",
+        "docs/迭代/v0.193_PRED_OW0_普通世界预测接线.md"
+      ],
+      "result": "State-first/source audit found existing ordinary feasibility owner and existing post-world prediction settlement, but no production pre-world prediction commitment from the final ordinary Action; admit wiring before any new owner."
+    },
+    {
+      "id": "EVID-PRED-OW0-IMPLEMENTATION",
+      "experiment_id": "PRED-OW0",
+      "class": "IMPLEMENTATION",
+      "artifacts": [
+        "src/se/runtime/sim.py",
+        "src/se/runtime/subject_vm_activation.py",
+        "src/se/runtime/subject_vm_trace.py",
+        "tests/test_subject_vm_prediction_ordinary_world_wiring.py"
+      ],
+      "result": "Production wiring implemented; focused ordinary wiring + PRED-P1 + BIND-G0 regression 18/18. Diagnostic 697xx smoke only; no development evidence yet."
     }
   ]
 }

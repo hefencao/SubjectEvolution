@@ -88,6 +88,31 @@ def subject_vm_action_potentials(
     return result.action_potentials
 
 
+def commit_subject_vm_prediction(
+    simulation: "Simulation",
+    active: np.ndarray,
+    decision: PolicyDecision,
+) -> None:
+    """Commit the final ordinary canonical Action to the existing prediction owner.
+
+    This seam runs after final policy/control arbitration and before world mutation.
+    It only supplies Action identity when the configured predictor is already
+    Action-conditioned; neutral PRED-P1 semantics remain Action-neutral.
+    """
+    runtime = simulation.subject_vm
+    if not runtime.prediction_enabled:
+        return
+    sampled_actions = None
+    if runtime.cfg.prediction.action_conditioning_enabled:
+        action = backend_from_array(decision.action).to_numpy(decision.action)
+        sampled_actions = np.asarray(action, dtype=np.int16)
+    runtime.commit_prediction(
+        np.asarray(active, dtype=np.int32),
+        tick=int(simulation.tick),
+        sampled_actions=sampled_actions,
+    )
+
+
 def commit_subject_vm_policy_decision_eligibility(
     simulation: "Simulation",
     active: np.ndarray,
@@ -115,6 +140,7 @@ def commit_subject_vm_policy_decision_eligibility(
 
 
 __all__ = [
+    "commit_subject_vm_prediction",
     "commit_subject_vm_policy_decision_eligibility",
     "initialize_subject_vm_runtime",
     "subject_vm_action_potentials",

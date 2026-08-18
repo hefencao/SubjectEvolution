@@ -250,3 +250,7 @@ release/archive/replay 工具只验证可迁移性与 Git/证据完整性，不�
 - test runner 参数。
 
 上述内容分别由 `docs/results/`、`PROJECT_STATUS.md` / `SCIENTIFIC_ISSUES.md`、`WORKFLOW_PROFILES.md`、`TESTING.md` 管理。全局文档 ownership 只在 `PROJECT_GOVERNANCE.md` 维护。
+
+## PRED-OW0 ordinary prediction commitment seam
+
+Prediction-enabled production ticks use one bounded causal timing seam: **final ordinary control arbitration → existing prediction commitment → world mutation → ordinary ObjectiveEvent → existing prediction settlement**. The commitment is post-sample and therefore cannot change the already-finalized Action in that tick. If prediction is Action-neutral, the commitment carries no Action identity; if the already-configured predictor is Action-conditioned, it carries the final canonical Action only. This route owns no feasibility, comparison, value, reward, Q, winner, resampling, planning, or topology semantics.

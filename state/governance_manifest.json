@@ -1,7 +1,7 @@
 {
   "format_version": 1,
   "project": "SubjectEvolution",
-  "state_epoch_source_head": "d4f34839feae1fcd4b80155b73487a859f109394",
+  "state_epoch_source_head": "f96d400cc7c2bcd6080efa203d0750090a5769f7",
   "authority_order": [
     "state/governance_manifest.json",
     "state/capability_registry.json",
@@ -26,14 +26,14 @@
     "state/decision_ledger.json",
     "state/evidence_ledger.json"
   ],
-  "active_research_line": "PRED-SV4-PHYSICAL-CLOSURE",
+  "active_research_line": "PRED-OW0-ORDINARY-WORLD-PREDICTION-WIRING",
   "active_task": {
-    "id": "PRED-SV4",
+    "id": "PRED-OW0",
     "type": "DEVELOPMENT_COMPONENT",
-    "status": "COMPLETE_DEVELOPMENT_SUPPORTED",
-    "purpose": "Test whether frozen PRED-SV3 sampled Actions causally produce ordinary custody/material-retention differences through existing SUBJ-OA1 physical transitions and contested transfer under aligned versus A0/A1-swapped physical recoding, without a new owner."
+    "status": "DESIGN_IMPLEMENTED_NOT_RUN",
+    "purpose": "Close or preserve the production wiring/exposure explanations for remaining whole-policy dilution using existing prediction owners before any new selector/value mechanism."
   },
-  "active_experiment_id": "PRED-SV4",
+  "active_experiment_id": "PRED-OW0",
   "next_experiment_ids": [],
   "hard_blocks": [
     "TOPO-T0"

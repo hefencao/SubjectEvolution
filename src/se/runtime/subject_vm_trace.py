@@ -64,6 +64,7 @@ def capture_subject_vm_objective_snapshot(
         simulation.subject_vm.has_pending_thought_tokens
         or simulation.subject_vm.has_active_evaluation_windows
         or simulation.subject_vm.feedback_ingress_enabled
+        or simulation.subject_vm.prediction_enabled
     ):
         return None
     rows = np.asarray(intents.carrier_index, dtype=np.int32)
