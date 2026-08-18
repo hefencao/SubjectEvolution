@@ -898,6 +898,30 @@
         "EVID-PRED-LRQ0-DEVELOPMENT",
         "EVID-PRED-LRQ0-INDEPENDENT-ASSESSMENT"
       ]
+    },
+    {
+      "id": "DEC-PRED-PFE0-ADMISSION",
+      "status": "ACTIVE",
+      "decision": "Admit only the minimal existing-trace-event prediction evidence sidecar/read route. Reuse Shared Recall selection and trace physical facts; do not add prediction memory, semantic failure labels, Goal/Q/value/planner or cognitive microsteps.",
+      "evidence_ids": [
+        "EVID-PRED-PFE0-OWNER-AUDIT"
+      ]
+    },
+    {
+      "id": "DEC-PRED-PFE0-IMPLEMENTATION",
+      "status": "DIAGNOSTIC_READY",
+      "decision": "Accept optional trace-event sidecar storing settlement identity + exact prediction + clipped error; realized/failure remain existing trace fields. v10 restore must not fabricate evidence.",
+      "evidence_ids": [
+        "EVID-PRED-PFE0-IMPLEMENTATION"
+      ]
+    },
+    {
+      "id": "DEC-PRED-PFE0-DIAGNOSTIC",
+      "status": "PREREGISTRATION_CANDIDATE",
+      "decision": "Diagnostic-only 70901..70904 support same-event branch-neutral evidence retrieval and evidence-cut isolation without changing selection. Freeze parameters/gates before any 710xx execution.",
+      "evidence_ids": [
+        "EVID-PRED-PFE0-DIAGNOSTIC"
+      ]
     }
   ]
 }

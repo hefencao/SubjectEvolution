@@ -657,6 +657,23 @@ class SubjectVMRuntime:
         self.prediction_accounting.record_commitment(batch)
         return batch
 
+    def read_recalled_prediction_evidence(self):
+        """Read historical prediction evidence for the last Shared Recall selection.
+
+        Recall continues to own memory selection.  This method only joins the
+        selected event identity to the existing trace event sidecar; it does
+        not rescore memory or create prediction-specific storage.
+        """
+        if self.trace_storage is None:
+            raise RuntimeError("subject_vm recalled prediction evidence requires trace storage")
+        selection = self.last_thought_event_recall_selection
+        if selection is None:
+            raise RuntimeError("subject_vm has no ThoughtEvent recall selection to join")
+        return self.trace_storage.read_prediction_evidence(
+            rows=np.asarray(selection.rows, dtype=np.int32),
+            event_ids=np.asarray(selection.event_ids, dtype=np.uint64),
+        )
+
     @property
     def eligibility_enabled(self) -> bool:
         return self.cfg.eligibility_enabled
@@ -1310,6 +1327,10 @@ class SubjectVMRuntime:
             live_write_ledger=self.live_write_ledger,
             evaluation_ledger=self.evaluation_ledger,
         )
+        if self.last_prediction_settlement_batch is not None:
+            self.trace_storage.record_prediction_settlement(
+                self.last_prediction_settlement_batch
+            )
         if self.thought_event_arena is not None:
             parent_shape = (
                 int(batch.rows.size),

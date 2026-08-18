@@ -23,6 +23,7 @@ from .binding import (
     bind_modulation_targets,
 )
 from .config import (
+    SUBJECT_VM_MODULATION_FACT_WIDTH,
     SUBJECT_VM_MODULATION_TARGET_NAMES,
     SUBJECT_VM_MODULATION_TARGET_WIDTH,
     SubjectVMConfig,
@@ -57,7 +58,8 @@ TRACE_STORAGE_SCHEMA_V6 = "se-subject-vm-token-event-storage-v6"
 TRACE_STORAGE_SCHEMA_V7 = "se-subject-vm-token-event-storage-v7"
 TRACE_STORAGE_SCHEMA_V8 = "se-subject-vm-token-event-storage-v8"
 TRACE_STORAGE_SCHEMA_V9 = "se-subject-vm-token-event-storage-v9"
-TRACE_STORAGE_SCHEMA = "se-subject-vm-token-event-storage-v10"
+TRACE_STORAGE_SCHEMA_V10 = "se-subject-vm-token-event-storage-v10"
+TRACE_STORAGE_SCHEMA = "se-subject-vm-token-event-storage-v11"
 
 ASSOCIATION_ALIGNMENT_NATIVE = "native"
 ASSOCIATION_ALIGNMENT_IDENTITY = "tickwise-subject-identity-v1"
@@ -115,6 +117,23 @@ class SubjectVMObjectiveEventBatch:
     resolution_resource_delta: np.ndarray
     resolution_internal_resource_delta: np.ndarray
     resolution_energy_cost: np.ndarray
+
+
+@dataclass(frozen=True)
+class SubjectVMPredictionEvidenceBatch:
+    """Historical value-neutral prediction evidence keyed by trace event identity."""
+
+    rows: np.ndarray
+    requested_event_ids: np.ndarray
+    available: np.ndarray
+    event_ticks: np.ndarray
+    commitment_serial: np.ndarray
+    commitment_action_ids: np.ndarray
+    prediction_values: np.ndarray
+    realized_values: np.ndarray
+    error_values: np.ndarray
+    success: np.ndarray
+    failure_reason: np.ndarray
 
 
 @dataclass
@@ -224,6 +243,26 @@ class SubjectVMTraceStorage:
             (e, c, RESOURCE_DELTA_WIDTH), dtype=np.float32
         )
         self.resolution_energy_cost = np.zeros((e, c), dtype=np.float32)
+        # Prediction evidence is a sidecar on the existing trace event owner.
+        # Realized facts and physical failure are already stored above; only
+        # settlement identity, exact prediction and clipped error need history.
+        self.prediction_evidence_valid = (
+            np.zeros((e, c), dtype=bool) if cfg.prediction.enabled else None
+        )
+        self.prediction_commitment_serial = (
+            np.zeros((e, c), dtype=np.uint64) if cfg.prediction.enabled else None
+        )
+        self.prediction_commitment_action_id = (
+            np.full((e, c), -1, dtype=np.int16) if cfg.prediction.enabled else None
+        )
+        self.prediction_values = (
+            np.zeros((e, c, SUBJECT_VM_MODULATION_FACT_WIDTH), dtype=np.float32)
+            if cfg.prediction.enabled else None
+        )
+        self.prediction_error_values = (
+            np.zeros((e, c, SUBJECT_VM_MODULATION_FACT_WIDTH), dtype=np.float32)
+            if cfg.prediction.enabled else None
+        )
         self.association_reason = (
             np.zeros((e, c), dtype=np.uint8) if cfg.association_enabled else None
         )
@@ -475,6 +514,16 @@ class SubjectVMTraceStorage:
         )
 
     @staticmethod
+    def prediction_evidence_snapshot_array_names() -> tuple[str, ...]:
+        return (
+            "prediction_evidence_valid",
+            "prediction_commitment_serial",
+            "prediction_commitment_action_id",
+            "prediction_values",
+            "prediction_error_values",
+        )
+
+    @staticmethod
     def legacy_association_snapshot_array_names() -> tuple[str, ...]:
         return (
             "association_requested",
@@ -571,6 +620,8 @@ class SubjectVMTraceStorage:
 
     def snapshot_array_names(self) -> tuple[str, ...]:
         names = self.base_snapshot_array_names()
+        if self.cfg.prediction.enabled:
+            names += self.prediction_evidence_snapshot_array_names()
         if self.cfg.association_enabled:
             names += self.association_snapshot_array_names()
         if self.cfg.modulation_enabled:
@@ -608,7 +659,7 @@ class SubjectVMTraceStorage:
             return
         for name in self.snapshot_array_names():
             array = getattr(self, name)
-            if name in {"event_tick", "action_id", "associated_event_tick", "secondary_associated_event_tick", "live_write_ledger_slot", "live_write_rollback_due_tick"}:
+            if name in {"event_tick", "action_id", "prediction_commitment_action_id", "associated_event_tick", "secondary_associated_event_tick", "live_write_ledger_slot", "live_write_rollback_due_tick"}:
                 array[rows] = -1
             else:
                 array[rows] = 0
@@ -646,6 +697,17 @@ class SubjectVMTraceStorage:
         self.resolution_resource_delta[row, slot] = 0.0
         self.resolution_internal_resource_delta[row, slot] = 0.0
         self.resolution_energy_cost[row, slot] = 0.0
+        if self.cfg.prediction.enabled:
+            assert self.prediction_evidence_valid is not None
+            assert self.prediction_commitment_serial is not None
+            assert self.prediction_commitment_action_id is not None
+            assert self.prediction_values is not None
+            assert self.prediction_error_values is not None
+            self.prediction_evidence_valid[row, slot] = False
+            self.prediction_commitment_serial[row, slot] = 0
+            self.prediction_commitment_action_id[row, slot] = -1
+            self.prediction_values[row, slot] = 0.0
+            self.prediction_error_values[row, slot] = 0.0
         if self.cfg.association_enabled:
             assert self.association_reason is not None
             assert self.association_requested is not None
@@ -1447,6 +1509,119 @@ class SubjectVMTraceStorage:
         )
         return physical_cost
 
+    def _slot_for_event(self, row: int, event_id: int) -> int | None:
+        if not 0 <= int(row) < self.entity_capacity:
+            raise ValueError("subject_vm trace row is outside capacity")
+        matches = np.flatnonzero(
+            self.event_valid[int(row)]
+            & (self.event_id[int(row)] == np.uint64(int(event_id)))
+        )
+        if matches.size == 0:
+            return None
+        if matches.size != 1:
+            raise ValueError("subject_vm trace event identity is duplicated within a row")
+        return int(matches[0])
+
+    def record_prediction_settlement(self, settlement: Any) -> int:
+        """Attach settled prediction evidence to already-recorded trace events."""
+        if not self.cfg.prediction.enabled:
+            return 0
+        assert self.prediction_evidence_valid is not None
+        assert self.prediction_commitment_serial is not None
+        assert self.prediction_commitment_action_id is not None
+        assert self.prediction_values is not None
+        assert self.prediction_error_values is not None
+        rows = self._rows(np.asarray(settlement.rows, dtype=np.int32))
+        selected = np.asarray(settlement.settled, dtype=bool)
+        event_ids = np.asarray(settlement.event_ids, dtype=np.uint64)
+        serials = np.asarray(settlement.commitment_serial, dtype=np.uint64)
+        actions = np.asarray(settlement.commitment_action_ids, dtype=np.int16)
+        predictions = np.asarray(settlement.prediction_values, dtype=np.float32)
+        errors = np.asarray(settlement.error_values, dtype=np.float32)
+        count = int(rows.size)
+        if selected.shape != (count,) or event_ids.shape != (count,) or serials.shape != (count,) or actions.shape != (count,):
+            raise ValueError("prediction evidence settlement vectors must align with rows")
+        expected = (count, SUBJECT_VM_MODULATION_FACT_WIDTH)
+        if predictions.shape != expected or errors.shape != expected:
+            raise ValueError("prediction evidence settlement facts have invalid shape")
+        recorded = 0
+        for index, row in enumerate(rows.tolist()):
+            if not bool(selected[index]):
+                continue
+            slot = self._slot_for_event(row, int(event_ids[index]))
+            if slot is None:
+                continue
+            if int(actions[index]) >= 0 and int(self.action_id[row, slot]) != int(actions[index]):
+                raise ValueError("prediction evidence Action differs from trace event Action")
+            self.prediction_evidence_valid[row, slot] = True
+            self.prediction_commitment_serial[row, slot] = serials[index]
+            self.prediction_commitment_action_id[row, slot] = actions[index]
+            self.prediction_values[row, slot] = predictions[index]
+            self.prediction_error_values[row, slot] = errors[index]
+            recorded += 1
+        return recorded
+
+    def read_prediction_evidence(
+        self, *, rows: np.ndarray, event_ids: np.ndarray
+    ) -> SubjectVMPredictionEvidenceBatch:
+        normalized = self._rows(np.asarray(rows, dtype=np.int32))
+        requested = np.asarray(event_ids, dtype=np.uint64)
+        if requested.shape != normalized.shape:
+            raise ValueError("prediction evidence event ids must align with rows")
+        count = int(normalized.size)
+        available = np.zeros(count, dtype=bool)
+        ticks = np.full(count, -1, dtype=np.int64)
+        serials = np.zeros(count, dtype=np.uint64)
+        actions = np.full(count, -1, dtype=np.int16)
+        predictions = np.zeros((count, SUBJECT_VM_MODULATION_FACT_WIDTH), dtype=np.float32)
+        realized = np.zeros_like(predictions)
+        errors = np.zeros_like(predictions)
+        success = np.zeros(count, dtype=bool)
+        failure = np.zeros(count, dtype=np.uint8)
+        for index, row in enumerate(normalized.tolist()):
+            event_id = int(requested[index])
+            if event_id <= 0:
+                continue
+            slot = self._slot_for_event(row, event_id)
+            if slot is None:
+                continue
+            ticks[index] = self.event_tick[row, slot]
+            success[index] = self.success[row, slot]
+            failure[index] = self.failure_reason[row, slot]
+            realized[index] = objective_fact_vector(
+                objective_delta=np.asarray(self.objective_delta[row, slot], dtype=np.float32),
+                resource_delta=np.asarray(self.resolution_resource_delta[row, slot], dtype=np.float32),
+                internal_resource_delta=np.asarray(self.resolution_internal_resource_delta[row, slot], dtype=np.float32),
+                energy_cost=float(self.resolution_energy_cost[row, slot]),
+            ).astype(np.float32)
+            if not self.cfg.prediction.enabled:
+                continue
+            assert self.prediction_evidence_valid is not None
+            assert self.prediction_commitment_serial is not None
+            assert self.prediction_commitment_action_id is not None
+            assert self.prediction_values is not None
+            assert self.prediction_error_values is not None
+            if not bool(self.prediction_evidence_valid[row, slot]):
+                continue
+            available[index] = True
+            serials[index] = self.prediction_commitment_serial[row, slot]
+            actions[index] = self.prediction_commitment_action_id[row, slot]
+            predictions[index] = self.prediction_values[row, slot]
+            errors[index] = self.prediction_error_values[row, slot]
+        return SubjectVMPredictionEvidenceBatch(
+            rows=normalized.copy(),
+            requested_event_ids=requested.copy(),
+            available=available,
+            event_ticks=ticks,
+            commitment_serial=serials,
+            commitment_action_ids=actions,
+            prediction_values=predictions,
+            realized_values=realized,
+            error_values=errors,
+            success=success,
+            failure_reason=failure,
+        )
+
     def latest_slot(self, row: int) -> int | None:
         if not 0 <= int(row) < self.entity_capacity:
             raise ValueError("subject_vm trace row is outside capacity")
@@ -1489,6 +1664,7 @@ class SubjectVMTraceStorage:
         schema = payload.get("schema")
         if schema not in {
             TRACE_STORAGE_SCHEMA,
+            TRACE_STORAGE_SCHEMA_V10,
             TRACE_STORAGE_SCHEMA_V9,
             TRACE_STORAGE_SCHEMA_V8,
             TRACE_STORAGE_SCHEMA_V7,
@@ -1626,6 +1802,11 @@ class SubjectVMTraceStorage:
                     "secondary_association_similarity",
                 }
             )
+        elif schema in {TRACE_STORAGE_SCHEMA_V9, TRACE_STORAGE_SCHEMA_V10}:
+            names = tuple(
+                name for name in result.snapshot_array_names()
+                if name not in set(result.prediction_evidence_snapshot_array_names())
+            )
         else:
             names = result.snapshot_array_names()
         for name in names:
@@ -1637,7 +1818,7 @@ class SubjectVMTraceStorage:
                 raise ValueError(f"subject_vm trace checkpoint shape mismatch for {name}")
             setattr(result, name, restored.copy())
         if (
-            schema not in {TRACE_STORAGE_SCHEMA, TRACE_STORAGE_SCHEMA_V9}
+            schema not in {TRACE_STORAGE_SCHEMA, TRACE_STORAGE_SCHEMA_V10, TRACE_STORAGE_SCHEMA_V9}
             and result.cfg.association_enabled
             and result.association_assigned is not None
             and result.association_selected_count is not None
@@ -1757,6 +1938,7 @@ __all__ = [
     "OBJECTIVE_EVENT_DELTA_WIDTH",
     "RESOURCE_DELTA_WIDTH",
     "TRACE_STORAGE_SCHEMA",
+    "TRACE_STORAGE_SCHEMA_V10",
     "TRACE_STORAGE_SCHEMA_V9",
     "ASSOCIATION_ALIGNMENT_NATIVE",
     "ASSOCIATION_ALIGNMENT_IDENTITY",
@@ -1771,6 +1953,7 @@ __all__ = [
     "TRACE_STORAGE_SCHEMA_V7",
     "TRACE_STORAGE_SCHEMA_V8",
     "SubjectVMObjectiveEventBatch",
+    "SubjectVMPredictionEvidenceBatch",
     "SubjectVMThoughtTokenBatch",
     "SubjectVMTraceAccounting",
     "SubjectVMTraceStorage",

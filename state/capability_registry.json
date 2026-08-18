@@ -389,6 +389,18 @@
       ],
       "supports": "bounded partial latent-token query from different branch provenance selecting the same strict-prior ThoughtEvent and reading disjoint token coordinates in the same live activation",
       "does_not_support": "learned query generation, fixed goal/desire semantics, prediction-failure recursive recall, cognitive microsteps/deep solver, long-horizon prediction, value/Q/planning, relation network or topology"
+    },
+    {
+      "id": "CAP-PRED-PFE0-HISTORICAL-PREDICTION-EVIDENCE",
+      "status": "IMPLEMENTED_DIAGNOSTIC_SUPPORTED_NOT_PREREGISTERED",
+      "owner": "Existing SubjectVMTraceStorage event identity + prediction settlement sidecar + Shared ThoughtEvent Recall selected event join",
+      "evidence_ids": [
+        "EVID-PRED-PFE0-OWNER-AUDIT",
+        "EVID-PRED-PFE0-IMPLEMENTATION",
+        "EVID-PRED-PFE0-DIAGNOSTIC"
+      ],
+      "supports": "value-neutral historical predicted/error evidence joined to existing trace event; realized/failure facts reused from existing trace",
+      "does_not_support": "automatic recall query generation, semantic failure ontology, recursive solver, long-horizon prediction, value/Q/planning or topology"
     }
   ]
 }
