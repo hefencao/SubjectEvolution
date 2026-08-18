@@ -1466,20 +1466,20 @@
     },
     {
       "id": "PRED-LRQ0",
-      "status": "IMPLEMENTED_NOT_PREREGISTERED",
+      "status": "PREREGISTRATION_SOURCE_READY",
       "purpose": "Test only whether predictor/solver/future branches can submit the same value-neutral partial latent-token query to the existing Shared ThoughtEvent Recall owner and receive source-neutral strict-prior selection plus existing multi-coordinate ingress.",
       "stop_conditions": [
-        "Stop if branch-local memory/similarity owners, semantic goal/desire ports, multi-history merge, reward/value/Q/planner/rollout or topology owner are required.",
-        "Stop if request_source changes similarity, threshold, tie-break, recall strength or selected event.",
-        "Stop if legacy latest-prior/current-fact recall frozen semantics must change.",
-        "Do not infer automatic query generation, prediction-failure recursion, cognitive microsteps, long-horizon prediction or TOPO-T0."
+        "Stop if qualification requires branch-local memory/similarity owners, semantic goal/desire ports, multi-history merge, reward/value/Q/planner/rollout or topology owner.",
+        "Stop if request_source, masked-out query coordinates or branch-specific threshold changes memory selection semantics.",
+        "Stop if the same partial latent-token query and arena do not select the same strict-prior ThoughtEvent across predictor and solver request provenance.",
+        "Do not infer learned query generation, prediction-failure recursive recall, cognitive microsteps, long-horizon prediction or whole-policy optimization from this route assay."
       ],
       "support_conditions": [
-        "A partial token query selects the expected older strict-prior match despite a newer distractor that matches masked-out coordinates.",
-        "Identical query/arena selects identical event/tick/similarity/recalled token under neutral-predictor and general-solver request_source values.",
-        "requested=false produces no selection or active ingress while recall structure remains configured.",
-        "Selected token traverses existing PRED-RBW0 multi-coordinate ingress in one live activation.",
-        "Legacy association/PRED-CTX0/PRED-RBW0 regressions remain exact."
+        "All 16 rows per fresh seed select the frozen older matching ThoughtEvent for predictor, solver and masked-garbage-control arms, strict-prior with similarity 1.0.",
+        "Predictor and solver identical query/mask are event/tick/similarity/recalled-state exact despite different request_source provenance.",
+        "Changing all masked-out query coordinates leaves event/tick/similarity/recalled-state exact.",
+        "Selected token exposes disjoint read coordinates 0,2,4,6 and downstream integrator exactly in the same single live activation.",
+        "Request-cut preserves configured recall structure but has zero selected event and zero active ingress; independent raw-only assessor reproduces all fresh-seed gates."
       ],
       "discriminates_explanations": [
         "HYP-PREDLRQ0-A-QUERY-EXPOSURE",
@@ -1504,11 +1504,12 @@
       },
       "evidence_ids": [
         "EVID-PRED-LRQ0-OWNER-AUDIT",
-        "EVID-PRED-LRQ0-IMPLEMENTATION"
+        "EVID-PRED-LRQ0-IMPLEMENTATION",
+        "EVID-PRED-LRQ0-DIAGNOSTIC"
       ],
       "stop_first_enforced": true,
       "formal_evidence": false,
-      "implementation_note": "Shared query ABI and live opt-in route implemented; fixed mechanism assay/preregistration target not yet frozen.",
+      "implementation_note": "Shared query ABI, fixed mechanism assay, independent assessor and 707xx diagnostic identifiability are frozen for preregistration source; target not yet frozen and 708xx not run.",
       "next_experiment_ids": [
         "PRED-LRQ0"
       ],

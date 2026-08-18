@@ -1288,16 +1288,17 @@
     },
     {
       "issue_id": "ISSUE-PRED-LRQ0",
-      "status": "ACTIVE_IMPLEMENTED_NOT_PREREGISTERED",
+      "status": "PREREGISTRATION_SOURCE_READY",
       "question": "After PRED-RBW0 restores multiple coordinates from one selected memory, is deep-branch recall limited by query exposure/geometry, a missing live shared route, value semantics, selection pressure, or assay identifiability?",
       "competing_explanations": [
         {
           "id": "HYP-PREDLRQ0-A-QUERY-EXPOSURE",
           "class": "A_signal_exposure_insufficient",
-          "status": "IMPLEMENTED_DIAGNOSTIC_PENDING",
+          "status": "DIAGNOSTIC_SUPPORTED_FORMAL_PENDING",
           "statement": "A branch may already produce enough latent token coordinates for content addressing; test partial-query geometry before adding semantic ports or another memory owner.",
           "evidence_ids": [
-            "EVID-PRED-LRQ0-OWNER-AUDIT"
+            "EVID-PRED-LRQ0-OWNER-AUDIT",
+            "EVID-PRED-LRQ0-DIAGNOSTIC"
           ],
           "next_experiment_ids": [
             "PRED-LRQ0"
@@ -1306,11 +1307,12 @@
         {
           "id": "HYP-PREDLRQ0-B-ROUTE",
           "class": "B_owner_missing",
-          "status": "ROUTE_GAP_IMPLEMENTED_NOT_QUALIFIED",
+          "status": "ROUTE_IMPLEMENTED_DIAGNOSTIC_SUPPORTED_FORMAL_PENDING",
           "statement": "Existing token cosine and ThoughtEvent owner are present but no live pre-activation ABI accepts branch-produced latent queries. The admitted change is only that route.",
           "evidence_ids": [
             "EVID-PRED-LRQ0-OWNER-AUDIT",
-            "EVID-PRED-LRQ0-IMPLEMENTATION"
+            "EVID-PRED-LRQ0-IMPLEMENTATION",
+            "EVID-PRED-LRQ0-DIAGNOSTIC"
           ],
           "next_experiment_ids": [
             "PRED-LRQ0"
@@ -1339,10 +1341,11 @@
         {
           "id": "HYP-PREDLRQ0-E-IDENTIFIABILITY",
           "class": "E_task_not_identifiable",
-          "status": "DIRECT_SOURCE_NEUTRAL_ASSAY_IMPLEMENTED",
+          "status": "DIAGNOSTIC_SUPPORTED_PAIRED_ASSAY",
           "statement": "Older-match/newer-distractor partial query plus request-cut and cross-request_source equivalence can isolate query geometry and owner routing from recency, branch identity and read bandwidth.",
           "evidence_ids": [
-            "EVID-PRED-LRQ0-IMPLEMENTATION"
+            "EVID-PRED-LRQ0-IMPLEMENTATION",
+            "EVID-PRED-LRQ0-DIAGNOSTIC"
           ],
           "next_experiment_ids": [
             "PRED-LRQ0"
@@ -1472,7 +1475,7 @@
     },
     {
       "id": "MECH-PRED-LRQ0",
-      "status": "IMPLEMENTED_NOT_QUALIFIED",
+      "status": "PREREGISTRATION_SOURCE_READY",
       "mechanism_kind": "route",
       "statement": "Allow a branch to submit a role-neutral partial/full latent-token query and coordinate mask to the existing ThoughtEvent arena, reusing existing token cosine/tie-break mathematics and PRED-RBW0 multi-coordinate ingress.",
       "unexplained_observation_evidence_ids": [
@@ -1480,7 +1483,7 @@
       ],
       "existing_mechanisms_inadequate_reason": "Existing current-fact recall cannot be driven by predictor/solver latent state, while existing token-similarity association occurs only after activation. The missing piece is a live shared query route, not another memory owner.",
       "next_experiment_id": "PRED-LRQ0",
-      "note": "Goal/desire remains latent ThoughtEvent state; request_source is provenance only. Automatic query generation/deep solver remain unqualified."
+      "note": "70701..70704 diagnostic-only support query/source/mask/request-cut identifiability. Formal 708xx remains blocked until target freeze."
     }
   ],
   "mechanism_admission_rule": {

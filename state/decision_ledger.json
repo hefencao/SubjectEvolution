@@ -873,6 +873,14 @@
       "evidence_ids": [
         "EVID-PRED-LRQ0-IMPLEMENTATION"
       ]
+    },
+    {
+      "id": "DEC-PRED-LRQ0-PREREG-SOURCE",
+      "status": "ACTIVE",
+      "decision": "Freeze PRED-LRQ0 mechanism assay after unchanged 70701..70704 diagnostic support. Query uses token coordinates 1,3,5,7 while recall reads disjoint coordinates 0,2,4,6; predictor/solver request_source is provenance-only; formal 70801..70804 remain unauthorized until canonical target freeze.",
+      "evidence_ids": [
+        "EVID-PRED-LRQ0-DIAGNOSTIC"
+      ]
     }
   ]
 }

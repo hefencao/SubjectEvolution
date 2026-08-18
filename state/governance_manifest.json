@@ -30,8 +30,8 @@
   "active_task": {
     "id": "PRED-LRQ0",
     "type": "DEVELOPMENT_COMPONENT",
-    "status": "IMPLEMENTED_NOT_PREREGISTERED",
-    "purpose": "Qualify only a branch-neutral partial/full latent-token query route into the existing shared strict-prior ThoughtEvent recall owner; preserve R0 fact recall, latent goal/desire semantics, and one-history multi-coordinate read bandwidth."
+    "status": "PREREGISTRATION_SOURCE_READY",
+    "purpose": "Freeze and qualify only the branch-neutral partial latent-token Shared ThoughtEvent Recall query route after 707xx diagnostic identifiability; formal 708xx remains blocked until target freeze."
   },
   "active_experiment_id": "PRED-LRQ0",
   "next_experiment_ids": [
