@@ -749,6 +749,11 @@
       "evidence_ids": [
         "EVID-PRED-OW0-IMPLEMENTATION"
       ]
+    },
+    {
+      "id": "DEC-PRED-OW0-TARGET-FREEZE",
+      "status": "FROZEN_TARGET_NOT_RUN",
+      "decision": "Freeze PRED-OW0 canonical target 2796918534206215f656fc9fba899c061594d078ace9db40615f44b96c654c09 from preregistration source commit 578d25bdc616a6d14c798f4f63bed8bf0a8a0235. Formal-development seeds 69801..69804 are authorized only after this commit; entire 697xx family remains diagnostic-only."
     }
   ]
 }

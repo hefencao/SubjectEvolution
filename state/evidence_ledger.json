@@ -908,6 +908,27 @@
         "tests/test_subject_vm_prediction_ordinary_world_wiring.py"
       ],
       "result": "Production wiring implemented; focused ordinary wiring + PRED-P1 + BIND-G0 regression 18/18. Diagnostic 697xx smoke only; no development evidence yet."
+    },
+    {
+      "id": "EVID-PRED-OW0-PREREG-SOURCE",
+      "experiment_id": "PRED-OW0",
+      "class": "PREREGISTRATION_SOURCE",
+      "artifacts": [
+        "src/se/experiments/subject_vm_prediction_ordinary_world_wiring_pow0.py",
+        "studies/d1z_subject_vm_prediction_ordinary_world_wiring_pow0_v1/run_development.py",
+        "studies/d1z_subject_vm_prediction_ordinary_world_wiring_pow0_v1/independent_assessment.py"
+      ],
+      "result": "Committed preregistration source 578d25bdc616a6d14c798f4f63bed8bf0a8a0235; diagnostic 697xx excluded before target generation."
+    },
+    {
+      "id": "EVID-PRED-OW0-PREREGISTRATION",
+      "experiment_id": "PRED-OW0",
+      "class": "PREREGISTRATION",
+      "artifacts": [
+        "studies/d1z_subject_vm_prediction_ordinary_world_wiring_pow0_v1/target.json",
+        "studies/d1z_subject_vm_prediction_ordinary_world_wiring_pow0_v1/LOCAL_RUN_COMMANDS.md"
+      ],
+      "result": "Canonical target 2796918534206215f656fc9fba899c061594d078ace9db40615f44b96c654c09 freezes 15 source identities, fresh seeds 69801..69804, 512 ordinary entities/seed, ordinary policy sampler, binding-write paired cut and all route/identity/fact/world-state gates before development execution."
     }
   ]
 }

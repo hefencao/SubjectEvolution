@@ -1226,7 +1226,7 @@
     },
     {
       "id": "PRED-OW0",
-      "status": "DESIGN_IMPLEMENTED_NOT_RUN",
+      "status": "PREREGISTERED_NOT_RUN",
       "evidence_class": "DEVELOPMENT",
       "source_doc": "docs/迭代/v0.193_PRED_OW0_普通世界预测接线.md",
       "purpose": "Test whether final ordinary canonical Actions and their ordinary one-step Objective-Facts can traverse the existing prediction commitment/settlement/Action-binding lifecycle in production without a new selector/value/feasibility owner.",
@@ -1259,14 +1259,23 @@
       },
       "evidence_ids": [
         "EVID-PRED-OW0-OWNER-AUDIT",
-        "EVID-PRED-OW0-IMPLEMENTATION"
+        "EVID-PRED-OW0-IMPLEMENTATION",
+        "EVID-PRED-OW0-PREREG-SOURCE",
+        "EVID-PRED-OW0-PREREGISTRATION"
       ],
       "stop_first_enforced": false,
       "formal_evidence": false,
       "runbook": "studies/d1z_subject_vm_prediction_ordinary_world_wiring_pow0_v1/LOCAL_RUN_COMMANDS.md",
       "implementation_note": "Shared-runtime delta is only post-arbitration pre-world commitment to the existing prediction owner; neutral predictor remains action-neutral.",
-      "target_path": null,
-      "target_identity": null
+      "target_path": "studies/d1z_subject_vm_prediction_ordinary_world_wiring_pow0_v1/target.json",
+      "target_identity": "2796918534206215f656fc9fba899c061594d078ace9db40615f44b96c654c09",
+      "preregistration_source_commit": "578d25bdc616a6d14c798f4f63bed8bf0a8a0235",
+      "development_seeds": [
+        69801,
+        69802,
+        69803,
+        69804
+      ]
     }
   ]
 }
