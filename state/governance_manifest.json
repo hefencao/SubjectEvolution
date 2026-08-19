@@ -30,8 +30,8 @@
   "active_task": {
     "id": "PRED-MS0",
     "type": "DEVELOPMENT_COMPONENT",
-    "status": "DESIGN_IMPLEMENTED_NOT_RUN",
-    "purpose": "Directly qualify a low-cost bounded same-world-tick Shared Recall×Subject Graph cycle. User explicitly rejects a costly pre-audit as a prerequisite; world change during unfinished thought is normal, while microstep value is finer cognitive timescale versus implementation/compute cost."
+    "status": "DIAGNOSTIC_SUPPORTED_PREREG_SOURCE_READY",
+    "purpose": "PRED-MS0 direct bounded scheduler implementation is diagnostic-supported on 71701..71704 (diagnostic-only, 12/12 gates each). Freeze prereg source next; no 718xx formal seed may run before canonical target freeze."
   },
   "active_experiment_id": "PRED-MS0",
   "next_experiment_ids": [

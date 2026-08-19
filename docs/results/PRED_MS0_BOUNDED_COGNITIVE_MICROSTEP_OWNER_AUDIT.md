@@ -47,3 +47,9 @@ The new scheduler is a small adapter over existing owners and is cheaper than co
 ## Non-goals
 
 No claim or owner is added for planner/Q/value, semantic goal/failure state, persistent intermediate ThoughtEvent memory, learned stop/depth controller, candidate target/argument representation, relation network, new world model or topology evolution. `TOPO-T0` remains blocked.
+
+## Diagnostic source finding
+
+Diagnostic `71701..71704` (excluded from formal evidence) consistently exercises the admitted owner composition: initial QE0/LRQ0 failure selection, one same-world-tick internal Shared Recall selection to the frozen target, no repeated eligibility/plasticity writes, early stop when the target emits no further request, and explicit budget exhaustion when a controlled target is given another historical-error sidecar. No new owner or scheduler semantic was needed after admission.
+
+Observed wall-clock overhead is approximately linear with the one additional activation in this small fixture and remains a reporting field rather than a scientific gate. This supports freezing the direct implementation for formal development instead of constructing a broader timing-sufficiency audit first.
