@@ -25,6 +25,7 @@ from se.subject_vm.thought_event import (
     SubjectVMThoughtEventRecallAccounting,
     make_internal_thought_event_ids,
 )
+from se.subject_vm.thought_event_causal_ancestry import resolve_causal_action_thought_ancestry
 
 
 def _enable_persistence(runtime):
@@ -185,6 +186,18 @@ def test_it0_qe0_two_hop_materializes_ordered_internal_chain(monkeypatch: pytest
         assert int(arena.parent_event_id[row,s,1]) == int(fixture['target_ids'][i])
     sel=arena.select_latest_prior(rows,tick=p.activation_tick+1,accounting=SubjectVMThoughtEventRecallAccounting())
     np.testing.assert_array_equal(sel.event_ids,final_ids)
+    ancestry = resolve_causal_action_thought_ancestry(
+        arena, subject_id=int(rt.storage.owner_subject_id[0]),
+        source_action_event_id=int(final_ids[0]), max_depth=3,
+    )
+    assert ancestry.source_thought_event_found is True
+    assert ancestry.missing_parent_event_ids == ()
+    assert {int(final_ids[0]), int(internal_ids[0]), int(fixture['match_ids'][0]), int(fixture['target_ids'][0])}.issubset(
+        set(ancestry.resolved_event_ids)
+    )
+    node_by_id={node.event_id:node for node in ancestry.nodes}
+    assert node_by_id[int(internal_ids[0])].cognition_ordinal == 1
+    assert node_by_id[int(final_ids[0])].cognition_ordinal == 255
 
 
 def test_it0_default_off_keeps_ms0_without_internal_events(monkeypatch: pytest.MonkeyPatch) -> None:
