@@ -1,9 +1,7 @@
 {
   "format_version": 1,
   "active_experiment_id": "ATTR-LI0",
-  "next_experiment_ids": [
-    "ATTR-LI0"
-  ],
+  "next_experiment_ids": [],
   "experiments": [
     {
       "id": "SG-55",
@@ -2036,7 +2034,7 @@
     },
     {
       "id": "ATTR-LI0",
-      "status": "DIAGNOSTIC_SUPPORTED_PREREG_SOURCE_READY",
+      "status": "PREREGISTERED",
       "evidence_class": "DEVELOPMENT",
       "source_doc": "docs/迭代/v0.193_ATTR_LI0_分层归因可识别性.md",
       "purpose": "Test whether SG-44 early/late combined distributed causal attribution and physical behavior remain identifiable with a bounded internal cognition depth, using same-trained-model ordinary/internal depth ablation as observer rather than requiring every processing subdepth coefficient to share one sign.",
@@ -2103,11 +2101,21 @@
       "evidence_ids": [
         "EVID-ATTR-LA0-R1-REVIEW-IMPORTED",
         "EVID-ATTR-LI0-OWNER-AUDIT",
-        "EVID-ATTR-LI0-DIAGNOSTIC"
+        "EVID-ATTR-LI0-DIAGNOSTIC",
+        "EVID-ATTR-LI0-TARGET-FREEZE"
       ],
       "stop_first_enforced": true,
       "formal_evidence": false,
-      "diagnostic_summary": "73101 and 73102 diagnostic-only: 24/24 cells each, both source assessments supported with zero failed gates. Ordinary reweight is negative under signal-contained in both diagnostics while internal/combined/physical reweights remain positive; no subdepth sign gate is used."
+      "diagnostic_summary": "73101 and 73102 diagnostic-only: 24/24 cells each, both source assessments supported with zero failed gates. Ordinary reweight is negative under signal-contained in both diagnostics while internal/combined/physical reweights remain positive; no subdepth sign gate is used.",
+      "target_path": "studies/d1z_subject_vm_layered_attribution_identifiability_ali0_v1/target.json",
+      "target_identity": "fae4e626d92f99e20172d088ded9c1ecda71e7fd9e111916b660f48c552b4644",
+      "preregistration_source": "9a5fcb262ec7c94fdfab1b27208f38a9e4035797",
+      "planned_fresh_formal_seeds": [
+        73201,
+        73202,
+        73203,
+        73204
+      ]
     }
   ]
 }

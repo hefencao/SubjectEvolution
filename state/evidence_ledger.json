@@ -1879,6 +1879,16 @@
       ],
       "result": "73101 and 73102 each complete 24 diagnostic cells and pass all current gates. Signal-contained ordinary reweight is negative in both, while internal/combined/physical reweights are positive; this validates that subdepth sign is observer-only rather than a qualification gate.",
       "claim_boundary": "Diagnostic stability only; entire 731xx family excluded from development evidence."
+    },
+    {
+      "id": "EVID-ATTR-LI0-TARGET-FREEZE",
+      "experiment_id": "ATTR-LI0",
+      "class": "PREREGISTRATION_TARGET",
+      "artifacts": [
+        "studies/d1z_subject_vm_layered_attribution_identifiability_ali0_v1/target.json"
+      ],
+      "result": "Canonical target fae4e626d92f99e20172d088ded9c1ecda71e7fd9e111916b660f48c552b4644 frozen from authoritative source 9a5fcb262ec7c94fdfab1b27208f38a9e4035797; 14/14 source identity exact. Fresh 73201..73204 not yet executed; 731xx remains diagnostic-only.",
+      "claim_boundary": "Preregistration identity only; no development evidence yet."
     }
   ]
 }

@@ -1230,6 +1230,14 @@
       "evidence_ids": [
         "EVID-ATTR-LI0-DIAGNOSTIC"
       ]
+    },
+    {
+      "id": "DEC-ATTR-LI0-TARGET-FREEZE",
+      "status": "ACTIVE",
+      "decision": "Freeze ATTR-LI0 canonical target fae4e626d92f99e20172d088ded9c1ecda71e7fd9e111916b660f48c552b4644 from authoritative preregistration source 9a5fcb262ec7c94fdfab1b27208f38a9e4035797. Formal development is restricted to fresh 73201..73204; 731xx remains diagnostic-only and target-bound source/gates may not change.",
+      "evidence_ids": [
+        "EVID-ATTR-LI0-TARGET-FREEZE"
+      ]
     }
   ]
 }
