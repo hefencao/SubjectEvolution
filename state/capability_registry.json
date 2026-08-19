@@ -444,7 +444,7 @@
     },
     {
       "id": "CAP-PRED-MS0-BOUNDED-COGNITIVE-MICROSTEP",
-      "status": "IMPLEMENTED_NOT_RUN_EXISTING_OWNER_SCHEDULER",
+      "status": "DIAGNOSTIC_SUPPORTED_PREREG_SOURCE_READY",
       "owner": "Existing QE0 emitted request + LRQ0 Shared Recall + fixed-topology Subject Graph activation; new default-off bounded scheduler only",
       "evidence_ids": [
         "EVID-PRED-MS0-OWNER-AUDIT",

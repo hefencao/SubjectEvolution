@@ -95,8 +95,17 @@ def subject_vm_action_potentials(
         thought_event_recall_request=carried_recall_request,
     )
     executed_microsteps = 0
+    initial_selection = getattr(runtime, "last_thought_event_recall_selection", None)
+    initial_selected_event_ids = (
+        ()
+        if initial_selection is None
+        else tuple(int(value) for value in np.asarray(initial_selection.event_ids, dtype=np.uint64).tolist())
+    )
     selected_rows_by_step: list[int] = []
+    selected_event_ids_by_step: list[tuple[int, ...]] = []
     requested_rows_by_step: list[int] = []
+    internal_eligibility_write_steps = 0
+    internal_feedback_plasticity_steps = 0
     stopped_no_request = False
     budget_exhausted = False
     if micro_cfg is not None and bool(micro_cfg.enabled):
@@ -116,7 +125,7 @@ def subject_vm_action_potentials(
             requested_rows_by_step.append(requested_count)
             excluded = np.asarray(normalized.excluded_event_ids, dtype=np.uint64).copy()
             if bool(micro_cfg.exclude_previous_recalled_event):
-                previous = runtime.last_thought_event_recall_selection
+                previous = getattr(runtime, "last_thought_event_recall_selection", None)
                 if previous is not None:
                     selected = np.asarray(previous.selected, dtype=bool)
                     previous_ids = np.asarray(previous.event_ids, dtype=np.uint64)
@@ -144,9 +153,16 @@ def subject_vm_action_potentials(
                 internal_microstep=True,
             )
             executed_microsteps += 1
-            selection = runtime.last_thought_event_recall_selection
+            internal_eligibility_write_steps += int(result.eligibility_usage is not None)
+            internal_feedback_plasticity_steps += int(result.feedback_plasticity is not None)
+            selection = getattr(runtime, "last_thought_event_recall_selection", None)
             selected_rows_by_step.append(
                 0 if selection is None else int(np.count_nonzero(selection.selected))
+            )
+            selected_event_ids_by_step.append(
+                ()
+                if selection is None
+                else tuple(int(value) for value in np.asarray(selection.event_ids, dtype=np.uint64).tolist())
             )
         else:
             final_request = result.emitted_recall_request
@@ -160,8 +176,12 @@ def subject_vm_action_potentials(
         "tick": int(simulation.tick),
         "enabled": bool(micro_cfg is not None and micro_cfg.enabled),
         "executed_microsteps": int(executed_microsteps),
+        "initial_selected_event_ids": initial_selected_event_ids,
         "requested_rows_by_step": tuple(requested_rows_by_step),
         "selected_rows_by_step": tuple(selected_rows_by_step),
+        "selected_event_ids_by_step": tuple(selected_event_ids_by_step),
+        "internal_eligibility_write_steps": int(internal_eligibility_write_steps),
+        "internal_feedback_plasticity_steps": int(internal_feedback_plasticity_steps),
         "stopped_no_request": bool(stopped_no_request),
         "budget_exhausted": bool(budget_exhausted),
         "wall_seconds": float(time.perf_counter() - started),

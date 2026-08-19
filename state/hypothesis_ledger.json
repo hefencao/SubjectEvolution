@@ -1583,7 +1583,7 @@
     },
     {
       "issue_id": "ISSUE-PRED-MS0",
-      "status": "ACTIVE_IMPLEMENTATION_REVIEW",
+      "status": "DIAGNOSTIC_SUPPORTED_PREREG_SOURCE_READY",
       "question": "Can a low-cost bounded same-world-tick scheduler over existing Shared Recall + Subject Graph provide internal cognitive depth without changing world causality or multiplying learning writes?",
       "competing_explanations": [
         {
@@ -1599,7 +1599,7 @@
         {
           "id": "HYP-PREDMS0-B-OWNER",
           "class": "B_owner_missing",
-          "status": "CANDIDATE_EXISTING_OWNER_SCHEDULER",
+          "status": "DIAGNOSTIC_SUPPORTS_EXISTING_OWNER_SCHEDULER",
           "statement": "Only same-tick scheduling is missing; existing recall/graph/request owners are sufficient.",
           "evidence_ids": [
             "EVID-PRED-MS0-OWNER-AUDIT",
@@ -1632,7 +1632,7 @@
         {
           "id": "HYP-PREDMS0-E-IDENTIFIABILITY",
           "class": "E_task_not_identifiable",
-          "status": "CANDIDATE_QE0_FROZEN_FIXTURE",
+          "status": "DIAGNOSTIC_SUPPORTED_QE0_FROZEN_FIXTURE",
           "statement": "Existing QE0 three-memory fixture gives an exact one-extra-hop same-tick target and paired cuts without a new environment.",
           "evidence_ids": [
             "EVID-PRED-QE0-DEVELOPMENT"

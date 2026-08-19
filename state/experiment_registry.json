@@ -1753,7 +1753,7 @@
     },
     {
       "id": "PRED-MS0",
-      "status": "DESIGN_IMPLEMENTED_NOT_RUN",
+      "status": "DIAGNOSTIC_SUPPORTED_PREREG_SOURCE_READY",
       "evidence_class": "DEVELOPMENT",
       "source_doc": "docs/迭代/v0.193_PRED_MS0_有界认知微步.md",
       "purpose": "Qualify a minimal default-off bounded same-world-tick scheduler over existing Shared Recall + Subject Graph owners, with explicit compute overhead and no repeated external-feedback learning writes.",
@@ -1801,7 +1801,8 @@
           "--max-workers"
         ]
       },
-      "runbook": "studies/d1z_subject_vm_prediction_bounded_cognitive_microstep_pms0_v1/LOCAL_RUN_COMMANDS.md"
+      "runbook": "studies/d1z_subject_vm_prediction_bounded_cognitive_microstep_pms0_v1/LOCAL_RUN_COMMANDS.md",
+      "diagnostic_summary": "71701..71704 diagnostic-only: 4/4 supported, 12/12 frozen mechanism gates each; one extra internal activation, early stop, zero internal learning writes, bounded budget/QC0-compatible fallback."
     }
   ]
 }
