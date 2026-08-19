@@ -30,13 +30,11 @@
   "active_task": {
     "id": "PRED-QC0",
     "type": "DEVELOPMENT_COMPONENT",
-    "status": "PREREGISTRATION_SOURCE_READY",
-    "purpose": "PRED-QC0 diagnostic 71501..71504 is 4/4 under frozen age-1 owner-safe carry/self-exclusion gates; freeze source and canonical target before any fresh 716xx. Microstep remains unadmitted."
+    "status": "PREREGISTERED_NOT_RUN",
+    "purpose": "PRED-QC0 canonical target 626539f5c710 frozen from source bf875bd89e58; fresh 71601..71604 are the only authorized development seeds. 715xx remains diagnostic-only. Microstep remains unadmitted."
   },
   "active_experiment_id": "PRED-QC0",
-  "next_experiment_ids": [
-    "PRED-QC0"
-  ],
+  "next_experiment_ids": [],
   "hard_blocks": [
     "TOPO-T0"
   ],
