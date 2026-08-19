@@ -1,7 +1,7 @@
 {
   "format_version": 1,
   "project": "SubjectEvolution",
-  "state_epoch_source_head": "b584aad22d0c0a45e45daba629f518c7c5cf4dcd",
+  "state_epoch_source_head": "6c247d78faa1cccada46a77755567b9b01762169",
   "authority_order": [
     "state/governance_manifest.json",
     "state/capability_registry.json",
@@ -13,11 +13,12 @@
     "docs/PROJECT_GOVERNANCE.md",
     "docs/ARCHITECTURE.md",
     "docs/PARTITIONED_SUBJECT_GRAPH_VM.md",
+    "docs/alignment/SUBJECT_GRAPH_UNIFIED_CAPABILITY_ALIGNMENT.md",
+    "docs/alignment/THOUGHT_ATTRIBUTION_MAINLINE.md",
+    "docs/alignment/ATTRIBUTION_PREDICTION_STAGE_BOUNDARY.md",
     "docs/PROJECT_STATUS.md",
     "docs/SCIENTIFIC_ISSUES.md",
-    "docs/THOUGHT_EVENT_LANGUAGE_COGNITION.md",
-    "active experiment/design documents",
-    "handoff/navigation"
+    "docs/THOUGHT_EVENT_LANGUAGE_COGNITION.md"
   ],
   "required_machine_state": [
     "state/capability_registry.json",
@@ -79,5 +80,32 @@
     "D_selection_pressure_insufficient",
     "E_task_not_identifiable"
   ],
-  "repeated_error_policy": "On the second occurrence of the same error class, record an automation assessment. A third manual recurrence is a governance failure unless automation is infeasible and reasoned."
+  "repeated_error_policy": "On the second occurrence of the same error class, record an automation assessment. A third manual recurrence is a governance failure unless automation is infeasible and reasoned.",
+  "alignment_authority": {
+    "always_read": [
+      "docs/alignment/SUBJECT_GRAPH_UNIFIED_CAPABILITY_ALIGNMENT.md"
+    ],
+    "active_read": [
+      "docs/alignment/THOUGHT_ATTRIBUTION_MAINLINE.md",
+      "docs/alignment/ATTRIBUTION_PREDICTION_STAGE_BOUNDARY.md"
+    ],
+    "research_line_map": {
+      "ATTR": [
+        "docs/alignment/THOUGHT_ATTRIBUTION_MAINLINE.md",
+        "docs/alignment/ATTRIBUTION_PREDICTION_STAGE_BOUNDARY.md"
+      ],
+      "PRED": [
+        "docs/alignment/PREDICTION_CONTEXT_ALIGNMENT.md",
+        "docs/alignment/DEEP_PREDICTION_RECALL_LATENT_ALIGNMENT.md"
+      ]
+    },
+    "legacy_target_bound_sources_may_remain": true
+  },
+  "active_decision_ids": [
+    "DEC-SG57-STAGE-BOUNDARY",
+    "DEC-STATE-FIRST-GOVERNANCE",
+    "DEC-FAILURE-COMPETITION",
+    "DEC-ATTR-BM0-ROOT-CAUSE",
+    "DEC-ATTR-LQ1-TARGET-FREEZE"
+  ]
 }

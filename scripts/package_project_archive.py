@@ -1,9 +1,10 @@
 #!/usr/bin/env python3
-"""Build a clean deterministic project archive from a disposable tree.
+"""Build a clean deterministic project source snapshot from a disposable tree.
 
-Local iteration history is never inspected or deleted in place.  The archive
-copy keeps only the current version note under ``docs/迭代`` and excludes
-runtime/build/cache state.
+The archive excludes runtime/build/cache state, but preserves Git-tracked
+machine governance state and all active iteration/alignment documents.  Frozen
+targets may bind old iteration paths by SHA, so release packaging must never
+prune them merely because they share or differ from the current project version.
 """
 from __future__ import annotations
 
@@ -35,22 +36,6 @@ def _prune_legacy_version_docs(project: Path) -> list[str]:
             path.unlink()
     return removed
 
-
-def _prune_iteration_docs(project: Path, version: str) -> list[str]:
-    root = project / "docs" / "迭代"
-    if not root.exists():
-        return []
-    prefix = f"v{version}_"
-    removed: list[str] = []
-    for path in sorted(root.iterdir()):
-        if path.name.startswith(prefix):
-            continue
-        removed.append(path.relative_to(project).as_posix())
-        if path.is_dir() and not path.is_symlink():
-            shutil.rmtree(path)
-        else:
-            path.unlink()
-    return removed
 
 EXCLUDED_DIR_NAMES = {
     ".git", ".hg", ".svn", ".validation", "__pycache__", ".pytest_cache",
@@ -85,13 +70,6 @@ def _copy_project(source: Path, destination: Path) -> None:
                         shutil.rmtree(path)
                     else:
                         path.unlink()
-    state = destination / "state"
-    if state.exists():
-        for path in sorted(state.rglob("*"), reverse=True):
-            if path.is_file() and path.name != "README.md":
-                path.unlink()
-            elif path.is_dir() and not any(path.iterdir()):
-                path.rmdir()
 
 
 def build_archive(project: Path, output: Path) -> dict[str, object]:
@@ -99,7 +77,6 @@ def build_archive(project: Path, output: Path) -> dict[str, object]:
     metadata = tomllib.loads((project / "pyproject.toml").read_text(encoding="utf-8"))
     version = str(metadata["project"]["version"])
     major, minor, *_ = version.split(".")
-    iteration_version = f"{major}.{minor}"
     output = output.resolve()
     with tempfile.TemporaryDirectory(prefix="se-project-archive-") as temp_name:
         temp = Path(temp_name)
@@ -108,12 +85,16 @@ def build_archive(project: Path, output: Path) -> dict[str, object]:
         archive_root = temp / f"se_v{int(major):01d}{int(minor):02d}_project"
         _copy_project(project, archive_root)
         removed_legacy = _prune_legacy_version_docs(archive_root)
-        removed = _prune_iteration_docs(archive_root, iteration_version)
-        current = sorted((archive_root / "docs" / "迭代").glob(f"v{iteration_version}_*"))
-        if len(current) != 1:
-            raise RuntimeError(
-                f"release tree must contain exactly one current iteration note for v{iteration_version}: {current}"
-            )
+        iteration_docs = sorted(
+            path.relative_to(archive_root).as_posix()
+            for path in (archive_root / "docs" / "迭代").glob("*")
+            if path.is_file()
+        ) if (archive_root / "docs" / "迭代").exists() else []
+        state_files = sorted(
+            path.relative_to(archive_root).as_posix()
+            for path in (archive_root / "state").glob("*.json")
+            if path.is_file()
+        ) if (archive_root / "state").exists() else []
         handoff = {
             "schema": "se-project-archive-handoff-v1",
             "project_version": version,
@@ -126,6 +107,8 @@ def build_archive(project: Path, output: Path) -> dict[str, object]:
             "synthetic_git_init_allowed": True,
             "synthetic_commit_ids_are_authoritative": False,
             "branch_history_transport": "use an exploration snapshot containing EXPLORATION_HISTORY/history.bundle",
+            "machine_state_included": bool(state_files),
+            "iteration_docs_pruned_by_version": False,
         }
         (archive_root / "PROJECT_ARCHIVE_HANDOFF.json").write_text(
             json.dumps(handoff, ensure_ascii=False, indent=2) + "\n",
@@ -144,8 +127,9 @@ def build_archive(project: Path, output: Path) -> dict[str, object]:
         "schema": "se-project-archive-v1",
         "version": version,
         "output": str(output),
-        "current_iteration_doc": current[0].name,
-        "pruned_iteration_docs": removed,
+        "retained_iteration_docs": iteration_docs,
+        "retained_machine_state_files": state_files,
+        "pruned_iteration_docs": [],
         "pruned_legacy_version_docs": removed_legacy,
         "file_count": len(files),
         "artifact_role": "mainline-source-snapshot",

@@ -1,9 +1,7 @@
 # SubjectEvolution 当前项目状态
 
-版本：**0.193.0**
-
-> 当前状态的机器入口是 `state/governance_manifest.json` 与其五个 registry；本页只保留人类可读的当前能力边界与下一允许动作。完整历史数值与逐轮叙事进入 `docs/results/` 或 `docs/history/`。SG-52F 收口前的旧状态台账保存在 `docs/history/v0.193/PROJECT_STATUS_PRE_SG52F_LEDGER.md`，该快照为 **non-normative**。
-
+版本：**0.194.0**
+> 当前状态的机器入口是 `state/governance_manifest.json` 与其五个 registry；本页只保留人类可读的当前能力边界与下一允许动作。 manifest 的 `alignment_authority` 还会解析本研究线必须读取的跨迭代对齐文档，不能用“读过 state”替代这些具体方向 owner。完整历史数值与逐轮叙事进入 `docs/results/` 或 `docs/history/`。SG-52F 收口前的旧状态台账保存在 `docs/history/v0.193/PROJECT_STATUS_PRE_SG52F_LEDGER.md`，该快照为 **non-normative**。
 ## 1. 当前科学主线
 
 - **VAL-01 / evolved-value integration：CLOSED-BOUNDED。** SG-57 formal `7/8`（预注册门 `7/8`）已资格：8/8 fresh source 的 population resource0 selection gate 与 whole-population signed physical aggregate均成立；唯一失败source是 frozen SG-44 fixture edge-floor health failure。原主实验的“evolved hereditary resource0 sign composition → SG-44 physical ThoughtEvent attribution”组合整合缺口已关闭；不外推为graded value、一般价值体系或完整evolved graph迁移。
@@ -32,7 +30,7 @@
 
 - **Historical frozen-target provenance 与 live rerun eligibility 已解耦。** PRED-ERR-I0 exploration FULL 在 PSR-01C core regression 暴露：历史 closed target 的 strict live-source verifier 会因合法 shared `feedback_plasticity.py` 演化而拒绝当前 checkout。新增通用 historical provenance verifier，在 HEAD 可达 Git 历史中绑定 byte-exact target 与同一提交的全部 `source_identity` blobs；PSR-01C core regression 改查该历史 provenance，而原 strict `verify_target` 保留用于实际重跑并继续拒绝 source drift。该修复不修改 PSR-01C target/evidence，也不修改 PRED-ERR-I0 frozen source/threshold；修复后 FULL 必须换 source fingerprint 从 0 重跑。
 - **FULL 历史证据回归改为 tracked frozen evidence ownership。** SG-14 core test 不再依赖 Git 外 `analyses/` 结果目录；SG-38/SG-41/SG-44/SG-52I/SG-54 core tests继续锁定 frozen scientific source/fixture/report/target identity，但活动主实验文档只做 bounded semantic assertion，不再要求 post-formal Markdown SHA 永久不变。
-- 主实验 authority：`docs/迭代/v0.193_思维链分层归因主实验链路.md`；统一能力重新对齐：`docs/迭代/v0.193_主体图统一能力实验重新对齐.md`。
+- 主实验 active alignment authority：`docs/alignment/THOUGHT_ATTRIBUTION_MAINLINE.md`；统一能力跨迭代对齐：`docs/alignment/SUBJECT_GRAPH_UNIFIED_CAPABILITY_ALIGNMENT.md`；归因/预测阶段边界：`docs/alignment/ATTRIBUTION_PREDICTION_STAGE_BOUNDARY.md`。旧 `docs/迭代/v0.193_*` 对齐文件若已被 frozen target 绑定，仅作为 immutable source identity 保留，不再承担 active authority。
 
 ## 2. 当前可复用的已资格能力资产
 

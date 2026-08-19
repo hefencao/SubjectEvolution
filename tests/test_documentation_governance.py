@@ -148,7 +148,7 @@ def test_thought_event_contract_keeps_research_design_without_result_diary() -> 
         "统一 Subject Graph 能力实验合同",
     ):
         assert marker in text
-    assert "docs/迭代/v0.193_主体图统一能力实验重新对齐.md" in text
+    assert "docs/alignment/SUBJECT_GRAPH_UNIFIED_CAPABILITY_ALIGNMENT.md" in text
     assert "## T15：真实周转物理成本尺度面板" not in text
     assert "## T29" not in text
     assert "8/8 source" not in text
@@ -210,6 +210,21 @@ def test_active_normative_documents_are_chinese_authoritative() -> None:
         text = _text(relative)
         for marker in markers:
             assert marker in text, (relative, marker)
+
+
+def test_alignment_directory_is_explicit_cross_iteration_direction_owner() -> None:
+    readme = _text("docs/alignment/README.md")
+    manifest = _text("state/governance_manifest.json")
+    assert "跨迭代" in readme
+    assert "docs/迭代" in readme
+    assert "frozen" in readme.lower() or "冻结" in readme
+    for relative in (
+        "docs/alignment/SUBJECT_GRAPH_UNIFIED_CAPABILITY_ALIGNMENT.md",
+        "docs/alignment/THOUGHT_ATTRIBUTION_MAINLINE.md",
+        "docs/alignment/ATTRIBUTION_PREDICTION_STAGE_BOUNDARY.md",
+    ):
+        assert relative in manifest
+        assert (ROOT / relative).is_file()
 
 
 def test_historical_snapshots_remain_non_normative() -> None:

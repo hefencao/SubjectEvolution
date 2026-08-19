@@ -53,6 +53,18 @@ se-validate --profile release --baseline-ref <BASELINE>
 
 实质进度提交必须与 `docs/PROJECT_STATUS.md` 同 commit；验证器会检查 commit cohesion。
 
+### 3.0 Engineering version progression
+
+项目版本不是每个 Git commit 的流水号，而是**accepted engineering/promotion unit** 的工程 epoch：
+
+- 只要该晋升单元改变共享/操作工程表面（至少 `src/` 或 `scripts/`），就必须相对其 main baseline 推进项目版本；
+- 同一晋升单元即使为了审查拆成多个 engineering commit，也只推进一次版本；
+- 纯文档、冻结结果回收、只改 study-local 数据/target 而没有共享工程变化，不因为 commit 数量自动 bump；
+- 当前工程线沿用既有 `0.x.0` 次版本推进习惯；本轮从 `0.193.0` 恢复到 `0.194.0`；
+- `se-validate --baseline-ref ...` 会比较 baseline/current version 与工程影响路径；有工程变化但版本未前进时直接失败。
+
+`docs/迭代/` 文件名不再承担“当前版本只有一个设计文档”的隐式数据库职责；长期方向文档由 `docs/alignment/` + machine manifest 管理，项目 archive 也不得按版本前缀删除仍受 Git 管理的活动设计。
+
 ### 3.1 HOLD / ARCHIVE
 
 探索分支不得整体 merge 到 main。需要保留时：

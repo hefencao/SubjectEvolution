@@ -109,6 +109,31 @@
         "check_ids": [],
         "note": "First recorded occurrence. Existing historical target integrity correctly stopped FULL; versioned observer correction preserves the frozen target. Reassess automation if this class recurs."
       }
+    },
+    {
+      "id": "ERR-VERSION-STAGNATION",
+      "occurrences_at_least": 2,
+      "automation": {
+        "status": "IMPLEMENTED",
+        "check_ids": [],
+        "commands": [
+          "scripts/check_version_consistency.py --baseline-ref <baseline-ref>"
+        ],
+        "note": "validation compares the accepted engineering/promotion unit against its baseline; shared src/scripts engineering impact must advance the durable project version"
+      },
+      "error_class": "engineering-version-stagnation"
+    },
+    {
+      "id": "ERR-ALIGNMENT-AUTHORITY-BURIED",
+      "occurrences_at_least": 2,
+      "automation": {
+        "status": "IMPLEMENTED",
+        "check_ids": [
+          "G012"
+        ],
+        "note": "manifest alignment_authority resolves concrete tracked cross-iteration anchors and active research-line docs into mandatory first-read authority"
+      },
+      "error_class": "alignment-authority-buried-in-iteration-history"
     }
   ]
 }

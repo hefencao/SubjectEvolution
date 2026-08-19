@@ -175,6 +175,7 @@ bootstrap 只用于让通用架构可执行和可审计。任何 fixed mean、si
 | 当前任务树、当前 authority、下一实现边界 | `docs/PROJECT_STATUS.md` | 历史结果正文、长期治理规则 |
 | 当前尚未解决的科学问题 | `docs/SCIENTIFIC_ISSUES.md` | 已关闭问题、冻结结果日志 |
 | 已冻结且验证的科学结果 | `docs/results/` | 下一轮计划、活动治理 |
+| 跨迭代研究方向/阶段边界对齐 | `docs/alignment/` + manifest `alignment_authority` | 只埋在 `docs/迭代/`、靠 handoff 临时提醒 |
 | 当前迭代设计/工作记录 | `docs/迭代/` | 冒充长期规范 |
 | 集成处置、验证等级、分支/promotion/handoff/patch replay 操作 | `docs/WORKFLOW_PROFILES.md` | 科学推断规则、test tier 细节 |
 | test tier、batch deadline、bounded FULL、resume | `docs/TESTING.md` | Git/promotion/科学结论 |
@@ -193,5 +194,6 @@ bootstrap 只用于让通用架构可执行和可审计。任何 fixed mean、si
 - 执行流程变化：只改 `WORKFLOW_PROFILES.md`；
 - test runner/tier 变化：只改 `TESTING.md`；
 - 文档职责变化：只在本文件维护 authority matrix，其他文档不得复制另一张矩阵。
+- `docs/迭代/` 文档一旦开始承担“未来不读就可能改变研究方向”的职责，必须晋升到 `docs/alignment/` 并由 manifest 精确登记。若旧迭代文件已进入 frozen target `source_identity`，不得为了整理路径改动它；允许保留 byte-exact legacy source 与 active alignment copy，但只有 alignment copy 是当前 owner。
 
 中文是活动规范的权威解释语言；代码标识、CLI、协议字段、任务标签和数学符号保持原文。

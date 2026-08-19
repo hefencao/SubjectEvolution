@@ -1,6 +1,7 @@
 from pathlib import Path
 import json
 
+from se import __version__
 from se.analysis.subject_vm_thought_event_t13_physical_cost import assess
 from se.experiments.subject_vm_thought_event_t13_physical_cost import (
     ThoughtEventT13Parameters,
@@ -21,7 +22,7 @@ def test_t13_three_seed_physical_cost_smoke(tmp_path: Path) -> None:
         tmp_path / "study" / "study_report.json",
         output=tmp_path / "assessment.json",
     )
-    assert report["project_version"] == "0.193.0"
+    assert report["project_version"] == __version__
     assert result["passed"] is True
     assert result["mechanism_contract"]["ordinary_energy_settlement_used"] is True
     assert result["mechanism_contract"]["structure_plus_operation_additivity_exact"] is True
