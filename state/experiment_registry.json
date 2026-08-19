@@ -1,9 +1,7 @@
 {
   "format_version": 1,
   "active_experiment_id": "PRED-MS0",
-  "next_experiment_ids": [
-    "PRED-MS0"
-  ],
+  "next_experiment_ids": [],
   "experiments": [
     {
       "id": "SG-55",
@@ -1753,7 +1751,7 @@
     },
     {
       "id": "PRED-MS0",
-      "status": "DIAGNOSTIC_SUPPORTED_PREREG_SOURCE_READY",
+      "status": "PREREGISTERED",
       "evidence_class": "DEVELOPMENT",
       "source_doc": "docs/迭代/v0.193_PRED_MS0_有界认知微步.md",
       "purpose": "Qualify a minimal default-off bounded same-world-tick scheduler over existing Shared Recall + Subject Graph owners, with explicit compute overhead and no repeated external-feedback learning writes.",
@@ -1791,7 +1789,8 @@
       },
       "evidence_ids": [
         "EVID-PRED-MS0-OWNER-AUDIT",
-        "EVID-PRED-MS0-IMPLEMENTATION"
+        "EVID-PRED-MS0-IMPLEMENTATION",
+        "EVID-PRED-MS0-TARGET-FREEZE"
       ],
       "stop_first_enforced": true,
       "formal_evidence": false,
@@ -1802,7 +1801,10 @@
         ]
       },
       "runbook": "studies/d1z_subject_vm_prediction_bounded_cognitive_microstep_pms0_v1/LOCAL_RUN_COMMANDS.md",
-      "diagnostic_summary": "71701..71704 diagnostic-only: 4/4 supported, 12/12 frozen mechanism gates each; one extra internal activation, early stop, zero internal learning writes, bounded budget/QC0-compatible fallback."
+      "diagnostic_summary": "71701..71704 diagnostic-only: 4/4 supported, 12/12 frozen mechanism gates each; one extra internal activation, early stop, zero internal learning writes, bounded budget/QC0-compatible fallback.",
+      "target_path": "studies/d1z_subject_vm_prediction_bounded_cognitive_microstep_pms0_v1/target.json",
+      "target_identity": "a2b4f3328bf44b89102cc90ec65c9879e1997c366b29bc342c91f83349a3fa0e",
+      "preregistration_source": "420ca62886cf76d9177b42a4fad9433df901584c"
     }
   ]
 }

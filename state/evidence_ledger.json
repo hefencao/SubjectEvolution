@@ -1538,6 +1538,16 @@
       ],
       "result": "Default-off scheduler consumes QE0 request in one same-tick internal activation, reaches frozen target, keeps Simulation tick unchanged, suppresses internal eligibility/plasticity writes, and composes with QC0 fallback after budget exhaustion.",
       "claim_boundary": "Implementation/focused tests only; not formal evidence."
+    },
+    {
+      "id": "EVID-PRED-MS0-TARGET-FREEZE",
+      "experiment_id": "PRED-MS0",
+      "class": "PREREGISTRATION_TARGET",
+      "artifacts": [
+        "studies/d1z_subject_vm_prediction_bounded_cognitive_microstep_pms0_v1/target.json"
+      ],
+      "result": "Canonical target a2b4f3328bf44b89102cc90ec65c9879e1997c366b29bc342c91f83349a3fa0e frozen from authoritative preregistration source 420ca62886cf76d9177b42a4fad9433df901584c; source identity verifies 15/15 before formal execution.",
+      "claim_boundary": "Preregistration identity only; no 718xx execution yet."
     }
   ]
 }

@@ -1066,6 +1066,14 @@
         "EVID-PRED-MS0-OWNER-AUDIT",
         "EVID-PRED-MS0-IMPLEMENTATION"
       ]
+    },
+    {
+      "id": "DEC-PRED-MS0-TARGET-FREEZE",
+      "status": "ACTIVE",
+      "decision": "Freeze canonical PRED-MS0 target a2b4f3328bf44b89102cc90ec65c9879e1997c366b29bc342c91f83349a3fa0e from authoritative preregistration source 420ca62886cf76d9177b42a4fad9433df901584c. Formal development is restricted to fresh 71801..71804; 717xx remains diagnostic-only and target-bound source/gates may not change.",
+      "evidence_ids": [
+        "EVID-PRED-MS0-TARGET-FREEZE"
+      ]
     }
   ]
 }

@@ -444,11 +444,12 @@
     },
     {
       "id": "CAP-PRED-MS0-BOUNDED-COGNITIVE-MICROSTEP",
-      "status": "DIAGNOSTIC_SUPPORTED_PREREG_SOURCE_READY",
+      "status": "PREREGISTERED_NOT_RUN",
       "owner": "Existing QE0 emitted request + LRQ0 Shared Recall + fixed-topology Subject Graph activation; new default-off bounded scheduler only",
       "evidence_ids": [
         "EVID-PRED-MS0-OWNER-AUDIT",
-        "EVID-PRED-MS0-IMPLEMENTATION"
+        "EVID-PRED-MS0-IMPLEMENTATION",
+        "EVID-PRED-MS0-TARGET-FREEZE"
       ],
       "supports": "candidate bounded same-world-tick consume->recall->activate cycles with explicit budget and no repeated learning writes",
       "does_not_support": "open-ended reasoning, learned stopping/depth, persistent intermediate ThoughtEvents, planner/Q/value/world-model/topology"

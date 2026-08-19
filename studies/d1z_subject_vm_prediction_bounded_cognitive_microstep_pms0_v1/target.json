@@ -1,0 +1,107 @@
+{
+  "schema": "se-subject-vm-pred-ms0-target-v1",
+  "stage": "PRED-MS0",
+  "evidence_class": "DEVELOPMENT",
+  "development_seeds": [
+    71801,
+    71802,
+    71803,
+    71804
+  ],
+  "diagnostic_seed_family_excluded": "717xx",
+  "parameters": {
+    "subjects": 16,
+    "max_microsteps": 2,
+    "budget_arm_max_microsteps": 1,
+    "carry_max_age_ticks": 1
+  },
+  "stop_conditions": [
+    "Stop if microsteps require a planner/Q/value owner, branch-local memory/query network, semantic goal/failure ontology, second world model or topology owner.",
+    "Stop if any internal step advances world tick or performs world mutation, Action/prediction/ObjectiveEvent commit, reproduction/resource settlement or other physical transition.",
+    "Stop if internal steps repeat eligibility marking or feedback-plasticity writes from the same external feedback event.",
+    "Stop if intermediate activations require fabricated ObjectiveEvents or persistent synthetic memories.",
+    "Stop if previous recalled event cannot be excluded, or if default-off mode changes QC0/QE0/LRQ0/RBW0/CTX0 behavior.",
+    "Do not infer open-ended reasoning, autonomous stopping/depth, planning/value semantics or policy superiority."
+  ],
+  "support_conditions": [
+    "All 16 rows per fresh seed select QE0 matching failure memory and then the frozen QE0 target memory within the same Simulation tick using exactly one executed internal step.",
+    "Microstep-disabled control preserves the same initial selection and emitted request but performs no same-tick second selection.",
+    "Internal steps have zero eligibility-write and feedback-plasticity-write steps; only final activation metadata remains pending for ordinary commit.",
+    "Predictor/solver provenance does not alter selection/depth, evidence-cut blocks failure-driven internal consumption, and selection accounting is exactly one vs two selected events per row in disabled vs intact arms.",
+    "A max_microsteps=1 budget arm can end with another valid emitted request that remains QC0-compatible; compute wall time is reported observationally only.",
+    "Independent raw-only assessor reproduces every frozen gate."
+  ],
+  "protocol": {
+    "fixture": "reuse frozen QE0 three-memory fixture; no new world/environment benchmark",
+    "intact": "ordinary activation selects failure memory and emits request; bounded scheduler consumes it at same simulation.tick; target memory selected on internal step",
+    "disabled": "same initial carry/request but cognitive_microstep remains default-off, so request is not consumed in the current tick",
+    "learning": "internal activation suppresses eligibility and feedback-plasticity writes; final activation remains pending for normal commit",
+    "budget": "target receives controlled historical evidence so one allowed microstep emits another request; budget exhausts without unbounded looping and request remains QC0-compatible",
+    "cost": "record activation/selection deltas and wall_seconds; wall time is observational, not a support threshold"
+  },
+  "claim_boundary": "bounded default-off same-world-tick scheduler over existing Shared Recall + Subject Graph owners with no world mutation or repeated learning writes; not open-ended cognition, autonomous depth, planning or value",
+  "formal_evidence": false,
+  "source_identity": [
+    {
+      "path": "src/se/subject_vm/config.py",
+      "sha256": "0d9059a7a89aa6c7386367e4645649c18eb990117c09b006ce0921c05a3d6cba"
+    },
+    {
+      "path": "src/se/subject_vm/activation.py",
+      "sha256": "c6807c703bd8d637ab22814801742c0c9d73a1bdd60f95a0560c55b69c38a676"
+    },
+    {
+      "path": "src/se/subject_vm/runtime.py",
+      "sha256": "dd5f425001d901395e76c67f0d962fd95eca378bb6df2b4aa262678d7d5b78e2"
+    },
+    {
+      "path": "src/se/subject_vm/thought_event.py",
+      "sha256": "c40205853da8e6846f74e8dbd1d70e9d9cd76afbe730cf33880b955b046f3e26"
+    },
+    {
+      "path": "src/se/subject_vm/recall_request.py",
+      "sha256": "1dd8655feda092e19f6ec4a6158450d14df6563963732dad39770f284dd6ad23"
+    },
+    {
+      "path": "src/se/runtime/subject_vm_activation.py",
+      "sha256": "97f6f352c6aa0c0f82adbd3e6a39d5258e2b53fdc9dac49bc17704b4ead8f172"
+    },
+    {
+      "path": "src/se/experiments/subject_vm_prediction_query_emission.py",
+      "sha256": "9f37ebaf4298978f8a99da7d703da15363cdd5f28809944223300b49ec83711c"
+    },
+    {
+      "path": "src/se/experiments/subject_vm_prediction_bounded_cognitive_microstep.py",
+      "sha256": "f23b18828f66e6928d768dc69ddff075d34517289af8662d0dfc4131cfdfeda9"
+    },
+    {
+      "path": "tests/test_subject_vm_pred_ms0_bounded_cognitive_microstep.py",
+      "sha256": "c439a764ae0664de3a05bf4a4b673a3e73954901e4b5b5f8682f4c02dc80ecf1"
+    },
+    {
+      "path": "tests/test_subject_vm_pred_ms0_bounded_cognitive_microstep_experiment.py",
+      "sha256": "0b6922d6df860e70a2301e0ee94f89804babf19f7035cf2ffcd43a854803728a"
+    },
+    {
+      "path": "studies/d1z_subject_vm_prediction_bounded_cognitive_microstep_pms0_v1/run_development.py",
+      "sha256": "4b37eac70102257f571952a9301ed009a532428c0f9a4b610cc7c1e13528e4ad"
+    },
+    {
+      "path": "studies/d1z_subject_vm_prediction_bounded_cognitive_microstep_pms0_v1/independent_assessment.py",
+      "sha256": "78ed7de6357d63b3b196d51dd83b1acbae190486fa43044af30d2f4cd3d6172f"
+    },
+    {
+      "path": "studies/d1z_subject_vm_prediction_bounded_cognitive_microstep_pms0_v1/LOCAL_RUN_COMMANDS.md",
+      "sha256": "f7bfa31354a0a794fad85a05c6572181c49c8f8e4f22d35558b02a46168dacc7"
+    },
+    {
+      "path": "docs/results/PRED_MS0_BOUNDED_COGNITIVE_MICROSTEP_OWNER_AUDIT.md",
+      "sha256": "478133020a04a4cc3b071a01b53d2870cb50fe2a2b6720904c26bbdca1dc91da"
+    },
+    {
+      "path": "docs/迭代/v0.193_PRED_MS0_有界认知微步.md",
+      "sha256": "f0dbae9344809bf2ce3fafb90ffc8adc4b7b07342735225fd023e1d5956bfcd5"
+    }
+  ],
+  "canonical_sha256": "a2b4f3328bf44b89102cc90ec65c9879e1997c366b29bc342c91f83349a3fa0e"
+}
