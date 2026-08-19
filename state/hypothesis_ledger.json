@@ -1759,6 +1759,70 @@
           "next_experiment_ids": []
         }
       ]
+    },
+    {
+      "issue_id": "ISSUE-ATTR-IE0",
+      "status": "ACTIVE_DESIGN_IMPLEMENTED_NOT_RUN",
+      "question": "After IT0 restores ordered internal ThoughtEvent DAG nodes, can deeper internal cognition participate in the existing distributed eligibility->delayed-feedback credit substrate, or is the remaining gap exposure, owner/wiring, value, selection/training pressure, or identifiability?",
+      "competing_explanations": [
+        {
+          "id": "HYP-ATTRIE0-A-EXPOSURE",
+          "class": "A_signal_exposure_insufficient",
+          "status": "OPEN_NATURAL_MULTI_DEPTH_EXPOSURE_NOT_TESTED",
+          "statement": "Natural multi-depth cognition/feedback exposure may be too sparse even after the carrier route is available.",
+          "evidence_ids": [
+            "EVID-ATTR-IE0-OWNER-AUDIT"
+          ],
+          "next_experiment_ids": [
+            "ATTR-IE0"
+          ]
+        },
+        {
+          "id": "HYP-ATTRIE0-B-OWNER",
+          "class": "B_owner_missing",
+          "status": "SUPPORTED_CONCRETE_PERMISSION_WIRING_GAP",
+          "statement": "Existing eligibility and feedback-plasticity owners are sufficient, but one coarse enable_learning_writes switch disables eligibility on later internal activations together with feedback plasticity.",
+          "evidence_ids": [
+            "EVID-ATTR-IE0-OWNER-AUDIT",
+            "EVID-ATTR-IE0-IMPLEMENTATION"
+          ],
+          "next_experiment_ids": [
+            "ATTR-IE0"
+          ]
+        },
+        {
+          "id": "HYP-ATTRIE0-C-VALUE",
+          "class": "C_value_system_absent",
+          "status": "OPEN_NOT_TESTED",
+          "statement": "Carrier participation is value-neutral; ATTR-IE0 does not establish whether later cognition should receive positive/negative credit under a general value system.",
+          "evidence_ids": [
+            "EVID-ATTR-IE0-OWNER-AUDIT"
+          ],
+          "next_experiment_ids": []
+        },
+        {
+          "id": "HYP-ATTRIE0-D-SELECTION",
+          "class": "D_selection_pressure_insufficient",
+          "status": "OPEN_NOT_TESTED",
+          "statement": "ATTR-IE0 does not test whether training/selection produces useful multi-depth eligibility patterns in ordinary evolution.",
+          "evidence_ids": [
+            "EVID-ATTR-IE0-OWNER-AUDIT"
+          ],
+          "next_experiment_ids": []
+        },
+        {
+          "id": "HYP-ATTRIE0-E-IDENTIFIABILITY",
+          "class": "E_task_not_identifiable",
+          "status": "CANDIDATE_TWO_DEPTH_ELIGIBILITY_CUT_IDENTIFIABLE",
+          "statement": "Distinct earlier/deeper edge targets plus an internal-eligibility cut can isolate deeper credit participation while keeping delayed feedback and earlier eligibility paired.",
+          "evidence_ids": [
+            "EVID-ATTR-IE0-IMPLEMENTATION"
+          ],
+          "next_experiment_ids": [
+            "ATTR-IE0"
+          ]
+        }
+      ]
     }
   ],
   "mechanism_proposals": [

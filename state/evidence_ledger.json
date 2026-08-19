@@ -1777,6 +1777,29 @@
       ],
       "result": "Independent raw-only assessor recomputes every compatibility-corrected frozen gate for 72401..72404 and reports 4/4 all-gates.",
       "claim_boundary": "Assessment of authoritative 724xx IT0 gates only."
+    },
+    {
+      "id": "EVID-ATTR-IE0-OWNER-AUDIT",
+      "experiment_id": "ATTR-IE0",
+      "class": "OWNER_SOURCE_AUDIT",
+      "artifacts": [
+        "docs/results/ATTR_IE0_INTERNAL_COGNITIVE_ELIGIBILITY_OWNER_AUDIT.md",
+        "docs/迭代/v0.193_ATTR_IE0_内部认知eligibility参与.md"
+      ],
+      "result": "Existing SG-38/SG-44 distributed credit owner is sufficient. Concrete gap: internal microsteps suppress local eligibility together with feedback plasticity; deeper IT0 cognition therefore cannot leave its own distributed credit carrier.",
+      "claim_boundary": "Owner/source classification only; ancestry observer remains read-only and R11/R12 selected-locus tooling is not promoted as production attribution."
+    },
+    {
+      "id": "EVID-ATTR-IE0-IMPLEMENTATION",
+      "experiment_id": "ATTR-IE0",
+      "class": "IMPLEMENTATION_NOT_QUALIFIED",
+      "artifacts": [
+        "src/se/subject_vm/activation.py",
+        "src/se/subject_vm/runtime.py",
+        "tests/test_subject_vm_attr_ie0_internal_eligibility_participation.py"
+      ],
+      "result": "Activation permissions split so internal microsteps may mark/advance local eligibility while delayed feedback plasticity remains disabled; direct mechanism tests pass.",
+      "claim_boundary": "Implementation mechanics only; no development qualification yet."
     }
   ]
 }

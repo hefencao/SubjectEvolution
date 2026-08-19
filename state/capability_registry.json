@@ -486,6 +486,17 @@
       ],
       "supports": "candidate same-arena ordered intermediate ThoughtEvent persistence and final ancestry continuity",
       "does_not_support": "learned attribution/credit, learned microstep use/stop, new memory, synthetic ObjectiveEvent, value/Q/planner/world-model/topology"
+    },
+    {
+      "id": "CAP-ATTR-IE0-INTERNAL-COGNITIVE-ELIGIBILITY",
+      "status": "DESIGN_IMPLEMENTED_NOT_RUN_EXISTING_OWNER_ROUTE",
+      "owner": "Existing Subject Graph local eligibility + delayed feedback plasticity; activation permission split only",
+      "evidence_ids": [
+        "EVID-ATTR-IE0-OWNER-AUDIT",
+        "EVID-ATTR-IE0-IMPLEMENTATION"
+      ],
+      "supports": "candidate deeper internal cognition participation in existing distributed eligibility credit carrier while internal feedback-plasticity writes remain suppressed",
+      "does_not_support": "arbitrary-depth correct credit, direct DAG credit assignment, selected-locus production attribution, learned microstep use/stop, value/Q/planner/memory/topology"
     }
   ]
 }

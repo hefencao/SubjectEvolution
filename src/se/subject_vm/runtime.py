@@ -1619,7 +1619,9 @@ class SubjectVMRuntime:
                 if feedback_selection is None
                 else feedback_selection.recalled_prediction_error_event_ticks
             ),
-            enable_learning_writes=not internal_microstep,
+            enable_learning_writes=True,
+            enable_eligibility_writes=True,
+            enable_feedback_plasticity_writes=not internal_microstep,
         )
         self.activation_accounting.record(result)
         self.last_emitted_thought_event_recall_request = result.emitted_recall_request
