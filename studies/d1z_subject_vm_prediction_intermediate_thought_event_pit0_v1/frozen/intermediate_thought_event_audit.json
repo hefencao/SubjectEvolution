@@ -1,0 +1,16 @@
+{
+  "schema": "se-subject-vm-pred-it0-intermediate-thought-event-audit-v2",
+  "target_sha256": "c6b87b9f1e5bbdcc90176c24124f19aec95642b2ea812f5a4dca96a1f0f595f2",
+  "formal_source_count": 4,
+  "row_count": 64,
+  "intact_internal_event_rows": 64,
+  "intact_ordered_chain_rows": 64,
+  "intact_no_missing_ancestry_rows": 64,
+  "next_tick_latest_final_rows": 64,
+  "selector_only_fabricated_target_parent_count": 0,
+  "mixed_requesting_internal_event_rows": 32,
+  "mixed_stopped_internal_event_rows": 0,
+  "legacy_ta01_target_verified_unchanged": true,
+  "ancestry_observer_versioning": "v1 byte-pinned historical observer + v2 current cognition-ordinal-aware resolver",
+  "claim_boundary": "same-arena ordered intermediate ThoughtEvent persistence and causal ancestry representation only; not learned attribution/credit correctness or useful reasoning."
+}

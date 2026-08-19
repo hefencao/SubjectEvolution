@@ -1751,6 +1751,32 @@
       ],
       "result": "Compatibility-corrected canonical target c6b87b9f1e5bbdcc90176c24124f19aec95642b2ea812f5a4dca96a1f0f595f2 frozen from authoritative source e4e3a4b835eff6df545a2ecc68e867fae5108966; 16/16 source identity exact including legacy v1 and current v2 ancestry observers. Fresh 72401..72404 not yet executed.",
       "claim_boundary": "Preregistration identity only; 722xx remains superseded."
+    },
+    {
+      "id": "EVID-PRED-IT0-DEVELOPMENT-V2",
+      "experiment_id": "PRED-IT0",
+      "class": "DEVELOPMENT_SUPPORTED",
+      "preregistration_commit": "cf9c88c67de73e690f8aa2fb7ca2846d2a389877",
+      "artifacts": [
+        "studies/d1z_subject_vm_prediction_intermediate_thought_event_pit0_v1/target.json",
+        "studies/d1z_subject_vm_prediction_intermediate_thought_event_pit0_v1/frozen/development_report.json",
+        "studies/d1z_subject_vm_prediction_intermediate_thought_event_pit0_v1/frozen/intermediate_thought_event_audit.json",
+        "docs/results/PRED_IT0_INTERMEDIATE_THOUGHT_EVENT_DEVELOPMENT.md"
+      ],
+      "result": "Compatibility-corrected fresh 72401..72404 4/4 supported: 64/64 ordered same-tick internal ancestry, 0 missing; selector-only fabricated parent 0/64; MR0 stopped internal events 0/32; TA-01 historical target remains exact.",
+      "claim_boundary": "Same-arena intermediate ThoughtEvent persistence/ordered causal ancestry representation only; not learned attribution or credit correctness."
+    },
+    {
+      "id": "EVID-PRED-IT0-INDEPENDENT-ASSESSMENT-V2",
+      "experiment_id": "PRED-IT0",
+      "class": "INDEPENDENT_RAW_ONLY_ASSESSMENT",
+      "preregistration_commit": "cf9c88c67de73e690f8aa2fb7ca2846d2a389877",
+      "artifacts": [
+        "studies/d1z_subject_vm_prediction_intermediate_thought_event_pit0_v1/frozen/independent_assessment.json",
+        "studies/d1z_subject_vm_prediction_intermediate_thought_event_pit0_v1/independent_assessment.py"
+      ],
+      "result": "Independent raw-only assessor recomputes every compatibility-corrected frozen gate for 72401..72404 and reports 4/4 all-gates.",
+      "claim_boundary": "Assessment of authoritative 724xx IT0 gates only."
     }
   ]
 }

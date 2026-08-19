@@ -1169,6 +1169,16 @@
       "evidence_ids": [
         "EVID-PRED-IT0-TARGET-FREEZE-V2"
       ]
+    },
+    {
+      "id": "DEC-PRED-IT0-DEVELOPMENT-V2",
+      "status": "ACCEPTED_BOUNDED",
+      "decision": "Accept compatibility-corrected PRED-IT0 724xx only as same-arena ordered intermediate ThoughtEvent persistence and causal ancestry representation. Preserve 722xx as superseded audit. Do not infer learned attribution/credit, semantic cognition depth, useful reasoning, value/planning or topology. No next experiment pre-authorized.",
+      "evidence_ids": [
+        "EVID-PRED-IT0-DEVELOPMENT-V2",
+        "EVID-PRED-IT0-INDEPENDENT-ASSESSMENT-V2",
+        "EVID-PRED-IT0-722-SUPERSEDED-COMPATIBILITY"
+      ]
     }
   ]
 }

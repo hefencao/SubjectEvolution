@@ -473,14 +473,16 @@
     },
     {
       "id": "CAP-PRED-IT0-INTERMEDIATE-THOUGHT-EVENT-PERSISTENCE",
-      "status": "PREREGISTERED_NOT_RUN_COMPATIBILITY_CORRECTED",
+      "status": "DEVELOPMENT_SUPPORTED_EXISTING_OWNER_ROUTE_COMPATIBILITY_CORRECTED",
       "owner": "Existing ThoughtEvent arena + MR0 pending metadata/scheduler; same-tick cognition ordinal and internal commit wiring only",
       "evidence_ids": [
         "EVID-PRED-IT0-OWNER-AUDIT",
         "EVID-PRED-IT0-IMPLEMENTATION",
         "EVID-PRED-IT0-722-SUPERSEDED-COMPATIBILITY",
         "EVID-PRED-IT0-723-COMPAT-DIAGNOSTIC",
-        "EVID-PRED-IT0-TARGET-FREEZE-V2"
+        "EVID-PRED-IT0-TARGET-FREEZE-V2",
+        "EVID-PRED-IT0-DEVELOPMENT-V2",
+        "EVID-PRED-IT0-INDEPENDENT-ASSESSMENT-V2"
       ],
       "supports": "candidate same-arena ordered intermediate ThoughtEvent persistence and final ancestry continuity",
       "does_not_support": "learned attribution/credit, learned microstep use/stop, new memory, synthetic ObjectiveEvent, value/Q/planner/world-model/topology"

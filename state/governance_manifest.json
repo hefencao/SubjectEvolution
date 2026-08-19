@@ -30,8 +30,8 @@
   "active_task": {
     "id": "PRED-IT0",
     "type": "DEVELOPMENT_COMPONENT",
-    "status": "PREREGISTERED_NOT_RUN",
-    "purpose": "PRED-IT0 compatibility-corrected canonical target c6b87b9f1e5b frozen from source e4e3a4b835ef; fresh 72401..72404 are the only authorized development seeds. 721xx/723xx diagnostic-only; 722xx superseded."
+    "status": "COMPLETE_DEVELOPMENT_SUPPORTED_COMPATIBILITY_CORRECTED",
+    "purpose": "PRED-IT0 closes only same-arena intermediate microstep ThoughtEvent persistence and ordered causal ancestry representation. Authoritative fresh 724xx uses versioned ancestry observer compatibility; 722xx remains superseded. Learned attribution/credit/use remains unqualified."
   },
   "active_experiment_id": "PRED-IT0",
   "next_experiment_ids": [],
