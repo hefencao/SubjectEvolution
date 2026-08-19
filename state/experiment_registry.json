@@ -1869,7 +1869,7 @@
     },
     {
       "id": "PRED-IT0",
-      "status": "PREREGISTERED",
+      "status": "COMPLETE_DEVELOPMENT_SUPPORTED",
       "evidence_class": "DEVELOPMENT",
       "source_doc": "docs/迭代/v0.193_PRED_IT0_微步中间ThoughtEvent持久化归因.md",
       "purpose": "Qualify same-arena persistence and ordered causal ancestry for intermediate bounded microstep activations without synthetic ObjectiveEvents or a second memory owner.",
@@ -1918,7 +1918,9 @@
         "EVID-PRED-IT0-OWNER-AUDIT",
         "EVID-PRED-IT0-IMPLEMENTATION",
         "EVID-PRED-IT0-DIAGNOSTIC",
-        "EVID-PRED-IT0-TARGET-FREEZE"
+        "EVID-PRED-IT0-TARGET-FREEZE",
+        "EVID-PRED-IT0-DEVELOPMENT",
+        "EVID-PRED-IT0-INDEPENDENT-ASSESSMENT"
       ],
       "stop_first_enforced": true,
       "formal_evidence": false,
@@ -1927,7 +1929,8 @@
       "diagnostic_summary": "72101..72104 diagnostic-only: 4/4 supported, 10/10 gates each after correcting assay-only ring net-count and uint64 observation; no mechanism retuning. Fresh formal 72201..72204 remains unauthorized until target freeze.",
       "target_path": "studies/d1z_subject_vm_prediction_intermediate_thought_event_pit0_v1/target.json",
       "target_identity": "51c70cb6de6e55168c7f03f3db57e4bcafdb113bc885b47d69abcf56196b7590",
-      "preregistration_source": "3b21bd1ba78cc8847084c9689b2c527eee72645d"
+      "preregistration_source": "3b21bd1ba78cc8847084c9689b2c527eee72645d",
+      "result_summary": "Fresh 72201..72204 4/4 supported; independent raw-only 4/4 all-gates. 64/64 intact rows persist ordered same-tick internal ThoughtEvent ancestry with no missing causal parent; selector-only control fabricates zero target parents; MR0 mixed stopped rows create zero internal events."
     }
   ]
 }

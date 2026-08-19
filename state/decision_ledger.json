@@ -1136,6 +1136,15 @@
       "evidence_ids": [
         "EVID-PRED-IT0-TARGET-FREEZE"
       ]
+    },
+    {
+      "id": "DEC-PRED-IT0-DEVELOPMENT",
+      "status": "ACCEPTED_BOUNDED",
+      "decision": "Accept PRED-IT0 only as same-arena ordered intermediate ThoughtEvent persistence and causal ancestry representation for already-qualified microsteps. Do not infer learned attribution/credit, semantic cognition depth, useful reasoning, value/planning or topology. No next experiment pre-authorized.",
+      "evidence_ids": [
+        "EVID-PRED-IT0-DEVELOPMENT",
+        "EVID-PRED-IT0-INDEPENDENT-ASSESSMENT"
+      ]
     }
   ]
 }

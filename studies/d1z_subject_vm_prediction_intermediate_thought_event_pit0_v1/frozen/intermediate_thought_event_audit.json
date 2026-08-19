@@ -1,0 +1,15 @@
+{
+  "schema": "se-subject-vm-pred-it0-intermediate-thought-event-audit-v1",
+  "target_sha256": "51c70cb6de6e55168c7f03f3db57e4bcafdb113bc885b47d69abcf56196b7590",
+  "formal_source_count": 4,
+  "row_count": 64,
+  "intact_internal_event_rows": 64,
+  "intact_ordered_chain_rows": 64,
+  "intact_no_missing_ancestry_rows": 64,
+  "next_tick_latest_final_rows": 64,
+  "selector_only_fabricated_target_parent_count": 0,
+  "mixed_requesting_row_count": 32,
+  "mixed_requesting_internal_event_rows": 32,
+  "mixed_stopped_internal_event_rows": 0,
+  "claim_boundary": "same-arena ordered intermediate ThoughtEvent persistence and causal ancestry representation only; not learned attribution/credit correctness or useful reasoning."
+}

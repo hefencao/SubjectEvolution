@@ -30,8 +30,8 @@
   "active_task": {
     "id": "PRED-IT0",
     "type": "DEVELOPMENT_COMPONENT",
-    "status": "PREREGISTERED_NOT_RUN",
-    "purpose": "PRED-IT0 canonical target 51c70cb6de6e frozen from prereg source 3b21bd1ba78c; fresh 72201..72204 are the only authorized development seeds. 721xx remains diagnostic-only."
+    "status": "COMPLETE_DEVELOPMENT_SUPPORTED",
+    "purpose": "PRED-IT0 closes only same-arena intermediate microstep ThoughtEvent persistence and ordered causal ancestry representation. Learned attribution/credit/use remains unqualified; next review is state-first and no experiment is pre-authorized."
   },
   "active_experiment_id": "PRED-IT0",
   "next_experiment_ids": [],
