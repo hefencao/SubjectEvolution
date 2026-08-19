@@ -180,7 +180,7 @@ def validation_plan(
     steps.append(
         ValidationStep(
             "version-consistency",
-            (python, "scripts/check_version_consistency.py", "--project", "."),
+            (python, "scripts/check_version_consistency.py", "--project", ".", "--baseline-ref", str(baseline_ref)),
         )
     )
 

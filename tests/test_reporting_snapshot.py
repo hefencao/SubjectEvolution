@@ -6,6 +6,7 @@ from pathlib import Path
 
 import numpy as np
 
+from se import __version__
 from se.cfg import load_config
 from se.runtime.sim import Simulation
 
@@ -79,7 +80,7 @@ def test_run_plan_is_written_before_normal_run_outputs(tmp_path: Path) -> None:
     metadata = json.loads((output / "run_metadata.json").read_text())
 
     assert plan["schema"] == "simulation-run-plan-v1"
-    assert plan["version"] == "0.193.0"
+    assert plan["version"] == __version__
     assert plan["start_tick"] == 0
     assert plan["target_tick"] == 2
     assert plan["reporting"]["summary_schema"] == "authoritative-reporting-snapshot-v1"

@@ -25,9 +25,10 @@
 4. `state/hypothesis_ledger.json`；
 5. `state/decision_ledger.json`；
 6. `state/evidence_ledger.json`；
-7. 再按 manifest 的 `authority_order` 读取 `PROJECT_CHARTER / PROJECT_GOVERNANCE / ARCHITECTURE / PARTITIONED_SUBJECT_GRAPH_VM / PROJECT_STATUS / SCIENTIFIC_ISSUES` 与具体领域合同；
-8. 执行相关任务再读 `docs/WORKFLOW_PROFILES.md` 与 `docs/TESTING.md`；
-9. 已冻结数值/结论只查 `docs/results/`，不要从活动文档反推历史结果。
+7. 再按 manifest 的 `authority_order` **逐路径**读取长期 owner；其中 `alignment_authority.always_read + active_read` 是跨迭代方向硬锚点，不得用“已读 state/PROJECT_STATUS”代替；
+8. 从 `state/experiment_registry.json` 解析当前 `active_experiment_id` 的具体 `source_doc` 并读取；不得用泛称“active experiment/design documents”跳过实际设计源；
+9. 执行相关任务再读 `docs/WORKFLOW_PROFILES.md` 与 `docs/TESTING.md`；
+10. 已冻结数值/结论只查 `docs/results/`，不要从活动文档反推历史结果。
 
 可先运行 `se-workspace governance status --project .` 快速查看当前/下一状态；正式修改前必须确保 `se-workspace governance check --project .` 能解释当前机器状态，不能用 CLI 摘要代替读取 registry 本体。
 

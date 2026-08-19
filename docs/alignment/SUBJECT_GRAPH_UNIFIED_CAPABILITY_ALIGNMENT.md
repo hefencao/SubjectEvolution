@@ -1,0 +1,254 @@
+# Subject Graph unified capability alignment
+
+> **ACTIVE ALIGNMENT AUTHORITY.** Promoted from the frozen/legacy `docs/迭代/v0.193_主体图统一能力实验重新对齐.md` source. The old path is retained byte-for-byte because frozen targets may bind its SHA; this file is the current cross-iteration direction owner.
+
+状态：**当前设计权威记录；本轮只调整科学解释与后续授权，不修改 runtime 科学机制。**
+
+## 1. 重新对齐的根问题
+
+SubjectEvolution 当前实验的根本目的不是“实现一个能通过归因测试的算法”，而是验证**统一 Subject Graph 架构的能力边界**：
+
+1. 同一个 Subject Graph 能否形成跨 tick 的思维过程；
+2. 同一个 Subject Graph 能否从自身 Action 后的延迟客观反馈中形成归因；
+3. 这种归因能否通过已有 lifetime plasticity 改变未来 graph computation / Action，即形成 reinforcement-like learning；
+4. 在没有 designer scalar reward 的前提下，客观催化生命周期梯度能否通过演化筛选出有用的内生价值解释与学习结构；
+5. response knowledge / communication 是否能作为同一 graph 的另一类低语义输入，被同一反馈闭环校正，而不是形成第二套 selector/价值系统。
+
+过去路线在多轮实验中把“能观测 causal truth”“正确 locus 已知后的 write 能工作”和“主体自己会归因”逐渐混在一起；后期 candidate ledger、historical binder、current field 虽不断消除了 latest/winner/A7 等明显 oracle，但仍有把**实验要验证的归因能力提前实现为 sidecar**的风险。因此本轮撤销“R14→R16→current-field write 是下一主线”的授权。
+
+## 2. 当前 Subject Graph 的真实架构
+
+当前 runtime 已经存在统一闭环，而不是缺一套独立 learning network：
+
+```text
+current objective inputs ─────────────┐
+retained previous node_state ────────┤
+latest-prior ThoughtEvent recall ────┤
+ordinary delayed feedback ───────────┤
+incoming graph edges ────────────────┤
+                                      ↓
+                              Subject Graph
+                              /           \
+                    Thought token       Action residual
+                         ↓                    ↓
+                   ThoughtEvent      categorical Action
+                         ↑                    ↓
+                         └──── future ─ world consequence
+                                              ↓
+                                      delayed feedback
+                                              ↓
+                                  graph-state modulation
+                                     × prior eligibility
+                                              ↓
+                         node/edge lifetime learned deltas
+                                              ↓
+                                      future Subject Graph
+```
+
+一个 node accumulator 可同时读 `node_input_port/gate`、`node_recall_port/gate`、`node_feedback_port/gate`、incoming edge、retained state 和 bias。遗传 base 参数与 lifetime learned deltas 分离；当前 feedback plasticity 已直接修改 `node_learned_bias_delta` 与 `edge_learned_forward_gate_delta`。
+
+因此“feedback 增加为 Subject Graph 输入以后能否闭环”在架构上已经回答为**能**；接下来要验证的是闭环能做到什么，不是再旁接一套 attribution engine。
+
+## 3. 当前 input / thought / feedback 边界
+
+### 3.1 observation / state
+
+普通 `node_input_port/gate` 负责当前 objective observation / body-state 类输入；图内部还有 retained `node_state`，delay edge 可读取明确的 previous state。独立 ENV-D / signal / interaction adapter 可以继续存在，只要它们先证明普通转导正确且不编码实验答案。
+
+### 3.2 ThoughtEvent recall
+
+当前不是多头。普通 runtime 仍是：
+
+```text
+retained ThoughtEvents
+→ deterministic latest strict-prior event
+→ one configured token coordinate
+→ at most one recall ingress path per subject
+→ same Subject Graph
+```
+
+Subject Graph 自己的 recurrent state 可以延续旧信息，因此 single recall 不必然一轮即断；但多历史并行、旧 thought 重访、分支汇合、不同历史权重都存在结构性限制。未来若证据表明这是瓶颈，应增加通用 bounded multi-history/read-head substrate；权重/addressing 必须属于可演化 graph 结构或通用计算规则，实验 harness 不能指定“正确 thought”。
+
+### 3.3 feedback / response knowledge
+
+FB-I1、A9/A6 carrier 与 K1/K2 response copies 都应只作为同一 Subject Graph 的低语义 ingress。raw physical sign、Action identity、objective fact 不具有 designer-defined good/bad 价值；K3 preference、best-response、Top-k 不得成为 active Subject-VM authority。
+
+## 4. 内生价值与强化学习的正确含义
+
+项目不是“没有 reward 所以没有强化”。准确说法是：**没有 designer-defined scalar reward；价值体系应由演化塑造。**
+
+当前 baseline 的三因子 lifetime plasticity是：
+
+```text
+objective feedback
+→ ordinary graph routing / activation
+→ mean(expressed graph state) modulation
+× prior local / sampled-policy eligibility
+→ learned parameter delta
+→ future behavior
+```
+
+`mean(graph_state)` 是一个固定 global-modulation baseline。它并不把某个 Objective-Fact 定义为好/坏；真正决定事实怎样影响 graph state 的 routing、gate、topology、operator 等仍可被遗传/演化塑造。本轮不因为 `mean` 看起来简单就替换它；以后可以在新的架构协议里将它作为固定 baseline，与 evolved weighted readout 或 local/distributed modulation 做对照。
+
+这里所称 reinforcement-like learning 的最低合同是：主体自己的客观行为后果经同一 graph 的内生解释与 plasticity，使后续相同或相关 context 下的 Action 分布/物理结果持续改变。评价必须来自行为与因果消融，不要求 Q-value、reward scalar 或人工 value head。
+
+## 5. 催化实验为什么仍然必要
+
+如果 Subject Graph 初始随机、价值解释也是混沌的，仅有 lifetime plasticity 并不能保证更新方向有用。催化实验的任务是构造**客观、非 reward-coded 的选择压力**：
+
+- random exploration 仍有低概率命中有效 response，避免学习前完全无经验；
+- 不采取 context-effective response 会真实损失资源/生存/繁殖机会；
+- context-effective response 的客观收益足以跨过随机 Action 稀疏性；
+- response 成功对 requester 产生统一真实物理 consequence，使 responder 自身未来能通过普通 feedback 获得可筛选的后果相关信号；
+- cheap/static/action-recoding controls 防止只筛 action frequency 或 helper shortcut；
+- 环境不能读取 alive/population/lineage/outcome 来调资源保护目标谱系。
+
+于是形成：
+
+```text
+lifetime learning
+objective consequence → graph interpretation → plasticity → behavior
+
+跨代 evolution
+behavior consequence → survival/resource/reproduction difference
+→ selection of graph value interpretation / learning structure
+```
+
+F1-v16/v17 的 negative 说明**当前缩窄 F1 配置**没有形成预注册跨 source 稳定选择/适应；它不说明完整统一 Subject Graph 的这个构想失败。F1 route 已冻结，不再通过 seed、density、horizon、epoch、contest、credit 或 selector 调参救援。
+
+## 6. 探针、observer 与伪实现边界
+
+统一规则：**探针可以非常强，但不能把正在被验证能力的答案回流给主体。**
+
+| 实验问题 | 允许的探针 | 禁止的主体路径 |
+|---|---|---|
+| Action→world causal chain 是否可审计 | objective provenance / A7 / exact resolver | 无特殊限制，因为自主归因不是本实验结论 |
+| 正确 locus 已知后能否安全 write | experiment-only selector | 不得把结果解释为 selector/归因已资格 |
+| write 后能否改变 future policy/world | experiment-only selected target | 同上 |
+| Subject Graph 能否自主归因 | A7/Thought ancestry 仅事后 observer | selector/binder/current-field 决定 candidate/target/update/write |
+| Subject Graph 能否 reinforcement-like learning | objective causal truth 仅事后比较 | designer reward、good/bad label、oracle causal target |
+
+adapter 与 probe 不因“默认关闭”就自动合法；是否合法取决于它是否替实验对象做了正在被验证的工作。
+
+## 7. 既有实验的重新解释
+
+### R9 / R10
+
+保留：真实 ThoughtEvent→Subject Graph→Action→OA1/OI1→interaction reception 的 objective causal ancestry 可以被 observer 解析；early/late 不同真实 locus 可以被 ground truth 区分。
+
+降级：这不等于主体已经自主把 delayed consequence credit 分给相应 ThoughtEvent。
+
+### R11～R13
+
+保留：当正确 historical locus/provenance 已知时，既有 guarded write/update safety/rollback/physical cost 可以安全修改 Subject Graph，且 change 可通过 ordinary policy 显化到真实物理 behavior。
+
+降级：它们只验证 selected-locus 后半链，不能证明 select/归因。
+
+### R14～R16
+
+保留：它们揭示了 cumulative old-feedback head-start、own-action physical-effect exposure 与 distributed-current-field 等重要诊断事实；历史 frozen evidence 不删除。
+
+暂停授权：candidate ledger/current field 若参与 write，就相当于一套显式 attribution substrate。原 handoff 的 `distributed current-field → guarded causal write` 不再作为自主归因主线。只有当实验明确验证“给定 field 后的 downstream write”时才可把它当探针。
+
+### F1-v14～v17
+
+保留：sampled-policy causal eligibility、lifetime learned delta、intact/write-cut cost-matched comparison 证明现有 graph feedback loop 有真实 Action mediation，并可被 evolution 实际暴露。
+
+边界：F1 配置是被刻意缩窄的 feedback-driven recurrent graph，普通 observation ingress 与 Thought recall 没有构成完整统一 cognition loop；v16/v17 selection/adaptation 未资格。不得把 F1 negative 外推为完整 Subject Graph 不能思考/归因/学习。
+
+## 8. 重新对齐后的实验门
+
+后续不先审计所有其它能力，也不先重构 `mean`。当前顺序只允许：
+
+1. **保持现有 adapters 正常工作**；发现真实 adapter/runtime 缺陷可以修，但不能为了实验结果增加答案编码。
+2. **在现有统一 Subject Graph 上设计 graph-native delayed-learning 实验**：主体路径只用 observation/state、single recall、ordinary feedback、existing eligibility/plasticity；observer 独立计算 objective causal truth。
+3. 首轮先问现有架构是否已经能学；若失败，根据结果区分：
+   - single recall / temporal memory 断链；
+   - eligibility 无法跨所需时间尺度；
+   - feedback carrier 无信息；
+   - `mean` modulation 表达不足；
+   - 催化 experience / selection pressure 不足；
+   - 任务 identifiability 问题。
+4. 只有证据指向某一真实 substrate 缺口时才增加通用能力。尤其 multi-head/multi-history 只有在 single recall + recurrent state 的能力边界暴露后才进入实现；不能为了让当前实验过门预装。
+5. 完整 graph-native lifetime learning 成立后，才重新接回催化长期选择，验证演化能否塑造稳定的内生价值体系。
+
+## 8.1 原始 ThoughtEvent 分层归因显化实验：不可被代理任务替代
+
+这一实验是当前统一 Subject Graph 归因能力的**主问题锚点**。后续 value-selection、acquisition、reproduction、newborn、horizon 等 component 可以定位前置条件或失败根因，但不得把它们逐轮拆解后反过来替代本实验。
+
+原始问题保持如下，不再重新命名成别的能力任务：
+
+```text
+直接持有物品
+→ 被攻击
+→ 失去物品
+→ 存在性降低
+
+实体能归因到哪一层，并因此改变什么行为？
+
+若 credit 回溯到第一个 ThoughtEvent：
+→ 后续提前改变“如何持有物品”，例如形成 contained / “放入口袋式”行为。
+
+若 credit 回溯到第二个 ThoughtEvent：
+→ 后续改变“受到攻击时如何响应”，例如形成 exposed→contained / “保护式”行为。
+```
+
+“口袋”“保护”“攻击”“物品价值”仍只是 observer 对普通物理状态/交互的描述，不成为 runtime 语义；实验真正检查的是**同一延迟客观后果能否由 Subject Graph 自主把 credit 落到不同历史 ThoughtEvent 层位，并通过普通 policy / 普通对象物理执行器显化成不同的未来行为**。
+
+这个实验的一个关键优点是：它不要求先建成丰富多元生态。最小世界只需要对象 custody / exposure、普通抢夺或材料转移、延迟客观损失和后续重遇，就可以暴露 temporal attribution / ThoughtEvent addressing / eligibility / plasticity 的结构问题。
+
+价值与归因必须分开诊断：
+
+- 最终目标仍是由长期生命周期筛选形成内生价值解释；
+- 但为了判断当前 Subject Graph **有没有归因能力、归因能到哪一层**，允许 controlled-value middleware 暂时固定“客观损失怎样进入 modulation”，前提是 middleware 不提供 causal locus、正确 ThoughtEvent、correct Action、historical target 或 write target；
+- controlled-value 通过只能资格 attribution downstream capability，不能声称 evolved value；
+- de-novo value selection 失败也不得再默认解释成 attribution network failure，反之亦然。
+
+已有证据只覆盖本主问题的两个半边：
+
+1. R10/R13 已经有 early/late 真实物理因果与“提前 contained acquisition / exposed→contained response”的重遇显化，但 A7 / selected-locus provenance 仍替主体选了要写的历史层位，因此不能证明自主归因；
+2. SG-30 已在 controlled value 下去掉 A7/selector/binder/correct-Action write，资格了预分离 temporal loci 上的 graph-native delayed credit，但 outcome 仍是 component fixture，尚未重新接回原始对象抢夺/失去/重遇物理链。
+
+因此当前归因主线的下一实验必须直接做：
+
+```text
+R10/R13 普通对象物理链
++ SG-30 无 selector 的 graph-native eligibility / feedback plasticity
++ controlled-value middleware（只固定损失解释）
+→ early/late credit 分层
+→ ordinary policy
+→ ordinary custody re-encounter behavior
+```
+
+若失败，才根据同一实验的对照定位 single recall、历史 ThoughtEvent addressability、eligibility 时间几何、feedback carrier、modulation 表达或行为显化哪一层断裂；**不得在没有先运行这个主实验的情况下，再用 acquisition/reproduction/value-selection 代理任务取代它。**
+
+## 9. 当前明确不授权
+
+- 恢复 `distributed current-field → guarded causal write` 作为 autonomous attribution 主线；
+- 用 A7、ThoughtEvent causal resolver、latest/best/argmax/Top-k/winner 选择主体应写的历史 locus；
+- 把客观 requester damage、material delta 或 outcome 直接标成 reward/good/bad；
+- 为通过实验直接替换 `mean(graph_state)` modulation；
+- 把 single recall 的潜在断链用 experiment-only multi-history selector 掩盖；
+- 把 F1-v17 negative 用 seed/density/horizon/epoch/contest/credit/selector rescue；
+- 把“probe 选对后 write→world 成功”称为 autonomous attribution 或 reinforcement learning。
+
+本记录与 `docs/THOUGHT_EVENT_LANGUAGE_COGNITION.md`、`docs/PROJECT_GOVERNANCE.md` §1.2 共同构成本轮后续工作的解释边界；若后续设计与其冲突，必须先显式修改文档并说明为什么原边界失效，不能在实验实现中静默绕过。
+
+## 10. 2026-08-16 再对齐：controlled-value 归因资格化不等于主实验关闭
+
+SG-44 已资格化 controlled-value 条件下的 bounded distributed ThoughtEvent attribution，但 §8.1 的最终目标仍要求长期 lifecycle selection 形成 endogenous value interpretation 后重新接回原始抢夺链。因此：
+
+- `ATTR-01` 的 **controlled-value attribution component** 已资格；
+- 完整“分层归因显化主实验”仍是 `EVOLVED-VALUE-INTEGRATION-OPEN`；
+- `VAL-01` 重新成为当前主线；
+- SG-51 暴露的 direct Action-binding representation boundary 保留，但 PRED/GEN/TOPO 在 value integration 关闭前重新 parked。
+
+恢复后的催化设计不再使用 same-tick observable context，也不允许固定64-cycle节律成为 inherited clock shortcut。新 authority 见 `docs/迭代/v0.193_内生价值催化不可见随机时序恢复.md`：source-specific hidden aperiodic persistent regime只改变 ordinary contest statistics；subject只能从过去 ordinary consequences推断当前 regime；always-contained在 quiet段支付维护/机会成本，always-exposed在 high-contest段承担损失；长期实验使用 matched `intact` / `plasticity-write-cut` 隔离 retained feedback-causal learning与固有/应激 Action。
+
+## 11. SG-57 后阶段切换：归因主实验 bounded closure 与 P0 解锁
+
+SG-57 whole-population formal 以 fresh selection source 为唯一重复单位，最终 `7/8` 达到预注册门；8/8 source 的 resource0 population-selection gate 与 whole-population signed physical aggregate均成立。唯一失败source是 frozen SG-44 physical fixture 的 edge-floor health failure，而不是 evolved carrier selection或whole-pop direction failure。
+
+因此 §8.1 所要求的“长期 lifecycle selection 形成 endogenous hereditary value interpretation 后重新接回原始 SG-38/44 抢夺 ThoughtEvent 物理链”已在 **resource0 sign-carrier compositional integration** 边界内关闭。不得把该结论扩大为完整 evolved graph 迁移、连续 value magnitude 或一般价值体系。
+
+该关闭解除此前对 PRED / GEN / TOPO 的阶段性 PARK：后续严格按已有 authority `v0.193_预测 / 泛化 / 拓扑阶段启动.md` 执行 `P0 → P1 → G0 → T0`。当前只允许 P0 ownership/storage contract；不得因为阶段解锁就同时新增 prediction layer、generalization benchmark 与 topology evolution。

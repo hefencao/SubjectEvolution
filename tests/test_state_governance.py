@@ -110,6 +110,23 @@ def test_second_occurrence_incidents_have_machine_automation_assessment() -> Non
             assert item["automation"]["status"] in {"IMPLEMENTED", "EVALUATED_INFEASIBLE"}
 
 
+def test_alignment_authority_and_active_decisions_are_machine_resolved() -> None:
+    manifest = _json("state/governance_manifest.json")
+    alignment = manifest["alignment_authority"]
+    assert alignment["always_read"] == ["docs/alignment/SUBJECT_GRAPH_UNIFIED_CAPABILITY_ALIGNMENT.md"]
+    assert alignment["active_read"] == alignment["research_line_map"]["ATTR"]
+    for relative in [*alignment["always_read"], *alignment["active_read"]]:
+        assert relative in manifest["authority_order"]
+        assert (ROOT / relative).is_file()
+
+    decisions = {item["id"]: item for item in _json("state/decision_ledger.json")["decisions"]}
+    selected = set(manifest["active_decision_ids"])
+    assert "DEC-NEXT-CONTROL-ORDER" not in selected
+    assert "DEC-KNOW-TO-GEN-SEQUENCE" not in selected
+    assert decisions["DEC-NEXT-CONTROL-ORDER"]["status"].startswith("SUPERSEDED")
+    assert decisions["DEC-KNOW-TO-GEN-SEQUENCE"]["status"].startswith("SUPERSEDED")
+
+
 def test_delivery_name_rejects_duplicate_style_suffix() -> None:
     assert delivery_name_error(Path("SubjectEvolution_v0193_full(1).zip")) is not None
     assert delivery_name_error(Path("SubjectEvolution_v0193_full.zip")) is None
@@ -135,6 +152,10 @@ def test_handoff_validator_requires_state_and_stage_purpose(tmp_path: Path) -> N
                 "SG-57",
                 "知识传播",
                 "泛化学习",
+                "docs/alignment/SUBJECT_GRAPH_UNIFIED_CAPABILITY_ALIGNMENT.md",
+                "docs/alignment/THOUGHT_ATTRIBUTION_MAINLINE.md",
+                "docs/alignment/ATTRIBUTION_PREDICTION_STAGE_BOUNDARY.md",
+                "docs/迭代/v0.193_ATTR_LQ1_最终Action映射分层归因资格化.md",
             ]
         ),
         encoding="utf-8",
@@ -145,7 +166,7 @@ def test_handoff_validator_requires_state_and_stage_purpose(tmp_path: Path) -> N
 def test_governance_check_passes_on_repository_authority() -> None:
     report = governance_check(ROOT)
     assert report["status"] == "ok", report["errors"]
-    assert set(report["checks"]) == {f"G{index:03d}" for index in range(1, 12)}
+    assert set(report["checks"]) == {f"G{index:03d}" for index in range(1, 14)}
 
 
 def test_replay_summary_is_concise_and_json_remains_available(

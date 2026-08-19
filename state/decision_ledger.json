@@ -12,13 +12,14 @@
     },
     {
       "id": "DEC-NEXT-CONTROL-ORDER",
-      "status": "ACTIVE",
+      "status": "SUPERSEDED_SEQUENCE_COMPLETE",
       "decision": "After state-governance migration, consider knowledge propagation as the next comparison/control; only afterward consider generalization learning as a comparison/control. P1 prediction implementation is parked until explicitly reactivated.",
       "evidence_ids": [
         "EVID-SG57-FORMAL",
         "EVID-P0-STORAGE-AUDIT"
       ],
-      "source_doc": "docs/迭代/v0.193_状态治理与阶段能力边界.md"
+      "source_doc": "docs/迭代/v0.193_状态治理与阶段能力边界.md",
+      "superseded_reason": "KNOW-CONTROL-01, GEN-CONTROL-01 and PRED-P1 have all subsequently completed; this migration-era next-order decision is historical only."
     },
     {
       "id": "DEC-STATE-FIRST-GOVERNANCE",
@@ -49,12 +50,13 @@
     },
     {
       "id": "DEC-KNOW-TO-GEN-SEQUENCE",
-      "status": "ACTIVE",
+      "status": "SUPERSEDED_SEQUENCE_COMPLETE",
       "decision": "Knowledge propagation control is frozen supported; the next candidate is GEN-CONTROL-01. Do not preregister it until its own stop-first design, A-E explanation competition, and mechanism-admission question are resolved.",
       "evidence_ids": [
         "EVID-KNOW-CONTROL-01-DEVELOPMENT"
       ],
-      "source_doc": "docs/results/KNOW_CONTROL_01_KNOWLEDGE_PROPAGATION.md"
+      "source_doc": "docs/results/KNOW_CONTROL_01_KNOWLEDGE_PROPAGATION.md",
+      "superseded_reason": "The KNOW then GEN comparison sequence is complete and no longer a next-task directive."
     },
     {
       "id": "DEC-SG57-MINIMAL-CLOSURE-AUDITS",

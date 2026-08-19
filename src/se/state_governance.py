@@ -31,7 +31,8 @@ CANONICAL_FAILURE_CLASSES = (
     "E_task_not_identifiable",
 )
 IMPLEMENTED_CHECK_IDS = {
-    "G001", "G002", "G003", "G004", "G005", "G006", "G007", "G008", "G009", "G010", "G011"
+    "G001", "G002", "G003", "G004", "G005", "G006", "G007", "G008", "G009", "G010", "G011",
+    "G012", "G013"
 }
 _FORMAL_CLASSES = {"FORMAL", "FORMAL_DIAGNOSTIC"}
 _PREREG_STATUSES = {"PREREGISTERED", "FORMAL_READY", "RUNNING", "COMPLETE", "FORMAL_QUALIFIED", "FORMAL_NEGATIVE"}
@@ -112,6 +113,18 @@ def validate_handoff_text(project: Path, handoff_path: Path, state: dict[str, di
         "state/evidence_ledger.json",
     ]
     required.extend(str(x) for x in manifest.get("handoff_required_tokens", []))
+    alignment = manifest.get("alignment_authority", {})
+    required.extend(str(x) for x in alignment.get("always_read", []))
+    required.extend(str(x) for x in alignment.get("active_read", []))
+    experiments_doc = state["state/experiment_registry.json"]
+    active_id = manifest.get("active_experiment_id")
+    if active_id:
+        active_exp = next(
+            (item for item in experiments_doc.get("experiments", []) if isinstance(item, dict) and item.get("id") == active_id),
+            None,
+        )
+        if active_exp and active_exp.get("source_doc"):
+            required.append(str(active_exp["source_doc"]))
     for token in required:
         if token and token.lower() not in text.lower():
             errors.append(f"G010 handoff missing required state/purpose token: {token}")
@@ -152,7 +165,7 @@ def governance_check(
     # G002: canonical five registries and state-first authority ordering.
     if tuple(manifest.get("required_machine_state", ())) != REQUIRED_REGISTRIES:
         errors.append("G002 required_machine_state must list the five canonical registries in canonical order")
-    tracked = set(_git_text(project, "ls-files").splitlines())
+    tracked = {item for item in _git(project, "ls-files", "-z").stdout.split("\0") if item}
     required_tracked = {"state/governance_manifest.json", *REQUIRED_REGISTRIES, *OPTIONAL_STATE}
     missing_tracked = sorted(required_tracked - tracked)
     if missing_tracked:
@@ -354,8 +367,16 @@ def governance_check(
             errors.append(f"G009 {incident.get('id')}: second occurrence lacks automation assessment")
         if status == "IMPLEMENTED":
             ids = set(str(item) for item in automation.get("check_ids", []))
-            if not ids or not ids.issubset(IMPLEMENTED_CHECK_IDS):
-                errors.append(f"G009 {incident.get('id')}: automation check IDs missing or unknown: {sorted(ids)}")
+            commands = [str(item) for item in automation.get("commands", []) if str(item).strip()]
+            unknown_ids = ids - IMPLEMENTED_CHECK_IDS
+            if unknown_ids:
+                errors.append(f"G009 {incident.get('id')}: automation check IDs unknown: {sorted(unknown_ids)}")
+            if not ids and not commands:
+                errors.append(f"G009 {incident.get('id')}: implemented automation needs check_ids or commands")
+            for command in commands:
+                executable = command.split()[0]
+                if executable.startswith(("scripts/", "src/")) and not (project / executable).is_file():
+                    errors.append(f"G009 {incident.get('id')}: automation command owner missing: {executable}")
     if not any(message.startswith("G009") for message in errors):
         checks["G009"] = "all repeated-error classes have an automation assessment"
 
@@ -385,6 +406,66 @@ def governance_check(
     if not any(message.startswith("G011") for message in errors):
         checks["G011"] = "patch replay keeps one canonical operator entry and concise summary output"
 
+    # G012: persistent direction/alignment authority must be concrete, tracked,
+    # research-line resolved, and part of the mandatory first-read order.
+    alignment = manifest.get("alignment_authority", {})
+    always_read = [str(item) for item in alignment.get("always_read", [])]
+    active_read = [str(item) for item in alignment.get("active_read", [])]
+    required_alignment = [*always_read, *active_read]
+    if not always_read:
+        errors.append("G012 alignment_authority.always_read must name at least one durable cross-iteration anchor")
+    if len(required_alignment) != len(set(required_alignment)):
+        errors.append("G012 alignment authority paths must be unique")
+    for relative in required_alignment:
+        if not (project / relative).is_file():
+            errors.append(f"G012 missing alignment authority file {relative}")
+        if relative not in tracked:
+            errors.append(f"G012 alignment authority is not Git-tracked: {relative}")
+    research_line = str(manifest.get("active_research_line", ""))
+    line_key = research_line.split("-", 1)[0] if research_line else ""
+    line_map = alignment.get("research_line_map", {})
+    mapped = [str(item) for item in line_map.get(line_key, [])] if isinstance(line_map, dict) else []
+    if active_read != mapped:
+        errors.append(
+            f"G012 active_read does not exactly match research_line_map[{line_key!r}]: "
+            f"active_read={active_read}, mapped={mapped}"
+        )
+    authority_positions = [authority.index(item) for item in required_alignment if item in authority]
+    if len(authority_positions) != len(required_alignment):
+        missing = [item for item in required_alignment if item not in authority]
+        errors.append(f"G012 alignment authority missing from authority_order: {missing}")
+    elif authority_positions != sorted(authority_positions):
+        errors.append("G012 alignment authority order differs from manifest alignment_authority order")
+    active_source_doc = None
+    if active is not None and active in experiments:
+        active_source_doc = experiments[active].get("source_doc")
+        if not active_source_doc:
+            errors.append(f"G012 active experiment {active} has no concrete source_doc")
+        elif str(active_source_doc) not in tracked:
+            errors.append(f"G012 active experiment source_doc is not Git-tracked: {active_source_doc}")
+    if not any(message.startswith("G012") for message in errors):
+        checks["G012"] = "cross-iteration alignment and active experiment source are concrete tracked first-read authorities"
+
+    # G013: only manifest-selected decisions are current directives.  A stale
+    # ledger row may remain historical, but it cannot still be selected as an
+    # active decision after being superseded/completed.
+    active_decision_ids = [str(item) for item in manifest.get("active_decision_ids", [])]
+    if not active_decision_ids:
+        errors.append("G013 active_decision_ids must explicitly select current decision authority")
+    if len(active_decision_ids) != len(set(active_decision_ids)):
+        errors.append("G013 active_decision_ids contains duplicates")
+    stale_markers = ("SUPERSEDED", "REJECTED", "RETIRED")
+    for decision_id in active_decision_ids:
+        decision = decisions.get(decision_id)
+        if decision is None:
+            errors.append(f"G013 unknown active decision {decision_id}")
+            continue
+        status = str(decision.get("status", "")).upper()
+        if any(marker in status for marker in stale_markers):
+            errors.append(f"G013 selected active decision {decision_id} is stale: status={status}")
+    if not any(message.startswith("G013") for message in errors):
+        checks["G013"] = "manifest explicitly selects current decisions and excludes superseded directives"
+
     return {
         "schema": "se-state-governance-check-v1",
         "status": "ok" if not errors else "error",
@@ -395,6 +476,9 @@ def governance_check(
         "active_experiment_id": active,
         "next_experiment_ids": next_ids,
         "hard_blocks": list(hard_blocks),
+        "alignment_authority": manifest.get("alignment_authority", {}),
+        "active_decision_ids": list(manifest.get("active_decision_ids", [])),
+        "active_experiment_source_doc": active_source_doc,
         "checks": checks,
         "errors": errors,
     }
@@ -431,6 +515,19 @@ def governance_status(project_root: str | Path) -> dict[str, Any]:
             }
         )
     next_ids = list(manifest.get("next_experiment_ids", []))
+    active_id = manifest.get("active_experiment_id")
+    active_source_doc = experiments.get(str(active_id), {}).get("source_doc") if active_id is not None else None
+    first_read = list(manifest.get("authority_order", []))
+    if active_source_doc and active_source_doc not in first_read:
+        first_read.append(active_source_doc)
+    decisions = {
+        str(item.get("id")): item
+        for item in state["state/decision_ledger.json"].get("decisions", [])
+        if isinstance(item, dict) and item.get("id")
+    }
+    active_decisions = [
+        decisions[item] for item in manifest.get("active_decision_ids", []) if item in decisions
+    ]
     return {
         "schema": "se-state-governance-status-v1",
         "head": _git_text(project, "rev-parse", "HEAD"),
@@ -440,7 +537,10 @@ def governance_status(project_root: str | Path) -> dict[str, Any]:
         "next_experiments": [experiments[item] for item in next_ids if item in experiments],
         "hard_blocks": manifest.get("hard_blocks", []),
         "unresolved_issues": unresolved,
-        "first_read": manifest.get("authority_order", []),
+        "alignment_authority": manifest.get("alignment_authority", {}),
+        "active_decisions": active_decisions,
+        "active_experiment_source_doc": active_source_doc,
+        "first_read": first_read,
     }
 
 

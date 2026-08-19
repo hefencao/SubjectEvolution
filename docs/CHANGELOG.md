@@ -1,5 +1,12 @@
 # Changelog
 
+## v0.194.0
+
+- 恢复 engineering-version progression：一个 accepted engineering/promotion unit 即使含多个工程 commit 也只推进一次版本；共享/操作工程表面变化若未相对 baseline 提升版本，validation 失败。
+- 新增 `docs/alignment/` 稳定方向 owner；machine manifest 精确列出 always/active alignment first-read，避免关键对齐文件埋在 `docs/迭代/` 后失去约束力。
+- frozen target 已绑定的旧迭代对齐文档保持 byte-exact；active alignment 使用独立 copy，避免为目录治理破坏历史 target identity。
+- project archive 不再裁成“每版本仅一个迭代文档”，并保留 canonical machine state；state-first checkout/source snapshot 可以真实恢复治理上下文。
+
 ## v0.193.0
 
 - 明确 release project archive 是无 `.git` 的 main 源码快照，不承担原分支或 commit SHA 恢复；新增 `PROJECT_ARCHIVE_HANDOFF.json`。
