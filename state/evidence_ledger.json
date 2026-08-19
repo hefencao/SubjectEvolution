@@ -1741,6 +1741,16 @@
       ],
       "result": "72301..72304 4/4 supported with 10/10 gates after versioning ancestry observer; TA-01 historical target verifies unchanged against byte-exact v1. No IT0 mechanism retuning.",
       "claim_boundary": "Compatibility diagnostic only; entire 723xx excluded from formal development evidence."
+    },
+    {
+      "id": "EVID-PRED-IT0-TARGET-FREEZE-V2",
+      "experiment_id": "PRED-IT0",
+      "class": "PREREGISTRATION_TARGET",
+      "artifacts": [
+        "studies/d1z_subject_vm_prediction_intermediate_thought_event_pit0_v1/target.json"
+      ],
+      "result": "Compatibility-corrected canonical target c6b87b9f1e5bbdcc90176c24124f19aec95642b2ea812f5a4dca96a1f0f595f2 frozen from authoritative source e4e3a4b835eff6df545a2ecc68e867fae5108966; 16/16 source identity exact including legacy v1 and current v2 ancestry observers. Fresh 72401..72404 not yet executed.",
+      "claim_boundary": "Preregistration identity only; 722xx remains superseded."
     }
   ]
 }

@@ -1161,6 +1161,14 @@
       "evidence_ids": [
         "EVID-PRED-IT0-723-COMPAT-DIAGNOSTIC"
       ]
+    },
+    {
+      "id": "DEC-PRED-IT0-TARGET-FREEZE-V2",
+      "status": "ACTIVE",
+      "decision": "Freeze compatibility-corrected PRED-IT0 target c6b87b9f1e5bbdcc90176c24124f19aec95642b2ea812f5a4dca96a1f0f595f2 from source e4e3a4b835eff6df545a2ecc68e867fae5108966. Formal development is restricted to fresh 72401..72404; 721xx/723xx diagnostic-only and 722xx superseded. Target-bound files may not change.",
+      "evidence_ids": [
+        "EVID-PRED-IT0-TARGET-FREEZE-V2"
+      ]
     }
   ]
 }
