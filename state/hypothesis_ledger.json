@@ -1949,7 +1949,7 @@
     },
     {
       "issue_id": "ISSUE-ATTR-LQ0",
-      "status": "FORMAL_NOT_SUPPORTED_ROOT_CAUSE_REVIEW",
+      "status": "FORMAL_NOT_SUPPORTED_ROOT_CAUSE_IDENTIFIED",
       "question": "With CI0 paired physical control observer, does SG-44 early/late combined distributed attribution requalify under the original 7/8 source aggregation semantics?",
       "competing_explanations": [
         {
@@ -1993,16 +1993,85 @@
         {
           "id": "HYP-ATTRLQ0-E-IDENTIFIABILITY",
           "class": "E_task_not_identifiable",
-          "status": "LEARNED_TO_BEHAVIOR_MAPPING_IDENTIFIABILITY_PENDING",
-          "statement": "CI0 paired control observer remains healthy. LQ0 residual is that combined learned stage reweight is positive while paired learned-path physical stage reweight is 0/negative in 3/8 fresh sources; source-first final Action mapping/probe-state decomposition review required.",
+          "status": "CLOSED_OVERSTRONG_PAIRED_REWEIGHT_MEASURE",
+          "statement": "Source-first BM0 shows learned credit reaches final sampled-policy Action in all 3 LQ0 failed recodings; the residual failure is the non-necessary finite-sample cross-world paired-effect-magnitude reweight gate, not an owner/mapping gap.",
           "evidence_ids": [
             "EVID-ATTR-CI0-DEVELOPMENT",
             "EVID-ATTR-LQ0-OWNER-AUDIT",
             "EVID-ATTR-LQ0-DIAGNOSTIC",
             "EVID-ATTR-LQ0-DEVELOPMENT",
-            "EVID-ATTR-LQ0-ROOT-CAUSE"
+            "EVID-ATTR-LQ0-ROOT-CAUSE",
+            "EVID-ATTR-BM0-ACTION-MAPPING"
           ],
-          "next_experiment_ids": []
+          "next_experiment_ids": [
+            "ATTR-LQ1"
+          ]
+        }
+      ]
+    },
+    {
+      "issue_id": "ISSUE-ATTR-LQ1",
+      "status": "TARGET_FROZEN_READY_LOCAL_RUN",
+      "question": "With LQ0 cell controls preserved, does causal-world learned stage reweight reach the final sampled Action decision variable and paired physical custody behaviour in >=7/8 fresh sources?",
+      "competing_explanations": [
+        {
+          "id": "HYP-ATTRLQ1-A-EXPOSURE",
+          "class": "A_signal_exposure_insufficient",
+          "status": "FIXED_96_EPISODES_NOT_CALIBRATION_AXIS",
+          "statement": "Experience is frozen at 96 episodes; no rescue calibration.",
+          "evidence_ids": [
+            "EVID-ATTR-LQ1-TARGET-FREEZE"
+          ],
+          "next_experiment_ids": [
+            "ATTR-LQ1"
+          ]
+        },
+        {
+          "id": "HYP-ATTRLQ1-B-OWNER",
+          "class": "B_owner_missing",
+          "status": "CLOSED_EXISTING_MAPPING_CONFIRMED",
+          "statement": "BM0 directly confirms existing learned-credit→final Action mapping; no new owner admitted.",
+          "evidence_ids": [
+            "EVID-ATTR-BM0-ACTION-MAPPING"
+          ],
+          "next_experiment_ids": [
+            "ATTR-LQ1"
+          ]
+        },
+        {
+          "id": "HYP-ATTRLQ1-C-VALUE",
+          "class": "C_value_system_absent",
+          "status": "CONTROLLED_VALUE_SCAFFOLD_NOT_GENERAL_VALUE",
+          "statement": "Same controlled-value scaffold as SG-44/LQ0; no general-value claim.",
+          "evidence_ids": [
+            "EVID-SG44-FORMAL"
+          ],
+          "next_experiment_ids": [
+            "ATTR-LQ1"
+          ]
+        },
+        {
+          "id": "HYP-ATTRLQ1-D-SELECTION",
+          "class": "D_selection_pressure_insufficient",
+          "status": "NOT_TESTED_STUDY_ONLY",
+          "statement": "LQ1 is not an evolutionary-selection study.",
+          "evidence_ids": [],
+          "next_experiment_ids": [
+            "ATTR-LQ1"
+          ]
+        },
+        {
+          "id": "HYP-ATTRLQ1-E-IDENTIFIABILITY",
+          "class": "E_task_not_identifiable",
+          "status": "REPAIRED_BY_DIRECT_FINAL_ACTION_MAPPING_TARGET",
+          "statement": "Cross-world qualification now reads continuous final sampled-policy learned logit-margin mapping; paired physical observer remains per-world causality/control, avoiding finite-Bernoulli magnitude-ranking conflation.",
+          "evidence_ids": [
+            "EVID-ATTR-BM0-ACTION-MAPPING",
+            "EVID-ATTR-LQ1-TARGET-FREEZE"
+          ],
+          "next_experiment_ids": [
+            "ATTR-LQ1"
+          ]
         }
       ]
     }

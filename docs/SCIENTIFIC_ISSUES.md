@@ -128,3 +128,10 @@ FEI0 关闭 historical prediction-error 无法进入当前 graph 的 bounded wir
 ### PRED-QC0 next-tick carry vs frozen-world cognition
 
 QE0 后的 source audit 确认 emitted Shared Recall Request 没有 production next-tick consumer；ordinary `Simulation.step()` 又在相邻 SubjectVM activations 之间推进 metabolism/environment、Action sampling/commit 和 world mutation，历史治理也未采用 `NO_ACTION`/confidence gate。因此 next-tick continuation 与 frozen-world internal reasoning 不等价。PRED-QC0 只准入 default-off owner-matched age-1 request carry + just-committed source-event exclusion，先资格化真实 next-tick alternative；microstep 仍须由后续具体 pre-action multi-hop timing requirement 单独准入。
+
+
+## ATTR-LQ1：分层归因的最终 Action mapping 可识别性
+
+ATTR-LQ0 frozen 5/8 不支持结果保持不变。BM0 对全部三个 LQ0 failed recodings 的 source-first direct policy decomposition 已排除 `B_owner_missing`：learned combined reweight 与 learned contribution to final sampled-policy Action margin均为正，both-cut 恢复零 SubjectVM pair margin；因此当前 identifiability 问题不是“credit 到不了 Action”，而是 LQ0 将有限24-draw Bernoulli learned-path ablation effect 的跨-world幅度排序设成了额外必要条件。
+
+ATTR-LQ1 只修复这一 claim/measurement 分解，不修 runtime：per-world paired physical causal effect仍是硬门，recall/value/write exact controls仍是硬门；world-relative layer reweight 改由 direct final Action learned-margin读取。fresh `73701..73708` target 已冻结，结果前不再校准。若仍低于7/8，回到 A/B/C/D/E解释竞争，禁止再增加 draws/seeds 或新 selector/Q/planner。

@@ -540,10 +540,22 @@
         "EVID-ATTR-LQ0-TARGET-FREEZE",
         "EVID-ATTR-LQ0-DEVELOPMENT",
         "EVID-ATTR-LQ0-INDEPENDENT",
-        "EVID-ATTR-LQ0-ROOT-CAUSE"
+        "EVID-ATTR-LQ0-ROOT-CAUSE",
+        "EVID-ATTR-BM0-ACTION-MAPPING"
       ],
       "supports": "If qualified later: controlled-value robbery early/late combined causal attribution with paired learned-path physical behavior.",
       "does_not_support": "LI0 post-hoc rehabilitation, per-subdepth same-sign credit, general value, arbitrary-depth correct credit, selected-locus production attribution, planner/Q/topology."
+    },
+    {
+      "id": "CAP-ATTR-LQ1-LAYERED-ACTION-MAPPING-QUALIFICATION",
+      "status": "PREREGISTERED_NOT_RUN",
+      "owner": "Existing SG-44 distributed learned credit + ATTR-IE0 internal eligibility + ATTR-CI0 paired physical observer + existing final PolicyDecision diagnostics; study-only integration",
+      "evidence_ids": [
+        "EVID-ATTR-BM0-ACTION-MAPPING",
+        "EVID-ATTR-LQ1-TARGET-FREEZE"
+      ],
+      "supports": "If qualified: controlled-value robbery early/late distributed attribution reaches final sampled Action logits and paired physical custody behaviour.",
+      "does_not_support": "Rescoring LQ0, general/evolved value, per-subdepth same-sign credit, selected-locus owner, arbitrary-depth correctness, Q/planner/memory/topology."
     }
   ]
 }

@@ -26,15 +26,17 @@
     "state/decision_ledger.json",
     "state/evidence_ledger.json"
   ],
-  "active_research_line": "ATTR-LQ0-LAYERED-QUALIFICATION",
+  "active_research_line": "ATTR-LQ1-LAYERED-ACTION-MAPPING-QUALIFICATION",
   "active_task": {
-    "id": "ATTR-LQ0",
+    "id": "ATTR-LQ1",
     "type": "DEVELOPMENT_STUDY",
-    "status": "COMPLETE_DEVELOPMENT_NOT_SUPPORTED_ROOT_CAUSE_REVIEW",
-    "purpose": "ATTR-LQ0 formal 73601..73608 complete: 5/8 sources qualify, below frozen >=7/8. Three failures are paired physical stage-reweight only while learned combined reweight remains positive. Freeze negative; next=[]; source-first learned-credit→behavior mapping review."
+    "status": "TARGET_FROZEN_READY_LOCAL_RUN",
+    "purpose": "BM0 source-first review identifies LQ0 residual as over-strong finite paired-effect reweight, not learned-credit→Action mapping failure. LQ1 target f5f067dcdc3d… is frozen on fresh 73701..73708; preserve per-world physical causality/controls and gate cross-world reweight on final Action learned margin."
   },
-  "active_experiment_id": "ATTR-LQ0",
-  "next_experiment_ids": [],
+  "active_experiment_id": "ATTR-LQ1",
+  "next_experiment_ids": [
+    "ATTR-LQ1"
+  ],
   "hard_blocks": [
     "TOPO-T0"
   ],

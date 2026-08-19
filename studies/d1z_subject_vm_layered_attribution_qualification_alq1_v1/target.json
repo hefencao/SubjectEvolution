@@ -1,0 +1,135 @@
+{
+  "schema": "se-subject-vm-attr-lq1-target-v1",
+  "stage": "ATTR-LQ1",
+  "evidence_class": "DEVELOPMENT",
+  "development_seeds": [
+    73701,
+    73702,
+    73703,
+    73704,
+    73705,
+    73706,
+    73707,
+    73708
+  ],
+  "diagnostic_seeds_excluded": [
+    73501,
+    73502,
+    73601,
+    73602,
+    73603,
+    73604,
+    73605,
+    73606,
+    73607,
+    73608
+  ],
+  "parameters": {
+    "training_episodes": 96,
+    "paired_probe_draws": 24,
+    "max_microsteps": 1,
+    "causal_combined_alignment_floor": 0.25,
+    "pair_action_fraction_floor": 0.98
+  },
+  "required_supported_sources": 7,
+  "stop_conditions": [
+    "Stop if LQ1 requires any shared runtime, attribution owner, selector, value/Q/planner/memory/world/topology change.",
+    "Stop if causal paired learned-path behaviour or exact recall/value/write controls regress; do not replace physical causality with logit-only evidence.",
+    "Stop if the inherited 0.25 combined floor, 96 episodes, 24 paired draws, or 7/8 source aggregation must be changed after freeze.",
+    "Stop if fewer than 7 of 8 fresh 73701..73708 sources qualify; no additional seeds/experience/probe draws may rescue the frozen panel."
+  ],
+  "support_conditions": [
+    "Within each qualified source, both recodings/worlds retain LQ0 cell gates: combined>=0.25, positive causal paired learned-path physical effect, exact paired recall/value/write controls, and internal-cut isolation.",
+    "For each intact world/stage, same-trained-state final sampled-policy decomposition shows the learned path changes the causal contained-vs-exposed Action logit margin and exact contained Action probability in the learned direction; both-cut returns zero SubjectVM pair margin.",
+    "For each recoding, combined early/late learned attribution reweight and learned contribution to final Action logit-margin reweight are positive in the causal-world direction.",
+    "The 24-draw cross-world difference of paired physical effect magnitudes is observer-only, not a qualification gate; physical causality remains gated per causal world/stage.",
+    "At least 7 of 8 fresh 73701..73708 sources qualify and an independent raw-only assessor reproduces the result."
+  ],
+  "protocol": {
+    "training_episodes": 96,
+    "paired_probe_draws": 24,
+    "max_microsteps": 1,
+    "worlds": [
+      "exposure-causal",
+      "defense-causal"
+    ],
+    "recodings": [
+      "rest-contained",
+      "signal-contained"
+    ],
+    "arms": [
+      "intact",
+      "causal-recall-cut",
+      "noncausal-recall-cut",
+      "internal-eligibility-cut",
+      "zero-value",
+      "plasticity-write-cut"
+    ],
+    "record_count_per_seed": 24,
+    "fresh_source_count": 8,
+    "source_aggregation": "require >=7/8 qualified fresh sources",
+    "mapping_probe": "same trained model; same deterministic probe tick; intact/ordinary-cut/internal-cut/both-cut; final policy logits read from existing PolicyDecision diagnostics"
+  },
+  "interpretation": "new qualification only; LQ0 remains frozen 5/8 NOT_SUPPORTED. LQ1 asks the original layered ThoughtEvent capability with final Action mapping explicitly identified rather than requiring a non-necessary cross-world ranking of finite Bernoulli ablation magnitudes.",
+  "claim_boundary": "controlled-value robbery early/late distributed ThoughtEvent attribution reaches ordinary sampled Action and physical custody behaviour; no per-subdepth same-sign claim, general value, selected-locus owner, arbitrary-depth correctness, Q/planner/memory/topology",
+  "formal_evidence": false,
+  "source_identity": [
+    {
+      "path": "src/se/experiments/subject_vm_layered_attribution_qualification_lq1.py",
+      "sha256": "7a2bc45591454dc11184ee2f2f39a914ebb52d4fb63746174213b5aea0c510f8"
+    },
+    {
+      "path": "src/se/experiments/subject_vm_layered_attribution_action_mapping.py",
+      "sha256": "e94cb575e7b26d28a03fd71a419ec7d7616ca2134364fbc3cdaf756cc88cca52"
+    },
+    {
+      "path": "src/se/experiments/subject_vm_layered_attribution_qualification.py",
+      "sha256": "9f99d41aff87d1b2535623a7df91fc642b9fd0d13835dac481f1fb17773acd03"
+    },
+    {
+      "path": "src/se/experiments/subject_vm_layered_attribution_identifiability.py",
+      "sha256": "82d495e6909c33e00bd9de69ae249eb793ca7a08baad3fd41248c01471b68231"
+    },
+    {
+      "path": "src/se/experiments/subject_vm_layered_control_identifiability.py",
+      "sha256": "34c8831ff0bf6771cc1bd82c48f08be5a90e98d101c8a1477c32fb5e662b375f"
+    },
+    {
+      "path": "src/se/experiments/subject_vm_original_thought_attribution_sg38.py",
+      "sha256": "b77df74be4b5871c937d89a14bf9254d2c6f3e06c475b9534959b2ffbddf40d7"
+    },
+    {
+      "path": "tests/test_subject_vm_thought_event_attr_lq1_action_mapping.py",
+      "sha256": "81dd481eebb35607566bfa75771d12de64bbe2db728d35aca79d1c2912eab4bf"
+    },
+    {
+      "path": "studies/d1z_subject_vm_layered_attribution_qualification_alq1_v1/run_record.py",
+      "sha256": "1a69a4226987159aa6fb3bc3727f0404ab74ce09ee4baf1ad0a79e280a885bfe"
+    },
+    {
+      "path": "studies/d1z_subject_vm_layered_attribution_qualification_alq1_v1/run_development.py",
+      "sha256": "1f560afc1b0b5b0e83364f57c1c9490c63ac52036c7cd5b7aea68fa0b6b03fdb"
+    },
+    {
+      "path": "studies/d1z_subject_vm_layered_attribution_qualification_alq1_v1/independent_assessment.py",
+      "sha256": "da2ee82613183b93f46c8760c891ceba41b37d5f286db03cc6c0a0c905071a04"
+    },
+    {
+      "path": "studies/d1z_subject_vm_layered_attribution_qualification_alq1_v1/LOCAL_RUN_COMMANDS.md",
+      "sha256": "124b5277e41f4c2f5ca59fbab95d115295acf340579c215d6a2689e0cf493f2a"
+    },
+    {
+      "path": "studies/d1z_subject_vm_layered_attribution_action_mapping_abm0_v1/frozen/action_mapping_audit.json",
+      "sha256": "c8b67982dbf5ca626bc096c994ca15273113af61ebd9f98e87109bf5594fb853"
+    },
+    {
+      "path": "docs/results/ATTR_BM0_LAYERED_ATTRIBUTION_ACTION_MAPPING_ROOT_CAUSE.md",
+      "sha256": "53095be75740f95020766d3afb2e5274fd4289dfc901ec2a4c458fdb89d6e73c"
+    },
+    {
+      "path": "docs/迭代/v0.193_ATTR_LQ1_最终Action映射分层归因资格化.md",
+      "sha256": "213844c98fa4491d3170cd7d00055680a0c49fc8f6538fd8b389f972fc7c9b31"
+    }
+  ],
+  "canonical_sha256": "f5f067dcdc3ddbe76cd50b97abb1b25ac738922d0e0f71ce2143a9e40d7036c8"
+}

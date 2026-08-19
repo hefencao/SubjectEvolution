@@ -1302,6 +1302,26 @@
         "EVID-ATTR-LQ0-INDEPENDENT",
         "EVID-ATTR-LQ0-ROOT-CAUSE"
       ]
+    },
+    {
+      "id": "DEC-ATTR-BM0-ROOT-CAUSE",
+      "status": "ACTIVE",
+      "decision": "Keep ATTR-LQ0 frozen 5/8 NOT_SUPPORTED. BM0 excludes a learned-credit→Action owner/mapping break: all three failed recodings have positive direct final-policy learned-margin and exact Action-probability reweight. Treat cross-world 24-draw paired-effect magnitude reweight as an over-strong LQ0 claim, not as a gate to delete post hoc.",
+      "evidence_ids": [
+        "EVID-ATTR-BM0-ACTION-MAPPING"
+      ]
+    },
+    {
+      "id": "DEC-ATTR-LQ1-TARGET-FREEZE",
+      "status": "CONFIRMED_TARGET_FROZEN_NOT_RUN",
+      "decision": "Admit and freeze new ATTR-LQ1 target f5f067dcdc3ddbe76cd50b97abb1b25ac738922d0e0f71ce2143a9e40d7036c8. Preserve LQ0 per-world combined/paired/control gates, replace only the new-study cross-world finite Bernoulli effect-magnitude ranking with direct final sampled-policy learned logit-margin reweight; run only fresh 73701..73708 and require >=7/8.",
+      "evidence_ids": [
+        "EVID-ATTR-BM0-ACTION-MAPPING",
+        "EVID-ATTR-LQ1-TARGET-FREEZE"
+      ],
+      "next_experiment_ids": [
+        "ATTR-LQ1"
+      ]
     }
   ]
 }
