@@ -30,8 +30,8 @@
   "active_task": {
     "id": "ATTR-IE0",
     "type": "DEVELOPMENT_COMPONENT",
-    "status": "DESIGN_IMPLEMENTED_NOT_RUN",
-    "purpose": "Reconnect deeper IT0 internal cognition to the existing SG-38/SG-44 distributed local-eligibility carrier while keeping internal feedback-plasticity learned writes disabled."
+    "status": "PREREGISTRATION_SOURCE_READY_DIAGNOSTIC_ONLY",
+    "purpose": "ATTR-IE0 diagnostic 725xx is frozen 4/4; next action is preregistration source freeze only. Fresh 72601..72604 remains unauthorized before target freeze."
   },
   "active_experiment_id": "ATTR-IE0",
   "next_experiment_ids": [
