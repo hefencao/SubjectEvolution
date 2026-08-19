@@ -156,3 +156,8 @@ SG-44 不再要求：
 SG-57 已在结果前冻结的 7/8 source gate 下资格 whole-population evolved resource0 sign-carrier → SG-44 physical ThoughtEvent compositional integration。至此 ATTR + bounded evolved-value integration 的当前能力边界冻结；后续架构工作不再以“让抢夺归因 benchmark 过门”为理由修改归因网络。
 
 PRED / GEN / TOPO 现恢复授权，但仍必须遵循：先 P0 ownership/storage contract，再 P1 fixed-topology neutral consequence prediction，再 G0 informed cross-binding transfer，最后才是 T0 birth-time topology variation。
+
+
+## 9. LQ1/LQ1F 是归因边界精炼，不是重新授权架构扩张
+
+ATTR-LQ1 development `7/8` 与其 LQ1F formal confirmation只精炼 controlled-value robbery fixture 内部的 measurement/identifiability：把 distributed stage credit、final sampled Action mapping、per-world physical manifestation拆开验证。无论 formal正负，都不得以 cross-world finite Bernoulli effect magnitude 的符号为理由新增 prediction/Q/planner/topology owner；fresh formal `73801..73808` 只允许在既有图与既有 policy path 上确认当前能力边界。

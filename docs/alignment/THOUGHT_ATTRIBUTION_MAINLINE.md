@@ -310,3 +310,12 @@ ThoughtEvent stage credit reweight
 其中 CI0 paired observer继续负责最后一层的 causal behavior 与 exact-zero control；跨 causal-world 的分层重排由 continuous final Action mapping读出。`paired_physical_reweight` 仍记录，但仅是 observer，不再作为新 qualification claim。这样既不改写 LQ0，也不把近饱和随机采样噪声升级成新的能力定义。
 
 LQ1 fresh sources 固定 `73701..73708`、`>=7/8`；96 episodes、24 paired draws、0.25 combined floor 与全部旧 controls 均冻结。无新 selector、Q/value、planner、memory、topology owner。其通过时回答的仍是本文最初问题：**哪一层历史 ThoughtEvent 的 causal credit 会改变后续 custody/defense Action 行为**，而不是要求所有内部处理路径具有同一 signed decomposition。
+
+
+## 16. ATTR-LQ1 development 回收与 LQ1F formal confirmation
+
+LQ1 fresh `73701..73708` 在 target `f5f067dc…` 下得到 **7/8 development supported**，independent raw-only assessor逐 seed复现。73702必须原样保留为 nonqualified source：其 `signal-contained / exposure-causal` intact combined alignment `0.120998 < 0.25`，noncausal-stage cut后为 `0.243294 < 0.25`；但 per-world paired physical effect和direct final Action mapping仍为正。这个失败是 frozen `>=7/8` aggregation预先允许的 source variation，不授权降低 floor、增加 experience/seeds/draws或新增 owner。
+
+fresh panel还重复了 BM0 的 claim-boundary 结论：73701 `signal-contained` 与73707 `rest-contained` 的 cross-world 24-draw physical reweight observer分别为负与零，但对应 final-policy learned-margin reweight仍严格为正。因此 finite Bernoulli effect magnitude排序继续 observer-only；能力闭合仍由 **credit reweight + final Action mapping + per-world physical causality** 三层共同承担。
+
+下一步固定为 **ATTR-LQ1F formal confirmation**：fresh `73801..73808`，原样复用96 episodes、24 paired draws、0.25 cell floor、全部 exact controls、mapping gates与 `>=7/8` aggregation。target `ee5391e1…` 已冻结；formal结果前不得再校准。该 formal 不重新打开 prediction/generalization/topology architecture，也不改写 SG-44/SG-57 已冻结的更上层能力边界。

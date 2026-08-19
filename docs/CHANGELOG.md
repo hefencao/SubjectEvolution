@@ -2,6 +2,8 @@
 
 ## v0.194.0
 
+- ATTR-LQ1 fresh development `73701..73708` 在 frozen target 下为 7/8 supported，independent raw-only 同步复现；73702 作为 weak-credit source failure 原样保留，不调整 `0.25` floor。
+- 冻结 ATTR-LQ1F fresh formal `73801..73808` replacement target `ee5391e1…`，参数、controls、final-Action mapping gates 与 `>=7/8` aggregation 均不改；initial pre-run target `795bc534…` 因 runner 允许隐式 partial resume 而在任何738xx执行前废止，replacement runner强制 fresh empty output root。
 - 恢复 engineering-version progression：一个 accepted engineering/promotion unit 即使含多个工程 commit 也只推进一次版本；共享/操作工程表面变化若未相对 baseline 提升版本，validation 失败。
 - 新增 `docs/alignment/` 稳定方向 owner；machine manifest 精确列出 always/active alignment first-read，避免关键对齐文件埋在 `docs/迭代/` 后失去约束力。
 - frozen target 已绑定的旧迭代对齐文档保持 byte-exact；active alignment 使用独立 copy，避免为目录治理破坏历史 target identity。

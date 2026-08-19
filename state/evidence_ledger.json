@@ -2053,6 +2053,49 @@
       ],
       "result": "Canonical ATTR-LQ1 target f5f067dcdc3ddbe76cd50b97abb1b25ac738922d0e0f71ce2143a9e40d7036c8; fresh 73701..73708 only, >=7/8, LQ0 cell controls preserved, final Action learned-margin reweight replaces only the non-necessary cross-world paired-effect-magnitude gate.",
       "claim_boundary": "Target only; no 737xx result has been run."
+    },
+    {
+      "id": "EVID-ATTR-LQ1-DEVELOPMENT",
+      "experiment_id": "ATTR-LQ1",
+      "class": "DEVELOPMENT_SUPPORTED",
+      "artifacts": [
+        "studies/d1z_subject_vm_layered_attribution_qualification_alq1_v1/frozen/development_report.json",
+        "docs/results/ATTR_LQ1_ACTION_MAPPING_LAYERED_ATTRIBUTION_DEVELOPMENT.md"
+      ],
+      "result": "Fresh 73701..73708: 7/8 qualified under frozen target f5f067dc…; 192/192 records complete. 73702 fails only signal-contained/exposure-causal inherited causal combined floor and other-stage-cut-preserves floor.",
+      "claim_boundary": "Development support only; formal confirmation required; no LQ0 rescore or gate retuning."
+    },
+    {
+      "id": "EVID-ATTR-LQ1-INDEPENDENT",
+      "experiment_id": "ATTR-LQ1",
+      "class": "INDEPENDENT_RAW_ONLY_ASSESSMENT",
+      "artifacts": [
+        "studies/d1z_subject_vm_layered_attribution_qualification_alq1_v1/frozen/independent_assessment.json",
+        "studies/d1z_subject_vm_layered_attribution_qualification_alq1_v1/independent_assessment.py"
+      ],
+      "result": "Independent raw-only assessor reproduces source-level qualification exactly: 7/8 supported, only 73702 nonqualified.",
+      "claim_boundary": "Independent assessment of frozen development panel only."
+    },
+    {
+      "id": "EVID-ATTR-LQ1F-TARGET-FREEZE",
+      "experiment_id": "ATTR-LQ1F",
+      "class": "PREREGISTRATION_TARGET_SUPERSEDED_PRE_RUN",
+      "artifacts": [
+        "docs/迭代/v0.194_ATTR_LQ1F_最终Action映射分层归因正式确认.md"
+      ],
+      "result": "Initial pre-run ATTR-LQ1F target 795bc534882758ff08d27c842085b013f9246ba1db2f5ec5ba551ed63ab4b84c was superseded before any 738xx execution after source review found run_formal.py allowed implicit partial raw-record resume despite the runbook forbidding resume. No scientific gate/seed/episode/draw parameter changed.",
+      "claim_boundary": "Audit-only superseded preregistration identity; no 738xx result was run under it."
+    },
+    {
+      "id": "EVID-ATTR-LQ1F-TARGET-REFREEZE",
+      "experiment_id": "ATTR-LQ1F",
+      "class": "PREREGISTRATION_TARGET",
+      "artifacts": [
+        "studies/d1z_subject_vm_layered_attribution_qualification_alq1f_v1/target.json",
+        "docs/迭代/v0.194_ATTR_LQ1F_最终Action映射分层归因正式确认.md"
+      ],
+      "result": "Canonical ATTR-LQ1F formal target ee5391e13017864468b3ee5d3e06416c35492f9b9d96bdb6e8cfd2f95ebab993; fresh 73801..73808 only, unchanged LQ1 scientific gates and >=7/8 aggregation; formal runner now rejects non-empty output roots so partial resume/overwrite cannot mix a formal panel.",
+      "claim_boundary": "Formal preregistration identity only; no 738xx result has been run."
     }
   ]
 }

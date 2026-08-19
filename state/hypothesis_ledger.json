@@ -2011,19 +2011,20 @@
     },
     {
       "issue_id": "ISSUE-ATTR-LQ1",
-      "status": "TARGET_FROZEN_READY_LOCAL_RUN",
-      "question": "With LQ0 cell controls preserved, does causal-world learned stage reweight reach the final sampled Action decision variable and paired physical custody behaviour in >=7/8 fresh sources?",
+      "status": "DEVELOPMENT_SUPPORTED_FORMAL_CONFIRMATION_TARGET_FROZEN",
+      "question": "Does the development-supported LQ1 causal-world learned stage reweight → final sampled Action mapping → paired physical custody closure independently confirm in >=7/8 fresh formal 738xx sources without gate retuning?",
       "competing_explanations": [
         {
           "id": "HYP-ATTRLQ1-A-EXPOSURE",
           "class": "A_signal_exposure_insufficient",
-          "status": "FIXED_96_EPISODES_NOT_CALIBRATION_AXIS",
+          "status": "DEVELOPMENT_7_OF_8_FORMAL_FIXED_96_EPISODES",
           "statement": "Experience is frozen at 96 episodes; no rescue calibration.",
           "evidence_ids": [
-            "EVID-ATTR-LQ1-TARGET-FREEZE"
+            "EVID-ATTR-LQ1-TARGET-FREEZE",
+            "EVID-ATTR-LQ1-DEVELOPMENT"
           ],
           "next_experiment_ids": [
-            "ATTR-LQ1"
+            "ATTR-LQ1F"
           ]
         },
         {
@@ -2032,10 +2033,11 @@
           "status": "CLOSED_EXISTING_MAPPING_CONFIRMED",
           "statement": "BM0 directly confirms existing learned-credit→final Action mapping; no new owner admitted.",
           "evidence_ids": [
-            "EVID-ATTR-BM0-ACTION-MAPPING"
+            "EVID-ATTR-BM0-ACTION-MAPPING",
+            "EVID-ATTR-LQ1-DEVELOPMENT"
           ],
           "next_experiment_ids": [
-            "ATTR-LQ1"
+            "ATTR-LQ1F"
           ]
         },
         {
@@ -2044,10 +2046,11 @@
           "status": "CONTROLLED_VALUE_SCAFFOLD_NOT_GENERAL_VALUE",
           "statement": "Same controlled-value scaffold as SG-44/LQ0; no general-value claim.",
           "evidence_ids": [
-            "EVID-SG44-FORMAL"
+            "EVID-SG44-FORMAL",
+            "EVID-ATTR-LQ1-DEVELOPMENT"
           ],
           "next_experiment_ids": [
-            "ATTR-LQ1"
+            "ATTR-LQ1F"
           ]
         },
         {
@@ -2057,20 +2060,22 @@
           "statement": "LQ1 is not an evolutionary-selection study.",
           "evidence_ids": [],
           "next_experiment_ids": [
-            "ATTR-LQ1"
+            "ATTR-LQ1F"
           ]
         },
         {
           "id": "HYP-ATTRLQ1-E-IDENTIFIABILITY",
           "class": "E_task_not_identifiable",
-          "status": "REPAIRED_BY_DIRECT_FINAL_ACTION_MAPPING_TARGET",
+          "status": "DEVELOPMENT_SUPPORTED_DIRECT_MAPPING_FORMAL_CONFIRMATION_PENDING",
           "statement": "Cross-world qualification now reads continuous final sampled-policy learned logit-margin mapping; paired physical observer remains per-world causality/control, avoiding finite-Bernoulli magnitude-ranking conflation.",
           "evidence_ids": [
             "EVID-ATTR-BM0-ACTION-MAPPING",
-            "EVID-ATTR-LQ1-TARGET-FREEZE"
+            "EVID-ATTR-LQ1-TARGET-FREEZE",
+            "EVID-ATTR-LQ1-DEVELOPMENT",
+            "EVID-ATTR-LQ1-INDEPENDENT"
           ],
           "next_experiment_ids": [
-            "ATTR-LQ1"
+            "ATTR-LQ1F"
           ]
         }
       ]

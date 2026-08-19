@@ -155,7 +155,7 @@ def test_handoff_validator_requires_state_and_stage_purpose(tmp_path: Path) -> N
                 "docs/alignment/SUBJECT_GRAPH_UNIFIED_CAPABILITY_ALIGNMENT.md",
                 "docs/alignment/THOUGHT_ATTRIBUTION_MAINLINE.md",
                 "docs/alignment/ATTRIBUTION_PREDICTION_STAGE_BOUNDARY.md",
-                "docs/迭代/v0.193_ATTR_LQ1_最终Action映射分层归因资格化.md",
+                "docs/迭代/v0.194_ATTR_LQ1F_最终Action映射分层归因正式确认.md",
             ]
         ),
         encoding="utf-8",

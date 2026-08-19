@@ -1,0 +1,163 @@
+{
+  "schema": "se-subject-vm-attr-lq1f-target-v1",
+  "stage": "ATTR-LQ1F",
+  "evidence_class": "FORMAL",
+  "formal_seeds": [
+    73801,
+    73802,
+    73803,
+    73804,
+    73805,
+    73806,
+    73807,
+    73808
+  ],
+  "excluded_prior_seeds": [
+    73501,
+    73502,
+    73601,
+    73602,
+    73603,
+    73604,
+    73605,
+    73606,
+    73607,
+    73608,
+    73701,
+    73702,
+    73703,
+    73704,
+    73705,
+    73706,
+    73707,
+    73708
+  ],
+  "parameters": {
+    "training_episodes": 96,
+    "paired_probe_draws": 24,
+    "max_microsteps": 1,
+    "causal_combined_alignment_floor": 0.25,
+    "pair_action_fraction_floor": 0.98
+  },
+  "required_supported_sources": 7,
+  "prior_development": {
+    "target_sha256": "f5f067dcdc3ddbe76cd50b97abb1b25ac738922d0e0f71ce2143a9e40d7036c8",
+    "development_report_sha256": "8445a16c9812ca95243214a152e0b1ed11616c09d29e6effe43b15dbdf66479f",
+    "independent_assessment_sha256": "f5b365c5595458531430d49edfe908b35b34f3664041387650bca8f7f4098620",
+    "supported_source_count": 7,
+    "source_count": 8,
+    "failed_source": 73702,
+    "gate_changes_after_development": false
+  },
+  "stop_conditions": [
+    "Stop if formal confirmation requires shared runtime/owner/value/Q/planner/memory/world/topology changes.",
+    "Stop if any LQ1 development parameter, cell/control/mapping gate, or >=7/8 aggregation must change.",
+    "Stop below 7/8 fresh 73801..73808; no rescue seeds, experience, draws, or source replacement.",
+    "Stop if independent raw-only assessment disagrees with canonical formal assembly."
+  ],
+  "support_conditions": [
+    "Each qualified source preserves all frozen LQ1 per-world cell, exact-control, internal-cut and final Action mapping gates.",
+    "For each recoding, combined early/late learned-credit reweight and learned final Action logit-margin reweight are positive.",
+    "Cross-world 24-draw paired physical effect magnitude reweight remains observer-only; per-world paired physical causality remains gated.",
+    "At least 7 of 8 fresh 73801..73808 sources qualify and an independent raw-only assessor reproduces source-level qualification."
+  ],
+  "protocol": {
+    "training_episodes": 96,
+    "paired_probe_draws": 24,
+    "max_microsteps": 1,
+    "worlds": [
+      "exposure-causal",
+      "defense-causal"
+    ],
+    "recodings": [
+      "rest-contained",
+      "signal-contained"
+    ],
+    "arms": [
+      "intact",
+      "causal-recall-cut",
+      "noncausal-recall-cut",
+      "internal-eligibility-cut",
+      "zero-value",
+      "plasticity-write-cut"
+    ],
+    "record_count_per_seed": 24,
+    "fresh_source_count": 8,
+    "source_aggregation": "require >=7/8 qualified fresh sources",
+    "mapping_probe": "same trained model; same deterministic probe tick; intact/ordinary-cut/internal-cut/both-cut; existing PolicyDecision diagnostics"
+  },
+  "interpretation": "independent formal confirmation of ATTR-LQ1 development; no gate retuning and no LQ0 rescore",
+  "claim_boundary": "controlled-value robbery early/late distributed ThoughtEvent attribution reaches ordinary sampled Action and physical custody behaviour; no general/evolved value, selected-locus owner, arbitrary-depth correctness, Q/planner/memory/topology",
+  "formal_evidence": true,
+  "source_identity": [
+    {
+      "path": "src/se/experiments/subject_vm_layered_attribution_qualification_lq1.py",
+      "sha256": "7a2bc45591454dc11184ee2f2f39a914ebb52d4fb63746174213b5aea0c510f8"
+    },
+    {
+      "path": "src/se/experiments/subject_vm_layered_attribution_action_mapping.py",
+      "sha256": "e94cb575e7b26d28a03fd71a419ec7d7616ca2134364fbc3cdaf756cc88cca52"
+    },
+    {
+      "path": "src/se/experiments/subject_vm_layered_attribution_qualification.py",
+      "sha256": "9f99d41aff87d1b2535623a7df91fc642b9fd0d13835dac481f1fb17773acd03"
+    },
+    {
+      "path": "src/se/experiments/subject_vm_layered_attribution_identifiability.py",
+      "sha256": "82d495e6909c33e00bd9de69ae249eb793ca7a08baad3fd41248c01471b68231"
+    },
+    {
+      "path": "src/se/experiments/subject_vm_layered_control_identifiability.py",
+      "sha256": "34c8831ff0bf6771cc1bd82c48f08be5a90e98d101c8a1477c32fb5e662b375f"
+    },
+    {
+      "path": "src/se/experiments/subject_vm_original_thought_attribution_sg38.py",
+      "sha256": "b77df74be4b5871c937d89a14bf9254d2c6f3e06c475b9534959b2ffbddf40d7"
+    },
+    {
+      "path": "studies/d1z_subject_vm_layered_attribution_qualification_alq1_v1/target.json",
+      "sha256": "fd30e4ff96d4269e5089a2884af3001116126bcfee6f9710b8a1db046c82716f"
+    },
+    {
+      "path": "studies/d1z_subject_vm_layered_attribution_qualification_alq1_v1/frozen/development_report.json",
+      "sha256": "8445a16c9812ca95243214a152e0b1ed11616c09d29e6effe43b15dbdf66479f"
+    },
+    {
+      "path": "studies/d1z_subject_vm_layered_attribution_qualification_alq1_v1/frozen/independent_assessment.json",
+      "sha256": "f5b365c5595458531430d49edfe908b35b34f3664041387650bca8f7f4098620"
+    },
+    {
+      "path": "studies/d1z_subject_vm_layered_attribution_qualification_alq1f_v1/contract.py",
+      "sha256": "c8ed8409603966d51a36622c0546a5e723bf6519b6a79aad204e909612f137a1"
+    },
+    {
+      "path": "studies/d1z_subject_vm_layered_attribution_qualification_alq1f_v1/run_record.py",
+      "sha256": "978bf4dd36d942de028a5241fe464cb13cba92506aeb07dc77d467fee5077294"
+    },
+    {
+      "path": "studies/d1z_subject_vm_layered_attribution_qualification_alq1f_v1/run_formal.py",
+      "sha256": "2f1e845f8f04b5e6f486d0c1447775749a16f7e7dec91bac5c62ae864bf10f4a"
+    },
+    {
+      "path": "studies/d1z_subject_vm_layered_attribution_qualification_alq1f_v1/independent_assessment.py",
+      "sha256": "c041d110d7491303ad45dd72cb3f30f5332cc559010ca4e43313f6fae092d28b"
+    },
+    {
+      "path": "studies/d1z_subject_vm_layered_attribution_qualification_alq1f_v1/LOCAL_RUN_COMMANDS.md",
+      "sha256": "c8ce03c63c00ae4d73435f897e6d59e5b09d0c7ce2f31e5be128d9d8a0d106de"
+    },
+    {
+      "path": "tests/test_subject_vm_attr_lq1f_formal_confirmation.py",
+      "sha256": "8b57a76d5eaff57a5f6d47056b38aa00a1e5ac5f5b56741b89e75d7812c001f4"
+    },
+    {
+      "path": "docs/results/ATTR_LQ1_ACTION_MAPPING_LAYERED_ATTRIBUTION_DEVELOPMENT.md",
+      "sha256": "655324c23c4a5b50a5879a6db0971c0a7c90f3ac04d6f2f6ecb934abe2e943c7"
+    },
+    {
+      "path": "docs/迭代/v0.194_ATTR_LQ1F_最终Action映射分层归因正式确认.md",
+      "sha256": "53cb640ff9c4fd49fb713778b4aefacb818870d86c4deccceb8faecfa46ec374"
+    }
+  ],
+  "canonical_sha256": "ee5391e13017864468b3ee5d3e06416c35492f9b9d96bdb6e8cfd2f95ebab993"
+}
