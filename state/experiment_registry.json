@@ -1,7 +1,9 @@
 {
   "format_version": 1,
-  "active_experiment_id": "PRED-QC0",
-  "next_experiment_ids": [],
+  "active_experiment_id": "PRED-MS0",
+  "next_experiment_ids": [
+    "PRED-MS0"
+  ],
   "experiments": [
     {
       "id": "SG-55",
@@ -1748,6 +1750,58 @@
       "target_identity": "626539f5c71008511c5a7095d750d51388a383d4b73c3fceb61528177aede005",
       "preregistration_source": "bf875bd89e58528b01500dc15d4abb9518dc0176",
       "result_summary": "Fresh 71601..71604 4/4 supported; independent raw-only 4/4 all-gates. 64/64 intact age1 carries select older target; 64/64 paired no-exclusion selects just-committed self/source; carry-cut/owner-mismatch/expiry zero. Ordinary next-tick gap remains one real world transition and is not frozen-world cognition."
+    },
+    {
+      "id": "PRED-MS0",
+      "status": "DESIGN_IMPLEMENTED_NOT_RUN",
+      "evidence_class": "DEVELOPMENT",
+      "source_doc": "docs/迭代/v0.193_PRED_MS0_有界认知微步.md",
+      "purpose": "Qualify a minimal default-off bounded same-world-tick scheduler over existing Shared Recall + Subject Graph owners, with explicit compute overhead and no repeated external-feedback learning writes.",
+      "stop_conditions": [
+        "Stop if implementation requires planner/Q/value/new memory/world-model/topology owners.",
+        "Stop if internal steps advance world tick or commit Action/ObjectiveEvent/world mutation.",
+        "Stop if internal steps repeat eligibility/plasticity writes from the same external feedback.",
+        "Stop if previous recalled event cannot be excluded or default-off changes legacy routes.",
+        "Do not infer open-ended deep reasoning/planning/value from bounded cycle support."
+      ],
+      "support_conditions": [
+        "QE0 emitted request is consumed within the same Simulation tick and selects frozen target memory before policy Action sampling.",
+        "Simulation tick/world state remain unchanged across internal activation(s); activation count increases exactly by executed microsteps.",
+        "Internal activation has no eligibility usage or feedback plasticity write; only final activation remains pending for ordinary commit.",
+        "No-request stops early; budget is bounded; budget-exhausted final request remains QC0-carry compatible.",
+        "Compute overhead is reported observationally and independent assessor reproduces gates."
+      ],
+      "discriminates_explanations": [
+        "HYP-PREDMS0-A-EXPOSURE",
+        "HYP-PREDMS0-B-OWNER",
+        "HYP-PREDMS0-C-VALUE",
+        "HYP-PREDMS0-D-COST",
+        "HYP-PREDMS0-E-IDENTIFIABILITY"
+      ],
+      "new_mechanism": true,
+      "mechanism_scope": "bounded scheduler over existing Shared Recall + Subject Graph; no new memory/planner",
+      "mechanism_admission": {
+        "mechanism_kind": "scheduler-route",
+        "unexplained_observation_evidence_ids": [
+          "EVID-PRED-QE0-DEVELOPMENT",
+          "EVID-PRED-QC0-DEVELOPMENT",
+          "EVID-PRED-MS0-OWNER-AUDIT"
+        ],
+        "existing_mechanisms_inadequate_reason": "QE0 can emit a next request and QC0 can consume it only after a world tick. A same-world-tick consumer is absent. User explicitly prioritizes direct low-cost implementation over a potentially more expensive cognitive-timescale sufficiency audit."
+      },
+      "evidence_ids": [
+        "EVID-PRED-MS0-OWNER-AUDIT",
+        "EVID-PRED-MS0-IMPLEMENTATION"
+      ],
+      "stop_first_enforced": true,
+      "formal_evidence": false,
+      "resource_policy": {
+        "parallel_workers_required": true,
+        "required_worker_flags": [
+          "--max-workers"
+        ]
+      },
+      "runbook": "studies/d1z_subject_vm_prediction_bounded_cognitive_microstep_pms0_v1/LOCAL_RUN_COMMANDS.md"
     }
   ]
 }

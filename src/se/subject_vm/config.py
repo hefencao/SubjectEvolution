@@ -72,6 +72,8 @@ SUBJECT_VM_RECALL_REQUEST_CARRY_DISABLED_SCHEMA = "disabled"
 SUBJECT_VM_RECALL_REQUEST_CARRY_NEXT_ACTIVATION_SCHEMA = (
     "owner-matched-next-activation-recall-request-carry-v1"
 )
+SUBJECT_VM_COGNITIVE_MICROSTEP_DISABLED_SCHEMA = "disabled"
+SUBJECT_VM_COGNITIVE_MICROSTEP_SCHEMA = "bounded-shared-recall-subject-graph-cycle-v1"
 SUBJECT_VM_RECALL_STRUCTURE_EVOLUTION_DISABLED_SCHEMA = "disabled"
 SUBJECT_VM_RECALL_STRUCTURE_EVOLUTION_SCHEMA = "bounded-heritable-recall-structure-v1"
 SUBJECT_VM_RECALL_STRUCTURE_COST_DISABLED_SCHEMA = "disabled"
@@ -478,6 +480,16 @@ class SubjectVMRecallRequestCarryConfig:
 
 
 @dataclass(frozen=True)
+class SubjectVMCognitiveMicrostepConfig:
+    """Default-off bounded internal recall/graph cycle within one world tick."""
+
+    schema: str = SUBJECT_VM_COGNITIVE_MICROSTEP_DISABLED_SCHEMA
+    enabled: bool = False
+    max_microsteps: int = 0
+    exclude_previous_recalled_event: bool = False
+
+
+@dataclass(frozen=True)
 class SubjectVMThoughtEventRecallConfig:
     """T3 single-path read of one already-committed prior ThoughtEvent.
 
@@ -499,6 +511,7 @@ class SubjectVMThoughtEventRecallConfig:
     ingress_per_path_cost_units: int = 0
     request_emission: SubjectVMRecallRequestEmissionConfig = SubjectVMRecallRequestEmissionConfig()
     request_carry: SubjectVMRecallRequestCarryConfig = SubjectVMRecallRequestCarryConfig()
+    cognitive_microstep: SubjectVMCognitiveMicrostepConfig = SubjectVMCognitiveMicrostepConfig()
     structure_evolution: SubjectVMRecallStructureEvolutionConfig = SubjectVMRecallStructureEvolutionConfig()
 
 
@@ -1449,6 +1462,23 @@ def _load_recall_request_carry_config(raw: Any) -> SubjectVMRecallRequestCarryCo
     )
 
 
+def _load_cognitive_microstep_config(raw: Any) -> SubjectVMCognitiveMicrostepConfig:
+    if raw is None:
+        return SubjectVMCognitiveMicrostepConfig()
+    if not isinstance(raw, Mapping):
+        raise ValueError("subject_vm.thought_event.recall.cognitive_microstep must be an object")
+    allowed = {"schema", "enabled", "max_microsteps", "exclude_previous_recalled_event"}
+    unknown = sorted(set(raw) - allowed)
+    if unknown:
+        raise ValueError(f"unknown subject_vm.thought_event.recall.cognitive_microstep fields: {unknown}")
+    return SubjectVMCognitiveMicrostepConfig(
+        schema=str(raw.get("schema", SUBJECT_VM_COGNITIVE_MICROSTEP_DISABLED_SCHEMA)),
+        enabled=bool(raw.get("enabled", False)),
+        max_microsteps=int(raw.get("max_microsteps", 0)),
+        exclude_previous_recalled_event=bool(raw.get("exclude_previous_recalled_event", False)),
+    )
+
+
 def _load_thought_event_recall_config(raw: Any) -> SubjectVMThoughtEventRecallConfig:
     if raw is None:
         return SubjectVMThoughtEventRecallConfig()
@@ -1467,6 +1497,7 @@ def _load_thought_event_recall_config(raw: Any) -> SubjectVMThoughtEventRecallCo
         "ingress_per_path_cost_units",
         "request_emission",
         "request_carry",
+        "cognitive_microstep",
         "structure_evolution",
     }
     unknown = sorted(set(raw) - allowed)
@@ -1485,6 +1516,7 @@ def _load_thought_event_recall_config(raw: Any) -> SubjectVMThoughtEventRecallCo
         ingress_per_path_cost_units=int(raw.get("ingress_per_path_cost_units", 0)),
         request_emission=_load_recall_request_emission_config(raw.get("request_emission")),
         request_carry=_load_recall_request_carry_config(raw.get("request_carry")),
+        cognitive_microstep=_load_cognitive_microstep_config(raw.get("cognitive_microstep")),
         structure_evolution=_load_recall_structure_evolution_config(raw.get("structure_evolution")),
     )
 
@@ -2270,6 +2302,26 @@ def _validate_recall_request_carry(
         raise ValueError("next-activation recall request carry requires source-event exclusion")
 
 
+def _validate_disabled_cognitive_microstep(cfg: SubjectVMCognitiveMicrostepConfig) -> None:
+    if cfg != SubjectVMCognitiveMicrostepConfig():
+        raise ValueError("inactive subject_vm cognitive microstep requires exact disabled defaults")
+
+
+def _validate_cognitive_microstep(
+    cfg: SubjectVMCognitiveMicrostepConfig, *, recall: SubjectVMThoughtEventRecallConfig
+) -> None:
+    if cfg.schema != SUBJECT_VM_COGNITIVE_MICROSTEP_SCHEMA or not cfg.enabled:
+        raise ValueError("enabled subject_vm cognitive microstep requires approved bounded schema")
+    if not recall.request_emission.enabled:
+        raise ValueError("cognitive microstep requires graph-token recall request emission")
+    if recall.schema != SUBJECT_VM_THOUGHT_EVENT_RECALL_LATENT_TOKEN_QUERY_MULTI_INGRESS_SCHEMA:
+        raise ValueError("cognitive microstep requires latent-token Shared Recall schema")
+    if not 1 <= int(cfg.max_microsteps) <= 4:
+        raise ValueError("cognitive microstep max_microsteps must be in [1, 4]")
+    if not bool(cfg.exclude_previous_recalled_event):
+        raise ValueError("cognitive microstep requires previous-recalled-event exclusion")
+
+
 def _validate_thought_event_recall(
     cfg: SubjectVMThoughtEventRecallConfig,
     *,
@@ -2324,6 +2376,10 @@ def _validate_thought_event_recall(
         _validate_recall_request_carry(cfg.request_carry, recall=cfg)
     else:
         _validate_disabled_recall_request_carry(cfg.request_carry)
+    if cfg.cognitive_microstep.enabled:
+        _validate_cognitive_microstep(cfg.cognitive_microstep, recall=cfg)
+    else:
+        _validate_disabled_cognitive_microstep(cfg.cognitive_microstep)
     if thought_event.max_parent_count < 1:
         raise ValueError("thought_event recall requires parent DAG capacity")
     if trace.token_width <= 0:
@@ -3522,6 +3578,20 @@ def _disabled_recall_request_carry_payload(value: Any) -> bool:
     )
 
 
+def _disabled_cognitive_microstep_payload(value: Any) -> bool:
+    if value is None:
+        return True
+    if not isinstance(value, Mapping):
+        return False
+    return (
+        value.get("schema", SUBJECT_VM_COGNITIVE_MICROSTEP_DISABLED_SCHEMA)
+        == SUBJECT_VM_COGNITIVE_MICROSTEP_DISABLED_SCHEMA
+        and value.get("enabled") is False
+        and int(value.get("max_microsteps", 0)) == 0
+        and value.get("exclude_previous_recalled_event") is False
+    )
+
+
 def _disabled_thought_event_recall_payload(value: Any) -> bool:
     if value is None:
         return True
@@ -3540,6 +3610,7 @@ def _disabled_thought_event_recall_payload(value: Any) -> bool:
         and int(value.get("ingress_per_path_cost_units", 0)) == 0
         and _disabled_recall_request_emission_payload(value.get("request_emission"))
         and _disabled_recall_request_carry_payload(value.get("request_carry"))
+        and _disabled_cognitive_microstep_payload(value.get("cognitive_microstep"))
         and _disabled_recall_structure_evolution_payload(value.get("structure_evolution"))
     )
 
@@ -3912,6 +3983,10 @@ def strip_disabled_subject_vm_section(payload: dict[str, Any]) -> dict[str, Any]
                 recall_section.get("request_carry")
             ):
                 recall_section.pop("request_carry", None)
+            if isinstance(recall_section, dict) and _disabled_cognitive_microstep_payload(
+                recall_section.get("cognitive_microstep")
+            ):
+                recall_section.pop("cognitive_microstep", None)
             if _disabled_thought_event_recall_payload(recall_section):
                 thought_event_section.pop("recall", None)
     if isinstance(section, dict) and _disabled_thought_event_payload(
@@ -4103,6 +4178,8 @@ __all__ = [
     "SUBJECT_VM_RECALL_REQUEST_EMISSION_GRAPH_TOKEN_SCHEMA",
     "SUBJECT_VM_RECALL_REQUEST_CARRY_DISABLED_SCHEMA",
     "SUBJECT_VM_RECALL_REQUEST_CARRY_NEXT_ACTIVATION_SCHEMA",
+    "SUBJECT_VM_COGNITIVE_MICROSTEP_DISABLED_SCHEMA",
+    "SUBJECT_VM_COGNITIVE_MICROSTEP_SCHEMA",
     "SUBJECT_VM_RECALL_STRUCTURE_EVOLUTION_DISABLED_SCHEMA",
     "SUBJECT_VM_RECALL_STRUCTURE_EVOLUTION_SCHEMA",
     "SUBJECT_VM_RECALL_STRUCTURE_COST_DISABLED_SCHEMA",
@@ -4150,6 +4227,7 @@ __all__ = [
     "SubjectVMThoughtEventRecallConfig",
     "SubjectVMRecallRequestEmissionConfig",
     "SubjectVMRecallRequestCarryConfig",
+    "SubjectVMCognitiveMicrostepConfig",
     "SubjectVMRecallStructureEvolutionConfig",
     "SubjectVMRecallStructureCostConfig",
     "SubjectVMRecallPhysicalCostConfig",

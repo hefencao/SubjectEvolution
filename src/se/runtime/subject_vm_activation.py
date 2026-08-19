@@ -2,12 +2,13 @@
 from __future__ import annotations
 
 from typing import TYPE_CHECKING
+import time
 
 import numpy as np
 
 from ..backend import backend_from_array
 from ..policy import Action, PolicyDecision
-from ..subject_vm import SubjectVMRuntime, build_objective_input_ports
+from ..subject_vm import SubjectVMRuntime, SubjectVMThoughtEventRecallRequest, build_objective_input_ports
 
 if TYPE_CHECKING:
     from ..information import InformationObservation
@@ -74,21 +75,97 @@ def subject_vm_action_potentials(
         subject_ids=simulation.entities.primary_subject_id,
         tick=int(simulation.tick),
     )
+    contribution_rows = simulation._subject_vm_activation_contribution_rows(active)
+    knowledge_observation = (
+        simulation.knowledge.observation
+        if int(runtime.cfg.feedback_ingress.knowledge_response_slots) > 0
+        else None
+    )
+    thought_event_cfg = getattr(runtime.cfg, "thought_event", None)
+    recall_cfg = getattr(thought_event_cfg, "recall", None)
+    micro_cfg = getattr(recall_cfg, "cognitive_microstep", None)
+    started = time.perf_counter()
     result = runtime.activate(
         rows=active,
         input_values=inputs,
         tick=simulation.tick,
         output_width=len(Action),
-        contribution_trace_rows=(
-            simulation._subject_vm_activation_contribution_rows(active)
-        ),
-        knowledge_response_observation=(
-            simulation.knowledge.observation
-            if int(runtime.cfg.feedback_ingress.knowledge_response_slots) > 0
-            else None
-        ),
+        contribution_trace_rows=contribution_rows,
+        knowledge_response_observation=knowledge_observation,
         thought_event_recall_request=carried_recall_request,
     )
+    executed_microsteps = 0
+    selected_rows_by_step: list[int] = []
+    requested_rows_by_step: list[int] = []
+    stopped_no_request = False
+    budget_exhausted = False
+    if micro_cfg is not None and bool(micro_cfg.enabled):
+        for step_index in range(int(micro_cfg.max_microsteps)):
+            request = result.emitted_recall_request
+            if request is None:
+                stopped_no_request = True
+                break
+            normalized = request.normalized(
+                row_count=int(np.asarray(active).size),
+                token_width=int(runtime.cfg.trace.token_width),
+            )
+            requested_count = int(np.count_nonzero(normalized.requested))
+            if requested_count == 0:
+                stopped_no_request = True
+                break
+            requested_rows_by_step.append(requested_count)
+            excluded = np.asarray(normalized.excluded_event_ids, dtype=np.uint64).copy()
+            if bool(micro_cfg.exclude_previous_recalled_event):
+                previous = runtime.last_thought_event_recall_selection
+                if previous is not None:
+                    selected = np.asarray(previous.selected, dtype=bool)
+                    previous_ids = np.asarray(previous.event_ids, dtype=np.uint64)
+                    excluded[selected] = previous_ids[selected]
+            request = SubjectVMThoughtEventRecallRequest(
+                query_schema=normalized.query_schema,
+                request_source=f"{normalized.request_source}:microstep-{step_index + 1}",
+                requested=normalized.requested.copy(),
+                query_tokens=normalized.query_tokens.copy(),
+                query_coordinate_mask=normalized.query_coordinate_mask.copy(),
+                excluded_event_ids=excluded,
+            ).normalized(
+                row_count=int(np.asarray(active).size),
+                token_width=int(runtime.cfg.trace.token_width),
+            )
+            runtime.discard_pending_activation_metadata()
+            result = runtime.activate(
+                rows=active,
+                input_values=inputs,
+                tick=simulation.tick,
+                output_width=len(Action),
+                contribution_trace_rows=contribution_rows,
+                knowledge_response_observation=knowledge_observation,
+                thought_event_recall_request=request,
+                internal_microstep=True,
+            )
+            executed_microsteps += 1
+            selection = runtime.last_thought_event_recall_selection
+            selected_rows_by_step.append(
+                0 if selection is None else int(np.count_nonzero(selection.selected))
+            )
+        else:
+            final_request = result.emitted_recall_request
+            if final_request is not None:
+                normalized_final = final_request.normalized(
+                    row_count=int(np.asarray(active).size),
+                    token_width=int(runtime.cfg.trace.token_width),
+                )
+                budget_exhausted = bool(np.any(normalized_final.requested))
+    runtime.last_cognitive_microstep_trace = {
+        "tick": int(simulation.tick),
+        "enabled": bool(micro_cfg is not None and micro_cfg.enabled),
+        "executed_microsteps": int(executed_microsteps),
+        "requested_rows_by_step": tuple(requested_rows_by_step),
+        "selected_rows_by_step": tuple(selected_rows_by_step),
+        "stopped_no_request": bool(stopped_no_request),
+        "budget_exhausted": bool(budget_exhausted),
+        "wall_seconds": float(time.perf_counter() - started),
+    }
     simulation._stage_subject_vm_activation_contribution_trace(
         result.contribution_trace
     )

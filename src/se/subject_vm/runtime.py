@@ -400,6 +400,7 @@ class SubjectVMRuntime:
         self.last_thought_event_recall_selection: SubjectVMThoughtEventRecallSelectionBatch | None = None
         self.last_emitted_thought_event_recall_request: SubjectVMThoughtEventRecallRequest | None = None
         self.last_consumed_carried_recall_request: SubjectVMThoughtEventRecallRequest | None = None
+        self.last_cognitive_microstep_trace: dict[str, object] | None = None
         self.last_topology_physical_cost_batch: SubjectVMTopologyPhysicalCostBatch | None = None
         self.last_feedback_physical_cost_batch: SubjectVMFeedbackPhysicalCostBatch | None = None
         self.last_feedback_plasticity_batch: SubjectVMFeedbackPlasticityBatch | None = None
@@ -1005,6 +1006,7 @@ class SubjectVMRuntime:
         contribution_trace_rows: np.ndarray | None = None,
         knowledge_response_observation: object | None = None,
         thought_event_recall_request: SubjectVMThoughtEventRecallRequest | None = None,
+        internal_microstep: bool = False,
     ) -> SubjectVMActivationResult:
         if not self.activation_enabled or self.storage is None:
             raise RuntimeError("subject_vm activation is not enabled")
@@ -1021,7 +1023,7 @@ class SubjectVMRuntime:
             or self._pending_policy_causal_trace is not None
         ):
             raise RuntimeError("subject_vm prior activation metadata was not committed")
-        if self.live_write_ledger is not None:
+        if not internal_microstep and self.live_write_ledger is not None:
             normalized_rows = np.asarray(rows, dtype=np.int32)
             self.live_write_ledger.rollback_due(
                 self.storage, rows=normalized_rows, tick=int(tick)
@@ -1228,7 +1230,7 @@ class SubjectVMRuntime:
                     )
 
             physical_cfg = phenotype_cost_cfg.physical_coupling
-            if physical_cfg.enabled:
+            if physical_cfg.enabled and not internal_microstep:
                 self.last_recall_physical_cost_batch = build_recall_physical_cost_batch(
                     tick=int(tick),
                     rows=normalized_recall_rows,
@@ -1239,7 +1241,7 @@ class SubjectVMRuntime:
                     ingress_cost_units=recall_ingress_units,
                 )
 
-        if self.cfg.topology_evolution.enabled:
+        if self.cfg.topology_evolution.enabled and not internal_microstep:
             self.last_topology_physical_cost_batch = build_topology_physical_cost_batch(
                 self.storage, rows=np.asarray(rows, dtype=np.int32), tick=int(tick)
             )
@@ -1285,11 +1287,22 @@ class SubjectVMRuntime:
                 prediction_error=self.prediction_owner,
                 recalled_prediction_evidence=recalled_prediction_evidence,
             )
-            self.last_feedback_physical_cost_batch = build_feedback_physical_cost_batch(
+            feedback_cost_batch = build_feedback_physical_cost_batch(
                 self.storage, rows=normalized_feedback_rows, tick=int(tick)
             )
+            if internal_microstep:
+                feedback_cost_batch = SubjectVMFeedbackPhysicalCostBatch(
+                    tick=int(tick),
+                    rows=feedback_cost_batch.rows.copy(),
+                    active_path_count=feedback_cost_batch.active_path_count.copy(),
+                    counted_cost_units=np.zeros_like(feedback_cost_batch.counted_cost_units),
+                    energy_cost=np.zeros_like(feedback_cost_batch.energy_cost),
+                )
+                self.last_feedback_physical_cost_batch = None
+            else:
+                self.last_feedback_physical_cost_batch = feedback_cost_batch
             self.feedback_ingress_accounting.record_activation(
-                feedback_selection, self.last_feedback_physical_cost_batch
+                feedback_selection, feedback_cost_batch
             )
 
         result = execute_activation(
@@ -1331,6 +1344,7 @@ class SubjectVMRuntime:
                 if feedback_selection is None
                 else feedback_selection.recalled_prediction_error_event_ticks
             ),
+            enable_learning_writes=not internal_microstep,
         )
         self.activation_accounting.record(result)
         self.last_emitted_thought_event_recall_request = result.emitted_recall_request
@@ -1517,6 +1531,17 @@ class SubjectVMRuntime:
         self._pending_thought_event_address_keys = None
         self._pending_target_candidates = None
         self._pending_thought_event_recall = None
+
+    def discard_pending_activation_metadata(self) -> None:
+        """Discard one transient activation before a bounded internal microstep.
+
+        This is not an ObjectiveEvent/ThoughtEvent commit.  It clears only
+        metadata that would otherwise make a second same-tick activation
+        illegal; graph node state produced by the activation is intentionally
+        retained as the cognitive state carried into the next internal step.
+        """
+        self.discard_pending_thought_tokens()
+        self._pending_policy_causal_trace = None
 
     def neutralize_recall_structure(self, rows: np.ndarray | None = None) -> dict[str, int]:
         if self.storage is None:
