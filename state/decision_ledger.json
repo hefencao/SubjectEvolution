@@ -1179,6 +1179,15 @@
         "EVID-PRED-IT0-INDEPENDENT-ASSESSMENT-V2",
         "EVID-PRED-IT0-722-SUPERSEDED-COMPATIBILITY"
       ]
+    },
+    {
+      "id": "DEC-ATTR-IE0-ADMISSION",
+      "status": "ACTIVE",
+      "decision": "Admit ATTR-IE0 as the minimal existing-owner route: split internal eligibility marking from feedback-plasticity learned writes. Do not add a DAG credit walker, new attribution network, selected-locus production selector, synthetic ObjectiveEvent, reward/Q/planner, or second memory. Formal evidence remains unauthorized until diagnostic stability and target freeze.",
+      "evidence_ids": [
+        "EVID-ATTR-IE0-OWNER-AUDIT",
+        "EVID-ATTR-IE0-IMPLEMENTATION"
+      ]
     }
   ]
 }

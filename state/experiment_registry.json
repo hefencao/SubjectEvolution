@@ -1,7 +1,9 @@
 {
   "format_version": 1,
-  "active_experiment_id": "PRED-IT0",
-  "next_experiment_ids": [],
+  "active_experiment_id": "ATTR-IE0",
+  "next_experiment_ids": [
+    "ATTR-IE0"
+  ],
   "experiments": [
     {
       "id": "SG-55",
@@ -1955,6 +1957,59 @@
         72403,
         72404
       ]
+    },
+    {
+      "id": "ATTR-IE0",
+      "status": "DESIGN_IMPLEMENTED_NOT_RUN",
+      "evidence_class": "DEVELOPMENT",
+      "source_doc": "docs/迭代/v0.193_ATTR_IE0_内部认知eligibility参与.md",
+      "purpose": "Test whether deeper internal microstep activations can enter the already-qualified SG-38/SG-44 distributed local-eligibility -> delayed-feedback credit substrate without repeating feedback-plasticity learned writes.",
+      "stop_conditions": [
+        "Stop if participation requires a new attribution network, event selector, reward/value/Q/planner, second memory, synthetic ObjectiveEvent, or topology owner.",
+        "Stop if internal eligibility marking cannot be separated from feedback-plasticity learned writes without changing legacy ordinary activation behavior.",
+        "Stop if internal feedback plasticity/learned delta is nonzero before delayed feedback.",
+        "Stop if the internal-eligibility cut also removes the earlier ordinary eligibility contribution."
+      ],
+      "support_conditions": [
+        "Internal microstep marks/advances local eligibility while feedback plasticity and learned delta remain zero during the microstep.",
+        "Earlier ordinary eligibility remains in intact and cut; deeper internal eligibility exists only intact.",
+        "One later delayed feedback update writes earlier target in both arms and deeper target only intact.",
+        "Independent raw-only assessor reproduces the frozen gates after preregistration."
+      ],
+      "protocol": {
+        "owner": "existing Subject Graph local eligibility + delayed feedback plasticity",
+        "ordinary_permissions": "eligibility on; feedback plasticity on",
+        "internal_permissions": "eligibility on; feedback plasticity off",
+        "depths": "at least two distinct cognition-depth edge targets",
+        "control": "internal-eligibility cut only; no selector/historical exact-write rescue",
+        "formal_execution": "requires frozen target and explicit --max-workers"
+      },
+      "interpretation": "Bounded eligibility-participation wiring only; not arbitrary-depth correct attribution, learned microstep use, value/planning, or robbery-behavior qualification.",
+      "discriminates_explanations": [
+        "HYP-ATTRIE0-A-EXPOSURE",
+        "HYP-ATTRIE0-B-OWNER",
+        "HYP-ATTRIE0-C-VALUE",
+        "HYP-ATTRIE0-D-SELECTION",
+        "HYP-ATTRIE0-E-IDENTIFIABILITY"
+      ],
+      "new_mechanism": true,
+      "mechanism_scope": "permission split over existing eligibility and feedback-plasticity owners",
+      "mechanism_admission": {
+        "mechanism_kind": "credit-route",
+        "unexplained_observation_evidence_ids": [
+          "EVID-PRED-IT0-DEVELOPMENT-V2",
+          "EVID-SG44-FORMAL",
+          "EVID-ATTR-TRACE-01",
+          "EVID-ATTR-IE0-OWNER-AUDIT"
+        ],
+        "existing_mechanisms_inadequate_reason": "IT0 preserves deeper internal cognition in the ThoughtEvent DAG, but MS0 internal execution disables local eligibility together with feedback plasticity, so later cognition depths cannot enter the existing distributed delayed-feedback credit substrate."
+      },
+      "evidence_ids": [
+        "EVID-ATTR-IE0-OWNER-AUDIT",
+        "EVID-ATTR-IE0-IMPLEMENTATION"
+      ],
+      "stop_first_enforced": true,
+      "formal_evidence": false
     }
   ]
 }

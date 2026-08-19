@@ -187,8 +187,20 @@ def execute_activation(
     recalled_prediction_error_event_ids: np.ndarray | None = None,
     recalled_prediction_error_event_ticks: np.ndarray | None = None,
     enable_learning_writes: bool = True,
+    enable_eligibility_writes: bool | None = None,
+    enable_feedback_plasticity_writes: bool | None = None,
 ) -> SubjectVMActivationResult:
     """Execute bounded activation and optional graph-defined token readout."""
+    eligibility_writes = (
+        bool(enable_learning_writes)
+        if enable_eligibility_writes is None
+        else bool(enable_eligibility_writes)
+    )
+    feedback_plasticity_writes = (
+        bool(enable_learning_writes)
+        if enable_feedback_plasticity_writes is None
+        else bool(enable_feedback_plasticity_writes)
+    )
     normalized_rows = storage._rows(rows)
     inputs = np.asarray(input_values, dtype=np.float32)
     if inputs.ndim != 2 or inputs.shape[0] != normalized_rows.size:
@@ -295,47 +307,47 @@ def execute_activation(
     storage.validate_internal()
     eligibility_usage = (
         advance_local_eligibility(storage, rows=normalized_rows, tick=int(tick))
-        if enable_learning_writes
+        if eligibility_writes
         else None
     )
     prior_node_eligibility = (
         storage.node_eligibility_value[normalized_rows].copy()
-        if enable_learning_writes and storage.cfg.feedback_plasticity.enabled
+        if feedback_plasticity_writes and storage.cfg.feedback_plasticity.enabled
         else None
     )
     prior_node_eligibility_fast = (
         storage.node_eligibility_fast_value[normalized_rows].copy()
-        if enable_learning_writes and storage.cfg.feedback_plasticity.enabled
+        if feedback_plasticity_writes and storage.cfg.feedback_plasticity.enabled
         else None
     )
     prior_node_policy_eligibility = (
         storage.node_policy_eligibility_value[normalized_rows].copy()
-        if enable_learning_writes and storage.cfg.feedback_plasticity.enabled
+        if feedback_plasticity_writes and storage.cfg.feedback_plasticity.enabled
         else None
     )
     prior_node_policy_eligibility_fast = (
         storage.node_policy_eligibility_fast_value[normalized_rows].copy()
-        if enable_learning_writes and storage.cfg.feedback_plasticity.enabled
+        if feedback_plasticity_writes and storage.cfg.feedback_plasticity.enabled
         else None
     )
     prior_edge_policy_eligibility = (
         storage.edge_policy_eligibility_value[normalized_rows].copy()
-        if enable_learning_writes and storage.cfg.feedback_plasticity.enabled
+        if feedback_plasticity_writes and storage.cfg.feedback_plasticity.enabled
         else None
     )
     prior_edge_policy_eligibility_fast = (
         storage.edge_policy_eligibility_fast_value[normalized_rows].copy()
-        if enable_learning_writes and storage.cfg.feedback_plasticity.enabled
+        if feedback_plasticity_writes and storage.cfg.feedback_plasticity.enabled
         else None
     )
     prior_edge_eligibility = (
         storage.eligibility_value[normalized_rows].copy()
-        if enable_learning_writes and storage.cfg.feedback_plasticity.enabled
+        if feedback_plasticity_writes and storage.cfg.feedback_plasticity.enabled
         else None
     )
     prior_edge_eligibility_fast = (
         storage.eligibility_fast_value[normalized_rows].copy()
-        if enable_learning_writes and storage.cfg.feedback_plasticity.enabled
+        if feedback_plasticity_writes and storage.cfg.feedback_plasticity.enabled
         else None
     )
     target_candidates = (
@@ -566,7 +578,7 @@ def execute_activation(
                                     ),
                                 }
                             )
-                        if enable_learning_writes and mark_edge_eligibility(
+                        if eligibility_writes and mark_edge_eligibility(
                             storage,
                             row=row,
                             edge=edge,
@@ -645,7 +657,7 @@ def execute_activation(
                         }
                     )
                 executed_nodes += 1
-                if enable_learning_writes and mark_node_eligibility(
+                if eligibility_writes and mark_node_eligibility(
                     storage, row=row, node=node, local_activity=float(current[node])
                 ):
                     assert eligibility_usage is not None
@@ -737,7 +749,7 @@ def execute_activation(
             )
 
     feedback_plasticity = None
-    if enable_learning_writes and storage.cfg.feedback_plasticity.enabled:
+    if feedback_plasticity_writes and storage.cfg.feedback_plasticity.enabled:
         assert prior_node_eligibility is not None
         assert prior_edge_eligibility is not None
         feedback_plasticity = apply_distributed_feedback_plasticity(
