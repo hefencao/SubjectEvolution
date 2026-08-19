@@ -1,7 +1,7 @@
 {
   "format_version": 1,
   "project": "SubjectEvolution",
-  "state_epoch_source_head": "6c247d78faa1cccada46a77755567b9b01762169",
+  "state_epoch_source_head": "650c9b8835b35a5cccc8e2749e535f7427e2b376",
   "authority_order": [
     "state/governance_manifest.json",
     "state/capability_registry.json",
@@ -27,16 +27,16 @@
     "state/decision_ledger.json",
     "state/evidence_ledger.json"
   ],
-  "active_research_line": "ATTR-LQ1-LAYERED-ACTION-MAPPING-QUALIFICATION",
+  "active_research_line": "ATTR-LQ1F-FORMAL-CONFIRMATION",
   "active_task": {
-    "id": "ATTR-LQ1",
-    "type": "DEVELOPMENT_STUDY",
-    "status": "TARGET_FROZEN_READY_LOCAL_RUN",
-    "purpose": "BM0 source-first review identifies LQ0 residual as over-strong finite paired-effect reweight, not learned-credit→Action mapping failure. LQ1 target f5f067dcdc3d… is frozen on fresh 73701..73708; preserve per-world physical causality/controls and gate cross-world reweight on final Action learned margin."
+    "id": "ATTR-LQ1F",
+    "type": "FORMAL_STUDY",
+    "status": "TARGET_FROZEN_READY_LOCAL_FORMAL",
+    "purpose": "LQ1 development is frozen supported 7/8 with 73702 retained as failure. Replacement formal target ee5391e13017… fixes fresh 73801..73808, unchanged scientific gates, and a no-resume fresh-root execution contract."
   },
-  "active_experiment_id": "ATTR-LQ1",
+  "active_experiment_id": "ATTR-LQ1F",
   "next_experiment_ids": [
-    "ATTR-LQ1"
+    "ATTR-LQ1F"
   ],
   "hard_blocks": [
     "TOPO-T0"
@@ -106,6 +106,7 @@
     "DEC-STATE-FIRST-GOVERNANCE",
     "DEC-FAILURE-COMPETITION",
     "DEC-ATTR-BM0-ROOT-CAUSE",
-    "DEC-ATTR-LQ1-TARGET-FREEZE"
+    "DEC-ATTR-LQ1-DEVELOPMENT-SUPPORTED",
+    "DEC-ATTR-LQ1F-TARGET-REFREEZE"
   ]
 }

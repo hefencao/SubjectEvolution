@@ -1315,14 +1315,55 @@
     },
     {
       "id": "DEC-ATTR-LQ1-TARGET-FREEZE",
-      "status": "CONFIRMED_TARGET_FROZEN_NOT_RUN",
+      "status": "SUPERSEDED_BY_DEVELOPMENT_RESULT",
       "decision": "Admit and freeze new ATTR-LQ1 target f5f067dcdc3ddbe76cd50b97abb1b25ac738922d0e0f71ce2143a9e40d7036c8. Preserve LQ0 per-world combined/paired/control gates, replace only the new-study cross-world finite Bernoulli effect-magnitude ranking with direct final sampled-policy learned logit-margin reweight; run only fresh 73701..73708 and require >=7/8.",
       "evidence_ids": [
         "EVID-ATTR-BM0-ACTION-MAPPING",
         "EVID-ATTR-LQ1-TARGET-FREEZE"
       ],
       "next_experiment_ids": [
-        "ATTR-LQ1"
+        "ATTR-LQ1F"
+      ],
+      "superseded_reason": "Fresh 73701..73708 development has completed 7/8 supported and moved to independent formal confirmation."
+    },
+    {
+      "id": "DEC-ATTR-LQ1-DEVELOPMENT-SUPPORTED",
+      "status": "ACTIVE",
+      "decision": "Freeze ATTR-LQ1 development as SUPPORTED 7/8 under target f5f067dc…; preserve 73702 as a real nonqualified weak-credit source. Do not lower the inherited 0.25 cell floor or alter paired/mapping gates. Require fresh formal confirmation with the same >=7/8 aggregation.",
+      "evidence_ids": [
+        "EVID-ATTR-LQ1-DEVELOPMENT",
+        "EVID-ATTR-LQ1-INDEPENDENT"
+      ],
+      "next_experiment_ids": [
+        "ATTR-LQ1F"
+      ]
+    },
+    {
+      "id": "DEC-ATTR-LQ1F-TARGET-FREEZE",
+      "status": "SUPERSEDED_PRE_RUN_RUNNER_INTEGRITY_FIX",
+      "decision": "Initial ATTR-LQ1F formal target 795bc534882758ff08d27c842085b013f9246ba1db2f5ec5ba551ed63ab4b84c was frozen but not run.",
+      "evidence_ids": [
+        "EVID-ATTR-LQ1-DEVELOPMENT",
+        "EVID-ATTR-LQ1-INDEPENDENT",
+        "EVID-ATTR-LQ1F-TARGET-FREEZE"
+      ],
+      "next_experiment_ids": [
+        "ATTR-LQ1F"
+      ],
+      "superseded_reason": "Pre-run source review found implicit partial-resume behavior in run_formal.py contradicting the frozen fresh-panel runbook. Fix only execution integrity, then re-freeze before any 738xx."
+    },
+    {
+      "id": "DEC-ATTR-LQ1F-TARGET-REFREEZE",
+      "status": "CONFIRMED_TARGET_FROZEN_NOT_RUN",
+      "decision": "Freeze replacement ATTR-LQ1F formal target ee5391e13017864468b3ee5d3e06416c35492f9b9d96bdb6e8cfd2f95ebab993. Fresh 73801..73808, 96 episodes, 24 paired draws, 0.25 cell floor, all LQ1 controls/mapping gates and >=7/8 aggregation remain unchanged; runner rejects non-empty output roots and no 738xx ran before re-freeze.",
+      "evidence_ids": [
+        "EVID-ATTR-LQ1-DEVELOPMENT",
+        "EVID-ATTR-LQ1-INDEPENDENT",
+        "EVID-ATTR-LQ1F-TARGET-FREEZE",
+        "EVID-ATTR-LQ1F-TARGET-REFREEZE"
+      ],
+      "next_experiment_ids": [
+        "ATTR-LQ1F"
       ]
     }
   ]

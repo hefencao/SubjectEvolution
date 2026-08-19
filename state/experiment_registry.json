@@ -1,8 +1,8 @@
 {
   "format_version": 1,
-  "active_experiment_id": "ATTR-LQ1",
+  "active_experiment_id": "ATTR-LQ1F",
   "next_experiment_ids": [
-    "ATTR-LQ1"
+    "ATTR-LQ1F"
   ],
   "experiments": [
     {
@@ -2335,7 +2335,7 @@
     },
     {
       "id": "ATTR-LQ1",
-      "status": "TARGET_FROZEN_READY_LOCAL_RUN",
+      "status": "COMPLETE_DEVELOPMENT_SUPPORTED_FORMAL_CONFIRMATION_PENDING",
       "evidence_class": "DEVELOPMENT",
       "source_doc": "docs/迭代/v0.193_ATTR_LQ1_最终Action映射分层归因资格化.md",
       "purpose": "Fresh layered-attribution qualification separating learned-credit stage reweight, direct final sampled-Action mapping, and per-world paired physical causality.",
@@ -2385,7 +2385,9 @@
       "runbook": "studies/d1z_subject_vm_layered_attribution_qualification_alq1_v1/LOCAL_RUN_COMMANDS.md",
       "evidence_ids": [
         "EVID-ATTR-BM0-ACTION-MAPPING",
-        "EVID-ATTR-LQ1-TARGET-FREEZE"
+        "EVID-ATTR-LQ1-TARGET-FREEZE",
+        "EVID-ATTR-LQ1-DEVELOPMENT",
+        "EVID-ATTR-LQ1-INDEPENDENT"
       ],
       "target_path": "studies/d1z_subject_vm_layered_attribution_qualification_alq1_v1/target.json",
       "target_identity": "f5f067dcdc3ddbe76cd50b97abb1b25ac738922d0e0f71ce2143a9e40d7036c8",
@@ -2406,7 +2408,85 @@
         "HYP-ATTRLQ1-C-VALUE",
         "HYP-ATTRLQ1-D-SELECTION",
         "HYP-ATTRLQ1-E-IDENTIFIABILITY"
+      ],
+      "result_summary": "Fresh 73701..73708: 7/8 development supported; independent raw-only assessor reproduces 7/8. 73702 remains a frozen weak-credit source failure at signal-contained/exposure-causal inherited 0.25 cell floor; no gate retuning.",
+      "next_experiment_ids": [
+        "ATTR-LQ1F"
       ]
+    },
+    {
+      "id": "ATTR-LQ1F",
+      "status": "TARGET_FROZEN_READY_LOCAL_FORMAL",
+      "evidence_class": "FORMAL",
+      "source_doc": "docs/迭代/v0.194_ATTR_LQ1F_最终Action映射分层归因正式确认.md",
+      "purpose": "Independent formal confirmation of the development-supported LQ1 layered credit → final Action mapping → per-world physical custody closure without gate retuning.",
+      "stop_conditions": [
+        "Stop if shared runtime/owner/value/Q/planner/memory/world/topology changes are required.",
+        "Stop if any LQ1 development parameter, cell/control/mapping gate or >=7/8 aggregation must change.",
+        "Stop below 7/8 fresh 73801..73808; no rescue seeds/experience/draws/source replacement.",
+        "Stop if independent raw-only assessment disagrees with canonical formal assembly."
+      ],
+      "support_conditions": [
+        "Each qualified source preserves all frozen LQ1 per-world cell, exact-control, internal-cut and final Action mapping gates.",
+        "Both recodings have positive combined early/late credit reweight and learned final Action logit-margin reweight.",
+        "At least 7/8 fresh 73801..73808 sources qualify and independent raw-only assessor reproduces."
+      ],
+      "protocol": {
+        "training_episodes": 96,
+        "paired_probe_draws": 24,
+        "max_microsteps": 1,
+        "planned_fresh_formal_seeds": [
+          73801,
+          73802,
+          73803,
+          73804,
+          73805,
+          73806,
+          73807,
+          73808
+        ],
+        "required_supported_sources": 7,
+        "record_count_per_seed": 24
+      },
+      "interpretation": "Formal confirmation only; paired physical cross-world reweight remains observer-only and LQ0 remains frozen 5/8 NOT_SUPPORTED.",
+      "discriminates_explanations": [
+        "HYP-ATTRLQ1-A-EXPOSURE",
+        "HYP-ATTRLQ1-B-OWNER",
+        "HYP-ATTRLQ1-C-VALUE",
+        "HYP-ATTRLQ1-D-SELECTION",
+        "HYP-ATTRLQ1-E-IDENTIFIABILITY"
+      ],
+      "new_mechanism": false,
+      "existing_route_reused": "Frozen ATTR-LQ1 study route + existing PolicyDecision diagnostics; no shared runtime change.",
+      "resource_policy": {
+        "parallel_workers_required": true,
+        "required_worker_flags": [
+          "--max-workers"
+        ],
+        "record_process_isolation_required": true
+      },
+      "runbook": "studies/d1z_subject_vm_layered_attribution_qualification_alq1f_v1/LOCAL_RUN_COMMANDS.md",
+      "evidence_ids": [
+        "EVID-ATTR-LQ1-DEVELOPMENT",
+        "EVID-ATTR-LQ1-INDEPENDENT",
+        "EVID-ATTR-LQ1F-TARGET-FREEZE",
+        "EVID-ATTR-LQ1F-TARGET-REFREEZE"
+      ],
+      "stop_first_enforced": true,
+      "formal_evidence": true,
+      "target_path": "studies/d1z_subject_vm_layered_attribution_qualification_alq1f_v1/target.json",
+      "target_identity": "ee5391e13017864468b3ee5d3e06416c35492f9b9d96bdb6e8cfd2f95ebab993",
+      "planned_fresh_formal_seeds": [
+        73801,
+        73802,
+        73803,
+        73804,
+        73805,
+        73806,
+        73807,
+        73808
+      ],
+      "execution_integrity": "Fresh formal output root must be empty; partial resume/per-record reuse/overwrite forbidden."
     }
   ]
 }

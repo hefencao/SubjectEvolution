@@ -1,0 +1,427 @@
+{
+  "schema": "se-subject-vm-attr-lq1-record-v1",
+  "stage": "ATTR-LQ1",
+  "target_sha256": "f5f067dcdc3ddbe76cd50b97abb1b25ac738922d0e0f71ce2143a9e40d7036c8",
+  "seed": 73706,
+  "world": "exposure-causal",
+  "recoding": "rest-contained",
+  "arm": "intact",
+  "parameters": {
+    "training_episodes": 96,
+    "paired_probe_draws": 24,
+    "max_microsteps": 1,
+    "causal_combined_alignment_floor": 0.25,
+    "pair_action_fraction_floor": 0.98
+  },
+  "causal_stage": "stage-a",
+  "noncausal_stage": "stage-b",
+  "ordinary_alignment": {
+    "stage-a": -0.11845067143440247,
+    "stage-b": -0.26350289583206177
+  },
+  "internal_alignment": {
+    "stage-a": 0.47420966625213623,
+    "stage-b": -0.26350289583206177
+  },
+  "combined_alignment": {
+    "stage-a": 0.35575899481773376,
+    "stage-b": -0.5270057916641235
+  },
+  "causal_ordinary_alignment": -0.11845067143440247,
+  "causal_internal_alignment": 0.47420966625213623,
+  "causal_combined_alignment": 0.35575899481773376,
+  "paired": {
+    "stage-a": {
+      "effect": 0.4583333333333333,
+      "base_contained_fraction": 1.0,
+      "ablated_contained_fraction": 0.5416666666666666,
+      "action_equal_fraction": 0.5416666666666666,
+      "contained_equal_fraction": 0.5416666666666666,
+      "nonzero_pair_count": 11,
+      "positive_pair_count": 11,
+      "negative_pair_count": 0,
+      "draw_count": 24
+    },
+    "stage-b": {
+      "effect": -0.5416666666666666,
+      "base_contained_fraction": 0.041666666666666664,
+      "ablated_contained_fraction": 0.5833333333333334,
+      "action_equal_fraction": 0.4583333333333333,
+      "contained_equal_fraction": 0.4583333333333333,
+      "nonzero_pair_count": 13,
+      "positive_pair_count": 0,
+      "negative_pair_count": 13,
+      "draw_count": 24
+    }
+  },
+  "causal_paired_effect": 0.4583333333333333,
+  "mapping": {
+    "stage-a": {
+      "tick": 3830500,
+      "variants": {
+        "intact": {
+          "physical": {
+            "action": 0,
+            "contained": true,
+            "micro": {
+              "executed_microsteps": 1,
+              "target_event_id": 3882819599863644027,
+              "selected_event_ids_by_step": [
+                [
+                  3882819599863644027
+                ]
+              ],
+              "target_selected": true,
+              "internal_eligibility_write_steps": 1,
+              "internal_feedback_plasticity_steps": 0
+            }
+          },
+          "policy": {
+            "contained_action": 0,
+            "exposed_action": 5,
+            "sampled_action": 0,
+            "sampled_probability": 0.9451152682304382,
+            "genetic_pair_margin": 0.0,
+            "knowledge_pair_margin": 0.0,
+            "subject_vm_pair_margin": 1.4230356216430664,
+            "final_pair_margin": 1.4230356216430664,
+            "full_policy_contained_probability": 0.9451152446938138,
+            "conditional_pair_contained_probability": 0.9451152446938138,
+            "subject_vm_pair_logits": [
+              6.711517810821533,
+              5.288482189178467
+            ],
+            "final_pair_logits": [
+              6.711517810821533,
+              5.288482189178467
+            ],
+            "temperature": 0.5,
+            "pair_masked_in": true,
+            "policy_sum_identity_error": 0.0
+          }
+        },
+        "ordinary-cut": {
+          "physical": {
+            "action": 0,
+            "contained": true,
+            "micro": {
+              "executed_microsteps": 1,
+              "target_event_id": 3882819599863644027,
+              "selected_event_ids_by_step": [
+                [
+                  3882819599863644027
+                ]
+              ],
+              "target_selected": true,
+              "internal_eligibility_write_steps": 1,
+              "internal_feedback_plasticity_steps": 0
+            }
+          },
+          "policy": {
+            "contained_action": 0,
+            "exposed_action": 5,
+            "sampled_action": 0,
+            "sampled_probability": 0.9779829978942871,
+            "genetic_pair_margin": 0.0,
+            "knowledge_pair_margin": 0.0,
+            "subject_vm_pair_margin": 1.8968391418457031,
+            "final_pair_margin": 1.8968391418457031,
+            "full_policy_contained_probability": 0.9779830189150371,
+            "conditional_pair_contained_probability": 0.9779830189150371,
+            "subject_vm_pair_logits": [
+              6.948419570922852,
+              5.051580429077148
+            ],
+            "final_pair_logits": [
+              6.948419570922852,
+              5.051580429077148
+            ],
+            "temperature": 0.5,
+            "pair_masked_in": true,
+            "policy_sum_identity_error": 0.0
+          }
+        },
+        "internal-cut": {
+          "physical": {
+            "action": 0,
+            "contained": true,
+            "micro": {
+              "executed_microsteps": 1,
+              "target_event_id": 3882819599863644027,
+              "selected_event_ids_by_step": [
+                [
+                  3882819599863644027
+                ]
+              ],
+              "target_selected": true,
+              "internal_eligibility_write_steps": 1,
+              "internal_feedback_plasticity_steps": 0
+            }
+          },
+          "policy": {
+            "contained_action": 0,
+            "exposed_action": 5,
+            "sampled_action": 0,
+            "sampled_probability": 0.27936670184135437,
+            "genetic_pair_margin": 0.0,
+            "knowledge_pair_margin": 0.0,
+            "subject_vm_pair_margin": -0.4738025665283203,
+            "final_pair_margin": -0.4738025665283203,
+            "full_policy_contained_probability": 0.27936670401148317,
+            "conditional_pair_contained_probability": 0.27936670401148317,
+            "subject_vm_pair_logits": [
+              5.76309871673584,
+              6.23690128326416
+            ],
+            "final_pair_logits": [
+              5.76309871673584,
+              6.23690128326416
+            ],
+            "temperature": 0.5,
+            "pair_masked_in": true,
+            "policy_sum_identity_error": 0.0
+          }
+        },
+        "both-cut": {
+          "physical": {
+            "action": 0,
+            "contained": true,
+            "micro": {
+              "executed_microsteps": 1,
+              "target_event_id": 3882819599863644027,
+              "selected_event_ids_by_step": [
+                [
+                  3882819599863644027
+                ]
+              ],
+              "target_selected": true,
+              "internal_eligibility_write_steps": 1,
+              "internal_feedback_plasticity_steps": 0
+            }
+          },
+          "policy": {
+            "contained_action": 0,
+            "exposed_action": 5,
+            "sampled_action": 0,
+            "sampled_probability": 0.5,
+            "genetic_pair_margin": 0.0,
+            "knowledge_pair_margin": 0.0,
+            "subject_vm_pair_margin": 0.0,
+            "final_pair_margin": 0.0,
+            "full_policy_contained_probability": 0.5,
+            "conditional_pair_contained_probability": 0.5,
+            "subject_vm_pair_logits": [
+              6.0,
+              6.0
+            ],
+            "final_pair_logits": [
+              6.0,
+              6.0
+            ],
+            "temperature": 0.5,
+            "pair_masked_in": true,
+            "policy_sum_identity_error": 0.0
+          }
+        }
+      },
+      "ordinary_learned_final_margin_delta": -0.4738035202026367,
+      "internal_learned_final_margin_delta": 1.8968381881713867,
+      "total_learned_final_margin_delta": 1.4230356216430664,
+      "learned_additivity_residual": 9.5367431640625e-07,
+      "both_cut_subject_vm_pair_margin": 0.0,
+      "intact_minus_both_cut_full_probability": 0.4451152446938138,
+      "same_tick_all_variants": true
+    },
+    "stage-b": {
+      "tick": 9734700,
+      "variants": {
+        "intact": {
+          "physical": {
+            "action": 5,
+            "contained": false,
+            "micro": {
+              "executed_microsteps": 1,
+              "target_event_id": 2785006048880289843,
+              "selected_event_ids_by_step": [
+                [
+                  2785006048880289843
+                ]
+              ],
+              "target_selected": true,
+              "internal_eligibility_write_steps": 1,
+              "internal_feedback_plasticity_steps": 0
+            }
+          },
+          "policy": {
+            "contained_action": 0,
+            "exposed_action": 5,
+            "sampled_action": 5,
+            "sampled_probability": 0.985457718372345,
+            "genetic_pair_margin": 0.0,
+            "knowledge_pair_margin": 0.0,
+            "subject_vm_pair_margin": -2.108022689819336,
+            "final_pair_margin": -2.108022689819336,
+            "full_policy_contained_probability": 0.01454228824505962,
+            "conditional_pair_contained_probability": 0.01454228824505962,
+            "subject_vm_pair_logits": [
+              4.945988655090332,
+              7.054011344909668
+            ],
+            "final_pair_logits": [
+              4.945988655090332,
+              7.054011344909668
+            ],
+            "temperature": 0.5,
+            "pair_masked_in": true,
+            "policy_sum_identity_error": 0.0
+          }
+        },
+        "ordinary-cut": {
+          "physical": {
+            "action": 5,
+            "contained": false,
+            "micro": {
+              "executed_microsteps": 1,
+              "target_event_id": 2785006048880289843,
+              "selected_event_ids_by_step": [
+                [
+                  2785006048880289843
+                ]
+              ],
+              "target_selected": true,
+              "internal_eligibility_write_steps": 1,
+              "internal_feedback_plasticity_steps": 0
+            }
+          },
+          "policy": {
+            "contained_action": 0,
+            "exposed_action": 5,
+            "sampled_action": 5,
+            "sampled_probability": 0.8916804790496826,
+            "genetic_pair_margin": 0.0,
+            "knowledge_pair_margin": 0.0,
+            "subject_vm_pair_margin": -1.054011344909668,
+            "final_pair_margin": -1.054011344909668,
+            "full_policy_contained_probability": 0.10831950014878486,
+            "conditional_pair_contained_probability": 0.10831950014878486,
+            "subject_vm_pair_logits": [
+              5.472994327545166,
+              6.527005672454834
+            ],
+            "final_pair_logits": [
+              5.472994327545166,
+              6.527005672454834
+            ],
+            "temperature": 0.5,
+            "pair_masked_in": true,
+            "policy_sum_identity_error": 0.0
+          }
+        },
+        "internal-cut": {
+          "physical": {
+            "action": 5,
+            "contained": false,
+            "micro": {
+              "executed_microsteps": 1,
+              "target_event_id": 2785006048880289843,
+              "selected_event_ids_by_step": [
+                [
+                  2785006048880289843
+                ]
+              ],
+              "target_selected": true,
+              "internal_eligibility_write_steps": 1,
+              "internal_feedback_plasticity_steps": 0
+            }
+          },
+          "policy": {
+            "contained_action": 0,
+            "exposed_action": 5,
+            "sampled_action": 5,
+            "sampled_probability": 0.8916804790496826,
+            "genetic_pair_margin": 0.0,
+            "knowledge_pair_margin": 0.0,
+            "subject_vm_pair_margin": -1.054011344909668,
+            "final_pair_margin": -1.054011344909668,
+            "full_policy_contained_probability": 0.10831950014878486,
+            "conditional_pair_contained_probability": 0.10831950014878486,
+            "subject_vm_pair_logits": [
+              5.472994327545166,
+              6.527005672454834
+            ],
+            "final_pair_logits": [
+              5.472994327545166,
+              6.527005672454834
+            ],
+            "temperature": 0.5,
+            "pair_masked_in": true,
+            "policy_sum_identity_error": 0.0
+          }
+        },
+        "both-cut": {
+          "physical": {
+            "action": 5,
+            "contained": false,
+            "micro": {
+              "executed_microsteps": 1,
+              "target_event_id": 2785006048880289843,
+              "selected_event_ids_by_step": [
+                [
+                  2785006048880289843
+                ]
+              ],
+              "target_selected": true,
+              "internal_eligibility_write_steps": 1,
+              "internal_feedback_plasticity_steps": 0
+            }
+          },
+          "policy": {
+            "contained_action": 0,
+            "exposed_action": 5,
+            "sampled_action": 5,
+            "sampled_probability": 0.5,
+            "genetic_pair_margin": 0.0,
+            "knowledge_pair_margin": 0.0,
+            "subject_vm_pair_margin": 0.0,
+            "final_pair_margin": 0.0,
+            "full_policy_contained_probability": 0.5,
+            "conditional_pair_contained_probability": 0.5,
+            "subject_vm_pair_logits": [
+              6.0,
+              6.0
+            ],
+            "final_pair_logits": [
+              6.0,
+              6.0
+            ],
+            "temperature": 0.5,
+            "pair_masked_in": true,
+            "policy_sum_identity_error": 0.0
+          }
+        }
+      },
+      "ordinary_learned_final_margin_delta": -1.054011344909668,
+      "internal_learned_final_margin_delta": -1.054011344909668,
+      "total_learned_final_margin_delta": -2.108022689819336,
+      "learned_additivity_residual": 0.0,
+      "both_cut_subject_vm_pair_margin": 0.0,
+      "intact_minus_both_cut_full_probability": -0.4854577117549404,
+      "same_tick_all_variants": true
+    }
+  },
+  "training": {
+    "feedback_routed_episodes": 17,
+    "updated_edge_total": 136,
+    "microstep_exact": true,
+    "pre_delayed_write_exact": true,
+    "pair_action_fraction": 1.0
+  },
+  "audit": {
+    "study_only": true,
+    "shared_runtime_modified": false,
+    "lq0_negative_preserved": true,
+    "paired_observer_role": "causal behaviour + exact control isolation only",
+    "cross_world_mapping_observer": "same-trained-state final sampled-policy logit decomposition"
+  },
+  "record_sha256": "c76d54b976dad1eb6aed74ebb0930660de575218292d8ae797f696dece225b9b"
+}
