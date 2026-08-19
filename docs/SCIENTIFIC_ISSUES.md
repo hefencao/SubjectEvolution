@@ -124,3 +124,7 @@ PRED-CTX0 后的深度预测边界再次收窄：goal/desire 不再假定需要�
 ## PRED-FEI0 后：failure evidence 到 next query 的时序边界
 
 FEI0 关闭 historical prediction-error 无法进入当前 graph 的 bounded wiring 缺口。进一步 source audit 发现，当前 LRQ0 request 是 `activate()` 的前置输入，而新的 graph-produced ThoughtEvent token 在 activation 末尾才形成；ordinary production 没有 token -> next Shared Recall Request 的 adapter。因此“当前 tick 没有递归 recall”暂不能作为 cognitive depth 不足证据。先资格化 default-off、ephemeral query-emission route；只有在 graph 已能合法生成 next request 后，才评估是否必须在同 world tick 内增加 bounded internal consume/activation cycle。不得以此引入 semantic failure label、Goal owner、planner/Q/rollout 或 `TOPO-T0`。
+
+### PRED-QC0 next-tick carry vs frozen-world cognition
+
+QE0 后的 source audit 确认 emitted Shared Recall Request 没有 production next-tick consumer；ordinary `Simulation.step()` 又在相邻 SubjectVM activations 之间推进 metabolism/environment、Action sampling/commit 和 world mutation，历史治理也未采用 `NO_ACTION`/confidence gate。因此 next-tick continuation 与 frozen-world internal reasoning 不等价。PRED-QC0 只准入 default-off owner-matched age-1 request carry + just-committed source-event exclusion，先资格化真实 next-tick alternative；microstep 仍须由后续具体 pre-action multi-hop timing requirement 单独准入。

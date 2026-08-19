@@ -63,6 +63,7 @@ from .lifecycle import inherit_birth_rows, release_dead_rows
 from .live_write import SubjectVMLiveWriteLedger
 from .recall_request import (
     SUBJECT_VM_RECALL_REQUEST_LATENT_TOKEN_QUERY_SCHEMA,
+    SubjectVMCarriedRecallRequest,
     SubjectVMThoughtEventRecallRequest,
 )
 from .recall_cost import (
@@ -115,7 +116,8 @@ RUNTIME_SCHEMA_V17 = "se-subject-vm-runtime-v17"
 RUNTIME_SCHEMA_V18 = "se-subject-vm-runtime-v18"
 RUNTIME_SCHEMA_V19 = "se-subject-vm-runtime-v19"
 RUNTIME_SCHEMA_V20 = "se-subject-vm-runtime-v20"
-RUNTIME_SCHEMA = "se-subject-vm-runtime-v21"
+RUNTIME_SCHEMA_V21 = "se-subject-vm-runtime-v21"
+RUNTIME_SCHEMA = "se-subject-vm-runtime-v22"
 
 
 @dataclass(frozen=True)
@@ -331,6 +333,7 @@ class SubjectVMRuntime:
         evaluation_ledger: SubjectVMEvaluationLedger | None = None,
         interaction_event_reception_owner: SubjectVMInteractionEventReceptionOwner | None = None,
         prediction_owner: SubjectVMPredictionOwner | None = None,
+        carried_recall_request: SubjectVMCarriedRecallRequest | None = None,
         restore_mode: str = "initialized",
         activation_accounting: SubjectVMActivationAccounting | None = None,
         trace_accounting: SubjectVMTraceAccounting | None = None,
@@ -353,6 +356,7 @@ class SubjectVMRuntime:
         self.evaluation_ledger = evaluation_ledger
         self.interaction_event_reception_owner = interaction_event_reception_owner
         self.prediction_owner = prediction_owner
+        self.carried_recall_request = carried_recall_request
         self.restore_mode = str(restore_mode)
         self.activation_accounting = (
             activation_accounting or SubjectVMActivationAccounting()
@@ -395,6 +399,7 @@ class SubjectVMRuntime:
         self.last_recall_physical_cost_batch: SubjectVMRecallPhysicalCostBatch | None = None
         self.last_thought_event_recall_selection: SubjectVMThoughtEventRecallSelectionBatch | None = None
         self.last_emitted_thought_event_recall_request: SubjectVMThoughtEventRecallRequest | None = None
+        self.last_consumed_carried_recall_request: SubjectVMThoughtEventRecallRequest | None = None
         self.last_topology_physical_cost_batch: SubjectVMTopologyPhysicalCostBatch | None = None
         self.last_feedback_physical_cost_batch: SubjectVMFeedbackPhysicalCostBatch | None = None
         self.last_feedback_plasticity_batch: SubjectVMFeedbackPlasticityBatch | None = None
@@ -905,6 +910,91 @@ class SubjectVMRuntime:
             applied_l1_delta=l1, cost_units=units, energy_cost=energy,
         )
 
+    def consume_carried_recall_request(
+        self,
+        *,
+        rows: np.ndarray,
+        entity_ids: np.ndarray,
+        subject_ids: np.ndarray,
+        tick: int,
+    ) -> SubjectVMThoughtEventRecallRequest | None:
+        """Consume one owner-matched request emitted by the immediately prior activation.
+
+        This is a one-shot carry seam. Rows may have moved, so identity matching uses
+        entity/subject ids rather than assuming row stability. The just-committed source
+        ThoughtEvent is excluded from the carried query to prevent trivial self-recall.
+        """
+        self.last_consumed_carried_recall_request = None
+        carry_cfg = self.cfg.thought_event.recall.request_carry
+        carried = self.carried_recall_request
+        if not bool(carry_cfg.enabled) or carried is None:
+            return None
+        if self.thought_event_arena is None:
+            raise RuntimeError("subject_vm carried recall request requires ThoughtEvent arena")
+        normalized = carried.normalized(token_width=int(self.thought_event_arena.token_width))
+        age = int(tick) - int(normalized.source_tick)
+        # One-shot semantics: an early caller leaves it intact; a late caller expires it.
+        if age <= 0:
+            return None
+        self.carried_recall_request = None
+        if age > int(carry_cfg.max_age_ticks):
+            return None
+        current_rows = np.asarray(rows, dtype=np.int32)
+        owners = np.asarray(entity_ids, dtype=np.uint64)
+        subjects = np.asarray(subject_ids, dtype=np.uint64)
+        count = int(current_rows.size)
+        requested = np.zeros(count, dtype=bool)
+        query_tokens = np.zeros((count, self.thought_event_arena.token_width), dtype=np.float32)
+        query_mask = np.zeros_like(query_tokens, dtype=bool)
+        excluded = np.zeros(count, dtype=np.uint64)
+        index_by_entity = {int(entity): index for index, entity in enumerate(normalized.entity_ids.tolist())}
+        for target_index, row in enumerate(current_rows.tolist()):
+            entity = int(owners[row])
+            source_index = index_by_entity.get(entity)
+            if source_index is None:
+                continue
+            if int(subjects[row]) != int(normalized.subject_ids[source_index]):
+                continue
+            requested[target_index] = bool(normalized.request.requested[source_index])
+            query_tokens[target_index] = normalized.request.query_tokens[source_index]
+            query_mask[target_index] = normalized.request.query_coordinate_mask[source_index]
+            if bool(carry_cfg.exclude_source_event):
+                excluded[target_index] = normalized.source_event_ids[source_index]
+        request = SubjectVMThoughtEventRecallRequest(
+            query_schema=normalized.request.query_schema,
+            request_source=f"{normalized.request.request_source}:next-activation-carry",
+            requested=requested,
+            query_tokens=query_tokens,
+            query_coordinate_mask=query_mask,
+            excluded_event_ids=excluded,
+        ).normalized(row_count=count, token_width=int(self.thought_event_arena.token_width))
+        self.last_consumed_carried_recall_request = request
+        return request
+
+    def _stage_carried_recall_request(
+        self, batch: SubjectVMObjectiveEventBatch
+    ) -> None:
+        carry_cfg = self.cfg.thought_event.recall.request_carry
+        if not bool(carry_cfg.enabled):
+            self.carried_recall_request = None
+            return
+        request = self.last_emitted_thought_event_recall_request
+        if request is None or self.thought_event_arena is None or self.storage is None:
+            self.carried_recall_request = None
+            return
+        normalized = request.normalized(
+            row_count=int(batch.rows.size), token_width=int(self.thought_event_arena.token_width)
+        )
+        rows = np.asarray(batch.rows, dtype=np.int32)
+        self.carried_recall_request = SubjectVMCarriedRecallRequest(
+            source_tick=int(batch.tick),
+            rows=rows.copy(),
+            entity_ids=np.asarray(batch.entity_ids, dtype=np.uint64).copy(),
+            subject_ids=np.asarray(batch.subject_ids, dtype=np.uint64).copy(),
+            source_event_ids=np.asarray(batch.event_ids, dtype=np.uint64).copy(),
+            request=normalized,
+        ).normalized(token_width=int(self.thought_event_arena.token_width))
+
     def activate(
         self,
         *,
@@ -1345,6 +1435,8 @@ class SubjectVMRuntime:
                 and not self.prediction_enabled
             ):
                 raise RuntimeError("subject_vm objective event has no pending thought token")
+            if self.cfg.thought_event.recall.request_carry.enabled:
+                self.carried_recall_request = None
             return None
         if not self.trace_enabled or self.trace_storage is None:
             raise RuntimeError("subject_vm pending thought token requires token/event trace")
@@ -1413,6 +1505,7 @@ class SubjectVMRuntime:
                 owner_subject_ids=self.storage.owner_subject_id,
                 accounting=self.thought_event_accounting,
             )
+        self._stage_carried_recall_request(batch)
         self._pending_thought_tokens = None
         self._pending_thought_event_address_keys = None
         self._pending_target_candidates = None
@@ -1560,10 +1653,13 @@ class SubjectVMRuntime:
             "signal_projection_accounting": asdict(self.signal_projection_accounting),
             "signal_target_projection_accounting": asdict(self.signal_target_projection_accounting),
             "prediction_accounting": asdict(self.prediction_accounting),
+            "carried_recall_request_pending": self.carried_recall_request is not None,
             "storage": self.storage.snapshot_state(),
         }
         if self.prediction_owner is not None:
             payload["prediction_owner"] = self.prediction_owner.snapshot_state()
+        if self.carried_recall_request is not None:
+            payload["carried_recall_request"] = self.carried_recall_request.snapshot_state()
         if self.interaction_event_reception_owner is not None:
             payload["interaction_event_reception"] = self.interaction_event_reception_owner.snapshot_state()
         if self.trace_enabled:
@@ -1620,6 +1716,7 @@ class SubjectVMRuntime:
         schema = payload.get("schema")
         if schema not in {
             RUNTIME_SCHEMA,
+            RUNTIME_SCHEMA_V21,
             RUNTIME_SCHEMA_V20,
             RUNTIME_SCHEMA_V19,
             RUNTIME_SCHEMA_V18,
@@ -1672,9 +1769,9 @@ class SubjectVMRuntime:
         )
         compatibility_empty_thought_event = (
             cfg.thought_event_enabled
-            and schema not in {RUNTIME_SCHEMA, RUNTIME_SCHEMA_V20, RUNTIME_SCHEMA_V17, RUNTIME_SCHEMA_V16, RUNTIME_SCHEMA_V12}
+            and schema not in {RUNTIME_SCHEMA, RUNTIME_SCHEMA_V21, RUNTIME_SCHEMA_V20, RUNTIME_SCHEMA_V17, RUNTIME_SCHEMA_V16, RUNTIME_SCHEMA_V12}
         )
-        compatibility_empty_prediction = cfg.prediction.enabled and schema != RUNTIME_SCHEMA
+        compatibility_empty_prediction = cfg.prediction.enabled and schema not in {RUNTIME_SCHEMA, RUNTIME_SCHEMA_V21}
         if schema == RUNTIME_SCHEMA_V1:
             expected_contract = STAGE1_DEVICE_CONTRACT.schema
         elif schema == RUNTIME_SCHEMA_V2:
@@ -1925,6 +2022,15 @@ class SubjectVMRuntime:
                 restore_mode = "compatibility-empty-interaction-event-reception-rebuild"
             else:
                 interaction_event_reception_owner = SubjectVMInteractionEventReceptionOwner.from_snapshot(reception_payload)
+        carried_recall_request = None
+        if cfg.thought_event.recall.request_carry.enabled:
+            carry_payload = payload.get("carried_recall_request")
+            if carry_payload is not None:
+                if not isinstance(carry_payload, dict):
+                    raise ValueError("subject_vm carried recall request checkpoint must be an object")
+                carried_recall_request = SubjectVMCarriedRecallRequest.from_snapshot(
+                    carry_payload
+                ).normalized(token_width=int(cfg.trace.token_width))
         return cls(
             cfg,
             entity_capacity,
@@ -1935,6 +2041,7 @@ class SubjectVMRuntime:
             evaluation_ledger=evaluation_ledger,
             interaction_event_reception_owner=interaction_event_reception_owner,
             prediction_owner=prediction_owner,
+            carried_recall_request=carried_recall_request,
             restore_mode=restore_mode,
             activation_accounting=activation_accounting,
             trace_accounting=trace_accounting,
@@ -2036,6 +2143,13 @@ class SubjectVMRuntime:
                 None if self.interaction_event_reception_owner is None else self.interaction_event_reception_owner.clone()
             ),
             prediction_owner=(None if self.prediction_owner is None else self.prediction_owner.clone()),
+            carried_recall_request=(
+                None
+                if self.carried_recall_request is None
+                else SubjectVMCarriedRecallRequest.from_snapshot(
+                    self.carried_recall_request.snapshot_state()
+                ).normalized(token_width=int(self.cfg.trace.token_width))
+            ),
             restore_mode=self.restore_mode,
             activation_accounting=SubjectVMActivationAccounting(
                 **asdict(self.activation_accounting)

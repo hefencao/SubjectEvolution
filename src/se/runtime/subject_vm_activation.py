@@ -68,6 +68,12 @@ def subject_vm_action_potentials(
         uncertainty=information.uncertainty,
         retained_policy_state=simulation.entities.memory[active],
     )
+    carried_recall_request = runtime.consume_carried_recall_request(
+        rows=np.asarray(active, dtype=np.int32),
+        entity_ids=simulation.entities.entity_id,
+        subject_ids=simulation.entities.primary_subject_id,
+        tick=int(simulation.tick),
+    )
     result = runtime.activate(
         rows=active,
         input_values=inputs,
@@ -81,6 +87,7 @@ def subject_vm_action_potentials(
             if int(runtime.cfg.feedback_ingress.knowledge_response_slots) > 0
             else None
         ),
+        thought_event_recall_request=carried_recall_request,
     )
     simulation._stage_subject_vm_activation_contribution_trace(
         result.contribution_trace

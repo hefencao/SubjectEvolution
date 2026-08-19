@@ -1,7 +1,9 @@
 {
   "format_version": 1,
-  "active_experiment_id": "PRED-QE0",
-  "next_experiment_ids": [],
+  "active_experiment_id": "PRED-QC0",
+  "next_experiment_ids": [
+    "PRED-QC0"
+  ],
   "experiments": [
     {
       "id": "SG-55",
@@ -1687,6 +1689,58 @@
       "target_identity": "98d87618f7cb4364cdaa05aa3a1b4f834ad4c50f2e30fca51e430bff42da1431",
       "preregistration_source": "32cf4578181f01052741b972a18dfa252e34081e",
       "result_summary": "Fresh 71401..71404 4/4 supported; independent raw-only 4/4 all-gates. 64/64 rows emit a later-consumable Shared Recall Request from historical-error-conditioned graph token state; runtime does not self-consume the request; observer-only application selects frozen target memory."
+    },
+    {
+      "id": "PRED-QC0",
+      "status": "DESIGN_IMPLEMENTED_NOT_RUN",
+      "evidence_class": "DEVELOPMENT",
+      "source_doc": "docs/迭代/v0.193_PRED_QC0_跨tick召回请求承接与因果非等价.md",
+      "purpose": "Qualify only QE0 emitted request -> owner-safe one-shot next-activation Shared Recall carry, including mandatory source-event exclusion; separately audit why ordinary next-tick cognition is causally post-world rather than frozen-world cognition.",
+      "stop_conditions": [
+        "Stop if carry requires a new memory/query network, semantic goal/failure ontology, planner/Q/value owner, new Action/no-action mode, topology or cognitive microsteps.",
+        "Stop if source-event exclusion requires target knowledge/reward/value rather than excluding only the just-committed transport source event.",
+        "Stop if carry can survive beyond age=1, be consumed repeatedly, or cross entity/subject ownership.",
+        "Stop if default-off carry changes QE0/LRQ0/RBW0/CTX0/Stage-3B-2 behavior or old checkpoint restore semantics.",
+        "Do not infer next-tick sufficiency or microstep necessity from a positive transport result."
+      ],
+      "support_conditions": [
+        "QE0 emitted request committed at tick N is available exactly once at tick N+1 and production SubjectVM adapter passes it into existing Shared Recall.",
+        "Source-event exclusion makes the carried request select frozen older target memory; paired no-exclusion control selects the just-committed source/self event.",
+        "Same-tick read preserves carry, age>1 expires it, successful age=1 consumption is one-shot.",
+        "Entity+subject owner mismatch suppresses rows while owner-preserving row/order movement preserves request semantics.",
+        "Pending carry survives clone/checkpoint exactly; old v21 checkpoint without carry restores empty.",
+        "Independent assessor reproduces transport/self-exclusion gates."
+      ],
+      "discriminates_explanations": [
+        "HYP-PREDQC0-A-EXPOSURE",
+        "HYP-PREDQC0-B-OWNER",
+        "HYP-PREDQC0-C-VALUE",
+        "HYP-PREDQC0-D-SELECTION",
+        "HYP-PREDQC0-E-IDENTIFIABILITY"
+      ],
+      "new_mechanism": true,
+      "mechanism_scope": "existing-owner ephemeral request transport across exactly one ordinary world tick; no memory/scheduler",
+      "mechanism_admission": {
+        "mechanism_kind": "route",
+        "unexplained_observation_evidence_ids": [
+          "EVID-PRED-QE0-DEVELOPMENT",
+          "EVID-PRED-QC0-OWNER-AUDIT"
+        ],
+        "existing_mechanisms_inadequate_reason": "QE0 emits a later-consumable request but ordinary Simulation has no production consumer/persistence. Historical NO_ACTION/confidence gating was not adopted, so next-tick continuation must be implemented explicitly before comparing it with frozen-world cognition."
+      },
+      "evidence_ids": [
+        "EVID-PRED-QC0-OWNER-AUDIT",
+        "EVID-PRED-QC0-IMPLEMENTATION"
+      ],
+      "stop_first_enforced": true,
+      "formal_evidence": false,
+      "resource_policy": {
+        "parallel_workers_required": true,
+        "required_worker_flags": [
+          "--max-workers"
+        ]
+      },
+      "runbook": "studies/d1z_subject_vm_prediction_cross_tick_query_carry_pqc0_v1/LOCAL_RUN_COMMANDS.md"
     }
   ]
 }
