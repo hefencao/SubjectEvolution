@@ -1213,6 +1213,23 @@
         "EVID-ATTR-IE0-DEVELOPMENT",
         "EVID-ATTR-IE0-INDEPENDENT-ASSESSMENT"
       ]
+    },
+    {
+      "id": "DEC-ATTR-LI0-ADMISSION",
+      "status": "ACTIVE",
+      "decision": "Admit ATTR-LI0 as a new identifiability study, not an LA0/R1 calibration and not a new mechanism owner. Qualification is combined early/late causal reweight plus physical behavior and SG-44 controls; ordinary/internal signed depth effects are post-training causal-ablation observers, not same-sign gates.",
+      "evidence_ids": [
+        "EVID-ATTR-LA0-R1-REVIEW-IMPORTED",
+        "EVID-ATTR-LI0-OWNER-AUDIT"
+      ]
+    },
+    {
+      "id": "DEC-ATTR-LI0-DIAGNOSTIC-FREEZE",
+      "status": "ACTIVE",
+      "decision": "Freeze 731xx as diagnostic-only after 73101/73102 each pass all current source gates. Do not add ordinary/internal sign gates, retune 96 episodes or inherited SG-44 floors. Next step is authoritative prereg source freeze; 732xx remains unauthorized before target freeze.",
+      "evidence_ids": [
+        "EVID-ATTR-LI0-DIAGNOSTIC"
+      ]
     }
   ]
 }

@@ -1820,6 +1820,68 @@
           "next_experiment_ids": []
         }
       ]
+    },
+    {
+      "issue_id": "ISSUE-ATTR-LI0",
+      "status": "DIAGNOSTIC_SUPPORTED_PREREG_SOURCE_READY",
+      "question": "After ATTR-IE0 closes deeper-credit participation, can early/late combined distributed attribution be identified without over-constraining parallel ordinary/internal processing-depth coefficient signs?",
+      "competing_explanations": [
+        {
+          "id": "HYP-ATTRLIO-A-EXPOSURE",
+          "class": "A_signal_exposure_insufficient",
+          "status": "DIAGNOSTIC_96_EPISODE_EXPOSURE_SUFFICIENT_TWO_SOURCES_FORMAL_OPEN",
+          "statement": "96-episode fixed experience is sufficient for both diagnostic sources; fresh 732xx robustness remains untested.",
+          "evidence_ids": [
+            "EVID-ATTR-LI0-DIAGNOSTIC"
+          ],
+          "next_experiment_ids": [
+            "ATTR-LI0"
+          ]
+        },
+        {
+          "id": "HYP-ATTRLIO-B-OWNER",
+          "class": "B_owner_missing",
+          "status": "CLOSED_EXISTING_OWNER_STUDY_WIRING_SUFFICIENT",
+          "statement": "No new attribution owner is needed. Root token ingress, retained ordinary context, internal recall and sampled-policy eligibility all use existing owners; initial diagnostic bug was fixture wiring, not runtime absence.",
+          "evidence_ids": [
+            "EVID-ATTR-LI0-OWNER-AUDIT",
+            "EVID-ATTR-LI0-DIAGNOSTIC"
+          ],
+          "next_experiment_ids": []
+        },
+        {
+          "id": "HYP-ATTRLIO-C-VALUE",
+          "class": "C_value_system_absent",
+          "status": "CONTROLLED_VALUE_SCAFFOLD_NOT_GENERAL_VALUE",
+          "statement": "Robbery study keeps the inherited controlled-value scaffold to isolate attribution; no general value-system claim.",
+          "evidence_ids": [
+            "EVID-SG44-FORMAL"
+          ],
+          "next_experiment_ids": []
+        },
+        {
+          "id": "HYP-ATTRLIO-D-SELECTION",
+          "class": "D_selection_pressure_insufficient",
+          "status": "NOT_TESTED_STUDY_LEVEL_LEARNING_ONLY",
+          "statement": "ATTR-LI0 is not an evolutionary selection experiment and does not establish long-run selection pressure.",
+          "evidence_ids": [],
+          "next_experiment_ids": []
+        },
+        {
+          "id": "HYP-ATTRLIO-E-IDENTIFIABILITY",
+          "class": "E_task_not_identifiable",
+          "status": "DIAGNOSTICALLY_ADDRESSED_COMBINED_STAGE_PLUS_SYMMETRIC_DEPTH_ABLATION",
+          "statement": "Causal-world reversal and Action recoding identify early/late combined attribution; same-trained-model ordinary/internal/both ablations observe processing-depth functional contributions without imposing same-sign coefficient gates.",
+          "evidence_ids": [
+            "EVID-ATTR-LA0-R1-REVIEW-IMPORTED",
+            "EVID-ATTR-LI0-OWNER-AUDIT",
+            "EVID-ATTR-LI0-DIAGNOSTIC"
+          ],
+          "next_experiment_ids": [
+            "ATTR-LI0"
+          ]
+        }
+      ]
     }
   ],
   "mechanism_proposals": [

@@ -501,6 +501,17 @@
       ],
       "supports": "deeper bounded internal activations form existing local eligibility carriers and later delayed feedback consumes them; internal feedback-plasticity writes remain suppressed",
       "does_not_support": "arbitrary-depth correct credit, direct DAG credit assignment, selected-locus production attribution, learned microstep use/stop, value/Q/planner/memory/topology"
+    },
+    {
+      "id": "CAP-ATTR-LI0-LAYERED-IDENTIFIABILITY",
+      "status": "DIAGNOSTIC_SUPPORTED_NOT_QUALIFIED",
+      "owner": "Existing SG-44 distributed sampled-policy credit + ATTR-IE0 internal eligibility; study-only retained-context and depth-ablation observer",
+      "evidence_ids": [
+        "EVID-ATTR-LI0-OWNER-AUDIT",
+        "EVID-ATTR-LI0-DIAGNOSTIC"
+      ],
+      "supports": "diagnostic combined early/late causal reweight and physical behavior with observable ordinary/internal functional depth effects",
+      "does_not_support": "development qualification before target/fresh 732xx; does not rehabilitate imported LA0/R1 negatives, require same-sign subdepth credit, or add attribution/value/planning owners"
     }
   ]
 }

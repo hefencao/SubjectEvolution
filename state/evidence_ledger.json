@@ -1847,6 +1847,38 @@
       ],
       "result": "Independent raw-only assessor recomputes every frozen ATTR-IE0 gate for 72601..72604 and reports 4/4 all-gates.",
       "claim_boundary": "Assessment of frozen ATTR-IE0 gates only."
+    },
+    {
+      "id": "EVID-ATTR-LA0-R1-REVIEW-IMPORTED",
+      "experiment_id": "ATTR-LI0",
+      "class": "POST_ATTR_IE0_DESIGN_REVIEW_IMPORTED",
+      "artifacts": [
+        "docs/迭代/v0.193_ATTR_LA0_R1_第二次校准后分层归因可识别性复审.md"
+      ],
+      "result": "Imported post-ATTR-IE0 review records prior LA0/R1 negative/calibration reasoning and depth-ablation diagnostics. The restored authoritative Git baseline does not contain those raw/target histories, so this artifact is design/root-cause input only, not promoted as repository formal evidence.",
+      "claim_boundary": "Historical design input only; ATTR-LI0 must stand on fresh preregistered evidence."
+    },
+    {
+      "id": "EVID-ATTR-LI0-OWNER-AUDIT",
+      "experiment_id": "ATTR-LI0",
+      "class": "OWNER_SOURCE_AUDIT",
+      "artifacts": [
+        "docs/results/ATTR_LI0_LAYERED_ATTRIBUTION_IDENTIFIABILITY_OWNER_AUDIT.md",
+        "docs/迭代/v0.193_ATTR_LI0_分层归因可识别性.md"
+      ],
+      "result": "Existing SG-38/SG-44 sampled-policy credit and ATTR-IE0 owners are sufficient. Study-only fixes ensure selected root token actually enters the graph and retained ordinary context remains a real causal path through the microstep; no shared runtime change.",
+      "claim_boundary": "Owner/source and identifiability design only; no development qualification."
+    },
+    {
+      "id": "EVID-ATTR-LI0-DIAGNOSTIC",
+      "experiment_id": "ATTR-LI0",
+      "class": "DIAGNOSTIC_ONLY_EXCLUDED_FROM_DEVELOPMENT",
+      "artifacts": [
+        "studies/d1z_subject_vm_layered_attribution_identifiability_ali0_v1/diagnostic_summary.json",
+        "tests/test_subject_vm_attr_li0_layered_identifiability.py"
+      ],
+      "result": "73101 and 73102 each complete 24 diagnostic cells and pass all current gates. Signal-contained ordinary reweight is negative in both, while internal/combined/physical reweights are positive; this validates that subdepth sign is observer-only rather than a qualification gate.",
+      "claim_boundary": "Diagnostic stability only; entire 731xx family excluded from development evidence."
     }
   ]
 }

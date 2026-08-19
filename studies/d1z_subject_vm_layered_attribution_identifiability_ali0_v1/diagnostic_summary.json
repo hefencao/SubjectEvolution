@@ -1,0 +1,49 @@
+{
+  "schema": "se-subject-vm-attr-li0-diagnostic-summary-v1",
+  "diagnostic_only": true,
+  "seed_family": "731xx",
+  "sources": [
+    {
+      "seed": 73101,
+      "record_count": 24,
+      "supported": true,
+      "failed_gates": [],
+      "recodings": {
+        "rest-contained": {
+          "ordinary_reweight": 0.135443314909935,
+          "internal_reweight": 1.0140905529260635,
+          "combined_reweight": 1.1495338678359985,
+          "physical_reweight": 1.625
+        },
+        "signal-contained": {
+          "ordinary_reweight": -0.06900160014629364,
+          "internal_reweight": 0.6754849404096603,
+          "combined_reweight": 0.6064833402633667,
+          "physical_reweight": 0.9166666666666666
+        }
+      }
+    },
+    {
+      "seed": 73102,
+      "record_count": 24,
+      "supported": true,
+      "failed_gates": [],
+      "recodings": {
+        "rest-contained": {
+          "ordinary_reweight": 0.1493670418858528,
+          "internal_reweight": 0.7307160273194313,
+          "combined_reweight": 0.8800830692052841,
+          "physical_reweight": 0.8749999999999999
+        },
+        "signal-contained": {
+          "ordinary_reweight": -0.10517691820859909,
+          "internal_reweight": 0.5486093163490295,
+          "combined_reweight": 0.44343239814043045,
+          "physical_reweight": 0.6666666666666666
+        }
+      }
+    }
+  ],
+  "all_supported": true,
+  "claim_boundary": "Diagnostic stability only; 731xx excluded from development evidence. Ordinary/internal signed reweights are observer outputs, not qualification sign gates."
+}

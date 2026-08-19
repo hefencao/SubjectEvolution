@@ -26,15 +26,17 @@
     "state/decision_ledger.json",
     "state/evidence_ledger.json"
   ],
-  "active_research_line": "ATTR-IE0-INTERNAL-COGNITIVE-ELIGIBILITY",
+  "active_research_line": "ATTR-LI0-LAYERED-ATTRIBUTION-IDENTIFIABILITY",
   "active_task": {
-    "id": "ATTR-IE0",
-    "type": "DEVELOPMENT_COMPONENT",
-    "status": "COMPLETE_DEVELOPMENT_SUPPORTED",
-    "purpose": "ATTR-IE0 closes only deeper internal eligibility participation in the existing SG-38/SG-44 distributed delayed-feedback credit substrate. Robbery layered-attribution behavior remains a separate next review."
+    "id": "ATTR-LI0",
+    "type": "DEVELOPMENT_STUDY",
+    "status": "DIAGNOSTIC_SUPPORTED_PREREG_SOURCE_READY",
+    "purpose": "Test the new identifiability question: early/late combined distributed causal attribution and physical behavior with one internal cognition depth, while ordinary/internal signed depth effects are causal-ablation observers rather than same-sign qualification gates."
   },
-  "active_experiment_id": "ATTR-IE0",
-  "next_experiment_ids": [],
+  "active_experiment_id": "ATTR-LI0",
+  "next_experiment_ids": [
+    "ATTR-LI0"
+  ],
   "hard_blocks": [
     "TOPO-T0"
   ],

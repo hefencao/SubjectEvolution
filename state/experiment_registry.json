@@ -1,7 +1,9 @@
 {
   "format_version": 1,
-  "active_experiment_id": "ATTR-IE0",
-  "next_experiment_ids": [],
+  "active_experiment_id": "ATTR-LI0",
+  "next_experiment_ids": [
+    "ATTR-LI0"
+  ],
   "experiments": [
     {
       "id": "SG-55",
@@ -2031,6 +2033,81 @@
         72604
       ],
       "result_summary": "Fresh 72601..72604 4/4 supported; independent raw-only 4/4 all-gates. Earlier ordinary eligibility/update is paired across arms; deeper internal eligibility and later learned update occur only intact; internal feedback plasticity remains zero."
+    },
+    {
+      "id": "ATTR-LI0",
+      "status": "DIAGNOSTIC_SUPPORTED_PREREG_SOURCE_READY",
+      "evidence_class": "DEVELOPMENT",
+      "source_doc": "docs/迭代/v0.193_ATTR_LI0_分层归因可识别性.md",
+      "purpose": "Test whether SG-44 early/late combined distributed causal attribution and physical behavior remain identifiable with a bounded internal cognition depth, using same-trained-model ordinary/internal depth ablation as observer rather than requiring every processing subdepth coefficient to share one sign.",
+      "stop_conditions": [
+        "Stop if the study requires a new attribution selector/network, reward/value/Q/planner, second memory, synthetic ObjectiveEvent, or shared runtime modification.",
+        "Stop if ordinary retained context and internal cognition are not both real sampled-policy causal paths into the final Action.",
+        "Stop if same-trained-model depth ablation mutates the source trained model or breaks microstep target identity.",
+        "Stop on frozen combined/physical/control failure; do not rescue by adding ordinary/internal sign gates."
+      ],
+      "support_conditions": [
+        "Both recodings and causal worlds satisfy inherited SG-44 physical and combined attribution floors with recall/value/write controls.",
+        "Combined early/late attribution reweight and physical behavior reweight are positive under both recodings.",
+        "Internal cognition participates and internal-eligibility-cut removes internal learned alignment while preserving ordinary credit.",
+        "Same-trained-model ordinary/internal/both ablation effects are finite and microstep-exact observer outputs; effect sign is not a qualification gate.",
+        "Fresh 73201..73204 and independent raw-only assessor satisfy all frozen gates."
+      ],
+      "protocol": {
+        "training_episodes": 96,
+        "probe_draws": 24,
+        "max_microsteps": 1,
+        "worlds": [
+          "exposure-causal",
+          "defense-causal"
+        ],
+        "recodings": [
+          "rest-contained",
+          "signal-contained"
+        ],
+        "arms": [
+          "intact",
+          "causal-recall-cut",
+          "noncausal-recall-cut",
+          "internal-eligibility-cut",
+          "zero-value",
+          "plasticity-write-cut"
+        ],
+        "execution": "record-isolated subprocesses with explicit --max-workers",
+        "diagnostic_seed_family": "731xx",
+        "planned_fresh_formal_seeds": [
+          73201,
+          73202,
+          73203,
+          73204
+        ]
+      },
+      "interpretation": "Combined early/late distributed causal attribution is the capability readout; ordinary/internal processing-depth signed contributions are symmetric causal-ablation observers and may differ in sign.",
+      "discriminates_explanations": [
+        "HYP-ATTRLIO-A-EXPOSURE",
+        "HYP-ATTRLIO-B-OWNER",
+        "HYP-ATTRLIO-C-VALUE",
+        "HYP-ATTRLIO-D-SELECTION",
+        "HYP-ATTRLIO-E-IDENTIFIABILITY"
+      ],
+      "new_mechanism": false,
+      "existing_route_reused": "SG-38/SG-44 robbery physics + sampled-policy eligibility/delayed feedback + LRQ0/QE0/MS0 + ATTR-IE0; study-only retained-context wiring and post-training ablation observer.",
+      "resource_policy": {
+        "parallel_workers_required": true,
+        "required_worker_flags": [
+          "--max-workers"
+        ],
+        "record_process_isolation_required": true
+      },
+      "runbook": "studies/d1z_subject_vm_layered_attribution_identifiability_ali0_v1/LOCAL_RUN_COMMANDS.md",
+      "evidence_ids": [
+        "EVID-ATTR-LA0-R1-REVIEW-IMPORTED",
+        "EVID-ATTR-LI0-OWNER-AUDIT",
+        "EVID-ATTR-LI0-DIAGNOSTIC"
+      ],
+      "stop_first_enforced": true,
+      "formal_evidence": false,
+      "diagnostic_summary": "73101 and 73102 diagnostic-only: 24/24 cells each, both source assessments supported with zero failed gates. Ordinary reweight is negative under signal-contained in both diagnostics while internal/combined/physical reweights remain positive; no subdepth sign gate is used."
     }
   ]
 }
