@@ -1188,6 +1188,14 @@
         "EVID-ATTR-IE0-OWNER-AUDIT",
         "EVID-ATTR-IE0-IMPLEMENTATION"
       ]
+    },
+    {
+      "id": "DEC-ATTR-IE0-DIAGNOSTIC-FREEZE",
+      "status": "ACTIVE",
+      "decision": "Freeze 725xx as diagnostic-only after 4/4 stability. Do not retune eligibility decay, feedback step scale, depth targets, cut semantics or feedback timing. Next step is authoritative prereg source freeze; fresh formal 72601..72604 remains unauthorized before target freeze.",
+      "evidence_ids": [
+        "EVID-ATTR-IE0-DIAGNOSTIC"
+      ]
     }
   ]
 }

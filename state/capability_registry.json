@@ -489,11 +489,12 @@
     },
     {
       "id": "CAP-ATTR-IE0-INTERNAL-COGNITIVE-ELIGIBILITY",
-      "status": "DESIGN_IMPLEMENTED_NOT_RUN_EXISTING_OWNER_ROUTE",
+      "status": "PREREGISTRATION_SOURCE_READY_DIAGNOSTIC_ONLY",
       "owner": "Existing Subject Graph local eligibility + delayed feedback plasticity; activation permission split only",
       "evidence_ids": [
         "EVID-ATTR-IE0-OWNER-AUDIT",
-        "EVID-ATTR-IE0-IMPLEMENTATION"
+        "EVID-ATTR-IE0-IMPLEMENTATION",
+        "EVID-ATTR-IE0-DIAGNOSTIC"
       ],
       "supports": "candidate deeper internal cognition participation in existing distributed eligibility credit carrier while internal feedback-plasticity writes remain suppressed",
       "does_not_support": "arbitrary-depth correct credit, direct DAG credit assignment, selected-locus production attribution, learned microstep use/stop, value/Q/planner/memory/topology"

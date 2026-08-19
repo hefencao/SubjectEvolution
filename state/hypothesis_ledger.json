@@ -1762,7 +1762,7 @@
     },
     {
       "issue_id": "ISSUE-ATTR-IE0",
-      "status": "ACTIVE_DESIGN_IMPLEMENTED_NOT_RUN",
+      "status": "PREREGISTRATION_SOURCE_READY_DIAGNOSTIC_ONLY",
       "question": "After IT0 restores ordered internal ThoughtEvent DAG nodes, can deeper internal cognition participate in the existing distributed eligibility->delayed-feedback credit substrate, or is the remaining gap exposure, owner/wiring, value, selection/training pressure, or identifiability?",
       "competing_explanations": [
         {
@@ -1780,7 +1780,7 @@
         {
           "id": "HYP-ATTRIE0-B-OWNER",
           "class": "B_owner_missing",
-          "status": "SUPPORTED_CONCRETE_PERMISSION_WIRING_GAP",
+          "status": "SUPPORTED_DIAGNOSTIC_PERMISSION_ROUTE",
           "statement": "Existing eligibility and feedback-plasticity owners are sufficient, but one coarse enable_learning_writes switch disables eligibility on later internal activations together with feedback plasticity.",
           "evidence_ids": [
             "EVID-ATTR-IE0-OWNER-AUDIT",
@@ -1813,7 +1813,7 @@
         {
           "id": "HYP-ATTRIE0-E-IDENTIFIABILITY",
           "class": "E_task_not_identifiable",
-          "status": "CANDIDATE_TWO_DEPTH_ELIGIBILITY_CUT_IDENTIFIABLE",
+          "status": "SUPPORTED_DIAGNOSTIC_TWO_DEPTH_ELIGIBILITY_CUT",
           "statement": "Distinct earlier/deeper edge targets plus an internal-eligibility cut can isolate deeper credit participation while keeping delayed feedback and earlier eligibility paired.",
           "evidence_ids": [
             "EVID-ATTR-IE0-IMPLEMENTATION"
