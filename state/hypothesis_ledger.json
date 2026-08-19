@@ -1701,7 +1701,7 @@
     },
     {
       "issue_id": "ISSUE-PRED-IT0",
-      "status": "PREREGISTRATION_SOURCE_READY",
+      "status": "PREREGISTERED_NOT_RUN",
       "question": "Can existing ThoughtEvent ownership preserve the causal token/lineage of bounded internal microsteps without a second memory or synthetic physical event?",
       "competing_explanations": [
         {
@@ -1712,9 +1712,7 @@
           "evidence_ids": [
             "EVID-PRED-IT0-OWNER-AUDIT"
           ],
-          "next_experiment_ids": [
-            "PRED-IT0"
-          ]
+          "next_experiment_ids": []
         },
         {
           "id": "HYP-PREDIT0-B-OWNER",
@@ -1726,9 +1724,7 @@
             "EVID-PRED-IT0-IMPLEMENTATION",
             "EVID-PRED-IT0-DIAGNOSTIC"
           ],
-          "next_experiment_ids": [
-            "PRED-IT0"
-          ]
+          "next_experiment_ids": []
         },
         {
           "id": "HYP-PREDIT0-C-VALUE",
@@ -1759,9 +1755,7 @@
             "EVID-PRED-IT0-IMPLEMENTATION",
             "EVID-PRED-IT0-DIAGNOSTIC"
           ],
-          "next_experiment_ids": [
-            "PRED-IT0"
-          ]
+          "next_experiment_ids": []
         }
       ]
     }
@@ -1964,7 +1958,7 @@
     },
     {
       "id": "MECH-PRED-IT0",
-      "status": "DIAGNOSTIC_SUPPORTED_NOT_PREREGISTERED",
+      "status": "PREREGISTERED_NOT_RUN",
       "mechanism_kind": "persistence-route",
       "statement": "Materialize only continuing microstep activation tokens into the existing ThoughtEvent arena with bounded same-tick cognition ordinals and deterministic internal IDs; link previous internal and actual causal ingress, then link final ordinary event to last internal node.",
       "unexplained_observation_evidence_ids": [
@@ -1973,8 +1967,8 @@
         "EVID-PRED-IT0-OWNER-AUDIT"
       ],
       "existing_mechanisms_inadequate_reason": "Existing arena can represent events but its tick-only parent order and scheduler discard truncate intermediate microstep ancestry.",
-      "next_experiment_id": "PRED-IT0",
-      "note": "72101..72104 diagnostic-only 4/4 supported; assay observation bugs corrected without mechanism retuning. Formal 722xx still blocked on canonical target freeze."
+      "next_experiment_id": null,
+      "note": "Canonical target 51c70cb6de6e frozen from source 3b21bd1ba78c; formal 72201..72204 authorized but not yet executed. 721xx excluded."
     }
   ],
   "mechanism_admission_rule": {
