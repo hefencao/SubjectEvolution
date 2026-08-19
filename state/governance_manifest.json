@@ -30,8 +30,8 @@
   "active_task": {
     "id": "PRED-QC0",
     "type": "DEVELOPMENT_COMPONENT",
-    "status": "DESIGN_IMPLEMENTED_NOT_RUN",
-    "purpose": "Qualify only QE0 emitted Shared Recall Request -> one-shot owner-matched next-world-tick Shared Recall consumption with mandatory source-event exclusion. Source audit records that ordinary next-tick cognition is separated by real Action/environment/world mutation and therefore is not frozen-world microstep cognition."
+    "status": "PREREGISTRATION_SOURCE_READY",
+    "purpose": "PRED-QC0 diagnostic 71501..71504 is 4/4 under frozen age-1 owner-safe carry/self-exclusion gates; freeze source and canonical target before any fresh 716xx. Microstep remains unadmitted."
   },
   "active_experiment_id": "PRED-QC0",
   "next_experiment_ids": [

@@ -429,11 +429,12 @@
     },
     {
       "id": "CAP-PRED-QC0-CROSS-TICK-QUERY-CARRY",
-      "status": "DESIGN_IMPLEMENTED_NOT_RUN",
+      "status": "PREREGISTRATION_SOURCE_READY",
       "owner": "Existing QE0 emitted request + runtime one-shot owner-identity transport + LRQ0 Shared ThoughtEvent Recall selector; no new memory owner",
       "evidence_ids": [
         "EVID-PRED-QC0-OWNER-AUDIT",
-        "EVID-PRED-QC0-IMPLEMENTATION"
+        "EVID-PRED-QC0-IMPLEMENTATION",
+        "EVID-PRED-QC0-DIAGNOSTIC"
       ],
       "supports": "default-off age-1 entity+subject-matched emitted-request carry into the next ordinary SubjectVM activation with just-committed source-event exclusion",
       "does_not_support": "frozen-world cognition, same-world-tick request consumption, cognitive microsteps, autonomous query learning, value/Q/planning or topology"

@@ -1030,6 +1030,14 @@
         "EVID-PRED-QC0-OWNER-AUDIT",
         "EVID-PRED-QC0-IMPLEMENTATION"
       ]
+    },
+    {
+      "id": "DEC-PRED-QC0-DIAGNOSTIC",
+      "status": "PREREGISTRATION_CANDIDATE",
+      "decision": "Diagnostic 71501..71504 4/4 supports frozen QC0 transport/self-exclusion gates without retuning. Freeze current source before any 716xx execution; entire 715xx family remains diagnostic-only.",
+      "evidence_ids": [
+        "EVID-PRED-QC0-DIAGNOSTIC"
+      ]
     }
   ]
 }
