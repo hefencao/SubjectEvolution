@@ -1,0 +1,72 @@
+{
+  "schema": "se-subject-vm-attr-lq0-record-v1",
+  "stage": "ATTR-LQ0",
+  "target_sha256": "9589d1c355132b12e895b0253071f46e9a839818f28070ec9cc60615001942e7",
+  "seed": 73607,
+  "world": "defense-causal",
+  "recoding": "signal-contained",
+  "arm": "plasticity-write-cut",
+  "parameters": {
+    "training_episodes": 96,
+    "paired_probe_draws": 24,
+    "max_microsteps": 1,
+    "causal_combined_alignment_floor": 0.25,
+    "pair_action_fraction_floor": 0.98
+  },
+  "causal_stage": "stage-b",
+  "noncausal_stage": "stage-a",
+  "ordinary_alignment": {
+    "stage-a": 0.0,
+    "stage-b": 0.0
+  },
+  "internal_alignment": {
+    "stage-a": 0.0,
+    "stage-b": 0.0
+  },
+  "combined_alignment": {
+    "stage-a": 0.0,
+    "stage-b": 0.0
+  },
+  "causal_ordinary_alignment": 0.0,
+  "causal_internal_alignment": 0.0,
+  "causal_combined_alignment": 0.0,
+  "paired": {
+    "stage-a": {
+      "effect": 0.0,
+      "base_contained_fraction": 0.5,
+      "ablated_contained_fraction": 0.5,
+      "action_equal_fraction": 1.0,
+      "contained_equal_fraction": 1.0,
+      "nonzero_pair_count": 0,
+      "positive_pair_count": 0,
+      "negative_pair_count": 0,
+      "draw_count": 24
+    },
+    "stage-b": {
+      "effect": 0.0,
+      "base_contained_fraction": 0.4166666666666667,
+      "ablated_contained_fraction": 0.4166666666666667,
+      "action_equal_fraction": 1.0,
+      "contained_equal_fraction": 1.0,
+      "nonzero_pair_count": 0,
+      "positive_pair_count": 0,
+      "negative_pair_count": 0,
+      "draw_count": 24
+    }
+  },
+  "causal_paired_effect": 0.0,
+  "training": {
+    "feedback_routed_episodes": 60,
+    "updated_edge_total": 480,
+    "microstep_exact": true,
+    "pre_delayed_write_exact": true,
+    "pair_action_fraction": 1.0
+  },
+  "audit": {
+    "study_only": true,
+    "shared_runtime_modified": false,
+    "paired_observer": "ATTR-CI0 qualified common-random-number learned-path ablation",
+    "li0_negative_preserved": true
+  },
+  "record_sha256": "a660a2f329c00750c6d997e788bc62599e8d679c7c39e830dfb1930f34ab4409"
+}

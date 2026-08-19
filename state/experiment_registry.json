@@ -2207,7 +2207,7 @@
     },
     {
       "id": "ATTR-LQ0",
-      "status": "PREREGISTERED_NOT_RUN",
+      "status": "COMPLETE_DEVELOPMENT_NOT_SUPPORTED_ROOT_CAUSE_REVIEW",
       "evidence_class": "DEVELOPMENT",
       "source_doc": "docs/迭代/v0.193_ATTR_LQ0_分层归因配对observer再资格化.md",
       "purpose": "New preregistered layered-attribution qualification using CI0 paired physical controls while preserving LI0 frozen negative evidence.",
@@ -2279,10 +2279,13 @@
       "evidence_ids": [
         "EVID-ATTR-LQ0-OWNER-AUDIT",
         "EVID-ATTR-LQ0-DIAGNOSTIC",
-        "EVID-ATTR-LQ0-TARGET-FREEZE"
+        "EVID-ATTR-LQ0-TARGET-FREEZE",
+        "EVID-ATTR-LQ0-DEVELOPMENT",
+        "EVID-ATTR-LQ0-INDEPENDENT",
+        "EVID-ATTR-LQ0-ROOT-CAUSE"
       ],
       "stop_first_enforced": true,
-      "formal_evidence": false,
+      "formal_evidence": true,
       "diagnostic_summary": "73501 diagnostic-only: 23/24 cell gates, only rest-contained/defense causal combined floor fails; paired controls healthy. 73502: 24/24 gates. No gate retuning; 7/8 source aggregation inherited from SG-44.",
       "target_path": "studies/d1z_subject_vm_layered_attribution_qualification_alq0_v1/target.json",
       "target_identity": "9589d1c355132b12e895b0253071f46e9a839818f28070ec9cc60615001942e7",
@@ -2296,7 +2299,8 @@
         73606,
         73607,
         73608
-      ]
+      ],
+      "formal_result": "5/8 fresh sources qualified; frozen target requires >=7/8; NOT_SUPPORTED."
     }
   ]
 }

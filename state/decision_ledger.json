@@ -1292,6 +1292,16 @@
       "evidence_ids": [
         "EVID-ATTR-LQ0-TARGET-FREEZE"
       ]
+    },
+    {
+      "id": "DEC-ATTR-LQ0-FORMAL-NEGATIVE",
+      "status": "ACTIVE",
+      "decision": "Freeze ATTR-LQ0 as DEVELOPMENT_NOT_SUPPORTED: 5/8 fresh sources qualified vs frozen >=7/8 requirement. Do not lower paired physical reweight gate, add experience, add seeds, or introduce a new attribution owner. Review learned-credit→behavior stage mapping / probe-state decomposition first.",
+      "evidence_ids": [
+        "EVID-ATTR-LQ0-DEVELOPMENT",
+        "EVID-ATTR-LQ0-INDEPENDENT",
+        "EVID-ATTR-LQ0-ROOT-CAUSE"
+      ]
     }
   ]
 }

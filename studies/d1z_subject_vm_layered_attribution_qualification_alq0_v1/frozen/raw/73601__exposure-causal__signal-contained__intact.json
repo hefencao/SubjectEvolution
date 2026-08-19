@@ -1,0 +1,72 @@
+{
+  "schema": "se-subject-vm-attr-lq0-record-v1",
+  "stage": "ATTR-LQ0",
+  "target_sha256": "9589d1c355132b12e895b0253071f46e9a839818f28070ec9cc60615001942e7",
+  "seed": 73601,
+  "world": "exposure-causal",
+  "recoding": "signal-contained",
+  "arm": "intact",
+  "parameters": {
+    "training_episodes": 96,
+    "paired_probe_draws": 24,
+    "max_microsteps": 1,
+    "causal_combined_alignment_floor": 0.25,
+    "pair_action_fraction_floor": 0.98
+  },
+  "causal_stage": "stage-a",
+  "noncausal_stage": "stage-b",
+  "ordinary_alignment": {
+    "stage-a": -0.0642913281917572,
+    "stage-b": -0.1949518769979477
+  },
+  "internal_alignment": {
+    "stage-a": 0.38619348406791687,
+    "stage-b": -0.1949518769979477
+  },
+  "combined_alignment": {
+    "stage-a": 0.32190215587615967,
+    "stage-b": -0.3899037539958954
+  },
+  "causal_ordinary_alignment": -0.0642913281917572,
+  "causal_internal_alignment": 0.38619348406791687,
+  "causal_combined_alignment": 0.32190215587615967,
+  "paired": {
+    "stage-a": {
+      "effect": 0.4583333333333333,
+      "base_contained_fraction": 1.0,
+      "ablated_contained_fraction": 0.5416666666666666,
+      "action_equal_fraction": 0.5416666666666666,
+      "contained_equal_fraction": 0.5416666666666666,
+      "nonzero_pair_count": 11,
+      "positive_pair_count": 11,
+      "negative_pair_count": 0,
+      "draw_count": 24
+    },
+    "stage-b": {
+      "effect": -0.5416666666666666,
+      "base_contained_fraction": 0.0,
+      "ablated_contained_fraction": 0.5416666666666666,
+      "action_equal_fraction": 0.4583333333333333,
+      "contained_equal_fraction": 0.4583333333333333,
+      "nonzero_pair_count": 13,
+      "positive_pair_count": 0,
+      "negative_pair_count": 13,
+      "draw_count": 24
+    }
+  },
+  "causal_paired_effect": 0.4583333333333333,
+  "training": {
+    "feedback_routed_episodes": 12,
+    "updated_edge_total": 96,
+    "microstep_exact": true,
+    "pre_delayed_write_exact": true,
+    "pair_action_fraction": 1.0
+  },
+  "audit": {
+    "study_only": true,
+    "shared_runtime_modified": false,
+    "paired_observer": "ATTR-CI0 qualified common-random-number learned-path ablation",
+    "li0_negative_preserved": true
+  },
+  "record_sha256": "d894deb7cf91d14a6386f03498730ed9ad71819c7dadaba2d4572c82759b34c5"
+}

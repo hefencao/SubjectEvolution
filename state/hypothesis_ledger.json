@@ -1949,7 +1949,7 @@
     },
     {
       "issue_id": "ISSUE-ATTR-LQ0",
-      "status": "DESIGN_IMPLEMENTED_NOT_RUN",
+      "status": "FORMAL_NOT_SUPPORTED_ROOT_CAUSE_REVIEW",
       "question": "With CI0 paired physical control observer, does SG-44 early/late combined distributed attribution requalify under the original 7/8 source aggregation semantics?",
       "competing_explanations": [
         {
@@ -1960,9 +1960,7 @@
           "evidence_ids": [
             "EVID-ATTR-LQ0-DIAGNOSTIC"
           ],
-          "next_experiment_ids": [
-            "ATTR-LQ0"
-          ]
+          "next_experiment_ids": []
         },
         {
           "id": "HYP-ATTRLQ0-B-OWNER",
@@ -1972,9 +1970,7 @@
           "evidence_ids": [
             "EVID-ATTR-LQ0-OWNER-AUDIT"
           ],
-          "next_experiment_ids": [
-            "ATTR-LQ0"
-          ]
+          "next_experiment_ids": []
         },
         {
           "id": "HYP-ATTRLQ0-C-VALUE",
@@ -1997,16 +1993,16 @@
         {
           "id": "HYP-ATTRLQ0-E-IDENTIFIABILITY",
           "class": "E_task_not_identifiable",
-          "status": "PAIRED_OBSERVER_CLOSED_SOURCE_ROBUSTNESS_PENDING",
-          "statement": "CI0 closes the independent-probe control observer failure; LQ0 now tests source-level robustness using SG-44-compatible 7/8 aggregation with unchanged cell floors.",
+          "status": "LEARNED_TO_BEHAVIOR_MAPPING_IDENTIFIABILITY_PENDING",
+          "statement": "CI0 paired control observer remains healthy. LQ0 residual is that combined learned stage reweight is positive while paired learned-path physical stage reweight is 0/negative in 3/8 fresh sources; source-first final Action mapping/probe-state decomposition review required.",
           "evidence_ids": [
             "EVID-ATTR-CI0-DEVELOPMENT",
             "EVID-ATTR-LQ0-OWNER-AUDIT",
-            "EVID-ATTR-LQ0-DIAGNOSTIC"
+            "EVID-ATTR-LQ0-DIAGNOSTIC",
+            "EVID-ATTR-LQ0-DEVELOPMENT",
+            "EVID-ATTR-LQ0-ROOT-CAUSE"
           ],
-          "next_experiment_ids": [
-            "ATTR-LQ0"
-          ]
+          "next_experiment_ids": []
         }
       ]
     }

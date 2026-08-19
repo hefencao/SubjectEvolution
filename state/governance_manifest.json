@@ -30,8 +30,8 @@
   "active_task": {
     "id": "ATTR-LQ0",
     "type": "DEVELOPMENT_STUDY",
-    "status": "PREREGISTERED_NOT_RUN",
-    "purpose": "ATTR-LQ0 target 9589d1c35513 frozen from source 5fa61d6c0d57; fresh 73601..73608 are now the only authorized development seeds, require >=7/8. 735xx diagnostic-only; LI0 negative preserved."
+    "status": "COMPLETE_DEVELOPMENT_NOT_SUPPORTED_ROOT_CAUSE_REVIEW",
+    "purpose": "ATTR-LQ0 formal 73601..73608 complete: 5/8 sources qualify, below frozen >=7/8. Three failures are paired physical stage-reweight only while learned combined reweight remains positive. Freeze negative; next=[]; source-first learned-credit→behavior mapping review."
   },
   "active_experiment_id": "ATTR-LQ0",
   "next_experiment_ids": [],

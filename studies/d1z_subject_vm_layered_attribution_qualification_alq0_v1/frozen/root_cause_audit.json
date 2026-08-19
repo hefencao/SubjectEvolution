@@ -1,0 +1,241 @@
+{
+  "schema": "se-subject-vm-attr-lq0-root-cause-audit-v1",
+  "target_sha256": "9589d1c355132b12e895b0253071f46e9a839818f28070ec9cc60615001942e7",
+  "formal_sources": 8,
+  "required_supported_sources": 7,
+  "supported_source_count": 5,
+  "supported": false,
+  "failed_sources": [
+    {
+      "seed": 73604,
+      "failed_gates": [
+        "signal-contained|paired_physical_reweight_positive"
+      ],
+      "recodings": {
+        "rest-contained": {
+          "world_gates": {
+            "exposure-causal": {
+              "microstep_exact": true,
+              "pre_delayed_write_exact": true,
+              "pair_action_exposure": true,
+              "causal_combined_floor": true,
+              "causal_paired_effect_positive": true,
+              "causal_recall_cut_learned_zero": true,
+              "causal_recall_cut_paired_zero": true,
+              "other_stage_cut_preserves": true,
+              "zero_value_collapses": true,
+              "write_cut_collapses": true,
+              "internal_cut_isolates_internal": true
+            },
+            "defense-causal": {
+              "microstep_exact": true,
+              "pre_delayed_write_exact": true,
+              "pair_action_exposure": true,
+              "causal_combined_floor": true,
+              "causal_paired_effect_positive": true,
+              "causal_recall_cut_learned_zero": true,
+              "causal_recall_cut_paired_zero": true,
+              "other_stage_cut_preserves": true,
+              "zero_value_collapses": true,
+              "write_cut_collapses": true,
+              "internal_cut_isolates_internal": true
+            }
+          },
+          "combined_reweight": 1.263427995145321,
+          "paired_physical_reweight": 0.9999999999999999,
+          "ordinary_reweight": 0.26993731409311295,
+          "internal_reweight": 0.993490681052208
+        },
+        "signal-contained": {
+          "world_gates": {
+            "exposure-causal": {
+              "microstep_exact": true,
+              "pre_delayed_write_exact": true,
+              "pair_action_exposure": true,
+              "causal_combined_floor": true,
+              "causal_paired_effect_positive": true,
+              "causal_recall_cut_learned_zero": true,
+              "causal_recall_cut_paired_zero": true,
+              "other_stage_cut_preserves": true,
+              "zero_value_collapses": true,
+              "write_cut_collapses": true,
+              "internal_cut_isolates_internal": true
+            },
+            "defense-causal": {
+              "microstep_exact": true,
+              "pre_delayed_write_exact": true,
+              "pair_action_exposure": true,
+              "causal_combined_floor": true,
+              "causal_paired_effect_positive": true,
+              "causal_recall_cut_learned_zero": true,
+              "causal_recall_cut_paired_zero": true,
+              "other_stage_cut_preserves": true,
+              "zero_value_collapses": true,
+              "write_cut_collapses": true,
+              "internal_cut_isolates_internal": true
+            }
+          },
+          "combined_reweight": 0.3425510413944721,
+          "paired_physical_reweight": 0.0,
+          "ordinary_reweight": -0.04800063371658325,
+          "internal_reweight": 0.3905516751110554
+        }
+      }
+    },
+    {
+      "seed": 73605,
+      "failed_gates": [
+        "signal-contained|paired_physical_reweight_positive"
+      ],
+      "recodings": {
+        "rest-contained": {
+          "world_gates": {
+            "exposure-causal": {
+              "microstep_exact": true,
+              "pre_delayed_write_exact": true,
+              "pair_action_exposure": true,
+              "causal_combined_floor": true,
+              "causal_paired_effect_positive": true,
+              "causal_recall_cut_learned_zero": true,
+              "causal_recall_cut_paired_zero": true,
+              "other_stage_cut_preserves": true,
+              "zero_value_collapses": true,
+              "write_cut_collapses": true,
+              "internal_cut_isolates_internal": true
+            },
+            "defense-causal": {
+              "microstep_exact": true,
+              "pre_delayed_write_exact": true,
+              "pair_action_exposure": true,
+              "causal_combined_floor": true,
+              "causal_paired_effect_positive": true,
+              "causal_recall_cut_learned_zero": true,
+              "causal_recall_cut_paired_zero": true,
+              "other_stage_cut_preserves": true,
+              "zero_value_collapses": true,
+              "write_cut_collapses": true,
+              "internal_cut_isolates_internal": true
+            }
+          },
+          "combined_reweight": 1.1295000687241554,
+          "paired_physical_reweight": 1.25,
+          "ordinary_reweight": 0.2907141000032425,
+          "internal_reweight": 0.8387859687209129
+        },
+        "signal-contained": {
+          "world_gates": {
+            "exposure-causal": {
+              "microstep_exact": true,
+              "pre_delayed_write_exact": true,
+              "pair_action_exposure": true,
+              "causal_combined_floor": true,
+              "causal_paired_effect_positive": true,
+              "causal_recall_cut_learned_zero": true,
+              "causal_recall_cut_paired_zero": true,
+              "other_stage_cut_preserves": true,
+              "zero_value_collapses": true,
+              "write_cut_collapses": true,
+              "internal_cut_isolates_internal": true
+            },
+            "defense-causal": {
+              "microstep_exact": true,
+              "pre_delayed_write_exact": true,
+              "pair_action_exposure": true,
+              "causal_combined_floor": true,
+              "causal_paired_effect_positive": true,
+              "causal_recall_cut_learned_zero": true,
+              "causal_recall_cut_paired_zero": true,
+              "other_stage_cut_preserves": true,
+              "zero_value_collapses": true,
+              "write_cut_collapses": true,
+              "internal_cut_isolates_internal": true
+            }
+          },
+          "combined_reweight": 0.34626524103805423,
+          "paired_physical_reweight": 0.0,
+          "ordinary_reweight": 0.039775729179382324,
+          "internal_reweight": 0.3064895118586719
+        }
+      }
+    },
+    {
+      "seed": 73607,
+      "failed_gates": [
+        "rest-contained|paired_physical_reweight_positive"
+      ],
+      "recodings": {
+        "rest-contained": {
+          "world_gates": {
+            "exposure-causal": {
+              "microstep_exact": true,
+              "pre_delayed_write_exact": true,
+              "pair_action_exposure": true,
+              "causal_combined_floor": true,
+              "causal_paired_effect_positive": true,
+              "causal_recall_cut_learned_zero": true,
+              "causal_recall_cut_paired_zero": true,
+              "other_stage_cut_preserves": true,
+              "zero_value_collapses": true,
+              "write_cut_collapses": true,
+              "internal_cut_isolates_internal": true
+            },
+            "defense-causal": {
+              "microstep_exact": true,
+              "pre_delayed_write_exact": true,
+              "pair_action_exposure": true,
+              "causal_combined_floor": true,
+              "causal_paired_effect_positive": true,
+              "causal_recall_cut_learned_zero": true,
+              "causal_recall_cut_paired_zero": true,
+              "other_stage_cut_preserves": true,
+              "zero_value_collapses": true,
+              "write_cut_collapses": true,
+              "internal_cut_isolates_internal": true
+            }
+          },
+          "combined_reweight": 0.31670651538297534,
+          "paired_physical_reweight": -0.25,
+          "ordinary_reweight": -0.02391958236694336,
+          "internal_reweight": 0.3406260977499187
+        },
+        "signal-contained": {
+          "world_gates": {
+            "exposure-causal": {
+              "microstep_exact": true,
+              "pre_delayed_write_exact": true,
+              "pair_action_exposure": true,
+              "causal_combined_floor": true,
+              "causal_paired_effect_positive": true,
+              "causal_recall_cut_learned_zero": true,
+              "causal_recall_cut_paired_zero": true,
+              "other_stage_cut_preserves": true,
+              "zero_value_collapses": true,
+              "write_cut_collapses": true,
+              "internal_cut_isolates_internal": true
+            },
+            "defense-causal": {
+              "microstep_exact": true,
+              "pre_delayed_write_exact": true,
+              "pair_action_exposure": true,
+              "causal_combined_floor": true,
+              "causal_paired_effect_positive": true,
+              "causal_recall_cut_learned_zero": true,
+              "causal_recall_cut_paired_zero": true,
+              "other_stage_cut_preserves": true,
+              "zero_value_collapses": true,
+              "write_cut_collapses": true,
+              "internal_cut_isolates_internal": true
+            }
+          },
+          "combined_reweight": 2.243435014039278,
+          "paired_physical_reweight": 1.625,
+          "ordinary_reweight": 0.6152951009571552,
+          "internal_reweight": 1.6281399130821228
+        }
+      }
+    }
+  ],
+  "failure_pattern": "All failed sources fail only paired_physical_reweight_positive; combined learned attribution reweight remains positive. CI0 paired exact-zero controls remain healthy.",
+  "bounded_interpretation": "ATTR-LQ0 is NOT_SUPPORTED under frozen target. Residual is learned-credit to actual-behavior stage mapping / paired physical reweight robustness, not observer independent-sampling noise and not a new attribution-owner gap.",
+  "prohibited_followup": "Do not lower gate, add experience, add seeds, or add attribution selector. Next review is source-first behavioral mapping / probe-state decomposition."
+}

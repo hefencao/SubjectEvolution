@@ -1999,6 +1999,38 @@
       ],
       "result": "Canonical target 9589d1c355132b12e895b0253071f46e9a839818f28070ec9cc60615001942e7 frozen from authoritative source 5fa61d6c0d57bdfc219539f00ab5f4cbdfcc66e9; 12/12 source identity exact. Fresh 73601..73608 not yet executed; require >=7/8.",
       "claim_boundary": "Preregistration identity only; no formal development evidence."
+    },
+    {
+      "id": "EVID-ATTR-LQ0-DEVELOPMENT",
+      "experiment_id": "ATTR-LQ0",
+      "class": "DEVELOPMENT_FORMAL_NEGATIVE",
+      "artifacts": [
+        "studies/d1z_subject_vm_layered_attribution_qualification_alq0_v1/frozen/development_report.json",
+        "docs/results/ATTR_LQ0_LAYERED_ATTRIBUTION_QUALIFICATION_DEVELOPMENT.md"
+      ],
+      "result": "Fresh 73601..73608: 5/8 qualified, below frozen >=7/8; 192/192 records complete.",
+      "claim_boundary": "Formal NOT_SUPPORTED; no capability promotion."
+    },
+    {
+      "id": "EVID-ATTR-LQ0-INDEPENDENT",
+      "experiment_id": "ATTR-LQ0",
+      "class": "INDEPENDENT_RAW_ONLY_ASSESSMENT",
+      "artifacts": [
+        "studies/d1z_subject_vm_layered_attribution_qualification_alq0_v1/frozen/independent_assessment.json"
+      ],
+      "result": "Independent assessor reproduces 5/8 and NOT_SUPPORTED.",
+      "claim_boundary": "Assessment only; no post-hoc gate changes."
+    },
+    {
+      "id": "EVID-ATTR-LQ0-ROOT-CAUSE",
+      "experiment_id": "ATTR-LQ0",
+      "class": "POST_FORMAL_ROOT_CAUSE_AUDIT",
+      "artifacts": [
+        "studies/d1z_subject_vm_layered_attribution_qualification_alq0_v1/frozen/root_cause_audit.json",
+        "docs/results/ATTR_LQ0_LAYERED_ATTRIBUTION_QUALIFICATION_DEVELOPMENT.md"
+      ],
+      "result": "All three failed sources fail only paired_physical_reweight_positive while combined learned attribution reweight stays positive; CI0 exact-zero controls remain healthy.",
+      "claim_boundary": "Supports source-first learned-credit→behavior mapping review; does not post-hoc rehabilitate LQ0."
     }
   ]
 }
