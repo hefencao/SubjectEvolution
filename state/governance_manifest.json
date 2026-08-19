@@ -30,8 +30,8 @@
   "active_task": {
     "id": "PRED-QC0",
     "type": "DEVELOPMENT_COMPONENT",
-    "status": "PREREGISTERED_NOT_RUN",
-    "purpose": "PRED-QC0 canonical target 626539f5c710 frozen from source bf875bd89e58; fresh 71601..71604 are the only authorized development seeds. 715xx remains diagnostic-only. Microstep remains unadmitted."
+    "status": "COMPLETE_DEVELOPMENT_SUPPORTED",
+    "purpose": "PRED-QC0 fresh 71601..71604 4/4 supports owner-safe one-world-tick QE0 request carry with mandatory source-event exclusion. Next-tick continuation is now a real alternative but source timing shows it is post-world and not frozen-world cognition; microstep remains unadmitted pending a concrete pre-action multi-hop necessity task."
   },
   "active_experiment_id": "PRED-QC0",
   "next_experiment_ids": [],

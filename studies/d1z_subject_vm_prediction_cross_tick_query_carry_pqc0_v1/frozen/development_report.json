@@ -1,0 +1,21 @@
+{
+  "schema": "se-subject-vm-pred-qc0-development-report-v1",
+  "stage": "PRED-QC0",
+  "target_sha256": "626539f5c71008511c5a7095d750d51388a383d4b73c3fceb61528177aede005",
+  "source_count": 4,
+  "supported_source_count": 4,
+  "all_supported": true,
+  "statuses": {
+    "71601": "SUPPORTED",
+    "71602": "SUPPORTED",
+    "71603": "SUPPORTED",
+    "71604": "SUPPORTED"
+  },
+  "record_sha256": {
+    "71601": "fa05076b07b80f2411057e594a890e61fab8013e1bc3c7abde9882c3afb8862f",
+    "71602": "879725972a56661fb3f7893b56fea2b45815380a79fd57be4f877346c284dd9b",
+    "71603": "089c8cc46ff596c6f88c4a468cc452b3ccc8bb755681ac66cee462bf417df4ca",
+    "71604": "617bfb4200705c4b4674532dfcbfaae0f70157c4963944091d578deec25db2fa"
+  },
+  "claim_boundary": "bounded owner-safe one-world-tick transport of QE0 emitted Shared Recall requests; not frozen-world cognition, microsteps, next-tick sufficiency, value or planning"
+}

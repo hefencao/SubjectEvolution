@@ -1046,6 +1046,15 @@
       "evidence_ids": [
         "EVID-PRED-QC0-TARGET-FREEZE"
       ]
+    },
+    {
+      "id": "DEC-PRED-QC0-DEVELOPMENT",
+      "status": "ACCEPTED_BOUNDED",
+      "decision": "Accept PRED-QC0 only as owner-safe one-world-tick QE0 request carry with mandatory source-event exclusion. Next-tick continuation is a real alternative but is separated by ordinary world transition and therefore not equivalent to frozen-world cognition. Do not admit microsteps until a concrete pre-action multi-hop task demonstrates same-world-tick consumption necessity.",
+      "evidence_ids": [
+        "EVID-PRED-QC0-DEVELOPMENT",
+        "EVID-PRED-QC0-INDEPENDENT-ASSESSMENT"
+      ]
     }
   ]
 }

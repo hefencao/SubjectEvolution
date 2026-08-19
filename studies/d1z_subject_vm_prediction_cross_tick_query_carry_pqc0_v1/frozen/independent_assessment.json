@@ -1,0 +1,85 @@
+{
+  "schema": "se-subject-vm-pred-qc0-independent-assessment-v1",
+  "target_sha256": "626539f5c71008511c5a7095d750d51388a383d4b73c3fceb61528177aede005",
+  "source_count": 4,
+  "supported_source_count": 4,
+  "all_gates": true,
+  "sources": [
+    {
+      "seed": 71601,
+      "gates": {
+        "initial_qe0_selection_exact": true,
+        "branch_emitted_request_exact": true,
+        "intact_age_one_selects_target": true,
+        "solver_intact_selects_same_target": true,
+        "source_exclusion_exact": true,
+        "no_exclusion_selects_self_source": true,
+        "same_tick_read_preserves_pending": true,
+        "successful_carry_is_one_shot": true,
+        "carry_cut_zero_next_selection": true,
+        "owner_mismatch_zero_requested_and_selection": true,
+        "expiry_age_two_zero_carry": true,
+        "branch_intact_selection_exact": true,
+        "world_tick_gap_is_explicit_not_frozen": true
+      },
+      "supported": true
+    },
+    {
+      "seed": 71602,
+      "gates": {
+        "initial_qe0_selection_exact": true,
+        "branch_emitted_request_exact": true,
+        "intact_age_one_selects_target": true,
+        "solver_intact_selects_same_target": true,
+        "source_exclusion_exact": true,
+        "no_exclusion_selects_self_source": true,
+        "same_tick_read_preserves_pending": true,
+        "successful_carry_is_one_shot": true,
+        "carry_cut_zero_next_selection": true,
+        "owner_mismatch_zero_requested_and_selection": true,
+        "expiry_age_two_zero_carry": true,
+        "branch_intact_selection_exact": true,
+        "world_tick_gap_is_explicit_not_frozen": true
+      },
+      "supported": true
+    },
+    {
+      "seed": 71603,
+      "gates": {
+        "initial_qe0_selection_exact": true,
+        "branch_emitted_request_exact": true,
+        "intact_age_one_selects_target": true,
+        "solver_intact_selects_same_target": true,
+        "source_exclusion_exact": true,
+        "no_exclusion_selects_self_source": true,
+        "same_tick_read_preserves_pending": true,
+        "successful_carry_is_one_shot": true,
+        "carry_cut_zero_next_selection": true,
+        "owner_mismatch_zero_requested_and_selection": true,
+        "expiry_age_two_zero_carry": true,
+        "branch_intact_selection_exact": true,
+        "world_tick_gap_is_explicit_not_frozen": true
+      },
+      "supported": true
+    },
+    {
+      "seed": 71604,
+      "gates": {
+        "initial_qe0_selection_exact": true,
+        "branch_emitted_request_exact": true,
+        "intact_age_one_selects_target": true,
+        "solver_intact_selects_same_target": true,
+        "source_exclusion_exact": true,
+        "no_exclusion_selects_self_source": true,
+        "same_tick_read_preserves_pending": true,
+        "successful_carry_is_one_shot": true,
+        "carry_cut_zero_next_selection": true,
+        "owner_mismatch_zero_requested_and_selection": true,
+        "expiry_age_two_zero_carry": true,
+        "branch_intact_selection_exact": true,
+        "world_tick_gap_is_explicit_not_frozen": true
+      },
+      "supported": true
+    }
+  ]
+}

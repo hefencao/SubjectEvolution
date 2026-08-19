@@ -1524,7 +1524,7 @@
     },
     {
       "issue_id": "ISSUE-PRED-QC0",
-      "status": "OPEN_IMPLEMENTATION_ASSAY_PENDING",
+      "status": "COMPLETE_BOUNDED_NEXT_TICK_CARRY_SUPPORTED",
       "question": "Can QE0 emitted requests be safely consumed on the next ordinary world tick using existing owners, and does that alternative remain causally distinct from frozen-world pre-action multi-hop cognition?",
       "competing_explanations": [
         {
@@ -1535,22 +1535,18 @@
           "evidence_ids": [
             "EVID-PRED-QC0-OWNER-AUDIT"
           ],
-          "next_experiment_ids": [
-            "PRED-QC0"
-          ]
+          "next_experiment_ids": []
         },
         {
           "id": "HYP-PREDQC0-B-OWNER",
           "class": "B_owner_missing",
-          "status": "CANDIDATE_EXISTING_OWNER_ROUTE_IMPLEMENTED",
+          "status": "EXISTING_OWNER_ROUTE_CLOSED_BOUNDED",
           "statement": "QE0 request exists but ordinary runtime lacks a next-activation consumer/persistence route; one-shot owner-matched carry may close this without a new memory owner.",
           "evidence_ids": [
             "EVID-PRED-QC0-OWNER-AUDIT",
-            "EVID-PRED-QC0-IMPLEMENTATION"
+            "EVID-PRED-QC0-DEVELOPMENT"
           ],
-          "next_experiment_ids": [
-            "PRED-QC0"
-          ]
+          "next_experiment_ids": []
         },
         {
           "id": "HYP-PREDQC0-C-VALUE",
@@ -1575,15 +1571,13 @@
         {
           "id": "HYP-PREDQC0-E-IDENTIFIABILITY",
           "class": "E_task_not_identifiable",
-          "status": "IDENTIFIABLE_BY_SELF_EXCLUSION_CARRY_OWNER_EXPIRY_CONTROLS",
+          "status": "SUPPORTED_SELF_EXCLUSION_CARRY_OWNER_EXPIRY_ASSAY",
           "statement": "No-exclusion self-loop, carry-cut, owner mismatch and expiry controls isolate the next-tick transport mechanism from target selection/value.",
           "evidence_ids": [
-            "EVID-PRED-QC0-OWNER-AUDIT",
-            "EVID-PRED-QC0-IMPLEMENTATION"
+            "EVID-PRED-QC0-DEVELOPMENT",
+            "EVID-PRED-QC0-INDEPENDENT-ASSESSMENT"
           ],
-          "next_experiment_ids": [
-            "PRED-QC0"
-          ]
+          "next_experiment_ids": []
         }
       ]
     }
@@ -1760,7 +1754,7 @@
     },
     {
       "id": "MECH-PRED-QC0",
-      "status": "IMPLEMENTED_AWAITING_ASSAY",
+      "status": "DEVELOPMENT_SUPPORTED_BOUNDED_ROUTE",
       "mechanism_kind": "route",
       "statement": "Carry a QE0 emitted LRQ0 request for exactly one next ordinary activation, remap by entity+subject identity, exclude only the just-committed source ThoughtEvent, and consume once through the existing Shared Recall owner.",
       "unexplained_observation_evidence_ids": [
@@ -1768,8 +1762,8 @@
         "EVID-PRED-QC0-OWNER-AUDIT"
       ],
       "existing_mechanisms_inadequate_reason": "No production consumer exists for QE0 emitted request; next-tick continuation therefore was not an existing alternative. Historical no-action/confidence gating was not adopted.",
-      "next_experiment_id": "PRED-QC0",
-      "note": "A positive transport result will not admit microsteps. Same-world-tick necessity still requires a separate concrete pre-action multi-hop timing task."
+      "next_experiment_id": null,
+      "note": "Fresh 71601..71604 support owner-safe age1 carry and mandatory source-event exclusion. Next-tick continuation is post-world; microstep remains a separate timing-necessity hypothesis."
     }
   ],
   "mechanism_admission_rule": {
