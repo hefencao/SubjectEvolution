@@ -1,0 +1,20 @@
+{
+  "schema": "se-subject-vm-attr-ci0-paired-observer-audit-v1",
+  "formal_seeds": [
+    73401,
+    73402,
+    73403,
+    73404
+  ],
+  "record_count": 32,
+  "cut_cell_count": 16,
+  "intact_cell_count": 16,
+  "cut_learned_alignment_exact_zero_count": 16,
+  "cut_paired_effect_exact_zero_count": 16,
+  "cut_paired_draw_count": 384,
+  "cut_action_exact_pair_count": 384,
+  "cut_contained_exact_pair_count": 384,
+  "intact_combined_floor_count": 16,
+  "intact_positive_paired_effect_count": 16,
+  "claim_boundary": "Paired control observer qualification only; ATTR-LI0 remains frozen negative and layered attribution is not requalified by CI0 alone."
+}

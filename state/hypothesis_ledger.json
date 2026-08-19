@@ -1887,7 +1887,7 @@
     },
     {
       "issue_id": "ISSUE-ATTR-CI0",
-      "status": "DESIGN_IMPLEMENTED_NOT_RUN",
+      "status": "DEVELOPMENT_SUPPORTED_OBSERVER",
       "question": "Can a same-trained-state/common-keyed-randomness paired observer identify physical learned-path control effects without LI0 independent pre/post probe noise?",
       "competing_explanations": [
         {
@@ -1934,16 +1934,16 @@
         {
           "id": "HYP-ATTRCI0-E-IDENTIFIABILITY",
           "class": "E_task_not_identifiable",
-          "status": "DIAGNOSTIC_PAIRED_OBSERVER_SUPPORTED",
+          "status": "SUPPORTED_PAIRED_OBSERVER_4_OF_4",
           "statement": "LI0 independent 24+24 probe difference has ~31.2% zero-effect probability of crossing the first failure quantum 4/24 near p=0.5; paired keyed-tick intervention gives exact-zero effect for zero learned paths in 192/192 diagnostic pairs.",
           "evidence_ids": [
             "EVID-ATTR-LI0-ROOT-CAUSE-AUDIT",
             "EVID-ATTR-CI0-OWNER-AUDIT",
-            "EVID-ATTR-CI0-DIAGNOSTIC"
+            "EVID-ATTR-CI0-DIAGNOSTIC",
+            "EVID-ATTR-CI0-DEVELOPMENT",
+            "EVID-ATTR-CI0-INDEPENDENT"
           ],
-          "next_experiment_ids": [
-            "ATTR-CI0"
-          ]
+          "next_experiment_ids": []
         }
       ]
     }

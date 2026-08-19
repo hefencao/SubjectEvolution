@@ -1265,6 +1265,15 @@
       "evidence_ids": [
         "EVID-ATTR-CI0-TARGET-FREEZE"
       ]
+    },
+    {
+      "id": "DEC-ATTR-CI0-DEVELOPMENT",
+      "status": "ACTIVE",
+      "decision": "Accept ATTR-CI0 as DEVELOPMENT_SUPPORTED observer qualification 4/4. Preserve ATTR-LI0 0/4 frozen negative; CI0 only establishes that paired same-state/keyed-random learned-path intervention is an identifiable physical control observer. Any future layered-attribution requalification must be a new preregistered experiment.",
+      "evidence_ids": [
+        "EVID-ATTR-CI0-DEVELOPMENT",
+        "EVID-ATTR-CI0-INDEPENDENT"
+      ]
     }
   ]
 }

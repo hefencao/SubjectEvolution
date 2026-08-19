@@ -1,0 +1,43 @@
+{
+  "schema": "se-subject-vm-attr-ci0-record-v1",
+  "stage": "ATTR-CI0",
+  "target_sha256": "7c3a7698add4ea94babbf51f3f33c2e11140f8a008ce889be71b3972755282e1",
+  "seed": 73404,
+  "world": "exposure-causal",
+  "recoding": "rest-contained",
+  "arm": "intact",
+  "parameters": {
+    "training_episodes": 96,
+    "paired_probe_draws": 24,
+    "max_microsteps": 1
+  },
+  "causal_stage": "stage-a",
+  "causal_ordinary_alignment": 0.1433497816324234,
+  "causal_internal_alignment": 0.22660022974014282,
+  "causal_combined_alignment": 0.3699500113725662,
+  "paired": {
+    "effect": 0.4166666666666667,
+    "base_contained_fraction": 0.9166666666666666,
+    "ablated_contained_fraction": 0.5,
+    "action_equal_fraction": 0.5833333333333334,
+    "contained_equal_fraction": 0.5833333333333334,
+    "nonzero_pair_count": 10,
+    "positive_pair_count": 10,
+    "negative_pair_count": 0,
+    "draw_count": 24
+  },
+  "training": {
+    "feedback_routed_episodes": 15,
+    "updated_edge_total": 120,
+    "microstep_exact": true,
+    "pre_delayed_write_exact": true
+  },
+  "audit": {
+    "study_only": true,
+    "shared_runtime_modified": false,
+    "same_trained_state": true,
+    "same_probe_ticks": true,
+    "keyed_randomness_paired": true
+  },
+  "record_sha256": "d8c05c29fb8394477820c9a4bd7abcc006c2b01af92e66c7ac9dad90aa3e8ce3"
+}

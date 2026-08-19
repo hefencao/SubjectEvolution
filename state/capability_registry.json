@@ -518,15 +518,17 @@
     },
     {
       "id": "CAP-ATTR-CI0-PAIRED-CONTROL-OBSERVER",
-      "status": "PREREGISTERED_NOT_RUN",
+      "status": "DEVELOPMENT_SUPPORTED_OBSERVER",
       "owner": "Study-only same-trained-state paired observer over existing LI0/SG-44 physical Action readout; no shared owner change",
       "evidence_ids": [
         "EVID-ATTR-CI0-OWNER-AUDIT",
         "EVID-ATTR-CI0-DIAGNOSTIC",
-        "EVID-ATTR-CI0-TARGET-FREEZE"
+        "EVID-ATTR-CI0-TARGET-FREEZE",
+        "EVID-ATTR-CI0-DEVELOPMENT",
+        "EVID-ATTR-CI0-INDEPENDENT"
       ],
-      "supports": "candidate observer can compare learned-path intact vs ablated clones with identical keyed probe ticks, removing independent pre/post sampling noise",
-      "does_not_support": "ATTR-LI0 rehabilitation, layered attribution qualification, new attribution substrate, value/Q/planner/memory/topology"
+      "supports": "same-trained-state/same-keyed-random paired learned-path physical observer exactly isolates zero learned paths and detects intact learned-path behavior effects",
+      "does_not_support": "post-hoc ATTR-LI0 rehabilitation or layered attribution qualification; observer only"
     }
   ]
 }
