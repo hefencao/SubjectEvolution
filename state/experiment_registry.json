@@ -1,9 +1,7 @@
 {
   "format_version": 1,
   "active_experiment_id": "ATTR-CI0",
-  "next_experiment_ids": [
-    "ATTR-CI0"
-  ],
+  "next_experiment_ids": [],
   "experiments": [
     {
       "id": "SG-55",
@@ -2127,7 +2125,7 @@
     },
     {
       "id": "ATTR-CI0",
-      "status": "DESIGN_IMPLEMENTED_NOT_RUN",
+      "status": "PREREGISTERED_NOT_RUN",
       "evidence_class": "DEVELOPMENT",
       "source_doc": "docs/迭代/v0.193_ATTR_CI0_配对控制observer可识别性.md",
       "purpose": "Qualify a common-random-number paired physical control observer for layered attribution controls without changing ATTR-LI0 frozen negative evidence.",
@@ -2189,10 +2187,20 @@
       "diagnostic_summary": "73301 and 73302 diagnostic-only each pass 32/32 gates. Across 8 causal-recall-cut cells / 192 paired draws, learned combined alignment is exact zero and paired Action/contained outcomes are 192/192 exact-identical; all intact cells have combined alignment >=0.25 and positive paired effect.",
       "evidence_ids": [
         "EVID-ATTR-CI0-OWNER-AUDIT",
-        "EVID-ATTR-CI0-DIAGNOSTIC"
+        "EVID-ATTR-CI0-DIAGNOSTIC",
+        "EVID-ATTR-CI0-TARGET-FREEZE"
       ],
       "stop_first_enforced": true,
-      "formal_evidence": false
+      "formal_evidence": false,
+      "target_path": "studies/d1z_subject_vm_layered_control_identifiability_aci0_v1/target.json",
+      "target_identity": "7c3a7698add4ea94babbf51f3f33c2e11140f8a008ce889be71b3972755282e1",
+      "preregistration_source": "830adfd8968e7e77f9ff5b247f20aadb8b422555",
+      "planned_fresh_formal_seeds": [
+        73401,
+        73402,
+        73403,
+        73404
+      ]
     }
   ]
 }

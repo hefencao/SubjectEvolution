@@ -30,13 +30,11 @@
   "active_task": {
     "id": "ATTR-CI0",
     "type": "DEVELOPMENT_STUDY",
-    "status": "DESIGN_IMPLEMENTED_NOT_RUN",
-    "purpose": "Qualify a same-trained-state/same-keyed-randomness paired physical control observer after frozen-negative ATTR-LI0 showed exact-zero learned cut paths but statistically underpowered independent 24+24 physical probe differences. 73301/73302 diagnostic-only pass; 734xx not authorized before target freeze."
+    "status": "PREREGISTERED_NOT_RUN",
+    "purpose": "ATTR-CI0 canonical target 7c3a7698add4 frozen from source 830adfd8968e; fresh 73401..73404 are the only authorized formal seeds. 733xx remains diagnostic-only."
   },
   "active_experiment_id": "ATTR-CI0",
-  "next_experiment_ids": [
-    "ATTR-CI0"
-  ],
+  "next_experiment_ids": [],
   "hard_blocks": [
     "TOPO-T0"
   ],
