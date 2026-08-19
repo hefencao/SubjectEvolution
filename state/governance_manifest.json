@@ -26,15 +26,17 @@
     "state/decision_ledger.json",
     "state/evidence_ledger.json"
   ],
-  "active_research_line": "ATTR-LI0-LAYERED-ATTRIBUTION-IDENTIFIABILITY",
+  "active_research_line": "ATTR-CI0-PAIRED-CONTROL-OBSERVER",
   "active_task": {
-    "id": "ATTR-LI0",
+    "id": "ATTR-CI0",
     "type": "DEVELOPMENT_STUDY",
-    "status": "COMPLETE_DEVELOPMENT_NOT_SUPPORTED_ROOT_CAUSE_REVIEW",
-    "purpose": "ATTR-LI0 frozen target fae4e626 / fresh 73201..73204 completed 96/96 raw and is NOT_SUPPORTED 0/4. Learned attribution/depth observer remains healthy; failures concentrate in inherited recall-cut physical-control identifiability. No threshold/episode rescue and no successor experiment pre-authorized."
+    "status": "DESIGN_IMPLEMENTED_NOT_RUN",
+    "purpose": "Qualify a same-trained-state/same-keyed-randomness paired physical control observer after frozen-negative ATTR-LI0 showed exact-zero learned cut paths but statistically underpowered independent 24+24 physical probe differences. 73301/73302 diagnostic-only pass; 734xx not authorized before target freeze."
   },
-  "active_experiment_id": "ATTR-LI0",
-  "next_experiment_ids": [],
+  "active_experiment_id": "ATTR-CI0",
+  "next_experiment_ids": [
+    "ATTR-CI0"
+  ],
   "hard_blocks": [
     "TOPO-T0"
   ],

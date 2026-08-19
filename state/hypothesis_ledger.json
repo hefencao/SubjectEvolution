@@ -1884,6 +1884,68 @@
           "next_experiment_ids": []
         }
       ]
+    },
+    {
+      "issue_id": "ISSUE-ATTR-CI0",
+      "status": "DESIGN_IMPLEMENTED_NOT_RUN",
+      "question": "Can a same-trained-state/common-keyed-randomness paired observer identify physical learned-path control effects without LI0 independent pre/post probe noise?",
+      "competing_explanations": [
+        {
+          "id": "HYP-ATTRCI0-A-EXPOSURE",
+          "class": "A_signal_exposure_insufficient",
+          "status": "NOT_PRIMARY_OBSERVER_QUESTION",
+          "statement": "Training remains 96 episodes; CI0 changes only observation pairing, not experience supply.",
+          "evidence_ids": [
+            "EVID-ATTR-LI0-DEVELOPMENT-NEGATIVE"
+          ],
+          "next_experiment_ids": [
+            "ATTR-CI0"
+          ]
+        },
+        {
+          "id": "HYP-ATTRCI0-B-OWNER",
+          "class": "B_owner_missing",
+          "status": "CLOSED_EXISTING_OBSERVER_PRIMITIVES_SUFFICIENT",
+          "statement": "Simulation.clone plus keyed RandomContext and existing learned-path deltas are sufficient; no new owner required.",
+          "evidence_ids": [
+            "EVID-ATTR-CI0-OWNER-AUDIT",
+            "EVID-ATTR-CI0-DIAGNOSTIC"
+          ],
+          "next_experiment_ids": [
+            "ATTR-CI0"
+          ]
+        },
+        {
+          "id": "HYP-ATTRCI0-C-VALUE",
+          "class": "C_value_system_absent",
+          "status": "CONTROLLED_VALUE_NOT_TESTED",
+          "statement": "CI0 retains controlled-value robbery scaffold and makes no general value claim.",
+          "evidence_ids": [],
+          "next_experiment_ids": []
+        },
+        {
+          "id": "HYP-ATTRCI0-D-SELECTION",
+          "class": "D_selection_pressure_insufficient",
+          "status": "NOT_TESTED_STUDY_ONLY",
+          "statement": "CI0 is an observer study, not evolutionary selection.",
+          "evidence_ids": [],
+          "next_experiment_ids": []
+        },
+        {
+          "id": "HYP-ATTRCI0-E-IDENTIFIABILITY",
+          "class": "E_task_not_identifiable",
+          "status": "DIAGNOSTIC_PAIRED_OBSERVER_SUPPORTED",
+          "statement": "LI0 independent 24+24 probe difference has ~31.2% zero-effect probability of crossing the first failure quantum 4/24 near p=0.5; paired keyed-tick intervention gives exact-zero effect for zero learned paths in 192/192 diagnostic pairs.",
+          "evidence_ids": [
+            "EVID-ATTR-LI0-ROOT-CAUSE-AUDIT",
+            "EVID-ATTR-CI0-OWNER-AUDIT",
+            "EVID-ATTR-CI0-DIAGNOSTIC"
+          ],
+          "next_experiment_ids": [
+            "ATTR-CI0"
+          ]
+        }
+      ]
     }
   ],
   "mechanism_proposals": [

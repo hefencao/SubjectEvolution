@@ -1912,6 +1912,28 @@
       ],
       "result": "All 16 intact core/depth-observer cells and all 8 combined/physical pair reweights pass. In all five failed causal-recall-cut cells ordinary/internal/combined learned alignment is exact zero while raw 24-draw physical pre/post gain exceeds the inherited ceiling, supporting control-observer identifiability as the primary residual explanation.",
       "claim_boundary": "Post-formal root-cause interpretation only; does not rehabilitate ATTR-LI0 or pre-authorize a successor."
+    },
+    {
+      "id": "EVID-ATTR-CI0-OWNER-AUDIT",
+      "experiment_id": "ATTR-CI0",
+      "class": "OWNER_SOURCE_AUDIT",
+      "artifacts": [
+        "docs/results/ATTR_CI0_PAIRED_CONTROL_OBSERVER_OWNER_AUDIT.md",
+        "docs/迭代/v0.193_ATTR_CI0_配对控制observer可识别性.md"
+      ],
+      "result": "LI0 independent 24+24 physical control probe is statistically mismatched to its 0.15 ceiling; existing keyed randomness and clone primitives support exact paired intervention without shared runtime change.",
+      "claim_boundary": "Observer/source design only; does not rehabilitate LI0."
+    },
+    {
+      "id": "EVID-ATTR-CI0-DIAGNOSTIC",
+      "experiment_id": "ATTR-CI0",
+      "class": "DIAGNOSTIC_ONLY_EXCLUDED_FROM_DEVELOPMENT",
+      "artifacts": [
+        "tests/test_subject_vm_attr_ci0_paired_control_observer.py",
+        "docs/results/ATTR_CI0_PAIRED_CONTROL_OBSERVER_OWNER_AUDIT.md"
+      ],
+      "result": "73301/73302 diagnostic-only both support all 32 gates per source. Across 8 cut cells / 192 paired draws, zero learned paths give 192/192 exact Action/contained identity and exact-zero paired effect; intact paired effects are positive.",
+      "claim_boundary": "Diagnostic stability only; 733xx excluded from formal development evidence."
     }
   ]
 }

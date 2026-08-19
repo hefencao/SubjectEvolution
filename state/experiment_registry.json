@@ -1,7 +1,9 @@
 {
   "format_version": 1,
-  "active_experiment_id": "ATTR-LI0",
-  "next_experiment_ids": [],
+  "active_experiment_id": "ATTR-CI0",
+  "next_experiment_ids": [
+    "ATTR-CI0"
+  ],
   "experiments": [
     {
       "id": "SG-55",
@@ -2122,6 +2124,75 @@
       "development_report": "studies/d1z_subject_vm_layered_attribution_identifiability_ali0_v1/frozen/development_report.json",
       "independent_assessment": "studies/d1z_subject_vm_layered_attribution_identifiability_ali0_v1/frozen/independent_assessment.json",
       "root_cause_audit": "studies/d1z_subject_vm_layered_attribution_identifiability_ali0_v1/frozen/root_cause_audit.json"
+    },
+    {
+      "id": "ATTR-CI0",
+      "status": "DESIGN_IMPLEMENTED_NOT_RUN",
+      "evidence_class": "DEVELOPMENT",
+      "source_doc": "docs/迭代/v0.193_ATTR_CI0_配对控制observer可识别性.md",
+      "purpose": "Qualify a common-random-number paired physical control observer for layered attribution controls without changing ATTR-LI0 frozen negative evidence.",
+      "stop_conditions": [
+        "Stop if observer qualification requires shared runtime/randomness/attribution-owner change.",
+        "Stop if causal-recall-cut learned combined alignment is nonzero; paired observer cannot hide a real credit leak.",
+        "Stop if zero learned paths do not give exact paired Action/contained identity under identical trained state and keyed probe ticks.",
+        "Stop on any fresh formal gate failure; do not add probe draws or relax exact paired gates."
+      ],
+      "support_conditions": [
+        "Intact causal combined alignment remains >=0.25 and paired learned-path ablation effect is positive in both worlds/recodings.",
+        "Causal-recall-cut combined alignment is exact zero and all 24 paired Action/contained outcomes are exact-identical, with exact-zero paired effect.",
+        "Microstep identity and pre-delayed learned-write isolation remain exact.",
+        "Fresh 73401..73404 and independent raw-only assessor satisfy all frozen gates."
+      ],
+      "protocol": {
+        "training_episodes": 96,
+        "paired_probe_draws": 24,
+        "max_microsteps": 1,
+        "worlds": [
+          "exposure-causal",
+          "defense-causal"
+        ],
+        "recodings": [
+          "rest-contained",
+          "signal-contained"
+        ],
+        "arms": [
+          "intact",
+          "causal-recall-cut"
+        ],
+        "formal_execution": "record-isolated subprocesses with explicit --max-workers",
+        "planned_fresh_formal_seeds": [
+          73401,
+          73402,
+          73403,
+          73404
+        ]
+      },
+      "interpretation": "Observer qualification only; ATTR-LI0 remains frozen negative and must not be reinterpreted post hoc.",
+      "discriminates_explanations": [
+        "HYP-ATTRCI0-A-EXPOSURE",
+        "HYP-ATTRCI0-B-OWNER",
+        "HYP-ATTRCI0-C-VALUE",
+        "HYP-ATTRCI0-D-SELECTION",
+        "HYP-ATTRCI0-E-IDENTIFIABILITY"
+      ],
+      "new_mechanism": false,
+      "existing_route_reused": "Existing LI0/SG-44 robbery fixture + keyed random_api + Simulation.clone; study-only paired learned-path ablation observer.",
+      "resource_policy": {
+        "parallel_workers_required": true,
+        "required_worker_flags": [
+          "--max-workers"
+        ],
+        "record_process_isolation_required": true
+      },
+      "runbook": "studies/d1z_subject_vm_layered_control_identifiability_aci0_v1/LOCAL_RUN_COMMANDS.md",
+      "diagnostic_seed_family": "733xx",
+      "diagnostic_summary": "73301 and 73302 diagnostic-only each pass 32/32 gates. Across 8 causal-recall-cut cells / 192 paired draws, learned combined alignment is exact zero and paired Action/contained outcomes are 192/192 exact-identical; all intact cells have combined alignment >=0.25 and positive paired effect.",
+      "evidence_ids": [
+        "EVID-ATTR-CI0-OWNER-AUDIT",
+        "EVID-ATTR-CI0-DIAGNOSTIC"
+      ],
+      "stop_first_enforced": true,
+      "formal_evidence": false
     }
   ]
 }
