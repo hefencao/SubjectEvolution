@@ -1021,6 +1021,15 @@
         "EVID-PRED-QE0-DEVELOPMENT",
         "EVID-PRED-QE0-INDEPENDENT-ASSESSMENT"
       ]
+    },
+    {
+      "id": "DEC-PRED-QC0-OWNER-ADMISSION",
+      "status": "ACTIVE",
+      "decision": "Admit only a default-off age-1 owner-matched next-activation request carry with mandatory source-event exclusion. Do not admit NO_ACTION/world-freeze/microstep/planner/value/topology. Ordinary next-tick continuation is explicitly post-world and must not be treated as frozen-world cognition.",
+      "evidence_ids": [
+        "EVID-PRED-QC0-OWNER-AUDIT",
+        "EVID-PRED-QC0-IMPLEMENTATION"
+      ]
     }
   ]
 }

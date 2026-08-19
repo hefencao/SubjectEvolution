@@ -1448,6 +1448,31 @@
       ],
       "result": "Independent raw-only assessor recomputes all 14 frozen QE0 gates for 71401..71404 and reports 4/4 all-gates.",
       "claim_boundary": "Assessment of frozen QE0 route gates only."
+    },
+    {
+      "id": "EVID-PRED-QC0-OWNER-AUDIT",
+      "experiment_id": "PRED-QC0",
+      "class": "OWNER_SOURCE_AUDIT",
+      "artifacts": [
+        "docs/results/PRED_QC0_CROSS_TICK_QUERY_CARRY_OWNER_AUDIT.md",
+        "docs/迭代/v0.193_PRED_QC0_跨tick召回请求承接与因果非等价.md"
+      ],
+      "result": "QE0 emitted request has no production consumer; ordinary Simulation advances metabolism/environment and Action/world transition between SubjectVM activations, historical NO_ACTION/confidence gate was not adopted, and immediate next-tick self-recall is a concrete hazard requiring source-event exclusion.",
+      "claim_boundary": "Source/owner/timing audit only; does not prove microstep necessity."
+    },
+    {
+      "id": "EVID-PRED-QC0-IMPLEMENTATION",
+      "experiment_id": "PRED-QC0",
+      "class": "IMPLEMENTATION_TEST",
+      "artifacts": [
+        "src/se/subject_vm/recall_request.py",
+        "src/se/subject_vm/runtime.py",
+        "src/se/subject_vm/thought_event.py",
+        "src/se/runtime/subject_vm_activation.py",
+        "tests/test_subject_vm_pred_qc0_cross_tick_query_carry.py"
+      ],
+      "result": "Default-off age-1 owner-matched carry, source-event exclusion, one-shot/expiry, production adapter routing and v21 empty-compatibility implemented; focused QC0 + upstream recall regression passes.",
+      "claim_boundary": "Implementation support only; no fresh development evidence."
     }
   ]
 }

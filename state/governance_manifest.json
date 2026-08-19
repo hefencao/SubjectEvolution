@@ -26,15 +26,17 @@
     "state/decision_ledger.json",
     "state/evidence_ledger.json"
   ],
-  "active_research_line": "PRED-QE0-GRAPH-TOKEN-SHARED-RECALL-QUERY-EMISSION",
+  "active_research_line": "PRED-QC0-CROSS-TICK-SHARED-RECALL-QUERY-CARRY",
   "active_task": {
-    "id": "PRED-QE0",
+    "id": "PRED-QC0",
     "type": "DEVELOPMENT_COMPONENT",
-    "status": "COMPLETE_DEVELOPMENT_SUPPORTED",
-    "purpose": "PRED-QE0 fresh 71401..71404 4/4 supports one-activation graph-token -> ephemeral Shared Recall Request emission without request consumption; next review must decide whether same-world-tick consumption is actually required before admitting microsteps."
+    "status": "DESIGN_IMPLEMENTED_NOT_RUN",
+    "purpose": "Qualify only QE0 emitted Shared Recall Request -> one-shot owner-matched next-world-tick Shared Recall consumption with mandatory source-event exclusion. Source audit records that ordinary next-tick cognition is separated by real Action/environment/world mutation and therefore is not frozen-world microstep cognition."
   },
-  "active_experiment_id": "PRED-QE0",
-  "next_experiment_ids": [],
+  "active_experiment_id": "PRED-QC0",
+  "next_experiment_ids": [
+    "PRED-QC0"
+  ],
   "hard_blocks": [
     "TOPO-T0"
   ],

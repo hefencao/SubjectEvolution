@@ -30,6 +30,7 @@ class SubjectVMThoughtEventRecallRequest:
     requested: np.ndarray
     query_tokens: np.ndarray
     query_coordinate_mask: np.ndarray
+    excluded_event_ids: np.ndarray | None = None
 
     def normalized(
         self,
@@ -54,14 +55,98 @@ class SubjectVMThoughtEventRecallRequest:
             raise ValueError("subject_vm ThoughtEvent recall query coordinate mask shape mismatch")
         if np.any(~np.isfinite(tokens)):
             raise ValueError("subject_vm ThoughtEvent recall query tokens must be finite")
+        excluded = (
+            np.zeros(int(row_count), dtype=np.uint64)
+            if self.excluded_event_ids is None
+            else np.asarray(self.excluded_event_ids, dtype=np.uint64)
+        )
+        if excluded.shape != (int(row_count),):
+            raise ValueError("subject_vm ThoughtEvent recall excluded event ids shape mismatch")
         return SubjectVMThoughtEventRecallRequest(
             query_schema=self.query_schema,
             request_source=source,
             requested=requested.copy(),
             query_tokens=tokens.copy(),
             query_coordinate_mask=mask.copy(),
+            excluded_event_ids=excluded.copy(),
         )
 
+
+
+@dataclass(frozen=True)
+class SubjectVMCarriedRecallRequest:
+    """One emitted Shared Recall request preserved for the next owner-matched activation."""
+
+    source_tick: int
+    rows: np.ndarray
+    entity_ids: np.ndarray
+    subject_ids: np.ndarray
+    source_event_ids: np.ndarray
+    request: SubjectVMThoughtEventRecallRequest
+
+    def normalized(self, *, token_width: int) -> "SubjectVMCarriedRecallRequest":
+        rows = np.asarray(self.rows, dtype=np.int32)
+        entity_ids = np.asarray(self.entity_ids, dtype=np.uint64)
+        subject_ids = np.asarray(self.subject_ids, dtype=np.uint64)
+        source_event_ids = np.asarray(self.source_event_ids, dtype=np.uint64)
+        count = int(rows.size)
+        if entity_ids.shape != (count,) or subject_ids.shape != (count,):
+            raise ValueError("subject_vm carried recall owner identity shape mismatch")
+        if source_event_ids.shape != (count,):
+            raise ValueError("subject_vm carried recall source event id shape mismatch")
+        request = self.request.normalized(row_count=count, token_width=int(token_width))
+        return SubjectVMCarriedRecallRequest(
+            source_tick=int(self.source_tick),
+            rows=rows.copy(),
+            entity_ids=entity_ids.copy(),
+            subject_ids=subject_ids.copy(),
+            source_event_ids=source_event_ids.copy(),
+            request=request,
+        )
+
+    def snapshot_state(self) -> dict[str, object]:
+        normalized = self.normalized(token_width=int(np.asarray(self.request.query_tokens).shape[1]))
+        return {
+            "source_tick": int(normalized.source_tick),
+            "rows": normalized.rows.tolist(),
+            "entity_ids": normalized.entity_ids.astype(np.uint64).tolist(),
+            "subject_ids": normalized.subject_ids.astype(np.uint64).tolist(),
+            "source_event_ids": normalized.source_event_ids.astype(np.uint64).tolist(),
+            "request": {
+                "query_schema": normalized.request.query_schema,
+                "request_source": normalized.request.request_source,
+                "requested": normalized.request.requested.tolist(),
+                "query_tokens": normalized.request.query_tokens.tolist(),
+                "query_coordinate_mask": normalized.request.query_coordinate_mask.tolist(),
+                "excluded_event_ids": normalized.request.excluded_event_ids.astype(np.uint64).tolist(),
+            },
+        }
+
+    @classmethod
+    def from_snapshot(cls, payload: dict[str, object]) -> "SubjectVMCarriedRecallRequest":
+        request_payload = payload.get("request")
+        if not isinstance(request_payload, dict):
+            raise ValueError("subject_vm carried recall snapshot request must be an object")
+        request = SubjectVMThoughtEventRecallRequest(
+            query_schema=str(request_payload.get("query_schema", "")),
+            request_source=str(request_payload.get("request_source", "")),
+            requested=np.asarray(request_payload.get("requested", []), dtype=bool),
+            query_tokens=np.asarray(request_payload.get("query_tokens", []), dtype=np.float32),
+            query_coordinate_mask=np.asarray(
+                request_payload.get("query_coordinate_mask", []), dtype=bool
+            ),
+            excluded_event_ids=np.asarray(
+                request_payload.get("excluded_event_ids", []), dtype=np.uint64
+            ),
+        )
+        return cls(
+            source_tick=int(payload.get("source_tick", -1)),
+            rows=np.asarray(payload.get("rows", []), dtype=np.int32),
+            entity_ids=np.asarray(payload.get("entity_ids", []), dtype=np.uint64),
+            subject_ids=np.asarray(payload.get("subject_ids", []), dtype=np.uint64),
+            source_event_ids=np.asarray(payload.get("source_event_ids", []), dtype=np.uint64),
+            request=request,
+        )
 
 def emit_graph_token_recall_request(
     tokens: "SubjectVMThoughtTokenBatch | None",
@@ -99,11 +184,13 @@ def emit_graph_token_recall_request(
         requested=requested.copy(),
         query_tokens=values.copy(),
         query_coordinate_mask=coordinate_mask,
+        excluded_event_ids=None,
     )
 
 
 __all__ = [
     "SUBJECT_VM_RECALL_REQUEST_LATENT_TOKEN_QUERY_SCHEMA",
     "SubjectVMThoughtEventRecallRequest",
+    "SubjectVMCarriedRecallRequest",
     "emit_graph_token_recall_request",
 ]

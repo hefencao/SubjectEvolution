@@ -712,6 +712,9 @@ class SubjectVMThoughtEventArena:
                 continue
             valid = self.event_valid[row].copy()
             valid &= self.event_tick[row] <= np.int64(latest_allowed_tick)
+            excluded_event_id = int(normalized_request.excluded_event_ids[index])
+            if excluded_event_id != 0:
+                valid &= self.event_id[row] != np.uint64(excluded_event_id)
             if not np.any(valid):
                 continue
             ranked = rank_token_similarity_candidates(

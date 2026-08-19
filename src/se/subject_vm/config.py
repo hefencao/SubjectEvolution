@@ -68,6 +68,10 @@ SUBJECT_VM_RECALL_REQUEST_EMISSION_DISABLED_SCHEMA = "disabled"
 SUBJECT_VM_RECALL_REQUEST_EMISSION_GRAPH_TOKEN_SCHEMA = (
     "graph-token-shared-recall-request-emission-v1"
 )
+SUBJECT_VM_RECALL_REQUEST_CARRY_DISABLED_SCHEMA = "disabled"
+SUBJECT_VM_RECALL_REQUEST_CARRY_NEXT_ACTIVATION_SCHEMA = (
+    "owner-matched-next-activation-recall-request-carry-v1"
+)
 SUBJECT_VM_RECALL_STRUCTURE_EVOLUTION_DISABLED_SCHEMA = "disabled"
 SUBJECT_VM_RECALL_STRUCTURE_EVOLUTION_SCHEMA = "bounded-heritable-recall-structure-v1"
 SUBJECT_VM_RECALL_STRUCTURE_COST_DISABLED_SCHEMA = "disabled"
@@ -458,6 +462,22 @@ class SubjectVMRecallRequestEmissionConfig:
 
 
 @dataclass(frozen=True)
+class SubjectVMRecallRequestCarryConfig:
+    """Default-off one-activation carry of an emitted Shared Recall request.
+
+    This route only preserves an already-emitted request until the next owner-matched
+    activation. It does not advance world time, suppress an Action, or execute a
+    second activation. ``exclude_source_event`` prevents the just-committed emitting
+    ThoughtEvent from winning its own carried query on the next activation.
+    """
+
+    schema: str = SUBJECT_VM_RECALL_REQUEST_CARRY_DISABLED_SCHEMA
+    enabled: bool = False
+    max_age_ticks: int = 0
+    exclude_source_event: bool = False
+
+
+@dataclass(frozen=True)
 class SubjectVMThoughtEventRecallConfig:
     """T3 single-path read of one already-committed prior ThoughtEvent.
 
@@ -478,6 +498,7 @@ class SubjectVMThoughtEventRecallConfig:
     read_per_coordinate_cost_units: int = 0
     ingress_per_path_cost_units: int = 0
     request_emission: SubjectVMRecallRequestEmissionConfig = SubjectVMRecallRequestEmissionConfig()
+    request_carry: SubjectVMRecallRequestCarryConfig = SubjectVMRecallRequestCarryConfig()
     structure_evolution: SubjectVMRecallStructureEvolutionConfig = SubjectVMRecallStructureEvolutionConfig()
 
 
@@ -1409,6 +1430,25 @@ def _load_recall_request_emission_config(raw: Any) -> SubjectVMRecallRequestEmis
     )
 
 
+def _load_recall_request_carry_config(raw: Any) -> SubjectVMRecallRequestCarryConfig:
+    if raw is None:
+        return SubjectVMRecallRequestCarryConfig()
+    if not isinstance(raw, Mapping):
+        raise ValueError("subject_vm.thought_event.recall.request_carry must be an object")
+    allowed = {"schema", "enabled", "max_age_ticks", "exclude_source_event"}
+    unknown = sorted(set(raw) - allowed)
+    if unknown:
+        raise ValueError(
+            f"unknown subject_vm.thought_event.recall.request_carry fields: {unknown}"
+        )
+    return SubjectVMRecallRequestCarryConfig(
+        schema=str(raw.get("schema", SUBJECT_VM_RECALL_REQUEST_CARRY_DISABLED_SCHEMA)),
+        enabled=bool(raw.get("enabled", False)),
+        max_age_ticks=int(raw.get("max_age_ticks", 0)),
+        exclude_source_event=bool(raw.get("exclude_source_event", False)),
+    )
+
+
 def _load_thought_event_recall_config(raw: Any) -> SubjectVMThoughtEventRecallConfig:
     if raw is None:
         return SubjectVMThoughtEventRecallConfig()
@@ -1426,6 +1466,7 @@ def _load_thought_event_recall_config(raw: Any) -> SubjectVMThoughtEventRecallCo
         "read_per_coordinate_cost_units",
         "ingress_per_path_cost_units",
         "request_emission",
+        "request_carry",
         "structure_evolution",
     }
     unknown = sorted(set(raw) - allowed)
@@ -1443,6 +1484,7 @@ def _load_thought_event_recall_config(raw: Any) -> SubjectVMThoughtEventRecallCo
         read_per_coordinate_cost_units=int(raw.get("read_per_coordinate_cost_units", 0)),
         ingress_per_path_cost_units=int(raw.get("ingress_per_path_cost_units", 0)),
         request_emission=_load_recall_request_emission_config(raw.get("request_emission")),
+        request_carry=_load_recall_request_carry_config(raw.get("request_carry")),
         structure_evolution=_load_recall_structure_evolution_config(raw.get("structure_evolution")),
     )
 
@@ -2199,6 +2241,35 @@ def _validate_recall_request_emission(
         raise ValueError("subject_vm recall request emission query token port is outside token width")
 
 
+def _validate_disabled_recall_request_carry(cfg: SubjectVMRecallRequestCarryConfig) -> None:
+    if cfg != SubjectVMRecallRequestCarryConfig():
+        raise ValueError(
+            "inactive subject_vm recall request carry requires exact disabled defaults"
+        )
+
+
+def _validate_recall_request_carry(
+    cfg: SubjectVMRecallRequestCarryConfig,
+    *,
+    recall: SubjectVMThoughtEventRecallConfig,
+) -> None:
+    if (
+        cfg.schema != SUBJECT_VM_RECALL_REQUEST_CARRY_NEXT_ACTIVATION_SCHEMA
+        or not cfg.enabled
+    ):
+        raise ValueError(
+            "enabled subject_vm recall request carry requires approved next-activation schema"
+        )
+    if not recall.request_emission.enabled:
+        raise ValueError("recall request carry requires graph-token request emission")
+    if recall.schema != SUBJECT_VM_THOUGHT_EVENT_RECALL_LATENT_TOKEN_QUERY_MULTI_INGRESS_SCHEMA:
+        raise ValueError("recall request carry requires latent-token Shared Recall schema")
+    if int(cfg.max_age_ticks) != 1:
+        raise ValueError("next-activation recall request carry max_age_ticks is frozen at 1")
+    if not bool(cfg.exclude_source_event):
+        raise ValueError("next-activation recall request carry requires source-event exclusion")
+
+
 def _validate_thought_event_recall(
     cfg: SubjectVMThoughtEventRecallConfig,
     *,
@@ -2249,6 +2320,10 @@ def _validate_thought_event_recall(
         )
     else:
         _validate_disabled_recall_request_emission(cfg.request_emission)
+    if cfg.request_carry.enabled:
+        _validate_recall_request_carry(cfg.request_carry, recall=cfg)
+    else:
+        _validate_disabled_recall_request_carry(cfg.request_carry)
     if thought_event.max_parent_count < 1:
         raise ValueError("thought_event recall requires parent DAG capacity")
     if trace.token_width <= 0:
@@ -3434,6 +3509,19 @@ def _disabled_recall_request_emission_payload(value: Any) -> bool:
     )
 
 
+def _disabled_recall_request_carry_payload(value: Any) -> bool:
+    if value is None:
+        return True
+    if not isinstance(value, Mapping):
+        return False
+    return (
+        value.get("schema") == SUBJECT_VM_RECALL_REQUEST_CARRY_DISABLED_SCHEMA
+        and value.get("enabled") is False
+        and int(value.get("max_age_ticks", 0)) == 0
+        and value.get("exclude_source_event") is False
+    )
+
+
 def _disabled_thought_event_recall_payload(value: Any) -> bool:
     if value is None:
         return True
@@ -3451,6 +3539,7 @@ def _disabled_thought_event_recall_payload(value: Any) -> bool:
         and int(value.get("read_per_coordinate_cost_units", 0)) == 0
         and int(value.get("ingress_per_path_cost_units", 0)) == 0
         and _disabled_recall_request_emission_payload(value.get("request_emission"))
+        and _disabled_recall_request_carry_payload(value.get("request_carry"))
         and _disabled_recall_structure_evolution_payload(value.get("structure_evolution"))
     )
 
@@ -3819,6 +3908,10 @@ def strip_disabled_subject_vm_section(payload: dict[str, Any]) -> dict[str, Any]
                 recall_section.get("request_emission")
             ):
                 recall_section.pop("request_emission", None)
+            if isinstance(recall_section, dict) and _disabled_recall_request_carry_payload(
+                recall_section.get("request_carry")
+            ):
+                recall_section.pop("request_carry", None)
             if _disabled_thought_event_recall_payload(recall_section):
                 thought_event_section.pop("recall", None)
     if isinstance(section, dict) and _disabled_thought_event_payload(
@@ -4008,6 +4101,8 @@ __all__ = [
     "SUBJECT_VM_THOUGHT_EVENT_RECALL_LATENT_TOKEN_QUERY_MULTI_INGRESS_SCHEMA",
     "SUBJECT_VM_RECALL_REQUEST_EMISSION_DISABLED_SCHEMA",
     "SUBJECT_VM_RECALL_REQUEST_EMISSION_GRAPH_TOKEN_SCHEMA",
+    "SUBJECT_VM_RECALL_REQUEST_CARRY_DISABLED_SCHEMA",
+    "SUBJECT_VM_RECALL_REQUEST_CARRY_NEXT_ACTIVATION_SCHEMA",
     "SUBJECT_VM_RECALL_STRUCTURE_EVOLUTION_DISABLED_SCHEMA",
     "SUBJECT_VM_RECALL_STRUCTURE_EVOLUTION_SCHEMA",
     "SUBJECT_VM_RECALL_STRUCTURE_COST_DISABLED_SCHEMA",
@@ -4054,6 +4149,7 @@ __all__ = [
     "SubjectVMThoughtEventConfig",
     "SubjectVMThoughtEventRecallConfig",
     "SubjectVMRecallRequestEmissionConfig",
+    "SubjectVMRecallRequestCarryConfig",
     "SubjectVMRecallStructureEvolutionConfig",
     "SubjectVMRecallStructureCostConfig",
     "SubjectVMRecallPhysicalCostConfig",
