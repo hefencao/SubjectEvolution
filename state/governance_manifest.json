@@ -30,8 +30,8 @@
   "active_task": {
     "id": "ATTR-CI0",
     "type": "DEVELOPMENT_STUDY",
-    "status": "PREREGISTERED_NOT_RUN",
-    "purpose": "ATTR-CI0 canonical target 7c3a7698add4 frozen from source 830adfd8968e; fresh 73401..73404 are the only authorized formal seeds. 733xx remains diagnostic-only."
+    "status": "COMPLETE_DEVELOPMENT_SUPPORTED",
+    "purpose": "ATTR-CI0 fresh 73401..73404 4/4 supported and independent 4/4: same-trained-state/same-keyed-tick paired learned-path observer gives exact-zero physical effect when learned attribution is exact zero, while intact learned paths have positive paired causal effect. ATTR-LI0 remains frozen negative; no successor pre-authorized."
   },
   "active_experiment_id": "ATTR-CI0",
   "next_experiment_ids": [],

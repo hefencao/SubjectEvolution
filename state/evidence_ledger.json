@@ -1944,6 +1944,29 @@
       ],
       "result": "Canonical target 7c3a7698add4ea94babbf51f3f33c2e11140f8a008ce889be71b3972755282e1 frozen from prereg source 830adfd8968e7e77f9ff5b247f20aadb8b422555; 11/11 source identity exact. Fresh 73401..73404 not yet executed; 733xx diagnostic-only.",
       "claim_boundary": "Preregistration identity only."
+    },
+    {
+      "id": "EVID-ATTR-CI0-DEVELOPMENT",
+      "experiment_id": "ATTR-CI0",
+      "class": "DEVELOPMENT_SUPPORTED",
+      "artifacts": [
+        "studies/d1z_subject_vm_layered_control_identifiability_aci0_v1/frozen/development_report.json",
+        "studies/d1z_subject_vm_layered_control_identifiability_aci0_v1/frozen/paired_observer_audit.json",
+        "docs/results/ATTR_CI0_PAIRED_CONTROL_OBSERVER_DEVELOPMENT.md"
+      ],
+      "result": "Fresh 73401..73404 4/4 supported. In 16 cut cells learned combined alignment exact zero; 384/384 paired Action/contained outputs exact-identical and paired effect exact zero. All 16 intact cells have combined alignment >=0.25 and positive paired effect.",
+      "claim_boundary": "Paired physical control observer only; LI0 remains frozen negative."
+    },
+    {
+      "id": "EVID-ATTR-CI0-INDEPENDENT",
+      "experiment_id": "ATTR-CI0",
+      "class": "INDEPENDENT_RAW_ONLY_ASSESSMENT",
+      "artifacts": [
+        "studies/d1z_subject_vm_layered_control_identifiability_aci0_v1/frozen/independent_assessment.json",
+        "studies/d1z_subject_vm_layered_control_identifiability_aci0_v1/independent_assessment.py"
+      ],
+      "result": "Independent raw-only assessor reproduces all frozen ATTR-CI0 gates and reports 4/4 all-gates.",
+      "claim_boundary": "Assessment of frozen CI0 observer gates only."
     }
   ]
 }

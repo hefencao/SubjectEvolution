@@ -1,0 +1,43 @@
+{
+  "schema": "se-subject-vm-attr-ci0-record-v1",
+  "stage": "ATTR-CI0",
+  "target_sha256": "7c3a7698add4ea94babbf51f3f33c2e11140f8a008ce889be71b3972755282e1",
+  "seed": 73401,
+  "world": "defense-causal",
+  "recoding": "signal-contained",
+  "arm": "causal-recall-cut",
+  "parameters": {
+    "training_episodes": 96,
+    "paired_probe_draws": 24,
+    "max_microsteps": 1
+  },
+  "causal_stage": "stage-b",
+  "causal_ordinary_alignment": 0.0,
+  "causal_internal_alignment": 0.0,
+  "causal_combined_alignment": 0.0,
+  "paired": {
+    "effect": 0.0,
+    "base_contained_fraction": 0.5416666666666666,
+    "ablated_contained_fraction": 0.5416666666666666,
+    "action_equal_fraction": 1.0,
+    "contained_equal_fraction": 1.0,
+    "nonzero_pair_count": 0,
+    "positive_pair_count": 0,
+    "negative_pair_count": 0,
+    "draw_count": 24
+  },
+  "training": {
+    "feedback_routed_episodes": 32,
+    "updated_edge_total": 128,
+    "microstep_exact": true,
+    "pre_delayed_write_exact": true
+  },
+  "audit": {
+    "study_only": true,
+    "shared_runtime_modified": false,
+    "same_trained_state": true,
+    "same_probe_ticks": true,
+    "keyed_randomness_paired": true
+  },
+  "record_sha256": "3db91a75a37edc661876cd1cf7aba1e9cb1e59bde3d5a2620ce09e95af70a56a"
+}

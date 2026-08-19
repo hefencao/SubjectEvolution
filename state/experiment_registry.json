@@ -2125,7 +2125,7 @@
     },
     {
       "id": "ATTR-CI0",
-      "status": "PREREGISTERED_NOT_RUN",
+      "status": "COMPLETE_DEVELOPMENT_SUPPORTED",
       "evidence_class": "DEVELOPMENT",
       "source_doc": "docs/迭代/v0.193_ATTR_CI0_配对控制observer可识别性.md",
       "purpose": "Qualify a common-random-number paired physical control observer for layered attribution controls without changing ATTR-LI0 frozen negative evidence.",
@@ -2188,10 +2188,12 @@
       "evidence_ids": [
         "EVID-ATTR-CI0-OWNER-AUDIT",
         "EVID-ATTR-CI0-DIAGNOSTIC",
-        "EVID-ATTR-CI0-TARGET-FREEZE"
+        "EVID-ATTR-CI0-TARGET-FREEZE",
+        "EVID-ATTR-CI0-DEVELOPMENT",
+        "EVID-ATTR-CI0-INDEPENDENT"
       ],
       "stop_first_enforced": true,
-      "formal_evidence": false,
+      "formal_evidence": true,
       "target_path": "studies/d1z_subject_vm_layered_control_identifiability_aci0_v1/target.json",
       "target_identity": "7c3a7698add4ea94babbf51f3f33c2e11140f8a008ce889be71b3972755282e1",
       "preregistration_source": "830adfd8968e7e77f9ff5b247f20aadb8b422555",
@@ -2200,7 +2202,8 @@
         73402,
         73403,
         73404
-      ]
+      ],
+      "result_summary": "Fresh 73401..73404 4/4 supported; independent 4/4. 16/16 cut cells learned alignment exact zero, 384/384 paired Action/contained exact identity, paired effect exact zero; 16/16 intact cells combined>=0.25 and paired effect>0."
     }
   ]
 }
