@@ -1,0 +1,102 @@
+{
+  "schema": "se-subject-vm-attr-ci0-target-v1",
+  "stage": "ATTR-CI0",
+  "evidence_class": "DEVELOPMENT",
+  "development_seeds": [
+    73401,
+    73402,
+    73403,
+    73404
+  ],
+  "diagnostic_seeds_excluded": [
+    73301,
+    73302
+  ],
+  "parameters": {
+    "training_episodes": 96,
+    "paired_probe_draws": 24,
+    "max_microsteps": 1,
+    "causal_combined_alignment_floor": 0.25
+  },
+  "stop_conditions": [
+    "Stop if observer qualification requires any shared runtime, attribution owner, value/Q/planner/memory or world change.",
+    "Stop if causal-recall-cut learned combined alignment is nonzero; do not use paired observer to hide a real learning-path leak.",
+    "Stop if zero learned paths do not produce exact paired Action/contained identity under identical trained state and probe ticks.",
+    "Stop on any frozen fresh-seed gate failure; do not add probe draws or relax exact paired control gates."
+  ],
+  "support_conditions": [
+    "For both recodings and both causal worlds, intact causal combined alignment remains at least 0.25 and paired learned-path ablation effect is positive.",
+    "For causal-recall-cut, learned combined alignment is exact zero and 24/24 paired Action and contained outcomes are exact-identical, yielding exact-zero paired effect.",
+    "Microstep target identity and pre-delayed learned-write isolation remain exact in intact and cut arms.",
+    "Fresh 73401..73404 and independent raw-only assessor satisfy all frozen gates."
+  ],
+  "protocol": {
+    "training_episodes": 96,
+    "paired_probe_draws": 24,
+    "max_microsteps": 1,
+    "worlds": [
+      "exposure-causal",
+      "defense-causal"
+    ],
+    "recodings": [
+      "rest-contained",
+      "signal-contained"
+    ],
+    "arms": [
+      "intact",
+      "causal-recall-cut"
+    ],
+    "record_count_per_seed": 8,
+    "paired_observer": "fresh per-draw clones from one trained model; identical keyed-random probe tick; learned ordinary+internal deltas zeroed only in ablated clone"
+  },
+  "interpretation": "observer qualification only; LI0 remains frozen negative and layered attribution is not requalified by CI0 alone",
+  "claim_boundary": "not post-hoc rehabilitation of ATTR-LI0, not new attribution substrate, not arbitrary-depth credit, not value/Q/planner/memory/topology",
+  "formal_evidence": false,
+  "source_identity": [
+    {
+      "path": "src/se/experiments/subject_vm_layered_control_identifiability.py",
+      "sha256": "34c8831ff0bf6771cc1bd82c48f08be5a90e98d101c8a1477c32fb5e662b375f"
+    },
+    {
+      "path": "src/se/experiments/subject_vm_layered_attribution_identifiability.py",
+      "sha256": "82d495e6909c33e00bd9de69ae249eb793ca7a08baad3fd41248c01471b68231"
+    },
+    {
+      "path": "src/se/experiments/subject_vm_original_thought_attribution_sg38.py",
+      "sha256": "b77df74be4b5871c937d89a14bf9254d2c6f3e06c475b9534959b2ffbddf40d7"
+    },
+    {
+      "path": "src/se/experiments/subject_vm_original_attribution_distributed_boundary_sg44.py",
+      "sha256": "270f837661d10fd9275c1657f7dac4cd35de228bb5aad528f5f23394f1843b99"
+    },
+    {
+      "path": "tests/test_subject_vm_attr_ci0_paired_control_observer.py",
+      "sha256": "8db02fac24197667a442f9928d7ca3bdec6fa7e500ab571bc698eb87888ed5a3"
+    },
+    {
+      "path": "studies/d1z_subject_vm_layered_control_identifiability_aci0_v1/run_record.py",
+      "sha256": "b53ae0c49fdf69d3b467ee7dab1bf7d1cd2a1187d4b22f4808e443a72886784e"
+    },
+    {
+      "path": "studies/d1z_subject_vm_layered_control_identifiability_aci0_v1/run_development.py",
+      "sha256": "69e0d1a0241e7e40fa7c3758d1f97eda539e4df9ee3d9875b8a4569ea8d2462d"
+    },
+    {
+      "path": "studies/d1z_subject_vm_layered_control_identifiability_aci0_v1/independent_assessment.py",
+      "sha256": "939d682a296d9f325e4b86dd83cbb0c85db3aa67061bf01aa4f13d10c314d654"
+    },
+    {
+      "path": "studies/d1z_subject_vm_layered_control_identifiability_aci0_v1/LOCAL_RUN_COMMANDS.md",
+      "sha256": "638257f7393dc2a180c5d69b89ed76478d138d259d43e5f9c1b1929142592e70"
+    },
+    {
+      "path": "docs/results/ATTR_CI0_PAIRED_CONTROL_OBSERVER_OWNER_AUDIT.md",
+      "sha256": "a1d220a4fbb6f31a0fdf118cfa042a13d303859c77ee3dd1a13d659e8355984b"
+    },
+    {
+      "path": "docs/迭代/v0.193_ATTR_CI0_配对控制observer可识别性.md",
+      "sha256": "a352d74a61c59b640931ec6b4be69a646708cf4c02457797ff649122bb8a152e"
+    }
+  ],
+  "canonical_sha256": "7c3a7698add4ea94babbf51f3f33c2e11140f8a008ce889be71b3972755282e1"
+}

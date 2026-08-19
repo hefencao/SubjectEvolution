@@ -1934,6 +1934,16 @@
       ],
       "result": "73301/73302 diagnostic-only both support all 32 gates per source. Across 8 cut cells / 192 paired draws, zero learned paths give 192/192 exact Action/contained identity and exact-zero paired effect; intact paired effects are positive.",
       "claim_boundary": "Diagnostic stability only; 733xx excluded from formal development evidence."
+    },
+    {
+      "id": "EVID-ATTR-CI0-TARGET-FREEZE",
+      "experiment_id": "ATTR-CI0",
+      "class": "PREREGISTRATION_TARGET",
+      "artifacts": [
+        "studies/d1z_subject_vm_layered_control_identifiability_aci0_v1/target.json"
+      ],
+      "result": "Canonical target 7c3a7698add4ea94babbf51f3f33c2e11140f8a008ce889be71b3972755282e1 frozen from prereg source 830adfd8968e7e77f9ff5b247f20aadb8b422555; 11/11 source identity exact. Fresh 73401..73404 not yet executed; 733xx diagnostic-only.",
+      "claim_boundary": "Preregistration identity only."
     }
   ]
 }

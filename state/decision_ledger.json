@@ -1257,6 +1257,14 @@
         "EVID-ATTR-CI0-OWNER-AUDIT",
         "EVID-ATTR-CI0-DIAGNOSTIC"
       ]
+    },
+    {
+      "id": "DEC-ATTR-CI0-TARGET-FREEZE",
+      "status": "ACTIVE",
+      "decision": "Freeze ATTR-CI0 target 7c3a7698add4ea94babbf51f3f33c2e11140f8a008ce889be71b3972755282e1 from source 830adfd8968e7e77f9ff5b247f20aadb8b422555. Formal restricted to fresh 73401..73404; no source/gate/probe changes after freeze.",
+      "evidence_ids": [
+        "EVID-ATTR-CI0-TARGET-FREEZE"
+      ]
     }
   ]
 }
