@@ -1583,36 +1583,33 @@
     },
     {
       "issue_id": "ISSUE-PRED-MS0",
-      "status": "DIAGNOSTIC_SUPPORTED_PREREG_SOURCE_READY",
+      "status": "COMPLETE_BOUNDED_SAME_TICK_CYCLE_SUPPORTED",
       "question": "Can a low-cost bounded same-world-tick scheduler over existing Shared Recall + Subject Graph provide internal cognitive depth without changing world causality or multiplying learning writes?",
       "competing_explanations": [
         {
           "id": "HYP-PREDMS0-A-EXPOSURE",
           "class": "A_signal_exposure_insufficient",
-          "status": "OPEN_NOT_TESTED",
+          "status": "OPEN_NATURAL_USAGE_NOT_TESTED",
           "statement": "Natural learned requests may be too sparse; MS0 mechanism assay does not establish trained usage.",
           "evidence_ids": [],
-          "next_experiment_ids": [
-            "PRED-MS0"
-          ]
+          "next_experiment_ids": []
         },
         {
           "id": "HYP-PREDMS0-B-OWNER",
           "class": "B_owner_missing",
-          "status": "DIAGNOSTIC_SUPPORTS_EXISTING_OWNER_SCHEDULER",
+          "status": "CLOSED_BOUNDED_EXISTING_OWNER_SCHEDULER_SUPPORTED",
           "statement": "Only same-tick scheduling is missing; existing recall/graph/request owners are sufficient.",
           "evidence_ids": [
             "EVID-PRED-MS0-OWNER-AUDIT",
-            "EVID-PRED-MS0-IMPLEMENTATION"
+            "EVID-PRED-MS0-IMPLEMENTATION",
+            "EVID-PRED-MS0-DEVELOPMENT"
           ],
-          "next_experiment_ids": [
-            "PRED-MS0"
-          ]
+          "next_experiment_ids": []
         },
         {
           "id": "HYP-PREDMS0-C-VALUE",
           "class": "C_value_system_absent",
-          "status": "OPEN_NOT_TESTED",
+          "status": "OPEN_VALUE_NEUTRAL_MECHANISM_ONLY",
           "statement": "Microstep scheduler is value-neutral; useful goal/value-directed depth is not tested.",
           "evidence_ids": [],
           "next_experiment_ids": []
@@ -1620,26 +1617,23 @@
         {
           "id": "HYP-PREDMS0-D-COST",
           "class": "D_selection_pressure_insufficient",
-          "status": "OPEN_MEASURE_DIRECTLY",
+          "status": "BOUNDED_COMPUTE_ACCOUNTING_OBSERVED_SELECTION_PRESSURE_UNTESTED",
           "statement": "Natural selection/training may not favor enough microstep usage; additionally, runtime compute overhead may make deep usage unattractive. MS0 measures compute overhead directly without changing the canonical A-E taxonomy.",
           "evidence_ids": [
-            "EVID-PRED-MS0-IMPLEMENTATION"
+            "EVID-PRED-MS0-DEVELOPMENT"
           ],
-          "next_experiment_ids": [
-            "PRED-MS0"
-          ]
+          "next_experiment_ids": []
         },
         {
           "id": "HYP-PREDMS0-E-IDENTIFIABILITY",
           "class": "E_task_not_identifiable",
-          "status": "DIAGNOSTIC_SUPPORTED_QE0_FROZEN_FIXTURE",
+          "status": "CLOSED_BOUNDED_QE0_FIXTURE_IDENTIFIABLE",
           "statement": "Existing QE0 three-memory fixture gives an exact one-extra-hop same-tick target and paired cuts without a new environment.",
           "evidence_ids": [
-            "EVID-PRED-QE0-DEVELOPMENT"
+            "EVID-PRED-QE0-DEVELOPMENT",
+            "EVID-PRED-MS0-DEVELOPMENT"
           ],
-          "next_experiment_ids": [
-            "PRED-MS0"
-          ]
+          "next_experiment_ids": []
         }
       ]
     }

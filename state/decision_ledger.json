@@ -1074,6 +1074,15 @@
       "evidence_ids": [
         "EVID-PRED-MS0-TARGET-FREEZE"
       ]
+    },
+    {
+      "id": "DEC-PRED-MS0-DEVELOPMENT",
+      "status": "ACCEPTED_BOUNDED",
+      "decision": "Accept PRED-MS0 only as a default-off bounded same-world-tick scheduler over existing Shared Recall + Subject Graph. The first implementation supports event-driven early stop and bounded QC0 fallback while suppressing repeated learning writes. Do not infer autonomous depth control, persistent intermediate memories, planner/Q/value/world-model ownership or natural-task superiority. No next experiment is pre-authorized.",
+      "evidence_ids": [
+        "EVID-PRED-MS0-DEVELOPMENT",
+        "EVID-PRED-MS0-INDEPENDENT-ASSESSMENT"
+      ]
     }
   ]
 }
