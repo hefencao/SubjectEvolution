@@ -1238,6 +1238,15 @@
       "evidence_ids": [
         "EVID-ATTR-LI0-TARGET-FREEZE"
       ]
+    },
+    {
+      "id": "DEC-ATTR-LI0-DEVELOPMENT-NEGATIVE",
+      "status": "ACTIVE",
+      "decision": "Freeze ATTR-LI0 as DEVELOPMENT-NOT-SUPPORTED 0/4 under target fae4e626. Do not lower the 0.15 physical-control ceiling, alter SG-44 floors, add episodes, or reinterpret 732xx as supported. Root-cause evidence places the residual primarily in control-observer identifiability: failed causal-recall-cut cells have exact-zero learned attribution but nonzero finite-probe physical pre/post gain. A successor, if admitted later, must be a new preregistered control-identifiability study rather than LI0 calibration.",
+      "evidence_ids": [
+        "EVID-ATTR-LI0-DEVELOPMENT-NEGATIVE",
+        "EVID-ATTR-LI0-ROOT-CAUSE-AUDIT"
+      ]
     }
   ]
 }

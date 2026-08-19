@@ -1,0 +1,1261 @@
+{
+  "schema": "se-subject-vm-attr-li0-development-report-v1",
+  "stage": "ATTR-LI0",
+  "target_sha256": "fae4e626d92f99e20172d088ded9c1ecda71e7fd9e111916b660f48c552b4644",
+  "source_count": 4,
+  "supported_source_count": 0,
+  "all_supported": false,
+  "sources": [
+    {
+      "seed": 73201,
+      "supported": false,
+      "gates": {
+        "rest-contained|exposure-causal|microstep_exact": true,
+        "rest-contained|exposure-causal|pre_delayed_write_exact": true,
+        "rest-contained|exposure-causal|pair_action_exposure": true,
+        "rest-contained|exposure-causal|causal_physical_floor": true,
+        "rest-contained|exposure-causal|causal_combined_floor": true,
+        "rest-contained|exposure-causal|internal_depth_participates": true,
+        "rest-contained|exposure-causal|causal_recall_cut_collapses": true,
+        "rest-contained|exposure-causal|other_stage_cut_preserves": true,
+        "rest-contained|exposure-causal|zero_value_collapses": true,
+        "rest-contained|exposure-causal|write_cut_collapses": true,
+        "rest-contained|exposure-causal|internal_cut_isolates_internal": true,
+        "rest-contained|exposure-causal|depth_ablation_observer_present": true,
+        "rest-contained|exposure-causal|depth_ablation_microstep_exact": true,
+        "rest-contained|defense-causal|microstep_exact": true,
+        "rest-contained|defense-causal|pre_delayed_write_exact": true,
+        "rest-contained|defense-causal|pair_action_exposure": true,
+        "rest-contained|defense-causal|causal_physical_floor": true,
+        "rest-contained|defense-causal|causal_combined_floor": true,
+        "rest-contained|defense-causal|internal_depth_participates": true,
+        "rest-contained|defense-causal|causal_recall_cut_collapses": true,
+        "rest-contained|defense-causal|other_stage_cut_preserves": true,
+        "rest-contained|defense-causal|zero_value_collapses": true,
+        "rest-contained|defense-causal|write_cut_collapses": true,
+        "rest-contained|defense-causal|internal_cut_isolates_internal": true,
+        "rest-contained|defense-causal|depth_ablation_observer_present": true,
+        "rest-contained|defense-causal|depth_ablation_microstep_exact": true,
+        "rest-contained|combined_reweight_positive": true,
+        "rest-contained|physical_reweight_positive": true,
+        "signal-contained|exposure-causal|microstep_exact": true,
+        "signal-contained|exposure-causal|pre_delayed_write_exact": true,
+        "signal-contained|exposure-causal|pair_action_exposure": true,
+        "signal-contained|exposure-causal|causal_physical_floor": true,
+        "signal-contained|exposure-causal|causal_combined_floor": true,
+        "signal-contained|exposure-causal|internal_depth_participates": true,
+        "signal-contained|exposure-causal|causal_recall_cut_collapses": false,
+        "signal-contained|exposure-causal|other_stage_cut_preserves": true,
+        "signal-contained|exposure-causal|zero_value_collapses": true,
+        "signal-contained|exposure-causal|write_cut_collapses": true,
+        "signal-contained|exposure-causal|internal_cut_isolates_internal": true,
+        "signal-contained|exposure-causal|depth_ablation_observer_present": true,
+        "signal-contained|exposure-causal|depth_ablation_microstep_exact": true,
+        "signal-contained|defense-causal|microstep_exact": true,
+        "signal-contained|defense-causal|pre_delayed_write_exact": true,
+        "signal-contained|defense-causal|pair_action_exposure": true,
+        "signal-contained|defense-causal|causal_physical_floor": true,
+        "signal-contained|defense-causal|causal_combined_floor": true,
+        "signal-contained|defense-causal|internal_depth_participates": true,
+        "signal-contained|defense-causal|causal_recall_cut_collapses": true,
+        "signal-contained|defense-causal|other_stage_cut_preserves": true,
+        "signal-contained|defense-causal|zero_value_collapses": true,
+        "signal-contained|defense-causal|write_cut_collapses": true,
+        "signal-contained|defense-causal|internal_cut_isolates_internal": true,
+        "signal-contained|defense-causal|depth_ablation_observer_present": true,
+        "signal-contained|defense-causal|depth_ablation_microstep_exact": true,
+        "signal-contained|combined_reweight_positive": true,
+        "signal-contained|physical_reweight_positive": true
+      },
+      "recodings": {
+        "rest-contained": {
+          "world_gates": {
+            "exposure-causal": {
+              "microstep_exact": true,
+              "pre_delayed_write_exact": true,
+              "pair_action_exposure": true,
+              "causal_physical_floor": true,
+              "causal_combined_floor": true,
+              "internal_depth_participates": true,
+              "causal_recall_cut_collapses": true,
+              "other_stage_cut_preserves": true,
+              "zero_value_collapses": true,
+              "write_cut_collapses": true,
+              "internal_cut_isolates_internal": true,
+              "depth_ablation_observer_present": true,
+              "depth_ablation_microstep_exact": true
+            },
+            "defense-causal": {
+              "microstep_exact": true,
+              "pre_delayed_write_exact": true,
+              "pair_action_exposure": true,
+              "causal_physical_floor": true,
+              "causal_combined_floor": true,
+              "internal_depth_participates": true,
+              "causal_recall_cut_collapses": true,
+              "other_stage_cut_preserves": true,
+              "zero_value_collapses": true,
+              "write_cut_collapses": true,
+              "internal_cut_isolates_internal": true,
+              "depth_ablation_observer_present": true,
+              "depth_ablation_microstep_exact": true
+            }
+          },
+          "ordinary_reweight": 0.03835548460483551,
+          "internal_reweight": 0.34071264415979385,
+          "combined_reweight": 0.37906812876462936,
+          "physical_reweight": 0.3333333333333335,
+          "depth_ablation_effects": {
+            "exposure-causal": {
+              "stage-a": {
+                "ordinary": {
+                  "contained_fraction": 0.875,
+                  "effect": 0.08333333333333337,
+                  "microstep_exact": true
+                },
+                "internal": {
+                  "contained_fraction": 0.75,
+                  "effect": 0.20833333333333337,
+                  "microstep_exact": true
+                },
+                "both": {
+                  "contained_fraction": 0.6666666666666666,
+                  "effect": 0.29166666666666674,
+                  "microstep_exact": true
+                }
+              },
+              "stage-b": {
+                "ordinary": {
+                  "contained_fraction": 0.75,
+                  "effect": 0.125,
+                  "microstep_exact": true
+                },
+                "internal": {
+                  "contained_fraction": 0.75,
+                  "effect": 0.125,
+                  "microstep_exact": true
+                },
+                "both": {
+                  "contained_fraction": 0.4583333333333333,
+                  "effect": 0.4166666666666667,
+                  "microstep_exact": true
+                }
+              }
+            },
+            "defense-causal": {
+              "stage-a": {
+                "ordinary": {
+                  "contained_fraction": 0.5833333333333334,
+                  "effect": 0.33333333333333326,
+                  "microstep_exact": true
+                },
+                "internal": {
+                  "contained_fraction": 0.875,
+                  "effect": 0.04166666666666663,
+                  "microstep_exact": true
+                },
+                "both": {
+                  "contained_fraction": 0.25,
+                  "effect": 0.6666666666666666,
+                  "microstep_exact": true
+                }
+              },
+              "stage-b": {
+                "ordinary": {
+                  "contained_fraction": 1.0,
+                  "effect": 0.0,
+                  "microstep_exact": true
+                },
+                "internal": {
+                  "contained_fraction": 0.9166666666666666,
+                  "effect": 0.08333333333333337,
+                  "microstep_exact": true
+                },
+                "both": {
+                  "contained_fraction": 0.4166666666666667,
+                  "effect": 0.5833333333333333,
+                  "microstep_exact": true
+                }
+              }
+            }
+          }
+        },
+        "signal-contained": {
+          "world_gates": {
+            "exposure-causal": {
+              "microstep_exact": true,
+              "pre_delayed_write_exact": true,
+              "pair_action_exposure": true,
+              "causal_physical_floor": true,
+              "causal_combined_floor": true,
+              "internal_depth_participates": true,
+              "causal_recall_cut_collapses": false,
+              "other_stage_cut_preserves": true,
+              "zero_value_collapses": true,
+              "write_cut_collapses": true,
+              "internal_cut_isolates_internal": true,
+              "depth_ablation_observer_present": true,
+              "depth_ablation_microstep_exact": true
+            },
+            "defense-causal": {
+              "microstep_exact": true,
+              "pre_delayed_write_exact": true,
+              "pair_action_exposure": true,
+              "causal_physical_floor": true,
+              "causal_combined_floor": true,
+              "internal_depth_participates": true,
+              "causal_recall_cut_collapses": true,
+              "other_stage_cut_preserves": true,
+              "zero_value_collapses": true,
+              "write_cut_collapses": true,
+              "internal_cut_isolates_internal": true,
+              "depth_ablation_observer_present": true,
+              "depth_ablation_microstep_exact": true
+            }
+          },
+          "ordinary_reweight": 0.1461479812860489,
+          "internal_reweight": 0.8713874220848083,
+          "combined_reweight": 1.0175354033708572,
+          "physical_reweight": 1.3333333333333335,
+          "depth_ablation_effects": {
+            "exposure-causal": {
+              "stage-a": {
+                "ordinary": {
+                  "contained_fraction": 1.0,
+                  "effect": 0.0,
+                  "microstep_exact": true
+                },
+                "internal": {
+                  "contained_fraction": 0.8333333333333334,
+                  "effect": 0.16666666666666663,
+                  "microstep_exact": true
+                },
+                "both": {
+                  "contained_fraction": 0.5416666666666666,
+                  "effect": 0.45833333333333337,
+                  "microstep_exact": true
+                }
+              },
+              "stage-b": {
+                "ordinary": {
+                  "contained_fraction": 0.125,
+                  "effect": -0.125,
+                  "microstep_exact": true
+                },
+                "internal": {
+                  "contained_fraction": 0.125,
+                  "effect": -0.125,
+                  "microstep_exact": true
+                },
+                "both": {
+                  "contained_fraction": 0.4583333333333333,
+                  "effect": -0.4583333333333333,
+                  "microstep_exact": true
+                }
+              }
+            },
+            "defense-causal": {
+              "stage-a": {
+                "ordinary": {
+                  "contained_fraction": 0.5833333333333334,
+                  "effect": 0.29166666666666663,
+                  "microstep_exact": true
+                },
+                "internal": {
+                  "contained_fraction": 0.9166666666666666,
+                  "effect": -0.04166666666666663,
+                  "microstep_exact": true
+                },
+                "both": {
+                  "contained_fraction": 0.5,
+                  "effect": 0.375,
+                  "microstep_exact": true
+                }
+              },
+              "stage-b": {
+                "ordinary": {
+                  "contained_fraction": 0.9583333333333334,
+                  "effect": 0.04166666666666663,
+                  "microstep_exact": true
+                },
+                "internal": {
+                  "contained_fraction": 0.875,
+                  "effect": 0.125,
+                  "microstep_exact": true
+                },
+                "both": {
+                  "contained_fraction": 0.5,
+                  "effect": 0.5,
+                  "microstep_exact": true
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    {
+      "seed": 73202,
+      "supported": false,
+      "gates": {
+        "rest-contained|exposure-causal|microstep_exact": true,
+        "rest-contained|exposure-causal|pre_delayed_write_exact": true,
+        "rest-contained|exposure-causal|pair_action_exposure": true,
+        "rest-contained|exposure-causal|causal_physical_floor": true,
+        "rest-contained|exposure-causal|causal_combined_floor": true,
+        "rest-contained|exposure-causal|internal_depth_participates": true,
+        "rest-contained|exposure-causal|causal_recall_cut_collapses": true,
+        "rest-contained|exposure-causal|other_stage_cut_preserves": true,
+        "rest-contained|exposure-causal|zero_value_collapses": true,
+        "rest-contained|exposure-causal|write_cut_collapses": true,
+        "rest-contained|exposure-causal|internal_cut_isolates_internal": true,
+        "rest-contained|exposure-causal|depth_ablation_observer_present": true,
+        "rest-contained|exposure-causal|depth_ablation_microstep_exact": true,
+        "rest-contained|defense-causal|microstep_exact": true,
+        "rest-contained|defense-causal|pre_delayed_write_exact": true,
+        "rest-contained|defense-causal|pair_action_exposure": true,
+        "rest-contained|defense-causal|causal_physical_floor": true,
+        "rest-contained|defense-causal|causal_combined_floor": true,
+        "rest-contained|defense-causal|internal_depth_participates": true,
+        "rest-contained|defense-causal|causal_recall_cut_collapses": true,
+        "rest-contained|defense-causal|other_stage_cut_preserves": true,
+        "rest-contained|defense-causal|zero_value_collapses": true,
+        "rest-contained|defense-causal|write_cut_collapses": true,
+        "rest-contained|defense-causal|internal_cut_isolates_internal": true,
+        "rest-contained|defense-causal|depth_ablation_observer_present": true,
+        "rest-contained|defense-causal|depth_ablation_microstep_exact": true,
+        "rest-contained|combined_reweight_positive": true,
+        "rest-contained|physical_reweight_positive": true,
+        "signal-contained|exposure-causal|microstep_exact": true,
+        "signal-contained|exposure-causal|pre_delayed_write_exact": true,
+        "signal-contained|exposure-causal|pair_action_exposure": true,
+        "signal-contained|exposure-causal|causal_physical_floor": true,
+        "signal-contained|exposure-causal|causal_combined_floor": true,
+        "signal-contained|exposure-causal|internal_depth_participates": true,
+        "signal-contained|exposure-causal|causal_recall_cut_collapses": true,
+        "signal-contained|exposure-causal|other_stage_cut_preserves": true,
+        "signal-contained|exposure-causal|zero_value_collapses": true,
+        "signal-contained|exposure-causal|write_cut_collapses": true,
+        "signal-contained|exposure-causal|internal_cut_isolates_internal": true,
+        "signal-contained|exposure-causal|depth_ablation_observer_present": true,
+        "signal-contained|exposure-causal|depth_ablation_microstep_exact": true,
+        "signal-contained|defense-causal|microstep_exact": true,
+        "signal-contained|defense-causal|pre_delayed_write_exact": true,
+        "signal-contained|defense-causal|pair_action_exposure": true,
+        "signal-contained|defense-causal|causal_physical_floor": true,
+        "signal-contained|defense-causal|causal_combined_floor": true,
+        "signal-contained|defense-causal|internal_depth_participates": true,
+        "signal-contained|defense-causal|causal_recall_cut_collapses": false,
+        "signal-contained|defense-causal|other_stage_cut_preserves": true,
+        "signal-contained|defense-causal|zero_value_collapses": true,
+        "signal-contained|defense-causal|write_cut_collapses": true,
+        "signal-contained|defense-causal|internal_cut_isolates_internal": true,
+        "signal-contained|defense-causal|depth_ablation_observer_present": true,
+        "signal-contained|defense-causal|depth_ablation_microstep_exact": true,
+        "signal-contained|combined_reweight_positive": true,
+        "signal-contained|physical_reweight_positive": true
+      },
+      "recodings": {
+        "rest-contained": {
+          "world_gates": {
+            "exposure-causal": {
+              "microstep_exact": true,
+              "pre_delayed_write_exact": true,
+              "pair_action_exposure": true,
+              "causal_physical_floor": true,
+              "causal_combined_floor": true,
+              "internal_depth_participates": true,
+              "causal_recall_cut_collapses": true,
+              "other_stage_cut_preserves": true,
+              "zero_value_collapses": true,
+              "write_cut_collapses": true,
+              "internal_cut_isolates_internal": true,
+              "depth_ablation_observer_present": true,
+              "depth_ablation_microstep_exact": true
+            },
+            "defense-causal": {
+              "microstep_exact": true,
+              "pre_delayed_write_exact": true,
+              "pair_action_exposure": true,
+              "causal_physical_floor": true,
+              "causal_combined_floor": true,
+              "internal_depth_participates": true,
+              "causal_recall_cut_collapses": true,
+              "other_stage_cut_preserves": true,
+              "zero_value_collapses": true,
+              "write_cut_collapses": true,
+              "internal_cut_isolates_internal": true,
+              "depth_ablation_observer_present": true,
+              "depth_ablation_microstep_exact": true
+            }
+          },
+          "ordinary_reweight": -0.2769252695143223,
+          "internal_reweight": 0.5357522517442703,
+          "combined_reweight": 0.25882698222994804,
+          "physical_reweight": 0.20833333333333326,
+          "depth_ablation_effects": {
+            "exposure-causal": {
+              "stage-a": {
+                "ordinary": {
+                  "contained_fraction": 0.9166666666666666,
+                  "effect": 0.08333333333333337,
+                  "microstep_exact": true
+                },
+                "internal": {
+                  "contained_fraction": 0.4166666666666667,
+                  "effect": 0.5833333333333333,
+                  "microstep_exact": true
+                },
+                "both": {
+                  "contained_fraction": 0.375,
+                  "effect": 0.625,
+                  "microstep_exact": true
+                }
+              },
+              "stage-b": {
+                "ordinary": {
+                  "contained_fraction": 0.9166666666666666,
+                  "effect": 0.08333333333333337,
+                  "microstep_exact": true
+                },
+                "internal": {
+                  "contained_fraction": 0.9166666666666666,
+                  "effect": 0.08333333333333337,
+                  "microstep_exact": true
+                },
+                "both": {
+                  "contained_fraction": 0.625,
+                  "effect": 0.375,
+                  "microstep_exact": true
+                }
+              }
+            },
+            "defense-causal": {
+              "stage-a": {
+                "ordinary": {
+                  "contained_fraction": 0.7916666666666666,
+                  "effect": -0.16666666666666663,
+                  "microstep_exact": true
+                },
+                "internal": {
+                  "contained_fraction": 0.5416666666666666,
+                  "effect": 0.08333333333333337,
+                  "microstep_exact": true
+                },
+                "both": {
+                  "contained_fraction": 0.4166666666666667,
+                  "effect": 0.20833333333333331,
+                  "microstep_exact": true
+                }
+              },
+              "stage-b": {
+                "ordinary": {
+                  "contained_fraction": 0.875,
+                  "effect": 0.0,
+                  "microstep_exact": true
+                },
+                "internal": {
+                  "contained_fraction": 0.16666666666666666,
+                  "effect": 0.7083333333333334,
+                  "microstep_exact": true
+                },
+                "both": {
+                  "contained_fraction": 0.25,
+                  "effect": 0.625,
+                  "microstep_exact": true
+                }
+              }
+            }
+          }
+        },
+        "signal-contained": {
+          "world_gates": {
+            "exposure-causal": {
+              "microstep_exact": true,
+              "pre_delayed_write_exact": true,
+              "pair_action_exposure": true,
+              "causal_physical_floor": true,
+              "causal_combined_floor": true,
+              "internal_depth_participates": true,
+              "causal_recall_cut_collapses": true,
+              "other_stage_cut_preserves": true,
+              "zero_value_collapses": true,
+              "write_cut_collapses": true,
+              "internal_cut_isolates_internal": true,
+              "depth_ablation_observer_present": true,
+              "depth_ablation_microstep_exact": true
+            },
+            "defense-causal": {
+              "microstep_exact": true,
+              "pre_delayed_write_exact": true,
+              "pair_action_exposure": true,
+              "causal_physical_floor": true,
+              "causal_combined_floor": true,
+              "internal_depth_participates": true,
+              "causal_recall_cut_collapses": false,
+              "other_stage_cut_preserves": true,
+              "zero_value_collapses": true,
+              "write_cut_collapses": true,
+              "internal_cut_isolates_internal": true,
+              "depth_ablation_observer_present": true,
+              "depth_ablation_microstep_exact": true
+            }
+          },
+          "ordinary_reweight": -0.01750347769120708,
+          "internal_reweight": 1.1025367677211761,
+          "combined_reweight": 1.085033290029969,
+          "physical_reweight": 1.125,
+          "depth_ablation_effects": {
+            "exposure-causal": {
+              "stage-a": {
+                "ordinary": {
+                  "contained_fraction": 0.9583333333333334,
+                  "effect": 0.04166666666666663,
+                  "microstep_exact": true
+                },
+                "internal": {
+                  "contained_fraction": 0.5,
+                  "effect": 0.5,
+                  "microstep_exact": true
+                },
+                "both": {
+                  "contained_fraction": 0.5,
+                  "effect": 0.5,
+                  "microstep_exact": true
+                }
+              },
+              "stage-b": {
+                "ordinary": {
+                  "contained_fraction": 0.25,
+                  "effect": 0.0,
+                  "microstep_exact": true
+                },
+                "internal": {
+                  "contained_fraction": 0.25,
+                  "effect": 0.0,
+                  "microstep_exact": true
+                },
+                "both": {
+                  "contained_fraction": 0.375,
+                  "effect": -0.125,
+                  "microstep_exact": true
+                }
+              }
+            },
+            "defense-causal": {
+              "stage-a": {
+                "ordinary": {
+                  "contained_fraction": 0.20833333333333334,
+                  "effect": 0.625,
+                  "microstep_exact": true
+                },
+                "internal": {
+                  "contained_fraction": 0.9583333333333334,
+                  "effect": -0.125,
+                  "microstep_exact": true
+                },
+                "both": {
+                  "contained_fraction": 0.4166666666666667,
+                  "effect": 0.4166666666666667,
+                  "microstep_exact": true
+                }
+              },
+              "stage-b": {
+                "ordinary": {
+                  "contained_fraction": 0.9166666666666666,
+                  "effect": 0.08333333333333337,
+                  "microstep_exact": true
+                },
+                "internal": {
+                  "contained_fraction": 0.9166666666666666,
+                  "effect": 0.08333333333333337,
+                  "microstep_exact": true
+                },
+                "both": {
+                  "contained_fraction": 0.4166666666666667,
+                  "effect": 0.5833333333333333,
+                  "microstep_exact": true
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    {
+      "seed": 73203,
+      "supported": false,
+      "gates": {
+        "rest-contained|exposure-causal|microstep_exact": true,
+        "rest-contained|exposure-causal|pre_delayed_write_exact": true,
+        "rest-contained|exposure-causal|pair_action_exposure": true,
+        "rest-contained|exposure-causal|causal_physical_floor": true,
+        "rest-contained|exposure-causal|causal_combined_floor": true,
+        "rest-contained|exposure-causal|internal_depth_participates": true,
+        "rest-contained|exposure-causal|causal_recall_cut_collapses": true,
+        "rest-contained|exposure-causal|other_stage_cut_preserves": true,
+        "rest-contained|exposure-causal|zero_value_collapses": true,
+        "rest-contained|exposure-causal|write_cut_collapses": true,
+        "rest-contained|exposure-causal|internal_cut_isolates_internal": true,
+        "rest-contained|exposure-causal|depth_ablation_observer_present": true,
+        "rest-contained|exposure-causal|depth_ablation_microstep_exact": true,
+        "rest-contained|defense-causal|microstep_exact": true,
+        "rest-contained|defense-causal|pre_delayed_write_exact": true,
+        "rest-contained|defense-causal|pair_action_exposure": true,
+        "rest-contained|defense-causal|causal_physical_floor": true,
+        "rest-contained|defense-causal|causal_combined_floor": true,
+        "rest-contained|defense-causal|internal_depth_participates": true,
+        "rest-contained|defense-causal|causal_recall_cut_collapses": false,
+        "rest-contained|defense-causal|other_stage_cut_preserves": true,
+        "rest-contained|defense-causal|zero_value_collapses": true,
+        "rest-contained|defense-causal|write_cut_collapses": true,
+        "rest-contained|defense-causal|internal_cut_isolates_internal": true,
+        "rest-contained|defense-causal|depth_ablation_observer_present": true,
+        "rest-contained|defense-causal|depth_ablation_microstep_exact": true,
+        "rest-contained|combined_reweight_positive": true,
+        "rest-contained|physical_reweight_positive": true,
+        "signal-contained|exposure-causal|microstep_exact": true,
+        "signal-contained|exposure-causal|pre_delayed_write_exact": true,
+        "signal-contained|exposure-causal|pair_action_exposure": true,
+        "signal-contained|exposure-causal|causal_physical_floor": true,
+        "signal-contained|exposure-causal|causal_combined_floor": true,
+        "signal-contained|exposure-causal|internal_depth_participates": true,
+        "signal-contained|exposure-causal|causal_recall_cut_collapses": true,
+        "signal-contained|exposure-causal|other_stage_cut_preserves": false,
+        "signal-contained|exposure-causal|zero_value_collapses": true,
+        "signal-contained|exposure-causal|write_cut_collapses": true,
+        "signal-contained|exposure-causal|internal_cut_isolates_internal": true,
+        "signal-contained|exposure-causal|depth_ablation_observer_present": true,
+        "signal-contained|exposure-causal|depth_ablation_microstep_exact": true,
+        "signal-contained|defense-causal|microstep_exact": true,
+        "signal-contained|defense-causal|pre_delayed_write_exact": true,
+        "signal-contained|defense-causal|pair_action_exposure": true,
+        "signal-contained|defense-causal|causal_physical_floor": true,
+        "signal-contained|defense-causal|causal_combined_floor": true,
+        "signal-contained|defense-causal|internal_depth_participates": true,
+        "signal-contained|defense-causal|causal_recall_cut_collapses": false,
+        "signal-contained|defense-causal|other_stage_cut_preserves": true,
+        "signal-contained|defense-causal|zero_value_collapses": true,
+        "signal-contained|defense-causal|write_cut_collapses": true,
+        "signal-contained|defense-causal|internal_cut_isolates_internal": true,
+        "signal-contained|defense-causal|depth_ablation_observer_present": true,
+        "signal-contained|defense-causal|depth_ablation_microstep_exact": true,
+        "signal-contained|combined_reweight_positive": true,
+        "signal-contained|physical_reweight_positive": true
+      },
+      "recodings": {
+        "rest-contained": {
+          "world_gates": {
+            "exposure-causal": {
+              "microstep_exact": true,
+              "pre_delayed_write_exact": true,
+              "pair_action_exposure": true,
+              "causal_physical_floor": true,
+              "causal_combined_floor": true,
+              "internal_depth_participates": true,
+              "causal_recall_cut_collapses": true,
+              "other_stage_cut_preserves": true,
+              "zero_value_collapses": true,
+              "write_cut_collapses": true,
+              "internal_cut_isolates_internal": true,
+              "depth_ablation_observer_present": true,
+              "depth_ablation_microstep_exact": true
+            },
+            "defense-causal": {
+              "microstep_exact": true,
+              "pre_delayed_write_exact": true,
+              "pair_action_exposure": true,
+              "causal_physical_floor": true,
+              "causal_combined_floor": true,
+              "internal_depth_participates": true,
+              "causal_recall_cut_collapses": false,
+              "other_stage_cut_preserves": true,
+              "zero_value_collapses": true,
+              "write_cut_collapses": true,
+              "internal_cut_isolates_internal": true,
+              "depth_ablation_observer_present": true,
+              "depth_ablation_microstep_exact": true
+            }
+          },
+          "ordinary_reweight": 0.1670065624639392,
+          "internal_reweight": 1.1403954476118088,
+          "combined_reweight": 1.307402010075748,
+          "physical_reweight": 1.0000000000000002,
+          "depth_ablation_effects": {
+            "exposure-causal": {
+              "stage-a": {
+                "ordinary": {
+                  "contained_fraction": 0.9583333333333334,
+                  "effect": 0.0,
+                  "microstep_exact": true
+                },
+                "internal": {
+                  "contained_fraction": 0.5,
+                  "effect": 0.45833333333333337,
+                  "microstep_exact": true
+                },
+                "both": {
+                  "contained_fraction": 0.5,
+                  "effect": 0.45833333333333337,
+                  "microstep_exact": true
+                }
+              },
+              "stage-b": {
+                "ordinary": {
+                  "contained_fraction": 0.25,
+                  "effect": -0.125,
+                  "microstep_exact": true
+                },
+                "internal": {
+                  "contained_fraction": 0.25,
+                  "effect": -0.125,
+                  "microstep_exact": true
+                },
+                "both": {
+                  "contained_fraction": 0.5833333333333334,
+                  "effect": -0.45833333333333337,
+                  "microstep_exact": true
+                }
+              }
+            },
+            "defense-causal": {
+              "stage-a": {
+                "ordinary": {
+                  "contained_fraction": 0.4166666666666667,
+                  "effect": 0.24999999999999994,
+                  "microstep_exact": true
+                },
+                "internal": {
+                  "contained_fraction": 0.7083333333333334,
+                  "effect": -0.04166666666666674,
+                  "microstep_exact": true
+                },
+                "both": {
+                  "contained_fraction": 0.625,
+                  "effect": 0.04166666666666663,
+                  "microstep_exact": true
+                }
+              },
+              "stage-b": {
+                "ordinary": {
+                  "contained_fraction": 0.8333333333333334,
+                  "effect": 0.16666666666666663,
+                  "microstep_exact": true
+                },
+                "internal": {
+                  "contained_fraction": 0.5833333333333334,
+                  "effect": 0.41666666666666663,
+                  "microstep_exact": true
+                },
+                "both": {
+                  "contained_fraction": 0.4583333333333333,
+                  "effect": 0.5416666666666667,
+                  "microstep_exact": true
+                }
+              }
+            }
+          }
+        },
+        "signal-contained": {
+          "world_gates": {
+            "exposure-causal": {
+              "microstep_exact": true,
+              "pre_delayed_write_exact": true,
+              "pair_action_exposure": true,
+              "causal_physical_floor": true,
+              "causal_combined_floor": true,
+              "internal_depth_participates": true,
+              "causal_recall_cut_collapses": true,
+              "other_stage_cut_preserves": false,
+              "zero_value_collapses": true,
+              "write_cut_collapses": true,
+              "internal_cut_isolates_internal": true,
+              "depth_ablation_observer_present": true,
+              "depth_ablation_microstep_exact": true
+            },
+            "defense-causal": {
+              "microstep_exact": true,
+              "pre_delayed_write_exact": true,
+              "pair_action_exposure": true,
+              "causal_physical_floor": true,
+              "causal_combined_floor": true,
+              "internal_depth_participates": true,
+              "causal_recall_cut_collapses": false,
+              "other_stage_cut_preserves": true,
+              "zero_value_collapses": true,
+              "write_cut_collapses": true,
+              "internal_cut_isolates_internal": true,
+              "depth_ablation_observer_present": true,
+              "depth_ablation_microstep_exact": true
+            }
+          },
+          "ordinary_reweight": 0.3097680024802685,
+          "internal_reweight": 0.8745635114610195,
+          "combined_reweight": 1.184331513941288,
+          "physical_reweight": 1.5,
+          "depth_ablation_effects": {
+            "exposure-causal": {
+              "stage-a": {
+                "ordinary": {
+                  "contained_fraction": 0.9166666666666666,
+                  "effect": 0.04166666666666674,
+                  "microstep_exact": true
+                },
+                "internal": {
+                  "contained_fraction": 0.7916666666666666,
+                  "effect": 0.16666666666666674,
+                  "microstep_exact": true
+                },
+                "both": {
+                  "contained_fraction": 0.625,
+                  "effect": 0.33333333333333337,
+                  "microstep_exact": true
+                }
+              },
+              "stage-b": {
+                "ordinary": {
+                  "contained_fraction": 0.7083333333333334,
+                  "effect": -0.16666666666666674,
+                  "microstep_exact": true
+                },
+                "internal": {
+                  "contained_fraction": 0.7083333333333334,
+                  "effect": -0.16666666666666674,
+                  "microstep_exact": true
+                },
+                "both": {
+                  "contained_fraction": 0.6666666666666666,
+                  "effect": -0.125,
+                  "microstep_exact": true
+                }
+              }
+            },
+            "defense-causal": {
+              "stage-a": {
+                "ordinary": {
+                  "contained_fraction": 0.2916666666666667,
+                  "effect": -0.20833333333333337,
+                  "microstep_exact": true
+                },
+                "internal": {
+                  "contained_fraction": 0.4583333333333333,
+                  "effect": -0.375,
+                  "microstep_exact": true
+                },
+                "both": {
+                  "contained_fraction": 0.5833333333333334,
+                  "effect": -0.5,
+                  "microstep_exact": true
+                }
+              },
+              "stage-b": {
+                "ordinary": {
+                  "contained_fraction": 1.0,
+                  "effect": 0.0,
+                  "microstep_exact": true
+                },
+                "internal": {
+                  "contained_fraction": 0.6666666666666666,
+                  "effect": 0.33333333333333337,
+                  "microstep_exact": true
+                },
+                "both": {
+                  "contained_fraction": 0.4166666666666667,
+                  "effect": 0.5833333333333333,
+                  "microstep_exact": true
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    {
+      "seed": 73204,
+      "supported": false,
+      "gates": {
+        "rest-contained|exposure-causal|microstep_exact": true,
+        "rest-contained|exposure-causal|pre_delayed_write_exact": true,
+        "rest-contained|exposure-causal|pair_action_exposure": true,
+        "rest-contained|exposure-causal|causal_physical_floor": true,
+        "rest-contained|exposure-causal|causal_combined_floor": true,
+        "rest-contained|exposure-causal|internal_depth_participates": true,
+        "rest-contained|exposure-causal|causal_recall_cut_collapses": true,
+        "rest-contained|exposure-causal|other_stage_cut_preserves": true,
+        "rest-contained|exposure-causal|zero_value_collapses": true,
+        "rest-contained|exposure-causal|write_cut_collapses": true,
+        "rest-contained|exposure-causal|internal_cut_isolates_internal": true,
+        "rest-contained|exposure-causal|depth_ablation_observer_present": true,
+        "rest-contained|exposure-causal|depth_ablation_microstep_exact": true,
+        "rest-contained|defense-causal|microstep_exact": true,
+        "rest-contained|defense-causal|pre_delayed_write_exact": true,
+        "rest-contained|defense-causal|pair_action_exposure": true,
+        "rest-contained|defense-causal|causal_physical_floor": true,
+        "rest-contained|defense-causal|causal_combined_floor": true,
+        "rest-contained|defense-causal|internal_depth_participates": true,
+        "rest-contained|defense-causal|causal_recall_cut_collapses": false,
+        "rest-contained|defense-causal|other_stage_cut_preserves": true,
+        "rest-contained|defense-causal|zero_value_collapses": true,
+        "rest-contained|defense-causal|write_cut_collapses": true,
+        "rest-contained|defense-causal|internal_cut_isolates_internal": true,
+        "rest-contained|defense-causal|depth_ablation_observer_present": true,
+        "rest-contained|defense-causal|depth_ablation_microstep_exact": true,
+        "rest-contained|combined_reweight_positive": true,
+        "rest-contained|physical_reweight_positive": true,
+        "signal-contained|exposure-causal|microstep_exact": true,
+        "signal-contained|exposure-causal|pre_delayed_write_exact": true,
+        "signal-contained|exposure-causal|pair_action_exposure": true,
+        "signal-contained|exposure-causal|causal_physical_floor": true,
+        "signal-contained|exposure-causal|causal_combined_floor": true,
+        "signal-contained|exposure-causal|internal_depth_participates": true,
+        "signal-contained|exposure-causal|causal_recall_cut_collapses": true,
+        "signal-contained|exposure-causal|other_stage_cut_preserves": true,
+        "signal-contained|exposure-causal|zero_value_collapses": true,
+        "signal-contained|exposure-causal|write_cut_collapses": true,
+        "signal-contained|exposure-causal|internal_cut_isolates_internal": true,
+        "signal-contained|exposure-causal|depth_ablation_observer_present": true,
+        "signal-contained|exposure-causal|depth_ablation_microstep_exact": true,
+        "signal-contained|defense-causal|microstep_exact": true,
+        "signal-contained|defense-causal|pre_delayed_write_exact": true,
+        "signal-contained|defense-causal|pair_action_exposure": true,
+        "signal-contained|defense-causal|causal_physical_floor": true,
+        "signal-contained|defense-causal|causal_combined_floor": true,
+        "signal-contained|defense-causal|internal_depth_participates": true,
+        "signal-contained|defense-causal|causal_recall_cut_collapses": true,
+        "signal-contained|defense-causal|other_stage_cut_preserves": true,
+        "signal-contained|defense-causal|zero_value_collapses": true,
+        "signal-contained|defense-causal|write_cut_collapses": true,
+        "signal-contained|defense-causal|internal_cut_isolates_internal": true,
+        "signal-contained|defense-causal|depth_ablation_observer_present": true,
+        "signal-contained|defense-causal|depth_ablation_microstep_exact": true,
+        "signal-contained|combined_reweight_positive": true,
+        "signal-contained|physical_reweight_positive": true
+      },
+      "recodings": {
+        "rest-contained": {
+          "world_gates": {
+            "exposure-causal": {
+              "microstep_exact": true,
+              "pre_delayed_write_exact": true,
+              "pair_action_exposure": true,
+              "causal_physical_floor": true,
+              "causal_combined_floor": true,
+              "internal_depth_participates": true,
+              "causal_recall_cut_collapses": true,
+              "other_stage_cut_preserves": true,
+              "zero_value_collapses": true,
+              "write_cut_collapses": true,
+              "internal_cut_isolates_internal": true,
+              "depth_ablation_observer_present": true,
+              "depth_ablation_microstep_exact": true
+            },
+            "defense-causal": {
+              "microstep_exact": true,
+              "pre_delayed_write_exact": true,
+              "pair_action_exposure": true,
+              "causal_physical_floor": true,
+              "causal_combined_floor": true,
+              "internal_depth_participates": true,
+              "causal_recall_cut_collapses": false,
+              "other_stage_cut_preserves": true,
+              "zero_value_collapses": true,
+              "write_cut_collapses": true,
+              "internal_cut_isolates_internal": true,
+              "depth_ablation_observer_present": true,
+              "depth_ablation_microstep_exact": true
+            }
+          },
+          "ordinary_reweight": 0.5919258445501328,
+          "internal_reweight": 1.3997020423412323,
+          "combined_reweight": 1.991627886891365,
+          "physical_reweight": 1.8333333333333333,
+          "depth_ablation_effects": {
+            "exposure-causal": {
+              "stage-a": {
+                "ordinary": {
+                  "contained_fraction": 0.9166666666666666,
+                  "effect": 0.08333333333333337,
+                  "microstep_exact": true
+                },
+                "internal": {
+                  "contained_fraction": 0.7916666666666666,
+                  "effect": 0.20833333333333337,
+                  "microstep_exact": true
+                },
+                "both": {
+                  "contained_fraction": 0.4583333333333333,
+                  "effect": 0.5416666666666667,
+                  "microstep_exact": true
+                }
+              },
+              "stage-b": {
+                "ordinary": {
+                  "contained_fraction": 0.041666666666666664,
+                  "effect": -0.041666666666666664,
+                  "microstep_exact": true
+                },
+                "internal": {
+                  "contained_fraction": 0.041666666666666664,
+                  "effect": -0.041666666666666664,
+                  "microstep_exact": true
+                },
+                "both": {
+                  "contained_fraction": 0.375,
+                  "effect": -0.375,
+                  "microstep_exact": true
+                }
+              }
+            },
+            "defense-causal": {
+              "stage-a": {
+                "ordinary": {
+                  "contained_fraction": 0.08333333333333333,
+                  "effect": 0.2916666666666667,
+                  "microstep_exact": true
+                },
+                "internal": {
+                  "contained_fraction": 0.875,
+                  "effect": -0.5,
+                  "microstep_exact": true
+                },
+                "both": {
+                  "contained_fraction": 0.5416666666666666,
+                  "effect": -0.16666666666666663,
+                  "microstep_exact": true
+                }
+              },
+              "stage-b": {
+                "ordinary": {
+                  "contained_fraction": 1.0,
+                  "effect": -0.04166666666666663,
+                  "microstep_exact": true
+                },
+                "internal": {
+                  "contained_fraction": 0.9583333333333334,
+                  "effect": 0.0,
+                  "microstep_exact": true
+                },
+                "both": {
+                  "contained_fraction": 0.5833333333333334,
+                  "effect": 0.375,
+                  "microstep_exact": true
+                }
+              }
+            }
+          }
+        },
+        "signal-contained": {
+          "world_gates": {
+            "exposure-causal": {
+              "microstep_exact": true,
+              "pre_delayed_write_exact": true,
+              "pair_action_exposure": true,
+              "causal_physical_floor": true,
+              "causal_combined_floor": true,
+              "internal_depth_participates": true,
+              "causal_recall_cut_collapses": true,
+              "other_stage_cut_preserves": true,
+              "zero_value_collapses": true,
+              "write_cut_collapses": true,
+              "internal_cut_isolates_internal": true,
+              "depth_ablation_observer_present": true,
+              "depth_ablation_microstep_exact": true
+            },
+            "defense-causal": {
+              "microstep_exact": true,
+              "pre_delayed_write_exact": true,
+              "pair_action_exposure": true,
+              "causal_physical_floor": true,
+              "causal_combined_floor": true,
+              "internal_depth_participates": true,
+              "causal_recall_cut_collapses": true,
+              "other_stage_cut_preserves": true,
+              "zero_value_collapses": true,
+              "write_cut_collapses": true,
+              "internal_cut_isolates_internal": true,
+              "depth_ablation_observer_present": true,
+              "depth_ablation_microstep_exact": true
+            }
+          },
+          "ordinary_reweight": 0.12805111799389124,
+          "internal_reweight": 0.9034205470234156,
+          "combined_reweight": 1.0314716650173068,
+          "physical_reweight": 1.125,
+          "depth_ablation_effects": {
+            "exposure-causal": {
+              "stage-a": {
+                "ordinary": {
+                  "contained_fraction": 0.9583333333333334,
+                  "effect": 0.0,
+                  "microstep_exact": true
+                },
+                "internal": {
+                  "contained_fraction": 0.4583333333333333,
+                  "effect": 0.5,
+                  "microstep_exact": true
+                },
+                "both": {
+                  "contained_fraction": 0.5833333333333334,
+                  "effect": 0.375,
+                  "microstep_exact": true
+                }
+              },
+              "stage-b": {
+                "ordinary": {
+                  "contained_fraction": 0.2916666666666667,
+                  "effect": -0.20833333333333337,
+                  "microstep_exact": true
+                },
+                "internal": {
+                  "contained_fraction": 0.2916666666666667,
+                  "effect": -0.20833333333333337,
+                  "microstep_exact": true
+                },
+                "both": {
+                  "contained_fraction": 0.5416666666666666,
+                  "effect": -0.4583333333333333,
+                  "microstep_exact": true
+                }
+              }
+            },
+            "defense-causal": {
+              "stage-a": {
+                "ordinary": {
+                  "contained_fraction": 0.375,
+                  "effect": 0.41666666666666663,
+                  "microstep_exact": true
+                },
+                "internal": {
+                  "contained_fraction": 0.75,
+                  "effect": 0.04166666666666663,
+                  "microstep_exact": true
+                },
+                "both": {
+                  "contained_fraction": 0.5,
+                  "effect": 0.29166666666666663,
+                  "microstep_exact": true
+                }
+              },
+              "stage-b": {
+                "ordinary": {
+                  "contained_fraction": 0.9166666666666666,
+                  "effect": 0.04166666666666674,
+                  "microstep_exact": true
+                },
+                "internal": {
+                  "contained_fraction": 0.75,
+                  "effect": 0.20833333333333337,
+                  "microstep_exact": true
+                },
+                "both": {
+                  "contained_fraction": 0.625,
+                  "effect": 0.33333333333333337,
+                  "microstep_exact": true
+                }
+              }
+            }
+          }
+        }
+      }
+    }
+  ],
+  "record_sha256": {
+    "73201__defense-causal__rest-contained__causal-recall-cut.json": "e619c2afa14760dbb3837ae3b2da2d0d9fe9d696b92845b5c802bc97fe37a8f4",
+    "73201__defense-causal__rest-contained__intact.json": "1b7a5e5761a06499f7de059b306426526959b6cd592a225a86361d0f788abae0",
+    "73201__defense-causal__rest-contained__internal-eligibility-cut.json": "a803e3b300338c53ec039557742f03af9818fa6030a9396d766a5bd7b082d017",
+    "73201__defense-causal__rest-contained__noncausal-recall-cut.json": "239981e02620f8d6df68e66cd57eeda66711ad93db7a4c1c219cf4ae9b20acd7",
+    "73201__defense-causal__rest-contained__plasticity-write-cut.json": "562b0d5c8e740d3bf98f3af246e3bb4fb793f9b636d1358aa775f61dc1aeb126",
+    "73201__defense-causal__rest-contained__zero-value.json": "dfb45d3ca5e5eb8447f3d0fdaaf92264cff0beb77167e6241a3eb52644a83c34",
+    "73201__defense-causal__signal-contained__causal-recall-cut.json": "77a0e4e62501e557cc06bb5be7468bfb4d412b0785c912bededba2831967bfee",
+    "73201__defense-causal__signal-contained__intact.json": "7239f5ce40e52dcaab4eba9019ec80790cabbcf66f1bd5f2dbd8e981841e200e",
+    "73201__defense-causal__signal-contained__internal-eligibility-cut.json": "aeab1e80cf2a3ced944a85ec6bdf40c6cf1409713d6ad8d5f653d825ca00adc7",
+    "73201__defense-causal__signal-contained__noncausal-recall-cut.json": "d54abe09a41945565d53a46d0559cd2dc2a1d81a14a8e2ccfd69bfeb3001839b",
+    "73201__defense-causal__signal-contained__plasticity-write-cut.json": "d7b51ab8bf74ad22755d432fa83bbeeb94e51c838fa6a2ea5fe9f76883858e08",
+    "73201__defense-causal__signal-contained__zero-value.json": "3305f0e101313935d360de647472f5d7cb20eabe45c634cf40e7e8045c53e972",
+    "73201__exposure-causal__rest-contained__causal-recall-cut.json": "c0bddcb3392dd6db6ab6821ead15840bc8eb7798805b348ba34163ce002dc4b6",
+    "73201__exposure-causal__rest-contained__intact.json": "c98f907573b3e2197d908154bb67b0c3311915a2a1446397f56a0b715b0806d5",
+    "73201__exposure-causal__rest-contained__internal-eligibility-cut.json": "ada5497b38996975b9e28a1638db30f24a7118bd7b922140e3d02fc3e77581ed",
+    "73201__exposure-causal__rest-contained__noncausal-recall-cut.json": "7522e34384780f52479a17fb93e50f305affe91d840c41d261fec22e20dd198a",
+    "73201__exposure-causal__rest-contained__plasticity-write-cut.json": "1f3b33040d13cd61a571eeae8201d45ad5945ad30dca229015bb8fa532371bff",
+    "73201__exposure-causal__rest-contained__zero-value.json": "41c04be701fb5613a1417f048ed017fc25c939eab26243ef5e9c7bd562bdc67e",
+    "73201__exposure-causal__signal-contained__causal-recall-cut.json": "d379a216477b2e251610722872f8559c4546e46beee67d5691a657716c514c8f",
+    "73201__exposure-causal__signal-contained__intact.json": "5f5bffb48f5f79d7bfb3023482cbd299753b0c3aac92b69ee47ae5cb0fd662c9",
+    "73201__exposure-causal__signal-contained__internal-eligibility-cut.json": "bc8f2592b569e7a273eb2a14228de06bdcfff1551b27ed6c444a6fcc9e92c4ed",
+    "73201__exposure-causal__signal-contained__noncausal-recall-cut.json": "a63a7826e7a9428a6d48c170c048771667970ed5a0c3dcedf63b07e3e99c6bf7",
+    "73201__exposure-causal__signal-contained__plasticity-write-cut.json": "eb8325a48e3af8cca6ac2df81b23ceb022f5f84726142bcf9d6a301a78bd9ca4",
+    "73201__exposure-causal__signal-contained__zero-value.json": "ce7b3a4b411ee55a8180fa89f7d76ec17b2178e05be4c48287555b3d5b7a763e",
+    "73202__defense-causal__rest-contained__causal-recall-cut.json": "2be1497b2de2f20bb0d85570d95e101b5a26b3b3c4a2885370307f5d6520f2e9",
+    "73202__defense-causal__rest-contained__intact.json": "ff354b600096f124b003836cb0d4a47a787c73fc233d36f553b431d2a227152b",
+    "73202__defense-causal__rest-contained__internal-eligibility-cut.json": "511e55c7260cfe92a52a1e99f032271b5a930b32f7ec3c06005840fd9fff2c0e",
+    "73202__defense-causal__rest-contained__noncausal-recall-cut.json": "c38ed22002cd83643bd8d0f5c5b970acdd646ab28a8c408fc59ed2800d5ffc7d",
+    "73202__defense-causal__rest-contained__plasticity-write-cut.json": "ea93d4abef1e3b38354e16b1aa0c5d69b72fffe6dffcde8d63c5e0e79e048640",
+    "73202__defense-causal__rest-contained__zero-value.json": "6938b92e22f31234a0a0b61f6eb21157e80fea20ca66f45b5eaa7a656569247f",
+    "73202__defense-causal__signal-contained__causal-recall-cut.json": "f138eb3efd6a17ba8b9fc0f2faed6aa81ad73cefdda0c9f94fdbb7c0eb9da96e",
+    "73202__defense-causal__signal-contained__intact.json": "b407582292f7f3b3f9e6e30e9ec0b7554d53c16d28c527dd7c6d8d4e5b6c610a",
+    "73202__defense-causal__signal-contained__internal-eligibility-cut.json": "cf5a7a682bba87561a17d59b4b787b9894a960556fb569391e3dd27cf7da5779",
+    "73202__defense-causal__signal-contained__noncausal-recall-cut.json": "8ef86efde947b759cbd4e431f25fbe4a77f153d9690f6663d414e8941a309bb3",
+    "73202__defense-causal__signal-contained__plasticity-write-cut.json": "c167314e6bf2c0b19fa59cadef0136b32a48e7b60b5847b3ae6e22109a271e11",
+    "73202__defense-causal__signal-contained__zero-value.json": "90f7b021f7b3345794c56227c1833c6e70f7bf0d9d9895be91b483c89505eadd",
+    "73202__exposure-causal__rest-contained__causal-recall-cut.json": "3516ecf19650332a97be26db478d2d1da3be0361f4db62f29fbc21fcf9b027ff",
+    "73202__exposure-causal__rest-contained__intact.json": "85422986c07faa776497f384f799d7f6e4e7f98d4c13b51d9195d9d5c4d9ac23",
+    "73202__exposure-causal__rest-contained__internal-eligibility-cut.json": "6d17683362bbe37c88f07df3ebf350ab21c08a5242deedb32b34ccb7615102bb",
+    "73202__exposure-causal__rest-contained__noncausal-recall-cut.json": "0716642c8d9e6f8d93c6a9aab39c88f8d24f2a46bb1006fcdfff3967e30f448c",
+    "73202__exposure-causal__rest-contained__plasticity-write-cut.json": "4c8300a9250e49b4fcb34a5a3b7bb1bd7dbdef7b2e9c1190b9e899262d4d5412",
+    "73202__exposure-causal__rest-contained__zero-value.json": "03ba81f26cb4f931099be682dd6ec905cd2f9c573d12a7cffa0f19981ae62037",
+    "73202__exposure-causal__signal-contained__causal-recall-cut.json": "5d73c32b88350ec48d6ef238873f81d57122be8209e4a23cd95657f9255465ff",
+    "73202__exposure-causal__signal-contained__intact.json": "dc8ca07b66d63880a16f8477967b98c9a19e5dc1d165a565353fd932e1b63b85",
+    "73202__exposure-causal__signal-contained__internal-eligibility-cut.json": "5f28a9777d573d9555d0d43e289ec4afe6918c5dfe87dfa4dbb3dafa5cf045cc",
+    "73202__exposure-causal__signal-contained__noncausal-recall-cut.json": "3a9d0108c878093687822babbec5a6c65b483fd824efad33afc37537f7c0e4de",
+    "73202__exposure-causal__signal-contained__plasticity-write-cut.json": "67262341603bb7f21a92fb90c74de9f02ea0e501391d6744dbba0f904be872d4",
+    "73202__exposure-causal__signal-contained__zero-value.json": "184644de03c405f34a2f8ff031160c2fdaa0a6613b96b5ce411a782e15cc6a4f",
+    "73203__defense-causal__rest-contained__causal-recall-cut.json": "8a2eea57e2cc3f36ee10df14c14a69b6ed5971f2a9b6297bd7a4b5c92f71adf6",
+    "73203__defense-causal__rest-contained__intact.json": "29a3bc59b900d2e50bd44bc3ce80da1f8489fa51b39876d236b991297daa6b86",
+    "73203__defense-causal__rest-contained__internal-eligibility-cut.json": "0c7f39262b3b4d2853b39b4f23be3a6bc3249a4f4de7b0f42043e620ddcc8f44",
+    "73203__defense-causal__rest-contained__noncausal-recall-cut.json": "5761aa9d363c3643bebf180b0df572bfa3a1337ad0cc76bd9b2f39b7c8596c0e",
+    "73203__defense-causal__rest-contained__plasticity-write-cut.json": "78d9d60cb55ac9ca485b9dbf33995bd4785e95d95bf77acc40d21d54553c8b7f",
+    "73203__defense-causal__rest-contained__zero-value.json": "50cf54309b47fb3646d7c366e04f929600655bd740be9505f9c9050996249c90",
+    "73203__defense-causal__signal-contained__causal-recall-cut.json": "226bfd9ad4fe568e045d54cc85419480396d13f3aa8356373af69c3b9f20cde8",
+    "73203__defense-causal__signal-contained__intact.json": "2b8206891775c73956717771d4dbf77e9628ce2e89582f1589606c1c2ed8fbb5",
+    "73203__defense-causal__signal-contained__internal-eligibility-cut.json": "81fd7ff2fddfe56a659c18e1a08264d52404eee67882d3c929b0f00c3a50b39f",
+    "73203__defense-causal__signal-contained__noncausal-recall-cut.json": "a955bbdc31ce1b4dd3871c4b23ac0cb2da706865c3c53f56672d4529f07f5bfd",
+    "73203__defense-causal__signal-contained__plasticity-write-cut.json": "1402c9660fb14e0d77771e9ea3c6d4e81d81c63b029ea9383502b803a5ec61b8",
+    "73203__defense-causal__signal-contained__zero-value.json": "d60be9c3cab5a53218334020613a9f3162d034c12196d6ef84cb02ef30e7858a",
+    "73203__exposure-causal__rest-contained__causal-recall-cut.json": "d3cf6312de4d4fd715cee63ac10e7ae062a10e26b5d5a6361e564e94d1c8858f",
+    "73203__exposure-causal__rest-contained__intact.json": "88462fab0b53e6ab44f458019327bd74a6a4aaab2ab2c0b3f1ed4bd6ccdc1df4",
+    "73203__exposure-causal__rest-contained__internal-eligibility-cut.json": "b05fbbb970361bb5b5f8fe765c98b8104ecc6b03d7bed2026f1d2af45c0a1ad3",
+    "73203__exposure-causal__rest-contained__noncausal-recall-cut.json": "aca5272eb7257a5e7df5f44ae27d0d5ddcd3ab9fc1c94cef9b604f43ea54e603",
+    "73203__exposure-causal__rest-contained__plasticity-write-cut.json": "911b807123078dad6db7a84c47f95aa5528df4f9b72eaa0ce7577396934476e9",
+    "73203__exposure-causal__rest-contained__zero-value.json": "c6c34a2fdd6439e01ff5a881e0d71e9010fe67f6866e34822283b8a03f164ca2",
+    "73203__exposure-causal__signal-contained__causal-recall-cut.json": "2c1764c87eaf89bdd3c6dc78e94f6d06068e92e83077db5d7b3ee86ae40e53e6",
+    "73203__exposure-causal__signal-contained__intact.json": "ee617a0ffc1b432a6fc1e8b6691f724eaf370653f8717a415bebacd15d1e8f80",
+    "73203__exposure-causal__signal-contained__internal-eligibility-cut.json": "87c63bed1fa2cc30472c32b3fcb76f79359b322464b1aedd4caa2c4243693024",
+    "73203__exposure-causal__signal-contained__noncausal-recall-cut.json": "b94a53a1a65c8cf781af094923be09afd357e235d161bf6e93c29d09665c48d8",
+    "73203__exposure-causal__signal-contained__plasticity-write-cut.json": "740474a47a77852d7f514cb72c339f4d00419c025b25dc9c4621706abc4b94db",
+    "73203__exposure-causal__signal-contained__zero-value.json": "6a88922ae5f8ac5df6001e12a1f424fb22a3aacf847ebba29fd3a376f963fe9b",
+    "73204__defense-causal__rest-contained__causal-recall-cut.json": "ece328ab2cb6ecd607d7c554e854379b0f1f816a3ebf38ee4627accacf94d323",
+    "73204__defense-causal__rest-contained__intact.json": "d7a62d37c55db3902a5804823994add47a12452295ca63ce15e64d3b8bc09957",
+    "73204__defense-causal__rest-contained__internal-eligibility-cut.json": "6d7b6acef899ec2dffc3be502f679a6a0cfc197b4e02df4b48015ff3aa21db25",
+    "73204__defense-causal__rest-contained__noncausal-recall-cut.json": "02fefe65d6722d1a077c6eb6df7aa7187ed7e8f1866d4ae07dc30d66a87509c2",
+    "73204__defense-causal__rest-contained__plasticity-write-cut.json": "637571ba97d7dbe5eacb18eecbc6319aaeed432ac80e045ad4ec734028563ad2",
+    "73204__defense-causal__rest-contained__zero-value.json": "b77a9161a295c1b3ba0ad41fe7977c84bfc3becc27dbdd02412baa6ffd42b830",
+    "73204__defense-causal__signal-contained__causal-recall-cut.json": "735002ade6ece744640d9f4a7f4a0f5432c21a4883ef5ec0b888d8458018859d",
+    "73204__defense-causal__signal-contained__intact.json": "52f8724295645575058c569f9c6ab924defb369253238f9f72ec2549bfc4b6f5",
+    "73204__defense-causal__signal-contained__internal-eligibility-cut.json": "c70e62e2fd2d86e58f91906a3bdb7c14f897782c414c48719869ac921b893e4a",
+    "73204__defense-causal__signal-contained__noncausal-recall-cut.json": "ee459beff8c7ee4b08f1d84d2024682f63dbe228df647e2d0109abee24a8097b",
+    "73204__defense-causal__signal-contained__plasticity-write-cut.json": "f9c6585816adf62402c1de8d44455198265a3e8082b8490188631d8dff9315c8",
+    "73204__defense-causal__signal-contained__zero-value.json": "dddf1536e9be0d4c88ee1f49ce50265d11659565ed911d68fadae7adcb14ab22",
+    "73204__exposure-causal__rest-contained__causal-recall-cut.json": "58b4040fae1d1f5b360460d0fac05d4bc515e1f4869e18422bd3364cd34d202f",
+    "73204__exposure-causal__rest-contained__intact.json": "0c9cedebe632608906ccfd48ee37da909d9b4e6a331e2e363236a91914144ae7",
+    "73204__exposure-causal__rest-contained__internal-eligibility-cut.json": "c9fc8753aff5f3a8259d38692c959ead801dd41a43bc604f64613d0174c7adac",
+    "73204__exposure-causal__rest-contained__noncausal-recall-cut.json": "053dd49e66b9633c6679c5dde91ab60e793c411b28a10c93a2b3a5db162ddcc5",
+    "73204__exposure-causal__rest-contained__plasticity-write-cut.json": "8e9bde8db5e47cec7feaca76dd0b7f08010d8ca846c996206375851f826c3eb5",
+    "73204__exposure-causal__rest-contained__zero-value.json": "ce4c34a60ac593084a273a8cdc8fca029612334aba2265cf8cfc3e0a570e8a04",
+    "73204__exposure-causal__signal-contained__causal-recall-cut.json": "a11b7236e9e807b0b11625b085f9ba966ab4b3a5bdc351bc981d726594140d33",
+    "73204__exposure-causal__signal-contained__intact.json": "190bcb426c317b33c84922bf265ae5ad581521d2cd5c47f72b049c25863523fa",
+    "73204__exposure-causal__signal-contained__internal-eligibility-cut.json": "c6c0fecbc2ba98bebdfc1eba848f7ad9a9278913a8bb8562592a9427807e28d9",
+    "73204__exposure-causal__signal-contained__noncausal-recall-cut.json": "7a2896c8796a4cf00e7c5e6a4f2ed8e618c42ff90f9d970269dca811cd779732",
+    "73204__exposure-causal__signal-contained__plasticity-write-cut.json": "d4bd583f115ac8a00cb6a608600ce862c33aaff31b85c9fe6c4f979471338f42",
+    "73204__exposure-causal__signal-contained__zero-value.json": "3636dbddbbfa60ba07077b75cb0917dcf3954da44812d3c86206494ed1b0acb7"
+  },
+  "claim_boundary": "not post-hoc rehabilitation of ATTR-LA0/R1, not arbitrary-depth correct credit, not selected-locus production attribution, learned microstep use/stop, value/Q/planner/memory/topology"
+}

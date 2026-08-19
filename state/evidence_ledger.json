@@ -1889,6 +1889,29 @@
       ],
       "result": "Canonical target fae4e626d92f99e20172d088ded9c1ecda71e7fd9e111916b660f48c552b4644 frozen from authoritative source 9a5fcb262ec7c94fdfab1b27208f38a9e4035797; 14/14 source identity exact. Fresh 73201..73204 not yet executed; 731xx remains diagnostic-only.",
       "claim_boundary": "Preregistration identity only; no development evidence yet."
+    },
+    {
+      "id": "EVID-ATTR-LI0-DEVELOPMENT-NEGATIVE",
+      "experiment_id": "ATTR-LI0",
+      "class": "DEVELOPMENT_FORMAL_NEGATIVE",
+      "artifacts": [
+        "studies/d1z_subject_vm_layered_attribution_identifiability_ali0_v1/frozen/development_report.json",
+        "studies/d1z_subject_vm_layered_attribution_identifiability_ali0_v1/frozen/independent_assessment.json",
+        "docs/results/ATTR_LI0_LAYERED_ATTRIBUTION_IDENTIFIABILITY_DEVELOPMENT.md"
+      ],
+      "result": "Target fae4e626 / fresh 73201..73204: 96/96 raw complete, 0/4 source assessments supported; independent raw-only assessor reproduces 0/4. Five causal-recall-cut collapse gates and one other-stage-cut preservation gate fail.",
+      "claim_boundary": "Formal negative under frozen ATTR-LI0 criteria; no capability promotion and no post-hoc gate change."
+    },
+    {
+      "id": "EVID-ATTR-LI0-ROOT-CAUSE-AUDIT",
+      "experiment_id": "ATTR-LI0",
+      "class": "ROOT_CAUSE_AUDIT",
+      "artifacts": [
+        "studies/d1z_subject_vm_layered_attribution_identifiability_ali0_v1/frozen/root_cause_audit.json",
+        "docs/results/ATTR_LI0_LAYERED_ATTRIBUTION_IDENTIFIABILITY_DEVELOPMENT.md"
+      ],
+      "result": "All 16 intact core/depth-observer cells and all 8 combined/physical pair reweights pass. In all five failed causal-recall-cut cells ordinary/internal/combined learned alignment is exact zero while raw 24-draw physical pre/post gain exceeds the inherited ceiling, supporting control-observer identifiability as the primary residual explanation.",
+      "claim_boundary": "Post-formal root-cause interpretation only; does not rehabilitate ATTR-LI0 or pre-authorize a successor."
     }
   ]
 }

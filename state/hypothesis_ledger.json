@@ -1823,29 +1823,31 @@
     },
     {
       "issue_id": "ISSUE-ATTR-LI0",
-      "status": "DIAGNOSTIC_SUPPORTED_PREREG_SOURCE_READY",
+      "status": "DEVELOPMENT_NOT_SUPPORTED_ROOT_CAUSE_CONTROL_IDENTIFIABILITY",
       "question": "After ATTR-IE0 closes deeper-credit participation, can early/late combined distributed attribution be identified without over-constraining parallel ordinary/internal processing-depth coefficient signs?",
       "competing_explanations": [
         {
           "id": "HYP-ATTRLIO-A-EXPOSURE",
           "class": "A_signal_exposure_insufficient",
-          "status": "DIAGNOSTIC_96_EPISODE_EXPOSURE_SUFFICIENT_TWO_SOURCES_FORMAL_OPEN",
-          "statement": "96-episode fixed experience is sufficient for both diagnostic sources; fresh 732xx robustness remains untested.",
+          "status": "FRESH_96_EPISODE_INTACT_HEALTHY_NOT_PRIMARY_RESIDUAL",
+          "statement": "Across all 16 intact world×recoding cells the frozen causal physical/combined floors and internal-depth gates pass; the 0/4 source failure is not driven by intact experience shortage.",
           "evidence_ids": [
-            "EVID-ATTR-LI0-DIAGNOSTIC"
+            "EVID-ATTR-LI0-DIAGNOSTIC",
+            "EVID-ATTR-LI0-DEVELOPMENT-NEGATIVE",
+            "EVID-ATTR-LI0-ROOT-CAUSE-AUDIT"
           ],
-          "next_experiment_ids": [
-            "ATTR-LI0"
-          ]
+          "next_experiment_ids": []
         },
         {
           "id": "HYP-ATTRLIO-B-OWNER",
           "class": "B_owner_missing",
-          "status": "CLOSED_EXISTING_OWNER_STUDY_WIRING_SUFFICIENT",
-          "statement": "No new attribution owner is needed. Root token ingress, retained ordinary context, internal recall and sampled-policy eligibility all use existing owners; initial diagnostic bug was fixture wiring, not runtime absence.",
+          "status": "CLOSED_EXISTING_OWNER_PATH_HEALTHY",
+          "statement": "Existing sampled-policy eligibility, delayed feedback, retained ordinary context and internal cognition paths remain healthy; no new owner is indicated by formal failures.",
           "evidence_ids": [
             "EVID-ATTR-LI0-OWNER-AUDIT",
-            "EVID-ATTR-LI0-DIAGNOSTIC"
+            "EVID-ATTR-LI0-DIAGNOSTIC",
+            "EVID-ATTR-LI0-DEVELOPMENT-NEGATIVE",
+            "EVID-ATTR-LI0-ROOT-CAUSE-AUDIT"
           ],
           "next_experiment_ids": []
         },
@@ -1870,16 +1872,16 @@
         {
           "id": "HYP-ATTRLIO-E-IDENTIFIABILITY",
           "class": "E_task_not_identifiable",
-          "status": "DIAGNOSTICALLY_ADDRESSED_COMBINED_STAGE_PLUS_SYMMETRIC_DEPTH_ABLATION",
-          "statement": "Causal-world reversal and Action recoding identify early/late combined attribution; same-trained-model ordinary/internal/both ablations observe processing-depth functional contributions without imposing same-sign coefficient gates.",
+          "status": "FORMAL_CONTROL_IDENTIFIABILITY_FAILURE_SUPPORTED",
+          "statement": "Five causal-recall-cut failures retain exact-zero learned attribution but raw 24-draw physical pre/post gain exceeds the inherited 0.15 ceiling; one other-stage preservation gate also fails. The frozen control observer is therefore not robustly identifiable in the integrated fixture. Do not lower the gate; any successor must use a new preregistered paired causal control observer.",
           "evidence_ids": [
             "EVID-ATTR-LA0-R1-REVIEW-IMPORTED",
             "EVID-ATTR-LI0-OWNER-AUDIT",
-            "EVID-ATTR-LI0-DIAGNOSTIC"
+            "EVID-ATTR-LI0-DIAGNOSTIC",
+            "EVID-ATTR-LI0-DEVELOPMENT-NEGATIVE",
+            "EVID-ATTR-LI0-ROOT-CAUSE-AUDIT"
           ],
-          "next_experiment_ids": [
-            "ATTR-LI0"
-          ]
+          "next_experiment_ids": []
         }
       ]
     }

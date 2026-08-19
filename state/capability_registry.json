@@ -504,15 +504,17 @@
     },
     {
       "id": "CAP-ATTR-LI0-LAYERED-IDENTIFIABILITY",
-      "status": "PREREGISTERED_NOT_RUN",
+      "status": "DEVELOPMENT_NOT_SUPPORTED_CONTROL_IDENTIFIABILITY_BOUNDARY",
       "owner": "Existing SG-44 distributed sampled-policy credit + ATTR-IE0 internal eligibility; study-only retained-context and depth-ablation observer",
       "evidence_ids": [
         "EVID-ATTR-LI0-OWNER-AUDIT",
         "EVID-ATTR-LI0-DIAGNOSTIC",
-        "EVID-ATTR-LI0-TARGET-FREEZE"
+        "EVID-ATTR-LI0-TARGET-FREEZE",
+        "EVID-ATTR-LI0-DEVELOPMENT-NEGATIVE",
+        "EVID-ATTR-LI0-ROOT-CAUSE-AUDIT"
       ],
-      "supports": "diagnostic combined early/late causal reweight and physical behavior with observable ordinary/internal functional depth effects",
-      "does_not_support": "development qualification before target/fresh 732xx; does not rehabilitate imported LA0/R1 negatives, require same-sign subdepth credit, or add attribution/value/planning owners"
+      "supports": "Component evidence only: intact combined early/late causal attribution, physical reweight, internal-depth participation and same-trained-model depth observers are healthy across all fresh cells; no capability promotion because frozen control gates fail 0/4 source qualification.",
+      "does_not_support": "ATTR-LI0 qualification, arbitrary-depth correct credit, or a post-hoc relaxation of recall-cut physical-control gates. A successor must be a new control-identifiability study."
     }
   ]
 }

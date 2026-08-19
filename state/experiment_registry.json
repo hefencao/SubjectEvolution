@@ -2034,7 +2034,7 @@
     },
     {
       "id": "ATTR-LI0",
-      "status": "PREREGISTERED",
+      "status": "COMPLETE_DEVELOPMENT_NOT_SUPPORTED_ROOT_CAUSE_REVIEW",
       "evidence_class": "DEVELOPMENT",
       "source_doc": "docs/迭代/v0.193_ATTR_LI0_分层归因可识别性.md",
       "purpose": "Test whether SG-44 early/late combined distributed causal attribution and physical behavior remain identifiable with a bounded internal cognition depth, using same-trained-model ordinary/internal depth ablation as observer rather than requiring every processing subdepth coefficient to share one sign.",
@@ -2102,10 +2102,12 @@
         "EVID-ATTR-LA0-R1-REVIEW-IMPORTED",
         "EVID-ATTR-LI0-OWNER-AUDIT",
         "EVID-ATTR-LI0-DIAGNOSTIC",
-        "EVID-ATTR-LI0-TARGET-FREEZE"
+        "EVID-ATTR-LI0-TARGET-FREEZE",
+        "EVID-ATTR-LI0-DEVELOPMENT-NEGATIVE",
+        "EVID-ATTR-LI0-ROOT-CAUSE-AUDIT"
       ],
       "stop_first_enforced": true,
-      "formal_evidence": false,
+      "formal_evidence": true,
       "diagnostic_summary": "73101 and 73102 diagnostic-only: 24/24 cells each, both source assessments supported with zero failed gates. Ordinary reweight is negative under signal-contained in both diagnostics while internal/combined/physical reweights remain positive; no subdepth sign gate is used.",
       "target_path": "studies/d1z_subject_vm_layered_attribution_identifiability_ali0_v1/target.json",
       "target_identity": "fae4e626d92f99e20172d088ded9c1ecda71e7fd9e111916b660f48c552b4644",
@@ -2115,7 +2117,11 @@
         73202,
         73203,
         73204
-      ]
+      ],
+      "result_summary": "Fresh 73201..73204: 0/4 supported, independent raw-only assessor 0/4. All intact combined/physical/depth-observer gates and all 8 pair reweight directions are healthy; failures are five causal-recall-cut physical-collapse gates plus one other-stage-cut preservation gate. In every failed causal-cut cell learned ordinary/internal/combined alignment is exact zero, locating the residual at control-observer identifiability rather than attribution-path leakage.",
+      "development_report": "studies/d1z_subject_vm_layered_attribution_identifiability_ali0_v1/frozen/development_report.json",
+      "independent_assessment": "studies/d1z_subject_vm_layered_attribution_identifiability_ali0_v1/frozen/independent_assessment.json",
+      "root_cause_audit": "studies/d1z_subject_vm_layered_attribution_identifiability_ali0_v1/frozen/root_cause_audit.json"
     }
   ]
 }

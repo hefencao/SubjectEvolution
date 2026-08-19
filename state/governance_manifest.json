@@ -30,8 +30,8 @@
   "active_task": {
     "id": "ATTR-LI0",
     "type": "DEVELOPMENT_STUDY",
-    "status": "PREREGISTERED_NOT_RUN",
-    "purpose": "ATTR-LI0 target fae4e626d92f frozen from source 9a5fcb262ec7; fresh 73201..73204 are now the only authorized development seeds. 731xx remains diagnostic-only."
+    "status": "COMPLETE_DEVELOPMENT_NOT_SUPPORTED_ROOT_CAUSE_REVIEW",
+    "purpose": "ATTR-LI0 frozen target fae4e626 / fresh 73201..73204 completed 96/96 raw and is NOT_SUPPORTED 0/4. Learned attribution/depth observer remains healthy; failures concentrate in inherited recall-cut physical-control identifiability. No threshold/episode rescue and no successor experiment pre-authorized."
   },
   "active_experiment_id": "ATTR-LI0",
   "next_experiment_ids": [],
