@@ -1,0 +1,106 @@
+{
+  "schema": "se-subject-vm-pred-qc0-target-v1",
+  "stage": "PRED-QC0",
+  "evidence_class": "DEVELOPMENT",
+  "development_seeds": [
+    71601,
+    71602,
+    71603,
+    71604
+  ],
+  "diagnostic_seed_family_excluded": "715xx",
+  "parameters": {
+    "subjects": 16,
+    "source_tick": 12,
+    "consume_tick": 13,
+    "expired_tick": 14,
+    "max_age_ticks": 1,
+    "source_event_offset": 100000000
+  },
+  "stop_conditions": [
+    "Stop if carry requires a new memory/query network, semantic goal/failure ontology, planner/Q/value owner, new Action/no-action mode, topology or cognitive microsteps.",
+    "Stop if source-event exclusion requires target knowledge/reward/value rather than excluding only the just-committed transport source event.",
+    "Stop if carry can survive beyond age=1, be consumed repeatedly, or cross entity/subject ownership.",
+    "Stop if default-off carry changes QE0/LRQ0/RBW0/CTX0/Stage-3B-2 behavior or old checkpoint restore semantics.",
+    "Do not infer next-tick sufficiency or microstep necessity from a positive transport result."
+  ],
+  "support_conditions": [
+    "All 16 rows per fresh seed carry the QE0-emitted request from tick N to exactly tick N+1 and source-excluding LRQ0 selects the frozen older target memory.",
+    "Paired no-exclusion control selects the just-committed source/self ThoughtEvent, proving exclusion is safety semantics rather than a target oracle.",
+    "Same-tick read preserves carry; successful age=1 consumption is one-shot; age=2 expires; carry-cut and owner-mismatch yield zero next selection.",
+    "Neutral-predictor/general-solver provenance produces exact emitted request and intact next selection under identical arena/owner state.",
+    "Independent raw-only assessor reproduces every frozen gate."
+  ],
+  "protocol": {
+    "source_tick": "QE0 initial LRQ0 -> historical-error graph transform -> emitted request -> commit new source ThoughtEvent",
+    "next_tick": "owner-matched age-1 carry -> exclude source event -> existing Shared Recall selector",
+    "self_loop_control": "same carried request with excluded_event_ids zeroed; normal newest tie-break should select source/self event",
+    "cuts": "carry-cut, owner-mismatch, expiry; no value/reward/target selector",
+    "world_timing": "source audit records one ordinary world transition between source and consume ticks; QC0 does not freeze the world"
+  },
+  "claim_boundary": "bounded owner-safe one-world-tick transport of QE0 emitted Shared Recall requests; not frozen-world cognition, microsteps, next-tick sufficiency, value or planning",
+  "formal_evidence": false,
+  "source_identity": [
+    {
+      "path": "src/se/runtime/subject_vm_activation.py",
+      "sha256": "95577efa3033e239fe8462c773dd6ca227f53dd502447ab35e39cf27af89c985"
+    },
+    {
+      "path": "src/se/subject_vm/config.py",
+      "sha256": "4c8aea9ce0c2b18b37dbaa0e2d3dbe6431675655bd1ab0f824658a1f8ae9535d"
+    },
+    {
+      "path": "src/se/subject_vm/recall_request.py",
+      "sha256": "1dd8655feda092e19f6ec4a6158450d14df6563963732dad39770f284dd6ad23"
+    },
+    {
+      "path": "src/se/subject_vm/runtime.py",
+      "sha256": "15f756a12e359b923bf12b8aa13a06cfa1d71640c785cbee49b3451b3417bc48"
+    },
+    {
+      "path": "src/se/subject_vm/thought_event.py",
+      "sha256": "c40205853da8e6846f74e8dbd1d70e9d9cd76afbe730cf33880b955b046f3e26"
+    },
+    {
+      "path": "src/se/subject_vm/__init__.py",
+      "sha256": "2a90deb9de68adba061fa611887ce0ed8d462e4721cfbaef37d30ed9a7123427"
+    },
+    {
+      "path": "src/se/experiments/subject_vm_prediction_cross_tick_query_carry.py",
+      "sha256": "64ad1556605fe442da742edaa8f8ec34d6e95543e9baa0bb6b1115cb4d77d78b"
+    },
+    {
+      "path": "tests/test_subject_vm_pred_qc0_cross_tick_query_carry.py",
+      "sha256": "6a6ea95ddf8cae0b76d680dc401b9481eb9c89212195dfbe1dab71edae847d4d"
+    },
+    {
+      "path": "tests/test_subject_vm_pred_qc0_cross_tick_query_carry_experiment.py",
+      "sha256": "0472e1d79d04be2a07584f8d8c0d27600d46ab02efe320de13732e611fc40f61"
+    },
+    {
+      "path": "studies/d1z_subject_vm_prediction_cross_tick_query_carry_pqc0_v1/run_development.py",
+      "sha256": "fe5c1f3b565f9034406ab5647b237283c33453837f1f77be8d95895e42a13199"
+    },
+    {
+      "path": "studies/d1z_subject_vm_prediction_cross_tick_query_carry_pqc0_v1/independent_assessment.py",
+      "sha256": "f02cdfd4e77e306f968b6f9cc0347e6084946b54f994a56d962065faa7df029d"
+    },
+    {
+      "path": "studies/d1z_subject_vm_prediction_cross_tick_query_carry_pqc0_v1/LOCAL_RUN_COMMANDS.md",
+      "sha256": "0d01038a8895ea33fff1b2edfa7f61586f9dbd62d8e4e32c3ef7e766443a0b9d"
+    },
+    {
+      "path": "docs/results/PRED_QC0_CROSS_TICK_QUERY_CARRY_OWNER_AUDIT.md",
+      "sha256": "c86250386bb34b787c1b6c27c0353eff2b70b02525fe407905cc47a4639be090"
+    },
+    {
+      "path": "docs/迭代/v0.193_PRED_QC0_跨tick召回请求承接与因果非等价.md",
+      "sha256": "36bd72611b4749c801a0a5860d9e1e8f224b8f5db538e90437ebe423d7938be1"
+    },
+    {
+      "path": "docs/SCIENTIFIC_ISSUES.md",
+      "sha256": "f9913cc0a6d3304cb9c4b2bc9fa6b0376a9c6b21b1835e870423933f2ea20b7e"
+    }
+  ],
+  "canonical_sha256": "626539f5c71008511c5a7095d750d51388a383d4b73c3fceb61528177aede005"
+}

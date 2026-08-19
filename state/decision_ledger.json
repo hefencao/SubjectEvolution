@@ -1038,6 +1038,14 @@
       "evidence_ids": [
         "EVID-PRED-QC0-DIAGNOSTIC"
       ]
+    },
+    {
+      "id": "DEC-PRED-QC0-TARGET-FREEZE",
+      "status": "ACTIVE",
+      "decision": "Freeze canonical PRED-QC0 target 626539f5c71008511c5a7095d750d51388a383d4b73c3fceb61528177aede005 from authoritative preregistration source bf875bd89e58528b01500dc15d4abb9518dc0176. Formal development is restricted to fresh 71601..71604; 715xx remains diagnostic-only and target-bound carry/exclusion/assay source may not change.",
+      "evidence_ids": [
+        "EVID-PRED-QC0-TARGET-FREEZE"
+      ]
     }
   ]
 }
