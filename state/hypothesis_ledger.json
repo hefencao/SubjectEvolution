@@ -2011,72 +2011,75 @@
     },
     {
       "issue_id": "ISSUE-ATTR-LQ1",
-      "status": "DEVELOPMENT_SUPPORTED_FORMAL_CONFIRMATION_TARGET_FROZEN",
-      "question": "Does the development-supported LQ1 causal-world learned stage reweight → final sampled Action mapping → paired physical custody closure independently confirm in >=7/8 fresh formal 738xx sources without gate retuning?",
+      "status": "RESOLVED_FORMAL_NOT_SUPPORTED_IDENTIFIABILITY_BOUNDARY",
+      "question": "Why did development-supported ATTR-LQ1 (7/8) fail independent formal confirmation (6/8), especially the direct learned-credit/final-policy reweight failure in 73806?",
       "competing_explanations": [
         {
           "id": "HYP-ATTRLQ1-A-EXPOSURE",
           "class": "A_signal_exposure_insufficient",
-          "status": "DEVELOPMENT_7_OF_8_FORMAL_FIXED_96_EPISODES",
-          "statement": "Experience is frozen at 96 episodes; no rescue calibration.",
+          "status": "DISFAVORED_AS_PRIMARY_NO_RESCUE",
+          "statement": "Formal uses frozen 96 episodes and six sources fully qualify; adding experience is prohibited and does not explain retained-context age collapse.",
           "evidence_ids": [
             "EVID-ATTR-LQ1-TARGET-FREEZE",
-            "EVID-ATTR-LQ1-DEVELOPMENT"
+            "EVID-ATTR-LQ1-DEVELOPMENT",
+            "EVID-ATTR-LQ1F-FORMAL",
+            "EVID-ATTR-LQ1F-INDEPENDENT"
           ],
-          "next_experiment_ids": [
-            "ATTR-LQ1F"
-          ]
+          "next_experiment_ids": []
         },
         {
           "id": "HYP-ATTRLQ1-B-OWNER",
           "class": "B_owner_missing",
-          "status": "CLOSED_EXISTING_MAPPING_CONFIRMED",
-          "statement": "BM0 directly confirms existing learned-credit→final Action mapping; no new owner admitted.",
+          "status": "CLOSED_EXISTING_OWNER_AND_MAPPING_HEALTHY",
+          "statement": "Per-world causal learned paths, final Action mapping/additivity and exact cuts remain healthy, including 73806; no new owner is supported.",
           "evidence_ids": [
             "EVID-ATTR-BM0-ACTION-MAPPING",
-            "EVID-ATTR-LQ1-DEVELOPMENT"
+            "EVID-ATTR-LQ1-DEVELOPMENT",
+            "EVID-ATTR-LQ1F-FORMAL",
+            "EVID-ATTR-LQ1F-INDEPENDENT",
+            "EVID-ATTR-LQ1F-TEMPORAL-ROOT-CAUSE"
           ],
-          "next_experiment_ids": [
-            "ATTR-LQ1F"
-          ]
+          "next_experiment_ids": []
         },
         {
           "id": "HYP-ATTRLQ1-C-VALUE",
           "class": "C_value_system_absent",
-          "status": "CONTROLLED_VALUE_SCAFFOLD_NOT_GENERAL_VALUE",
-          "statement": "Same controlled-value scaffold as SG-44/LQ0; no general-value claim.",
+          "status": "CONTROLLED_SCAFFOLD_NOT_PRIMARY_EXPLANATION",
+          "statement": "Controlled-value scaffolding remains bounded and is not a general-value claim, but it does not explain why retained ordinary early/late eligibility ages become identical at delayed feedback.",
           "evidence_ids": [
             "EVID-SG44-FORMAL",
-            "EVID-ATTR-LQ1-DEVELOPMENT"
+            "EVID-ATTR-LQ1-DEVELOPMENT",
+            "EVID-ATTR-LQ1F-FORMAL",
+            "EVID-ATTR-LQ1F-INDEPENDENT"
           ],
-          "next_experiment_ids": [
-            "ATTR-LQ1F"
-          ]
+          "next_experiment_ids": []
         },
         {
           "id": "HYP-ATTRLQ1-D-SELECTION",
           "class": "D_selection_pressure_insufficient",
-          "status": "NOT_TESTED_STUDY_ONLY",
-          "statement": "LQ1 is not an evolutionary-selection study.",
-          "evidence_ids": [],
-          "next_experiment_ids": [
-            "ATTR-LQ1F"
-          ]
+          "status": "NOT_APPLICABLE_STUDY_ONLY",
+          "statement": "LQ1F has no lifecycle selection stage; selection pressure is not the failed mechanism.",
+          "evidence_ids": [
+            "EVID-ATTR-LQ1F-FORMAL",
+            "EVID-ATTR-LQ1F-INDEPENDENT"
+          ],
+          "next_experiment_ids": []
         },
         {
           "id": "HYP-ATTRLQ1-E-IDENTIFIABILITY",
           "class": "E_task_not_identifiable",
-          "status": "DEVELOPMENT_SUPPORTED_DIRECT_MAPPING_FORMAL_CONFIRMATION_PENDING",
-          "statement": "Cross-world qualification now reads continuous final sampled-policy learned logit-margin mapping; paired physical observer remains per-world causality/control, avoiding finite-Bernoulli magnitude-ranking conflation.",
+          "status": "SUPPORTED_RETAINED_CONTEXT_TEMPORAL_CREDIT_GEOMETRY",
+          "statement": "LQ1 retained ordinary context remains causally active through later ordinary policy decisions and is legitimately re-marked by sampled-policy eligibility. At delayed feedback ordinary early/late ages collapse to the latest participation while internal transient paths retain recency separation, so original-stage identity is not uniquely identifiable from this composed fixture.",
           "evidence_ids": [
             "EVID-ATTR-BM0-ACTION-MAPPING",
             "EVID-ATTR-LQ1-TARGET-FREEZE",
             "EVID-ATTR-LQ1-DEVELOPMENT",
-            "EVID-ATTR-LQ1-INDEPENDENT"
+            "EVID-ATTR-LQ1-INDEPENDENT",
+            "EVID-ATTR-LQ1F-FORMAL",
+            "EVID-ATTR-LQ1F-INDEPENDENT",
+            "EVID-ATTR-LQ1F-TEMPORAL-ROOT-CAUSE"
           ],
-          "next_experiment_ids": [
-            "ATTR-LQ1F"
-          ]
+          "next_experiment_ids": []
         }
       ]
     }

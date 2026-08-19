@@ -2,6 +2,8 @@
 
 ## v0.194.0
 
+- ATTR-LQ1F fresh formal `73801..73808` 在 replacement target `ee5391e1…` 下冻结为 `6/8 NOT_SUPPORTED`，independent raw-only 逐 seed 完全复现；73802 仅失败一个 other-stage preservation gate，73806 的 retained ordinary 反向 relative credit 压过 internal transient 正向 credit，direct final-policy stage reweight 同步为负。
+- 新增 posthoc temporal-identifiability audit：retention=1 ordinary stage context 会持续参与后续 ordinary Action 并被 sampled-policy eligibility 合法 re-mark，delayed feedback 时 early/late ordinary age 同为0，而 internal transient path 保留 age separation；据此将失败归为 `E_task_not_identifiable`，不修改 runtime、不重评分 formal，也不授权 temporal-mix/selector/new-owner rescue。
 - ATTR-LQ1 fresh development `73701..73708` 在 frozen target 下为 7/8 supported，independent raw-only 同步复现；73702 作为 weak-credit source failure 原样保留，不调整 `0.25` floor。
 - 冻结 ATTR-LQ1F fresh formal `73801..73808` replacement target `ee5391e1…`，参数、controls、final-Action mapping gates 与 `>=7/8` aggregation 均不改；initial pre-run target `795bc534…` 因 runner 允许隐式 partial resume 而在任何738xx执行前废止，replacement runner强制 fresh empty output root。
 - 恢复 engineering-version progression：一个 accepted engineering/promotion unit 即使含多个工程 commit 也只推进一次版本；共享/操作工程表面变化若未相对 baseline 提升版本，validation 失败。

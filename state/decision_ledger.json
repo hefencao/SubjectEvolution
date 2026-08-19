@@ -1328,15 +1328,13 @@
     },
     {
       "id": "DEC-ATTR-LQ1-DEVELOPMENT-SUPPORTED",
-      "status": "ACTIVE",
+      "status": "DEVELOPMENT_SUPPORTED_FORMAL_CONFIRMATION_FAILED",
       "decision": "Freeze ATTR-LQ1 development as SUPPORTED 7/8 under target f5f067dc…; preserve 73702 as a real nonqualified weak-credit source. Do not lower the inherited 0.25 cell floor or alter paired/mapping gates. Require fresh formal confirmation with the same >=7/8 aggregation.",
       "evidence_ids": [
         "EVID-ATTR-LQ1-DEVELOPMENT",
         "EVID-ATTR-LQ1-INDEPENDENT"
       ],
-      "next_experiment_ids": [
-        "ATTR-LQ1F"
-      ]
+      "next_experiment_ids": []
     },
     {
       "id": "DEC-ATTR-LQ1F-TARGET-FREEZE",
@@ -1354,7 +1352,7 @@
     },
     {
       "id": "DEC-ATTR-LQ1F-TARGET-REFREEZE",
-      "status": "CONFIRMED_TARGET_FROZEN_NOT_RUN",
+      "status": "CONFIRMED_TARGET_EXECUTED_FORMAL_NEGATIVE",
       "decision": "Freeze replacement ATTR-LQ1F formal target ee5391e13017864468b3ee5d3e06416c35492f9b9d96bdb6e8cfd2f95ebab993. Fresh 73801..73808, 96 episodes, 24 paired draws, 0.25 cell floor, all LQ1 controls/mapping gates and >=7/8 aggregation remain unchanged; runner rejects non-empty output roots and no 738xx ran before re-freeze.",
       "evidence_ids": [
         "EVID-ATTR-LQ1-DEVELOPMENT",
@@ -1362,9 +1360,28 @@
         "EVID-ATTR-LQ1F-TARGET-FREEZE",
         "EVID-ATTR-LQ1F-TARGET-REFREEZE"
       ],
-      "next_experiment_ids": [
-        "ATTR-LQ1F"
-      ]
+      "next_experiment_ids": []
+    },
+    {
+      "id": "DEC-ATTR-LQ1F-FORMAL-NEGATIVE",
+      "status": "ACTIVE",
+      "decision": "Freeze ATTR-LQ1F as FORMAL NOT_SUPPORTED 6/8 under target ee5391e13017…. Preserve canonical and independent agreement; do not lower the inherited 0.25 floor, add episodes/seeds/probe draws, replace failed sources, or promote LQ1 development 7/8 as formal capability. SG-44/SG-57 bounded formal claims remain unchanged because LQ1F is a stronger later refinement.",
+      "evidence_ids": [
+        "EVID-ATTR-LQ1F-FORMAL",
+        "EVID-ATTR-LQ1F-INDEPENDENT"
+      ],
+      "source_doc": "docs/results/ATTR_LQ1F_FINAL_ACTION_MAPPING_FORMAL.md"
+    },
+    {
+      "id": "DEC-ATTR-LQ1F-TEMPORAL-BOUNDARY",
+      "status": "ACTIVE",
+      "decision": "Classify the critical 73806 failure primarily as E_task_not_identifiable for the LQ1 retained-context temporal-credit geometry. Retained ordinary context legitimately remains causal in later policy decisions, so policy eligibility re-marks it and cannot uniquely preserve original early/late decision time; internal transient paths retain age separation. Do not fix this by runtime eligibility semantics changes, fixed temporal mix/decay/latest selector, a causal-event selector, DAG credit walker, Q/planner, second memory or topology. No successor experiment is pre-authorized.",
+      "evidence_ids": [
+        "EVID-ATTR-LQ1F-TEMPORAL-ROOT-CAUSE",
+        "EVID-ATTR-LQ1F-FORMAL",
+        "EVID-ATTR-IE0-DEVELOPMENT"
+      ],
+      "source_doc": "docs/results/ATTR_LQ1F_TEMPORAL_IDENTIFIABILITY_ROOT_CAUSE.md"
     }
   ]
 }

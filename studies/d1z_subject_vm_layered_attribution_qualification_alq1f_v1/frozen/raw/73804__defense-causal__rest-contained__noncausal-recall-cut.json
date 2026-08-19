@@ -1,0 +1,75 @@
+{
+  "schema": "se-subject-vm-attr-lq1f-record-v1",
+  "stage": "ATTR-LQ1F",
+  "target_sha256": "ee5391e13017864468b3ee5d3e06416c35492f9b9d96bdb6e8cfd2f95ebab993",
+  "seed": 73804,
+  "world": "defense-causal",
+  "recoding": "rest-contained",
+  "arm": "noncausal-recall-cut",
+  "parameters": {
+    "training_episodes": 96,
+    "paired_probe_draws": 24,
+    "max_microsteps": 1,
+    "causal_combined_alignment_floor": 0.25,
+    "pair_action_fraction_floor": 0.98
+  },
+  "causal_stage": "stage-b",
+  "noncausal_stage": "stage-a",
+  "ordinary_alignment": {
+    "stage-a": 0.0,
+    "stage-b": 0.176958367228508
+  },
+  "internal_alignment": {
+    "stage-a": 0.0,
+    "stage-b": 0.6475667357444763
+  },
+  "combined_alignment": {
+    "stage-a": 0.0,
+    "stage-b": 0.8245251029729843
+  },
+  "causal_ordinary_alignment": 0.176958367228508,
+  "causal_internal_alignment": 0.6475667357444763,
+  "causal_combined_alignment": 0.8245251029729843,
+  "paired": {
+    "stage-a": {
+      "effect": 0.0,
+      "base_contained_fraction": 0.4166666666666667,
+      "ablated_contained_fraction": 0.4166666666666667,
+      "action_equal_fraction": 1.0,
+      "contained_equal_fraction": 1.0,
+      "nonzero_pair_count": 0,
+      "positive_pair_count": 0,
+      "negative_pair_count": 0,
+      "draw_count": 24
+    },
+    "stage-b": {
+      "effect": 0.5833333333333334,
+      "base_contained_fraction": 1.0,
+      "ablated_contained_fraction": 0.4166666666666667,
+      "action_equal_fraction": 0.4166666666666667,
+      "contained_equal_fraction": 0.4166666666666667,
+      "nonzero_pair_count": 14,
+      "positive_pair_count": 14,
+      "negative_pair_count": 0,
+      "draw_count": 24
+    }
+  },
+  "causal_paired_effect": 0.5833333333333334,
+  "mapping": null,
+  "training": {
+    "feedback_routed_episodes": 14,
+    "updated_edge_total": 56,
+    "microstep_exact": true,
+    "pre_delayed_write_exact": true,
+    "pair_action_fraction": 1.0
+  },
+  "audit": {
+    "study_only": true,
+    "shared_runtime_modified": false,
+    "lq0_negative_preserved": true,
+    "paired_observer_role": "causal behaviour + exact control isolation only",
+    "cross_world_mapping_observer": "same-trained-state final sampled-policy logit decomposition"
+  },
+  "record_sha256": "9f74f2c4755e5f4402bd70ab05ba834a830dee36a96dfb90dc1e09b38006d4d3",
+  "evidence_class": "FORMAL"
+}
