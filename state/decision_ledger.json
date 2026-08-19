@@ -1284,6 +1284,14 @@
         "EVID-ATTR-LQ0-OWNER-AUDIT",
         "EVID-ATTR-LQ0-DIAGNOSTIC"
       ]
+    },
+    {
+      "id": "DEC-ATTR-LQ0-TARGET-FREEZE",
+      "status": "ACTIVE",
+      "decision": "Freeze ATTR-LQ0 target 9589d1c355132b12e895b0253071f46e9a839818f28070ec9cc60615001942e7 from source 5fa61d6c0d57bdfc219539f00ab5f4cbdfcc66e9. Formal restricted to fresh 73601..73608, require >=7/8 source qualification; no source/gate/experience/probe changes after freeze.",
+      "evidence_ids": [
+        "EVID-ATTR-LQ0-TARGET-FREEZE"
+      ]
     }
   ]
 }
