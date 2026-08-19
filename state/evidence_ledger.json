@@ -1619,6 +1619,32 @@
       ],
       "result": "Canonical target c669e4b6836b1282bfa958edd0f647c4cc5653aa12bd1bd74161bc4e20132a8e frozen from authoritative preregistration source ef54a5c8634cc99e77f945b61d40902749fde84c; source identity verifies 12/12 before formal execution.",
       "claim_boundary": "Preregistration identity only; no 720xx execution yet."
+    },
+    {
+      "id": "EVID-PRED-MR0-DEVELOPMENT",
+      "experiment_id": "PRED-MR0",
+      "class": "DEVELOPMENT_SUPPORTED",
+      "preregistration_commit": "64288d2dc56d41f721b1ea7afdf50dda2666b623",
+      "artifacts": [
+        "studies/d1z_subject_vm_prediction_microstep_row_selective_pmr0_v1/target.json",
+        "studies/d1z_subject_vm_prediction_microstep_row_selective_pmr0_v1/frozen/development_report.json",
+        "studies/d1z_subject_vm_prediction_microstep_row_selective_pmr0_v1/frozen/row_selective_audit.json",
+        "docs/results/PRED_MR0_ROW_SELECTIVE_MICROSTEP_DEVELOPMENT.md"
+      ],
+      "result": "Fresh 72001..72004 4/4 supported: 4/8/16 requesting rows produce exact 4/8/16 extra activation rows; stopped rows remain byte-exact to disabled control; same tick and zero internal learning writes.",
+      "claim_boundary": "Row-selective execution/cost semantics only."
+    },
+    {
+      "id": "EVID-PRED-MR0-INDEPENDENT-ASSESSMENT",
+      "experiment_id": "PRED-MR0",
+      "class": "INDEPENDENT_RAW_ONLY_ASSESSMENT",
+      "preregistration_commit": "64288d2dc56d41f721b1ea7afdf50dda2666b623",
+      "artifacts": [
+        "studies/d1z_subject_vm_prediction_microstep_row_selective_pmr0_v1/frozen/independent_assessment.json",
+        "studies/d1z_subject_vm_prediction_microstep_row_selective_pmr0_v1/independent_assessment.py"
+      ],
+      "result": "Independent raw-only assessor recomputes all frozen MR0 gates for 72001..72004 and reports 4/4 all-gates.",
+      "claim_boundary": "Assessment of frozen MR0 gates only."
     }
   ]
 }

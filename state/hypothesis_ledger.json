@@ -1639,7 +1639,7 @@
     },
     {
       "issue_id": "ISSUE-PRED-MR0",
-      "status": "PREREGISTERED_NOT_RUN",
+      "status": "COMPLETE_BOUNDED_ROW_SELECTIVE_EXECUTION_SUPPORTED",
       "question": "Can already-qualified MS0 internal cognition execute only on requesting subjects so sparse microstep cost/state changes do not scale with the whole active batch?",
       "competing_explanations": [
         {
@@ -1655,16 +1655,15 @@
         {
           "id": "HYP-PREDMR0-B-OWNER",
           "class": "B_owner_missing",
-          "status": "IMPLEMENTED_DIAGNOSTIC_SUPPORTED",
+          "status": "CLOSED_BOUNDED_ROW_SELECTIVE_ROUTE_SUPPORTED",
           "statement": "MS0 lacks per-row scheduler routing/final pending-metadata merge, so any request re-activates all active subjects.",
           "evidence_ids": [
             "EVID-PRED-MR0-OWNER-AUDIT",
             "EVID-PRED-MR0-IMPLEMENTATION",
-            "EVID-PRED-MR0-DIAGNOSTIC"
+            "EVID-PRED-MR0-DIAGNOSTIC",
+            "EVID-PRED-MR0-DEVELOPMENT"
           ],
-          "next_experiment_ids": [
-            "PRED-MR0"
-          ]
+          "next_experiment_ids": []
         },
         {
           "id": "HYP-PREDMR0-C-VALUE",
@@ -1689,14 +1688,14 @@
         {
           "id": "HYP-PREDMR0-E-IDENTIFIABILITY",
           "class": "E_task_not_identifiable",
-          "status": "SUPPORTED_MIXED_REQUEST_DENSITY_ASSAY",
+          "status": "CLOSED_BOUNDED_MIXED_DENSITY_ASSAY_SUPPORTED",
           "statement": "Mixed request densities plus disabled control isolate row-selection cost and stopped-row state from memory-selection/cognitive-depth effects.",
           "evidence_ids": [
-            "EVID-PRED-MR0-DIAGNOSTIC"
+            "EVID-PRED-MR0-DIAGNOSTIC",
+            "EVID-PRED-MR0-DEVELOPMENT",
+            "EVID-PRED-MR0-INDEPENDENT-ASSESSMENT"
           ],
-          "next_experiment_ids": [
-            "PRED-MR0"
-          ]
+          "next_experiment_ids": []
         }
       ]
     }
@@ -1886,7 +1885,7 @@
     },
     {
       "id": "MECH-PRED-MR0",
-      "status": "PREREGISTERED_NOT_RUN",
+      "status": "DEVELOPMENT_SUPPORTED_BOUNDED_ROUTE",
       "mechanism_kind": "scheduler-route",
       "statement": "Run existing MS0 internal activation only on rows whose emitted Shared Recall request remains active; freeze stopped rows final potentials/pending metadata and merge all final row metadata before ordinary commit.",
       "unexplained_observation_evidence_ids": [
@@ -1895,7 +1894,7 @@
       ],
       "existing_mechanisms_inadequate_reason": "MS0 batch-global scheduler advances compute/retained state for nonrequesting subjects. Existing subset activation exists but was not wired into scheduler/pending metadata lifecycle.",
       "next_experiment_id": null,
-      "note": "Canonical target c669e4b6836b frozen from prereg source ef54a5c8634c; fresh 72001..72004 authorized, 719xx diagnostic-only."
+      "note": "Fresh 72001..72004 support exact request-row scaling and stopped-row byte identity. Intermediate ThoughtEvent persistence remains separate next review."
     }
   ],
   "mechanism_admission_rule": {

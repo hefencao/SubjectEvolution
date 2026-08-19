@@ -1102,6 +1102,15 @@
       "evidence_ids": [
         "EVID-PRED-MR0-TARGET-FREEZE"
       ]
+    },
+    {
+      "id": "DEC-PRED-MR0-DEVELOPMENT",
+      "status": "ACCEPTED_BOUNDED",
+      "decision": "Accept PRED-MR0 only as row-selective execution/cost semantics for already-qualified bounded MS0. Do not infer new cognitive depth, learned use/stop, intermediate ThoughtEvent persistence, cognitive physical cost, planner/Q/value/world-model or topology. Return next to intermediate ThoughtEvent attribution/persistence review.",
+      "evidence_ids": [
+        "EVID-PRED-MR0-DEVELOPMENT",
+        "EVID-PRED-MR0-INDEPENDENT-ASSESSMENT"
+      ]
     }
   ]
 }

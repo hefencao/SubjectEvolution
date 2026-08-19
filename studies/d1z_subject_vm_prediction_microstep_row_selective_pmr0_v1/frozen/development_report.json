@@ -1,0 +1,21 @@
+{
+  "schema": "se-subject-vm-pred-mr0-development-report-v1",
+  "stage": "PRED-MR0",
+  "target_sha256": "c669e4b6836b1282bfa958edd0f647c4cc5653aa12bd1bd74161bc4e20132a8e",
+  "source_count": 4,
+  "supported_source_count": 4,
+  "all_supported": true,
+  "statuses": {
+    "72001": "SUPPORTED",
+    "72002": "SUPPORTED",
+    "72003": "SUPPORTED",
+    "72004": "SUPPORTED"
+  },
+  "record_sha256": {
+    "72001": "bac5317ececaed41e047b403720b9afee6905ded43854ff817a7d05f3c419386",
+    "72002": "fd55ece923ce76afe5dcb0224d64dda4c99c39c14d8cb1e1134578c539906aa0",
+    "72003": "229c7ce831387dcac94117b264817547404c3cb3d6295eb79036110dcf7d2e93",
+    "72004": "cb0ee59a32895f7b8659c432c620111fba1f3f5673d33b3f714e1cbb47fb0ff7"
+  },
+  "claim_boundary": "row-selective execution/cost semantics for already-qualified bounded MS0; not new cognitive depth, learned usage, intermediate ThoughtEvent persistence, planning or value"
+}
