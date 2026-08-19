@@ -1574,6 +1574,41 @@
       ],
       "result": "Independent raw-only assessor recomputes all 12 frozen gates for 71801..71804 and reports 4/4 all-gates.",
       "claim_boundary": "Assessment of frozen PRED-MS0 gates only."
+    },
+    {
+      "id": "EVID-PRED-MR0-OWNER-AUDIT",
+      "experiment_id": "PRED-MR0",
+      "class": "OWNER_SOURCE_AUDIT",
+      "artifacts": [
+        "docs/results/PRED_MR0_ROW_SELECTIVE_MICROSTEP_OWNER_AUDIT.md",
+        "docs/迭代/v0.193_PRED_MR0_微步逐主体选择性执行.md"
+      ],
+      "result": "Source audit finds MS0 batch-global scheduler is a B-owner/wiring/cost-semantics gap; existing requested-row mask, subset activation, pending metadata and QC0 carry owners are sufficient.",
+      "claim_boundary": "Admission/source ownership only."
+    },
+    {
+      "id": "EVID-PRED-MR0-IMPLEMENTATION",
+      "experiment_id": "PRED-MR0",
+      "class": "IMPLEMENTATION_FOCUSED",
+      "artifacts": [
+        "src/se/runtime/subject_vm_activation.py",
+        "src/se/subject_vm/runtime.py",
+        "src/se/subject_vm/recall_request.py",
+        "tests/test_subject_vm_pred_ms0_bounded_cognitive_microstep.py"
+      ],
+      "result": "Row-selective scheduler executes internal activation only on requesting rows, freezes stopped-row final metadata and supports subset QC0 carry. Existing all-request MS0 behavior remains compatible.",
+      "claim_boundary": "Implementation route; not formal evidence."
+    },
+    {
+      "id": "EVID-PRED-MR0-DIAGNOSTIC",
+      "experiment_id": "PRED-MR0",
+      "class": "DIAGNOSTIC_ONLY",
+      "artifacts": [
+        "src/se/experiments/subject_vm_prediction_microstep_row_selective.py",
+        "tests/test_subject_vm_pred_mr0_row_selective_microstep_experiment.py"
+      ],
+      "result": "71901..71904 diagnostic-only 4/4 supported, 19/19 gates each; densities 4/8/16 yield exact extra activation-row counts and stopped-row byte identity.",
+      "claim_boundary": "Diagnostic-only; 719xx excluded from formal development."
     }
   ]
 }

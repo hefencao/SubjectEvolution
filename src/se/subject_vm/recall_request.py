@@ -71,6 +71,25 @@ class SubjectVMThoughtEventRecallRequest:
             excluded_event_ids=excluded.copy(),
         )
 
+    def subset(self, positions: np.ndarray) -> "SubjectVMThoughtEventRecallRequest":
+        """Return a row-aligned subset without changing query semantics."""
+        pos = np.asarray(positions, dtype=np.int32)
+        if pos.ndim != 1:
+            raise ValueError("subject_vm ThoughtEvent recall subset positions must be one-dimensional")
+        count = int(np.asarray(self.requested).size)
+        if np.any(pos < 0) or np.any(pos >= count) or np.unique(pos).size != pos.size:
+            raise ValueError("subject_vm ThoughtEvent recall subset positions are invalid")
+        normalized = self.normalized(
+            row_count=count, token_width=int(np.asarray(self.query_tokens).shape[1])
+        )
+        return SubjectVMThoughtEventRecallRequest(
+            query_schema=normalized.query_schema,
+            request_source=normalized.request_source,
+            requested=normalized.requested[pos].copy(),
+            query_tokens=normalized.query_tokens[pos].copy(),
+            query_coordinate_mask=normalized.query_coordinate_mask[pos].copy(),
+            excluded_event_ids=normalized.excluded_event_ids[pos].copy(),
+        )
 
 
 @dataclass(frozen=True)

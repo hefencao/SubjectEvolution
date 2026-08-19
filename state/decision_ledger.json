@@ -1083,6 +1083,17 @@
         "EVID-PRED-MS0-DEVELOPMENT",
         "EVID-PRED-MS0-INDEPENDENT-ASSESSMENT"
       ]
+    },
+    {
+      "id": "DEC-PRED-MR0-ADMISSION",
+      "status": "ACTIVE",
+      "decision": "Admit PRED-MR0 as a narrow row-selective correction to already-qualified MS0. Requesting subjects alone may execute internal activation; stopped subjects freeze final potentials/pending metadata. Use activation-row count as deterministic compute audit. Do not infer new cognitive depth or delay intermediate ThoughtEvent persistence beyond MR0 closure.",
+      "evidence_ids": [
+        "EVID-PRED-MS0-DEVELOPMENT",
+        "EVID-PRED-MR0-OWNER-AUDIT",
+        "EVID-PRED-MR0-IMPLEMENTATION",
+        "EVID-PRED-MR0-DIAGNOSTIC"
+      ]
     }
   ]
 }

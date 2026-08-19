@@ -9,6 +9,7 @@ import numpy as np
 from ..backend import backend_from_array
 from ..policy import Action, PolicyDecision
 from ..subject_vm import SubjectVMRuntime, SubjectVMThoughtEventRecallRequest, build_objective_input_ports
+from ..subject_vm.activation_contribution import SubjectVMActivationContributionBatch
 
 if TYPE_CHECKING:
     from ..information import InformationObservation
@@ -94,6 +95,9 @@ def subject_vm_action_potentials(
         knowledge_response_observation=knowledge_observation,
         thought_event_recall_request=carried_recall_request,
     )
+    full_action_potentials = np.asarray(result.action_potentials, dtype=np.float32).copy()
+    active_rows = np.asarray(active, dtype=np.int32)
+    active_position = {int(row): index for index, row in enumerate(active_rows.tolist())}
     executed_microsteps = 0
     initial_selection = getattr(runtime, "last_thought_event_recall_selection", None)
     initial_selected_event_ids = (
@@ -104,57 +108,130 @@ def subject_vm_action_potentials(
     selected_rows_by_step: list[int] = []
     selected_event_ids_by_step: list[tuple[int, ...]] = []
     requested_rows_by_step: list[int] = []
+    executed_rows_by_step: list[int] = []
     internal_eligibility_write_steps = 0
     internal_feedback_plasticity_steps = 0
     stopped_no_request = False
     budget_exhausted = False
+
+    def subset_contribution(
+        batch: SubjectVMActivationContributionBatch | None, rows: np.ndarray
+    ) -> SubjectVMActivationContributionBatch | None:
+        if batch is None:
+            return None
+        wanted = np.asarray(rows, dtype=np.int32)
+        index_by_row = {int(row): index for index, row in enumerate(np.asarray(batch.rows, dtype=np.int32).tolist())}
+        indices = [index_by_row[int(row)] for row in wanted.tolist() if int(row) in index_by_row]
+        if not indices:
+            return None
+        chosen_rows = np.asarray([batch.rows[index] for index in indices], dtype=np.int32)
+        return SubjectVMActivationContributionBatch(
+            tick=int(batch.tick), rows=chosen_rows.copy(),
+            records=tuple(batch.records[index] for index in indices),
+        )
+
+    def merge_contributions(
+        parts: list[SubjectVMActivationContributionBatch | None],
+    ) -> SubjectVMActivationContributionBatch | None:
+        present = [part for part in parts if part is not None]
+        if not present:
+            return None
+        ticks = {int(part.tick) for part in present}
+        if len(ticks) != 1:
+            raise RuntimeError("subject_vm microstep contribution ticks differ")
+        by_row: dict[int, dict[str, object]] = {}
+        for part in present:
+            for row, record in zip(part.rows.tolist(), part.records, strict=True):
+                if int(row) in by_row:
+                    raise RuntimeError("subject_vm microstep final contribution row is duplicated")
+                by_row[int(row)] = record
+        ordered_rows = [int(row) for row in active_rows.tolist() if int(row) in by_row]
+        return SubjectVMActivationContributionBatch(
+            tick=ticks.pop(), rows=np.asarray(ordered_rows, dtype=np.int32),
+            records=tuple(by_row[row] for row in ordered_rows),
+        )
+
     if micro_cfg is not None and bool(micro_cfg.enabled):
+        current_rows = active_rows.copy()
+        current_result = result
+        current_contribution = result.contribution_trace
+        final_pending_parts = []
+        final_contribution_parts: list[SubjectVMActivationContributionBatch | None] = []
+        current_pending = None
         for step_index in range(int(micro_cfg.max_microsteps)):
-            request = result.emitted_recall_request
+            request = current_result.emitted_recall_request
             if request is None:
                 stopped_no_request = True
+                if current_pending is not None:
+                    final_pending_parts.append(current_pending)
+                    final_contribution_parts.append(current_contribution)
                 break
             normalized = request.normalized(
-                row_count=int(np.asarray(active).size),
+                row_count=int(current_rows.size),
                 token_width=int(runtime.cfg.trace.token_width),
             )
-            requested_count = int(np.count_nonzero(normalized.requested))
+            requested_positions = np.flatnonzero(normalized.requested).astype(np.int32, copy=False)
+            requested_count = int(requested_positions.size)
             if requested_count == 0:
                 stopped_no_request = True
+                if current_pending is not None:
+                    final_pending_parts.append(current_pending)
+                    final_contribution_parts.append(current_contribution)
                 break
             requested_rows_by_step.append(requested_count)
-            excluded = np.asarray(normalized.excluded_event_ids, dtype=np.uint64).copy()
+            if current_pending is None:
+                current_pending = runtime.take_pending_activation_metadata()
+            stopped_positions = np.flatnonzero(~normalized.requested).astype(np.int32, copy=False)
+            if stopped_positions.size:
+                stopped_rows = current_rows[stopped_positions]
+                final_pending_parts.append(
+                    runtime.subset_pending_activation_metadata(current_pending, stopped_rows)
+                )
+                final_contribution_parts.append(subset_contribution(current_contribution, stopped_rows))
+            continuing_rows = current_rows[requested_positions]
+            continuing_request = normalized.subset(requested_positions)
+            excluded = np.asarray(continuing_request.excluded_event_ids, dtype=np.uint64).copy()
             if bool(micro_cfg.exclude_previous_recalled_event):
                 previous = getattr(runtime, "last_thought_event_recall_selection", None)
                 if previous is not None:
-                    selected = np.asarray(previous.selected, dtype=bool)
-                    previous_ids = np.asarray(previous.event_ids, dtype=np.uint64)
-                    excluded[selected] = previous_ids[selected]
-            request = SubjectVMThoughtEventRecallRequest(
-                query_schema=normalized.query_schema,
-                request_source=f"{normalized.request_source}:microstep-{step_index + 1}",
-                requested=normalized.requested.copy(),
-                query_tokens=normalized.query_tokens.copy(),
-                query_coordinate_mask=normalized.query_coordinate_mask.copy(),
+                    previous_selected = np.asarray(previous.selected, dtype=bool)[requested_positions]
+                    previous_ids = np.asarray(previous.event_ids, dtype=np.uint64)[requested_positions]
+                    excluded[previous_selected] = previous_ids[previous_selected]
+            continuing_request = SubjectVMThoughtEventRecallRequest(
+                query_schema=continuing_request.query_schema,
+                request_source=f"{continuing_request.request_source}:microstep-{step_index + 1}",
+                requested=continuing_request.requested.copy(),
+                query_tokens=continuing_request.query_tokens.copy(),
+                query_coordinate_mask=continuing_request.query_coordinate_mask.copy(),
                 excluded_event_ids=excluded,
             ).normalized(
-                row_count=int(np.asarray(active).size),
+                row_count=int(continuing_rows.size),
                 token_width=int(runtime.cfg.trace.token_width),
             )
-            runtime.discard_pending_activation_metadata()
-            result = runtime.activate(
-                rows=active,
-                input_values=inputs,
+            input_positions = np.asarray([active_position[int(row)] for row in continuing_rows.tolist()], dtype=np.int32)
+            step_contribution_rows = None
+            if contribution_rows is not None:
+                contribution_set = set(np.asarray(contribution_rows, dtype=np.int32).tolist())
+                selected = [int(row) for row in continuing_rows.tolist() if int(row) in contribution_set]
+                if selected:
+                    step_contribution_rows = np.asarray(selected, dtype=np.int32)
+            current_result = runtime.activate(
+                rows=continuing_rows,
+                input_values=np.asarray(inputs, dtype=np.float32)[input_positions],
                 tick=simulation.tick,
                 output_width=len(Action),
-                contribution_trace_rows=contribution_rows,
+                contribution_trace_rows=step_contribution_rows,
                 knowledge_response_observation=knowledge_observation,
-                thought_event_recall_request=request,
+                thought_event_recall_request=continuing_request,
                 internal_microstep=True,
             )
             executed_microsteps += 1
-            internal_eligibility_write_steps += int(result.eligibility_usage is not None)
-            internal_feedback_plasticity_steps += int(result.feedback_plasticity is not None)
+            executed_rows_by_step.append(int(continuing_rows.size))
+            full_action_potentials[input_positions] = np.asarray(
+                current_result.action_potentials, dtype=np.float32
+            )
+            internal_eligibility_write_steps += int(current_result.eligibility_usage is not None)
+            internal_feedback_plasticity_steps += int(current_result.feedback_plasticity is not None)
             selection = getattr(runtime, "last_thought_event_recall_selection", None)
             selected_rows_by_step.append(
                 0 if selection is None else int(np.count_nonzero(selection.selected))
@@ -164,20 +241,42 @@ def subject_vm_action_potentials(
                 if selection is None
                 else tuple(int(value) for value in np.asarray(selection.event_ids, dtype=np.uint64).tolist())
             )
+            current_rows = continuing_rows
+            current_contribution = current_result.contribution_trace
+            current_pending = runtime.take_pending_activation_metadata()
         else:
-            final_request = result.emitted_recall_request
+            final_request = current_result.emitted_recall_request
             if final_request is not None:
                 normalized_final = final_request.normalized(
-                    row_count=int(np.asarray(active).size),
+                    row_count=int(current_rows.size),
                     token_width=int(runtime.cfg.trace.token_width),
                 )
                 budget_exhausted = bool(np.any(normalized_final.requested))
+            if current_pending is None:
+                current_pending = runtime.take_pending_activation_metadata()
+            final_pending_parts.append(current_pending)
+            final_contribution_parts.append(current_contribution)
+        if final_pending_parts:
+            merged_pending = runtime.merge_pending_activation_metadata(
+                final_pending_parts, row_order=active_rows
+            )
+            runtime.restore_pending_activation_metadata(merged_pending)
+            result_contribution = merge_contributions(final_contribution_parts)
+        else:
+            # No row requested an internal step; preserve the ordinary activation
+            # exactly, including its pending metadata and contribution trace.
+            result_contribution = current_contribution
+    else:
+        result_contribution = result.contribution_trace
+
     runtime.last_cognitive_microstep_trace = {
         "tick": int(simulation.tick),
         "enabled": bool(micro_cfg is not None and micro_cfg.enabled),
         "executed_microsteps": int(executed_microsteps),
         "initial_selected_event_ids": initial_selected_event_ids,
         "requested_rows_by_step": tuple(requested_rows_by_step),
+        "executed_rows_by_step": tuple(executed_rows_by_step),
+        "extra_activation_row_count": int(sum(executed_rows_by_step)),
         "selected_rows_by_step": tuple(selected_rows_by_step),
         "selected_event_ids_by_step": tuple(selected_event_ids_by_step),
         "internal_eligibility_write_steps": int(internal_eligibility_write_steps),
@@ -186,10 +285,8 @@ def subject_vm_action_potentials(
         "budget_exhausted": bool(budget_exhausted),
         "wall_seconds": float(time.perf_counter() - started),
     }
-    simulation._stage_subject_vm_activation_contribution_trace(
-        result.contribution_trace
-    )
-    return result.action_potentials
+    simulation._stage_subject_vm_activation_contribution_trace(result_contribution)
+    return full_action_potentials
 
 
 def commit_subject_vm_prediction(
