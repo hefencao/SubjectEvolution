@@ -1,0 +1,73 @@
+{
+  "schema": "se-subject-vm-pred-it0-independent-assessment-v1",
+  "target_sha256": "c6b87b9f1e5bbdcc90176c24124f19aec95642b2ea812f5a4dca96a1f0f595f2",
+  "source_count": 4,
+  "supported_source_count": 4,
+  "all_gates": true,
+  "sources": [
+    {
+      "seed": 72401,
+      "gates": {
+        "intact_ordered_chain_exact": true,
+        "solver_ordered_chain_exact": true,
+        "branch_provenance_does_not_change_structure": true,
+        "same_world_tick": true,
+        "latest_next_tick_is_final": true,
+        "persistence_cut_has_no_internal_events": true,
+        "selector_only_does_not_fabricate_target_parent": true,
+        "mixed_only_requesting_rows_materialize": true,
+        "mixed_committed_event_counts_exact": true,
+        "internal_learning_writes_zero": true
+      },
+      "supported": true
+    },
+    {
+      "seed": 72402,
+      "gates": {
+        "intact_ordered_chain_exact": true,
+        "solver_ordered_chain_exact": true,
+        "branch_provenance_does_not_change_structure": true,
+        "same_world_tick": true,
+        "latest_next_tick_is_final": true,
+        "persistence_cut_has_no_internal_events": true,
+        "selector_only_does_not_fabricate_target_parent": true,
+        "mixed_only_requesting_rows_materialize": true,
+        "mixed_committed_event_counts_exact": true,
+        "internal_learning_writes_zero": true
+      },
+      "supported": true
+    },
+    {
+      "seed": 72403,
+      "gates": {
+        "intact_ordered_chain_exact": true,
+        "solver_ordered_chain_exact": true,
+        "branch_provenance_does_not_change_structure": true,
+        "same_world_tick": true,
+        "latest_next_tick_is_final": true,
+        "persistence_cut_has_no_internal_events": true,
+        "selector_only_does_not_fabricate_target_parent": true,
+        "mixed_only_requesting_rows_materialize": true,
+        "mixed_committed_event_counts_exact": true,
+        "internal_learning_writes_zero": true
+      },
+      "supported": true
+    },
+    {
+      "seed": 72404,
+      "gates": {
+        "intact_ordered_chain_exact": true,
+        "solver_ordered_chain_exact": true,
+        "branch_provenance_does_not_change_structure": true,
+        "same_world_tick": true,
+        "latest_next_tick_is_final": true,
+        "persistence_cut_has_no_internal_events": true,
+        "selector_only_does_not_fabricate_target_parent": true,
+        "mixed_only_requesting_rows_materialize": true,
+        "mixed_committed_event_counts_exact": true,
+        "internal_learning_writes_zero": true
+      },
+      "supported": true
+    }
+  ]
+}

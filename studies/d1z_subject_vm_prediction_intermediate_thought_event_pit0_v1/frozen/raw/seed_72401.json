@@ -1,0 +1,2172 @@
+{
+  "schema": "se-subject-vm-pred-it0-record-v1",
+  "stage": "PRED-IT0",
+  "target_sha256": "c6b87b9f1e5bbdcc90176c24124f19aec95642b2ea812f5a4dca96a1f0f595f2",
+  "seed": 72401,
+  "parameters": {
+    "subjects": 16,
+    "microsteps": 1,
+    "active_recall_node": 4,
+    "mixed_request_stride": 2
+  },
+  "match_ids": [
+    724010002,
+    724010005,
+    724010008,
+    724010011,
+    724010014,
+    724010017,
+    724010020,
+    724010023,
+    724010026,
+    724010029,
+    724010032,
+    724010035,
+    724010038,
+    724010041,
+    724010044,
+    724010047
+  ],
+  "target_ids": [
+    724010001,
+    724010004,
+    724010007,
+    724010010,
+    724010013,
+    724010016,
+    724010019,
+    724010022,
+    724010025,
+    724010028,
+    724010031,
+    724010034,
+    724010037,
+    724010040,
+    724010043,
+    724010046
+  ],
+  "intact": {
+    "tick_unchanged": true,
+    "trace": {
+      "tick": 12,
+      "enabled": true,
+      "executed_microsteps": 1,
+      "initial_selected_event_ids": [
+        724010002,
+        724010005,
+        724010008,
+        724010011,
+        724010014,
+        724010017,
+        724010020,
+        724010023,
+        724010026,
+        724010029,
+        724010032,
+        724010035,
+        724010038,
+        724010041,
+        724010044,
+        724010047
+      ],
+      "requested_rows_by_step": [
+        16
+      ],
+      "executed_rows_by_step": [
+        16
+      ],
+      "extra_activation_row_count": 16,
+      "selected_rows_by_step": [
+        16
+      ],
+      "selected_event_ids_by_step": [
+        [
+          724010001,
+          724010004,
+          724010007,
+          724010010,
+          724010013,
+          724010016,
+          724010019,
+          724010022,
+          724010025,
+          724010028,
+          724010031,
+          724010034,
+          724010037,
+          724010040,
+          724010043,
+          724010046
+        ]
+      ],
+      "internal_thought_event_ids_by_step": [
+        [
+          9223762883173679297,
+          9223762887468646593,
+          9223762891763613889,
+          9223762896058581185,
+          9223762900353548481,
+          9223762904648515777,
+          9223762908943483073,
+          9223762913238450369,
+          9223762917533417665,
+          9223762921828384961,
+          9223762926123352257,
+          9223762930418319553,
+          9223762934713286849,
+          9223762939008254145,
+          9223762943303221441,
+          9223762947598188737
+        ]
+      ],
+      "internal_eligibility_write_steps": 0,
+      "internal_feedback_plasticity_steps": 0,
+      "stopped_no_request": false,
+      "budget_exhausted": false,
+      "wall_seconds": 0.052031273999091354
+    },
+    "rows": [
+      {
+        "row": 0,
+        "internal_id": 9223762883173679297,
+        "internal_ordinal": 1,
+        "internal_parents": [
+          724010002
+        ],
+        "final_id": 72401900000,
+        "final_ordinal": 255,
+        "final_parents": [
+          9223762883173679297,
+          724010001
+        ],
+        "ancestry_ids": [
+          72401900000,
+          724010001,
+          9223762883173679297,
+          724010002
+        ],
+        "missing": []
+      },
+      {
+        "row": 1,
+        "internal_id": 9223762887468646593,
+        "internal_ordinal": 1,
+        "internal_parents": [
+          724010005
+        ],
+        "final_id": 72401900001,
+        "final_ordinal": 255,
+        "final_parents": [
+          9223762887468646593,
+          724010004
+        ],
+        "ancestry_ids": [
+          72401900001,
+          724010004,
+          9223762887468646593,
+          724010005
+        ],
+        "missing": []
+      },
+      {
+        "row": 2,
+        "internal_id": 9223762891763613889,
+        "internal_ordinal": 1,
+        "internal_parents": [
+          724010008
+        ],
+        "final_id": 72401900002,
+        "final_ordinal": 255,
+        "final_parents": [
+          9223762891763613889,
+          724010007
+        ],
+        "ancestry_ids": [
+          72401900002,
+          724010007,
+          9223762891763613889,
+          724010008
+        ],
+        "missing": []
+      },
+      {
+        "row": 3,
+        "internal_id": 9223762896058581185,
+        "internal_ordinal": 1,
+        "internal_parents": [
+          724010011
+        ],
+        "final_id": 72401900003,
+        "final_ordinal": 255,
+        "final_parents": [
+          9223762896058581185,
+          724010010
+        ],
+        "ancestry_ids": [
+          72401900003,
+          724010010,
+          9223762896058581185,
+          724010011
+        ],
+        "missing": []
+      },
+      {
+        "row": 4,
+        "internal_id": 9223762900353548481,
+        "internal_ordinal": 1,
+        "internal_parents": [
+          724010014
+        ],
+        "final_id": 72401900004,
+        "final_ordinal": 255,
+        "final_parents": [
+          9223762900353548481,
+          724010013
+        ],
+        "ancestry_ids": [
+          72401900004,
+          724010013,
+          9223762900353548481,
+          724010014
+        ],
+        "missing": []
+      },
+      {
+        "row": 5,
+        "internal_id": 9223762904648515777,
+        "internal_ordinal": 1,
+        "internal_parents": [
+          724010017
+        ],
+        "final_id": 72401900005,
+        "final_ordinal": 255,
+        "final_parents": [
+          9223762904648515777,
+          724010016
+        ],
+        "ancestry_ids": [
+          72401900005,
+          724010016,
+          9223762904648515777,
+          724010017
+        ],
+        "missing": []
+      },
+      {
+        "row": 6,
+        "internal_id": 9223762908943483073,
+        "internal_ordinal": 1,
+        "internal_parents": [
+          724010020
+        ],
+        "final_id": 72401900006,
+        "final_ordinal": 255,
+        "final_parents": [
+          9223762908943483073,
+          724010019
+        ],
+        "ancestry_ids": [
+          72401900006,
+          724010019,
+          9223762908943483073,
+          724010020
+        ],
+        "missing": []
+      },
+      {
+        "row": 7,
+        "internal_id": 9223762913238450369,
+        "internal_ordinal": 1,
+        "internal_parents": [
+          724010023
+        ],
+        "final_id": 72401900007,
+        "final_ordinal": 255,
+        "final_parents": [
+          9223762913238450369,
+          724010022
+        ],
+        "ancestry_ids": [
+          72401900007,
+          724010022,
+          9223762913238450369,
+          724010023
+        ],
+        "missing": []
+      },
+      {
+        "row": 8,
+        "internal_id": 9223762917533417665,
+        "internal_ordinal": 1,
+        "internal_parents": [
+          724010026
+        ],
+        "final_id": 72401900008,
+        "final_ordinal": 255,
+        "final_parents": [
+          9223762917533417665,
+          724010025
+        ],
+        "ancestry_ids": [
+          72401900008,
+          724010025,
+          9223762917533417665,
+          724010026
+        ],
+        "missing": []
+      },
+      {
+        "row": 9,
+        "internal_id": 9223762921828384961,
+        "internal_ordinal": 1,
+        "internal_parents": [
+          724010029
+        ],
+        "final_id": 72401900009,
+        "final_ordinal": 255,
+        "final_parents": [
+          9223762921828384961,
+          724010028
+        ],
+        "ancestry_ids": [
+          72401900009,
+          724010028,
+          9223762921828384961,
+          724010029
+        ],
+        "missing": []
+      },
+      {
+        "row": 10,
+        "internal_id": 9223762926123352257,
+        "internal_ordinal": 1,
+        "internal_parents": [
+          724010032
+        ],
+        "final_id": 72401900010,
+        "final_ordinal": 255,
+        "final_parents": [
+          9223762926123352257,
+          724010031
+        ],
+        "ancestry_ids": [
+          72401900010,
+          724010031,
+          9223762926123352257,
+          724010032
+        ],
+        "missing": []
+      },
+      {
+        "row": 11,
+        "internal_id": 9223762930418319553,
+        "internal_ordinal": 1,
+        "internal_parents": [
+          724010035
+        ],
+        "final_id": 72401900011,
+        "final_ordinal": 255,
+        "final_parents": [
+          9223762930418319553,
+          724010034
+        ],
+        "ancestry_ids": [
+          72401900011,
+          724010034,
+          9223762930418319553,
+          724010035
+        ],
+        "missing": []
+      },
+      {
+        "row": 12,
+        "internal_id": 9223762934713286849,
+        "internal_ordinal": 1,
+        "internal_parents": [
+          724010038
+        ],
+        "final_id": 72401900012,
+        "final_ordinal": 255,
+        "final_parents": [
+          9223762934713286849,
+          724010037
+        ],
+        "ancestry_ids": [
+          72401900012,
+          724010037,
+          9223762934713286849,
+          724010038
+        ],
+        "missing": []
+      },
+      {
+        "row": 13,
+        "internal_id": 9223762939008254145,
+        "internal_ordinal": 1,
+        "internal_parents": [
+          724010041
+        ],
+        "final_id": 72401900013,
+        "final_ordinal": 255,
+        "final_parents": [
+          9223762939008254145,
+          724010040
+        ],
+        "ancestry_ids": [
+          72401900013,
+          724010040,
+          9223762939008254145,
+          724010041
+        ],
+        "missing": []
+      },
+      {
+        "row": 14,
+        "internal_id": 9223762943303221441,
+        "internal_ordinal": 1,
+        "internal_parents": [
+          724010044
+        ],
+        "final_id": 72401900014,
+        "final_ordinal": 255,
+        "final_parents": [
+          9223762943303221441,
+          724010043
+        ],
+        "ancestry_ids": [
+          72401900014,
+          724010043,
+          9223762943303221441,
+          724010044
+        ],
+        "missing": []
+      },
+      {
+        "row": 15,
+        "internal_id": 9223762947598188737,
+        "internal_ordinal": 1,
+        "internal_parents": [
+          724010047
+        ],
+        "final_id": 72401900015,
+        "final_ordinal": 255,
+        "final_parents": [
+          9223762947598188737,
+          724010046
+        ],
+        "ancestry_ids": [
+          72401900015,
+          724010046,
+          9223762947598188737,
+          724010047
+        ],
+        "missing": []
+      }
+    ],
+    "latest_ids": [
+      72401900000,
+      72401900001,
+      72401900002,
+      72401900003,
+      72401900004,
+      72401900005,
+      72401900006,
+      72401900007,
+      72401900008,
+      72401900009,
+      72401900010,
+      72401900011,
+      72401900012,
+      72401900013,
+      72401900014,
+      72401900015
+    ],
+    "committed_event_count_per_row": [
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2
+    ]
+  },
+  "solver": {
+    "tick_unchanged": true,
+    "trace": {
+      "tick": 12,
+      "enabled": true,
+      "executed_microsteps": 1,
+      "initial_selected_event_ids": [
+        724010002,
+        724010005,
+        724010008,
+        724010011,
+        724010014,
+        724010017,
+        724010020,
+        724010023,
+        724010026,
+        724010029,
+        724010032,
+        724010035,
+        724010038,
+        724010041,
+        724010044,
+        724010047
+      ],
+      "requested_rows_by_step": [
+        16
+      ],
+      "executed_rows_by_step": [
+        16
+      ],
+      "extra_activation_row_count": 16,
+      "selected_rows_by_step": [
+        16
+      ],
+      "selected_event_ids_by_step": [
+        [
+          724010001,
+          724010004,
+          724010007,
+          724010010,
+          724010013,
+          724010016,
+          724010019,
+          724010022,
+          724010025,
+          724010028,
+          724010031,
+          724010034,
+          724010037,
+          724010040,
+          724010043,
+          724010046
+        ]
+      ],
+      "internal_thought_event_ids_by_step": [
+        [
+          9223762883173679297,
+          9223762887468646593,
+          9223762891763613889,
+          9223762896058581185,
+          9223762900353548481,
+          9223762904648515777,
+          9223762908943483073,
+          9223762913238450369,
+          9223762917533417665,
+          9223762921828384961,
+          9223762926123352257,
+          9223762930418319553,
+          9223762934713286849,
+          9223762939008254145,
+          9223762943303221441,
+          9223762947598188737
+        ]
+      ],
+      "internal_eligibility_write_steps": 0,
+      "internal_feedback_plasticity_steps": 0,
+      "stopped_no_request": false,
+      "budget_exhausted": false,
+      "wall_seconds": 0.09157890299866267
+    },
+    "rows": [
+      {
+        "row": 0,
+        "internal_id": 9223762883173679297,
+        "internal_ordinal": 1,
+        "internal_parents": [
+          724010002
+        ],
+        "final_id": 72501900000,
+        "final_ordinal": 255,
+        "final_parents": [
+          9223762883173679297,
+          724010001
+        ],
+        "ancestry_ids": [
+          72501900000,
+          724010001,
+          9223762883173679297,
+          724010002
+        ],
+        "missing": []
+      },
+      {
+        "row": 1,
+        "internal_id": 9223762887468646593,
+        "internal_ordinal": 1,
+        "internal_parents": [
+          724010005
+        ],
+        "final_id": 72501900001,
+        "final_ordinal": 255,
+        "final_parents": [
+          9223762887468646593,
+          724010004
+        ],
+        "ancestry_ids": [
+          72501900001,
+          724010004,
+          9223762887468646593,
+          724010005
+        ],
+        "missing": []
+      },
+      {
+        "row": 2,
+        "internal_id": 9223762891763613889,
+        "internal_ordinal": 1,
+        "internal_parents": [
+          724010008
+        ],
+        "final_id": 72501900002,
+        "final_ordinal": 255,
+        "final_parents": [
+          9223762891763613889,
+          724010007
+        ],
+        "ancestry_ids": [
+          72501900002,
+          724010007,
+          9223762891763613889,
+          724010008
+        ],
+        "missing": []
+      },
+      {
+        "row": 3,
+        "internal_id": 9223762896058581185,
+        "internal_ordinal": 1,
+        "internal_parents": [
+          724010011
+        ],
+        "final_id": 72501900003,
+        "final_ordinal": 255,
+        "final_parents": [
+          9223762896058581185,
+          724010010
+        ],
+        "ancestry_ids": [
+          72501900003,
+          724010010,
+          9223762896058581185,
+          724010011
+        ],
+        "missing": []
+      },
+      {
+        "row": 4,
+        "internal_id": 9223762900353548481,
+        "internal_ordinal": 1,
+        "internal_parents": [
+          724010014
+        ],
+        "final_id": 72501900004,
+        "final_ordinal": 255,
+        "final_parents": [
+          9223762900353548481,
+          724010013
+        ],
+        "ancestry_ids": [
+          72501900004,
+          724010013,
+          9223762900353548481,
+          724010014
+        ],
+        "missing": []
+      },
+      {
+        "row": 5,
+        "internal_id": 9223762904648515777,
+        "internal_ordinal": 1,
+        "internal_parents": [
+          724010017
+        ],
+        "final_id": 72501900005,
+        "final_ordinal": 255,
+        "final_parents": [
+          9223762904648515777,
+          724010016
+        ],
+        "ancestry_ids": [
+          72501900005,
+          724010016,
+          9223762904648515777,
+          724010017
+        ],
+        "missing": []
+      },
+      {
+        "row": 6,
+        "internal_id": 9223762908943483073,
+        "internal_ordinal": 1,
+        "internal_parents": [
+          724010020
+        ],
+        "final_id": 72501900006,
+        "final_ordinal": 255,
+        "final_parents": [
+          9223762908943483073,
+          724010019
+        ],
+        "ancestry_ids": [
+          72501900006,
+          724010019,
+          9223762908943483073,
+          724010020
+        ],
+        "missing": []
+      },
+      {
+        "row": 7,
+        "internal_id": 9223762913238450369,
+        "internal_ordinal": 1,
+        "internal_parents": [
+          724010023
+        ],
+        "final_id": 72501900007,
+        "final_ordinal": 255,
+        "final_parents": [
+          9223762913238450369,
+          724010022
+        ],
+        "ancestry_ids": [
+          72501900007,
+          724010022,
+          9223762913238450369,
+          724010023
+        ],
+        "missing": []
+      },
+      {
+        "row": 8,
+        "internal_id": 9223762917533417665,
+        "internal_ordinal": 1,
+        "internal_parents": [
+          724010026
+        ],
+        "final_id": 72501900008,
+        "final_ordinal": 255,
+        "final_parents": [
+          9223762917533417665,
+          724010025
+        ],
+        "ancestry_ids": [
+          72501900008,
+          724010025,
+          9223762917533417665,
+          724010026
+        ],
+        "missing": []
+      },
+      {
+        "row": 9,
+        "internal_id": 9223762921828384961,
+        "internal_ordinal": 1,
+        "internal_parents": [
+          724010029
+        ],
+        "final_id": 72501900009,
+        "final_ordinal": 255,
+        "final_parents": [
+          9223762921828384961,
+          724010028
+        ],
+        "ancestry_ids": [
+          72501900009,
+          724010028,
+          9223762921828384961,
+          724010029
+        ],
+        "missing": []
+      },
+      {
+        "row": 10,
+        "internal_id": 9223762926123352257,
+        "internal_ordinal": 1,
+        "internal_parents": [
+          724010032
+        ],
+        "final_id": 72501900010,
+        "final_ordinal": 255,
+        "final_parents": [
+          9223762926123352257,
+          724010031
+        ],
+        "ancestry_ids": [
+          72501900010,
+          724010031,
+          9223762926123352257,
+          724010032
+        ],
+        "missing": []
+      },
+      {
+        "row": 11,
+        "internal_id": 9223762930418319553,
+        "internal_ordinal": 1,
+        "internal_parents": [
+          724010035
+        ],
+        "final_id": 72501900011,
+        "final_ordinal": 255,
+        "final_parents": [
+          9223762930418319553,
+          724010034
+        ],
+        "ancestry_ids": [
+          72501900011,
+          724010034,
+          9223762930418319553,
+          724010035
+        ],
+        "missing": []
+      },
+      {
+        "row": 12,
+        "internal_id": 9223762934713286849,
+        "internal_ordinal": 1,
+        "internal_parents": [
+          724010038
+        ],
+        "final_id": 72501900012,
+        "final_ordinal": 255,
+        "final_parents": [
+          9223762934713286849,
+          724010037
+        ],
+        "ancestry_ids": [
+          72501900012,
+          724010037,
+          9223762934713286849,
+          724010038
+        ],
+        "missing": []
+      },
+      {
+        "row": 13,
+        "internal_id": 9223762939008254145,
+        "internal_ordinal": 1,
+        "internal_parents": [
+          724010041
+        ],
+        "final_id": 72501900013,
+        "final_ordinal": 255,
+        "final_parents": [
+          9223762939008254145,
+          724010040
+        ],
+        "ancestry_ids": [
+          72501900013,
+          724010040,
+          9223762939008254145,
+          724010041
+        ],
+        "missing": []
+      },
+      {
+        "row": 14,
+        "internal_id": 9223762943303221441,
+        "internal_ordinal": 1,
+        "internal_parents": [
+          724010044
+        ],
+        "final_id": 72501900014,
+        "final_ordinal": 255,
+        "final_parents": [
+          9223762943303221441,
+          724010043
+        ],
+        "ancestry_ids": [
+          72501900014,
+          724010043,
+          9223762943303221441,
+          724010044
+        ],
+        "missing": []
+      },
+      {
+        "row": 15,
+        "internal_id": 9223762947598188737,
+        "internal_ordinal": 1,
+        "internal_parents": [
+          724010047
+        ],
+        "final_id": 72501900015,
+        "final_ordinal": 255,
+        "final_parents": [
+          9223762947598188737,
+          724010046
+        ],
+        "ancestry_ids": [
+          72501900015,
+          724010046,
+          9223762947598188737,
+          724010047
+        ],
+        "missing": []
+      }
+    ],
+    "latest_ids": [
+      72501900000,
+      72501900001,
+      72501900002,
+      72501900003,
+      72501900004,
+      72501900005,
+      72501900006,
+      72501900007,
+      72501900008,
+      72501900009,
+      72501900010,
+      72501900011,
+      72501900012,
+      72501900013,
+      72501900014,
+      72501900015
+    ],
+    "committed_event_count_per_row": [
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2
+    ]
+  },
+  "persistence_cut": {
+    "tick_unchanged": true,
+    "trace": {
+      "tick": 12,
+      "enabled": true,
+      "executed_microsteps": 1,
+      "initial_selected_event_ids": [
+        724010002,
+        724010005,
+        724010008,
+        724010011,
+        724010014,
+        724010017,
+        724010020,
+        724010023,
+        724010026,
+        724010029,
+        724010032,
+        724010035,
+        724010038,
+        724010041,
+        724010044,
+        724010047
+      ],
+      "requested_rows_by_step": [
+        16
+      ],
+      "executed_rows_by_step": [
+        16
+      ],
+      "extra_activation_row_count": 16,
+      "selected_rows_by_step": [
+        16
+      ],
+      "selected_event_ids_by_step": [
+        [
+          724010001,
+          724010004,
+          724010007,
+          724010010,
+          724010013,
+          724010016,
+          724010019,
+          724010022,
+          724010025,
+          724010028,
+          724010031,
+          724010034,
+          724010037,
+          724010040,
+          724010043,
+          724010046
+        ]
+      ],
+      "internal_thought_event_ids_by_step": [
+        [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      ],
+      "internal_eligibility_write_steps": 0,
+      "internal_feedback_plasticity_steps": 0,
+      "stopped_no_request": false,
+      "budget_exhausted": false,
+      "wall_seconds": 0.07745544800127391
+    },
+    "rows": [
+      {
+        "row": 0,
+        "internal_id": 0,
+        "internal_ordinal": -1,
+        "internal_parents": [],
+        "final_id": 72601900000,
+        "final_ordinal": 255,
+        "final_parents": [
+          724010001
+        ],
+        "ancestry_ids": [
+          72601900000,
+          724010001
+        ],
+        "missing": []
+      },
+      {
+        "row": 1,
+        "internal_id": 0,
+        "internal_ordinal": -1,
+        "internal_parents": [],
+        "final_id": 72601900001,
+        "final_ordinal": 255,
+        "final_parents": [
+          724010004
+        ],
+        "ancestry_ids": [
+          72601900001,
+          724010004
+        ],
+        "missing": []
+      },
+      {
+        "row": 2,
+        "internal_id": 0,
+        "internal_ordinal": -1,
+        "internal_parents": [],
+        "final_id": 72601900002,
+        "final_ordinal": 255,
+        "final_parents": [
+          724010007
+        ],
+        "ancestry_ids": [
+          72601900002,
+          724010007
+        ],
+        "missing": []
+      },
+      {
+        "row": 3,
+        "internal_id": 0,
+        "internal_ordinal": -1,
+        "internal_parents": [],
+        "final_id": 72601900003,
+        "final_ordinal": 255,
+        "final_parents": [
+          724010010
+        ],
+        "ancestry_ids": [
+          72601900003,
+          724010010
+        ],
+        "missing": []
+      },
+      {
+        "row": 4,
+        "internal_id": 0,
+        "internal_ordinal": -1,
+        "internal_parents": [],
+        "final_id": 72601900004,
+        "final_ordinal": 255,
+        "final_parents": [
+          724010013
+        ],
+        "ancestry_ids": [
+          72601900004,
+          724010013
+        ],
+        "missing": []
+      },
+      {
+        "row": 5,
+        "internal_id": 0,
+        "internal_ordinal": -1,
+        "internal_parents": [],
+        "final_id": 72601900005,
+        "final_ordinal": 255,
+        "final_parents": [
+          724010016
+        ],
+        "ancestry_ids": [
+          72601900005,
+          724010016
+        ],
+        "missing": []
+      },
+      {
+        "row": 6,
+        "internal_id": 0,
+        "internal_ordinal": -1,
+        "internal_parents": [],
+        "final_id": 72601900006,
+        "final_ordinal": 255,
+        "final_parents": [
+          724010019
+        ],
+        "ancestry_ids": [
+          72601900006,
+          724010019
+        ],
+        "missing": []
+      },
+      {
+        "row": 7,
+        "internal_id": 0,
+        "internal_ordinal": -1,
+        "internal_parents": [],
+        "final_id": 72601900007,
+        "final_ordinal": 255,
+        "final_parents": [
+          724010022
+        ],
+        "ancestry_ids": [
+          72601900007,
+          724010022
+        ],
+        "missing": []
+      },
+      {
+        "row": 8,
+        "internal_id": 0,
+        "internal_ordinal": -1,
+        "internal_parents": [],
+        "final_id": 72601900008,
+        "final_ordinal": 255,
+        "final_parents": [
+          724010025
+        ],
+        "ancestry_ids": [
+          72601900008,
+          724010025
+        ],
+        "missing": []
+      },
+      {
+        "row": 9,
+        "internal_id": 0,
+        "internal_ordinal": -1,
+        "internal_parents": [],
+        "final_id": 72601900009,
+        "final_ordinal": 255,
+        "final_parents": [
+          724010028
+        ],
+        "ancestry_ids": [
+          72601900009,
+          724010028
+        ],
+        "missing": []
+      },
+      {
+        "row": 10,
+        "internal_id": 0,
+        "internal_ordinal": -1,
+        "internal_parents": [],
+        "final_id": 72601900010,
+        "final_ordinal": 255,
+        "final_parents": [
+          724010031
+        ],
+        "ancestry_ids": [
+          72601900010,
+          724010031
+        ],
+        "missing": []
+      },
+      {
+        "row": 11,
+        "internal_id": 0,
+        "internal_ordinal": -1,
+        "internal_parents": [],
+        "final_id": 72601900011,
+        "final_ordinal": 255,
+        "final_parents": [
+          724010034
+        ],
+        "ancestry_ids": [
+          72601900011,
+          724010034
+        ],
+        "missing": []
+      },
+      {
+        "row": 12,
+        "internal_id": 0,
+        "internal_ordinal": -1,
+        "internal_parents": [],
+        "final_id": 72601900012,
+        "final_ordinal": 255,
+        "final_parents": [
+          724010037
+        ],
+        "ancestry_ids": [
+          72601900012,
+          724010037
+        ],
+        "missing": []
+      },
+      {
+        "row": 13,
+        "internal_id": 0,
+        "internal_ordinal": -1,
+        "internal_parents": [],
+        "final_id": 72601900013,
+        "final_ordinal": 255,
+        "final_parents": [
+          724010040
+        ],
+        "ancestry_ids": [
+          72601900013,
+          724010040
+        ],
+        "missing": []
+      },
+      {
+        "row": 14,
+        "internal_id": 0,
+        "internal_ordinal": -1,
+        "internal_parents": [],
+        "final_id": 72601900014,
+        "final_ordinal": 255,
+        "final_parents": [
+          724010043
+        ],
+        "ancestry_ids": [
+          72601900014,
+          724010043
+        ],
+        "missing": []
+      },
+      {
+        "row": 15,
+        "internal_id": 0,
+        "internal_ordinal": -1,
+        "internal_parents": [],
+        "final_id": 72601900015,
+        "final_ordinal": 255,
+        "final_parents": [
+          724010046
+        ],
+        "ancestry_ids": [
+          72601900015,
+          724010046
+        ],
+        "missing": []
+      }
+    ],
+    "latest_ids": [
+      72601900000,
+      72601900001,
+      72601900002,
+      72601900003,
+      72601900004,
+      72601900005,
+      72601900006,
+      72601900007,
+      72601900008,
+      72601900009,
+      72601900010,
+      72601900011,
+      72601900012,
+      72601900013,
+      72601900014,
+      72601900015
+    ],
+    "committed_event_count_per_row": [
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1
+    ]
+  },
+  "selector_only": {
+    "tick_unchanged": true,
+    "trace": {
+      "tick": 12,
+      "enabled": true,
+      "executed_microsteps": 1,
+      "initial_selected_event_ids": [
+        724010002,
+        724010005,
+        724010008,
+        724010011,
+        724010014,
+        724010017,
+        724010020,
+        724010023,
+        724010026,
+        724010029,
+        724010032,
+        724010035,
+        724010038,
+        724010041,
+        724010044,
+        724010047
+      ],
+      "requested_rows_by_step": [
+        16
+      ],
+      "executed_rows_by_step": [
+        16
+      ],
+      "extra_activation_row_count": 16,
+      "selected_rows_by_step": [
+        16
+      ],
+      "selected_event_ids_by_step": [
+        [
+          724010001,
+          724010004,
+          724010007,
+          724010010,
+          724010013,
+          724010016,
+          724010019,
+          724010022,
+          724010025,
+          724010028,
+          724010031,
+          724010034,
+          724010037,
+          724010040,
+          724010043,
+          724010046
+        ]
+      ],
+      "internal_thought_event_ids_by_step": [
+        [
+          9223762883173679297,
+          9223762887468646593,
+          9223762891763613889,
+          9223762896058581185,
+          9223762900353548481,
+          9223762904648515777,
+          9223762908943483073,
+          9223762913238450369,
+          9223762917533417665,
+          9223762921828384961,
+          9223762926123352257,
+          9223762930418319553,
+          9223762934713286849,
+          9223762939008254145,
+          9223762943303221441,
+          9223762947598188737
+        ]
+      ],
+      "internal_eligibility_write_steps": 0,
+      "internal_feedback_plasticity_steps": 0,
+      "stopped_no_request": false,
+      "budget_exhausted": false,
+      "wall_seconds": 0.07264339200082759
+    },
+    "rows": [
+      {
+        "row": 0,
+        "internal_id": 9223762883173679297,
+        "internal_ordinal": 1,
+        "internal_parents": [
+          724010002
+        ],
+        "final_id": 72701900000,
+        "final_ordinal": 255,
+        "final_parents": [
+          9223762883173679297
+        ],
+        "ancestry_ids": [
+          72701900000,
+          9223762883173679297,
+          724010002
+        ],
+        "missing": []
+      },
+      {
+        "row": 1,
+        "internal_id": 9223762887468646593,
+        "internal_ordinal": 1,
+        "internal_parents": [
+          724010005
+        ],
+        "final_id": 72701900001,
+        "final_ordinal": 255,
+        "final_parents": [
+          9223762887468646593
+        ],
+        "ancestry_ids": [
+          72701900001,
+          9223762887468646593,
+          724010005
+        ],
+        "missing": []
+      },
+      {
+        "row": 2,
+        "internal_id": 9223762891763613889,
+        "internal_ordinal": 1,
+        "internal_parents": [
+          724010008
+        ],
+        "final_id": 72701900002,
+        "final_ordinal": 255,
+        "final_parents": [
+          9223762891763613889
+        ],
+        "ancestry_ids": [
+          72701900002,
+          9223762891763613889,
+          724010008
+        ],
+        "missing": []
+      },
+      {
+        "row": 3,
+        "internal_id": 9223762896058581185,
+        "internal_ordinal": 1,
+        "internal_parents": [
+          724010011
+        ],
+        "final_id": 72701900003,
+        "final_ordinal": 255,
+        "final_parents": [
+          9223762896058581185
+        ],
+        "ancestry_ids": [
+          72701900003,
+          9223762896058581185,
+          724010011
+        ],
+        "missing": []
+      },
+      {
+        "row": 4,
+        "internal_id": 9223762900353548481,
+        "internal_ordinal": 1,
+        "internal_parents": [
+          724010014
+        ],
+        "final_id": 72701900004,
+        "final_ordinal": 255,
+        "final_parents": [
+          9223762900353548481
+        ],
+        "ancestry_ids": [
+          72701900004,
+          9223762900353548481,
+          724010014
+        ],
+        "missing": []
+      },
+      {
+        "row": 5,
+        "internal_id": 9223762904648515777,
+        "internal_ordinal": 1,
+        "internal_parents": [
+          724010017
+        ],
+        "final_id": 72701900005,
+        "final_ordinal": 255,
+        "final_parents": [
+          9223762904648515777
+        ],
+        "ancestry_ids": [
+          72701900005,
+          9223762904648515777,
+          724010017
+        ],
+        "missing": []
+      },
+      {
+        "row": 6,
+        "internal_id": 9223762908943483073,
+        "internal_ordinal": 1,
+        "internal_parents": [
+          724010020
+        ],
+        "final_id": 72701900006,
+        "final_ordinal": 255,
+        "final_parents": [
+          9223762908943483073
+        ],
+        "ancestry_ids": [
+          72701900006,
+          9223762908943483073,
+          724010020
+        ],
+        "missing": []
+      },
+      {
+        "row": 7,
+        "internal_id": 9223762913238450369,
+        "internal_ordinal": 1,
+        "internal_parents": [
+          724010023
+        ],
+        "final_id": 72701900007,
+        "final_ordinal": 255,
+        "final_parents": [
+          9223762913238450369
+        ],
+        "ancestry_ids": [
+          72701900007,
+          9223762913238450369,
+          724010023
+        ],
+        "missing": []
+      },
+      {
+        "row": 8,
+        "internal_id": 9223762917533417665,
+        "internal_ordinal": 1,
+        "internal_parents": [
+          724010026
+        ],
+        "final_id": 72701900008,
+        "final_ordinal": 255,
+        "final_parents": [
+          9223762917533417665
+        ],
+        "ancestry_ids": [
+          72701900008,
+          9223762917533417665,
+          724010026
+        ],
+        "missing": []
+      },
+      {
+        "row": 9,
+        "internal_id": 9223762921828384961,
+        "internal_ordinal": 1,
+        "internal_parents": [
+          724010029
+        ],
+        "final_id": 72701900009,
+        "final_ordinal": 255,
+        "final_parents": [
+          9223762921828384961
+        ],
+        "ancestry_ids": [
+          72701900009,
+          9223762921828384961,
+          724010029
+        ],
+        "missing": []
+      },
+      {
+        "row": 10,
+        "internal_id": 9223762926123352257,
+        "internal_ordinal": 1,
+        "internal_parents": [
+          724010032
+        ],
+        "final_id": 72701900010,
+        "final_ordinal": 255,
+        "final_parents": [
+          9223762926123352257
+        ],
+        "ancestry_ids": [
+          72701900010,
+          9223762926123352257,
+          724010032
+        ],
+        "missing": []
+      },
+      {
+        "row": 11,
+        "internal_id": 9223762930418319553,
+        "internal_ordinal": 1,
+        "internal_parents": [
+          724010035
+        ],
+        "final_id": 72701900011,
+        "final_ordinal": 255,
+        "final_parents": [
+          9223762930418319553
+        ],
+        "ancestry_ids": [
+          72701900011,
+          9223762930418319553,
+          724010035
+        ],
+        "missing": []
+      },
+      {
+        "row": 12,
+        "internal_id": 9223762934713286849,
+        "internal_ordinal": 1,
+        "internal_parents": [
+          724010038
+        ],
+        "final_id": 72701900012,
+        "final_ordinal": 255,
+        "final_parents": [
+          9223762934713286849
+        ],
+        "ancestry_ids": [
+          72701900012,
+          9223762934713286849,
+          724010038
+        ],
+        "missing": []
+      },
+      {
+        "row": 13,
+        "internal_id": 9223762939008254145,
+        "internal_ordinal": 1,
+        "internal_parents": [
+          724010041
+        ],
+        "final_id": 72701900013,
+        "final_ordinal": 255,
+        "final_parents": [
+          9223762939008254145
+        ],
+        "ancestry_ids": [
+          72701900013,
+          9223762939008254145,
+          724010041
+        ],
+        "missing": []
+      },
+      {
+        "row": 14,
+        "internal_id": 9223762943303221441,
+        "internal_ordinal": 1,
+        "internal_parents": [
+          724010044
+        ],
+        "final_id": 72701900014,
+        "final_ordinal": 255,
+        "final_parents": [
+          9223762943303221441
+        ],
+        "ancestry_ids": [
+          72701900014,
+          9223762943303221441,
+          724010044
+        ],
+        "missing": []
+      },
+      {
+        "row": 15,
+        "internal_id": 9223762947598188737,
+        "internal_ordinal": 1,
+        "internal_parents": [
+          724010047
+        ],
+        "final_id": 72701900015,
+        "final_ordinal": 255,
+        "final_parents": [
+          9223762947598188737
+        ],
+        "ancestry_ids": [
+          72701900015,
+          9223762947598188737,
+          724010047
+        ],
+        "missing": []
+      }
+    ],
+    "latest_ids": [
+      72701900000,
+      72701900001,
+      72701900002,
+      72701900003,
+      72701900004,
+      72701900005,
+      72701900006,
+      72701900007,
+      72701900008,
+      72701900009,
+      72701900010,
+      72701900011,
+      72701900012,
+      72701900013,
+      72701900014,
+      72701900015
+    ],
+    "committed_event_count_per_row": [
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2
+    ]
+  },
+  "mixed": {
+    "tick_unchanged": true,
+    "trace": {
+      "tick": 12,
+      "enabled": true,
+      "executed_microsteps": 1,
+      "initial_selected_event_ids": [
+        724010002,
+        724010005,
+        724010008,
+        724010011,
+        724010014,
+        724010017,
+        724010020,
+        724010023,
+        724010026,
+        724010029,
+        724010032,
+        724010035,
+        724010038,
+        724010041,
+        724010044,
+        724010047
+      ],
+      "requested_rows_by_step": [
+        8
+      ],
+      "executed_rows_by_step": [
+        8
+      ],
+      "extra_activation_row_count": 8,
+      "selected_rows_by_step": [
+        8
+      ],
+      "selected_event_ids_by_step": [
+        [
+          724010001,
+          724010007,
+          724010013,
+          724010019,
+          724010025,
+          724010031,
+          724010037,
+          724010043
+        ]
+      ],
+      "internal_thought_event_ids_by_step": [
+        [
+          9223762883173679297,
+          9223762891763613889,
+          9223762900353548481,
+          9223762908943483073,
+          9223762917533417665,
+          9223762926123352257,
+          9223762934713286849,
+          9223762943303221441
+        ]
+      ],
+      "internal_eligibility_write_steps": 0,
+      "internal_feedback_plasticity_steps": 0,
+      "stopped_no_request": false,
+      "budget_exhausted": false,
+      "wall_seconds": 0.06840948200078856
+    },
+    "rows": [
+      {
+        "row": 0,
+        "internal_id": 9223762883173679297,
+        "internal_ordinal": 1,
+        "internal_parents": [
+          724010002
+        ],
+        "final_id": 72801900000,
+        "final_ordinal": 255,
+        "final_parents": [
+          9223762883173679297,
+          724010001
+        ],
+        "ancestry_ids": [
+          72801900000,
+          724010001,
+          9223762883173679297,
+          724010002
+        ],
+        "missing": []
+      },
+      {
+        "row": 1,
+        "internal_id": 0,
+        "internal_ordinal": -1,
+        "internal_parents": [],
+        "final_id": 72801900001,
+        "final_ordinal": 255,
+        "final_parents": [
+          724010005
+        ],
+        "ancestry_ids": [
+          72801900001,
+          724010005
+        ],
+        "missing": []
+      },
+      {
+        "row": 2,
+        "internal_id": 9223762891763613889,
+        "internal_ordinal": 1,
+        "internal_parents": [
+          724010008
+        ],
+        "final_id": 72801900002,
+        "final_ordinal": 255,
+        "final_parents": [
+          9223762891763613889,
+          724010007
+        ],
+        "ancestry_ids": [
+          72801900002,
+          724010007,
+          9223762891763613889,
+          724010008
+        ],
+        "missing": []
+      },
+      {
+        "row": 3,
+        "internal_id": 0,
+        "internal_ordinal": -1,
+        "internal_parents": [],
+        "final_id": 72801900003,
+        "final_ordinal": 255,
+        "final_parents": [
+          724010011
+        ],
+        "ancestry_ids": [
+          72801900003,
+          724010011
+        ],
+        "missing": []
+      },
+      {
+        "row": 4,
+        "internal_id": 9223762900353548481,
+        "internal_ordinal": 1,
+        "internal_parents": [
+          724010014
+        ],
+        "final_id": 72801900004,
+        "final_ordinal": 255,
+        "final_parents": [
+          9223762900353548481,
+          724010013
+        ],
+        "ancestry_ids": [
+          72801900004,
+          724010013,
+          9223762900353548481,
+          724010014
+        ],
+        "missing": []
+      },
+      {
+        "row": 5,
+        "internal_id": 0,
+        "internal_ordinal": -1,
+        "internal_parents": [],
+        "final_id": 72801900005,
+        "final_ordinal": 255,
+        "final_parents": [
+          724010017
+        ],
+        "ancestry_ids": [
+          72801900005,
+          724010017
+        ],
+        "missing": []
+      },
+      {
+        "row": 6,
+        "internal_id": 9223762908943483073,
+        "internal_ordinal": 1,
+        "internal_parents": [
+          724010020
+        ],
+        "final_id": 72801900006,
+        "final_ordinal": 255,
+        "final_parents": [
+          9223762908943483073,
+          724010019
+        ],
+        "ancestry_ids": [
+          72801900006,
+          724010019,
+          9223762908943483073,
+          724010020
+        ],
+        "missing": []
+      },
+      {
+        "row": 7,
+        "internal_id": 0,
+        "internal_ordinal": -1,
+        "internal_parents": [],
+        "final_id": 72801900007,
+        "final_ordinal": 255,
+        "final_parents": [
+          724010023
+        ],
+        "ancestry_ids": [
+          72801900007,
+          724010023
+        ],
+        "missing": []
+      },
+      {
+        "row": 8,
+        "internal_id": 9223762917533417665,
+        "internal_ordinal": 1,
+        "internal_parents": [
+          724010026
+        ],
+        "final_id": 72801900008,
+        "final_ordinal": 255,
+        "final_parents": [
+          9223762917533417665,
+          724010025
+        ],
+        "ancestry_ids": [
+          72801900008,
+          724010025,
+          9223762917533417665,
+          724010026
+        ],
+        "missing": []
+      },
+      {
+        "row": 9,
+        "internal_id": 0,
+        "internal_ordinal": -1,
+        "internal_parents": [],
+        "final_id": 72801900009,
+        "final_ordinal": 255,
+        "final_parents": [
+          724010029
+        ],
+        "ancestry_ids": [
+          72801900009,
+          724010029
+        ],
+        "missing": []
+      },
+      {
+        "row": 10,
+        "internal_id": 9223762926123352257,
+        "internal_ordinal": 1,
+        "internal_parents": [
+          724010032
+        ],
+        "final_id": 72801900010,
+        "final_ordinal": 255,
+        "final_parents": [
+          9223762926123352257,
+          724010031
+        ],
+        "ancestry_ids": [
+          72801900010,
+          724010031,
+          9223762926123352257,
+          724010032
+        ],
+        "missing": []
+      },
+      {
+        "row": 11,
+        "internal_id": 0,
+        "internal_ordinal": -1,
+        "internal_parents": [],
+        "final_id": 72801900011,
+        "final_ordinal": 255,
+        "final_parents": [
+          724010035
+        ],
+        "ancestry_ids": [
+          72801900011,
+          724010035
+        ],
+        "missing": []
+      },
+      {
+        "row": 12,
+        "internal_id": 9223762934713286849,
+        "internal_ordinal": 1,
+        "internal_parents": [
+          724010038
+        ],
+        "final_id": 72801900012,
+        "final_ordinal": 255,
+        "final_parents": [
+          9223762934713286849,
+          724010037
+        ],
+        "ancestry_ids": [
+          72801900012,
+          724010037,
+          9223762934713286849,
+          724010038
+        ],
+        "missing": []
+      },
+      {
+        "row": 13,
+        "internal_id": 0,
+        "internal_ordinal": -1,
+        "internal_parents": [],
+        "final_id": 72801900013,
+        "final_ordinal": 255,
+        "final_parents": [
+          724010041
+        ],
+        "ancestry_ids": [
+          72801900013,
+          724010041
+        ],
+        "missing": []
+      },
+      {
+        "row": 14,
+        "internal_id": 9223762943303221441,
+        "internal_ordinal": 1,
+        "internal_parents": [
+          724010044
+        ],
+        "final_id": 72801900014,
+        "final_ordinal": 255,
+        "final_parents": [
+          9223762943303221441,
+          724010043
+        ],
+        "ancestry_ids": [
+          72801900014,
+          724010043,
+          9223762943303221441,
+          724010044
+        ],
+        "missing": []
+      },
+      {
+        "row": 15,
+        "internal_id": 0,
+        "internal_ordinal": -1,
+        "internal_parents": [],
+        "final_id": 72801900015,
+        "final_ordinal": 255,
+        "final_parents": [
+          724010047
+        ],
+        "ancestry_ids": [
+          72801900015,
+          724010047
+        ],
+        "missing": []
+      }
+    ],
+    "latest_ids": [
+      72801900000,
+      72801900001,
+      72801900002,
+      72801900003,
+      72801900004,
+      72801900005,
+      72801900006,
+      72801900007,
+      72801900008,
+      72801900009,
+      72801900010,
+      72801900011,
+      72801900012,
+      72801900013,
+      72801900014,
+      72801900015
+    ],
+    "committed_event_count_per_row": [
+      2,
+      1,
+      2,
+      1,
+      2,
+      1,
+      2,
+      1,
+      2,
+      1,
+      2,
+      1,
+      2,
+      1,
+      2,
+      1
+    ]
+  },
+  "assessment": {
+    "gates": {
+      "intact_ordered_chain_exact": true,
+      "solver_ordered_chain_exact": true,
+      "branch_provenance_does_not_change_structure": true,
+      "same_world_tick": true,
+      "latest_next_tick_is_final": true,
+      "persistence_cut_has_no_internal_events": true,
+      "selector_only_does_not_fabricate_target_parent": true,
+      "mixed_only_requesting_rows_materialize": true,
+      "mixed_committed_event_counts_exact": true,
+      "internal_learning_writes_zero": true
+    },
+    "supported": true,
+    "status": "SUPPORTED"
+  },
+  "record_sha256": "39534f88344dcb3bf1a5603cec0d78d7390f28ac2aa88fa339d49ff7e439fde1"
+}

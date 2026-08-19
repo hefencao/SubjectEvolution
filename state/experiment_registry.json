@@ -1869,7 +1869,7 @@
     },
     {
       "id": "PRED-IT0",
-      "status": "PREREGISTERED",
+      "status": "COMPLETE_DEVELOPMENT_SUPPORTED_COMPATIBILITY_CORRECTED",
       "evidence_class": "DEVELOPMENT",
       "source_doc": "docs/迭代/v0.193_PRED_IT0_微步中间ThoughtEvent持久化归因.md",
       "purpose": "Qualify same-arena persistence and ordered causal ancestry for intermediate bounded microstep activations without synthetic ObjectiveEvents or a second memory owner.",
@@ -1921,7 +1921,9 @@
         "EVID-PRED-IT0-TARGET-FREEZE",
         "EVID-PRED-IT0-722-SUPERSEDED-COMPATIBILITY",
         "EVID-PRED-IT0-723-COMPAT-DIAGNOSTIC",
-        "EVID-PRED-IT0-TARGET-FREEZE-V2"
+        "EVID-PRED-IT0-TARGET-FREEZE-V2",
+        "EVID-PRED-IT0-DEVELOPMENT-V2",
+        "EVID-PRED-IT0-INDEPENDENT-ASSESSMENT-V2"
       ],
       "stop_first_enforced": true,
       "formal_evidence": false,
@@ -1931,7 +1933,7 @@
       "target_path": "studies/d1z_subject_vm_prediction_intermediate_thought_event_pit0_v1/target.json",
       "target_identity": "c6b87b9f1e5bbdcc90176c24124f19aec95642b2ea812f5a4dca96a1f0f595f2",
       "preregistration_source": "e4e3a4b835eff6df545a2ecc68e867fae5108966",
-      "result_summary": "72201..72204 supported all IT0 scientific gates but are superseded post-freeze because full-project TA-01 frozen-source integrity failed. The compatibility correction restores v1 observer bytes and moves ordinal-aware current ancestry to v2; 723xx is diagnostic-only before new 724xx preregistration.",
+      "result_summary": "Authoritative fresh 72401..72404 4/4 supported; independent raw-only 4/4 all-gates. 64/64 intact rows persist ordered same-tick internal ancestry; selector-only fabricated target parents 0/64; MR0 stopped rows internal events 0/32. TA-01 historical v1 observer target remains byte-exact verified. 722xx retained superseded.",
       "superseded_target": {
         "target_identity": "51c70cb6de6e55168c7f03f3db57e4bcafdb113bc885b47d69abcf56196b7590",
         "target_path": "studies/d1z_subject_vm_prediction_intermediate_thought_event_pit0_v1/superseded_722/target.json",
