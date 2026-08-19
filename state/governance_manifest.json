@@ -30,13 +30,11 @@
   "active_task": {
     "id": "PRED-MS0",
     "type": "DEVELOPMENT_COMPONENT",
-    "status": "DIAGNOSTIC_SUPPORTED_PREREG_SOURCE_READY",
-    "purpose": "PRED-MS0 direct bounded scheduler implementation is diagnostic-supported on 71701..71704 (diagnostic-only, 12/12 gates each). Freeze prereg source next; no 718xx formal seed may run before canonical target freeze."
+    "status": "PREREGISTERED_NOT_RUN",
+    "purpose": "PRED-MS0 canonical target a2b4f3328bf4 frozen from authoritative prereg source 420ca62886cf; fresh 71801..71804 are the only authorized development seeds. 717xx remains diagnostic-only."
   },
   "active_experiment_id": "PRED-MS0",
-  "next_experiment_ids": [
-    "PRED-MS0"
-  ],
+  "next_experiment_ids": [],
   "hard_blocks": [
     "TOPO-T0"
   ],
