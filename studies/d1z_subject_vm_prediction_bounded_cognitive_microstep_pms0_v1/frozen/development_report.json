@@ -1,0 +1,21 @@
+{
+  "schema": "se-subject-vm-pred-ms0-development-report-v1",
+  "stage": "PRED-MS0",
+  "target_sha256": "a2b4f3328bf44b89102cc90ec65c9879e1997c366b29bc342c91f83349a3fa0e",
+  "source_count": 4,
+  "supported_source_count": 4,
+  "all_supported": true,
+  "statuses": {
+    "71801": "SUPPORTED",
+    "71802": "SUPPORTED",
+    "71803": "SUPPORTED",
+    "71804": "SUPPORTED"
+  },
+  "record_sha256": {
+    "71801": "229d9d0b6a7c3b849bdc0e586fada416f149a5374814e4c3ec495f5007600bc5",
+    "71802": "97a2973f97e1ed2fa97919985771f5fcba75c9986f8265e579613d34db29db4e",
+    "71803": "5e945efbe9ceaf567c1acaaa4a36e2255159ef9326ea2f1b31219374f437c4c9",
+    "71804": "b24e222a09f6e635affab788c259837d8958c2c9637fde54b208c6a93c89e321"
+  },
+  "claim_boundary": "bounded default-off same-world-tick scheduler over existing Shared Recall + Subject Graph owners with no world mutation or repeated learning writes; not open-ended cognition, autonomous depth, planning or value"
+}

@@ -1,0 +1,60 @@
+{
+  "schema": "se-subject-vm-pred-ms0-bounded-cognitive-microstep-audit-v1",
+  "target_sha256": "a2b4f3328bf44b89102cc90ec65c9879e1997c366b29bc342c91f83349a3fa0e",
+  "source_count": 4,
+  "row_count": 64,
+  "all_supported": true,
+  "all_12_gates": true,
+  "intact_activation_delta_per_source": [
+    2,
+    2,
+    2,
+    2
+  ],
+  "disabled_activation_delta_per_source": [
+    1,
+    1,
+    1,
+    1
+  ],
+  "intact_selected_event_delta_per_source": [
+    32,
+    32,
+    32,
+    32
+  ],
+  "disabled_selected_event_delta_per_source": [
+    16,
+    16,
+    16,
+    16
+  ],
+  "intact_executed_microsteps_per_source": [
+    1,
+    1,
+    1,
+    1
+  ],
+  "internal_eligibility_write_steps_total": 0,
+  "internal_feedback_plasticity_steps_total": 0,
+  "budget_exhausted_sources": 4,
+  "qc0_fallback_ready_sources": 4,
+  "wall_seconds_observational": {
+    "intact": [
+      0.07410472100036714,
+      0.07997414700002992,
+      0.09582673200020508,
+      0.06687726800009841
+    ],
+    "disabled": [
+      0.038510307999786164,
+      0.032587812000201666,
+      0.04097444499984704,
+      0.04346227899986843
+    ],
+    "intact_mean": 0.07919571700017514,
+    "disabled_mean": 0.038883710999925825,
+    "note": "Observational only; formal panel uses --max-workers 4 and wall time is affected by thread/process contention. Not a support threshold."
+  },
+  "claim_boundary": "Bounded default-off same-world-tick scheduler over existing Shared Recall + Subject Graph owners; one extra internal activation is directly accounted, internal learning writes remain zero, budget exhaustion stays QC0-compatible. No open-ended cognition/planning/value claim."
+}

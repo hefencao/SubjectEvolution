@@ -30,8 +30,8 @@
   "active_task": {
     "id": "PRED-MS0",
     "type": "DEVELOPMENT_COMPONENT",
-    "status": "PREREGISTERED_NOT_RUN",
-    "purpose": "PRED-MS0 canonical target a2b4f3328bf4 frozen from authoritative prereg source 420ca62886cf; fresh 71801..71804 are the only authorized development seeds. 717xx remains diagnostic-only."
+    "status": "COMPLETE_DEVELOPMENT_SUPPORTED",
+    "purpose": "PRED-MS0 closes only the bounded same-world-tick scheduling route over existing Shared Recall + Subject Graph. Next work is state-first review of usage/training, intermediate ThoughtEvent attribution/persistence, and cognitive-cost semantics; no follow-on experiment is pre-authorized."
   },
   "active_experiment_id": "PRED-MS0",
   "next_experiment_ids": [],

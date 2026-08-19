@@ -444,15 +444,17 @@
     },
     {
       "id": "CAP-PRED-MS0-BOUNDED-COGNITIVE-MICROSTEP",
-      "status": "PREREGISTERED_NOT_RUN",
+      "status": "DEVELOPMENT_SUPPORTED_BOUNDED_SAME_TICK_CYCLE",
       "owner": "Existing QE0 emitted request + LRQ0 Shared Recall + fixed-topology Subject Graph activation; new default-off bounded scheduler only",
       "evidence_ids": [
         "EVID-PRED-MS0-OWNER-AUDIT",
         "EVID-PRED-MS0-IMPLEMENTATION",
-        "EVID-PRED-MS0-TARGET-FREEZE"
+        "EVID-PRED-MS0-TARGET-FREEZE",
+        "EVID-PRED-MS0-DEVELOPMENT",
+        "EVID-PRED-MS0-INDEPENDENT-ASSESSMENT"
       ],
-      "supports": "candidate bounded same-world-tick consume->recall->activate cycles with explicit budget and no repeated learning writes",
-      "does_not_support": "open-ended reasoning, learned stopping/depth, persistent intermediate ThoughtEvents, planner/Q/value/world-model/topology"
+      "supports": "bounded default-off same-world-tick Shared Recall->Subject Graph cycles; event-driven early stop; zero repeated learning writes; bounded QC0 fallback after budget exhaustion",
+      "does_not_support": "open-ended cognition, autonomous learned depth/stop, persistent intermediate ThoughtEvent memory, planner/Q/value/world-model/topology, or natural-task policy superiority"
     }
   ]
 }
