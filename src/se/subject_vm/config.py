@@ -74,6 +74,8 @@ SUBJECT_VM_RECALL_REQUEST_CARRY_NEXT_ACTIVATION_SCHEMA = (
 )
 SUBJECT_VM_COGNITIVE_MICROSTEP_DISABLED_SCHEMA = "disabled"
 SUBJECT_VM_COGNITIVE_MICROSTEP_SCHEMA = "bounded-shared-recall-subject-graph-cycle-v1"
+SUBJECT_VM_INTERMEDIATE_THOUGHT_EVENT_DISABLED_SCHEMA = "disabled"
+SUBJECT_VM_INTERMEDIATE_THOUGHT_EVENT_SCHEMA = "ordered-same-tick-thought-event-v1"
 SUBJECT_VM_RECALL_STRUCTURE_EVOLUTION_DISABLED_SCHEMA = "disabled"
 SUBJECT_VM_RECALL_STRUCTURE_EVOLUTION_SCHEMA = "bounded-heritable-recall-structure-v1"
 SUBJECT_VM_RECALL_STRUCTURE_COST_DISABLED_SCHEMA = "disabled"
@@ -487,6 +489,8 @@ class SubjectVMCognitiveMicrostepConfig:
     enabled: bool = False
     max_microsteps: int = 0
     exclude_previous_recalled_event: bool = False
+    intermediate_thought_event_schema: str = SUBJECT_VM_INTERMEDIATE_THOUGHT_EVENT_DISABLED_SCHEMA
+    persist_intermediate_thought_events: bool = False
 
 
 @dataclass(frozen=True)
@@ -1467,7 +1471,7 @@ def _load_cognitive_microstep_config(raw: Any) -> SubjectVMCognitiveMicrostepCon
         return SubjectVMCognitiveMicrostepConfig()
     if not isinstance(raw, Mapping):
         raise ValueError("subject_vm.thought_event.recall.cognitive_microstep must be an object")
-    allowed = {"schema", "enabled", "max_microsteps", "exclude_previous_recalled_event"}
+    allowed = {"schema", "enabled", "max_microsteps", "exclude_previous_recalled_event", "intermediate_thought_event_schema", "persist_intermediate_thought_events"}
     unknown = sorted(set(raw) - allowed)
     if unknown:
         raise ValueError(f"unknown subject_vm.thought_event.recall.cognitive_microstep fields: {unknown}")
@@ -1476,6 +1480,8 @@ def _load_cognitive_microstep_config(raw: Any) -> SubjectVMCognitiveMicrostepCon
         enabled=bool(raw.get("enabled", False)),
         max_microsteps=int(raw.get("max_microsteps", 0)),
         exclude_previous_recalled_event=bool(raw.get("exclude_previous_recalled_event", False)),
+        intermediate_thought_event_schema=str(raw.get("intermediate_thought_event_schema", SUBJECT_VM_INTERMEDIATE_THOUGHT_EVENT_DISABLED_SCHEMA)),
+        persist_intermediate_thought_events=bool(raw.get("persist_intermediate_thought_events", False)),
     )
 
 
@@ -2308,7 +2314,7 @@ def _validate_disabled_cognitive_microstep(cfg: SubjectVMCognitiveMicrostepConfi
 
 
 def _validate_cognitive_microstep(
-    cfg: SubjectVMCognitiveMicrostepConfig, *, recall: SubjectVMThoughtEventRecallConfig
+    cfg: SubjectVMCognitiveMicrostepConfig, *, recall: SubjectVMThoughtEventRecallConfig, thought_event: SubjectVMThoughtEventConfig
 ) -> None:
     if cfg.schema != SUBJECT_VM_COGNITIVE_MICROSTEP_SCHEMA or not cfg.enabled:
         raise ValueError("enabled subject_vm cognitive microstep requires approved bounded schema")
@@ -2320,6 +2326,15 @@ def _validate_cognitive_microstep(
         raise ValueError("cognitive microstep max_microsteps must be in [1, 4]")
     if not bool(cfg.exclude_previous_recalled_event):
         raise ValueError("cognitive microstep requires previous-recalled-event exclusion")
+    if bool(cfg.persist_intermediate_thought_events):
+        if cfg.intermediate_thought_event_schema != SUBJECT_VM_INTERMEDIATE_THOUGHT_EVENT_SCHEMA:
+            raise ValueError("intermediate microstep ThoughtEvent persistence requires approved ordered schema")
+        if int(thought_event.max_parent_count) < 2:
+            raise ValueError("intermediate microstep ThoughtEvent persistence requires max_parent_count >= 2")
+        if int(thought_event.capacity_per_subject) < int(cfg.max_microsteps) + 2:
+            raise ValueError("intermediate microstep ThoughtEvent persistence requires capacity for bounded internal chain")
+    elif cfg.intermediate_thought_event_schema != SUBJECT_VM_INTERMEDIATE_THOUGHT_EVENT_DISABLED_SCHEMA:
+        raise ValueError("disabled intermediate microstep ThoughtEvent persistence requires disabled schema")
 
 
 def _validate_thought_event_recall(
@@ -2377,7 +2392,7 @@ def _validate_thought_event_recall(
     else:
         _validate_disabled_recall_request_carry(cfg.request_carry)
     if cfg.cognitive_microstep.enabled:
-        _validate_cognitive_microstep(cfg.cognitive_microstep, recall=cfg)
+        _validate_cognitive_microstep(cfg.cognitive_microstep, recall=cfg, thought_event=thought_event)
     else:
         _validate_disabled_cognitive_microstep(cfg.cognitive_microstep)
     if thought_event.max_parent_count < 1:
@@ -3589,6 +3604,8 @@ def _disabled_cognitive_microstep_payload(value: Any) -> bool:
         and value.get("enabled") is False
         and int(value.get("max_microsteps", 0)) == 0
         and value.get("exclude_previous_recalled_event") is False
+        and value.get("intermediate_thought_event_schema", SUBJECT_VM_INTERMEDIATE_THOUGHT_EVENT_DISABLED_SCHEMA) == SUBJECT_VM_INTERMEDIATE_THOUGHT_EVENT_DISABLED_SCHEMA
+        and value.get("persist_intermediate_thought_events") is False
     )
 
 
@@ -4180,6 +4197,8 @@ __all__ = [
     "SUBJECT_VM_RECALL_REQUEST_CARRY_NEXT_ACTIVATION_SCHEMA",
     "SUBJECT_VM_COGNITIVE_MICROSTEP_DISABLED_SCHEMA",
     "SUBJECT_VM_COGNITIVE_MICROSTEP_SCHEMA",
+    "SUBJECT_VM_INTERMEDIATE_THOUGHT_EVENT_DISABLED_SCHEMA",
+    "SUBJECT_VM_INTERMEDIATE_THOUGHT_EVENT_SCHEMA",
     "SUBJECT_VM_RECALL_STRUCTURE_EVOLUTION_DISABLED_SCHEMA",
     "SUBJECT_VM_RECALL_STRUCTURE_EVOLUTION_SCHEMA",
     "SUBJECT_VM_RECALL_STRUCTURE_COST_DISABLED_SCHEMA",

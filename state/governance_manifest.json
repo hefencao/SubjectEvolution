@@ -26,15 +26,17 @@
     "state/decision_ledger.json",
     "state/evidence_ledger.json"
   ],
-  "active_research_line": "PRED-MR0-ROW-SELECTIVE-MICROSTEP",
+  "active_research_line": "PRED-IT0-INTERMEDIATE-THOUGHT-EVENT-PERSISTENCE",
   "active_task": {
-    "id": "PRED-MR0",
+    "id": "PRED-IT0",
     "type": "DEVELOPMENT_COMPONENT",
-    "status": "COMPLETE_DEVELOPMENT_SUPPORTED",
-    "purpose": "PRED-MR0 closes only row-selective bounded microstep execution/cost semantics. Next state-first work returns to intermediate microstep ThoughtEvent persistence/attribution; no follow-on experiment is pre-authorized."
+    "status": "DESIGN_IMPLEMENTED_NOT_RUN",
+    "purpose": "Restore intermediate bounded-microstep ThoughtEvent persistence/causal DAG in the existing arena using same-tick cognition ordinals and actual causal ingress only; no new memory or ObjectiveEvent owner."
   },
-  "active_experiment_id": "PRED-MR0",
-  "next_experiment_ids": [],
+  "active_experiment_id": "PRED-IT0",
+  "next_experiment_ids": [
+    "PRED-IT0"
+  ],
   "hard_blocks": [
     "TOPO-T0"
   ],

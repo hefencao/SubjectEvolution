@@ -1698,6 +1698,70 @@
           "next_experiment_ids": []
         }
       ]
+    },
+    {
+      "issue_id": "ISSUE-PRED-IT0",
+      "status": "ACTIVE_IMPLEMENTATION_REVIEW",
+      "question": "Can existing ThoughtEvent ownership preserve the causal token/lineage of bounded internal microsteps without a second memory or synthetic physical event?",
+      "competing_explanations": [
+        {
+          "id": "HYP-PREDIT0-A-EXPOSURE",
+          "class": "A_signal_exposure_insufficient",
+          "status": "OPEN_NOT_TESTED",
+          "statement": "Natural tasks may not expose attribution-sensitive multi-hop internal events often enough; IT0 first qualifies representation mechanics.",
+          "evidence_ids": [
+            "EVID-PRED-IT0-OWNER-AUDIT"
+          ],
+          "next_experiment_ids": [
+            "PRED-IT0"
+          ]
+        },
+        {
+          "id": "HYP-PREDIT0-B-OWNER",
+          "class": "B_owner_missing",
+          "status": "ACTIVE_EXISTING_OWNER_WIRING_GAP",
+          "statement": "MR0 discards intermediate pending token/lineage even though the existing ThoughtEvent arena can own it; same-tick ordering and commit wiring are missing.",
+          "evidence_ids": [
+            "EVID-PRED-IT0-OWNER-AUDIT",
+            "EVID-PRED-IT0-IMPLEMENTATION"
+          ],
+          "next_experiment_ids": [
+            "PRED-IT0"
+          ]
+        },
+        {
+          "id": "HYP-PREDIT0-C-VALUE",
+          "class": "C_value_system_absent",
+          "status": "OPEN_NOT_RELEVANT_TO_PERSISTENCE_MECHANISM",
+          "statement": "Persistence is value-neutral and does not establish useful goal/value attribution.",
+          "evidence_ids": [
+            "EVID-PRED-IT0-OWNER-AUDIT"
+          ],
+          "next_experiment_ids": []
+        },
+        {
+          "id": "HYP-PREDIT0-D-SELECTION",
+          "class": "D_selection_pressure_insufficient",
+          "status": "OPEN_NOT_TESTED",
+          "statement": "IT0 does not test whether selection/training learns to use or attribute intermediate events.",
+          "evidence_ids": [
+            "EVID-PRED-IT0-OWNER-AUDIT"
+          ],
+          "next_experiment_ids": []
+        },
+        {
+          "id": "HYP-PREDIT0-E-IDENTIFIABILITY",
+          "class": "E_task_not_identifiable",
+          "status": "ACTIVE_PAIRED_DAG_CONTROLS_AVAILABLE",
+          "statement": "Same-tick ordinal, default-off, selector-only-vs-actual-ingress, and MR0 mixed-row controls can isolate persistence semantics from cognitive-depth effects.",
+          "evidence_ids": [
+            "EVID-PRED-IT0-IMPLEMENTATION"
+          ],
+          "next_experiment_ids": [
+            "PRED-IT0"
+          ]
+        }
+      ]
     }
   ],
   "mechanism_proposals": [
@@ -1895,6 +1959,20 @@
       "existing_mechanisms_inadequate_reason": "MS0 batch-global scheduler advances compute/retained state for nonrequesting subjects. Existing subset activation exists but was not wired into scheduler/pending metadata lifecycle.",
       "next_experiment_id": null,
       "note": "Fresh 72001..72004 support exact request-row scaling and stopped-row byte identity. Intermediate ThoughtEvent persistence remains separate next review."
+    },
+    {
+      "id": "MECH-PRED-IT0",
+      "status": "IMPLEMENTED_UNQUALIFIED",
+      "mechanism_kind": "persistence-route",
+      "statement": "Materialize only continuing microstep activation tokens into the existing ThoughtEvent arena with bounded same-tick cognition ordinals and deterministic internal IDs; link previous internal and actual causal ingress, then link final ordinary event to last internal node.",
+      "unexplained_observation_evidence_ids": [
+        "EVID-PRED-MS0-DEVELOPMENT",
+        "EVID-PRED-MR0-DEVELOPMENT",
+        "EVID-PRED-IT0-OWNER-AUDIT"
+      ],
+      "existing_mechanisms_inadequate_reason": "Existing arena can represent events but its tick-only parent order and scheduler discard truncate intermediate microstep ancestry.",
+      "next_experiment_id": "PRED-IT0",
+      "note": "No synthetic ObjectiveEvent or second memory owner; selector-only events are not causal parents."
     }
   ],
   "mechanism_admission_rule": {
