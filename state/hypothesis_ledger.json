@@ -1946,6 +1946,69 @@
           "next_experiment_ids": []
         }
       ]
+    },
+    {
+      "issue_id": "ISSUE-ATTR-LQ0",
+      "status": "DESIGN_IMPLEMENTED_NOT_RUN",
+      "question": "With CI0 paired physical control observer, does SG-44 early/late combined distributed attribution requalify under the original 7/8 source aggregation semantics?",
+      "competing_explanations": [
+        {
+          "id": "HYP-ATTRLQ0-A-EXPOSURE",
+          "class": "A_signal_exposure_insufficient",
+          "status": "FIXED_96_EPISODES_NOT_CALIBRATION_AXIS",
+          "statement": "Experience remains 96 episodes from prior root-cause work; LQ0 will not add more episodes after freeze.",
+          "evidence_ids": [
+            "EVID-ATTR-LQ0-DIAGNOSTIC"
+          ],
+          "next_experiment_ids": [
+            "ATTR-LQ0"
+          ]
+        },
+        {
+          "id": "HYP-ATTRLQ0-B-OWNER",
+          "class": "B_owner_missing",
+          "status": "CLOSED_EXISTING_OWNERS_SUFFICIENT",
+          "statement": "SG-44 distributed credit, ATTR-IE0 internal eligibility and CI0 paired observer provide all required owners; shared runtime unchanged.",
+          "evidence_ids": [
+            "EVID-ATTR-LQ0-OWNER-AUDIT"
+          ],
+          "next_experiment_ids": [
+            "ATTR-LQ0"
+          ]
+        },
+        {
+          "id": "HYP-ATTRLQ0-C-VALUE",
+          "class": "C_value_system_absent",
+          "status": "CONTROLLED_VALUE_SCAFFOLD_NOT_GENERAL_VALUE",
+          "statement": "Study retains inherited controlled-value scaffold only.",
+          "evidence_ids": [
+            "EVID-SG44-FORMAL"
+          ],
+          "next_experiment_ids": []
+        },
+        {
+          "id": "HYP-ATTRLQ0-D-SELECTION",
+          "class": "D_selection_pressure_insufficient",
+          "status": "NOT_TESTED_STUDY_ONLY",
+          "statement": "LQ0 is not an evolutionary selection experiment.",
+          "evidence_ids": [],
+          "next_experiment_ids": []
+        },
+        {
+          "id": "HYP-ATTRLQ0-E-IDENTIFIABILITY",
+          "class": "E_task_not_identifiable",
+          "status": "PAIRED_OBSERVER_CLOSED_SOURCE_ROBUSTNESS_PENDING",
+          "statement": "CI0 closes the independent-probe control observer failure; LQ0 now tests source-level robustness using SG-44-compatible 7/8 aggregation with unchanged cell floors.",
+          "evidence_ids": [
+            "EVID-ATTR-CI0-DEVELOPMENT",
+            "EVID-ATTR-LQ0-OWNER-AUDIT",
+            "EVID-ATTR-LQ0-DIAGNOSTIC"
+          ],
+          "next_experiment_ids": [
+            "ATTR-LQ0"
+          ]
+        }
+      ]
     }
   ],
   "mechanism_proposals": [

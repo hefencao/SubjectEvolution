@@ -1,6 +1,6 @@
 {
   "format_version": 1,
-  "active_experiment_id": "ATTR-CI0",
+  "active_experiment_id": "ATTR-LQ0",
   "next_experiment_ids": [],
   "experiments": [
     {
@@ -2204,6 +2204,85 @@
         73404
       ],
       "result_summary": "Fresh 73401..73404 4/4 supported; independent 4/4. 16/16 cut cells learned alignment exact zero, 384/384 paired Action/contained exact identity, paired effect exact zero; 16/16 intact cells combined>=0.25 and paired effect>0."
+    },
+    {
+      "id": "ATTR-LQ0",
+      "status": "DESIGN_IMPLEMENTED_NOT_RUN",
+      "evidence_class": "DEVELOPMENT",
+      "source_doc": "docs/迭代/v0.193_ATTR_LQ0_分层归因配对observer再资格化.md",
+      "purpose": "New preregistered layered-attribution qualification using CI0 paired physical controls while preserving LI0 frozen negative evidence.",
+      "stop_conditions": [
+        "Stop if shared runtime/attribution owner/value/Q/planner/memory/world changes are required.",
+        "Stop if paired observer hides nonzero learned-path leakage.",
+        "Stop if the 0.25 cell floor must be lowered or ordinary/internal same-sign gates are added.",
+        "Stop if fewer than 7/8 fresh sources qualify; no more experience/probe calibration."
+      ],
+      "support_conditions": [
+        "Each qualified source passes both recodings/worlds with combined>=0.25, positive paired causal effect and exact paired recall/value/write controls.",
+        "Combined early/late learned reweight and paired physical reweight are positive for both recodings.",
+        "Internal cut isolates internal learned credit while ordinary credit remains; subdepth sign observer-only.",
+        "At least 7/8 fresh 73601..73608 sources qualify and independent assessor reproduces."
+      ],
+      "protocol": {
+        "training_episodes": 96,
+        "paired_probe_draws": 24,
+        "max_microsteps": 1,
+        "worlds": [
+          "exposure-causal",
+          "defense-causal"
+        ],
+        "recodings": [
+          "rest-contained",
+          "signal-contained"
+        ],
+        "arms": [
+          "intact",
+          "causal-recall-cut",
+          "noncausal-recall-cut",
+          "internal-eligibility-cut",
+          "zero-value",
+          "plasticity-write-cut"
+        ],
+        "record_count_per_seed": 24,
+        "diagnostic_seed_family": "735xx",
+        "planned_fresh_formal_seeds": [
+          73601,
+          73602,
+          73603,
+          73604,
+          73605,
+          73606,
+          73607,
+          73608
+        ],
+        "required_supported_sources": 7,
+        "execution": "record-isolated subprocesses with explicit --max-workers"
+      },
+      "interpretation": "Combined early/late distributed attribution plus paired learned-path behavior is the capability readout; ordinary/internal signed effects are observer-only. LI0 remains frozen negative.",
+      "discriminates_explanations": [
+        "HYP-ATTRLQ0-A-EXPOSURE",
+        "HYP-ATTRLQ0-B-OWNER",
+        "HYP-ATTRLQ0-C-VALUE",
+        "HYP-ATTRLQ0-D-SELECTION",
+        "HYP-ATTRLQ0-E-IDENTIFIABILITY"
+      ],
+      "new_mechanism": false,
+      "existing_route_reused": "SG-38/SG-44 robbery + sampled-policy eligibility/delayed feedback + LI0 retained/internal paths + CI0 paired observer",
+      "resource_policy": {
+        "parallel_workers_required": true,
+        "required_worker_flags": [
+          "--max-workers"
+        ],
+        "record_process_isolation_required": true
+      },
+      "runbook": "studies/d1z_subject_vm_layered_attribution_qualification_alq0_v1/LOCAL_RUN_COMMANDS.md",
+      "evidence_ids": [
+        "EVID-ATTR-LQ0-OWNER-AUDIT",
+        "EVID-ATTR-LQ0-DIAGNOSTIC"
+      ],
+      "stop_first_enforced": true,
+      "formal_evidence": false,
+      "diagnostic_summary": "73501 diagnostic-only: 23/24 cell gates, only rest-contained/defense causal combined floor fails; paired controls healthy. 73502: 24/24 gates. No gate retuning; 7/8 source aggregation inherited from SG-44."
     }
   ]
 }

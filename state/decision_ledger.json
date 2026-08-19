@@ -1274,6 +1274,16 @@
         "EVID-ATTR-CI0-DEVELOPMENT",
         "EVID-ATTR-CI0-INDEPENDENT"
       ]
+    },
+    {
+      "id": "DEC-ATTR-LQ0-ADMISSION",
+      "status": "ACTIVE",
+      "decision": "Admit ATTR-LQ0 as a new layered-attribution requalification, not a post-hoc LI0 rewrite. Reuse CI0 paired observer, keep 0.25 cell floor, remove no existing control, keep subdepth signs observer-only, and inherit SG-44 source aggregation >=7/8. 735xx diagnostic-only; 736xx unauthorized before target freeze.",
+      "evidence_ids": [
+        "EVID-ATTR-CI0-DEVELOPMENT",
+        "EVID-ATTR-LQ0-OWNER-AUDIT",
+        "EVID-ATTR-LQ0-DIAGNOSTIC"
+      ]
     }
   ]
 }

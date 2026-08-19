@@ -26,14 +26,14 @@
     "state/decision_ledger.json",
     "state/evidence_ledger.json"
   ],
-  "active_research_line": "ATTR-CI0-PAIRED-CONTROL-OBSERVER",
+  "active_research_line": "ATTR-LQ0-LAYERED-QUALIFICATION",
   "active_task": {
-    "id": "ATTR-CI0",
+    "id": "ATTR-LQ0",
     "type": "DEVELOPMENT_STUDY",
-    "status": "COMPLETE_DEVELOPMENT_SUPPORTED",
-    "purpose": "ATTR-CI0 fresh 73401..73404 4/4 supported and independent 4/4: same-trained-state/same-keyed-tick paired learned-path observer gives exact-zero physical effect when learned attribution is exact zero, while intact learned paths have positive paired causal effect. ATTR-LI0 remains frozen negative; no successor pre-authorized."
+    "status": "DESIGN_IMPLEMENTED_NOT_RUN",
+    "purpose": "Requalify SG-44 early/late combined distributed attribution using ATTR-CI0 paired physical controls. LI0 remains frozen negative; 735xx diagnostic-only; 736xx unauthorized before target freeze."
   },
-  "active_experiment_id": "ATTR-CI0",
+  "active_experiment_id": "ATTR-LQ0",
   "next_experiment_ids": [],
   "hard_blocks": [
     "TOPO-T0"
