@@ -1517,6 +1517,27 @@
       ],
       "result": "Independent raw-only assessor recomputes all 13 frozen QC0 gates for 71601..71604 and reports 4/4 all-gates.",
       "claim_boundary": "Assessment of frozen QC0 transport/self-exclusion gates only."
+    },
+    {
+      "id": "EVID-PRED-MS0-OWNER-AUDIT",
+      "experiment_id": "PRED-MS0",
+      "class": "CONTRACT_AUDIT",
+      "artifacts": [
+        "docs/results/PRED_MS0_BOUNDED_COGNITIVE_MICROSTEP_OWNER_AUDIT.md",
+        "docs/迭代/v0.193_PRED_MS0_有界认知微步.md"
+      ],
+      "result": "Source audit finds only a same-world-tick scheduling gap: QE0 emits requests, LRQ0 consumes them, QC0 remains next-tick fallback. User authorizes direct low-cost bounded implementation rather than a separate timescale-sufficiency audit.",
+      "claim_boundary": "Admission only; no formal microstep result."
+    },
+    {
+      "id": "EVID-PRED-MS0-IMPLEMENTATION",
+      "experiment_id": "PRED-MS0",
+      "class": "IMPLEMENTATION_SMOKE",
+      "artifacts": [
+        "tests/test_subject_vm_pred_ms0_bounded_cognitive_microstep.py"
+      ],
+      "result": "Default-off scheduler consumes QE0 request in one same-tick internal activation, reaches frozen target, keeps Simulation tick unchanged, suppresses internal eligibility/plasticity writes, and composes with QC0 fallback after budget exhaustion.",
+      "claim_boundary": "Implementation/focused tests only; not formal evidence."
     }
   ]
 }

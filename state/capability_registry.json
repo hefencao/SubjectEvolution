@@ -441,6 +441,17 @@
       ],
       "supports": "default-off age-1 entity+subject-matched emitted-request carry into the next ordinary SubjectVM activation with just-committed source-event exclusion",
       "does_not_support": "frozen-world cognition, same-world-tick request consumption, cognitive microsteps, autonomous query learning, value/Q/planning or topology"
+    },
+    {
+      "id": "CAP-PRED-MS0-BOUNDED-COGNITIVE-MICROSTEP",
+      "status": "IMPLEMENTED_NOT_RUN_EXISTING_OWNER_SCHEDULER",
+      "owner": "Existing QE0 emitted request + LRQ0 Shared Recall + fixed-topology Subject Graph activation; new default-off bounded scheduler only",
+      "evidence_ids": [
+        "EVID-PRED-MS0-OWNER-AUDIT",
+        "EVID-PRED-MS0-IMPLEMENTATION"
+      ],
+      "supports": "candidate bounded same-world-tick consume->recall->activate cycles with explicit budget and no repeated learning writes",
+      "does_not_support": "open-ended reasoning, learned stopping/depth, persistent intermediate ThoughtEvents, planner/Q/value/world-model/topology"
     }
   ]
 }

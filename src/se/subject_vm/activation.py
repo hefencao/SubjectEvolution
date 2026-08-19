@@ -186,6 +186,7 @@ def execute_activation(
     feedback_event_ticks: np.ndarray | None = None,
     recalled_prediction_error_event_ids: np.ndarray | None = None,
     recalled_prediction_error_event_ticks: np.ndarray | None = None,
+    enable_learning_writes: bool = True,
 ) -> SubjectVMActivationResult:
     """Execute bounded activation and optional graph-defined token readout."""
     normalized_rows = storage._rows(rows)
@@ -292,47 +293,49 @@ def execute_activation(
     )
     lineage_by_row = temporary_write_lineage_by_row or {}
     storage.validate_internal()
-    eligibility_usage = advance_local_eligibility(
-        storage, rows=normalized_rows, tick=int(tick)
+    eligibility_usage = (
+        advance_local_eligibility(storage, rows=normalized_rows, tick=int(tick))
+        if enable_learning_writes
+        else None
     )
     prior_node_eligibility = (
         storage.node_eligibility_value[normalized_rows].copy()
-        if storage.cfg.feedback_plasticity.enabled
+        if enable_learning_writes and storage.cfg.feedback_plasticity.enabled
         else None
     )
     prior_node_eligibility_fast = (
         storage.node_eligibility_fast_value[normalized_rows].copy()
-        if storage.cfg.feedback_plasticity.enabled
+        if enable_learning_writes and storage.cfg.feedback_plasticity.enabled
         else None
     )
     prior_node_policy_eligibility = (
         storage.node_policy_eligibility_value[normalized_rows].copy()
-        if storage.cfg.feedback_plasticity.enabled
+        if enable_learning_writes and storage.cfg.feedback_plasticity.enabled
         else None
     )
     prior_node_policy_eligibility_fast = (
         storage.node_policy_eligibility_fast_value[normalized_rows].copy()
-        if storage.cfg.feedback_plasticity.enabled
+        if enable_learning_writes and storage.cfg.feedback_plasticity.enabled
         else None
     )
     prior_edge_policy_eligibility = (
         storage.edge_policy_eligibility_value[normalized_rows].copy()
-        if storage.cfg.feedback_plasticity.enabled
+        if enable_learning_writes and storage.cfg.feedback_plasticity.enabled
         else None
     )
     prior_edge_policy_eligibility_fast = (
         storage.edge_policy_eligibility_fast_value[normalized_rows].copy()
-        if storage.cfg.feedback_plasticity.enabled
+        if enable_learning_writes and storage.cfg.feedback_plasticity.enabled
         else None
     )
     prior_edge_eligibility = (
         storage.eligibility_value[normalized_rows].copy()
-        if storage.cfg.feedback_plasticity.enabled
+        if enable_learning_writes and storage.cfg.feedback_plasticity.enabled
         else None
     )
     prior_edge_eligibility_fast = (
         storage.eligibility_fast_value[normalized_rows].copy()
-        if storage.cfg.feedback_plasticity.enabled
+        if enable_learning_writes and storage.cfg.feedback_plasticity.enabled
         else None
     )
     target_candidates = (
@@ -563,7 +566,7 @@ def execute_activation(
                                     ),
                                 }
                             )
-                        if mark_edge_eligibility(
+                        if enable_learning_writes and mark_edge_eligibility(
                             storage,
                             row=row,
                             edge=edge,
@@ -642,7 +645,7 @@ def execute_activation(
                         }
                     )
                 executed_nodes += 1
-                if mark_node_eligibility(
+                if enable_learning_writes and mark_node_eligibility(
                     storage, row=row, node=node, local_activity=float(current[node])
                 ):
                     assert eligibility_usage is not None
@@ -734,7 +737,7 @@ def execute_activation(
             )
 
     feedback_plasticity = None
-    if storage.cfg.feedback_plasticity.enabled:
+    if enable_learning_writes and storage.cfg.feedback_plasticity.enabled:
         assert prior_node_eligibility is not None
         assert prior_edge_eligibility is not None
         feedback_plasticity = apply_distributed_feedback_plasticity(

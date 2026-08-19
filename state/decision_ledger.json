@@ -1055,6 +1055,17 @@
         "EVID-PRED-QC0-DEVELOPMENT",
         "EVID-PRED-QC0-INDEPENDENT-ASSESSMENT"
       ]
+    },
+    {
+      "id": "DEC-PRED-MS0-DIRECT-IMPLEMENTATION",
+      "status": "ACTIVE",
+      "decision": "Admit a minimal default-off bounded cognitive microstep scheduler now. User clarified that world change during unfinished thought is normal and NO_ACTION is not a prerequisite; implementation should be chosen by tick-scale usefulness versus implementation/compute cost. Because existing owners make the scheduler cheap, direct implementation is preferred over a more expensive cognitive-timescale sufficiency audit. Max depth is bounded and no planner/Q/new memory is admitted.",
+      "evidence_ids": [
+        "EVID-PRED-QE0-DEVELOPMENT",
+        "EVID-PRED-QC0-DEVELOPMENT",
+        "EVID-PRED-MS0-OWNER-AUDIT",
+        "EVID-PRED-MS0-IMPLEMENTATION"
+      ]
     }
   ]
 }

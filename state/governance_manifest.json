@@ -26,15 +26,17 @@
     "state/decision_ledger.json",
     "state/evidence_ledger.json"
   ],
-  "active_research_line": "PRED-QC0-CROSS-TICK-SHARED-RECALL-QUERY-CARRY",
+  "active_research_line": "PRED-MS0-BOUNDED-COGNITIVE-MICROSTEP",
   "active_task": {
-    "id": "PRED-QC0",
+    "id": "PRED-MS0",
     "type": "DEVELOPMENT_COMPONENT",
-    "status": "COMPLETE_DEVELOPMENT_SUPPORTED",
-    "purpose": "PRED-QC0 fresh 71601..71604 4/4 supports owner-safe one-world-tick QE0 request carry with mandatory source-event exclusion. Next-tick continuation is now a real alternative but source timing shows it is post-world and not frozen-world cognition; microstep remains unadmitted pending a concrete pre-action multi-hop necessity task."
+    "status": "DESIGN_IMPLEMENTED_NOT_RUN",
+    "purpose": "Directly qualify a low-cost bounded same-world-tick Shared Recall×Subject Graph cycle. User explicitly rejects a costly pre-audit as a prerequisite; world change during unfinished thought is normal, while microstep value is finer cognitive timescale versus implementation/compute cost."
   },
-  "active_experiment_id": "PRED-QC0",
-  "next_experiment_ids": [],
+  "active_experiment_id": "PRED-MS0",
+  "next_experiment_ids": [
+    "PRED-MS0"
+  ],
   "hard_blocks": [
     "TOPO-T0"
   ],
