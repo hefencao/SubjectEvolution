@@ -1811,6 +1811,16 @@
       ],
       "result": "72501..72504 diagnostic-only 4/4 supported with 9/9 gates each. Earlier ordinary credit is paired across arms; deeper internal eligibility and later deeper learned update occur only intact; internal feedback plasticity remains zero. No mechanism/parameter retuning.",
       "claim_boundary": "Diagnostic stability only; entire 725xx family excluded from development evidence."
+    },
+    {
+      "id": "EVID-ATTR-IE0-TARGET-FREEZE",
+      "experiment_id": "ATTR-IE0",
+      "class": "PREREGISTRATION_TARGET",
+      "artifacts": [
+        "studies/d1z_subject_vm_internal_cognitive_eligibility_attr_ie0_v1/target.json"
+      ],
+      "result": "Canonical target a8faa9a6c9c4f46523190eaf176171cf64436143d3501c2591b7d2e125b26d6b frozen from authoritative source 4188ca1cb8b779f95aaee2441f429f065cac2ef0; 12/12 source identity exact. Fresh 72601..72604 not yet executed; 725xx remains diagnostic-only.",
+      "claim_boundary": "Preregistration identity only; no formal development evidence yet."
     }
   ]
 }

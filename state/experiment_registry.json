@@ -1,9 +1,7 @@
 {
   "format_version": 1,
   "active_experiment_id": "ATTR-IE0",
-  "next_experiment_ids": [
-    "ATTR-IE0"
-  ],
+  "next_experiment_ids": [],
   "experiments": [
     {
       "id": "SG-55",
@@ -1960,7 +1958,7 @@
     },
     {
       "id": "ATTR-IE0",
-      "status": "PREREGISTRATION_SOURCE_READY_DIAGNOSTIC_ONLY",
+      "status": "PREREGISTERED",
       "evidence_class": "DEVELOPMENT",
       "source_doc": "docs/迭代/v0.193_ATTR_IE0_内部认知eligibility参与.md",
       "purpose": "Test whether deeper internal microstep activations can enter the already-qualified SG-38/SG-44 distributed local-eligibility -> delayed-feedback credit substrate without repeating feedback-plasticity learned writes.",
@@ -2007,7 +2005,8 @@
       "evidence_ids": [
         "EVID-ATTR-IE0-OWNER-AUDIT",
         "EVID-ATTR-IE0-IMPLEMENTATION",
-        "EVID-ATTR-IE0-DIAGNOSTIC"
+        "EVID-ATTR-IE0-DIAGNOSTIC",
+        "EVID-ATTR-IE0-TARGET-FREEZE"
       ],
       "stop_first_enforced": true,
       "formal_evidence": false,
@@ -2019,7 +2018,16 @@
       },
       "runbook": "studies/d1z_subject_vm_internal_cognitive_eligibility_attr_ie0_v1/LOCAL_RUN_COMMANDS.md",
       "diagnostic_seed_family": "725xx",
-      "diagnostic_summary": "72501..72504 diagnostic-only 4/4 supported, 9/9 gates each. No eligibility/feedback-plasticity parameters, depth targets, cut semantics or feedback timing were retuned. Fresh formal 72601..72604 remains unauthorized before target freeze."
+      "diagnostic_summary": "72501..72504 diagnostic-only 4/4 supported, 9/9 gates each. No eligibility/feedback-plasticity parameters, depth targets, cut semantics or feedback timing were retuned. Fresh formal 72601..72604 remains unauthorized before target freeze.",
+      "target_path": "studies/d1z_subject_vm_internal_cognitive_eligibility_attr_ie0_v1/target.json",
+      "target_identity": "a8faa9a6c9c4f46523190eaf176171cf64436143d3501c2591b7d2e125b26d6b",
+      "preregistration_source": "4188ca1cb8b779f95aaee2441f429f065cac2ef0",
+      "planned_fresh_formal_seeds": [
+        72601,
+        72602,
+        72603,
+        72604
+      ]
     }
   ]
 }
