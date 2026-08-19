@@ -1196,6 +1196,14 @@
       "evidence_ids": [
         "EVID-ATTR-IE0-DIAGNOSTIC"
       ]
+    },
+    {
+      "id": "DEC-ATTR-IE0-TARGET-FREEZE",
+      "status": "ACTIVE",
+      "decision": "Freeze ATTR-IE0 target a8faa9a6c9c4f46523190eaf176171cf64436143d3501c2591b7d2e125b26d6b from authoritative source 4188ca1cb8b779f95aaee2441f429f065cac2ef0. Formal development is restricted to fresh 72601..72604; 725xx remains diagnostic-only and target-bound source may not change.",
+      "evidence_ids": [
+        "EVID-ATTR-IE0-TARGET-FREEZE"
+      ]
     }
   ]
 }

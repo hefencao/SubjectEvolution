@@ -1762,7 +1762,7 @@
     },
     {
       "issue_id": "ISSUE-ATTR-IE0",
-      "status": "PREREGISTRATION_SOURCE_READY_DIAGNOSTIC_ONLY",
+      "status": "PREREGISTERED_NOT_RUN",
       "question": "After IT0 restores ordered internal ThoughtEvent DAG nodes, can deeper internal cognition participate in the existing distributed eligibility->delayed-feedback credit substrate, or is the remaining gap exposure, owner/wiring, value, selection/training pressure, or identifiability?",
       "competing_explanations": [
         {
@@ -1773,9 +1773,7 @@
           "evidence_ids": [
             "EVID-ATTR-IE0-OWNER-AUDIT"
           ],
-          "next_experiment_ids": [
-            "ATTR-IE0"
-          ]
+          "next_experiment_ids": []
         },
         {
           "id": "HYP-ATTRIE0-B-OWNER",
@@ -1786,9 +1784,7 @@
             "EVID-ATTR-IE0-OWNER-AUDIT",
             "EVID-ATTR-IE0-IMPLEMENTATION"
           ],
-          "next_experiment_ids": [
-            "ATTR-IE0"
-          ]
+          "next_experiment_ids": []
         },
         {
           "id": "HYP-ATTRIE0-C-VALUE",
@@ -1818,9 +1814,7 @@
           "evidence_ids": [
             "EVID-ATTR-IE0-IMPLEMENTATION"
           ],
-          "next_experiment_ids": [
-            "ATTR-IE0"
-          ]
+          "next_experiment_ids": []
         }
       ]
     }

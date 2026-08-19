@@ -1,0 +1,92 @@
+{
+  "schema": "se-subject-vm-attr-ie0-target-v1",
+  "stage": "ATTR-IE0",
+  "evidence_class": "DEVELOPMENT",
+  "development_seeds": [
+    72601,
+    72602,
+    72603,
+    72604
+  ],
+  "diagnostic_seed_family_excluded": "725xx",
+  "parameters": {
+    "subjects": 16,
+    "initial_tick": 10,
+    "feedback_tick": 11,
+    "earlier_edge": 0,
+    "deeper_edge": 1
+  },
+  "stop_conditions": [
+    "Stop if participation requires a new attribution network, event selector, reward/value/Q/planner, second memory, synthetic ObjectiveEvent, or topology owner.",
+    "Stop if internal eligibility marking cannot be separated from feedback-plasticity learned writes without changing legacy ordinary activation behavior.",
+    "Stop if internal feedback plasticity or learned parameter delta becomes nonzero before delayed feedback.",
+    "Stop if the internal-eligibility cut also removes the earlier ordinary eligibility contribution."
+  ],
+  "support_conditions": [
+    "Earlier ordinary eligibility is present and paired in intact/cut; deeper internal eligibility exists only intact.",
+    "Internal activation performs no feedback-plasticity/learned-parameter update.",
+    "One later delayed feedback update changes earlier edge in both arms and deeper edge only intact.",
+    "Independent raw-only assessor reproduces all frozen gates."
+  ],
+  "protocol": {
+    "subjects": 16,
+    "depth_targets": "edge0 earlier ordinary; edge1 deeper internal",
+    "internal_permissions": "eligibility on; feedback plasticity off",
+    "control": "internal eligibility cut only",
+    "feedback": "one later delayed feedback event; no selected-locus historical write"
+  },
+  "interpretation": "bounded deeper-internal participation in existing distributed eligibility credit substrate only",
+  "claim_boundary": "not arbitrary-depth correct attribution, learned microstep use, value/Q/planner, selected-locus production attribution, new memory or topology",
+  "formal_evidence": false,
+  "source_identity": [
+    {
+      "path": "src/se/subject_vm/activation.py",
+      "sha256": "ceef83f5570aed8415682a836ede2cf14762abd716bcf4b0434ddcd34d976188"
+    },
+    {
+      "path": "src/se/subject_vm/runtime.py",
+      "sha256": "18054f3813b62a549bc7317e9f58e61b87c5094f93806185d6ee6c581ae72440"
+    },
+    {
+      "path": "src/se/subject_vm/eligibility.py",
+      "sha256": "0248c7aa7140831aa85c64c75c46ec4721268dec9040d12f5fbf6da43016f5a9"
+    },
+    {
+      "path": "src/se/subject_vm/feedback_plasticity.py",
+      "sha256": "98440a67c389a7d2e89d5cba9a6dbb5bdbf4b30a86376e74b7359daf5ee476b6"
+    },
+    {
+      "path": "src/se/experiments/subject_vm_internal_cognitive_eligibility_attr_ie0.py",
+      "sha256": "a24c7901787c827c6dd853afaa8f1176144e7cf75171f4280481e729019c8c05"
+    },
+    {
+      "path": "tests/test_subject_vm_attr_ie0_internal_eligibility_participation.py",
+      "sha256": "d058f1203fd6390d5f91ebea6bd087c95aaea432cdd59656a600bf64ab59fbee"
+    },
+    {
+      "path": "tests/test_subject_vm_attr_ie0_internal_eligibility_experiment.py",
+      "sha256": "fb68cf90d28a7162afc426b8186378889f9090b6c3ba214575a7e6c8a65860db"
+    },
+    {
+      "path": "studies/d1z_subject_vm_internal_cognitive_eligibility_attr_ie0_v1/run_development.py",
+      "sha256": "499220a33b48331b81c646af765a06075deb33860f3707c437ab4af19dd8db6b"
+    },
+    {
+      "path": "studies/d1z_subject_vm_internal_cognitive_eligibility_attr_ie0_v1/independent_assessment.py",
+      "sha256": "ba4e15ea131e35cbc731e386b3e34c3ca0bf6a5ea1c1bd0b54d4e9df1540861f"
+    },
+    {
+      "path": "studies/d1z_subject_vm_internal_cognitive_eligibility_attr_ie0_v1/LOCAL_RUN_COMMANDS.md",
+      "sha256": "d1d11fe3954a0bbe4fed1031b86bbd28037ef6242826889063069c72f27b7c46"
+    },
+    {
+      "path": "docs/results/ATTR_IE0_INTERNAL_COGNITIVE_ELIGIBILITY_OWNER_AUDIT.md",
+      "sha256": "37cf1f706dda63ef353a86a944c2fd660ee343e80f2eb8f692bffc8e98a1c2eb"
+    },
+    {
+      "path": "docs/迭代/v0.193_ATTR_IE0_内部认知eligibility参与.md",
+      "sha256": "65fce2aa4347c09597034555a4cb6c98699fd70eceba086db3fc304c6f23ec69"
+    }
+  ],
+  "canonical_sha256": "a8faa9a6c9c4f46523190eaf176171cf64436143d3501c2591b7d2e125b26d6b"
+}
