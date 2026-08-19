@@ -433,7 +433,7 @@ from .storage import (
     SubjectVMRegionUsage,
     SubjectVMStorage,
 )
-from .thought_event_causal_ancestry import (
+from .thought_event_causal_ancestry_v2 import (
     THOUGHT_EVENT_CAUSAL_ANCESTRY_SCHEMA,
     SubjectVMThoughtEventAncestryNode,
     SubjectVMThoughtEventCausalAncestry,

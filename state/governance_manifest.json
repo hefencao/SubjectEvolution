@@ -30,11 +30,13 @@
   "active_task": {
     "id": "PRED-IT0",
     "type": "DEVELOPMENT_COMPONENT",
-    "status": "COMPLETE_DEVELOPMENT_SUPPORTED",
-    "purpose": "PRED-IT0 closes only same-arena intermediate microstep ThoughtEvent persistence and ordered causal ancestry representation. Learned attribution/credit/use remains unqualified; next review is state-first and no experiment is pre-authorized."
+    "status": "PREREGISTRATION_SOURCE_READY_AFTER_COMPATIBILITY_DIAGNOSTIC",
+    "purpose": "PRED-IT0 v1/v2 ancestry observer compatibility correction is diagnostic-stable: 72301..72304 4/4 supported and TA-01 frozen target verifies unchanged. Freeze new authoritative prereg source next; fresh 72401..72404 remain unauthorized until target freeze."
   },
   "active_experiment_id": "PRED-IT0",
-  "next_experiment_ids": [],
+  "next_experiment_ids": [
+    "PRED-IT0"
+  ],
   "hard_blocks": [
     "TOPO-T0"
   ],

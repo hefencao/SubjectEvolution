@@ -1,7 +1,9 @@
 {
   "format_version": 1,
   "active_experiment_id": "PRED-IT0",
-  "next_experiment_ids": [],
+  "next_experiment_ids": [
+    "PRED-IT0"
+  ],
   "experiments": [
     {
       "id": "SG-55",
@@ -1869,7 +1871,7 @@
     },
     {
       "id": "PRED-IT0",
-      "status": "COMPLETE_DEVELOPMENT_SUPPORTED",
+      "status": "PREREGISTRATION_SOURCE_READY_AFTER_COMPATIBILITY_DIAGNOSTIC",
       "evidence_class": "DEVELOPMENT",
       "source_doc": "docs/迭代/v0.193_PRED_IT0_微步中间ThoughtEvent持久化归因.md",
       "purpose": "Qualify same-arena persistence and ordered causal ancestry for intermediate bounded microstep activations without synthetic ObjectiveEvents or a second memory owner.",
@@ -1919,18 +1921,39 @@
         "EVID-PRED-IT0-IMPLEMENTATION",
         "EVID-PRED-IT0-DIAGNOSTIC",
         "EVID-PRED-IT0-TARGET-FREEZE",
-        "EVID-PRED-IT0-DEVELOPMENT",
-        "EVID-PRED-IT0-INDEPENDENT-ASSESSMENT"
+        "EVID-PRED-IT0-722-SUPERSEDED-COMPATIBILITY",
+        "EVID-PRED-IT0-723-COMPAT-DIAGNOSTIC"
       ],
       "stop_first_enforced": true,
       "formal_evidence": false,
       "runbook": "studies/d1z_subject_vm_prediction_intermediate_thought_event_pit0_v1/LOCAL_RUN_COMMANDS.md",
       "diagnostic_seed_family": "721xx",
-      "diagnostic_summary": "72101..72104 diagnostic-only: 4/4 supported, 10/10 gates each after correcting assay-only ring net-count and uint64 observation; no mechanism retuning. Fresh formal 72201..72204 remains unauthorized until target freeze.",
-      "target_path": "studies/d1z_subject_vm_prediction_intermediate_thought_event_pit0_v1/target.json",
-      "target_identity": "51c70cb6de6e55168c7f03f3db57e4bcafdb113bc885b47d69abcf56196b7590",
-      "preregistration_source": "3b21bd1ba78cc8847084c9689b2c527eee72645d",
-      "result_summary": "Fresh 72201..72204 4/4 supported; independent raw-only 4/4 all-gates. 64/64 intact rows persist ordered same-tick internal ThoughtEvent ancestry with no missing causal parent; selector-only control fabricates zero target parents; MR0 mixed stopped rows create zero internal events."
+      "diagnostic_summary": "72101..72104 mechanism diagnostic 4/4; 72301..72304 observer-versioning compatibility diagnostic 4/4. Both families excluded from formal evidence. 722xx is superseded post-freeze evidence. Fresh formal authority reserved for 72401..72404 after new target freeze.",
+      "target_path": null,
+      "target_identity": null,
+      "preregistration_source": null,
+      "result_summary": "72201..72204 supported all IT0 scientific gates but are superseded post-freeze because full-project TA-01 frozen-source integrity failed. The compatibility correction restores v1 observer bytes and moves ordinal-aware current ancestry to v2; 723xx is diagnostic-only before new 724xx preregistration.",
+      "superseded_target": {
+        "target_identity": "51c70cb6de6e55168c7f03f3db57e4bcafdb113bc885b47d69abcf56196b7590",
+        "target_path": "studies/d1z_subject_vm_prediction_intermediate_thought_event_pit0_v1/superseded_722/target.json",
+        "formal_seeds": [
+          72201,
+          72202,
+          72203,
+          72204
+        ],
+        "reason": "Post-freeze FULL core integrity failure: TA-01 historical target byte-pins thought_event_causal_ancestry.py; IT0 had modified that file. Mechanism gates supported, but source compatibility invalidated final authority."
+      },
+      "diagnostic_seed_families": [
+        "721xx",
+        "723xx"
+      ],
+      "planned_fresh_formal_seeds": [
+        72401,
+        72402,
+        72403,
+        72404
+      ]
     }
   ]
 }

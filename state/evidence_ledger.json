@@ -1685,38 +1685,62 @@
     {
       "id": "EVID-PRED-IT0-TARGET-FREEZE",
       "experiment_id": "PRED-IT0",
-      "class": "PREREGISTRATION_TARGET",
+      "class": "SUPERSEDED_PREREGISTRATION_TARGET",
       "artifacts": [
-        "studies/d1z_subject_vm_prediction_intermediate_thought_event_pit0_v1/target.json"
+        "studies/d1z_subject_vm_prediction_intermediate_thought_event_pit0_v1/superseded_722/target.json"
       ],
-      "result": "Canonical target 51c70cb6de6e55168c7f03f3db57e4bcafdb113bc885b47d69abcf56196b7590 frozen from authoritative preregistration source 3b21bd1ba78cc8847084c9689b2c527eee72645d; 15/15 source identity verified before formal execution.",
+      "result": "Superseded: target was valid at execution time but full-project TA-01 frozen observer integrity later failed because its byte-pinned ancestry observer had been modified.",
       "claim_boundary": "Preregistration identity only; no 722xx execution yet."
     },
     {
       "id": "EVID-PRED-IT0-DEVELOPMENT",
       "experiment_id": "PRED-IT0",
-      "class": "DEVELOPMENT_SUPPORTED",
+      "class": "SUPERSEDED_DEVELOPMENT_SUPPORTED_SCIENTIFIC_GATES_ONLY",
       "preregistration_commit": "f34d44072146109b70e5e1c799e17c187ef65144",
       "artifacts": [
-        "studies/d1z_subject_vm_prediction_intermediate_thought_event_pit0_v1/target.json",
-        "studies/d1z_subject_vm_prediction_intermediate_thought_event_pit0_v1/frozen/development_report.json",
-        "studies/d1z_subject_vm_prediction_intermediate_thought_event_pit0_v1/frozen/intermediate_thought_event_audit.json",
-        "docs/results/PRED_IT0_INTERMEDIATE_THOUGHT_EVENT_DEVELOPMENT.md"
+        "studies/d1z_subject_vm_prediction_intermediate_thought_event_pit0_v1/superseded_722/target.json",
+        "studies/d1z_subject_vm_prediction_intermediate_thought_event_pit0_v1/superseded_722/frozen/development_report.json",
+        "studies/d1z_subject_vm_prediction_intermediate_thought_event_pit0_v1/superseded_722/frozen/intermediate_thought_event_audit.json",
+        "docs/results/PRED_IT0_INTERMEDIATE_THOUGHT_EVENT_DEVELOPMENT_SUPERSEDED_722.md"
       ],
-      "result": "Fresh 72201..72204 4/4 supported: 64/64 intact rows have same-tick internal ThoughtEvent and exact ordered causal ancestry; selector-only control fabricates zero target parents; MR0 stopped rows materialize zero internal events.",
-      "claim_boundary": "Same-arena intermediate ThoughtEvent persistence/ordered causal ancestry representation only; not learned attribution or credit correctness."
+      "result": "72201..72204 4/4 scientific gates supported, but evidence is superseded for final authority because post-freeze FULL exposed TA-01 frozen-source compatibility failure.",
+      "claim_boundary": "Historical scientific-gate record only; not current authoritative IT0 development evidence."
     },
     {
       "id": "EVID-PRED-IT0-INDEPENDENT-ASSESSMENT",
       "experiment_id": "PRED-IT0",
-      "class": "INDEPENDENT_RAW_ONLY_ASSESSMENT",
+      "class": "SUPERSEDED_INDEPENDENT_ASSESSMENT",
       "preregistration_commit": "f34d44072146109b70e5e1c799e17c187ef65144",
       "artifacts": [
-        "studies/d1z_subject_vm_prediction_intermediate_thought_event_pit0_v1/frozen/independent_assessment.json",
-        "studies/d1z_subject_vm_prediction_intermediate_thought_event_pit0_v1/independent_assessment.py"
+        "studies/d1z_subject_vm_prediction_intermediate_thought_event_pit0_v1/superseded_722/frozen/independent_assessment.json"
       ],
-      "result": "Independent raw-only assessor recomputes every frozen gate for 72201..72204 and reports 4/4 all-gates.",
-      "claim_boundary": "Assessment of frozen IT0 gates only."
+      "result": "Independent 722xx gates were 4/4 but source compatibility invalidated final authority; retained for audit only.",
+      "claim_boundary": "Superseded audit record only."
+    },
+    {
+      "id": "EVID-PRED-IT0-722-SUPERSEDED-COMPATIBILITY",
+      "experiment_id": "PRED-IT0",
+      "class": "POST_FREEZE_FULL_COMPATIBILITY_FINDING",
+      "artifacts": [
+        "tests/test_subject_vm_thought_attribution_trace_audit_ta01.py",
+        "studies/d1z_subject_vm_thought_attribution_trace_audit_ta01_v1/target.json",
+        "src/se/subject_vm/thought_event_causal_ancestry.py",
+        "src/se/subject_vm/thought_event_causal_ancestry_v2.py"
+      ],
+      "result": "Authoritative IT0 FULL stopped at 40/53 because TA-01 frozen target detected byte drift in thought_event_causal_ancestry.py. Historical v1 observer was restored byte-exact and current ordinal-aware resolver moved to v2; TA-01 target verifies unchanged. 722xx is superseded and fresh 724xx required.",
+      "claim_boundary": "Compatibility/governance finding; not a scientific negative of IT0 mechanism."
+    },
+    {
+      "id": "EVID-PRED-IT0-723-COMPAT-DIAGNOSTIC",
+      "experiment_id": "PRED-IT0",
+      "class": "DIAGNOSTIC_ONLY_EXCLUDED_FROM_DEVELOPMENT",
+      "artifacts": [
+        "src/se/subject_vm/thought_event_causal_ancestry.py",
+        "src/se/subject_vm/thought_event_causal_ancestry_v2.py",
+        "src/se/experiments/subject_vm_prediction_intermediate_thought_event.py"
+      ],
+      "result": "72301..72304 4/4 supported with 10/10 gates after versioning ancestry observer; TA-01 historical target verifies unchanged against byte-exact v1. No IT0 mechanism retuning.",
+      "claim_boundary": "Compatibility diagnostic only; entire 723xx excluded from formal development evidence."
     }
   ]
 }
