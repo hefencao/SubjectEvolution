@@ -1128,6 +1128,14 @@
       "evidence_ids": [
         "EVID-PRED-IT0-DIAGNOSTIC"
       ]
+    },
+    {
+      "id": "DEC-PRED-IT0-TARGET-FREEZE",
+      "status": "ACTIVE",
+      "decision": "Freeze canonical PRED-IT0 target 51c70cb6de6e55168c7f03f3db57e4bcafdb113bc885b47d69abcf56196b7590 from prereg source 3b21bd1ba78cc8847084c9689b2c527eee72645d. Formal development is restricted to fresh 72201..72204; 721xx remains diagnostic-only and target-bound source/gates may not change.",
+      "evidence_ids": [
+        "EVID-PRED-IT0-TARGET-FREEZE"
+      ]
     }
   ]
 }

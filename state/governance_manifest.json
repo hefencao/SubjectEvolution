@@ -30,13 +30,11 @@
   "active_task": {
     "id": "PRED-IT0",
     "type": "DEVELOPMENT_COMPONENT",
-    "status": "PREREGISTRATION_SOURCE_READY",
-    "purpose": "PRED-IT0 same-arena intermediate ThoughtEvent persistence is implemented and diagnostic 72101..72104 is 4/4 supported (diagnostic-only). Freeze authoritative preregistration source next; formal 72201..72204 remains unauthorized until canonical target freeze."
+    "status": "PREREGISTERED_NOT_RUN",
+    "purpose": "PRED-IT0 canonical target 51c70cb6de6e frozen from prereg source 3b21bd1ba78c; fresh 72201..72204 are the only authorized development seeds. 721xx remains diagnostic-only."
   },
   "active_experiment_id": "PRED-IT0",
-  "next_experiment_ids": [
-    "PRED-IT0"
-  ],
+  "next_experiment_ids": [],
   "hard_blocks": [
     "TOPO-T0"
   ],

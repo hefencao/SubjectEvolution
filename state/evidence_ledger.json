@@ -1681,6 +1681,16 @@
       ],
       "result": "72101..72104 4/4 supported with 10/10 gates each. Initial failures were assay-observation errors: bounded ring net count was not committed-event count, uint64 internal IDs were rendered signed, and subset trace IDs were misapplied to full rows. These were corrected without changing IT0 mechanism semantics.",
       "claim_boundary": "Diagnostic stability only; entire 721xx excluded from formal development evidence."
+    },
+    {
+      "id": "EVID-PRED-IT0-TARGET-FREEZE",
+      "experiment_id": "PRED-IT0",
+      "class": "PREREGISTRATION_TARGET",
+      "artifacts": [
+        "studies/d1z_subject_vm_prediction_intermediate_thought_event_pit0_v1/target.json"
+      ],
+      "result": "Canonical target 51c70cb6de6e55168c7f03f3db57e4bcafdb113bc885b47d69abcf56196b7590 frozen from authoritative preregistration source 3b21bd1ba78cc8847084c9689b2c527eee72645d; 15/15 source identity verified before formal execution.",
+      "claim_boundary": "Preregistration identity only; no 722xx execution yet."
     }
   ]
 }

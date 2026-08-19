@@ -1,0 +1,104 @@
+{
+  "schema": "se-subject-vm-pred-it0-target-v1",
+  "stage": "PRED-IT0",
+  "evidence_class": "DEVELOPMENT",
+  "development_seeds": [
+    72201,
+    72202,
+    72203,
+    72204
+  ],
+  "diagnostic_seed_family_excluded": "721xx",
+  "parameters": {
+    "subjects": 16,
+    "microsteps": 1,
+    "active_recall_node": 4,
+    "mixed_request_stride": 2
+  },
+  "stop_conditions": [
+    "Stop if persistence requires a second memory, synthetic ObjectiveEvent, semantic attribution owner, planner/Q/value/world-model/topology owner.",
+    "Stop if same-tick ordering cannot preserve old v1/v2 checkpoint and legacy latest-recall semantics.",
+    "Stop if selector-only history must be fabricated as a causal parent or MR0 stopped rows acquire internal events.",
+    "Do not infer learned attribution/credit, learned microstep use/stop or useful cognition from event persistence."
+  ],
+  "support_conditions": [
+    "Intact and solver arms form exact E10->I0 and [I0,E9]->final ordered same-tick causal DAGs with no missing retained ancestry.",
+    "Next-tick latest selection returns final ordinal 255 event rather than internal high-domain event.",
+    "Persistence-cut executes cognition without internal events; selector-only control excludes non-ingressed E9 from final parents.",
+    "Mixed-request arm materializes internal events only for continuing rows; internal learning writes remain zero.",
+    "Independent raw-only assessor reproduces all frozen gates."
+  ],
+  "protocol": {
+    "fixture": "existing QE0/MS0 three-memory two-hop route",
+    "internal_time": "world tick plus cognition ordinal",
+    "internal_identity": "bounded deterministic reserved-domain IDs",
+    "parent_semantics": "previous internal plus actual causal ingress only",
+    "controls": "solver provenance, persistence cut, selector-only causal control, mixed-request row-selective control"
+  },
+  "interpretation": "same-arena intermediate ThoughtEvent representation/ancestry closure only",
+  "claim_boundary": "bounded same-arena ordered intermediate ThoughtEvent persistence for already-qualified microsteps; not learned attribution, credit correctness, useful reasoning, value/planning or topology",
+  "formal_evidence": false,
+  "source_identity": [
+    {
+      "path": "src/se/subject_vm/config.py",
+      "sha256": "d10d7a69648d5e9ffd1e181ebf137d3a33049a122d7c8b26a1ea6eddb0f06016"
+    },
+    {
+      "path": "src/se/subject_vm/thought_event.py",
+      "sha256": "903f04f082efb290571680b3d5a9af080ac9a790cb1dcb321ecaf34900a3b4b1"
+    },
+    {
+      "path": "src/se/subject_vm/runtime.py",
+      "sha256": "df7b68c117289424e79811a661173cea8126851e19b55b7005308c77ac7ce80d"
+    },
+    {
+      "path": "src/se/runtime/subject_vm_activation.py",
+      "sha256": "4066fe6713cd469ededced400c52082a1c25e0d8e394c0cd577dd149f87bc8fc"
+    },
+    {
+      "path": "src/se/subject_vm/association.py",
+      "sha256": "c54c5d377a531a2c82d1db6da759595e8177b00751b43489e085683948c9c9cb"
+    },
+    {
+      "path": "src/se/subject_vm/thought_event_causal_ancestry.py",
+      "sha256": "4623f9347668aec2ca40f74a35af0effadb0c4609963a04e2fbd0f46a30c771c"
+    },
+    {
+      "path": "src/se/subject_vm/__init__.py",
+      "sha256": "51d7299bc4d5271830e769a310c44b31a03817c5bc3514348da495b374a088c3"
+    },
+    {
+      "path": "src/se/experiments/subject_vm_prediction_intermediate_thought_event.py",
+      "sha256": "48d665f0f557c8c30c47ce21ca732cf69e2f2f685453506b41465c0c73ff0bee"
+    },
+    {
+      "path": "tests/test_subject_vm_pred_it0_intermediate_thought_event_persistence.py",
+      "sha256": "a49c51ef10278f55cc5df1d8860cc61dbea02f7c7b6759c85c1891b6419c13ea"
+    },
+    {
+      "path": "tests/test_subject_vm_pred_it0_intermediate_thought_event_experiment.py",
+      "sha256": "e1beae7d4cec227da20fe7eb5dda919ddfc57a6fb4e9de27b11b0142c69aae2b"
+    },
+    {
+      "path": "studies/d1z_subject_vm_prediction_intermediate_thought_event_pit0_v1/run_development.py",
+      "sha256": "e92b49e994af14a01a977fa350e0e93d9905e06c34fb4900ec45eee05e2e2aaf"
+    },
+    {
+      "path": "studies/d1z_subject_vm_prediction_intermediate_thought_event_pit0_v1/independent_assessment.py",
+      "sha256": "e74d70db8f6393f8698792bddd77177405326207b344c4f9fe5a4cd93709e0e1"
+    },
+    {
+      "path": "studies/d1z_subject_vm_prediction_intermediate_thought_event_pit0_v1/LOCAL_RUN_COMMANDS.md",
+      "sha256": "88e0b588a5d237974d1932f85a2afa97f6c21ac560864437f597a48889aff1ff"
+    },
+    {
+      "path": "docs/results/PRED_IT0_INTERMEDIATE_THOUGHT_EVENT_OWNER_AUDIT.md",
+      "sha256": "6cac3d2f6c3f47f2e9177e5983fa1cdf559378053c3027b1455509cf3c8d6156"
+    },
+    {
+      "path": "docs/迭代/v0.193_PRED_IT0_微步中间ThoughtEvent持久化归因.md",
+      "sha256": "77d6cb19cf281a4a987f8601a5099415fbef5f8cfb147be9c1f19ce78d7dd072"
+    }
+  ],
+  "canonical_sha256": "51c70cb6de6e55168c7f03f3db57e4bcafdb113bc885b47d69abcf56196b7590"
+}
