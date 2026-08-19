@@ -265,6 +265,12 @@ class SubjectVMThoughtEventArena:
         self.clear_rows(sources)
 
     def _clear_slot(self, row: int, slot: int) -> None:
+        if self.event_valid[row, slot]:
+            count = int(self.parent_count[row, slot])
+            for parent_id in self.parent_event_id[row, slot, :count].tolist():
+                parent_slot = self._event_slot(row, int(parent_id))
+                if parent_slot is not None and self.child_reference_count[row, parent_slot] > 0:
+                    self.child_reference_count[row, parent_slot] -= np.uint32(1)
         self.event_valid[row, slot] = False
         self.event_id[row, slot] = 0
         self.event_tick[row, slot] = -1
@@ -462,21 +468,34 @@ class SubjectVMThoughtEventArena:
                     )
                 parent_slots.append(parent_slot)
 
-            # A child may not evict a parent it references in the same append.
-            # Search deterministically from the ring cursor for a non-parent slot.
+            # A child may not evict a direct parent or any retained ancestor
+            # that is still referenced by another retained child. Otherwise a
+            # bounded same-tick chain could be truncated immediately on commit.
             start_slot = int(self.write_cursor[row] % self.capacity)
-            parent_slot_set = set(parent_slots)
+            protected_slots = set(parent_slots)
+            referenced_parent_ids: set[int] = set()
+            for child_slot in np.flatnonzero(self.event_valid[row]).tolist():
+                child_parent_count = int(self.parent_count[row, child_slot])
+                referenced_parent_ids.update(
+                    int(value)
+                    for value in self.parent_event_id[row, child_slot, :child_parent_count].tolist()
+                    if int(value) != 0
+                )
+            for parent_id in referenced_parent_ids:
+                retained_parent_slot = self._event_slot(row, parent_id)
+                if retained_parent_slot is not None:
+                    protected_slots.add(retained_parent_slot)
             slot = next(
                 (
                     (start_slot + offset) % self.capacity
                     for offset in range(self.capacity)
-                    if (start_slot + offset) % self.capacity not in parent_slot_set
+                    if (start_slot + offset) % self.capacity not in protected_slots
                 ),
                 None,
             )
             if slot is None:
                 raise ValueError(
-                    "subject_vm ThoughtEvent capacity cannot preserve all active parents"
+                    "subject_vm ThoughtEvent capacity cannot preserve active causal ancestry"
                 )
             slot = int(slot)
             if self.event_valid[row, slot]:
