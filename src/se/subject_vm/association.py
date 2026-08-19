@@ -30,6 +30,7 @@ class SubjectVMTokenSimilarityCandidate:
     similarity: float
     event_tick: int
     event_id: int
+    cognition_ordinal: int = 0
 
 
 @dataclass(frozen=True)
@@ -63,17 +64,21 @@ class SubjectVMDelayedAssociationCandidate:
 
 def _candidate_order(tie_break: str):
     def compare(
-        left: tuple[float, int, int, int],
-        right: tuple[float, int, int, int],
+        left: tuple[float, int, int, int, int],
+        right: tuple[float, int, int, int, int],
     ) -> int:
-        left_score, left_tick, left_event_id, _ = left
-        right_score, right_tick, right_event_id, _ = right
+        left_score, left_tick, left_ordinal, left_event_id, _ = left
+        right_score, right_tick, right_ordinal, right_event_id, _ = right
         if not np.isclose(left_score, right_score, rtol=0.0, atol=1e-12):
             return -1 if left_score > right_score else 1
         if left_tick != right_tick:
             if tie_break == "latest":
                 return -1 if left_tick > right_tick else 1
             return -1 if left_tick < right_tick else 1
+        if left_ordinal != right_ordinal:
+            if tie_break == "latest":
+                return -1 if left_ordinal > right_ordinal else 1
+            return -1 if left_ordinal < right_ordinal else 1
         if left_event_id != right_event_id:
             return -1 if left_event_id < right_event_id else 1
         return 0
@@ -88,6 +93,7 @@ def rank_token_similarity_candidates(
     event_valid: np.ndarray,
     event_ticks: np.ndarray,
     event_ids: np.ndarray,
+    event_ordinals: np.ndarray | None = None,
     coordinate_mask: np.ndarray | None = None,
     excluded_token_ports: Iterable[int] = (),
     tie_break: str = "latest",
@@ -113,7 +119,12 @@ def rank_token_similarity_candidates(
     valid = np.asarray(event_valid, dtype=bool)
     ticks = np.asarray(event_ticks, dtype=np.int64)
     ids = np.asarray(event_ids, dtype=np.uint64)
-    if valid.shape != (candidates.shape[0],) or ticks.shape != valid.shape or ids.shape != valid.shape:
+    ordinals = (
+        np.zeros(valid.shape, dtype=np.uint8)
+        if event_ordinals is None
+        else np.asarray(event_ordinals, dtype=np.uint8)
+    )
+    if valid.shape != (candidates.shape[0],) or ticks.shape != valid.shape or ids.shape != valid.shape or ordinals.shape != valid.shape:
         raise ValueError("subject_vm token similarity event metadata shape mismatch")
 
     if coordinate_mask is None:
@@ -133,7 +144,7 @@ def rank_token_similarity_candidates(
     if query_norm == 0.0:
         return ()
 
-    scored: list[tuple[float, int, int, int]] = []
+    scored: list[tuple[float, int, int, int, int]] = []
     for slot in np.flatnonzero(valid).tolist():
         candidate = np.where(mask, candidates[slot], 0.0)
         candidate_norm = float(np.linalg.norm(candidate))
@@ -141,7 +152,7 @@ def rank_token_similarity_candidates(
             continue
         score = float(np.dot(masked_query, candidate) / (query_norm * candidate_norm))
         score = float(np.clip(score, -1.0, 1.0))
-        scored.append((score, int(ticks[slot]), int(ids[slot]), int(slot)))
+        scored.append((score, int(ticks[slot]), int(ordinals[slot]), int(ids[slot]), int(slot)))
     scored.sort(key=_candidate_order(tie_break))
     return tuple(
         SubjectVMTokenSimilarityCandidate(
@@ -149,8 +160,9 @@ def rank_token_similarity_candidates(
             similarity=float(score),
             event_tick=int(event_tick),
             event_id=int(event_id),
+            cognition_ordinal=int(cognition_ordinal),
         )
-        for score, event_tick, event_id, slot in scored
+        for score, event_tick, cognition_ordinal, event_id, slot in scored
     )
 
 

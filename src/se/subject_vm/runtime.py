@@ -21,6 +21,7 @@ from .config import (
     SUBJECT_VM_POLICY_DECISION_ELIGIBILITY_SCHEMA,
     SUBJECT_VM_POLICY_DECISION_ELIGIBILITY_ANCESTRY_SCHEMA,
     SubjectVMConfig,
+    subject_vm_recalled_prediction_error_feedback_start,
     subject_vm_recalled_prediction_error_ingress_enabled,
 )
 from .eligibility import SubjectVMLocalEligibilityUsage
@@ -94,6 +95,9 @@ from .thought_event import (
     SubjectVMThoughtEventArena,
     SubjectVMThoughtEventRecallAccounting,
     SubjectVMThoughtEventRecallSelectionBatch,
+    THOUGHT_EVENT_FINAL_COGNITION_ORDINAL,
+    THOUGHT_EVENT_INTERNAL_DOMAIN_BIT,
+    make_internal_thought_event_ids,
 )
 
 RUNTIME_SCHEMA_V1 = "se-subject-vm-runtime-stage1-v1"
@@ -137,7 +141,9 @@ class SubjectVMPendingActivationMetadata:
     target_candidates: SubjectVMTargetCandidateBatch | None
     recall_selection: SubjectVMThoughtEventRecallSelectionBatch | None
     recall_parent_weights: np.ndarray | None
-    policy_causal_trace: SubjectVMPolicyCausalTraceBatch | None
+    previous_internal_event_ids: np.ndarray | None = None
+    causal_evidence_event_ids: np.ndarray | None = None
+    policy_causal_trace: SubjectVMPolicyCausalTraceBatch | None = None
 
 
 def _positions_for_rows(source_rows: np.ndarray, rows: np.ndarray) -> np.ndarray:
@@ -202,6 +208,8 @@ def _slice_pending_metadata(
         address_keys=(None if metadata.address_keys is None else np.asarray(metadata.address_keys, dtype=np.float32)[pos].copy()),
         target_candidates=sliced_candidates, recall_selection=sliced_selection,
         recall_parent_weights=(None if metadata.recall_parent_weights is None else np.asarray(metadata.recall_parent_weights, dtype=np.float32)[pos].copy()),
+        previous_internal_event_ids=(None if metadata.previous_internal_event_ids is None else np.asarray(metadata.previous_internal_event_ids, dtype=np.uint64)[pos].copy()),
+        causal_evidence_event_ids=(None if metadata.causal_evidence_event_ids is None else np.asarray(metadata.causal_evidence_event_ids, dtype=np.uint64)[pos].copy()),
         policy_causal_trace=sliced_causal,
     )
 
@@ -212,6 +220,25 @@ def _merge_optional_array(parts: list[np.ndarray | None], order: np.ndarray) -> 
     if any(part is None for part in parts):
         raise ValueError("subject_vm pending metadata optional array presence differs across row groups")
     return np.concatenate([np.asarray(part) for part in parts], axis=0)[order].copy()
+
+
+def _merge_optional_event_ids(
+    arrays: list[np.ndarray | None], parts: list[SubjectVMPendingActivationMetadata], order: np.ndarray
+) -> np.ndarray | None:
+    """Merge row-local optional event identities, treating absence as zero sentinel."""
+    if all(value is None for value in arrays):
+        return None
+    normalized: list[np.ndarray] = []
+    for value, part in zip(arrays, parts, strict=True):
+        row_count = int(np.asarray(part.rows).size)
+        if value is None:
+            normalized.append(np.zeros(row_count, dtype=np.uint64))
+        else:
+            ids = np.asarray(value, dtype=np.uint64)
+            if ids.shape != (row_count,):
+                raise ValueError("subject_vm pending event identities must align with row group")
+            normalized.append(ids)
+    return np.concatenate(normalized, axis=0)[order].copy()
 
 
 def _merge_pending_metadata(
@@ -321,7 +348,14 @@ def _merge_pending_metadata(
         rows=target_rows.copy(), thought_tokens=merged_tokens,
         address_keys=_merge_optional_array([part.address_keys for part in parts], order),
         target_candidates=merged_candidates, recall_selection=merged_selection,
-        recall_parent_weights=merged_weights, policy_causal_trace=merged_causal,
+        recall_parent_weights=merged_weights,
+        previous_internal_event_ids=_merge_optional_event_ids(
+            [part.previous_internal_event_ids for part in parts], parts, order
+        ),
+        causal_evidence_event_ids=_merge_optional_event_ids(
+            [part.causal_evidence_event_ids for part in parts], parts, order
+        ),
+        policy_causal_trace=merged_causal,
     )
 
 
@@ -602,6 +636,8 @@ class SubjectVMRuntime:
         self._pending_thought_event_recall: tuple[
             SubjectVMThoughtEventRecallSelectionBatch, np.ndarray
         ] | None = None
+        self._pending_previous_internal_event_ids: np.ndarray | None = None
+        self._pending_causal_evidence_event_ids: np.ndarray | None = None
         self.last_recall_physical_cost_batch: SubjectVMRecallPhysicalCostBatch | None = None
         self.last_thought_event_recall_selection: SubjectVMThoughtEventRecallSelectionBatch | None = None
         self.last_emitted_thought_event_recall_request: SubjectVMThoughtEventRecallRequest | None = None
@@ -1231,6 +1267,8 @@ class SubjectVMRuntime:
             or self._pending_thought_event_address_keys is not None
             or self._pending_target_candidates is not None
             or self._pending_thought_event_recall is not None
+            or self._pending_previous_internal_event_ids is not None
+            or self._pending_causal_evidence_event_ids is not None
             or self._pending_policy_causal_trace is not None
         ):
             raise RuntimeError("subject_vm prior activation metadata was not committed")
@@ -1516,6 +1554,32 @@ class SubjectVMRuntime:
                 feedback_selection, feedback_cost_batch
             )
 
+        causal_evidence_event_ids = np.zeros(np.asarray(rows).size, dtype=np.uint64)
+        if (
+            feedback_selection is not None
+            and subject_vm_recalled_prediction_error_ingress_enabled(self.cfg.feedback_ingress)
+        ):
+            error_start = subject_vm_recalled_prediction_error_feedback_start(self.cfg.feedback_ingress)
+            error_stop = error_start + 21
+            normalized_rows_for_evidence = np.asarray(rows, dtype=np.int32)
+            selected_error = np.asarray(
+                feedback_selection.recalled_prediction_error_selected, dtype=bool
+            )
+            selected_ids = np.asarray(
+                feedback_selection.recalled_prediction_error_event_ids, dtype=np.uint64
+            )
+            for index, row in enumerate(normalized_rows_for_evidence.tolist()):
+                if not selected_error[index]:
+                    continue
+                active_feedback_nodes = (
+                    self.storage.node_expressed[row]
+                    & (self.storage.node_feedback_port[row] >= error_start)
+                    & (self.storage.node_feedback_port[row] < error_stop)
+                    & (self.storage.node_feedback_gate[row] != 0.0)
+                )
+                if np.any(active_feedback_nodes):
+                    causal_evidence_event_ids[index] = selected_ids[index]
+
         result = execute_activation(
             self.storage,
             rows=rows,
@@ -1592,6 +1656,11 @@ class SubjectVMRuntime:
                 or recall_parent_weights is None
             )
             else (recall_selection, recall_parent_weights)
+        )
+        self._pending_causal_evidence_event_ids = (
+            None
+            if self._pending_thought_tokens is None
+            else causal_evidence_event_ids.copy()
         )
         return result
 
@@ -1693,20 +1762,53 @@ class SubjectVMRuntime:
             parent_count = np.zeros(batch.rows.size, dtype=np.uint8)
             parent_event_ids = np.zeros(parent_shape, dtype=np.uint64)
             parent_weights = np.zeros(parent_shape, dtype=np.float32)
+            emitted = np.asarray(self._pending_thought_tokens.emitted, dtype=bool)
+            previous_internal = self._pending_previous_internal_event_ids
+            if previous_internal is not None:
+                previous_internal = np.asarray(previous_internal, dtype=np.uint64)
+                if previous_internal.shape != (batch.rows.size,):
+                    raise RuntimeError("subject_vm internal ThoughtEvent parent rows drifted before final commit")
+                internal_linked = emitted & (previous_internal != 0)
+                parent_count[internal_linked] = np.uint8(1)
+                parent_event_ids[internal_linked, 0] = previous_internal[internal_linked]
+                parent_weights[internal_linked, 0] = np.float32(1.0)
             if self._pending_thought_event_recall is not None:
                 recall_selection, recall_parent_weights = self._pending_thought_event_recall
                 batch_rows = np.asarray(batch.rows, dtype=np.int32)
                 if not np.array_equal(batch_rows, recall_selection.rows):
                     raise RuntimeError("subject_vm recall rows drifted before event commit")
-                emitted = np.asarray(self._pending_thought_tokens.emitted, dtype=bool)
                 linked = (
                     recall_selection.selected
                     & emitted
                     & (recall_parent_weights != 0.0)
                 )
-                parent_count[linked] = np.uint8(1)
-                parent_event_ids[linked, 0] = recall_selection.event_ids[linked]
-                parent_weights[linked, 0] = recall_parent_weights[linked]
+                for index in np.flatnonzero(linked).tolist():
+                    parent_slot = int(parent_count[index])
+                    if parent_slot >= int(self.cfg.thought_event.max_parent_count):
+                        raise RuntimeError("subject_vm final ThoughtEvent parent capacity exhausted")
+                    parent_event_ids[index, parent_slot] = recall_selection.event_ids[index]
+                    parent_weights[index, parent_slot] = recall_parent_weights[index]
+                    parent_count[index] = np.uint8(parent_slot + 1)
+            evidence_ids = self._pending_causal_evidence_event_ids
+            if evidence_ids is not None:
+                evidence_ids = np.asarray(evidence_ids, dtype=np.uint64)
+                if evidence_ids.shape != (batch.rows.size,):
+                    raise RuntimeError("subject_vm causal evidence parent rows drifted before final commit")
+                for index in np.flatnonzero(emitted & (evidence_ids != 0)).tolist():
+                    existing = parent_event_ids[index, : int(parent_count[index])]
+                    if np.any(existing == evidence_ids[index]):
+                        continue
+                    parent_slot = int(parent_count[index])
+                    if parent_slot >= int(self.cfg.thought_event.max_parent_count):
+                        raise RuntimeError("subject_vm final ThoughtEvent parent capacity exhausted")
+                    parent_event_ids[index, parent_slot] = evidence_ids[index]
+                    parent_weights[index, parent_slot] = np.float32(1.0)
+                    parent_count[index] = np.uint8(parent_slot + 1)
+            micro_cfg = self.cfg.thought_event.recall.cognitive_microstep
+            if bool(micro_cfg.persist_intermediate_thought_events):
+                ordinary_ids = np.asarray(batch.event_ids, dtype=np.uint64)[emitted]
+                if ordinary_ids.size and np.any((ordinary_ids & THOUGHT_EVENT_INTERNAL_DOMAIN_BIT) != 0):
+                    raise OverflowError("ordinary ThoughtEvent identity overlaps reserved internal-event domain")
             self.thought_event_arena.append(
                 SubjectVMThoughtEventAppendBatch(
                     tick=int(batch.tick),
@@ -1730,6 +1832,9 @@ class SubjectVMRuntime:
                             self._pending_thought_event_address_keys, dtype=np.float32
                         )
                     ),
+                    cognition_ordinals=np.full(
+                        batch.rows.size, THOUGHT_EVENT_FINAL_COGNITION_ORDINAL, dtype=np.uint8
+                    ),
                 ),
                 owner_entity_ids=self.storage.owner_entity_id,
                 owner_subject_ids=self.storage.owner_subject_id,
@@ -1740,7 +1845,114 @@ class SubjectVMRuntime:
         self._pending_thought_event_address_keys = None
         self._pending_target_candidates = None
         self._pending_thought_event_recall = None
+        self._pending_previous_internal_event_ids = None
+        self._pending_causal_evidence_event_ids = None
         return self.last_association_physical_cost_batch
+
+    def commit_internal_thought_events(
+        self,
+        metadata: SubjectVMPendingActivationMetadata,
+        *,
+        tick: int,
+        cognition_ordinal: int,
+    ) -> np.ndarray:
+        """Materialize one continuing microstep activation as ordinary ThoughtEvents.
+
+        This writes only to the existing ThoughtEvent arena. It creates no
+        ObjectiveEvent/trace event and performs no world or learning update.
+        Returned IDs align with ``metadata.rows``; zero marks a non-emitted row.
+        """
+        if self.storage is None or self.thought_event_arena is None:
+            raise RuntimeError("intermediate ThoughtEvent persistence requires enabled storage and arena")
+        micro_cfg = self.cfg.thought_event.recall.cognitive_microstep
+        if not bool(micro_cfg.persist_intermediate_thought_events):
+            raise RuntimeError("intermediate ThoughtEvent persistence is not enabled")
+        tokens = metadata.thought_tokens
+        if tokens is None:
+            raise RuntimeError("intermediate ThoughtEvent persistence requires pending thought tokens")
+        rows = np.asarray(metadata.rows, dtype=np.int32)
+        if not np.array_equal(rows, np.asarray(tokens.rows, dtype=np.int32)):
+            raise RuntimeError("intermediate ThoughtEvent token rows drifted")
+        emitted = np.asarray(tokens.emitted, dtype=bool)
+        entity_ids = np.asarray(self.storage.owner_entity_id[rows], dtype=np.uint64)
+        subject_ids = np.asarray(self.storage.owner_subject_id[rows], dtype=np.uint64)
+        event_ids = np.zeros(rows.size, dtype=np.uint64)
+        if np.any(emitted):
+            event_ids[emitted] = make_internal_thought_event_ids(
+                entity_ids[emitted], tick=int(tick), cognition_ordinal=int(cognition_ordinal)
+            )
+        parent_shape = (rows.size, int(self.cfg.thought_event.max_parent_count))
+        parent_count = np.zeros(rows.size, dtype=np.uint8)
+        parent_event_ids = np.zeros(parent_shape, dtype=np.uint64)
+        parent_weights = np.zeros(parent_shape, dtype=np.float32)
+        previous_internal = metadata.previous_internal_event_ids
+        if previous_internal is not None:
+            previous_internal = np.asarray(previous_internal, dtype=np.uint64)
+            if previous_internal.shape != (rows.size,):
+                raise RuntimeError("intermediate ThoughtEvent previous-parent shape drifted")
+            linked = emitted & (previous_internal != 0)
+            parent_event_ids[linked, 0] = previous_internal[linked]
+            parent_weights[linked, 0] = np.float32(1.0)
+            parent_count[linked] = np.uint8(1)
+        if metadata.recall_selection is not None and metadata.recall_parent_weights is not None:
+            selection = metadata.recall_selection
+            recall_weights = np.asarray(metadata.recall_parent_weights, dtype=np.float32)
+            if not np.array_equal(np.asarray(selection.rows, dtype=np.int32), rows):
+                raise RuntimeError("intermediate ThoughtEvent recall rows drifted")
+            linked = np.asarray(selection.selected, dtype=bool) & emitted & (recall_weights != 0.0)
+            for index in np.flatnonzero(linked).tolist():
+                slot = int(parent_count[index])
+                if slot >= int(self.cfg.thought_event.max_parent_count):
+                    raise RuntimeError("intermediate ThoughtEvent parent capacity exhausted")
+                parent_event_ids[index, slot] = np.asarray(selection.event_ids, dtype=np.uint64)[index]
+                parent_weights[index, slot] = recall_weights[index]
+                parent_count[index] = np.uint8(slot + 1)
+        evidence_ids = metadata.causal_evidence_event_ids
+        if evidence_ids is not None:
+            evidence_ids = np.asarray(evidence_ids, dtype=np.uint64)
+            if evidence_ids.shape != (rows.size,):
+                raise RuntimeError("intermediate ThoughtEvent causal-evidence shape drifted")
+            for index in np.flatnonzero(emitted & (evidence_ids != 0)).tolist():
+                existing = parent_event_ids[index, : int(parent_count[index])]
+                if np.any(existing == evidence_ids[index]):
+                    continue
+                slot = int(parent_count[index])
+                if slot >= int(self.cfg.thought_event.max_parent_count):
+                    raise RuntimeError("intermediate ThoughtEvent parent capacity exhausted")
+                parent_event_ids[index, slot] = evidence_ids[index]
+                parent_weights[index, slot] = np.float32(1.0)
+                parent_count[index] = np.uint8(slot + 1)
+        self.thought_event_arena.append(
+            SubjectVMThoughtEventAppendBatch(
+                tick=int(tick), rows=rows.copy(), event_ids=event_ids,
+                entity_ids=entity_ids, subject_ids=subject_ids, emitted=emitted.copy(),
+                tokens=np.asarray(tokens.tokens, dtype=np.float32).copy(),
+                parent_count=parent_count, parent_event_ids=parent_event_ids,
+                parent_weights=parent_weights,
+                address_keys=(None if metadata.address_keys is None else np.asarray(metadata.address_keys, dtype=np.float32).copy()),
+                cognition_ordinals=np.full(rows.size, np.uint8(cognition_ordinal), dtype=np.uint8),
+            ),
+            owner_entity_ids=self.storage.owner_entity_id,
+            owner_subject_ids=self.storage.owner_subject_id,
+            accounting=self.thought_event_accounting,
+        )
+        return event_ids
+
+    @staticmethod
+    def attach_previous_internal_event_ids(
+        metadata: SubjectVMPendingActivationMetadata, event_ids: np.ndarray
+    ) -> SubjectVMPendingActivationMetadata:
+        ids = np.asarray(event_ids, dtype=np.uint64)
+        if ids.shape != np.asarray(metadata.rows).shape:
+            raise ValueError("subject_vm internal ThoughtEvent IDs must align with pending rows")
+        return SubjectVMPendingActivationMetadata(
+            rows=np.asarray(metadata.rows, dtype=np.int32).copy(),
+            thought_tokens=metadata.thought_tokens, address_keys=metadata.address_keys,
+            target_candidates=metadata.target_candidates, recall_selection=metadata.recall_selection,
+            recall_parent_weights=metadata.recall_parent_weights,
+            previous_internal_event_ids=ids.copy(), causal_evidence_event_ids=metadata.causal_evidence_event_ids,
+            policy_causal_trace=metadata.policy_causal_trace,
+        )
 
     def take_pending_activation_metadata(self) -> SubjectVMPendingActivationMetadata:
         """Detach one activation's pending final-candidate metadata.
@@ -1761,6 +1973,8 @@ class SubjectVMRuntime:
             address_keys=self._pending_thought_event_address_keys,
             target_candidates=self._pending_target_candidates,
             recall_selection=selection, recall_parent_weights=weights,
+            previous_internal_event_ids=self._pending_previous_internal_event_ids,
+            causal_evidence_event_ids=self._pending_causal_evidence_event_ids,
             policy_causal_trace=self._pending_policy_causal_trace,
         )
         self.discard_pending_activation_metadata()
@@ -1774,6 +1988,8 @@ class SubjectVMRuntime:
             or self._pending_thought_event_address_keys is not None
             or self._pending_target_candidates is not None
             or self._pending_thought_event_recall is not None
+            or self._pending_previous_internal_event_ids is not None
+            or self._pending_causal_evidence_event_ids is not None
             or self._pending_policy_causal_trace is not None
         ):
             raise RuntimeError("subject_vm cannot restore pending metadata over an existing activation")
@@ -1784,6 +2000,14 @@ class SubjectVMRuntime:
             None
             if metadata.recall_selection is None or metadata.recall_parent_weights is None
             else (metadata.recall_selection, metadata.recall_parent_weights)
+        )
+        self._pending_previous_internal_event_ids = (
+            None if metadata.previous_internal_event_ids is None
+            else np.asarray(metadata.previous_internal_event_ids, dtype=np.uint64).copy()
+        )
+        self._pending_causal_evidence_event_ids = (
+            None if metadata.causal_evidence_event_ids is None
+            else np.asarray(metadata.causal_evidence_event_ids, dtype=np.uint64).copy()
         )
         self._pending_policy_causal_trace = metadata.policy_causal_trace
 
@@ -1804,6 +2028,8 @@ class SubjectVMRuntime:
         self._pending_thought_event_address_keys = None
         self._pending_target_candidates = None
         self._pending_thought_event_recall = None
+        self._pending_previous_internal_event_ids = None
+        self._pending_causal_evidence_event_ids = None
 
     def discard_pending_activation_metadata(self) -> None:
         """Discard one transient activation before a bounded internal microstep.
@@ -1937,6 +2163,7 @@ class SubjectVMRuntime:
             or self._pending_thought_event_address_keys is not None
             or self._pending_target_candidates is not None
             or self._pending_thought_event_recall is not None
+            or self._pending_previous_internal_event_ids is not None
             or self._pending_policy_causal_trace is not None
         ):
             raise RuntimeError("subject_vm cannot checkpoint a partial activation phase")
@@ -2416,6 +2643,7 @@ class SubjectVMRuntime:
             or self._pending_thought_event_address_keys is not None
             or self._pending_target_candidates is not None
             or self._pending_thought_event_recall is not None
+            or self._pending_previous_internal_event_ids is not None
             or self._pending_policy_causal_trace is not None
         ):
             raise RuntimeError("subject_vm cannot clone a partial activation phase")

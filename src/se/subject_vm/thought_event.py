@@ -19,7 +19,44 @@ from .recall_request import SubjectVMThoughtEventRecallRequest
 from .ports import SUBJECT_VM_INPUT_PORTS
 
 THOUGHT_EVENT_ARENA_SCHEMA_V1 = "se-subject-vm-thought-event-arena-t1-v1"
-THOUGHT_EVENT_ARENA_SCHEMA = "se-subject-vm-thought-event-arena-t1-v2"
+THOUGHT_EVENT_ARENA_SCHEMA_V2 = "se-subject-vm-thought-event-arena-t1-v2"
+THOUGHT_EVENT_ARENA_SCHEMA = "se-subject-vm-thought-event-arena-t1-v3"
+THOUGHT_EVENT_FINAL_COGNITION_ORDINAL = np.uint8(255)
+THOUGHT_EVENT_INTERNAL_DOMAIN_BIT = np.uint64(1 << 63)
+THOUGHT_EVENT_INTERNAL_MAX_ENTITY_ID = (1 << 31) - 1
+THOUGHT_EVENT_INTERNAL_MAX_TICK = (1 << 28) - 1
+THOUGHT_EVENT_INTERNAL_MAX_ORDINAL = 15
+
+
+def make_internal_thought_event_ids(
+    entity_ids: np.ndarray, *, tick: int, cognition_ordinal: int
+) -> np.ndarray:
+    """Build deterministic same-tick internal ThoughtEvent identities.
+
+    Bit 63 is reserved for this bounded internal-cognition domain. The remaining
+    bits injectively pack a 31-bit stable entity id, 28-bit world tick, and
+    4-bit cognition ordinal. Enabling intermediate persistence therefore fails
+    closed when those explicit bounds are exceeded rather than relying on a
+    probabilistic hash collision assumption.
+    """
+    ids = np.asarray(entity_ids, dtype=np.uint64)
+    now = int(tick)
+    ordinal = int(cognition_ordinal)
+    if ids.ndim != 1 or np.any(ids == 0) or np.any(ids > THOUGHT_EVENT_INTERNAL_MAX_ENTITY_ID):
+        raise OverflowError("internal ThoughtEvent entity IDs must be in [1, 2^31-1]")
+    if not 0 <= now <= THOUGHT_EVENT_INTERNAL_MAX_TICK:
+        raise OverflowError("internal ThoughtEvent tick exceeds 28-bit bounded identity range")
+    if not 1 <= ordinal <= THOUGHT_EVENT_INTERNAL_MAX_ORDINAL:
+        raise ValueError("internal ThoughtEvent cognition ordinal must be in [1, 15]")
+    packed = (
+        THOUGHT_EVENT_INTERNAL_DOMAIN_BIT
+        | (ids << np.uint64(32))
+        | (np.uint64(now) << np.uint64(4))
+        | np.uint64(ordinal)
+    )
+    if np.unique(packed).size != packed.size:
+        raise RuntimeError("internal ThoughtEvent identity packing is not unique")
+    return packed.astype(np.uint64, copy=False)
 
 
 @dataclass(frozen=True)
@@ -43,6 +80,7 @@ class SubjectVMThoughtEventAppendBatch:
     parent_event_ids: np.ndarray
     parent_weights: np.ndarray
     address_keys: np.ndarray | None = None
+    cognition_ordinals: np.ndarray | None = None
 
 
 @dataclass(frozen=True)
@@ -141,6 +179,7 @@ class SubjectVMThoughtEventArena:
         self.event_valid = np.zeros((e, c), dtype=bool)
         self.event_id = np.zeros((e, c), dtype=np.uint64)
         self.event_tick = np.full((e, c), -1, dtype=np.int64)
+        self.cognition_ordinal = np.zeros((e, c), dtype=np.uint8)
         self.expiry_tick = np.full((e, c), -1, dtype=np.int64)
         self.entity_id = np.zeros((e, c), dtype=np.uint64)
         self.subject_id = np.zeros((e, c), dtype=np.uint64)
@@ -162,6 +201,7 @@ class SubjectVMThoughtEventArena:
             "event_valid",
             "event_id",
             "event_tick",
+            "cognition_ordinal",
             "expiry_tick",
             "entity_id",
             "subject_id",
@@ -228,6 +268,7 @@ class SubjectVMThoughtEventArena:
         self.event_valid[row, slot] = False
         self.event_id[row, slot] = 0
         self.event_tick[row, slot] = -1
+        self.cognition_ordinal[row, slot] = 0
         self.expiry_tick[row, slot] = -1
         self.entity_id[row, slot] = 0
         self.subject_id[row, slot] = 0
@@ -312,6 +353,10 @@ class SubjectVMThoughtEventArena:
             raise ValueError("subject_vm ThoughtEvent parent weight width mismatch")
         if np.any(~np.isfinite(np.asarray(batch.tokens, dtype=np.float64))):
             raise ValueError("subject_vm ThoughtEvent tokens must be finite")
+        if batch.cognition_ordinals is not None:
+            ordinals = np.asarray(batch.cognition_ordinals, dtype=np.uint8)
+            if ordinals.shape != (count,):
+                raise ValueError("subject_vm ThoughtEvent cognition ordinals must align with rows")
         if batch.address_keys is not None:
             address_keys = np.asarray(batch.address_keys, dtype=np.float32)
             if address_keys.shape != (count, self.address_width):
@@ -354,6 +399,13 @@ class SubjectVMThoughtEventArena:
         parent_counts = np.asarray(batch.parent_count, dtype=np.int64)
         parent_ids = np.asarray(batch.parent_event_ids, dtype=np.uint64)
         parent_weights = np.asarray(batch.parent_weights, dtype=np.float32)
+        cognition_ordinals = (
+            np.full(count, THOUGHT_EVENT_FINAL_COGNITION_ORDINAL, dtype=np.uint8)
+            if batch.cognition_ordinals is None
+            else np.asarray(batch.cognition_ordinals, dtype=np.uint8)
+        )
+        if np.any(emitted & (cognition_ordinals == 0)):
+            raise ValueError("emitted subject_vm ThoughtEvent requires non-zero cognition ordinal")
 
         emitted_ids = event_ids[emitted]
         if emitted_ids.size and (
@@ -398,9 +450,15 @@ class SubjectVMThoughtEventArena:
                     raise ValueError(
                         "subject_vm ThoughtEvent parent must be a retained event of the same subject"
                     )
-                if int(self.event_tick[row, parent_slot]) >= int(batch.tick):
+                parent_tick = int(self.event_tick[row, parent_slot])
+                parent_ordinal = int(self.cognition_ordinal[row, parent_slot])
+                child_tick = int(batch.tick)
+                child_ordinal = int(cognition_ordinals[index])
+                if parent_tick > child_tick or (
+                    parent_tick == child_tick and parent_ordinal >= child_ordinal
+                ):
                     raise ValueError(
-                        "subject_vm ThoughtEvent parent must predate the child tick"
+                        "subject_vm ThoughtEvent parent must precede child in (tick, cognition_ordinal) order"
                     )
                 parent_slots.append(parent_slot)
 
@@ -427,6 +485,7 @@ class SubjectVMThoughtEventArena:
             self.event_valid[row, slot] = True
             self.event_id[row, slot] = event_ids[index]
             self.event_tick[row, slot] = np.int64(batch.tick)
+            self.cognition_ordinal[row, slot] = cognition_ordinals[index]
             self.expiry_tick[row, slot] = np.int64(
                 int(batch.tick) + self.retention_ticks
             )
@@ -501,6 +560,9 @@ class SubjectVMThoughtEventArena:
             ticks = self.event_tick[row, candidates]
             newest_tick = np.max(ticks)
             newest = candidates[ticks == newest_tick]
+            ordinals = self.cognition_ordinal[row, newest]
+            newest_ordinal = np.max(ordinals)
+            newest = newest[ordinals == newest_ordinal]
             ids = self.event_id[row, newest]
             slot = int(newest[int(np.argmax(ids))])
             selected[index] = True
@@ -625,6 +687,9 @@ class SubjectVMThoughtEventArena:
             tied_ticks = self.event_tick[row, tied]
             newest_tick = np.max(tied_ticks)
             newest = tied[tied_ticks == newest_tick]
+            tied_ordinals = self.cognition_ordinal[row, newest]
+            newest_ordinal = np.max(tied_ordinals)
+            newest = newest[tied_ordinals == newest_ordinal]
             newest_ids = self.event_id[row, newest]
             slot = int(newest[int(np.argmax(newest_ids))])
             selected[index] = True
@@ -723,6 +788,7 @@ class SubjectVMThoughtEventArena:
                 event_valid=valid,
                 event_ticks=self.event_tick[row],
                 event_ids=self.event_id[row],
+                event_ordinals=self.cognition_ordinal[row],
                 coordinate_mask=normalized_request.query_coordinate_mask[index],
                 tie_break="latest",
             )
@@ -797,10 +863,14 @@ class SubjectVMThoughtEventArena:
         valid = np.flatnonzero(self.event_valid[int(normalized[0])])
         if valid.size == 0:
             return None
-        ticks = self.event_tick[int(normalized[0]), valid]
+        row_index = int(normalized[0])
+        ticks = self.event_tick[row_index, valid]
         newest_tick = np.max(ticks)
         newest = valid[ticks == newest_tick]
-        ids = self.event_id[int(normalized[0]), newest]
+        ordinals = self.cognition_ordinal[row_index, newest]
+        newest_ordinal = np.max(ordinals)
+        newest = newest[ordinals == newest_ordinal]
+        ids = self.event_id[row_index, newest]
         return int(newest[int(np.argmax(ids))])
 
     def validate_owners(
@@ -825,6 +895,8 @@ class SubjectVMThoughtEventArena:
             raise ValueError("valid subject_vm ThoughtEvent requires non-zero identity")
         if np.any(self.event_tick[valid] < 0):
             raise ValueError("valid subject_vm ThoughtEvent requires a tick")
+        if np.any(self.cognition_ordinal[valid] == 0):
+            raise ValueError("valid subject_vm ThoughtEvent requires a cognition ordinal")
         if np.any(
             self.expiry_tick[valid]
             != self.event_tick[valid] + np.int64(self.retention_ticks)
@@ -852,6 +924,8 @@ class SubjectVMThoughtEventArena:
             raise ValueError("invalid subject_vm ThoughtEvent retained address key")
         if np.any(self.event_id[invalid] != 0):
             raise ValueError("invalid subject_vm ThoughtEvent retained identity")
+        if np.any(self.cognition_ordinal[invalid] != 0):
+            raise ValueError("invalid subject_vm ThoughtEvent retained cognition ordinal")
         expected_counts = valid.sum(axis=1, dtype=np.uint32)
         if not np.array_equal(self.event_count, expected_counts):
             raise ValueError("subject_vm ThoughtEvent event_count drifted")
@@ -879,7 +953,7 @@ class SubjectVMThoughtEventArena:
         payload: dict[str, Any],
     ) -> "SubjectVMThoughtEventArena":
         schema = payload.get("schema")
-        if schema not in {THOUGHT_EVENT_ARENA_SCHEMA, THOUGHT_EVENT_ARENA_SCHEMA_V1}:
+        if schema not in {THOUGHT_EVENT_ARENA_SCHEMA, THOUGHT_EVENT_ARENA_SCHEMA_V2, THOUGHT_EVENT_ARENA_SCHEMA_V1}:
             raise ValueError("unsupported subject_vm ThoughtEvent arena schema")
         result = cls(cfg, entity_capacity)
         expected = (
@@ -909,6 +983,8 @@ class SubjectVMThoughtEventArena:
             if name not in arrays:
                 if name == "address_key" and schema == THOUGHT_EVENT_ARENA_SCHEMA_V1:
                     continue
+                if name == "cognition_ordinal" and schema in {THOUGHT_EVENT_ARENA_SCHEMA_V1, THOUGHT_EVENT_ARENA_SCHEMA_V2}:
+                    continue
                 raise ValueError(
                     f"subject_vm ThoughtEvent checkpoint is missing array {name}"
                 )
@@ -919,6 +995,8 @@ class SubjectVMThoughtEventArena:
                     f"subject_vm ThoughtEvent checkpoint shape mismatch for {name}"
                 )
             setattr(result, name, restored.copy())
+        if schema in {THOUGHT_EVENT_ARENA_SCHEMA_V1, THOUGHT_EVENT_ARENA_SCHEMA_V2}:
+            result.cognition_ordinal[result.event_valid] = THOUGHT_EVENT_FINAL_COGNITION_ORDINAL
         result.validate_internal()
         return result
 
@@ -951,6 +1029,13 @@ class SubjectVMThoughtEventArena:
 __all__ = [
     "THOUGHT_EVENT_ARENA_SCHEMA",
     "THOUGHT_EVENT_ARENA_SCHEMA_V1",
+    "THOUGHT_EVENT_ARENA_SCHEMA_V2",
+    "THOUGHT_EVENT_FINAL_COGNITION_ORDINAL",
+    "THOUGHT_EVENT_INTERNAL_DOMAIN_BIT",
+    "THOUGHT_EVENT_INTERNAL_MAX_ENTITY_ID",
+    "THOUGHT_EVENT_INTERNAL_MAX_TICK",
+    "THOUGHT_EVENT_INTERNAL_MAX_ORDINAL",
+    "make_internal_thought_event_ids",
     "SubjectVMThoughtEventAccounting",
     "SubjectVMThoughtEventAppendBatch",
     "SubjectVMThoughtEventArena",

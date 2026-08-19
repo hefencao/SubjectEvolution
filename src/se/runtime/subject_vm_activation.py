@@ -107,6 +107,7 @@ def subject_vm_action_potentials(
     )
     selected_rows_by_step: list[int] = []
     selected_event_ids_by_step: list[tuple[int, ...]] = []
+    internal_thought_event_ids_by_step: list[tuple[int, ...]] = []
     requested_rows_by_step: list[int] = []
     executed_rows_by_step: list[int] = []
     internal_eligibility_write_steps = 0
@@ -208,6 +209,17 @@ def subject_vm_action_potentials(
                 row_count=int(continuing_rows.size),
                 token_width=int(runtime.cfg.trace.token_width),
             )
+            continuing_pending = runtime.subset_pending_activation_metadata(
+                current_pending, continuing_rows
+            )
+            intermediate_ids = np.zeros(continuing_rows.size, dtype=np.uint64)
+            if bool(getattr(micro_cfg, "persist_intermediate_thought_events", False)):
+                intermediate_ids = runtime.commit_internal_thought_events(
+                    continuing_pending, tick=int(simulation.tick), cognition_ordinal=step_index + 1
+                )
+            internal_thought_event_ids_by_step.append(
+                tuple(int(value) for value in intermediate_ids.tolist())
+            )
             input_positions = np.asarray([active_position[int(row)] for row in continuing_rows.tolist()], dtype=np.int32)
             step_contribution_rows = None
             if contribution_rows is not None:
@@ -244,6 +256,10 @@ def subject_vm_action_potentials(
             current_rows = continuing_rows
             current_contribution = current_result.contribution_trace
             current_pending = runtime.take_pending_activation_metadata()
+            if bool(getattr(micro_cfg, "persist_intermediate_thought_events", False)):
+                current_pending = runtime.attach_previous_internal_event_ids(
+                    current_pending, intermediate_ids
+                )
         else:
             final_request = current_result.emitted_recall_request
             if final_request is not None:
@@ -279,6 +295,7 @@ def subject_vm_action_potentials(
         "extra_activation_row_count": int(sum(executed_rows_by_step)),
         "selected_rows_by_step": tuple(selected_rows_by_step),
         "selected_event_ids_by_step": tuple(selected_event_ids_by_step),
+        "internal_thought_event_ids_by_step": tuple(internal_thought_event_ids_by_step),
         "internal_eligibility_write_steps": int(internal_eligibility_write_steps),
         "internal_feedback_plasticity_steps": int(internal_feedback_plasticity_steps),
         "stopped_no_request": bool(stopped_no_request),

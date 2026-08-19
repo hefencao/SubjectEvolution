@@ -1,7 +1,9 @@
 {
   "format_version": 1,
-  "active_experiment_id": "PRED-MR0",
-  "next_experiment_ids": [],
+  "active_experiment_id": "PRED-IT0",
+  "next_experiment_ids": [
+    "PRED-IT0"
+  ],
   "experiments": [
     {
       "id": "SG-55",
@@ -1866,6 +1868,61 @@
       "target_identity": "c669e4b6836b1282bfa958edd0f647c4cc5653aa12bd1bd74161bc4e20132a8e",
       "preregistration_source": "ef54a5c8634cc99e77f945b61d40902749fde84c",
       "result_summary": "Fresh 72001..72004 4/4 supported; independent raw-only 4/4 all-gates. Request densities 4/8/16 produce exact extra activation-row counts 4/8/16; stopped rows remain byte-exact to disabled control."
+    },
+    {
+      "id": "PRED-IT0",
+      "status": "DESIGN_IMPLEMENTED_NOT_RUN",
+      "evidence_class": "DEVELOPMENT",
+      "source_doc": "docs/迭代/v0.193_PRED_IT0_微步中间ThoughtEvent持久化归因.md",
+      "purpose": "Qualify same-arena persistence and ordered causal ancestry for intermediate bounded microstep activations without synthetic ObjectiveEvents or a second memory owner.",
+      "stop_conditions": [
+        "Stop if intermediate persistence requires a second memory, synthetic ObjectiveEvent, planner/Q/value/world-model/topology owner.",
+        "Stop if deterministic same-tick ordering/identity cannot be expressed in the existing ThoughtEvent arena.",
+        "Stop if default-off or v1/v2 snapshot compatibility changes legacy ThoughtEvent/MS0/MR0 behavior.",
+        "Do not count selector-only history as causal parent and do not infer learned attribution/credit from persistence."
+      ],
+      "support_conditions": [
+        "Same-tick cognition ordinal permits internal->final DAG and rejects nonpreceding parent order.",
+        "Old v1/v2 snapshots restore valid events as final ordinal 255 and latest tie-break selects final over internal same-tick event.",
+        "QE0/MS0 fixture materializes internal events with actual causal parents and final ordinary event links last internal state plus actual final causal ingress.",
+        "MR0 mixed-request materializes internal events only for continuing rows; default-off upstream behavior remains exact.",
+        "Independent raw-only assessor reproduces all frozen gates after preregistration."
+      ],
+      "protocol": {
+        "owner": "existing SubjectVMThoughtEventArena only",
+        "time_order": "lexicographic world_tick,cognition_ordinal",
+        "internal_identity": "deterministic bounded reserved-domain packing",
+        "materialization": "only rows entering another MR0 internal activation",
+        "parent_semantics": "unique previous-internal plus actual graph causal event ingress",
+        "ordinary_final": "physical event ID unchanged; cognition ordinal 255",
+        "synthetic_objective_event": false
+      },
+      "interpretation": "Bounded representation/ancestry closure only; no learned attribution, learned stopping, credit correctness, value/planning/topology claim.",
+      "discriminates_explanations": [
+        "HYP-PREDIT0-A-EXPOSURE",
+        "HYP-PREDIT0-B-OWNER",
+        "HYP-PREDIT0-C-VALUE",
+        "HYP-PREDIT0-D-SELECTION",
+        "HYP-PREDIT0-E-IDENTIFIABILITY"
+      ],
+      "new_mechanism": true,
+      "mechanism_scope": "same ThoughtEvent arena time/commit wiring over existing MR0 microsteps",
+      "mechanism_admission": {
+        "mechanism_kind": "persistence-route",
+        "unexplained_observation_evidence_ids": [
+          "EVID-PRED-MS0-DEVELOPMENT",
+          "EVID-PRED-MR0-DEVELOPMENT",
+          "EVID-PRED-IT0-OWNER-AUDIT"
+        ],
+        "existing_mechanisms_inadequate_reason": "MR0 retains graph state across internal activations but discards intermediate pending ThoughtEvent token/lineage, truncating the causal ThoughtEvent DAG."
+      },
+      "evidence_ids": [
+        "EVID-PRED-IT0-OWNER-AUDIT",
+        "EVID-PRED-IT0-IMPLEMENTATION"
+      ],
+      "stop_first_enforced": true,
+      "formal_evidence": false,
+      "runbook": "studies/d1z_subject_vm_prediction_intermediate_thought_event_pit0_v1/LOCAL_RUN_COMMANDS.md"
     }
   ]
 }

@@ -1111,6 +1111,15 @@
         "EVID-PRED-MR0-DEVELOPMENT",
         "EVID-PRED-MR0-INDEPENDENT-ASSESSMENT"
       ]
+    },
+    {
+      "id": "DEC-PRED-IT0-ADMISSION",
+      "status": "ACTIVE",
+      "decision": "Admit PRED-IT0 as an existing-ThoughtEvent-owner persistence/time-order wiring correction. Do not create microstep memory or synthetic ObjectiveEvents; parent only actual graph causal ingress/previous internal state. Formal experiment remains unauthorized until preregistration target freeze.",
+      "evidence_ids": [
+        "EVID-PRED-IT0-OWNER-AUDIT",
+        "EVID-PRED-IT0-IMPLEMENTATION"
+      ]
     }
   ]
 }
