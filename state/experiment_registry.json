@@ -1,9 +1,7 @@
 {
   "format_version": 1,
   "active_experiment_id": "PRED-MR0",
-  "next_experiment_ids": [
-    "PRED-MR0"
-  ],
+  "next_experiment_ids": [],
   "experiments": [
     {
       "id": "SG-55",
@@ -1813,7 +1811,7 @@
     },
     {
       "id": "PRED-MR0",
-      "status": "DESIGN_IMPLEMENTED_NOT_RUN",
+      "status": "PREREGISTERED",
       "evidence_class": "DEVELOPMENT",
       "source_doc": "docs/迭代/v0.193_PRED_MR0_微步逐主体选择性执行.md",
       "purpose": "Qualify row-selective execution/cost semantics for already-qualified bounded MS0 microsteps without adding cognitive depth.",
@@ -1849,7 +1847,8 @@
       "evidence_ids": [
         "EVID-PRED-MR0-OWNER-AUDIT",
         "EVID-PRED-MR0-IMPLEMENTATION",
-        "EVID-PRED-MR0-DIAGNOSTIC"
+        "EVID-PRED-MR0-DIAGNOSTIC",
+        "EVID-PRED-MR0-TARGET-FREEZE"
       ],
       "stop_first_enforced": true,
       "formal_evidence": false,
@@ -1860,7 +1859,10 @@
         ]
       },
       "runbook": "studies/d1z_subject_vm_prediction_microstep_row_selective_pmr0_v1/LOCAL_RUN_COMMANDS.md",
-      "diagnostic_summary": "71901..71904 diagnostic-only: 4/4 supported, 19/19 gates each; request density 4/8/16 yields exact extra activation-row counts 4/8/16 with stopped rows byte-exact to disabled control."
+      "diagnostic_summary": "71901..71904 diagnostic-only: 4/4 supported, 19/19 gates each; request density 4/8/16 yields exact extra activation-row counts 4/8/16 with stopped rows byte-exact to disabled control.",
+      "target_path": "studies/d1z_subject_vm_prediction_microstep_row_selective_pmr0_v1/target.json",
+      "target_identity": "c669e4b6836b1282bfa958edd0f647c4cc5653aa12bd1bd74161bc4e20132a8e",
+      "preregistration_source": "ef54a5c8634cc99e77f945b61d40902749fde84c"
     }
   ]
 }
