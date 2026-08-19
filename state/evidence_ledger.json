@@ -2031,6 +2031,28 @@
       ],
       "result": "All three failed sources fail only paired_physical_reweight_positive while combined learned attribution reweight stays positive; CI0 exact-zero controls remain healthy.",
       "claim_boundary": "Supports source-first learned-credit→behavior mapping review; does not post-hoc rehabilitate LQ0."
+    },
+    {
+      "id": "EVID-ATTR-BM0-ACTION-MAPPING",
+      "experiment_id": "ATTR-BM0",
+      "class": "POST_FORMAL_ROOT_CAUSE_AUDIT",
+      "artifacts": [
+        "docs/results/ATTR_BM0_LAYERED_ATTRIBUTION_ACTION_MAPPING_ROOT_CAUSE.md",
+        "studies/d1z_subject_vm_layered_attribution_action_mapping_abm0_v1/frozen/action_mapping_audit.json"
+      ],
+      "result": "All 3 frozen LQ0 failed recodings retain positive combined learned reweight, positive final-policy learned logit-margin reweight and positive exact Action-probability reweight despite frozen paired physical reweight 0/0/-0.25; learned credit→Action mapping is intact.",
+      "claim_boundary": "Post-hoc root-cause evidence only; does not rescore frozen LQ0 or qualify LQ1."
+    },
+    {
+      "id": "EVID-ATTR-LQ1-TARGET-FREEZE",
+      "experiment_id": "ATTR-LQ1",
+      "class": "PREREGISTRATION_TARGET",
+      "artifacts": [
+        "studies/d1z_subject_vm_layered_attribution_qualification_alq1_v1/target.json",
+        "docs/迭代/v0.193_ATTR_LQ1_最终Action映射分层归因资格化.md"
+      ],
+      "result": "Canonical ATTR-LQ1 target f5f067dcdc3ddbe76cd50b97abb1b25ac738922d0e0f71ce2143a9e40d7036c8; fresh 73701..73708 only, >=7/8, LQ0 cell controls preserved, final Action learned-margin reweight replaces only the non-necessary cross-world paired-effect-magnitude gate.",
+      "claim_boundary": "Target only; no 737xx result has been run."
     }
   ]
 }

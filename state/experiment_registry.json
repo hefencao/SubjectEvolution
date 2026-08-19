@@ -1,7 +1,9 @@
 {
   "format_version": 1,
-  "active_experiment_id": "ATTR-LQ0",
-  "next_experiment_ids": [],
+  "active_experiment_id": "ATTR-LQ1",
+  "next_experiment_ids": [
+    "ATTR-LQ1"
+  ],
   "experiments": [
     {
       "id": "SG-55",
@@ -2301,6 +2303,110 @@
         73608
       ],
       "formal_result": "5/8 fresh sources qualified; frozen target requires >=7/8; NOT_SUPPORTED."
+    },
+    {
+      "id": "ATTR-BM0",
+      "status": "COMPLETE_POSTHOC_ROOT_CAUSE_SUPPORTED",
+      "evidence_class": "DIAGNOSTIC",
+      "source_doc": "docs/results/ATTR_BM0_LAYERED_ATTRIBUTION_ACTION_MAPPING_ROOT_CAUSE.md",
+      "purpose": "Determine whether frozen LQ0 paired-physical-reweight failures reflect a learned-credit→Action mapping break or an over-strong finite-sample effect-magnitude decomposition.",
+      "stop_conditions": [
+        "Do not modify or rescore frozen LQ0.",
+        "Do not add shared runtime/owner/selector/value/Q/planner/memory/topology."
+      ],
+      "support_conditions": [
+        "All frozen failed recodings preserve positive learned stage reweight and positive direct final-policy learned mapping while both-cut isolates learned contribution."
+      ],
+      "protocol": {
+        "failed_lq0_recodings_only": true,
+        "same_trained_state_mapping_variants": [
+          "intact",
+          "ordinary-cut",
+          "internal-cut",
+          "both-cut"
+        ],
+        "fresh_qualification": false
+      },
+      "new_mechanism": false,
+      "evidence_ids": [
+        "EVID-ATTR-BM0-ACTION-MAPPING"
+      ],
+      "formal_evidence": false
+    },
+    {
+      "id": "ATTR-LQ1",
+      "status": "TARGET_FROZEN_READY_LOCAL_RUN",
+      "evidence_class": "DEVELOPMENT",
+      "source_doc": "docs/迭代/v0.193_ATTR_LQ1_最终Action映射分层归因资格化.md",
+      "purpose": "Fresh layered-attribution qualification separating learned-credit stage reweight, direct final sampled-Action mapping, and per-world paired physical causality.",
+      "stop_conditions": [
+        "Stop if shared runtime/owner/value/Q/planner/memory/world/topology changes are required.",
+        "Stop on frozen LQ0 cell-control regression.",
+        "Stop if frozen 96 episodes/24 draws/0.25 floor/7-of-8 aggregation must change.",
+        "Stop below 7/8 fresh 73701..73708; no rescue seeds or calibration."
+      ],
+      "support_conditions": [
+        "Preserve per-world combined floor, causal paired physical effect, exact recall/value/write controls and internal cut.",
+        "Direct same-trained-state final Action mapping is positive at causal stage and final-policy learned margin reweights with causal world.",
+        "At least 7/8 fresh sources qualify and independent raw-only assessor reproduces."
+      ],
+      "protocol": {
+        "training_episodes": 96,
+        "paired_probe_draws": 24,
+        "max_microsteps": 1,
+        "planned_fresh_development_seeds": [
+          73701,
+          73702,
+          73703,
+          73704,
+          73705,
+          73706,
+          73707,
+          73708
+        ],
+        "required_supported_sources": 7,
+        "record_count_per_seed": 24,
+        "mapping_variants": [
+          "intact",
+          "ordinary-cut",
+          "internal-cut",
+          "both-cut"
+        ]
+      },
+      "new_mechanism": false,
+      "existing_route_reused": "SG-38/SG-44 robbery + ATTR-IE0 + ATTR-CI0 + existing PolicyDecision diagnostics",
+      "resource_policy": {
+        "parallel_workers_required": true,
+        "required_worker_flags": [
+          "--max-workers"
+        ],
+        "record_process_isolation_required": true
+      },
+      "runbook": "studies/d1z_subject_vm_layered_attribution_qualification_alq1_v1/LOCAL_RUN_COMMANDS.md",
+      "evidence_ids": [
+        "EVID-ATTR-BM0-ACTION-MAPPING",
+        "EVID-ATTR-LQ1-TARGET-FREEZE"
+      ],
+      "target_path": "studies/d1z_subject_vm_layered_attribution_qualification_alq1_v1/target.json",
+      "target_identity": "f5f067dcdc3ddbe76cd50b97abb1b25ac738922d0e0f71ce2143a9e40d7036c8",
+      "planned_fresh_development_seeds": [
+        73701,
+        73702,
+        73703,
+        73704,
+        73705,
+        73706,
+        73707,
+        73708
+      ],
+      "formal_evidence": false,
+      "discriminates_explanations": [
+        "HYP-ATTRLQ1-A-EXPOSURE",
+        "HYP-ATTRLQ1-B-OWNER",
+        "HYP-ATTRLQ1-C-VALUE",
+        "HYP-ATTRLQ1-D-SELECTION",
+        "HYP-ATTRLQ1-E-IDENTIFIABILITY"
+      ]
     }
   ]
 }
