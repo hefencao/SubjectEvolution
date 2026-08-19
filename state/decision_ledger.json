@@ -1094,6 +1094,14 @@
         "EVID-PRED-MR0-IMPLEMENTATION",
         "EVID-PRED-MR0-DIAGNOSTIC"
       ]
+    },
+    {
+      "id": "DEC-PRED-MR0-TARGET-FREEZE",
+      "status": "ACTIVE",
+      "decision": "Freeze canonical PRED-MR0 target c669e4b6836b1282bfa958edd0f647c4cc5653aa12bd1bd74161bc4e20132a8e from authoritative preregistration source ef54a5c8634cc99e77f945b61d40902749fde84c. Formal development is restricted to fresh 72001..72004; 719xx remains diagnostic-only and target-bound source/gates may not change.",
+      "evidence_ids": [
+        "EVID-PRED-MR0-TARGET-FREEZE"
+      ]
     }
   ]
 }

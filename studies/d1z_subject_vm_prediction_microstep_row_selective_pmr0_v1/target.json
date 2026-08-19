@@ -1,0 +1,87 @@
+{
+  "schema": "se-subject-vm-pred-mr0-target-v1",
+  "stage": "PRED-MR0",
+  "evidence_class": "DEVELOPMENT",
+  "development_seeds": [
+    72001,
+    72002,
+    72003,
+    72004
+  ],
+  "diagnostic_seed_family_excluded": "719xx",
+  "parameters": {
+    "subjects": 16,
+    "request_counts": [
+      4,
+      8,
+      16
+    ],
+    "max_microsteps": 1
+  },
+  "stop_conditions": [
+    "Stop if row-selective execution requires a new cognitive owner, planner/Q/value/memory/world-model or changes MS0 query/stop semantics.",
+    "Stop if non-requesting rows change action potentials, pending ThoughtEvent token, or final recall lineage relative to microstep-disabled control.",
+    "Stop if extra activation-row count does not equal the rows that actually request the internal step.",
+    "Stop if mixed-row execution repeats internal learning writes or advances world tick.",
+    "Do not infer learned microstep usage, intermediate ThoughtEvent persistence or policy superiority from scheduler row selection."
+  ],
+  "support_conditions": [
+    "At request counts 4/8/16 of 16, only requested rows execute the internal activation and exactly those rows reach the frozen QE0 target memory.",
+    "Non-requesting rows preserve microstep-disabled action potentials and pending ThoughtEvent tokens byte-exact and retain the initial matching-failure recall lineage.",
+    "Extra activation-row count is exactly the sum of requesting rows across the density panel; no internal learning writes or world-tick advance occur.",
+    "Independent raw-only assessor reproduces all frozen gates on fresh seeds."
+  ],
+  "claim_boundary": "row-selective execution/cost semantics for already-qualified bounded MS0; not new cognitive depth, learned usage, intermediate ThoughtEvent persistence, planning or value",
+  "formal_evidence": false,
+  "source_identity": [
+    {
+      "path": "src/se/subject_vm/runtime.py",
+      "sha256": "5763c239196846bea03274d0eb9df3598986f61824ccf0e41075f83eaa95d049"
+    },
+    {
+      "path": "src/se/subject_vm/recall_request.py",
+      "sha256": "33dddda884286654531de84145f7cb077c646f97e7c539f8b45dfcf946ebb790"
+    },
+    {
+      "path": "src/se/runtime/subject_vm_activation.py",
+      "sha256": "f643a02ac47a2fb0b2abf748d8edc61d02c4048e54a6222282b056100656faaa"
+    },
+    {
+      "path": "src/se/experiments/subject_vm_prediction_bounded_cognitive_microstep.py",
+      "sha256": "f23b18828f66e6928d768dc69ddff075d34517289af8662d0dfc4131cfdfeda9"
+    },
+    {
+      "path": "src/se/experiments/subject_vm_prediction_microstep_row_selective.py",
+      "sha256": "86220320b49d25951cbe00d84f44d258ad3091eee8126e4db80293399bfede57"
+    },
+    {
+      "path": "tests/test_subject_vm_pred_ms0_bounded_cognitive_microstep.py",
+      "sha256": "df6d468ef289eb1890912c811187ccf16f12cc74e31a9e374553e35eee7c07c0"
+    },
+    {
+      "path": "tests/test_subject_vm_pred_mr0_row_selective_microstep_experiment.py",
+      "sha256": "ab4b5f570723c321a65efb9b0400a9ed8a5ca7e639e501c17fc8f51ce30e5541"
+    },
+    {
+      "path": "studies/d1z_subject_vm_prediction_microstep_row_selective_pmr0_v1/run_development.py",
+      "sha256": "15e33429040bbc8614810113eaa547a5ca5f5c1eada92180244dca43e888e16b"
+    },
+    {
+      "path": "studies/d1z_subject_vm_prediction_microstep_row_selective_pmr0_v1/independent_assessment.py",
+      "sha256": "1066ca64630c4f1852f3107f2ed28f457d16ca7df0e1be06dd47026d82df0385"
+    },
+    {
+      "path": "studies/d1z_subject_vm_prediction_microstep_row_selective_pmr0_v1/LOCAL_RUN_COMMANDS.md",
+      "sha256": "79fe9849312775c9316501aa63364ff837e0d839d6260c389bfd050e8a353599"
+    },
+    {
+      "path": "docs/results/PRED_MR0_ROW_SELECTIVE_MICROSTEP_OWNER_AUDIT.md",
+      "sha256": "6c10b26971a82d72883542268b65c2c3524862d1e2e12621ae3d669816c28098"
+    },
+    {
+      "path": "docs/迭代/v0.193_PRED_MR0_微步逐主体选择性执行.md",
+      "sha256": "f694b6c70dc88999cb2717128152eb8a5d19919b27b49e208ace7c6b1f2afdf4"
+    }
+  ],
+  "canonical_sha256": "c669e4b6836b1282bfa958edd0f647c4cc5653aa12bd1bd74161bc4e20132a8e"
+}

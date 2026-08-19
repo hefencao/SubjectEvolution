@@ -1609,6 +1609,16 @@
       ],
       "result": "71901..71904 diagnostic-only 4/4 supported, 19/19 gates each; densities 4/8/16 yield exact extra activation-row counts and stopped-row byte identity.",
       "claim_boundary": "Diagnostic-only; 719xx excluded from formal development."
+    },
+    {
+      "id": "EVID-PRED-MR0-TARGET-FREEZE",
+      "experiment_id": "PRED-MR0",
+      "class": "PREREGISTRATION_TARGET",
+      "artifacts": [
+        "studies/d1z_subject_vm_prediction_microstep_row_selective_pmr0_v1/target.json"
+      ],
+      "result": "Canonical target c669e4b6836b1282bfa958edd0f647c4cc5653aa12bd1bd74161bc4e20132a8e frozen from authoritative preregistration source ef54a5c8634cc99e77f945b61d40902749fde84c; source identity verifies 12/12 before formal execution.",
+      "claim_boundary": "Preregistration identity only; no 720xx execution yet."
     }
   ]
 }

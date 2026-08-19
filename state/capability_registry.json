@@ -458,12 +458,13 @@
     },
     {
       "id": "CAP-PRED-MR0-ROW-SELECTIVE-MICROSTEP",
-      "status": "IMPLEMENTED_DIAGNOSTIC_SUPPORTED_FORMAL_NOT_RUN",
+      "status": "PREREGISTERED_NOT_RUN",
       "owner": "Existing MS0 scheduler + QE0 requested-row mask + SubjectVM subset activation + transient pending-metadata merge",
       "evidence_ids": [
         "EVID-PRED-MR0-OWNER-AUDIT",
         "EVID-PRED-MR0-IMPLEMENTATION",
-        "EVID-PRED-MR0-DIAGNOSTIC"
+        "EVID-PRED-MR0-DIAGNOSTIC",
+        "EVID-PRED-MR0-TARGET-FREEZE"
       ],
       "supports": "row-selective bounded internal activation and deterministic extra activation-row accounting; subset QC0 fallback",
       "does_not_support": "new cognitive depth, learned use/stop, intermediate ThoughtEvent persistence, cognitive physical cost, planner/Q/value/world-model/topology"

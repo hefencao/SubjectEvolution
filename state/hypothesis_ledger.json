@@ -1639,7 +1639,7 @@
     },
     {
       "issue_id": "ISSUE-PRED-MR0",
-      "status": "ACTIVE_DIAGNOSTIC_SUPPORTED_FORMAL_NOT_RUN",
+      "status": "PREREGISTERED_NOT_RUN",
       "question": "Can already-qualified MS0 internal cognition execute only on requesting subjects so sparse microstep cost/state changes do not scale with the whole active batch?",
       "competing_explanations": [
         {
@@ -1886,7 +1886,7 @@
     },
     {
       "id": "MECH-PRED-MR0",
-      "status": "IMPLEMENTED_DIAGNOSTIC_SUPPORTED_FORMAL_NOT_RUN",
+      "status": "PREREGISTERED_NOT_RUN",
       "mechanism_kind": "scheduler-route",
       "statement": "Run existing MS0 internal activation only on rows whose emitted Shared Recall request remains active; freeze stopped rows final potentials/pending metadata and merge all final row metadata before ordinary commit.",
       "unexplained_observation_evidence_ids": [
@@ -1894,8 +1894,8 @@
         "EVID-PRED-MR0-OWNER-AUDIT"
       ],
       "existing_mechanisms_inadequate_reason": "MS0 batch-global scheduler advances compute/retained state for nonrequesting subjects. Existing subset activation exists but was not wired into scheduler/pending metadata lifecycle.",
-      "next_experiment_id": "PRED-MR0",
-      "note": "719xx diagnostic supports exact request-row scaling. Formal 720xx remains blocked until target freeze."
+      "next_experiment_id": null,
+      "note": "Canonical target c669e4b6836b frozen from prereg source ef54a5c8634c; fresh 72001..72004 authorized, 719xx diagnostic-only."
     }
   ],
   "mechanism_admission_rule": {

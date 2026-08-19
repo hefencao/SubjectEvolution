@@ -30,13 +30,11 @@
   "active_task": {
     "id": "PRED-MR0",
     "type": "DEVELOPMENT_COMPONENT",
-    "status": "DESIGN_IMPLEMENTED_NOT_RUN",
-    "purpose": "Close MS0 batch-global microstep execution by running internal activation only for requesting rows and auditing deterministic extra activation-row cost. Formal 720xx remains unauthorized until canonical target freeze; intermediate ThoughtEvent persistence remains later work."
+    "status": "PREREGISTERED_NOT_RUN",
+    "purpose": "PRED-MR0 canonical target c669e4b6836b frozen from source ef54a5c8634c; fresh 72001..72004 are the only authorized development seeds. 719xx remains diagnostic-only. Intermediate ThoughtEvent persistence remains later work."
   },
   "active_experiment_id": "PRED-MR0",
-  "next_experiment_ids": [
-    "PRED-MR0"
-  ],
+  "next_experiment_ids": [],
   "hard_blocks": [
     "TOPO-T0"
   ],
