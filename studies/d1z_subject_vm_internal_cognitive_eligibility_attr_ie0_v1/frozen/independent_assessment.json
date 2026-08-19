@@ -1,0 +1,68 @@
+{
+  "schema": "se-subject-vm-attr-ie0-independent-assessment-v1",
+  "target_sha256": "a8faa9a6c9c4f46523190eaf176171cf64436143d3501c2591b7d2e125b26d6b",
+  "source_count": 4,
+  "all_gates": true,
+  "sources": [
+    {
+      "seed": 72601,
+      "gates": {
+        "earlier_eligibility_present_and_paired": true,
+        "deeper_internal_eligibility_intact_only": true,
+        "earlier_carrier_preserved_by_cut": true,
+        "internal_feedback_plasticity_zero": true,
+        "no_internal_learned_parameter_update": true,
+        "later_feedback_updates_earlier_target_both_arms": true,
+        "later_feedback_updates_deeper_target_intact_only": true,
+        "delayed_update_counts_exact": true,
+        "internal_mark_counts_exact": true
+      },
+      "all_gates": true
+    },
+    {
+      "seed": 72602,
+      "gates": {
+        "earlier_eligibility_present_and_paired": true,
+        "deeper_internal_eligibility_intact_only": true,
+        "earlier_carrier_preserved_by_cut": true,
+        "internal_feedback_plasticity_zero": true,
+        "no_internal_learned_parameter_update": true,
+        "later_feedback_updates_earlier_target_both_arms": true,
+        "later_feedback_updates_deeper_target_intact_only": true,
+        "delayed_update_counts_exact": true,
+        "internal_mark_counts_exact": true
+      },
+      "all_gates": true
+    },
+    {
+      "seed": 72603,
+      "gates": {
+        "earlier_eligibility_present_and_paired": true,
+        "deeper_internal_eligibility_intact_only": true,
+        "earlier_carrier_preserved_by_cut": true,
+        "internal_feedback_plasticity_zero": true,
+        "no_internal_learned_parameter_update": true,
+        "later_feedback_updates_earlier_target_both_arms": true,
+        "later_feedback_updates_deeper_target_intact_only": true,
+        "delayed_update_counts_exact": true,
+        "internal_mark_counts_exact": true
+      },
+      "all_gates": true
+    },
+    {
+      "seed": 72604,
+      "gates": {
+        "earlier_eligibility_present_and_paired": true,
+        "deeper_internal_eligibility_intact_only": true,
+        "earlier_carrier_preserved_by_cut": true,
+        "internal_feedback_plasticity_zero": true,
+        "no_internal_learned_parameter_update": true,
+        "later_feedback_updates_earlier_target_both_arms": true,
+        "later_feedback_updates_deeper_target_intact_only": true,
+        "delayed_update_counts_exact": true,
+        "internal_mark_counts_exact": true
+      },
+      "all_gates": true
+    }
+  ]
+}

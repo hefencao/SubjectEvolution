@@ -1,0 +1,12 @@
+{
+  "schema": "se-subject-vm-attr-ie0-internal-cognitive-eligibility-audit-v1",
+  "target_sha256": "a8faa9a6c9c4f46523190eaf176171cf64436143d3501c2591b7d2e125b26d6b",
+  "source_count": 4,
+  "row_count": 64,
+  "earlier_paired_delayed_update_rows": 64,
+  "intact_deeper_delayed_update_rows": 64,
+  "cut_deeper_delayed_update_rows": 0,
+  "internal_feedback_plasticity_nonzero_arms": 0,
+  "all_supported": true,
+  "claim_boundary": "deeper internal cognition participation in existing distributed local-eligibility carrier only; not arbitrary-depth correct attribution or physical robbery behavior"
+}

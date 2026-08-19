@@ -489,15 +489,17 @@
     },
     {
       "id": "CAP-ATTR-IE0-INTERNAL-COGNITIVE-ELIGIBILITY",
-      "status": "PREREGISTERED_NOT_RUN",
+      "status": "DEVELOPMENT_SUPPORTED_EXISTING_DISTRIBUTED_CREDIT_ROUTE",
       "owner": "Existing Subject Graph local eligibility + delayed feedback plasticity; activation permission split only",
       "evidence_ids": [
         "EVID-ATTR-IE0-OWNER-AUDIT",
         "EVID-ATTR-IE0-IMPLEMENTATION",
         "EVID-ATTR-IE0-DIAGNOSTIC",
-        "EVID-ATTR-IE0-TARGET-FREEZE"
+        "EVID-ATTR-IE0-TARGET-FREEZE",
+        "EVID-ATTR-IE0-DEVELOPMENT",
+        "EVID-ATTR-IE0-INDEPENDENT-ASSESSMENT"
       ],
-      "supports": "candidate deeper internal cognition participation in existing distributed eligibility credit carrier while internal feedback-plasticity writes remain suppressed",
+      "supports": "deeper bounded internal activations form existing local eligibility carriers and later delayed feedback consumes them; internal feedback-plasticity writes remain suppressed",
       "does_not_support": "arbitrary-depth correct credit, direct DAG credit assignment, selected-locus production attribution, learned microstep use/stop, value/Q/planner/memory/topology"
     }
   ]

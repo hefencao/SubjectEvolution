@@ -1821,6 +1821,32 @@
       ],
       "result": "Canonical target a8faa9a6c9c4f46523190eaf176171cf64436143d3501c2591b7d2e125b26d6b frozen from authoritative source 4188ca1cb8b779f95aaee2441f429f065cac2ef0; 12/12 source identity exact. Fresh 72601..72604 not yet executed; 725xx remains diagnostic-only.",
       "claim_boundary": "Preregistration identity only; no formal development evidence yet."
+    },
+    {
+      "id": "EVID-ATTR-IE0-DEVELOPMENT",
+      "experiment_id": "ATTR-IE0",
+      "class": "DEVELOPMENT_SUPPORTED",
+      "preregistration_commit": "02fb90623447544febe91008173b4385b79a4156",
+      "artifacts": [
+        "studies/d1z_subject_vm_internal_cognitive_eligibility_attr_ie0_v1/target.json",
+        "studies/d1z_subject_vm_internal_cognitive_eligibility_attr_ie0_v1/frozen/development_report.json",
+        "studies/d1z_subject_vm_internal_cognitive_eligibility_attr_ie0_v1/frozen/internal_eligibility_audit.json",
+        "docs/results/ATTR_IE0_INTERNAL_COGNITIVE_ELIGIBILITY_DEVELOPMENT.md"
+      ],
+      "result": "Fresh 72601..72604 4/4 supported: 64/64 earlier ordinary credit paired across arms; 64/64 deeper internal delayed updates intact and 0/64 cut; internal feedback plasticity zero.",
+      "claim_boundary": "Bounded participation in existing distributed local-eligibility credit substrate only."
+    },
+    {
+      "id": "EVID-ATTR-IE0-INDEPENDENT-ASSESSMENT",
+      "experiment_id": "ATTR-IE0",
+      "class": "INDEPENDENT_RAW_ONLY_ASSESSMENT",
+      "preregistration_commit": "02fb90623447544febe91008173b4385b79a4156",
+      "artifacts": [
+        "studies/d1z_subject_vm_internal_cognitive_eligibility_attr_ie0_v1/frozen/independent_assessment.json",
+        "studies/d1z_subject_vm_internal_cognitive_eligibility_attr_ie0_v1/independent_assessment.py"
+      ],
+      "result": "Independent raw-only assessor recomputes every frozen ATTR-IE0 gate for 72601..72604 and reports 4/4 all-gates.",
+      "claim_boundary": "Assessment of frozen ATTR-IE0 gates only."
     }
   ]
 }

@@ -1,0 +1,21 @@
+{
+  "schema": "se-subject-vm-attr-ie0-development-report-v1",
+  "stage": "ATTR-IE0",
+  "target_sha256": "a8faa9a6c9c4f46523190eaf176171cf64436143d3501c2591b7d2e125b26d6b",
+  "source_count": 4,
+  "supported_source_count": 4,
+  "all_supported": true,
+  "statuses": {
+    "72601": "SUPPORTED",
+    "72602": "SUPPORTED",
+    "72603": "SUPPORTED",
+    "72604": "SUPPORTED"
+  },
+  "record_sha256": {
+    "72601": "521c2222837ebc43c5bf5b94fe680ca8e7306160da17ffd2923051f01cf3e4df",
+    "72602": "573eaacaf484f8bf61909d8d978440750745752fdfd91445ca6690c4cb07449b",
+    "72603": "d1859c86369a0ba628c2b6bedf696cb6c6ce711c89808aff08ccee46def94295",
+    "72604": "7ccb186a7dc08e55734e689eac0e5d92ccd741d414fe8112f93febae3af0dd1e"
+  },
+  "claim_boundary": "not arbitrary-depth correct attribution, learned microstep use, value/Q/planner, selected-locus production attribution, new memory or topology"
+}

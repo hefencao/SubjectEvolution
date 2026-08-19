@@ -1204,6 +1204,15 @@
       "evidence_ids": [
         "EVID-ATTR-IE0-TARGET-FREEZE"
       ]
+    },
+    {
+      "id": "DEC-ATTR-IE0-DEVELOPMENT",
+      "status": "ACCEPTED_BOUNDED",
+      "decision": "Accept ATTR-IE0 only as deeper internal cognition participation in the existing distributed local-eligibility -> delayed feedback credit substrate. Internal feedback-plasticity learned writes remain disabled. Do not infer direct DAG credit, arbitrary-depth correct attribution, robbery behavioral differentiation, value/Q/planning, selected-locus production ownership, or new memory. No next experiment pre-authorized.",
+      "evidence_ids": [
+        "EVID-ATTR-IE0-DEVELOPMENT",
+        "EVID-ATTR-IE0-INDEPENDENT-ASSESSMENT"
+      ]
     }
   ]
 }

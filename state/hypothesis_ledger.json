@@ -1762,7 +1762,7 @@
     },
     {
       "issue_id": "ISSUE-ATTR-IE0",
-      "status": "PREREGISTERED_NOT_RUN",
+      "status": "COMPLETE_BOUNDED_DEVELOPMENT_SUPPORTED",
       "question": "After IT0 restores ordered internal ThoughtEvent DAG nodes, can deeper internal cognition participate in the existing distributed eligibility->delayed-feedback credit substrate, or is the remaining gap exposure, owner/wiring, value, selection/training pressure, or identifiability?",
       "competing_explanations": [
         {
@@ -1778,11 +1778,12 @@
         {
           "id": "HYP-ATTRIE0-B-OWNER",
           "class": "B_owner_missing",
-          "status": "SUPPORTED_DIAGNOSTIC_PERMISSION_ROUTE",
+          "status": "CLOSED_EXISTING_OWNER_PERMISSION_ROUTE_SUPPORTED",
           "statement": "Existing eligibility and feedback-plasticity owners are sufficient, but one coarse enable_learning_writes switch disables eligibility on later internal activations together with feedback plasticity.",
           "evidence_ids": [
             "EVID-ATTR-IE0-OWNER-AUDIT",
-            "EVID-ATTR-IE0-IMPLEMENTATION"
+            "EVID-ATTR-IE0-IMPLEMENTATION",
+            "EVID-ATTR-IE0-DEVELOPMENT"
           ],
           "next_experiment_ids": []
         },
@@ -1809,10 +1810,12 @@
         {
           "id": "HYP-ATTRIE0-E-IDENTIFIABILITY",
           "class": "E_task_not_identifiable",
-          "status": "SUPPORTED_DIAGNOSTIC_TWO_DEPTH_ELIGIBILITY_CUT",
+          "status": "SUPPORTED_PAIRED_TWO_DEPTH_ELIGIBILITY_CUT",
           "statement": "Distinct earlier/deeper edge targets plus an internal-eligibility cut can isolate deeper credit participation while keeping delayed feedback and earlier eligibility paired.",
           "evidence_ids": [
-            "EVID-ATTR-IE0-IMPLEMENTATION"
+            "EVID-ATTR-IE0-IMPLEMENTATION",
+            "EVID-ATTR-IE0-DEVELOPMENT",
+            "EVID-ATTR-IE0-INDEPENDENT-ASSESSMENT"
           ],
           "next_experiment_ids": []
         }

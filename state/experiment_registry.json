@@ -1958,7 +1958,7 @@
     },
     {
       "id": "ATTR-IE0",
-      "status": "PREREGISTERED",
+      "status": "COMPLETE_DEVELOPMENT_SUPPORTED",
       "evidence_class": "DEVELOPMENT",
       "source_doc": "docs/迭代/v0.193_ATTR_IE0_内部认知eligibility参与.md",
       "purpose": "Test whether deeper internal microstep activations can enter the already-qualified SG-38/SG-44 distributed local-eligibility -> delayed-feedback credit substrate without repeating feedback-plasticity learned writes.",
@@ -2006,7 +2006,9 @@
         "EVID-ATTR-IE0-OWNER-AUDIT",
         "EVID-ATTR-IE0-IMPLEMENTATION",
         "EVID-ATTR-IE0-DIAGNOSTIC",
-        "EVID-ATTR-IE0-TARGET-FREEZE"
+        "EVID-ATTR-IE0-TARGET-FREEZE",
+        "EVID-ATTR-IE0-DEVELOPMENT",
+        "EVID-ATTR-IE0-INDEPENDENT-ASSESSMENT"
       ],
       "stop_first_enforced": true,
       "formal_evidence": false,
@@ -2027,7 +2029,8 @@
         72602,
         72603,
         72604
-      ]
+      ],
+      "result_summary": "Fresh 72601..72604 4/4 supported; independent raw-only 4/4 all-gates. Earlier ordinary eligibility/update is paired across arms; deeper internal eligibility and later learned update occur only intact; internal feedback plasticity remains zero."
     }
   ]
 }
