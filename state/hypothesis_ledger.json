@@ -1701,13 +1701,13 @@
     },
     {
       "issue_id": "ISSUE-PRED-IT0",
-      "status": "PREREGISTERED_NOT_RUN",
+      "status": "COMPLETE_BOUNDED_PERSISTENCE_SUPPORTED",
       "question": "Can existing ThoughtEvent ownership preserve the causal token/lineage of bounded internal microsteps without a second memory or synthetic physical event?",
       "competing_explanations": [
         {
           "id": "HYP-PREDIT0-A-EXPOSURE",
           "class": "A_signal_exposure_insufficient",
-          "status": "OPEN_NOT_TESTED",
+          "status": "OPEN_FOR_LEARNED_ATTRIBUTION_USE",
           "statement": "Natural tasks may not expose attribution-sensitive multi-hop internal events often enough; IT0 first qualifies representation mechanics.",
           "evidence_ids": [
             "EVID-PRED-IT0-OWNER-AUDIT"
@@ -1717,12 +1717,11 @@
         {
           "id": "HYP-PREDIT0-B-OWNER",
           "class": "B_owner_missing",
-          "status": "DIAGNOSTIC_SUPPORTED_EXISTING_OWNER_WIRING",
+          "status": "EXISTING_OWNER_ROUTE_CLOSED_BOUNDED",
           "statement": "MR0 discards intermediate pending token/lineage even though the existing ThoughtEvent arena can own it; same-tick ordering and commit wiring are missing.",
           "evidence_ids": [
             "EVID-PRED-IT0-OWNER-AUDIT",
-            "EVID-PRED-IT0-IMPLEMENTATION",
-            "EVID-PRED-IT0-DIAGNOSTIC"
+            "EVID-PRED-IT0-DEVELOPMENT"
           ],
           "next_experiment_ids": []
         },
@@ -1739,7 +1738,7 @@
         {
           "id": "HYP-PREDIT0-D-SELECTION",
           "class": "D_selection_pressure_insufficient",
-          "status": "OPEN_NOT_TESTED",
+          "status": "OPEN_FOR_LEARNED_ATTRIBUTION_USE",
           "statement": "IT0 does not test whether selection/training learns to use or attribute intermediate events.",
           "evidence_ids": [
             "EVID-PRED-IT0-OWNER-AUDIT"
@@ -1749,11 +1748,11 @@
         {
           "id": "HYP-PREDIT0-E-IDENTIFIABILITY",
           "class": "E_task_not_identifiable",
-          "status": "DIAGNOSTIC_SUPPORTED_PAIRED_DAG_CONTROLS",
+          "status": "SUPPORTED_PAIRED_DAG_CONTROLS",
           "statement": "Same-tick ordinal, default-off, selector-only-vs-actual-ingress, and MR0 mixed-row controls can isolate persistence semantics from cognitive-depth effects.",
           "evidence_ids": [
-            "EVID-PRED-IT0-IMPLEMENTATION",
-            "EVID-PRED-IT0-DIAGNOSTIC"
+            "EVID-PRED-IT0-DEVELOPMENT",
+            "EVID-PRED-IT0-INDEPENDENT-ASSESSMENT"
           ],
           "next_experiment_ids": []
         }
@@ -1958,7 +1957,7 @@
     },
     {
       "id": "MECH-PRED-IT0",
-      "status": "PREREGISTERED_NOT_RUN",
+      "status": "DEVELOPMENT_SUPPORTED_EXISTING_OWNER_ROUTE",
       "mechanism_kind": "persistence-route",
       "statement": "Materialize only continuing microstep activation tokens into the existing ThoughtEvent arena with bounded same-tick cognition ordinals and deterministic internal IDs; link previous internal and actual causal ingress, then link final ordinary event to last internal node.",
       "unexplained_observation_evidence_ids": [
@@ -1968,7 +1967,7 @@
       ],
       "existing_mechanisms_inadequate_reason": "Existing arena can represent events but its tick-only parent order and scheduler discard truncate intermediate microstep ancestry.",
       "next_experiment_id": null,
-      "note": "Canonical target 51c70cb6de6e frozen from source 3b21bd1ba78c; formal 72201..72204 authorized but not yet executed. 721xx excluded."
+      "note": "Fresh 72201..72204 support same-arena ordered internal ThoughtEvent persistence/ancestry. Learned attribution/credit remains unqualified."
     }
   ],
   "mechanism_admission_rule": {

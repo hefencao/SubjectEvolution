@@ -1,0 +1,21 @@
+{
+  "schema": "se-subject-vm-pred-it0-development-report-v1",
+  "stage": "PRED-IT0",
+  "target_sha256": "51c70cb6de6e55168c7f03f3db57e4bcafdb113bc885b47d69abcf56196b7590",
+  "source_count": 4,
+  "supported_source_count": 4,
+  "all_supported": true,
+  "statuses": {
+    "72201": "SUPPORTED",
+    "72202": "SUPPORTED",
+    "72203": "SUPPORTED",
+    "72204": "SUPPORTED"
+  },
+  "record_sha256": {
+    "72201": "807c1a88334eaf51fe5cbf54d42c6d9ed0ddf016aafdd9c0ef0afaabaf5a5835",
+    "72202": "df1f014ce7c95b31e6e89a834bc1ed3a0f40e4a79b9520f268eedfa831fc829f",
+    "72203": "ed2feda030c431060ab68f8f8e05b5d07e7dc2ccfecc634c7c57561160f66fae",
+    "72204": "472500a08dbf06020fdc27a3ae50838ef9e662d97f27a92525af65c1f78bff92"
+  },
+  "claim_boundary": "bounded same-arena ordered intermediate ThoughtEvent persistence for already-qualified microsteps; not learned attribution, credit correctness, useful reasoning, value/planning or topology"
+}
