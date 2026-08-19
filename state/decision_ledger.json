@@ -1247,6 +1247,16 @@
         "EVID-ATTR-LI0-DEVELOPMENT-NEGATIVE",
         "EVID-ATTR-LI0-ROOT-CAUSE-AUDIT"
       ]
+    },
+    {
+      "id": "DEC-ATTR-CI0-ADMISSION",
+      "status": "ACTIVE",
+      "decision": "Admit ATTR-CI0 as a new study-only observer qualification, not LI0 calibration. Preserve ATTR-LI0 0/4 frozen negative; do not lower its 0.15 gate. Use same-trained-state, same-keyed-probe-tick learned-path ablation to remove the independent 24+24 sampling term. 733xx diagnostic-only; 734xx unauthorized before target freeze.",
+      "evidence_ids": [
+        "EVID-ATTR-LI0-ROOT-CAUSE-AUDIT",
+        "EVID-ATTR-CI0-OWNER-AUDIT",
+        "EVID-ATTR-CI0-DIAGNOSTIC"
+      ]
     }
   ]
 }
