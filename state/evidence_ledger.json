@@ -1491,6 +1491,32 @@
       ],
       "result": "Canonical target 626539f5c71008511c5a7095d750d51388a383d4b73c3fceb61528177aede005 frozen from authoritative preregistration source bf875bd89e58528b01500dc15d4abb9518dc0176; source identity verifies 15/15 before formal execution.",
       "claim_boundary": "Preregistration identity only; no 716xx execution yet."
+    },
+    {
+      "id": "EVID-PRED-QC0-DEVELOPMENT",
+      "experiment_id": "PRED-QC0",
+      "class": "DEVELOPMENT_SUPPORTED",
+      "preregistration_commit": "0fa7cb7606553c7d3a86214f38907f13ed69a0f9",
+      "artifacts": [
+        "studies/d1z_subject_vm_prediction_cross_tick_query_carry_pqc0_v1/target.json",
+        "studies/d1z_subject_vm_prediction_cross_tick_query_carry_pqc0_v1/frozen/development_report.json",
+        "studies/d1z_subject_vm_prediction_cross_tick_query_carry_pqc0_v1/frozen/cross_tick_carry_audit.json",
+        "docs/results/PRED_QC0_CROSS_TICK_QUERY_CARRY_DEVELOPMENT.md"
+      ],
+      "result": "Fresh 71601..71604 4/4 supported: 64/64 intact age1 carries select older target; 64/64 no-exclusion controls select source/self; carry-cut/owner-mismatch/expiry zero; one-shot and source exclusion exact.",
+      "claim_boundary": "Bounded next-world-tick request transport only; no frozen-world cognition or microstep sufficiency claim."
+    },
+    {
+      "id": "EVID-PRED-QC0-INDEPENDENT-ASSESSMENT",
+      "experiment_id": "PRED-QC0",
+      "class": "INDEPENDENT_RAW_ONLY_ASSESSMENT",
+      "preregistration_commit": "0fa7cb7606553c7d3a86214f38907f13ed69a0f9",
+      "artifacts": [
+        "studies/d1z_subject_vm_prediction_cross_tick_query_carry_pqc0_v1/frozen/independent_assessment.json",
+        "studies/d1z_subject_vm_prediction_cross_tick_query_carry_pqc0_v1/independent_assessment.py"
+      ],
+      "result": "Independent raw-only assessor recomputes all 13 frozen QC0 gates for 71601..71604 and reports 4/4 all-gates.",
+      "claim_boundary": "Assessment of frozen QC0 transport/self-exclusion gates only."
     }
   ]
 }

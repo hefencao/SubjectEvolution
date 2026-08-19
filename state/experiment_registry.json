@@ -1690,7 +1690,7 @@
     },
     {
       "id": "PRED-QC0",
-      "status": "PREREGISTERED",
+      "status": "COMPLETE_DEVELOPMENT_SUPPORTED",
       "evidence_class": "DEVELOPMENT",
       "source_doc": "docs/迭代/v0.193_PRED_QC0_跨tick召回请求承接与因果非等价.md",
       "purpose": "Qualify only QE0 emitted request -> owner-safe one-shot next-activation Shared Recall carry, including mandatory source-event exclusion; separately audit why ordinary next-tick cognition is causally post-world rather than frozen-world cognition.",
@@ -1730,7 +1730,9 @@
         "EVID-PRED-QC0-OWNER-AUDIT",
         "EVID-PRED-QC0-IMPLEMENTATION",
         "EVID-PRED-QC0-DIAGNOSTIC",
-        "EVID-PRED-QC0-TARGET-FREEZE"
+        "EVID-PRED-QC0-TARGET-FREEZE",
+        "EVID-PRED-QC0-DEVELOPMENT",
+        "EVID-PRED-QC0-INDEPENDENT-ASSESSMENT"
       ],
       "stop_first_enforced": true,
       "formal_evidence": false,
@@ -1744,7 +1746,8 @@
       "diagnostic_note": "71501..71504 diagnostic-only 4/4, each 13/13 gates; intact source-excluding carry selects older target while paired no-exclusion selects just-committed self/source event. No carry/exclusion/query retuning; formal 71601..71604 unauthorized until target freeze.",
       "target_path": "studies/d1z_subject_vm_prediction_cross_tick_query_carry_pqc0_v1/target.json",
       "target_identity": "626539f5c71008511c5a7095d750d51388a383d4b73c3fceb61528177aede005",
-      "preregistration_source": "bf875bd89e58528b01500dc15d4abb9518dc0176"
+      "preregistration_source": "bf875bd89e58528b01500dc15d4abb9518dc0176",
+      "result_summary": "Fresh 71601..71604 4/4 supported; independent raw-only 4/4 all-gates. 64/64 intact age1 carries select older target; 64/64 paired no-exclusion selects just-committed self/source; carry-cut/owner-mismatch/expiry zero. Ordinary next-tick gap remains one real world transition and is not frozen-world cognition."
     }
   ]
 }

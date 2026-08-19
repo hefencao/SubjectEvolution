@@ -1,0 +1,15 @@
+{
+  "schema": "se-subject-vm-pred-qc0-cross-tick-carry-audit-v1",
+  "target_sha256": "626539f5c71008511c5a7095d750d51388a383d4b73c3fceb61528177aede005",
+  "formal_source_count": 4,
+  "row_count": 64,
+  "all_supported": true,
+  "intact_target_matches": 64,
+  "no_exclusion_self_source_matches": 64,
+  "carry_cut_selected_rows": 0,
+  "owner_mismatch_selected_rows": 0,
+  "expiry_selected_rows": 0,
+  "world_tick_gap": 1,
+  "world_gap_semantics": "ordinary-world-transition-between-activations",
+  "claim_boundary": "owner-safe one-world-tick Shared Recall request transport only; ordinary next-tick cognition is not frozen-world cognition and this audit does not prove microstep necessity."
+}
