@@ -30,13 +30,11 @@
   "active_task": {
     "id": "PRED-IT0",
     "type": "DEVELOPMENT_COMPONENT",
-    "status": "PREREGISTRATION_SOURCE_READY_AFTER_COMPATIBILITY_DIAGNOSTIC",
-    "purpose": "PRED-IT0 v1/v2 ancestry observer compatibility correction is diagnostic-stable: 72301..72304 4/4 supported and TA-01 frozen target verifies unchanged. Freeze new authoritative prereg source next; fresh 72401..72404 remain unauthorized until target freeze."
+    "status": "PREREGISTERED_NOT_RUN",
+    "purpose": "PRED-IT0 compatibility-corrected canonical target c6b87b9f1e5b frozen from source e4e3a4b835ef; fresh 72401..72404 are the only authorized development seeds. 721xx/723xx diagnostic-only; 722xx superseded."
   },
   "active_experiment_id": "PRED-IT0",
-  "next_experiment_ids": [
-    "PRED-IT0"
-  ],
+  "next_experiment_ids": [],
   "hard_blocks": [
     "TOPO-T0"
   ],

@@ -1701,7 +1701,7 @@
     },
     {
       "issue_id": "ISSUE-PRED-IT0",
-      "status": "PREREGISTRATION_SOURCE_READY_AFTER_COMPATIBILITY_DIAGNOSTIC",
+      "status": "PREREGISTERED_NOT_RUN_COMPATIBILITY_CORRECTED",
       "question": "Can existing ThoughtEvent ownership preserve the causal token/lineage of bounded internal microsteps without a second memory or synthetic physical event?",
       "competing_explanations": [
         {
@@ -1712,9 +1712,7 @@
           "evidence_ids": [
             "EVID-PRED-IT0-OWNER-AUDIT"
           ],
-          "next_experiment_ids": [
-            "PRED-IT0"
-          ]
+          "next_experiment_ids": []
         },
         {
           "id": "HYP-PREDIT0-B-OWNER",
@@ -1726,9 +1724,7 @@
             "EVID-PRED-IT0-DEVELOPMENT",
             "EVID-PRED-IT0-723-COMPAT-DIAGNOSTIC"
           ],
-          "next_experiment_ids": [
-            "PRED-IT0"
-          ]
+          "next_experiment_ids": []
         },
         {
           "id": "HYP-PREDIT0-C-VALUE",
@@ -1760,9 +1756,7 @@
             "EVID-PRED-IT0-INDEPENDENT-ASSESSMENT",
             "EVID-PRED-IT0-723-COMPAT-DIAGNOSTIC"
           ],
-          "next_experiment_ids": [
-            "PRED-IT0"
-          ]
+          "next_experiment_ids": []
         }
       ]
     }
@@ -1965,7 +1959,7 @@
     },
     {
       "id": "MECH-PRED-IT0",
-      "status": "COMPATIBILITY_DIAGNOSTIC_SUPPORTED_NOT_PREREGISTERED",
+      "status": "PREREGISTERED_NOT_RUN_COMPATIBILITY_CORRECTED",
       "mechanism_kind": "persistence-route",
       "statement": "Materialize only continuing microstep activation tokens into the existing ThoughtEvent arena with bounded same-tick cognition ordinals and deterministic internal IDs; link previous internal and actual causal ingress, then link final ordinary event to last internal node.",
       "unexplained_observation_evidence_ids": [
@@ -1974,8 +1968,8 @@
         "EVID-PRED-IT0-OWNER-AUDIT"
       ],
       "existing_mechanisms_inadequate_reason": "Existing arena can represent events but its tick-only parent order and scheduler discard truncate intermediate microstep ancestry.",
-      "next_experiment_id": "PRED-IT0",
-      "note": "72301..72304 compatibility diagnostic 4/4 after preserving TA-01 v1 observer byte-exact and moving current ordinal-aware resolver to v2. Fresh 724xx formal still blocked on new target freeze."
+      "next_experiment_id": null,
+      "note": "Compatibility-corrected target c6b87b9f1e5b frozen from source e4e3a4b835ef; 16/16 identities include legacy v1/current v2 ancestry observers. Fresh 724xx authorized but not run."
     }
   ],
   "mechanism_admission_rule": {
