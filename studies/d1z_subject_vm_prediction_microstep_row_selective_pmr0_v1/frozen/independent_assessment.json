@@ -1,0 +1,109 @@
+{
+  "schema": "se-subject-vm-pred-mr0-independent-assessment-v1",
+  "target_sha256": "c669e4b6836b1282bfa958edd0f647c4cc5653aa12bd1bd74161bc4e20132a8e",
+  "source_count": 4,
+  "supported_source_count": 4,
+  "all_gates": true,
+  "sources": [
+    {
+      "seed": 72001,
+      "gates": {
+        "density_4_only_requested_rows_execute": true,
+        "density_4_requesting_rows_reach_target": true,
+        "density_4_stopped_rows_keep_initial_parent": true,
+        "density_4_disabled_all_keep_initial_parent": true,
+        "density_4_stopped_rows_byte_exact": true,
+        "density_4_same_tick_no_learning_writes": true,
+        "density_8_only_requested_rows_execute": true,
+        "density_8_requesting_rows_reach_target": true,
+        "density_8_stopped_rows_keep_initial_parent": true,
+        "density_8_disabled_all_keep_initial_parent": true,
+        "density_8_stopped_rows_byte_exact": true,
+        "density_8_same_tick_no_learning_writes": true,
+        "density_16_only_requested_rows_execute": true,
+        "density_16_requesting_rows_reach_target": true,
+        "density_16_stopped_rows_keep_initial_parent": true,
+        "density_16_disabled_all_keep_initial_parent": true,
+        "density_16_stopped_rows_byte_exact": true,
+        "density_16_same_tick_no_learning_writes": true,
+        "extra_activation_rows_scale_exactly_with_requests": true
+      },
+      "supported": true
+    },
+    {
+      "seed": 72002,
+      "gates": {
+        "density_4_only_requested_rows_execute": true,
+        "density_4_requesting_rows_reach_target": true,
+        "density_4_stopped_rows_keep_initial_parent": true,
+        "density_4_disabled_all_keep_initial_parent": true,
+        "density_4_stopped_rows_byte_exact": true,
+        "density_4_same_tick_no_learning_writes": true,
+        "density_8_only_requested_rows_execute": true,
+        "density_8_requesting_rows_reach_target": true,
+        "density_8_stopped_rows_keep_initial_parent": true,
+        "density_8_disabled_all_keep_initial_parent": true,
+        "density_8_stopped_rows_byte_exact": true,
+        "density_8_same_tick_no_learning_writes": true,
+        "density_16_only_requested_rows_execute": true,
+        "density_16_requesting_rows_reach_target": true,
+        "density_16_stopped_rows_keep_initial_parent": true,
+        "density_16_disabled_all_keep_initial_parent": true,
+        "density_16_stopped_rows_byte_exact": true,
+        "density_16_same_tick_no_learning_writes": true,
+        "extra_activation_rows_scale_exactly_with_requests": true
+      },
+      "supported": true
+    },
+    {
+      "seed": 72003,
+      "gates": {
+        "density_4_only_requested_rows_execute": true,
+        "density_4_requesting_rows_reach_target": true,
+        "density_4_stopped_rows_keep_initial_parent": true,
+        "density_4_disabled_all_keep_initial_parent": true,
+        "density_4_stopped_rows_byte_exact": true,
+        "density_4_same_tick_no_learning_writes": true,
+        "density_8_only_requested_rows_execute": true,
+        "density_8_requesting_rows_reach_target": true,
+        "density_8_stopped_rows_keep_initial_parent": true,
+        "density_8_disabled_all_keep_initial_parent": true,
+        "density_8_stopped_rows_byte_exact": true,
+        "density_8_same_tick_no_learning_writes": true,
+        "density_16_only_requested_rows_execute": true,
+        "density_16_requesting_rows_reach_target": true,
+        "density_16_stopped_rows_keep_initial_parent": true,
+        "density_16_disabled_all_keep_initial_parent": true,
+        "density_16_stopped_rows_byte_exact": true,
+        "density_16_same_tick_no_learning_writes": true,
+        "extra_activation_rows_scale_exactly_with_requests": true
+      },
+      "supported": true
+    },
+    {
+      "seed": 72004,
+      "gates": {
+        "density_4_only_requested_rows_execute": true,
+        "density_4_requesting_rows_reach_target": true,
+        "density_4_stopped_rows_keep_initial_parent": true,
+        "density_4_disabled_all_keep_initial_parent": true,
+        "density_4_stopped_rows_byte_exact": true,
+        "density_4_same_tick_no_learning_writes": true,
+        "density_8_only_requested_rows_execute": true,
+        "density_8_requesting_rows_reach_target": true,
+        "density_8_stopped_rows_keep_initial_parent": true,
+        "density_8_disabled_all_keep_initial_parent": true,
+        "density_8_stopped_rows_byte_exact": true,
+        "density_8_same_tick_no_learning_writes": true,
+        "density_16_only_requested_rows_execute": true,
+        "density_16_requesting_rows_reach_target": true,
+        "density_16_stopped_rows_keep_initial_parent": true,
+        "density_16_disabled_all_keep_initial_parent": true,
+        "density_16_stopped_rows_byte_exact": true,
+        "density_16_same_tick_no_learning_writes": true,
+        "extra_activation_rows_scale_exactly_with_requests": true
+      },
+      "supported": true
+    }
+  ]
+}
