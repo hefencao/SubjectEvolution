@@ -1473,6 +1473,14 @@
       ],
       "result": "Default-off age-1 owner-matched carry, source-event exclusion, one-shot/expiry, production adapter routing and v21 empty-compatibility implemented; focused QC0 + upstream recall regression passes.",
       "claim_boundary": "Implementation support only; no fresh development evidence."
+    },
+    {
+      "id": "EVID-PRED-QC0-DIAGNOSTIC",
+      "experiment_id": "PRED-QC0",
+      "class": "DIAGNOSTIC_ONLY",
+      "artifacts": [],
+      "result": "Diagnostic-only 71501..71504 are 4/4 supported with all 13 transport/self-exclusion gates. Intact carry selects older target; no-exclusion control selects just-committed source/self event. No mechanism/query retuning. Entire 715xx family excluded from formal development.",
+      "claim_boundary": "Diagnostic only; not formal evidence and not microstep admission."
     }
   ]
 }
