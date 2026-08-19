@@ -1,0 +1,116 @@
+{
+  "schema": "se-subject-vm-attr-lq0-target-v1",
+  "stage": "ATTR-LQ0",
+  "evidence_class": "DEVELOPMENT",
+  "development_seeds": [
+    73601,
+    73602,
+    73603,
+    73604,
+    73605,
+    73606,
+    73607,
+    73608
+  ],
+  "diagnostic_seeds_excluded": [
+    73501,
+    73502
+  ],
+  "parameters": {
+    "training_episodes": 96,
+    "paired_probe_draws": 24,
+    "max_microsteps": 1,
+    "causal_combined_alignment_floor": 0.25,
+    "pair_action_fraction_floor": 0.98
+  },
+  "required_supported_sources": 7,
+  "stop_conditions": [
+    "Stop if LQ0 requires shared runtime/attribution owner/value/Q/planner/memory/world changes.",
+    "Stop if any learned-path control leak is hidden by paired physical observer; learned alignment gates remain exact.",
+    "Stop on frozen cell-gate failure; do not lower the 0.25 combined floor or add ordinary/internal sign gates.",
+    "Stop if fewer than 7 of 8 fresh sources qualify; do not add episodes or change probe draws after freeze."
+  ],
+  "support_conditions": [
+    "Within each qualified source, both recodings/worlds satisfy combined>=0.25, positive paired causal learned-path effect, and exact paired recall/value/write controls.",
+    "Combined early/late attribution and paired physical learned-path effect reweight in the causal-world direction for both recodings.",
+    "Internal eligibility cut removes internal learned alignment while ordinary credit remains; subdepth sign is observer-only.",
+    "At least 7 of 8 fresh 73601..73608 sources qualify and independent raw-only assessor reproduces the result."
+  ],
+  "protocol": {
+    "training_episodes": 96,
+    "paired_probe_draws": 24,
+    "max_microsteps": 1,
+    "worlds": [
+      "exposure-causal",
+      "defense-causal"
+    ],
+    "recodings": [
+      "rest-contained",
+      "signal-contained"
+    ],
+    "arms": [
+      "intact",
+      "causal-recall-cut",
+      "noncausal-recall-cut",
+      "internal-eligibility-cut",
+      "zero-value",
+      "plasticity-write-cut"
+    ],
+    "record_count_per_seed": 24,
+    "source_aggregation": "SG-44-compatible: require >=7/8 qualified fresh sources"
+  },
+  "interpretation": "new requalification only; ATTR-LI0 0/4 remains frozen negative; CI0 paired observer replaces only the statistically insufficient independent physical cut observer",
+  "claim_boundary": "combined early/late distributed attribution and causal learned-path behavior only; no per-subdepth same-sign claim, selected-locus owner, value/Q/planner/memory/topology",
+  "formal_evidence": false,
+  "source_identity": [
+    {
+      "path": "src/se/experiments/subject_vm_layered_attribution_qualification.py",
+      "sha256": "9f99d41aff87d1b2535623a7df91fc642b9fd0d13835dac481f1fb17773acd03"
+    },
+    {
+      "path": "src/se/experiments/subject_vm_layered_attribution_identifiability.py",
+      "sha256": "82d495e6909c33e00bd9de69ae249eb793ca7a08baad3fd41248c01471b68231"
+    },
+    {
+      "path": "src/se/experiments/subject_vm_layered_control_identifiability.py",
+      "sha256": "34c8831ff0bf6771cc1bd82c48f08be5a90e98d101c8a1477c32fb5e662b375f"
+    },
+    {
+      "path": "src/se/experiments/subject_vm_original_thought_attribution_sg38.py",
+      "sha256": "b77df74be4b5871c937d89a14bf9254d2c6f3e06c475b9534959b2ffbddf40d7"
+    },
+    {
+      "path": "src/se/experiments/subject_vm_original_attribution_distributed_boundary_sg44.py",
+      "sha256": "270f837661d10fd9275c1657f7dac4cd35de228bb5aad528f5f23394f1843b99"
+    },
+    {
+      "path": "tests/test_subject_vm_attr_lq0_layered_qualification.py",
+      "sha256": "957cf568416c5352e5deebf5ee4a5d1ad6a07d3eb6dafaa5e8a352af6be05262"
+    },
+    {
+      "path": "studies/d1z_subject_vm_layered_attribution_qualification_alq0_v1/run_record.py",
+      "sha256": "f0149c196bfd25b212f6b99884c08ecb3ab801b5ad139a50a56d648a5b1a73bd"
+    },
+    {
+      "path": "studies/d1z_subject_vm_layered_attribution_qualification_alq0_v1/run_development.py",
+      "sha256": "ae085a489ef9fe378ccfe1524e9b542f503e0db7a6616b4a60bca2db2285261f"
+    },
+    {
+      "path": "studies/d1z_subject_vm_layered_attribution_qualification_alq0_v1/independent_assessment.py",
+      "sha256": "b5f6634537f39468dea9f95dda03cc61b38d8a27eebc19f9b00c5b641f1a5204"
+    },
+    {
+      "path": "studies/d1z_subject_vm_layered_attribution_qualification_alq0_v1/LOCAL_RUN_COMMANDS.md",
+      "sha256": "a38765a2c43a6271fbdd15581fc6fa7412fe3fed8722e3cecd0b0b846e938f5c"
+    },
+    {
+      "path": "docs/results/ATTR_LQ0_LAYERED_ATTRIBUTION_QUALIFICATION_OWNER_AUDIT.md",
+      "sha256": "3953fdfe2adafda6aeabb6fe43becb3f4fa382dc50864ee81816dffb082791b0"
+    },
+    {
+      "path": "docs/迭代/v0.193_ATTR_LQ0_分层归因配对observer再资格化.md",
+      "sha256": "c3c48b19e66729ba8acc97093da7f4557610825210402787d058305bea66f128"
+    }
+  ],
+  "canonical_sha256": "9589d1c355132b12e895b0253071f46e9a839818f28070ec9cc60615001942e7"
+}

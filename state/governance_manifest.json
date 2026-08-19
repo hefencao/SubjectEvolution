@@ -30,8 +30,8 @@
   "active_task": {
     "id": "ATTR-LQ0",
     "type": "DEVELOPMENT_STUDY",
-    "status": "DESIGN_IMPLEMENTED_NOT_RUN",
-    "purpose": "Requalify SG-44 early/late combined distributed attribution using ATTR-CI0 paired physical controls. LI0 remains frozen negative; 735xx diagnostic-only; 736xx unauthorized before target freeze."
+    "status": "PREREGISTERED_NOT_RUN",
+    "purpose": "ATTR-LQ0 target 9589d1c35513 frozen from source 5fa61d6c0d57; fresh 73601..73608 are now the only authorized development seeds, require >=7/8. 735xx diagnostic-only; LI0 negative preserved."
   },
   "active_experiment_id": "ATTR-LQ0",
   "next_experiment_ids": [],

@@ -1989,6 +1989,16 @@
       ],
       "result": "73501: 23/24 cell gates with one inherited-style absolute-floor failure; paired controls and both reweights healthy. 73502: 24/24 gates. No gate retuning.",
       "claim_boundary": "735xx diagnostic-only; excluded from formal development."
+    },
+    {
+      "id": "EVID-ATTR-LQ0-TARGET-FREEZE",
+      "experiment_id": "ATTR-LQ0",
+      "class": "PREREGISTRATION_TARGET",
+      "artifacts": [
+        "studies/d1z_subject_vm_layered_attribution_qualification_alq0_v1/target.json"
+      ],
+      "result": "Canonical target 9589d1c355132b12e895b0253071f46e9a839818f28070ec9cc60615001942e7 frozen from authoritative source 5fa61d6c0d57bdfc219539f00ab5f4cbdfcc66e9; 12/12 source identity exact. Fresh 73601..73608 not yet executed; require >=7/8.",
+      "claim_boundary": "Preregistration identity only; no formal development evidence."
     }
   ]
 }
