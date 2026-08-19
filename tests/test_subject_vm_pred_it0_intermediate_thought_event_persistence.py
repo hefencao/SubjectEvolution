@@ -25,7 +25,7 @@ from se.subject_vm.thought_event import (
     SubjectVMThoughtEventRecallAccounting,
     make_internal_thought_event_ids,
 )
-from se.subject_vm.thought_event_causal_ancestry import resolve_causal_action_thought_ancestry
+from se.subject_vm.thought_event_causal_ancestry_v2 import resolve_causal_action_thought_ancestry
 
 
 def _enable_persistence(runtime):

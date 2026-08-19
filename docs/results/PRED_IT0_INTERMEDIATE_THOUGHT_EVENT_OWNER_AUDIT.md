@@ -37,3 +37,7 @@ The arena itself does not require an `ObjectiveEvent`. The coupling existed only
 ## Explicit non-claims
 
 This route does not establish learned attribution, correct credit magnitude/sign, learned microstep use/stop, semantic goal/failure dimensions, planner/Q/value/world model, new memory ownership, or topology insufficiency. It only restores the existing ThoughtEvent representation/DAG across already-qualified bounded microsteps.
+
+## Observer versioning compatibility
+
+TA-01 historically freezes `src/se/subject_vm/thought_event_causal_ancestry.py` byte-for-byte. IT0 therefore keeps that v1 observer byte-exact and exposes the cognition-ordinal-aware current resolver from `thought_event_causal_ancestry_v2.py`. This preserves historical observer verification without weakening target integrity or rewriting old targets.

@@ -19,14 +19,13 @@ import numpy as np
 
 from .thought_event import SubjectVMThoughtEventArena
 
-THOUGHT_EVENT_CAUSAL_ANCESTRY_SCHEMA = "se-subject-vm-thought-event-causal-ancestry-v2"
+THOUGHT_EVENT_CAUSAL_ANCESTRY_SCHEMA = "se-subject-vm-thought-event-causal-ancestry-v1"
 
 
 @dataclass(frozen=True)
 class SubjectVMThoughtEventAncestryNode:
     event_id: int
     tick: int
-    cognition_ordinal: int
     depth: int
     parent_event_ids: tuple[int, ...]
     parent_weights: tuple[float, ...]
@@ -133,7 +132,6 @@ def resolve_causal_action_thought_ancestry(
             SubjectVMThoughtEventAncestryNode(
                 event_id=event_id,
                 tick=int(arena.event_tick[row, slot]),
-                cognition_ordinal=int(arena.cognition_ordinal[row, slot]),
                 depth=depth,
                 parent_event_ids=parent_ids,
                 parent_weights=parent_weights,
@@ -147,7 +145,7 @@ def resolve_causal_action_thought_ancestry(
             if parent_id not in seen:
                 queue.append((parent_id, depth + 1))
 
-    nodes.sort(key=lambda node: (node.depth, node.tick, node.cognition_ordinal, node.event_id))
+    nodes.sort(key=lambda node: (node.depth, node.tick, node.event_id))
     max_resolved_depth = max((node.depth for node in nodes), default=-1)
     return SubjectVMThoughtEventCausalAncestry(
         subject_id=subject_id,
@@ -165,7 +163,6 @@ def audit_payload() -> dict[str, Any]:
         "schema": THOUGHT_EVENT_CAUSAL_ANCESTRY_SCHEMA,
         "root_identity": "a7-bound-canonical-action-event-id-equals-committed-ThoughtEvent-event-id",
         "ancestry_edges": "retained-ThoughtEvent-parent-event-id-only",
-        "event_time_order": "world-tick-plus-cognition-ordinal",
         "token_content_selector_input": False,
         "action_semantics_selector_input": False,
         "consequence_value_selector_input": False,

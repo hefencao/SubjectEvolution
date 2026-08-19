@@ -97,6 +97,18 @@
         "note": "--handoff-path validation requires state-first registries plus SG-57 stage boundary and knowledge->generalization next-control tokens"
       },
       "error_class": "handoff-purpose-loss"
+    },
+    {
+      "id": "INC-PRED-IT0-TA01-OBSERVER-PIN",
+      "status": "RESOLVED_BY_VERSIONED_OBSERVER_REPREREG",
+      "summary": "PRED-IT0 post-freeze FULL exposed TA-01 historical source pin on thought_event_causal_ancestry.py. Historical target was preserved; observer v1 restored byte-exact; enhanced current resolver moved to v2; 722xx final authority superseded.",
+      "error_class": "historical-source-pin-compatibility",
+      "occurrences_at_least": 1,
+      "automation": {
+        "status": "NOT_YET_REQUIRED",
+        "check_ids": [],
+        "note": "First recorded occurrence. Existing historical target integrity correctly stopped FULL; versioned observer correction preserves the frozen target. Reassess automation if this class recurs."
+      }
     }
   ]
 }

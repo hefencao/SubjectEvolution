@@ -1131,7 +1131,7 @@
     },
     {
       "id": "DEC-PRED-IT0-TARGET-FREEZE",
-      "status": "ACTIVE",
+      "status": "SUPERSEDED_POST_FREEZE_COMPATIBILITY",
       "decision": "Freeze canonical PRED-IT0 target 51c70cb6de6e55168c7f03f3db57e4bcafdb113bc885b47d69abcf56196b7590 from prereg source 3b21bd1ba78cc8847084c9689b2c527eee72645d. Formal development is restricted to fresh 72201..72204; 721xx remains diagnostic-only and target-bound source/gates may not change.",
       "evidence_ids": [
         "EVID-PRED-IT0-TARGET-FREEZE"
@@ -1139,11 +1139,27 @@
     },
     {
       "id": "DEC-PRED-IT0-DEVELOPMENT",
-      "status": "ACCEPTED_BOUNDED",
+      "status": "SUPERSEDED_POST_FREEZE_COMPATIBILITY",
       "decision": "Accept PRED-IT0 only as same-arena ordered intermediate ThoughtEvent persistence and causal ancestry representation for already-qualified microsteps. Do not infer learned attribution/credit, semantic cognition depth, useful reasoning, value/planning or topology. No next experiment pre-authorized.",
       "evidence_ids": [
         "EVID-PRED-IT0-DEVELOPMENT",
         "EVID-PRED-IT0-INDEPENDENT-ASSESSMENT"
+      ]
+    },
+    {
+      "id": "DEC-PRED-IT0-OBSERVER-VERSIONING-CORRECTION",
+      "status": "ACTIVE",
+      "decision": "Do not rewrite TA-01 historical target or weaken its source-integrity check. Restore thought_event_causal_ancestry.py v1 byte-exact, move current cognition-ordinal-aware observer to versioned v2, supersede 722xx final authority, reserve 723xx for compatibility diagnostic and 72401..72404 for fresh formal after a new target freeze.",
+      "evidence_ids": [
+        "EVID-PRED-IT0-722-SUPERSEDED-COMPATIBILITY"
+      ]
+    },
+    {
+      "id": "DEC-PRED-IT0-723-DIAGNOSTIC-FREEZE",
+      "status": "ACTIVE",
+      "decision": "Freeze entire 723xx as compatibility diagnostic-only after 4/4 stability. Preserve TA-01 v1 observer bytes and current v2 observer boundary; do not retune IT0 mechanism. Next step is a new authoritative prereg source and canonical target for fresh 72401..72404.",
+      "evidence_ids": [
+        "EVID-PRED-IT0-723-COMPAT-DIAGNOSTIC"
       ]
     }
   ]
