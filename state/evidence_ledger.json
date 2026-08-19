@@ -1967,6 +1967,28 @@
       ],
       "result": "Independent raw-only assessor reproduces all frozen ATTR-CI0 gates and reports 4/4 all-gates.",
       "claim_boundary": "Assessment of frozen CI0 observer gates only."
+    },
+    {
+      "id": "EVID-ATTR-LQ0-OWNER-AUDIT",
+      "experiment_id": "ATTR-LQ0",
+      "class": "OWNER_SOURCE_AUDIT",
+      "artifacts": [
+        "docs/results/ATTR_LQ0_LAYERED_ATTRIBUTION_QUALIFICATION_OWNER_AUDIT.md",
+        "docs/迭代/v0.193_ATTR_LQ0_分层归因配对observer再资格化.md"
+      ],
+      "result": "Existing SG-44/ATTR-IE0/CI0 owners suffice; LQ0 is study-only and restores SG-44 >=7/8 source aggregation while keeping strict cell gates.",
+      "claim_boundary": "Design/owner audit only; no formal evidence."
+    },
+    {
+      "id": "EVID-ATTR-LQ0-DIAGNOSTIC",
+      "experiment_id": "ATTR-LQ0",
+      "class": "DIAGNOSTIC_ONLY_EXCLUDED_FROM_DEVELOPMENT",
+      "artifacts": [
+        "studies/d1z_subject_vm_layered_attribution_qualification_alq0_v1/diagnostic_summary.json",
+        "tests/test_subject_vm_attr_lq0_layered_qualification.py"
+      ],
+      "result": "73501: 23/24 cell gates with one inherited-style absolute-floor failure; paired controls and both reweights healthy. 73502: 24/24 gates. No gate retuning.",
+      "claim_boundary": "735xx diagnostic-only; excluded from formal development."
     }
   ]
 }

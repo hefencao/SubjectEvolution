@@ -1,0 +1,160 @@
+{
+  "schema": "se-subject-vm-attr-lq0-diagnostic-summary-v1",
+  "diagnostic_only": true,
+  "seeds": [
+    {
+      "seed": 73501,
+      "record_count": 24,
+      "supported": false,
+      "failed_gates": [
+        "rest-contained|defense-causal|causal_combined_floor"
+      ],
+      "recodings": {
+        "rest-contained": {
+          "world_gates": {
+            "exposure-causal": {
+              "microstep_exact": true,
+              "pre_delayed_write_exact": true,
+              "pair_action_exposure": true,
+              "causal_combined_floor": true,
+              "causal_paired_effect_positive": true,
+              "causal_recall_cut_learned_zero": true,
+              "causal_recall_cut_paired_zero": true,
+              "other_stage_cut_preserves": true,
+              "zero_value_collapses": true,
+              "write_cut_collapses": true,
+              "internal_cut_isolates_internal": true
+            },
+            "defense-causal": {
+              "microstep_exact": true,
+              "pre_delayed_write_exact": true,
+              "pair_action_exposure": true,
+              "causal_combined_floor": false,
+              "causal_paired_effect_positive": true,
+              "causal_recall_cut_learned_zero": true,
+              "causal_recall_cut_paired_zero": true,
+              "other_stage_cut_preserves": true,
+              "zero_value_collapses": true,
+              "write_cut_collapses": true,
+              "internal_cut_isolates_internal": true
+            }
+          },
+          "combined_reweight": 0.7642440162599087,
+          "paired_physical_reweight": 0.5416666666666666,
+          "ordinary_reweight": 0.2116264794021845,
+          "internal_reweight": 0.5526175368577242
+        },
+        "signal-contained": {
+          "world_gates": {
+            "exposure-causal": {
+              "microstep_exact": true,
+              "pre_delayed_write_exact": true,
+              "pair_action_exposure": true,
+              "causal_combined_floor": true,
+              "causal_paired_effect_positive": true,
+              "causal_recall_cut_learned_zero": true,
+              "causal_recall_cut_paired_zero": true,
+              "other_stage_cut_preserves": true,
+              "zero_value_collapses": true,
+              "write_cut_collapses": true,
+              "internal_cut_isolates_internal": true
+            },
+            "defense-causal": {
+              "microstep_exact": true,
+              "pre_delayed_write_exact": true,
+              "pair_action_exposure": true,
+              "causal_combined_floor": true,
+              "causal_paired_effect_positive": true,
+              "causal_recall_cut_learned_zero": true,
+              "causal_recall_cut_paired_zero": true,
+              "other_stage_cut_preserves": true,
+              "zero_value_collapses": true,
+              "write_cut_collapses": true,
+              "internal_cut_isolates_internal": true
+            }
+          },
+          "combined_reweight": 1.4497542977333069,
+          "paired_physical_reweight": 0.875,
+          "ordinary_reweight": 0.12254544347524643,
+          "internal_reweight": 1.3272088542580605
+        }
+      }
+    },
+    {
+      "seed": 73502,
+      "record_count": 24,
+      "supported": true,
+      "failed_gates": [],
+      "recodings": {
+        "rest-contained": {
+          "world_gates": {
+            "exposure-causal": {
+              "microstep_exact": true,
+              "pre_delayed_write_exact": true,
+              "pair_action_exposure": true,
+              "causal_combined_floor": true,
+              "causal_paired_effect_positive": true,
+              "causal_recall_cut_learned_zero": true,
+              "causal_recall_cut_paired_zero": true,
+              "other_stage_cut_preserves": true,
+              "zero_value_collapses": true,
+              "write_cut_collapses": true,
+              "internal_cut_isolates_internal": true
+            },
+            "defense-causal": {
+              "microstep_exact": true,
+              "pre_delayed_write_exact": true,
+              "pair_action_exposure": true,
+              "causal_combined_floor": true,
+              "causal_paired_effect_positive": true,
+              "causal_recall_cut_learned_zero": true,
+              "causal_recall_cut_paired_zero": true,
+              "other_stage_cut_preserves": true,
+              "zero_value_collapses": true,
+              "write_cut_collapses": true,
+              "internal_cut_isolates_internal": true
+            }
+          },
+          "combined_reweight": 0.8103630896657705,
+          "paired_physical_reweight": 0.9166666666666667,
+          "ordinary_reweight": 0.18805553019046783,
+          "internal_reweight": 0.6223075594753027
+        },
+        "signal-contained": {
+          "world_gates": {
+            "exposure-causal": {
+              "microstep_exact": true,
+              "pre_delayed_write_exact": true,
+              "pair_action_exposure": true,
+              "causal_combined_floor": true,
+              "causal_paired_effect_positive": true,
+              "causal_recall_cut_learned_zero": true,
+              "causal_recall_cut_paired_zero": true,
+              "other_stage_cut_preserves": true,
+              "zero_value_collapses": true,
+              "write_cut_collapses": true,
+              "internal_cut_isolates_internal": true
+            },
+            "defense-causal": {
+              "microstep_exact": true,
+              "pre_delayed_write_exact": true,
+              "pair_action_exposure": true,
+              "causal_combined_floor": true,
+              "causal_paired_effect_positive": true,
+              "causal_recall_cut_learned_zero": true,
+              "causal_recall_cut_paired_zero": true,
+              "other_stage_cut_preserves": true,
+              "zero_value_collapses": true,
+              "write_cut_collapses": true,
+              "internal_cut_isolates_internal": true
+            }
+          },
+          "combined_reweight": 1.5612252596765757,
+          "paired_physical_reweight": 1.7083333333333333,
+          "ordinary_reweight": 0.24795354902744293,
+          "internal_reweight": 1.3132717106491327
+        }
+      }
+    }
+  ]
+}
