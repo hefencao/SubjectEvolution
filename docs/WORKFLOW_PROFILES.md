@@ -131,10 +131,18 @@ OK: exact replay 14dd8e3 -> 1e0556a via 1 package(s)
 必须同时提供：
 
 1. **独立增量 Exact Patch Replay 工件**：供已有仓库通过上述 `se-workspace patch replay` 更新；
-2. **完整项目灾难恢复 ZIP**：tracked worktree + 真实完整 `.git`，只用于新环境、仓库损坏或操作员主动灾备恢复；
+2. **完整项目灾难恢复 ZIP**：tracked worktree + 真实完整 `.git`，只用于新环境、仓库损坏或操作员主动灾备恢复；必须由 `scripts/package_disaster_recovery_archive.py` 生成，不得用手工 zip 或无 `.git` 的 source snapshot 冒充；
 3. validation/delivery report 与 SHA manifest。
 
-完整包不得代替日常增量 patch。
+标准灾备打包入口：
+
+```bash
+PYTHONPATH=src python scripts/package_disaster_recovery_archive.py \
+  --project . \
+  --output <SubjectEvolution_vNNN_full_git.zip>
+```
+
+`scripts/package_project_archive.py` 只生成 portable **source snapshot**（明确不含 `.git`），不满足本节的灾难恢复交付合同。完整灾备包也不得代替日常增量 patch。
 
 ### 4.3 Exact Replay 验收
 

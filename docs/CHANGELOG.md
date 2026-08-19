@@ -1,5 +1,10 @@
 # Changelog
 
+## v0.195.0
+
+- 新增 `scripts/package_disaster_recovery_archive.py`：灾难恢复包由脚本直接封装 tracked worktree + 真实完整 `.git`，并在打包前验证 exact HEAD/branch、clean status 与 `git fsck --full --no-dangling`；routine update 仍只使用 Exact Patch Replay。
+- `package_project_archive.py` 明确保留为无 `.git` 的 portable source snapshot，避免 source archive 与 full-Git disaster recovery 再次职责混淆。
+
 ## v0.194.0
 
 - ATTR-LQ1F fresh formal `73801..73808` 在 replacement target `ee5391e1…` 下冻结为 `6/8 NOT_SUPPORTED`，independent raw-only 逐 seed 完全复现；73802 仅失败一个 other-stage preservation gate，73806 的 retained ordinary 反向 relative credit 压过 internal transient 正向 credit，direct final-policy stage reweight 同步为负。
