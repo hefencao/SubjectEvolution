@@ -246,3 +246,148 @@ def test_ms0_budget_exhaustion_can_fall_back_to_qc0_next_tick_carry(monkeypatch:
     )
     assert carried is not None
     assert np.all(carried.requested)
+
+
+def test_ms0_mixed_request_rows_only_execute_internal_step(monkeypatch: pytest.MonkeyPatch) -> None:
+    p = qe0.Parameters()
+    base = qe0._runtime(p)
+    fixture = qe0._fixture(base, 71705, p)
+    rows = np.arange(p.subjects, dtype=np.int32)
+    requesting = rows[::2]
+    stopped = rows[1::2]
+    assert base.storage is not None
+    # Preserve the same initial LRQ0 selection for every row, but remove the
+    # historical-error ingress that drives QE0 request emission on half of them.
+    base.storage.node_feedback_gate[stopped, 0] = np.float32(0.0)
+    base.storage.validate_internal()
+
+    enabled = _enable_microstep(base.clone(), max_microsteps=1)
+    disabled = base.clone()
+    initial_enabled = qe0._initial_request(fixture, p, source="neutral-predictor")
+    initial_disabled = qe0._initial_request(fixture, p, source="neutral-predictor")
+    monkeypatch.setattr(enabled, "consume_carried_recall_request", lambda **_kwargs: initial_enabled)
+    monkeypatch.setattr(disabled, "consume_carried_recall_request", lambda **_kwargs: initial_disabled)
+    monkeypatch.setattr(
+        adapter,
+        "build_objective_input_ports",
+        lambda **_kwargs: np.zeros((p.subjects, 16), dtype=np.float32),
+    )
+    sim_enabled, active = _simulation(enabled, p)
+    sim_disabled, _ = _simulation(disabled, p)
+    info = SimpleNamespace(
+        signals=np.zeros((p.subjects, 1), np.float32),
+        subject_vm_signals=None,
+        uncertainty=np.zeros(p.subjects, np.float32),
+    )
+    pot_enabled = adapter.subject_vm_action_potentials(
+        sim_enabled, active, np.ones(p.subjects, np.float32) * 5,
+        np.zeros((p.subjects, 4), np.float32), info,
+    )
+    pot_disabled = adapter.subject_vm_action_potentials(
+        sim_disabled, active, np.ones(p.subjects, np.float32) * 5,
+        np.zeros((p.subjects, 4), np.float32), info,
+    )
+    assert pot_enabled is not None and pot_disabled is not None
+    trace = enabled.last_cognitive_microstep_trace
+    assert trace is not None
+    assert trace["executed_microsteps"] == 1
+    assert trace["requested_rows_by_step"] == (requesting.size,)
+    assert trace["executed_rows_by_step"] == (requesting.size,)
+    assert trace["extra_activation_row_count"] == requesting.size
+    # Rows that did not request another cognitive step stay byte-identical to
+    # the one-activation control, rather than being dragged through the batch.
+    np.testing.assert_array_equal(pot_enabled[stopped], pot_disabled[stopped])
+    assert enabled._pending_thought_tokens is not None
+    assert disabled._pending_thought_tokens is not None
+    np.testing.assert_array_equal(
+        enabled._pending_thought_tokens.tokens[stopped],
+        disabled._pending_thought_tokens.tokens[stopped],
+    )
+    # Final pending lineage is row-local: continued rows end at the target
+    # recall, stopped rows retain their original matching-failure parent.
+    assert enabled._pending_thought_event_recall is not None
+    final_selection, _weights = enabled._pending_thought_event_recall
+    np.testing.assert_array_equal(final_selection.event_ids[requesting], fixture["target_ids"][requesting])
+    np.testing.assert_array_equal(final_selection.event_ids[stopped], fixture["match_ids"][stopped])
+
+
+def test_ms0_mixed_budget_stages_only_remaining_requested_rows_to_qc0(monkeypatch: pytest.MonkeyPatch) -> None:
+    p = qe0.Parameters()
+    rt = _enable_microstep(qe0._runtime(p), max_microsteps=1, carry=True)
+    fixture = qe0._fixture(rt, 71706, p)
+    rows = np.arange(p.subjects, dtype=np.int32)
+    requesting = rows[::2]
+    # Make the target memory produce another request, so the one allowed
+    # microstep exhausts its budget for only the rows that entered it.
+    assert rt.trace_storage is not None and rt.storage is not None
+    target_batch = qe0._objective(rt, tick=p.target_event_tick, ids=fixture["target_ids"])
+    target_tokens = SubjectVMThoughtTokenBatch(
+        tick=p.target_event_tick,
+        rows=rows,
+        emitted=np.ones(p.subjects, dtype=bool),
+        tokens=fixture["target"].copy(),
+        action_potentials=np.zeros((p.subjects, len(qe0.Action)), dtype=np.float32),
+    )
+    rt.trace_storage.append(
+        target_batch,
+        target_tokens,
+        owner_entity_ids=rt.storage.owner_entity_id,
+        owner_subject_ids=rt.storage.owner_subject_id,
+        accounting=rt.trace_accounting,
+    )
+    predicted = np.zeros((p.subjects, 21), dtype=np.float32)
+    error = np.zeros_like(predicted)
+    error[:, 0] = np.float32(p.historical_error_value)
+    rt.trace_storage.record_prediction_settlement(
+        SubjectVMPredictionSettlementBatch(
+            tick=p.target_event_tick,
+            rows=rows,
+            settled=np.ones(p.subjects, dtype=bool),
+            commitment_serial=fixture["target_ids"] + np.uint64(100),
+            commitment_action_ids=np.full(p.subjects, int(qe0.Action.HARVEST), dtype=np.int16),
+            event_ids=fixture["target_ids"].copy(),
+            prediction_values=predicted,
+            realized_values=predicted + error,
+            error_values=error,
+            write_applied=np.zeros(p.subjects, dtype=bool),
+            updated_node_count=np.zeros(p.subjects, dtype=np.uint16),
+            updated_edge_count=np.zeros(p.subjects, dtype=np.uint16),
+        )
+    )
+    initial = qe0._initial_request(fixture, p, source="neutral-predictor")
+    requested = np.zeros(p.subjects, dtype=bool)
+    requested[requesting] = True
+    initial = type(initial)(
+        query_schema=initial.query_schema,
+        request_source=initial.request_source,
+        requested=requested,
+        query_tokens=initial.query_tokens,
+        query_coordinate_mask=initial.query_coordinate_mask,
+        excluded_event_ids=initial.excluded_event_ids,
+    )
+    monkeypatch.setattr(rt, "consume_carried_recall_request", lambda **_kwargs: initial)
+    monkeypatch.setattr(adapter, "build_objective_input_ports", lambda **_kwargs: np.zeros((p.subjects, 16), np.float32))
+    sim, active = _simulation(rt, p)
+    adapter.subject_vm_action_potentials(
+        sim, active, np.ones(p.subjects, np.float32) * 5,
+        np.zeros((p.subjects, 4), np.float32),
+        SimpleNamespace(signals=np.zeros((p.subjects,1),np.float32), subject_vm_signals=None, uncertainty=np.zeros(p.subjects,np.float32)),
+    )
+    trace = rt.last_cognitive_microstep_trace
+    assert trace is not None
+    assert trace["executed_rows_by_step"] == (requesting.size,)
+    assert trace["budget_exhausted"] is True
+    current_ids = fixture["dist_ids"] + np.uint64(20_000_000)
+    rt.commit_objective_events(qe0._objective(rt, tick=p.activation_tick, ids=current_ids))
+    assert rt.carried_recall_request is not None
+    np.testing.assert_array_equal(rt.carried_recall_request.rows, requesting)
+    carried = rt.consume_carried_recall_request(
+        rows=active,
+        entity_ids=rt.storage.owner_entity_id,
+        subject_ids=rt.storage.owner_subject_id,
+        tick=p.activation_tick + 1,
+    )
+    assert carried is not None
+    expected = np.zeros(p.subjects, dtype=bool)
+    expected[requesting] = True
+    np.testing.assert_array_equal(carried.requested, expected)

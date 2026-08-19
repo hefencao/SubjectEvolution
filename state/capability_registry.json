@@ -455,6 +455,18 @@
       ],
       "supports": "bounded default-off same-world-tick Shared Recall->Subject Graph cycles; event-driven early stop; zero repeated learning writes; bounded QC0 fallback after budget exhaustion",
       "does_not_support": "open-ended cognition, autonomous learned depth/stop, persistent intermediate ThoughtEvent memory, planner/Q/value/world-model/topology, or natural-task policy superiority"
+    },
+    {
+      "id": "CAP-PRED-MR0-ROW-SELECTIVE-MICROSTEP",
+      "status": "IMPLEMENTED_DIAGNOSTIC_SUPPORTED_FORMAL_NOT_RUN",
+      "owner": "Existing MS0 scheduler + QE0 requested-row mask + SubjectVM subset activation + transient pending-metadata merge",
+      "evidence_ids": [
+        "EVID-PRED-MR0-OWNER-AUDIT",
+        "EVID-PRED-MR0-IMPLEMENTATION",
+        "EVID-PRED-MR0-DIAGNOSTIC"
+      ],
+      "supports": "row-selective bounded internal activation and deterministic extra activation-row accounting; subset QC0 fallback",
+      "does_not_support": "new cognitive depth, learned use/stop, intermediate ThoughtEvent persistence, cognitive physical cost, planner/Q/value/world-model/topology"
     }
   ]
 }

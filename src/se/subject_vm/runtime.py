@@ -121,6 +121,212 @@ RUNTIME_SCHEMA = "se-subject-vm-runtime-v22"
 
 
 @dataclass(frozen=True)
+class SubjectVMPendingActivationMetadata:
+    """Transient final-candidate metadata for disjoint SubjectVM rows.
+
+    Scheduler plumbing only: never serialized, inherited, used as memory, or
+    interpreted as value.  A bounded cognitive scheduler may freeze rows that
+    have stopped requesting further cognition while only still-requesting rows
+    execute another activation, then merge the disjoint final pieces before the
+    ordinary ObjectiveEvent/ThoughtEvent commit.
+    """
+
+    rows: np.ndarray
+    thought_tokens: SubjectVMThoughtTokenBatch | None
+    address_keys: np.ndarray | None
+    target_candidates: SubjectVMTargetCandidateBatch | None
+    recall_selection: SubjectVMThoughtEventRecallSelectionBatch | None
+    recall_parent_weights: np.ndarray | None
+    policy_causal_trace: SubjectVMPolicyCausalTraceBatch | None
+
+
+def _positions_for_rows(source_rows: np.ndarray, rows: np.ndarray) -> np.ndarray:
+    source = np.asarray(source_rows, dtype=np.int32)
+    wanted = np.asarray(rows, dtype=np.int32)
+    if wanted.ndim != 1 or np.unique(wanted).size != wanted.size:
+        raise ValueError("subject_vm pending metadata rows must be unique one-dimensional indices")
+    positions = np.empty(wanted.size, dtype=np.int32)
+    for index, row in enumerate(wanted.tolist()):
+        matches = np.flatnonzero(source == int(row))
+        if matches.size != 1:
+            raise ValueError("subject_vm pending metadata row is absent or duplicated")
+        positions[index] = np.int32(matches[0])
+    return positions
+
+
+def _slice_pending_metadata(
+    metadata: SubjectVMPendingActivationMetadata, rows: np.ndarray
+) -> SubjectVMPendingActivationMetadata:
+    wanted = np.asarray(rows, dtype=np.int32)
+    pos = _positions_for_rows(metadata.rows, wanted)
+    tokens = metadata.thought_tokens
+    sliced_tokens = None if tokens is None else SubjectVMThoughtTokenBatch(
+        tick=int(tokens.tick), rows=wanted.copy(),
+        emitted=np.asarray(tokens.emitted, dtype=bool)[pos].copy(),
+        tokens=np.asarray(tokens.tokens, dtype=np.float32)[pos].copy(),
+        action_potentials=np.asarray(tokens.action_potentials, dtype=np.float32)[pos].copy(),
+    )
+    candidates = metadata.target_candidates
+    sliced_candidates = None if candidates is None else SubjectVMTargetCandidateBatch(
+        tick=int(candidates.tick), rows=wanted.copy(),
+        target_kind=np.asarray(candidates.target_kind)[pos].copy(),
+        target_index=np.asarray(candidates.target_index)[pos].copy(),
+        target_id=np.asarray(candidates.target_id)[pos].copy(),
+        eligibility_value=np.asarray(candidates.eligibility_value)[pos].copy(),
+        eligibility_age=np.asarray(candidates.eligibility_age)[pos].copy(),
+    )
+    selection = metadata.recall_selection
+    sliced_selection = None if selection is None else SubjectVMThoughtEventRecallSelectionBatch(
+        tick=int(selection.tick), rows=wanted.copy(),
+        selected=np.asarray(selection.selected, dtype=bool)[pos].copy(),
+        event_ids=np.asarray(selection.event_ids, dtype=np.uint64)[pos].copy(),
+        event_ticks=np.asarray(selection.event_ticks, dtype=np.int64)[pos].copy(),
+        raw_tokens=np.asarray(selection.raw_tokens, dtype=np.float32)[pos].copy(),
+        recalled_tokens=np.asarray(selection.recalled_tokens, dtype=np.float32)[pos].copy(),
+        content_mode=str(selection.content_mode),
+        similarities=(None if selection.similarities is None else np.asarray(selection.similarities, dtype=np.float32)[pos].copy()),
+        request_source=str(selection.request_source), query_schema=str(selection.query_schema),
+    )
+    causal = metadata.policy_causal_trace
+    sliced_causal = None if causal is None else SubjectVMPolicyCausalTraceBatch(
+        tick=int(causal.tick), rows=wanted.copy(),
+        node_execution_rank=np.asarray(causal.node_execution_rank)[pos].copy(),
+        node_local_derivative=np.asarray(causal.node_local_derivative)[pos].copy(),
+        edge_transmitted=np.asarray(causal.edge_transmitted)[pos].copy(),
+        edge_gate_derivative=np.asarray(causal.edge_gate_derivative)[pos].copy(),
+        edge_source_derivative=np.asarray(causal.edge_source_derivative)[pos].copy(),
+        output_clip_derivative=np.asarray(causal.output_clip_derivative)[pos].copy(),
+    )
+    return SubjectVMPendingActivationMetadata(
+        rows=wanted.copy(), thought_tokens=sliced_tokens,
+        address_keys=(None if metadata.address_keys is None else np.asarray(metadata.address_keys, dtype=np.float32)[pos].copy()),
+        target_candidates=sliced_candidates, recall_selection=sliced_selection,
+        recall_parent_weights=(None if metadata.recall_parent_weights is None else np.asarray(metadata.recall_parent_weights, dtype=np.float32)[pos].copy()),
+        policy_causal_trace=sliced_causal,
+    )
+
+
+def _merge_optional_array(parts: list[np.ndarray | None], order: np.ndarray) -> np.ndarray | None:
+    if all(part is None for part in parts):
+        return None
+    if any(part is None for part in parts):
+        raise ValueError("subject_vm pending metadata optional array presence differs across row groups")
+    return np.concatenate([np.asarray(part) for part in parts], axis=0)[order].copy()
+
+
+def _merge_pending_metadata(
+    parts: list[SubjectVMPendingActivationMetadata], *, row_order: np.ndarray
+) -> SubjectVMPendingActivationMetadata:
+    if not parts:
+        raise ValueError("subject_vm pending metadata merge requires at least one part")
+    target_rows = np.asarray(row_order, dtype=np.int32)
+    concatenated_rows = np.concatenate([np.asarray(part.rows, dtype=np.int32) for part in parts])
+    if np.unique(concatenated_rows).size != concatenated_rows.size:
+        raise ValueError("subject_vm pending metadata merge rows overlap")
+    if set(concatenated_rows.tolist()) != set(target_rows.tolist()):
+        raise ValueError("subject_vm pending metadata merge does not cover final row order")
+    row_position = {int(row): index for index, row in enumerate(concatenated_rows.tolist())}
+    order = np.asarray([row_position[int(row)] for row in target_rows.tolist()], dtype=np.int32)
+
+    token_parts = [part.thought_tokens for part in parts]
+    if all(value is None for value in token_parts):
+        merged_tokens = None
+    else:
+        if any(value is None for value in token_parts):
+            raise ValueError("subject_vm pending thought-token presence differs across row groups")
+        ticks = {int(value.tick) for value in token_parts if value is not None}
+        if len(ticks) != 1:
+            raise ValueError("subject_vm pending thought-token ticks differ")
+        merged_tokens = SubjectVMThoughtTokenBatch(
+            tick=ticks.pop(), rows=target_rows.copy(),
+            emitted=np.concatenate([np.asarray(value.emitted, dtype=bool) for value in token_parts if value is not None])[order].copy(),
+            tokens=np.concatenate([np.asarray(value.tokens, dtype=np.float32) for value in token_parts if value is not None], axis=0)[order].copy(),
+            action_potentials=np.concatenate([np.asarray(value.action_potentials, dtype=np.float32) for value in token_parts if value is not None], axis=0)[order].copy(),
+        )
+
+    candidate_parts = [part.target_candidates for part in parts]
+    if all(value is None for value in candidate_parts):
+        merged_candidates = None
+    else:
+        if any(value is None for value in candidate_parts):
+            raise ValueError("subject_vm pending target-candidate presence differs across row groups")
+        ticks = {int(value.tick) for value in candidate_parts if value is not None}
+        if len(ticks) != 1:
+            raise ValueError("subject_vm pending target-candidate ticks differ")
+        def ccat(name: str) -> np.ndarray:
+            return np.concatenate([np.asarray(getattr(value, name)) for value in candidate_parts if value is not None], axis=0)[order].copy()
+        merged_candidates = SubjectVMTargetCandidateBatch(
+            tick=ticks.pop(), rows=target_rows.copy(), target_kind=ccat('target_kind'),
+            target_index=ccat('target_index'), target_id=ccat('target_id'),
+            eligibility_value=ccat('eligibility_value'), eligibility_age=ccat('eligibility_age'),
+        )
+
+    selection_parts = [part.recall_selection for part in parts]
+    if all(value is None for value in selection_parts):
+        merged_selection = None
+        merged_weights = None
+    else:
+        template = next(value for value in selection_parts if value is not None)
+        token_width = int(np.asarray(template.raw_tokens).shape[1])
+        normalized: list[SubjectVMThoughtEventRecallSelectionBatch] = []
+        weights: list[np.ndarray] = []
+        for part, value in zip(parts, selection_parts, strict=True):
+            count = int(np.asarray(part.rows).size)
+            if value is None:
+                normalized.append(SubjectVMThoughtEventRecallSelectionBatch(
+                    tick=int(template.tick), rows=np.asarray(part.rows, dtype=np.int32).copy(),
+                    selected=np.zeros(count, dtype=bool), event_ids=np.zeros(count, dtype=np.uint64),
+                    event_ticks=np.full(count, -1, dtype=np.int64), raw_tokens=np.zeros((count, token_width), dtype=np.float32),
+                    recalled_tokens=np.zeros((count, token_width), dtype=np.float32), content_mode=str(template.content_mode),
+                    similarities=(None if template.similarities is None else np.zeros(count, dtype=np.float32)),
+                    request_source='none', query_schema=str(template.query_schema),
+                ))
+                weights.append(np.zeros(count, dtype=np.float32))
+            else:
+                if value.content_mode != template.content_mode or value.query_schema != template.query_schema:
+                    raise ValueError("subject_vm pending recall selection schemas differ across row groups")
+                normalized.append(value)
+                weights.append(np.zeros(count, dtype=np.float32) if part.recall_parent_weights is None else np.asarray(part.recall_parent_weights, dtype=np.float32))
+        def scat(name: str, dtype=None) -> np.ndarray:
+            return np.concatenate([np.asarray(getattr(value, name), dtype=dtype) for value in normalized], axis=0)[order].copy()
+        merged_selection = SubjectVMThoughtEventRecallSelectionBatch(
+            tick=int(template.tick), rows=target_rows.copy(), selected=scat('selected', bool),
+            event_ids=scat('event_ids', np.uint64), event_ticks=scat('event_ticks', np.int64),
+            raw_tokens=scat('raw_tokens', np.float32), recalled_tokens=scat('recalled_tokens', np.float32),
+            content_mode=str(template.content_mode),
+            similarities=(None if template.similarities is None else scat('similarities', np.float32)),
+            request_source='mixed-final-microstep-selection', query_schema=str(template.query_schema),
+        )
+        merged_weights = np.concatenate(weights)[order].copy()
+
+    causal_parts = [part.policy_causal_trace for part in parts]
+    if all(value is None for value in causal_parts):
+        merged_causal = None
+    else:
+        if any(value is None for value in causal_parts):
+            raise ValueError("subject_vm pending causal-trace presence differs across row groups")
+        ticks = {int(value.tick) for value in causal_parts if value is not None}
+        if len(ticks) != 1:
+            raise ValueError("subject_vm pending causal-trace ticks differ")
+        def pcat(name: str) -> np.ndarray:
+            return np.concatenate([np.asarray(getattr(value, name)) for value in causal_parts if value is not None], axis=0)[order].copy()
+        merged_causal = SubjectVMPolicyCausalTraceBatch(
+            tick=ticks.pop(), rows=target_rows.copy(), node_execution_rank=pcat('node_execution_rank'),
+            node_local_derivative=pcat('node_local_derivative'), edge_transmitted=pcat('edge_transmitted'),
+            edge_gate_derivative=pcat('edge_gate_derivative'), edge_source_derivative=pcat('edge_source_derivative'),
+            output_clip_derivative=pcat('output_clip_derivative'),
+        )
+
+    return SubjectVMPendingActivationMetadata(
+        rows=target_rows.copy(), thought_tokens=merged_tokens,
+        address_keys=_merge_optional_array([part.address_keys for part in parts], order),
+        target_candidates=merged_candidates, recall_selection=merged_selection,
+        recall_parent_weights=merged_weights, policy_causal_trace=merged_causal,
+    )
+
+
+
+@dataclass(frozen=True)
 class SubjectVMDeviceContract:
     schema: str
     host_authoritative: bool
@@ -399,6 +605,7 @@ class SubjectVMRuntime:
         self.last_recall_physical_cost_batch: SubjectVMRecallPhysicalCostBatch | None = None
         self.last_thought_event_recall_selection: SubjectVMThoughtEventRecallSelectionBatch | None = None
         self.last_emitted_thought_event_recall_request: SubjectVMThoughtEventRecallRequest | None = None
+        self.last_emitted_thought_event_recall_rows: np.ndarray | None = None
         self.last_consumed_carried_recall_request: SubjectVMThoughtEventRecallRequest | None = None
         self.last_cognitive_microstep_trace: dict[str, object] | None = None
         self.last_topology_physical_cost_batch: SubjectVMTopologyPhysicalCostBatch | None = None
@@ -980,19 +1187,22 @@ class SubjectVMRuntime:
             self.carried_recall_request = None
             return
         request = self.last_emitted_thought_event_recall_request
-        if request is None or self.thought_event_arena is None or self.storage is None:
+        request_rows = self.last_emitted_thought_event_recall_rows
+        if request is None or request_rows is None or self.thought_event_arena is None or self.storage is None:
             self.carried_recall_request = None
             return
-        normalized = request.normalized(
-            row_count=int(batch.rows.size), token_width=int(self.thought_event_arena.token_width)
-        )
         rows = np.asarray(batch.rows, dtype=np.int32)
+        emitted_rows = np.asarray(request_rows, dtype=np.int32)
+        positions = _positions_for_rows(rows, emitted_rows)
+        normalized = request.normalized(
+            row_count=int(emitted_rows.size), token_width=int(self.thought_event_arena.token_width)
+        )
         self.carried_recall_request = SubjectVMCarriedRecallRequest(
             source_tick=int(batch.tick),
-            rows=rows.copy(),
-            entity_ids=np.asarray(batch.entity_ids, dtype=np.uint64).copy(),
-            subject_ids=np.asarray(batch.subject_ids, dtype=np.uint64).copy(),
-            source_event_ids=np.asarray(batch.event_ids, dtype=np.uint64).copy(),
+            rows=emitted_rows.copy(),
+            entity_ids=np.asarray(batch.entity_ids, dtype=np.uint64)[positions].copy(),
+            subject_ids=np.asarray(batch.subject_ids, dtype=np.uint64)[positions].copy(),
+            source_event_ids=np.asarray(batch.event_ids, dtype=np.uint64)[positions].copy(),
             request=normalized,
         ).normalized(token_width=int(self.thought_event_arena.token_width))
 
@@ -1013,6 +1223,7 @@ class SubjectVMRuntime:
         self.last_recall_physical_cost_batch = None
         self.last_thought_event_recall_selection = None
         self.last_emitted_thought_event_recall_request = None
+        self.last_emitted_thought_event_recall_rows = None
         self.last_topology_physical_cost_batch = None
         self.last_feedback_physical_cost_batch = None
         if (
@@ -1348,6 +1559,11 @@ class SubjectVMRuntime:
         )
         self.activation_accounting.record(result)
         self.last_emitted_thought_event_recall_request = result.emitted_recall_request
+        self.last_emitted_thought_event_recall_rows = (
+            None
+            if result.emitted_recall_request is None
+            else np.asarray(rows, dtype=np.int32).copy()
+        )
         self._pending_policy_causal_trace = result.policy_causal_trace
         if result.eligibility_usage is not None:
             self.eligibility_accounting.record(result.eligibility_usage)
@@ -1525,6 +1741,63 @@ class SubjectVMRuntime:
         self._pending_target_candidates = None
         self._pending_thought_event_recall = None
         return self.last_association_physical_cost_batch
+
+    def take_pending_activation_metadata(self) -> SubjectVMPendingActivationMetadata:
+        """Detach one activation's pending final-candidate metadata.
+
+        Used only by the bounded scheduler to freeze rows that have already
+        stopped while a disjoint subset continues thinking.  The returned
+        object is transient and must be restored before ordinary commit.
+        """
+        if self._pending_thought_tokens is None:
+            raise RuntimeError("subject_vm pending activation metadata requires thought tokens")
+        rows = np.asarray(self._pending_thought_tokens.rows, dtype=np.int32).copy()
+        selection = None
+        weights = None
+        if self._pending_thought_event_recall is not None:
+            selection, weights = self._pending_thought_event_recall
+        metadata = SubjectVMPendingActivationMetadata(
+            rows=rows, thought_tokens=self._pending_thought_tokens,
+            address_keys=self._pending_thought_event_address_keys,
+            target_candidates=self._pending_target_candidates,
+            recall_selection=selection, recall_parent_weights=weights,
+            policy_causal_trace=self._pending_policy_causal_trace,
+        )
+        self.discard_pending_activation_metadata()
+        return metadata
+
+    def restore_pending_activation_metadata(
+        self, metadata: SubjectVMPendingActivationMetadata
+    ) -> None:
+        if (
+            self._pending_thought_tokens is not None
+            or self._pending_thought_event_address_keys is not None
+            or self._pending_target_candidates is not None
+            or self._pending_thought_event_recall is not None
+            or self._pending_policy_causal_trace is not None
+        ):
+            raise RuntimeError("subject_vm cannot restore pending metadata over an existing activation")
+        self._pending_thought_tokens = metadata.thought_tokens
+        self._pending_thought_event_address_keys = metadata.address_keys
+        self._pending_target_candidates = metadata.target_candidates
+        self._pending_thought_event_recall = (
+            None
+            if metadata.recall_selection is None or metadata.recall_parent_weights is None
+            else (metadata.recall_selection, metadata.recall_parent_weights)
+        )
+        self._pending_policy_causal_trace = metadata.policy_causal_trace
+
+    @staticmethod
+    def subset_pending_activation_metadata(
+        metadata: SubjectVMPendingActivationMetadata, rows: np.ndarray
+    ) -> SubjectVMPendingActivationMetadata:
+        return _slice_pending_metadata(metadata, rows)
+
+    @staticmethod
+    def merge_pending_activation_metadata(
+        parts: list[SubjectVMPendingActivationMetadata], *, row_order: np.ndarray
+    ) -> SubjectVMPendingActivationMetadata:
+        return _merge_pending_metadata(parts, row_order=row_order)
 
     def discard_pending_thought_tokens(self) -> None:
         self._pending_thought_tokens = None

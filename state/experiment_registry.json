@@ -1,7 +1,9 @@
 {
   "format_version": 1,
-  "active_experiment_id": "PRED-MS0",
-  "next_experiment_ids": [],
+  "active_experiment_id": "PRED-MR0",
+  "next_experiment_ids": [
+    "PRED-MR0"
+  ],
   "experiments": [
     {
       "id": "SG-55",
@@ -1808,6 +1810,57 @@
       "target_identity": "a2b4f3328bf44b89102cc90ec65c9879e1997c366b29bc342c91f83349a3fa0e",
       "preregistration_source": "420ca62886cf76d9177b42a4fad9433df901584c",
       "result_summary": "Fresh 71801..71804 4/4 supported; independent raw-only 4/4 all-gates. Same-world-tick scheduler executes exactly one needed internal activation in frozen QE0 fixture, selects target memory before ordinary commit, suppresses repeated learning writes, early-stops on no request, and preserves bounded QC0-compatible fallback when budget exhausts."
+    },
+    {
+      "id": "PRED-MR0",
+      "status": "DESIGN_IMPLEMENTED_NOT_RUN",
+      "evidence_class": "DEVELOPMENT",
+      "source_doc": "docs/迭代/v0.193_PRED_MR0_微步逐主体选择性执行.md",
+      "purpose": "Qualify row-selective execution/cost semantics for already-qualified bounded MS0 microsteps without adding cognitive depth.",
+      "stop_conditions": [
+        "Stop if row-selective execution requires a new cognitive owner, planner/Q/value/memory/world-model/topology owner.",
+        "Stop if nonrequest rows cannot remain byte-exact to microstep-disabled final state/metadata.",
+        "Stop if budget exhaustion cannot preserve QC0 carry only for still-requesting rows.",
+        "Do not infer new cognitive depth, learned usage, intermediate ThoughtEvent persistence, or physical cognitive cost."
+      ],
+      "support_conditions": [
+        "At request counts 4/8/16, extra activation-row count equals requested-row count exactly.",
+        "Requested rows reach target; stopped rows retain initial parent and are byte-exact to disabled potentials/tokens.",
+        "Tick unchanged and internal learning writes zero.",
+        "Independent raw-only assessor reproduces all frozen gates."
+      ],
+      "discriminates_explanations": [
+        "HYP-PREDMR0-A-EXPOSURE",
+        "HYP-PREDMR0-B-OWNER",
+        "HYP-PREDMR0-C-VALUE",
+        "HYP-PREDMR0-D-SELECTION",
+        "HYP-PREDMR0-E-IDENTIFIABILITY"
+      ],
+      "new_mechanism": true,
+      "mechanism_scope": "row-selective scheduler routing over existing MS0/Shared Recall/Subject Graph owners",
+      "mechanism_admission": {
+        "mechanism_kind": "scheduler-route",
+        "unexplained_observation_evidence_ids": [
+          "EVID-PRED-MS0-DEVELOPMENT",
+          "EVID-PRED-MR0-OWNER-AUDIT"
+        ],
+        "existing_mechanisms_inadequate_reason": "MS0 scheduler re-activates the entire active batch whenever any row requests a microstep, causing compute and retained-state changes on nonrequesting subjects."
+      },
+      "evidence_ids": [
+        "EVID-PRED-MR0-OWNER-AUDIT",
+        "EVID-PRED-MR0-IMPLEMENTATION",
+        "EVID-PRED-MR0-DIAGNOSTIC"
+      ],
+      "stop_first_enforced": true,
+      "formal_evidence": false,
+      "resource_policy": {
+        "parallel_workers_required": true,
+        "required_worker_flags": [
+          "--max-workers"
+        ]
+      },
+      "runbook": "studies/d1z_subject_vm_prediction_microstep_row_selective_pmr0_v1/LOCAL_RUN_COMMANDS.md",
+      "diagnostic_summary": "71901..71904 diagnostic-only: 4/4 supported, 19/19 gates each; request density 4/8/16 yields exact extra activation-row counts 4/8/16 with stopped rows byte-exact to disabled control."
     }
   ]
 }

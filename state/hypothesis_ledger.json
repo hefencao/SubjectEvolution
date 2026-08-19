@@ -1636,6 +1636,69 @@
           "next_experiment_ids": []
         }
       ]
+    },
+    {
+      "issue_id": "ISSUE-PRED-MR0",
+      "status": "ACTIVE_DIAGNOSTIC_SUPPORTED_FORMAL_NOT_RUN",
+      "question": "Can already-qualified MS0 internal cognition execute only on requesting subjects so sparse microstep cost/state changes do not scale with the whole active batch?",
+      "competing_explanations": [
+        {
+          "id": "HYP-PREDMR0-A-EXPOSURE",
+          "class": "A_signal_exposure_insufficient",
+          "status": "OPEN_NATURAL_REQUEST_DENSITY_NOT_TESTED",
+          "statement": "Natural request density/distribution is not established; MR0 only qualifies scheduler semantics across controlled 25/50/100% densities.",
+          "evidence_ids": [
+            "EVID-PRED-MR0-OWNER-AUDIT"
+          ],
+          "next_experiment_ids": []
+        },
+        {
+          "id": "HYP-PREDMR0-B-OWNER",
+          "class": "B_owner_missing",
+          "status": "IMPLEMENTED_DIAGNOSTIC_SUPPORTED",
+          "statement": "MS0 lacks per-row scheduler routing/final pending-metadata merge, so any request re-activates all active subjects.",
+          "evidence_ids": [
+            "EVID-PRED-MR0-OWNER-AUDIT",
+            "EVID-PRED-MR0-IMPLEMENTATION",
+            "EVID-PRED-MR0-DIAGNOSTIC"
+          ],
+          "next_experiment_ids": [
+            "PRED-MR0"
+          ]
+        },
+        {
+          "id": "HYP-PREDMR0-C-VALUE",
+          "class": "C_value_system_absent",
+          "status": "OPEN_NOT_RELEVANT_TO_ROUTE_MECHANISM",
+          "statement": "Row-selective execution is value-neutral and does not establish useful goal/value-directed microstep use.",
+          "evidence_ids": [
+            "EVID-PRED-MR0-OWNER-AUDIT"
+          ],
+          "next_experiment_ids": []
+        },
+        {
+          "id": "HYP-PREDMR0-D-SELECTION",
+          "class": "D_selection_pressure_insufficient",
+          "status": "OPEN_NOT_TESTED",
+          "statement": "MR0 does not test whether training/selection favors sparse or useful request density; deterministic activation-row accounting only measures scheduler cost semantics.",
+          "evidence_ids": [
+            "EVID-PRED-MR0-DIAGNOSTIC"
+          ],
+          "next_experiment_ids": []
+        },
+        {
+          "id": "HYP-PREDMR0-E-IDENTIFIABILITY",
+          "class": "E_task_not_identifiable",
+          "status": "SUPPORTED_MIXED_REQUEST_DENSITY_ASSAY",
+          "statement": "Mixed request densities plus disabled control isolate row-selection cost and stopped-row state from memory-selection/cognitive-depth effects.",
+          "evidence_ids": [
+            "EVID-PRED-MR0-DIAGNOSTIC"
+          ],
+          "next_experiment_ids": [
+            "PRED-MR0"
+          ]
+        }
+      ]
     }
   ],
   "mechanism_proposals": [
@@ -1820,6 +1883,19 @@
       "existing_mechanisms_inadequate_reason": "No production consumer exists for QE0 emitted request; next-tick continuation therefore was not an existing alternative. Historical no-action/confidence gating was not adopted.",
       "next_experiment_id": null,
       "note": "Fresh 71601..71604 support owner-safe age1 carry and mandatory source-event exclusion. Next-tick continuation is post-world; microstep remains a separate timing-necessity hypothesis."
+    },
+    {
+      "id": "MECH-PRED-MR0",
+      "status": "IMPLEMENTED_DIAGNOSTIC_SUPPORTED_FORMAL_NOT_RUN",
+      "mechanism_kind": "scheduler-route",
+      "statement": "Run existing MS0 internal activation only on rows whose emitted Shared Recall request remains active; freeze stopped rows final potentials/pending metadata and merge all final row metadata before ordinary commit.",
+      "unexplained_observation_evidence_ids": [
+        "EVID-PRED-MS0-DEVELOPMENT",
+        "EVID-PRED-MR0-OWNER-AUDIT"
+      ],
+      "existing_mechanisms_inadequate_reason": "MS0 batch-global scheduler advances compute/retained state for nonrequesting subjects. Existing subset activation exists but was not wired into scheduler/pending metadata lifecycle.",
+      "next_experiment_id": "PRED-MR0",
+      "note": "719xx diagnostic supports exact request-row scaling. Formal 720xx remains blocked until target freeze."
     }
   ],
   "mechanism_admission_rule": {
