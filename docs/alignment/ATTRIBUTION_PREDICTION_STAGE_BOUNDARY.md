@@ -161,3 +161,15 @@ PRED / GEN / TOPO 现恢复授权，但仍必须遵循：先 P0 ownership/storag
 ## 9. LQ1/LQ1F 是归因边界精炼，不是重新授权架构扩张
 
 ATTR-LQ1 development `7/8` 与其 LQ1F formal confirmation只精炼 controlled-value robbery fixture 内部的 measurement/identifiability：把 distributed stage credit、final sampled Action mapping、per-world physical manifestation拆开验证。无论 formal正负，都不得以 cross-world finite Bernoulli effect magnitude 的符号为理由新增 prediction/Q/planner/topology owner；fresh formal `73801..73808` 只允许在既有图与既有 policy path 上确认当前能力边界。
+
+## ATTR-LQ1F formal boundary after intermediate ThoughtEvent attribution review
+
+Post-IT0 attribution review has now reached a bounded negative rather than a new owner requirement. ATTR-IE0 remains sufficient evidence that deeper internal cognition can leave existing local eligibility consumed by later delayed feedback. LQ1F does **not** formally qualify a stronger mapping from retained ordinary context to unique original early/late decision time, because that persistent context remains causally active in later ordinary policy decisions and is legitimately re-marked.
+
+Prediction work therefore must not interpret a persistent retained-state eligibility mark as a unique historical ThoughtEvent label. Conversely, this negative does not require prediction to wait for a new attribution network before using already-qualified Shared Recall/microstep/internal ThoughtEvent substrates. Any later learned-depth/stop or natural-task training study must keep the distinction explicit:
+
+- current persistent-state causal contribution;
+- historical internal/ThoughtEvent provenance;
+- delayed-feedback local eligibility;
+
+are related but not interchangeable identities. No successor experiment is authorized by the LQ1F result itself.

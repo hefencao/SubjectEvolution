@@ -1,0 +1,987 @@
+{
+  "schema": "se-subject-vm-attr-lq1f-temporal-identifiability-root-cause-v1",
+  "target_sha256": "ee5391e13017864468b3ee5d3e06416c35492f9b9d96bdb6e8cfd2f95ebab993",
+  "formal_supported_source_count": 6,
+  "formal_required_supported_sources": 7,
+  "formal_supported": false,
+  "independent_supported_source_count": 6,
+  "independent_supported": false,
+  "failed_sources": [
+    {
+      "seed": 73802,
+      "failed_gates": [
+        "signal-contained|defense-causal|other_stage_cut_preserves"
+      ],
+      "recodings": {
+        "rest-contained": {
+          "world_gates": {
+            "exposure-causal": {
+              "microstep_exact": true,
+              "pre_delayed_write_exact": true,
+              "pair_action_exposure": true,
+              "causal_combined_floor": true,
+              "causal_paired_effect_positive": true,
+              "causal_recall_cut_learned_zero": true,
+              "causal_recall_cut_paired_zero": true,
+              "other_stage_cut_preserves": true,
+              "zero_value_collapses": true,
+              "write_cut_collapses": true,
+              "internal_cut_isolates_internal": true,
+              "mapping_present": true,
+              "causal_final_margin_delta_positive": true,
+              "causal_exact_policy_probability_delta_positive": true,
+              "mapping_additive": true,
+              "both_cut_pair_margin_zero": true,
+              "policy_sum_identity": true
+            },
+            "defense-causal": {
+              "microstep_exact": true,
+              "pre_delayed_write_exact": true,
+              "pair_action_exposure": true,
+              "causal_combined_floor": true,
+              "causal_paired_effect_positive": true,
+              "causal_recall_cut_learned_zero": true,
+              "causal_recall_cut_paired_zero": true,
+              "other_stage_cut_preserves": true,
+              "zero_value_collapses": true,
+              "write_cut_collapses": true,
+              "internal_cut_isolates_internal": true,
+              "mapping_present": true,
+              "causal_final_margin_delta_positive": true,
+              "causal_exact_policy_probability_delta_positive": true,
+              "mapping_additive": true,
+              "both_cut_pair_margin_zero": true,
+              "policy_sum_identity": true
+            }
+          },
+          "combined_reweight": 1.1360710486769676,
+          "final_policy_learned_margin_reweight": 4.544284820556641,
+          "exact_policy_probability_reweight_observer": 0.954696084698222,
+          "paired_physical_reweight_observer_only": 0.875,
+          "ordinary_reweight": 0.24249524623155594,
+          "internal_reweight": 0.8935758024454117
+        },
+        "signal-contained": {
+          "world_gates": {
+            "exposure-causal": {
+              "microstep_exact": true,
+              "pre_delayed_write_exact": true,
+              "pair_action_exposure": true,
+              "causal_combined_floor": true,
+              "causal_paired_effect_positive": true,
+              "causal_recall_cut_learned_zero": true,
+              "causal_recall_cut_paired_zero": true,
+              "other_stage_cut_preserves": true,
+              "zero_value_collapses": true,
+              "write_cut_collapses": true,
+              "internal_cut_isolates_internal": true,
+              "mapping_present": true,
+              "causal_final_margin_delta_positive": true,
+              "causal_exact_policy_probability_delta_positive": true,
+              "mapping_additive": true,
+              "both_cut_pair_margin_zero": true,
+              "policy_sum_identity": true
+            },
+            "defense-causal": {
+              "microstep_exact": true,
+              "pre_delayed_write_exact": true,
+              "pair_action_exposure": true,
+              "causal_combined_floor": true,
+              "causal_paired_effect_positive": true,
+              "causal_recall_cut_learned_zero": true,
+              "causal_recall_cut_paired_zero": true,
+              "other_stage_cut_preserves": false,
+              "zero_value_collapses": true,
+              "write_cut_collapses": true,
+              "internal_cut_isolates_internal": true,
+              "mapping_present": true,
+              "causal_final_margin_delta_positive": true,
+              "causal_exact_policy_probability_delta_positive": true,
+              "mapping_additive": true,
+              "both_cut_pair_margin_zero": true,
+              "policy_sum_identity": true
+            }
+          },
+          "combined_reweight": 1.2049068361520767,
+          "final_policy_learned_margin_reweight": 4.819626808166504,
+          "exact_policy_probability_reweight_observer": 1.6350543745060069,
+          "paired_physical_reweight_observer_only": 1.375,
+          "ordinary_reweight": 0.08645936846733093,
+          "internal_reweight": 1.1184474676847458
+        }
+      }
+    },
+    {
+      "seed": 73806,
+      "failed_gates": [
+        "rest-contained|combined_reweight_positive",
+        "rest-contained|final_policy_margin_reweight_positive"
+      ],
+      "recodings": {
+        "rest-contained": {
+          "world_gates": {
+            "exposure-causal": {
+              "microstep_exact": true,
+              "pre_delayed_write_exact": true,
+              "pair_action_exposure": true,
+              "causal_combined_floor": true,
+              "causal_paired_effect_positive": true,
+              "causal_recall_cut_learned_zero": true,
+              "causal_recall_cut_paired_zero": true,
+              "other_stage_cut_preserves": true,
+              "zero_value_collapses": true,
+              "write_cut_collapses": true,
+              "internal_cut_isolates_internal": true,
+              "mapping_present": true,
+              "causal_final_margin_delta_positive": true,
+              "causal_exact_policy_probability_delta_positive": true,
+              "mapping_additive": true,
+              "both_cut_pair_margin_zero": true,
+              "policy_sum_identity": true
+            },
+            "defense-causal": {
+              "microstep_exact": true,
+              "pre_delayed_write_exact": true,
+              "pair_action_exposure": true,
+              "causal_combined_floor": true,
+              "causal_paired_effect_positive": true,
+              "causal_recall_cut_learned_zero": true,
+              "causal_recall_cut_paired_zero": true,
+              "other_stage_cut_preserves": true,
+              "zero_value_collapses": true,
+              "write_cut_collapses": true,
+              "internal_cut_isolates_internal": true,
+              "mapping_present": true,
+              "causal_final_margin_delta_positive": true,
+              "causal_exact_policy_probability_delta_positive": true,
+              "mapping_additive": true,
+              "both_cut_pair_margin_zero": true,
+              "policy_sum_identity": true
+            }
+          },
+          "combined_reweight": -0.05647437274456024,
+          "final_policy_learned_margin_reweight": -0.22589778900146484,
+          "exact_policy_probability_reweight_observer": -0.007630048169647408,
+          "paired_physical_reweight_observer_only": -1.3877787807814457e-17,
+          "ordinary_reweight": -0.16527368128299713,
+          "internal_reweight": 0.10879930853843689
+        },
+        "signal-contained": {
+          "world_gates": {
+            "exposure-causal": {
+              "microstep_exact": true,
+              "pre_delayed_write_exact": true,
+              "pair_action_exposure": true,
+              "causal_combined_floor": true,
+              "causal_paired_effect_positive": true,
+              "causal_recall_cut_learned_zero": true,
+              "causal_recall_cut_paired_zero": true,
+              "other_stage_cut_preserves": true,
+              "zero_value_collapses": true,
+              "write_cut_collapses": true,
+              "internal_cut_isolates_internal": true,
+              "mapping_present": true,
+              "causal_final_margin_delta_positive": true,
+              "causal_exact_policy_probability_delta_positive": true,
+              "mapping_additive": true,
+              "both_cut_pair_margin_zero": true,
+              "policy_sum_identity": true
+            },
+            "defense-causal": {
+              "microstep_exact": true,
+              "pre_delayed_write_exact": true,
+              "pair_action_exposure": true,
+              "causal_combined_floor": true,
+              "causal_paired_effect_positive": true,
+              "causal_recall_cut_learned_zero": true,
+              "causal_recall_cut_paired_zero": true,
+              "other_stage_cut_preserves": true,
+              "zero_value_collapses": true,
+              "write_cut_collapses": true,
+              "internal_cut_isolates_internal": true,
+              "mapping_present": true,
+              "causal_final_margin_delta_positive": true,
+              "causal_exact_policy_probability_delta_positive": true,
+              "mapping_additive": true,
+              "both_cut_pair_margin_zero": true,
+              "policy_sum_identity": true
+            }
+          },
+          "combined_reweight": 1.0154038295149803,
+          "final_policy_learned_margin_reweight": 4.061614990234375,
+          "exact_policy_probability_reweight_observer": 0.566953298997604,
+          "paired_physical_reweight_observer_only": 0.625,
+          "ordinary_reweight": 0.36097789369523525,
+          "internal_reweight": 0.6544259358197451
+        }
+      }
+    }
+  ],
+  "critical_failed_source_73806": {
+    "rest_combined_reweight": -0.05647437274456024,
+    "rest_final_policy_margin_reweight": -0.22589778900146484,
+    "rest_exact_policy_probability_reweight_observer": -0.007630048169647408,
+    "rest_paired_physical_reweight_observer_only": -1.3877787807814457e-17,
+    "rest_ordinary_reweight": -0.16527368128299713,
+    "rest_internal_reweight": 0.10879930853843689
+  },
+  "structural_source_audit": {
+    "retained_context_operator": "OP_RETAINED_LINEAR(retention=1.0)",
+    "ordinary_credit_edges": [
+      0,
+      1,
+      2,
+      3
+    ],
+    "internal_credit_edges": [
+      10,
+      11,
+      12,
+      13
+    ],
+    "ordinary_retained_context_remains_causal_on_later_policy_steps": true,
+    "sampled_policy_eligibility_recommits_on_each_ordinary_Action": true,
+    "delayed_feedback_arrives_after_later ordinary policy/attack settlement steps": true,
+    "consequence": "ordinary early/late edge eligibility age at delayed feedback reflects latest causal policy participation, not unique original ThoughtEvent decision time"
+  },
+  "eligibility_lifecycle_traces": [
+    {
+      "seed": 73806,
+      "world": "exposure-causal",
+      "recoding": "rest-contained",
+      "causal_stage": "stage-a",
+      "snapshots": [
+        {
+          "label": "after_early_action",
+          "tick": 10807,
+          "edge_labels": [
+            "ordinary-early-A",
+            "ordinary-early-B",
+            "ordinary-late-A",
+            "ordinary-late-B",
+            "internal-early-A",
+            "internal-early-B",
+            "internal-late-A",
+            "internal-late-B"
+          ],
+          "policy_eligibility_value": [
+            4.0,
+            -4.0,
+            0.0,
+            0.0,
+            4.0,
+            -4.0,
+            0.0,
+            0.0
+          ],
+          "policy_eligibility_age": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "label": "after_attack_settlement",
+          "tick": 10808,
+          "edge_labels": [
+            "ordinary-early-A",
+            "ordinary-early-B",
+            "ordinary-late-A",
+            "ordinary-late-B",
+            "internal-early-A",
+            "internal-early-B",
+            "internal-late-A",
+            "internal-late-B"
+          ],
+          "policy_eligibility_value": [
+            4.0,
+            -4.0,
+            0.0,
+            0.0,
+            3.4000000953674316,
+            -3.4000000953674316,
+            0.0,
+            0.0
+          ],
+          "policy_eligibility_age": [
+            0,
+            0,
+            0,
+            0,
+            1,
+            1,
+            0,
+            0
+          ]
+        },
+        {
+          "label": "after_late_action",
+          "tick": 10809,
+          "edge_labels": [
+            "ordinary-early-A",
+            "ordinary-early-B",
+            "ordinary-late-A",
+            "ordinary-late-B",
+            "internal-early-A",
+            "internal-early-B",
+            "internal-late-A",
+            "internal-late-B"
+          ],
+          "policy_eligibility_value": [
+            4.0,
+            -4.0,
+            4.0,
+            -4.0,
+            2.890000104904175,
+            -2.890000104904175,
+            4.0,
+            -4.0
+          ],
+          "policy_eligibility_age": [
+            0,
+            0,
+            0,
+            0,
+            2,
+            2,
+            0,
+            0
+          ]
+        },
+        {
+          "label": "after_feedback_commit_before_step",
+          "tick": 10809,
+          "edge_labels": [
+            "ordinary-early-A",
+            "ordinary-early-B",
+            "ordinary-late-A",
+            "ordinary-late-B",
+            "internal-early-A",
+            "internal-early-B",
+            "internal-late-A",
+            "internal-late-B"
+          ],
+          "policy_eligibility_value": [
+            4.0,
+            -4.0,
+            4.0,
+            -4.0,
+            2.890000104904175,
+            -2.890000104904175,
+            4.0,
+            -4.0
+          ],
+          "policy_eligibility_age": [
+            0,
+            0,
+            0,
+            0,
+            2,
+            2,
+            0,
+            0
+          ]
+        }
+      ],
+      "feedback_age_summary": {
+        "ordinary_early": [
+          0,
+          0
+        ],
+        "ordinary_late": [
+          0,
+          0
+        ],
+        "internal_early": [
+          2,
+          2
+        ],
+        "internal_late": [
+          0,
+          0
+        ],
+        "ordinary_original_stage_age_separation_present": false,
+        "ordinary_both_stage_ages_zero": true,
+        "internal_stage_age_separation_present": true
+      }
+    },
+    {
+      "seed": 73806,
+      "world": "defense-causal",
+      "recoding": "rest-contained",
+      "causal_stage": "stage-b",
+      "snapshots": [
+        {
+          "label": "after_early_action",
+          "tick": 10807,
+          "edge_labels": [
+            "ordinary-early-A",
+            "ordinary-early-B",
+            "ordinary-late-A",
+            "ordinary-late-B",
+            "internal-early-A",
+            "internal-early-B",
+            "internal-late-A",
+            "internal-late-B"
+          ],
+          "policy_eligibility_value": [
+            4.0,
+            -4.0,
+            0.0,
+            0.0,
+            4.0,
+            -4.0,
+            0.0,
+            0.0
+          ],
+          "policy_eligibility_age": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "label": "after_contact_tick_increment",
+          "tick": 10808,
+          "edge_labels": [
+            "ordinary-early-A",
+            "ordinary-early-B",
+            "ordinary-late-A",
+            "ordinary-late-B",
+            "internal-early-A",
+            "internal-early-B",
+            "internal-late-A",
+            "internal-late-B"
+          ],
+          "policy_eligibility_value": [
+            4.0,
+            -4.0,
+            0.0,
+            0.0,
+            4.0,
+            -4.0,
+            0.0,
+            0.0
+          ],
+          "policy_eligibility_age": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "label": "after_late_action",
+          "tick": 10809,
+          "edge_labels": [
+            "ordinary-early-A",
+            "ordinary-early-B",
+            "ordinary-late-A",
+            "ordinary-late-B",
+            "internal-early-A",
+            "internal-early-B",
+            "internal-late-A",
+            "internal-late-B"
+          ],
+          "policy_eligibility_value": [
+            4.0,
+            -4.0,
+            4.0,
+            -4.0,
+            2.890000104904175,
+            -2.890000104904175,
+            4.0,
+            -4.0
+          ],
+          "policy_eligibility_age": [
+            0,
+            0,
+            0,
+            0,
+            2,
+            2,
+            0,
+            0
+          ]
+        },
+        {
+          "label": "after_attack_settlement",
+          "tick": 10810,
+          "edge_labels": [
+            "ordinary-early-A",
+            "ordinary-early-B",
+            "ordinary-late-A",
+            "ordinary-late-B",
+            "internal-early-A",
+            "internal-early-B",
+            "internal-late-A",
+            "internal-late-B"
+          ],
+          "policy_eligibility_value": [
+            -0.5999999046325684,
+            0.5999999046325684,
+            -0.5999999046325684,
+            0.5999999046325684,
+            2.4565000534057617,
+            -2.4565000534057617,
+            3.4000000953674316,
+            -3.4000000953674316
+          ],
+          "policy_eligibility_age": [
+            0,
+            0,
+            0,
+            0,
+            3,
+            3,
+            1,
+            1
+          ]
+        },
+        {
+          "label": "after_feedback_commit_before_step",
+          "tick": 10810,
+          "edge_labels": [
+            "ordinary-early-A",
+            "ordinary-early-B",
+            "ordinary-late-A",
+            "ordinary-late-B",
+            "internal-early-A",
+            "internal-early-B",
+            "internal-late-A",
+            "internal-late-B"
+          ],
+          "policy_eligibility_value": [
+            -0.5999999046325684,
+            0.5999999046325684,
+            -0.5999999046325684,
+            0.5999999046325684,
+            2.4565000534057617,
+            -2.4565000534057617,
+            3.4000000953674316,
+            -3.4000000953674316
+          ],
+          "policy_eligibility_age": [
+            0,
+            0,
+            0,
+            0,
+            3,
+            3,
+            1,
+            1
+          ]
+        }
+      ],
+      "feedback_age_summary": {
+        "ordinary_early": [
+          0,
+          0
+        ],
+        "ordinary_late": [
+          0,
+          0
+        ],
+        "internal_early": [
+          3,
+          3
+        ],
+        "internal_late": [
+          1,
+          1
+        ],
+        "ordinary_original_stage_age_separation_present": false,
+        "ordinary_both_stage_ages_zero": true,
+        "internal_stage_age_separation_present": true
+      }
+    },
+    {
+      "seed": 73801,
+      "world": "exposure-causal",
+      "recoding": "rest-contained",
+      "causal_stage": "stage-a",
+      "snapshots": [
+        {
+          "label": "after_early_action",
+          "tick": 10802,
+          "edge_labels": [
+            "ordinary-early-A",
+            "ordinary-early-B",
+            "ordinary-late-A",
+            "ordinary-late-B",
+            "internal-early-A",
+            "internal-early-B",
+            "internal-late-A",
+            "internal-late-B"
+          ],
+          "policy_eligibility_value": [
+            -4.0,
+            4.0,
+            0.0,
+            0.0,
+            -4.0,
+            4.0,
+            0.0,
+            0.0
+          ],
+          "policy_eligibility_age": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "label": "after_attack_settlement",
+          "tick": 10803,
+          "edge_labels": [
+            "ordinary-early-A",
+            "ordinary-early-B",
+            "ordinary-late-A",
+            "ordinary-late-B",
+            "internal-early-A",
+            "internal-early-B",
+            "internal-late-A",
+            "internal-late-B"
+          ],
+          "policy_eligibility_value": [
+            -4.0,
+            4.0,
+            0.0,
+            0.0,
+            -3.4000000953674316,
+            3.4000000953674316,
+            0.0,
+            0.0
+          ],
+          "policy_eligibility_age": [
+            0,
+            0,
+            0,
+            0,
+            1,
+            1,
+            0,
+            0
+          ]
+        },
+        {
+          "label": "after_late_action",
+          "tick": 10804,
+          "edge_labels": [
+            "ordinary-early-A",
+            "ordinary-early-B",
+            "ordinary-late-A",
+            "ordinary-late-B",
+            "internal-early-A",
+            "internal-early-B",
+            "internal-late-A",
+            "internal-late-B"
+          ],
+          "policy_eligibility_value": [
+            0.5999999046325684,
+            -0.5999999046325684,
+            4.0,
+            -4.0,
+            -2.890000104904175,
+            2.890000104904175,
+            4.0,
+            -4.0
+          ],
+          "policy_eligibility_age": [
+            0,
+            0,
+            0,
+            0,
+            2,
+            2,
+            0,
+            0
+          ]
+        },
+        {
+          "label": "after_feedback_commit_before_step",
+          "tick": 10804,
+          "edge_labels": [
+            "ordinary-early-A",
+            "ordinary-early-B",
+            "ordinary-late-A",
+            "ordinary-late-B",
+            "internal-early-A",
+            "internal-early-B",
+            "internal-late-A",
+            "internal-late-B"
+          ],
+          "policy_eligibility_value": [
+            0.5999999046325684,
+            -0.5999999046325684,
+            4.0,
+            -4.0,
+            -2.890000104904175,
+            2.890000104904175,
+            4.0,
+            -4.0
+          ],
+          "policy_eligibility_age": [
+            0,
+            0,
+            0,
+            0,
+            2,
+            2,
+            0,
+            0
+          ]
+        }
+      ],
+      "feedback_age_summary": {
+        "ordinary_early": [
+          0,
+          0
+        ],
+        "ordinary_late": [
+          0,
+          0
+        ],
+        "internal_early": [
+          2,
+          2
+        ],
+        "internal_late": [
+          0,
+          0
+        ],
+        "ordinary_original_stage_age_separation_present": false,
+        "ordinary_both_stage_ages_zero": true,
+        "internal_stage_age_separation_present": true
+      }
+    },
+    {
+      "seed": 73801,
+      "world": "defense-causal",
+      "recoding": "rest-contained",
+      "causal_stage": "stage-b",
+      "snapshots": [
+        {
+          "label": "after_early_action",
+          "tick": 10802,
+          "edge_labels": [
+            "ordinary-early-A",
+            "ordinary-early-B",
+            "ordinary-late-A",
+            "ordinary-late-B",
+            "internal-early-A",
+            "internal-early-B",
+            "internal-late-A",
+            "internal-late-B"
+          ],
+          "policy_eligibility_value": [
+            -4.0,
+            4.0,
+            0.0,
+            0.0,
+            -4.0,
+            4.0,
+            0.0,
+            0.0
+          ],
+          "policy_eligibility_age": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "label": "after_contact_tick_increment",
+          "tick": 10803,
+          "edge_labels": [
+            "ordinary-early-A",
+            "ordinary-early-B",
+            "ordinary-late-A",
+            "ordinary-late-B",
+            "internal-early-A",
+            "internal-early-B",
+            "internal-late-A",
+            "internal-late-B"
+          ],
+          "policy_eligibility_value": [
+            -4.0,
+            4.0,
+            0.0,
+            0.0,
+            -4.0,
+            4.0,
+            0.0,
+            0.0
+          ],
+          "policy_eligibility_age": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "label": "after_late_action",
+          "tick": 10804,
+          "edge_labels": [
+            "ordinary-early-A",
+            "ordinary-early-B",
+            "ordinary-late-A",
+            "ordinary-late-B",
+            "internal-early-A",
+            "internal-early-B",
+            "internal-late-A",
+            "internal-late-B"
+          ],
+          "policy_eligibility_value": [
+            1.1099998950958252,
+            -1.1099998950958252,
+            4.0,
+            -4.0,
+            -2.890000104904175,
+            2.890000104904175,
+            4.0,
+            -4.0
+          ],
+          "policy_eligibility_age": [
+            0,
+            0,
+            0,
+            0,
+            2,
+            2,
+            0,
+            0
+          ]
+        },
+        {
+          "label": "after_attack_settlement",
+          "tick": 10805,
+          "edge_labels": [
+            "ordinary-early-A",
+            "ordinary-early-B",
+            "ordinary-late-A",
+            "ordinary-late-B",
+            "internal-early-A",
+            "internal-early-B",
+            "internal-late-A",
+            "internal-late-B"
+          ],
+          "policy_eligibility_value": [
+            -3.05649995803833,
+            3.05649995803833,
+            -0.5999999046325684,
+            0.5999999046325684,
+            -2.4565000534057617,
+            2.4565000534057617,
+            3.4000000953674316,
+            -3.4000000953674316
+          ],
+          "policy_eligibility_age": [
+            0,
+            0,
+            0,
+            0,
+            3,
+            3,
+            1,
+            1
+          ]
+        },
+        {
+          "label": "after_feedback_commit_before_step",
+          "tick": 10805,
+          "edge_labels": [
+            "ordinary-early-A",
+            "ordinary-early-B",
+            "ordinary-late-A",
+            "ordinary-late-B",
+            "internal-early-A",
+            "internal-early-B",
+            "internal-late-A",
+            "internal-late-B"
+          ],
+          "policy_eligibility_value": [
+            -3.05649995803833,
+            3.05649995803833,
+            -0.5999999046325684,
+            0.5999999046325684,
+            -2.4565000534057617,
+            2.4565000534057617,
+            3.4000000953674316,
+            -3.4000000953674316
+          ],
+          "policy_eligibility_age": [
+            0,
+            0,
+            0,
+            0,
+            3,
+            3,
+            1,
+            1
+          ]
+        }
+      ],
+      "feedback_age_summary": {
+        "ordinary_early": [
+          0,
+          0
+        ],
+        "ordinary_late": [
+          0,
+          0
+        ],
+        "internal_early": [
+          3,
+          3
+        ],
+        "internal_late": [
+          1,
+          1
+        ],
+        "ordinary_original_stage_age_separation_present": false,
+        "ordinary_both_stage_ages_zero": true,
+        "internal_stage_age_separation_present": true
+      }
+    }
+  ],
+  "conclusion": {
+    "failure_class": "E_task_not_identifiable__retained_context_temporal_credit_geometry",
+    "owner_gap_supported": false,
+    "action_mapping_gap_supported": false,
+    "observer_noise_supported": false,
+    "new_selector_authorized": false,
+    "temporal_mix_retuning_authorized": false,
+    "bounded_interpretation": "ATTR-LQ1F is frozen NOT_SUPPORTED 6/8.  In the LQ1 fixture, retained ordinary stage context legitimately remains causal across later ordinary policy decisions, so sampled-policy eligibility re-marks those ordinary edges and erases unique original-stage timing at delayed feedback.  Internal transient paths retain age separation.  Therefore the stronger retained-ordinary + internal stage reweight refinement is not robustly identifiable from this fixture/owner composition; this does not revoke SG-44/SG-57 bounded distributed ThoughtEvent attribution or ATTR-IE0 internal eligibility participation."
+  },
+  "prohibited_followup": "Do not rescore LQ1F, lower inherited floors, add seeds/experience/probe draws, hand-set temporal mix, add a selected-locus/causal-event selector, or infer a new attribution owner."
+}

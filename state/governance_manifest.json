@@ -27,17 +27,15 @@
     "state/decision_ledger.json",
     "state/evidence_ledger.json"
   ],
-  "active_research_line": "ATTR-LQ1F-FORMAL-CONFIRMATION",
+  "active_research_line": "ATTR-LQ1F-FORMAL-BOUNDARY-CLOSED",
   "active_task": {
     "id": "ATTR-LQ1F",
     "type": "FORMAL_STUDY",
-    "status": "TARGET_FROZEN_READY_LOCAL_FORMAL",
-    "purpose": "LQ1 development is frozen supported 7/8 with 73702 retained as failure. Replacement formal target ee5391e13017… fixes fresh 73801..73808, unchanged scientific gates, and a no-resume fresh-root execution contract."
+    "status": "COMPLETE_FORMAL_NOT_SUPPORTED_TEMPORAL_IDENTIFIABILITY_BOUNDARY",
+    "purpose": "Freeze fresh formal 6/8 negative and its retained-context temporal-identifiability root cause without rescoring LQ0/LQ1 or changing SG-44/SG-57 bounded claims."
   },
   "active_experiment_id": "ATTR-LQ1F",
-  "next_experiment_ids": [
-    "ATTR-LQ1F"
-  ],
+  "next_experiment_ids": [],
   "hard_blocks": [
     "TOPO-T0"
   ],
@@ -106,7 +104,7 @@
     "DEC-STATE-FIRST-GOVERNANCE",
     "DEC-FAILURE-COMPETITION",
     "DEC-ATTR-BM0-ROOT-CAUSE",
-    "DEC-ATTR-LQ1-DEVELOPMENT-SUPPORTED",
-    "DEC-ATTR-LQ1F-TARGET-REFREEZE"
+    "DEC-ATTR-LQ1F-FORMAL-NEGATIVE",
+    "DEC-ATTR-LQ1F-TEMPORAL-BOUNDARY"
   ]
 }

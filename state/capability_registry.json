@@ -548,14 +548,19 @@
     },
     {
       "id": "CAP-ATTR-LQ1-LAYERED-ACTION-MAPPING-QUALIFICATION",
-      "status": "PREREGISTERED_NOT_RUN",
+      "status": "DEVELOPMENT_SUPPORTED_FORMAL_NOT_QUALIFIED_IDENTIFIABILITY_BOUNDARY",
       "owner": "Existing SG-44 distributed learned credit + ATTR-IE0 internal eligibility + ATTR-CI0 paired physical observer + existing final PolicyDecision diagnostics; study-only integration",
       "evidence_ids": [
         "EVID-ATTR-BM0-ACTION-MAPPING",
-        "EVID-ATTR-LQ1-TARGET-FREEZE"
+        "EVID-ATTR-LQ1-TARGET-FREEZE",
+        "EVID-ATTR-LQ1-DEVELOPMENT",
+        "EVID-ATTR-LQ1-INDEPENDENT",
+        "EVID-ATTR-LQ1F-FORMAL",
+        "EVID-ATTR-LQ1F-INDEPENDENT",
+        "EVID-ATTR-LQ1F-TEMPORAL-ROOT-CAUSE"
       ],
-      "supports": "If qualified: controlled-value robbery early/late distributed attribution reaches final sampled Action logits and paired physical custody behaviour.",
-      "does_not_support": "Rescoring LQ0, general/evolved value, per-subdepth same-sign credit, selected-locus owner, arbitrary-depth correctness, Q/planner/memory/topology."
+      "supports": "Development 7/8 shows the composed retained-ordinary + internal route can reach final sampled Action mapping in many sources; formal 6/8 does not qualify stable cross-source early/late stage reweight for this stronger refinement.",
+      "does_not_support": "Formal layered action-mapping qualification, rescoring LQ0, unique original-stage identity for retained context, general/evolved value, per-subdepth same-sign credit, selected-locus owner, arbitrary-depth correctness, Q/planner/memory/topology."
     }
   ]
 }

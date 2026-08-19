@@ -2096,6 +2096,36 @@
       ],
       "result": "Canonical ATTR-LQ1F formal target ee5391e13017864468b3ee5d3e06416c35492f9b9d96bdb6e8cfd2f95ebab993; fresh 73801..73808 only, unchanged LQ1 scientific gates and >=7/8 aggregation; formal runner now rejects non-empty output roots so partial resume/overwrite cannot mix a formal panel.",
       "claim_boundary": "Formal preregistration identity only; no 738xx result has been run."
+    },
+    {
+      "id": "EVID-ATTR-LQ1F-FORMAL",
+      "experiment_id": "ATTR-LQ1F",
+      "class": "FORMAL",
+      "preregistration_commit": "fc1cffec15621e829e8c73d8b850843547c2afbc",
+      "artifacts": [
+        "docs/results/ATTR_LQ1F_FINAL_ACTION_MAPPING_FORMAL.md",
+        "studies/d1z_subject_vm_layered_attribution_qualification_alq1f_v1/frozen/formal_report.json"
+      ],
+      "result": "Fresh 73801..73808 formal is 6/8 vs frozen >=7/8; ATTR-LQ1F is NOT_SUPPORTED. Failed sources are 73802 and 73806; no gate/source/experience rescue."
+    },
+    {
+      "id": "EVID-ATTR-LQ1F-INDEPENDENT",
+      "experiment_id": "ATTR-LQ1F",
+      "class": "INDEPENDENT_ASSESSMENT",
+      "artifacts": [
+        "studies/d1z_subject_vm_layered_attribution_qualification_alq1f_v1/frozen/independent_assessment.json"
+      ],
+      "result": "Independent raw-only assessor reproduces canonical ATTR-LQ1F 6/8 and the same failed seeds/gates."
+    },
+    {
+      "id": "EVID-ATTR-LQ1F-TEMPORAL-ROOT-CAUSE",
+      "experiment_id": "ATTR-LQ1F",
+      "class": "POSTHOC_ROOT_CAUSE_AUDIT",
+      "artifacts": [
+        "docs/results/ATTR_LQ1F_TEMPORAL_IDENTIFIABILITY_ROOT_CAUSE.md",
+        "studies/d1z_subject_vm_layered_attribution_qualification_alq1f_v1/frozen/temporal_identifiability_root_cause.json"
+      ],
+      "result": "Frozen-source replay shows retained ordinary early/late policy eligibility ages are both 0 at delayed feedback, while internal early/late ages remain separated (exposure 2/0; defense 3/1). LQ1 retained-context cross-world stage refinement is therefore not robustly identifiable; no owner or Action-mapping gap is supported."
     }
   ]
 }

@@ -1,9 +1,7 @@
 {
   "format_version": 1,
   "active_experiment_id": "ATTR-LQ1F",
-  "next_experiment_ids": [
-    "ATTR-LQ1F"
-  ],
+  "next_experiment_ids": [],
   "experiments": [
     {
       "id": "SG-55",
@@ -2335,7 +2333,7 @@
     },
     {
       "id": "ATTR-LQ1",
-      "status": "COMPLETE_DEVELOPMENT_SUPPORTED_FORMAL_CONFIRMATION_PENDING",
+      "status": "COMPLETE_DEVELOPMENT_SUPPORTED_FORMAL_NOT_CONFIRMED",
       "evidence_class": "DEVELOPMENT",
       "source_doc": "docs/迭代/v0.193_ATTR_LQ1_最终Action映射分层归因资格化.md",
       "purpose": "Fresh layered-attribution qualification separating learned-credit stage reweight, direct final sampled-Action mapping, and per-world paired physical causality.",
@@ -2387,7 +2385,10 @@
         "EVID-ATTR-BM0-ACTION-MAPPING",
         "EVID-ATTR-LQ1-TARGET-FREEZE",
         "EVID-ATTR-LQ1-DEVELOPMENT",
-        "EVID-ATTR-LQ1-INDEPENDENT"
+        "EVID-ATTR-LQ1-INDEPENDENT",
+        "EVID-ATTR-LQ1F-FORMAL",
+        "EVID-ATTR-LQ1F-INDEPENDENT",
+        "EVID-ATTR-LQ1F-TEMPORAL-ROOT-CAUSE"
       ],
       "target_path": "studies/d1z_subject_vm_layered_attribution_qualification_alq1_v1/target.json",
       "target_identity": "f5f067dcdc3ddbe76cd50b97abb1b25ac738922d0e0f71ce2143a9e40d7036c8",
@@ -2409,14 +2410,12 @@
         "HYP-ATTRLQ1-D-SELECTION",
         "HYP-ATTRLQ1-E-IDENTIFIABILITY"
       ],
-      "result_summary": "Fresh 73701..73708: 7/8 development supported; independent raw-only assessor reproduces 7/8. 73702 remains a frozen weak-credit source failure at signal-contained/exposure-causal inherited 0.25 cell floor; no gate retuning.",
-      "next_experiment_ids": [
-        "ATTR-LQ1F"
-      ]
+      "result_summary": "Fresh 73701..73708 development remains 7/8 supported, but independent fresh formal ATTR-LQ1F 73801..73808 is 6/8 and therefore does not confirm the capability. Development evidence is retained without promotion.",
+      "next_experiment_ids": []
     },
     {
       "id": "ATTR-LQ1F",
-      "status": "TARGET_FROZEN_READY_LOCAL_FORMAL",
+      "status": "COMPLETE_FORMAL_NOT_SUPPORTED_TEMPORAL_IDENTIFIABILITY_BOUNDARY",
       "evidence_class": "FORMAL",
       "source_doc": "docs/迭代/v0.194_ATTR_LQ1F_最终Action映射分层归因正式确认.md",
       "purpose": "Independent formal confirmation of the development-supported LQ1 layered credit → final Action mapping → per-world physical custody closure without gate retuning.",
@@ -2470,7 +2469,10 @@
         "EVID-ATTR-LQ1-DEVELOPMENT",
         "EVID-ATTR-LQ1-INDEPENDENT",
         "EVID-ATTR-LQ1F-TARGET-FREEZE",
-        "EVID-ATTR-LQ1F-TARGET-REFREEZE"
+        "EVID-ATTR-LQ1F-TARGET-REFREEZE",
+        "EVID-ATTR-LQ1F-FORMAL",
+        "EVID-ATTR-LQ1F-INDEPENDENT",
+        "EVID-ATTR-LQ1F-TEMPORAL-ROOT-CAUSE"
       ],
       "stop_first_enforced": true,
       "formal_evidence": true,
@@ -2486,7 +2488,21 @@
         73807,
         73808
       ],
-      "execution_integrity": "Fresh formal output root must be empty; partial resume/per-record reuse/overwrite forbidden."
+      "execution_integrity": "Fresh formal output root must be empty; partial resume/per-record reuse/overwrite forbidden.",
+      "result_summary": "Fresh formal 73801..73808 qualifies 6/8 vs frozen >=7/8; canonical and independent raw-only assessor agree. 73802 fails only one other-stage preservation gate. 73806 has negative rest-contained combined (-0.05647) and final-policy learned-margin (-0.22590) cross-world reweight despite all per-world causal/mapping/control gates passing. Posthoc source replay shows retained ordinary early/late eligibility ages both collapse to 0 at delayed feedback while internal transient paths retain age separation, identifying an E_task_not_identifiable retained-context temporal-credit geometry boundary.",
+      "next_experiment_ids": [],
+      "formal_result": {
+        "supported_source_count": 6,
+        "source_count": 8,
+        "required_supported_sources": 7,
+        "supported": false,
+        "failed_sources": [
+          73802,
+          73806
+        ]
+      },
+      "root_cause_class": "E_task_not_identifiable",
+      "root_cause_boundary": "retained ordinary stage context remains causally active across later policy decisions and is legitimately re-marked, so current eligibility age cannot uniquely encode original early/late ThoughtEvent decision time; internal transient age separation remains."
     }
   ]
 }

@@ -319,3 +319,15 @@ LQ1 fresh `73701..73708` 在 target `f5f067dc…` 下得到 **7/8 development su
 fresh panel还重复了 BM0 的 claim-boundary 结论：73701 `signal-contained` 与73707 `rest-contained` 的 cross-world 24-draw physical reweight observer分别为负与零，但对应 final-policy learned-margin reweight仍严格为正。因此 finite Bernoulli effect magnitude排序继续 observer-only；能力闭合仍由 **credit reweight + final Action mapping + per-world physical causality** 三层共同承担。
 
 下一步固定为 **ATTR-LQ1F formal confirmation**：fresh `73801..73808`，原样复用96 episodes、24 paired draws、0.25 cell floor、全部 exact controls、mapping gates与 `>=7/8` aggregation。target `ee5391e1…` 已冻结；formal结果前不得再校准。该 formal 不重新打开 prediction/generalization/topology architecture，也不改写 SG-44/SG-57 已冻结的更上层能力边界。
+
+## 12. Post-IT0 layered refinement boundary: ATTR-LQ1F
+
+PRED-IT0 / ATTR-IE0 后，为检查 internal cognition depth 与原 early/late robbery locus 的组合，LI0/LQ0/LQ1 构造了 retained ordinary context + internal transient path 的更强 qualification fixture。ATTR-LQ1 development 7/8，但 fresh formal LQ1F 只有6/8，故该 refinement 不资格化。
+
+source-first root-cause进一步限定失败语义：retention=1 ordinary context为了穿过 microstep而持续存在，也就继续参与后续 ordinary Action；sampled-policy eligibility对这些**仍然真实因果活跃**的 edges重新 mark 是正确语义。于是 delayed feedback时 ordinary eligibility age表示“最近一次参与”，而不是“最初 early/late ThoughtEvent 的唯一历史时点”。LQ1F因此不能要求该 retained path同时承担 original-stage time label。
+
+这不回滚第8/9节 SG-44 controlled-value distributed attribution，也不回滚 SG-57 stage boundary；更不否定 ATTR-IE0 已资格化的 internal cognition eligibility participation。它只关闭如下更强外推：
+
+> retained persistent context + internal transient depth 在当前 fixture 中能跨 source稳定恢复 original early/late decision-time reweight。
+
+不得为救这一 refinement 再引入 fixed temporal mix/decay/latest/terminal selector、causal-event selector 或 DAG credit walker。若未来真实任务出现“persistent state持续影响当前行为，但必须把后果另行归到最初历史决策”的独立 observation，应重新走 failure competition/new-mechanism gate；在此之前 `next=[]`。

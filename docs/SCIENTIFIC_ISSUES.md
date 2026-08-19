@@ -135,3 +135,11 @@ QE0 后的 source audit 确认 emitted Shared Recall Request 没有 production n
 ATTR-LQ0 frozen 5/8 不支持结果保持不变。BM0 对全部三个 LQ0 failed recodings 的 source-first direct policy decomposition 已排除 `B_owner_missing`：learned combined reweight 与 learned contribution to final sampled-policy Action margin均为正，both-cut 恢复零 SubjectVM pair margin；因此当前 identifiability 问题不是“credit 到不了 Action”，而是 LQ0 将有限24-draw Bernoulli learned-path ablation effect 的跨-world幅度排序设成了额外必要条件。
 
 ATTR-LQ1 只修复这一 claim/measurement 分解，不修 runtime：per-world paired physical causal effect仍是硬门，recall/value/write exact controls仍是硬门；world-relative layer reweight 改由 direct final Action learned-margin读取。fresh `73701..73708` 已按 frozen target 得到 development `7/8`，independent raw-only完全复现；唯一73702失败的是 deterministic weak-credit cell floor，不是 paired observer noise，因此不改判也不调0.25。当前问题已收缩为：同一 gates 与 `>=7/8` aggregation 能否在 fresh formal `73801..73808` 独立确认；ATTR-LQ1F target `ee5391e1…` 已冻结，低于7/8即 formal NOT_SUPPORTED。
+
+## ATTR-LQ1F retained-context temporal credit identifiability（2026-08-19）
+
+ATTR-LQ1 development `7/8` 未被 fresh formal确认：LQ1F `73801..73808` canonical/independent均为 `6/8 < 7/8`。关键 73806 不是 observer sampling failure，也不是 learned-credit→Action owner断路；它在所有 per-world causal/mapping/exact-control gates通过时仍出现 `rest-contained` combined/final-margin cross-world reweight为负。
+
+source-first eligibility lifecycle重放定位到 study wiring 的可识别性边界：为让 ordinary stage context 穿过 internal microstep，LQ1 使用 retention=1 retained context；该 context 在原 stage之后仍继续因果参与 attack/late ordinary policy decisions，因此 sampled-policy eligibility按设计重新 mark。到 delayed feedback 时 ordinary early/late edges都记录最新参与 age=0，无法再被解释成原始 early/late ThoughtEvent 的唯一 decision-time标签；internal transient path仍保留 recency separation。故 primary class=`E_task_not_identifiable`，不是 runtime bug。
+
+这一结论不授权 temporal-mix/decay/latest/terminal-selector rescue：SG-11G5与G14–G20已分别证明 existing dual-basis recency geometry及后续局部路线不足，并冻结继续调这些轴。未来若自然任务确实需要同时区分 persistent-state current causal contribution 与 original historical decision locus，必须先给出新的 unexplained observation 再过 mechanism gate；不得从 LQ1F negative直接派生 selector/DAG-credit owner。
