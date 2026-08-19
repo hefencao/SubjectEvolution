@@ -1120,6 +1120,14 @@
         "EVID-PRED-IT0-OWNER-AUDIT",
         "EVID-PRED-IT0-IMPLEMENTATION"
       ]
+    },
+    {
+      "id": "DEC-PRED-IT0-DIAGNOSTIC-FREEZE",
+      "status": "ACTIVE",
+      "decision": "Freeze entire 721xx as PRED-IT0 diagnostic-only after 72101..72104 4/4 stability. Do not change same-tick ordinal, internal-ID domain, causal-parent semantics, MR0 row-selective materialization or ancestry-preserving eviction in response to diagnostic results. Next step is authoritative preregistration source freeze; formal 72201..72204 remains unauthorized.",
+      "evidence_ids": [
+        "EVID-PRED-IT0-DIAGNOSTIC"
+      ]
     }
   ]
 }

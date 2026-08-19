@@ -1670,6 +1670,17 @@
       ],
       "result": "Default-off same-arena internal ThoughtEvent persistence implemented; focused same-tick DAG/checkpoint/MR0 tests green.",
       "claim_boundary": "Implementation mechanics only; no formal development evidence."
+    },
+    {
+      "id": "EVID-PRED-IT0-DIAGNOSTIC",
+      "experiment_id": "PRED-IT0",
+      "class": "DIAGNOSTIC_ONLY_EXCLUDED_FROM_DEVELOPMENT",
+      "artifacts": [
+        "src/se/experiments/subject_vm_prediction_intermediate_thought_event.py",
+        "tests/test_subject_vm_pred_it0_intermediate_thought_event_experiment.py"
+      ],
+      "result": "72101..72104 4/4 supported with 10/10 gates each. Initial failures were assay-observation errors: bounded ring net count was not committed-event count, uint64 internal IDs were rendered signed, and subset trace IDs were misapplied to full rows. These were corrected without changing IT0 mechanism semantics.",
+      "claim_boundary": "Diagnostic stability only; entire 721xx excluded from formal development evidence."
     }
   ]
 }
