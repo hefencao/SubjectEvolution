@@ -30,8 +30,8 @@
   "active_task": {
     "id": "PRED-IT0",
     "type": "DEVELOPMENT_COMPONENT",
-    "status": "DESIGN_IMPLEMENTED_NOT_RUN",
-    "purpose": "Restore intermediate bounded-microstep ThoughtEvent persistence/causal DAG in the existing arena using same-tick cognition ordinals and actual causal ingress only; no new memory or ObjectiveEvent owner."
+    "status": "PREREGISTRATION_SOURCE_READY",
+    "purpose": "PRED-IT0 same-arena intermediate ThoughtEvent persistence is implemented and diagnostic 72101..72104 is 4/4 supported (diagnostic-only). Freeze authoritative preregistration source next; formal 72201..72204 remains unauthorized until canonical target freeze."
   },
   "active_experiment_id": "PRED-IT0",
   "next_experiment_ids": [
