@@ -1,0 +1,154 @@
+{
+  "schema": "se-subject-vm-pred-ls0-terminal-dynamics-audit-v1",
+  "target_sha256": "9501c5c14e295d50195f43876fd9492e04892ec2d1fa8fc2e9a653d22f929713",
+  "cell_count": 16,
+  "benefit_delta": {
+    "min": 1.399999976158142,
+    "max": 1.399999976158142,
+    "mean": 1.399999976158142
+  },
+  "harm_delta": {
+    "min": -0.23906250298023224,
+    "max": -0.140625,
+    "mean": -0.17695312574505806
+  },
+  "benefit_token": {
+    "min": 2.0,
+    "max": 2.0
+  },
+  "harm_token": {
+    "min": 0.36093753576278687,
+    "max": 0.4593750238418579
+  },
+  "interpretation": "Beneficial request continues receiving positive consequence and reaches the edge bound; harmful request stops after crossing threshold, so negative exposure ends. This confirms the preregistered reason not to require terminal magnitude antisymmetry.",
+  "cells": [
+    {
+      "seed": 73901,
+      "recoding": "benefit-a",
+      "benefit_delta": 1.399999976158142,
+      "harm_delta": -0.140625,
+      "benefit_token": 2.0,
+      "harm_token": 0.4593750238418579
+    },
+    {
+      "seed": 73901,
+      "recoding": "benefit-b",
+      "benefit_delta": 1.399999976158142,
+      "harm_delta": -0.23906250298023224,
+      "benefit_token": 2.0,
+      "harm_token": 0.36093753576278687
+    },
+    {
+      "seed": 73902,
+      "recoding": "benefit-a",
+      "benefit_delta": 1.399999976158142,
+      "harm_delta": -0.23906250298023224,
+      "benefit_token": 2.0,
+      "harm_token": 0.36093753576278687
+    },
+    {
+      "seed": 73902,
+      "recoding": "benefit-b",
+      "benefit_delta": 1.399999976158142,
+      "harm_delta": -0.140625,
+      "benefit_token": 2.0,
+      "harm_token": 0.4593750238418579
+    },
+    {
+      "seed": 73903,
+      "recoding": "benefit-a",
+      "benefit_delta": 1.399999976158142,
+      "harm_delta": -0.1875,
+      "benefit_token": 2.0,
+      "harm_token": 0.4125000238418579
+    },
+    {
+      "seed": 73903,
+      "recoding": "benefit-b",
+      "benefit_delta": 1.399999976158142,
+      "harm_delta": -0.140625,
+      "benefit_token": 2.0,
+      "harm_token": 0.4593750238418579
+    },
+    {
+      "seed": 73904,
+      "recoding": "benefit-a",
+      "benefit_delta": 1.399999976158142,
+      "harm_delta": -0.140625,
+      "benefit_token": 2.0,
+      "harm_token": 0.4593750238418579
+    },
+    {
+      "seed": 73904,
+      "recoding": "benefit-b",
+      "benefit_delta": 1.399999976158142,
+      "harm_delta": -0.1875,
+      "benefit_token": 2.0,
+      "harm_token": 0.4125000238418579
+    },
+    {
+      "seed": 73905,
+      "recoding": "benefit-a",
+      "benefit_delta": 1.399999976158142,
+      "harm_delta": -0.1875,
+      "benefit_token": 2.0,
+      "harm_token": 0.4125000238418579
+    },
+    {
+      "seed": 73905,
+      "recoding": "benefit-b",
+      "benefit_delta": 1.399999976158142,
+      "harm_delta": -0.140625,
+      "benefit_token": 2.0,
+      "harm_token": 0.4593750238418579
+    },
+    {
+      "seed": 73906,
+      "recoding": "benefit-a",
+      "benefit_delta": 1.399999976158142,
+      "harm_delta": -0.23906250298023224,
+      "benefit_token": 2.0,
+      "harm_token": 0.36093753576278687
+    },
+    {
+      "seed": 73906,
+      "recoding": "benefit-b",
+      "benefit_delta": 1.399999976158142,
+      "harm_delta": -0.1875,
+      "benefit_token": 2.0,
+      "harm_token": 0.4125000238418579
+    },
+    {
+      "seed": 73907,
+      "recoding": "benefit-a",
+      "benefit_delta": 1.399999976158142,
+      "harm_delta": -0.140625,
+      "benefit_token": 2.0,
+      "harm_token": 0.4593750238418579
+    },
+    {
+      "seed": 73907,
+      "recoding": "benefit-b",
+      "benefit_delta": 1.399999976158142,
+      "harm_delta": -0.140625,
+      "benefit_token": 2.0,
+      "harm_token": 0.4593750238418579
+    },
+    {
+      "seed": 73908,
+      "recoding": "benefit-a",
+      "benefit_delta": 1.399999976158142,
+      "harm_delta": -0.23906250298023224,
+      "benefit_token": 2.0,
+      "harm_token": 0.36093753576278687
+    },
+    {
+      "seed": 73908,
+      "recoding": "benefit-b",
+      "benefit_delta": 1.399999976158142,
+      "harm_delta": -0.140625,
+      "benefit_token": 2.0,
+      "harm_token": 0.4593750238418579
+    }
+  ]
+}

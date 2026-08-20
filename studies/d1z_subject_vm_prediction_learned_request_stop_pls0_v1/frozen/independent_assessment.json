@@ -1,0 +1,193 @@
+{
+  "schema": "se-subject-vm-pred-ls0-independent-assessment-v1",
+  "target_sha256": "9501c5c14e295d50195f43876fd9492e04892ec2d1fa8fc2e9a653d22f929713",
+  "source_count": 8,
+  "supported_source_count": 8,
+  "all_gates": true,
+  "sources": [
+    {
+      "seed": 73901,
+      "gates": {
+        "benefit-a:benefit_requests": true,
+        "benefit-a:harm_stops": true,
+        "benefit-a:token_margin": true,
+        "benefit-a:signed_learning": true,
+        "benefit-a:cuts_no_learning": true,
+        "benefit-a:cuts_keep_initial_request": true,
+        "benefit-a:only_request_edges_learn": true,
+        "benefit-a:late_behavior_separated": true,
+        "benefit-b:benefit_requests": true,
+        "benefit-b:harm_stops": true,
+        "benefit-b:token_margin": true,
+        "benefit-b:signed_learning": true,
+        "benefit-b:cuts_no_learning": true,
+        "benefit-b:cuts_keep_initial_request": true,
+        "benefit-b:only_request_edges_learn": true,
+        "benefit-b:late_behavior_separated": true,
+        "recoding_reverses_learning": true
+      },
+      "supported": true
+    },
+    {
+      "seed": 73902,
+      "gates": {
+        "benefit-a:benefit_requests": true,
+        "benefit-a:harm_stops": true,
+        "benefit-a:token_margin": true,
+        "benefit-a:signed_learning": true,
+        "benefit-a:cuts_no_learning": true,
+        "benefit-a:cuts_keep_initial_request": true,
+        "benefit-a:only_request_edges_learn": true,
+        "benefit-a:late_behavior_separated": true,
+        "benefit-b:benefit_requests": true,
+        "benefit-b:harm_stops": true,
+        "benefit-b:token_margin": true,
+        "benefit-b:signed_learning": true,
+        "benefit-b:cuts_no_learning": true,
+        "benefit-b:cuts_keep_initial_request": true,
+        "benefit-b:only_request_edges_learn": true,
+        "benefit-b:late_behavior_separated": true,
+        "recoding_reverses_learning": true
+      },
+      "supported": true
+    },
+    {
+      "seed": 73903,
+      "gates": {
+        "benefit-a:benefit_requests": true,
+        "benefit-a:harm_stops": true,
+        "benefit-a:token_margin": true,
+        "benefit-a:signed_learning": true,
+        "benefit-a:cuts_no_learning": true,
+        "benefit-a:cuts_keep_initial_request": true,
+        "benefit-a:only_request_edges_learn": true,
+        "benefit-a:late_behavior_separated": true,
+        "benefit-b:benefit_requests": true,
+        "benefit-b:harm_stops": true,
+        "benefit-b:token_margin": true,
+        "benefit-b:signed_learning": true,
+        "benefit-b:cuts_no_learning": true,
+        "benefit-b:cuts_keep_initial_request": true,
+        "benefit-b:only_request_edges_learn": true,
+        "benefit-b:late_behavior_separated": true,
+        "recoding_reverses_learning": true
+      },
+      "supported": true
+    },
+    {
+      "seed": 73904,
+      "gates": {
+        "benefit-a:benefit_requests": true,
+        "benefit-a:harm_stops": true,
+        "benefit-a:token_margin": true,
+        "benefit-a:signed_learning": true,
+        "benefit-a:cuts_no_learning": true,
+        "benefit-a:cuts_keep_initial_request": true,
+        "benefit-a:only_request_edges_learn": true,
+        "benefit-a:late_behavior_separated": true,
+        "benefit-b:benefit_requests": true,
+        "benefit-b:harm_stops": true,
+        "benefit-b:token_margin": true,
+        "benefit-b:signed_learning": true,
+        "benefit-b:cuts_no_learning": true,
+        "benefit-b:cuts_keep_initial_request": true,
+        "benefit-b:only_request_edges_learn": true,
+        "benefit-b:late_behavior_separated": true,
+        "recoding_reverses_learning": true
+      },
+      "supported": true
+    },
+    {
+      "seed": 73905,
+      "gates": {
+        "benefit-a:benefit_requests": true,
+        "benefit-a:harm_stops": true,
+        "benefit-a:token_margin": true,
+        "benefit-a:signed_learning": true,
+        "benefit-a:cuts_no_learning": true,
+        "benefit-a:cuts_keep_initial_request": true,
+        "benefit-a:only_request_edges_learn": true,
+        "benefit-a:late_behavior_separated": true,
+        "benefit-b:benefit_requests": true,
+        "benefit-b:harm_stops": true,
+        "benefit-b:token_margin": true,
+        "benefit-b:signed_learning": true,
+        "benefit-b:cuts_no_learning": true,
+        "benefit-b:cuts_keep_initial_request": true,
+        "benefit-b:only_request_edges_learn": true,
+        "benefit-b:late_behavior_separated": true,
+        "recoding_reverses_learning": true
+      },
+      "supported": true
+    },
+    {
+      "seed": 73906,
+      "gates": {
+        "benefit-a:benefit_requests": true,
+        "benefit-a:harm_stops": true,
+        "benefit-a:token_margin": true,
+        "benefit-a:signed_learning": true,
+        "benefit-a:cuts_no_learning": true,
+        "benefit-a:cuts_keep_initial_request": true,
+        "benefit-a:only_request_edges_learn": true,
+        "benefit-a:late_behavior_separated": true,
+        "benefit-b:benefit_requests": true,
+        "benefit-b:harm_stops": true,
+        "benefit-b:token_margin": true,
+        "benefit-b:signed_learning": true,
+        "benefit-b:cuts_no_learning": true,
+        "benefit-b:cuts_keep_initial_request": true,
+        "benefit-b:only_request_edges_learn": true,
+        "benefit-b:late_behavior_separated": true,
+        "recoding_reverses_learning": true
+      },
+      "supported": true
+    },
+    {
+      "seed": 73907,
+      "gates": {
+        "benefit-a:benefit_requests": true,
+        "benefit-a:harm_stops": true,
+        "benefit-a:token_margin": true,
+        "benefit-a:signed_learning": true,
+        "benefit-a:cuts_no_learning": true,
+        "benefit-a:cuts_keep_initial_request": true,
+        "benefit-a:only_request_edges_learn": true,
+        "benefit-a:late_behavior_separated": true,
+        "benefit-b:benefit_requests": true,
+        "benefit-b:harm_stops": true,
+        "benefit-b:token_margin": true,
+        "benefit-b:signed_learning": true,
+        "benefit-b:cuts_no_learning": true,
+        "benefit-b:cuts_keep_initial_request": true,
+        "benefit-b:only_request_edges_learn": true,
+        "benefit-b:late_behavior_separated": true,
+        "recoding_reverses_learning": true
+      },
+      "supported": true
+    },
+    {
+      "seed": 73908,
+      "gates": {
+        "benefit-a:benefit_requests": true,
+        "benefit-a:harm_stops": true,
+        "benefit-a:token_margin": true,
+        "benefit-a:signed_learning": true,
+        "benefit-a:cuts_no_learning": true,
+        "benefit-a:cuts_keep_initial_request": true,
+        "benefit-a:only_request_edges_learn": true,
+        "benefit-a:late_behavior_separated": true,
+        "benefit-b:benefit_requests": true,
+        "benefit-b:harm_stops": true,
+        "benefit-b:token_margin": true,
+        "benefit-b:signed_learning": true,
+        "benefit-b:cuts_no_learning": true,
+        "benefit-b:cuts_keep_initial_request": true,
+        "benefit-b:only_request_edges_learn": true,
+        "benefit-b:late_behavior_separated": true,
+        "recoding_reverses_learning": true
+      },
+      "supported": true
+    }
+  ]
+}

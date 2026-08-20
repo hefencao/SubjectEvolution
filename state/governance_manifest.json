@@ -27,12 +27,12 @@
     "state/decision_ledger.json",
     "state/evidence_ledger.json"
   ],
-  "active_research_line": "PRED-LS0-LEARNED-REQUEST-STOP",
+  "active_research_line": "PRED-LS0-COMPLETE-NEXT-BENEFIT-REVIEW",
   "active_task": {
     "id": "PRED-LS0",
     "type": "DEVELOPMENT_STUDY",
-    "status": "PREREGISTERED_TARGET_FROZEN",
-    "purpose": "Run only fresh 73901..73908 against frozen PRED-LS0 target to qualify context-dependent learned request/stop over existing owners."
+    "status": "COMPLETE_DEVELOPMENT_SUPPORTED",
+    "purpose": "Freeze learned request/stop support and review the next composition into actual bounded microstep usefulness without adding a new controller."
   },
   "active_experiment_id": "PRED-LS0",
   "next_experiment_ids": [],
@@ -109,6 +109,6 @@
     "DEC-PRED-IT0-DEVELOPMENT-V2",
     "DEC-ATTR-IE0-DEVELOPMENT",
     "DEC-PRED-LS0-ADMISSION",
-    "DEC-PRED-LS0-TARGET-FREEZE"
+    "DEC-PRED-LS0-DEVELOPMENT"
   ]
 }
