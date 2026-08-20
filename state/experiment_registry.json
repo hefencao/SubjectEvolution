@@ -2598,8 +2598,8 @@
     },
     {
       "id": "PRED-PC0",
-      "status": "DIAGNOSTIC_SUPPORTED_PREREG_SOURCE_PENDING",
-      "evidence_class": "ARCHITECTURE_COMPONENT",
+      "status": "TARGET_FROZEN_DEVELOPMENT_READY",
+      "evidence_class": "DEVELOPMENT",
       "source_doc": "docs/迭代/v0.198_PRED_PC0_多源过程评价与逐认知信用.md",
       "purpose": "Qualify that cognition process scores bound to the exact step-local credit carrier teach distinct request/prediction-like steps better than matched terminal-only or misbound scores, without introducing a permanent teacher/critic owner.",
       "stop_conditions": [
@@ -2629,7 +2629,7 @@
         "recoding": "reciprocal step-role target recoding",
         "runtime_scope": "study-only until diagnostic establishes identifiable process-credit effect"
       },
-      "interpretation": "Process-supervision substrate only; teacher sources remain provenance-bearing roles. Goal qualification is blocked until this layer is supported.",
+      "interpretation": "Canonical development target is frozen after source-identity and FULL validation. Fresh 741xx remains unrun until the target-freeze commit exists; Goal qualification remains blocked on PC0 development evidence.",
       "new_mechanism": true,
       "mechanism_scope": "bounded training middleware / step-local credit binding; no permanent semantic owner",
       "evidence_ids": [
@@ -2653,7 +2653,32 @@
           "EVID-PRED-PC0-OWNER-AUDIT"
         ],
         "existing_mechanisms_inadequate_reason": "Existing aggregate local eligibility cannot preserve which same-tick cognition step earned a later assessor score; LS0 only showed direct request-carrier shaping, not cognition-identity process credit."
-      }
+      },
+      "target_path": "studies/d1z_subject_vm_process_credit_ppc0_v1/target.json",
+      "target_identity": "8536c44810f6afda1d4e1ce680e9dce8325e451bd19290280d64c5e4add7a579",
+      "preregistration_source_commit": "d63cac26fabe23c7146391a563fc087d0548e9ac",
+      "fresh_seeds": [
+        74101,
+        74102,
+        74103,
+        74104,
+        74105,
+        74106,
+        74107,
+        74108
+      ],
+      "diagnostic_seeds_excluded": [
+        74091,
+        74092,
+        74093,
+        74094,
+        74095,
+        74096,
+        74097,
+        74098,
+        74099,
+        74100
+      ]
     }
   ]
 }

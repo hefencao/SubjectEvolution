@@ -587,14 +587,14 @@
     },
     {
       "id": "CAP-PRED-PC0-PROCESS-CREDIT",
-      "status": "DIAGNOSTIC_SUPPORTED_PREREG_PENDING",
+      "status": "TARGET_FROZEN_DEVELOPMENT_PENDING",
       "owner": "Existing ThoughtEvent identity/IT0 cognition order + existing local eligibility/feedback plasticity + prediction evidence + KnowledgeVerificationCreditAudit; smallest missing piece is bounded step-local process-training credit binding",
       "evidence_ids": [
         "EVID-PRED-PC0-OWNER-AUDIT",
         "EVID-PRED-PC0-DIAGNOSTIC"
       ],
-      "supports": "source-level owner decomposition plus diagnostic identifiability of exact cognition-step process-credit binding against terminal-only/shuffled/cut controls; development qualification not yet run",
-      "does_not_support": "process-credit learning effectiveness, Goal formation, learned assessor reliability inside SubjectVM, permanent TeacherNetwork, semantic reward/Q/planner/Desire/topology"
+      "supports": "owner decomposition + pre-freeze diagnostic identifiability; canonical PC0 target is frozen, but no fresh development claim exists yet",
+      "does_not_support": "fresh process-credit development support, Goal formation, learned social/self assessor reliability, permanent TeacherNetwork, semantic reward/Q/planner/Desire/topology"
     }
   ]
 }

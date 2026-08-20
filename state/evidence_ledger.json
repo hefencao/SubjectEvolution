@@ -2210,10 +2210,21 @@
       "experiment_id": "PRED-PC0",
       "class": "DIAGNOSTIC",
       "status": "SUPPORTED_10_OF_10_EXCLUDED_FROM_DEVELOPMENT",
-      "summary": "Pre-freeze 74091..74100: correct step identity binding is separable from matched shuffled binding, positive terminal-only role ambiguity, and process-cut; no fresh 741xx run.",
+      "summary": "Pre-freeze 74091..74100: correct step identity binding is separable from matched shuffled binding, positive terminal-only role ambiguity, and process-cut. Canonical target is now frozen; diagnostic remains excluded from development.",
       "artifacts": [
         "docs/results/PRED_PC0_PROCESS_CREDIT_DIAGNOSTIC.md"
       ]
+    },
+    {
+      "id": "EVID-PRED-PC0-TARGET-FREEZE",
+      "experiment_id": "PRED-PC0",
+      "class": "PREREGISTRATION_TARGET",
+      "status": "FROZEN_UNRUN",
+      "summary": "Canonical development target 8536c44810f6afda1d4e1ce680e9dce8325e451bd19290280d64c5e4add7a579; source count 13; preregistration source d63cac26fabe23c7146391a563fc087d0548e9ac; fresh 74101..74108 not run before target freeze.",
+      "artifacts": [
+        "studies/d1z_subject_vm_process_credit_ppc0_v1/target.json"
+      ],
+      "claim_boundary": "Preregistration identity only; no development support claim."
     }
   ]
 }

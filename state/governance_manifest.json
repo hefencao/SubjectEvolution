@@ -29,12 +29,12 @@
     "state/decision_ledger.json",
     "state/evidence_ledger.json"
   ],
-  "active_research_line": "PRED-PC0-PROCESS-CREDIT-ARCHITECTURE",
+  "active_research_line": "PRED-PC0-PROCESS-CREDIT-DEVELOPMENT",
   "active_task": {
     "id": "PRED-PC0",
-    "type": "ARCHITECTURE_REVIEW",
-    "status": "DIAGNOSTIC_SUPPORTED_PREREG_SOURCE_PENDING",
-    "purpose": "Establish identity-bound multi-source cognition process assessment before Goal qualification; manual teacher is training scaffold, objective/knowledge/self assessors remain provenance-bearing evidence."
+    "type": "EXPERIMENT",
+    "status": "TARGET_FROZEN_DEVELOPMENT_READY",
+    "purpose": "Test exact cognition-identity-bound process credit against terminal-only, shuffled-binding and process-cut controls before Goal qualification."
   },
   "active_experiment_id": "PRED-PC0",
   "next_experiment_ids": [],
