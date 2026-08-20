@@ -2,7 +2,7 @@
 
 ## v0.198.0
 
-- FULL pre-freeze review corrected a stale SG-44 governance test to read the stable `docs/alignment/ATTRIBUTION_PREDICTION_STAGE_BOUNDARY.md` authority instead of the explicitly non-normative legacy iteration navigation file.
+- FULL pre-freeze review corrected stale SG-44/SG-43 governance tests to read the stable `docs/alignment/ATTRIBUTION_PREDICTION_STAGE_BOUNDARY.md` authority instead of the explicitly non-normative legacy iteration navigation file; a general documentation-governance regression now rejects this class.
 - PRED-PC0 introduces a default-off training-time process-supervision contract: assessor provenance binds to one existing cognition identity and one step-local eligibility contribution; it is not a permanent Teacher/Q/value owner and does not alter the ordinary Simulation feedback loop.
 - Manual/task and objective assessors may directly supervise the bounded component; knowledge/social/self assessor records remain evidence-only until source-reliability/interpretation is separately qualified.
 - Goal-driven cognition is blocked on process-credit qualification; PRED-LS0 remains carrier-plasticity evidence only and Desire remains parked.
