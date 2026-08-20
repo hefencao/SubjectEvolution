@@ -115,5 +115,15 @@
     "DEC-PRED-IT0-DEVELOPMENT-V2",
     "DEC-ATTR-IE0-DEVELOPMENT",
     "DEC-PRED-PC0-PROCESS-CREDIT"
-  ]
+  ],
+  "language_authority": {
+    "normative_language": "zh-CN",
+    "rule": "活动规范文档以中文正文为权威解释；英文只可作代码标识、协议字段、文件名、任务标签或辅助镜像，不得承载中文正文缺失的关键约束。",
+    "required_scopes": [
+      "alignment_authority.always_read",
+      "alignment_authority.active_read",
+      "active_experiment.source_doc"
+    ],
+    "minimum_han_characters": 80
+  }
 }

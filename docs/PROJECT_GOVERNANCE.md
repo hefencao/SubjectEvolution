@@ -196,4 +196,4 @@ bootstrap 只用于让通用架构可执行和可审计。任何 fixed mean、si
 - 文档职责变化：只在本文件维护 authority matrix，其他文档不得复制另一张矩阵。
 - `docs/迭代/` 文档一旦开始承担“未来不读就可能改变研究方向”的职责，必须晋升到 `docs/alignment/` 并由 manifest 精确登记。若旧迭代文件已进入 frozen target `source_identity`，不得为了整理路径改动它；允许保留 byte-exact legacy source 与 active alignment copy，但只有 alignment copy 是当前 owner。
 
-中文是活动规范的权威解释语言；代码标识、CLI、协议字段、任务标签和数学符号保持原文。
+中文是活动规范的权威解释语言；代码标识、CLI、协议字段、任务标签和数学符号保持原文。manifest `alignment_authority.always_read + active_read` 指向的长期对齐 owner，以及当前 active experiment 的 `source_doc`，必须存在完整中文规范正文；英文只可作为辅助镜像或技术标识，不得成为中文正文之外唯一承载关键约束的 authority。已进入 frozen target `source_identity` 的历史源文件保持 byte-exact，不因语言治理事后改写。

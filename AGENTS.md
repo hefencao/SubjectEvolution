@@ -64,3 +64,5 @@
 不得把暂定结果、预期结果或单轮运行日志写入长期架构/治理文档。当前状态、开放问题、冻结结果、迭代设计必须分别写入各自 owner；禁止为了“方便”复制同一结论全文到多份活动文档。
 
 中文是活动规范文档的权威解释语言。代码标识、文件名、CLI、协议字段、枚举值、任务标签和数学符号保持原文。
+
+以下文件属于**关键活动规范文档**，不得只用英文承载关键约束：manifest `alignment_authority.always_read + active_read` 指向的长期对齐 owner，以及当前 `active_experiment_id` 的 `source_doc`。这些文档必须有足够完整的中文规范正文；英文可作辅助镜像，但中文正文缺失时不得把英文解释当当前 authority。已进入 frozen target `source_identity` 的历史文件不为满足本条而事后改写。
