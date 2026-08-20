@@ -2,7 +2,7 @@
 
 > **研究线级长期对齐权威。规范语言：中文。** PRED / Goal-driven cognition 在 PRED-GOAL-R0 之后必须读取本文。本文规定 request、prediction、Goal/subgoal update 与其它 ThoughtEvent 如何获得训练 credit；不新增永久 `TeacherNetwork`、语义化 reward port 或 Goal/Q owner。代码标识、协议字段和任务标签保持原文。
 
-状态：**PRED-PC0 DEVELOPMENT-SUPPORTED / PRED-GOAL-PC1 REPLACEMENT TARGET FROZEN**。
+状态：**PRED-PC0 + PRED-GOAL-PC1 DEVELOPMENT-SUPPORTED / ENDOGENOUS ASSESSOR REVIEW NEXT**。
 
 ## 1. 为什么复杂 cognition 不能主要依赖 terminal-only credit
 
@@ -151,3 +151,9 @@ PRED-GOAL-PC1 已按该边界形成 prereg-ready fixture：deterministic scorer 
 ## 11. Desire 继续搁置
 
 Desire 保持 `PARKED_HYPOTHESIS_ONLY`。process-credit 工作不得新增 Desire owner、semantic port、memory 或 experiment。只有 Goal-driven complex-task learning 之后出现稳定且无法由 Goal/task-specific state 解释的跨任务 preference / Goal-selection residual，才重新审查。
+
+## 12. PRED-GOAL-PC1 对 teacher 边界的新证据
+
+PC1 fresh 8/8 说明 task-specific scorer 不必直接奖励 request bit：request score 可以来自 `no-recall` 与 `forced-recall` 的 task error 差；Goal formation 与 prediction 也可以拥有不同 cognition identity 的评分。shuffled same-score wrong-identity 不能复制结果。
+
+这只证明 manual middleware 可以正确运输 task-derived process evidence，不证明它应成为永久 teacher。下一 review 应优先复用已经存在的 objective prediction settlement / realized fact 作为最硬 endogenous assessor，再审查 knowledge/social source reliability 与 time/path/evidence-separated self-teacher。

@@ -1,0 +1,5738 @@
+{
+  "schema": "se-subject-vm-pred-goal-pc1-record-v1",
+  "stage": "PRED-GOAL-PC1",
+  "target_sha256": "995d2d596bf3b91338fb22231b60ba20f0f3c882a72a210e7f4f5d91e118ce2e",
+  "seed": 74307,
+  "parameters": {
+    "training_episodes": 48,
+    "step_scale": 0.25,
+    "request_threshold": 0.5,
+    "deferred_mae_ceiling": 0.05,
+    "reactive_mae_ceiling": 0.05,
+    "deferred_cut_mae_floor": 0.9,
+    "goal_reentry_gain_floor": 0.8,
+    "goal_route_margin_floor": 0.5,
+    "request_route_delta_floor": 0.5,
+    "control_deferred_mae_floor": 0.2,
+    "terminal_request_advantage_floor": 0.5,
+    "equality_tolerance": 1e-07
+  },
+  "recodings": {
+    "basis-a": {
+      "process-credit": {
+        "score_log": [
+          {
+            "episode": 0,
+            "mode": "reactive",
+            "scores": {
+              "goal": 0.0,
+              "request": 0.0,
+              "prediction": 0.0
+            },
+            "requested": true,
+            "prediction": 1.0,
+            "target": 1.0
+          },
+          {
+            "episode": 1,
+            "mode": "deferred",
+            "scores": {
+              "goal": -1.0,
+              "request": 0.0,
+              "prediction": -1.0
+            },
+            "requested": true,
+            "prediction": 0.0,
+            "target": -1.0
+          },
+          {
+            "episode": 2,
+            "mode": "deferred",
+            "scores": {
+              "goal": -0.9650000035762787,
+              "request": 0.06877499309778212,
+              "prediction": -0.9650000035762787
+            },
+            "requested": true,
+            "prediction": -0.034999996423721313,
+            "target": -1.0
+          },
+          {
+            "episode": 3,
+            "mode": "deferred",
+            "scores": {
+              "goal": -0.9303954020142555,
+              "request": 0.1343643959107318,
+              "prediction": -0.9303954020142555
+            },
+            "requested": true,
+            "prediction": -0.06960459798574448,
+            "target": -1.0
+          },
+          {
+            "episode": 4,
+            "mode": "deferred",
+            "scores": {
+              "goal": 0.8930618241429329,
+              "request": 0.20244057825849715,
+              "prediction": 0.8930618241429329
+            },
+            "requested": true,
+            "prediction": 0.10693817585706711,
+            "target": 1.0
+          },
+          {
+            "episode": 5,
+            "mode": "reactive",
+            "scores": {
+              "goal": 0.0,
+              "request": -0.022416028791113263,
+              "prediction": 0.14971983432769775
+            },
+            "requested": true,
+            "prediction": 0.8502801656723022,
+            "target": 1.0
+          },
+          {
+            "episode": 6,
+            "mode": "deferred",
+            "scores": {
+              "goal": 0.8514011353254318,
+              "request": 0.2751161067665657,
+              "prediction": 0.8514011353254318
+            },
+            "requested": true,
+            "prediction": 0.14859886467456818,
+            "target": 1.0
+          },
+          {
+            "episode": 7,
+            "mode": "deferred",
+            "scores": {
+              "goal": -0.8009145110845566,
+              "request": 0.3585359459341857,
+              "prediction": -0.8009145110845566
+            },
+            "requested": true,
+            "prediction": -0.19908548891544342,
+            "target": -1.0
+          },
+          {
+            "episode": 8,
+            "mode": "reactive",
+            "scores": {
+              "goal": 0.0,
+              "request": -0.06757591452597822,
+              "prediction": -0.25995367765426636
+            },
+            "requested": true,
+            "prediction": -0.7400463223457336,
+            "target": -1.0
+          },
+          {
+            "episode": 9,
+            "mode": "reactive",
+            "scores": {
+              "goal": 0.0,
+              "request": -0.06480139733463375,
+              "prediction": -0.254561185836792
+            },
+            "requested": true,
+            "prediction": -0.745438814163208,
+            "target": -1.0
+          },
+          {
+            "episode": 10,
+            "mode": "deferred",
+            "scores": {
+              "goal": -0.7506099492311478,
+              "request": 0.4365847041152138,
+              "prediction": -0.7506099492311478
+            },
+            "requested": true,
+            "prediction": -0.24939005076885223,
+            "target": -1.0
+          },
+          {
+            "episode": 11,
+            "mode": "reactive",
+            "scores": {
+              "goal": 0.0,
+              "request": -0.1027628269303591,
+              "prediction": 0.32056641578674316
+            },
+            "requested": true,
+            "prediction": -1.3205664157867432,
+            "target": -1.0
+          },
+          {
+            "episode": 12,
+            "mode": "deferred",
+            "scores": {
+              "goal": 0.6893786489963531,
+              "request": 0.5247570783079629,
+              "prediction": 0.6893786489963531
+            },
+            "requested": true,
+            "prediction": 0.31062135100364685,
+            "target": 1.0
+          },
+          {
+            "episode": 13,
+            "mode": "deferred",
+            "scores": {
+              "goal": 0.6064316928386688,
+              "request": 0.6322406019208264,
+              "prediction": 0.6064316928386688
+            },
+            "requested": true,
+            "prediction": 0.3935683071613312,
+            "target": 1.0
+          },
+          {
+            "episode": 14,
+            "mode": "reactive",
+            "scores": {
+              "goal": 0.0,
+              "request": -0.23894261927638638,
+              "prediction": -0.48881757259368896
+            },
+            "requested": true,
+            "prediction": -0.511182427406311,
+            "target": -1.0
+          },
+          {
+            "episode": 15,
+            "mode": "deferred",
+            "scores": {
+              "goal": 0.543073445558548,
+              "request": 0.7050712327291668,
+              "prediction": 0.543073445558548
+            },
+            "requested": true,
+            "prediction": 0.456926554441452,
+            "target": 1.0
+          },
+          {
+            "episode": 16,
+            "mode": "reactive",
+            "scores": {
+              "goal": 0.0,
+              "request": -0.3131684324240638,
+              "prediction": 0.0
+            },
+            "requested": false,
+            "prediction": 1.0,
+            "target": 1.0
+          },
+          {
+            "episode": 17,
+            "mode": "deferred",
+            "scores": {
+              "goal": 0.44038552045822144,
+              "request": 0.8060605933707414,
+              "prediction": 0.44038552045822144
+            },
+            "requested": true,
+            "prediction": 0.5596144795417786,
+            "target": 1.0
+          },
+          {
+            "episode": 18,
+            "mode": "reactive",
+            "scores": {
+              "goal": 0.0,
+              "request": -0.4424830243387454,
+              "prediction": 0.0
+            },
+            "requested": false,
+            "prediction": -1.0,
+            "target": -1.0
+          },
+          {
+            "episode": 19,
+            "mode": "deferred",
+            "scores": {
+              "goal": -0.33480602502822876,
+              "request": 0.8879049256047971,
+              "prediction": -0.33480602502822876
+            },
+            "requested": true,
+            "prediction": -0.6651939749717712,
+            "target": -1.0
+          },
+          {
+            "episode": 20,
+            "mode": "deferred",
+            "scores": {
+              "goal": -0.2365294098854065,
+              "request": 0.9440538382592614,
+              "prediction": -0.2365294098854065
+            },
+            "requested": true,
+            "prediction": -0.7634705901145935,
+            "target": -1.0
+          },
+          {
+            "episode": 21,
+            "mode": "reactive",
+            "scores": {
+              "goal": 0.0,
+              "request": -0.7139867203955541,
+              "prediction": 0.0
+            },
+            "requested": false,
+            "prediction": -1.0,
+            "target": -1.0
+          },
+          {
+            "episode": 22,
+            "mode": "deferred",
+            "scores": {
+              "goal": -0.15502268075942993,
+              "request": 0.9759679684501599,
+              "prediction": -0.15502268075942993
+            },
+            "requested": true,
+            "prediction": -0.8449773192405701,
+            "target": -1.0
+          },
+          {
+            "episode": 23,
+            "mode": "deferred",
+            "scores": {
+              "goal": 0.09497249126434326,
+              "request": 0.9909802259030442,
+              "prediction": 0.09497249126434326
+            },
+            "requested": true,
+            "prediction": 0.9050275087356567,
+            "target": 1.0
+          },
+          {
+            "episode": 24,
+            "mode": "reactive",
+            "scores": {
+              "goal": 0.0,
+              "request": -0.8926851524284114,
+              "prediction": 0.0
+            },
+            "requested": false,
+            "prediction": -1.0,
+            "target": -1.0
+          },
+          {
+            "episode": 25,
+            "mode": "deferred",
+            "scores": {
+              "goal": 0.05517983436584473,
+              "request": 0.9969551858793579,
+              "prediction": 0.05517983436584473
+            },
+            "requested": true,
+            "prediction": 0.9448201656341553,
+            "target": 1.0
+          },
+          {
+            "episode": 26,
+            "mode": "reactive",
+            "scores": {
+              "goal": 0.0,
+              "request": -0.939149954968471,
+              "prediction": 0.0
+            },
+            "requested": false,
+            "prediction": -1.0,
+            "target": -1.0
+          },
+          {
+            "episode": 27,
+            "mode": "deferred",
+            "scores": {
+              "goal": -0.030902564525604248,
+              "request": 0.9990450315057409,
+              "prediction": -0.030902564525604248
+            },
+            "requested": true,
+            "prediction": -0.9690974354743958,
+            "target": -1.0
+          },
+          {
+            "episode": 28,
+            "mode": "reactive",
+            "scores": {
+              "goal": 0.0,
+              "request": -0.9664636889114178,
+              "prediction": 0.0
+            },
+            "requested": false,
+            "prediction": -1.0,
+            "target": -1.0
+          },
+          {
+            "episode": 29,
+            "mode": "deferred",
+            "scores": {
+              "goal": 0.016911208629608154,
+              "request": 0.9997140110226859,
+              "prediction": 0.016911208629608154
+            },
+            "requested": true,
+            "prediction": 0.9830887913703918,
+            "target": 1.0
+          },
+          {
+            "episode": 30,
+            "mode": "reactive",
+            "scores": {
+              "goal": 0.0,
+              "request": -0.9818235910251047,
+              "prediction": 0.0
+            },
+            "requested": false,
+            "prediction": 1.0,
+            "target": 1.0
+          },
+          {
+            "episode": 31,
+            "mode": "reactive",
+            "scores": {
+              "goal": 0.0,
+              "request": -0.9818235910251047,
+              "prediction": 0.0
+            },
+            "requested": false,
+            "prediction": 1.0,
+            "target": 1.0
+          },
+          {
+            "episode": 32,
+            "mode": "reactive",
+            "scores": {
+              "goal": 0.0,
+              "request": -0.9818235910251047,
+              "prediction": 0.0
+            },
+            "requested": false,
+            "prediction": 1.0,
+            "target": 1.0
+          },
+          {
+            "episode": 33,
+            "mode": "reactive",
+            "scores": {
+              "goal": 0.0,
+              "request": -0.9818235910251047,
+              "prediction": 0.0
+            },
+            "requested": false,
+            "prediction": 1.0,
+            "target": 1.0
+          },
+          {
+            "episode": 34,
+            "mode": "reactive",
+            "scores": {
+              "goal": 0.0,
+              "request": -0.9818235910251047,
+              "prediction": 0.0
+            },
+            "requested": false,
+            "prediction": -1.0,
+            "target": -1.0
+          },
+          {
+            "episode": 35,
+            "mode": "reactive",
+            "scores": {
+              "goal": 0.0,
+              "request": -0.9818236482399276,
+              "prediction": 0.0
+            },
+            "requested": false,
+            "prediction": 1.0,
+            "target": 1.0
+          },
+          {
+            "episode": 36,
+            "mode": "reactive",
+            "scores": {
+              "goal": 0.0,
+              "request": -0.9818236482399276,
+              "prediction": 0.0
+            },
+            "requested": false,
+            "prediction": 1.0,
+            "target": 1.0
+          },
+          {
+            "episode": 37,
+            "mode": "reactive",
+            "scores": {
+              "goal": 0.0,
+              "request": -0.9818235910251047,
+              "prediction": 0.0
+            },
+            "requested": false,
+            "prediction": 1.0,
+            "target": 1.0
+          },
+          {
+            "episode": 38,
+            "mode": "reactive",
+            "scores": {
+              "goal": 0.0,
+              "request": -0.9818235910251047,
+              "prediction": 0.0
+            },
+            "requested": false,
+            "prediction": -1.0,
+            "target": -1.0
+          },
+          {
+            "episode": 39,
+            "mode": "deferred",
+            "scores": {
+              "goal": 0.009129881858825684,
+              "request": 0.9999166452572439,
+              "prediction": 0.009129881858825684
+            },
+            "requested": true,
+            "prediction": 0.9908701181411743,
+            "target": 1.0
+          },
+          {
+            "episode": 40,
+            "mode": "deferred",
+            "scores": {
+              "goal": 0.004891514778137207,
+              "request": 0.9999760730831753,
+              "prediction": 0.004891514778137207
+            },
+            "requested": true,
+            "prediction": 0.9951084852218628,
+            "target": 1.0
+          },
+          {
+            "episode": 41,
+            "mode": "deferred",
+            "scores": {
+              "goal": -0.002609848976135254,
+              "request": 0.9999931886883218,
+              "prediction": -0.002609848976135254
+            },
+            "requested": true,
+            "prediction": -0.9973901510238647,
+            "target": -1.0
+          },
+          {
+            "episode": 42,
+            "mode": "reactive",
+            "scores": {
+              "goal": 0.0,
+              "request": -0.9972231618492202,
+              "prediction": 0.0
+            },
+            "requested": false,
+            "prediction": -1.0,
+            "target": -1.0
+          },
+          {
+            "episode": 43,
+            "mode": "deferred",
+            "scores": {
+              "goal": 0.0013894438743591309,
+              "request": 0.99999806944572,
+              "prediction": 0.0013894438743591309
+            },
+            "requested": true,
+            "prediction": 0.9986105561256409,
+            "target": 1.0
+          },
+          {
+            "episode": 44,
+            "mode": "reactive",
+            "scores": {
+              "goal": 0.0,
+              "request": -0.998523065802047,
+              "prediction": 0.0
+            },
+            "requested": false,
+            "prediction": -1.0,
+            "target": -1.0
+          },
+          {
+            "episode": 45,
+            "mode": "reactive",
+            "scores": {
+              "goal": 0.0,
+              "request": -0.9985230855780317,
+              "prediction": 0.0
+            },
+            "requested": false,
+            "prediction": 1.0,
+            "target": 1.0
+          },
+          {
+            "episode": 46,
+            "mode": "deferred",
+            "scores": {
+              "goal": -0.0007387399673461914,
+              "request": 0.9999994542632606,
+              "prediction": -0.0007387399673461914
+            },
+            "requested": true,
+            "prediction": -0.9992612600326538,
+            "target": -1.0
+          },
+          {
+            "episode": 47,
+            "mode": "deferred",
+            "scores": {
+              "goal": -0.00039255619049072266,
+              "request": 0.9999998458996373,
+              "prediction": -0.00039255619049072266
+            },
+            "requested": true,
+            "prediction": -0.9996074438095093,
+            "target": -1.0
+          }
+        ],
+        "evaluation": {
+          "rows": [
+            {
+              "mode": "deferred",
+              "cue": -1.0,
+              "current_fact": 0.0,
+              "target": -1.0,
+              "requested": true,
+              "selected_event_id": 10100001,
+              "forced_selected_event_id": 10100001,
+              "goal_event_id": 10100001,
+              "prediction": -0.9997915029525757,
+              "cut_prediction": 0.0,
+              "forced_prediction": -0.9997915029525757,
+              "scores": {
+                "goal": -0.0002084970474243164,
+                "request": 0.9999999565289812,
+                "prediction": -0.0002084970474243164
+              }
+            },
+            {
+              "mode": "reactive",
+              "cue": -1.0,
+              "current_fact": -1.0,
+              "target": -1.0,
+              "requested": false,
+              "selected_event_id": 0,
+              "forced_selected_event_id": 10100011,
+              "goal_event_id": 10100011,
+              "prediction": -1.0,
+              "cut_prediction": -1.0,
+              "forced_prediction": -1.9997915029525757,
+              "scores": {
+                "goal": 0.0,
+                "request": -0.9995830493761702,
+                "prediction": 0.0
+              }
+            },
+            {
+              "mode": "reactive",
+              "cue": -1.0,
+              "current_fact": 1.0,
+              "target": 1.0,
+              "requested": false,
+              "selected_event_id": 0,
+              "forced_selected_event_id": 10100021,
+              "goal_event_id": 10100021,
+              "prediction": 1.0,
+              "cut_prediction": 1.0,
+              "forced_prediction": 0.0002085174637613818,
+              "scores": {
+                "goal": 0.0,
+                "request": -0.9995830085520099,
+                "prediction": 0.0
+              }
+            },
+            {
+              "mode": "deferred",
+              "cue": 1.0,
+              "current_fact": 0.0,
+              "target": 1.0,
+              "requested": true,
+              "selected_event_id": 10100031,
+              "forced_selected_event_id": 10100031,
+              "goal_event_id": 10100031,
+              "prediction": 0.9997915029525757,
+              "cut_prediction": 0.0,
+              "forced_prediction": 0.9997915029525757,
+              "scores": {
+                "goal": 0.0002084970474243164,
+                "request": 0.9999999565289812,
+                "prediction": 0.0002084970474243164
+              }
+            },
+            {
+              "mode": "reactive",
+              "cue": 1.0,
+              "current_fact": -1.0,
+              "target": -1.0,
+              "requested": false,
+              "selected_event_id": 0,
+              "forced_selected_event_id": 10100041,
+              "goal_event_id": 10100041,
+              "prediction": -1.0,
+              "cut_prediction": -1.0,
+              "forced_prediction": -0.0002085174637613818,
+              "scores": {
+                "goal": 0.0,
+                "request": -0.9995830085520099,
+                "prediction": 0.0
+              }
+            },
+            {
+              "mode": "reactive",
+              "cue": 1.0,
+              "current_fact": 1.0,
+              "target": 1.0,
+              "requested": false,
+              "selected_event_id": 0,
+              "forced_selected_event_id": 10100051,
+              "goal_event_id": 10100051,
+              "prediction": 1.0,
+              "cut_prediction": 1.0,
+              "forced_prediction": 1.9997915029525757,
+              "scores": {
+                "goal": 0.0,
+                "request": -0.9995830493761702,
+                "prediction": 0.0
+              }
+            }
+          ],
+          "deferred_request_rate": 1.0,
+          "reactive_request_rate": 0.0,
+          "deferred_mae": 0.0002084970474243164,
+          "reactive_mae": 0.0,
+          "deferred_cut_mae": 1.0,
+          "deferred_forced_mae": 0.0002084970474243164,
+          "deferred_goal_reentry_gain": 0.9997915029525757,
+          "deferred_exact_goal_selection_rate": 1.0,
+          "deferred_forced_exact_goal_selection_rate": 1.0,
+          "goal_route_margin": 0.8589125648140907,
+          "request_context_learned_delta": 1.9500000476837158,
+          "prediction_recall_learned_delta": 0.4640200436115265,
+          "learned_edge_delta": [
+            0.7662624716758728,
+            -0.09265009313821793,
+            1.9500000476837158,
+            0.4640200436115265
+          ]
+        }
+      },
+      "terminal-only": {
+        "score_log": [
+          {
+            "episode": 0,
+            "mode": "reactive",
+            "scores": {
+              "goal": 0.0,
+              "request": 0.0,
+              "prediction": 0.0
+            },
+            "requested": true,
+            "prediction": 1.0,
+            "target": 1.0
+          },
+          {
+            "episode": 1,
+            "mode": "deferred",
+            "scores": {
+              "goal": -1.0,
+              "request": 0.0,
+              "prediction": -1.0
+            },
+            "requested": true,
+            "prediction": 0.0,
+            "target": -1.0
+          },
+          {
+            "episode": 2,
+            "mode": "deferred",
+            "scores": {
+              "goal": -0.9650000035762787,
+              "request": 0.06877499309778212,
+              "prediction": -0.9650000035762787
+            },
+            "requested": true,
+            "prediction": -0.034999996423721313,
+            "target": -1.0
+          },
+          {
+            "episode": 3,
+            "mode": "deferred",
+            "scores": {
+              "goal": -0.9303954020142555,
+              "request": 0.1343643959107318,
+              "prediction": -0.9303954020142555
+            },
+            "requested": true,
+            "prediction": -0.06960459798574448,
+            "target": -1.0
+          },
+          {
+            "episode": 4,
+            "mode": "deferred",
+            "scores": {
+              "goal": 0.8930618241429329,
+              "request": 0.20244057825849715,
+              "prediction": 0.8930618241429329
+            },
+            "requested": true,
+            "prediction": 0.10693817585706711,
+            "target": 1.0
+          },
+          {
+            "episode": 5,
+            "mode": "reactive",
+            "scores": {
+              "goal": 0.0,
+              "request": -0.022416028791113263,
+              "prediction": 0.14971983432769775
+            },
+            "requested": true,
+            "prediction": 0.8502801656723022,
+            "target": 1.0
+          },
+          {
+            "episode": 6,
+            "mode": "deferred",
+            "scores": {
+              "goal": 0.8588495999574661,
+              "request": 0.2623773646529004,
+              "prediction": 0.8588495999574661
+            },
+            "requested": true,
+            "prediction": 0.14115040004253387,
+            "target": 1.0
+          },
+          {
+            "episode": 7,
+            "mode": "deferred",
+            "scores": {
+              "goal": -0.8098640739917755,
+              "request": 0.34412018165744396,
+              "prediction": -0.8098640739917755
+            },
+            "requested": true,
+            "prediction": -0.1901359260082245,
+            "target": -1.0
+          },
+          {
+            "episode": 8,
+            "mode": "reactive",
+            "scores": {
+              "goal": 0.0,
+              "request": -0.062049725969700376,
+              "prediction": -0.2490978240966797
+            },
+            "requested": true,
+            "prediction": -0.7509021759033203,
+            "target": -1.0
+          },
+          {
+            "episode": 9,
+            "mode": "reactive",
+            "scores": {
+              "goal": 0.0,
+              "request": -0.05149991319303027,
+              "prediction": -0.22693592309951782
+            },
+            "requested": true,
+            "prediction": -0.7730640769004822,
+            "target": -1.0
+          },
+          {
+            "episode": 10,
+            "mode": "deferred",
+            "scores": {
+              "goal": -0.7914814352989197,
+              "request": 0.373557137577162,
+              "prediction": -0.7914814352989197
+            },
+            "requested": true,
+            "prediction": -0.20851856470108032,
+            "target": -1.0
+          },
+          {
+            "episode": 11,
+            "mode": "reactive",
+            "scores": {
+              "goal": 0.0,
+              "request": -0.073445214793594,
+              "prediction": 0.271007776260376
+            },
+            "requested": true,
+            "prediction": -1.271007776260376,
+            "target": -1.0
+          },
+          {
+            "episode": 12,
+            "mode": "deferred",
+            "scores": {
+              "goal": 0.7551472336053848,
+              "request": 0.42975265557813436,
+              "prediction": 0.7551472336053848
+            },
+            "requested": true,
+            "prediction": 0.24485276639461517,
+            "target": 1.0
+          },
+          {
+            "episode": 13,
+            "mode": "deferred",
+            "scores": {
+              "goal": 0.6854133009910583,
+              "request": 0.5302086068245409,
+              "prediction": 0.6854133009910583
+            },
+            "requested": true,
+            "prediction": 0.31458669900894165,
+            "target": 1.0
+          },
+          {
+            "episode": 14,
+            "mode": "reactive",
+            "scores": {
+              "goal": 0.0,
+              "request": -0.15771485063595847,
+              "prediction": -0.3971332907676697
+            },
+            "requested": true,
+            "prediction": -0.6028667092323303,
+            "target": -1.0
+          },
+          {
+            "episode": 15,
+            "mode": "deferred",
+            "scores": {
+              "goal": 0.6603084206581116,
+              "request": 0.5639927896079904,
+              "prediction": 0.6603084206581116
+            },
+            "requested": true,
+            "prediction": 0.3396915793418884,
+            "target": 1.0
+          },
+          {
+            "episode": 16,
+            "mode": "reactive",
+            "scores": {
+              "goal": 0.0,
+              "request": -0.18159332723831767,
+              "prediction": -0.42613768577575684
+            },
+            "requested": true,
+            "prediction": 1.4261376857757568,
+            "target": 1.0
+          },
+          {
+            "episode": 17,
+            "mode": "deferred",
+            "scores": {
+              "goal": 0.6404320895671844,
+              "request": 0.5898467386526098,
+              "prediction": 0.6404320895671844
+            },
+            "requested": true,
+            "prediction": 0.35956791043281555,
+            "target": 1.0
+          },
+          {
+            "episode": 18,
+            "mode": "reactive",
+            "scores": {
+              "goal": 0.0,
+              "request": -0.20145137281089376,
+              "prediction": -0.4488333463668823
+            },
+            "requested": true,
+            "prediction": -0.5511666536331177,
+            "target": -1.0
+          },
+          {
+            "episode": 19,
+            "mode": "deferred",
+            "scores": {
+              "goal": -0.6254013180732727,
+              "request": 0.6088731913522132,
+              "prediction": -0.6254013180732727
+            },
+            "requested": true,
+            "prediction": -0.3745986819267273,
+            "target": -1.0
+          },
+          {
+            "episode": 20,
+            "mode": "deferred",
+            "scores": {
+              "goal": -0.5341735184192657,
+              "request": 0.7146586522195824,
+              "prediction": -0.5341735184192657
+            },
+            "requested": true,
+            "prediction": -0.46582648158073425,
+            "target": -1.0
+          },
+          {
+            "episode": 21,
+            "mode": "reactive",
+            "scores": {
+              "goal": 0.0,
+              "request": -0.320260988552036,
+              "prediction": -0.5659160614013672
+            },
+            "requested": true,
+            "prediction": -0.4340839385986328,
+            "target": -1.0
+          },
+          {
+            "episode": 22,
+            "mode": "deferred",
+            "scores": {
+              "goal": -0.5554198324680328,
+              "request": 0.6915088097011823,
+              "prediction": -0.5554198324680328
+            },
+            "requested": true,
+            "prediction": -0.44458016753196716,
+            "target": -1.0
+          },
+          {
+            "episode": 23,
+            "mode": "deferred",
+            "scores": {
+              "goal": 0.4568251967430115,
+              "request": 0.7913107396207089,
+              "prediction": 0.4568251967430115
+            },
+            "requested": true,
+            "prediction": 0.5431748032569885,
+            "target": 1.0
+          },
+          {
+            "episode": 24,
+            "mode": "reactive",
+            "scores": {
+              "goal": 0.0,
+              "request": -0.41675324981302797,
+              "prediction": -0.6455642879009247
+            },
+            "requested": true,
+            "prediction": -0.3544357120990753,
+            "target": -1.0
+          },
+          {
+            "episode": 25,
+            "mode": "deferred",
+            "scores": {
+              "goal": 0.5150035619735718,
+              "request": 0.7347713311545334,
+              "prediction": 0.5150035619735718
+            },
+            "requested": true,
+            "prediction": 0.4849964380264282,
+            "target": 1.0
+          },
+          {
+            "episode": 26,
+            "mode": "reactive",
+            "scores": {
+              "goal": 0.0,
+              "request": -0.34363253507605407,
+              "prediction": 0.5862017869949341
+            },
+            "requested": true,
+            "prediction": -1.586201786994934,
+            "target": -1.0
+          },
+          {
+            "episode": 27,
+            "mode": "deferred",
+            "scores": {
+              "goal": -0.5447149276733398,
+              "request": 0.7032856475698281,
+              "prediction": -0.5447149276733398
+            },
+            "requested": true,
+            "prediction": -0.45528507232666016,
+            "target": -1.0
+          },
+          {
+            "episode": 28,
+            "mode": "reactive",
+            "scores": {
+              "goal": 0.0,
+              "request": -0.30775572475027957,
+              "prediction": 0.5547573566436768
+            },
+            "requested": true,
+            "prediction": -1.5547573566436768,
+            "target": -1.0
+          },
+          {
+            "episode": 29,
+            "mode": "deferred",
+            "scores": {
+              "goal": 0.5617240369319916,
+              "request": 0.6844661063328266,
+              "prediction": 0.5617240369319916
+            },
+            "requested": true,
+            "prediction": 0.4382759630680084,
+            "target": 1.0
+          },
+          {
+            "episode": 30,
+            "mode": "reactive",
+            "scores": {
+              "goal": 0.0,
+              "request": -0.28774781000015537,
+              "prediction": -0.5364212989807129
+            },
+            "requested": true,
+            "prediction": 1.536421298980713,
+            "target": 1.0
+          },
+          {
+            "episode": 31,
+            "mode": "reactive",
+            "scores": {
+              "goal": 0.0,
+              "request": -0.183138264665331,
+              "prediction": -0.4279465675354004
+            },
+            "requested": true,
+            "prediction": 1.4279465675354004,
+            "target": 1.0
+          },
+          {
+            "episode": 32,
+            "mode": "reactive",
+            "scores": {
+              "goal": 0.0,
+              "request": -0.13024832580653367,
+              "prediction": -0.36089932918548584
+            },
+            "requested": true,
+            "prediction": 1.3608993291854858,
+            "target": 1.0
+          },
+          {
+            "episode": 33,
+            "mode": "reactive",
+            "scores": {
+              "goal": 0.0,
+              "request": -0.09872383988209776,
+              "prediction": -0.31420350074768066
+            },
+            "requested": true,
+            "prediction": 1.3142035007476807,
+            "target": 1.0
+          },
+          {
+            "episode": 34,
+            "mode": "reactive",
+            "scores": {
+              "goal": 0.0,
+              "request": -0.07803504751633739,
+              "prediction": 0.2793475389480591
+            },
+            "requested": true,
+            "prediction": -1.279347538948059,
+            "target": -1.0
+          },
+          {
+            "episode": 35,
+            "mode": "reactive",
+            "scores": {
+              "goal": 0.0,
+              "request": -0.06355575776084166,
+              "prediction": 0.25210267305374146
+            },
+            "requested": true,
+            "prediction": 0.7478973269462585,
+            "target": 1.0
+          },
+          {
+            "episode": 36,
+            "mode": "reactive",
+            "scores": {
+              "goal": 0.0,
+              "request": -0.052941582837377155,
+              "prediction": 0.23009037971496582
+            },
+            "requested": true,
+            "prediction": 0.7699096202850342,
+            "target": 1.0
+          },
+          {
+            "episode": 37,
+            "mode": "reactive",
+            "scores": {
+              "goal": 0.0,
+              "request": -0.04488231131313114,
+              "prediction": -0.2118544578552246
+            },
+            "requested": true,
+            "prediction": 1.2118544578552246,
+            "target": 1.0
+          },
+          {
+            "episode": 38,
+            "mode": "reactive",
+            "scores": {
+              "goal": 0.0,
+              "request": -0.03859142962723183,
+              "prediction": 0.19644701480865479
+            },
+            "requested": true,
+            "prediction": -1.1964470148086548,
+            "target": -1.0
+          },
+          {
+            "episode": 39,
+            "mode": "deferred",
+            "scores": {
+              "goal": 0.8167792707681656,
+              "request": 0.33287162284342364,
+              "prediction": 0.8167792707681656
+            },
+            "requested": true,
+            "prediction": 0.1832207292318344,
+            "target": 1.0
+          },
+          {
+            "episode": 40,
+            "mode": "deferred",
+            "scores": {
+              "goal": 0.762818232178688,
+              "request": 0.4181083446557812,
+              "prediction": 0.762818232178688
+            },
+            "requested": true,
+            "prediction": 0.23718176782131195,
+            "target": 1.0
+          },
+          {
+            "episode": 41,
+            "mode": "deferred",
+            "scores": {
+              "goal": -0.6967548727989197,
+              "request": 0.5145326472309613,
+              "prediction": -0.6967548727989197
+            },
+            "requested": true,
+            "prediction": -0.3032451272010803,
+            "target": -1.0
+          },
+          {
+            "episode": 42,
+            "mode": "reactive",
+            "scores": {
+              "goal": 0.0,
+              "request": -0.14636739723484027,
+              "prediction": 0.3825799226760864
+            },
+            "requested": true,
+            "prediction": -1.3825799226760864,
+            "target": -1.0
+          },
+          {
+            "episode": 43,
+            "mode": "deferred",
+            "scores": {
+              "goal": 0.6701311469078064,
+              "request": 0.550924245944028,
+              "prediction": 0.6701311469078064
+            },
+            "requested": true,
+            "prediction": 0.3298688530921936,
+            "target": 1.0
+          },
+          {
+            "episode": 44,
+            "mode": "reactive",
+            "scores": {
+              "goal": 0.0,
+              "request": -0.1712646768483097,
+              "prediction": 0.4138413667678833
+            },
+            "requested": true,
+            "prediction": -1.4138413667678833,
+            "target": -1.0
+          },
+          {
+            "episode": 45,
+            "mode": "reactive",
+            "scores": {
+              "goal": 0.0,
+              "request": -0.12358261309606178,
+              "prediction": 0.3515431880950928
+            },
+            "requested": true,
+            "prediction": 0.6484568119049072,
+            "target": 1.0
+          },
+          {
+            "episode": 46,
+            "mode": "deferred",
+            "scores": {
+              "goal": -0.6924673318862915,
+              "request": 0.5204889942702806,
+              "prediction": -0.6924673318862915
+            },
+            "requested": true,
+            "prediction": -0.3075326681137085,
+            "target": -1.0
+          },
+          {
+            "episode": 47,
+            "mode": "deferred",
+            "scores": {
+              "goal": -0.6124841868877411,
+              "request": 0.6248631208124626,
+              "prediction": -0.6124841868877411
+            },
+            "requested": true,
+            "prediction": -0.3875158131122589,
+            "target": -1.0
+          }
+        ],
+        "evaluation": {
+          "rows": [
+            {
+              "mode": "deferred",
+              "cue": -1.0,
+              "current_fact": 0.0,
+              "target": -1.0,
+              "requested": true,
+              "selected_event_id": 10100001,
+              "forced_selected_event_id": 10100001,
+              "goal_event_id": 10100001,
+              "prediction": -0.48001283407211304,
+              "cut_prediction": 0.0,
+              "forced_prediction": -0.48001283407211304,
+              "scores": {
+                "goal": -0.519987165927887,
+                "request": 0.7296133472702842,
+                "prediction": -0.519987165927887
+              }
+            },
+            {
+              "mode": "reactive",
+              "cue": -1.0,
+              "current_fact": -1.0,
+              "target": -1.0,
+              "requested": true,
+              "selected_event_id": 10100011,
+              "forced_selected_event_id": 10100011,
+              "goal_event_id": 10100011,
+              "prediction": -1.4800128936767578,
+              "cut_prediction": -1.0,
+              "forced_prediction": -1.4800128936767578,
+              "scores": {
+                "goal": 0.0,
+                "request": -0.2304123780959344,
+                "prediction": 0.4800128936767578
+              }
+            },
+            {
+              "mode": "reactive",
+              "cue": -1.0,
+              "current_fact": 1.0,
+              "target": 1.0,
+              "requested": true,
+              "selected_event_id": 10100021,
+              "forced_selected_event_id": 10100021,
+              "goal_event_id": 10100021,
+              "prediction": 0.519987165927887,
+              "cut_prediction": 1.0,
+              "forced_prediction": 0.519987165927887,
+              "scores": {
+                "goal": 0.0,
+                "request": -0.23041232087394192,
+                "prediction": 0.48001283407211304
+              }
+            },
+            {
+              "mode": "deferred",
+              "cue": 1.0,
+              "current_fact": 0.0,
+              "target": 1.0,
+              "requested": true,
+              "selected_event_id": 10100031,
+              "forced_selected_event_id": 10100031,
+              "goal_event_id": 10100031,
+              "prediction": 0.48001283407211304,
+              "cut_prediction": 0.0,
+              "forced_prediction": 0.48001283407211304,
+              "scores": {
+                "goal": 0.519987165927887,
+                "request": 0.7296133472702842,
+                "prediction": 0.519987165927887
+              }
+            },
+            {
+              "mode": "reactive",
+              "cue": 1.0,
+              "current_fact": -1.0,
+              "target": -1.0,
+              "requested": true,
+              "selected_event_id": 10100041,
+              "forced_selected_event_id": 10100041,
+              "goal_event_id": 10100041,
+              "prediction": -0.519987165927887,
+              "cut_prediction": -1.0,
+              "forced_prediction": -0.519987165927887,
+              "scores": {
+                "goal": 0.0,
+                "request": -0.23041232087394192,
+                "prediction": -0.48001283407211304
+              }
+            },
+            {
+              "mode": "reactive",
+              "cue": 1.0,
+              "current_fact": 1.0,
+              "target": 1.0,
+              "requested": true,
+              "selected_event_id": 10100051,
+              "forced_selected_event_id": 10100051,
+              "goal_event_id": 10100051,
+              "prediction": 1.4800128936767578,
+              "cut_prediction": 1.0,
+              "forced_prediction": 1.4800128936767578,
+              "scores": {
+                "goal": 0.0,
+                "request": -0.2304123780959344,
+                "prediction": -0.4800128936767578
+              }
+            }
+          ],
+          "deferred_request_rate": 1.0,
+          "reactive_request_rate": 1.0,
+          "deferred_mae": 0.519987165927887,
+          "reactive_mae": 0.4800128638744354,
+          "deferred_cut_mae": 1.0,
+          "deferred_forced_mae": 0.519987165927887,
+          "deferred_goal_reentry_gain": 0.48001283407211304,
+          "deferred_exact_goal_selection_rate": 1.0,
+          "deferred_forced_exact_goal_selection_rate": 1.0,
+          "goal_route_margin": 0.5235888361930847,
+          "request_context_learned_delta": -0.014830579049885273,
+          "prediction_recall_learned_delta": 0.21677440404891968,
+          "learned_edge_delta": [
+            0.4303361177444458,
+            -0.09325271844863892,
+            -0.014830579049885273,
+            0.21677440404891968
+          ]
+        }
+      },
+      "shuffled-process": {
+        "score_log": [
+          {
+            "episode": 0,
+            "mode": "reactive",
+            "scores": {
+              "goal": 0.0,
+              "request": 0.0,
+              "prediction": 0.0
+            },
+            "requested": true,
+            "prediction": 1.0,
+            "target": 1.0
+          },
+          {
+            "episode": 1,
+            "mode": "deferred",
+            "scores": {
+              "goal": -1.0,
+              "request": 0.0,
+              "prediction": -1.0
+            },
+            "requested": true,
+            "prediction": 0.0,
+            "target": -1.0
+          },
+          {
+            "episode": 2,
+            "mode": "deferred",
+            "scores": {
+              "goal": -1.0,
+              "request": 0.0,
+              "prediction": -1.0
+            },
+            "requested": true,
+            "prediction": 0.0,
+            "target": -1.0
+          },
+          {
+            "episode": 3,
+            "mode": "deferred",
+            "scores": {
+              "goal": -1.0,
+              "request": 0.0,
+              "prediction": -1.0
+            },
+            "requested": true,
+            "prediction": 0.0,
+            "target": -1.0
+          },
+          {
+            "episode": 4,
+            "mode": "deferred",
+            "scores": {
+              "goal": 1.0,
+              "request": 0.0,
+              "prediction": 1.0
+            },
+            "requested": true,
+            "prediction": 0.0,
+            "target": 1.0
+          },
+          {
+            "episode": 5,
+            "mode": "reactive",
+            "scores": {
+              "goal": 0.0,
+              "request": 0.0,
+              "prediction": 0.0
+            },
+            "requested": true,
+            "prediction": 1.0,
+            "target": 1.0
+          },
+          {
+            "episode": 6,
+            "mode": "deferred",
+            "scores": {
+              "goal": 1.0,
+              "request": 0.0,
+              "prediction": 1.0
+            },
+            "requested": true,
+            "prediction": 0.0,
+            "target": 1.0
+          },
+          {
+            "episode": 7,
+            "mode": "deferred",
+            "scores": {
+              "goal": -1.0,
+              "request": 0.0,
+              "prediction": -1.0
+            },
+            "requested": true,
+            "prediction": 0.0,
+            "target": -1.0
+          },
+          {
+            "episode": 8,
+            "mode": "reactive",
+            "scores": {
+              "goal": 0.0,
+              "request": 0.0,
+              "prediction": 0.0
+            },
+            "requested": true,
+            "prediction": -1.0,
+            "target": -1.0
+          },
+          {
+            "episode": 9,
+            "mode": "reactive",
+            "scores": {
+              "goal": 0.0,
+              "request": 0.0,
+              "prediction": 0.0
+            },
+            "requested": true,
+            "prediction": -1.0,
+            "target": -1.0
+          },
+          {
+            "episode": 10,
+            "mode": "deferred",
+            "scores": {
+              "goal": -1.0,
+              "request": 0.0,
+              "prediction": -1.0
+            },
+            "requested": true,
+            "prediction": 0.0,
+            "target": -1.0
+          },
+          {
+            "episode": 11,
+            "mode": "reactive",
+            "scores": {
+              "goal": 0.0,
+              "request": 0.0,
+              "prediction": 0.0
+            },
+            "requested": true,
+            "prediction": -1.0,
+            "target": -1.0
+          },
+          {
+            "episode": 12,
+            "mode": "deferred",
+            "scores": {
+              "goal": 1.0,
+              "request": 0.0,
+              "prediction": 1.0
+            },
+            "requested": true,
+            "prediction": 0.0,
+            "target": 1.0
+          },
+          {
+            "episode": 13,
+            "mode": "deferred",
+            "scores": {
+              "goal": 1.0,
+              "request": 0.0,
+              "prediction": 1.0
+            },
+            "requested": true,
+            "prediction": 0.0,
+            "target": 1.0
+          },
+          {
+            "episode": 14,
+            "mode": "reactive",
+            "scores": {
+              "goal": 0.0,
+              "request": 0.0,
+              "prediction": 0.0
+            },
+            "requested": true,
+            "prediction": -1.0,
+            "target": -1.0
+          },
+          {
+            "episode": 15,
+            "mode": "deferred",
+            "scores": {
+              "goal": 1.0,
+              "request": 0.0,
+              "prediction": 1.0
+            },
+            "requested": true,
+            "prediction": 0.0,
+            "target": 1.0
+          },
+          {
+            "episode": 16,
+            "mode": "reactive",
+            "scores": {
+              "goal": 0.0,
+              "request": 0.0,
+              "prediction": 0.0
+            },
+            "requested": true,
+            "prediction": 1.0,
+            "target": 1.0
+          },
+          {
+            "episode": 17,
+            "mode": "deferred",
+            "scores": {
+              "goal": 1.0,
+              "request": 0.0,
+              "prediction": 1.0
+            },
+            "requested": true,
+            "prediction": 0.0,
+            "target": 1.0
+          },
+          {
+            "episode": 18,
+            "mode": "reactive",
+            "scores": {
+              "goal": 0.0,
+              "request": 0.0,
+              "prediction": 0.0
+            },
+            "requested": true,
+            "prediction": -1.0,
+            "target": -1.0
+          },
+          {
+            "episode": 19,
+            "mode": "deferred",
+            "scores": {
+              "goal": -1.0,
+              "request": 0.0,
+              "prediction": -1.0
+            },
+            "requested": true,
+            "prediction": 0.0,
+            "target": -1.0
+          },
+          {
+            "episode": 20,
+            "mode": "deferred",
+            "scores": {
+              "goal": -1.0,
+              "request": 0.0,
+              "prediction": -1.0
+            },
+            "requested": true,
+            "prediction": 0.0,
+            "target": -1.0
+          },
+          {
+            "episode": 21,
+            "mode": "reactive",
+            "scores": {
+              "goal": 0.0,
+              "request": 0.0,
+              "prediction": 0.0
+            },
+            "requested": true,
+            "prediction": -1.0,
+            "target": -1.0
+          },
+          {
+            "episode": 22,
+            "mode": "deferred",
+            "scores": {
+              "goal": -1.0,
+              "request": 0.0,
+              "prediction": -1.0
+            },
+            "requested": true,
+            "prediction": 0.0,
+            "target": -1.0
+          },
+          {
+            "episode": 23,
+            "mode": "deferred",
+            "scores": {
+              "goal": 1.0,
+              "request": 0.0,
+              "prediction": 1.0
+            },
+            "requested": true,
+            "prediction": 0.0,
+            "target": 1.0
+          },
+          {
+            "episode": 24,
+            "mode": "reactive",
+            "scores": {
+              "goal": 0.0,
+              "request": 0.0,
+              "prediction": 0.0
+            },
+            "requested": true,
+            "prediction": -1.0,
+            "target": -1.0
+          },
+          {
+            "episode": 25,
+            "mode": "deferred",
+            "scores": {
+              "goal": 1.0,
+              "request": 0.0,
+              "prediction": 1.0
+            },
+            "requested": true,
+            "prediction": 0.0,
+            "target": 1.0
+          },
+          {
+            "episode": 26,
+            "mode": "reactive",
+            "scores": {
+              "goal": 0.0,
+              "request": 0.0,
+              "prediction": 0.0
+            },
+            "requested": true,
+            "prediction": -1.0,
+            "target": -1.0
+          },
+          {
+            "episode": 27,
+            "mode": "deferred",
+            "scores": {
+              "goal": -1.0,
+              "request": 0.0,
+              "prediction": -1.0
+            },
+            "requested": true,
+            "prediction": 0.0,
+            "target": -1.0
+          },
+          {
+            "episode": 28,
+            "mode": "reactive",
+            "scores": {
+              "goal": 0.0,
+              "request": 0.0,
+              "prediction": 0.0
+            },
+            "requested": true,
+            "prediction": -1.0,
+            "target": -1.0
+          },
+          {
+            "episode": 29,
+            "mode": "deferred",
+            "scores": {
+              "goal": 1.0,
+              "request": 0.0,
+              "prediction": 1.0
+            },
+            "requested": true,
+            "prediction": 0.0,
+            "target": 1.0
+          },
+          {
+            "episode": 30,
+            "mode": "reactive",
+            "scores": {
+              "goal": 0.0,
+              "request": 0.0,
+              "prediction": 0.0
+            },
+            "requested": true,
+            "prediction": 1.0,
+            "target": 1.0
+          },
+          {
+            "episode": 31,
+            "mode": "reactive",
+            "scores": {
+              "goal": 0.0,
+              "request": 0.0,
+              "prediction": 0.0
+            },
+            "requested": true,
+            "prediction": 1.0,
+            "target": 1.0
+          },
+          {
+            "episode": 32,
+            "mode": "reactive",
+            "scores": {
+              "goal": 0.0,
+              "request": 0.0,
+              "prediction": 0.0
+            },
+            "requested": true,
+            "prediction": 1.0,
+            "target": 1.0
+          },
+          {
+            "episode": 33,
+            "mode": "reactive",
+            "scores": {
+              "goal": 0.0,
+              "request": 0.0,
+              "prediction": 0.0
+            },
+            "requested": true,
+            "prediction": 1.0,
+            "target": 1.0
+          },
+          {
+            "episode": 34,
+            "mode": "reactive",
+            "scores": {
+              "goal": 0.0,
+              "request": 0.0,
+              "prediction": 0.0
+            },
+            "requested": true,
+            "prediction": -1.0,
+            "target": -1.0
+          },
+          {
+            "episode": 35,
+            "mode": "reactive",
+            "scores": {
+              "goal": 0.0,
+              "request": 0.0,
+              "prediction": 0.0
+            },
+            "requested": true,
+            "prediction": 1.0,
+            "target": 1.0
+          },
+          {
+            "episode": 36,
+            "mode": "reactive",
+            "scores": {
+              "goal": 0.0,
+              "request": 0.0,
+              "prediction": 0.0
+            },
+            "requested": true,
+            "prediction": 1.0,
+            "target": 1.0
+          },
+          {
+            "episode": 37,
+            "mode": "reactive",
+            "scores": {
+              "goal": 0.0,
+              "request": 0.0,
+              "prediction": 0.0
+            },
+            "requested": true,
+            "prediction": 1.0,
+            "target": 1.0
+          },
+          {
+            "episode": 38,
+            "mode": "reactive",
+            "scores": {
+              "goal": 0.0,
+              "request": 0.0,
+              "prediction": 0.0
+            },
+            "requested": true,
+            "prediction": -1.0,
+            "target": -1.0
+          },
+          {
+            "episode": 39,
+            "mode": "deferred",
+            "scores": {
+              "goal": 1.0,
+              "request": 0.0,
+              "prediction": 1.0
+            },
+            "requested": true,
+            "prediction": 0.0,
+            "target": 1.0
+          },
+          {
+            "episode": 40,
+            "mode": "deferred",
+            "scores": {
+              "goal": 1.0,
+              "request": 0.0,
+              "prediction": 1.0
+            },
+            "requested": true,
+            "prediction": 0.0,
+            "target": 1.0
+          },
+          {
+            "episode": 41,
+            "mode": "deferred",
+            "scores": {
+              "goal": -1.0,
+              "request": 0.0,
+              "prediction": -1.0
+            },
+            "requested": true,
+            "prediction": 0.0,
+            "target": -1.0
+          },
+          {
+            "episode": 42,
+            "mode": "reactive",
+            "scores": {
+              "goal": 0.0,
+              "request": 0.0,
+              "prediction": 0.0
+            },
+            "requested": true,
+            "prediction": -1.0,
+            "target": -1.0
+          },
+          {
+            "episode": 43,
+            "mode": "deferred",
+            "scores": {
+              "goal": 1.0,
+              "request": 0.0,
+              "prediction": 1.0
+            },
+            "requested": true,
+            "prediction": 0.0,
+            "target": 1.0
+          },
+          {
+            "episode": 44,
+            "mode": "reactive",
+            "scores": {
+              "goal": 0.0,
+              "request": 0.0,
+              "prediction": 0.0
+            },
+            "requested": true,
+            "prediction": -1.0,
+            "target": -1.0
+          },
+          {
+            "episode": 45,
+            "mode": "reactive",
+            "scores": {
+              "goal": 0.0,
+              "request": 0.0,
+              "prediction": 0.0
+            },
+            "requested": true,
+            "prediction": 1.0,
+            "target": 1.0
+          },
+          {
+            "episode": 46,
+            "mode": "deferred",
+            "scores": {
+              "goal": -1.0,
+              "request": 0.0,
+              "prediction": -1.0
+            },
+            "requested": true,
+            "prediction": 0.0,
+            "target": -1.0
+          },
+          {
+            "episode": 47,
+            "mode": "deferred",
+            "scores": {
+              "goal": -1.0,
+              "request": 0.0,
+              "prediction": -1.0
+            },
+            "requested": true,
+            "prediction": 0.0,
+            "target": -1.0
+          }
+        ],
+        "evaluation": {
+          "rows": [
+            {
+              "mode": "deferred",
+              "cue": -1.0,
+              "current_fact": 0.0,
+              "target": -1.0,
+              "requested": true,
+              "selected_event_id": 10100001,
+              "forced_selected_event_id": 10100001,
+              "goal_event_id": 10100001,
+              "prediction": 0.0,
+              "cut_prediction": 0.0,
+              "forced_prediction": 0.0,
+              "scores": {
+                "goal": -1.0,
+                "request": 0.0,
+                "prediction": -1.0
+              }
+            },
+            {
+              "mode": "reactive",
+              "cue": -1.0,
+              "current_fact": -1.0,
+              "target": -1.0,
+              "requested": true,
+              "selected_event_id": 10100011,
+              "forced_selected_event_id": 10100011,
+              "goal_event_id": 10100011,
+              "prediction": -1.0,
+              "cut_prediction": -1.0,
+              "forced_prediction": -1.0,
+              "scores": {
+                "goal": 0.0,
+                "request": 0.0,
+                "prediction": 0.0
+              }
+            },
+            {
+              "mode": "reactive",
+              "cue": -1.0,
+              "current_fact": 1.0,
+              "target": 1.0,
+              "requested": true,
+              "selected_event_id": 10100021,
+              "forced_selected_event_id": 10100021,
+              "goal_event_id": 10100021,
+              "prediction": 1.0,
+              "cut_prediction": 1.0,
+              "forced_prediction": 1.0,
+              "scores": {
+                "goal": 0.0,
+                "request": 0.0,
+                "prediction": 0.0
+              }
+            },
+            {
+              "mode": "deferred",
+              "cue": 1.0,
+              "current_fact": 0.0,
+              "target": 1.0,
+              "requested": true,
+              "selected_event_id": 10100031,
+              "forced_selected_event_id": 10100031,
+              "goal_event_id": 10100031,
+              "prediction": 0.0,
+              "cut_prediction": 0.0,
+              "forced_prediction": 0.0,
+              "scores": {
+                "goal": 1.0,
+                "request": 0.0,
+                "prediction": 1.0
+              }
+            },
+            {
+              "mode": "reactive",
+              "cue": 1.0,
+              "current_fact": -1.0,
+              "target": -1.0,
+              "requested": true,
+              "selected_event_id": 10100041,
+              "forced_selected_event_id": 10100041,
+              "goal_event_id": 10100041,
+              "prediction": -1.0,
+              "cut_prediction": -1.0,
+              "forced_prediction": -1.0,
+              "scores": {
+                "goal": 0.0,
+                "request": 0.0,
+                "prediction": 0.0
+              }
+            },
+            {
+              "mode": "reactive",
+              "cue": 1.0,
+              "current_fact": 1.0,
+              "target": 1.0,
+              "requested": true,
+              "selected_event_id": 10100051,
+              "forced_selected_event_id": 10100051,
+              "goal_event_id": 10100051,
+              "prediction": 1.0,
+              "cut_prediction": 1.0,
+              "forced_prediction": 1.0,
+              "scores": {
+                "goal": 0.0,
+                "request": 0.0,
+                "prediction": 0.0
+              }
+            }
+          ],
+          "deferred_request_rate": 1.0,
+          "reactive_request_rate": 1.0,
+          "deferred_mae": 1.0,
+          "reactive_mae": 0.0,
+          "deferred_cut_mae": 1.0,
+          "deferred_forced_mae": 1.0,
+          "deferred_goal_reentry_gain": 0.0,
+          "deferred_exact_goal_selection_rate": 1.0,
+          "deferred_forced_exact_goal_selection_rate": 1.0,
+          "goal_route_margin": 0.0,
+          "request_context_learned_delta": -0.02695242315530777,
+          "prediction_recall_learned_delta": 0.0,
+          "learned_edge_delta": [
+            0.0,
+            0.0,
+            -0.02695242315530777,
+            0.0
+          ]
+        }
+      },
+      "process-cut": {
+        "score_log": [
+          {
+            "episode": 0,
+            "mode": "reactive",
+            "scores": {
+              "goal": 0.0,
+              "request": 0.0,
+              "prediction": 0.0
+            },
+            "requested": true,
+            "prediction": 1.0,
+            "target": 1.0
+          },
+          {
+            "episode": 1,
+            "mode": "deferred",
+            "scores": {
+              "goal": -1.0,
+              "request": 0.0,
+              "prediction": -1.0
+            },
+            "requested": true,
+            "prediction": 0.0,
+            "target": -1.0
+          },
+          {
+            "episode": 2,
+            "mode": "deferred",
+            "scores": {
+              "goal": -1.0,
+              "request": 0.0,
+              "prediction": -1.0
+            },
+            "requested": true,
+            "prediction": 0.0,
+            "target": -1.0
+          },
+          {
+            "episode": 3,
+            "mode": "deferred",
+            "scores": {
+              "goal": -1.0,
+              "request": 0.0,
+              "prediction": -1.0
+            },
+            "requested": true,
+            "prediction": 0.0,
+            "target": -1.0
+          },
+          {
+            "episode": 4,
+            "mode": "deferred",
+            "scores": {
+              "goal": 1.0,
+              "request": 0.0,
+              "prediction": 1.0
+            },
+            "requested": true,
+            "prediction": 0.0,
+            "target": 1.0
+          },
+          {
+            "episode": 5,
+            "mode": "reactive",
+            "scores": {
+              "goal": 0.0,
+              "request": 0.0,
+              "prediction": 0.0
+            },
+            "requested": true,
+            "prediction": 1.0,
+            "target": 1.0
+          },
+          {
+            "episode": 6,
+            "mode": "deferred",
+            "scores": {
+              "goal": 1.0,
+              "request": 0.0,
+              "prediction": 1.0
+            },
+            "requested": true,
+            "prediction": 0.0,
+            "target": 1.0
+          },
+          {
+            "episode": 7,
+            "mode": "deferred",
+            "scores": {
+              "goal": -1.0,
+              "request": 0.0,
+              "prediction": -1.0
+            },
+            "requested": true,
+            "prediction": 0.0,
+            "target": -1.0
+          },
+          {
+            "episode": 8,
+            "mode": "reactive",
+            "scores": {
+              "goal": 0.0,
+              "request": 0.0,
+              "prediction": 0.0
+            },
+            "requested": true,
+            "prediction": -1.0,
+            "target": -1.0
+          },
+          {
+            "episode": 9,
+            "mode": "reactive",
+            "scores": {
+              "goal": 0.0,
+              "request": 0.0,
+              "prediction": 0.0
+            },
+            "requested": true,
+            "prediction": -1.0,
+            "target": -1.0
+          },
+          {
+            "episode": 10,
+            "mode": "deferred",
+            "scores": {
+              "goal": -1.0,
+              "request": 0.0,
+              "prediction": -1.0
+            },
+            "requested": true,
+            "prediction": 0.0,
+            "target": -1.0
+          },
+          {
+            "episode": 11,
+            "mode": "reactive",
+            "scores": {
+              "goal": 0.0,
+              "request": 0.0,
+              "prediction": 0.0
+            },
+            "requested": true,
+            "prediction": -1.0,
+            "target": -1.0
+          },
+          {
+            "episode": 12,
+            "mode": "deferred",
+            "scores": {
+              "goal": 1.0,
+              "request": 0.0,
+              "prediction": 1.0
+            },
+            "requested": true,
+            "prediction": 0.0,
+            "target": 1.0
+          },
+          {
+            "episode": 13,
+            "mode": "deferred",
+            "scores": {
+              "goal": 1.0,
+              "request": 0.0,
+              "prediction": 1.0
+            },
+            "requested": true,
+            "prediction": 0.0,
+            "target": 1.0
+          },
+          {
+            "episode": 14,
+            "mode": "reactive",
+            "scores": {
+              "goal": 0.0,
+              "request": 0.0,
+              "prediction": 0.0
+            },
+            "requested": true,
+            "prediction": -1.0,
+            "target": -1.0
+          },
+          {
+            "episode": 15,
+            "mode": "deferred",
+            "scores": {
+              "goal": 1.0,
+              "request": 0.0,
+              "prediction": 1.0
+            },
+            "requested": true,
+            "prediction": 0.0,
+            "target": 1.0
+          },
+          {
+            "episode": 16,
+            "mode": "reactive",
+            "scores": {
+              "goal": 0.0,
+              "request": 0.0,
+              "prediction": 0.0
+            },
+            "requested": true,
+            "prediction": 1.0,
+            "target": 1.0
+          },
+          {
+            "episode": 17,
+            "mode": "deferred",
+            "scores": {
+              "goal": 1.0,
+              "request": 0.0,
+              "prediction": 1.0
+            },
+            "requested": true,
+            "prediction": 0.0,
+            "target": 1.0
+          },
+          {
+            "episode": 18,
+            "mode": "reactive",
+            "scores": {
+              "goal": 0.0,
+              "request": 0.0,
+              "prediction": 0.0
+            },
+            "requested": true,
+            "prediction": -1.0,
+            "target": -1.0
+          },
+          {
+            "episode": 19,
+            "mode": "deferred",
+            "scores": {
+              "goal": -1.0,
+              "request": 0.0,
+              "prediction": -1.0
+            },
+            "requested": true,
+            "prediction": 0.0,
+            "target": -1.0
+          },
+          {
+            "episode": 20,
+            "mode": "deferred",
+            "scores": {
+              "goal": -1.0,
+              "request": 0.0,
+              "prediction": -1.0
+            },
+            "requested": true,
+            "prediction": 0.0,
+            "target": -1.0
+          },
+          {
+            "episode": 21,
+            "mode": "reactive",
+            "scores": {
+              "goal": 0.0,
+              "request": 0.0,
+              "prediction": 0.0
+            },
+            "requested": true,
+            "prediction": -1.0,
+            "target": -1.0
+          },
+          {
+            "episode": 22,
+            "mode": "deferred",
+            "scores": {
+              "goal": -1.0,
+              "request": 0.0,
+              "prediction": -1.0
+            },
+            "requested": true,
+            "prediction": 0.0,
+            "target": -1.0
+          },
+          {
+            "episode": 23,
+            "mode": "deferred",
+            "scores": {
+              "goal": 1.0,
+              "request": 0.0,
+              "prediction": 1.0
+            },
+            "requested": true,
+            "prediction": 0.0,
+            "target": 1.0
+          },
+          {
+            "episode": 24,
+            "mode": "reactive",
+            "scores": {
+              "goal": 0.0,
+              "request": 0.0,
+              "prediction": 0.0
+            },
+            "requested": true,
+            "prediction": -1.0,
+            "target": -1.0
+          },
+          {
+            "episode": 25,
+            "mode": "deferred",
+            "scores": {
+              "goal": 1.0,
+              "request": 0.0,
+              "prediction": 1.0
+            },
+            "requested": true,
+            "prediction": 0.0,
+            "target": 1.0
+          },
+          {
+            "episode": 26,
+            "mode": "reactive",
+            "scores": {
+              "goal": 0.0,
+              "request": 0.0,
+              "prediction": 0.0
+            },
+            "requested": true,
+            "prediction": -1.0,
+            "target": -1.0
+          },
+          {
+            "episode": 27,
+            "mode": "deferred",
+            "scores": {
+              "goal": -1.0,
+              "request": 0.0,
+              "prediction": -1.0
+            },
+            "requested": true,
+            "prediction": 0.0,
+            "target": -1.0
+          },
+          {
+            "episode": 28,
+            "mode": "reactive",
+            "scores": {
+              "goal": 0.0,
+              "request": 0.0,
+              "prediction": 0.0
+            },
+            "requested": true,
+            "prediction": -1.0,
+            "target": -1.0
+          },
+          {
+            "episode": 29,
+            "mode": "deferred",
+            "scores": {
+              "goal": 1.0,
+              "request": 0.0,
+              "prediction": 1.0
+            },
+            "requested": true,
+            "prediction": 0.0,
+            "target": 1.0
+          },
+          {
+            "episode": 30,
+            "mode": "reactive",
+            "scores": {
+              "goal": 0.0,
+              "request": 0.0,
+              "prediction": 0.0
+            },
+            "requested": true,
+            "prediction": 1.0,
+            "target": 1.0
+          },
+          {
+            "episode": 31,
+            "mode": "reactive",
+            "scores": {
+              "goal": 0.0,
+              "request": 0.0,
+              "prediction": 0.0
+            },
+            "requested": true,
+            "prediction": 1.0,
+            "target": 1.0
+          },
+          {
+            "episode": 32,
+            "mode": "reactive",
+            "scores": {
+              "goal": 0.0,
+              "request": 0.0,
+              "prediction": 0.0
+            },
+            "requested": true,
+            "prediction": 1.0,
+            "target": 1.0
+          },
+          {
+            "episode": 33,
+            "mode": "reactive",
+            "scores": {
+              "goal": 0.0,
+              "request": 0.0,
+              "prediction": 0.0
+            },
+            "requested": true,
+            "prediction": 1.0,
+            "target": 1.0
+          },
+          {
+            "episode": 34,
+            "mode": "reactive",
+            "scores": {
+              "goal": 0.0,
+              "request": 0.0,
+              "prediction": 0.0
+            },
+            "requested": true,
+            "prediction": -1.0,
+            "target": -1.0
+          },
+          {
+            "episode": 35,
+            "mode": "reactive",
+            "scores": {
+              "goal": 0.0,
+              "request": 0.0,
+              "prediction": 0.0
+            },
+            "requested": true,
+            "prediction": 1.0,
+            "target": 1.0
+          },
+          {
+            "episode": 36,
+            "mode": "reactive",
+            "scores": {
+              "goal": 0.0,
+              "request": 0.0,
+              "prediction": 0.0
+            },
+            "requested": true,
+            "prediction": 1.0,
+            "target": 1.0
+          },
+          {
+            "episode": 37,
+            "mode": "reactive",
+            "scores": {
+              "goal": 0.0,
+              "request": 0.0,
+              "prediction": 0.0
+            },
+            "requested": true,
+            "prediction": 1.0,
+            "target": 1.0
+          },
+          {
+            "episode": 38,
+            "mode": "reactive",
+            "scores": {
+              "goal": 0.0,
+              "request": 0.0,
+              "prediction": 0.0
+            },
+            "requested": true,
+            "prediction": -1.0,
+            "target": -1.0
+          },
+          {
+            "episode": 39,
+            "mode": "deferred",
+            "scores": {
+              "goal": 1.0,
+              "request": 0.0,
+              "prediction": 1.0
+            },
+            "requested": true,
+            "prediction": 0.0,
+            "target": 1.0
+          },
+          {
+            "episode": 40,
+            "mode": "deferred",
+            "scores": {
+              "goal": 1.0,
+              "request": 0.0,
+              "prediction": 1.0
+            },
+            "requested": true,
+            "prediction": 0.0,
+            "target": 1.0
+          },
+          {
+            "episode": 41,
+            "mode": "deferred",
+            "scores": {
+              "goal": -1.0,
+              "request": 0.0,
+              "prediction": -1.0
+            },
+            "requested": true,
+            "prediction": 0.0,
+            "target": -1.0
+          },
+          {
+            "episode": 42,
+            "mode": "reactive",
+            "scores": {
+              "goal": 0.0,
+              "request": 0.0,
+              "prediction": 0.0
+            },
+            "requested": true,
+            "prediction": -1.0,
+            "target": -1.0
+          },
+          {
+            "episode": 43,
+            "mode": "deferred",
+            "scores": {
+              "goal": 1.0,
+              "request": 0.0,
+              "prediction": 1.0
+            },
+            "requested": true,
+            "prediction": 0.0,
+            "target": 1.0
+          },
+          {
+            "episode": 44,
+            "mode": "reactive",
+            "scores": {
+              "goal": 0.0,
+              "request": 0.0,
+              "prediction": 0.0
+            },
+            "requested": true,
+            "prediction": -1.0,
+            "target": -1.0
+          },
+          {
+            "episode": 45,
+            "mode": "reactive",
+            "scores": {
+              "goal": 0.0,
+              "request": 0.0,
+              "prediction": 0.0
+            },
+            "requested": true,
+            "prediction": 1.0,
+            "target": 1.0
+          },
+          {
+            "episode": 46,
+            "mode": "deferred",
+            "scores": {
+              "goal": -1.0,
+              "request": 0.0,
+              "prediction": -1.0
+            },
+            "requested": true,
+            "prediction": 0.0,
+            "target": -1.0
+          },
+          {
+            "episode": 47,
+            "mode": "deferred",
+            "scores": {
+              "goal": -1.0,
+              "request": 0.0,
+              "prediction": -1.0
+            },
+            "requested": true,
+            "prediction": 0.0,
+            "target": -1.0
+          }
+        ],
+        "evaluation": {
+          "rows": [
+            {
+              "mode": "deferred",
+              "cue": -1.0,
+              "current_fact": 0.0,
+              "target": -1.0,
+              "requested": true,
+              "selected_event_id": 10100001,
+              "forced_selected_event_id": 10100001,
+              "goal_event_id": 10100001,
+              "prediction": 0.0,
+              "cut_prediction": 0.0,
+              "forced_prediction": 0.0,
+              "scores": {
+                "goal": -1.0,
+                "request": 0.0,
+                "prediction": -1.0
+              }
+            },
+            {
+              "mode": "reactive",
+              "cue": -1.0,
+              "current_fact": -1.0,
+              "target": -1.0,
+              "requested": true,
+              "selected_event_id": 10100011,
+              "forced_selected_event_id": 10100011,
+              "goal_event_id": 10100011,
+              "prediction": -1.0,
+              "cut_prediction": -1.0,
+              "forced_prediction": -1.0,
+              "scores": {
+                "goal": 0.0,
+                "request": 0.0,
+                "prediction": 0.0
+              }
+            },
+            {
+              "mode": "reactive",
+              "cue": -1.0,
+              "current_fact": 1.0,
+              "target": 1.0,
+              "requested": true,
+              "selected_event_id": 10100021,
+              "forced_selected_event_id": 10100021,
+              "goal_event_id": 10100021,
+              "prediction": 1.0,
+              "cut_prediction": 1.0,
+              "forced_prediction": 1.0,
+              "scores": {
+                "goal": 0.0,
+                "request": 0.0,
+                "prediction": 0.0
+              }
+            },
+            {
+              "mode": "deferred",
+              "cue": 1.0,
+              "current_fact": 0.0,
+              "target": 1.0,
+              "requested": true,
+              "selected_event_id": 10100031,
+              "forced_selected_event_id": 10100031,
+              "goal_event_id": 10100031,
+              "prediction": 0.0,
+              "cut_prediction": 0.0,
+              "forced_prediction": 0.0,
+              "scores": {
+                "goal": 1.0,
+                "request": 0.0,
+                "prediction": 1.0
+              }
+            },
+            {
+              "mode": "reactive",
+              "cue": 1.0,
+              "current_fact": -1.0,
+              "target": -1.0,
+              "requested": true,
+              "selected_event_id": 10100041,
+              "forced_selected_event_id": 10100041,
+              "goal_event_id": 10100041,
+              "prediction": -1.0,
+              "cut_prediction": -1.0,
+              "forced_prediction": -1.0,
+              "scores": {
+                "goal": 0.0,
+                "request": 0.0,
+                "prediction": 0.0
+              }
+            },
+            {
+              "mode": "reactive",
+              "cue": 1.0,
+              "current_fact": 1.0,
+              "target": 1.0,
+              "requested": true,
+              "selected_event_id": 10100051,
+              "forced_selected_event_id": 10100051,
+              "goal_event_id": 10100051,
+              "prediction": 1.0,
+              "cut_prediction": 1.0,
+              "forced_prediction": 1.0,
+              "scores": {
+                "goal": 0.0,
+                "request": 0.0,
+                "prediction": 0.0
+              }
+            }
+          ],
+          "deferred_request_rate": 1.0,
+          "reactive_request_rate": 1.0,
+          "deferred_mae": 1.0,
+          "reactive_mae": 0.0,
+          "deferred_cut_mae": 1.0,
+          "deferred_forced_mae": 1.0,
+          "deferred_goal_reentry_gain": 0.0,
+          "deferred_exact_goal_selection_rate": 1.0,
+          "deferred_forced_exact_goal_selection_rate": 1.0,
+          "goal_route_margin": 0.0,
+          "request_context_learned_delta": 0.0,
+          "prediction_recall_learned_delta": 0.0,
+          "learned_edge_delta": [
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ]
+        }
+      }
+    },
+    "basis-b": {
+      "process-credit": {
+        "score_log": [
+          {
+            "episode": 0,
+            "mode": "reactive",
+            "scores": {
+              "goal": 0.0,
+              "request": 0.0,
+              "prediction": 0.0
+            },
+            "requested": true,
+            "prediction": 1.0,
+            "target": 1.0
+          },
+          {
+            "episode": 1,
+            "mode": "deferred",
+            "scores": {
+              "goal": -1.0,
+              "request": 0.0,
+              "prediction": -1.0
+            },
+            "requested": true,
+            "prediction": 0.0,
+            "target": -1.0
+          },
+          {
+            "episode": 2,
+            "mode": "deferred",
+            "scores": {
+              "goal": -0.9650000035762787,
+              "request": 0.06877499309778212,
+              "prediction": -0.9650000035762787
+            },
+            "requested": true,
+            "prediction": -0.034999996423721313,
+            "target": -1.0
+          },
+          {
+            "episode": 3,
+            "mode": "deferred",
+            "scores": {
+              "goal": -0.9303954020142555,
+              "request": 0.1343643959107318,
+              "prediction": -0.9303954020142555
+            },
+            "requested": true,
+            "prediction": -0.06960459798574448,
+            "target": -1.0
+          },
+          {
+            "episode": 4,
+            "mode": "deferred",
+            "scores": {
+              "goal": 0.8930618241429329,
+              "request": 0.20244057825849715,
+              "prediction": 0.8930618241429329
+            },
+            "requested": true,
+            "prediction": 0.10693817585706711,
+            "target": 1.0
+          },
+          {
+            "episode": 5,
+            "mode": "reactive",
+            "scores": {
+              "goal": 0.0,
+              "request": -0.022416028791113263,
+              "prediction": 0.14971983432769775
+            },
+            "requested": true,
+            "prediction": 0.8502801656723022,
+            "target": 1.0
+          },
+          {
+            "episode": 6,
+            "mode": "deferred",
+            "scores": {
+              "goal": 0.8514011353254318,
+              "request": 0.2751161067665657,
+              "prediction": 0.8514011353254318
+            },
+            "requested": true,
+            "prediction": 0.14859886467456818,
+            "target": 1.0
+          },
+          {
+            "episode": 7,
+            "mode": "deferred",
+            "scores": {
+              "goal": -0.8009145110845566,
+              "request": 0.3585359459341857,
+              "prediction": -0.8009145110845566
+            },
+            "requested": true,
+            "prediction": -0.19908548891544342,
+            "target": -1.0
+          },
+          {
+            "episode": 8,
+            "mode": "reactive",
+            "scores": {
+              "goal": 0.0,
+              "request": -0.06757591452597822,
+              "prediction": -0.25995367765426636
+            },
+            "requested": true,
+            "prediction": -0.7400463223457336,
+            "target": -1.0
+          },
+          {
+            "episode": 9,
+            "mode": "reactive",
+            "scores": {
+              "goal": 0.0,
+              "request": -0.06480139733463375,
+              "prediction": -0.254561185836792
+            },
+            "requested": true,
+            "prediction": -0.745438814163208,
+            "target": -1.0
+          },
+          {
+            "episode": 10,
+            "mode": "deferred",
+            "scores": {
+              "goal": -0.7506099492311478,
+              "request": 0.4365847041152138,
+              "prediction": -0.7506099492311478
+            },
+            "requested": true,
+            "prediction": -0.24939005076885223,
+            "target": -1.0
+          },
+          {
+            "episode": 11,
+            "mode": "reactive",
+            "scores": {
+              "goal": 0.0,
+              "request": -0.1027628269303591,
+              "prediction": 0.32056641578674316
+            },
+            "requested": true,
+            "prediction": -1.3205664157867432,
+            "target": -1.0
+          },
+          {
+            "episode": 12,
+            "mode": "deferred",
+            "scores": {
+              "goal": 0.6893786489963531,
+              "request": 0.5247570783079629,
+              "prediction": 0.6893786489963531
+            },
+            "requested": true,
+            "prediction": 0.31062135100364685,
+            "target": 1.0
+          },
+          {
+            "episode": 13,
+            "mode": "deferred",
+            "scores": {
+              "goal": 0.6064316928386688,
+              "request": 0.6322406019208264,
+              "prediction": 0.6064316928386688
+            },
+            "requested": true,
+            "prediction": 0.3935683071613312,
+            "target": 1.0
+          },
+          {
+            "episode": 14,
+            "mode": "reactive",
+            "scores": {
+              "goal": 0.0,
+              "request": -0.23894261927638638,
+              "prediction": -0.48881757259368896
+            },
+            "requested": true,
+            "prediction": -0.511182427406311,
+            "target": -1.0
+          },
+          {
+            "episode": 15,
+            "mode": "deferred",
+            "scores": {
+              "goal": 0.543073445558548,
+              "request": 0.7050712327291668,
+              "prediction": 0.543073445558548
+            },
+            "requested": true,
+            "prediction": 0.456926554441452,
+            "target": 1.0
+          },
+          {
+            "episode": 16,
+            "mode": "reactive",
+            "scores": {
+              "goal": 0.0,
+              "request": -0.3131684324240638,
+              "prediction": 0.0
+            },
+            "requested": false,
+            "prediction": 1.0,
+            "target": 1.0
+          },
+          {
+            "episode": 17,
+            "mode": "deferred",
+            "scores": {
+              "goal": 0.44038552045822144,
+              "request": 0.8060605933707414,
+              "prediction": 0.44038552045822144
+            },
+            "requested": true,
+            "prediction": 0.5596144795417786,
+            "target": 1.0
+          },
+          {
+            "episode": 18,
+            "mode": "reactive",
+            "scores": {
+              "goal": 0.0,
+              "request": -0.4424830243387454,
+              "prediction": 0.0
+            },
+            "requested": false,
+            "prediction": -1.0,
+            "target": -1.0
+          },
+          {
+            "episode": 19,
+            "mode": "deferred",
+            "scores": {
+              "goal": -0.33480602502822876,
+              "request": 0.8879049256047971,
+              "prediction": -0.33480602502822876
+            },
+            "requested": true,
+            "prediction": -0.6651939749717712,
+            "target": -1.0
+          },
+          {
+            "episode": 20,
+            "mode": "deferred",
+            "scores": {
+              "goal": -0.2365294098854065,
+              "request": 0.9440538382592614,
+              "prediction": -0.2365294098854065
+            },
+            "requested": true,
+            "prediction": -0.7634705901145935,
+            "target": -1.0
+          },
+          {
+            "episode": 21,
+            "mode": "reactive",
+            "scores": {
+              "goal": 0.0,
+              "request": -0.7139867203955541,
+              "prediction": 0.0
+            },
+            "requested": false,
+            "prediction": -1.0,
+            "target": -1.0
+          },
+          {
+            "episode": 22,
+            "mode": "deferred",
+            "scores": {
+              "goal": -0.15502268075942993,
+              "request": 0.9759679684501599,
+              "prediction": -0.15502268075942993
+            },
+            "requested": true,
+            "prediction": -0.8449773192405701,
+            "target": -1.0
+          },
+          {
+            "episode": 23,
+            "mode": "deferred",
+            "scores": {
+              "goal": 0.09497249126434326,
+              "request": 0.9909802259030442,
+              "prediction": 0.09497249126434326
+            },
+            "requested": true,
+            "prediction": 0.9050275087356567,
+            "target": 1.0
+          },
+          {
+            "episode": 24,
+            "mode": "reactive",
+            "scores": {
+              "goal": 0.0,
+              "request": -0.8926851524284114,
+              "prediction": 0.0
+            },
+            "requested": false,
+            "prediction": -1.0,
+            "target": -1.0
+          },
+          {
+            "episode": 25,
+            "mode": "deferred",
+            "scores": {
+              "goal": 0.05517983436584473,
+              "request": 0.9969551858793579,
+              "prediction": 0.05517983436584473
+            },
+            "requested": true,
+            "prediction": 0.9448201656341553,
+            "target": 1.0
+          },
+          {
+            "episode": 26,
+            "mode": "reactive",
+            "scores": {
+              "goal": 0.0,
+              "request": -0.939149954968471,
+              "prediction": 0.0
+            },
+            "requested": false,
+            "prediction": -1.0,
+            "target": -1.0
+          },
+          {
+            "episode": 27,
+            "mode": "deferred",
+            "scores": {
+              "goal": -0.030902564525604248,
+              "request": 0.9990450315057409,
+              "prediction": -0.030902564525604248
+            },
+            "requested": true,
+            "prediction": -0.9690974354743958,
+            "target": -1.0
+          },
+          {
+            "episode": 28,
+            "mode": "reactive",
+            "scores": {
+              "goal": 0.0,
+              "request": -0.9664636889114178,
+              "prediction": 0.0
+            },
+            "requested": false,
+            "prediction": -1.0,
+            "target": -1.0
+          },
+          {
+            "episode": 29,
+            "mode": "deferred",
+            "scores": {
+              "goal": 0.016911208629608154,
+              "request": 0.9997140110226859,
+              "prediction": 0.016911208629608154
+            },
+            "requested": true,
+            "prediction": 0.9830887913703918,
+            "target": 1.0
+          },
+          {
+            "episode": 30,
+            "mode": "reactive",
+            "scores": {
+              "goal": 0.0,
+              "request": -0.9818235910251047,
+              "prediction": 0.0
+            },
+            "requested": false,
+            "prediction": 1.0,
+            "target": 1.0
+          },
+          {
+            "episode": 31,
+            "mode": "reactive",
+            "scores": {
+              "goal": 0.0,
+              "request": -0.9818235910251047,
+              "prediction": 0.0
+            },
+            "requested": false,
+            "prediction": 1.0,
+            "target": 1.0
+          },
+          {
+            "episode": 32,
+            "mode": "reactive",
+            "scores": {
+              "goal": 0.0,
+              "request": -0.9818235910251047,
+              "prediction": 0.0
+            },
+            "requested": false,
+            "prediction": 1.0,
+            "target": 1.0
+          },
+          {
+            "episode": 33,
+            "mode": "reactive",
+            "scores": {
+              "goal": 0.0,
+              "request": -0.9818235910251047,
+              "prediction": 0.0
+            },
+            "requested": false,
+            "prediction": 1.0,
+            "target": 1.0
+          },
+          {
+            "episode": 34,
+            "mode": "reactive",
+            "scores": {
+              "goal": 0.0,
+              "request": -0.9818235910251047,
+              "prediction": 0.0
+            },
+            "requested": false,
+            "prediction": -1.0,
+            "target": -1.0
+          },
+          {
+            "episode": 35,
+            "mode": "reactive",
+            "scores": {
+              "goal": 0.0,
+              "request": -0.9818236482399276,
+              "prediction": 0.0
+            },
+            "requested": false,
+            "prediction": 1.0,
+            "target": 1.0
+          },
+          {
+            "episode": 36,
+            "mode": "reactive",
+            "scores": {
+              "goal": 0.0,
+              "request": -0.9818236482399276,
+              "prediction": 0.0
+            },
+            "requested": false,
+            "prediction": 1.0,
+            "target": 1.0
+          },
+          {
+            "episode": 37,
+            "mode": "reactive",
+            "scores": {
+              "goal": 0.0,
+              "request": -0.9818235910251047,
+              "prediction": 0.0
+            },
+            "requested": false,
+            "prediction": 1.0,
+            "target": 1.0
+          },
+          {
+            "episode": 38,
+            "mode": "reactive",
+            "scores": {
+              "goal": 0.0,
+              "request": -0.9818235910251047,
+              "prediction": 0.0
+            },
+            "requested": false,
+            "prediction": -1.0,
+            "target": -1.0
+          },
+          {
+            "episode": 39,
+            "mode": "deferred",
+            "scores": {
+              "goal": 0.009129881858825684,
+              "request": 0.9999166452572439,
+              "prediction": 0.009129881858825684
+            },
+            "requested": true,
+            "prediction": 0.9908701181411743,
+            "target": 1.0
+          },
+          {
+            "episode": 40,
+            "mode": "deferred",
+            "scores": {
+              "goal": 0.004891514778137207,
+              "request": 0.9999760730831753,
+              "prediction": 0.004891514778137207
+            },
+            "requested": true,
+            "prediction": 0.9951084852218628,
+            "target": 1.0
+          },
+          {
+            "episode": 41,
+            "mode": "deferred",
+            "scores": {
+              "goal": -0.002609848976135254,
+              "request": 0.9999931886883218,
+              "prediction": -0.002609848976135254
+            },
+            "requested": true,
+            "prediction": -0.9973901510238647,
+            "target": -1.0
+          },
+          {
+            "episode": 42,
+            "mode": "reactive",
+            "scores": {
+              "goal": 0.0,
+              "request": -0.9972231618492202,
+              "prediction": 0.0
+            },
+            "requested": false,
+            "prediction": -1.0,
+            "target": -1.0
+          },
+          {
+            "episode": 43,
+            "mode": "deferred",
+            "scores": {
+              "goal": 0.0013894438743591309,
+              "request": 0.99999806944572,
+              "prediction": 0.0013894438743591309
+            },
+            "requested": true,
+            "prediction": 0.9986105561256409,
+            "target": 1.0
+          },
+          {
+            "episode": 44,
+            "mode": "reactive",
+            "scores": {
+              "goal": 0.0,
+              "request": -0.998523065802047,
+              "prediction": 0.0
+            },
+            "requested": false,
+            "prediction": -1.0,
+            "target": -1.0
+          },
+          {
+            "episode": 45,
+            "mode": "reactive",
+            "scores": {
+              "goal": 0.0,
+              "request": -0.9985230855780317,
+              "prediction": 0.0
+            },
+            "requested": false,
+            "prediction": 1.0,
+            "target": 1.0
+          },
+          {
+            "episode": 46,
+            "mode": "deferred",
+            "scores": {
+              "goal": -0.0007387399673461914,
+              "request": 0.9999994542632606,
+              "prediction": -0.0007387399673461914
+            },
+            "requested": true,
+            "prediction": -0.9992612600326538,
+            "target": -1.0
+          },
+          {
+            "episode": 47,
+            "mode": "deferred",
+            "scores": {
+              "goal": -0.00039255619049072266,
+              "request": 0.9999998458996373,
+              "prediction": -0.00039255619049072266
+            },
+            "requested": true,
+            "prediction": -0.9996074438095093,
+            "target": -1.0
+          }
+        ],
+        "evaluation": {
+          "rows": [
+            {
+              "mode": "deferred",
+              "cue": -1.0,
+              "current_fact": 0.0,
+              "target": -1.0,
+              "requested": true,
+              "selected_event_id": 10100001,
+              "forced_selected_event_id": 10100001,
+              "goal_event_id": 10100001,
+              "prediction": -0.9997915029525757,
+              "cut_prediction": 0.0,
+              "forced_prediction": -0.9997915029525757,
+              "scores": {
+                "goal": -0.0002084970474243164,
+                "request": 0.9999999565289812,
+                "prediction": -0.0002084970474243164
+              }
+            },
+            {
+              "mode": "reactive",
+              "cue": -1.0,
+              "current_fact": -1.0,
+              "target": -1.0,
+              "requested": false,
+              "selected_event_id": 0,
+              "forced_selected_event_id": 10100011,
+              "goal_event_id": 10100011,
+              "prediction": -1.0,
+              "cut_prediction": -1.0,
+              "forced_prediction": -1.9997915029525757,
+              "scores": {
+                "goal": 0.0,
+                "request": -0.9995830493761702,
+                "prediction": 0.0
+              }
+            },
+            {
+              "mode": "reactive",
+              "cue": -1.0,
+              "current_fact": 1.0,
+              "target": 1.0,
+              "requested": false,
+              "selected_event_id": 0,
+              "forced_selected_event_id": 10100021,
+              "goal_event_id": 10100021,
+              "prediction": 1.0,
+              "cut_prediction": 1.0,
+              "forced_prediction": 0.0002085174637613818,
+              "scores": {
+                "goal": 0.0,
+                "request": -0.9995830085520099,
+                "prediction": 0.0
+              }
+            },
+            {
+              "mode": "deferred",
+              "cue": 1.0,
+              "current_fact": 0.0,
+              "target": 1.0,
+              "requested": true,
+              "selected_event_id": 10100031,
+              "forced_selected_event_id": 10100031,
+              "goal_event_id": 10100031,
+              "prediction": 0.9997915029525757,
+              "cut_prediction": 0.0,
+              "forced_prediction": 0.9997915029525757,
+              "scores": {
+                "goal": 0.0002084970474243164,
+                "request": 0.9999999565289812,
+                "prediction": 0.0002084970474243164
+              }
+            },
+            {
+              "mode": "reactive",
+              "cue": 1.0,
+              "current_fact": -1.0,
+              "target": -1.0,
+              "requested": false,
+              "selected_event_id": 0,
+              "forced_selected_event_id": 10100041,
+              "goal_event_id": 10100041,
+              "prediction": -1.0,
+              "cut_prediction": -1.0,
+              "forced_prediction": -0.0002085174637613818,
+              "scores": {
+                "goal": 0.0,
+                "request": -0.9995830085520099,
+                "prediction": 0.0
+              }
+            },
+            {
+              "mode": "reactive",
+              "cue": 1.0,
+              "current_fact": 1.0,
+              "target": 1.0,
+              "requested": false,
+              "selected_event_id": 0,
+              "forced_selected_event_id": 10100051,
+              "goal_event_id": 10100051,
+              "prediction": 1.0,
+              "cut_prediction": 1.0,
+              "forced_prediction": 1.9997915029525757,
+              "scores": {
+                "goal": 0.0,
+                "request": -0.9995830493761702,
+                "prediction": 0.0
+              }
+            }
+          ],
+          "deferred_request_rate": 1.0,
+          "reactive_request_rate": 0.0,
+          "deferred_mae": 0.0002084970474243164,
+          "reactive_mae": 0.0,
+          "deferred_cut_mae": 1.0,
+          "deferred_forced_mae": 0.0002084970474243164,
+          "deferred_goal_reentry_gain": 0.9997915029525757,
+          "deferred_exact_goal_selection_rate": 1.0,
+          "deferred_forced_exact_goal_selection_rate": 1.0,
+          "goal_route_margin": 0.8589125648140907,
+          "request_context_learned_delta": 1.9500000476837158,
+          "prediction_recall_learned_delta": 0.4640200436115265,
+          "learned_edge_delta": [
+            -0.09265009313821793,
+            0.7662624716758728,
+            1.9500000476837158,
+            0.4640200436115265
+          ]
+        }
+      },
+      "terminal-only": {
+        "score_log": [
+          {
+            "episode": 0,
+            "mode": "reactive",
+            "scores": {
+              "goal": 0.0,
+              "request": 0.0,
+              "prediction": 0.0
+            },
+            "requested": true,
+            "prediction": 1.0,
+            "target": 1.0
+          },
+          {
+            "episode": 1,
+            "mode": "deferred",
+            "scores": {
+              "goal": -1.0,
+              "request": 0.0,
+              "prediction": -1.0
+            },
+            "requested": true,
+            "prediction": 0.0,
+            "target": -1.0
+          },
+          {
+            "episode": 2,
+            "mode": "deferred",
+            "scores": {
+              "goal": -0.9650000035762787,
+              "request": 0.06877499309778212,
+              "prediction": -0.9650000035762787
+            },
+            "requested": true,
+            "prediction": -0.034999996423721313,
+            "target": -1.0
+          },
+          {
+            "episode": 3,
+            "mode": "deferred",
+            "scores": {
+              "goal": -0.9303954020142555,
+              "request": 0.1343643959107318,
+              "prediction": -0.9303954020142555
+            },
+            "requested": true,
+            "prediction": -0.06960459798574448,
+            "target": -1.0
+          },
+          {
+            "episode": 4,
+            "mode": "deferred",
+            "scores": {
+              "goal": 0.8930618241429329,
+              "request": 0.20244057825849715,
+              "prediction": 0.8930618241429329
+            },
+            "requested": true,
+            "prediction": 0.10693817585706711,
+            "target": 1.0
+          },
+          {
+            "episode": 5,
+            "mode": "reactive",
+            "scores": {
+              "goal": 0.0,
+              "request": -0.022416028791113263,
+              "prediction": 0.14971983432769775
+            },
+            "requested": true,
+            "prediction": 0.8502801656723022,
+            "target": 1.0
+          },
+          {
+            "episode": 6,
+            "mode": "deferred",
+            "scores": {
+              "goal": 0.8588495999574661,
+              "request": 0.2623773646529004,
+              "prediction": 0.8588495999574661
+            },
+            "requested": true,
+            "prediction": 0.14115040004253387,
+            "target": 1.0
+          },
+          {
+            "episode": 7,
+            "mode": "deferred",
+            "scores": {
+              "goal": -0.8098640739917755,
+              "request": 0.34412018165744396,
+              "prediction": -0.8098640739917755
+            },
+            "requested": true,
+            "prediction": -0.1901359260082245,
+            "target": -1.0
+          },
+          {
+            "episode": 8,
+            "mode": "reactive",
+            "scores": {
+              "goal": 0.0,
+              "request": -0.062049725969700376,
+              "prediction": -0.2490978240966797
+            },
+            "requested": true,
+            "prediction": -0.7509021759033203,
+            "target": -1.0
+          },
+          {
+            "episode": 9,
+            "mode": "reactive",
+            "scores": {
+              "goal": 0.0,
+              "request": -0.05149991319303027,
+              "prediction": -0.22693592309951782
+            },
+            "requested": true,
+            "prediction": -0.7730640769004822,
+            "target": -1.0
+          },
+          {
+            "episode": 10,
+            "mode": "deferred",
+            "scores": {
+              "goal": -0.7914814352989197,
+              "request": 0.373557137577162,
+              "prediction": -0.7914814352989197
+            },
+            "requested": true,
+            "prediction": -0.20851856470108032,
+            "target": -1.0
+          },
+          {
+            "episode": 11,
+            "mode": "reactive",
+            "scores": {
+              "goal": 0.0,
+              "request": -0.073445214793594,
+              "prediction": 0.271007776260376
+            },
+            "requested": true,
+            "prediction": -1.271007776260376,
+            "target": -1.0
+          },
+          {
+            "episode": 12,
+            "mode": "deferred",
+            "scores": {
+              "goal": 0.7551472336053848,
+              "request": 0.42975265557813436,
+              "prediction": 0.7551472336053848
+            },
+            "requested": true,
+            "prediction": 0.24485276639461517,
+            "target": 1.0
+          },
+          {
+            "episode": 13,
+            "mode": "deferred",
+            "scores": {
+              "goal": 0.6854133009910583,
+              "request": 0.5302086068245409,
+              "prediction": 0.6854133009910583
+            },
+            "requested": true,
+            "prediction": 0.31458669900894165,
+            "target": 1.0
+          },
+          {
+            "episode": 14,
+            "mode": "reactive",
+            "scores": {
+              "goal": 0.0,
+              "request": -0.15771485063595847,
+              "prediction": -0.3971332907676697
+            },
+            "requested": true,
+            "prediction": -0.6028667092323303,
+            "target": -1.0
+          },
+          {
+            "episode": 15,
+            "mode": "deferred",
+            "scores": {
+              "goal": 0.6603084206581116,
+              "request": 0.5639927896079904,
+              "prediction": 0.6603084206581116
+            },
+            "requested": true,
+            "prediction": 0.3396915793418884,
+            "target": 1.0
+          },
+          {
+            "episode": 16,
+            "mode": "reactive",
+            "scores": {
+              "goal": 0.0,
+              "request": -0.18159332723831767,
+              "prediction": -0.42613768577575684
+            },
+            "requested": true,
+            "prediction": 1.4261376857757568,
+            "target": 1.0
+          },
+          {
+            "episode": 17,
+            "mode": "deferred",
+            "scores": {
+              "goal": 0.6404320895671844,
+              "request": 0.5898467386526098,
+              "prediction": 0.6404320895671844
+            },
+            "requested": true,
+            "prediction": 0.35956791043281555,
+            "target": 1.0
+          },
+          {
+            "episode": 18,
+            "mode": "reactive",
+            "scores": {
+              "goal": 0.0,
+              "request": -0.20145137281089376,
+              "prediction": -0.4488333463668823
+            },
+            "requested": true,
+            "prediction": -0.5511666536331177,
+            "target": -1.0
+          },
+          {
+            "episode": 19,
+            "mode": "deferred",
+            "scores": {
+              "goal": -0.6254013180732727,
+              "request": 0.6088731913522132,
+              "prediction": -0.6254013180732727
+            },
+            "requested": true,
+            "prediction": -0.3745986819267273,
+            "target": -1.0
+          },
+          {
+            "episode": 20,
+            "mode": "deferred",
+            "scores": {
+              "goal": -0.5341735184192657,
+              "request": 0.7146586522195824,
+              "prediction": -0.5341735184192657
+            },
+            "requested": true,
+            "prediction": -0.46582648158073425,
+            "target": -1.0
+          },
+          {
+            "episode": 21,
+            "mode": "reactive",
+            "scores": {
+              "goal": 0.0,
+              "request": -0.320260988552036,
+              "prediction": -0.5659160614013672
+            },
+            "requested": true,
+            "prediction": -0.4340839385986328,
+            "target": -1.0
+          },
+          {
+            "episode": 22,
+            "mode": "deferred",
+            "scores": {
+              "goal": -0.5554198324680328,
+              "request": 0.6915088097011823,
+              "prediction": -0.5554198324680328
+            },
+            "requested": true,
+            "prediction": -0.44458016753196716,
+            "target": -1.0
+          },
+          {
+            "episode": 23,
+            "mode": "deferred",
+            "scores": {
+              "goal": 0.4568251967430115,
+              "request": 0.7913107396207089,
+              "prediction": 0.4568251967430115
+            },
+            "requested": true,
+            "prediction": 0.5431748032569885,
+            "target": 1.0
+          },
+          {
+            "episode": 24,
+            "mode": "reactive",
+            "scores": {
+              "goal": 0.0,
+              "request": -0.41675324981302797,
+              "prediction": -0.6455642879009247
+            },
+            "requested": true,
+            "prediction": -0.3544357120990753,
+            "target": -1.0
+          },
+          {
+            "episode": 25,
+            "mode": "deferred",
+            "scores": {
+              "goal": 0.5150035619735718,
+              "request": 0.7347713311545334,
+              "prediction": 0.5150035619735718
+            },
+            "requested": true,
+            "prediction": 0.4849964380264282,
+            "target": 1.0
+          },
+          {
+            "episode": 26,
+            "mode": "reactive",
+            "scores": {
+              "goal": 0.0,
+              "request": -0.34363253507605407,
+              "prediction": 0.5862017869949341
+            },
+            "requested": true,
+            "prediction": -1.586201786994934,
+            "target": -1.0
+          },
+          {
+            "episode": 27,
+            "mode": "deferred",
+            "scores": {
+              "goal": -0.5447149276733398,
+              "request": 0.7032856475698281,
+              "prediction": -0.5447149276733398
+            },
+            "requested": true,
+            "prediction": -0.45528507232666016,
+            "target": -1.0
+          },
+          {
+            "episode": 28,
+            "mode": "reactive",
+            "scores": {
+              "goal": 0.0,
+              "request": -0.30775572475027957,
+              "prediction": 0.5547573566436768
+            },
+            "requested": true,
+            "prediction": -1.5547573566436768,
+            "target": -1.0
+          },
+          {
+            "episode": 29,
+            "mode": "deferred",
+            "scores": {
+              "goal": 0.5617240369319916,
+              "request": 0.6844661063328266,
+              "prediction": 0.5617240369319916
+            },
+            "requested": true,
+            "prediction": 0.4382759630680084,
+            "target": 1.0
+          },
+          {
+            "episode": 30,
+            "mode": "reactive",
+            "scores": {
+              "goal": 0.0,
+              "request": -0.28774781000015537,
+              "prediction": -0.5364212989807129
+            },
+            "requested": true,
+            "prediction": 1.536421298980713,
+            "target": 1.0
+          },
+          {
+            "episode": 31,
+            "mode": "reactive",
+            "scores": {
+              "goal": 0.0,
+              "request": -0.183138264665331,
+              "prediction": -0.4279465675354004
+            },
+            "requested": true,
+            "prediction": 1.4279465675354004,
+            "target": 1.0
+          },
+          {
+            "episode": 32,
+            "mode": "reactive",
+            "scores": {
+              "goal": 0.0,
+              "request": -0.13024832580653367,
+              "prediction": -0.36089932918548584
+            },
+            "requested": true,
+            "prediction": 1.3608993291854858,
+            "target": 1.0
+          },
+          {
+            "episode": 33,
+            "mode": "reactive",
+            "scores": {
+              "goal": 0.0,
+              "request": -0.09872383988209776,
+              "prediction": -0.31420350074768066
+            },
+            "requested": true,
+            "prediction": 1.3142035007476807,
+            "target": 1.0
+          },
+          {
+            "episode": 34,
+            "mode": "reactive",
+            "scores": {
+              "goal": 0.0,
+              "request": -0.07803504751633739,
+              "prediction": 0.2793475389480591
+            },
+            "requested": true,
+            "prediction": -1.279347538948059,
+            "target": -1.0
+          },
+          {
+            "episode": 35,
+            "mode": "reactive",
+            "scores": {
+              "goal": 0.0,
+              "request": -0.06355575776084166,
+              "prediction": 0.25210267305374146
+            },
+            "requested": true,
+            "prediction": 0.7478973269462585,
+            "target": 1.0
+          },
+          {
+            "episode": 36,
+            "mode": "reactive",
+            "scores": {
+              "goal": 0.0,
+              "request": -0.052941582837377155,
+              "prediction": 0.23009037971496582
+            },
+            "requested": true,
+            "prediction": 0.7699096202850342,
+            "target": 1.0
+          },
+          {
+            "episode": 37,
+            "mode": "reactive",
+            "scores": {
+              "goal": 0.0,
+              "request": -0.04488231131313114,
+              "prediction": -0.2118544578552246
+            },
+            "requested": true,
+            "prediction": 1.2118544578552246,
+            "target": 1.0
+          },
+          {
+            "episode": 38,
+            "mode": "reactive",
+            "scores": {
+              "goal": 0.0,
+              "request": -0.03859142962723183,
+              "prediction": 0.19644701480865479
+            },
+            "requested": true,
+            "prediction": -1.1964470148086548,
+            "target": -1.0
+          },
+          {
+            "episode": 39,
+            "mode": "deferred",
+            "scores": {
+              "goal": 0.8167792707681656,
+              "request": 0.33287162284342364,
+              "prediction": 0.8167792707681656
+            },
+            "requested": true,
+            "prediction": 0.1832207292318344,
+            "target": 1.0
+          },
+          {
+            "episode": 40,
+            "mode": "deferred",
+            "scores": {
+              "goal": 0.762818232178688,
+              "request": 0.4181083446557812,
+              "prediction": 0.762818232178688
+            },
+            "requested": true,
+            "prediction": 0.23718176782131195,
+            "target": 1.0
+          },
+          {
+            "episode": 41,
+            "mode": "deferred",
+            "scores": {
+              "goal": -0.6967548727989197,
+              "request": 0.5145326472309613,
+              "prediction": -0.6967548727989197
+            },
+            "requested": true,
+            "prediction": -0.3032451272010803,
+            "target": -1.0
+          },
+          {
+            "episode": 42,
+            "mode": "reactive",
+            "scores": {
+              "goal": 0.0,
+              "request": -0.14636739723484027,
+              "prediction": 0.3825799226760864
+            },
+            "requested": true,
+            "prediction": -1.3825799226760864,
+            "target": -1.0
+          },
+          {
+            "episode": 43,
+            "mode": "deferred",
+            "scores": {
+              "goal": 0.6701311469078064,
+              "request": 0.550924245944028,
+              "prediction": 0.6701311469078064
+            },
+            "requested": true,
+            "prediction": 0.3298688530921936,
+            "target": 1.0
+          },
+          {
+            "episode": 44,
+            "mode": "reactive",
+            "scores": {
+              "goal": 0.0,
+              "request": -0.1712646768483097,
+              "prediction": 0.4138413667678833
+            },
+            "requested": true,
+            "prediction": -1.4138413667678833,
+            "target": -1.0
+          },
+          {
+            "episode": 45,
+            "mode": "reactive",
+            "scores": {
+              "goal": 0.0,
+              "request": -0.12358261309606178,
+              "prediction": 0.3515431880950928
+            },
+            "requested": true,
+            "prediction": 0.6484568119049072,
+            "target": 1.0
+          },
+          {
+            "episode": 46,
+            "mode": "deferred",
+            "scores": {
+              "goal": -0.6924673318862915,
+              "request": 0.5204889942702806,
+              "prediction": -0.6924673318862915
+            },
+            "requested": true,
+            "prediction": -0.3075326681137085,
+            "target": -1.0
+          },
+          {
+            "episode": 47,
+            "mode": "deferred",
+            "scores": {
+              "goal": -0.6124841868877411,
+              "request": 0.6248631208124626,
+              "prediction": -0.6124841868877411
+            },
+            "requested": true,
+            "prediction": -0.3875158131122589,
+            "target": -1.0
+          }
+        ],
+        "evaluation": {
+          "rows": [
+            {
+              "mode": "deferred",
+              "cue": -1.0,
+              "current_fact": 0.0,
+              "target": -1.0,
+              "requested": true,
+              "selected_event_id": 10100001,
+              "forced_selected_event_id": 10100001,
+              "goal_event_id": 10100001,
+              "prediction": -0.48001283407211304,
+              "cut_prediction": 0.0,
+              "forced_prediction": -0.48001283407211304,
+              "scores": {
+                "goal": -0.519987165927887,
+                "request": 0.7296133472702842,
+                "prediction": -0.519987165927887
+              }
+            },
+            {
+              "mode": "reactive",
+              "cue": -1.0,
+              "current_fact": -1.0,
+              "target": -1.0,
+              "requested": true,
+              "selected_event_id": 10100011,
+              "forced_selected_event_id": 10100011,
+              "goal_event_id": 10100011,
+              "prediction": -1.4800128936767578,
+              "cut_prediction": -1.0,
+              "forced_prediction": -1.4800128936767578,
+              "scores": {
+                "goal": 0.0,
+                "request": -0.2304123780959344,
+                "prediction": 0.4800128936767578
+              }
+            },
+            {
+              "mode": "reactive",
+              "cue": -1.0,
+              "current_fact": 1.0,
+              "target": 1.0,
+              "requested": true,
+              "selected_event_id": 10100021,
+              "forced_selected_event_id": 10100021,
+              "goal_event_id": 10100021,
+              "prediction": 0.519987165927887,
+              "cut_prediction": 1.0,
+              "forced_prediction": 0.519987165927887,
+              "scores": {
+                "goal": 0.0,
+                "request": -0.23041232087394192,
+                "prediction": 0.48001283407211304
+              }
+            },
+            {
+              "mode": "deferred",
+              "cue": 1.0,
+              "current_fact": 0.0,
+              "target": 1.0,
+              "requested": true,
+              "selected_event_id": 10100031,
+              "forced_selected_event_id": 10100031,
+              "goal_event_id": 10100031,
+              "prediction": 0.48001283407211304,
+              "cut_prediction": 0.0,
+              "forced_prediction": 0.48001283407211304,
+              "scores": {
+                "goal": 0.519987165927887,
+                "request": 0.7296133472702842,
+                "prediction": 0.519987165927887
+              }
+            },
+            {
+              "mode": "reactive",
+              "cue": 1.0,
+              "current_fact": -1.0,
+              "target": -1.0,
+              "requested": true,
+              "selected_event_id": 10100041,
+              "forced_selected_event_id": 10100041,
+              "goal_event_id": 10100041,
+              "prediction": -0.519987165927887,
+              "cut_prediction": -1.0,
+              "forced_prediction": -0.519987165927887,
+              "scores": {
+                "goal": 0.0,
+                "request": -0.23041232087394192,
+                "prediction": -0.48001283407211304
+              }
+            },
+            {
+              "mode": "reactive",
+              "cue": 1.0,
+              "current_fact": 1.0,
+              "target": 1.0,
+              "requested": true,
+              "selected_event_id": 10100051,
+              "forced_selected_event_id": 10100051,
+              "goal_event_id": 10100051,
+              "prediction": 1.4800128936767578,
+              "cut_prediction": 1.0,
+              "forced_prediction": 1.4800128936767578,
+              "scores": {
+                "goal": 0.0,
+                "request": -0.2304123780959344,
+                "prediction": -0.4800128936767578
+              }
+            }
+          ],
+          "deferred_request_rate": 1.0,
+          "reactive_request_rate": 1.0,
+          "deferred_mae": 0.519987165927887,
+          "reactive_mae": 0.4800128638744354,
+          "deferred_cut_mae": 1.0,
+          "deferred_forced_mae": 0.519987165927887,
+          "deferred_goal_reentry_gain": 0.48001283407211304,
+          "deferred_exact_goal_selection_rate": 1.0,
+          "deferred_forced_exact_goal_selection_rate": 1.0,
+          "goal_route_margin": 0.5235888361930847,
+          "request_context_learned_delta": -0.014830579049885273,
+          "prediction_recall_learned_delta": 0.21677440404891968,
+          "learned_edge_delta": [
+            -0.09325271844863892,
+            0.4303361177444458,
+            -0.014830579049885273,
+            0.21677440404891968
+          ]
+        }
+      },
+      "shuffled-process": {
+        "score_log": [
+          {
+            "episode": 0,
+            "mode": "reactive",
+            "scores": {
+              "goal": 0.0,
+              "request": 0.0,
+              "prediction": 0.0
+            },
+            "requested": true,
+            "prediction": 1.0,
+            "target": 1.0
+          },
+          {
+            "episode": 1,
+            "mode": "deferred",
+            "scores": {
+              "goal": -1.0,
+              "request": 0.0,
+              "prediction": -1.0
+            },
+            "requested": true,
+            "prediction": 0.0,
+            "target": -1.0
+          },
+          {
+            "episode": 2,
+            "mode": "deferred",
+            "scores": {
+              "goal": -1.0,
+              "request": 0.0,
+              "prediction": -1.0
+            },
+            "requested": true,
+            "prediction": 0.0,
+            "target": -1.0
+          },
+          {
+            "episode": 3,
+            "mode": "deferred",
+            "scores": {
+              "goal": -1.0,
+              "request": 0.0,
+              "prediction": -1.0
+            },
+            "requested": true,
+            "prediction": 0.0,
+            "target": -1.0
+          },
+          {
+            "episode": 4,
+            "mode": "deferred",
+            "scores": {
+              "goal": 1.0,
+              "request": 0.0,
+              "prediction": 1.0
+            },
+            "requested": true,
+            "prediction": 0.0,
+            "target": 1.0
+          },
+          {
+            "episode": 5,
+            "mode": "reactive",
+            "scores": {
+              "goal": 0.0,
+              "request": 0.0,
+              "prediction": 0.0
+            },
+            "requested": true,
+            "prediction": 1.0,
+            "target": 1.0
+          },
+          {
+            "episode": 6,
+            "mode": "deferred",
+            "scores": {
+              "goal": 1.0,
+              "request": 0.0,
+              "prediction": 1.0
+            },
+            "requested": true,
+            "prediction": 0.0,
+            "target": 1.0
+          },
+          {
+            "episode": 7,
+            "mode": "deferred",
+            "scores": {
+              "goal": -1.0,
+              "request": 0.0,
+              "prediction": -1.0
+            },
+            "requested": true,
+            "prediction": 0.0,
+            "target": -1.0
+          },
+          {
+            "episode": 8,
+            "mode": "reactive",
+            "scores": {
+              "goal": 0.0,
+              "request": 0.0,
+              "prediction": 0.0
+            },
+            "requested": true,
+            "prediction": -1.0,
+            "target": -1.0
+          },
+          {
+            "episode": 9,
+            "mode": "reactive",
+            "scores": {
+              "goal": 0.0,
+              "request": 0.0,
+              "prediction": 0.0
+            },
+            "requested": true,
+            "prediction": -1.0,
+            "target": -1.0
+          },
+          {
+            "episode": 10,
+            "mode": "deferred",
+            "scores": {
+              "goal": -1.0,
+              "request": 0.0,
+              "prediction": -1.0
+            },
+            "requested": true,
+            "prediction": 0.0,
+            "target": -1.0
+          },
+          {
+            "episode": 11,
+            "mode": "reactive",
+            "scores": {
+              "goal": 0.0,
+              "request": 0.0,
+              "prediction": 0.0
+            },
+            "requested": true,
+            "prediction": -1.0,
+            "target": -1.0
+          },
+          {
+            "episode": 12,
+            "mode": "deferred",
+            "scores": {
+              "goal": 1.0,
+              "request": 0.0,
+              "prediction": 1.0
+            },
+            "requested": true,
+            "prediction": 0.0,
+            "target": 1.0
+          },
+          {
+            "episode": 13,
+            "mode": "deferred",
+            "scores": {
+              "goal": 1.0,
+              "request": 0.0,
+              "prediction": 1.0
+            },
+            "requested": true,
+            "prediction": 0.0,
+            "target": 1.0
+          },
+          {
+            "episode": 14,
+            "mode": "reactive",
+            "scores": {
+              "goal": 0.0,
+              "request": 0.0,
+              "prediction": 0.0
+            },
+            "requested": true,
+            "prediction": -1.0,
+            "target": -1.0
+          },
+          {
+            "episode": 15,
+            "mode": "deferred",
+            "scores": {
+              "goal": 1.0,
+              "request": 0.0,
+              "prediction": 1.0
+            },
+            "requested": true,
+            "prediction": 0.0,
+            "target": 1.0
+          },
+          {
+            "episode": 16,
+            "mode": "reactive",
+            "scores": {
+              "goal": 0.0,
+              "request": 0.0,
+              "prediction": 0.0
+            },
+            "requested": true,
+            "prediction": 1.0,
+            "target": 1.0
+          },
+          {
+            "episode": 17,
+            "mode": "deferred",
+            "scores": {
+              "goal": 1.0,
+              "request": 0.0,
+              "prediction": 1.0
+            },
+            "requested": true,
+            "prediction": 0.0,
+            "target": 1.0
+          },
+          {
+            "episode": 18,
+            "mode": "reactive",
+            "scores": {
+              "goal": 0.0,
+              "request": 0.0,
+              "prediction": 0.0
+            },
+            "requested": true,
+            "prediction": -1.0,
+            "target": -1.0
+          },
+          {
+            "episode": 19,
+            "mode": "deferred",
+            "scores": {
+              "goal": -1.0,
+              "request": 0.0,
+              "prediction": -1.0
+            },
+            "requested": true,
+            "prediction": 0.0,
+            "target": -1.0
+          },
+          {
+            "episode": 20,
+            "mode": "deferred",
+            "scores": {
+              "goal": -1.0,
+              "request": 0.0,
+              "prediction": -1.0
+            },
+            "requested": true,
+            "prediction": 0.0,
+            "target": -1.0
+          },
+          {
+            "episode": 21,
+            "mode": "reactive",
+            "scores": {
+              "goal": 0.0,
+              "request": 0.0,
+              "prediction": 0.0
+            },
+            "requested": true,
+            "prediction": -1.0,
+            "target": -1.0
+          },
+          {
+            "episode": 22,
+            "mode": "deferred",
+            "scores": {
+              "goal": -1.0,
+              "request": 0.0,
+              "prediction": -1.0
+            },
+            "requested": true,
+            "prediction": 0.0,
+            "target": -1.0
+          },
+          {
+            "episode": 23,
+            "mode": "deferred",
+            "scores": {
+              "goal": 1.0,
+              "request": 0.0,
+              "prediction": 1.0
+            },
+            "requested": true,
+            "prediction": 0.0,
+            "target": 1.0
+          },
+          {
+            "episode": 24,
+            "mode": "reactive",
+            "scores": {
+              "goal": 0.0,
+              "request": 0.0,
+              "prediction": 0.0
+            },
+            "requested": true,
+            "prediction": -1.0,
+            "target": -1.0
+          },
+          {
+            "episode": 25,
+            "mode": "deferred",
+            "scores": {
+              "goal": 1.0,
+              "request": 0.0,
+              "prediction": 1.0
+            },
+            "requested": true,
+            "prediction": 0.0,
+            "target": 1.0
+          },
+          {
+            "episode": 26,
+            "mode": "reactive",
+            "scores": {
+              "goal": 0.0,
+              "request": 0.0,
+              "prediction": 0.0
+            },
+            "requested": true,
+            "prediction": -1.0,
+            "target": -1.0
+          },
+          {
+            "episode": 27,
+            "mode": "deferred",
+            "scores": {
+              "goal": -1.0,
+              "request": 0.0,
+              "prediction": -1.0
+            },
+            "requested": true,
+            "prediction": 0.0,
+            "target": -1.0
+          },
+          {
+            "episode": 28,
+            "mode": "reactive",
+            "scores": {
+              "goal": 0.0,
+              "request": 0.0,
+              "prediction": 0.0
+            },
+            "requested": true,
+            "prediction": -1.0,
+            "target": -1.0
+          },
+          {
+            "episode": 29,
+            "mode": "deferred",
+            "scores": {
+              "goal": 1.0,
+              "request": 0.0,
+              "prediction": 1.0
+            },
+            "requested": true,
+            "prediction": 0.0,
+            "target": 1.0
+          },
+          {
+            "episode": 30,
+            "mode": "reactive",
+            "scores": {
+              "goal": 0.0,
+              "request": 0.0,
+              "prediction": 0.0
+            },
+            "requested": true,
+            "prediction": 1.0,
+            "target": 1.0
+          },
+          {
+            "episode": 31,
+            "mode": "reactive",
+            "scores": {
+              "goal": 0.0,
+              "request": 0.0,
+              "prediction": 0.0
+            },
+            "requested": true,
+            "prediction": 1.0,
+            "target": 1.0
+          },
+          {
+            "episode": 32,
+            "mode": "reactive",
+            "scores": {
+              "goal": 0.0,
+              "request": 0.0,
+              "prediction": 0.0
+            },
+            "requested": true,
+            "prediction": 1.0,
+            "target": 1.0
+          },
+          {
+            "episode": 33,
+            "mode": "reactive",
+            "scores": {
+              "goal": 0.0,
+              "request": 0.0,
+              "prediction": 0.0
+            },
+            "requested": true,
+            "prediction": 1.0,
+            "target": 1.0
+          },
+          {
+            "episode": 34,
+            "mode": "reactive",
+            "scores": {
+              "goal": 0.0,
+              "request": 0.0,
+              "prediction": 0.0
+            },
+            "requested": true,
+            "prediction": -1.0,
+            "target": -1.0
+          },
+          {
+            "episode": 35,
+            "mode": "reactive",
+            "scores": {
+              "goal": 0.0,
+              "request": 0.0,
+              "prediction": 0.0
+            },
+            "requested": true,
+            "prediction": 1.0,
+            "target": 1.0
+          },
+          {
+            "episode": 36,
+            "mode": "reactive",
+            "scores": {
+              "goal": 0.0,
+              "request": 0.0,
+              "prediction": 0.0
+            },
+            "requested": true,
+            "prediction": 1.0,
+            "target": 1.0
+          },
+          {
+            "episode": 37,
+            "mode": "reactive",
+            "scores": {
+              "goal": 0.0,
+              "request": 0.0,
+              "prediction": 0.0
+            },
+            "requested": true,
+            "prediction": 1.0,
+            "target": 1.0
+          },
+          {
+            "episode": 38,
+            "mode": "reactive",
+            "scores": {
+              "goal": 0.0,
+              "request": 0.0,
+              "prediction": 0.0
+            },
+            "requested": true,
+            "prediction": -1.0,
+            "target": -1.0
+          },
+          {
+            "episode": 39,
+            "mode": "deferred",
+            "scores": {
+              "goal": 1.0,
+              "request": 0.0,
+              "prediction": 1.0
+            },
+            "requested": true,
+            "prediction": 0.0,
+            "target": 1.0
+          },
+          {
+            "episode": 40,
+            "mode": "deferred",
+            "scores": {
+              "goal": 1.0,
+              "request": 0.0,
+              "prediction": 1.0
+            },
+            "requested": true,
+            "prediction": 0.0,
+            "target": 1.0
+          },
+          {
+            "episode": 41,
+            "mode": "deferred",
+            "scores": {
+              "goal": -1.0,
+              "request": 0.0,
+              "prediction": -1.0
+            },
+            "requested": true,
+            "prediction": 0.0,
+            "target": -1.0
+          },
+          {
+            "episode": 42,
+            "mode": "reactive",
+            "scores": {
+              "goal": 0.0,
+              "request": 0.0,
+              "prediction": 0.0
+            },
+            "requested": true,
+            "prediction": -1.0,
+            "target": -1.0
+          },
+          {
+            "episode": 43,
+            "mode": "deferred",
+            "scores": {
+              "goal": 1.0,
+              "request": 0.0,
+              "prediction": 1.0
+            },
+            "requested": true,
+            "prediction": 0.0,
+            "target": 1.0
+          },
+          {
+            "episode": 44,
+            "mode": "reactive",
+            "scores": {
+              "goal": 0.0,
+              "request": 0.0,
+              "prediction": 0.0
+            },
+            "requested": true,
+            "prediction": -1.0,
+            "target": -1.0
+          },
+          {
+            "episode": 45,
+            "mode": "reactive",
+            "scores": {
+              "goal": 0.0,
+              "request": 0.0,
+              "prediction": 0.0
+            },
+            "requested": true,
+            "prediction": 1.0,
+            "target": 1.0
+          },
+          {
+            "episode": 46,
+            "mode": "deferred",
+            "scores": {
+              "goal": -1.0,
+              "request": 0.0,
+              "prediction": -1.0
+            },
+            "requested": true,
+            "prediction": 0.0,
+            "target": -1.0
+          },
+          {
+            "episode": 47,
+            "mode": "deferred",
+            "scores": {
+              "goal": -1.0,
+              "request": 0.0,
+              "prediction": -1.0
+            },
+            "requested": true,
+            "prediction": 0.0,
+            "target": -1.0
+          }
+        ],
+        "evaluation": {
+          "rows": [
+            {
+              "mode": "deferred",
+              "cue": -1.0,
+              "current_fact": 0.0,
+              "target": -1.0,
+              "requested": true,
+              "selected_event_id": 10100001,
+              "forced_selected_event_id": 10100001,
+              "goal_event_id": 10100001,
+              "prediction": 0.0,
+              "cut_prediction": 0.0,
+              "forced_prediction": 0.0,
+              "scores": {
+                "goal": -1.0,
+                "request": 0.0,
+                "prediction": -1.0
+              }
+            },
+            {
+              "mode": "reactive",
+              "cue": -1.0,
+              "current_fact": -1.0,
+              "target": -1.0,
+              "requested": true,
+              "selected_event_id": 10100011,
+              "forced_selected_event_id": 10100011,
+              "goal_event_id": 10100011,
+              "prediction": -1.0,
+              "cut_prediction": -1.0,
+              "forced_prediction": -1.0,
+              "scores": {
+                "goal": 0.0,
+                "request": 0.0,
+                "prediction": 0.0
+              }
+            },
+            {
+              "mode": "reactive",
+              "cue": -1.0,
+              "current_fact": 1.0,
+              "target": 1.0,
+              "requested": true,
+              "selected_event_id": 10100021,
+              "forced_selected_event_id": 10100021,
+              "goal_event_id": 10100021,
+              "prediction": 1.0,
+              "cut_prediction": 1.0,
+              "forced_prediction": 1.0,
+              "scores": {
+                "goal": 0.0,
+                "request": 0.0,
+                "prediction": 0.0
+              }
+            },
+            {
+              "mode": "deferred",
+              "cue": 1.0,
+              "current_fact": 0.0,
+              "target": 1.0,
+              "requested": true,
+              "selected_event_id": 10100031,
+              "forced_selected_event_id": 10100031,
+              "goal_event_id": 10100031,
+              "prediction": 0.0,
+              "cut_prediction": 0.0,
+              "forced_prediction": 0.0,
+              "scores": {
+                "goal": 1.0,
+                "request": 0.0,
+                "prediction": 1.0
+              }
+            },
+            {
+              "mode": "reactive",
+              "cue": 1.0,
+              "current_fact": -1.0,
+              "target": -1.0,
+              "requested": true,
+              "selected_event_id": 10100041,
+              "forced_selected_event_id": 10100041,
+              "goal_event_id": 10100041,
+              "prediction": -1.0,
+              "cut_prediction": -1.0,
+              "forced_prediction": -1.0,
+              "scores": {
+                "goal": 0.0,
+                "request": 0.0,
+                "prediction": 0.0
+              }
+            },
+            {
+              "mode": "reactive",
+              "cue": 1.0,
+              "current_fact": 1.0,
+              "target": 1.0,
+              "requested": true,
+              "selected_event_id": 10100051,
+              "forced_selected_event_id": 10100051,
+              "goal_event_id": 10100051,
+              "prediction": 1.0,
+              "cut_prediction": 1.0,
+              "forced_prediction": 1.0,
+              "scores": {
+                "goal": 0.0,
+                "request": 0.0,
+                "prediction": 0.0
+              }
+            }
+          ],
+          "deferred_request_rate": 1.0,
+          "reactive_request_rate": 1.0,
+          "deferred_mae": 1.0,
+          "reactive_mae": 0.0,
+          "deferred_cut_mae": 1.0,
+          "deferred_forced_mae": 1.0,
+          "deferred_goal_reentry_gain": 0.0,
+          "deferred_exact_goal_selection_rate": 1.0,
+          "deferred_forced_exact_goal_selection_rate": 1.0,
+          "goal_route_margin": 0.0,
+          "request_context_learned_delta": -0.02695242315530777,
+          "prediction_recall_learned_delta": 0.0,
+          "learned_edge_delta": [
+            0.0,
+            0.0,
+            -0.02695242315530777,
+            0.0
+          ]
+        }
+      },
+      "process-cut": {
+        "score_log": [
+          {
+            "episode": 0,
+            "mode": "reactive",
+            "scores": {
+              "goal": 0.0,
+              "request": 0.0,
+              "prediction": 0.0
+            },
+            "requested": true,
+            "prediction": 1.0,
+            "target": 1.0
+          },
+          {
+            "episode": 1,
+            "mode": "deferred",
+            "scores": {
+              "goal": -1.0,
+              "request": 0.0,
+              "prediction": -1.0
+            },
+            "requested": true,
+            "prediction": 0.0,
+            "target": -1.0
+          },
+          {
+            "episode": 2,
+            "mode": "deferred",
+            "scores": {
+              "goal": -1.0,
+              "request": 0.0,
+              "prediction": -1.0
+            },
+            "requested": true,
+            "prediction": 0.0,
+            "target": -1.0
+          },
+          {
+            "episode": 3,
+            "mode": "deferred",
+            "scores": {
+              "goal": -1.0,
+              "request": 0.0,
+              "prediction": -1.0
+            },
+            "requested": true,
+            "prediction": 0.0,
+            "target": -1.0
+          },
+          {
+            "episode": 4,
+            "mode": "deferred",
+            "scores": {
+              "goal": 1.0,
+              "request": 0.0,
+              "prediction": 1.0
+            },
+            "requested": true,
+            "prediction": 0.0,
+            "target": 1.0
+          },
+          {
+            "episode": 5,
+            "mode": "reactive",
+            "scores": {
+              "goal": 0.0,
+              "request": 0.0,
+              "prediction": 0.0
+            },
+            "requested": true,
+            "prediction": 1.0,
+            "target": 1.0
+          },
+          {
+            "episode": 6,
+            "mode": "deferred",
+            "scores": {
+              "goal": 1.0,
+              "request": 0.0,
+              "prediction": 1.0
+            },
+            "requested": true,
+            "prediction": 0.0,
+            "target": 1.0
+          },
+          {
+            "episode": 7,
+            "mode": "deferred",
+            "scores": {
+              "goal": -1.0,
+              "request": 0.0,
+              "prediction": -1.0
+            },
+            "requested": true,
+            "prediction": 0.0,
+            "target": -1.0
+          },
+          {
+            "episode": 8,
+            "mode": "reactive",
+            "scores": {
+              "goal": 0.0,
+              "request": 0.0,
+              "prediction": 0.0
+            },
+            "requested": true,
+            "prediction": -1.0,
+            "target": -1.0
+          },
+          {
+            "episode": 9,
+            "mode": "reactive",
+            "scores": {
+              "goal": 0.0,
+              "request": 0.0,
+              "prediction": 0.0
+            },
+            "requested": true,
+            "prediction": -1.0,
+            "target": -1.0
+          },
+          {
+            "episode": 10,
+            "mode": "deferred",
+            "scores": {
+              "goal": -1.0,
+              "request": 0.0,
+              "prediction": -1.0
+            },
+            "requested": true,
+            "prediction": 0.0,
+            "target": -1.0
+          },
+          {
+            "episode": 11,
+            "mode": "reactive",
+            "scores": {
+              "goal": 0.0,
+              "request": 0.0,
+              "prediction": 0.0
+            },
+            "requested": true,
+            "prediction": -1.0,
+            "target": -1.0
+          },
+          {
+            "episode": 12,
+            "mode": "deferred",
+            "scores": {
+              "goal": 1.0,
+              "request": 0.0,
+              "prediction": 1.0
+            },
+            "requested": true,
+            "prediction": 0.0,
+            "target": 1.0
+          },
+          {
+            "episode": 13,
+            "mode": "deferred",
+            "scores": {
+              "goal": 1.0,
+              "request": 0.0,
+              "prediction": 1.0
+            },
+            "requested": true,
+            "prediction": 0.0,
+            "target": 1.0
+          },
+          {
+            "episode": 14,
+            "mode": "reactive",
+            "scores": {
+              "goal": 0.0,
+              "request": 0.0,
+              "prediction": 0.0
+            },
+            "requested": true,
+            "prediction": -1.0,
+            "target": -1.0
+          },
+          {
+            "episode": 15,
+            "mode": "deferred",
+            "scores": {
+              "goal": 1.0,
+              "request": 0.0,
+              "prediction": 1.0
+            },
+            "requested": true,
+            "prediction": 0.0,
+            "target": 1.0
+          },
+          {
+            "episode": 16,
+            "mode": "reactive",
+            "scores": {
+              "goal": 0.0,
+              "request": 0.0,
+              "prediction": 0.0
+            },
+            "requested": true,
+            "prediction": 1.0,
+            "target": 1.0
+          },
+          {
+            "episode": 17,
+            "mode": "deferred",
+            "scores": {
+              "goal": 1.0,
+              "request": 0.0,
+              "prediction": 1.0
+            },
+            "requested": true,
+            "prediction": 0.0,
+            "target": 1.0
+          },
+          {
+            "episode": 18,
+            "mode": "reactive",
+            "scores": {
+              "goal": 0.0,
+              "request": 0.0,
+              "prediction": 0.0
+            },
+            "requested": true,
+            "prediction": -1.0,
+            "target": -1.0
+          },
+          {
+            "episode": 19,
+            "mode": "deferred",
+            "scores": {
+              "goal": -1.0,
+              "request": 0.0,
+              "prediction": -1.0
+            },
+            "requested": true,
+            "prediction": 0.0,
+            "target": -1.0
+          },
+          {
+            "episode": 20,
+            "mode": "deferred",
+            "scores": {
+              "goal": -1.0,
+              "request": 0.0,
+              "prediction": -1.0
+            },
+            "requested": true,
+            "prediction": 0.0,
+            "target": -1.0
+          },
+          {
+            "episode": 21,
+            "mode": "reactive",
+            "scores": {
+              "goal": 0.0,
+              "request": 0.0,
+              "prediction": 0.0
+            },
+            "requested": true,
+            "prediction": -1.0,
+            "target": -1.0
+          },
+          {
+            "episode": 22,
+            "mode": "deferred",
+            "scores": {
+              "goal": -1.0,
+              "request": 0.0,
+              "prediction": -1.0
+            },
+            "requested": true,
+            "prediction": 0.0,
+            "target": -1.0
+          },
+          {
+            "episode": 23,
+            "mode": "deferred",
+            "scores": {
+              "goal": 1.0,
+              "request": 0.0,
+              "prediction": 1.0
+            },
+            "requested": true,
+            "prediction": 0.0,
+            "target": 1.0
+          },
+          {
+            "episode": 24,
+            "mode": "reactive",
+            "scores": {
+              "goal": 0.0,
+              "request": 0.0,
+              "prediction": 0.0
+            },
+            "requested": true,
+            "prediction": -1.0,
+            "target": -1.0
+          },
+          {
+            "episode": 25,
+            "mode": "deferred",
+            "scores": {
+              "goal": 1.0,
+              "request": 0.0,
+              "prediction": 1.0
+            },
+            "requested": true,
+            "prediction": 0.0,
+            "target": 1.0
+          },
+          {
+            "episode": 26,
+            "mode": "reactive",
+            "scores": {
+              "goal": 0.0,
+              "request": 0.0,
+              "prediction": 0.0
+            },
+            "requested": true,
+            "prediction": -1.0,
+            "target": -1.0
+          },
+          {
+            "episode": 27,
+            "mode": "deferred",
+            "scores": {
+              "goal": -1.0,
+              "request": 0.0,
+              "prediction": -1.0
+            },
+            "requested": true,
+            "prediction": 0.0,
+            "target": -1.0
+          },
+          {
+            "episode": 28,
+            "mode": "reactive",
+            "scores": {
+              "goal": 0.0,
+              "request": 0.0,
+              "prediction": 0.0
+            },
+            "requested": true,
+            "prediction": -1.0,
+            "target": -1.0
+          },
+          {
+            "episode": 29,
+            "mode": "deferred",
+            "scores": {
+              "goal": 1.0,
+              "request": 0.0,
+              "prediction": 1.0
+            },
+            "requested": true,
+            "prediction": 0.0,
+            "target": 1.0
+          },
+          {
+            "episode": 30,
+            "mode": "reactive",
+            "scores": {
+              "goal": 0.0,
+              "request": 0.0,
+              "prediction": 0.0
+            },
+            "requested": true,
+            "prediction": 1.0,
+            "target": 1.0
+          },
+          {
+            "episode": 31,
+            "mode": "reactive",
+            "scores": {
+              "goal": 0.0,
+              "request": 0.0,
+              "prediction": 0.0
+            },
+            "requested": true,
+            "prediction": 1.0,
+            "target": 1.0
+          },
+          {
+            "episode": 32,
+            "mode": "reactive",
+            "scores": {
+              "goal": 0.0,
+              "request": 0.0,
+              "prediction": 0.0
+            },
+            "requested": true,
+            "prediction": 1.0,
+            "target": 1.0
+          },
+          {
+            "episode": 33,
+            "mode": "reactive",
+            "scores": {
+              "goal": 0.0,
+              "request": 0.0,
+              "prediction": 0.0
+            },
+            "requested": true,
+            "prediction": 1.0,
+            "target": 1.0
+          },
+          {
+            "episode": 34,
+            "mode": "reactive",
+            "scores": {
+              "goal": 0.0,
+              "request": 0.0,
+              "prediction": 0.0
+            },
+            "requested": true,
+            "prediction": -1.0,
+            "target": -1.0
+          },
+          {
+            "episode": 35,
+            "mode": "reactive",
+            "scores": {
+              "goal": 0.0,
+              "request": 0.0,
+              "prediction": 0.0
+            },
+            "requested": true,
+            "prediction": 1.0,
+            "target": 1.0
+          },
+          {
+            "episode": 36,
+            "mode": "reactive",
+            "scores": {
+              "goal": 0.0,
+              "request": 0.0,
+              "prediction": 0.0
+            },
+            "requested": true,
+            "prediction": 1.0,
+            "target": 1.0
+          },
+          {
+            "episode": 37,
+            "mode": "reactive",
+            "scores": {
+              "goal": 0.0,
+              "request": 0.0,
+              "prediction": 0.0
+            },
+            "requested": true,
+            "prediction": 1.0,
+            "target": 1.0
+          },
+          {
+            "episode": 38,
+            "mode": "reactive",
+            "scores": {
+              "goal": 0.0,
+              "request": 0.0,
+              "prediction": 0.0
+            },
+            "requested": true,
+            "prediction": -1.0,
+            "target": -1.0
+          },
+          {
+            "episode": 39,
+            "mode": "deferred",
+            "scores": {
+              "goal": 1.0,
+              "request": 0.0,
+              "prediction": 1.0
+            },
+            "requested": true,
+            "prediction": 0.0,
+            "target": 1.0
+          },
+          {
+            "episode": 40,
+            "mode": "deferred",
+            "scores": {
+              "goal": 1.0,
+              "request": 0.0,
+              "prediction": 1.0
+            },
+            "requested": true,
+            "prediction": 0.0,
+            "target": 1.0
+          },
+          {
+            "episode": 41,
+            "mode": "deferred",
+            "scores": {
+              "goal": -1.0,
+              "request": 0.0,
+              "prediction": -1.0
+            },
+            "requested": true,
+            "prediction": 0.0,
+            "target": -1.0
+          },
+          {
+            "episode": 42,
+            "mode": "reactive",
+            "scores": {
+              "goal": 0.0,
+              "request": 0.0,
+              "prediction": 0.0
+            },
+            "requested": true,
+            "prediction": -1.0,
+            "target": -1.0
+          },
+          {
+            "episode": 43,
+            "mode": "deferred",
+            "scores": {
+              "goal": 1.0,
+              "request": 0.0,
+              "prediction": 1.0
+            },
+            "requested": true,
+            "prediction": 0.0,
+            "target": 1.0
+          },
+          {
+            "episode": 44,
+            "mode": "reactive",
+            "scores": {
+              "goal": 0.0,
+              "request": 0.0,
+              "prediction": 0.0
+            },
+            "requested": true,
+            "prediction": -1.0,
+            "target": -1.0
+          },
+          {
+            "episode": 45,
+            "mode": "reactive",
+            "scores": {
+              "goal": 0.0,
+              "request": 0.0,
+              "prediction": 0.0
+            },
+            "requested": true,
+            "prediction": 1.0,
+            "target": 1.0
+          },
+          {
+            "episode": 46,
+            "mode": "deferred",
+            "scores": {
+              "goal": -1.0,
+              "request": 0.0,
+              "prediction": -1.0
+            },
+            "requested": true,
+            "prediction": 0.0,
+            "target": -1.0
+          },
+          {
+            "episode": 47,
+            "mode": "deferred",
+            "scores": {
+              "goal": -1.0,
+              "request": 0.0,
+              "prediction": -1.0
+            },
+            "requested": true,
+            "prediction": 0.0,
+            "target": -1.0
+          }
+        ],
+        "evaluation": {
+          "rows": [
+            {
+              "mode": "deferred",
+              "cue": -1.0,
+              "current_fact": 0.0,
+              "target": -1.0,
+              "requested": true,
+              "selected_event_id": 10100001,
+              "forced_selected_event_id": 10100001,
+              "goal_event_id": 10100001,
+              "prediction": 0.0,
+              "cut_prediction": 0.0,
+              "forced_prediction": 0.0,
+              "scores": {
+                "goal": -1.0,
+                "request": 0.0,
+                "prediction": -1.0
+              }
+            },
+            {
+              "mode": "reactive",
+              "cue": -1.0,
+              "current_fact": -1.0,
+              "target": -1.0,
+              "requested": true,
+              "selected_event_id": 10100011,
+              "forced_selected_event_id": 10100011,
+              "goal_event_id": 10100011,
+              "prediction": -1.0,
+              "cut_prediction": -1.0,
+              "forced_prediction": -1.0,
+              "scores": {
+                "goal": 0.0,
+                "request": 0.0,
+                "prediction": 0.0
+              }
+            },
+            {
+              "mode": "reactive",
+              "cue": -1.0,
+              "current_fact": 1.0,
+              "target": 1.0,
+              "requested": true,
+              "selected_event_id": 10100021,
+              "forced_selected_event_id": 10100021,
+              "goal_event_id": 10100021,
+              "prediction": 1.0,
+              "cut_prediction": 1.0,
+              "forced_prediction": 1.0,
+              "scores": {
+                "goal": 0.0,
+                "request": 0.0,
+                "prediction": 0.0
+              }
+            },
+            {
+              "mode": "deferred",
+              "cue": 1.0,
+              "current_fact": 0.0,
+              "target": 1.0,
+              "requested": true,
+              "selected_event_id": 10100031,
+              "forced_selected_event_id": 10100031,
+              "goal_event_id": 10100031,
+              "prediction": 0.0,
+              "cut_prediction": 0.0,
+              "forced_prediction": 0.0,
+              "scores": {
+                "goal": 1.0,
+                "request": 0.0,
+                "prediction": 1.0
+              }
+            },
+            {
+              "mode": "reactive",
+              "cue": 1.0,
+              "current_fact": -1.0,
+              "target": -1.0,
+              "requested": true,
+              "selected_event_id": 10100041,
+              "forced_selected_event_id": 10100041,
+              "goal_event_id": 10100041,
+              "prediction": -1.0,
+              "cut_prediction": -1.0,
+              "forced_prediction": -1.0,
+              "scores": {
+                "goal": 0.0,
+                "request": 0.0,
+                "prediction": 0.0
+              }
+            },
+            {
+              "mode": "reactive",
+              "cue": 1.0,
+              "current_fact": 1.0,
+              "target": 1.0,
+              "requested": true,
+              "selected_event_id": 10100051,
+              "forced_selected_event_id": 10100051,
+              "goal_event_id": 10100051,
+              "prediction": 1.0,
+              "cut_prediction": 1.0,
+              "forced_prediction": 1.0,
+              "scores": {
+                "goal": 0.0,
+                "request": 0.0,
+                "prediction": 0.0
+              }
+            }
+          ],
+          "deferred_request_rate": 1.0,
+          "reactive_request_rate": 1.0,
+          "deferred_mae": 1.0,
+          "reactive_mae": 0.0,
+          "deferred_cut_mae": 1.0,
+          "deferred_forced_mae": 1.0,
+          "deferred_goal_reentry_gain": 0.0,
+          "deferred_exact_goal_selection_rate": 1.0,
+          "deferred_forced_exact_goal_selection_rate": 1.0,
+          "goal_route_margin": 0.0,
+          "request_context_learned_delta": 0.0,
+          "prediction_recall_learned_delta": 0.0,
+          "learned_edge_delta": [
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ]
+        }
+      }
+    }
+  },
+  "assessment": {
+    "gates": {
+      "basis-a|process_deferred_request": true,
+      "basis-a|process_reactive_stop": true,
+      "basis-a|process_deferred_prediction": true,
+      "basis-a|process_reactive_prediction": true,
+      "basis-a|goal_memory_necessary": true,
+      "basis-a|goal_reentry_useful": true,
+      "basis-a|goal_selected_not_distractor": true,
+      "basis-a|goal_route_reciprocal": true,
+      "basis-a|request_route_learned": true,
+      "basis-a|process_request_credit_advantage": true,
+      "basis-a|shuffled_not_equivalent": true,
+      "basis-a|cut_not_equivalent": true,
+      "basis-b|process_deferred_request": true,
+      "basis-b|process_reactive_stop": true,
+      "basis-b|process_deferred_prediction": true,
+      "basis-b|process_reactive_prediction": true,
+      "basis-b|goal_memory_necessary": true,
+      "basis-b|goal_reentry_useful": true,
+      "basis-b|goal_selected_not_distractor": true,
+      "basis-b|goal_route_reciprocal": true,
+      "basis-b|request_route_learned": true,
+      "basis-b|process_request_credit_advantage": true,
+      "basis-b|shuffled_not_equivalent": true,
+      "basis-b|cut_not_equivalent": true,
+      "reciprocal_goal_route_swaps": true
+    },
+    "supported": true,
+    "status": "SUPPORTED"
+  },
+  "record_sha256": "147d672e0674ec4c95d6b05156b611f3ea724b698f6dc1f72c4767ee9f65e012"
+}

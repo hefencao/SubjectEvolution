@@ -2289,6 +2289,37 @@
         "studies/d1z_subject_vm_goal_process_composition_pgpc1_v1/target.json"
       ],
       "claim_boundary": "Replacement preregistration identity only; no development support claim."
+    },
+    {
+      "id": "EVID-PRED-GOAL-PC1-DEVELOPMENT",
+      "experiment_id": "PRED-GOAL-PC1",
+      "class": "DEVELOPMENT",
+      "status": "SUPPORTED_8_OF_8",
+      "summary": "Fresh 74301..74308 canonical development is 8/8. Across 16 seed×recoding cells process-credit has deferred request=1, reactive request=0, deferred MAE 0.000194..0.000216, reactive MAE 0, Goal-cut deferred MAE=1, re-entry gain 0.999784..0.999806, exact early-event selection=1, reciprocal Goal-route margin 0.837..0.928, request learned delta=1.95 and process-vs-terminal request advantage 1.900..1.941. Shuffled same-score wrong-identity and cut controls have deferred MAE=1 and reactive request=1.",
+      "artifacts": [
+        "studies/d1z_subject_vm_goal_process_composition_pgpc1_v1/frozen/development_report.json",
+        "studies/d1z_subject_vm_goal_process_composition_pgpc1_v1/frozen/raw/seed_74301.json",
+        "studies/d1z_subject_vm_goal_process_composition_pgpc1_v1/frozen/raw/seed_74302.json",
+        "studies/d1z_subject_vm_goal_process_composition_pgpc1_v1/frozen/raw/seed_74303.json",
+        "studies/d1z_subject_vm_goal_process_composition_pgpc1_v1/frozen/raw/seed_74304.json",
+        "studies/d1z_subject_vm_goal_process_composition_pgpc1_v1/frozen/raw/seed_74305.json",
+        "studies/d1z_subject_vm_goal_process_composition_pgpc1_v1/frozen/raw/seed_74306.json",
+        "studies/d1z_subject_vm_goal_process_composition_pgpc1_v1/frozen/raw/seed_74307.json",
+        "studies/d1z_subject_vm_goal_process_composition_pgpc1_v1/frozen/raw/seed_74308.json",
+        "docs/results/PRED_GOAL_PC1_COMPOSITION_DEVELOPMENT.md"
+      ],
+      "claim_boundary": "Bounded deterministic deferred-cue Goal-like re-entry × manual/objective process-credit composition only; no autonomous Goal semantics or endogenous teacher claim."
+    },
+    {
+      "id": "EVID-PRED-GOAL-PC1-INDEPENDENT",
+      "experiment_id": "PRED-GOAL-PC1",
+      "class": "INDEPENDENT_RAW_ONLY_ASSESSMENT",
+      "status": "SUPPORTED_8_OF_8_ALL_GATES",
+      "summary": "Independent assessor recomputes all frozen gates from raw evaluation/learned-delta fields without calling canonical assess_record() and reproduces 8/8 all-gates.",
+      "artifacts": [
+        "studies/d1z_subject_vm_goal_process_composition_pgpc1_v1/frozen/independent_assessment.json"
+      ],
+      "claim_boundary": "Independent result reproduction only."
     }
   ]
 }

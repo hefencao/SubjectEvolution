@@ -577,14 +577,16 @@
     },
     {
       "id": "CAP-PRED-GOAL-DRIVEN-COGNITION",
-      "status": "DIAGNOSTIC_SUPPORTED_PREREG_READY",
-      "owner": "Existing Shared ThoughtEvent arena + LRQ0/QE0 recall-request + bounded internal activation + PRED-PC0 identity-bound process credit; no new Goal owner admitted",
+      "status": "DEVELOPMENT_SUPPORTED_BOUNDED_COMPOSITION",
+      "owner": "Existing Shared ThoughtEvent arena + generic Shared Recall request/re-entry + existing Subject Graph prediction route + PRED-PC0 identity-bound process credit; no semantic Goal/Teacher/Q/planner owner",
       "evidence_ids": [
         "EVID-PRED-GOAL-R0-SOURCE-REVIEW",
-        "EVID-PRED-GOAL-PC1-DIAGNOSTIC"
+        "EVID-PRED-GOAL-PC1-DIAGNOSTIC",
+        "EVID-PRED-GOAL-PC1-DEVELOPMENT",
+        "EVID-PRED-GOAL-PC1-INDEPENDENT"
       ],
-      "supports": "diagnostic-only evidence that existing owners can compose early latent persistence/re-entry, context-dependent request, prediction and step-local task-derived process credit; fresh development not yet run",
-      "does_not_support": "qualified Goal existence, autonomous teacher, natural open-ended solving, Desire, planner/Q/value/topology; target not yet frozen"
+      "supports": "bounded deferred-cue Goal-like persistence/re-entry with exact early-event selection, counterfactual necessity, context-dependent request/no-request and step-specific task-derived Goal/request/prediction process credit",
+      "does_not_support": "natural/open Goal semantics, autonomous/endogenous assessor correctness, social/knowledge/self teacher authority, open-ended General Solver planning, Desire, Q/value/topology"
     },
     {
       "id": "CAP-PRED-PC0-PROCESS-CREDIT",

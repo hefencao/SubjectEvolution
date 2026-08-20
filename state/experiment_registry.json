@@ -2686,7 +2686,7 @@
     },
     {
       "id": "PRED-GOAL-PC1",
-      "status": "TARGET_FROZEN_DEVELOPMENT_READY",
+      "status": "COMPLETE_DEVELOPMENT_SUPPORTED",
       "evidence_class": "DEVELOPMENT",
       "source_doc": "docs/迭代/v0.199_PRED_GOAL_PC1_Goal重入与过程信用组合.md",
       "purpose": "Compose existing Goal-like latent ThoughtEvent persistence/re-entry with PRED-PC0 identity-bound process credit in a deferred-cue task where request/prediction usefulness is scored by task-derived functions rather than direct request reward.",
@@ -2750,7 +2750,9 @@
       "evidence_ids": [
         "EVID-PRED-GOAL-PC1-DIAGNOSTIC",
         "EVID-PRED-GOAL-PC1-TARGET-FREEZE-SUPERSEDED",
-        "EVID-PRED-GOAL-PC1-TARGET-FREEZE-REPLACEMENT"
+        "EVID-PRED-GOAL-PC1-TARGET-FREEZE-REPLACEMENT",
+        "EVID-PRED-GOAL-PC1-DEVELOPMENT",
+        "EVID-PRED-GOAL-PC1-INDEPENDENT"
       ],
       "stop_first_enforced": true,
       "formal_evidence": false,
@@ -2779,7 +2781,9 @@
         74306,
         74307,
         74308
-      ]
+      ],
+      "target_freeze_commit": "ad661783e8796a43c07705a875c353a150abb16d",
+      "interpretation": "Fresh 74301..74308 canonical development and independent raw-only assessment are 8/8. Correct process binding learns reciprocal Goal-forming route, deferred-only re-entry, low prediction error and exact early-event selection; Goal recall cut destroys deferred performance. Terminal-only remains a weaker aggregate-credit benchmark, while shuffled same-score identity and cut controls fail."
     }
   ]
 }

@@ -2145,64 +2145,56 @@
     },
     {
       "issue_id": "ISSUE-PRED-GOAL-R0",
-      "status": "ACTIVE_PRED_GOAL_PC1_PREREGISTRATION",
+      "status": "BOUNDED_COMPOSITION_SUPPORTED_ENDOGENOUS_ASSESSOR_REVIEW_NEXT",
       "question": "Can Goal-like latent state be learned through repeated process-supervised request/prediction/solver usefulness rather than direct request shaping or terminal-only long-range credit?",
       "competing_explanations": [
         {
           "id": "HYP-PREDGOALR0-A-EXPOSURE",
           "class": "A_signal_exposure_insufficient",
-          "status": "OPEN_TASK_DESIGN_REVIEW",
+          "status": "DISFAVORED_FOR_BOUNDED_DEFERRED_CUE_TASK",
           "statement": "A complex task may fail to expose enough repeated Goal formation/re-entry opportunities for delayed credit even if the owner stack is sufficient.",
           "evidence_ids": [
             "EVID-PRED-GOAL-R0-SOURCE-REVIEW"
           ],
-          "next_experiment_ids": [
-            "PRED-GOAL-PC1"
-          ]
+          "next_experiment_ids": []
         },
         {
           "id": "HYP-PREDGOALR0-B-OWNER",
           "class": "B_owner_missing",
-          "status": "EXISTING_OWNER_COMPOSITION_DIAGNOSTIC_SUPPORTED",
+          "status": "DISFAVORED_EXISTING_OWNER_COMPOSITION_SUFFICIENT_BOUNDED",
           "statement": "Shared ThoughtEvent memory, latent query/read, request ABI, bounded microsteps and delayed plasticity may already suffice; no new Goal/controller owner is admitted until a concrete missing operation is shown.",
           "evidence_ids": [
             "EVID-PRED-GOAL-R0-SOURCE-REVIEW",
             "EVID-PRED-MS0-DEVELOPMENT",
             "EVID-PRED-IT0-DEVELOPMENT-V2"
           ],
-          "next_experiment_ids": [
-            "PRED-GOAL-PC1"
-          ]
+          "next_experiment_ids": []
         },
         {
           "id": "HYP-PREDGOALR0-C-VALUE",
           "class": "C_value_system_absent",
-          "status": "PROCESS_CREDIT_TRANSPORT_QUALIFIED_COMPOSITION_PENDING",
+          "status": "MANUAL_PROCESS_ASSESSMENT_SUFFICIENT_ENDOGENOUS_SOURCE_OPEN",
           "statement": "The principal learning gap is not merely delayed terminal value: complex cognition requires provenance-bearing per-step assessment of request/prediction/intermediate ThoughtEvents. Terminal outcome should calibrate/residualize, not be the sole teacher.",
           "evidence_ids": [
             "EVID-PRED-GOAL-R0-SOURCE-REVIEW",
             "EVID-PRED-PC0-OWNER-AUDIT"
           ],
-          "next_experiment_ids": [
-            "PRED-GOAL-PC1"
-          ]
+          "next_experiment_ids": []
         },
         {
           "id": "HYP-PREDGOALR0-D-SELECTION",
           "class": "D_selection_pressure_insufficient",
-          "status": "OPEN_LIFETIME_VS_EVOLUTIONARY_PRESSURE",
+          "status": "NOT_TESTED_NATURAL_LIFECYCLE_PRESSURE_REMAINS_OPEN",
           "statement": "Even with a learnable Goal circuit, the task may not provide enough lifetime or lifecycle pressure to select persistence/re-entry over reactive shortcuts.",
           "evidence_ids": [
             "EVID-PRED-GOAL-R0-SOURCE-REVIEW"
           ],
-          "next_experiment_ids": [
-            "PRED-GOAL-PC1"
-          ]
+          "next_experiment_ids": []
         },
         {
           "id": "HYP-PREDGOALR0-E-IDENTIFIABILITY",
           "class": "E_task_not_identifiable",
-          "status": "PC1_FIXTURE_DIAGNOSTIC_IDENTIFIABLE",
+          "status": "DISFAVORED_PC1_FRESH_IDENTIFIABLE",
           "statement": "LS0 directly makes signed consequence contingent on the request bit, so success is identifiable as binary carrier learning without demonstrating that extra cognition advances a Goal. Future tasks must remove direct request shaping and require latent persistence/re-entry.",
           "evidence_ids": [
             "EVID-PRED-LS0-DEVELOPMENT",
@@ -2210,9 +2202,7 @@
             "EVID-PRED-GOAL-R0-SOURCE-REVIEW",
             "EVID-PRED-PC0-OWNER-AUDIT"
           ],
-          "next_experiment_ids": [
-            "PRED-GOAL-PC1"
-          ]
+          "next_experiment_ids": []
         }
       ]
     },
