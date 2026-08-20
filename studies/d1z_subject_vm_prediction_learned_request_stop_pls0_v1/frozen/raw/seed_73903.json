@@ -1,0 +1,4216 @@
+{
+  "schema": "se-subject-vm-pred-ls0-record-v1",
+  "stage": "PRED-LS0",
+  "target_sha256": "9501c5c14e295d50195f43876fd9492e04892ec2d1fa8fc2e9a653d22f929713",
+  "seed": 73903,
+  "parameters": {
+    "training_episodes": 64,
+    "token_width": 4,
+    "request_control_coordinate": 3,
+    "query_coordinate": 0,
+    "request_threshold": 0.5,
+    "initial_request_gate": 0.6,
+    "plasticity_step_scale": 0.25,
+    "edge_delta_clip": 0.5,
+    "edge_bound": 2.0,
+    "minimum_benefit_token": 0.75,
+    "maximum_harm_token": 0.49,
+    "minimum_benefit_delta": 0.2,
+    "minimum_stop_margin": 0.01,
+    "final_window": 8
+  },
+  "recodings": {
+    "benefit-a": {
+      "intact": {
+        "recoding": "benefit-a",
+        "arm": "intact",
+        "context_order": [
+          "context-a",
+          "context-b",
+          "context-b",
+          "context-a",
+          "context-b",
+          "context-a",
+          "context-b",
+          "context-a",
+          "context-a",
+          "context-b",
+          "context-a",
+          "context-b",
+          "context-b",
+          "context-a",
+          "context-b",
+          "context-a",
+          "context-a",
+          "context-b",
+          "context-a",
+          "context-b",
+          "context-a",
+          "context-b",
+          "context-b",
+          "context-a",
+          "context-b",
+          "context-a",
+          "context-a",
+          "context-b",
+          "context-a",
+          "context-b",
+          "context-a",
+          "context-b",
+          "context-b",
+          "context-a",
+          "context-a",
+          "context-b",
+          "context-a",
+          "context-b",
+          "context-a",
+          "context-b",
+          "context-b",
+          "context-a",
+          "context-b",
+          "context-a",
+          "context-a",
+          "context-b",
+          "context-a",
+          "context-b",
+          "context-a",
+          "context-b",
+          "context-b",
+          "context-a",
+          "context-a",
+          "context-b",
+          "context-a",
+          "context-b",
+          "context-a",
+          "context-b",
+          "context-a",
+          "context-b",
+          "context-a",
+          "context-b",
+          "context-a",
+          "context-b"
+        ],
+        "history": [
+          {
+            "tick": 0,
+            "context": "context-a",
+            "requested": true,
+            "request_token": 0.6000000238418579,
+            "objective_resource0_delta": 1.0,
+            "feedback_modulation": 0.0,
+            "updated_edges": 0
+          },
+          {
+            "tick": 1,
+            "context": "context-b",
+            "requested": true,
+            "request_token": 0.6000000238418579,
+            "objective_resource0_delta": -1.0,
+            "feedback_modulation": 1.0,
+            "updated_edges": 1
+          },
+          {
+            "tick": 2,
+            "context": "context-b",
+            "requested": true,
+            "request_token": 0.6000000238418579,
+            "objective_resource0_delta": -1.0,
+            "feedback_modulation": -1.0,
+            "updated_edges": 1
+          },
+          {
+            "tick": 3,
+            "context": "context-a",
+            "requested": true,
+            "request_token": 0.675000011920929,
+            "objective_resource0_delta": 1.0,
+            "feedback_modulation": -1.0,
+            "updated_edges": 1
+          },
+          {
+            "tick": 4,
+            "context": "context-b",
+            "requested": false,
+            "request_token": 0.4125000238418579,
+            "objective_resource0_delta": 0.0,
+            "feedback_modulation": 1.0,
+            "updated_edges": 1
+          },
+          {
+            "tick": 5,
+            "context": "context-a",
+            "requested": true,
+            "request_token": 0.7593750357627869,
+            "objective_resource0_delta": 1.0,
+            "feedback_modulation": 0.0,
+            "updated_edges": 0
+          },
+          {
+            "tick": 6,
+            "context": "context-b",
+            "requested": false,
+            "request_token": 0.4125000238418579,
+            "objective_resource0_delta": 0.0,
+            "feedback_modulation": 1.0,
+            "updated_edges": 1
+          },
+          {
+            "tick": 7,
+            "context": "context-a",
+            "requested": true,
+            "request_token": 0.8542969226837158,
+            "objective_resource0_delta": 1.0,
+            "feedback_modulation": 0.0,
+            "updated_edges": 0
+          },
+          {
+            "tick": 8,
+            "context": "context-a",
+            "requested": true,
+            "request_token": 0.8542969226837158,
+            "objective_resource0_delta": 1.0,
+            "feedback_modulation": 1.0,
+            "updated_edges": 1
+          },
+          {
+            "tick": 9,
+            "context": "context-b",
+            "requested": false,
+            "request_token": 0.4125000238418579,
+            "objective_resource0_delta": 0.0,
+            "feedback_modulation": 1.0,
+            "updated_edges": 1
+          },
+          {
+            "tick": 10,
+            "context": "context-a",
+            "requested": true,
+            "request_token": 1.1212646961212158,
+            "objective_resource0_delta": 1.0,
+            "feedback_modulation": 0.0,
+            "updated_edges": 0
+          },
+          {
+            "tick": 11,
+            "context": "context-b",
+            "requested": false,
+            "request_token": 0.4125000238418579,
+            "objective_resource0_delta": 0.0,
+            "feedback_modulation": 1.0,
+            "updated_edges": 1
+          },
+          {
+            "tick": 12,
+            "context": "context-b",
+            "requested": false,
+            "request_token": 0.4125000238418579,
+            "objective_resource0_delta": 0.0,
+            "feedback_modulation": 0.0,
+            "updated_edges": 0
+          },
+          {
+            "tick": 13,
+            "context": "context-a",
+            "requested": true,
+            "request_token": 1.2614227533340454,
+            "objective_resource0_delta": 1.0,
+            "feedback_modulation": 0.0,
+            "updated_edges": 0
+          },
+          {
+            "tick": 14,
+            "context": "context-b",
+            "requested": false,
+            "request_token": 0.4125000238418579,
+            "objective_resource0_delta": 0.0,
+            "feedback_modulation": 1.0,
+            "updated_edges": 1
+          },
+          {
+            "tick": 15,
+            "context": "context-a",
+            "requested": true,
+            "request_token": 1.4191005229949951,
+            "objective_resource0_delta": 1.0,
+            "feedback_modulation": 0.0,
+            "updated_edges": 0
+          },
+          {
+            "tick": 16,
+            "context": "context-a",
+            "requested": true,
+            "request_token": 1.4191005229949951,
+            "objective_resource0_delta": 1.0,
+            "feedback_modulation": 1.0,
+            "updated_edges": 1
+          },
+          {
+            "tick": 17,
+            "context": "context-b",
+            "requested": false,
+            "request_token": 0.4125000238418579,
+            "objective_resource0_delta": 0.0,
+            "feedback_modulation": 1.0,
+            "updated_edges": 1
+          },
+          {
+            "tick": 18,
+            "context": "context-a",
+            "requested": true,
+            "request_token": 1.8625694513320923,
+            "objective_resource0_delta": 1.0,
+            "feedback_modulation": 0.0,
+            "updated_edges": 0
+          },
+          {
+            "tick": 19,
+            "context": "context-b",
+            "requested": false,
+            "request_token": 0.4125000238418579,
+            "objective_resource0_delta": 0.0,
+            "feedback_modulation": 1.0,
+            "updated_edges": 1
+          },
+          {
+            "tick": 20,
+            "context": "context-a",
+            "requested": true,
+            "request_token": 2.0,
+            "objective_resource0_delta": 1.0,
+            "feedback_modulation": 0.0,
+            "updated_edges": 0
+          },
+          {
+            "tick": 21,
+            "context": "context-b",
+            "requested": false,
+            "request_token": 0.4125000238418579,
+            "objective_resource0_delta": 0.0,
+            "feedback_modulation": 1.0,
+            "updated_edges": 0
+          },
+          {
+            "tick": 22,
+            "context": "context-b",
+            "requested": false,
+            "request_token": 0.4125000238418579,
+            "objective_resource0_delta": 0.0,
+            "feedback_modulation": 0.0,
+            "updated_edges": 0
+          },
+          {
+            "tick": 23,
+            "context": "context-a",
+            "requested": true,
+            "request_token": 2.0,
+            "objective_resource0_delta": 1.0,
+            "feedback_modulation": 0.0,
+            "updated_edges": 0
+          },
+          {
+            "tick": 24,
+            "context": "context-b",
+            "requested": false,
+            "request_token": 0.4125000238418579,
+            "objective_resource0_delta": 0.0,
+            "feedback_modulation": 1.0,
+            "updated_edges": 0
+          },
+          {
+            "tick": 25,
+            "context": "context-a",
+            "requested": true,
+            "request_token": 2.0,
+            "objective_resource0_delta": 1.0,
+            "feedback_modulation": 0.0,
+            "updated_edges": 0
+          },
+          {
+            "tick": 26,
+            "context": "context-a",
+            "requested": true,
+            "request_token": 2.0,
+            "objective_resource0_delta": 1.0,
+            "feedback_modulation": 1.0,
+            "updated_edges": 0
+          },
+          {
+            "tick": 27,
+            "context": "context-b",
+            "requested": false,
+            "request_token": 0.4125000238418579,
+            "objective_resource0_delta": 0.0,
+            "feedback_modulation": 1.0,
+            "updated_edges": 0
+          },
+          {
+            "tick": 28,
+            "context": "context-a",
+            "requested": true,
+            "request_token": 2.0,
+            "objective_resource0_delta": 1.0,
+            "feedback_modulation": 0.0,
+            "updated_edges": 0
+          },
+          {
+            "tick": 29,
+            "context": "context-b",
+            "requested": false,
+            "request_token": 0.4125000238418579,
+            "objective_resource0_delta": 0.0,
+            "feedback_modulation": 1.0,
+            "updated_edges": 0
+          },
+          {
+            "tick": 30,
+            "context": "context-a",
+            "requested": true,
+            "request_token": 2.0,
+            "objective_resource0_delta": 1.0,
+            "feedback_modulation": 0.0,
+            "updated_edges": 0
+          },
+          {
+            "tick": 31,
+            "context": "context-b",
+            "requested": false,
+            "request_token": 0.4125000238418579,
+            "objective_resource0_delta": 0.0,
+            "feedback_modulation": 1.0,
+            "updated_edges": 0
+          },
+          {
+            "tick": 32,
+            "context": "context-b",
+            "requested": false,
+            "request_token": 0.4125000238418579,
+            "objective_resource0_delta": 0.0,
+            "feedback_modulation": 0.0,
+            "updated_edges": 0
+          },
+          {
+            "tick": 33,
+            "context": "context-a",
+            "requested": true,
+            "request_token": 2.0,
+            "objective_resource0_delta": 1.0,
+            "feedback_modulation": 0.0,
+            "updated_edges": 0
+          },
+          {
+            "tick": 34,
+            "context": "context-a",
+            "requested": true,
+            "request_token": 2.0,
+            "objective_resource0_delta": 1.0,
+            "feedback_modulation": 1.0,
+            "updated_edges": 0
+          },
+          {
+            "tick": 35,
+            "context": "context-b",
+            "requested": false,
+            "request_token": 0.4125000238418579,
+            "objective_resource0_delta": 0.0,
+            "feedback_modulation": 1.0,
+            "updated_edges": 0
+          },
+          {
+            "tick": 36,
+            "context": "context-a",
+            "requested": true,
+            "request_token": 2.0,
+            "objective_resource0_delta": 1.0,
+            "feedback_modulation": 0.0,
+            "updated_edges": 0
+          },
+          {
+            "tick": 37,
+            "context": "context-b",
+            "requested": false,
+            "request_token": 0.4125000238418579,
+            "objective_resource0_delta": 0.0,
+            "feedback_modulation": 1.0,
+            "updated_edges": 0
+          },
+          {
+            "tick": 38,
+            "context": "context-a",
+            "requested": true,
+            "request_token": 2.0,
+            "objective_resource0_delta": 1.0,
+            "feedback_modulation": 0.0,
+            "updated_edges": 0
+          },
+          {
+            "tick": 39,
+            "context": "context-b",
+            "requested": false,
+            "request_token": 0.4125000238418579,
+            "objective_resource0_delta": 0.0,
+            "feedback_modulation": 1.0,
+            "updated_edges": 0
+          },
+          {
+            "tick": 40,
+            "context": "context-b",
+            "requested": false,
+            "request_token": 0.4125000238418579,
+            "objective_resource0_delta": 0.0,
+            "feedback_modulation": 0.0,
+            "updated_edges": 0
+          },
+          {
+            "tick": 41,
+            "context": "context-a",
+            "requested": true,
+            "request_token": 2.0,
+            "objective_resource0_delta": 1.0,
+            "feedback_modulation": 0.0,
+            "updated_edges": 0
+          },
+          {
+            "tick": 42,
+            "context": "context-b",
+            "requested": false,
+            "request_token": 0.4125000238418579,
+            "objective_resource0_delta": 0.0,
+            "feedback_modulation": 1.0,
+            "updated_edges": 0
+          },
+          {
+            "tick": 43,
+            "context": "context-a",
+            "requested": true,
+            "request_token": 2.0,
+            "objective_resource0_delta": 1.0,
+            "feedback_modulation": 0.0,
+            "updated_edges": 0
+          },
+          {
+            "tick": 44,
+            "context": "context-a",
+            "requested": true,
+            "request_token": 2.0,
+            "objective_resource0_delta": 1.0,
+            "feedback_modulation": 1.0,
+            "updated_edges": 0
+          },
+          {
+            "tick": 45,
+            "context": "context-b",
+            "requested": false,
+            "request_token": 0.4125000238418579,
+            "objective_resource0_delta": 0.0,
+            "feedback_modulation": 1.0,
+            "updated_edges": 0
+          },
+          {
+            "tick": 46,
+            "context": "context-a",
+            "requested": true,
+            "request_token": 2.0,
+            "objective_resource0_delta": 1.0,
+            "feedback_modulation": 0.0,
+            "updated_edges": 0
+          },
+          {
+            "tick": 47,
+            "context": "context-b",
+            "requested": false,
+            "request_token": 0.4125000238418579,
+            "objective_resource0_delta": 0.0,
+            "feedback_modulation": 1.0,
+            "updated_edges": 0
+          },
+          {
+            "tick": 48,
+            "context": "context-a",
+            "requested": true,
+            "request_token": 2.0,
+            "objective_resource0_delta": 1.0,
+            "feedback_modulation": 0.0,
+            "updated_edges": 0
+          },
+          {
+            "tick": 49,
+            "context": "context-b",
+            "requested": false,
+            "request_token": 0.4125000238418579,
+            "objective_resource0_delta": 0.0,
+            "feedback_modulation": 1.0,
+            "updated_edges": 0
+          },
+          {
+            "tick": 50,
+            "context": "context-b",
+            "requested": false,
+            "request_token": 0.4125000238418579,
+            "objective_resource0_delta": 0.0,
+            "feedback_modulation": 0.0,
+            "updated_edges": 0
+          },
+          {
+            "tick": 51,
+            "context": "context-a",
+            "requested": true,
+            "request_token": 2.0,
+            "objective_resource0_delta": 1.0,
+            "feedback_modulation": 0.0,
+            "updated_edges": 0
+          },
+          {
+            "tick": 52,
+            "context": "context-a",
+            "requested": true,
+            "request_token": 2.0,
+            "objective_resource0_delta": 1.0,
+            "feedback_modulation": 1.0,
+            "updated_edges": 0
+          },
+          {
+            "tick": 53,
+            "context": "context-b",
+            "requested": false,
+            "request_token": 0.4125000238418579,
+            "objective_resource0_delta": 0.0,
+            "feedback_modulation": 1.0,
+            "updated_edges": 0
+          },
+          {
+            "tick": 54,
+            "context": "context-a",
+            "requested": true,
+            "request_token": 2.0,
+            "objective_resource0_delta": 1.0,
+            "feedback_modulation": 0.0,
+            "updated_edges": 0
+          },
+          {
+            "tick": 55,
+            "context": "context-b",
+            "requested": false,
+            "request_token": 0.4125000238418579,
+            "objective_resource0_delta": 0.0,
+            "feedback_modulation": 1.0,
+            "updated_edges": 0
+          },
+          {
+            "tick": 56,
+            "context": "context-a",
+            "requested": true,
+            "request_token": 2.0,
+            "objective_resource0_delta": 1.0,
+            "feedback_modulation": 0.0,
+            "updated_edges": 0
+          },
+          {
+            "tick": 57,
+            "context": "context-b",
+            "requested": false,
+            "request_token": 0.4125000238418579,
+            "objective_resource0_delta": 0.0,
+            "feedback_modulation": 1.0,
+            "updated_edges": 0
+          },
+          {
+            "tick": 58,
+            "context": "context-a",
+            "requested": true,
+            "request_token": 2.0,
+            "objective_resource0_delta": 1.0,
+            "feedback_modulation": 0.0,
+            "updated_edges": 0
+          },
+          {
+            "tick": 59,
+            "context": "context-b",
+            "requested": false,
+            "request_token": 0.4125000238418579,
+            "objective_resource0_delta": 0.0,
+            "feedback_modulation": 1.0,
+            "updated_edges": 0
+          },
+          {
+            "tick": 60,
+            "context": "context-a",
+            "requested": true,
+            "request_token": 2.0,
+            "objective_resource0_delta": 1.0,
+            "feedback_modulation": 0.0,
+            "updated_edges": 0
+          },
+          {
+            "tick": 61,
+            "context": "context-b",
+            "requested": false,
+            "request_token": 0.4125000238418579,
+            "objective_resource0_delta": 0.0,
+            "feedback_modulation": 1.0,
+            "updated_edges": 0
+          },
+          {
+            "tick": 62,
+            "context": "context-a",
+            "requested": true,
+            "request_token": 2.0,
+            "objective_resource0_delta": 1.0,
+            "feedback_modulation": 0.0,
+            "updated_edges": 0
+          },
+          {
+            "tick": 63,
+            "context": "context-b",
+            "requested": false,
+            "request_token": 0.4125000238418579,
+            "objective_resource0_delta": 0.0,
+            "feedback_modulation": 1.0,
+            "updated_edges": 0
+          }
+        ],
+        "final_window": {
+          "context-a": {
+            "count": 4,
+            "request_count": 4
+          },
+          "context-b": {
+            "count": 4,
+            "request_count": 0
+          }
+        },
+        "learned_request_edge_delta": [
+          1.399999976158142,
+          -0.1875
+        ],
+        "all_edge_learned_delta": [
+          1.399999976158142,
+          -0.1875,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "all_node_learned_delta": [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "flush_feedback_modulation": 0.0,
+        "flush_updated_edges": 0,
+        "probes": {
+          "context-a": {
+            "requested": true,
+            "request_token": 2.0
+          },
+          "context-b": {
+            "requested": false,
+            "request_token": 0.4125000238418579
+          }
+        }
+      },
+      "eligibility-cut": {
+        "recoding": "benefit-a",
+        "arm": "eligibility-cut",
+        "context_order": [
+          "context-a",
+          "context-b",
+          "context-b",
+          "context-a",
+          "context-b",
+          "context-a",
+          "context-b",
+          "context-a",
+          "context-a",
+          "context-b",
+          "context-a",
+          "context-b",
+          "context-b",
+          "context-a",
+          "context-b",
+          "context-a",
+          "context-a",
+          "context-b",
+          "context-a",
+          "context-b",
+          "context-a",
+          "context-b",
+          "context-b",
+          "context-a",
+          "context-b",
+          "context-a",
+          "context-a",
+          "context-b",
+          "context-a",
+          "context-b",
+          "context-a",
+          "context-b",
+          "context-b",
+          "context-a",
+          "context-a",
+          "context-b",
+          "context-a",
+          "context-b",
+          "context-a",
+          "context-b",
+          "context-b",
+          "context-a",
+          "context-b",
+          "context-a",
+          "context-a",
+          "context-b",
+          "context-a",
+          "context-b",
+          "context-a",
+          "context-b",
+          "context-b",
+          "context-a",
+          "context-a",
+          "context-b",
+          "context-a",
+          "context-b",
+          "context-a",
+          "context-b",
+          "context-a",
+          "context-b",
+          "context-a",
+          "context-b",
+          "context-a",
+          "context-b"
+        ],
+        "history": [
+          {
+            "tick": 0,
+            "context": "context-a",
+            "requested": true,
+            "request_token": 0.6000000238418579,
+            "objective_resource0_delta": 1.0,
+            "feedback_modulation": 0.0,
+            "updated_edges": 0
+          },
+          {
+            "tick": 1,
+            "context": "context-b",
+            "requested": true,
+            "request_token": 0.6000000238418579,
+            "objective_resource0_delta": -1.0,
+            "feedback_modulation": 1.0,
+            "updated_edges": 0
+          },
+          {
+            "tick": 2,
+            "context": "context-b",
+            "requested": true,
+            "request_token": 0.6000000238418579,
+            "objective_resource0_delta": -1.0,
+            "feedback_modulation": -1.0,
+            "updated_edges": 0
+          },
+          {
+            "tick": 3,
+            "context": "context-a",
+            "requested": true,
+            "request_token": 0.6000000238418579,
+            "objective_resource0_delta": 1.0,
+            "feedback_modulation": -1.0,
+            "updated_edges": 0
+          },
+          {
+            "tick": 4,
+            "context": "context-b",
+            "requested": true,
+            "request_token": 0.6000000238418579,
+            "objective_resource0_delta": -1.0,
+            "feedback_modulation": 1.0,
+            "updated_edges": 0
+          },
+          {
+            "tick": 5,
+            "context": "context-a",
+            "requested": true,
+            "request_token": 0.6000000238418579,
+            "objective_resource0_delta": 1.0,
+            "feedback_modulation": -1.0,
+            "updated_edges": 0
+          },
+          {
+            "tick": 6,
+            "context": "context-b",
+            "requested": true,
+            "request_token": 0.6000000238418579,
+            "objective_resource0_delta": -1.0,
+            "feedback_modulation": 1.0,
+            "updated_edges": 0
+          },
+          {
+            "tick": 7,
+            "context": "context-a",
+            "requested": true,
+            "request_token": 0.6000000238418579,
+            "objective_resource0_delta": 1.0,
+            "feedback_modulation": -1.0,
+            "updated_edges": 0
+          },
+          {
+            "tick": 8,
+            "context": "context-a",
+            "requested": true,
+            "request_token": 0.6000000238418579,
+            "objective_resource0_delta": 1.0,
+            "feedback_modulation": 1.0,
+            "updated_edges": 0
+          },
+          {
+            "tick": 9,
+            "context": "context-b",
+            "requested": true,
+            "request_token": 0.6000000238418579,
+            "objective_resource0_delta": -1.0,
+            "feedback_modulation": 1.0,
+            "updated_edges": 0
+          },
+          {
+            "tick": 10,
+            "context": "context-a",
+            "requested": true,
+            "request_token": 0.6000000238418579,
+            "objective_resource0_delta": 1.0,
+            "feedback_modulation": -1.0,
+            "updated_edges": 0
+          },
+          {
+            "tick": 11,
+            "context": "context-b",
+            "requested": true,
+            "request_token": 0.6000000238418579,
+            "objective_resource0_delta": -1.0,
+            "feedback_modulation": 1.0,
+            "updated_edges": 0
+          },
+          {
+            "tick": 12,
+            "context": "context-b",
+            "requested": true,
+            "request_token": 0.6000000238418579,
+            "objective_resource0_delta": -1.0,
+            "feedback_modulation": -1.0,
+            "updated_edges": 0
+          },
+          {
+            "tick": 13,
+            "context": "context-a",
+            "requested": true,
+            "request_token": 0.6000000238418579,
+            "objective_resource0_delta": 1.0,
+            "feedback_modulation": -1.0,
+            "updated_edges": 0
+          },
+          {
+            "tick": 14,
+            "context": "context-b",
+            "requested": true,
+            "request_token": 0.6000000238418579,
+            "objective_resource0_delta": -1.0,
+            "feedback_modulation": 1.0,
+            "updated_edges": 0
+          },
+          {
+            "tick": 15,
+            "context": "context-a",
+            "requested": true,
+            "request_token": 0.6000000238418579,
+            "objective_resource0_delta": 1.0,
+            "feedback_modulation": -1.0,
+            "updated_edges": 0
+          },
+          {
+            "tick": 16,
+            "context": "context-a",
+            "requested": true,
+            "request_token": 0.6000000238418579,
+            "objective_resource0_delta": 1.0,
+            "feedback_modulation": 1.0,
+            "updated_edges": 0
+          },
+          {
+            "tick": 17,
+            "context": "context-b",
+            "requested": true,
+            "request_token": 0.6000000238418579,
+            "objective_resource0_delta": -1.0,
+            "feedback_modulation": 1.0,
+            "updated_edges": 0
+          },
+          {
+            "tick": 18,
+            "context": "context-a",
+            "requested": true,
+            "request_token": 0.6000000238418579,
+            "objective_resource0_delta": 1.0,
+            "feedback_modulation": -1.0,
+            "updated_edges": 0
+          },
+          {
+            "tick": 19,
+            "context": "context-b",
+            "requested": true,
+            "request_token": 0.6000000238418579,
+            "objective_resource0_delta": -1.0,
+            "feedback_modulation": 1.0,
+            "updated_edges": 0
+          },
+          {
+            "tick": 20,
+            "context": "context-a",
+            "requested": true,
+            "request_token": 0.6000000238418579,
+            "objective_resource0_delta": 1.0,
+            "feedback_modulation": -1.0,
+            "updated_edges": 0
+          },
+          {
+            "tick": 21,
+            "context": "context-b",
+            "requested": true,
+            "request_token": 0.6000000238418579,
+            "objective_resource0_delta": -1.0,
+            "feedback_modulation": 1.0,
+            "updated_edges": 0
+          },
+          {
+            "tick": 22,
+            "context": "context-b",
+            "requested": true,
+            "request_token": 0.6000000238418579,
+            "objective_resource0_delta": -1.0,
+            "feedback_modulation": -1.0,
+            "updated_edges": 0
+          },
+          {
+            "tick": 23,
+            "context": "context-a",
+            "requested": true,
+            "request_token": 0.6000000238418579,
+            "objective_resource0_delta": 1.0,
+            "feedback_modulation": -1.0,
+            "updated_edges": 0
+          },
+          {
+            "tick": 24,
+            "context": "context-b",
+            "requested": true,
+            "request_token": 0.6000000238418579,
+            "objective_resource0_delta": -1.0,
+            "feedback_modulation": 1.0,
+            "updated_edges": 0
+          },
+          {
+            "tick": 25,
+            "context": "context-a",
+            "requested": true,
+            "request_token": 0.6000000238418579,
+            "objective_resource0_delta": 1.0,
+            "feedback_modulation": -1.0,
+            "updated_edges": 0
+          },
+          {
+            "tick": 26,
+            "context": "context-a",
+            "requested": true,
+            "request_token": 0.6000000238418579,
+            "objective_resource0_delta": 1.0,
+            "feedback_modulation": 1.0,
+            "updated_edges": 0
+          },
+          {
+            "tick": 27,
+            "context": "context-b",
+            "requested": true,
+            "request_token": 0.6000000238418579,
+            "objective_resource0_delta": -1.0,
+            "feedback_modulation": 1.0,
+            "updated_edges": 0
+          },
+          {
+            "tick": 28,
+            "context": "context-a",
+            "requested": true,
+            "request_token": 0.6000000238418579,
+            "objective_resource0_delta": 1.0,
+            "feedback_modulation": -1.0,
+            "updated_edges": 0
+          },
+          {
+            "tick": 29,
+            "context": "context-b",
+            "requested": true,
+            "request_token": 0.6000000238418579,
+            "objective_resource0_delta": -1.0,
+            "feedback_modulation": 1.0,
+            "updated_edges": 0
+          },
+          {
+            "tick": 30,
+            "context": "context-a",
+            "requested": true,
+            "request_token": 0.6000000238418579,
+            "objective_resource0_delta": 1.0,
+            "feedback_modulation": -1.0,
+            "updated_edges": 0
+          },
+          {
+            "tick": 31,
+            "context": "context-b",
+            "requested": true,
+            "request_token": 0.6000000238418579,
+            "objective_resource0_delta": -1.0,
+            "feedback_modulation": 1.0,
+            "updated_edges": 0
+          },
+          {
+            "tick": 32,
+            "context": "context-b",
+            "requested": true,
+            "request_token": 0.6000000238418579,
+            "objective_resource0_delta": -1.0,
+            "feedback_modulation": -1.0,
+            "updated_edges": 0
+          },
+          {
+            "tick": 33,
+            "context": "context-a",
+            "requested": true,
+            "request_token": 0.6000000238418579,
+            "objective_resource0_delta": 1.0,
+            "feedback_modulation": -1.0,
+            "updated_edges": 0
+          },
+          {
+            "tick": 34,
+            "context": "context-a",
+            "requested": true,
+            "request_token": 0.6000000238418579,
+            "objective_resource0_delta": 1.0,
+            "feedback_modulation": 1.0,
+            "updated_edges": 0
+          },
+          {
+            "tick": 35,
+            "context": "context-b",
+            "requested": true,
+            "request_token": 0.6000000238418579,
+            "objective_resource0_delta": -1.0,
+            "feedback_modulation": 1.0,
+            "updated_edges": 0
+          },
+          {
+            "tick": 36,
+            "context": "context-a",
+            "requested": true,
+            "request_token": 0.6000000238418579,
+            "objective_resource0_delta": 1.0,
+            "feedback_modulation": -1.0,
+            "updated_edges": 0
+          },
+          {
+            "tick": 37,
+            "context": "context-b",
+            "requested": true,
+            "request_token": 0.6000000238418579,
+            "objective_resource0_delta": -1.0,
+            "feedback_modulation": 1.0,
+            "updated_edges": 0
+          },
+          {
+            "tick": 38,
+            "context": "context-a",
+            "requested": true,
+            "request_token": 0.6000000238418579,
+            "objective_resource0_delta": 1.0,
+            "feedback_modulation": -1.0,
+            "updated_edges": 0
+          },
+          {
+            "tick": 39,
+            "context": "context-b",
+            "requested": true,
+            "request_token": 0.6000000238418579,
+            "objective_resource0_delta": -1.0,
+            "feedback_modulation": 1.0,
+            "updated_edges": 0
+          },
+          {
+            "tick": 40,
+            "context": "context-b",
+            "requested": true,
+            "request_token": 0.6000000238418579,
+            "objective_resource0_delta": -1.0,
+            "feedback_modulation": -1.0,
+            "updated_edges": 0
+          },
+          {
+            "tick": 41,
+            "context": "context-a",
+            "requested": true,
+            "request_token": 0.6000000238418579,
+            "objective_resource0_delta": 1.0,
+            "feedback_modulation": -1.0,
+            "updated_edges": 0
+          },
+          {
+            "tick": 42,
+            "context": "context-b",
+            "requested": true,
+            "request_token": 0.6000000238418579,
+            "objective_resource0_delta": -1.0,
+            "feedback_modulation": 1.0,
+            "updated_edges": 0
+          },
+          {
+            "tick": 43,
+            "context": "context-a",
+            "requested": true,
+            "request_token": 0.6000000238418579,
+            "objective_resource0_delta": 1.0,
+            "feedback_modulation": -1.0,
+            "updated_edges": 0
+          },
+          {
+            "tick": 44,
+            "context": "context-a",
+            "requested": true,
+            "request_token": 0.6000000238418579,
+            "objective_resource0_delta": 1.0,
+            "feedback_modulation": 1.0,
+            "updated_edges": 0
+          },
+          {
+            "tick": 45,
+            "context": "context-b",
+            "requested": true,
+            "request_token": 0.6000000238418579,
+            "objective_resource0_delta": -1.0,
+            "feedback_modulation": 1.0,
+            "updated_edges": 0
+          },
+          {
+            "tick": 46,
+            "context": "context-a",
+            "requested": true,
+            "request_token": 0.6000000238418579,
+            "objective_resource0_delta": 1.0,
+            "feedback_modulation": -1.0,
+            "updated_edges": 0
+          },
+          {
+            "tick": 47,
+            "context": "context-b",
+            "requested": true,
+            "request_token": 0.6000000238418579,
+            "objective_resource0_delta": -1.0,
+            "feedback_modulation": 1.0,
+            "updated_edges": 0
+          },
+          {
+            "tick": 48,
+            "context": "context-a",
+            "requested": true,
+            "request_token": 0.6000000238418579,
+            "objective_resource0_delta": 1.0,
+            "feedback_modulation": -1.0,
+            "updated_edges": 0
+          },
+          {
+            "tick": 49,
+            "context": "context-b",
+            "requested": true,
+            "request_token": 0.6000000238418579,
+            "objective_resource0_delta": -1.0,
+            "feedback_modulation": 1.0,
+            "updated_edges": 0
+          },
+          {
+            "tick": 50,
+            "context": "context-b",
+            "requested": true,
+            "request_token": 0.6000000238418579,
+            "objective_resource0_delta": -1.0,
+            "feedback_modulation": -1.0,
+            "updated_edges": 0
+          },
+          {
+            "tick": 51,
+            "context": "context-a",
+            "requested": true,
+            "request_token": 0.6000000238418579,
+            "objective_resource0_delta": 1.0,
+            "feedback_modulation": -1.0,
+            "updated_edges": 0
+          },
+          {
+            "tick": 52,
+            "context": "context-a",
+            "requested": true,
+            "request_token": 0.6000000238418579,
+            "objective_resource0_delta": 1.0,
+            "feedback_modulation": 1.0,
+            "updated_edges": 0
+          },
+          {
+            "tick": 53,
+            "context": "context-b",
+            "requested": true,
+            "request_token": 0.6000000238418579,
+            "objective_resource0_delta": -1.0,
+            "feedback_modulation": 1.0,
+            "updated_edges": 0
+          },
+          {
+            "tick": 54,
+            "context": "context-a",
+            "requested": true,
+            "request_token": 0.6000000238418579,
+            "objective_resource0_delta": 1.0,
+            "feedback_modulation": -1.0,
+            "updated_edges": 0
+          },
+          {
+            "tick": 55,
+            "context": "context-b",
+            "requested": true,
+            "request_token": 0.6000000238418579,
+            "objective_resource0_delta": -1.0,
+            "feedback_modulation": 1.0,
+            "updated_edges": 0
+          },
+          {
+            "tick": 56,
+            "context": "context-a",
+            "requested": true,
+            "request_token": 0.6000000238418579,
+            "objective_resource0_delta": 1.0,
+            "feedback_modulation": -1.0,
+            "updated_edges": 0
+          },
+          {
+            "tick": 57,
+            "context": "context-b",
+            "requested": true,
+            "request_token": 0.6000000238418579,
+            "objective_resource0_delta": -1.0,
+            "feedback_modulation": 1.0,
+            "updated_edges": 0
+          },
+          {
+            "tick": 58,
+            "context": "context-a",
+            "requested": true,
+            "request_token": 0.6000000238418579,
+            "objective_resource0_delta": 1.0,
+            "feedback_modulation": -1.0,
+            "updated_edges": 0
+          },
+          {
+            "tick": 59,
+            "context": "context-b",
+            "requested": true,
+            "request_token": 0.6000000238418579,
+            "objective_resource0_delta": -1.0,
+            "feedback_modulation": 1.0,
+            "updated_edges": 0
+          },
+          {
+            "tick": 60,
+            "context": "context-a",
+            "requested": true,
+            "request_token": 0.6000000238418579,
+            "objective_resource0_delta": 1.0,
+            "feedback_modulation": -1.0,
+            "updated_edges": 0
+          },
+          {
+            "tick": 61,
+            "context": "context-b",
+            "requested": true,
+            "request_token": 0.6000000238418579,
+            "objective_resource0_delta": -1.0,
+            "feedback_modulation": 1.0,
+            "updated_edges": 0
+          },
+          {
+            "tick": 62,
+            "context": "context-a",
+            "requested": true,
+            "request_token": 0.6000000238418579,
+            "objective_resource0_delta": 1.0,
+            "feedback_modulation": -1.0,
+            "updated_edges": 0
+          },
+          {
+            "tick": 63,
+            "context": "context-b",
+            "requested": true,
+            "request_token": 0.6000000238418579,
+            "objective_resource0_delta": -1.0,
+            "feedback_modulation": 1.0,
+            "updated_edges": 0
+          }
+        ],
+        "final_window": {
+          "context-a": {
+            "count": 4,
+            "request_count": 4
+          },
+          "context-b": {
+            "count": 4,
+            "request_count": 4
+          }
+        },
+        "learned_request_edge_delta": [
+          0.0,
+          0.0
+        ],
+        "all_edge_learned_delta": [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "all_node_learned_delta": [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "flush_feedback_modulation": -1.0,
+        "flush_updated_edges": 0,
+        "probes": {
+          "context-a": {
+            "requested": true,
+            "request_token": 0.6000000238418579
+          },
+          "context-b": {
+            "requested": true,
+            "request_token": 0.6000000238418579
+          }
+        }
+      },
+      "consequence-zero": {
+        "recoding": "benefit-a",
+        "arm": "consequence-zero",
+        "context_order": [
+          "context-a",
+          "context-b",
+          "context-b",
+          "context-a",
+          "context-b",
+          "context-a",
+          "context-b",
+          "context-a",
+          "context-a",
+          "context-b",
+          "context-a",
+          "context-b",
+          "context-b",
+          "context-a",
+          "context-b",
+          "context-a",
+          "context-a",
+          "context-b",
+          "context-a",
+          "context-b",
+          "context-a",
+          "context-b",
+          "context-b",
+          "context-a",
+          "context-b",
+          "context-a",
+          "context-a",
+          "context-b",
+          "context-a",
+          "context-b",
+          "context-a",
+          "context-b",
+          "context-b",
+          "context-a",
+          "context-a",
+          "context-b",
+          "context-a",
+          "context-b",
+          "context-a",
+          "context-b",
+          "context-b",
+          "context-a",
+          "context-b",
+          "context-a",
+          "context-a",
+          "context-b",
+          "context-a",
+          "context-b",
+          "context-a",
+          "context-b",
+          "context-b",
+          "context-a",
+          "context-a",
+          "context-b",
+          "context-a",
+          "context-b",
+          "context-a",
+          "context-b",
+          "context-a",
+          "context-b",
+          "context-a",
+          "context-b",
+          "context-a",
+          "context-b"
+        ],
+        "history": [
+          {
+            "tick": 0,
+            "context": "context-a",
+            "requested": true,
+            "request_token": 0.6000000238418579,
+            "objective_resource0_delta": 0.0,
+            "feedback_modulation": 0.0,
+            "updated_edges": 0
+          },
+          {
+            "tick": 1,
+            "context": "context-b",
+            "requested": true,
+            "request_token": 0.6000000238418579,
+            "objective_resource0_delta": 0.0,
+            "feedback_modulation": 0.0,
+            "updated_edges": 0
+          },
+          {
+            "tick": 2,
+            "context": "context-b",
+            "requested": true,
+            "request_token": 0.6000000238418579,
+            "objective_resource0_delta": 0.0,
+            "feedback_modulation": 0.0,
+            "updated_edges": 0
+          },
+          {
+            "tick": 3,
+            "context": "context-a",
+            "requested": true,
+            "request_token": 0.6000000238418579,
+            "objective_resource0_delta": 0.0,
+            "feedback_modulation": 0.0,
+            "updated_edges": 0
+          },
+          {
+            "tick": 4,
+            "context": "context-b",
+            "requested": true,
+            "request_token": 0.6000000238418579,
+            "objective_resource0_delta": 0.0,
+            "feedback_modulation": 0.0,
+            "updated_edges": 0
+          },
+          {
+            "tick": 5,
+            "context": "context-a",
+            "requested": true,
+            "request_token": 0.6000000238418579,
+            "objective_resource0_delta": 0.0,
+            "feedback_modulation": 0.0,
+            "updated_edges": 0
+          },
+          {
+            "tick": 6,
+            "context": "context-b",
+            "requested": true,
+            "request_token": 0.6000000238418579,
+            "objective_resource0_delta": 0.0,
+            "feedback_modulation": 0.0,
+            "updated_edges": 0
+          },
+          {
+            "tick": 7,
+            "context": "context-a",
+            "requested": true,
+            "request_token": 0.6000000238418579,
+            "objective_resource0_delta": 0.0,
+            "feedback_modulation": 0.0,
+            "updated_edges": 0
+          },
+          {
+            "tick": 8,
+            "context": "context-a",
+            "requested": true,
+            "request_token": 0.6000000238418579,
+            "objective_resource0_delta": 0.0,
+            "feedback_modulation": 0.0,
+            "updated_edges": 0
+          },
+          {
+            "tick": 9,
+            "context": "context-b",
+            "requested": true,
+            "request_token": 0.6000000238418579,
+            "objective_resource0_delta": 0.0,
+            "feedback_modulation": 0.0,
+            "updated_edges": 0
+          },
+          {
+            "tick": 10,
+            "context": "context-a",
+            "requested": true,
+            "request_token": 0.6000000238418579,
+            "objective_resource0_delta": 0.0,
+            "feedback_modulation": 0.0,
+            "updated_edges": 0
+          },
+          {
+            "tick": 11,
+            "context": "context-b",
+            "requested": true,
+            "request_token": 0.6000000238418579,
+            "objective_resource0_delta": 0.0,
+            "feedback_modulation": 0.0,
+            "updated_edges": 0
+          },
+          {
+            "tick": 12,
+            "context": "context-b",
+            "requested": true,
+            "request_token": 0.6000000238418579,
+            "objective_resource0_delta": 0.0,
+            "feedback_modulation": 0.0,
+            "updated_edges": 0
+          },
+          {
+            "tick": 13,
+            "context": "context-a",
+            "requested": true,
+            "request_token": 0.6000000238418579,
+            "objective_resource0_delta": 0.0,
+            "feedback_modulation": 0.0,
+            "updated_edges": 0
+          },
+          {
+            "tick": 14,
+            "context": "context-b",
+            "requested": true,
+            "request_token": 0.6000000238418579,
+            "objective_resource0_delta": 0.0,
+            "feedback_modulation": 0.0,
+            "updated_edges": 0
+          },
+          {
+            "tick": 15,
+            "context": "context-a",
+            "requested": true,
+            "request_token": 0.6000000238418579,
+            "objective_resource0_delta": 0.0,
+            "feedback_modulation": 0.0,
+            "updated_edges": 0
+          },
+          {
+            "tick": 16,
+            "context": "context-a",
+            "requested": true,
+            "request_token": 0.6000000238418579,
+            "objective_resource0_delta": 0.0,
+            "feedback_modulation": 0.0,
+            "updated_edges": 0
+          },
+          {
+            "tick": 17,
+            "context": "context-b",
+            "requested": true,
+            "request_token": 0.6000000238418579,
+            "objective_resource0_delta": 0.0,
+            "feedback_modulation": 0.0,
+            "updated_edges": 0
+          },
+          {
+            "tick": 18,
+            "context": "context-a",
+            "requested": true,
+            "request_token": 0.6000000238418579,
+            "objective_resource0_delta": 0.0,
+            "feedback_modulation": 0.0,
+            "updated_edges": 0
+          },
+          {
+            "tick": 19,
+            "context": "context-b",
+            "requested": true,
+            "request_token": 0.6000000238418579,
+            "objective_resource0_delta": 0.0,
+            "feedback_modulation": 0.0,
+            "updated_edges": 0
+          },
+          {
+            "tick": 20,
+            "context": "context-a",
+            "requested": true,
+            "request_token": 0.6000000238418579,
+            "objective_resource0_delta": 0.0,
+            "feedback_modulation": 0.0,
+            "updated_edges": 0
+          },
+          {
+            "tick": 21,
+            "context": "context-b",
+            "requested": true,
+            "request_token": 0.6000000238418579,
+            "objective_resource0_delta": 0.0,
+            "feedback_modulation": 0.0,
+            "updated_edges": 0
+          },
+          {
+            "tick": 22,
+            "context": "context-b",
+            "requested": true,
+            "request_token": 0.6000000238418579,
+            "objective_resource0_delta": 0.0,
+            "feedback_modulation": 0.0,
+            "updated_edges": 0
+          },
+          {
+            "tick": 23,
+            "context": "context-a",
+            "requested": true,
+            "request_token": 0.6000000238418579,
+            "objective_resource0_delta": 0.0,
+            "feedback_modulation": 0.0,
+            "updated_edges": 0
+          },
+          {
+            "tick": 24,
+            "context": "context-b",
+            "requested": true,
+            "request_token": 0.6000000238418579,
+            "objective_resource0_delta": 0.0,
+            "feedback_modulation": 0.0,
+            "updated_edges": 0
+          },
+          {
+            "tick": 25,
+            "context": "context-a",
+            "requested": true,
+            "request_token": 0.6000000238418579,
+            "objective_resource0_delta": 0.0,
+            "feedback_modulation": 0.0,
+            "updated_edges": 0
+          },
+          {
+            "tick": 26,
+            "context": "context-a",
+            "requested": true,
+            "request_token": 0.6000000238418579,
+            "objective_resource0_delta": 0.0,
+            "feedback_modulation": 0.0,
+            "updated_edges": 0
+          },
+          {
+            "tick": 27,
+            "context": "context-b",
+            "requested": true,
+            "request_token": 0.6000000238418579,
+            "objective_resource0_delta": 0.0,
+            "feedback_modulation": 0.0,
+            "updated_edges": 0
+          },
+          {
+            "tick": 28,
+            "context": "context-a",
+            "requested": true,
+            "request_token": 0.6000000238418579,
+            "objective_resource0_delta": 0.0,
+            "feedback_modulation": 0.0,
+            "updated_edges": 0
+          },
+          {
+            "tick": 29,
+            "context": "context-b",
+            "requested": true,
+            "request_token": 0.6000000238418579,
+            "objective_resource0_delta": 0.0,
+            "feedback_modulation": 0.0,
+            "updated_edges": 0
+          },
+          {
+            "tick": 30,
+            "context": "context-a",
+            "requested": true,
+            "request_token": 0.6000000238418579,
+            "objective_resource0_delta": 0.0,
+            "feedback_modulation": 0.0,
+            "updated_edges": 0
+          },
+          {
+            "tick": 31,
+            "context": "context-b",
+            "requested": true,
+            "request_token": 0.6000000238418579,
+            "objective_resource0_delta": 0.0,
+            "feedback_modulation": 0.0,
+            "updated_edges": 0
+          },
+          {
+            "tick": 32,
+            "context": "context-b",
+            "requested": true,
+            "request_token": 0.6000000238418579,
+            "objective_resource0_delta": 0.0,
+            "feedback_modulation": 0.0,
+            "updated_edges": 0
+          },
+          {
+            "tick": 33,
+            "context": "context-a",
+            "requested": true,
+            "request_token": 0.6000000238418579,
+            "objective_resource0_delta": 0.0,
+            "feedback_modulation": 0.0,
+            "updated_edges": 0
+          },
+          {
+            "tick": 34,
+            "context": "context-a",
+            "requested": true,
+            "request_token": 0.6000000238418579,
+            "objective_resource0_delta": 0.0,
+            "feedback_modulation": 0.0,
+            "updated_edges": 0
+          },
+          {
+            "tick": 35,
+            "context": "context-b",
+            "requested": true,
+            "request_token": 0.6000000238418579,
+            "objective_resource0_delta": 0.0,
+            "feedback_modulation": 0.0,
+            "updated_edges": 0
+          },
+          {
+            "tick": 36,
+            "context": "context-a",
+            "requested": true,
+            "request_token": 0.6000000238418579,
+            "objective_resource0_delta": 0.0,
+            "feedback_modulation": 0.0,
+            "updated_edges": 0
+          },
+          {
+            "tick": 37,
+            "context": "context-b",
+            "requested": true,
+            "request_token": 0.6000000238418579,
+            "objective_resource0_delta": 0.0,
+            "feedback_modulation": 0.0,
+            "updated_edges": 0
+          },
+          {
+            "tick": 38,
+            "context": "context-a",
+            "requested": true,
+            "request_token": 0.6000000238418579,
+            "objective_resource0_delta": 0.0,
+            "feedback_modulation": 0.0,
+            "updated_edges": 0
+          },
+          {
+            "tick": 39,
+            "context": "context-b",
+            "requested": true,
+            "request_token": 0.6000000238418579,
+            "objective_resource0_delta": 0.0,
+            "feedback_modulation": 0.0,
+            "updated_edges": 0
+          },
+          {
+            "tick": 40,
+            "context": "context-b",
+            "requested": true,
+            "request_token": 0.6000000238418579,
+            "objective_resource0_delta": 0.0,
+            "feedback_modulation": 0.0,
+            "updated_edges": 0
+          },
+          {
+            "tick": 41,
+            "context": "context-a",
+            "requested": true,
+            "request_token": 0.6000000238418579,
+            "objective_resource0_delta": 0.0,
+            "feedback_modulation": 0.0,
+            "updated_edges": 0
+          },
+          {
+            "tick": 42,
+            "context": "context-b",
+            "requested": true,
+            "request_token": 0.6000000238418579,
+            "objective_resource0_delta": 0.0,
+            "feedback_modulation": 0.0,
+            "updated_edges": 0
+          },
+          {
+            "tick": 43,
+            "context": "context-a",
+            "requested": true,
+            "request_token": 0.6000000238418579,
+            "objective_resource0_delta": 0.0,
+            "feedback_modulation": 0.0,
+            "updated_edges": 0
+          },
+          {
+            "tick": 44,
+            "context": "context-a",
+            "requested": true,
+            "request_token": 0.6000000238418579,
+            "objective_resource0_delta": 0.0,
+            "feedback_modulation": 0.0,
+            "updated_edges": 0
+          },
+          {
+            "tick": 45,
+            "context": "context-b",
+            "requested": true,
+            "request_token": 0.6000000238418579,
+            "objective_resource0_delta": 0.0,
+            "feedback_modulation": 0.0,
+            "updated_edges": 0
+          },
+          {
+            "tick": 46,
+            "context": "context-a",
+            "requested": true,
+            "request_token": 0.6000000238418579,
+            "objective_resource0_delta": 0.0,
+            "feedback_modulation": 0.0,
+            "updated_edges": 0
+          },
+          {
+            "tick": 47,
+            "context": "context-b",
+            "requested": true,
+            "request_token": 0.6000000238418579,
+            "objective_resource0_delta": 0.0,
+            "feedback_modulation": 0.0,
+            "updated_edges": 0
+          },
+          {
+            "tick": 48,
+            "context": "context-a",
+            "requested": true,
+            "request_token": 0.6000000238418579,
+            "objective_resource0_delta": 0.0,
+            "feedback_modulation": 0.0,
+            "updated_edges": 0
+          },
+          {
+            "tick": 49,
+            "context": "context-b",
+            "requested": true,
+            "request_token": 0.6000000238418579,
+            "objective_resource0_delta": 0.0,
+            "feedback_modulation": 0.0,
+            "updated_edges": 0
+          },
+          {
+            "tick": 50,
+            "context": "context-b",
+            "requested": true,
+            "request_token": 0.6000000238418579,
+            "objective_resource0_delta": 0.0,
+            "feedback_modulation": 0.0,
+            "updated_edges": 0
+          },
+          {
+            "tick": 51,
+            "context": "context-a",
+            "requested": true,
+            "request_token": 0.6000000238418579,
+            "objective_resource0_delta": 0.0,
+            "feedback_modulation": 0.0,
+            "updated_edges": 0
+          },
+          {
+            "tick": 52,
+            "context": "context-a",
+            "requested": true,
+            "request_token": 0.6000000238418579,
+            "objective_resource0_delta": 0.0,
+            "feedback_modulation": 0.0,
+            "updated_edges": 0
+          },
+          {
+            "tick": 53,
+            "context": "context-b",
+            "requested": true,
+            "request_token": 0.6000000238418579,
+            "objective_resource0_delta": 0.0,
+            "feedback_modulation": 0.0,
+            "updated_edges": 0
+          },
+          {
+            "tick": 54,
+            "context": "context-a",
+            "requested": true,
+            "request_token": 0.6000000238418579,
+            "objective_resource0_delta": 0.0,
+            "feedback_modulation": 0.0,
+            "updated_edges": 0
+          },
+          {
+            "tick": 55,
+            "context": "context-b",
+            "requested": true,
+            "request_token": 0.6000000238418579,
+            "objective_resource0_delta": 0.0,
+            "feedback_modulation": 0.0,
+            "updated_edges": 0
+          },
+          {
+            "tick": 56,
+            "context": "context-a",
+            "requested": true,
+            "request_token": 0.6000000238418579,
+            "objective_resource0_delta": 0.0,
+            "feedback_modulation": 0.0,
+            "updated_edges": 0
+          },
+          {
+            "tick": 57,
+            "context": "context-b",
+            "requested": true,
+            "request_token": 0.6000000238418579,
+            "objective_resource0_delta": 0.0,
+            "feedback_modulation": 0.0,
+            "updated_edges": 0
+          },
+          {
+            "tick": 58,
+            "context": "context-a",
+            "requested": true,
+            "request_token": 0.6000000238418579,
+            "objective_resource0_delta": 0.0,
+            "feedback_modulation": 0.0,
+            "updated_edges": 0
+          },
+          {
+            "tick": 59,
+            "context": "context-b",
+            "requested": true,
+            "request_token": 0.6000000238418579,
+            "objective_resource0_delta": 0.0,
+            "feedback_modulation": 0.0,
+            "updated_edges": 0
+          },
+          {
+            "tick": 60,
+            "context": "context-a",
+            "requested": true,
+            "request_token": 0.6000000238418579,
+            "objective_resource0_delta": 0.0,
+            "feedback_modulation": 0.0,
+            "updated_edges": 0
+          },
+          {
+            "tick": 61,
+            "context": "context-b",
+            "requested": true,
+            "request_token": 0.6000000238418579,
+            "objective_resource0_delta": 0.0,
+            "feedback_modulation": 0.0,
+            "updated_edges": 0
+          },
+          {
+            "tick": 62,
+            "context": "context-a",
+            "requested": true,
+            "request_token": 0.6000000238418579,
+            "objective_resource0_delta": 0.0,
+            "feedback_modulation": 0.0,
+            "updated_edges": 0
+          },
+          {
+            "tick": 63,
+            "context": "context-b",
+            "requested": true,
+            "request_token": 0.6000000238418579,
+            "objective_resource0_delta": 0.0,
+            "feedback_modulation": 0.0,
+            "updated_edges": 0
+          }
+        ],
+        "final_window": {
+          "context-a": {
+            "count": 4,
+            "request_count": 4
+          },
+          "context-b": {
+            "count": 4,
+            "request_count": 4
+          }
+        },
+        "learned_request_edge_delta": [
+          0.0,
+          0.0
+        ],
+        "all_edge_learned_delta": [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "all_node_learned_delta": [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "flush_feedback_modulation": 0.0,
+        "flush_updated_edges": 0,
+        "probes": {
+          "context-a": {
+            "requested": true,
+            "request_token": 0.6000000238418579
+          },
+          "context-b": {
+            "requested": true,
+            "request_token": 0.6000000238418579
+          }
+        }
+      }
+    },
+    "benefit-b": {
+      "intact": {
+        "recoding": "benefit-b",
+        "arm": "intact",
+        "context_order": [
+          "context-a",
+          "context-b",
+          "context-b",
+          "context-a",
+          "context-b",
+          "context-a",
+          "context-b",
+          "context-a",
+          "context-a",
+          "context-b",
+          "context-a",
+          "context-b",
+          "context-b",
+          "context-a",
+          "context-b",
+          "context-a",
+          "context-a",
+          "context-b",
+          "context-a",
+          "context-b",
+          "context-a",
+          "context-b",
+          "context-b",
+          "context-a",
+          "context-b",
+          "context-a",
+          "context-a",
+          "context-b",
+          "context-a",
+          "context-b",
+          "context-a",
+          "context-b",
+          "context-b",
+          "context-a",
+          "context-a",
+          "context-b",
+          "context-a",
+          "context-b",
+          "context-a",
+          "context-b",
+          "context-b",
+          "context-a",
+          "context-b",
+          "context-a",
+          "context-a",
+          "context-b",
+          "context-a",
+          "context-b",
+          "context-a",
+          "context-b",
+          "context-b",
+          "context-a",
+          "context-a",
+          "context-b",
+          "context-a",
+          "context-b",
+          "context-a",
+          "context-b",
+          "context-a",
+          "context-b",
+          "context-a",
+          "context-b",
+          "context-a",
+          "context-b"
+        ],
+        "history": [
+          {
+            "tick": 0,
+            "context": "context-a",
+            "requested": true,
+            "request_token": 0.6000000238418579,
+            "objective_resource0_delta": -1.0,
+            "feedback_modulation": 0.0,
+            "updated_edges": 0
+          },
+          {
+            "tick": 1,
+            "context": "context-b",
+            "requested": true,
+            "request_token": 0.6000000238418579,
+            "objective_resource0_delta": 1.0,
+            "feedback_modulation": -1.0,
+            "updated_edges": 1
+          },
+          {
+            "tick": 2,
+            "context": "context-b",
+            "requested": true,
+            "request_token": 0.6000000238418579,
+            "objective_resource0_delta": 1.0,
+            "feedback_modulation": 1.0,
+            "updated_edges": 1
+          },
+          {
+            "tick": 3,
+            "context": "context-a",
+            "requested": true,
+            "request_token": 0.5250000357627869,
+            "objective_resource0_delta": -1.0,
+            "feedback_modulation": 1.0,
+            "updated_edges": 1
+          },
+          {
+            "tick": 4,
+            "context": "context-b",
+            "requested": true,
+            "request_token": 0.7875000238418579,
+            "objective_resource0_delta": 1.0,
+            "feedback_modulation": -1.0,
+            "updated_edges": 1
+          },
+          {
+            "tick": 5,
+            "context": "context-a",
+            "requested": false,
+            "request_token": 0.4593750238418579,
+            "objective_resource0_delta": 0.0,
+            "feedback_modulation": 1.0,
+            "updated_edges": 1
+          },
+          {
+            "tick": 6,
+            "context": "context-b",
+            "requested": true,
+            "request_token": 0.885937511920929,
+            "objective_resource0_delta": 1.0,
+            "feedback_modulation": 0.0,
+            "updated_edges": 0
+          },
+          {
+            "tick": 7,
+            "context": "context-a",
+            "requested": false,
+            "request_token": 0.4593750238418579,
+            "objective_resource0_delta": 0.0,
+            "feedback_modulation": 1.0,
+            "updated_edges": 1
+          },
+          {
+            "tick": 8,
+            "context": "context-a",
+            "requested": false,
+            "request_token": 0.4593750238418579,
+            "objective_resource0_delta": 0.0,
+            "feedback_modulation": 0.0,
+            "updated_edges": 0
+          },
+          {
+            "tick": 9,
+            "context": "context-b",
+            "requested": true,
+            "request_token": 0.9966796636581421,
+            "objective_resource0_delta": 1.0,
+            "feedback_modulation": 0.0,
+            "updated_edges": 0
+          },
+          {
+            "tick": 10,
+            "context": "context-a",
+            "requested": false,
+            "request_token": 0.4593750238418579,
+            "objective_resource0_delta": 0.0,
+            "feedback_modulation": 1.0,
+            "updated_edges": 1
+          },
+          {
+            "tick": 11,
+            "context": "context-b",
+            "requested": true,
+            "request_token": 1.1212646961212158,
+            "objective_resource0_delta": 1.0,
+            "feedback_modulation": 0.0,
+            "updated_edges": 0
+          },
+          {
+            "tick": 12,
+            "context": "context-b",
+            "requested": true,
+            "request_token": 1.1212646961212158,
+            "objective_resource0_delta": 1.0,
+            "feedback_modulation": 1.0,
+            "updated_edges": 1
+          },
+          {
+            "tick": 13,
+            "context": "context-a",
+            "requested": false,
+            "request_token": 0.4593750238418579,
+            "objective_resource0_delta": 0.0,
+            "feedback_modulation": 1.0,
+            "updated_edges": 1
+          },
+          {
+            "tick": 14,
+            "context": "context-b",
+            "requested": true,
+            "request_token": 1.4716598987579346,
+            "objective_resource0_delta": 1.0,
+            "feedback_modulation": 0.0,
+            "updated_edges": 0
+          },
+          {
+            "tick": 15,
+            "context": "context-a",
+            "requested": false,
+            "request_token": 0.4593750238418579,
+            "objective_resource0_delta": 0.0,
+            "feedback_modulation": 1.0,
+            "updated_edges": 1
+          },
+          {
+            "tick": 16,
+            "context": "context-a",
+            "requested": false,
+            "request_token": 0.4593750238418579,
+            "objective_resource0_delta": 0.0,
+            "feedback_modulation": 0.0,
+            "updated_edges": 0
+          },
+          {
+            "tick": 17,
+            "context": "context-b",
+            "requested": true,
+            "request_token": 1.655617356300354,
+            "objective_resource0_delta": 1.0,
+            "feedback_modulation": 0.0,
+            "updated_edges": 0
+          },
+          {
+            "tick": 18,
+            "context": "context-a",
+            "requested": false,
+            "request_token": 0.4593750238418579,
+            "objective_resource0_delta": 0.0,
+            "feedback_modulation": 1.0,
+            "updated_edges": 1
+          },
+          {
+            "tick": 19,
+            "context": "context-b",
+            "requested": true,
+            "request_token": 1.8625695705413818,
+            "objective_resource0_delta": 1.0,
+            "feedback_modulation": 0.0,
+            "updated_edges": 0
+          },
+          {
+            "tick": 20,
+            "context": "context-a",
+            "requested": false,
+            "request_token": 0.4593750238418579,
+            "objective_resource0_delta": 0.0,
+            "feedback_modulation": 1.0,
+            "updated_edges": 1
+          },
+          {
+            "tick": 21,
+            "context": "context-b",
+            "requested": true,
+            "request_token": 2.0,
+            "objective_resource0_delta": 1.0,
+            "feedback_modulation": 0.0,
+            "updated_edges": 0
+          },
+          {
+            "tick": 22,
+            "context": "context-b",
+            "requested": true,
+            "request_token": 2.0,
+            "objective_resource0_delta": 1.0,
+            "feedback_modulation": 1.0,
+            "updated_edges": 0
+          },
+          {
+            "tick": 23,
+            "context": "context-a",
+            "requested": false,
+            "request_token": 0.4593750238418579,
+            "objective_resource0_delta": 0.0,
+            "feedback_modulation": 1.0,
+            "updated_edges": 0
+          },
+          {
+            "tick": 24,
+            "context": "context-b",
+            "requested": true,
+            "request_token": 2.0,
+            "objective_resource0_delta": 1.0,
+            "feedback_modulation": 0.0,
+            "updated_edges": 0
+          },
+          {
+            "tick": 25,
+            "context": "context-a",
+            "requested": false,
+            "request_token": 0.4593750238418579,
+            "objective_resource0_delta": 0.0,
+            "feedback_modulation": 1.0,
+            "updated_edges": 0
+          },
+          {
+            "tick": 26,
+            "context": "context-a",
+            "requested": false,
+            "request_token": 0.4593750238418579,
+            "objective_resource0_delta": 0.0,
+            "feedback_modulation": 0.0,
+            "updated_edges": 0
+          },
+          {
+            "tick": 27,
+            "context": "context-b",
+            "requested": true,
+            "request_token": 2.0,
+            "objective_resource0_delta": 1.0,
+            "feedback_modulation": 0.0,
+            "updated_edges": 0
+          },
+          {
+            "tick": 28,
+            "context": "context-a",
+            "requested": false,
+            "request_token": 0.4593750238418579,
+            "objective_resource0_delta": 0.0,
+            "feedback_modulation": 1.0,
+            "updated_edges": 0
+          },
+          {
+            "tick": 29,
+            "context": "context-b",
+            "requested": true,
+            "request_token": 2.0,
+            "objective_resource0_delta": 1.0,
+            "feedback_modulation": 0.0,
+            "updated_edges": 0
+          },
+          {
+            "tick": 30,
+            "context": "context-a",
+            "requested": false,
+            "request_token": 0.4593750238418579,
+            "objective_resource0_delta": 0.0,
+            "feedback_modulation": 1.0,
+            "updated_edges": 0
+          },
+          {
+            "tick": 31,
+            "context": "context-b",
+            "requested": true,
+            "request_token": 2.0,
+            "objective_resource0_delta": 1.0,
+            "feedback_modulation": 0.0,
+            "updated_edges": 0
+          },
+          {
+            "tick": 32,
+            "context": "context-b",
+            "requested": true,
+            "request_token": 2.0,
+            "objective_resource0_delta": 1.0,
+            "feedback_modulation": 1.0,
+            "updated_edges": 0
+          },
+          {
+            "tick": 33,
+            "context": "context-a",
+            "requested": false,
+            "request_token": 0.4593750238418579,
+            "objective_resource0_delta": 0.0,
+            "feedback_modulation": 1.0,
+            "updated_edges": 0
+          },
+          {
+            "tick": 34,
+            "context": "context-a",
+            "requested": false,
+            "request_token": 0.4593750238418579,
+            "objective_resource0_delta": 0.0,
+            "feedback_modulation": 0.0,
+            "updated_edges": 0
+          },
+          {
+            "tick": 35,
+            "context": "context-b",
+            "requested": true,
+            "request_token": 2.0,
+            "objective_resource0_delta": 1.0,
+            "feedback_modulation": 0.0,
+            "updated_edges": 0
+          },
+          {
+            "tick": 36,
+            "context": "context-a",
+            "requested": false,
+            "request_token": 0.4593750238418579,
+            "objective_resource0_delta": 0.0,
+            "feedback_modulation": 1.0,
+            "updated_edges": 0
+          },
+          {
+            "tick": 37,
+            "context": "context-b",
+            "requested": true,
+            "request_token": 2.0,
+            "objective_resource0_delta": 1.0,
+            "feedback_modulation": 0.0,
+            "updated_edges": 0
+          },
+          {
+            "tick": 38,
+            "context": "context-a",
+            "requested": false,
+            "request_token": 0.4593750238418579,
+            "objective_resource0_delta": 0.0,
+            "feedback_modulation": 1.0,
+            "updated_edges": 0
+          },
+          {
+            "tick": 39,
+            "context": "context-b",
+            "requested": true,
+            "request_token": 2.0,
+            "objective_resource0_delta": 1.0,
+            "feedback_modulation": 0.0,
+            "updated_edges": 0
+          },
+          {
+            "tick": 40,
+            "context": "context-b",
+            "requested": true,
+            "request_token": 2.0,
+            "objective_resource0_delta": 1.0,
+            "feedback_modulation": 1.0,
+            "updated_edges": 0
+          },
+          {
+            "tick": 41,
+            "context": "context-a",
+            "requested": false,
+            "request_token": 0.4593750238418579,
+            "objective_resource0_delta": 0.0,
+            "feedback_modulation": 1.0,
+            "updated_edges": 0
+          },
+          {
+            "tick": 42,
+            "context": "context-b",
+            "requested": true,
+            "request_token": 2.0,
+            "objective_resource0_delta": 1.0,
+            "feedback_modulation": 0.0,
+            "updated_edges": 0
+          },
+          {
+            "tick": 43,
+            "context": "context-a",
+            "requested": false,
+            "request_token": 0.4593750238418579,
+            "objective_resource0_delta": 0.0,
+            "feedback_modulation": 1.0,
+            "updated_edges": 0
+          },
+          {
+            "tick": 44,
+            "context": "context-a",
+            "requested": false,
+            "request_token": 0.4593750238418579,
+            "objective_resource0_delta": 0.0,
+            "feedback_modulation": 0.0,
+            "updated_edges": 0
+          },
+          {
+            "tick": 45,
+            "context": "context-b",
+            "requested": true,
+            "request_token": 2.0,
+            "objective_resource0_delta": 1.0,
+            "feedback_modulation": 0.0,
+            "updated_edges": 0
+          },
+          {
+            "tick": 46,
+            "context": "context-a",
+            "requested": false,
+            "request_token": 0.4593750238418579,
+            "objective_resource0_delta": 0.0,
+            "feedback_modulation": 1.0,
+            "updated_edges": 0
+          },
+          {
+            "tick": 47,
+            "context": "context-b",
+            "requested": true,
+            "request_token": 2.0,
+            "objective_resource0_delta": 1.0,
+            "feedback_modulation": 0.0,
+            "updated_edges": 0
+          },
+          {
+            "tick": 48,
+            "context": "context-a",
+            "requested": false,
+            "request_token": 0.4593750238418579,
+            "objective_resource0_delta": 0.0,
+            "feedback_modulation": 1.0,
+            "updated_edges": 0
+          },
+          {
+            "tick": 49,
+            "context": "context-b",
+            "requested": true,
+            "request_token": 2.0,
+            "objective_resource0_delta": 1.0,
+            "feedback_modulation": 0.0,
+            "updated_edges": 0
+          },
+          {
+            "tick": 50,
+            "context": "context-b",
+            "requested": true,
+            "request_token": 2.0,
+            "objective_resource0_delta": 1.0,
+            "feedback_modulation": 1.0,
+            "updated_edges": 0
+          },
+          {
+            "tick": 51,
+            "context": "context-a",
+            "requested": false,
+            "request_token": 0.4593750238418579,
+            "objective_resource0_delta": 0.0,
+            "feedback_modulation": 1.0,
+            "updated_edges": 0
+          },
+          {
+            "tick": 52,
+            "context": "context-a",
+            "requested": false,
+            "request_token": 0.4593750238418579,
+            "objective_resource0_delta": 0.0,
+            "feedback_modulation": 0.0,
+            "updated_edges": 0
+          },
+          {
+            "tick": 53,
+            "context": "context-b",
+            "requested": true,
+            "request_token": 2.0,
+            "objective_resource0_delta": 1.0,
+            "feedback_modulation": 0.0,
+            "updated_edges": 0
+          },
+          {
+            "tick": 54,
+            "context": "context-a",
+            "requested": false,
+            "request_token": 0.4593750238418579,
+            "objective_resource0_delta": 0.0,
+            "feedback_modulation": 1.0,
+            "updated_edges": 0
+          },
+          {
+            "tick": 55,
+            "context": "context-b",
+            "requested": true,
+            "request_token": 2.0,
+            "objective_resource0_delta": 1.0,
+            "feedback_modulation": 0.0,
+            "updated_edges": 0
+          },
+          {
+            "tick": 56,
+            "context": "context-a",
+            "requested": false,
+            "request_token": 0.4593750238418579,
+            "objective_resource0_delta": 0.0,
+            "feedback_modulation": 1.0,
+            "updated_edges": 0
+          },
+          {
+            "tick": 57,
+            "context": "context-b",
+            "requested": true,
+            "request_token": 2.0,
+            "objective_resource0_delta": 1.0,
+            "feedback_modulation": 0.0,
+            "updated_edges": 0
+          },
+          {
+            "tick": 58,
+            "context": "context-a",
+            "requested": false,
+            "request_token": 0.4593750238418579,
+            "objective_resource0_delta": 0.0,
+            "feedback_modulation": 1.0,
+            "updated_edges": 0
+          },
+          {
+            "tick": 59,
+            "context": "context-b",
+            "requested": true,
+            "request_token": 2.0,
+            "objective_resource0_delta": 1.0,
+            "feedback_modulation": 0.0,
+            "updated_edges": 0
+          },
+          {
+            "tick": 60,
+            "context": "context-a",
+            "requested": false,
+            "request_token": 0.4593750238418579,
+            "objective_resource0_delta": 0.0,
+            "feedback_modulation": 1.0,
+            "updated_edges": 0
+          },
+          {
+            "tick": 61,
+            "context": "context-b",
+            "requested": true,
+            "request_token": 2.0,
+            "objective_resource0_delta": 1.0,
+            "feedback_modulation": 0.0,
+            "updated_edges": 0
+          },
+          {
+            "tick": 62,
+            "context": "context-a",
+            "requested": false,
+            "request_token": 0.4593750238418579,
+            "objective_resource0_delta": 0.0,
+            "feedback_modulation": 1.0,
+            "updated_edges": 0
+          },
+          {
+            "tick": 63,
+            "context": "context-b",
+            "requested": true,
+            "request_token": 2.0,
+            "objective_resource0_delta": 1.0,
+            "feedback_modulation": 0.0,
+            "updated_edges": 0
+          }
+        ],
+        "final_window": {
+          "context-a": {
+            "count": 4,
+            "request_count": 0
+          },
+          "context-b": {
+            "count": 4,
+            "request_count": 4
+          }
+        },
+        "learned_request_edge_delta": [
+          -0.140625,
+          1.399999976158142
+        ],
+        "all_edge_learned_delta": [
+          -0.140625,
+          1.399999976158142,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "all_node_learned_delta": [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "flush_feedback_modulation": 1.0,
+        "flush_updated_edges": 0,
+        "probes": {
+          "context-a": {
+            "requested": false,
+            "request_token": 0.4593750238418579
+          },
+          "context-b": {
+            "requested": true,
+            "request_token": 2.0
+          }
+        }
+      },
+      "eligibility-cut": {
+        "recoding": "benefit-b",
+        "arm": "eligibility-cut",
+        "context_order": [
+          "context-a",
+          "context-b",
+          "context-b",
+          "context-a",
+          "context-b",
+          "context-a",
+          "context-b",
+          "context-a",
+          "context-a",
+          "context-b",
+          "context-a",
+          "context-b",
+          "context-b",
+          "context-a",
+          "context-b",
+          "context-a",
+          "context-a",
+          "context-b",
+          "context-a",
+          "context-b",
+          "context-a",
+          "context-b",
+          "context-b",
+          "context-a",
+          "context-b",
+          "context-a",
+          "context-a",
+          "context-b",
+          "context-a",
+          "context-b",
+          "context-a",
+          "context-b",
+          "context-b",
+          "context-a",
+          "context-a",
+          "context-b",
+          "context-a",
+          "context-b",
+          "context-a",
+          "context-b",
+          "context-b",
+          "context-a",
+          "context-b",
+          "context-a",
+          "context-a",
+          "context-b",
+          "context-a",
+          "context-b",
+          "context-a",
+          "context-b",
+          "context-b",
+          "context-a",
+          "context-a",
+          "context-b",
+          "context-a",
+          "context-b",
+          "context-a",
+          "context-b",
+          "context-a",
+          "context-b",
+          "context-a",
+          "context-b",
+          "context-a",
+          "context-b"
+        ],
+        "history": [
+          {
+            "tick": 0,
+            "context": "context-a",
+            "requested": true,
+            "request_token": 0.6000000238418579,
+            "objective_resource0_delta": -1.0,
+            "feedback_modulation": 0.0,
+            "updated_edges": 0
+          },
+          {
+            "tick": 1,
+            "context": "context-b",
+            "requested": true,
+            "request_token": 0.6000000238418579,
+            "objective_resource0_delta": 1.0,
+            "feedback_modulation": -1.0,
+            "updated_edges": 0
+          },
+          {
+            "tick": 2,
+            "context": "context-b",
+            "requested": true,
+            "request_token": 0.6000000238418579,
+            "objective_resource0_delta": 1.0,
+            "feedback_modulation": 1.0,
+            "updated_edges": 0
+          },
+          {
+            "tick": 3,
+            "context": "context-a",
+            "requested": true,
+            "request_token": 0.6000000238418579,
+            "objective_resource0_delta": -1.0,
+            "feedback_modulation": 1.0,
+            "updated_edges": 0
+          },
+          {
+            "tick": 4,
+            "context": "context-b",
+            "requested": true,
+            "request_token": 0.6000000238418579,
+            "objective_resource0_delta": 1.0,
+            "feedback_modulation": -1.0,
+            "updated_edges": 0
+          },
+          {
+            "tick": 5,
+            "context": "context-a",
+            "requested": true,
+            "request_token": 0.6000000238418579,
+            "objective_resource0_delta": -1.0,
+            "feedback_modulation": 1.0,
+            "updated_edges": 0
+          },
+          {
+            "tick": 6,
+            "context": "context-b",
+            "requested": true,
+            "request_token": 0.6000000238418579,
+            "objective_resource0_delta": 1.0,
+            "feedback_modulation": -1.0,
+            "updated_edges": 0
+          },
+          {
+            "tick": 7,
+            "context": "context-a",
+            "requested": true,
+            "request_token": 0.6000000238418579,
+            "objective_resource0_delta": -1.0,
+            "feedback_modulation": 1.0,
+            "updated_edges": 0
+          },
+          {
+            "tick": 8,
+            "context": "context-a",
+            "requested": true,
+            "request_token": 0.6000000238418579,
+            "objective_resource0_delta": -1.0,
+            "feedback_modulation": -1.0,
+            "updated_edges": 0
+          },
+          {
+            "tick": 9,
+            "context": "context-b",
+            "requested": true,
+            "request_token": 0.6000000238418579,
+            "objective_resource0_delta": 1.0,
+            "feedback_modulation": -1.0,
+            "updated_edges": 0
+          },
+          {
+            "tick": 10,
+            "context": "context-a",
+            "requested": true,
+            "request_token": 0.6000000238418579,
+            "objective_resource0_delta": -1.0,
+            "feedback_modulation": 1.0,
+            "updated_edges": 0
+          },
+          {
+            "tick": 11,
+            "context": "context-b",
+            "requested": true,
+            "request_token": 0.6000000238418579,
+            "objective_resource0_delta": 1.0,
+            "feedback_modulation": -1.0,
+            "updated_edges": 0
+          },
+          {
+            "tick": 12,
+            "context": "context-b",
+            "requested": true,
+            "request_token": 0.6000000238418579,
+            "objective_resource0_delta": 1.0,
+            "feedback_modulation": 1.0,
+            "updated_edges": 0
+          },
+          {
+            "tick": 13,
+            "context": "context-a",
+            "requested": true,
+            "request_token": 0.6000000238418579,
+            "objective_resource0_delta": -1.0,
+            "feedback_modulation": 1.0,
+            "updated_edges": 0
+          },
+          {
+            "tick": 14,
+            "context": "context-b",
+            "requested": true,
+            "request_token": 0.6000000238418579,
+            "objective_resource0_delta": 1.0,
+            "feedback_modulation": -1.0,
+            "updated_edges": 0
+          },
+          {
+            "tick": 15,
+            "context": "context-a",
+            "requested": true,
+            "request_token": 0.6000000238418579,
+            "objective_resource0_delta": -1.0,
+            "feedback_modulation": 1.0,
+            "updated_edges": 0
+          },
+          {
+            "tick": 16,
+            "context": "context-a",
+            "requested": true,
+            "request_token": 0.6000000238418579,
+            "objective_resource0_delta": -1.0,
+            "feedback_modulation": -1.0,
+            "updated_edges": 0
+          },
+          {
+            "tick": 17,
+            "context": "context-b",
+            "requested": true,
+            "request_token": 0.6000000238418579,
+            "objective_resource0_delta": 1.0,
+            "feedback_modulation": -1.0,
+            "updated_edges": 0
+          },
+          {
+            "tick": 18,
+            "context": "context-a",
+            "requested": true,
+            "request_token": 0.6000000238418579,
+            "objective_resource0_delta": -1.0,
+            "feedback_modulation": 1.0,
+            "updated_edges": 0
+          },
+          {
+            "tick": 19,
+            "context": "context-b",
+            "requested": true,
+            "request_token": 0.6000000238418579,
+            "objective_resource0_delta": 1.0,
+            "feedback_modulation": -1.0,
+            "updated_edges": 0
+          },
+          {
+            "tick": 20,
+            "context": "context-a",
+            "requested": true,
+            "request_token": 0.6000000238418579,
+            "objective_resource0_delta": -1.0,
+            "feedback_modulation": 1.0,
+            "updated_edges": 0
+          },
+          {
+            "tick": 21,
+            "context": "context-b",
+            "requested": true,
+            "request_token": 0.6000000238418579,
+            "objective_resource0_delta": 1.0,
+            "feedback_modulation": -1.0,
+            "updated_edges": 0
+          },
+          {
+            "tick": 22,
+            "context": "context-b",
+            "requested": true,
+            "request_token": 0.6000000238418579,
+            "objective_resource0_delta": 1.0,
+            "feedback_modulation": 1.0,
+            "updated_edges": 0
+          },
+          {
+            "tick": 23,
+            "context": "context-a",
+            "requested": true,
+            "request_token": 0.6000000238418579,
+            "objective_resource0_delta": -1.0,
+            "feedback_modulation": 1.0,
+            "updated_edges": 0
+          },
+          {
+            "tick": 24,
+            "context": "context-b",
+            "requested": true,
+            "request_token": 0.6000000238418579,
+            "objective_resource0_delta": 1.0,
+            "feedback_modulation": -1.0,
+            "updated_edges": 0
+          },
+          {
+            "tick": 25,
+            "context": "context-a",
+            "requested": true,
+            "request_token": 0.6000000238418579,
+            "objective_resource0_delta": -1.0,
+            "feedback_modulation": 1.0,
+            "updated_edges": 0
+          },
+          {
+            "tick": 26,
+            "context": "context-a",
+            "requested": true,
+            "request_token": 0.6000000238418579,
+            "objective_resource0_delta": -1.0,
+            "feedback_modulation": -1.0,
+            "updated_edges": 0
+          },
+          {
+            "tick": 27,
+            "context": "context-b",
+            "requested": true,
+            "request_token": 0.6000000238418579,
+            "objective_resource0_delta": 1.0,
+            "feedback_modulation": -1.0,
+            "updated_edges": 0
+          },
+          {
+            "tick": 28,
+            "context": "context-a",
+            "requested": true,
+            "request_token": 0.6000000238418579,
+            "objective_resource0_delta": -1.0,
+            "feedback_modulation": 1.0,
+            "updated_edges": 0
+          },
+          {
+            "tick": 29,
+            "context": "context-b",
+            "requested": true,
+            "request_token": 0.6000000238418579,
+            "objective_resource0_delta": 1.0,
+            "feedback_modulation": -1.0,
+            "updated_edges": 0
+          },
+          {
+            "tick": 30,
+            "context": "context-a",
+            "requested": true,
+            "request_token": 0.6000000238418579,
+            "objective_resource0_delta": -1.0,
+            "feedback_modulation": 1.0,
+            "updated_edges": 0
+          },
+          {
+            "tick": 31,
+            "context": "context-b",
+            "requested": true,
+            "request_token": 0.6000000238418579,
+            "objective_resource0_delta": 1.0,
+            "feedback_modulation": -1.0,
+            "updated_edges": 0
+          },
+          {
+            "tick": 32,
+            "context": "context-b",
+            "requested": true,
+            "request_token": 0.6000000238418579,
+            "objective_resource0_delta": 1.0,
+            "feedback_modulation": 1.0,
+            "updated_edges": 0
+          },
+          {
+            "tick": 33,
+            "context": "context-a",
+            "requested": true,
+            "request_token": 0.6000000238418579,
+            "objective_resource0_delta": -1.0,
+            "feedback_modulation": 1.0,
+            "updated_edges": 0
+          },
+          {
+            "tick": 34,
+            "context": "context-a",
+            "requested": true,
+            "request_token": 0.6000000238418579,
+            "objective_resource0_delta": -1.0,
+            "feedback_modulation": -1.0,
+            "updated_edges": 0
+          },
+          {
+            "tick": 35,
+            "context": "context-b",
+            "requested": true,
+            "request_token": 0.6000000238418579,
+            "objective_resource0_delta": 1.0,
+            "feedback_modulation": -1.0,
+            "updated_edges": 0
+          },
+          {
+            "tick": 36,
+            "context": "context-a",
+            "requested": true,
+            "request_token": 0.6000000238418579,
+            "objective_resource0_delta": -1.0,
+            "feedback_modulation": 1.0,
+            "updated_edges": 0
+          },
+          {
+            "tick": 37,
+            "context": "context-b",
+            "requested": true,
+            "request_token": 0.6000000238418579,
+            "objective_resource0_delta": 1.0,
+            "feedback_modulation": -1.0,
+            "updated_edges": 0
+          },
+          {
+            "tick": 38,
+            "context": "context-a",
+            "requested": true,
+            "request_token": 0.6000000238418579,
+            "objective_resource0_delta": -1.0,
+            "feedback_modulation": 1.0,
+            "updated_edges": 0
+          },
+          {
+            "tick": 39,
+            "context": "context-b",
+            "requested": true,
+            "request_token": 0.6000000238418579,
+            "objective_resource0_delta": 1.0,
+            "feedback_modulation": -1.0,
+            "updated_edges": 0
+          },
+          {
+            "tick": 40,
+            "context": "context-b",
+            "requested": true,
+            "request_token": 0.6000000238418579,
+            "objective_resource0_delta": 1.0,
+            "feedback_modulation": 1.0,
+            "updated_edges": 0
+          },
+          {
+            "tick": 41,
+            "context": "context-a",
+            "requested": true,
+            "request_token": 0.6000000238418579,
+            "objective_resource0_delta": -1.0,
+            "feedback_modulation": 1.0,
+            "updated_edges": 0
+          },
+          {
+            "tick": 42,
+            "context": "context-b",
+            "requested": true,
+            "request_token": 0.6000000238418579,
+            "objective_resource0_delta": 1.0,
+            "feedback_modulation": -1.0,
+            "updated_edges": 0
+          },
+          {
+            "tick": 43,
+            "context": "context-a",
+            "requested": true,
+            "request_token": 0.6000000238418579,
+            "objective_resource0_delta": -1.0,
+            "feedback_modulation": 1.0,
+            "updated_edges": 0
+          },
+          {
+            "tick": 44,
+            "context": "context-a",
+            "requested": true,
+            "request_token": 0.6000000238418579,
+            "objective_resource0_delta": -1.0,
+            "feedback_modulation": -1.0,
+            "updated_edges": 0
+          },
+          {
+            "tick": 45,
+            "context": "context-b",
+            "requested": true,
+            "request_token": 0.6000000238418579,
+            "objective_resource0_delta": 1.0,
+            "feedback_modulation": -1.0,
+            "updated_edges": 0
+          },
+          {
+            "tick": 46,
+            "context": "context-a",
+            "requested": true,
+            "request_token": 0.6000000238418579,
+            "objective_resource0_delta": -1.0,
+            "feedback_modulation": 1.0,
+            "updated_edges": 0
+          },
+          {
+            "tick": 47,
+            "context": "context-b",
+            "requested": true,
+            "request_token": 0.6000000238418579,
+            "objective_resource0_delta": 1.0,
+            "feedback_modulation": -1.0,
+            "updated_edges": 0
+          },
+          {
+            "tick": 48,
+            "context": "context-a",
+            "requested": true,
+            "request_token": 0.6000000238418579,
+            "objective_resource0_delta": -1.0,
+            "feedback_modulation": 1.0,
+            "updated_edges": 0
+          },
+          {
+            "tick": 49,
+            "context": "context-b",
+            "requested": true,
+            "request_token": 0.6000000238418579,
+            "objective_resource0_delta": 1.0,
+            "feedback_modulation": -1.0,
+            "updated_edges": 0
+          },
+          {
+            "tick": 50,
+            "context": "context-b",
+            "requested": true,
+            "request_token": 0.6000000238418579,
+            "objective_resource0_delta": 1.0,
+            "feedback_modulation": 1.0,
+            "updated_edges": 0
+          },
+          {
+            "tick": 51,
+            "context": "context-a",
+            "requested": true,
+            "request_token": 0.6000000238418579,
+            "objective_resource0_delta": -1.0,
+            "feedback_modulation": 1.0,
+            "updated_edges": 0
+          },
+          {
+            "tick": 52,
+            "context": "context-a",
+            "requested": true,
+            "request_token": 0.6000000238418579,
+            "objective_resource0_delta": -1.0,
+            "feedback_modulation": -1.0,
+            "updated_edges": 0
+          },
+          {
+            "tick": 53,
+            "context": "context-b",
+            "requested": true,
+            "request_token": 0.6000000238418579,
+            "objective_resource0_delta": 1.0,
+            "feedback_modulation": -1.0,
+            "updated_edges": 0
+          },
+          {
+            "tick": 54,
+            "context": "context-a",
+            "requested": true,
+            "request_token": 0.6000000238418579,
+            "objective_resource0_delta": -1.0,
+            "feedback_modulation": 1.0,
+            "updated_edges": 0
+          },
+          {
+            "tick": 55,
+            "context": "context-b",
+            "requested": true,
+            "request_token": 0.6000000238418579,
+            "objective_resource0_delta": 1.0,
+            "feedback_modulation": -1.0,
+            "updated_edges": 0
+          },
+          {
+            "tick": 56,
+            "context": "context-a",
+            "requested": true,
+            "request_token": 0.6000000238418579,
+            "objective_resource0_delta": -1.0,
+            "feedback_modulation": 1.0,
+            "updated_edges": 0
+          },
+          {
+            "tick": 57,
+            "context": "context-b",
+            "requested": true,
+            "request_token": 0.6000000238418579,
+            "objective_resource0_delta": 1.0,
+            "feedback_modulation": -1.0,
+            "updated_edges": 0
+          },
+          {
+            "tick": 58,
+            "context": "context-a",
+            "requested": true,
+            "request_token": 0.6000000238418579,
+            "objective_resource0_delta": -1.0,
+            "feedback_modulation": 1.0,
+            "updated_edges": 0
+          },
+          {
+            "tick": 59,
+            "context": "context-b",
+            "requested": true,
+            "request_token": 0.6000000238418579,
+            "objective_resource0_delta": 1.0,
+            "feedback_modulation": -1.0,
+            "updated_edges": 0
+          },
+          {
+            "tick": 60,
+            "context": "context-a",
+            "requested": true,
+            "request_token": 0.6000000238418579,
+            "objective_resource0_delta": -1.0,
+            "feedback_modulation": 1.0,
+            "updated_edges": 0
+          },
+          {
+            "tick": 61,
+            "context": "context-b",
+            "requested": true,
+            "request_token": 0.6000000238418579,
+            "objective_resource0_delta": 1.0,
+            "feedback_modulation": -1.0,
+            "updated_edges": 0
+          },
+          {
+            "tick": 62,
+            "context": "context-a",
+            "requested": true,
+            "request_token": 0.6000000238418579,
+            "objective_resource0_delta": -1.0,
+            "feedback_modulation": 1.0,
+            "updated_edges": 0
+          },
+          {
+            "tick": 63,
+            "context": "context-b",
+            "requested": true,
+            "request_token": 0.6000000238418579,
+            "objective_resource0_delta": 1.0,
+            "feedback_modulation": -1.0,
+            "updated_edges": 0
+          }
+        ],
+        "final_window": {
+          "context-a": {
+            "count": 4,
+            "request_count": 4
+          },
+          "context-b": {
+            "count": 4,
+            "request_count": 4
+          }
+        },
+        "learned_request_edge_delta": [
+          0.0,
+          0.0
+        ],
+        "all_edge_learned_delta": [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "all_node_learned_delta": [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "flush_feedback_modulation": 1.0,
+        "flush_updated_edges": 0,
+        "probes": {
+          "context-a": {
+            "requested": true,
+            "request_token": 0.6000000238418579
+          },
+          "context-b": {
+            "requested": true,
+            "request_token": 0.6000000238418579
+          }
+        }
+      },
+      "consequence-zero": {
+        "recoding": "benefit-b",
+        "arm": "consequence-zero",
+        "context_order": [
+          "context-a",
+          "context-b",
+          "context-b",
+          "context-a",
+          "context-b",
+          "context-a",
+          "context-b",
+          "context-a",
+          "context-a",
+          "context-b",
+          "context-a",
+          "context-b",
+          "context-b",
+          "context-a",
+          "context-b",
+          "context-a",
+          "context-a",
+          "context-b",
+          "context-a",
+          "context-b",
+          "context-a",
+          "context-b",
+          "context-b",
+          "context-a",
+          "context-b",
+          "context-a",
+          "context-a",
+          "context-b",
+          "context-a",
+          "context-b",
+          "context-a",
+          "context-b",
+          "context-b",
+          "context-a",
+          "context-a",
+          "context-b",
+          "context-a",
+          "context-b",
+          "context-a",
+          "context-b",
+          "context-b",
+          "context-a",
+          "context-b",
+          "context-a",
+          "context-a",
+          "context-b",
+          "context-a",
+          "context-b",
+          "context-a",
+          "context-b",
+          "context-b",
+          "context-a",
+          "context-a",
+          "context-b",
+          "context-a",
+          "context-b",
+          "context-a",
+          "context-b",
+          "context-a",
+          "context-b",
+          "context-a",
+          "context-b",
+          "context-a",
+          "context-b"
+        ],
+        "history": [
+          {
+            "tick": 0,
+            "context": "context-a",
+            "requested": true,
+            "request_token": 0.6000000238418579,
+            "objective_resource0_delta": 0.0,
+            "feedback_modulation": 0.0,
+            "updated_edges": 0
+          },
+          {
+            "tick": 1,
+            "context": "context-b",
+            "requested": true,
+            "request_token": 0.6000000238418579,
+            "objective_resource0_delta": 0.0,
+            "feedback_modulation": 0.0,
+            "updated_edges": 0
+          },
+          {
+            "tick": 2,
+            "context": "context-b",
+            "requested": true,
+            "request_token": 0.6000000238418579,
+            "objective_resource0_delta": 0.0,
+            "feedback_modulation": 0.0,
+            "updated_edges": 0
+          },
+          {
+            "tick": 3,
+            "context": "context-a",
+            "requested": true,
+            "request_token": 0.6000000238418579,
+            "objective_resource0_delta": 0.0,
+            "feedback_modulation": 0.0,
+            "updated_edges": 0
+          },
+          {
+            "tick": 4,
+            "context": "context-b",
+            "requested": true,
+            "request_token": 0.6000000238418579,
+            "objective_resource0_delta": 0.0,
+            "feedback_modulation": 0.0,
+            "updated_edges": 0
+          },
+          {
+            "tick": 5,
+            "context": "context-a",
+            "requested": true,
+            "request_token": 0.6000000238418579,
+            "objective_resource0_delta": 0.0,
+            "feedback_modulation": 0.0,
+            "updated_edges": 0
+          },
+          {
+            "tick": 6,
+            "context": "context-b",
+            "requested": true,
+            "request_token": 0.6000000238418579,
+            "objective_resource0_delta": 0.0,
+            "feedback_modulation": 0.0,
+            "updated_edges": 0
+          },
+          {
+            "tick": 7,
+            "context": "context-a",
+            "requested": true,
+            "request_token": 0.6000000238418579,
+            "objective_resource0_delta": 0.0,
+            "feedback_modulation": 0.0,
+            "updated_edges": 0
+          },
+          {
+            "tick": 8,
+            "context": "context-a",
+            "requested": true,
+            "request_token": 0.6000000238418579,
+            "objective_resource0_delta": 0.0,
+            "feedback_modulation": 0.0,
+            "updated_edges": 0
+          },
+          {
+            "tick": 9,
+            "context": "context-b",
+            "requested": true,
+            "request_token": 0.6000000238418579,
+            "objective_resource0_delta": 0.0,
+            "feedback_modulation": 0.0,
+            "updated_edges": 0
+          },
+          {
+            "tick": 10,
+            "context": "context-a",
+            "requested": true,
+            "request_token": 0.6000000238418579,
+            "objective_resource0_delta": 0.0,
+            "feedback_modulation": 0.0,
+            "updated_edges": 0
+          },
+          {
+            "tick": 11,
+            "context": "context-b",
+            "requested": true,
+            "request_token": 0.6000000238418579,
+            "objective_resource0_delta": 0.0,
+            "feedback_modulation": 0.0,
+            "updated_edges": 0
+          },
+          {
+            "tick": 12,
+            "context": "context-b",
+            "requested": true,
+            "request_token": 0.6000000238418579,
+            "objective_resource0_delta": 0.0,
+            "feedback_modulation": 0.0,
+            "updated_edges": 0
+          },
+          {
+            "tick": 13,
+            "context": "context-a",
+            "requested": true,
+            "request_token": 0.6000000238418579,
+            "objective_resource0_delta": 0.0,
+            "feedback_modulation": 0.0,
+            "updated_edges": 0
+          },
+          {
+            "tick": 14,
+            "context": "context-b",
+            "requested": true,
+            "request_token": 0.6000000238418579,
+            "objective_resource0_delta": 0.0,
+            "feedback_modulation": 0.0,
+            "updated_edges": 0
+          },
+          {
+            "tick": 15,
+            "context": "context-a",
+            "requested": true,
+            "request_token": 0.6000000238418579,
+            "objective_resource0_delta": 0.0,
+            "feedback_modulation": 0.0,
+            "updated_edges": 0
+          },
+          {
+            "tick": 16,
+            "context": "context-a",
+            "requested": true,
+            "request_token": 0.6000000238418579,
+            "objective_resource0_delta": 0.0,
+            "feedback_modulation": 0.0,
+            "updated_edges": 0
+          },
+          {
+            "tick": 17,
+            "context": "context-b",
+            "requested": true,
+            "request_token": 0.6000000238418579,
+            "objective_resource0_delta": 0.0,
+            "feedback_modulation": 0.0,
+            "updated_edges": 0
+          },
+          {
+            "tick": 18,
+            "context": "context-a",
+            "requested": true,
+            "request_token": 0.6000000238418579,
+            "objective_resource0_delta": 0.0,
+            "feedback_modulation": 0.0,
+            "updated_edges": 0
+          },
+          {
+            "tick": 19,
+            "context": "context-b",
+            "requested": true,
+            "request_token": 0.6000000238418579,
+            "objective_resource0_delta": 0.0,
+            "feedback_modulation": 0.0,
+            "updated_edges": 0
+          },
+          {
+            "tick": 20,
+            "context": "context-a",
+            "requested": true,
+            "request_token": 0.6000000238418579,
+            "objective_resource0_delta": 0.0,
+            "feedback_modulation": 0.0,
+            "updated_edges": 0
+          },
+          {
+            "tick": 21,
+            "context": "context-b",
+            "requested": true,
+            "request_token": 0.6000000238418579,
+            "objective_resource0_delta": 0.0,
+            "feedback_modulation": 0.0,
+            "updated_edges": 0
+          },
+          {
+            "tick": 22,
+            "context": "context-b",
+            "requested": true,
+            "request_token": 0.6000000238418579,
+            "objective_resource0_delta": 0.0,
+            "feedback_modulation": 0.0,
+            "updated_edges": 0
+          },
+          {
+            "tick": 23,
+            "context": "context-a",
+            "requested": true,
+            "request_token": 0.6000000238418579,
+            "objective_resource0_delta": 0.0,
+            "feedback_modulation": 0.0,
+            "updated_edges": 0
+          },
+          {
+            "tick": 24,
+            "context": "context-b",
+            "requested": true,
+            "request_token": 0.6000000238418579,
+            "objective_resource0_delta": 0.0,
+            "feedback_modulation": 0.0,
+            "updated_edges": 0
+          },
+          {
+            "tick": 25,
+            "context": "context-a",
+            "requested": true,
+            "request_token": 0.6000000238418579,
+            "objective_resource0_delta": 0.0,
+            "feedback_modulation": 0.0,
+            "updated_edges": 0
+          },
+          {
+            "tick": 26,
+            "context": "context-a",
+            "requested": true,
+            "request_token": 0.6000000238418579,
+            "objective_resource0_delta": 0.0,
+            "feedback_modulation": 0.0,
+            "updated_edges": 0
+          },
+          {
+            "tick": 27,
+            "context": "context-b",
+            "requested": true,
+            "request_token": 0.6000000238418579,
+            "objective_resource0_delta": 0.0,
+            "feedback_modulation": 0.0,
+            "updated_edges": 0
+          },
+          {
+            "tick": 28,
+            "context": "context-a",
+            "requested": true,
+            "request_token": 0.6000000238418579,
+            "objective_resource0_delta": 0.0,
+            "feedback_modulation": 0.0,
+            "updated_edges": 0
+          },
+          {
+            "tick": 29,
+            "context": "context-b",
+            "requested": true,
+            "request_token": 0.6000000238418579,
+            "objective_resource0_delta": 0.0,
+            "feedback_modulation": 0.0,
+            "updated_edges": 0
+          },
+          {
+            "tick": 30,
+            "context": "context-a",
+            "requested": true,
+            "request_token": 0.6000000238418579,
+            "objective_resource0_delta": 0.0,
+            "feedback_modulation": 0.0,
+            "updated_edges": 0
+          },
+          {
+            "tick": 31,
+            "context": "context-b",
+            "requested": true,
+            "request_token": 0.6000000238418579,
+            "objective_resource0_delta": 0.0,
+            "feedback_modulation": 0.0,
+            "updated_edges": 0
+          },
+          {
+            "tick": 32,
+            "context": "context-b",
+            "requested": true,
+            "request_token": 0.6000000238418579,
+            "objective_resource0_delta": 0.0,
+            "feedback_modulation": 0.0,
+            "updated_edges": 0
+          },
+          {
+            "tick": 33,
+            "context": "context-a",
+            "requested": true,
+            "request_token": 0.6000000238418579,
+            "objective_resource0_delta": 0.0,
+            "feedback_modulation": 0.0,
+            "updated_edges": 0
+          },
+          {
+            "tick": 34,
+            "context": "context-a",
+            "requested": true,
+            "request_token": 0.6000000238418579,
+            "objective_resource0_delta": 0.0,
+            "feedback_modulation": 0.0,
+            "updated_edges": 0
+          },
+          {
+            "tick": 35,
+            "context": "context-b",
+            "requested": true,
+            "request_token": 0.6000000238418579,
+            "objective_resource0_delta": 0.0,
+            "feedback_modulation": 0.0,
+            "updated_edges": 0
+          },
+          {
+            "tick": 36,
+            "context": "context-a",
+            "requested": true,
+            "request_token": 0.6000000238418579,
+            "objective_resource0_delta": 0.0,
+            "feedback_modulation": 0.0,
+            "updated_edges": 0
+          },
+          {
+            "tick": 37,
+            "context": "context-b",
+            "requested": true,
+            "request_token": 0.6000000238418579,
+            "objective_resource0_delta": 0.0,
+            "feedback_modulation": 0.0,
+            "updated_edges": 0
+          },
+          {
+            "tick": 38,
+            "context": "context-a",
+            "requested": true,
+            "request_token": 0.6000000238418579,
+            "objective_resource0_delta": 0.0,
+            "feedback_modulation": 0.0,
+            "updated_edges": 0
+          },
+          {
+            "tick": 39,
+            "context": "context-b",
+            "requested": true,
+            "request_token": 0.6000000238418579,
+            "objective_resource0_delta": 0.0,
+            "feedback_modulation": 0.0,
+            "updated_edges": 0
+          },
+          {
+            "tick": 40,
+            "context": "context-b",
+            "requested": true,
+            "request_token": 0.6000000238418579,
+            "objective_resource0_delta": 0.0,
+            "feedback_modulation": 0.0,
+            "updated_edges": 0
+          },
+          {
+            "tick": 41,
+            "context": "context-a",
+            "requested": true,
+            "request_token": 0.6000000238418579,
+            "objective_resource0_delta": 0.0,
+            "feedback_modulation": 0.0,
+            "updated_edges": 0
+          },
+          {
+            "tick": 42,
+            "context": "context-b",
+            "requested": true,
+            "request_token": 0.6000000238418579,
+            "objective_resource0_delta": 0.0,
+            "feedback_modulation": 0.0,
+            "updated_edges": 0
+          },
+          {
+            "tick": 43,
+            "context": "context-a",
+            "requested": true,
+            "request_token": 0.6000000238418579,
+            "objective_resource0_delta": 0.0,
+            "feedback_modulation": 0.0,
+            "updated_edges": 0
+          },
+          {
+            "tick": 44,
+            "context": "context-a",
+            "requested": true,
+            "request_token": 0.6000000238418579,
+            "objective_resource0_delta": 0.0,
+            "feedback_modulation": 0.0,
+            "updated_edges": 0
+          },
+          {
+            "tick": 45,
+            "context": "context-b",
+            "requested": true,
+            "request_token": 0.6000000238418579,
+            "objective_resource0_delta": 0.0,
+            "feedback_modulation": 0.0,
+            "updated_edges": 0
+          },
+          {
+            "tick": 46,
+            "context": "context-a",
+            "requested": true,
+            "request_token": 0.6000000238418579,
+            "objective_resource0_delta": 0.0,
+            "feedback_modulation": 0.0,
+            "updated_edges": 0
+          },
+          {
+            "tick": 47,
+            "context": "context-b",
+            "requested": true,
+            "request_token": 0.6000000238418579,
+            "objective_resource0_delta": 0.0,
+            "feedback_modulation": 0.0,
+            "updated_edges": 0
+          },
+          {
+            "tick": 48,
+            "context": "context-a",
+            "requested": true,
+            "request_token": 0.6000000238418579,
+            "objective_resource0_delta": 0.0,
+            "feedback_modulation": 0.0,
+            "updated_edges": 0
+          },
+          {
+            "tick": 49,
+            "context": "context-b",
+            "requested": true,
+            "request_token": 0.6000000238418579,
+            "objective_resource0_delta": 0.0,
+            "feedback_modulation": 0.0,
+            "updated_edges": 0
+          },
+          {
+            "tick": 50,
+            "context": "context-b",
+            "requested": true,
+            "request_token": 0.6000000238418579,
+            "objective_resource0_delta": 0.0,
+            "feedback_modulation": 0.0,
+            "updated_edges": 0
+          },
+          {
+            "tick": 51,
+            "context": "context-a",
+            "requested": true,
+            "request_token": 0.6000000238418579,
+            "objective_resource0_delta": 0.0,
+            "feedback_modulation": 0.0,
+            "updated_edges": 0
+          },
+          {
+            "tick": 52,
+            "context": "context-a",
+            "requested": true,
+            "request_token": 0.6000000238418579,
+            "objective_resource0_delta": 0.0,
+            "feedback_modulation": 0.0,
+            "updated_edges": 0
+          },
+          {
+            "tick": 53,
+            "context": "context-b",
+            "requested": true,
+            "request_token": 0.6000000238418579,
+            "objective_resource0_delta": 0.0,
+            "feedback_modulation": 0.0,
+            "updated_edges": 0
+          },
+          {
+            "tick": 54,
+            "context": "context-a",
+            "requested": true,
+            "request_token": 0.6000000238418579,
+            "objective_resource0_delta": 0.0,
+            "feedback_modulation": 0.0,
+            "updated_edges": 0
+          },
+          {
+            "tick": 55,
+            "context": "context-b",
+            "requested": true,
+            "request_token": 0.6000000238418579,
+            "objective_resource0_delta": 0.0,
+            "feedback_modulation": 0.0,
+            "updated_edges": 0
+          },
+          {
+            "tick": 56,
+            "context": "context-a",
+            "requested": true,
+            "request_token": 0.6000000238418579,
+            "objective_resource0_delta": 0.0,
+            "feedback_modulation": 0.0,
+            "updated_edges": 0
+          },
+          {
+            "tick": 57,
+            "context": "context-b",
+            "requested": true,
+            "request_token": 0.6000000238418579,
+            "objective_resource0_delta": 0.0,
+            "feedback_modulation": 0.0,
+            "updated_edges": 0
+          },
+          {
+            "tick": 58,
+            "context": "context-a",
+            "requested": true,
+            "request_token": 0.6000000238418579,
+            "objective_resource0_delta": 0.0,
+            "feedback_modulation": 0.0,
+            "updated_edges": 0
+          },
+          {
+            "tick": 59,
+            "context": "context-b",
+            "requested": true,
+            "request_token": 0.6000000238418579,
+            "objective_resource0_delta": 0.0,
+            "feedback_modulation": 0.0,
+            "updated_edges": 0
+          },
+          {
+            "tick": 60,
+            "context": "context-a",
+            "requested": true,
+            "request_token": 0.6000000238418579,
+            "objective_resource0_delta": 0.0,
+            "feedback_modulation": 0.0,
+            "updated_edges": 0
+          },
+          {
+            "tick": 61,
+            "context": "context-b",
+            "requested": true,
+            "request_token": 0.6000000238418579,
+            "objective_resource0_delta": 0.0,
+            "feedback_modulation": 0.0,
+            "updated_edges": 0
+          },
+          {
+            "tick": 62,
+            "context": "context-a",
+            "requested": true,
+            "request_token": 0.6000000238418579,
+            "objective_resource0_delta": 0.0,
+            "feedback_modulation": 0.0,
+            "updated_edges": 0
+          },
+          {
+            "tick": 63,
+            "context": "context-b",
+            "requested": true,
+            "request_token": 0.6000000238418579,
+            "objective_resource0_delta": 0.0,
+            "feedback_modulation": 0.0,
+            "updated_edges": 0
+          }
+        ],
+        "final_window": {
+          "context-a": {
+            "count": 4,
+            "request_count": 4
+          },
+          "context-b": {
+            "count": 4,
+            "request_count": 4
+          }
+        },
+        "learned_request_edge_delta": [
+          0.0,
+          0.0
+        ],
+        "all_edge_learned_delta": [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "all_node_learned_delta": [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "flush_feedback_modulation": 0.0,
+        "flush_updated_edges": 0,
+        "probes": {
+          "context-a": {
+            "requested": true,
+            "request_token": 0.6000000238418579
+          },
+          "context-b": {
+            "requested": true,
+            "request_token": 0.6000000238418579
+          }
+        }
+      }
+    }
+  },
+  "assessment": {
+    "gates": {
+      "benefit-a:benefit_requests": true,
+      "benefit-a:harm_stops": true,
+      "benefit-a:token_margin": true,
+      "benefit-a:signed_learning": true,
+      "benefit-a:cuts_no_learning": true,
+      "benefit-a:cuts_keep_initial_request": true,
+      "benefit-a:only_request_edges_learn": true,
+      "benefit-a:late_behavior_separated": true,
+      "benefit-b:benefit_requests": true,
+      "benefit-b:harm_stops": true,
+      "benefit-b:token_margin": true,
+      "benefit-b:signed_learning": true,
+      "benefit-b:cuts_no_learning": true,
+      "benefit-b:cuts_keep_initial_request": true,
+      "benefit-b:only_request_edges_learn": true,
+      "benefit-b:late_behavior_separated": true,
+      "recoding_reverses_learning": true
+    },
+    "supported": true,
+    "status": "SUPPORTED"
+  },
+  "record_sha256": "25e41486f8ff05ff3dde3a7c5e4b9bc544285fc8a15df261482d2645ef9e2d71"
+}

@@ -1,6 +1,6 @@
 {
   "format_version": 1,
-  "active_experiment_id": "ATTR-LQ1F",
+  "active_experiment_id": "PRED-LS0",
   "next_experiment_ids": [],
   "experiments": [
     {
@@ -2503,6 +2503,58 @@
       },
       "root_cause_class": "E_task_not_identifiable",
       "root_cause_boundary": "retained ordinary stage context remains causally active across later policy decisions and is legitimately re-marked, so current eligibility age cannot uniquely encode original early/late ThoughtEvent decision time; internal transient age separation remains."
+    },
+    {
+      "id": "PRED-LS0",
+      "status": "COMPLETE_DEVELOPMENT_SUPPORTED",
+      "evidence_class": "DEVELOPMENT",
+      "source_doc": "docs/迭代/v0.196_PRED_LS0_上下文依赖学习微步请求停止.md",
+      "purpose": "Qualify context-dependent lifetime learning of the existing graph-token Shared Recall request/stop carrier before composing learned request with actual microstep usefulness.",
+      "stop_conditions": [
+        "Stop if request/stop requires a new controller, Q/action-value, planner, semantic goal/failure label, second memory, branch-local query owner or topology mechanism.",
+        "Stop if study-side direct writes to request token, request decision, learned parameter or threshold are required.",
+        "Stop if benefit/harm context identity must be supplied to the feedback updater instead of only ordinary signed Resource0 consequence.",
+        "Stop if reciprocal benefit-context recoding does not reverse learned request-edge polarity and final request/stop behavior.",
+        "Do not infer useful cognition, natural-task benefit, optimal depth, cognitive cost, general value or open-ended stopping."
+      ],
+      "support_conditions": [
+        "Beneficial context remains requesting while harmful context learns below threshold in the same subject.",
+        "Beneficial request-edge learned delta is >=+0.20; harmful edge moves effective gate >=0.01 below the frozen request threshold.",
+        "Final 8 episodes are fully separated by context; reciprocal recoding reverses learned polarity and behavior.",
+        "Eligibility-cut and consequence-zero have exact-zero learning and retain initial requests in both contexts.",
+        "No unrelated edge or node learned delta changes.",
+        "All 8 fresh 73901..73908 sources and independent raw-only assessment satisfy every gate."
+      ],
+      "discriminates_explanations": [
+        "HYP-PREDLS0-A-EXPOSURE",
+        "HYP-PREDLS0-B-OWNER",
+        "HYP-PREDLS0-C-VALUE",
+        "HYP-PREDLS0-D-SELECTION",
+        "HYP-PREDLS0-E-IDENTIFIABILITY"
+      ],
+      "new_mechanism": false,
+      "mechanism_scope": "study-only composition of existing graph-token request emission, local eligibility and delayed feedback plasticity",
+      "evidence_ids": [
+        "EVID-PRED-LS0-OWNER-AUDIT",
+        "EVID-PRED-LS0-DIAGNOSTIC",
+        "EVID-PRED-LS0-TARGET-FREEZE",
+        "EVID-PRED-LS0-DEVELOPMENT",
+        "EVID-PRED-LS0-INDEPENDENT"
+      ],
+      "stop_first_enforced": true,
+      "formal_evidence": false,
+      "resource_policy": {
+        "parallel_workers_required": true,
+        "required_worker_flags": [
+          "--max-workers"
+        ]
+      },
+      "runbook": "studies/d1z_subject_vm_prediction_learned_request_stop_pls0_v1/LOCAL_RUN_COMMANDS.md",
+      "diagnostic_summary": "73891..73900 diagnostic-only: all 10 seeds learn reciprocal context-dependent request/stop with exact-zero eligibility/consequence cuts. A draft terminal-magnitude antisymmetry gate was rejected pre-freeze because successful stopping removes further negative request consequence.",
+      "result_summary": "Fresh 73901..73908: 8/8 supported; independent raw-only 8/8 all-gates. All 16 reciprocal intact cells learn beneficial request / harmful stop; eligibility-cut and consequence-zero exact-zero. Terminal dynamics match instrumental stopping rather than magnitude antisymmetry.",
+      "target_path": "studies/d1z_subject_vm_prediction_learned_request_stop_pls0_v1/target.json",
+      "target_identity": "9501c5c14e295d50195f43876fd9492e04892ec2d1fa8fc2e9a653d22f929713",
+      "preregistration_source": "81de3aa56e3e2b7458e90b3274b96b7e749051a4"
     }
   ]
 }

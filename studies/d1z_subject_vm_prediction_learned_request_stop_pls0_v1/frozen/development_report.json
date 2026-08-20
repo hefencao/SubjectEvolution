@@ -1,0 +1,28 @@
+{
+  "schema": "se-subject-vm-pred-ls0-development-report-v1",
+  "stage": "PRED-LS0",
+  "target_sha256": "9501c5c14e295d50195f43876fd9492e04892ec2d1fa8fc2e9a653d22f929713",
+  "record_count": 8,
+  "supported_seed_count": 8,
+  "supported_seeds": [
+    73901,
+    73902,
+    73903,
+    73904,
+    73905,
+    73906,
+    73907,
+    73908
+  ],
+  "development_supported": true,
+  "record_sha256": {
+    "73901": "5bb82614819bc56bbd738d709785728f18858a75d0232fb2a925b245541c8e39",
+    "73902": "f92211eab1152d0e0ac726c4c7618d8c49c75f01b0db12e04337e9b4fab1e469",
+    "73903": "25e41486f8ff05ff3dde3a7c5e4b9bc544285fc8a15df261482d2645ef9e2d71",
+    "73904": "4b77773d3acc72c3d69b4758a76d521abf598b89b030faf43d47ab855972e165",
+    "73905": "266d8a20196c968f577f2ad5e43aa6735a2700217724e178d1f42da44e663646",
+    "73906": "50cc064302b035139f6db15d5c1b0f50337490a1a12d8a467348158915bf45c6",
+    "73907": "1fde3fbed95f6b75f7b2f7c1de70aa9062c0aba18ee3788f580cb9e272b82049",
+    "73908": "1f38ae28c5796906d9f2da4c35d2ad0fe73a7d784ba43cace8eb562236030e00"
+  }
+}

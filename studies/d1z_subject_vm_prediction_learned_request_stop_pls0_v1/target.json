@@ -1,0 +1,127 @@
+{
+  "schema": "se-subject-vm-pred-ls0-target-v1",
+  "stage": "PRED-LS0",
+  "evidence_class": "DEVELOPMENT",
+  "development_seeds": [
+    73901,
+    73902,
+    73903,
+    73904,
+    73905,
+    73906,
+    73907,
+    73908
+  ],
+  "parameters": {
+    "training_episodes": 64,
+    "token_width": 4,
+    "request_control_coordinate": 3,
+    "query_coordinate": 0,
+    "request_threshold": 0.5,
+    "initial_request_gate": 0.6,
+    "plasticity_step_scale": 0.25,
+    "edge_delta_clip": 0.5,
+    "edge_bound": 2.0,
+    "minimum_benefit_token": 0.75,
+    "maximum_harm_token": 0.49,
+    "minimum_benefit_delta": 0.2,
+    "minimum_stop_margin": 0.01,
+    "final_window": 8
+  },
+  "contexts": [
+    "context-a",
+    "context-b"
+  ],
+  "recodings": [
+    "benefit-a",
+    "benefit-b"
+  ],
+  "arms": [
+    "intact",
+    "eligibility-cut",
+    "consequence-zero"
+  ],
+  "protocol": {
+    "owner": "existing graph-token request coordinate + local eligibility + delayed graph-owned feedback plasticity",
+    "training": "one subject; balanced randomized context order; request starts above threshold in both contexts",
+    "objective_consequence": "only an emitted request produces a signed ordinary Resource0 Objective-Fact; beneficial context +1, harmful context -1; no request is zero consequence",
+    "recoding": "benefit-a / benefit-b swaps which visible context receives +1 versus -1 request consequence",
+    "controls": "eligibility-cut and consequence-zero preserve identical request graph/threshold but block the only learning cause",
+    "scope": "request is not consumed into a microstep in LS0; MS0/MR0 already qualify consumption/scheduling separately"
+  },
+  "stop_conditions": [
+    "Stop if a new controller, Q/action-value, planner, semantic goal/failure label, branch-local memory owner or topology mechanism is required.",
+    "Stop if request/stop requires direct study-side writes to the request token or learned parameter instead of existing feedback plasticity.",
+    "Stop if context identity or beneficial/harmful label is supplied to the feedback updater; only objective Resource0 consequence may enter feedback.",
+    "Stop if context recoding does not reverse learned request-edge polarity.",
+    "Do not infer useful cognition, natural-task benefit, optimal depth, cognitive physical cost or open-ended stopping from this component assay."
+  ],
+  "support_conditions": [
+    "In each recoding the beneficial context remains above request threshold while the harmful context learns below threshold in one subject.",
+    "The beneficial context->request edge learns by >=+0.20; the harmful edge crosses at least 0.01 below the request threshold from its +0.60 initial gate, and the learned polarity reverses under benefit-context recoding.",
+    "The final eight training episodes have all beneficial-context requests and zero harmful-context requests.",
+    "Eligibility-cut and consequence-zero have exact-zero request-edge learning and retain the initial request in both contexts.",
+    "No node bias or unrelated edge learned delta changes.",
+    "All 8 fresh development seeds satisfy every gate and an independent raw-only assessor reproduces the result."
+  ],
+  "a_e_competing_explanations": {
+    "A_signal_exposure_insufficient": "64 balanced episodes expose each context 32 times; final window directly audits separated behavior",
+    "B_owner_missing": "request emission and local feedback-plasticity owners already exist; no new controller is admitted",
+    "C_value_system_absent": "bounded component uses a graph-owned signed Resource0 feedback scaffold only; this is not a general value claim",
+    "D_selection_pressure_insufficient": "not an evolutionary assay; repeated request-contingent objective consequences train lifetime plasticity",
+    "E_task_not_identifiable": "reciprocal context recoding plus eligibility/consequence cuts isolate learned request polarity from context name and threshold baseline"
+  },
+  "claim_boundary": "bounded context-dependent lifetime learning of an existing graph-token microstep request/stop carrier; request consumption and intermediate cognition are already separate MS0/MR0/IT0 capabilities; no useful-cognition, natural-task, general-value, planner/Q, optimal-depth, cognitive-cost or topology claim",
+  "formal_evidence": false,
+  "source_identity": [
+    {
+      "path": "src/se/subject_vm/activation.py",
+      "sha256": "ceef83f5570aed8415682a836ede2cf14762abd716bcf4b0434ddcd34d976188"
+    },
+    {
+      "path": "src/se/subject_vm/eligibility.py",
+      "sha256": "0248c7aa7140831aa85c64c75c46ec4721268dec9040d12f5fbf6da43016f5a9"
+    },
+    {
+      "path": "src/se/subject_vm/feedback_plasticity.py",
+      "sha256": "98440a67c389a7d2e89d5cba9a6dbb5bdbf4b30a86376e74b7359daf5ee476b6"
+    },
+    {
+      "path": "src/se/subject_vm/recall_request.py",
+      "sha256": "33dddda884286654531de84145f7cb077c646f97e7c539f8b45dfcf946ebb790"
+    },
+    {
+      "path": "src/se/subject_vm/runtime.py",
+      "sha256": "18054f3813b62a549bc7317e9f58e61b87c5094f93806185d6ee6c581ae72440"
+    },
+    {
+      "path": "src/se/experiments/subject_vm_prediction_learned_request_stop.py",
+      "sha256": "298cac0f4ae5a9324f9487001ebb6578209be0ad5ba30a5cda016e3d9a23f23d"
+    },
+    {
+      "path": "tests/test_subject_vm_pred_ls0_learned_request_stop.py",
+      "sha256": "f443f6314c6946e7105ba0d0d1edb477e0821552d74ec2c28b610a3f49616544"
+    },
+    {
+      "path": "studies/d1z_subject_vm_prediction_learned_request_stop_pls0_v1/run_development.py",
+      "sha256": "fbcca6169bf3ff6c1a0d1c7db95dae52aed85343add7efd6278a9e3181c925d5"
+    },
+    {
+      "path": "studies/d1z_subject_vm_prediction_learned_request_stop_pls0_v1/independent_assessment.py",
+      "sha256": "7cab0706157856f44b4d850ced66ce3e461fc285b80901a2cdf21c2ef1568572"
+    },
+    {
+      "path": "studies/d1z_subject_vm_prediction_learned_request_stop_pls0_v1/owner_audit.json",
+      "sha256": "bad5e737efc5aa699ebc31f44e7add905265dd67a045e41473f042202245c032"
+    },
+    {
+      "path": "studies/d1z_subject_vm_prediction_learned_request_stop_pls0_v1/LOCAL_RUN_COMMANDS.md",
+      "sha256": "ee627c6608d13b6f0732ac5b5f3190001442b1e526bb0d354990962d97d3b838"
+    },
+    {
+      "path": "docs/迭代/v0.196_PRED_LS0_上下文依赖学习微步请求停止.md",
+      "sha256": "f1090a225422b423f7ac65d87f5ac9ad1928913b2f489fec08aca4720e0859ed"
+    }
+  ],
+  "canonical_sha256": "9501c5c14e295d50195f43876fd9492e04892ec2d1fa8fc2e9a653d22f929713"
+}

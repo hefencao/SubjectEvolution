@@ -1,0 +1,29 @@
+{
+  "schema": "se-subject-vm-pred-ls0-owner-audit-v1",
+  "stage": "PRED-LS0",
+  "status": "EXISTING_OWNER_COMPOSITION_ADMITTED",
+  "question": "Can an existing graph-produced Shared Recall request coordinate learn context-dependent request versus stop through existing local eligibility and delayed graph-owned feedback plasticity?",
+  "existing_owners": {
+    "request_carrier": "PRED-QE0 graph-token request emission / request_token_port threshold",
+    "request_consumer": "PRED-MS0/PRED-MR0 bounded same-world-tick Shared Recall scheduler; intentionally not consumed in this component assay",
+    "credit_carrier": "existing Subject Graph local eligibility on ordinary context->request edges",
+    "delayed_learning": "existing ObjectiveEvent feedback ingress + graph-owned feedback plasticity",
+    "internal_credit_reachability": "ATTR-IE0 separately qualifies internal microstep participation in the same distributed local-credit substrate"
+  },
+  "new_shared_owner_required": false,
+  "new_controller_required": false,
+  "mechanism_admission": "study-only composition of already-existing owners; no shared runtime mechanism is added",
+  "identifiability": {
+    "reciprocal_recoding": "benefit-a / benefit-b swaps which visible context makes an emitted request +Resource0 versus -Resource0",
+    "eligibility_cut": "same request graph and consequence, but context->request edges cannot carry local eligibility",
+    "consequence_zero": "same request graph and eligibility, but request creates zero Resource0 feedback",
+    "instrumental_stop_note": "negative learning is expected to stop soon after the request gate falls below threshold because no request means no further negative request consequence; therefore magnitude antisymmetry is not a valid gate"
+  },
+  "forbidden_shortcuts": [
+    "direct study-side writes to request token or learned parameter",
+    "benefit/harm context label supplied to feedback updater",
+    "Q/action-value, planner, new stop controller, second memory or topology owner",
+    "general-value or natural-task-benefit inference"
+  ],
+  "claim_boundary": "bounded lifetime learning of an existing request/stop carrier only; useful cognition and autonomous optimal depth remain unqualified"
+}

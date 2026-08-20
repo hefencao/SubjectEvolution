@@ -2082,6 +2082,66 @@
           "next_experiment_ids": []
         }
       ]
+    },
+    {
+      "issue_id": "ISSUE-PRED-LS0",
+      "status": "CLOSED_DEVELOPMENT_SUPPORTED",
+      "question": "Can the existing graph-produced Shared Recall request coordinate learn context-dependent request versus stop through existing local eligibility and delayed graph-owned feedback, without a new cognitive controller?",
+      "competing_explanations": [
+        {
+          "id": "HYP-PREDLS0-A-EXPOSURE",
+          "class": "A_signal_exposure_insufficient",
+          "status": "CLOSED_SUFFICIENT_FOR_BOUNDED_COMPONENT",
+          "statement": "If learning fails despite 64 balanced episodes with 32 opportunities per context, the bounded request consequence exposure is insufficient for this carrier.",
+          "evidence_ids": [
+            "EVID-PRED-LS0-DEVELOPMENT",
+            "EVID-PRED-LS0-INDEPENDENT"
+          ],
+          "next_experiment_ids": []
+        },
+        {
+          "id": "HYP-PREDLS0-B-OWNER",
+          "class": "B_owner_missing",
+          "status": "CLOSED_EXISTING_OWNER_COMPOSITION_SUPPORTED",
+          "statement": "QE0 request emission plus existing local eligibility and delayed feedback plasticity already form the required carrier/credit owners; LS0 tests composition before any new controller.",
+          "evidence_ids": [
+            "EVID-PRED-LS0-OWNER-AUDIT",
+            "EVID-PRED-LS0-DEVELOPMENT"
+          ],
+          "next_experiment_ids": []
+        },
+        {
+          "id": "HYP-PREDLS0-C-VALUE",
+          "class": "C_value_system_absent",
+          "status": "CONTROLLED_SCAFFOLD_NOT_GENERAL_VALUE",
+          "statement": "LS0 uses a bounded signed Resource0 consequence as study scaffold only; failure would not establish absence of a general value system and success would not qualify one.",
+          "evidence_ids": [
+            "EVID-PRED-LS0-DEVELOPMENT"
+          ],
+          "next_experiment_ids": []
+        },
+        {
+          "id": "HYP-PREDLS0-D-SELECTION",
+          "class": "D_selection_pressure_insufficient",
+          "status": "OPEN_OUTSIDE_COMPONENT_NATURAL_SELECTION_NOT_TESTED",
+          "statement": "The component uses repeated lifetime feedback rather than evolutionary selection; natural selection pressure for cognitive depth remains a later independent question.",
+          "evidence_ids": [
+            "EVID-PRED-LS0-DEVELOPMENT"
+          ],
+          "next_experiment_ids": []
+        },
+        {
+          "id": "HYP-PREDLS0-E-IDENTIFIABILITY",
+          "class": "E_task_not_identifiable",
+          "status": "CLOSED_RECIPROCAL_AND_CAUSAL_CUTS_SUPPORTED",
+          "statement": "Reciprocal benefit recoding plus eligibility-cut and consequence-zero isolate learned request polarity from context name, initial threshold and uncontrolled learning routes.",
+          "evidence_ids": [
+            "EVID-PRED-LS0-DEVELOPMENT",
+            "EVID-PRED-LS0-INDEPENDENT"
+          ],
+          "next_experiment_ids": []
+        }
+      ]
     }
   ],
   "mechanism_proposals": [
