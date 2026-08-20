@@ -2193,6 +2193,27 @@
       ],
       "result": "Source review finds PRED-LS0 directly conditions signed Resource0 consequence on whether the request bit fired, so it is carrier-plasticity rather than useful cognition-control evidence. Existing ThoughtEvent storage/parent DAG and QE0/MS0 provide persistence/re-entry substrate, but feedback plasticity consumes local/policy eligibility and does not traverse historical ThoughtEvent identity/DAG; delayed credit to initial Goal formation is therefore the principal unresolved owner boundary.",
       "claim_boundary": "Architecture review only; no new Goal owner/runtime mechanism/experiment is admitted. Desire is parked hypothesis-only."
+    },
+    {
+      "id": "EVID-PRED-PC0-OWNER-AUDIT",
+      "experiment_id": "PRED-PC0",
+      "class": "ARCHITECTURE_SOURCE_REVIEW",
+      "artifacts": [
+        "docs/alignment/PROCESS_CREDIT_TEACHER_ALIGNMENT.md",
+        "docs/results/PRED_PC0_PROCESS_CREDIT_OWNER_AUDIT.md"
+      ],
+      "result": "Source audit finds stable ThoughtEvent/cognition identity, prediction predicted-vs-realized self-supervision evidence, and knowledge-source signed-quality/evidence/delay with downstream social reliability learning already exist. Current local eligibility is one aggregate node/edge carrier refreshed across cognition steps, so a delayed assessor cannot exactly bind different scores to request/prediction steps. Admit only a bounded step-local process-training credit carrier/ABI for component qualification.",
+      "claim_boundary": "Architecture/owner audit only; no process-learning, Goal, TeacherNetwork, general reward/Q/planner, Desire or topology claim."
+    },
+    {
+      "id": "EVID-PRED-PC0-DIAGNOSTIC",
+      "experiment_id": "PRED-PC0",
+      "class": "DIAGNOSTIC",
+      "status": "SUPPORTED_10_OF_10_EXCLUDED_FROM_DEVELOPMENT",
+      "summary": "Pre-freeze 74091..74100: correct step identity binding is separable from matched shuffled binding, positive terminal-only role ambiguity, and process-cut; no fresh 741xx run.",
+      "artifacts": [
+        "docs/results/PRED_PC0_PROCESS_CREDIT_DIAGNOSTIC.md"
+      ]
     }
   ]
 }

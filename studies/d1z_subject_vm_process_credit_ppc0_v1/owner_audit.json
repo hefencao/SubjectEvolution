@@ -1,0 +1,17 @@
+{
+  "schema": "se-subject-vm-pred-pc0-owner-audit-v1",
+  "stage": "PRED-PC0",
+  "status": "BOUNDED_PROCESS_CREDIT_GAP_ADMITTED",
+  "existing_owners": {
+    "cognition_identity": "ThoughtEvent event_id + cognition_ordinal + IT0 ordered internal persistence",
+    "objective_self_evidence": "prediction settlement predicted/realized/error keyed by event identity",
+    "knowledge_teacher_evidence": "KnowledgeVerificationCreditAudit source_subject_id + signed_quality + evidence + delay",
+    "learned_parameters": "existing node_learned_bias_delta / edge_learned_forward_gate_delta with feedback-plasticity bounds"
+  },
+  "missing_operation": "exact step-local eligibility contribution must remain bindable to one cognition identity long enough for process assessment",
+  "manual_teacher_role": "training-only deterministic/external assessor; not a permanent Subject owner",
+  "knowledge_self_teacher_role": "evidence-only until reliability/interpretation route is separately qualified",
+  "new_teacher_network_required": false,
+  "goal_owner_required": false,
+  "desire_status": "PARKED_HYPOTHESIS_ONLY"
+}

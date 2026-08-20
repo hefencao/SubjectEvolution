@@ -1,6 +1,6 @@
 {
   "format_version": 1,
-  "active_experiment_id": "PRED-GOAL-R0",
+  "active_experiment_id": "PRED-PC0",
   "next_experiment_ids": [],
   "experiments": [
     {
@@ -2595,6 +2595,65 @@
       "stop_first_enforced": false,
       "formal_evidence": false,
       "next_experiment_ids": []
+    },
+    {
+      "id": "PRED-PC0",
+      "status": "DIAGNOSTIC_SUPPORTED_PREREG_SOURCE_PENDING",
+      "evidence_class": "ARCHITECTURE_COMPONENT",
+      "source_doc": "docs/迭代/v0.198_PRED_PC0_多源过程评价与逐认知信用.md",
+      "purpose": "Qualify that cognition process scores bound to the exact step-local credit carrier teach distinct request/prediction-like steps better than matched terminal-only or misbound scores, without introducing a permanent teacher/critic owner.",
+      "stop_conditions": [
+        "Stop if the study requires semantic Goal/correct-Action labels to enter the Subject graph rather than remaining assessor-side reference.",
+        "Stop if a full historical graph snapshot/path, second memory, TeacherNetwork, Q/planner or topology owner is required.",
+        "Stop if process and shuffled-process arms cannot be made identical except for cognition-identity binding.",
+        "Do not infer Goal formation or natural-task solving from this component qualification."
+      ],
+      "support_conditions": [
+        "Correct process-credit binding produces the preregistered reciprocal step-specific learned direction.",
+        "Terminal-only matched information cannot solve the step-identity ambiguity under the symmetric fixture.",
+        "Shuffled-process receives the same score multiset but learns the wrong reciprocal mapping.",
+        "Process-cut preserves assessment records but has exact-zero process-driven learned delta.",
+        "Independent raw-only assessor reproduces every gate."
+      ],
+      "protocol": {
+        "assessor": "deterministic task-specific training middleware first",
+        "assessed_aspects": [
+          "request-like cognition step",
+          "prediction-like cognition step"
+        ],
+        "controls": [
+          "terminal-only",
+          "shuffled-process",
+          "process-cut"
+        ],
+        "recoding": "reciprocal step-role target recoding",
+        "runtime_scope": "study-only until diagnostic establishes identifiable process-credit effect"
+      },
+      "interpretation": "Process-supervision substrate only; teacher sources remain provenance-bearing roles. Goal qualification is blocked until this layer is supported.",
+      "new_mechanism": true,
+      "mechanism_scope": "bounded training middleware / step-local credit binding; no permanent semantic owner",
+      "evidence_ids": [
+        "EVID-PRED-PC0-OWNER-AUDIT",
+        "EVID-PRED-PC0-DIAGNOSTIC"
+      ],
+      "stop_first_enforced": true,
+      "formal_evidence": false,
+      "next_experiment_ids": [],
+      "discriminates_explanations": [
+        "HYP-PREDGOALR0-A-EXPOSURE",
+        "HYP-PREDGOALR0-B-OWNER",
+        "HYP-PREDGOALR0-C-VALUE",
+        "HYP-PREDGOALR0-D-SELECTION",
+        "HYP-PREDGOALR0-E-IDENTIFIABILITY"
+      ],
+      "mechanism_admission": {
+        "unexplained_observation_evidence_ids": [
+          "EVID-PRED-LS0-DEVELOPMENT",
+          "EVID-PRED-GOAL-R0-SOURCE-REVIEW",
+          "EVID-PRED-PC0-OWNER-AUDIT"
+        ],
+        "existing_mechanisms_inadequate_reason": "Existing aggregate local eligibility cannot preserve which same-tick cognition step earned a later assessor score; LS0 only showed direct request-carrier shaping, not cognition-identity process credit."
+      }
     }
   ]
 }

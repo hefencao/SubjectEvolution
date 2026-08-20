@@ -54,10 +54,14 @@ transient observation / task cue
         -> content-bearing next request when more cognition is useful
         -> bounded microstep / later cognition
         -> Action / world consequence
-        -> delayed credit to the routes that formed, preserved and reused the Goal
+        -> process assessment of the request/prediction/intermediate cognition
+        -> step-local credit to the routes that earned that assessment
+        -> terminal/world outcome calibrates the trajectory and assessor reliability
 ```
 
-A meaningful stop is then not trained with `stop = reward` or `request = punishment`. It emerges when the current latent/task state no longer produces a useful Goal-conditioned next operation. Operational no-request may be the final scheduler signal, but its learning cause must come from downstream task consequences rather than direct request-contingent shaping.
+A meaningful stop is then not trained with `stop = reward` or `request = punishment`. It emerges when the current latent/task state no longer produces a useful Goal-conditioned next operation. Operational no-request may be the final scheduler signal, but its learning cause should come from assessed downstream cognition/task evidence rather than direct request-contingent shaping.
+
+**Process-credit correction:** do not make distant terminal consequence the primary teacher for every prior Goal/request step. Process assessment should score the individual request, prediction and intermediate ThoughtEvent that earned evidence; terminal outcome remains trajectory calibration/residual evidence. The authoritative teacher/credit boundary is `PROCESS_CREDIT_TEACHER_ALIGNMENT.md`.
 
 ## 5. Prediction and General Solver should couple through shared latent state, not collapse into one owner
 
@@ -124,4 +128,4 @@ No new runtime mechanism is admitted by this alignment review. Existing owners r
 - IT0 intermediate ThoughtEvent persistence;
 - existing eligibility / delayed feedback plasticity.
 
-The next implementation, if any, must first show which of these existing owners cannot express Goal persistence, recurrent causal re-entry, completion-sensitive cessation, or delayed task credit. Until then, new Goal/stop/controller/Q/planner/value/topology owners remain blocked.
+The next implementation, if any, must first close the process-credit addressability gap described in `PROCESS_CREDIT_TEACHER_ALIGNMENT.md`: existing aggregate local eligibility is not an exact identity-bound carrier for separately scored cognition steps. Until that bounded training substrate is qualified, do not run a Goal qualification and do not add Goal/stop/controller/Q/planner/value/topology owners.
