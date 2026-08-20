@@ -35,7 +35,7 @@ def test_sg44_keeps_causal_floors_but_removes_exclusivity_requirement() -> None:
 
 
 def test_sg44_stage_authority_defers_prediction_layer() -> None:
-    text=Path('docs/迭代/v0.193_归因能力边界与预测泛化阶段分层.md').read_text(encoding='utf-8')
+    text=Path('docs/alignment/ATTRIBUTION_PREDICTION_STAGE_BOUNDARY.md').read_text(encoding='utf-8')
     assert '显式 prediction layer 暂不进入 ATTR-01' in text
     assert '泛化学习 + 拓扑结构' in text
 
