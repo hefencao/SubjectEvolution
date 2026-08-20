@@ -1382,6 +1382,22 @@
         "EVID-ATTR-IE0-DEVELOPMENT"
       ],
       "source_doc": "docs/results/ATTR_LQ1F_TEMPORAL_IDENTIFIABILITY_ROOT_CAUSE.md"
+    },
+    {
+      "id": "DEC-PRED-LS0-ADMISSION",
+      "status": "ACTIVE",
+      "decision": "Post-ATTR mainline recovery resumes PRED at learned request/stop, not at a new scheduler/controller. Admit PRED-LS0 as a bounded existing-owner component: graph-token request coordinate + ordinary local eligibility + request-contingent signed Resource0 feedback. Do not consume request into MS0 in this first qualification and do not infer natural-task usefulness.",
+      "evidence_ids": [
+        "EVID-PRED-QE0-DEVELOPMENT",
+        "EVID-PRED-MS0-DEVELOPMENT",
+        "EVID-PRED-MR0-DEVELOPMENT",
+        "EVID-PRED-IT0-DEVELOPMENT-V2",
+        "EVID-ATTR-IE0-DEVELOPMENT",
+        "EVID-PRED-LS0-OWNER-AUDIT",
+        "EVID-PRED-LS0-DIAGNOSTIC"
+      ],
+      "source_doc": "docs/迭代/v0.196_PRED_LS0_上下文依赖学习微步请求停止.md",
+      "next_experiment_ids": []
     }
   ]
 }

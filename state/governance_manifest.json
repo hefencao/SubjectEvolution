@@ -14,8 +14,8 @@
     "docs/ARCHITECTURE.md",
     "docs/PARTITIONED_SUBJECT_GRAPH_VM.md",
     "docs/alignment/SUBJECT_GRAPH_UNIFIED_CAPABILITY_ALIGNMENT.md",
-    "docs/alignment/THOUGHT_ATTRIBUTION_MAINLINE.md",
-    "docs/alignment/ATTRIBUTION_PREDICTION_STAGE_BOUNDARY.md",
+    "docs/alignment/PREDICTION_CONTEXT_ALIGNMENT.md",
+    "docs/alignment/DEEP_PREDICTION_RECALL_LATENT_ALIGNMENT.md",
     "docs/PROJECT_STATUS.md",
     "docs/SCIENTIFIC_ISSUES.md",
     "docs/THOUGHT_EVENT_LANGUAGE_COGNITION.md"
@@ -27,14 +27,14 @@
     "state/decision_ledger.json",
     "state/evidence_ledger.json"
   ],
-  "active_research_line": "ATTR-LQ1F-FORMAL-BOUNDARY-CLOSED",
+  "active_research_line": "PRED-LS0-LEARNED-REQUEST-STOP",
   "active_task": {
-    "id": "ATTR-LQ1F",
-    "type": "FORMAL_STUDY",
-    "status": "COMPLETE_FORMAL_NOT_SUPPORTED_TEMPORAL_IDENTIFIABILITY_BOUNDARY",
-    "purpose": "Freeze fresh formal 6/8 negative and its retained-context temporal-identifiability root cause without rescoring LQ0/LQ1 or changing SG-44/SG-57 bounded claims."
+    "id": "PRED-LS0",
+    "type": "DEVELOPMENT_STUDY",
+    "status": "DESIGN_IMPLEMENTED_NOT_PREREGISTERED",
+    "purpose": "Qualify context-dependent learned request/stop over existing request/eligibility/feedback owners before testing whether extra cognition improves a natural task."
   },
-  "active_experiment_id": "ATTR-LQ1F",
+  "active_experiment_id": "PRED-LS0",
   "next_experiment_ids": [],
   "hard_blocks": [
     "TOPO-T0"
@@ -84,8 +84,8 @@
       "docs/alignment/SUBJECT_GRAPH_UNIFIED_CAPABILITY_ALIGNMENT.md"
     ],
     "active_read": [
-      "docs/alignment/THOUGHT_ATTRIBUTION_MAINLINE.md",
-      "docs/alignment/ATTRIBUTION_PREDICTION_STAGE_BOUNDARY.md"
+      "docs/alignment/PREDICTION_CONTEXT_ALIGNMENT.md",
+      "docs/alignment/DEEP_PREDICTION_RECALL_LATENT_ALIGNMENT.md"
     ],
     "research_line_map": {
       "ATTR": [
@@ -103,8 +103,11 @@
     "DEC-SG57-STAGE-BOUNDARY",
     "DEC-STATE-FIRST-GOVERNANCE",
     "DEC-FAILURE-COMPETITION",
-    "DEC-ATTR-BM0-ROOT-CAUSE",
-    "DEC-ATTR-LQ1F-FORMAL-NEGATIVE",
-    "DEC-ATTR-LQ1F-TEMPORAL-BOUNDARY"
+    "DEC-PRED-QE0-DEVELOPMENT",
+    "DEC-PRED-MS0-DEVELOPMENT",
+    "DEC-PRED-MR0-DEVELOPMENT",
+    "DEC-PRED-IT0-DEVELOPMENT-V2",
+    "DEC-ATTR-IE0-DEVELOPMENT",
+    "DEC-PRED-LS0-ADMISSION"
   ]
 }

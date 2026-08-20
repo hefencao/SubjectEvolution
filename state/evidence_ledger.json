@@ -2126,6 +2126,27 @@
         "studies/d1z_subject_vm_layered_attribution_qualification_alq1f_v1/frozen/temporal_identifiability_root_cause.json"
       ],
       "result": "Frozen-source replay shows retained ordinary early/late policy eligibility ages are both 0 at delayed feedback, while internal early/late ages remain separated (exposure 2/0; defense 3/1). LQ1 retained-context cross-world stage refinement is therefore not robustly identifiable; no owner or Action-mapping gap is supported."
+    },
+    {
+      "id": "EVID-PRED-LS0-OWNER-AUDIT",
+      "experiment_id": "PRED-LS0",
+      "class": "OWNER_AUDIT",
+      "artifacts": [
+        "studies/d1z_subject_vm_prediction_learned_request_stop_pls0_v1/owner_audit.json",
+        "docs/迭代/v0.196_PRED_LS0_上下文依赖学习微步请求停止.md"
+      ],
+      "result": "Existing QE0 graph-token request coordinate, ordinary local eligibility and delayed graph-owned feedback plasticity are sufficient owners for a request/stop component assay; no controller/Q/planner/shared runtime mechanism admitted.",
+      "claim_boundary": "Owner composition only; no learned-use result yet."
+    },
+    {
+      "id": "EVID-PRED-LS0-DIAGNOSTIC",
+      "experiment_id": "PRED-LS0",
+      "class": "DIAGNOSTIC_DESIGN_ONLY",
+      "artifacts": [
+        "docs/迭代/v0.196_PRED_LS0_上下文依赖学习微步请求停止.md"
+      ],
+      "result": "Pre-freeze diagnostic family 73891..73900: 10/10 supports reciprocal learned request/stop and exact-zero causal cuts. The initial magnitude-antisymmetry draft gate was rejected before fresh seeds because instrumental stopping correctly ends further negative exposure.",
+      "claim_boundary": "Design-only; 7389x/73900 excluded from development evidence; no 73901..73908 run."
     }
   ]
 }

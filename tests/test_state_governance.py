@@ -114,7 +114,8 @@ def test_alignment_authority_and_active_decisions_are_machine_resolved() -> None
     manifest = _json("state/governance_manifest.json")
     alignment = manifest["alignment_authority"]
     assert alignment["always_read"] == ["docs/alignment/SUBJECT_GRAPH_UNIFIED_CAPABILITY_ALIGNMENT.md"]
-    assert alignment["active_read"] == alignment["research_line_map"]["ATTR"]
+    line_key = manifest["active_research_line"].split("-", 1)[0]
+    assert alignment["active_read"] == alignment["research_line_map"][line_key]
     for relative in [*alignment["always_read"], *alignment["active_read"]]:
         assert relative in manifest["authority_order"]
         assert (ROOT / relative).is_file()
@@ -138,28 +139,23 @@ def test_handoff_validator_requires_state_and_stage_purpose(tmp_path: Path) -> N
     bad.write_text("# handoff\nSG-57\n", encoding="utf-8")
     assert validate_handoff_text(ROOT, bad, state)
 
+    manifest = state["state/governance_manifest.json"]
+    experiments = {item["id"]: item for item in state["state/experiment_registry.json"]["experiments"]}
+    required = [
+        "# handoff",
+        "state/governance_manifest.json",
+        "state/capability_registry.json",
+        "state/experiment_registry.json",
+        "state/hypothesis_ledger.json",
+        "state/decision_ledger.json",
+        "state/evidence_ledger.json",
+        *manifest["handoff_required_tokens"],
+        *manifest["alignment_authority"]["always_read"],
+        *manifest["alignment_authority"]["active_read"],
+        experiments[manifest["active_experiment_id"]]["source_doc"],
+    ]
     good = tmp_path / "good.md"
-    good.write_text(
-        "\n".join(
-            [
-                "# handoff",
-                "state/governance_manifest.json",
-                "state/capability_registry.json",
-                "state/experiment_registry.json",
-                "state/hypothesis_ledger.json",
-                "state/decision_ledger.json",
-                "state/evidence_ledger.json",
-                "SG-57",
-                "知识传播",
-                "泛化学习",
-                "docs/alignment/SUBJECT_GRAPH_UNIFIED_CAPABILITY_ALIGNMENT.md",
-                "docs/alignment/THOUGHT_ATTRIBUTION_MAINLINE.md",
-                "docs/alignment/ATTRIBUTION_PREDICTION_STAGE_BOUNDARY.md",
-                "docs/迭代/v0.194_ATTR_LQ1F_最终Action映射分层归因正式确认.md",
-            ]
-        ),
-        encoding="utf-8",
-    )
+    good.write_text("\n".join(required), encoding="utf-8")
     assert validate_handoff_text(ROOT, good, state) == []
 
 
