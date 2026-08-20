@@ -2,7 +2,7 @@
 
 > **研究线级长期对齐权威。规范语言：中文。** PRED / 深层认知在 PRED-LS0 之后必须读取本文。本文只重新约束 `request/stop` 与 Goal 的含义，不新增语义化 Goal owner。Desire 仅作为搁置假设记录。代码标识、协议字段和任务标签保持原文。
 
-状态：**PRED-GOAL-PC1 DIAGNOSTIC-SUPPORTED / TARGET FREEZE NEXT**。
+状态：**PRED-GOAL-PC1 TARGET FROZEN / FRESH DEVELOPMENT NEXT**。
 
 ## 1. PRED-LS0 不是“认知控制已经学会”的资格证明
 

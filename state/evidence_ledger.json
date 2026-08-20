@@ -2267,6 +2267,17 @@
         "docs/results/PRED_GOAL_PC1_COMPOSITION_DIAGNOSTIC.md"
       ],
       "claim_boundary": "Diagnostic/preregistration design evidence only; no Goal/process composition capability claim and no fresh development evidence."
+    },
+    {
+      "id": "EVID-PRED-GOAL-PC1-TARGET-FREEZE",
+      "experiment_id": "PRED-GOAL-PC1",
+      "class": "PREREGISTRATION_TARGET",
+      "status": "FROZEN_UNRUN",
+      "summary": "Canonical target a3b276c7666952a6e917c97bd2c489cbbdc3898d95def762099f94596e5c7622; 12 source identities from preregistration source c4754d7f2792ae583aad098c35f19e0931f2a2b0; fresh 74301..74308 have not run before target freeze.",
+      "artifacts": [
+        "studies/d1z_subject_vm_goal_process_composition_pgpc1_v1/target.json"
+      ],
+      "claim_boundary": "Preregistration identity only; no development support claim."
     }
   ]
 }

@@ -2,7 +2,7 @@
 
 > **研究线级长期对齐权威。规范语言：中文。** PRED / Goal-driven cognition 在 PRED-GOAL-R0 之后必须读取本文。本文规定 request、prediction、Goal/subgoal update 与其它 ThoughtEvent 如何获得训练 credit；不新增永久 `TeacherNetwork`、语义化 reward port 或 Goal/Q owner。代码标识、协议字段和任务标签保持原文。
 
-状态：**PRED-PC0 DEVELOPMENT-SUPPORTED / PRED-GOAL-PC1 PREREGISTRATION READY**。
+状态：**PRED-PC0 DEVELOPMENT-SUPPORTED / PRED-GOAL-PC1 TARGET FROZEN**。
 
 ## 1. 为什么复杂 cognition 不能主要依赖 terminal-only credit
 

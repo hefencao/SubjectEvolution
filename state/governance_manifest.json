@@ -29,12 +29,12 @@
     "state/decision_ledger.json",
     "state/evidence_ledger.json"
   ],
-  "active_research_line": "PRED-GOAL-PC1-DIAGNOSTIC-SUPPORTED-TARGET-FREEZE-NEXT",
+  "active_research_line": "PRED-GOAL-PC1-TARGET-FROZEN-DEVELOPMENT-NEXT",
   "active_task": {
     "id": "PRED-GOAL-PC1",
     "type": "EXPERIMENT",
-    "status": "PREREGISTRATION_READY_DIAGNOSTIC_SUPPORTED",
-    "purpose": "Freeze the Chinese-authoritative PRED-GOAL-PC1 deferred-cue Goal re-entry × process-credit composition target; no fresh 743xx before target freeze."
+    "status": "TARGET_FROZEN_DEVELOPMENT_READY",
+    "purpose": "Run only frozen fresh 74301..74308 after canonical target a3b276c7 verifies; no gate/scorer/seed changes."
   },
   "active_experiment_id": "PRED-GOAL-PC1",
   "next_experiment_ids": [],
