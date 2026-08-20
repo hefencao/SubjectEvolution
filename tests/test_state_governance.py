@@ -159,10 +159,34 @@ def test_handoff_validator_requires_state_and_stage_purpose(tmp_path: Path) -> N
     assert validate_handoff_text(ROOT, good, state) == []
 
 
+
+def test_active_normative_authority_is_chinese_first() -> None:
+    manifest = _json("state/governance_manifest.json")
+    language = manifest["language_authority"]
+    assert language["normative_language"] == "zh-CN"
+    assert set(language["required_scopes"]) == {
+        "alignment_authority.always_read",
+        "alignment_authority.active_read",
+        "active_experiment.source_doc",
+    }
+    experiments = {item["id"]: item for item in _json("state/experiment_registry.json")["experiments"]}
+    active_source = experiments[manifest["active_experiment_id"]]["source_doc"]
+    paths = [
+        *manifest["alignment_authority"]["always_read"],
+        *manifest["alignment_authority"]["active_read"],
+        active_source,
+    ]
+    minimum = int(language["minimum_han_characters"])
+    for relative in paths:
+        text = (ROOT / relative).read_text(encoding="utf-8")
+        han_count = sum(1 for ch in text if "\u4e00" <= ch <= "\u9fff")
+        assert han_count >= minimum, (relative, han_count, minimum)
+
+
 def test_governance_check_passes_on_repository_authority() -> None:
     report = governance_check(ROOT)
     assert report["status"] == "ok", report["errors"]
-    assert set(report["checks"]) == {f"G{index:03d}" for index in range(1, 14)}
+    assert set(report["checks"]) == {f"G{index:03d}" for index in range(1, 15)}
 
 
 def test_replay_summary_is_concise_and_json_remains_available(

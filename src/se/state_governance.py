@@ -32,7 +32,7 @@ CANONICAL_FAILURE_CLASSES = (
 )
 IMPLEMENTED_CHECK_IDS = {
     "G001", "G002", "G003", "G004", "G005", "G006", "G007", "G008", "G009", "G010", "G011",
-    "G012", "G013"
+    "G012", "G013", "G014"
 }
 _FORMAL_CLASSES = {"FORMAL", "FORMAL_DIAGNOSTIC"}
 _PREREG_STATUSES = {"PREREGISTERED", "FORMAL_READY", "RUNNING", "COMPLETE", "FORMAL_QUALIFIED", "FORMAL_NEGATIVE"}
@@ -465,6 +465,46 @@ def governance_check(
             errors.append(f"G013 selected active decision {decision_id} is stale: status={status}")
     if not any(message.startswith("G013") for message in errors):
         checks["G013"] = "manifest explicitly selects current decisions and excludes superseded directives"
+
+    # G014: active normative authority must be Chinese-first.  Technical
+    # identifiers may remain English, but active alignment/source documents
+    # cannot leave the actual normative constraints in English-only prose.
+    language = manifest.get("language_authority", {})
+    normative_language = str(language.get("normative_language", ""))
+    min_han = int(language.get("minimum_han_characters", 80) or 80)
+    if normative_language != "zh-CN":
+        errors.append(f"G014 normative_language must be zh-CN, got {normative_language!r}")
+    required_scopes = {
+        "alignment_authority.always_read",
+        "alignment_authority.active_read",
+        "active_experiment.source_doc",
+    }
+    configured_scopes = {str(item) for item in language.get("required_scopes", [])}
+    if configured_scopes != required_scopes:
+        errors.append(
+            "G014 language_authority.required_scopes must exactly cover active alignment and active experiment source_doc"
+        )
+    chinese_authorities = [*required_alignment]
+    if active_source_doc:
+        chinese_authorities.append(str(active_source_doc))
+    for relative in chinese_authorities:
+        path = project / relative
+        if not path.is_file():
+            continue
+        text = path.read_text(encoding="utf-8")
+        han_count = sum(1 for ch in text if "\u4e00" <= ch <= "\u9fff")
+        if han_count < min_han:
+            errors.append(
+                f"G014 active normative authority lacks sufficient Chinese body: {relative} "
+                f"({han_count} Han chars < {min_han})"
+            )
+    agents = (project / "AGENTS.md").read_text(encoding="utf-8")
+    project_governance = (project / "docs/PROJECT_GOVERNANCE.md").read_text(encoding="utf-8")
+    for owner, text in (("AGENTS.md", agents), ("docs/PROJECT_GOVERNANCE.md", project_governance)):
+        if "中文是活动规范" not in text:
+            errors.append(f"G014 {owner} lost Chinese normative-language authority rule")
+    if not any(message.startswith("G014") for message in errors):
+        checks["G014"] = "active alignment and experiment authorities carry Chinese normative text"
 
     return {
         "schema": "se-state-governance-check-v1",
