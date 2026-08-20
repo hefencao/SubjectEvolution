@@ -70,13 +70,14 @@ def test_frozen_target_keeps_scientific_sources_while_active_mainline_doc_may_ev
     assert target["canonical_sha256"] == "391b440be46f8c1efb14915f8e3ed576785192b231de5ca4abc2e7fbd243772c"
     core = {k: v for k, v in target.items() if k not in {"canonical_sha256", "source_identity"}}
     assert core == sg54.target_payload()
-    active_authority = "docs/迭代/v0.193_思维链分层归因主实验链路.md"
+    historical_live_bound_path = "docs/迭代/v0.193_思维链分层归因主实验链路.md"
+    active_authority = "docs/alignment/THOUGHT_ATTRIBUTION_MAINLINE.md"
     for row in target["source_identity"]:
-        if row["path"] == active_authority:
+        if row["path"] == historical_live_bound_path:
             continue
         path = root / row["path"]
         assert hashlib.sha256(path.read_bytes()).hexdigest() == row["sha256"], row["path"]
-    # The mainline authority is intentionally live after SG-54; verify semantic continuity instead of stale SHA identity.
+    # SG-54 historically allowed this source to evolve; current live semantics now reside in stable alignment.
     stage = (root / active_authority).read_text(encoding="utf-8")
     assert "SG-54" in stage
     assert "resource0" in stage
