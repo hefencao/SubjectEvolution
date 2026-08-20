@@ -1,0 +1,122 @@
+{
+  "schema": "se-subject-vm-pred-pc0-target-v1",
+  "stage": "PRED-PC0",
+  "evidence_class": "DEVELOPMENT",
+  "development_seeds": [
+    74101,
+    74102,
+    74103,
+    74104,
+    74105,
+    74106,
+    74107,
+    74108
+  ],
+  "diagnostic_seeds_excluded": [
+    74091,
+    74092,
+    74093,
+    74094,
+    74095,
+    74096,
+    74097,
+    74098,
+    74099,
+    74100
+  ],
+  "parameters": {
+    "training_episodes": 4,
+    "step_scale": 0.125,
+    "minimum_process_margin": 0.5,
+    "minimum_wrong_margin": 0.5,
+    "equality_tolerance": 1e-07
+  },
+  "recodings": [
+    "request-positive",
+    "prediction-positive"
+  ],
+  "arms": [
+    "process-credit",
+    "terminal-only",
+    "shuffled-process",
+    "process-cut"
+  ],
+  "protocol": {
+    "teacher": "deterministic task-specific training middleware only; score reference is not a Subject Graph input",
+    "cognition_steps": "two symmetric step-local eligibility contributions, observer-labelled request-like and prediction-like",
+    "process_credit": "bind one signed score to the exact ThoughtEvent-style event identity/cognition ordinal that earned it",
+    "terminal_only": "same two step contributions receive one final scalar without step identity; symmetric fixture makes role assignment unidentifiable",
+    "shuffled_process": "same score multiset and same steps, but scores are bound to the wrong cognition identity",
+    "process_cut": "assessment records exist but no process-supervision write occurs"
+  },
+  "stop_conditions": [
+    "Stop if source/score/identity cannot remain outside the Subject Graph semantic inputs.",
+    "Stop if process-vs-shuffled differs in score magnitudes/distribution rather than only cognition identity binding.",
+    "Stop if a TeacherNetwork, Q/planner, second memory, semantic Goal label, full historical graph snapshot or topology owner is required.",
+    "Do not infer Goal formation, natural-task reasoning, learned assessor reliability or endogenous self-teaching from PC0."
+  ],
+  "support_conditions": [
+    "Correct process binding learns reciprocal signed step-specific edge deltas with desired margin >=0.5 in both recodings.",
+    "Shuffled binding learns the wrong reciprocal mapping with margin <=-0.5 while receiving the same score multiset.",
+    "Terminal-only keeps the symmetric step delta difference at exact numerical zero and cannot resolve role identity.",
+    "Process-cut has exact-zero learned delta; unrelated edges and node learned biases stay exact-zero.",
+    "All 8 fresh development seeds and an independent raw-only assessor pass every gate."
+  ],
+  "claim_boundary": "bounded training-time cognition-identity process-credit binding and direct manual/objective supervision only; not Goal, autonomous teacher, social/self trust, useful request/prediction semantics, natural-task benefit, Q/planner/value or topology",
+  "formal_evidence": false,
+  "source_identity": [
+    {
+      "path": "src/se/subject_vm/process_supervision.py",
+      "sha256": "37b065c021215fb7093b22b034f928bda10d7b46b937c70761a79fe8993c2eaf"
+    },
+    {
+      "path": "src/se/subject_vm/activation.py",
+      "sha256": "ceef83f5570aed8415682a836ede2cf14762abd716bcf4b0434ddcd34d976188"
+    },
+    {
+      "path": "src/se/subject_vm/eligibility.py",
+      "sha256": "0248c7aa7140831aa85c64c75c46ec4721268dec9040d12f5fbf6da43016f5a9"
+    },
+    {
+      "path": "src/se/subject_vm/storage.py",
+      "sha256": "989b8bfe4223679447dad3c6d343dda348390a569b4cd8a002511728dcade092"
+    },
+    {
+      "path": "src/se/experiments/subject_vm_process_credit_pc0.py",
+      "sha256": "923772778615695fb40e1b7902c62f4a5b0a40759f736a458fb175a7d2646080"
+    },
+    {
+      "path": "tests/test_subject_vm_pred_pc0_process_credit.py",
+      "sha256": "1715ea4ac3672445a82227deec4bb501570f76736e19ea48003a4dcc75b838fe"
+    },
+    {
+      "path": "studies/d1z_subject_vm_process_credit_ppc0_v1/run_development.py",
+      "sha256": "074f34e7deeddbf3be4661ed40f56f3508760e64c4647bdace4ac96320904c8d"
+    },
+    {
+      "path": "studies/d1z_subject_vm_process_credit_ppc0_v1/independent_assessment.py",
+      "sha256": "60c3dd5b96a2e6ca308e92888ee15529e34b8d78fd91b1208c72d3103d59bc8c"
+    },
+    {
+      "path": "studies/d1z_subject_vm_process_credit_ppc0_v1/LOCAL_RUN_COMMANDS.md",
+      "sha256": "fb787d6acd9dd2a0598dd9dd0e9abb86f60950f92a3ef40df1a9a6d3861abfed"
+    },
+    {
+      "path": "studies/d1z_subject_vm_process_credit_ppc0_v1/owner_audit.json",
+      "sha256": "77ee6390ebfc82ef2d3edd377a8c793b1743fe6c3885bf5c089f00e32cdec501"
+    },
+    {
+      "path": "docs/alignment/PROCESS_CREDIT_TEACHER_ALIGNMENT.md",
+      "sha256": "1e2faae0a69e7688ab04c302f56c0776b516582d407aed7948aa936ea70437d4"
+    },
+    {
+      "path": "docs/results/PRED_PC0_PROCESS_CREDIT_DIAGNOSTIC.md",
+      "sha256": "77eb401b12905b39c2a034ceb92f11547767aa4ff5311dce01519f40a704b484"
+    },
+    {
+      "path": "docs/迭代/v0.198_PRED_PC0_多源过程评价与逐认知信用.md",
+      "sha256": "2fbfc679ead3418b0f42eb9a4cf7b472a04070e42b4c6053461ea164468190f0"
+    }
+  ],
+  "canonical_sha256": "8536c44810f6afda1d4e1ce680e9dce8325e451bd19290280d64c5e4add7a579"
+}

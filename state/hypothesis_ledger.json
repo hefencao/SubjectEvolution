@@ -2145,8 +2145,8 @@
     },
     {
       "issue_id": "ISSUE-PRED-GOAL-R0",
-      "status": "ACTIVE",
-      "question": "Can useful cognitive continue/stop emerge from persistent Goal-like latent ThoughtEvent state and downstream task consequence using existing memory/recall/microstep/credit owners, rather than direct reinforcement of a request bit?",
+      "status": "BLOCKED_ON_PROCESS_CREDIT_QUALIFICATION",
+      "question": "Can Goal-like latent state be learned through repeated process-supervised request/prediction/solver usefulness rather than direct request shaping or terminal-only long-range credit?",
       "competing_explanations": [
         {
           "id": "HYP-PREDGOALR0-A-EXPOSURE",
@@ -2173,10 +2173,11 @@
         {
           "id": "HYP-PREDGOALR0-C-VALUE",
           "class": "C_value_system_absent",
-          "status": "OPEN_DELAYED_CREDIT_SEMANTICS_REVIEW",
-          "statement": "Goal formation/maintenance may require a usable delayed value/credit interpretation. A future assay must separate this from Goal memory/re-entry rather than directly label Goal/request as good or bad.",
+          "status": "REFINED_PROCESS_ASSESSMENT_REQUIRED",
+          "statement": "The principal learning gap is not merely delayed terminal value: complex cognition requires provenance-bearing per-step assessment of request/prediction/intermediate ThoughtEvents. Terminal outcome should calibrate/residualize, not be the sole teacher.",
           "evidence_ids": [
-            "EVID-PRED-GOAL-R0-SOURCE-REVIEW"
+            "EVID-PRED-GOAL-R0-SOURCE-REVIEW",
+            "EVID-PRED-PC0-OWNER-AUDIT"
           ],
           "next_experiment_ids": []
         },
@@ -2193,12 +2194,13 @@
         {
           "id": "HYP-PREDGOALR0-E-IDENTIFIABILITY",
           "class": "E_task_not_identifiable",
-          "status": "SUPPORTED_CURRENT_LS0_NOT_IDENTIFIABLE_AS_COGNITION_CONTROL",
+          "status": "SUPPORTED_LS0_NOT_IDENTIFIABLE_PC0_REQUIRED",
           "statement": "LS0 directly makes signed consequence contingent on the request bit, so success is identifiable as binary carrier learning without demonstrating that extra cognition advances a Goal. Future tasks must remove direct request shaping and require latent persistence/re-entry.",
           "evidence_ids": [
             "EVID-PRED-LS0-DEVELOPMENT",
             "EVID-PRED-LS0-INDEPENDENT",
-            "EVID-PRED-GOAL-R0-SOURCE-REVIEW"
+            "EVID-PRED-GOAL-R0-SOURCE-REVIEW",
+            "EVID-PRED-PC0-OWNER-AUDIT"
           ],
           "next_experiment_ids": []
         }
@@ -2421,6 +2423,20 @@
       "existing_mechanisms_inadequate_reason": "Existing arena can represent events but its tick-only parent order and scheduler discard truncate intermediate microstep ancestry.",
       "next_experiment_id": null,
       "note": "Fresh 72401..72404 support IT0 after v1/v2 ancestry observer versioning; TA-01 historical target verifies unchanged. Learned attribution/credit remains unqualified."
+    },
+    {
+      "id": "MECH-PRED-PC0-PROCESS-CREDIT",
+      "status": "DIAGNOSTIC_SUPPORTED_PREREG_PENDING",
+      "mechanism_kind": "middleware",
+      "statement": "Add only bounded default-off training-time binding between an existing cognition identity and that step local eligibility contribution, plus a provenance-bearing process-assessment record. Manual/task assessor may directly supervise this carrier in the component study; social/knowledge/self evidence is not automatically trusted scalar reward.",
+      "unexplained_observation_evidence_ids": [
+        "EVID-PRED-LS0-DEVELOPMENT",
+        "EVID-PRED-GOAL-R0-SOURCE-REVIEW",
+        "EVID-PRED-PC0-OWNER-AUDIT"
+      ],
+      "existing_mechanisms_inadequate_reason": "PRED-LS0 directly shapes the request bit. Current local eligibility aggregates contributions from successive activations/microsteps into one node/edge carrier, so separately scored cognition steps cannot be identity-bound after the fact even though ThoughtEvent identities exist.",
+      "next_experiment_id": null,
+      "note": "First use deterministic task-specific scorer with terminal-only, shuffled-process and process-cut controls. Goal qualification remains blocked until process-credit component is supported."
     }
   ],
   "mechanism_admission_rule": {

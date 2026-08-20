@@ -125,13 +125,16 @@
     },
     {
       "id": "ERR-ALIGNMENT-AUTHORITY-BURIED",
-      "occurrences_at_least": 2,
+      "occurrences_at_least": 4,
       "automation": {
         "status": "IMPLEMENTED",
         "check_ids": [
           "G012"
         ],
-        "note": "manifest alignment_authority resolves concrete tracked cross-iteration anchors and active research-line docs into mandatory first-read authority"
+        "note": "G012 forces stable alignment into first-read authority; documentation-governance regression additionally forbids core tests from treating LEGACY NAVIGATION / NON-NORMATIVE iteration files as current alignment authority.",
+        "commands": [
+          "PYTHONPATH=src pytest -q tests/test_documentation_governance.py"
+        ]
       },
       "error_class": "alignment-authority-buried-in-iteration-history"
     }

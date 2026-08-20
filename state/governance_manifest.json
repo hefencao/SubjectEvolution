@@ -17,6 +17,7 @@
     "docs/alignment/PREDICTION_CONTEXT_ALIGNMENT.md",
     "docs/alignment/DEEP_PREDICTION_RECALL_LATENT_ALIGNMENT.md",
     "docs/alignment/GOAL_DRIVEN_COGNITION_ALIGNMENT.md",
+    "docs/alignment/PROCESS_CREDIT_TEACHER_ALIGNMENT.md",
     "docs/PROJECT_STATUS.md",
     "docs/SCIENTIFIC_ISSUES.md",
     "docs/THOUGHT_EVENT_LANGUAGE_COGNITION.md"
@@ -28,14 +29,14 @@
     "state/decision_ledger.json",
     "state/evidence_ledger.json"
   ],
-  "active_research_line": "PRED-GOAL-R0-ARCHITECTURE-REVIEW",
+  "active_research_line": "PRED-PC0-COMPLETE-NEXT-GOAL-PROCESS-COMPOSITION-REVIEW",
   "active_task": {
-    "id": "PRED-GOAL-R0",
-    "type": "ARCHITECTURE_REVIEW",
-    "status": "REVIEW_ACTIVE",
-    "purpose": "Reconstruct request/stop around Goal-driven latent persistence/re-entry before any successor cognitive-benefit experiment."
+    "id": "PRED-PC0",
+    "type": "EXPERIMENT",
+    "status": "COMPLETE_DEVELOPMENT_SUPPORTED",
+    "purpose": "Freeze bounded cognition-identity process-credit transport evidence, then source-first review Goal/request/prediction composition with real task-derived assessment; no successor experiment pre-authorized."
   },
-  "active_experiment_id": "PRED-GOAL-R0",
+  "active_experiment_id": "PRED-PC0",
   "next_experiment_ids": [],
   "hard_blocks": [
     "TOPO-T0"
@@ -87,7 +88,8 @@
     "active_read": [
       "docs/alignment/PREDICTION_CONTEXT_ALIGNMENT.md",
       "docs/alignment/DEEP_PREDICTION_RECALL_LATENT_ALIGNMENT.md",
-      "docs/alignment/GOAL_DRIVEN_COGNITION_ALIGNMENT.md"
+      "docs/alignment/GOAL_DRIVEN_COGNITION_ALIGNMENT.md",
+      "docs/alignment/PROCESS_CREDIT_TEACHER_ALIGNMENT.md"
     ],
     "research_line_map": {
       "ATTR": [
@@ -97,7 +99,8 @@
       "PRED": [
         "docs/alignment/PREDICTION_CONTEXT_ALIGNMENT.md",
         "docs/alignment/DEEP_PREDICTION_RECALL_LATENT_ALIGNMENT.md",
-        "docs/alignment/GOAL_DRIVEN_COGNITION_ALIGNMENT.md"
+        "docs/alignment/GOAL_DRIVEN_COGNITION_ALIGNMENT.md",
+        "docs/alignment/PROCESS_CREDIT_TEACHER_ALIGNMENT.md"
       ]
     },
     "legacy_target_bound_sources_may_remain": true
@@ -111,6 +114,6 @@
     "DEC-PRED-MR0-DEVELOPMENT",
     "DEC-PRED-IT0-DEVELOPMENT-V2",
     "DEC-ATTR-IE0-DEVELOPMENT",
-    "DEC-PRED-GOAL-R0-ARCHITECTURE"
+    "DEC-PRED-PC0-PROCESS-CREDIT"
   ]
 }

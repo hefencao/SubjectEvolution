@@ -35,7 +35,7 @@ def test_sg44_keeps_causal_floors_but_removes_exclusivity_requirement() -> None:
 
 
 def test_sg44_stage_authority_defers_prediction_layer() -> None:
-    text=Path('docs/迭代/v0.193_归因能力边界与预测泛化阶段分层.md').read_text(encoding='utf-8')
+    text=Path('docs/alignment/ATTRIBUTION_PREDICTION_STAGE_BOUNDARY.md').read_text(encoding='utf-8')
     assert '显式 prediction layer 暂不进入 ATTR-01' in text
     assert '泛化学习 + 拓扑结构' in text
 
@@ -68,7 +68,7 @@ def test_sg44_frozen_formal_evidence_keeps_source_fixture_and_claim_identity() -
     # stage_authority is an active project document and is intentionally allowed to evolve after the formal.
     # Preserve its historical binding in the target, but verify the current authority still states the same bounded SG-44 result.
     assert len(bindings['stage_authority_sha256']) == 64
-    stage=Path('docs/迭代/v0.193_思维链分层归因主实验链路.md').read_text(encoding='utf-8')
+    stage=Path('docs/alignment/THOUGHT_ATTRIBUTION_MAINLINE.md').read_text(encoding='utf-8')
     assert 'SG-44：controlled-value physical distributed ThoughtEvent attribution 已资格（7/8 source）' in stage
     assert target['claim_boundary']['prediction_layer_added'] is False
     assert target['claim_boundary']['secondary_credit_required_to_be_zero'] is False

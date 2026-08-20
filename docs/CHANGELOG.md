@@ -1,5 +1,20 @@
 # Changelog
 
+## v0.198.0 — PRED-PC0 cognition-identity process credit
+
+- Added a bounded training-time process-assessment carrier keyed to existing ThoughtEvent-style cognition identity; no permanent TeacherNetwork, Q/planner, Goal owner or second memory.
+- Established the plural assessor boundary: manual/task teacher is middleware, objective evidence is direct hard evidence, and knowledge/social/self sources retain provenance/confidence pending reliability qualification.
+- PRED-PC0 fresh development `74101..74108` is 8/8 supported with independent raw-only 8/8 all-gates; correct identity binding learns the intended reciprocal step roles, shuffled binding learns the reciprocal wrong roles, terminal-only remains step-identity ambiguous, and process-cut is exact zero.
+- Restored frozen TA-01 attribution-chain document identity and moved live authority assertions to stable alignment documents; core tests now reject legacy non-normative iteration documents as current alignment authority.
+
+## v0.198.0
+
+- Restored the TA-01-bound `v0.193_思维链分层归因主实验链路.md` to its frozen byte identity; post-TA/LQ live evolution remains in stable `docs/alignment/THOUGHT_ATTRIBUTION_MAINLINE.md`, and live-authority tests now read that stable owner.
+- FULL pre-freeze review corrected stale SG-44/SG-43 governance tests to read the stable `docs/alignment/ATTRIBUTION_PREDICTION_STAGE_BOUNDARY.md` authority instead of the explicitly non-normative legacy iteration navigation file; a general documentation-governance regression now rejects this class.
+- PRED-PC0 introduces a default-off training-time process-supervision contract: assessor provenance binds to one existing cognition identity and one step-local eligibility contribution; it is not a permanent Teacher/Q/value owner and does not alter the ordinary Simulation feedback loop.
+- Manual/task and objective assessors may directly supervise the bounded component; knowledge/social/self assessor records remain evidence-only until source-reliability/interpretation is separately qualified.
+- Goal-driven cognition is blocked on process-credit qualification; PRED-LS0 remains carrier-plasticity evidence only and Desire remains parked.
+
 ## v0.195.0
 
 - 新增 `scripts/package_disaster_recovery_archive.py`：灾难恢复包由脚本直接封装 tracked worktree + 真实完整 `.git`，并在打包前验证 exact HEAD/branch、clean status 与 `git fsck --full --no-dangling`；routine update 仍只使用 Exact Patch Replay。

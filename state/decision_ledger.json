@@ -1426,7 +1426,7 @@
     },
     {
       "id": "DEC-PRED-GOAL-R0-ARCHITECTURE",
-      "status": "ACTIVE",
+      "status": "SUPERSEDED_BY_PROCESS_CREDIT_REVIEW",
       "decision": "Reopen PRED cognition control as PRED-GOAL-R0 architecture review. Preserve QE0 request emission and MS0/MR0/IT0 bounded execution substrate, but demote request threshold/no-request from semantic continue/stop meaning. Preserve frozen PRED-LS0 8/8 only as direct request-carrier plasticity evidence. A future cognition-control study must make request useful only through Goal-dependent cognition and delayed task consequence, not request-contingent reward/punishment. Goal remains latent/addressable ThoughtEvent dynamics, not a new owner. Desire is parked and recorded only.",
       "evidence_ids": [
         "EVID-PRED-LS0-DEVELOPMENT",
@@ -1437,6 +1437,17 @@
         "EVID-PRED-IT0-DEVELOPMENT-V2"
       ],
       "source_doc": "docs/alignment/GOAL_DRIVEN_COGNITION_ALIGNMENT.md",
+      "next_experiment_ids": []
+    },
+    {
+      "id": "DEC-PRED-PC0-PROCESS-CREDIT",
+      "status": "COMPLETE_DEVELOPMENT_SUPPORTED_BOUNDARY_ACTIVE",
+      "decision": "PRED-PC0 supports exact cognition-identity process-credit address/transport with direct manual/objective training-time assessment. Preserve plural assessor architecture: manual teacher is middleware; objective evidence is hard endogenous evidence; social/knowledge/self assessment must retain provenance/confidence and obtain reliability qualification before direct authority. Terminal outcome calibrates trajectories/assessors rather than serving as the only teacher. Do not infer Goal formation or natural request/prediction quality from PC0. No permanent TeacherNetwork, Q/planner/value, Desire or topology mechanism is admitted.",
+      "evidence_ids": [
+        "EVID-PRED-PC0-DEVELOPMENT",
+        "EVID-PRED-PC0-INDEPENDENT"
+      ],
+      "source_doc": "docs/alignment/PROCESS_CREDIT_TEACHER_ALIGNMENT.md",
       "next_experiment_ids": []
     }
   ]

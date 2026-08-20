@@ -291,3 +291,18 @@ def test_intervention_protocol_does_not_recreate_global_experiment_governance() 
     assert "`scientific` 与 `entertainment`" in text
     assert "通用科学推断、probe 隔离" in text
     assert len(text.splitlines()) < 100
+
+
+def test_no_core_test_uses_non_normative_iteration_navigation_as_alignment_authority() -> None:
+    legacy_paths = []
+    for path in (ROOT / "docs" / "迭代").glob("*.md"):
+        text = path.read_text(encoding="utf-8")
+        if "LEGACY NAVIGATION / NON-NORMATIVE" in text:
+            legacy_paths.append(path.relative_to(ROOT).as_posix())
+    offenders = {}
+    for test_path in (ROOT / "tests").glob("test_*.py"):
+        text = test_path.read_text(encoding="utf-8")
+        hits = [relative for relative in legacy_paths if relative in text]
+        if hits:
+            offenders[test_path.relative_to(ROOT).as_posix()] = hits
+    assert offenders == {}
