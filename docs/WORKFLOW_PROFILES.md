@@ -142,6 +142,8 @@ PYTHONPATH=src python scripts/package_disaster_recovery_archive.py \
   --output <SubjectEvolution_vNNN_full_git.zip>
 ```
 
+灾备 ZIP 内部 root 使用 release identity 而不是机械去掉全部语义版本点：例如 project version `0.197.0` 必须映射到 `SubjectEvolution_v0197_full_git`，不能变成 `v01970`；非零 patch 使用 `pN` 后缀避免身份碰撞。
+
 `scripts/package_project_archive.py` 只生成 portable **source snapshot**（明确不含 `.git`），不满足本节的灾难恢复交付合同。完整灾备包也不得代替日常增量 patch。
 
 ### 4.3 Exact Replay 验收
