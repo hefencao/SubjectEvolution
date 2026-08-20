@@ -1,111 +1,153 @@
-# Multi-source process assessment and cognition credit alignment
+# 多来源过程评价与逐认知信用对齐
 
-> **LINE-SCOPED ALIGNMENT AUTHORITY.** Required for PRED / Goal-driven cognition work after PRED-GOAL-R0. This document governs how request, prediction, Goal/subgoal updates and other ThoughtEvents may receive training credit. It does not introduce a permanent Teacher owner or semantic reward port.
+> **研究线级长期对齐权威。规范语言：中文。** PRED / Goal-driven cognition 在 PRED-GOAL-R0 之后必须读取本文。本文规定 request、prediction、Goal/subgoal update 与其它 ThoughtEvent 如何获得训练 credit；不新增永久 `TeacherNetwork`、语义化 reward port 或 Goal/Q owner。代码标识、协议字段和任务标签保持原文。
 
-状态：**PRED-PC0 PROCESS-CREDIT ARCHITECTURE REVIEW ACTIVE / NO QUALIFICATION RESULT YET**。
+状态：**PRED-PC0 DEVELOPMENT-SUPPORTED / NEXT GOAL-PROCESS COMPOSITION REVIEW**。
 
-## 1. Why terminal-only credit is insufficient for complex cognition
+## 1. 为什么复杂 cognition 不能主要依赖 terminal-only credit
 
-PRED-LS0 proved only that an existing request carrier is plastic under a study fixture that directly made `request -> +Resource0/-Resource0` by visible context. That is useful mechanism evidence but a poor model of complex learning: the study itself already knows whether the request should be reinforced.
+PRED-LS0 只证明：在 study fixture 直接把 `request -> +Resource0/-Resource0` 写成可见 context 后，已有 request carrier 可以被 local eligibility + delayed feedback plasticity 改变。这是有用的 mechanism evidence，但它并不代表复杂学习，因为实验本身已经知道“这个 request 应不应该被强化”。
 
-For a multi-step cognitive trajectory, a distant terminal consequence alone leaves request choice, prediction quality, intermediate constraint updates, Goal maintenance and branch selection entangled. Do not solve this primarily by lengthening one eligibility trace or by walking the ThoughtEvent DAG with one terminal scalar. The preferred learning boundary is **process assessment**: score the cognitive steps that actually earned evidence, while terminal outcome calibrates the overall assessor/trajectory rather than serving as the only teaching signal.
+对于多步骤 cognition trajectory，单一、远端的 terminal consequence 会把 request choice、prediction quality、intermediate constraint update、Goal maintenance 与 branch selection 混在一起。禁止把主要解决方案退化为：
 
-## 2. Teacher is a role/protocol, not one permanent network
+- 无限延长一个 eligibility trace；
+- 用单一 terminal scalar 沿 ThoughtEvent DAG 全量回溯；
+- 直接奖励某个 request/stop bit。
 
-No `TeacherNetwork`, permanent centralized critic, semantic reward owner or fixed Goal/Q owner is admitted.
+优先边界是 **process assessment**：对真正获得证据的 cognition step 逐步评分；terminal outcome 用于校准整个 trajectory 与 assessor，而不是充当唯一 teacher。
 
-A process assessment may originate from multiple sources:
+## 2. Teacher 是 assessor 角色/协议，不是一个永久中心网络
 
-1. **objective/world evidence** — realized physical facts, prediction settlement, constraint satisfaction or other directly checkable evidence;
-2. **other entities / propagated knowledge** — social or transferred process knowledge whose source identity and later verification remain visible;
-3. **self-assessment** — the subject's own graph, preferably separated from the producing step by later evidence, another branch/path, or another time point;
-4. **manual / task-specific teacher middleware** — training-only scaffold used to establish the substrate and provide deterministic or external-model process supervision.
+不准入 `TeacherNetwork`、永久 centralized critic、semantic reward owner 或固定 Goal/Q owner。
 
-The manual teacher is not the intended final source of intelligence. It should progressively become an evaluation/transport scaffold while objective evidence, other entities/knowledge and self-assessment supply process evidence.
+process assessment 可来自多种来源：
 
-## 3. Preserve provenance, confidence and horizon; do not collapse all teachers into one authoritative scalar
+1. **objective/world evidence**：realized physical fact、prediction settlement、constraint satisfaction 等可以直接核验的客观证据；
+2. **other entities / propagated knowledge**：其它实体或传播知识提供的 process evidence，必须保留 source identity，并允许以后由事实校准其可靠性；
+3. **self-assessment**：主体自己的 graph 可以成为 assessor，但优先要求与被评价步骤存在时间分离、路径分离或证据分离；
+4. **manual / task-specific teacher middleware**：训练期脚手架，用于先证明 process-credit substrate 与可识别实验；它不是最终智慧来源。
 
-A process-assessment record must be able to identify at least:
+人工 teacher 的长期角色应逐渐退化为**评价运输、身份绑定与审计中间件**；真正的 process evidence 应逐步由 objective evidence、其它实体/知识和 self-teacher 承担。
 
-- target subject / entity;
-- target cognition identity — normally a ThoughtEvent identity plus cognition ordinal; request or prediction assessments additionally state the assessed aspect;
-- assessor source kind and, when applicable, assessor subject/source identity;
-- bounded score vector or task-specific assessment payload;
-- evidence/confidence weight as evidence, not guaranteed truth;
-- assessment tick and evaluation horizon/delay;
-- optional evidence/provenance event identity.
+## 3. 必须保留 provenance、confidence 与 horizon，不能把所有 teacher 压成一个权威 scalar
 
-Different assessor sources must remain distinguishable. A social/knowledge source with confidence `0.8` is not silently converted into the same authority as a deterministic physical check. Source reliability may itself be learned from later evidence.
+一个 process-assessment record 至少应能表达：
 
-## 4. Existing reusable substrate found by source audit
+- target subject/entity；
+- target cognition identity，通常是 ThoughtEvent identity + cognition ordinal；request/prediction 还要声明 assessed aspect；
+- assessor source kind，以及需要时的 assessor subject/source identity；
+- bounded score vector 或 task-specific assessment payload；
+- evidence/confidence weight；该值是证据强度，不保证 teacher 一定正确；
+- assessment tick 与 evaluation horizon/delay；
+- 可选 evidence/provenance event identity。
 
-Current code already supplies important pieces:
+不同来源必须保持可区分。比如 social/knowledge source 的 confidence=`0.8` 不能静默转换成与 deterministic physical check 完全相同的 authority。teacher/source reliability 本身可以由后来 evidence 学习。
 
-- `SubjectVMThoughtEventArena` gives immutable event IDs, tick, cognition ordinal and parent DAG metadata;
-- PRED-IT0 gives same-tick internal ThoughtEvent identity/order so individual cognition steps are addressable;
-- prediction settlement stores predicted / realized / error evidence keyed by trace event identity, providing a natural time-separated self-supervision source;
-- `KnowledgeVerificationCreditAudit` already records `source_subject_id`, signed prediction quality, evidence/confidence and delay after a transferred knowledge copy is checked against later local outcome;
-- social interest currently consumes that knowledge-verification audit, demonstrating that assessor/source reliability can be updated from later evidence;
-- existing feedback plasticity can change graph parameters from local eligibility and routed feedback without a Q/planner owner.
+## 4. 当前已经可以复用的 substrate
 
-These pieces should be reused rather than replaced by a new teacher memory, critic or reward network.
+源码审查确认以下 owner 已存在：
 
-## 5. The remaining credit-addressability gap
+- `SubjectVMThoughtEventArena` 提供 immutable event ID、tick、cognition ordinal 与 parent DAG metadata；
+- PRED-IT0 使 same-tick internal ThoughtEvent 具有独立 identity/order，可逐 cognition step 寻址；
+- prediction settlement 保存 predicted / realized / error evidence，并绑定 trace event identity，天然可作为 time-separated self-supervision；
+- `KnowledgeVerificationCreditAudit` 已记录 `source_subject_id`、signed prediction quality、evidence/confidence 与 delay，并可影响 social trust，说明“其它实体作为 teacher，同时 teacher 自己也被后来事实校准”已有机制基础；
+- existing feedback plasticity 能利用 local eligibility 与 routed feedback 改变 graph parameter，不需要 Q/planner owner；
+- PRED-PC0 新增并资格化了 bounded、default-off 的 **identity-bound step-local process-credit carrier**，可把 assessor score 精确绑定到某个 cognition step，而无需保存完整 graph execution/state。
 
-Current local eligibility is one bounded node/edge carrier state per subject. Repeated activations or microsteps add/refresh the same carrier and reset its age. Current v0.197 runtime permits internal microsteps to mark local eligibility but suppresses ordinary feedback-plasticity writes during the internal step; later feedback can therefore see a mixture of contributions from several cognition steps.
+因此下一步应复用这些 owner，而不是新增 teacher memory、critic 或 reward network。
 
-That is adequate for distributed delayed learning, but it is not an exact process-supervision address: a later assessor saying “request step #2 was useful, prediction step #3 was wrong” cannot, from the aggregate carrier alone, identify which per-step eligibility contribution earned each score.
+## 5. PRED-PC0 已关闭的 addressability 缺口
 
-Do not reinterpret this as a need to store a full historical network execution path in ThoughtEvent memory. The smallest admissible direction is a **bounded ephemeral/process-training credit carrier** that preserves only the step-local eligibility contribution long enough to bind an assessment to its cognition identity. Persistent full-network snapshots remain forbidden.
+普通 local eligibility 是每个 subject 的 bounded node/edge carrier state。连续 activation/microstep 会累计或刷新同一 carrier，因此它适合 distributed delayed learning，却不天然提供“request step #2 与 prediction step #3 分别赚到了哪份 score”的精确训练地址。
 
-## 6. Direct teacher supervision versus endogenous evidence
+PRED-PC0 已验证一个最小、训练侧、default-off 的 step-local snapshot/assessment route：
 
-Training-time manual/task-specific teacher middleware may directly supervise a step-local carrier because its purpose is analogous to process distillation. This must be explicit and default-off.
+- score 可以绑定到 exact cognition identity；
+- correct binding 能学出预注册的 step-specific direction；
+- `shuffled-process` 在 score multiset 完全相同、只交换 cognition identity 时稳定学出相反 mapping；
+- `terminal-only` 只有同一 trajectory 的正向终局信息时，只能等量强化对称步骤，不能解析 step role；
+- `process-cut` exact-zero。
 
-Other-entity, knowledge and self-assessment signals are not automatically trusted scalar rewards. They enter with provenance/evidence/confidence and should eventually be interpreted by learned graph routes or source-reliability mechanisms. In particular, a subject must not be allowed to generate a prediction and immediately self-certify the same state without independent/time-separated evidence.
+因此当前不再把“缺少逐步 credit transport”作为 Goal experiment 的阻塞项。
 
-Preferred self-teacher patterns include:
+**尚未关闭的不是 transport，而是 assessor semantic validity：** teacher 给出的每一步评分是否真的对应 task progress、prediction correctness/relevance、request usefulness，以及这些 score 能否在没有人工答案时由 objective/social/knowledge/self evidence 产生。
 
-- prior prediction -> later realized world fact -> prediction-quality assessment;
-- solver candidate -> separately evaluated prediction/constraint path -> process assessment;
-- present candidate -> historical/frozen evidence or alternate branch -> assessment.
+## 6. 人工 teacher 与 endogenous evidence 的职责边界
 
-## 7. Process credit should target cognitive aspects, not semantic Goal labels
+训练期 manual/task-specific teacher 可以直接监督 step-local carrier，因为它在第一阶段承担类似 process distillation 的功能；必须 default-off、显式声明，并且 scorer/答案不能进入 Subject Graph 正向输入。
 
-Initial assessable aspects may include:
+其它实体、知识与 self-assessment 不能自动当作可信 scalar reward。它们首先进入带 provenance/evidence/confidence 的 assessment record；是否、何时可以驱动 plasticity，应由 source reliability / learned graph route / later evidence 逐步建立。
 
-- ThoughtEvent / solver-step usefulness;
-- Shared Recall request usefulness or information gain;
-- prediction correctness;
-- prediction relevance to the current solving trajectory;
-- intermediate constraint/subgoal progress.
+尤其禁止主体：
 
-Do not require or inject a `goal=true`, `correct_subgoal`, `correct_query`, semantic reward or fixed Goal coordinate. Goal remains an observer interpretation of persistent/recurrent causal latent state. A Goal candidate should become learnable because it repeatedly produces useful assessed cognition, not because middleware labels that token as Goal.
+```text
+同一次 activation 产生 prediction
+-> 同一个状态立刻自评“很好”
+-> 无外部/时间分离 evidence 就强化自己
+```
 
-## 8. Relationship to terminal outcome
+优先 self-teacher 模式包括：
 
-Terminal objective outcome remains important, but its primary long-horizon roles are:
+- prior prediction -> later realized world fact -> prediction-quality assessment；
+- solver candidate -> 独立 prediction/constraint path -> process assessment；
+- present candidate -> historical/frozen evidence 或 alternate branch -> assessment。
 
-- trajectory-level success/failure evidence;
-- calibration of teacher/source reliability;
-- detection of systematically misleading process assessors;
-- residual credit for consequences not locally assessable.
+## 7. Process credit 评价 cognition 功能，不注入语义化 Goal 标签
 
-Do not require terminal outcome to be the only source that propagates all the way back to Goal formation. Conversely, do not let a process assessor become self-sealing: if high process scores systematically predict poor terminal/world outcomes, assessor reliability must be revisable.
+初始可评价 aspect 包括：
 
-## 9. Required first qualification before Goal experiments
+- ThoughtEvent / solver-step usefulness；
+- Shared Recall request usefulness / information gain；
+- prediction correctness；
+- prediction relevance to current solving trajectory；
+- intermediate constraint/subgoal progress。
 
-Before a Goal qualification, establish a bounded process-credit component with at least these controls:
+禁止要求或注入 `goal=true`、`correct_subgoal`、`correct_query`、semantic reward、固定 Goal coordinate。
 
-- **process-credit arm** — correct step-local assessor scores bind to the step that earned them;
-- **terminal-only arm** — matched terminal information without step-local binding;
-- **shuffled-process arm** — same score distribution bound to the wrong cognition identity;
-- **process-cut arm** — assessment records remain observable but cannot change learned graph parameters.
+Goal 仍然是对 persistent/recurrent causal latent state 的 observer 解释。Goal candidate 应因为它持续产生高质量、被 assessor 验证的 cognition 而获得强化，而不是因为 middleware 给 token 贴了 Goal 标签。
 
-A useful result must show that correct identity binding matters; merely exposing the same score magnitudes is insufficient. Reciprocal task/step recoding should rule out fixed edge/step semantics.
+## 8. Terminal outcome 的正确角色
 
-This first qualification may use a deterministic task-specific scorer so a negative result is not confounded with an unreliable learned assessor. Learned external teachers and self-teachers come only after the process-credit carrier itself is identifiable.
+terminal objective outcome 仍然重要，但长期职责主要是：
 
-## 10. Desire remains parked
+- trajectory-level success/failure evidence；
+- 校准 teacher/source reliability；
+- 发现系统性误导的 process assessor；
+- 为无法局部评价的残余 consequence 提供 credit。
 
-Desire stays `PARKED_HYPOTHESIS_ONLY`. No Desire owner, semantic port, memory or experiment is admitted by process-credit work. Revisit only after Goal-driven complex-task learning exposes a persistent cross-task preference/Goal-selection residual.
+不得要求 terminal outcome 独自把所有 credit 一直传播回 Goal formation；也不得让 process assessor 变成自封闭真值系统：若高 process score 长期对应差的 terminal/world outcome，assessor reliability 必须可以被修正。
+
+## 9. PRED-PC0 的资格结论与禁止外推
+
+PRED-PC0 fresh `74101..74108` 在 frozen target 下为 **8/8 DEVELOPMENT-SUPPORTED**，independent raw-only assessor 同样 **8/8 all-gates**。它只资格化：
+
+> **identity-bound process-credit transport 是可学习且可识别的；正确 step binding 携带了 terminal-only 或错绑相同 score distribution 所没有的训练信息。**
+
+它不资格化：
+
+- manual teacher 的评分一定正确；
+-真实 request usefulness；
+-真实 prediction reasoning；
+- Goal formation / persistence；
+- social/knowledge teacher reliability；
+- self-teacher correctness；
+- natural-task advantage；
+- Q/planner/general value；
+- Desire。
+
+## 10. 下一步：Goal × process-credit composition review
+
+下一步不能重新做 LS0 式“request 出现就直接奖励”。应首先设计一个最小 complex task，使：
+
+- early cue/constraint 在后续关键行为前消失；
+- current observation 无法单独解决；
+- Goal-like ThoughtEvent 必须 persistence + re-entry 才能维持任务约束；
+- request/prediction/intermediate step 的 score 来自 task-derived deterministic assessor，而不是 `request=true` 本身；
+- terminal-only、correct-process、shuffled-process、process-cut / Goal-reentry-cut 等控制可以区分“有最终成功信号”和“知道哪一步真正推进 Goal”；
+- reciprocal recoding 排除固定 token/edge/action 语义。
+
+第一阶段仍应使用 deterministic task-specific scorer，以便负结果可以归因于 Subject/process-credit composition，而不是 learned teacher 自己误判。只有该层可识别后，再分别开放 objective/self/knowledge/social assessor qualification。
+
+## 11. Desire 继续搁置
+
+Desire 保持 `PARKED_HYPOTHESIS_ONLY`。process-credit 工作不得新增 Desire owner、semantic port、memory 或 experiment。只有 Goal-driven complex-task learning 之后出现稳定且无法由 Goal/task-specific state 解释的跨任务 preference / Goal-selection residual，才重新审查。

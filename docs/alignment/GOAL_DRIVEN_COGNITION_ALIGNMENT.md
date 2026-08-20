@@ -1,131 +1,142 @@
-# Goal-driven cognition alignment
+# Goal 驱动认知对齐
 
-> **LINE-SCOPED ALIGNMENT AUTHORITY.** Required for PRED / deep-cognition work after PRED-LS0. This document refines the meaning of request/stop and Goal without adding a semantic Goal owner. Desire is recorded here only as a parked hypothesis.
+> **研究线级长期对齐权威。规范语言：中文。** PRED / 深层认知在 PRED-LS0 之后必须读取本文。本文只重新约束 `request/stop` 与 Goal 的含义，不新增语义化 Goal owner。Desire 仅作为搁置假设记录。代码标识、协议字段和任务标签保持原文。
 
-状态：**PRED-GOAL-R0 ARCHITECTURE REVIEW ACTIVE / NO SUCCESSOR EXPERIMENT AUTHORIZED**。
+状态：**PRED-GOAL-R0 ARCHITECTURE REVIEW / PROCESS-CREDIT SUBSTRATE QUALIFIED / GOAL COMPOSITION REVIEW NEXT**。
 
-## 1. Why PRED-LS0 is not a cognition-control qualification
+## 1. PRED-LS0 不是“认知控制已经学会”的资格证明
 
-PRED-LS0 remains valid evidence for a narrow carrier fact: an existing graph-token request coordinate can be changed by existing local eligibility + delayed feedback plasticity. Its training fixture, however, makes the consequence conditional on the request itself: request in one visible context receives `+1 Resource0`, request in the reciprocal context receives `-1 Resource0`, and no-request receives zero. This directly teaches a binary gate. It does **not** establish that another cognitive step advances a task, serves a persistent Goal, or should stop because a Goal is satisfied.
+PRED-LS0 保留一个很窄但有效的机制结论：已有 graph-token request coordinate 可以被已有 local eligibility + delayed feedback plasticity 改变。
 
-Therefore:
+但 LS0 的训练 fixture 本身直接知道 request 是否应被强化：在一个可见 context 中 request 获得 `+1 Resource0`，reciprocal context 中 request 获得 `-1 Resource0`，no-request 为零。这实际上是在直接训练一个二值门，不能证明：
 
-- keep the frozen LS0 target/raw/result unchanged;
-- keep its carrier-plasticity result as bounded mechanism evidence;
-- do not use LS0 as evidence that useful cognitive continue/stop has been learned;
-- do not proceed directly from LS0 to a natural-task microstep-benefit study until Goal-driven cognition is specified.
+- 下一步 cognition 是否真的推进任务；
+- request 是否服务于一个持续 Goal；
+- Goal 完成后为什么应停止继续 cognition。
 
-## 2. Request is a low-level cognitive-operation ABI, not a semantic continue bit
+因此：
 
-The existing QE0 request adapter remains useful. A graph-produced token supplies:
+- frozen LS0 target/raw/result 保持不变；
+- LS0 只作为 request carrier 可塑性的 bounded mechanism evidence；
+- 不得把 LS0 解释成“主体已经学会何时继续/停止思考”；
+- 不得仅凭 LS0 直接外推自然任务中的 microstep benefit。
 
-- a request-control carrier;
-- a latent query token and coordinate mask;
-- provenance-only `request_source`.
+## 2. Request 是低层认知操作 ABI，不是语义化 continue bit
 
-The threshold is an execution boundary only. `requested=false` means **no next Shared Recall operation is currently emitted**. It must not be interpreted as a qualified semantic statement such as “the subject has decided thinking is complete.”
+已有 QE0 request adapter 继续有效。graph-produced token 提供：
 
-MS0 may still operationally stop its bounded scheduler when no request is present. That is a runtime termination condition, not a learned cognitive-stop claim.
+- request-control carrier；
+- latent query token 与 coordinate mask；
+- 仅作 provenance 的 `request_source`。
 
-## 3. Goal is not a new owner, but it is not merely an arbitrary token either
+threshold 只是执行边界。`requested=false` 的规范含义只有：**当前没有发出下一条 Shared Recall 操作请求**。
 
-Do not add `GoalNetwork`, a fixed goal coordinate, a goal bit, a planner/Q owner, or a second memory owner.
+它不得被解释为“主体已经判断思考完成”“Goal 已满足”或其它高层语义。
 
-A candidate Goal is instead a graph-produced latent cognitive state that acquires all of the following **dynamical properties**:
+MS0 可以在没有 request 时结束 bounded scheduler，但那只是 runtime termination condition，不是已资格化的 learned cognitive-stop claim。
 
-1. **persistence / addressability** — it survives as an ordinary ThoughtEvent or related latent state in the existing arena;
-2. **recurrent causal re-entry** — later cognition repeatedly retrieves or reconstructs it through Shared Recall/query rather than only retaining it passively;
-3. **constraint on solving** — its re-entry changes solver/predictor state or later Action toward a delayed task consequence;
-4. **completion sensitivity** — once the task state makes the latent objective satisfied, invalid, or obsolete, recurrent Goal-driven re-entry/request should fall away without a study-supplied `goal_satisfied` label;
-5. **counterfactual necessity** — cutting the candidate Goal memory/re-entry route should selectively impair tasks that require its persistence while preserving matched immediate-reactive controls.
+## 3. Goal 不新增 owner，但也不是任意 token 的同义词
 
-The label “Goal” is therefore an observer interpretation of a learned causal role, not a token schema field.
+禁止新增 `GoalNetwork`、固定 Goal coordinate、Goal bit、planner/Q owner 或第二套 memory owner。
 
-## 4. Goal and request/stop should be learned together
+Goal candidate 应仍然是 graph-produced latent cognitive state；只有当它逐步形成以下**动力学角色**时，observer 才有理由把它称为 Goal：
 
-The intended causal shape is:
+1. **持续性 / 可寻址性**：早期形成后能作为普通 ThoughtEvent 或相关 latent state 保存在已有 arena 中；
+2. **反复因果回注**：后续 cognition 会通过 Shared Recall/query 多次重新取得或重建它，而不只是被动残留；
+3. **对求解形成约束**：它的回注会改变 solver/predictor 状态或之后的 Action，并与延迟任务后果存在因果关系；
+4. **完成敏感性**：当客观任务状态已经使目标完成、失效或过时时，Goal-driven re-entry/request 应自行衰退，不允许由 study 输入 `goal_satisfied=true` 之类答案；
+5. **反事实必要性**：切断该 candidate Goal 的 memory/re-entry route，应选择性损害需要长期保持的任务，同时尽量保留 matched immediate-reactive controls。
+
+因此，“Goal”是对**已学习因果角色**的 observer 解释，不是 token schema 字段。
+
+## 4. Goal、request 与 process credit 必须在同一个学习闭环中理解
+
+目标因果结构应是：
 
 ```text
-transient observation / task cue
-        -> graph-produced latent Goal candidate
-        -> ordinary ThoughtEvent persistence
-        -> later Shared Recall / reconstruction
-        -> solver / predictor transformation
-        -> content-bearing next request when more cognition is useful
-        -> bounded microstep / later cognition
-        -> Action / world consequence
-        -> process assessment of the request/prediction/intermediate cognition
-        -> step-local credit to the routes that earned that assessment
-        -> terminal/world outcome calibrates the trajectory and assessor reliability
+短暂 observation / task cue
+    -> graph-produced latent Goal candidate
+    -> 普通 ThoughtEvent persistence
+    -> 后续 Shared Recall / reconstruction
+    -> General Solver / Prediction transformation
+    -> 当下一步 cognition 有用时产生 content-bearing request
+    -> bounded microstep / later cognition
+    -> Action / world consequence
+    -> 对 request / prediction / intermediate ThoughtEvent 的过程评价
+    -> identity-bound step-local credit 回到真正产生该 cognition 的路径
+    -> terminal/world outcome 校准 trajectory 与 assessor reliability
 ```
 
-A meaningful stop is then not trained with `stop = reward` or `request = punishment`. It emerges when the current latent/task state no longer produces a useful Goal-conditioned next operation. Operational no-request may be the final scheduler signal, but its learning cause should come from assessed downstream cognition/task evidence rather than direct request-contingent shaping.
+有意义的 stop 不应通过 `stop = reward` 或 `request = punishment` 直接训练。更合理的是：当前 latent/task state 已无法产生有价值的 Goal-conditioned next operation，于是网络自然不再发出 request，scheduler 才结束。
 
-**Process-credit correction:** do not make distant terminal consequence the primary teacher for every prior Goal/request step. Process assessment should score the individual request, prediction and intermediate ThoughtEvent that earned evidence; terminal outcome remains trajectory calibration/residual evidence. The authoritative teacher/credit boundary is `PROCESS_CREDIT_TEACHER_ALIGNMENT.md`.
+**过程信用修正：** 不得把远端 terminal consequence 作为所有历史 Goal/request step 的主要 teacher。应优先评价真正获得证据的 request、prediction 与 intermediate ThoughtEvent；terminal outcome 主要承担 trajectory calibration、assessor reliability calibration 与残余长期后果。过程评价边界由 `PROCESS_CREDIT_TEACHER_ALIGNMENT.md` 统一规定。
 
-## 5. Prediction and General Solver should couple through shared latent state, not collapse into one owner
+PRED-PC0 已资格化的仅是：**process score 可以按 cognition identity 精确绑定并影响对应 step-local 学习；terminal-only 或错绑同一 score distribution 不能替代正确 identity binding。** 它尚未证明 teacher 评分本身正确，也未证明 Goal 已形成。
 
-Preserve a functional distinction:
+## 5. Prediction 与 General Solver 应通过共享 latent state 深耦合，而不是强行合并 owner
 
-- **Prediction**: directed conditional/consequence transformation — candidate condition/state/action -> possible result / residual / failure evidence.
-- **General Solver**: iterative latent-state transformation — recall, diffusion, constraint propagation, recombination and intermediate-solution formation.
+保留功能区分：
 
-They should be deeply coupled through the same Subject Graph / ThoughtEvent / Shared Recall substrate:
+- **Prediction**：有方向的条件/后果变换，即 candidate condition/state/action -> possible result / residual / failure evidence；
+- **General Solver**：迭代 latent-state 变换，即 recall、diffusion、constraint propagation、recombination 与 intermediate-solution formation。
+
+二者应通过同一个 Subject Graph / ThoughtEvent / Shared Recall substrate 深耦合：
 
 ```text
 Goal / current latent state
-        -> General Solver
-        -> candidate condition/query
-        -> Prediction
-        -> predicted consequence/residual
-        -> General Solver
-        -> next latent state / query / Action
+    -> General Solver
+    -> candidate condition/query
+    -> Prediction
+    -> predicted consequence/residual
+    -> General Solver
+    -> next latent state / query / Action
 ```
 
-Do not create predictor-local or solver-local memory networks. `request_source` remains provenance-only and cannot alter Shared Recall semantics.
+禁止新建 predictor-local 或 solver-local memory network。`request_source` 只允许作为 provenance，不能改变 Shared Recall 的 selection semantics。
 
-## 6. Goal formation must be selected by task structure, not semantic bias
+## 6. Goal 必须由任务结构筛选，而不是由语义标签注入
 
-A future Goal qualification should use tasks where success structurally requires latent persistence and re-entry, for example:
+未来 Goal qualification 应采用**没有持久 Goal 就很难解决**的任务结构，例如：
 
-- an early target/cue disappears before the required later Action;
-- one or more distractor/intermediate states intervene;
-- a useful intermediate operation depends on the remembered target/constraint;
-- the final objective consequence is delayed enough that a purely current-observation mapping cannot solve the task;
-- target/context identities are reciprocally recoded so an observer cannot identify a fixed semantic goal coordinate;
-- request/no-request itself has no direct reward or punishment;
-- no `goal`, `subgoal`, `satisfied`, correct query, correct ThoughtEvent id, or correct Action label is supplied to the learner.
+- 早期 target/cue 出现后，在最终 Action 前消失；
+- 中间插入 distractor / intermediate state；
+- 某个有用中间操作必须依赖早期 target/constraint；
+- 最终 objective consequence 足够延迟，使纯 current-observation mapping 无法解决；
+- target/context identity 做 reciprocal recoding，排除固定语义 coordinate；
+- request/no-request 本身没有直接 reward/punishment；
+- learner 不得到 `goal`、`subgoal`、`satisfied`、correct query、correct ThoughtEvent id 或 correct Action label。
 
-The first useful evidence should discriminate:
+第一批有效证据至少要区分：
 
-- mere memory availability from recurrent Goal use;
-- Goal-driven cognition from fixed reactive mapping;
-- useful request from arbitrary extra compute;
-- completion-conditioned cessation from threshold saturation or budget exhaustion.
+- memory 可用 vs Goal 被反复使用；
+- Goal-driven cognition vs 固定 reactive mapping；
+- 有用 request vs 任意增加 compute；
+- completion-sensitive cessation vs threshold saturation / budget exhaustion。
 
-## 7. Goal may require multiple ThoughtEvents before it requires a wider token
+## 7. Goal 可能首先需要多个 ThoughtEvent，而不是更宽的单 token
 
-The current fixed-width ThoughtEvent token may eventually be a bandwidth bottleneck when final Goal, current subgoal, constraint, prediction and unresolved intermediate state must coexist. Do not immediately solve that by widening token width or creating semantic slots.
+当前 fixed-width ThoughtEvent token 以后可能在同时承载 final Goal、current subgoal、constraint、prediction、unresolved intermediate state 时成为带宽瓶颈，但现在不得直接通过扩大 token width 或创建 semantic slots 解决。
 
-Existing IT0 already permits multiple ordered same-tick ThoughtEvents. Prefer testing whether multiple addressable ThoughtEvents / DAG nodes can carry distinct task-relevant latent items. Admit multi-item parallel output or wider token semantics only after a concrete capacity failure remains under the existing arena.
+IT0 已允许多个有序的 same-tick ThoughtEvent。优先验证多个可寻址 ThoughtEvent / DAG node 是否能承载不同 task-relevant latent item；只有在现有 arena 出现具体 capacity failure 后，才准入 multi-item parallel output 或更宽 token semantics。
 
-## 8. Desire is recorded but parked
+## 8. Desire 暂时搁置
 
-Desire is **not** an active implementation or experiment target.
+Desire **不是当前实现或实验目标**。
 
-Working hypothesis only: Desire may be better modeled as a long-lived distributed attractor / learned activation bias in the General Solver or unified graph — a pattern with high cross-context activation probability and broad causal reach that biases which Goals form. A ThoughtEvent can expose that bias, but Desire need not be a persistent explicit memory item in the same way a task Goal is.
+只保留工作假设：Desire 可能更像 General Solver / unified graph 中长期存在的 distributed attractor 或 learned activation bias——它跨 context 更容易被激活，具有广泛 causal reach，并影响哪些 Goal 更容易形成。ThoughtEvent 可以显化这种偏置，但 Desire 未必像 task Goal 那样需要显式持久 memory item。
 
-Do not add a Desire owner, semantic Desire port, dedicated Desire memory, or Desire qualification panel now. Revisit only if Goal-driven complex-task competence leaves an unexplained cross-task preference / goal-selection gap.
+当前禁止新增 Desire owner、semantic Desire port、dedicated Desire memory 或 Desire qualification panel。只有 Goal-driven complex-task competence 之后仍存在无法解释的跨任务 preference / Goal-selection gap，才重新打开。
 
-## 9. Current admission boundary
+## 9. 当前准入边界
 
-No new runtime mechanism is admitted by this alignment review. Existing owners remain:
+当前不新增 Goal/stop/controller/Q/planner/value/topology owner。已有 owner 保持：
 
-- Shared ThoughtEvent arena and latent tokens;
-- LRQ0/RBW0 Shared Recall query/read;
-- QE0 graph-token request emission ABI;
-- MS0/MR0 bounded/selective cognition execution;
-- IT0 intermediate ThoughtEvent persistence;
-- existing eligibility / delayed feedback plasticity.
+- Shared ThoughtEvent arena 与 latent token；
+- LRQ0/RBW0 Shared Recall query/read；
+- QE0 graph-token request emission ABI；
+- MS0/MR0 bounded/selective cognition execution；
+- IT0 intermediate ThoughtEvent persistence；
+- existing eligibility / delayed feedback plasticity；
+- PRED-PC0 已资格化的 identity-bound process-credit transport substrate。
 
-The next implementation, if any, must first close the process-credit addressability gap described in `PROCESS_CREDIT_TEACHER_ALIGNMENT.md`: existing aggregate local eligibility is not an exact identity-bound carrier for separately scored cognition steps. Until that bounded training substrate is qualified, do not run a Goal qualification and do not add Goal/stop/controller/Q/planner/value/topology owners.
+因此下一步不是再造 credit owner，而是做 **Goal × process-credit composition review**：先用已有 persistence/re-entry/request/prediction/process-credit owner 构造最小可识别任务，验证 task-derived step assessment 是否能选择 Goal-like persistence 与 cognition use。若现有 owner 已能闭环，不新增机制；只有出现新的、已绑定 evidence 的 unexplained observation 才重新走 mechanism admission gate。
