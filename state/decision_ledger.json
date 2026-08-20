@@ -1441,11 +1441,11 @@
     },
     {
       "id": "DEC-PRED-PC0-PROCESS-CREDIT",
-      "status": "ACTIVE",
-      "decision": "Before Goal qualification, admit a bounded process-credit architecture review/component study. Teacher is a multi-source assessor role, not a permanent network: manual/task teacher is training scaffold; objective world evidence, other entities/knowledge and time/path-separated self-assessment are intended endogenous sources. Preserve source/evidence/confidence/horizon and bind scores to exact cognition identity. Do not rely primarily on terminal credit walking back to Goal formation. The smallest missing mechanism is step-local eligibility contribution binding; no TeacherNetwork, Goal/Q/planner, second memory, full execution log or Desire mechanism is admitted. Canonical PC0 development target `8536c44810f6afda1d4e1ce680e9dce8325e451bd19290280d64c5e4add7a579` is now frozen from preregistration source `d63cac26fabe23c7146391a563fc087d0548e9ac`; 74101..74108 are the only authorized fresh development seeds.",
+      "status": "COMPLETE_DEVELOPMENT_SUPPORTED_BOUNDARY_ACTIVE",
+      "decision": "PRED-PC0 supports exact cognition-identity process-credit address/transport with direct manual/objective training-time assessment. Preserve plural assessor architecture: manual teacher is middleware; objective evidence is hard endogenous evidence; social/knowledge/self assessment must retain provenance/confidence and obtain reliability qualification before direct authority. Terminal outcome calibrates trajectories/assessors rather than serving as the only teacher. Do not infer Goal formation or natural request/prediction quality from PC0. No permanent TeacherNetwork, Q/planner/value, Desire or topology mechanism is admitted.",
       "evidence_ids": [
-        "EVID-PRED-GOAL-R0-SOURCE-REVIEW",
-        "EVID-PRED-PC0-OWNER-AUDIT"
+        "EVID-PRED-PC0-DEVELOPMENT",
+        "EVID-PRED-PC0-INDEPENDENT"
       ],
       "source_doc": "docs/alignment/PROCESS_CREDIT_TEACHER_ALIGNMENT.md",
       "next_experiment_ids": []

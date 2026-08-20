@@ -1,0 +1,543 @@
+{
+  "schema": "se-subject-vm-pred-pc0-record-v1",
+  "stage": "PRED-PC0",
+  "target_sha256": "8536c44810f6afda1d4e1ce680e9dce8325e451bd19290280d64c5e4add7a579",
+  "seed": 74107,
+  "parameters": {
+    "training_episodes": 4,
+    "step_scale": 0.125,
+    "minimum_process_margin": 0.5,
+    "minimum_wrong_margin": 0.5,
+    "equality_tolerance": 1e-07
+  },
+  "recodings": {
+    "request-positive": {
+      "process-credit": {
+        "learned_edge_delta": [
+          0.5959426164627075,
+          -0.41106685996055603
+        ],
+        "desired_margin": 1.0070094764232635,
+        "score_log": [
+          {
+            "episode": 0,
+            "activity": 0.9856721476631752,
+            "request_score": 1.0,
+            "prediction_score": -1.0,
+            "applied_l1": [
+              0.12320902198553085,
+              0.12320902198553085
+            ],
+            "learned": [
+              0.12320902198553085,
+              -0.12320902198553085
+            ]
+          },
+          {
+            "episode": 1,
+            "activity": 1.013719037198828,
+            "request_score": 1.0,
+            "prediction_score": -1.0,
+            "applied_l1": [
+              0.14232729375362396,
+              0.11110246926546097
+            ],
+            "learned": [
+              0.2655363082885742,
+              -0.23431149125099182
+            ]
+          },
+          {
+            "episode": 2,
+            "activity": 0.9628941952130227,
+            "request_score": 1.0,
+            "prediction_score": -1.0,
+            "applied_l1": [
+              0.1523222029209137,
+              0.09215962886810303
+            ],
+            "learned": [
+              0.4178585112094879,
+              -0.32647112011909485
+            ]
+          },
+          {
+            "episode": 3,
+            "activity": 1.0048059982006918,
+            "request_score": 1.0,
+            "prediction_score": -1.0,
+            "applied_l1": [
+              0.1780840903520584,
+              0.08459573984146118
+            ],
+            "learned": [
+              0.5959426164627075,
+              -0.41106685996055603
+            ]
+          }
+        ],
+        "unrelated_edge_delta_l1": 0.0,
+        "node_learned_delta_l1": 0.0
+      },
+      "terminal-only": {
+        "learned_edge_delta": [
+          0.5959426164627075,
+          0.5959426164627075
+        ],
+        "desired_margin": 0.0,
+        "score_log": [
+          {
+            "episode": 0,
+            "activity": 0.9856721476631752,
+            "request_score": 1.0,
+            "prediction_score": -1.0,
+            "applied_l1": [
+              0.2464180439710617
+            ],
+            "learned": [
+              0.12320902198553085,
+              0.12320902198553085
+            ]
+          },
+          {
+            "episode": 1,
+            "activity": 1.013719037198828,
+            "request_score": 1.0,
+            "prediction_score": -1.0,
+            "applied_l1": [
+              0.2846545875072479
+            ],
+            "learned": [
+              0.2655363082885742,
+              0.2655363082885742
+            ]
+          },
+          {
+            "episode": 2,
+            "activity": 0.9628941952130227,
+            "request_score": 1.0,
+            "prediction_score": -1.0,
+            "applied_l1": [
+              0.3046444058418274
+            ],
+            "learned": [
+              0.4178585112094879,
+              0.4178585112094879
+            ]
+          },
+          {
+            "episode": 3,
+            "activity": 1.0048059982006918,
+            "request_score": 1.0,
+            "prediction_score": -1.0,
+            "applied_l1": [
+              0.3561681807041168
+            ],
+            "learned": [
+              0.5959426164627075,
+              0.5959426164627075
+            ]
+          }
+        ],
+        "unrelated_edge_delta_l1": 0.0,
+        "node_learned_delta_l1": 0.0
+      },
+      "shuffled-process": {
+        "learned_edge_delta": [
+          -0.41106685996055603,
+          0.5959426164627075
+        ],
+        "desired_margin": -1.0070094764232635,
+        "score_log": [
+          {
+            "episode": 0,
+            "activity": 0.9856721476631752,
+            "request_score": 1.0,
+            "prediction_score": -1.0,
+            "applied_l1": [
+              0.12320902198553085,
+              0.12320902198553085
+            ],
+            "learned": [
+              -0.12320902198553085,
+              0.12320902198553085
+            ]
+          },
+          {
+            "episode": 1,
+            "activity": 1.013719037198828,
+            "request_score": 1.0,
+            "prediction_score": -1.0,
+            "applied_l1": [
+              0.11110246926546097,
+              0.14232729375362396
+            ],
+            "learned": [
+              -0.23431149125099182,
+              0.2655363082885742
+            ]
+          },
+          {
+            "episode": 2,
+            "activity": 0.9628941952130227,
+            "request_score": 1.0,
+            "prediction_score": -1.0,
+            "applied_l1": [
+              0.09215962886810303,
+              0.1523222029209137
+            ],
+            "learned": [
+              -0.32647112011909485,
+              0.4178585112094879
+            ]
+          },
+          {
+            "episode": 3,
+            "activity": 1.0048059982006918,
+            "request_score": 1.0,
+            "prediction_score": -1.0,
+            "applied_l1": [
+              0.08459573984146118,
+              0.1780840903520584
+            ],
+            "learned": [
+              -0.41106685996055603,
+              0.5959426164627075
+            ]
+          }
+        ],
+        "unrelated_edge_delta_l1": 0.0,
+        "node_learned_delta_l1": 0.0
+      },
+      "process-cut": {
+        "learned_edge_delta": [
+          0.0,
+          0.0
+        ],
+        "desired_margin": 0.0,
+        "score_log": [
+          {
+            "episode": 0,
+            "activity": 0.9856721476631752,
+            "request_score": 1.0,
+            "prediction_score": -1.0,
+            "applied_l1": [],
+            "learned": [
+              0.0,
+              0.0
+            ]
+          },
+          {
+            "episode": 1,
+            "activity": 1.013719037198828,
+            "request_score": 1.0,
+            "prediction_score": -1.0,
+            "applied_l1": [],
+            "learned": [
+              0.0,
+              0.0
+            ]
+          },
+          {
+            "episode": 2,
+            "activity": 0.9628941952130227,
+            "request_score": 1.0,
+            "prediction_score": -1.0,
+            "applied_l1": [],
+            "learned": [
+              0.0,
+              0.0
+            ]
+          },
+          {
+            "episode": 3,
+            "activity": 1.0048059982006918,
+            "request_score": 1.0,
+            "prediction_score": -1.0,
+            "applied_l1": [],
+            "learned": [
+              0.0,
+              0.0
+            ]
+          }
+        ],
+        "unrelated_edge_delta_l1": 0.0,
+        "node_learned_delta_l1": 0.0
+      }
+    },
+    "prediction-positive": {
+      "process-credit": {
+        "learned_edge_delta": [
+          -0.41106685996055603,
+          0.5959426164627075
+        ],
+        "desired_margin": 1.0070094764232635,
+        "score_log": [
+          {
+            "episode": 0,
+            "activity": 0.9856721476631752,
+            "request_score": -1.0,
+            "prediction_score": 1.0,
+            "applied_l1": [
+              0.12320902198553085,
+              0.12320902198553085
+            ],
+            "learned": [
+              -0.12320902198553085,
+              0.12320902198553085
+            ]
+          },
+          {
+            "episode": 1,
+            "activity": 1.013719037198828,
+            "request_score": -1.0,
+            "prediction_score": 1.0,
+            "applied_l1": [
+              0.11110246926546097,
+              0.14232729375362396
+            ],
+            "learned": [
+              -0.23431149125099182,
+              0.2655363082885742
+            ]
+          },
+          {
+            "episode": 2,
+            "activity": 0.9628941952130227,
+            "request_score": -1.0,
+            "prediction_score": 1.0,
+            "applied_l1": [
+              0.09215962886810303,
+              0.1523222029209137
+            ],
+            "learned": [
+              -0.32647112011909485,
+              0.4178585112094879
+            ]
+          },
+          {
+            "episode": 3,
+            "activity": 1.0048059982006918,
+            "request_score": -1.0,
+            "prediction_score": 1.0,
+            "applied_l1": [
+              0.08459573984146118,
+              0.1780840903520584
+            ],
+            "learned": [
+              -0.41106685996055603,
+              0.5959426164627075
+            ]
+          }
+        ],
+        "unrelated_edge_delta_l1": 0.0,
+        "node_learned_delta_l1": 0.0
+      },
+      "terminal-only": {
+        "learned_edge_delta": [
+          0.5959426164627075,
+          0.5959426164627075
+        ],
+        "desired_margin": -0.0,
+        "score_log": [
+          {
+            "episode": 0,
+            "activity": 0.9856721476631752,
+            "request_score": -1.0,
+            "prediction_score": 1.0,
+            "applied_l1": [
+              0.2464180439710617
+            ],
+            "learned": [
+              0.12320902198553085,
+              0.12320902198553085
+            ]
+          },
+          {
+            "episode": 1,
+            "activity": 1.013719037198828,
+            "request_score": -1.0,
+            "prediction_score": 1.0,
+            "applied_l1": [
+              0.2846545875072479
+            ],
+            "learned": [
+              0.2655363082885742,
+              0.2655363082885742
+            ]
+          },
+          {
+            "episode": 2,
+            "activity": 0.9628941952130227,
+            "request_score": -1.0,
+            "prediction_score": 1.0,
+            "applied_l1": [
+              0.3046444058418274
+            ],
+            "learned": [
+              0.4178585112094879,
+              0.4178585112094879
+            ]
+          },
+          {
+            "episode": 3,
+            "activity": 1.0048059982006918,
+            "request_score": -1.0,
+            "prediction_score": 1.0,
+            "applied_l1": [
+              0.3561681807041168
+            ],
+            "learned": [
+              0.5959426164627075,
+              0.5959426164627075
+            ]
+          }
+        ],
+        "unrelated_edge_delta_l1": 0.0,
+        "node_learned_delta_l1": 0.0
+      },
+      "shuffled-process": {
+        "learned_edge_delta": [
+          0.5959426164627075,
+          -0.41106685996055603
+        ],
+        "desired_margin": -1.0070094764232635,
+        "score_log": [
+          {
+            "episode": 0,
+            "activity": 0.9856721476631752,
+            "request_score": -1.0,
+            "prediction_score": 1.0,
+            "applied_l1": [
+              0.12320902198553085,
+              0.12320902198553085
+            ],
+            "learned": [
+              0.12320902198553085,
+              -0.12320902198553085
+            ]
+          },
+          {
+            "episode": 1,
+            "activity": 1.013719037198828,
+            "request_score": -1.0,
+            "prediction_score": 1.0,
+            "applied_l1": [
+              0.14232729375362396,
+              0.11110246926546097
+            ],
+            "learned": [
+              0.2655363082885742,
+              -0.23431149125099182
+            ]
+          },
+          {
+            "episode": 2,
+            "activity": 0.9628941952130227,
+            "request_score": -1.0,
+            "prediction_score": 1.0,
+            "applied_l1": [
+              0.1523222029209137,
+              0.09215962886810303
+            ],
+            "learned": [
+              0.4178585112094879,
+              -0.32647112011909485
+            ]
+          },
+          {
+            "episode": 3,
+            "activity": 1.0048059982006918,
+            "request_score": -1.0,
+            "prediction_score": 1.0,
+            "applied_l1": [
+              0.1780840903520584,
+              0.08459573984146118
+            ],
+            "learned": [
+              0.5959426164627075,
+              -0.41106685996055603
+            ]
+          }
+        ],
+        "unrelated_edge_delta_l1": 0.0,
+        "node_learned_delta_l1": 0.0
+      },
+      "process-cut": {
+        "learned_edge_delta": [
+          0.0,
+          0.0
+        ],
+        "desired_margin": -0.0,
+        "score_log": [
+          {
+            "episode": 0,
+            "activity": 0.9856721476631752,
+            "request_score": -1.0,
+            "prediction_score": 1.0,
+            "applied_l1": [],
+            "learned": [
+              0.0,
+              0.0
+            ]
+          },
+          {
+            "episode": 1,
+            "activity": 1.013719037198828,
+            "request_score": -1.0,
+            "prediction_score": 1.0,
+            "applied_l1": [],
+            "learned": [
+              0.0,
+              0.0
+            ]
+          },
+          {
+            "episode": 2,
+            "activity": 0.9628941952130227,
+            "request_score": -1.0,
+            "prediction_score": 1.0,
+            "applied_l1": [],
+            "learned": [
+              0.0,
+              0.0
+            ]
+          },
+          {
+            "episode": 3,
+            "activity": 1.0048059982006918,
+            "request_score": -1.0,
+            "prediction_score": 1.0,
+            "applied_l1": [],
+            "learned": [
+              0.0,
+              0.0
+            ]
+          }
+        ],
+        "unrelated_edge_delta_l1": 0.0,
+        "node_learned_delta_l1": 0.0
+      }
+    }
+  },
+  "assessment": {
+    "gates": {
+      "request-positive|process_direction": true,
+      "request-positive|process_margin": true,
+      "request-positive|shuffled_wrong_direction": true,
+      "request-positive|terminal_identity_ambiguous": true,
+      "request-positive|process_cut_zero": true,
+      "request-positive|unrelated_zero": true,
+      "prediction-positive|process_direction": true,
+      "prediction-positive|process_margin": true,
+      "prediction-positive|shuffled_wrong_direction": true,
+      "prediction-positive|terminal_identity_ambiguous": true,
+      "prediction-positive|process_cut_zero": true,
+      "prediction-positive|unrelated_zero": true,
+      "reciprocal_process_direction": true
+    },
+    "supported": true,
+    "status": "SUPPORTED"
+  },
+  "record_sha256": "6fdc2e7aaba6856ebd56debb476738a1dd746ba33aeff3ff9c6651d8b3efa37c"
+}

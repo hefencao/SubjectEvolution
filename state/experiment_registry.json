@@ -2598,7 +2598,7 @@
     },
     {
       "id": "PRED-PC0",
-      "status": "TARGET_FROZEN_DEVELOPMENT_READY",
+      "status": "COMPLETE_DEVELOPMENT_SUPPORTED",
       "evidence_class": "DEVELOPMENT",
       "source_doc": "docs/迭代/v0.198_PRED_PC0_多源过程评价与逐认知信用.md",
       "purpose": "Qualify that cognition process scores bound to the exact step-local credit carrier teach distinct request/prediction-like steps better than matched terminal-only or misbound scores, without introducing a permanent teacher/critic owner.",
@@ -2629,12 +2629,15 @@
         "recoding": "reciprocal step-role target recoding",
         "runtime_scope": "study-only until diagnostic establishes identifiable process-credit effect"
       },
-      "interpretation": "Canonical development target is frozen after source-identity and FULL validation. Fresh 741xx remains unrun until the target-freeze commit exists; Goal qualification remains blocked on PC0 development evidence.",
+      "interpretation": "Fresh 74101..74108 are 8/8 supported and independent raw-only assessment is 8/8. Qualified only for exact cognition-identity process-credit binding/transport with direct manual/objective supervision; assessor correctness, Goal formation and endogenous social/self teacher reliability remain unqualified.",
       "new_mechanism": true,
       "mechanism_scope": "bounded training middleware / step-local credit binding; no permanent semantic owner",
       "evidence_ids": [
         "EVID-PRED-PC0-OWNER-AUDIT",
-        "EVID-PRED-PC0-DIAGNOSTIC"
+        "EVID-PRED-PC0-DIAGNOSTIC",
+        "EVID-PRED-PC0-TARGET-FREEZE",
+        "EVID-PRED-PC0-DEVELOPMENT",
+        "EVID-PRED-PC0-INDEPENDENT"
       ],
       "stop_first_enforced": true,
       "formal_evidence": false,
@@ -2678,7 +2681,8 @@
         74098,
         74099,
         74100
-      ]
+      ],
+      "target_freeze_commit": "341a4f91db69c6b43bbba7c8853b1dfd01f85856"
     }
   ]
 }

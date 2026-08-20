@@ -2225,6 +2225,37 @@
         "studies/d1z_subject_vm_process_credit_ppc0_v1/target.json"
       ],
       "claim_boundary": "Preregistration identity only; no development support claim."
+    },
+    {
+      "id": "EVID-PRED-PC0-DEVELOPMENT",
+      "experiment_id": "PRED-PC0",
+      "class": "DEVELOPMENT",
+      "status": "SUPPORTED_8_OF_8",
+      "summary": "Fresh 74101..74108 canonical development is 8/8 supported. Across 16 recoding cells correct process-binding signed margins are +0.99070..+1.07076; shuffled same-score binding is reciprocal negative; terminal-only step difference and process-cut are exact zero.",
+      "artifacts": [
+        "studies/d1z_subject_vm_process_credit_ppc0_v1/frozen/development_report.json",
+        "studies/d1z_subject_vm_process_credit_ppc0_v1/frozen/raw/seed_74101.json",
+        "studies/d1z_subject_vm_process_credit_ppc0_v1/frozen/raw/seed_74102.json",
+        "studies/d1z_subject_vm_process_credit_ppc0_v1/frozen/raw/seed_74103.json",
+        "studies/d1z_subject_vm_process_credit_ppc0_v1/frozen/raw/seed_74104.json",
+        "studies/d1z_subject_vm_process_credit_ppc0_v1/frozen/raw/seed_74105.json",
+        "studies/d1z_subject_vm_process_credit_ppc0_v1/frozen/raw/seed_74106.json",
+        "studies/d1z_subject_vm_process_credit_ppc0_v1/frozen/raw/seed_74107.json",
+        "studies/d1z_subject_vm_process_credit_ppc0_v1/frozen/raw/seed_74108.json",
+        "docs/results/PRED_PC0_PROCESS_CREDIT_DEVELOPMENT.md"
+      ],
+      "claim_boundary": "Step-local cognition identity process-credit transport only; no assessor correctness, Goal or natural-task claim."
+    },
+    {
+      "id": "EVID-PRED-PC0-INDEPENDENT",
+      "experiment_id": "PRED-PC0",
+      "class": "INDEPENDENT_RAW_ONLY_ASSESSMENT",
+      "status": "SUPPORTED_8_OF_8_ALL_GATES",
+      "summary": "Independent assessor recomputes all gates from frozen raw learned deltas without canonical assess_record() and reproduces 8/8 all-gates.",
+      "artifacts": [
+        "studies/d1z_subject_vm_process_credit_ppc0_v1/frozen/independent_assessment.json"
+      ],
+      "claim_boundary": "Independent result reproduction only."
     }
   ]
 }

@@ -587,14 +587,17 @@
     },
     {
       "id": "CAP-PRED-PC0-PROCESS-CREDIT",
-      "status": "TARGET_FROZEN_DEVELOPMENT_PENDING",
+      "status": "DEVELOPMENT_SUPPORTED",
       "owner": "Existing ThoughtEvent identity/IT0 cognition order + existing local eligibility/feedback plasticity + prediction evidence + KnowledgeVerificationCreditAudit; smallest missing piece is bounded step-local process-training credit binding",
       "evidence_ids": [
         "EVID-PRED-PC0-OWNER-AUDIT",
-        "EVID-PRED-PC0-DIAGNOSTIC"
+        "EVID-PRED-PC0-DIAGNOSTIC",
+        "EVID-PRED-PC0-TARGET-FREEZE",
+        "EVID-PRED-PC0-DEVELOPMENT",
+        "EVID-PRED-PC0-INDEPENDENT"
       ],
-      "supports": "owner decomposition + pre-freeze diagnostic identifiability; canonical PC0 target is frozen, but no fresh development claim exists yet",
-      "does_not_support": "fresh process-credit development support, Goal formation, learned social/self assessor reliability, permanent TeacherNetwork, semantic reward/Q/planner/Desire/topology"
+      "supports": "bounded training-time cognition-identity process-credit address/transport: direct manual/objective process scores update the exact step-local carrier; correct binding 8/8 fresh and independent, shuffled binding teaches the reciprocal wrong role, terminal-only stays identity-ambiguous, cut exact-zero",
+      "does_not_support": "assessor correctness, natural request/prediction usefulness, Goal formation, endogenous social/knowledge/self teacher authority, permanent TeacherNetwork, scalar reward/value/Q/planner/Desire/topology"
     }
   ]
 }

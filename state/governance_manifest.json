@@ -29,12 +29,12 @@
     "state/decision_ledger.json",
     "state/evidence_ledger.json"
   ],
-  "active_research_line": "PRED-PC0-PROCESS-CREDIT-DEVELOPMENT",
+  "active_research_line": "PRED-PC0-COMPLETE-NEXT-GOAL-PROCESS-COMPOSITION-REVIEW",
   "active_task": {
     "id": "PRED-PC0",
     "type": "EXPERIMENT",
-    "status": "TARGET_FROZEN_DEVELOPMENT_READY",
-    "purpose": "Test exact cognition-identity-bound process credit against terminal-only, shuffled-binding and process-cut controls before Goal qualification."
+    "status": "COMPLETE_DEVELOPMENT_SUPPORTED",
+    "purpose": "Freeze bounded cognition-identity process-credit transport evidence, then source-first review Goal/request/prediction composition with real task-derived assessment; no successor experiment pre-authorized."
   },
   "active_experiment_id": "PRED-PC0",
   "next_experiment_ids": [],
