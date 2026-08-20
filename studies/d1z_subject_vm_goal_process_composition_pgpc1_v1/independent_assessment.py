@@ -1,5 +1,5 @@
 from __future__ import annotations
-import argparse, importlib.util, json
+import argparse, importlib.util, json, sys
 from pathlib import Path
 import numpy as np
 from se.experiments.subject_vm_short_paired_study import _canonical_sha256, _write_json

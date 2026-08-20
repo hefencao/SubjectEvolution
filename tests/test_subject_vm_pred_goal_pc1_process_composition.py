@@ -35,3 +35,11 @@ def test_pred_goal_pc1_controls_are_not_equivalent() -> None:
         assert by['process-cut']['evaluation']['deferred_mae']>=contract.Parameters().control_deferred_mae_floor
         terminal=by['terminal-only']['evaluation']
         assert terminal['deferred_mae']>=contract.Parameters().control_deferred_mae_floor or terminal['reactive_request_rate']>0.0 or terminal['reactive_mae']>contract.Parameters().reactive_mae_ceiling
+
+
+def test_pred_goal_pc1_cli_wrappers_import_contract() -> None:
+    import os, subprocess, sys
+    env=os.environ.copy(); env['PYTHONPATH']=str(Path(__file__).resolve().parents[1]/'src')
+    for name in ('run_development.py','independent_assessment.py'):
+        result=subprocess.run([sys.executable,str(HERE/name),'--help'],env=env,capture_output=True,text=True,timeout=20)
+        assert result.returncode==0, result.stderr

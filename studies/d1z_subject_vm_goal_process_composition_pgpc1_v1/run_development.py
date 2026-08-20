@@ -1,12 +1,12 @@
 from __future__ import annotations
-import argparse, importlib.util, json
+import argparse, importlib.util, json, sys
 from concurrent.futures import ThreadPoolExecutor
 from pathlib import Path
 
 HERE = Path(__file__).resolve().parent
 SPEC = importlib.util.spec_from_file_location("pred_goal_pc1_contract", HERE / "contract.py")
 if SPEC is None or SPEC.loader is None: raise RuntimeError("cannot load PRED-GOAL-PC1 contract")
-contract = importlib.util.module_from_spec(SPEC); SPEC.loader.exec_module(contract)
+contract = importlib.util.module_from_spec(SPEC); sys.modules[SPEC.name] = contract; SPEC.loader.exec_module(contract)
 from se.experiments.subject_vm_short_paired_study import _write_json
 
 

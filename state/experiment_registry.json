@@ -2686,7 +2686,7 @@
     },
     {
       "id": "PRED-GOAL-PC1",
-      "status": "TARGET_FROZEN_DEVELOPMENT_READY",
+      "status": "PREREGISTRATION_REPLACEMENT_REQUIRED_PRE_RUN_RUNNER_FIX",
       "evidence_class": "DEVELOPMENT",
       "source_doc": "docs/迭代/v0.199_PRED_GOAL_PC1_Goal重入与过程信用组合.md",
       "purpose": "Compose existing Goal-like latent ThoughtEvent persistence/re-entry with PRED-PC0 identity-bound process credit in a deferred-cue task where request/prediction usefulness is scored by task-derived functions rather than direct request reward.",
@@ -2749,24 +2749,11 @@
       },
       "evidence_ids": [
         "EVID-PRED-GOAL-PC1-DIAGNOSTIC",
-        "EVID-PRED-GOAL-PC1-TARGET-FREEZE"
+        "EVID-PRED-GOAL-PC1-TARGET-FREEZE-SUPERSEDED"
       ],
       "stop_first_enforced": true,
       "formal_evidence": false,
       "next_experiment_ids": [],
-      "target_path": "studies/d1z_subject_vm_goal_process_composition_pgpc1_v1/target.json",
-      "target_identity": "a3b276c7666952a6e917c97bd2c489cbbdc3898d95def762099f94596e5c7622",
-      "preregistration_source_commit": "c4754d7f2792ae583aad098c35f19e0931f2a2b0",
-      "fresh_seeds": [
-        74301,
-        74302,
-        74303,
-        74304,
-        74305,
-        74306,
-        74307,
-        74308
-      ],
       "diagnostic_seeds_excluded": [
         74291,
         74292,
