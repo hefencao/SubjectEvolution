@@ -2147,6 +2147,17 @@
       ],
       "result": "Pre-freeze diagnostic family 73891..73900: 10/10 supports reciprocal learned request/stop and exact-zero causal cuts. The initial magnitude-antisymmetry draft gate was rejected before fresh seeds because instrumental stopping correctly ends further negative exposure.",
       "claim_boundary": "Design-only; 7389x/73900 excluded from development evidence; no 73901..73908 run."
+    },
+    {
+      "id": "EVID-PRED-LS0-TARGET-FREEZE",
+      "experiment_id": "PRED-LS0",
+      "class": "PREREGISTRATION_TARGET",
+      "artifacts": [
+        "studies/d1z_subject_vm_prediction_learned_request_stop_pls0_v1/target.json",
+        "docs/迭代/v0.196_PRED_LS0_上下文依赖学习微步请求停止.md"
+      ],
+      "result": "Canonical PRED-LS0 target 9501c5c14e295d50195f43876fd9492e04892ec2d1fa8fc2e9a653d22f929713; preregistration source 81de3aa56e3e2b7458e90b3274b96b7e749051a4; 12 source identities; fresh 73901..73908 only; all 73891..73900 diagnostic-only and excluded.",
+      "claim_boundary": "Target identity only; no 73901..73908 result has run."
     }
   ]
 }

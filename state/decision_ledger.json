@@ -1398,6 +1398,18 @@
       ],
       "source_doc": "docs/迭代/v0.196_PRED_LS0_上下文依赖学习微步请求停止.md",
       "next_experiment_ids": []
+    },
+    {
+      "id": "DEC-PRED-LS0-TARGET-FREEZE",
+      "status": "ACTIVE",
+      "decision": "Freeze PRED-LS0 target 9501c5c14e295d50195f43876fd9492e04892ec2d1fa8fc2e9a653d22f929713. Preserve context-dependent request/stop component scope, reciprocal recoding, eligibility/consequence cuts, 64 episodes, fresh 73901..73908 and all 8/8 aggregation. No target-bound source may change after this commit; do not reintroduce terminal-magnitude antisymmetry.",
+      "evidence_ids": [
+        "EVID-PRED-LS0-OWNER-AUDIT",
+        "EVID-PRED-LS0-DIAGNOSTIC",
+        "EVID-PRED-LS0-TARGET-FREEZE"
+      ],
+      "source_doc": "docs/迭代/v0.196_PRED_LS0_上下文依赖学习微步请求停止.md",
+      "next_experiment_ids": []
     }
   ]
 }

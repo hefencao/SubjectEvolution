@@ -31,8 +31,8 @@
   "active_task": {
     "id": "PRED-LS0",
     "type": "DEVELOPMENT_STUDY",
-    "status": "DESIGN_IMPLEMENTED_NOT_PREREGISTERED",
-    "purpose": "Qualify context-dependent learned request/stop over existing request/eligibility/feedback owners before testing whether extra cognition improves a natural task."
+    "status": "PREREGISTERED_TARGET_FROZEN",
+    "purpose": "Run only fresh 73901..73908 against frozen PRED-LS0 target to qualify context-dependent learned request/stop over existing owners."
   },
   "active_experiment_id": "PRED-LS0",
   "next_experiment_ids": [],
@@ -108,6 +108,7 @@
     "DEC-PRED-MR0-DEVELOPMENT",
     "DEC-PRED-IT0-DEVELOPMENT-V2",
     "DEC-ATTR-IE0-DEVELOPMENT",
-    "DEC-PRED-LS0-ADMISSION"
+    "DEC-PRED-LS0-ADMISSION",
+    "DEC-PRED-LS0-TARGET-FREEZE"
   ]
 }
