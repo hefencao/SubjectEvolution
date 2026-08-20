@@ -29,14 +29,14 @@
     "state/decision_ledger.json",
     "state/evidence_ledger.json"
   ],
-  "active_research_line": "PRED-PC0-COMPLETE-NEXT-GOAL-PROCESS-COMPOSITION-REVIEW",
+  "active_research_line": "PRED-GOAL-PC1-COMPLETE-NEXT-ENDOGENOUS-ASSESSOR-REVIEW",
   "active_task": {
-    "id": "PRED-PC0",
+    "id": "PRED-GOAL-PC1",
     "type": "EXPERIMENT",
     "status": "COMPLETE_DEVELOPMENT_SUPPORTED",
-    "purpose": "Freeze bounded cognition-identity process-credit transport evidence, then source-first review Goal/request/prediction composition with real task-derived assessment; no successor experiment pre-authorized."
+    "purpose": "Freeze bounded Goal-like re-entry × identity-bound process-credit composition evidence, then source-first review endogenous objective/knowledge/self assessor composition; no successor experiment pre-authorized."
   },
-  "active_experiment_id": "PRED-PC0",
+  "active_experiment_id": "PRED-GOAL-PC1",
   "next_experiment_ids": [],
   "hard_blocks": [
     "TOPO-T0"

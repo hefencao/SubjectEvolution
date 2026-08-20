@@ -1,0 +1,131 @@
+{
+  "schema": "se-subject-vm-pred-goal-pc1-target-v1",
+  "stage": "PRED-GOAL-PC1",
+  "evidence_class": "DEVELOPMENT",
+  "development_seeds": [
+    74301,
+    74302,
+    74303,
+    74304,
+    74305,
+    74306,
+    74307,
+    74308
+  ],
+  "diagnostic_seeds_excluded": [
+    74291,
+    74292,
+    74293,
+    74294,
+    74295,
+    74296,
+    74297,
+    74298,
+    74299,
+    74300
+  ],
+  "parameters": {
+    "training_episodes": 48,
+    "step_scale": 0.25,
+    "request_threshold": 0.5,
+    "deferred_mae_ceiling": 0.05,
+    "reactive_mae_ceiling": 0.05,
+    "deferred_cut_mae_floor": 0.9,
+    "goal_reentry_gain_floor": 0.8,
+    "goal_route_margin_floor": 0.5,
+    "request_route_delta_floor": 0.5,
+    "control_deferred_mae_floor": 0.2,
+    "terminal_request_advantage_floor": 0.5,
+    "equality_tolerance": 1e-07
+  },
+  "recodings": [
+    "basis-a",
+    "basis-b"
+  ],
+  "arms": [
+    "process-credit",
+    "terminal-only",
+    "shuffled-process",
+    "process-cut"
+  ],
+  "protocol": {
+    "task": "early cue disappears; deferred target requires prior cue re-entry, reactive target is fully given by current fact and is harmed by unnecessary re-entry",
+    "goal_candidate": "ordinary graph-produced latent ThoughtEvent; no Goal label/port is supplied to Subject Graph",
+    "request": "generic latent marker query through existing QE0/LRQ0 ABI; no correct event id/query answer is supplied",
+    "prediction": "existing Subject Graph consumes recalled token plus current fact and emits one bounded scalar Action potential as study readout",
+    "teacher": "deterministic task-specific training middleware scores Goal formation, request marginal utility and prediction residual; scores never enter Subject Graph forward inputs",
+    "terminal_only": "same final task residual is applied once to the aggregate three-step eligibility carrier without cognition identity",
+    "shuffled_process": "same per-episode score multiset is rotated onto the wrong cognition identities",
+    "process_cut": "identical task/assessment computation but no direct process-supervision write",
+    "reciprocal_basis": "two symmetric signed cue basis routes are both available; recoding changes which route is useful without requiring one local learned gate to cross the zero-transmission eligibility dead zone"
+  },
+  "stop_conditions": [
+    "Stop if Goal usefulness can be obtained from current reactive input without recalling the early cue.",
+    "Stop if the scorer supplies Goal identity, correct ThoughtEvent id/query, correct prediction or semantic goal/satisfied labels to the Subject Graph.",
+    "Stop if reciprocal qualification requires a learned edge to cross its zero-transmission eligibility dead zone rather than selecting between symmetric available routes.",
+    "Stop if a GoalNetwork, second memory, TeacherNetwork, Q/planner/value owner, Desire mechanism or topology change is required.",
+    "Do not rescue a failed fresh panel by changing thresholds, training episodes, seed panel, scorer or control definitions."
+  ],
+  "support_conditions": [
+    "In both reciprocal recodings, process-credit learns request on all deferred probes and no-request on all reactive probes.",
+    "Deferred prediction MAE <=0.05 and reactive prediction MAE <=0.05 under process-credit.",
+    "Cutting Goal recall raises deferred MAE to >=0.9; forced Goal re-entry reduces deferred error by >=0.8 and selects the exact early Goal-candidate event rather than the newer distractor.",
+    "The useful Goal-forming basis route swaps under reciprocal recoding with learned margin >=0.5; request-context learned delta >=0.5.",
+    "Correct identity-bound process credit learns the request-context route by at least 0.5 more than the magnitude learned by terminal-only aggregate credit; terminal-only remains a benchmark rather than a mandatory behavioral failure gate.",
+    "Shuffled-process and process-cut remain hard non-equivalence controls under frozen gates.",
+    "All 8 fresh development seeds and an independent raw-only assessor pass every frozen gate."
+  ],
+  "claim_boundary": "bounded Goal-like latent persistence/re-entry plus request/prediction process-credit composition in a deterministic deferred-cue task; not autonomous Goal semantics, learned assessor correctness, social/self teacher authority, natural open-ended solving, Desire, Q/planner/value or topology",
+  "formal_evidence": false,
+  "source_identity": [
+    {
+      "path": "src/se/subject_vm/process_supervision.py",
+      "sha256": "37b065c021215fb7093b22b034f928bda10d7b46b937c70761a79fe8993c2eaf"
+    },
+    {
+      "path": "src/se/subject_vm/runtime.py",
+      "sha256": "18054f3813b62a549bc7317e9f58e61b87c5094f93806185d6ee6c581ae72440"
+    },
+    {
+      "path": "src/se/subject_vm/thought_event.py",
+      "sha256": "903f04f082efb290571680b3d5a9af080ac9a790cb1dcb321ecaf34900a3b4b1"
+    },
+    {
+      "path": "src/se/subject_vm/activation.py",
+      "sha256": "ceef83f5570aed8415682a836ede2cf14762abd716bcf4b0434ddcd34d976188"
+    },
+    {
+      "path": "studies/d1z_subject_vm_goal_process_composition_pgpc1_v1/contract.py",
+      "sha256": "0ddca3e6cdacfa3d904528c7cca5698b1d068bdf71eef5fa2056836dbcedf05a"
+    },
+    {
+      "path": "studies/d1z_subject_vm_goal_process_composition_pgpc1_v1/run_development.py",
+      "sha256": "27d2ad3e59f884b6d8fb01b74159f2c08c625f67ee2003f578094c476e671693"
+    },
+    {
+      "path": "studies/d1z_subject_vm_goal_process_composition_pgpc1_v1/independent_assessment.py",
+      "sha256": "46b698b551cd7d50680ae06dca06efe39f87f9c884202f172bca75a95928e097"
+    },
+    {
+      "path": "studies/d1z_subject_vm_goal_process_composition_pgpc1_v1/LOCAL_RUN_COMMANDS.md",
+      "sha256": "9307b6dfcd68e46387774e8cfdb96371ee961e54971f80b81806b73b58f1e36d"
+    },
+    {
+      "path": "studies/d1z_subject_vm_goal_process_composition_pgpc1_v1/owner_audit.json",
+      "sha256": "dbe49a1171ef3971d8ef0e82a48c9b7f4f59eb83a2d52a9b6d5a92af1d52b523"
+    },
+    {
+      "path": "tests/test_subject_vm_pred_goal_pc1_process_composition.py",
+      "sha256": "3577925764f6747289460a050f5591942fae7e3c8ed023ac9ec04a762bed7249"
+    },
+    {
+      "path": "docs/results/PRED_GOAL_PC1_COMPOSITION_DIAGNOSTIC.md",
+      "sha256": "c22ba8a796f57f600ae46008dd4d1a49eb03782c2396e16e740a2d2bcd1ea2f2"
+    },
+    {
+      "path": "docs/迭代/v0.199_PRED_GOAL_PC1_Goal重入与过程信用组合.md",
+      "sha256": "22a9c3cbe4e8ef69ea91160a736521d82e382183597a8b28a0200b65c37e5f0c"
+    }
+  ],
+  "canonical_sha256": "995d2d596bf3b91338fb22231b60ba20f0f3c882a72a210e7f4f5d91e118ce2e"
+}

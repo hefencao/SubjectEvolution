@@ -1,0 +1,19 @@
+{
+  "schema": "se-subject-vm-pred-goal-pc1-owner-audit-v1",
+  "stage": "PRED-GOAL-PC1",
+  "status": "EXISTING_OWNER_COMPOSITION_SUFFICIENT_FOR_PREREG_REVIEW",
+  "existing_owners": {
+    "goal_candidate_storage": "Shared ThoughtEvent arena; graph-produced latent token, no Goal semantic owner",
+    "goal_reentry": "existing QE0/LRQ0 latent request + Shared Recall selection",
+    "bounded_cognition": "existing MS0/MR0 same-world-tick activation substrate",
+    "step_credit": "PRED-PC0 cognition-identity ProcessAssessment + step-local eligibility snapshot",
+    "prediction_readout": "existing Subject Graph Action potential used only as a bounded study readout"
+  },
+  "teacher": "deterministic task-specific training middleware computes only functional process scores; it does not enter Subject Graph forward inputs or name the Goal token/event",
+  "new_runtime_owner_required": false,
+  "new_goal_owner_required": false,
+  "new_teacher_network_required": false,
+  "new_planner_q_value_required": false,
+  "desire_status": "PARKED_HYPOTHESIS_ONLY",
+  "remaining_claim_gap": "whether existing Goal-like latent persistence/re-entry plus identity-bound process credit can jointly learn deferred-cue cognition while suppressing unnecessary re-entry in a reactive context"
+}

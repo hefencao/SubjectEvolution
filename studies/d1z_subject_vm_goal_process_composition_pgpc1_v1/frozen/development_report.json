@@ -1,0 +1,29 @@
+{
+  "schema": "se-subject-vm-pred-goal-pc1-development-report-v1",
+  "stage": "PRED-GOAL-PC1",
+  "target_sha256": "995d2d596bf3b91338fb22231b60ba20f0f3c882a72a210e7f4f5d91e118ce2e",
+  "source_count": 8,
+  "supported_source_count": 8,
+  "all_supported": true,
+  "statuses": {
+    "74301": "SUPPORTED",
+    "74302": "SUPPORTED",
+    "74303": "SUPPORTED",
+    "74304": "SUPPORTED",
+    "74305": "SUPPORTED",
+    "74306": "SUPPORTED",
+    "74307": "SUPPORTED",
+    "74308": "SUPPORTED"
+  },
+  "record_sha256": {
+    "74301": "4a0bc9dc7935cf2b79b8c28264c9444fcbaf9942640fa69418dbd04bfd839cd0",
+    "74302": "e4839983b80b9f5f7fd954395cb49fc892088b909326c5990fddf9b08eeddb60",
+    "74303": "ffc4799eb1e3d1a4215969bcc610123ca154b88762c8f142e0819c0ff26d545e",
+    "74304": "f247f31c1f48f7d23d190aa6a539bf57d37c61abc3b6ddf1c52857235275ffb2",
+    "74305": "cd1c5598e88136544dc9140bf9c0ed2ffddbbb91f3cfebfe6e87d9baefe80e16",
+    "74306": "5aa7b8a46cc10e810fae02ca39950486e1f9542ad0c2e43d56e8b31ede9d0f0e",
+    "74307": "147d672e0674ec4c95d6b05156b611f3ea724b698f6dc1f72c4767ee9f65e012",
+    "74308": "eea5d1002a2a5b780adf8f2aa15788cf7acef66489e4bb0feabf5fb4260d2350"
+  },
+  "claim_boundary": "bounded Goal-like latent persistence/re-entry plus request/prediction process-credit composition in a deterministic deferred-cue task; not autonomous Goal semantics, learned assessor correctness, social/self teacher authority, natural open-ended solving, Desire, Q/planner/value or topology"
+}
