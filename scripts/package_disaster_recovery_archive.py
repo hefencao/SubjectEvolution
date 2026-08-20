@@ -14,6 +14,7 @@ import hashlib
 import json
 import os
 from pathlib import Path
+import re
 import shutil
 import stat
 import subprocess
@@ -23,6 +24,28 @@ import zipfile
 
 SCHEMA = "se-full-git-disaster-recovery-v1"
 _FIXED_ZIP_TIME = (2020, 1, 1, 0, 0, 0)
+
+
+def _version_archive_slug(version: str) -> str:
+    """Map semantic project version to the canonical delivery-version slug.
+
+    SubjectEvolution delivery names historically use the major+minor release
+    identity (0.193 -> v0193).  The durable project version is now semantic
+    (0.197.0), so a zero patch component must not accidentally become an extra
+    digit (v01970).  Non-zero patch releases remain collision-free via ``pN``.
+    """
+    match = re.fullmatch(r"(\d+)\.(\d+)\.(\d+)(?:[-+]([A-Za-z0-9.-]+))?", version)
+    if match is None:
+        raise ValueError(f"unsupported semantic project version for archive naming: {version!r}")
+    major, minor, patch, suffix = match.groups()
+    slug = f"{int(major)}{int(minor)}"
+    if int(patch):
+        slug += f"p{int(patch)}"
+    if suffix:
+        safe = re.sub(r"[^A-Za-z0-9]+", "-", suffix).strip("-")
+        if safe:
+            slug += f"-{safe}"
+    return slug
 
 
 def _run(cwd: Path, *args: str, check: bool = True) -> subprocess.CompletedProcess[str]:
@@ -145,7 +168,7 @@ def build_archive(project: Path, output: Path) -> dict[str, object]:
 
     with tempfile.TemporaryDirectory(prefix="se-full-git-recovery-") as temp_name:
         temp = Path(temp_name)
-        root = temp / f"SubjectEvolution_v{version.replace('.', '')}_full_git"
+        root = temp / f"SubjectEvolution_v{_version_archive_slug(version)}_full_git"
         root.mkdir()
         tracked = _copy_tracked_worktree(project, root)
         _copy_git_directory(project, root)
@@ -192,7 +215,7 @@ def build_archive(project: Path, output: Path) -> dict[str, object]:
         "version": version,
         "output": str(output),
         "sha256": _sha256(output),
-        "archive_root": f"SubjectEvolution_v{version.replace('.', '')}_full_git",
+        "archive_root": f"SubjectEvolution_v{_version_archive_slug(version)}_full_git",
         "head": head,
         "tree": tree,
         "branch": branch,

@@ -1,9 +1,9 @@
 # SubjectEvolution 当前项目状态
 
-版本：**0.196.0**
+版本：**0.197.0**
 > 当前状态的机器入口是 `state/governance_manifest.json` 与其五个 registry；本页只保留人类可读的当前能力边界与下一允许动作。 manifest 的 `alignment_authority` 还会解析本研究线必须读取的跨迭代对齐文档，不能用“读过 state”替代这些具体方向 owner。完整历史数值与逐轮叙事进入 `docs/results/` 或 `docs/history/`。SG-52F 收口前的旧状态台账保存在 `docs/history/v0.193/PROJECT_STATUS_PRE_SG52F_LEDGER.md`，该快照为 **non-normative**。
 
-- **v0.195 packaging integrity：full-Git disaster recovery 已有唯一脚本入口。** `scripts/package_disaster_recovery_archive.py` 封装 tracked worktree + 真实 `.git` 并在 staging checkout 验证 exact HEAD/branch、clean status 与 full fsck；`package_project_archive.py` 继续只承担无 `.git` portable source snapshot。日常更新仍只走 Exact Patch Replay。
+- **v0.197 packaging integrity：full-Git disaster recovery 脚本与版本命名闭合。** `package_disaster_recovery_archive.py` 封装 tracked worktree + 真实 `.git` 并验证 exact HEAD/branch、clean status/full fsck；semantic `0.197.0` 映射 canonical root `SubjectEvolution_v0197_full_git`（非 `v01970`），非零 patch 用 `pN` 防碰撞。portable source snapshot 与日常 Exact Patch Replay 职责不变。
 ## 1. 当前科学主线
 
 - **VAL-01 / evolved-value integration：CLOSED-BOUNDED。** SG-57 formal `7/8`（预注册门 `7/8`）已资格：8/8 fresh source 的 population resource0 selection gate 与 whole-population signed physical aggregate均成立；唯一失败source是 frozen SG-44 fixture edge-floor health failure。原主实验的“evolved hereditary resource0 sign composition → SG-44 physical ThoughtEvent attribution”组合整合缺口已关闭；不外推为graded value、一般价值体系或完整evolved graph迁移。
