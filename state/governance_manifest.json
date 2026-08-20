@@ -29,14 +29,14 @@
     "state/decision_ledger.json",
     "state/evidence_ledger.json"
   ],
-  "active_research_line": "PRED-PC0-COMPLETE-NEXT-GOAL-PROCESS-COMPOSITION-REVIEW",
+  "active_research_line": "PRED-GOAL-PC1-DIAGNOSTIC-SUPPORTED-TARGET-FREEZE-NEXT",
   "active_task": {
-    "id": "PRED-PC0",
+    "id": "PRED-GOAL-PC1",
     "type": "EXPERIMENT",
-    "status": "COMPLETE_DEVELOPMENT_SUPPORTED",
-    "purpose": "Freeze bounded cognition-identity process-credit transport evidence, then source-first review Goal/request/prediction composition with real task-derived assessment; no successor experiment pre-authorized."
+    "status": "PREREGISTRATION_READY_DIAGNOSTIC_SUPPORTED",
+    "purpose": "Freeze the Chinese-authoritative PRED-GOAL-PC1 deferred-cue Goal re-entry × process-credit composition target; no fresh 743xx before target freeze."
   },
-  "active_experiment_id": "PRED-PC0",
+  "active_experiment_id": "PRED-GOAL-PC1",
   "next_experiment_ids": [],
   "hard_blocks": [
     "TOPO-T0"

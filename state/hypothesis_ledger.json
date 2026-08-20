@@ -2145,7 +2145,7 @@
     },
     {
       "issue_id": "ISSUE-PRED-GOAL-R0",
-      "status": "BLOCKED_ON_PROCESS_CREDIT_QUALIFICATION",
+      "status": "ACTIVE_PRED_GOAL_PC1_PREREGISTRATION",
       "question": "Can Goal-like latent state be learned through repeated process-supervised request/prediction/solver usefulness rather than direct request shaping or terminal-only long-range credit?",
       "competing_explanations": [
         {
@@ -2156,30 +2156,36 @@
           "evidence_ids": [
             "EVID-PRED-GOAL-R0-SOURCE-REVIEW"
           ],
-          "next_experiment_ids": []
+          "next_experiment_ids": [
+            "PRED-GOAL-PC1"
+          ]
         },
         {
           "id": "HYP-PREDGOALR0-B-OWNER",
           "class": "B_owner_missing",
-          "status": "OPEN_EXISTING_OWNER_COMPOSITION_REVIEW",
+          "status": "EXISTING_OWNER_COMPOSITION_DIAGNOSTIC_SUPPORTED",
           "statement": "Shared ThoughtEvent memory, latent query/read, request ABI, bounded microsteps and delayed plasticity may already suffice; no new Goal/controller owner is admitted until a concrete missing operation is shown.",
           "evidence_ids": [
             "EVID-PRED-GOAL-R0-SOURCE-REVIEW",
             "EVID-PRED-MS0-DEVELOPMENT",
             "EVID-PRED-IT0-DEVELOPMENT-V2"
           ],
-          "next_experiment_ids": []
+          "next_experiment_ids": [
+            "PRED-GOAL-PC1"
+          ]
         },
         {
           "id": "HYP-PREDGOALR0-C-VALUE",
           "class": "C_value_system_absent",
-          "status": "REFINED_PROCESS_ASSESSMENT_REQUIRED",
+          "status": "PROCESS_CREDIT_TRANSPORT_QUALIFIED_COMPOSITION_PENDING",
           "statement": "The principal learning gap is not merely delayed terminal value: complex cognition requires provenance-bearing per-step assessment of request/prediction/intermediate ThoughtEvents. Terminal outcome should calibrate/residualize, not be the sole teacher.",
           "evidence_ids": [
             "EVID-PRED-GOAL-R0-SOURCE-REVIEW",
             "EVID-PRED-PC0-OWNER-AUDIT"
           ],
-          "next_experiment_ids": []
+          "next_experiment_ids": [
+            "PRED-GOAL-PC1"
+          ]
         },
         {
           "id": "HYP-PREDGOALR0-D-SELECTION",
@@ -2189,12 +2195,14 @@
           "evidence_ids": [
             "EVID-PRED-GOAL-R0-SOURCE-REVIEW"
           ],
-          "next_experiment_ids": []
+          "next_experiment_ids": [
+            "PRED-GOAL-PC1"
+          ]
         },
         {
           "id": "HYP-PREDGOALR0-E-IDENTIFIABILITY",
           "class": "E_task_not_identifiable",
-          "status": "SUPPORTED_LS0_NOT_IDENTIFIABLE_PC0_REQUIRED",
+          "status": "PC1_FIXTURE_DIAGNOSTIC_IDENTIFIABLE",
           "statement": "LS0 directly makes signed consequence contingent on the request bit, so success is identifiable as binary carrier learning without demonstrating that extra cognition advances a Goal. Future tasks must remove direct request shaping and require latent persistence/re-entry.",
           "evidence_ids": [
             "EVID-PRED-LS0-DEVELOPMENT",
@@ -2202,7 +2210,9 @@
             "EVID-PRED-GOAL-R0-SOURCE-REVIEW",
             "EVID-PRED-PC0-OWNER-AUDIT"
           ],
-          "next_experiment_ids": []
+          "next_experiment_ids": [
+            "PRED-GOAL-PC1"
+          ]
         }
       ]
     },

@@ -1449,6 +1449,20 @@
       ],
       "source_doc": "docs/alignment/PROCESS_CREDIT_TEACHER_ALIGNMENT.md",
       "next_experiment_ids": []
+    },
+    {
+      "id": "DEC-PRED-GOAL-PC1-PREREG",
+      "status": "ACTIVE",
+      "decision": "Admit PRED-GOAL-PC1 as a study-local composition experiment. Goal remains an observer interpretation of early graph-produced latent state that is later re-entered by generic Shared Recall; teacher middleware scores functional Goal formation/request/prediction steps via task-derived counterfactuals and residuals. Reciprocal recoding uses symmetric signed basis routes so the study does not require a local learned edge to cross its zero-transmission eligibility dead zone. Terminal-only remains an aggregate-credit benchmark, not a mandatory per-seed failure gate; shuffled same-score identity binding and process-cut remain hard controls.",
+      "evidence_ids": [
+        "EVID-PRED-GOAL-PC1-DIAGNOSTIC",
+        "EVID-PRED-PC0-DEVELOPMENT",
+        "EVID-PRED-PC0-INDEPENDENT"
+      ],
+      "source_doc": "docs/迭代/v0.199_PRED_GOAL_PC1_Goal重入与过程信用组合.md",
+      "next_experiment_ids": [
+        "PRED-GOAL-PC1"
+      ]
     }
   ]
 }

@@ -2,7 +2,7 @@
 
 > **研究线级长期对齐权威。规范语言：中文。** PRED / 深层认知在 PRED-LS0 之后必须读取本文。本文只重新约束 `request/stop` 与 Goal 的含义，不新增语义化 Goal owner。Desire 仅作为搁置假设记录。代码标识、协议字段和任务标签保持原文。
 
-状态：**PRED-GOAL-R0 ARCHITECTURE REVIEW / PROCESS-CREDIT SUBSTRATE QUALIFIED / GOAL COMPOSITION REVIEW NEXT**。
+状态：**PRED-GOAL-PC1 DIAGNOSTIC-SUPPORTED / TARGET FREEZE NEXT**。
 
 ## 1. PRED-LS0 不是“认知控制已经学会”的资格证明
 
@@ -139,4 +139,6 @@ Desire **不是当前实现或实验目标**。
 - existing eligibility / delayed feedback plasticity；
 - PRED-PC0 已资格化的 identity-bound process-credit transport substrate。
 
-因此下一步不是再造 credit owner，而是做 **Goal × process-credit composition review**：先用已有 persistence/re-entry/request/prediction/process-credit owner 构造最小可识别任务，验证 task-derived step assessment 是否能选择 Goal-like persistence 与 cognition use。若现有 owner 已能闭环，不新增机制；只有出现新的、已绑定 evidence 的 unexplained observation 才重新走 mechanism admission gate。
+PRED-GOAL-PC1 已用现有 owner 构造出 deferred-cue 最小组合任务：early cue 形成普通 latent ThoughtEvent，晚期 generic marker request 在 newer distractor 存在时重新选择早期 event；`deferred` 必须依赖该 re-entry，`reactive` 则由 current fact 直接解决。冻结前 `74291..74300` diagnostic 10/10 支持 fixture 可识别，且 reciprocal recoding 使用对称 signed basis route，避免把局部 gate 跨零死区误当 Goal failure。
+
+当前唯一允许动作是冻结 PRED-GOAL-PC1 canonical target；fresh `74301..74308` 在 target freeze 前禁止执行。通过也只能支持 bounded Goal-like persistence/re-entry × process-credit composition，不得外推为自然 Goal 语义或自主 teacher。

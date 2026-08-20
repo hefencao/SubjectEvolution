@@ -1,6 +1,6 @@
 {
   "format_version": 1,
-  "active_experiment_id": "PRED-PC0",
+  "active_experiment_id": "PRED-GOAL-PC1",
   "next_experiment_ids": [],
   "experiments": [
     {
@@ -2683,6 +2683,76 @@
         74100
       ],
       "target_freeze_commit": "341a4f91db69c6b43bbba7c8853b1dfd01f85856"
+    },
+    {
+      "id": "PRED-GOAL-PC1",
+      "status": "PREREGISTRATION_READY_DIAGNOSTIC_SUPPORTED",
+      "evidence_class": "DEVELOPMENT",
+      "source_doc": "docs/迭代/v0.199_PRED_GOAL_PC1_Goal重入与过程信用组合.md",
+      "purpose": "Compose existing Goal-like latent ThoughtEvent persistence/re-entry with PRED-PC0 identity-bound process credit in a deferred-cue task where request/prediction usefulness is scored by task-derived functions rather than direct request reward.",
+      "stop_conditions": [
+        "Stop if the scorer supplies Goal identity, correct ThoughtEvent id/query, correct prediction or goal/satisfied semantic labels to Subject Graph forward inputs.",
+        "Stop if deferred performance is available from current reactive input without early latent re-entry.",
+        "Stop if reciprocal qualification requires one learned edge to cross its zero-transmission eligibility dead zone instead of selecting among symmetric available routes.",
+        "Stop if GoalNetwork, second memory, TeacherNetwork, Q/planner/value, Desire or topology owner is required.",
+        "No fresh 74301..74308 before canonical target freeze; no rescue seeds/gates/episodes/scorer changes after freeze."
+      ],
+      "support_conditions": [
+        "Correct process binding learns deferred request, reactive no-request, low deferred/reactive prediction error, exact early-event recall over a newer distractor, and reciprocal Goal-forming route selection.",
+        "Goal recall cut makes deferred task fail while forced re-entry restores it.",
+        "Process-credit learns request-context routing materially more strongly than aggregate terminal-only credit; shuffled same-score binding and process-cut remain hard non-equivalence controls.",
+        "All 8 fresh sources and independent raw-only assessment pass the frozen gates."
+      ],
+      "discriminates_explanations": [
+        "HYP-PREDGOALR0-A-EXPOSURE",
+        "HYP-PREDGOALR0-B-OWNER",
+        "HYP-PREDGOALR0-C-VALUE",
+        "HYP-PREDGOALR0-D-SELECTION",
+        "HYP-PREDGOALR0-E-IDENTIFIABILITY"
+      ],
+      "new_mechanism": false,
+      "mechanism_scope": "study-local composition of existing ThoughtEvent/Recall/request/process-credit owners; no shared runtime owner admitted",
+      "protocol": {
+        "diagnostic_seeds_excluded": [
+          74291,
+          74292,
+          74293,
+          74294,
+          74295,
+          74296,
+          74297,
+          74298,
+          74299,
+          74300
+        ],
+        "fresh_development_seeds": [
+          74301,
+          74302,
+          74303,
+          74304,
+          74305,
+          74306,
+          74307,
+          74308
+        ],
+        "arms": [
+          "process-credit",
+          "terminal-only",
+          "shuffled-process",
+          "process-cut"
+        ],
+        "recodings": [
+          "basis-a",
+          "basis-b"
+        ],
+        "training_episodes": 48
+      },
+      "evidence_ids": [
+        "EVID-PRED-GOAL-PC1-DIAGNOSTIC"
+      ],
+      "stop_first_enforced": true,
+      "formal_evidence": false,
+      "next_experiment_ids": []
     }
   ]
 }

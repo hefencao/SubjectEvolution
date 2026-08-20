@@ -2256,6 +2256,17 @@
         "studies/d1z_subject_vm_process_credit_ppc0_v1/frozen/independent_assessment.json"
       ],
       "claim_boundary": "Independent result reproduction only."
+    },
+    {
+      "id": "EVID-PRED-GOAL-PC1-DIAGNOSTIC",
+      "experiment_id": "PRED-GOAL-PC1",
+      "class": "DIAGNOSTIC",
+      "status": "SUPPORTED_10_OF_10_EXCLUDED_FROM_DEVELOPMENT",
+      "summary": "Pre-freeze 74291..74300 formal-study-code diagnostic supports both reciprocal basis recodings after replacing the invalid gate-crossing fixture with symmetric signed basis routes. One pre-freeze control-gate correction followed 74299: terminal-only may coincidentally cross the request threshold, so it remains a benchmark with a continuous request-credit advantage gate; shuffled same-score identity binding and process-cut remain hard controls. No fresh 743xx has run.",
+      "artifacts": [
+        "docs/results/PRED_GOAL_PC1_COMPOSITION_DIAGNOSTIC.md"
+      ],
+      "claim_boundary": "Diagnostic/preregistration design evidence only; no Goal/process composition capability claim and no fresh development evidence."
     }
   ]
 }

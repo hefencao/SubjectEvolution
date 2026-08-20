@@ -2,7 +2,7 @@
 
 > **研究线级长期对齐权威。规范语言：中文。** PRED / Goal-driven cognition 在 PRED-GOAL-R0 之后必须读取本文。本文规定 request、prediction、Goal/subgoal update 与其它 ThoughtEvent 如何获得训练 credit；不新增永久 `TeacherNetwork`、语义化 reward port 或 Goal/Q owner。代码标识、协议字段和任务标签保持原文。
 
-状态：**PRED-PC0 DEVELOPMENT-SUPPORTED / NEXT GOAL-PROCESS COMPOSITION REVIEW**。
+状态：**PRED-PC0 DEVELOPMENT-SUPPORTED / PRED-GOAL-PC1 PREREGISTRATION READY**。
 
 ## 1. 为什么复杂 cognition 不能主要依赖 terminal-only credit
 
@@ -146,7 +146,7 @@ PRED-PC0 fresh `74101..74108` 在 frozen target 下为 **8/8 DEVELOPMENT-SUPPORT
 - terminal-only、correct-process、shuffled-process、process-cut / Goal-reentry-cut 等控制可以区分“有最终成功信号”和“知道哪一步真正推进 Goal”；
 - reciprocal recoding 排除固定 token/edge/action 语义。
 
-第一阶段仍应使用 deterministic task-specific scorer，以便负结果可以归因于 Subject/process-credit composition，而不是 learned teacher 自己误判。只有该层可识别后，再分别开放 objective/self/knowledge/social assessor qualification。
+PRED-GOAL-PC1 已按该边界形成 prereg-ready fixture：deterministic scorer 分别产生 Goal formation residual、request marginal utility 与 prediction residual；terminal-only 仅用 aggregate terminal residual；shuffled-process 保留同一 score multiset 但错绑 cognition identity。冻结前 diagnostic 已支持可识别，fresh `74301..74308` 仍须在 target freeze 后首次运行。只有该层 fresh development 成立后，再分别开放 objective/self/knowledge/social assessor qualification。
 
 ## 11. Desire 继续搁置
 
