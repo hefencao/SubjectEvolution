@@ -29,12 +29,12 @@
     "state/decision_ledger.json",
     "state/evidence_ledger.json"
   ],
-  "active_research_line": "PRED-GOAL-PC1-REPLACEMENT-TARGET-REQUIRED",
+  "active_research_line": "PRED-GOAL-PC1-REPLACEMENT-TARGET-FROZEN-DEVELOPMENT-NEXT",
   "active_task": {
     "id": "PRED-GOAL-PC1",
     "type": "EXPERIMENT",
-    "status": "PREREGISTRATION_REPLACEMENT_REQUIRED_PRE_RUN_RUNNER_FIX",
-    "purpose": "Fix target-bound CLI import wrappers after pre-record failure, then freeze a replacement target with unchanged science/gates/seeds; no 743xx evidence has run."
+    "status": "TARGET_FROZEN_DEVELOPMENT_READY",
+    "purpose": "Run only fresh 74301..74308 against replacement target 995d2d59 after pre-run loader fix; scientific gates/seeds unchanged."
   },
   "active_experiment_id": "PRED-GOAL-PC1",
   "next_experiment_ids": [],

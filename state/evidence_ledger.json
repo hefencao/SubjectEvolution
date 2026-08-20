@@ -2278,6 +2278,17 @@
         "studies/d1z_subject_vm_goal_process_composition_pgpc1_v1/target.json"
       ],
       "claim_boundary": "Superseded preregistration identity only; zero fresh records executed."
+    },
+    {
+      "id": "EVID-PRED-GOAL-PC1-TARGET-FREEZE-REPLACEMENT",
+      "experiment_id": "PRED-GOAL-PC1",
+      "class": "PREREGISTRATION_TARGET",
+      "status": "FROZEN_UNRUN",
+      "summary": "Replacement canonical target 995d2d596bf3b91338fb22231b60ba20f0f3c882a72a210e7f4f5d91e118ce2e; 12 source identities from corrected preregistration source 60fc0f99fceff68f8735d519414cb16b61f7f927. Scientific parameters/gates/seeds unchanged from superseded pre-run target; fresh 74301..74308 remain unexecuted.",
+      "artifacts": [
+        "studies/d1z_subject_vm_goal_process_composition_pgpc1_v1/target.json"
+      ],
+      "claim_boundary": "Replacement preregistration identity only; no development support claim."
     }
   ]
 }

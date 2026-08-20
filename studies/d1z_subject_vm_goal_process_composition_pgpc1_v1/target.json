@@ -100,11 +100,11 @@
     },
     {
       "path": "studies/d1z_subject_vm_goal_process_composition_pgpc1_v1/run_development.py",
-      "sha256": "f8e07a9c3ea0d6654514a925fc0a4c84d7fbf4b0f0ec4ce98ac7dfae4517b373"
+      "sha256": "27d2ad3e59f884b6d8fb01b74159f2c08c625f67ee2003f578094c476e671693"
     },
     {
       "path": "studies/d1z_subject_vm_goal_process_composition_pgpc1_v1/independent_assessment.py",
-      "sha256": "fc5e2b732c537f1130d2c6774679a59d5ebffe36fb4536b27a57f9ba0ea0fe01"
+      "sha256": "46b698b551cd7d50680ae06dca06efe39f87f9c884202f172bca75a95928e097"
     },
     {
       "path": "studies/d1z_subject_vm_goal_process_composition_pgpc1_v1/LOCAL_RUN_COMMANDS.md",
@@ -116,7 +116,7 @@
     },
     {
       "path": "tests/test_subject_vm_pred_goal_pc1_process_composition.py",
-      "sha256": "9b3c71e24df76a551ec63ec027c8d2c3aa3d6be7fcc4255b5cef9b738a8c317e"
+      "sha256": "3577925764f6747289460a050f5591942fae7e3c8ed023ac9ec04a762bed7249"
     },
     {
       "path": "docs/results/PRED_GOAL_PC1_COMPOSITION_DIAGNOSTIC.md",
@@ -127,5 +127,5 @@
       "sha256": "22a9c3cbe4e8ef69ea91160a736521d82e382183597a8b28a0200b65c37e5f0c"
     }
   ],
-  "canonical_sha256": "a3b276c7666952a6e917c97bd2c489cbbdc3898d95def762099f94596e5c7622"
+  "canonical_sha256": "995d2d596bf3b91338fb22231b60ba20f0f3c882a72a210e7f4f5d91e118ce2e"
 }
