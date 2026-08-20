@@ -1,10 +1,11 @@
 # SubjectEvolution 当前项目状态
 
-版本：**0.198.0**
+版本：**0.199.0**
 > 当前状态的机器入口是 `state/governance_manifest.json` 与其五个 registry；本页只保留人类可读的当前能力边界与下一允许动作。 manifest 的 `alignment_authority` 还会解析本研究线必须读取的跨迭代对齐文档，不能用“读过 state”替代这些具体方向 owner。完整历史数值与逐轮叙事进入 `docs/results/` 或 `docs/history/`。SG-52F 收口前的旧状态台账保存在 `docs/history/v0.193/PROJECT_STATUS_PRE_SG52F_LEDGER.md`，该快照为 **non-normative**。
 
-- **v0.197 packaging integrity：full-Git disaster recovery 脚本与版本命名闭合。** `package_disaster_recovery_archive.py` 封装 tracked worktree + 真实 `.git` 并验证 exact HEAD/branch、clean status/full fsck；semantic `0.197.0` 映射 canonical root `SubjectEvolution_v0197_full_git`（非 `v01970`）；当前 `0.198.0` 按同一合同将映射为 `SubjectEvolution_v0198_full_git`，非零 patch 用 `pN` 防碰撞。portable source snapshot 与日常 Exact Patch Replay 职责不变。
+- **v0.197 packaging integrity：full-Git disaster recovery 脚本与版本命名闭合。** `package_disaster_recovery_archive.py` 封装 tracked worktree + 真实 `.git` 并验证 exact HEAD/branch、clean status/full fsck；semantic `0.197.0` 映射 canonical root `SubjectEvolution_v0197_full_git`（非 `v01970`）；当前 `0.199.0` 按同一合同将映射为 `SubjectEvolution_v0199_full_git`，非零 patch 用 `pN` 防碰撞。portable source snapshot 与日常 Exact Patch Replay 职责不变。
 - **活动规范语言 authority 已收紧。** `AGENTS.md` 与 `PROJECT_GOVERNANCE.md` 现在明确要求 manifest `alignment_authority.always_read + active_read` 及当前 active experiment `source_doc` 以中文正文承担权威解释；Goal/process-credit 两份 active alignment 已改为中文规范正文。frozen target-bound 历史源保持 byte-exact，不为语言整理事后改写。
+- **v0.199 中文规范 machine gate：G014。** `se-workspace governance check` 现在要求 active alignment 与 active experiment `source_doc` 有足够中文规范正文，并校验 `AGENTS.md` / `PROJECT_GOVERNANCE.md` 保持“中文是活动规范权威解释语言”；技术标识可保留英文，frozen legacy source 不被追溯改写。
 ## 1. 当前科学主线
 
 - **VAL-01 / evolved-value integration：CLOSED-BOUNDED。** SG-57 formal `7/8`（预注册门 `7/8`）已资格：8/8 fresh source 的 population resource0 selection gate 与 whole-population signed physical aggregate均成立；唯一失败source是 frozen SG-44 fixture edge-floor health failure。原主实验的“evolved hereditary resource0 sign composition → SG-44 physical ThoughtEvent attribution”组合整合缺口已关闭；不外推为graded value、一般价值体系或完整evolved graph迁移。
