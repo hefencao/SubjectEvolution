@@ -2182,6 +2182,17 @@
       ],
       "result": "Independent raw-only assessor recomputes all gates from frozen 73901..73908 records: 8/8 all-gates.",
       "claim_boundary": "Independent development assessment only."
+    },
+    {
+      "id": "EVID-PRED-GOAL-R0-SOURCE-REVIEW",
+      "experiment_id": "PRED-GOAL-R0",
+      "class": "ARCHITECTURE_SOURCE_REVIEW",
+      "artifacts": [
+        "docs/alignment/GOAL_DRIVEN_COGNITION_ALIGNMENT.md",
+        "docs/results/PRED_GOAL_R0_REQUEST_STOP_ARCHITECTURE_REVIEW.md"
+      ],
+      "result": "Source review finds PRED-LS0 directly conditions signed Resource0 consequence on whether the request bit fired, so it is carrier-plasticity rather than useful cognition-control evidence. Existing ThoughtEvent storage/parent DAG and QE0/MS0 provide persistence/re-entry substrate, but feedback plasticity consumes local/policy eligibility and does not traverse historical ThoughtEvent identity/DAG; delayed credit to initial Goal formation is therefore the principal unresolved owner boundary.",
+      "claim_boundary": "Architecture review only; no new Goal owner/runtime mechanism/experiment is admitted. Desire is parked hypothesis-only."
     }
   ]
 }

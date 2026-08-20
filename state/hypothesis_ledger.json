@@ -2142,6 +2142,74 @@
           "next_experiment_ids": []
         }
       ]
+    },
+    {
+      "issue_id": "ISSUE-PRED-GOAL-R0",
+      "status": "ACTIVE",
+      "question": "Can useful cognitive continue/stop emerge from persistent Goal-like latent ThoughtEvent state and downstream task consequence using existing memory/recall/microstep/credit owners, rather than direct reinforcement of a request bit?",
+      "competing_explanations": [
+        {
+          "id": "HYP-PREDGOALR0-A-EXPOSURE",
+          "class": "A_signal_exposure_insufficient",
+          "status": "OPEN_TASK_DESIGN_REVIEW",
+          "statement": "A complex task may fail to expose enough repeated Goal formation/re-entry opportunities for delayed credit even if the owner stack is sufficient.",
+          "evidence_ids": [
+            "EVID-PRED-GOAL-R0-SOURCE-REVIEW"
+          ],
+          "next_experiment_ids": []
+        },
+        {
+          "id": "HYP-PREDGOALR0-B-OWNER",
+          "class": "B_owner_missing",
+          "status": "OPEN_EXISTING_OWNER_COMPOSITION_REVIEW",
+          "statement": "Shared ThoughtEvent memory, latent query/read, request ABI, bounded microsteps and delayed plasticity may already suffice; no new Goal/controller owner is admitted until a concrete missing operation is shown.",
+          "evidence_ids": [
+            "EVID-PRED-GOAL-R0-SOURCE-REVIEW",
+            "EVID-PRED-MS0-DEVELOPMENT",
+            "EVID-PRED-IT0-DEVELOPMENT-V2"
+          ],
+          "next_experiment_ids": []
+        },
+        {
+          "id": "HYP-PREDGOALR0-C-VALUE",
+          "class": "C_value_system_absent",
+          "status": "OPEN_DELAYED_CREDIT_SEMANTICS_REVIEW",
+          "statement": "Goal formation/maintenance may require a usable delayed value/credit interpretation. A future assay must separate this from Goal memory/re-entry rather than directly label Goal/request as good or bad.",
+          "evidence_ids": [
+            "EVID-PRED-GOAL-R0-SOURCE-REVIEW"
+          ],
+          "next_experiment_ids": []
+        },
+        {
+          "id": "HYP-PREDGOALR0-D-SELECTION",
+          "class": "D_selection_pressure_insufficient",
+          "status": "OPEN_LIFETIME_VS_EVOLUTIONARY_PRESSURE",
+          "statement": "Even with a learnable Goal circuit, the task may not provide enough lifetime or lifecycle pressure to select persistence/re-entry over reactive shortcuts.",
+          "evidence_ids": [
+            "EVID-PRED-GOAL-R0-SOURCE-REVIEW"
+          ],
+          "next_experiment_ids": []
+        },
+        {
+          "id": "HYP-PREDGOALR0-E-IDENTIFIABILITY",
+          "class": "E_task_not_identifiable",
+          "status": "SUPPORTED_CURRENT_LS0_NOT_IDENTIFIABLE_AS_COGNITION_CONTROL",
+          "statement": "LS0 directly makes signed consequence contingent on the request bit, so success is identifiable as binary carrier learning without demonstrating that extra cognition advances a Goal. Future tasks must remove direct request shaping and require latent persistence/re-entry.",
+          "evidence_ids": [
+            "EVID-PRED-LS0-DEVELOPMENT",
+            "EVID-PRED-LS0-INDEPENDENT",
+            "EVID-PRED-GOAL-R0-SOURCE-REVIEW"
+          ],
+          "next_experiment_ids": []
+        }
+      ]
+    },
+    {
+      "issue_id": "ISSUE-DESIRE-DISTRIBUTED-ATTRACTOR",
+      "status": "PARKED_HYPOTHESIS_ONLY",
+      "question": "Does a long-lived distributed attractor / activation bias across tasks better characterize Desire than explicit Goal-like memory?",
+      "competing_explanations": [],
+      "note": "Recorded only. No Desire owner, semantic port, memory or experiment is authorized; revisit only after Goal-driven complex-task competence exposes a cross-task preference/goal-selection gap."
     }
   ],
   "mechanism_proposals": [

@@ -1385,7 +1385,7 @@
     },
     {
       "id": "DEC-PRED-LS0-ADMISSION",
-      "status": "ACTIVE",
+      "status": "SUPERSEDED_BY_PRED_GOAL_R0_ARCHITECTURE_REVIEW",
       "decision": "Post-ATTR mainline recovery resumes PRED at learned request/stop, not at a new scheduler/controller. Admit PRED-LS0 as a bounded existing-owner component: graph-token request coordinate + ordinary local eligibility + request-contingent signed Resource0 feedback. Do not consume request into MS0 in this first qualification and do not infer natural-task usefulness.",
       "evidence_ids": [
         "EVID-PRED-QE0-DEVELOPMENT",
@@ -1413,7 +1413,7 @@
     },
     {
       "id": "DEC-PRED-LS0-DEVELOPMENT",
-      "status": "ACTIVE",
+      "status": "SUPERSEDED_INTERPRETATION_RESTRICTED_CARRIER_ONLY",
       "decision": "Accept PRED-LS0 as DEVELOPMENT-SUPPORTED 8/8 with independent raw-only 8/8. Existing request/eligibility/feedback owners can learn context-dependent request versus stop. Do not infer useful cognition from this carrier assay. The next legal work is a source-first composition review of learned request -> existing MS0/MR0 microstep consumption -> objective task consequence; no successor experiment is pre-authorized and no new controller/Q/planner is admitted.",
       "evidence_ids": [
         "EVID-PRED-LS0-DEVELOPMENT",
@@ -1422,6 +1422,21 @@
         "EVID-PRED-MR0-DEVELOPMENT"
       ],
       "source_doc": "docs/results/PRED_LS0_LEARNED_REQUEST_STOP_DEVELOPMENT.md",
+      "next_experiment_ids": []
+    },
+    {
+      "id": "DEC-PRED-GOAL-R0-ARCHITECTURE",
+      "status": "ACTIVE",
+      "decision": "Reopen PRED cognition control as PRED-GOAL-R0 architecture review. Preserve QE0 request emission and MS0/MR0/IT0 bounded execution substrate, but demote request threshold/no-request from semantic continue/stop meaning. Preserve frozen PRED-LS0 8/8 only as direct request-carrier plasticity evidence. A future cognition-control study must make request useful only through Goal-dependent cognition and delayed task consequence, not request-contingent reward/punishment. Goal remains latent/addressable ThoughtEvent dynamics, not a new owner. Desire is parked and recorded only.",
+      "evidence_ids": [
+        "EVID-PRED-LS0-DEVELOPMENT",
+        "EVID-PRED-LS0-INDEPENDENT",
+        "EVID-PRED-GOAL-R0-SOURCE-REVIEW",
+        "EVID-PRED-MS0-DEVELOPMENT",
+        "EVID-PRED-MR0-DEVELOPMENT",
+        "EVID-PRED-IT0-DEVELOPMENT-V2"
+      ],
+      "source_doc": "docs/alignment/GOAL_DRIVEN_COGNITION_ALIGNMENT.md",
       "next_experiment_ids": []
     }
   ]

@@ -2,20 +2,20 @@
 
 > **LINE-SCOPED ALIGNMENT AUTHORITY.** Required when the active research line enters deep-prediction / recall work. Legacy target-bound source remains immutable at its old iteration path.
 
-状态：**POST-PRED-CTX0 ARCHITECTURE ALIGNMENT / SOURCE-DRIVEN IMPLEMENTATION**。本文修正此前把 Goal/desired-state 过度独立化的讨论。当前不新增 Goal owner、不预授权 planner/Q/rollout，也不把某个 ThoughtEvent token 坐标人工命名为 goal/desire。
+状态：**POST-PRED-LS0 ARCHITECTURE ALIGNMENT / GOAL-DRIVEN COGNITION REVIEW**。本文仍禁止新增语义 Goal owner、planner/Q/rollout 或 hand-named goal coordinate，但进一步修正旧表述：Goal 与 Desire 都可显化为 graph-produced latent state，却不应被假定具有相同动力学结构。Goal-driven request/stop 的当前权威边界见 `docs/alignment/GOAL_DRIVEN_COGNITION_ALIGNMENT.md`。
 
-## 1. 核心修正：goal/desire 属于已有 latent ThoughtEvent state
+## 1. 核心修正：Goal/Desire 不新增 owner，但动力学职责不同
 
-ThoughtEvent token 是同一次 Subject Graph activation 产生的连续 latent readout。若当前思考结果中形成了 goal、desire、中间解、约束或候选状态，它们应作为 graph-produced latent state 的一部分随 ThoughtEvent 保存，而不是复制到新的 Goal 数据结构。
+ThoughtEvent token 是 Subject Graph activation 的连续 latent readout。Goal、Desire、中间解、约束或候选状态若形成，都不得被复制成 hand-designed semantic port 或第二 memory owner；但“都能出现在 latent ThoughtEvent”不等于它们结构同一。
 
-因此当前问题不是“有没有 Goal owner”，而是：
+当前工作假设是：
 
-1. 历史 token 是否保存了足够的 latent thought state；
-2. 当前 branch 能否在正确时序查询到相关 ThoughtEvent；
-3. recall 后是否能从同一个 token 中读取足够多的坐标，而不是单个固定 coordinate；
-4. predictor / solver / future branch 是否能共享同一个 recall owner，并各自产生 query，而不是各自拥有 memory network。
+1. **Goal** 更接近可寻址、可保持、反复因果回注并在任务完成后衰减的 latent cognitive state；
+2. **Desire** 更可能是跨 Goal / 跨 context 的长期分布式吸引偏置，暂时只记录、不实现；
+3. predictor / solver / future branch 继续共享同一个 ThoughtEvent recall owner；
+4. request 是下一认知操作的低层 ABI，不是 Goal 本身；no-request 也不是已经资格化的 semantic stop。
 
-不得把“token 中可能形成 goal/desire latent”外推成“固定第 N 维就是 goal”。语义仍由 graph/learning/selection 形成。
+不得把 Goal/Desire 外推成固定第 N 维语义。它们是否存在必须由 learned graph dynamics、memory/re-entry 和任务因果作用来识别。
 
 ## 2. 快速路径与深度路径都需要 recall
 
@@ -112,41 +112,49 @@ candidate currently infeasible
 
 它不是 Goal 存储，不定义 desired state，也不能直接产生 utility。
 
-## 7. cognitive depth 与 world tick 必须分离
+## 7. cognitive depth 与 world tick 已分离，但 learned cognition-control 尚未解决
 
-未来若 source evidence 证明单次 activation + recall bandwidth 仍不足，再考虑 bounded cognitive microsteps：
+PRED-MS0/MR0 已提供 bounded same-world-tick cognitive microstep 与 per-requesting-row selective execution；PRED-IT0 已提供 intermediate ThoughtEvent persistence/ancestry。因此“能不能在一个 world tick 内多想一步”已经不是主要缺口。
+
+当前缺口转为：额外 cognition **为了什么继续、依据什么终止**。PRED-LS0 只证明 request carrier 可被直接 request-contingent consequence 塑形；它不证明 useful cognition-control。后续不得把 `request_token >= threshold` 直接解释成 learned need-to-think，也不得把 `requested=false` 直接解释成 Goal satisfaction。
+
+Goal-driven cognition 应把 continuing request 置于以下因果链中：
 
 ```text
-world tick t:
-  internal step 0 -> predict / recall
-  internal step 1 -> revise / recall
-  ...
-  final executable action commit
-world mutation
+latent Goal / unresolved constraint
+-> Shared Recall / solver / predictor
+-> content-bearing next operation request
+-> bounded cognition
+-> later Action/world consequence
+-> delayed credit to Goal formation/re-entry routes
 ```
 
-纯内部已有信息的推理不应天然消耗一个完整 world tick；需要新外部事实时才推进世界。当前阶段不实现该循环，避免同时引入 solver scheduling、planning 与 prediction recursion。
+详见 `GOAL_DRIVEN_COGNITION_ALIGNMENT.md`。
 
-## 8. 当前实现顺序
+## 8. 当前实现顺序（post-LS0 修正）
 
-1. **PRED-RBW0 / recall-read-bandwidth**：新增 opt-in bounded multi-coordinate ThoughtEvent ingress，保持 one selected history + one live activation；
-2. **shared latent-token query audit/implementation**：复用既有 token-similarity query 语义到 Shared ThoughtEvent recall；
-3. **prediction evidence sidecar / branch read**：优先复用 existing trace/event identity；
-4. 再审查 candidate target/arguments、relational Objective Facts、21D Fact Adapter；
-5. 输入/state 足够后才做 long-tick / deep prediction；
-6. 只有具体失败证明需要时，才准入 bounded cognitive microsteps 或新的 relation substrate。
+已完成的 bounded substrate 保留：RBW0 -> LRQ0 -> PFE0/FEI0 -> QE0 -> QC0/MS0 -> MR0 -> IT0。
+
+当前**不**直接进入“LS0 request -> natural-task reward”的后继实验。先进行 Goal-driven cognition owner/task-identifiability review：
+
+1. 明确 Goal 的 persistence / addressability / recurrent causal re-entry / completion sensitivity；
+2. 设计不直接奖励 request/no-request 的复杂任务；
+3. 检查现有 delayed credit 是否能把最终 objective consequence 回传到 Goal formation / maintenance / reuse；
+4. 只有出现 concrete owner gap 后才准入新 runtime mechanism；
+5. Desire 暂时 parked，不作为当前能力门。
 
 ## 9. 非目标
 
 当前不授权：
 
 - 新 Goal/desire owner；
-- hand-named goal token coordinate；
+- hand-named goal/desire token coordinate；
+- 直接给 request/stop 奖惩的 cognition-control claim；
 - planner/Q/action-value/rollout network；
-- multi-history oracle merge；
 - 每 branch 独立 recall network；
 - friend/enemy/trust ontology；
 - 把 feasibility residual / prediction error 直接定义为 value；
+- Desire 专门实现/实验；
 - `TOPO-T0`。
 
 ## 10. PRED-RBW0 后 source review：Shared latent-token query

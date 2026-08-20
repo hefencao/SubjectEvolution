@@ -16,6 +16,7 @@
     "docs/alignment/SUBJECT_GRAPH_UNIFIED_CAPABILITY_ALIGNMENT.md",
     "docs/alignment/PREDICTION_CONTEXT_ALIGNMENT.md",
     "docs/alignment/DEEP_PREDICTION_RECALL_LATENT_ALIGNMENT.md",
+    "docs/alignment/GOAL_DRIVEN_COGNITION_ALIGNMENT.md",
     "docs/PROJECT_STATUS.md",
     "docs/SCIENTIFIC_ISSUES.md",
     "docs/THOUGHT_EVENT_LANGUAGE_COGNITION.md"
@@ -27,14 +28,14 @@
     "state/decision_ledger.json",
     "state/evidence_ledger.json"
   ],
-  "active_research_line": "PRED-LS0-COMPLETE-NEXT-BENEFIT-REVIEW",
+  "active_research_line": "PRED-GOAL-R0-ARCHITECTURE-REVIEW",
   "active_task": {
-    "id": "PRED-LS0",
-    "type": "DEVELOPMENT_STUDY",
-    "status": "COMPLETE_DEVELOPMENT_SUPPORTED",
-    "purpose": "Freeze learned request/stop support and review the next composition into actual bounded microstep usefulness without adding a new controller."
+    "id": "PRED-GOAL-R0",
+    "type": "ARCHITECTURE_REVIEW",
+    "status": "REVIEW_ACTIVE",
+    "purpose": "Reconstruct request/stop around Goal-driven latent persistence/re-entry before any successor cognitive-benefit experiment."
   },
-  "active_experiment_id": "PRED-LS0",
+  "active_experiment_id": "PRED-GOAL-R0",
   "next_experiment_ids": [],
   "hard_blocks": [
     "TOPO-T0"
@@ -85,7 +86,8 @@
     ],
     "active_read": [
       "docs/alignment/PREDICTION_CONTEXT_ALIGNMENT.md",
-      "docs/alignment/DEEP_PREDICTION_RECALL_LATENT_ALIGNMENT.md"
+      "docs/alignment/DEEP_PREDICTION_RECALL_LATENT_ALIGNMENT.md",
+      "docs/alignment/GOAL_DRIVEN_COGNITION_ALIGNMENT.md"
     ],
     "research_line_map": {
       "ATTR": [
@@ -94,7 +96,8 @@
       ],
       "PRED": [
         "docs/alignment/PREDICTION_CONTEXT_ALIGNMENT.md",
-        "docs/alignment/DEEP_PREDICTION_RECALL_LATENT_ALIGNMENT.md"
+        "docs/alignment/DEEP_PREDICTION_RECALL_LATENT_ALIGNMENT.md",
+        "docs/alignment/GOAL_DRIVEN_COGNITION_ALIGNMENT.md"
       ]
     },
     "legacy_target_bound_sources_may_remain": true
@@ -108,7 +111,6 @@
     "DEC-PRED-MR0-DEVELOPMENT",
     "DEC-PRED-IT0-DEVELOPMENT-V2",
     "DEC-ATTR-IE0-DEVELOPMENT",
-    "DEC-PRED-LS0-ADMISSION",
-    "DEC-PRED-LS0-DEVELOPMENT"
+    "DEC-PRED-GOAL-R0-ARCHITECTURE"
   ]
 }

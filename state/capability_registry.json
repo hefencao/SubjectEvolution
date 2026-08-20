@@ -564,16 +564,26 @@
     },
     {
       "id": "CAP-PRED-LS0-LEARNED-REQUEST-STOP",
-      "status": "DEVELOPMENT_SUPPORTED_EXISTING_OWNER_CONTROL",
-      "owner": "Existing QE0 graph-token request coordinate + ordinary local eligibility + delayed graph-owned feedback plasticity; study-only request-contingent Resource0 scaffold",
+      "status": "DEVELOPMENT_SUPPORTED_CARRIER_ONLY_COGNITIVE_CONTROL_INTERPRETATION_SUPERSEDED",
+      "owner": "Existing QE0 graph-token request coordinate + ordinary local eligibility + delayed graph-owned feedback plasticity; frozen LS0 request-contingent Resource0 scaffold",
       "evidence_ids": [
         "EVID-PRED-LS0-OWNER-AUDIT",
         "EVID-PRED-LS0-TARGET-FREEZE",
         "EVID-PRED-LS0-DEVELOPMENT",
         "EVID-PRED-LS0-INDEPENDENT"
       ],
-      "supports": "bounded context-dependent lifetime learning of an existing Shared Recall request/stop carrier; reciprocal context recoding reverses learned request-edge polarity and final request/stop behavior",
-      "does_not_support": "actual microstep usefulness, natural-task benefit, arbitrary/optimal depth, cognitive physical cost, general value, planner/Q/world-model/topology or open-ended stopping"
+      "supports": "bounded direct instrumental plasticity of an existing Shared Recall request carrier under request-contingent signed consequences; reciprocal context recoding reverses carrier polarity",
+      "does_not_support": "useful cognitive continue/stop, Goal satisfaction, Goal-driven request, actual microstep usefulness, natural-task benefit, arbitrary/optimal depth, cognitive cost, general value, planner/Q/world-model/topology or open-ended stopping"
+    },
+    {
+      "id": "CAP-PRED-GOAL-DRIVEN-COGNITION",
+      "status": "UNQUALIFIED_ARCHITECTURE_REVIEW",
+      "owner": "Candidate composition of existing Shared ThoughtEvent arena + LRQ0/RBW0 recall + QE0 request ABI + MS0/MR0/IT0 bounded cognition + existing delayed credit; no new Goal owner admitted",
+      "evidence_ids": [
+        "EVID-PRED-GOAL-R0-SOURCE-REVIEW"
+      ],
+      "supports": "nothing yet; defines the Goal-driven cognition capability boundary to be tested",
+      "does_not_support": "Goal existence, learned Goal persistence/re-entry, completion-sensitive stop, natural-task benefit, Desire, planner/Q/value/topology or new controller ownership"
     }
   ]
 }
