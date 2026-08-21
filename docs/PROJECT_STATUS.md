@@ -103,7 +103,9 @@ SubjectEvolution
 │   ├── [HOLD] PRED-OA0 objective assessor preregistration
 │   └── [BLOCKED] TOPO-T0
 ├── [ENGINEERING] state-first governance / bounded FULL impact guard retained
+│   └── [PENDING] t1 integrity protocol checksum 与 project_version 解耦或刷新 pin；working-set 歧义计数一等遥测与热路径性能基线；token 坐标预算静态报告
 └── [DOC-GOV] machine registry owns active/next；Markdown owner 不复制历史台账
+    └── [DONE] 入口文档稳定化与治理清单入册：README 去版本化并改为使命/成果索引，PROJECT_GOVERNANCE 新增声明容量、legacy 退役判据、冻结校验和易变元数据与入口稳定规则，SCIENTIFIC_ISSUES 登记 TOPO-T0 解锁判据与 SUBSTRATE-01 并补 ENV-01/SG-10，ThoughtEvent 合同同步 recall 底座表述
 ```
 
 ## 7. 交付与验证边界

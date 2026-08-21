@@ -14,11 +14,13 @@
 | SUBJECT-NN-04 | prediction 怎样比较 `candidate(A)` 与 `candidate(B)` | current candidate projection只含 feasibility 已允许的 canonical Action，不含 target/resource arguments | 支持 pre-mask `Action + target + bounded arguments -> predicted facts/residual`；最终执行 mask仍归 ordinary policy |
 | SUBJECT-NN-05 | 完整深链怎样经训练压缩成浅映射 | existing plasticity/PC0 transport可复用，但 production 没有 multi-operation trajectory learning contract | 完整链先可执行；再做 cognition-depth、credit/memory cuts、relation permutation、availability reversal 与 held transfer |
 | PRED-ASSESSOR-01 | objective/world evidence 能否替代 manual prediction scorer | OA0 source contract与 pre-freeze diagnostic保留，未冻结 target | `HOLD_USER_REPRIORITIZED`；fresh `74501..74508` 继续禁止，不阻塞 SUBJECT-NN production work |
-| VALUE-01 | residual/candidate relevance 如何形成内生 value 而非 designer reward | Objective-Fact 与 signed residual 只描述事实/误差；SG-57 只关闭 resource0 bounded composition | 等 carrier/addressing/candidate chain存在后再定位；禁止固定 energy value 或 correct-target reward |
+| VALUE-01 | residual/candidate relevance 如何形成内生 value 而非 designer reward；resource0 符号之外的价值形态（上下文条件/多坐标）能否被催化筛选 | Objective-Fact 与 signed residual 只描述事实/误差；SG-57 只关闭 resource0 bounded composition；固定价值 fixture/受控解释属中间件许可层，不进内生主张 | 主线等 carrier/addressing/candidate chain 存在后再定位；候选分支见 PROJECT_STATUS `[CANDIDATE BRANCH]`，逐分支独立准入；禁止固定 energy value 或 correct-target reward |
 | SG-11 | high-confidence policy 下如何内生产生 alternative-Action exposure，并与 delayed credit / retained state 协同 | G4 static recoding 已资格，reversal 未资格；oracle exposure只证明 downstream sufficiency，既有局部 rescue 已冻结 | 当前 parked；未来恢复仍禁止 phase/correct-Action/oracle/latest/terminal selector |
-| SG-10 | Shared ThoughtEvent single selected-event / finite working set 对一般 cognition 是否足够 | LRQ0/RBW0等关闭 bounded query/read；R2 关闭 entity/relation reference table，但 selected recall 仍单 event 且不会自动写入 working set | 由 X/Y→A→B 链的 R4 multi-evidence/visited-set 切片定位；不得 oracle 选正确 memory |
-| ENV-01 | 环境多元性是否足以支撑更一般主体能力 | 已有 multi-axis object/process/niche/custody substrate，正式多元资格仍 parked | 先推进主体 cognition；不得按 alive、谱系比例或单资源库存闭环调环境 |
+| SG-10 | Shared ThoughtEvent single selected-event / finite working set 对一般 cognition 是否足够 | LRQ0/RBW0等关闭 bounded query/read；R2 关闭 entity/relation reference table，但 selected recall 仍单 event 且不会自动写入 working set；ThoughtEvent address key 仍为原 16D objective ingress，与 R2 entity/relation 身份脱钩，无法实体寻址召回 | 由 X/Y→A→B 链的 R4 multi-evidence/visited-set 切片定位，entity/relation 身份接入 recall 寻址应作为 R4 设计的一部分；不得 oracle 选正确 memory |
+| ENV-01 | 环境多元性是否足以支撑更一般主体能力 | 已有 multi-axis object/process/niche/custody substrate，正式多元资格仍 parked；PSR-01 曾因 substrate 符号类完全冗余中止，说明 fixture 可辨识性可退化 | 先推进主体 cognition；不得按 alive、谱系比例或单资源库存闭环调环境。R5 级 formal 前置：跨 fixture 家族迁移性诊断；符号类/结构冗余静态检查并入 fixture-health gate |
 | LANG-01 | signal/communication 何时可称语言或认知 token | transport 与部分 communication substrate 已有，跨情境组合、指称与未见组合未资格 | 必须有符号置换、未见组合、因果使用与成本控制；不得把固定路标码叫词义 |
+| TOPO-T0 | 固定拓扑在何种观察下可解锁结构变异审查 | 所有 lifetime 学习目前限于固定拓扑参数级；cognition gap 本身不构成新增 topology owner 的理由 | 解锁判据（预先冻结）：固定拓扑下出现可复现的"参数学习不足以关闭的 cognition gap"，且 A/B/D/E 解释已逐项排除；此时才准入独立 mechanism-admission review。继续禁止以扩 audit、selector 或阈值代偿 |
+| SUBSTRATE-01 | 声明容量与执行容量不一致如何处置（`node_state_width`） | storage 分配 `(e,n,d≤64)`，execution 只读写 coordinate 0；该基因维度对选择压力不可见，构成中性漂移 | 在扩展 recurrent state 前二选一：执行多坐标读写，或先把该维度移出 birth mutation 空间；不得保留"声明可选但执行无效"的变异面 |
 
 ## 3. X/Y→A→B 当前识别问题
 

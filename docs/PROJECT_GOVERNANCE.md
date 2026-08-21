@@ -27,6 +27,8 @@ Markdown 继续拥有机制、长期规则和完整结果叙事；`state/` 只�
 
 `governance_incidents.json` 单独维护“同类错误第二次出现 → 自动化评估”，不算第六个科学 registry。
 
+registry 的增量迁移以"条目自足"为完成判据：每个 CAP/experiment/evidence 条目具备 `source_docs`、claim boundary 与 evidence 绑定后，即视为已迁移；迁移完成后 registry 是能力面唯一摘要源，Markdown 不再保留第二份摘要。
+
 ### 1.0.1 解释竞争优先
 
 失败后默认先维护以下五类竞争解释，不直接把局部 task queue 当答案：
@@ -94,7 +96,7 @@ Objective-Fact 是客观事实，不是价值。不得把某个坐标预设为�
 
 Subject Graph 可以从 observation、state、Thought recall、feedback 等普通 ingress 形成内部 modulation 和 lifetime plasticity；催化选择的职责是通过客观资源、生存、繁殖与 interaction consequence 形成长期选择梯度，从而筛选**如何解释这些事实**的遗传结构，而不是由实验代码给 reward。
 
-固定 sign/value fixture 只可用于验证“价值已给定以后”的 downstream learning 能力，不能据此声称价值体系已经演化。
+价值语义属于**中间件许可**层：固定 sign/value fixture、受控图内 sign 解释（如 PRED-ERR-I0/PRED-CI0 桥）与训练期 teacher/assessor 中间件允许用于推进组件与链路资格，但必须同时满足：(a) 不进入被验证为主体内生能力的输入路径；(b) 不据此声称价值体系已经演化或内生。中间件的存在不改变"催化筛选是价值唯一合法来源"的长期主张路径。
 
 ## 4. Subject Graph VM 治理
 
@@ -113,6 +115,27 @@ bootstrap 只用于让通用架构可执行和可审计。任何 fixed mean、si
 ### 4.4 临时写入边界
 
 临时/guarded write、rollback、read-only observer 等基础设施可以验证后半链，但不能把 study oracle 的 target/selector 当成 autonomous write authority。
+
+### 4.5 声明容量必须等于执行容量
+
+runtime/config 允许声明的每一维容量都必须被执行路径真实读写；若声明维度暂不执行，必须先移出 birth mutation 与 checkpoint 语义承诺，不得保留"基因可变但表型不可见"的中性漂移面。已知违例与处置见 `SCIENTIFIC_ISSUES.md` 的 `SUBSTRATE-01`。
+
+### 4.6 Legacy 认知路径的退役判据
+
+legacy QE0/QC0/MS0/MR0/IT0 路径在 ordered carrier 达到以下条件前不得删除：ordered schema 已覆盖其全部生产用途、无 frozen result 依赖其 byte 语义、且退役经独立 `[ENGINEERING]` 切片验证。退役判据一旦写下，兼容义务只减不增；禁止以"暂时并行"为名无限期扩双栈。
+
+### 4.7 引导生成与网络偏置的准入程序
+
+催化选择难以筛出某类结构（如 Goal 样 token 再入）时，可引入最小预设的引导生成或显式标记的网络偏置/bootstrap 先验：
+
+1. 先记录催化不足的具体证据（哪类结构、何种选择梯度下未富集），不得以直觉代证；
+2. 先验必须作为架构 baseline 声明（见 4.3），保留对照与未来撤销路径；
+3. 逐切片走 1.0.2 mechanism-admission，声明它关闭哪个无法由已有机制解释的观察；
+4. `goal_satisfied`、correct target/query 等答案标签仍受 §1.2 探针隔离与 §4.1 架构常数禁令约束，不得编码进主体路径。
+
+### 4.8 已资格 substrate 上的候选分支
+
+在已资格底物上开辟分支研究线（如价值形态、知识/语言结构、注意力机制、神经表示迁移）合法且受鼓励，但每条分支仍是独立实验身份：composition 类研究复用冻结 substrate 时仍须预注册与实验身份；引入新 owner/route 时须过 1.0.2 准入。分支证据按 `docs/WORKFLOW_PROFILES.md` 的 HOLD/PROMOTE 处置；禁止把候选分支一次预装成完整方案或替代主线准入顺序。
 
 ## 5. 环境、选择与多元性
 
@@ -156,12 +179,15 @@ bootstrap 只用于让通用架构可执行和可审计。任何 fixed mean、si
 
 冻结数字、source count、SHA、assessment 和完整结果叙事只写入 `docs/results/`；活动文档只保留当前状态引用。
 
+冻结 assessment/protocol 校验和不得把易变发布元数据（如 `project_version`）纳入 canonical 载荷；已绑定旧版本的校验和属于治理缺陷，必须在版本推进时刷新 pin 或专项解耦，不得让 bounded FULL 长期带病。已知实例与处置登记在 `docs/PROJECT_STATUS.md` 的 `[ENGINEERING]` 待办。
+
 ## 9. 文档权威
 
 **一个事实只有一个活动文档 owner。** 其他文档只能给一行摘要和链接，不复制完整规则、命令、数值或历史叙事。
 
 | 内容 | 唯一权威位置 | 不应出现的内容 |
 |---|---|---|
+| 项目入口：使命、方法论亮点、冻结成果索引 | `README.md` | 版本号、当前前沿细节、活动任务、命令 |
 | 项目使命、最高解释限制 | `docs/PROJECT_CHARTER.md` | 当前进度、命令、单轮结果 |
 | 长期科学/推断/探针/文档治理 | `docs/PROJECT_GOVERNANCE.md` | Git 命令、test runner 参数、历史结果数字 |
 | 当前系统依赖结构 | `docs/ARCHITECTURE.md` | 版本日志、下一实验 |
@@ -194,6 +220,7 @@ bootstrap 只用于让通用架构可执行和可审计。任何 fixed mean、si
 - 执行流程变化：只改 `WORKFLOW_PROFILES.md`；
 - test runner/tier 变化：只改 `TESTING.md`；
 - 文档职责变化：只在本文件维护 authority matrix，其他文档不得复制另一张矩阵。
+- 入口文档 `README.md` 保持稳定：不写版本号与当前前沿细节；当前状态一律指向 `docs/PROJECT_STATUS.md` 与 machine registries。它只承载使命、方法论亮点、冻结成果索引与文档索引。
 - `docs/迭代/` 文档一旦开始承担“未来不读就可能改变研究方向”的职责，必须晋升到 `docs/alignment/` 并由 manifest 精确登记。若旧迭代文件已进入 frozen target `source_identity`，不得为了整理路径改动它；允许保留 byte-exact legacy source 与 active alignment copy，但只有 alignment copy 是当前 owner。
 
 中文是活动规范的权威解释语言；代码标识、CLI、协议字段、任务标签和数学符号保持原文。manifest `alignment_authority.always_read + active_read` 指向的长期对齐 owner，以及当前 active experiment 的 `source_doc`，必须存在完整中文规范正文；英文只可作为辅助镜像或技术标识，不得成为中文正文之外唯一承载关键约束的 authority。已进入 frozen target `source_identity` 的历史源文件保持 byte-exact，不因语言治理事后改写。

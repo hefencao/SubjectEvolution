@@ -3,7 +3,7 @@
 定位：**ThoughtEvent、思维链、communication 与语言认知的长期研究合同；当前状态和冻结结果分别由 PROJECT_STATUS / docs/results 拥有。**
 适用边界：统一 Subject Graph 后续 `[EVOLVE-SUBJECT]` 能力、通信/语言实验与观察者侧跨世界分析。
 
-本文档将思维链、较长期记忆、主体间信号与语言研究放在同一设计边界内。当前统一能力实验以 **Subject Graph 本身**为被验证对象：adapter 只做通用转导，observer/select 可以验证下游链但不得把正在被验证的归因答案回流给主体；现有 `feedback → graph → lifetime learned delta → future graph/action` 闭环不再另建学习模块，single-latest/single-coordinate recall 作为当前能力边界，`mean(expressed graph state)` modulation 暂保留为固定 baseline。完整重对齐、既有实验降级和催化内生价值合同见 `docs/alignment/SUBJECT_GRAPH_UNIFIED_CAPABILITY_ALIGNMENT.md`。本文档不声明语言、对象词、组合语法或跨世界认知同态，也不授权固定 reward、confidence、词典或人工语义标签塑形主体。
+本文档将思维链、较长期记忆、主体间信号与语言研究放在同一设计边界内。当前统一能力实验以 **Subject Graph 本身**为被验证对象：adapter 只做通用转导，observer/select 可以验证下游链但不得把正在被验证的归因答案回流给主体；现有 `feedback → graph → lifetime learned delta → future graph/action` 闭环不再另建学习模块，default-off 的 bounded Shared Recall 寻址/读取/查询组件与 R1/R2 有序操作、实体关系引用组件构成当前能力底座，`mean(expressed graph state)` modulation 暂保留为固定 baseline。完整重对齐、既有实验降级和催化内生价值合同见 `docs/alignment/SUBJECT_GRAPH_UNIFIED_CAPABILITY_ALIGNMENT.md`。本文档不声明语言、对象词、组合语法或跨世界认知同态，也不授权固定 reward、confidence、词典或人工语义标签塑形主体。
 
 ## 1. 总体立场
 
