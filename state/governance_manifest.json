@@ -29,14 +29,14 @@
     "state/decision_ledger.json",
     "state/evidence_ledger.json"
   ],
-  "active_research_line": "SUBJECT-NN-R2-ENTITY-RELATION-WORKING-SET",
+  "active_research_line": "SUBJECT-NN-R3-PRE-MASK-CANDIDATE-RESIDUAL",
   "active_task": {
-    "id": "SUBJECT-NN-R2",
+    "id": "SUBJECT-NN-R3",
     "type": "EXPERIMENT",
-    "status": "COMPLETE_COMPONENT_SUPPORTED",
-    "purpose": "Close only the default-off bounded neutral entity/relation reference and partner-fact ingress component; preserve graph-emission order and the R0 X/Y -> A -> B boundary while leaving automatic recall ingestion, candidate residual and compression for separately admitted slices."
+    "status": "ADMITTED_DESIGN_FROZEN_IMPLEMENTATION_PENDING",
+    "purpose": "Close the ordinal-0 breakpoint: default-off parameterized candidates plus solver-facing pre-mask prediction return coordinate-preserving objective residuals while ordinary policy keeps final mask/sampling/arbitration authority."
   },
-  "active_experiment_id": "SUBJECT-NN-R2",
+  "active_experiment_id": "SUBJECT-NN-R3",
   "next_experiment_ids": [],
   "hard_blocks": [
     "TOPO-T0"
@@ -123,7 +123,8 @@
     "DEC-PRED-PC0-PROCESS-CREDIT",
     "DEC-SUBJECT-NN-R0-ARCHITECTURE",
     "DEC-SUBJECT-NN-R1-ORDERED-OPERATION",
-    "DEC-SUBJECT-NN-R2-ENTITY-RELATION-WORKING-SET"
+    "DEC-SUBJECT-NN-R2-ENTITY-RELATION-WORKING-SET",
+    "DEC-SUBJECT-NN-R3-CANDIDATE-RESIDUAL-ADMISSION"
   ],
   "language_authority": {
     "normative_language": "zh-CN",

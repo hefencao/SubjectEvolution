@@ -6,9 +6,9 @@
 
 ## 1. 当前活动任务
 
-- active experiment：`SUBJECT-NN-R2`。
-- machine status：`COMPLETE_COMPONENT_SUPPORTED`。
-- global `next_experiment_ids=[]`；R3 尚需单独 source-first 准入，不能把后续完整方案一次预装。
+- active experiment：`SUBJECT-NN-R3`。
+- machine status：`ADMITTED_DESIGN_FROZEN_IMPLEMENTATION_PENDING`。
+- global `next_experiment_ids=[]`；R3 已按 source-first 准入冻结合同（v0.203 source doc + registry 停止/支持条件），实现与 deterministic mechanism test 是接下来的独立工程切片。
 - Git work type：`[EVOLVE-SUBJECT]`。
 - `PRED-OA0` 保持 `HOLD_USER_REPRIORITIZED`：pre-freeze diagnostic 保留，canonical target 未冻结，fresh `74501..74508` 继续禁止。
 
@@ -84,12 +84,13 @@ R1 关闭 carrier/order 子项，R2 关闭 current partner fact 与 bounded neut
 
 ## 4. 下一合法动作
 
-下一步是 `R3 完整 candidate 与 feasibility residual 回流` 的 source-first review/准入，而不是继续 assessor audit：
+R3 已准入（`DEC-SUBJECT-NN-R3-CANDIDATE-RESIDUAL-ADMISSION`），下一步是按冻结合同实现，而不是重新设计：
 
-- 先审查 ordinary Action proposal、policy feasibility mask、prediction commitment/result 与 target binding owner 的准确 phase boundary；
-- 最小 candidate 必须保存 `Action + entity reference + bounded arguments`，但不能携带 correct target、utility、Goal/satisfied 或 semantic subgoal；
-- solver-facing prediction 必须能读取尚不可执行的 intent，并返回 coordinate-preserving objective feasibility/prediction evidence；最终 mask/sample/world authority仍归 ordinary policy；
-- deterministic mechanism test 依次覆盖 `REPRODUCE insufficient`、`candidate(A) insufficient`、`candidate(B) viable`，但 harness 不得替图选 A/B；
+- 实现 default-off `SubjectVMActionCandidate` ABI：仅存 Action identity、R2 entity reference slots、bounded Objective-Fact argument coordinates 与 provenance；
+- 扩展 solver-facing prediction 使其能评估尚被 ordinary mask 禁止的 intent，返回 predicted facts + feasibility evidence + signed residual；不得复用 PRED-CF0 feasible-only 批语义冒充 pre-mask 覆盖；
+- residual 经既有 neutral ingress 回图，被否定 candidate 的 identity/address 保持可引用；
+- ordinary policy mask/sampling/arbitration 与 PRED-OW0 commitment seam 语义不变；
+- deterministic mechanism test 顺序：`REPRODUCE insufficient` → `candidate(A) insufficient` → `candidate(B) viable`，reciprocal entity recoding 与 residual/mask cut 强制，harness 不供答案；
 - automatic recall→working-set、多证据/visited set 属 R4，trajectory compression 属 R5，继续分别准入。
 
 ## 5. 当前可复用能力与冻结边界
@@ -114,7 +115,7 @@ SubjectEvolution
 │   ├── [DONE] SUBJECT-NN-R0 entity-local cognition architecture boundary
 │   ├── [DONE] SUBJECT-NN-R1 ordered operation carrier / fixed-budget scheduler
 │   ├── [DONE] SUBJECT-NN-R2 bounded entity/relation working set / neutral ingress
-│   ├── [NEXT REVIEW] R3 pre-mask candidate / feasibility residual
+│   ├── [ADMITTED] R3 pre-mask candidate / feasibility residual（design frozen, implementation pending）
 │   ├── [HOLD] PRED-OA0 objective assessor preregistration
 │   └── [BLOCKED] TOPO-T0
 ├── [ENGINEERING] state-first governance / bounded FULL impact guard retained

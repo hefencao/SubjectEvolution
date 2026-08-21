@@ -1,6 +1,6 @@
 {
   "format_version": 1,
-  "active_experiment_id": "SUBJECT-NN-R2",
+  "active_experiment_id": "SUBJECT-NN-R3",
   "next_experiment_ids": [],
   "experiments": [
     {
@@ -2989,6 +2989,52 @@
       "formal_evidence": false,
       "next_experiment_ids": [],
       "interpretation": "R2 closes only the neutral structural reference and partner-fact ingress component. Explicit APIs can retain provenance-resolved entity identities and relations, but selected ThoughtEvents are not yet automatically ingested; there is no Action candidate consumer, pre-mask residual loop, autonomous X/Y -> A -> B solution or depth-compression claim."
+    },
+    {
+      "id": "SUBJECT-NN-R3",
+      "status": "ADMITTED_DESIGN_FROZEN_IMPLEMENTATION_PENDING",
+      "evidence_class": "ENGINEERING_COMPONENT",
+      "source_doc": "docs/迭代/v0.203_R3_完整candidate与feasibility_residual回流.md",
+      "purpose": "Close the ordinal-0 and candidate-comparison breakpoints: evaluate parameterized Action+entity+arguments candidates with solver-facing prediction before the ordinary feasibility mask and return coordinate-preserving objective residuals without deleting the producing intent.",
+      "stop_conditions": [
+        "Stop if the candidate consumer rewrites Action potentials, policy logits, sampler input or the final feasibility mask arbitration authority.",
+        "Stop if an infeasible candidate bypasses ordinary policy execution or its residual is interpreted as utility/reward/correctness.",
+        "Stop if residuals lose Objective-Fact coordinate identity, carry designer value sign, or rely on harness insufficient/viable labels instead of objective settlement evidence.",
+        "Stop if candidate fields carry semantic subgoal, correct entity, priority score or Goal/satisfied bits.",
+        "Stop if implementation changes legacy QE0/QC0/MS0/MR0/IT0, R1 ordered-carrier or R2 working-set frozen schema semantics, or replaces R2 exact-one binding with ranking/argmax.",
+        "Stop if solver-facing prediction reuses PRED-CF0 feasible-only batch semantics while claiming pre-mask infeasible-intent coverage."
+      ],
+      "support_conditions": [
+        "A default-off candidate ABI stores only Action identity, R2 entity reference slots, bounded Objective-Fact argument coordinates and provenance.",
+        "Solver-facing prediction evaluates intents still forbidden by the ordinary mask and returns predicted facts, feasibility evidence, signed residual and candidate/binding identity.",
+        "Residuals enter the same Subject Graph activation sequence through the existing neutral ingress; rejected candidates keep addressable identity/address/provenance for later operations.",
+        "Ordinary policy keeps final arbitration: only viable candidates enter post-mask sampling and the PRED-OW0 commitment seam stays unchanged.",
+        "Deterministic mechanism tests cover REPRODUCE-insufficient, candidate(A)-insufficient and candidate(B)-viable with reciprocal entity recoding plus residual-cut/mask-cut controls and zero harness answers.",
+        "Focused regressions cover R1/R2 controls and impact-required bounded FULL passes relative to baseline."
+      ],
+      "discriminates_explanations": [
+        "HYP-SUBNNR0-B-OWNER",
+        "HYP-SUBNNR0-C-VALUE",
+        "HYP-SUBNNR0-E-IDENTIFIABILITY"
+      ],
+      "new_mechanism": true,
+      "mechanism_scope": "default-off parameterized candidate ABI plus pre-mask solver-facing prediction/residual-return route over the existing prediction owner and ordinary policy authority",
+      "mechanism_admission": {
+        "mechanism_kind": "route",
+        "unexplained_observation_evidence_ids": [
+          "EVID-SUBJECT-NN-R0-ARCHITECTURE-REVIEW"
+        ],
+        "existing_mechanisms_inadequate_reason": "The policy feasibility mask deletes infeasible REPRODUCE intent before sampling with no residual return, and PRED-CF0 candidate projection covers only feasibility-allowed canonical Actions without target/argument identity; no production route can evaluate a parameterized infeasible candidate."
+      },
+      "evidence_ids": [
+        "EVID-SUBJECT-NN-R0-ARCHITECTURE-REVIEW",
+        "EVID-SUBJECT-NN-R1-ORDERED-OPERATION-COMPONENT",
+        "EVID-SUBJECT-NN-R2-ENTITY-RELATION-WORKING-SET-COMPONENT"
+      ],
+      "stop_first_enforced": true,
+      "formal_evidence": false,
+      "next_experiment_ids": [],
+      "interpretation": "R3 admission freezes only the contract above; runtime implementation, deterministic mechanism tests and any checkpoint schema bump remain separate accepted engineering slices under this frozen boundary."
     }
   ]
 }
