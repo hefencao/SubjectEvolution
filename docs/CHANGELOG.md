@@ -1,5 +1,10 @@
 # Changelog
 
+## v0.202.0 — t1 integrity checksum decoupled from project version
+
+- `subject_vm_thought_event_t1_integrity` 的 `assessment_sha256` canonical 载荷不再包含 `project_version`：冻结协议 pin 不再随工程版本推进失效，bounded FULL 不会因版本字段长期带病。
+- 刷新 `protocols/decisions/subject_vm_thought_event_t1_v1.json` 的 `integrity_gate.integrity_assessment_sha256` 至新方案值；`verify()` 输出在版本推进前后保持同一哈希（确定性已验证）。
+
 ## v0.201.0 — bounded entity/relation working set
 
 - Added a default-off entity-local working-set schema that exposes masked current partner identity/energy and explicit provenance-resolved entity/relation references to the unified Subject Graph. Stable identities remain structural sidecars; graph floats contain only objective masks/facts, staleness and relation endpoint one-hots.

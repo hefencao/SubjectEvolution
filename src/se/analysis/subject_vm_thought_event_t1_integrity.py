@@ -212,7 +212,10 @@ def verify(output: str | Path) -> dict[str, Any]:
         "accounting": asdict(on.thought_event_accounting),
         "arena": arena.diagnostics(),
     }
-    report["assessment_sha256"] = _canonical_sha256(report)
+    canonical_payload = {
+        key: value for key, value in report.items() if key != "project_version"
+    }
+    report["assessment_sha256"] = _canonical_sha256(canonical_payload)
     target = Path(output)
     target.parent.mkdir(parents=True, exist_ok=True)
     target.write_text(json.dumps(report, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")

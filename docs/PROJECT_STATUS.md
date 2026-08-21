@@ -1,6 +1,6 @@
 # SubjectEvolution 当前项目状态
 
-版本：**0.201.0**
+版本：**0.202.0**
 
 当前状态的机器入口是 `state/governance_manifest.json` 及 capability / experiment / hypothesis / decision / evidence 五个 registry；本页只保留当前能力边界、活动任务与下一合法动作。冻结数字与历史叙事只查 `docs/results/`，长期规则只查 manifest 指向的 `docs/alignment/` owner。
 
@@ -103,7 +103,8 @@ SubjectEvolution
 │   ├── [HOLD] PRED-OA0 objective assessor preregistration
 │   └── [BLOCKED] TOPO-T0
 ├── [ENGINEERING] state-first governance / bounded FULL impact guard retained
-│   └── [PENDING] t1 integrity protocol checksum 与 project_version 解耦或刷新 pin；working-set 歧义计数一等遥测与热路径性能基线；token 坐标预算静态报告
+│   ├── [DONE] t1 integrity checksum 与 project_version 解耦并刷新 pin（v0.202.0；canonical 载荷剔除版本字段，pin 不再随升版失效）
+│   └── [PENDING] working-set 歧义计数一等遥测与热路径性能基线；token 坐标预算静态报告
 └── [DOC-GOV] machine registry owns active/next；Markdown owner 不复制历史台账
     └── [DONE] 入口文档稳定化与治理清单入册：README 去版本化并改为使命/成果索引，PROJECT_GOVERNANCE 新增声明容量、legacy 退役判据、冻结校验和易变元数据与入口稳定规则，SCIENTIFIC_ISSUES 登记 TOPO-T0 解锁判据与 SUBSTRATE-01 并补 ENV-01/SG-10，ThoughtEvent 合同同步 recall 底座表述
 ```
