@@ -67,6 +67,21 @@ R1/R2 不会让 X/Y→A→B 自动成立。当前仍缺：
 
 R1 关闭 carrier/order 子项，R2 关闭 current partner fact 与 bounded neutral entity/relation reference 子项；其余 A exposure、B candidate/residual owner、C value/relevance、D learning/selection 与完整链 E identifiability 仍开放。
 
+### 3.1 X/Y→A→B 当前可执行位置
+
+以 R0 验收锚点为坐标，逐段给出今天真正可执行的位置（防止从组件数量误推系统能力）：
+
+| 链路步骤 | 当前位置 | 关闭切片 |
+|---|---|---|
+| persistent Goal 与 `X.energy insufficient` residual 并存 | **断裂**：feasibility mask 在 sample 前删除不可行 intent，residual 不回图 | R3 |
+| recall/address A 与 A—B evidence 进入 working set | **部分**：R2 显式 provenance seam 可保留 identity/relation；selected ThoughtEvent 尚不自动 ingest，Shared Recall 仍单事件 | R4 |
+| `candidate(target=A)` prediction → insufficient residual | **断裂**：candidate 无 `Action+target+arguments` consumer，prediction 只覆盖 feasibility 已允许的 canonical Action | R3 |
+| 排除 A 后 address B、viable candidate 进 policy | **断裂**：依赖前一步 residual 回流与多证据召回 | R3/R4 |
+| ordinary world feedback 更新 prediction/relation/credit | **已通（bounded）**：PRED-OW0/OE0 一步结算与 Action-conditioned binding、PRED-PC0 过程信用 transport 已支持 | — |
+| 重复训练后深链压缩为浅映射 | **未开始** | R5 |
+
+整体判读：链路尚未越过 ordinal 0。R1/R2 保证的是"若图形成 operation 与结构引用，可按 causal order 跨 activation 保持并被消费"，而形成 residual 与 parameterized candidate 的 owner 全部在 R3 之后。
+
 ## 4. 下一合法动作
 
 下一步是 `R3 完整 candidate 与 feasibility residual 回流` 的 source-first review/准入，而不是继续 assessor audit：
